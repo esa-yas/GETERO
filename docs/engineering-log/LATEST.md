@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15
-- when: 2022-07-18T18:20:44Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 16
+- when: 2022-07-18T18:38:05Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix invite token expiry timezone bug
-- checksum: 35e60431946bae2cafe3832ea56d97d86c3ab0708f3c0cef4f64644793f543ef
+- kind: feat
+- message: feat: Add OpenAPI swagger plugin registration across packages
+- checksum: d5e1691f250810b0f85cb949fe76825217ba5408804c95a5379140a539704e01
