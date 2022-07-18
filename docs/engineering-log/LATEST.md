@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8
-- when: 2022-07-18T13:36:54Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 9
+- when: 2022-07-18T14:47:50Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: perf
-- message: Add composite index on users.email across packages
-- checksum: a5b1519f41f5c9757c8351bf135e00cdbfaf32e0c3e6493534e26dca04559412
+- kind: chore
+- message: Adjust CI cache keys for node modules with better error codes
+- checksum: 90c2591906e486634c397aef1d06d9c96552d74dacd52a682221dc32b33549a1
