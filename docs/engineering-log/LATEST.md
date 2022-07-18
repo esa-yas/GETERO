@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17
-- when: 2022-07-18T18:46:07Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 18
+- when: 2022-07-18T19:20:59Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add unit tests for password hashing helpers with better error codes
-- checksum: dee17d88f3266c97712d4a22fddd8c5d7e351de3d0ae13f1101eca8e70cc1a2b
+- kind: chore
+- message: chore: Adjust CI cache keys for node modules for multi-tenant path
+- checksum: a0a61d0090d22b02d019fa9461b52e09a62be14d99ac0e9f4bdb02bed834b5f7
