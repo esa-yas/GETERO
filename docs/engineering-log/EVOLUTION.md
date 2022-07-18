@@ -2,6 +2,7 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1 / 37897
+Progress: 2 / 37897
 
 - `2022-07-18T10:30:20Z` — **Jonah Blake**: Rotate default JWT secrets in examples only
+- `2022-07-18T11:42:33Z` — **Theo Martin**: Document architecture decision for monorepo
