@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11
-- when: 2022-07-18T15:16:34Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 12
+- when: 2022-07-18T15:43:51Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add auth login happy-path test after incident review
-- checksum: 4e11328771f205d9d73b3a9b8bbafac3c8afd5bdc8601a082f9a0182d3c349c8
+- kind: feat
+- message: Add login page and auth form validation across packages
+- checksum: dece7de6045eb3249a4ea7e23c9c85749babeb99784e53e8c9f6d09bc566009c
