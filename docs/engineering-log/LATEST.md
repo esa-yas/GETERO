@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3
-- when: 2022-07-18T11:59:25Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 4
+- when: 2022-07-18T12:15:12Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add structured logging with request ids behind feature flag
-- checksum: b2f8f0852a6fb8b727051cbdeeb19af1973724de1c025f3e315ae0be4bd3a84b
+- kind: test
+- message: Add organization isolation query tests
+- checksum: a99ea9fedcdc27397c1bf238dd569706f7dbb9b5b3c146c1b5596c94dba2f7a7
