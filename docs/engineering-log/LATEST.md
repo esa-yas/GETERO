@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20
-- when: 2022-07-18T20:12:55Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 21
+- when: 2022-07-18T20:23:24Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add activity tracking event emitter after incident review
-- checksum: 00ebea9244a3d1253cac7e38d6207726b497c44b4979ad596e8aeb866ea8b9f3
+- kind: fix
+- message: fix: Fix organizationId null on first login
+- checksum: daf5a561187abb04b73671ae31a176c9bdd5853025f7c3419deb804a4faadfc1
