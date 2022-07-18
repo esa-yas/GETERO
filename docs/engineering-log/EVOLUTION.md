@@ -2,7 +2,7 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7 / 37897
+Progress: 8 / 37897
 
 - `2022-07-18T10:30:20Z` — **Jonah Blake**: Rotate default JWT secrets in examples only
 - `2022-07-18T11:42:33Z` — **Theo Martin**: Document architecture decision for monorepo
@@ -11,3 +11,4 @@ Progress: 7 / 37897
 - `2022-07-18T12:15:29Z` — **Elena Rossi**: feat: Add initial Prisma schema for organizations (#1005)
 - `2022-07-18T12:30:59Z` — **Elena Rossi**: Add health check endpoints for API
 - `2022-07-18T12:57:59Z` — **Ava Chen**: docs: Document multi-tenancy isolation rules
+- `2022-07-18T13:36:54Z` — **Amira Hassan**: Add composite index on users.email across packages

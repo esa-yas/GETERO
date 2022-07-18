@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7
-- when: 2022-07-18T12:57:59Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 8
+- when: 2022-07-18T13:36:54Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Document multi-tenancy isolation rules
-- checksum: 7bfd7c9dea3de9ec6c1798759d461bdd48219dbda82881ab318c7b85bae0187f
+- kind: perf
+- message: Add composite index on users.email across packages
+- checksum: a5b1519f41f5c9757c8351bf135e00cdbfaf32e0c3e6493534e26dca04559412
