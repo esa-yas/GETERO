@@ -1,5 +1,5 @@
-commits=6
+commits=7
 era=0
 year=2022
-kind=feat
-hash=fc294875f0e9c90b
+kind=docs
+hash=7bfd7c9dea3de9ec
