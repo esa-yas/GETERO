@@ -2,7 +2,7 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35 / 37897
+Progress: 36 / 37897
 
 - `2022-07-18T10:30:20Z` — **Jonah Blake**: Rotate default JWT secrets in examples only
 - `2022-07-18T11:42:33Z` — **Theo Martin**: Document architecture decision for monorepo
@@ -39,3 +39,4 @@ Progress: 35 / 37897
 - `2022-07-19T08:15:55Z` — **Kai Nakamura**: Add organization create/list API after incident review
 - `2022-07-19T09:00:30Z` — **Grace Osei**: Fix missing index on audit_logs.created_at behind feature flag
 - `2022-07-19T09:00:52Z` — **Ava Chen**: fix: Fix missing index on audit_logs.created_at
+- `2022-07-19T09:16:49Z` — **Noah Okonkwo**: docs: Document architecture decision for monorepo for multi-tenant path
