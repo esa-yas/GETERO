@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29
-- when: 2022-07-19T05:26:09Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 30
+- when: 2022-07-19T07:48:41Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: feat
-- message: Add activity tracking event emitter across packages
-- checksum: 2a44fcfae8456f031e61f3a7e231ce93739dc05ae23a120a1f6bf0a1c2559770
+- kind: chore
+- message: chore: Pin pnpm workspace package versions across packages
+- checksum: 04ff3bbae6eab9564335dcea4fb2572efd4081b19d487ec1ac9f84d7720a7c07
