@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 48
-- when: 2022-07-19T17:39:08Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 49
+- when: 2022-07-19T18:04:30Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix organizationId null on first login (#1048)
-- checksum: f239fafc589d84c4e8aa01e9c9f63e269b5e6ea9df07605957df6f18eb9f63e0
+- kind: docs
+- message: Document multi-tenancy isolation rules with better error codes
+- checksum: 3905bf9adca96c3dfc0777979865452e68bad20342b5e1f53df37edf9c7356f4
