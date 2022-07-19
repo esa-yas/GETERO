@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23
-- when: 2022-07-18T23:46:49Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 24
+- when: 2022-07-19T00:10:21Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
 - kind: chore
-- message: chore: Add prettier and editorconfig defaults behind feature flag
-- checksum: 87043959a05f9fe3f7cbfb4323b6fe9b74c4aa305c31d97d459e83ce4f03ee11
+- message: chore: Sync .env.example with new auth vars with better error codes
+- checksum: 37060fcfd6b62295004445a7cd1dfa51e37b397e65e37380e6a9583e6ff45b62
