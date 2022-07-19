@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33
-- when: 2022-07-19T08:15:55Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 34
+- when: 2022-07-19T09:00:30Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: feat
-- message: Add organization create/list API after incident review
-- checksum: 6fb061775fc14dd86d0778b3ca3f2925e4b65e31353b89e20ee2e1f44c5cb6f2
+- kind: fix
+- message: Fix missing index on audit_logs.created_at behind feature flag
+- checksum: 7acc8ea84790f0c1dfb7979573ae0adaa10ea7174799b91f71c31c76fcbbdf2d
