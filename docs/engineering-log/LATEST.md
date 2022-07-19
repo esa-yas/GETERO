@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34
-- when: 2022-07-19T09:00:30Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 35
+- when: 2022-07-19T09:00:52Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
 - kind: fix
-- message: Fix missing index on audit_logs.created_at behind feature flag
-- checksum: 7acc8ea84790f0c1dfb7979573ae0adaa10ea7174799b91f71c31c76fcbbdf2d
+- message: fix: Fix missing index on audit_logs.created_at
+- checksum: 8988ef3ea0ea5996be7e283f6aa05cecc6543aa43277e8b5c3b2aa6be9b410ff
