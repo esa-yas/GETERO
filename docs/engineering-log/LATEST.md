@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26
-- when: 2022-07-19T03:55:47Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 27
+- when: 2022-07-19T04:20:18Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: security
-- message: security: Add rate limiting to auth endpoints with better error codes
-- checksum: 6d86114a47a93ade8c7fe610769b13f709fd054eca7b40a47c6240f6e30f8db8
+- kind: feat
+- message: Add organization create/list API behind feature flag
+- checksum: 4fb86a017fe7a5cb3cce2363509ee5140ff75b1d14f849b30a1d562a483b1149
