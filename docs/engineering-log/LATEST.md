@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 38
-- when: 2022-07-19T11:55:09Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 39
+- when: 2022-07-19T12:31:41Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: perf
-- message: Optimize organization membership lookup with better error codes
-- checksum: 5b5441f07bc9d4ba6da523641dc04bf575e72877bec93feec321ca3442b2efaf
+- kind: refactor
+- message: refactor: Refactor auth service into modular handlers in API gateway
+- checksum: 75cf60b66c5bdf4bb850d53323b9969769db0a06b10b37cc6b1d7414d47856bb
