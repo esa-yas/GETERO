@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 51
-- when: 2022-07-19T19:02:51Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 52
+- when: 2022-07-19T19:38:27Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: test
-- message: Add organization isolation query tests
-- checksum: f7e44b86a147392447c39966775fd37fdcc88c7a60daec168e21517a5d01029f
+- kind: fix
+- message: fix: Fix missing index on audit_logs.created_at
+- checksum: 6120a720f7e82eeafc7204be4ea3108ef0fd8b82c84a312d118132fb1bdac3e2
