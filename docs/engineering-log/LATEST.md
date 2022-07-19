@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 44
-- when: 2022-07-19T15:35:36Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 45
+- when: 2022-07-19T16:22:10Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add audit log table and write helper behind feature flag
-- checksum: d4190b47b13c7ff3883055c91c5082a0778158596ac17ffdd553af499709ab94
+- kind: fix
+- message: Fix session refresh race on concurrent tabs
+- checksum: 03788a3248c564da38c091806725219d99022c9bd3b0c2b848a50bdc5aa94bd6
