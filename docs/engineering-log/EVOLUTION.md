@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 41 / 37897
+Progress: 42 / 37897
 
-- `2022-07-18T11:42:33Z` — **Theo Martin**: Document architecture decision for monorepo
 - `2022-07-18T11:59:25Z` — **Kai Nakamura**: feat: Add structured logging with request ids behind feature flag
 - `2022-07-18T12:15:12Z` — **Theo Martin**: Add organization isolation query tests
 - `2022-07-18T12:15:29Z` — **Elena Rossi**: feat: Add initial Prisma schema for organizations (#1005)
@@ -44,3 +43,4 @@ Progress: 41 / 37897
 - `2022-07-19T12:31:41Z` — **Hannah Lind**: refactor: Refactor auth service into modular handlers in API gateway
 - `2022-07-19T12:39:25Z` — **Amira Hassan**: Add RBAC middleware for protected routes
 - `2022-07-19T13:25:12Z` — **Amira Hassan**: Harden password policy validation after incident review
+- `2022-07-19T13:49:49Z` — **Kai Nakamura**: Add unit tests for password hashing helpers
