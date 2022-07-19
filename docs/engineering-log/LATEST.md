@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 49
-- when: 2022-07-19T18:04:30Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 50
+- when: 2022-07-19T19:00:05Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: docs
-- message: Document multi-tenancy isolation rules with better error codes
-- checksum: 3905bf9adca96c3dfc0777979865452e68bad20342b5e1f53df37edf9c7356f4
+- kind: security
+- message: security: Harden password policy validation after incident review
+- checksum: 3554c1e7c14e2c96f51c8f09541988343930ef316184e2db4d71c15d7cb88156
