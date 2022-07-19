@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 39
-- when: 2022-07-19T12:31:41Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 40
+- when: 2022-07-19T12:39:25Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor auth service into modular handlers in API gateway
-- checksum: 75cf60b66c5bdf4bb850d53323b9969769db0a06b10b37cc6b1d7414d47856bb
+- kind: feat
+- message: Add RBAC middleware for protected routes
+- checksum: 4174ba498f1a3e9ca032282047d49d23fd85f8a0a100d4c1761877d7db90f766
