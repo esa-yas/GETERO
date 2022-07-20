@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 82
-- when: 2022-07-20T16:30:10Z
+- commit_index: 83
+- when: 2022-07-20T18:02:17Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add initial Prisma schema for organizations
-- checksum: b1115f1c335fc8918d73866ef6a66290211d37b325fcc942b0a39eb16778f070
+- kind: chore
+- message: chore: Adjust CI cache keys for node modules behind feature flag
+- checksum: fe12008dd5615f2d71c8f227e8ab61b22c94af2cd39688e4fe426ab987354cf5
