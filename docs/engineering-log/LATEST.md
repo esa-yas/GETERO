@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 80
-- when: 2022-07-20T16:13:54Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 81
+- when: 2022-07-20T16:16:09Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix prisma client singleton hot-reload leak for multi-tenant path
-- checksum: 8199804e47f24411bce5f589eb3c2a8e5a418cd0c7eafb348757e29c8358501e
+- kind: feat
+- message: feat: Add tenant context resolver from JWT claims
+- checksum: 913d44c2d630fd159d733a8fe78b3b14aba1ff929920b0897c6f52956c0c9dbb
