@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 71
-- when: 2022-07-20T12:39:20Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 72
+- when: 2022-07-20T12:56:06Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
 - kind: fix
-- message: Fix password hash comparison timing leak path across packages
-- checksum: 2193e8aa34e5476bb27cc9eb19e770ff1737a2f09a6cc7093a73c4a4d9e26fea
+- message: fix: Fix JWT expiry skew between api nodes
+- checksum: d50aef932b1f7656d2fb0476f5ae7d1d42f9f0c2e2ddcb941cb8ee6e399a0ffd
