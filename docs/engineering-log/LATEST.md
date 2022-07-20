@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 75
-- when: 2022-07-20T13:50:05Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 76
+- when: 2022-07-20T14:16:58Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add audit log table and write helper across packages
-- checksum: dcbb8b497ecd184bbd2a0b6ccc95b227bd82b7075ece6dd6a8b9c7743c13662b
+- message: Add audit log table and write helper behind feature flag
+- checksum: 4b196c254ed309ea6d12fde0dca460807aec1e491ef059c1c5ea6160d1d61413
