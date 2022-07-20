@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 67
-- when: 2022-07-20T12:25:37Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 68
+- when: 2022-07-20T12:35:57Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix unique email constraint across tenants
-- checksum: 9cc61afb63b44d950409e99c03d73d45d367bd610a6b735613e63922b6a6c33b
+- kind: security
+- message: Harden password policy validation (#1068)
+- checksum: f0d63b9ae997c5797b544067429832e49554e2dacf67763b94011b0ebc6b4e4d
