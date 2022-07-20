@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 66 / 37897
+Progress: 67 / 37897
 
-- `2022-07-19T04:20:18Z` — **Amira Hassan**: Add organization create/list API behind feature flag
 - `2022-07-19T04:28:17Z` — **Elena Rossi**: Fix password hash comparison timing leak path with better error codes
 - `2022-07-19T05:26:09Z` — **Elena Rossi**: Add activity tracking event emitter across packages
 - `2022-07-19T07:48:41Z` — **Riley Brooks**: chore: Pin pnpm workspace package versions across packages
@@ -44,3 +43,4 @@ Progress: 66 / 37897
 - `2022-07-20T09:51:31Z` — **Theo Martin**: feat: Add health check endpoints for API for multi-tenant path
 - `2022-07-20T11:52:22Z` — **Theo Martin**: Add JWT access token issuance behind feature flag
 - `2022-07-20T12:01:35Z` — **Noah Okonkwo**: Add environment config validation with zod across packages
+- `2022-07-20T12:25:37Z` — **Riley Brooks**: fix: Fix unique email constraint across tenants
