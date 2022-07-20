@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 61 / 37897
+Progress: 62 / 37897
 
-- `2022-07-18T20:37:52Z` — **Grace Osei**: test: Add integration test for health endpoints behind feature flag
 - `2022-07-18T23:46:49Z` — **Noah Okonkwo**: chore: Add prettier and editorconfig defaults behind feature flag
 - `2022-07-19T00:10:21Z` — **Diego Alvarez**: chore: Sync .env.example with new auth vars with better error codes
 - `2022-07-19T02:39:27Z` — **Sofia Park**: Refactor tenant middleware shared helper behind feature flag
@@ -44,3 +43,4 @@ Progress: 61 / 37897
 - `2022-07-20T07:13:08Z` — **Amira Hassan**: feat: Add Next.js app shell and routing in API gateway
 - `2022-07-20T07:14:07Z` — **Amira Hassan**: Fix organizationId null on first login (#1060)
 - `2022-07-20T07:18:01Z` — **Amira Hassan**: Update contributing guidelines for API modules (#1061)
+- `2022-07-20T07:31:50Z` — **Amira Hassan**: docs: Clarify local development bootstrap steps
