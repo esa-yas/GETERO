@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 81
-- when: 2022-07-20T16:16:09Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 82
+- when: 2022-07-20T16:30:10Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add tenant context resolver from JWT claims
-- checksum: 913d44c2d630fd159d733a8fe78b3b14aba1ff929920b0897c6f52956c0c9dbb
+- message: feat: Add initial Prisma schema for organizations
+- checksum: b1115f1c335fc8918d73866ef6a66290211d37b325fcc942b0a39eb16778f070
