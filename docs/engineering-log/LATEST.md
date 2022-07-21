@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 109
-- when: 2022-07-21T17:19:36Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 110
+- when: 2022-07-21T18:10:00Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: refactor
-- message: Simplify organization repository queries
-- checksum: 40635fb121ed8e75f790f864d8a63aff92895473518c71eacba826ee283e45dd
+- kind: security
+- message: security: Enforce helmet security headers on API with better error codes
+- checksum: 562bde18867aca19d203c1adc747824c3026a1265cd5ed5cc93db5271ccc4c94
