@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 93
-- when: 2022-07-21T08:35:18Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 94
+- when: 2022-07-21T09:14:13Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor auth service into modular handlers (#1093)
-- checksum: 8502ba1f9128f80c0b8eda23beced7648afa434f90b1317b68b982eb57e12c77
+- kind: docs
+- message: Clarify local development bootstrap steps
+- checksum: 8a292ce0c2d71d191d86aca923e0a085f7903317c11de5e354296deb12f069a3

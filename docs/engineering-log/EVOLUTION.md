@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 93 / 37897
+Progress: 94 / 37897
 
-- `2022-07-19T20:23:32Z` — **Marcus Webb**: test: Add unit tests for password hashing helpers
 - `2022-07-19T20:26:43Z` — **Amira Hassan**: security: Add rate limiting to auth endpoints
 - `2022-07-19T21:51:15Z` — **Jonah Blake**: feat: Add login page and auth form validation
 - `2022-07-20T01:53:45Z` — **Amira Hassan**: refactor: Refactor auth service into modular handlers in API gateway
@@ -44,3 +43,4 @@ Progress: 93 / 37897
 - `2022-07-21T06:38:32Z` — **Hannah Lind**: security: Enforce helmet security headers on API
 - `2022-07-21T08:21:24Z` — **Jonah Blake**: feat: Add JWT access token issuance (#1092)
 - `2022-07-21T08:35:18Z` — **Marcus Webb**: refactor: Refactor auth service into modular handlers (#1093)
+- `2022-07-21T09:14:13Z` — **Elena Rossi**: Clarify local development bootstrap steps
