@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 95
-- when: 2022-07-21T09:22:32Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 96
+- when: 2022-07-21T09:44:04Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
 - kind: feat
-- message: Add audit log table and write helper for multi-tenant path
-- checksum: 288d3e3b1caed538ac284b2ed77afefb1fb26f96d5a35487d86a84de0bedd8a7
+- message: feat: Add initial Prisma schema for organizations
+- checksum: 4345b955b20b23a1eb4c8bf5609f8e25e3ad6d9df53e8f0a4a25a0f3879e7ca4
