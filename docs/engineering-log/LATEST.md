@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 101
-- when: 2022-07-21T12:10:13Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 102
+- when: 2022-07-21T13:51:05Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: security
-- message: Harden password policy validation after incident review
-- checksum: f34ab7b07ff417913e63b4c336cfb4403c858ad15e681fce73279819222389fe
+- kind: perf
+- message: Cache permission sets in request context
+- checksum: 47effbf0a23257cc40afe5c3eebe9f9b7b9d5af2ded3bbe04d4c9c93810a9020
