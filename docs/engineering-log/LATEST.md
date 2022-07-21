@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 91
-- when: 2022-07-21T06:38:32Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 92
+- when: 2022-07-21T08:21:24Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: security
-- message: security: Enforce helmet security headers on API
-- checksum: 60f593781d50beab28df4dd66371d47cb330dab38fed7882fd940aa6afee3e89
+- kind: feat
+- message: feat: Add JWT access token issuance (#1092)
+- checksum: 9a27b6cc620a9054492fe0ce440900b6debd243d19efa562ce9ffde3f8765670
