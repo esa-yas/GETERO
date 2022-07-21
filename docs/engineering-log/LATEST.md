@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 107
-- when: 2022-07-21T16:29:09Z
+- commit_index: 108
+- when: 2022-07-21T16:41:06Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
 - kind: feat
-- message: Add tenant context resolver from JWT claims
-- checksum: 630d652673f5b19fc461f771d6a2708f44d2850acfafb519c84a4cae21fd2fe6
+- message: Add user authentication registration endpoint
+- checksum: d27a344aa187419ef1588688aa75039749a3baaa6040359fd0ae921c8dbc5dc6
