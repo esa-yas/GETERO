@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 86 / 37897
+Progress: 87 / 37897
 
-- `2022-07-19T16:33:50Z` — **Elena Rossi**: feat: Add RBAC middleware for protected routes
 - `2022-07-19T17:39:08Z` — **Elena Rossi**: Fix organizationId null on first login (#1048)
 - `2022-07-19T18:04:30Z` — **Diego Alvarez**: Document multi-tenancy isolation rules with better error codes
 - `2022-07-19T19:00:05Z` — **Elena Rossi**: security: Harden password policy validation after incident review
@@ -44,3 +43,4 @@ Progress: 86 / 37897
 - `2022-07-20T19:06:16Z` — **Jonah Blake**: feat: Add refresh token rotation scaffold behind feature flag
 - `2022-07-20T20:15:46Z` — **Theo Martin**: chore: Add prettier and editorconfig defaults across packages
 - `2022-07-20T20:42:44Z` — **Grace Osei**: Add auth login happy-path test
+- `2022-07-21T00:38:19Z` — **Jonah Blake**: test: Add organization isolation query tests with better error codes
