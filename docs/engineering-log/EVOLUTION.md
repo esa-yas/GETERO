@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 96 / 37897
+Progress: 97 / 37897
 
-- `2022-07-20T01:53:45Z` — **Amira Hassan**: refactor: Refactor auth service into modular handlers in API gateway
 - `2022-07-20T05:52:55Z` — **Jonah Blake**: Add auth login happy-path test across packages
 - `2022-07-20T07:13:08Z` — **Amira Hassan**: feat: Add Next.js app shell and routing in API gateway
 - `2022-07-20T07:14:07Z` — **Amira Hassan**: Fix organizationId null on first login (#1060)
@@ -44,3 +43,4 @@ Progress: 96 / 37897
 - `2022-07-21T09:14:13Z` — **Elena Rossi**: Clarify local development bootstrap steps
 - `2022-07-21T09:22:32Z` — **Amira Hassan**: Add audit log table and write helper for multi-tenant path
 - `2022-07-21T09:44:04Z` — **Riley Brooks**: feat: Add initial Prisma schema for organizations
+- `2022-07-21T10:35:51Z` — **Priya Nair**: Add organization isolation query tests behind feature flag
