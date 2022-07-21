@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 110 / 37897
+Progress: 111 / 37897
 
-- `2022-07-20T12:39:20Z` — **Leo Petrov**: Fix password hash comparison timing leak path across packages
 - `2022-07-20T12:56:06Z` — **Ava Chen**: fix: Fix JWT expiry skew between api nodes
 - `2022-07-20T13:01:38Z` — **Noah Okonkwo**: feat: Add monorepo workspace bootstrap
 - `2022-07-20T13:06:03Z` — **Sofia Park**: Add Next.js app shell and routing after incident review
@@ -44,3 +43,4 @@ Progress: 110 / 37897
 - `2022-07-21T16:41:06Z` — **Kai Nakamura**: Add user authentication registration endpoint
 - `2022-07-21T17:19:36Z` — **Kai Nakamura**: Simplify organization repository queries
 - `2022-07-21T18:10:00Z` — **Priya Nair**: security: Enforce helmet security headers on API with better error codes
+- `2022-07-21T18:17:38Z` — **Hannah Lind**: refactor: Restructure packages shared types layout (#1111)

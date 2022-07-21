@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 110
-- when: 2022-07-21T18:10:00Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 111
+- when: 2022-07-21T18:17:38Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: security
-- message: security: Enforce helmet security headers on API with better error codes
-- checksum: 562bde18867aca19d203c1adc747824c3026a1265cd5ed5cc93db5271ccc4c94
+- kind: refactor
+- message: refactor: Restructure packages shared types layout (#1111)
+- checksum: fe7b786542d2694e301aa6540ef079f11371964f7f46568857aa42d026b86e8e
