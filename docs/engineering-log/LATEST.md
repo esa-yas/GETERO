@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 106
-- when: 2022-07-21T16:24:27Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 107
+- when: 2022-07-21T16:29:09Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: test
-- message: Add unit tests for password hashing helpers
-- checksum: 7c07e7826be55c44a707a2192d22ca10f977ab8ebe014181c52b20dd32bf3e89
+- kind: feat
+- message: Add tenant context resolver from JWT claims
+- checksum: 630d652673f5b19fc461f771d6a2708f44d2850acfafb519c84a4cae21fd2fe6

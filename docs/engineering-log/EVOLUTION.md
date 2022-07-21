@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 106 / 37897
+Progress: 107 / 37897
 
-- `2022-07-20T12:25:37Z` — **Riley Brooks**: fix: Fix unique email constraint across tenants
 - `2022-07-20T12:35:57Z` — **Grace Osei**: Harden password policy validation (#1068)
 - `2022-07-20T12:37:54Z` — **Diego Alvarez**: Clarify local development bootstrap steps
 - `2022-07-20T12:39:10Z` — **Hannah Lind**: feat: Add refresh token rotation scaffold in API gateway
@@ -44,3 +43,4 @@ Progress: 106 / 37897
 - `2022-07-21T15:31:41Z` — **Theo Martin**: docs: Update contributing guidelines for API modules
 - `2022-07-21T15:33:25Z` — **Leo Petrov**: feat: Add initial Prisma schema for organizations for multi-tenant path
 - `2022-07-21T16:24:27Z` — **Elena Rossi**: Add unit tests for password hashing helpers
+- `2022-07-21T16:29:09Z` — **Kai Nakamura**: Add tenant context resolver from JWT claims
