@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 90 / 37897
+Progress: 91 / 37897
 
-- `2022-07-19T19:02:51Z` — **Priya Nair**: Add organization isolation query tests
 - `2022-07-19T19:38:27Z` — **Elena Rossi**: fix: Fix missing index on audit_logs.created_at
 - `2022-07-19T19:39:49Z` — **Marcus Webb**: refactor: Refactor tenant middleware shared helper behind feature flag
 - `2022-07-19T20:23:32Z` — **Marcus Webb**: test: Add unit tests for password hashing helpers
@@ -44,3 +43,4 @@ Progress: 90 / 37897
 - `2022-07-21T03:35:43Z` — **Leo Petrov**: test: Add integration test for health endpoints
 - `2022-07-21T06:06:43Z` — **Grace Osei**: perf: Cache permission sets in request context with better error codes
 - `2022-07-21T06:37:52Z` — **Theo Martin**: refactor: Refactor auth service into modular handlers
+- `2022-07-21T06:38:32Z` — **Hannah Lind**: security: Enforce helmet security headers on API
