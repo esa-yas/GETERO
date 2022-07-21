@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 97
-- when: 2022-07-21T10:35:51Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 98
+- when: 2022-07-21T10:38:04Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: test
-- message: Add organization isolation query tests behind feature flag
-- checksum: 4a87a6a87c5431304b714dccfee2fca9ab4849f1afa1f208dc832b4b13ad6993
+- kind: feat
+- message: feat: Add user authentication registration endpoint (#1098)
+- checksum: 4049875435822f3c9c3a06e0150ade98fa9edef160882459a4fe1a0f99e0312c
