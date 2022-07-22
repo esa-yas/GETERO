@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 134
-- when: 2022-07-22T13:49:23Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 135
+- when: 2022-07-22T15:08:38Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix invite token expiry timezone bug with better error codes
-- checksum: 84860315f35d5a6e10c7c4bb93efbe1b1ceff0c79cda77516a98ffa225f7656c
+- kind: test
+- message: test: Add unit tests for password hashing helpers with better error codes
+- checksum: e5ae1cef8c6b3f2b323f2bcb25ec01b86e52d7e738004151a673e59b40c59b91
