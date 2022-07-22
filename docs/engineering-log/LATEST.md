@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 114
-- when: 2022-07-22T01:24:59Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 115
+- when: 2022-07-22T01:33:47Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add health check endpoints for API
-- checksum: 7419eba11cee43a799194519ccdd9ed04b1ecbfe8238bf7ec73ecd081561ac02
+- kind: refactor
+- message: refactor: Simplify organization repository queries
+- checksum: df8fd56020c67045d3115b15a8ff6cb02309c8045c7eaef7da03ec4c7c1da896
