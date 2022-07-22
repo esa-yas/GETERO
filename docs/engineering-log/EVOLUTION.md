@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 144 / 37897
+Progress: 145 / 37897
 
-- `2022-07-21T15:33:25Z` — **Leo Petrov**: feat: Add initial Prisma schema for organizations for multi-tenant path
 - `2022-07-21T16:24:27Z` — **Elena Rossi**: Add unit tests for password hashing helpers
 - `2022-07-21T16:29:09Z` — **Kai Nakamura**: Add tenant context resolver from JWT claims
 - `2022-07-21T16:41:06Z` — **Kai Nakamura**: Add user authentication registration endpoint
@@ -44,3 +43,4 @@ Progress: 144 / 37897
 - `2022-07-22T18:51:25Z` — **Priya Nair**: fix: Fix session refresh race on concurrent tabs
 - `2022-07-22T18:52:20Z` — **Diego Alvarez**: refactor: Refactor tenant middleware shared helper
 - `2022-07-22T19:36:42Z` — **Marcus Webb**: Add department model and CRUD routes
+- `2022-07-22T19:50:20Z` — **Marcus Webb**: perf: Add composite index on users.email with better error codes
