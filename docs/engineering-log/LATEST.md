@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 137
-- when: 2022-07-22T16:58:50Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 138
+- when: 2022-07-22T17:01:36Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: docs
-- message: Add ADR for JWT session strategy
-- checksum: d84e293317ac8526af8b6d63001eddaea50c2eacaba113ca18ab0dc0150d0bb5
+- kind: feat
+- message: feat: Add login page and auth form validation for multi-tenant path
+- checksum: 313e8342cfe5f8a8b33534ffcd6c21aa33ca9af7ac30c786f3fbc09294370d53
