@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 118
-- when: 2022-07-22T07:58:42Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 119
+- when: 2022-07-22T08:44:35Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
 - kind: test
-- message: test: Add unit tests for password hashing helpers after incident review
-- checksum: 1fc6ea5db97c0d694c6d842c23e9ce585af84d11470ce84afd5df51619da7166
+- message: test: Add RBAC deny-path coverage after incident review
+- checksum: c29ca4aa23c37f7878ac6cc4bcd1ed43c31dddd9ec4410416d6cc0ce8299b0b8
