@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 120 / 37897
+Progress: 121 / 37897
 
-- `2022-07-20T16:16:09Z` — **Riley Brooks**: feat: Add tenant context resolver from JWT claims
 - `2022-07-20T16:30:10Z` — **Hannah Lind**: feat: Add initial Prisma schema for organizations
 - `2022-07-20T18:02:17Z` — **Hannah Lind**: chore: Adjust CI cache keys for node modules behind feature flag
 - `2022-07-20T19:06:16Z` — **Jonah Blake**: feat: Add refresh token rotation scaffold behind feature flag
@@ -44,3 +43,4 @@ Progress: 120 / 37897
 - `2022-07-22T07:58:42Z` — **Grace Osei**: test: Add unit tests for password hashing helpers after incident review
 - `2022-07-22T08:44:35Z` — **Leo Petrov**: test: Add RBAC deny-path coverage after incident review
 - `2022-07-22T09:08:10Z` — **Leo Petrov**: Harden password policy validation
+- `2022-07-22T09:08:45Z` — **Ava Chen**: fix: Fix prisma client singleton hot-reload leak
