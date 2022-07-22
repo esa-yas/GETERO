@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 122 / 37897
+Progress: 123 / 37897
 
-- `2022-07-20T18:02:17Z` — **Hannah Lind**: chore: Adjust CI cache keys for node modules behind feature flag
 - `2022-07-20T19:06:16Z` — **Jonah Blake**: feat: Add refresh token rotation scaffold behind feature flag
 - `2022-07-20T20:15:46Z` — **Theo Martin**: chore: Add prettier and editorconfig defaults across packages
 - `2022-07-20T20:42:44Z` — **Grace Osei**: Add auth login happy-path test
@@ -44,3 +43,4 @@ Progress: 122 / 37897
 - `2022-07-22T09:08:10Z` — **Leo Petrov**: Harden password policy validation
 - `2022-07-22T09:08:45Z` — **Ava Chen**: fix: Fix prisma client singleton hot-reload leak
 - `2022-07-22T09:29:20Z` — **Ava Chen**: perf: Add composite index on users.email
+- `2022-07-22T09:30:47Z` — **Sofia Park**: refactor: Refactor auth service into modular handlers

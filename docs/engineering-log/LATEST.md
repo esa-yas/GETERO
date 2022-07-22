@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 122
-- when: 2022-07-22T09:29:20Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 123
+- when: 2022-07-22T09:30:47Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Add composite index on users.email
-- checksum: 2789238a39c6eaa067a1846dafb1625d01d11a46250bb08063966937f23b7b05
+- kind: refactor
+- message: refactor: Refactor auth service into modular handlers
+- checksum: 54c6ee78f39e029b6155ab03623beab0fd950c80885da13927a52e01013de65d
