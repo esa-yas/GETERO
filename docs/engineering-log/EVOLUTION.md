@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 112 / 37897
+Progress: 113 / 37897
 
-- `2022-07-20T13:01:38Z` — **Noah Okonkwo**: feat: Add monorepo workspace bootstrap
 - `2022-07-20T13:06:03Z` — **Sofia Park**: Add Next.js app shell and routing after incident review
 - `2022-07-20T13:50:05Z` — **Grace Osei**: feat: Add audit log table and write helper across packages
 - `2022-07-20T14:16:58Z` — **Noah Okonkwo**: Add audit log table and write helper behind feature flag
@@ -44,3 +43,4 @@ Progress: 112 / 37897
 - `2022-07-21T18:10:00Z` — **Priya Nair**: security: Enforce helmet security headers on API with better error codes
 - `2022-07-21T18:17:38Z` — **Hannah Lind**: refactor: Restructure packages shared types layout (#1111)
 - `2022-07-21T19:23:40Z` — **Ava Chen**: Rotate default JWT secrets in examples only (#1112)
+- `2022-07-22T00:11:57Z` — **Sofia Park**: Fix CORS credentials for local web origin across packages
