@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 113
-- when: 2022-07-22T00:11:57Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 114
+- when: 2022-07-22T01:24:59Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix CORS credentials for local web origin across packages
-- checksum: bb49cbea874cb0ca0c28005972c92423704b8dadc56e7f1b41d740f362c13f0c
+- kind: feat
+- message: feat: Add health check endpoints for API
+- checksum: 7419eba11cee43a799194519ccdd9ed04b1ecbfe8238bf7ec73ecd081561ac02
