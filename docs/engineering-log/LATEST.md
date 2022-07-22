@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 124
-- when: 2022-07-22T09:35:47Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 125
+- when: 2022-07-22T09:40:54Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix missing index on audit_logs.created_at
-- checksum: 91cd7003a884b3de61773faa6aab2e25098baabc78ba59a7f140780a959cd68c
+- kind: feat
+- message: feat: Add audit log table and write helper
+- checksum: 26f810cb781fd6ddcd8a8d2d9c9142149433fd33e800dda7e6aa96d532cb2438
