@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 136 / 37897
+Progress: 137 / 37897
 
-- `2022-07-21T10:35:51Z` — **Priya Nair**: Add organization isolation query tests behind feature flag
 - `2022-07-21T10:38:04Z` — **Sofia Park**: feat: Add user authentication registration endpoint (#1098)
 - `2022-07-21T11:05:09Z` — **Elena Rossi**: Refactor tenant middleware shared helper
 - `2022-07-21T11:08:16Z` — **Theo Martin**: refactor: Refactor error response envelope format
@@ -44,3 +43,4 @@ Progress: 136 / 37897
 - `2022-07-22T13:49:23Z` — **Priya Nair**: fix: Fix invite token expiry timezone bug with better error codes
 - `2022-07-22T15:08:38Z` — **Marcus Webb**: test: Add unit tests for password hashing helpers with better error codes
 - `2022-07-22T16:27:44Z` — **Noah Okonkwo**: fix: Fix prisma client singleton hot-reload leak in API gateway
+- `2022-07-22T16:58:50Z` — **Ava Chen**: Add ADR for JWT session strategy

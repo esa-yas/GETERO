@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 136
-- when: 2022-07-22T16:27:44Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 137
+- when: 2022-07-22T16:58:50Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix prisma client singleton hot-reload leak in API gateway
-- checksum: 48edb218af61dfcc5a3c322d8516b3a28e4a25500c5a4c794e01f412f2c568e0
+- kind: docs
+- message: Add ADR for JWT session strategy
+- checksum: d84e293317ac8526af8b6d63001eddaea50c2eacaba113ca18ab0dc0150d0bb5
