@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 140
-- when: 2022-07-22T17:46:28Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 141
+- when: 2022-07-22T18:20:49Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: feat
-- message: Add JWT access token issuance behind feature flag
-- checksum: 3aaa21f5df2a93c2f1d7c90d7c38309e39a44b07168eb702914d0ce429a13ac4
+- kind: docs
+- message: Document architecture decision for monorepo for multi-tenant path
+- checksum: 3a21e08e13daf00b01205b39c1d8a2959c916ae8020534d199bf4b23f827b637
