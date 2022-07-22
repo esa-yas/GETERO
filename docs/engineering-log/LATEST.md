@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 127
-- when: 2022-07-22T10:55:03Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 128
+- when: 2022-07-22T11:18:50Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add organization create/list API
-- checksum: 6e2d8d8f44ce910a288b0adf0fcd070672ebeb61d38b4fe765188cabfea1b904
+- message: feat: Add team membership association table in API gateway
+- checksum: 76023e52dbc78590ae4ece67a586bd1e5db12d16f4c3bab1c6f5e78ef6b76342
