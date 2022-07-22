@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 119
-- when: 2022-07-22T08:44:35Z
+- commit_index: 120
+- when: 2022-07-22T09:08:10Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add RBAC deny-path coverage after incident review
-- checksum: c29ca4aa23c37f7878ac6cc4bcd1ed43c31dddd9ec4410416d6cc0ce8299b0b8
+- kind: security
+- message: Harden password policy validation
+- checksum: dbd182a011ce77aacd709e341d14a159f7e43411a4db7c83a073bf398b34ec09
