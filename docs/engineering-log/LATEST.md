@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 135
-- when: 2022-07-22T15:08:38Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 136
+- when: 2022-07-22T16:27:44Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add unit tests for password hashing helpers with better error codes
-- checksum: e5ae1cef8c6b3f2b323f2bcb25ec01b86e52d7e738004151a673e59b40c59b91
+- kind: fix
+- message: fix: Fix prisma client singleton hot-reload leak in API gateway
+- checksum: 48edb218af61dfcc5a3c322d8516b3a28e4a25500c5a4c794e01f412f2c568e0
