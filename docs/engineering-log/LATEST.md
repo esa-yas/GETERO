@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 154
-- when: 2022-07-23T18:07:04Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 155
+- when: 2022-07-23T18:17:52Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add RBAC deny-path coverage across packages
-- checksum: 687def39c8b8a3654b2830689f09a88c54038fa0ac62acbf100b9581fd0ba79f
+- kind: feat
+- message: Add organization create/list API
+- checksum: efa700147682e326a60bd5336a14120c91f2f42c02605fe8efe32a0bdb1b9f76
