@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 158
-- when: 2022-07-23T20:36:51Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 159
+- when: 2022-07-23T22:09:15Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: feat
-- message: Add department model and CRUD routes (#1158)
-- checksum: 02aad0c5e8aadc820da5d890f0a2e2f5407529bdc35bedd4bd791a008014688c
+- kind: perf
+- message: perf: Reduce N+1 on team member listing
+- checksum: f575eaa3fc0452f6bb58e28e4a369a6999f5a03922e9bc0ec09ea8871bca4bb1
