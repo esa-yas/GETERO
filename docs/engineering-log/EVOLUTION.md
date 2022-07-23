@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 148 / 37897
+Progress: 149 / 37897
 
-- `2022-07-21T17:19:36Z` — **Kai Nakamura**: Simplify organization repository queries
 - `2022-07-21T18:10:00Z` — **Priya Nair**: security: Enforce helmet security headers on API with better error codes
 - `2022-07-21T18:17:38Z` — **Hannah Lind**: refactor: Restructure packages shared types layout (#1111)
 - `2022-07-21T19:23:40Z` — **Ava Chen**: Rotate default JWT secrets in examples only (#1112)
@@ -44,3 +43,4 @@ Progress: 148 / 37897
 - `2022-07-22T20:17:42Z` — **Jonah Blake**: feat: Add PostgreSQL docker compose service with better error codes
 - `2022-07-22T21:57:37Z` — **Grace Osei**: fix: Fix organizationId null on first login across packages
 - `2022-07-23T05:31:51Z` — **Grace Osei**: Add organization isolation query tests for multi-tenant path
+- `2022-07-23T06:28:52Z` — **Grace Osei**: test: Add unit tests for password hashing helpers in API gateway
