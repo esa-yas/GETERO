@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 152 / 37897
+Progress: 153 / 37897
 
-- `2022-07-22T00:11:57Z` — **Sofia Park**: Fix CORS credentials for local web origin across packages
 - `2022-07-22T01:24:59Z` — **Elena Rossi**: feat: Add health check endpoints for API
 - `2022-07-22T01:33:47Z` — **Hannah Lind**: refactor: Simplify organization repository queries
 - `2022-07-22T01:55:54Z` — **Amira Hassan**: chore: Sync .env.example with new auth vars across packages
@@ -44,3 +43,4 @@ Progress: 152 / 37897
 - `2022-07-23T07:04:04Z` — **Diego Alvarez**: test: Add RBAC deny-path coverage in API gateway
 - `2022-07-23T12:27:19Z` — **Diego Alvarez**: fix: Fix missing index on audit_logs.created_at for multi-tenant path
 - `2022-07-23T13:54:36Z` — **Amira Hassan**: feat: Add PostgreSQL docker compose service
+- `2022-07-23T16:44:58Z` — **Diego Alvarez**: test: Add unit tests for password hashing helpers

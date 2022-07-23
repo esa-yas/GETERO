@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 152
-- when: 2022-07-23T13:54:36Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 153
+- when: 2022-07-23T16:44:58Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add PostgreSQL docker compose service
-- checksum: 4542be4cc1da52e4743a9ba442944e06f7576cd55d4706a83d8131515cc5e7b4
+- kind: test
+- message: test: Add unit tests for password hashing helpers
+- checksum: c037d01e245e9836365721106a47204183eb03794f24ee04d5c00c7327097e8e
