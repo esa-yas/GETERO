@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 151
-- when: 2022-07-23T12:27:19Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 152
+- when: 2022-07-23T13:54:36Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix missing index on audit_logs.created_at for multi-tenant path
-- checksum: 1c966e3f0ad259a6b37afd3b751f5ee51f0369a829dfcdf9c31ef224c3bdd27f
+- kind: feat
+- message: feat: Add PostgreSQL docker compose service
+- checksum: 4542be4cc1da52e4743a9ba442944e06f7576cd55d4706a83d8131515cc5e7b4
