@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 147 / 37897
+Progress: 148 / 37897
 
-- `2022-07-21T16:41:06Z` — **Kai Nakamura**: Add user authentication registration endpoint
 - `2022-07-21T17:19:36Z` — **Kai Nakamura**: Simplify organization repository queries
 - `2022-07-21T18:10:00Z` — **Priya Nair**: security: Enforce helmet security headers on API with better error codes
 - `2022-07-21T18:17:38Z` — **Hannah Lind**: refactor: Restructure packages shared types layout (#1111)
@@ -44,3 +43,4 @@ Progress: 147 / 37897
 - `2022-07-22T19:50:20Z` — **Marcus Webb**: perf: Add composite index on users.email with better error codes
 - `2022-07-22T20:17:42Z` — **Jonah Blake**: feat: Add PostgreSQL docker compose service with better error codes
 - `2022-07-22T21:57:37Z` — **Grace Osei**: fix: Fix organizationId null on first login across packages
+- `2022-07-23T05:31:51Z` — **Grace Osei**: Add organization isolation query tests for multi-tenant path
