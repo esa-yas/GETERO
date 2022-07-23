@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 150
-- when: 2022-07-23T07:04:04Z
+- commit_index: 151
+- when: 2022-07-23T12:27:19Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add RBAC deny-path coverage in API gateway
-- checksum: 3cff3927aed612364ad08e382ae971cd06aae7d2cf5a9c024a8fe11063884cc9
+- kind: fix
+- message: fix: Fix missing index on audit_logs.created_at for multi-tenant path
+- checksum: 1c966e3f0ad259a6b37afd3b751f5ee51f0369a829dfcdf9c31ef224c3bdd27f
