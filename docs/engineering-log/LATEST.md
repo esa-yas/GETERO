@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 165
-- when: 2022-07-24T12:47:20Z
+- commit_index: 166
+- when: 2022-07-24T16:13:48Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix session refresh race on concurrent tabs in API gateway
-- checksum: 3f136e04be206385ec75150f1cfdaab2a4777167d13dfd8d13b82ab15c287a1e
+- kind: feat
+- message: Add refresh token rotation scaffold (#1166)
+- checksum: ec434d64b81940528cd68bda5119e11060d90522aaeb7c7318da61d153f0b26c
