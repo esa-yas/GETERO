@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 160
-- when: 2022-07-24T03:13:55Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 161
+- when: 2022-07-24T08:30:03Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: chore
-- message: Adjust CI cache keys for node modules in API gateway
-- checksum: 09fb2b3901011a4310ded88a480a251db101d9af03a08f4a0406798a7c93f875
+- kind: feat
+- message: Add OpenAPI swagger plugin registration (#1161)
+- checksum: 172751b6d42de1743cc429ff018ba58200c8742e9e4d8e0aa14e7563d84628ac
