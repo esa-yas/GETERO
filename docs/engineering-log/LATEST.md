@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 163
-- when: 2022-07-24T10:32:52Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 164
+- when: 2022-07-24T12:36:29Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: feat
-- message: Add health check endpoints for API
-- checksum: f561226637e772268006c552951ef1079e9609cfc16c8600d0aff999cf693799
+- kind: perf
+- message: perf: Add composite index on users.email (#1164)
+- checksum: a0213aee3b3921c38b03a123161498298cb7cc94471b700356170c25110ec3ca
