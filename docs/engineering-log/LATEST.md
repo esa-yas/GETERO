@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 162
-- when: 2022-07-24T09:44:44Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 163
+- when: 2022-07-24T10:32:52Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: perf
-- message: Add composite index on users.email
-- checksum: 8d83bd128d3ab3be8bf5dc8949d4a1a472332cb925f9f3df03fad06235b23198
+- kind: feat
+- message: Add health check endpoints for API
+- checksum: f561226637e772268006c552951ef1079e9609cfc16c8600d0aff999cf693799
