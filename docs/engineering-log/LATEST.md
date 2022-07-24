@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 164
-- when: 2022-07-24T12:36:29Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 165
+- when: 2022-07-24T12:47:20Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Add composite index on users.email (#1164)
-- checksum: a0213aee3b3921c38b03a123161498298cb7cc94471b700356170c25110ec3ca
+- kind: fix
+- message: Fix session refresh race on concurrent tabs in API gateway
+- checksum: 3f136e04be206385ec75150f1cfdaab2a4777167d13dfd8d13b82ab15c287a1e
