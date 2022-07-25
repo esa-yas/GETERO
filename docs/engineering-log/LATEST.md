@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 182
-- when: 2022-07-25T09:19:24Z
+- commit_index: 183
+- when: 2022-07-25T09:44:27Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: security
-- message: Enforce helmet security headers on API in API gateway
-- checksum: 6e92285f7f3e33e34f51709199ec8fa42ca13b56b777c6b5fc79c744e5d8b78e
+- kind: docs
+- message: Clarify local development bootstrap steps
+- checksum: 2776bc9511c4b593c6e27dcf8f6eb9358b9a71d3791423650353b3c34372c271
