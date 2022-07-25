@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 170 / 37897
+Progress: 171 / 37897
 
-- `2022-07-22T12:24:57Z` — **Riley Brooks**: Document architecture decision for monorepo with better error codes
 - `2022-07-22T12:56:34Z` — **Marcus Webb**: feat: Add organization create/list API
 - `2022-07-22T13:06:03Z` — **Marcus Webb**: perf: Optimize organization membership lookup with better error codes
 - `2022-07-22T13:49:23Z` — **Priya Nair**: fix: Fix invite token expiry timezone bug with better error codes
@@ -44,3 +43,4 @@ Progress: 170 / 37897
 - `2022-07-24T19:21:01Z` — **Ava Chen**: feat: Add JWT access token issuance with better error codes
 - `2022-07-24T20:21:42Z` — **Elena Rossi**: Document multi-tenancy isolation rules across packages
 - `2022-07-25T00:31:28Z` — **Grace Osei**: docs: Document architecture decision for monorepo in API gateway
+- `2022-07-25T00:35:00Z` — **Amira Hassan**: fix: Fix CORS credentials for local web origin
