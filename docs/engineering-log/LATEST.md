@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 188
-- when: 2022-07-25T12:18:53Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 189
+- when: 2022-07-25T12:36:14Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: test
-- message: Add RBAC deny-path coverage for multi-tenant path
-- checksum: 8b3fc5c3044e7c0f8b3e5a9152504496ed430a3ad275ebdc9cc99c5048ad2ea4
+- kind: refactor
+- message: Simplify organization repository queries
+- checksum: 68fce3c69dbb94be8a3de7aba263ddcd1f52f11695d4edd91fd339991d108a7b
