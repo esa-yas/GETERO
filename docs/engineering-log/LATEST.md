@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 196
-- when: 2022-07-25T19:02:26Z
+- commit_index: 197
+- when: 2022-07-25T19:33:13Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Adjust CI cache keys for node modules
-- checksum: 4cc126fb24e203401c269a3ec8a9ee5dc6746009e99f29e87d281feeed9d9444
+- kind: perf
+- message: perf: Add composite index on users.email
+- checksum: 9ccb7374ae225e800767c161f5799b3df483a450ab65dd1bcbaf7687d3893245
