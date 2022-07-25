@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 178
-- when: 2022-07-25T08:04:15Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 179
+- when: 2022-07-25T08:49:47Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add organization isolation query tests (#1178)
-- checksum: 495c648d638abb6b9d1a6a58e784337bf0c5c72e820ad05746134861f8c419a2
+- kind: feat
+- message: feat: Add login page and auth form validation after incident review
+- checksum: 5e9822b9ec758722768521ba560c62c1791ebfa3b595a6ec8c2445337d7543e0
