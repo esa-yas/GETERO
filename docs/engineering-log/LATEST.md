@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 197
-- when: 2022-07-25T19:33:13Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 198
+- when: 2022-07-25T19:46:07Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Add composite index on users.email
-- checksum: 9ccb7374ae225e800767c161f5799b3df483a450ab65dd1bcbaf7687d3893245
+- kind: feat
+- message: feat: Add PostgreSQL docker compose service (#1198)
+- checksum: 6fbf50f26fbd3a217d1312397349415e77b9df697923ae3c1c730471e5bb64ac
