@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 192 / 37897
+Progress: 193 / 37897
 
-- `2022-07-23T16:44:58Z` — **Diego Alvarez**: test: Add unit tests for password hashing helpers
 - `2022-07-23T18:07:04Z` — **Hannah Lind**: test: Add RBAC deny-path coverage across packages
 - `2022-07-23T18:17:52Z` — **Noah Okonkwo**: Add organization create/list API
 - `2022-07-23T19:41:08Z` — **Marcus Webb**: Add activity tracking event emitter after incident review
@@ -44,3 +43,4 @@ Progress: 192 / 37897
 - `2022-07-25T13:36:58Z` — **Theo Martin**: fix: Fix unique email constraint across tenants
 - `2022-07-25T13:57:50Z` — **Priya Nair**: Add activity tracking event emitter
 - `2022-07-25T15:25:59Z` — **Marcus Webb**: Simplify organization repository queries
+- `2022-07-25T16:12:57Z` — **Kai Nakamura**: Fix CORS credentials for local web origin
