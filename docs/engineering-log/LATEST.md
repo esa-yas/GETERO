@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 186
-- when: 2022-07-25T11:02:16Z
+- commit_index: 187
+- when: 2022-07-25T11:07:49Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add integration test for health endpoints
-- checksum: dda2917e870c0851e29584487f6629f2b4046c5f263bf58432d0d16a2b16efed
+- kind: fix
+- message: fix: Fix organizationId null on first login in API gateway
+- checksum: 0a583e5cc390ea00f17ae93f9df9be222cead166ffef65b6ef6e6da513f90d9c
