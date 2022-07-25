@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 189
-- when: 2022-07-25T12:36:14Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 190
+- when: 2022-07-25T13:36:58Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: refactor
-- message: Simplify organization repository queries
-- checksum: 68fce3c69dbb94be8a3de7aba263ddcd1f52f11695d4edd91fd339991d108a7b
+- kind: fix
+- message: fix: Fix unique email constraint across tenants
+- checksum: 4e02943a900fbc3e58aeed5da441e5364b828c467ca8fb9ee092669ceaff96a2
