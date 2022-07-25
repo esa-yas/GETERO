@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 169
-- when: 2022-07-24T20:21:42Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 170
+- when: 2022-07-25T00:31:28Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
 - kind: docs
-- message: Document multi-tenancy isolation rules across packages
-- checksum: d9d405a0162673372f559eb54cfe1f3f32e2c1033a474c1d61a00c20c01b9494
+- message: docs: Document architecture decision for monorepo in API gateway
+- checksum: 1a8ebaaddd957766d4a4f1fcadc0b9d25e72d6b571014468b1b8f982833137b6
