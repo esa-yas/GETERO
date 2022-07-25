@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 185
-- when: 2022-07-25T10:27:23Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 186
+- when: 2022-07-25T11:02:16Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix department soft-delete filtering after incident review
-- checksum: f5706a8ea1d61b1901e8062c5b7563a83e24918650d269db6d19ea542107c902
+- kind: test
+- message: test: Add integration test for health endpoints
+- checksum: dda2917e870c0851e29584487f6629f2b4046c5f263bf58432d0d16a2b16efed
