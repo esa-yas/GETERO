@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 184 / 37897
+Progress: 185 / 37897
 
-- `2022-07-22T19:50:20Z` — **Marcus Webb**: perf: Add composite index on users.email with better error codes
 - `2022-07-22T20:17:42Z` — **Jonah Blake**: feat: Add PostgreSQL docker compose service with better error codes
 - `2022-07-22T21:57:37Z` — **Grace Osei**: fix: Fix organizationId null on first login across packages
 - `2022-07-23T05:31:51Z` — **Grace Osei**: Add organization isolation query tests for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 184 / 37897
 - `2022-07-25T09:19:24Z` — **Kai Nakamura**: Enforce helmet security headers on API in API gateway
 - `2022-07-25T09:44:27Z` — **Kai Nakamura**: Clarify local development bootstrap steps
 - `2022-07-25T10:24:56Z` — **Priya Nair**: test: Add integration test for health endpoints after incident review
+- `2022-07-25T10:27:23Z` — **Grace Osei**: fix: Fix department soft-delete filtering after incident review

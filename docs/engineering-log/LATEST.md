@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 184
-- when: 2022-07-25T10:24:56Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 185
+- when: 2022-07-25T10:27:23Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add integration test for health endpoints after incident review
-- checksum: f03a6a1ddfa3bb06ec258ffcbc9aab2e75492e60dd5c95f410d48130e1a8d5ac
+- kind: fix
+- message: fix: Fix department soft-delete filtering after incident review
+- checksum: f5706a8ea1d61b1901e8062c5b7563a83e24918650d269db6d19ea542107c902
