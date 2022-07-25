@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 198
-- when: 2022-07-25T19:46:07Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 199
+- when: 2022-07-25T19:48:51Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add PostgreSQL docker compose service (#1198)
-- checksum: 6fbf50f26fbd3a217d1312397349415e77b9df697923ae3c1c730471e5bb64ac
+- kind: refactor
+- message: Simplify organization repository queries (#1199)
+- checksum: 328991be3befd02cca15f3393a072147347707de2b0e0f1fd6633b0ae56bda1c
