@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 173 / 37897
+Progress: 174 / 37897
 
-- `2022-07-22T13:49:23Z` — **Priya Nair**: fix: Fix invite token expiry timezone bug with better error codes
 - `2022-07-22T15:08:38Z` — **Marcus Webb**: test: Add unit tests for password hashing helpers with better error codes
 - `2022-07-22T16:27:44Z` — **Noah Okonkwo**: fix: Fix prisma client singleton hot-reload leak in API gateway
 - `2022-07-22T16:58:50Z` — **Ava Chen**: Add ADR for JWT session strategy
@@ -44,3 +43,4 @@ Progress: 173 / 37897
 - `2022-07-25T00:35:00Z` — **Amira Hassan**: fix: Fix CORS credentials for local web origin
 - `2022-07-25T01:08:44Z` — **Jonah Blake**: security: Rotate default JWT secrets in examples only
 - `2022-07-25T01:32:10Z` — **Elena Rossi**: docs: Document multi-tenancy isolation rules in API gateway
+- `2022-07-25T05:03:48Z` — **Amira Hassan**: security: Enforce helmet security headers on API behind feature flag

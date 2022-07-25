@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 173
-- when: 2022-07-25T01:32:10Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 174
+- when: 2022-07-25T05:03:48Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Document multi-tenancy isolation rules in API gateway
-- checksum: a4cbc9438ec615fa042b1a6b0ea7c79dbe2c5cc7ca4d62a2c1fea962486184b7
+- kind: security
+- message: security: Enforce helmet security headers on API behind feature flag
+- checksum: 95f8b6f66942810da0ace0b8c47fab30f5a9f99de71259110526e23d497799d2
