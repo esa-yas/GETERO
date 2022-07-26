@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 208 / 37897
+Progress: 209 / 37897
 
-- `2022-07-24T20:21:42Z` — **Elena Rossi**: Document multi-tenancy isolation rules across packages
 - `2022-07-25T00:31:28Z` — **Grace Osei**: docs: Document architecture decision for monorepo in API gateway
 - `2022-07-25T00:35:00Z` — **Amira Hassan**: fix: Fix CORS credentials for local web origin
 - `2022-07-25T01:08:44Z` — **Jonah Blake**: security: Rotate default JWT secrets in examples only
@@ -44,3 +43,4 @@ Progress: 208 / 37897
 - `2022-07-26T06:29:39Z` — **Leo Petrov**: Refactor error response envelope format with better error codes
 - `2022-07-26T08:39:44Z` — **Leo Petrov**: refactor: Refactor auth service into modular handlers across packages
 - `2022-07-26T09:55:23Z` — **Ava Chen**: fix: Fix unique email constraint across tenants in API gateway
+- `2022-07-26T10:22:25Z` — **Sofia Park**: Add unit tests for password hashing helpers
