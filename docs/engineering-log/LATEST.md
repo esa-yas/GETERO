@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 210
-- when: 2022-07-26T11:24:25Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 211
+- when: 2022-07-26T12:02:14Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: refactor
-- message: Simplify organization repository queries in API gateway
-- checksum: c98adb2e57dae2a2eb16c1b303aa8051be2482361718c0ffa19b62d74851453f
+- kind: feat
+- message: feat: Add RBAC middleware for protected routes
+- checksum: fd31c6e9b9a5d4d1e899090b3a8078ce0e84f6dd63170a2a89e99922369c144a
