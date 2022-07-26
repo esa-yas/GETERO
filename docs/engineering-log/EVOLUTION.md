@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 205 / 37897
+Progress: 206 / 37897
 
-- `2022-07-24T16:13:48Z` — **Marcus Webb**: Add refresh token rotation scaffold (#1166)
 - `2022-07-24T16:42:55Z` — **Noah Okonkwo**: security: Add rate limiting to auth endpoints
 - `2022-07-24T19:21:01Z` — **Ava Chen**: feat: Add JWT access token issuance with better error codes
 - `2022-07-24T20:21:42Z` — **Elena Rossi**: Document multi-tenancy isolation rules across packages
@@ -44,3 +43,4 @@ Progress: 205 / 37897
 - `2022-07-26T02:16:05Z` — **Amira Hassan**: refactor: Refactor error response envelope format (#1203)
 - `2022-07-26T03:29:29Z` — **Noah Okonkwo**: Sanitize error messages in production mode after incident review
 - `2022-07-26T03:33:40Z` — **Marcus Webb**: fix: Fix organizationId null on first login
+- `2022-07-26T06:29:39Z` — **Leo Petrov**: Refactor error response envelope format with better error codes

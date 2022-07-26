@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 205
-- when: 2022-07-26T03:33:40Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 206
+- when: 2022-07-26T06:29:39Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix organizationId null on first login
-- checksum: 9e2a5a2777e08a02b3bd7e01afa60b7138d5ed3825c54a0d79ee1cf8742a3bb8
+- kind: refactor
+- message: Refactor error response envelope format with better error codes
+- checksum: 718e3fa877897531b722519047d84d2b891d354e60eba28ba28cdd57b488f13b
