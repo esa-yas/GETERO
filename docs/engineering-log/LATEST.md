@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 215
-- when: 2022-07-26T12:55:03Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 216
+- when: 2022-07-26T13:04:16Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Pin pnpm workspace package versions
-- checksum: 6155cb3071d00ba37aac237a05dc57983776e51e375dd8ed8c9ee84178a257d7
+- kind: fix
+- message: fix: Fix session refresh race on concurrent tabs in API gateway
+- checksum: dfe13e93174193a43032ec199f4061c5406e4d52d3fbc8a0aa8ade4c318cb8c4
