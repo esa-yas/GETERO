@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 204
-- when: 2022-07-26T03:29:29Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 205
+- when: 2022-07-26T03:33:40Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: security
-- message: Sanitize error messages in production mode after incident review
-- checksum: 4bd4266c91b8c925a06f93b0bf83268e4ad451d2a68c36198a0a981e3611c92c
+- kind: fix
+- message: fix: Fix organizationId null on first login
+- checksum: 9e2a5a2777e08a02b3bd7e01afa60b7138d5ed3825c54a0d79ee1cf8742a3bb8
