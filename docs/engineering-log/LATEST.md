@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 220
-- when: 2022-07-26T17:21:28Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 221
+- when: 2022-07-26T17:45:48Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Clarify local development bootstrap steps (#1220)
-- checksum: d21296b561140fa838afbb763b382f44f039c7e34a7caa9a222e235f7f68aaa9
+- kind: perf
+- message: perf: Reduce N+1 on team member listing for multi-tenant path
+- checksum: c83532814ba8b4a8ab3462c88b1b20647bcc195dfb427b37a1205459b9341967
