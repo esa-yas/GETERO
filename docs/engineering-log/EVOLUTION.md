@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 221 / 37897
+Progress: 222 / 37897
 
-- `2022-07-25T09:19:24Z` — **Kai Nakamura**: Enforce helmet security headers on API in API gateway
 - `2022-07-25T09:44:27Z` — **Kai Nakamura**: Clarify local development bootstrap steps
 - `2022-07-25T10:24:56Z` — **Priya Nair**: test: Add integration test for health endpoints after incident review
 - `2022-07-25T10:27:23Z` — **Grace Osei**: fix: Fix department soft-delete filtering after incident review
@@ -44,3 +43,4 @@ Progress: 221 / 37897
 - `2022-07-26T16:17:08Z` — **Diego Alvarez**: Add organization create/list API (#1219)
 - `2022-07-26T17:21:28Z` — **Theo Martin**: docs: Clarify local development bootstrap steps (#1220)
 - `2022-07-26T17:45:48Z` — **Ava Chen**: perf: Reduce N+1 on team member listing for multi-tenant path
+- `2022-07-26T17:56:14Z` — **Ava Chen**: feat: Add tenant context resolver from JWT claims in API gateway
