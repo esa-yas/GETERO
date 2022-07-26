@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 206 / 37897
+Progress: 207 / 37897
 
-- `2022-07-24T16:42:55Z` — **Noah Okonkwo**: security: Add rate limiting to auth endpoints
 - `2022-07-24T19:21:01Z` — **Ava Chen**: feat: Add JWT access token issuance with better error codes
 - `2022-07-24T20:21:42Z` — **Elena Rossi**: Document multi-tenancy isolation rules across packages
 - `2022-07-25T00:31:28Z` — **Grace Osei**: docs: Document architecture decision for monorepo in API gateway
@@ -44,3 +43,4 @@ Progress: 206 / 37897
 - `2022-07-26T03:29:29Z` — **Noah Okonkwo**: Sanitize error messages in production mode after incident review
 - `2022-07-26T03:33:40Z` — **Marcus Webb**: fix: Fix organizationId null on first login
 - `2022-07-26T06:29:39Z` — **Leo Petrov**: Refactor error response envelope format with better error codes
+- `2022-07-26T08:39:44Z` — **Leo Petrov**: refactor: Refactor auth service into modular handlers across packages
