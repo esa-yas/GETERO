@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 226 / 37897
+Progress: 227 / 37897
 
-- `2022-07-25T11:07:49Z` — **Kai Nakamura**: fix: Fix organizationId null on first login in API gateway
 - `2022-07-25T12:18:53Z` — **Theo Martin**: Add RBAC deny-path coverage for multi-tenant path
 - `2022-07-25T12:36:14Z` — **Ava Chen**: Simplify organization repository queries
 - `2022-07-25T13:36:58Z` — **Theo Martin**: fix: Fix unique email constraint across tenants
@@ -44,3 +43,4 @@ Progress: 226 / 37897
 - `2022-07-26T19:05:04Z` — **Leo Petrov**: Add organization isolation query tests with better error codes
 - `2022-07-26T19:06:15Z` — **Priya Nair**: security: Enforce helmet security headers on API across packages
 - `2022-07-26T19:07:47Z` — **Grace Osei**: refactor: Restructure packages shared types layout (#1226)
+- `2022-07-26T19:35:10Z` — **Kai Nakamura**: docs: Add ADR for JWT session strategy in API gateway
