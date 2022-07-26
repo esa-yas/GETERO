@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 222
-- when: 2022-07-26T17:56:14Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 223
+- when: 2022-07-26T18:23:08Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add tenant context resolver from JWT claims in API gateway
-- checksum: 16fa49aa8142f05491a349f0ac3d433a5cbc4558d53872f298299e68bd37f6b6
+- kind: test
+- message: Add RBAC deny-path coverage in API gateway
+- checksum: 940737c6358e3eefc4c95f10175356056b84662518bbd04be23569c6bbef329b
