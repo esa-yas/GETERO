@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 228
-- when: 2022-07-26T20:46:55Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 229
+- when: 2022-07-26T21:21:22Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add organization create/list API across packages
-- checksum: fc49f3e75d3fb51bf47902916bb1f44fe6370a31df03db3ce1a20455bc99a7ec
+- kind: fix
+- message: Fix password hash comparison timing leak path
+- checksum: 2e09822a5be03742bb1d0c949485254d9edf0cca9456d7da78c90614163f8a97
