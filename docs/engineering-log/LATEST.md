@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 227
-- when: 2022-07-26T19:35:10Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 228
+- when: 2022-07-26T20:46:55Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Add ADR for JWT session strategy in API gateway
-- checksum: 3ec0fbfc0ad97ed42f683b900547913aa0088ae43192f6ebe074996a4d9d33fb
+- kind: feat
+- message: feat: Add organization create/list API across packages
+- checksum: fc49f3e75d3fb51bf47902916bb1f44fe6370a31df03db3ce1a20455bc99a7ec
