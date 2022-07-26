@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 203
-- when: 2022-07-26T02:16:05Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 204
+- when: 2022-07-26T03:29:29Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor error response envelope format (#1203)
-- checksum: a7a764eb38271cefdb1b4ac24fdfdbad18942864bae47ee031d1b3288a8b7460
+- kind: security
+- message: Sanitize error messages in production mode after incident review
+- checksum: 4bd4266c91b8c925a06f93b0bf83268e4ad451d2a68c36198a0a981e3611c92c

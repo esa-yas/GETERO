@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 203 / 37897
+Progress: 204 / 37897
 
-- `2022-07-24T12:36:29Z` — **Riley Brooks**: perf: Add composite index on users.email (#1164)
 - `2022-07-24T12:47:20Z` — **Marcus Webb**: Fix session refresh race on concurrent tabs in API gateway
 - `2022-07-24T16:13:48Z` — **Marcus Webb**: Add refresh token rotation scaffold (#1166)
 - `2022-07-24T16:42:55Z` — **Noah Okonkwo**: security: Add rate limiting to auth endpoints
@@ -44,3 +43,4 @@ Progress: 203 / 37897
 - `2022-07-25T22:28:12Z` — **Jonah Blake**: feat: Add organization create/list API
 - `2022-07-26T00:15:40Z` — **Sofia Park**: fix: Fix CORS credentials for local web origin in API gateway
 - `2022-07-26T02:16:05Z` — **Amira Hassan**: refactor: Refactor error response envelope format (#1203)
+- `2022-07-26T03:29:29Z` — **Noah Okonkwo**: Sanitize error messages in production mode after incident review
