@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 223
-- when: 2022-07-26T18:23:08Z
+- commit_index: 224
+- when: 2022-07-26T19:05:04Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
 - kind: test
-- message: Add RBAC deny-path coverage in API gateway
-- checksum: 940737c6358e3eefc4c95f10175356056b84662518bbd04be23569c6bbef329b
+- message: Add organization isolation query tests with better error codes
+- checksum: b015bd6a73b12fe59c5f2d36be681cd700bf3dba4ce99474f263869a881f2754
