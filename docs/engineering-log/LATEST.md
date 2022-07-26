@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 224
-- when: 2022-07-26T19:05:04Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 225
+- when: 2022-07-26T19:06:15Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: test
-- message: Add organization isolation query tests with better error codes
-- checksum: b015bd6a73b12fe59c5f2d36be681cd700bf3dba4ce99474f263869a881f2754
+- kind: security
+- message: security: Enforce helmet security headers on API across packages
+- checksum: b107243427d8171d042d414fb086aec071d283bc419515598f170117cde162ee

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 224 / 37897
+Progress: 225 / 37897
 
-- `2022-07-25T10:27:23Z` — **Grace Osei**: fix: Fix department soft-delete filtering after incident review
 - `2022-07-25T11:02:16Z` — **Kai Nakamura**: test: Add integration test for health endpoints
 - `2022-07-25T11:07:49Z` — **Kai Nakamura**: fix: Fix organizationId null on first login in API gateway
 - `2022-07-25T12:18:53Z` — **Theo Martin**: Add RBAC deny-path coverage for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 224 / 37897
 - `2022-07-26T17:56:14Z` — **Ava Chen**: feat: Add tenant context resolver from JWT claims in API gateway
 - `2022-07-26T18:23:08Z` — **Leo Petrov**: Add RBAC deny-path coverage in API gateway
 - `2022-07-26T19:05:04Z` — **Leo Petrov**: Add organization isolation query tests with better error codes
+- `2022-07-26T19:06:15Z` — **Priya Nair**: security: Enforce helmet security headers on API across packages
