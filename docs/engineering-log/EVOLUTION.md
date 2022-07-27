@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 247 / 37897
+Progress: 248 / 37897
 
-- `2022-07-26T09:55:23Z` — **Ava Chen**: fix: Fix unique email constraint across tenants in API gateway
 - `2022-07-26T10:22:25Z` — **Sofia Park**: Add unit tests for password hashing helpers
 - `2022-07-26T11:24:25Z` — **Jonah Blake**: Simplify organization repository queries in API gateway
 - `2022-07-26T12:02:14Z` — **Noah Okonkwo**: feat: Add RBAC middleware for protected routes
@@ -44,3 +43,4 @@ Progress: 247 / 37897
 - `2022-07-27T14:28:17Z` — **Leo Petrov**: Refactor tenant middleware shared helper
 - `2022-07-27T14:47:23Z` — **Leo Petrov**: security: Rotate default JWT secrets in examples only (#1246)
 - `2022-07-27T15:13:04Z` — **Hannah Lind**: feat: Add department model and CRUD routes for multi-tenant path
+- `2022-07-27T16:25:05Z` — **Sofia Park**: docs: Document multi-tenancy isolation rules after incident review
