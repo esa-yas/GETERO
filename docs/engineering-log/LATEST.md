@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 242
-- when: 2022-07-27T13:26:08Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 243
+- when: 2022-07-27T14:20:54Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
 - kind: feat
-- message: Add monorepo workspace bootstrap for multi-tenant path
-- checksum: 656fad2303b87edd57e4b662a1638a67f6cd0c37aac2b2bf9dbf6a424671bb18
+- message: feat: Add initial Prisma schema for organizations after incident review
+- checksum: 76445d028d5a4cb1d1bf6899ab07bf08835d4ce6200a292fe25bfae99b191600
