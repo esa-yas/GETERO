@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 249
-- when: 2022-07-27T16:38:38Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 250
+- when: 2022-07-27T17:02:44Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: security
-- message: security: Add rate limiting to auth endpoints after incident review
-- checksum: c4bef5d210cea14480f7249a8e10303fc9b514948d31085cb5bd9f7bdd67d217
+- kind: fix
+- message: fix: Fix invite token expiry timezone bug (#1250)
+- checksum: d439a02a59a63e08e7826cd111780515d3ca156c8f213b0d5705fbc02e0d319e
