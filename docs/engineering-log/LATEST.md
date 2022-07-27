@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 235
-- when: 2022-07-27T07:55:07Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 236
+- when: 2022-07-27T07:56:55Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: docs
-- message: Clarify local development bootstrap steps with better error codes
-- checksum: dbc8eeb78b70b40c5cda73518e94a064696fc6afd21327c39e4a9407fca096c8
+- kind: fix
+- message: fix: Fix missing index on audit_logs.created_at in API gateway
+- checksum: 009030c61b4136f516b55ec539b351c8c56be4b87a0ec776f6227c3d14779905
