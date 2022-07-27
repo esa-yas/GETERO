@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 237
-- when: 2022-07-27T08:19:21Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 238
+- when: 2022-07-27T08:46:06Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: feat
-- message: Add Next.js app shell and routing behind feature flag
-- checksum: fbc4560a1b53ec1504c00233a5e412bd6d66771730a9db06cfe815ce4edd46e4
+- kind: security
+- message: Harden password policy validation for multi-tenant path
+- checksum: 4c578c541ca2dd423c92331d9499016dfc53d5eb6fcdf328f49b329c6df0ec42
