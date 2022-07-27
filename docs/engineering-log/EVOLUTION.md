@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 253 / 37897
+Progress: 254 / 37897
 
-- `2022-07-26T12:35:28Z` — **Priya Nair**: docs: Clarify local development bootstrap steps
 - `2022-07-26T12:55:03Z` — **Theo Martin**: chore: Pin pnpm workspace package versions
 - `2022-07-26T13:04:16Z` — **Hannah Lind**: fix: Fix session refresh race on concurrent tabs in API gateway
 - `2022-07-26T13:15:30Z` — **Hannah Lind**: fix: Fix organizationId null on first login for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 253 / 37897
 - `2022-07-27T17:29:06Z` — **Marcus Webb**: Add role and permission seed data behind feature flag
 - `2022-07-27T18:07:34Z` — **Amira Hassan**: Add organization isolation query tests
 - `2022-07-27T18:07:49Z` — **Sofia Park**: Add unit tests for password hashing helpers behind feature flag
+- `2022-07-27T19:29:55Z` — **Priya Nair**: fix: Fix invite token expiry timezone bug across packages
