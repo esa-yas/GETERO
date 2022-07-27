@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 255
-- when: 2022-07-27T20:02:55Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 256
+- when: 2022-07-27T20:22:29Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: perf
-- message: Cache permission sets in request context
-- checksum: 4605f5e649e24c5a21f4c36e70ddc198354a20fc987d42dd3fa82cdc0f0b32fa
+- kind: test
+- message: Add auth login happy-path test
+- checksum: be2b788cea1bedd215ca63921b01cd9b5385ca6a2e7bc8bfc85d465594b4e946
