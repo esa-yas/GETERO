@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 248 / 37897
+Progress: 249 / 37897
 
-- `2022-07-26T10:22:25Z` — **Sofia Park**: Add unit tests for password hashing helpers
 - `2022-07-26T11:24:25Z` — **Jonah Blake**: Simplify organization repository queries in API gateway
 - `2022-07-26T12:02:14Z` — **Noah Okonkwo**: feat: Add RBAC middleware for protected routes
 - `2022-07-26T12:08:44Z` — **Ava Chen**: security: Enforce helmet security headers on API in API gateway
@@ -44,3 +43,4 @@ Progress: 248 / 37897
 - `2022-07-27T14:47:23Z` — **Leo Petrov**: security: Rotate default JWT secrets in examples only (#1246)
 - `2022-07-27T15:13:04Z` — **Hannah Lind**: feat: Add department model and CRUD routes for multi-tenant path
 - `2022-07-27T16:25:05Z` — **Sofia Park**: docs: Document multi-tenancy isolation rules after incident review
+- `2022-07-27T16:38:38Z` — **Riley Brooks**: security: Add rate limiting to auth endpoints after incident review

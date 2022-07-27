@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 248
-- when: 2022-07-27T16:25:05Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 249
+- when: 2022-07-27T16:38:38Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Document multi-tenancy isolation rules after incident review
-- checksum: 43733a775c6f57a255d94a7c01625d2d122a3d15cbfe5bc6549d9099969f1695
+- kind: security
+- message: security: Add rate limiting to auth endpoints after incident review
+- checksum: c4bef5d210cea14480f7249a8e10303fc9b514948d31085cb5bd9f7bdd67d217
