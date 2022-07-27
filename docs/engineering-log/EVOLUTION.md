@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 229 / 37897
+Progress: 230 / 37897
 
-- `2022-07-25T13:36:58Z` — **Theo Martin**: fix: Fix unique email constraint across tenants
 - `2022-07-25T13:57:50Z` — **Priya Nair**: Add activity tracking event emitter
 - `2022-07-25T15:25:59Z` — **Marcus Webb**: Simplify organization repository queries
 - `2022-07-25T16:12:57Z` — **Kai Nakamura**: Fix CORS credentials for local web origin
@@ -44,3 +43,4 @@ Progress: 229 / 37897
 - `2022-07-26T19:35:10Z` — **Kai Nakamura**: docs: Add ADR for JWT session strategy in API gateway
 - `2022-07-26T20:46:55Z` — **Jonah Blake**: feat: Add organization create/list API across packages
 - `2022-07-26T21:21:22Z` — **Theo Martin**: Fix password hash comparison timing leak path
+- `2022-07-27T00:37:46Z` — **Kai Nakamura**: Add organization isolation query tests behind feature flag
