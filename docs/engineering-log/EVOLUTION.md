@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 236 / 37897
+Progress: 237 / 37897
 
-- `2022-07-25T19:33:13Z` — **Amira Hassan**: perf: Add composite index on users.email
 - `2022-07-25T19:46:07Z` — **Leo Petrov**: feat: Add PostgreSQL docker compose service (#1198)
 - `2022-07-25T19:48:51Z` — **Elena Rossi**: Simplify organization repository queries (#1199)
 - `2022-07-25T22:20:58Z` — **Ava Chen**: chore: Add prettier and editorconfig defaults
@@ -44,3 +43,4 @@ Progress: 236 / 37897
 - `2022-07-27T07:22:22Z` — **Riley Brooks**: Optimize organization membership lookup for multi-tenant path
 - `2022-07-27T07:55:07Z` — **Riley Brooks**: Clarify local development bootstrap steps with better error codes
 - `2022-07-27T07:56:55Z` — **Grace Osei**: fix: Fix missing index on audit_logs.created_at in API gateway
+- `2022-07-27T08:19:21Z` — **Ava Chen**: Add Next.js app shell and routing behind feature flag
