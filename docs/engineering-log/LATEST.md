@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 254
-- when: 2022-07-27T19:29:55Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 255
+- when: 2022-07-27T20:02:55Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix invite token expiry timezone bug across packages
-- checksum: d741218aeaa109eab43420a478d15491c04876b5860f94e6c08fef30cd48cb99
+- kind: perf
+- message: Cache permission sets in request context
+- checksum: 4605f5e649e24c5a21f4c36e70ddc198354a20fc987d42dd3fa82cdc0f0b32fa
