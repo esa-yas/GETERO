@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 251
-- when: 2022-07-27T17:29:06Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 252
+- when: 2022-07-27T18:07:34Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: feat
-- message: Add role and permission seed data behind feature flag
-- checksum: fb7da969e1fcd6a0f11fceb74d9a5cf0e802d59f486e18d32ac7c0c6ea74a23f
+- kind: test
+- message: Add organization isolation query tests
+- checksum: 7aa5142adf35321c81f8a4346d70929f3cfc90b902f0334c20e6c053758eb50c
