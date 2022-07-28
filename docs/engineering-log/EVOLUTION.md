@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 263 / 37897
+Progress: 264 / 37897
 
-- `2022-07-26T19:05:04Z` — **Leo Petrov**: Add organization isolation query tests with better error codes
 - `2022-07-26T19:06:15Z` — **Priya Nair**: security: Enforce helmet security headers on API across packages
 - `2022-07-26T19:07:47Z` — **Grace Osei**: refactor: Restructure packages shared types layout (#1226)
 - `2022-07-26T19:35:10Z` — **Kai Nakamura**: docs: Add ADR for JWT session strategy in API gateway
@@ -44,3 +43,4 @@ Progress: 263 / 37897
 - `2022-07-28T07:09:21Z` — **Jonah Blake**: feat: Add initial Prisma schema for organizations
 - `2022-07-28T07:13:55Z` — **Diego Alvarez**: Add structured logging with request ids across packages
 - `2022-07-28T07:27:32Z` — **Theo Martin**: refactor: Refactor error response envelope format
+- `2022-07-28T07:36:15Z` — **Theo Martin**: feat: Add RBAC middleware for protected routes behind feature flag
