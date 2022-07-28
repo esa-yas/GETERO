@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 257
-- when: 2022-07-28T00:25:12Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 258
+- when: 2022-07-28T03:35:00Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
 - kind: perf
-- message: perf: Optimize organization membership lookup behind feature flag
-- checksum: 3074b3aff0b8b7951eb13acab4d4f3eb9f505ffde4e9c8a42d0ce83600c5ea4c
+- message: perf: Cache permission sets in request context with better error codes
+- checksum: 0d208f464c5e4a175a1cff5f29055458f593a458294bd2a3db2b6c02a874c206
