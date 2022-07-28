@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 256
-- when: 2022-07-27T20:22:29Z
+- commit_index: 257
+- when: 2022-07-28T00:25:12Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: test
-- message: Add auth login happy-path test
-- checksum: be2b788cea1bedd215ca63921b01cd9b5385ca6a2e7bc8bfc85d465594b4e946
+- kind: perf
+- message: perf: Optimize organization membership lookup behind feature flag
+- checksum: 3074b3aff0b8b7951eb13acab4d4f3eb9f505ffde4e9c8a42d0ce83600c5ea4c

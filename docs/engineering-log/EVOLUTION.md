@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 256 / 37897
+Progress: 257 / 37897
 
-- `2022-07-26T13:15:30Z` — **Hannah Lind**: fix: Fix organizationId null on first login for multi-tenant path
 - `2022-07-26T15:26:24Z` — **Riley Brooks**: Add environment config validation with zod behind feature flag
 - `2022-07-26T16:17:08Z` — **Diego Alvarez**: Add organization create/list API (#1219)
 - `2022-07-26T17:21:28Z` — **Theo Martin**: docs: Clarify local development bootstrap steps (#1220)
@@ -44,3 +43,4 @@ Progress: 256 / 37897
 - `2022-07-27T19:29:55Z` — **Priya Nair**: fix: Fix invite token expiry timezone bug across packages
 - `2022-07-27T20:02:55Z` — **Jonah Blake**: Cache permission sets in request context
 - `2022-07-27T20:22:29Z` — **Diego Alvarez**: Add auth login happy-path test
+- `2022-07-28T00:25:12Z` — **Diego Alvarez**: perf: Optimize organization membership lookup behind feature flag
