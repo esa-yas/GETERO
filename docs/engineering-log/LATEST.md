@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 269
-- when: 2022-07-28T09:55:33Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 270
+- when: 2022-07-28T10:15:23Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: test
-- message: Add auth login happy-path test
-- checksum: 69e1c15194887ad2211a4af13f9dfaeab35bd4c98f8c00bf42fbf7dbefd58c74
+- kind: chore
+- message: Adjust CI cache keys for node modules with better error codes
+- checksum: f6c71078237d9236c52119ed4936b42c2f3dd8b10896cd9332ba59e67e82ae8f
