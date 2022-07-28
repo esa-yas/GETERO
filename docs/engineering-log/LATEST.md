@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 279
-- when: 2022-07-28T15:09:45Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 280
+- when: 2022-07-28T15:43:27Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor auth service into modular handlers in API gateway
-- checksum: a8a6864b5b46cfc5ead55e339c942be8f81501f6b6ec1bb3add19892e3c0bd1c
+- kind: security
+- message: security: Rotate default JWT secrets in examples only
+- checksum: 2d4dd93c50a51583338ba7cb6fdb6150ae446020019bc0fbca866b47b72f4f0d
