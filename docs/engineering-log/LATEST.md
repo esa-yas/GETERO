@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 268
-- when: 2022-07-28T09:44:09Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 269
+- when: 2022-07-28T09:55:33Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix JWT expiry skew between api nodes
-- checksum: 5864573fdbd9966f56d32b139627381ba6a28f03295acbfcd33d669ca88f1632
+- kind: test
+- message: Add auth login happy-path test
+- checksum: 69e1c15194887ad2211a4af13f9dfaeab35bd4c98f8c00bf42fbf7dbefd58c74
