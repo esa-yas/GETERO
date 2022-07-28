@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 267 / 37897
+Progress: 268 / 37897
 
-- `2022-07-26T20:46:55Z` — **Jonah Blake**: feat: Add organization create/list API across packages
 - `2022-07-26T21:21:22Z` — **Theo Martin**: Fix password hash comparison timing leak path
 - `2022-07-27T00:37:46Z` — **Kai Nakamura**: Add organization isolation query tests behind feature flag
 - `2022-07-27T02:00:56Z` — **Amira Hassan**: Add RBAC middleware for protected routes for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 267 / 37897
 - `2022-07-28T08:42:13Z` — **Diego Alvarez**: Adjust CI cache keys for node modules behind feature flag
 - `2022-07-28T08:51:25Z` — **Jonah Blake**: Add structured logging with request ids for multi-tenant path
 - `2022-07-28T09:43:37Z` — **Jonah Blake**: docs: Document architecture decision for monorepo
+- `2022-07-28T09:44:09Z` — **Jonah Blake**: fix: Fix JWT expiry skew between api nodes

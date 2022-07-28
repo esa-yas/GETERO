@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 267
-- when: 2022-07-28T09:43:37Z
+- commit_index: 268
+- when: 2022-07-28T09:44:09Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Document architecture decision for monorepo
-- checksum: 51e41e3c8bc48587ba7e016353977809fa78024c15742e87cf6aeb91cd523b73
+- kind: fix
+- message: fix: Fix JWT expiry skew between api nodes
+- checksum: 5864573fdbd9966f56d32b139627381ba6a28f03295acbfcd33d669ca88f1632
