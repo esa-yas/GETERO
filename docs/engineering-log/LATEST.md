@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 280
-- when: 2022-07-28T15:43:27Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 281
+- when: 2022-07-28T15:46:36Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: security
-- message: security: Rotate default JWT secrets in examples only
-- checksum: 2d4dd93c50a51583338ba7cb6fdb6150ae446020019bc0fbca866b47b72f4f0d
+- kind: fix
+- message: Fix CORS credentials for local web origin
+- checksum: b18cc4eb3621af9f39a0bdd93eb188981108e364b3d481f463eca705c5057c57
