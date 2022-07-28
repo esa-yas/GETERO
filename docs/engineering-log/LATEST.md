@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 262
-- when: 2022-07-28T07:13:55Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 263
+- when: 2022-07-28T07:27:32Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: feat
-- message: Add structured logging with request ids across packages
-- checksum: 7bf487a276e6b9242bec31573be2b70648cc21848287ba73f36184252e8c7468
+- kind: refactor
+- message: refactor: Refactor error response envelope format
+- checksum: 3a121021a5b4e04585873bfe226a548091655f702a488a5b99e24446a7a34f29

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 262 / 37897
+Progress: 263 / 37897
 
-- `2022-07-26T18:23:08Z` — **Leo Petrov**: Add RBAC deny-path coverage in API gateway
 - `2022-07-26T19:05:04Z` — **Leo Petrov**: Add organization isolation query tests with better error codes
 - `2022-07-26T19:06:15Z` — **Priya Nair**: security: Enforce helmet security headers on API across packages
 - `2022-07-26T19:07:47Z` — **Grace Osei**: refactor: Restructure packages shared types layout (#1226)
@@ -44,3 +43,4 @@ Progress: 262 / 37897
 - `2022-07-28T05:47:42Z` — **Leo Petrov**: feat: Add audit log table and write helper
 - `2022-07-28T07:09:21Z` — **Jonah Blake**: feat: Add initial Prisma schema for organizations
 - `2022-07-28T07:13:55Z` — **Diego Alvarez**: Add structured logging with request ids across packages
+- `2022-07-28T07:27:32Z` — **Theo Martin**: refactor: Refactor error response envelope format
