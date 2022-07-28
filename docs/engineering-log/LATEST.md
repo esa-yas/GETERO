@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 283
-- when: 2022-07-28T16:43:14Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 284
+- when: 2022-07-28T17:26:36Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add structured logging with request ids for multi-tenant path
-- checksum: bec02dee8c87051e5ef5fa1a73664f83015ff2d412acb2779db0af6439ff6b78
+- kind: docs
+- message: Add ADR for JWT session strategy across packages
+- checksum: a6e6a383a7e017364bf4cce98f47e3d082736cdf664062f4f7128488cfa02e38
