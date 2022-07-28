@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 273
-- when: 2022-07-28T11:08:16Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 274
+- when: 2022-07-28T11:15:18Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: perf
-- message: Add composite index on users.email
-- checksum: 5deff994cb5d9156a3228e61b76839114ea10d39547899921c0f0059710c8ccb
+- kind: feat
+- message: Add team membership association table
+- checksum: d78871e11b8c11f7c5b2e84e2250b18b07423a39ae91d96d8cb2e1814c0a9c26

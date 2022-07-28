@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 273 / 37897
+Progress: 274 / 37897
 
-- `2022-07-27T07:22:22Z` — **Riley Brooks**: Optimize organization membership lookup for multi-tenant path
 - `2022-07-27T07:55:07Z` — **Riley Brooks**: Clarify local development bootstrap steps with better error codes
 - `2022-07-27T07:56:55Z` — **Grace Osei**: fix: Fix missing index on audit_logs.created_at in API gateway
 - `2022-07-27T08:19:21Z` — **Ava Chen**: Add Next.js app shell and routing behind feature flag
@@ -44,3 +43,4 @@ Progress: 273 / 37897
 - `2022-07-28T10:33:56Z` — **Grace Osei**: refactor: Refactor tenant middleware shared helper behind feature flag
 - `2022-07-28T11:01:38Z` — **Priya Nair**: Upgrade TypeScript toolchain behind feature flag
 - `2022-07-28T11:08:16Z` — **Leo Petrov**: Add composite index on users.email
+- `2022-07-28T11:15:18Z` — **Elena Rossi**: Add team membership association table
