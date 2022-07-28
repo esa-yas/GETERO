@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 282
-- when: 2022-07-28T15:51:35Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 283
+- when: 2022-07-28T16:43:14Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: chore
-- message: Sync .env.example with new auth vars after incident review
-- checksum: c92bae70a6556c8b739b41980717069897b259f31f1a12952ba695e8cc8b1d61
+- kind: feat
+- message: feat: Add structured logging with request ids for multi-tenant path
+- checksum: bec02dee8c87051e5ef5fa1a73664f83015ff2d412acb2779db0af6439ff6b78
