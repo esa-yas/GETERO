@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 261
-- when: 2022-07-28T07:09:21Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 262
+- when: 2022-07-28T07:13:55Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add initial Prisma schema for organizations
-- checksum: e6d6f6605fe73382624b55f156b1e0ca119133544dc169a52af53462b45c69ac
+- message: Add structured logging with request ids across packages
+- checksum: 7bf487a276e6b9242bec31573be2b70648cc21848287ba73f36184252e8c7468
