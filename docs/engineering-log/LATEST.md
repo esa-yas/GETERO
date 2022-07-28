@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 259
-- when: 2022-07-28T05:32:49Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 260
+- when: 2022-07-28T05:47:42Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: test
-- message: Add auth login happy-path test in API gateway
-- checksum: 1eacebc4291c9c4b33c32968c2d078149a666e92dafd0ee0c28a017fffa046d9
+- kind: feat
+- message: feat: Add audit log table and write helper
+- checksum: 78549fe1f126daedaf3d9d500e9c86af0bac3b2251008f89db2a7a97ae00e0fa
