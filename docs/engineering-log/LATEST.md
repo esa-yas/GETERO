@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 258
-- when: 2022-07-28T03:35:00Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 259
+- when: 2022-07-28T05:32:49Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Cache permission sets in request context with better error codes
-- checksum: 0d208f464c5e4a175a1cff5f29055458f593a458294bd2a3db2b6c02a874c206
+- kind: test
+- message: Add auth login happy-path test in API gateway
+- checksum: 1eacebc4291c9c4b33c32968c2d078149a666e92dafd0ee0c28a017fffa046d9
