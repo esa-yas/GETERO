@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 274
-- when: 2022-07-28T11:15:18Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 275
+- when: 2022-07-28T12:23:21Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
 - kind: feat
-- message: Add team membership association table
-- checksum: d78871e11b8c11f7c5b2e84e2250b18b07423a39ae91d96d8cb2e1814c0a9c26
+- message: feat: Add PostgreSQL docker compose service after incident review
+- checksum: 14f800fed5a83925933dd2c942fd08ec8df677cdb5f6cf30ae217b8ffefa0c0e
