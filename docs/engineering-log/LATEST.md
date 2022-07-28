@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 278
-- when: 2022-07-28T14:26:50Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 279
+- when: 2022-07-28T15:09:45Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Upgrade TypeScript toolchain in API gateway
-- checksum: 8f7b0a09506a8e0543adab733657d612575e3fade11c7e8acd5799c64cae0514
+- kind: refactor
+- message: refactor: Refactor auth service into modular handlers in API gateway
+- checksum: a8a6864b5b46cfc5ead55e339c942be8f81501f6b6ec1bb3add19892e3c0bd1c
