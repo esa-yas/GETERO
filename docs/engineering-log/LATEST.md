@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 260
-- when: 2022-07-28T05:47:42Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 261
+- when: 2022-07-28T07:09:21Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add audit log table and write helper
-- checksum: 78549fe1f126daedaf3d9d500e9c86af0bac3b2251008f89db2a7a97ae00e0fa
+- message: feat: Add initial Prisma schema for organizations
+- checksum: e6d6f6605fe73382624b55f156b1e0ca119133544dc169a52af53462b45c69ac
