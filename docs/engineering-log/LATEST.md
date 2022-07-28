@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 275
-- when: 2022-07-28T12:23:21Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 276
+- when: 2022-07-28T14:05:21Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add PostgreSQL docker compose service after incident review
-- checksum: 14f800fed5a83925933dd2c942fd08ec8df677cdb5f6cf30ae217b8ffefa0c0e
+- kind: fix
+- message: fix: Fix organizationId null on first login
+- checksum: ec0f585546ef3e2dbcd69a0b1cacda09cad29c7b83f6620796c979198a7baf0c
