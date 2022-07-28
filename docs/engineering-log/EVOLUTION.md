@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 285 / 37897
+Progress: 286 / 37897
 
-- `2022-07-27T14:47:23Z` — **Leo Petrov**: security: Rotate default JWT secrets in examples only (#1246)
 - `2022-07-27T15:13:04Z` — **Hannah Lind**: feat: Add department model and CRUD routes for multi-tenant path
 - `2022-07-27T16:25:05Z` — **Sofia Park**: docs: Document multi-tenancy isolation rules after incident review
 - `2022-07-27T16:38:38Z` — **Riley Brooks**: security: Add rate limiting to auth endpoints after incident review
@@ -44,3 +43,4 @@ Progress: 285 / 37897
 - `2022-07-28T16:43:14Z` — **Kai Nakamura**: feat: Add structured logging with request ids for multi-tenant path
 - `2022-07-28T17:26:36Z` — **Leo Petrov**: Add ADR for JWT session strategy across packages
 - `2022-07-28T18:19:15Z` — **Leo Petrov**: Fix missing index on audit_logs.created_at behind feature flag
+- `2022-07-28T18:56:14Z` — **Hannah Lind**: Fix session refresh race on concurrent tabs
