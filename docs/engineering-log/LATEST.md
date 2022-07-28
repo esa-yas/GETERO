@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 266
-- when: 2022-07-28T08:51:25Z
+- commit_index: 267
+- when: 2022-07-28T09:43:37Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: feat
-- message: Add structured logging with request ids for multi-tenant path
-- checksum: d98cd08f46ee5af5425e170c2e9f433d9c593d9a87e6fe4f55bc6eb808d75baf
+- kind: docs
+- message: docs: Document architecture decision for monorepo
+- checksum: 51e41e3c8bc48587ba7e016353977809fa78024c15742e87cf6aeb91cd523b73
