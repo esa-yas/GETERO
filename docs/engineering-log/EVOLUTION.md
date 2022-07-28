@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 287 / 37897
+Progress: 288 / 37897
 
-- `2022-07-27T16:25:05Z` — **Sofia Park**: docs: Document multi-tenancy isolation rules after incident review
 - `2022-07-27T16:38:38Z` — **Riley Brooks**: security: Add rate limiting to auth endpoints after incident review
 - `2022-07-27T17:02:44Z` — **Grace Osei**: fix: Fix invite token expiry timezone bug (#1250)
 - `2022-07-27T17:29:06Z` — **Marcus Webb**: Add role and permission seed data behind feature flag
@@ -44,3 +43,4 @@ Progress: 287 / 37897
 - `2022-07-28T18:19:15Z` — **Leo Petrov**: Fix missing index on audit_logs.created_at behind feature flag
 - `2022-07-28T18:56:14Z` — **Hannah Lind**: Fix session refresh race on concurrent tabs
 - `2022-07-28T19:19:51Z` — **Noah Okonkwo**: Add PostgreSQL docker compose service for multi-tenant path
+- `2022-07-28T20:42:53Z` — **Theo Martin**: fix: Fix prisma client singleton hot-reload leak behind feature flag
