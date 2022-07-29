@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 298
-- when: 2022-07-29T12:00:00Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 299
+- when: 2022-07-29T12:19:56Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: feat
-- message: Add health check endpoints for API
-- checksum: 81eb907224f6d8f37eb641ac60702724abd5c76002a0d563c4a131b2976e2e32
+- kind: docs
+- message: Add ADR for JWT session strategy in API gateway
+- checksum: 576ed153ac80880de0dddd816815b4037eae40cffe85cb104bf4968fa378214a
