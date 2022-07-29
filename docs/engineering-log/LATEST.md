@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 299
-- when: 2022-07-29T12:19:56Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 300
+- when: 2022-07-29T12:37:59Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: docs
-- message: Add ADR for JWT session strategy in API gateway
-- checksum: 576ed153ac80880de0dddd816815b4037eae40cffe85cb104bf4968fa378214a
+- kind: refactor
+- message: Refactor auth service into modular handlers (#1300)
+- checksum: ee436c1792109b5f8a9e0fbdcf542548c179ce0102ca18ad72883502bbe6611e
