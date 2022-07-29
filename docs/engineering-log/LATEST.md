@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 307
-- when: 2022-07-29T17:50:08Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 308
+- when: 2022-07-29T18:09:44Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add tenant context resolver from JWT claims (#1307)
-- checksum: 718b831376c48af2e9887b6418508cdcd0c82b5c15b13f130071223e281beb37
+- kind: security
+- message: security: Sanitize error messages in production mode across packages
+- checksum: fff5c0439d99ea19dcc14f6d0175628b813b5355cb722c6b88e30d77253019f5
