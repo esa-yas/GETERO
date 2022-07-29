@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 308
-- when: 2022-07-29T18:09:44Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 309
+- when: 2022-07-29T18:13:49Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: security
-- message: security: Sanitize error messages in production mode across packages
-- checksum: fff5c0439d99ea19dcc14f6d0175628b813b5355cb722c6b88e30d77253019f5
+- kind: perf
+- message: Add composite index on users.email
+- checksum: 38be0cd3d644f6d2fbb809fdc066d9592bceb512d8c795a80545404b8a8ae871
