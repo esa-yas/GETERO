@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 300
-- when: 2022-07-29T12:37:59Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 301
+- when: 2022-07-29T13:10:30Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor auth service into modular handlers (#1300)
-- checksum: ee436c1792109b5f8a9e0fbdcf542548c179ce0102ca18ad72883502bbe6611e
+- kind: feat
+- message: Add refresh token rotation scaffold across packages
+- checksum: 5d78e6a255e35074ca80c25c14eb3997334a4272d4451a48ba04abd1cc6177b4
