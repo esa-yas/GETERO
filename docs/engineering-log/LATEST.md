@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 289
-- when: 2022-07-28T21:43:57Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 290
+- when: 2022-07-29T00:20:38Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: test
-- message: Add unit tests for password hashing helpers after incident review
-- checksum: f8533201cfa21536bce3578bd86113d03cb7e09f5d4244f18f2c53d9c16b591a
+- kind: feat
+- message: Add tenant context resolver from JWT claims across packages
+- checksum: f3256a7939406070e5947ef1f114e6492bdc9329dd6f06246bbee0353d33fe91
