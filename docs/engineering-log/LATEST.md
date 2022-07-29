@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 297
-- when: 2022-07-29T08:55:56Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 298
+- when: 2022-07-29T12:00:00Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix invite token expiry timezone bug in API gateway
-- checksum: 6bd60e7ac9f3b38041d6f414f8bcda0db95e9c7f82404ae6cb408eeed0dcac51
+- kind: feat
+- message: Add health check endpoints for API
+- checksum: 81eb907224f6d8f37eb641ac60702724abd5c76002a0d563c4a131b2976e2e32
