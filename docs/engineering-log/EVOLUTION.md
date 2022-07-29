@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 291 / 37897
+Progress: 292 / 37897
 
-- `2022-07-27T18:07:34Z` — **Amira Hassan**: Add organization isolation query tests
 - `2022-07-27T18:07:49Z` — **Sofia Park**: Add unit tests for password hashing helpers behind feature flag
 - `2022-07-27T19:29:55Z` — **Priya Nair**: fix: Fix invite token expiry timezone bug across packages
 - `2022-07-27T20:02:55Z` — **Jonah Blake**: Cache permission sets in request context
@@ -44,3 +43,4 @@ Progress: 291 / 37897
 - `2022-07-28T21:43:57Z` — **Noah Okonkwo**: Add unit tests for password hashing helpers after incident review
 - `2022-07-29T00:20:38Z` — **Amira Hassan**: Add tenant context resolver from JWT claims across packages
 - `2022-07-29T02:42:25Z` — **Jonah Blake**: fix: Fix prisma client singleton hot-reload leak
+- `2022-07-29T03:39:11Z` — **Jonah Blake**: fix: Fix prisma client singleton hot-reload leak across packages
