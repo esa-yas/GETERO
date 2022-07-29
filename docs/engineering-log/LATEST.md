@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 293
-- when: 2022-07-29T04:37:24Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 294
+- when: 2022-07-29T06:41:15Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: security
-- message: security: Add rate limiting to auth endpoints (#1293)
-- checksum: e22feb115d6c69e257a471b48dba5dd27fe199d53b668946b88bbcdec45c013b
+- kind: fix
+- message: Fix missing index on audit_logs.created_at with better error codes
+- checksum: 2e3f8897130ad9ada176e377d6d0d5446ba6245e23167048016677b4b0f3a4b1
