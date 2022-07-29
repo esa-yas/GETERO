@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 310
-- when: 2022-07-29T18:19:50Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 311
+- when: 2022-07-29T18:39:45Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: security
-- message: Sanitize error messages in production mode
-- checksum: aa341a6d1284e71c7bad5aeb2fa66628de4d6024c839d7565f8ce6ea65a92a5b
+- kind: refactor
+- message: refactor: Extract pagination utility for list endpoints
+- checksum: 35c0cacc535923c654f0d021f765d5d8ccb0750f776eb73ec278bfdd1938de21
