@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 301
-- when: 2022-07-29T13:10:30Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 302
+- when: 2022-07-29T14:24:51Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: feat
-- message: Add refresh token rotation scaffold across packages
-- checksum: 5d78e6a255e35074ca80c25c14eb3997334a4272d4451a48ba04abd1cc6177b4
+- kind: perf
+- message: Reduce N+1 on team member listing
+- checksum: 0766dd0febf35ea8dcc234189f5f4710798b0ec7f9ded9071c18d8d49ba13c30
