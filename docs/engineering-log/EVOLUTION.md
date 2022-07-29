@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 315 / 37897
+Progress: 316 / 37897
 
-- `2022-07-28T14:05:21Z` — **Grace Osei**: fix: Fix organizationId null on first login
 - `2022-07-28T14:13:39Z` — **Theo Martin**: feat: Add login page and auth form validation behind feature flag
 - `2022-07-28T14:26:50Z` — **Sofia Park**: chore: Upgrade TypeScript toolchain in API gateway
 - `2022-07-28T15:09:45Z` — **Noah Okonkwo**: refactor: Refactor auth service into modular handlers in API gateway
@@ -44,3 +43,4 @@ Progress: 315 / 37897
 - `2022-07-29T18:43:42Z` — **Sofia Park**: test: Add RBAC deny-path coverage behind feature flag
 - `2022-07-29T19:34:26Z` — **Marcus Webb**: perf: Cache permission sets in request context behind feature flag
 - `2022-07-29T20:42:29Z` — **Marcus Webb**: refactor: Refactor tenant middleware shared helper after incident review
+- `2022-07-29T22:25:26Z` — **Marcus Webb**: Harden password policy validation for multi-tenant path
