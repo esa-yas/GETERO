@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 313
-- when: 2022-07-29T18:43:42Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 314
+- when: 2022-07-29T19:34:26Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add RBAC deny-path coverage behind feature flag
-- checksum: 072916c6fb751e3af7d671287baf0ee1ee3e3c781f3ae0ea9fd07894f4c53f8f
+- kind: perf
+- message: perf: Cache permission sets in request context behind feature flag
+- checksum: f0e765a1aba846b8cc70759405db386f9266dbf0bfc65c8380075a8e6a2762c3

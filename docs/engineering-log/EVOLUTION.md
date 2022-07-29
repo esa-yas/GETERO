@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 313 / 37897
+Progress: 314 / 37897
 
-- `2022-07-28T11:15:18Z` — **Elena Rossi**: Add team membership association table
 - `2022-07-28T12:23:21Z` — **Amira Hassan**: feat: Add PostgreSQL docker compose service after incident review
 - `2022-07-28T14:05:21Z` — **Grace Osei**: fix: Fix organizationId null on first login
 - `2022-07-28T14:13:39Z` — **Theo Martin**: feat: Add login page and auth form validation behind feature flag
@@ -44,3 +43,4 @@ Progress: 313 / 37897
 - `2022-07-29T18:39:45Z` — **Sofia Park**: refactor: Extract pagination utility for list endpoints
 - `2022-07-29T18:43:42Z` — **Marcus Webb**: Refactor auth service into modular handlers after incident review
 - `2022-07-29T18:43:42Z` — **Sofia Park**: test: Add RBAC deny-path coverage behind feature flag
+- `2022-07-29T19:34:26Z` — **Marcus Webb**: perf: Cache permission sets in request context behind feature flag
