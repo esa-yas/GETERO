@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 311
-- when: 2022-07-29T18:39:45Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 312
+- when: 2022-07-29T18:43:42Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
 - kind: refactor
-- message: refactor: Extract pagination utility for list endpoints
-- checksum: 35c0cacc535923c654f0d021f765d5d8ccb0750f776eb73ec278bfdd1938de21
+- message: Refactor auth service into modular handlers after incident review
+- checksum: bf6c27411d15cfe4b574cab4fdce0c6a6c45a1ec084ace89dbb42318d04a00d1
