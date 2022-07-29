@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 296 / 37897
+Progress: 297 / 37897
 
-- `2022-07-28T00:25:12Z` — **Diego Alvarez**: perf: Optimize organization membership lookup behind feature flag
 - `2022-07-28T03:35:00Z` — **Jonah Blake**: perf: Cache permission sets in request context with better error codes
 - `2022-07-28T05:32:49Z` — **Diego Alvarez**: Add auth login happy-path test in API gateway
 - `2022-07-28T05:47:42Z` — **Leo Petrov**: feat: Add audit log table and write helper
@@ -44,3 +43,4 @@ Progress: 296 / 37897
 - `2022-07-29T06:41:15Z` — **Riley Brooks**: Fix missing index on audit_logs.created_at with better error codes
 - `2022-07-29T06:46:54Z` — **Diego Alvarez**: Add team membership association table after incident review
 - `2022-07-29T08:12:03Z` — **Noah Okonkwo**: test: Add RBAC deny-path coverage
+- `2022-07-29T08:55:56Z` — **Ava Chen**: Fix invite token expiry timezone bug in API gateway
