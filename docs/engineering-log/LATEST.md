@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 306
-- when: 2022-07-29T17:48:40Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 307
+- when: 2022-07-29T17:50:08Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Update contributing guidelines for API modules
-- checksum: 5fa32abfe61c0d34d3c1c2399398b2cd375665006b80f56f0c3bf80c4000c05f
+- kind: feat
+- message: feat: Add tenant context resolver from JWT claims (#1307)
+- checksum: 718b831376c48af2e9887b6418508cdcd0c82b5c15b13f130071223e281beb37
