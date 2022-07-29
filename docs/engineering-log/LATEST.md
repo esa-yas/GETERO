@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 305
-- when: 2022-07-29T15:35:08Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 306
+- when: 2022-07-29T17:48:40Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: test
-- message: Add integration test for health endpoints
-- checksum: ef2bb133f1c2c13c7948995ada29e264fcf5cda922920e7c6b305f6485288e54
+- kind: docs
+- message: docs: Update contributing guidelines for API modules
+- checksum: 5fa32abfe61c0d34d3c1c2399398b2cd375665006b80f56f0c3bf80c4000c05f
