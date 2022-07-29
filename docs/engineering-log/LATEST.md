@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 295
-- when: 2022-07-29T06:46:54Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 296
+- when: 2022-07-29T08:12:03Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: feat
-- message: Add team membership association table after incident review
-- checksum: dc9af596c22f87a54be5ad0cfcafb707e8e28a48a0bb9231aaafb4dda058b10a
+- kind: test
+- message: test: Add RBAC deny-path coverage
+- checksum: 431ae5ff86d299afa50925c1ce3aaa2bf0a8d8481c5660eff6c34aabd86e0263
