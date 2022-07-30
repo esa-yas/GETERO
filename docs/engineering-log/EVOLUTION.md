@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 317 / 37897
+Progress: 318 / 37897
 
-- `2022-07-28T14:26:50Z` — **Sofia Park**: chore: Upgrade TypeScript toolchain in API gateway
 - `2022-07-28T15:09:45Z` — **Noah Okonkwo**: refactor: Refactor auth service into modular handlers in API gateway
 - `2022-07-28T15:43:27Z` — **Elena Rossi**: security: Rotate default JWT secrets in examples only
 - `2022-07-28T15:46:36Z` — **Jonah Blake**: Fix CORS credentials for local web origin
@@ -44,3 +43,4 @@ Progress: 317 / 37897
 - `2022-07-29T20:42:29Z` — **Marcus Webb**: refactor: Refactor tenant middleware shared helper after incident review
 - `2022-07-29T22:25:26Z` — **Marcus Webb**: Harden password policy validation for multi-tenant path
 - `2022-07-30T09:31:08Z` — **Elena Rossi**: refactor: Refactor tenant middleware shared helper behind feature flag
+- `2022-07-30T12:04:12Z` — **Elena Rossi**: security: Add rate limiting to auth endpoints behind feature flag
