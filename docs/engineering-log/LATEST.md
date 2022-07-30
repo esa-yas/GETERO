@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 321
-- when: 2022-07-30T13:39:54Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 322
+- when: 2022-07-30T14:30:21Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Optimize organization membership lookup across packages
-- checksum: 026baeafa8241bd4d464593763a9306be9ae9a919c0692963b318ffe2b98c5d5
+- kind: test
+- message: test: Add integration test for health endpoints in API gateway
+- checksum: e9760abae3848a066dbd302240704c4bd9b62fca9178ae54051e451946a01218
