@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 325
-- when: 2022-07-30T16:21:30Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 326
+- when: 2022-07-30T16:32:11Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: perf
-- message: Add composite index on users.email behind feature flag
-- checksum: 1e9eaf84a4934efbcebfe87ec88c3eabfa523d21bb7bf14277bccdd851c3a6ad
+- kind: chore
+- message: Adjust CI cache keys for node modules
+- checksum: 00016a3b566dca585e1e9de8773ea34164bb3231ff60a8fe8584b2b96f54bb33
