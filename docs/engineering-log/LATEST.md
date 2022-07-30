@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 329
-- when: 2022-07-30T19:12:25Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 330
+- when: 2022-07-30T20:43:28Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: refactor
-- message: Simplify organization repository queries
-- checksum: 06bfad62127632707dfb298f3878dfe641b864aca1ed395bf98679f34639e485
+- kind: security
+- message: security: Add rate limiting to auth endpoints
+- checksum: dfa79e3c800dcc952c3e25ffe176241802902dbf850d0116d889dd00fa13f23c

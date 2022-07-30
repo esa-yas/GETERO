@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 329 / 37897
+Progress: 330 / 37897
 
-- `2022-07-29T00:20:38Z` — **Amira Hassan**: Add tenant context resolver from JWT claims across packages
 - `2022-07-29T02:42:25Z` — **Jonah Blake**: fix: Fix prisma client singleton hot-reload leak
 - `2022-07-29T03:39:11Z` — **Jonah Blake**: fix: Fix prisma client singleton hot-reload leak across packages
 - `2022-07-29T04:37:24Z` — **Ava Chen**: security: Add rate limiting to auth endpoints (#1293)
@@ -44,3 +43,4 @@ Progress: 329 / 37897
 - `2022-07-30T17:44:43Z` — **Noah Okonkwo**: Add role and permission seed data
 - `2022-07-30T17:50:54Z` — **Theo Martin**: fix: Fix session refresh race on concurrent tabs across packages
 - `2022-07-30T19:12:25Z` — **Theo Martin**: Simplify organization repository queries
+- `2022-07-30T20:43:28Z` — **Riley Brooks**: security: Add rate limiting to auth endpoints
