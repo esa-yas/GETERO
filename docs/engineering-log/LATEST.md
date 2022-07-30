@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 327
-- when: 2022-07-30T17:44:43Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 328
+- when: 2022-07-30T17:50:54Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: feat
-- message: Add role and permission seed data
-- checksum: 3b5bae0f08bf59b2f1198db114d163a705828e903b9320d5c02f212665185219
+- kind: fix
+- message: fix: Fix session refresh race on concurrent tabs across packages
+- checksum: 4fa2588ceef32a1b675e395b94cac8abe10d9187f131f1cc1e0ee287dc643085

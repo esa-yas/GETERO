@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 327 / 37897
+Progress: 328 / 37897
 
-- `2022-07-28T20:42:53Z` — **Theo Martin**: fix: Fix prisma client singleton hot-reload leak behind feature flag
 - `2022-07-28T21:43:57Z` — **Noah Okonkwo**: Add unit tests for password hashing helpers after incident review
 - `2022-07-29T00:20:38Z` — **Amira Hassan**: Add tenant context resolver from JWT claims across packages
 - `2022-07-29T02:42:25Z` — **Jonah Blake**: fix: Fix prisma client singleton hot-reload leak
@@ -44,3 +43,4 @@ Progress: 327 / 37897
 - `2022-07-30T16:21:30Z` — **Leo Petrov**: Add composite index on users.email behind feature flag
 - `2022-07-30T16:32:11Z` — **Noah Okonkwo**: Adjust CI cache keys for node modules
 - `2022-07-30T17:44:43Z` — **Noah Okonkwo**: Add role and permission seed data
+- `2022-07-30T17:50:54Z` — **Theo Martin**: fix: Fix session refresh race on concurrent tabs across packages
