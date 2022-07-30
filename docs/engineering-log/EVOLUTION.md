@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 323 / 37897
+Progress: 324 / 37897
 
-- `2022-07-28T17:26:36Z` — **Leo Petrov**: Add ADR for JWT session strategy across packages
 - `2022-07-28T18:19:15Z` — **Leo Petrov**: Fix missing index on audit_logs.created_at behind feature flag
 - `2022-07-28T18:56:14Z` — **Hannah Lind**: Fix session refresh race on concurrent tabs
 - `2022-07-28T19:19:51Z` — **Noah Okonkwo**: Add PostgreSQL docker compose service for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 323 / 37897
 - `2022-07-30T13:39:54Z` — **Jonah Blake**: perf: Optimize organization membership lookup across packages
 - `2022-07-30T14:30:21Z` — **Sofia Park**: test: Add integration test for health endpoints in API gateway
 - `2022-07-30T14:33:41Z` — **Riley Brooks**: Fix prisma client singleton hot-reload leak for multi-tenant path
+- `2022-07-30T16:20:11Z` — **Marcus Webb**: chore: Sync .env.example with new auth vars behind feature flag
