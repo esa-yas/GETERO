@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 319 / 37897
+Progress: 320 / 37897
 
-- `2022-07-28T15:43:27Z` — **Elena Rossi**: security: Rotate default JWT secrets in examples only
 - `2022-07-28T15:46:36Z` — **Jonah Blake**: Fix CORS credentials for local web origin
 - `2022-07-28T15:51:35Z` — **Marcus Webb**: Sync .env.example with new auth vars after incident review
 - `2022-07-28T16:43:14Z` — **Kai Nakamura**: feat: Add structured logging with request ids for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 319 / 37897
 - `2022-07-30T09:31:08Z` — **Elena Rossi**: refactor: Refactor tenant middleware shared helper behind feature flag
 - `2022-07-30T12:04:12Z` — **Elena Rossi**: security: Add rate limiting to auth endpoints behind feature flag
 - `2022-07-30T12:35:46Z` — **Sofia Park**: feat: Add activity tracking event emitter
+- `2022-07-30T13:33:36Z` — **Marcus Webb**: security: Add rate limiting to auth endpoints in API gateway
