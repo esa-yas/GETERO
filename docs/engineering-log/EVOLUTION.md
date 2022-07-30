@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 324 / 37897
+Progress: 325 / 37897
 
-- `2022-07-28T18:19:15Z` — **Leo Petrov**: Fix missing index on audit_logs.created_at behind feature flag
 - `2022-07-28T18:56:14Z` — **Hannah Lind**: Fix session refresh race on concurrent tabs
 - `2022-07-28T19:19:51Z` — **Noah Okonkwo**: Add PostgreSQL docker compose service for multi-tenant path
 - `2022-07-28T20:42:53Z` — **Theo Martin**: fix: Fix prisma client singleton hot-reload leak behind feature flag
@@ -44,3 +43,4 @@ Progress: 324 / 37897
 - `2022-07-30T14:30:21Z` — **Sofia Park**: test: Add integration test for health endpoints in API gateway
 - `2022-07-30T14:33:41Z` — **Riley Brooks**: Fix prisma client singleton hot-reload leak for multi-tenant path
 - `2022-07-30T16:20:11Z` — **Marcus Webb**: chore: Sync .env.example with new auth vars behind feature flag
+- `2022-07-30T16:21:30Z` — **Leo Petrov**: Add composite index on users.email behind feature flag
