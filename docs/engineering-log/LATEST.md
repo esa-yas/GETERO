@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 336
-- when: 2022-07-31T08:59:16Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 337
+- when: 2022-07-31T09:56:24Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: test
-- message: Add auth login happy-path test in API gateway
-- checksum: f76339d2f8ce6255d2014ef9efcd04e3fa877778c37c213d6b4d09f85d381065
+- kind: fix
+- message: fix: Fix CORS credentials for local web origin behind feature flag
+- checksum: 95310df44bdd668be9965304521564569555e448fb9cf59994ed9245d298e504
