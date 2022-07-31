@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 347 / 37897
+Progress: 348 / 37897
 
-- `2022-07-29T18:09:44Z` — **Leo Petrov**: security: Sanitize error messages in production mode across packages
 - `2022-07-29T18:13:49Z` — **Diego Alvarez**: Add composite index on users.email
 - `2022-07-29T18:19:50Z` — **Ava Chen**: Sanitize error messages in production mode
 - `2022-07-29T18:39:45Z` — **Sofia Park**: refactor: Extract pagination utility for list endpoints
@@ -44,3 +43,4 @@ Progress: 347 / 37897
 - `2022-07-31T19:09:38Z` — **Hannah Lind**: fix: Fix missing index on audit_logs.created_at
 - `2022-07-31T19:26:33Z` — **Leo Petrov**: refactor: Simplify organization repository queries with better error codes
 - `2022-07-31T20:52:38Z` — **Leo Petrov**: Sanitize error messages in production mode in API gateway
+- `2022-07-31T20:54:42Z` — **Jonah Blake**: Fix unique email constraint across tenants in API gateway

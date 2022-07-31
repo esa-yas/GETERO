@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 347
-- when: 2022-07-31T20:52:38Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 348
+- when: 2022-07-31T20:54:42Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: security
-- message: Sanitize error messages in production mode in API gateway
-- checksum: fe971d88fcfbe0fefad36b6c5cb99d229d5e9d98dd54e38316e6523bd3e0516d
+- kind: fix
+- message: Fix unique email constraint across tenants in API gateway
+- checksum: e127f466eaf8d534c58ff7f33ef908a3d13f7bea8919ba0f35e7463abdff8560
