@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 339 / 37897
+Progress: 340 / 37897
 
-- `2022-07-29T12:37:59Z` — **Marcus Webb**: Refactor auth service into modular handlers (#1300)
 - `2022-07-29T13:10:30Z` — **Jonah Blake**: Add refresh token rotation scaffold across packages
 - `2022-07-29T14:24:51Z` — **Diego Alvarez**: Reduce N+1 on team member listing
 - `2022-07-29T15:08:53Z` — **Sofia Park**: chore: Add prettier and editorconfig defaults
@@ -44,3 +43,4 @@ Progress: 339 / 37897
 - `2022-07-31T09:56:24Z` — **Diego Alvarez**: fix: Fix CORS credentials for local web origin behind feature flag
 - `2022-07-31T10:05:15Z` — **Sofia Park**: Add user authentication registration endpoint for multi-tenant path
 - `2022-07-31T15:15:49Z` — **Jonah Blake**: Add environment config validation with zod
+- `2022-07-31T15:42:30Z` — **Jonah Blake**: fix: Fix department soft-delete filtering
