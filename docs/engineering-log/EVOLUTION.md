@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 346 / 37897
+Progress: 347 / 37897
 
-- `2022-07-29T17:50:08Z` — **Grace Osei**: feat: Add tenant context resolver from JWT claims (#1307)
 - `2022-07-29T18:09:44Z` — **Leo Petrov**: security: Sanitize error messages in production mode across packages
 - `2022-07-29T18:13:49Z` — **Diego Alvarez**: Add composite index on users.email
 - `2022-07-29T18:19:50Z` — **Ava Chen**: Sanitize error messages in production mode
@@ -44,3 +43,4 @@ Progress: 346 / 37897
 - `2022-07-31T17:47:49Z` — **Hannah Lind**: Refactor error response envelope format for multi-tenant path
 - `2022-07-31T19:09:38Z` — **Hannah Lind**: fix: Fix missing index on audit_logs.created_at
 - `2022-07-31T19:26:33Z` — **Leo Petrov**: refactor: Simplify organization repository queries with better error codes
+- `2022-07-31T20:52:38Z` — **Leo Petrov**: Sanitize error messages in production mode in API gateway

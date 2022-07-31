@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 346
-- when: 2022-07-31T19:26:33Z
+- commit_index: 347
+- when: 2022-07-31T20:52:38Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Simplify organization repository queries with better error codes
-- checksum: 3648a76056515ad0283d2c241d5f4f811509ae44d74f3232d704a73b8dde739f
+- kind: security
+- message: Sanitize error messages in production mode in API gateway
+- checksum: fe971d88fcfbe0fefad36b6c5cb99d229d5e9d98dd54e38316e6523bd3e0516d
