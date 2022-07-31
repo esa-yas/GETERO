@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 331
-- when: 2022-07-30T22:51:10Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 332
+- when: 2022-07-31T04:36:32Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Cache permission sets in request context
-- checksum: d43f92d7341c4bba27502bc2843605e5c8692b80f6d9f8b0308c4740a9cd01bf
+- kind: test
+- message: test: Add integration test for health endpoints
+- checksum: 01508d2ca2e84ac7f66b049f2e09b4cdfdbaebca8fe5894c5555fecbc07843b7
