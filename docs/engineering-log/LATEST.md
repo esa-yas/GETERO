@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 341
-- when: 2022-07-31T16:11:26Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 342
+- when: 2022-07-31T16:18:50Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: refactor
-- message: Restructure packages shared types layout behind feature flag
-- checksum: 611638f3bfcd9f480730aef37339cd1ec521dbc8c26a2772e8faf53eaa46ee22
+- kind: feat
+- message: feat: Add role and permission seed data
+- checksum: ae7af5ebef7ab90931c5a7811567ede5c9631015fbb0c7ca8ada13fe21b1e074
