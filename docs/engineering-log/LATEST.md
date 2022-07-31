@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 338
-- when: 2022-07-31T10:05:15Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 339
+- when: 2022-07-31T15:15:49Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
 - kind: feat
-- message: Add user authentication registration endpoint for multi-tenant path
-- checksum: c76e405aa77b2d27672de4fe1b7a4f8fcf467886d2fa6580e2f8d285fd41c05f
+- message: Add environment config validation with zod
+- checksum: a0c5203a49c0e1fd8f96370f302752debd0d5e4e8c54acb52656a94e31fd80e8
