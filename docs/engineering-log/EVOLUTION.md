@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 343 / 37897
+Progress: 344 / 37897
 
-- `2022-07-29T15:30:52Z` — **Sofia Park**: feat: Add organization create/list API (#1304)
 - `2022-07-29T15:35:08Z` — **Priya Nair**: Add integration test for health endpoints
 - `2022-07-29T17:48:40Z` — **Marcus Webb**: docs: Update contributing guidelines for API modules
 - `2022-07-29T17:50:08Z` — **Grace Osei**: feat: Add tenant context resolver from JWT claims (#1307)
@@ -44,3 +43,4 @@ Progress: 343 / 37897
 - `2022-07-31T16:11:26Z` — **Leo Petrov**: Restructure packages shared types layout behind feature flag
 - `2022-07-31T16:18:50Z` — **Diego Alvarez**: feat: Add role and permission seed data
 - `2022-07-31T16:56:11Z` — **Diego Alvarez**: Clarify local development bootstrap steps
+- `2022-07-31T17:47:49Z` — **Hannah Lind**: Refactor error response envelope format for multi-tenant path

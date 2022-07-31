@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 343
-- when: 2022-07-31T16:56:11Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 344
+- when: 2022-07-31T17:47:49Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: docs
-- message: Clarify local development bootstrap steps
-- checksum: 22ed22d258b1707831b7f3efc535e43c54c3d687f540219d31f4f34bcebcd67d
+- kind: refactor
+- message: Refactor error response envelope format for multi-tenant path
+- checksum: 97a3b704958b1fb80b753bb5e28473d33be858b38434c8393a6ce7072007bdf4
