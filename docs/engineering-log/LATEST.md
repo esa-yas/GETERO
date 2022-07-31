@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 345
-- when: 2022-07-31T19:09:38Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 346
+- when: 2022-07-31T19:26:33Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix missing index on audit_logs.created_at
-- checksum: 6e6afe626edb43800865a58d74d3c39c58f04b4156de58dd2f353fd0f95a7029
+- kind: refactor
+- message: refactor: Simplify organization repository queries with better error codes
+- checksum: 3648a76056515ad0283d2c241d5f4f811509ae44d74f3232d704a73b8dde739f
