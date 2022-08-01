@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 362 / 37897
+Progress: 363 / 37897
 
-- `2022-07-30T14:33:41Z` — **Riley Brooks**: Fix prisma client singleton hot-reload leak for multi-tenant path
 - `2022-07-30T16:20:11Z` — **Marcus Webb**: chore: Sync .env.example with new auth vars behind feature flag
 - `2022-07-30T16:21:30Z` — **Leo Petrov**: Add composite index on users.email behind feature flag
 - `2022-07-30T16:32:11Z` — **Noah Okonkwo**: Adjust CI cache keys for node modules
@@ -44,3 +43,4 @@ Progress: 362 / 37897
 - `2022-08-01T12:44:41Z` — **Priya Nair**: perf: Add composite index on users.email
 - `2022-08-01T12:50:11Z` — **Noah Okonkwo**: docs: Document architecture decision for monorepo across packages
 - `2022-08-01T13:37:20Z` — **Diego Alvarez**: Fix session refresh race on concurrent tabs across packages
+- `2022-08-01T14:23:53Z` — **Diego Alvarez**: Fix password hash comparison timing leak path
