@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 368
-- when: 2022-08-01T16:04:46Z
+- commit_index: 369
+- when: 2022-08-01T16:34:10Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Sync .env.example with new auth vars
-- checksum: beb56f26b12e78fc1bc7577af5206e8a94d17e1f2d7eb0fb83e9d5f3faf676d5
+- kind: fix
+- message: fix: Fix invite token expiry timezone bug in API gateway
+- checksum: 364008a1ade4dfcf66a917bbbbb5befef3359085b442aaaa4192963e67a0256d
