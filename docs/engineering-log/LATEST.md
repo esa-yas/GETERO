@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 350
-- when: 2022-08-01T03:38:50Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 351
+- when: 2022-08-01T04:13:47Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: test
-- message: Add RBAC deny-path coverage behind feature flag
-- checksum: 05855dc47def614f4dfb5b92a55d9e0972f2d3a558ae1250a34a53e137bac803
+- kind: chore
+- message: Upgrade TypeScript toolchain in API gateway
+- checksum: 09c9ace00d688de67582efdbec22fb22e6c98ec278c1073a2f5e5ecc5792c7ff
