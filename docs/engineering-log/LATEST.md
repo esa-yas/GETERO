@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 372
-- when: 2022-08-01T17:59:13Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 373
+- when: 2022-08-01T18:04:32Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add monorepo workspace bootstrap
-- checksum: 0dcc7baa2a8c83fb0ed2b67c5563926f53641cb07f7e1a700e3f873896acfe00
+- message: feat: Add monorepo workspace bootstrap with better error codes
+- checksum: 752cb32585352edbb9d090c7a831b6c1f91e60cd21e7769972cc8e6347d6328e
