@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 380
-- when: 2022-08-01T20:57:39Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 381
+- when: 2022-08-01T22:25:28Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: docs
-- message: Document architecture decision for monorepo
-- checksum: 7cb9f2e3826d00beadf3a38af1c6421c167ed713bf29c8718b6a78d5c2ad4766
+- kind: feat
+- message: feat: Add user authentication registration endpoint after incident review
+- checksum: cd8a234f743ea3e8f0d26ef6788f66daf568e948bcae9568b88dad5553cf0d8f
