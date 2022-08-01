@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 353
-- when: 2022-08-01T08:20:59Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 354
+- when: 2022-08-01T10:11:13Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add structured logging with request ids after incident review
-- checksum: 0f84e0361123ca3f05ebd0fa854c60b06c2ddf16d0477cad53b4020dc1d60117
+- message: Add tenant context resolver from JWT claims with better error codes
+- checksum: 3a5f76c7644a2cff2b1f8af391faa81b0379c2a703ec8334f70487307265d741
