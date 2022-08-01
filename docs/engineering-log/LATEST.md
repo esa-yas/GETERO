@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 364
-- when: 2022-08-01T14:24:21Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 365
+- when: 2022-08-01T14:32:24Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Pin pnpm workspace package versions (#1364)
-- checksum: fbcd60cdf9afb3094011ef598c672d85c77c0e9760d0eb8f9f7b5cb74c33d298
+- kind: docs
+- message: Clarify local development bootstrap steps in API gateway
+- checksum: 62723d224ca803ab2c1b1e33a5b601419d00c63f6dfc28bb691ed3bc412b6adc

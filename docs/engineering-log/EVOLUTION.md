@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 364 / 37897
+Progress: 365 / 37897
 
-- `2022-07-30T16:21:30Z` — **Leo Petrov**: Add composite index on users.email behind feature flag
 - `2022-07-30T16:32:11Z` — **Noah Okonkwo**: Adjust CI cache keys for node modules
 - `2022-07-30T17:44:43Z` — **Noah Okonkwo**: Add role and permission seed data
 - `2022-07-30T17:50:54Z` — **Theo Martin**: fix: Fix session refresh race on concurrent tabs across packages
@@ -44,3 +43,4 @@ Progress: 364 / 37897
 - `2022-08-01T13:37:20Z` — **Diego Alvarez**: Fix session refresh race on concurrent tabs across packages
 - `2022-08-01T14:23:53Z` — **Diego Alvarez**: Fix password hash comparison timing leak path
 - `2022-08-01T14:24:21Z` — **Hannah Lind**: chore: Pin pnpm workspace package versions (#1364)
+- `2022-08-01T14:32:24Z` — **Amira Hassan**: Clarify local development bootstrap steps in API gateway
