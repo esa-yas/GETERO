@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 354
-- when: 2022-08-01T10:11:13Z
+- commit_index: 355
+- when: 2022-08-01T10:11:47Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: feat
-- message: Add tenant context resolver from JWT claims with better error codes
-- checksum: 3a5f76c7644a2cff2b1f8af391faa81b0379c2a703ec8334f70487307265d741
+- kind: security
+- message: security: Add rate limiting to auth endpoints in API gateway
+- checksum: 5ed4f39c38d5b3fc1de3b55427424db0d32e8a8271f25f0f1358a1482e4e36e5

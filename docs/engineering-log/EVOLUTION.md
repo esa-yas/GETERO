@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 354 / 37897
+Progress: 355 / 37897
 
-- `2022-07-29T20:42:29Z` — **Marcus Webb**: refactor: Refactor tenant middleware shared helper after incident review
 - `2022-07-29T22:25:26Z` — **Marcus Webb**: Harden password policy validation for multi-tenant path
 - `2022-07-30T09:31:08Z` — **Elena Rossi**: refactor: Refactor tenant middleware shared helper behind feature flag
 - `2022-07-30T12:04:12Z` — **Elena Rossi**: security: Add rate limiting to auth endpoints behind feature flag
@@ -44,3 +43,4 @@ Progress: 354 / 37897
 - `2022-08-01T04:47:18Z` — **Leo Petrov**: Add initial Prisma schema for organizations
 - `2022-08-01T08:20:59Z` — **Leo Petrov**: feat: Add structured logging with request ids after incident review
 - `2022-08-01T10:11:13Z` — **Hannah Lind**: Add tenant context resolver from JWT claims with better error codes
+- `2022-08-01T10:11:47Z` — **Hannah Lind**: security: Add rate limiting to auth endpoints in API gateway
