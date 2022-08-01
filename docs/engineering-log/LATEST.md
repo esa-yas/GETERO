@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 360
-- when: 2022-08-01T12:44:41Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 361
+- when: 2022-08-01T12:50:11Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Add composite index on users.email
-- checksum: eaa50b9d59c229001cda74e9165fe49ee2aac964f4d82394592940a1ebeca1f5
+- kind: docs
+- message: docs: Document architecture decision for monorepo across packages
+- checksum: fd96282b45c16427b600656503fdbfd28bfcad48cc922534935418503f3f5f69
