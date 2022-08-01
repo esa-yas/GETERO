@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 375
-- when: 2022-08-01T18:32:44Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 376
+- when: 2022-08-01T19:46:23Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor error response envelope format after incident review
-- checksum: a91db786bfb0f375a59c5d55f6264d09b113c274a72aee37e11995969cf5fb34
+- kind: fix
+- message: fix: Fix invite token expiry timezone bug for multi-tenant path
+- checksum: d136d7cf488c1e3070062febfd5558f193872e27bab89fcf8243c873fd74045f
