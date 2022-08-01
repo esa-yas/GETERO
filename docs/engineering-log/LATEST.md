@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 376
-- when: 2022-08-01T19:46:23Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 377
+- when: 2022-08-01T19:51:24Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix invite token expiry timezone bug for multi-tenant path
-- checksum: d136d7cf488c1e3070062febfd5558f193872e27bab89fcf8243c873fd74045f
+- kind: feat
+- message: feat: Add activity tracking event emitter in API gateway
+- checksum: bc89e70b7857fd5b6b7e6c718b80f9176786065bc6147e3e673d0f5e43c8c9d5
