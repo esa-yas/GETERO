@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 365
-- when: 2022-08-01T14:32:24Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 366
+- when: 2022-08-01T15:05:42Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: docs
-- message: Clarify local development bootstrap steps in API gateway
-- checksum: 62723d224ca803ab2c1b1e33a5b601419d00c63f6dfc28bb691ed3bc412b6adc
+- kind: security
+- message: Enforce helmet security headers on API
+- checksum: 5737d6438f914d41e85715915127f78f05568a82cf3b6e2290d646756c6dce3d
