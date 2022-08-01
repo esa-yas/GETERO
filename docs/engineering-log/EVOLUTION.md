@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 367 / 37897
+Progress: 368 / 37897
 
-- `2022-07-30T17:50:54Z` — **Theo Martin**: fix: Fix session refresh race on concurrent tabs across packages
 - `2022-07-30T19:12:25Z` — **Theo Martin**: Simplify organization repository queries
 - `2022-07-30T20:43:28Z` — **Riley Brooks**: security: Add rate limiting to auth endpoints
 - `2022-07-30T22:51:10Z` — **Grace Osei**: perf: Cache permission sets in request context
@@ -44,3 +43,4 @@ Progress: 367 / 37897
 - `2022-08-01T14:32:24Z` — **Amira Hassan**: Clarify local development bootstrap steps in API gateway
 - `2022-08-01T15:05:42Z` — **Marcus Webb**: Enforce helmet security headers on API
 - `2022-08-01T15:16:53Z` — **Marcus Webb**: Add auth login happy-path test with better error codes
+- `2022-08-01T16:04:46Z` — **Marcus Webb**: chore: Sync .env.example with new auth vars
