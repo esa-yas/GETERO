@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 361
-- when: 2022-08-01T12:50:11Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 362
+- when: 2022-08-01T13:37:20Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Document architecture decision for monorepo across packages
-- checksum: fd96282b45c16427b600656503fdbfd28bfcad48cc922534935418503f3f5f69
+- kind: fix
+- message: Fix session refresh race on concurrent tabs across packages
+- checksum: b100c5ec6b70115a6968981940bd4c54dd1b517da6213d170af4c6f25c461973
