@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 351
-- when: 2022-08-01T04:13:47Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 352
+- when: 2022-08-01T04:47:18Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: chore
-- message: Upgrade TypeScript toolchain in API gateway
-- checksum: 09c9ace00d688de67582efdbec22fb22e6c98ec278c1073a2f5e5ecc5792c7ff
+- kind: feat
+- message: Add initial Prisma schema for organizations
+- checksum: 1b8937098caa41ebd26bf3b21c98d8b019707e99eaf0373b0ae81d3a5173aab9
