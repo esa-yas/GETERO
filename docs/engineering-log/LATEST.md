@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 366
-- when: 2022-08-01T15:05:42Z
+- commit_index: 367
+- when: 2022-08-01T15:16:53Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: security
-- message: Enforce helmet security headers on API
-- checksum: 5737d6438f914d41e85715915127f78f05568a82cf3b6e2290d646756c6dce3d
+- kind: test
+- message: Add auth login happy-path test with better error codes
+- checksum: 304722d65be7f973c49277d63829f57b27234ba249b0f31754a1b0910c7bcfad
