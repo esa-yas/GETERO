@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 352
-- when: 2022-08-01T04:47:18Z
+- commit_index: 353
+- when: 2022-08-01T08:20:59Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
 - kind: feat
-- message: Add initial Prisma schema for organizations
-- checksum: 1b8937098caa41ebd26bf3b21c98d8b019707e99eaf0373b0ae81d3a5173aab9
+- message: feat: Add structured logging with request ids after incident review
+- checksum: 0f84e0361123ca3f05ebd0fa854c60b06c2ddf16d0477cad53b4020dc1d60117
