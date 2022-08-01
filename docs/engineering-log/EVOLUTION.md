@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 370 / 37897
+Progress: 371 / 37897
 
-- `2022-07-30T22:51:10Z` — **Grace Osei**: perf: Cache permission sets in request context
 - `2022-07-31T04:36:32Z` — **Jonah Blake**: test: Add integration test for health endpoints
 - `2022-07-31T07:12:16Z` — **Diego Alvarez**: perf: Optimize organization membership lookup (#1333)
 - `2022-07-31T07:43:55Z` — **Grace Osei**: fix: Fix missing index on audit_logs.created_at in API gateway
@@ -44,3 +43,4 @@ Progress: 370 / 37897
 - `2022-08-01T16:04:46Z` — **Marcus Webb**: chore: Sync .env.example with new auth vars
 - `2022-08-01T16:34:10Z` — **Marcus Webb**: fix: Fix invite token expiry timezone bug in API gateway
 - `2022-08-01T16:42:12Z` — **Ava Chen**: fix: Fix prisma client singleton hot-reload leak in API gateway
+- `2022-08-01T17:10:38Z` — **Kai Nakamura**: feat: Add RBAC middleware for protected routes
