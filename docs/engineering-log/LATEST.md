@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 349
-- when: 2022-07-31T23:45:46Z
+- commit_index: 350
+- when: 2022-08-01T03:38:50Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: perf
-- message: Cache permission sets in request context
-- checksum: a0b2d90a0d046d9c4bc6573be3ac7b70adb8757c7982b2daf56750ea967bb475
+- kind: test
+- message: Add RBAC deny-path coverage behind feature flag
+- checksum: 05855dc47def614f4dfb5b92a55d9e0972f2d3a558ae1250a34a53e137bac803
