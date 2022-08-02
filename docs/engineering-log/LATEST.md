@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 393
-- when: 2022-08-02T10:47:53Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 394
+- when: 2022-08-02T10:52:24Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
 - kind: feat
-- message: Add monorepo workspace bootstrap in API gateway
-- checksum: cc68c15991e9364fb92a9697aeda6a5bb8fa25f2fa03384d55e34e3130ad50ec
+- message: Add monorepo workspace bootstrap (#1394)
+- checksum: c252beba21385ded8a20ef3a21e4edef855bb2a189ebb45bf65494afdb51b424

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 393 / 37897
+Progress: 394 / 37897
 
-- `2022-08-01T10:11:13Z` — **Hannah Lind**: Add tenant context resolver from JWT claims with better error codes
 - `2022-08-01T10:11:47Z` — **Hannah Lind**: security: Add rate limiting to auth endpoints in API gateway
 - `2022-08-01T10:14:31Z` — **Diego Alvarez**: Add department model and CRUD routes (#1356)
 - `2022-08-01T11:01:11Z` — **Sofia Park**: Enforce helmet security headers on API (#1357)
@@ -44,3 +43,4 @@ Progress: 393 / 37897
 - `2022-08-02T10:16:54Z` — **Leo Petrov**: test: Add RBAC deny-path coverage
 - `2022-08-02T10:31:29Z` — **Jonah Blake**: refactor: Extract pagination utility for list endpoints across packages
 - `2022-08-02T10:47:53Z` — **Jonah Blake**: Add monorepo workspace bootstrap in API gateway
+- `2022-08-02T10:52:24Z` — **Priya Nair**: Add monorepo workspace bootstrap (#1394)
