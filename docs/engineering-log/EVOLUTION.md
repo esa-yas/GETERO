@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 400 / 37897
+Progress: 401 / 37897
 
-- `2022-08-01T12:50:11Z` — **Noah Okonkwo**: docs: Document architecture decision for monorepo across packages
 - `2022-08-01T13:37:20Z` — **Diego Alvarez**: Fix session refresh race on concurrent tabs across packages
 - `2022-08-01T14:23:53Z` — **Diego Alvarez**: Fix password hash comparison timing leak path
 - `2022-08-01T14:24:21Z` — **Hannah Lind**: chore: Pin pnpm workspace package versions (#1364)
@@ -44,3 +43,4 @@ Progress: 400 / 37897
 - `2022-08-02T13:13:05Z` — **Diego Alvarez**: fix: Fix department soft-delete filtering behind feature flag
 - `2022-08-02T13:53:11Z` — **Sofia Park**: Add login page and auth form validation
 - `2022-08-02T14:04:13Z` — **Priya Nair**: Harden password policy validation across packages
+- `2022-08-02T14:45:22Z` — **Priya Nair**: Add composite index on users.email
