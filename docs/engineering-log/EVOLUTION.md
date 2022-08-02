@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 386 / 37897
+Progress: 387 / 37897
 
-- `2022-07-31T20:52:38Z` — **Leo Petrov**: Sanitize error messages in production mode in API gateway
 - `2022-07-31T20:54:42Z` — **Jonah Blake**: Fix unique email constraint across tenants in API gateway
 - `2022-07-31T23:45:46Z` — **Marcus Webb**: Cache permission sets in request context
 - `2022-08-01T03:38:50Z` — **Marcus Webb**: Add RBAC deny-path coverage behind feature flag
@@ -44,3 +43,4 @@ Progress: 386 / 37897
 - `2022-08-02T04:40:05Z` — **Priya Nair**: Add tenant context resolver from JWT claims for multi-tenant path
 - `2022-08-02T06:08:43Z` — **Grace Osei**: security: Sanitize error messages in production mode
 - `2022-08-02T08:04:43Z` — **Hannah Lind**: Cache permission sets in request context across packages
+- `2022-08-02T08:08:28Z` — **Kai Nakamura**: feat: Add organization create/list API
