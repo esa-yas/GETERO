@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 388 / 37897
+Progress: 389 / 37897
 
-- `2022-07-31T23:45:46Z` — **Marcus Webb**: Cache permission sets in request context
 - `2022-08-01T03:38:50Z` — **Marcus Webb**: Add RBAC deny-path coverage behind feature flag
 - `2022-08-01T04:13:47Z` — **Grace Osei**: Upgrade TypeScript toolchain in API gateway
 - `2022-08-01T04:47:18Z` — **Leo Petrov**: Add initial Prisma schema for organizations
@@ -44,3 +43,4 @@ Progress: 388 / 37897
 - `2022-08-02T08:04:43Z` — **Hannah Lind**: Cache permission sets in request context across packages
 - `2022-08-02T08:08:28Z` — **Kai Nakamura**: feat: Add organization create/list API
 - `2022-08-02T08:54:12Z` — **Noah Okonkwo**: Add initial Prisma schema for organizations for multi-tenant path
+- `2022-08-02T09:45:01Z` — **Noah Okonkwo**: Pin pnpm workspace package versions after incident review
