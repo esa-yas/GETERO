@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 403 / 37897
+Progress: 404 / 37897
 
-- `2022-08-01T14:24:21Z` — **Hannah Lind**: chore: Pin pnpm workspace package versions (#1364)
 - `2022-08-01T14:32:24Z` — **Amira Hassan**: Clarify local development bootstrap steps in API gateway
 - `2022-08-01T15:05:42Z` — **Marcus Webb**: Enforce helmet security headers on API
 - `2022-08-01T15:16:53Z` — **Marcus Webb**: Add auth login happy-path test with better error codes
@@ -44,3 +43,4 @@ Progress: 403 / 37897
 - `2022-08-02T14:45:22Z` — **Priya Nair**: Add composite index on users.email
 - `2022-08-02T15:15:35Z` — **Priya Nair**: refactor: Refactor tenant middleware shared helper across packages
 - `2022-08-02T15:30:44Z` — **Marcus Webb**: fix: Fix CORS credentials for local web origin (#1403)
+- `2022-08-02T15:57:02Z` — **Kai Nakamura**: docs: Document multi-tenancy isolation rules for multi-tenant path
