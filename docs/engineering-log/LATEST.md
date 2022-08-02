@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 391
-- when: 2022-08-02T10:16:54Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 392
+- when: 2022-08-02T10:31:29Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add RBAC deny-path coverage
-- checksum: 284dd700cfca54d528293152b9ebf5c2d5121b95c3fdcb38e22d0a4fcee37f68
+- kind: refactor
+- message: refactor: Extract pagination utility for list endpoints across packages
+- checksum: 35f2186d37a9561cdfd2a49a3b98366a79bad585d623aa82daed3d312ff53f03
