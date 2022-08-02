@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 387
-- when: 2022-08-02T08:08:28Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 388
+- when: 2022-08-02T08:54:12Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add organization create/list API
-- checksum: ac6c73ae325590901acfb60cbf0c6c4e8e4203cc67303cd966fb596962ea5a81
+- message: Add initial Prisma schema for organizations for multi-tenant path
+- checksum: 0325bd6f6b48f3999236f54ff5d56b1a573a5100091ff14a17424d9c1d889527
