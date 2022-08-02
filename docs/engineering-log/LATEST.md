@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 410
-- when: 2022-08-02T20:40:36Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 411
+- when: 2022-08-02T21:50:56Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add monorepo workspace bootstrap
-- checksum: 490512925695822dae7ac55efdafd2456a3f2ed417b66d94e13f8cc98728fa96
+- kind: refactor
+- message: refactor: Restructure packages shared types layout in API gateway
+- checksum: a6ce9b984f7c058e26a2aa460b4f28436d052186dfe85560d371ae11365ba9e9
