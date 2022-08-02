@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 390
-- when: 2022-08-02T10:04:11Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 391
+- when: 2022-08-02T10:16:54Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add OpenAPI swagger plugin registration (#1390)
-- checksum: 259bd879600761954202e11ba5d2a164a3b3b2e86ebd384f51e4ad6363d856cd
+- kind: test
+- message: test: Add RBAC deny-path coverage
+- checksum: 284dd700cfca54d528293152b9ebf5c2d5121b95c3fdcb38e22d0a4fcee37f68
