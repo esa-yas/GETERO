@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 389
-- when: 2022-08-02T09:45:01Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 390
+- when: 2022-08-02T10:04:11Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: chore
-- message: Pin pnpm workspace package versions after incident review
-- checksum: 6e32750b6c27643ca029689fd02ab084dfe4864d166c0789901cf61ce1e47522
+- kind: feat
+- message: feat: Add OpenAPI swagger plugin registration (#1390)
+- checksum: 259bd879600761954202e11ba5d2a164a3b3b2e86ebd384f51e4ad6363d856cd
