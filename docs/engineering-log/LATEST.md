@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 404
-- when: 2022-08-02T15:57:02Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 405
+- when: 2022-08-02T16:08:04Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Document multi-tenancy isolation rules for multi-tenant path
-- checksum: d32e4854f6c32b81d2abef5ae33967f0462cba8b33199def97c4159879c36cba
+- kind: chore
+- message: Pin pnpm workspace package versions
+- checksum: 1080993823ce3ee380edb0466d33f0be1f5deed91e54f2452c0b1f53dea75c85
