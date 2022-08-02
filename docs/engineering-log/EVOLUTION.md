@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 384 / 37897
+Progress: 385 / 37897
 
-- `2022-07-31T19:09:38Z` — **Hannah Lind**: fix: Fix missing index on audit_logs.created_at
 - `2022-07-31T19:26:33Z` — **Leo Petrov**: refactor: Simplify organization repository queries with better error codes
 - `2022-07-31T20:52:38Z` — **Leo Petrov**: Sanitize error messages in production mode in API gateway
 - `2022-07-31T20:54:42Z` — **Jonah Blake**: Fix unique email constraint across tenants in API gateway
@@ -44,3 +43,4 @@ Progress: 384 / 37897
 - `2022-08-01T23:01:45Z` — **Grace Osei**: Pin pnpm workspace package versions behind feature flag
 - `2022-08-02T03:13:53Z` — **Grace Osei**: Add RBAC deny-path coverage
 - `2022-08-02T04:40:05Z` — **Priya Nair**: Add tenant context resolver from JWT claims for multi-tenant path
+- `2022-08-02T06:08:43Z` — **Grace Osei**: security: Sanitize error messages in production mode
