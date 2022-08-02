@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 395 / 37897
+Progress: 396 / 37897
 
-- `2022-08-01T10:14:31Z` — **Diego Alvarez**: Add department model and CRUD routes (#1356)
 - `2022-08-01T11:01:11Z` — **Sofia Park**: Enforce helmet security headers on API (#1357)
 - `2022-08-01T11:47:31Z` — **Hannah Lind**: perf: Cache permission sets in request context
 - `2022-08-01T12:16:10Z` — **Priya Nair**: Clarify local development bootstrap steps
@@ -44,3 +43,4 @@ Progress: 395 / 37897
 - `2022-08-02T10:47:53Z` — **Jonah Blake**: Add monorepo workspace bootstrap in API gateway
 - `2022-08-02T10:52:24Z` — **Priya Nair**: Add monorepo workspace bootstrap (#1394)
 - `2022-08-02T11:52:37Z` — **Priya Nair**: Add environment config validation with zod in API gateway
+- `2022-08-02T12:12:05Z` — **Ava Chen**: Add RBAC deny-path coverage in API gateway

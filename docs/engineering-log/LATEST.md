@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 395
-- when: 2022-08-02T11:52:37Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 396
+- when: 2022-08-02T12:12:05Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: feat
-- message: Add environment config validation with zod in API gateway
-- checksum: 3325a5da7a5f7b500a66493293882d6efe3ba8b6636a2b3745b9bb5fcde96089
+- kind: test
+- message: Add RBAC deny-path coverage in API gateway
+- checksum: 462400906edec15824e0033a011664c9ac32441b391a6107aac23e5562a415e3
