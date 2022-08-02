@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 397
-- when: 2022-08-02T12:59:31Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 398
+- when: 2022-08-02T13:13:05Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: test
-- message: Add auth login happy-path test with better error codes
-- checksum: a3675bba198c9c497fdbb8f434f3a7c6a6ec0ced780d7c9477238fd6a14c9ed2
+- kind: fix
+- message: fix: Fix department soft-delete filtering behind feature flag
+- checksum: aa64644f936611389b79b24c64c2724f442de0c8fb4b0e7f724f1540dcd4f7cf

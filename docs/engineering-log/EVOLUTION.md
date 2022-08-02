@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 397 / 37897
+Progress: 398 / 37897
 
-- `2022-08-01T11:47:31Z` — **Hannah Lind**: perf: Cache permission sets in request context
 - `2022-08-01T12:16:10Z` — **Priya Nair**: Clarify local development bootstrap steps
 - `2022-08-01T12:44:41Z` — **Priya Nair**: perf: Add composite index on users.email
 - `2022-08-01T12:50:11Z` — **Noah Okonkwo**: docs: Document architecture decision for monorepo across packages
@@ -44,3 +43,4 @@ Progress: 397 / 37897
 - `2022-08-02T11:52:37Z` — **Priya Nair**: Add environment config validation with zod in API gateway
 - `2022-08-02T12:12:05Z` — **Ava Chen**: Add RBAC deny-path coverage in API gateway
 - `2022-08-02T12:59:31Z` — **Ava Chen**: Add auth login happy-path test with better error codes
+- `2022-08-02T13:13:05Z` — **Diego Alvarez**: fix: Fix department soft-delete filtering behind feature flag
