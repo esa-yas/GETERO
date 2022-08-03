@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 415
-- when: 2022-08-03T05:28:50Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 416
+- when: 2022-08-03T07:20:05Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: security
-- message: security: Rotate default JWT secrets in examples only in API gateway
-- checksum: 733ff4dd6800fb29c60b29a2f379938ef34ea07b674103c551b2ba4e0d09a08f
+- kind: feat
+- message: Add monorepo workspace bootstrap in API gateway
+- checksum: 5dc981da154bb7d512d5f2dad386ea2c4f0e126404ae42bac9e95c9bd7755566
