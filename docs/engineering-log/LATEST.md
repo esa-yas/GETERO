@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 437
-- when: 2022-08-03T16:12:05Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 438
+- when: 2022-08-03T16:17:42Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix CORS credentials for local web origin for multi-tenant path
-- checksum: e1ac9f45e203d3f808434b483ecee040fa6705346cbfa2c4abe0c57874d3bee2
+- kind: feat
+- message: Add department model and CRUD routes for multi-tenant path
+- checksum: 2bce3fad7e0f200f6ec570245037f78319ba71c3206592f6a767a671e5fdfdc8
