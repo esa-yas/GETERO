@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 432
-- when: 2022-08-03T15:16:30Z
+- commit_index: 433
+- when: 2022-08-03T15:38:14Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
 - kind: perf
-- message: Reduce N+1 on team member listing behind feature flag
-- checksum: 56d0e917bbd26a8dfee2fe88b6a21a8afffa6f813eb38d4e4f8b8ff809eff1e9
+- message: Cache permission sets in request context
+- checksum: 1446430bbe984b03ae6e6405968083d2c95f8d9cd1bdc78d6a02b10801de116c
