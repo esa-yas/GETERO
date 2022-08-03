@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 433
-- when: 2022-08-03T15:38:14Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 434
+- when: 2022-08-03T15:47:29Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: perf
-- message: Cache permission sets in request context
-- checksum: 1446430bbe984b03ae6e6405968083d2c95f8d9cd1bdc78d6a02b10801de116c
+- kind: refactor
+- message: Simplify organization repository queries
+- checksum: df32d1942a1c44f49a42af3e12cb44706d9a70aa2912d45522973054b398096e
