@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 439 / 37897
+Progress: 440 / 37897
 
-- `2022-08-02T14:04:13Z` — **Priya Nair**: Harden password policy validation across packages
 - `2022-08-02T14:45:22Z` — **Priya Nair**: Add composite index on users.email
 - `2022-08-02T15:15:35Z` — **Priya Nair**: refactor: Refactor tenant middleware shared helper across packages
 - `2022-08-02T15:30:44Z` — **Marcus Webb**: fix: Fix CORS credentials for local web origin (#1403)
@@ -44,3 +43,4 @@ Progress: 439 / 37897
 - `2022-08-03T16:12:05Z` — **Hannah Lind**: fix: Fix CORS credentials for local web origin for multi-tenant path
 - `2022-08-03T16:17:42Z` — **Ava Chen**: Add department model and CRUD routes for multi-tenant path
 - `2022-08-03T16:43:03Z` — **Elena Rossi**: docs: Document multi-tenancy isolation rules
+- `2022-08-03T17:28:02Z` — **Priya Nair**: Fix unique email constraint across tenants (#1440)
