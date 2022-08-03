@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 423
-- when: 2022-08-03T10:11:27Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 424
+- when: 2022-08-03T10:59:57Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Upgrade TypeScript toolchain for multi-tenant path
-- checksum: e1ac1e4a001532686c2a06d7b1e3be283761217f2b211a030d2ca89dbb946a1c
+- kind: refactor
+- message: Refactor tenant middleware shared helper
+- checksum: f7ce2190d96694cc0f8a924763dcc3a98ff7cebe078b733df11574f34a37280d
