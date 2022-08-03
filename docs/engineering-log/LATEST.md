@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 427
-- when: 2022-08-03T13:35:51Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 428
+- when: 2022-08-03T13:43:18Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Optimize organization membership lookup for multi-tenant path
-- checksum: e9412e05aa36ac6a6c07647020b1e64849f2e140436fbdf29f00e345d3b7f440
+- kind: feat
+- message: feat: Add initial Prisma schema for organizations
+- checksum: e89bfd77259b1af0c8655699d2289396562d38bb426cedeab1b322dc27d9c5f1
