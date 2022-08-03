@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 436
-- when: 2022-08-03T16:03:55Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 437
+- when: 2022-08-03T16:12:05Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
 - kind: fix
-- message: fix: Fix JWT expiry skew between api nodes for multi-tenant path
-- checksum: 7400f9e6499a2b7d31d59b06ab4264cddea0e0101d2518130209070d9d7ab6d6
+- message: fix: Fix CORS credentials for local web origin for multi-tenant path
+- checksum: e1ac9f45e203d3f808434b483ecee040fa6705346cbfa2c4abe0c57874d3bee2
