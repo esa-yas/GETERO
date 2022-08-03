@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 431
-- when: 2022-08-03T14:48:56Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 432
+- when: 2022-08-03T15:16:30Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
 - kind: perf
-- message: Cache permission sets in request context in API gateway
-- checksum: 660cecc80f1c58d1f4e8351ad58282a69641752cf4b4285fd47ad1350d6cc9e2
+- message: Reduce N+1 on team member listing behind feature flag
+- checksum: 56d0e917bbd26a8dfee2fe88b6a21a8afffa6f813eb38d4e4f8b8ff809eff1e9
