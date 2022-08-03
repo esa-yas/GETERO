@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 445
-- when: 2022-08-03T19:12:14Z
+- commit_index: 446
+- when: 2022-08-03T19:26:27Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix organizationId null on first login across packages
-- checksum: 0a141bfaee1a906c8ed86eac56c5593cf347eae6d876aed007691a86e075d85e
+- kind: chore
+- message: chore: Sync .env.example with new auth vars
+- checksum: 1822e7d30aa1a3bbe641e0657caf09d4aaa8dea6e4ace69e7b8cab1e5ea0626c
