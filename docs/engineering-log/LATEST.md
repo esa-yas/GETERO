@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 446
-- when: 2022-08-03T19:26:27Z
+- commit_index: 447
+- when: 2022-08-03T20:36:48Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Sync .env.example with new auth vars
-- checksum: 1822e7d30aa1a3bbe641e0657caf09d4aaa8dea6e4ace69e7b8cab1e5ea0626c
+- kind: fix
+- message: fix: Fix prisma client singleton hot-reload leak (#1447)
+- checksum: 007fc9af5b345eb8725013833e69688df6415f6f40b9c882d352504b81f2c525
