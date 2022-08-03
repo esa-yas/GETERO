@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 419
-- when: 2022-08-03T08:29:11Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 420
+- when: 2022-08-03T08:52:34Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: test
-- message: Add integration test for health endpoints
-- checksum: ad5b4e84ae0361b81e02ceb8110f9f4e1c3363198028a5faf0934adba92887ff
+- kind: perf
+- message: Reduce N+1 on team member listing (#1420)
+- checksum: f95e614ee9f92c686f4486fb42f1f8790c43a5b3d2bbe8ce59c96cb703b50b4d
