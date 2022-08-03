@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 424 / 37897
+Progress: 425 / 37897
 
-- `2022-08-02T06:08:43Z` — **Grace Osei**: security: Sanitize error messages in production mode
 - `2022-08-02T08:04:43Z` — **Hannah Lind**: Cache permission sets in request context across packages
 - `2022-08-02T08:08:28Z` — **Kai Nakamura**: feat: Add organization create/list API
 - `2022-08-02T08:54:12Z` — **Noah Okonkwo**: Add initial Prisma schema for organizations for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 424 / 37897
 - `2022-08-03T09:42:49Z` — **Grace Osei**: feat: Add role and permission seed data
 - `2022-08-03T10:11:27Z` — **Amira Hassan**: chore: Upgrade TypeScript toolchain for multi-tenant path
 - `2022-08-03T10:59:57Z` — **Grace Osei**: Refactor tenant middleware shared helper
+- `2022-08-03T12:18:55Z` — **Amira Hassan**: feat: Add Next.js app shell and routing
