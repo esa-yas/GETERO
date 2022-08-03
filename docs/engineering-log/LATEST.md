@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 440
-- when: 2022-08-03T17:28:02Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 441
+- when: 2022-08-03T18:01:02Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix unique email constraint across tenants (#1440)
-- checksum: dc1ca9cf2287d1413ea89b28c1a2469271006c6654a37505370520b66b9fe61c
+- kind: test
+- message: Add integration test for health endpoints with better error codes
+- checksum: 8aea5a77fa0bf12c8b7fb1dbf772079b1412f6a3081c356fda97fded6b02b6d7
