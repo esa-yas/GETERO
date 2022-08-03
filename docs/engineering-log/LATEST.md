@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 429
-- when: 2022-08-03T14:29:32Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 430
+- when: 2022-08-03T14:47:26Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Restructure packages shared types layout for multi-tenant path
-- checksum: 35a2873911758e97743a55a35094e8605bce421c3c5d98e2d30646915cfa4a0b
+- kind: feat
+- message: Add monorepo workspace bootstrap
+- checksum: 156bd89a57d1c16c64a06c25aa5e4af8bcaff429198510696af82f833e2742f0
