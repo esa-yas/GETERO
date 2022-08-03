@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 430
-- when: 2022-08-03T14:47:26Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 431
+- when: 2022-08-03T14:48:56Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: feat
-- message: Add monorepo workspace bootstrap
-- checksum: 156bd89a57d1c16c64a06c25aa5e4af8bcaff429198510696af82f833e2742f0
+- kind: perf
+- message: Cache permission sets in request context in API gateway
+- checksum: 660cecc80f1c58d1f4e8351ad58282a69641752cf4b4285fd47ad1350d6cc9e2
