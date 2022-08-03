@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 428
-- when: 2022-08-03T13:43:18Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 429
+- when: 2022-08-03T14:29:32Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add initial Prisma schema for organizations
-- checksum: e89bfd77259b1af0c8655699d2289396562d38bb426cedeab1b322dc27d9c5f1
+- kind: refactor
+- message: refactor: Restructure packages shared types layout for multi-tenant path
+- checksum: 35a2873911758e97743a55a35094e8605bce421c3c5d98e2d30646915cfa4a0b
