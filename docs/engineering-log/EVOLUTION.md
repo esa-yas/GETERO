@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 434 / 37897
+Progress: 435 / 37897
 
-- `2022-08-02T11:52:37Z` — **Priya Nair**: Add environment config validation with zod in API gateway
 - `2022-08-02T12:12:05Z` — **Ava Chen**: Add RBAC deny-path coverage in API gateway
 - `2022-08-02T12:59:31Z` — **Ava Chen**: Add auth login happy-path test with better error codes
 - `2022-08-02T13:13:05Z` — **Diego Alvarez**: fix: Fix department soft-delete filtering behind feature flag
@@ -44,3 +43,4 @@ Progress: 434 / 37897
 - `2022-08-03T15:16:30Z` — **Noah Okonkwo**: Reduce N+1 on team member listing behind feature flag
 - `2022-08-03T15:38:14Z` — **Noah Okonkwo**: Cache permission sets in request context
 - `2022-08-03T15:47:29Z` — **Amira Hassan**: Simplify organization repository queries
+- `2022-08-03T16:02:01Z` — **Leo Petrov**: docs: Clarify local development bootstrap steps in API gateway
