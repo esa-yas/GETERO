@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 425
-- when: 2022-08-03T12:18:55Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 426
+- when: 2022-08-03T12:28:12Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add Next.js app shell and routing
-- checksum: 97bf69ecbabb34b91c1f7d72daee08db929aa5541bc8984f2bed58fbb0a42ce3
+- kind: fix
+- message: fix: Fix JWT expiry skew between api nodes after incident review
+- checksum: 9a19c80d5755411b2d1754a779c0e57c631e7b0a695a4cf78aa655f7d985e7f5
