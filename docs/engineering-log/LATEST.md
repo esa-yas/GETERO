@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 471
-- when: 2022-08-04T20:19:08Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 472
+- when: 2022-08-04T20:50:38Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix missing index on audit_logs.created_at with better error codes
-- checksum: 60d559788a73b853153f3f987e190e66832fba9cac95516d06efd5b620406fa7
+- kind: refactor
+- message: refactor: Refactor error response envelope format in API gateway
+- checksum: 74b704753383b3e65c9f44848ff08e8af6230ba947852f456002813439cd0a54
