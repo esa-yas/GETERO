@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 474
-- when: 2022-08-04T21:38:04Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 475
+- when: 2022-08-04T23:06:42Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Reduce N+1 on team member listing behind feature flag
-- checksum: 948a24143048c36327638da043300191e14979aeffdc9d17f39c13853626639f
+- kind: fix
+- message: fix: Fix password hash comparison timing leak path after incident review
+- checksum: daf7b97e7a8fd1d50d2e00a5f8a6471fbcc0b3f2c07d8ba741f149c017e239c7
