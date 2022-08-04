@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 455
-- when: 2022-08-04T09:29:52Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 456
+- when: 2022-08-04T09:35:55Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix CORS credentials for local web origin
-- checksum: 5fb83afa1171b410cb31a9602707c94974b52b8e111bf23ee4c829d1b9149968
+- kind: refactor
+- message: refactor: Extract pagination utility for list endpoints
+- checksum: bd3b87ae807cc6beef41709f186350501817f81d00788b89e859f3cc4cb8e767
