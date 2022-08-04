@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 466
-- when: 2022-08-04T17:25:54Z
+- commit_index: 467
+- when: 2022-08-04T17:54:33Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix organizationId null on first login after incident review
-- checksum: eb6fd465f62ec3acf10a0f10da4bf447176c90feeb8980b2e78f7d21815a3630
+- kind: perf
+- message: Reduce N+1 on team member listing
+- checksum: fc9ee78986b79006e3776cb2bfd324a142f6643e0aeab52875af6f6b0c4a4237
