@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 472
-- when: 2022-08-04T20:50:38Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 473
+- when: 2022-08-04T20:58:47Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor error response envelope format in API gateway
-- checksum: 74b704753383b3e65c9f44848ff08e8af6230ba947852f456002813439cd0a54
+- kind: chore
+- message: Adjust CI cache keys for node modules with better error codes
+- checksum: 38bab32ced631d0e2ace6c25a9dcac1b4f9654c817aa5acc6792937fb633c49b
