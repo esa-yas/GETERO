@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 457
-- when: 2022-08-04T09:37:18Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 458
+- when: 2022-08-04T10:48:51Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: feat
-- message: Add login page and auth form validation for multi-tenant path
-- checksum: 9f7670cb16ea09827bdb8f12d6766c2846330f34669fa2fd547a921632b7dc88
+- kind: fix
+- message: fix: Fix invite token expiry timezone bug (#1458)
+- checksum: ff499e56e9403978e598c45d5cc4e9c6b303fd7ff0d7224a15ccd11da103c097
