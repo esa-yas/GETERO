@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 456
-- when: 2022-08-04T09:35:55Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 457
+- when: 2022-08-04T09:37:18Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Extract pagination utility for list endpoints
-- checksum: bd3b87ae807cc6beef41709f186350501817f81d00788b89e859f3cc4cb8e767
+- kind: feat
+- message: Add login page and auth form validation for multi-tenant path
+- checksum: 9f7670cb16ea09827bdb8f12d6766c2846330f34669fa2fd547a921632b7dc88
