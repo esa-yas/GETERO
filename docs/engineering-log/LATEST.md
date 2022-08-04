@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 453
-- when: 2022-08-04T05:41:42Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 454
+- when: 2022-08-04T07:35:15Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: chore
-- message: Pin pnpm workspace package versions for multi-tenant path
-- checksum: 0d1f4d50a89f0bf2da72d43aa83f0d8d2a25ae575dd1969c2eebec9743c94395
+- kind: perf
+- message: Reduce N+1 on team member listing for multi-tenant path
+- checksum: 7ffa393d67cf7757e628bf64349c02d579f76a424d659ddb4431fc8ce2c1e4f7
