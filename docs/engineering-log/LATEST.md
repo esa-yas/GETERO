@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 460
-- when: 2022-08-04T12:00:55Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 461
+- when: 2022-08-04T14:23:04Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Upgrade TypeScript toolchain with better error codes
-- checksum: b849dfc1a3ee301ec021442c622406717fdf493a615e5c5ce4deb71b31f91319
+- kind: feat
+- message: Add department model and CRUD routes
+- checksum: 7827819b2729b73f40845d4c1b35de78ab6ef67da21b1bee92c8c710e356d1c2
