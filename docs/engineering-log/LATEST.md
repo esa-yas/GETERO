@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 470
-- when: 2022-08-04T19:09:28Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 471
+- when: 2022-08-04T20:19:08Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: security
-- message: Enforce helmet security headers on API behind feature flag
-- checksum: bf51973563d3bc30af38aa0a00427ff2adc9c51460d3b49e9f8e90080c01970a
+- kind: fix
+- message: fix: Fix missing index on audit_logs.created_at with better error codes
+- checksum: 60d559788a73b853153f3f987e190e66832fba9cac95516d06efd5b620406fa7
