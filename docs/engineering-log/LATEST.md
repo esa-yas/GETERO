@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 448
-- when: 2022-08-03T21:51:12Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 449
+- when: 2022-08-04T00:37:17Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: docs
-- message: Document multi-tenancy isolation rules
-- checksum: 656db4a9be27f78ce7abab2a25c851633b5dab8bf8826b559001b5606ae53d0d
+- kind: security
+- message: Rotate default JWT secrets in examples only with better error codes
+- checksum: 0baab16f3e5027398c8c2c06230118ec0e35748735e46f45f444923f8951919b
