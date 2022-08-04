@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 463 / 37897
+Progress: 464 / 37897
 
-- `2022-08-03T10:59:57Z` — **Grace Osei**: Refactor tenant middleware shared helper
 - `2022-08-03T12:18:55Z` — **Amira Hassan**: feat: Add Next.js app shell and routing
 - `2022-08-03T12:28:12Z` — **Ava Chen**: fix: Fix JWT expiry skew between api nodes after incident review
 - `2022-08-03T13:35:51Z` — **Sofia Park**: perf: Optimize organization membership lookup for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 463 / 37897
 - `2022-08-04T14:23:04Z` — **Priya Nair**: Add department model and CRUD routes
 - `2022-08-04T15:16:34Z` — **Theo Martin**: feat: Add environment config validation with zod (#1462)
 - `2022-08-04T15:40:07Z` — **Riley Brooks**: Add integration test for health endpoints
+- `2022-08-04T16:04:55Z` — **Jonah Blake**: Document multi-tenancy isolation rules in API gateway
