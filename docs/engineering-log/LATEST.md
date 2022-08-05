@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 486
-- when: 2022-08-05T12:20:31Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 487
+- when: 2022-08-05T12:26:53Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add organization create/list API for multi-tenant path
-- checksum: 6565d3bcaaafde8737d78550c0e3c82969444f35c89e4aa36784ab9cbc5994ba
+- message: feat: Add health check endpoints for API for multi-tenant path
+- checksum: de3ba16b93090df2ac14593364000edf670b2095207628df4ca3499eaa0eb2c6
