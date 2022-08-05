@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 494
-- when: 2022-08-05T14:59:56Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 495
+- when: 2022-08-05T15:02:32Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Upgrade TypeScript toolchain with better error codes
-- checksum: 2c5c0b68be34eb4855348901f67d0568874b2310e91028c89912b1ad48d3a73d
+- kind: refactor
+- message: refactor: Simplify organization repository queries behind feature flag
+- checksum: 28fecbf45b27cf0bfedef91f9ead5646a15b81a2869401ff647114559baaaad4
