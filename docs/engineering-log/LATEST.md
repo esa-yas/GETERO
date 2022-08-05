@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 496
-- when: 2022-08-05T17:12:53Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 497
+- when: 2022-08-05T18:16:54Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: chore
-- message: Add prettier and editorconfig defaults across packages
-- checksum: b603e2ed380b9ccbcc17150be363071eb52004a2002577c4ad96f41a429ffd4f
+- kind: docs
+- message: docs: Document architecture decision for monorepo (#1497)
+- checksum: a4483319ed35e4dcac5eee88ee80e4c27f2863b5ed5bb732ad921aafdac67578
