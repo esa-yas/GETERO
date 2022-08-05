@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 489
-- when: 2022-08-05T13:12:23Z
+- commit_index: 490
+- when: 2022-08-05T13:25:04Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix unique email constraint across tenants
-- checksum: bc950626d291e3f56f90ff07476fceff9d07f008f5bd9a677970288f4c7d95b6
+- kind: refactor
+- message: Extract pagination utility for list endpoints
+- checksum: 11b15bc9adc45427521ac0516c6dfaa22fca4f80ed14c6a1cad5430e559593a4
