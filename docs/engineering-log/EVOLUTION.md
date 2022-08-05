@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 481 / 37897
+Progress: 482 / 37897
 
-- `2022-08-03T18:13:55Z` — **Marcus Webb**: Add auth login happy-path test in API gateway
 - `2022-08-03T18:15:19Z` — **Amira Hassan**: test: Add integration test for health endpoints (#1443)
 - `2022-08-03T18:46:42Z` — **Marcus Webb**: fix: Fix missing index on audit_logs.created_at behind feature flag
 - `2022-08-03T19:12:14Z` — **Elena Rossi**: Fix organizationId null on first login across packages
@@ -44,3 +43,4 @@ Progress: 481 / 37897
 - `2022-08-05T04:27:26Z` — **Ava Chen**: Fix prisma client singleton hot-reload leak after incident review
 - `2022-08-05T07:02:29Z` — **Sofia Park**: Fix missing index on audit_logs.created_at
 - `2022-08-05T07:15:30Z` — **Noah Okonkwo**: refactor: Simplify organization repository queries for multi-tenant path
+- `2022-08-05T07:29:41Z` — **Kai Nakamura**: fix: Fix password hash comparison timing leak path in API gateway

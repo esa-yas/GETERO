@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 481
-- when: 2022-08-05T07:15:30Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 482
+- when: 2022-08-05T07:29:41Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Simplify organization repository queries for multi-tenant path
-- checksum: 59bc40de0a2664938538c6fef906ea1115a0d63559f59db1f712a8f02a2f4fb0
+- kind: fix
+- message: fix: Fix password hash comparison timing leak path in API gateway
+- checksum: 8b6819eee899dcf4c4a7097c00b6886f3d76e30bfcde79ca887cec3aca8ebe21
