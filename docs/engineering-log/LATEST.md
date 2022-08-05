@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 497
-- when: 2022-08-05T18:16:54Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 498
+- when: 2022-08-05T18:57:50Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Document architecture decision for monorepo (#1497)
-- checksum: a4483319ed35e4dcac5eee88ee80e4c27f2863b5ed5bb732ad921aafdac67578
+- kind: refactor
+- message: refactor: Extract pagination utility for list endpoints
+- checksum: e4ff3412f8008cecf546c9524a69676971d1f8419a2757cdf928bec4ee8d123a
