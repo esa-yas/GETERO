@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 503
-- when: 2022-08-05T21:18:41Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 504
+- when: 2022-08-05T22:23:33Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: perf
-- message: Cache permission sets in request context with better error codes
-- checksum: a0c818ec4e79160b05f30f8b89c2330888ce457f3f7519fb394a3b54fae76419
+- kind: fix
+- message: fix: Fix session refresh race on concurrent tabs (#1504)
+- checksum: a42bd26c3d527e9ebe032d7b881856b3637b1969150d872ab326eb171c5519ae
