@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 480
-- when: 2022-08-05T07:02:29Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 481
+- when: 2022-08-05T07:15:30Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix missing index on audit_logs.created_at
-- checksum: fd82db3bb2dd1fc7434c55e1ad427b6d1463d687c115b11ec4cc04f4fa9c13fe
+- kind: refactor
+- message: refactor: Simplify organization repository queries for multi-tenant path
+- checksum: 59bc40de0a2664938538c6fef906ea1115a0d63559f59db1f712a8f02a2f4fb0
