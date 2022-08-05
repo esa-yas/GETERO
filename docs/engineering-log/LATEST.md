@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 493
-- when: 2022-08-05T14:51:07Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 494
+- when: 2022-08-05T14:59:56Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Cache permission sets in request context in API gateway
-- checksum: fb3bda8e56f814d60187db59a6e180e2bf2189f944e5725ea822a9edc3afe51c
+- kind: chore
+- message: chore: Upgrade TypeScript toolchain with better error codes
+- checksum: 2c5c0b68be34eb4855348901f67d0568874b2310e91028c89912b1ad48d3a73d
