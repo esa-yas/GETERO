@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 479 / 37897
+Progress: 480 / 37897
 
-- `2022-08-03T17:28:02Z` — **Priya Nair**: Fix unique email constraint across tenants (#1440)
 - `2022-08-03T18:01:02Z` — **Noah Okonkwo**: Add integration test for health endpoints with better error codes
 - `2022-08-03T18:13:55Z` — **Marcus Webb**: Add auth login happy-path test in API gateway
 - `2022-08-03T18:15:19Z` — **Amira Hassan**: test: Add integration test for health endpoints (#1443)
@@ -44,3 +43,4 @@ Progress: 479 / 37897
 - `2022-08-05T01:40:00Z` — **Hannah Lind**: Add auth login happy-path test for multi-tenant path
 - `2022-08-05T03:47:22Z` — **Marcus Webb**: refactor: Refactor tenant middleware shared helper
 - `2022-08-05T04:27:26Z` — **Ava Chen**: Fix prisma client singleton hot-reload leak after incident review
+- `2022-08-05T07:02:29Z` — **Sofia Park**: Fix missing index on audit_logs.created_at
