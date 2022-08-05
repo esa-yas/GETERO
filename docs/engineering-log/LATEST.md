@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 478
-- when: 2022-08-05T03:47:22Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 479
+- when: 2022-08-05T04:27:26Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor tenant middleware shared helper
-- checksum: ebfffb30e14bf61ddc45a435ced3f2be21fff94f3931256edf137b1a24a31f51
+- kind: fix
+- message: Fix prisma client singleton hot-reload leak after incident review
+- checksum: deca61307248f22c8e54c114bc1799064ce86c0a0c339f1730f0fa2de29a7f14
