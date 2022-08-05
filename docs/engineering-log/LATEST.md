@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 498
-- when: 2022-08-05T18:57:50Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 499
+- when: 2022-08-05T19:05:29Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
 - kind: refactor
-- message: refactor: Extract pagination utility for list endpoints
-- checksum: e4ff3412f8008cecf546c9524a69676971d1f8419a2757cdf928bec4ee8d123a
+- message: Refactor tenant middleware shared helper (#1499)
+- checksum: 195938704c63eeb7eed524c42bfb6b6202a539e355c51cb2f48daca0737afe96
