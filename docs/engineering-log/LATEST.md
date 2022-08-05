@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 502
-- when: 2022-08-05T20:17:43Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 503
+- when: 2022-08-05T21:18:41Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add integration test for health endpoints
-- checksum: 9272810ee68ca432368a7784f1a99716b1686ba28f614975a17156472f1dc798
+- kind: perf
+- message: Cache permission sets in request context with better error codes
+- checksum: a0c818ec4e79160b05f30f8b89c2330888ce457f3f7519fb394a3b54fae76419
