@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 495
-- when: 2022-08-05T15:02:32Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 496
+- when: 2022-08-05T17:12:53Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Simplify organization repository queries behind feature flag
-- checksum: 28fecbf45b27cf0bfedef91f9ead5646a15b81a2869401ff647114559baaaad4
+- kind: chore
+- message: Add prettier and editorconfig defaults across packages
+- checksum: b603e2ed380b9ccbcc17150be363071eb52004a2002577c4ad96f41a429ffd4f
