@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 506
-- when: 2022-08-06T09:49:01Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 507
+- when: 2022-08-06T10:55:16Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add Next.js app shell and routing
-- checksum: 6bbf141aedabf2b45e8c37aba22f17278c4df9c1a495513d9105c7f72f0282eb
+- kind: chore
+- message: Pin pnpm workspace package versions behind feature flag
+- checksum: 2c720707cc20852f7d8463c6b9842105d78017ab7bd79578d08f9bba27c66b2e

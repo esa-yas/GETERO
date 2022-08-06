@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 506 / 37897
+Progress: 507 / 37897
 
-- `2022-08-04T17:54:33Z` — **Marcus Webb**: Reduce N+1 on team member listing
 - `2022-08-04T18:20:01Z` — **Ava Chen**: Fix JWT expiry skew between api nodes
 - `2022-08-04T18:25:03Z` — **Amira Hassan**: feat: Add PostgreSQL docker compose service
 - `2022-08-04T19:09:28Z` — **Ava Chen**: Enforce helmet security headers on API behind feature flag
@@ -44,3 +43,4 @@ Progress: 506 / 37897
 - `2022-08-05T22:23:33Z` — **Amira Hassan**: fix: Fix session refresh race on concurrent tabs (#1504)
 - `2022-08-05T23:27:17Z` — **Jonah Blake**: Add environment config validation with zod after incident review
 - `2022-08-06T09:49:01Z` — **Hannah Lind**: feat: Add Next.js app shell and routing
+- `2022-08-06T10:55:16Z` — **Sofia Park**: Pin pnpm workspace package versions behind feature flag
