@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 513
-- when: 2022-08-06T16:25:25Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 514
+- when: 2022-08-06T19:03:22Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix session refresh race on concurrent tabs
-- checksum: b92db7962debeae84ee45929e319c3a21f59cdc9a528d849e0ac62c64b6e5fd0
+- kind: docs
+- message: Document architecture decision for monorepo
+- checksum: 01a6fc9145c013e11d53cc1f575706c0e840638144a9922ed82929c11bb58eb2
