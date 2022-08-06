@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 508 / 37897
+Progress: 509 / 37897
 
-- `2022-08-04T18:25:03Z` — **Amira Hassan**: feat: Add PostgreSQL docker compose service
 - `2022-08-04T19:09:28Z` — **Ava Chen**: Enforce helmet security headers on API behind feature flag
 - `2022-08-04T20:19:08Z` — **Theo Martin**: fix: Fix missing index on audit_logs.created_at with better error codes
 - `2022-08-04T20:50:38Z` — **Leo Petrov**: refactor: Refactor error response envelope format in API gateway
@@ -44,3 +43,4 @@ Progress: 508 / 37897
 - `2022-08-06T09:49:01Z` — **Hannah Lind**: feat: Add Next.js app shell and routing
 - `2022-08-06T10:55:16Z` — **Sofia Park**: Pin pnpm workspace package versions behind feature flag
 - `2022-08-06T11:57:04Z` — **Theo Martin**: Add prettier and editorconfig defaults with better error codes
+- `2022-08-06T13:04:58Z` — **Sofia Park**: Add organization isolation query tests across packages
