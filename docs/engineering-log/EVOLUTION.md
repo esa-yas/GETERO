@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 516 / 37897
+Progress: 517 / 37897
 
-- `2022-08-05T01:40:00Z` — **Hannah Lind**: Add auth login happy-path test for multi-tenant path
 - `2022-08-05T03:47:22Z` — **Marcus Webb**: refactor: Refactor tenant middleware shared helper
 - `2022-08-05T04:27:26Z` — **Ava Chen**: Fix prisma client singleton hot-reload leak after incident review
 - `2022-08-05T07:02:29Z` — **Sofia Park**: Fix missing index on audit_logs.created_at
@@ -44,3 +43,4 @@ Progress: 516 / 37897
 - `2022-08-06T19:03:22Z` — **Kai Nakamura**: Document architecture decision for monorepo
 - `2022-08-06T19:27:38Z` — **Kai Nakamura**: feat: Add activity tracking event emitter after incident review
 - `2022-08-06T19:46:01Z` — **Elena Rossi**: Add composite index on users.email (#1516)
+- `2022-08-06T22:55:09Z` — **Hannah Lind**: Fix unique email constraint across tenants across packages
