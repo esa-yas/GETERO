@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 511
-- when: 2022-08-06T14:39:29Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 512
+- when: 2022-08-06T15:29:54Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: feat
-- message: Add OpenAPI swagger plugin registration in API gateway
-- checksum: 2b6c5c91e3272c2bbd6804cdb221a044bfd8dadd945abe02b6bd2fd4d722b6e0
+- kind: fix
+- message: fix: Fix JWT expiry skew between api nodes
+- checksum: 66fc59a3d37b1f41e8c87ab8b9a4efb1363ba778cafdd2047c772a1bcc2a486e
