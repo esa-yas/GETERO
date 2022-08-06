@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 509
-- when: 2022-08-06T13:04:58Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 510
+- when: 2022-08-06T13:24:46Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: test
-- message: Add organization isolation query tests across packages
-- checksum: 16b970517376c80ede1db61d28e04b4845ae56ee69d4169616d813ea21098a30
+- kind: chore
+- message: Sync .env.example with new auth vars
+- checksum: 667a7e8f0a309cbdd64da5ac3e96d7d5d30e200b0af242c6a44dc2f8a828f890
