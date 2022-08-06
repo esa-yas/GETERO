@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 507
-- when: 2022-08-06T10:55:16Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 508
+- when: 2022-08-06T11:57:04Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
 - kind: chore
-- message: Pin pnpm workspace package versions behind feature flag
-- checksum: 2c720707cc20852f7d8463c6b9842105d78017ab7bd79578d08f9bba27c66b2e
+- message: Add prettier and editorconfig defaults with better error codes
+- checksum: 1224d086e9434b737f4d3796f53afc972851478ab2135a9b9d9229697acedb81
