@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 521
-- when: 2022-08-07T04:08:16Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 522
+- when: 2022-08-07T07:18:17Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: feat
-- message: Add department model and CRUD routes with better error codes
-- checksum: cc83e1b5a44cc7f0324feb242d3dd83121249dea519679be46518b848df7d8a7
+- kind: fix
+- message: Fix session refresh race on concurrent tabs across packages
+- checksum: 959c199eab36d19544c8fb224b90a03c1208ffd611c01dd851b1615bc09ca84e
