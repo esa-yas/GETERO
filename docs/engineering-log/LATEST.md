@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 524
-- when: 2022-08-07T11:01:32Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 525
+- when: 2022-08-07T11:38:25Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add structured logging with request ids
-- checksum: 6b7b88eda0d57a3723eed0d07e98004570a7d63188c621442c0b07fa8f8f394b
+- kind: perf
+- message: Optimize organization membership lookup
+- checksum: 408c43f0a41b616a7ef0a8cc55b2f56f9a50d700c1503ed12830b4608fdd13c6
