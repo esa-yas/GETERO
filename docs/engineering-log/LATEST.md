@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 525
-- when: 2022-08-07T11:38:25Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 526
+- when: 2022-08-07T12:05:18Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: perf
-- message: Optimize organization membership lookup
-- checksum: 408c43f0a41b616a7ef0a8cc55b2f56f9a50d700c1503ed12830b4608fdd13c6
+- kind: refactor
+- message: refactor: Refactor tenant middleware shared helper behind feature flag
+- checksum: ed9e937fe413cc5dacf03b023606c7de53cb417d344a3667d6d9a0af0def0eb0

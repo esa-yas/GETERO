@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 525 / 37897
+Progress: 526 / 37897
 
-- `2022-08-05T12:20:31Z` — **Noah Okonkwo**: feat: Add organization create/list API for multi-tenant path
 - `2022-08-05T12:26:53Z` — **Theo Martin**: feat: Add health check endpoints for API for multi-tenant path
 - `2022-08-05T12:45:33Z` — **Leo Petrov**: test: Add integration test for health endpoints
 - `2022-08-05T13:12:23Z` — **Priya Nair**: fix: Fix unique email constraint across tenants
@@ -44,3 +43,4 @@ Progress: 525 / 37897
 - `2022-08-07T09:18:07Z` — **Theo Martin**: Add unit tests for password hashing helpers with better error codes
 - `2022-08-07T11:01:32Z` — **Riley Brooks**: feat: Add structured logging with request ids
 - `2022-08-07T11:38:25Z` — **Marcus Webb**: Optimize organization membership lookup
+- `2022-08-07T12:05:18Z` — **Jonah Blake**: refactor: Refactor tenant middleware shared helper behind feature flag
