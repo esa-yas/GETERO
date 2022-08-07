@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 533
-- when: 2022-08-07T19:37:10Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 534
+- when: 2022-08-07T19:40:11Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: feat
-- message: Add environment config validation with zod (#1533)
-- checksum: 6125ebadb62604d74f324a2cbddd1c0aa973df50fc73312f43b4ae5017cd0d95
+- kind: chore
+- message: Add prettier and editorconfig defaults
+- checksum: 9733077a0637dda9c264e535d1523a932dd061d4dc0218280e4c6e772be8aca9
