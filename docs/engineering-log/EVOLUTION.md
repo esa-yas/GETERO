@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 519 / 37897
+Progress: 520 / 37897
 
-- `2022-08-05T07:02:29Z` — **Sofia Park**: Fix missing index on audit_logs.created_at
 - `2022-08-05T07:15:30Z` — **Noah Okonkwo**: refactor: Simplify organization repository queries for multi-tenant path
 - `2022-08-05T07:29:41Z` — **Kai Nakamura**: fix: Fix password hash comparison timing leak path in API gateway
 - `2022-08-05T10:20:00Z` — **Kai Nakamura**: Fix unique email constraint across tenants
@@ -44,3 +43,4 @@ Progress: 519 / 37897
 - `2022-08-06T22:55:09Z` — **Hannah Lind**: Fix unique email constraint across tenants across packages
 - `2022-08-07T02:01:50Z` — **Grace Osei**: feat: Add login page and auth form validation across packages
 - `2022-08-07T02:02:46Z` — **Ava Chen**: refactor: Refactor tenant middleware shared helper
+- `2022-08-07T03:46:39Z` — **Priya Nair**: Fix prisma client singleton hot-reload leak for multi-tenant path
