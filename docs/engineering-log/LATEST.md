@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 534
-- when: 2022-08-07T19:40:11Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 535
+- when: 2022-08-07T19:42:48Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: chore
-- message: Add prettier and editorconfig defaults
-- checksum: 9733077a0637dda9c264e535d1523a932dd061d4dc0218280e4c6e772be8aca9
+- kind: test
+- message: test: Add unit tests for password hashing helpers
+- checksum: a5821cde5895bcd5998820842c293fd590acea1c27ce8db9622cefa162c363ae
