@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 522 / 37897
+Progress: 523 / 37897
 
-- `2022-08-05T10:20:00Z` — **Kai Nakamura**: Fix unique email constraint across tenants
 - `2022-08-05T10:24:29Z` — **Jonah Blake**: fix: Fix prisma client singleton hot-reload leak
 - `2022-08-05T10:24:33Z` — **Noah Okonkwo**: feat: Add activity tracking event emitter (#1485)
 - `2022-08-05T12:20:31Z` — **Noah Okonkwo**: feat: Add organization create/list API for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 522 / 37897
 - `2022-08-07T03:46:39Z` — **Priya Nair**: Fix prisma client singleton hot-reload leak for multi-tenant path
 - `2022-08-07T04:08:16Z` — **Priya Nair**: Add department model and CRUD routes with better error codes
 - `2022-08-07T07:18:17Z` — **Leo Petrov**: Fix session refresh race on concurrent tabs across packages
+- `2022-08-07T09:18:07Z` — **Theo Martin**: Add unit tests for password hashing helpers with better error codes

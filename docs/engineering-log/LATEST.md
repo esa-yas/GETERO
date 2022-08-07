@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 522
-- when: 2022-08-07T07:18:17Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 523
+- when: 2022-08-07T09:18:07Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix session refresh race on concurrent tabs across packages
-- checksum: 959c199eab36d19544c8fb224b90a03c1208ffd611c01dd851b1615bc09ca84e
+- kind: test
+- message: Add unit tests for password hashing helpers with better error codes
+- checksum: 790d7c3b9f6687860e0ceb511d4e2e99743418d48cb01414cd6b9d19e467a616
