@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 529
-- when: 2022-08-07T13:26:10Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 530
+- when: 2022-08-07T17:06:22Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: feat
-- message: Add structured logging with request ids after incident review
-- checksum: e29ccb1d32ac0cc967e56481713411b6a904fbb1c68d6c72156f6f605505a1b1
+- kind: perf
+- message: Optimize organization membership lookup (#1530)
+- checksum: 51ea6b25bc4a8b65038eaf0508d20315a1f9512391e330ec9dce780a4ccdfe41
