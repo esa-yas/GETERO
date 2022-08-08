@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 538
-- when: 2022-08-08T08:03:34Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 539
+- when: 2022-08-08T08:11:17Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Add prettier and editorconfig defaults
-- checksum: 6e7b5ca25f594fc6add4a326daee537858da4f4b303bf8a1922920c469e70ace
+- kind: feat
+- message: Add RBAC middleware for protected routes across packages
+- checksum: 2bb3fb67e628f20e786dc69cd311c3b7d4adf1b83f402a14688773caf9afd992
