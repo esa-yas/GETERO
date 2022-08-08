@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 548
-- when: 2022-08-08T14:14:04Z
+- commit_index: 549
+- when: 2022-08-08T14:26:05Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: chore
-- message: Adjust CI cache keys for node modules
-- checksum: fb7903f440acd4e42d7edb36fda4faa9f7cae53e79454aa6612147a7942ff4d1
+- kind: refactor
+- message: refactor: Refactor error response envelope format for multi-tenant path
+- checksum: cb47d0f4819fe4378f17dffc054c7c529902e97da5248a5b3b04f411aa028132
