@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 540
-- when: 2022-08-08T08:43:16Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 541
+- when: 2022-08-08T08:44:08Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add unit tests for password hashing helpers after incident review
-- checksum: b78029ae6d220a9c5fdf953de3175a93dd9e4f0eb2507c71c6c7643044e1ae8f
+- kind: feat
+- message: Add team membership association table
+- checksum: 4ade24e00d542c905bc47ec43c50ab070ca808da3c741eb5d34a0d098cadfa17
