@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 544 / 37897
+Progress: 545 / 37897
 
-- `2022-08-05T23:27:17Z` — **Jonah Blake**: Add environment config validation with zod after incident review
 - `2022-08-06T09:49:01Z` — **Hannah Lind**: feat: Add Next.js app shell and routing
 - `2022-08-06T10:55:16Z` — **Sofia Park**: Pin pnpm workspace package versions behind feature flag
 - `2022-08-06T11:57:04Z` — **Theo Martin**: Add prettier and editorconfig defaults with better error codes
@@ -44,3 +43,4 @@ Progress: 544 / 37897
 - `2022-08-08T09:40:53Z` — **Riley Brooks**: Rotate default JWT secrets in examples only across packages
 - `2022-08-08T10:26:51Z` — **Diego Alvarez**: Add RBAC deny-path coverage across packages
 - `2022-08-08T10:30:35Z` — **Kai Nakamura**: perf: Reduce N+1 on team member listing with better error codes
+- `2022-08-08T11:07:54Z` — **Grace Osei**: Add RBAC middleware for protected routes with better error codes

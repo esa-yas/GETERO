@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 544
-- when: 2022-08-08T10:30:35Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 545
+- when: 2022-08-08T11:07:54Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Reduce N+1 on team member listing with better error codes
-- checksum: 95e3a52ae153f53d5cf3844f04676fdf6185f4f8200ce501683cdc1257f99313
+- kind: feat
+- message: Add RBAC middleware for protected routes with better error codes
+- checksum: 63331331f9b6effa62ef3dd8197b44ee786c00041348462b17679fe0b34cbaa2
