@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 535
-- when: 2022-08-07T19:42:48Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 536
+- when: 2022-08-08T00:09:22Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add unit tests for password hashing helpers
-- checksum: a5821cde5895bcd5998820842c293fd590acea1c27ce8db9622cefa162c363ae
+- kind: fix
+- message: fix: Fix session refresh race on concurrent tabs behind feature flag
+- checksum: d4fe85b21ccf3efa09958e9f0ecdc645942492ef2df404e18f934bfb75f1f2a7
