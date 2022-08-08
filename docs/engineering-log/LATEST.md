@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 556
-- when: 2022-08-08T17:01:58Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 557
+- when: 2022-08-08T19:19:34Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add tenant context resolver from JWT claims (#1556)
-- checksum: 53e8e5c8a7dcce0a74665b072dd500fe38c7ad39ab1bb7ddd269e4f75f4f0cbe
+- message: feat: Add audit log table and write helper for multi-tenant path
+- checksum: a8e01a2a24cc9af5a655aaa22cd66ffef28aa85354580e7cc59ba0f2e46b462e
