@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 554
-- when: 2022-08-08T16:33:26Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 555
+- when: 2022-08-08T16:37:13Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: feat
-- message: Add user authentication registration endpoint
-- checksum: 4d147092a1b941760f1f3eb6f65d831efac1a1f836c1e012dd2fc50ac3e6afed
+- kind: refactor
+- message: refactor: Refactor auth service into modular handlers
+- checksum: 461d535f80e6e82ab6f555091de0f138b8c9ac67afdc09ab9c847eb29a6c464f
