@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 546 / 37897
+Progress: 547 / 37897
 
-- `2022-08-06T10:55:16Z` — **Sofia Park**: Pin pnpm workspace package versions behind feature flag
 - `2022-08-06T11:57:04Z` — **Theo Martin**: Add prettier and editorconfig defaults with better error codes
 - `2022-08-06T13:04:58Z` — **Sofia Park**: Add organization isolation query tests across packages
 - `2022-08-06T13:24:46Z` — **Grace Osei**: Sync .env.example with new auth vars
@@ -44,3 +43,4 @@ Progress: 546 / 37897
 - `2022-08-08T10:30:35Z` — **Kai Nakamura**: perf: Reduce N+1 on team member listing with better error codes
 - `2022-08-08T11:07:54Z` — **Grace Osei**: Add RBAC middleware for protected routes with better error codes
 - `2022-08-08T12:57:31Z` — **Theo Martin**: Sanitize error messages in production mode
+- `2022-08-08T13:53:04Z` — **Marcus Webb**: Sync .env.example with new auth vars after incident review

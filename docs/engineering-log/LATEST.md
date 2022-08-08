@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 546
-- when: 2022-08-08T12:57:31Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 547
+- when: 2022-08-08T13:53:04Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: security
-- message: Sanitize error messages in production mode
-- checksum: a0a3aab4a27ef71d59e0e1af90c463035d2e4629d553151f19d47267ddb374d6
+- kind: chore
+- message: Sync .env.example with new auth vars after incident review
+- checksum: ee1c3e7386ed74803c0d5f2a3d519575018c15d2699995e7216a8d0b1bebe6a1
