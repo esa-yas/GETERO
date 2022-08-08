@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 547
-- when: 2022-08-08T13:53:04Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 548
+- when: 2022-08-08T14:14:04Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
 - kind: chore
-- message: Sync .env.example with new auth vars after incident review
-- checksum: ee1c3e7386ed74803c0d5f2a3d519575018c15d2699995e7216a8d0b1bebe6a1
+- message: Adjust CI cache keys for node modules
+- checksum: fb7903f440acd4e42d7edb36fda4faa9f7cae53e79454aa6612147a7942ff4d1
