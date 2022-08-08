@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 541
-- when: 2022-08-08T08:44:08Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 542
+- when: 2022-08-08T09:40:53Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: feat
-- message: Add team membership association table
-- checksum: 4ade24e00d542c905bc47ec43c50ab070ca808da3c741eb5d34a0d098cadfa17
+- kind: security
+- message: Rotate default JWT secrets in examples only across packages
+- checksum: e820b8717c0424fbb795554648e06e734c9efab2eaebae6b42017bffcfb69c23
