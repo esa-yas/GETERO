@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 552
-- when: 2022-08-08T15:54:34Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 553
+- when: 2022-08-08T16:23:09Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: perf
-- message: Optimize organization membership lookup with better error codes
-- checksum: 028630557b48fde6c4e86159416e5d86e5b71b56690c31d527ec67acaff7ea83
+- kind: refactor
+- message: Simplify organization repository queries
+- checksum: 418d4a6d255e32b6c7126712bf73a8dcadc52fe7bfd2c851072efee40c7a4663
