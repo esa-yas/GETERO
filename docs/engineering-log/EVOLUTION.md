@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 550 / 37897
+Progress: 551 / 37897
 
-- `2022-08-06T14:39:29Z` — **Sofia Park**: Add OpenAPI swagger plugin registration in API gateway
 - `2022-08-06T15:29:54Z` — **Amira Hassan**: fix: Fix JWT expiry skew between api nodes
 - `2022-08-06T16:25:25Z` — **Noah Okonkwo**: Fix session refresh race on concurrent tabs
 - `2022-08-06T19:03:22Z` — **Kai Nakamura**: Document architecture decision for monorepo
@@ -44,3 +43,4 @@ Progress: 550 / 37897
 - `2022-08-08T14:14:04Z` — **Sofia Park**: Adjust CI cache keys for node modules
 - `2022-08-08T14:26:05Z` — **Sofia Park**: refactor: Refactor error response envelope format for multi-tenant path
 - `2022-08-08T15:02:10Z` — **Grace Osei**: Add auth login happy-path test (#1550)
+- `2022-08-08T15:04:03Z` — **Diego Alvarez**: feat: Add RBAC middleware for protected routes
