@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 586
-- when: 2022-08-09T23:02:25Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 587
+- when: 2022-08-09T23:52:37Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix unique email constraint across tenants
-- checksum: 80e5d9d188e4de5846c8b13fbe92b75f703283d06a6c337aed511e422bff77d2
+- kind: security
+- message: Add rate limiting to auth endpoints behind feature flag
+- checksum: db3d1c8f707d576604a063c67ef8c645dbdb68a247b95dae4d0c184a15943400

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 586 / 37897
+Progress: 587 / 37897
 
-- `2022-08-08T13:53:04Z` — **Marcus Webb**: Sync .env.example with new auth vars after incident review
 - `2022-08-08T14:14:04Z` — **Sofia Park**: Adjust CI cache keys for node modules
 - `2022-08-08T14:26:05Z` — **Sofia Park**: refactor: Refactor error response envelope format for multi-tenant path
 - `2022-08-08T15:02:10Z` — **Grace Osei**: Add auth login happy-path test (#1550)
@@ -44,3 +43,4 @@ Progress: 586 / 37897
 - `2022-08-09T19:28:50Z` — **Theo Martin**: security: Rotate default JWT secrets in examples only
 - `2022-08-09T20:21:22Z` — **Theo Martin**: fix: Fix invite token expiry timezone bug
 - `2022-08-09T23:02:25Z` — **Jonah Blake**: fix: Fix unique email constraint across tenants
+- `2022-08-09T23:52:37Z` — **Priya Nair**: Add rate limiting to auth endpoints behind feature flag
