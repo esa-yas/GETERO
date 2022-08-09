@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 569
-- when: 2022-08-09T08:07:20Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 570
+- when: 2022-08-09T09:07:30Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: chore
-- message: Add prettier and editorconfig defaults
-- checksum: 45ec3b5843baf656d2459bdc8499183fa5b50e515163212a1d3938b34a2b9c76
+- kind: perf
+- message: Cache permission sets in request context
+- checksum: 81e3e3da1cd9709a5a9c0d4cc8092d4f864b977611f673b75f415dcdeaa37b9a
