@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 583
-- when: 2022-08-09T19:24:51Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 584
+- when: 2022-08-09T19:28:50Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
 - kind: security
-- message: security: Enforce helmet security headers on API
-- checksum: d422b0aa6a2e59a31432e2b39db2166b6060a16a1759d1e80967937ef1105f62
+- message: security: Rotate default JWT secrets in examples only
+- checksum: 1097ecc9a6dbea2754d5d52790438293adc4630940455ea1525e363b09ed83df

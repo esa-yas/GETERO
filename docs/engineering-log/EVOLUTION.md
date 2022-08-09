@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 583 / 37897
+Progress: 584 / 37897
 
-- `2022-08-08T10:30:35Z` — **Kai Nakamura**: perf: Reduce N+1 on team member listing with better error codes
 - `2022-08-08T11:07:54Z` — **Grace Osei**: Add RBAC middleware for protected routes with better error codes
 - `2022-08-08T12:57:31Z` — **Theo Martin**: Sanitize error messages in production mode
 - `2022-08-08T13:53:04Z` — **Marcus Webb**: Sync .env.example with new auth vars after incident review
@@ -44,3 +43,4 @@ Progress: 583 / 37897
 - `2022-08-09T19:01:47Z` — **Noah Okonkwo**: Extract pagination utility for list endpoints (#1581)
 - `2022-08-09T19:22:35Z` — **Diego Alvarez**: Refactor error response envelope format across packages
 - `2022-08-09T19:24:51Z` — **Marcus Webb**: security: Enforce helmet security headers on API
+- `2022-08-09T19:28:50Z` — **Theo Martin**: security: Rotate default JWT secrets in examples only
