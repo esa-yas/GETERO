@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 568
-- when: 2022-08-09T07:55:29Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 569
+- when: 2022-08-09T08:07:20Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix session refresh race on concurrent tabs for multi-tenant path
-- checksum: 55019fa2dc1c47defc62b21299e4565cd88b0300e7ffb836559f4e2562f55988
+- kind: chore
+- message: Add prettier and editorconfig defaults
+- checksum: 45ec3b5843baf656d2459bdc8499183fa5b50e515163212a1d3938b34a2b9c76
