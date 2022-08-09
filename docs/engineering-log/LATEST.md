@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 575
-- when: 2022-08-09T14:56:29Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 576
+- when: 2022-08-09T15:04:20Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add integration test for health endpoints
-- checksum: 11d023d82ab4037b42b68fbb5b2f02f92f6e13c76e1a067b0173f82586256cdd
+- kind: fix
+- message: Fix session refresh race on concurrent tabs
+- checksum: 617a3be8d170d907c6d8ee36dfa46fcfcd6e7b3d34747b41e093e232dc75cdda
