@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 570
-- when: 2022-08-09T09:07:30Z
+- commit_index: 571
+- when: 2022-08-09T10:11:04Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: perf
-- message: Cache permission sets in request context
-- checksum: 81e3e3da1cd9709a5a9c0d4cc8092d4f864b977611f673b75f415dcdeaa37b9a
+- kind: docs
+- message: docs: Update contributing guidelines for API modules
+- checksum: 2146a89a70dd154b52c9eed829db3ece8ba738129b5c16091a68a0adae9381bc
