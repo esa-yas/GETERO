@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 578 / 37897
+Progress: 579 / 37897
 
-- `2022-08-08T08:11:17Z` — **Leo Petrov**: Add RBAC middleware for protected routes across packages
 - `2022-08-08T08:43:16Z` — **Grace Osei**: test: Add unit tests for password hashing helpers after incident review
 - `2022-08-08T08:44:08Z` — **Priya Nair**: Add team membership association table
 - `2022-08-08T09:40:53Z` — **Riley Brooks**: Rotate default JWT secrets in examples only across packages
@@ -44,3 +43,4 @@ Progress: 578 / 37897
 - `2022-08-09T15:04:20Z` — **Elena Rossi**: Fix session refresh race on concurrent tabs
 - `2022-08-09T16:17:35Z` — **Grace Osei**: fix: Fix missing index on audit_logs.created_at after incident review
 - `2022-08-09T17:38:58Z` — **Diego Alvarez**: security: Harden password policy validation after incident review
+- `2022-08-09T17:56:27Z` — **Leo Petrov**: Add rate limiting to auth endpoints
