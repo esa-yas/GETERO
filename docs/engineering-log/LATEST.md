@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 576
-- when: 2022-08-09T15:04:20Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 577
+- when: 2022-08-09T16:17:35Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
 - kind: fix
-- message: Fix session refresh race on concurrent tabs
-- checksum: 617a3be8d170d907c6d8ee36dfa46fcfcd6e7b3d34747b41e093e232dc75cdda
+- message: fix: Fix missing index on audit_logs.created_at after incident review
+- checksum: 716ec8fd6ed8f2bcb6bb7e639529c36159dba559437aa924e77b1570f30e833e
