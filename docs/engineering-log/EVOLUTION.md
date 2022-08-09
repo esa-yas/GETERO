@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 584 / 37897
+Progress: 585 / 37897
 
-- `2022-08-08T11:07:54Z` — **Grace Osei**: Add RBAC middleware for protected routes with better error codes
 - `2022-08-08T12:57:31Z` — **Theo Martin**: Sanitize error messages in production mode
 - `2022-08-08T13:53:04Z` — **Marcus Webb**: Sync .env.example with new auth vars after incident review
 - `2022-08-08T14:14:04Z` — **Sofia Park**: Adjust CI cache keys for node modules
@@ -44,3 +43,4 @@ Progress: 584 / 37897
 - `2022-08-09T19:22:35Z` — **Diego Alvarez**: Refactor error response envelope format across packages
 - `2022-08-09T19:24:51Z` — **Marcus Webb**: security: Enforce helmet security headers on API
 - `2022-08-09T19:28:50Z` — **Theo Martin**: security: Rotate default JWT secrets in examples only
+- `2022-08-09T20:21:22Z` — **Theo Martin**: fix: Fix invite token expiry timezone bug
