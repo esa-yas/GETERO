@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 574
-- when: 2022-08-09T14:14:02Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 575
+- when: 2022-08-09T14:56:29Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: refactor
-- message: Simplify organization repository queries
-- checksum: ece4f02c3637d99de3ea53294e21fba6f34d50eeff785847b3fa85064b180039
+- kind: test
+- message: test: Add integration test for health endpoints
+- checksum: 11d023d82ab4037b42b68fbb5b2f02f92f6e13c76e1a067b0173f82586256cdd
