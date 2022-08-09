@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 561 / 37897
+Progress: 562 / 37897
 
-- `2022-08-07T07:18:17Z` — **Leo Petrov**: Fix session refresh race on concurrent tabs across packages
 - `2022-08-07T09:18:07Z` — **Theo Martin**: Add unit tests for password hashing helpers with better error codes
 - `2022-08-07T11:01:32Z` — **Riley Brooks**: feat: Add structured logging with request ids
 - `2022-08-07T11:38:25Z` — **Marcus Webb**: Optimize organization membership lookup
@@ -44,3 +43,4 @@ Progress: 561 / 37897
 - `2022-08-08T21:48:50Z` — **Diego Alvarez**: refactor: Refactor auth service into modular handlers across packages
 - `2022-08-09T00:57:51Z` — **Priya Nair**: feat: Add department model and CRUD routes
 - `2022-08-09T03:41:22Z` — **Diego Alvarez**: Add team membership association table after incident review
+- `2022-08-09T03:43:59Z` — **Amira Hassan**: fix: Fix department soft-delete filtering after incident review

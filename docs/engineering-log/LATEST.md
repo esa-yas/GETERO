@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 561
-- when: 2022-08-09T03:41:22Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 562
+- when: 2022-08-09T03:43:59Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: feat
-- message: Add team membership association table after incident review
-- checksum: 6d5e88fc395aea3d72a023dd0459efdb49e232ed4d45e0ebf5de594ba7167112
+- kind: fix
+- message: fix: Fix department soft-delete filtering after incident review
+- checksum: 0cdf63a2548e411e7068698a0af1d3aa6b369d97417eee7ba2ca690a44252580
