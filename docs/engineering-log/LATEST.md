@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 606
-- when: 2022-08-10T14:12:52Z
+- commit_index: 607
+- when: 2022-08-10T14:27:52Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: perf
-- message: Cache permission sets in request context (#1606)
-- checksum: c9c877dfc46cf5fe89e58e00220888e4645fa4ab754586456876f310c20d8b7a
+- kind: test
+- message: test: Add organization isolation query tests
+- checksum: e095e4fff45c8e71d6c465e49dac69ec2e6763cf0e83d9481c00582d11a8e9ec
