@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 608 / 37897
+Progress: 609 / 37897
 
-- `2022-08-09T08:07:20Z` — **Leo Petrov**: Add prettier and editorconfig defaults
 - `2022-08-09T09:07:30Z` — **Hannah Lind**: Cache permission sets in request context
 - `2022-08-09T10:11:04Z` — **Hannah Lind**: docs: Update contributing guidelines for API modules
 - `2022-08-09T11:22:42Z` — **Leo Petrov**: Sanitize error messages in production mode with better error codes
@@ -44,3 +43,4 @@ Progress: 608 / 37897
 - `2022-08-10T14:12:52Z` — **Ava Chen**: Cache permission sets in request context (#1606)
 - `2022-08-10T14:27:52Z` — **Ava Chen**: test: Add organization isolation query tests
 - `2022-08-10T14:57:57Z` — **Ava Chen**: fix: Fix JWT expiry skew between api nodes behind feature flag
+- `2022-08-10T15:15:32Z` — **Grace Osei**: fix: Fix unique email constraint across tenants for multi-tenant path
