@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 599 / 37897
+Progress: 600 / 37897
 
-- `2022-08-09T00:57:51Z` — **Priya Nair**: feat: Add department model and CRUD routes
 - `2022-08-09T03:41:22Z` — **Diego Alvarez**: Add team membership association table after incident review
 - `2022-08-09T03:43:59Z` — **Amira Hassan**: fix: Fix department soft-delete filtering after incident review
 - `2022-08-09T04:26:30Z` — **Diego Alvarez**: feat: Add environment config validation with zod after incident review
@@ -44,3 +43,4 @@ Progress: 599 / 37897
 - `2022-08-10T09:14:27Z` — **Marcus Webb**: Add health check endpoints for API with better error codes
 - `2022-08-10T09:30:31Z` — **Theo Martin**: chore: Adjust CI cache keys for node modules
 - `2022-08-10T09:43:32Z` — **Diego Alvarez**: Fix CORS credentials for local web origin (#1599)
+- `2022-08-10T10:05:03Z` — **Diego Alvarez**: Update contributing guidelines for API modules
