@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 601
-- when: 2022-08-10T10:20:08Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 602
+- when: 2022-08-10T11:47:02Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix password hash comparison timing leak path (#1601)
-- checksum: 6fa26bd12f555fc5f14a62ea2ff860f291d0f5d29925f241b74131f2598b9885
+- kind: docs
+- message: docs: Update contributing guidelines for API modules
+- checksum: c465adf9afc1544d3c0c8a98b12f5b888deea8728d0aadf7ac20d4f7a0c539cf

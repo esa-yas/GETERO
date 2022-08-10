@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 601 / 37897
+Progress: 602 / 37897
 
-- `2022-08-09T03:43:59Z` — **Amira Hassan**: fix: Fix department soft-delete filtering after incident review
 - `2022-08-09T04:26:30Z` — **Diego Alvarez**: feat: Add environment config validation with zod after incident review
 - `2022-08-09T05:03:26Z` — **Ava Chen**: feat: Add team membership association table
 - `2022-08-09T05:11:38Z` — **Grace Osei**: test: Add auth login happy-path test
@@ -44,3 +43,4 @@ Progress: 601 / 37897
 - `2022-08-10T09:43:32Z` — **Diego Alvarez**: Fix CORS credentials for local web origin (#1599)
 - `2022-08-10T10:05:03Z` — **Diego Alvarez**: Update contributing guidelines for API modules
 - `2022-08-10T10:20:08Z` — **Leo Petrov**: Fix password hash comparison timing leak path (#1601)
+- `2022-08-10T11:47:02Z` — **Riley Brooks**: docs: Update contributing guidelines for API modules
