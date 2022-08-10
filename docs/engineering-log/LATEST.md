@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 617
-- when: 2022-08-10T19:54:11Z
+- commit_index: 618
+- when: 2022-08-10T20:14:06Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Add composite index on users.email (#1617)
-- checksum: d7b2a538010fe9e6134cfdce0928cc90dfe98ff0c3928ee8542987f59e9eee6b
+- kind: feat
+- message: Add PostgreSQL docker compose service
+- checksum: 4efb2e221500edb35d5152b9df24c46dcde7e9146e48acd560cfd801cb956aba
