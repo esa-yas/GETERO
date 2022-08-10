@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 611 / 37897
+Progress: 612 / 37897
 
-- `2022-08-09T11:22:42Z` — **Leo Petrov**: Sanitize error messages in production mode with better error codes
 - `2022-08-09T11:58:13Z` — **Elena Rossi**: Upgrade TypeScript toolchain (#1573)
 - `2022-08-09T14:14:02Z` — **Marcus Webb**: Simplify organization repository queries
 - `2022-08-09T14:56:29Z` — **Leo Petrov**: test: Add integration test for health endpoints
@@ -44,3 +43,4 @@ Progress: 611 / 37897
 - `2022-08-10T15:15:32Z` — **Grace Osei**: fix: Fix unique email constraint across tenants for multi-tenant path
 - `2022-08-10T15:22:25Z` — **Elena Rossi**: Fix missing index on audit_logs.created_at across packages
 - `2022-08-10T15:44:50Z` — **Noah Okonkwo**: Harden password policy validation with better error codes
+- `2022-08-10T17:31:03Z` — **Jonah Blake**: Fix department soft-delete filtering

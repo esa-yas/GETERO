@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 611
-- when: 2022-08-10T15:44:50Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 612
+- when: 2022-08-10T17:31:03Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: security
-- message: Harden password policy validation with better error codes
-- checksum: 0dc5ab6111a1200c401f66564bb86dc1cb64d861b1d11045fb4dd8a72121ca34
+- kind: fix
+- message: Fix department soft-delete filtering
+- checksum: a75344e7fb1c9c865f0ce9d53002d7269a43bba8e66498630afd73ec70fc0385
