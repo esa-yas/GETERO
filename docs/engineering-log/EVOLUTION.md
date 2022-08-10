@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 591 / 37897
+Progress: 592 / 37897
 
-- `2022-08-08T15:54:34Z` — **Priya Nair**: Optimize organization membership lookup with better error codes
 - `2022-08-08T16:23:09Z` — **Leo Petrov**: Simplify organization repository queries
 - `2022-08-08T16:33:26Z` — **Priya Nair**: Add user authentication registration endpoint
 - `2022-08-08T16:37:13Z` — **Ava Chen**: refactor: Refactor auth service into modular handlers
@@ -44,3 +43,4 @@ Progress: 591 / 37897
 - `2022-08-10T02:02:31Z` — **Jonah Blake**: feat: Add team membership association table across packages
 - `2022-08-10T05:27:44Z` — **Noah Okonkwo**: chore: Add prettier and editorconfig defaults in API gateway
 - `2022-08-10T06:04:07Z` — **Hannah Lind**: security: Add rate limiting to auth endpoints after incident review
+- `2022-08-10T07:10:37Z` — **Hannah Lind**: fix: Fix CORS credentials for local web origin after incident review
