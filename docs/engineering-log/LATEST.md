@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 612
-- when: 2022-08-10T17:31:03Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 613
+- when: 2022-08-10T18:08:49Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
 - kind: fix
-- message: Fix department soft-delete filtering
-- checksum: a75344e7fb1c9c865f0ce9d53002d7269a43bba8e66498630afd73ec70fc0385
+- message: fix: Fix password hash comparison timing leak path
+- checksum: b7589ddf485847ebd4e75ef68852ce874cc4a82fc0796343a1c44e3b6976f180
