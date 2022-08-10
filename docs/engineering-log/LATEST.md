@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 602
-- when: 2022-08-10T11:47:02Z
+- commit_index: 603
+- when: 2022-08-10T13:32:56Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Update contributing guidelines for API modules
-- checksum: c465adf9afc1544d3c0c8a98b12f5b888deea8728d0aadf7ac20d4f7a0c539cf
+- kind: refactor
+- message: refactor: Refactor error response envelope format for multi-tenant path
+- checksum: 85a76a186edab644ac32b622f4d49ce27fb80e83a7ff60506b79b38303801b7d
