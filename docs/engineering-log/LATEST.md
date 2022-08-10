@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 609
-- when: 2022-08-10T15:15:32Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 610
+- when: 2022-08-10T15:22:25Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
 - kind: fix
-- message: fix: Fix unique email constraint across tenants for multi-tenant path
-- checksum: fca90d8f3e68d156ed8b2e5e5e746e02c533f230bb541bc0d456b00087ddc5ee
+- message: Fix missing index on audit_logs.created_at across packages
+- checksum: 9bcc4cffe0f6fd4ac6c71fb7a0e8ec5465670e3d0f3d3367e4fb2529a08118ea
