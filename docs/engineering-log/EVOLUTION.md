@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 613 / 37897
+Progress: 614 / 37897
 
-- `2022-08-09T14:14:02Z` — **Marcus Webb**: Simplify organization repository queries
 - `2022-08-09T14:56:29Z` — **Leo Petrov**: test: Add integration test for health endpoints
 - `2022-08-09T15:04:20Z` — **Elena Rossi**: Fix session refresh race on concurrent tabs
 - `2022-08-09T16:17:35Z` — **Grace Osei**: fix: Fix missing index on audit_logs.created_at after incident review
@@ -44,3 +43,4 @@ Progress: 613 / 37897
 - `2022-08-10T15:44:50Z` — **Noah Okonkwo**: Harden password policy validation with better error codes
 - `2022-08-10T17:31:03Z` — **Jonah Blake**: Fix department soft-delete filtering
 - `2022-08-10T18:08:49Z` — **Diego Alvarez**: fix: Fix password hash comparison timing leak path
+- `2022-08-10T18:13:07Z` — **Theo Martin**: Rotate default JWT secrets in examples only after incident review
