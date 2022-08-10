@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 619
-- when: 2022-08-10T21:01:37Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 620
+- when: 2022-08-10T22:18:06Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: feat
-- message: Add environment config validation with zod
-- checksum: 0a950c54528dc28a5ece4096d8941f8ddc252def45b2f482c3a141d2ef7c1cf0
+- kind: fix
+- message: fix: Fix CORS credentials for local web origin (#1620)
+- checksum: 88912ba0b07678a199375947eebc61275b66a36f4c5dfec25966eab201ce3279
