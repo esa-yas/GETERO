@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 595
-- when: 2022-08-10T08:20:00Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 596
+- when: 2022-08-10T09:13:59Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add health check endpoints for API behind feature flag
-- checksum: 3dda4d8edb4bb1f0da727e38ccf34d75af728118406eaf63c609d1d9a39834fe
+- message: feat: Add initial Prisma schema for organizations for multi-tenant path
+- checksum: 749cd854476d9b54dda3f7934d70529daf4100168b573f25f1640dfd45c674f8

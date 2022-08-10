@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 595 / 37897
+Progress: 596 / 37897
 
-- `2022-08-08T17:01:58Z` — **Leo Petrov**: feat: Add tenant context resolver from JWT claims (#1556)
 - `2022-08-08T19:19:34Z` — **Hannah Lind**: feat: Add audit log table and write helper for multi-tenant path
 - `2022-08-08T20:41:12Z` — **Hannah Lind**: feat: Add user authentication registration endpoint
 - `2022-08-08T21:48:50Z` — **Diego Alvarez**: refactor: Refactor auth service into modular handlers across packages
@@ -44,3 +43,4 @@ Progress: 595 / 37897
 - `2022-08-10T08:13:16Z` — **Noah Okonkwo**: chore: Adjust CI cache keys for node modules with better error codes
 - `2022-08-10T08:14:16Z` — **Priya Nair**: Sync .env.example with new auth vars in API gateway
 - `2022-08-10T08:20:00Z` — **Priya Nair**: feat: Add health check endpoints for API behind feature flag
+- `2022-08-10T09:13:59Z` — **Marcus Webb**: feat: Add initial Prisma schema for organizations for multi-tenant path
