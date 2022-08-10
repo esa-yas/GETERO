@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 603
-- when: 2022-08-10T13:32:56Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 604
+- when: 2022-08-10T13:33:51Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor error response envelope format for multi-tenant path
-- checksum: 85a76a186edab644ac32b622f4d49ce27fb80e83a7ff60506b79b38303801b7d
+- kind: docs
+- message: docs: Document architecture decision for monorepo
+- checksum: 7c409adc77e680c02c34d3ab3449377c8cedd591d5138b83d4dc3f124bd42ea3
