@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 593
-- when: 2022-08-10T08:13:16Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 594
+- when: 2022-08-10T08:14:16Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
 - kind: chore
-- message: chore: Adjust CI cache keys for node modules with better error codes
-- checksum: 9d747dc0a22d4e7ecec9b5318afaeec7e24b024d97aaef3a456f1debbc9c08eb
+- message: Sync .env.example with new auth vars in API gateway
+- checksum: 0595a9f8cb6c464728b7662d48e4ac65c6358d4e5dd5256d3e4426049994cf9d

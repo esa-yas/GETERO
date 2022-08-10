@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 593 / 37897
+Progress: 594 / 37897
 
-- `2022-08-08T16:33:26Z` — **Priya Nair**: Add user authentication registration endpoint
 - `2022-08-08T16:37:13Z` — **Ava Chen**: refactor: Refactor auth service into modular handlers
 - `2022-08-08T17:01:58Z` — **Leo Petrov**: feat: Add tenant context resolver from JWT claims (#1556)
 - `2022-08-08T19:19:34Z` — **Hannah Lind**: feat: Add audit log table and write helper for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 593 / 37897
 - `2022-08-10T06:04:07Z` — **Hannah Lind**: security: Add rate limiting to auth endpoints after incident review
 - `2022-08-10T07:10:37Z` — **Hannah Lind**: fix: Fix CORS credentials for local web origin after incident review
 - `2022-08-10T08:13:16Z` — **Noah Okonkwo**: chore: Adjust CI cache keys for node modules with better error codes
+- `2022-08-10T08:14:16Z` — **Priya Nair**: Sync .env.example with new auth vars in API gateway
