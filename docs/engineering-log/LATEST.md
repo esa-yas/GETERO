@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 587
-- when: 2022-08-09T23:52:37Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 588
+- when: 2022-08-10T00:29:50Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: security
-- message: Add rate limiting to auth endpoints behind feature flag
-- checksum: db3d1c8f707d576604a063c67ef8c645dbdb68a247b95dae4d0c184a15943400
+- kind: docs
+- message: docs: Update contributing guidelines for API modules across packages
+- checksum: 8dfe8c6871821f90df4f12bc2aafe98cdb3cdd445b55b7992007c2cb4e97a24d
