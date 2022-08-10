@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 597
-- when: 2022-08-10T09:14:27Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 598
+- when: 2022-08-10T09:30:31Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: feat
-- message: Add health check endpoints for API with better error codes
-- checksum: 4ee2e0d633cb156fb57f84b8096de8a74152d5abe015d03b71ec2e351ddd3b00
+- kind: chore
+- message: chore: Adjust CI cache keys for node modules
+- checksum: ea7f7aea9ad85c436fac59c638d30d859f5e098583c625a40b8c1b20639386e5
