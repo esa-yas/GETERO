@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 636
-- when: 2022-08-11T12:57:42Z
+- commit_index: 637
+- when: 2022-08-11T13:22:05Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add login page and auth form validation
-- checksum: f221d1f1edfab9b35b1285c8222f506bd9ec991af2e520a6689d0e3ec3ba75f0
+- kind: security
+- message: security: Add rate limiting to auth endpoints (#1637)
+- checksum: fb4ecbda19bc87d1186cecaac2c9dcb1b412d31c8f6b1cb55eb2b2da52bf1fe4
