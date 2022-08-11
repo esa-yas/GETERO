@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 631
-- when: 2022-08-11T09:53:04Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 632
+- when: 2022-08-11T10:51:44Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: feat
-- message: Add Next.js app shell and routing
-- checksum: e8fff01a536a5d3949f1032097db11e549a35cc7181afa4bc98c909d2e7696c8
+- kind: perf
+- message: Cache permission sets in request context
+- checksum: 19f8d58ada00ddc0ced5cf4ac4c100eda923b5b9dba7071f04a346784840afdc

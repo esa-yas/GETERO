@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 631 / 37897
+Progress: 632 / 37897
 
-- `2022-08-10T07:10:37Z` — **Hannah Lind**: fix: Fix CORS credentials for local web origin after incident review
 - `2022-08-10T08:13:16Z` — **Noah Okonkwo**: chore: Adjust CI cache keys for node modules with better error codes
 - `2022-08-10T08:14:16Z` — **Priya Nair**: Sync .env.example with new auth vars in API gateway
 - `2022-08-10T08:20:00Z` — **Priya Nair**: feat: Add health check endpoints for API behind feature flag
@@ -44,3 +43,4 @@ Progress: 631 / 37897
 - `2022-08-11T09:04:24Z` — **Sofia Park**: Add structured logging with request ids
 - `2022-08-11T09:04:47Z` — **Noah Okonkwo**: Sanitize error messages in production mode after incident review
 - `2022-08-11T09:53:04Z` — **Noah Okonkwo**: Add Next.js app shell and routing
+- `2022-08-11T10:51:44Z` — **Jonah Blake**: Cache permission sets in request context
