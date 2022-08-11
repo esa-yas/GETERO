@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 638 / 37897
+Progress: 639 / 37897
 
-- `2022-08-10T09:43:32Z` — **Diego Alvarez**: Fix CORS credentials for local web origin (#1599)
 - `2022-08-10T10:05:03Z` — **Diego Alvarez**: Update contributing guidelines for API modules
 - `2022-08-10T10:20:08Z` — **Leo Petrov**: Fix password hash comparison timing leak path (#1601)
 - `2022-08-10T11:47:02Z` — **Riley Brooks**: docs: Update contributing guidelines for API modules
@@ -44,3 +43,4 @@ Progress: 638 / 37897
 - `2022-08-11T12:57:42Z` — **Sofia Park**: feat: Add login page and auth form validation
 - `2022-08-11T13:22:05Z` — **Sofia Park**: security: Add rate limiting to auth endpoints (#1637)
 - `2022-08-11T13:42:30Z` — **Ava Chen**: feat: Add structured logging with request ids for multi-tenant path
+- `2022-08-11T14:21:34Z` — **Sofia Park**: Restructure packages shared types layout for multi-tenant path
