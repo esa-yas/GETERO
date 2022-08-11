@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 648 / 37897
+Progress: 649 / 37897
 
-- `2022-08-10T15:15:32Z` — **Grace Osei**: fix: Fix unique email constraint across tenants for multi-tenant path
 - `2022-08-10T15:22:25Z` — **Elena Rossi**: Fix missing index on audit_logs.created_at across packages
 - `2022-08-10T15:44:50Z` — **Noah Okonkwo**: Harden password policy validation with better error codes
 - `2022-08-10T17:31:03Z` — **Jonah Blake**: Fix department soft-delete filtering
@@ -44,3 +43,4 @@ Progress: 648 / 37897
 - `2022-08-11T18:01:16Z` — **Riley Brooks**: Fix password hash comparison timing leak path with better error codes
 - `2022-08-11T18:39:28Z` — **Priya Nair**: refactor: Refactor tenant middleware shared helper
 - `2022-08-11T19:29:40Z` — **Ava Chen**: Add monorepo workspace bootstrap
+- `2022-08-11T19:56:10Z` — **Priya Nair**: fix: Fix JWT expiry skew between api nodes in API gateway

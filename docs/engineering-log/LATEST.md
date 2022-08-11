@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 648
-- when: 2022-08-11T19:29:40Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 649
+- when: 2022-08-11T19:56:10Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: feat
-- message: Add monorepo workspace bootstrap
-- checksum: bab8576a60fb6db590e089b860f2ab734907417434fdce32a3d9fb24e2bd55fc
+- kind: fix
+- message: fix: Fix JWT expiry skew between api nodes in API gateway
+- checksum: 94278ae5183c83976b4a94f04a06681d7aabfa05b45e3b6dc5938c54bcbbb7bb
