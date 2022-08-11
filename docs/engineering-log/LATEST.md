@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 650
-- when: 2022-08-11T20:01:12Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 651
+- when: 2022-08-11T20:13:16Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor error response envelope format after incident review
-- checksum: 46c225ecd8c91511b186d63fb3a1f86248f5f0e151a869b39ff919e2366b23c6
+- kind: feat
+- message: feat: Add login page and auth form validation across packages
+- checksum: a136f0453d4d19f06c9520c8b079a6d24d028c478d8d4f0158388cbc60ce1c80

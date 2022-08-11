@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 650 / 37897
+Progress: 651 / 37897
 
-- `2022-08-10T15:44:50Z` — **Noah Okonkwo**: Harden password policy validation with better error codes
 - `2022-08-10T17:31:03Z` — **Jonah Blake**: Fix department soft-delete filtering
 - `2022-08-10T18:08:49Z` — **Diego Alvarez**: fix: Fix password hash comparison timing leak path
 - `2022-08-10T18:13:07Z` — **Theo Martin**: Rotate default JWT secrets in examples only after incident review
@@ -44,3 +43,4 @@ Progress: 650 / 37897
 - `2022-08-11T19:29:40Z` — **Ava Chen**: Add monorepo workspace bootstrap
 - `2022-08-11T19:56:10Z` — **Priya Nair**: fix: Fix JWT expiry skew between api nodes in API gateway
 - `2022-08-11T20:01:12Z` — **Diego Alvarez**: refactor: Refactor error response envelope format after incident review
+- `2022-08-11T20:13:16Z` — **Theo Martin**: feat: Add login page and auth form validation across packages
