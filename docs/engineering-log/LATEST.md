@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 628
-- when: 2022-08-11T08:20:58Z
+- commit_index: 629
+- when: 2022-08-11T09:04:24Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: chore
-- message: Upgrade TypeScript toolchain with better error codes
-- checksum: dd200406d8cba2657e034bfc10cdd1b306b3d3ca394d583d19f9b8217a2e6697
+- kind: feat
+- message: Add structured logging with request ids
+- checksum: c6726910d35604df6f76db47133e48a5403372006e128a4fc23f038625486d9b
