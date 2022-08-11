@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 623
-- when: 2022-08-11T03:37:38Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 624
+- when: 2022-08-11T06:41:39Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add RBAC middleware for protected routes with better error codes
-- checksum: 1e6fe463a54389cca4e7617fa52789bd2b021595d4b9365c27d0fb9beb0273ef
+- kind: perf
+- message: Optimize organization membership lookup
+- checksum: 909bff0facdc2d1c2244446ee68dc351495dec3646e0fa12d7669e4686507034
