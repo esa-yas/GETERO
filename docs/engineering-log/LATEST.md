@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 651
-- when: 2022-08-11T20:13:16Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 652
+- when: 2022-08-11T20:57:32Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add login page and auth form validation across packages
-- checksum: a136f0453d4d19f06c9520c8b079a6d24d028c478d8d4f0158388cbc60ce1c80
+- message: feat: Add team membership association table behind feature flag
+- checksum: 1195ccc632fc6898df5206fdd8e94ddbb4a3d39ca26998cc372bb85c0670f4d2

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 651 / 37897
+Progress: 652 / 37897
 
-- `2022-08-10T17:31:03Z` — **Jonah Blake**: Fix department soft-delete filtering
 - `2022-08-10T18:08:49Z` — **Diego Alvarez**: fix: Fix password hash comparison timing leak path
 - `2022-08-10T18:13:07Z` — **Theo Martin**: Rotate default JWT secrets in examples only after incident review
 - `2022-08-10T18:52:00Z` — **Leo Petrov**: security: Harden password policy validation after incident review
@@ -44,3 +43,4 @@ Progress: 651 / 37897
 - `2022-08-11T19:56:10Z` — **Priya Nair**: fix: Fix JWT expiry skew between api nodes in API gateway
 - `2022-08-11T20:01:12Z` — **Diego Alvarez**: refactor: Refactor error response envelope format after incident review
 - `2022-08-11T20:13:16Z` — **Theo Martin**: feat: Add login page and auth form validation across packages
+- `2022-08-11T20:57:32Z` — **Elena Rossi**: feat: Add team membership association table behind feature flag
