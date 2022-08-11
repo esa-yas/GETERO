@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 621 / 37897
+Progress: 622 / 37897
 
-- `2022-08-09T19:22:35Z` — **Diego Alvarez**: Refactor error response envelope format across packages
 - `2022-08-09T19:24:51Z` — **Marcus Webb**: security: Enforce helmet security headers on API
 - `2022-08-09T19:28:50Z` — **Theo Martin**: security: Rotate default JWT secrets in examples only
 - `2022-08-09T20:21:22Z` — **Theo Martin**: fix: Fix invite token expiry timezone bug
@@ -44,3 +43,4 @@ Progress: 621 / 37897
 - `2022-08-10T21:01:37Z` — **Leo Petrov**: Add environment config validation with zod
 - `2022-08-10T22:18:06Z` — **Amira Hassan**: fix: Fix CORS credentials for local web origin (#1620)
 - `2022-08-11T00:44:18Z` — **Grace Osei**: Add organization isolation query tests
+- `2022-08-11T02:30:24Z` — **Grace Osei**: Clarify local development bootstrap steps
