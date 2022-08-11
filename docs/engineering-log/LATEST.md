@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 643
-- when: 2022-08-11T16:36:14Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 644
+- when: 2022-08-11T16:52:48Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add integration test for health endpoints after incident review
-- checksum: 3d7ffa82372051f28f4e2f8f8a8a39ed6c718af0f1e869b30b6a61e27d1b351f
+- kind: docs
+- message: docs: Add ADR for JWT session strategy behind feature flag
+- checksum: 7d01dbc518ace8b740e33854a60c60a88515ca91c659ad76c6c42266bde10a54
