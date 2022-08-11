@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 634
-- when: 2022-08-11T11:33:23Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 635
+- when: 2022-08-11T12:36:27Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add organization isolation query tests behind feature flag
-- checksum: db4a20f34f3a54f1ac35bd9c25f31f4e7866a247ae95ee3809a8aa3a3ebb1f8c
+- kind: feat
+- message: Add role and permission seed data after incident review
+- checksum: 83c91d3bdbb74d376fd51bdf293c4a1dfbee857228979c36d654e3c65f9ec88a
