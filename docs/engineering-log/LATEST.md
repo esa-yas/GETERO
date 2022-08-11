@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 652
-- when: 2022-08-11T20:57:32Z
+- commit_index: 653
+- when: 2022-08-11T21:04:08Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add team membership association table behind feature flag
-- checksum: 1195ccc632fc6898df5206fdd8e94ddbb4a3d39ca26998cc372bb85c0670f4d2
+- kind: fix
+- message: Fix CORS credentials for local web origin behind feature flag
+- checksum: ca3227e8b9d347777426d74e74013196021b16f009057b2454a8041eb620ffdf
