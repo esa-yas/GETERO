@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 646 / 37897
+Progress: 647 / 37897
 
-- `2022-08-10T14:27:52Z` — **Ava Chen**: test: Add organization isolation query tests
 - `2022-08-10T14:57:57Z` — **Ava Chen**: fix: Fix JWT expiry skew between api nodes behind feature flag
 - `2022-08-10T15:15:32Z` — **Grace Osei**: fix: Fix unique email constraint across tenants for multi-tenant path
 - `2022-08-10T15:22:25Z` — **Elena Rossi**: Fix missing index on audit_logs.created_at across packages
@@ -44,3 +43,4 @@ Progress: 646 / 37897
 - `2022-08-11T16:52:48Z` — **Sofia Park**: docs: Add ADR for JWT session strategy behind feature flag
 - `2022-08-11T17:56:32Z` — **Leo Petrov**: Add audit log table and write helper with better error codes
 - `2022-08-11T18:01:16Z` — **Riley Brooks**: Fix password hash comparison timing leak path with better error codes
+- `2022-08-11T18:39:28Z` — **Priya Nair**: refactor: Refactor tenant middleware shared helper
