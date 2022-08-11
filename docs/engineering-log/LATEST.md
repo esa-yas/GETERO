@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 632
-- when: 2022-08-11T10:51:44Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 633
+- when: 2022-08-11T11:30:29Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: perf
-- message: Cache permission sets in request context
-- checksum: 19f8d58ada00ddc0ced5cf4ac4c100eda923b5b9dba7071f04a346784840afdc
+- kind: docs
+- message: Document multi-tenancy isolation rules across packages
+- checksum: 49a6e248171e8f0d604bf2d28d514f94a8dd6a08c7eddf1872f77f3cfa1adca0
