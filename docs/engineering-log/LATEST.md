@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 639
-- when: 2022-08-11T14:21:34Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 640
+- when: 2022-08-11T14:38:28Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: refactor
-- message: Restructure packages shared types layout for multi-tenant path
-- checksum: e951d6fe0363f33564d8b310a7b46526f6809393c45deeac59f8d5bd50b15fa6
+- kind: docs
+- message: Clarify local development bootstrap steps after incident review
+- checksum: 5d7ba2dc99f002558b1269552e5c09c5c5cd54f78d654f04e954f5cb7c6beac9
