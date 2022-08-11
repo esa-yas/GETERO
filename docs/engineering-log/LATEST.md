@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 649
-- when: 2022-08-11T19:56:10Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 650
+- when: 2022-08-11T20:01:12Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix JWT expiry skew between api nodes in API gateway
-- checksum: 94278ae5183c83976b4a94f04a06681d7aabfa05b45e3b6dc5938c54bcbbb7bb
+- kind: refactor
+- message: refactor: Refactor error response envelope format after incident review
+- checksum: 46c225ecd8c91511b186d63fb3a1f86248f5f0e151a869b39ff919e2366b23c6
