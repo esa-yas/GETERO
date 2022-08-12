@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 654 / 37897
+Progress: 655 / 37897
 
-- `2022-08-10T18:52:00Z` — **Leo Petrov**: security: Harden password policy validation after incident review
 - `2022-08-10T19:00:24Z` — **Grace Osei**: Add integration test for health endpoints behind feature flag
 - `2022-08-10T19:54:11Z` — **Sofia Park**: perf: Add composite index on users.email (#1617)
 - `2022-08-10T20:14:06Z` — **Sofia Park**: Add PostgreSQL docker compose service
@@ -44,3 +43,4 @@ Progress: 654 / 37897
 - `2022-08-11T20:57:32Z` — **Elena Rossi**: feat: Add team membership association table behind feature flag
 - `2022-08-11T21:04:08Z` — **Elena Rossi**: Fix CORS credentials for local web origin behind feature flag
 - `2022-08-12T03:29:02Z` — **Amira Hassan**: Add RBAC deny-path coverage
+- `2022-08-12T03:40:12Z` — **Noah Okonkwo**: test: Add unit tests for password hashing helpers
