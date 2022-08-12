@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 670
-- when: 2022-08-12T14:24:45Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 671
+- when: 2022-08-12T14:35:43Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
 - kind: feat
-- message: Add Next.js app shell and routing
-- checksum: 22ad9dff949cb9e476881b602a1994c3cc73be1dea661fd85558fc85d4ac8433
+- message: feat: Add Next.js app shell and routing for multi-tenant path
+- checksum: 2bf53be9745ddae789e9678219a847ceda8ff96e0f7a7e22f8dbd14c8a7e7845
