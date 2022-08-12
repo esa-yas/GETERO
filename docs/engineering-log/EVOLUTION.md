@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 658 / 37897
+Progress: 659 / 37897
 
-- `2022-08-10T21:01:37Z` — **Leo Petrov**: Add environment config validation with zod
 - `2022-08-10T22:18:06Z` — **Amira Hassan**: fix: Fix CORS credentials for local web origin (#1620)
 - `2022-08-11T00:44:18Z` — **Grace Osei**: Add organization isolation query tests
 - `2022-08-11T02:30:24Z` — **Grace Osei**: Clarify local development bootstrap steps
@@ -44,3 +43,4 @@ Progress: 658 / 37897
 - `2022-08-12T03:47:38Z` — **Marcus Webb**: docs: Add ADR for JWT session strategy
 - `2022-08-12T03:56:26Z` — **Sofia Park**: Add health check endpoints for API with better error codes
 - `2022-08-12T03:58:32Z` — **Amira Hassan**: Fix session refresh race on concurrent tabs (#1658)
+- `2022-08-12T06:32:17Z` — **Sofia Park**: perf: Add composite index on users.email across packages

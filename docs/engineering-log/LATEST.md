@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 658
-- when: 2022-08-12T03:58:32Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 659
+- when: 2022-08-12T06:32:17Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix session refresh race on concurrent tabs (#1658)
-- checksum: a400756a3869cac80ff1f37e1590ae79401b580ad7a4007f04d46d1554bcaf31
+- kind: perf
+- message: perf: Add composite index on users.email across packages
+- checksum: 09f8c2bbddc13df76f20a77334638af650fb5c1a7d6fe8f52f5dfebaa864a6f3
