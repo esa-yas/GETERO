@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 680
-- when: 2022-08-12T20:53:33Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 681
+- when: 2022-08-12T22:32:46Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor auth service into modular handlers after incident review
-- checksum: 52c38d5dccc75fd834c089716571b3b3713ee3604a9e992d291163c299bbcddb
+- kind: perf
+- message: perf: Optimize organization membership lookup in API gateway
+- checksum: b072ee951a6f9a0824170f086df161e8bb01b82811cf60b48d93df270740283c
