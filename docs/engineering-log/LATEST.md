@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 669
-- when: 2022-08-12T13:57:39Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 670
+- when: 2022-08-12T14:24:45Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor tenant middleware shared helper
-- checksum: 860f4978c9397ababf26a2def99eff0633503bfcba26531b54d5f0bfc9f0b9aa
+- kind: feat
+- message: Add Next.js app shell and routing
+- checksum: 22ad9dff949cb9e476881b602a1994c3cc73be1dea661fd85558fc85d4ac8433
