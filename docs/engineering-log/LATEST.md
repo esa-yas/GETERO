@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 672
-- when: 2022-08-12T15:12:52Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 673
+- when: 2022-08-12T16:36:09Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
 - kind: docs
-- message: docs: Add ADR for JWT session strategy
-- checksum: 88ed8149da8b0f41bd16cc503d3535000e86f180112795314aad16e3746c93b0
+- message: Update contributing guidelines for API modules for multi-tenant path
+- checksum: b1b250fff6bb2a830bb4fbb934ee9c9f7268aaa3aaad4ae6d436572288f8d224

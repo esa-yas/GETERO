@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 672 / 37897
+Progress: 673 / 37897
 
-- `2022-08-11T11:30:29Z` — **Diego Alvarez**: Document multi-tenancy isolation rules across packages
 - `2022-08-11T11:33:23Z` — **Kai Nakamura**: test: Add organization isolation query tests behind feature flag
 - `2022-08-11T12:36:27Z` — **Sofia Park**: Add role and permission seed data after incident review
 - `2022-08-11T12:57:42Z` — **Sofia Park**: feat: Add login page and auth form validation
@@ -44,3 +43,4 @@ Progress: 672 / 37897
 - `2022-08-12T14:24:45Z` — **Sofia Park**: Add Next.js app shell and routing
 - `2022-08-12T14:35:43Z` — **Elena Rossi**: feat: Add Next.js app shell and routing for multi-tenant path
 - `2022-08-12T15:12:52Z` — **Diego Alvarez**: docs: Add ADR for JWT session strategy
+- `2022-08-12T16:36:09Z` — **Priya Nair**: Update contributing guidelines for API modules for multi-tenant path
