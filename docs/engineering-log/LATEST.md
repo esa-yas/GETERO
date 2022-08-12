@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 673
-- when: 2022-08-12T16:36:09Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 674
+- when: 2022-08-12T17:02:40Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: docs
-- message: Update contributing guidelines for API modules for multi-tenant path
-- checksum: b1b250fff6bb2a830bb4fbb934ee9c9f7268aaa3aaad4ae6d436572288f8d224
+- kind: test
+- message: Add integration test for health endpoints behind feature flag
+- checksum: 24eefe03f990abfaa22584ac09db8ae46f38cfa838a6cf1150e4e59a84b19f1f
