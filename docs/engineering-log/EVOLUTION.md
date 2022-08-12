@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 675 / 37897
+Progress: 676 / 37897
 
-- `2022-08-11T12:57:42Z` — **Sofia Park**: feat: Add login page and auth form validation
 - `2022-08-11T13:22:05Z` — **Sofia Park**: security: Add rate limiting to auth endpoints (#1637)
 - `2022-08-11T13:42:30Z` — **Ava Chen**: feat: Add structured logging with request ids for multi-tenant path
 - `2022-08-11T14:21:34Z` — **Sofia Park**: Restructure packages shared types layout for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 675 / 37897
 - `2022-08-12T16:36:09Z` — **Priya Nair**: Update contributing guidelines for API modules for multi-tenant path
 - `2022-08-12T17:02:40Z` — **Hannah Lind**: Add integration test for health endpoints behind feature flag
 - `2022-08-12T18:35:53Z` — **Amira Hassan**: fix: Fix missing index on audit_logs.created_at
+- `2022-08-12T18:37:06Z` — **Theo Martin**: Clarify local development bootstrap steps
