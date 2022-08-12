@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 671 / 37897
+Progress: 672 / 37897
 
-- `2022-08-11T10:51:44Z` — **Jonah Blake**: Cache permission sets in request context
 - `2022-08-11T11:30:29Z` — **Diego Alvarez**: Document multi-tenancy isolation rules across packages
 - `2022-08-11T11:33:23Z` — **Kai Nakamura**: test: Add organization isolation query tests behind feature flag
 - `2022-08-11T12:36:27Z` — **Sofia Park**: Add role and permission seed data after incident review
@@ -44,3 +43,4 @@ Progress: 671 / 37897
 - `2022-08-12T13:57:39Z` — **Priya Nair**: Refactor tenant middleware shared helper
 - `2022-08-12T14:24:45Z` — **Sofia Park**: Add Next.js app shell and routing
 - `2022-08-12T14:35:43Z` — **Elena Rossi**: feat: Add Next.js app shell and routing for multi-tenant path
+- `2022-08-12T15:12:52Z` — **Diego Alvarez**: docs: Add ADR for JWT session strategy
