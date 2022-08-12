@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 657
-- when: 2022-08-12T03:56:26Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 658
+- when: 2022-08-12T03:58:32Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: feat
-- message: Add health check endpoints for API with better error codes
-- checksum: 52f8091dc1f1fddc8cabdacfbb6ac6856a88d0b98ad115355c087a08a5e7ba9f
+- kind: fix
+- message: Fix session refresh race on concurrent tabs (#1658)
+- checksum: a400756a3869cac80ff1f37e1590ae79401b580ad7a4007f04d46d1554bcaf31
