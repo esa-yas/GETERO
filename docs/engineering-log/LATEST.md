@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 677
-- when: 2022-08-12T20:12:56Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 678
+- when: 2022-08-12T20:26:04Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add organization create/list API with better error codes
-- checksum: cdb10df33dca9fabb136e8f03e1b5939ba434cd60b96493b3236c147425ec6f5
+- kind: refactor
+- message: Refactor auth service into modular handlers (#1678)
+- checksum: 1a3fc47bd19a744a04529be86033de4d48355acca7184655148d5fb3f46a76bf
