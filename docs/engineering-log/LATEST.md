@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 660
-- when: 2022-08-12T07:50:31Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 661
+- when: 2022-08-12T07:53:05Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add environment config validation with zod behind feature flag
-- checksum: fc0a665cac1966e3d75e1758e7432611167ec43ac2b2134edd81a4ac3f3629ea
+- kind: chore
+- message: Add prettier and editorconfig defaults across packages
+- checksum: 728d7fba7dc6f60887a910123af8da029c6d0b25241848ae55699e0d6fb37de0
