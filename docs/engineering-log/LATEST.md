@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 667
-- when: 2022-08-12T12:44:08Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 668
+- when: 2022-08-12T13:26:58Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix missing index on audit_logs.created_at behind feature flag
-- checksum: b8fa86681e01e9ffa6e981483a882034b8f3d05cae8fd738845bc1e58221cf32
+- kind: feat
+- message: feat: Add activity tracking event emitter (#1668)
+- checksum: cdaf03fcf0c5c3cf58485bc3250007565e362eaa851b841338303496f51f7286
