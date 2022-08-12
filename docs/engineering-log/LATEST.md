@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 674
-- when: 2022-08-12T17:02:40Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 675
+- when: 2022-08-12T18:35:53Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: test
-- message: Add integration test for health endpoints behind feature flag
-- checksum: 24eefe03f990abfaa22584ac09db8ae46f38cfa838a6cf1150e4e59a84b19f1f
+- kind: fix
+- message: fix: Fix missing index on audit_logs.created_at
+- checksum: f8fc1f53104a2803f370da69846d4bdb02ac077f8e7436f62d9b75501f31171e
