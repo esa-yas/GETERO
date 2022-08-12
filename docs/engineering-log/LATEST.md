@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 676
-- when: 2022-08-12T18:37:06Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 677
+- when: 2022-08-12T20:12:56Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: docs
-- message: Clarify local development bootstrap steps
-- checksum: 88392b8586aa3821b190627e0d61f0c9a92dc337595968e5b5599472252b0e1c
+- kind: feat
+- message: feat: Add organization create/list API with better error codes
+- checksum: cdb10df33dca9fabb136e8f03e1b5939ba434cd60b96493b3236c147425ec6f5
