@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 659
-- when: 2022-08-12T06:32:17Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 660
+- when: 2022-08-12T07:50:31Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Add composite index on users.email across packages
-- checksum: 09f8c2bbddc13df76f20a77334638af650fb5c1a7d6fe8f52f5dfebaa864a6f3
+- kind: feat
+- message: feat: Add environment config validation with zod behind feature flag
+- checksum: fc0a665cac1966e3d75e1758e7432611167ec43ac2b2134edd81a4ac3f3629ea
