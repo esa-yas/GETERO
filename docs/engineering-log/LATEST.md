@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 656
-- when: 2022-08-12T03:47:38Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 657
+- when: 2022-08-12T03:56:26Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Add ADR for JWT session strategy
-- checksum: 23092954c7ebf10b223401ce3ebe046353609ff4ce5358727973f5d9d5531182
+- kind: feat
+- message: Add health check endpoints for API with better error codes
+- checksum: 52f8091dc1f1fddc8cabdacfbb6ac6856a88d0b98ad115355c087a08a5e7ba9f
