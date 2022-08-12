@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 662
-- when: 2022-08-12T11:19:16Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 663
+- when: 2022-08-12T11:37:31Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor auth service into modular handlers
-- checksum: 4949d996d7e5c1f8a241c023f02683a6c6644d00cf287a40d4c44ae5e94f4a49
+- kind: perf
+- message: Cache permission sets in request context
+- checksum: 13ac075e3663ee95fd5ac9aa8717ac262f5c5f0fa4d9be0ccd7a3560980e6a71

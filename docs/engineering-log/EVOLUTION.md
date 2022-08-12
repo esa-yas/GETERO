@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 662 / 37897
+Progress: 663 / 37897
 
-- `2022-08-11T03:37:38Z` — **Diego Alvarez**: feat: Add RBAC middleware for protected routes with better error codes
 - `2022-08-11T06:41:39Z` — **Noah Okonkwo**: Optimize organization membership lookup
 - `2022-08-11T07:48:25Z` — **Amira Hassan**: Add RBAC deny-path coverage behind feature flag
 - `2022-08-11T07:55:51Z` — **Ava Chen**: Simplify organization repository queries
@@ -44,3 +43,4 @@ Progress: 662 / 37897
 - `2022-08-12T07:50:31Z` — **Hannah Lind**: feat: Add environment config validation with zod behind feature flag
 - `2022-08-12T07:53:05Z` — **Amira Hassan**: Add prettier and editorconfig defaults across packages
 - `2022-08-12T11:19:16Z` — **Diego Alvarez**: Refactor auth service into modular handlers
+- `2022-08-12T11:37:31Z` — **Hannah Lind**: Cache permission sets in request context
