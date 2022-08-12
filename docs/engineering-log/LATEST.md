@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 661
-- when: 2022-08-12T07:53:05Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 662
+- when: 2022-08-12T11:19:16Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: chore
-- message: Add prettier and editorconfig defaults across packages
-- checksum: 728d7fba7dc6f60887a910123af8da029c6d0b25241848ae55699e0d6fb37de0
+- kind: refactor
+- message: Refactor auth service into modular handlers
+- checksum: 4949d996d7e5c1f8a241c023f02683a6c6644d00cf287a40d4c44ae5e94f4a49
