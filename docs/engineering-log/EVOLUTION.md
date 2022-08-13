@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 681 / 37897
+Progress: 682 / 37897
 
-- `2022-08-11T16:32:05Z` — **Riley Brooks**: Fix missing index on audit_logs.created_at across packages
 - `2022-08-11T16:36:14Z` — **Riley Brooks**: test: Add integration test for health endpoints after incident review
 - `2022-08-11T16:52:48Z` — **Sofia Park**: docs: Add ADR for JWT session strategy behind feature flag
 - `2022-08-11T17:56:32Z` — **Leo Petrov**: Add audit log table and write helper with better error codes
@@ -44,3 +43,4 @@ Progress: 681 / 37897
 - `2022-08-12T20:32:59Z` — **Leo Petrov**: Add initial Prisma schema for organizations behind feature flag
 - `2022-08-12T20:53:33Z` — **Leo Petrov**: Refactor auth service into modular handlers after incident review
 - `2022-08-12T22:32:46Z` — **Hannah Lind**: perf: Optimize organization membership lookup in API gateway
+- `2022-08-13T05:53:48Z` — **Grace Osei**: Document architecture decision for monorepo with better error codes

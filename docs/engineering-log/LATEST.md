@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 681
-- when: 2022-08-12T22:32:46Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 682
+- when: 2022-08-13T05:53:48Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Optimize organization membership lookup in API gateway
-- checksum: b072ee951a6f9a0824170f086df161e8bb01b82811cf60b48d93df270740283c
+- kind: docs
+- message: Document architecture decision for monorepo with better error codes
+- checksum: 9e992d5d8d677e8070baea3e94baa3c244e666ad8a5204113869c0b6910cd2b1
