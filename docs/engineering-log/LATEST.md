@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 686
-- when: 2022-08-13T14:40:18Z
+- commit_index: 687
+- when: 2022-08-13T20:00:11Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add structured logging with request ids
-- checksum: cc835e5009773d50cc1da0972e1ba3050c1d5f7e6301491e888ae359db19cec8
+- message: Add audit log table and write helper across packages
+- checksum: a89d4d25c9a256e5048d4b71b80829abeee75b148c898c1aa4e659db5aa39bd4
