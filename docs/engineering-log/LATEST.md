@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 683
-- when: 2022-08-13T09:14:08Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 684
+- when: 2022-08-13T11:57:17Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix missing index on audit_logs.created_at in API gateway
-- checksum: ed47c3d1e4143cb18b96cf4ef7e73814ebdac8d2e03151ecb9c140047429b274
+- kind: feat
+- message: feat: Add tenant context resolver from JWT claims (#1684)
+- checksum: 44b14f37500e2c04a108bab72da744b19da1398c18d68bdb1ae2bc9d6b3c04cf

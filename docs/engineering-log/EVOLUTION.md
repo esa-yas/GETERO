@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 683 / 37897
+Progress: 684 / 37897
 
-- `2022-08-11T16:52:48Z` — **Sofia Park**: docs: Add ADR for JWT session strategy behind feature flag
 - `2022-08-11T17:56:32Z` — **Leo Petrov**: Add audit log table and write helper with better error codes
 - `2022-08-11T18:01:16Z` — **Riley Brooks**: Fix password hash comparison timing leak path with better error codes
 - `2022-08-11T18:39:28Z` — **Priya Nair**: refactor: Refactor tenant middleware shared helper
@@ -44,3 +43,4 @@ Progress: 683 / 37897
 - `2022-08-12T22:32:46Z` — **Hannah Lind**: perf: Optimize organization membership lookup in API gateway
 - `2022-08-13T05:53:48Z` — **Grace Osei**: Document architecture decision for monorepo with better error codes
 - `2022-08-13T09:14:08Z` — **Ava Chen**: fix: Fix missing index on audit_logs.created_at in API gateway
+- `2022-08-13T11:57:17Z` — **Elena Rossi**: feat: Add tenant context resolver from JWT claims (#1684)
