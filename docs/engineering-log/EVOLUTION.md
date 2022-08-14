@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 702 / 37897
+Progress: 703 / 37897
 
-- `2022-08-12T11:37:31Z` — **Hannah Lind**: Cache permission sets in request context
 - `2022-08-12T11:57:13Z` — **Grace Osei**: Add auth login happy-path test in API gateway
 - `2022-08-12T12:07:56Z` — **Grace Osei**: test: Add auth login happy-path test
 - `2022-08-12T12:22:39Z` — **Ava Chen**: Extract pagination utility for list endpoints (#1666)
@@ -44,3 +43,4 @@ Progress: 702 / 37897
 - `2022-08-14T13:48:24Z` — **Diego Alvarez**: feat: Add environment config validation with zod
 - `2022-08-14T14:30:13Z` — **Riley Brooks**: Fix organizationId null on first login (#1701)
 - `2022-08-14T15:18:36Z` — **Theo Martin**: fix: Fix unique email constraint across tenants in API gateway
+- `2022-08-14T18:27:29Z` — **Sofia Park**: feat: Add refresh token rotation scaffold in API gateway
