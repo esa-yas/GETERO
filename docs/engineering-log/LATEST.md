@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 693
-- when: 2022-08-14T04:05:40Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 694
+- when: 2022-08-14T08:07:21Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: test
-- message: Add RBAC deny-path coverage for multi-tenant path
-- checksum: e5cf1957d48e774ba23a88ced32453831a914cb1024a3fdf06fb9a0048ebeddc
+- kind: feat
+- message: feat: Add department model and CRUD routes with better error codes
+- checksum: b1ee0d74905ea221fe0f146c731c1dc87e33689269c23ce99546c36b793ac52d
