@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 698
-- when: 2022-08-14T13:07:39Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 699
+- when: 2022-08-14T13:22:16Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add PostgreSQL docker compose service
-- checksum: fde86d8eb9a71fc3c42963f0cf76b56a530c87229181d77cbfa8d4fde2c15fa7
+- message: Add structured logging with request ids (#1699)
+- checksum: c9c5afd7b46cb3ac9d79e8d9ddc63ba6c38fb44ca4ebaf25e8729cd6048aaf4f
