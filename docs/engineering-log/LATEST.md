@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 703
-- when: 2022-08-14T18:27:29Z
+- commit_index: 704
+- when: 2022-08-14T19:08:48Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add refresh token rotation scaffold in API gateway
-- checksum: e29d823bfc5b2e4c517e2fe58f2e411acab5d614591aeec8234930ea67b55f23
+- message: feat: Add structured logging with request ids
+- checksum: 6613dce011f2a2699ac61195b95478e93c533fcf792528ecb4c94989351bb54b
