@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 695
-- when: 2022-08-14T09:29:38Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 696
+- when: 2022-08-14T10:29:18Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add PostgreSQL docker compose service for multi-tenant path
-- checksum: 82a4382eeef8c96ff57648547d85fa90720bd3ccbf931aa28c80c3c6d5b7e745
+- kind: test
+- message: test: Add unit tests for password hashing helpers behind feature flag
+- checksum: 7e1623aa13cecd8d272a247aaaf01d44f13b09f863168bcac16ed2c61a41cbb9
