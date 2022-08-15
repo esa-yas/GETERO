@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 716 / 37897
+Progress: 717 / 37897
 
-- `2022-08-12T20:12:56Z` — **Jonah Blake**: feat: Add organization create/list API with better error codes
 - `2022-08-12T20:26:04Z` — **Leo Petrov**: Refactor auth service into modular handlers (#1678)
 - `2022-08-12T20:32:59Z` — **Leo Petrov**: Add initial Prisma schema for organizations behind feature flag
 - `2022-08-12T20:53:33Z` — **Leo Petrov**: Refactor auth service into modular handlers after incident review
@@ -44,3 +43,4 @@ Progress: 716 / 37897
 - `2022-08-15T10:48:04Z` — **Theo Martin**: Document architecture decision for monorepo in API gateway
 - `2022-08-15T10:54:38Z` — **Leo Petrov**: feat: Add role and permission seed data
 - `2022-08-15T11:20:44Z` — **Theo Martin**: feat: Add role and permission seed data across packages
+- `2022-08-15T13:42:51Z` — **Theo Martin**: Add monorepo workspace bootstrap behind feature flag
