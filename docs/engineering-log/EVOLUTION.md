@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 740 / 37897
+Progress: 741 / 37897
 
-- `2022-08-14T14:30:13Z` — **Riley Brooks**: Fix organizationId null on first login (#1701)
 - `2022-08-14T15:18:36Z` — **Theo Martin**: fix: Fix unique email constraint across tenants in API gateway
 - `2022-08-14T18:27:29Z` — **Sofia Park**: feat: Add refresh token rotation scaffold in API gateway
 - `2022-08-14T19:08:48Z` — **Sofia Park**: feat: Add structured logging with request ids
@@ -44,3 +43,4 @@ Progress: 740 / 37897
 - `2022-08-15T20:37:25Z` — **Grace Osei**: Fix department soft-delete filtering across packages
 - `2022-08-15T20:41:14Z` — **Noah Okonkwo**: security: Add rate limiting to auth endpoints with better error codes
 - `2022-08-15T20:56:51Z` — **Ava Chen**: perf: Cache permission sets in request context in API gateway
+- `2022-08-15T22:01:05Z` — **Leo Petrov**: fix: Fix department soft-delete filtering for multi-tenant path
