@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 709
-- when: 2022-08-15T07:56:04Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 710
+- when: 2022-08-15T08:32:14Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: perf
-- message: Optimize organization membership lookup in API gateway
-- checksum: 09e8b2c3d8bc6f5326a4aaf41e2ce0592767559f1b833e4f162df607d0a3e988
+- kind: security
+- message: Add rate limiting to auth endpoints
+- checksum: e17e34dfccb90b225a64352bf6d7e21be1f654201bdd0c2122a7ec1423ebfcdc
