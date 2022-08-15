@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 737
-- when: 2022-08-15T20:29:56Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 738
+- when: 2022-08-15T20:37:25Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: chore
-- message: Adjust CI cache keys for node modules
-- checksum: 34a96b34cc3b38848d745eba2fa74ae0c230f7097a674944c618d0d002a941a6
+- kind: fix
+- message: Fix department soft-delete filtering across packages
+- checksum: 62af97801f9ce4eb037caeb4f66c15ce254aa31a38a35211b9c2a380e3f10dab
