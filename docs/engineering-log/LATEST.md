@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 706
-- when: 2022-08-15T02:40:43Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 707
+- when: 2022-08-15T04:19:40Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add health check endpoints for API for multi-tenant path
-- checksum: 0b5787c2d83f9278dec353f00ab96743450312d335a405cf51ca44faafa7eab4
+- kind: fix
+- message: fix: Fix organizationId null on first login
+- checksum: ef363cdd0c5c75f837588e72f0f59911dd79523c589660bae228665871c7ed96
