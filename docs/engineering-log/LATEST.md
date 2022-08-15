@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 712
-- when: 2022-08-15T10:01:35Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 713
+- when: 2022-08-15T10:17:51Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: test
-- message: Add organization isolation query tests across packages
-- checksum: edc5624ce03b0fc61c815ca4486abdac3db99075137d8502baf125caeeae0bff
+- kind: chore
+- message: chore: Sync .env.example with new auth vars (#1713)
+- checksum: 6008c34c55a2961af267250bf1ad6d57d7eba4a8567dc14fa6842f7f001b3411
