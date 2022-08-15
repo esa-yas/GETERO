@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 723 / 37897
+Progress: 724 / 37897
 
-- `2022-08-13T11:57:17Z` — **Elena Rossi**: feat: Add tenant context resolver from JWT claims (#1684)
 - `2022-08-13T14:25:02Z` — **Sofia Park**: Add integration test for health endpoints for multi-tenant path
 - `2022-08-13T14:40:18Z` — **Leo Petrov**: feat: Add structured logging with request ids
 - `2022-08-13T20:00:11Z` — **Leo Petrov**: Add audit log table and write helper across packages
@@ -44,3 +43,4 @@ Progress: 723 / 37897
 - `2022-08-15T15:07:39Z` — **Hannah Lind**: feat: Add department model and CRUD routes across packages
 - `2022-08-15T15:23:59Z` — **Leo Petrov**: Fix JWT expiry skew between api nodes behind feature flag
 - `2022-08-15T15:38:38Z` — **Marcus Webb**: fix: Fix CORS credentials for local web origin with better error codes
+- `2022-08-15T16:08:01Z` — **Elena Rossi**: test: Add auth login happy-path test with better error codes
