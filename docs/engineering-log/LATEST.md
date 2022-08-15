@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 725
-- when: 2022-08-15T16:08:05Z
+- commit_index: 726
+- when: 2022-08-15T16:46:03Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 0
 - kind: test
-- message: test: Add organization isolation query tests in API gateway
-- checksum: 74c66ea17f84df1a8f20e98bee1e74896750c9b8ad2acc70ac621d9c6fb3b339
+- message: test: Add RBAC deny-path coverage (#1726)
+- checksum: 24d8d9d23dc5f934e4ce7802d6e2a0543846c57e39cc66b62483be5b1834500d
