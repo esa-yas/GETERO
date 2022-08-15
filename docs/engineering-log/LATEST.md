@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 711
-- when: 2022-08-15T09:30:26Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 712
+- when: 2022-08-15T10:01:35Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: feat
-- message: Add activity tracking event emitter
-- checksum: 7f8629f1439bd5bf66966558fdd39d2517be25bf5393574a604dab791aa00e0e
+- kind: test
+- message: Add organization isolation query tests across packages
+- checksum: edc5624ce03b0fc61c815ca4486abdac3db99075137d8502baf125caeeae0bff
