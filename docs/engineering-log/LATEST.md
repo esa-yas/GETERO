@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 738
-- when: 2022-08-15T20:37:25Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 739
+- when: 2022-08-15T20:41:14Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix department soft-delete filtering across packages
-- checksum: 62af97801f9ce4eb037caeb4f66c15ce254aa31a38a35211b9c2a380e3f10dab
+- kind: security
+- message: security: Add rate limiting to auth endpoints with better error codes
+- checksum: e1a6952dc70713f832746ce8dec891b0fefa23ec547c9662e2d2f597ee2c53f4
