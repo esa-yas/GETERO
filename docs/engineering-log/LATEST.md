@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 719
-- when: 2022-08-15T14:47:51Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 720
+- when: 2022-08-15T15:01:10Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix invite token expiry timezone bug in API gateway
-- checksum: 151aca9668871213521c9abffea4eca18e7a382fec81a4c27e79222108596ac2
+- kind: perf
+- message: perf: Cache permission sets in request context (#1720)
+- checksum: 521cf2f2a218ee77c6966c35fc0722107771bf4f66259ca17b2bd8e5e0850969
