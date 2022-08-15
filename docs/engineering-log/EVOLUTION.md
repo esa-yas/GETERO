@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 730 / 37897
+Progress: 731 / 37897
 
-- `2022-08-13T23:53:46Z` — **Marcus Webb**: docs: Document multi-tenancy isolation rules in API gateway
 - `2022-08-14T00:21:51Z` — **Noah Okonkwo**: Update contributing guidelines for API modules with better error codes
 - `2022-08-14T04:05:40Z` — **Diego Alvarez**: Add RBAC deny-path coverage for multi-tenant path
 - `2022-08-14T08:07:21Z` — **Grace Osei**: feat: Add department model and CRUD routes with better error codes
@@ -44,3 +43,4 @@ Progress: 730 / 37897
 - `2022-08-15T17:38:35Z` — **Elena Rossi**: Add audit log table and write helper
 - `2022-08-15T18:43:56Z` — **Priya Nair**: fix: Fix prisma client singleton hot-reload leak (#1729)
 - `2022-08-15T18:49:57Z` — **Priya Nair**: Refactor tenant middleware shared helper after incident review
+- `2022-08-15T19:00:22Z` — **Kai Nakamura**: Add unit tests for password hashing helpers
