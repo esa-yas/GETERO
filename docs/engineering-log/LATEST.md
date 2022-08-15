@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 739
-- when: 2022-08-15T20:41:14Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 740
+- when: 2022-08-15T20:56:51Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: security
-- message: security: Add rate limiting to auth endpoints with better error codes
-- checksum: e1a6952dc70713f832746ce8dec891b0fefa23ec547c9662e2d2f597ee2c53f4
+- kind: perf
+- message: perf: Cache permission sets in request context in API gateway
+- checksum: ffcbf7cf5d1027de7cf8c38d77bf78a1aeb27ff0bc6528a85d42302fe7e82a61
