@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 735
-- when: 2022-08-15T19:46:35Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 736
+- when: 2022-08-15T19:47:21Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: chore
-- message: Pin pnpm workspace package versions
-- checksum: c6baefee98e3fff3981998a0803c646b0deaf4f8c8f2add5f1c578e690e9c1b6
+- kind: docs
+- message: Update contributing guidelines for API modules with better error codes
+- checksum: 803508187ee26368fd69e58c7451ca68bb3bfb5df967bf6bb159ca9c6503d0bc
