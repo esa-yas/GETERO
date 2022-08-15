@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 713 / 37897
+Progress: 714 / 37897
 
-- `2022-08-12T17:02:40Z` — **Hannah Lind**: Add integration test for health endpoints behind feature flag
 - `2022-08-12T18:35:53Z` — **Amira Hassan**: fix: Fix missing index on audit_logs.created_at
 - `2022-08-12T18:37:06Z` — **Theo Martin**: Clarify local development bootstrap steps
 - `2022-08-12T20:12:56Z` — **Jonah Blake**: feat: Add organization create/list API with better error codes
@@ -44,3 +43,4 @@ Progress: 713 / 37897
 - `2022-08-15T09:30:26Z` — **Sofia Park**: Add activity tracking event emitter
 - `2022-08-15T10:01:35Z` — **Priya Nair**: Add organization isolation query tests across packages
 - `2022-08-15T10:17:51Z` — **Leo Petrov**: chore: Sync .env.example with new auth vars (#1713)
+- `2022-08-15T10:48:04Z` — **Theo Martin**: Document architecture decision for monorepo in API gateway
