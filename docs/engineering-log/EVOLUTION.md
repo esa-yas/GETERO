@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 714 / 37897
+Progress: 715 / 37897
 
-- `2022-08-12T18:35:53Z` — **Amira Hassan**: fix: Fix missing index on audit_logs.created_at
 - `2022-08-12T18:37:06Z` — **Theo Martin**: Clarify local development bootstrap steps
 - `2022-08-12T20:12:56Z` — **Jonah Blake**: feat: Add organization create/list API with better error codes
 - `2022-08-12T20:26:04Z` — **Leo Petrov**: Refactor auth service into modular handlers (#1678)
@@ -44,3 +43,4 @@ Progress: 714 / 37897
 - `2022-08-15T10:01:35Z` — **Priya Nair**: Add organization isolation query tests across packages
 - `2022-08-15T10:17:51Z` — **Leo Petrov**: chore: Sync .env.example with new auth vars (#1713)
 - `2022-08-15T10:48:04Z` — **Theo Martin**: Document architecture decision for monorepo in API gateway
+- `2022-08-15T10:54:38Z` — **Leo Petrov**: feat: Add role and permission seed data
