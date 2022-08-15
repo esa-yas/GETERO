@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 708
-- when: 2022-08-15T06:39:53Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 709
+- when: 2022-08-15T07:56:04Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add unit tests for password hashing helpers behind feature flag
-- checksum: b00e4be8ebc75161c130268bc9977d909eadf2157fed7f7df93603418c9ea585
+- kind: perf
+- message: Optimize organization membership lookup in API gateway
+- checksum: 09e8b2c3d8bc6f5326a4aaf41e2ce0592767559f1b833e4f162df607d0a3e988
