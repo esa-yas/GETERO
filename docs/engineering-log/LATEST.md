@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 721
-- when: 2022-08-15T15:07:39Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 722
+- when: 2022-08-15T15:23:59Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add department model and CRUD routes across packages
-- checksum: ea5e85c2647fcc62c083997a9b428aca9f84d2c81a92b77a88999faa1bc1fc08
+- kind: fix
+- message: Fix JWT expiry skew between api nodes behind feature flag
+- checksum: 107284982cfacd08e06464b07ed4b58a1b7308f777458b8134cb2e048ab03fee

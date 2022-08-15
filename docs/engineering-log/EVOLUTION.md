@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 721 / 37897
+Progress: 722 / 37897
 
-- `2022-08-13T05:53:48Z` — **Grace Osei**: Document architecture decision for monorepo with better error codes
 - `2022-08-13T09:14:08Z` — **Ava Chen**: fix: Fix missing index on audit_logs.created_at in API gateway
 - `2022-08-13T11:57:17Z` — **Elena Rossi**: feat: Add tenant context resolver from JWT claims (#1684)
 - `2022-08-13T14:25:02Z` — **Sofia Park**: Add integration test for health endpoints for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 721 / 37897
 - `2022-08-15T14:47:51Z` — **Ava Chen**: Fix invite token expiry timezone bug in API gateway
 - `2022-08-15T15:01:10Z` — **Kai Nakamura**: perf: Cache permission sets in request context (#1720)
 - `2022-08-15T15:07:39Z` — **Hannah Lind**: feat: Add department model and CRUD routes across packages
+- `2022-08-15T15:23:59Z` — **Leo Petrov**: Fix JWT expiry skew between api nodes behind feature flag
