@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 733
-- when: 2022-08-15T19:13:29Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 734
+- when: 2022-08-15T19:39:16Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor error response envelope format after incident review
-- checksum: 5815b0b0f286dec564d859a6ef5d875ddb2b2abaf91a0622fb0c21acbb5beddf
+- kind: feat
+- message: Add RBAC middleware for protected routes behind feature flag
+- checksum: a849a902cfdaa2f3064c5f36ea571f85b0ed1cda0aecb925da65a624866e8d08

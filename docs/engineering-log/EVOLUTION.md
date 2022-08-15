@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 733 / 37897
+Progress: 734 / 37897
 
-- `2022-08-14T08:07:21Z` — **Grace Osei**: feat: Add department model and CRUD routes with better error codes
 - `2022-08-14T09:29:38Z` — **Grace Osei**: feat: Add PostgreSQL docker compose service for multi-tenant path
 - `2022-08-14T10:29:18Z` — **Elena Rossi**: test: Add unit tests for password hashing helpers behind feature flag
 - `2022-08-14T10:33:37Z` — **Ava Chen**: Add user authentication registration endpoint after incident review
@@ -44,3 +43,4 @@ Progress: 733 / 37897
 - `2022-08-15T19:00:22Z` — **Kai Nakamura**: Add unit tests for password hashing helpers
 - `2022-08-15T19:09:29Z` — **Jonah Blake**: Add initial Prisma schema for organizations with better error codes
 - `2022-08-15T19:13:29Z` — **Jonah Blake**: Refactor error response envelope format after incident review
+- `2022-08-15T19:39:16Z` — **Elena Rossi**: Add RBAC middleware for protected routes behind feature flag
