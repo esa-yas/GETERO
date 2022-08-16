@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 752
-- when: 2022-08-16T12:41:10Z
+- commit_index: 753
+- when: 2022-08-16T12:48:03Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add activity tracking event emitter behind feature flag
-- checksum: 52992f2687a5e9e2ae9233f6ae62bdbb8fb6d2e21b93b1ce149f4514a95d04c2
+- kind: perf
+- message: Optimize organization membership lookup across packages
+- checksum: 3b7384c83920742f6de7230975ce55326b4e591a358deaf0f7957cf444c620b3
