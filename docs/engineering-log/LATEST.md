@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 750
-- when: 2022-08-16T11:29:42Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 751
+- when: 2022-08-16T12:09:49Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add user authentication registration endpoint
-- checksum: 56b535cab06911eadeb6590e0791b0e091d45f875dc398d560b5a89bf53c63b2
+- kind: chore
+- message: chore: Add prettier and editorconfig defaults in API gateway
+- checksum: 833d77dc06ec51d802dd2712a4ce2e3888775c6452eea4b4fec425db4c9d3b09
