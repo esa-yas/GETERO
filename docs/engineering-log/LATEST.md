@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 745
-- when: 2022-08-16T09:53:50Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 746
+- when: 2022-08-16T10:14:51Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
 - kind: feat
-- message: Add health check endpoints for API (#1745)
-- checksum: 95731549abd6e65538d016519771607897039f4368347ca3a734dc672008d04d
+- message: feat: Add initial Prisma schema for organizations with better error codes
+- checksum: f639b6212601bc31e34419a123b14a94fe1ea63e302d24d68f3bf1dc7753b1fd
