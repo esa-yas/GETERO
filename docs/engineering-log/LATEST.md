@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 748
-- when: 2022-08-16T11:23:39Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 749
+- when: 2022-08-16T11:28:21Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: perf
-- message: Cache permission sets in request context with better error codes
-- checksum: f9c9c21ebd02375a64d87bab5bd2295cdd522635f5601f43e2cbdc2f87b18a32
+- kind: feat
+- message: feat: Add Next.js app shell and routing
+- checksum: 5396a2a1baadf121d95ab996ce95c4993c9ae49dfb387a7cdcb4e46eb2d57346
