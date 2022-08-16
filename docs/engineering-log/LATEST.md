@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 746
-- when: 2022-08-16T10:14:51Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 747
+- when: 2022-08-16T11:10:26Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add initial Prisma schema for organizations with better error codes
-- checksum: f639b6212601bc31e34419a123b14a94fe1ea63e302d24d68f3bf1dc7753b1fd
+- kind: chore
+- message: chore: Upgrade TypeScript toolchain for multi-tenant path
+- checksum: 2e5409cc0321cd3fcafffb516adcec674ff3bf36c2a70d0decea0e37d71648f8

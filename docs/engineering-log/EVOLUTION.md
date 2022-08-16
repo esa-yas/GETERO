@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 746 / 37897
+Progress: 747 / 37897
 
-- `2022-08-15T04:19:40Z` — **Marcus Webb**: fix: Fix organizationId null on first login
 - `2022-08-15T06:39:53Z` — **Riley Brooks**: test: Add unit tests for password hashing helpers behind feature flag
 - `2022-08-15T07:56:04Z` — **Hannah Lind**: Optimize organization membership lookup in API gateway
 - `2022-08-15T08:32:14Z` — **Sofia Park**: Add rate limiting to auth endpoints
@@ -44,3 +43,4 @@ Progress: 746 / 37897
 - `2022-08-16T07:20:09Z` — **Sofia Park**: Document multi-tenancy isolation rules with better error codes
 - `2022-08-16T09:53:50Z` — **Jonah Blake**: Add health check endpoints for API (#1745)
 - `2022-08-16T10:14:51Z` — **Grace Osei**: feat: Add initial Prisma schema for organizations with better error codes
+- `2022-08-16T11:10:26Z` — **Ava Chen**: chore: Upgrade TypeScript toolchain for multi-tenant path
