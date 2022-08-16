@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 761 / 37897
+Progress: 762 / 37897
 
-- `2022-08-15T15:23:59Z` — **Leo Petrov**: Fix JWT expiry skew between api nodes behind feature flag
 - `2022-08-15T15:38:38Z` — **Marcus Webb**: fix: Fix CORS credentials for local web origin with better error codes
 - `2022-08-15T16:08:01Z` — **Elena Rossi**: test: Add auth login happy-path test with better error codes
 - `2022-08-15T16:08:05Z` — **Grace Osei**: test: Add organization isolation query tests in API gateway
@@ -44,3 +43,4 @@ Progress: 761 / 37897
 - `2022-08-16T16:38:13Z` — **Ava Chen**: Extract pagination utility for list endpoints (#1759)
 - `2022-08-16T17:24:45Z` — **Elena Rossi**: docs: Add ADR for JWT session strategy (#1760)
 - `2022-08-16T18:15:41Z` — **Elena Rossi**: feat: Add role and permission seed data with better error codes
+- `2022-08-16T18:17:22Z` — **Marcus Webb**: docs: Update contributing guidelines for API modules

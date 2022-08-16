@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 761
-- when: 2022-08-16T18:15:41Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 762
+- when: 2022-08-16T18:17:22Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add role and permission seed data with better error codes
-- checksum: f3362782a4d5975705c0eca5b55b2b861d29029cd09bb91d8e31307c72574010
+- kind: docs
+- message: docs: Update contributing guidelines for API modules
+- checksum: a84fe30aa4a706d8731d699814484e7a569aa23106b1b3cabce24c53a22229f9
