@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 765 / 37897
+Progress: 766 / 37897
 
-- `2022-08-15T16:46:03Z` — **Grace Osei**: test: Add RBAC deny-path coverage (#1726)
 - `2022-08-15T16:50:42Z` — **Leo Petrov**: feat: Add monorepo workspace bootstrap
 - `2022-08-15T17:38:35Z` — **Elena Rossi**: Add audit log table and write helper
 - `2022-08-15T18:43:56Z` — **Priya Nair**: fix: Fix prisma client singleton hot-reload leak (#1729)
@@ -44,3 +43,4 @@ Progress: 765 / 37897
 - `2022-08-16T18:53:32Z` — **Ava Chen**: Document multi-tenancy isolation rules with better error codes
 - `2022-08-16T19:33:02Z` — **Diego Alvarez**: test: Add auth login happy-path test
 - `2022-08-16T20:22:47Z` — **Priya Nair**: Add auth login happy-path test
+- `2022-08-16T23:09:07Z` — **Diego Alvarez**: Add composite index on users.email

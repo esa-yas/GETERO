@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 765
-- when: 2022-08-16T20:22:47Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 766
+- when: 2022-08-16T23:09:07Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: test
-- message: Add auth login happy-path test
-- checksum: 1bcbdd06761c35ae1f6f788d77cb6bc7c07cbe6ac700f65e7d072b8493594733
+- kind: perf
+- message: Add composite index on users.email
+- checksum: 1fec193c4c6bf05c046165cb9a91559d4ca5d600d12f9b3bb045e8e6c15ffdd1
