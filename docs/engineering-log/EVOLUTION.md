@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 757 / 37897
+Progress: 758 / 37897
 
-- `2022-08-15T13:50:18Z` — **Riley Brooks**: perf: Reduce N+1 on team member listing behind feature flag
 - `2022-08-15T14:47:51Z` — **Ava Chen**: Fix invite token expiry timezone bug in API gateway
 - `2022-08-15T15:01:10Z` — **Kai Nakamura**: perf: Cache permission sets in request context (#1720)
 - `2022-08-15T15:07:39Z` — **Hannah Lind**: feat: Add department model and CRUD routes across packages
@@ -44,3 +43,4 @@ Progress: 757 / 37897
 - `2022-08-16T13:42:40Z` — **Jonah Blake**: fix: Fix CORS credentials for local web origin with better error codes
 - `2022-08-16T14:27:32Z` — **Ava Chen**: feat: Add team membership association table (#1756)
 - `2022-08-16T14:48:06Z` — **Priya Nair**: Add prettier and editorconfig defaults
+- `2022-08-16T16:02:20Z` — **Ava Chen**: Add OpenAPI swagger plugin registration (#1758)

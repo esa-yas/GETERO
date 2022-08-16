@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 757
-- when: 2022-08-16T14:48:06Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 758
+- when: 2022-08-16T16:02:20Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: chore
-- message: Add prettier and editorconfig defaults
-- checksum: ce5df5da20620d40d6cf0fcf8f196084056ad70643bb1b34db8f20159ca587b3
+- kind: feat
+- message: Add OpenAPI swagger plugin registration (#1758)
+- checksum: 4616ce564bf75ec43318d55c3a02967b839f5cde388e6d491dee6371a8876a31
