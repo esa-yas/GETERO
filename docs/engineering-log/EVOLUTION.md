@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 759 / 37897
+Progress: 760 / 37897
 
-- `2022-08-15T15:01:10Z` — **Kai Nakamura**: perf: Cache permission sets in request context (#1720)
 - `2022-08-15T15:07:39Z` — **Hannah Lind**: feat: Add department model and CRUD routes across packages
 - `2022-08-15T15:23:59Z` — **Leo Petrov**: Fix JWT expiry skew between api nodes behind feature flag
 - `2022-08-15T15:38:38Z` — **Marcus Webb**: fix: Fix CORS credentials for local web origin with better error codes
@@ -44,3 +43,4 @@ Progress: 759 / 37897
 - `2022-08-16T14:48:06Z` — **Priya Nair**: Add prettier and editorconfig defaults
 - `2022-08-16T16:02:20Z` — **Ava Chen**: Add OpenAPI swagger plugin registration (#1758)
 - `2022-08-16T16:38:13Z` — **Ava Chen**: Extract pagination utility for list endpoints (#1759)
+- `2022-08-16T17:24:45Z` — **Elena Rossi**: docs: Add ADR for JWT session strategy (#1760)
