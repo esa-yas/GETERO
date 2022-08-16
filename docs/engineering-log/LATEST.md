@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 763
-- when: 2022-08-16T18:53:32Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 764
+- when: 2022-08-16T19:33:02Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: docs
-- message: Document multi-tenancy isolation rules with better error codes
-- checksum: 51f23d5c319c196cf8bd1380d9c4f016f05013178e407fb6979fd269eb108efe
+- kind: test
+- message: test: Add auth login happy-path test
+- checksum: 411af91a297ea943aad241375163290f78cf4e811ca59feb4b641328c9a5ad45
