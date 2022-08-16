@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 743
-- when: 2022-08-16T03:28:54Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 744
+- when: 2022-08-16T07:20:09Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add environment config validation with zod
-- checksum: 632423a6ca12c42a81b44f1baec5600c5240f4b0329dc3d45ad31e0cfc3b0d38
+- kind: docs
+- message: Document multi-tenancy isolation rules with better error codes
+- checksum: cbc851355ce5d7f58f94a17f9d1a7a6253b9d158966f91b4589c71d1c1f65719
