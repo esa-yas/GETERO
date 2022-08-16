@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 760
-- when: 2022-08-16T17:24:45Z
+- commit_index: 761
+- when: 2022-08-16T18:15:41Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Add ADR for JWT session strategy (#1760)
-- checksum: 65f95870801606e920b714feee0cdad4a9b1206113919b392ef4fd5e51b7f011
+- kind: feat
+- message: feat: Add role and permission seed data with better error codes
+- checksum: f3362782a4d5975705c0eca5b55b2b861d29029cd09bb91d8e31307c72574010
