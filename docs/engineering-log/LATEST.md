@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 754
-- when: 2022-08-16T13:35:57Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 755
+- when: 2022-08-16T13:42:40Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor auth service into modular handlers with better error codes
-- checksum: 613b3119e5516f20a0704332bce6d51e3f54972d0e4393f564ad90e3082ff232
+- kind: fix
+- message: fix: Fix CORS credentials for local web origin with better error codes
+- checksum: 9bb3c7a86b00ddf380a288e257cc7106ab56e8e6db4ab33167606eb940784e3d
