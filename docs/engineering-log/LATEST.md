@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 755
-- when: 2022-08-16T13:42:40Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 756
+- when: 2022-08-16T14:27:32Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix CORS credentials for local web origin with better error codes
-- checksum: 9bb3c7a86b00ddf380a288e257cc7106ab56e8e6db4ab33167606eb940784e3d
+- kind: feat
+- message: feat: Add team membership association table (#1756)
+- checksum: 3728b41b39a25e1c49f74c6996e5c75d16cb7dc94df0da7e754c8688a6f2f2b5

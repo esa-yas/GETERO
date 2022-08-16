@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 755 / 37897
+Progress: 756 / 37897
 
-- `2022-08-15T11:20:44Z` — **Theo Martin**: feat: Add role and permission seed data across packages
 - `2022-08-15T13:42:51Z` — **Theo Martin**: Add monorepo workspace bootstrap behind feature flag
 - `2022-08-15T13:50:18Z` — **Riley Brooks**: perf: Reduce N+1 on team member listing behind feature flag
 - `2022-08-15T14:47:51Z` — **Ava Chen**: Fix invite token expiry timezone bug in API gateway
@@ -44,3 +43,4 @@ Progress: 755 / 37897
 - `2022-08-16T12:48:03Z` — **Kai Nakamura**: Optimize organization membership lookup across packages
 - `2022-08-16T13:35:57Z` — **Grace Osei**: Refactor auth service into modular handlers with better error codes
 - `2022-08-16T13:42:40Z` — **Jonah Blake**: fix: Fix CORS credentials for local web origin with better error codes
+- `2022-08-16T14:27:32Z` — **Ava Chen**: feat: Add team membership association table (#1756)
