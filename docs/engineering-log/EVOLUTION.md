@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 770 / 37897
+Progress: 771 / 37897
 
-- `2022-08-15T19:00:22Z` — **Kai Nakamura**: Add unit tests for password hashing helpers
 - `2022-08-15T19:09:29Z` — **Jonah Blake**: Add initial Prisma schema for organizations with better error codes
 - `2022-08-15T19:13:29Z` — **Jonah Blake**: Refactor error response envelope format after incident review
 - `2022-08-15T19:39:16Z` — **Elena Rossi**: Add RBAC middleware for protected routes behind feature flag
@@ -44,3 +43,4 @@ Progress: 770 / 37897
 - `2022-08-17T00:36:10Z` — **Riley Brooks**: Restructure packages shared types layout after incident review
 - `2022-08-17T00:38:26Z` — **Noah Okonkwo**: feat: Add audit log table and write helper in API gateway
 - `2022-08-17T00:46:32Z` — **Noah Okonkwo**: chore: Sync .env.example with new auth vars behind feature flag
+- `2022-08-17T01:24:30Z` — **Grace Osei**: Fix unique email constraint across tenants
