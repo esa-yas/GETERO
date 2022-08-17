@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 775
-- when: 2022-08-17T08:44:01Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 776
+- when: 2022-08-17T09:28:46Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix session refresh race on concurrent tabs (#1775)
-- checksum: a9197729a33e63aee50e5b903b83423ce546cd2087eda8293a25a48b78951045
+- kind: feat
+- message: feat: Add health check endpoints for API behind feature flag
+- checksum: 2e931e47bea11ecb79b39d1333e98332f7b0f4d778026a280e3ce3ad749ede29
