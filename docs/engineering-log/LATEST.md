@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 783
-- when: 2022-08-17T15:48:52Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 784
+- when: 2022-08-17T16:23:02Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add organization create/list API after incident review
-- checksum: 9f1634d371b37bce1d1c7b8ece18111b18e2262a8a248495ae49297d044fee87
+- message: Add monorepo workspace bootstrap behind feature flag
+- checksum: 082b97d6d645de1ffdfde3f083224090e4c01606aee12385b5544394d4bd106c
