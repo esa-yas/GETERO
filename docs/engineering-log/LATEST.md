@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 769
-- when: 2022-08-17T00:38:26Z
+- commit_index: 770
+- when: 2022-08-17T00:46:32Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add audit log table and write helper in API gateway
-- checksum: 8f25a4dabb6e1334e06e0d6be03d6c104e4e99917db46a35ce0c98ae827020b3
+- kind: chore
+- message: chore: Sync .env.example with new auth vars behind feature flag
+- checksum: d2f98a70762c4b0d4d8c3d189a7c3215d749ee85d18468dd609688e598a01b7d
