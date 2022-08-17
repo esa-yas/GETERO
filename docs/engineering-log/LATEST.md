@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 776
-- when: 2022-08-17T09:28:46Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 777
+- when: 2022-08-17T09:50:32Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add health check endpoints for API behind feature flag
-- checksum: 2e931e47bea11ecb79b39d1333e98332f7b0f4d778026a280e3ce3ad749ede29
+- message: feat: Add PostgreSQL docker compose service after incident review
+- checksum: 8d9a400fa5007c9b5ce80dddda434928d3b84e2dae61e156e71aa9fd4c7a11b0
