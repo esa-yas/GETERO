@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 788
-- when: 2022-08-17T18:08:15Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 789
+- when: 2022-08-17T18:13:40Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add department model and CRUD routes
-- checksum: b41a03629543122a55dc9c80305a8682cb85d495cb796efb2d917ba2ce339482
+- kind: perf
+- message: Add composite index on users.email behind feature flag
+- checksum: f1bb93aaf926c8037d9fd2c7b22d2af604e1d69d5bebdbde9dc7b86725e81e02
