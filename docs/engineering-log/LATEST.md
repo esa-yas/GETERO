@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 778
-- when: 2022-08-17T11:29:04Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 779
+- when: 2022-08-17T11:44:41Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: chore
-- message: Add prettier and editorconfig defaults (#1778)
-- checksum: a1e6573c4244ee5e33f26f57c989f37fd0d8f543a0960c4415d9451c6962ad5f
+- kind: refactor
+- message: refactor: Refactor tenant middleware shared helper after incident review
+- checksum: 30d433159a50eaa6727cf4f588451111f63695368f9a41c448ea3f80e446b7a3

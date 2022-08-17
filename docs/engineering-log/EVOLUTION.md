@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 778 / 37897
+Progress: 779 / 37897
 
-- `2022-08-15T20:41:14Z` — **Noah Okonkwo**: security: Add rate limiting to auth endpoints with better error codes
 - `2022-08-15T20:56:51Z` — **Ava Chen**: perf: Cache permission sets in request context in API gateway
 - `2022-08-15T22:01:05Z` — **Leo Petrov**: fix: Fix department soft-delete filtering for multi-tenant path
 - `2022-08-16T01:48:52Z` — **Leo Petrov**: Refactor tenant middleware shared helper
@@ -44,3 +43,4 @@ Progress: 778 / 37897
 - `2022-08-17T09:28:46Z` — **Noah Okonkwo**: feat: Add health check endpoints for API behind feature flag
 - `2022-08-17T09:50:32Z` — **Theo Martin**: feat: Add PostgreSQL docker compose service after incident review
 - `2022-08-17T11:29:04Z` — **Ava Chen**: Add prettier and editorconfig defaults (#1778)
+- `2022-08-17T11:44:41Z` — **Jonah Blake**: refactor: Refactor tenant middleware shared helper after incident review
