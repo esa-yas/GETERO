@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 787
-- when: 2022-08-17T17:59:05Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 788
+- when: 2022-08-17T18:08:15Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add role and permission seed data
-- checksum: b443ec7e293636b8e5d49bca52008318f3ab785f03430650e4d4f9c87f0d646d
+- message: feat: Add department model and CRUD routes
+- checksum: b41a03629543122a55dc9c80305a8682cb85d495cb796efb2d917ba2ce339482
