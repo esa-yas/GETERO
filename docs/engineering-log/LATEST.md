@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 785
-- when: 2022-08-17T17:35:07Z
+- commit_index: 786
+- when: 2022-08-17T17:39:25Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: feat
-- message: Add login page and auth form validation with better error codes
-- checksum: 9c0a21a03a9b99f804cdda5e49b925ac8b66cfc8036483ed162afe987e3bf687
+- kind: refactor
+- message: Extract pagination utility for list endpoints
+- checksum: fcacf872e3322b33ee2bed11751f703e7cd68b883803011cb09c01d867d4202d
