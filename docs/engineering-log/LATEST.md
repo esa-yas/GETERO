@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 777
-- when: 2022-08-17T09:50:32Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 778
+- when: 2022-08-17T11:29:04Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add PostgreSQL docker compose service after incident review
-- checksum: 8d9a400fa5007c9b5ce80dddda434928d3b84e2dae61e156e71aa9fd4c7a11b0
+- kind: chore
+- message: Add prettier and editorconfig defaults (#1778)
+- checksum: a1e6573c4244ee5e33f26f57c989f37fd0d8f543a0960c4415d9451c6962ad5f
