@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 779
-- when: 2022-08-17T11:44:41Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 780
+- when: 2022-08-17T12:59:21Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
 - kind: refactor
-- message: refactor: Refactor tenant middleware shared helper after incident review
-- checksum: 30d433159a50eaa6727cf4f588451111f63695368f9a41c448ea3f80e446b7a3
+- message: refactor: Extract pagination utility for list endpoints across packages
+- checksum: 61666cce0c202c5c61a825f7bc1374373517417a626af757e091ef130d45bd49
