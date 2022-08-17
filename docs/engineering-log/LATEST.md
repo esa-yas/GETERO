@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 773
-- when: 2022-08-17T07:13:49Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 774
+- when: 2022-08-17T08:26:41Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: perf
-- message: Reduce N+1 on team member listing
-- checksum: 6aa473c59a8b99148c46944a95f867a911ec8d0d1b63027ebe00287d20cd5bdd
+- kind: test
+- message: Add unit tests for password hashing helpers after incident review
+- checksum: f50af427758ad32f32543f6cb2650393f700271f6f826b934a6c7b1d589b90de

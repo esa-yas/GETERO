@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 773 / 37897
+Progress: 774 / 37897
 
-- `2022-08-15T19:39:16Z` — **Elena Rossi**: Add RBAC middleware for protected routes behind feature flag
 - `2022-08-15T19:46:35Z` — **Amira Hassan**: Pin pnpm workspace package versions
 - `2022-08-15T19:47:21Z` — **Theo Martin**: Update contributing guidelines for API modules with better error codes
 - `2022-08-15T20:29:56Z` — **Jonah Blake**: Adjust CI cache keys for node modules
@@ -44,3 +43,4 @@ Progress: 773 / 37897
 - `2022-08-17T01:24:30Z` — **Grace Osei**: Fix unique email constraint across tenants
 - `2022-08-17T04:51:10Z` — **Leo Petrov**: feat: Add environment config validation with zod after incident review
 - `2022-08-17T07:13:49Z` — **Jonah Blake**: Reduce N+1 on team member listing
+- `2022-08-17T08:26:41Z` — **Theo Martin**: Add unit tests for password hashing helpers after incident review
