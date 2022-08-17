@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 780
-- when: 2022-08-17T12:59:21Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 781
+- when: 2022-08-17T13:10:48Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
 - kind: refactor
-- message: refactor: Extract pagination utility for list endpoints across packages
-- checksum: 61666cce0c202c5c61a825f7bc1374373517417a626af757e091ef130d45bd49
+- message: refactor: Refactor tenant middleware shared helper
+- checksum: 897b1f972e2c610f915e5f6390c9cc04f7627cbd13ae842e1689f8f5dd5efe06

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 780 / 37897
+Progress: 781 / 37897
 
-- `2022-08-15T22:01:05Z` — **Leo Petrov**: fix: Fix department soft-delete filtering for multi-tenant path
 - `2022-08-16T01:48:52Z` — **Leo Petrov**: Refactor tenant middleware shared helper
 - `2022-08-16T03:28:54Z` — **Priya Nair**: feat: Add environment config validation with zod
 - `2022-08-16T07:20:09Z` — **Sofia Park**: Document multi-tenancy isolation rules with better error codes
@@ -44,3 +43,4 @@ Progress: 780 / 37897
 - `2022-08-17T11:29:04Z` — **Ava Chen**: Add prettier and editorconfig defaults (#1778)
 - `2022-08-17T11:44:41Z` — **Jonah Blake**: refactor: Refactor tenant middleware shared helper after incident review
 - `2022-08-17T12:59:21Z` — **Noah Okonkwo**: refactor: Extract pagination utility for list endpoints across packages
+- `2022-08-17T13:10:48Z` — **Priya Nair**: refactor: Refactor tenant middleware shared helper
