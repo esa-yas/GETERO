@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 781
-- when: 2022-08-17T13:10:48Z
+- commit_index: 782
+- when: 2022-08-17T15:43:38Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor tenant middleware shared helper
-- checksum: 897b1f972e2c610f915e5f6390c9cc04f7627cbd13ae842e1689f8f5dd5efe06
+- kind: fix
+- message: fix: Fix department soft-delete filtering with better error codes
+- checksum: 79b8b9b68be10593af9ced7f2bae9ca7eb8a777db23d7fdc1f17c87dffbbd56c
