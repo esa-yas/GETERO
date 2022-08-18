@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 824 / 37897
+Progress: 825 / 37897
 
-- `2022-08-17T17:35:07Z` — **Marcus Webb**: Add login page and auth form validation with better error codes
 - `2022-08-17T17:39:25Z` — **Marcus Webb**: Extract pagination utility for list endpoints
 - `2022-08-17T17:59:05Z` — **Priya Nair**: feat: Add role and permission seed data
 - `2022-08-17T18:08:15Z` — **Hannah Lind**: feat: Add department model and CRUD routes
@@ -44,3 +43,4 @@ Progress: 824 / 37897
 - `2022-08-18T20:18:40Z` — **Priya Nair**: Simplify organization repository queries for multi-tenant path
 - `2022-08-18T20:34:23Z` — **Priya Nair**: test: Add auth login happy-path test
 - `2022-08-18T20:45:26Z` — **Diego Alvarez**: Fix prisma client singleton hot-reload leak in API gateway
+- `2022-08-18T20:45:26Z` — **Theo Martin**: security: Enforce helmet security headers on API for multi-tenant path

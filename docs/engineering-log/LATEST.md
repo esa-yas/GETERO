@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 824
+- commit_index: 825
 - when: 2022-08-18T20:45:26Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix prisma client singleton hot-reload leak in API gateway
-- checksum: 61f97a43a1d87be3efdde86ccdb8fd805b92ae2641dec1208582e188a0bffe0b
+- kind: security
+- message: security: Enforce helmet security headers on API for multi-tenant path
+- checksum: 0b0a65bcd3c7f8716c64c7486810d7b6afe8733a870bfdd257d56804746a8b54
