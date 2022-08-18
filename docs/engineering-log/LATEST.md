@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 810
-- when: 2022-08-18T15:44:26Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 811
+- when: 2022-08-18T17:19:00Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add activity tracking event emitter with better error codes
-- checksum: aca640eb7a6bad9e891e2a58a0baf27857dd591390995f90d9670cd63869d794
+- message: feat: Add tenant context resolver from JWT claims with better error codes
+- checksum: 284b0bb8a8ca4651835b62ebdb04ae5595461531dbe206c2a278bffc0be5f9f9
