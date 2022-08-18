@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 813
-- when: 2022-08-18T18:58:59Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 814
+- when: 2022-08-18T19:07:48Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: feat
-- message: Add monorepo workspace bootstrap with better error codes
-- checksum: 7b83705a01738d486ebeaf9bb6d416a68b4b89868e991cb46df022210a110472
+- kind: perf
+- message: perf: Add composite index on users.email across packages
+- checksum: 6e632d6d797c345950adff545fd11af4571f53046aeed1abec2eb9d89cd04350

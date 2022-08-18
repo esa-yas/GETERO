@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 813 / 37897
+Progress: 814 / 37897
 
-- `2022-08-17T08:26:41Z` — **Theo Martin**: Add unit tests for password hashing helpers after incident review
 - `2022-08-17T08:44:01Z` — **Riley Brooks**: Fix session refresh race on concurrent tabs (#1775)
 - `2022-08-17T09:28:46Z` — **Noah Okonkwo**: feat: Add health check endpoints for API behind feature flag
 - `2022-08-17T09:50:32Z` — **Theo Martin**: feat: Add PostgreSQL docker compose service after incident review
@@ -44,3 +43,4 @@ Progress: 813 / 37897
 - `2022-08-18T17:19:00Z` — **Jonah Blake**: feat: Add tenant context resolver from JWT claims with better error codes
 - `2022-08-18T17:52:00Z` — **Jonah Blake**: Add unit tests for password hashing helpers with better error codes
 - `2022-08-18T18:58:59Z` — **Grace Osei**: Add monorepo workspace bootstrap with better error codes
+- `2022-08-18T19:07:48Z` — **Leo Petrov**: perf: Add composite index on users.email across packages
