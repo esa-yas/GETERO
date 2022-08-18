@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 796
-- when: 2022-08-18T02:00:30Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 797
+- when: 2022-08-18T06:10:56Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix department soft-delete filtering for multi-tenant path
-- checksum: fedc80658614e23fd652382c5c1d4537b060ace1ae9924903d7baaff30e5b201
+- kind: refactor
+- message: refactor: Simplify organization repository queries with better error codes
+- checksum: 623a78aebb7fcb6c6d51f3f33dbc929497204b43fb4a02325ca40441c4aa9a45
