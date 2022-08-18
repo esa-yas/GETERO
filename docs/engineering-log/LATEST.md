@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 798
-- when: 2022-08-18T08:18:43Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 799
+- when: 2022-08-18T08:55:28Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: security
-- message: security: Enforce helmet security headers on API after incident review
-- checksum: fe5306ee953fb70e8ebfa4fe7ce7de7b93dd08b41ce6766d89937b9d756dd8fa
+- kind: docs
+- message: Clarify local development bootstrap steps after incident review
+- checksum: d698265d21c51549ab19b9956e500e2766119eb0327878eb625a1664683193da
