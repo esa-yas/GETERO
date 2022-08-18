@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 814
-- when: 2022-08-18T19:07:48Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 815
+- when: 2022-08-18T19:07:51Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Add composite index on users.email across packages
-- checksum: 6e632d6d797c345950adff545fd11af4571f53046aeed1abec2eb9d89cd04350
+- kind: test
+- message: test: Add integration test for health endpoints with better error codes
+- checksum: 00943b3123973eea69ae9578fa4f5815a2349be7388a5aa7ea088184f868e43a
