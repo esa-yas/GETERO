@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 802
-- when: 2022-08-18T10:22:30Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 803
+- when: 2022-08-18T12:24:17Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add Next.js app shell and routing (#1802)
-- checksum: 463791fe696bb93aefa6be42e9d1847f83236a6337f9879d4e6e459dbfe7d20c
+- kind: perf
+- message: perf: Reduce N+1 on team member listing (#1803)
+- checksum: 219a49209174670371435c6fdc9868a121cbb0e6bd1698cf799f505b4a751085

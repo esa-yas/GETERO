@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 802 / 37897
+Progress: 803 / 37897
 
-- `2022-08-16T18:53:32Z` — **Ava Chen**: Document multi-tenancy isolation rules with better error codes
 - `2022-08-16T19:33:02Z` — **Diego Alvarez**: test: Add auth login happy-path test
 - `2022-08-16T20:22:47Z` — **Priya Nair**: Add auth login happy-path test
 - `2022-08-16T23:09:07Z` — **Diego Alvarez**: Add composite index on users.email
@@ -44,3 +43,4 @@ Progress: 802 / 37897
 - `2022-08-18T09:45:19Z` — **Elena Rossi**: Fix unique email constraint across tenants
 - `2022-08-18T10:21:26Z` — **Riley Brooks**: Fix prisma client singleton hot-reload leak
 - `2022-08-18T10:22:30Z` — **Kai Nakamura**: feat: Add Next.js app shell and routing (#1802)
+- `2022-08-18T12:24:17Z` — **Grace Osei**: perf: Reduce N+1 on team member listing (#1803)
