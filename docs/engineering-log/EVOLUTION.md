@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 821 / 37897
+Progress: 822 / 37897
 
-- `2022-08-17T15:43:38Z` — **Priya Nair**: fix: Fix department soft-delete filtering with better error codes
 - `2022-08-17T15:48:52Z` — **Sofia Park**: feat: Add organization create/list API after incident review
 - `2022-08-17T16:23:02Z` — **Ava Chen**: Add monorepo workspace bootstrap behind feature flag
 - `2022-08-17T17:35:07Z` — **Marcus Webb**: Add login page and auth form validation with better error codes
@@ -44,3 +43,4 @@ Progress: 821 / 37897
 - `2022-08-18T19:33:39Z` — **Theo Martin**: docs: Document architecture decision for monorepo behind feature flag
 - `2022-08-18T19:53:13Z` — **Jonah Blake**: Enforce helmet security headers on API
 - `2022-08-18T20:02:48Z` — **Priya Nair**: Add login page and auth form validation
+- `2022-08-18T20:18:40Z` — **Priya Nair**: Simplify organization repository queries for multi-tenant path
