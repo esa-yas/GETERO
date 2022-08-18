@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 815
-- when: 2022-08-18T19:07:51Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 816
+- when: 2022-08-18T19:09:27Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add integration test for health endpoints with better error codes
-- checksum: 00943b3123973eea69ae9578fa4f5815a2349be7388a5aa7ea088184f868e43a
+- kind: fix
+- message: Fix session refresh race on concurrent tabs
+- checksum: e23266f1e4fcc33b3befd5a479a1a8d87e9fdd233b0f27cb46e9b449d0dcd09d
