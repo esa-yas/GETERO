@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 826 / 37897
+Progress: 827 / 37897
 
-- `2022-08-17T17:59:05Z` — **Priya Nair**: feat: Add role and permission seed data
 - `2022-08-17T18:08:15Z` — **Hannah Lind**: feat: Add department model and CRUD routes
 - `2022-08-17T18:13:40Z` — **Ava Chen**: Add composite index on users.email behind feature flag
 - `2022-08-17T18:20:29Z` — **Noah Okonkwo**: Fix prisma client singleton hot-reload leak
@@ -44,3 +43,4 @@ Progress: 826 / 37897
 - `2022-08-18T20:45:26Z` — **Diego Alvarez**: Fix prisma client singleton hot-reload leak in API gateway
 - `2022-08-18T20:45:26Z` — **Theo Martin**: security: Enforce helmet security headers on API for multi-tenant path
 - `2022-08-18T22:19:22Z` — **Elena Rossi**: Fix CORS credentials for local web origin with better error codes
+- `2022-08-18T23:49:31Z` — **Diego Alvarez**: feat: Add login page and auth form validation behind feature flag

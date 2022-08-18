@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 826
-- when: 2022-08-18T22:19:22Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 827
+- when: 2022-08-18T23:49:31Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix CORS credentials for local web origin with better error codes
-- checksum: 1eb0a954a0e16b4a57adb6591481c3e228f953112011995527733fdc50edd60f
+- kind: feat
+- message: feat: Add login page and auth form validation behind feature flag
+- checksum: 37c958a4129551155ba388424c88ab29e5276dd0f7f7c3efaf7d24f765aa572e
