@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 801
-- when: 2022-08-18T10:21:26Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 802
+- when: 2022-08-18T10:22:30Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix prisma client singleton hot-reload leak
-- checksum: 1978785f1a5d024673e7850f6e7a0eab0e06619a0652e75c2fb4f196111dd3d6
+- kind: feat
+- message: feat: Add Next.js app shell and routing (#1802)
+- checksum: 463791fe696bb93aefa6be42e9d1847f83236a6337f9879d4e6e459dbfe7d20c
