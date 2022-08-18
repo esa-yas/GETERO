@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 820 / 37897
+Progress: 821 / 37897
 
-- `2022-08-17T13:10:48Z` — **Priya Nair**: refactor: Refactor tenant middleware shared helper
 - `2022-08-17T15:43:38Z` — **Priya Nair**: fix: Fix department soft-delete filtering with better error codes
 - `2022-08-17T15:48:52Z` — **Sofia Park**: feat: Add organization create/list API after incident review
 - `2022-08-17T16:23:02Z` — **Ava Chen**: Add monorepo workspace bootstrap behind feature flag
@@ -44,3 +43,4 @@ Progress: 820 / 37897
 - `2022-08-18T19:28:23Z` — **Elena Rossi**: fix: Fix JWT expiry skew between api nodes with better error codes
 - `2022-08-18T19:33:39Z` — **Theo Martin**: docs: Document architecture decision for monorepo behind feature flag
 - `2022-08-18T19:53:13Z` — **Jonah Blake**: Enforce helmet security headers on API
+- `2022-08-18T20:02:48Z` — **Priya Nair**: Add login page and auth form validation

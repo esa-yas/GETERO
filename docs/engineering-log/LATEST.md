@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 820
-- when: 2022-08-18T19:53:13Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 821
+- when: 2022-08-18T20:02:48Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: security
-- message: Enforce helmet security headers on API
-- checksum: a43c9c913acdefd22d2ebb4c5efb1d77c9189122f034e67ffe9b1a975d6d2555
+- kind: feat
+- message: Add login page and auth form validation
+- checksum: 5480e823071269fda2144d7230298481f543f7977ed5eb07807fcf5d2d35348c
