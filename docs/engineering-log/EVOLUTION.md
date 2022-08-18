@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 799 / 37897
+Progress: 800 / 37897
 
-- `2022-08-16T17:24:45Z` — **Elena Rossi**: docs: Add ADR for JWT session strategy (#1760)
 - `2022-08-16T18:15:41Z` — **Elena Rossi**: feat: Add role and permission seed data with better error codes
 - `2022-08-16T18:17:22Z` — **Marcus Webb**: docs: Update contributing guidelines for API modules
 - `2022-08-16T18:53:32Z` — **Ava Chen**: Document multi-tenancy isolation rules with better error codes
@@ -44,3 +43,4 @@ Progress: 799 / 37897
 - `2022-08-18T06:10:56Z` — **Noah Okonkwo**: refactor: Simplify organization repository queries with better error codes
 - `2022-08-18T08:18:43Z` — **Noah Okonkwo**: security: Enforce helmet security headers on API after incident review
 - `2022-08-18T08:55:28Z` — **Diego Alvarez**: Clarify local development bootstrap steps after incident review
+- `2022-08-18T09:45:19Z` — **Elena Rossi**: Fix unique email constraint across tenants
