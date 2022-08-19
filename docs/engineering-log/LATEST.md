@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 833
-- when: 2022-08-19T08:17:29Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 834
+- when: 2022-08-19T08:38:58Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Document architecture decision for monorepo
-- checksum: f19b02ca7ecbfefa778ea86dd8dfbb58f756fd477168d790c96c3e55f98e9a83
+- kind: feat
+- message: Add user authentication registration endpoint
+- checksum: 076c162abfbd50e2ef40da6158df82fe51797df4f80c6213ad7dc2c37f5fa9cb
