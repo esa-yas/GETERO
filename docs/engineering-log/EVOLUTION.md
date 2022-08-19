@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 851 / 37897
+Progress: 852 / 37897
 
-- `2022-08-18T17:52:00Z` — **Jonah Blake**: Add unit tests for password hashing helpers with better error codes
 - `2022-08-18T18:58:59Z` — **Grace Osei**: Add monorepo workspace bootstrap with better error codes
 - `2022-08-18T19:07:48Z` — **Leo Petrov**: perf: Add composite index on users.email across packages
 - `2022-08-18T19:07:51Z` — **Marcus Webb**: test: Add integration test for health endpoints with better error codes
@@ -44,3 +43,4 @@ Progress: 851 / 37897
 - `2022-08-19T15:58:25Z` — **Leo Petrov**: test: Add unit tests for password hashing helpers across packages
 - `2022-08-19T16:09:04Z` — **Kai Nakamura**: chore: Sync .env.example with new auth vars
 - `2022-08-19T17:02:36Z` — **Sofia Park**: Add unit tests for password hashing helpers after incident review
+- `2022-08-19T19:18:26Z` — **Riley Brooks**: security: Rotate default JWT secrets in examples only after incident review
