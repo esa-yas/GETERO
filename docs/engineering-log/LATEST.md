@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 849
-- when: 2022-08-19T15:58:25Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 850
+- when: 2022-08-19T16:09:04Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add unit tests for password hashing helpers across packages
-- checksum: c406bc16b58d70b5fe1a2e0ebf8553b61504063f017d86914bc76de23e0d1a07
+- kind: chore
+- message: chore: Sync .env.example with new auth vars
+- checksum: be7a4074d73d5e3cc7497492e81fde50842e7b6e245c5e2f17cbf88d57b0b5be
