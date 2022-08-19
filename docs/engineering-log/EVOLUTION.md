@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 845 / 37897
+Progress: 846 / 37897
 
-- `2022-08-18T12:54:45Z` — **Leo Petrov**: Add organization isolation query tests in API gateway
 - `2022-08-18T13:46:46Z` — **Amira Hassan**: perf: Optimize organization membership lookup (#1807)
 - `2022-08-18T15:10:58Z` — **Amira Hassan**: Add prettier and editorconfig defaults in API gateway
 - `2022-08-18T15:39:26Z` — **Grace Osei**: fix: Fix session refresh race on concurrent tabs in API gateway
@@ -44,3 +43,4 @@ Progress: 845 / 37897
 - `2022-08-19T13:00:57Z` — **Amira Hassan**: Simplify organization repository queries
 - `2022-08-19T13:10:52Z` — **Theo Martin**: feat: Add Next.js app shell and routing
 - `2022-08-19T13:13:06Z` — **Theo Martin**: chore: Pin pnpm workspace package versions across packages
+- `2022-08-19T13:13:31Z` — **Theo Martin**: security: Rotate default JWT secrets in examples only
