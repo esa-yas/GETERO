@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 850
-- when: 2022-08-19T16:09:04Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 851
+- when: 2022-08-19T17:02:36Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Sync .env.example with new auth vars
-- checksum: be7a4074d73d5e3cc7497492e81fde50842e7b6e245c5e2f17cbf88d57b0b5be
+- kind: test
+- message: Add unit tests for password hashing helpers after incident review
+- checksum: 1b55cda70441f027e78261265abe5667665f98dbebf3d15ce8b847aad7d6b18e
