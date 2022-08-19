@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 832 / 37897
+Progress: 833 / 37897
 
-- `2022-08-17T20:20:46Z` — **Sofia Park**: fix: Fix missing index on audit_logs.created_at (#1793)
 - `2022-08-17T23:09:25Z` — **Riley Brooks**: chore: Pin pnpm workspace package versions
 - `2022-08-18T01:21:45Z` — **Marcus Webb**: refactor: Extract pagination utility for list endpoints
 - `2022-08-18T02:00:30Z` — **Marcus Webb**: fix: Fix department soft-delete filtering for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 832 / 37897
 - `2022-08-19T02:22:38Z` — **Kai Nakamura**: Add unit tests for password hashing helpers in API gateway
 - `2022-08-19T06:31:28Z` — **Leo Petrov**: Add unit tests for password hashing helpers (#1831)
 - `2022-08-19T07:42:30Z` — **Noah Okonkwo**: chore: Add prettier and editorconfig defaults with better error codes
+- `2022-08-19T08:17:29Z` — **Priya Nair**: docs: Document architecture decision for monorepo

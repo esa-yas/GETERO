@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 832
-- when: 2022-08-19T07:42:30Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 833
+- when: 2022-08-19T08:17:29Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Add prettier and editorconfig defaults with better error codes
-- checksum: 23668ec92e2c069c0be1bad6fe97df51196c9b07a612c9c4340059e92d06501b
+- kind: docs
+- message: docs: Document architecture decision for monorepo
+- checksum: f19b02ca7ecbfefa778ea86dd8dfbb58f756fd477168d790c96c3e55f98e9a83
