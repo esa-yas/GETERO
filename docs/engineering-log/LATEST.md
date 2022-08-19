@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 831
-- when: 2022-08-19T06:31:28Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 832
+- when: 2022-08-19T07:42:30Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: test
-- message: Add unit tests for password hashing helpers (#1831)
-- checksum: 261aa5b3bce49b317a75fea1acd72b4479943a6ddd3b43e8bae965e73615e7c0
+- kind: chore
+- message: chore: Add prettier and editorconfig defaults with better error codes
+- checksum: 23668ec92e2c069c0be1bad6fe97df51196c9b07a612c9c4340059e92d06501b
