@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 829 / 37897
+Progress: 830 / 37897
 
-- `2022-08-17T18:20:29Z` — **Noah Okonkwo**: Fix prisma client singleton hot-reload leak
 - `2022-08-17T18:49:24Z` — **Marcus Webb**: perf: Cache permission sets in request context behind feature flag
 - `2022-08-17T19:37:33Z` — **Priya Nair**: Add JWT access token issuance
 - `2022-08-17T20:20:46Z` — **Sofia Park**: fix: Fix missing index on audit_logs.created_at (#1793)
@@ -44,3 +43,4 @@ Progress: 829 / 37897
 - `2022-08-18T23:49:31Z` — **Diego Alvarez**: feat: Add login page and auth form validation behind feature flag
 - `2022-08-19T00:22:44Z` — **Theo Martin**: Fix JWT expiry skew between api nodes across packages
 - `2022-08-19T01:02:08Z` — **Sofia Park**: fix: Fix JWT expiry skew between api nodes behind feature flag
+- `2022-08-19T02:22:38Z` — **Kai Nakamura**: Add unit tests for password hashing helpers in API gateway
