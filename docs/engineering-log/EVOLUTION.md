@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 836 / 37897
+Progress: 837 / 37897
 
-- `2022-08-18T06:10:56Z` — **Noah Okonkwo**: refactor: Simplify organization repository queries with better error codes
 - `2022-08-18T08:18:43Z` — **Noah Okonkwo**: security: Enforce helmet security headers on API after incident review
 - `2022-08-18T08:55:28Z` — **Diego Alvarez**: Clarify local development bootstrap steps after incident review
 - `2022-08-18T09:45:19Z` — **Elena Rossi**: Fix unique email constraint across tenants
@@ -44,3 +43,4 @@ Progress: 836 / 37897
 - `2022-08-19T08:38:58Z` — **Diego Alvarez**: Add user authentication registration endpoint
 - `2022-08-19T08:56:14Z` — **Diego Alvarez**: Add RBAC middleware for protected routes
 - `2022-08-19T09:31:16Z` — **Noah Okonkwo**: refactor: Refactor error response envelope format behind feature flag
+- `2022-08-19T10:19:59Z` — **Sofia Park**: Fix password hash comparison timing leak path across packages
