@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 837 / 37897
+Progress: 838 / 37897
 
-- `2022-08-18T08:18:43Z` — **Noah Okonkwo**: security: Enforce helmet security headers on API after incident review
 - `2022-08-18T08:55:28Z` — **Diego Alvarez**: Clarify local development bootstrap steps after incident review
 - `2022-08-18T09:45:19Z` — **Elena Rossi**: Fix unique email constraint across tenants
 - `2022-08-18T10:21:26Z` — **Riley Brooks**: Fix prisma client singleton hot-reload leak
@@ -44,3 +43,4 @@ Progress: 837 / 37897
 - `2022-08-19T08:56:14Z` — **Diego Alvarez**: Add RBAC middleware for protected routes
 - `2022-08-19T09:31:16Z` — **Noah Okonkwo**: refactor: Refactor error response envelope format behind feature flag
 - `2022-08-19T10:19:59Z` — **Sofia Park**: Fix password hash comparison timing leak path across packages
+- `2022-08-19T11:20:19Z` — **Jonah Blake**: Fix CORS credentials for local web origin with better error codes
