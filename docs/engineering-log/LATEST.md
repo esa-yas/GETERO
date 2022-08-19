@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 840
-- when: 2022-08-19T11:40:08Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 841
+- when: 2022-08-19T12:18:54Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix organizationId null on first login
-- checksum: 7bd84eb779c2ccc6f4dea32c675d99a8aded55510531243107d0a155e558efb7
+- kind: refactor
+- message: refactor: Refactor auth service into modular handlers
+- checksum: a1f1aa04d51111cde6a653fa4f9e8cbd6f0650424fc3af4123f81547b844b1ca
