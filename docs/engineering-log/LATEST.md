@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 848
-- when: 2022-08-19T15:13:20Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 849
+- when: 2022-08-19T15:58:25Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix invite token expiry timezone bug
-- checksum: 65c5d4012628cff095309ece6436cfc917a6f0ad432c2866ae00796ce969b0ae
+- kind: test
+- message: test: Add unit tests for password hashing helpers across packages
+- checksum: c406bc16b58d70b5fe1a2e0ebf8553b61504063f017d86914bc76de23e0d1a07
