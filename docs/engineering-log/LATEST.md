@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 841
-- when: 2022-08-19T12:18:54Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 842
+- when: 2022-08-19T12:25:30Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor auth service into modular handlers
-- checksum: a1f1aa04d51111cde6a653fa4f9e8cbd6f0650424fc3af4123f81547b844b1ca
+- kind: chore
+- message: Sync .env.example with new auth vars
+- checksum: 26fd95d5f37e3efc9a68217a74eced3d82ac7b64dda89ac0cc00aaae6c168be5
