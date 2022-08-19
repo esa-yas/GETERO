@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 846
-- when: 2022-08-19T13:13:31Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 847
+- when: 2022-08-19T14:26:16Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: security
-- message: security: Rotate default JWT secrets in examples only
-- checksum: 733f1b63c21b84be68cc3b60daa3203adb5d94b39f23c81381ae4582e9080672
+- kind: chore
+- message: Pin pnpm workspace package versions in API gateway
+- checksum: fb4c1545632aedf7571f4b10845f67d22c9d7faacadc5c76e43ef2f17c27f718
