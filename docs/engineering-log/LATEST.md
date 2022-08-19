@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 844
-- when: 2022-08-19T13:10:52Z
+- commit_index: 845
+- when: 2022-08-19T13:13:06Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add Next.js app shell and routing
-- checksum: d929c6e6236540a536c2959eff24a0cbb0e734bc6896a255c78c550c28b2631a
+- kind: chore
+- message: chore: Pin pnpm workspace package versions across packages
+- checksum: 5ad1d6bf49c01f422973bd6dd4fb2309afc05bdda6370e38caa89d1acee9ba66
