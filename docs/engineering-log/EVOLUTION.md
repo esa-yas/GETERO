@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 838 / 37897
+Progress: 839 / 37897
 
-- `2022-08-18T08:55:28Z` — **Diego Alvarez**: Clarify local development bootstrap steps after incident review
 - `2022-08-18T09:45:19Z` — **Elena Rossi**: Fix unique email constraint across tenants
 - `2022-08-18T10:21:26Z` — **Riley Brooks**: Fix prisma client singleton hot-reload leak
 - `2022-08-18T10:22:30Z` — **Kai Nakamura**: feat: Add Next.js app shell and routing (#1802)
@@ -44,3 +43,4 @@ Progress: 838 / 37897
 - `2022-08-19T09:31:16Z` — **Noah Okonkwo**: refactor: Refactor error response envelope format behind feature flag
 - `2022-08-19T10:19:59Z` — **Sofia Park**: Fix password hash comparison timing leak path across packages
 - `2022-08-19T11:20:19Z` — **Jonah Blake**: Fix CORS credentials for local web origin with better error codes
+- `2022-08-19T11:28:20Z` — **Leo Petrov**: Simplify organization repository queries in API gateway
