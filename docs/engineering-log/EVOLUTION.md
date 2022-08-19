@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 843 / 37897
+Progress: 844 / 37897
 
-- `2022-08-18T12:35:33Z` — **Marcus Webb**: feat: Add user authentication registration endpoint with better error codes
 - `2022-08-18T12:46:33Z` — **Marcus Webb**: Optimize organization membership lookup behind feature flag
 - `2022-08-18T12:54:45Z` — **Leo Petrov**: Add organization isolation query tests in API gateway
 - `2022-08-18T13:46:46Z` — **Amira Hassan**: perf: Optimize organization membership lookup (#1807)
@@ -44,3 +43,4 @@ Progress: 843 / 37897
 - `2022-08-19T12:18:54Z` — **Sofia Park**: refactor: Refactor auth service into modular handlers
 - `2022-08-19T12:25:30Z` — **Theo Martin**: Sync .env.example with new auth vars
 - `2022-08-19T13:00:57Z` — **Amira Hassan**: Simplify organization repository queries
+- `2022-08-19T13:10:52Z` — **Theo Martin**: feat: Add Next.js app shell and routing
