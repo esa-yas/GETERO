@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 854
-- when: 2022-08-19T19:37:45Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 855
+- when: 2022-08-19T20:35:44Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix JWT expiry skew between api nodes across packages
-- checksum: 1ee4ae9f156b14f8256572c653663b383a4e66d27ef166ac2872f3480354c4fb
+- kind: refactor
+- message: refactor: Refactor error response envelope format
+- checksum: 305c5e18582fd9e91e630cc426f0c0c57d487f8f1c77b27bf6fd189913a5bf79
