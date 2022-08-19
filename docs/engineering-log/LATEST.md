@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 834
-- when: 2022-08-19T08:38:58Z
+- commit_index: 835
+- when: 2022-08-19T08:56:14Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
 - kind: feat
-- message: Add user authentication registration endpoint
-- checksum: 076c162abfbd50e2ef40da6158df82fe51797df4f80c6213ad7dc2c37f5fa9cb
+- message: Add RBAC middleware for protected routes
+- checksum: 95a33ea397903a184f022218a57144ab4fb827f480bcf1ecb98857b2578eb3cf
