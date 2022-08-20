@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 855
-- when: 2022-08-19T20:35:44Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 856
+- when: 2022-08-20T07:55:22Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor error response envelope format
-- checksum: 305c5e18582fd9e91e630cc426f0c0c57d487f8f1c77b27bf6fd189913a5bf79
+- kind: feat
+- message: Add role and permission seed data
+- checksum: e736e2b0a2a74284ebac9f2748c01047a61ed98f93267e807d780c0c03bed392

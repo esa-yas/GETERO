@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 855 / 37897
+Progress: 856 / 37897
 
-- `2022-08-18T19:09:27Z` — **Priya Nair**: Fix session refresh race on concurrent tabs
 - `2022-08-18T19:26:28Z` — **Theo Martin**: Fix department soft-delete filtering across packages
 - `2022-08-18T19:28:23Z` — **Elena Rossi**: fix: Fix JWT expiry skew between api nodes with better error codes
 - `2022-08-18T19:33:39Z` — **Theo Martin**: docs: Document architecture decision for monorepo behind feature flag
@@ -44,3 +43,4 @@ Progress: 855 / 37897
 - `2022-08-19T19:29:41Z` — **Noah Okonkwo**: feat: Add PostgreSQL docker compose service for multi-tenant path
 - `2022-08-19T19:37:45Z` — **Diego Alvarez**: Fix JWT expiry skew between api nodes across packages
 - `2022-08-19T20:35:44Z` — **Marcus Webb**: refactor: Refactor error response envelope format
+- `2022-08-20T07:55:22Z` — **Theo Martin**: Add role and permission seed data
