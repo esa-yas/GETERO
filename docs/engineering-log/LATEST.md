@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 856
-- when: 2022-08-20T07:55:22Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 857
+- when: 2022-08-20T08:15:38Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
 - kind: feat
-- message: Add role and permission seed data
-- checksum: e736e2b0a2a74284ebac9f2748c01047a61ed98f93267e807d780c0c03bed392
+- message: feat: Add Next.js app shell and routing (#1857)
+- checksum: 4aed32dd102b3a1e2b1cd143b7a090a813b040a3fd3fcf42c9a39ee8af3fd4d6
