@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 863 / 37897
+Progress: 864 / 37897
 
-- `2022-08-18T20:45:26Z` — **Diego Alvarez**: Fix prisma client singleton hot-reload leak in API gateway
 - `2022-08-18T20:45:26Z` — **Theo Martin**: security: Enforce helmet security headers on API for multi-tenant path
 - `2022-08-18T22:19:22Z` — **Elena Rossi**: Fix CORS credentials for local web origin with better error codes
 - `2022-08-18T23:49:31Z` — **Diego Alvarez**: feat: Add login page and auth form validation behind feature flag
@@ -44,3 +43,4 @@ Progress: 863 / 37897
 - `2022-08-20T16:28:32Z` — **Elena Rossi**: Update contributing guidelines for API modules in API gateway
 - `2022-08-20T16:34:30Z` — **Ava Chen**: test: Add RBAC deny-path coverage behind feature flag
 - `2022-08-20T17:47:02Z` — **Hannah Lind**: refactor: Refactor tenant middleware shared helper (#1863)
+- `2022-08-20T17:54:22Z` — **Ava Chen**: Sanitize error messages in production mode
