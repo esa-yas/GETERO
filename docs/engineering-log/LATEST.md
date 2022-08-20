@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 862
-- when: 2022-08-20T16:34:30Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 863
+- when: 2022-08-20T17:47:02Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add RBAC deny-path coverage behind feature flag
-- checksum: ab57e26dfed4b20dbc72935942aea399d6e0528be3cd71af30616205fd0a0270
+- kind: refactor
+- message: refactor: Refactor tenant middleware shared helper (#1863)
+- checksum: 9877c2b846b2ab4873d1d018b4f6d186b68bf65da4f8106b380b0f15fe94aa86
