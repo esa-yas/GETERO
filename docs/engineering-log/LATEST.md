@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 857
-- when: 2022-08-20T08:15:38Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 858
+- when: 2022-08-20T09:16:24Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add Next.js app shell and routing (#1857)
-- checksum: 4aed32dd102b3a1e2b1cd143b7a090a813b040a3fd3fcf42c9a39ee8af3fd4d6
+- kind: fix
+- message: Fix session refresh race on concurrent tabs with better error codes
+- checksum: ede73351c5477b8fb3cf23f569e57d4e23e9b4c1dadf5dad3b216963fa1b635e
