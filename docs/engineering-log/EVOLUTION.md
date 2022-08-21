@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 874 / 37897
+Progress: 875 / 37897
 
-- `2022-08-19T08:56:14Z` — **Diego Alvarez**: Add RBAC middleware for protected routes
 - `2022-08-19T09:31:16Z` — **Noah Okonkwo**: refactor: Refactor error response envelope format behind feature flag
 - `2022-08-19T10:19:59Z` — **Sofia Park**: Fix password hash comparison timing leak path across packages
 - `2022-08-19T11:20:19Z` — **Jonah Blake**: Fix CORS credentials for local web origin with better error codes
@@ -44,3 +43,4 @@ Progress: 874 / 37897
 - `2022-08-21T10:24:55Z` — **Noah Okonkwo**: fix: Fix CORS credentials for local web origin
 - `2022-08-21T11:00:34Z` — **Riley Brooks**: Add team membership association table after incident review
 - `2022-08-21T12:13:06Z` — **Jonah Blake**: Fix organizationId null on first login in API gateway
+- `2022-08-21T12:36:58Z` — **Marcus Webb**: Add unit tests for password hashing helpers

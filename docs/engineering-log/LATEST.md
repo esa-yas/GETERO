@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 874
-- when: 2022-08-21T12:13:06Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 875
+- when: 2022-08-21T12:36:58Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix organizationId null on first login in API gateway
-- checksum: d8854d1cc60500b9b909eed95f89ede0936d0b1ac932bb3643b8c3830a885db2
+- kind: test
+- message: Add unit tests for password hashing helpers
+- checksum: 2802cb2d7af431f188c79dc118603984c08c7b1f056bdc578d7907eb5b859049
