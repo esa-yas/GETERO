@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 873
-- when: 2022-08-21T11:00:34Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 874
+- when: 2022-08-21T12:13:06Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: feat
-- message: Add team membership association table after incident review
-- checksum: 975c0d4a1189ca8b9416b58996eed39ec618441c4e8d23f10dbd030c8333256d
+- kind: fix
+- message: Fix organizationId null on first login in API gateway
+- checksum: d8854d1cc60500b9b909eed95f89ede0936d0b1ac932bb3643b8c3830a885db2
