@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 872
-- when: 2022-08-21T10:24:55Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 873
+- when: 2022-08-21T11:00:34Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix CORS credentials for local web origin
-- checksum: 93a32189ca731eb5d9ac1687d11929caf9282d5d19c419a1c03d3122221cd0e5
+- kind: feat
+- message: Add team membership association table after incident review
+- checksum: 975c0d4a1189ca8b9416b58996eed39ec618441c4e8d23f10dbd030c8333256d
