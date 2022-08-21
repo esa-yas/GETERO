@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 865 / 37897
+Progress: 866 / 37897
 
-- `2022-08-18T22:19:22Z` — **Elena Rossi**: Fix CORS credentials for local web origin with better error codes
 - `2022-08-18T23:49:31Z` — **Diego Alvarez**: feat: Add login page and auth form validation behind feature flag
 - `2022-08-19T00:22:44Z` — **Theo Martin**: Fix JWT expiry skew between api nodes across packages
 - `2022-08-19T01:02:08Z` — **Sofia Park**: fix: Fix JWT expiry skew between api nodes behind feature flag
@@ -44,3 +43,4 @@ Progress: 865 / 37897
 - `2022-08-20T17:47:02Z` — **Hannah Lind**: refactor: Refactor tenant middleware shared helper (#1863)
 - `2022-08-20T17:54:22Z` — **Ava Chen**: Sanitize error messages in production mode
 - `2022-08-21T06:37:01Z` — **Noah Okonkwo**: Add role and permission seed data (#1865)
+- `2022-08-21T06:54:18Z` — **Ava Chen**: perf: Add composite index on users.email after incident review
