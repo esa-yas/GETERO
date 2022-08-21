@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 864
-- when: 2022-08-20T17:54:22Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 865
+- when: 2022-08-21T06:37:01Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: security
-- message: Sanitize error messages in production mode
-- checksum: e383ae397e9e53de579f122976f0989bafd8ecba2e6871c3efd6f3829f6e9b20
+- kind: feat
+- message: Add role and permission seed data (#1865)
+- checksum: fe4ea220e8ccca8e0ef11c2d8e480eba713e9c5df5d43da30db4dbbd3b95c4ec
