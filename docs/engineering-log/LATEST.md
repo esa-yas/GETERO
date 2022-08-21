@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 868
-- when: 2022-08-21T07:36:55Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 869
+- when: 2022-08-21T08:05:17Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
 - kind: chore
-- message: Pin pnpm workspace package versions (#1868)
-- checksum: db67c115bbcc87b805fb34af1f9bdba2c5869b8e8c3f998165f417c34cc76649
+- message: chore: Sync .env.example with new auth vars
+- checksum: 687b15952f8e32cf4f26ce73a61a2daecbe5536aabb7afc158c4ccfece9d90b6

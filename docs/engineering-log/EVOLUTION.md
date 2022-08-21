@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 868 / 37897
+Progress: 869 / 37897
 
-- `2022-08-19T01:02:08Z` — **Sofia Park**: fix: Fix JWT expiry skew between api nodes behind feature flag
 - `2022-08-19T02:22:38Z` — **Kai Nakamura**: Add unit tests for password hashing helpers in API gateway
 - `2022-08-19T06:31:28Z` — **Leo Petrov**: Add unit tests for password hashing helpers (#1831)
 - `2022-08-19T07:42:30Z` — **Noah Okonkwo**: chore: Add prettier and editorconfig defaults with better error codes
@@ -44,3 +43,4 @@ Progress: 868 / 37897
 - `2022-08-21T06:54:18Z` — **Ava Chen**: perf: Add composite index on users.email after incident review
 - `2022-08-21T07:02:11Z` — **Hannah Lind**: docs: Document multi-tenancy isolation rules
 - `2022-08-21T07:36:55Z` — **Hannah Lind**: Pin pnpm workspace package versions (#1868)
+- `2022-08-21T08:05:17Z` — **Theo Martin**: chore: Sync .env.example with new auth vars
