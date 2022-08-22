@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 907
-- when: 2022-08-22T20:06:41Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 908
+- when: 2022-08-22T20:19:11Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
 - kind: test
-- message: Add integration test for health endpoints with better error codes
-- checksum: 0c801730f2be8c41aa099192f96f59ff239b20d69727af51eaaf06e8426d7afc
+- message: Add unit tests for password hashing helpers after incident review
+- checksum: e010a718216210b195a740945b71ff5fce21321bfcd491359e7567c473214a7e
