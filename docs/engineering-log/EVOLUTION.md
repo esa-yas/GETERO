@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 903 / 37897
+Progress: 904 / 37897
 
-- `2022-08-20T17:54:22Z` — **Ava Chen**: Sanitize error messages in production mode
 - `2022-08-21T06:37:01Z` — **Noah Okonkwo**: Add role and permission seed data (#1865)
 - `2022-08-21T06:54:18Z` — **Ava Chen**: perf: Add composite index on users.email after incident review
 - `2022-08-21T07:02:11Z` — **Hannah Lind**: docs: Document multi-tenancy isolation rules
@@ -44,3 +43,4 @@ Progress: 903 / 37897
 - `2022-08-22T16:47:25Z` — **Diego Alvarez**: chore: Upgrade TypeScript toolchain after incident review
 - `2022-08-22T17:44:47Z` — **Noah Okonkwo**: Add ADR for JWT session strategy in API gateway
 - `2022-08-22T17:49:52Z` — **Hannah Lind**: refactor: Simplify organization repository queries behind feature flag
+- `2022-08-22T17:57:53Z` — **Diego Alvarez**: Simplify organization repository queries behind feature flag
