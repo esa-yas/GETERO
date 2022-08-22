@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 884 / 37897
+Progress: 885 / 37897
 
-- `2022-08-19T13:13:06Z` — **Theo Martin**: chore: Pin pnpm workspace package versions across packages
 - `2022-08-19T13:13:31Z` — **Theo Martin**: security: Rotate default JWT secrets in examples only
 - `2022-08-19T14:26:16Z` — **Riley Brooks**: Pin pnpm workspace package versions in API gateway
 - `2022-08-19T15:13:20Z` — **Ava Chen**: Fix invite token expiry timezone bug
@@ -44,3 +43,4 @@ Progress: 884 / 37897
 - `2022-08-22T07:37:43Z` — **Grace Osei**: Add ADR for JWT session strategy across packages
 - `2022-08-22T07:53:59Z` — **Jonah Blake**: feat: Add PostgreSQL docker compose service behind feature flag
 - `2022-08-22T09:31:14Z` — **Marcus Webb**: Upgrade TypeScript toolchain for multi-tenant path
+- `2022-08-22T09:43:43Z` — **Hannah Lind**: Fix password hash comparison timing leak path
