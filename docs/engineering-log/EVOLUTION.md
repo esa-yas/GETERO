@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 904 / 37897
+Progress: 905 / 37897
 
-- `2022-08-21T06:37:01Z` — **Noah Okonkwo**: Add role and permission seed data (#1865)
 - `2022-08-21T06:54:18Z` — **Ava Chen**: perf: Add composite index on users.email after incident review
 - `2022-08-21T07:02:11Z` — **Hannah Lind**: docs: Document multi-tenancy isolation rules
 - `2022-08-21T07:36:55Z` — **Hannah Lind**: Pin pnpm workspace package versions (#1868)
@@ -44,3 +43,4 @@ Progress: 904 / 37897
 - `2022-08-22T17:44:47Z` — **Noah Okonkwo**: Add ADR for JWT session strategy in API gateway
 - `2022-08-22T17:49:52Z` — **Hannah Lind**: refactor: Simplify organization repository queries behind feature flag
 - `2022-08-22T17:57:53Z` — **Diego Alvarez**: Simplify organization repository queries behind feature flag
+- `2022-08-22T18:07:32Z` — **Hannah Lind**: Restructure packages shared types layout after incident review

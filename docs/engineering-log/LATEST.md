@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 904
-- when: 2022-08-22T17:57:53Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 905
+- when: 2022-08-22T18:07:32Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
 - kind: refactor
-- message: Simplify organization repository queries behind feature flag
-- checksum: b2b2ceb73ca633540beb29081b99a26ac466f1861cbf4afb6b984fe03a048b4c
+- message: Restructure packages shared types layout after incident review
+- checksum: e1ec28a3785abf778e08c806792f6817d46c9cf5019eb6719f7b0ec9f51344ec
