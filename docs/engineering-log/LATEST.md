@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 902
-- when: 2022-08-22T17:44:47Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 903
+- when: 2022-08-22T17:49:52Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: docs
-- message: Add ADR for JWT session strategy in API gateway
-- checksum: e70df8c9957d1f7f26b944276f7436a1cf6e37f166f5ddc3846cf63c05117cbe
+- kind: refactor
+- message: refactor: Simplify organization repository queries behind feature flag
+- checksum: 3ea7d59574b1569d57e2788f42769bd7021409e6effdd4e4095398481d25da90
