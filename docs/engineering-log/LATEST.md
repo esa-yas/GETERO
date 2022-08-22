@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 882
-- when: 2022-08-22T07:37:43Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 883
+- when: 2022-08-22T07:53:59Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: docs
-- message: Add ADR for JWT session strategy across packages
-- checksum: fd18cb4073711b8f4096a1e2fdd954761b4da01389068ba872a018757d700349
+- kind: feat
+- message: feat: Add PostgreSQL docker compose service behind feature flag
+- checksum: c8ecad1949a570a5d0580f84e512611cbfa9b729fee445c0a64102be1323662b
