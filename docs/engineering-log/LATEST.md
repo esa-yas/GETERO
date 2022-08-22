@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 887
-- when: 2022-08-22T10:54:58Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 888
+- when: 2022-08-22T11:27:54Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: security
-- message: security: Sanitize error messages in production mode in API gateway
-- checksum: d846e4f9fb7e92cc9c9cbfb52f9540688dec55c22a74505f79b4fbace669ab69
+- kind: fix
+- message: fix: Fix prisma client singleton hot-reload leak
+- checksum: 031bcd4c1e4250e547182b1872ed99bd056ec1ef105af5f03696ccabca33668c

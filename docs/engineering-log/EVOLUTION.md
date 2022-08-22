@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 887 / 37897
+Progress: 888 / 37897
 
-- `2022-08-19T15:13:20Z` — **Ava Chen**: Fix invite token expiry timezone bug
 - `2022-08-19T15:58:25Z` — **Leo Petrov**: test: Add unit tests for password hashing helpers across packages
 - `2022-08-19T16:09:04Z` — **Kai Nakamura**: chore: Sync .env.example with new auth vars
 - `2022-08-19T17:02:36Z` — **Sofia Park**: Add unit tests for password hashing helpers after incident review
@@ -44,3 +43,4 @@ Progress: 887 / 37897
 - `2022-08-22T09:43:43Z` — **Hannah Lind**: Fix password hash comparison timing leak path
 - `2022-08-22T10:11:20Z` — **Hannah Lind**: test: Add auth login happy-path test after incident review
 - `2022-08-22T10:54:58Z` — **Noah Okonkwo**: security: Sanitize error messages in production mode in API gateway
+- `2022-08-22T11:27:54Z` — **Leo Petrov**: fix: Fix prisma client singleton hot-reload leak
