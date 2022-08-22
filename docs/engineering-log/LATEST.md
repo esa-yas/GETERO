@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 899
-- when: 2022-08-22T16:30:33Z
+- commit_index: 900
+- when: 2022-08-22T16:46:43Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix invite token expiry timezone bug behind feature flag
-- checksum: bb6f87c41d01c68e16cc0815881a3d0c5a6d37a77db4206e82d681f9b8bc5b04
+- kind: feat
+- message: Add environment config validation with zod across packages
+- checksum: 4d525646377c530fae746e1432f7fa28f1a2a953bd0f061eec84fd56090511f6
