@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 886
-- when: 2022-08-22T10:11:20Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 887
+- when: 2022-08-22T10:54:58Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add auth login happy-path test after incident review
-- checksum: c284d67df0ba002bebb9e3492e4af873b269e22fc120489d37b43e5608da666c
+- kind: security
+- message: security: Sanitize error messages in production mode in API gateway
+- checksum: d846e4f9fb7e92cc9c9cbfb52f9540688dec55c22a74505f79b4fbace669ab69
