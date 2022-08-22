@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 905
-- when: 2022-08-22T18:07:32Z
+- commit_index: 906
+- when: 2022-08-22T19:24:36Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: refactor
-- message: Restructure packages shared types layout after incident review
-- checksum: e1ec28a3785abf778e08c806792f6817d46c9cf5019eb6719f7b0ec9f51344ec
+- kind: feat
+- message: feat: Add department model and CRUD routes
+- checksum: fd4c64ecef29860c6dcf98fdf129ff84606c7243024c70664cc4a85ac57589d6

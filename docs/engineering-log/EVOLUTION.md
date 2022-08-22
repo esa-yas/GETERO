@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 905 / 37897
+Progress: 906 / 37897
 
-- `2022-08-21T06:54:18Z` — **Ava Chen**: perf: Add composite index on users.email after incident review
 - `2022-08-21T07:02:11Z` — **Hannah Lind**: docs: Document multi-tenancy isolation rules
 - `2022-08-21T07:36:55Z` — **Hannah Lind**: Pin pnpm workspace package versions (#1868)
 - `2022-08-21T08:05:17Z` — **Theo Martin**: chore: Sync .env.example with new auth vars
@@ -44,3 +43,4 @@ Progress: 905 / 37897
 - `2022-08-22T17:49:52Z` — **Hannah Lind**: refactor: Simplify organization repository queries behind feature flag
 - `2022-08-22T17:57:53Z` — **Diego Alvarez**: Simplify organization repository queries behind feature flag
 - `2022-08-22T18:07:32Z` — **Hannah Lind**: Restructure packages shared types layout after incident review
+- `2022-08-22T19:24:36Z` — **Hannah Lind**: feat: Add department model and CRUD routes
