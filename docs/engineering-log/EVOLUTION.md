@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 896 / 37897
+Progress: 897 / 37897
 
-- `2022-08-20T08:15:38Z` — **Hannah Lind**: feat: Add Next.js app shell and routing (#1857)
 - `2022-08-20T09:16:24Z` — **Grace Osei**: Fix session refresh race on concurrent tabs with better error codes
 - `2022-08-20T14:38:25Z` — **Sofia Park**: Add organization create/list API
 - `2022-08-20T15:19:40Z` — **Riley Brooks**: feat: Add initial Prisma schema for organizations
@@ -44,3 +43,4 @@ Progress: 896 / 37897
 - `2022-08-22T14:06:03Z` — **Kai Nakamura**: Add Next.js app shell and routing (#1894)
 - `2022-08-22T14:17:36Z` — **Elena Rossi**: security: Add rate limiting to auth endpoints
 - `2022-08-22T14:19:33Z` — **Amira Hassan**: test: Add unit tests for password hashing helpers for multi-tenant path
+- `2022-08-22T14:45:13Z` — **Kai Nakamura**: Add ADR for JWT session strategy
