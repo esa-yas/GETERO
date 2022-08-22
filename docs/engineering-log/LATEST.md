@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 908
-- when: 2022-08-22T20:19:11Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 909
+- when: 2022-08-22T20:19:59Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: test
-- message: Add unit tests for password hashing helpers after incident review
-- checksum: e010a718216210b195a740945b71ff5fce21321bfcd491359e7567c473214a7e
+- kind: fix
+- message: Fix missing index on audit_logs.created_at in API gateway
+- checksum: 8b2c42377208e355b1a91906f0853539086a6fff9d677c55b4c2a4a8c16fe6a2
