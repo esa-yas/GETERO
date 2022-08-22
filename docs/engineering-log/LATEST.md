@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 897
-- when: 2022-08-22T14:45:13Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 898
+- when: 2022-08-22T15:28:05Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: docs
-- message: Add ADR for JWT session strategy
-- checksum: ff776ba6451012779b1012bddfdf2e2c874bdb2f73655b4a76eb5938f6613d68
+- kind: test
+- message: Add RBAC deny-path coverage
+- checksum: f7ee5b0f133f280cfc4f60a0e498a1d19cdf652c575f0ac4e98158118e535f39
