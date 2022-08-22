@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 893 / 37897
+Progress: 894 / 37897
 
-- `2022-08-19T19:37:45Z` — **Diego Alvarez**: Fix JWT expiry skew between api nodes across packages
 - `2022-08-19T20:35:44Z` — **Marcus Webb**: refactor: Refactor error response envelope format
 - `2022-08-20T07:55:22Z` — **Theo Martin**: Add role and permission seed data
 - `2022-08-20T08:15:38Z` — **Hannah Lind**: feat: Add Next.js app shell and routing (#1857)
@@ -44,3 +43,4 @@ Progress: 893 / 37897
 - `2022-08-22T12:46:39Z` — **Leo Petrov**: feat: Add Next.js app shell and routing in API gateway
 - `2022-08-22T13:59:29Z` — **Jonah Blake**: Extract pagination utility for list endpoints with better error codes
 - `2022-08-22T14:04:59Z` — **Jonah Blake**: chore: Upgrade TypeScript toolchain (#1893)
+- `2022-08-22T14:06:03Z` — **Kai Nakamura**: Add Next.js app shell and routing (#1894)
