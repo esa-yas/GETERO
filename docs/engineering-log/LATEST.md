@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 880
-- when: 2022-08-22T03:31:10Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 881
+- when: 2022-08-22T05:46:13Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add JWT access token issuance after incident review
-- checksum: 42e958ae082e24b1dedf90ab3cffb70329e0c726ed2b9af33bff33783b761f0b
+- kind: security
+- message: Sanitize error messages in production mode
+- checksum: 2710a0595787c47113712ff44d0fdc0e7f1074bf562ad8f3d3f2805a02dd2f45
