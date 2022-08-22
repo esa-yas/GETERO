@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 901 / 37897
+Progress: 902 / 37897
 
-- `2022-08-20T16:34:30Z` — **Ava Chen**: test: Add RBAC deny-path coverage behind feature flag
 - `2022-08-20T17:47:02Z` — **Hannah Lind**: refactor: Refactor tenant middleware shared helper (#1863)
 - `2022-08-20T17:54:22Z` — **Ava Chen**: Sanitize error messages in production mode
 - `2022-08-21T06:37:01Z` — **Noah Okonkwo**: Add role and permission seed data (#1865)
@@ -44,3 +43,4 @@ Progress: 901 / 37897
 - `2022-08-22T16:30:33Z` — **Marcus Webb**: Fix invite token expiry timezone bug behind feature flag
 - `2022-08-22T16:46:43Z` — **Marcus Webb**: Add environment config validation with zod across packages
 - `2022-08-22T16:47:25Z` — **Diego Alvarez**: chore: Upgrade TypeScript toolchain after incident review
+- `2022-08-22T17:44:47Z` — **Noah Okonkwo**: Add ADR for JWT session strategy in API gateway
