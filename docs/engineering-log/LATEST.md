@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 900
-- when: 2022-08-22T16:46:43Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 901
+- when: 2022-08-22T16:47:25Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: feat
-- message: Add environment config validation with zod across packages
-- checksum: 4d525646377c530fae746e1432f7fa28f1a2a953bd0f061eec84fd56090511f6
+- kind: chore
+- message: chore: Upgrade TypeScript toolchain after incident review
+- checksum: 8b7d2632d55e601e2bfbf6522a9e3be079da0eb7ed85ac6ed6414168d1132277
