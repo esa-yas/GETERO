@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 892
-- when: 2022-08-22T13:59:29Z
+- commit_index: 893
+- when: 2022-08-22T14:04:59Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: refactor
-- message: Extract pagination utility for list endpoints with better error codes
-- checksum: b915c9e08dc41b8c82180e8f3067802348f8dfcc741aae3be88608a2bebedfbb
+- kind: chore
+- message: chore: Upgrade TypeScript toolchain (#1893)
+- checksum: ebeb2b4fb266467baf160709caf89d776fc2fd01aa2919ba89d7d659b05cb47e
