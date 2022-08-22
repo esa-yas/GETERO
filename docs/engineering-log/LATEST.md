@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 878
-- when: 2022-08-21T22:55:13Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 879
+- when: 2022-08-22T00:14:11Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Extract pagination utility for list endpoints in API gateway
-- checksum: a277965f2db94e377f520c1115c694b44d36a6f48603902f588039e374dfd3b1
+- kind: chore
+- message: Adjust CI cache keys for node modules behind feature flag
+- checksum: 1431aae586063db146815da65258d96cefe2620afefe3ec93da46d68623dd6af
