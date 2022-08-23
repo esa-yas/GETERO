@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 929
-- when: 2022-08-23T13:12:13Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 930
+- when: 2022-08-23T14:03:36Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix department soft-delete filtering with better error codes
-- checksum: f9d15b45d6f6cf3d0667df150bff7fa6f21859ee99b009e17f0201332289aff3
+- kind: security
+- message: Enforce helmet security headers on API in API gateway
+- checksum: 54253b5bd4ac47eab8091c03a9d87ea16372f7df6f4584bf93a8e365c0c6b7c6
