@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 927
-- when: 2022-08-23T12:23:48Z
+- commit_index: 928
+- when: 2022-08-23T13:04:44Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: refactor
-- message: Extract pagination utility for list endpoints
-- checksum: d2b496ee0707f0477c58a00327eab784519de290c466632ac312467dec5695b0
+- kind: perf
+- message: perf: Optimize organization membership lookup
+- checksum: 39ba39a6699227135a325cc13847699f05e8801d133a46048c24ec8467ad9f8b
