@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 936
-- when: 2022-08-23T17:36:10Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 937
+- when: 2022-08-23T18:12:17Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add initial Prisma schema for organizations (#1936)
-- checksum: e668f733f6dbd76fe06aaa3402a9f3e17b159a13097ecf709c9c95cef3f90d71
+- message: Add user authentication registration endpoint in API gateway
+- checksum: 09c7bddcd8941c111943a54286f4f85c097677299f386c80477f80b16a5647db
