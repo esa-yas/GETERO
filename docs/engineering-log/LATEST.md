@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 913
-- when: 2022-08-23T02:37:04Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 914
+- when: 2022-08-23T05:34:27Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add team membership association table
-- checksum: c3d16e63701d92724c916bed49003514e7ffe5ec57bd644eebbf6f3976ba5af4
+- message: Add PostgreSQL docker compose service behind feature flag
+- checksum: bba533182dbc8359ad8669d52887bbb35ebd0f9aef55b7b53eebfbb15febacbf
