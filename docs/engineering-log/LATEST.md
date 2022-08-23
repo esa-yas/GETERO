@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 912
-- when: 2022-08-22T22:45:03Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 913
+- when: 2022-08-23T02:37:04Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Add prettier and editorconfig defaults
-- checksum: 00e570e3abd1e5721754871756a5fdf4af45295fc3bbb4bb6f8fd3bcdc41ea04
+- kind: feat
+- message: feat: Add team membership association table
+- checksum: c3d16e63701d92724c916bed49003514e7ffe5ec57bd644eebbf6f3976ba5af4
