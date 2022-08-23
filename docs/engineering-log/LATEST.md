@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 924
-- when: 2022-08-23T11:05:51Z
+- commit_index: 925
+- when: 2022-08-23T11:10:48Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Sync .env.example with new auth vars across packages
-- checksum: 1b0011568725dfc8105d9001ba0ee86b77874a66c3d815997be6540192a65af5
+- kind: feat
+- message: Add team membership association table across packages
+- checksum: 6e15c4e5e186438a943f8fec1ae94076d9d815bd849f46a3efdd7dc39677424e
