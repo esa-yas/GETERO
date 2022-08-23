@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 921
-- when: 2022-08-23T09:42:30Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 922
+- when: 2022-08-23T10:40:58Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Document multi-tenancy isolation rules with better error codes
-- checksum: 50e88490417ac187833cf6dd27a87e415c7d74f1eb7aa335270d72f6489a4da3
+- kind: test
+- message: Add integration test for health endpoints for multi-tenant path
+- checksum: 1ba196216db4f9ed3b3dffe1851dfe9253ee1a47151697c2fa56c065cc33f7d8
