@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 928 / 37897
+Progress: 929 / 37897
 
-- `2022-08-22T12:35:01Z` — **Leo Petrov**: feat: Add user authentication registration endpoint for multi-tenant path
 - `2022-08-22T12:44:01Z` — **Leo Petrov**: refactor: Refactor error response envelope format behind feature flag
 - `2022-08-22T12:46:39Z` — **Leo Petrov**: feat: Add Next.js app shell and routing in API gateway
 - `2022-08-22T13:59:29Z` — **Jonah Blake**: Extract pagination utility for list endpoints with better error codes
@@ -44,3 +43,4 @@ Progress: 928 / 37897
 - `2022-08-23T11:47:00Z` — **Diego Alvarez**: fix: Fix department soft-delete filtering
 - `2022-08-23T12:23:48Z` — **Sofia Park**: Extract pagination utility for list endpoints
 - `2022-08-23T13:04:44Z` — **Sofia Park**: perf: Optimize organization membership lookup
+- `2022-08-23T13:12:13Z` — **Ava Chen**: fix: Fix department soft-delete filtering with better error codes
