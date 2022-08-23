@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 933 / 37897
+Progress: 934 / 37897
 
-- `2022-08-22T14:06:03Z` — **Kai Nakamura**: Add Next.js app shell and routing (#1894)
 - `2022-08-22T14:17:36Z` — **Elena Rossi**: security: Add rate limiting to auth endpoints
 - `2022-08-22T14:19:33Z` — **Amira Hassan**: test: Add unit tests for password hashing helpers for multi-tenant path
 - `2022-08-22T14:45:13Z` — **Kai Nakamura**: Add ADR for JWT session strategy
@@ -44,3 +43,4 @@ Progress: 933 / 37897
 - `2022-08-23T14:39:21Z` — **Leo Petrov**: Optimize organization membership lookup
 - `2022-08-23T16:01:38Z` — **Elena Rossi**: Document architecture decision for monorepo after incident review
 - `2022-08-23T16:41:42Z` — **Elena Rossi**: feat: Add PostgreSQL docker compose service across packages
+- `2022-08-23T16:48:01Z` — **Riley Brooks**: Add initial Prisma schema for organizations

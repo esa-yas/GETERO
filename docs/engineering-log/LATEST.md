@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 933
-- when: 2022-08-23T16:41:42Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 934
+- when: 2022-08-23T16:48:01Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add PostgreSQL docker compose service across packages
-- checksum: e278447dcbbd1387bedd452ab56f0ae34fdb6dc40fdb0a0260cf20b3644396d1
+- message: Add initial Prisma schema for organizations
+- checksum: 2e578aff34b753d84e0ea3cd4a030c487bf1cd25f069f51dbaf02ea02083fec7
