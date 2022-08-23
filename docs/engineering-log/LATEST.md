@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 916
-- when: 2022-08-23T07:23:14Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 917
+- when: 2022-08-23T07:39:02Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix session refresh race on concurrent tabs in API gateway
-- checksum: 7f1fb9183504e4bc9cdbe9ce101e5f0e7ecf4fbd2d05074e08e3b8ca0f5885e6
+- kind: perf
+- message: Optimize organization membership lookup
+- checksum: 9aa334995aab2560aeb0ce6c237309f50210b3cf0aff1e64a1e3247119916aef
