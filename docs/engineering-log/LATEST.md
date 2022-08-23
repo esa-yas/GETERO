@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 915
-- when: 2022-08-23T07:04:46Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 916
+- when: 2022-08-23T07:23:14Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add team membership association table (#1915)
-- checksum: 4b3f485f9e29e5013fea689a9277272deb85c0ca41d6736faac6e81a8778fef9
+- kind: fix
+- message: fix: Fix session refresh race on concurrent tabs in API gateway
+- checksum: 7f1fb9183504e4bc9cdbe9ce101e5f0e7ecf4fbd2d05074e08e3b8ca0f5885e6
