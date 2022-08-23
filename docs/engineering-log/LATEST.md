@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 926
-- when: 2022-08-23T11:47:00Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 927
+- when: 2022-08-23T12:23:48Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix department soft-delete filtering
-- checksum: d25297cf72227ff4465f1c2a683562f4144a91e807d7713a849f6125b546d7ef
+- kind: refactor
+- message: Extract pagination utility for list endpoints
+- checksum: d2b496ee0707f0477c58a00327eab784519de290c466632ac312467dec5695b0
