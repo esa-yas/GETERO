@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 920
-- when: 2022-08-23T09:37:53Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 921
+- when: 2022-08-23T09:42:30Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor auth service into modular handlers in API gateway
-- checksum: fe5179fb6f9b3eb9a3ac8539fe97b419097eb2f471db4c8fe4a8b43417703180
+- kind: docs
+- message: docs: Document multi-tenancy isolation rules with better error codes
+- checksum: 50e88490417ac187833cf6dd27a87e415c7d74f1eb7aa335270d72f6489a4da3
