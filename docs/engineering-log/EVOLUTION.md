@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 923 / 37897
+Progress: 924 / 37897
 
-- `2022-08-22T09:31:14Z` — **Marcus Webb**: Upgrade TypeScript toolchain for multi-tenant path
 - `2022-08-22T09:43:43Z` — **Hannah Lind**: Fix password hash comparison timing leak path
 - `2022-08-22T10:11:20Z` — **Hannah Lind**: test: Add auth login happy-path test after incident review
 - `2022-08-22T10:54:58Z` — **Noah Okonkwo**: security: Sanitize error messages in production mode in API gateway
@@ -44,3 +43,4 @@ Progress: 923 / 37897
 - `2022-08-23T09:42:30Z` — **Hannah Lind**: docs: Document multi-tenancy isolation rules with better error codes
 - `2022-08-23T10:40:58Z` — **Leo Petrov**: Add integration test for health endpoints for multi-tenant path
 - `2022-08-23T11:05:21Z` — **Priya Nair**: Add health check endpoints for API
+- `2022-08-23T11:05:51Z` — **Amira Hassan**: chore: Sync .env.example with new auth vars across packages
