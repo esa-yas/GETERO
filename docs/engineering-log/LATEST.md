@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 931
-- when: 2022-08-23T14:39:21Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 932
+- when: 2022-08-23T16:01:38Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: perf
-- message: Optimize organization membership lookup
-- checksum: 7a7d844dc2a00735b0f548132845cc6080a3da885fae19e8bc676377bfdd45ff
+- kind: docs
+- message: Document architecture decision for monorepo after incident review
+- checksum: 4e15d1a1d454af414c707d98f1fb680051d6551e7b73cdcbe3e430ceab45beec

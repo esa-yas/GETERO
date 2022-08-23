@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 931 / 37897
+Progress: 932 / 37897
 
-- `2022-08-22T13:59:29Z` — **Jonah Blake**: Extract pagination utility for list endpoints with better error codes
 - `2022-08-22T14:04:59Z` — **Jonah Blake**: chore: Upgrade TypeScript toolchain (#1893)
 - `2022-08-22T14:06:03Z` — **Kai Nakamura**: Add Next.js app shell and routing (#1894)
 - `2022-08-22T14:17:36Z` — **Elena Rossi**: security: Add rate limiting to auth endpoints
@@ -44,3 +43,4 @@ Progress: 931 / 37897
 - `2022-08-23T13:12:13Z` — **Ava Chen**: fix: Fix department soft-delete filtering with better error codes
 - `2022-08-23T14:03:36Z` — **Theo Martin**: Enforce helmet security headers on API in API gateway
 - `2022-08-23T14:39:21Z` — **Leo Petrov**: Optimize organization membership lookup
+- `2022-08-23T16:01:38Z` — **Elena Rossi**: Document architecture decision for monorepo after incident review
