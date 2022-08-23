@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 914
-- when: 2022-08-23T05:34:27Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 915
+- when: 2022-08-23T07:04:46Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
 - kind: feat
-- message: Add PostgreSQL docker compose service behind feature flag
-- checksum: bba533182dbc8359ad8669d52887bbb35ebd0f9aef55b7b53eebfbb15febacbf
+- message: feat: Add team membership association table (#1915)
+- checksum: 4b3f485f9e29e5013fea689a9277272deb85c0ca41d6736faac6e81a8778fef9
