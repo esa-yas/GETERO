@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 945 / 37897
+Progress: 946 / 37897
 
-- `2022-08-22T19:24:36Z` — **Hannah Lind**: feat: Add department model and CRUD routes
 - `2022-08-22T20:06:41Z` — **Marcus Webb**: Add integration test for health endpoints with better error codes
 - `2022-08-22T20:19:11Z` — **Sofia Park**: Add unit tests for password hashing helpers after incident review
 - `2022-08-22T20:19:59Z` — **Kai Nakamura**: Fix missing index on audit_logs.created_at in API gateway
@@ -44,3 +43,4 @@ Progress: 945 / 37897
 - `2022-08-24T01:04:22Z` — **Theo Martin**: feat: Add monorepo workspace bootstrap for multi-tenant path
 - `2022-08-24T02:30:45Z` — **Sofia Park**: test: Add unit tests for password hashing helpers (#1944)
 - `2022-08-24T02:33:33Z` — **Hannah Lind**: security: Rotate default JWT secrets in examples only (#1945)
+- `2022-08-24T06:48:23Z` — **Hannah Lind**: refactor: Simplify organization repository queries in API gateway
