@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 971
-- when: 2022-08-24T20:26:09Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 972
+- when: 2022-08-24T20:29:57Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add organization isolation query tests after incident review
-- checksum: a76ac0d326e9a7fce2f05fe5f77e33f558c19e55fb6b73625926a810593d3887
+- kind: chore
+- message: Pin pnpm workspace package versions
+- checksum: e7829fcbb2f85ecfa27234083cf30891e1d4ff4510b2760bc59e398e8dfea656
