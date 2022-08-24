@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 958
-- when: 2022-08-24T13:16:58Z
+- commit_index: 959
+- when: 2022-08-24T13:31:10Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: feat
-- message: Add role and permission seed data
-- checksum: 8de3fa942aacdc46097c90c54197fa3f90636e3e8c427f86072c9cf17501f0ad
+- kind: test
+- message: Add RBAC deny-path coverage (#1959)
+- checksum: 77a00e633ab6886135ca81e736375981fec31d7e63f836710f58a273961652a7
