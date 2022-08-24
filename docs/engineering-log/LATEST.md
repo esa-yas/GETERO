@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 952
-- when: 2022-08-24T10:10:49Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 953
+- when: 2022-08-24T10:30:07Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: test
-- message: Add auth login happy-path test
-- checksum: 208a4f30de6ce7ed1e181250ec5e629b2aa42c1ba55f9c1e1314a9f6d1c3e9ce
+- kind: refactor
+- message: refactor: Refactor tenant middleware shared helper for multi-tenant path
+- checksum: e0d8e428be4cc3cd67549bf66b12879a5964602c5841daaa4ea1ef567c54cd16
