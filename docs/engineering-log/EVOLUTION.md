@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 953 / 37897
+Progress: 954 / 37897
 
-- `2022-08-23T05:34:27Z` — **Jonah Blake**: Add PostgreSQL docker compose service behind feature flag
 - `2022-08-23T07:04:46Z` — **Ava Chen**: feat: Add team membership association table (#1915)
 - `2022-08-23T07:23:14Z` — **Jonah Blake**: fix: Fix session refresh race on concurrent tabs in API gateway
 - `2022-08-23T07:39:02Z` — **Hannah Lind**: Optimize organization membership lookup
@@ -44,3 +43,4 @@ Progress: 953 / 37897
 - `2022-08-24T08:43:26Z` — **Priya Nair**: fix: Fix department soft-delete filtering behind feature flag
 - `2022-08-24T10:10:49Z` — **Priya Nair**: Add auth login happy-path test
 - `2022-08-24T10:30:07Z` — **Riley Brooks**: refactor: Refactor tenant middleware shared helper for multi-tenant path
+- `2022-08-24T10:39:32Z` — **Noah Okonkwo**: fix: Fix missing index on audit_logs.created_at across packages
