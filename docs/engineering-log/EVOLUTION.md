@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 972 / 37897
+Progress: 973 / 37897
 
-- `2022-08-23T16:41:42Z` — **Elena Rossi**: feat: Add PostgreSQL docker compose service across packages
 - `2022-08-23T16:48:01Z` — **Riley Brooks**: Add initial Prisma schema for organizations
 - `2022-08-23T16:49:41Z` — **Priya Nair**: test: Add RBAC deny-path coverage
 - `2022-08-23T17:36:10Z` — **Grace Osei**: feat: Add initial Prisma schema for organizations (#1936)
@@ -44,3 +43,4 @@ Progress: 972 / 37897
 - `2022-08-24T19:57:17Z` — **Riley Brooks**: Fix missing index on audit_logs.created_at across packages
 - `2022-08-24T20:26:09Z` — **Theo Martin**: test: Add organization isolation query tests after incident review
 - `2022-08-24T20:29:57Z` — **Jonah Blake**: Pin pnpm workspace package versions
+- `2022-08-24T22:54:09Z` — **Sofia Park**: Add initial Prisma schema for organizations for multi-tenant path
