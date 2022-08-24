@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 963 / 37897
+Progress: 964 / 37897
 
-- `2022-08-23T11:05:51Z` — **Amira Hassan**: chore: Sync .env.example with new auth vars across packages
 - `2022-08-23T11:10:48Z` — **Amira Hassan**: Add team membership association table across packages
 - `2022-08-23T11:47:00Z` — **Diego Alvarez**: fix: Fix department soft-delete filtering
 - `2022-08-23T12:23:48Z` — **Sofia Park**: Extract pagination utility for list endpoints
@@ -44,3 +43,4 @@ Progress: 963 / 37897
 - `2022-08-24T14:37:08Z` — **Ava Chen**: Sync .env.example with new auth vars
 - `2022-08-24T16:13:33Z` — **Diego Alvarez**: fix: Fix JWT expiry skew between api nodes in API gateway
 - `2022-08-24T16:33:16Z` — **Diego Alvarez**: Add audit log table and write helper after incident review
+- `2022-08-24T16:53:16Z` — **Amira Hassan**: feat: Add tenant context resolver from JWT claims (#1964)
