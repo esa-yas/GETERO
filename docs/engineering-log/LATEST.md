@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 950
-- when: 2022-08-24T08:38:19Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 951
+- when: 2022-08-24T08:43:26Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
 - kind: fix
-- message: fix: Fix invite token expiry timezone bug across packages
-- checksum: f18f76d466315d01f84a84e595fd22719e9ed144ae2be0d2cf1748c9407a97bd
+- message: fix: Fix department soft-delete filtering behind feature flag
+- checksum: 822de8e2eaf5e959efd422cf30362efc6be80c5991fe5bd37ac1aa7507470441

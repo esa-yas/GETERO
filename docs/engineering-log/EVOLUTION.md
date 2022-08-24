@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 950 / 37897
+Progress: 951 / 37897
 
-- `2022-08-22T20:55:44Z` — **Grace Osei**: security: Enforce helmet security headers on API behind feature flag
 - `2022-08-22T22:45:03Z` — **Kai Nakamura**: chore: Add prettier and editorconfig defaults
 - `2022-08-23T02:37:04Z` — **Sofia Park**: feat: Add team membership association table
 - `2022-08-23T05:34:27Z` — **Jonah Blake**: Add PostgreSQL docker compose service behind feature flag
@@ -44,3 +43,4 @@ Progress: 950 / 37897
 - `2022-08-24T07:29:31Z` — **Grace Osei**: feat: Add tenant context resolver from JWT claims
 - `2022-08-24T08:00:31Z` — **Theo Martin**: Fix session refresh race on concurrent tabs across packages
 - `2022-08-24T08:38:19Z` — **Sofia Park**: fix: Fix invite token expiry timezone bug across packages
+- `2022-08-24T08:43:26Z` — **Priya Nair**: fix: Fix department soft-delete filtering behind feature flag
