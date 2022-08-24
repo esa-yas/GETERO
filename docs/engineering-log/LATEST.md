@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 970
-- when: 2022-08-24T19:57:17Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 971
+- when: 2022-08-24T20:26:09Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix missing index on audit_logs.created_at across packages
-- checksum: 7a453e7e19c93f7ece7b650779be5d993b109807bffb440d1e41f8cd708baf96
+- kind: test
+- message: test: Add organization isolation query tests after incident review
+- checksum: a76ac0d326e9a7fce2f05fe5f77e33f558c19e55fb6b73625926a810593d3887
