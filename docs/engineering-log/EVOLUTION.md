@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 966 / 37897
+Progress: 967 / 37897
 
-- `2022-08-23T12:23:48Z` — **Sofia Park**: Extract pagination utility for list endpoints
 - `2022-08-23T13:04:44Z` — **Sofia Park**: perf: Optimize organization membership lookup
 - `2022-08-23T13:12:13Z` — **Ava Chen**: fix: Fix department soft-delete filtering with better error codes
 - `2022-08-23T14:03:36Z` — **Theo Martin**: Enforce helmet security headers on API in API gateway
@@ -44,3 +43,4 @@ Progress: 966 / 37897
 - `2022-08-24T16:53:16Z` — **Amira Hassan**: feat: Add tenant context resolver from JWT claims (#1964)
 - `2022-08-24T17:16:10Z` — **Marcus Webb**: feat: Add refresh token rotation scaffold
 - `2022-08-24T17:19:44Z` — **Sofia Park**: test: Add organization isolation query tests
+- `2022-08-24T17:39:57Z` — **Leo Petrov**: fix: Fix department soft-delete filtering behind feature flag

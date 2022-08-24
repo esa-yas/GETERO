@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 966
-- when: 2022-08-24T17:19:44Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 967
+- when: 2022-08-24T17:39:57Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add organization isolation query tests
-- checksum: d6f616abd4cd8ec9a23111d1c2f75c81aabe425f192ca3b0203962aa1b090036
+- kind: fix
+- message: fix: Fix department soft-delete filtering behind feature flag
+- checksum: 2b74717a29972815ee697a7f0f1e83cb42cc43ed550460fcb374d7bf85896fef
