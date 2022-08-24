@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 967
-- when: 2022-08-24T17:39:57Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 968
+- when: 2022-08-24T18:06:02Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix department soft-delete filtering behind feature flag
-- checksum: 2b74717a29972815ee697a7f0f1e83cb42cc43ed550460fcb374d7bf85896fef
+- kind: security
+- message: Add rate limiting to auth endpoints in API gateway
+- checksum: cd15afc968c5a3159b090f7aa270a034fa671ba02eb60c0489163f26d5302de1
