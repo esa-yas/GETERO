@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 957 / 37897
+Progress: 958 / 37897
 
-- `2022-08-23T08:49:47Z` — **Kai Nakamura**: chore: Add prettier and editorconfig defaults in API gateway
 - `2022-08-23T09:20:12Z` — **Diego Alvarez**: Refactor auth service into modular handlers
 - `2022-08-23T09:37:53Z` — **Marcus Webb**: Refactor auth service into modular handlers in API gateway
 - `2022-08-23T09:42:30Z` — **Hannah Lind**: docs: Document multi-tenancy isolation rules with better error codes
@@ -44,3 +43,4 @@ Progress: 957 / 37897
 - `2022-08-24T11:21:35Z` — **Sofia Park**: Add department model and CRUD routes with better error codes
 - `2022-08-24T11:31:16Z` — **Riley Brooks**: test: Add organization isolation query tests across packages
 - `2022-08-24T11:55:45Z` — **Theo Martin**: test: Add RBAC deny-path coverage
+- `2022-08-24T13:16:58Z` — **Noah Okonkwo**: Add role and permission seed data
