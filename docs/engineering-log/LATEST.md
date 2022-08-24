@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 947
-- when: 2022-08-24T07:28:29Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 948
+- when: 2022-08-24T07:29:31Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add integration test for health endpoints
-- checksum: aa3d09bbc12e18ff5fb70ab707da8cf4e7c0a35a601cdf2bfff49d9ac360215c
+- kind: feat
+- message: feat: Add tenant context resolver from JWT claims
+- checksum: 576d6124efb35f690cba886143aebf2c24e09ae897e46eedafa1f3ff4364ce56

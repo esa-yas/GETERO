@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 947 / 37897
+Progress: 948 / 37897
 
-- `2022-08-22T20:19:11Z` — **Sofia Park**: Add unit tests for password hashing helpers after incident review
 - `2022-08-22T20:19:59Z` — **Kai Nakamura**: Fix missing index on audit_logs.created_at in API gateway
 - `2022-08-22T20:50:15Z` — **Elena Rossi**: feat: Add structured logging with request ids across packages
 - `2022-08-22T20:55:44Z` — **Grace Osei**: security: Enforce helmet security headers on API behind feature flag
@@ -44,3 +43,4 @@ Progress: 947 / 37897
 - `2022-08-24T02:33:33Z` — **Hannah Lind**: security: Rotate default JWT secrets in examples only (#1945)
 - `2022-08-24T06:48:23Z` — **Hannah Lind**: refactor: Simplify organization repository queries in API gateway
 - `2022-08-24T07:28:29Z` — **Theo Martin**: test: Add integration test for health endpoints
+- `2022-08-24T07:29:31Z` — **Grace Osei**: feat: Add tenant context resolver from JWT claims
