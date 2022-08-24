@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 954
-- when: 2022-08-24T10:39:32Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 955
+- when: 2022-08-24T11:21:35Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix missing index on audit_logs.created_at across packages
-- checksum: f7fb71a074714652f1f7470d83981a92f62e5630d317449f683116c6554e344f
+- kind: feat
+- message: Add department model and CRUD routes with better error codes
+- checksum: 2fd212cb6e96b5f7d25bbec340c51dfbd5b8c672f46b404242beb54cbbb712a5
