@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 962
-- when: 2022-08-24T16:13:33Z
+- commit_index: 963
+- when: 2022-08-24T16:33:16Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix JWT expiry skew between api nodes in API gateway
-- checksum: 785632e4b04675914fb1b5feea58b6d8de2345cf6e9904e50d04bc1123418beb
+- kind: feat
+- message: Add audit log table and write helper after incident review
+- checksum: 6cc8053a3b758362bf7bfe569426cf1d6cb44928bc76d6b8dd9997ac6ff34b49
