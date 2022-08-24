@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 946
-- when: 2022-08-24T06:48:23Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 947
+- when: 2022-08-24T07:28:29Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Simplify organization repository queries in API gateway
-- checksum: aff0292a24136e87e4123ee3089b51d07d670415168c7b60fbb371356cefcc46
+- kind: test
+- message: test: Add integration test for health endpoints
+- checksum: aa3d09bbc12e18ff5fb70ab707da8cf4e7c0a35a601cdf2bfff49d9ac360215c
