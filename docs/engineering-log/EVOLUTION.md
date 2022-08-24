@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 941 / 37897
+Progress: 942 / 37897
 
-- `2022-08-22T17:44:47Z` — **Noah Okonkwo**: Add ADR for JWT session strategy in API gateway
 - `2022-08-22T17:49:52Z` — **Hannah Lind**: refactor: Simplify organization repository queries behind feature flag
 - `2022-08-22T17:57:53Z` — **Diego Alvarez**: Simplify organization repository queries behind feature flag
 - `2022-08-22T18:07:32Z` — **Hannah Lind**: Restructure packages shared types layout after incident review
@@ -44,3 +43,4 @@ Progress: 941 / 37897
 - `2022-08-23T20:16:23Z` — **Leo Petrov**: Add health check endpoints for API
 - `2022-08-23T22:30:32Z` — **Kai Nakamura**: refactor: Refactor auth service into modular handlers
 - `2022-08-23T23:18:47Z` — **Kai Nakamura**: Add structured logging with request ids
+- `2022-08-24T00:59:10Z` — **Amira Hassan**: Refactor auth service into modular handlers in API gateway
