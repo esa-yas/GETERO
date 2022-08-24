@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 969 / 37897
+Progress: 970 / 37897
 
-- `2022-08-23T14:03:36Z` — **Theo Martin**: Enforce helmet security headers on API in API gateway
 - `2022-08-23T14:39:21Z` — **Leo Petrov**: Optimize organization membership lookup
 - `2022-08-23T16:01:38Z` — **Elena Rossi**: Document architecture decision for monorepo after incident review
 - `2022-08-23T16:41:42Z` — **Elena Rossi**: feat: Add PostgreSQL docker compose service across packages
@@ -44,3 +43,4 @@ Progress: 969 / 37897
 - `2022-08-24T17:39:57Z` — **Leo Petrov**: fix: Fix department soft-delete filtering behind feature flag
 - `2022-08-24T18:06:02Z` — **Sofia Park**: Add rate limiting to auth endpoints in API gateway
 - `2022-08-24T19:16:22Z` — **Sofia Park**: Add tenant context resolver from JWT claims in API gateway
+- `2022-08-24T19:57:17Z` — **Riley Brooks**: Fix missing index on audit_logs.created_at across packages
