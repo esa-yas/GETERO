@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 942
-- when: 2022-08-24T00:59:10Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 943
+- when: 2022-08-24T01:04:22Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor auth service into modular handlers in API gateway
-- checksum: d2c4c3eb8244a2f69442416766d11bb2c5ee22b85562b629b10223fc91fe31c2
+- kind: feat
+- message: feat: Add monorepo workspace bootstrap for multi-tenant path
+- checksum: eb0b884628c41adf4c554aab29683182513c4d6c4b147757fb086194ebf1dcbc
