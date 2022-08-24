@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 943 / 37897
+Progress: 944 / 37897
 
-- `2022-08-22T17:57:53Z` — **Diego Alvarez**: Simplify organization repository queries behind feature flag
 - `2022-08-22T18:07:32Z` — **Hannah Lind**: Restructure packages shared types layout after incident review
 - `2022-08-22T19:24:36Z` — **Hannah Lind**: feat: Add department model and CRUD routes
 - `2022-08-22T20:06:41Z` — **Marcus Webb**: Add integration test for health endpoints with better error codes
@@ -44,3 +43,4 @@ Progress: 943 / 37897
 - `2022-08-23T23:18:47Z` — **Kai Nakamura**: Add structured logging with request ids
 - `2022-08-24T00:59:10Z` — **Amira Hassan**: Refactor auth service into modular handlers in API gateway
 - `2022-08-24T01:04:22Z` — **Theo Martin**: feat: Add monorepo workspace bootstrap for multi-tenant path
+- `2022-08-24T02:30:45Z` — **Sofia Park**: test: Add unit tests for password hashing helpers (#1944)
