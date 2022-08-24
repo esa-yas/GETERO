@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 964
-- when: 2022-08-24T16:53:16Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 965
+- when: 2022-08-24T17:16:10Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add tenant context resolver from JWT claims (#1964)
-- checksum: 50f3b8150947fcbfa9fdab8249dfc835c69e5fa4fdb0b3d85f96e37688fc5977
+- message: feat: Add refresh token rotation scaffold
+- checksum: fa73e65e8f73485ef1fd0daf38469197c66765d8b16510cdef8d6875e9917d93
