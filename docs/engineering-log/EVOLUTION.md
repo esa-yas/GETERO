@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 993 / 37897
+Progress: 994 / 37897
 
-- `2022-08-24T10:39:32Z` — **Noah Okonkwo**: fix: Fix missing index on audit_logs.created_at across packages
 - `2022-08-24T11:21:35Z` — **Sofia Park**: Add department model and CRUD routes with better error codes
 - `2022-08-24T11:31:16Z` — **Riley Brooks**: test: Add organization isolation query tests across packages
 - `2022-08-24T11:55:45Z` — **Theo Martin**: test: Add RBAC deny-path coverage
@@ -44,3 +43,4 @@ Progress: 993 / 37897
 - `2022-08-25T17:21:00Z` — **Diego Alvarez**: fix: Fix CORS credentials for local web origin for multi-tenant path
 - `2022-08-25T19:01:30Z` — **Grace Osei**: perf: Add composite index on users.email behind feature flag
 - `2022-08-25T19:15:25Z` — **Kai Nakamura**: test: Add integration test for health endpoints across packages
+- `2022-08-25T20:04:09Z` — **Marcus Webb**: refactor: Refactor auth service into modular handlers
