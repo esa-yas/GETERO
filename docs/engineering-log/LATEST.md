@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 979
-- when: 2022-08-25T08:11:43Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 980
+- when: 2022-08-25T08:32:55Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: test
-- message: Add integration test for health endpoints in API gateway
-- checksum: ac46068adb555258cd43db3545b6897bc8c3237613f62ee96583c83d4e2212a7
+- kind: feat
+- message: feat: Add monorepo workspace bootstrap (#1980)
+- checksum: 7ce5a74d54d0b9810053d2958a2e87dc9b2db6d6887d1101e40bd151af1b01ce
