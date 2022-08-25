@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 995 / 37897
+Progress: 996 / 37897
 
-- `2022-08-24T11:31:16Z` — **Riley Brooks**: test: Add organization isolation query tests across packages
 - `2022-08-24T11:55:45Z` — **Theo Martin**: test: Add RBAC deny-path coverage
 - `2022-08-24T13:16:58Z` — **Noah Okonkwo**: Add role and permission seed data
 - `2022-08-24T13:31:10Z` — **Noah Okonkwo**: Add RBAC deny-path coverage (#1959)
@@ -44,3 +43,4 @@ Progress: 995 / 37897
 - `2022-08-25T19:15:25Z` — **Kai Nakamura**: test: Add integration test for health endpoints across packages
 - `2022-08-25T20:04:09Z` — **Marcus Webb**: refactor: Refactor auth service into modular handlers
 - `2022-08-25T20:17:19Z` — **Theo Martin**: refactor: Refactor error response envelope format across packages
+- `2022-08-25T21:36:28Z` — **Kai Nakamura**: docs: Add ADR for JWT session strategy after incident review
