@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 981 / 37897
+Progress: 982 / 37897
 
-- `2022-08-24T00:59:10Z` — **Amira Hassan**: Refactor auth service into modular handlers in API gateway
 - `2022-08-24T01:04:22Z` — **Theo Martin**: feat: Add monorepo workspace bootstrap for multi-tenant path
 - `2022-08-24T02:30:45Z` — **Sofia Park**: test: Add unit tests for password hashing helpers (#1944)
 - `2022-08-24T02:33:33Z` — **Hannah Lind**: security: Rotate default JWT secrets in examples only (#1945)
@@ -44,3 +43,4 @@ Progress: 981 / 37897
 - `2022-08-25T08:11:43Z` — **Theo Martin**: Add integration test for health endpoints in API gateway
 - `2022-08-25T08:32:55Z` — **Marcus Webb**: feat: Add monorepo workspace bootstrap (#1980)
 - `2022-08-25T08:39:56Z` — **Priya Nair**: fix: Fix prisma client singleton hot-reload leak
+- `2022-08-25T11:42:39Z` — **Priya Nair**: fix: Fix invite token expiry timezone bug behind feature flag
