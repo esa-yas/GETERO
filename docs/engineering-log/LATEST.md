@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 991
-- when: 2022-08-25T17:21:00Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 992
+- when: 2022-08-25T19:01:30Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix CORS credentials for local web origin for multi-tenant path
-- checksum: fb18be5ce150bbe91bfbd14dca4688eb7fb26b1ab0200213abc6ef8d06217118
+- kind: perf
+- message: perf: Add composite index on users.email behind feature flag
+- checksum: 362dbf36c04b46599bca15f9286f09f7cda02fac708b8fd820fc2b0c6a3627ad
