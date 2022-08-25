@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 982
-- when: 2022-08-25T11:42:39Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 983
+- when: 2022-08-25T13:11:59Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix invite token expiry timezone bug behind feature flag
-- checksum: ffea0ef46fe5e3bf669b2be6366e7e4544b39f176623f8e2adf75d1ae8dfc0d5
+- kind: chore
+- message: Pin pnpm workspace package versions in API gateway
+- checksum: 3702d66aa707d9006ca8d219ae975955a9996059951e488f9004b7adc6fa1959
