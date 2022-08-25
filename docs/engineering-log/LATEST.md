@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 984
-- when: 2022-08-25T13:15:22Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 985
+- when: 2022-08-25T14:38:13Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: chore
-- message: Pin pnpm workspace package versions across packages
-- checksum: 12a02f03fec35e07874824039e4c8ecd08435bf530d60b0bbeec1b115db1bc80
+- kind: perf
+- message: perf: Add composite index on users.email after incident review
+- checksum: d28fafaf329e888f02f541fa3844d96d0ff46ef7003fd98801104f501475822b

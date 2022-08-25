@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 984 / 37897
+Progress: 985 / 37897
 
-- `2022-08-24T02:33:33Z` — **Hannah Lind**: security: Rotate default JWT secrets in examples only (#1945)
 - `2022-08-24T06:48:23Z` — **Hannah Lind**: refactor: Simplify organization repository queries in API gateway
 - `2022-08-24T07:28:29Z` — **Theo Martin**: test: Add integration test for health endpoints
 - `2022-08-24T07:29:31Z` — **Grace Osei**: feat: Add tenant context resolver from JWT claims
@@ -44,3 +43,4 @@ Progress: 984 / 37897
 - `2022-08-25T11:42:39Z` — **Priya Nair**: fix: Fix invite token expiry timezone bug behind feature flag
 - `2022-08-25T13:11:59Z` — **Elena Rossi**: Pin pnpm workspace package versions in API gateway
 - `2022-08-25T13:15:22Z` — **Leo Petrov**: Pin pnpm workspace package versions across packages
+- `2022-08-25T14:38:13Z` — **Theo Martin**: perf: Add composite index on users.email after incident review
