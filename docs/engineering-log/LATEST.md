@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 985
-- when: 2022-08-25T14:38:13Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 986
+- when: 2022-08-25T14:42:36Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Add composite index on users.email after incident review
-- checksum: d28fafaf329e888f02f541fa3844d96d0ff46ef7003fd98801104f501475822b
+- kind: refactor
+- message: refactor: Restructure packages shared types layout for multi-tenant path
+- checksum: 22d83da919c28e978c557984967be1b902d4cb3503a935c234110cbc57da0877
