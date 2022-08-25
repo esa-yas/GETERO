@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 976
-- when: 2022-08-25T05:24:12Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 977
+- when: 2022-08-25T05:27:30Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add department model and CRUD routes
-- checksum: 0f884f2c62faaf9a1e00876ddcfc03246b9eafb628beb4acf18a21a6601d5af7
+- kind: fix
+- message: Fix CORS credentials for local web origin for multi-tenant path
+- checksum: bd8934226e6413771cebb56e9b5684eef5295f5a44818a8c327044939ef5998a
