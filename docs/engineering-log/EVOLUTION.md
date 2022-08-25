@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 987 / 37897
+Progress: 988 / 37897
 
-- `2022-08-24T07:29:31Z` — **Grace Osei**: feat: Add tenant context resolver from JWT claims
 - `2022-08-24T08:00:31Z` — **Theo Martin**: Fix session refresh race on concurrent tabs across packages
 - `2022-08-24T08:38:19Z` — **Sofia Park**: fix: Fix invite token expiry timezone bug across packages
 - `2022-08-24T08:43:26Z` — **Priya Nair**: fix: Fix department soft-delete filtering behind feature flag
@@ -44,3 +43,4 @@ Progress: 987 / 37897
 - `2022-08-25T14:38:13Z` — **Theo Martin**: perf: Add composite index on users.email after incident review
 - `2022-08-25T14:42:36Z` — **Grace Osei**: refactor: Restructure packages shared types layout for multi-tenant path
 - `2022-08-25T16:25:20Z` — **Sofia Park**: feat: Add login page and auth form validation across packages
+- `2022-08-25T16:29:35Z` — **Grace Osei**: Add OpenAPI swagger plugin registration
