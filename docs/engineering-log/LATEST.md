@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 977
-- when: 2022-08-25T05:27:30Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 978
+- when: 2022-08-25T07:15:37Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix CORS credentials for local web origin for multi-tenant path
-- checksum: bd8934226e6413771cebb56e9b5684eef5295f5a44818a8c327044939ef5998a
+- kind: feat
+- message: feat: Add tenant context resolver from JWT claims for multi-tenant path
+- checksum: 12ccff9efcbe65770a3fee79c6e5b8b54d2e7b8a9e33b5cb141df4ac9b1fc595

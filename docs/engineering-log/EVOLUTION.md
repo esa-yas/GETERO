@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 977 / 37897
+Progress: 978 / 37897
 
-- `2022-08-23T19:01:15Z` — **Theo Martin**: Add organization isolation query tests
 - `2022-08-23T20:16:23Z` — **Leo Petrov**: Add health check endpoints for API
 - `2022-08-23T22:30:32Z` — **Kai Nakamura**: refactor: Refactor auth service into modular handlers
 - `2022-08-23T23:18:47Z` — **Kai Nakamura**: Add structured logging with request ids
@@ -44,3 +43,4 @@ Progress: 977 / 37897
 - `2022-08-25T02:31:31Z` — **Grace Osei**: test: Add organization isolation query tests after incident review
 - `2022-08-25T05:24:12Z` — **Grace Osei**: feat: Add department model and CRUD routes
 - `2022-08-25T05:27:30Z` — **Kai Nakamura**: Fix CORS credentials for local web origin for multi-tenant path
+- `2022-08-25T07:15:37Z` — **Grace Osei**: feat: Add tenant context resolver from JWT claims for multi-tenant path
