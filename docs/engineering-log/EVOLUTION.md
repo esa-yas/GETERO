@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 990 / 37897
+Progress: 991 / 37897
 
-- `2022-08-24T08:43:26Z` — **Priya Nair**: fix: Fix department soft-delete filtering behind feature flag
 - `2022-08-24T10:10:49Z` — **Priya Nair**: Add auth login happy-path test
 - `2022-08-24T10:30:07Z` — **Riley Brooks**: refactor: Refactor tenant middleware shared helper for multi-tenant path
 - `2022-08-24T10:39:32Z` — **Noah Okonkwo**: fix: Fix missing index on audit_logs.created_at across packages
@@ -44,3 +43,4 @@ Progress: 990 / 37897
 - `2022-08-25T16:29:35Z` — **Grace Osei**: Add OpenAPI swagger plugin registration
 - `2022-08-25T16:40:18Z` — **Priya Nair**: Add RBAC deny-path coverage after incident review
 - `2022-08-25T16:53:59Z` — **Priya Nair**: Cache permission sets in request context with better error codes
+- `2022-08-25T17:21:00Z` — **Diego Alvarez**: fix: Fix CORS credentials for local web origin for multi-tenant path
