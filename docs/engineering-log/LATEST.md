@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1020
-- when: 2022-08-26T19:00:05Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 1021
+- when: 2022-08-26T20:34:44Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix JWT expiry skew between api nodes for multi-tenant path
-- checksum: d4b790c5da2796f1cc48613a477a0b518f8191e76988071bd9ad6ea11f24415e
+- kind: docs
+- message: Update contributing guidelines for API modules
+- checksum: ce37ada6a362155eba410314e1c0983d7505da604d9d6833fe4d5b993daf0ef2

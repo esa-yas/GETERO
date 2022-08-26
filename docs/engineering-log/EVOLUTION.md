@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1020 / 37897
+Progress: 1021 / 37897
 
-- `2022-08-25T08:39:56Z` — **Priya Nair**: fix: Fix prisma client singleton hot-reload leak
 - `2022-08-25T11:42:39Z` — **Priya Nair**: fix: Fix invite token expiry timezone bug behind feature flag
 - `2022-08-25T13:11:59Z` — **Elena Rossi**: Pin pnpm workspace package versions in API gateway
 - `2022-08-25T13:15:22Z` — **Leo Petrov**: Pin pnpm workspace package versions across packages
@@ -44,3 +43,4 @@ Progress: 1020 / 37897
 - `2022-08-26T17:59:25Z` — **Riley Brooks**: Sync .env.example with new auth vars behind feature flag
 - `2022-08-26T18:25:03Z` — **Hannah Lind**: Fix session refresh race on concurrent tabs across packages
 - `2022-08-26T19:00:05Z` — **Ava Chen**: fix: Fix JWT expiry skew between api nodes for multi-tenant path
+- `2022-08-26T20:34:44Z` — **Amira Hassan**: Update contributing guidelines for API modules
