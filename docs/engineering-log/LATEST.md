@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1005
-- when: 2022-08-26T09:53:40Z
+- commit_index: 1006
+- when: 2022-08-26T10:07:02Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Update contributing guidelines for API modules (#2005)
-- checksum: e90ac2bd544b266f406a1cd222409b40ce231e5f71fd3a5789c84cc2e01e3921
+- kind: perf
+- message: perf: Cache permission sets in request context
+- checksum: 32a959c2e0600060495ec2dc03fe8ef9187e39d9354d900da9cc960c3122e6ce

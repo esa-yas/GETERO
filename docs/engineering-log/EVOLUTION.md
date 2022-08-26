@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1005 / 37897
+Progress: 1006 / 37897
 
-- `2022-08-24T17:19:44Z` — **Sofia Park**: test: Add organization isolation query tests
 - `2022-08-24T17:39:57Z` — **Leo Petrov**: fix: Fix department soft-delete filtering behind feature flag
 - `2022-08-24T18:06:02Z` — **Sofia Park**: Add rate limiting to auth endpoints in API gateway
 - `2022-08-24T19:16:22Z` — **Sofia Park**: Add tenant context resolver from JWT claims in API gateway
@@ -44,3 +43,4 @@ Progress: 1005 / 37897
 - `2022-08-26T07:29:10Z` — **Theo Martin**: Fix CORS credentials for local web origin
 - `2022-08-26T07:46:05Z` — **Riley Brooks**: feat: Add refresh token rotation scaffold
 - `2022-08-26T09:53:40Z` — **Riley Brooks**: docs: Update contributing guidelines for API modules (#2005)
+- `2022-08-26T10:07:02Z` — **Riley Brooks**: perf: Cache permission sets in request context
