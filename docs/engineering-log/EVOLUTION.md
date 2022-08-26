@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1007 / 37897
+Progress: 1008 / 37897
 
-- `2022-08-24T18:06:02Z` — **Sofia Park**: Add rate limiting to auth endpoints in API gateway
 - `2022-08-24T19:16:22Z` — **Sofia Park**: Add tenant context resolver from JWT claims in API gateway
 - `2022-08-24T19:57:17Z` — **Riley Brooks**: Fix missing index on audit_logs.created_at across packages
 - `2022-08-24T20:26:09Z` — **Theo Martin**: test: Add organization isolation query tests after incident review
@@ -44,3 +43,4 @@ Progress: 1007 / 37897
 - `2022-08-26T09:53:40Z` — **Riley Brooks**: docs: Update contributing guidelines for API modules (#2005)
 - `2022-08-26T10:07:02Z` — **Riley Brooks**: perf: Cache permission sets in request context
 - `2022-08-26T10:55:38Z` — **Riley Brooks**: Fix invite token expiry timezone bug
+- `2022-08-26T11:31:04Z` — **Jonah Blake**: Add monorepo workspace bootstrap behind feature flag
