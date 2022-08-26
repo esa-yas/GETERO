@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1017 / 37897
+Progress: 1018 / 37897
 
-- `2022-08-25T07:15:37Z` — **Grace Osei**: feat: Add tenant context resolver from JWT claims for multi-tenant path
 - `2022-08-25T08:11:43Z` — **Theo Martin**: Add integration test for health endpoints in API gateway
 - `2022-08-25T08:32:55Z` — **Marcus Webb**: feat: Add monorepo workspace bootstrap (#1980)
 - `2022-08-25T08:39:56Z` — **Priya Nair**: fix: Fix prisma client singleton hot-reload leak
@@ -44,3 +43,4 @@ Progress: 1017 / 37897
 - `2022-08-26T16:26:15Z` — **Noah Okonkwo**: Add OpenAPI swagger plugin registration
 - `2022-08-26T16:53:52Z` — **Riley Brooks**: security: Rotate default JWT secrets in examples only
 - `2022-08-26T17:44:19Z` — **Noah Okonkwo**: fix: Fix JWT expiry skew between api nodes across packages
+- `2022-08-26T17:59:25Z` — **Riley Brooks**: Sync .env.example with new auth vars behind feature flag
