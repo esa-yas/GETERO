@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1014
-- when: 2022-08-26T15:30:54Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 1015
+- when: 2022-08-26T16:26:15Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor error response envelope format after incident review
-- checksum: b197f32424edcbbdba6d797e18c3180f19285496160d01359500ac5e09bb24d5
+- kind: feat
+- message: Add OpenAPI swagger plugin registration
+- checksum: 373869edc7e96cf24012eb00694fae4431801ba01613bf93d79f948827da7425
