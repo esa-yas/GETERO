@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1001 / 37897
+Progress: 1002 / 37897
 
-- `2022-08-24T16:13:33Z` — **Diego Alvarez**: fix: Fix JWT expiry skew between api nodes in API gateway
 - `2022-08-24T16:33:16Z` — **Diego Alvarez**: Add audit log table and write helper after incident review
 - `2022-08-24T16:53:16Z` — **Amira Hassan**: feat: Add tenant context resolver from JWT claims (#1964)
 - `2022-08-24T17:16:10Z` — **Marcus Webb**: feat: Add refresh token rotation scaffold
@@ -44,3 +43,4 @@ Progress: 1001 / 37897
 - `2022-08-26T01:05:08Z` — **Theo Martin**: chore: Adjust CI cache keys for node modules across packages
 - `2022-08-26T01:32:06Z` — **Ava Chen**: refactor: Simplify organization repository queries with better error codes
 - `2022-08-26T04:24:52Z` — **Marcus Webb**: Rotate default JWT secrets in examples only (#2001)
+- `2022-08-26T07:16:48Z` — **Theo Martin**: fix: Fix password hash comparison timing leak path behind feature flag
