@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1000
-- when: 2022-08-26T01:32:06Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 1001
+- when: 2022-08-26T04:24:52Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Simplify organization repository queries with better error codes
-- checksum: 3addab4de01275da4c4feff175313aacd38cd5333e7657cb25e7fc0047ed0c2b
+- kind: security
+- message: Rotate default JWT secrets in examples only (#2001)
+- checksum: 26ccf459c50c755d688013f966b7b3aea011c156f9d9605c10d36954e45334ee
