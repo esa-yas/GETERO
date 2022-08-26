@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1002
-- when: 2022-08-26T07:16:48Z
+- commit_index: 1003
+- when: 2022-08-26T07:29:10Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 0
 - kind: fix
-- message: fix: Fix password hash comparison timing leak path behind feature flag
-- checksum: 8777543a3c0419e0c0acfd8c0228d9e4c76a032a1c0f3b3cdc2031e9d2e7dddc
+- message: Fix CORS credentials for local web origin
+- checksum: 074e8de7baea8397e592f2e6af5acaeb038d07961ca23669283d6af6141b56f6
