@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1012 / 37897
+Progress: 1013 / 37897
 
-- `2022-08-24T22:54:09Z` — **Sofia Park**: Add initial Prisma schema for organizations for multi-tenant path
 - `2022-08-24T23:39:38Z` — **Diego Alvarez**: test: Add RBAC deny-path coverage after incident review
 - `2022-08-25T02:31:31Z` — **Grace Osei**: test: Add organization isolation query tests after incident review
 - `2022-08-25T05:24:12Z` — **Grace Osei**: feat: Add department model and CRUD routes
@@ -44,3 +43,4 @@ Progress: 1012 / 37897
 - `2022-08-26T12:28:56Z` — **Diego Alvarez**: Add prettier and editorconfig defaults
 - `2022-08-26T13:44:26Z` — **Diego Alvarez**: feat: Add tenant context resolver from JWT claims after incident review
 - `2022-08-26T14:09:46Z` — **Elena Rossi**: Refactor error response envelope format across packages
+- `2022-08-26T14:55:49Z` — **Grace Osei**: Document multi-tenancy isolation rules

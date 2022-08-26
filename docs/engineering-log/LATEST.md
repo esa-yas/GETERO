@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1012
-- when: 2022-08-26T14:09:46Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 1013
+- when: 2022-08-26T14:55:49Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor error response envelope format across packages
-- checksum: 55cc1585b9f3624b6bc834dad0e1a836f951e1e47fc0080def8ca4b2cd6f1c6d
+- kind: docs
+- message: Document multi-tenancy isolation rules
+- checksum: 4996f3d98b5be5a556dbaa4db4d2974ddbd72bf908f4d3fd60b6fc48c8abc4b4
