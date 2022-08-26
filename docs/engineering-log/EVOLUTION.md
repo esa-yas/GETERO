@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1019 / 37897
+Progress: 1020 / 37897
 
-- `2022-08-25T08:32:55Z` — **Marcus Webb**: feat: Add monorepo workspace bootstrap (#1980)
 - `2022-08-25T08:39:56Z` — **Priya Nair**: fix: Fix prisma client singleton hot-reload leak
 - `2022-08-25T11:42:39Z` — **Priya Nair**: fix: Fix invite token expiry timezone bug behind feature flag
 - `2022-08-25T13:11:59Z` — **Elena Rossi**: Pin pnpm workspace package versions in API gateway
@@ -44,3 +43,4 @@ Progress: 1019 / 37897
 - `2022-08-26T17:44:19Z` — **Noah Okonkwo**: fix: Fix JWT expiry skew between api nodes across packages
 - `2022-08-26T17:59:25Z` — **Riley Brooks**: Sync .env.example with new auth vars behind feature flag
 - `2022-08-26T18:25:03Z` — **Hannah Lind**: Fix session refresh race on concurrent tabs across packages
+- `2022-08-26T19:00:05Z` — **Ava Chen**: fix: Fix JWT expiry skew between api nodes for multi-tenant path

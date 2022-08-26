@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1019
-- when: 2022-08-26T18:25:03Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 1020
+- when: 2022-08-26T19:00:05Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
 - kind: fix
-- message: Fix session refresh race on concurrent tabs across packages
-- checksum: 634152e06a7a3ef479ef623408932ddd2ff0aa5d02623217be7e345c9f62b3f7
+- message: fix: Fix JWT expiry skew between api nodes for multi-tenant path
+- checksum: d4b790c5da2796f1cc48613a477a0b518f8191e76988071bd9ad6ea11f24415e
