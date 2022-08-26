@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1009
-- when: 2022-08-26T12:24:05Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 1010
+- when: 2022-08-26T12:28:56Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: security
-- message: security: Rotate default JWT secrets in examples only
-- checksum: 907c93421940ffec93409293e8fdedf1402a6ae16a40ea577a2a729527b06368
+- kind: chore
+- message: Add prettier and editorconfig defaults
+- checksum: 326555cc6371d9c2de30f143d26ec0ccac95556191499081847487ac2cef760e
