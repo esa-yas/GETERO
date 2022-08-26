@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1003 / 37897
+Progress: 1004 / 37897
 
-- `2022-08-24T16:53:16Z` — **Amira Hassan**: feat: Add tenant context resolver from JWT claims (#1964)
 - `2022-08-24T17:16:10Z` — **Marcus Webb**: feat: Add refresh token rotation scaffold
 - `2022-08-24T17:19:44Z` — **Sofia Park**: test: Add organization isolation query tests
 - `2022-08-24T17:39:57Z` — **Leo Petrov**: fix: Fix department soft-delete filtering behind feature flag
@@ -44,3 +43,4 @@ Progress: 1003 / 37897
 - `2022-08-26T04:24:52Z` — **Marcus Webb**: Rotate default JWT secrets in examples only (#2001)
 - `2022-08-26T07:16:48Z` — **Theo Martin**: fix: Fix password hash comparison timing leak path behind feature flag
 - `2022-08-26T07:29:10Z` — **Theo Martin**: Fix CORS credentials for local web origin
+- `2022-08-26T07:46:05Z` — **Riley Brooks**: feat: Add refresh token rotation scaffold
