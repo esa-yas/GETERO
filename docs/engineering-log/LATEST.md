@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1013
-- when: 2022-08-26T14:55:49Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 1014
+- when: 2022-08-26T15:30:54Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: docs
-- message: Document multi-tenancy isolation rules
-- checksum: 4996f3d98b5be5a556dbaa4db4d2974ddbd72bf908f4d3fd60b6fc48c8abc4b4
+- kind: refactor
+- message: refactor: Refactor error response envelope format after incident review
+- checksum: b197f32424edcbbdba6d797e18c3180f19285496160d01359500ac5e09bb24d5
