@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1029 / 37897
+Progress: 1030 / 37897
 
-- `2022-08-25T16:53:59Z` — **Priya Nair**: Cache permission sets in request context with better error codes
 - `2022-08-25T17:21:00Z` — **Diego Alvarez**: fix: Fix CORS credentials for local web origin for multi-tenant path
 - `2022-08-25T19:01:30Z` — **Grace Osei**: perf: Add composite index on users.email behind feature flag
 - `2022-08-25T19:15:25Z` — **Kai Nakamura**: test: Add integration test for health endpoints across packages
@@ -44,3 +43,4 @@ Progress: 1029 / 37897
 - `2022-08-27T14:11:02Z` — **Marcus Webb**: Fix CORS credentials for local web origin for multi-tenant path
 - `2022-08-27T14:18:06Z` — **Ava Chen**: perf: Add composite index on users.email
 - `2022-08-27T15:45:48Z` — **Noah Okonkwo**: Fix CORS credentials for local web origin (#2029)
+- `2022-08-27T15:58:26Z` — **Marcus Webb**: Refactor error response envelope format

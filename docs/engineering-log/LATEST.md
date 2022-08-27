@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1029
-- when: 2022-08-27T15:45:48Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 1030
+- when: 2022-08-27T15:58:26Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix CORS credentials for local web origin (#2029)
-- checksum: 0a331b8a2726d16b3de75f79a03c3f0ac9718ebf77907d2695d1586511ce2800
+- kind: refactor
+- message: Refactor error response envelope format
+- checksum: d4db5be55b88668d839d37cb192db9dfcf6d45896ae2ca4ed3d805da96f305d0
