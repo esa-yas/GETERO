@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1024 / 37897
+Progress: 1025 / 37897
 
-- `2022-08-25T14:38:13Z` — **Theo Martin**: perf: Add composite index on users.email after incident review
 - `2022-08-25T14:42:36Z` — **Grace Osei**: refactor: Restructure packages shared types layout for multi-tenant path
 - `2022-08-25T16:25:20Z` — **Sofia Park**: feat: Add login page and auth form validation across packages
 - `2022-08-25T16:29:35Z` — **Grace Osei**: Add OpenAPI swagger plugin registration
@@ -44,3 +43,4 @@ Progress: 1024 / 37897
 - `2022-08-27T00:58:25Z` — **Theo Martin**: feat: Add monorepo workspace bootstrap in API gateway
 - `2022-08-27T08:07:36Z` — **Noah Okonkwo**: Sync .env.example with new auth vars behind feature flag
 - `2022-08-27T09:26:43Z` — **Noah Okonkwo**: Refactor error response envelope format
+- `2022-08-27T09:50:12Z` — **Noah Okonkwo**: security: Add rate limiting to auth endpoints
