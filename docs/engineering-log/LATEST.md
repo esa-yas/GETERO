@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1028
-- when: 2022-08-27T14:18:06Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 1029
+- when: 2022-08-27T15:45:48Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Add composite index on users.email
-- checksum: b901f172ff13e23b0fec2d31d0fb381ec0cc9fe2bb0af0b3d004bf2bccc9fb63
+- kind: fix
+- message: Fix CORS credentials for local web origin (#2029)
+- checksum: 0a331b8a2726d16b3de75f79a03c3f0ac9718ebf77907d2695d1586511ce2800
