@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1027
-- when: 2022-08-27T14:11:02Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 1028
+- when: 2022-08-27T14:18:06Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix CORS credentials for local web origin for multi-tenant path
-- checksum: 9051ca7dd97645068930a52a383c72c4525abf48cc797ecb5a0bab3e5dc8e7e1
+- kind: perf
+- message: perf: Add composite index on users.email
+- checksum: b901f172ff13e23b0fec2d31d0fb381ec0cc9fe2bb0af0b3d004bf2bccc9fb63
