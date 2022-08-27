@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1030
-- when: 2022-08-27T15:58:26Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 1031
+- when: 2022-08-27T20:21:53Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor error response envelope format
-- checksum: d4db5be55b88668d839d37cb192db9dfcf6d45896ae2ca4ed3d805da96f305d0
+- kind: feat
+- message: Add OpenAPI swagger plugin registration behind feature flag
+- checksum: 52514f8438bbc0cbbe2707947abdab88ae3d5e5a43e6a9d9a7237c8b502bce9c
