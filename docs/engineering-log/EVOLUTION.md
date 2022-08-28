@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1041 / 37897
+Progress: 1042 / 37897
 
-- `2022-08-26T07:16:48Z` — **Theo Martin**: fix: Fix password hash comparison timing leak path behind feature flag
 - `2022-08-26T07:29:10Z` — **Theo Martin**: Fix CORS credentials for local web origin
 - `2022-08-26T07:46:05Z` — **Riley Brooks**: feat: Add refresh token rotation scaffold
 - `2022-08-26T09:53:40Z` — **Riley Brooks**: docs: Update contributing guidelines for API modules (#2005)
@@ -44,3 +43,4 @@ Progress: 1041 / 37897
 - `2022-08-28T16:16:29Z` — **Jonah Blake**: fix: Fix session refresh race on concurrent tabs across packages
 - `2022-08-28T16:56:37Z` — **Priya Nair**: feat: Add monorepo workspace bootstrap for multi-tenant path
 - `2022-08-28T18:51:13Z` — **Priya Nair**: Fix JWT expiry skew between api nodes
+- `2022-08-28T19:34:13Z` — **Priya Nair**: test: Add organization isolation query tests across packages
