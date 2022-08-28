@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1035
-- when: 2022-08-28T12:58:18Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 1036
+- when: 2022-08-28T14:03:28Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix prisma client singleton hot-reload leak (#2035)
-- checksum: c2776b00cabf70880c0eca47bf24432e96f71d5b1383d783aba7d0afc2e5a1e7
+- kind: refactor
+- message: refactor: Restructure packages shared types layout for multi-tenant path
+- checksum: 91795960fd2ad7b383ad9fa5e930cefe05d5436311520623d1ff947f58585fdd
