@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1042 / 37897
+Progress: 1043 / 37897
 
-- `2022-08-26T07:29:10Z` — **Theo Martin**: Fix CORS credentials for local web origin
 - `2022-08-26T07:46:05Z` — **Riley Brooks**: feat: Add refresh token rotation scaffold
 - `2022-08-26T09:53:40Z` — **Riley Brooks**: docs: Update contributing guidelines for API modules (#2005)
 - `2022-08-26T10:07:02Z` — **Riley Brooks**: perf: Cache permission sets in request context
@@ -44,3 +43,4 @@ Progress: 1042 / 37897
 - `2022-08-28T16:56:37Z` — **Priya Nair**: feat: Add monorepo workspace bootstrap for multi-tenant path
 - `2022-08-28T18:51:13Z` — **Priya Nair**: Fix JWT expiry skew between api nodes
 - `2022-08-28T19:34:13Z` — **Priya Nair**: test: Add organization isolation query tests across packages
+- `2022-08-28T21:26:20Z` — **Priya Nair**: chore: Upgrade TypeScript toolchain behind feature flag
