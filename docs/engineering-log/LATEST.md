@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1036
-- when: 2022-08-28T14:03:28Z
+- commit_index: 1037
+- when: 2022-08-28T14:12:32Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Restructure packages shared types layout for multi-tenant path
-- checksum: 91795960fd2ad7b383ad9fa5e930cefe05d5436311520623d1ff947f58585fdd
+- kind: security
+- message: security: Rotate default JWT secrets in examples only
+- checksum: e2995e2573a0ed0766803a63f7d838d35760ada587ae120ffc0df7e46226f8b9
