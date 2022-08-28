@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1032
-- when: 2022-08-28T03:17:38Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 1033
+- when: 2022-08-28T07:22:06Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix missing index on audit_logs.created_at (#2032)
-- checksum: 4c835f2fd43576496ca4893d0914f210a0399e6ee3635453309a5f60e6ef04cf
+- kind: refactor
+- message: Extract pagination utility for list endpoints in API gateway
+- checksum: bdd4a122f0778adbfe972c21164216d0392b60957829f860eb86833ce21b6f64
