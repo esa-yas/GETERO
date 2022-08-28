@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1038
-- when: 2022-08-28T14:53:53Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 1039
+- when: 2022-08-28T16:16:29Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add activity tracking event emitter
-- checksum: a24b820fd9406e13713782673aed3370bc1fcb2b1e5b269669ec5e5865e8c7a1
+- kind: fix
+- message: fix: Fix session refresh race on concurrent tabs across packages
+- checksum: a62925a1c0e3fce19c1f681aa91f25369820a3e5bf88d8ee55653f12fa221026
