@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1046
-- when: 2022-08-29T09:18:01Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 1047
+- when: 2022-08-29T09:35:08Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Restructure packages shared types layout (#2046)
-- checksum: 797dc6f1426ab42ebd734a8df687a2db00d92a7bee0f371c597fe7e2eeb0fe7b
+- kind: feat
+- message: Add RBAC middleware for protected routes
+- checksum: 866d3a9f30ed34b9d03ee44c34e35692d1947192c6a01cdb8f95391d394817c0
