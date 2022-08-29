@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1067
-- when: 2022-08-29T15:24:28Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 1068
+- when: 2022-08-29T16:53:22Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: chore
-- message: Upgrade TypeScript toolchain in API gateway
-- checksum: 4ddc949bfbe25ab495db3d6dc0966ab8111e5a85b8da713be81a548eb3adcec6
+- kind: feat
+- message: Add monorepo workspace bootstrap
+- checksum: 3a1e1f617ab2747b530639580f0d1fbf5b45f6586bc24c90ea8d33c3a3b129ea
