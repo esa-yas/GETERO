@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1065
-- when: 2022-08-29T15:09:24Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 1066
+- when: 2022-08-29T15:23:53Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
 - kind: chore
-- message: chore: Upgrade TypeScript toolchain in API gateway
-- checksum: 8a01e56896f0b25577cc7d515f864a582e288486c6be41f3868e97cd48ac1d6d
+- message: Pin pnpm workspace package versions behind feature flag
+- checksum: dd153c4d61579c3f49c9f349de72efc367a696b2e1ac60a011c4af461619f94f
