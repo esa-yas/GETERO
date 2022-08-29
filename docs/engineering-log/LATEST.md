@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1063
-- when: 2022-08-29T15:06:12Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 1064
+- when: 2022-08-29T15:06:26Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add integration test for health endpoints
-- checksum: 2003bb9b372eebd84a17af3986357acb28f8046292218fdfb31fde7e754b8a28
+- kind: perf
+- message: perf: Cache permission sets in request context
+- checksum: 704684c530eff0fc36f0ea227dbd508987080fe2ed87f413e9eb49fcaffe6deb
