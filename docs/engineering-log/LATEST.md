@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1049
-- when: 2022-08-29T10:17:30Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 1050
+- when: 2022-08-29T11:32:23Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: docs
-- message: Document multi-tenancy isolation rules
-- checksum: ec671b8c18ca914429257fc66287b1732e78cad1913fff75c1b4bae57c5d6ac6
+- kind: perf
+- message: perf: Reduce N+1 on team member listing across packages
+- checksum: 085b8f244f7fbd4b174bd0bdf204c112d1fcb1f8f113c9be74f4716e0a987756
