@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1045 / 37897
+Progress: 1046 / 37897
 
-- `2022-08-26T10:07:02Z` — **Riley Brooks**: perf: Cache permission sets in request context
 - `2022-08-26T10:55:38Z` — **Riley Brooks**: Fix invite token expiry timezone bug
 - `2022-08-26T11:31:04Z` — **Jonah Blake**: Add monorepo workspace bootstrap behind feature flag
 - `2022-08-26T12:24:05Z` — **Priya Nair**: security: Rotate default JWT secrets in examples only
@@ -44,3 +43,4 @@ Progress: 1045 / 37897
 - `2022-08-28T21:26:20Z` — **Priya Nair**: chore: Upgrade TypeScript toolchain behind feature flag
 - `2022-08-29T07:08:58Z` — **Riley Brooks**: feat: Add OpenAPI swagger plugin registration behind feature flag
 - `2022-08-29T08:29:19Z` — **Diego Alvarez**: Document multi-tenancy isolation rules
+- `2022-08-29T09:18:01Z` — **Leo Petrov**: refactor: Restructure packages shared types layout (#2046)

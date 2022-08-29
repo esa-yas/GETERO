@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1045
-- when: 2022-08-29T08:29:19Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 1046
+- when: 2022-08-29T09:18:01Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: docs
-- message: Document multi-tenancy isolation rules
-- checksum: 25edabd2ed16d4e037bca08271e7a34c5de5f3251751372b1d35a3867e4278ae
+- kind: refactor
+- message: refactor: Restructure packages shared types layout (#2046)
+- checksum: 797dc6f1426ab42ebd734a8df687a2db00d92a7bee0f371c597fe7e2eeb0fe7b
