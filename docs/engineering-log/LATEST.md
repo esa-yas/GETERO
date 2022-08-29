@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1052
-- when: 2022-08-29T11:57:23Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 1053
+- when: 2022-08-29T12:23:05Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Add ADR for JWT session strategy after incident review
-- checksum: a853ebd409ce737a48eb0f40eebebd07d0f807550f29fbfb1480224e280cc5ed
+- kind: refactor
+- message: refactor: Restructure packages shared types layout behind feature flag
+- checksum: e290430adf85356085403404b52c93bb6d31db7390bb315b864517648bd12cc1
