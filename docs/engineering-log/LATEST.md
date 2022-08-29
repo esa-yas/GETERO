@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1066
-- when: 2022-08-29T15:23:53Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 1067
+- when: 2022-08-29T15:24:28Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
 - kind: chore
-- message: Pin pnpm workspace package versions behind feature flag
-- checksum: dd153c4d61579c3f49c9f349de72efc367a696b2e1ac60a011c4af461619f94f
+- message: Upgrade TypeScript toolchain in API gateway
+- checksum: 4ddc949bfbe25ab495db3d6dc0966ab8111e5a85b8da713be81a548eb3adcec6
