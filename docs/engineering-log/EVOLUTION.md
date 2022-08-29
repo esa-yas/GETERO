@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1044 / 37897
+Progress: 1045 / 37897
 
-- `2022-08-26T09:53:40Z` — **Riley Brooks**: docs: Update contributing guidelines for API modules (#2005)
 - `2022-08-26T10:07:02Z` — **Riley Brooks**: perf: Cache permission sets in request context
 - `2022-08-26T10:55:38Z` — **Riley Brooks**: Fix invite token expiry timezone bug
 - `2022-08-26T11:31:04Z` — **Jonah Blake**: Add monorepo workspace bootstrap behind feature flag
@@ -44,3 +43,4 @@ Progress: 1044 / 37897
 - `2022-08-28T19:34:13Z` — **Priya Nair**: test: Add organization isolation query tests across packages
 - `2022-08-28T21:26:20Z` — **Priya Nair**: chore: Upgrade TypeScript toolchain behind feature flag
 - `2022-08-29T07:08:58Z` — **Riley Brooks**: feat: Add OpenAPI swagger plugin registration behind feature flag
+- `2022-08-29T08:29:19Z` — **Diego Alvarez**: Document multi-tenancy isolation rules
