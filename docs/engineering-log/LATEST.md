@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1055
-- when: 2022-08-29T13:09:42Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 1056
+- when: 2022-08-29T13:19:51Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: refactor
-- message: Restructure packages shared types layout (#2055)
-- checksum: c2f9787af9f05086713d7dc6897fa9b852c91602e9c055b6cc0f69b2032819f3
+- kind: fix
+- message: fix: Fix invite token expiry timezone bug after incident review
+- checksum: 478e663d2176f0dffe90956faca89113bc445ebe00a2a3bce37a2f4966ee08f9
