@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1054
-- when: 2022-08-29T13:02:42Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 1055
+- when: 2022-08-29T13:09:42Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: docs
-- message: Clarify local development bootstrap steps across packages
-- checksum: 8900dd127c16d71fab0cafaa2f4f38ed5021c915d254369763966e16551da126
+- kind: refactor
+- message: Restructure packages shared types layout (#2055)
+- checksum: c2f9787af9f05086713d7dc6897fa9b852c91602e9c055b6cc0f69b2032819f3

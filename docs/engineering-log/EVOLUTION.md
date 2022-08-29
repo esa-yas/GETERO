@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1054 / 37897
+Progress: 1055 / 37897
 
-- `2022-08-26T16:26:15Z` — **Noah Okonkwo**: Add OpenAPI swagger plugin registration
 - `2022-08-26T16:53:52Z` — **Riley Brooks**: security: Rotate default JWT secrets in examples only
 - `2022-08-26T17:44:19Z` — **Noah Okonkwo**: fix: Fix JWT expiry skew between api nodes across packages
 - `2022-08-26T17:59:25Z` — **Riley Brooks**: Sync .env.example with new auth vars behind feature flag
@@ -44,3 +43,4 @@ Progress: 1054 / 37897
 - `2022-08-29T11:57:23Z` — **Diego Alvarez**: docs: Add ADR for JWT session strategy after incident review
 - `2022-08-29T12:23:05Z` — **Sofia Park**: refactor: Restructure packages shared types layout behind feature flag
 - `2022-08-29T13:02:42Z` — **Hannah Lind**: Clarify local development bootstrap steps across packages
+- `2022-08-29T13:09:42Z` — **Noah Okonkwo**: Restructure packages shared types layout (#2055)
