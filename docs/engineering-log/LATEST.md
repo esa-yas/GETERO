@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1053
-- when: 2022-08-29T12:23:05Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 1054
+- when: 2022-08-29T13:02:42Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Restructure packages shared types layout behind feature flag
-- checksum: e290430adf85356085403404b52c93bb6d31db7390bb315b864517648bd12cc1
+- kind: docs
+- message: Clarify local development bootstrap steps across packages
+- checksum: 8900dd127c16d71fab0cafaa2f4f38ed5021c915d254369763966e16551da126
