@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1059
-- when: 2022-08-29T14:22:41Z
+- commit_index: 1060
+- when: 2022-08-29T14:25:19Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
 - kind: feat
-- message: Add health check endpoints for API
-- checksum: 58df165b9fae69f7fbec7c601e430c561b4118aafb6652627455e295958b052c
+- message: Add RBAC middleware for protected routes with better error codes
+- checksum: 67542ead7f07adcb300d9e9e79a2517ad6803757f4358ab1fd99fc4231012eda

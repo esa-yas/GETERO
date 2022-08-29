@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1059 / 37897
+Progress: 1060 / 37897
 
-- `2022-08-26T19:00:05Z` — **Ava Chen**: fix: Fix JWT expiry skew between api nodes for multi-tenant path
 - `2022-08-26T20:34:44Z` — **Amira Hassan**: Update contributing guidelines for API modules
 - `2022-08-27T00:58:25Z` — **Theo Martin**: feat: Add monorepo workspace bootstrap in API gateway
 - `2022-08-27T08:07:36Z` — **Noah Okonkwo**: Sync .env.example with new auth vars behind feature flag
@@ -44,3 +43,4 @@ Progress: 1059 / 37897
 - `2022-08-29T14:13:45Z` — **Elena Rossi**: feat: Add audit log table and write helper across packages
 - `2022-08-29T14:15:23Z` — **Ava Chen**: Add structured logging with request ids after incident review
 - `2022-08-29T14:22:41Z` — **Riley Brooks**: Add health check endpoints for API
+- `2022-08-29T14:25:19Z` — **Riley Brooks**: Add RBAC middleware for protected routes with better error codes
