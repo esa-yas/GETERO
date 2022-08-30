@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1081
-- when: 2022-08-30T00:21:47Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 1082
+- when: 2022-08-30T02:13:51Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
 - kind: fix
-- message: Fix unique email constraint across tenants
-- checksum: 408df0cb161c4edd25cd584ae904cd112fae38f7d2daffbdd0de6f46de4977d5
+- message: Fix password hash comparison timing leak path behind feature flag
+- checksum: 41113ce46f7c13df9e233470c127e4d2d1fc7784f8239b5e1c453a753d0d92d4
