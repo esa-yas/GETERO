@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1087
-- when: 2022-08-30T08:28:30Z
+- commit_index: 1088
+- when: 2022-08-30T08:38:41Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Sync .env.example with new auth vars
-- checksum: 3fa2de3ffc65180f99927964aaca4af66a17bb5d3ca2496eeb200f7c9f4015f7
+- kind: feat
+- message: feat: Add health check endpoints for API in API gateway
+- checksum: ae5d018c4789494532ceb5b247ca2c5efe30a045969f597ea6123aeecbf3cfe2
