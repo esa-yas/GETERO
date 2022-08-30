@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1102
-- when: 2022-08-30T15:43:21Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 1103
+- when: 2022-08-30T15:54:54Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Restructure packages shared types layout for multi-tenant path
-- checksum: aea9c7923207e5fef24a39e10c09bb1745988d4bbf32d8273c7955a7c94b63cf
+- kind: docs
+- message: docs: Add ADR for JWT session strategy in API gateway
+- checksum: 59d410b821933f517b8c07dc82fe747ed1c55b0364f5111b2301fee77074f7b8
