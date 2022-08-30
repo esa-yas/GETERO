@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1114
-- when: 2022-08-30T20:56:34Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 1115
+- when: 2022-08-30T21:29:38Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add health check endpoints for API
-- checksum: c2ab6e009b2f9528ce05270a5c80147c7836d8f138b3c2311e4f4404b6200e84
+- kind: fix
+- message: Fix JWT expiry skew between api nodes across packages
+- checksum: c7df90d4fe22cd35c60049b8fef90345e2a6d409182639547e7536f7f7ef6c09
