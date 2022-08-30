@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1099
-- when: 2022-08-30T12:52:31Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 1100
+- when: 2022-08-30T13:28:00Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: test
-- message: Add unit tests for password hashing helpers for multi-tenant path
-- checksum: 46fb0bd125b28070bcc2e1e8a880fa572261e50c34a68c3f5bcf85ff6675a019
+- kind: chore
+- message: chore: Add prettier and editorconfig defaults (#2100)
+- checksum: 9a9d4e8d3d323bb1b64f5541f41b1ecca4029998bae2d34330e1ef70511d1d80
