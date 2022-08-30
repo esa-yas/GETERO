@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1103
-- when: 2022-08-30T15:54:54Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 1104
+- when: 2022-08-30T16:23:27Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Add ADR for JWT session strategy in API gateway
-- checksum: 59d410b821933f517b8c07dc82fe747ed1c55b0364f5111b2301fee77074f7b8
+- kind: feat
+- message: feat: Add Next.js app shell and routing with better error codes
+- checksum: 387f80c29c51dec0f22b4b0700ead8bd8e3e957a27f58b9ebf31bf4e5d8d982e
