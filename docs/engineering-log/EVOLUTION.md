@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1092 / 37897
+Progress: 1093 / 37897
 
-- `2022-08-29T12:23:05Z` — **Sofia Park**: refactor: Restructure packages shared types layout behind feature flag
 - `2022-08-29T13:02:42Z` — **Hannah Lind**: Clarify local development bootstrap steps across packages
 - `2022-08-29T13:09:42Z` — **Noah Okonkwo**: Restructure packages shared types layout (#2055)
 - `2022-08-29T13:19:51Z` — **Elena Rossi**: fix: Fix invite token expiry timezone bug after incident review
@@ -44,3 +43,4 @@ Progress: 1092 / 37897
 - `2022-08-30T09:02:56Z` — **Amira Hassan**: Add environment config validation with zod
 - `2022-08-30T09:21:51Z` — **Noah Okonkwo**: Adjust CI cache keys for node modules
 - `2022-08-30T09:33:24Z` — **Riley Brooks**: Fix missing index on audit_logs.created_at for multi-tenant path
+- `2022-08-30T09:56:47Z` — **Theo Martin**: docs: Document multi-tenancy isolation rules in API gateway

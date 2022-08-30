@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1092
-- when: 2022-08-30T09:33:24Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 1093
+- when: 2022-08-30T09:56:47Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix missing index on audit_logs.created_at for multi-tenant path
-- checksum: 87fbcadfd7107f2e66732318a4ccaa9462b91175d341915d6a410a69b5cfb737
+- kind: docs
+- message: docs: Document multi-tenancy isolation rules in API gateway
+- checksum: c5d0113910b709871dad46047049b5efc71b7b93a4def282fe29cea2e206653a
