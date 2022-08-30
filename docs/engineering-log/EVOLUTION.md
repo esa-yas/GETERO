@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1080 / 37897
+Progress: 1081 / 37897
 
-- `2022-08-28T18:51:13Z` — **Priya Nair**: Fix JWT expiry skew between api nodes
 - `2022-08-28T19:34:13Z` — **Priya Nair**: test: Add organization isolation query tests across packages
 - `2022-08-28T21:26:20Z` — **Priya Nair**: chore: Upgrade TypeScript toolchain behind feature flag
 - `2022-08-29T07:08:58Z` — **Riley Brooks**: feat: Add OpenAPI swagger plugin registration behind feature flag
@@ -44,3 +43,4 @@ Progress: 1080 / 37897
 - `2022-08-29T20:36:15Z` — **Priya Nair**: Adjust CI cache keys for node modules
 - `2022-08-29T20:48:55Z` — **Grace Osei**: Add composite index on users.email with better error codes
 - `2022-08-29T20:52:28Z` — **Jonah Blake**: chore: Pin pnpm workspace package versions after incident review
+- `2022-08-30T00:21:47Z` — **Jonah Blake**: Fix unique email constraint across tenants
