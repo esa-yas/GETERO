@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1107
-- when: 2022-08-30T17:30:41Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 1108
+- when: 2022-08-30T18:05:51Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: docs
-- message: Document multi-tenancy isolation rules
-- checksum: 00576916066d1980cdd0ec47f70b243cfed176e02b1a36ec8d7162a975ce815b
+- kind: test
+- message: test: Add organization isolation query tests for multi-tenant path
+- checksum: 6de74475c236c9894f5dbf3639821c9e7520b0888762f97bdc0b710c7c905600
