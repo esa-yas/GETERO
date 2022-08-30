@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1112
-- when: 2022-08-30T19:52:08Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 1113
+- when: 2022-08-30T20:53:20Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor tenant middleware shared helper behind feature flag
-- checksum: 1f575e52cd7cc5b20119a0ebb58772bdce7e6d619d3acdc80b0a7a84ae485e70
+- kind: test
+- message: test: Add auth login happy-path test for multi-tenant path
+- checksum: f777d12dbac48f39ad5ad3a06171b5c897c980a85b0350cac26245b29c35d759
