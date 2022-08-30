@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1084
-- when: 2022-08-30T07:38:59Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 1085
+- when: 2022-08-30T07:52:30Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add role and permission seed data after incident review
-- checksum: 71c291855b09056cfa46ba4f7b38a06668a43ef6e149f0166f022d483cfcb927
+- kind: chore
+- message: chore: Upgrade TypeScript toolchain
+- checksum: 4ef70be5d528729d3bf2ac47dc6447a8e3263f1ed43c26553e5fb535dc71ae68
