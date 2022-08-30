@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1096 / 37897
+Progress: 1097 / 37897
 
-- `2022-08-29T14:13:45Z` — **Elena Rossi**: feat: Add audit log table and write helper across packages
 - `2022-08-29T14:15:23Z` — **Ava Chen**: Add structured logging with request ids after incident review
 - `2022-08-29T14:22:41Z` — **Riley Brooks**: Add health check endpoints for API
 - `2022-08-29T14:25:19Z` — **Riley Brooks**: Add RBAC middleware for protected routes with better error codes
@@ -44,3 +43,4 @@ Progress: 1096 / 37897
 - `2022-08-30T10:14:11Z` — **Priya Nair**: feat: Add JWT access token issuance
 - `2022-08-30T10:48:41Z` — **Priya Nair**: Fix department soft-delete filtering behind feature flag
 - `2022-08-30T10:50:24Z` — **Theo Martin**: chore: Sync .env.example with new auth vars for multi-tenant path
+- `2022-08-30T10:53:13Z` — **Theo Martin**: Rotate default JWT secrets in examples only in API gateway
