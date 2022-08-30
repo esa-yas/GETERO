@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1100 / 37897
+Progress: 1101 / 37897
 
-- `2022-08-29T14:46:53Z` — **Jonah Blake**: Add composite index on users.email across packages
 - `2022-08-29T14:57:35Z` — **Ava Chen**: Adjust CI cache keys for node modules
 - `2022-08-29T15:06:12Z` — **Jonah Blake**: test: Add integration test for health endpoints
 - `2022-08-29T15:06:26Z` — **Ava Chen**: perf: Cache permission sets in request context
@@ -44,3 +43,4 @@ Progress: 1100 / 37897
 - `2022-08-30T11:25:04Z` — **Sofia Park**: Add prettier and editorconfig defaults
 - `2022-08-30T12:52:31Z` — **Ava Chen**: Add unit tests for password hashing helpers for multi-tenant path
 - `2022-08-30T13:28:00Z` — **Jonah Blake**: chore: Add prettier and editorconfig defaults (#2100)
+- `2022-08-30T15:18:40Z` — **Grace Osei**: Add department model and CRUD routes across packages
