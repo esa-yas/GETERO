@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1082
-- when: 2022-08-30T02:13:51Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 1083
+- when: 2022-08-30T04:09:24Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix password hash comparison timing leak path behind feature flag
-- checksum: 41113ce46f7c13df9e233470c127e4d2d1fc7784f8239b5e1c453a753d0d92d4
+- kind: refactor
+- message: refactor: Restructure packages shared types layout
+- checksum: 62dc7310659a87d708b2a9707abace2a9cee51becd6ee040f94f2f2ed9515400
