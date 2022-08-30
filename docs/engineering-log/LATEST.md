@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1086
-- when: 2022-08-30T08:01:38Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 1087
+- when: 2022-08-30T08:28:30Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Update contributing guidelines for API modules
-- checksum: ccfc3c3a3d4ccdf010f92b0736b25eea3a5ba252115a6caa0f329b81637af5f9
+- kind: chore
+- message: chore: Sync .env.example with new auth vars
+- checksum: 3fa2de3ffc65180f99927964aaca4af66a17bb5d3ca2496eeb200f7c9f4015f7
