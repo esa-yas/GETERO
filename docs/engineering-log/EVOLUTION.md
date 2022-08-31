@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1146 / 37897
+Progress: 1147 / 37897
 
-- `2022-08-30T17:30:41Z` — **Priya Nair**: Document multi-tenancy isolation rules
 - `2022-08-30T18:05:51Z` — **Noah Okonkwo**: test: Add organization isolation query tests for multi-tenant path
 - `2022-08-30T18:28:21Z` — **Noah Okonkwo**: Reduce N+1 on team member listing
 - `2022-08-30T18:59:37Z` — **Amira Hassan**: docs: Document architecture decision for monorepo in API gateway
@@ -44,3 +43,4 @@ Progress: 1146 / 37897
 - `2022-08-31T19:04:37Z` — **Theo Martin**: feat: Add monorepo workspace bootstrap
 - `2022-08-31T19:13:20Z` — **Marcus Webb**: feat: Add JWT access token issuance
 - `2022-08-31T19:17:25Z` — **Marcus Webb**: feat: Add organization create/list API with better error codes
+- `2022-08-31T19:18:36Z` — **Theo Martin**: Pin pnpm workspace package versions

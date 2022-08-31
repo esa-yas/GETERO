@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1146
-- when: 2022-08-31T19:17:25Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 1147
+- when: 2022-08-31T19:18:36Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add organization create/list API with better error codes
-- checksum: decfe00431934d730bcbf118f5ec420e75540fc7b1201a270386727b3b6015bd
+- kind: chore
+- message: Pin pnpm workspace package versions
+- checksum: fe772147f2222eff856ec7fa0c26cf42210067b1c131406bca661829ec9a0777
