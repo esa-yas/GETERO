@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1115 / 37897
+Progress: 1116 / 37897
 
-- `2022-08-29T20:09:19Z` — **Elena Rossi**: Optimize organization membership lookup behind feature flag
 - `2022-08-29T20:31:26Z` — **Diego Alvarez**: feat: Add environment config validation with zod
 - `2022-08-29T20:36:15Z` — **Priya Nair**: Adjust CI cache keys for node modules
 - `2022-08-29T20:48:55Z` — **Grace Osei**: Add composite index on users.email with better error codes
@@ -44,3 +43,4 @@ Progress: 1115 / 37897
 - `2022-08-30T20:53:20Z` — **Amira Hassan**: test: Add auth login happy-path test for multi-tenant path
 - `2022-08-30T20:56:34Z` — **Jonah Blake**: feat: Add health check endpoints for API
 - `2022-08-30T21:29:38Z` — **Elena Rossi**: Fix JWT expiry skew between api nodes across packages
+- `2022-08-31T00:06:41Z` — **Grace Osei**: security: Sanitize error messages in production mode across packages
