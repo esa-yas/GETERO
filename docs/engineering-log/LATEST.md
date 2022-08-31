@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1142
-- when: 2022-08-31T17:54:52Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 1143
+- when: 2022-08-31T18:59:36Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Sync .env.example with new auth vars in API gateway
-- checksum: 8ad6ee76b53f5c73e7246916e89cdf5a9f76bd22302766601d26e49520704e13
+- kind: docs
+- message: Update contributing guidelines for API modules with better error codes
+- checksum: e72dd0394f47325de8d15eb05a6ee778e282b866da4cea052f145fc1116bc984
