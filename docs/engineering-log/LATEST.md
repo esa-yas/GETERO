@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1119
-- when: 2022-08-31T07:13:30Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 1120
+- when: 2022-08-31T07:25:02Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add team membership association table
-- checksum: f7c2d248ff5d9588e90cfee33fa31f2f7adf9b638d3326be7d4356f49a5ef883
+- kind: fix
+- message: fix: Fix session refresh race on concurrent tabs with better error codes
+- checksum: 72189005818bd62bdf09580374aa6660bd3f35e8b4b9280da0aad3a591d4526a
