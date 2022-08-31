@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1121
-- when: 2022-08-31T07:48:07Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 1122
+- when: 2022-08-31T08:26:58Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: test
-- message: Add auth login happy-path test in API gateway
-- checksum: 194f06acdd9e7595bdcb09878f365b88530c9e195bb38667cedea6905cfec2cf
+- kind: docs
+- message: Document multi-tenancy isolation rules (#2122)
+- checksum: 341731d97d0a5cc263bba0e3b5229f7850f01717e816c5521ec090c6ccb87a94
