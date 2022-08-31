@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1120
-- when: 2022-08-31T07:25:02Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 1121
+- when: 2022-08-31T07:48:07Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix session refresh race on concurrent tabs with better error codes
-- checksum: 72189005818bd62bdf09580374aa6660bd3f35e8b4b9280da0aad3a591d4526a
+- kind: test
+- message: Add auth login happy-path test in API gateway
+- checksum: 194f06acdd9e7595bdcb09878f365b88530c9e195bb38667cedea6905cfec2cf
