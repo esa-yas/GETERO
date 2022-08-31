@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1133 / 37897
+Progress: 1134 / 37897
 
-- `2022-08-30T10:14:11Z` — **Priya Nair**: feat: Add JWT access token issuance
 - `2022-08-30T10:48:41Z` — **Priya Nair**: Fix department soft-delete filtering behind feature flag
 - `2022-08-30T10:50:24Z` — **Theo Martin**: chore: Sync .env.example with new auth vars for multi-tenant path
 - `2022-08-30T10:53:13Z` — **Theo Martin**: Rotate default JWT secrets in examples only in API gateway
@@ -44,3 +43,4 @@ Progress: 1133 / 37897
 - `2022-08-31T13:03:08Z` — **Hannah Lind**: security: Enforce helmet security headers on API (#2131)
 - `2022-08-31T13:33:43Z` — **Kai Nakamura**: Add OpenAPI swagger plugin registration in API gateway
 - `2022-08-31T13:39:14Z` — **Leo Petrov**: Update contributing guidelines for API modules
+- `2022-08-31T14:03:28Z` — **Leo Petrov**: test: Add organization isolation query tests across packages
