@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1149
-- when: 2022-08-31T19:43:57Z
+- commit_index: 1150
+- when: 2022-08-31T19:46:37Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Reduce N+1 on team member listing (#2149)
-- checksum: e63a0dfa2b52455701883be99144cb4a7d8ac79c2847714f4f78112ee218565f
+- kind: feat
+- message: Add health check endpoints for API for multi-tenant path
+- checksum: 64f745453b33d48f7da9ac9eb1a6664fd11e546bf9c42cc47b79545fc17c543d
