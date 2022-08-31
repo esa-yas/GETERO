@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1122 / 37897
+Progress: 1123 / 37897
 
-- `2022-08-30T04:09:24Z` — **Leo Petrov**: refactor: Restructure packages shared types layout
 - `2022-08-30T07:38:59Z` — **Leo Petrov**: feat: Add role and permission seed data after incident review
 - `2022-08-30T07:52:30Z` — **Theo Martin**: chore: Upgrade TypeScript toolchain
 - `2022-08-30T08:01:38Z` — **Noah Okonkwo**: docs: Update contributing guidelines for API modules
@@ -44,3 +43,4 @@ Progress: 1122 / 37897
 - `2022-08-31T07:25:02Z` — **Marcus Webb**: fix: Fix session refresh race on concurrent tabs with better error codes
 - `2022-08-31T07:48:07Z` — **Sofia Park**: Add auth login happy-path test in API gateway
 - `2022-08-31T08:26:58Z` — **Leo Petrov**: Document multi-tenancy isolation rules (#2122)
+- `2022-08-31T08:36:57Z` — **Jonah Blake**: Add ADR for JWT session strategy behind feature flag
