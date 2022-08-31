@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1135
-- when: 2022-08-31T14:31:38Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 1136
+- when: 2022-08-31T14:52:06Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix JWT expiry skew between api nodes
-- checksum: b42a88e05d26ec9d491a0dcddc9c7e814e35604bab954c037c6e4b88b81f9c59
+- kind: security
+- message: Harden password policy validation in API gateway
+- checksum: ed6b9b1c58a2d7a19f4288048669e61a1cda7a1c68d1fd6676456974237c5bea
