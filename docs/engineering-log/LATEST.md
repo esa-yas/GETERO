@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1140
-- when: 2022-08-31T15:24:47Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 1141
+- when: 2022-08-31T15:29:17Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: docs
-- message: Document multi-tenancy isolation rules behind feature flag
-- checksum: 50a6a71fbddb17ba61ee3ca01b8dc8420114b48e6ad0ecf3d46ff551effb1f0e
+- kind: security
+- message: Enforce helmet security headers on API
+- checksum: e3142430d88ed451293a1bb956b16abb3fc5beab6f11e9d9e0a385da86997cfb
