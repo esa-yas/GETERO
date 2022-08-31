@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1118 / 37897
+Progress: 1119 / 37897
 
-- `2022-08-29T20:48:55Z` — **Grace Osei**: Add composite index on users.email with better error codes
 - `2022-08-29T20:52:28Z` — **Jonah Blake**: chore: Pin pnpm workspace package versions after incident review
 - `2022-08-30T00:21:47Z` — **Jonah Blake**: Fix unique email constraint across tenants
 - `2022-08-30T02:13:51Z` — **Amira Hassan**: Fix password hash comparison timing leak path behind feature flag
@@ -44,3 +43,4 @@ Progress: 1118 / 37897
 - `2022-08-31T00:06:41Z` — **Grace Osei**: security: Sanitize error messages in production mode across packages
 - `2022-08-31T00:56:06Z` — **Grace Osei**: Add login page and auth form validation
 - `2022-08-31T03:06:16Z` — **Noah Okonkwo**: security: Add rate limiting to auth endpoints
+- `2022-08-31T07:13:30Z` — **Jonah Blake**: feat: Add team membership association table
