@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1128
-- when: 2022-08-31T12:02:40Z
+- commit_index: 1129
+- when: 2022-08-31T12:39:03Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix missing index on audit_logs.created_at
-- checksum: d5e376ec9671b76fccc53c17cf015954722415c461ed3ad0ca430f7db0886ba8
+- kind: feat
+- message: Add Next.js app shell and routing for multi-tenant path
+- checksum: 815e56d6a347923ed8d9654e0ad6fe6d2a552cd90802b01404875d9466a1d37d
