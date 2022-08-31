@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1137
-- when: 2022-08-31T15:00:35Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 1138
+- when: 2022-08-31T15:20:59Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix organizationId null on first login for multi-tenant path
-- checksum: 32e3d1b874b319dde96efccd23a3d3bdebbd55d112b9897f6fd683f342fe8c32
+- kind: security
+- message: Rotate default JWT secrets in examples only (#2138)
+- checksum: cab72c604947f15da8b2f08b6ad2f78d1b35dd0903b653de7231f7ce69caead7
