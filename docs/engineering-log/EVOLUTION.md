@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1139 / 37897
+Progress: 1140 / 37897
 
-- `2022-08-30T13:28:00Z` — **Jonah Blake**: chore: Add prettier and editorconfig defaults (#2100)
 - `2022-08-30T15:18:40Z` — **Grace Osei**: Add department model and CRUD routes across packages
 - `2022-08-30T15:43:21Z` — **Riley Brooks**: refactor: Restructure packages shared types layout for multi-tenant path
 - `2022-08-30T15:54:54Z` — **Grace Osei**: docs: Add ADR for JWT session strategy in API gateway
@@ -44,3 +43,4 @@ Progress: 1139 / 37897
 - `2022-08-31T15:00:35Z` — **Amira Hassan**: Fix organizationId null on first login for multi-tenant path
 - `2022-08-31T15:20:59Z` — **Kai Nakamura**: Rotate default JWT secrets in examples only (#2138)
 - `2022-08-31T15:21:53Z` — **Sofia Park**: test: Add unit tests for password hashing helpers behind feature flag
+- `2022-08-31T15:24:47Z` — **Hannah Lind**: Document multi-tenancy isolation rules behind feature flag

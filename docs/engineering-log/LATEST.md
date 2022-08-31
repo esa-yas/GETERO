@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1139
-- when: 2022-08-31T15:21:53Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 1140
+- when: 2022-08-31T15:24:47Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add unit tests for password hashing helpers behind feature flag
-- checksum: 8c4711eca1d4f046ffb26dd82b7ec44e8c23c55ea69a1e341ae9320ec0273e44
+- kind: docs
+- message: Document multi-tenancy isolation rules behind feature flag
+- checksum: 50a6a71fbddb17ba61ee3ca01b8dc8420114b48e6ad0ecf3d46ff551effb1f0e
