@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1148
-- when: 2022-08-31T19:24:52Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 1149
+- when: 2022-08-31T19:43:57Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Clarify local development bootstrap steps
-- checksum: 7376cb71a22ccaed2ae6e0259776d85e462d63b7593452e4cbfd8971c50031cc
+- kind: perf
+- message: perf: Reduce N+1 on team member listing (#2149)
+- checksum: e63a0dfa2b52455701883be99144cb4a7d8ac79c2847714f4f78112ee218565f
