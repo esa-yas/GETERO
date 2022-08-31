@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1130
-- when: 2022-08-31T12:43:15Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 1131
+- when: 2022-08-31T13:03:08Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Reduce N+1 on team member listing
-- checksum: f721f4f44509cd07ec806a397899ec873aae58a0968341bbf00a854c915e3854
+- kind: security
+- message: security: Enforce helmet security headers on API (#2131)
+- checksum: 3283bd1b925592de44b9cad9557f605f46fda4b83abf8d1155daff4d4f681758
