@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1117 / 37897
+Progress: 1118 / 37897
 
-- `2022-08-29T20:36:15Z` — **Priya Nair**: Adjust CI cache keys for node modules
 - `2022-08-29T20:48:55Z` — **Grace Osei**: Add composite index on users.email with better error codes
 - `2022-08-29T20:52:28Z` — **Jonah Blake**: chore: Pin pnpm workspace package versions after incident review
 - `2022-08-30T00:21:47Z` — **Jonah Blake**: Fix unique email constraint across tenants
@@ -44,3 +43,4 @@ Progress: 1117 / 37897
 - `2022-08-30T21:29:38Z` — **Elena Rossi**: Fix JWT expiry skew between api nodes across packages
 - `2022-08-31T00:06:41Z` — **Grace Osei**: security: Sanitize error messages in production mode across packages
 - `2022-08-31T00:56:06Z` — **Grace Osei**: Add login page and auth form validation
+- `2022-08-31T03:06:16Z` — **Noah Okonkwo**: security: Add rate limiting to auth endpoints
