@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1150
-- when: 2022-08-31T19:46:37Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 1151
+- when: 2022-08-31T20:12:42Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: feat
-- message: Add health check endpoints for API for multi-tenant path
-- checksum: 64f745453b33d48f7da9ac9eb1a6664fd11e546bf9c42cc47b79545fc17c543d
+- kind: perf
+- message: perf: Add composite index on users.email
+- checksum: 2cab159cdca491edf727e4e91304020ea341d9b762d9ec850789608fb08f5225
