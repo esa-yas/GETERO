@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1184 / 37897
+Progress: 1185 / 37897
 
-- `2022-08-31T19:13:20Z` — **Marcus Webb**: feat: Add JWT access token issuance
 - `2022-08-31T19:17:25Z` — **Marcus Webb**: feat: Add organization create/list API with better error codes
 - `2022-08-31T19:18:36Z` — **Theo Martin**: Pin pnpm workspace package versions
 - `2022-08-31T19:24:52Z` — **Theo Martin**: docs: Clarify local development bootstrap steps
@@ -44,3 +43,4 @@ Progress: 1184 / 37897
 - `2022-09-01T20:01:11Z` — **Marcus Webb**: Rotate default JWT secrets in examples only
 - `2022-09-01T20:17:21Z` — **Elena Rossi**: refactor: Refactor error response envelope format
 - `2022-09-01T20:20:18Z` — **Marcus Webb**: Add composite index on users.email behind feature flag
+- `2022-09-01T20:28:21Z` — **Hannah Lind**: test: Add RBAC deny-path coverage
