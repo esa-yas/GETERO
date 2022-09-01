@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1180
-- when: 2022-09-01T18:55:00Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 1181
+- when: 2022-09-01T19:29:30Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
 - kind: feat
-- message: Add activity tracking event emitter behind feature flag
-- checksum: 0ddf90c8ff6484ac9ace55336b3ef3721137adbd23fbab6f542e2bd8da3dbfe0
+- message: feat: Add OpenAPI swagger plugin registration across packages
+- checksum: 89d32beefe17cd6510df59427d9f482a5dc514668702002c4e91a7bcb32e796d
