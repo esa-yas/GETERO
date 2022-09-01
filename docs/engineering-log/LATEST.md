@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1167
-- when: 2022-09-01T11:55:18Z
+- commit_index: 1168
+- when: 2022-09-01T12:15:26Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add RBAC middleware for protected routes
-- checksum: 894fb37bcc6ae173d09fbf58fcd4b82a9bfc38d6df11c776ea9ee231dabe5314
+- kind: docs
+- message: docs: Clarify local development bootstrap steps
+- checksum: 98f399021c97c273670e5c951237695748c206196ed6b453576aed43d30cda03
