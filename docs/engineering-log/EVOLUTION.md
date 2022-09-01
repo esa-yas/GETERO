@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1159 / 37897
+Progress: 1160 / 37897
 
-- `2022-08-31T07:25:02Z` — **Marcus Webb**: fix: Fix session refresh race on concurrent tabs with better error codes
 - `2022-08-31T07:48:07Z` — **Sofia Park**: Add auth login happy-path test in API gateway
 - `2022-08-31T08:26:58Z` — **Leo Petrov**: Document multi-tenancy isolation rules (#2122)
 - `2022-08-31T08:36:57Z` — **Jonah Blake**: Add ADR for JWT session strategy behind feature flag
@@ -44,3 +43,4 @@ Progress: 1159 / 37897
 - `2022-09-01T05:49:26Z` — **Elena Rossi**: Add RBAC deny-path coverage
 - `2022-09-01T06:13:34Z` — **Elena Rossi**: feat: Add user authentication registration endpoint across packages
 - `2022-09-01T06:19:06Z` — **Ava Chen**: Add organization create/list API
+- `2022-09-01T06:21:29Z` — **Marcus Webb**: security: Add rate limiting to auth endpoints behind feature flag
