@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1178
-- when: 2022-09-01T16:59:33Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 1179
+- when: 2022-09-01T17:22:55Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor tenant middleware shared helper in API gateway
-- checksum: 768a0886640d8a6c9b88611b8b34335ac2e8f9b89d2d7094206068f106583a2b
+- kind: chore
+- message: Adjust CI cache keys for node modules
+- checksum: 2b69a64a2e961e9bf34c8e3736aded1f2db9c785e8b4f92931b22c9d0f71c9e2
