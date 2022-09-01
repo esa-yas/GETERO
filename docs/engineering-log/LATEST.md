@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1156
-- when: 2022-09-01T04:56:04Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 1157
+- when: 2022-09-01T05:49:26Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Sync .env.example with new auth vars in API gateway
-- checksum: 8c10762986b4779f952e925494e77b47d422158e06c3a91789efff56ea39a92d
+- kind: test
+- message: Add RBAC deny-path coverage
+- checksum: 7c04cb08feaa6010af72273d0701b6345a8cfd85be5baa6ab5f68dd0a24baab4
