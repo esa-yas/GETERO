@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1165
-- when: 2022-09-01T10:01:52Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 1166
+- when: 2022-09-01T10:57:45Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add login page and auth form validation (#2165)
-- checksum: ad25241e67d697005a0da03c9fe3f6a6aa1fd32ea5e0f5ac36a51fabdb160abd
+- kind: refactor
+- message: Simplify organization repository queries for multi-tenant path
+- checksum: ff1f725483ef83ef1d6beed3fca9bddab89d80de1c67b04a1d11d07da405aea9

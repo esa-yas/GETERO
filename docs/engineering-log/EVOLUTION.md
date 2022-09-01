@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1165 / 37897
+Progress: 1166 / 37897
 
-- `2022-08-31T11:22:45Z` — **Amira Hassan**: Pin pnpm workspace package versions
 - `2022-08-31T11:47:21Z` — **Priya Nair**: test: Add organization isolation query tests
 - `2022-08-31T12:02:40Z` — **Hannah Lind**: fix: Fix missing index on audit_logs.created_at
 - `2022-08-31T12:39:03Z` — **Hannah Lind**: Add Next.js app shell and routing for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 1165 / 37897
 - `2022-09-01T07:24:51Z` — **Noah Okonkwo**: fix: Fix organizationId null on first login after incident review
 - `2022-09-01T08:17:25Z` — **Amira Hassan**: fix: Fix prisma client singleton hot-reload leak in API gateway
 - `2022-09-01T10:01:52Z` — **Diego Alvarez**: feat: Add login page and auth form validation (#2165)
+- `2022-09-01T10:57:45Z` — **Priya Nair**: Simplify organization repository queries for multi-tenant path
