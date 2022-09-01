@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1155 / 37897
+Progress: 1156 / 37897
 
-- `2022-08-31T00:06:41Z` — **Grace Osei**: security: Sanitize error messages in production mode across packages
 - `2022-08-31T00:56:06Z` — **Grace Osei**: Add login page and auth form validation
 - `2022-08-31T03:06:16Z` — **Noah Okonkwo**: security: Add rate limiting to auth endpoints
 - `2022-08-31T07:13:30Z` — **Jonah Blake**: feat: Add team membership association table
@@ -44,3 +43,4 @@ Progress: 1155 / 37897
 - `2022-09-01T00:56:44Z` — **Priya Nair**: Clarify local development bootstrap steps (#2153)
 - `2022-09-01T01:46:16Z` — **Kai Nakamura**: Add organization isolation query tests across packages
 - `2022-09-01T03:44:32Z` — **Amira Hassan**: feat: Add audit log table and write helper with better error codes
+- `2022-09-01T04:56:04Z` — **Leo Petrov**: chore: Sync .env.example with new auth vars in API gateway

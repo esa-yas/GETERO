@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1155
-- when: 2022-09-01T03:44:32Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 1156
+- when: 2022-09-01T04:56:04Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add audit log table and write helper with better error codes
-- checksum: f998df6e9f46f0f34489a087b812a4cbdbcfbd197f9e257f43f042e3a5ebb42c
+- kind: chore
+- message: chore: Sync .env.example with new auth vars in API gateway
+- checksum: 8c10762986b4779f952e925494e77b47d422158e06c3a91789efff56ea39a92d
