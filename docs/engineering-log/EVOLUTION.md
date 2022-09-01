@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1176 / 37897
+Progress: 1177 / 37897
 
-- `2022-08-31T15:00:35Z` — **Amira Hassan**: Fix organizationId null on first login for multi-tenant path
 - `2022-08-31T15:20:59Z` — **Kai Nakamura**: Rotate default JWT secrets in examples only (#2138)
 - `2022-08-31T15:21:53Z` — **Sofia Park**: test: Add unit tests for password hashing helpers behind feature flag
 - `2022-08-31T15:24:47Z` — **Hannah Lind**: Document multi-tenancy isolation rules behind feature flag
@@ -44,3 +43,4 @@ Progress: 1176 / 37897
 - `2022-09-01T15:04:21Z` — **Hannah Lind**: feat: Add JWT access token issuance for multi-tenant path
 - `2022-09-01T16:07:57Z` — **Hannah Lind**: feat: Add audit log table and write helper
 - `2022-09-01T16:17:11Z` — **Ava Chen**: Fix organizationId null on first login (#2176)
+- `2022-09-01T16:27:32Z` — **Amira Hassan**: docs: Add ADR for JWT session strategy
