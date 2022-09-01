@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1181
-- when: 2022-09-01T19:29:30Z
+- commit_index: 1182
+- when: 2022-09-01T20:01:11Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add OpenAPI swagger plugin registration across packages
-- checksum: 89d32beefe17cd6510df59427d9f482a5dc514668702002c4e91a7bcb32e796d
+- kind: security
+- message: Rotate default JWT secrets in examples only
+- checksum: 94b733e5721286bb474bea07623aaf3e773e2eb866a12af962fb424c737e57d1
