@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1174
-- when: 2022-09-01T15:04:21Z
+- commit_index: 1175
+- when: 2022-09-01T16:07:57Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add JWT access token issuance for multi-tenant path
-- checksum: df8e59f680225b15ff8ecee432139a4d5c0261c88a472e4678c13388f1b1b793
+- message: feat: Add audit log table and write helper
+- checksum: 7fc00753126143734bbfc078f23ea010f7715043f9911648aa375186209a058d
