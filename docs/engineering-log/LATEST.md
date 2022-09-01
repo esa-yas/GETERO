@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1179
-- when: 2022-09-01T17:22:55Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 1180
+- when: 2022-09-01T18:55:00Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: chore
-- message: Adjust CI cache keys for node modules
-- checksum: 2b69a64a2e961e9bf34c8e3736aded1f2db9c785e8b4f92931b22c9d0f71c9e2
+- kind: feat
+- message: Add activity tracking event emitter behind feature flag
+- checksum: 0ddf90c8ff6484ac9ace55336b3ef3721137adbd23fbab6f542e2bd8da3dbfe0
