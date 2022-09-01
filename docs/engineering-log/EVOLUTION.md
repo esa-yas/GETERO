@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1185 / 37897
+Progress: 1186 / 37897
 
-- `2022-08-31T19:17:25Z` — **Marcus Webb**: feat: Add organization create/list API with better error codes
 - `2022-08-31T19:18:36Z` — **Theo Martin**: Pin pnpm workspace package versions
 - `2022-08-31T19:24:52Z` — **Theo Martin**: docs: Clarify local development bootstrap steps
 - `2022-08-31T19:43:57Z` — **Kai Nakamura**: perf: Reduce N+1 on team member listing (#2149)
@@ -44,3 +43,4 @@ Progress: 1185 / 37897
 - `2022-09-01T20:17:21Z` — **Elena Rossi**: refactor: Refactor error response envelope format
 - `2022-09-01T20:20:18Z` — **Marcus Webb**: Add composite index on users.email behind feature flag
 - `2022-09-01T20:28:21Z` — **Hannah Lind**: test: Add RBAC deny-path coverage
+- `2022-09-01T20:59:28Z` — **Elena Rossi**: security: Enforce helmet security headers on API
