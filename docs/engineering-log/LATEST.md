@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1162
-- when: 2022-09-01T07:14:45Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 1163
+- when: 2022-09-01T07:24:51Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Simplify organization repository queries
-- checksum: e589a1c92bfebec2dbddd6b56f195f5599b039e2947877b5a007409fe3802859
+- kind: fix
+- message: fix: Fix organizationId null on first login after incident review
+- checksum: 492ce6e40c44df4d8db43beab12dd9241a2bc17bdec136fbb416b36e17869db6
