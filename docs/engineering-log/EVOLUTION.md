@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1163 / 37897
+Progress: 1164 / 37897
 
-- `2022-08-31T08:52:43Z` — **Sofia Park**: feat: Add department model and CRUD routes
 - `2022-08-31T10:43:21Z` — **Grace Osei**: Refactor error response envelope format across packages
 - `2022-08-31T11:22:45Z` — **Amira Hassan**: Pin pnpm workspace package versions
 - `2022-08-31T11:47:21Z` — **Priya Nair**: test: Add organization isolation query tests
@@ -44,3 +43,4 @@ Progress: 1163 / 37897
 - `2022-09-01T07:05:59Z` — **Theo Martin**: perf: Reduce N+1 on team member listing
 - `2022-09-01T07:14:45Z` — **Theo Martin**: refactor: Simplify organization repository queries
 - `2022-09-01T07:24:51Z` — **Noah Okonkwo**: fix: Fix organizationId null on first login after incident review
+- `2022-09-01T08:17:25Z` — **Amira Hassan**: fix: Fix prisma client singleton hot-reload leak in API gateway

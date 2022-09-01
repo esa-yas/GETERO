@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1163
-- when: 2022-09-01T07:24:51Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 1164
+- when: 2022-09-01T08:17:25Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
 - kind: fix
-- message: fix: Fix organizationId null on first login after incident review
-- checksum: 492ce6e40c44df4d8db43beab12dd9241a2bc17bdec136fbb416b36e17869db6
+- message: fix: Fix prisma client singleton hot-reload leak in API gateway
+- checksum: 101aec9f1e0b43e80a65df1c700fb5c3aff7c7090250b99629f336050dcd8fc7
