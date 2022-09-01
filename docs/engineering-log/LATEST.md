@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1168
-- when: 2022-09-01T12:15:26Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 1169
+- when: 2022-09-01T12:45:32Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Clarify local development bootstrap steps
-- checksum: 98f399021c97c273670e5c951237695748c206196ed6b453576aed43d30cda03
+- kind: chore
+- message: chore: Adjust CI cache keys for node modules (#2169)
+- checksum: 52d7527ae43291daa8d030197f1136000b3c2aafb5664aab199f526a3ce6b46b
