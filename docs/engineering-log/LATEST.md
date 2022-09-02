@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1210
-- when: 2022-09-02T15:03:40Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 1211
+- when: 2022-09-02T15:12:50Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add monorepo workspace bootstrap after incident review
-- checksum: 857cdf79989e232c2ecd76c6490a7eadfcae7c9daed3cb75347b0d5d0d61c663
+- kind: refactor
+- message: Refactor tenant middleware shared helper
+- checksum: 25dd805ffa49a1bbd259eaab3a44e90831e7bcb67108a53f254f4eb6ee8b550f
