@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1203
-- when: 2022-09-02T12:24:53Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 1204
+- when: 2022-09-02T13:14:35Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor auth service into modular handlers (#2203)
-- checksum: ea8dd337114d3ea8985609974573aec3360c186fe37102b6820e19eecf2a518c
+- kind: feat
+- message: Add monorepo workspace bootstrap
+- checksum: 263a00f93832073d4eb3b839a6f233d618df6f83862ec5c36a71a11b69330945
