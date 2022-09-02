@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1211
-- when: 2022-09-02T15:12:50Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 1212
+- when: 2022-09-02T16:11:55Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor tenant middleware shared helper
-- checksum: 25dd805ffa49a1bbd259eaab3a44e90831e7bcb67108a53f254f4eb6ee8b550f
+- kind: chore
+- message: chore: Adjust CI cache keys for node modules in API gateway
+- checksum: a23f2144e0a1f12147f96648895c8355bee31ea37b2f031adb60ab028871eb2a
