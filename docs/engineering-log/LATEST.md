@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1212
-- when: 2022-09-02T16:11:55Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 1213
+- when: 2022-09-02T17:16:02Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Adjust CI cache keys for node modules in API gateway
-- checksum: a23f2144e0a1f12147f96648895c8355bee31ea37b2f031adb60ab028871eb2a
+- kind: fix
+- message: fix: Fix department soft-delete filtering in API gateway
+- checksum: 70c11c0090583bb115551de8a876961e90487e8adfcab2132339f8e9b8582bd7

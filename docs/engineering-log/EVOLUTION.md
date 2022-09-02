@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1212 / 37897
+Progress: 1213 / 37897
 
-- `2022-09-01T14:51:59Z` — **Amira Hassan**: feat: Add structured logging with request ids
 - `2022-09-01T15:04:21Z` — **Hannah Lind**: feat: Add JWT access token issuance for multi-tenant path
 - `2022-09-01T16:07:57Z` — **Hannah Lind**: feat: Add audit log table and write helper
 - `2022-09-01T16:17:11Z` — **Ava Chen**: Fix organizationId null on first login (#2176)
@@ -44,3 +43,4 @@ Progress: 1212 / 37897
 - `2022-09-02T15:03:40Z` — **Elena Rossi**: feat: Add monorepo workspace bootstrap after incident review
 - `2022-09-02T15:12:50Z` — **Sofia Park**: Refactor tenant middleware shared helper
 - `2022-09-02T16:11:55Z` — **Riley Brooks**: chore: Adjust CI cache keys for node modules in API gateway
+- `2022-09-02T17:16:02Z` — **Priya Nair**: fix: Fix department soft-delete filtering in API gateway
