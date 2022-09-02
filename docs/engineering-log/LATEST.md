@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1216
-- when: 2022-09-02T19:25:01Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 1217
+- when: 2022-09-02T19:55:06Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add unit tests for password hashing helpers
-- checksum: c223917bdb868823ca21343d9be46c6cb5d378a73398bed9c40755e69dd692a9
+- kind: feat
+- message: Add user authentication registration endpoint
+- checksum: fead695075544f15e9dc69499cf549a187a5ed8e2fdfbbfe7e12961f7b0e30bf
