@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1207
-- when: 2022-09-02T14:31:49Z
+- commit_index: 1208
+- when: 2022-09-02T14:46:39Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: test
-- message: Add RBAC deny-path coverage across packages
-- checksum: 873486e0a7d61907d8188cdbb3fc362ec8f16375ce0b38a2fc426ab9502a9155
+- kind: security
+- message: Enforce helmet security headers on API (#2208)
+- checksum: df59d5902fa07702d708a94f96947e00baeb329ab2a47319a6965ca458c72d09
