@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1204
-- when: 2022-09-02T13:14:35Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 1205
+- when: 2022-09-02T13:22:08Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
 - kind: feat
-- message: Add monorepo workspace bootstrap
-- checksum: 263a00f93832073d4eb3b839a6f233d618df6f83862ec5c36a71a11b69330945
+- message: feat: Add refresh token rotation scaffold
+- checksum: 869fb9ef6eb6e5d809b6f2f18b33f11cc764832beef573efb7d0cb16b058e381
