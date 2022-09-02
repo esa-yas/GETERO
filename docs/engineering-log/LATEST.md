@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1218
-- when: 2022-09-02T20:01:03Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 1219
+- when: 2022-09-02T20:18:57Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: feat
-- message: Add OpenAPI swagger plugin registration across packages
-- checksum: 04f60cf60c1d41201f67d759d0f2ab90212a234c941bc99fb89de29573683ea5
+- kind: docs
+- message: docs: Document multi-tenancy isolation rules in API gateway
+- checksum: 3eb610f238f9e0c0cc2e1967ce8a45bf41977c07aa2dae6ce1b73f6076d760dd
