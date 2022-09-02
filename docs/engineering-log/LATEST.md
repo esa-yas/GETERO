@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1205
-- when: 2022-09-02T13:22:08Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 1206
+- when: 2022-09-02T13:39:31Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add refresh token rotation scaffold
-- checksum: 869fb9ef6eb6e5d809b6f2f18b33f11cc764832beef573efb7d0cb16b058e381
+- kind: docs
+- message: Add ADR for JWT session strategy
+- checksum: 6d6ef21df34f2f5537befb142177317acfbe2510408479522af2096adfc976b5

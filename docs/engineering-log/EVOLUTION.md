@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1205 / 37897
+Progress: 1206 / 37897
 
-- `2022-09-01T10:57:45Z` — **Priya Nair**: Simplify organization repository queries for multi-tenant path
 - `2022-09-01T11:55:18Z` — **Ava Chen**: feat: Add RBAC middleware for protected routes
 - `2022-09-01T12:15:26Z` — **Ava Chen**: docs: Clarify local development bootstrap steps
 - `2022-09-01T12:45:32Z` — **Diego Alvarez**: chore: Adjust CI cache keys for node modules (#2169)
@@ -44,3 +43,4 @@ Progress: 1205 / 37897
 - `2022-09-02T12:24:53Z` — **Priya Nair**: Refactor auth service into modular handlers (#2203)
 - `2022-09-02T13:14:35Z` — **Elena Rossi**: Add monorepo workspace bootstrap
 - `2022-09-02T13:22:08Z` — **Riley Brooks**: feat: Add refresh token rotation scaffold
+- `2022-09-02T13:39:31Z` — **Grace Osei**: Add ADR for JWT session strategy
