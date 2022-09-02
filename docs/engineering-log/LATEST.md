@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1194
-- when: 2022-09-02T07:25:11Z
+- commit_index: 1195
+- when: 2022-09-02T07:29:09Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Reduce N+1 on team member listing behind feature flag
-- checksum: 9b9405b66c999bf32515c148804eed8035964b29971d7bf0809753a90f74fad5
+- kind: fix
+- message: fix: Fix password hash comparison timing leak path
+- checksum: f557cd468a7268e13a86a6b6bd1dd0fba68f7b35b0f0e2b4f0072f4304d45f05
