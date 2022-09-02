@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1219
-- when: 2022-09-02T20:18:57Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 1220
+- when: 2022-09-02T20:27:10Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Document multi-tenancy isolation rules in API gateway
-- checksum: 3eb610f238f9e0c0cc2e1967ce8a45bf41977c07aa2dae6ce1b73f6076d760dd
+- kind: fix
+- message: fix: Fix invite token expiry timezone bug (#2220)
+- checksum: a091e64a35fd12b442a5a96225e8677708cd3eae5727face9b1445e809a037a3
