@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1190
-- when: 2022-09-02T02:11:48Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 1191
+- when: 2022-09-02T02:23:22Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: perf
-- message: Add composite index on users.email across packages
-- checksum: ecfcf0b8871fa129ede0e9a2ab79c981a9dd27e2cc41780ef45245e698552d53
+- kind: feat
+- message: Add audit log table and write helper
+- checksum: a6897e6198ba72e1d657af16826c8197a3e44d86007ab1e69988f47c22783d52
