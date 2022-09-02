@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1221
-- when: 2022-09-02T20:30:42Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 1222
+- when: 2022-09-02T20:44:14Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: security
-- message: security: Harden password policy validation
-- checksum: 39380bf0a7f2f5252dfb210989a734bf16d7e5302d7bc1f2aeb2f998b1fea140
+- kind: fix
+- message: Fix department soft-delete filtering with better error codes
+- checksum: b754e86f3cf4aa4f3e205806d210dc54e59db1d35521bfa855000b69fab79683
