@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1191
-- when: 2022-09-02T02:23:22Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 1192
+- when: 2022-09-02T05:12:01Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
 - kind: feat
-- message: Add audit log table and write helper
-- checksum: a6897e6198ba72e1d657af16826c8197a3e44d86007ab1e69988f47c22783d52
+- message: feat: Add department model and CRUD routes with better error codes
+- checksum: edd8237debaa3128a7eabd453cfbce2c77875045ccf9754ccf655f5f5369ca50
