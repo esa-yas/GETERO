@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1202
-- when: 2022-09-02T11:13:58Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 1203
+- when: 2022-09-02T12:24:53Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix missing index on audit_logs.created_at
-- checksum: ac88d04e209a89dabaeabf5f14414ae1c9f8a21ac5d4ab789ff3bbd3baa86b48
+- kind: refactor
+- message: Refactor auth service into modular handlers (#2203)
+- checksum: ea8dd337114d3ea8985609974573aec3360c186fe37102b6820e19eecf2a518c
