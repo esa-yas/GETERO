@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1222 / 37897
+Progress: 1223 / 37897
 
-- `2022-09-01T20:17:21Z` — **Elena Rossi**: refactor: Refactor error response envelope format
 - `2022-09-01T20:20:18Z` — **Marcus Webb**: Add composite index on users.email behind feature flag
 - `2022-09-01T20:28:21Z` — **Hannah Lind**: test: Add RBAC deny-path coverage
 - `2022-09-01T20:59:28Z` — **Elena Rossi**: security: Enforce helmet security headers on API
@@ -44,3 +43,4 @@ Progress: 1222 / 37897
 - `2022-09-02T20:27:10Z` — **Kai Nakamura**: fix: Fix invite token expiry timezone bug (#2220)
 - `2022-09-02T20:30:42Z` — **Jonah Blake**: security: Harden password policy validation
 - `2022-09-02T20:44:14Z` — **Priya Nair**: Fix department soft-delete filtering with better error codes
+- `2022-09-02T20:59:33Z` — **Diego Alvarez**: Add composite index on users.email

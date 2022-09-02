@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1222
-- when: 2022-09-02T20:44:14Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 1223
+- when: 2022-09-02T20:59:33Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix department soft-delete filtering with better error codes
-- checksum: b754e86f3cf4aa4f3e205806d210dc54e59db1d35521bfa855000b69fab79683
+- kind: perf
+- message: Add composite index on users.email
+- checksum: 2bc503ab2ffb483807887c86d1da8f10f2012ca3d66dc77f134f466fbb859f7d
