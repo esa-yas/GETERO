@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1198
-- when: 2022-09-02T08:57:45Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 1199
+- when: 2022-09-02T09:51:20Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
 - kind: chore
-- message: chore: Pin pnpm workspace package versions
-- checksum: 0a4606b29382db22318d1d915978bd754afd819791a8f207614a1d7e3b636a30
+- message: chore: Add prettier and editorconfig defaults with better error codes
+- checksum: 0f56814b48b9bb1bd4d0b73e6b27fdf2b6a5211165a3463da49bbe9c5a46afa5
