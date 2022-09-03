@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1228
-- when: 2022-09-03T08:23:37Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 1229
+- when: 2022-09-03T08:44:37Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: test
-- message: Add auth login happy-path test
-- checksum: f144177696d28d04f44fb81e7ada86db5053fedc850dc49f190cac92630ae359
+- kind: feat
+- message: feat: Add tenant context resolver from JWT claims behind feature flag
+- checksum: 7b14df42b0fefeb23b5fc6a4d6ce9084d8d146a155b817710d92275ac2132d48
