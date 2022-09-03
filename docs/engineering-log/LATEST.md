@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1233
-- when: 2022-09-03T12:10:51Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 1234
+- when: 2022-09-03T12:18:56Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix prisma client singleton hot-reload leak (#2233)
-- checksum: ae80ea814155f109fea766bb60906102a9943ba4e893da88a469b1cf233d7c7b
+- kind: feat
+- message: Add audit log table and write helper for multi-tenant path
+- checksum: d4ca0e555ec451cbb3db6ac01ed67e20484c4950e431b5ba3c4bd742087d46ec
