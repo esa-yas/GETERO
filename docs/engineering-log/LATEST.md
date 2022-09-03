@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1234
-- when: 2022-09-03T12:18:56Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 1235
+- when: 2022-09-03T14:23:04Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: feat
-- message: Add audit log table and write helper for multi-tenant path
-- checksum: d4ca0e555ec451cbb3db6ac01ed67e20484c4950e431b5ba3c4bd742087d46ec
+- kind: chore
+- message: Pin pnpm workspace package versions after incident review
+- checksum: 0d500899bfa7e3da790a4c9a4cd973b06db08a7436c0a5cd4f3c00cca57bc8b7
