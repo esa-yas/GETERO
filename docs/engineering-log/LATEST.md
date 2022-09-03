@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1237
-- when: 2022-09-03T16:08:24Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 1238
+- when: 2022-09-03T16:14:37Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: feat
-- message: Add activity tracking event emitter behind feature flag
-- checksum: d98da3acc633bb7726111c3e687754fd792a00d15c0292bb44fb5ee5d5adec49
+- kind: perf
+- message: Add composite index on users.email
+- checksum: 2c42f9278c89f395fc6e94886b602e9eee86b30a37b0493cdcb638fed04e3091
