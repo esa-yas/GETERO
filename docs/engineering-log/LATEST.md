@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1226
-- when: 2022-09-03T07:30:00Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 1227
+- when: 2022-09-03T07:55:39Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: feat
-- message: Add tenant context resolver from JWT claims
-- checksum: bc5794d0b9fda18226313f8ebe1c6cda1711464c5c54fc08188053a7c7557fd2
+- kind: test
+- message: Add auth login happy-path test in API gateway
+- checksum: e631095d0a7b7177703ef7f744fc965d30d39495aa31735220ab6a8201a161d2
