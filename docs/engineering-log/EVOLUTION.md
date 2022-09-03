@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1229 / 37897
+Progress: 1230 / 37897
 
-- `2022-09-02T02:11:48Z` — **Amira Hassan**: Add composite index on users.email across packages
 - `2022-09-02T02:23:22Z` — **Priya Nair**: Add audit log table and write helper
 - `2022-09-02T05:12:01Z` — **Riley Brooks**: feat: Add department model and CRUD routes with better error codes
 - `2022-09-02T07:20:28Z` — **Elena Rossi**: feat: Add refresh token rotation scaffold
@@ -44,3 +43,4 @@ Progress: 1229 / 37897
 - `2022-09-03T07:55:39Z` — **Kai Nakamura**: Add auth login happy-path test in API gateway
 - `2022-09-03T08:23:37Z` — **Noah Okonkwo**: Add auth login happy-path test
 - `2022-09-03T08:44:37Z` — **Grace Osei**: feat: Add tenant context resolver from JWT claims behind feature flag
+- `2022-09-03T09:52:03Z` — **Diego Alvarez**: fix: Fix invite token expiry timezone bug (#2230)
