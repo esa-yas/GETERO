@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1224
-- when: 2022-09-02T23:28:25Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 1225
+- when: 2022-09-03T01:38:55Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: docs
-- message: Document multi-tenancy isolation rules (#2224)
-- checksum: d25417639811352123fd035795e578e53e34f74153f7e8582de964c4e2e87ab8
+- kind: fix
+- message: Fix password hash comparison timing leak path (#2225)
+- checksum: 9895436b43fc0a99f66fa81017c293319431a8db49f5c8b81a84d59d6baf208f

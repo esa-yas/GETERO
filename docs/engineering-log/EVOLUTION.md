@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1224 / 37897
+Progress: 1225 / 37897
 
-- `2022-09-01T20:28:21Z` — **Hannah Lind**: test: Add RBAC deny-path coverage
 - `2022-09-01T20:59:28Z` — **Elena Rossi**: security: Enforce helmet security headers on API
 - `2022-09-01T23:50:04Z` — **Elena Rossi**: Add ADR for JWT session strategy after incident review
 - `2022-09-02T01:14:38Z` — **Priya Nair**: perf: Add composite index on users.email with better error codes
@@ -44,3 +43,4 @@ Progress: 1224 / 37897
 - `2022-09-02T20:44:14Z` — **Priya Nair**: Fix department soft-delete filtering with better error codes
 - `2022-09-02T20:59:33Z` — **Diego Alvarez**: Add composite index on users.email
 - `2022-09-02T23:28:25Z` — **Diego Alvarez**: Document multi-tenancy isolation rules (#2224)
+- `2022-09-03T01:38:55Z` — **Marcus Webb**: Fix password hash comparison timing leak path (#2225)
