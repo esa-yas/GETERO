@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1241
-- when: 2022-09-04T06:43:58Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 1242
+- when: 2022-09-04T07:16:05Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: refactor
-- message: Simplify organization repository queries (#2241)
-- checksum: 0b387d44c0d1dcf187d8f50f8ca72669048503b7c86fbdb403824f0894635693
+- kind: fix
+- message: Fix password hash comparison timing leak path across packages
+- checksum: 7222dc03caf05e257e051326f81a97c3a277e36d8811edc172de94550fb411ee
