@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1245
-- when: 2022-09-04T10:39:30Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 1246
+- when: 2022-09-04T12:36:07Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add tenant context resolver from JWT claims for multi-tenant path
-- checksum: b0905dbbd9a67f00d2f6af74d075d58f08cc048cf6e557010c3759f3b5aee65f
+- message: Add RBAC middleware for protected routes
+- checksum: e028c7e012d99a063cfaa988fa4e93fbe8b5c428e0656402cb7de043fd8798bf
