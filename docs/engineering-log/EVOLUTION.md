@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1244 / 37897
+Progress: 1245 / 37897
 
-- `2022-09-02T13:22:08Z` — **Riley Brooks**: feat: Add refresh token rotation scaffold
 - `2022-09-02T13:39:31Z` — **Grace Osei**: Add ADR for JWT session strategy
 - `2022-09-02T14:31:49Z` — **Leo Petrov**: Add RBAC deny-path coverage across packages
 - `2022-09-02T14:46:39Z` — **Leo Petrov**: Enforce helmet security headers on API (#2208)
@@ -44,3 +43,4 @@ Progress: 1244 / 37897
 - `2022-09-04T07:16:05Z` — **Hannah Lind**: Fix password hash comparison timing leak path across packages
 - `2022-09-04T07:29:29Z` — **Theo Martin**: test: Add organization isolation query tests
 - `2022-09-04T09:54:20Z` — **Kai Nakamura**: Add organization create/list API with better error codes
+- `2022-09-04T10:39:30Z` — **Elena Rossi**: feat: Add tenant context resolver from JWT claims for multi-tenant path

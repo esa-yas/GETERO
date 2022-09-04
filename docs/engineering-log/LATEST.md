@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1244
-- when: 2022-09-04T09:54:20Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 1245
+- when: 2022-09-04T10:39:30Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
 - kind: feat
-- message: Add organization create/list API with better error codes
-- checksum: 7bb8c0f7e50b908419f7dff353df5e5f2dbab1cf8f673d4203f18739f99d79bb
+- message: feat: Add tenant context resolver from JWT claims for multi-tenant path
+- checksum: b0905dbbd9a67f00d2f6af74d075d58f08cc048cf6e557010c3759f3b5aee65f
