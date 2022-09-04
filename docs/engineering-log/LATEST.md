@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1247
-- when: 2022-09-04T14:39:17Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 1248
+- when: 2022-09-04T15:49:06Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add organization create/list API behind feature flag
-- checksum: 28105079238d900b5b1e62b05132b69990a88f1ae2561c442d326c403d6aade1
+- kind: perf
+- message: Optimize organization membership lookup
+- checksum: a0ef2b8f0c96357f3449279ad0bc2b161f9679846e344099f2551ada96506d0a
