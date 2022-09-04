@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1240
-- when: 2022-09-03T18:23:58Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 1241
+- when: 2022-09-04T06:43:58Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: feat
-- message: Add RBAC middleware for protected routes for multi-tenant path
-- checksum: ff1230d6e0d90e83bfae12bb3058f1c6101c669244caf96aba78ffd44d440aa6
+- kind: refactor
+- message: Simplify organization repository queries (#2241)
+- checksum: 0b387d44c0d1dcf187d8f50f8ca72669048503b7c86fbdb403824f0894635693
