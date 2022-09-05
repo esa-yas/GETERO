@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1263 / 37897
+Progress: 1264 / 37897
 
-- `2022-09-02T23:28:25Z` — **Diego Alvarez**: Document multi-tenancy isolation rules (#2224)
 - `2022-09-03T01:38:55Z` — **Marcus Webb**: Fix password hash comparison timing leak path (#2225)
 - `2022-09-03T07:30:00Z` — **Marcus Webb**: Add tenant context resolver from JWT claims
 - `2022-09-03T07:55:39Z` — **Kai Nakamura**: Add auth login happy-path test in API gateway
@@ -44,3 +43,4 @@ Progress: 1263 / 37897
 - `2022-09-05T11:16:29Z` — **Sofia Park**: Pin pnpm workspace package versions across packages
 - `2022-09-05T11:35:32Z` — **Amira Hassan**: chore: Add prettier and editorconfig defaults
 - `2022-09-05T12:47:27Z` — **Riley Brooks**: Add OpenAPI swagger plugin registration
+- `2022-09-05T13:05:34Z` — **Riley Brooks**: perf: Add composite index on users.email behind feature flag
