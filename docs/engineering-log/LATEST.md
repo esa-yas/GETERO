@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1272
-- when: 2022-09-05T16:31:12Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 1273
+- when: 2022-09-05T17:10:48Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: test
-- message: Add auth login happy-path test
-- checksum: 4959d57d16228e54f953bcf0c455e2a227c6afb9f0b3cf0ec31023407ec8672e
+- kind: fix
+- message: Fix prisma client singleton hot-reload leak behind feature flag
+- checksum: fc15bf7a87912d7f8eb415fb9a1e4307fdf7af5818cb4165225ce24a0bec6cc1

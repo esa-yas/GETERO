@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1272 / 37897
+Progress: 1273 / 37897
 
-- `2022-09-03T12:10:51Z` — **Kai Nakamura**: fix: Fix prisma client singleton hot-reload leak (#2233)
 - `2022-09-03T12:18:56Z` — **Theo Martin**: Add audit log table and write helper for multi-tenant path
 - `2022-09-03T14:23:04Z` — **Amira Hassan**: Pin pnpm workspace package versions after incident review
 - `2022-09-03T15:41:02Z` — **Diego Alvarez**: fix: Fix CORS credentials for local web origin
@@ -44,3 +43,4 @@ Progress: 1272 / 37897
 - `2022-09-05T15:27:39Z` — **Hannah Lind**: Add JWT access token issuance (#2270)
 - `2022-09-05T15:52:00Z` — **Sofia Park**: Add unit tests for password hashing helpers
 - `2022-09-05T16:31:12Z` — **Noah Okonkwo**: Add auth login happy-path test
+- `2022-09-05T17:10:48Z` — **Kai Nakamura**: Fix prisma client singleton hot-reload leak behind feature flag
