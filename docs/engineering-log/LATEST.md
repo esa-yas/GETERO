@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1253
-- when: 2022-09-05T05:11:48Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 1254
+- when: 2022-09-05T07:01:04Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: security
-- message: Add rate limiting to auth endpoints in API gateway
-- checksum: 3e9adc3011f10add2548ce1d5f7f25dd2e3015b97cf91ac8b3149c90fc18411d
+- kind: refactor
+- message: refactor: Refactor auth service into modular handlers with better error codes
+- checksum: e2a1119512b44de1dbab890e0117b00237209c1c4c3ddd328e78ebd8d6a0d453
