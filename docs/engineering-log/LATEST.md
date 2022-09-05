@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1259
-- when: 2022-09-05T10:40:52Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 1260
+- when: 2022-09-05T10:55:36Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: feat
-- message: Add organization create/list API for multi-tenant path
-- checksum: 936e090d3dbcdb5aa0ef393e75cf12bff47b7ce712136bea95e1bcc5ce3cfdf8
+- kind: refactor
+- message: Refactor error response envelope format
+- checksum: 56141a1aeae0f09f8db33352743d6b120c829f14be97edf2abe1ac29738f9f34
