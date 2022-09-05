@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1278
-- when: 2022-09-05T18:53:45Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 1279
+- when: 2022-09-05T18:56:43Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
 - kind: test
-- message: test: Add integration test for health endpoints across packages
-- checksum: 96cefdc8f14b0c88f3ea4481de9d938c8d5f60576e21ae3d8542d9a7d402d397
+- message: Add integration test for health endpoints with better error codes
+- checksum: e37759a911b7718b5c5702628dfd878c9db8c32f81dd7a2d0b222a873b0fd064
