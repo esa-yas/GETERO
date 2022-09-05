@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1283
-- when: 2022-09-05T20:20:43Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 1284
+- when: 2022-09-05T20:32:40Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add activity tracking event emitter with better error codes
-- checksum: 1936e31044e772a70a916570925885387b396da30df73db483ec6deb46cebaa0
+- kind: fix
+- message: fix: Fix session refresh race on concurrent tabs for multi-tenant path
+- checksum: d94744faa9a1e352146de186220e89eea8163c42fae7f90df5bb19baf59f0a0d
