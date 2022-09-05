@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1264
-- when: 2022-09-05T13:05:34Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 1265
+- when: 2022-09-05T13:20:39Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Add composite index on users.email behind feature flag
-- checksum: 1da2552c31baf671791af3eb79104fc51173c42adb4c59eada4c2bd5c5b31ce7
+- kind: feat
+- message: Add structured logging with request ids across packages
+- checksum: 50d14142419e1db2a5d0a68ac07317c21e56c2a934c62a8b121e00c623113a6d
