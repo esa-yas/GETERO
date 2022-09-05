@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1257 / 37897
+Progress: 1258 / 37897
 
-- `2022-09-02T20:01:03Z` — **Riley Brooks**: Add OpenAPI swagger plugin registration across packages
 - `2022-09-02T20:18:57Z` — **Priya Nair**: docs: Document multi-tenancy isolation rules in API gateway
 - `2022-09-02T20:27:10Z` — **Kai Nakamura**: fix: Fix invite token expiry timezone bug (#2220)
 - `2022-09-02T20:30:42Z` — **Jonah Blake**: security: Harden password policy validation
@@ -44,3 +43,4 @@ Progress: 1257 / 37897
 - `2022-09-05T09:04:02Z` — **Riley Brooks**: security: Rotate default JWT secrets in examples only
 - `2022-09-05T09:37:09Z` — **Amira Hassan**: feat: Add role and permission seed data behind feature flag
 - `2022-09-05T10:12:17Z` — **Noah Okonkwo**: Add ADR for JWT session strategy with better error codes
+- `2022-09-05T10:24:41Z` — **Kai Nakamura**: docs: Update contributing guidelines for API modules
