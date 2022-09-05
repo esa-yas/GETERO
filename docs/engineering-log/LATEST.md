@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1276
-- when: 2022-09-05T18:04:06Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 1277
+- when: 2022-09-05T18:13:10Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add auth login happy-path test for multi-tenant path
-- checksum: 720db6a10d1776261b452d9c12a8a89a5a5bfa18839ff2c9b058a413baf834df
+- kind: chore
+- message: chore: Sync .env.example with new auth vars behind feature flag
+- checksum: 3a82241e182b108cf64a9c65a8cc92a9b3e105b6cc67a925c58f5e06e7229d79
