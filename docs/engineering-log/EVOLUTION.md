@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1286 / 37897
+Progress: 1287 / 37897
 
-- `2022-09-04T14:39:17Z` — **Priya Nair**: feat: Add organization create/list API behind feature flag
 - `2022-09-04T15:49:06Z` — **Riley Brooks**: Optimize organization membership lookup
 - `2022-09-04T18:49:18Z` — **Leo Petrov**: security: Rotate default JWT secrets in examples only with better error codes
 - `2022-09-05T01:19:15Z` — **Ava Chen**: Cache permission sets in request context after incident review
@@ -44,3 +43,4 @@ Progress: 1286 / 37897
 - `2022-09-05T20:32:40Z` — **Marcus Webb**: fix: Fix session refresh race on concurrent tabs for multi-tenant path
 - `2022-09-05T20:42:36Z` — **Jonah Blake**: feat: Add PostgreSQL docker compose service behind feature flag
 - `2022-09-05T22:26:02Z` — **Sofia Park**: feat: Add organization create/list API in API gateway
+- `2022-09-05T23:20:57Z` — **Riley Brooks**: Cache permission sets in request context

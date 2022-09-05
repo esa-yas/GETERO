@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1286
-- when: 2022-09-05T22:26:02Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 1287
+- when: 2022-09-05T23:20:57Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add organization create/list API in API gateway
-- checksum: 5af73e00702f5bb0fe6f05fa85cd3e21171f1b59222329b7a6e194d133e41d0d
+- kind: perf
+- message: Cache permission sets in request context
+- checksum: edf7f10acfe1c185502e6de0815b8fd263d88d3a865dbc4e870793fa92abcddf
