@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1274
-- when: 2022-09-05T17:16:14Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 1275
+- when: 2022-09-05T17:56:44Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Document architecture decision for monorepo for multi-tenant path
-- checksum: f67a005dc57c7a54c55a1745fc02a8db376e135934807fd63a83de82195cf8b5
+- kind: security
+- message: security: Harden password policy validation
+- checksum: e13b4b04e7770a93f6e058c6410d593ac1941deaf27accd3394fde2edd1fa125
