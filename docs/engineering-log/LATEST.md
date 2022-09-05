@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1275
-- when: 2022-09-05T17:56:44Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 1276
+- when: 2022-09-05T18:04:06Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: security
-- message: security: Harden password policy validation
-- checksum: e13b4b04e7770a93f6e058c6410d593ac1941deaf27accd3394fde2edd1fa125
+- kind: test
+- message: test: Add auth login happy-path test for multi-tenant path
+- checksum: 720db6a10d1776261b452d9c12a8a89a5a5bfa18839ff2c9b058a413baf834df
