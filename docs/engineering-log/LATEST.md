@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1280
-- when: 2022-09-05T19:14:00Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 1281
+- when: 2022-09-05T19:16:57Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Document architecture decision for monorepo behind feature flag
-- checksum: 6bb65015e692c68d1a9da40bae928e358981c950a5c431b4a4222aa6d72fb8d1
+- kind: refactor
+- message: refactor: Refactor tenant middleware shared helper after incident review
+- checksum: 1adabf31ab33284624372abbc71ba47838751fdc6e40753f48335597a47e88d4
