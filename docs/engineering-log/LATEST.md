@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1269
-- when: 2022-09-05T15:00:55Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 1270
+- when: 2022-09-05T15:27:39Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor tenant middleware shared helper in API gateway
-- checksum: c7d444f63a3ef63b03db235acff798ba2331f0e8bfbdd50b012f5861dea29fc6
+- kind: feat
+- message: Add JWT access token issuance (#2270)
+- checksum: d1693bdbbb302a62ee486eba937114db7c437cff5fcd21b551ebe8dd7d381ce1
