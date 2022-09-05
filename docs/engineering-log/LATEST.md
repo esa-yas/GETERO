@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1270
-- when: 2022-09-05T15:27:39Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 1271
+- when: 2022-09-05T15:52:00Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: feat
-- message: Add JWT access token issuance (#2270)
-- checksum: d1693bdbbb302a62ee486eba937114db7c437cff5fcd21b551ebe8dd7d381ce1
+- kind: test
+- message: Add unit tests for password hashing helpers
+- checksum: 02019163d42f9fb25191632445d433a04d927bd3a199802149c2a466738ffee0
