@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1252
-- when: 2022-09-05T04:45:00Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 1253
+- when: 2022-09-05T05:11:48Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor tenant middleware shared helper in API gateway
-- checksum: 51301b3185bb5746924939bd5d30b49ded9ae0b5ff5d3883345f353a44e29a3a
+- kind: security
+- message: Add rate limiting to auth endpoints in API gateway
+- checksum: 3e9adc3011f10add2548ce1d5f7f25dd2e3015b97cf91ac8b3149c90fc18411d

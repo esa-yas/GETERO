@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1252 / 37897
+Progress: 1253 / 37897
 
-- `2022-09-02T17:16:02Z` — **Priya Nair**: fix: Fix department soft-delete filtering in API gateway
 - `2022-09-02T18:27:12Z` — **Grace Osei**: Refactor auth service into modular handlers after incident review
 - `2022-09-02T18:42:35Z` — **Amira Hassan**: feat: Add organization create/list API in API gateway
 - `2022-09-02T19:25:01Z` — **Sofia Park**: test: Add unit tests for password hashing helpers
@@ -44,3 +43,4 @@ Progress: 1252 / 37897
 - `2022-09-05T01:19:15Z` — **Ava Chen**: Cache permission sets in request context after incident review
 - `2022-09-05T03:25:08Z` — **Sofia Park**: chore: Upgrade TypeScript toolchain with better error codes
 - `2022-09-05T04:45:00Z` — **Kai Nakamura**: Refactor tenant middleware shared helper in API gateway
+- `2022-09-05T05:11:48Z` — **Elena Rossi**: Add rate limiting to auth endpoints in API gateway
