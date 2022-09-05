@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1273
-- when: 2022-09-05T17:10:48Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 1274
+- when: 2022-09-05T17:16:14Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix prisma client singleton hot-reload leak behind feature flag
-- checksum: fc15bf7a87912d7f8eb415fb9a1e4307fdf7af5818cb4165225ce24a0bec6cc1
+- kind: docs
+- message: docs: Document architecture decision for monorepo for multi-tenant path
+- checksum: f67a005dc57c7a54c55a1745fc02a8db376e135934807fd63a83de82195cf8b5
