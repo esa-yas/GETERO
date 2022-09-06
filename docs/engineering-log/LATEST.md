@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1315
-- when: 2022-09-06T21:02:08Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 1316
+- when: 2022-09-06T22:28:33Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: chore
-- message: Adjust CI cache keys for node modules
-- checksum: 66741cf11a711ad5b6eb8ac74f9a7336b93640e0c5d0e2af3110aeac72e9b737
+- kind: docs
+- message: docs: Update contributing guidelines for API modules
+- checksum: 66aa331a99570220889e79bd61ef4a86b49354eca1adba8f9fd6aa56588e683c
