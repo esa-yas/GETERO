@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1300 / 37897
+Progress: 1301 / 37897
 
-- `2022-09-05T11:16:29Z` — **Sofia Park**: Pin pnpm workspace package versions across packages
 - `2022-09-05T11:35:32Z` — **Amira Hassan**: chore: Add prettier and editorconfig defaults
 - `2022-09-05T12:47:27Z` — **Riley Brooks**: Add OpenAPI swagger plugin registration
 - `2022-09-05T13:05:34Z` — **Riley Brooks**: perf: Add composite index on users.email behind feature flag
@@ -44,3 +43,4 @@ Progress: 1300 / 37897
 - `2022-09-06T13:59:42Z` — **Riley Brooks**: Document multi-tenancy isolation rules after incident review
 - `2022-09-06T14:22:14Z` — **Riley Brooks**: refactor: Simplify organization repository queries after incident review
 - `2022-09-06T14:33:41Z` — **Diego Alvarez**: chore: Adjust CI cache keys for node modules in API gateway
+- `2022-09-06T15:16:44Z` — **Diego Alvarez**: Pin pnpm workspace package versions behind feature flag

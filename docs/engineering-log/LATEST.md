@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1300
-- when: 2022-09-06T14:33:41Z
+- commit_index: 1301
+- when: 2022-09-06T15:16:44Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
 - kind: chore
-- message: chore: Adjust CI cache keys for node modules in API gateway
-- checksum: 043bbbcaeb435f89adfc901ea798365df8b378ca7ccc8c5018b9431877d3d974
+- message: Pin pnpm workspace package versions behind feature flag
+- checksum: 12636339ae4fbf77aac4205efd010d14847f1a10d7b7a26c2ab97f3a3ea70811
