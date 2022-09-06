@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1309 / 37897
+Progress: 1310 / 37897
 
-- `2022-09-05T15:27:39Z` — **Hannah Lind**: Add JWT access token issuance (#2270)
 - `2022-09-05T15:52:00Z` — **Sofia Park**: Add unit tests for password hashing helpers
 - `2022-09-05T16:31:12Z` — **Noah Okonkwo**: Add auth login happy-path test
 - `2022-09-05T17:10:48Z` — **Kai Nakamura**: Fix prisma client singleton hot-reload leak behind feature flag
@@ -44,3 +43,4 @@ Progress: 1309 / 37897
 - `2022-09-06T19:17:21Z` — **Kai Nakamura**: chore: Upgrade TypeScript toolchain
 - `2022-09-06T19:39:10Z` — **Sofia Park**: refactor: Refactor error response envelope format for multi-tenant path
 - `2022-09-06T19:41:20Z` — **Diego Alvarez**: feat: Add team membership association table
+- `2022-09-06T20:00:52Z` — **Diego Alvarez**: Add department model and CRUD routes (#2310)
