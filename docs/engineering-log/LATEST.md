@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1291
-- when: 2022-09-06T07:17:27Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 1292
+- when: 2022-09-06T09:17:45Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix JWT expiry skew between api nodes in API gateway
-- checksum: 0fd889f56f328f84e465b95aa95faff2badaba332a9a1cc285aa10b0693c2547
+- kind: feat
+- message: Add RBAC middleware for protected routes
+- checksum: 80244fb9da37321100b7b07a346b7a67d161923821d7c148797e690ac8efbf1b
