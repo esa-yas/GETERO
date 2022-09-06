@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1311
-- when: 2022-09-06T20:13:39Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 1312
+- when: 2022-09-06T20:16:13Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: security
-- message: security: Rotate default JWT secrets in examples only behind feature flag
-- checksum: d787013c49ba8112c105191f7e173b7bd2b1fb9293a637f4144130dae7c00a9c
+- kind: docs
+- message: docs: Add ADR for JWT session strategy
+- checksum: d931101b4970b417685f6982b22ca87e293d4b255c79611a41b726187d03bde7

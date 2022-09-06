@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1311 / 37897
+Progress: 1312 / 37897
 
-- `2022-09-05T16:31:12Z` — **Noah Okonkwo**: Add auth login happy-path test
 - `2022-09-05T17:10:48Z` — **Kai Nakamura**: Fix prisma client singleton hot-reload leak behind feature flag
 - `2022-09-05T17:16:14Z` — **Marcus Webb**: docs: Document architecture decision for monorepo for multi-tenant path
 - `2022-09-05T17:56:44Z` — **Diego Alvarez**: security: Harden password policy validation
@@ -44,3 +43,4 @@ Progress: 1311 / 37897
 - `2022-09-06T19:41:20Z` — **Diego Alvarez**: feat: Add team membership association table
 - `2022-09-06T20:00:52Z` — **Diego Alvarez**: Add department model and CRUD routes (#2310)
 - `2022-09-06T20:13:39Z` — **Kai Nakamura**: security: Rotate default JWT secrets in examples only behind feature flag
+- `2022-09-06T20:16:13Z` — **Priya Nair**: docs: Add ADR for JWT session strategy
