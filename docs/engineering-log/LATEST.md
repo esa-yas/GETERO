@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1292
-- when: 2022-09-06T09:17:45Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 1293
+- when: 2022-09-06T11:25:52Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: feat
-- message: Add RBAC middleware for protected routes
-- checksum: 80244fb9da37321100b7b07a346b7a67d161923821d7c148797e690ac8efbf1b
+- kind: docs
+- message: docs: Add ADR for JWT session strategy after incident review
+- checksum: c70b0c5c58689a5108cbc66fff8eef834e51785bef12e0e593cc3ad3c1d78862

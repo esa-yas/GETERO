@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1292 / 37897
+Progress: 1293 / 37897
 
-- `2022-09-05T05:11:48Z` — **Elena Rossi**: Add rate limiting to auth endpoints in API gateway
 - `2022-09-05T07:01:04Z` — **Amira Hassan**: refactor: Refactor auth service into modular handlers with better error codes
 - `2022-09-05T09:04:02Z` — **Riley Brooks**: security: Rotate default JWT secrets in examples only
 - `2022-09-05T09:37:09Z` — **Amira Hassan**: feat: Add role and permission seed data behind feature flag
@@ -44,3 +43,4 @@ Progress: 1292 / 37897
 - `2022-09-06T07:10:34Z` — **Theo Martin**: Add composite index on users.email after incident review
 - `2022-09-06T07:17:27Z` — **Priya Nair**: fix: Fix JWT expiry skew between api nodes in API gateway
 - `2022-09-06T09:17:45Z` — **Ava Chen**: Add RBAC middleware for protected routes
+- `2022-09-06T11:25:52Z` — **Leo Petrov**: docs: Add ADR for JWT session strategy after incident review
