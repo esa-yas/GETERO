@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1310
-- when: 2022-09-06T20:00:52Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 1311
+- when: 2022-09-06T20:13:39Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: feat
-- message: Add department model and CRUD routes (#2310)
-- checksum: 2d120c13514c3d6adabf857b23c1085ae79b42b75748a8300cefac78e92430d3
+- kind: security
+- message: security: Rotate default JWT secrets in examples only behind feature flag
+- checksum: d787013c49ba8112c105191f7e173b7bd2b1fb9293a637f4144130dae7c00a9c
