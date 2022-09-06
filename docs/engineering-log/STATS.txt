@@ -1,5 +1,5 @@
-commits=1307
+commits=1308
 era=0
 year=2022
-kind=chore
-hash=2cfd3ecdc2df217d
+kind=refactor
+hash=ab1a9f70c01402b4
