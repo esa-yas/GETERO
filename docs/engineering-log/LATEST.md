@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1288
-- when: 2022-09-06T00:28:14Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 1289
+- when: 2022-09-06T04:51:45Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix unique email constraint across tenants
-- checksum: 4470d215236bdbdb508bbd318fb588091cf2b2c8bddfa18341539a9110c6134b
+- kind: test
+- message: Add unit tests for password hashing helpers after incident review
+- checksum: 47836a52a445803d8775f85e5053ba57b48436a2d073dea2a456f70077efd701
