@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1290 / 37897
+Progress: 1291 / 37897
 
-- `2022-09-05T03:25:08Z` — **Sofia Park**: chore: Upgrade TypeScript toolchain with better error codes
 - `2022-09-05T04:45:00Z` — **Kai Nakamura**: Refactor tenant middleware shared helper in API gateway
 - `2022-09-05T05:11:48Z` — **Elena Rossi**: Add rate limiting to auth endpoints in API gateway
 - `2022-09-05T07:01:04Z` — **Amira Hassan**: refactor: Refactor auth service into modular handlers with better error codes
@@ -44,3 +43,4 @@ Progress: 1290 / 37897
 - `2022-09-06T00:28:14Z` — **Grace Osei**: fix: Fix unique email constraint across tenants
 - `2022-09-06T04:51:45Z` — **Hannah Lind**: Add unit tests for password hashing helpers after incident review
 - `2022-09-06T07:10:34Z` — **Theo Martin**: Add composite index on users.email after incident review
+- `2022-09-06T07:17:27Z` — **Priya Nair**: fix: Fix JWT expiry skew between api nodes in API gateway
