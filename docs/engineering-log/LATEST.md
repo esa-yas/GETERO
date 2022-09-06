@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1287
-- when: 2022-09-05T23:20:57Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 1288
+- when: 2022-09-06T00:28:14Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: perf
-- message: Cache permission sets in request context
-- checksum: edf7f10acfe1c185502e6de0815b8fd263d88d3a865dbc4e870793fa92abcddf
+- kind: fix
+- message: fix: Fix unique email constraint across tenants
+- checksum: 4470d215236bdbdb508bbd318fb588091cf2b2c8bddfa18341539a9110c6134b
