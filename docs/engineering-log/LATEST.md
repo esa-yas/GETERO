@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1305
-- when: 2022-09-06T17:37:56Z
+- commit_index: 1306
+- when: 2022-09-06T17:57:35Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: security
-- message: security: Add rate limiting to auth endpoints for multi-tenant path
-- checksum: 0583eb8ca0b828a74979028c0d1c3ab33af68b65fbcd50f5ce0d99f3674d6b72
+- kind: perf
+- message: Optimize organization membership lookup
+- checksum: b93fdeb2e4687a02844cfc1c5421892b556262dcd022fb1826275259138f236b
