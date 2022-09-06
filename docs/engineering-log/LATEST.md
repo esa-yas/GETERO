@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1312
-- when: 2022-09-06T20:16:13Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 1313
+- when: 2022-09-06T20:16:21Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Add ADR for JWT session strategy
-- checksum: d931101b4970b417685f6982b22ca87e293d4b255c79611a41b726187d03bde7
+- kind: feat
+- message: Add PostgreSQL docker compose service (#2313)
+- checksum: 9a2bfb04322bbfd4228bd921bfc635507d1df023ca263b9de0a51ef891f59520
