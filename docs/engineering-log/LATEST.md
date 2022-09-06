@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1304
-- when: 2022-09-06T17:16:10Z
+- commit_index: 1305
+- when: 2022-09-06T17:37:56Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: feat
-- message: Add environment config validation with zod (#2304)
-- checksum: 742de03ee52906e63c1fe8f222ebd0ce6c0fa7eebbe795664999700b532c374c
+- kind: security
+- message: security: Add rate limiting to auth endpoints for multi-tenant path
+- checksum: 0583eb8ca0b828a74979028c0d1c3ab33af68b65fbcd50f5ce0d99f3674d6b72
