@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1314
-- when: 2022-09-06T20:25:03Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 1315
+- when: 2022-09-06T21:02:08Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix CORS credentials for local web origin after incident review
-- checksum: 9bd7e53bb9c4e045ef19fe7214f03c664048c1fcb177ebcae08046b372a6102e
+- kind: chore
+- message: Adjust CI cache keys for node modules
+- checksum: 66741cf11a711ad5b6eb8ac74f9a7336b93640e0c5d0e2af3110aeac72e9b737
