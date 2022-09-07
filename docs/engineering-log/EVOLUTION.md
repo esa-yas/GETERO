@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1329 / 37897
+Progress: 1330 / 37897
 
-- `2022-09-06T07:10:34Z` — **Theo Martin**: Add composite index on users.email after incident review
 - `2022-09-06T07:17:27Z` — **Priya Nair**: fix: Fix JWT expiry skew between api nodes in API gateway
 - `2022-09-06T09:17:45Z` — **Ava Chen**: Add RBAC middleware for protected routes
 - `2022-09-06T11:25:52Z` — **Leo Petrov**: docs: Add ADR for JWT session strategy after incident review
@@ -44,3 +43,4 @@ Progress: 1329 / 37897
 - `2022-09-07T11:11:25Z` — **Marcus Webb**: chore: Adjust CI cache keys for node modules after incident review
 - `2022-09-07T11:23:08Z` — **Hannah Lind**: fix: Fix CORS credentials for local web origin
 - `2022-09-07T11:59:09Z` — **Ava Chen**: docs: Document multi-tenancy isolation rules
+- `2022-09-07T12:57:26Z` — **Marcus Webb**: security: Add rate limiting to auth endpoints
