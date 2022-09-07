@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1318
-- when: 2022-09-07T03:15:04Z
+- commit_index: 1319
+- when: 2022-09-07T06:28:32Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add initial Prisma schema for organizations
-- checksum: 7599ca3382da98e357932f9bcb641ac7ca7166687159289e95ab40a85841286a
+- kind: perf
+- message: Add composite index on users.email behind feature flag
+- checksum: f7e4c93eaef2b280f6c16d2c82fe94da9aa20557443d7daacb2e5f71ac8df903
