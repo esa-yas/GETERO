@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1321
-- when: 2022-09-07T07:50:46Z
+- commit_index: 1322
+- when: 2022-09-07T08:07:24Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: security
-- message: Enforce helmet security headers on API
-- checksum: 0f47c41662e70ac9db7836f703ebcd89294c7c4e87e534ba7aa4f4fca96e9a22
+- kind: fix
+- message: Fix organizationId null on first login
+- checksum: 3651334c5b2cda849e9d786651f8977a544f237023104613c29223dd11b7269a
