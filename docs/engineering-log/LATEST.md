@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1327
-- when: 2022-09-07T11:11:25Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 1328
+- when: 2022-09-07T11:23:08Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Adjust CI cache keys for node modules after incident review
-- checksum: bfc09921ebab2cd61c8c1ae4fbccc1d3f914aec52b1341ef2b32f7a0734490f9
+- kind: fix
+- message: fix: Fix CORS credentials for local web origin
+- checksum: 627cce715a05c9d40c5731a3b472b95e8e7ae6eb203142e0838a970f6a875ab9

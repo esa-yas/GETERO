@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1327 / 37897
+Progress: 1328 / 37897
 
-- `2022-09-06T00:28:14Z` — **Grace Osei**: fix: Fix unique email constraint across tenants
 - `2022-09-06T04:51:45Z` — **Hannah Lind**: Add unit tests for password hashing helpers after incident review
 - `2022-09-06T07:10:34Z` — **Theo Martin**: Add composite index on users.email after incident review
 - `2022-09-06T07:17:27Z` — **Priya Nair**: fix: Fix JWT expiry skew between api nodes in API gateway
@@ -44,3 +43,4 @@ Progress: 1327 / 37897
 - `2022-09-07T09:41:39Z` — **Leo Petrov**: feat: Add initial Prisma schema for organizations
 - `2022-09-07T10:20:20Z` — **Grace Osei**: Document multi-tenancy isolation rules
 - `2022-09-07T11:11:25Z` — **Marcus Webb**: chore: Adjust CI cache keys for node modules after incident review
+- `2022-09-07T11:23:08Z` — **Hannah Lind**: fix: Fix CORS credentials for local web origin
