@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1316
-- when: 2022-09-06T22:28:33Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 1317
+- when: 2022-09-07T00:38:51Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Update contributing guidelines for API modules
-- checksum: 66aa331a99570220889e79bd61ef4a86b49354eca1adba8f9fd6aa56588e683c
+- kind: feat
+- message: Add team membership association table across packages
+- checksum: b18613dcc0912464c7fe95d985fd038111a0f51d9dccfa4fdbeee4a97c3f3863
