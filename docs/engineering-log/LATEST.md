@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1332
-- when: 2022-09-07T13:49:03Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 1333
+- when: 2022-09-07T15:30:04Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add PostgreSQL docker compose service across packages
-- checksum: 509e6448342473866c157344943492a4495e176925ecfcdd84df6b35477a88fc
+- kind: test
+- message: test: Add integration test for health endpoints
+- checksum: a8569c3f3406441ff4bb88059277de9898ffcddf24c574fd89571879ea425780
