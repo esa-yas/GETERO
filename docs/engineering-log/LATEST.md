@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1345
-- when: 2022-09-07T20:20:31Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 1346
+- when: 2022-09-07T22:56:53Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add auth login happy-path test behind feature flag
-- checksum: 7a9e2ffdfd1493f39ee22c4d20cd6dc99e21a75fd6a0541dc409d9c55136b126
+- kind: refactor
+- message: Refactor auth service into modular handlers across packages
+- checksum: 29b9c8f8d67144c7f196d9c510bca71970d471ddaf31405e03aa3f4a97ac8fb7
