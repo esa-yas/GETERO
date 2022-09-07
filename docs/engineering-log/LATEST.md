@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1340
-- when: 2022-09-07T18:22:58Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 1341
+- when: 2022-09-07T18:36:16Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Document architecture decision for monorepo (#2340)
-- checksum: fdf5e54bddcdaa72c5407b947bf37e0a3a65ed82d0f309506844f3ba0d96b745
+- kind: perf
+- message: Reduce N+1 on team member listing after incident review
+- checksum: e44536dde83ff1be1b8b97e79d8e6fb3a5768bf178fb6ad07818d596329ac227
