@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1339 / 37897
+Progress: 1340 / 37897
 
-- `2022-09-06T14:33:41Z` — **Diego Alvarez**: chore: Adjust CI cache keys for node modules in API gateway
 - `2022-09-06T15:16:44Z` — **Diego Alvarez**: Pin pnpm workspace package versions behind feature flag
 - `2022-09-06T15:25:19Z` — **Marcus Webb**: test: Add integration test for health endpoints
 - `2022-09-06T15:59:31Z` — **Kai Nakamura**: Add RBAC middleware for protected routes
@@ -44,3 +43,4 @@ Progress: 1339 / 37897
 - `2022-09-07T17:00:17Z` — **Jonah Blake**: Add activity tracking event emitter
 - `2022-09-07T17:02:15Z` — **Grace Osei**: Harden password policy validation for multi-tenant path
 - `2022-09-07T17:36:28Z` — **Ava Chen**: test: Add RBAC deny-path coverage (#2339)
+- `2022-09-07T18:22:58Z` — **Ava Chen**: docs: Document architecture decision for monorepo (#2340)
