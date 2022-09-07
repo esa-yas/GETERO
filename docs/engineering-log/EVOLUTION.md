@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1325 / 37897
+Progress: 1326 / 37897
 
-- `2022-09-05T22:26:02Z` — **Sofia Park**: feat: Add organization create/list API in API gateway
 - `2022-09-05T23:20:57Z` — **Riley Brooks**: Cache permission sets in request context
 - `2022-09-06T00:28:14Z` — **Grace Osei**: fix: Fix unique email constraint across tenants
 - `2022-09-06T04:51:45Z` — **Hannah Lind**: Add unit tests for password hashing helpers after incident review
@@ -44,3 +43,4 @@ Progress: 1325 / 37897
 - `2022-09-07T08:15:11Z` — **Grace Osei**: Add unit tests for password hashing helpers after incident review
 - `2022-09-07T09:23:23Z` — **Diego Alvarez**: feat: Add audit log table and write helper for multi-tenant path
 - `2022-09-07T09:41:39Z` — **Leo Petrov**: feat: Add initial Prisma schema for organizations
+- `2022-09-07T10:20:20Z` — **Grace Osei**: Document multi-tenancy isolation rules
