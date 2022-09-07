@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1317
-- when: 2022-09-07T00:38:51Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 1318
+- when: 2022-09-07T03:15:04Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
 - kind: feat
-- message: Add team membership association table across packages
-- checksum: b18613dcc0912464c7fe95d985fd038111a0f51d9dccfa4fdbeee4a97c3f3863
+- message: feat: Add initial Prisma schema for organizations
+- checksum: 7599ca3382da98e357932f9bcb641ac7ca7166687159289e95ab40a85841286a
