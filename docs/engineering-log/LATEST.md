@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1328
-- when: 2022-09-07T11:23:08Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 1329
+- when: 2022-09-07T11:59:09Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix CORS credentials for local web origin
-- checksum: 627cce715a05c9d40c5731a3b472b95e8e7ae6eb203142e0838a970f6a875ab9
+- kind: docs
+- message: docs: Document multi-tenancy isolation rules
+- checksum: 43b97c3cfbd69b161a73704b83590049b832f9882defada83af18fc6ab718b1d
