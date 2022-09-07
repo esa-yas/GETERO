@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1343
-- when: 2022-09-07T20:09:51Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 1344
+- when: 2022-09-07T20:14:23Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: feat
-- message: Add environment config validation with zod
-- checksum: 6d7b57dd0be894b13fd434b8d5fdcc9a70f0ecb29b7a90987438d11f3a573b57
+- kind: fix
+- message: Fix organizationId null on first login across packages
+- checksum: 265d8775f6847de87388967f97db30cb7cb73816437b81a7a877ba77b78c86d1
