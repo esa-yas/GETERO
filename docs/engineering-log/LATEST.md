@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1344
-- when: 2022-09-07T20:14:23Z
+- commit_index: 1345
+- when: 2022-09-07T20:20:31Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix organizationId null on first login across packages
-- checksum: 265d8775f6847de87388967f97db30cb7cb73816437b81a7a877ba77b78c86d1
+- kind: test
+- message: test: Add auth login happy-path test behind feature flag
+- checksum: 7a9e2ffdfd1493f39ee22c4d20cd6dc99e21a75fd6a0541dc409d9c55136b126
