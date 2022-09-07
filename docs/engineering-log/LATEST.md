@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1335
-- when: 2022-09-07T15:58:27Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 1336
+- when: 2022-09-07T16:28:25Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix prisma client singleton hot-reload leak with better error codes
-- checksum: 0d15ecbf5f0b22b4deb8c1d39c7af7bd49e38a04acf431b9a35f10a48f538e21
+- kind: perf
+- message: perf: Reduce N+1 on team member listing after incident review
+- checksum: 576ce8414baa5f555987fdec48e97d3694480a0065c3c4d653d542049467ec11
