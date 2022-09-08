@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1347
-- when: 2022-09-07T23:58:05Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 1348
+- when: 2022-09-08T04:10:11Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add auth login happy-path test
-- checksum: e3d160ae1317f9b5ec50571fdac9eb288f0b0cf89c4229f142949ebb96e4b5b1
+- kind: perf
+- message: Reduce N+1 on team member listing
+- checksum: 6ca5d41c7994e0c56a691ac5ebc30a2b99a12aa948da5bea2cc84627585cab07
