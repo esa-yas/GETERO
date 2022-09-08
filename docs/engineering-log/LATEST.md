@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1373
-- when: 2022-09-08T22:48:32Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 1374
+- when: 2022-09-08T23:37:53Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add auth login happy-path test
-- checksum: 6e10f0b891e6acaf1ae72d6bbc9c488a96d6693874af9bbc54cf54a5404a34c2
+- kind: refactor
+- message: refactor: Refactor auth service into modular handlers with better error codes
+- checksum: fe33f7f11bfec0984c49e523e07377ea9259af27c729779ac965caba61516a4f
