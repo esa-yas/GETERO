@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1358 / 37897
+Progress: 1359 / 37897
 
-- `2022-09-07T06:28:32Z` — **Theo Martin**: Add composite index on users.email behind feature flag
 - `2022-09-07T07:47:37Z` — **Diego Alvarez**: security: Harden password policy validation for multi-tenant path
 - `2022-09-07T07:50:46Z` — **Grace Osei**: Enforce helmet security headers on API
 - `2022-09-07T08:07:24Z` — **Grace Osei**: Fix organizationId null on first login
@@ -44,3 +43,4 @@ Progress: 1358 / 37897
 - `2022-09-08T09:59:55Z` — **Grace Osei**: test: Add integration test for health endpoints with better error codes
 - `2022-09-08T10:01:19Z` — **Hannah Lind**: Extract pagination utility for list endpoints
 - `2022-09-08T10:32:56Z` — **Theo Martin**: feat: Add refresh token rotation scaffold
+- `2022-09-08T13:15:35Z` — **Theo Martin**: Upgrade TypeScript toolchain behind feature flag
