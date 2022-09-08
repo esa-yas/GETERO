@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1370
-- when: 2022-09-08T19:40:44Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 1371
+- when: 2022-09-08T20:36:08Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix session refresh race on concurrent tabs
-- checksum: e81310a9787c3bb70a761f17edad30d7bd71f0c36c17c99cb63dfd0ba1e036bd
+- kind: test
+- message: test: Add RBAC deny-path coverage (#2371)
+- checksum: a40147bce6cd7d3a6861b5cdfb90d9a64b172194fa129904ac21f5ce9b2bb75a
