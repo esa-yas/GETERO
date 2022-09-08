@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1350
-- when: 2022-09-08T07:21:47Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 1351
+- when: 2022-09-08T07:30:06Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix missing index on audit_logs.created_at with better error codes
-- checksum: e494bc49e8508e69361802d85b01cdc0790c0e324017edbee42fb8508a203ea4
+- kind: feat
+- message: feat: Add OpenAPI swagger plugin registration
+- checksum: e7088a6014cec1186ee2ca1036a5427c5007cfe6da47b510233a3f3b14f2624c
