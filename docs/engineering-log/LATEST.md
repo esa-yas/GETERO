@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1367
-- when: 2022-09-08T18:09:56Z
+- commit_index: 1368
+- when: 2022-09-08T18:32:08Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Cache permission sets in request context (#2367)
-- checksum: 0d0c6a5b8bcde8dcf213a677610fbcca1790a095ae4ec8b0071c824a33b4eec2
+- kind: fix
+- message: fix: Fix missing index on audit_logs.created_at after incident review
+- checksum: 40449f6f730f0c704b2479795d5be6ee9887eb03482097da1e031204b1d5d6bb

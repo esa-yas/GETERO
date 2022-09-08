@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1367 / 37897
+Progress: 1368 / 37897
 
-- `2022-09-07T11:23:08Z` — **Hannah Lind**: fix: Fix CORS credentials for local web origin
 - `2022-09-07T11:59:09Z` — **Ava Chen**: docs: Document multi-tenancy isolation rules
 - `2022-09-07T12:57:26Z` — **Marcus Webb**: security: Add rate limiting to auth endpoints
 - `2022-09-07T13:25:20Z` — **Jonah Blake**: perf: Optimize organization membership lookup (#2331)
@@ -44,3 +43,4 @@ Progress: 1367 / 37897
 - `2022-09-08T17:11:03Z` — **Noah Okonkwo**: test: Add auth login happy-path test
 - `2022-09-08T17:34:29Z` — **Grace Osei**: Adjust CI cache keys for node modules
 - `2022-09-08T18:09:56Z` — **Marcus Webb**: perf: Cache permission sets in request context (#2367)
+- `2022-09-08T18:32:08Z` — **Marcus Webb**: fix: Fix missing index on audit_logs.created_at after incident review
