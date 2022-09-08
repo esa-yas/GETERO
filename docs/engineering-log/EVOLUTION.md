@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1351 / 37897
+Progress: 1352 / 37897
 
-- `2022-09-06T20:16:13Z` — **Priya Nair**: docs: Add ADR for JWT session strategy
 - `2022-09-06T20:16:21Z` — **Elena Rossi**: Add PostgreSQL docker compose service (#2313)
 - `2022-09-06T20:25:03Z` — **Elena Rossi**: fix: Fix CORS credentials for local web origin after incident review
 - `2022-09-06T21:02:08Z` — **Jonah Blake**: Adjust CI cache keys for node modules
@@ -44,3 +43,4 @@ Progress: 1351 / 37897
 - `2022-09-08T05:57:52Z` — **Elena Rossi**: security: Sanitize error messages in production mode
 - `2022-09-08T07:21:47Z` — **Elena Rossi**: Fix missing index on audit_logs.created_at with better error codes
 - `2022-09-08T07:30:06Z` — **Jonah Blake**: feat: Add OpenAPI swagger plugin registration
+- `2022-09-08T07:32:50Z` — **Noah Okonkwo**: Add refresh token rotation scaffold
