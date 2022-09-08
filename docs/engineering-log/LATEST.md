@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1359
-- when: 2022-09-08T13:15:35Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 1360
+- when: 2022-09-08T13:36:20Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: chore
-- message: Upgrade TypeScript toolchain behind feature flag
-- checksum: 610980f2f1e008e932886753b5af360ad308ec45b3ffed961006b138e58a0a6c
+- kind: security
+- message: security: Rotate default JWT secrets in examples only across packages
+- checksum: 29758d6646194a70b7ee7c6eacc9112d98a1f88cbc7ddbe2456ae0ff3b8c089d
