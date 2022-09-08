@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1355
-- when: 2022-09-08T09:50:46Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 1356
+- when: 2022-09-08T09:59:55Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add team membership association table (#2355)
-- checksum: 71c305fd920bd9dbc1f57040744f9eae33d6c0ef975710a6c4ab4e372fb147c9
+- kind: test
+- message: test: Add integration test for health endpoints with better error codes
+- checksum: 69981d8771bd432e1e7a7225c0e5fa47a0f89f4a28f054a3bd687e5f68356f6b
