@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1361
-- when: 2022-09-08T15:58:34Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 1362
+- when: 2022-09-08T16:03:31Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: feat
-- message: Add user authentication registration endpoint
-- checksum: 26edbe58b5f5581b1e09c2b1cbd7582ee7f9721ed09a494608f80fb49943a763
+- kind: fix
+- message: Fix invite token expiry timezone bug
+- checksum: d1c5a714d05a0135f2d7cbc78f87c3333cf81615b76f4a300e56211ec4a734eb
