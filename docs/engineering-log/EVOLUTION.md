@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1368 / 37897
+Progress: 1369 / 37897
 
-- `2022-09-07T11:59:09Z` — **Ava Chen**: docs: Document multi-tenancy isolation rules
 - `2022-09-07T12:57:26Z` — **Marcus Webb**: security: Add rate limiting to auth endpoints
 - `2022-09-07T13:25:20Z` — **Jonah Blake**: perf: Optimize organization membership lookup (#2331)
 - `2022-09-07T13:49:03Z` — **Jonah Blake**: feat: Add PostgreSQL docker compose service across packages
@@ -44,3 +43,4 @@ Progress: 1368 / 37897
 - `2022-09-08T17:34:29Z` — **Grace Osei**: Adjust CI cache keys for node modules
 - `2022-09-08T18:09:56Z` — **Marcus Webb**: perf: Cache permission sets in request context (#2367)
 - `2022-09-08T18:32:08Z` — **Marcus Webb**: fix: Fix missing index on audit_logs.created_at after incident review
+- `2022-09-08T19:36:23Z` — **Theo Martin**: fix: Fix JWT expiry skew between api nodes in API gateway

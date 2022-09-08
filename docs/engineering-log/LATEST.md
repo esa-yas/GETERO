@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1368
-- when: 2022-09-08T18:32:08Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 1369
+- when: 2022-09-08T19:36:23Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
 - kind: fix
-- message: fix: Fix missing index on audit_logs.created_at after incident review
-- checksum: 40449f6f730f0c704b2479795d5be6ee9887eb03482097da1e031204b1d5d6bb
+- message: fix: Fix JWT expiry skew between api nodes in API gateway
+- checksum: ab637c4529927ed8005e3e722b072f0c4c078a4ba9ca1ed7429774460dbfbec3
