@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1348 / 37897
+Progress: 1349 / 37897
 
-- `2022-09-06T19:41:20Z` — **Diego Alvarez**: feat: Add team membership association table
 - `2022-09-06T20:00:52Z` — **Diego Alvarez**: Add department model and CRUD routes (#2310)
 - `2022-09-06T20:13:39Z` — **Kai Nakamura**: security: Rotate default JWT secrets in examples only behind feature flag
 - `2022-09-06T20:16:13Z` — **Priya Nair**: docs: Add ADR for JWT session strategy
@@ -44,3 +43,4 @@ Progress: 1348 / 37897
 - `2022-09-07T22:56:53Z` — **Sofia Park**: Refactor auth service into modular handlers across packages
 - `2022-09-07T23:58:05Z` — **Jonah Blake**: test: Add auth login happy-path test
 - `2022-09-08T04:10:11Z` — **Kai Nakamura**: Reduce N+1 on team member listing
+- `2022-09-08T05:57:52Z` — **Elena Rossi**: security: Sanitize error messages in production mode
