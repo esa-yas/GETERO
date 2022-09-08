@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1360
-- when: 2022-09-08T13:36:20Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 1361
+- when: 2022-09-08T15:58:34Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: security
-- message: security: Rotate default JWT secrets in examples only across packages
-- checksum: 29758d6646194a70b7ee7c6eacc9112d98a1f88cbc7ddbe2456ae0ff3b8c089d
+- kind: feat
+- message: Add user authentication registration endpoint
+- checksum: 26edbe58b5f5581b1e09c2b1cbd7582ee7f9721ed09a494608f80fb49943a763
