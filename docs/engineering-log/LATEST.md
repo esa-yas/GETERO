@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1354
-- when: 2022-09-08T09:41:04Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 1355
+- when: 2022-09-08T09:50:46Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Upgrade TypeScript toolchain in API gateway
-- checksum: 9e63c3fad8a28d64638f3951c24977c5a6395d1e720709a31fbd631f8d3fa807
+- kind: feat
+- message: feat: Add team membership association table (#2355)
+- checksum: 71c305fd920bd9dbc1f57040744f9eae33d6c0ef975710a6c4ab4e372fb147c9
