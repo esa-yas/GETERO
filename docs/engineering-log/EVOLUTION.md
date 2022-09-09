@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1387 / 37897
+Progress: 1388 / 37897
 
-- `2022-09-08T04:10:11Z` — **Kai Nakamura**: Reduce N+1 on team member listing
 - `2022-09-08T05:57:52Z` — **Elena Rossi**: security: Sanitize error messages in production mode
 - `2022-09-08T07:21:47Z` — **Elena Rossi**: Fix missing index on audit_logs.created_at with better error codes
 - `2022-09-08T07:30:06Z` — **Jonah Blake**: feat: Add OpenAPI swagger plugin registration
@@ -44,3 +43,4 @@ Progress: 1387 / 37897
 - `2022-09-09T11:16:18Z` — **Riley Brooks**: Fix invite token expiry timezone bug
 - `2022-09-09T12:34:17Z` — **Kai Nakamura**: Add tenant context resolver from JWT claims for multi-tenant path
 - `2022-09-09T12:52:46Z` — **Hannah Lind**: perf: Optimize organization membership lookup for multi-tenant path
+- `2022-09-09T13:34:41Z` — **Diego Alvarez**: fix: Fix department soft-delete filtering
