@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1380
-- when: 2022-09-09T09:37:41Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 1381
+- when: 2022-09-09T09:53:04Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Pin pnpm workspace package versions for multi-tenant path
-- checksum: 51ef0ce123037cde3f929ee515bc953bb61b92c14eb5f33cecab72141cd7dc2d
+- kind: test
+- message: Add RBAC deny-path coverage behind feature flag
+- checksum: 4ef763613af768fc91631e609be7adf0a8b7d380c2b2224c380b357229b320ef
