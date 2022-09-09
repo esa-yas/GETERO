@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1377
-- when: 2022-09-09T07:05:31Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 1378
+- when: 2022-09-09T07:30:20Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: docs
-- message: Document multi-tenancy isolation rules across packages
-- checksum: 6270a6faec41bae3e073f611b446c45eecd3a46c4660d728f1b1605e7330ef51
+- kind: chore
+- message: chore: Adjust CI cache keys for node modules with better error codes
+- checksum: 067e3542ec0a72e92ea135087c5f30b0ef7e8865399d4a798f41f5711fedbe07
