@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1397
-- when: 2022-09-09T20:30:21Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 1398
+- when: 2022-09-09T23:29:43Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix password hash comparison timing leak path
-- checksum: b2a1f50f80a51843886bdaa5f88a6ae3e20018a9f38ee21ad982e6337916a7ca
+- kind: test
+- message: test: Add auth login happy-path test for multi-tenant path
+- checksum: 3388df7de7be450bed8a91cb862be1751540255fae68a2173b68e45680254390
