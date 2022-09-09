@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1384
-- when: 2022-09-09T10:59:16Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 1385
+- when: 2022-09-09T11:16:18Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
 - kind: fix
-- message: Fix prisma client singleton hot-reload leak
-- checksum: d2521cc184fd7a9560f0e906cb94c0b905c2c1dba7bd9a8416123f7859b0d028
+- message: Fix invite token expiry timezone bug
+- checksum: afb59d2bb01be4ceceba22e593d92b240c2bd4d3c53d5e789c6d49136b9b9f9c
