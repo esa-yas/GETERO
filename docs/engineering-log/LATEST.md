@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1376
-- when: 2022-09-09T06:06:46Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 1377
+- when: 2022-09-09T07:05:31Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: feat
-- message: Add refresh token rotation scaffold across packages
-- checksum: 494e34a6ecc1d9facdf77840be66a9ba93c76c9c636d70d455c7785919f8d0fd
+- kind: docs
+- message: Document multi-tenancy isolation rules across packages
+- checksum: 6270a6faec41bae3e073f611b446c45eecd3a46c4660d728f1b1605e7330ef51
