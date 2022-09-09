@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1388
-- when: 2022-09-09T13:34:41Z
+- commit_index: 1389
+- when: 2022-09-09T13:45:17Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix department soft-delete filtering
-- checksum: 25162d728ec6f35b71fdb3f50db4227010215771aa1f23bcb716ac2e9ff3bd80
+- kind: perf
+- message: Cache permission sets in request context
+- checksum: 34c6865c51b1b150938a7bf5e5ff4dfcf3a78ffa2cdeeb5e22c3cd50943cb4fb
