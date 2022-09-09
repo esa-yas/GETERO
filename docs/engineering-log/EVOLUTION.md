@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1385 / 37897
+Progress: 1386 / 37897
 
-- `2022-09-07T22:56:53Z` — **Sofia Park**: Refactor auth service into modular handlers across packages
 - `2022-09-07T23:58:05Z` — **Jonah Blake**: test: Add auth login happy-path test
 - `2022-09-08T04:10:11Z` — **Kai Nakamura**: Reduce N+1 on team member listing
 - `2022-09-08T05:57:52Z` — **Elena Rossi**: security: Sanitize error messages in production mode
@@ -44,3 +43,4 @@ Progress: 1385 / 37897
 - `2022-09-09T10:10:44Z` — **Marcus Webb**: Fix password hash comparison timing leak path after incident review
 - `2022-09-09T10:59:16Z` — **Noah Okonkwo**: Fix prisma client singleton hot-reload leak
 - `2022-09-09T11:16:18Z` — **Riley Brooks**: Fix invite token expiry timezone bug
+- `2022-09-09T12:34:17Z` — **Kai Nakamura**: Add tenant context resolver from JWT claims for multi-tenant path
