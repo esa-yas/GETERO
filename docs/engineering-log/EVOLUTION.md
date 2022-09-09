@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1392 / 37897
+Progress: 1393 / 37897
 
-- `2022-09-08T09:17:12Z` — **Elena Rossi**: security: Rotate default JWT secrets in examples only
 - `2022-09-08T09:41:04Z` — **Kai Nakamura**: chore: Upgrade TypeScript toolchain in API gateway
 - `2022-09-08T09:50:46Z` — **Amira Hassan**: feat: Add team membership association table (#2355)
 - `2022-09-08T09:59:55Z` — **Grace Osei**: test: Add integration test for health endpoints with better error codes
@@ -44,3 +43,4 @@ Progress: 1392 / 37897
 - `2022-09-09T15:12:31Z` — **Leo Petrov**: feat: Add JWT access token issuance behind feature flag
 - `2022-09-09T16:19:26Z` — **Diego Alvarez**: feat: Add JWT access token issuance for multi-tenant path
 - `2022-09-09T17:27:18Z` — **Diego Alvarez**: fix: Fix organizationId null on first login
+- `2022-09-09T17:40:24Z` — **Theo Martin**: docs: Add ADR for JWT session strategy across packages

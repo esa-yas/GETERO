@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1392
-- when: 2022-09-09T17:27:18Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 1393
+- when: 2022-09-09T17:40:24Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix organizationId null on first login
-- checksum: e870eab360ffb7733cdaa20b42ef349189367d5d0cf08632a5265a90da44ffde
+- kind: docs
+- message: docs: Add ADR for JWT session strategy across packages
+- checksum: 321df19493d3554c89add8cee862254bd88ed4dff44866a457734271276dd855
