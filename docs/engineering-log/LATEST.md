@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1390
-- when: 2022-09-09T15:12:31Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 1391
+- when: 2022-09-09T16:19:26Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add JWT access token issuance behind feature flag
-- checksum: c234808a1da140a0b44f0911b94520f2fc9d5aea2cca467b4db3bfbcbb1354ff
+- message: feat: Add JWT access token issuance for multi-tenant path
+- checksum: 0d041f7be9dad66d1b5d090d3b39137689abcb4a4ef274b41b94a6f47b28ff38
