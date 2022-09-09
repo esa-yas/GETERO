@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1382
-- when: 2022-09-09T10:00:18Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 1383
+- when: 2022-09-09T10:10:44Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: perf
-- message: Reduce N+1 on team member listing after incident review
-- checksum: 25af84f3d72ff636a1476f9b63b3de565a006b18abb0643a3a5682207c56d4f7
+- kind: fix
+- message: Fix password hash comparison timing leak path after incident review
+- checksum: a0b1e39e399e3a915e0e6ca723762dab96e28ab7d07fdbeb874f12a0dc3ff4ae
