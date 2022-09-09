@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1393
-- when: 2022-09-09T17:40:24Z
+- commit_index: 1394
+- when: 2022-09-09T17:41:37Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Add ADR for JWT session strategy across packages
-- checksum: 321df19493d3554c89add8cee862254bd88ed4dff44866a457734271276dd855
+- kind: feat
+- message: feat: Add PostgreSQL docker compose service
+- checksum: b709936d6c62327946d8a092582a9904a763df790b26c6ba4abe37a38c0a18e7
