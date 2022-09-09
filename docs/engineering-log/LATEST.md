@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1381
-- when: 2022-09-09T09:53:04Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 1382
+- when: 2022-09-09T10:00:18Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: test
-- message: Add RBAC deny-path coverage behind feature flag
-- checksum: 4ef763613af768fc91631e609be7adf0a8b7d380c2b2224c380b357229b320ef
+- kind: perf
+- message: Reduce N+1 on team member listing after incident review
+- checksum: 25af84f3d72ff636a1476f9b63b3de565a006b18abb0643a3a5682207c56d4f7
