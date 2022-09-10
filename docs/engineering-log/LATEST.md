@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1405
-- when: 2022-09-10T16:57:30Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 1406
+- when: 2022-09-10T17:40:48Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: perf
-- message: Reduce N+1 on team member listing with better error codes
-- checksum: 03f0d5636b7d018bfadce2cdee8c8686bd71897e3456aa6951d0c7cbc97327ad
+- kind: fix
+- message: Fix department soft-delete filtering
+- checksum: af6d75a47af86078caa1b76302d79b962e3460856d454146e1fbbb83e7420c24

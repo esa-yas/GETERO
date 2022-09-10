@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1405 / 37897
+Progress: 1406 / 37897
 
-- `2022-09-08T17:34:29Z` — **Grace Osei**: Adjust CI cache keys for node modules
 - `2022-09-08T18:09:56Z` — **Marcus Webb**: perf: Cache permission sets in request context (#2367)
 - `2022-09-08T18:32:08Z` — **Marcus Webb**: fix: Fix missing index on audit_logs.created_at after incident review
 - `2022-09-08T19:36:23Z` — **Theo Martin**: fix: Fix JWT expiry skew between api nodes in API gateway
@@ -44,3 +43,4 @@ Progress: 1405 / 37897
 - `2022-09-10T15:29:26Z` — **Elena Rossi**: Add JWT access token issuance in API gateway
 - `2022-09-10T16:07:30Z` — **Sofia Park**: Fix invite token expiry timezone bug (#2404)
 - `2022-09-10T16:57:30Z` — **Noah Okonkwo**: Reduce N+1 on team member listing with better error codes
+- `2022-09-10T17:40:48Z` — **Amira Hassan**: Fix department soft-delete filtering
