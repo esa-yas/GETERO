@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1408
-- when: 2022-09-10T21:11:56Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 1409
+- when: 2022-09-10T23:30:44Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add organization create/list API in API gateway
-- checksum: 1d6cbbce37a343320a55f2bf389b2b27ff137f42e8debddb12785385b5b9e737
+- message: feat: Add refresh token rotation scaffold with better error codes
+- checksum: 161e9ec658b3005db5d4436f36db0cc3f1bb3c5469f7e5ea94d6f881fac64c85
