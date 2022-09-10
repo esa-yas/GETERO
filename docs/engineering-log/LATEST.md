@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1402
-- when: 2022-09-10T14:37:19Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 1403
+- when: 2022-09-10T15:29:26Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
 - kind: feat
-- message: Add monorepo workspace bootstrap
-- checksum: 4cb673b748d168f3a1d94ed4633f037c28918ad1524ac7ce4b19c9bf05f17530
+- message: Add JWT access token issuance in API gateway
+- checksum: 539e8294287b93fbac4dcf27df9c10663e40de1c4c06e3e3447f9585de2f0af1
