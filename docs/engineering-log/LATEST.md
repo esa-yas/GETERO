@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1398
-- when: 2022-09-09T23:29:43Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 1399
+- when: 2022-09-10T11:13:18Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add auth login happy-path test for multi-tenant path
-- checksum: 3388df7de7be450bed8a91cb862be1751540255fae68a2173b68e45680254390
+- kind: refactor
+- message: Refactor error response envelope format
+- checksum: 75c42c13eb9b1cfc9ddad7b81db7d07a5d60a24377465053c04ac5338d2e1024
