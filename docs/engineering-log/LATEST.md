@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1404
-- when: 2022-09-10T16:07:30Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 1405
+- when: 2022-09-10T16:57:30Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix invite token expiry timezone bug (#2404)
-- checksum: 5ae615216c837a9fbc29f5e8c868697eaf50f184bd345ec6f9b4810b89e5aa45
+- kind: perf
+- message: Reduce N+1 on team member listing with better error codes
+- checksum: 03f0d5636b7d018bfadce2cdee8c8686bd71897e3456aa6951d0c7cbc97327ad
