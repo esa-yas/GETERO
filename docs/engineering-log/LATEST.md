@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1406
-- when: 2022-09-10T17:40:48Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 1407
+- when: 2022-09-10T19:12:19Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix department soft-delete filtering
-- checksum: af6d75a47af86078caa1b76302d79b962e3460856d454146e1fbbb83e7420c24
+- kind: chore
+- message: chore: Upgrade TypeScript toolchain
+- checksum: 83955a7946b07816382efab01cf1f3aba50e4a3508543eeba6f4da19cd914034
