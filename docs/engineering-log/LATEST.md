@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1401
-- when: 2022-09-10T14:16:48Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 1402
+- when: 2022-09-10T14:37:19Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
 - kind: feat
-- message: Add activity tracking event emitter after incident review
-- checksum: 73c2c70b4b8d6210e4a8be36123d5d505953e820afb21b0c5ec1bf573550f198
+- message: Add monorepo workspace bootstrap
+- checksum: 4cb673b748d168f3a1d94ed4633f037c28918ad1524ac7ce4b19c9bf05f17530
