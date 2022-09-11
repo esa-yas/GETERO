@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1413
-- when: 2022-09-11T09:07:30Z
+- commit_index: 1414
+- when: 2022-09-11T11:18:34Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix session refresh race on concurrent tabs across packages
-- checksum: 98b6f9e1cb7fe684daabb38f05ff5e6a7febe04b12e9ac913213552cf840d7a7
+- kind: feat
+- message: Add login page and auth form validation with better error codes
+- checksum: 8f68fe4601fc25fbeb2595f9a99637deee0fbe25fad29b597650c4241a273837
