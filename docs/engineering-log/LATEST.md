@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1415
-- when: 2022-09-11T11:41:26Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 1416
+- when: 2022-09-11T14:23:00Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add team membership association table (#2415)
-- checksum: cb897d0e3dd6c94f430a0d68c106d19577da9e068c77e7d40a5e2d093e25ed2a
+- kind: test
+- message: Add auth login happy-path test
+- checksum: 225ac7de9f46a808c82288e793625a78d7595e34d78531e25f443f72b5c01c61
