@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1418
-- when: 2022-09-11T16:46:47Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 1419
+- when: 2022-09-11T16:54:03Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
 - kind: feat
-- message: Add organization create/list API behind feature flag
-- checksum: e9bfb7179b5bbc33aaa74111e7b62b529cbb509bd56afa920857a2d479da6a8a
+- message: feat: Add structured logging with request ids across packages
+- checksum: 3e6ab91da52fcbdcf95c997fcc3f1eb9e77b37e6dabf6db306949485974dfd6e
