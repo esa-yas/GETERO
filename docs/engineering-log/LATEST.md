@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1411
-- when: 2022-09-11T03:40:44Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 1412
+- when: 2022-09-11T08:48:54Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add RBAC middleware for protected routes
-- checksum: 0ee09c7feabb963a3dc64d46458e35f912d8462c73f9cf597098e9c7c9b47e4e
+- kind: fix
+- message: fix: Fix invite token expiry timezone bug (#2412)
+- checksum: 79829e75dcba8866815272735f9905934620ed067a9785cfdf0cf24aef014323
