@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1409
-- when: 2022-09-10T23:30:44Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 1410
+- when: 2022-09-11T03:27:20Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add refresh token rotation scaffold with better error codes
-- checksum: 161e9ec658b3005db5d4436f36db0cc3f1bb3c5469f7e5ea94d6f881fac64c85
+- message: Add refresh token rotation scaffold
+- checksum: ae796ac80ee34fb50ec1447bdbd529339d71994cdb795e91b4d269c107673a3e
