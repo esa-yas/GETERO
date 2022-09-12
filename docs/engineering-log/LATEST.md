@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1439
-- when: 2022-09-12T18:54:18Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 1440
+- when: 2022-09-12T19:06:37Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: feat
-- message: Add activity tracking event emitter
-- checksum: 78d54dd5a3974ccace3fcd4d2bfca3e7fcda35a0df02064524b01724bbf88f1f
+- kind: docs
+- message: docs: Document architecture decision for monorepo behind feature flag
+- checksum: da0470b5c41914371f331ab6031c30e818828efc73501460606a55c502565d4d
