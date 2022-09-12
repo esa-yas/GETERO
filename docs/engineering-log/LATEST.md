@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1431
-- when: 2022-09-12T12:51:55Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 1432
+- when: 2022-09-12T15:51:42Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add RBAC deny-path coverage across packages
-- checksum: 3bd18be219f3e3f0ba08799c3bed25151b60be70daa7bd6193a2d4d8e985c50b
+- kind: docs
+- message: docs: Update contributing guidelines for API modules in API gateway
+- checksum: 6b64d4fad5621507ab2be11394a1e927e8b43fc4bf4c9e0c8aee4a9ed191322e

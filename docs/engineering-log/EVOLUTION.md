@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1431 / 37897
+Progress: 1432 / 37897
 
-- `2022-09-09T17:27:18Z` — **Diego Alvarez**: fix: Fix organizationId null on first login
 - `2022-09-09T17:40:24Z` — **Theo Martin**: docs: Add ADR for JWT session strategy across packages
 - `2022-09-09T17:41:37Z` — **Theo Martin**: feat: Add PostgreSQL docker compose service
 - `2022-09-09T17:48:51Z` — **Noah Okonkwo**: fix: Fix unique email constraint across tenants (#2395)
@@ -44,3 +43,4 @@ Progress: 1431 / 37897
 - `2022-09-12T11:52:25Z` — **Marcus Webb**: Fix department soft-delete filtering
 - `2022-09-12T12:21:58Z` — **Diego Alvarez**: refactor: Refactor error response envelope format
 - `2022-09-12T12:51:55Z` — **Marcus Webb**: test: Add RBAC deny-path coverage across packages
+- `2022-09-12T15:51:42Z` — **Ava Chen**: docs: Update contributing guidelines for API modules in API gateway
