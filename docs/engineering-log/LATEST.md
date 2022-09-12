@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1436
-- when: 2022-09-12T17:52:36Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 1437
+- when: 2022-09-12T17:55:41Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
 - kind: feat
-- message: Add team membership association table (#2436)
-- checksum: 5d98e2f5052a59b215f54a3ec57bb53d1fe1a12ea5f0ff0b21126d2ed269707f
+- message: feat: Add login page and auth form validation for multi-tenant path
+- checksum: 26a5e0d067443d507e6f7b6b0cc6de1cbec284a8289fc1e31fae0b38f7f26fbb
