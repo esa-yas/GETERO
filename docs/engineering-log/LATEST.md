@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1424
-- when: 2022-09-12T08:00:33Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 1425
+- when: 2022-09-12T08:04:11Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: feat
-- message: Add role and permission seed data
-- checksum: 0d111b10d768c2e3ee895d52628e5bf9b3dd753833c02ce458d284270b6b0d6e
+- kind: test
+- message: test: Add integration test for health endpoints across packages
+- checksum: 82bbfb461dfcc61d82c7aaa93ef6422dc0b54d81b93305b85d182c7c0e785495
