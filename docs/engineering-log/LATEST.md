@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1428
-- when: 2022-09-12T10:34:37Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 1429
+- when: 2022-09-12T11:52:25Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: chore
-- message: Add prettier and editorconfig defaults
-- checksum: 36355656521566b9c47e9dba9bfc602da1d37ad15223a045749ec805cd889714
+- kind: fix
+- message: Fix department soft-delete filtering
+- checksum: 545bf29ec4b6dabafd13b5d7cae4e151f47e3d8f1a110f58de5c10ac74b0c84d
