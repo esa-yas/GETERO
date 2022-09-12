@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1440
-- when: 2022-09-12T19:06:37Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 1441
+- when: 2022-09-12T19:46:31Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Document architecture decision for monorepo behind feature flag
-- checksum: da0470b5c41914371f331ab6031c30e818828efc73501460606a55c502565d4d
+- kind: perf
+- message: perf: Add composite index on users.email behind feature flag
+- checksum: 677fa8b60f5cbd9b91a8913954c504a987ce6e74c792e97ce3f66322d7afc9eb
