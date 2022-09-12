@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1421
-- when: 2022-09-12T07:15:58Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 1422
+- when: 2022-09-12T07:19:33Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: feat
-- message: Add monorepo workspace bootstrap (#2421)
-- checksum: a4280a8d375b1586c1868aec082288409cc8384e421421081378bdd3f5b1ec5c
+- kind: fix
+- message: fix: Fix unique email constraint across tenants
+- checksum: df05f0b6b182863fd1add3406497a455dd7f28ef77f7662a71a3b4380d957d8d
