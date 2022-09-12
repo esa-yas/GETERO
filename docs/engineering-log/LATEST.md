@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1437
-- when: 2022-09-12T17:55:41Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 1438
+- when: 2022-09-12T18:18:36Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add login page and auth form validation for multi-tenant path
-- checksum: 26a5e0d067443d507e6f7b6b0cc6de1cbec284a8289fc1e31fae0b38f7f26fbb
+- kind: test
+- message: test: Add auth login happy-path test after incident review
+- checksum: ccfe0f8640d0bf079b51c0fbeb5fd74be72335bf3006e6471e1cbb783e2f88b3
