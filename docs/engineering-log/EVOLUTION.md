@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1430 / 37897
+Progress: 1431 / 37897
 
-- `2022-09-09T16:19:26Z` — **Diego Alvarez**: feat: Add JWT access token issuance for multi-tenant path
 - `2022-09-09T17:27:18Z` — **Diego Alvarez**: fix: Fix organizationId null on first login
 - `2022-09-09T17:40:24Z` — **Theo Martin**: docs: Add ADR for JWT session strategy across packages
 - `2022-09-09T17:41:37Z` — **Theo Martin**: feat: Add PostgreSQL docker compose service
@@ -44,3 +43,4 @@ Progress: 1430 / 37897
 - `2022-09-12T10:34:37Z` — **Jonah Blake**: Add prettier and editorconfig defaults
 - `2022-09-12T11:52:25Z` — **Marcus Webb**: Fix department soft-delete filtering
 - `2022-09-12T12:21:58Z` — **Diego Alvarez**: refactor: Refactor error response envelope format
+- `2022-09-12T12:51:55Z` — **Marcus Webb**: test: Add RBAC deny-path coverage across packages
