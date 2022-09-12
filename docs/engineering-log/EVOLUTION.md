@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1420 / 37897
+Progress: 1421 / 37897
 
-- `2022-09-09T09:53:04Z` — **Jonah Blake**: Add RBAC deny-path coverage behind feature flag
 - `2022-09-09T10:00:18Z` — **Sofia Park**: Reduce N+1 on team member listing after incident review
 - `2022-09-09T10:10:44Z` — **Marcus Webb**: Fix password hash comparison timing leak path after incident review
 - `2022-09-09T10:59:16Z` — **Noah Okonkwo**: Fix prisma client singleton hot-reload leak
@@ -44,3 +43,4 @@ Progress: 1420 / 37897
 - `2022-09-11T16:46:47Z` — **Diego Alvarez**: Add organization create/list API behind feature flag
 - `2022-09-11T16:54:03Z` — **Grace Osei**: feat: Add structured logging with request ids across packages
 - `2022-09-12T04:21:32Z` — **Riley Brooks**: feat: Add tenant context resolver from JWT claims with better error codes
+- `2022-09-12T07:15:58Z` — **Leo Petrov**: Add monorepo workspace bootstrap (#2421)
