@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1448 / 37897
+Progress: 1449 / 37897
 
-- `2022-09-10T23:30:44Z` — **Grace Osei**: feat: Add refresh token rotation scaffold with better error codes
 - `2022-09-11T03:27:20Z` — **Noah Okonkwo**: Add refresh token rotation scaffold
 - `2022-09-11T03:40:44Z` — **Kai Nakamura**: feat: Add RBAC middleware for protected routes
 - `2022-09-11T08:48:54Z` — **Ava Chen**: fix: Fix invite token expiry timezone bug (#2412)
@@ -44,3 +43,4 @@ Progress: 1448 / 37897
 - `2022-09-13T08:43:32Z` — **Ava Chen**: Add user authentication registration endpoint with better error codes
 - `2022-09-13T08:46:01Z` — **Sofia Park**: fix: Fix JWT expiry skew between api nodes behind feature flag
 - `2022-09-13T09:06:53Z` — **Ava Chen**: Pin pnpm workspace package versions
+- `2022-09-13T09:31:53Z` — **Priya Nair**: feat: Add department model and CRUD routes
