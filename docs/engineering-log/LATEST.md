@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1457
-- when: 2022-09-13T13:09:26Z
+- commit_index: 1458
+- when: 2022-09-13T14:45:08Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: docs
-- message: Add ADR for JWT session strategy in API gateway
-- checksum: be2ca01e8d7b032ef2a6ad27e1fd05143a1e58467daf61a4ffe0965b86dfc863
+- kind: feat
+- message: Add tenant context resolver from JWT claims for multi-tenant path
+- checksum: b2d215a0a0406c77462a4dffab64ba5d40ed8b95ae554dc87f6ddc6736cd7acb

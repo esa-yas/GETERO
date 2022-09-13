@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1457 / 37897
+Progress: 1458 / 37897
 
-- `2022-09-11T16:46:47Z` — **Diego Alvarez**: Add organization create/list API behind feature flag
 - `2022-09-11T16:54:03Z` — **Grace Osei**: feat: Add structured logging with request ids across packages
 - `2022-09-12T04:21:32Z` — **Riley Brooks**: feat: Add tenant context resolver from JWT claims with better error codes
 - `2022-09-12T07:15:58Z` — **Leo Petrov**: Add monorepo workspace bootstrap (#2421)
@@ -44,3 +43,4 @@ Progress: 1457 / 37897
 - `2022-09-13T12:10:40Z` — **Theo Martin**: perf: Reduce N+1 on team member listing
 - `2022-09-13T12:54:15Z` — **Noah Okonkwo**: feat: Add environment config validation with zod for multi-tenant path
 - `2022-09-13T13:09:26Z` — **Marcus Webb**: Add ADR for JWT session strategy in API gateway
+- `2022-09-13T14:45:08Z` — **Marcus Webb**: Add tenant context resolver from JWT claims for multi-tenant path
