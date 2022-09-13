@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1446 / 37897
+Progress: 1447 / 37897
 
-- `2022-09-10T19:12:19Z` — **Leo Petrov**: chore: Upgrade TypeScript toolchain
 - `2022-09-10T21:11:56Z` — **Ava Chen**: feat: Add organization create/list API in API gateway
 - `2022-09-10T23:30:44Z` — **Grace Osei**: feat: Add refresh token rotation scaffold with better error codes
 - `2022-09-11T03:27:20Z` — **Noah Okonkwo**: Add refresh token rotation scaffold
@@ -44,3 +43,4 @@ Progress: 1446 / 37897
 - `2022-09-13T06:55:04Z` — **Elena Rossi**: fix: Fix password hash comparison timing leak path
 - `2022-09-13T07:47:46Z` — **Elena Rossi**: Optimize organization membership lookup (#2445)
 - `2022-09-13T08:43:32Z` — **Ava Chen**: Add user authentication registration endpoint with better error codes
+- `2022-09-13T08:46:01Z` — **Sofia Park**: fix: Fix JWT expiry skew between api nodes behind feature flag
