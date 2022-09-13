@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1456
-- when: 2022-09-13T12:54:15Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 1457
+- when: 2022-09-13T13:09:26Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add environment config validation with zod for multi-tenant path
-- checksum: e176acb0360ab261d80056c36477e2f9086e3dadb256c14ab039fcb27caf9175
+- kind: docs
+- message: Add ADR for JWT session strategy in API gateway
+- checksum: be2ca01e8d7b032ef2a6ad27e1fd05143a1e58467daf61a4ffe0965b86dfc863
