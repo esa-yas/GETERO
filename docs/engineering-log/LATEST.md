@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1462
-- when: 2022-09-13T19:01:55Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 1463
+- when: 2022-09-13T19:07:56Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: refactor
-- message: Restructure packages shared types layout behind feature flag
-- checksum: 3fac077f553642011beb3f7d0a9c71bd5117fcd3a6ce1d4356400aef7162ecb6
+- kind: docs
+- message: docs: Clarify local development bootstrap steps (#2463)
+- checksum: 4a31b1413b38058293a23708c8de16a05969bb7322182d5efad94b49cba61472
