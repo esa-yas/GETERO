@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1441
-- when: 2022-09-12T19:46:31Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 1442
+- when: 2022-09-13T04:46:33Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Add composite index on users.email behind feature flag
-- checksum: 677fa8b60f5cbd9b91a8913954c504a987ce6e74c792e97ce3f66322d7afc9eb
+- kind: fix
+- message: fix: Fix unique email constraint across tenants
+- checksum: 07cb1eb4e8fac2a3c866e0d2df8e7bb89730eb584e26eb6d8f50798349657821

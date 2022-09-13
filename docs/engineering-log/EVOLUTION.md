@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1441 / 37897
+Progress: 1442 / 37897
 
-- `2022-09-10T14:37:19Z` — **Riley Brooks**: Add monorepo workspace bootstrap
 - `2022-09-10T15:29:26Z` — **Elena Rossi**: Add JWT access token issuance in API gateway
 - `2022-09-10T16:07:30Z` — **Sofia Park**: Fix invite token expiry timezone bug (#2404)
 - `2022-09-10T16:57:30Z` — **Noah Okonkwo**: Reduce N+1 on team member listing with better error codes
@@ -44,3 +43,4 @@ Progress: 1441 / 37897
 - `2022-09-12T18:54:18Z` — **Leo Petrov**: Add activity tracking event emitter
 - `2022-09-12T19:06:37Z` — **Noah Okonkwo**: docs: Document architecture decision for monorepo behind feature flag
 - `2022-09-12T19:46:31Z` — **Elena Rossi**: perf: Add composite index on users.email behind feature flag
+- `2022-09-13T04:46:33Z` — **Leo Petrov**: fix: Fix unique email constraint across tenants
