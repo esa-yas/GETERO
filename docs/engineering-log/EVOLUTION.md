@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1461 / 37897
+Progress: 1462 / 37897
 
-- `2022-09-12T07:19:33Z` — **Hannah Lind**: fix: Fix unique email constraint across tenants
 - `2022-09-12T07:58:34Z` — **Kai Nakamura**: fix: Fix invite token expiry timezone bug behind feature flag
 - `2022-09-12T08:00:33Z` — **Noah Okonkwo**: Add role and permission seed data
 - `2022-09-12T08:04:11Z` — **Amira Hassan**: test: Add integration test for health endpoints across packages
@@ -44,3 +43,4 @@ Progress: 1461 / 37897
 - `2022-09-13T14:54:25Z` — **Ava Chen**: Fix department soft-delete filtering with better error codes
 - `2022-09-13T15:36:35Z` — **Marcus Webb**: test: Add unit tests for password hashing helpers after incident review
 - `2022-09-13T15:54:36Z` — **Ava Chen**: Add integration test for health endpoints
+- `2022-09-13T19:01:55Z` — **Jonah Blake**: Restructure packages shared types layout behind feature flag
