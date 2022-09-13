@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1444
-- when: 2022-09-13T06:55:04Z
+- commit_index: 1445
+- when: 2022-09-13T07:47:46Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix password hash comparison timing leak path
-- checksum: 3f26a36ed3d23aab4406e11e8348c9a8cb0c74402a78f2c3f8a3ef6fd3157c6e
+- kind: perf
+- message: Optimize organization membership lookup (#2445)
+- checksum: 5b70d8f768c9b78e4f4455bf2e42dd817e14dd7c27916aa22017cf607806fc7b
