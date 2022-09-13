@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1459 / 37897
+Progress: 1460 / 37897
 
-- `2022-09-12T04:21:32Z` — **Riley Brooks**: feat: Add tenant context resolver from JWT claims with better error codes
 - `2022-09-12T07:15:58Z` — **Leo Petrov**: Add monorepo workspace bootstrap (#2421)
 - `2022-09-12T07:19:33Z` — **Hannah Lind**: fix: Fix unique email constraint across tenants
 - `2022-09-12T07:58:34Z` — **Kai Nakamura**: fix: Fix invite token expiry timezone bug behind feature flag
@@ -44,3 +43,4 @@ Progress: 1459 / 37897
 - `2022-09-13T13:09:26Z` — **Marcus Webb**: Add ADR for JWT session strategy in API gateway
 - `2022-09-13T14:45:08Z` — **Marcus Webb**: Add tenant context resolver from JWT claims for multi-tenant path
 - `2022-09-13T14:54:25Z` — **Ava Chen**: Fix department soft-delete filtering with better error codes
+- `2022-09-13T15:36:35Z` — **Marcus Webb**: test: Add unit tests for password hashing helpers after incident review
