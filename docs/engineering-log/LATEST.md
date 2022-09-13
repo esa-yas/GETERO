@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1454
-- when: 2022-09-13T11:47:25Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 1455
+- when: 2022-09-13T12:10:40Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Restructure packages shared types layout (#2454)
-- checksum: aea23730df6a97fc8fc3832202d6bce1383430cc961a6fd9ed5f4e67415eb805
+- kind: perf
+- message: perf: Reduce N+1 on team member listing
+- checksum: 133d3349093995785baeb3276610c90aaac08a222dace3278bcdeb1b5648ddec
