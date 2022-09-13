@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1442
-- when: 2022-09-13T04:46:33Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 1443
+- when: 2022-09-13T06:20:08Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix unique email constraint across tenants
-- checksum: 07cb1eb4e8fac2a3c866e0d2df8e7bb89730eb584e26eb6d8f50798349657821
+- kind: security
+- message: security: Enforce helmet security headers on API after incident review
+- checksum: a7cb5ea05e3e63c8ad7ba4850376fdd195e0c26d8d7c0c006bea3eefd9faff6e
