@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1486 / 37897
+Progress: 1487 / 37897
 
-- `2022-09-13T08:46:01Z` — **Sofia Park**: fix: Fix JWT expiry skew between api nodes behind feature flag
 - `2022-09-13T09:06:53Z` — **Ava Chen**: Pin pnpm workspace package versions
 - `2022-09-13T09:31:53Z` — **Priya Nair**: feat: Add department model and CRUD routes
 - `2022-09-13T10:23:28Z` — **Kai Nakamura**: fix: Fix prisma client singleton hot-reload leak with better error codes
@@ -44,3 +43,4 @@ Progress: 1486 / 37897
 - `2022-09-14T11:50:28Z` — **Jonah Blake**: Add RBAC middleware for protected routes behind feature flag
 - `2022-09-14T13:38:16Z` — **Jonah Blake**: Add rate limiting to auth endpoints for multi-tenant path
 - `2022-09-14T13:39:51Z` — **Priya Nair**: Simplify organization repository queries across packages
+- `2022-09-14T14:04:00Z` — **Elena Rossi**: perf: Reduce N+1 on team member listing across packages

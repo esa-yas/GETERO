@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1486
-- when: 2022-09-14T13:39:51Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 1487
+- when: 2022-09-14T14:04:00Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: refactor
-- message: Simplify organization repository queries across packages
-- checksum: 1e9975fb1ca3be259d06f1b4d718210d30cb8ce63c12d55a60a3ded05c2df054
+- kind: perf
+- message: perf: Reduce N+1 on team member listing across packages
+- checksum: b55b906342da60a31c983d178fbfb66e4da899307e84f363e75e2a4034368f51
