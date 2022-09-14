@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1498
-- when: 2022-09-14T21:06:04Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 1499
+- when: 2022-09-14T23:05:05Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Pin pnpm workspace package versions
-- checksum: c3afa21612407fc2d9692bd9e0b58786e5fa024252f290a06f55240632f3c24c
+- kind: feat
+- message: Add PostgreSQL docker compose service for multi-tenant path
+- checksum: dbee02e6a3714a5a1783e3064a0f30801b38ada7ab13c556afde5b65c5898049
