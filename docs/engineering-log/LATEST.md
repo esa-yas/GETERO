@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1466
-- when: 2022-09-14T01:42:16Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 1467
+- when: 2022-09-14T02:17:38Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
 - kind: chore
-- message: Sync .env.example with new auth vars for multi-tenant path
-- checksum: 16cf453a50f98a3ce7a8443666f38a20155b2e833b3c6fd0a7de2b1e0e48af04
+- message: Add prettier and editorconfig defaults
+- checksum: c2377c0d7a2a26c83ddcca7a693bd9c650d12ff9bb4f52124a0ff2f979a0f313
