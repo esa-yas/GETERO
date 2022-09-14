@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1479
-- when: 2022-09-14T09:03:05Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 1480
+- when: 2022-09-14T09:15:28Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
 - kind: refactor
-- message: Simplify organization repository queries
-- checksum: ade9a28a5778138a05d8648aaf5766f3cfe014da89184dc57a53c7c61e0c24cc
+- message: Refactor error response envelope format with better error codes
+- checksum: bd17a67b38b1cfa81e5cab1123fb15131ab59a79725e8bf373f6b13a3d8f3e95
