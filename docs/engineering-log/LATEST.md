@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1495
-- when: 2022-09-14T18:55:53Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 1496
+- when: 2022-09-14T19:04:14Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Upgrade TypeScript toolchain after incident review
-- checksum: ab8c7315b1e78e63e5cadf11d3b2fbc3fe3c5dfc96ed7d2663f593038efd8f47
+- kind: fix
+- message: Fix JWT expiry skew between api nodes
+- checksum: eec8c04c546cd27eb564b64db89bf435bd11e1ed4452e44de9e00fc4b0678f51
