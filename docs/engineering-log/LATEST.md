@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1489
-- when: 2022-09-14T15:05:05Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 1490
+- when: 2022-09-14T16:15:03Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add unit tests for password hashing helpers across packages
-- checksum: 6a2cce49a0692c0b8aa33e2e3270e146e5bceadc97f7617784e6a71c608b149e
+- kind: security
+- message: security: Enforce helmet security headers on API
+- checksum: 069ab121982860f56f6af2ace37c795d25eb33e9e217fb8125a755a1abeac1ad
