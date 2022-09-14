@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1476
-- when: 2022-09-14T08:13:40Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 1477
+- when: 2022-09-14T08:19:43Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix CORS credentials for local web origin
-- checksum: 7eb625674241ed22e83042c4873bdb50942089619ffabb8c8e4c9b386b713b07
+- kind: test
+- message: Add organization isolation query tests in API gateway
+- checksum: 6c2d8e3318669acbed5c736f0926c57a51a2cd6767646ca445016be2adbfdf91
