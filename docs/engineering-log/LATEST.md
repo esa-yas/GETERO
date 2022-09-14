@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1473
-- when: 2022-09-14T07:21:00Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 1474
+- when: 2022-09-14T08:03:05Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add monorepo workspace bootstrap (#2473)
-- checksum: 6cdb37d848922141b5fde945b2595599f5cdecf6c6b78ad474607415cccf84ae
+- kind: test
+- message: Add RBAC deny-path coverage after incident review
+- checksum: add0b0bb30871a64219d233698d78e84b764e61cae645b4d134a086e0ea7ca5f
