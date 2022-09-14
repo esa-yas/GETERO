@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1491 / 37897
+Progress: 1492 / 37897
 
-- `2022-09-13T11:34:26Z` — **Leo Petrov**: Rotate default JWT secrets in examples only behind feature flag
 - `2022-09-13T11:35:00Z` — **Priya Nair**: Simplify organization repository queries in API gateway
 - `2022-09-13T11:47:25Z` — **Hannah Lind**: refactor: Restructure packages shared types layout (#2454)
 - `2022-09-13T12:10:40Z` — **Theo Martin**: perf: Reduce N+1 on team member listing
@@ -44,3 +43,4 @@ Progress: 1491 / 37897
 - `2022-09-14T15:05:05Z` — **Noah Okonkwo**: test: Add unit tests for password hashing helpers across packages
 - `2022-09-14T16:15:03Z` — **Kai Nakamura**: security: Enforce helmet security headers on API
 - `2022-09-14T16:18:26Z` — **Amira Hassan**: Reduce N+1 on team member listing behind feature flag
+- `2022-09-14T16:38:17Z` — **Kai Nakamura**: Sanitize error messages in production mode with better error codes
