@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1467
-- when: 2022-09-14T02:17:38Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 1468
+- when: 2022-09-14T03:29:41Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: chore
-- message: Add prettier and editorconfig defaults
-- checksum: c2377c0d7a2a26c83ddcca7a693bd9c650d12ff9bb4f52124a0ff2f979a0f313
+- kind: security
+- message: security: Rotate default JWT secrets in examples only across packages
+- checksum: 3c80a89b81b1029a5b7d5bcceb0af69f00a4e79341d69dcb171332fa26933472
