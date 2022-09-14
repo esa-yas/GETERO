@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1497 / 37897
+Progress: 1498 / 37897
 
-- `2022-09-13T14:45:08Z` — **Marcus Webb**: Add tenant context resolver from JWT claims for multi-tenant path
 - `2022-09-13T14:54:25Z` — **Ava Chen**: Fix department soft-delete filtering with better error codes
 - `2022-09-13T15:36:35Z` — **Marcus Webb**: test: Add unit tests for password hashing helpers after incident review
 - `2022-09-13T15:54:36Z` — **Ava Chen**: Add integration test for health endpoints
@@ -44,3 +43,4 @@ Progress: 1497 / 37897
 - `2022-09-14T18:55:53Z` — **Leo Petrov**: chore: Upgrade TypeScript toolchain after incident review
 - `2022-09-14T19:04:14Z` — **Jonah Blake**: Fix JWT expiry skew between api nodes
 - `2022-09-14T20:42:05Z` — **Diego Alvarez**: feat: Add role and permission seed data across packages
+- `2022-09-14T21:06:04Z` — **Sofia Park**: chore: Pin pnpm workspace package versions
