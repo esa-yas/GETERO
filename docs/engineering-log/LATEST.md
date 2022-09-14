@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1475
-- when: 2022-09-14T08:12:40Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 1476
+- when: 2022-09-14T08:13:40Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add RBAC deny-path coverage after incident review
-- checksum: 095d0bac962a4dede0a9d776712044d8da780414fe490800539abd030c3a176b
+- kind: fix
+- message: fix: Fix CORS credentials for local web origin
+- checksum: 7eb625674241ed22e83042c4873bdb50942089619ffabb8c8e4c9b386b713b07
