@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1468 / 37897
+Progress: 1469 / 37897
 
-- `2022-09-12T11:52:25Z` — **Marcus Webb**: Fix department soft-delete filtering
 - `2022-09-12T12:21:58Z` — **Diego Alvarez**: refactor: Refactor error response envelope format
 - `2022-09-12T12:51:55Z` — **Marcus Webb**: test: Add RBAC deny-path coverage across packages
 - `2022-09-12T15:51:42Z` — **Ava Chen**: docs: Update contributing guidelines for API modules in API gateway
@@ -44,3 +43,4 @@ Progress: 1468 / 37897
 - `2022-09-14T01:42:16Z` — **Marcus Webb**: Sync .env.example with new auth vars for multi-tenant path
 - `2022-09-14T02:17:38Z` — **Theo Martin**: Add prettier and editorconfig defaults
 - `2022-09-14T03:29:41Z` — **Marcus Webb**: security: Rotate default JWT secrets in examples only across packages
+- `2022-09-14T04:30:53Z` — **Elena Rossi**: security: Harden password policy validation behind feature flag
