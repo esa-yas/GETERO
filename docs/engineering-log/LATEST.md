@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1494
-- when: 2022-09-14T18:09:09Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 1495
+- when: 2022-09-14T18:55:53Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add organization isolation query tests
-- checksum: ce147d50e0af3bfdfc96a1e53ebe9e7c8a4ebb75170b91677878fa31f55a1351
+- kind: chore
+- message: chore: Upgrade TypeScript toolchain after incident review
+- checksum: ab8c7315b1e78e63e5cadf11d3b2fbc3fe3c5dfc96ed7d2663f593038efd8f47
