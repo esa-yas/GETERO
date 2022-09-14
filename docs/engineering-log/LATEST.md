@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1488
-- when: 2022-09-14T14:22:53Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 1489
+- when: 2022-09-14T15:05:05Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Reduce N+1 on team member listing in API gateway
-- checksum: 841fa1fdcba03d3500f1faea69bba60afc86d95aaf3f0ccffc6971121106a2e1
+- kind: test
+- message: test: Add unit tests for password hashing helpers across packages
+- checksum: 6a2cce49a0692c0b8aa33e2e3270e146e5bceadc97f7617784e6a71c608b149e
