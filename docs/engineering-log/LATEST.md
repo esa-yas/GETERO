@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1492
-- when: 2022-09-14T16:38:17Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 1493
+- when: 2022-09-14T17:25:25Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: security
-- message: Sanitize error messages in production mode with better error codes
-- checksum: e40666093f6567f4757e9eb89a7a967c8ac1f6af52323d0c1afb2536cc8e8194
+- kind: test
+- message: test: Add RBAC deny-path coverage
+- checksum: bc6b61200861ce4875b686a60168891ef7c0ad57539c277f8006426451fe9a52
