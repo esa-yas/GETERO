@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1472
-- when: 2022-09-14T07:05:09Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 1473
+- when: 2022-09-14T07:21:00Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Optimize organization membership lookup across packages
-- checksum: 61e398c2013d14caaea458777c98713556df25a8a3f448bb697c7646d86ea3fd
+- kind: feat
+- message: feat: Add monorepo workspace bootstrap (#2473)
+- checksum: 6cdb37d848922141b5fde945b2595599f5cdecf6c6b78ad474607415cccf84ae
