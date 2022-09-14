@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1496
-- when: 2022-09-14T19:04:14Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 1497
+- when: 2022-09-14T20:42:05Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix JWT expiry skew between api nodes
-- checksum: eec8c04c546cd27eb564b64db89bf435bd11e1ed4452e44de9e00fc4b0678f51
+- kind: feat
+- message: feat: Add role and permission seed data across packages
+- checksum: 05174bbe5ba95759e81d6c41132f7ca17ecd10362717554b260f3c3b2e46121f
