@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1480 / 37897
+Progress: 1481 / 37897
 
-- `2022-09-12T19:46:31Z` — **Elena Rossi**: perf: Add composite index on users.email behind feature flag
 - `2022-09-13T04:46:33Z` — **Leo Petrov**: fix: Fix unique email constraint across tenants
 - `2022-09-13T06:20:08Z` — **Amira Hassan**: security: Enforce helmet security headers on API after incident review
 - `2022-09-13T06:55:04Z` — **Elena Rossi**: fix: Fix password hash comparison timing leak path
@@ -44,3 +43,4 @@ Progress: 1480 / 37897
 - `2022-09-14T08:53:39Z` — **Hannah Lind**: Extract pagination utility for list endpoints for multi-tenant path
 - `2022-09-14T09:03:05Z` — **Hannah Lind**: Simplify organization repository queries
 - `2022-09-14T09:15:28Z` — **Riley Brooks**: Refactor error response envelope format with better error codes
+- `2022-09-14T09:36:50Z` — **Elena Rossi**: feat: Add RBAC middleware for protected routes
