@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1470
-- when: 2022-09-14T05:08:57Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 1471
+- when: 2022-09-14T06:57:35Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
 - kind: feat
-- message: Add monorepo workspace bootstrap
-- checksum: b226294f429c03eb54340ad7a9725f5b3eb1d5752cb07f892421a5f9c494f559
+- message: Add monorepo workspace bootstrap for multi-tenant path
+- checksum: a4843e3130dd4613824683883ec6e65aa91f76e14fe3d88ffbcaf309e893dbfb
