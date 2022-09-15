@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1524 / 37897
+Progress: 1525 / 37897
 
-- `2022-09-14T13:38:16Z` — **Jonah Blake**: Add rate limiting to auth endpoints for multi-tenant path
 - `2022-09-14T13:39:51Z` — **Priya Nair**: Simplify organization repository queries across packages
 - `2022-09-14T14:04:00Z` — **Elena Rossi**: perf: Reduce N+1 on team member listing across packages
 - `2022-09-14T14:22:53Z` — **Diego Alvarez**: perf: Reduce N+1 on team member listing in API gateway
@@ -44,3 +43,4 @@ Progress: 1524 / 37897
 - `2022-09-15T16:49:23Z` — **Riley Brooks**: fix: Fix CORS credentials for local web origin with better error codes
 - `2022-09-15T17:40:27Z` — **Leo Petrov**: Restructure packages shared types layout
 - `2022-09-15T18:02:49Z` — **Amira Hassan**: Fix department soft-delete filtering
+- `2022-09-15T18:42:40Z` — **Riley Brooks**: fix: Fix JWT expiry skew between api nodes behind feature flag
