@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1511
-- when: 2022-09-15T10:29:51Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 1512
+- when: 2022-09-15T11:02:08Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
 - kind: feat
-- message: Add organization create/list API (#2511)
-- checksum: c98f2728e060c3d6f8daab2c8f1f5fc8bc0f171da7f034bb0ad5560a5dfc7b1c
+- message: Add OpenAPI swagger plugin registration for multi-tenant path
+- checksum: 5e8212e5c89a12c36d8036c6e641298c7589b6e898934c432ecf793a990261db
