@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1510
-- when: 2022-09-15T09:53:10Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 1511
+- when: 2022-09-15T10:29:51Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Simplify organization repository queries
-- checksum: 7176d610be810baa7a33e9d3e5606839919fa72e5bf92a554d3a9fc52662d86a
+- kind: feat
+- message: Add organization create/list API (#2511)
+- checksum: c98f2728e060c3d6f8daab2c8f1f5fc8bc0f171da7f034bb0ad5560a5dfc7b1c
