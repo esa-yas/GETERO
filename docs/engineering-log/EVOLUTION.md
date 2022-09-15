@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1499 / 37897
+Progress: 1500 / 37897
 
-- `2022-09-13T15:36:35Z` — **Marcus Webb**: test: Add unit tests for password hashing helpers after incident review
 - `2022-09-13T15:54:36Z` — **Ava Chen**: Add integration test for health endpoints
 - `2022-09-13T19:01:55Z` — **Jonah Blake**: Restructure packages shared types layout behind feature flag
 - `2022-09-13T19:07:56Z` — **Hannah Lind**: docs: Clarify local development bootstrap steps (#2463)
@@ -44,3 +43,4 @@ Progress: 1499 / 37897
 - `2022-09-14T20:42:05Z` — **Diego Alvarez**: feat: Add role and permission seed data across packages
 - `2022-09-14T21:06:04Z` — **Sofia Park**: chore: Pin pnpm workspace package versions
 - `2022-09-14T23:05:05Z` — **Diego Alvarez**: Add PostgreSQL docker compose service for multi-tenant path
+- `2022-09-15T03:07:38Z` — **Diego Alvarez**: Fix missing index on audit_logs.created_at for multi-tenant path
