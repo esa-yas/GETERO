@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1504
-- when: 2022-09-15T07:43:30Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 1505
+- when: 2022-09-15T07:45:52Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: chore
-- message: Pin pnpm workspace package versions behind feature flag
-- checksum: ac0a070e9dcf7e16a67393b46e9fb9cc01f882c4a0e33da4227e4de922ac351c
+- kind: feat
+- message: feat: Add health check endpoints for API
+- checksum: f9ac74ddfaf1ccd37a4201301bdd8ce13fb7430a47ac8f9a6f41b5d26c5d3e34
