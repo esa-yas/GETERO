@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1522
-- when: 2022-09-15T16:49:23Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 1523
+- when: 2022-09-15T17:40:27Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix CORS credentials for local web origin with better error codes
-- checksum: d2deee683c569c819edffd66bd15c872ff16d0365e860f309df47832df7902b7
+- kind: refactor
+- message: Restructure packages shared types layout
+- checksum: 2407cc680e4049c316644433e0cc8b3b862d04879a27bed229ff37b115b23955
