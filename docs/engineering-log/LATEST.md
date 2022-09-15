@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1527
-- when: 2022-09-15T19:24:22Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 1528
+- when: 2022-09-15T19:41:43Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add RBAC deny-path coverage after incident review
-- checksum: 24293b8609d7ddf8acb604972de800f51632846bb714eb16caf33ef283ac4a94
+- kind: perf
+- message: perf: Reduce N+1 on team member listing after incident review
+- checksum: 428e236505bbb6bf50279fad3c09c54fcde74fee709dac32f7310e93a4f8846c
