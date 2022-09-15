@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1530 / 37897
+Progress: 1531 / 37897
 
-- `2022-09-14T16:18:26Z` — **Amira Hassan**: Reduce N+1 on team member listing behind feature flag
 - `2022-09-14T16:38:17Z` — **Kai Nakamura**: Sanitize error messages in production mode with better error codes
 - `2022-09-14T17:25:25Z` — **Theo Martin**: test: Add RBAC deny-path coverage
 - `2022-09-14T18:09:09Z` — **Riley Brooks**: test: Add organization isolation query tests
@@ -44,3 +43,4 @@ Progress: 1530 / 37897
 - `2022-09-15T19:41:43Z` — **Elena Rossi**: perf: Reduce N+1 on team member listing after incident review
 - `2022-09-15T19:43:52Z` — **Amira Hassan**: security: Enforce helmet security headers on API
 - `2022-09-15T19:53:52Z` — **Amira Hassan**: Upgrade TypeScript toolchain
+- `2022-09-15T20:31:19Z` — **Riley Brooks**: Update contributing guidelines for API modules with better error codes
