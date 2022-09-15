@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1503
-- when: 2022-09-15T07:22:16Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 1504
+- when: 2022-09-15T07:43:30Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: security
-- message: security: Harden password policy validation (#2503)
-- checksum: 445833a5a97b471d6006276cdd27456c109a4e7a0ccb1833b7384fef247d4d01
+- kind: chore
+- message: Pin pnpm workspace package versions behind feature flag
+- checksum: ac0a070e9dcf7e16a67393b46e9fb9cc01f882c4a0e33da4227e4de922ac351c
