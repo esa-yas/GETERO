@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1500
-- when: 2022-09-15T03:07:38Z
+- commit_index: 1501
+- when: 2022-09-15T04:52:57Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix missing index on audit_logs.created_at for multi-tenant path
-- checksum: dd93d1bcdd9dd4312db2e4c5bdeba700751105ed4e489527bc0d038902b3e6bb
+- kind: feat
+- message: Add Next.js app shell and routing for multi-tenant path
+- checksum: 3f8d28ac6f41436220141c8a3c28bccb61c77204436b8a9a69a56c71fe648651
