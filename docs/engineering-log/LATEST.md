@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1509
-- when: 2022-09-15T09:14:39Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 1510
+- when: 2022-09-15T09:53:10Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add unit tests for password hashing helpers for multi-tenant path
-- checksum: 1d529b42c2663e59e2cbb39e85c7cd2b32eb7d37aa634f5f88412eca97a30a17
+- kind: refactor
+- message: refactor: Simplify organization repository queries
+- checksum: 7176d610be810baa7a33e9d3e5606839919fa72e5bf92a554d3a9fc52662d86a
