@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1525
-- when: 2022-09-15T18:42:40Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 1526
+- when: 2022-09-15T19:10:21Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix JWT expiry skew between api nodes behind feature flag
-- checksum: 0ab1eea0d3fdc4ba0df0a7237b781a0dd1c688831bcaadcb7c7017f8872311cd
+- kind: perf
+- message: perf: Optimize organization membership lookup for multi-tenant path
+- checksum: 023a06a6e3a55186dae9e6834f91c54c9709ccabd30f4205e1e46f6538fb879b
