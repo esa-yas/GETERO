@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1516 / 37897
+Progress: 1517 / 37897
 
-- `2022-09-14T08:19:43Z` — **Kai Nakamura**: Add organization isolation query tests in API gateway
 - `2022-09-14T08:53:39Z` — **Hannah Lind**: Extract pagination utility for list endpoints for multi-tenant path
 - `2022-09-14T09:03:05Z` — **Hannah Lind**: Simplify organization repository queries
 - `2022-09-14T09:15:28Z` — **Riley Brooks**: Refactor error response envelope format with better error codes
@@ -44,3 +43,4 @@ Progress: 1516 / 37897
 - `2022-09-15T12:46:31Z` — **Kai Nakamura**: Fix unique email constraint across tenants in API gateway
 - `2022-09-15T12:48:05Z` — **Kai Nakamura**: chore: Pin pnpm workspace package versions across packages
 - `2022-09-15T12:49:44Z` — **Kai Nakamura**: Add auth login happy-path test
+- `2022-09-15T14:41:31Z` — **Elena Rossi**: refactor: Refactor auth service into modular handlers
