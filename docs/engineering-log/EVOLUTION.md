@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1513 / 37897
+Progress: 1514 / 37897
 
-- `2022-09-14T08:03:05Z` — **Marcus Webb**: Add RBAC deny-path coverage after incident review
 - `2022-09-14T08:12:40Z` — **Hannah Lind**: test: Add RBAC deny-path coverage after incident review
 - `2022-09-14T08:13:40Z` — **Jonah Blake**: fix: Fix CORS credentials for local web origin
 - `2022-09-14T08:19:43Z` — **Kai Nakamura**: Add organization isolation query tests in API gateway
@@ -44,3 +43,4 @@ Progress: 1513 / 37897
 - `2022-09-15T10:29:51Z` — **Ava Chen**: Add organization create/list API (#2511)
 - `2022-09-15T11:02:08Z` — **Theo Martin**: Add OpenAPI swagger plugin registration for multi-tenant path
 - `2022-09-15T12:19:24Z` — **Kai Nakamura**: fix: Fix password hash comparison timing leak path behind feature flag
+- `2022-09-15T12:46:31Z` — **Kai Nakamura**: Fix unique email constraint across tenants in API gateway
