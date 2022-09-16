@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1552
-- when: 2022-09-16T17:56:32Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 1553
+- when: 2022-09-16T18:48:28Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix missing index on audit_logs.created_at with better error codes
-- checksum: a4de7f3ccf8421693da04ef85c77c710a4671bbc4e87097a0fd5017ef1578364
+- kind: chore
+- message: chore: Upgrade TypeScript toolchain with better error codes
+- checksum: d8b86274165a08866c5a4e582329aebb8222f9bfb7c128c3b955c1967be93ad6
