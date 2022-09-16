@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1556
-- when: 2022-09-16T19:45:16Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 1557
+- when: 2022-09-16T20:38:11Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix prisma client singleton hot-reload leak
-- checksum: 5db59b601848e64ab46af8c4e6934533e6ee31bc36dbf41d108316210c835bf8
+- kind: docs
+- message: docs: Document multi-tenancy isolation rules (#2557)
+- checksum: 2830e48d3ac5eea0fce2f9436658bb51662ee772c403a5d7db2f592b483b7500
