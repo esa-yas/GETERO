@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1534
-- when: 2022-09-16T01:30:24Z
+- commit_index: 1535
+- when: 2022-09-16T07:32:21Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Clarify local development bootstrap steps
-- checksum: b783f69c92acf50c1534404b3f372504f186b1bf5207b312a59c37f771aa46ab
+- kind: security
+- message: security: Sanitize error messages in production mode in API gateway
+- checksum: 0f4c2a72cc066291f4dae700838360d7148bdfbe7cc6dd07d71ffda69eb80c41
