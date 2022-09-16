@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1533 / 37897
+Progress: 1534 / 37897
 
-- `2022-09-14T18:09:09Z` — **Riley Brooks**: test: Add organization isolation query tests
 - `2022-09-14T18:55:53Z` — **Leo Petrov**: chore: Upgrade TypeScript toolchain after incident review
 - `2022-09-14T19:04:14Z` — **Jonah Blake**: Fix JWT expiry skew between api nodes
 - `2022-09-14T20:42:05Z` — **Diego Alvarez**: feat: Add role and permission seed data across packages
@@ -44,3 +43,4 @@ Progress: 1533 / 37897
 - `2022-09-15T20:31:19Z` — **Riley Brooks**: Update contributing guidelines for API modules with better error codes
 - `2022-09-15T20:58:33Z` — **Leo Petrov**: docs: Update contributing guidelines for API modules across packages
 - `2022-09-15T23:13:58Z` — **Kai Nakamura**: Add activity tracking event emitter behind feature flag
+- `2022-09-16T01:30:24Z` — **Riley Brooks**: docs: Clarify local development bootstrap steps
