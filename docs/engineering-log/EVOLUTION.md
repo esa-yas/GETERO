@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1546 / 37897
+Progress: 1547 / 37897
 
-- `2022-09-15T08:35:28Z` — **Marcus Webb**: fix: Fix organizationId null on first login
 - `2022-09-15T08:36:27Z` — **Riley Brooks**: Add user authentication registration endpoint
 - `2022-09-15T09:14:39Z` — **Amira Hassan**: test: Add unit tests for password hashing helpers for multi-tenant path
 - `2022-09-15T09:53:10Z` — **Noah Okonkwo**: refactor: Simplify organization repository queries
@@ -44,3 +43,4 @@ Progress: 1546 / 37897
 - `2022-09-16T14:42:06Z` — **Jonah Blake**: Add unit tests for password hashing helpers
 - `2022-09-16T14:50:09Z` — **Sofia Park**: Refactor tenant middleware shared helper behind feature flag
 - `2022-09-16T15:07:41Z` — **Priya Nair**: chore: Sync .env.example with new auth vars for multi-tenant path
+- `2022-09-16T15:39:14Z` — **Priya Nair**: Refactor error response envelope format
