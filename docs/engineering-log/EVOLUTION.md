@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1553 / 37897
+Progress: 1554 / 37897
 
-- `2022-09-15T12:46:31Z` — **Kai Nakamura**: Fix unique email constraint across tenants in API gateway
 - `2022-09-15T12:48:05Z` — **Kai Nakamura**: chore: Pin pnpm workspace package versions across packages
 - `2022-09-15T12:49:44Z` — **Kai Nakamura**: Add auth login happy-path test
 - `2022-09-15T14:41:31Z` — **Elena Rossi**: refactor: Refactor auth service into modular handlers
@@ -44,3 +43,4 @@ Progress: 1553 / 37897
 - `2022-09-16T17:44:42Z` — **Marcus Webb**: security: Sanitize error messages in production mode
 - `2022-09-16T17:56:32Z` — **Amira Hassan**: fix: Fix missing index on audit_logs.created_at with better error codes
 - `2022-09-16T18:48:28Z` — **Jonah Blake**: chore: Upgrade TypeScript toolchain with better error codes
+- `2022-09-16T18:51:10Z` — **Hannah Lind**: Fix JWT expiry skew between api nodes with better error codes
