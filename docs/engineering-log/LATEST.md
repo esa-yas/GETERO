@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1554
-- when: 2022-09-16T18:51:10Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 1555
+- when: 2022-09-16T19:19:15Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
 - kind: fix
-- message: Fix JWT expiry skew between api nodes with better error codes
-- checksum: 0927d32ea8f996710b3569a0863501ed9e05e8835127816dca69c24894045537
+- message: Fix JWT expiry skew between api nodes
+- checksum: a264df27474741843d5f0cbe7e398d95d18a758896d2bf6565a3308340060de2
