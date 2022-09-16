@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1540
-- when: 2022-09-16T12:33:47Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 1541
+- when: 2022-09-16T13:15:56Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add organization isolation query tests
-- checksum: aa7aadedc571dc9b46d3a0bb5e1a52fdb4b8cee53786e33444cb6a0012d5c2a4
+- kind: refactor
+- message: refactor: Simplify organization repository queries in API gateway
+- checksum: d57bd6c1af8efc7e1f22e5ad2ec6d0c2a5bf4a60381b4161f45e8cca983b197e
