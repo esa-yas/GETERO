@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1549
-- when: 2022-09-16T15:58:37Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 1550
+- when: 2022-09-16T16:03:47Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor auth service into modular handlers
-- checksum: db273ebaf64006b3b55b64626235048e1be9613f88b36d366817e88014b395c7
+- kind: security
+- message: security: Harden password policy validation for multi-tenant path
+- checksum: 42e5d7a38fbf04d52489a1e54682726dcb38e52e8ed9d8d88b06e56e967b8d85
