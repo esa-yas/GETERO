@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1537
-- when: 2022-09-16T09:05:20Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 1538
+- when: 2022-09-16T10:23:40Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add organization isolation query tests
-- checksum: 990b891602276e3ad51ff3b0a6beaf02b7de47edd955b208ef7795d84f4a71d8
+- kind: security
+- message: Rotate default JWT secrets in examples only with better error codes
+- checksum: c9e6bf0332c906b8c5c169b2dda35d8bf51e0c338e5ae74cbfe721ac59ff8f3c
