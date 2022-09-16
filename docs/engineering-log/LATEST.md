@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1536
-- when: 2022-09-16T07:39:58Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 1537
+- when: 2022-09-16T09:05:20Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Reduce N+1 on team member listing behind feature flag
-- checksum: bb397ebe01dbc036838d33f18ab53756f8b75dfde1596831f6565e40343d4c96
+- kind: test
+- message: test: Add organization isolation query tests
+- checksum: 990b891602276e3ad51ff3b0a6beaf02b7de47edd955b208ef7795d84f4a71d8
