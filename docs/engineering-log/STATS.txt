@@ -1,5 +1,5 @@
-commits=1551
+commits=1552
 era=0
 year=2022
-kind=security
-hash=c9425a5cb2515760
+kind=fix
+hash=a4de7f3ccf842169
