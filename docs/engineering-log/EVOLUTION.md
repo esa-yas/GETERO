@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1557 / 37897
+Progress: 1558 / 37897
 
-- `2022-09-15T14:58:56Z` — **Leo Petrov**: fix: Fix organizationId null on first login across packages
 - `2022-09-15T15:36:10Z` — **Priya Nair**: feat: Add JWT access token issuance for multi-tenant path
 - `2022-09-15T16:03:16Z` — **Hannah Lind**: Add audit log table and write helper across packages
 - `2022-09-15T16:39:38Z` — **Ava Chen**: Document architecture decision for monorepo
@@ -44,3 +43,4 @@ Progress: 1557 / 37897
 - `2022-09-16T19:19:15Z` — **Leo Petrov**: Fix JWT expiry skew between api nodes
 - `2022-09-16T19:45:16Z` — **Ava Chen**: Fix prisma client singleton hot-reload leak
 - `2022-09-16T20:38:11Z` — **Riley Brooks**: docs: Document multi-tenancy isolation rules (#2557)
+- `2022-09-16T23:53:22Z` — **Theo Martin**: Add organization create/list API
