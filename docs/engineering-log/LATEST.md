@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1550
-- when: 2022-09-16T16:03:47Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 1551
+- when: 2022-09-16T17:44:42Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
 - kind: security
-- message: security: Harden password policy validation for multi-tenant path
-- checksum: 42e5d7a38fbf04d52489a1e54682726dcb38e52e8ed9d8d88b06e56e967b8d85
+- message: security: Sanitize error messages in production mode
+- checksum: c9425a5cb2515760d64c8b183f1c2b49f0d17d5437ac0e5caf2edc2e36ddfa8e

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1550 / 37897
+Progress: 1551 / 37897
 
-- `2022-09-15T10:29:51Z` — **Ava Chen**: Add organization create/list API (#2511)
 - `2022-09-15T11:02:08Z` — **Theo Martin**: Add OpenAPI swagger plugin registration for multi-tenant path
 - `2022-09-15T12:19:24Z` — **Kai Nakamura**: fix: Fix password hash comparison timing leak path behind feature flag
 - `2022-09-15T12:46:31Z` — **Kai Nakamura**: Fix unique email constraint across tenants in API gateway
@@ -44,3 +43,4 @@ Progress: 1550 / 37897
 - `2022-09-16T15:45:05Z` — **Grace Osei**: fix: Fix JWT expiry skew between api nodes after incident review
 - `2022-09-16T15:58:37Z` — **Priya Nair**: refactor: Refactor auth service into modular handlers
 - `2022-09-16T16:03:47Z` — **Theo Martin**: security: Harden password policy validation for multi-tenant path
+- `2022-09-16T17:44:42Z` — **Marcus Webb**: security: Sanitize error messages in production mode
