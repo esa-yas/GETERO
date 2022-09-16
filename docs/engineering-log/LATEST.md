@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1538
-- when: 2022-09-16T10:23:40Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 1539
+- when: 2022-09-16T11:27:05Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
 - kind: security
-- message: Rotate default JWT secrets in examples only with better error codes
-- checksum: c9e6bf0332c906b8c5c169b2dda35d8bf51e0c338e5ae74cbfe721ac59ff8f3c
+- message: security: Enforce helmet security headers on API
+- checksum: ebbd5a6d50b388cb6d1aa69818b9e885958fc0dc4bc0d187c10ee571329cfe46
