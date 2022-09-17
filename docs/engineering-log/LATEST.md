@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1561
-- when: 2022-09-17T08:12:11Z
+- commit_index: 1562
+- when: 2022-09-17T08:58:38Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add user authentication registration endpoint after incident review
-- checksum: 4d40e6e821eda3b98bbef3458f679f747d48878370ddda6cde89677e09679581
+- kind: docs
+- message: docs: Add ADR for JWT session strategy for multi-tenant path
+- checksum: 71ce45bf920e2515d5e476aec4961347d7dcc6b275b3659d7652680519be479f
