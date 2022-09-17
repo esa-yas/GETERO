@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1567
-- when: 2022-09-17T15:01:12Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 1568
+- when: 2022-09-17T17:26:12Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: feat
-- message: Add Next.js app shell and routing for multi-tenant path
-- checksum: e6fec1f28cd486103b6a74c82fc989d35dda03f09f5db56afddc9ee924ca11dc
+- kind: test
+- message: Add auth login happy-path test after incident review
+- checksum: 6f6b032a70ba80877926ed4633b0df4a5710da2a3af78deb477ac7de52575464
