@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1564
-- when: 2022-09-17T10:11:38Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 1565
+- when: 2022-09-17T13:35:16Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: security
-- message: security: Rotate default JWT secrets in examples only behind feature flag
-- checksum: 77005e3875b8a88866f7cc5df7426708fcaa614c35bfe74f64f6a8a03c82a757
+- kind: chore
+- message: chore: Adjust CI cache keys for node modules (#2565)
+- checksum: 36d223c7a470cbc061a8b8bb7abdac6d21e364d0bde134106058a24ab38ccb97

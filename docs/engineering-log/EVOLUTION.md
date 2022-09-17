@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1564 / 37897
+Progress: 1565 / 37897
 
-- `2022-09-15T18:42:40Z` — **Riley Brooks**: fix: Fix JWT expiry skew between api nodes behind feature flag
 - `2022-09-15T19:10:21Z` — **Sofia Park**: perf: Optimize organization membership lookup for multi-tenant path
 - `2022-09-15T19:24:22Z` — **Priya Nair**: test: Add RBAC deny-path coverage after incident review
 - `2022-09-15T19:41:43Z` — **Elena Rossi**: perf: Reduce N+1 on team member listing after incident review
@@ -44,3 +43,4 @@ Progress: 1564 / 37897
 - `2022-09-17T08:58:38Z` — **Hannah Lind**: docs: Add ADR for JWT session strategy for multi-tenant path
 - `2022-09-17T09:15:19Z` — **Noah Okonkwo**: test: Add organization isolation query tests with better error codes
 - `2022-09-17T10:11:38Z` — **Noah Okonkwo**: security: Rotate default JWT secrets in examples only behind feature flag
+- `2022-09-17T13:35:16Z` — **Theo Martin**: chore: Adjust CI cache keys for node modules (#2565)
