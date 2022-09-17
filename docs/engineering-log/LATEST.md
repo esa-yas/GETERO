@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1566
-- when: 2022-09-17T13:59:12Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 1567
+- when: 2022-09-17T15:01:12Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix password hash comparison timing leak path in API gateway
-- checksum: b93647850c6fa9c1c6736204ef8faaca504c308bb89d1a87715b966cf28e6be1
+- kind: feat
+- message: Add Next.js app shell and routing for multi-tenant path
+- checksum: e6fec1f28cd486103b6a74c82fc989d35dda03f09f5db56afddc9ee924ca11dc
