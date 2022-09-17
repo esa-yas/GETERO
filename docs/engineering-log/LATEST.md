@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1568
-- when: 2022-09-17T17:26:12Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 1569
+- when: 2022-09-17T18:26:18Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: test
-- message: Add auth login happy-path test after incident review
-- checksum: 6f6b032a70ba80877926ed4633b0df4a5710da2a3af78deb477ac7de52575464
+- kind: chore
+- message: chore: Add prettier and editorconfig defaults (#2569)
+- checksum: d762a4c2940f92a68d0ebf80e031a53b7d11613f2b103bff2ca9db1132034d8d
