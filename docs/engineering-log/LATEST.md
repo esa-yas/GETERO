@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1578
-- when: 2022-09-18T10:23:00Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 1579
+- when: 2022-09-18T10:47:47Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Add ADR for JWT session strategy for multi-tenant path
-- checksum: 060fc7042ba5894f3f19649733553b2614b3e798b8c10c1d4b79e7af86b8f92e
+- kind: fix
+- message: fix: Fix missing index on audit_logs.created_at behind feature flag
+- checksum: 230ddad208c2995c4d2bdd833ab2baab15aac409a7c0fd399b1a93958b5e3f21
