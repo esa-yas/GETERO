@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1577 / 37897
+Progress: 1578 / 37897
 
-- `2022-09-16T10:23:40Z` — **Marcus Webb**: Rotate default JWT secrets in examples only with better error codes
 - `2022-09-16T11:27:05Z` — **Sofia Park**: security: Enforce helmet security headers on API
 - `2022-09-16T12:33:47Z` — **Theo Martin**: test: Add organization isolation query tests
 - `2022-09-16T13:15:56Z` — **Leo Petrov**: refactor: Simplify organization repository queries in API gateway
@@ -44,3 +43,4 @@ Progress: 1577 / 37897
 - `2022-09-18T06:15:18Z` — **Elena Rossi**: Add activity tracking event emitter for multi-tenant path
 - `2022-09-18T09:53:35Z` — **Priya Nair**: Add organization create/list API with better error codes
 - `2022-09-18T09:57:32Z` — **Sofia Park**: Add integration test for health endpoints
+- `2022-09-18T10:23:00Z` — **Hannah Lind**: docs: Add ADR for JWT session strategy for multi-tenant path
