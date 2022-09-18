@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1576
-- when: 2022-09-18T09:53:35Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 1577
+- when: 2022-09-18T09:57:32Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: feat
-- message: Add organization create/list API with better error codes
-- checksum: c3bbdd949008feadd8f3496b01b11d7dd48868d5438db8b1350fbc55886e49da
+- kind: test
+- message: Add integration test for health endpoints
+- checksum: af49f270682a71851c005d0a3c5caa6e78147c96b2c6a0c56f26ffec2d641c08
