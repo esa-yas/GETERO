@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1573
-- when: 2022-09-18T01:06:17Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 1574
+- when: 2022-09-18T06:05:07Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: chore
-- message: Add prettier and editorconfig defaults after incident review
-- checksum: af63aed346ef43fa165c49dacf59600d417f875b00a77a5f7428487a365e340c
+- kind: feat
+- message: Add environment config validation with zod
+- checksum: c37031e17dd922dbb7a83f27fb5b2121eadc0027c8df37843d6a75dbad9b9509
