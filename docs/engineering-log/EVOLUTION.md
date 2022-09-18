@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1583 / 37897
+Progress: 1584 / 37897
 
-- `2022-09-16T14:42:06Z` — **Jonah Blake**: Add unit tests for password hashing helpers
 - `2022-09-16T14:50:09Z` — **Sofia Park**: Refactor tenant middleware shared helper behind feature flag
 - `2022-09-16T15:07:41Z` — **Priya Nair**: chore: Sync .env.example with new auth vars for multi-tenant path
 - `2022-09-16T15:39:14Z` — **Priya Nair**: Refactor error response envelope format
@@ -44,3 +43,4 @@ Progress: 1583 / 37897
 - `2022-09-18T12:08:27Z` — **Amira Hassan**: security: Harden password policy validation in API gateway
 - `2022-09-18T12:31:09Z` — **Amira Hassan**: fix: Fix prisma client singleton hot-reload leak
 - `2022-09-18T13:56:34Z` — **Amira Hassan**: fix: Fix department soft-delete filtering across packages
+- `2022-09-18T14:29:30Z` — **Diego Alvarez**: Add role and permission seed data
