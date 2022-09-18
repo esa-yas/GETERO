@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1584 / 37897
+Progress: 1585 / 37897
 
-- `2022-09-16T14:50:09Z` — **Sofia Park**: Refactor tenant middleware shared helper behind feature flag
 - `2022-09-16T15:07:41Z` — **Priya Nair**: chore: Sync .env.example with new auth vars for multi-tenant path
 - `2022-09-16T15:39:14Z` — **Priya Nair**: Refactor error response envelope format
 - `2022-09-16T15:45:05Z` — **Grace Osei**: fix: Fix JWT expiry skew between api nodes after incident review
@@ -44,3 +43,4 @@ Progress: 1584 / 37897
 - `2022-09-18T12:31:09Z` — **Amira Hassan**: fix: Fix prisma client singleton hot-reload leak
 - `2022-09-18T13:56:34Z` — **Amira Hassan**: fix: Fix department soft-delete filtering across packages
 - `2022-09-18T14:29:30Z` — **Diego Alvarez**: Add role and permission seed data
+- `2022-09-18T16:34:31Z` — **Diego Alvarez**: test: Add unit tests for password hashing helpers
