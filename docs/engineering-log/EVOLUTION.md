@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1588 / 37897
+Progress: 1589 / 37897
 
-- `2022-09-16T15:58:37Z` — **Priya Nair**: refactor: Refactor auth service into modular handlers
 - `2022-09-16T16:03:47Z` — **Theo Martin**: security: Harden password policy validation for multi-tenant path
 - `2022-09-16T17:44:42Z` — **Marcus Webb**: security: Sanitize error messages in production mode
 - `2022-09-16T17:56:32Z` — **Amira Hassan**: fix: Fix missing index on audit_logs.created_at with better error codes
@@ -44,3 +43,4 @@ Progress: 1588 / 37897
 - `2022-09-18T17:59:21Z` — **Diego Alvarez**: docs: Document architecture decision for monorepo
 - `2022-09-18T19:30:36Z` — **Marcus Webb**: docs: Add ADR for JWT session strategy for multi-tenant path
 - `2022-09-18T20:06:33Z` — **Marcus Webb**: Refactor tenant middleware shared helper in API gateway
+- `2022-09-18T20:24:21Z` — **Diego Alvarez**: fix: Fix organizationId null on first login across packages
