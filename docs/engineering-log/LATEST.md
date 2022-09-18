@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1572
-- when: 2022-09-17T23:24:59Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 1573
+- when: 2022-09-18T01:06:17Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add auth login happy-path test
-- checksum: e836108c2ba922a915d46c39f2d7b90661404afa098359ed57a78b65a3d06fea
+- kind: chore
+- message: Add prettier and editorconfig defaults after incident review
+- checksum: af63aed346ef43fa165c49dacf59600d417f875b00a77a5f7428487a365e340c
