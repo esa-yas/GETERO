@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1586 / 37897
+Progress: 1587 / 37897
 
-- `2022-09-16T15:39:14Z` — **Priya Nair**: Refactor error response envelope format
 - `2022-09-16T15:45:05Z` — **Grace Osei**: fix: Fix JWT expiry skew between api nodes after incident review
 - `2022-09-16T15:58:37Z` — **Priya Nair**: refactor: Refactor auth service into modular handlers
 - `2022-09-16T16:03:47Z` — **Theo Martin**: security: Harden password policy validation for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 1586 / 37897
 - `2022-09-18T14:29:30Z` — **Diego Alvarez**: Add role and permission seed data
 - `2022-09-18T16:34:31Z` — **Diego Alvarez**: test: Add unit tests for password hashing helpers
 - `2022-09-18T17:59:21Z` — **Diego Alvarez**: docs: Document architecture decision for monorepo
+- `2022-09-18T19:30:36Z` — **Marcus Webb**: docs: Add ADR for JWT session strategy for multi-tenant path
