@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1601 / 37897
+Progress: 1602 / 37897
 
-- `2022-09-17T08:58:38Z` — **Hannah Lind**: docs: Add ADR for JWT session strategy for multi-tenant path
 - `2022-09-17T09:15:19Z` — **Noah Okonkwo**: test: Add organization isolation query tests with better error codes
 - `2022-09-17T10:11:38Z` — **Noah Okonkwo**: security: Rotate default JWT secrets in examples only behind feature flag
 - `2022-09-17T13:35:16Z` — **Theo Martin**: chore: Adjust CI cache keys for node modules (#2565)
@@ -44,3 +43,4 @@ Progress: 1601 / 37897
 - `2022-09-19T07:46:37Z` — **Priya Nair**: fix: Fix CORS credentials for local web origin (#2599)
 - `2022-09-19T07:52:49Z` — **Ava Chen**: perf: Reduce N+1 on team member listing with better error codes
 - `2022-09-19T08:28:12Z` — **Sofia Park**: Add organization create/list API across packages
+- `2022-09-19T09:04:05Z` — **Riley Brooks**: Fix JWT expiry skew between api nodes with better error codes
