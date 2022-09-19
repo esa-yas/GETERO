@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1629
-- when: 2022-09-19T20:48:21Z
+- commit_index: 1630
+- when: 2022-09-19T22:03:59Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: test
-- message: Add auth login happy-path test in API gateway
-- checksum: fc6c700bb89e32795ca7d13a990f909eea33a5e1e39565cc85b1235fc65b378d
+- kind: feat
+- message: feat: Add JWT access token issuance
+- checksum: c0239a6c8f64176a6e8623fde7691f4085295d3322ecb2e609f97a2aa0a5a68d
