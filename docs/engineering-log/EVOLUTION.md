@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1624 / 37897
+Progress: 1625 / 37897
 
-- `2022-09-18T16:34:31Z` — **Diego Alvarez**: test: Add unit tests for password hashing helpers
 - `2022-09-18T17:59:21Z` — **Diego Alvarez**: docs: Document architecture decision for monorepo
 - `2022-09-18T19:30:36Z` — **Marcus Webb**: docs: Add ADR for JWT session strategy for multi-tenant path
 - `2022-09-18T20:06:33Z` — **Marcus Webb**: Refactor tenant middleware shared helper in API gateway
@@ -44,3 +43,4 @@ Progress: 1624 / 37897
 - `2022-09-19T17:59:14Z` — **Priya Nair**: Add organization isolation query tests with better error codes
 - `2022-09-19T18:21:41Z` — **Priya Nair**: security: Add rate limiting to auth endpoints after incident review
 - `2022-09-19T18:24:06Z` — **Priya Nair**: test: Add unit tests for password hashing helpers after incident review
+- `2022-09-19T19:44:20Z` — **Marcus Webb**: refactor: Restructure packages shared types layout

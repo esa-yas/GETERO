@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1624
-- when: 2022-09-19T18:24:06Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 1625
+- when: 2022-09-19T19:44:20Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add unit tests for password hashing helpers after incident review
-- checksum: 7f0a3432f6cbad2d68b82eec46ec9bf0f4219219fa242a0fea217d3e23f11d75
+- kind: refactor
+- message: refactor: Restructure packages shared types layout
+- checksum: 2eb5f2f8e0b3a10ee59d7d1ae9103b611d2beee5c2450b61ef16d5b6d0ba9074
