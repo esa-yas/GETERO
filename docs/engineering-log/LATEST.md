@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1605
-- when: 2022-09-19T10:13:26Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 1606
+- when: 2022-09-19T10:27:30Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
 - kind: security
-- message: security: Sanitize error messages in production mode behind feature flag
-- checksum: 812532f362b0a7c0e5a0c37e2e72c1e6e7fc94b4ae82cff17b01bdc2819cc60a
+- message: security: Enforce helmet security headers on API behind feature flag
+- checksum: 153d49459bf7d0828817c6b948b746c36d08eacaa5f1e4308e0a04e6a2c10e2e

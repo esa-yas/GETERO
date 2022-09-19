@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1605 / 37897
+Progress: 1606 / 37897
 
-- `2022-09-17T13:59:12Z` — **Theo Martin**: fix: Fix password hash comparison timing leak path in API gateway
 - `2022-09-17T15:01:12Z` — **Elena Rossi**: Add Next.js app shell and routing for multi-tenant path
 - `2022-09-17T17:26:12Z` — **Grace Osei**: Add auth login happy-path test after incident review
 - `2022-09-17T18:26:18Z` — **Theo Martin**: chore: Add prettier and editorconfig defaults (#2569)
@@ -44,3 +43,4 @@ Progress: 1605 / 37897
 - `2022-09-19T09:05:56Z` — **Grace Osei**: feat: Add PostgreSQL docker compose service
 - `2022-09-19T09:42:58Z` — **Grace Osei**: security: Harden password policy validation
 - `2022-09-19T10:13:26Z` — **Riley Brooks**: security: Sanitize error messages in production mode behind feature flag
+- `2022-09-19T10:27:30Z` — **Kai Nakamura**: security: Enforce helmet security headers on API behind feature flag
