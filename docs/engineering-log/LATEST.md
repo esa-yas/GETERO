@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1610
-- when: 2022-09-19T14:07:45Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 1611
+- when: 2022-09-19T14:41:35Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add department model and CRUD routes
-- checksum: d2ed0b73de17a773d197a2baf0840876b3ce8d5d668fa55e196e8ef6fb77e8c9
+- message: feat: Add tenant context resolver from JWT claims
+- checksum: 019176768b8518eec76745986edd64f940a4466f8bae7108a3e9b956f792a9ff
