@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1598
-- when: 2022-09-19T07:35:04Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 1599
+- when: 2022-09-19T07:46:37Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor error response envelope format
-- checksum: 97df477523aee35b4207129e14a079cb51655b66a3e4d4658d9abf976bf03fe4
+- kind: fix
+- message: fix: Fix CORS credentials for local web origin (#2599)
+- checksum: 442a98a0647a354510773586dad4ce5530b9fb7d0eb6d177fe8246fd6203f98c
