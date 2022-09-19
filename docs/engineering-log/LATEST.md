@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1597
-- when: 2022-09-19T06:31:08Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 1598
+- when: 2022-09-19T07:35:04Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: docs
-- message: Document architecture decision for monorepo
-- checksum: 4835d7ff22f77d6e1e7a9720b10cf81a0ce0d8e800b2cf9cd7f602c2fc349151
+- kind: refactor
+- message: Refactor error response envelope format
+- checksum: 97df477523aee35b4207129e14a079cb51655b66a3e4d4658d9abf976bf03fe4
