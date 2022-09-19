@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1600
-- when: 2022-09-19T07:52:49Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 1601
+- when: 2022-09-19T08:28:12Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Reduce N+1 on team member listing with better error codes
-- checksum: 6f4094d4aab74f2b4bc8b2bad10d87f176d531b7bd05b23ec9cd91668be241be
+- kind: feat
+- message: Add organization create/list API across packages
+- checksum: 79070e6cf0907c6a4b0e1070f2170b3e387ede87a9210a4abc5cfffb123bbc58
