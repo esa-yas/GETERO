@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1609 / 37897
+Progress: 1610 / 37897
 
-- `2022-09-17T18:48:18Z` — **Theo Martin**: Add RBAC deny-path coverage
 - `2022-09-17T20:37:04Z` — **Leo Petrov**: Harden password policy validation
 - `2022-09-17T23:24:59Z` — **Leo Petrov**: test: Add auth login happy-path test
 - `2022-09-18T01:06:17Z` — **Diego Alvarez**: Add prettier and editorconfig defaults after incident review
@@ -44,3 +43,4 @@ Progress: 1609 / 37897
 - `2022-09-19T12:10:55Z` — **Noah Okonkwo**: feat: Add activity tracking event emitter in API gateway
 - `2022-09-19T13:07:08Z` — **Ava Chen**: feat: Add refresh token rotation scaffold
 - `2022-09-19T13:47:25Z` — **Sofia Park**: Extract pagination utility for list endpoints
+- `2022-09-19T14:07:45Z` — **Ava Chen**: feat: Add department model and CRUD routes
