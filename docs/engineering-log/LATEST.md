@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1623
-- when: 2022-09-19T18:21:41Z
+- commit_index: 1624
+- when: 2022-09-19T18:24:06Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: security
-- message: security: Add rate limiting to auth endpoints after incident review
-- checksum: 2adbb61038127daa68532b80dfa5b802e417421b3a558fba70b22e7645a7a75f
+- kind: test
+- message: test: Add unit tests for password hashing helpers after incident review
+- checksum: 7f0a3432f6cbad2d68b82eec46ec9bf0f4219219fa242a0fea217d3e23f11d75
