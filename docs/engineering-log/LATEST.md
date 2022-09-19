@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1596
-- when: 2022-09-19T05:31:01Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 1597
+- when: 2022-09-19T06:31:08Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix JWT expiry skew between api nodes
-- checksum: 09978028eac2897609641892e1cb255a89104c70a875780cdc5c3ee8fdad1170
+- kind: docs
+- message: Document architecture decision for monorepo
+- checksum: 4835d7ff22f77d6e1e7a9720b10cf81a0ce0d8e800b2cf9cd7f602c2fc349151

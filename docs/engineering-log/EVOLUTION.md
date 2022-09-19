@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1596 / 37897
+Progress: 1597 / 37897
 
-- `2022-09-16T20:38:11Z` — **Riley Brooks**: docs: Document multi-tenancy isolation rules (#2557)
 - `2022-09-16T23:53:22Z` — **Theo Martin**: Add organization create/list API
 - `2022-09-17T04:26:41Z` — **Elena Rossi**: Add user authentication registration endpoint
 - `2022-09-17T06:09:31Z` — **Sofia Park**: Fix CORS credentials for local web origin in API gateway
@@ -44,3 +43,4 @@ Progress: 1596 / 37897
 - `2022-09-19T03:07:43Z` — **Elena Rossi**: perf: Reduce N+1 on team member listing
 - `2022-09-19T04:39:27Z` — **Hannah Lind**: Add composite index on users.email
 - `2022-09-19T05:31:01Z` — **Elena Rossi**: fix: Fix JWT expiry skew between api nodes
+- `2022-09-19T06:31:08Z` — **Grace Osei**: Document architecture decision for monorepo
