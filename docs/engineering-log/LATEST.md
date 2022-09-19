@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1621
-- when: 2022-09-19T17:37:51Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 1622
+- when: 2022-09-19T17:59:14Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: refactor
-- message: Extract pagination utility for list endpoints (#2621)
-- checksum: 98b995726bdc7332379d098b91f36c0c98903ff95dc654faab23eccaf81a8ad9
+- kind: test
+- message: Add organization isolation query tests with better error codes
+- checksum: 89ed858b1c1c5990ff73dcb99b4fb4b7cf6fe576847a4ae93cce427b5fa89acc
