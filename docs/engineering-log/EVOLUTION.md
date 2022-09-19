@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1622 / 37897
+Progress: 1623 / 37897
 
-- `2022-09-18T13:56:34Z` — **Amira Hassan**: fix: Fix department soft-delete filtering across packages
 - `2022-09-18T14:29:30Z` — **Diego Alvarez**: Add role and permission seed data
 - `2022-09-18T16:34:31Z` — **Diego Alvarez**: test: Add unit tests for password hashing helpers
 - `2022-09-18T17:59:21Z` — **Diego Alvarez**: docs: Document architecture decision for monorepo
@@ -44,3 +43,4 @@ Progress: 1622 / 37897
 - `2022-09-19T17:02:26Z` — **Grace Osei**: feat: Add monorepo workspace bootstrap
 - `2022-09-19T17:37:51Z` — **Hannah Lind**: Extract pagination utility for list endpoints (#2621)
 - `2022-09-19T17:59:14Z` — **Priya Nair**: Add organization isolation query tests with better error codes
+- `2022-09-19T18:21:41Z` — **Priya Nair**: security: Add rate limiting to auth endpoints after incident review
