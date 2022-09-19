@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1611
-- when: 2022-09-19T14:41:35Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 1612
+- when: 2022-09-19T15:42:22Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add tenant context resolver from JWT claims
-- checksum: 019176768b8518eec76745986edd64f940a4466f8bae7108a3e9b956f792a9ff
+- message: feat: Add organization create/list API
+- checksum: 861844def98f2be7ff5540d6a25114af53518f43a2f28ae1522ad52189b2e635
