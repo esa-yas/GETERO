@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1616
-- when: 2022-09-19T16:18:25Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 1617
+- when: 2022-09-19T16:25:09Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add integration test for health endpoints
-- checksum: e1142bd6134c020bb733e35f268123cc4c97f1f2cbf0649ab99402d4edf76437
+- kind: fix
+- message: Fix CORS credentials for local web origin across packages
+- checksum: 4dbb0d9e5993ab0915f093fe033d278810d8b3a55ce215071a9b5c78463982bc
