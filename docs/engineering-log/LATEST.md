@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1602
-- when: 2022-09-19T09:04:05Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 1603
+- when: 2022-09-19T09:05:56Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix JWT expiry skew between api nodes with better error codes
-- checksum: 37fca451fbd0ec988acd2166d05c66360cc41c65c04dbb51ae97ad07b96cd67d
+- kind: feat
+- message: feat: Add PostgreSQL docker compose service
+- checksum: 954529db0a73af2208c8f5782ace01ebf6603fc78f5fa1dc792486eb238fa099
