@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1593 / 37897
+Progress: 1594 / 37897
 
-- `2022-09-16T18:51:10Z` — **Hannah Lind**: Fix JWT expiry skew between api nodes with better error codes
 - `2022-09-16T19:19:15Z` — **Leo Petrov**: Fix JWT expiry skew between api nodes
 - `2022-09-16T19:45:16Z` — **Ava Chen**: Fix prisma client singleton hot-reload leak
 - `2022-09-16T20:38:11Z` — **Riley Brooks**: docs: Document multi-tenancy isolation rules (#2557)
@@ -44,3 +43,4 @@ Progress: 1593 / 37897
 - `2022-09-18T23:20:32Z` — **Marcus Webb**: feat: Add monorepo workspace bootstrap in API gateway
 - `2022-09-19T00:40:25Z` — **Elena Rossi**: chore: Add prettier and editorconfig defaults
 - `2022-09-19T02:40:29Z` — **Theo Martin**: Refactor tenant middleware shared helper behind feature flag
+- `2022-09-19T03:07:43Z` — **Elena Rossi**: perf: Reduce N+1 on team member listing
