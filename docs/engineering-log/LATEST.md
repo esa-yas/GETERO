@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1627
-- when: 2022-09-19T20:13:00Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 1628
+- when: 2022-09-19T20:36:57Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix session refresh race on concurrent tabs across packages
-- checksum: 7eeba36f7413586c5702860b88fde1a5725d0bbc29a971d035609e5b50f8d508
+- kind: docs
+- message: docs: Update contributing guidelines for API modules
+- checksum: d89db1f8354976910caec8bce1fd96b1d3395ae842ba783c6068795f7472be1f
