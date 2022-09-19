@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1613
-- when: 2022-09-19T15:48:58Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 1614
+- when: 2022-09-19T15:53:10Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor error response envelope format after incident review
-- checksum: 70b8b88948aa3b2c1c0fb219c55e125d43a9112b166a160588c183a3f750bb82
+- kind: fix
+- message: fix: Fix department soft-delete filtering behind feature flag
+- checksum: f037558571ab3df5fb00f53fdead9f423be3617de0d0020e6e88b01cd0b3a5e5
