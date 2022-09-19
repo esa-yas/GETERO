@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1591
-- when: 2022-09-18T23:20:32Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 1592
+- when: 2022-09-19T00:40:25Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add monorepo workspace bootstrap in API gateway
-- checksum: 531497e4f3bf190528151710b459b1accd86c8cc0ae150e70945e138b796da66
+- kind: chore
+- message: chore: Add prettier and editorconfig defaults
+- checksum: 409be72adb24b4a9135d359c2140b8e3229b96e4ea7ccb2d783a956185fcf10e
