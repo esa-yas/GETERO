@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1630
-- when: 2022-09-19T22:03:59Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 1631
+- when: 2022-09-19T22:58:46Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add JWT access token issuance
-- checksum: c0239a6c8f64176a6e8623fde7691f4085295d3322ecb2e609f97a2aa0a5a68d
+- kind: fix
+- message: Fix CORS credentials for local web origin with better error codes
+- checksum: ce2c079fcf8c8860c704bedb95e3886377bd2ba09afc3b7fb94ceaf4dd3561a7
