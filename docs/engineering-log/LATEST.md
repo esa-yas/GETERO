@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1646
-- when: 2022-09-20T12:51:36Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 1647
+- when: 2022-09-20T13:24:07Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: test
-- message: Add integration test for health endpoints in API gateway
-- checksum: 67231bb29cc939a63ed99a371a7b2db2033758f66ebed534ec2bcdf1ad0bda76
+- kind: fix
+- message: Fix department soft-delete filtering after incident review
+- checksum: 33a41fccd18b22788600bdea6af28f2d265e7356aaaaef2ed5dc096deed045d9
