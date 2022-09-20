@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1656 / 37897
+Progress: 1657 / 37897
 
-- `2022-09-19T16:25:09Z` — **Sofia Park**: Fix CORS credentials for local web origin across packages
 - `2022-09-19T16:30:11Z` — **Ava Chen**: Add Next.js app shell and routing with better error codes
 - `2022-09-19T16:42:39Z` — **Ava Chen**: chore: Sync .env.example with new auth vars after incident review
 - `2022-09-19T17:02:26Z` — **Grace Osei**: feat: Add monorepo workspace bootstrap
@@ -44,3 +43,4 @@ Progress: 1656 / 37897
 - `2022-09-20T19:31:54Z` — **Amira Hassan**: fix: Fix invite token expiry timezone bug (#2654)
 - `2022-09-20T19:44:35Z` — **Noah Okonkwo**: feat: Add team membership association table in API gateway
 - `2022-09-20T19:45:40Z` — **Elena Rossi**: test: Add unit tests for password hashing helpers
+- `2022-09-20T20:08:11Z` — **Priya Nair**: chore: Sync .env.example with new auth vars with better error codes
