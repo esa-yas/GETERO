@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1640
-- when: 2022-09-20T09:54:34Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 1641
+- when: 2022-09-20T10:06:06Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: chore
-- message: Sync .env.example with new auth vars after incident review
-- checksum: bf06629527aecf73e407fbf9d29278713614dd27b90526624c7b92dbf62a4d11
+- kind: perf
+- message: perf: Reduce N+1 on team member listing for multi-tenant path
+- checksum: 512fc68a47d8a6856df25f022c4615f683525af84804eb2079873ced4128c4d0
