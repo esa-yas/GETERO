@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1651 / 37897
+Progress: 1652 / 37897
 
-- `2022-09-19T15:42:22Z` — **Diego Alvarez**: feat: Add organization create/list API
 - `2022-09-19T15:48:58Z` — **Diego Alvarez**: refactor: Refactor error response envelope format after incident review
 - `2022-09-19T15:53:10Z` — **Theo Martin**: fix: Fix department soft-delete filtering behind feature flag
 - `2022-09-19T16:01:58Z` — **Hannah Lind**: Add unit tests for password hashing helpers
@@ -44,3 +43,4 @@ Progress: 1651 / 37897
 - `2022-09-20T15:12:39Z` — **Diego Alvarez**: fix: Fix password hash comparison timing leak path across packages
 - `2022-09-20T16:35:36Z` — **Diego Alvarez**: Fix invite token expiry timezone bug
 - `2022-09-20T16:52:00Z` — **Marcus Webb**: Rotate default JWT secrets in examples only behind feature flag
+- `2022-09-20T17:18:30Z` — **Theo Martin**: Add department model and CRUD routes across packages

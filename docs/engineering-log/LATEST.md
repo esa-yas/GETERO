@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1651
-- when: 2022-09-20T16:52:00Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 1652
+- when: 2022-09-20T17:18:30Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: security
-- message: Rotate default JWT secrets in examples only behind feature flag
-- checksum: 4740abe797f147e742c130c04a0fea1cab1a07817c47f952ed440921baed3fd1
+- kind: feat
+- message: Add department model and CRUD routes across packages
+- checksum: 5e32c12bda384d02a6b2e140f8f292401f42bbd3fe004d8ccc0cdba3cb76e65b
