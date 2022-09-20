@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1665
-- when: 2022-09-20T21:32:44Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 1666
+- when: 2022-09-20T23:43:34Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Update contributing guidelines for API modules
-- checksum: e8b0e6e9faba57617ed95524bdf2967ddd9e5b6e907f497bfdb84abb3b755030
+- kind: refactor
+- message: refactor: Refactor error response envelope format after incident review
+- checksum: 62924d9c11d23f7aaff1dad5ed42272bd284331a751360c33504e064ccbb8ed4
