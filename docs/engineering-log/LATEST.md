@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1661
-- when: 2022-09-20T20:48:12Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 1662
+- when: 2022-09-20T20:51:56Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: perf
-- message: Optimize organization membership lookup with better error codes
-- checksum: aa8a10e56d88724ee79e0a28df11ce7b1c523a8da76177740b2eb1f5f5a3633c
+- kind: docs
+- message: docs: Update contributing guidelines for API modules (#2662)
+- checksum: 65235fc61b7eaced0c9d33fd8cc0b38f9fa4fcbf6277be05f186f621cccb5901
