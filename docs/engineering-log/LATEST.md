@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1632
-- when: 2022-09-20T04:37:57Z
+- commit_index: 1633
+- when: 2022-09-20T05:41:19Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: test
-- message: Add organization isolation query tests with better error codes
-- checksum: 2940b972bdb6dfe53ec719ffae43d5039151265feafad27ce23cde57f9515b9e
+- kind: refactor
+- message: refactor: Restructure packages shared types layout
+- checksum: 93dfab8299bb8d82091d2bf5354dd2b59f782348da0ccb34d87b27a9dcd3c933
