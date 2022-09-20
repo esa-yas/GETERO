@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1662
-- when: 2022-09-20T20:51:56Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 1663
+- when: 2022-09-20T20:57:29Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
 - kind: docs
-- message: docs: Update contributing guidelines for API modules (#2662)
-- checksum: 65235fc61b7eaced0c9d33fd8cc0b38f9fa4fcbf6277be05f186f621cccb5901
+- message: docs: Add ADR for JWT session strategy
+- checksum: 4198d1fc5aa1ef50b446a6b2c71149ce62b6ddef4d519b0a30b9ab6bdca86aa6
