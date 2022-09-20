@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1634
-- when: 2022-09-20T06:42:39Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 1635
+- when: 2022-09-20T07:14:57Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add integration test for health endpoints for multi-tenant path
-- checksum: 77f086236b8cb5ea895a91de5f4cf938db124dd54b02960b258b11640d1ed3a8
+- kind: perf
+- message: Cache permission sets in request context for multi-tenant path
+- checksum: 6cddd8d5a2db70225d7496b37f844dc12a1d1fb0bbb36c07a2305fa79d1c9b14
