@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1641 / 37897
+Progress: 1642 / 37897
 
-- `2022-09-19T09:04:05Z` — **Riley Brooks**: Fix JWT expiry skew between api nodes with better error codes
 - `2022-09-19T09:05:56Z` — **Grace Osei**: feat: Add PostgreSQL docker compose service
 - `2022-09-19T09:42:58Z` — **Grace Osei**: security: Harden password policy validation
 - `2022-09-19T10:13:26Z` — **Riley Brooks**: security: Sanitize error messages in production mode behind feature flag
@@ -44,3 +43,4 @@ Progress: 1641 / 37897
 - `2022-09-20T09:11:36Z` — **Kai Nakamura**: feat: Add structured logging with request ids in API gateway
 - `2022-09-20T09:54:34Z` — **Elena Rossi**: Sync .env.example with new auth vars after incident review
 - `2022-09-20T10:06:06Z` — **Marcus Webb**: perf: Reduce N+1 on team member listing for multi-tenant path
+- `2022-09-20T10:20:54Z` — **Kai Nakamura**: refactor: Refactor error response envelope format in API gateway
