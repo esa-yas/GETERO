@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1649
-- when: 2022-09-20T15:12:39Z
+- commit_index: 1650
+- when: 2022-09-20T16:35:36Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
 - kind: fix
-- message: fix: Fix password hash comparison timing leak path across packages
-- checksum: b0b7a262ce1ea8af3269ef5726aac9d076ac51422d29a34109b6e4efb8c8067b
+- message: Fix invite token expiry timezone bug
+- checksum: b1f2e7ea3a1a11c7a4edc4915ea5bf93995bc9b966d27600249eeb9d33db10fd
