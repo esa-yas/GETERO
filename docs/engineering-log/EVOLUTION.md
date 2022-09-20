@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1653 / 37897
+Progress: 1654 / 37897
 
-- `2022-09-19T15:53:10Z` — **Theo Martin**: fix: Fix department soft-delete filtering behind feature flag
 - `2022-09-19T16:01:58Z` — **Hannah Lind**: Add unit tests for password hashing helpers
 - `2022-09-19T16:18:25Z` — **Noah Okonkwo**: test: Add integration test for health endpoints
 - `2022-09-19T16:25:09Z` — **Sofia Park**: Fix CORS credentials for local web origin across packages
@@ -44,3 +43,4 @@ Progress: 1653 / 37897
 - `2022-09-20T16:52:00Z` — **Marcus Webb**: Rotate default JWT secrets in examples only behind feature flag
 - `2022-09-20T17:18:30Z` — **Theo Martin**: Add department model and CRUD routes across packages
 - `2022-09-20T17:54:43Z` — **Amira Hassan**: Add structured logging with request ids after incident review
+- `2022-09-20T19:31:54Z` — **Amira Hassan**: fix: Fix invite token expiry timezone bug (#2654)
