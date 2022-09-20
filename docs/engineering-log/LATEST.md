@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1663
-- when: 2022-09-20T20:57:29Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 1664
+- when: 2022-09-20T21:24:18Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Add ADR for JWT session strategy
-- checksum: 4198d1fc5aa1ef50b446a6b2c71149ce62b6ddef4d519b0a30b9ab6bdca86aa6
+- kind: test
+- message: Add integration test for health endpoints after incident review
+- checksum: ec7b629e3ab86422768350ba4cc050b776340966ca8711f7e5bc4f187cc231ec
