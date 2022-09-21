@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1678
-- when: 2022-09-21T10:23:36Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 1679
+- when: 2022-09-21T10:30:54Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add login page and auth form validation in API gateway
-- checksum: 6622b0f360930b4a7084e98658cf050cf2d763dd6d7c931b0d068d97dd0c2da3
+- message: Add organization create/list API for multi-tenant path
+- checksum: ca0d0dd99a52ff906c64e8622a08a2db8aa55c5c6d96ddce04cb29c8b786c9d8
