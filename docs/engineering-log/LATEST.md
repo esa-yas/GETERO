@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1689
-- when: 2022-09-21T14:08:14Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 1690
+- when: 2022-09-21T14:16:20Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Document multi-tenancy isolation rules
-- checksum: 1f1114192869013ac544453c590a354584c06582853c020b5f26e438e674f3cc
+- kind: chore
+- message: Pin pnpm workspace package versions
+- checksum: fb388cc9d74a8f602fa8cdce648ab0e6e78805e26fe4550855383328b1aae57f
