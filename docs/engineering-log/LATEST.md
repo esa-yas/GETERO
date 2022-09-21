@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1684
-- when: 2022-09-21T12:16:57Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 1685
+- when: 2022-09-21T12:38:08Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor auth service into modular handlers
-- checksum: b1b90aef46ff3ba734bd0624120e94930fab50c9322a78ea88a26e2317a3b006
+- kind: test
+- message: Add integration test for health endpoints behind feature flag
+- checksum: b27d96ff7894ad1b4f1f981b2a71c315503935ca69aea2b7817b708c3c68b6ab
