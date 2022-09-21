@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1669
-- when: 2022-09-21T06:22:33Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 1670
+- when: 2022-09-21T06:43:46Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: feat
-- message: Add refresh token rotation scaffold after incident review
-- checksum: bde096efc08b8ac38f0bea89c820306f3b16d8d0af802c65cba6bd44415a733b
+- kind: test
+- message: test: Add integration test for health endpoints after incident review
+- checksum: a368f2e12567c7b54682d85e27baa3d5c5fed7402866e685d97e384e17e8bbab
