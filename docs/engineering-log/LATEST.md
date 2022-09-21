@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1666
-- when: 2022-09-20T23:43:34Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 1667
+- when: 2022-09-21T00:08:38Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor error response envelope format after incident review
-- checksum: 62924d9c11d23f7aaff1dad5ed42272bd284331a751360c33504e064ccbb8ed4
+- kind: fix
+- message: fix: Fix invite token expiry timezone bug
+- checksum: 5cdfbe7c4fbc0f885398902b8b72e7efea48395a62086e74580b4b8650ca8bc5
