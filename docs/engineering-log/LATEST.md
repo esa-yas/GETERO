@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1685
-- when: 2022-09-21T12:38:08Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 1686
+- when: 2022-09-21T12:42:32Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: test
-- message: Add integration test for health endpoints behind feature flag
-- checksum: b27d96ff7894ad1b4f1f981b2a71c315503935ca69aea2b7817b708c3c68b6ab
+- kind: refactor
+- message: Refactor tenant middleware shared helper with better error codes
+- checksum: fca249f7cd13403020f7b6f0c8ca1ee8d8480631f03cf05c340656506ec3e515
