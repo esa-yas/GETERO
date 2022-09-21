@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1683
-- when: 2022-09-21T11:18:45Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 1684
+- when: 2022-09-21T12:16:57Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Reduce N+1 on team member listing with better error codes
-- checksum: cb49702e4691dff2e361b51164ede8fb7be488024862177776bebad375f7978a
+- kind: refactor
+- message: refactor: Refactor auth service into modular handlers
+- checksum: b1b90aef46ff3ba734bd0624120e94930fab50c9322a78ea88a26e2317a3b006

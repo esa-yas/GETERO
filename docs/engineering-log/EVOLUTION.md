@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1683 / 37897
+Progress: 1684 / 37897
 
-- `2022-09-20T11:42:09Z` — **Jonah Blake**: test: Add organization isolation query tests behind feature flag
 - `2022-09-20T12:30:14Z` — **Leo Petrov**: refactor: Refactor error response envelope format
 - `2022-09-20T12:51:36Z` — **Kai Nakamura**: Add integration test for health endpoints in API gateway
 - `2022-09-20T13:24:07Z` — **Priya Nair**: Fix department soft-delete filtering after incident review
@@ -44,3 +43,4 @@ Progress: 1683 / 37897
 - `2022-09-21T10:49:22Z` — **Grace Osei**: fix: Fix organizationId null on first login for multi-tenant path
 - `2022-09-21T11:14:36Z` — **Marcus Webb**: Fix department soft-delete filtering after incident review
 - `2022-09-21T11:18:45Z` — **Grace Osei**: perf: Reduce N+1 on team member listing with better error codes
+- `2022-09-21T12:16:57Z` — **Riley Brooks**: refactor: Refactor auth service into modular handlers
