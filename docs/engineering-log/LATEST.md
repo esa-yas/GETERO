@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1686
-- when: 2022-09-21T12:42:32Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 1687
+- when: 2022-09-21T12:47:52Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor tenant middleware shared helper with better error codes
-- checksum: fca249f7cd13403020f7b6f0c8ca1ee8d8480631f03cf05c340656506ec3e515
+- kind: feat
+- message: Add department model and CRUD routes
+- checksum: 5f8225ec98c2584189a355414e9aa91b774fa1d1a1aaf1434439cdcde566a763
