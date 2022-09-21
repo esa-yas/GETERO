@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1671
-- when: 2022-09-21T07:55:00Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 1672
+- when: 2022-09-21T08:00:54Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: feat
-- message: Add OpenAPI swagger plugin registration
-- checksum: c0b5c24d283ba54420551f4cad1267ff24a3ecb93e1cb9ca52ba010c1eb4c44c
+- kind: perf
+- message: perf: Add composite index on users.email (#2672)
+- checksum: 099515545f8cf49466ffc0779d344ea6add11f00549e8bdff0ef4beff771e91e
