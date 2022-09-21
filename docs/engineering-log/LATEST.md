@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1698
-- when: 2022-09-21T20:36:08Z
+- commit_index: 1699
+- when: 2022-09-21T20:47:59Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: refactor
-- message: Restructure packages shared types layout
-- checksum: 139f513f0be4330e6d393155dc4b2dce3599005b1fc94a29fd3584d6ff6e3a50
+- kind: perf
+- message: perf: Optimize organization membership lookup after incident review
+- checksum: 4d41bb9f7855aeb8d1f77085d55b4539b6ad91d332a40ebaac5a5b54dceeea6b
