@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1680 / 37897
+Progress: 1681 / 37897
 
-- `2022-09-20T10:06:06Z` — **Marcus Webb**: perf: Reduce N+1 on team member listing for multi-tenant path
 - `2022-09-20T10:20:54Z` — **Kai Nakamura**: refactor: Refactor error response envelope format in API gateway
 - `2022-09-20T11:38:46Z` — **Priya Nair**: Extract pagination utility for list endpoints in API gateway
 - `2022-09-20T11:42:09Z` — **Jonah Blake**: test: Add organization isolation query tests behind feature flag
@@ -44,3 +43,4 @@ Progress: 1680 / 37897
 - `2022-09-21T10:23:36Z` — **Priya Nair**: feat: Add login page and auth form validation in API gateway
 - `2022-09-21T10:30:54Z` — **Leo Petrov**: Add organization create/list API for multi-tenant path
 - `2022-09-21T10:44:30Z` — **Priya Nair**: chore: Pin pnpm workspace package versions across packages
+- `2022-09-21T10:49:22Z` — **Grace Osei**: fix: Fix organizationId null on first login for multi-tenant path
