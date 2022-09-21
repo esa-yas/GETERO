@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1681
-- when: 2022-09-21T10:49:22Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 1682
+- when: 2022-09-21T11:14:36Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
 - kind: fix
-- message: fix: Fix organizationId null on first login for multi-tenant path
-- checksum: ee08913478df2b397c8f4d881ea1819b5d87c6eab7c803ecdd57e133208689fd
+- message: Fix department soft-delete filtering after incident review
+- checksum: d97afe350274734dd0ef9a32a9642a22a305a3c28511386fc27a18e5c56708ec
