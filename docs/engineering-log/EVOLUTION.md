@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1688 / 37897
+Progress: 1689 / 37897
 
-- `2022-09-20T15:12:39Z` — **Diego Alvarez**: fix: Fix password hash comparison timing leak path across packages
 - `2022-09-20T16:35:36Z` — **Diego Alvarez**: Fix invite token expiry timezone bug
 - `2022-09-20T16:52:00Z` — **Marcus Webb**: Rotate default JWT secrets in examples only behind feature flag
 - `2022-09-20T17:18:30Z` — **Theo Martin**: Add department model and CRUD routes across packages
@@ -44,3 +43,4 @@ Progress: 1688 / 37897
 - `2022-09-21T12:42:32Z` — **Priya Nair**: Refactor tenant middleware shared helper with better error codes
 - `2022-09-21T12:47:52Z` — **Theo Martin**: Add department model and CRUD routes
 - `2022-09-21T13:39:39Z` — **Diego Alvarez**: Add refresh token rotation scaffold behind feature flag
+- `2022-09-21T14:08:14Z` — **Noah Okonkwo**: docs: Document multi-tenancy isolation rules
