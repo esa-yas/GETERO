@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1677
-- when: 2022-09-21T10:15:19Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 1678
+- when: 2022-09-21T10:23:36Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: security
-- message: Add rate limiting to auth endpoints across packages
-- checksum: 1cba852d461df3f7d964f526ed7f67c28162f8e57688b9f2c127a4404739e0d4
+- kind: feat
+- message: feat: Add login page and auth form validation in API gateway
+- checksum: 6622b0f360930b4a7084e98658cf050cf2d763dd6d7c931b0d068d97dd0c2da3
