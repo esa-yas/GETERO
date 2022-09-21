@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1682
-- when: 2022-09-21T11:14:36Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 1683
+- when: 2022-09-21T11:18:45Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix department soft-delete filtering after incident review
-- checksum: d97afe350274734dd0ef9a32a9642a22a305a3c28511386fc27a18e5c56708ec
+- kind: perf
+- message: perf: Reduce N+1 on team member listing with better error codes
+- checksum: cb49702e4691dff2e361b51164ede8fb7be488024862177776bebad375f7978a
