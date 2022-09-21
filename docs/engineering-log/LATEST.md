@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1692
-- when: 2022-09-21T15:04:48Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 1693
+- when: 2022-09-21T15:31:53Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add audit log table and write helper
-- checksum: 6baa2672f761984be304d60a26d39cc16339997d681a2e53d7f02313a5d607e3
+- message: feat: Add PostgreSQL docker compose service
+- checksum: fe5e99c3f78e12fe66fcb3ad0c89084f1e03d21f6116574bb5edf0bbf2dab33b
