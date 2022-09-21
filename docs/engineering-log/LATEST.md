@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1696
-- when: 2022-09-21T18:53:45Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 1697
+- when: 2022-09-21T20:26:55Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix password hash comparison timing leak path behind feature flag
-- checksum: 1a4026efcf1bfefb7f2ac13b44dfb74cd19ea0345ff672919c8a9dd2e84caedd
+- kind: security
+- message: Harden password policy validation across packages
+- checksum: fe9e51250f1e40545bd29d9e832ebbe5378f4194c7fdaf41b1954d6ec76deb63
