@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1674
-- when: 2022-09-21T09:29:46Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 1675
+- when: 2022-09-21T10:06:12Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add integration test for health endpoints
-- checksum: a9ff79648b9cdc9b6220ed091886e131b17f5d731ffc5c8bd72f83f401a19b27
+- kind: feat
+- message: feat: Add Next.js app shell and routing with better error codes
+- checksum: b7979f745e771c79139e8249a50eae6afe7e38079b4a584ee9fe06ce036b8542
