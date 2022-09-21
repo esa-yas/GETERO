@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1672
-- when: 2022-09-21T08:00:54Z
+- commit_index: 1673
+- when: 2022-09-21T09:20:04Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Add composite index on users.email (#2672)
-- checksum: 099515545f8cf49466ffc0779d344ea6add11f00549e8bdff0ef4beff771e91e
+- kind: test
+- message: test: Add unit tests for password hashing helpers across packages
+- checksum: df2a72673ce98558acc60041d222c1dcf685bc1d09ff919aac2adc9329f7095d
