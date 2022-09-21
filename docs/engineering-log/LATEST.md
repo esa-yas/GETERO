@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1670
-- when: 2022-09-21T06:43:46Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 1671
+- when: 2022-09-21T07:55:00Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add integration test for health endpoints after incident review
-- checksum: a368f2e12567c7b54682d85e27baa3d5c5fed7402866e685d97e384e17e8bbab
+- kind: feat
+- message: Add OpenAPI swagger plugin registration
+- checksum: c0b5c24d283ba54420551f4cad1267ff24a3ecb93e1cb9ca52ba010c1eb4c44c

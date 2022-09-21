@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1670 / 37897
+Progress: 1671 / 37897
 
-- `2022-09-19T22:58:46Z` — **Priya Nair**: Fix CORS credentials for local web origin with better error codes
 - `2022-09-20T04:37:57Z` — **Priya Nair**: Add organization isolation query tests with better error codes
 - `2022-09-20T05:41:19Z` — **Priya Nair**: refactor: Restructure packages shared types layout
 - `2022-09-20T06:42:39Z` — **Leo Petrov**: test: Add integration test for health endpoints for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 1670 / 37897
 - `2022-09-21T02:38:36Z` — **Ava Chen**: docs: Document multi-tenancy isolation rules
 - `2022-09-21T06:22:33Z` — **Kai Nakamura**: Add refresh token rotation scaffold after incident review
 - `2022-09-21T06:43:46Z` — **Hannah Lind**: test: Add integration test for health endpoints after incident review
+- `2022-09-21T07:55:00Z` — **Theo Martin**: Add OpenAPI swagger plugin registration
