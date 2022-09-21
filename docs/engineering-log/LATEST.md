@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1679
-- when: 2022-09-21T10:30:54Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 1680
+- when: 2022-09-21T10:44:30Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: feat
-- message: Add organization create/list API for multi-tenant path
-- checksum: ca0d0dd99a52ff906c64e8622a08a2db8aa55c5c6d96ddce04cb29c8b786c9d8
+- kind: chore
+- message: chore: Pin pnpm workspace package versions across packages
+- checksum: c465c796fb284a842c64960e2e4439beb34941a60cb08c4e9946acae34126904
