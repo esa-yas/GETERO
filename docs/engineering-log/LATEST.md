@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1709
-- when: 2022-09-22T08:38:40Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 1710
+- when: 2022-09-22T09:17:16Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: feat
-- message: Add OpenAPI swagger plugin registration
-- checksum: 8beb07152f59aeef587502fd7812148d10ec942f7105fae497897171fedc29e8
+- kind: refactor
+- message: Refactor tenant middleware shared helper
+- checksum: 13e798f1dd9ab427edf71eea7fafa1c644d1ac0edbc7ef35d93187b8b84c66dd
