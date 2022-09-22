@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1706
-- when: 2022-09-22T07:36:45Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 1707
+- when: 2022-09-22T07:45:27Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: security
-- message: Add rate limiting to auth endpoints for multi-tenant path
-- checksum: b6259985f4513a78da37b9550567d1c5fb1878ee3b4579304f91508fa02e141e
+- kind: feat
+- message: Add structured logging with request ids
+- checksum: 1a96d6450af52a7d6730868e93bf67212493411995bd827713b8c356ff23e458
