@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1701
-- when: 2022-09-21T23:01:03Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 1702
+- when: 2022-09-22T00:15:22Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add auth login happy-path test
-- checksum: ec6344ec2e443049f2c3f509e1622e4cf7bafaaf7173ac23aba5cfdd252302c3
+- kind: feat
+- message: feat: Add monorepo workspace bootstrap across packages
+- checksum: ab2812e3779dfeb0a7f11fa4d2bf652774c0f08961a94d20e89485388cdae8fb
