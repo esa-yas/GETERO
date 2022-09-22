@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1727 / 37897
+Progress: 1728 / 37897
 
-- `2022-09-21T13:39:39Z` — **Diego Alvarez**: Add refresh token rotation scaffold behind feature flag
 - `2022-09-21T14:08:14Z` — **Noah Okonkwo**: docs: Document multi-tenancy isolation rules
 - `2022-09-21T14:16:20Z` — **Riley Brooks**: Pin pnpm workspace package versions
 - `2022-09-21T14:42:31Z` — **Elena Rossi**: refactor: Extract pagination utility for list endpoints for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 1727 / 37897
 - `2022-09-22T14:31:22Z` — **Elena Rossi**: refactor: Simplify organization repository queries
 - `2022-09-22T14:32:57Z` — **Leo Petrov**: security: Sanitize error messages in production mode in API gateway
 - `2022-09-22T15:43:41Z` — **Amira Hassan**: Refactor tenant middleware shared helper behind feature flag
+- `2022-09-22T16:10:06Z` — **Theo Martin**: Add tenant context resolver from JWT claims (#2728)
