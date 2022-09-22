@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1703
-- when: 2022-09-22T00:32:17Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 1704
+- when: 2022-09-22T04:01:09Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Add ADR for JWT session strategy after incident review
-- checksum: 6192b1195423897658e777bb58cabbbf58c23298d1bcfa852aae125281cdf6de
+- kind: chore
+- message: chore: Add prettier and editorconfig defaults
+- checksum: d9c8abd7e4397543fd600cb3860fdc2e0ffd72eade6dfe75c9be15429c3b59fe
