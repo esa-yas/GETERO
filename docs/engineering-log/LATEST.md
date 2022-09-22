@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1728
-- when: 2022-09-22T16:10:06Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 1729
+- when: 2022-09-22T16:27:21Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: feat
-- message: Add tenant context resolver from JWT claims (#2728)
-- checksum: 2687500d1c28fd9f09a647b749ffda87a96fc03756e98074c36ec55360901994
+- kind: refactor
+- message: Refactor auth service into modular handlers
+- checksum: 6c9d76fadcacf6c370a1a5d50cb794528a65af625b69c2e9af1defa4a2e33acb
