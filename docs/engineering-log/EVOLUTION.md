@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1705 / 37897
+Progress: 1706 / 37897
 
-- `2022-09-20T23:43:34Z` — **Hannah Lind**: refactor: Refactor error response envelope format after incident review
 - `2022-09-21T00:08:38Z` — **Theo Martin**: fix: Fix invite token expiry timezone bug
 - `2022-09-21T02:38:36Z` — **Ava Chen**: docs: Document multi-tenancy isolation rules
 - `2022-09-21T06:22:33Z` — **Kai Nakamura**: Add refresh token rotation scaffold after incident review
@@ -44,3 +43,4 @@ Progress: 1705 / 37897
 - `2022-09-22T00:32:17Z` — **Riley Brooks**: docs: Add ADR for JWT session strategy after incident review
 - `2022-09-22T04:01:09Z` — **Diego Alvarez**: chore: Add prettier and editorconfig defaults
 - `2022-09-22T04:52:46Z` — **Jonah Blake**: feat: Add PostgreSQL docker compose service across packages
+- `2022-09-22T07:36:45Z` — **Diego Alvarez**: Add rate limiting to auth endpoints for multi-tenant path

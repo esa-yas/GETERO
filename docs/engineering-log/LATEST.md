@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1705
-- when: 2022-09-22T04:52:46Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 1706
+- when: 2022-09-22T07:36:45Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add PostgreSQL docker compose service across packages
-- checksum: e93d16115a1e44680851628dcf93a054fe7590eab20b1077c24bedb3c04a5ee0
+- kind: security
+- message: Add rate limiting to auth endpoints for multi-tenant path
+- checksum: b6259985f4513a78da37b9550567d1c5fb1878ee3b4579304f91508fa02e141e
