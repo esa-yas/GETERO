@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1732 / 37897
+Progress: 1733 / 37897
 
-- `2022-09-21T15:31:53Z` — **Riley Brooks**: feat: Add PostgreSQL docker compose service
 - `2022-09-21T17:19:31Z` — **Riley Brooks**: refactor: Simplify organization repository queries across packages
 - `2022-09-21T18:46:49Z` — **Hannah Lind**: fix: Fix organizationId null on first login with better error codes
 - `2022-09-21T18:53:45Z` — **Grace Osei**: fix: Fix password hash comparison timing leak path behind feature flag
@@ -44,3 +43,4 @@ Progress: 1732 / 37897
 - `2022-09-22T16:28:55Z` — **Priya Nair**: docs: Add ADR for JWT session strategy
 - `2022-09-22T17:33:36Z` — **Elena Rossi**: chore: Adjust CI cache keys for node modules for multi-tenant path
 - `2022-09-22T17:51:55Z` — **Jonah Blake**: Cache permission sets in request context behind feature flag
+- `2022-09-22T19:10:35Z` — **Riley Brooks**: fix: Fix JWT expiry skew between api nodes after incident review
