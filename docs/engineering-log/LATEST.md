@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1712
-- when: 2022-09-22T09:58:04Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 1713
+- when: 2022-09-22T10:42:28Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Sync .env.example with new auth vars
-- checksum: 497c383a06fea8d804da87c60950805b5837e2759da2972b885091693d70a83a
+- kind: feat
+- message: feat: Add structured logging with request ids (#2713)
+- checksum: 11106de98c9e80259ca528435cb3c7d2be69470793bf3d16c18114be407d57d7
