@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1721 / 37897
+Progress: 1722 / 37897
 
-- `2022-09-21T11:14:36Z` — **Marcus Webb**: Fix department soft-delete filtering after incident review
 - `2022-09-21T11:18:45Z` — **Grace Osei**: perf: Reduce N+1 on team member listing with better error codes
 - `2022-09-21T12:16:57Z` — **Riley Brooks**: refactor: Refactor auth service into modular handlers
 - `2022-09-21T12:38:08Z` — **Diego Alvarez**: Add integration test for health endpoints behind feature flag
@@ -44,3 +43,4 @@ Progress: 1721 / 37897
 - `2022-09-22T11:58:21Z` — **Ava Chen**: Add role and permission seed data after incident review
 - `2022-09-22T12:02:20Z` — **Diego Alvarez**: test: Add RBAC deny-path coverage in API gateway
 - `2022-09-22T12:08:34Z` — **Diego Alvarez**: Reduce N+1 on team member listing behind feature flag
+- `2022-09-22T12:54:17Z` — **Theo Martin**: docs: Document multi-tenancy isolation rules
