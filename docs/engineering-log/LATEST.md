@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1713
-- when: 2022-09-22T10:42:28Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 1714
+- when: 2022-09-22T11:20:04Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add structured logging with request ids (#2713)
-- checksum: 11106de98c9e80259ca528435cb3c7d2be69470793bf3d16c18114be407d57d7
+- kind: perf
+- message: Optimize organization membership lookup in API gateway
+- checksum: 1b0280fb8572b6d07a290eec1b2d460b9b5a92f165bce04ad562d80aca08d56f
