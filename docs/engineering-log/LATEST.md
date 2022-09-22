@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1702
-- when: 2022-09-22T00:15:22Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 1703
+- when: 2022-09-22T00:32:17Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add monorepo workspace bootstrap across packages
-- checksum: ab2812e3779dfeb0a7f11fa4d2bf652774c0f08961a94d20e89485388cdae8fb
+- kind: docs
+- message: docs: Add ADR for JWT session strategy after incident review
+- checksum: 6192b1195423897658e777bb58cabbbf58c23298d1bcfa852aae125281cdf6de
