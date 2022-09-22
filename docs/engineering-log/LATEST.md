@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1707
-- when: 2022-09-22T07:45:27Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 1708
+- when: 2022-09-22T08:31:44Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: feat
-- message: Add structured logging with request ids
-- checksum: 1a96d6450af52a7d6730868e93bf67212493411995bd827713b8c356ff23e458
+- kind: fix
+- message: fix: Fix missing index on audit_logs.created_at across packages
+- checksum: aa534c52da625386a6ac635651bec1c6450858ba0bc8ef290befb4a7e877c783
