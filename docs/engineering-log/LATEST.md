@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1716
-- when: 2022-09-22T11:25:02Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 1717
+- when: 2022-09-22T11:27:27Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix department soft-delete filtering
-- checksum: 508106762d4c5f5e1f8af2a498474cf5e8c735667e2db220b7c29c8fcd4d8e3f
+- kind: perf
+- message: perf: Optimize organization membership lookup for multi-tenant path
+- checksum: b4ea9e4daa289086d7e32d56797f5789931ec89eb36163c8f9b5443a38301bc4
