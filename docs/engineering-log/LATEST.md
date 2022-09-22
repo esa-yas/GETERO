@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1729
-- when: 2022-09-22T16:27:21Z
+- commit_index: 1730
+- when: 2022-09-22T16:28:55Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor auth service into modular handlers
-- checksum: 6c9d76fadcacf6c370a1a5d50cb794528a65af625b69c2e9af1defa4a2e33acb
+- kind: docs
+- message: docs: Add ADR for JWT session strategy
+- checksum: 8591a1c01c2e74de52481014d46723ef7c79a3ca88d59ce04ae1531f8ad36339
