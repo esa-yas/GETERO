@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1717 / 37897
+Progress: 1718 / 37897
 
-- `2022-09-21T10:23:36Z` — **Priya Nair**: feat: Add login page and auth form validation in API gateway
 - `2022-09-21T10:30:54Z` — **Leo Petrov**: Add organization create/list API for multi-tenant path
 - `2022-09-21T10:44:30Z` — **Priya Nair**: chore: Pin pnpm workspace package versions across packages
 - `2022-09-21T10:49:22Z` — **Grace Osei**: fix: Fix organizationId null on first login for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 1717 / 37897
 - `2022-09-22T11:24:48Z` — **Priya Nair**: security: Rotate default JWT secrets in examples only after incident review
 - `2022-09-22T11:25:02Z` — **Amira Hassan**: fix: Fix department soft-delete filtering
 - `2022-09-22T11:27:27Z` — **Jonah Blake**: perf: Optimize organization membership lookup for multi-tenant path
+- `2022-09-22T11:31:06Z` — **Grace Osei**: docs: Add ADR for JWT session strategy across packages

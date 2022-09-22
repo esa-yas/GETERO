@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1717
-- when: 2022-09-22T11:27:27Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 1718
+- when: 2022-09-22T11:31:06Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Optimize organization membership lookup for multi-tenant path
-- checksum: b4ea9e4daa289086d7e32d56797f5789931ec89eb36163c8f9b5443a38301bc4
+- kind: docs
+- message: docs: Add ADR for JWT session strategy across packages
+- checksum: 1f9bfbbcd667d16c4317e7dd2015b61c8b72e005b52b89e5d9df66337f883945
