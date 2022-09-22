@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1714
-- when: 2022-09-22T11:20:04Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 1715
+- when: 2022-09-22T11:24:48Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: perf
-- message: Optimize organization membership lookup in API gateway
-- checksum: 1b0280fb8572b6d07a290eec1b2d460b9b5a92f165bce04ad562d80aca08d56f
+- kind: security
+- message: security: Rotate default JWT secrets in examples only after incident review
+- checksum: de0f668b2cf7b6750a3966c74c7447f7778ee660f8b0ad5917ae7735b95a5cee
