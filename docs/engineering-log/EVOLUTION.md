@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1715 / 37897
+Progress: 1716 / 37897
 
-- `2022-09-21T10:08:42Z` — **Elena Rossi**: fix: Fix invite token expiry timezone bug after incident review
 - `2022-09-21T10:15:19Z` — **Hannah Lind**: Add rate limiting to auth endpoints across packages
 - `2022-09-21T10:23:36Z` — **Priya Nair**: feat: Add login page and auth form validation in API gateway
 - `2022-09-21T10:30:54Z` — **Leo Petrov**: Add organization create/list API for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 1715 / 37897
 - `2022-09-22T10:42:28Z` — **Diego Alvarez**: feat: Add structured logging with request ids (#2713)
 - `2022-09-22T11:20:04Z` — **Theo Martin**: Optimize organization membership lookup in API gateway
 - `2022-09-22T11:24:48Z` — **Priya Nair**: security: Rotate default JWT secrets in examples only after incident review
+- `2022-09-22T11:25:02Z` — **Amira Hassan**: fix: Fix department soft-delete filtering
