@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1725 / 37897
+Progress: 1726 / 37897
 
-- `2022-09-21T12:42:32Z` — **Priya Nair**: Refactor tenant middleware shared helper with better error codes
 - `2022-09-21T12:47:52Z` — **Theo Martin**: Add department model and CRUD routes
 - `2022-09-21T13:39:39Z` — **Diego Alvarez**: Add refresh token rotation scaffold behind feature flag
 - `2022-09-21T14:08:14Z` — **Noah Okonkwo**: docs: Document multi-tenancy isolation rules
@@ -44,3 +43,4 @@ Progress: 1725 / 37897
 - `2022-09-22T13:42:25Z` — **Grace Osei**: chore: Upgrade TypeScript toolchain
 - `2022-09-22T13:59:08Z` — **Elena Rossi**: security: Enforce helmet security headers on API
 - `2022-09-22T14:31:22Z` — **Elena Rossi**: refactor: Simplify organization repository queries
+- `2022-09-22T14:32:57Z` — **Leo Petrov**: security: Sanitize error messages in production mode in API gateway
