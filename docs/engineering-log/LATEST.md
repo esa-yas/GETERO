@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1744
-- when: 2022-09-23T07:43:39Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 1745
+- when: 2022-09-23T08:09:06Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add PostgreSQL docker compose service with better error codes
-- checksum: 0d27b2c80e311a1b78fc5cedfd6f14fc2d593bcdb9cb68190293208a400620a1
+- kind: chore
+- message: Adjust CI cache keys for node modules with better error codes
+- checksum: 3beb3dfba7f0438c249b3b41cf5c8af42960a286111b0d53c73c91d80662a67a
