@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1739
-- when: 2022-09-23T03:49:27Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 1740
+- when: 2022-09-23T05:01:32Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: feat
-- message: Add health check endpoints for API
-- checksum: 15d72c3d46756a89b64bc5bd7fa8920bc40e465eb26cbacd74a957998e0d8a9d
+- kind: fix
+- message: Fix missing index on audit_logs.created_at after incident review
+- checksum: f2ed565ce7f49ae731369976fec608528ac4421dde0786cbeef9a0d14a3ffc0e
