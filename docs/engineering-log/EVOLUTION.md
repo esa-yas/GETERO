@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1749 / 37897
+Progress: 1750 / 37897
 
-- `2022-09-22T09:17:16Z` — **Ava Chen**: Refactor tenant middleware shared helper
 - `2022-09-22T09:34:48Z` — **Grace Osei**: docs: Clarify local development bootstrap steps in API gateway
 - `2022-09-22T09:58:04Z` — **Riley Brooks**: chore: Sync .env.example with new auth vars
 - `2022-09-22T10:42:28Z` — **Diego Alvarez**: feat: Add structured logging with request ids (#2713)
@@ -44,3 +43,4 @@ Progress: 1749 / 37897
 - `2022-09-23T09:11:50Z` — **Marcus Webb**: Add rate limiting to auth endpoints for multi-tenant path
 - `2022-09-23T10:03:54Z` — **Amira Hassan**: Add auth login happy-path test
 - `2022-09-23T10:31:40Z` — **Marcus Webb**: Add tenant context resolver from JWT claims
+- `2022-09-23T10:43:41Z` — **Marcus Webb**: Add department model and CRUD routes in API gateway
