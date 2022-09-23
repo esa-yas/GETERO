@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1755
-- when: 2022-09-23T14:14:04Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 1756
+- when: 2022-09-23T14:21:42Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: security
-- message: security: Harden password policy validation with better error codes
-- checksum: fa89808fc4a02ff0454badfa72866f363704f395d10a3747d07c1f38532e0f6c
+- kind: feat
+- message: feat: Add initial Prisma schema for organizations after incident review
+- checksum: a3ac97ffe17be814ef996743c66b42d24af0f7403a216c9bc364a900d51178e6
