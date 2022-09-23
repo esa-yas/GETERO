@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1756
-- when: 2022-09-23T14:21:42Z
+- commit_index: 1757
+- when: 2022-09-23T14:37:47Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add initial Prisma schema for organizations after incident review
-- checksum: a3ac97ffe17be814ef996743c66b42d24af0f7403a216c9bc364a900d51178e6
+- kind: test
+- message: Add RBAC deny-path coverage after incident review
+- checksum: 273470fe03714bf41cfd46d3c62cc32442875971d3cc9149127faf9c120175ea
