@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1753
-- when: 2022-09-23T13:59:06Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 1754
+- when: 2022-09-23T14:05:54Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add health check endpoints for API after incident review
-- checksum: 196ff141a1e0c25c39dfdfcc546d4c3f8354803e23d17f5d5f9920ec3a4b7e65
+- kind: refactor
+- message: Refactor auth service into modular handlers with better error codes
+- checksum: 904343dba2f93c22f528d9c1349e449a1f3266471c2956713bc00e23396e91a7
