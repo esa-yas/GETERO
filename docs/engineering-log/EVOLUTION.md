@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1761 / 37897
+Progress: 1762 / 37897
 
-- `2022-09-22T12:54:17Z` — **Theo Martin**: docs: Document multi-tenancy isolation rules
 - `2022-09-22T13:42:25Z` — **Grace Osei**: chore: Upgrade TypeScript toolchain
 - `2022-09-22T13:59:08Z` — **Elena Rossi**: security: Enforce helmet security headers on API
 - `2022-09-22T14:31:22Z` — **Elena Rossi**: refactor: Simplify organization repository queries
@@ -44,3 +43,4 @@ Progress: 1761 / 37897
 - `2022-09-23T15:22:26Z` — **Elena Rossi**: perf: Add composite index on users.email (#2759)
 - `2022-09-23T15:31:44Z` — **Jonah Blake**: Add unit tests for password hashing helpers behind feature flag
 - `2022-09-23T15:53:04Z` — **Leo Petrov**: feat: Add initial Prisma schema for organizations (#2761)
+- `2022-09-23T17:59:58Z` — **Leo Petrov**: Document multi-tenancy isolation rules behind feature flag

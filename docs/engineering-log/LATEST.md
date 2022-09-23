@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1761
-- when: 2022-09-23T15:53:04Z
+- commit_index: 1762
+- when: 2022-09-23T17:59:58Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add initial Prisma schema for organizations (#2761)
-- checksum: 7f8bed95fd6ca611517865aaa4af255b49313e4271832d6b43be25813ef30f51
+- kind: docs
+- message: Document multi-tenancy isolation rules behind feature flag
+- checksum: ee2da1732b3f92029e6425ea3d105296a7be1437b895b711c3e2f030a9f69890
