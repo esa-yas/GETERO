@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1762
-- when: 2022-09-23T17:59:58Z
+- commit_index: 1763
+- when: 2022-09-23T18:12:43Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: docs
-- message: Document multi-tenancy isolation rules behind feature flag
-- checksum: ee2da1732b3f92029e6425ea3d105296a7be1437b895b711c3e2f030a9f69890
+- kind: perf
+- message: perf: Reduce N+1 on team member listing with better error codes
+- checksum: 30d33dd2250383b2a24f99218fcda068c41a14fbcb76c656cb769976f7417266
