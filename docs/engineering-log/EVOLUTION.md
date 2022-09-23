@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1746 / 37897
+Progress: 1747 / 37897
 
-- `2022-09-22T07:45:27Z` — **Jonah Blake**: Add structured logging with request ids
 - `2022-09-22T08:31:44Z` — **Diego Alvarez**: fix: Fix missing index on audit_logs.created_at across packages
 - `2022-09-22T08:38:40Z` — **Grace Osei**: Add OpenAPI swagger plugin registration
 - `2022-09-22T09:17:16Z` — **Ava Chen**: Refactor tenant middleware shared helper
@@ -44,3 +43,4 @@ Progress: 1746 / 37897
 - `2022-09-23T07:43:39Z` — **Theo Martin**: feat: Add PostgreSQL docker compose service with better error codes
 - `2022-09-23T08:09:06Z` — **Riley Brooks**: Adjust CI cache keys for node modules with better error codes
 - `2022-09-23T08:19:26Z` — **Theo Martin**: perf: Reduce N+1 on team member listing
+- `2022-09-23T09:11:50Z` — **Marcus Webb**: Add rate limiting to auth endpoints for multi-tenant path

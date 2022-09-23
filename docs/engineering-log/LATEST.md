@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1746
-- when: 2022-09-23T08:19:26Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 1747
+- when: 2022-09-23T09:11:50Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Reduce N+1 on team member listing
-- checksum: 09ed0d816971dd7f6158f436f0c0f846386be560fc7197a7677141a1d5a92e35
+- kind: security
+- message: Add rate limiting to auth endpoints for multi-tenant path
+- checksum: de554de139230a4ec0d0f152b697ebd07f3f2edeec650e403bf0f1f3d3bfe155
