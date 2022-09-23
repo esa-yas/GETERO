@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1742 / 37897
+Progress: 1743 / 37897
 
-- `2022-09-22T00:32:17Z` — **Riley Brooks**: docs: Add ADR for JWT session strategy after incident review
 - `2022-09-22T04:01:09Z` — **Diego Alvarez**: chore: Add prettier and editorconfig defaults
 - `2022-09-22T04:52:46Z` — **Jonah Blake**: feat: Add PostgreSQL docker compose service across packages
 - `2022-09-22T07:36:45Z` — **Diego Alvarez**: Add rate limiting to auth endpoints for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 1742 / 37897
 - `2022-09-23T05:01:32Z` — **Riley Brooks**: Fix missing index on audit_logs.created_at after incident review
 - `2022-09-23T07:18:01Z` — **Diego Alvarez**: test: Add auth login happy-path test in API gateway
 - `2022-09-23T07:34:31Z` — **Leo Petrov**: Refactor error response envelope format for multi-tenant path
+- `2022-09-23T07:36:18Z` — **Theo Martin**: Add health check endpoints for API behind feature flag
