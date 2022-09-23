@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1748 / 37897
+Progress: 1749 / 37897
 
-- `2022-09-22T08:38:40Z` — **Grace Osei**: Add OpenAPI swagger plugin registration
 - `2022-09-22T09:17:16Z` — **Ava Chen**: Refactor tenant middleware shared helper
 - `2022-09-22T09:34:48Z` — **Grace Osei**: docs: Clarify local development bootstrap steps in API gateway
 - `2022-09-22T09:58:04Z` — **Riley Brooks**: chore: Sync .env.example with new auth vars
@@ -44,3 +43,4 @@ Progress: 1748 / 37897
 - `2022-09-23T08:19:26Z` — **Theo Martin**: perf: Reduce N+1 on team member listing
 - `2022-09-23T09:11:50Z` — **Marcus Webb**: Add rate limiting to auth endpoints for multi-tenant path
 - `2022-09-23T10:03:54Z` — **Amira Hassan**: Add auth login happy-path test
+- `2022-09-23T10:31:40Z` — **Marcus Webb**: Add tenant context resolver from JWT claims

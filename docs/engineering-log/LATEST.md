@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1748
-- when: 2022-09-23T10:03:54Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 1749
+- when: 2022-09-23T10:31:40Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: test
-- message: Add auth login happy-path test
-- checksum: 53331b76df693bacdbfef5fdbf00902cdc111744bc735b51dbe7b00ac84161e5
+- kind: feat
+- message: Add tenant context resolver from JWT claims
+- checksum: 067225ad531d437eae8ff6b7e7e1a0a115b698ede82aace440d0c4535c11a9e6
