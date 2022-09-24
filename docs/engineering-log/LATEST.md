@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1778
-- when: 2022-09-24T11:52:19Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 1779
+- when: 2022-09-24T12:30:20Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: feat
-- message: Add refresh token rotation scaffold
-- checksum: 6c0209d663c47b8619eaf5ef2ed46d6b3dd05cd4d8ddeffb523d511732d76eba
+- kind: fix
+- message: fix: Fix password hash comparison timing leak path (#2779)
+- checksum: 2e4010b0cdaa94380265d87207465b63aac2d5809feb5b8c06ade8088dbd7c07
