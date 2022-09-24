@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1786 / 37897
+Progress: 1787 / 37897
 
-- `2022-09-23T09:11:50Z` — **Marcus Webb**: Add rate limiting to auth endpoints for multi-tenant path
 - `2022-09-23T10:03:54Z` — **Amira Hassan**: Add auth login happy-path test
 - `2022-09-23T10:31:40Z` — **Marcus Webb**: Add tenant context resolver from JWT claims
 - `2022-09-23T10:43:41Z` — **Marcus Webb**: Add department model and CRUD routes in API gateway
@@ -44,3 +43,4 @@ Progress: 1786 / 37897
 - `2022-09-24T17:04:40Z` — **Noah Okonkwo**: Fix session refresh race on concurrent tabs behind feature flag
 - `2022-09-24T18:18:32Z` — **Noah Okonkwo**: security: Add rate limiting to auth endpoints with better error codes
 - `2022-09-24T18:36:11Z` — **Diego Alvarez**: test: Add auth login happy-path test (#2786)
+- `2022-09-24T20:09:18Z` — **Elena Rossi**: Fix prisma client singleton hot-reload leak after incident review

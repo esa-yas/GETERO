@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1786
-- when: 2022-09-24T18:36:11Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 1787
+- when: 2022-09-24T20:09:18Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add auth login happy-path test (#2786)
-- checksum: b77e246cf6134e210fd335b7e5c84bb6cff10ecd2c866814fecfc97fa51831af
+- kind: fix
+- message: Fix prisma client singleton hot-reload leak after incident review
+- checksum: d35f0319b649e3de3098ad335f20dbe68899ad1d97126de908c6e5da85c12382
