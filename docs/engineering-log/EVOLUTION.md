@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1788 / 37897
+Progress: 1789 / 37897
 
-- `2022-09-23T10:31:40Z` — **Marcus Webb**: Add tenant context resolver from JWT claims
 - `2022-09-23T10:43:41Z` — **Marcus Webb**: Add department model and CRUD routes in API gateway
 - `2022-09-23T11:13:21Z` — **Theo Martin**: perf: Cache permission sets in request context
 - `2022-09-23T12:19:58Z` — **Riley Brooks**: chore: Add prettier and editorconfig defaults
@@ -44,3 +43,4 @@ Progress: 1788 / 37897
 - `2022-09-24T18:36:11Z` — **Diego Alvarez**: test: Add auth login happy-path test (#2786)
 - `2022-09-24T20:09:18Z` — **Elena Rossi**: Fix prisma client singleton hot-reload leak after incident review
 - `2022-09-24T20:55:43Z` — **Noah Okonkwo**: Add department model and CRUD routes with better error codes
+- `2022-09-24T21:50:39Z` — **Leo Petrov**: Fix CORS credentials for local web origin
