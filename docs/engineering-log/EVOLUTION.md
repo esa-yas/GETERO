@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1784 / 37897
+Progress: 1785 / 37897
 
-- `2022-09-23T08:09:06Z` — **Riley Brooks**: Adjust CI cache keys for node modules with better error codes
 - `2022-09-23T08:19:26Z` — **Theo Martin**: perf: Reduce N+1 on team member listing
 - `2022-09-23T09:11:50Z` — **Marcus Webb**: Add rate limiting to auth endpoints for multi-tenant path
 - `2022-09-23T10:03:54Z` — **Amira Hassan**: Add auth login happy-path test
@@ -44,3 +43,4 @@ Progress: 1784 / 37897
 - `2022-09-24T13:33:01Z` — **Jonah Blake**: feat: Add department model and CRUD routes
 - `2022-09-24T15:27:24Z` — **Elena Rossi**: Cache permission sets in request context (#2783)
 - `2022-09-24T17:04:40Z` — **Noah Okonkwo**: Fix session refresh race on concurrent tabs behind feature flag
+- `2022-09-24T18:18:32Z` — **Noah Okonkwo**: security: Add rate limiting to auth endpoints with better error codes
