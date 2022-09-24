@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1769
-- when: 2022-09-23T20:59:00Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 1770
+- when: 2022-09-24T03:31:12Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
 - kind: test
-- message: test: Add RBAC deny-path coverage behind feature flag
-- checksum: d607c75abf09241bdafbeacc1152677e86d6d803bc9509a00d5ba9c978f797e8
+- message: Add organization isolation query tests behind feature flag
+- checksum: 1b9d4f028032099b40d1ac5d934e4f1a0ac34f46223cd58ee7816f7618e45a57
