@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1771
-- when: 2022-09-24T07:07:49Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 1772
+- when: 2022-09-24T08:06:44Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Cache permission sets in request context
-- checksum: 10e598f755ccc02e0029a01de226d77efd8ccac84b253a01da80d32ac7557953
+- kind: refactor
+- message: refactor: Refactor auth service into modular handlers
+- checksum: 38824af07be7fc53d491d776b0d86d0cb88d34709f7466b3273485d729c6d4a9
