@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1774
-- when: 2022-09-24T09:27:00Z
+- commit_index: 1775
+- when: 2022-09-24T09:30:51Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor error response envelope format behind feature flag
-- checksum: 2138151f60387680c3e15a68696cedc2200db682713b986622ae42f584ec9667
+- kind: fix
+- message: Fix missing index on audit_logs.created_at behind feature flag
+- checksum: acf6e1f07af9753506b19cb4b75dff1588e8de8c623d2ae5ea1c0fc6801f0114
