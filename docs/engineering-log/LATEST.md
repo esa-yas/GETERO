@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1770
-- when: 2022-09-24T03:31:12Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 1771
+- when: 2022-09-24T07:07:49Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: test
-- message: Add organization isolation query tests behind feature flag
-- checksum: 1b9d4f028032099b40d1ac5d934e4f1a0ac34f46223cd58ee7816f7618e45a57
+- kind: perf
+- message: perf: Cache permission sets in request context
+- checksum: 10e598f755ccc02e0029a01de226d77efd8ccac84b253a01da80d32ac7557953
