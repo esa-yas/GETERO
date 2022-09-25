@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1795 / 37897
+Progress: 1796 / 37897
 
-- `2022-09-23T14:21:42Z` — **Diego Alvarez**: feat: Add initial Prisma schema for organizations after incident review
 - `2022-09-23T14:37:47Z` — **Diego Alvarez**: Add RBAC deny-path coverage after incident review
 - `2022-09-23T14:57:15Z` — **Leo Petrov**: Enforce helmet security headers on API
 - `2022-09-23T15:22:26Z` — **Elena Rossi**: perf: Add composite index on users.email (#2759)
@@ -44,3 +43,4 @@ Progress: 1795 / 37897
 - `2022-09-25T08:40:22Z` — **Theo Martin**: test: Add unit tests for password hashing helpers with better error codes
 - `2022-09-25T09:32:34Z` — **Priya Nair**: Fix session refresh race on concurrent tabs
 - `2022-09-25T12:26:41Z` — **Noah Okonkwo**: fix: Fix invite token expiry timezone bug for multi-tenant path
+- `2022-09-25T12:54:46Z` — **Leo Petrov**: Fix department soft-delete filtering
