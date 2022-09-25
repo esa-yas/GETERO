@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1800
-- when: 2022-09-25T15:16:57Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 1801
+- when: 2022-09-25T18:19:00Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: feat
-- message: Add user authentication registration endpoint with better error codes
-- checksum: 50b791a9a1ebc3d96c67940726bdc7eb014e8eae103ae74fc66436cd0a198b22
+- kind: security
+- message: security: Harden password policy validation with better error codes
+- checksum: 84cff0b4f969f401e815e4982c8404d41fe11d3dccf9a7e455c6e31decba81ba
