@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1789 / 37897
+Progress: 1790 / 37897
 
-- `2022-09-23T10:43:41Z` — **Marcus Webb**: Add department model and CRUD routes in API gateway
 - `2022-09-23T11:13:21Z` — **Theo Martin**: perf: Cache permission sets in request context
 - `2022-09-23T12:19:58Z` — **Riley Brooks**: chore: Add prettier and editorconfig defaults
 - `2022-09-23T13:59:06Z` — **Theo Martin**: feat: Add health check endpoints for API after incident review
@@ -44,3 +43,4 @@ Progress: 1789 / 37897
 - `2022-09-24T20:09:18Z` — **Elena Rossi**: Fix prisma client singleton hot-reload leak after incident review
 - `2022-09-24T20:55:43Z` — **Noah Okonkwo**: Add department model and CRUD routes with better error codes
 - `2022-09-24T21:50:39Z` — **Leo Petrov**: Fix CORS credentials for local web origin
+- `2022-09-25T02:03:54Z` — **Hannah Lind**: Fix password hash comparison timing leak path behind feature flag

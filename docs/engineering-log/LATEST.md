@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1789
-- when: 2022-09-24T21:50:39Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 1790
+- when: 2022-09-25T02:03:54Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
 - kind: fix
-- message: Fix CORS credentials for local web origin
-- checksum: bf907ce420490f02b319fcb8fb8ae7d03b8a468bec450e30bdf508be855dcaeb
+- message: Fix password hash comparison timing leak path behind feature flag
+- checksum: f081142f159b4d302ccd6c7c454e2ccc07e12f26abd278a2429173a97e6cc0a5
