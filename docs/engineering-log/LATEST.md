@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1801
-- when: 2022-09-25T18:19:00Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 1802
+- when: 2022-09-25T19:20:13Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: security
-- message: security: Harden password policy validation with better error codes
-- checksum: 84cff0b4f969f401e815e4982c8404d41fe11d3dccf9a7e455c6e31decba81ba
+- kind: feat
+- message: Add monorepo workspace bootstrap
+- checksum: a8f446fcaaf550ad0133a3f9df58f6568fb0d5cf3cdc435e310ee38e80222cb8
