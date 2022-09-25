@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1798
-- when: 2022-09-25T13:55:49Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 1799
+- when: 2022-09-25T14:13:30Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: feat
-- message: Add Next.js app shell and routing
-- checksum: 62b25ac8dab19fe0c25d6a38fc484c5e796c998aaf486bb783573c3a69c12d0d
+- kind: chore
+- message: chore: Sync .env.example with new auth vars
+- checksum: f4a3fb8347586c74d0ecf722226011656ce70afbd5e9cab97e5541ed255cf633

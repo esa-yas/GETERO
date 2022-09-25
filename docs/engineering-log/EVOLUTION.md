@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1798 / 37897
+Progress: 1799 / 37897
 
-- `2022-09-23T15:22:26Z` — **Elena Rossi**: perf: Add composite index on users.email (#2759)
 - `2022-09-23T15:31:44Z` — **Jonah Blake**: Add unit tests for password hashing helpers behind feature flag
 - `2022-09-23T15:53:04Z` — **Leo Petrov**: feat: Add initial Prisma schema for organizations (#2761)
 - `2022-09-23T17:59:58Z` — **Leo Petrov**: Document multi-tenancy isolation rules behind feature flag
@@ -44,3 +43,4 @@ Progress: 1798 / 37897
 - `2022-09-25T12:54:46Z` — **Leo Petrov**: Fix department soft-delete filtering
 - `2022-09-25T13:13:35Z` — **Amira Hassan**: Add rate limiting to auth endpoints across packages
 - `2022-09-25T13:55:49Z` — **Noah Okonkwo**: Add Next.js app shell and routing
+- `2022-09-25T14:13:30Z` — **Marcus Webb**: chore: Sync .env.example with new auth vars
