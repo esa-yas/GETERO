@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1797
-- when: 2022-09-25T13:13:35Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 1798
+- when: 2022-09-25T13:55:49Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: security
-- message: Add rate limiting to auth endpoints across packages
-- checksum: 407eb30d69601eb4c310e0acd0bb36377e216ae6cf2aaf674644d1699f53b015
+- kind: feat
+- message: Add Next.js app shell and routing
+- checksum: 62b25ac8dab19fe0c25d6a38fc484c5e796c998aaf486bb783573c3a69c12d0d

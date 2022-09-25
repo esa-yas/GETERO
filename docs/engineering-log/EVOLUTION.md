@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1797 / 37897
+Progress: 1798 / 37897
 
-- `2022-09-23T14:57:15Z` — **Leo Petrov**: Enforce helmet security headers on API
 - `2022-09-23T15:22:26Z` — **Elena Rossi**: perf: Add composite index on users.email (#2759)
 - `2022-09-23T15:31:44Z` — **Jonah Blake**: Add unit tests for password hashing helpers behind feature flag
 - `2022-09-23T15:53:04Z` — **Leo Petrov**: feat: Add initial Prisma schema for organizations (#2761)
@@ -44,3 +43,4 @@ Progress: 1797 / 37897
 - `2022-09-25T12:26:41Z` — **Noah Okonkwo**: fix: Fix invite token expiry timezone bug for multi-tenant path
 - `2022-09-25T12:54:46Z` — **Leo Petrov**: Fix department soft-delete filtering
 - `2022-09-25T13:13:35Z` — **Amira Hassan**: Add rate limiting to auth endpoints across packages
+- `2022-09-25T13:55:49Z` — **Noah Okonkwo**: Add Next.js app shell and routing
