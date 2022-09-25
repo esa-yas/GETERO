@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1803
-- when: 2022-09-25T19:34:13Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 1804
+- when: 2022-09-25T20:05:31Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
 - kind: feat
-- message: Add login page and auth form validation
-- checksum: dcea7e5d66e552031a0a953609c9b2e1361a7d1ba3831712ae76d29893e80772
+- message: Add structured logging with request ids behind feature flag
+- checksum: 2ac2863e489da191961fac9e8f21cc16012acac588a2ec3a71815627befd885b
