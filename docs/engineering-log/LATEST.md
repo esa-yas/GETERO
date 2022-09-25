@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1793
-- when: 2022-09-25T08:40:22Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 1794
+- when: 2022-09-25T09:32:34Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add unit tests for password hashing helpers with better error codes
-- checksum: 4849f6023ed27d7ddc51d6f95fe2e3b2985ec55899902ff402b5f20ff965006f
+- kind: fix
+- message: Fix session refresh race on concurrent tabs
+- checksum: 146acd8f57f331a28219fdab73515c8d7dfea61c46d5fe592ec201d08502a97c
