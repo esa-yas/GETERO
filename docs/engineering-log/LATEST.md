@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1796
-- when: 2022-09-25T12:54:46Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 1797
+- when: 2022-09-25T13:13:35Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix department soft-delete filtering
-- checksum: 0ff38d26990d3ffdcafe2d29b82987e1741793220dfc5056d1bdf26b8bcd8d8a
+- kind: security
+- message: Add rate limiting to auth endpoints across packages
+- checksum: 407eb30d69601eb4c310e0acd0bb36377e216ae6cf2aaf674644d1699f53b015
