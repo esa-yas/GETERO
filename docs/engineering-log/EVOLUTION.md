@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1831 / 37897
+Progress: 1832 / 37897
 
-- `2022-09-25T07:19:41Z` — **Theo Martin**: Add auth login happy-path test
 - `2022-09-25T08:40:22Z` — **Theo Martin**: test: Add unit tests for password hashing helpers with better error codes
 - `2022-09-25T09:32:34Z` — **Priya Nair**: Fix session refresh race on concurrent tabs
 - `2022-09-25T12:26:41Z` — **Noah Okonkwo**: fix: Fix invite token expiry timezone bug for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 1831 / 37897
 - `2022-09-26T19:08:22Z` — **Amira Hassan**: Add tenant context resolver from JWT claims
 - `2022-09-26T19:10:35Z` — **Kai Nakamura**: Adjust CI cache keys for node modules (#2830)
 - `2022-09-26T19:13:02Z` — **Hannah Lind**: chore: Adjust CI cache keys for node modules with better error codes
+- `2022-09-26T19:34:57Z` — **Grace Osei**: docs: Clarify local development bootstrap steps

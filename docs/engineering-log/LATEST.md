@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1831
-- when: 2022-09-26T19:13:02Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 1832
+- when: 2022-09-26T19:34:57Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Adjust CI cache keys for node modules with better error codes
-- checksum: bcfdbf219a609d04be217244a92b3ea59264fdbf6ef3a2f75aef0846f1419516
+- kind: docs
+- message: docs: Clarify local development bootstrap steps
+- checksum: 8f9c926d6dd0e75ce9979e8a12741c880fe7bec14df5df768e3499c73d23917e
