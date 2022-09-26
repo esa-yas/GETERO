@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1822 / 37897
+Progress: 1823 / 37897
 
-- `2022-09-24T15:27:24Z` — **Elena Rossi**: Cache permission sets in request context (#2783)
 - `2022-09-24T17:04:40Z` — **Noah Okonkwo**: Fix session refresh race on concurrent tabs behind feature flag
 - `2022-09-24T18:18:32Z` — **Noah Okonkwo**: security: Add rate limiting to auth endpoints with better error codes
 - `2022-09-24T18:36:11Z` — **Diego Alvarez**: test: Add auth login happy-path test (#2786)
@@ -44,3 +43,4 @@ Progress: 1822 / 37897
 - `2022-09-26T11:36:48Z` — **Riley Brooks**: Add unit tests for password hashing helpers (#2820)
 - `2022-09-26T11:44:32Z` — **Theo Martin**: perf: Reduce N+1 on team member listing
 - `2022-09-26T12:16:30Z` — **Leo Petrov**: fix: Fix organizationId null on first login behind feature flag
+- `2022-09-26T15:18:03Z` — **Hannah Lind**: refactor: Refactor error response envelope format
