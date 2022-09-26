@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1829 / 37897
+Progress: 1830 / 37897
 
-- `2022-09-25T02:03:54Z` — **Hannah Lind**: Fix password hash comparison timing leak path behind feature flag
 - `2022-09-25T06:21:57Z` — **Riley Brooks**: security: Rotate default JWT secrets in examples only
 - `2022-09-25T07:19:41Z` — **Theo Martin**: Add auth login happy-path test
 - `2022-09-25T08:40:22Z` — **Theo Martin**: test: Add unit tests for password hashing helpers with better error codes
@@ -44,3 +43,4 @@ Progress: 1829 / 37897
 - `2022-09-26T17:29:38Z` — **Sofia Park**: Optimize organization membership lookup behind feature flag
 - `2022-09-26T19:00:36Z` — **Amira Hassan**: chore: Sync .env.example with new auth vars
 - `2022-09-26T19:08:22Z` — **Amira Hassan**: Add tenant context resolver from JWT claims
+- `2022-09-26T19:10:35Z` — **Kai Nakamura**: Adjust CI cache keys for node modules (#2830)
