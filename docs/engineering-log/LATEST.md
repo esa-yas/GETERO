@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1819
-- when: 2022-09-26T10:20:51Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 1820
+- when: 2022-09-26T11:36:48Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor auth service into modular handlers in API gateway
-- checksum: ed7345a9c7325bf15a4086ff711312ab978f6c20ceb0beb1b3b8293c15cd793f
+- kind: test
+- message: Add unit tests for password hashing helpers (#2820)
+- checksum: 3dea157a7f91b56ae808ea31ffbb76d2675c9b48723d5bfce9972e943ed05a38
