@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1825
-- when: 2022-09-26T16:00:25Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 1826
+- when: 2022-09-26T16:36:09Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Adjust CI cache keys for node modules with better error codes
-- checksum: f7ed03f888b9bf3fccec517bcaa0b94336293506ef1024cafa5f5315c1338c58
+- kind: feat
+- message: feat: Add RBAC middleware for protected routes across packages
+- checksum: b8d611bb8308832daf751226b0a13da79e36d9ab1de281b07a341f8002dec7e1

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1825 / 37897
+Progress: 1826 / 37897
 
-- `2022-09-24T18:36:11Z` — **Diego Alvarez**: test: Add auth login happy-path test (#2786)
 - `2022-09-24T20:09:18Z` — **Elena Rossi**: Fix prisma client singleton hot-reload leak after incident review
 - `2022-09-24T20:55:43Z` — **Noah Okonkwo**: Add department model and CRUD routes with better error codes
 - `2022-09-24T21:50:39Z` — **Leo Petrov**: Fix CORS credentials for local web origin
@@ -44,3 +43,4 @@ Progress: 1825 / 37897
 - `2022-09-26T15:18:03Z` — **Hannah Lind**: refactor: Refactor error response envelope format
 - `2022-09-26T15:39:23Z` — **Diego Alvarez**: Add Next.js app shell and routing
 - `2022-09-26T16:00:25Z` — **Hannah Lind**: chore: Adjust CI cache keys for node modules with better error codes
+- `2022-09-26T16:36:09Z` — **Sofia Park**: feat: Add RBAC middleware for protected routes across packages
