@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1827 / 37897
+Progress: 1828 / 37897
 
-- `2022-09-24T20:55:43Z` — **Noah Okonkwo**: Add department model and CRUD routes with better error codes
 - `2022-09-24T21:50:39Z` — **Leo Petrov**: Fix CORS credentials for local web origin
 - `2022-09-25T02:03:54Z` — **Hannah Lind**: Fix password hash comparison timing leak path behind feature flag
 - `2022-09-25T06:21:57Z` — **Riley Brooks**: security: Rotate default JWT secrets in examples only
@@ -44,3 +43,4 @@ Progress: 1827 / 37897
 - `2022-09-26T16:00:25Z` — **Hannah Lind**: chore: Adjust CI cache keys for node modules with better error codes
 - `2022-09-26T16:36:09Z` — **Sofia Park**: feat: Add RBAC middleware for protected routes across packages
 - `2022-09-26T17:29:38Z` — **Sofia Park**: Optimize organization membership lookup behind feature flag
+- `2022-09-26T19:00:36Z` — **Amira Hassan**: chore: Sync .env.example with new auth vars
