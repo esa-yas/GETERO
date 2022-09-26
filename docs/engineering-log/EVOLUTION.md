@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1814 / 37897
+Progress: 1815 / 37897
 
-- `2022-09-24T09:30:51Z` — **Priya Nair**: Fix missing index on audit_logs.created_at behind feature flag
 - `2022-09-24T09:54:35Z` — **Kai Nakamura**: test: Add unit tests for password hashing helpers
 - `2022-09-24T11:43:51Z` — **Marcus Webb**: Fix prisma client singleton hot-reload leak (#2777)
 - `2022-09-24T11:52:19Z` — **Leo Petrov**: Add refresh token rotation scaffold
@@ -44,3 +43,4 @@ Progress: 1814 / 37897
 - `2022-09-26T08:19:49Z` — **Riley Brooks**: feat: Add audit log table and write helper
 - `2022-09-26T08:20:15Z` — **Leo Petrov**: fix: Fix missing index on audit_logs.created_at (#2813)
 - `2022-09-26T08:35:11Z` — **Amira Hassan**: fix: Fix session refresh race on concurrent tabs
+- `2022-09-26T09:18:32Z` — **Amira Hassan**: feat: Add tenant context resolver from JWT claims with better error codes
