@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1810
-- when: 2022-09-26T07:51:13Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 1811
+- when: 2022-09-26T08:02:13Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
 - kind: feat
-- message: Add RBAC middleware for protected routes across packages
-- checksum: 92636a0702ebaeb225280c2f73b6f5b709d92ad5d47f1db77857b178f9f4b99b
+- message: Add Next.js app shell and routing with better error codes
+- checksum: a3d52d1c8433acc13b11d454deeaf2384364c45fc2b8bef87717416e3cb6ee80
