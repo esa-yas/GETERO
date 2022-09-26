@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1823
-- when: 2022-09-26T15:18:03Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 1824
+- when: 2022-09-26T15:39:23Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor error response envelope format
-- checksum: 8930695030f0420a9204827b8345024716432ebb4a24fecd6879d77b460635a8
+- kind: feat
+- message: Add Next.js app shell and routing
+- checksum: 9199336a9c82ee0a4160041633817e8fe0f0014b37047c0c9846291adaa5f9e7
