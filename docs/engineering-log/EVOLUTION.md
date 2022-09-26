@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1809 / 37897
+Progress: 1810 / 37897
 
-- `2022-09-24T03:31:12Z` — **Jonah Blake**: Add organization isolation query tests behind feature flag
 - `2022-09-24T07:07:49Z` — **Riley Brooks**: perf: Cache permission sets in request context
 - `2022-09-24T08:06:44Z` — **Leo Petrov**: refactor: Refactor auth service into modular handlers
 - `2022-09-24T09:18:04Z` — **Kai Nakamura**: chore: Upgrade TypeScript toolchain in API gateway
@@ -44,3 +43,4 @@ Progress: 1809 / 37897
 - `2022-09-26T05:05:30Z` — **Ava Chen**: fix: Fix password hash comparison timing leak path with better error codes
 - `2022-09-26T07:18:03Z` — **Ava Chen**: fix: Fix prisma client singleton hot-reload leak with better error codes
 - `2022-09-26T07:27:15Z` — **Ava Chen**: Fix unique email constraint across tenants in API gateway
+- `2022-09-26T07:51:13Z` — **Amira Hassan**: Add RBAC middleware for protected routes across packages
