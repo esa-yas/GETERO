@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1824
-- when: 2022-09-26T15:39:23Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 1825
+- when: 2022-09-26T16:00:25Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: feat
-- message: Add Next.js app shell and routing
-- checksum: 9199336a9c82ee0a4160041633817e8fe0f0014b37047c0c9846291adaa5f9e7
+- kind: chore
+- message: chore: Adjust CI cache keys for node modules with better error codes
+- checksum: f7ed03f888b9bf3fccec517bcaa0b94336293506ef1024cafa5f5315c1338c58
