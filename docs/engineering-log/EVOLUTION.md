@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1815 / 37897
+Progress: 1816 / 37897
 
-- `2022-09-24T09:54:35Z` — **Kai Nakamura**: test: Add unit tests for password hashing helpers
 - `2022-09-24T11:43:51Z` — **Marcus Webb**: Fix prisma client singleton hot-reload leak (#2777)
 - `2022-09-24T11:52:19Z` — **Leo Petrov**: Add refresh token rotation scaffold
 - `2022-09-24T12:30:20Z` — **Sofia Park**: fix: Fix password hash comparison timing leak path (#2779)
@@ -44,3 +43,4 @@ Progress: 1815 / 37897
 - `2022-09-26T08:20:15Z` — **Leo Petrov**: fix: Fix missing index on audit_logs.created_at (#2813)
 - `2022-09-26T08:35:11Z` — **Amira Hassan**: fix: Fix session refresh race on concurrent tabs
 - `2022-09-26T09:18:32Z` — **Amira Hassan**: feat: Add tenant context resolver from JWT claims with better error codes
+- `2022-09-26T09:39:27Z` — **Amira Hassan**: docs: Update contributing guidelines for API modules in API gateway

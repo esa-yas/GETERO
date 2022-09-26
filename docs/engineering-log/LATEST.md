@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1815
-- when: 2022-09-26T09:18:32Z
+- commit_index: 1816
+- when: 2022-09-26T09:39:27Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add tenant context resolver from JWT claims with better error codes
-- checksum: d5f43316665cf5753b3bf3ffdb6abf1ca31e532845172d308874b1cf55614f21
+- kind: docs
+- message: docs: Update contributing guidelines for API modules in API gateway
+- checksum: e410a81e3178f6acfb0f56c0f8395baaf1524a0251ad923f990688c4eef73354
