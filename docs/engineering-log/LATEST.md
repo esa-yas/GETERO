@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1856
-- when: 2022-09-27T17:07:13Z
+- commit_index: 1857
+- when: 2022-09-27T17:35:08Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: feat
-- message: Add monorepo workspace bootstrap (#2856)
-- checksum: bea4bfda79c21fb27e7812c6e042aedfb530f4c8dc3122ba53eea3a20890e14d
+- kind: perf
+- message: perf: Reduce N+1 on team member listing
+- checksum: ecb393bc4bd5fe3c114a119b0398298ebceee790ceae77393e269f5776eb438a
