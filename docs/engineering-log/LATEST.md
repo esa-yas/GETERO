@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1847
-- when: 2022-09-27T13:06:40Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 1848
+- when: 2022-09-27T13:16:22Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: chore
-- message: Sync .env.example with new auth vars across packages
-- checksum: 73de87cb3eb6c2e011eb23dfd2583be439533f32926207334cf17ae6ec4ec716
+- kind: refactor
+- message: refactor: Refactor error response envelope format with better error codes
+- checksum: 8c2295b68be2544f4903eae7ecde8ae57cf92900ea815d973aac9d9375fead4b
