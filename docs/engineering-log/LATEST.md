@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1837
-- when: 2022-09-27T09:18:23Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 1838
+- when: 2022-09-27T09:44:33Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add login page and auth form validation across packages
-- checksum: 4ec7fabd8e7d9094b2c709521e20986424a3f277d6f87c8ea08b600e56e74b6b
+- kind: perf
+- message: Reduce N+1 on team member listing for multi-tenant path
+- checksum: 1e4732c73dfafac9283b475b92ae9fb0bc99b22a9be024f4210325d37183d2c0
