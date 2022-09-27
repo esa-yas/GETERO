@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1859
-- when: 2022-09-27T18:22:46Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 1860
+- when: 2022-09-27T20:19:09Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix missing index on audit_logs.created_at (#2859)
-- checksum: 3e73b2d8e1d1af6c68f20eb00dfb4577f2c693e323bd7416fb65931fdb890135
+- kind: test
+- message: test: Add auth login happy-path test in API gateway
+- checksum: c511d444418a1db01992933d160c080a125c43887a3333ac51a25fcba3842f90
