@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1855
-- when: 2022-09-27T16:37:27Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 1856
+- when: 2022-09-27T17:07:13Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add JWT access token issuance after incident review
-- checksum: 1a82bbd6786e24cbf317544d2062f10a816655757ac624693fea573ecbec32a2
+- message: Add monorepo workspace bootstrap (#2856)
+- checksum: bea4bfda79c21fb27e7812c6e042aedfb530f4c8dc3122ba53eea3a20890e14d
