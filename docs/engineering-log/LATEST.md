@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1858
-- when: 2022-09-27T17:44:03Z
+- commit_index: 1859
+- when: 2022-09-27T18:22:46Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add login page and auth form validation across packages
-- checksum: 49f6c08fc7fa61e1359741f5845c80e02ba5e6b2c6e825bebad758f27e14f413
+- kind: fix
+- message: fix: Fix missing index on audit_logs.created_at (#2859)
+- checksum: 3e73b2d8e1d1af6c68f20eb00dfb4577f2c693e323bd7416fb65931fdb890135
