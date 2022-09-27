@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1838
-- when: 2022-09-27T09:44:33Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 1839
+- when: 2022-09-27T10:07:00Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: perf
-- message: Reduce N+1 on team member listing for multi-tenant path
-- checksum: 1e4732c73dfafac9283b475b92ae9fb0bc99b22a9be024f4210325d37183d2c0
+- kind: test
+- message: test: Add unit tests for password hashing helpers (#2839)
+- checksum: b8fe20305a798aeb0188df0addbde4818d7ecd4529cc17b1a109aef87d3cfe75
