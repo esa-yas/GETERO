@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1839
-- when: 2022-09-27T10:07:00Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 1840
+- when: 2022-09-27T10:49:26Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add unit tests for password hashing helpers (#2839)
-- checksum: b8fe20305a798aeb0188df0addbde4818d7ecd4529cc17b1a109aef87d3cfe75
+- kind: feat
+- message: Add tenant context resolver from JWT claims
+- checksum: 985383b2052a977d99d0465579a5c998b41f0e95685eae1a99d93fae7fa264da
