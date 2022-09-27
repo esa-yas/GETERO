@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1846 / 37897
+Progress: 1847 / 37897
 
-- `2022-09-26T05:05:30Z` — **Ava Chen**: fix: Fix password hash comparison timing leak path with better error codes
 - `2022-09-26T07:18:03Z` — **Ava Chen**: fix: Fix prisma client singleton hot-reload leak with better error codes
 - `2022-09-26T07:27:15Z` — **Ava Chen**: Fix unique email constraint across tenants in API gateway
 - `2022-09-26T07:51:13Z` — **Amira Hassan**: Add RBAC middleware for protected routes across packages
@@ -44,3 +43,4 @@ Progress: 1846 / 37897
 - `2022-09-27T12:32:23Z` — **Leo Petrov**: Adjust CI cache keys for node modules
 - `2022-09-27T12:42:04Z` — **Riley Brooks**: feat: Add refresh token rotation scaffold
 - `2022-09-27T12:56:33Z` — **Riley Brooks**: Add auth login happy-path test
+- `2022-09-27T13:06:40Z` — **Jonah Blake**: Sync .env.example with new auth vars across packages
