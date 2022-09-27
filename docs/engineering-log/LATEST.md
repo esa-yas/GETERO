@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1841
-- when: 2022-09-27T11:21:59Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 1842
+- when: 2022-09-27T11:30:08Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add auth login happy-path test in API gateway
-- checksum: 031c5cdca7ff50c7270085ad10aa91c48f87b9d8c0abffc66b4202347a71323f
+- kind: fix
+- message: Fix session refresh race on concurrent tabs for multi-tenant path
+- checksum: 35c2d47edc704ca5cab189a4c0b28a900f53d03af54be0d2d6b25c790f221026
