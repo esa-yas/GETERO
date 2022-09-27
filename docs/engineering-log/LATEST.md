@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1842
-- when: 2022-09-27T11:30:08Z
+- commit_index: 1843
+- when: 2022-09-27T12:23:59Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix session refresh race on concurrent tabs for multi-tenant path
-- checksum: 35c2d47edc704ca5cab189a4c0b28a900f53d03af54be0d2d6b25c790f221026
+- kind: chore
+- message: chore: Adjust CI cache keys for node modules with better error codes
+- checksum: a35f4be8e390f49981ba00220f8a30671e8f27f5f7b135a3f8093b512a7d9aa2
