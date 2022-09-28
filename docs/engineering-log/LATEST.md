@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1887
-- when: 2022-09-28T20:44:09Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 1888
+- when: 2022-09-28T22:01:42Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add unit tests for password hashing helpers
-- checksum: 627d5b8b76ba658dfcfd4f7dd582677841bb55f085ff638acb70f82c4bae28bd
+- kind: docs
+- message: Document multi-tenancy isolation rules
+- checksum: 146d5f4d1a79c86a563f992136d17afb6b5cce2def856a0df14fecc1d2e6bb76
