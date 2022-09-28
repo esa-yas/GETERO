@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1863
-- when: 2022-09-28T06:10:12Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 1864
+- when: 2022-09-28T07:19:49Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
 - kind: feat
-- message: Add OpenAPI swagger plugin registration in API gateway
-- checksum: 748f19153f27f2497e23b247f8868ac3882f2553671d0a5d59c59847fc86e62e
+- message: Add JWT access token issuance
+- checksum: ba76cf98c8fbe57187652d4163f4fff644bdc34e023b8b6b504d2782c50d1f48
