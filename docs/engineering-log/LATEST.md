@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1873
-- when: 2022-09-28T13:21:45Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 1874
+- when: 2022-09-28T13:35:49Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add auth login happy-path test across packages
-- checksum: cba63fd94ef23cdcfbda92694f9ab9a9095ac9dda189d3aaa89ee969258a8c4a
+- kind: feat
+- message: Add environment config validation with zod after incident review
+- checksum: b9fc805ca96721420e37fcbe4144609dfe01007515b02a638c9de99b81374d96
