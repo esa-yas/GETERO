@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1882
-- when: 2022-09-28T16:03:28Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 1883
+- when: 2022-09-28T16:18:04Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
 - kind: fix
-- message: Fix session refresh race on concurrent tabs across packages
-- checksum: 39cd70855278439fca392fe54e40f0553c37f660c69dfbb45f44aaef72405931
+- message: fix: Fix organizationId null on first login behind feature flag
+- checksum: 775479ba61a5a8bd683ad88900fee47a7dbfcc9c1c4593d00f286bc079da8f45
