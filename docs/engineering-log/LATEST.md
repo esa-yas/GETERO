@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1865
-- when: 2022-09-28T07:34:19Z
+- commit_index: 1866
+- when: 2022-09-28T07:40:00Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Pin pnpm workspace package versions behind feature flag
-- checksum: 42c1462ee8430d8e1335c80c23887d078a7275cab2974b3d313668fecefa9e5e
+- kind: security
+- message: security: Enforce helmet security headers on API (#2866)
+- checksum: 4421da4f860fa3cd0b7d70b13cc3e6699e6c4dc551fc9c9322ed14d703bb33be

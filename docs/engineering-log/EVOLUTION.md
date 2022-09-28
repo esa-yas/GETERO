@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1865 / 37897
+Progress: 1866 / 37897
 
-- `2022-09-26T16:36:09Z` — **Sofia Park**: feat: Add RBAC middleware for protected routes across packages
 - `2022-09-26T17:29:38Z` — **Sofia Park**: Optimize organization membership lookup behind feature flag
 - `2022-09-26T19:00:36Z` — **Amira Hassan**: chore: Sync .env.example with new auth vars
 - `2022-09-26T19:08:22Z` — **Amira Hassan**: Add tenant context resolver from JWT claims
@@ -44,3 +43,4 @@ Progress: 1865 / 37897
 - `2022-09-28T06:10:12Z` — **Theo Martin**: Add OpenAPI swagger plugin registration in API gateway
 - `2022-09-28T07:19:49Z` — **Sofia Park**: Add JWT access token issuance
 - `2022-09-28T07:34:19Z` — **Grace Osei**: chore: Pin pnpm workspace package versions behind feature flag
+- `2022-09-28T07:40:00Z` — **Grace Osei**: security: Enforce helmet security headers on API (#2866)
