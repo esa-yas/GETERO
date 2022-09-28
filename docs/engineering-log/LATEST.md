@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1881
-- when: 2022-09-28T15:27:24Z
+- commit_index: 1882
+- when: 2022-09-28T16:03:28Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: feat
-- message: Add login page and auth form validation after incident review
-- checksum: 146ee055f526701f9325e0c9565f60e610790c9f00c139c20c6163a66037e129
+- kind: fix
+- message: Fix session refresh race on concurrent tabs across packages
+- checksum: 39cd70855278439fca392fe54e40f0553c37f660c69dfbb45f44aaef72405931
