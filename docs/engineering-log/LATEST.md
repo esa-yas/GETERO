@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1867
-- when: 2022-09-28T08:47:58Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 1868
+- when: 2022-09-28T09:16:45Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: chore
-- message: Sync .env.example with new auth vars
-- checksum: 9b388371a090c6db233d3078b542307e35837ece5cfc938d9cd68023619ed16c
+- kind: fix
+- message: Fix invite token expiry timezone bug (#2868)
+- checksum: cd406a489aa92f203c5e4dd77fd420b10ce5494f7b0c791e3bf38db02274d466
