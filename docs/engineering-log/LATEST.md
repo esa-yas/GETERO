@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1871
-- when: 2022-09-28T10:18:34Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 1872
+- when: 2022-09-28T11:43:25Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor tenant middleware shared helper with better error codes
-- checksum: caaff5689f0e75ed48cfc7b2952cb78263baa569486e3f710b3328850cc59380
+- kind: test
+- message: test: Add integration test for health endpoints
+- checksum: 4352802c23a1cb645452537ee659c5961c7b5049587a1335034bce5f7a29bb9b
