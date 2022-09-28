@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1878
-- when: 2022-09-28T15:04:07Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 1879
+- when: 2022-09-28T15:07:26Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix password hash comparison timing leak path
-- checksum: c68c8c8d3f3c0c5a85c9305b1a831beacfd0cfe72d846718ae47e54b54901144
+- kind: refactor
+- message: Refactor tenant middleware shared helper behind feature flag
+- checksum: 1f1d26057378cc3c23cc08798a8bc016fc0e0976cfa4ce56f804815a845ada08
