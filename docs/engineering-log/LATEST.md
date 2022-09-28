@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1864
-- when: 2022-09-28T07:19:49Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 1865
+- when: 2022-09-28T07:34:19Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: feat
-- message: Add JWT access token issuance
-- checksum: ba76cf98c8fbe57187652d4163f4fff644bdc34e023b8b6b504d2782c50d1f48
+- kind: chore
+- message: chore: Pin pnpm workspace package versions behind feature flag
+- checksum: 42c1462ee8430d8e1335c80c23887d078a7275cab2974b3d313668fecefa9e5e
