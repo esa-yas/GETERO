@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1861 / 37897
+Progress: 1862 / 37897
 
-- `2022-09-26T12:16:30Z` — **Leo Petrov**: fix: Fix organizationId null on first login behind feature flag
 - `2022-09-26T15:18:03Z` — **Hannah Lind**: refactor: Refactor error response envelope format
 - `2022-09-26T15:39:23Z` — **Diego Alvarez**: Add Next.js app shell and routing
 - `2022-09-26T16:00:25Z` — **Hannah Lind**: chore: Adjust CI cache keys for node modules with better error codes
@@ -44,3 +43,4 @@ Progress: 1861 / 37897
 - `2022-09-27T18:22:46Z` — **Leo Petrov**: fix: Fix missing index on audit_logs.created_at (#2859)
 - `2022-09-27T20:19:09Z` — **Grace Osei**: test: Add auth login happy-path test in API gateway
 - `2022-09-27T22:55:55Z` — **Amira Hassan**: feat: Add PostgreSQL docker compose service
+- `2022-09-28T02:25:10Z` — **Ava Chen**: fix: Fix prisma client singleton hot-reload leak behind feature flag
