@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1876
-- when: 2022-09-28T14:28:24Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 1877
+- when: 2022-09-28T14:56:30Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add integration test for health endpoints for multi-tenant path
-- checksum: e7c951ac075c7205ac7001f8e1858ce3f2dbeb5e94839b0a0872904df8002084
+- kind: refactor
+- message: Refactor auth service into modular handlers in API gateway
+- checksum: d3449f8f648e9d769ddff09a8140463c2842816e077a960e4f4bbd1f06c9f9a9
