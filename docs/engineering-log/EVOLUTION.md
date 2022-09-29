@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1902 / 37897
+Progress: 1903 / 37897
 
-- `2022-09-28T06:10:12Z` — **Theo Martin**: Add OpenAPI swagger plugin registration in API gateway
 - `2022-09-28T07:19:49Z` — **Sofia Park**: Add JWT access token issuance
 - `2022-09-28T07:34:19Z` — **Grace Osei**: chore: Pin pnpm workspace package versions behind feature flag
 - `2022-09-28T07:40:00Z` — **Grace Osei**: security: Enforce helmet security headers on API (#2866)
@@ -44,3 +43,4 @@ Progress: 1902 / 37897
 - `2022-09-29T12:17:48Z` — **Priya Nair**: Add organization isolation query tests for multi-tenant path
 - `2022-09-29T13:41:08Z` — **Diego Alvarez**: chore: Adjust CI cache keys for node modules (#2901)
 - `2022-09-29T14:53:08Z` — **Ava Chen**: docs: Clarify local development bootstrap steps in API gateway
+- `2022-09-29T15:02:37Z` — **Grace Osei**: docs: Add ADR for JWT session strategy behind feature flag
