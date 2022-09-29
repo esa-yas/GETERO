@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1907
-- when: 2022-09-29T16:51:48Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 1908
+- when: 2022-09-29T16:56:52Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
 - kind: fix
-- message: fix: Fix missing index on audit_logs.created_at
-- checksum: c75e5cdf107471becb4f01812156f3c2204a2f1c2dbe6388c876e2c2393c73c8
+- message: Fix department soft-delete filtering in API gateway
+- checksum: d56ecea75778401ff7bb7a88310fe9bc28ee2549dea91906a257b0fa6befd9ea
