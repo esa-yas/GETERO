@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1898 / 37897
+Progress: 1899 / 37897
 
-- `2022-09-27T18:22:46Z` — **Leo Petrov**: fix: Fix missing index on audit_logs.created_at (#2859)
 - `2022-09-27T20:19:09Z` — **Grace Osei**: test: Add auth login happy-path test in API gateway
 - `2022-09-27T22:55:55Z` — **Amira Hassan**: feat: Add PostgreSQL docker compose service
 - `2022-09-28T02:25:10Z` — **Ava Chen**: fix: Fix prisma client singleton hot-reload leak behind feature flag
@@ -44,3 +43,4 @@ Progress: 1898 / 37897
 - `2022-09-29T10:24:19Z` — **Priya Nair**: chore: Sync .env.example with new auth vars in API gateway
 - `2022-09-29T10:55:42Z` — **Priya Nair**: Extract pagination utility for list endpoints after incident review
 - `2022-09-29T11:02:14Z` — **Priya Nair**: Fix JWT expiry skew between api nodes with better error codes
+- `2022-09-29T11:12:54Z` — **Priya Nair**: Pin pnpm workspace package versions
