@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1900
-- when: 2022-09-29T12:17:48Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 1901
+- when: 2022-09-29T13:41:08Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: test
-- message: Add organization isolation query tests for multi-tenant path
-- checksum: c1d3996c67f0616037f98472a4f928f913d70a218b7ecd073553606b701d9386
+- kind: chore
+- message: chore: Adjust CI cache keys for node modules (#2901)
+- checksum: 1c82ec7efbe7396e0fa3d62e307731183c6a30b3858602fcf59ce8590e6c4055
