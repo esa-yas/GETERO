@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1914
-- when: 2022-09-29T21:08:39Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 1915
+- when: 2022-09-29T21:17:15Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add department model and CRUD routes in API gateway
-- checksum: ac7d2451a2a9b10fcadb2155bb284d02cfa1f5aff84b1c5c928b70111ddd408f
+- message: feat: Add refresh token rotation scaffold
+- checksum: dbcab9ddf9b4b52b4a23e95b6c42cd3799487b64a61cc902ec116688854375fe
