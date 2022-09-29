@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1911 / 37897
+Progress: 1912 / 37897
 
-- `2022-09-28T11:43:25Z` — **Jonah Blake**: test: Add integration test for health endpoints
 - `2022-09-28T13:21:45Z` — **Kai Nakamura**: test: Add auth login happy-path test across packages
 - `2022-09-28T13:35:49Z` — **Priya Nair**: Add environment config validation with zod after incident review
 - `2022-09-28T14:18:34Z` — **Ava Chen**: feat: Add login page and auth form validation in API gateway
@@ -44,3 +43,4 @@ Progress: 1911 / 37897
 - `2022-09-29T18:23:55Z` — **Sofia Park**: Fix organizationId null on first login in API gateway
 - `2022-09-29T18:24:04Z` — **Sofia Park**: Fix department soft-delete filtering behind feature flag
 - `2022-09-29T19:53:03Z` — **Sofia Park**: Fix session refresh race on concurrent tabs in API gateway
+- `2022-09-29T20:12:06Z` — **Theo Martin**: test: Add unit tests for password hashing helpers behind feature flag

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1911
-- when: 2022-09-29T19:53:03Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 1912
+- when: 2022-09-29T20:12:06Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix session refresh race on concurrent tabs in API gateway
-- checksum: 1fcbe078274379da1afda8d2a271de1d1c3d00c8dfc98609f41b1dd960045d68
+- kind: test
+- message: test: Add unit tests for password hashing helpers behind feature flag
+- checksum: 43a64eb506d1d75f88de72cc666fb28e2aad1a7b9b0f01b061481c4d50580268
