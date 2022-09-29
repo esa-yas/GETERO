@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1909 / 37897
+Progress: 1910 / 37897
 
-- `2022-09-28T10:08:02Z` — **Grace Osei**: Optimize organization membership lookup after incident review
 - `2022-09-28T10:18:34Z` — **Riley Brooks**: Refactor tenant middleware shared helper with better error codes
 - `2022-09-28T11:43:25Z` — **Jonah Blake**: test: Add integration test for health endpoints
 - `2022-09-28T13:21:45Z` — **Kai Nakamura**: test: Add auth login happy-path test across packages
@@ -44,3 +43,4 @@ Progress: 1909 / 37897
 - `2022-09-29T16:51:48Z` — **Priya Nair**: fix: Fix missing index on audit_logs.created_at
 - `2022-09-29T16:56:52Z` — **Noah Okonkwo**: Fix department soft-delete filtering in API gateway
 - `2022-09-29T18:23:55Z` — **Sofia Park**: Fix organizationId null on first login in API gateway
+- `2022-09-29T18:24:04Z` — **Sofia Park**: Fix department soft-delete filtering behind feature flag
