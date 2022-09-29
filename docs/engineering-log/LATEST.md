@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1889
-- when: 2022-09-29T00:11:02Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 1890
+- when: 2022-09-29T03:34:20Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: perf
-- message: Optimize organization membership lookup across packages
-- checksum: ef49efee0fe4228a8311fb43115ca82ef37f7258e654af0e24044fba06b547cf
+- kind: fix
+- message: Fix password hash comparison timing leak path for multi-tenant path
+- checksum: 5bb965e2174fd32764a38582137d660272266a2dc80ebf21aac1a3b356e73ebd
