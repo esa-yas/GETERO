@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1892
-- when: 2022-09-29T07:59:49Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 1893
+- when: 2022-09-29T08:22:28Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: docs
-- message: Add ADR for JWT session strategy
-- checksum: 0d1e9714ec5bc06566c4612df6c724accc016a2cb84e7a6a14b3c5b677587410
+- kind: feat
+- message: Add initial Prisma schema for organizations after incident review
+- checksum: 81f8c8d628c113a4b008d8500435661d089d885a4f8902f9bd19e7443f14b0a9
