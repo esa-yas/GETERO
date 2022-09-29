@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1891
-- when: 2022-09-29T07:48:53Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 1892
+- when: 2022-09-29T07:59:49Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: security
-- message: Sanitize error messages in production mode in API gateway
-- checksum: f22f0ad550a46f5bf82db8935516cf28a73123f24b0ecc8ec0afa2a80884ec02
+- kind: docs
+- message: Add ADR for JWT session strategy
+- checksum: 0d1e9714ec5bc06566c4612df6c724accc016a2cb84e7a6a14b3c5b677587410
