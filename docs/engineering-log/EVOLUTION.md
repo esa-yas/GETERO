@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1890 / 37897
+Progress: 1891 / 37897
 
-- `2022-09-27T14:45:36Z` — **Priya Nair**: Add monorepo workspace bootstrap
 - `2022-09-27T15:17:55Z` — **Grace Osei**: Add RBAC deny-path coverage across packages
 - `2022-09-27T15:26:11Z` — **Kai Nakamura**: Add unit tests for password hashing helpers (#2853)
 - `2022-09-27T16:19:05Z` — **Marcus Webb**: Add integration test for health endpoints (#2854)
@@ -44,3 +43,4 @@ Progress: 1890 / 37897
 - `2022-09-28T22:01:42Z` — **Hannah Lind**: Document multi-tenancy isolation rules
 - `2022-09-29T00:11:02Z` — **Leo Petrov**: Optimize organization membership lookup across packages
 - `2022-09-29T03:34:20Z` — **Priya Nair**: Fix password hash comparison timing leak path for multi-tenant path
+- `2022-09-29T07:48:53Z` — **Diego Alvarez**: Sanitize error messages in production mode in API gateway

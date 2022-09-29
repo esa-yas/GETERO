@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1890
-- when: 2022-09-29T03:34:20Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 1891
+- when: 2022-09-29T07:48:53Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix password hash comparison timing leak path for multi-tenant path
-- checksum: 5bb965e2174fd32764a38582137d660272266a2dc80ebf21aac1a3b356e73ebd
+- kind: security
+- message: Sanitize error messages in production mode in API gateway
+- checksum: f22f0ad550a46f5bf82db8935516cf28a73123f24b0ecc8ec0afa2a80884ec02
