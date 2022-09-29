@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1913
-- when: 2022-09-29T20:17:35Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 1914
+- when: 2022-09-29T21:08:39Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add audit log table and write helper after incident review
-- checksum: 06be6ddc16ee8bf57af0c57adecb55e93b881065a3d1f2ba678331229d95ba44
+- message: feat: Add department model and CRUD routes in API gateway
+- checksum: ac7d2451a2a9b10fcadb2155bb284d02cfa1f5aff84b1c5c928b70111ddd408f
