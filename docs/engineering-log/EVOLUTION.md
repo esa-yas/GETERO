@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1950 / 37897
+Progress: 1951 / 37897
 
-- `2022-09-29T19:53:03Z` — **Sofia Park**: Fix session refresh race on concurrent tabs in API gateway
 - `2022-09-29T20:12:06Z` — **Theo Martin**: test: Add unit tests for password hashing helpers behind feature flag
 - `2022-09-29T20:17:35Z` — **Ava Chen**: feat: Add audit log table and write helper after incident review
 - `2022-09-29T21:08:39Z` — **Grace Osei**: feat: Add department model and CRUD routes in API gateway
@@ -44,3 +43,4 @@ Progress: 1950 / 37897
 - `2022-09-30T17:49:06Z` — **Jonah Blake**: Sync .env.example with new auth vars with better error codes
 - `2022-09-30T17:54:09Z` — **Priya Nair**: security: Add rate limiting to auth endpoints
 - `2022-09-30T19:19:33Z` — **Amira Hassan**: Refactor auth service into modular handlers for multi-tenant path
+- `2022-09-30T20:42:59Z` — **Ava Chen**: Fix department soft-delete filtering
