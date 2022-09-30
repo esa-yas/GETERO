@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1948 / 37897
+Progress: 1949 / 37897
 
-- `2022-09-29T18:23:55Z` — **Sofia Park**: Fix organizationId null on first login in API gateway
 - `2022-09-29T18:24:04Z` — **Sofia Park**: Fix department soft-delete filtering behind feature flag
 - `2022-09-29T19:53:03Z` — **Sofia Park**: Fix session refresh race on concurrent tabs in API gateway
 - `2022-09-29T20:12:06Z` — **Theo Martin**: test: Add unit tests for password hashing helpers behind feature flag
@@ -44,3 +43,4 @@ Progress: 1948 / 37897
 - `2022-09-30T16:38:50Z` — **Ava Chen**: Add composite index on users.email in API gateway
 - `2022-09-30T16:42:01Z` — **Ava Chen**: Fix unique email constraint across tenants
 - `2022-09-30T17:49:06Z` — **Jonah Blake**: Sync .env.example with new auth vars with better error codes
+- `2022-09-30T17:54:09Z` — **Priya Nair**: security: Add rate limiting to auth endpoints
