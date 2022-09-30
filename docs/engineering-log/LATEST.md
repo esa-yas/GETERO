@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1946
-- when: 2022-09-30T16:38:50Z
+- commit_index: 1947
+- when: 2022-09-30T16:42:01Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: perf
-- message: Add composite index on users.email in API gateway
-- checksum: 8e5063eccf914ef61f6dc554002cd95b84c825535fc3dc55f5a313e734945d0b
+- kind: fix
+- message: Fix unique email constraint across tenants
+- checksum: 266d30c1f378a9cc64b6fd5719eb208508e8bb0891a750f6ac804ad62bce7ba8
