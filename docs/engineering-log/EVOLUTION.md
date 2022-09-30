@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1920 / 37897
+Progress: 1921 / 37897
 
-- `2022-09-28T15:27:24Z` — **Theo Martin**: Add login page and auth form validation after incident review
 - `2022-09-28T16:03:28Z` — **Theo Martin**: Fix session refresh race on concurrent tabs across packages
 - `2022-09-28T16:18:04Z` — **Hannah Lind**: fix: Fix organizationId null on first login behind feature flag
 - `2022-09-28T16:38:26Z` — **Jonah Blake**: feat: Add audit log table and write helper for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 1920 / 37897
 - `2022-09-30T01:37:38Z` — **Hannah Lind**: Add OpenAPI swagger plugin registration in API gateway
 - `2022-09-30T02:09:41Z` — **Marcus Webb**: security: Rotate default JWT secrets in examples only
 - `2022-09-30T03:15:15Z` — **Priya Nair**: fix: Fix missing index on audit_logs.created_at behind feature flag
+- `2022-09-30T05:19:22Z` — **Marcus Webb**: Restructure packages shared types layout for multi-tenant path

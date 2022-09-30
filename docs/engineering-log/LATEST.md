@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1920
-- when: 2022-09-30T03:15:15Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 1921
+- when: 2022-09-30T05:19:22Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix missing index on audit_logs.created_at behind feature flag
-- checksum: 25aa3be808fd83dee284a1423d508cfd8ab4c04cfb5125a53b2f008a7144c347
+- kind: refactor
+- message: Restructure packages shared types layout for multi-tenant path
+- checksum: 4254e49d1843e6ffa2050fd6a2bc346def6ec6f02fc23606830359a9f04e5f18
