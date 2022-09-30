@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1943
-- when: 2022-09-30T15:05:53Z
+- commit_index: 1944
+- when: 2022-09-30T16:05:45Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix invite token expiry timezone bug
-- checksum: 62fabb5da3cdfebf10c120ae9340959a9df7cee7d7a8427c57cb788bf735e4b8
+- kind: chore
+- message: chore: Pin pnpm workspace package versions in API gateway
+- checksum: a09bc09adf57cbdd112839810cb573b0670bd5b2d3969ff09781fd1991fb5640
