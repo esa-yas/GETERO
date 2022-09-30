@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1936
-- when: 2022-09-30T11:29:56Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 1937
+- when: 2022-09-30T11:50:49Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: test
-- message: Add RBAC deny-path coverage with better error codes
-- checksum: 71e8f86b784613d1dcf51696147c0bd97052b404ad297215481042ff579ace77
+- kind: refactor
+- message: refactor: Refactor tenant middleware shared helper for multi-tenant path
+- checksum: 5a73bc32e122a7bf870d8ed4c8fc7cebc56c010f7d689426e42b4014c0b20da3
