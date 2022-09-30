@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1916
-- when: 2022-09-30T01:15:59Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 1917
+- when: 2022-09-30T01:37:11Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: security
-- message: security: Sanitize error messages in production mode (#2916)
-- checksum: ca75b42cb831bba866182d0b9fa99177a36275e6c9b540471faeb4ea8a9b3413
+- kind: test
+- message: test: Add RBAC deny-path coverage
+- checksum: f1d498f72cf36d137bd23981c18e5a5f8310bdaddbb611a98b708a363ff2890c
