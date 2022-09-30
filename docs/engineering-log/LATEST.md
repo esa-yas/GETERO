@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1918
-- when: 2022-09-30T01:37:38Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 1919
+- when: 2022-09-30T02:09:41Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: feat
-- message: Add OpenAPI swagger plugin registration in API gateway
-- checksum: 75f4e21d068ef33846a81fd4370a8ed374d8d6a456395831635e2d6970ffe234
+- kind: security
+- message: security: Rotate default JWT secrets in examples only
+- checksum: b0ccf628e83a892f89798f54bbc964e51c45fe121092211bb3a4a49e5c08feb1
