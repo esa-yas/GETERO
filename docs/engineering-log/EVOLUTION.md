@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1945 / 37897
+Progress: 1946 / 37897
 
-- `2022-09-29T16:50:24Z` — **Ava Chen**: Fix prisma client singleton hot-reload leak
 - `2022-09-29T16:51:48Z` — **Priya Nair**: fix: Fix missing index on audit_logs.created_at
 - `2022-09-29T16:56:52Z` — **Noah Okonkwo**: Fix department soft-delete filtering in API gateway
 - `2022-09-29T18:23:55Z` — **Sofia Park**: Fix organizationId null on first login in API gateway
@@ -44,3 +43,4 @@ Progress: 1945 / 37897
 - `2022-09-30T15:05:53Z` — **Diego Alvarez**: Fix invite token expiry timezone bug
 - `2022-09-30T16:05:45Z` — **Diego Alvarez**: chore: Pin pnpm workspace package versions in API gateway
 - `2022-09-30T16:36:31Z` — **Ava Chen**: test: Add integration test for health endpoints
+- `2022-09-30T16:38:50Z` — **Ava Chen**: Add composite index on users.email in API gateway
