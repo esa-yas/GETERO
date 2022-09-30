@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1928 / 37897
+Progress: 1929 / 37897
 
-- `2022-09-29T00:11:02Z` — **Leo Petrov**: Optimize organization membership lookup across packages
 - `2022-09-29T03:34:20Z` — **Priya Nair**: Fix password hash comparison timing leak path for multi-tenant path
 - `2022-09-29T07:48:53Z` — **Diego Alvarez**: Sanitize error messages in production mode in API gateway
 - `2022-09-29T07:59:49Z` — **Leo Petrov**: Add ADR for JWT session strategy
@@ -44,3 +43,4 @@ Progress: 1928 / 37897
 - `2022-09-30T07:26:49Z` — **Leo Petrov**: Fix CORS credentials for local web origin
 - `2022-09-30T07:48:51Z` — **Priya Nair**: refactor: Extract pagination utility for list endpoints
 - `2022-09-30T08:03:01Z` — **Theo Martin**: Add auth login happy-path test
+- `2022-09-30T08:37:37Z` — **Hannah Lind**: security: Sanitize error messages in production mode behind feature flag
