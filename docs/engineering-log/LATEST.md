@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1933
-- when: 2022-09-30T09:14:30Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 1934
+- when: 2022-09-30T09:26:17Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix invite token expiry timezone bug
-- checksum: 7e5b7ae9f31d8e17266eb6803c0304c65dcd14c1f62dca337818b2c67ed36ff8
+- kind: docs
+- message: Document architecture decision for monorepo
+- checksum: 10023fd8aaedcf3a9c2cf7cb0d04718fe37014c77a5e7323963df1f24be1c855
