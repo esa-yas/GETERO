@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1949
-- when: 2022-09-30T17:54:09Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 1950
+- when: 2022-09-30T19:19:33Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: security
-- message: security: Add rate limiting to auth endpoints
-- checksum: eb12f4b3903088a916edfde06d9d9408418a2420522284bde18f474b6591d22b
+- kind: refactor
+- message: Refactor auth service into modular handlers for multi-tenant path
+- checksum: 42f7f74b7bd21b4b12495dbf2176579ff4d89bdb633e9f808661f21f33054f2f
