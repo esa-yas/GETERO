@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1923 / 37897
+Progress: 1924 / 37897
 
-- `2022-09-28T16:38:26Z` — **Jonah Blake**: feat: Add audit log table and write helper for multi-tenant path
 - `2022-09-28T16:56:41Z` — **Riley Brooks**: Add tenant context resolver from JWT claims behind feature flag
 - `2022-09-28T19:04:13Z` — **Diego Alvarez**: Pin pnpm workspace package versions across packages
 - `2022-09-28T20:44:09Z` — **Amira Hassan**: test: Add unit tests for password hashing helpers
@@ -44,3 +43,4 @@ Progress: 1923 / 37897
 - `2022-09-30T05:19:22Z` — **Marcus Webb**: Restructure packages shared types layout for multi-tenant path
 - `2022-09-30T05:38:49Z` — **Theo Martin**: fix: Fix missing index on audit_logs.created_at in API gateway
 - `2022-09-30T06:06:31Z` — **Priya Nair**: Add JWT access token issuance with better error codes
+- `2022-09-30T06:36:00Z` — **Theo Martin**: Fix CORS credentials for local web origin
