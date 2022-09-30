@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1931
-- when: 2022-09-30T09:08:17Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 1932
+- when: 2022-09-30T09:09:11Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Simplify organization repository queries
-- checksum: e609df0745971593bdd4c8a7a35a13645f1be483531e8fc89db42b7936a874ec
+- kind: feat
+- message: Add structured logging with request ids
+- checksum: c9be0d422085ed9c64b6eb9c1f7662d07b8342cc564fd63c39d1f2dcbf5c3ff5
