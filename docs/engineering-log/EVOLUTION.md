@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1941 / 37897
+Progress: 1942 / 37897
 
-- `2022-09-29T14:53:08Z` — **Ava Chen**: docs: Clarify local development bootstrap steps in API gateway
 - `2022-09-29T15:02:37Z` — **Grace Osei**: docs: Add ADR for JWT session strategy behind feature flag
 - `2022-09-29T15:06:51Z` — **Priya Nair**: chore: Sync .env.example with new auth vars
 - `2022-09-29T15:13:05Z` — **Diego Alvarez**: feat: Add PostgreSQL docker compose service (#2905)
@@ -44,3 +43,4 @@ Progress: 1941 / 37897
 - `2022-09-30T12:52:02Z` — **Kai Nakamura**: refactor: Refactor error response envelope format
 - `2022-09-30T12:58:39Z` — **Noah Okonkwo**: feat: Add Next.js app shell and routing in API gateway
 - `2022-09-30T13:32:09Z` — **Diego Alvarez**: docs: Document architecture decision for monorepo in API gateway
+- `2022-09-30T14:34:16Z` — **Amira Hassan**: Fix unique email constraint across tenants
