@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1924
-- when: 2022-09-30T06:36:00Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 1925
+- when: 2022-09-30T07:08:18Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix CORS credentials for local web origin
-- checksum: ff61fd13e45c1f6e459daf24fb638d8a5cfca0550e93cb0e77aa419ee150a7c7
+- kind: feat
+- message: feat: Add role and permission seed data
+- checksum: 1611dff8a4490a136a46be24423b218cf88e20634f0d7cc690e520f9c723ad98
