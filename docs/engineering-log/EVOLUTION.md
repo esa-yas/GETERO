@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1947 / 37897
+Progress: 1948 / 37897
 
-- `2022-09-29T16:56:52Z` — **Noah Okonkwo**: Fix department soft-delete filtering in API gateway
 - `2022-09-29T18:23:55Z` — **Sofia Park**: Fix organizationId null on first login in API gateway
 - `2022-09-29T18:24:04Z` — **Sofia Park**: Fix department soft-delete filtering behind feature flag
 - `2022-09-29T19:53:03Z` — **Sofia Park**: Fix session refresh race on concurrent tabs in API gateway
@@ -44,3 +43,4 @@ Progress: 1947 / 37897
 - `2022-09-30T16:36:31Z` — **Ava Chen**: test: Add integration test for health endpoints
 - `2022-09-30T16:38:50Z` — **Ava Chen**: Add composite index on users.email in API gateway
 - `2022-09-30T16:42:01Z` — **Ava Chen**: Fix unique email constraint across tenants
+- `2022-09-30T17:49:06Z` — **Jonah Blake**: Sync .env.example with new auth vars with better error codes

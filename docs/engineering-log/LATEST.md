@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1947
-- when: 2022-09-30T16:42:01Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 1948
+- when: 2022-09-30T17:49:06Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix unique email constraint across tenants
-- checksum: 266d30c1f378a9cc64b6fd5719eb208508e8bb0891a750f6ac804ad62bce7ba8
+- kind: chore
+- message: Sync .env.example with new auth vars with better error codes
+- checksum: 3d074e007f0e95e79fee480a69cd952758cc5fc3762cdd8f43f591bf4ee1441c
