@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1925
-- when: 2022-09-30T07:08:18Z
+- commit_index: 1926
+- when: 2022-09-30T07:26:49Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add role and permission seed data
-- checksum: 1611dff8a4490a136a46be24423b218cf88e20634f0d7cc690e520f9c723ad98
+- kind: fix
+- message: Fix CORS credentials for local web origin
+- checksum: dac6f2fa25acb1b46ff425d448ab73aa0ceec208a74f737e6e8780c213fa8f52
