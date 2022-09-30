@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1917 / 37897
+Progress: 1918 / 37897
 
-- `2022-09-28T15:04:07Z` — **Diego Alvarez**: fix: Fix password hash comparison timing leak path
 - `2022-09-28T15:07:26Z` — **Leo Petrov**: Refactor tenant middleware shared helper behind feature flag
 - `2022-09-28T15:22:32Z` — **Leo Petrov**: chore: Adjust CI cache keys for node modules
 - `2022-09-28T15:27:24Z` — **Theo Martin**: Add login page and auth form validation after incident review
@@ -44,3 +43,4 @@ Progress: 1917 / 37897
 - `2022-09-29T21:17:15Z` — **Amira Hassan**: feat: Add refresh token rotation scaffold
 - `2022-09-30T01:15:59Z` — **Sofia Park**: security: Sanitize error messages in production mode (#2916)
 - `2022-09-30T01:37:11Z` — **Marcus Webb**: test: Add RBAC deny-path coverage
+- `2022-09-30T01:37:38Z` — **Hannah Lind**: Add OpenAPI swagger plugin registration in API gateway
