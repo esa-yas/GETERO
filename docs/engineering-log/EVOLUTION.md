@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1935 / 37897
+Progress: 1936 / 37897
 
-- `2022-09-29T10:24:19Z` — **Priya Nair**: chore: Sync .env.example with new auth vars in API gateway
 - `2022-09-29T10:55:42Z` — **Priya Nair**: Extract pagination utility for list endpoints after incident review
 - `2022-09-29T11:02:14Z` — **Priya Nair**: Fix JWT expiry skew between api nodes with better error codes
 - `2022-09-29T11:12:54Z` — **Priya Nair**: Pin pnpm workspace package versions
@@ -44,3 +43,4 @@ Progress: 1935 / 37897
 - `2022-09-30T09:14:30Z` — **Riley Brooks**: Fix invite token expiry timezone bug
 - `2022-09-30T09:26:17Z` — **Leo Petrov**: Document architecture decision for monorepo
 - `2022-09-30T10:28:07Z` — **Ava Chen**: docs: Document architecture decision for monorepo
+- `2022-09-30T11:29:56Z` — **Amira Hassan**: Add RBAC deny-path coverage with better error codes
