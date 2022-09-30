@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1922 / 37897
+Progress: 1923 / 37897
 
-- `2022-09-28T16:18:04Z` — **Hannah Lind**: fix: Fix organizationId null on first login behind feature flag
 - `2022-09-28T16:38:26Z` — **Jonah Blake**: feat: Add audit log table and write helper for multi-tenant path
 - `2022-09-28T16:56:41Z` — **Riley Brooks**: Add tenant context resolver from JWT claims behind feature flag
 - `2022-09-28T19:04:13Z` — **Diego Alvarez**: Pin pnpm workspace package versions across packages
@@ -44,3 +43,4 @@ Progress: 1922 / 37897
 - `2022-09-30T03:15:15Z` — **Priya Nair**: fix: Fix missing index on audit_logs.created_at behind feature flag
 - `2022-09-30T05:19:22Z` — **Marcus Webb**: Restructure packages shared types layout for multi-tenant path
 - `2022-09-30T05:38:49Z` — **Theo Martin**: fix: Fix missing index on audit_logs.created_at in API gateway
+- `2022-09-30T06:06:31Z` — **Priya Nair**: Add JWT access token issuance with better error codes
