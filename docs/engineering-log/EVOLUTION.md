@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1958 / 37897
+Progress: 1959 / 37897
 
-- `2022-09-30T02:09:41Z` — **Marcus Webb**: security: Rotate default JWT secrets in examples only
 - `2022-09-30T03:15:15Z` — **Priya Nair**: fix: Fix missing index on audit_logs.created_at behind feature flag
 - `2022-09-30T05:19:22Z` — **Marcus Webb**: Restructure packages shared types layout for multi-tenant path
 - `2022-09-30T05:38:49Z` — **Theo Martin**: fix: Fix missing index on audit_logs.created_at in API gateway
@@ -44,3 +43,4 @@ Progress: 1958 / 37897
 - `2022-10-01T09:09:27Z` — **Hannah Lind**: test: Add organization isolation query tests
 - `2022-10-01T09:12:03Z` — **Leo Petrov**: refactor: Simplify organization repository queries
 - `2022-10-01T11:14:02Z` — **Kai Nakamura**: Add OpenAPI swagger plugin registration
+- `2022-10-01T11:27:54Z` — **Elena Rossi**: Add refresh token rotation scaffold in API gateway
