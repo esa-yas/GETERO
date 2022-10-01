@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1961
-- when: 2022-10-01T15:12:48Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 1962
+- when: 2022-10-01T15:33:55Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add organization isolation query tests after incident review
-- checksum: eadfc8a417e1255621384db2eebcb97e7a64d8100b774dca482e44dc02d8f00e
+- kind: feat
+- message: feat: Add RBAC middleware for protected routes in API gateway
+- checksum: 88a0c1cdd5a1964f64568d45b4f2b86f413b43628e17a658f5708749a980c97f
