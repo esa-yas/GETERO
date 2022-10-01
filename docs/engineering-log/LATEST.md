@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1963
-- when: 2022-10-01T16:36:15Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 1964
+- when: 2022-10-01T19:44:21Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Upgrade TypeScript toolchain with better error codes
-- checksum: bd9050dea700034a29affa4eceb35a6a7b6afdb1ab3add6f554415d8aedef2e0
+- kind: refactor
+- message: refactor: Refactor error response envelope format
+- checksum: e37f498972de21217ec610bddbea73819831b1de1b8ce69da4daa48a4dce083b
