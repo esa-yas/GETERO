@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1955
-- when: 2022-10-01T08:52:39Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 1956
+- when: 2022-10-01T09:09:27Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: security
-- message: Rotate default JWT secrets in examples only with better error codes
-- checksum: 7eceab09b187de313cbdb043926a64a99c09eb219e10c52ffe11a4e02358e77f
+- kind: test
+- message: test: Add organization isolation query tests
+- checksum: 92e5f909a21260204093fc3789da6653b49ad8dc673117a31c900e3c71203453
