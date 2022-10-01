@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1956
-- when: 2022-10-01T09:09:27Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 1957
+- when: 2022-10-01T09:12:03Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add organization isolation query tests
-- checksum: 92e5f909a21260204093fc3789da6653b49ad8dc673117a31c900e3c71203453
+- kind: refactor
+- message: refactor: Simplify organization repository queries
+- checksum: 402e94c7781ba920b2749146a702f72f7f28fe6d0097df4dd1f6330c563cbbdb
