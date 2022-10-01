@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1954
-- when: 2022-10-01T05:02:40Z
+- commit_index: 1955
+- when: 2022-10-01T08:52:39Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add RBAC middleware for protected routes after incident review
-- checksum: 6a5252b89df330ce2a12f6f839cd0a4e29a218cc7280ef58372dfcd8d2bd358c
+- kind: security
+- message: Rotate default JWT secrets in examples only with better error codes
+- checksum: 7eceab09b187de313cbdb043926a64a99c09eb219e10c52ffe11a4e02358e77f
