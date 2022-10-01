@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1964
-- when: 2022-10-01T19:44:21Z
+- commit_index: 1965
+- when: 2022-10-01T23:49:49Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
 - kind: refactor
-- message: refactor: Refactor error response envelope format
-- checksum: e37f498972de21217ec610bddbea73819831b1de1b8ce69da4daa48a4dce083b
+- message: refactor: Simplify organization repository queries across packages
+- checksum: 9210e79384c97b22127fcb7320eb29739e2178502e2653d133b19c912a7d6395
