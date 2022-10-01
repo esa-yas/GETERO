@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1953
-- when: 2022-10-01T01:04:48Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 1954
+- when: 2022-10-01T05:02:40Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add activity tracking event emitter after incident review
-- checksum: 83a0d1a8463667977a19593436e832c0c8e2ded678fd7770f7fe7752c6a15523
+- message: feat: Add RBAC middleware for protected routes after incident review
+- checksum: 6a5252b89df330ce2a12f6f839cd0a4e29a218cc7280ef58372dfcd8d2bd358c

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1953 / 37897
+Progress: 1954 / 37897
 
-- `2022-09-29T21:08:39Z` — **Grace Osei**: feat: Add department model and CRUD routes in API gateway
 - `2022-09-29T21:17:15Z` — **Amira Hassan**: feat: Add refresh token rotation scaffold
 - `2022-09-30T01:15:59Z` — **Sofia Park**: security: Sanitize error messages in production mode (#2916)
 - `2022-09-30T01:37:11Z` — **Marcus Webb**: test: Add RBAC deny-path coverage
@@ -44,3 +43,4 @@ Progress: 1953 / 37897
 - `2022-09-30T20:42:59Z` — **Ava Chen**: Fix department soft-delete filtering
 - `2022-09-30T20:46:10Z` — **Elena Rossi**: feat: Add structured logging with request ids
 - `2022-10-01T01:04:48Z` — **Grace Osei**: feat: Add activity tracking event emitter after incident review
+- `2022-10-01T05:02:40Z` — **Diego Alvarez**: feat: Add RBAC middleware for protected routes after incident review
