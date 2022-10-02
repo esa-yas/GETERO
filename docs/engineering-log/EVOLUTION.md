@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1969 / 37897
+Progress: 1970 / 37897
 
-- `2022-09-30T08:39:40Z` — **Ava Chen**: Add PostgreSQL docker compose service behind feature flag
 - `2022-09-30T09:08:17Z` — **Leo Petrov**: refactor: Simplify organization repository queries
 - `2022-09-30T09:09:11Z` — **Marcus Webb**: Add structured logging with request ids
 - `2022-09-30T09:14:30Z` — **Riley Brooks**: Fix invite token expiry timezone bug
@@ -44,3 +43,4 @@ Progress: 1969 / 37897
 - `2022-10-02T06:26:08Z` — **Theo Martin**: Fix organizationId null on first login for multi-tenant path
 - `2022-10-02T08:06:45Z` — **Marcus Webb**: fix: Fix CORS credentials for local web origin for multi-tenant path
 - `2022-10-02T08:29:13Z` — **Marcus Webb**: perf: Reduce N+1 on team member listing across packages
+- `2022-10-02T11:41:13Z` — **Hannah Lind**: fix: Fix organizationId null on first login (#2970)
