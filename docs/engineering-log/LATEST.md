@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1971
-- when: 2022-10-02T13:45:27Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 1972
+- when: 2022-10-02T13:50:10Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: feat
-- message: Add tenant context resolver from JWT claims
-- checksum: c3d8d840548c019a750e6f56dd50c3b7dcc7e7a8639a255f5466db7b025830c5
+- kind: fix
+- message: Fix prisma client singleton hot-reload leak after incident review
+- checksum: 95681b9cbfb41f21b93695f612800509f580a1efec1f35f9222ecdcf78d383e5
