@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1977
-- when: 2022-10-02T18:37:51Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 1978
+- when: 2022-10-02T19:47:12Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: feat
-- message: Add audit log table and write helper
-- checksum: 07b7ef5fb853bd8aae610788d9838e0854abf0ee83bbeb3fd08fb9d364ebaca5
+- kind: fix
+- message: Fix JWT expiry skew between api nodes
+- checksum: ede26fa5e1aa6648cbede7531ff4076930310521db50e11467dfaf07f4bd6490
