@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1967
-- when: 2022-10-02T06:26:08Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 1968
+- when: 2022-10-02T08:06:45Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
 - kind: fix
-- message: Fix organizationId null on first login for multi-tenant path
-- checksum: e2b0b4c059374d95732a1b4a0cf4df1ea8127cbb3a966146adbb861b96865b0c
+- message: fix: Fix CORS credentials for local web origin for multi-tenant path
+- checksum: 2d2dd04174c83f6624ace058ed5c39511c17b84388710238de586fa7020a057d
