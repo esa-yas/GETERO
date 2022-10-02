@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1972 / 37897
+Progress: 1973 / 37897
 
-- `2022-09-30T09:14:30Z` — **Riley Brooks**: Fix invite token expiry timezone bug
 - `2022-09-30T09:26:17Z` — **Leo Petrov**: Document architecture decision for monorepo
 - `2022-09-30T10:28:07Z` — **Ava Chen**: docs: Document architecture decision for monorepo
 - `2022-09-30T11:29:56Z` — **Amira Hassan**: Add RBAC deny-path coverage with better error codes
@@ -44,3 +43,4 @@ Progress: 1972 / 37897
 - `2022-10-02T11:41:13Z` — **Hannah Lind**: fix: Fix organizationId null on first login (#2970)
 - `2022-10-02T13:45:27Z` — **Amira Hassan**: Add tenant context resolver from JWT claims
 - `2022-10-02T13:50:10Z` — **Ava Chen**: Fix prisma client singleton hot-reload leak after incident review
+- `2022-10-02T15:12:17Z` — **Amira Hassan**: fix: Fix missing index on audit_logs.created_at after incident review
