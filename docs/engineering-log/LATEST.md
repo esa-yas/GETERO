@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2001
-- when: 2022-10-03T17:25:18Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 2002
+- when: 2022-10-03T17:30:49Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: perf
-- message: Cache permission sets in request context after incident review
-- checksum: 36709041c4a86dabad4c733c3ec4efd8970ae081f8c63835c879235f1f49b7ee
+- kind: docs
+- message: docs: Document multi-tenancy isolation rules in API gateway
+- checksum: 81cb440975ca2bb02bf9ecf03d3bd473511c2469548fcf9b7500efb1bc311878
