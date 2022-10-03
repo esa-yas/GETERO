@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1980
-- when: 2022-10-03T00:29:45Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 1981
+- when: 2022-10-03T01:10:52Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: docs
-- message: Document architecture decision for monorepo
-- checksum: ca41bda8ef830d0e9f7ccf3d13246fa123b84e5d33aa8b9be0a5a9ae26f48c07
+- kind: feat
+- message: feat: Add Next.js app shell and routing in API gateway
+- checksum: 5d3138b89a518816eb8a3abdfc9276d776cc933960716c7a6eed1e885c9ab17b
