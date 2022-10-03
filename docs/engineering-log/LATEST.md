@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2002
-- when: 2022-10-03T17:30:49Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 2003
+- when: 2022-10-03T18:29:06Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Document multi-tenancy isolation rules in API gateway
-- checksum: 81cb440975ca2bb02bf9ecf03d3bd473511c2469548fcf9b7500efb1bc311878
+- kind: feat
+- message: feat: Add JWT access token issuance across packages
+- checksum: 047af700ff827fa7fe6225292ce0e76a38f8d295b094d67acb49e349a16bbee7
