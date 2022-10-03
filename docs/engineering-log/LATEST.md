@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1983
-- when: 2022-10-03T04:18:04Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 1984
+- when: 2022-10-03T04:46:54Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: feat
-- message: Add department model and CRUD routes with better error codes
-- checksum: f7f2ae4853fdb013a72d9366681c431c2f771bbf7f2bb31a928fbc05d615aa14
+- kind: refactor
+- message: Refactor auth service into modular handlers after incident review
+- checksum: e1e0b500395f20fdd1118f1e5026f3d6615f5a1fd79581d4ac819ef8ab4409a9
