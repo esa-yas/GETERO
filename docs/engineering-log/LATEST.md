@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2006
-- when: 2022-10-03T20:23:04Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 2007
+- when: 2022-10-03T22:13:00Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor auth service into modular handlers with better error codes
-- checksum: 04b35d8cdcab91eb8b56ee9bd6f8dc4ce3cec7d31691a9effe10f4263054baae
+- kind: feat
+- message: Add RBAC middleware for protected routes (#3007)
+- checksum: ae129c5f678e24e1b3529087c6d67925ff6aa1d81b37e4f66aad7911473e3c2e
