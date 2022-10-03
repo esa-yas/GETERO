@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1985
-- when: 2022-10-03T06:04:39Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 1986
+- when: 2022-10-03T08:01:46Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: docs
-- message: Add ADR for JWT session strategy
-- checksum: 9dd0cb7d6e68f4c8946a2ea79c3ef0c56c91d8f2550a55cfd08bffcb64c683cd
+- kind: test
+- message: Add RBAC deny-path coverage
+- checksum: a46416a6371eaf15a3e9e465bfe1f92785ce91202c2ccbc6e731e80ba2df2658
