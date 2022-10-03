@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1984
-- when: 2022-10-03T04:46:54Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 1985
+- when: 2022-10-03T06:04:39Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor auth service into modular handlers after incident review
-- checksum: e1e0b500395f20fdd1118f1e5026f3d6615f5a1fd79581d4ac819ef8ab4409a9
+- kind: docs
+- message: Add ADR for JWT session strategy
+- checksum: 9dd0cb7d6e68f4c8946a2ea79c3ef0c56c91d8f2550a55cfd08bffcb64c683cd

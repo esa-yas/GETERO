@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 1984 / 37897
+Progress: 1985 / 37897
 
-- `2022-09-30T16:36:31Z` — **Ava Chen**: test: Add integration test for health endpoints
 - `2022-09-30T16:38:50Z` — **Ava Chen**: Add composite index on users.email in API gateway
 - `2022-09-30T16:42:01Z` — **Ava Chen**: Fix unique email constraint across tenants
 - `2022-09-30T17:49:06Z` — **Jonah Blake**: Sync .env.example with new auth vars with better error codes
@@ -44,3 +43,4 @@ Progress: 1984 / 37897
 - `2022-10-03T03:30:27Z` — **Noah Okonkwo**: feat: Add user authentication registration endpoint across packages
 - `2022-10-03T04:18:04Z` — **Noah Okonkwo**: Add department model and CRUD routes with better error codes
 - `2022-10-03T04:46:54Z` — **Diego Alvarez**: Refactor auth service into modular handlers after incident review
+- `2022-10-03T06:04:39Z` — **Hannah Lind**: Add ADR for JWT session strategy
