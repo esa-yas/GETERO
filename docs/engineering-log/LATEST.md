@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 1979
-- when: 2022-10-02T20:23:16Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 1980
+- when: 2022-10-03T00:29:45Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
 - kind: docs
-- message: docs: Add ADR for JWT session strategy in API gateway
-- checksum: dbe345df5f9be370887726e215cb68189a11dac01db4ac8da1668c8f631caa3c
+- message: Document architecture decision for monorepo
+- checksum: ca41bda8ef830d0e9f7ccf3d13246fa123b84e5d33aa8b9be0a5a9ae26f48c07
