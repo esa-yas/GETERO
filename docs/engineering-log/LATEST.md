@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2005
-- when: 2022-10-03T20:11:01Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 2006
+- when: 2022-10-03T20:23:04Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Adjust CI cache keys for node modules
-- checksum: 2fb4bd0d5bb34134b4b6453a61a89e5adb32e7ddf60df5d77e2ff71dd9061284
+- kind: refactor
+- message: refactor: Refactor auth service into modular handlers with better error codes
+- checksum: 04b35d8cdcab91eb8b56ee9bd6f8dc4ce3cec7d31691a9effe10f4263054baae
