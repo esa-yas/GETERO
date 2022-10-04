@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2027
-- when: 2022-10-04T12:43:41Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 2028
+- when: 2022-10-04T12:44:51Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Extract pagination utility for list endpoints
-- checksum: 23dbecb6910ac9ae7084682f051a64794d351b286445c8b41c562ac950a57a54
+- kind: feat
+- message: Add tenant context resolver from JWT claims after incident review
+- checksum: 4bbeec1c4e0cfc3f7595909d846f5115d9c1f4436d9f40fdbf7294dd55d74efd
