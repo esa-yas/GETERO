@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2040
-- when: 2022-10-04T18:22:56Z
+- commit_index: 2041
+- when: 2022-10-04T18:40:28Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Document architecture decision for monorepo for multi-tenant path
-- checksum: 0122bbb927b00c7be5dcd606adc31c2ed42467fbc283ca632d9a36feb493160d
+- kind: feat
+- message: Add initial Prisma schema for organizations
+- checksum: a46f900593e930a498a3231e297e587d03c7b64906d4981e045b0e8c8a09e987
