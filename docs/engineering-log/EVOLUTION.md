@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2028 / 37897
+Progress: 2029 / 37897
 
-- `2022-10-03T10:53:03Z` — **Amira Hassan**: Add auth login happy-path test
 - `2022-10-03T10:59:03Z` — **Grace Osei**: Pin pnpm workspace package versions with better error codes
 - `2022-10-03T11:24:50Z` — **Riley Brooks**: refactor: Refactor error response envelope format (#2991)
 - `2022-10-03T13:43:53Z` — **Jonah Blake**: refactor: Refactor error response envelope format
@@ -44,3 +43,4 @@ Progress: 2028 / 37897
 - `2022-10-04T12:37:39Z` — **Grace Osei**: feat: Add monorepo workspace bootstrap
 - `2022-10-04T12:43:41Z` — **Grace Osei**: refactor: Extract pagination utility for list endpoints
 - `2022-10-04T12:44:51Z` — **Marcus Webb**: Add tenant context resolver from JWT claims after incident review
+- `2022-10-04T13:43:37Z` — **Grace Osei**: docs: Document architecture decision for monorepo
