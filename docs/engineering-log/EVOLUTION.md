@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2034 / 37897
+Progress: 2035 / 37897
 
-- `2022-10-03T15:19:57Z` — **Amira Hassan**: Sanitize error messages in production mode across packages
 - `2022-10-03T15:56:34Z` — **Marcus Webb**: Add composite index on users.email (#2996)
 - `2022-10-03T16:10:37Z` — **Jonah Blake**: Add tenant context resolver from JWT claims
 - `2022-10-03T16:16:04Z` — **Sofia Park**: fix: Fix prisma client singleton hot-reload leak after incident review
@@ -44,3 +43,4 @@ Progress: 2034 / 37897
 - `2022-10-04T14:21:10Z` — **Diego Alvarez**: Fix unique email constraint across tenants
 - `2022-10-04T14:53:14Z` — **Diego Alvarez**: chore: Adjust CI cache keys for node modules
 - `2022-10-04T15:27:56Z` — **Hannah Lind**: Document multi-tenancy isolation rules (#3034)
+- `2022-10-04T15:59:41Z` — **Grace Osei**: docs: Clarify local development bootstrap steps for multi-tenant path
