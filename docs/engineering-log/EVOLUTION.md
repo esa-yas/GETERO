@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2022 / 37897
+Progress: 2023 / 37897
 
-- `2022-10-03T04:18:04Z` — **Noah Okonkwo**: Add department model and CRUD routes with better error codes
 - `2022-10-03T04:46:54Z` — **Diego Alvarez**: Refactor auth service into modular handlers after incident review
 - `2022-10-03T06:04:39Z` — **Hannah Lind**: Add ADR for JWT session strategy
 - `2022-10-03T08:01:46Z` — **Ava Chen**: Add RBAC deny-path coverage
@@ -44,3 +43,4 @@ Progress: 2022 / 37897
 - `2022-10-04T09:04:44Z` — **Grace Osei**: Add PostgreSQL docker compose service
 - `2022-10-04T09:40:08Z` — **Theo Martin**: test: Add organization isolation query tests
 - `2022-10-04T09:44:32Z` — **Theo Martin**: Refactor tenant middleware shared helper across packages
+- `2022-10-04T10:11:34Z` — **Theo Martin**: Add monorepo workspace bootstrap behind feature flag
