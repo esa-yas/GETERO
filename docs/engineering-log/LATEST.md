@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2019
-- when: 2022-10-04T08:40:49Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 2020
+- when: 2022-10-04T09:04:44Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add tenant context resolver from JWT claims
-- checksum: 3a827322820007f43c5b54488673d759cf782119c7fd55d8eefe82900631a40d
+- message: Add PostgreSQL docker compose service
+- checksum: f87404a4475e3ab4f3513db127303578e807fe73904c066bf644f1271a9d3e9f
