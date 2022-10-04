@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2016
-- when: 2022-10-04T08:02:33Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 2017
+- when: 2022-10-04T08:26:56Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add organization create/list API with better error codes
-- checksum: 77ee62c97d4c6b71a99eb8c09241758ef03d2ee68f2a87e47262c8a691760ff5
+- kind: docs
+- message: Document architecture decision for monorepo in API gateway
+- checksum: 0d423ce44783f55287abaeb09b8b47584f33cc30c67ded11acc53e00a6361227
