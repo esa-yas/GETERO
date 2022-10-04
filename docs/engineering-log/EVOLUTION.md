@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2020 / 37897
+Progress: 2021 / 37897
 
-- `2022-10-03T01:10:52Z` — **Diego Alvarez**: feat: Add Next.js app shell and routing in API gateway
 - `2022-10-03T03:30:27Z` — **Noah Okonkwo**: feat: Add user authentication registration endpoint across packages
 - `2022-10-03T04:18:04Z` — **Noah Okonkwo**: Add department model and CRUD routes with better error codes
 - `2022-10-03T04:46:54Z` — **Diego Alvarez**: Refactor auth service into modular handlers after incident review
@@ -44,3 +43,4 @@ Progress: 2020 / 37897
 - `2022-10-04T08:31:11Z` — **Jonah Blake**: feat: Add tenant context resolver from JWT claims for multi-tenant path
 - `2022-10-04T08:40:49Z` — **Jonah Blake**: feat: Add tenant context resolver from JWT claims
 - `2022-10-04T09:04:44Z` — **Grace Osei**: Add PostgreSQL docker compose service
+- `2022-10-04T09:40:08Z` — **Theo Martin**: test: Add organization isolation query tests
