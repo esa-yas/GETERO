@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2030
-- when: 2022-10-04T13:51:18Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 2031
+- when: 2022-10-04T14:12:09Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Upgrade TypeScript toolchain after incident review
-- checksum: 6baeb15c5f56112a5245dd761291e88899ccce5dfb70979b629ae883132d2cca
+- kind: test
+- message: test: Add organization isolation query tests behind feature flag
+- checksum: a5b93a16e2f657b8719511bba91d85a7150f7a724087fbe83b437e7d5d333bd5
