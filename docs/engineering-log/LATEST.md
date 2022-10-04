@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2041
-- when: 2022-10-04T18:40:28Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 2042
+- when: 2022-10-04T20:31:23Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: feat
-- message: Add initial Prisma schema for organizations
-- checksum: a46f900593e930a498a3231e297e587d03c7b64906d4981e045b0e8c8a09e987
+- kind: refactor
+- message: Refactor error response envelope format after incident review
+- checksum: c7e512de7449423176f2797c3a501a58526b2e43b84e9f1e798e29ccd5eec684
