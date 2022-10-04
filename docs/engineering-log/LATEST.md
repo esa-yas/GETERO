@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2044
-- when: 2022-10-04T23:20:25Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 2045
+- when: 2022-10-04T23:50:42Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Reduce N+1 on team member listing for multi-tenant path
-- checksum: a38e307654352e7780d8fa7f95d52f2a049d3cffe90f00d9add36a8bc11e1237
+- kind: security
+- message: security: Enforce helmet security headers on API with better error codes
+- checksum: 201f9c9bf80ccf8a318d3d1a12a3ff6302ce75e9638ed3e7c9b05f1ab89d17ef
