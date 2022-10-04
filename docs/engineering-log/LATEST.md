@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2014
-- when: 2022-10-04T07:25:57Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 2015
+- when: 2022-10-04T07:43:12Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add JWT access token issuance after incident review
-- checksum: a4c055b47839d2fa68d529613560f2ef4e0cc82702790b7c6f34b33723e47eb6
+- message: feat: Add role and permission seed data behind feature flag
+- checksum: 11824f321696566ca73b3d0e197a2d5742d98eb435347201d7a5f18e7b6baa49

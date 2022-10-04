@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2014 / 37897
+Progress: 2015 / 37897
 
-- `2022-10-02T18:04:33Z` — **Sofia Park**: test: Add RBAC deny-path coverage in API gateway
 - `2022-10-02T18:24:57Z` — **Ava Chen**: docs: Add ADR for JWT session strategy in API gateway
 - `2022-10-02T18:37:51Z` — **Noah Okonkwo**: Add audit log table and write helper
 - `2022-10-02T19:47:12Z` — **Sofia Park**: Fix JWT expiry skew between api nodes
@@ -44,3 +43,4 @@ Progress: 2014 / 37897
 - `2022-10-04T03:09:20Z` — **Elena Rossi**: Add auth login happy-path test
 - `2022-10-04T05:06:47Z` — **Theo Martin**: Add health check endpoints for API after incident review
 - `2022-10-04T07:25:57Z` — **Elena Rossi**: feat: Add JWT access token issuance after incident review
+- `2022-10-04T07:43:12Z` — **Theo Martin**: feat: Add role and permission seed data behind feature flag
