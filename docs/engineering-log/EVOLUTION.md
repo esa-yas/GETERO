@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2018 / 37897
+Progress: 2019 / 37897
 
-- `2022-10-02T20:23:16Z` — **Elena Rossi**: docs: Add ADR for JWT session strategy in API gateway
 - `2022-10-03T00:29:45Z` — **Kai Nakamura**: Document architecture decision for monorepo
 - `2022-10-03T01:10:52Z` — **Diego Alvarez**: feat: Add Next.js app shell and routing in API gateway
 - `2022-10-03T03:30:27Z` — **Noah Okonkwo**: feat: Add user authentication registration endpoint across packages
@@ -44,3 +43,4 @@ Progress: 2018 / 37897
 - `2022-10-04T08:02:33Z` — **Grace Osei**: feat: Add organization create/list API with better error codes
 - `2022-10-04T08:26:56Z` — **Noah Okonkwo**: Document architecture decision for monorepo in API gateway
 - `2022-10-04T08:31:11Z` — **Jonah Blake**: feat: Add tenant context resolver from JWT claims for multi-tenant path
+- `2022-10-04T08:40:49Z` — **Jonah Blake**: feat: Add tenant context resolver from JWT claims
