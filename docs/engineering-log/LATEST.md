@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2033
-- when: 2022-10-04T14:53:14Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 2034
+- when: 2022-10-04T15:27:56Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Adjust CI cache keys for node modules
-- checksum: 4dfa27abca1f13753acd9eae781f8e0714e8771ddf95047da08c643c668cedbd
+- kind: docs
+- message: Document multi-tenancy isolation rules (#3034)
+- checksum: 0db0b41ce56c66853e1876653bf2ce62feafecb8ee23799bfc79d7c2773db1dc
