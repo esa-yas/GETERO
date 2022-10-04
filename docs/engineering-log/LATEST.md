@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2029
-- when: 2022-10-04T13:43:37Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 2030
+- when: 2022-10-04T13:51:18Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Document architecture decision for monorepo
-- checksum: 1cbd64ddb3ae1616981d01c94dcf251e4f03a4efab8c7231b9dc7ecf65cbcaf7
+- kind: chore
+- message: chore: Upgrade TypeScript toolchain after incident review
+- checksum: 6baeb15c5f56112a5245dd761291e88899ccce5dfb70979b629ae883132d2cca
