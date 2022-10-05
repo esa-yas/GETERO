@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2049
-- when: 2022-10-05T04:29:22Z
+- commit_index: 2050
+- when: 2022-10-05T04:32:17Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix organizationId null on first login in API gateway
-- checksum: b40bb94b42e214ad1addd32ee3c2e2cf0f24644bbad5cfb4c9be71496a2c559e
+- kind: feat
+- message: Add tenant context resolver from JWT claims with better error codes
+- checksum: da43a918da8fcd9b86fa4a9c29eec8286e89f0ec8bb99677784894bba6092058
