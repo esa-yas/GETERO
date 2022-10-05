@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2068
-- when: 2022-10-05T17:39:28Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 2069
+- when: 2022-10-05T18:28:54Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: test
-- message: Add organization isolation query tests
-- checksum: a60f9548e5ca1ad98f2f9fc8cdf96ce5c38b1fa24b3f7cc7872d3ba161eacbab
+- kind: perf
+- message: perf: Cache permission sets in request context behind feature flag
+- checksum: fee749c29939e2d0e249fd7c4114bd2a5874066e140ab9867f4b563cea6e8a24
