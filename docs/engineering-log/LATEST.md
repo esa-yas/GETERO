@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2072
-- when: 2022-10-05T19:14:11Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 2073
+- when: 2022-10-05T19:32:11Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: security
-- message: security: Harden password policy validation for multi-tenant path
-- checksum: 408ded77d8b338c8845c92aef7fbfb31efd418358144b1f5c4b07da1fa24c598
+- kind: feat
+- message: feat: Add refresh token rotation scaffold behind feature flag
+- checksum: 45c5259cbcb2d08e9fdc0199d79d3f7fb56754392f4a596eed3180d2b518175f
