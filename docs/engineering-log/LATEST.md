@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2065
-- when: 2022-10-05T15:59:08Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 2066
+- when: 2022-10-05T16:40:49Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add RBAC deny-path coverage behind feature flag
-- checksum: de11cd0544cf70f4dc81317a46286a76cb749226941056b0f8cea07ca41be954
+- kind: security
+- message: Enforce helmet security headers on API with better error codes
+- checksum: 041e7b36e6e2f8d19cec0f6d70305d8e92397bbd9a5148c0850db52dfa1f4088
