@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2055 / 37897
+Progress: 2056 / 37897
 
-- `2022-10-04T08:02:33Z` — **Grace Osei**: feat: Add organization create/list API with better error codes
 - `2022-10-04T08:26:56Z` — **Noah Okonkwo**: Document architecture decision for monorepo in API gateway
 - `2022-10-04T08:31:11Z` — **Jonah Blake**: feat: Add tenant context resolver from JWT claims for multi-tenant path
 - `2022-10-04T08:40:49Z` — **Jonah Blake**: feat: Add tenant context resolver from JWT claims
@@ -44,3 +43,4 @@ Progress: 2055 / 37897
 - `2022-10-05T09:30:50Z` — **Riley Brooks**: chore: Sync .env.example with new auth vars across packages
 - `2022-10-05T09:50:07Z` — **Hannah Lind**: Add OpenAPI swagger plugin registration with better error codes
 - `2022-10-05T10:30:04Z` — **Hannah Lind**: Add rate limiting to auth endpoints
+- `2022-10-05T10:30:33Z` — **Noah Okonkwo**: feat: Add tenant context resolver from JWT claims (#3056)

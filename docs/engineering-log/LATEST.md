@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2055
-- when: 2022-10-05T10:30:04Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 2056
+- when: 2022-10-05T10:30:33Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: security
-- message: Add rate limiting to auth endpoints
-- checksum: d92f834710efb42360cc1c893feb0c97e04a83e9b00a1e36ae1f9a602fa6a4ec
+- kind: feat
+- message: feat: Add tenant context resolver from JWT claims (#3056)
+- checksum: 48707208c93e3f4b565bc00d2921d336ce1354e3d23954c4f1584b3940fc07b7
