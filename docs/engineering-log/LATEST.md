@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2064
-- when: 2022-10-05T15:39:29Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 2065
+- when: 2022-10-05T15:59:08Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Pin pnpm workspace package versions in API gateway
-- checksum: 62e10084a71477b5d41988a712f26e6d424ef78859c5f7c9e29b0f3f4e469e5b
+- kind: test
+- message: test: Add RBAC deny-path coverage behind feature flag
+- checksum: de11cd0544cf70f4dc81317a46286a76cb749226941056b0f8cea07ca41be954
