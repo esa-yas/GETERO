@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2051
-- when: 2022-10-05T07:48:34Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 2052
+- when: 2022-10-05T08:23:52Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add initial Prisma schema for organizations
-- checksum: 3b5faced2b1de5cef756b36e23a1c3fb05bf46b41d20146b4429c71161c3d6ab
+- kind: test
+- message: test: Add RBAC deny-path coverage (#3052)
+- checksum: 50e74eaf7421601ef449cbec95746d65a65b3c48fba0fda5bd3c55192dc646fb
