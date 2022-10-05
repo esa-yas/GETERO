@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2059 / 37897
+Progress: 2060 / 37897
 
-- `2022-10-04T09:04:44Z` — **Grace Osei**: Add PostgreSQL docker compose service
 - `2022-10-04T09:40:08Z` — **Theo Martin**: test: Add organization isolation query tests
 - `2022-10-04T09:44:32Z` — **Theo Martin**: Refactor tenant middleware shared helper across packages
 - `2022-10-04T10:11:34Z` — **Theo Martin**: Add monorepo workspace bootstrap behind feature flag
@@ -44,3 +43,4 @@ Progress: 2059 / 37897
 - `2022-10-05T10:33:15Z` — **Hannah Lind**: chore: Pin pnpm workspace package versions after incident review
 - `2022-10-05T10:53:35Z` — **Theo Martin**: Add integration test for health endpoints across packages
 - `2022-10-05T11:12:44Z` — **Amira Hassan**: fix: Fix session refresh race on concurrent tabs behind feature flag
+- `2022-10-05T12:44:31Z` — **Marcus Webb**: fix: Fix unique email constraint across tenants behind feature flag

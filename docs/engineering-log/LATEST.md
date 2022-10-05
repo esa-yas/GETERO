@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2059
-- when: 2022-10-05T11:12:44Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 2060
+- when: 2022-10-05T12:44:31Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
 - kind: fix
-- message: fix: Fix session refresh race on concurrent tabs behind feature flag
-- checksum: 741853f0e815ed32012187abcbb5b8f8ce268c1c5bc62f3233d9f0509f75fb24
+- message: fix: Fix unique email constraint across tenants behind feature flag
+- checksum: da4ddfab5b08397bdfadb8e297125b2c3a3ed0ad9c83e5a9497ac06a5bae6ebb
