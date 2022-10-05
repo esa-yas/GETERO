@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2050
-- when: 2022-10-05T04:32:17Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 2051
+- when: 2022-10-05T07:48:34Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
 - kind: feat
-- message: Add tenant context resolver from JWT claims with better error codes
-- checksum: da43a918da8fcd9b86fa4a9c29eec8286e89f0ec8bb99677784894bba6092058
+- message: feat: Add initial Prisma schema for organizations
+- checksum: 3b5faced2b1de5cef756b36e23a1c3fb05bf46b41d20146b4429c71161c3d6ab
