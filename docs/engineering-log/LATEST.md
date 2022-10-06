@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2100
-- when: 2022-10-06T16:22:53Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 2101
+- when: 2022-10-06T16:25:11Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
 - kind: test
-- message: test: Add organization isolation query tests for multi-tenant path
-- checksum: 71df87b06b36b9fd2035a9951e15a16e6e3bb53f4ca5c988accc9c79e5c1bdea
+- message: Add unit tests for password hashing helpers (#3101)
+- checksum: cea2743c379959e919f3665f94f5ee3bde25387b7411cedc919d8c8599912fe9
