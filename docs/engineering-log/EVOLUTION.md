@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2089 / 37897
+Progress: 2090 / 37897
 
-- `2022-10-05T04:32:17Z` — **Amira Hassan**: Add tenant context resolver from JWT claims with better error codes
 - `2022-10-05T07:48:34Z` — **Marcus Webb**: feat: Add initial Prisma schema for organizations
 - `2022-10-05T08:23:52Z` — **Priya Nair**: test: Add RBAC deny-path coverage (#3052)
 - `2022-10-05T09:30:50Z` — **Riley Brooks**: chore: Sync .env.example with new auth vars across packages
@@ -44,3 +43,4 @@ Progress: 2089 / 37897
 - `2022-10-06T10:27:30Z` — **Noah Okonkwo**: Fix session refresh race on concurrent tabs after incident review
 - `2022-10-06T10:28:05Z` — **Jonah Blake**: Restructure packages shared types layout
 - `2022-10-06T10:53:32Z` — **Hannah Lind**: feat: Add PostgreSQL docker compose service for multi-tenant path
+- `2022-10-06T11:39:34Z` — **Noah Okonkwo**: Cache permission sets in request context

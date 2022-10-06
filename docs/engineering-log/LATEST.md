@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2089
-- when: 2022-10-06T10:53:32Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 2090
+- when: 2022-10-06T11:39:34Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add PostgreSQL docker compose service for multi-tenant path
-- checksum: dca4f267a4d3e794e138a51402e7afcf5f810b0325d3a240a0272df5ec569d0f
+- kind: perf
+- message: Cache permission sets in request context
+- checksum: dfd82ec7b7f6c1984b6be36f435a4849bca5172b52cf663feb6c19514c706fa8
