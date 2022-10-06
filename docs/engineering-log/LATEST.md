@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2083
-- when: 2022-10-06T07:48:18Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 2084
+- when: 2022-10-06T08:25:11Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: feat
-- message: Add JWT access token issuance
-- checksum: 18035543fd8041337e773bd182fa5ef835e9d4e285b27e250fd228e8f017674c
+- kind: refactor
+- message: refactor: Refactor error response envelope format
+- checksum: 1deb0ddb44401b3d34a2900873ac1137fb367b4cb7d198ee47a4d6041fa146b5
