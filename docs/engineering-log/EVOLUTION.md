@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2106 / 37897
+Progress: 2107 / 37897
 
-- `2022-10-05T16:45:17Z` — **Kai Nakamura**: Adjust CI cache keys for node modules
 - `2022-10-05T17:39:28Z` — **Hannah Lind**: Add organization isolation query tests
 - `2022-10-05T18:28:54Z` — **Riley Brooks**: perf: Cache permission sets in request context behind feature flag
 - `2022-10-05T18:33:36Z` — **Leo Petrov**: feat: Add Next.js app shell and routing after incident review
@@ -44,3 +43,4 @@ Progress: 2106 / 37897
 - `2022-10-06T17:53:17Z` — **Ava Chen**: feat: Add team membership association table
 - `2022-10-06T18:12:35Z` — **Ava Chen**: feat: Add tenant context resolver from JWT claims
 - `2022-10-06T19:19:03Z` — **Diego Alvarez**: docs: Add ADR for JWT session strategy with better error codes
+- `2022-10-06T19:53:42Z` — **Theo Martin**: fix: Fix password hash comparison timing leak path

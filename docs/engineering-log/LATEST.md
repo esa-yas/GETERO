@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2106
-- when: 2022-10-06T19:19:03Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 2107
+- when: 2022-10-06T19:53:42Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Add ADR for JWT session strategy with better error codes
-- checksum: d752560aab734bc703e485f2b0ab2be230f43120f783499cef829b4466edca63
+- kind: fix
+- message: fix: Fix password hash comparison timing leak path
+- checksum: 68bfcf87cffde8ec400a81866f81ac669a1e519c52023bd45be47909390254b2
