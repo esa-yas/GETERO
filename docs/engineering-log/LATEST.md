@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2098
-- when: 2022-10-06T15:53:14Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 2099
+- when: 2022-10-06T16:03:19Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor auth service into modular handlers in API gateway
-- checksum: 8dbb76e0c0d4c30ade7972f229ec89577b1941baa09ef80212e8ff77e8bc66ba
+- kind: fix
+- message: fix: Fix CORS credentials for local web origin across packages
+- checksum: 9bd0fb4af6672130bc9c0792707d3c9818086841d7de72cde0aecd62e481a59b

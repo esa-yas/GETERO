@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2098 / 37897
+Progress: 2099 / 37897
 
-- `2022-10-05T11:12:44Z` — **Amira Hassan**: fix: Fix session refresh race on concurrent tabs behind feature flag
 - `2022-10-05T12:44:31Z` — **Marcus Webb**: fix: Fix unique email constraint across tenants behind feature flag
 - `2022-10-05T13:58:27Z` — **Marcus Webb**: Sync .env.example with new auth vars with better error codes
 - `2022-10-05T14:24:37Z` — **Elena Rossi**: refactor: Extract pagination utility for list endpoints
@@ -44,3 +43,4 @@ Progress: 2098 / 37897
 - `2022-10-06T15:34:40Z` — **Marcus Webb**: Add unit tests for password hashing helpers across packages
 - `2022-10-06T15:45:05Z` — **Grace Osei**: Pin pnpm workspace package versions for multi-tenant path
 - `2022-10-06T15:53:14Z` — **Hannah Lind**: refactor: Refactor auth service into modular handlers in API gateway
+- `2022-10-06T16:03:19Z` — **Diego Alvarez**: fix: Fix CORS credentials for local web origin across packages
