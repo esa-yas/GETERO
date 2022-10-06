@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2091
-- when: 2022-10-06T13:33:11Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 2092
+- when: 2022-10-06T14:01:05Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: security
-- message: security: Rotate default JWT secrets in examples only behind feature flag
-- checksum: 655967808121a216bd80c3c33e0fb4d5ff99db0b3145105c8bd15d2c947e8814
+- kind: fix
+- message: fix: Fix missing index on audit_logs.created_at across packages
+- checksum: c1aa4bf4169f6916b9f44f58d47440890e8e5a736244ad9cbe271c8e896c2dc4

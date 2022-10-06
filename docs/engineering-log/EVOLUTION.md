@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2091 / 37897
+Progress: 2092 / 37897
 
-- `2022-10-05T08:23:52Z` — **Priya Nair**: test: Add RBAC deny-path coverage (#3052)
 - `2022-10-05T09:30:50Z` — **Riley Brooks**: chore: Sync .env.example with new auth vars across packages
 - `2022-10-05T09:50:07Z` — **Hannah Lind**: Add OpenAPI swagger plugin registration with better error codes
 - `2022-10-05T10:30:04Z` — **Hannah Lind**: Add rate limiting to auth endpoints
@@ -44,3 +43,4 @@ Progress: 2091 / 37897
 - `2022-10-06T10:53:32Z` — **Hannah Lind**: feat: Add PostgreSQL docker compose service for multi-tenant path
 - `2022-10-06T11:39:34Z` — **Noah Okonkwo**: Cache permission sets in request context
 - `2022-10-06T13:33:11Z` — **Jonah Blake**: security: Rotate default JWT secrets in examples only behind feature flag
+- `2022-10-06T14:01:05Z` — **Kai Nakamura**: fix: Fix missing index on audit_logs.created_at across packages
