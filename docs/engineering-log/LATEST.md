@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2090
-- when: 2022-10-06T11:39:34Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 2091
+- when: 2022-10-06T13:33:11Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: perf
-- message: Cache permission sets in request context
-- checksum: dfd82ec7b7f6c1984b6be36f435a4849bca5172b52cf663feb6c19514c706fa8
+- kind: security
+- message: security: Rotate default JWT secrets in examples only behind feature flag
+- checksum: 655967808121a216bd80c3c33e0fb4d5ff99db0b3145105c8bd15d2c947e8814
