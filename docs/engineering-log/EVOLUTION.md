@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2107 / 37897
+Progress: 2108 / 37897
 
-- `2022-10-05T17:39:28Z` — **Hannah Lind**: Add organization isolation query tests
 - `2022-10-05T18:28:54Z` — **Riley Brooks**: perf: Cache permission sets in request context behind feature flag
 - `2022-10-05T18:33:36Z` — **Leo Petrov**: feat: Add Next.js app shell and routing after incident review
 - `2022-10-05T19:13:22Z` — **Noah Okonkwo**: test: Add integration test for health endpoints
@@ -44,3 +43,4 @@ Progress: 2107 / 37897
 - `2022-10-06T18:12:35Z` — **Ava Chen**: feat: Add tenant context resolver from JWT claims
 - `2022-10-06T19:19:03Z` — **Diego Alvarez**: docs: Add ADR for JWT session strategy with better error codes
 - `2022-10-06T19:53:42Z` — **Theo Martin**: fix: Fix password hash comparison timing leak path
+- `2022-10-06T20:00:07Z` — **Sofia Park**: Refactor tenant middleware shared helper (#3108)

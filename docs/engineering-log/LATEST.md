@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2107
-- when: 2022-10-06T19:53:42Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 2108
+- when: 2022-10-06T20:00:07Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix password hash comparison timing leak path
-- checksum: 68bfcf87cffde8ec400a81866f81ac669a1e519c52023bd45be47909390254b2
+- kind: refactor
+- message: Refactor tenant middleware shared helper (#3108)
+- checksum: 6b45b8a5c450a53aa0508f5db89914180ae6fc609a7b05003603336a7e76f385
