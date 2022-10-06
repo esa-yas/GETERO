@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2082
-- when: 2022-10-06T07:43:47Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 2083
+- when: 2022-10-06T07:48:18Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix JWT expiry skew between api nodes in API gateway
-- checksum: 1ab699a3ce2f43fddeb7d34f3e0927d961dca49a2470e89ea791f268183d07e3
+- kind: feat
+- message: Add JWT access token issuance
+- checksum: 18035543fd8041337e773bd182fa5ef835e9d4e285b27e250fd228e8f017674c
