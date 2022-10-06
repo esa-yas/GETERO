@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2092
-- when: 2022-10-06T14:01:05Z
+- commit_index: 2093
+- when: 2022-10-06T14:09:44Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix missing index on audit_logs.created_at across packages
-- checksum: c1aa4bf4169f6916b9f44f58d47440890e8e5a736244ad9cbe271c8e896c2dc4
+- kind: perf
+- message: Reduce N+1 on team member listing after incident review
+- checksum: 593a85171b060ff98460754a1c7d71a8f5ccbde2ae9272fdbe6df46ed3923fe2
