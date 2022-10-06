@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2097
-- when: 2022-10-06T15:45:05Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 2098
+- when: 2022-10-06T15:53:14Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: chore
-- message: Pin pnpm workspace package versions for multi-tenant path
-- checksum: fc64fefeb1614089ec8f1da0cb526446dd4455b8d82c71d5ee5e3dbcf88acd13
+- kind: refactor
+- message: refactor: Refactor auth service into modular handlers in API gateway
+- checksum: 8dbb76e0c0d4c30ade7972f229ec89577b1941baa09ef80212e8ff77e8bc66ba
