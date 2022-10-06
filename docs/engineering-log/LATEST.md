@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2077
-- when: 2022-10-06T00:28:57Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 2078
+- when: 2022-10-06T02:21:33Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix department soft-delete filtering
-- checksum: e827abd5d09ec67976a450d95704700f021de2a29a22af86b88ae38583c19804
+- kind: perf
+- message: Cache permission sets in request context with better error codes
+- checksum: 90976b03bd42d7b26604ac4bb6f338862b92631ba202910adb08568a935fdbdd
