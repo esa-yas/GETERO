@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2108
-- when: 2022-10-06T20:00:07Z
+- commit_index: 2109
+- when: 2022-10-06T20:13:40Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor tenant middleware shared helper (#3108)
-- checksum: 6b45b8a5c450a53aa0508f5db89914180ae6fc609a7b05003603336a7e76f385
+- kind: chore
+- message: chore: Upgrade TypeScript toolchain
+- checksum: 740e02d86895ef1c65236f9186254eb84caeab49649f02f842b5317e855e8dd3
