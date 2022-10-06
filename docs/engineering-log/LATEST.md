@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2105
-- when: 2022-10-06T18:12:35Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 2106
+- when: 2022-10-06T19:19:03Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add tenant context resolver from JWT claims
-- checksum: 2d5034bc482c995878aa97108f90e7fd9d0d6030280bfec87a9b108ca49673ec
+- kind: docs
+- message: docs: Add ADR for JWT session strategy with better error codes
+- checksum: d752560aab734bc703e485f2b0ab2be230f43120f783499cef829b4466edca63
