@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2094
-- when: 2022-10-06T14:31:53Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 2095
+- when: 2022-10-06T14:57:21Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix organizationId null on first login (#3094)
-- checksum: e3b54be7d3747c390a0db894e5a5d6ee1e3172863e815527c9b0621761f016f9
+- kind: perf
+- message: Reduce N+1 on team member listing for multi-tenant path
+- checksum: 85dcbdbc3751e377ce0a2eb0117a49d1585c2e9c1a3f87a19cbd3c9f44ec5531
