@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2109
-- when: 2022-10-06T20:13:40Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 2110
+- when: 2022-10-06T23:58:31Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Upgrade TypeScript toolchain
-- checksum: 740e02d86895ef1c65236f9186254eb84caeab49649f02f842b5317e855e8dd3
+- kind: fix
+- message: Fix JWT expiry skew between api nodes
+- checksum: 6c9156be993b8feadf79c56e9782eba034d48bd063a9ee66aedc120017c4298a
