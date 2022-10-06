@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2079
-- when: 2022-10-06T04:01:34Z
+- commit_index: 2080
+- when: 2022-10-06T07:00:55Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: chore
-- message: Pin pnpm workspace package versions with better error codes
-- checksum: b3cee579e5e8cb7ebd67e460e4ff07eda15b3de762a478224e0d00b3d24bf5af
+- kind: feat
+- message: Add monorepo workspace bootstrap across packages
+- checksum: 31e5fffd372c61c9d7e9e9e24f76b16f6622cf7111e185880441a5fcb9972c85
