@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2103
-- when: 2022-10-06T17:45:29Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 2104
+- when: 2022-10-06T17:53:17Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor auth service into modular handlers (#3103)
-- checksum: 55a46b4a342930a74505eeff7cc4640b0d6069ce190623f985a5bde041bb0ef2
+- kind: feat
+- message: feat: Add team membership association table
+- checksum: f8d9c0dad0553875623a7c53a2ef79bbe68f74757f894e464aed72c0db1a75c2
