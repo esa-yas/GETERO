@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2076 / 37897
+Progress: 2077 / 37897
 
-- `2022-10-04T17:12:15Z` — **Ava Chen**: Sanitize error messages in production mode after incident review
 - `2022-10-04T17:38:41Z` — **Ava Chen**: feat: Add login page and auth form validation
 - `2022-10-04T18:20:17Z` — **Ava Chen**: Add department model and CRUD routes for multi-tenant path
 - `2022-10-04T18:22:56Z` — **Riley Brooks**: docs: Document architecture decision for monorepo for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 2076 / 37897
 - `2022-10-05T19:52:33Z` — **Grace Osei**: fix: Fix prisma client singleton hot-reload leak in API gateway
 - `2022-10-05T20:06:52Z` — **Ava Chen**: feat: Add health check endpoints for API (#3075)
 - `2022-10-05T21:13:13Z` — **Hannah Lind**: refactor: Refactor error response envelope format (#3076)
+- `2022-10-06T00:28:57Z` — **Grace Osei**: Fix department soft-delete filtering
