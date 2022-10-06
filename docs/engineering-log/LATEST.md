@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2081
-- when: 2022-10-06T07:41:56Z
+- commit_index: 2082
+- when: 2022-10-06T07:43:47Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: perf
-- message: Reduce N+1 on team member listing after incident review
-- checksum: f2557c5c41f9dc7c2798e92697514f2955d4eb732987985a11c2bbab7e022fd6
+- kind: fix
+- message: fix: Fix JWT expiry skew between api nodes in API gateway
+- checksum: 1ab699a3ce2f43fddeb7d34f3e0927d961dca49a2470e89ea791f268183d07e3
