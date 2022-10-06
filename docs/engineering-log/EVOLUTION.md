@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2078 / 37897
+Progress: 2079 / 37897
 
-- `2022-10-04T18:20:17Z` — **Ava Chen**: Add department model and CRUD routes for multi-tenant path
 - `2022-10-04T18:22:56Z` — **Riley Brooks**: docs: Document architecture decision for monorepo for multi-tenant path
 - `2022-10-04T18:40:28Z` — **Riley Brooks**: Add initial Prisma schema for organizations
 - `2022-10-04T20:31:23Z` — **Hannah Lind**: Refactor error response envelope format after incident review
@@ -44,3 +43,4 @@ Progress: 2078 / 37897
 - `2022-10-05T21:13:13Z` — **Hannah Lind**: refactor: Refactor error response envelope format (#3076)
 - `2022-10-06T00:28:57Z` — **Grace Osei**: Fix department soft-delete filtering
 - `2022-10-06T02:21:33Z` — **Riley Brooks**: Cache permission sets in request context with better error codes
+- `2022-10-06T04:01:34Z` — **Riley Brooks**: Pin pnpm workspace package versions with better error codes
