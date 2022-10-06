@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2095 / 37897
+Progress: 2096 / 37897
 
-- `2022-10-05T10:30:33Z` — **Noah Okonkwo**: feat: Add tenant context resolver from JWT claims (#3056)
 - `2022-10-05T10:33:15Z` — **Hannah Lind**: chore: Pin pnpm workspace package versions after incident review
 - `2022-10-05T10:53:35Z` — **Theo Martin**: Add integration test for health endpoints across packages
 - `2022-10-05T11:12:44Z` — **Amira Hassan**: fix: Fix session refresh race on concurrent tabs behind feature flag
@@ -44,3 +43,4 @@ Progress: 2095 / 37897
 - `2022-10-06T14:09:44Z` — **Kai Nakamura**: Reduce N+1 on team member listing after incident review
 - `2022-10-06T14:31:53Z` — **Sofia Park**: fix: Fix organizationId null on first login (#3094)
 - `2022-10-06T14:57:21Z` — **Jonah Blake**: Reduce N+1 on team member listing for multi-tenant path
+- `2022-10-06T15:34:40Z` — **Marcus Webb**: Add unit tests for password hashing helpers across packages

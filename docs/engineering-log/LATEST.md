@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2095
-- when: 2022-10-06T14:57:21Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 2096
+- when: 2022-10-06T15:34:40Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: perf
-- message: Reduce N+1 on team member listing for multi-tenant path
-- checksum: 85dcbdbc3751e377ce0a2eb0117a49d1585c2e9c1a3f87a19cbd3c9f44ec5531
+- kind: test
+- message: Add unit tests for password hashing helpers across packages
+- checksum: c1894abe2cdd24d3c8c27002e9f3070f711dbc8674bac4c8a1ee691fc0062446
