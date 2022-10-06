@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2080
-- when: 2022-10-06T07:00:55Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 2081
+- when: 2022-10-06T07:41:56Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: feat
-- message: Add monorepo workspace bootstrap across packages
-- checksum: 31e5fffd372c61c9d7e9e9e24f76b16f6622cf7111e185880441a5fcb9972c85
+- kind: perf
+- message: Reduce N+1 on team member listing after incident review
+- checksum: f2557c5c41f9dc7c2798e92697514f2955d4eb732987985a11c2bbab7e022fd6
