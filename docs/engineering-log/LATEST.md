@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2116
-- when: 2022-10-07T09:09:26Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 2117
+- when: 2022-10-07T09:18:53Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: refactor
-- message: Restructure packages shared types layout
-- checksum: 1387d81a2af450d2fe90aeecf254f628e0b439c7f2b6098a345375f186ae484c
+- kind: test
+- message: test: Add auth login happy-path test for multi-tenant path
+- checksum: f1febb6d75abe3237886551fa98fc28324b48663552fbd6497082ae5f21ab5a4
