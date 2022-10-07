@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2133
-- when: 2022-10-07T15:25:29Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 2134
+- when: 2022-10-07T17:07:05Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
 - kind: fix
-- message: fix: Fix session refresh race on concurrent tabs with better error codes
-- checksum: 099fb17954ef6f23dcefc572fb8948369487525b0e770528b111ab6f5afaface
+- message: fix: Fix missing index on audit_logs.created_at with better error codes
+- checksum: 17d8f54812ef079b62d9c262e1d5ff0e3558f906403bf4c57670d220cf22e5ea
