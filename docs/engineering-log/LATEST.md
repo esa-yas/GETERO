@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2146
-- when: 2022-10-07T20:54:14Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 2147
+- when: 2022-10-07T21:12:21Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
 - kind: fix
-- message: Fix organizationId null on first login across packages
-- checksum: ba09eca7e62a4e0916bdd1df86ce2bf001bf3eb03f31f0692a63735e9a673a54
+- message: Fix CORS credentials for local web origin after incident review
+- checksum: f8e5ab41ddcd03283abd6235eb8f424af43657e8e3ff821854518e42566d4b1e
