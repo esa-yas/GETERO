@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2115 / 37897
+Progress: 2116 / 37897
 
-- `2022-10-05T21:13:13Z` — **Hannah Lind**: refactor: Refactor error response envelope format (#3076)
 - `2022-10-06T00:28:57Z` — **Grace Osei**: Fix department soft-delete filtering
 - `2022-10-06T02:21:33Z` — **Riley Brooks**: Cache permission sets in request context with better error codes
 - `2022-10-06T04:01:34Z` — **Riley Brooks**: Pin pnpm workspace package versions with better error codes
@@ -44,3 +43,4 @@ Progress: 2115 / 37897
 - `2022-10-07T07:02:17Z` — **Theo Martin**: Restructure packages shared types layout behind feature flag
 - `2022-10-07T07:20:12Z` — **Noah Okonkwo**: Restructure packages shared types layout after incident review
 - `2022-10-07T07:24:40Z` — **Elena Rossi**: Fix invite token expiry timezone bug
+- `2022-10-07T09:09:26Z` — **Amira Hassan**: Restructure packages shared types layout
