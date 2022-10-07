@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2143 / 37897
+Progress: 2144 / 37897
 
-- `2022-10-06T17:53:17Z` — **Ava Chen**: feat: Add team membership association table
 - `2022-10-06T18:12:35Z` — **Ava Chen**: feat: Add tenant context resolver from JWT claims
 - `2022-10-06T19:19:03Z` — **Diego Alvarez**: docs: Add ADR for JWT session strategy with better error codes
 - `2022-10-06T19:53:42Z` — **Theo Martin**: fix: Fix password hash comparison timing leak path
@@ -44,3 +43,4 @@ Progress: 2143 / 37897
 - `2022-10-07T19:50:31Z` — **Diego Alvarez**: Add role and permission seed data across packages
 - `2022-10-07T20:23:24Z` — **Diego Alvarez**: docs: Document architecture decision for monorepo after incident review
 - `2022-10-07T20:33:07Z` — **Grace Osei**: fix: Fix CORS credentials for local web origin across packages
+- `2022-10-07T20:35:44Z` — **Kai Nakamura**: perf: Cache permission sets in request context

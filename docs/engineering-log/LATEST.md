@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2143
-- when: 2022-10-07T20:33:07Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 2144
+- when: 2022-10-07T20:35:44Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix CORS credentials for local web origin across packages
-- checksum: 3fd21546dc4a04a3f7b3fdab0d15bbcf6ab1ed49b6e84ec329e7281ec7cbae62
+- kind: perf
+- message: perf: Cache permission sets in request context
+- checksum: 185958f393c202cc6ba1b9c52db32013c079e13cddf0cf65b7ecf47e3cb2c24d
