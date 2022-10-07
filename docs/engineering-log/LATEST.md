@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2120
-- when: 2022-10-07T10:18:03Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 2121
+- when: 2022-10-07T10:38:08Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: refactor
-- message: Extract pagination utility for list endpoints with better error codes
-- checksum: a3968aad6ba0f1a43eea0c5c8a9495c550440922f6083faf8721d6b248a8b258
+- kind: chore
+- message: Sync .env.example with new auth vars after incident review
+- checksum: 532038b53d9964667a843611dc8bbc2d96e34f5187fa78e36a1df6c7454f067a
