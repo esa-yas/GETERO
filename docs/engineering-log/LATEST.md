@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2129
-- when: 2022-10-07T13:28:07Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 2130
+- when: 2022-10-07T14:10:42Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: security
-- message: security: Sanitize error messages in production mode
-- checksum: 7456e2b6425cac37ee9db91e5d82802f575103094b72f18149ae71f1cf89bfe2
+- kind: refactor
+- message: Refactor error response envelope format
+- checksum: 8fa759d35f12fdd701c8621d281e34417174ff1855ef2c63255d1fc0220e121b
