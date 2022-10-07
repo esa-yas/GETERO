@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2141
-- when: 2022-10-07T19:50:31Z
+- commit_index: 2142
+- when: 2022-10-07T20:23:24Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: feat
-- message: Add role and permission seed data across packages
-- checksum: 80e3c9dc45b252851fab6ca51c18f83bebc14312e084c544e50871f6a312e86c
+- kind: docs
+- message: docs: Document architecture decision for monorepo after incident review
+- checksum: 9f0af67e3dac981ae5f895caedeb6f047712d8a2f4cf1cc7c18b8d319b8b0d82
