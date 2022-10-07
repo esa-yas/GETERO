@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2118
-- when: 2022-10-07T09:36:59Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 2119
+- when: 2022-10-07T09:42:43Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: feat
-- message: Add PostgreSQL docker compose service with better error codes
-- checksum: d989713dc4d47f4c091d3b541ecb2c08f5bc9be3bbf31d11f2ca24a5d40df2d6
+- kind: test
+- message: Add integration test for health endpoints in API gateway
+- checksum: 21f00438777aef3ca559103611fa423e626cd43e6925ef571811f9de3a680d13
