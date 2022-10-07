@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2113
-- when: 2022-10-07T07:02:17Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 2114
+- when: 2022-10-07T07:20:12Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
 - kind: refactor
-- message: Restructure packages shared types layout behind feature flag
-- checksum: 35a79efd09cfd7fc03b9fdde73520846eb0507671d1f27ac42c859663b8f967f
+- message: Restructure packages shared types layout after incident review
+- checksum: f2b2e0155af2b4a3b70a0eec6c79301d7db4d9bcd0cc13f0400f15b5b7ae7534
