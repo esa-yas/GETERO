@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2137
-- when: 2022-10-07T18:12:57Z
+- commit_index: 2138
+- when: 2022-10-07T18:32:19Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 0
 - kind: chore
-- message: chore: Pin pnpm workspace package versions across packages
-- checksum: 965c3551a7704e646a90775a894d71895c8c0f9bde540b0ea74d91610821367c
+- message: Upgrade TypeScript toolchain
+- checksum: 9f9c6111bbe8d7cfb089c442c9c4e77d309b78a8f4564e06c734270d39267b5d
