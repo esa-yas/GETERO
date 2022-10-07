@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2123 / 37897
+Progress: 2124 / 37897
 
-- `2022-10-06T08:25:11Z` — **Priya Nair**: refactor: Refactor error response envelope format
 - `2022-10-06T08:36:59Z` — **Ava Chen**: docs: Document architecture decision for monorepo
 - `2022-10-06T09:45:41Z` — **Sofia Park**: Add prettier and editorconfig defaults (#3086)
 - `2022-10-06T10:27:30Z` — **Noah Okonkwo**: Fix session refresh race on concurrent tabs after incident review
@@ -44,3 +43,4 @@ Progress: 2123 / 37897
 - `2022-10-07T10:38:08Z` — **Hannah Lind**: Sync .env.example with new auth vars after incident review
 - `2022-10-07T10:53:24Z` — **Noah Okonkwo**: Fix JWT expiry skew between api nodes in API gateway
 - `2022-10-07T11:05:26Z` — **Riley Brooks**: feat: Add tenant context resolver from JWT claims
+- `2022-10-07T11:29:21Z` — **Leo Petrov**: Clarify local development bootstrap steps

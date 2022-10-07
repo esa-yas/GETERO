@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2123
-- when: 2022-10-07T11:05:26Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 2124
+- when: 2022-10-07T11:29:21Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add tenant context resolver from JWT claims
-- checksum: 168c76958c6a9e6374c38835aa42d7a73bdb4811ba2147bf2a09e7fb490489bf
+- kind: docs
+- message: Clarify local development bootstrap steps
+- checksum: a27276b89c7d9cd3f62b0a0e594d7c38c4cb28a833c6bd4f49687b36021cbe8c
