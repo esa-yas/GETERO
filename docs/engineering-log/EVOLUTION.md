@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2135 / 37897
+Progress: 2136 / 37897
 
-- `2022-10-06T15:34:40Z` — **Marcus Webb**: Add unit tests for password hashing helpers across packages
 - `2022-10-06T15:45:05Z` — **Grace Osei**: Pin pnpm workspace package versions for multi-tenant path
 - `2022-10-06T15:53:14Z` — **Hannah Lind**: refactor: Refactor auth service into modular handlers in API gateway
 - `2022-10-06T16:03:19Z` — **Diego Alvarez**: fix: Fix CORS credentials for local web origin across packages
@@ -44,3 +43,4 @@ Progress: 2135 / 37897
 - `2022-10-07T15:25:29Z` — **Priya Nair**: fix: Fix session refresh race on concurrent tabs with better error codes
 - `2022-10-07T17:07:05Z` — **Noah Okonkwo**: fix: Fix missing index on audit_logs.created_at with better error codes
 - `2022-10-07T17:45:51Z` — **Noah Okonkwo**: feat: Add Next.js app shell and routing across packages
+- `2022-10-07T18:01:49Z` — **Priya Nair**: Fix session refresh race on concurrent tabs
