@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2138
-- when: 2022-10-07T18:32:19Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 2139
+- when: 2022-10-07T19:11:34Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: chore
-- message: Upgrade TypeScript toolchain
-- checksum: 9f9c6111bbe8d7cfb089c442c9c4e77d309b78a8f4564e06c734270d39267b5d
+- kind: feat
+- message: Add Next.js app shell and routing across packages
+- checksum: c39d291009354128fa1136202821fa1a5dc50c6c2b376089b1306cece8bbcf9c
