@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2140
-- when: 2022-10-07T19:38:30Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 2141
+- when: 2022-10-07T19:50:31Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix organizationId null on first login
-- checksum: 52a804bf805aac8507105a064bd29f6fb07d7d0cb9225c472eaeec6b629b7116
+- kind: feat
+- message: Add role and permission seed data across packages
+- checksum: 80e3c9dc45b252851fab6ca51c18f83bebc14312e084c544e50871f6a312e86c
