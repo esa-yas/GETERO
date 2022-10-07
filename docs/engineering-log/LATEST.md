@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2144
-- when: 2022-10-07T20:35:44Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 2145
+- when: 2022-10-07T20:47:38Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Cache permission sets in request context
-- checksum: 185958f393c202cc6ba1b9c52db32013c079e13cddf0cf65b7ecf47e3cb2c24d
+- kind: fix
+- message: fix: Fix department soft-delete filtering after incident review
+- checksum: 903a74084ebe3090d2f1093ec6dffe740f7e1eca03b9f605222b194306c762dd
