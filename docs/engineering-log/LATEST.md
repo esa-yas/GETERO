@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2112
-- when: 2022-10-07T04:59:08Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 2113
+- when: 2022-10-07T07:02:17Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Document multi-tenancy isolation rules
-- checksum: 80b8872858c289eb24c65b61553a5b091c74f7ebf6746e9a418c9f2505e93256
+- kind: refactor
+- message: Restructure packages shared types layout behind feature flag
+- checksum: 35a79efd09cfd7fc03b9fdde73520846eb0507671d1f27ac42c859663b8f967f
