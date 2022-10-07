@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2142
-- when: 2022-10-07T20:23:24Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 2143
+- when: 2022-10-07T20:33:07Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Document architecture decision for monorepo after incident review
-- checksum: 9f0af67e3dac981ae5f895caedeb6f047712d8a2f4cf1cc7c18b8d319b8b0d82
+- kind: fix
+- message: fix: Fix CORS credentials for local web origin across packages
+- checksum: 3fd21546dc4a04a3f7b3fdab0d15bbcf6ab1ed49b6e84ec329e7281ec7cbae62
