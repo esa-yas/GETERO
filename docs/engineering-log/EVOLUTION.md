@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2145 / 37897
+Progress: 2146 / 37897
 
-- `2022-10-06T19:19:03Z` — **Diego Alvarez**: docs: Add ADR for JWT session strategy with better error codes
 - `2022-10-06T19:53:42Z` — **Theo Martin**: fix: Fix password hash comparison timing leak path
 - `2022-10-06T20:00:07Z` — **Sofia Park**: Refactor tenant middleware shared helper (#3108)
 - `2022-10-06T20:13:40Z` — **Sofia Park**: chore: Upgrade TypeScript toolchain
@@ -44,3 +43,4 @@ Progress: 2145 / 37897
 - `2022-10-07T20:33:07Z` — **Grace Osei**: fix: Fix CORS credentials for local web origin across packages
 - `2022-10-07T20:35:44Z` — **Kai Nakamura**: perf: Cache permission sets in request context
 - `2022-10-07T20:47:38Z` — **Jonah Blake**: fix: Fix department soft-delete filtering after incident review
+- `2022-10-07T20:54:14Z` — **Kai Nakamura**: Fix organizationId null on first login across packages

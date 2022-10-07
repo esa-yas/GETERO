@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2145
-- when: 2022-10-07T20:47:38Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 2146
+- when: 2022-10-07T20:54:14Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
 - kind: fix
-- message: fix: Fix department soft-delete filtering after incident review
-- checksum: 903a74084ebe3090d2f1093ec6dffe740f7e1eca03b9f605222b194306c762dd
+- message: Fix organizationId null on first login across packages
+- checksum: ba09eca7e62a4e0916bdd1df86ce2bf001bf3eb03f31f0692a63735e9a673a54
