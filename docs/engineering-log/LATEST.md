@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2150
-- when: 2022-10-08T07:23:40Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 2151
+- when: 2022-10-08T11:27:36Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: feat
-- message: Add PostgreSQL docker compose service after incident review
-- checksum: a66a07abd40c59cf02225bf33786c09862775cb69feda1ff507427f1265c1d78
+- kind: fix
+- message: Fix prisma client singleton hot-reload leak
+- checksum: 2e39be280f13756ea9974d7177b13e26babfd8f13e71949cb8f3cf03b2b5b470
