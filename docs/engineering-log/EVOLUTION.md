@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2151 / 37897
+Progress: 2152 / 37897
 
-- `2022-10-07T04:59:08Z` — **Amira Hassan**: docs: Document multi-tenancy isolation rules
 - `2022-10-07T07:02:17Z` — **Theo Martin**: Restructure packages shared types layout behind feature flag
 - `2022-10-07T07:20:12Z` — **Noah Okonkwo**: Restructure packages shared types layout after incident review
 - `2022-10-07T07:24:40Z` — **Elena Rossi**: Fix invite token expiry timezone bug
@@ -44,3 +43,4 @@ Progress: 2151 / 37897
 - `2022-10-08T05:39:09Z` — **Marcus Webb**: Add organization create/list API
 - `2022-10-08T07:23:40Z` — **Marcus Webb**: Add PostgreSQL docker compose service after incident review
 - `2022-10-08T11:27:36Z` — **Jonah Blake**: Fix prisma client singleton hot-reload leak
+- `2022-10-08T11:52:16Z` — **Theo Martin**: Add Next.js app shell and routing with better error codes
