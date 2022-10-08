@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2147 / 37897
+Progress: 2148 / 37897
 
-- `2022-10-06T20:00:07Z` — **Sofia Park**: Refactor tenant middleware shared helper (#3108)
 - `2022-10-06T20:13:40Z` — **Sofia Park**: chore: Upgrade TypeScript toolchain
 - `2022-10-06T23:58:31Z` — **Amira Hassan**: Fix JWT expiry skew between api nodes
 - `2022-10-07T04:29:23Z` — **Amira Hassan**: Upgrade TypeScript toolchain for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 2147 / 37897
 - `2022-10-07T20:47:38Z` — **Jonah Blake**: fix: Fix department soft-delete filtering after incident review
 - `2022-10-07T20:54:14Z` — **Kai Nakamura**: Fix organizationId null on first login across packages
 - `2022-10-07T21:12:21Z` — **Priya Nair**: Fix CORS credentials for local web origin after incident review
+- `2022-10-08T04:33:29Z` — **Marcus Webb**: docs: Add ADR for JWT session strategy after incident review
