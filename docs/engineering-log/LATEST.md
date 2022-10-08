@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2154
-- when: 2022-10-08T12:07:29Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 2155
+- when: 2022-10-08T13:21:39Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: perf
-- message: Add composite index on users.email for multi-tenant path
-- checksum: 38986e23482bbd5b4f5bdf7e11c86091f675a517b6fbc8546a50554f42ef1c2d
+- kind: feat
+- message: Add activity tracking event emitter in API gateway
+- checksum: 6fc8feb9779461fb2362adb53c4f3dde90e3353734515e87930d4ace52dbf92a
