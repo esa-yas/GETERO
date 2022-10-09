@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2166
-- when: 2022-10-09T10:05:09Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 2167
+- when: 2022-10-09T12:36:44Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add department model and CRUD routes (#3166)
-- checksum: 19b6d87f736e5c554b53c1be93cb46dd74773adc36631ddfe490fb36fd168e7a
+- kind: test
+- message: test: Add unit tests for password hashing helpers with better error codes
+- checksum: 1664543ea1d5efefd6bd359a8240fc52a5cd632b5601b90d81f51200f5dd27b4
