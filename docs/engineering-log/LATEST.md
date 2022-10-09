@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2164
-- when: 2022-10-09T08:54:05Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 2165
+- when: 2022-10-09T09:33:37Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: feat
-- message: Add environment config validation with zod
-- checksum: 7a92fd4a7d0fbb7d0811bcdce3b65a865b48fc9ebc0d19db27ef84d321ddd359
+- kind: perf
+- message: Add composite index on users.email
+- checksum: 20767282b218e1f416f03b52fe120c138c561d3260785be9974327fb24c3285c
