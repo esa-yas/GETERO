@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2168
-- when: 2022-10-09T17:24:16Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 2169
+- when: 2022-10-09T22:52:59Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: feat
-- message: Add department model and CRUD routes
-- checksum: 7ea2921b0ed3840a92d28811dfec2b3ee4c1c818d2bbbc77bc09b7dbda7b885b
+- kind: docs
+- message: docs: Document architecture decision for monorepo (#3169)
+- checksum: 776fba4392f52c81169feb9194a419f24c70ecaa980b8324d5e98f92aa44c5ab

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2168 / 37897
+Progress: 2169 / 37897
 
-- `2022-10-07T13:28:07Z` — **Grace Osei**: security: Sanitize error messages in production mode
 - `2022-10-07T14:10:42Z` — **Riley Brooks**: Refactor error response envelope format
 - `2022-10-07T14:20:10Z` — **Riley Brooks**: feat: Add user authentication registration endpoint
 - `2022-10-07T14:47:44Z` — **Priya Nair**: Extract pagination utility for list endpoints with better error codes
@@ -44,3 +43,4 @@ Progress: 2168 / 37897
 - `2022-10-09T10:05:09Z` — **Noah Okonkwo**: feat: Add department model and CRUD routes (#3166)
 - `2022-10-09T12:36:44Z` — **Riley Brooks**: test: Add unit tests for password hashing helpers with better error codes
 - `2022-10-09T17:24:16Z` — **Theo Martin**: Add department model and CRUD routes
+- `2022-10-09T22:52:59Z` — **Priya Nair**: docs: Document architecture decision for monorepo (#3169)
