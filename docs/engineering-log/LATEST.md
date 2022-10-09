@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2165
-- when: 2022-10-09T09:33:37Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 2166
+- when: 2022-10-09T10:05:09Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: perf
-- message: Add composite index on users.email
-- checksum: 20767282b218e1f416f03b52fe120c138c561d3260785be9974327fb24c3285c
+- kind: feat
+- message: feat: Add department model and CRUD routes (#3166)
+- checksum: 19b6d87f736e5c554b53c1be93cb46dd74773adc36631ddfe490fb36fd168e7a
