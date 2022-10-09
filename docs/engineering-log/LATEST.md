@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2163
-- when: 2022-10-09T08:07:35Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 2164
+- when: 2022-10-09T08:54:05Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix prisma client singleton hot-reload leak (#3163)
-- checksum: 4504dc7aad4ee61cf26d9e5c768922a90f086eeb71a50ecf71a25bce4bfa88af
+- kind: feat
+- message: Add environment config validation with zod
+- checksum: 7a92fd4a7d0fbb7d0811bcdce3b65a865b48fc9ebc0d19db27ef84d321ddd359
