@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2177
-- when: 2022-10-10T08:38:07Z
+- commit_index: 2178
+- when: 2022-10-10T08:56:24Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: feat
-- message: Add refresh token rotation scaffold
-- checksum: 095e93fc70268dfed50c1ffd60336161ede1302a8f4482e92485be94b707df64
+- kind: security
+- message: security: Enforce helmet security headers on API in API gateway
+- checksum: 92d552aeaa68bf8402e6975f7f133547d39324bfd8494e7a5f1d6a72edd1717a
