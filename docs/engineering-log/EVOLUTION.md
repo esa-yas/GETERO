@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2183 / 37897
+Progress: 2184 / 37897
 
-- `2022-10-07T20:35:44Z` — **Kai Nakamura**: perf: Cache permission sets in request context
 - `2022-10-07T20:47:38Z` — **Jonah Blake**: fix: Fix department soft-delete filtering after incident review
 - `2022-10-07T20:54:14Z` — **Kai Nakamura**: Fix organizationId null on first login across packages
 - `2022-10-07T21:12:21Z` — **Priya Nair**: Fix CORS credentials for local web origin after incident review
@@ -44,3 +43,4 @@ Progress: 2183 / 37897
 - `2022-10-10T11:54:54Z` — **Priya Nair**: feat: Add monorepo workspace bootstrap
 - `2022-10-10T12:00:58Z` — **Grace Osei**: perf: Add composite index on users.email with better error codes
 - `2022-10-10T12:50:51Z` — **Ava Chen**: Fix CORS credentials for local web origin in API gateway
+- `2022-10-10T13:18:20Z` — **Theo Martin**: fix: Fix missing index on audit_logs.created_at

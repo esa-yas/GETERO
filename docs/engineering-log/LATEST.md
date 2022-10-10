@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2183
-- when: 2022-10-10T12:50:51Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 2184
+- when: 2022-10-10T13:18:20Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
 - kind: fix
-- message: Fix CORS credentials for local web origin in API gateway
-- checksum: aa1af6152aeb3e9e948f43201917370ba1a293f1f34de3ceee2326fc14629d3f
+- message: fix: Fix missing index on audit_logs.created_at
+- checksum: 0663d3323fae4487d5b64127a3826b44af527ac868d8a52d6aab101105b29554
