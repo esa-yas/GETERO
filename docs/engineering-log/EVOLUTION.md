@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2186 / 37897
+Progress: 2187 / 37897
 
-- `2022-10-07T21:12:21Z` — **Priya Nair**: Fix CORS credentials for local web origin after incident review
 - `2022-10-08T04:33:29Z` — **Marcus Webb**: docs: Add ADR for JWT session strategy after incident review
 - `2022-10-08T05:39:09Z` — **Marcus Webb**: Add organization create/list API
 - `2022-10-08T07:23:40Z` — **Marcus Webb**: Add PostgreSQL docker compose service after incident review
@@ -44,3 +43,4 @@ Progress: 2186 / 37897
 - `2022-10-10T13:18:20Z` — **Theo Martin**: fix: Fix missing index on audit_logs.created_at
 - `2022-10-10T15:19:41Z` — **Theo Martin**: feat: Add tenant context resolver from JWT claims (#3185)
 - `2022-10-10T15:40:23Z` — **Sofia Park**: Add team membership association table with better error codes
+- `2022-10-10T15:58:52Z` — **Diego Alvarez**: docs: Document architecture decision for monorepo
