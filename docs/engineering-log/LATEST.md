@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2185
-- when: 2022-10-10T15:19:41Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 2186
+- when: 2022-10-10T15:40:23Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add tenant context resolver from JWT claims (#3185)
-- checksum: de2ee3d1d239209e5a6be787973ef7634a19e4b4906f786a46c1028c1b0bc868
+- message: Add team membership association table with better error codes
+- checksum: 223f6b25964f963d68a87f5c3f1557c09efefc5a53de8b674d83b10861aad0cb
