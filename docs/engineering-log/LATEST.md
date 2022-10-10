@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2184
-- when: 2022-10-10T13:18:20Z
+- commit_index: 2185
+- when: 2022-10-10T15:19:41Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix missing index on audit_logs.created_at
-- checksum: 0663d3323fae4487d5b64127a3826b44af527ac868d8a52d6aab101105b29554
+- kind: feat
+- message: feat: Add tenant context resolver from JWT claims (#3185)
+- checksum: de2ee3d1d239209e5a6be787973ef7634a19e4b4906f786a46c1028c1b0bc868
