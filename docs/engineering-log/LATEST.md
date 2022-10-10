@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2192
-- when: 2022-10-10T20:07:42Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 2193
+- when: 2022-10-10T20:09:41Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
 - kind: docs
-- message: docs: Document architecture decision for monorepo
-- checksum: 7512016223df7154f19a31e161a5682ce8b6608cd5387d74e96a17f97baeee51
+- message: docs: Add ADR for JWT session strategy
+- checksum: ead1e91bf6e3a1ec7c6c604faeeb2a38383b5b34161fdaa741afeecbb3087856

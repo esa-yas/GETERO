@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2192 / 37897
+Progress: 2193 / 37897
 
-- `2022-10-08T12:01:35Z` — **Elena Rossi**: Reduce N+1 on team member listing (#3153)
 - `2022-10-08T12:07:29Z` — **Sofia Park**: Add composite index on users.email for multi-tenant path
 - `2022-10-08T13:21:39Z` — **Kai Nakamura**: Add activity tracking event emitter in API gateway
 - `2022-10-08T18:17:48Z` — **Kai Nakamura**: feat: Add monorepo workspace bootstrap with better error codes
@@ -44,3 +43,4 @@ Progress: 2192 / 37897
 - `2022-10-10T17:40:46Z` — **Sofia Park**: feat: Add refresh token rotation scaffold
 - `2022-10-10T19:10:07Z` — **Diego Alvarez**: feat: Add activity tracking event emitter in API gateway
 - `2022-10-10T20:07:42Z` — **Priya Nair**: docs: Document architecture decision for monorepo
+- `2022-10-10T20:09:41Z` — **Marcus Webb**: docs: Add ADR for JWT session strategy
