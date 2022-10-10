@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2169 / 37897
+Progress: 2170 / 37897
 
-- `2022-10-07T14:10:42Z` — **Riley Brooks**: Refactor error response envelope format
 - `2022-10-07T14:20:10Z` — **Riley Brooks**: feat: Add user authentication registration endpoint
 - `2022-10-07T14:47:44Z` — **Priya Nair**: Extract pagination utility for list endpoints with better error codes
 - `2022-10-07T15:25:29Z` — **Priya Nair**: fix: Fix session refresh race on concurrent tabs with better error codes
@@ -44,3 +43,4 @@ Progress: 2169 / 37897
 - `2022-10-09T12:36:44Z` — **Riley Brooks**: test: Add unit tests for password hashing helpers with better error codes
 - `2022-10-09T17:24:16Z` — **Theo Martin**: Add department model and CRUD routes
 - `2022-10-09T22:52:59Z` — **Priya Nair**: docs: Document architecture decision for monorepo (#3169)
+- `2022-10-10T04:51:31Z` — **Sofia Park**: fix: Fix JWT expiry skew between api nodes across packages
