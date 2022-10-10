@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2191 / 37897
+Progress: 2192 / 37897
 
-- `2022-10-08T11:52:16Z` — **Theo Martin**: Add Next.js app shell and routing with better error codes
 - `2022-10-08T12:01:35Z` — **Elena Rossi**: Reduce N+1 on team member listing (#3153)
 - `2022-10-08T12:07:29Z` — **Sofia Park**: Add composite index on users.email for multi-tenant path
 - `2022-10-08T13:21:39Z` — **Kai Nakamura**: Add activity tracking event emitter in API gateway
@@ -44,3 +43,4 @@ Progress: 2191 / 37897
 - `2022-10-10T17:01:53Z` — **Diego Alvarez**: security: Enforce helmet security headers on API across packages
 - `2022-10-10T17:40:46Z` — **Sofia Park**: feat: Add refresh token rotation scaffold
 - `2022-10-10T19:10:07Z` — **Diego Alvarez**: feat: Add activity tracking event emitter in API gateway
+- `2022-10-10T20:07:42Z` — **Priya Nair**: docs: Document architecture decision for monorepo
