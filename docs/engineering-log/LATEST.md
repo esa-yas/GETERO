@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2179
-- when: 2022-10-10T09:42:32Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 2180
+- when: 2022-10-10T11:22:28Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add auth login happy-path test
-- checksum: 484cc937e58537ca10c4a1338d922fc775b76fee1db6ad14021a48175b2f843a
+- kind: perf
+- message: perf: Optimize organization membership lookup
+- checksum: a215fcc40e9ec0df764b7b2391c2d31e4293a17c0df55311e22d2ac246a88f8d
