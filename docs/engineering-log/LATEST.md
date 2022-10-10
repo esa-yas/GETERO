@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2170
-- when: 2022-10-10T04:51:31Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 2171
+- when: 2022-10-10T05:27:35Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix JWT expiry skew between api nodes across packages
-- checksum: 5383c0835cb69b5021fd32a5baffdd355b47ea5e1e7696fa5c5637dca53dc609
+- kind: chore
+- message: Add prettier and editorconfig defaults
+- checksum: 90f7ed4370e68fd2d5a0e507ae6e16c24c1cbbdba649b21eadd7ffe6c9ceb0b2
