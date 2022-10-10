@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2180
-- when: 2022-10-10T11:22:28Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 2181
+- when: 2022-10-10T11:54:54Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Optimize organization membership lookup
-- checksum: a215fcc40e9ec0df764b7b2391c2d31e4293a17c0df55311e22d2ac246a88f8d
+- kind: feat
+- message: feat: Add monorepo workspace bootstrap
+- checksum: 49747c04a49c8a93997094c4a19addab5650f2f8ec174208feefc46bdf566e46
