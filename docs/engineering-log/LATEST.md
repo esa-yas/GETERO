@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2187
-- when: 2022-10-10T15:58:52Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 2188
+- when: 2022-10-10T16:06:38Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Document architecture decision for monorepo
-- checksum: b729186e5668eadee573a6cb0ed2c5efa7f7b67264117a527e33649aac77f0d0
+- kind: perf
+- message: perf: Reduce N+1 on team member listing (#3188)
+- checksum: b215e9f301677ab737a6ccb1ecb550915fce11d2cccaca6f715cb95c049d9398
