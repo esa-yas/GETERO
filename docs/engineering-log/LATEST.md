@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2172
-- when: 2022-10-10T06:05:10Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 2173
+- when: 2022-10-10T06:24:25Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: test
-- message: Add auth login happy-path test
-- checksum: 597211d7987b8c42471c9c1dc8b22f91d8678e93403d0d118f4e316b5677a7f6
+- kind: chore
+- message: Adjust CI cache keys for node modules
+- checksum: a191f8d54c8d917c29a89d2be769e68afd5e59d497b27d89fa3ba3f55471cfd8
