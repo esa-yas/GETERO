@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2173
-- when: 2022-10-10T06:24:25Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 2174
+- when: 2022-10-10T06:31:55Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: chore
-- message: Adjust CI cache keys for node modules
-- checksum: a191f8d54c8d917c29a89d2be769e68afd5e59d497b27d89fa3ba3f55471cfd8
+- kind: feat
+- message: Add role and permission seed data after incident review
+- checksum: da7fc0168fb184f686e5ad670d50efe4d52839e120494d5022dd3d0aba362538
