@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2212 / 37897
+Progress: 2213 / 37897
 
-- `2022-10-10T06:24:25Z` — **Theo Martin**: Adjust CI cache keys for node modules
 - `2022-10-10T06:31:55Z` — **Noah Okonkwo**: Add role and permission seed data after incident review
 - `2022-10-10T07:36:11Z` — **Noah Okonkwo**: feat: Add refresh token rotation scaffold after incident review
 - `2022-10-10T08:00:12Z` — **Elena Rossi**: Add auth login happy-path test across packages
@@ -44,3 +43,4 @@ Progress: 2212 / 37897
 - `2022-10-11T19:21:11Z` — **Sofia Park**: feat: Add PostgreSQL docker compose service (#3210)
 - `2022-10-11T20:39:26Z` — **Noah Okonkwo**: feat: Add audit log table and write helper
 - `2022-10-11T20:47:02Z` — **Leo Petrov**: chore: Sync .env.example with new auth vars behind feature flag
+- `2022-10-11T20:47:37Z` — **Ava Chen**: Add composite index on users.email
