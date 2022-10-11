@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2197
-- when: 2022-10-11T02:19:17Z
+- commit_index: 2198
+- when: 2022-10-11T05:47:50Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix unique email constraint across tenants with better error codes
-- checksum: 3bc80dcdaa67ecd1dd9d44099bdd9aace5226f0401bd22c8114d4a8519a2a446
+- kind: security
+- message: security: Enforce helmet security headers on API
+- checksum: 78fbe841d3ce2d9bd4c3855ef11821a05019859b4906d543ffd9e1faf5708857
