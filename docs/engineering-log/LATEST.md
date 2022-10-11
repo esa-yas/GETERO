@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2199
-- when: 2022-10-11T08:37:09Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 2200
+- when: 2022-10-11T08:38:51Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix session refresh race on concurrent tabs behind feature flag
-- checksum: 39e3ce0ad9216e57116e6740430a0c3b3810f3d70c6068e021eee37683787447
+- kind: security
+- message: security: Harden password policy validation
+- checksum: f7a73bb272ed0aadb50d266392b5b7a7219b56a939fe52b840c7d1abaccd1ee7
