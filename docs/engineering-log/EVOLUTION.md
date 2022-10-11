@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2208 / 37897
+Progress: 2209 / 37897
 
-- `2022-10-09T22:52:59Z` — **Priya Nair**: docs: Document architecture decision for monorepo (#3169)
 - `2022-10-10T04:51:31Z` — **Sofia Park**: fix: Fix JWT expiry skew between api nodes across packages
 - `2022-10-10T05:27:35Z` — **Jonah Blake**: Add prettier and editorconfig defaults
 - `2022-10-10T06:05:10Z` — **Jonah Blake**: Add auth login happy-path test
@@ -44,3 +43,4 @@ Progress: 2208 / 37897
 - `2022-10-11T14:37:11Z` — **Marcus Webb**: Add RBAC middleware for protected routes (#3206)
 - `2022-10-11T15:44:04Z` — **Noah Okonkwo**: test: Add organization isolation query tests with better error codes
 - `2022-10-11T16:05:39Z` — **Riley Brooks**: perf: Add composite index on users.email
+- `2022-10-11T18:59:50Z` — **Sofia Park**: Add ADR for JWT session strategy (#3209)
