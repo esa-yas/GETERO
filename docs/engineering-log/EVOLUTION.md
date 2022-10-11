@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2205 / 37897
+Progress: 2206 / 37897
 
-- `2022-10-09T10:05:09Z` — **Noah Okonkwo**: feat: Add department model and CRUD routes (#3166)
 - `2022-10-09T12:36:44Z` — **Riley Brooks**: test: Add unit tests for password hashing helpers with better error codes
 - `2022-10-09T17:24:16Z` — **Theo Martin**: Add department model and CRUD routes
 - `2022-10-09T22:52:59Z` — **Priya Nair**: docs: Document architecture decision for monorepo (#3169)
@@ -44,3 +43,4 @@ Progress: 2205 / 37897
 - `2022-10-11T11:42:15Z` — **Diego Alvarez**: Add Next.js app shell and routing after incident review
 - `2022-10-11T13:26:45Z` — **Elena Rossi**: feat: Add role and permission seed data
 - `2022-10-11T13:42:25Z` — **Theo Martin**: feat: Add tenant context resolver from JWT claims after incident review
+- `2022-10-11T14:37:11Z` — **Marcus Webb**: Add RBAC middleware for protected routes (#3206)
