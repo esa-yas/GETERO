@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2196 / 37897
+Progress: 2197 / 37897
 
-- `2022-10-08T19:15:14Z` — **Kai Nakamura**: Optimize organization membership lookup
 - `2022-10-08T22:58:52Z` — **Kai Nakamura**: fix: Fix missing index on audit_logs.created_at
 - `2022-10-09T01:19:28Z` — **Marcus Webb**: feat: Add team membership association table
 - `2022-10-09T06:50:06Z` — **Amira Hassan**: Fix CORS credentials for local web origin for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 2196 / 37897
 - `2022-10-10T20:14:13Z` — **Grace Osei**: feat: Add organization create/list API in API gateway
 - `2022-10-10T20:15:51Z` — **Ava Chen**: fix: Fix JWT expiry skew between api nodes
 - `2022-10-10T20:59:07Z` — **Priya Nair**: Add unit tests for password hashing helpers with better error codes
+- `2022-10-11T02:19:17Z` — **Theo Martin**: Fix unique email constraint across tenants with better error codes
