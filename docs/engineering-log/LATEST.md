@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2211
-- when: 2022-10-11T20:39:26Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 2212
+- when: 2022-10-11T20:47:02Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add audit log table and write helper
-- checksum: d0e70dca99bd62878ffdc3d185a18fbf9028c0c2c23bff947347621f089f683c
+- kind: chore
+- message: chore: Sync .env.example with new auth vars behind feature flag
+- checksum: c5950f81139b3ee79797cb113243c23060ec9a5c3d2496f9adde6b8b2d4740b9
