@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2209 / 37897
+Progress: 2210 / 37897
 
-- `2022-10-10T04:51:31Z` — **Sofia Park**: fix: Fix JWT expiry skew between api nodes across packages
 - `2022-10-10T05:27:35Z` — **Jonah Blake**: Add prettier and editorconfig defaults
 - `2022-10-10T06:05:10Z` — **Jonah Blake**: Add auth login happy-path test
 - `2022-10-10T06:24:25Z` — **Theo Martin**: Adjust CI cache keys for node modules
@@ -44,3 +43,4 @@ Progress: 2209 / 37897
 - `2022-10-11T15:44:04Z` — **Noah Okonkwo**: test: Add organization isolation query tests with better error codes
 - `2022-10-11T16:05:39Z` — **Riley Brooks**: perf: Add composite index on users.email
 - `2022-10-11T18:59:50Z` — **Sofia Park**: Add ADR for JWT session strategy (#3209)
+- `2022-10-11T19:21:11Z` — **Sofia Park**: feat: Add PostgreSQL docker compose service (#3210)
