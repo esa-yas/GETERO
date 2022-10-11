@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2202
-- when: 2022-10-11T11:23:05Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 2203
+- when: 2022-10-11T11:42:15Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
 - kind: feat
-- message: Add JWT access token issuance
-- checksum: 2ea0d63d685376827ac3043b257686b22e482b840aaca428144a85092a59d358
+- message: Add Next.js app shell and routing after incident review
+- checksum: ab39d0810d776897e641dbed8720c00c0ce776f0a41e65418c08382534b633d8

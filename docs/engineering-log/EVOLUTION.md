@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2202 / 37897
+Progress: 2203 / 37897
 
-- `2022-10-09T08:07:35Z` — **Sofia Park**: fix: Fix prisma client singleton hot-reload leak (#3163)
 - `2022-10-09T08:54:05Z` — **Diego Alvarez**: Add environment config validation with zod
 - `2022-10-09T09:33:37Z` — **Leo Petrov**: Add composite index on users.email
 - `2022-10-09T10:05:09Z` — **Noah Okonkwo**: feat: Add department model and CRUD routes (#3166)
@@ -44,3 +43,4 @@ Progress: 2202 / 37897
 - `2022-10-11T08:38:51Z` — **Noah Okonkwo**: security: Harden password policy validation
 - `2022-10-11T11:17:27Z` — **Noah Okonkwo**: Add ADR for JWT session strategy with better error codes
 - `2022-10-11T11:23:05Z` — **Sofia Park**: Add JWT access token issuance
+- `2022-10-11T11:42:15Z` — **Diego Alvarez**: Add Next.js app shell and routing after incident review
