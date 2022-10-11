@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2207
-- when: 2022-10-11T15:44:04Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 2208
+- when: 2022-10-11T16:05:39Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add organization isolation query tests with better error codes
-- checksum: dc0288fe670c46ca85e0cf4858a8e2cc2dc5a0d5671dd228fce4ebf2c8eb3082
+- kind: perf
+- message: perf: Add composite index on users.email
+- checksum: 95b904d21a175e50bbd578b5bcb331ac7c3bbc35ed95885e07341e42c3e0a10e
