@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2236
-- when: 2022-10-12T19:28:15Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 2237
+- when: 2022-10-12T20:05:39Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: test
-- message: Add integration test for health endpoints across packages
-- checksum: 41e5af11205a7eadc3102798df291b2ab6842082a6725083162d4b3d867c2367
+- kind: chore
+- message: chore: Adjust CI cache keys for node modules
+- checksum: 77bea558068c46cbb65b873709480b0c077d7c4e44a85261fdd7b1d7f7735468
