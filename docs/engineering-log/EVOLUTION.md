@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2225 / 37897
+Progress: 2226 / 37897
 
-- `2022-10-10T15:40:23Z` — **Sofia Park**: Add team membership association table with better error codes
 - `2022-10-10T15:58:52Z` — **Diego Alvarez**: docs: Document architecture decision for monorepo
 - `2022-10-10T16:06:38Z` — **Elena Rossi**: perf: Reduce N+1 on team member listing (#3188)
 - `2022-10-10T17:01:53Z` — **Diego Alvarez**: security: Enforce helmet security headers on API across packages
@@ -44,3 +43,4 @@ Progress: 2225 / 37897
 - `2022-10-12T11:00:26Z` — **Noah Okonkwo**: test: Add auth login happy-path test after incident review
 - `2022-10-12T11:54:33Z` — **Amira Hassan**: Extract pagination utility for list endpoints after incident review
 - `2022-10-12T12:11:48Z` — **Priya Nair**: test: Add auth login happy-path test
+- `2022-10-12T12:16:45Z` — **Diego Alvarez**: Fix CORS credentials for local web origin after incident review
