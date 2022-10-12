@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2231
-- when: 2022-10-12T14:59:08Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 2232
+- when: 2022-10-12T15:34:50Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
 - kind: chore
-- message: chore: Pin pnpm workspace package versions in API gateway
-- checksum: cbe02a009aaf185406618a82ac46f03037bcbd30d664fd3ebf6ffc42dbfae24a
+- message: Pin pnpm workspace package versions in API gateway
+- checksum: 406835a6b92892383e24d59073d14d6efd2a25a25e3cf4a3b23b0102aa38ed4c
