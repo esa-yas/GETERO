@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2229
-- when: 2022-10-12T14:18:42Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 2230
+- when: 2022-10-12T14:29:59Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
 - kind: chore
-- message: Add prettier and editorconfig defaults in API gateway
-- checksum: cfe92a2edaa9c8c81a7dda27bcc730ce11757b4a9bda4c0faeb59134f6594389
+- message: Adjust CI cache keys for node modules for multi-tenant path
+- checksum: 5126127ff2636191c3b5b7e2e384d28a8b2e84a6dd0fc0734ddddd96deccad04
