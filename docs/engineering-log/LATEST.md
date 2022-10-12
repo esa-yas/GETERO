@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2216
-- when: 2022-10-12T05:46:11Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 2217
+- when: 2022-10-12T07:32:33Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add audit log table and write helper after incident review
-- checksum: 6a046ba2855d241b7651c0ecbc06f35a40f6632c7ea21176c4452d79eab29959
+- kind: test
+- message: Add RBAC deny-path coverage
+- checksum: d8d1b657c56be73239dea64d5c3df27aec9f3cec5b805b368715f23c42a51b9b
