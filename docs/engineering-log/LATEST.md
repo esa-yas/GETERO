@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2213
-- when: 2022-10-11T20:47:37Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 2214
+- when: 2022-10-12T00:04:20Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: perf
-- message: Add composite index on users.email
-- checksum: 55532b0ab285f10f36bcb6b578e7256cf0b370b614379c0968a3a2243118b9e1
+- kind: refactor
+- message: Simplify organization repository queries
+- checksum: 7d829ba88f6274cd2ad756a1d03a7e36c231ca524a31a73cd9dc597f066b1979
