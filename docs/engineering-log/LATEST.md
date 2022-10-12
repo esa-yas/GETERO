@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2237
-- when: 2022-10-12T20:05:39Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 2238
+- when: 2022-10-12T21:37:32Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Adjust CI cache keys for node modules
-- checksum: 77bea558068c46cbb65b873709480b0c077d7c4e44a85261fdd7b1d7f7735468
+- kind: test
+- message: test: Add organization isolation query tests
+- checksum: fbf04e76a4799887895e1b524c3254d270a647210ce935356c330e10662cc225
