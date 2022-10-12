@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2238 / 37897
+Progress: 2239 / 37897
 
-- `2022-10-11T08:37:09Z` — **Theo Martin**: fix: Fix session refresh race on concurrent tabs behind feature flag
 - `2022-10-11T08:38:51Z` — **Noah Okonkwo**: security: Harden password policy validation
 - `2022-10-11T11:17:27Z` — **Noah Okonkwo**: Add ADR for JWT session strategy with better error codes
 - `2022-10-11T11:23:05Z` — **Sofia Park**: Add JWT access token issuance
@@ -44,3 +43,4 @@ Progress: 2238 / 37897
 - `2022-10-12T19:28:15Z` — **Amira Hassan**: Add integration test for health endpoints across packages
 - `2022-10-12T20:05:39Z` — **Riley Brooks**: chore: Adjust CI cache keys for node modules
 - `2022-10-12T21:37:32Z` — **Grace Osei**: test: Add organization isolation query tests
+- `2022-10-12T23:18:50Z` — **Sofia Park**: fix: Fix missing index on audit_logs.created_at for multi-tenant path
