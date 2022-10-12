@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2239
-- when: 2022-10-12T23:18:50Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 2240
+- when: 2022-10-12T23:31:00Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix missing index on audit_logs.created_at for multi-tenant path
-- checksum: a15e298ee445f7fddfd064b30266fa3436031233ac1f7836d1fba6e34b01c97c
+- kind: test
+- message: Add organization isolation query tests
+- checksum: f2ff816706bfb0a4731fcc52c1dfaac1d06299a84fd395737b91aed844919e54
