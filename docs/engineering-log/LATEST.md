@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2240
-- when: 2022-10-12T23:31:00Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 2241
+- when: 2022-10-12T23:59:29Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
 - kind: test
-- message: Add organization isolation query tests
-- checksum: f2ff816706bfb0a4731fcc52c1dfaac1d06299a84fd395737b91aed844919e54
+- message: test: Add integration test for health endpoints
+- checksum: ac3430119c55e057f104ccedff078b47c3f3bcb9999a27ff328865fdb5cd20f4
