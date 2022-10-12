@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2217
-- when: 2022-10-12T07:32:33Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 2218
+- when: 2022-10-12T07:38:41Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: test
-- message: Add RBAC deny-path coverage
-- checksum: d8d1b657c56be73239dea64d5c3df27aec9f3cec5b805b368715f23c42a51b9b
+- kind: feat
+- message: Add JWT access token issuance (#3218)
+- checksum: 2a68cf47a36f1efdd1dd3dcaa578adf22a3d5e3c9dfb6a95702ffa913a3cc8a0
