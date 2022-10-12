@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2235 / 37897
+Progress: 2236 / 37897
 
-- `2022-10-10T20:59:07Z` — **Priya Nair**: Add unit tests for password hashing helpers with better error codes
 - `2022-10-11T02:19:17Z` — **Theo Martin**: Fix unique email constraint across tenants with better error codes
 - `2022-10-11T05:47:50Z` — **Theo Martin**: security: Enforce helmet security headers on API
 - `2022-10-11T08:37:09Z` — **Theo Martin**: fix: Fix session refresh race on concurrent tabs behind feature flag
@@ -44,3 +43,4 @@ Progress: 2235 / 37897
 - `2022-10-12T16:41:04Z` — **Theo Martin**: Fix prisma client singleton hot-reload leak
 - `2022-10-12T19:21:36Z` — **Theo Martin**: Add department model and CRUD routes
 - `2022-10-12T19:22:34Z` — **Diego Alvarez**: docs: Add ADR for JWT session strategy in API gateway
+- `2022-10-12T19:28:15Z` — **Amira Hassan**: Add integration test for health endpoints across packages
