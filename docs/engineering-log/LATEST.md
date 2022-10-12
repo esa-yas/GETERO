@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2214
-- when: 2022-10-12T00:04:20Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 2215
+- when: 2022-10-12T04:59:25Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
 - kind: refactor
-- message: Simplify organization repository queries
-- checksum: 7d829ba88f6274cd2ad756a1d03a7e36c231ca524a31a73cd9dc597f066b1979
+- message: refactor: Refactor error response envelope format
+- checksum: a6ecd8d4432cfa6f4b9ec776d470d61656e7b1c50ee8c8b245af9007272311a6
