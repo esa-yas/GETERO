@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2233 / 37897
+Progress: 2234 / 37897
 
-- `2022-10-10T20:14:13Z` — **Grace Osei**: feat: Add organization create/list API in API gateway
 - `2022-10-10T20:15:51Z` — **Ava Chen**: fix: Fix JWT expiry skew between api nodes
 - `2022-10-10T20:59:07Z` — **Priya Nair**: Add unit tests for password hashing helpers with better error codes
 - `2022-10-11T02:19:17Z` — **Theo Martin**: Fix unique email constraint across tenants with better error codes
@@ -44,3 +43,4 @@ Progress: 2233 / 37897
 - `2022-10-12T14:59:08Z` — **Diego Alvarez**: chore: Pin pnpm workspace package versions in API gateway
 - `2022-10-12T15:34:50Z` — **Theo Martin**: Pin pnpm workspace package versions in API gateway
 - `2022-10-12T16:41:04Z` — **Theo Martin**: Fix prisma client singleton hot-reload leak
+- `2022-10-12T19:21:36Z` — **Theo Martin**: Add department model and CRUD routes
