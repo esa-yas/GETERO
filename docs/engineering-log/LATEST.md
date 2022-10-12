@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2222
-- when: 2022-10-12T10:09:58Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 2223
+- when: 2022-10-12T11:00:26Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: docs
-- message: Add ADR for JWT session strategy
-- checksum: 629eabdd2ee88ffe1280a285783a630312786d7f1b10331243aad2a8cd48881b
+- kind: test
+- message: test: Add auth login happy-path test after incident review
+- checksum: f3268209ec6a002ad8ca385a33a53214f49fab12ba03f446f6c5b8a757338f04
