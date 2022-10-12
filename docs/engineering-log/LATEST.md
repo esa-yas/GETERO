@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2234
-- when: 2022-10-12T19:21:36Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 2235
+- when: 2022-10-12T19:22:34Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: feat
-- message: Add department model and CRUD routes
-- checksum: 5a8d2ab5c5e38db00b697413664968c61f02aa5c30b2b2079749a95b8c304a09
+- kind: docs
+- message: docs: Add ADR for JWT session strategy in API gateway
+- checksum: 39d4df6d0f76c22ad5781d8a115139daf2a4063ae6676dfec7d1ae98f175e63b
