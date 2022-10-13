@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2262
-- when: 2022-10-13T12:27:50Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 2263
+- when: 2022-10-13T13:04:07Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: perf
-- message: Reduce N+1 on team member listing
-- checksum: fa00a978978f431fc5c5cfdae848b7edc18f5b4e2812c454c66f4ad96729be8b
+- kind: chore
+- message: chore: Pin pnpm workspace package versions
+- checksum: 42a30ce4f32f168c4b1f9a480e18e662abe68341c58555d3f71ef98939d642ba
