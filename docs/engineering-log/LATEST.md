@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2252
-- when: 2022-10-13T08:38:56Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 2253
+- when: 2022-10-13T08:39:13Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
 - kind: feat
-- message: Add PostgreSQL docker compose service
-- checksum: 1cd5fe8e5285769ef17a0903c046554853c4633717fd5d693f3e1918e3db1b23
+- message: feat: Add tenant context resolver from JWT claims
+- checksum: 73be74fbe175429a000f0e8eedb01821ca53fdde0f6b21abcd8728b0a8499369
