@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2276
-- when: 2022-10-13T22:19:21Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 2277
+- when: 2022-10-13T22:49:05Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: chore
-- message: Adjust CI cache keys for node modules in API gateway
-- checksum: 70e7d20b6b0346bd431fd1cdbbb6e7655a578789d1fb4c88a80ccd47c2069088
+- kind: fix
+- message: Fix organizationId null on first login (#3277)
+- checksum: 559541a6b831d03e39229668b6ec4ca39304db564f8117a887acfca66e6662fc
