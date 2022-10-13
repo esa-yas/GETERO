@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2259
-- when: 2022-10-13T11:26:30Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 2260
+- when: 2022-10-13T11:38:01Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: test
-- message: Add unit tests for password hashing helpers in API gateway
-- checksum: eb48daed6d239d6129fd707d4ceaf669491b8e6902ea2da3e41605416094b244
+- kind: feat
+- message: feat: Add PostgreSQL docker compose service in API gateway
+- checksum: 545ea2968761c363cbb5169c51e09515edcab626e3df0ef4a0ad6617a49b90ab
