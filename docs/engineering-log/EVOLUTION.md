@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2270 / 37897
+Progress: 2271 / 37897
 
-- `2022-10-12T14:59:08Z` — **Diego Alvarez**: chore: Pin pnpm workspace package versions in API gateway
 - `2022-10-12T15:34:50Z` — **Theo Martin**: Pin pnpm workspace package versions in API gateway
 - `2022-10-12T16:41:04Z` — **Theo Martin**: Fix prisma client singleton hot-reload leak
 - `2022-10-12T19:21:36Z` — **Theo Martin**: Add department model and CRUD routes
@@ -44,3 +43,4 @@ Progress: 2270 / 37897
 - `2022-10-13T16:51:46Z` — **Marcus Webb**: Refactor error response envelope format
 - `2022-10-13T17:01:01Z` — **Hannah Lind**: refactor: Refactor tenant middleware shared helper in API gateway
 - `2022-10-13T17:57:28Z` — **Priya Nair**: refactor: Extract pagination utility for list endpoints
+- `2022-10-13T18:24:28Z` — **Leo Petrov**: docs: Document multi-tenancy isolation rules

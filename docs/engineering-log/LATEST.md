@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2270
-- when: 2022-10-13T17:57:28Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 2271
+- when: 2022-10-13T18:24:28Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Extract pagination utility for list endpoints
-- checksum: c98507e29b94e6f61c48f051e946ecb30add0b7aaaa69aaa4208d92fcf573495
+- kind: docs
+- message: docs: Document multi-tenancy isolation rules
+- checksum: ed4938ea9d6908d5facd9b3642b75e067ed6b7c887a721c76320db33ecd93ae2
