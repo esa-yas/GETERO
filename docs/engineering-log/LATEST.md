@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2261
-- when: 2022-10-13T11:43:12Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 2262
+- when: 2022-10-13T12:27:50Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add team membership association table
-- checksum: 6ceda73f7cd59c9a899a3e3225e78687d302ab948c3532f9b54b81df635d6138
+- kind: perf
+- message: Reduce N+1 on team member listing
+- checksum: fa00a978978f431fc5c5cfdae848b7edc18f5b4e2812c454c66f4ad96729be8b
