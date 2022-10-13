@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2274 / 37897
+Progress: 2275 / 37897
 
-- `2022-10-12T19:22:34Z` — **Diego Alvarez**: docs: Add ADR for JWT session strategy in API gateway
 - `2022-10-12T19:28:15Z` — **Amira Hassan**: Add integration test for health endpoints across packages
 - `2022-10-12T20:05:39Z` — **Riley Brooks**: chore: Adjust CI cache keys for node modules
 - `2022-10-12T21:37:32Z` — **Grace Osei**: test: Add organization isolation query tests
@@ -44,3 +43,4 @@ Progress: 2274 / 37897
 - `2022-10-13T18:58:04Z` — **Noah Okonkwo**: Add audit log table and write helper behind feature flag
 - `2022-10-13T19:47:34Z` — **Diego Alvarez**: Simplify organization repository queries (#3273)
 - `2022-10-13T19:56:03Z` — **Riley Brooks**: feat: Add login page and auth form validation in API gateway
+- `2022-10-13T20:55:00Z` — **Riley Brooks**: perf: Add composite index on users.email

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2274
-- when: 2022-10-13T19:56:03Z
+- commit_index: 2275
+- when: 2022-10-13T20:55:00Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add login page and auth form validation in API gateway
-- checksum: e82130194d3b3f908ea3c52923baaa3ebc419cbdbfdddc0e479eda727566299b
+- kind: perf
+- message: perf: Add composite index on users.email
+- checksum: f70603d3ad3784bb54089fdf0cc854e8587e45d2343690fb958104544ea42955
