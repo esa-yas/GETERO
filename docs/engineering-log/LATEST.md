@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2272
-- when: 2022-10-13T18:58:04Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 2273
+- when: 2022-10-13T19:47:34Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: feat
-- message: Add audit log table and write helper behind feature flag
-- checksum: 069b04bbd5e3e80d0109c8436fe6fa3f806d4317c828086a9f06b92f9ae53a7b
+- kind: refactor
+- message: Simplify organization repository queries (#3273)
+- checksum: d255e11b10eed6cd754693c036709dc11bd6434f151a15d128639eebba3d7019
