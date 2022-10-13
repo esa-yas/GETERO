@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2248
-- when: 2022-10-13T08:01:54Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 2249
+- when: 2022-10-13T08:05:23Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Pin pnpm workspace package versions (#3248)
-- checksum: 23f23eaa085f02aee2107e1bf2a1023aed3f8f48cfbe7c12e7b0309fc9af4be0
+- kind: feat
+- message: Add structured logging with request ids for multi-tenant path
+- checksum: 9c5fbfc7e734a11db56580ea14320a5b174e5b994d474a5772bb3a4c794169b4
