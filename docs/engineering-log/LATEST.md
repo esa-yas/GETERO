@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2250
-- when: 2022-10-13T08:10:03Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 2251
+- when: 2022-10-13T08:33:43Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: docs
-- message: Document architecture decision for monorepo
-- checksum: 65a35d35056cc48dc0c106dc0df8a22e4e9f5ff45962ec566217c3f125d9667c
+- kind: feat
+- message: Add environment config validation with zod
+- checksum: b7791d3d5e71958fddaf29a74dc5d9e29bac65d35a3067aee931d66c2cd3ad6c
