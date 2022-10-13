@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2268
-- when: 2022-10-13T16:51:46Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 2269
+- when: 2022-10-13T17:01:01Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
 - kind: refactor
-- message: Refactor error response envelope format
-- checksum: f4b768e7eed7981944248052e6eee7f1e990e1c95795e5f41d991125e7b0b39a
+- message: refactor: Refactor tenant middleware shared helper in API gateway
+- checksum: 3f2a473c46f900e0ecf995818714bf1fe0955c408951fe4bae8c2606b02fbdc0
