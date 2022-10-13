@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2256
-- when: 2022-10-13T09:28:24Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 2257
+- when: 2022-10-13T11:01:13Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add RBAC deny-path coverage (#3256)
-- checksum: af99e71b5217c5c52e63c2ba7b5ec14191f1ccd4072f19a3e640b1b5507fc9ab
+- kind: docs
+- message: Document architecture decision for monorepo
+- checksum: bd7d12f420fea27d8c89be2a9f60d64af4a534c6c21eb81c3b21946ee66e47d2
