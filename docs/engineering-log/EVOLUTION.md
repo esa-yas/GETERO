@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2258 / 37897
+Progress: 2259 / 37897
 
-- `2022-10-12T08:25:52Z` — **Riley Brooks**: Add RBAC middleware for protected routes across packages
 - `2022-10-12T09:03:32Z` — **Hannah Lind**: security: Add rate limiting to auth endpoints after incident review
 - `2022-10-12T09:44:12Z` — **Amira Hassan**: test: Add auth login happy-path test
 - `2022-10-12T10:09:58Z` — **Marcus Webb**: Add ADR for JWT session strategy
@@ -44,3 +43,4 @@ Progress: 2258 / 37897
 - `2022-10-13T09:28:24Z` — **Sofia Park**: test: Add RBAC deny-path coverage (#3256)
 - `2022-10-13T11:01:13Z` — **Ava Chen**: Document architecture decision for monorepo
 - `2022-10-13T11:21:06Z` — **Kai Nakamura**: fix: Fix CORS credentials for local web origin across packages
+- `2022-10-13T11:26:30Z` — **Sofia Park**: Add unit tests for password hashing helpers in API gateway
