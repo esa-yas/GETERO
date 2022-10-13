@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2275
-- when: 2022-10-13T20:55:00Z
+- commit_index: 2276
+- when: 2022-10-13T22:19:21Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Add composite index on users.email
-- checksum: f70603d3ad3784bb54089fdf0cc854e8587e45d2343690fb958104544ea42955
+- kind: chore
+- message: Adjust CI cache keys for node modules in API gateway
+- checksum: 70e7d20b6b0346bd431fd1cdbbb6e7655a578789d1fb4c88a80ccd47c2069088
