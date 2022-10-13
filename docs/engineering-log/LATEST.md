@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2254
-- when: 2022-10-13T08:51:17Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 2255
+- when: 2022-10-13T09:12:42Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add organization isolation query tests across packages
-- checksum: 8c4d7c2e97ee541ff85bf0201f5b9cf0cf789d966a862eb343a90bfd1accfbfc
+- kind: feat
+- message: feat: Add RBAC middleware for protected routes with better error codes
+- checksum: cf3c09842d0e14bc147f0c5bbacc117ffa5f681b0f873f93781a817922e7a390
