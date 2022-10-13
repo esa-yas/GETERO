@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2244 / 37897
+Progress: 2245 / 37897
 
-- `2022-10-11T13:42:25Z` — **Theo Martin**: feat: Add tenant context resolver from JWT claims after incident review
 - `2022-10-11T14:37:11Z` — **Marcus Webb**: Add RBAC middleware for protected routes (#3206)
 - `2022-10-11T15:44:04Z` — **Noah Okonkwo**: test: Add organization isolation query tests with better error codes
 - `2022-10-11T16:05:39Z` — **Riley Brooks**: perf: Add composite index on users.email
@@ -44,3 +43,4 @@ Progress: 2244 / 37897
 - `2022-10-13T01:53:55Z` — **Marcus Webb**: Add integration test for health endpoints in API gateway
 - `2022-10-13T03:29:55Z` — **Jonah Blake**: docs: Add ADR for JWT session strategy
 - `2022-10-13T06:03:40Z` — **Theo Martin**: Add composite index on users.email across packages
+- `2022-10-13T06:47:32Z` — **Riley Brooks**: Add unit tests for password hashing helpers behind feature flag
