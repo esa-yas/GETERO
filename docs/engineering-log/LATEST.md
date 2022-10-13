@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2242
-- when: 2022-10-13T01:53:55Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 2243
+- when: 2022-10-13T03:29:55Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: test
-- message: Add integration test for health endpoints in API gateway
-- checksum: f1975a40ae4076dac9e6717479f8b002208836a775fa4cc5542780da2582646a
+- kind: docs
+- message: docs: Add ADR for JWT session strategy
+- checksum: ce5e92a10b11cc545d3099b9ebeb9781f6ca5267a991475b1916e26b0f353fa8
