@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2249
-- when: 2022-10-13T08:05:23Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 2250
+- when: 2022-10-13T08:10:03Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: feat
-- message: Add structured logging with request ids for multi-tenant path
-- checksum: 9c5fbfc7e734a11db56580ea14320a5b174e5b994d474a5772bb3a4c794169b4
+- kind: docs
+- message: Document architecture decision for monorepo
+- checksum: 65a35d35056cc48dc0c106dc0df8a22e4e9f5ff45962ec566217c3f125d9667c
