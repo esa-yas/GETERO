@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2241
-- when: 2022-10-12T23:59:29Z
+- commit_index: 2242
+- when: 2022-10-13T01:53:55Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
 - kind: test
-- message: test: Add integration test for health endpoints
-- checksum: ac3430119c55e057f104ccedff078b47c3f3bcb9999a27ff328865fdb5cd20f4
+- message: Add integration test for health endpoints in API gateway
+- checksum: f1975a40ae4076dac9e6717479f8b002208836a775fa4cc5542780da2582646a
