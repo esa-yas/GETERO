@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2295 / 37897
+Progress: 2296 / 37897
 
-- `2022-10-13T09:28:24Z` — **Sofia Park**: test: Add RBAC deny-path coverage (#3256)
 - `2022-10-13T11:01:13Z` — **Ava Chen**: Document architecture decision for monorepo
 - `2022-10-13T11:21:06Z` — **Kai Nakamura**: fix: Fix CORS credentials for local web origin across packages
 - `2022-10-13T11:26:30Z` — **Sofia Park**: Add unit tests for password hashing helpers in API gateway
@@ -44,3 +43,4 @@ Progress: 2295 / 37897
 - `2022-10-14T13:58:41Z` — **Grace Osei**: Add PostgreSQL docker compose service (#3293)
 - `2022-10-14T14:29:56Z` — **Theo Martin**: fix: Fix prisma client singleton hot-reload leak
 - `2022-10-14T15:59:50Z` — **Jonah Blake**: Cache permission sets in request context
+- `2022-10-14T16:45:00Z` — **Riley Brooks**: Fix JWT expiry skew between api nodes behind feature flag
