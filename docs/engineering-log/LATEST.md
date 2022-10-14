@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2285
-- when: 2022-10-14T08:48:25Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 2286
+- when: 2022-10-14T10:33:52Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Restructure packages shared types layout after incident review
-- checksum: 8d6f1485126e8d2bce8f217e01a04ab4ff619f3594a167fb109d47497195fa8e
+- kind: chore
+- message: chore: Pin pnpm workspace package versions with better error codes
+- checksum: 7c20cf4537fe2b2aa2fa9cb0211b04a02077856fbd022aee615f770e14e6c2de
