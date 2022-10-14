@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2297
-- when: 2022-10-14T17:36:27Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 2298
+- when: 2022-10-14T17:52:13Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Simplify organization repository queries for multi-tenant path
-- checksum: 236a479dea08acbac16ce535ce2eceac2e9352f47b0d0176119c21b98464bede
+- kind: docs
+- message: docs: Document architecture decision for monorepo
+- checksum: bd3c6920853ef610b83b4be2a574d72892c63fa13d5b76dc670e368a3ff0784d

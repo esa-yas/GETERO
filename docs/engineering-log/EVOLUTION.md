@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2297 / 37897
+Progress: 2298 / 37897
 
-- `2022-10-13T11:21:06Z` — **Kai Nakamura**: fix: Fix CORS credentials for local web origin across packages
 - `2022-10-13T11:26:30Z` — **Sofia Park**: Add unit tests for password hashing helpers in API gateway
 - `2022-10-13T11:38:01Z` — **Priya Nair**: feat: Add PostgreSQL docker compose service in API gateway
 - `2022-10-13T11:43:12Z` — **Grace Osei**: feat: Add team membership association table
@@ -44,3 +43,4 @@ Progress: 2297 / 37897
 - `2022-10-14T15:59:50Z` — **Jonah Blake**: Cache permission sets in request context
 - `2022-10-14T16:45:00Z` — **Riley Brooks**: Fix JWT expiry skew between api nodes behind feature flag
 - `2022-10-14T17:36:27Z` — **Theo Martin**: refactor: Simplify organization repository queries for multi-tenant path
+- `2022-10-14T17:52:13Z` — **Leo Petrov**: docs: Document architecture decision for monorepo
