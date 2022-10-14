@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2287 / 37897
+Progress: 2288 / 37897
 
-- `2022-10-13T08:01:54Z` — **Hannah Lind**: chore: Pin pnpm workspace package versions (#3248)
 - `2022-10-13T08:05:23Z` — **Sofia Park**: Add structured logging with request ids for multi-tenant path
 - `2022-10-13T08:10:03Z` — **Leo Petrov**: Document architecture decision for monorepo
 - `2022-10-13T08:33:43Z` — **Marcus Webb**: Add environment config validation with zod
@@ -44,3 +43,4 @@ Progress: 2287 / 37897
 - `2022-10-14T08:48:25Z` — **Priya Nair**: refactor: Restructure packages shared types layout after incident review
 - `2022-10-14T10:33:52Z` — **Noah Okonkwo**: chore: Pin pnpm workspace package versions with better error codes
 - `2022-10-14T10:34:35Z` — **Leo Petrov**: Add organization create/list API
+- `2022-10-14T11:29:43Z` — **Leo Petrov**: Fix organizationId null on first login (#3288)
