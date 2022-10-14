@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2296
-- when: 2022-10-14T16:45:00Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 2297
+- when: 2022-10-14T17:36:27Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix JWT expiry skew between api nodes behind feature flag
-- checksum: 9ad3320fbebf30181cca4517900a02b0257b4991a1714862a6a7a2ce774204ba
+- kind: refactor
+- message: refactor: Simplify organization repository queries for multi-tenant path
+- checksum: 236a479dea08acbac16ce535ce2eceac2e9352f47b0d0176119c21b98464bede
