@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2288
-- when: 2022-10-14T11:29:43Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 2289
+- when: 2022-10-14T11:33:32Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix organizationId null on first login (#3288)
-- checksum: 47afc51ace10af7ac45287ccff7b7ba7461eefe39c9e6b199570390ae208fe2c
+- kind: chore
+- message: Adjust CI cache keys for node modules after incident review
+- checksum: 4ccbddbc19f8ef98bc7f87180804330a2dfccbb94b6d8b6e68dda487f562ac04
