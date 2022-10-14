@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2291 / 37897
+Progress: 2292 / 37897
 
-- `2022-10-13T08:38:56Z` — **Jonah Blake**: Add PostgreSQL docker compose service
 - `2022-10-13T08:39:13Z` — **Marcus Webb**: feat: Add tenant context resolver from JWT claims
 - `2022-10-13T08:51:17Z` — **Ava Chen**: test: Add organization isolation query tests across packages
 - `2022-10-13T09:12:42Z` — **Amira Hassan**: feat: Add RBAC middleware for protected routes with better error codes
@@ -44,3 +43,4 @@ Progress: 2291 / 37897
 - `2022-10-14T11:33:32Z` — **Theo Martin**: Adjust CI cache keys for node modules after incident review
 - `2022-10-14T11:38:00Z` — **Theo Martin**: Fix department soft-delete filtering with better error codes
 - `2022-10-14T11:48:21Z` — **Ava Chen**: fix: Fix password hash comparison timing leak path
+- `2022-10-14T12:50:03Z` — **Ava Chen**: fix: Fix password hash comparison timing leak path
