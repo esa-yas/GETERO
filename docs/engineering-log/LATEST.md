@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2299
-- when: 2022-10-14T18:16:44Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 2300
+- when: 2022-10-14T18:53:31Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
 - kind: security
-- message: Rotate default JWT secrets in examples only
-- checksum: 76abca309b9a6cf1744f69659670bed03e6ea3d032ffa86aa4c9b919452eab4f
+- message: Harden password policy validation across packages
+- checksum: 0299b340dfeadf1a9d4677a163c08dafd23ed64a7f5f6ce50f64fe4c20a706d9
