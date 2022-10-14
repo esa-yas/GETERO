@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2293
-- when: 2022-10-14T13:58:41Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 2294
+- when: 2022-10-14T14:29:56Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: feat
-- message: Add PostgreSQL docker compose service (#3293)
-- checksum: efcb5f4051e938e228a13ab4650a1d5dfd938e518cc61446b9ad49bec3e03465
+- kind: fix
+- message: fix: Fix prisma client singleton hot-reload leak
+- checksum: 012c73a06d788222c0bd0aef8627f1809c9f0df0bf1f19a4ba2bb59690ea396d
