@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2278
-- when: 2022-10-14T02:23:02Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 2279
+- when: 2022-10-14T03:03:21Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: feat
-- message: Add Next.js app shell and routing
-- checksum: aa4a09266c746c1ca4a795895fa9a20f2f880d1d836bf712af007289d59322bc
+- kind: refactor
+- message: refactor: Refactor error response envelope format behind feature flag
+- checksum: 76b2aaa8b6014fd6c89bce8250574859047a7a54fab7868d17b680854c1ba68f
