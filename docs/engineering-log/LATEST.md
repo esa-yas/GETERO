@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2283
-- when: 2022-10-14T08:12:21Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 2284
+- when: 2022-10-14T08:13:48Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Restructure packages shared types layout with better error codes
-- checksum: 2be17e9ee761ba51493ca05b719cbdba781348415ddc11f18e15f71dbdb88adb
+- kind: chore
+- message: Add prettier and editorconfig defaults
+- checksum: 8b251f571721b9b903b2aa288ac85480ee604b496a9071425d5dbc19a801d896
