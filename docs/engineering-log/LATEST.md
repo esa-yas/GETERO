@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2304
-- when: 2022-10-14T20:11:17Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 2305
+- when: 2022-10-14T20:39:09Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Add prettier and editorconfig defaults after incident review
-- checksum: 99e93a06a6dd87ba9cd2d4a50e5be9304c8b1dd4932b111a8bda409cff3f581a
+- kind: security
+- message: security: Add rate limiting to auth endpoints
+- checksum: 9ac659bceb5e394dbb6355aa7cbbf92edd3268a1cf46bda890662f74389f7b1a
