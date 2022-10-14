@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2294 / 37897
+Progress: 2295 / 37897
 
-- `2022-10-13T09:12:42Z` — **Amira Hassan**: feat: Add RBAC middleware for protected routes with better error codes
 - `2022-10-13T09:28:24Z` — **Sofia Park**: test: Add RBAC deny-path coverage (#3256)
 - `2022-10-13T11:01:13Z` — **Ava Chen**: Document architecture decision for monorepo
 - `2022-10-13T11:21:06Z` — **Kai Nakamura**: fix: Fix CORS credentials for local web origin across packages
@@ -44,3 +43,4 @@ Progress: 2294 / 37897
 - `2022-10-14T12:50:03Z` — **Ava Chen**: fix: Fix password hash comparison timing leak path
 - `2022-10-14T13:58:41Z` — **Grace Osei**: Add PostgreSQL docker compose service (#3293)
 - `2022-10-14T14:29:56Z` — **Theo Martin**: fix: Fix prisma client singleton hot-reload leak
+- `2022-10-14T15:59:50Z` — **Jonah Blake**: Cache permission sets in request context
