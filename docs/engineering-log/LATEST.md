@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2301
-- when: 2022-10-14T18:58:55Z
+- commit_index: 2302
+- when: 2022-10-14T19:04:22Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix unique email constraint across tenants (#3301)
-- checksum: 7b753560ebf53714e65aaed067dbe86e285bc58196cc67b6d2b493d361deacbc
+- kind: feat
+- message: Add JWT access token issuance
+- checksum: 12d1a2da4f8152b8f300131af1efab9c3c9abe390d782125d4c531faf7044973
