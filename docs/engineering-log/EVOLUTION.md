@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2289 / 37897
+Progress: 2290 / 37897
 
-- `2022-10-13T08:10:03Z` — **Leo Petrov**: Document architecture decision for monorepo
 - `2022-10-13T08:33:43Z` — **Marcus Webb**: Add environment config validation with zod
 - `2022-10-13T08:38:56Z` — **Jonah Blake**: Add PostgreSQL docker compose service
 - `2022-10-13T08:39:13Z` — **Marcus Webb**: feat: Add tenant context resolver from JWT claims
@@ -44,3 +43,4 @@ Progress: 2289 / 37897
 - `2022-10-14T10:34:35Z` — **Leo Petrov**: Add organization create/list API
 - `2022-10-14T11:29:43Z` — **Leo Petrov**: Fix organizationId null on first login (#3288)
 - `2022-10-14T11:33:32Z` — **Theo Martin**: Adjust CI cache keys for node modules after incident review
+- `2022-10-14T11:38:00Z` — **Theo Martin**: Fix department soft-delete filtering with better error codes
