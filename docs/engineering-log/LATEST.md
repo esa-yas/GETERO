@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2303
-- when: 2022-10-14T20:06:47Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 2304
+- when: 2022-10-14T20:11:17Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: feat
-- message: Add activity tracking event emitter behind feature flag
-- checksum: 293e8baf1ef78713a59f5a24868ba7d363fd5ac42f44e3d5c55582269dcb8680
+- kind: chore
+- message: chore: Add prettier and editorconfig defaults after incident review
+- checksum: 99e93a06a6dd87ba9cd2d4a50e5be9304c8b1dd4932b111a8bda409cff3f581a
