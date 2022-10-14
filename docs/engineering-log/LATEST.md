@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2282
-- when: 2022-10-14T08:01:26Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 2283
+- when: 2022-10-14T08:12:21Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: feat
-- message: Add PostgreSQL docker compose service after incident review
-- checksum: ff4b0275ba7e70302bf9959c8d1c07ba273a4e1c2ac0665c017f22bced3daa66
+- kind: refactor
+- message: refactor: Restructure packages shared types layout with better error codes
+- checksum: 2be17e9ee761ba51493ca05b719cbdba781348415ddc11f18e15f71dbdb88adb
