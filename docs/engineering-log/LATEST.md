@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2300
-- when: 2022-10-14T18:53:31Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 2301
+- when: 2022-10-14T18:58:55Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: security
-- message: Harden password policy validation across packages
-- checksum: 0299b340dfeadf1a9d4677a163c08dafd23ed64a7f5f6ce50f64fe4c20a706d9
+- kind: fix
+- message: Fix unique email constraint across tenants (#3301)
+- checksum: 7b753560ebf53714e65aaed067dbe86e285bc58196cc67b6d2b493d361deacbc
