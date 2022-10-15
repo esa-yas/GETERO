@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2316 / 37897
+Progress: 2317 / 37897
 
-- `2022-10-13T22:49:05Z` — **Noah Okonkwo**: Fix organizationId null on first login (#3277)
 - `2022-10-14T02:23:02Z` — **Hannah Lind**: Add Next.js app shell and routing
 - `2022-10-14T03:03:21Z` — **Sofia Park**: refactor: Refactor error response envelope format behind feature flag
 - `2022-10-14T06:32:00Z` — **Jonah Blake**: fix: Fix organizationId null on first login in API gateway
@@ -44,3 +43,4 @@ Progress: 2316 / 37897
 - `2022-10-15T12:46:05Z` — **Elena Rossi**: chore: Upgrade TypeScript toolchain with better error codes
 - `2022-10-15T13:08:55Z` — **Elena Rossi**: chore: Adjust CI cache keys for node modules behind feature flag
 - `2022-10-15T13:10:37Z` — **Diego Alvarez**: Add initial Prisma schema for organizations
+- `2022-10-15T16:24:49Z` — **Hannah Lind**: Add Next.js app shell and routing for multi-tenant path
