@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2312
-- when: 2022-10-15T10:59:10Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 2313
+- when: 2022-10-15T11:20:26Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix prisma client singleton hot-reload leak
-- checksum: 6d62fef1767b142937d89407f493074b60b8adc8640616a8d629e98b1143eaec
+- kind: chore
+- message: chore: Upgrade TypeScript toolchain
+- checksum: d4a65aa1074096d4ec9fa6e5f3ae4db1ba3a2be8ed50419becfca6543ed2e131
