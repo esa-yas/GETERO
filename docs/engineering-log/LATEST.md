@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2308
-- when: 2022-10-15T08:25:41Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 2309
+- when: 2022-10-15T10:33:54Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Add prettier and editorconfig defaults with better error codes
-- checksum: 559b07f23f2c451e8bc652babd902254e51de43dee15c0b5c820a3d7a141c3ec
+- kind: feat
+- message: feat: Add monorepo workspace bootstrap with better error codes
+- checksum: 7739d27c059c93b3da39898526fd001b2f0bc2dcfc8e6348d3605c9d1f9ea694
