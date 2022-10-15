@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2315 / 37897
+Progress: 2316 / 37897
 
-- `2022-10-13T22:19:21Z` — **Riley Brooks**: Adjust CI cache keys for node modules in API gateway
 - `2022-10-13T22:49:05Z` — **Noah Okonkwo**: Fix organizationId null on first login (#3277)
 - `2022-10-14T02:23:02Z` — **Hannah Lind**: Add Next.js app shell and routing
 - `2022-10-14T03:03:21Z` — **Sofia Park**: refactor: Refactor error response envelope format behind feature flag
@@ -44,3 +43,4 @@ Progress: 2315 / 37897
 - `2022-10-15T11:20:26Z` — **Amira Hassan**: chore: Upgrade TypeScript toolchain
 - `2022-10-15T12:46:05Z` — **Elena Rossi**: chore: Upgrade TypeScript toolchain with better error codes
 - `2022-10-15T13:08:55Z` — **Elena Rossi**: chore: Adjust CI cache keys for node modules behind feature flag
+- `2022-10-15T13:10:37Z` — **Diego Alvarez**: Add initial Prisma schema for organizations

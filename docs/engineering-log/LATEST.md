@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2315
-- when: 2022-10-15T13:08:55Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 2316
+- when: 2022-10-15T13:10:37Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Adjust CI cache keys for node modules behind feature flag
-- checksum: d5f70ae05b48abbbb4f67700f3d26bdebed479af10d65af78f7096b16c855aac
+- kind: feat
+- message: Add initial Prisma schema for organizations
+- checksum: 6c9248482038a4c0b503ded66774a010c9688e71408cbf57706913787b97b107
