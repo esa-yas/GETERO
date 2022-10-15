@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2319
-- when: 2022-10-15T17:26:41Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 2320
+- when: 2022-10-15T18:53:32Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: test
-- message: Add unit tests for password hashing helpers (#3319)
-- checksum: c0aac91b993096ef7888bd9e2b982bdd1a4529eaf6863dc20584c398de34ed49
+- kind: refactor
+- message: refactor: Refactor tenant middleware shared helper after incident review
+- checksum: 77acbab4df24e53a7b0c43962e7f1045c730fd423bc8a6d91fd551b3a60e3cf7

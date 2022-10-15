@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2319 / 37897
+Progress: 2320 / 37897
 
-- `2022-10-14T06:32:00Z` — **Jonah Blake**: fix: Fix organizationId null on first login in API gateway
 - `2022-10-14T07:03:48Z` — **Amira Hassan**: feat: Add PostgreSQL docker compose service
 - `2022-10-14T08:01:26Z` — **Amira Hassan**: Add PostgreSQL docker compose service after incident review
 - `2022-10-14T08:12:21Z` — **Elena Rossi**: refactor: Restructure packages shared types layout with better error codes
@@ -44,3 +43,4 @@ Progress: 2319 / 37897
 - `2022-10-15T16:24:49Z` — **Hannah Lind**: Add Next.js app shell and routing for multi-tenant path
 - `2022-10-15T17:18:06Z` — **Hannah Lind**: feat: Add RBAC middleware for protected routes behind feature flag
 - `2022-10-15T17:26:41Z` — **Grace Osei**: Add unit tests for password hashing helpers (#3319)
+- `2022-10-15T18:53:32Z` — **Jonah Blake**: refactor: Refactor tenant middleware shared helper after incident review
