@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2318
-- when: 2022-10-15T17:18:06Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 2319
+- when: 2022-10-15T17:26:41Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add RBAC middleware for protected routes behind feature flag
-- checksum: e99d190e341995cdaa416fb62dbe56117a8218ca3a61044fac78e9bde41a2179
+- kind: test
+- message: Add unit tests for password hashing helpers (#3319)
+- checksum: c0aac91b993096ef7888bd9e2b982bdd1a4529eaf6863dc20584c398de34ed49
