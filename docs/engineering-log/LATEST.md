@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2311
-- when: 2022-10-15T10:54:15Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 2312
+- when: 2022-10-15T10:59:10Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add RBAC deny-path coverage for multi-tenant path
-- checksum: 9822b6797eba079e08770af987d655a9300f5c23d135f13fdaf379c10d43febf
+- kind: fix
+- message: fix: Fix prisma client singleton hot-reload leak
+- checksum: 6d62fef1767b142937d89407f493074b60b8adc8640616a8d629e98b1143eaec
