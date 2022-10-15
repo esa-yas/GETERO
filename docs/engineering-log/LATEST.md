@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2321
-- when: 2022-10-15T19:53:18Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 2322
+- when: 2022-10-15T20:07:16Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add unit tests for password hashing helpers
-- checksum: 242713c66d74e120efb6ffd77a2a0f4529cdf77882ca80b3c87e0b25ee87c128
+- kind: refactor
+- message: refactor: Simplify organization repository queries
+- checksum: d052cc0fa691e29d43824a10d644c9c7e24506980f684aabd92022ce41ebc33e
