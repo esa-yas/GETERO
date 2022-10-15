@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2317
-- when: 2022-10-15T16:24:49Z
+- commit_index: 2318
+- when: 2022-10-15T17:18:06Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
 - kind: feat
-- message: Add Next.js app shell and routing for multi-tenant path
-- checksum: fe5d4f3207386102d7735b182f137a790be44d07378c19d9aae8e39090e01c0a
+- message: feat: Add RBAC middleware for protected routes behind feature flag
+- checksum: e99d190e341995cdaa416fb62dbe56117a8218ca3a61044fac78e9bde41a2179
