@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2309
-- when: 2022-10-15T10:33:54Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 2310
+- when: 2022-10-15T10:51:45Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add monorepo workspace bootstrap with better error codes
-- checksum: 7739d27c059c93b3da39898526fd001b2f0bc2dcfc8e6348d3605c9d1f9ea694
+- message: Add initial Prisma schema for organizations
+- checksum: 3f12c771ae5b10da83f5675e3ad8c046b66ae1fe016ceb0d79aeb76e3923e9a7
