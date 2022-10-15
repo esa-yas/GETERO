@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2307
-- when: 2022-10-15T07:16:28Z
+- commit_index: 2308
+- when: 2022-10-15T08:25:41Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add RBAC middleware for protected routes in API gateway
-- checksum: 078d28ab96b509e54f8f05bdaae9ff055fc3353d7dbb7fd3c70bff84e205237a
+- kind: chore
+- message: chore: Add prettier and editorconfig defaults with better error codes
+- checksum: 559b07f23f2c451e8bc652babd902254e51de43dee15c0b5c820a3d7a141c3ec
