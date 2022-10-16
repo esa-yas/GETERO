@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2331
-- when: 2022-10-16T18:32:54Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 2332
+- when: 2022-10-16T19:35:47Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
 - kind: fix
-- message: Fix invite token expiry timezone bug for multi-tenant path
-- checksum: 2ce4a111068e5df978d5c81d896ed0598a364127241695c6c07e17dae8cea882
+- message: Fix prisma client singleton hot-reload leak (#3332)
+- checksum: 4f178ee830ecca3e1ed679b7457e7410be95a2ee36ce3c149d6b5c986901c3ed
