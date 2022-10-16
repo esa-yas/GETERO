@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2330 / 37897
+Progress: 2331 / 37897
 
-- `2022-10-14T11:48:21Z` — **Ava Chen**: fix: Fix password hash comparison timing leak path
 - `2022-10-14T12:50:03Z` — **Ava Chen**: fix: Fix password hash comparison timing leak path
 - `2022-10-14T13:58:41Z` — **Grace Osei**: Add PostgreSQL docker compose service (#3293)
 - `2022-10-14T14:29:56Z` — **Theo Martin**: fix: Fix prisma client singleton hot-reload leak
@@ -44,3 +43,4 @@ Progress: 2330 / 37897
 - `2022-10-16T14:51:59Z` — **Marcus Webb**: chore: Add prettier and editorconfig defaults
 - `2022-10-16T16:22:56Z` — **Kai Nakamura**: test: Add integration test for health endpoints for multi-tenant path
 - `2022-10-16T17:52:46Z` — **Kai Nakamura**: fix: Fix JWT expiry skew between api nodes behind feature flag
+- `2022-10-16T18:32:54Z` — **Riley Brooks**: Fix invite token expiry timezone bug for multi-tenant path
