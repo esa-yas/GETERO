@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2324
-- when: 2022-10-16T10:39:15Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 2325
+- when: 2022-10-16T12:32:23Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add Next.js app shell and routing for multi-tenant path
-- checksum: 8f43878dfde2b1e4ebb96d3c2f2424dccfd0dfcb4463f211ae98b4bb2e133ab9
+- kind: security
+- message: Rotate default JWT secrets in examples only
+- checksum: ada2d740cfa1a77ece08ebb1a2bf83dbf7cbc979ed1083f66e30d9f651c87db3
