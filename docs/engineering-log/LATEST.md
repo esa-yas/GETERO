@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2323
-- when: 2022-10-16T08:55:38Z
+- commit_index: 2324
+- when: 2022-10-16T10:39:15Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 0
 - kind: feat
-- message: Add health check endpoints for API after incident review
-- checksum: 2ae1d771cc4ed23539a523364f1f9577b631cd10b6497cfed206c6fe9976866a
+- message: feat: Add Next.js app shell and routing for multi-tenant path
+- checksum: 8f43878dfde2b1e4ebb96d3c2f2424dccfd0dfcb4463f211ae98b4bb2e133ab9
