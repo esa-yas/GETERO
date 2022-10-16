@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2322
-- when: 2022-10-15T20:07:16Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 2323
+- when: 2022-10-16T08:55:38Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Simplify organization repository queries
-- checksum: d052cc0fa691e29d43824a10d644c9c7e24506980f684aabd92022ce41ebc33e
+- kind: feat
+- message: Add health check endpoints for API after incident review
+- checksum: 2ae1d771cc4ed23539a523364f1f9577b631cd10b6497cfed206c6fe9976866a
