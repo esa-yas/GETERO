@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2357 / 37897
+Progress: 2358 / 37897
 
-- `2022-10-15T17:18:06Z` — **Hannah Lind**: feat: Add RBAC middleware for protected routes behind feature flag
 - `2022-10-15T17:26:41Z` — **Grace Osei**: Add unit tests for password hashing helpers (#3319)
 - `2022-10-15T18:53:32Z` — **Jonah Blake**: refactor: Refactor tenant middleware shared helper after incident review
 - `2022-10-15T19:53:18Z` — **Sofia Park**: test: Add unit tests for password hashing helpers
@@ -44,3 +43,4 @@ Progress: 2357 / 37897
 - `2022-10-17T16:00:53Z` — **Riley Brooks**: feat: Add health check endpoints for API (#3355)
 - `2022-10-17T17:02:13Z` — **Riley Brooks**: fix: Fix JWT expiry skew between api nodes for multi-tenant path
 - `2022-10-17T17:15:39Z` — **Elena Rossi**: test: Add integration test for health endpoints
+- `2022-10-17T17:43:16Z` — **Riley Brooks**: test: Add unit tests for password hashing helpers
