@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2343 / 37897
+Progress: 2344 / 37897
 
-- `2022-10-14T20:11:17Z` — **Marcus Webb**: chore: Add prettier and editorconfig defaults after incident review
 - `2022-10-14T20:39:09Z` — **Jonah Blake**: security: Add rate limiting to auth endpoints
 - `2022-10-14T23:13:45Z` — **Elena Rossi**: Rotate default JWT secrets in examples only (#3306)
 - `2022-10-15T07:16:28Z` — **Grace Osei**: feat: Add RBAC middleware for protected routes in API gateway
@@ -44,3 +43,4 @@ Progress: 2343 / 37897
 - `2022-10-17T09:25:43Z` — **Marcus Webb**: fix: Fix department soft-delete filtering
 - `2022-10-17T09:34:43Z` — **Jonah Blake**: Add JWT access token issuance for multi-tenant path
 - `2022-10-17T09:57:58Z` — **Theo Martin**: fix: Fix prisma client singleton hot-reload leak after incident review
+- `2022-10-17T11:27:44Z` — **Marcus Webb**: feat: Add tenant context resolver from JWT claims in API gateway
