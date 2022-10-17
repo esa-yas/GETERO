@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2332
-- when: 2022-10-16T19:35:47Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 2333
+- when: 2022-10-17T00:43:38Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix prisma client singleton hot-reload leak (#3332)
-- checksum: 4f178ee830ecca3e1ed679b7457e7410be95a2ee36ce3c149d6b5c986901c3ed
+- kind: chore
+- message: Add prettier and editorconfig defaults in API gateway
+- checksum: fd9d97d0ac09e933d4c50a10d76edae689956ef80628859705308eb977dd2454
