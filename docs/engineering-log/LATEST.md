@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2353
-- when: 2022-10-17T14:57:03Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 2354
+- when: 2022-10-17T15:11:54Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add unit tests for password hashing helpers
-- checksum: 20969bee309b09848f406e385a368748343593056aff8787d3416dfe654ad2ac
+- kind: security
+- message: Enforce helmet security headers on API for multi-tenant path
+- checksum: 69ff68a9a4d1172dbaf8f53c97989817afc9c49ec5ada34d1eeabbf74a53e51a
