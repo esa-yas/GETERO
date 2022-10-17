@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2339 / 37897
+Progress: 2340 / 37897
 
-- `2022-10-14T18:53:31Z` — **Marcus Webb**: Harden password policy validation across packages
 - `2022-10-14T18:58:55Z` — **Leo Petrov**: Fix unique email constraint across tenants (#3301)
 - `2022-10-14T19:04:22Z` — **Leo Petrov**: Add JWT access token issuance
 - `2022-10-14T20:06:47Z` — **Leo Petrov**: Add activity tracking event emitter behind feature flag
@@ -44,3 +43,4 @@ Progress: 2339 / 37897
 - `2022-10-17T08:17:15Z` — **Hannah Lind**: Adjust CI cache keys for node modules
 - `2022-10-17T08:39:50Z` — **Ava Chen**: Pin pnpm workspace package versions after incident review
 - `2022-10-17T09:06:01Z` — **Marcus Webb**: docs: Document architecture decision for monorepo after incident review
+- `2022-10-17T09:10:01Z` — **Marcus Webb**: test: Add unit tests for password hashing helpers
