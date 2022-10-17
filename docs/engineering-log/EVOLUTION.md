@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2333 / 37897
+Progress: 2334 / 37897
 
-- `2022-10-14T14:29:56Z` — **Theo Martin**: fix: Fix prisma client singleton hot-reload leak
 - `2022-10-14T15:59:50Z` — **Jonah Blake**: Cache permission sets in request context
 - `2022-10-14T16:45:00Z` — **Riley Brooks**: Fix JWT expiry skew between api nodes behind feature flag
 - `2022-10-14T17:36:27Z` — **Theo Martin**: refactor: Simplify organization repository queries for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 2333 / 37897
 - `2022-10-16T18:32:54Z` — **Riley Brooks**: Fix invite token expiry timezone bug for multi-tenant path
 - `2022-10-16T19:35:47Z` — **Elena Rossi**: Fix prisma client singleton hot-reload leak (#3332)
 - `2022-10-17T00:43:38Z` — **Grace Osei**: Add prettier and editorconfig defaults in API gateway
+- `2022-10-17T00:43:45Z` — **Marcus Webb**: security: Rotate default JWT secrets in examples only
