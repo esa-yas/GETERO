@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2334
-- when: 2022-10-17T00:43:45Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 2335
+- when: 2022-10-17T07:35:11Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: security
-- message: security: Rotate default JWT secrets in examples only
-- checksum: 13e1713a5387cef8f2b624b8c64157310fc95e144313597bb3d4f80acd4fd952
+- kind: feat
+- message: Add environment config validation with zod behind feature flag
+- checksum: ee6a253ce7bca07546acf37e846e96e45cfbced8c553dd794b66822f62cfcf0d
