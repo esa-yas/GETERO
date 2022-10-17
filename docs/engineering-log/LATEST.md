@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2354
-- when: 2022-10-17T15:11:54Z
+- commit_index: 2355
+- when: 2022-10-17T16:00:53Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: security
-- message: Enforce helmet security headers on API for multi-tenant path
-- checksum: 69ff68a9a4d1172dbaf8f53c97989817afc9c49ec5ada34d1eeabbf74a53e51a
+- kind: feat
+- message: feat: Add health check endpoints for API (#3355)
+- checksum: c706b111a1cbe17875a7b040eea13f6e928cd42d439b42b8a5bede1508ec4285
