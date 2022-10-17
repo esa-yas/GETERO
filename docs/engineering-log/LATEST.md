@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2349
-- when: 2022-10-17T13:53:00Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 2350
+- when: 2022-10-17T14:30:34Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor error response envelope format in API gateway
-- checksum: 56dd228a0356490321927b2e1bb8fff39296f1985f9e4904c06188749876f51d
+- kind: feat
+- message: feat: Add PostgreSQL docker compose service
+- checksum: f7d57c43ef381561e51ca357aa55006d4218694fa4ee11e74c1fba069120f1f9
