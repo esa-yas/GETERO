@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2346
-- when: 2022-10-17T11:52:14Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 2347
+- when: 2022-10-17T12:47:41Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add team membership association table
-- checksum: 5f182d0a6dadffee5c7e3111a3574273536e1961dc2d5522072256db84bea5a1
+- kind: security
+- message: security: Harden password policy validation
+- checksum: 03d66fcd68e381d4c9aae53df17726fa76315bf9e5bdd4911c74c3a5ed9d1ba3
