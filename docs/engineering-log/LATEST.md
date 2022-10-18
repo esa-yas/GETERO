@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2380
-- when: 2022-10-18T14:26:40Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 2381
+- when: 2022-10-18T14:30:22Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add PostgreSQL docker compose service (#3380)
-- checksum: f2a0f492046ac00de3efcafa3b05dd2b793a670278df0a004948dd3438e6b993
+- kind: security
+- message: Harden password policy validation
+- checksum: 44948b914f8f1a4fcfd7799254d04e48c3cf15cc19758a97c485fce31fc25a91
