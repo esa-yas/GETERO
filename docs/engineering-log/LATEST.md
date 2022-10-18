@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2375
-- when: 2022-10-18T12:00:03Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 2376
+- when: 2022-10-18T12:03:51Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Adjust CI cache keys for node modules in API gateway
-- checksum: a52936fcc4865adc887d1c981f69a652667ddd343ca2b136d53e462ce6972acc
+- kind: test
+- message: Add RBAC deny-path coverage (#3376)
+- checksum: 58128aa9770937dde4c3e3c7a6fe9048c062f536f6fe470032fb36c130a807b0
