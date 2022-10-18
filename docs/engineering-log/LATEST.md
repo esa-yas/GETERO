@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2367
-- when: 2022-10-18T07:33:37Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 2368
+- when: 2022-10-18T07:59:04Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Document multi-tenancy isolation rules after incident review
-- checksum: c419e75c944090859f560a62586aa71d804ba5310d36394c91b0059fa18142ff
+- kind: chore
+- message: Add prettier and editorconfig defaults for multi-tenant path
+- checksum: 2a3aeea4a9c75cc820260f50565c2b8c12331e31e0de66e8f25510e3777bf381
