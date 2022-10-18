@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2383
-- when: 2022-10-18T15:08:41Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 2384
+- when: 2022-10-18T15:57:38Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Add composite index on users.email for multi-tenant path
-- checksum: 99bffa392837e2fe70a665fabab53672754efbd14db1ec51bee487922fd3cd91
+- kind: security
+- message: Enforce helmet security headers on API
+- checksum: a8e0839d1db38ef3277d04d772dff7c3ba069aac0527c0d77bb64cc4148ae976
