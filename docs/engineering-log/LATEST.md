@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2382
-- when: 2022-10-18T15:05:12Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 2383
+- when: 2022-10-18T15:08:41Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Add ADR for JWT session strategy with better error codes
-- checksum: da7a3306aecb46212ed7285a4db30debd39be7d07d21541fcb18e07999adb1d8
+- kind: perf
+- message: perf: Add composite index on users.email for multi-tenant path
+- checksum: 99bffa392837e2fe70a665fabab53672754efbd14db1ec51bee487922fd3cd91
