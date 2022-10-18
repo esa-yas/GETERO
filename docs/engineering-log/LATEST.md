@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2369
-- when: 2022-10-18T08:35:22Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 2370
+- when: 2022-10-18T08:49:00Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: test
-- message: Add RBAC deny-path coverage
-- checksum: 5b582c3436b0ef428770b8a177a6216e223978fba5b74d86822dfc8f99ee9397
+- kind: chore
+- message: chore: Upgrade TypeScript toolchain (#3370)
+- checksum: d36b9a37623239aade2881ef7c0d81785f1f59dde3be6e4244ad383a8e3923eb
