@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2361
-- when: 2022-10-17T20:48:14Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 2362
+- when: 2022-10-18T02:14:58Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor auth service into modular handlers
-- checksum: b1c471b62ffd3564f2efb9c7c6021d3ae8cf2210338a145c34f18089f346251d
+- kind: feat
+- message: Add monorepo workspace bootstrap
+- checksum: a986454878034752b951487e560823c58848e1339727e4318209abba057d8c48
