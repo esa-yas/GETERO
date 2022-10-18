@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2384
-- when: 2022-10-18T15:57:38Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 2385
+- when: 2022-10-18T16:47:18Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: security
-- message: Enforce helmet security headers on API
-- checksum: a8e0839d1db38ef3277d04d772dff7c3ba069aac0527c0d77bb64cc4148ae976
+- kind: fix
+- message: fix: Fix missing index on audit_logs.created_at after incident review
+- checksum: 26cf59dd7aaa6264d4e42aeefa9dbe64259780ed85ef47952e717e4d155f6bbc
