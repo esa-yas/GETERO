@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2391
-- when: 2022-10-18T21:51:14Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 2392
+- when: 2022-10-18T22:32:02Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add structured logging with request ids for multi-tenant path
-- checksum: d34b6c05467914ed176eca3825861ca1a8261a1d618358414ea0c31645172a8b
+- kind: test
+- message: Add organization isolation query tests
+- checksum: 032dff9d99b1b5687680f150ac75f838c47a290d6f1876a42f852bf26592aeb2
