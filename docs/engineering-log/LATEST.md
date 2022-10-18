@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2378
-- when: 2022-10-18T13:15:06Z
+- commit_index: 2379
+- when: 2022-10-18T13:55:14Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor error response envelope format across packages
-- checksum: d50a3ecbfcc3082ee67b08dcd0c0897efdee73d8d117b0bc74e4496b308f73de
+- kind: security
+- message: security: Rotate default JWT secrets in examples only with better error codes
+- checksum: 935f4c3a13f2fda194525858b622ebc891883c7d0cb39a1f13d54d10073221b6
