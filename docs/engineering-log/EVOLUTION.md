@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2379 / 37897
+Progress: 2380 / 37897
 
-- `2022-10-17T09:10:01Z` — **Marcus Webb**: test: Add unit tests for password hashing helpers
 - `2022-10-17T09:25:43Z` — **Marcus Webb**: fix: Fix department soft-delete filtering
 - `2022-10-17T09:34:43Z` — **Jonah Blake**: Add JWT access token issuance for multi-tenant path
 - `2022-10-17T09:57:58Z` — **Theo Martin**: fix: Fix prisma client singleton hot-reload leak after incident review
@@ -44,3 +43,4 @@ Progress: 2379 / 37897
 - `2022-10-18T12:43:46Z` — **Leo Petrov**: chore: Pin pnpm workspace package versions after incident review
 - `2022-10-18T13:15:06Z` — **Grace Osei**: Refactor error response envelope format across packages
 - `2022-10-18T13:55:14Z` — **Grace Osei**: security: Rotate default JWT secrets in examples only with better error codes
+- `2022-10-18T14:26:40Z` — **Theo Martin**: feat: Add PostgreSQL docker compose service (#3380)
