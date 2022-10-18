@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2374
-- when: 2022-10-18T11:48:14Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 2375
+- when: 2022-10-18T12:00:03Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: docs
-- message: Document multi-tenancy isolation rules
-- checksum: 73e63d0ceeab192f206c3b2429e0b4292046df7d7ea374252032ec9a2ff33bb8
+- kind: chore
+- message: chore: Adjust CI cache keys for node modules in API gateway
+- checksum: a52936fcc4865adc887d1c981f69a652667ddd343ca2b136d53e462ce6972acc
