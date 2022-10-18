@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2390
-- when: 2022-10-18T20:48:28Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 2391
+- when: 2022-10-18T21:51:14Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Add prettier and editorconfig defaults
-- checksum: c338e4b32fc780145a9aa4d208e3b4d75bf26e5aaba31a77c7166aeef66e64ec
+- kind: feat
+- message: feat: Add structured logging with request ids for multi-tenant path
+- checksum: d34b6c05467914ed176eca3825861ca1a8261a1d618358414ea0c31645172a8b
