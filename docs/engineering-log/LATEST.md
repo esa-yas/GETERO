@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2388
-- when: 2022-10-18T18:30:56Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 2389
+- when: 2022-10-18T20:21:37Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add audit log table and write helper with better error codes
-- checksum: c615d4bb596a74c5284719af9e4bdc04ec9f3578b46e0ec74274fe4413732ae2
+- kind: refactor
+- message: refactor: Refactor error response envelope format for multi-tenant path
+- checksum: ae35952f919e813368a098a4031f1148437c2884c644828c1208f72c9f8c18e8
