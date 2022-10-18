@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2389
-- when: 2022-10-18T20:21:37Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 2390
+- when: 2022-10-18T20:48:28Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor error response envelope format for multi-tenant path
-- checksum: ae35952f919e813368a098a4031f1148437c2884c644828c1208f72c9f8c18e8
+- kind: chore
+- message: chore: Add prettier and editorconfig defaults
+- checksum: c338e4b32fc780145a9aa4d208e3b4d75bf26e5aaba31a77c7166aeef66e64ec
