@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2381 / 37897
+Progress: 2382 / 37897
 
-- `2022-10-17T09:34:43Z` — **Jonah Blake**: Add JWT access token issuance for multi-tenant path
 - `2022-10-17T09:57:58Z` — **Theo Martin**: fix: Fix prisma client singleton hot-reload leak after incident review
 - `2022-10-17T11:27:44Z` — **Marcus Webb**: feat: Add tenant context resolver from JWT claims in API gateway
 - `2022-10-17T11:30:48Z` — **Leo Petrov**: feat: Add health check endpoints for API behind feature flag
@@ -44,3 +43,4 @@ Progress: 2381 / 37897
 - `2022-10-18T13:55:14Z` — **Grace Osei**: security: Rotate default JWT secrets in examples only with better error codes
 - `2022-10-18T14:26:40Z` — **Theo Martin**: feat: Add PostgreSQL docker compose service (#3380)
 - `2022-10-18T14:30:22Z` — **Amira Hassan**: Harden password policy validation
+- `2022-10-18T15:05:12Z` — **Jonah Blake**: docs: Add ADR for JWT session strategy with better error codes

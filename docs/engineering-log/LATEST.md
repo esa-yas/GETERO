@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2381
-- when: 2022-10-18T14:30:22Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 2382
+- when: 2022-10-18T15:05:12Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: security
-- message: Harden password policy validation
-- checksum: 44948b914f8f1a4fcfd7799254d04e48c3cf15cc19758a97c485fce31fc25a91
+- kind: docs
+- message: docs: Add ADR for JWT session strategy with better error codes
+- checksum: da7a3306aecb46212ed7285a4db30debd39be7d07d21541fcb18e07999adb1d8
