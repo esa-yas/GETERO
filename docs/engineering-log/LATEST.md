@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2385
-- when: 2022-10-18T16:47:18Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 2386
+- when: 2022-10-18T18:05:46Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix missing index on audit_logs.created_at after incident review
-- checksum: 26cf59dd7aaa6264d4e42aeefa9dbe64259780ed85ef47952e717e4d155f6bbc
+- kind: feat
+- message: Add JWT access token issuance across packages
+- checksum: 6596cf6ce2409baed08fd0e6e9268406ff257c68da6fc5ecb7d160d4fb2ff0a5
