@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2430
-- when: 2022-10-19T21:38:56Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 2431
+- when: 2022-10-19T22:30:30Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix JWT expiry skew between api nodes behind feature flag
-- checksum: a5098f60769d84429a7a8c4c635ec3574babdea16c86f541980b74e82e17a327
+- kind: refactor
+- message: refactor: Refactor auth service into modular handlers behind feature flag
+- checksum: 53091626dfe5fc5f21b8987084951b6c6cd3c7d8170d6ba0a2fdf1fc88421bcd
