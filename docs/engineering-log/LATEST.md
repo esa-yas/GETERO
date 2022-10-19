@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2405
-- when: 2022-10-19T10:46:16Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 2406
+- when: 2022-10-19T10:46:22Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Optimize organization membership lookup
-- checksum: 65ee6940efd268dff3ee483b6391c4617f14b2887ade0e420aa3c25b4cf38c88
+- kind: feat
+- message: feat: Add health check endpoints for API
+- checksum: 74073f579f85e6b159c2668538ed24eff802dd03de584be97e3a1df254bb1aaa
