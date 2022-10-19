@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2398
-- when: 2022-10-19T06:24:32Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 2399
+- when: 2022-10-19T08:04:51Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix unique email constraint across tenants behind feature flag
-- checksum: af3b756d5e3b6a243b1d04a0cfd742ae8fa3c121aa6b6dc7e7c477284ec2a290
+- kind: test
+- message: test: Add integration test for health endpoints after incident review
+- checksum: 1d986bb47ead00e8b132ef676c3841c4a6b5277d7eae1e3fc99f344f80b5416d
