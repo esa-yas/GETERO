@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2421
-- when: 2022-10-19T16:54:26Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 2422
+- when: 2022-10-19T16:55:01Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add department model and CRUD routes
-- checksum: 6a829d10488655ba6646efc5901750f3e8ba86be8b12983f0a4082cf89005485
+- message: Add login page and auth form validation
+- checksum: 3c180c2b1d3df31c6c37058c84e6b302e3f010c9a92d1b6240648ef4b6be297b
