@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2404
-- when: 2022-10-19T09:50:59Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 2405
+- when: 2022-10-19T10:46:16Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor tenant middleware shared helper across packages
-- checksum: d20a7db6c7aebc39c429d8f31e72fbc1e75e534dd7b7290c837b71810873409d
+- kind: perf
+- message: perf: Optimize organization membership lookup
+- checksum: 65ee6940efd268dff3ee483b6391c4617f14b2887ade0e420aa3c25b4cf38c88
