@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2399
-- when: 2022-10-19T08:04:51Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 2400
+- when: 2022-10-19T09:14:47Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add integration test for health endpoints after incident review
-- checksum: 1d986bb47ead00e8b132ef676c3841c4a6b5277d7eae1e3fc99f344f80b5416d
+- kind: feat
+- message: Add Next.js app shell and routing (#3400)
+- checksum: 749f2e46e610b460818d8c2df0020f4d882a8d421f65a3c675531ec1d99a12af
