@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2423 / 37897
+Progress: 2424 / 37897
 
-- `2022-10-18T15:57:38Z` — **Theo Martin**: Enforce helmet security headers on API
 - `2022-10-18T16:47:18Z` — **Riley Brooks**: fix: Fix missing index on audit_logs.created_at after incident review
 - `2022-10-18T18:05:46Z` — **Leo Petrov**: Add JWT access token issuance across packages
 - `2022-10-18T18:12:23Z` — **Theo Martin**: Add rate limiting to auth endpoints
@@ -44,3 +43,4 @@ Progress: 2423 / 37897
 - `2022-10-19T16:54:26Z` — **Grace Osei**: feat: Add department model and CRUD routes
 - `2022-10-19T16:55:01Z` — **Diego Alvarez**: Add login page and auth form validation
 - `2022-10-19T17:02:48Z` — **Diego Alvarez**: chore: Sync .env.example with new auth vars behind feature flag
+- `2022-10-19T17:07:08Z` — **Noah Okonkwo**: chore: Pin pnpm workspace package versions in API gateway
