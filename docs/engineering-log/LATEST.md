@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2400
-- when: 2022-10-19T09:14:47Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 2401
+- when: 2022-10-19T09:25:33Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: feat
-- message: Add Next.js app shell and routing (#3400)
-- checksum: 749f2e46e610b460818d8c2df0020f4d882a8d421f65a3c675531ec1d99a12af
+- kind: chore
+- message: Adjust CI cache keys for node modules for multi-tenant path
+- checksum: ef75458aa083a62a8abddc8cc5b355ee8634c6a5673084a6b5782cdcb91fd70e
