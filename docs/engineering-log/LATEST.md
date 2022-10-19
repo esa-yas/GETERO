@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2408
-- when: 2022-10-19T12:10:39Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 2409
+- when: 2022-10-19T12:20:55Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
 - kind: fix
-- message: fix: Fix password hash comparison timing leak path after incident review
-- checksum: 847e6b6cdca85b85f4a12f45e7e8a359b6dfcc87a8e9fa78d5f791612cbbd361
+- message: Fix unique email constraint across tenants for multi-tenant path
+- checksum: 6a257b59063af23086d8a34991557eea529f0f4c83409146dde9abeae147e6fb
