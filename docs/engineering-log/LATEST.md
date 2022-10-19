@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2429
-- when: 2022-10-19T20:37:21Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 2430
+- when: 2022-10-19T21:38:56Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add auth login happy-path test across packages
-- checksum: 385c42aaf57a74ef360bc7fb864facb34c458132e685ff56aac9872c3e7b38dd
+- kind: fix
+- message: Fix JWT expiry skew between api nodes behind feature flag
+- checksum: a5098f60769d84429a7a8c4c635ec3574babdea16c86f541980b74e82e17a327
