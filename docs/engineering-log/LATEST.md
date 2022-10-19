@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2401
-- when: 2022-10-19T09:25:33Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 2402
+- when: 2022-10-19T09:31:54Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: chore
-- message: Adjust CI cache keys for node modules for multi-tenant path
-- checksum: ef75458aa083a62a8abddc8cc5b355ee8634c6a5673084a6b5782cdcb91fd70e
+- kind: feat
+- message: Add monorepo workspace bootstrap with better error codes
+- checksum: d4c90b69e7ac84058543e4c1a35a60264d6e3a1315a199e560489e5d9c8e5130
