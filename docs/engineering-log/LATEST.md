@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2425
-- when: 2022-10-19T17:37:12Z
+- commit_index: 2426
+- when: 2022-10-19T20:04:44Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add Next.js app shell and routing
-- checksum: 3c6223f8a61142bbf5054501f236064b1bd6dfafa6ad452d56da3d492400da33
+- kind: refactor
+- message: Restructure packages shared types layout for multi-tenant path
+- checksum: b90114f989e44637099e7217283d40c14f19494f03c29800eae2bf159927cf6b
