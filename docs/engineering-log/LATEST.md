@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2411
-- when: 2022-10-19T12:43:22Z
+- commit_index: 2412
+- when: 2022-10-19T12:44:29Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix password hash comparison timing leak path after incident review
-- checksum: b737d37295b7ab8dfdbceff7c82af903c4f4326b9133518a3da0e7560716cacf
+- kind: feat
+- message: feat: Add role and permission seed data in API gateway
+- checksum: 5361ac7c7afc3ff74c8d2cc5932874e3947ac590b3a438b7102b6ee47089ed74
