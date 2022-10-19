@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2394
-- when: 2022-10-19T01:06:18Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 2395
+- when: 2022-10-19T01:16:28Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Extract pagination utility for list endpoints
-- checksum: f198ee5d9232d2fbc4de08cd0450152e727fc68d653c5421b0ee50115cdbd3f9
+- kind: perf
+- message: perf: Cache permission sets in request context with better error codes
+- checksum: b9d717f01aff69c054c744085ad5caf76f58677c1792bc59cf9d3c811a931849
