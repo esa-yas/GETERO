@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2426 / 37897
+Progress: 2427 / 37897
 
-- `2022-10-18T18:12:23Z` — **Theo Martin**: Add rate limiting to auth endpoints
 - `2022-10-18T18:30:56Z` — **Kai Nakamura**: feat: Add audit log table and write helper with better error codes
 - `2022-10-18T20:21:37Z` — **Noah Okonkwo**: refactor: Refactor error response envelope format for multi-tenant path
 - `2022-10-18T20:48:28Z` — **Hannah Lind**: chore: Add prettier and editorconfig defaults
@@ -44,3 +43,4 @@ Progress: 2426 / 37897
 - `2022-10-19T17:07:08Z` — **Noah Okonkwo**: chore: Pin pnpm workspace package versions in API gateway
 - `2022-10-19T17:37:12Z` — **Theo Martin**: feat: Add Next.js app shell and routing
 - `2022-10-19T20:04:44Z` — **Theo Martin**: Restructure packages shared types layout for multi-tenant path
+- `2022-10-19T20:13:19Z` — **Sofia Park**: Fix unique email constraint across tenants for multi-tenant path

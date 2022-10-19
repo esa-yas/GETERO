@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2426
-- when: 2022-10-19T20:04:44Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 2427
+- when: 2022-10-19T20:13:19Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: refactor
-- message: Restructure packages shared types layout for multi-tenant path
-- checksum: b90114f989e44637099e7217283d40c14f19494f03c29800eae2bf159927cf6b
+- kind: fix
+- message: Fix unique email constraint across tenants for multi-tenant path
+- checksum: 97d9e73e2a8eeb9b41067d37e95fe85a36239a0f8e2a0714e24b6346be44377b
