@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2427
-- when: 2022-10-19T20:13:19Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 2428
+- when: 2022-10-19T20:34:41Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix unique email constraint across tenants for multi-tenant path
-- checksum: 97d9e73e2a8eeb9b41067d37e95fe85a36239a0f8e2a0714e24b6346be44377b
+- kind: chore
+- message: chore: Upgrade TypeScript toolchain after incident review
+- checksum: c990beed684e5f60762c46ebf6aae930eaadb55eed3625e1d020cf7fa55fb19a
