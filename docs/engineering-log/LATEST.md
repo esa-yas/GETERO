@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2432
-- when: 2022-10-19T22:52:38Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 2433
+- when: 2022-10-19T23:27:46Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add integration test for health endpoints
-- checksum: 036d3c82b7da9a9740daaa75f7bfaaf7620d290dbb655600baf0dd38a76e8890
+- kind: fix
+- message: Fix JWT expiry skew between api nodes across packages
+- checksum: a3a154262b5875f6b2e208c73f2482caa073c2a2d0d321a4259c28684a06799e
