@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2410
-- when: 2022-10-19T12:41:12Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 2411
+- when: 2022-10-19T12:43:22Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: feat
-- message: Add organization create/list API for multi-tenant path
-- checksum: cbd60876f2cff32c1315a7498f5e4aea1eb2a8d05b05867cf23f119a6dbcbc86
+- kind: fix
+- message: fix: Fix password hash comparison timing leak path after incident review
+- checksum: b737d37295b7ab8dfdbceff7c82af903c4f4326b9133518a3da0e7560716cacf
