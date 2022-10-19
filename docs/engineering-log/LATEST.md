@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2395
-- when: 2022-10-19T01:16:28Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 2396
+- when: 2022-10-19T02:36:43Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Cache permission sets in request context with better error codes
-- checksum: b9d717f01aff69c054c744085ad5caf76f58677c1792bc59cf9d3c811a931849
+- kind: security
+- message: Rotate default JWT secrets in examples only
+- checksum: 499abb19b03de8b334d592f5008dff57329aee22d1dfc4845f09d53f5b18a223
