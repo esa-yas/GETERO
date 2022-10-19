@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2409
-- when: 2022-10-19T12:20:55Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 2410
+- when: 2022-10-19T12:41:12Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix unique email constraint across tenants for multi-tenant path
-- checksum: 6a257b59063af23086d8a34991557eea529f0f4c83409146dde9abeae147e6fb
+- kind: feat
+- message: Add organization create/list API for multi-tenant path
+- checksum: cbd60876f2cff32c1315a7498f5e4aea1eb2a8d05b05867cf23f119a6dbcbc86
