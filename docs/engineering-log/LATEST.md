@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2453
-- when: 2022-10-20T16:19:50Z
+- commit_index: 2454
+- when: 2022-10-20T16:40:28Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix invite token expiry timezone bug
-- checksum: 29c6b6187dea05bb2ab77a3a036532b2ad5fb0d478985d22d57ccbaa824a2a4c
+- kind: test
+- message: Add integration test for health endpoints after incident review
+- checksum: 25c4fd8661bf2a7e446c2854d3d355542f720875da90b63485f55bfa21fd6ce1
