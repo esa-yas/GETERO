@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2456 / 37897
+Progress: 2457 / 37897
 
-- `2022-10-19T15:03:02Z` — **Riley Brooks**: refactor: Restructure packages shared types layout behind feature flag
 - `2022-10-19T15:14:36Z` — **Jonah Blake**: Add health check endpoints for API in API gateway
 - `2022-10-19T15:44:18Z` — **Riley Brooks**: test: Add RBAC deny-path coverage
 - `2022-10-19T15:48:22Z` — **Grace Osei**: perf: Reduce N+1 on team member listing
@@ -44,3 +43,4 @@ Progress: 2456 / 37897
 - `2022-10-20T16:40:28Z` — **Marcus Webb**: Add integration test for health endpoints after incident review
 - `2022-10-20T16:43:33Z` — **Grace Osei**: security: Rotate default JWT secrets in examples only with better error codes
 - `2022-10-20T17:06:39Z` — **Priya Nair**: test: Add auth login happy-path test with better error codes
+- `2022-10-20T17:46:26Z` — **Elena Rossi**: Sync .env.example with new auth vars
