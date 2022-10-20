@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2441
-- when: 2022-10-20T09:12:41Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 2442
+- when: 2022-10-20T10:10:22Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: feat
-- message: Add Next.js app shell and routing (#3441)
-- checksum: db5ccf3def7ab546963d9a42749082a6880d9b24d3c60e2665a21233576c57e6
+- kind: docs
+- message: Document architecture decision for monorepo for multi-tenant path
+- checksum: ac67e0ceaf3a59076c1f1f3914a579bfe61dbe5cd664a44d428f47d7bf6eb314
