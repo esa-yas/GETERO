@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2458
-- when: 2022-10-20T18:17:30Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 2459
+- when: 2022-10-20T18:27:47Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix password hash comparison timing leak path
-- checksum: cf6ab03e783c378ea2d3947ea3eb5e84a51807052af03e8bda38f713e24e8082
+- kind: feat
+- message: Add JWT access token issuance behind feature flag
+- checksum: 6e60944a13b3c7c0f0b94023e59f876a813fb8a809aeecb42e146ac6b3473cca
