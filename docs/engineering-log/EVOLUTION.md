@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2460 / 37897
+Progress: 2461 / 37897
 
-- `2022-10-19T16:54:26Z` — **Grace Osei**: feat: Add department model and CRUD routes
 - `2022-10-19T16:55:01Z` — **Diego Alvarez**: Add login page and auth form validation
 - `2022-10-19T17:02:48Z` — **Diego Alvarez**: chore: Sync .env.example with new auth vars behind feature flag
 - `2022-10-19T17:07:08Z` — **Noah Okonkwo**: chore: Pin pnpm workspace package versions in API gateway
@@ -44,3 +43,4 @@ Progress: 2460 / 37897
 - `2022-10-20T18:17:30Z` — **Grace Osei**: fix: Fix password hash comparison timing leak path
 - `2022-10-20T18:27:47Z` — **Leo Petrov**: Add JWT access token issuance behind feature flag
 - `2022-10-20T19:58:26Z` — **Leo Petrov**: refactor: Refactor auth service into modular handlers behind feature flag
+- `2022-10-20T20:57:34Z` — **Riley Brooks**: fix: Fix department soft-delete filtering across packages

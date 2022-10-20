@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2460
-- when: 2022-10-20T19:58:26Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 2461
+- when: 2022-10-20T20:57:34Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor auth service into modular handlers behind feature flag
-- checksum: 5102e038213caf30f3323d1cfed7285fd95e98f81b748c61ca48449479ac807a
+- kind: fix
+- message: fix: Fix department soft-delete filtering across packages
+- checksum: 7aa3998b6052189f1e40f44bd2444d79c8090b05077a70adeffd3a71a45da508
