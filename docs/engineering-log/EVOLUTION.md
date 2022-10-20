@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2448 / 37897
+Progress: 2449 / 37897
 
-- `2022-10-19T12:20:55Z` — **Amira Hassan**: Fix unique email constraint across tenants for multi-tenant path
 - `2022-10-19T12:41:12Z` — **Elena Rossi**: Add organization create/list API for multi-tenant path
 - `2022-10-19T12:43:22Z` — **Marcus Webb**: fix: Fix password hash comparison timing leak path after incident review
 - `2022-10-19T12:44:29Z` — **Marcus Webb**: feat: Add role and permission seed data in API gateway
@@ -44,3 +43,4 @@ Progress: 2448 / 37897
 - `2022-10-20T11:44:08Z` — **Leo Petrov**: Add environment config validation with zod
 - `2022-10-20T11:54:25Z` — **Diego Alvarez**: Add integration test for health endpoints
 - `2022-10-20T12:09:34Z` — **Ava Chen**: docs: Clarify local development bootstrap steps
+- `2022-10-20T12:17:35Z` — **Jonah Blake**: Fix CORS credentials for local web origin
