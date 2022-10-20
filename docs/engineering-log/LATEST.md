@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2445
-- when: 2022-10-20T11:25:26Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 2446
+- when: 2022-10-20T11:44:08Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Pin pnpm workspace package versions
-- checksum: bea2d7359cd21fadf7622eb8a91def54d01b09b47c65ccf74648945cac68f6ca
+- kind: feat
+- message: Add environment config validation with zod
+- checksum: a7dc51f2c85b53346c1b73cd81e6f405ec55cd02e9bed0d465eed848bf9cb900
