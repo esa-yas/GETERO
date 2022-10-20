@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2450 / 37897
+Progress: 2451 / 37897
 
-- `2022-10-19T12:43:22Z` — **Marcus Webb**: fix: Fix password hash comparison timing leak path after incident review
 - `2022-10-19T12:44:29Z` — **Marcus Webb**: feat: Add role and permission seed data in API gateway
 - `2022-10-19T13:24:01Z` — **Priya Nair**: feat: Add organization create/list API
 - `2022-10-19T13:26:33Z` — **Elena Rossi**: Add organization isolation query tests for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 2450 / 37897
 - `2022-10-20T12:09:34Z` — **Ava Chen**: docs: Clarify local development bootstrap steps
 - `2022-10-20T12:17:35Z` — **Jonah Blake**: Fix CORS credentials for local web origin
 - `2022-10-20T12:44:20Z` — **Sofia Park**: Upgrade TypeScript toolchain
+- `2022-10-20T13:46:06Z` — **Sofia Park**: Sync .env.example with new auth vars in API gateway
