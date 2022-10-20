@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2446
-- when: 2022-10-20T11:44:08Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 2447
+- when: 2022-10-20T11:54:25Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: feat
-- message: Add environment config validation with zod
-- checksum: a7dc51f2c85b53346c1b73cd81e6f405ec55cd02e9bed0d465eed848bf9cb900
+- kind: test
+- message: Add integration test for health endpoints
+- checksum: 3b5a3de70988332c5442f0a54e07c3b2e2bdaf629116130a04a8ae8ba8b1c1b8
