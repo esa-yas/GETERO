@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2447
-- when: 2022-10-20T11:54:25Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 2448
+- when: 2022-10-20T12:09:34Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: test
-- message: Add integration test for health endpoints
-- checksum: 3b5a3de70988332c5442f0a54e07c3b2e2bdaf629116130a04a8ae8ba8b1c1b8
+- kind: docs
+- message: docs: Clarify local development bootstrap steps
+- checksum: 91f5827086de5275532044fbefecb94f569116e1406b2283a3b2cc21a9cc58a8
