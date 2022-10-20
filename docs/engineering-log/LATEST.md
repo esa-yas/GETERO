@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2436
-- when: 2022-10-20T06:16:39Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 2437
+- when: 2022-10-20T07:38:25Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: feat
-- message: Add JWT access token issuance behind feature flag
-- checksum: 135a5c2d7615ab92ce1fc068b376fa47a2f31295c53af5aae83a31b7ad0ec277
+- kind: perf
+- message: perf: Optimize organization membership lookup
+- checksum: 09e4fc462313f3b1ff31fe78587626186904569826cfe85d0bd96b14de0d9429
