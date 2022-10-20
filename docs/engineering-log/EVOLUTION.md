@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2437 / 37897
+Progress: 2438 / 37897
 
-- `2022-10-19T06:24:32Z` — **Kai Nakamura**: Fix unique email constraint across tenants behind feature flag
 - `2022-10-19T08:04:51Z` — **Sofia Park**: test: Add integration test for health endpoints after incident review
 - `2022-10-19T09:14:47Z` — **Ava Chen**: Add Next.js app shell and routing (#3400)
 - `2022-10-19T09:25:33Z` — **Elena Rossi**: Adjust CI cache keys for node modules for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 2437 / 37897
 - `2022-10-20T05:15:33Z` — **Amira Hassan**: feat: Add activity tracking event emitter
 - `2022-10-20T06:16:39Z` — **Theo Martin**: Add JWT access token issuance behind feature flag
 - `2022-10-20T07:38:25Z` — **Grace Osei**: perf: Optimize organization membership lookup
+- `2022-10-20T08:04:00Z` — **Grace Osei**: fix: Fix department soft-delete filtering
