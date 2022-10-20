@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2442 / 37897
+Progress: 2443 / 37897
 
-- `2022-10-19T09:43:05Z` — **Noah Okonkwo**: feat: Add health check endpoints for API across packages
 - `2022-10-19T09:50:59Z` — **Ava Chen**: refactor: Refactor tenant middleware shared helper across packages
 - `2022-10-19T10:46:16Z` — **Diego Alvarez**: perf: Optimize organization membership lookup
 - `2022-10-19T10:46:22Z` — **Grace Osei**: feat: Add health check endpoints for API
@@ -44,3 +43,4 @@ Progress: 2442 / 37897
 - `2022-10-20T09:00:59Z` — **Priya Nair**: Fix CORS credentials for local web origin with better error codes
 - `2022-10-20T09:12:41Z` — **Priya Nair**: Add Next.js app shell and routing (#3441)
 - `2022-10-20T10:10:22Z` — **Elena Rossi**: Document architecture decision for monorepo for multi-tenant path
+- `2022-10-20T10:47:53Z` — **Amira Hassan**: fix: Fix CORS credentials for local web origin in API gateway
