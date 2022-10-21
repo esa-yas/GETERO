@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2480 / 37897
+Progress: 2481 / 37897
 
-- `2022-10-20T09:12:41Z` — **Priya Nair**: Add Next.js app shell and routing (#3441)
 - `2022-10-20T10:10:22Z` — **Elena Rossi**: Document architecture decision for monorepo for multi-tenant path
 - `2022-10-20T10:47:53Z` — **Amira Hassan**: fix: Fix CORS credentials for local web origin in API gateway
 - `2022-10-20T10:53:18Z` — **Elena Rossi**: Add organization isolation query tests
@@ -44,3 +43,4 @@ Progress: 2480 / 37897
 - `2022-10-21T11:49:33Z` — **Theo Martin**: Restructure packages shared types layout for multi-tenant path
 - `2022-10-21T12:30:55Z` — **Hannah Lind**: fix: Fix department soft-delete filtering across packages
 - `2022-10-21T12:32:12Z` — **Marcus Webb**: refactor: Extract pagination utility for list endpoints
+- `2022-10-21T12:57:02Z` — **Amira Hassan**: fix: Fix invite token expiry timezone bug across packages

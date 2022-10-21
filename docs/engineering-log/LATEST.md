@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2480
-- when: 2022-10-21T12:32:12Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 2481
+- when: 2022-10-21T12:57:02Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Extract pagination utility for list endpoints
-- checksum: 31f31982f1867792092a47cfec2d89b2e0b66938d47af2da2e3ce96b2f9f4956
+- kind: fix
+- message: fix: Fix invite token expiry timezone bug across packages
+- checksum: e61e4aaa145c67c8e58d649e6ab9780c4b63a1ecedefd3487015ed7a905eecdd
