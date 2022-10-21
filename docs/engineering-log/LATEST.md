@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2472
-- when: 2022-10-21T09:37:47Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 2473
+- when: 2022-10-21T10:04:21Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Document multi-tenancy isolation rules for multi-tenant path
-- checksum: 8d2869ab1f917d45cbc05b884cb522acf2d421fe1064ef2d32649072e3fa51c5
+- kind: feat
+- message: feat: Add monorepo workspace bootstrap with better error codes
+- checksum: 7cab36a76f0554b13b982c0c70934f7b7ad90bb69e01795190ce4ed751f16cf3
