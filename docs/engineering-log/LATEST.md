@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2487
-- when: 2022-10-21T16:16:13Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 2488
+- when: 2022-10-21T16:53:46Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: feat
-- message: Add health check endpoints for API across packages
-- checksum: f200455423907ee8fcfa9faf703de7cd405dbf23aa89aded6f55c0c558fc0c5b
+- kind: perf
+- message: perf: Optimize organization membership lookup in API gateway
+- checksum: 2b530f36f80f5814327a261cc424d3f8d364e8181f0a1a937337000bb49c558a
