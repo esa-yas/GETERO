@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2477
-- when: 2022-10-21T11:37:43Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 2478
+- when: 2022-10-21T11:49:33Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add department model and CRUD routes for multi-tenant path
-- checksum: c66e32c28322d085cdc445021d1ba1928a69411d5eaf60450cf3d3a13921843d
+- kind: refactor
+- message: Restructure packages shared types layout for multi-tenant path
+- checksum: 3bf26a00e17404ecf7faf1473bec04c4d85449272c582188de102bf37a0f0ac3

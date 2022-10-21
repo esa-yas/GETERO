@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2477 / 37897
+Progress: 2478 / 37897
 
-- `2022-10-20T08:04:00Z` — **Grace Osei**: fix: Fix department soft-delete filtering
 - `2022-10-20T08:44:59Z` — **Jonah Blake**: perf: Reduce N+1 on team member listing
 - `2022-10-20T09:00:59Z` — **Priya Nair**: Fix CORS credentials for local web origin with better error codes
 - `2022-10-20T09:12:41Z` — **Priya Nair**: Add Next.js app shell and routing (#3441)
@@ -44,3 +43,4 @@ Progress: 2477 / 37897
 - `2022-10-21T10:28:54Z` — **Riley Brooks**: Add environment config validation with zod
 - `2022-10-21T10:58:16Z` — **Elena Rossi**: Refactor tenant middleware shared helper
 - `2022-10-21T11:37:43Z` — **Amira Hassan**: feat: Add department model and CRUD routes for multi-tenant path
+- `2022-10-21T11:49:33Z` — **Theo Martin**: Restructure packages shared types layout for multi-tenant path
