@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2478
-- when: 2022-10-21T11:49:33Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 2479
+- when: 2022-10-21T12:30:55Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: refactor
-- message: Restructure packages shared types layout for multi-tenant path
-- checksum: 3bf26a00e17404ecf7faf1473bec04c4d85449272c582188de102bf37a0f0ac3
+- kind: fix
+- message: fix: Fix department soft-delete filtering across packages
+- checksum: cf6a352a56c9fc2af012f1fe5f23a6ef0dfe62231827f7ae6599e03b070e1f16

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2478 / 37897
+Progress: 2479 / 37897
 
-- `2022-10-20T08:44:59Z` — **Jonah Blake**: perf: Reduce N+1 on team member listing
 - `2022-10-20T09:00:59Z` — **Priya Nair**: Fix CORS credentials for local web origin with better error codes
 - `2022-10-20T09:12:41Z` — **Priya Nair**: Add Next.js app shell and routing (#3441)
 - `2022-10-20T10:10:22Z` — **Elena Rossi**: Document architecture decision for monorepo for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 2478 / 37897
 - `2022-10-21T10:58:16Z` — **Elena Rossi**: Refactor tenant middleware shared helper
 - `2022-10-21T11:37:43Z` — **Amira Hassan**: feat: Add department model and CRUD routes for multi-tenant path
 - `2022-10-21T11:49:33Z` — **Theo Martin**: Restructure packages shared types layout for multi-tenant path
+- `2022-10-21T12:30:55Z` — **Hannah Lind**: fix: Fix department soft-delete filtering across packages
