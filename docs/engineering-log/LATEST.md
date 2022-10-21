@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2481
-- when: 2022-10-21T12:57:02Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 2482
+- when: 2022-10-21T13:32:17Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix invite token expiry timezone bug across packages
-- checksum: e61e4aaa145c67c8e58d649e6ab9780c4b63a1ecedefd3487015ed7a905eecdd
+- kind: security
+- message: security: Add rate limiting to auth endpoints
+- checksum: d10af79900f93218768e91a2dcef4f300b350bf21eef1b1cd672d93dff5efcff
