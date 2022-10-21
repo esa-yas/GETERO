@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2482
-- when: 2022-10-21T13:32:17Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 2483
+- when: 2022-10-21T13:53:57Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: security
-- message: security: Add rate limiting to auth endpoints
-- checksum: d10af79900f93218768e91a2dcef4f300b350bf21eef1b1cd672d93dff5efcff
+- kind: fix
+- message: Fix JWT expiry skew between api nodes
+- checksum: 03a264c3d27348d0a47914a2f4cc9dc5008b7fe01925d98cdcf1bb3874396821

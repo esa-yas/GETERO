@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2482 / 37897
+Progress: 2483 / 37897
 
-- `2022-10-20T10:47:53Z` — **Amira Hassan**: fix: Fix CORS credentials for local web origin in API gateway
 - `2022-10-20T10:53:18Z` — **Elena Rossi**: Add organization isolation query tests
 - `2022-10-20T11:25:26Z` — **Priya Nair**: chore: Pin pnpm workspace package versions
 - `2022-10-20T11:44:08Z` — **Leo Petrov**: Add environment config validation with zod
@@ -44,3 +43,4 @@ Progress: 2482 / 37897
 - `2022-10-21T12:32:12Z` — **Marcus Webb**: refactor: Extract pagination utility for list endpoints
 - `2022-10-21T12:57:02Z` — **Amira Hassan**: fix: Fix invite token expiry timezone bug across packages
 - `2022-10-21T13:32:17Z` — **Sofia Park**: security: Add rate limiting to auth endpoints
+- `2022-10-21T13:53:57Z` — **Theo Martin**: Fix JWT expiry skew between api nodes
