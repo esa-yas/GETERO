@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2465
-- when: 2022-10-21T04:21:17Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 2466
+- when: 2022-10-21T06:05:03Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add JWT access token issuance after incident review
-- checksum: 1205c4a62406f52a3e21bc53f0a4576f3694e40bafe9798227bf75f4904df6c3
+- kind: chore
+- message: Add prettier and editorconfig defaults across packages
+- checksum: f8610a97d1b83a8388fb93fb714f39ad9bb06762f81316602905f85eb019d048
