@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2462 / 37897
+Progress: 2463 / 37897
 
-- `2022-10-19T17:02:48Z` — **Diego Alvarez**: chore: Sync .env.example with new auth vars behind feature flag
 - `2022-10-19T17:07:08Z` — **Noah Okonkwo**: chore: Pin pnpm workspace package versions in API gateway
 - `2022-10-19T17:37:12Z` — **Theo Martin**: feat: Add Next.js app shell and routing
 - `2022-10-19T20:04:44Z` — **Theo Martin**: Restructure packages shared types layout for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 2462 / 37897
 - `2022-10-20T19:58:26Z` — **Leo Petrov**: refactor: Refactor auth service into modular handlers behind feature flag
 - `2022-10-20T20:57:34Z` — **Riley Brooks**: fix: Fix department soft-delete filtering across packages
 - `2022-10-20T21:10:58Z` — **Kai Nakamura**: feat: Add initial Prisma schema for organizations behind feature flag
+- `2022-10-21T00:00:39Z` — **Ava Chen**: fix: Fix CORS credentials for local web origin

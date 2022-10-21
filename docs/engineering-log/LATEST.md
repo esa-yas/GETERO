@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2462
-- when: 2022-10-20T21:10:58Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 2463
+- when: 2022-10-21T00:00:39Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add initial Prisma schema for organizations behind feature flag
-- checksum: f0e2dfae10c2c448b2e51e9f9fb2a65b8c71f47789a2503f5e56b4371bc670b2
+- kind: fix
+- message: fix: Fix CORS credentials for local web origin
+- checksum: 14380926b08ba897eefbd592558c492c98a0d124c95ca412e504a37120676151
