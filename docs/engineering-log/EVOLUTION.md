@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2488 / 37897
+Progress: 2489 / 37897
 
-- `2022-10-20T12:17:35Z` — **Jonah Blake**: Fix CORS credentials for local web origin
 - `2022-10-20T12:44:20Z` — **Sofia Park**: Upgrade TypeScript toolchain
 - `2022-10-20T13:46:06Z` — **Sofia Park**: Sync .env.example with new auth vars in API gateway
 - `2022-10-20T14:40:21Z` — **Kai Nakamura**: Add auth login happy-path test after incident review
@@ -44,3 +43,4 @@ Progress: 2488 / 37897
 - `2022-10-21T15:56:52Z` — **Noah Okonkwo**: refactor: Refactor auth service into modular handlers
 - `2022-10-21T16:16:13Z` — **Noah Okonkwo**: Add health check endpoints for API across packages
 - `2022-10-21T16:53:46Z` — **Elena Rossi**: perf: Optimize organization membership lookup in API gateway
+- `2022-10-21T18:49:58Z` — **Grace Osei**: feat: Add tenant context resolver from JWT claims across packages

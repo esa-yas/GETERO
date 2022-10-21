@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2488
-- when: 2022-10-21T16:53:46Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 2489
+- when: 2022-10-21T18:49:58Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Optimize organization membership lookup in API gateway
-- checksum: 2b530f36f80f5814327a261cc424d3f8d364e8181f0a1a937337000bb49c558a
+- kind: feat
+- message: feat: Add tenant context resolver from JWT claims across packages
+- checksum: 7d4c75e1caed56cef41c6170db2babe382cf0be2ed1c144a7d99280321ab64df
