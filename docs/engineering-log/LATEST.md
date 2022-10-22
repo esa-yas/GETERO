@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2498
-- when: 2022-10-22T12:36:04Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 2499
+- when: 2022-10-22T13:00:10Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Reduce N+1 on team member listing
-- checksum: abb18f75371375c52f76a94ea4c32cca09eb03d13d00041c95c0566dba379575
+- kind: feat
+- message: feat: Add team membership association table for multi-tenant path
+- checksum: 29552dce7d661b86364420ed4743515635e87d7f2dd03b051578b976935c5bec
