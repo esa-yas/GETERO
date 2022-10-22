@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2494
-- when: 2022-10-22T05:28:42Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 2495
+- when: 2022-10-22T08:18:38Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: chore
-- message: Pin pnpm workspace package versions (#3494)
-- checksum: 4effb607c9e1d7091604c5d0ed82c46997127ee438d6ddd955f3d4d25dd75416
+- kind: security
+- message: security: Sanitize error messages in production mode across packages
+- checksum: bd40d52da5971df5a52f2ed3d43a42997017aa49d5d71c61bf1d8839f7823006
