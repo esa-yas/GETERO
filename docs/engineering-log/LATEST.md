@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2497
-- when: 2022-10-22T12:11:21Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 2498
+- when: 2022-10-22T12:36:04Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix missing index on audit_logs.created_at
-- checksum: 8b664e13563679eb97704eb4408c23409ac3111607ee47801b1ac850c6d42918
+- kind: perf
+- message: perf: Reduce N+1 on team member listing
+- checksum: abb18f75371375c52f76a94ea4c32cca09eb03d13d00041c95c0566dba379575

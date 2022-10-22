@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2497 / 37897
+Progress: 2498 / 37897
 
-- `2022-10-20T18:17:30Z` — **Grace Osei**: fix: Fix password hash comparison timing leak path
 - `2022-10-20T18:27:47Z` — **Leo Petrov**: Add JWT access token issuance behind feature flag
 - `2022-10-20T19:58:26Z` — **Leo Petrov**: refactor: Refactor auth service into modular handlers behind feature flag
 - `2022-10-20T20:57:34Z` — **Riley Brooks**: fix: Fix department soft-delete filtering across packages
@@ -44,3 +43,4 @@ Progress: 2497 / 37897
 - `2022-10-22T08:18:38Z` — **Hannah Lind**: security: Sanitize error messages in production mode across packages
 - `2022-10-22T08:45:50Z` — **Theo Martin**: feat: Add JWT access token issuance in API gateway
 - `2022-10-22T12:11:21Z` — **Theo Martin**: Fix missing index on audit_logs.created_at
+- `2022-10-22T12:36:04Z` — **Jonah Blake**: perf: Reduce N+1 on team member listing
