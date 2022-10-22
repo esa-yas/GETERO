@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2500
-- when: 2022-10-22T14:11:37Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 2501
+- when: 2022-10-22T14:40:55Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add user authentication registration endpoint
-- checksum: b5afb5ec8e264bb9fe7ccd21e41519d4314e38f9819d59e83d452c8a9a8cc4c2
+- kind: fix
+- message: fix: Fix JWT expiry skew between api nodes
+- checksum: 515da2ef5a8fa5a382cab82ccd189d3c3f5686f9ec312f6edac288d3a8b9a2aa
