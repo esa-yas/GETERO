@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2499
-- when: 2022-10-22T13:00:10Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 2500
+- when: 2022-10-22T14:11:37Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add team membership association table for multi-tenant path
-- checksum: 29552dce7d661b86364420ed4743515635e87d7f2dd03b051578b976935c5bec
+- message: feat: Add user authentication registration endpoint
+- checksum: b5afb5ec8e264bb9fe7ccd21e41519d4314e38f9819d59e83d452c8a9a8cc4c2
