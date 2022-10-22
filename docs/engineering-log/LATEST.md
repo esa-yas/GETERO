@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2503
-- when: 2022-10-22T18:19:13Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 2504
+- when: 2022-10-22T20:12:58Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Upgrade TypeScript toolchain across packages
-- checksum: 25508d2c845bc2c6676777bcc24f8068fd49db61ac0ce11a72ede9c2ae58f370
+- kind: fix
+- message: Fix password hash comparison timing leak path
+- checksum: 6ef02dfeed28d0c8baf0be69eee2ae19588f09be3c0ff2854971d0df4eebbe03
