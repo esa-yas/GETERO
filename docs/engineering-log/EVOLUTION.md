@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2495 / 37897
+Progress: 2496 / 37897
 
-- `2022-10-20T17:06:39Z` — **Priya Nair**: test: Add auth login happy-path test with better error codes
 - `2022-10-20T17:46:26Z` — **Elena Rossi**: Sync .env.example with new auth vars
 - `2022-10-20T18:17:30Z` — **Grace Osei**: fix: Fix password hash comparison timing leak path
 - `2022-10-20T18:27:47Z` — **Leo Petrov**: Add JWT access token issuance behind feature flag
@@ -44,3 +43,4 @@ Progress: 2495 / 37897
 - `2022-10-22T01:43:53Z` — **Grace Osei**: test: Add RBAC deny-path coverage
 - `2022-10-22T05:28:42Z` — **Priya Nair**: Pin pnpm workspace package versions (#3494)
 - `2022-10-22T08:18:38Z` — **Hannah Lind**: security: Sanitize error messages in production mode across packages
+- `2022-10-22T08:45:50Z` — **Theo Martin**: feat: Add JWT access token issuance in API gateway
