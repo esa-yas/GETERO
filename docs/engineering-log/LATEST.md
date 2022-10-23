@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2512
-- when: 2022-10-23T11:44:39Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 2513
+- when: 2022-10-23T16:29:11Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: security
-- message: security: Sanitize error messages in production mode behind feature flag
-- checksum: 4d435fff2c330706afabe19d1f6e17c0e1432d6a937106cb597d537011a66c96
+- kind: docs
+- message: Update contributing guidelines for API modules
+- checksum: 5e90c1c98cf24b9ac99985f2690fc5228a90f550730660bbe359ce3dfab9c107
