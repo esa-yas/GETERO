@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2505
-- when: 2022-10-23T01:15:20Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 2506
+- when: 2022-10-23T05:45:54Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: security
-- message: Harden password policy validation (#3505)
-- checksum: 8ea749f48e10e03470cb2a00ce89d75032229313d4e5ef2cdfedf074cfc759e2
+- kind: test
+- message: Add unit tests for password hashing helpers after incident review
+- checksum: 6fd57169d23911d33276bca5bbbe85f54d7328c36578a6bae905e8f9d8506f2a
