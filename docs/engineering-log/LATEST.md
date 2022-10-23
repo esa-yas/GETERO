@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2514
-- when: 2022-10-23T16:46:03Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 2515
+- when: 2022-10-23T17:50:55Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Sync .env.example with new auth vars for multi-tenant path
-- checksum: 05d1e90ef6e18167ccdd391bb9b4cb56aa9344f9e848e8c2926a9d0803041fa5
+- kind: perf
+- message: perf: Cache permission sets in request context with better error codes
+- checksum: 215adad63cd55a253c9a186d1e1b5a7895cb09d3e622d990f0c71648c35eb4f8
