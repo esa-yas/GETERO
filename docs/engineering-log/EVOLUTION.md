@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2513 / 37897
+Progress: 2514 / 37897
 
-- `2022-10-21T10:24:04Z` — **Grace Osei**: Fix unique email constraint across tenants
 - `2022-10-21T10:28:54Z` — **Riley Brooks**: Add environment config validation with zod
 - `2022-10-21T10:58:16Z` — **Elena Rossi**: Refactor tenant middleware shared helper
 - `2022-10-21T11:37:43Z` — **Amira Hassan**: feat: Add department model and CRUD routes for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 2513 / 37897
 - `2022-10-23T11:01:22Z` — **Amira Hassan**: docs: Clarify local development bootstrap steps
 - `2022-10-23T11:44:39Z` — **Hannah Lind**: security: Sanitize error messages in production mode behind feature flag
 - `2022-10-23T16:29:11Z` — **Ava Chen**: Update contributing guidelines for API modules
+- `2022-10-23T16:46:03Z` — **Ava Chen**: chore: Sync .env.example with new auth vars for multi-tenant path
