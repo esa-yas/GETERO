@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2511 / 37897
+Progress: 2512 / 37897
 
-- `2022-10-21T09:37:47Z` — **Amira Hassan**: docs: Document multi-tenancy isolation rules for multi-tenant path
 - `2022-10-21T10:04:21Z` — **Hannah Lind**: feat: Add monorepo workspace bootstrap with better error codes
 - `2022-10-21T10:24:04Z` — **Grace Osei**: Fix unique email constraint across tenants
 - `2022-10-21T10:28:54Z` — **Riley Brooks**: Add environment config validation with zod
@@ -44,3 +43,4 @@ Progress: 2511 / 37897
 - `2022-10-23T09:04:39Z` — **Diego Alvarez**: feat: Add login page and auth form validation across packages
 - `2022-10-23T10:16:56Z` — **Hannah Lind**: Add integration test for health endpoints
 - `2022-10-23T11:01:22Z` — **Amira Hassan**: docs: Clarify local development bootstrap steps
+- `2022-10-23T11:44:39Z` — **Hannah Lind**: security: Sanitize error messages in production mode behind feature flag
