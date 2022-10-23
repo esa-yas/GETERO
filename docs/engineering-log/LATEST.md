@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2508
-- when: 2022-10-23T07:39:03Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 2509
+- when: 2022-10-23T09:04:39Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add tenant context resolver from JWT claims (#3508)
-- checksum: eea255fe1f3167076b505fd90201b7f546cac5e3659b24bb35d51f929713f841
+- message: feat: Add login page and auth form validation across packages
+- checksum: eb4986e42d73d582ca72e8badded603f26588eb720917804e070916a76438d80
