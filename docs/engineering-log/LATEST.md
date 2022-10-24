@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2524
-- when: 2022-10-24T08:36:10Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 2525
+- when: 2022-10-24T09:21:24Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: chore
-- message: Add prettier and editorconfig defaults
-- checksum: fd8b36d615ded778e271f42bbccc930b7d63289b745823e688256fd15e7ac100
+- kind: refactor
+- message: refactor: Refactor error response envelope format behind feature flag
+- checksum: 6a0a6908c7f873d0eb72fdcbb613a0515ee04904b1e6868de82b3a6f5e0ac4c6
