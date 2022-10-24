@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2522
-- when: 2022-10-24T07:07:06Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 2523
+- when: 2022-10-24T07:10:43Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Update contributing guidelines for API modules
-- checksum: 27295d00d030b8af51c86a1b5ba8295f193433fd428cd3ffdd348ef15bca27a8
+- kind: feat
+- message: feat: Add OpenAPI swagger plugin registration
+- checksum: 521b068c3b916b2e06504e24a7750175dc3568387d4545c497c02b1768bf9cbd
