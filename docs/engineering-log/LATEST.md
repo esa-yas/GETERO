@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2534
-- when: 2022-10-24T13:23:54Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 2535
+- when: 2022-10-24T14:07:55Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor auth service into modular handlers (#3534)
-- checksum: 900a2b8b9ac30cb0171532398e02ee3d6b81743b7036dd96745fb8732c5ce35b
+- kind: security
+- message: security: Enforce helmet security headers on API after incident review
+- checksum: fae0c0425367304801e97b24f2ec86d73edfcb1fa04ad06863fc939dc1c8738e
