@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2548
-- when: 2022-10-24T19:10:20Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 2549
+- when: 2022-10-24T19:30:07Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: security
-- message: Sanitize error messages in production mode
-- checksum: 4700328282c3741f7e47dc29bf17a4fe02b9c6dd6088cef73ba760ba9dafcc8c
+- kind: chore
+- message: chore: Sync .env.example with new auth vars with better error codes
+- checksum: 7c8c401b7a8a74493a2a2e42c87f335579bd2f147c941a19c6522029de0499d8
