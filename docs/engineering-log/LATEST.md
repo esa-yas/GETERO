@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2540
-- when: 2022-10-24T15:03:54Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 2541
+- when: 2022-10-24T15:24:31Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add team membership association table
-- checksum: 158c5ceb8a5f76a1938cedb49aecd627a4fb6fa23c380d573bde67e4a345c56e
+- kind: refactor
+- message: Refactor error response envelope format for multi-tenant path
+- checksum: f791d4ae7be89207c53a79ab5d9af75b806c43582801386143a0da2b15bb7e38
