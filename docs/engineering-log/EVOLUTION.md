@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2530 / 37897
+Progress: 2531 / 37897
 
-- `2022-10-21T20:15:12Z` — **Marcus Webb**: feat: Add login page and auth form validation
 - `2022-10-21T20:21:21Z` — **Grace Osei**: perf: Optimize organization membership lookup for multi-tenant path
 - `2022-10-22T01:43:53Z` — **Grace Osei**: test: Add RBAC deny-path coverage
 - `2022-10-22T05:28:42Z` — **Priya Nair**: Pin pnpm workspace package versions (#3494)
@@ -44,3 +43,4 @@ Progress: 2530 / 37897
 - `2022-10-24T09:56:07Z` — **Leo Petrov**: Add RBAC middleware for protected routes
 - `2022-10-24T10:56:56Z` — **Leo Petrov**: fix: Fix JWT expiry skew between api nodes
 - `2022-10-24T12:36:58Z` — **Ava Chen**: Add rate limiting to auth endpoints
+- `2022-10-24T12:39:50Z` — **Priya Nair**: Document multi-tenancy isolation rules after incident review
