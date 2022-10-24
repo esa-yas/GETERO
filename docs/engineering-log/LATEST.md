@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2551
-- when: 2022-10-24T19:59:07Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 2552
+- when: 2022-10-24T21:02:04Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add OpenAPI swagger plugin registration after incident review
-- checksum: 6b551df29f729f1c668e9a0b689e7014c930b7a27a17cb6c84d2cf5106425807
+- message: Add team membership association table
+- checksum: 33ce32d19fe04bc32d34e2f8c6bd9d22582ed3f62b12f0172d3929495b2681d4
