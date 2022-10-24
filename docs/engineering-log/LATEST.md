@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2533
-- when: 2022-10-24T13:16:22Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 2534
+- when: 2022-10-24T13:23:54Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Reduce N+1 on team member listing for multi-tenant path
-- checksum: de3156292f82943e310762818a2cda3b1571fc4c24600044ac955a75962030a4
+- kind: refactor
+- message: refactor: Refactor auth service into modular handlers (#3534)
+- checksum: 900a2b8b9ac30cb0171532398e02ee3d6b81743b7036dd96745fb8732c5ce35b
