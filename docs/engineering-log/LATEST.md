@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2532
-- when: 2022-10-24T12:42:31Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 2533
+- when: 2022-10-24T13:16:22Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: docs
-- message: Update contributing guidelines for API modules
-- checksum: eccc19b7aa0a9b698ed17a98c746070cc9356efc01ba56e7600ecd7b0c8a4f18
+- kind: perf
+- message: perf: Reduce N+1 on team member listing for multi-tenant path
+- checksum: de3156292f82943e310762818a2cda3b1571fc4c24600044ac955a75962030a4
