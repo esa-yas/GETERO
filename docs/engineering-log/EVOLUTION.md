@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2521 / 37897
+Progress: 2522 / 37897
 
-- `2022-10-21T13:32:17Z` — **Sofia Park**: security: Add rate limiting to auth endpoints
 - `2022-10-21T13:53:57Z` — **Theo Martin**: Fix JWT expiry skew between api nodes
 - `2022-10-21T15:36:50Z` — **Grace Osei**: Add organization create/list API
 - `2022-10-21T15:55:46Z` — **Theo Martin**: test: Add RBAC deny-path coverage across packages
@@ -44,3 +43,4 @@ Progress: 2521 / 37897
 - `2022-10-24T04:43:35Z` — **Riley Brooks**: Add integration test for health endpoints (#3519)
 - `2022-10-24T05:36:50Z` — **Leo Petrov**: refactor: Restructure packages shared types layout
 - `2022-10-24T06:29:06Z` — **Elena Rossi**: fix: Fix prisma client singleton hot-reload leak
+- `2022-10-24T07:07:06Z` — **Jonah Blake**: docs: Update contributing guidelines for API modules
