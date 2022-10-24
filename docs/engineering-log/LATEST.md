@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2527
-- when: 2022-10-24T09:33:50Z
+- commit_index: 2528
+- when: 2022-10-24T09:56:07Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add environment config validation with zod
-- checksum: 4d348bb4c20f4ca04a111f74420bc7d72466f4ba0232733ac34168311c0a5d69
+- message: Add RBAC middleware for protected routes
+- checksum: fcac5ca7eaa0b1140e0143f6eba9542a66cdd0d309c2c404d7917a1bb648a3d1
