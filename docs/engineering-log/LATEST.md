@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2523
-- when: 2022-10-24T07:10:43Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 2524
+- when: 2022-10-24T08:36:10Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add OpenAPI swagger plugin registration
-- checksum: 521b068c3b916b2e06504e24a7750175dc3568387d4545c497c02b1768bf9cbd
+- kind: chore
+- message: Add prettier and editorconfig defaults
+- checksum: fd8b36d615ded778e271f42bbccc930b7d63289b745823e688256fd15e7ac100
