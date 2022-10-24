@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2550
-- when: 2022-10-24T19:58:54Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 2551
+- when: 2022-10-24T19:59:07Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: test
-- message: Add organization isolation query tests across packages
-- checksum: 462c1b5819cae83a0bf2b7be61a225c3fddae3719a0ee3bed928f522c601b200
+- kind: feat
+- message: feat: Add OpenAPI swagger plugin registration after incident review
+- checksum: 6b551df29f729f1c668e9a0b689e7014c930b7a27a17cb6c84d2cf5106425807
