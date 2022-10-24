@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2515
-- when: 2022-10-23T17:50:55Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 2516
+- when: 2022-10-24T01:35:47Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Cache permission sets in request context with better error codes
-- checksum: 215adad63cd55a253c9a186d1e1b5a7895cb09d3e622d990f0c71648c35eb4f8
+- kind: feat
+- message: Add JWT access token issuance
+- checksum: 0a112bec2ed94f2088a153baec7f7de935ecb1ed48ee459f118f5ca2e0ca85b6
