@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2547
-- when: 2022-10-24T18:17:27Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 2548
+- when: 2022-10-24T19:10:20Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add activity tracking event emitter with better error codes
-- checksum: c64c378f43447859e47ce3bbaca9b177a91834ccbd6c157ca4f8eb10dbc0a170
+- kind: security
+- message: Sanitize error messages in production mode
+- checksum: 4700328282c3741f7e47dc29bf17a4fe02b9c6dd6088cef73ba760ba9dafcc8c
