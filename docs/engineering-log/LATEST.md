@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2516
-- when: 2022-10-24T01:35:47Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 2517
+- when: 2022-10-24T01:41:41Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: feat
-- message: Add JWT access token issuance
-- checksum: 0a112bec2ed94f2088a153baec7f7de935ecb1ed48ee459f118f5ca2e0ca85b6
+- kind: refactor
+- message: Restructure packages shared types layout with better error codes
+- checksum: df5d94c34025279ea52f1c6abc1dbaf58209e584a2d4645460a48731cc9d50b9
