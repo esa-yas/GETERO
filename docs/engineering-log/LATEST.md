@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2537
-- when: 2022-10-24T14:32:26Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 2538
+- when: 2022-10-24T14:39:48Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
 - kind: refactor
-- message: refactor: Extract pagination utility for list endpoints across packages
-- checksum: f2e095461d5a09543d3084858a961c327a6f30ea783fd805340d7f93eaec7c93
+- message: Simplify organization repository queries across packages
+- checksum: c1ba1875bb296f04ca491a3aa0fe82c669def8d19e26f3475eca586906faa8ee
