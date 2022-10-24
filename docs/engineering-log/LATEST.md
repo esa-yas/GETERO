@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2544
-- when: 2022-10-24T16:37:37Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 2545
+- when: 2022-10-24T16:47:17Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: feat
-- message: Add RBAC middleware for protected routes
-- checksum: 9ae3953bca1e6bdc6838267be0a9fdea94a8bf04773a9af90a3be02f128a7e4a
+- kind: chore
+- message: chore: Sync .env.example with new auth vars
+- checksum: 2b62add0d93d7a51fa2bbfcfcce3935d12dfc2e1b2add779a7c9bbebddf121e1
