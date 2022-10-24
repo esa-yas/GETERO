@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2525 / 37897
+Progress: 2526 / 37897
 
-- `2022-10-21T15:56:52Z` — **Noah Okonkwo**: refactor: Refactor auth service into modular handlers
 - `2022-10-21T16:16:13Z` — **Noah Okonkwo**: Add health check endpoints for API across packages
 - `2022-10-21T16:53:46Z` — **Elena Rossi**: perf: Optimize organization membership lookup in API gateway
 - `2022-10-21T18:49:58Z` — **Grace Osei**: feat: Add tenant context resolver from JWT claims across packages
@@ -44,3 +43,4 @@ Progress: 2525 / 37897
 - `2022-10-24T07:10:43Z` — **Amira Hassan**: feat: Add OpenAPI swagger plugin registration
 - `2022-10-24T08:36:10Z` — **Jonah Blake**: Add prettier and editorconfig defaults
 - `2022-10-24T09:21:24Z` — **Marcus Webb**: refactor: Refactor error response envelope format behind feature flag
+- `2022-10-24T09:33:02Z` — **Diego Alvarez**: fix: Fix department soft-delete filtering
