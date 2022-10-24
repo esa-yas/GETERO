@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2520 / 37897
+Progress: 2521 / 37897
 
-- `2022-10-21T12:57:02Z` — **Amira Hassan**: fix: Fix invite token expiry timezone bug across packages
 - `2022-10-21T13:32:17Z` — **Sofia Park**: security: Add rate limiting to auth endpoints
 - `2022-10-21T13:53:57Z` — **Theo Martin**: Fix JWT expiry skew between api nodes
 - `2022-10-21T15:36:50Z` — **Grace Osei**: Add organization create/list API
@@ -44,3 +43,4 @@ Progress: 2520 / 37897
 - `2022-10-24T03:03:55Z` — **Riley Brooks**: Add tenant context resolver from JWT claims across packages
 - `2022-10-24T04:43:35Z` — **Riley Brooks**: Add integration test for health endpoints (#3519)
 - `2022-10-24T05:36:50Z` — **Leo Petrov**: refactor: Restructure packages shared types layout
+- `2022-10-24T06:29:06Z` — **Elena Rossi**: fix: Fix prisma client singleton hot-reload leak

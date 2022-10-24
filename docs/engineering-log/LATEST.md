@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2520
-- when: 2022-10-24T05:36:50Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 2521
+- when: 2022-10-24T06:29:06Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Restructure packages shared types layout
-- checksum: ccd344df367e6ed96c733df588eab24d0ce1cd5d221065823fe9d43e14244854
+- kind: fix
+- message: fix: Fix prisma client singleton hot-reload leak
+- checksum: 139855ef1c04aed3f5533eaeff1677575099e3e918057ac4d3ff3711bb6640f5
