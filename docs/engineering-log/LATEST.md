@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2590
-- when: 2022-10-25T18:56:30Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 2591
+- when: 2022-10-25T20:09:57Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: feat
-- message: Add PostgreSQL docker compose service with better error codes
-- checksum: 0980842a2ea1de992b15d834ff3b0100fc50e23762ccd9483120c69dc20ab9e8
+- kind: chore
+- message: chore: Add prettier and editorconfig defaults
+- checksum: 4d3649b7aef60a08a26effe9f5ba5fd23083bd611bf6d64e976fdd5bf6ae5c99
