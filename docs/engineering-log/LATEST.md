@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2566
-- when: 2022-10-25T10:18:48Z
+- commit_index: 2567
+- when: 2022-10-25T10:37:41Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: security
-- message: security: Rotate default JWT secrets in examples only
-- checksum: 107f58ffa220c351d3c9fe919c0188f78328bf80334204314132c8202288a9eb
+- kind: chore
+- message: chore: Add prettier and editorconfig defaults behind feature flag
+- checksum: 93450ac922d25d7efa85a093ab09c9c7a206003cdc3366ef2e398e53ffea237d
