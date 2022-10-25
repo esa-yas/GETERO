@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2591
-- when: 2022-10-25T20:09:57Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 2592
+- when: 2022-10-25T21:00:47Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Add prettier and editorconfig defaults
-- checksum: 4d3649b7aef60a08a26effe9f5ba5fd23083bd611bf6d64e976fdd5bf6ae5c99
+- kind: fix
+- message: Fix password hash comparison timing leak path
+- checksum: 6467c939f42846ea3f4bd06a260517c35bc44dc6fe9e72efbfd153d340b085fe
