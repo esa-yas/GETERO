@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2585
-- when: 2022-10-25T15:51:10Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 2586
+- when: 2022-10-25T16:08:20Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: security
-- message: Harden password policy validation (#3585)
-- checksum: ccbdbb71730b288f85bf458d5a3b2ae0a48df58c0ea5f08032fdf8bff07318ec
+- kind: test
+- message: Add RBAC deny-path coverage
+- checksum: f0684642e7d0ecb11d3740a2c3960eeef0220f8d2c68dab172bce8ff240a74b7
