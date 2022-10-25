@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2563 / 37897
+Progress: 2564 / 37897
 
-- `2022-10-24T08:36:10Z` — **Jonah Blake**: Add prettier and editorconfig defaults
 - `2022-10-24T09:21:24Z` — **Marcus Webb**: refactor: Refactor error response envelope format behind feature flag
 - `2022-10-24T09:33:02Z` — **Diego Alvarez**: fix: Fix department soft-delete filtering
 - `2022-10-24T09:33:50Z` — **Leo Petrov**: feat: Add environment config validation with zod
@@ -44,3 +43,4 @@ Progress: 2563 / 37897
 - `2022-10-25T08:20:22Z` — **Marcus Webb**: feat: Add RBAC middleware for protected routes
 - `2022-10-25T08:48:13Z` — **Theo Martin**: fix: Fix JWT expiry skew between api nodes (#3562)
 - `2022-10-25T09:33:37Z` — **Theo Martin**: Fix invite token expiry timezone bug behind feature flag
+- `2022-10-25T10:13:50Z` — **Theo Martin**: Add RBAC deny-path coverage
