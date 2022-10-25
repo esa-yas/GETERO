@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2586
-- when: 2022-10-25T16:08:20Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 2587
+- when: 2022-10-25T16:38:36Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: test
-- message: Add RBAC deny-path coverage
-- checksum: f0684642e7d0ecb11d3740a2c3960eeef0220f8d2c68dab172bce8ff240a74b7
+- kind: docs
+- message: docs: Document architecture decision for monorepo behind feature flag
+- checksum: 64c28504a2c3b925a76ec63e4aa554cbc7525b557092238894ce0b372e0c0f03

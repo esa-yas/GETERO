@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2586 / 37897
+Progress: 2587 / 37897
 
-- `2022-10-24T18:17:27Z` — **Theo Martin**: feat: Add activity tracking event emitter with better error codes
 - `2022-10-24T19:10:20Z` — **Elena Rossi**: Sanitize error messages in production mode
 - `2022-10-24T19:30:07Z` — **Leo Petrov**: chore: Sync .env.example with new auth vars with better error codes
 - `2022-10-24T19:58:54Z` — **Hannah Lind**: Add organization isolation query tests across packages
@@ -44,3 +43,4 @@ Progress: 2586 / 37897
 - `2022-10-25T15:43:00Z` — **Theo Martin**: feat: Add environment config validation with zod
 - `2022-10-25T15:51:10Z` — **Kai Nakamura**: Harden password policy validation (#3585)
 - `2022-10-25T16:08:20Z` — **Grace Osei**: Add RBAC deny-path coverage
+- `2022-10-25T16:38:36Z` — **Riley Brooks**: docs: Document architecture decision for monorepo behind feature flag
