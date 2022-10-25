@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2584
-- when: 2022-10-25T15:43:00Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 2585
+- when: 2022-10-25T15:51:10Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add environment config validation with zod
-- checksum: cf73080eb6853258a98563bac6fc37ca4ae8525ad2104a0779c412c237cca40b
+- kind: security
+- message: Harden password policy validation (#3585)
+- checksum: ccbdbb71730b288f85bf458d5a3b2ae0a48df58c0ea5f08032fdf8bff07318ec
