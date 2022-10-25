@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2569
-- when: 2022-10-25T11:25:48Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 2570
+- when: 2022-10-25T11:30:18Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: refactor
-- message: Simplify organization repository queries
-- checksum: 0395589cf71ed4262536f085e80df5af10ec642e25fefbd4f48446494af71078
+- kind: chore
+- message: Pin pnpm workspace package versions
+- checksum: 2a41b44a909d0d772a568282416c07bde3a648c5d1d23062e3fba572eacd1e1d
