@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2560
-- when: 2022-10-25T07:34:37Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 2561
+- when: 2022-10-25T08:20:22Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
 - kind: feat
-- message: Add organization create/list API after incident review
-- checksum: 6ada11b45f1b093e7d267ca97a3ec0e0674377242256b6819609ced89072478b
+- message: feat: Add RBAC middleware for protected routes
+- checksum: 874e7f2e5fad0ad493b0e6eccdd0a0455da4b0a25d48410748d87d3691f13864
