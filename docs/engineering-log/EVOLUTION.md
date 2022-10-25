@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2589 / 37897
+Progress: 2590 / 37897
 
-- `2022-10-24T19:58:54Z` — **Hannah Lind**: Add organization isolation query tests across packages
 - `2022-10-24T19:59:07Z` — **Jonah Blake**: feat: Add OpenAPI swagger plugin registration after incident review
 - `2022-10-24T21:02:04Z` — **Theo Martin**: Add team membership association table
 - `2022-10-24T21:03:26Z` — **Marcus Webb**: Refactor auth service into modular handlers in API gateway
@@ -44,3 +43,4 @@ Progress: 2589 / 37897
 - `2022-10-25T16:38:36Z` — **Riley Brooks**: docs: Document architecture decision for monorepo behind feature flag
 - `2022-10-25T16:47:44Z` — **Riley Brooks**: Add audit log table and write helper after incident review
 - `2022-10-25T16:57:30Z` — **Hannah Lind**: Fix JWT expiry skew between api nodes behind feature flag
+- `2022-10-25T18:56:30Z` — **Sofia Park**: Add PostgreSQL docker compose service with better error codes
