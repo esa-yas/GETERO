@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2565
-- when: 2022-10-25T10:14:39Z
+- commit_index: 2566
+- when: 2022-10-25T10:18:48Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix CORS credentials for local web origin behind feature flag
-- checksum: be8a2aef57e87f061db0784759e19f800b4d60e585260af5e77fc491cae9b492
+- kind: security
+- message: security: Rotate default JWT secrets in examples only
+- checksum: 107f58ffa220c351d3c9fe919c0188f78328bf80334204314132c8202288a9eb
