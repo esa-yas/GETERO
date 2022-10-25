@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2580
-- when: 2022-10-25T15:01:56Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 2581
+- when: 2022-10-25T15:16:58Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: feat
-- message: Add organization create/list API behind feature flag
-- checksum: 1803bc304934cfdc43a6b6c7013447e839aaf9eedcf2a32e2d2d49c8d2a14f30
+- kind: test
+- message: test: Add RBAC deny-path coverage behind feature flag
+- checksum: 0d313ec35450860630108e5af5b505226e7bcc6fa8f769d2f25224a76aa49756
