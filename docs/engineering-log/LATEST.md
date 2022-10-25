@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2573
-- when: 2022-10-25T12:27:34Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 2574
+- when: 2022-10-25T12:44:11Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: chore
-- message: Pin pnpm workspace package versions (#3573)
-- checksum: 3beccecc8aee43e09edec8f36b62d720bd37d5db9a2fb5b7d2e70cc00e180535
+- kind: test
+- message: Add auth login happy-path test in API gateway
+- checksum: fe8ae5844fcc768656f92cdd1e10381bc7e08d38cf5521f0b47f6dcbb99febd1
