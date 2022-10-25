@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2594
-- when: 2022-10-25T22:22:07Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 2595
+- when: 2022-10-25T23:38:25Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Add composite index on users.email after incident review
-- checksum: f70dff39863a727c6b510ad511717aa24e5f7aa9d4c1e362d67d40afe747900f
+- kind: refactor
+- message: refactor: Refactor auth service into modular handlers
+- checksum: a04c360dd977f492ff0afe5ea0dd37f738a174f8de46eddadc4127f67128ea46
