@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2592
-- when: 2022-10-25T21:00:47Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 2593
+- when: 2022-10-25T22:21:07Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix password hash comparison timing leak path
-- checksum: 6467c939f42846ea3f4bd06a260517c35bc44dc6fe9e72efbfd153d340b085fe
+- kind: feat
+- message: feat: Add environment config validation with zod (#3593)
+- checksum: ee777492021b7120686a5cc6a5781c6144b7353993cc6690dd0ada014792c2f9
