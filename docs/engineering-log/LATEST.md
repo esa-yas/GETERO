@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2568
-- when: 2022-10-25T10:53:57Z
+- commit_index: 2569
+- when: 2022-10-25T11:25:48Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add integration test for health endpoints across packages
-- checksum: 6278a48bd6678b48e98f282dc09d5fbf596052ff56683e0a53e5b2c30c9863ec
+- kind: refactor
+- message: Simplify organization repository queries
+- checksum: 0395589cf71ed4262536f085e80df5af10ec642e25fefbd4f48446494af71078
