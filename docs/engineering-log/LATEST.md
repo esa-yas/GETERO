@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2578
-- when: 2022-10-25T13:53:37Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 2579
+- when: 2022-10-25T14:11:43Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: docs
-- message: Document multi-tenancy isolation rules
-- checksum: 4e8e01116a4057ff7af9cbd65479a2f3173869ccb1fcbb6b1003667d9b3fbcfa
+- kind: feat
+- message: feat: Add organization create/list API across packages
+- checksum: 6f32c3bf9924290434d7e81b5f6290f7b2c9b0019ff0e8ba2a201f3b7f73a950
