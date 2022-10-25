@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2593
-- when: 2022-10-25T22:21:07Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 2594
+- when: 2022-10-25T22:22:07Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add environment config validation with zod (#3593)
-- checksum: ee777492021b7120686a5cc6a5781c6144b7353993cc6690dd0ada014792c2f9
+- kind: perf
+- message: perf: Add composite index on users.email after incident review
+- checksum: f70dff39863a727c6b510ad511717aa24e5f7aa9d4c1e362d67d40afe747900f
