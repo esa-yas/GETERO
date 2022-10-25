@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2579
-- when: 2022-10-25T14:11:43Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 2580
+- when: 2022-10-25T15:01:56Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add organization create/list API across packages
-- checksum: 6f32c3bf9924290434d7e81b5f6290f7b2c9b0019ff0e8ba2a201f3b7f73a950
+- message: Add organization create/list API behind feature flag
+- checksum: 1803bc304934cfdc43a6b6c7013447e839aaf9eedcf2a32e2d2d49c8d2a14f30
