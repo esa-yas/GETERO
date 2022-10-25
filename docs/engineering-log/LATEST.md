@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2570
-- when: 2022-10-25T11:30:18Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 2571
+- when: 2022-10-25T12:17:31Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: chore
-- message: Pin pnpm workspace package versions
-- checksum: 2a41b44a909d0d772a568282416c07bde3a648c5d1d23062e3fba572eacd1e1d
+- kind: test
+- message: Add RBAC deny-path coverage (#3571)
+- checksum: 5b68fb2687136528f1c58f0a60409031ea395968184a627c9b011e4e226d05aa
