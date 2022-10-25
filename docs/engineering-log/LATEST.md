@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2583
-- when: 2022-10-25T15:42:46Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 2584
+- when: 2022-10-25T15:43:00Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add OpenAPI swagger plugin registration with better error codes
-- checksum: 890d6f9be62b0ad6d559782cdd17f28e8963748667260a1e9cdd479b7a96a67e
+- message: feat: Add environment config validation with zod
+- checksum: cf73080eb6853258a98563bac6fc37ca4ae8525ad2104a0779c412c237cca40b
