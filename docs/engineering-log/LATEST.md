@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2614
-- when: 2022-10-26T17:27:28Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 2615
+- when: 2022-10-26T18:21:10Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: test
-- message: Add RBAC deny-path coverage across packages
-- checksum: 82b77452a595aca656079575fecd75b5136dd20fcc05a22a8ab33ec4b94b1a22
+- kind: fix
+- message: fix: Fix session refresh race on concurrent tabs behind feature flag
+- checksum: e12ea9b8c5fb8ad7c04c33c5f1dbc3d50729ee42ca14086d7593c49418fae640
