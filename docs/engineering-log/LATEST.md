@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2601
-- when: 2022-10-26T06:58:05Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 2602
+- when: 2022-10-26T08:02:32Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Add composite index on users.email in API gateway
-- checksum: e3da959aeb5ed11341f09b12461d5c4e9d69f5cb0b5d83c3c96648f39672e545
+- kind: chore
+- message: chore: Pin pnpm workspace package versions behind feature flag
+- checksum: 278854d6e52c0857236979917bd8981821b9542d0e5f0b5bf631ec6b5a51a7a4
