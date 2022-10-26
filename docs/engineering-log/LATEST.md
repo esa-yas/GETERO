@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2621
-- when: 2022-10-26T21:27:46Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 2622
+- when: 2022-10-26T22:53:02Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: security
-- message: Harden password policy validation
-- checksum: fe7a8f66c6164fcd5838f43955ce2891db8b48435d05a0f72d0e1431a3baa43e
+- kind: refactor
+- message: Restructure packages shared types layout across packages
+- checksum: 0d66bb690fe821bd6ddee5fabed234975814ab0c2f5eec3c9d07b7a2f20b3c9d
