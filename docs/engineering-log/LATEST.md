@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2612
-- when: 2022-10-26T16:45:17Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 2613
+- when: 2022-10-26T17:08:24Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: chore
-- message: Add prettier and editorconfig defaults
-- checksum: d5ec2cc336998ec3ff580257d34487ab10bdef4b566c629d3f9adafd0fc2fadf
+- kind: test
+- message: test: Add integration test for health endpoints in API gateway
+- checksum: 66c6aed020b2634c9618c8918586a2f1016e9932497411516a58dd336c7139c2
