@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2598
-- when: 2022-10-26T02:45:58Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 2599
+- when: 2022-10-26T03:55:33Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
 - kind: refactor
-- message: Refactor tenant middleware shared helper after incident review
-- checksum: e1b524e0a21a06bf8844d1965d420affd91c18d7342318a8340beadf303dad38
+- message: refactor: Refactor error response envelope format (#3599)
+- checksum: 53701226af923e6914a596604e1288d921ed42b58b7cd5c1b8fb779053f4277d

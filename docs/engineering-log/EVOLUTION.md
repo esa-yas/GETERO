@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2598 / 37897
+Progress: 2599 / 37897
 
-- `2022-10-25T06:59:06Z` — **Marcus Webb**: test: Add unit tests for password hashing helpers behind feature flag
 - `2022-10-25T07:34:37Z` — **Elena Rossi**: Add organization create/list API after incident review
 - `2022-10-25T08:20:22Z` — **Marcus Webb**: feat: Add RBAC middleware for protected routes
 - `2022-10-25T08:48:13Z` — **Theo Martin**: fix: Fix JWT expiry skew between api nodes (#3562)
@@ -44,3 +43,4 @@ Progress: 2598 / 37897
 - `2022-10-26T00:08:54Z` — **Jonah Blake**: Cache permission sets in request context in API gateway
 - `2022-10-26T02:16:19Z` — **Priya Nair**: feat: Add Next.js app shell and routing across packages
 - `2022-10-26T02:45:58Z` — **Priya Nair**: Refactor tenant middleware shared helper after incident review
+- `2022-10-26T03:55:33Z` — **Marcus Webb**: refactor: Refactor error response envelope format (#3599)
