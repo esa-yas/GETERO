@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2619
-- when: 2022-10-26T20:35:36Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 2620
+- when: 2022-10-26T20:44:40Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: feat
-- message: Add RBAC middleware for protected routes
-- checksum: 133c38e033589bd58ee4b2dffff2ae92f6f9c7ab590977acafb066d4b4886573
+- kind: refactor
+- message: Refactor tenant middleware shared helper
+- checksum: 3cc1d052f4e9021863be8dbd6d66549d25d8253ecc1cd1a612ca4facf4a1c669
