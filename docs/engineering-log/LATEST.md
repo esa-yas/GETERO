@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2611
-- when: 2022-10-26T15:19:07Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 2612
+- when: 2022-10-26T16:45:17Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add structured logging with request ids in API gateway
-- checksum: 0c8e1a9f75ff089d2b392f3e0f2581afcc63133b950164236370c53e57a0fd90
+- kind: chore
+- message: Add prettier and editorconfig defaults
+- checksum: d5ec2cc336998ec3ff580257d34487ab10bdef4b566c629d3f9adafd0fc2fadf
