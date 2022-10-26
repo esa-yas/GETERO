@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2595 / 37897
+Progress: 2596 / 37897
 
-- `2022-10-25T00:45:49Z` — **Theo Martin**: feat: Add organization create/list API after incident review
 - `2022-10-25T06:02:56Z` — **Hannah Lind**: Document architecture decision for monorepo
 - `2022-10-25T06:14:59Z` — **Riley Brooks**: feat: Add user authentication registration endpoint behind feature flag
 - `2022-10-25T06:59:06Z` — **Marcus Webb**: test: Add unit tests for password hashing helpers behind feature flag
@@ -44,3 +43,4 @@ Progress: 2595 / 37897
 - `2022-10-25T22:21:07Z` — **Riley Brooks**: feat: Add environment config validation with zod (#3593)
 - `2022-10-25T22:22:07Z` — **Marcus Webb**: perf: Add composite index on users.email after incident review
 - `2022-10-25T23:38:25Z` — **Priya Nair**: refactor: Refactor auth service into modular handlers
+- `2022-10-26T00:08:54Z` — **Jonah Blake**: Cache permission sets in request context in API gateway
