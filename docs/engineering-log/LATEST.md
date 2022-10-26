@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2607
-- when: 2022-10-26T10:18:53Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 2608
+- when: 2022-10-26T11:10:10Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Document multi-tenancy isolation rules with better error codes
-- checksum: ea17db2f991bd1abe2782dd631b146d736676dd0d2b4745961800f76688d3586
+- kind: feat
+- message: feat: Add Next.js app shell and routing
+- checksum: 65bcd725199e1e0c47483840078575e032bb77cbf4d91bf4405aa5fd262fb530
