@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2616
-- when: 2022-10-26T18:38:12Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 2617
+- when: 2022-10-26T19:13:06Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
 - kind: fix
-- message: Fix session refresh race on concurrent tabs for multi-tenant path
-- checksum: 99be436a4c1a133bdb9157c269b5a6bbf51a1f34135428ea64d81e3d08b46f30
+- message: Fix organizationId null on first login after incident review
+- checksum: d15ac0b1a814c5147d95269cc2e99e64d85f8e36ea1141171ce279b406df2c56
