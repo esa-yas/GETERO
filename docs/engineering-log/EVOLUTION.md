@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2602 / 37897
+Progress: 2603 / 37897
 
-- `2022-10-25T09:33:37Z` — **Theo Martin**: Fix invite token expiry timezone bug behind feature flag
 - `2022-10-25T10:13:50Z` — **Theo Martin**: Add RBAC deny-path coverage
 - `2022-10-25T10:14:39Z` — **Elena Rossi**: fix: Fix CORS credentials for local web origin behind feature flag
 - `2022-10-25T10:18:48Z` — **Elena Rossi**: security: Rotate default JWT secrets in examples only
@@ -44,3 +43,4 @@ Progress: 2602 / 37897
 - `2022-10-26T05:18:43Z` — **Kai Nakamura**: test: Add auth login happy-path test with better error codes
 - `2022-10-26T06:58:05Z` — **Hannah Lind**: perf: Add composite index on users.email in API gateway
 - `2022-10-26T08:02:32Z` — **Leo Petrov**: chore: Pin pnpm workspace package versions behind feature flag
+- `2022-10-26T08:03:02Z` — **Leo Petrov**: Restructure packages shared types layout
