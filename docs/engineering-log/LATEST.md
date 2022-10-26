@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2600
-- when: 2022-10-26T05:18:43Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 2601
+- when: 2022-10-26T06:58:05Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add auth login happy-path test with better error codes
-- checksum: a6b3feb435ecb24810554cd63fc01e303f821adf5862fd9fcef29bb9a3867a4d
+- kind: perf
+- message: perf: Add composite index on users.email in API gateway
+- checksum: e3da959aeb5ed11341f09b12461d5c4e9d69f5cb0b5d83c3c96648f39672e545
