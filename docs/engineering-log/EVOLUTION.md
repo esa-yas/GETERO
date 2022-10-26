@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2604 / 37897
+Progress: 2605 / 37897
 
-- `2022-10-25T10:14:39Z` — **Elena Rossi**: fix: Fix CORS credentials for local web origin behind feature flag
 - `2022-10-25T10:18:48Z` — **Elena Rossi**: security: Rotate default JWT secrets in examples only
 - `2022-10-25T10:37:41Z` — **Elena Rossi**: chore: Add prettier and editorconfig defaults behind feature flag
 - `2022-10-25T10:53:57Z` — **Amira Hassan**: test: Add integration test for health endpoints across packages
@@ -44,3 +43,4 @@ Progress: 2604 / 37897
 - `2022-10-26T08:02:32Z` — **Leo Petrov**: chore: Pin pnpm workspace package versions behind feature flag
 - `2022-10-26T08:03:02Z` — **Leo Petrov**: Restructure packages shared types layout
 - `2022-10-26T08:20:58Z` — **Grace Osei**: test: Add unit tests for password hashing helpers in API gateway
+- `2022-10-26T09:58:02Z` — **Ava Chen**: Sync .env.example with new auth vars

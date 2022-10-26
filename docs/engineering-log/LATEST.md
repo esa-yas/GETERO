@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2604
-- when: 2022-10-26T08:20:58Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 2605
+- when: 2022-10-26T09:58:02Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add unit tests for password hashing helpers in API gateway
-- checksum: 62d7b5ee989c80396c798a6d6496e2b42777aee0e477a3be444e7bc2fc97350d
+- kind: chore
+- message: Sync .env.example with new auth vars
+- checksum: 747d8396219898c5c221ce30deb63316f85716cb91540848e523439308b0ef88
