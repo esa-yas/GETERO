@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2603
-- when: 2022-10-26T08:03:02Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 2604
+- when: 2022-10-26T08:20:58Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: refactor
-- message: Restructure packages shared types layout
-- checksum: bfb322624c6a1b4bd822eb66ca2b6fc483ace02c07a6024058b452af45bb8a1a
+- kind: test
+- message: test: Add unit tests for password hashing helpers in API gateway
+- checksum: 62d7b5ee989c80396c798a6d6496e2b42777aee0e477a3be444e7bc2fc97350d
