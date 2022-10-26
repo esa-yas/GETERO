@@ -1,5 +1,5 @@
-commits=2597
+commits=2598
 era=0
 year=2022
-kind=feat
-hash=6fb889c9e69fed02
+kind=refactor
+hash=e1b524e0a21a06bf
