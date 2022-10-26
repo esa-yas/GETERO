@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2596
-- when: 2022-10-26T00:08:54Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 2597
+- when: 2022-10-26T02:16:19Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: perf
-- message: Cache permission sets in request context in API gateway
-- checksum: d069262057a2ccb855d7d6fafee18fb3b31b4a809b60d3d7857192637c2d53c7
+- kind: feat
+- message: feat: Add Next.js app shell and routing across packages
+- checksum: 6fb889c9e69fed0221296587e63fba0e725816525378bf1e595fbb77b79fd8a3
