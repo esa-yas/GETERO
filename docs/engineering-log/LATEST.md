@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2617
-- when: 2022-10-26T19:13:06Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 2618
+- when: 2022-10-26T19:18:09Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix organizationId null on first login after incident review
-- checksum: d15ac0b1a814c5147d95269cc2e99e64d85f8e36ea1141171ce279b406df2c56
+- kind: test
+- message: Add RBAC deny-path coverage across packages
+- checksum: 62469fc75d9fc1bd3adb2068fdc6e4bcdf092de973804c82a576a178a969786b
