@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2640
-- when: 2022-10-27T13:23:42Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 2641
+- when: 2022-10-27T13:55:00Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Clarify local development bootstrap steps
-- checksum: 3cdb32abbbbfea9060b8b2692408dafe320fdf5d65e8a26d180d1f60934f98fa
+- kind: fix
+- message: Fix unique email constraint across tenants after incident review
+- checksum: 69b5965e161912a6f0e67bf623b7335ba7a63f1a93d7ae3abfe833239ba9781f
