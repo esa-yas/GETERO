@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2647
-- when: 2022-10-27T18:21:59Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 2648
+- when: 2022-10-27T18:38:27Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Pin pnpm workspace package versions across packages
-- checksum: 2897e89b74d902eed06cfc457f4f6b219790b97e789172bc73c5d7efbcdd4763
+- kind: fix
+- message: Fix JWT expiry skew between api nodes after incident review
+- checksum: f697f983eeaa8143fd3eb47e53f84467315114bd1ced8a9c642bc8548000c2d7
