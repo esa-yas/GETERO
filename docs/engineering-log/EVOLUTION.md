@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2654 / 37897
+Progress: 2655 / 37897
 
-- `2022-10-26T18:21:10Z` — **Jonah Blake**: fix: Fix session refresh race on concurrent tabs behind feature flag
 - `2022-10-26T18:38:12Z` — **Jonah Blake**: Fix session refresh race on concurrent tabs for multi-tenant path
 - `2022-10-26T19:13:06Z` — **Diego Alvarez**: Fix organizationId null on first login after incident review
 - `2022-10-26T19:18:09Z` — **Grace Osei**: Add RBAC deny-path coverage across packages
@@ -44,3 +43,4 @@ Progress: 2654 / 37897
 - `2022-10-27T19:56:31Z` — **Riley Brooks**: Add refresh token rotation scaffold behind feature flag
 - `2022-10-27T20:04:01Z` — **Hannah Lind**: Fix department soft-delete filtering
 - `2022-10-27T20:16:37Z` — **Jonah Blake**: Fix prisma client singleton hot-reload leak after incident review
+- `2022-10-27T20:26:44Z` — **Noah Okonkwo**: Document architecture decision for monorepo with better error codes
