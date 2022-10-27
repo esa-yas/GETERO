@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2635
-- when: 2022-10-27T10:12:17Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 2636
+- when: 2022-10-27T10:15:35Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Document architecture decision for monorepo
-- checksum: 64654b8eab8bf539d26bb32061f9a5cbcf90d379c928ff40e7f27b73f2224540
+- kind: feat
+- message: Add refresh token rotation scaffold
+- checksum: 9e6a6102197704587c2de8cb22affa46ce7827907e1c20cbff4927fb11a0cbb2

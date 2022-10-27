@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2635 / 37897
+Progress: 2636 / 37897
 
-- `2022-10-26T00:08:54Z` — **Jonah Blake**: Cache permission sets in request context in API gateway
 - `2022-10-26T02:16:19Z` — **Priya Nair**: feat: Add Next.js app shell and routing across packages
 - `2022-10-26T02:45:58Z` — **Priya Nair**: Refactor tenant middleware shared helper after incident review
 - `2022-10-26T03:55:33Z` — **Marcus Webb**: refactor: Refactor error response envelope format (#3599)
@@ -44,3 +43,4 @@ Progress: 2635 / 37897
 - `2022-10-27T09:10:41Z` — **Jonah Blake**: Adjust CI cache keys for node modules
 - `2022-10-27T09:20:05Z` — **Priya Nair**: Add RBAC middleware for protected routes with better error codes
 - `2022-10-27T10:12:17Z` — **Priya Nair**: docs: Document architecture decision for monorepo
+- `2022-10-27T10:15:35Z` — **Riley Brooks**: Add refresh token rotation scaffold
