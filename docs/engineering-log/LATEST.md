@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2650
-- when: 2022-10-27T19:42:20Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 2651
+- when: 2022-10-27T19:52:12Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: security
-- message: security: Harden password policy validation in API gateway
-- checksum: fb2ecb696a70cf4278193d197ee5cf340c76dba633a33c64553d4a9e6af721d4
+- kind: chore
+- message: chore: Pin pnpm workspace package versions across packages
+- checksum: a965d9d91a1879639edcf1474415d1de245d40cecd733e2f4bacdcf8abe0d175
