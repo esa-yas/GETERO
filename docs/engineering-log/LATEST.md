@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2632
-- when: 2022-10-27T09:04:58Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 2633
+- when: 2022-10-27T09:10:41Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: refactor
-- message: Simplify organization repository queries after incident review
-- checksum: 59de71528f4cfdf0bbff39622fa16d9ce46442c6915f707b1956936eeefe63ef
+- kind: chore
+- message: Adjust CI cache keys for node modules
+- checksum: f80d9c15408828f88c4dd1c0ca8dc9bdd29ecf0e868b9be724257d1e5047ddcd
