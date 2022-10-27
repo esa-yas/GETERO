@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2648
-- when: 2022-10-27T18:38:27Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 2649
+- when: 2022-10-27T18:42:13Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix JWT expiry skew between api nodes after incident review
-- checksum: f697f983eeaa8143fd3eb47e53f84467315114bd1ced8a9c642bc8548000c2d7
+- kind: feat
+- message: feat: Add user authentication registration endpoint
+- checksum: 2554dd2a4f1afce5d9fa2645a600f71a8dfa5265d9ae5933b4d08ffc7e36ad8a
