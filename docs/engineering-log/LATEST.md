@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2624
-- when: 2022-10-27T02:50:11Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 2625
+- when: 2022-10-27T04:23:52Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
 - kind: chore
-- message: chore: Add prettier and editorconfig defaults after incident review
-- checksum: 2531fe791c8dea1ff101b3b4fda2945939932a12ac7d4d832a4f557cd03e4654
+- message: Adjust CI cache keys for node modules for multi-tenant path
+- checksum: 0835959c1d28835c8508de48124e3fb9fd9d93e840be9ef39c456241277f5fa0
