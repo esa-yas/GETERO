@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2627
-- when: 2022-10-27T04:58:52Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 2628
+- when: 2022-10-27T06:14:59Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Cache permission sets in request context behind feature flag
-- checksum: b5f269fc6fbec2ec40ea2bacad6846b1bd50974913bd541619ae968c8c913f99
+- kind: fix
+- message: Fix prisma client singleton hot-reload leak after incident review
+- checksum: 184c8b2d24afc5c1d324d66780aa3a046e06e5235c6020f95d8a8d6133307c94
