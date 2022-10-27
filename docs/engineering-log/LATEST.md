@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2643
-- when: 2022-10-27T17:00:09Z
+- commit_index: 2644
+- when: 2022-10-27T17:06:48Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: security
-- message: security: Harden password policy validation
-- checksum: acd81e0e425da672d26f9086355cf58dfffed3e486a032ac40527414179722c4
+- kind: fix
+- message: fix: Fix prisma client singleton hot-reload leak behind feature flag
+- checksum: e88400cff9a13622106edd22fb5e31d11e66832476a1c7a26b8ad03d58c9d013
