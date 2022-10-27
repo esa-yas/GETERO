@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2622
-- when: 2022-10-26T22:53:02Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 2623
+- when: 2022-10-27T00:12:00Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: refactor
-- message: Restructure packages shared types layout across packages
-- checksum: 0d66bb690fe821bd6ddee5fabed234975814ab0c2f5eec3c9d07b7a2f20b3c9d
+- kind: feat
+- message: feat: Add organization create/list API across packages
+- checksum: 38617eb41319282b38ce79fedb4f0ddc60ced3a2d45e8047480db30da741381c
