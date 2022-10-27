@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2644 / 37897
+Progress: 2645 / 37897
 
-- `2022-10-26T09:58:02Z` — **Ava Chen**: Sync .env.example with new auth vars
 - `2022-10-26T10:04:31Z` — **Grace Osei**: fix: Fix JWT expiry skew between api nodes in API gateway
 - `2022-10-26T10:18:53Z` — **Elena Rossi**: docs: Document multi-tenancy isolation rules with better error codes
 - `2022-10-26T11:10:10Z` — **Jonah Blake**: feat: Add Next.js app shell and routing
@@ -44,3 +43,4 @@ Progress: 2644 / 37897
 - `2022-10-27T14:24:13Z` — **Riley Brooks**: chore: Pin pnpm workspace package versions
 - `2022-10-27T17:00:09Z` — **Riley Brooks**: security: Harden password policy validation
 - `2022-10-27T17:06:48Z` — **Riley Brooks**: fix: Fix prisma client singleton hot-reload leak behind feature flag
+- `2022-10-27T17:41:26Z` — **Riley Brooks**: Add OpenAPI swagger plugin registration
