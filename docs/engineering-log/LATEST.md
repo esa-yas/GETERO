@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2652
-- when: 2022-10-27T19:56:31Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 2653
+- when: 2022-10-27T20:04:01Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: feat
-- message: Add refresh token rotation scaffold behind feature flag
-- checksum: 00ed34cdea61440bda74accae4dafc40ad6d030cce300ef5064d1b6245ea9648
+- kind: fix
+- message: Fix department soft-delete filtering
+- checksum: f8606d506117eeaf1078fcf41cdbbf835f02574331b4cc385959c715b4c10f45

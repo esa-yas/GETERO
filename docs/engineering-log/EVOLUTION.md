@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2652 / 37897
+Progress: 2653 / 37897
 
-- `2022-10-26T17:08:24Z` — **Amira Hassan**: test: Add integration test for health endpoints in API gateway
 - `2022-10-26T17:27:28Z` — **Ava Chen**: Add RBAC deny-path coverage across packages
 - `2022-10-26T18:21:10Z` — **Jonah Blake**: fix: Fix session refresh race on concurrent tabs behind feature flag
 - `2022-10-26T18:38:12Z` — **Jonah Blake**: Fix session refresh race on concurrent tabs for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 2652 / 37897
 - `2022-10-27T19:42:20Z` — **Leo Petrov**: security: Harden password policy validation in API gateway
 - `2022-10-27T19:52:12Z` — **Amira Hassan**: chore: Pin pnpm workspace package versions across packages
 - `2022-10-27T19:56:31Z` — **Riley Brooks**: Add refresh token rotation scaffold behind feature flag
+- `2022-10-27T20:04:01Z` — **Hannah Lind**: Fix department soft-delete filtering
