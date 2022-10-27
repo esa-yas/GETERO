@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2639
-- when: 2022-10-27T13:06:59Z
+- commit_index: 2640
+- when: 2022-10-27T13:23:42Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
 - kind: docs
-- message: Add ADR for JWT session strategy for multi-tenant path
-- checksum: 92528d7c3425608876cefff5660886d0e331a2e91069ae01d7f0cd2bfc57db18
+- message: docs: Clarify local development bootstrap steps
+- checksum: 3cdb32abbbbfea9060b8b2692408dafe320fdf5d65e8a26d180d1f60934f98fa
