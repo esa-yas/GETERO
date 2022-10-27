@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2641 / 37897
+Progress: 2642 / 37897
 
-- `2022-10-26T08:02:32Z` — **Leo Petrov**: chore: Pin pnpm workspace package versions behind feature flag
 - `2022-10-26T08:03:02Z` — **Leo Petrov**: Restructure packages shared types layout
 - `2022-10-26T08:20:58Z` — **Grace Osei**: test: Add unit tests for password hashing helpers in API gateway
 - `2022-10-26T09:58:02Z` — **Ava Chen**: Sync .env.example with new auth vars
@@ -44,3 +43,4 @@ Progress: 2641 / 37897
 - `2022-10-27T13:06:59Z` — **Hannah Lind**: Add ADR for JWT session strategy for multi-tenant path
 - `2022-10-27T13:23:42Z` — **Hannah Lind**: docs: Clarify local development bootstrap steps
 - `2022-10-27T13:55:00Z` — **Riley Brooks**: Fix unique email constraint across tenants after incident review
+- `2022-10-27T14:24:13Z` — **Riley Brooks**: chore: Pin pnpm workspace package versions
