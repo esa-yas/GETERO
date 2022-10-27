@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2645
-- when: 2022-10-27T17:41:26Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 2646
+- when: 2022-10-27T17:58:05Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: feat
-- message: Add OpenAPI swagger plugin registration
-- checksum: 5895610686bd04b0fc454c1d92dcf1ed0d32bf3e5fbdaf2c9143ec0edfce6a29
+- kind: docs
+- message: docs: Document architecture decision for monorepo with better error codes
+- checksum: a07f2af1d27904ec3af59d4de21033eb8a20103acfa525585a3138e410bcb4c4
