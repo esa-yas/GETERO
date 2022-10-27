@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2638 / 37897
+Progress: 2639 / 37897
 
-- `2022-10-26T03:55:33Z` — **Marcus Webb**: refactor: Refactor error response envelope format (#3599)
 - `2022-10-26T05:18:43Z` — **Kai Nakamura**: test: Add auth login happy-path test with better error codes
 - `2022-10-26T06:58:05Z` — **Hannah Lind**: perf: Add composite index on users.email in API gateway
 - `2022-10-26T08:02:32Z` — **Leo Petrov**: chore: Pin pnpm workspace package versions behind feature flag
@@ -44,3 +43,4 @@ Progress: 2638 / 37897
 - `2022-10-27T10:15:35Z` — **Riley Brooks**: Add refresh token rotation scaffold
 - `2022-10-27T11:38:10Z` — **Ava Chen**: Add refresh token rotation scaffold in API gateway
 - `2022-10-27T11:50:32Z` — **Hannah Lind**: Update contributing guidelines for API modules
+- `2022-10-27T13:06:59Z` — **Hannah Lind**: Add ADR for JWT session strategy for multi-tenant path
