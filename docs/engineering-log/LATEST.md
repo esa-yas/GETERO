@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2665
-- when: 2022-10-28T08:35:10Z
+- commit_index: 2666
+- when: 2022-10-28T08:41:39Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix JWT expiry skew between api nodes
-- checksum: 150935139a53790a6175fa3acf0de5caa3f25a97dff8235f88e46f591bf6c675
+- kind: perf
+- message: perf: Reduce N+1 on team member listing across packages
+- checksum: efe1fe6815ca31780e10478bdde2ea4b375d119d77b46e455b85f214846cd990
