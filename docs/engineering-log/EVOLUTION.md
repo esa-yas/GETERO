@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2658 / 37897
+Progress: 2659 / 37897
 
-- `2022-10-26T20:35:36Z` — **Theo Martin**: Add RBAC middleware for protected routes
 - `2022-10-26T20:44:40Z` — **Ava Chen**: Refactor tenant middleware shared helper
 - `2022-10-26T21:27:46Z` — **Grace Osei**: Harden password policy validation
 - `2022-10-26T22:53:02Z` — **Priya Nair**: Restructure packages shared types layout across packages
@@ -44,3 +43,4 @@ Progress: 2658 / 37897
 - `2022-10-27T22:50:04Z` — **Leo Petrov**: Pin pnpm workspace package versions
 - `2022-10-28T00:57:30Z` — **Diego Alvarez**: Add OpenAPI swagger plugin registration after incident review
 - `2022-10-28T03:32:18Z` — **Theo Martin**: Fix prisma client singleton hot-reload leak with better error codes
+- `2022-10-28T04:25:59Z` — **Theo Martin**: docs: Clarify local development bootstrap steps behind feature flag

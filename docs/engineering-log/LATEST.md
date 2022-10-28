@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2658
-- when: 2022-10-28T03:32:18Z
+- commit_index: 2659
+- when: 2022-10-28T04:25:59Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix prisma client singleton hot-reload leak with better error codes
-- checksum: 5aea1e5f67ac6c96e2f07202db42b30a43f3e6d6156ea17fee82f15e616b5c18
+- kind: docs
+- message: docs: Clarify local development bootstrap steps behind feature flag
+- checksum: 3dde0a84587eb9ad0c964ce489d9deb3a4a1615d175b60f0b4e94289a193c788
