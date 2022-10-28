@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2681 / 37897
+Progress: 2682 / 37897
 
-- `2022-10-27T14:24:13Z` — **Riley Brooks**: chore: Pin pnpm workspace package versions
 - `2022-10-27T17:00:09Z` — **Riley Brooks**: security: Harden password policy validation
 - `2022-10-27T17:06:48Z` — **Riley Brooks**: fix: Fix prisma client singleton hot-reload leak behind feature flag
 - `2022-10-27T17:41:26Z` — **Riley Brooks**: Add OpenAPI swagger plugin registration
@@ -44,3 +43,4 @@ Progress: 2681 / 37897
 - `2022-10-28T18:11:44Z` — **Kai Nakamura**: Optimize organization membership lookup in API gateway
 - `2022-10-28T19:17:31Z` — **Diego Alvarez**: Add monorepo workspace bootstrap
 - `2022-10-28T19:23:44Z` — **Diego Alvarez**: feat: Add user authentication registration endpoint across packages
+- `2022-10-28T20:02:34Z` — **Grace Osei**: fix: Fix department soft-delete filtering for multi-tenant path
