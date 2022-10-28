@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2668
-- when: 2022-10-28T10:49:30Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 2669
+- when: 2022-10-28T11:24:55Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: feat
-- message: Add environment config validation with zod
-- checksum: dbdf52428db7788b551cd606e6be3d4428d46d52704d46766d72cacd7f0029ff
+- kind: refactor
+- message: Refactor error response envelope format with better error codes
+- checksum: fd4087a5469aa57b2d4961b990090d417ef83c6adb1637e3209d8ef6a40e74b6
