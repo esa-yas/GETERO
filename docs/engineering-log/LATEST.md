@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2661
-- when: 2022-10-28T07:08:28Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 2662
+- when: 2022-10-28T07:26:50Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Document architecture decision for monorepo across packages
-- checksum: feb55b114da964d90cb12688681440d4a2eeb0ad8637ab83db4ede5c9f39ca2f
+- kind: feat
+- message: feat: Add RBAC middleware for protected routes
+- checksum: 9b55266c68c5a81cb69b10a9e71d9eb36386f9c5c75399116ff36ea8a2de671e
