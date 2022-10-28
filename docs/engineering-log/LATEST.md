@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2670
-- when: 2022-10-28T13:19:37Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 2671
+- when: 2022-10-28T13:23:56Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Document architecture decision for monorepo for multi-tenant path
-- checksum: 162d41228ffc5f05de15b2c696331ed2f00e25d5c0e1b5175d4a9ebab9821664
+- kind: feat
+- message: feat: Add environment config validation with zod
+- checksum: 954ba6cd39d67093ef87291c7a227781d9119ee4a842f61a30f95e2b8987948d
