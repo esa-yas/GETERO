@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2678
-- when: 2022-10-28T17:31:42Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 2679
+- when: 2022-10-28T18:11:44Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix department soft-delete filtering
-- checksum: cd5471836c131f8c99ffbae41bfe5ccd6d9ba2217c139ce277a4941d4bb639da
+- kind: perf
+- message: Optimize organization membership lookup in API gateway
+- checksum: 5e988c3e33f3a9c92db45cf78ddb18310574c41ec3f6d1b5a818e077cf1dac32
