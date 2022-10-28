@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2666
-- when: 2022-10-28T08:41:39Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 2667
+- when: 2022-10-28T09:00:06Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Reduce N+1 on team member listing across packages
-- checksum: efe1fe6815ca31780e10478bdde2ea4b375d119d77b46e455b85f214846cd990
+- kind: feat
+- message: Add OpenAPI swagger plugin registration
+- checksum: 5f656605001e8e88cfc9bee70d89b3df47ce8d63a770710ccc317478c5d3c3e1
