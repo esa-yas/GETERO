@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2675
-- when: 2022-10-28T16:45:17Z
+- commit_index: 2676
+- when: 2022-10-28T16:53:24Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Reduce N+1 on team member listing
-- checksum: 2449d9f876812694bad87c0adfbb19549240c9af109893fabd543e1937f0c2ef
+- kind: test
+- message: Add auth login happy-path test behind feature flag
+- checksum: efe7e60d183c4cdaddb9f92cdfb8da7be554d588fd63bb58ea7ef0c8a9c3c5aa
