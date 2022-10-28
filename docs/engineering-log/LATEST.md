@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2673
-- when: 2022-10-28T15:26:36Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 2674
+- when: 2022-10-28T16:26:57Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
 - kind: fix
-- message: fix: Fix prisma client singleton hot-reload leak
-- checksum: 68732f36ab4cd55a7615b7cae7bfd0244136fe4e593c02a5446aead5000262c8
+- message: fix: Fix password hash comparison timing leak path with better error codes
+- checksum: b27d870b34b3774308c9929fc06e28556e12089ede20dced707317dad86714cb
