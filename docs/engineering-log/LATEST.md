@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2663
-- when: 2022-10-28T08:10:33Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 2664
+- when: 2022-10-28T08:31:57Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: security
-- message: security: Harden password policy validation after incident review
-- checksum: 1c93432ac08d4cfa7f3b975bccbd21fd913d565c093f55aa028ee8073eba30d9
+- kind: feat
+- message: feat: Add team membership association table (#3664)
+- checksum: b35ff70a342da7bb63bc69cf36fc401b9a33b3776a6bf084547233e5441b07aa
