@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2677 / 37897
+Progress: 2678 / 37897
 
-- `2022-10-27T11:50:32Z` — **Hannah Lind**: Update contributing guidelines for API modules
 - `2022-10-27T13:06:59Z` — **Hannah Lind**: Add ADR for JWT session strategy for multi-tenant path
 - `2022-10-27T13:23:42Z` — **Hannah Lind**: docs: Clarify local development bootstrap steps
 - `2022-10-27T13:55:00Z` — **Riley Brooks**: Fix unique email constraint across tenants after incident review
@@ -44,3 +43,4 @@ Progress: 2677 / 37897
 - `2022-10-28T16:45:17Z` — **Diego Alvarez**: perf: Reduce N+1 on team member listing
 - `2022-10-28T16:53:24Z` — **Diego Alvarez**: Add auth login happy-path test behind feature flag
 - `2022-10-28T17:23:55Z` — **Diego Alvarez**: chore: Pin pnpm workspace package versions
+- `2022-10-28T17:31:42Z` — **Priya Nair**: fix: Fix department soft-delete filtering
