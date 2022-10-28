@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2672
-- when: 2022-10-28T13:37:47Z
+- commit_index: 2673
+- when: 2022-10-28T15:26:36Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add health check endpoints for API
-- checksum: 55d9d49eb51c4d05c984f0de78023008812027b747e775b421847129f94c2c96
+- kind: fix
+- message: fix: Fix prisma client singleton hot-reload leak
+- checksum: 68732f36ab4cd55a7615b7cae7bfd0244136fe4e593c02a5446aead5000262c8
