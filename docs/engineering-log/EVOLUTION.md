@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2692 / 37897
+Progress: 2693 / 37897
 
-- `2022-10-27T20:04:01Z` — **Hannah Lind**: Fix department soft-delete filtering
 - `2022-10-27T20:16:37Z` — **Jonah Blake**: Fix prisma client singleton hot-reload leak after incident review
 - `2022-10-27T20:26:44Z` — **Noah Okonkwo**: Document architecture decision for monorepo with better error codes
 - `2022-10-27T22:50:04Z` — **Leo Petrov**: Pin pnpm workspace package versions
@@ -44,3 +43,4 @@ Progress: 2692 / 37897
 - `2022-10-29T17:01:08Z` — **Riley Brooks**: test: Add auth login happy-path test
 - `2022-10-29T17:02:57Z` — **Diego Alvarez**: refactor: Refactor auth service into modular handlers
 - `2022-10-29T17:35:52Z` — **Sofia Park**: feat: Add activity tracking event emitter
+- `2022-10-29T17:56:50Z` — **Amira Hassan**: feat: Add login page and auth form validation across packages
