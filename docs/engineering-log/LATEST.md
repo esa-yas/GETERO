@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2685
-- when: 2022-10-29T09:12:39Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 2686
+- when: 2022-10-29T09:16:40Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix CORS credentials for local web origin
-- checksum: 6b76f35ff50e615ad33bd91fa876bbeaa6c65280d48e78312caaf361c2fe1196
+- kind: feat
+- message: feat: Add activity tracking event emitter
+- checksum: d9a96169c20d08744b24bc63142b35634d088686557bf562ca1a05ebb87988f7
