@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2687
-- when: 2022-10-29T11:05:28Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 2688
+- when: 2022-10-29T13:36:21Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: chore
-- message: Add prettier and editorconfig defaults for multi-tenant path
-- checksum: 036ce45d1a72082e29aad96a6c876e6eb3cd37396e3058f95dfa2d3c255e574b
+- kind: security
+- message: security: Rotate default JWT secrets in examples only
+- checksum: 76d86601744a3454f2dcc8583566fff36870f1083fabb646e04dada5bcf8e1c2
