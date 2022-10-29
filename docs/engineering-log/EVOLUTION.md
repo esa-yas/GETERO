@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2682 / 37897
+Progress: 2683 / 37897
 
-- `2022-10-27T17:00:09Z` — **Riley Brooks**: security: Harden password policy validation
 - `2022-10-27T17:06:48Z` — **Riley Brooks**: fix: Fix prisma client singleton hot-reload leak behind feature flag
 - `2022-10-27T17:41:26Z` — **Riley Brooks**: Add OpenAPI swagger plugin registration
 - `2022-10-27T17:58:05Z` — **Grace Osei**: docs: Document architecture decision for monorepo with better error codes
@@ -44,3 +43,4 @@ Progress: 2682 / 37897
 - `2022-10-28T19:17:31Z` — **Diego Alvarez**: Add monorepo workspace bootstrap
 - `2022-10-28T19:23:44Z` — **Diego Alvarez**: feat: Add user authentication registration endpoint across packages
 - `2022-10-28T20:02:34Z` — **Grace Osei**: fix: Fix department soft-delete filtering for multi-tenant path
+- `2022-10-29T03:14:05Z` — **Grace Osei**: Add RBAC deny-path coverage
