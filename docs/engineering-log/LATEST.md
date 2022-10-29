@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2689
-- when: 2022-10-29T16:17:41Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 2690
+- when: 2022-10-29T17:01:08Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Pin pnpm workspace package versions across packages
-- checksum: 44d0b6c18086ab809080d4e28941a54a52c71fd8713191b1b392fc3bccf0471f
+- kind: test
+- message: test: Add auth login happy-path test
+- checksum: c3415f8b1e49ffefde681460f36cf2ac6d4ad70332086f8f35eb408105820c1d
