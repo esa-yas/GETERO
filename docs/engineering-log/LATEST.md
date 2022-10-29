@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2684
-- when: 2022-10-29T04:54:18Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 2685
+- when: 2022-10-29T09:12:39Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: perf
-- message: Reduce N+1 on team member listing across packages
-- checksum: 377737a10dec1197389462df3c1a3f2caca5bda908e35470b0edd275804da43b
+- kind: fix
+- message: fix: Fix CORS credentials for local web origin
+- checksum: 6b76f35ff50e615ad33bd91fa876bbeaa6c65280d48e78312caaf361c2fe1196
