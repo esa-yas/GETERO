@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2699
-- when: 2022-10-30T13:33:07Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 2700
+- when: 2022-10-30T14:24:26Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add JWT access token issuance
-- checksum: 1ce11b5952cd825caf3a6c3fc0f65bf745ea41e7e87c3f4516d69e39ea790c65
+- message: Add tenant context resolver from JWT claims
+- checksum: 7a5b464ba2c82f7a3231c703fb9f3c168604edd349d03465068f73aee0e69594
