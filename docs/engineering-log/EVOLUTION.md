@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2695 / 37897
+Progress: 2696 / 37897
 
-- `2022-10-27T22:50:04Z` — **Leo Petrov**: Pin pnpm workspace package versions
 - `2022-10-28T00:57:30Z` — **Diego Alvarez**: Add OpenAPI swagger plugin registration after incident review
 - `2022-10-28T03:32:18Z` — **Theo Martin**: Fix prisma client singleton hot-reload leak with better error codes
 - `2022-10-28T04:25:59Z` — **Theo Martin**: docs: Clarify local development bootstrap steps behind feature flag
@@ -44,3 +43,4 @@ Progress: 2695 / 37897
 - `2022-10-29T17:56:50Z` — **Amira Hassan**: feat: Add login page and auth form validation across packages
 - `2022-10-29T19:28:07Z` — **Diego Alvarez**: Extract pagination utility for list endpoints
 - `2022-10-30T09:48:24Z` — **Kai Nakamura**: feat: Add department model and CRUD routes
+- `2022-10-30T10:38:51Z` — **Sofia Park**: feat: Add team membership association table

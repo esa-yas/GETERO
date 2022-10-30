@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2695
-- when: 2022-10-30T09:48:24Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 2696
+- when: 2022-10-30T10:38:51Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add department model and CRUD routes
-- checksum: b40797450b2243044126e5ba06d10fac79638d453c1ae676b08a5e0d48334116
+- message: feat: Add team membership association table
+- checksum: ede1a6169a91d71af5115d3bd2f906b2499f81e58ff6cf40ba7f6d1ea20a0328
