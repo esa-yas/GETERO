@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2696
-- when: 2022-10-30T10:38:51Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 2697
+- when: 2022-10-30T12:32:00Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add team membership association table
-- checksum: ede1a6169a91d71af5115d3bd2f906b2499f81e58ff6cf40ba7f6d1ea20a0328
+- kind: docs
+- message: Update contributing guidelines for API modules (#3697)
+- checksum: cf01a3b6e25c5da70ac7335c4ea8ba70b6022662c1b78ca861a881634dbead7e
