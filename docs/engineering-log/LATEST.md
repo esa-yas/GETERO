@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2701
-- when: 2022-10-30T15:38:46Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 2702
+- when: 2022-10-30T17:04:14Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix prisma client singleton hot-reload leak in API gateway
-- checksum: 65cefdb3c59813cf2dafbeba5ce8a8b7410b7bc4c80bc4d99f66e93649bb3712
+- kind: feat
+- message: Add PostgreSQL docker compose service (#3702)
+- checksum: 7c8bada1150609afec59f4c6c71463cd2135288728e500a915274c9b78a8bb45
