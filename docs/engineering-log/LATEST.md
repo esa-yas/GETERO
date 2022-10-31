@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2723
-- when: 2022-10-31T13:16:51Z
+- commit_index: 2724
+- when: 2022-10-31T13:19:02Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix prisma client singleton hot-reload leak (#3723)
-- checksum: 17c4da364793799669a6c5dc5b08fb836b4ceefd2f65099570d093d87dfb92c2
+- kind: test
+- message: test: Add organization isolation query tests
+- checksum: 90034eaff256419bafaa6b4d07611a3646fbd7d69791e4edb0078aeb7f92d80d
