@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2707
-- when: 2022-10-31T04:58:27Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 2708
+- when: 2022-10-31T06:02:37Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix password hash comparison timing leak path
-- checksum: cd883fdacb0303a78c0abc80fd3a3643fd4cba802f1c9c06a538956328fc9925
+- kind: chore
+- message: Sync .env.example with new auth vars
+- checksum: 0ea9b6195fb1a19b694294c0d7fa06e4ddd1dbfa1b9ba1ed91ef2f77294403fe
