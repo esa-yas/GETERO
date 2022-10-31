@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2724 / 37897
+Progress: 2725 / 37897
 
-- `2022-10-29T09:12:39Z` — **Priya Nair**: fix: Fix CORS credentials for local web origin
 - `2022-10-29T09:16:40Z` — **Noah Okonkwo**: feat: Add activity tracking event emitter
 - `2022-10-29T11:05:28Z` — **Marcus Webb**: Add prettier and editorconfig defaults for multi-tenant path
 - `2022-10-29T13:36:21Z` — **Leo Petrov**: security: Rotate default JWT secrets in examples only
@@ -44,3 +43,4 @@ Progress: 2724 / 37897
 - `2022-10-31T12:35:54Z` — **Kai Nakamura**: Add tenant context resolver from JWT claims
 - `2022-10-31T13:16:51Z` — **Marcus Webb**: fix: Fix prisma client singleton hot-reload leak (#3723)
 - `2022-10-31T13:19:02Z` — **Marcus Webb**: test: Add organization isolation query tests
+- `2022-10-31T14:22:30Z` — **Elena Rossi**: test: Add unit tests for password hashing helpers behind feature flag
