@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2711
-- when: 2022-10-31T07:13:36Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 2712
+- when: 2022-10-31T07:40:58Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Clarify local development bootstrap steps (#3711)
-- checksum: adbdfc4e90da4e5b685ffc9cc8fdbff49e0c2c873857e9e2f4d97b568645bb8d
+- kind: refactor
+- message: Extract pagination utility for list endpoints
+- checksum: 68de571a77151efbe7c4cd9a542ded5541151b62b8c2c742ff6b26c1b6c16519
