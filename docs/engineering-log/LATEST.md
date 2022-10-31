@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2717
-- when: 2022-10-31T10:53:03Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 2718
+- when: 2022-10-31T11:25:12Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix password hash comparison timing leak path
-- checksum: 09210a7888fa1d4a8cc6a25bc8acec2a73d4d15086e3a23410ed90d79d585656
+- kind: feat
+- message: feat: Add department model and CRUD routes
+- checksum: 9eaaa96bb89297a3d0b344df547f0caadb4c1c15d9a2b55d58de94d117ca377d

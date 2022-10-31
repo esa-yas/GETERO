@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2717 / 37897
+Progress: 2718 / 37897
 
-- `2022-10-28T17:31:42Z` — **Priya Nair**: fix: Fix department soft-delete filtering
 - `2022-10-28T18:11:44Z` — **Kai Nakamura**: Optimize organization membership lookup in API gateway
 - `2022-10-28T19:17:31Z` — **Diego Alvarez**: Add monorepo workspace bootstrap
 - `2022-10-28T19:23:44Z` — **Diego Alvarez**: feat: Add user authentication registration endpoint across packages
@@ -44,3 +43,4 @@ Progress: 2717 / 37897
 - `2022-10-31T08:54:10Z` — **Noah Okonkwo**: fix: Fix missing index on audit_logs.created_at across packages
 - `2022-10-31T10:20:11Z` — **Marcus Webb**: Refactor error response envelope format
 - `2022-10-31T10:53:03Z` — **Leo Petrov**: Fix password hash comparison timing leak path
+- `2022-10-31T11:25:12Z` — **Marcus Webb**: feat: Add department model and CRUD routes
