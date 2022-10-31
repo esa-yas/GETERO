@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2733
-- when: 2022-10-31T17:26:44Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 2734
+- when: 2022-10-31T17:47:11Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: docs
-- message: Update contributing guidelines for API modules with better error codes
-- checksum: 53e2ef6da95ab2c2b1f4cb1914f2bb60d0026134d613c7966bc9452ccb966fc5
+- kind: fix
+- message: fix: Fix JWT expiry skew between api nodes
+- checksum: b4509a42eee57fa56cfcfd51537398e4d61f9511bd0897cae0d8274acbf2dde3
