@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2716
-- when: 2022-10-31T10:20:11Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 2717
+- when: 2022-10-31T10:53:03Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor error response envelope format
-- checksum: 052d3525486e8a4553fa832f2f4393feb0af2b1a4ba094730cb77f798d87bcd3
+- kind: fix
+- message: Fix password hash comparison timing leak path
+- checksum: 09210a7888fa1d4a8cc6a25bc8acec2a73d4d15086e3a23410ed90d79d585656
