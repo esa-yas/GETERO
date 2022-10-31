@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2727
-- when: 2022-10-31T15:32:52Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 2728
+- when: 2022-10-31T15:48:46Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: perf
-- message: Add composite index on users.email with better error codes
-- checksum: 1da8e218adba869a40f6eabb54e9c42aa29ef0474f310eb3cc6a585c3e75d059
+- kind: feat
+- message: feat: Add login page and auth form validation (#3728)
+- checksum: 3907942b93655c1320b381037f14c900a224ade59c458584b438267d6317e06f
