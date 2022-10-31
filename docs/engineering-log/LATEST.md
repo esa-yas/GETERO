@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2715
-- when: 2022-10-31T08:54:10Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 2716
+- when: 2022-10-31T10:20:11Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix missing index on audit_logs.created_at across packages
-- checksum: ecc6d65266e32d8d36e13717cacd1bc867a1426ea94803e9c4c467dd7ea8b58c
+- kind: refactor
+- message: Refactor error response envelope format
+- checksum: 052d3525486e8a4553fa832f2f4393feb0af2b1a4ba094730cb77f798d87bcd3
