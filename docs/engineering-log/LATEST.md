@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2721
-- when: 2022-10-31T11:56:05Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 2722
+- when: 2022-10-31T12:35:54Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Reduce N+1 on team member listing
-- checksum: 3f0294b535de732e7609745c26b727e8d9e3afb41ac42dc21cc5769ffdc1c07e
+- kind: feat
+- message: Add tenant context resolver from JWT claims
+- checksum: 497ccbda6bcd4585816b404494c715a7f6b9e7bd22c50c6ce84b60558d34cf6a

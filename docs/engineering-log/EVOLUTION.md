@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2721 / 37897
+Progress: 2722 / 37897
 
-- `2022-10-28T20:02:34Z` — **Grace Osei**: fix: Fix department soft-delete filtering for multi-tenant path
 - `2022-10-29T03:14:05Z` — **Grace Osei**: Add RBAC deny-path coverage
 - `2022-10-29T04:54:18Z` — **Sofia Park**: Reduce N+1 on team member listing across packages
 - `2022-10-29T09:12:39Z` — **Priya Nair**: fix: Fix CORS credentials for local web origin
@@ -44,3 +43,4 @@ Progress: 2721 / 37897
 - `2022-10-31T11:43:02Z` — **Marcus Webb**: refactor: Simplify organization repository queries in API gateway
 - `2022-10-31T11:55:37Z` — **Hannah Lind**: docs: Document architecture decision for monorepo (#3720)
 - `2022-10-31T11:56:05Z` — **Riley Brooks**: perf: Reduce N+1 on team member listing
+- `2022-10-31T12:35:54Z` — **Kai Nakamura**: Add tenant context resolver from JWT claims
