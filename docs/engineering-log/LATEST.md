@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2714
-- when: 2022-10-31T08:34:39Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 2715
+- when: 2022-10-31T08:54:10Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Cache permission sets in request context across packages
-- checksum: 9e2f3d5ac957a3375d65f548edba4772707bc2f8883e8e99f1c78834db875ff4
+- kind: fix
+- message: fix: Fix missing index on audit_logs.created_at across packages
+- checksum: ecc6d65266e32d8d36e13717cacd1bc867a1426ea94803e9c4c467dd7ea8b58c
