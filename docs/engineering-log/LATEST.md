@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2735
-- when: 2022-10-31T18:09:28Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 2736
+- when: 2022-10-31T18:42:44Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor tenant middleware shared helper across packages
-- checksum: 4eec493a547dafec18038f5fefbb2847e4c12bbaa835670f8490dc80543ed478
+- kind: test
+- message: Add RBAC deny-path coverage for multi-tenant path
+- checksum: f4a85254386eff35b6d63ac273c57ebcb17c6c2c5aec2a72f0c2b4f529d72f9b
