@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2725
-- when: 2022-10-31T14:22:30Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 2726
+- when: 2022-10-31T15:01:19Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add unit tests for password hashing helpers behind feature flag
-- checksum: cc5e13b12b4f3f528421fe71a9ebf78e29076fe59e00a56aa43ab11a81cef335
+- kind: security
+- message: Rotate default JWT secrets in examples only in API gateway
+- checksum: 28aaf395bdd74fd8dfcbd7f48e2af494ad81696c37d0beda16541b6709343b65
