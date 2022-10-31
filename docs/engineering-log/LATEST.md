@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2710
-- when: 2022-10-31T07:00:49Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 2711
+- when: 2022-10-31T07:13:36Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix CORS credentials for local web origin
-- checksum: 35c6dea7891d4174e053642217204f7c413da5fd841eed9bc85f591a4419e1e7
+- kind: docs
+- message: docs: Clarify local development bootstrap steps (#3711)
+- checksum: adbdfc4e90da4e5b685ffc9cc8fdbff49e0c2c873857e9e2f4d97b568645bb8d

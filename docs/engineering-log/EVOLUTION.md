@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2710 / 37897
+Progress: 2711 / 37897
 
-- `2022-10-28T13:23:56Z` — **Leo Petrov**: feat: Add environment config validation with zod
 - `2022-10-28T13:37:47Z` — **Leo Petrov**: feat: Add health check endpoints for API
 - `2022-10-28T15:26:36Z` — **Leo Petrov**: fix: Fix prisma client singleton hot-reload leak
 - `2022-10-28T16:26:57Z` — **Elena Rossi**: fix: Fix password hash comparison timing leak path with better error codes
@@ -44,3 +43,4 @@ Progress: 2710 / 37897
 - `2022-10-31T06:02:37Z` — **Leo Petrov**: Sync .env.example with new auth vars
 - `2022-10-31T07:00:00Z` — **Jonah Blake**: Add initial Prisma schema for organizations
 - `2022-10-31T07:00:49Z` — **Elena Rossi**: Fix CORS credentials for local web origin
+- `2022-10-31T07:13:36Z` — **Kai Nakamura**: docs: Clarify local development bootstrap steps (#3711)
