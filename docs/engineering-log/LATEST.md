@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2706
-- when: 2022-10-31T02:32:33Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 2707
+- when: 2022-10-31T04:58:27Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add Next.js app shell and routing
-- checksum: e5096531152060fefb839993cec021b3e12998351876e480e9ed47640782b667
+- kind: fix
+- message: Fix password hash comparison timing leak path
+- checksum: cd883fdacb0303a78c0abc80fd3a3643fd4cba802f1c9c06a538956328fc9925
