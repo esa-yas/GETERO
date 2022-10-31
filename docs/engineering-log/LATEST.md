@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2722
-- when: 2022-10-31T12:35:54Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 2723
+- when: 2022-10-31T13:16:51Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: feat
-- message: Add tenant context resolver from JWT claims
-- checksum: 497ccbda6bcd4585816b404494c715a7f6b9e7bd22c50c6ce84b60558d34cf6a
+- kind: fix
+- message: fix: Fix prisma client singleton hot-reload leak (#3723)
+- checksum: 17c4da364793799669a6c5dc5b08fb836b4ceefd2f65099570d093d87dfb92c2
