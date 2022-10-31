@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2719 / 37897
+Progress: 2720 / 37897
 
-- `2022-10-28T19:17:31Z` — **Diego Alvarez**: Add monorepo workspace bootstrap
 - `2022-10-28T19:23:44Z` — **Diego Alvarez**: feat: Add user authentication registration endpoint across packages
 - `2022-10-28T20:02:34Z` — **Grace Osei**: fix: Fix department soft-delete filtering for multi-tenant path
 - `2022-10-29T03:14:05Z` — **Grace Osei**: Add RBAC deny-path coverage
@@ -44,3 +43,4 @@ Progress: 2719 / 37897
 - `2022-10-31T10:53:03Z` — **Leo Petrov**: Fix password hash comparison timing leak path
 - `2022-10-31T11:25:12Z` — **Marcus Webb**: feat: Add department model and CRUD routes
 - `2022-10-31T11:43:02Z` — **Marcus Webb**: refactor: Simplify organization repository queries in API gateway
+- `2022-10-31T11:55:37Z` — **Hannah Lind**: docs: Document architecture decision for monorepo (#3720)
