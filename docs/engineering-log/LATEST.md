@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2708
-- when: 2022-10-31T06:02:37Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 2709
+- when: 2022-10-31T07:00:00Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: chore
-- message: Sync .env.example with new auth vars
-- checksum: 0ea9b6195fb1a19b694294c0d7fa06e4ddd1dbfa1b9ba1ed91ef2f77294403fe
+- kind: feat
+- message: Add initial Prisma schema for organizations
+- checksum: 02139f485290ca0d1a5cbc8daa96d1dd85057e60bc811e3638a55d665b66e00a
