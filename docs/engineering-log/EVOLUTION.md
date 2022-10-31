@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2705 / 37897
+Progress: 2706 / 37897
 
-- `2022-10-28T08:41:39Z` — **Theo Martin**: perf: Reduce N+1 on team member listing across packages
 - `2022-10-28T09:00:06Z` — **Leo Petrov**: Add OpenAPI swagger plugin registration
 - `2022-10-28T10:49:30Z` — **Jonah Blake**: Add environment config validation with zod
 - `2022-10-28T11:24:55Z` — **Diego Alvarez**: Refactor error response envelope format with better error codes
@@ -44,3 +43,4 @@ Progress: 2705 / 37897
 - `2022-10-30T17:40:27Z` — **Grace Osei**: feat: Add environment config validation with zod
 - `2022-10-30T20:39:46Z` — **Marcus Webb**: Fix session refresh race on concurrent tabs behind feature flag
 - `2022-10-31T01:12:57Z` — **Hannah Lind**: Fix password hash comparison timing leak path for multi-tenant path
+- `2022-10-31T02:32:33Z` — **Priya Nair**: feat: Add Next.js app shell and routing
