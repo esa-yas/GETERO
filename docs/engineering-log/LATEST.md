@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2738
-- when: 2022-10-31T20:42:54Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 2739
+- when: 2022-10-31T20:45:28Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
 - kind: feat
-- message: Add tenant context resolver from JWT claims in API gateway
-- checksum: 4f991f6e66cffed53e2827e38e0175fb2f425199e443022ac4e40ff026f94882
+- message: feat: Add health check endpoints for API in API gateway
+- checksum: f6b6db95802699b4c3ee343a2d4224cddf3d843fe4a69aed63d05f3e7af8ed88
