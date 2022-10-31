@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2720
-- when: 2022-10-31T11:55:37Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 2721
+- when: 2022-10-31T11:56:05Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Document architecture decision for monorepo (#3720)
-- checksum: 723f30438cf5033b0879a24bf546b080f9d8b0a21cfc370228eed2281638f76b
+- kind: perf
+- message: perf: Reduce N+1 on team member listing
+- checksum: 3f0294b535de732e7609745c26b727e8d9e3afb41ac42dc21cc5769ffdc1c07e
