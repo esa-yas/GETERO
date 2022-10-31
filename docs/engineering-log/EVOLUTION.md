@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2709 / 37897
+Progress: 2710 / 37897
 
-- `2022-10-28T13:19:37Z` — **Amira Hassan**: docs: Document architecture decision for monorepo for multi-tenant path
 - `2022-10-28T13:23:56Z` — **Leo Petrov**: feat: Add environment config validation with zod
 - `2022-10-28T13:37:47Z` — **Leo Petrov**: feat: Add health check endpoints for API
 - `2022-10-28T15:26:36Z` — **Leo Petrov**: fix: Fix prisma client singleton hot-reload leak
@@ -44,3 +43,4 @@ Progress: 2709 / 37897
 - `2022-10-31T04:58:27Z` — **Grace Osei**: Fix password hash comparison timing leak path
 - `2022-10-31T06:02:37Z` — **Leo Petrov**: Sync .env.example with new auth vars
 - `2022-10-31T07:00:00Z` — **Jonah Blake**: Add initial Prisma schema for organizations
+- `2022-10-31T07:00:49Z` — **Elena Rossi**: Fix CORS credentials for local web origin

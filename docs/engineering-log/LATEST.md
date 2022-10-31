@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2709
-- when: 2022-10-31T07:00:00Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 2710
+- when: 2022-10-31T07:00:49Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: feat
-- message: Add initial Prisma schema for organizations
-- checksum: 02139f485290ca0d1a5cbc8daa96d1dd85057e60bc811e3638a55d665b66e00a
+- kind: fix
+- message: Fix CORS credentials for local web origin
+- checksum: 35c6dea7891d4174e053642217204f7c413da5fd841eed9bc85f591a4419e1e7
