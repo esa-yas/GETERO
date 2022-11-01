@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2755 / 37897
+Progress: 2756 / 37897
 
-- `2022-10-31T10:20:11Z` — **Marcus Webb**: Refactor error response envelope format
 - `2022-10-31T10:53:03Z` — **Leo Petrov**: Fix password hash comparison timing leak path
 - `2022-10-31T11:25:12Z` — **Marcus Webb**: feat: Add department model and CRUD routes
 - `2022-10-31T11:43:02Z` — **Marcus Webb**: refactor: Simplify organization repository queries in API gateway
@@ -44,3 +43,4 @@ Progress: 2755 / 37897
 - `2022-11-01T07:42:33Z` — **Amira Hassan**: Add environment config validation with zod after incident review
 - `2022-11-01T08:54:37Z` — **Ava Chen**: Add composite index on users.email
 - `2022-11-01T09:13:27Z` — **Jonah Blake**: feat: Add structured logging with request ids with better error codes
+- `2022-11-01T09:13:29Z` — **Leo Petrov**: Add PostgreSQL docker compose service behind feature flag
