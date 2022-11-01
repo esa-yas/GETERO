@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2743
-- when: 2022-11-01T00:58:46Z
+- commit_index: 2744
+- when: 2022-11-01T02:10:36Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor tenant middleware shared helper with better error codes
-- checksum: a90fe2911580633897359d3973e38b42dbf1d0aee250a9fd77503e2e8e4cdda4
+- kind: docs
+- message: docs: Add ADR for JWT session strategy in API gateway
+- checksum: 43433e8a37634ef97f20737a28efe56afb731190397e7b8ff9b27315fad8a745
