@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2757
-- when: 2022-11-01T09:40:16Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 2758
+- when: 2022-11-01T10:12:50Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add RBAC middleware for protected routes in API gateway
-- checksum: 750608aec2c3ecf49da504d1beacfa46dfda0c8384ce9a54139c977d5e6ef9cc
+- kind: test
+- message: Add organization isolation query tests with better error codes
+- checksum: 4939f14a04096ac92b52b15e1dad93eadbcf662121ac4ca9b63c9f8f45441613
