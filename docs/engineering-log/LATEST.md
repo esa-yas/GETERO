@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2760
-- when: 2022-11-01T10:40:42Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 2761
+- when: 2022-11-01T10:41:52Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix session refresh race on concurrent tabs after incident review
-- checksum: d1650d6be3b7158d422b3a6e2d7f02c6a367840342f3e6a0243414121aea66f8
+- kind: refactor
+- message: refactor: Refactor tenant middleware shared helper after incident review
+- checksum: 378e3ae5075d9163f6ee99e84a8ebf1830148cc880ba5873f114c1cfd7a67829
