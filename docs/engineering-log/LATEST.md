@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2751
-- when: 2022-11-01T07:22:20Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 2752
+- when: 2022-11-01T07:37:06Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add PostgreSQL docker compose service with better error codes
-- checksum: e97348b7e8d12952622db9afd293bc72657f35f05ad98c77e5e368c45b4c9534
+- kind: fix
+- message: fix: Fix unique email constraint across tenants (#3752)
+- checksum: b22d87db9df1088ab2c2d367888a1b888a2d7fc3f8d5dbba7f69f5f932a92534
