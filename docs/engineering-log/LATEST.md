@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2756
-- when: 2022-11-01T09:13:29Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 2757
+- when: 2022-11-01T09:40:16Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
 - kind: feat
-- message: Add PostgreSQL docker compose service behind feature flag
-- checksum: d67ebae5f0990cc7c46bc31e461a83f27a37ac0ffcbc2afe96784be075867e26
+- message: feat: Add RBAC middleware for protected routes in API gateway
+- checksum: 750608aec2c3ecf49da504d1beacfa46dfda0c8384ce9a54139c977d5e6ef9cc
