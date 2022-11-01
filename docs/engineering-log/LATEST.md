@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2767
-- when: 2022-11-01T15:59:30Z
+- commit_index: 2768
+- when: 2022-11-01T17:10:45Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
 - kind: refactor
-- message: Refactor tenant middleware shared helper across packages
-- checksum: 7230c6c10b06c5f754f474779a4f48fd625720b62921456084de7caf17e63235
+- message: refactor: Simplify organization repository queries with better error codes
+- checksum: 3bf5e5e916df883754ab04239c313d2a3287fc54a6de3cc31ab9da00ca0b45ca
