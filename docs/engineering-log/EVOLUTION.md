@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2764 / 37897
+Progress: 2765 / 37897
 
-- `2022-10-31T14:22:30Z` — **Elena Rossi**: test: Add unit tests for password hashing helpers behind feature flag
 - `2022-10-31T15:01:19Z` — **Jonah Blake**: Rotate default JWT secrets in examples only in API gateway
 - `2022-10-31T15:32:52Z` — **Priya Nair**: Add composite index on users.email with better error codes
 - `2022-10-31T15:48:46Z` — **Ava Chen**: feat: Add login page and auth form validation (#3728)
@@ -44,3 +43,4 @@ Progress: 2764 / 37897
 - `2022-11-01T11:35:28Z` — **Elena Rossi**: fix: Fix CORS credentials for local web origin after incident review
 - `2022-11-01T14:24:24Z` — **Priya Nair**: Sanitize error messages in production mode
 - `2022-11-01T15:05:06Z` — **Ava Chen**: Fix unique email constraint across tenants
+- `2022-11-01T15:43:15Z` — **Ava Chen**: Fix unique email constraint across tenants across packages
