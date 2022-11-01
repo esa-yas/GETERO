@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2762
-- when: 2022-11-01T11:35:28Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 2763
+- when: 2022-11-01T14:24:24Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix CORS credentials for local web origin after incident review
-- checksum: a579bdd324e741db07365e2e88fd3752730372a4b2cc97c0d9303224050ab3cb
+- kind: security
+- message: Sanitize error messages in production mode
+- checksum: 58182483728136606144d49533b76edea3a6c1422714828159983836cd2fd0a2
