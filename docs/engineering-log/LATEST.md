@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2765
-- when: 2022-11-01T15:43:15Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 2766
+- when: 2022-11-01T15:44:20Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix unique email constraint across tenants across packages
-- checksum: 0b5a583edb964e2850025b4158b2b034a010310bf505c65459f583438e4453f2
+- kind: test
+- message: test: Add unit tests for password hashing helpers in API gateway
+- checksum: 743d7193c7215f4b2b41123d308c4a9afc1d89b1691b77a02870697560176035
