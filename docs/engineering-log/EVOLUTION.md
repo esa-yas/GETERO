@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2775 / 37897
+Progress: 2776 / 37897
 
-- `2022-10-31T18:42:44Z` — **Hannah Lind**: Add RBAC deny-path coverage for multi-tenant path
 - `2022-10-31T19:43:10Z` — **Hannah Lind**: test: Add organization isolation query tests behind feature flag
 - `2022-10-31T20:42:54Z` — **Hannah Lind**: Add tenant context resolver from JWT claims in API gateway
 - `2022-10-31T20:45:28Z` — **Diego Alvarez**: feat: Add health check endpoints for API in API gateway
@@ -44,3 +43,4 @@ Progress: 2775 / 37897
 - `2022-11-01T19:22:59Z` — **Leo Petrov**: Add RBAC deny-path coverage after incident review
 - `2022-11-01T19:25:16Z` — **Theo Martin**: fix: Fix organizationId null on first login for multi-tenant path
 - `2022-11-01T19:50:20Z` — **Kai Nakamura**: docs: Update contributing guidelines for API modules
+- `2022-11-01T20:57:41Z` — **Theo Martin**: Fix password hash comparison timing leak path behind feature flag
