@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2741
-- when: 2022-10-31T23:17:53Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 2742
+- when: 2022-11-01T00:11:41Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
 - kind: docs
-- message: docs: Clarify local development bootstrap steps
-- checksum: c14cc5f69df6419e4081dceabc9e4f940366d6c98e947c2eed07ab7da75b00e7
+- message: docs: Document multi-tenancy isolation rules
+- checksum: b45ec94ccd67b840c07e5e9084059586aa19079e5119be99a7c002eab918fac5
