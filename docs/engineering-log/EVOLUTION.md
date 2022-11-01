@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2744 / 37897
+Progress: 2745 / 37897
 
-- `2022-10-31T01:12:57Z` — **Hannah Lind**: Fix password hash comparison timing leak path for multi-tenant path
 - `2022-10-31T02:32:33Z` — **Priya Nair**: feat: Add Next.js app shell and routing
 - `2022-10-31T04:58:27Z` — **Grace Osei**: Fix password hash comparison timing leak path
 - `2022-10-31T06:02:37Z` — **Leo Petrov**: Sync .env.example with new auth vars
@@ -44,3 +43,4 @@ Progress: 2744 / 37897
 - `2022-11-01T00:11:41Z` — **Noah Okonkwo**: docs: Document multi-tenancy isolation rules
 - `2022-11-01T00:58:46Z` — **Elena Rossi**: Refactor tenant middleware shared helper with better error codes
 - `2022-11-01T02:10:36Z` — **Elena Rossi**: docs: Add ADR for JWT session strategy in API gateway
+- `2022-11-01T03:54:37Z` — **Ava Chen**: perf: Cache permission sets in request context in API gateway
