@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2761
-- when: 2022-11-01T10:41:52Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 2762
+- when: 2022-11-01T11:35:28Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor tenant middleware shared helper after incident review
-- checksum: 378e3ae5075d9163f6ee99e84a8ebf1830148cc880ba5873f114c1cfd7a67829
+- kind: fix
+- message: fix: Fix CORS credentials for local web origin after incident review
+- checksum: a579bdd324e741db07365e2e88fd3752730372a4b2cc97c0d9303224050ab3cb
