@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2768
-- when: 2022-11-01T17:10:45Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 2769
+- when: 2022-11-01T17:22:04Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Simplify organization repository queries with better error codes
-- checksum: 3bf5e5e916df883754ab04239c313d2a3287fc54a6de3cc31ab9da00ca0b45ca
+- kind: fix
+- message: Fix CORS credentials for local web origin
+- checksum: 41a3f23af4cc85552dccc2eb8438f77bb200370c1d96d0a2b90af1ffe985bb10

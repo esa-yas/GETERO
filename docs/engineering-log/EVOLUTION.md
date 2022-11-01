@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2768 / 37897
+Progress: 2769 / 37897
 
-- `2022-10-31T15:56:31Z` — **Priya Nair**: Adjust CI cache keys for node modules for multi-tenant path
 - `2022-10-31T16:13:56Z` — **Riley Brooks**: test: Add organization isolation query tests behind feature flag
 - `2022-10-31T16:26:24Z` — **Elena Rossi**: Add user authentication registration endpoint behind feature flag
 - `2022-10-31T17:00:44Z` — **Marcus Webb**: Add Next.js app shell and routing behind feature flag
@@ -44,3 +43,4 @@ Progress: 2768 / 37897
 - `2022-11-01T15:44:20Z` — **Priya Nair**: test: Add unit tests for password hashing helpers in API gateway
 - `2022-11-01T15:59:30Z` — **Elena Rossi**: Refactor tenant middleware shared helper across packages
 - `2022-11-01T17:10:45Z` — **Elena Rossi**: refactor: Simplify organization repository queries with better error codes
+- `2022-11-01T17:22:04Z` — **Kai Nakamura**: Fix CORS credentials for local web origin
