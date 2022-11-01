@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2771
-- when: 2022-11-01T17:52:41Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 2772
+- when: 2022-11-01T19:18:20Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
 - kind: fix
-- message: fix: Fix invite token expiry timezone bug
-- checksum: 87a7a17511a627d4c14d35a81c7afeb4b9f41ba41da58b269e6d738b7d13f243
+- message: fix: Fix CORS credentials for local web origin with better error codes
+- checksum: 4145b10ba0476d800d86c5aa808c0bd9307fcb32f8b5ac2cc4dba9c642df5baf
