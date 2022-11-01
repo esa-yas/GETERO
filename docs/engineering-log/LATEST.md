@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2748
-- when: 2022-11-01T07:05:54Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 2749
+- when: 2022-11-01T07:07:32Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: security
-- message: security: Harden password policy validation (#3748)
-- checksum: 1add83d4fb25b737e97514d01bb6e38ed9f23f68b856849a7f6c6035b49a6f3f
+- kind: docs
+- message: docs: Add ADR for JWT session strategy
+- checksum: c785d7e1eacfda855fa7f97af9d4d21c1e02e6e0d4497ffc39f704ca4d415fc6

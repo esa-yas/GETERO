@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2748 / 37897
+Progress: 2749 / 37897
 
-- `2022-10-31T07:00:00Z` — **Jonah Blake**: Add initial Prisma schema for organizations
 - `2022-10-31T07:00:49Z` — **Elena Rossi**: Fix CORS credentials for local web origin
 - `2022-10-31T07:13:36Z` — **Kai Nakamura**: docs: Clarify local development bootstrap steps (#3711)
 - `2022-10-31T07:40:58Z` — **Leo Petrov**: Extract pagination utility for list endpoints
@@ -44,3 +43,4 @@ Progress: 2748 / 37897
 - `2022-11-01T04:33:08Z` — **Amira Hassan**: Fix missing index on audit_logs.created_at for multi-tenant path
 - `2022-11-01T05:28:50Z` — **Amira Hassan**: Fix unique email constraint across tenants
 - `2022-11-01T07:05:54Z` — **Riley Brooks**: security: Harden password policy validation (#3748)
+- `2022-11-01T07:07:32Z` — **Theo Martin**: docs: Add ADR for JWT session strategy
