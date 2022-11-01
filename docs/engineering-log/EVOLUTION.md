@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2773 / 37897
+Progress: 2774 / 37897
 
-- `2022-10-31T17:47:11Z` — **Leo Petrov**: fix: Fix JWT expiry skew between api nodes
 - `2022-10-31T18:09:28Z` — **Elena Rossi**: refactor: Refactor tenant middleware shared helper across packages
 - `2022-10-31T18:42:44Z` — **Hannah Lind**: Add RBAC deny-path coverage for multi-tenant path
 - `2022-10-31T19:43:10Z` — **Hannah Lind**: test: Add organization isolation query tests behind feature flag
@@ -44,3 +43,4 @@ Progress: 2773 / 37897
 - `2022-11-01T17:52:41Z` — **Elena Rossi**: fix: Fix invite token expiry timezone bug
 - `2022-11-01T19:18:20Z` — **Kai Nakamura**: fix: Fix CORS credentials for local web origin with better error codes
 - `2022-11-01T19:22:59Z` — **Leo Petrov**: Add RBAC deny-path coverage after incident review
+- `2022-11-01T19:25:16Z` — **Theo Martin**: fix: Fix organizationId null on first login for multi-tenant path

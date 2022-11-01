@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2773
-- when: 2022-11-01T19:22:59Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 2774
+- when: 2022-11-01T19:25:16Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: test
-- message: Add RBAC deny-path coverage after incident review
-- checksum: 584683b2bb761ee391ff95cf06c5bc3b1d9208f1086485cb1d86f15b9fc7bc1e
+- kind: fix
+- message: fix: Fix organizationId null on first login for multi-tenant path
+- checksum: 157bc95e21b07a3697f0bd94777b3036620fee29f01785f2292ef7433d931a0b
