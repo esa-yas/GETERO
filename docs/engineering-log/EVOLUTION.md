@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2808 / 37897
+Progress: 2809 / 37897
 
-- `2022-11-01T17:22:04Z` — **Kai Nakamura**: Fix CORS credentials for local web origin
 - `2022-11-01T17:26:10Z` — **Leo Petrov**: fix: Fix missing index on audit_logs.created_at with better error codes
 - `2022-11-01T17:52:41Z` — **Elena Rossi**: fix: Fix invite token expiry timezone bug
 - `2022-11-01T19:18:20Z` — **Kai Nakamura**: fix: Fix CORS credentials for local web origin with better error codes
@@ -44,3 +43,4 @@ Progress: 2808 / 37897
 - `2022-11-02T18:02:42Z` — **Amira Hassan**: Add unit tests for password hashing helpers behind feature flag
 - `2022-11-02T18:42:44Z` — **Elena Rossi**: Refactor error response envelope format across packages
 - `2022-11-02T18:59:20Z` — **Kai Nakamura**: Add environment config validation with zod after incident review
+- `2022-11-02T19:07:27Z` — **Riley Brooks**: refactor: Refactor auth service into modular handlers
