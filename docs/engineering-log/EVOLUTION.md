@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2788 / 37897
+Progress: 2789 / 37897
 
-- `2022-11-01T07:07:32Z` — **Theo Martin**: docs: Add ADR for JWT session strategy
 - `2022-11-01T07:15:06Z` — **Kai Nakamura**: feat: Add user authentication registration endpoint for multi-tenant path
 - `2022-11-01T07:22:20Z` — **Grace Osei**: feat: Add PostgreSQL docker compose service with better error codes
 - `2022-11-01T07:37:06Z` — **Marcus Webb**: fix: Fix unique email constraint across tenants (#3752)
@@ -44,3 +43,4 @@ Progress: 2788 / 37897
 - `2022-11-02T07:03:09Z` — **Theo Martin**: Add Next.js app shell and routing
 - `2022-11-02T07:15:03Z` — **Jonah Blake**: security: Enforce helmet security headers on API after incident review
 - `2022-11-02T08:22:21Z` — **Riley Brooks**: Add environment config validation with zod
+- `2022-11-02T09:17:56Z` — **Kai Nakamura**: Add rate limiting to auth endpoints
