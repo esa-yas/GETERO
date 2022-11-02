@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2806
-- when: 2022-11-02T18:02:42Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 2807
+- when: 2022-11-02T18:42:44Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: test
-- message: Add unit tests for password hashing helpers behind feature flag
-- checksum: 4f127326972b0fad29089a2dab2bc1171589a75d6b8334479da298c385d79dda
+- kind: refactor
+- message: Refactor error response envelope format across packages
+- checksum: c29e108e60a69955a747a416fa8305b8411f8bda3f0ba417a420a96521b56568
