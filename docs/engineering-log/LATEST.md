@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2807
-- when: 2022-11-02T18:42:44Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 2808
+- when: 2022-11-02T18:59:20Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor error response envelope format across packages
-- checksum: c29e108e60a69955a747a416fa8305b8411f8bda3f0ba417a420a96521b56568
+- kind: feat
+- message: Add environment config validation with zod after incident review
+- checksum: 01d12022e3384ef644a3e76c6e445343bbe5e5b6ff98181c9230571bebdeba11
