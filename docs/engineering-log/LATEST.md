@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2777
-- when: 2022-11-01T22:54:02Z
+- commit_index: 2778
+- when: 2022-11-02T01:51:35Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add organization isolation query tests after incident review
-- checksum: 12848335d3a347f4294a864a69a85b5bd14049e0f4ed1fbfc19b258ead145792
+- kind: fix
+- message: fix: Fix JWT expiry skew between api nodes
+- checksum: 6960176bf112d84688ad855f73097f169202c596d18cdfeca5717fea1dd203a6
