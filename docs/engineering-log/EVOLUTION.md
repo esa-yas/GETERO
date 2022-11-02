@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2797 / 37897
+Progress: 2798 / 37897
 
-- `2022-11-01T10:12:50Z` — **Ava Chen**: Add organization isolation query tests with better error codes
 - `2022-11-01T10:15:07Z` — **Hannah Lind**: Add organization create/list API
 - `2022-11-01T10:40:42Z` — **Elena Rossi**: fix: Fix session refresh race on concurrent tabs after incident review
 - `2022-11-01T10:41:52Z` — **Sofia Park**: refactor: Refactor tenant middleware shared helper after incident review
@@ -44,3 +43,4 @@ Progress: 2797 / 37897
 - `2022-11-02T13:20:29Z` — **Riley Brooks**: Pin pnpm workspace package versions after incident review
 - `2022-11-02T13:31:33Z` — **Hannah Lind**: refactor: Refactor error response envelope format
 - `2022-11-02T14:18:15Z` — **Hannah Lind**: Adjust CI cache keys for node modules with better error codes
+- `2022-11-02T14:22:55Z` — **Marcus Webb**: docs: Document multi-tenancy isolation rules after incident review
