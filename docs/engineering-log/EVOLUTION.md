@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2812 / 37897
+Progress: 2813 / 37897
 
-- `2022-11-01T19:22:59Z` — **Leo Petrov**: Add RBAC deny-path coverage after incident review
 - `2022-11-01T19:25:16Z` — **Theo Martin**: fix: Fix organizationId null on first login for multi-tenant path
 - `2022-11-01T19:50:20Z` — **Kai Nakamura**: docs: Update contributing guidelines for API modules
 - `2022-11-01T20:57:41Z` — **Theo Martin**: Fix password hash comparison timing leak path behind feature flag
@@ -44,3 +43,4 @@ Progress: 2812 / 37897
 - `2022-11-02T19:12:09Z` — **Priya Nair**: Fix missing index on audit_logs.created_at across packages
 - `2022-11-02T19:58:07Z` — **Jonah Blake**: perf: Reduce N+1 on team member listing
 - `2022-11-02T19:59:55Z` — **Jonah Blake**: test: Add unit tests for password hashing helpers
+- `2022-11-02T21:43:12Z` — **Ava Chen**: Fix organizationId null on first login with better error codes
