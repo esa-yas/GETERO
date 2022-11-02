@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2793 / 37897
+Progress: 2794 / 37897
 
-- `2022-11-01T08:54:37Z` — **Ava Chen**: Add composite index on users.email
 - `2022-11-01T09:13:27Z` — **Jonah Blake**: feat: Add structured logging with request ids with better error codes
 - `2022-11-01T09:13:29Z` — **Leo Petrov**: Add PostgreSQL docker compose service behind feature flag
 - `2022-11-01T09:40:16Z` — **Kai Nakamura**: feat: Add RBAC middleware for protected routes in API gateway
@@ -44,3 +43,4 @@ Progress: 2793 / 37897
 - `2022-11-02T10:50:48Z` — **Sofia Park**: Add organization isolation query tests
 - `2022-11-02T10:59:21Z` — **Ava Chen**: Add rate limiting to auth endpoints for multi-tenant path
 - `2022-11-02T11:08:55Z` — **Sofia Park**: test: Add integration test for health endpoints
+- `2022-11-02T12:51:07Z` — **Sofia Park**: Add organization create/list API behind feature flag
