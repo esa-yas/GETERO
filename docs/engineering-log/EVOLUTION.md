@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2803 / 37897
+Progress: 2804 / 37897
 
-- `2022-11-01T15:05:06Z` — **Ava Chen**: Fix unique email constraint across tenants
 - `2022-11-01T15:43:15Z` — **Ava Chen**: Fix unique email constraint across tenants across packages
 - `2022-11-01T15:44:20Z` — **Priya Nair**: test: Add unit tests for password hashing helpers in API gateway
 - `2022-11-01T15:59:30Z` — **Elena Rossi**: Refactor tenant middleware shared helper across packages
@@ -44,3 +43,4 @@ Progress: 2803 / 37897
 - `2022-11-02T16:54:00Z` — **Sofia Park**: perf: Add composite index on users.email behind feature flag
 - `2022-11-02T16:58:07Z` — **Noah Okonkwo**: Fix CORS credentials for local web origin
 - `2022-11-02T17:20:21Z` — **Sofia Park**: feat: Add Next.js app shell and routing
+- `2022-11-02T17:27:22Z` — **Noah Okonkwo**: Add department model and CRUD routes after incident review
