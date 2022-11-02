@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2802
-- when: 2022-11-02T16:58:07Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 2803
+- when: 2022-11-02T17:20:21Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix CORS credentials for local web origin
-- checksum: 9e3c42d3ed3d78ab0bc5191e4a6f3036175953d4f9299df5999bbc97bd6f114b
+- kind: feat
+- message: feat: Add Next.js app shell and routing
+- checksum: 1b2845e232933d0ca7ba588204b5f09b4acb5585b5a24dcc31f482fd195cf2f6
