@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2785
-- when: 2022-11-02T07:01:24Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 2786
+- when: 2022-11-02T07:03:09Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: test
-- message: Add auth login happy-path test after incident review
-- checksum: d29066fb85be6545eb2c6a78d971baed477de1117a946645ef23bbc26fb37232
+- kind: feat
+- message: Add Next.js app shell and routing
+- checksum: 36a4f7cd9eb3a95765e4440fcc314106b5db7945c54a0cb0542b253406502983
