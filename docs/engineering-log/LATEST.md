@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2799
-- when: 2022-11-02T14:26:34Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 2800
+- when: 2022-11-02T16:53:19Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix unique email constraint across tenants across packages
-- checksum: 6886c9c0b1cc375a63703da22bf240a88f832a6be152cd067fd28e6f1d08de2f
+- kind: feat
+- message: feat: Add structured logging with request ids with better error codes
+- checksum: 0bc834f75d5b38704a7a0708863e9163d78685be7ed811a03ef49144ee750fb3
