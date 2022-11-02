@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2792
-- when: 2022-11-02T10:59:21Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 2793
+- when: 2022-11-02T11:08:55Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: security
-- message: Add rate limiting to auth endpoints for multi-tenant path
-- checksum: d7d199be785f1bd1e1fd65002c87eb701e1ca090fe24658e856c012f51fc6c7f
+- kind: test
+- message: test: Add integration test for health endpoints
+- checksum: ea171e0d1d9b7fcb198f3158b6ef98b4035ce9b1898316ae594a11242654b4e3
