@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2813
-- when: 2022-11-02T21:43:12Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 2814
+- when: 2022-11-02T23:19:50Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix organizationId null on first login with better error codes
-- checksum: e14857a1c32f1500b82548355be439b769a2987254fd9fa61802cb7dbeabe500
+- kind: test
+- message: Add auth login happy-path test after incident review
+- checksum: d8c68785aed182177eef53607c144417413673fe96ba9533b092d23733318950
