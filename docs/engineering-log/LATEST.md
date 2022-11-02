@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2790
-- when: 2022-11-02T09:29:31Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 2791
+- when: 2022-11-02T10:50:48Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor tenant middleware shared helper (#3790)
-- checksum: 85072139631bd61c68c509aaeaa56beea1e38409b48b9c2474d19cfbe8554409
+- kind: test
+- message: Add organization isolation query tests
+- checksum: e2dd003afc425c92c4f29d142351d47fdcaf1b61efdad45ba61b9bfedb006b96
