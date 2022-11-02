@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2787
-- when: 2022-11-02T07:15:03Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 2788
+- when: 2022-11-02T08:22:21Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: security
-- message: security: Enforce helmet security headers on API after incident review
-- checksum: 13e43c78a3ced3df58ac3a64c0d6a51fa4a518a54547926fdef3874dd0b9f60c
+- kind: feat
+- message: Add environment config validation with zod
+- checksum: 8be0d7da47c03ef8b7e365dbb9f898163174dbec1e8756e767c065b5fc4e6c22
