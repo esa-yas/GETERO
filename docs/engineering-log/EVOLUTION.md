@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2805 / 37897
+Progress: 2806 / 37897
 
-- `2022-11-01T15:44:20Z` — **Priya Nair**: test: Add unit tests for password hashing helpers in API gateway
 - `2022-11-01T15:59:30Z` — **Elena Rossi**: Refactor tenant middleware shared helper across packages
 - `2022-11-01T17:10:45Z` — **Elena Rossi**: refactor: Simplify organization repository queries with better error codes
 - `2022-11-01T17:22:04Z` — **Kai Nakamura**: Fix CORS credentials for local web origin
@@ -44,3 +43,4 @@ Progress: 2805 / 37897
 - `2022-11-02T17:20:21Z` — **Sofia Park**: feat: Add Next.js app shell and routing
 - `2022-11-02T17:27:22Z` — **Noah Okonkwo**: Add department model and CRUD routes after incident review
 - `2022-11-02T17:53:29Z` — **Riley Brooks**: feat: Add audit log table and write helper across packages
+- `2022-11-02T18:02:42Z` — **Amira Hassan**: Add unit tests for password hashing helpers behind feature flag

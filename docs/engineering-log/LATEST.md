@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2805
-- when: 2022-11-02T17:53:29Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 2806
+- when: 2022-11-02T18:02:42Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add audit log table and write helper across packages
-- checksum: e12a9647b2c33dd755edd074cab652d049c3fa77bfc1e82352ee442100e177f7
+- kind: test
+- message: Add unit tests for password hashing helpers behind feature flag
+- checksum: 4f127326972b0fad29089a2dab2bc1171589a75d6b8334479da298c385d79dda
