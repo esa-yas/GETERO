@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2798
-- when: 2022-11-02T14:22:55Z
+- commit_index: 2799
+- when: 2022-11-02T14:26:34Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Document multi-tenancy isolation rules after incident review
-- checksum: 102adae1fa333f67ae89f502327f8111046f37e2def3101e20e5befc9cabaccc
+- kind: fix
+- message: Fix unique email constraint across tenants across packages
+- checksum: 6886c9c0b1cc375a63703da22bf240a88f832a6be152cd067fd28e6f1d08de2f
