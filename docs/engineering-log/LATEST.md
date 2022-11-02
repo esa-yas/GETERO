@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2795
-- when: 2022-11-02T13:20:29Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 2796
+- when: 2022-11-02T13:31:33Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: chore
-- message: Pin pnpm workspace package versions after incident review
-- checksum: e11b6900b10461f972be134410f5155280d94a8ae69a3f1d26d432a49f52bfe3
+- kind: refactor
+- message: refactor: Refactor error response envelope format
+- checksum: e0258df0bb0f7db085fe298a4e2c0c745108ef259c1ff4193df8d7f04fa5cd46
