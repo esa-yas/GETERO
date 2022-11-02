@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2809
-- when: 2022-11-02T19:07:27Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 2810
+- when: 2022-11-02T19:12:09Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor auth service into modular handlers
-- checksum: 54d2d42f12ea3ea56af80828ce78b7edf7c3525b0b33b5fa2fbac82e6cea366d
+- kind: fix
+- message: Fix missing index on audit_logs.created_at across packages
+- checksum: 263ec99e681a09b202c3d7f176f721a01c708741fc3b6cdb3b0574c7657fe168
