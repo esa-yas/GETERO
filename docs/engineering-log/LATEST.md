@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2786
-- when: 2022-11-02T07:03:09Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 2787
+- when: 2022-11-02T07:15:03Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: feat
-- message: Add Next.js app shell and routing
-- checksum: 36a4f7cd9eb3a95765e4440fcc314106b5db7945c54a0cb0542b253406502983
+- kind: security
+- message: security: Enforce helmet security headers on API after incident review
+- checksum: 13e43c78a3ced3df58ac3a64c0d6a51fa4a518a54547926fdef3874dd0b9f60c
