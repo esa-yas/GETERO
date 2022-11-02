@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2796
-- when: 2022-11-02T13:31:33Z
+- commit_index: 2797
+- when: 2022-11-02T14:18:15Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor error response envelope format
-- checksum: e0258df0bb0f7db085fe298a4e2c0c745108ef259c1ff4193df8d7f04fa5cd46
+- kind: chore
+- message: Adjust CI cache keys for node modules with better error codes
+- checksum: a12f6155470663c6213959c2e952b27440c9b457d648022d505517adee9c2228
