@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2781
-- when: 2022-11-02T03:46:24Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 2782
+- when: 2022-11-02T04:05:58Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add integration test for health endpoints
-- checksum: 09ecf03780269273fc06c9df1307055e82fec57170dad4a9d3626b68b1fa0f04
+- kind: fix
+- message: fix: Fix invite token expiry timezone bug for multi-tenant path
+- checksum: 966873732051551b973749515a69978c22ad7cc83b4f556e956d6727a83c2c5c
