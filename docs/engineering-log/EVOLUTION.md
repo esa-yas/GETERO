@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2783 / 37897
+Progress: 2784 / 37897
 
-- `2022-11-01T02:10:36Z` — **Elena Rossi**: docs: Add ADR for JWT session strategy in API gateway
 - `2022-11-01T03:54:37Z` — **Ava Chen**: perf: Cache permission sets in request context in API gateway
 - `2022-11-01T04:33:08Z` — **Amira Hassan**: Fix missing index on audit_logs.created_at for multi-tenant path
 - `2022-11-01T05:28:50Z` — **Amira Hassan**: Fix unique email constraint across tenants
@@ -44,3 +43,4 @@ Progress: 2783 / 37897
 - `2022-11-02T03:46:24Z` — **Noah Okonkwo**: test: Add integration test for health endpoints
 - `2022-11-02T04:05:58Z` — **Ava Chen**: fix: Fix invite token expiry timezone bug for multi-tenant path
 - `2022-11-02T04:42:17Z` — **Elena Rossi**: test: Add RBAC deny-path coverage after incident review
+- `2022-11-02T05:38:37Z` — **Elena Rossi**: Add composite index on users.email
