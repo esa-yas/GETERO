@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2822
-- when: 2022-11-03T08:38:21Z
+- commit_index: 2823
+- when: 2022-11-03T08:44:35Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: feat
-- message: Add role and permission seed data
-- checksum: 22bf5494cacf1c5fbb2cb918b7e0591c7c1a32f88e04db9282be47286b98ff21
+- kind: chore
+- message: Upgrade TypeScript toolchain
+- checksum: 14e291f582b9fce2fdc161d9586f17e0e06a18f5d9f89dd4c83c5bedb777997a
