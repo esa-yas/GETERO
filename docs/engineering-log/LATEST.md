@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2823
-- when: 2022-11-03T08:44:35Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 2824
+- when: 2022-11-03T08:47:03Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: chore
-- message: Upgrade TypeScript toolchain
-- checksum: 14e291f582b9fce2fdc161d9586f17e0e06a18f5d9f89dd4c83c5bedb777997a
+- kind: refactor
+- message: Simplify organization repository queries
+- checksum: 42244c600682000f14a22f0d484af8d7f67293de417859418cf45ee7c60ccf01
