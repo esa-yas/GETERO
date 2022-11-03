@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2835
-- when: 2022-11-03T16:48:07Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 2836
+- when: 2022-11-03T17:13:21Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: chore
-- message: Adjust CI cache keys for node modules
-- checksum: afd0cb3b0b01ba99073e1075f688670b51af7d6e71b1abf264af4e1d3eb91b21
+- kind: fix
+- message: Fix password hash comparison timing leak path with better error codes
+- checksum: dcf4178255679bc4bc979c1200a943b3cc6f0fe6610ec98e00e47aafbe1cf9a1
