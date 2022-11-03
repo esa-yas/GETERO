@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2825
-- when: 2022-11-03T10:11:45Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 2826
+- when: 2022-11-03T10:17:56Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add refresh token rotation scaffold with better error codes
-- checksum: 338b5a8a34e3d404d54c772e17d07f9a03118263c28b476b16fa189584667f41
+- kind: test
+- message: test: Add integration test for health endpoints
+- checksum: 5d44623480cb3c059d5d79c12e96d3b5bb9fe337cab684dbb948be911357944e
