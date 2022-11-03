@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2821
-- when: 2022-11-03T08:22:23Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 2822
+- when: 2022-11-03T08:38:21Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor error response envelope format behind feature flag
-- checksum: 101631e43901ea36ad6bf80f555070b3fce46f256f45663396cd5120a0018675
+- kind: feat
+- message: Add role and permission seed data
+- checksum: 22bf5494cacf1c5fbb2cb918b7e0591c7c1a32f88e04db9282be47286b98ff21
