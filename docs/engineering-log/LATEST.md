@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2832
-- when: 2022-11-03T14:56:31Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 2833
+- when: 2022-11-03T15:55:00Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add integration test for health endpoints for multi-tenant path
-- checksum: 0181c92532424571c0936dc19a386b5fdd91d05cde783f65b382728bfc82afa9
+- kind: feat
+- message: Add user authentication registration endpoint in API gateway
+- checksum: b69df601abae21d06ff30b103c8868024f5856006bb26ef4bdcdcdccc998a25f
