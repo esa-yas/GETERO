@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2820
-- when: 2022-11-03T08:14:30Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 2821
+- when: 2022-11-03T08:22:23Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: test
-- message: Add organization isolation query tests in API gateway
-- checksum: 8d9128526d17ec2b2614ad377cdab208e4f53bb699eca2cb067b3131fffdede2
+- kind: refactor
+- message: Refactor error response envelope format behind feature flag
+- checksum: 101631e43901ea36ad6bf80f555070b3fce46f256f45663396cd5120a0018675
