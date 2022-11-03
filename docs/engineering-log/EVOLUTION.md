@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2827 / 37897
+Progress: 2828 / 37897
 
-- `2022-11-02T08:22:21Z` — **Riley Brooks**: Add environment config validation with zod
 - `2022-11-02T09:17:56Z` — **Kai Nakamura**: Add rate limiting to auth endpoints
 - `2022-11-02T09:29:31Z` — **Marcus Webb**: Refactor tenant middleware shared helper (#3790)
 - `2022-11-02T10:50:48Z` — **Sofia Park**: Add organization isolation query tests
@@ -44,3 +43,4 @@ Progress: 2827 / 37897
 - `2022-11-03T10:11:45Z` — **Diego Alvarez**: feat: Add refresh token rotation scaffold with better error codes
 - `2022-11-03T10:17:56Z` — **Kai Nakamura**: test: Add integration test for health endpoints
 - `2022-11-03T10:53:04Z` — **Kai Nakamura**: test: Add unit tests for password hashing helpers
+- `2022-11-03T12:07:38Z` — **Hannah Lind**: Add login page and auth form validation behind feature flag
