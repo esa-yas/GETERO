@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2829 / 37897
+Progress: 2830 / 37897
 
-- `2022-11-02T09:29:31Z` — **Marcus Webb**: Refactor tenant middleware shared helper (#3790)
 - `2022-11-02T10:50:48Z` — **Sofia Park**: Add organization isolation query tests
 - `2022-11-02T10:59:21Z` — **Ava Chen**: Add rate limiting to auth endpoints for multi-tenant path
 - `2022-11-02T11:08:55Z` — **Sofia Park**: test: Add integration test for health endpoints
@@ -44,3 +43,4 @@ Progress: 2829 / 37897
 - `2022-11-03T10:53:04Z` — **Kai Nakamura**: test: Add unit tests for password hashing helpers
 - `2022-11-03T12:07:38Z` — **Hannah Lind**: Add login page and auth form validation behind feature flag
 - `2022-11-03T12:13:32Z` — **Amira Hassan**: Sync .env.example with new auth vars
+- `2022-11-03T12:30:54Z` — **Elena Rossi**: security: Add rate limiting to auth endpoints across packages
