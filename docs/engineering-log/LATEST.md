@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2824
-- when: 2022-11-03T08:47:03Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 2825
+- when: 2022-11-03T10:11:45Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: refactor
-- message: Simplify organization repository queries
-- checksum: 42244c600682000f14a22f0d484af8d7f67293de417859418cf45ee7c60ccf01
+- kind: feat
+- message: feat: Add refresh token rotation scaffold with better error codes
+- checksum: 338b5a8a34e3d404d54c772e17d07f9a03118263c28b476b16fa189584667f41
