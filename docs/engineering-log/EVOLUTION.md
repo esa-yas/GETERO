@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2815 / 37897
+Progress: 2816 / 37897
 
-- `2022-11-01T20:57:41Z` — **Theo Martin**: Fix password hash comparison timing leak path behind feature flag
 - `2022-11-01T22:54:02Z` — **Noah Okonkwo**: test: Add organization isolation query tests after incident review
 - `2022-11-02T01:51:35Z` — **Noah Okonkwo**: fix: Fix JWT expiry skew between api nodes
 - `2022-11-02T02:23:24Z` — **Noah Okonkwo**: docs: Document architecture decision for monorepo with better error codes
@@ -44,3 +43,4 @@ Progress: 2815 / 37897
 - `2022-11-02T21:43:12Z` — **Ava Chen**: Fix organizationId null on first login with better error codes
 - `2022-11-02T23:19:50Z` — **Leo Petrov**: Add auth login happy-path test after incident review
 - `2022-11-02T23:44:37Z` — **Noah Okonkwo**: chore: Pin pnpm workspace package versions (#3815)
+- `2022-11-03T04:03:08Z` — **Noah Okonkwo**: Add composite index on users.email across packages
