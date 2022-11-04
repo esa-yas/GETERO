@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2841
-- when: 2022-11-03T20:25:06Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 2842
+- when: 2022-11-04T03:29:42Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Adjust CI cache keys for node modules (#3841)
-- checksum: a5695d60bdaa492898da39f07249f6b57016469de5a0d5ce3ef0ee27a2ad11ff
+- kind: refactor
+- message: Restructure packages shared types layout
+- checksum: d76e7757bf898b48056c332a58a9b1b1366b573658cbf3162fe86ce206c1208f
