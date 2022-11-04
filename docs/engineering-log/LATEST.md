@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2870
-- when: 2022-11-04T16:59:06Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 2871
+- when: 2022-11-04T17:21:00Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: security
-- message: Add rate limiting to auth endpoints
-- checksum: 0fd2cb79cd7946625abf860359cfe35b14662f3ed98e3f76f6d54964b96bcfc0
+- kind: feat
+- message: feat: Add refresh token rotation scaffold
+- checksum: bdae12db2fa7a3b9238d88b597c11cd939768881033da0293599b4c502608ec9
