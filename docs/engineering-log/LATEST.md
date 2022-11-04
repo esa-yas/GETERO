@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2873
-- when: 2022-11-04T18:18:02Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 2874
+- when: 2022-11-04T19:07:08Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
 - kind: feat
-- message: Add OpenAPI swagger plugin registration
-- checksum: 098453a4cbb3b426ce8bc08a4c448f475221b36dbd15d25ccb7a9b3931c0884a
+- message: feat: Add team membership association table after incident review
+- checksum: c63f4cd38d37fa2224155c7a49191aaabe457b3b739163f97b1b66860c4aa5f5
