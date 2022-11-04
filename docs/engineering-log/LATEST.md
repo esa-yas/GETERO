@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2850
-- when: 2022-11-04T08:34:12Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 2851
+- when: 2022-11-04T09:18:18Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix department soft-delete filtering
-- checksum: 38214f3c6b46b975c5b8dd384f1a9923dd75672fcce250d67d66e2120eb95f13
+- kind: perf
+- message: perf: Add composite index on users.email across packages
+- checksum: 7a7c48d274a0d6ab2ef12a608ff07786533a64af9a72a509a68498f20cf9eed1
