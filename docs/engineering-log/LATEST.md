@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2846
-- when: 2022-11-04T07:55:18Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 2847
+- when: 2022-11-04T08:10:43Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor auth service into modular handlers after incident review
-- checksum: d81e60bd7c696ec1660157721774ee6cbb9de66eee13853d60ad9e9e621a71d9
+- kind: docs
+- message: docs: Update contributing guidelines for API modules with better error codes
+- checksum: 0421b4fbd6a10bddd02497391fa23c9709e521a5cce090478dabfd47cf488d08
