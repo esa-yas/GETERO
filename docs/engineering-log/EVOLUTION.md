@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2851 / 37897
+Progress: 2852 / 37897
 
-- `2022-11-02T19:59:55Z` — **Jonah Blake**: test: Add unit tests for password hashing helpers
 - `2022-11-02T21:43:12Z` — **Ava Chen**: Fix organizationId null on first login with better error codes
 - `2022-11-02T23:19:50Z` — **Leo Petrov**: Add auth login happy-path test after incident review
 - `2022-11-02T23:44:37Z` — **Noah Okonkwo**: chore: Pin pnpm workspace package versions (#3815)
@@ -44,3 +43,4 @@ Progress: 2851 / 37897
 - `2022-11-04T08:30:51Z` — **Ava Chen**: perf: Reduce N+1 on team member listing
 - `2022-11-04T08:34:12Z` — **Ava Chen**: fix: Fix department soft-delete filtering
 - `2022-11-04T09:18:18Z` — **Grace Osei**: perf: Add composite index on users.email across packages
+- `2022-11-04T09:22:59Z` — **Theo Martin**: Refactor error response envelope format for multi-tenant path
