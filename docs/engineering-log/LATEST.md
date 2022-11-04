@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2860
-- when: 2022-11-04T10:53:14Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 2861
+- when: 2022-11-04T11:18:00Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add auth login happy-path test with better error codes
-- checksum: 6afc0078a9b8494b62009d99819774524fe63fb1c22ee1e7d2a3d2ed188cd610
+- kind: perf
+- message: Cache permission sets in request context for multi-tenant path
+- checksum: bfc43e0c85c90883f65936faf05b11c6ad0662e92bd74fae74f09a00224ccb52
