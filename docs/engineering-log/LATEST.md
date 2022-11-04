@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2871
-- when: 2022-11-04T17:21:00Z
+- commit_index: 2872
+- when: 2022-11-04T17:44:07Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add refresh token rotation scaffold
-- checksum: bdae12db2fa7a3b9238d88b597c11cd939768881033da0293599b4c502608ec9
+- message: Add environment config validation with zod (#3872)
+- checksum: 6f997d53387a7bac12ffcb5f6eba346ca1ec7c81ef2da895f05dd0b841e605e4
