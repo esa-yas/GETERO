@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2843
-- when: 2022-11-04T05:09:13Z
+- commit_index: 2844
+- when: 2022-11-04T07:01:21Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add RBAC middleware for protected routes
-- checksum: 647ef43cf8e9c9d690d521d94bd09adf98f1e5197b637af068e2e95bba9017b8
+- kind: chore
+- message: Adjust CI cache keys for node modules (#3844)
+- checksum: 1f71e8b81dbc5f4baf12fc891230fcb3eaa4ec47127889bee48fdae47d4777ff
