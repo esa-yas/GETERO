@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2859
-- when: 2022-11-04T10:45:45Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 2860
+- when: 2022-11-04T10:53:14Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: refactor
-- message: Restructure packages shared types layout
-- checksum: 049cbe1f4bd8e65c4be72fc5b28a923440cb03f4ee59cb52b8d94b230f3c64fc
+- kind: test
+- message: test: Add auth login happy-path test with better error codes
+- checksum: 6afc0078a9b8494b62009d99819774524fe63fb1c22ee1e7d2a3d2ed188cd610
