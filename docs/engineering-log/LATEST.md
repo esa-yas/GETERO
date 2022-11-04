@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2849
-- when: 2022-11-04T08:30:51Z
+- commit_index: 2850
+- when: 2022-11-04T08:34:12Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Reduce N+1 on team member listing
-- checksum: bf361d1e85226eaed6d50f575e179e1f824b9b879565de586d83c1cc5bbdc077
+- kind: fix
+- message: fix: Fix department soft-delete filtering
+- checksum: 38214f3c6b46b975c5b8dd384f1a9923dd75672fcce250d67d66e2120eb95f13
