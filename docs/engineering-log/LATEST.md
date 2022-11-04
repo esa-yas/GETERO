@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2853
-- when: 2022-11-04T09:23:54Z
+- commit_index: 2854
+- when: 2022-11-04T09:32:17Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix session refresh race on concurrent tabs after incident review
-- checksum: 709db5cf79e912e4ff97afa2688ed9687e18699c278cb1243ac8a0ca35cbcc31
+- kind: test
+- message: test: Add unit tests for password hashing helpers
+- checksum: 40dbb3f5e6bd32c9c497c092cac455c4698848999fa95dfafca78119d5e47629
