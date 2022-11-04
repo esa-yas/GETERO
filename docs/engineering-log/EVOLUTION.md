@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2842 / 37897
+Progress: 2843 / 37897
 
-- `2022-11-02T17:20:21Z` — **Sofia Park**: feat: Add Next.js app shell and routing
 - `2022-11-02T17:27:22Z` — **Noah Okonkwo**: Add department model and CRUD routes after incident review
 - `2022-11-02T17:53:29Z` — **Riley Brooks**: feat: Add audit log table and write helper across packages
 - `2022-11-02T18:02:42Z` — **Amira Hassan**: Add unit tests for password hashing helpers behind feature flag
@@ -44,3 +43,4 @@ Progress: 2842 / 37897
 - `2022-11-03T19:37:00Z` — **Priya Nair**: test: Add organization isolation query tests
 - `2022-11-03T20:25:06Z` — **Hannah Lind**: chore: Adjust CI cache keys for node modules (#3841)
 - `2022-11-04T03:29:42Z` — **Theo Martin**: Restructure packages shared types layout
+- `2022-11-04T05:09:13Z` — **Grace Osei**: feat: Add RBAC middleware for protected routes

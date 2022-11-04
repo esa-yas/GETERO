@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2842
-- when: 2022-11-04T03:29:42Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 2843
+- when: 2022-11-04T05:09:13Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: refactor
-- message: Restructure packages shared types layout
-- checksum: d76e7757bf898b48056c332a58a9b1b1366b573658cbf3162fe86ce206c1208f
+- kind: feat
+- message: feat: Add RBAC middleware for protected routes
+- checksum: 647ef43cf8e9c9d690d521d94bd09adf98f1e5197b637af068e2e95bba9017b8
