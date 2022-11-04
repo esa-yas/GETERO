@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2872
-- when: 2022-11-04T17:44:07Z
+- commit_index: 2873
+- when: 2022-11-04T18:18:02Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 0
 - kind: feat
-- message: Add environment config validation with zod (#3872)
-- checksum: 6f997d53387a7bac12ffcb5f6eba346ca1ec7c81ef2da895f05dd0b841e605e4
+- message: Add OpenAPI swagger plugin registration
+- checksum: 098453a4cbb3b426ce8bc08a4c448f475221b36dbd15d25ccb7a9b3931c0884a
