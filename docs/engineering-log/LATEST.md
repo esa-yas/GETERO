@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2847
-- when: 2022-11-04T08:10:43Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 2848
+- when: 2022-11-04T08:22:54Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Update contributing guidelines for API modules with better error codes
-- checksum: 0421b4fbd6a10bddd02497391fa23c9709e521a5cce090478dabfd47cf488d08
+- kind: test
+- message: Add unit tests for password hashing helpers behind feature flag
+- checksum: fdc601c7ddb1779ec3cf7c2661b85c7b4d4c43424121acbfe23d7ea625153f1c
