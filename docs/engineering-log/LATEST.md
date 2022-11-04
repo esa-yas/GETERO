@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2864
-- when: 2022-11-04T13:30:15Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 2865
+- when: 2022-11-04T13:39:17Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: feat
-- message: Add refresh token rotation scaffold for multi-tenant path
-- checksum: 48908fccca2481758bf5cccb3da2c50232a8852e4b3f3d36586735b9bbb9c13f
+- kind: fix
+- message: fix: Fix missing index on audit_logs.created_at after incident review
+- checksum: 8564a954316c27b479bad6f1c45006e0668105fe69377ce8cedf42a054f9cbae

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2864 / 37897
+Progress: 2865 / 37897
 
-- `2022-11-03T10:11:45Z` — **Diego Alvarez**: feat: Add refresh token rotation scaffold with better error codes
 - `2022-11-03T10:17:56Z` — **Kai Nakamura**: test: Add integration test for health endpoints
 - `2022-11-03T10:53:04Z` — **Kai Nakamura**: test: Add unit tests for password hashing helpers
 - `2022-11-03T12:07:38Z` — **Hannah Lind**: Add login page and auth form validation behind feature flag
@@ -44,3 +43,4 @@ Progress: 2864 / 37897
 - `2022-11-04T11:43:23Z` — **Hannah Lind**: test: Add integration test for health endpoints
 - `2022-11-04T12:03:43Z` — **Marcus Webb**: test: Add RBAC deny-path coverage with better error codes
 - `2022-11-04T13:30:15Z` — **Amira Hassan**: Add refresh token rotation scaffold for multi-tenant path
+- `2022-11-04T13:39:17Z` — **Jonah Blake**: fix: Fix missing index on audit_logs.created_at after incident review
