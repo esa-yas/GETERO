@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2869
-- when: 2022-11-04T16:41:47Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 2870
+- when: 2022-11-04T16:59:06Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add RBAC middleware for protected routes in API gateway
-- checksum: 8741dcea051924b0c2427a28950763790191c4db464c7df678e97161f26d4150
+- kind: security
+- message: Add rate limiting to auth endpoints
+- checksum: 0fd2cb79cd7946625abf860359cfe35b14662f3ed98e3f76f6d54964b96bcfc0
