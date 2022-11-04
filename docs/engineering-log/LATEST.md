@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2845
-- when: 2022-11-04T07:36:19Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 2846
+- when: 2022-11-04T07:55:18Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix JWT expiry skew between api nodes
-- checksum: b584cfce87b0c13bd80e157d72255e6935405e9ad3c76c766987407b11a19d2d
+- kind: refactor
+- message: refactor: Refactor auth service into modular handlers after incident review
+- checksum: d81e60bd7c696ec1660157721774ee6cbb9de66eee13853d60ad9e9e621a71d9
