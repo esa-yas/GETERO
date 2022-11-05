@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2885
-- when: 2022-11-05T19:05:09Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 2886
+- when: 2022-11-05T23:41:48Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: security
-- message: Enforce helmet security headers on API after incident review
-- checksum: 8e12dc7aabf43b7ae0c5c9af8949563d99a2251212d1da27337d6fe6197f8c3b
+- kind: chore
+- message: Sync .env.example with new auth vars in API gateway
+- checksum: a46ba062ca4cef970bce372bebdc93880e786b48abf96ce5db11bf924837879e
