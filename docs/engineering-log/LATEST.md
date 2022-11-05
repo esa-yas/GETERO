@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2878
-- when: 2022-11-05T07:16:12Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 2879
+- when: 2022-11-05T08:15:45Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add department model and CRUD routes
-- checksum: 919dcecb82fd85695a0c340760c466893f0716d676f973ecfa274c0bed5a96b1
+- kind: docs
+- message: docs: Update contributing guidelines for API modules
+- checksum: bd43e28dbd4323659adc5d9c922e3b82deba6d1527bec1250153cb3c2b2c86a1
