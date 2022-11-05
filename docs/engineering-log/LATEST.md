@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2882
-- when: 2022-11-05T14:41:32Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 2883
+- when: 2022-11-05T14:44:24Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: feat
-- message: Add login page and auth form validation after incident review
-- checksum: a27c17655ffa82660080097e93bd1303650a3c22605b8dd235b73a451412afc5
+- kind: refactor
+- message: Refactor tenant middleware shared helper with better error codes
+- checksum: 49d6147974045bd5d52bb82889b495a54ac41ff11782411d6babdcc3f3020356
