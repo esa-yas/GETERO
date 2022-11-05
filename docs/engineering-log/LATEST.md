@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2877
-- when: 2022-11-04T21:18:13Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 2878
+- when: 2022-11-05T07:16:12Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Optimize organization membership lookup in API gateway
-- checksum: acdd08616b69fcd6cd1ec0ca5578e3c5e7ecf0ac5723564f98ec70d5d0860cd3
+- kind: feat
+- message: feat: Add department model and CRUD routes
+- checksum: 919dcecb82fd85695a0c340760c466893f0716d676f973ecfa274c0bed5a96b1
