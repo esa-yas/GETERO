@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2887 / 37897
+Progress: 2888 / 37897
 
-- `2022-11-04T08:22:54Z` — **Marcus Webb**: Add unit tests for password hashing helpers behind feature flag
 - `2022-11-04T08:30:51Z` — **Ava Chen**: perf: Reduce N+1 on team member listing
 - `2022-11-04T08:34:12Z` — **Ava Chen**: fix: Fix department soft-delete filtering
 - `2022-11-04T09:18:18Z` — **Grace Osei**: perf: Add composite index on users.email across packages
@@ -44,3 +43,4 @@ Progress: 2887 / 37897
 - `2022-11-05T19:05:09Z` — **Kai Nakamura**: Enforce helmet security headers on API after incident review
 - `2022-11-05T23:41:48Z` — **Priya Nair**: Sync .env.example with new auth vars in API gateway
 - `2022-11-06T00:18:07Z` — **Jonah Blake**: fix: Fix organizationId null on first login
+- `2022-11-06T09:30:29Z` — **Noah Okonkwo**: Add RBAC deny-path coverage in API gateway
