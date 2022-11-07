@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2899 / 37897
+Progress: 2900 / 37897
 
-- `2022-11-04T10:53:14Z` — **Diego Alvarez**: test: Add auth login happy-path test with better error codes
 - `2022-11-04T11:18:00Z` — **Hannah Lind**: Cache permission sets in request context for multi-tenant path
 - `2022-11-04T11:43:23Z` — **Hannah Lind**: test: Add integration test for health endpoints
 - `2022-11-04T12:03:43Z` — **Marcus Webb**: test: Add RBAC deny-path coverage with better error codes
@@ -44,3 +43,4 @@ Progress: 2899 / 37897
 - `2022-11-07T07:10:55Z` — **Sofia Park**: docs: Add ADR for JWT session strategy
 - `2022-11-07T07:21:06Z` — **Leo Petrov**: feat: Add audit log table and write helper (#3898)
 - `2022-11-07T07:27:27Z` — **Theo Martin**: feat: Add tenant context resolver from JWT claims
+- `2022-11-07T07:45:09Z` — **Marcus Webb**: test: Add RBAC deny-path coverage

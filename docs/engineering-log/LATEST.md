@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2899
-- when: 2022-11-07T07:27:27Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 2900
+- when: 2022-11-07T07:45:09Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add tenant context resolver from JWT claims
-- checksum: bba0ee9acfaaf8c14cf70399be5e424a7b575a693e8811f274161e75125bc912
+- kind: test
+- message: test: Add RBAC deny-path coverage
+- checksum: 6ba914177932b13c7ffe9db8ffc10628693b2e79a10ca8da0ff7453632daa1e7
