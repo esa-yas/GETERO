@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2903 / 37897
+Progress: 2904 / 37897
 
-- `2022-11-04T13:30:15Z` — **Amira Hassan**: Add refresh token rotation scaffold for multi-tenant path
 - `2022-11-04T13:39:17Z` — **Jonah Blake**: fix: Fix missing index on audit_logs.created_at after incident review
 - `2022-11-04T13:41:43Z` — **Kai Nakamura**: Add integration test for health endpoints
 - `2022-11-04T15:15:18Z` — **Diego Alvarez**: Add integration test for health endpoints in API gateway
@@ -44,3 +43,4 @@ Progress: 2903 / 37897
 - `2022-11-07T07:55:12Z` — **Marcus Webb**: Add rate limiting to auth endpoints
 - `2022-11-07T09:19:45Z` — **Leo Petrov**: feat: Add team membership association table
 - `2022-11-07T09:32:00Z` — **Sofia Park**: Clarify local development bootstrap steps (#3903)
+- `2022-11-07T09:33:20Z` — **Marcus Webb**: docs: Update contributing guidelines for API modules
