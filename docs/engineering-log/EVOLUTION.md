@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2917 / 37897
+Progress: 2918 / 37897
 
-- `2022-11-05T07:16:12Z` — **Grace Osei**: feat: Add department model and CRUD routes
 - `2022-11-05T08:15:45Z` — **Jonah Blake**: docs: Update contributing guidelines for API modules
 - `2022-11-05T11:46:17Z` — **Jonah Blake**: fix: Fix prisma client singleton hot-reload leak
 - `2022-11-05T14:07:33Z` — **Sofia Park**: Adjust CI cache keys for node modules behind feature flag
@@ -44,3 +43,4 @@ Progress: 2917 / 37897
 - `2022-11-07T17:15:05Z` — **Ava Chen**: perf: Cache permission sets in request context across packages
 - `2022-11-07T17:38:24Z` — **Elena Rossi**: Sync .env.example with new auth vars
 - `2022-11-07T17:43:07Z` — **Grace Osei**: Add prettier and editorconfig defaults (#3917)
+- `2022-11-07T18:30:49Z` — **Riley Brooks**: Add Next.js app shell and routing (#3918)
