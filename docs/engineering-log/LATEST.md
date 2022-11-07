@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2894
-- when: 2022-11-07T01:00:01Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 2895
+- when: 2022-11-07T03:53:12Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: feat
-- message: Add team membership association table in API gateway
-- checksum: 4f1d3141d18a94917cdf1272288faed72b8ad567efcf5e0f451c844b8db4945c
+- kind: fix
+- message: fix: Fix invite token expiry timezone bug
+- checksum: 9762516526586555de17bddee30aabbfa4151e5cf7bbb6b505287a7f88d4c66f
