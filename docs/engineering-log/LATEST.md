@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2915
-- when: 2022-11-07T17:15:05Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 2916
+- when: 2022-11-07T17:38:24Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Cache permission sets in request context across packages
-- checksum: 1cece500e5ddb00e6b42c9ea380b03d46fc71878ed0af4f79ba2e2e538d66b66
+- kind: chore
+- message: Sync .env.example with new auth vars
+- checksum: c4dcc4bc9c5ee2c438a61277b65396d2505fdec32954bb7a6792fe76174c55b6
