@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2914
-- when: 2022-11-07T17:03:00Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 2915
+- when: 2022-11-07T17:15:05Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: docs
-- message: Add ADR for JWT session strategy
-- checksum: 6fd19c15bd41c419618ab722fb5a14927d8e5a510403743caeceffc31ed071aa
+- kind: perf
+- message: perf: Cache permission sets in request context across packages
+- checksum: 1cece500e5ddb00e6b42c9ea380b03d46fc71878ed0af4f79ba2e2e538d66b66
