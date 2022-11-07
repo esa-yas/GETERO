@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2897
-- when: 2022-11-07T07:10:55Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 2898
+- when: 2022-11-07T07:21:06Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Add ADR for JWT session strategy
-- checksum: 5196b827a773b752be8094712c15342abd3f01165787f22f46fcaca8078bbcac
+- kind: feat
+- message: feat: Add audit log table and write helper (#3898)
+- checksum: 82336e4894362acd11af5acfbd31003d1943b8b0de8cab7cab34e15fc8eac195
