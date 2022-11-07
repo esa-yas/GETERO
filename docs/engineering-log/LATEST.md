@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2904
-- when: 2022-11-07T09:33:20Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 2905
+- when: 2022-11-07T09:53:01Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Update contributing guidelines for API modules
-- checksum: 60ea5ef6a8f2d4fb574020265254c62930cd85129d70864b58d29e8f4ab253aa
+- kind: security
+- message: security: Enforce helmet security headers on API across packages
+- checksum: 49e56470f586ddd422ba6c901bacb8b2422c20b07c3efc574499c4f78753c7ff
