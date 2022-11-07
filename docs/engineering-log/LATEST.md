@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2922
-- when: 2022-11-07T19:37:34Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 2923
+- when: 2022-11-07T20:57:40Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix missing index on audit_logs.created_at
-- checksum: 635c9007d45afdab601b64dabb5655aa868781b5c80f981372a4d2881ee55d83
+- kind: docs
+- message: docs: Document multi-tenancy isolation rules behind feature flag
+- checksum: 6d952d3bcc74135b93639036f697a67f0eb0848d73b0d4732bbbab0b07453efd
