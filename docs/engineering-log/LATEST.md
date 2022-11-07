@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2895
-- when: 2022-11-07T03:53:12Z
+- commit_index: 2896
+- when: 2022-11-07T05:22:55Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 0
 - kind: fix
-- message: fix: Fix invite token expiry timezone bug
-- checksum: 9762516526586555de17bddee30aabbfa4151e5cf7bbb6b505287a7f88d4c66f
+- message: Fix organizationId null on first login in API gateway
+- checksum: cd4c6c6ed449b4705d38d4a2a6c51f434d3b9ec2617db1f1da210011cc150feb
