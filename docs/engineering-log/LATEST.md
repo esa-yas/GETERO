@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2893
-- when: 2022-11-06T23:59:43Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 2894
+- when: 2022-11-07T01:00:01Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add RBAC deny-path coverage
-- checksum: b491aa4fa5d9bb473ded5840f48c1fd07f41dbb07bb554370ea5eead7f790525
+- kind: feat
+- message: Add team membership association table in API gateway
+- checksum: 4f1d3141d18a94917cdf1272288faed72b8ad567efcf5e0f451c844b8db4945c
