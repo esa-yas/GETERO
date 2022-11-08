@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2930
-- when: 2022-11-08T09:22:42Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 2931
+- when: 2022-11-08T09:59:10Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
 - kind: refactor
-- message: refactor: Refactor tenant middleware shared helper
-- checksum: 1a9da63fccecf294f59ce566ebd1ad9a254d007e67bb6a64c064d9d38a0b51e7
+- message: refactor: Refactor auth service into modular handlers for multi-tenant path
+- checksum: 13368f17735852995ee665a41c2a3b4f2df676f5c13380a9f6fba469cd1ffce5
