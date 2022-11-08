@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2928
-- when: 2022-11-08T07:49:44Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 2929
+- when: 2022-11-08T08:43:34Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
 - kind: feat
-- message: Add health check endpoints for API
-- checksum: 9ef00c8d85108df4a1f6e59ded1b56b6825bbfb088dc098bb7bb3157b603ebdd
+- message: feat: Add JWT access token issuance
+- checksum: 9b27263636f0709a16832ae977b9661d554aa8a01cba08c0208c575d6ca5060f
