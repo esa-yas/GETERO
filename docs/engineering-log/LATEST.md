@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2942
-- when: 2022-11-08T17:29:22Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 2943
+- when: 2022-11-08T18:02:04Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add department model and CRUD routes after incident review
-- checksum: ea081dc485ae50fd0de057362b3b06de9923c00abc0cb306dc5f7c2532d625d1
+- kind: chore
+- message: Upgrade TypeScript toolchain after incident review
+- checksum: 7f5b8f679d1927b9d07481e06a744303a25942c84574ad07520c54dc9fc59719
