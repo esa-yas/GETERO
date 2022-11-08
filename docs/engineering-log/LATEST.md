@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2935
-- when: 2022-11-08T13:02:54Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 2936
+- when: 2022-11-08T13:51:50Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: security
-- message: security: Add rate limiting to auth endpoints behind feature flag
-- checksum: 043a93934c2e5893a987adadcbab530b85db3bce7a45555e47d4ee9831e7d017
+- kind: test
+- message: Add integration test for health endpoints
+- checksum: 751c614363c57b93d2440b37bb5b23006f0710f4bbdd1bbd2b04ae1a152ae6cb
