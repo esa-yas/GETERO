@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2940
-- when: 2022-11-08T15:39:27Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 2941
+- when: 2022-11-08T17:08:07Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Extract pagination utility for list endpoints for multi-tenant path
-- checksum: 4f75cc1d63ba6a112839d7accc3a6ad59cf99b05a5da16393023e17c7ef6c4ac
+- kind: test
+- message: test: Add RBAC deny-path coverage
+- checksum: 646be91cf713d213b789084033dee8b424b9b114a912deef04a6dfbb0c339cf4
