@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2951
-- when: 2022-11-08T20:16:25Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 2952
+- when: 2022-11-08T20:20:10Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Pin pnpm workspace package versions
-- checksum: e814d1ad029316eafe6d745e42cce6e490fedc5c4ed06dd254eda00e9f99d2eb
+- kind: refactor
+- message: Simplify organization repository queries
+- checksum: 28fa4c726d28dc59c57110e5b017447bfeb6d70625e55141c40f86020e314961
