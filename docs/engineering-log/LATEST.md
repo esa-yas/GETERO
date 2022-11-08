@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2944
-- when: 2022-11-08T18:06:09Z
+- commit_index: 2945
+- when: 2022-11-08T18:28:27Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Upgrade TypeScript toolchain (#3944)
-- checksum: 39b11693bba4bc04a3c46ab75ea9c31c5f67710cae0942afd5d044e400b6db83
+- kind: feat
+- message: feat: Add login page and auth form validation with better error codes
+- checksum: 04115adf1421439911852a85d21c80afa31b40937e2a52a779253ba24c0b43f2
