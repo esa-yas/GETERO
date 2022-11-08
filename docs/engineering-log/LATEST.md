@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2927
-- when: 2022-11-08T07:32:13Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 2928
+- when: 2022-11-08T07:49:44Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Document architecture decision for monorepo after incident review
-- checksum: 1d1dd1415edbcb2cc2b566a2ac3be738910490b69882ddb6a75870478b6ebf9a
+- kind: feat
+- message: Add health check endpoints for API
+- checksum: 9ef00c8d85108df4a1f6e59ded1b56b6825bbfb088dc098bb7bb3157b603ebdd
