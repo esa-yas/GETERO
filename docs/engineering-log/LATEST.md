@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2953
-- when: 2022-11-08T20:36:39Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 2954
+- when: 2022-11-08T21:15:19Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix JWT expiry skew between api nodes (#3953)
-- checksum: 4bc1d4bc5983324ea973a87829fe618eb4cfdb204debee97d94e762f889c6595
+- kind: feat
+- message: feat: Add login page and auth form validation
+- checksum: 020a0968c24bce4b7d11faf916b7eaed9c477786741de44caf160d9249a10b9d
