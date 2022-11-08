@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2933 / 37897
+Progress: 2934 / 37897
 
-- `2022-11-07T01:00:01Z` — **Noah Okonkwo**: Add team membership association table in API gateway
 - `2022-11-07T03:53:12Z` — **Sofia Park**: fix: Fix invite token expiry timezone bug
 - `2022-11-07T05:22:55Z` — **Sofia Park**: Fix organizationId null on first login in API gateway
 - `2022-11-07T07:10:55Z` — **Sofia Park**: docs: Add ADR for JWT session strategy
@@ -44,3 +43,4 @@ Progress: 2933 / 37897
 - `2022-11-08T09:59:10Z` — **Riley Brooks**: refactor: Refactor auth service into modular handlers for multi-tenant path
 - `2022-11-08T10:42:04Z` — **Priya Nair**: Add unit tests for password hashing helpers
 - `2022-11-08T11:51:59Z` — **Leo Petrov**: feat: Add organization create/list API in API gateway
+- `2022-11-08T13:01:51Z` — **Priya Nair**: docs: Update contributing guidelines for API modules in API gateway
