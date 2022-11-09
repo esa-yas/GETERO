@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2975
-- when: 2022-11-09T17:03:21Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 2976
+- when: 2022-11-09T18:02:10Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add login page and auth form validation
-- checksum: 61225775a2b483005b3bc47407215fefaa8ee123ea0442e00dbd8b13d854dc36
+- kind: perf
+- message: Optimize organization membership lookup
+- checksum: af913eb64e13895677101072473253a771b053c44816889b8075fb0fd4cb6874
