@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2961 / 37897
+Progress: 2962 / 37897
 
-- `2022-11-07T19:37:34Z` — **Noah Okonkwo**: fix: Fix missing index on audit_logs.created_at
 - `2022-11-07T20:57:40Z` — **Amira Hassan**: docs: Document multi-tenancy isolation rules behind feature flag
 - `2022-11-07T22:39:01Z` — **Riley Brooks**: Add unit tests for password hashing helpers
 - `2022-11-08T00:02:34Z` — **Grace Osei**: refactor: Refactor error response envelope format behind feature flag
@@ -44,3 +43,4 @@ Progress: 2961 / 37897
 - `2022-11-09T05:38:34Z` — **Elena Rossi**: Add tenant context resolver from JWT claims
 - `2022-11-09T07:05:17Z` — **Elena Rossi**: fix: Fix CORS credentials for local web origin across packages
 - `2022-11-09T07:29:11Z` — **Diego Alvarez**: feat: Add OpenAPI swagger plugin registration after incident review
+- `2022-11-09T07:46:32Z` — **Elena Rossi**: Add PostgreSQL docker compose service for multi-tenant path
