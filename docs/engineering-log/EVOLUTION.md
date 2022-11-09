@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2958 / 37897
+Progress: 2959 / 37897
 
-- `2022-11-07T18:53:12Z` — **Kai Nakamura**: Fix prisma client singleton hot-reload leak for multi-tenant path
 - `2022-11-07T18:58:39Z` — **Noah Okonkwo**: feat: Add PostgreSQL docker compose service after incident review
 - `2022-11-07T19:06:04Z` — **Noah Okonkwo**: Add initial Prisma schema for organizations
 - `2022-11-07T19:37:34Z` — **Noah Okonkwo**: fix: Fix missing index on audit_logs.created_at
@@ -44,3 +43,4 @@ Progress: 2958 / 37897
 - `2022-11-09T04:16:22Z` — **Noah Okonkwo**: perf: Optimize organization membership lookup (#3956)
 - `2022-11-09T04:30:26Z` — **Marcus Webb**: security: Add rate limiting to auth endpoints
 - `2022-11-09T04:47:42Z` — **Priya Nair**: feat: Add role and permission seed data (#3958)
+- `2022-11-09T05:38:34Z` — **Elena Rossi**: Add tenant context resolver from JWT claims
