@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2969
-- when: 2022-11-09T13:52:01Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 2970
+- when: 2022-11-09T14:11:20Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: feat
-- message: Add environment config validation with zod
-- checksum: 28ccfaa5e3920b7a541d7d8e9030c4a410e726d47bf569883a3914aa2fc11a5b
+- kind: docs
+- message: Update contributing guidelines for API modules
+- checksum: 966f81d80387ba7edea5f4e0b8ff97bebacd8825c4d5e81abf0a7e67e9431e22
