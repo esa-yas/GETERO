@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2964
-- when: 2022-11-09T08:51:48Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 2965
+- when: 2022-11-09T09:08:22Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
 - kind: docs
-- message: Update contributing guidelines for API modules
-- checksum: 0c11569b1b2bf1e53bf00470df51c0c559917bdb02a04465377f4f0a95a8b621
+- message: docs: Document multi-tenancy isolation rules behind feature flag
+- checksum: 1fe25b4cb0ffb1979ae5ecd4ab1b44ca762e13c9c144742c5e72f71de26776e3
