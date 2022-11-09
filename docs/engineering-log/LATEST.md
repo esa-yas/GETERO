@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2970
-- when: 2022-11-09T14:11:20Z
+- commit_index: 2971
+- when: 2022-11-09T14:36:56Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: docs
-- message: Update contributing guidelines for API modules
-- checksum: 966f81d80387ba7edea5f4e0b8ff97bebacd8825c4d5e81abf0a7e67e9431e22
+- kind: test
+- message: Add organization isolation query tests (#3971)
+- checksum: 7b4da2a2004c1ce8d3feb24fdc5080a9e1a3b20d8e1fe268e8ce455956c4cddc
