@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2960
-- when: 2022-11-09T07:05:17Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 2961
+- when: 2022-11-09T07:29:11Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix CORS credentials for local web origin across packages
-- checksum: 975143561583e49d350f7e9810f2374a2f59badc7c662fbead2aa3e7f714fda4
+- kind: feat
+- message: feat: Add OpenAPI swagger plugin registration after incident review
+- checksum: ce6d5bd88a90c7bbc1e0d5f6e3c654d55264dd708299b1d298e39e7ae81ef608
