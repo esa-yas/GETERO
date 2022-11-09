@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2962
-- when: 2022-11-09T07:46:32Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 2963
+- when: 2022-11-09T08:09:16Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: feat
-- message: Add PostgreSQL docker compose service for multi-tenant path
-- checksum: 653f9b7327df9c3cd4258333916bac2f4fb251d9d50fa127989753b604adb4b5
+- kind: docs
+- message: docs: Add ADR for JWT session strategy for multi-tenant path
+- checksum: dd7d203729e7d326e2434f4f805bff9fd2317c644e257656048f6a04cc2821fd
