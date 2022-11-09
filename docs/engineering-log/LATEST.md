@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2973
-- when: 2022-11-09T16:10:53Z
+- commit_index: 2974
+- when: 2022-11-09T17:01:23Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Restructure packages shared types layout with better error codes
-- checksum: c48417af6331a1d76cb3a03fe35a2a1d288201459b318e89d2a693170f360f54
+- kind: feat
+- message: feat: Add organization create/list API for multi-tenant path
+- checksum: 1d379d0e5af2b7302dc134e7530fd9afdf3e0a20f6d7cb337518d691badfaa59
