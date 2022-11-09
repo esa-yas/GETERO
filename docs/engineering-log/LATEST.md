@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2972
-- when: 2022-11-09T15:41:38Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 2973
+- when: 2022-11-09T16:10:53Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
 - kind: refactor
-- message: Simplify organization repository queries with better error codes
-- checksum: 7822056458d70afa298d74ccd415e7bc083bbc21f1bdd10fdd2c3cab13006e6f
+- message: refactor: Restructure packages shared types layout with better error codes
+- checksum: c48417af6331a1d76cb3a03fe35a2a1d288201459b318e89d2a693170f360f54
