@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2957 / 37897
+Progress: 2958 / 37897
 
-- `2022-11-07T18:30:49Z` — **Riley Brooks**: Add Next.js app shell and routing (#3918)
 - `2022-11-07T18:53:12Z` — **Kai Nakamura**: Fix prisma client singleton hot-reload leak for multi-tenant path
 - `2022-11-07T18:58:39Z` — **Noah Okonkwo**: feat: Add PostgreSQL docker compose service after incident review
 - `2022-11-07T19:06:04Z` — **Noah Okonkwo**: Add initial Prisma schema for organizations
@@ -44,3 +43,4 @@ Progress: 2957 / 37897
 - `2022-11-08T21:38:36Z` — **Leo Petrov**: refactor: Extract pagination utility for list endpoints for multi-tenant path
 - `2022-11-09T04:16:22Z` — **Noah Okonkwo**: perf: Optimize organization membership lookup (#3956)
 - `2022-11-09T04:30:26Z` — **Marcus Webb**: security: Add rate limiting to auth endpoints
+- `2022-11-09T04:47:42Z` — **Priya Nair**: feat: Add role and permission seed data (#3958)
