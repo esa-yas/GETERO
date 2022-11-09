@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2978
-- when: 2022-11-09T18:28:24Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 2979
+- when: 2022-11-09T19:12:18Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix organizationId null on first login
-- checksum: a1de659a87c83f097979273feca9b1d1949093cb36dc1a68e784c362b239f490
+- kind: security
+- message: security: Rotate default JWT secrets in examples only (#3979)
+- checksum: 3b4ca7dfddaecda5c9b6cb37097b8c30e4c5972e0595ac9c5d3236f6b7d8bed3
