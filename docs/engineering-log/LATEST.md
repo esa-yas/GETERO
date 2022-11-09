@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2963
-- when: 2022-11-09T08:09:16Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 2964
+- when: 2022-11-09T08:51:48Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
 - kind: docs
-- message: docs: Add ADR for JWT session strategy for multi-tenant path
-- checksum: dd7d203729e7d326e2434f4f805bff9fd2317c644e257656048f6a04cc2821fd
+- message: Update contributing guidelines for API modules
+- checksum: 0c11569b1b2bf1e53bf00470df51c0c559917bdb02a04465377f4f0a95a8b621

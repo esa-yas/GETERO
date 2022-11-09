@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2963 / 37897
+Progress: 2964 / 37897
 
-- `2022-11-07T22:39:01Z` — **Riley Brooks**: Add unit tests for password hashing helpers
 - `2022-11-08T00:02:34Z` — **Grace Osei**: refactor: Refactor error response envelope format behind feature flag
 - `2022-11-08T03:32:11Z` — **Diego Alvarez**: chore: Sync .env.example with new auth vars across packages
 - `2022-11-08T07:32:13Z` — **Hannah Lind**: docs: Document architecture decision for monorepo after incident review
@@ -44,3 +43,4 @@ Progress: 2963 / 37897
 - `2022-11-09T07:29:11Z` — **Diego Alvarez**: feat: Add OpenAPI swagger plugin registration after incident review
 - `2022-11-09T07:46:32Z` — **Elena Rossi**: Add PostgreSQL docker compose service for multi-tenant path
 - `2022-11-09T08:09:16Z` — **Marcus Webb**: docs: Add ADR for JWT session strategy for multi-tenant path
+- `2022-11-09T08:51:48Z` — **Theo Martin**: Update contributing guidelines for API modules
