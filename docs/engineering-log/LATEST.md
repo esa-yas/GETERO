@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2979
-- when: 2022-11-09T19:12:18Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 2980
+- when: 2022-11-09T19:29:06Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: security
-- message: security: Rotate default JWT secrets in examples only (#3979)
-- checksum: 3b4ca7dfddaecda5c9b6cb37097b8c30e4c5972e0595ac9c5d3236f6b7d8bed3
+- kind: feat
+- message: feat: Add environment config validation with zod with better error codes
+- checksum: 26a2dd0370a2c538de7ec460b69faf50009d6ef66ddaadf2517568edc0c2d4a7
