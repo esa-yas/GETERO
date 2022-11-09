@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2980
-- when: 2022-11-09T19:29:06Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 2981
+- when: 2022-11-09T20:01:37Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add environment config validation with zod with better error codes
-- checksum: 26a2dd0370a2c538de7ec460b69faf50009d6ef66ddaadf2517568edc0c2d4a7
+- kind: fix
+- message: fix: Fix session refresh race on concurrent tabs after incident review
+- checksum: 100930c3d62180738206b9f6ea2b3a432de2417394a6f79ebd5396b393a302e6
