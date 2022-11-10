@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2995
-- when: 2022-11-10T09:25:25Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 2996
+- when: 2022-11-10T09:37:45Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Reduce N+1 on team member listing in API gateway
-- checksum: bb36fe9d606de5ca8a2fbf1c4f15bfb0e6fa6e30cab41af5a35f89713a911374
+- kind: refactor
+- message: Restructure packages shared types layout
+- checksum: 3f380e8e2194626a1ea700ab158c9616e897bbc671fb5c8c9a37bd3dbd144735
