@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3017
-- when: 2022-11-10T19:01:38Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 3018
+- when: 2022-11-10T20:09:35Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add initial Prisma schema for organizations (#4017)
-- checksum: ecb85949b1e295fa49d00176f0e2b406a258c2ec6af3c2b1a020001d0be265fd
+- message: Add PostgreSQL docker compose service behind feature flag
+- checksum: 5c20c1b5f80bce82becd3130c2f6cf7bd10b16ae3cbcc06cfa2c695e31c304ab
