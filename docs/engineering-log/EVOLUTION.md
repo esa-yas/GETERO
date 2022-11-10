@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3016 / 37897
+Progress: 3017 / 37897
 
-- `2022-11-09T18:24:04Z` — **Sofia Park**: security: Add rate limiting to auth endpoints in API gateway
 - `2022-11-09T18:28:24Z` — **Priya Nair**: fix: Fix organizationId null on first login
 - `2022-11-09T19:12:18Z` — **Kai Nakamura**: security: Rotate default JWT secrets in examples only (#3979)
 - `2022-11-09T19:29:06Z` — **Sofia Park**: feat: Add environment config validation with zod with better error codes
@@ -44,3 +43,4 @@ Progress: 3016 / 37897
 - `2022-11-10T17:53:04Z` — **Jonah Blake**: Reduce N+1 on team member listing in API gateway
 - `2022-11-10T18:29:05Z` — **Hannah Lind**: fix: Fix missing index on audit_logs.created_at
 - `2022-11-10T18:45:12Z` — **Sofia Park**: fix: Fix prisma client singleton hot-reload leak across packages
+- `2022-11-10T19:01:38Z` — **Riley Brooks**: feat: Add initial Prisma schema for organizations (#4017)
