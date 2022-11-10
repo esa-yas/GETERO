@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2993
-- when: 2022-11-10T08:55:34Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 2994
+- when: 2022-11-10T09:13:12Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
 - kind: fix
-- message: Fix session refresh race on concurrent tabs behind feature flag
-- checksum: 3ac6a7685bb19ce917786ed297ec2bbaa9c1fd3dc152907b503da4b327efbf84
+- message: Fix organizationId null on first login
+- checksum: 071b5c7675b3549966b3b9117cbd2ec5c509f5357d4e4adfdd8cdcd186d9004e
