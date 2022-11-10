@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3001
-- when: 2022-11-10T11:44:32Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 3002
+- when: 2022-11-10T12:00:59Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Pin pnpm workspace package versions
-- checksum: eb906e0104e3bf526b497abff9b26ef72c2fb4142de3e8e0f76482cd1c269a1b
+- kind: security
+- message: security: Rotate default JWT secrets in examples only
+- checksum: 6ac7517751c9ade151c09339aabe38b9ce49e31885abc041a990d085ff3a9eb4
