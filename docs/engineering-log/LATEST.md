@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3004
-- when: 2022-11-10T12:29:53Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 3005
+- when: 2022-11-10T12:33:11Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix missing index on audit_logs.created_at
-- checksum: dcbf92fd9aded39ffd24d43690440e20a7d0d3b7fed5aeecc00dd085f73c0d46
+- kind: chore
+- message: chore: Adjust CI cache keys for node modules
+- checksum: b75878586d6ecd9678c8522f3c138c74bc61e1ab0e3eed1b1a1527fa913c2429
