@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2996
-- when: 2022-11-10T09:37:45Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 2997
+- when: 2022-11-10T10:22:07Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: refactor
-- message: Restructure packages shared types layout
-- checksum: 3f380e8e2194626a1ea700ab158c9616e897bbc671fb5c8c9a37bd3dbd144735
+- kind: feat
+- message: Add health check endpoints for API behind feature flag
+- checksum: 858276d899e0c4fa0fe8b8d613c9f7b1d5033ec7a67021f7791f7c12691b5d20
