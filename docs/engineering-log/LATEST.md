@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2987
-- when: 2022-11-09T23:50:30Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 2988
+- when: 2022-11-10T02:08:53Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: feat
-- message: Add environment config validation with zod
-- checksum: 1e1bd99e18a5954465232360279c7537f02fe2ca89fa8b316e5243f78aa5c428
+- kind: chore
+- message: chore: Pin pnpm workspace package versions across packages
+- checksum: 1e45b212c117becf5b62ec6e95fab3f04981ed73d591f0a48a0c968b5ccc17a8
