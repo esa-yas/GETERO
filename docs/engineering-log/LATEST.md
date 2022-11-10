@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3009
-- when: 2022-11-10T14:20:58Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 3010
+- when: 2022-11-10T14:57:11Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add department model and CRUD routes after incident review
-- checksum: 543fc804945eeaf4ae9e21eb41669c1af26279e44b83421262a2f38b04ac3605
+- kind: fix
+- message: fix: Fix JWT expiry skew between api nodes
+- checksum: 1046b9e7fe6de0894acf5b1c8db17330016e80136911c71465771062e4775f35
