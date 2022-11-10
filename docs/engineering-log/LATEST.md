@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3019
-- when: 2022-11-10T20:56:28Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 3020
+- when: 2022-11-10T21:12:30Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: chore
-- message: Pin pnpm workspace package versions in API gateway
-- checksum: 6d5c1b01fec6cf1e4b9b8598980c9f6fe1f446e03a4023a1818bb045e8a5e6a6
+- kind: feat
+- message: feat: Add environment config validation with zod with better error codes
+- checksum: a42998a94360a2e5e551c947410925ea08f79dcfe5b33feaf542d9aa62c230e3
