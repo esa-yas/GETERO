@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3010
-- when: 2022-11-10T14:57:11Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 3011
+- when: 2022-11-10T16:05:18Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
 - kind: fix
-- message: fix: Fix JWT expiry skew between api nodes
-- checksum: 1046b9e7fe6de0894acf5b1c8db17330016e80136911c71465771062e4775f35
+- message: fix: Fix session refresh race on concurrent tabs across packages
+- checksum: 05c7e5f5fe76f7f53c3cefeccbad1b4d5ad80c94e678c62f872f416930f79fef
