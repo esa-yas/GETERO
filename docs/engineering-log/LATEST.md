@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3007
-- when: 2022-11-10T12:51:46Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 3008
+- when: 2022-11-10T14:14:42Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Simplify organization repository queries
-- checksum: 9f65a60158179ce46a4d8948d44f46ed6d48b83d64895c120e872ff75496dd82
+- kind: feat
+- message: feat: Add environment config validation with zod
+- checksum: e286c7c0596a2c8483ff0ef5b6da2c3fbdba98a050afadc407f65230a658161f
