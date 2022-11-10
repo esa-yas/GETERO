@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2988 / 37897
+Progress: 2989 / 37897
 
-- `2022-11-08T19:40:16Z` — **Priya Nair**: Update contributing guidelines for API modules
 - `2022-11-08T19:55:58Z` — **Priya Nair**: test: Add RBAC deny-path coverage with better error codes
 - `2022-11-08T20:16:25Z` — **Hannah Lind**: chore: Pin pnpm workspace package versions
 - `2022-11-08T20:20:10Z` — **Jonah Blake**: Simplify organization repository queries
@@ -44,3 +43,4 @@ Progress: 2988 / 37897
 - `2022-11-09T22:16:41Z` — **Jonah Blake**: feat: Add environment config validation with zod
 - `2022-11-09T23:50:30Z` — **Elena Rossi**: Add environment config validation with zod
 - `2022-11-10T02:08:53Z` — **Jonah Blake**: chore: Pin pnpm workspace package versions across packages
+- `2022-11-10T02:16:40Z` — **Sofia Park**: docs: Document architecture decision for monorepo (#3989)

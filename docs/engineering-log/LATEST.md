@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2988
-- when: 2022-11-10T02:08:53Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 2989
+- when: 2022-11-10T02:16:40Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Pin pnpm workspace package versions across packages
-- checksum: 1e45b212c117becf5b62ec6e95fab3f04981ed73d591f0a48a0c968b5ccc17a8
+- kind: docs
+- message: docs: Document architecture decision for monorepo (#3989)
+- checksum: 179b0d2d15f35bc66890825dc684eb2482878f76c1cacc9730ac34d74a0e5ed1
