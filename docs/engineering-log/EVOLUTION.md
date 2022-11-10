@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3020 / 37897
+Progress: 3021 / 37897
 
-- `2022-11-09T20:01:37Z` — **Diego Alvarez**: fix: Fix session refresh race on concurrent tabs after incident review
 - `2022-11-09T20:06:56Z` — **Diego Alvarez**: Fix prisma client singleton hot-reload leak
 - `2022-11-09T20:38:58Z` — **Diego Alvarez**: Document multi-tenancy isolation rules
 - `2022-11-09T21:22:39Z` — **Riley Brooks**: refactor: Restructure packages shared types layout
@@ -44,3 +43,4 @@ Progress: 3020 / 37897
 - `2022-11-10T20:09:35Z` — **Kai Nakamura**: Add PostgreSQL docker compose service behind feature flag
 - `2022-11-10T20:56:28Z` — **Leo Petrov**: Pin pnpm workspace package versions in API gateway
 - `2022-11-10T21:12:30Z` — **Hannah Lind**: feat: Add environment config validation with zod with better error codes
+- `2022-11-10T23:50:16Z` — **Jonah Blake**: Add role and permission seed data
