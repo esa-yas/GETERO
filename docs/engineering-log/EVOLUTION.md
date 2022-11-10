@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 2990 / 37897
+Progress: 2991 / 37897
 
-- `2022-11-08T20:16:25Z` — **Hannah Lind**: chore: Pin pnpm workspace package versions
 - `2022-11-08T20:20:10Z` — **Jonah Blake**: Simplify organization repository queries
 - `2022-11-08T20:36:39Z` — **Hannah Lind**: fix: Fix JWT expiry skew between api nodes (#3953)
 - `2022-11-08T21:15:19Z` — **Ava Chen**: feat: Add login page and auth form validation
@@ -44,3 +43,4 @@ Progress: 2990 / 37897
 - `2022-11-10T02:08:53Z` — **Jonah Blake**: chore: Pin pnpm workspace package versions across packages
 - `2022-11-10T02:16:40Z` — **Sofia Park**: docs: Document architecture decision for monorepo (#3989)
 - `2022-11-10T07:07:09Z` — **Theo Martin**: Add login page and auth form validation in API gateway
+- `2022-11-10T08:22:40Z` — **Leo Petrov**: fix: Fix password hash comparison timing leak path with better error codes
