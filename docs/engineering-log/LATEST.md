@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2994
-- when: 2022-11-10T09:13:12Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 2995
+- when: 2022-11-10T09:25:25Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix organizationId null on first login
-- checksum: 071b5c7675b3549966b3b9117cbd2ec5c509f5357d4e4adfdd8cdcd186d9004e
+- kind: perf
+- message: perf: Reduce N+1 on team member listing in API gateway
+- checksum: bb36fe9d606de5ca8a2fbf1c4f15bfb0e6fa6e30cab41af5a35f89713a911374
