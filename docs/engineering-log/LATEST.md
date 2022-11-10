@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3018
-- when: 2022-11-10T20:09:35Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 3019
+- when: 2022-11-10T20:56:28Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: feat
-- message: Add PostgreSQL docker compose service behind feature flag
-- checksum: 5c20c1b5f80bce82becd3130c2f6cf7bd10b16ae3cbcc06cfa2c695e31c304ab
+- kind: chore
+- message: Pin pnpm workspace package versions in API gateway
+- checksum: 6d5c1b01fec6cf1e4b9b8598980c9f6fe1f446e03a4023a1818bb045e8a5e6a6
