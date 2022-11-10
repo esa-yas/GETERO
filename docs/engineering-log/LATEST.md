@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3008
-- when: 2022-11-10T14:14:42Z
+- commit_index: 3009
+- when: 2022-11-10T14:20:58Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add environment config validation with zod
-- checksum: e286c7c0596a2c8483ff0ef5b6da2c3fbdba98a050afadc407f65230a658161f
+- message: feat: Add department model and CRUD routes after incident review
+- checksum: 543fc804945eeaf4ae9e21eb41669c1af26279e44b83421262a2f38b04ac3605
