@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3005
-- when: 2022-11-10T12:33:11Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 3006
+- when: 2022-11-10T12:45:40Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Adjust CI cache keys for node modules
-- checksum: b75878586d6ecd9678c8522f3c138c74bc61e1ab0e3eed1b1a1527fa913c2429
+- kind: refactor
+- message: refactor: Simplify organization repository queries
+- checksum: a8abf6cb5c6c11f6de78cfa7c508b85642e5240a4efdbf850f4cde5ee9804cae
