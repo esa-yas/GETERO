@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 2989
-- when: 2022-11-10T02:16:40Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 2990
+- when: 2022-11-10T07:07:09Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Document architecture decision for monorepo (#3989)
-- checksum: 179b0d2d15f35bc66890825dc684eb2482878f76c1cacc9730ac34d74a0e5ed1
+- kind: feat
+- message: Add login page and auth form validation in API gateway
+- checksum: 09396a55526d028921c7b33ef79990c4ec099eb94257175a2c94a5f2bebf1238
