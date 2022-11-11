@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3027 / 37897
+Progress: 3028 / 37897
 
-- `2022-11-10T02:08:53Z` — **Jonah Blake**: chore: Pin pnpm workspace package versions across packages
 - `2022-11-10T02:16:40Z` — **Sofia Park**: docs: Document architecture decision for monorepo (#3989)
 - `2022-11-10T07:07:09Z` — **Theo Martin**: Add login page and auth form validation in API gateway
 - `2022-11-10T08:22:40Z` — **Leo Petrov**: fix: Fix password hash comparison timing leak path with better error codes
@@ -44,3 +43,4 @@ Progress: 3027 / 37897
 - `2022-11-11T01:51:23Z` — **Marcus Webb**: Add user authentication registration endpoint
 - `2022-11-11T03:58:45Z` — **Ava Chen**: feat: Add environment config validation with zod after incident review
 - `2022-11-11T03:58:50Z` — **Riley Brooks**: Harden password policy validation after incident review
+- `2022-11-11T04:58:51Z` — **Elena Rossi**: fix: Fix missing index on audit_logs.created_at
