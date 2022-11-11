@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3040
-- when: 2022-11-11T12:20:20Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 3041
+- when: 2022-11-11T13:48:33Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Update contributing guidelines for API modules with better error codes
-- checksum: ed3db8625330dee2db453c1f200a3ade140efc7a7678bdce10e4021bfd8b3475
+- kind: perf
+- message: Reduce N+1 on team member listing behind feature flag
+- checksum: 7492ece3e70b3a22dc302721be9fac8ca74d954a37466b5510ea2342bab9ebea
