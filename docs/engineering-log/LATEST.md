@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3058
-- when: 2022-11-11T19:10:12Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 3059
+- when: 2022-11-11T20:16:37Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Restructure packages shared types layout
-- checksum: 3d7732a0baeaeb7ae4104a291d1c2b05dc3c9598c047822028ae7b719c4912b5
+- kind: test
+- message: Add integration test for health endpoints after incident review
+- checksum: f13e983e3dcf3d4d77dd2db2e06864ce80ef3232256cafb27a85ca0ab91b4823
