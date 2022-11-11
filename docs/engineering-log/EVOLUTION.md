@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3057 / 37897
+Progress: 3058 / 37897
 
-- `2022-11-10T20:09:35Z` — **Kai Nakamura**: Add PostgreSQL docker compose service behind feature flag
 - `2022-11-10T20:56:28Z` — **Leo Petrov**: Pin pnpm workspace package versions in API gateway
 - `2022-11-10T21:12:30Z` — **Hannah Lind**: feat: Add environment config validation with zod with better error codes
 - `2022-11-10T23:50:16Z` — **Jonah Blake**: Add role and permission seed data
@@ -44,3 +43,4 @@ Progress: 3057 / 37897
 - `2022-11-11T18:40:58Z` — **Elena Rossi**: test: Add organization isolation query tests
 - `2022-11-11T18:45:08Z` — **Amira Hassan**: test: Add auth login happy-path test (#4056)
 - `2022-11-11T19:08:55Z` — **Kai Nakamura**: Fix organizationId null on first login behind feature flag
+- `2022-11-11T19:10:12Z` — **Kai Nakamura**: refactor: Restructure packages shared types layout

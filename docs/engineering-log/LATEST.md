@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3057
-- when: 2022-11-11T19:08:55Z
+- commit_index: 3058
+- when: 2022-11-11T19:10:12Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix organizationId null on first login behind feature flag
-- checksum: fa77b38d4a716fb12c5f457df049f02bfcf9ec63b37835beea115552d7e2821a
+- kind: refactor
+- message: refactor: Restructure packages shared types layout
+- checksum: 3d7732a0baeaeb7ae4104a291d1c2b05dc3c9598c047822028ae7b719c4912b5
