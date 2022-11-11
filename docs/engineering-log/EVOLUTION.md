@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3053 / 37897
+Progress: 3054 / 37897
 
-- `2022-11-10T17:53:04Z` — **Jonah Blake**: Reduce N+1 on team member listing in API gateway
 - `2022-11-10T18:29:05Z` — **Hannah Lind**: fix: Fix missing index on audit_logs.created_at
 - `2022-11-10T18:45:12Z` — **Sofia Park**: fix: Fix prisma client singleton hot-reload leak across packages
 - `2022-11-10T19:01:38Z` — **Riley Brooks**: feat: Add initial Prisma schema for organizations (#4017)
@@ -44,3 +43,4 @@ Progress: 3053 / 37897
 - `2022-11-11T17:14:07Z` — **Theo Martin**: feat: Add RBAC middleware for protected routes across packages
 - `2022-11-11T18:16:41Z` — **Elena Rossi**: Add unit tests for password hashing helpers (#4052)
 - `2022-11-11T18:36:41Z` — **Theo Martin**: test: Add RBAC deny-path coverage behind feature flag
+- `2022-11-11T18:40:42Z` — **Jonah Blake**: Add refresh token rotation scaffold
