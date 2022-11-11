@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3032
-- when: 2022-11-11T08:02:07Z
+- commit_index: 3033
+- when: 2022-11-11T08:20:54Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: perf
-- message: Add composite index on users.email (#4032)
-- checksum: b7638ba862980c69ffdbf2f8873677cf9c50508295c3aae52f85ed9e8f3c01a9
+- kind: fix
+- message: fix: Fix unique email constraint across tenants behind feature flag
+- checksum: 6fa4af6d115b8c5e62d7136a52a3d51a5880b109734bcb9244095da40e87ebac

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3032 / 37897
+Progress: 3033 / 37897
 
-- `2022-11-10T08:55:34Z` — **Riley Brooks**: Fix session refresh race on concurrent tabs behind feature flag
 - `2022-11-10T09:13:12Z` — **Grace Osei**: Fix organizationId null on first login
 - `2022-11-10T09:25:25Z` — **Ava Chen**: perf: Reduce N+1 on team member listing in API gateway
 - `2022-11-10T09:37:45Z` — **Theo Martin**: Restructure packages shared types layout
@@ -44,3 +43,4 @@ Progress: 3032 / 37897
 - `2022-11-11T05:20:18Z` — **Sofia Park**: Add environment config validation with zod after incident review
 - `2022-11-11T06:49:12Z` — **Amira Hassan**: Sync .env.example with new auth vars after incident review
 - `2022-11-11T08:02:07Z` — **Jonah Blake**: Add composite index on users.email (#4032)
+- `2022-11-11T08:20:54Z` — **Jonah Blake**: fix: Fix unique email constraint across tenants behind feature flag
