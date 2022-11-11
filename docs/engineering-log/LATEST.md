@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3060
-- when: 2022-11-11T20:23:41Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 3061
+- when: 2022-11-11T20:31:57Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add activity tracking event emitter with better error codes
-- checksum: 7ecdaeee63c7fb2a6d8d461b3ce70b065d326ca7d2314641c07a9168f229686c
+- message: Add organization create/list API
+- checksum: c355095bd318c946dacb84ebf8466967ec8f6be49ccb6a6f506a7f30edc191af
