@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3035
-- when: 2022-11-11T10:11:02Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 3036
+- when: 2022-11-11T10:59:02Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add unit tests for password hashing helpers (#4035)
-- checksum: 2787e46a6e1087faf51edf54dedff5d2ca3929c8ea78c98f87d400c0c89d8412
+- kind: security
+- message: security: Rotate default JWT secrets in examples only for multi-tenant path
+- checksum: df46d9a0db4bcf9e3884e17730ea77ec8eb88ec2066c45e0ccd3decec69ae94c
