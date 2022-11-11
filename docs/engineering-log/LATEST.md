@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3030
-- when: 2022-11-11T05:20:18Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 3031
+- when: 2022-11-11T06:49:12Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: feat
-- message: Add environment config validation with zod after incident review
-- checksum: 8905c8c5eaf6f50cfc4502474a44bc42e92c24890dcb102d5d08e19c399621d1
+- kind: chore
+- message: Sync .env.example with new auth vars after incident review
+- checksum: 5887be0f29d4c91d4eec8b966079f658e5cac326484d6ca2ae48228ea5970c2a
