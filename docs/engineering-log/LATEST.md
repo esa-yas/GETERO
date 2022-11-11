@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3043
-- when: 2022-11-11T14:05:59Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 3044
+- when: 2022-11-11T14:24:18Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor tenant middleware shared helper
-- checksum: c7cc0a4dace4eec2fc23982ca36ee51719c07fb3b24fadfa0f8445b76c6e034b
+- kind: feat
+- message: feat: Add refresh token rotation scaffold
+- checksum: a97c2b78d2c331d4c70a6bf83f594ee65dc15d0a1e607a090a8af19b6a520c2b
