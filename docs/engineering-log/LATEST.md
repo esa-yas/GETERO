@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3056
-- when: 2022-11-11T18:45:08Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 3057
+- when: 2022-11-11T19:08:55Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add auth login happy-path test (#4056)
-- checksum: 149cddd0bd4d25e445b010b4c0061cbbbcb77727c62a861cea971d9ba4dc344d
+- kind: fix
+- message: Fix organizationId null on first login behind feature flag
+- checksum: fa77b38d4a716fb12c5f457df049f02bfcf9ec63b37835beea115552d7e2821a
