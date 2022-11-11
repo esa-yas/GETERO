@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3054
-- when: 2022-11-11T18:40:42Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 3055
+- when: 2022-11-11T18:40:58Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: feat
-- message: Add refresh token rotation scaffold
-- checksum: 4e0d4b7142064974d53c918cb8655d880d71aba03a0ca7a97c5755ecbbad3eef
+- kind: test
+- message: test: Add organization isolation query tests
+- checksum: d1d59f798f0708d37fb49310f83f913f18b62b32ca47a89d06d943722094b180

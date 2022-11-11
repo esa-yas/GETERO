@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3054 / 37897
+Progress: 3055 / 37897
 
-- `2022-11-10T18:29:05Z` — **Hannah Lind**: fix: Fix missing index on audit_logs.created_at
 - `2022-11-10T18:45:12Z` — **Sofia Park**: fix: Fix prisma client singleton hot-reload leak across packages
 - `2022-11-10T19:01:38Z` — **Riley Brooks**: feat: Add initial Prisma schema for organizations (#4017)
 - `2022-11-10T20:09:35Z` — **Kai Nakamura**: Add PostgreSQL docker compose service behind feature flag
@@ -44,3 +43,4 @@ Progress: 3054 / 37897
 - `2022-11-11T18:16:41Z` — **Elena Rossi**: Add unit tests for password hashing helpers (#4052)
 - `2022-11-11T18:36:41Z` — **Theo Martin**: test: Add RBAC deny-path coverage behind feature flag
 - `2022-11-11T18:40:42Z` — **Jonah Blake**: Add refresh token rotation scaffold
+- `2022-11-11T18:40:58Z` — **Elena Rossi**: test: Add organization isolation query tests
