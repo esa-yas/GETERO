@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3051
-- when: 2022-11-11T17:14:07Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 3052
+- when: 2022-11-11T18:16:41Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add RBAC middleware for protected routes across packages
-- checksum: dde6dfafd8aaf260a882ad3eeaf675bf8b994aad29532437e97fa4e48a51e1f4
+- kind: test
+- message: Add unit tests for password hashing helpers (#4052)
+- checksum: bb85f00687304082770878ad36f2dbb24ed98dff93a7e4f7cd53d76261d80821
