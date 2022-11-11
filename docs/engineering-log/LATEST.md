@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3037
-- when: 2022-11-11T11:16:35Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 3038
+- when: 2022-11-11T11:43:47Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: feat
-- message: Add login page and auth form validation in API gateway
-- checksum: f2bf33611e3712023fc490c6f392eb1e335ad56e166b5677a1306253ed679e15
+- kind: docs
+- message: docs: Clarify local development bootstrap steps (#4038)
+- checksum: 375dd1aeb409e89b209e7b0729504059815f5c38cc4e986cd188f54ce00f1c89
