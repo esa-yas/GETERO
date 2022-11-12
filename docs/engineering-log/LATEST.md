@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3069
-- when: 2022-11-12T07:17:28Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 3070
+- when: 2022-11-12T07:18:01Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: chore
-- message: Pin pnpm workspace package versions after incident review
-- checksum: 9dce6f964ba142cec8f0cd7f6dba94c93e662823fd5ea3b3b973c235f7162566
+- kind: perf
+- message: perf: Reduce N+1 on team member listing for multi-tenant path
+- checksum: 704e52846fbb8eeb20ed40dd4039e4d4c4940b6f4c0ae60400987687fa8b285f
