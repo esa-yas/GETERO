@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3070
-- when: 2022-11-12T07:18:01Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 3071
+- when: 2022-11-12T08:11:46Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Reduce N+1 on team member listing for multi-tenant path
-- checksum: 704e52846fbb8eeb20ed40dd4039e4d4c4940b6f4c0ae60400987687fa8b285f
+- kind: test
+- message: test: Add RBAC deny-path coverage across packages
+- checksum: d37ed3c2d51e732603fcfe14204f7c42503f360ba057007844e09b9896123651
