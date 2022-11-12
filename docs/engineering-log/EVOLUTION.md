@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3074 / 37897
+Progress: 3075 / 37897
 
-- `2022-11-11T10:11:02Z` — **Priya Nair**: test: Add unit tests for password hashing helpers (#4035)
 - `2022-11-11T10:59:02Z` — **Diego Alvarez**: security: Rotate default JWT secrets in examples only for multi-tenant path
 - `2022-11-11T11:16:35Z` — **Grace Osei**: Add login page and auth form validation in API gateway
 - `2022-11-11T11:43:47Z` — **Sofia Park**: docs: Clarify local development bootstrap steps (#4038)
@@ -44,3 +43,4 @@ Progress: 3074 / 37897
 - `2022-11-12T10:33:55Z` — **Kai Nakamura**: feat: Add refresh token rotation scaffold for multi-tenant path
 - `2022-11-12T11:23:15Z` — **Hannah Lind**: refactor: Extract pagination utility for list endpoints for multi-tenant path
 - `2022-11-12T13:01:48Z` — **Jonah Blake**: Fix JWT expiry skew between api nodes with better error codes
+- `2022-11-12T13:41:00Z` — **Amira Hassan**: fix: Fix department soft-delete filtering (#4075)

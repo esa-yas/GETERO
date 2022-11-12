@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3074
-- when: 2022-11-12T13:01:48Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 3075
+- when: 2022-11-12T13:41:00Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
 - kind: fix
-- message: Fix JWT expiry skew between api nodes with better error codes
-- checksum: d3be90d5e77be52f993c91857a89f657c5e3cecfe04405be0c9be8085dea6bda
+- message: fix: Fix department soft-delete filtering (#4075)
+- checksum: 8e6fdddd0437b0d59f714778abebd2e0b331982b5b4c6c242a1f6aebe867775b
