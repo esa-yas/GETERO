@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3080 / 37897
+Progress: 3081 / 37897
 
-- `2022-11-11T13:48:33Z` — **Priya Nair**: Reduce N+1 on team member listing behind feature flag
 - `2022-11-11T14:05:15Z` — **Hannah Lind**: Add integration test for health endpoints
 - `2022-11-11T14:05:59Z` — **Amira Hassan**: refactor: Refactor tenant middleware shared helper
 - `2022-11-11T14:24:18Z` — **Elena Rossi**: feat: Add refresh token rotation scaffold
@@ -44,3 +43,4 @@ Progress: 3080 / 37897
 - `2022-11-12T17:42:57Z` — **Theo Martin**: Add integration test for health endpoints
 - `2022-11-12T19:38:02Z` — **Jonah Blake**: Fix department soft-delete filtering behind feature flag
 - `2022-11-12T19:59:14Z` — **Grace Osei**: Add user authentication registration endpoint (#4080)
+- `2022-11-12T20:21:30Z` — **Riley Brooks**: fix: Fix CORS credentials for local web origin
