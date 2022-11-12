@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3071 / 37897
+Progress: 3072 / 37897
 
-- `2022-11-11T08:02:07Z` — **Jonah Blake**: Add composite index on users.email (#4032)
 - `2022-11-11T08:20:54Z` — **Jonah Blake**: fix: Fix unique email constraint across tenants behind feature flag
 - `2022-11-11T09:22:13Z` — **Elena Rossi**: feat: Add monorepo workspace bootstrap behind feature flag
 - `2022-11-11T10:11:02Z` — **Priya Nair**: test: Add unit tests for password hashing helpers (#4035)
@@ -44,3 +43,4 @@ Progress: 3071 / 37897
 - `2022-11-12T07:17:28Z` — **Ava Chen**: Pin pnpm workspace package versions after incident review
 - `2022-11-12T07:18:01Z` — **Kai Nakamura**: perf: Reduce N+1 on team member listing for multi-tenant path
 - `2022-11-12T08:11:46Z` — **Marcus Webb**: test: Add RBAC deny-path coverage across packages
+- `2022-11-12T10:33:55Z` — **Kai Nakamura**: feat: Add refresh token rotation scaffold for multi-tenant path

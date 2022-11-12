@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3071
-- when: 2022-11-12T08:11:46Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 3072
+- when: 2022-11-12T10:33:55Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add RBAC deny-path coverage across packages
-- checksum: d37ed3c2d51e732603fcfe14204f7c42503f360ba057007844e09b9896123651
+- kind: feat
+- message: feat: Add refresh token rotation scaffold for multi-tenant path
+- checksum: 7b988c5cc966804d68b1d7cccf380be540a5ca60451ce7a1a56b2b19225842bc
