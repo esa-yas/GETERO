@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3079
-- when: 2022-11-12T19:38:02Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 3080
+- when: 2022-11-12T19:59:14Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix department soft-delete filtering behind feature flag
-- checksum: e77065e4134b7df6c071e0b932fdb7be74d35d560d5d4199319a875d2773e7c7
+- kind: feat
+- message: Add user authentication registration endpoint (#4080)
+- checksum: ee11127fab5893cd30d371b8fbaca6eefaa9864de544a8c53c17a405589758bb
