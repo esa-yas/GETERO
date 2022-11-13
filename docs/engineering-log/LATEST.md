@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3093
-- when: 2022-11-13T19:49:01Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 3094
+- when: 2022-11-13T20:10:42Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Restructure packages shared types layout after incident review
-- checksum: 5b5416ab56b41817db002daa0ba16ef4dbeaca767012c0539571d80130cb9c0a
+- kind: perf
+- message: perf: Reduce N+1 on team member listing
+- checksum: 76c0ffafe3297f421c07c8b0ff7c17a2907629bcb333a59ad42069434a576f53

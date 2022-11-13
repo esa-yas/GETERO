@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3093 / 37897
+Progress: 3094 / 37897
 
-- `2022-11-11T18:40:42Z` — **Jonah Blake**: Add refresh token rotation scaffold
 - `2022-11-11T18:40:58Z` — **Elena Rossi**: test: Add organization isolation query tests
 - `2022-11-11T18:45:08Z` — **Amira Hassan**: test: Add auth login happy-path test (#4056)
 - `2022-11-11T19:08:55Z` — **Kai Nakamura**: Fix organizationId null on first login behind feature flag
@@ -44,3 +43,4 @@ Progress: 3093 / 37897
 - `2022-11-13T17:22:22Z` — **Sofia Park**: fix: Fix organizationId null on first login with better error codes
 - `2022-11-13T17:48:38Z` — **Marcus Webb**: perf: Cache permission sets in request context
 - `2022-11-13T19:49:01Z` — **Marcus Webb**: refactor: Restructure packages shared types layout after incident review
+- `2022-11-13T20:10:42Z` — **Elena Rossi**: perf: Reduce N+1 on team member listing
