@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3091 / 37897
+Progress: 3092 / 37897
 
-- `2022-11-11T18:16:41Z` — **Elena Rossi**: Add unit tests for password hashing helpers (#4052)
 - `2022-11-11T18:36:41Z` — **Theo Martin**: test: Add RBAC deny-path coverage behind feature flag
 - `2022-11-11T18:40:42Z` — **Jonah Blake**: Add refresh token rotation scaffold
 - `2022-11-11T18:40:58Z` — **Elena Rossi**: test: Add organization isolation query tests
@@ -44,3 +43,4 @@ Progress: 3091 / 37897
 - `2022-11-13T14:15:28Z` — **Priya Nair**: perf: Add composite index on users.email with better error codes
 - `2022-11-13T15:13:57Z` — **Ava Chen**: Fix organizationId null on first login for multi-tenant path
 - `2022-11-13T17:22:22Z` — **Sofia Park**: fix: Fix organizationId null on first login with better error codes
+- `2022-11-13T17:48:38Z` — **Marcus Webb**: perf: Cache permission sets in request context
