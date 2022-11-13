@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3092
-- when: 2022-11-13T17:48:38Z
+- commit_index: 3093
+- when: 2022-11-13T19:49:01Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Cache permission sets in request context
-- checksum: fd5642079bdbd93729016eb253524dab7767e8e8bb054275f8e59174169eaad8
+- kind: refactor
+- message: refactor: Restructure packages shared types layout after incident review
+- checksum: 5b5416ab56b41817db002daa0ba16ef4dbeaca767012c0539571d80130cb9c0a
