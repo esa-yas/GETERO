@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3089
-- when: 2022-11-13T14:15:28Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 3090
+- when: 2022-11-13T15:13:57Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Add composite index on users.email with better error codes
-- checksum: 065fbf4cdcfa81f20c63f2cffc1bf51cf036799e49f74db24c65b89901553016
+- kind: fix
+- message: Fix organizationId null on first login for multi-tenant path
+- checksum: 725f53f332f42f7142a5cce38ee61c441ad62d2d06e93b7ac67ed26170a30d04
