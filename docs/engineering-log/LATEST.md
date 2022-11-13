@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3087
-- when: 2022-11-13T11:47:13Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 3088
+- when: 2022-11-13T14:06:35Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add RBAC deny-path coverage for multi-tenant path
-- checksum: e328e05b782602f0384d8dce5c1ffafa0a48c4b09b5a9305fb650a3db3c39905
+- kind: fix
+- message: fix: Fix missing index on audit_logs.created_at
+- checksum: 4c8cd584a81de18e5d2f58c00cdebb2674e2102595629e1f4ade3f90505880c5
