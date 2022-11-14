@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3098
-- when: 2022-11-14T04:13:43Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 3099
+- when: 2022-11-14T04:40:04Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Restructure packages shared types layout
-- checksum: 5eca05c9fa77806f6e3dc4bccb345f774e8920e12ebc99092c99df4e786a7f2d
+- kind: docs
+- message: docs: Clarify local development bootstrap steps behind feature flag
+- checksum: f1a9d47a860f535822bee3d8e9aa2a840f87a8013f4a95118b6475942c0eaaa1
