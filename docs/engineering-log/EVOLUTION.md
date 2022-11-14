@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3106 / 37897
+Progress: 3107 / 37897
 
-- `2022-11-11T23:23:55Z` — **Riley Brooks**: fix: Fix missing index on audit_logs.created_at
 - `2022-11-12T03:34:39Z` — **Marcus Webb**: refactor: Refactor tenant middleware shared helper for multi-tenant path
 - `2022-11-12T07:17:28Z` — **Ava Chen**: Pin pnpm workspace package versions after incident review
 - `2022-11-12T07:18:01Z` — **Kai Nakamura**: perf: Reduce N+1 on team member listing for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 3106 / 37897
 - `2022-11-14T10:44:03Z` — **Marcus Webb**: Add environment config validation with zod (#4104)
 - `2022-11-14T11:25:18Z` — **Sofia Park**: Fix invite token expiry timezone bug
 - `2022-11-14T11:45:00Z` — **Noah Okonkwo**: test: Add unit tests for password hashing helpers after incident review
+- `2022-11-14T12:46:55Z` — **Sofia Park**: fix: Fix prisma client singleton hot-reload leak with better error codes
