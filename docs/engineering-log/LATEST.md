@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3108
-- when: 2022-11-14T13:40:07Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 3109
+- when: 2022-11-14T14:02:59Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add OpenAPI swagger plugin registration
-- checksum: 77981276f4dee69b5205580f560863eee82a3cd8c680d7596d571e20792e8c9c
+- message: feat: Add login page and auth form validation after incident review
+- checksum: 5f624a9d199c0967cd5ff5914eb481b3d744a86469331a3d84919e92e3aff4a0
