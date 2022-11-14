@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3116
-- when: 2022-11-14T19:24:17Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 3117
+- when: 2022-11-14T19:58:16Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix session refresh race on concurrent tabs in API gateway
-- checksum: 8598ffcfcef6058946f50679356fc8a4577816e92021d95cf46ce3317a68517a
+- kind: security
+- message: Add rate limiting to auth endpoints
+- checksum: 5f0c19a3b1c0c1f0e7dfc5b82396c6c4cf4b00972e1acb9cdde7dbe6a135e0b1
