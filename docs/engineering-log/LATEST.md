@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3107
-- when: 2022-11-14T12:46:55Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 3108
+- when: 2022-11-14T13:40:07Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix prisma client singleton hot-reload leak with better error codes
-- checksum: 71c35e140ab8e10d96158aeccf05874ce5478cf228ec076ce01008bf98455f48
+- kind: feat
+- message: feat: Add OpenAPI swagger plugin registration
+- checksum: 77981276f4dee69b5205580f560863eee82a3cd8c680d7596d571e20792e8c9c
