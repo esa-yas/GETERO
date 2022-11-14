@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3117 / 37897
+Progress: 3118 / 37897
 
-- `2022-11-12T17:42:57Z` — **Theo Martin**: Add integration test for health endpoints
 - `2022-11-12T19:38:02Z` — **Jonah Blake**: Fix department soft-delete filtering behind feature flag
 - `2022-11-12T19:59:14Z` — **Grace Osei**: Add user authentication registration endpoint (#4080)
 - `2022-11-12T20:21:30Z` — **Riley Brooks**: fix: Fix CORS credentials for local web origin
@@ -44,3 +43,4 @@ Progress: 3117 / 37897
 - `2022-11-14T17:54:00Z` — **Ava Chen**: perf: Optimize organization membership lookup
 - `2022-11-14T19:24:17Z` — **Riley Brooks**: Fix session refresh race on concurrent tabs in API gateway
 - `2022-11-14T19:58:16Z` — **Grace Osei**: Add rate limiting to auth endpoints
+- `2022-11-14T20:07:28Z` — **Noah Okonkwo**: fix: Fix organizationId null on first login with better error codes
