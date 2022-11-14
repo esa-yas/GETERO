@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3115
-- when: 2022-11-14T17:54:00Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 3116
+- when: 2022-11-14T19:24:17Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Optimize organization membership lookup
-- checksum: 6f7b7deed3231c9369d0b6f6dd5e1fbd425cd7ec5306d456d5b66ee50b089280
+- kind: fix
+- message: Fix session refresh race on concurrent tabs in API gateway
+- checksum: 8598ffcfcef6058946f50679356fc8a4577816e92021d95cf46ce3317a68517a
