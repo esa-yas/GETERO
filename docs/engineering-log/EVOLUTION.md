@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3095 / 37897
+Progress: 3096 / 37897
 
-- `2022-11-11T18:45:08Z` — **Amira Hassan**: test: Add auth login happy-path test (#4056)
 - `2022-11-11T19:08:55Z` — **Kai Nakamura**: Fix organizationId null on first login behind feature flag
 - `2022-11-11T19:10:12Z` — **Kai Nakamura**: refactor: Restructure packages shared types layout
 - `2022-11-11T20:16:37Z` — **Ava Chen**: Add integration test for health endpoints after incident review
@@ -44,3 +43,4 @@ Progress: 3095 / 37897
 - `2022-11-13T19:49:01Z` — **Marcus Webb**: refactor: Restructure packages shared types layout after incident review
 - `2022-11-13T20:10:42Z` — **Elena Rossi**: perf: Reduce N+1 on team member listing
 - `2022-11-13T20:25:09Z` — **Kai Nakamura**: Add unit tests for password hashing helpers with better error codes
+- `2022-11-14T01:36:20Z` — **Sofia Park**: fix: Fix department soft-delete filtering

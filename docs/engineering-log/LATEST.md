@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3095
-- when: 2022-11-13T20:25:09Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 3096
+- when: 2022-11-14T01:36:20Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: test
-- message: Add unit tests for password hashing helpers with better error codes
-- checksum: 04b8bef9414994cb4a5210666ee7e0b372799d152bacb0cef732853ef8f70d2c
+- kind: fix
+- message: fix: Fix department soft-delete filtering
+- checksum: a4aba6e710a1e951f8e878509f211cdff119847ae06f36bef9439bbb092c40c3
