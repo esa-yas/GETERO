@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3114 / 37897
+Progress: 3115 / 37897
 
-- `2022-11-12T13:41:00Z` — **Amira Hassan**: fix: Fix department soft-delete filtering (#4075)
 - `2022-11-12T14:28:17Z` — **Noah Okonkwo**: Add ADR for JWT session strategy after incident review
 - `2022-11-12T15:48:17Z` — **Marcus Webb**: Add RBAC deny-path coverage
 - `2022-11-12T17:42:57Z` — **Theo Martin**: Add integration test for health endpoints
@@ -44,3 +43,4 @@ Progress: 3114 / 37897
 - `2022-11-14T16:43:28Z` — **Sofia Park**: Add organization create/list API across packages
 - `2022-11-14T17:09:39Z` — **Kai Nakamura**: docs: Update contributing guidelines for API modules for multi-tenant path
 - `2022-11-14T17:53:12Z` — **Sofia Park**: Add JWT access token issuance (#4114)
+- `2022-11-14T17:54:00Z` — **Ava Chen**: perf: Optimize organization membership lookup
