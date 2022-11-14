@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3104
-- when: 2022-11-14T10:44:03Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 3105
+- when: 2022-11-14T11:25:18Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: feat
-- message: Add environment config validation with zod (#4104)
-- checksum: 6f873ac81bb1e551a4eee671e94ea5408e356aef64ab7045a3ee12804741d618
+- kind: fix
+- message: Fix invite token expiry timezone bug
+- checksum: 1401249d20353584e623395e5f991f38cc785f9435b08242175556dff4001297
