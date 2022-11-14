@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3096
-- when: 2022-11-14T01:36:20Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 3097
+- when: 2022-11-14T03:17:29Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix department soft-delete filtering
-- checksum: a4aba6e710a1e951f8e878509f211cdff119847ae06f36bef9439bbb092c40c3
+- kind: feat
+- message: feat: Add monorepo workspace bootstrap in API gateway
+- checksum: e875eaf9a2481f4b6a763313faf6311807ae2d815a4da3fff7f10098f9c8c633
