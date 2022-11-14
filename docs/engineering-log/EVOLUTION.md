@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3110 / 37897
+Progress: 3111 / 37897
 
-- `2022-11-12T08:11:46Z` — **Marcus Webb**: test: Add RBAC deny-path coverage across packages
 - `2022-11-12T10:33:55Z` — **Kai Nakamura**: feat: Add refresh token rotation scaffold for multi-tenant path
 - `2022-11-12T11:23:15Z` — **Hannah Lind**: refactor: Extract pagination utility for list endpoints for multi-tenant path
 - `2022-11-12T13:01:48Z` — **Jonah Blake**: Fix JWT expiry skew between api nodes with better error codes
@@ -44,3 +43,4 @@ Progress: 3110 / 37897
 - `2022-11-14T13:40:07Z` — **Grace Osei**: feat: Add OpenAPI swagger plugin registration
 - `2022-11-14T14:02:59Z` — **Elena Rossi**: feat: Add login page and auth form validation after incident review
 - `2022-11-14T14:28:07Z` — **Elena Rossi**: Fix password hash comparison timing leak path behind feature flag
+- `2022-11-14T15:15:21Z` — **Hannah Lind**: Clarify local development bootstrap steps across packages
