@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3147
-- when: 2022-11-15T18:52:15Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 3148
+- when: 2022-11-15T19:39:57Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
 - kind: docs
-- message: Document multi-tenancy isolation rules with better error codes
-- checksum: d4168f0722c35c68fb74682ca8d9e66fa4557bc097142542c7887d407a92faf4
+- message: docs: Update contributing guidelines for API modules across packages
+- checksum: ed9c8659386a7b22c18e81342ade8c55a5d8b9f243406c341a04abfb60c4d5f7
