@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3120
-- when: 2022-11-15T02:22:37Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 3121
+- when: 2022-11-15T07:10:23Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Add composite index on users.email after incident review
-- checksum: f5300f908bcf8ede4fc855e2d1121b58fc6c4ee0b30f3de63eb3ac48dc0b74d3
+- kind: chore
+- message: Upgrade TypeScript toolchain
+- checksum: 1e4827037c8844ac88952b913d6209ed4e46ac0fedff65219037a160ed8dbf43
