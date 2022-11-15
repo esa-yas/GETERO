@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3132
-- when: 2022-11-15T12:07:33Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 3133
+- when: 2022-11-15T12:08:23Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add health check endpoints for API in API gateway
-- checksum: 5a7fff0e2bc24eb5788bd8cb7918f6963b26335af600c5bbe932d9bd1190077c
+- kind: fix
+- message: Fix prisma client singleton hot-reload leak behind feature flag
+- checksum: e90718bc2444273f2c534b2c1e534038e109ba375e79695bdb43441e74438f15
