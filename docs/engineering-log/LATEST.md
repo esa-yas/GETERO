@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3126
-- when: 2022-11-15T09:00:20Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 3127
+- when: 2022-11-15T09:58:46Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: docs
-- message: Document multi-tenancy isolation rules
-- checksum: f5d37ae3ee1b83abd9db584e9fe820c4d4a4a075a135dc943d41bd0d2e081857
+- kind: feat
+- message: Add Next.js app shell and routing
+- checksum: 60e307c4dc6b0a6a66edebea7bf86ad602837f53c65a8f78bff5d1511e0bcf35
