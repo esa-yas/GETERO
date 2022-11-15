@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3143
-- when: 2022-11-15T16:03:30Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 3144
+- when: 2022-11-15T16:48:53Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix missing index on audit_logs.created_at
-- checksum: a0fa6298f519b62e46492a08b7e0f2385d9572ca5a32ee1431ef5be892c5a8e2
+- kind: chore
+- message: chore: Pin pnpm workspace package versions
+- checksum: a69cd48cbb6ccb435eebdd29684827dece093081de735e86e4165eb2586657ed

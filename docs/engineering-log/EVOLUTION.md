@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3143 / 37897
+Progress: 3144 / 37897
 
-- `2022-11-14T10:44:03Z` — **Marcus Webb**: Add environment config validation with zod (#4104)
 - `2022-11-14T11:25:18Z` — **Sofia Park**: Fix invite token expiry timezone bug
 - `2022-11-14T11:45:00Z` — **Noah Okonkwo**: test: Add unit tests for password hashing helpers after incident review
 - `2022-11-14T12:46:55Z` — **Sofia Park**: fix: Fix prisma client singleton hot-reload leak with better error codes
@@ -44,3 +43,4 @@ Progress: 3143 / 37897
 - `2022-11-15T15:33:42Z` — **Theo Martin**: test: Add RBAC deny-path coverage
 - `2022-11-15T16:02:53Z` — **Noah Okonkwo**: chore: Adjust CI cache keys for node modules (#4142)
 - `2022-11-15T16:03:30Z` — **Noah Okonkwo**: fix: Fix missing index on audit_logs.created_at
+- `2022-11-15T16:48:53Z` — **Sofia Park**: chore: Pin pnpm workspace package versions
