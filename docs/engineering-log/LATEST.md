@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3138
-- when: 2022-11-15T14:43:40Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 3139
+- when: 2022-11-15T14:43:51Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add initial Prisma schema for organizations with better error codes
-- checksum: 42b2124742b4d49f9e090d8ab6b67cae03d02ecbc8f7fb3117a9560d330902e2
+- message: Add Next.js app shell and routing with better error codes
+- checksum: ccd776c7c475777e2243d6ca9f9aad7d22ca0082362d66cb2b360858940035ca
