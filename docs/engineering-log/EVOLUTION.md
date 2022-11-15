@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3135 / 37897
+Progress: 3136 / 37897
 
-- `2022-11-14T01:36:20Z` — **Sofia Park**: fix: Fix department soft-delete filtering
 - `2022-11-14T03:17:29Z` — **Elena Rossi**: feat: Add monorepo workspace bootstrap in API gateway
 - `2022-11-14T04:13:43Z` — **Diego Alvarez**: refactor: Restructure packages shared types layout
 - `2022-11-14T04:40:04Z` — **Leo Petrov**: docs: Clarify local development bootstrap steps behind feature flag
@@ -44,3 +43,4 @@ Progress: 3135 / 37897
 - `2022-11-15T12:08:23Z` — **Amira Hassan**: Fix prisma client singleton hot-reload leak behind feature flag
 - `2022-11-15T12:32:19Z` — **Leo Petrov**: security: Harden password policy validation for multi-tenant path
 - `2022-11-15T13:25:29Z` — **Marcus Webb**: perf: Reduce N+1 on team member listing across packages
+- `2022-11-15T13:41:00Z` — **Ava Chen**: chore: Adjust CI cache keys for node modules
