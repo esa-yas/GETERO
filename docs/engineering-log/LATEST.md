@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3122
-- when: 2022-11-15T07:40:00Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 3123
+- when: 2022-11-15T07:48:52Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: feat
-- message: Add Next.js app shell and routing in API gateway
-- checksum: ccff06ac347888fd1938f781ba7d2967cd60d55f7124d14984b0a82447eac5d4
+- kind: perf
+- message: Add composite index on users.email with better error codes
+- checksum: abc108cff2e3d6b7bdf59ab43332a212be627364f073d11a724c4a71f03dddc9
