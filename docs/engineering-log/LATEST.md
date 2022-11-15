@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3119
-- when: 2022-11-14T20:30:42Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 3120
+- when: 2022-11-15T02:22:37Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: feat
-- message: Add team membership association table
-- checksum: fbda09d95991cdcf4bc934c8e026ac1c05c806f2a5b93daeba07c6e5a8a1a297
+- kind: perf
+- message: perf: Add composite index on users.email after incident review
+- checksum: f5300f908bcf8ede4fc855e2d1121b58fc6c4ee0b30f3de63eb3ac48dc0b74d3
