@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3133
-- when: 2022-11-15T12:08:23Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 3134
+- when: 2022-11-15T12:32:19Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix prisma client singleton hot-reload leak behind feature flag
-- checksum: e90718bc2444273f2c534b2c1e534038e109ba375e79695bdb43441e74438f15
+- kind: security
+- message: security: Harden password policy validation for multi-tenant path
+- checksum: bd2c607efa14fcad5721642673412d4a36cd06418c493eecd7be33dc517a5a91
