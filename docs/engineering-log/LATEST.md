@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3148
-- when: 2022-11-15T19:39:57Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 3149
+- when: 2022-11-15T19:47:31Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
 - kind: docs
-- message: docs: Update contributing guidelines for API modules across packages
-- checksum: ed9c8659386a7b22c18e81342ade8c55a5d8b9f243406c341a04abfb60c4d5f7
+- message: docs: Update contributing guidelines for API modules in API gateway
+- checksum: 2f4a270fe54af7f4d04d5ee89c3f1a24b6f26c48b46902262fbcff4d21566119
