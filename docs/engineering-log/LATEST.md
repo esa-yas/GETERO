@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3128
-- when: 2022-11-15T10:25:03Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 3129
+- when: 2022-11-15T10:26:37Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add organization isolation query tests behind feature flag
-- checksum: 50660d1ecd8b2d1aa66655c0f620d73d579ffa021d589c8e062975b3d95e15f6
+- kind: fix
+- message: Fix JWT expiry skew between api nodes across packages
+- checksum: d1877a7b407d03ab6bd3c5689f30c1c3c63b7e71c5027be6a141865df4fab650
