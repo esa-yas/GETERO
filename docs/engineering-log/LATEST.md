@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3125
-- when: 2022-11-15T08:22:58Z
+- commit_index: 3126
+- when: 2022-11-15T09:00:20Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor error response envelope format in API gateway
-- checksum: cc2bfd1ef5307648d293314246db84b6a79a89c341d7e285587bc0a7f307692c
+- kind: docs
+- message: Document multi-tenancy isolation rules
+- checksum: f5d37ae3ee1b83abd9db584e9fe820c4d4a4a075a135dc943d41bd0d2e081857
