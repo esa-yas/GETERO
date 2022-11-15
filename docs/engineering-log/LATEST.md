@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3140
-- when: 2022-11-15T15:16:31Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 3141
+- when: 2022-11-15T15:33:42Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: perf
-- message: Cache permission sets in request context after incident review
-- checksum: c7f00270cbc519acd161404f155d2115d66b5fbd323f1af7f0ae27d55f38a4db
+- kind: test
+- message: test: Add RBAC deny-path coverage
+- checksum: 0944360ef241be9c0ec9198038c844c3b4bcbafc181130dd80d2cd001c16885b
