@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3150
-- when: 2022-11-16T00:12:55Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 3151
+- when: 2022-11-16T00:22:02Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Add ADR for JWT session strategy
-- checksum: e2300567ae550d92584dae49a423a57a3c032bf7cb74e9db67fdc82195b46c70
+- kind: fix
+- message: fix: Fix organizationId null on first login behind feature flag
+- checksum: 634fdd83ee64a419f6f3f75ebbad848ff482ec8847494eeac28008a34454ce90
