@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3178
-- when: 2022-11-16T18:37:07Z
+- commit_index: 3179
+- when: 2022-11-16T19:47:05Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Sync .env.example with new auth vars (#4178)
-- checksum: 3c2d7f72d734adbc8614657ddac143366349d71b8f0e92c3d9c7dafaaffcee19
+- kind: refactor
+- message: refactor: Simplify organization repository queries for multi-tenant path
+- checksum: 252ba7083dccfeed6994c596c673bb9c5d9b1d6d3d172f9106916ada709a31ee
