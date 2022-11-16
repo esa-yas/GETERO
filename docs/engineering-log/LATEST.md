@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3154
-- when: 2022-11-16T07:03:30Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 3155
+- when: 2022-11-16T07:29:50Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add integration test for health endpoints (#4154)
-- checksum: 68206f6539276619c4a53db72079b2fc498debe2e24ac6ddc21e1d6b5d525a4b
+- kind: refactor
+- message: refactor: Refactor error response envelope format for multi-tenant path
+- checksum: 4bb7d3b68dc979985da263eb139284b09d608d8188424c43514aaace35896af7
