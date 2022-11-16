@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3159 / 37897
+Progress: 3160 / 37897
 
-- `2022-11-15T02:22:37Z` — **Sofia Park**: perf: Add composite index on users.email after incident review
 - `2022-11-15T07:10:23Z` — **Diego Alvarez**: Upgrade TypeScript toolchain
 - `2022-11-15T07:40:00Z` — **Amira Hassan**: Add Next.js app shell and routing in API gateway
 - `2022-11-15T07:48:52Z` — **Noah Okonkwo**: Add composite index on users.email with better error codes
@@ -44,3 +43,4 @@ Progress: 3159 / 37897
 - `2022-11-16T09:19:57Z` — **Leo Petrov**: chore: Add prettier and editorconfig defaults
 - `2022-11-16T09:40:24Z` — **Jonah Blake**: Adjust CI cache keys for node modules
 - `2022-11-16T10:00:44Z` — **Jonah Blake**: docs: Update contributing guidelines for API modules after incident review
+- `2022-11-16T10:04:30Z` — **Diego Alvarez**: Add rate limiting to auth endpoints across packages

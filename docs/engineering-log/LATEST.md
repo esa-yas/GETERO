@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3159
-- when: 2022-11-16T10:00:44Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 3160
+- when: 2022-11-16T10:04:30Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Update contributing guidelines for API modules after incident review
-- checksum: 494bcdc30b5b0a479a288838200aacf1718ad4c7b3ab96af0a3fb6e9ff74a71f
+- kind: security
+- message: Add rate limiting to auth endpoints across packages
+- checksum: a6e9e949e6ad893a4afc4f3b6b8ba30e962acb25ccc635caa7743a22c01e8ed3
