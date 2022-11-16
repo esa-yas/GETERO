@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3166 / 37897
+Progress: 3167 / 37897
 
-- `2022-11-15T09:58:46Z` — **Noah Okonkwo**: Add Next.js app shell and routing
 - `2022-11-15T10:25:03Z` — **Elena Rossi**: test: Add organization isolation query tests behind feature flag
 - `2022-11-15T10:26:37Z` — **Kai Nakamura**: Fix JWT expiry skew between api nodes across packages
 - `2022-11-15T10:40:47Z` — **Marcus Webb**: Add JWT access token issuance
@@ -44,3 +43,4 @@ Progress: 3166 / 37897
 - `2022-11-16T10:44:39Z` — **Ava Chen**: Add rate limiting to auth endpoints
 - `2022-11-16T11:48:16Z` — **Elena Rossi**: test: Add RBAC deny-path coverage across packages
 - `2022-11-16T12:14:08Z` — **Marcus Webb**: test: Add auth login happy-path test for multi-tenant path
+- `2022-11-16T12:17:45Z` — **Priya Nair**: Add department model and CRUD routes across packages
