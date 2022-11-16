@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3183 / 37897
+Progress: 3184 / 37897
 
-- `2022-11-15T16:48:53Z` — **Sofia Park**: chore: Pin pnpm workspace package versions
 - `2022-11-15T18:33:00Z` — **Riley Brooks**: Fix JWT expiry skew between api nodes after incident review
 - `2022-11-15T18:46:07Z` — **Jonah Blake**: Cache permission sets in request context
 - `2022-11-15T18:52:15Z` — **Grace Osei**: Document multi-tenancy isolation rules with better error codes
@@ -44,3 +43,4 @@ Progress: 3183 / 37897
 - `2022-11-16T22:08:35Z` — **Jonah Blake**: feat: Add login page and auth form validation
 - `2022-11-16T22:13:59Z` — **Priya Nair**: Fix prisma client singleton hot-reload leak with better error codes
 - `2022-11-16T22:40:34Z` — **Sofia Park**: Add prettier and editorconfig defaults
+- `2022-11-16T22:55:12Z` — **Sofia Park**: fix: Fix invite token expiry timezone bug for multi-tenant path
