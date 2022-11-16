@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3155
-- when: 2022-11-16T07:29:50Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 3156
+- when: 2022-11-16T08:09:26Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
 - kind: refactor
-- message: refactor: Refactor error response envelope format for multi-tenant path
-- checksum: 4bb7d3b68dc979985da263eb139284b09d608d8188424c43514aaace35896af7
+- message: Refactor error response envelope format for multi-tenant path
+- checksum: 8a8d553489a584dd61d8241fe8d284550b769a971bef4396ad0eb027806e434f
