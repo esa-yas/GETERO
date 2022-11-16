@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3156
-- when: 2022-11-16T08:09:26Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 3157
+- when: 2022-11-16T09:19:57Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor error response envelope format for multi-tenant path
-- checksum: 8a8d553489a584dd61d8241fe8d284550b769a971bef4396ad0eb027806e434f
+- kind: chore
+- message: chore: Add prettier and editorconfig defaults
+- checksum: be1bbe4e29bd91ef8b0b8dd383881f0ed267e6a1e5eef65ae6c50169873352c0
