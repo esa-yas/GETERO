@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3176
-- when: 2022-11-16T16:47:54Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 3177
+- when: 2022-11-16T17:01:40Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add organization isolation query tests
-- checksum: 917ee17dfafd950e0bad5e73494f1861bfe7f0f77b7ed8238fabb570b733c57a
+- kind: feat
+- message: Add JWT access token issuance
+- checksum: 2c0f58fd2b71dfc7437201b3ffb324857b0ce43d4a8a716b8db6a3c5eabbf770
