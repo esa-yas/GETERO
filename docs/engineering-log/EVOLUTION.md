@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3180 / 37897
+Progress: 3181 / 37897
 
-- `2022-11-15T15:33:42Z` — **Theo Martin**: test: Add RBAC deny-path coverage
 - `2022-11-15T16:02:53Z` — **Noah Okonkwo**: chore: Adjust CI cache keys for node modules (#4142)
 - `2022-11-15T16:03:30Z` — **Noah Okonkwo**: fix: Fix missing index on audit_logs.created_at
 - `2022-11-15T16:48:53Z` — **Sofia Park**: chore: Pin pnpm workspace package versions
@@ -44,3 +43,4 @@ Progress: 3180 / 37897
 - `2022-11-16T18:37:07Z` — **Diego Alvarez**: chore: Sync .env.example with new auth vars (#4178)
 - `2022-11-16T19:47:05Z` — **Diego Alvarez**: refactor: Simplify organization repository queries for multi-tenant path
 - `2022-11-16T20:54:05Z` — **Priya Nair**: security: Add rate limiting to auth endpoints for multi-tenant path
+- `2022-11-16T22:08:35Z` — **Jonah Blake**: feat: Add login page and auth form validation
