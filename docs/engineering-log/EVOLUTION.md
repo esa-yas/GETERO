@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3167 / 37897
+Progress: 3168 / 37897
 
-- `2022-11-15T10:25:03Z` — **Elena Rossi**: test: Add organization isolation query tests behind feature flag
 - `2022-11-15T10:26:37Z` — **Kai Nakamura**: Fix JWT expiry skew between api nodes across packages
 - `2022-11-15T10:40:47Z` — **Marcus Webb**: Add JWT access token issuance
 - `2022-11-15T11:29:08Z` — **Ava Chen**: feat: Add department model and CRUD routes across packages
@@ -44,3 +43,4 @@ Progress: 3167 / 37897
 - `2022-11-16T11:48:16Z` — **Elena Rossi**: test: Add RBAC deny-path coverage across packages
 - `2022-11-16T12:14:08Z` — **Marcus Webb**: test: Add auth login happy-path test for multi-tenant path
 - `2022-11-16T12:17:45Z` — **Priya Nair**: Add department model and CRUD routes across packages
+- `2022-11-16T12:35:28Z` — **Leo Petrov**: perf: Cache permission sets in request context for multi-tenant path

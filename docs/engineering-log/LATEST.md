@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3167
-- when: 2022-11-16T12:17:45Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 3168
+- when: 2022-11-16T12:35:28Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: feat
-- message: Add department model and CRUD routes across packages
-- checksum: 56898b875adc577a84695327617abda2812c091eb95f876ce89c3fa781d7cd17
+- kind: perf
+- message: perf: Cache permission sets in request context for multi-tenant path
+- checksum: 0195034c6cdfaef2053589034bec2fe666ef801dc81866e270f9f3f59a27f936
