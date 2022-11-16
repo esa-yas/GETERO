@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3172
-- when: 2022-11-16T14:50:37Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 3173
+- when: 2022-11-16T15:16:39Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: docs
-- message: Update contributing guidelines for API modules
-- checksum: b041990f3e0d737c7031d6d6d37d18a17ec6b8b40734ca56952f9d6ce1ea2abe
+- kind: feat
+- message: Add Next.js app shell and routing across packages
+- checksum: 54bce4358866ea46e678c83cc122b1bcd93718d15b8929f44770228ee76ba5d5
