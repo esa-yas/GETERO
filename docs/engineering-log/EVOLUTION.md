@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3170 / 37897
+Progress: 3171 / 37897
 
-- `2022-11-15T11:29:08Z` — **Ava Chen**: feat: Add department model and CRUD routes across packages
 - `2022-11-15T12:07:33Z` — **Ava Chen**: feat: Add health check endpoints for API in API gateway
 - `2022-11-15T12:08:23Z` — **Amira Hassan**: Fix prisma client singleton hot-reload leak behind feature flag
 - `2022-11-15T12:32:19Z` — **Leo Petrov**: security: Harden password policy validation for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 3170 / 37897
 - `2022-11-16T12:35:28Z` — **Leo Petrov**: perf: Cache permission sets in request context for multi-tenant path
 - `2022-11-16T12:58:48Z` — **Leo Petrov**: Fix organizationId null on first login
 - `2022-11-16T13:48:40Z` — **Leo Petrov**: feat: Add user authentication registration endpoint for multi-tenant path
+- `2022-11-16T13:53:10Z` — **Noah Okonkwo**: docs: Document architecture decision for monorepo behind feature flag
