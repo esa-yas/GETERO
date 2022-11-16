@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3151 / 37897
+Progress: 3152 / 37897
 
-- `2022-11-14T16:43:28Z` — **Sofia Park**: Add organization create/list API across packages
 - `2022-11-14T17:09:39Z` — **Kai Nakamura**: docs: Update contributing guidelines for API modules for multi-tenant path
 - `2022-11-14T17:53:12Z` — **Sofia Park**: Add JWT access token issuance (#4114)
 - `2022-11-14T17:54:00Z` — **Ava Chen**: perf: Optimize organization membership lookup
@@ -44,3 +43,4 @@ Progress: 3151 / 37897
 - `2022-11-15T19:47:31Z` — **Kai Nakamura**: docs: Update contributing guidelines for API modules in API gateway
 - `2022-11-16T00:12:55Z` — **Riley Brooks**: docs: Add ADR for JWT session strategy
 - `2022-11-16T00:22:02Z` — **Hannah Lind**: fix: Fix organizationId null on first login behind feature flag
+- `2022-11-16T01:29:01Z` — **Marcus Webb**: Add department model and CRUD routes behind feature flag

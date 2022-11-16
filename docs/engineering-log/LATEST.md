@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3151
-- when: 2022-11-16T00:22:02Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 3152
+- when: 2022-11-16T01:29:01Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix organizationId null on first login behind feature flag
-- checksum: 634fdd83ee64a419f6f3f75ebbad848ff482ec8847494eeac28008a34454ce90
+- kind: feat
+- message: Add department model and CRUD routes behind feature flag
+- checksum: e8218f9a99f05490ba65120ff33da108a0b04b27d61fa4c40da6d9f21fcaf742
