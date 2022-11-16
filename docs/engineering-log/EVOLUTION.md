@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3179 / 37897
+Progress: 3180 / 37897
 
-- `2022-11-15T15:16:31Z` — **Grace Osei**: Cache permission sets in request context after incident review
 - `2022-11-15T15:33:42Z` — **Theo Martin**: test: Add RBAC deny-path coverage
 - `2022-11-15T16:02:53Z` — **Noah Okonkwo**: chore: Adjust CI cache keys for node modules (#4142)
 - `2022-11-15T16:03:30Z` — **Noah Okonkwo**: fix: Fix missing index on audit_logs.created_at
@@ -44,3 +43,4 @@ Progress: 3179 / 37897
 - `2022-11-16T17:01:40Z` — **Noah Okonkwo**: Add JWT access token issuance
 - `2022-11-16T18:37:07Z` — **Diego Alvarez**: chore: Sync .env.example with new auth vars (#4178)
 - `2022-11-16T19:47:05Z` — **Diego Alvarez**: refactor: Simplify organization repository queries for multi-tenant path
+- `2022-11-16T20:54:05Z` — **Priya Nair**: security: Add rate limiting to auth endpoints for multi-tenant path

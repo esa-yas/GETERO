@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3179
-- when: 2022-11-16T19:47:05Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 3180
+- when: 2022-11-16T20:54:05Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Simplify organization repository queries for multi-tenant path
-- checksum: 252ba7083dccfeed6994c596c673bb9c5d9b1d6d3d172f9106916ada709a31ee
+- kind: security
+- message: security: Add rate limiting to auth endpoints for multi-tenant path
+- checksum: 7ea392b4c11e4ec1038aef4468053673a01d5591117cafa677964b5e79cd9406
