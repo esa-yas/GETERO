@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3163
-- when: 2022-11-16T10:28:04Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 3164
+- when: 2022-11-16T10:44:39Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
 - kind: security
-- message: security: Add rate limiting to auth endpoints for multi-tenant path
-- checksum: cee50a1dd1d7164a1612472a836aef18d842810c5b16c509ba1f44cfd8af6786
+- message: Add rate limiting to auth endpoints
+- checksum: 32c5e1f082d65924de259b75de4d4a056ff4581c8a7ab7fff592008c47482357
