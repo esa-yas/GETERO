@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3153
-- when: 2022-11-16T02:56:26Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 3154
+- when: 2022-11-16T07:03:30Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: docs
-- message: Document architecture decision for monorepo (#4153)
-- checksum: e43bb5ccaa89dbeb13bce569a0d2f31199dd2438e8abb95fd7378b5745191389
+- kind: test
+- message: test: Add integration test for health endpoints (#4154)
+- checksum: 68206f6539276619c4a53db72079b2fc498debe2e24ac6ddc21e1d6b5d525a4b
