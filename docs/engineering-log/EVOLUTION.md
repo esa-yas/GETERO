@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3162 / 37897
+Progress: 3163 / 37897
 
-- `2022-11-15T07:48:52Z` — **Noah Okonkwo**: Add composite index on users.email with better error codes
 - `2022-11-15T08:18:37Z` — **Diego Alvarez**: refactor: Refactor auth service into modular handlers (#4124)
 - `2022-11-15T08:22:58Z` — **Ava Chen**: Refactor error response envelope format in API gateway
 - `2022-11-15T09:00:20Z` — **Ava Chen**: Document multi-tenancy isolation rules
@@ -44,3 +43,4 @@ Progress: 3162 / 37897
 - `2022-11-16T10:04:30Z` — **Diego Alvarez**: Add rate limiting to auth endpoints across packages
 - `2022-11-16T10:10:23Z` — **Kai Nakamura**: test: Add RBAC deny-path coverage
 - `2022-11-16T10:20:10Z` — **Ava Chen**: Add initial Prisma schema for organizations
+- `2022-11-16T10:28:04Z` — **Kai Nakamura**: security: Add rate limiting to auth endpoints for multi-tenant path
