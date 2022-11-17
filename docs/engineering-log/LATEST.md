@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3209
-- when: 2022-11-17T15:57:34Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 3210
+- when: 2022-11-17T16:56:44Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: refactor
-- message: Restructure packages shared types layout
-- checksum: e043ca4d26b42e8198318cf56ccb51322d19d0eb734049c88dc9cd7f9a35add3
+- kind: security
+- message: Rotate default JWT secrets in examples only in API gateway
+- checksum: ee4a6107633ee1b62bb6bed679a532495bef0eddef7dc2e2cd26d99913d14c24
