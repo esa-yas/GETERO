@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3206 / 37897
+Progress: 3207 / 37897
 
-- `2022-11-16T12:17:45Z` — **Priya Nair**: Add department model and CRUD routes across packages
 - `2022-11-16T12:35:28Z` — **Leo Petrov**: perf: Cache permission sets in request context for multi-tenant path
 - `2022-11-16T12:58:48Z` — **Leo Petrov**: Fix organizationId null on first login
 - `2022-11-16T13:48:40Z` — **Leo Petrov**: feat: Add user authentication registration endpoint for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 3206 / 37897
 - `2022-11-17T14:13:30Z` — **Riley Brooks**: Refactor tenant middleware shared helper
 - `2022-11-17T15:34:18Z` — **Ava Chen**: refactor: Restructure packages shared types layout (#4205)
 - `2022-11-17T15:36:32Z` — **Priya Nair**: Add organization isolation query tests in API gateway
+- `2022-11-17T15:46:57Z` — **Amira Hassan**: Fix organizationId null on first login in API gateway
