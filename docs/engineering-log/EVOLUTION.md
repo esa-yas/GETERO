@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3212 / 37897
+Progress: 3213 / 37897
 
-- `2022-11-16T15:16:39Z` — **Riley Brooks**: Add Next.js app shell and routing across packages
 - `2022-11-16T15:55:02Z` — **Kai Nakamura**: Add organization create/list API
 - `2022-11-16T16:09:06Z` — **Ava Chen**: Add login page and auth form validation
 - `2022-11-16T16:47:54Z` — **Kai Nakamura**: test: Add organization isolation query tests
@@ -44,3 +43,4 @@ Progress: 3212 / 37897
 - `2022-11-17T16:56:44Z` — **Sofia Park**: Rotate default JWT secrets in examples only in API gateway
 - `2022-11-17T17:13:42Z` — **Marcus Webb**: Fix CORS credentials for local web origin
 - `2022-11-17T17:24:55Z` — **Marcus Webb**: Document multi-tenancy isolation rules with better error codes
+- `2022-11-17T17:40:21Z` — **Elena Rossi**: fix: Fix missing index on audit_logs.created_at
