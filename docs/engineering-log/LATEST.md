@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3188
-- when: 2022-11-17T03:30:44Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 3189
+- when: 2022-11-17T04:30:49Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add department model and CRUD routes across packages
-- checksum: ac14cc47a0eb1a1a8193e299197f1ec5f980ec02e1eb53108c6ce7107cd1059b
+- kind: fix
+- message: fix: Fix password hash comparison timing leak path
+- checksum: cc07e8bc3c80fbbf34f85f3b6aa05ad7b4ed6fddce0e9dc57f51f1d7cc60299d
