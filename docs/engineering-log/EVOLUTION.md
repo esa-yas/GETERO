@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3196 / 37897
+Progress: 3197 / 37897
 
-- `2022-11-16T09:19:57Z` — **Leo Petrov**: chore: Add prettier and editorconfig defaults
 - `2022-11-16T09:40:24Z` — **Jonah Blake**: Adjust CI cache keys for node modules
 - `2022-11-16T10:00:44Z` — **Jonah Blake**: docs: Update contributing guidelines for API modules after incident review
 - `2022-11-16T10:04:30Z` — **Diego Alvarez**: Add rate limiting to auth endpoints across packages
@@ -44,3 +43,4 @@ Progress: 3196 / 37897
 - `2022-11-17T08:48:38Z` — **Noah Okonkwo**: Add structured logging with request ids
 - `2022-11-17T09:20:59Z` — **Noah Okonkwo**: Fix department soft-delete filtering
 - `2022-11-17T10:19:03Z` — **Diego Alvarez**: Fix unique email constraint across tenants
+- `2022-11-17T10:23:30Z` — **Grace Osei**: Fix CORS credentials for local web origin

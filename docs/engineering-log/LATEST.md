@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3196
-- when: 2022-11-17T10:19:03Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 3197
+- when: 2022-11-17T10:23:30Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
 - kind: fix
-- message: Fix unique email constraint across tenants
-- checksum: 2e6e511d35931743ebd9a395760c458223959c2461bfc6a8fcb5d94461b4b8b1
+- message: Fix CORS credentials for local web origin
+- checksum: 6321a097dba896c493adfef3140e8a1e738610c6ac122c1bb711bd14195d9ab7
