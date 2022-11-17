@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3190 / 37897
+Progress: 3191 / 37897
 
-- `2022-11-16T00:22:02Z` — **Hannah Lind**: fix: Fix organizationId null on first login behind feature flag
 - `2022-11-16T01:29:01Z` — **Marcus Webb**: Add department model and CRUD routes behind feature flag
 - `2022-11-16T02:56:26Z` — **Marcus Webb**: Document architecture decision for monorepo (#4153)
 - `2022-11-16T07:03:30Z` — **Sofia Park**: test: Add integration test for health endpoints (#4154)
@@ -44,3 +43,4 @@ Progress: 3190 / 37897
 - `2022-11-17T03:30:44Z` — **Amira Hassan**: feat: Add department model and CRUD routes across packages
 - `2022-11-17T04:30:49Z` — **Noah Okonkwo**: fix: Fix password hash comparison timing leak path
 - `2022-11-17T07:39:05Z` — **Grace Osei**: Fix invite token expiry timezone bug after incident review
+- `2022-11-17T07:44:04Z` — **Elena Rossi**: Document architecture decision for monorepo
