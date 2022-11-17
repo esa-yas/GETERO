@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3191
-- when: 2022-11-17T07:44:04Z
+- commit_index: 3192
+- when: 2022-11-17T07:58:46Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: docs
-- message: Document architecture decision for monorepo
-- checksum: a8c65ee8b8907070de4024ddd013f1c620079b2795b43b67d0eba9634d6337a8
+- kind: test
+- message: Add auth login happy-path test behind feature flag
+- checksum: 51354ca85820a3dccde81ba9d1d34898689cc45c62396517843b8800711bd137
