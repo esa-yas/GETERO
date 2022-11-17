@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3199 / 37897
+Progress: 3200 / 37897
 
-- `2022-11-16T10:04:30Z` — **Diego Alvarez**: Add rate limiting to auth endpoints across packages
 - `2022-11-16T10:10:23Z` — **Kai Nakamura**: test: Add RBAC deny-path coverage
 - `2022-11-16T10:20:10Z` — **Ava Chen**: Add initial Prisma schema for organizations
 - `2022-11-16T10:28:04Z` — **Kai Nakamura**: security: Add rate limiting to auth endpoints for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 3199 / 37897
 - `2022-11-17T10:23:30Z` — **Grace Osei**: Fix CORS credentials for local web origin
 - `2022-11-17T10:53:49Z` — **Elena Rossi**: Add team membership association table
 - `2022-11-17T11:50:30Z` — **Hannah Lind**: feat: Add Next.js app shell and routing after incident review
+- `2022-11-17T11:58:39Z` — **Theo Martin**: feat: Add user authentication registration endpoint
