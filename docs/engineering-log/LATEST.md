@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3216
-- when: 2022-11-17T20:10:23Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 3217
+- when: 2022-11-17T20:52:50Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Optimize organization membership lookup
-- checksum: 1ff67576237329ca9232c2cafdac3a5b4de7245334159acd5b3e8e343f4b97dc
+- kind: fix
+- message: Fix JWT expiry skew between api nodes in API gateway
+- checksum: 126b2445ea1493ccc7a85a370337a2bfd1a045000d3b8c5bc5ce6039a26492b9
