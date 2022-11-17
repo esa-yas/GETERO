@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3192
-- when: 2022-11-17T07:58:46Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 3193
+- when: 2022-11-17T08:19:03Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: test
-- message: Add auth login happy-path test behind feature flag
-- checksum: 51354ca85820a3dccde81ba9d1d34898689cc45c62396517843b8800711bd137
+- kind: fix
+- message: Fix missing index on audit_logs.created_at across packages
+- checksum: 3a7c468a17c10015be09aa4b72641078b84a3b41c0189d7090550104e2bc3d4d
