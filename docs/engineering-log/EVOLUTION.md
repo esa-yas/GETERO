@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3210 / 37897
+Progress: 3211 / 37897
 
-- `2022-11-16T13:53:10Z` — **Noah Okonkwo**: docs: Document architecture decision for monorepo behind feature flag
 - `2022-11-16T14:50:37Z` — **Noah Okonkwo**: Update contributing guidelines for API modules
 - `2022-11-16T15:16:39Z` — **Riley Brooks**: Add Next.js app shell and routing across packages
 - `2022-11-16T15:55:02Z` — **Kai Nakamura**: Add organization create/list API
@@ -44,3 +43,4 @@ Progress: 3210 / 37897
 - `2022-11-17T15:53:22Z` — **Leo Petrov**: Pin pnpm workspace package versions across packages
 - `2022-11-17T15:57:34Z` — **Priya Nair**: Restructure packages shared types layout
 - `2022-11-17T16:56:44Z` — **Sofia Park**: Rotate default JWT secrets in examples only in API gateway
+- `2022-11-17T17:13:42Z` — **Marcus Webb**: Fix CORS credentials for local web origin
