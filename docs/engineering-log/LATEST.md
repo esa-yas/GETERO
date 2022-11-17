@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3205
-- when: 2022-11-17T15:34:18Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 3206
+- when: 2022-11-17T15:36:32Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Restructure packages shared types layout (#4205)
-- checksum: 78c26a5314784436bcff306051293861c432b97d61b1eecb5a1274590dba802c
+- kind: test
+- message: Add organization isolation query tests in API gateway
+- checksum: 139a18d215280755f76d6cb4f829125a78c519d17745626facd59f11a94e555b
