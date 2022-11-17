@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3214 / 37897
+Progress: 3215 / 37897
 
-- `2022-11-16T16:09:06Z` — **Ava Chen**: Add login page and auth form validation
 - `2022-11-16T16:47:54Z` — **Kai Nakamura**: test: Add organization isolation query tests
 - `2022-11-16T17:01:40Z` — **Noah Okonkwo**: Add JWT access token issuance
 - `2022-11-16T18:37:07Z` — **Diego Alvarez**: chore: Sync .env.example with new auth vars (#4178)
@@ -44,3 +43,4 @@ Progress: 3214 / 37897
 - `2022-11-17T17:24:55Z` — **Marcus Webb**: Document multi-tenancy isolation rules with better error codes
 - `2022-11-17T17:40:21Z` — **Elena Rossi**: fix: Fix missing index on audit_logs.created_at
 - `2022-11-17T18:23:10Z` — **Sofia Park**: Add environment config validation with zod (#4214)
+- `2022-11-17T19:35:01Z` — **Marcus Webb**: docs: Document multi-tenancy isolation rules (#4215)
