@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3187
-- when: 2022-11-17T03:07:54Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 3188
+- when: 2022-11-17T03:30:44Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Restructure packages shared types layout
-- checksum: bd5a759a7beaba6e4db85e28124811d0aa2f639fd74ddb132f2f6d96876ada2b
+- kind: feat
+- message: feat: Add department model and CRUD routes across packages
+- checksum: ac14cc47a0eb1a1a8193e299197f1ec5f980ec02e1eb53108c6ce7107cd1059b
