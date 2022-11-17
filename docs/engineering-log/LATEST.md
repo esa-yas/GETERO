@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3197
-- when: 2022-11-17T10:23:30Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 3198
+- when: 2022-11-17T10:53:49Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix CORS credentials for local web origin
-- checksum: 6321a097dba896c493adfef3140e8a1e738610c6ac122c1bb711bd14195d9ab7
+- kind: feat
+- message: Add team membership association table
+- checksum: 09ea75b33a9478fdb1b2e17d797dc04bd39f08df833475958f0e12495853e9ad
