@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3186
-- when: 2022-11-17T03:07:47Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 3187
+- when: 2022-11-17T03:07:54Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add auth login happy-path test
-- checksum: a7832748d57fcaa57e81fa0d8319cb487471f4be14b9cdb6b828ff284744da54
+- kind: refactor
+- message: refactor: Restructure packages shared types layout
+- checksum: bd5a759a7beaba6e4db85e28124811d0aa2f639fd74ddb132f2f6d96876ada2b
