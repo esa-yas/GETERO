@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3194 / 37897
+Progress: 3195 / 37897
 
-- `2022-11-16T07:29:50Z` — **Grace Osei**: refactor: Refactor error response envelope format for multi-tenant path
 - `2022-11-16T08:09:26Z` — **Sofia Park**: Refactor error response envelope format for multi-tenant path
 - `2022-11-16T09:19:57Z` — **Leo Petrov**: chore: Add prettier and editorconfig defaults
 - `2022-11-16T09:40:24Z` — **Jonah Blake**: Adjust CI cache keys for node modules
@@ -44,3 +43,4 @@ Progress: 3194 / 37897
 - `2022-11-17T07:58:46Z` — **Elena Rossi**: Add auth login happy-path test behind feature flag
 - `2022-11-17T08:19:03Z` — **Grace Osei**: Fix missing index on audit_logs.created_at across packages
 - `2022-11-17T08:48:38Z` — **Noah Okonkwo**: Add structured logging with request ids
+- `2022-11-17T09:20:59Z` — **Noah Okonkwo**: Fix department soft-delete filtering
