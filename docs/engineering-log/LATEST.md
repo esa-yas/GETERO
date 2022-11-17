@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3189
-- when: 2022-11-17T04:30:49Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 3190
+- when: 2022-11-17T07:39:05Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
 - kind: fix
-- message: fix: Fix password hash comparison timing leak path
-- checksum: cc07e8bc3c80fbbf34f85f3b6aa05ad7b4ed6fddce0e9dc57f51f1d7cc60299d
+- message: Fix invite token expiry timezone bug after incident review
+- checksum: f4d37fc74dcb29af581668942196ec781afa03188de8ef88767d42f9129a865d
