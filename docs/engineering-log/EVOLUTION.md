@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3234 / 37897
+Progress: 3235 / 37897
 
-- `2022-11-17T09:20:59Z` — **Noah Okonkwo**: Fix department soft-delete filtering
 - `2022-11-17T10:19:03Z` — **Diego Alvarez**: Fix unique email constraint across tenants
 - `2022-11-17T10:23:30Z` — **Grace Osei**: Fix CORS credentials for local web origin
 - `2022-11-17T10:53:49Z` — **Elena Rossi**: Add team membership association table
@@ -44,3 +43,4 @@ Progress: 3234 / 37897
 - `2022-11-18T09:38:05Z` — **Priya Nair**: refactor: Refactor tenant middleware shared helper
 - `2022-11-18T10:37:05Z` — **Diego Alvarez**: security: Enforce helmet security headers on API for multi-tenant path
 - `2022-11-18T11:02:52Z` — **Diego Alvarez**: Refactor error response envelope format
+- `2022-11-18T11:31:57Z` — **Diego Alvarez**: fix: Fix unique email constraint across tenants
