@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3246
-- when: 2022-11-18T16:29:38Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 3247
+- when: 2022-11-18T18:11:45Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix unique email constraint across tenants in API gateway
-- checksum: e6d40dc4dc61662715d045ea16cb124526f8e27521ec6a54ae9692056e1de020
+- kind: security
+- message: Enforce helmet security headers on API
+- checksum: d79908430e51b110c2245809238611b942084c3b225ae72f9a9de6d414624914
