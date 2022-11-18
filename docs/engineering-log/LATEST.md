@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3250
-- when: 2022-11-18T22:36:51Z
+- commit_index: 3251
+- when: 2022-11-18T22:56:11Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: refactor
-- message: Extract pagination utility for list endpoints
-- checksum: a596101e2fac349f4a7058b5a8cf0fcde11dae896abd89150668be19ab7dca0c
+- kind: test
+- message: test: Add unit tests for password hashing helpers behind feature flag
+- checksum: d62c9d9656084fad043d91dd10a4450d61dad8ef9ce3028e71bd2dd70c67e8f1

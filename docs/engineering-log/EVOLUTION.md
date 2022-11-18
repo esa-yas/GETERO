@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3250 / 37897
+Progress: 3251 / 37897
 
-- `2022-11-17T17:13:42Z` — **Marcus Webb**: Fix CORS credentials for local web origin
 - `2022-11-17T17:24:55Z` — **Marcus Webb**: Document multi-tenancy isolation rules with better error codes
 - `2022-11-17T17:40:21Z` — **Elena Rossi**: fix: Fix missing index on audit_logs.created_at
 - `2022-11-17T18:23:10Z` — **Sofia Park**: Add environment config validation with zod (#4214)
@@ -44,3 +43,4 @@ Progress: 3250 / 37897
 - `2022-11-18T19:12:06Z` — **Leo Petrov**: feat: Add tenant context resolver from JWT claims with better error codes
 - `2022-11-18T20:13:10Z` — **Elena Rossi**: refactor: Refactor auth service into modular handlers for multi-tenant path
 - `2022-11-18T22:36:51Z` — **Marcus Webb**: Extract pagination utility for list endpoints
+- `2022-11-18T22:56:11Z` — **Marcus Webb**: test: Add unit tests for password hashing helpers behind feature flag
