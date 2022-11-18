@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3229
-- when: 2022-11-18T07:27:57Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 3230
+- when: 2022-11-18T07:46:21Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add health check endpoints for API for multi-tenant path
-- checksum: ada03f031dde10cec21fb4d6b726fc5937247d6e49722b9465f05a07dcd6afb6
+- kind: fix
+- message: Fix JWT expiry skew between api nodes (#4230)
+- checksum: cffa41f7651db47d6e666740726c2bd020034ddd04ccfc7cf7b87b38b5241575

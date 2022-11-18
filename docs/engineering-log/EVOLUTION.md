@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3229 / 37897
+Progress: 3230 / 37897
 
-- `2022-11-17T07:39:05Z` — **Grace Osei**: Fix invite token expiry timezone bug after incident review
 - `2022-11-17T07:44:04Z` — **Elena Rossi**: Document architecture decision for monorepo
 - `2022-11-17T07:58:46Z` — **Elena Rossi**: Add auth login happy-path test behind feature flag
 - `2022-11-17T08:19:03Z` — **Grace Osei**: Fix missing index on audit_logs.created_at across packages
@@ -44,3 +43,4 @@ Progress: 3229 / 37897
 - `2022-11-18T07:06:56Z` — **Hannah Lind**: test: Add unit tests for password hashing helpers
 - `2022-11-18T07:19:15Z` — **Diego Alvarez**: fix: Fix organizationId null on first login (#4228)
 - `2022-11-18T07:27:57Z` — **Riley Brooks**: feat: Add health check endpoints for API for multi-tenant path
+- `2022-11-18T07:46:21Z` — **Diego Alvarez**: Fix JWT expiry skew between api nodes (#4230)
