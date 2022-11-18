@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3225
-- when: 2022-11-18T04:59:12Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 3226
+- when: 2022-11-18T06:28:55Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
 - kind: feat
-- message: Add JWT access token issuance with better error codes
-- checksum: 6198cacf0be9b64b335f2694b8c1889ce1f7bf9da4bfbe7fafa46a023aa69084
+- message: feat: Add refresh token rotation scaffold for multi-tenant path
+- checksum: a1a40fd01ac6b13fafbbe44f6aea39725b51bd379f317b784bcb0b3f318591b5
