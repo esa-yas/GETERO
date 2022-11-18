@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3226 / 37897
+Progress: 3227 / 37897
 
-- `2022-11-17T03:07:54Z` — **Marcus Webb**: refactor: Restructure packages shared types layout
 - `2022-11-17T03:30:44Z` — **Amira Hassan**: feat: Add department model and CRUD routes across packages
 - `2022-11-17T04:30:49Z` — **Noah Okonkwo**: fix: Fix password hash comparison timing leak path
 - `2022-11-17T07:39:05Z` — **Grace Osei**: Fix invite token expiry timezone bug after incident review
@@ -44,3 +43,4 @@ Progress: 3226 / 37897
 - `2022-11-18T04:47:11Z` — **Jonah Blake**: Add rate limiting to auth endpoints
 - `2022-11-18T04:59:12Z` — **Grace Osei**: Add JWT access token issuance with better error codes
 - `2022-11-18T06:28:55Z` — **Kai Nakamura**: feat: Add refresh token rotation scaffold for multi-tenant path
+- `2022-11-18T07:06:56Z` — **Hannah Lind**: test: Add unit tests for password hashing helpers
