@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3232 / 37897
+Progress: 3233 / 37897
 
-- `2022-11-17T08:19:03Z` — **Grace Osei**: Fix missing index on audit_logs.created_at across packages
 - `2022-11-17T08:48:38Z` — **Noah Okonkwo**: Add structured logging with request ids
 - `2022-11-17T09:20:59Z` — **Noah Okonkwo**: Fix department soft-delete filtering
 - `2022-11-17T10:19:03Z` — **Diego Alvarez**: Fix unique email constraint across tenants
@@ -44,3 +43,4 @@ Progress: 3232 / 37897
 - `2022-11-18T07:46:21Z` — **Diego Alvarez**: Fix JWT expiry skew between api nodes (#4230)
 - `2022-11-18T09:12:53Z` — **Jonah Blake**: feat: Add refresh token rotation scaffold across packages
 - `2022-11-18T09:38:05Z` — **Priya Nair**: refactor: Refactor tenant middleware shared helper
+- `2022-11-18T10:37:05Z` — **Diego Alvarez**: security: Enforce helmet security headers on API for multi-tenant path
