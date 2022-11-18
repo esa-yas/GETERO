@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3245
-- when: 2022-11-18T14:30:15Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 3246
+- when: 2022-11-18T16:29:38Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add integration test for health endpoints
-- checksum: 4f5ce1cabaa065a382e4d06f8be052e6cd3ad6c6ecf6c73f7de084fd6dfdb0a7
+- kind: fix
+- message: Fix unique email constraint across tenants in API gateway
+- checksum: e6d40dc4dc61662715d045ea16cb124526f8e27521ec6a54ae9692056e1de020
