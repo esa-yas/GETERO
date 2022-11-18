@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3228
-- when: 2022-11-18T07:19:15Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 3229
+- when: 2022-11-18T07:27:57Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix organizationId null on first login (#4228)
-- checksum: 7325943132675f40ff302bc267ba1e460b5a4bae8ccba58fd6050fc0f894be14
+- kind: feat
+- message: feat: Add health check endpoints for API for multi-tenant path
+- checksum: ada03f031dde10cec21fb4d6b726fc5937247d6e49722b9465f05a07dcd6afb6
