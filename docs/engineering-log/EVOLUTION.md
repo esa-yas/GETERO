@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3247 / 37897
+Progress: 3248 / 37897
 
-- `2022-11-17T15:53:22Z` — **Leo Petrov**: Pin pnpm workspace package versions across packages
 - `2022-11-17T15:57:34Z` — **Priya Nair**: Restructure packages shared types layout
 - `2022-11-17T16:56:44Z` — **Sofia Park**: Rotate default JWT secrets in examples only in API gateway
 - `2022-11-17T17:13:42Z` — **Marcus Webb**: Fix CORS credentials for local web origin
@@ -44,3 +43,4 @@ Progress: 3247 / 37897
 - `2022-11-18T14:30:15Z` — **Riley Brooks**: test: Add integration test for health endpoints
 - `2022-11-18T16:29:38Z` — **Marcus Webb**: Fix unique email constraint across tenants in API gateway
 - `2022-11-18T18:11:45Z` — **Leo Petrov**: Enforce helmet security headers on API
+- `2022-11-18T19:12:06Z` — **Leo Petrov**: feat: Add tenant context resolver from JWT claims with better error codes
