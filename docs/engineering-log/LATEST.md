@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3224
-- when: 2022-11-18T04:47:11Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 3225
+- when: 2022-11-18T04:59:12Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: security
-- message: Add rate limiting to auth endpoints
-- checksum: 5f8b61687acbcc2de71a1f4b2d01dee844e973db785d7f09fc6c1daf32ff5ea0
+- kind: feat
+- message: Add JWT access token issuance with better error codes
+- checksum: 6198cacf0be9b64b335f2694b8c1889ce1f7bf9da4bfbe7fafa46a023aa69084
