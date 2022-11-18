@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3230
-- when: 2022-11-18T07:46:21Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 3231
+- when: 2022-11-18T09:12:53Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix JWT expiry skew between api nodes (#4230)
-- checksum: cffa41f7651db47d6e666740726c2bd020034ddd04ccfc7cf7b87b38b5241575
+- kind: feat
+- message: feat: Add refresh token rotation scaffold across packages
+- checksum: 48b0fb4f996aca974f612b9a67489249260b81d00af5816a37da9db4ff4cb542
