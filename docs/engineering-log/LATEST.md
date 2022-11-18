@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3223
-- when: 2022-11-18T04:41:24Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 3224
+- when: 2022-11-18T04:47:11Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Upgrade TypeScript toolchain with better error codes
-- checksum: aadde68f128fdf15449bc30b3fd9137add3b6bd3b2a63978781a742adf7e17c7
+- kind: security
+- message: Add rate limiting to auth endpoints
+- checksum: 5f8b61687acbcc2de71a1f4b2d01dee844e973db785d7f09fc6c1daf32ff5ea0
