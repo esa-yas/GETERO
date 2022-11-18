@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3231
-- when: 2022-11-18T09:12:53Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 3232
+- when: 2022-11-18T09:38:05Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add refresh token rotation scaffold across packages
-- checksum: 48b0fb4f996aca974f612b9a67489249260b81d00af5816a37da9db4ff4cb542
+- kind: refactor
+- message: refactor: Refactor tenant middleware shared helper
+- checksum: 5ce0ad95ccde5d4ec9900f76bcd673e5b9e46f5f53a76f8767cf48c2031c6176
