@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3235
-- when: 2022-11-18T11:31:57Z
+- commit_index: 3236
+- when: 2022-11-18T11:41:10Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix unique email constraint across tenants
-- checksum: cfde5fb22cf81e398740c1ad0c2965cf46160647bdc52673f1654cc387abee0f
+- kind: docs
+- message: docs: Update contributing guidelines for API modules across packages
+- checksum: 65b873c5d7c6643e01b977100d7e244e973b3abc90f509678e322f290c79eaec
