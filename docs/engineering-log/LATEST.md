@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3240
-- when: 2022-11-18T12:37:23Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 3241
+- when: 2022-11-18T13:14:21Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: feat
-- message: Add audit log table and write helper for multi-tenant path
-- checksum: b740889751a6d666608445fe03d5814b56abfe983ad6faf73148f1574255d567
+- kind: fix
+- message: fix: Fix JWT expiry skew between api nodes behind feature flag
+- checksum: 625b1b5a9cb2f186c3e9dd5c2f2ca60498d78eebc7a7d2f3664fca8e232a7883
