@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3265
-- when: 2022-11-19T15:10:26Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 3266
+- when: 2022-11-19T16:00:51Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: chore
-- message: Add prettier and editorconfig defaults after incident review
-- checksum: 19e31cb1123c8da9a1430c25a10f1c77db964cb715ae828750ff3a148cc48b6c
+- kind: feat
+- message: feat: Add JWT access token issuance across packages
+- checksum: 962a1de12b51dd4df964057fd51c4ce1f948d2d4cf7bcc3a472722d4f8f03e38
