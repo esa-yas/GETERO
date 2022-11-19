@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3261
-- when: 2022-11-19T12:16:16Z
+- commit_index: 3262
+- when: 2022-11-19T13:37:11Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: perf
-- message: Optimize organization membership lookup in API gateway
-- checksum: a08eac4b5c1e7e8e1b9b838a17506da333aa77557d77671ed67a8dfbd0a8ecba
+- kind: feat
+- message: Add environment config validation with zod across packages
+- checksum: 895b59a61c9902220ae7e3771bbb9ff6a6e1d5957f8da737406a013ebd39d84a
