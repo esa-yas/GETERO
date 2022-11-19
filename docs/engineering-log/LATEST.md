@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3258
-- when: 2022-11-19T11:08:12Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 3259
+- when: 2022-11-19T11:26:39Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix missing index on audit_logs.created_at
-- checksum: fed0de2362ed47b5320a22e16a9266b3db0d70441adf8b40d882e96899d7e3ea
+- kind: test
+- message: test: Add organization isolation query tests
+- checksum: e73d879d0e17478fbc448fe18cc6db01522e80e00a7dfd68f897a65f85ce613f
