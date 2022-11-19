@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3259
-- when: 2022-11-19T11:26:39Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 3260
+- when: 2022-11-19T11:40:37Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add organization isolation query tests
-- checksum: e73d879d0e17478fbc448fe18cc6db01522e80e00a7dfd68f897a65f85ce613f
+- kind: feat
+- message: feat: Add role and permission seed data for multi-tenant path
+- checksum: a52dc57527c3ac20844f91a824db7eff2bfaf9e7a6accd5be9650fd2bb364b5b
