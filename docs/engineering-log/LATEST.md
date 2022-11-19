@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3260
-- when: 2022-11-19T11:40:37Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 3261
+- when: 2022-11-19T12:16:16Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add role and permission seed data for multi-tenant path
-- checksum: a52dc57527c3ac20844f91a824db7eff2bfaf9e7a6accd5be9650fd2bb364b5b
+- kind: perf
+- message: Optimize organization membership lookup in API gateway
+- checksum: a08eac4b5c1e7e8e1b9b838a17506da333aa77557d77671ed67a8dfbd0a8ecba
