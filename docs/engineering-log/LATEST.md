@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3262
-- when: 2022-11-19T13:37:11Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 3263
+- when: 2022-11-19T14:30:15Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: feat
-- message: Add environment config validation with zod across packages
-- checksum: 895b59a61c9902220ae7e3771bbb9ff6a6e1d5957f8da737406a013ebd39d84a
+- kind: refactor
+- message: Refactor tenant middleware shared helper behind feature flag
+- checksum: 8dae8aba75714114c852a9f9b1a291ebfac890673a3e2e12c61ba07bf7bf416b
