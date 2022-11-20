@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3269 / 37897
+Progress: 3270 / 37897
 
-- `2022-11-18T07:46:21Z` — **Diego Alvarez**: Fix JWT expiry skew between api nodes (#4230)
 - `2022-11-18T09:12:53Z` — **Jonah Blake**: feat: Add refresh token rotation scaffold across packages
 - `2022-11-18T09:38:05Z` — **Priya Nair**: refactor: Refactor tenant middleware shared helper
 - `2022-11-18T10:37:05Z` — **Diego Alvarez**: security: Enforce helmet security headers on API for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 3269 / 37897
 - `2022-11-19T16:52:20Z` — **Marcus Webb**: Add audit log table and write helper behind feature flag
 - `2022-11-19T16:55:20Z` — **Theo Martin**: Document multi-tenancy isolation rules in API gateway
 - `2022-11-20T03:20:27Z` — **Grace Osei**: feat: Add Next.js app shell and routing
+- `2022-11-20T07:27:35Z` — **Grace Osei**: fix: Fix password hash comparison timing leak path behind feature flag
