@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3276
-- when: 2022-11-20T17:43:37Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 3277
+- when: 2022-11-20T19:15:06Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix password hash comparison timing leak path
-- checksum: 7370903ab5a938305f215cf9556ca77606a6a9091e259f2cf1cec8fe56a380f5
+- kind: feat
+- message: Add Next.js app shell and routing (#4277)
+- checksum: dbd62d104a90adacd48ef46185443b71168493ecba4e1a0b62a8d7c6880eeb76
