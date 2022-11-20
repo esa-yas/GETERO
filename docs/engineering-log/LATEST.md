@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3278
-- when: 2022-11-20T19:17:12Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 3279
+- when: 2022-11-20T19:35:41Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Cache permission sets in request context
-- checksum: 00c4e7e08381a64f5ce8ad94eb715bcc678ce7b5a66efeaaf31f4fd8b41e5d16
+- kind: feat
+- message: feat: Add PostgreSQL docker compose service
+- checksum: b334c496429f6b70363f8484e90ad9bc9839b58ad1a5ce7263f5dc608a0af594
