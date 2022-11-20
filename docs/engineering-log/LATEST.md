@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3271
-- when: 2022-11-20T11:09:41Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 3272
+- when: 2022-11-20T12:05:40Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
 - kind: feat
-- message: Add organization create/list API (#4271)
-- checksum: 7abe8cbff88a03385e978e99331e5d5286d7947f9ac2ba4fa84f220bf578e1c9
+- message: feat: Add audit log table and write helper with better error codes
+- checksum: 845c789821f5a910aa2c8d053246379c0ba3a1327093c49bcca6a13add7154d0
