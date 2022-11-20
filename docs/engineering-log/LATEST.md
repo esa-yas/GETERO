@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3274
-- when: 2022-11-20T15:18:55Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 3275
+- when: 2022-11-20T15:47:33Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix CORS credentials for local web origin (#4274)
-- checksum: cc8ba48b2a9923eaecfdfa3184fe9681d4f94f43b89de6e19bc3ee400ce27392
+- kind: test
+- message: test: Add RBAC deny-path coverage (#4275)
+- checksum: a356c1770378fc8fe0a0e2e2263ac7a01757787eee3bef171067a07f196467b1
