@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3275
-- when: 2022-11-20T15:47:33Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 3276
+- when: 2022-11-20T17:43:37Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add RBAC deny-path coverage (#4275)
-- checksum: a356c1770378fc8fe0a0e2e2263ac7a01757787eee3bef171067a07f196467b1
+- kind: fix
+- message: Fix password hash comparison timing leak path
+- checksum: 7370903ab5a938305f215cf9556ca77606a6a9091e259f2cf1cec8fe56a380f5
