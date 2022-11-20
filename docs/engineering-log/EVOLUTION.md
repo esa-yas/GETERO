@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3273 / 37897
+Progress: 3274 / 37897
 
-- `2022-11-18T11:02:52Z` — **Diego Alvarez**: Refactor error response envelope format
 - `2022-11-18T11:31:57Z` — **Diego Alvarez**: fix: Fix unique email constraint across tenants
 - `2022-11-18T11:41:10Z` — **Diego Alvarez**: docs: Update contributing guidelines for API modules across packages
 - `2022-11-18T11:43:01Z` — **Diego Alvarez**: Add OpenAPI swagger plugin registration
@@ -44,3 +43,4 @@ Progress: 3273 / 37897
 - `2022-11-20T11:09:41Z` — **Grace Osei**: Add organization create/list API (#4271)
 - `2022-11-20T12:05:40Z` — **Amira Hassan**: feat: Add audit log table and write helper with better error codes
 - `2022-11-20T14:18:33Z` — **Kai Nakamura**: Add ADR for JWT session strategy (#4273)
+- `2022-11-20T15:18:55Z` — **Jonah Blake**: fix: Fix CORS credentials for local web origin (#4274)
