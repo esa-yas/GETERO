@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3281
-- when: 2022-11-21T03:05:42Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 3282
+- when: 2022-11-21T04:24:38Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Add ADR for JWT session strategy after incident review
-- checksum: 0caa7320a17d7194e5f5aa357d9a02d4c343f54f265a83105fe049f89bb72c60
+- kind: fix
+- message: Fix prisma client singleton hot-reload leak (#4282)
+- checksum: 88963284b40c96f45ccecb1706e7fa362b166e80ae4c10f0c57c4c90124066c1
