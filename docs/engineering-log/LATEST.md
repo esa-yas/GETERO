@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3287
-- when: 2022-11-21T08:58:52Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 3288
+- when: 2022-11-21T09:45:28Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: chore
-- message: Adjust CI cache keys for node modules
-- checksum: 9249f59dccd31e4c6096060722ca38a534735f42743c7d57d25d7c213e661eff
+- kind: docs
+- message: docs: Update contributing guidelines for API modules for multi-tenant path
+- checksum: 49c8eb31681061c6d6ee2f649c48f6a6140fc4422f57cc73ed44407e26050838
