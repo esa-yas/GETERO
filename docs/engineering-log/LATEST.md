@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3282
-- when: 2022-11-21T04:24:38Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 3283
+- when: 2022-11-21T05:08:00Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix prisma client singleton hot-reload leak (#4282)
-- checksum: 88963284b40c96f45ccecb1706e7fa362b166e80ae4c10f0c57c4c90124066c1
+- kind: feat
+- message: Add department model and CRUD routes behind feature flag
+- checksum: 0c99d01d39415a8159fa26133b6d82669f0440c36c91c31b5a41e1c7eed243d3
