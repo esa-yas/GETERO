@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3291
-- when: 2022-11-21T13:10:51Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 3292
+- when: 2022-11-21T13:55:40Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add audit log table and write helper behind feature flag
-- checksum: ca697e25a96a54504a55fd2d23f9b0c1467f82b8f30492d417afa48f4d665867
+- kind: test
+- message: Add auth login happy-path test with better error codes
+- checksum: b0f1a58931964b7b7b68d8dc051d17b22ac099143966a32a6de457af0049e8da
