@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3299
-- when: 2022-11-21T19:09:20Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 3300
+- when: 2022-11-21T19:36:06Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix invite token expiry timezone bug (#4299)
-- checksum: af23a6ad9a62238759ff0a0e58fd06520b09bb2d2dffd251589ec3a493f41327
+- kind: test
+- message: Add organization isolation query tests behind feature flag
+- checksum: 84325782ccfe547d02955e50b67e089ca3b2395949c2070ef032653faf38760a
