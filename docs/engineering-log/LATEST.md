@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3295
-- when: 2022-11-21T17:57:46Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 3296
+- when: 2022-11-21T18:01:45Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
 - kind: feat
-- message: Add organization create/list API after incident review
-- checksum: 06cd3e8951235dd273dc3050eea8bc40842442db63dcbc0999c84921f87a1dba
+- message: Add environment config validation with zod behind feature flag
+- checksum: 7f920d00e0f433093e240146fea14aece644dcd2bf39e8fc6d47f477c7e7d36e
