@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3286
-- when: 2022-11-21T07:52:03Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 3287
+- when: 2022-11-21T08:58:52Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor error response envelope format with better error codes
-- checksum: 5e9fe206cda7eab84a4a4e5cabf3e906a34979e06d1e055d9996b9f9615be331
+- kind: chore
+- message: Adjust CI cache keys for node modules
+- checksum: 9249f59dccd31e4c6096060722ca38a534735f42743c7d57d25d7c213e661eff
