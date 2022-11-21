@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3280 / 37897
+Progress: 3281 / 37897
 
-- `2022-11-18T13:14:21Z` — **Hannah Lind**: fix: Fix JWT expiry skew between api nodes behind feature flag
 - `2022-11-18T13:44:01Z` — **Leo Petrov**: feat: Add initial Prisma schema for organizations after incident review
 - `2022-11-18T14:11:20Z` — **Leo Petrov**: Adjust CI cache keys for node modules with better error codes
 - `2022-11-18T14:18:02Z` — **Theo Martin**: Add audit log table and write helper
@@ -44,3 +43,4 @@ Progress: 3280 / 37897
 - `2022-11-20T19:17:12Z` — **Ava Chen**: perf: Cache permission sets in request context
 - `2022-11-20T19:35:41Z` — **Sofia Park**: feat: Add PostgreSQL docker compose service
 - `2022-11-21T02:37:13Z` — **Diego Alvarez**: Document architecture decision for monorepo after incident review
+- `2022-11-21T03:05:42Z` — **Priya Nair**: docs: Add ADR for JWT session strategy after incident review
