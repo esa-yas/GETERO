@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3288
-- when: 2022-11-21T09:45:28Z
+- commit_index: 3289
+- when: 2022-11-21T09:47:36Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Update contributing guidelines for API modules for multi-tenant path
-- checksum: 49c8eb31681061c6d6ee2f649c48f6a6140fc4422f57cc73ed44407e26050838
+- kind: fix
+- message: Fix department soft-delete filtering across packages
+- checksum: 427b800e942f315e4133fcccf4c44cdfb34a51d64be800f2d3b652880d7e87d4

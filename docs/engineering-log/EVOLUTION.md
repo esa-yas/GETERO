@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3288 / 37897
+Progress: 3289 / 37897
 
-- `2022-11-18T20:13:10Z` — **Elena Rossi**: refactor: Refactor auth service into modular handlers for multi-tenant path
 - `2022-11-18T22:36:51Z` — **Marcus Webb**: Extract pagination utility for list endpoints
 - `2022-11-18T22:56:11Z` — **Marcus Webb**: test: Add unit tests for password hashing helpers behind feature flag
 - `2022-11-18T23:59:04Z` — **Grace Osei**: Add user authentication registration endpoint across packages
@@ -44,3 +43,4 @@ Progress: 3288 / 37897
 - `2022-11-21T07:52:03Z` — **Theo Martin**: Refactor error response envelope format with better error codes
 - `2022-11-21T08:58:52Z` — **Marcus Webb**: Adjust CI cache keys for node modules
 - `2022-11-21T09:45:28Z` — **Priya Nair**: docs: Update contributing guidelines for API modules for multi-tenant path
+- `2022-11-21T09:47:36Z` — **Priya Nair**: Fix department soft-delete filtering across packages
