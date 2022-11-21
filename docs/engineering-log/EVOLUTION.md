@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3283 / 37897
+Progress: 3284 / 37897
 
-- `2022-11-18T14:18:02Z` — **Theo Martin**: Add audit log table and write helper
 - `2022-11-18T14:30:15Z` — **Riley Brooks**: test: Add integration test for health endpoints
 - `2022-11-18T16:29:38Z` — **Marcus Webb**: Fix unique email constraint across tenants in API gateway
 - `2022-11-18T18:11:45Z` — **Leo Petrov**: Enforce helmet security headers on API
@@ -44,3 +43,4 @@ Progress: 3283 / 37897
 - `2022-11-21T03:05:42Z` — **Priya Nair**: docs: Add ADR for JWT session strategy after incident review
 - `2022-11-21T04:24:38Z` — **Diego Alvarez**: Fix prisma client singleton hot-reload leak (#4282)
 - `2022-11-21T05:08:00Z` — **Amira Hassan**: Add department model and CRUD routes behind feature flag
+- `2022-11-21T06:10:56Z` — **Priya Nair**: Add auth login happy-path test with better error codes
