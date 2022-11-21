@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3285 / 37897
+Progress: 3286 / 37897
 
-- `2022-11-18T16:29:38Z` — **Marcus Webb**: Fix unique email constraint across tenants in API gateway
 - `2022-11-18T18:11:45Z` — **Leo Petrov**: Enforce helmet security headers on API
 - `2022-11-18T19:12:06Z` — **Leo Petrov**: feat: Add tenant context resolver from JWT claims with better error codes
 - `2022-11-18T20:13:10Z` — **Elena Rossi**: refactor: Refactor auth service into modular handlers for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 3285 / 37897
 - `2022-11-21T05:08:00Z` — **Amira Hassan**: Add department model and CRUD routes behind feature flag
 - `2022-11-21T06:10:56Z` — **Priya Nair**: Add auth login happy-path test with better error codes
 - `2022-11-21T07:11:44Z` — **Kai Nakamura**: Add refresh token rotation scaffold
+- `2022-11-21T07:52:03Z` — **Theo Martin**: Refactor error response envelope format with better error codes

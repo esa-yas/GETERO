@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3285
-- when: 2022-11-21T07:11:44Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 3286
+- when: 2022-11-21T07:52:03Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: feat
-- message: Add refresh token rotation scaffold
-- checksum: 9f8cbe158f4aef7f51d65240b3f8a868c8d4e5df0a3a00acc66a26a7e926f207
+- kind: refactor
+- message: Refactor error response envelope format with better error codes
+- checksum: 5e9fe206cda7eab84a4a4e5cabf3e906a34979e06d1e055d9996b9f9615be331
