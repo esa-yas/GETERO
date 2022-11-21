@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3289
-- when: 2022-11-21T09:47:36Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 3290
+- when: 2022-11-21T10:22:28Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix department soft-delete filtering across packages
-- checksum: 427b800e942f315e4133fcccf4c44cdfb34a51d64be800f2d3b652880d7e87d4
+- kind: refactor
+- message: refactor: Extract pagination utility for list endpoints behind feature flag
+- checksum: 74271c128a07c750724ab3a4e05528d6ce75c9e9f5caa14d332898c2fb36bf32
