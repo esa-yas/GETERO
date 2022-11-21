@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3293
-- when: 2022-11-21T16:26:07Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 3294
+- when: 2022-11-21T16:30:59Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add tenant context resolver from JWT claims with better error codes
-- checksum: 10143f20830ea8b09d21f1878f4827986d83976b7edd5ad0897ffcac2f6108e2
+- kind: security
+- message: Add rate limiting to auth endpoints
+- checksum: ff24d42d75fb434791d4bd153c4f546e41923e8436fbd91397e20bb3326787a0

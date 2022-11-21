@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3293 / 37897
+Progress: 3294 / 37897
 
-- `2022-11-19T08:34:52Z` — **Amira Hassan**: chore: Sync .env.example with new auth vars (#4254)
 - `2022-11-19T09:28:29Z` — **Hannah Lind**: Add tenant context resolver from JWT claims after incident review
 - `2022-11-19T09:39:46Z` — **Noah Okonkwo**: Add auth login happy-path test after incident review
 - `2022-11-19T10:20:02Z` — **Kai Nakamura**: feat: Add user authentication registration endpoint
@@ -44,3 +43,4 @@ Progress: 3293 / 37897
 - `2022-11-21T13:10:51Z` — **Sofia Park**: feat: Add audit log table and write helper behind feature flag
 - `2022-11-21T13:55:40Z` — **Diego Alvarez**: Add auth login happy-path test with better error codes
 - `2022-11-21T16:26:07Z` — **Jonah Blake**: feat: Add tenant context resolver from JWT claims with better error codes
+- `2022-11-21T16:30:59Z` — **Theo Martin**: Add rate limiting to auth endpoints
