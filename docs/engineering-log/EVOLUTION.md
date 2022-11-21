@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3298 / 37897
+Progress: 3299 / 37897
 
-- `2022-11-19T11:26:39Z` — **Leo Petrov**: test: Add organization isolation query tests
 - `2022-11-19T11:40:37Z` — **Marcus Webb**: feat: Add role and permission seed data for multi-tenant path
 - `2022-11-19T12:16:16Z` — **Noah Okonkwo**: Optimize organization membership lookup in API gateway
 - `2022-11-19T13:37:11Z` — **Noah Okonkwo**: Add environment config validation with zod across packages
@@ -44,3 +43,4 @@ Progress: 3298 / 37897
 - `2022-11-21T18:01:45Z` — **Ava Chen**: Add environment config validation with zod behind feature flag
 - `2022-11-21T18:49:06Z` — **Leo Petrov**: perf: Cache permission sets in request context
 - `2022-11-21T18:55:21Z` — **Jonah Blake**: feat: Add organization create/list API
+- `2022-11-21T19:09:20Z` — **Amira Hassan**: fix: Fix invite token expiry timezone bug (#4299)
