@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3294
-- when: 2022-11-21T16:30:59Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 3295
+- when: 2022-11-21T17:57:46Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: security
-- message: Add rate limiting to auth endpoints
-- checksum: ff24d42d75fb434791d4bd153c4f546e41923e8436fbd91397e20bb3326787a0
+- kind: feat
+- message: Add organization create/list API after incident review
+- checksum: 06cd3e8951235dd273dc3050eea8bc40842442db63dcbc0999c84921f87a1dba
