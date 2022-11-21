@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3296
-- when: 2022-11-21T18:01:45Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 3297
+- when: 2022-11-21T18:49:06Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: feat
-- message: Add environment config validation with zod behind feature flag
-- checksum: 7f920d00e0f433093e240146fea14aece644dcd2bf39e8fc6d47f477c7e7d36e
+- kind: perf
+- message: perf: Cache permission sets in request context
+- checksum: a4c3d07856f9c04bc7ec7b54b06c69347e57b9aad1ceaa46651bcae3d50a4cb5
