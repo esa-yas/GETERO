@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3327
-- when: 2022-11-22T14:50:28Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 3328
+- when: 2022-11-22T15:15:09Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add organization create/list API in API gateway
-- checksum: 0b49502f5ea602546d5b8f7b61cefad977e0ac41674b4efa55339accef808e17
+- kind: docs
+- message: docs: Update contributing guidelines for API modules for multi-tenant path
+- checksum: ab5c82686c3ea7c3f90120269091bc4b2bb5b9b032a2e1a51ce330788690e9a8
