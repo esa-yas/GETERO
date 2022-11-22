@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3337
-- when: 2022-11-22T17:53:41Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 3338
+- when: 2022-11-22T18:13:56Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix CORS credentials for local web origin
-- checksum: c403ef9183018a7e4ec40b83a150659c12bb4d9f5a88352db098a7ba3b5abac4
+- kind: refactor
+- message: Extract pagination utility for list endpoints
+- checksum: cbad0c7a76a1810622e45ba6b968acdcec1aeb453da4e9b131e2ccba688ddfa2
