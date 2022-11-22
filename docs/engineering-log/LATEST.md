@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3310
-- when: 2022-11-22T07:09:34Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 3311
+- when: 2022-11-22T07:19:06Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor auth service into modular handlers with better error codes
-- checksum: afcaaace34d47eacd395bb056b3a23ce4fdea3c47f00a4967e1924c88d02f83b
+- kind: chore
+- message: chore: Adjust CI cache keys for node modules
+- checksum: 780c5a970ed97df0df8bd58e6293fd459bf3304596be46f0bc71b073db15a9cd
