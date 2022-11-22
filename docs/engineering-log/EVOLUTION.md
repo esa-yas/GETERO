@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3318 / 37897
+Progress: 3319 / 37897
 
-- `2022-11-20T19:35:41Z` — **Sofia Park**: feat: Add PostgreSQL docker compose service
 - `2022-11-21T02:37:13Z` — **Diego Alvarez**: Document architecture decision for monorepo after incident review
 - `2022-11-21T03:05:42Z` — **Priya Nair**: docs: Add ADR for JWT session strategy after incident review
 - `2022-11-21T04:24:38Z` — **Diego Alvarez**: Fix prisma client singleton hot-reload leak (#4282)
@@ -44,3 +43,4 @@ Progress: 3318 / 37897
 - `2022-11-22T08:59:50Z` — **Leo Petrov**: docs: Add ADR for JWT session strategy
 - `2022-11-22T09:09:49Z` — **Priya Nair**: Document architecture decision for monorepo with better error codes
 - `2022-11-22T11:42:27Z` — **Theo Martin**: Upgrade TypeScript toolchain
+- `2022-11-22T12:00:16Z` — **Noah Okonkwo**: security: Add rate limiting to auth endpoints after incident review
