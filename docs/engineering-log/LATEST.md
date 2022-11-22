@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3330
-- when: 2022-11-22T15:41:47Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 3331
+- when: 2022-11-22T15:49:17Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix password hash comparison timing leak path in API gateway
-- checksum: cc32d058dd6593aaff0b1da82f779563a42c08578374a51f79b2a60ea2852149
+- kind: feat
+- message: feat: Add RBAC middleware for protected routes
+- checksum: 0a90fd3457a2d95c3d9ed47a587d4b4bb35c67be5f8a0cac0f1ce7d97db0a1e5

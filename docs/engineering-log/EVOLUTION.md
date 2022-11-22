@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3330 / 37897
+Progress: 3331 / 37897
 
-- `2022-11-21T13:10:51Z` — **Sofia Park**: feat: Add audit log table and write helper behind feature flag
 - `2022-11-21T13:55:40Z` — **Diego Alvarez**: Add auth login happy-path test with better error codes
 - `2022-11-21T16:26:07Z` — **Jonah Blake**: feat: Add tenant context resolver from JWT claims with better error codes
 - `2022-11-21T16:30:59Z` — **Theo Martin**: Add rate limiting to auth endpoints
@@ -44,3 +43,4 @@ Progress: 3330 / 37897
 - `2022-11-22T15:15:09Z` — **Elena Rossi**: docs: Update contributing guidelines for API modules for multi-tenant path
 - `2022-11-22T15:24:37Z` — **Grace Osei**: docs: Document architecture decision for monorepo
 - `2022-11-22T15:41:47Z` — **Hannah Lind**: fix: Fix password hash comparison timing leak path in API gateway
+- `2022-11-22T15:49:17Z` — **Noah Okonkwo**: feat: Add RBAC middleware for protected routes
