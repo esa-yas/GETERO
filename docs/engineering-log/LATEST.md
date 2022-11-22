@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3325
-- when: 2022-11-22T14:33:14Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 3326
+- when: 2022-11-22T14:42:12Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor auth service into modular handlers with better error codes
-- checksum: 816df975da077c18a2d039435d365b394936b82d375da3fcb23ed3e4acf0921d
+- kind: test
+- message: test: Add RBAC deny-path coverage in API gateway
+- checksum: b007a51be69c03c990d065ad71de737cc58874d50c11db4d5a592c7fcacd9c7f
