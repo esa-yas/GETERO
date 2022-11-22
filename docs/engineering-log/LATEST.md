@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3313
-- when: 2022-11-22T08:01:22Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 3314
+- when: 2022-11-22T08:09:57Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add health check endpoints for API with better error codes
-- checksum: 417a284f9d08b2d9cd8483b485cfc4191a8f29ae386c78f677727f34a8956f9e
+- kind: refactor
+- message: refactor: Refactor error response envelope format behind feature flag
+- checksum: d16531b8b8db95cac76b2ee8eac5d5154fcf5a9f9578f7acb735b61767b262ae

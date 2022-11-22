@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3313 / 37897
+Progress: 3314 / 37897
 
-- `2022-11-20T15:18:55Z` — **Jonah Blake**: fix: Fix CORS credentials for local web origin (#4274)
 - `2022-11-20T15:47:33Z` — **Diego Alvarez**: test: Add RBAC deny-path coverage (#4275)
 - `2022-11-20T17:43:37Z` — **Marcus Webb**: Fix password hash comparison timing leak path
 - `2022-11-20T19:15:06Z` — **Jonah Blake**: Add Next.js app shell and routing (#4277)
@@ -44,3 +43,4 @@ Progress: 3313 / 37897
 - `2022-11-22T07:19:06Z` — **Grace Osei**: chore: Adjust CI cache keys for node modules
 - `2022-11-22T07:55:08Z` — **Hannah Lind**: refactor: Restructure packages shared types layout
 - `2022-11-22T08:01:22Z` — **Hannah Lind**: feat: Add health check endpoints for API with better error codes
+- `2022-11-22T08:09:57Z` — **Marcus Webb**: refactor: Refactor error response envelope format behind feature flag
