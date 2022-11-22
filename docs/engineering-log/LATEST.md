@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3321
-- when: 2022-11-22T12:18:08Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 3322
+- when: 2022-11-22T13:23:21Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: docs
-- message: Document multi-tenancy isolation rules with better error codes
-- checksum: 46b4c37fc2e41374f724ee55fec51e7c2e0b2d5d2b215634054c8f52db06dc12
+- kind: refactor
+- message: Simplify organization repository queries in API gateway
+- checksum: 562f4d5a3af12430cc232588ef6ad8b5464e7a3fcda41e0a3acbbbe9e7b3ec4e
