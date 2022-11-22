@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3314 / 37897
+Progress: 3315 / 37897
 
-- `2022-11-20T15:47:33Z` — **Diego Alvarez**: test: Add RBAC deny-path coverage (#4275)
 - `2022-11-20T17:43:37Z` — **Marcus Webb**: Fix password hash comparison timing leak path
 - `2022-11-20T19:15:06Z` — **Jonah Blake**: Add Next.js app shell and routing (#4277)
 - `2022-11-20T19:17:12Z` — **Ava Chen**: perf: Cache permission sets in request context
@@ -44,3 +43,4 @@ Progress: 3314 / 37897
 - `2022-11-22T07:55:08Z` — **Hannah Lind**: refactor: Restructure packages shared types layout
 - `2022-11-22T08:01:22Z` — **Hannah Lind**: feat: Add health check endpoints for API with better error codes
 - `2022-11-22T08:09:57Z` — **Marcus Webb**: refactor: Refactor error response envelope format behind feature flag
+- `2022-11-22T08:40:56Z` — **Marcus Webb**: Enforce helmet security headers on API
