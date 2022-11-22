@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3336 / 37897
+Progress: 3337 / 37897
 
-- `2022-11-21T18:49:06Z` — **Leo Petrov**: perf: Cache permission sets in request context
 - `2022-11-21T18:55:21Z` — **Jonah Blake**: feat: Add organization create/list API
 - `2022-11-21T19:09:20Z` — **Amira Hassan**: fix: Fix invite token expiry timezone bug (#4299)
 - `2022-11-21T19:36:06Z` — **Diego Alvarez**: Add organization isolation query tests behind feature flag
@@ -44,3 +43,4 @@ Progress: 3336 / 37897
 - `2022-11-22T17:18:52Z` — **Elena Rossi**: fix: Fix unique email constraint across tenants in API gateway
 - `2022-11-22T17:29:57Z` — **Jonah Blake**: feat: Add activity tracking event emitter with better error codes
 - `2022-11-22T17:31:49Z` — **Leo Petrov**: perf: Optimize organization membership lookup for multi-tenant path
+- `2022-11-22T17:53:41Z` — **Sofia Park**: Fix CORS credentials for local web origin

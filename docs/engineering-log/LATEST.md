@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3336
-- when: 2022-11-22T17:31:49Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 3337
+- when: 2022-11-22T17:53:41Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Optimize organization membership lookup for multi-tenant path
-- checksum: 04a33d6ff514824823fef980b5008250ba3c33d6790d9902f78243bc8167aae4
+- kind: fix
+- message: Fix CORS credentials for local web origin
+- checksum: c403ef9183018a7e4ec40b83a150659c12bb4d9f5a88352db098a7ba3b5abac4
