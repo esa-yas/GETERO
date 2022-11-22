@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3309 / 37897
+Progress: 3310 / 37897
 
-- `2022-11-20T07:27:35Z` — **Grace Osei**: fix: Fix password hash comparison timing leak path behind feature flag
 - `2022-11-20T11:09:41Z` — **Grace Osei**: Add organization create/list API (#4271)
 - `2022-11-20T12:05:40Z` — **Amira Hassan**: feat: Add audit log table and write helper with better error codes
 - `2022-11-20T14:18:33Z` — **Kai Nakamura**: Add ADR for JWT session strategy (#4273)
@@ -44,3 +43,4 @@ Progress: 3309 / 37897
 - `2022-11-22T04:37:20Z` — **Amira Hassan**: perf: Cache permission sets in request context across packages
 - `2022-11-22T05:28:53Z` — **Grace Osei**: test: Add RBAC deny-path coverage with better error codes
 - `2022-11-22T07:04:50Z` — **Sofia Park**: Add structured logging with request ids for multi-tenant path
+- `2022-11-22T07:09:34Z` — **Noah Okonkwo**: refactor: Refactor auth service into modular handlers with better error codes

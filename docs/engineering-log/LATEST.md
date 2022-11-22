@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3309
-- when: 2022-11-22T07:04:50Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 3310
+- when: 2022-11-22T07:09:34Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: feat
-- message: Add structured logging with request ids for multi-tenant path
-- checksum: 2d7294768e614bfb743f4a0faa1e8a9d834d9cffbf7ceebe0d4002a63aeb2351
+- kind: refactor
+- message: refactor: Refactor auth service into modular handlers with better error codes
+- checksum: afcaaace34d47eacd395bb056b3a23ce4fdea3c47f00a4967e1924c88d02f83b
