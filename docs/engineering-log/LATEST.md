@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3322
-- when: 2022-11-22T13:23:21Z
+- commit_index: 3323
+- when: 2022-11-22T13:45:36Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: refactor
-- message: Simplify organization repository queries in API gateway
-- checksum: 562f4d5a3af12430cc232588ef6ad8b5464e7a3fcda41e0a3acbbbe9e7b3ec4e
+- kind: test
+- message: test: Add organization isolation query tests
+- checksum: 8c1eec2e9b951b50b2140f924b33a3e2f99215d0ef6fa573f7a21ea046e59c59

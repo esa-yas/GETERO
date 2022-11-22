@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3322 / 37897
+Progress: 3323 / 37897
 
-- `2022-11-21T05:08:00Z` — **Amira Hassan**: Add department model and CRUD routes behind feature flag
 - `2022-11-21T06:10:56Z` — **Priya Nair**: Add auth login happy-path test with better error codes
 - `2022-11-21T07:11:44Z` — **Kai Nakamura**: Add refresh token rotation scaffold
 - `2022-11-21T07:52:03Z` — **Theo Martin**: Refactor error response envelope format with better error codes
@@ -44,3 +43,4 @@ Progress: 3322 / 37897
 - `2022-11-22T12:14:10Z` — **Riley Brooks**: Add refresh token rotation scaffold behind feature flag
 - `2022-11-22T12:18:08Z` — **Noah Okonkwo**: Document multi-tenancy isolation rules with better error codes
 - `2022-11-22T13:23:21Z` — **Grace Osei**: Simplify organization repository queries in API gateway
+- `2022-11-22T13:45:36Z` — **Grace Osei**: test: Add organization isolation query tests
