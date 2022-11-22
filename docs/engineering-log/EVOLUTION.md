@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3315 / 37897
+Progress: 3316 / 37897
 
-- `2022-11-20T17:43:37Z` — **Marcus Webb**: Fix password hash comparison timing leak path
 - `2022-11-20T19:15:06Z` — **Jonah Blake**: Add Next.js app shell and routing (#4277)
 - `2022-11-20T19:17:12Z` — **Ava Chen**: perf: Cache permission sets in request context
 - `2022-11-20T19:35:41Z` — **Sofia Park**: feat: Add PostgreSQL docker compose service
@@ -44,3 +43,4 @@ Progress: 3315 / 37897
 - `2022-11-22T08:01:22Z` — **Hannah Lind**: feat: Add health check endpoints for API with better error codes
 - `2022-11-22T08:09:57Z` — **Marcus Webb**: refactor: Refactor error response envelope format behind feature flag
 - `2022-11-22T08:40:56Z` — **Marcus Webb**: Enforce helmet security headers on API
+- `2022-11-22T08:59:50Z` — **Leo Petrov**: docs: Add ADR for JWT session strategy
