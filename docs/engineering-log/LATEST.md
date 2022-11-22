@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3339
-- when: 2022-11-22T18:37:22Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 3340
+- when: 2022-11-22T18:40:41Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: security
-- message: security: Harden password policy validation after incident review
-- checksum: 4289171767fcc063c9fa15348108ff32813207a0e78664ffb59e49b61a048de7
+- kind: feat
+- message: Add RBAC middleware for protected routes
+- checksum: a66dbf6899fd27f356815a84a163f3df3f786993230be1eae77da232c9b63fa0
