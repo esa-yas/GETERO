@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3333
-- when: 2022-11-22T16:57:45Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 3334
+- when: 2022-11-22T17:18:52Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Add ADR for JWT session strategy in API gateway
-- checksum: a14c43331263680a54e821bec325e749465f4cf5097c1b631b4a5524c75775b0
+- kind: fix
+- message: fix: Fix unique email constraint across tenants in API gateway
+- checksum: 41646d3549bea65180869e88d1e3060227fe16b234ac3056556589cd23caed47
