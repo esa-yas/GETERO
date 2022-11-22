@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3320 / 37897
+Progress: 3321 / 37897
 
-- `2022-11-21T03:05:42Z` — **Priya Nair**: docs: Add ADR for JWT session strategy after incident review
 - `2022-11-21T04:24:38Z` — **Diego Alvarez**: Fix prisma client singleton hot-reload leak (#4282)
 - `2022-11-21T05:08:00Z` — **Amira Hassan**: Add department model and CRUD routes behind feature flag
 - `2022-11-21T06:10:56Z` — **Priya Nair**: Add auth login happy-path test with better error codes
@@ -44,3 +43,4 @@ Progress: 3320 / 37897
 - `2022-11-22T11:42:27Z` — **Theo Martin**: Upgrade TypeScript toolchain
 - `2022-11-22T12:00:16Z` — **Noah Okonkwo**: security: Add rate limiting to auth endpoints after incident review
 - `2022-11-22T12:14:10Z` — **Riley Brooks**: Add refresh token rotation scaffold behind feature flag
+- `2022-11-22T12:18:08Z` — **Noah Okonkwo**: Document multi-tenancy isolation rules with better error codes
