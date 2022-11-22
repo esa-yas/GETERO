@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3334
-- when: 2022-11-22T17:18:52Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 3335
+- when: 2022-11-22T17:29:57Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix unique email constraint across tenants in API gateway
-- checksum: 41646d3549bea65180869e88d1e3060227fe16b234ac3056556589cd23caed47
+- kind: feat
+- message: feat: Add activity tracking event emitter with better error codes
+- checksum: a2ba6a05b4b1b4849f30a2930c908a71d24f430153055ef8d5d5227f12e6cc23
