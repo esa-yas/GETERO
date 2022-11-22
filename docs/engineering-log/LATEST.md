@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3303
-- when: 2022-11-21T20:01:57Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 3304
+- when: 2022-11-22T02:00:27Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: chore
-- message: Add prettier and editorconfig defaults in API gateway
-- checksum: fddcbca7c70fbb992ecf3da64519b6dc1de81cdd4d4bff3df542045b8a2e9f02
+- kind: test
+- message: Add auth login happy-path test with better error codes
+- checksum: 0f88436db92c344854d73587b2622f3b95ed5f367e102a311c43b703bf493cdf
