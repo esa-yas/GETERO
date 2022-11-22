@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3317
-- when: 2022-11-22T09:09:49Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 3318
+- when: 2022-11-22T11:42:27Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: docs
-- message: Document architecture decision for monorepo with better error codes
-- checksum: 4f3a2ddc0ce6710bdea6ae0edd838c351d57a87694963647f43175eaeee93590
+- kind: chore
+- message: Upgrade TypeScript toolchain
+- checksum: 59a9166d002cc0ebf06b97d7d0ae618f00af031b59e821ee24b618bff316de1d
