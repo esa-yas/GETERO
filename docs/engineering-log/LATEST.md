@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3305
-- when: 2022-11-22T02:37:19Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 3306
+- when: 2022-11-22T04:32:55Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: security
-- message: Enforce helmet security headers on API in API gateway
-- checksum: 5ee78cd0c3501ab40787bf28febc87c30fa0c0265e89f4771deb61a7f662f5c0
+- kind: fix
+- message: fix: Fix invite token expiry timezone bug behind feature flag
+- checksum: 6d9c8e262a0aeb81e105ec008b31fccca47cc0dc3bf03f8e9bf79f47a87e17d8
