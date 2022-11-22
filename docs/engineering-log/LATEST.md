@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3340
-- when: 2022-11-22T18:40:41Z
+- commit_index: 3341
+- when: 2022-11-22T20:15:03Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: feat
-- message: Add RBAC middleware for protected routes
-- checksum: a66dbf6899fd27f356815a84a163f3df3f786993230be1eae77da232c9b63fa0
+- kind: fix
+- message: fix: Fix unique email constraint across tenants in API gateway
+- checksum: 8a57a9bbda0ed0043352b501ae6b3ef7241e13d8e51619f1960c2727ff979ea0

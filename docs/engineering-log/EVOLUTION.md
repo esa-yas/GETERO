@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3340 / 37897
+Progress: 3341 / 37897
 
-- `2022-11-21T19:50:34Z` — **Diego Alvarez**: Fix prisma client singleton hot-reload leak
 - `2022-11-21T19:52:28Z` — **Diego Alvarez**: Sync .env.example with new auth vars
 - `2022-11-21T20:01:57Z` — **Amira Hassan**: Add prettier and editorconfig defaults in API gateway
 - `2022-11-22T02:00:27Z` — **Kai Nakamura**: Add auth login happy-path test with better error codes
@@ -44,3 +43,4 @@ Progress: 3340 / 37897
 - `2022-11-22T18:13:56Z` — **Grace Osei**: Extract pagination utility for list endpoints
 - `2022-11-22T18:37:22Z` — **Riley Brooks**: security: Harden password policy validation after incident review
 - `2022-11-22T18:40:41Z` — **Marcus Webb**: Add RBAC middleware for protected routes
+- `2022-11-22T20:15:03Z` — **Marcus Webb**: fix: Fix unique email constraint across tenants in API gateway
