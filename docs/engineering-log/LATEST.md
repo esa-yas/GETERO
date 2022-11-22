@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3324
-- when: 2022-11-22T14:30:55Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 3325
+- when: 2022-11-22T14:33:14Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Clarify local development bootstrap steps behind feature flag
-- checksum: 1d5d19435dc55accdfce76da4cdeb73e35e9d0811a7c10c7c25d30261176b0c3
+- kind: refactor
+- message: refactor: Refactor auth service into modular handlers with better error codes
+- checksum: 816df975da077c18a2d039435d365b394936b82d375da3fcb23ed3e4acf0921d
