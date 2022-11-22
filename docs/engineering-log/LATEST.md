@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3323
-- when: 2022-11-22T13:45:36Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 3324
+- when: 2022-11-22T14:30:55Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add organization isolation query tests
-- checksum: 8c1eec2e9b951b50b2140f924b33a3e2f99215d0ef6fa573f7a21ea046e59c59
+- kind: docs
+- message: docs: Clarify local development bootstrap steps behind feature flag
+- checksum: 1d5d19435dc55accdfce76da4cdeb73e35e9d0811a7c10c7c25d30261176b0c3
