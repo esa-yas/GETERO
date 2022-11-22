@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3332 / 37897
+Progress: 3333 / 37897
 
-- `2022-11-21T16:26:07Z` — **Jonah Blake**: feat: Add tenant context resolver from JWT claims with better error codes
 - `2022-11-21T16:30:59Z` — **Theo Martin**: Add rate limiting to auth endpoints
 - `2022-11-21T17:57:46Z` — **Diego Alvarez**: Add organization create/list API after incident review
 - `2022-11-21T18:01:45Z` — **Ava Chen**: Add environment config validation with zod behind feature flag
@@ -44,3 +43,4 @@ Progress: 3332 / 37897
 - `2022-11-22T15:41:47Z` — **Hannah Lind**: fix: Fix password hash comparison timing leak path in API gateway
 - `2022-11-22T15:49:17Z` — **Noah Okonkwo**: feat: Add RBAC middleware for protected routes
 - `2022-11-22T16:19:08Z` — **Grace Osei**: feat: Add department model and CRUD routes behind feature flag
+- `2022-11-22T16:57:45Z` — **Sofia Park**: docs: Add ADR for JWT session strategy in API gateway
