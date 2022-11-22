@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3319
-- when: 2022-11-22T12:00:16Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 3320
+- when: 2022-11-22T12:14:10Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: security
-- message: security: Add rate limiting to auth endpoints after incident review
-- checksum: 491d5d7845ade7c652d37306330301242e84d9bbbd7557816e2c8f1c795e3600
+- kind: feat
+- message: Add refresh token rotation scaffold behind feature flag
+- checksum: 5e84c73bd933543cd634109b679d1cb73beefcfc27aebb1fb101888331074605
