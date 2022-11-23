@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3357
-- when: 2022-11-23T12:09:35Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 3358
+- when: 2022-11-23T14:19:53Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: perf
-- message: Cache permission sets in request context for multi-tenant path
-- checksum: 2cea3660c3edff4ea20146508c40e9c2a0eff80ffb45be1d2e79977157d58199
+- kind: chore
+- message: Pin pnpm workspace package versions across packages
+- checksum: a603fab3f5d4b8acf1bb396ecaa99ede74e421194e656fb30fed23284cbb46f6
