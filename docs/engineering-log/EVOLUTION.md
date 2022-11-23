@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3358 / 37897
+Progress: 3359 / 37897
 
-- `2022-11-22T12:00:16Z` — **Noah Okonkwo**: security: Add rate limiting to auth endpoints after incident review
 - `2022-11-22T12:14:10Z` — **Riley Brooks**: Add refresh token rotation scaffold behind feature flag
 - `2022-11-22T12:18:08Z` — **Noah Okonkwo**: Document multi-tenancy isolation rules with better error codes
 - `2022-11-22T13:23:21Z` — **Grace Osei**: Simplify organization repository queries in API gateway
@@ -44,3 +43,4 @@ Progress: 3358 / 37897
 - `2022-11-23T11:14:11Z` — **Leo Petrov**: security: Add rate limiting to auth endpoints with better error codes
 - `2022-11-23T12:09:35Z` — **Leo Petrov**: Cache permission sets in request context for multi-tenant path
 - `2022-11-23T14:19:53Z` — **Grace Osei**: Pin pnpm workspace package versions across packages
+- `2022-11-23T14:43:36Z` — **Grace Osei**: Fix invite token expiry timezone bug for multi-tenant path
