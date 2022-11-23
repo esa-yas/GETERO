@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3346
-- when: 2022-11-23T04:18:01Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 3347
+- when: 2022-11-23T05:11:06Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: perf
-- message: Cache permission sets in request context after incident review
-- checksum: dfa3a47193589dfa0d64183758cefe3e0042f54143631f4d498ec372e518b016
+- kind: fix
+- message: fix: Fix department soft-delete filtering after incident review
+- checksum: 886b7bb43f75a06b1fd2f35d14adbdd81747ae1ffa63270df2b0937327a853de
