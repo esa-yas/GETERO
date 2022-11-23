@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3368
-- when: 2022-11-23T18:30:19Z
+- commit_index: 3369
+- when: 2022-11-23T18:49:27Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: chore
-- message: Adjust CI cache keys for node modules across packages
-- checksum: 8433267ab331d5849221937d1e63f12eb9b811e1bea989f24fe7a7ca63a8dba4
+- kind: feat
+- message: Add structured logging with request ids with better error codes
+- checksum: 6dcced2cfdbcf355b7f6e99613e745e82140644c80c406818e9a2c56200b3393
