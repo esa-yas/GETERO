@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3347 / 37897
+Progress: 3348 / 37897
 
-- `2022-11-22T05:28:53Z` — **Grace Osei**: test: Add RBAC deny-path coverage with better error codes
 - `2022-11-22T07:04:50Z` — **Sofia Park**: Add structured logging with request ids for multi-tenant path
 - `2022-11-22T07:09:34Z` — **Noah Okonkwo**: refactor: Refactor auth service into modular handlers with better error codes
 - `2022-11-22T07:19:06Z` — **Grace Osei**: chore: Adjust CI cache keys for node modules
@@ -44,3 +43,4 @@ Progress: 3347 / 37897
 - `2022-11-23T00:39:25Z` — **Grace Osei**: feat: Add activity tracking event emitter for multi-tenant path
 - `2022-11-23T04:18:01Z` — **Grace Osei**: Cache permission sets in request context after incident review
 - `2022-11-23T05:11:06Z` — **Hannah Lind**: fix: Fix department soft-delete filtering after incident review
+- `2022-11-23T08:04:28Z` — **Riley Brooks**: Fix department soft-delete filtering
