@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3343
-- when: 2022-11-22T21:06:15Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 3344
+- when: 2022-11-23T00:17:34Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add environment config validation with zod after incident review
-- checksum: 38329ef861186f721829b04d554dde29bcee5ffb4c1a08a113544103f40db0dd
+- kind: security
+- message: security: Enforce helmet security headers on API
+- checksum: 7630a65bb7e207ea40b571b97598ee53ff10de0717750bf35e9058e7120e5ac5
