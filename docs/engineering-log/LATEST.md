@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3374
-- when: 2022-11-23T20:42:05Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 3375
+- when: 2022-11-23T21:41:32Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: feat
-- message: Add Next.js app shell and routing
-- checksum: 38b2be446a0414aa8ea4e2a72db482fa024de2fa1e422eab475ece9b5f7c2e64
+- kind: fix
+- message: fix: Fix invite token expiry timezone bug for multi-tenant path
+- checksum: d7f8f7191819261c232f256eb3565c692e383d5f285ed62cc97d8bc52d939173
