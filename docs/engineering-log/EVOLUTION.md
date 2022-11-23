@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3356 / 37897
+Progress: 3357 / 37897
 
-- `2022-11-22T09:09:49Z` — **Priya Nair**: Document architecture decision for monorepo with better error codes
 - `2022-11-22T11:42:27Z` — **Theo Martin**: Upgrade TypeScript toolchain
 - `2022-11-22T12:00:16Z` — **Noah Okonkwo**: security: Add rate limiting to auth endpoints after incident review
 - `2022-11-22T12:14:10Z` — **Riley Brooks**: Add refresh token rotation scaffold behind feature flag
@@ -44,3 +43,4 @@ Progress: 3356 / 37897
 - `2022-11-23T11:00:49Z` — **Theo Martin**: Add department model and CRUD routes (#4354)
 - `2022-11-23T11:08:22Z` — **Kai Nakamura**: perf: Add composite index on users.email
 - `2022-11-23T11:14:11Z` — **Leo Petrov**: security: Add rate limiting to auth endpoints with better error codes
+- `2022-11-23T12:09:35Z` — **Leo Petrov**: Cache permission sets in request context for multi-tenant path
