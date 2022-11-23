@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3367
-- when: 2022-11-23T18:13:44Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 3368
+- when: 2022-11-23T18:30:19Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: security
-- message: security: Add rate limiting to auth endpoints in API gateway
-- checksum: 6889bdeab128995e942ca3702274fd96deec32bdefa8b919a2a1cc00a9e0e449
+- kind: chore
+- message: Adjust CI cache keys for node modules across packages
+- checksum: 8433267ab331d5849221937d1e63f12eb9b811e1bea989f24fe7a7ca63a8dba4
