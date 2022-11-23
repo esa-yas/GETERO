@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3360
-- when: 2022-11-23T14:56:12Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 3361
+- when: 2022-11-23T14:56:43Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: chore
-- message: Pin pnpm workspace package versions
-- checksum: 4aeae2c9bdb88d1374965941d0c842f9d9bd22136f60e0b7e7ebbbe35e6876f0
+- kind: security
+- message: Enforce helmet security headers on API for multi-tenant path
+- checksum: e5065791c24897598bdeac3e7cc341996905144640cb913480e882d552cfe9a8
