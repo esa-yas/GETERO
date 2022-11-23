@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3362
-- when: 2022-11-23T15:17:29Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 3363
+- when: 2022-11-23T15:27:06Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
 - kind: refactor
-- message: refactor: Refactor auth service into modular handlers for multi-tenant path
-- checksum: 310bea9bef7bc5daf8eb5c0886ec7192c1e296ca6cdef7aedc8fcc8407bbd65c
+- message: refactor: Refactor tenant middleware shared helper
+- checksum: 02127a6224c6e6dceed823545930fd95c2f945beeb27e548180c8d01e0484e41
