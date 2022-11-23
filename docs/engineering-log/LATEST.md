@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3369
-- when: 2022-11-23T18:49:27Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 3370
+- when: 2022-11-23T18:53:22Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
 - kind: feat
-- message: Add structured logging with request ids with better error codes
-- checksum: 6dcced2cfdbcf355b7f6e99613e745e82140644c80c406818e9a2c56200b3393
+- message: Add refresh token rotation scaffold after incident review
+- checksum: 33ee70a2a014935c2cdf04a17b9cb25f061c854f5ddbfbb3020029bc5a6830ca
