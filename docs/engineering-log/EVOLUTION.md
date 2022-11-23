@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3366 / 37897
+Progress: 3367 / 37897
 
-- `2022-11-22T14:50:28Z` — **Sofia Park**: feat: Add organization create/list API in API gateway
 - `2022-11-22T15:15:09Z` — **Elena Rossi**: docs: Update contributing guidelines for API modules for multi-tenant path
 - `2022-11-22T15:24:37Z` — **Grace Osei**: docs: Document architecture decision for monorepo
 - `2022-11-22T15:41:47Z` — **Hannah Lind**: fix: Fix password hash comparison timing leak path in API gateway
@@ -44,3 +43,4 @@ Progress: 3366 / 37897
 - `2022-11-23T16:31:09Z` — **Noah Okonkwo**: Upgrade TypeScript toolchain in API gateway
 - `2022-11-23T17:26:23Z` — **Marcus Webb**: Add OpenAPI swagger plugin registration
 - `2022-11-23T17:51:14Z` — **Jonah Blake**: feat: Add Next.js app shell and routing after incident review
+- `2022-11-23T18:13:44Z` — **Sofia Park**: security: Add rate limiting to auth endpoints in API gateway
