@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3345
-- when: 2022-11-23T00:39:25Z
+- commit_index: 3346
+- when: 2022-11-23T04:18:01Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add activity tracking event emitter for multi-tenant path
-- checksum: 9daaa5d29e4fb1d5e789221eb142d81762ee61b8384e5f2946ee469b4a01e043
+- kind: perf
+- message: Cache permission sets in request context after incident review
+- checksum: dfa3a47193589dfa0d64183758cefe3e0042f54143631f4d498ec372e518b016
