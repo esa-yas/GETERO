@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3349
-- when: 2022-11-23T08:36:13Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 3350
+- when: 2022-11-23T08:38:47Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add unit tests for password hashing helpers for multi-tenant path
-- checksum: 2afbd64709342ef433a23a7c23069a0e50be48cf260ffe6289c960679a928c8a
+- kind: feat
+- message: Add department model and CRUD routes
+- checksum: 4aea037deb3c3142408f07cde74a2e9b388013dca5cf16141c259307223787e7
