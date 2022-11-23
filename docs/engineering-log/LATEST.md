@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3355
-- when: 2022-11-23T11:08:22Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 3356
+- when: 2022-11-23T11:14:11Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Add composite index on users.email
-- checksum: e759ccd1c163e54de1562fbd953bbd5e621c85b5cf74a2e0bd063f871817579f
+- kind: security
+- message: security: Add rate limiting to auth endpoints with better error codes
+- checksum: 05be599f589fff11396d871d3d3e1d7c867f3a4ffc6b73f13483f9b7c312bfdd
