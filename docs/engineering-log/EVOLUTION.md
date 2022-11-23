@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3361 / 37897
+Progress: 3362 / 37897
 
-- `2022-11-22T13:23:21Z` — **Grace Osei**: Simplify organization repository queries in API gateway
 - `2022-11-22T13:45:36Z` — **Grace Osei**: test: Add organization isolation query tests
 - `2022-11-22T14:30:55Z` — **Ava Chen**: docs: Clarify local development bootstrap steps behind feature flag
 - `2022-11-22T14:33:14Z` — **Marcus Webb**: refactor: Refactor auth service into modular handlers with better error codes
@@ -44,3 +43,4 @@ Progress: 3361 / 37897
 - `2022-11-23T14:43:36Z` — **Grace Osei**: Fix invite token expiry timezone bug for multi-tenant path
 - `2022-11-23T14:56:12Z` — **Grace Osei**: Pin pnpm workspace package versions
 - `2022-11-23T14:56:43Z` — **Riley Brooks**: Enforce helmet security headers on API for multi-tenant path
+- `2022-11-23T15:17:29Z` — **Theo Martin**: refactor: Refactor auth service into modular handlers for multi-tenant path
