@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3375
-- when: 2022-11-23T21:41:32Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 3376
+- when: 2022-11-23T23:09:00Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix invite token expiry timezone bug for multi-tenant path
-- checksum: d7f8f7191819261c232f256eb3565c692e383d5f285ed62cc97d8bc52d939173
+- kind: feat
+- message: feat: Add tenant context resolver from JWT claims in API gateway
+- checksum: 34c3f03fb51758954e245e5f76c71c579fcda2343cc1433550decc57d496eebf
