@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3353 / 37897
+Progress: 3354 / 37897
 
-- `2022-11-22T08:09:57Z` — **Marcus Webb**: refactor: Refactor error response envelope format behind feature flag
 - `2022-11-22T08:40:56Z` — **Marcus Webb**: Enforce helmet security headers on API
 - `2022-11-22T08:59:50Z` — **Leo Petrov**: docs: Add ADR for JWT session strategy
 - `2022-11-22T09:09:49Z` — **Priya Nair**: Document architecture decision for monorepo with better error codes
@@ -44,3 +43,4 @@ Progress: 3353 / 37897
 - `2022-11-23T09:16:12Z` — **Diego Alvarez**: Fix missing index on audit_logs.created_at in API gateway
 - `2022-11-23T10:18:06Z` — **Priya Nair**: docs: Document multi-tenancy isolation rules in API gateway
 - `2022-11-23T10:55:21Z` — **Priya Nair**: Upgrade TypeScript toolchain after incident review
+- `2022-11-23T11:00:49Z` — **Theo Martin**: Add department model and CRUD routes (#4354)
