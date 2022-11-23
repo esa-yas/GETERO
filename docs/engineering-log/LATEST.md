@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3348
-- when: 2022-11-23T08:04:28Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 3349
+- when: 2022-11-23T08:36:13Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix department soft-delete filtering
-- checksum: a9c3026d5456ed41d71b625ae26be2f664d80834ae7652e146bdfacf24a1ac7b
+- kind: test
+- message: test: Add unit tests for password hashing helpers for multi-tenant path
+- checksum: 2afbd64709342ef433a23a7c23069a0e50be48cf260ffe6289c960679a928c8a
