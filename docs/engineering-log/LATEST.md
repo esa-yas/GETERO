@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3351
-- when: 2022-11-23T09:16:12Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 3352
+- when: 2022-11-23T10:18:06Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix missing index on audit_logs.created_at in API gateway
-- checksum: 2234261d7032e85d7514c9599edac3b3b24cbfd1629af710643c9de1e2b0abc7
+- kind: docs
+- message: docs: Document multi-tenancy isolation rules in API gateway
+- checksum: 42f087cba1826d2bea8b1e708a2caadbc8d33f68a46f84dfbd49c8254114e274
