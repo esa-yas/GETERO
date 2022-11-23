@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3359
-- when: 2022-11-23T14:43:36Z
+- commit_index: 3360
+- when: 2022-11-23T14:56:12Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix invite token expiry timezone bug for multi-tenant path
-- checksum: 439b54ff60d073d49f92d9918f28dcbbe55654d63c9ea8f51d903949236daa6f
+- kind: chore
+- message: Pin pnpm workspace package versions
+- checksum: 4aeae2c9bdb88d1374965941d0c842f9d9bd22136f60e0b7e7ebbbe35e6876f0
