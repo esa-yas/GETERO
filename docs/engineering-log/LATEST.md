@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3406
-- when: 2022-11-24T20:11:33Z
+- commit_index: 3407
+- when: 2022-11-24T20:31:38Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: refactor
-- message: Restructure packages shared types layout for multi-tenant path
-- checksum: ae9747884fcc430c89ec1f2ae12cde90743d0111d972686753f9102cc2353895
+- kind: feat
+- message: feat: Add health check endpoints for API
+- checksum: c57ad8479798f2f92237f50e79a8377731f128a0f8c0b33e722daaceb0f81e9b
