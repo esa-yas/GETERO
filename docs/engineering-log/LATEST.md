@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3379
-- when: 2022-11-24T06:30:26Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 3380
+- when: 2022-11-24T06:55:55Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add refresh token rotation scaffold
-- checksum: f4669f231dd07d187f1d864cffd7bde0bbf5d3fd2bcdf1a707c7383108df1e4b
+- kind: test
+- message: Add unit tests for password hashing helpers with better error codes
+- checksum: 424169f9762f138008232a5f118f577a54744fe8910157ba200f73533751cb0b

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3379 / 37897
+Progress: 3380 / 37897
 
-- `2022-11-22T18:40:41Z` — **Marcus Webb**: Add RBAC middleware for protected routes
 - `2022-11-22T20:15:03Z` — **Marcus Webb**: fix: Fix unique email constraint across tenants in API gateway
 - `2022-11-22T20:18:26Z` — **Marcus Webb**: feat: Add RBAC middleware for protected routes in API gateway
 - `2022-11-22T21:06:15Z` — **Grace Osei**: feat: Add environment config validation with zod after incident review
@@ -44,3 +43,4 @@ Progress: 3379 / 37897
 - `2022-11-24T00:50:24Z` — **Priya Nair**: perf: Cache permission sets in request context in API gateway
 - `2022-11-24T05:26:58Z` — **Elena Rossi**: chore: Pin pnpm workspace package versions for multi-tenant path
 - `2022-11-24T06:30:26Z` — **Amira Hassan**: feat: Add refresh token rotation scaffold
+- `2022-11-24T06:55:55Z` — **Sofia Park**: Add unit tests for password hashing helpers with better error codes
