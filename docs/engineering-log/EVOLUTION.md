@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3395 / 37897
+Progress: 3396 / 37897
 
-- `2022-11-23T11:14:11Z` — **Leo Petrov**: security: Add rate limiting to auth endpoints with better error codes
 - `2022-11-23T12:09:35Z` — **Leo Petrov**: Cache permission sets in request context for multi-tenant path
 - `2022-11-23T14:19:53Z` — **Grace Osei**: Pin pnpm workspace package versions across packages
 - `2022-11-23T14:43:36Z` — **Grace Osei**: Fix invite token expiry timezone bug for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 3395 / 37897
 - `2022-11-24T14:33:18Z` — **Kai Nakamura**: chore: Sync .env.example with new auth vars behind feature flag
 - `2022-11-24T15:16:40Z` — **Amira Hassan**: Cache permission sets in request context behind feature flag
 - `2022-11-24T15:19:17Z` — **Noah Okonkwo**: refactor: Refactor error response envelope format
+- `2022-11-24T15:29:52Z` — **Noah Okonkwo**: Harden password policy validation
