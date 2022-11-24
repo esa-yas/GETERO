@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3394
-- when: 2022-11-24T15:16:40Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 3395
+- when: 2022-11-24T15:19:17Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: perf
-- message: Cache permission sets in request context behind feature flag
-- checksum: 6df4a317bff2c22803a48429e7b7a8679e57adaf3c4ce05821f590beedeb903c
+- kind: refactor
+- message: refactor: Refactor error response envelope format
+- checksum: fdd56425f4e840ae063729d0abeb5b4c03aa681164d553909229a69bd0545e35
