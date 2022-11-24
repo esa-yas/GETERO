@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3389 / 37897
+Progress: 3390 / 37897
 
-- `2022-11-23T08:38:47Z` — **Kai Nakamura**: Add department model and CRUD routes
 - `2022-11-23T09:16:12Z` — **Diego Alvarez**: Fix missing index on audit_logs.created_at in API gateway
 - `2022-11-23T10:18:06Z` — **Priya Nair**: docs: Document multi-tenancy isolation rules in API gateway
 - `2022-11-23T10:55:21Z` — **Priya Nair**: Upgrade TypeScript toolchain after incident review
@@ -44,3 +43,4 @@ Progress: 3389 / 37897
 - `2022-11-24T11:25:57Z` — **Marcus Webb**: perf: Reduce N+1 on team member listing for multi-tenant path
 - `2022-11-24T11:44:32Z` — **Theo Martin**: Extract pagination utility for list endpoints
 - `2022-11-24T12:08:34Z` — **Theo Martin**: feat: Add initial Prisma schema for organizations
+- `2022-11-24T12:11:06Z` — **Riley Brooks**: Add JWT access token issuance across packages
