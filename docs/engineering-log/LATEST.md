@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3407
-- when: 2022-11-24T20:31:38Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 3408
+- when: 2022-11-24T22:11:35Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add health check endpoints for API
-- checksum: c57ad8479798f2f92237f50e79a8377731f128a0f8c0b33e722daaceb0f81e9b
+- message: Add refresh token rotation scaffold
+- checksum: ef64568f8076e3a6df6c80c5d3cf7d0be1010aa56af2c37399938ed12dc29dcd
