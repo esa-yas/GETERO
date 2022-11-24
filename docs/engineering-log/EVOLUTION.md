@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3392 / 37897
+Progress: 3393 / 37897
 
-- `2022-11-23T10:55:21Z` — **Priya Nair**: Upgrade TypeScript toolchain after incident review
 - `2022-11-23T11:00:49Z` — **Theo Martin**: Add department model and CRUD routes (#4354)
 - `2022-11-23T11:08:22Z` — **Kai Nakamura**: perf: Add composite index on users.email
 - `2022-11-23T11:14:11Z` — **Leo Petrov**: security: Add rate limiting to auth endpoints with better error codes
@@ -44,3 +43,4 @@ Progress: 3392 / 37897
 - `2022-11-24T12:11:06Z` — **Riley Brooks**: Add JWT access token issuance across packages
 - `2022-11-24T12:26:16Z` — **Riley Brooks**: fix: Fix unique email constraint across tenants behind feature flag
 - `2022-11-24T13:23:08Z` — **Leo Petrov**: Add monorepo workspace bootstrap
+- `2022-11-24T14:33:18Z` — **Kai Nakamura**: chore: Sync .env.example with new auth vars behind feature flag

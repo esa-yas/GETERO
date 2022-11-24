@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3392
-- when: 2022-11-24T13:23:08Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 3393
+- when: 2022-11-24T14:33:18Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: feat
-- message: Add monorepo workspace bootstrap
-- checksum: bde6a86395fea8515594dfe2b61869bdf1266860ec6589f575c7c741830802a2
+- kind: chore
+- message: chore: Sync .env.example with new auth vars behind feature flag
+- checksum: f479f31bc4302dd99af253925482a27af5349bc2499d0e22bd559db1ecb41d2c
