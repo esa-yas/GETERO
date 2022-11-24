@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3380
-- when: 2022-11-24T06:55:55Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 3381
+- when: 2022-11-24T07:00:13Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: test
-- message: Add unit tests for password hashing helpers with better error codes
-- checksum: 424169f9762f138008232a5f118f577a54744fe8910157ba200f73533751cb0b
+- kind: fix
+- message: Fix password hash comparison timing leak path after incident review
+- checksum: 7f3a2d42d99cc7de46f124d1dc7c57eb679bf2549213400f017dec4526a146de
