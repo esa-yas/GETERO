@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3404
-- when: 2022-11-24T19:01:42Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 3405
+- when: 2022-11-24T19:25:10Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add team membership association table for multi-tenant path
-- checksum: 090228428679ba8e486c7456ba97cc6bd29f0df85998188414905103b0df90b6
+- kind: test
+- message: Add integration test for health endpoints with better error codes
+- checksum: 8426753badc2e636ee2ced7270431f0ce062d678cb117f98878882b88a7cbeab
