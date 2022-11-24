@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3393
-- when: 2022-11-24T14:33:18Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 3394
+- when: 2022-11-24T15:16:40Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Sync .env.example with new auth vars behind feature flag
-- checksum: f479f31bc4302dd99af253925482a27af5349bc2499d0e22bd559db1ecb41d2c
+- kind: perf
+- message: Cache permission sets in request context behind feature flag
+- checksum: 6df4a317bff2c22803a48429e7b7a8679e57adaf3c4ce05821f590beedeb903c
