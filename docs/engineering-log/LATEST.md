@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3396
-- when: 2022-11-24T15:29:52Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 3397
+- when: 2022-11-24T16:26:00Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: security
-- message: Harden password policy validation
-- checksum: 0469afa0a501f9f365dc9506ef61bb4675e7908cbb89e50045743aee1624078c
+- kind: refactor
+- message: refactor: Refactor error response envelope format
+- checksum: 2bc94094291b506c46431e935f6373241705f6cc617bfcae11261fc52ac9aa9d
