@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3405
-- when: 2022-11-24T19:25:10Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 3406
+- when: 2022-11-24T20:11:33Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: test
-- message: Add integration test for health endpoints with better error codes
-- checksum: 8426753badc2e636ee2ced7270431f0ce062d678cb117f98878882b88a7cbeab
+- kind: refactor
+- message: Restructure packages shared types layout for multi-tenant path
+- checksum: ae9747884fcc430c89ec1f2ae12cde90743d0111d972686753f9102cc2353895
