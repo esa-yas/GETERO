@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3403
-- when: 2022-11-24T19:00:27Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 3404
+- when: 2022-11-24T19:01:42Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
 - kind: feat
-- message: Add Next.js app shell and routing
-- checksum: 36076b004b424a9574689ef6b651b5382829c9321acde880149fa7fac021fa63
+- message: feat: Add team membership association table for multi-tenant path
+- checksum: 090228428679ba8e486c7456ba97cc6bd29f0df85998188414905103b0df90b6
