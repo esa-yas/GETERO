@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3402
-- when: 2022-11-24T18:56:09Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 3403
+- when: 2022-11-24T19:00:27Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add organization create/list API behind feature flag
-- checksum: c601b0901dfbc4ad6a6eea00db6333b0c9b80f727709b0ec93e925360e2a7c09
+- message: Add Next.js app shell and routing
+- checksum: 36076b004b424a9574689ef6b651b5382829c9321acde880149fa7fac021fa63
