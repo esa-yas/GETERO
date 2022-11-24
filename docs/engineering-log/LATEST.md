@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3390
-- when: 2022-11-24T12:11:06Z
+- commit_index: 3391
+- when: 2022-11-24T12:26:16Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: feat
-- message: Add JWT access token issuance across packages
-- checksum: 5c128e6d336bdc4a35c851c3047c1f834d89d6868ca60a7f3def02e730f5f28d
+- kind: fix
+- message: fix: Fix unique email constraint across tenants behind feature flag
+- checksum: ef489557fc15ae6fe0dcf96ec09feb497d072c078dfd012dc4ff29e0981ef677
