@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3387
-- when: 2022-11-24T11:25:57Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 3388
+- when: 2022-11-24T11:44:32Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Reduce N+1 on team member listing for multi-tenant path
-- checksum: bc876a417a25960864f75e8525ad8a82e10427f57ca72f43c7a02ccc90ad6177
+- kind: refactor
+- message: Extract pagination utility for list endpoints
+- checksum: 5bdf389455f2420be2bfa2268572513fc7776c12d1cd054d8aed3a23588619e6
