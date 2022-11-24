@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3398
-- when: 2022-11-24T16:29:21Z
+- commit_index: 3399
+- when: 2022-11-24T16:32:25Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: feat
-- message: Add initial Prisma schema for organizations in API gateway
-- checksum: c3ecddb58be4cfc2dd5d3e98d220937073f44fa157733c2f6f860a95dbaeb423
+- kind: perf
+- message: perf: Add composite index on users.email behind feature flag
+- checksum: 3e711d2425f97fe8440bf029f94f361a4091134d5be77d22759a3198b202a1bf
