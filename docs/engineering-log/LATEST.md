@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3386
-- when: 2022-11-24T11:06:40Z
+- commit_index: 3387
+- when: 2022-11-24T11:25:57Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: feat
-- message: Add login page and auth form validation after incident review
-- checksum: c12985e95540e7ae670ce1590e1eff6f07b3eadd5fb719aeac113038283ab401
+- kind: perf
+- message: perf: Reduce N+1 on team member listing for multi-tenant path
+- checksum: bc876a417a25960864f75e8525ad8a82e10427f57ca72f43c7a02ccc90ad6177
