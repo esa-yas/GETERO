@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3399
-- when: 2022-11-24T16:32:25Z
+- commit_index: 3400
+- when: 2022-11-24T16:39:10Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Add composite index on users.email behind feature flag
-- checksum: 3e711d2425f97fe8440bf029f94f361a4091134d5be77d22759a3198b202a1bf
+- kind: security
+- message: security: Enforce helmet security headers on API (#4400)
+- checksum: d4a7be46930c0e12b5960fd10d298fe739c816066f5e9f724ec714eac2a7dcd7
