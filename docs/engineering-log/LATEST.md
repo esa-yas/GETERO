@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3383
-- when: 2022-11-24T08:09:35Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 3384
+- when: 2022-11-24T08:13:44Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: docs
-- message: Clarify local development bootstrap steps in API gateway
-- checksum: 3994f7f49872b5540ce938e6a9e3e9f1376345bde4407b5e496c938b90e95444
+- kind: feat
+- message: Add tenant context resolver from JWT claims across packages
+- checksum: 520230478fac0fddbe88fead3146ef29f97986c4f177f26e60ea730feae80400
