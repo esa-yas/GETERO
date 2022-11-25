@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3410
-- when: 2022-11-25T01:28:28Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 3411
+- when: 2022-11-25T03:07:02Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
 - kind: feat
-- message: Add structured logging with request ids
-- checksum: 7225e2e7248ff61db88e87f36ec3e89f0c63f7e5814830c570186617e3f415ca
+- message: Add JWT access token issuance
+- checksum: d2dc260f8c494806de9863ed51a702063ac01655db72866bfe7214bbee39a012
