@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3453
-- when: 2022-11-25T23:14:10Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 3454
+- when: 2022-11-25T23:27:23Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
 - kind: feat
-- message: Add department model and CRUD routes across packages
-- checksum: 8ae5bb796e00b7265ed5eec5bdcfcb6229201030aca05c98bb5bb389af6d7e3a
+- message: feat: Add refresh token rotation scaffold for multi-tenant path
+- checksum: 39bf504203bd30ca8188ac24333c721063e410751b9d3605de43cb33158d1bb7

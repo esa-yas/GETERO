@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3453 / 37897
+Progress: 3454 / 37897
 
-- `2022-11-25T07:04:55Z` — **Theo Martin**: feat: Add organization create/list API for multi-tenant path
 - `2022-11-25T07:21:34Z` — **Theo Martin**: security: Sanitize error messages in production mode
 - `2022-11-25T08:26:18Z` — **Theo Martin**: Fix organizationId null on first login
 - `2022-11-25T08:33:59Z` — **Ava Chen**: fix: Fix organizationId null on first login
@@ -44,3 +43,4 @@ Progress: 3453 / 37897
 - `2022-11-25T20:53:48Z` — **Amira Hassan**: Add prettier and editorconfig defaults
 - `2022-11-25T22:03:05Z` — **Jonah Blake**: Fix session refresh race on concurrent tabs
 - `2022-11-25T23:14:10Z` — **Hannah Lind**: Add department model and CRUD routes across packages
+- `2022-11-25T23:27:23Z` — **Marcus Webb**: feat: Add refresh token rotation scaffold for multi-tenant path
