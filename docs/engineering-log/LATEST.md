@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3440
-- when: 2022-11-25T16:54:25Z
+- commit_index: 3441
+- when: 2022-11-25T16:59:56Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor auth service into modular handlers
-- checksum: d14c1ae1e0273c11e0fc54bdb809e83d4fd5e4fc2ba74186ae482beb954c1bfe
+- kind: security
+- message: Sanitize error messages in production mode in API gateway
+- checksum: 85872c3f0f4bbbbfceaf845370e2ca98f2949b63ad074bfc151cb6c953e8e5c8
