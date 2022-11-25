@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3415
-- when: 2022-11-25T07:21:34Z
+- commit_index: 3416
+- when: 2022-11-25T08:26:18Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: security
-- message: security: Sanitize error messages in production mode
-- checksum: e3ab4343c0444a9440baafd5a2fc3a9b1320b7b1d352d9cadea00c52bdc007eb
+- kind: fix
+- message: Fix organizationId null on first login
+- checksum: c1be00460de35dafd6883c53da2b5b3d306946db6a64283383997137796f238f

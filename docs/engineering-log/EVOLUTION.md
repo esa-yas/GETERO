@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3415 / 37897
+Progress: 3416 / 37897
 
-- `2022-11-23T23:09:00Z` — **Ava Chen**: feat: Add tenant context resolver from JWT claims in API gateway
 - `2022-11-24T00:50:24Z` — **Priya Nair**: perf: Cache permission sets in request context in API gateway
 - `2022-11-24T05:26:58Z` — **Elena Rossi**: chore: Pin pnpm workspace package versions for multi-tenant path
 - `2022-11-24T06:30:26Z` — **Amira Hassan**: feat: Add refresh token rotation scaffold
@@ -44,3 +43,4 @@ Progress: 3415 / 37897
 - `2022-11-25T05:30:21Z` — **Grace Osei**: docs: Document multi-tenancy isolation rules for multi-tenant path
 - `2022-11-25T07:04:55Z` — **Theo Martin**: feat: Add organization create/list API for multi-tenant path
 - `2022-11-25T07:21:34Z` — **Theo Martin**: security: Sanitize error messages in production mode
+- `2022-11-25T08:26:18Z` — **Theo Martin**: Fix organizationId null on first login
