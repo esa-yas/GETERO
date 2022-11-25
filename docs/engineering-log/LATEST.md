@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3419
-- when: 2022-11-25T08:46:46Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 3420
+- when: 2022-11-25T09:14:01Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Restructure packages shared types layout
-- checksum: b6bf3fc765d5deb4123b9f57eb08f5097d100e29ed86dc6c62cfcd169143fceb
+- kind: security
+- message: security: Add rate limiting to auth endpoints across packages
+- checksum: a08e51de17e0862dee2c8514802b9c40561a9dffb93a7d7748bdce55cb425d52
