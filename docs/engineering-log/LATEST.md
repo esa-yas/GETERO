@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3408
-- when: 2022-11-24T22:11:35Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 3409
+- when: 2022-11-25T01:02:23Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
 - kind: feat
-- message: Add refresh token rotation scaffold
-- checksum: ef64568f8076e3a6df6c80c5d3cf7d0be1010aa56af2c37399938ed12dc29dcd
+- message: Add monorepo workspace bootstrap for multi-tenant path
+- checksum: c5559f9041cd71e49c792a05d75816659624324ac0ccd82c3acf7438a8efeca4
