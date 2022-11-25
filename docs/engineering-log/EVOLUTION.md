@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3418 / 37897
+Progress: 3419 / 37897
 
-- `2022-11-24T06:30:26Z` — **Amira Hassan**: feat: Add refresh token rotation scaffold
 - `2022-11-24T06:55:55Z` — **Sofia Park**: Add unit tests for password hashing helpers with better error codes
 - `2022-11-24T07:00:13Z` — **Noah Okonkwo**: Fix password hash comparison timing leak path after incident review
 - `2022-11-24T07:21:26Z` — **Noah Okonkwo**: feat: Add role and permission seed data
@@ -44,3 +43,4 @@ Progress: 3418 / 37897
 - `2022-11-25T08:26:18Z` — **Theo Martin**: Fix organizationId null on first login
 - `2022-11-25T08:33:59Z` — **Ava Chen**: fix: Fix organizationId null on first login
 - `2022-11-25T08:42:04Z` — **Noah Okonkwo**: Add audit log table and write helper behind feature flag
+- `2022-11-25T08:46:46Z` — **Hannah Lind**: refactor: Restructure packages shared types layout
