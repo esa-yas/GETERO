@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3420 / 37897
+Progress: 3421 / 37897
 
-- `2022-11-24T07:00:13Z` — **Noah Okonkwo**: Fix password hash comparison timing leak path after incident review
 - `2022-11-24T07:21:26Z` — **Noah Okonkwo**: feat: Add role and permission seed data
 - `2022-11-24T08:09:35Z` — **Noah Okonkwo**: Clarify local development bootstrap steps in API gateway
 - `2022-11-24T08:13:44Z` — **Priya Nair**: Add tenant context resolver from JWT claims across packages
@@ -44,3 +43,4 @@ Progress: 3420 / 37897
 - `2022-11-25T08:42:04Z` — **Noah Okonkwo**: Add audit log table and write helper behind feature flag
 - `2022-11-25T08:46:46Z` — **Hannah Lind**: refactor: Restructure packages shared types layout
 - `2022-11-25T09:14:01Z` — **Riley Brooks**: security: Add rate limiting to auth endpoints across packages
+- `2022-11-25T09:22:10Z` — **Hannah Lind**: fix: Fix password hash comparison timing leak path
