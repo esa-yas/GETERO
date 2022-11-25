@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3437 / 37897
+Progress: 3438 / 37897
 
-- `2022-11-24T16:29:21Z` — **Elena Rossi**: Add initial Prisma schema for organizations in API gateway
 - `2022-11-24T16:32:25Z` — **Elena Rossi**: perf: Add composite index on users.email behind feature flag
 - `2022-11-24T16:39:10Z` — **Elena Rossi**: security: Enforce helmet security headers on API (#4400)
 - `2022-11-24T18:30:49Z` — **Kai Nakamura**: perf: Reduce N+1 on team member listing with better error codes
@@ -44,3 +43,4 @@ Progress: 3437 / 37897
 - `2022-11-25T14:44:27Z` — **Jonah Blake**: perf: Optimize organization membership lookup (#4435)
 - `2022-11-25T15:39:24Z` — **Jonah Blake**: Refactor auth service into modular handlers
 - `2022-11-25T16:01:33Z` — **Jonah Blake**: fix: Fix organizationId null on first login
+- `2022-11-25T16:26:54Z` — **Jonah Blake**: Update contributing guidelines for API modules
