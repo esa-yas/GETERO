@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3428 / 37897
+Progress: 3429 / 37897
 
-- `2022-11-24T12:08:34Z` — **Theo Martin**: feat: Add initial Prisma schema for organizations
 - `2022-11-24T12:11:06Z` — **Riley Brooks**: Add JWT access token issuance across packages
 - `2022-11-24T12:26:16Z` — **Riley Brooks**: fix: Fix unique email constraint across tenants behind feature flag
 - `2022-11-24T13:23:08Z` — **Leo Petrov**: Add monorepo workspace bootstrap
@@ -44,3 +43,4 @@ Progress: 3428 / 37897
 - `2022-11-25T11:14:39Z` — **Diego Alvarez**: Add team membership association table (#4426)
 - `2022-11-25T11:23:50Z` — **Amira Hassan**: Add RBAC deny-path coverage
 - `2022-11-25T11:54:37Z` — **Theo Martin**: chore: Adjust CI cache keys for node modules across packages
+- `2022-11-25T12:47:56Z` — **Leo Petrov**: refactor: Simplify organization repository queries for multi-tenant path
