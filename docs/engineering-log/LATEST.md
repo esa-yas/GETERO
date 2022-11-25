@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3450
-- when: 2022-11-25T20:35:05Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 3451
+- when: 2022-11-25T20:53:48Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Extract pagination utility for list endpoints in API gateway
-- checksum: 64be951a2c64da286c83db40bbf7a8a8e18410df6ab70e3fc8b635d248960724
+- kind: chore
+- message: Add prettier and editorconfig defaults
+- checksum: 90b96f59dcb922fa8d15c6db35ef3a44c8257c5f732205264cf0fe93c07b4335
