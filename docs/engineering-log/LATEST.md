@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3445
-- when: 2022-11-25T19:16:46Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 3446
+- when: 2022-11-25T19:23:09Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Optimize organization membership lookup for multi-tenant path
-- checksum: c4bb878244082c58fad2c8b11cdd8d6e26ec1ebce50ed7810eed5fd386cee661
+- kind: test
+- message: test: Add auth login happy-path test (#4446)
+- checksum: 9317c535131b967429d0af04539915936e428e4ee98a42097419955c0d36066d
