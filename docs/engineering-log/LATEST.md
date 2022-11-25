@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3423
-- when: 2022-11-25T10:33:46Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 3424
+- when: 2022-11-25T10:52:42Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix JWT expiry skew between api nodes with better error codes
-- checksum: 892b8704bc6a95eb23207820162b2230ff0638be2e88720a24399e8a1832d561
+- kind: feat
+- message: feat: Add user authentication registration endpoint
+- checksum: c14096d920b0a19d6c4f66271f8d0894658cbb353b4ee94832ce5c445d4685a4
