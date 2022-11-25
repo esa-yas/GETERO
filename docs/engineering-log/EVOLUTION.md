@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3413 / 37897
+Progress: 3414 / 37897
 
-- `2022-11-23T20:42:05Z` — **Sofia Park**: Add Next.js app shell and routing
 - `2022-11-23T21:41:32Z` — **Elena Rossi**: fix: Fix invite token expiry timezone bug for multi-tenant path
 - `2022-11-23T23:09:00Z` — **Ava Chen**: feat: Add tenant context resolver from JWT claims in API gateway
 - `2022-11-24T00:50:24Z` — **Priya Nair**: perf: Cache permission sets in request context in API gateway
@@ -44,3 +43,4 @@ Progress: 3413 / 37897
 - `2022-11-25T03:07:02Z` — **Grace Osei**: Add JWT access token issuance
 - `2022-11-25T04:05:40Z` — **Hannah Lind**: Add role and permission seed data
 - `2022-11-25T05:30:21Z` — **Grace Osei**: docs: Document multi-tenancy isolation rules for multi-tenant path
+- `2022-11-25T07:04:55Z` — **Theo Martin**: feat: Add organization create/list API for multi-tenant path
