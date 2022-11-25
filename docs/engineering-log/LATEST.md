@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3426
-- when: 2022-11-25T11:14:39Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 3427
+- when: 2022-11-25T11:23:50Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: feat
-- message: Add team membership association table (#4426)
-- checksum: c2ebc9831e99a53a60f6d39d16acd12ab68db750d5cdd9116311c9bcd80de513
+- kind: test
+- message: Add RBAC deny-path coverage
+- checksum: fb7bc7caac006e863a76b185d3c59126bb3ddb7eb869a1aadd64f7c80d9892bc
