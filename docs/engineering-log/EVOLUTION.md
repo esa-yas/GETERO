@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3436 / 37897
+Progress: 3437 / 37897
 
-- `2022-11-24T16:26:00Z` — **Elena Rossi**: refactor: Refactor error response envelope format
 - `2022-11-24T16:29:21Z` — **Elena Rossi**: Add initial Prisma schema for organizations in API gateway
 - `2022-11-24T16:32:25Z` — **Elena Rossi**: perf: Add composite index on users.email behind feature flag
 - `2022-11-24T16:39:10Z` — **Elena Rossi**: security: Enforce helmet security headers on API (#4400)
@@ -44,3 +43,4 @@ Progress: 3436 / 37897
 - `2022-11-25T14:37:36Z` — **Riley Brooks**: Fix JWT expiry skew between api nodes behind feature flag
 - `2022-11-25T14:44:27Z` — **Jonah Blake**: perf: Optimize organization membership lookup (#4435)
 - `2022-11-25T15:39:24Z` — **Jonah Blake**: Refactor auth service into modular handlers
+- `2022-11-25T16:01:33Z` — **Jonah Blake**: fix: Fix organizationId null on first login
