@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3448
-- when: 2022-11-25T20:29:17Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 3449
+- when: 2022-11-25T20:33:53Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: test
-- message: Add organization isolation query tests in API gateway
-- checksum: d1bcc1a6b8ef45a28516ecb9866fbc56d2cc7cb71ae994487bae840c7fb6ed3a
+- kind: perf
+- message: perf: Reduce N+1 on team member listing for multi-tenant path
+- checksum: 19b6b3825bc432aac7a1c0443e73614df7b3a8ae06445b0d946f118a968866ec
