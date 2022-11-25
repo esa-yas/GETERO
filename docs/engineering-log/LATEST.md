@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3452
-- when: 2022-11-25T22:03:05Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 3453
+- when: 2022-11-25T23:14:10Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix session refresh race on concurrent tabs
-- checksum: 939eb15c1e50e7ce54e5ca1ac91f24403dd8b2f2e5b69c473e9e18b8d163bab2
+- kind: feat
+- message: Add department model and CRUD routes across packages
+- checksum: 8ae5bb796e00b7265ed5eec5bdcfcb6229201030aca05c98bb5bb389af6d7e3a
