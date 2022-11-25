@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3416
-- when: 2022-11-25T08:26:18Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 3417
+- when: 2022-11-25T08:33:59Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
 - kind: fix
-- message: Fix organizationId null on first login
-- checksum: c1be00460de35dafd6883c53da2b5b3d306946db6a64283383997137796f238f
+- message: fix: Fix organizationId null on first login
+- checksum: 92bf032aa27ac3b8c51dd3b21098bc507af7b0b4b3d2cf342a47486379a8835d
