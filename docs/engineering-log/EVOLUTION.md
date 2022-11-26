@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3457 / 37897
+Progress: 3458 / 37897
 
-- `2022-11-25T08:42:04Z` — **Noah Okonkwo**: Add audit log table and write helper behind feature flag
 - `2022-11-25T08:46:46Z` — **Hannah Lind**: refactor: Restructure packages shared types layout
 - `2022-11-25T09:14:01Z` — **Riley Brooks**: security: Add rate limiting to auth endpoints across packages
 - `2022-11-25T09:22:10Z` — **Hannah Lind**: fix: Fix password hash comparison timing leak path
@@ -44,3 +43,4 @@ Progress: 3457 / 37897
 - `2022-11-26T01:45:19Z` — **Kai Nakamura**: fix: Fix JWT expiry skew between api nodes
 - `2022-11-26T02:27:58Z` — **Theo Martin**: Add department model and CRUD routes after incident review
 - `2022-11-26T09:27:42Z` — **Riley Brooks**: Add monorepo workspace bootstrap (#4457)
+- `2022-11-26T13:22:48Z` — **Elena Rossi**: fix: Fix organizationId null on first login across packages

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3457
-- when: 2022-11-26T09:27:42Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 3458
+- when: 2022-11-26T13:22:48Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: feat
-- message: Add monorepo workspace bootstrap (#4457)
-- checksum: d4ce04230e7026ef005b650a23a6a0eb81ee3cb01205f3503f3114194eeade7a
+- kind: fix
+- message: fix: Fix organizationId null on first login across packages
+- checksum: 0543887bb50b3e14eb7ee29b02ee201150dc78f47cda6f2619617d52329fafe9
