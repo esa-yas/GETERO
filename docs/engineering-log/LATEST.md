@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3463
-- when: 2022-11-26T16:09:43Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 3464
+- when: 2022-11-26T16:51:19Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: test
-- message: Add auth login happy-path test
-- checksum: 79d1426086fbbc89946b7c27a112d1b95236ce153c62f17bd23bfff2441ef641
+- kind: perf
+- message: perf: Optimize organization membership lookup
+- checksum: c9d9f94244ef07fa3b9f913d9ac17c382a58c47851b96991dd7aafd1c28097cb
