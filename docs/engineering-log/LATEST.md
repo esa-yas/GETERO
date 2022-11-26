@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3461
-- when: 2022-11-26T14:43:22Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 3462
+- when: 2022-11-26T16:06:23Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: chore
-- message: Add prettier and editorconfig defaults (#4461)
-- checksum: fa08b33f3575558d20dbf8af5a6423fca5bb615fe532acf1a37ab4c65b031a33
+- kind: docs
+- message: docs: Clarify local development bootstrap steps
+- checksum: 724db62a74dbb11d5b53f59b1ec0feaabb62408b70af315a4834fe72cb38c5d9
