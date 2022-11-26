@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3460
-- when: 2022-11-26T14:27:12Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 3461
+- when: 2022-11-26T14:43:22Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add refresh token rotation scaffold
-- checksum: a6fec98b6587170155f9ce386700fe960b8e96b4a1374b5d4e8a036f8ad40ff3
+- kind: chore
+- message: Add prettier and editorconfig defaults (#4461)
+- checksum: fa08b33f3575558d20dbf8af5a6423fca5bb615fe532acf1a37ab4c65b031a33
