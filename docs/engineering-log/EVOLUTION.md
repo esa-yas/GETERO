@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3459 / 37897
+Progress: 3460 / 37897
 
-- `2022-11-25T09:14:01Z` — **Riley Brooks**: security: Add rate limiting to auth endpoints across packages
 - `2022-11-25T09:22:10Z` — **Hannah Lind**: fix: Fix password hash comparison timing leak path
 - `2022-11-25T10:28:13Z` — **Kai Nakamura**: fix: Fix session refresh race on concurrent tabs
 - `2022-11-25T10:33:46Z` — **Ava Chen**: Fix JWT expiry skew between api nodes with better error codes
@@ -44,3 +43,4 @@ Progress: 3459 / 37897
 - `2022-11-26T09:27:42Z` — **Riley Brooks**: Add monorepo workspace bootstrap (#4457)
 - `2022-11-26T13:22:48Z` — **Elena Rossi**: fix: Fix organizationId null on first login across packages
 - `2022-11-26T14:06:36Z` — **Elena Rossi**: feat: Add monorepo workspace bootstrap
+- `2022-11-26T14:27:12Z` — **Diego Alvarez**: feat: Add refresh token rotation scaffold

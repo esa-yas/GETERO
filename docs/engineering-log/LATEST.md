@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3459
-- when: 2022-11-26T14:06:36Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 3460
+- when: 2022-11-26T14:27:12Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add monorepo workspace bootstrap
-- checksum: 78cfca1d2201f00bb1bc890aaa92aa02d99f79c48011f21186faf6aa7c11126c
+- message: feat: Add refresh token rotation scaffold
+- checksum: a6fec98b6587170155f9ce386700fe960b8e96b4a1374b5d4e8a036f8ad40ff3
