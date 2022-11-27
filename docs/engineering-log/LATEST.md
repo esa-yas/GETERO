@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3473
-- when: 2022-11-27T14:17:36Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 3474
+- when: 2022-11-27T16:15:40Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix department soft-delete filtering
-- checksum: bfc22039f8d481492882b4151ff71082e825feda4c06182c8a06012a5d8084dd
+- kind: feat
+- message: feat: Add PostgreSQL docker compose service with better error codes
+- checksum: 0553eda7ffef461ad1216717ad3f7392fdf1cc2856fb5790bf612721e082d6ea

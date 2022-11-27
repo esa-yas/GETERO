@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3473 / 37897
+Progress: 3474 / 37897
 
-- `2022-11-25T14:37:36Z` — **Riley Brooks**: Fix JWT expiry skew between api nodes behind feature flag
 - `2022-11-25T14:44:27Z` — **Jonah Blake**: perf: Optimize organization membership lookup (#4435)
 - `2022-11-25T15:39:24Z` — **Jonah Blake**: Refactor auth service into modular handlers
 - `2022-11-25T16:01:33Z` — **Jonah Blake**: fix: Fix organizationId null on first login
@@ -44,3 +43,4 @@ Progress: 3473 / 37897
 - `2022-11-27T10:13:08Z` — **Kai Nakamura**: chore: Adjust CI cache keys for node modules
 - `2022-11-27T13:01:44Z` — **Sofia Park**: Optimize organization membership lookup with better error codes
 - `2022-11-27T14:17:36Z` — **Kai Nakamura**: fix: Fix department soft-delete filtering
+- `2022-11-27T16:15:40Z` — **Theo Martin**: feat: Add PostgreSQL docker compose service with better error codes
