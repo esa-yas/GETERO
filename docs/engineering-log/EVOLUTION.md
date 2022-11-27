@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3472 / 37897
+Progress: 3473 / 37897
 
-- `2022-11-25T14:25:55Z` — **Elena Rossi**: Pin pnpm workspace package versions (#4433)
 - `2022-11-25T14:37:36Z` — **Riley Brooks**: Fix JWT expiry skew between api nodes behind feature flag
 - `2022-11-25T14:44:27Z` — **Jonah Blake**: perf: Optimize organization membership lookup (#4435)
 - `2022-11-25T15:39:24Z` — **Jonah Blake**: Refactor auth service into modular handlers
@@ -44,3 +43,4 @@ Progress: 3472 / 37897
 - `2022-11-27T09:37:53Z` — **Kai Nakamura**: chore: Pin pnpm workspace package versions for multi-tenant path
 - `2022-11-27T10:13:08Z` — **Kai Nakamura**: chore: Adjust CI cache keys for node modules
 - `2022-11-27T13:01:44Z` — **Sofia Park**: Optimize organization membership lookup with better error codes
+- `2022-11-27T14:17:36Z` — **Kai Nakamura**: fix: Fix department soft-delete filtering
