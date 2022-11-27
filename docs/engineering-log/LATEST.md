@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3468
-- when: 2022-11-27T07:36:35Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 3469
+- when: 2022-11-27T09:03:59Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: security
-- message: Add rate limiting to auth endpoints in API gateway
-- checksum: 7e7f3a816dbc6581ce5925dde38a22f6fa37857e2af97336ac7c6c68ac541d17
+- kind: feat
+- message: feat: Add login page and auth form validation
+- checksum: 6dec42f3124bd71a5ec7bbf45d5d977bc4576fe76d902f819cffc48f708c8617
