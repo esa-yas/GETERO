@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3467
-- when: 2022-11-27T07:30:56Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 3468
+- when: 2022-11-27T07:36:35Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix prisma client singleton hot-reload leak in API gateway
-- checksum: 6808cb143d63b517fc87ca153dfa2709cec056eafd2c78089d0976c4c5d5b37f
+- kind: security
+- message: Add rate limiting to auth endpoints in API gateway
+- checksum: 7e7f3a816dbc6581ce5925dde38a22f6fa37857e2af97336ac7c6c68ac541d17
