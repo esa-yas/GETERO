@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3469
-- when: 2022-11-27T09:03:59Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 3470
+- when: 2022-11-27T09:37:53Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add login page and auth form validation
-- checksum: 6dec42f3124bd71a5ec7bbf45d5d977bc4576fe76d902f819cffc48f708c8617
+- kind: chore
+- message: chore: Pin pnpm workspace package versions for multi-tenant path
+- checksum: 837695bb6ed39d2732a935a4ec220329e21c8327a7c17be23141a41f45ff4840
