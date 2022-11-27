@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3475
-- when: 2022-11-27T17:45:21Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 3476
+- when: 2022-11-27T20:51:26Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
 - kind: feat
-- message: Add team membership association table
-- checksum: 7d205133456e3039680a5dd54bc5d1505465490122985226394d0339f7d955ea
+- message: feat: Add team membership association table after incident review
+- checksum: 8d86732b8b7e70b0ad373aa7b88dacabc58fbeb394d9af97fe956de4f4e202ef

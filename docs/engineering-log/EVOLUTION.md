@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3475 / 37897
+Progress: 3476 / 37897
 
-- `2022-11-25T15:39:24Z` — **Jonah Blake**: Refactor auth service into modular handlers
 - `2022-11-25T16:01:33Z` — **Jonah Blake**: fix: Fix organizationId null on first login
 - `2022-11-25T16:26:54Z` — **Jonah Blake**: Update contributing guidelines for API modules
 - `2022-11-25T16:47:09Z` — **Jonah Blake**: Update contributing guidelines for API modules
@@ -44,3 +43,4 @@ Progress: 3475 / 37897
 - `2022-11-27T14:17:36Z` — **Kai Nakamura**: fix: Fix department soft-delete filtering
 - `2022-11-27T16:15:40Z` — **Theo Martin**: feat: Add PostgreSQL docker compose service with better error codes
 - `2022-11-27T17:45:21Z` — **Theo Martin**: Add team membership association table
+- `2022-11-27T20:51:26Z` — **Marcus Webb**: feat: Add team membership association table after incident review
