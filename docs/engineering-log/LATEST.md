@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3476
-- when: 2022-11-27T20:51:26Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 3477
+- when: 2022-11-27T22:01:30Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add team membership association table after incident review
-- checksum: 8d86732b8b7e70b0ad373aa7b88dacabc58fbeb394d9af97fe956de4f4e202ef
+- kind: fix
+- message: Fix password hash comparison timing leak path
+- checksum: 19e1d651386fef3bbcf4d4f555479723ecc9bd7d4a0511cd3afb8cb22064b3a9
