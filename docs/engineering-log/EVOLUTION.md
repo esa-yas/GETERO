@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3508 / 37897
+Progress: 3509 / 37897
 
-- `2022-11-27T09:03:59Z` — **Elena Rossi**: feat: Add login page and auth form validation
 - `2022-11-27T09:37:53Z` — **Kai Nakamura**: chore: Pin pnpm workspace package versions for multi-tenant path
 - `2022-11-27T10:13:08Z` — **Kai Nakamura**: chore: Adjust CI cache keys for node modules
 - `2022-11-27T13:01:44Z` — **Sofia Park**: Optimize organization membership lookup with better error codes
@@ -44,3 +43,4 @@ Progress: 3508 / 37897
 - `2022-11-28T20:33:06Z` — **Riley Brooks**: Upgrade TypeScript toolchain after incident review
 - `2022-11-28T20:46:16Z` — **Riley Brooks**: feat: Add monorepo workspace bootstrap in API gateway
 - `2022-11-28T20:46:43Z` — **Theo Martin**: Fix organizationId null on first login behind feature flag
+- `2022-11-28T21:40:11Z` — **Theo Martin**: security: Add rate limiting to auth endpoints
