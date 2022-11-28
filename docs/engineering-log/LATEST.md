@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3486
-- when: 2022-11-28T09:01:21Z
+- commit_index: 3487
+- when: 2022-11-28T09:55:41Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: security
-- message: Rotate default JWT secrets in examples only behind feature flag
-- checksum: 0d07a108f97d69b9fe4a628a6e9ae685f74fe16c3959767e17db09d7db47dce4
+- kind: docs
+- message: docs: Update contributing guidelines for API modules in API gateway
+- checksum: c13c7bc380418dcf818f001e1f6a3feff688c39f43c1aa65cc639dbbcc91a00a
