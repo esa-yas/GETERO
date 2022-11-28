@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3493 / 37897
+Progress: 3494 / 37897
 
-- `2022-11-25T23:27:23Z` — **Marcus Webb**: feat: Add refresh token rotation scaffold for multi-tenant path
 - `2022-11-26T01:45:19Z` — **Kai Nakamura**: fix: Fix JWT expiry skew between api nodes
 - `2022-11-26T02:27:58Z` — **Theo Martin**: Add department model and CRUD routes after incident review
 - `2022-11-26T09:27:42Z` — **Riley Brooks**: Add monorepo workspace bootstrap (#4457)
@@ -44,3 +43,4 @@ Progress: 3493 / 37897
 - `2022-11-28T13:00:22Z` — **Kai Nakamura**: chore: Sync .env.example with new auth vars across packages
 - `2022-11-28T13:27:57Z` — **Noah Okonkwo**: Add auth login happy-path test
 - `2022-11-28T13:47:44Z` — **Leo Petrov**: Add prettier and editorconfig defaults after incident review
+- `2022-11-28T14:11:45Z` — **Diego Alvarez**: test: Add RBAC deny-path coverage
