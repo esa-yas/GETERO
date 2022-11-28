@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3478
-- when: 2022-11-28T00:13:55Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 3479
+- when: 2022-11-28T01:14:29Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix missing index on audit_logs.created_at behind feature flag
-- checksum: 0472af35230e7cf60fa853f5b2ef787dcbdb67a5186837df196867960d9a44c7
+- kind: docs
+- message: Update contributing guidelines for API modules
+- checksum: 07cfaa47efbed5b3176ddbb635441dca505cdbb7a2a6bd0decf8ced316fcdaa3
