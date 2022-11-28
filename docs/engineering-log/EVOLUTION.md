@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3509 / 37897
+Progress: 3510 / 37897
 
-- `2022-11-27T09:37:53Z` — **Kai Nakamura**: chore: Pin pnpm workspace package versions for multi-tenant path
 - `2022-11-27T10:13:08Z` — **Kai Nakamura**: chore: Adjust CI cache keys for node modules
 - `2022-11-27T13:01:44Z` — **Sofia Park**: Optimize organization membership lookup with better error codes
 - `2022-11-27T14:17:36Z` — **Kai Nakamura**: fix: Fix department soft-delete filtering
@@ -44,3 +43,4 @@ Progress: 3509 / 37897
 - `2022-11-28T20:46:16Z` — **Riley Brooks**: feat: Add monorepo workspace bootstrap in API gateway
 - `2022-11-28T20:46:43Z` — **Theo Martin**: Fix organizationId null on first login behind feature flag
 - `2022-11-28T21:40:11Z` — **Theo Martin**: security: Add rate limiting to auth endpoints
+- `2022-11-28T22:54:00Z` — **Theo Martin**: Rotate default JWT secrets in examples only
