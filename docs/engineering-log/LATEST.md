@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3488
-- when: 2022-11-28T10:06:24Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 3489
+- when: 2022-11-28T11:46:32Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: docs
-- message: Update contributing guidelines for API modules after incident review
-- checksum: 69cfc8bfa55cf67a34daf9f5ef49227ea3ec2e716dfffd21d8d460426d053346
+- kind: refactor
+- message: Refactor error response envelope format (#4489)
+- checksum: aa8d2e5654491809fc00bda45fa70ea79f41ce9e010841514ea80de6b181e782
