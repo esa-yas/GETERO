@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3492
-- when: 2022-11-28T13:27:57Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 3493
+- when: 2022-11-28T13:47:44Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: test
-- message: Add auth login happy-path test
-- checksum: 5e51bbcef5f03ef780a3c13856b5f5f2a0893ec81a17eca45efbd32cacd4c2d8
+- kind: chore
+- message: Add prettier and editorconfig defaults after incident review
+- checksum: 3d8487ea94fd73b55acbe777b523f1e1994bedb1cb7c0f9a10d77ce0c1b308dd
