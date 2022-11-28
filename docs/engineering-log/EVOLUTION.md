@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3491 / 37897
+Progress: 3492 / 37897
 
-- `2022-11-25T22:03:05Z` — **Jonah Blake**: Fix session refresh race on concurrent tabs
 - `2022-11-25T23:14:10Z` — **Hannah Lind**: Add department model and CRUD routes across packages
 - `2022-11-25T23:27:23Z` — **Marcus Webb**: feat: Add refresh token rotation scaffold for multi-tenant path
 - `2022-11-26T01:45:19Z` — **Kai Nakamura**: fix: Fix JWT expiry skew between api nodes
@@ -44,3 +43,4 @@ Progress: 3491 / 37897
 - `2022-11-28T11:46:32Z` — **Ava Chen**: Refactor error response envelope format (#4489)
 - `2022-11-28T12:58:42Z` — **Sofia Park**: docs: Add ADR for JWT session strategy across packages
 - `2022-11-28T13:00:22Z` — **Kai Nakamura**: chore: Sync .env.example with new auth vars across packages
+- `2022-11-28T13:27:57Z` — **Noah Okonkwo**: Add auth login happy-path test
