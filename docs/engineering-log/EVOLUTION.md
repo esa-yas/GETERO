@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3504 / 37897
+Progress: 3505 / 37897
 
-- `2022-11-26T23:27:36Z` — **Leo Petrov**: Add user authentication registration endpoint with better error codes
 - `2022-11-27T07:09:57Z` — **Amira Hassan**: Rotate default JWT secrets in examples only
 - `2022-11-27T07:30:56Z` — **Grace Osei**: fix: Fix prisma client singleton hot-reload leak in API gateway
 - `2022-11-27T07:36:35Z` — **Riley Brooks**: Add rate limiting to auth endpoints in API gateway
@@ -44,3 +43,4 @@ Progress: 3504 / 37897
 - `2022-11-28T17:31:15Z` — **Jonah Blake**: Document multi-tenancy isolation rules behind feature flag
 - `2022-11-28T18:00:16Z` — **Hannah Lind**: fix: Fix organizationId null on first login
 - `2022-11-28T18:43:23Z` — **Riley Brooks**: refactor: Simplify organization repository queries
+- `2022-11-28T19:45:54Z` — **Riley Brooks**: Refactor error response envelope format with better error codes
