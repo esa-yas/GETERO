@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3489
-- when: 2022-11-28T11:46:32Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 3490
+- when: 2022-11-28T12:58:42Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor error response envelope format (#4489)
-- checksum: aa8d2e5654491809fc00bda45fa70ea79f41ce9e010841514ea80de6b181e782
+- kind: docs
+- message: docs: Add ADR for JWT session strategy across packages
+- checksum: f4d41568a19f9c42972e39a52428c8d25d1231967614848440d3dbab045d577e
