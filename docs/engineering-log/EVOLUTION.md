@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3496 / 37897
+Progress: 3497 / 37897
 
-- `2022-11-26T09:27:42Z` — **Riley Brooks**: Add monorepo workspace bootstrap (#4457)
 - `2022-11-26T13:22:48Z` — **Elena Rossi**: fix: Fix organizationId null on first login across packages
 - `2022-11-26T14:06:36Z` — **Elena Rossi**: feat: Add monorepo workspace bootstrap
 - `2022-11-26T14:27:12Z` — **Diego Alvarez**: feat: Add refresh token rotation scaffold
@@ -44,3 +43,4 @@ Progress: 3496 / 37897
 - `2022-11-28T14:11:45Z` — **Diego Alvarez**: test: Add RBAC deny-path coverage
 - `2022-11-28T14:22:50Z` — **Diego Alvarez**: feat: Add login page and auth form validation
 - `2022-11-28T14:35:56Z` — **Diego Alvarez**: Add auth login happy-path test
+- `2022-11-28T14:42:12Z` — **Amira Hassan**: docs: Document multi-tenancy isolation rules
