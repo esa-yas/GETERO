@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3480
-- when: 2022-11-28T04:23:51Z
+- commit_index: 3481
+- when: 2022-11-28T07:08:26Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Clarify local development bootstrap steps for multi-tenant path
-- checksum: c0a88987f3bde04290991ffb684439b614fd05941a9e46070143eef259fc988a
+- kind: feat
+- message: Add Next.js app shell and routing across packages
+- checksum: 497881977d2687dcb94d2dc7fe0216698fb1c2fe758b495663bc96cedee51181
