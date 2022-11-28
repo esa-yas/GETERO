@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3482
-- when: 2022-11-28T07:57:36Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 3483
+- when: 2022-11-28T08:15:26Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: test
-- message: Add integration test for health endpoints after incident review
-- checksum: 4e51194a2e37c55376ec62bf8c5a2e02cecb4efd6323f068e089016be6491a96
+- kind: fix
+- message: Fix prisma client singleton hot-reload leak
+- checksum: b5bd52842918b7944e04767c515e65d55dd425df4c98e5a473a7b7cfb35e2ef9
