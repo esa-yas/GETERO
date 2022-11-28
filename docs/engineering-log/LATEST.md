@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3505
-- when: 2022-11-28T19:45:54Z
+- commit_index: 3506
+- when: 2022-11-28T20:33:06Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor error response envelope format with better error codes
-- checksum: 2af958bff8a1e5ef5cdf82d3d06123d20ba8772bc00912e72243c7a4fd1c0035
+- kind: chore
+- message: Upgrade TypeScript toolchain after incident review
+- checksum: f13924182fcadb37ce2f8884f0d64b46c383fe6cfc355773e8f597c6bf04f90d
