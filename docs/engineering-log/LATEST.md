@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3502
-- when: 2022-11-28T17:31:15Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 3503
+- when: 2022-11-28T18:00:16Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: docs
-- message: Document multi-tenancy isolation rules behind feature flag
-- checksum: 7e58823be88702dac626c4b6f8c42ac56a0a62f8868455c792d4f82bc64a7df7
+- kind: fix
+- message: fix: Fix organizationId null on first login
+- checksum: 44754ecb6577694df359c52d869b2e7f53197172b84f8969ac30f66d3f703595

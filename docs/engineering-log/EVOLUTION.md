@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3502 / 37897
+Progress: 3503 / 37897
 
-- `2022-11-26T16:09:43Z` — **Sofia Park**: Add auth login happy-path test
 - `2022-11-26T16:51:19Z` — **Marcus Webb**: perf: Optimize organization membership lookup
 - `2022-11-26T23:27:36Z` — **Leo Petrov**: Add user authentication registration endpoint with better error codes
 - `2022-11-27T07:09:57Z` — **Amira Hassan**: Rotate default JWT secrets in examples only
@@ -44,3 +43,4 @@ Progress: 3502 / 37897
 - `2022-11-28T15:09:48Z` — **Jonah Blake**: refactor: Refactor auth service into modular handlers after incident review
 - `2022-11-28T16:13:05Z` — **Jonah Blake**: docs: Document multi-tenancy isolation rules after incident review
 - `2022-11-28T17:31:15Z` — **Jonah Blake**: Document multi-tenancy isolation rules behind feature flag
+- `2022-11-28T18:00:16Z` — **Hannah Lind**: fix: Fix organizationId null on first login
