@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3503
-- when: 2022-11-28T18:00:16Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 3504
+- when: 2022-11-28T18:43:23Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix organizationId null on first login
-- checksum: 44754ecb6577694df359c52d869b2e7f53197172b84f8969ac30f66d3f703595
+- kind: refactor
+- message: refactor: Simplify organization repository queries
+- checksum: 22d4278957240d4a7851834ae334f716f28747e624646af9ec5b341beeb3391c
