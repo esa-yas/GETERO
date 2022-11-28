@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3490
-- when: 2022-11-28T12:58:42Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 3491
+- when: 2022-11-28T13:00:22Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Add ADR for JWT session strategy across packages
-- checksum: f4d41568a19f9c42972e39a52428c8d25d1231967614848440d3dbab045d577e
+- kind: chore
+- message: chore: Sync .env.example with new auth vars across packages
+- checksum: ca24580a21dcce23109ed868073597f337b4dac2f5e17dff12da2a238100235a
