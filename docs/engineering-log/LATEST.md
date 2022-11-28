@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3477
-- when: 2022-11-27T22:01:30Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 3478
+- when: 2022-11-28T00:13:55Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
 - kind: fix
-- message: Fix password hash comparison timing leak path
-- checksum: 19e1d651386fef3bbcf4d4f555479723ecc9bd7d4a0511cd3afb8cb22064b3a9
+- message: Fix missing index on audit_logs.created_at behind feature flag
+- checksum: 0472af35230e7cf60fa853f5b2ef787dcbdb67a5186837df196867960d9a44c7
