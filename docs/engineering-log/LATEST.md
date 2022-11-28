@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3483
-- when: 2022-11-28T08:15:26Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 3484
+- when: 2022-11-28T08:16:02Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix prisma client singleton hot-reload leak
-- checksum: b5bd52842918b7944e04767c515e65d55dd425df4c98e5a473a7b7cfb35e2ef9
+- kind: security
+- message: Sanitize error messages in production mode behind feature flag
+- checksum: 722486759969c7612b2de82c9f864fa4fee4419fe9e86b1d8d22b205a0156a63
