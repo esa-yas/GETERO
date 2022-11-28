@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3479
-- when: 2022-11-28T01:14:29Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 3480
+- when: 2022-11-28T04:23:51Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
 - kind: docs
-- message: Update contributing guidelines for API modules
-- checksum: 07cfaa47efbed5b3176ddbb635441dca505cdbb7a2a6bd0decf8ced316fcdaa3
+- message: docs: Clarify local development bootstrap steps for multi-tenant path
+- checksum: c0a88987f3bde04290991ffb684439b614fd05941a9e46070143eef259fc988a
