@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3517
-- when: 2022-11-29T07:03:04Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 3518
+- when: 2022-11-29T08:00:26Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: security
-- message: Rotate default JWT secrets in examples only
-- checksum: 1e862c24c562e118f12abec2ed35dc782d87570eab6f4675b7c9caba8e16c099
+- kind: fix
+- message: fix: Fix session refresh race on concurrent tabs in API gateway
+- checksum: 3673d8d77504887b84e09fd2fb0cd71f2c9bbc8187d053830f883e07cd19d82a
