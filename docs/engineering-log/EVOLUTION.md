@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3521 / 37897
+Progress: 3522 / 37897
 
-- `2022-11-28T07:57:36Z` — **Ava Chen**: Add integration test for health endpoints after incident review
 - `2022-11-28T08:15:26Z` — **Diego Alvarez**: Fix prisma client singleton hot-reload leak
 - `2022-11-28T08:16:02Z` — **Theo Martin**: Sanitize error messages in production mode behind feature flag
 - `2022-11-28T08:53:30Z` — **Kai Nakamura**: Add organization create/list API
@@ -44,3 +43,4 @@ Progress: 3521 / 37897
 - `2022-11-29T08:01:16Z` — **Marcus Webb**: docs: Clarify local development bootstrap steps after incident review
 - `2022-11-29T08:04:06Z` — **Hannah Lind**: Fix invite token expiry timezone bug
 - `2022-11-29T08:04:39Z` — **Amira Hassan**: feat: Add OpenAPI swagger plugin registration after incident review
+- `2022-11-29T08:59:39Z` — **Amira Hassan**: Fix CORS credentials for local web origin in API gateway
