@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3535 / 37897
+Progress: 3536 / 37897
 
-- `2022-11-28T14:35:56Z` — **Diego Alvarez**: Add auth login happy-path test
 - `2022-11-28T14:42:12Z` — **Amira Hassan**: docs: Document multi-tenancy isolation rules
 - `2022-11-28T14:45:12Z` — **Elena Rossi**: fix: Fix JWT expiry skew between api nodes with better error codes
 - `2022-11-28T15:06:28Z` — **Priya Nair**: Cache permission sets in request context
@@ -44,3 +43,4 @@ Progress: 3535 / 37897
 - `2022-11-29T14:39:46Z` — **Sofia Park**: docs: Add ADR for JWT session strategy
 - `2022-11-29T15:04:58Z` — **Diego Alvarez**: feat: Add activity tracking event emitter (#4534)
 - `2022-11-29T15:26:05Z` — **Amira Hassan**: docs: Document architecture decision for monorepo with better error codes
+- `2022-11-29T15:46:41Z` — **Amira Hassan**: Add rate limiting to auth endpoints
