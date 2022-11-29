@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3516 / 37897
+Progress: 3517 / 37897
 
-- `2022-11-27T22:01:30Z` — **Sofia Park**: Fix password hash comparison timing leak path
 - `2022-11-28T00:13:55Z` — **Amira Hassan**: Fix missing index on audit_logs.created_at behind feature flag
 - `2022-11-28T01:14:29Z` — **Sofia Park**: Update contributing guidelines for API modules
 - `2022-11-28T04:23:51Z` — **Riley Brooks**: docs: Clarify local development bootstrap steps for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 3516 / 37897
 - `2022-11-29T04:10:39Z` — **Hannah Lind**: feat: Add health check endpoints for API in API gateway
 - `2022-11-29T05:30:30Z` — **Hannah Lind**: security: Harden password policy validation (#4515)
 - `2022-11-29T06:59:07Z` — **Elena Rossi**: test: Add unit tests for password hashing helpers
+- `2022-11-29T07:03:04Z` — **Elena Rossi**: Rotate default JWT secrets in examples only
