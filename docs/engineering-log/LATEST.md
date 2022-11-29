@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3540
-- when: 2022-11-29T19:31:25Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 3541
+- when: 2022-11-29T20:25:42Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: chore
-- message: Sync .env.example with new auth vars
-- checksum: 1c936c52117123058cf091c332209d59ccfe32659f0a1cfa219ece5c54e9d2a9
+- kind: feat
+- message: feat: Add department model and CRUD routes with better error codes
+- checksum: faf7401978ecb625bf66b75cfa7b09b99f3ddbb97c1718d39e4bd69fc7e0b882
