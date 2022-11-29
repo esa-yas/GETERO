@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3520
-- when: 2022-11-29T08:04:06Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 3521
+- when: 2022-11-29T08:04:39Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix invite token expiry timezone bug
-- checksum: fcf7791c1708b4593bb8e905c800d5fc5daa70497f377d67d7958939294bfbb1
+- kind: feat
+- message: feat: Add OpenAPI swagger plugin registration after incident review
+- checksum: 9df0949ac5383849292e0ef2cf3589d6595a4263471941ca3a6313f06c3555a1
