@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3515
-- when: 2022-11-29T05:30:30Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 3516
+- when: 2022-11-29T06:59:07Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: security
-- message: security: Harden password policy validation (#4515)
-- checksum: 3cb723ad559cee51add4eee2e25a1531e4276ef50207f139502bdea76216074e
+- kind: test
+- message: test: Add unit tests for password hashing helpers
+- checksum: a3a3ac4a8d4c6f277e7b069d8ad7403304c6881497156808bf0aa9fa6b79159f
