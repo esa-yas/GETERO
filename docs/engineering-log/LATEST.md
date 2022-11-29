@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3542
-- when: 2022-11-29T20:39:29Z
+- commit_index: 3543
+- when: 2022-11-29T21:31:49Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix prisma client singleton hot-reload leak
-- checksum: 91d0e7b53ee5aab136b0bf41663464304d738fedbdd8fe36db996190fe3776df
+- kind: feat
+- message: feat: Add Next.js app shell and routing for multi-tenant path
+- checksum: 3075c9fc64da2c30e55e5926dda80b8d578597051083fdecc20e82b89bccfbb9

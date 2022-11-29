@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3542 / 37897
+Progress: 3543 / 37897
 
-- `2022-11-28T18:00:16Z` — **Hannah Lind**: fix: Fix organizationId null on first login
 - `2022-11-28T18:43:23Z` — **Riley Brooks**: refactor: Simplify organization repository queries
 - `2022-11-28T19:45:54Z` — **Riley Brooks**: Refactor error response envelope format with better error codes
 - `2022-11-28T20:33:06Z` — **Riley Brooks**: Upgrade TypeScript toolchain after incident review
@@ -44,3 +43,4 @@ Progress: 3542 / 37897
 - `2022-11-29T19:31:25Z` — **Jonah Blake**: Sync .env.example with new auth vars
 - `2022-11-29T20:25:42Z` — **Elena Rossi**: feat: Add department model and CRUD routes with better error codes
 - `2022-11-29T20:39:29Z` — **Elena Rossi**: fix: Fix prisma client singleton hot-reload leak
+- `2022-11-29T21:31:49Z` — **Elena Rossi**: feat: Add Next.js app shell and routing for multi-tenant path
