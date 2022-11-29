@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3512
-- when: 2022-11-29T03:26:05Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 3513
+- when: 2022-11-29T04:02:29Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: feat
-- message: Add initial Prisma schema for organizations for multi-tenant path
-- checksum: c05f0fdfe0da65a7123ae02152e141b25583195e2725b9bc8f1938b8a538baed
+- kind: test
+- message: test: Add organization isolation query tests
+- checksum: d33f5c87075f5821576c0fedd6327cb577f9b7fed98d7b6f20ecd773a7ea6605
