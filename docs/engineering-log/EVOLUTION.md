@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3526 / 37897
+Progress: 3527 / 37897
 
-- `2022-11-28T09:55:41Z` — **Jonah Blake**: docs: Update contributing guidelines for API modules in API gateway
 - `2022-11-28T10:06:24Z` — **Marcus Webb**: Update contributing guidelines for API modules after incident review
 - `2022-11-28T11:46:32Z` — **Ava Chen**: Refactor error response envelope format (#4489)
 - `2022-11-28T12:58:42Z` — **Sofia Park**: docs: Add ADR for JWT session strategy across packages
@@ -44,3 +43,4 @@ Progress: 3526 / 37897
 - `2022-11-29T09:30:38Z` — **Grace Osei**: Refactor error response envelope format with better error codes
 - `2022-11-29T09:41:22Z` — **Theo Martin**: Optimize organization membership lookup in API gateway
 - `2022-11-29T10:21:36Z` — **Sofia Park**: Restructure packages shared types layout
+- `2022-11-29T10:34:11Z` — **Hannah Lind**: fix: Fix password hash comparison timing leak path (#4527)

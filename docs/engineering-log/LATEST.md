@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3526
-- when: 2022-11-29T10:21:36Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 3527
+- when: 2022-11-29T10:34:11Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: refactor
-- message: Restructure packages shared types layout
-- checksum: 9b023671c92bf434f2a33bc5e3b1d5f785beab3daf11034d33a550e97d48885b
+- kind: fix
+- message: fix: Fix password hash comparison timing leak path (#4527)
+- checksum: 5801de3dfc8c0b0bb58e4ad408909e2635d43d2a83603a18c5c67b8dcb1f2b96
