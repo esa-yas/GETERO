@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3514
-- when: 2022-11-29T04:10:39Z
+- commit_index: 3515
+- when: 2022-11-29T05:30:30Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add health check endpoints for API in API gateway
-- checksum: 99419afb0863a5a739ce96f5c34d637d022e74ea551b892a0ad18149e8b86847
+- kind: security
+- message: security: Harden password policy validation (#4515)
+- checksum: 3cb723ad559cee51add4eee2e25a1531e4276ef50207f139502bdea76216074e
