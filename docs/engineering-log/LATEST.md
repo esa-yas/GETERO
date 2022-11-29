@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3536
-- when: 2022-11-29T15:46:41Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 3537
+- when: 2022-11-29T16:53:23Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: security
-- message: Add rate limiting to auth endpoints
-- checksum: 4a95bb2f5b6041d79fa9fb2472472b13da2c5dfb88aca78180c5909be494896f
+- kind: test
+- message: test: Add RBAC deny-path coverage
+- checksum: 5e38bd896f8f88e18bb07ce5b58f38cce455ea2c7e5307da30e73491d311ff79
