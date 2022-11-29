@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3538
-- when: 2022-11-29T17:40:01Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 3539
+- when: 2022-11-29T18:17:20Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: security
-- message: security: Enforce helmet security headers on API across packages
-- checksum: 11b3cc732e64cf602227a5c5a383e402074765d2bd37efce4d07deef843f7471
+- kind: feat
+- message: feat: Add structured logging with request ids across packages
+- checksum: b017d901343f6f2de7a28b71d89de4c3d58a8fc3a74a9fc1b05686fbae7eba2e
