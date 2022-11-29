@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3530
-- when: 2022-11-29T13:25:15Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 3531
+- when: 2022-11-29T13:49:17Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add activity tracking event emitter (#4530)
-- checksum: 0c24a5c2337d3d6e0eeed56c2cff9608f812735af6c01ed20ecbf104f4753e7a
+- kind: fix
+- message: Fix organizationId null on first login in API gateway
+- checksum: a3a6b3ba4caa1a6de5f623a59834537fa65310bac63f4be6c10c372dfed3a9f5
