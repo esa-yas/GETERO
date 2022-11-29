@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3511 / 37897
+Progress: 3512 / 37897
 
-- `2022-11-27T13:01:44Z` — **Sofia Park**: Optimize organization membership lookup with better error codes
 - `2022-11-27T14:17:36Z` — **Kai Nakamura**: fix: Fix department soft-delete filtering
 - `2022-11-27T16:15:40Z` — **Theo Martin**: feat: Add PostgreSQL docker compose service with better error codes
 - `2022-11-27T17:45:21Z` — **Theo Martin**: Add team membership association table
@@ -44,3 +43,4 @@ Progress: 3511 / 37897
 - `2022-11-28T21:40:11Z` — **Theo Martin**: security: Add rate limiting to auth endpoints
 - `2022-11-28T22:54:00Z` — **Theo Martin**: Rotate default JWT secrets in examples only
 - `2022-11-28T23:08:42Z` — **Amira Hassan**: refactor: Refactor tenant middleware shared helper
+- `2022-11-29T03:26:05Z` — **Leo Petrov**: Add initial Prisma schema for organizations for multi-tenant path
