@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3524
-- when: 2022-11-29T09:30:38Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 3525
+- when: 2022-11-29T09:41:22Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor error response envelope format with better error codes
-- checksum: 83ff8405cdaeb02cab44487faef67b49c2769e5e5c0422c8ba1c241fcc872062
+- kind: perf
+- message: Optimize organization membership lookup in API gateway
+- checksum: cf883406d7ebc06b820150d4291367565993a2b67952ddc59c09e311abf5af3a
