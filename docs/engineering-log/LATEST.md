@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3522
-- when: 2022-11-29T08:59:39Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 3523
+- when: 2022-11-29T09:03:48Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix CORS credentials for local web origin in API gateway
-- checksum: 9c973deb081a1306e658a5e250969aee6242c677933822626e7d8a06e2b38155
+- kind: feat
+- message: Add RBAC middleware for protected routes
+- checksum: b4ad288e726fdd215a48100d8cc20d8bc96f207cbd462e948b23d378113a9a46
