@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3539 / 37897
+Progress: 3540 / 37897
 
-- `2022-11-28T15:09:48Z` — **Jonah Blake**: refactor: Refactor auth service into modular handlers after incident review
 - `2022-11-28T16:13:05Z` — **Jonah Blake**: docs: Document multi-tenancy isolation rules after incident review
 - `2022-11-28T17:31:15Z` — **Jonah Blake**: Document multi-tenancy isolation rules behind feature flag
 - `2022-11-28T18:00:16Z` — **Hannah Lind**: fix: Fix organizationId null on first login
@@ -44,3 +43,4 @@ Progress: 3539 / 37897
 - `2022-11-29T16:53:23Z` — **Hannah Lind**: test: Add RBAC deny-path coverage
 - `2022-11-29T17:40:01Z` — **Grace Osei**: security: Enforce helmet security headers on API across packages
 - `2022-11-29T18:17:20Z` — **Jonah Blake**: feat: Add structured logging with request ids across packages
+- `2022-11-29T19:31:25Z` — **Jonah Blake**: Sync .env.example with new auth vars
