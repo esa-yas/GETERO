@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3537
-- when: 2022-11-29T16:53:23Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 3538
+- when: 2022-11-29T17:40:01Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add RBAC deny-path coverage
-- checksum: 5e38bd896f8f88e18bb07ce5b58f38cce455ea2c7e5307da30e73491d311ff79
+- kind: security
+- message: security: Enforce helmet security headers on API across packages
+- checksum: 11b3cc732e64cf602227a5c5a383e402074765d2bd37efce4d07deef843f7471
