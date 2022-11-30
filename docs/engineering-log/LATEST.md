@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3564
-- when: 2022-11-30T14:44:00Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 3565
+- when: 2022-11-30T15:15:00Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add login page and auth form validation with better error codes
-- checksum: 7dc18f33fa52384b4f6b15de8f278654745f5d3d0efe29ccbb6714964d29257c
+- kind: test
+- message: Add RBAC deny-path coverage
+- checksum: b6dbd2a1e944c94f3df7fbf61c78cfd873d90f193a728ab35ba1921a8fad976f
