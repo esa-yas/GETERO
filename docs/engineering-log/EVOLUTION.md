@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3576 / 37897
+Progress: 3577 / 37897
 
-- `2022-11-29T16:53:23Z` — **Hannah Lind**: test: Add RBAC deny-path coverage
 - `2022-11-29T17:40:01Z` — **Grace Osei**: security: Enforce helmet security headers on API across packages
 - `2022-11-29T18:17:20Z` — **Jonah Blake**: feat: Add structured logging with request ids across packages
 - `2022-11-29T19:31:25Z` — **Jonah Blake**: Sync .env.example with new auth vars
@@ -44,3 +43,4 @@ Progress: 3576 / 37897
 - `2022-11-30T20:05:43Z` — **Amira Hassan**: Add login page and auth form validation
 - `2022-11-30T20:07:20Z` — **Kai Nakamura**: fix: Fix prisma client singleton hot-reload leak behind feature flag
 - `2022-11-30T20:35:38Z` — **Leo Petrov**: Add integration test for health endpoints
+- `2022-11-30T20:43:29Z` — **Leo Petrov**: fix: Fix organizationId null on first login for multi-tenant path
