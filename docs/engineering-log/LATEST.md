@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3579
-- when: 2022-11-30T21:41:22Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 3580
+- when: 2022-11-30T21:52:01Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor tenant middleware shared helper (#4579)
-- checksum: e9b61686012d0efecf0034ba9e4c0db9cfa77ba85879ad901a235cd6815833d1
+- kind: chore
+- message: chore: Upgrade TypeScript toolchain across packages
+- checksum: 1dc2af974c48219389a835c240e1c1fd28c8c78a73f7fd67e2b2346226249d44
