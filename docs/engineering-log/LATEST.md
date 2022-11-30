@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3550
-- when: 2022-11-30T06:27:48Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 3551
+- when: 2022-11-30T09:18:08Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: refactor
-- message: Simplify organization repository queries
-- checksum: 64ec98ef7c5867228b89929efded79be2cbdd801ef4021d0aa0a1f020ca827d1
+- kind: feat
+- message: Add structured logging with request ids
+- checksum: 537f4addccf76b74cf3af098248099acea7b3df08e63ced8dd0921152cdadb27
