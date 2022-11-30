@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3551
-- when: 2022-11-30T09:18:08Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 3552
+- when: 2022-11-30T09:25:39Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: feat
-- message: Add structured logging with request ids
-- checksum: 537f4addccf76b74cf3af098248099acea7b3df08e63ced8dd0921152cdadb27
+- kind: test
+- message: test: Add unit tests for password hashing helpers for multi-tenant path
+- checksum: c138bd34c1bcf5da4db70482605542c6c876636a5051884f583a8b1f16a47e82
