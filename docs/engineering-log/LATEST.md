@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3568
-- when: 2022-11-30T16:36:23Z
+- commit_index: 3569
+- when: 2022-11-30T16:51:39Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Adjust CI cache keys for node modules
-- checksum: e291e434ea7041d4f2e2754787b6b5a00aa24b54e1787fe00b0173710246d87e
+- kind: fix
+- message: fix: Fix session refresh race on concurrent tabs after incident review
+- checksum: 2306f9797b5e75c14f4a06c3a6be56ba64bec610996c76f3926678f96767385a
