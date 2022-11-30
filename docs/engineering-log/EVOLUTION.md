@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3544 / 37897
+Progress: 3545 / 37897
 
-- `2022-11-28T19:45:54Z` — **Riley Brooks**: Refactor error response envelope format with better error codes
 - `2022-11-28T20:33:06Z` — **Riley Brooks**: Upgrade TypeScript toolchain after incident review
 - `2022-11-28T20:46:16Z` — **Riley Brooks**: feat: Add monorepo workspace bootstrap in API gateway
 - `2022-11-28T20:46:43Z` — **Theo Martin**: Fix organizationId null on first login behind feature flag
@@ -44,3 +43,4 @@ Progress: 3544 / 37897
 - `2022-11-29T20:39:29Z` — **Elena Rossi**: fix: Fix prisma client singleton hot-reload leak
 - `2022-11-29T21:31:49Z` — **Elena Rossi**: feat: Add Next.js app shell and routing for multi-tenant path
 - `2022-11-29T23:17:51Z` — **Hannah Lind**: Add initial Prisma schema for organizations after incident review
+- `2022-11-30T01:44:40Z` — **Kai Nakamura**: security: Add rate limiting to auth endpoints across packages
