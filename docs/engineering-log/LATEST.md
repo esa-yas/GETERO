@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3570
-- when: 2022-11-30T17:06:06Z
+- commit_index: 3571
+- when: 2022-11-30T17:07:00Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: feat
-- message: Add refresh token rotation scaffold
-- checksum: ba2b426f14baac96efe1f2f55ca5856d350af68222dbb95f8b3a8db610fb39a8
+- kind: security
+- message: Sanitize error messages in production mode
+- checksum: faa905c379bf15a82c0932040140f520457678aa7d74e33bb225ca81c33aa965

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3570 / 37897
+Progress: 3571 / 37897
 
-- `2022-11-29T13:49:17Z` — **Marcus Webb**: Fix organizationId null on first login in API gateway
 - `2022-11-29T14:25:20Z` — **Kai Nakamura**: test: Add auth login happy-path test
 - `2022-11-29T14:39:46Z` — **Sofia Park**: docs: Add ADR for JWT session strategy
 - `2022-11-29T15:04:58Z` — **Diego Alvarez**: feat: Add activity tracking event emitter (#4534)
@@ -44,3 +43,4 @@ Progress: 3570 / 37897
 - `2022-11-30T16:36:23Z` — **Sofia Park**: chore: Adjust CI cache keys for node modules
 - `2022-11-30T16:51:39Z` — **Sofia Park**: fix: Fix session refresh race on concurrent tabs after incident review
 - `2022-11-30T17:06:06Z` — **Sofia Park**: Add refresh token rotation scaffold
+- `2022-11-30T17:07:00Z` — **Sofia Park**: Sanitize error messages in production mode
