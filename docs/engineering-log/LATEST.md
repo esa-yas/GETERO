@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3548
-- when: 2022-11-30T03:28:29Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 3549
+- when: 2022-11-30T06:15:11Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: perf
-- message: Reduce N+1 on team member listing behind feature flag
-- checksum: f93c6033b8f736098e07e6848f50c6d004fcfbd77330ce5c01b9adea40c0f655
+- kind: test
+- message: test: Add unit tests for password hashing helpers
+- checksum: 28f8310244036f2c4bb63978ab764e7ef17878874400ba797a6ebbe0a8f2148f
