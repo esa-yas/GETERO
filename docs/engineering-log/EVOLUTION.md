@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3557 / 37897
+Progress: 3558 / 37897
 
-- `2022-11-29T08:00:26Z` — **Riley Brooks**: fix: Fix session refresh race on concurrent tabs in API gateway
 - `2022-11-29T08:01:16Z` — **Marcus Webb**: docs: Clarify local development bootstrap steps after incident review
 - `2022-11-29T08:04:06Z` — **Hannah Lind**: Fix invite token expiry timezone bug
 - `2022-11-29T08:04:39Z` — **Amira Hassan**: feat: Add OpenAPI swagger plugin registration after incident review
@@ -44,3 +43,4 @@ Progress: 3557 / 37897
 - `2022-11-30T11:16:14Z` — **Priya Nair**: perf: Add composite index on users.email with better error codes
 - `2022-11-30T12:09:26Z` — **Jonah Blake**: security: Enforce helmet security headers on API
 - `2022-11-30T12:19:56Z` — **Noah Okonkwo**: test: Add auth login happy-path test across packages
+- `2022-11-30T13:00:07Z` — **Theo Martin**: perf: Reduce N+1 on team member listing

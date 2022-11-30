@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3557
-- when: 2022-11-30T12:19:56Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 3558
+- when: 2022-11-30T13:00:07Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add auth login happy-path test across packages
-- checksum: b13ec0a25af6728cbc5896cc5625c7f1cce96f26c766939e8fbdf2689267d3f5
+- kind: perf
+- message: perf: Reduce N+1 on team member listing
+- checksum: 0e34948c4a768c902cdba75c32a3e8559af1ae414449b902d1a6307a5f1a84c9
