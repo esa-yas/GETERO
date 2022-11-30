@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3567
-- when: 2022-11-30T16:10:20Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 3568
+- when: 2022-11-30T16:36:23Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: security
-- message: Harden password policy validation in API gateway
-- checksum: 4e5df3a1361c37d4a90d209c73251510855406bf819a4f3e699bb428ccc464e6
+- kind: chore
+- message: chore: Adjust CI cache keys for node modules
+- checksum: e291e434ea7041d4f2e2754787b6b5a00aa24b54e1787fe00b0173710246d87e
