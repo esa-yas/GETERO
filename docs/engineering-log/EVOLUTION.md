@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3571 / 37897
+Progress: 3572 / 37897
 
-- `2022-11-29T14:25:20Z` — **Kai Nakamura**: test: Add auth login happy-path test
 - `2022-11-29T14:39:46Z` — **Sofia Park**: docs: Add ADR for JWT session strategy
 - `2022-11-29T15:04:58Z` — **Diego Alvarez**: feat: Add activity tracking event emitter (#4534)
 - `2022-11-29T15:26:05Z` — **Amira Hassan**: docs: Document architecture decision for monorepo with better error codes
@@ -44,3 +43,4 @@ Progress: 3571 / 37897
 - `2022-11-30T16:51:39Z` — **Sofia Park**: fix: Fix session refresh race on concurrent tabs after incident review
 - `2022-11-30T17:06:06Z` — **Sofia Park**: Add refresh token rotation scaffold
 - `2022-11-30T17:07:00Z` — **Sofia Park**: Sanitize error messages in production mode
+- `2022-11-30T17:12:34Z` — **Jonah Blake**: Fix JWT expiry skew between api nodes (#4572)
