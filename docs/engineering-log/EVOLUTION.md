@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3555 / 37897
+Progress: 3556 / 37897
 
-- `2022-11-29T06:59:07Z` — **Elena Rossi**: test: Add unit tests for password hashing helpers
 - `2022-11-29T07:03:04Z` — **Elena Rossi**: Rotate default JWT secrets in examples only
 - `2022-11-29T08:00:26Z` — **Riley Brooks**: fix: Fix session refresh race on concurrent tabs in API gateway
 - `2022-11-29T08:01:16Z` — **Marcus Webb**: docs: Clarify local development bootstrap steps after incident review
@@ -44,3 +43,4 @@ Progress: 3555 / 37897
 - `2022-11-30T10:32:25Z` — **Priya Nair**: test: Add RBAC deny-path coverage with better error codes
 - `2022-11-30T10:42:28Z` — **Sofia Park**: test: Add unit tests for password hashing helpers
 - `2022-11-30T11:16:14Z` — **Priya Nair**: perf: Add composite index on users.email with better error codes
+- `2022-11-30T12:09:26Z` — **Jonah Blake**: security: Enforce helmet security headers on API

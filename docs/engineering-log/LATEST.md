@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3555
-- when: 2022-11-30T11:16:14Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 3556
+- when: 2022-11-30T12:09:26Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Add composite index on users.email with better error codes
-- checksum: e82beddbfec4b2fcb7ce942ce85fbed38a877d2900770cf04903d9bc5ada11d4
+- kind: security
+- message: security: Enforce helmet security headers on API
+- checksum: 7eee13e0ada93bc3eceaddd59fd047b54128bbb6e8d9880ccbdba79ed5bcfcf2
