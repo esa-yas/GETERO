@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3554
-- when: 2022-11-30T10:42:28Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 3555
+- when: 2022-11-30T11:16:14Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add unit tests for password hashing helpers
-- checksum: bdf0701b4a4cf9374a21dcffe6abcdc1f679763f37bea097d81d553582e7cd29
+- kind: perf
+- message: perf: Add composite index on users.email with better error codes
+- checksum: e82beddbfec4b2fcb7ce942ce85fbed38a877d2900770cf04903d9bc5ada11d4
