@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3569
-- when: 2022-11-30T16:51:39Z
+- commit_index: 3570
+- when: 2022-11-30T17:06:06Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix session refresh race on concurrent tabs after incident review
-- checksum: 2306f9797b5e75c14f4a06c3a6be56ba64bec610996c76f3926678f96767385a
+- kind: feat
+- message: Add refresh token rotation scaffold
+- checksum: ba2b426f14baac96efe1f2f55ca5856d350af68222dbb95f8b3a8db610fb39a8
