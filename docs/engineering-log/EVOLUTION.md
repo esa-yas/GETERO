@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3572 / 37897
+Progress: 3573 / 37897
 
-- `2022-11-29T14:39:46Z` — **Sofia Park**: docs: Add ADR for JWT session strategy
 - `2022-11-29T15:04:58Z` — **Diego Alvarez**: feat: Add activity tracking event emitter (#4534)
 - `2022-11-29T15:26:05Z` — **Amira Hassan**: docs: Document architecture decision for monorepo with better error codes
 - `2022-11-29T15:46:41Z` — **Amira Hassan**: Add rate limiting to auth endpoints
@@ -44,3 +43,4 @@ Progress: 3572 / 37897
 - `2022-11-30T17:06:06Z` — **Sofia Park**: Add refresh token rotation scaffold
 - `2022-11-30T17:07:00Z` — **Sofia Park**: Sanitize error messages in production mode
 - `2022-11-30T17:12:34Z` — **Jonah Blake**: Fix JWT expiry skew between api nodes (#4572)
+- `2022-11-30T18:09:30Z` — **Sofia Park**: feat: Add refresh token rotation scaffold (#4573)
