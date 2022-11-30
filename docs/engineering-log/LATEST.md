@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3546
-- when: 2022-11-30T02:19:35Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 3547
+- when: 2022-11-30T02:58:57Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add user authentication registration endpoint in API gateway
-- checksum: 5ea238e989ec88df3a0ae7e07451de9e79b2d3d19f29ce6f72653c0fad60efdd
+- kind: fix
+- message: fix: Fix organizationId null on first login after incident review
+- checksum: c0b58d1afdb6c0f4ff979da251d5e41574ad2d8fb72f22964ce1593c86055f18

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3546 / 37897
+Progress: 3547 / 37897
 
-- `2022-11-28T20:46:16Z` — **Riley Brooks**: feat: Add monorepo workspace bootstrap in API gateway
 - `2022-11-28T20:46:43Z` — **Theo Martin**: Fix organizationId null on first login behind feature flag
 - `2022-11-28T21:40:11Z` — **Theo Martin**: security: Add rate limiting to auth endpoints
 - `2022-11-28T22:54:00Z` — **Theo Martin**: Rotate default JWT secrets in examples only
@@ -44,3 +43,4 @@ Progress: 3546 / 37897
 - `2022-11-29T23:17:51Z` — **Hannah Lind**: Add initial Prisma schema for organizations after incident review
 - `2022-11-30T01:44:40Z` — **Kai Nakamura**: security: Add rate limiting to auth endpoints across packages
 - `2022-11-30T02:19:35Z` — **Noah Okonkwo**: feat: Add user authentication registration endpoint in API gateway
+- `2022-11-30T02:58:57Z` — **Hannah Lind**: fix: Fix organizationId null on first login after incident review
