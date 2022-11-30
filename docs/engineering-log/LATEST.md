@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3561
-- when: 2022-11-30T13:20:10Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 3562
+- when: 2022-11-30T13:56:10Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: feat
-- message: Add tenant context resolver from JWT claims with better error codes
-- checksum: cea745c6873b02da65e33ddaa9143c6532718c820b639a6a44fa481113115591
+- kind: test
+- message: Add unit tests for password hashing helpers across packages
+- checksum: b335a94f8e4832b41e041a6658104c1e314039e2c161f76106c98db9a4086438
