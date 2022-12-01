@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3616 / 37897
+Progress: 3617 / 37897
 
-- `2022-11-30T20:43:29Z` — **Leo Petrov**: fix: Fix organizationId null on first login for multi-tenant path
 - `2022-11-30T20:54:30Z` — **Sofia Park**: fix: Fix CORS credentials for local web origin
 - `2022-11-30T21:41:22Z` — **Grace Osei**: Refactor tenant middleware shared helper (#4579)
 - `2022-11-30T21:52:01Z` — **Marcus Webb**: chore: Upgrade TypeScript toolchain across packages
@@ -44,3 +43,4 @@ Progress: 3616 / 37897
 - `2022-12-01T20:20:57Z` — **Noah Okonkwo**: fix: Fix CORS credentials for local web origin in API gateway
 - `2022-12-01T20:33:46Z` — **Grace Osei**: fix: Fix organizationId null on first login with better error codes
 - `2022-12-01T22:19:20Z` — **Theo Martin**: Add composite index on users.email behind feature flag
+- `2022-12-01T23:12:38Z` — **Ava Chen**: Fix prisma client singleton hot-reload leak

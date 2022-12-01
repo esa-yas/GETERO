@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3616
-- when: 2022-12-01T22:19:20Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 3617
+- when: 2022-12-01T23:12:38Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: perf
-- message: Add composite index on users.email behind feature flag
-- checksum: eaa3175a0d5eff936d9a7aa0192e84bd474120fb6c61c1c6a8a1025a32e06087
+- kind: fix
+- message: Fix prisma client singleton hot-reload leak
+- checksum: 14af51edd928f10a972434cfdb16a13c107695d5ba074a9827d9beb29ee30fa3
