@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3597
-- when: 2022-12-01T13:15:20Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 3598
+- when: 2022-12-01T14:00:47Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
 - kind: chore
-- message: Pin pnpm workspace package versions behind feature flag
-- checksum: d64e2d10ad9953ba6a0b62ee35d445dc21eb142783f1000b13881d5087feee3f
+- message: chore: Pin pnpm workspace package versions with better error codes
+- checksum: c2004110812036e446bde50d85786d7958583eb6d9b2a49e0e95c005dd9bcfda
