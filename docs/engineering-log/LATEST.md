@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3598
-- when: 2022-12-01T14:00:47Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 3599
+- when: 2022-12-01T14:41:25Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Pin pnpm workspace package versions with better error codes
-- checksum: c2004110812036e446bde50d85786d7958583eb6d9b2a49e0e95c005dd9bcfda
+- kind: feat
+- message: Add structured logging with request ids after incident review
+- checksum: cad4373151295e73e54d1e1989ce72b8e6646b2a0ce1da91e0290c76a1081ad1
