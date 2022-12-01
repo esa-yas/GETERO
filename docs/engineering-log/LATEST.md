@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3599
-- when: 2022-12-01T14:41:25Z
+- commit_index: 3600
+- when: 2022-12-01T14:58:00Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: feat
-- message: Add structured logging with request ids after incident review
-- checksum: cad4373151295e73e54d1e1989ce72b8e6646b2a0ce1da91e0290c76a1081ad1
+- kind: refactor
+- message: refactor: Refactor tenant middleware shared helper (#4600)
+- checksum: 541ceffde3f6db6418c25501415b2e540589957aac863c0c37006f8e2dc35171
