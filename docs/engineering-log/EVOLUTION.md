@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3603 / 37897
+Progress: 3604 / 37897
 
-- `2022-11-30T14:44:00Z` — **Grace Osei**: feat: Add login page and auth form validation with better error codes
 - `2022-11-30T15:15:00Z` — **Priya Nair**: Add RBAC deny-path coverage
 - `2022-11-30T16:08:56Z` — **Priya Nair**: Add unit tests for password hashing helpers
 - `2022-11-30T16:10:20Z` — **Diego Alvarez**: Harden password policy validation in API gateway
@@ -44,3 +43,4 @@ Progress: 3603 / 37897
 - `2022-12-01T15:01:49Z` — **Hannah Lind**: security: Harden password policy validation
 - `2022-12-01T15:05:38Z` — **Elena Rossi**: security: Enforce helmet security headers on API after incident review
 - `2022-12-01T15:49:50Z` — **Jonah Blake**: Add monorepo workspace bootstrap
+- `2022-12-01T16:33:10Z` — **Amira Hassan**: Fix department soft-delete filtering

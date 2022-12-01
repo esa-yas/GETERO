@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3603
-- when: 2022-12-01T15:49:50Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 3604
+- when: 2022-12-01T16:33:10Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: feat
-- message: Add monorepo workspace bootstrap
-- checksum: 09e5dad1fc71643ffac6cc1db11b86a1600694592495af96f78ba1d44ac0a29e
+- kind: fix
+- message: Fix department soft-delete filtering
+- checksum: 90c46ca11dacc21701d276d0a01a657216d2ec6920a1410f11437b37cdb91396
