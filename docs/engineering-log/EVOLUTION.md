@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3614 / 37897
+Progress: 3615 / 37897
 
-- `2022-11-30T20:07:20Z` — **Kai Nakamura**: fix: Fix prisma client singleton hot-reload leak behind feature flag
 - `2022-11-30T20:35:38Z` — **Leo Petrov**: Add integration test for health endpoints
 - `2022-11-30T20:43:29Z` — **Leo Petrov**: fix: Fix organizationId null on first login for multi-tenant path
 - `2022-11-30T20:54:30Z` — **Sofia Park**: fix: Fix CORS credentials for local web origin
@@ -44,3 +43,4 @@ Progress: 3614 / 37897
 - `2022-12-01T19:18:21Z` — **Noah Okonkwo**: Cache permission sets in request context
 - `2022-12-01T19:34:36Z` — **Kai Nakamura**: test: Add auth login happy-path test
 - `2022-12-01T20:20:57Z` — **Noah Okonkwo**: fix: Fix CORS credentials for local web origin in API gateway
+- `2022-12-01T20:33:46Z` — **Grace Osei**: fix: Fix organizationId null on first login with better error codes
