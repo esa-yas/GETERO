@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3596 / 37897
+Progress: 3597 / 37897
 
-- `2022-11-30T12:19:56Z` — **Noah Okonkwo**: test: Add auth login happy-path test across packages
 - `2022-11-30T13:00:07Z` — **Theo Martin**: perf: Reduce N+1 on team member listing
 - `2022-11-30T13:06:57Z` — **Kai Nakamura**: feat: Add organization create/list API across packages
 - `2022-11-30T13:09:01Z` — **Kai Nakamura**: Upgrade TypeScript toolchain
@@ -44,3 +43,4 @@ Progress: 3596 / 37897
 - `2022-12-01T12:00:07Z` — **Riley Brooks**: Document multi-tenancy isolation rules behind feature flag
 - `2022-12-01T12:27:28Z` — **Elena Rossi**: fix: Fix password hash comparison timing leak path after incident review
 - `2022-12-01T12:28:44Z` — **Diego Alvarez**: fix: Fix session refresh race on concurrent tabs
+- `2022-12-01T13:15:20Z` — **Priya Nair**: Pin pnpm workspace package versions behind feature flag
