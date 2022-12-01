@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3604 / 37897
+Progress: 3605 / 37897
 
-- `2022-11-30T15:15:00Z` — **Priya Nair**: Add RBAC deny-path coverage
 - `2022-11-30T16:08:56Z` — **Priya Nair**: Add unit tests for password hashing helpers
 - `2022-11-30T16:10:20Z` — **Diego Alvarez**: Harden password policy validation in API gateway
 - `2022-11-30T16:36:23Z` — **Sofia Park**: chore: Adjust CI cache keys for node modules
@@ -44,3 +43,4 @@ Progress: 3604 / 37897
 - `2022-12-01T15:05:38Z` — **Elena Rossi**: security: Enforce helmet security headers on API after incident review
 - `2022-12-01T15:49:50Z` — **Jonah Blake**: Add monorepo workspace bootstrap
 - `2022-12-01T16:33:10Z` — **Amira Hassan**: Fix department soft-delete filtering
+- `2022-12-01T16:45:04Z` — **Riley Brooks**: fix: Fix prisma client singleton hot-reload leak
