@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3592 / 37897
+Progress: 3593 / 37897
 
-- `2022-11-30T10:32:25Z` — **Priya Nair**: test: Add RBAC deny-path coverage with better error codes
 - `2022-11-30T10:42:28Z` — **Sofia Park**: test: Add unit tests for password hashing helpers
 - `2022-11-30T11:16:14Z` — **Priya Nair**: perf: Add composite index on users.email with better error codes
 - `2022-11-30T12:09:26Z` — **Jonah Blake**: security: Enforce helmet security headers on API
@@ -44,3 +43,4 @@ Progress: 3592 / 37897
 - `2022-12-01T09:45:26Z` — **Amira Hassan**: security: Enforce helmet security headers on API for multi-tenant path
 - `2022-12-01T10:13:35Z` — **Grace Osei**: Add audit log table and write helper
 - `2022-12-01T11:37:01Z` — **Leo Petrov**: feat: Add department model and CRUD routes after incident review
+- `2022-12-01T11:44:17Z` — **Ava Chen**: docs: Document multi-tenancy isolation rules for multi-tenant path
