@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3583 / 37897
+Progress: 3584 / 37897
 
-- `2022-11-29T23:17:51Z` — **Hannah Lind**: Add initial Prisma schema for organizations after incident review
 - `2022-11-30T01:44:40Z` — **Kai Nakamura**: security: Add rate limiting to auth endpoints across packages
 - `2022-11-30T02:19:35Z` — **Noah Okonkwo**: feat: Add user authentication registration endpoint in API gateway
 - `2022-11-30T02:58:57Z` — **Hannah Lind**: fix: Fix organizationId null on first login after incident review
@@ -44,3 +43,4 @@ Progress: 3583 / 37897
 - `2022-12-01T01:32:39Z` — **Leo Petrov**: test: Add organization isolation query tests
 - `2022-12-01T02:53:15Z` — **Leo Petrov**: feat: Add organization create/list API with better error codes
 - `2022-12-01T04:00:27Z` — **Riley Brooks**: fix: Fix missing index on audit_logs.created_at with better error codes
+- `2022-12-01T04:58:35Z` — **Leo Petrov**: Add role and permission seed data in API gateway
