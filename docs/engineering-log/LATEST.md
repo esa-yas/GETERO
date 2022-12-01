@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3607
-- when: 2022-12-01T17:09:39Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 3608
+- when: 2022-12-01T17:13:35Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: feat
-- message: Add department model and CRUD routes
-- checksum: c5d6934109e7826f26300d48b91430d93eed889e1586fb9fb8fad14d4c2d7b21
+- kind: chore
+- message: Add prettier and editorconfig defaults with better error codes
+- checksum: 0c37af5695f47186ad9db36042e022c03f8338a5c72bbc1a9b39e6ded362bb3f
