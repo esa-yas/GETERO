@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3584
-- when: 2022-12-01T04:58:35Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 3585
+- when: 2022-12-01T07:32:26Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: feat
-- message: Add role and permission seed data in API gateway
-- checksum: 60911b1ea196c20edf5efd0af97d575459caed03bb33f03f5d45a794db12312a
+- kind: perf
+- message: perf: Add composite index on users.email for multi-tenant path
+- checksum: b54b0c1b1e894725dd9bc10f231c9e7167059159019636e4a2ff6615d714ec26
