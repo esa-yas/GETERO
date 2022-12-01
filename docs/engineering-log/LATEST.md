@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3613
-- when: 2022-12-01T19:34:36Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 3614
+- when: 2022-12-01T20:20:57Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add auth login happy-path test
-- checksum: b498b0ff4924539a45614930447710ee4842ce45c892cdc216ea8df4df6223e0
+- kind: fix
+- message: fix: Fix CORS credentials for local web origin in API gateway
+- checksum: 154fd17ca1aa445dfe20c15293402ef1fac85f7a0ad06c0e1dc67f2f3d08dbc6
