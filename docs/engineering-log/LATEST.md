@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3580
-- when: 2022-11-30T21:52:01Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 3581
+- when: 2022-12-01T01:32:39Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Upgrade TypeScript toolchain across packages
-- checksum: 1dc2af974c48219389a835c240e1c1fd28c8c78a73f7fd67e2b2346226249d44
+- kind: test
+- message: test: Add organization isolation query tests
+- checksum: 5fcea3e365c42d4c9dd2752619c0fde081bdefda254d4b99b9111b972aa798bf
