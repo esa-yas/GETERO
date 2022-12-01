@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3581 / 37897
+Progress: 3582 / 37897
 
-- `2022-11-29T20:39:29Z` — **Elena Rossi**: fix: Fix prisma client singleton hot-reload leak
 - `2022-11-29T21:31:49Z` — **Elena Rossi**: feat: Add Next.js app shell and routing for multi-tenant path
 - `2022-11-29T23:17:51Z` — **Hannah Lind**: Add initial Prisma schema for organizations after incident review
 - `2022-11-30T01:44:40Z` — **Kai Nakamura**: security: Add rate limiting to auth endpoints across packages
@@ -44,3 +43,4 @@ Progress: 3581 / 37897
 - `2022-11-30T21:41:22Z` — **Grace Osei**: Refactor tenant middleware shared helper (#4579)
 - `2022-11-30T21:52:01Z` — **Marcus Webb**: chore: Upgrade TypeScript toolchain across packages
 - `2022-12-01T01:32:39Z` — **Leo Petrov**: test: Add organization isolation query tests
+- `2022-12-01T02:53:15Z` — **Leo Petrov**: feat: Add organization create/list API with better error codes
