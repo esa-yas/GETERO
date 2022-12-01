@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3608
-- when: 2022-12-01T17:13:35Z
+- commit_index: 3609
+- when: 2022-12-01T17:59:15Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: chore
-- message: Add prettier and editorconfig defaults with better error codes
-- checksum: 0c37af5695f47186ad9db36042e022c03f8338a5c72bbc1a9b39e6ded362bb3f
+- kind: feat
+- message: feat: Add environment config validation with zod across packages
+- checksum: 960f995252f034ac3719ff9c82e3dc5ed9d070a2dc16e110da2b1528303ba950
