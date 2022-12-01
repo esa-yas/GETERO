@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3594 / 37897
+Progress: 3595 / 37897
 
-- `2022-11-30T11:16:14Z` — **Priya Nair**: perf: Add composite index on users.email with better error codes
 - `2022-11-30T12:09:26Z` — **Jonah Blake**: security: Enforce helmet security headers on API
 - `2022-11-30T12:19:56Z` — **Noah Okonkwo**: test: Add auth login happy-path test across packages
 - `2022-11-30T13:00:07Z` — **Theo Martin**: perf: Reduce N+1 on team member listing
@@ -44,3 +43,4 @@ Progress: 3594 / 37897
 - `2022-12-01T11:37:01Z` — **Leo Petrov**: feat: Add department model and CRUD routes after incident review
 - `2022-12-01T11:44:17Z` — **Ava Chen**: docs: Document multi-tenancy isolation rules for multi-tenant path
 - `2022-12-01T12:00:07Z` — **Riley Brooks**: Document multi-tenancy isolation rules behind feature flag
+- `2022-12-01T12:27:28Z` — **Elena Rossi**: fix: Fix password hash comparison timing leak path after incident review

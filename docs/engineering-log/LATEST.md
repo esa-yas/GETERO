@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3594
-- when: 2022-12-01T12:00:07Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 3595
+- when: 2022-12-01T12:27:28Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: docs
-- message: Document multi-tenancy isolation rules behind feature flag
-- checksum: a73654c9491a4c6a71081fdf76b89d3a167d3e57c8cb20fa10a42ea59112dcb0
+- kind: fix
+- message: fix: Fix password hash comparison timing leak path after incident review
+- checksum: 059c3598bb04bbad731d0a86519d4d882cf66cee7683ea05c624068f91d060b2
