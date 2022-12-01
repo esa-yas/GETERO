@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3612
-- when: 2022-12-01T19:18:21Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 3613
+- when: 2022-12-01T19:34:36Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: perf
-- message: Cache permission sets in request context
-- checksum: 9034608032481ca59c6fb5bdbf5e829e96de8ff062f5ed7689624868ed90c31e
+- kind: test
+- message: test: Add auth login happy-path test
+- checksum: b498b0ff4924539a45614930447710ee4842ce45c892cdc216ea8df4df6223e0
