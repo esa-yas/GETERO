@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3631
-- when: 2022-12-02T08:39:21Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 3632
+- when: 2022-12-02T08:54:12Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add health check endpoints for API behind feature flag
-- checksum: 59d3a10069b493278fcd0798d623e05bcbe1af29d69a903f61202c79ecbe2c7a
+- kind: perf
+- message: Cache permission sets in request context behind feature flag
+- checksum: 16a07977efa917ef2e7d3b6c060b1d008abe4e18866055f8396eaf9b5aba5f41
