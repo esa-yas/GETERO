@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3646
-- when: 2022-12-02T15:28:30Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 3647
+- when: 2022-12-02T16:02:25Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: docs
-- message: Add ADR for JWT session strategy
-- checksum: dc8f3928a6ee86e5038bf13c79fbebcff4676659eabfd196e2dd0de8183cd089
+- kind: perf
+- message: perf: Cache permission sets in request context
+- checksum: 25287bb7a996660ccfd62799cfa310201d0ab5c177a233ba80a2347548d6819b
