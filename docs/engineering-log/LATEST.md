@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3639
-- when: 2022-12-02T11:56:43Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 3640
+- when: 2022-12-02T12:18:59Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add team membership association table after incident review
-- checksum: 8a6de46b582dc674928748c43b36cb2a6c18be4a71575e686db50911ee56c308
+- message: feat: Add refresh token rotation scaffold
+- checksum: 7b7127726d089e7c31423e5ec8a96cd2ff79e5b5acd2478be7324f691c4e6bc0
