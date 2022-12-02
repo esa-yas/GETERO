@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3633 / 37897
+Progress: 3634 / 37897
 
-- `2022-12-01T12:00:07Z` — **Riley Brooks**: Document multi-tenancy isolation rules behind feature flag
 - `2022-12-01T12:27:28Z` — **Elena Rossi**: fix: Fix password hash comparison timing leak path after incident review
 - `2022-12-01T12:28:44Z` — **Diego Alvarez**: fix: Fix session refresh race on concurrent tabs
 - `2022-12-01T13:15:20Z` — **Priya Nair**: Pin pnpm workspace package versions behind feature flag
@@ -44,3 +43,4 @@ Progress: 3633 / 37897
 - `2022-12-02T08:39:21Z` — **Marcus Webb**: feat: Add health check endpoints for API behind feature flag
 - `2022-12-02T08:54:12Z` — **Amira Hassan**: Cache permission sets in request context behind feature flag
 - `2022-12-02T09:43:13Z` — **Diego Alvarez**: feat: Add PostgreSQL docker compose service
+- `2022-12-02T09:50:56Z` — **Noah Okonkwo**: Add PostgreSQL docker compose service for multi-tenant path

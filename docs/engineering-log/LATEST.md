@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3633
-- when: 2022-12-02T09:43:13Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 3634
+- when: 2022-12-02T09:50:56Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add PostgreSQL docker compose service
-- checksum: 26b78833146a3e096040e4d2e0380515bd63ae81eb9c5d1245f0dd2b57a8bedc
+- message: Add PostgreSQL docker compose service for multi-tenant path
+- checksum: 34b6402c9a93d3c1b16bcbcceef793175acdbda175db8b58a87357d05e3fcf60
