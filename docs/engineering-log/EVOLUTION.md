@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3651 / 37897
+Progress: 3652 / 37897
 
-- `2022-12-01T19:18:21Z` — **Noah Okonkwo**: Cache permission sets in request context
 - `2022-12-01T19:34:36Z` — **Kai Nakamura**: test: Add auth login happy-path test
 - `2022-12-01T20:20:57Z` — **Noah Okonkwo**: fix: Fix CORS credentials for local web origin in API gateway
 - `2022-12-01T20:33:46Z` — **Grace Osei**: fix: Fix organizationId null on first login with better error codes
@@ -44,3 +43,4 @@ Progress: 3651 / 37897
 - `2022-12-02T17:31:45Z` — **Noah Okonkwo**: Add unit tests for password hashing helpers for multi-tenant path
 - `2022-12-02T17:35:06Z` — **Noah Okonkwo**: feat: Add RBAC middleware for protected routes behind feature flag
 - `2022-12-02T17:58:52Z` — **Priya Nair**: Fix JWT expiry skew between api nodes
+- `2022-12-02T18:56:40Z` — **Hannah Lind**: Add PostgreSQL docker compose service across packages
