@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3658
-- when: 2022-12-02T22:27:33Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 3659
+- when: 2022-12-02T23:17:34Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: test
-- message: Add RBAC deny-path coverage in API gateway
-- checksum: 3c66e9bbe1debbaef373772b06c8f60d3b4a0555ba5766056970f0f6c549532c
+- kind: feat
+- message: feat: Add PostgreSQL docker compose service
+- checksum: 1d4c2f559f3ef6bc7d71aecd58d2e5878171fbe40519e73b5dcc786b5d46487a
