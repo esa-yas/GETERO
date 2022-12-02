@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3626
-- when: 2022-12-02T07:37:07Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 3627
+- when: 2022-12-02T07:56:50Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add PostgreSQL docker compose service in API gateway
-- checksum: 97d042a306f7e1d3e6890d810e653066f5a1dfbabbdda25fefbcaf16d19c35fb
+- kind: docs
+- message: Update contributing guidelines for API modules
+- checksum: 9641a3ec9968afd18b3839a74f1c8ccef943427a6ac2e851325f276d52c8309c
