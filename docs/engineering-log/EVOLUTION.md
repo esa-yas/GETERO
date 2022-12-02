@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3653 / 37897
+Progress: 3654 / 37897
 
-- `2022-12-01T20:20:57Z` — **Noah Okonkwo**: fix: Fix CORS credentials for local web origin in API gateway
 - `2022-12-01T20:33:46Z` — **Grace Osei**: fix: Fix organizationId null on first login with better error codes
 - `2022-12-01T22:19:20Z` — **Theo Martin**: Add composite index on users.email behind feature flag
 - `2022-12-01T23:12:38Z` — **Ava Chen**: Fix prisma client singleton hot-reload leak
@@ -44,3 +43,4 @@ Progress: 3653 / 37897
 - `2022-12-02T17:58:52Z` — **Priya Nair**: Fix JWT expiry skew between api nodes
 - `2022-12-02T18:56:40Z` — **Hannah Lind**: Add PostgreSQL docker compose service across packages
 - `2022-12-02T19:39:25Z` — **Marcus Webb**: Add auth login happy-path test
+- `2022-12-02T20:03:28Z` — **Riley Brooks**: Reduce N+1 on team member listing in API gateway

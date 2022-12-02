@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3653
-- when: 2022-12-02T19:39:25Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 3654
+- when: 2022-12-02T20:03:28Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: test
-- message: Add auth login happy-path test
-- checksum: 650059271a91de74d97173f111a59820fd7e37460a30a8f8abcda1a14d8eb509
+- kind: perf
+- message: Reduce N+1 on team member listing in API gateway
+- checksum: 6c89e6039da5f696aa7e5d6cd6eb34a85604560069b25aadd6c92a4bc0494d04
