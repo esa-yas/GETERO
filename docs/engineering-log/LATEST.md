@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3622
-- when: 2022-12-02T05:23:58Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 3623
+- when: 2022-12-02T05:55:44Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix CORS credentials for local web origin after incident review
-- checksum: 3306ab9a530af9533b81a704b77b43c4f0ed884ca2baa0faf9fd8fce10d57e81
+- kind: test
+- message: test: Add organization isolation query tests
+- checksum: 5fc2839c0622a92d29a897f411687dd813ba12f1ac97ba98bbab7f39ae933460
