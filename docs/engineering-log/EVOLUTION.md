@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3655 / 37897
+Progress: 3656 / 37897
 
-- `2022-12-01T22:19:20Z` — **Theo Martin**: Add composite index on users.email behind feature flag
 - `2022-12-01T23:12:38Z` — **Ava Chen**: Fix prisma client singleton hot-reload leak
 - `2022-12-01T23:16:39Z` — **Kai Nakamura**: Add team membership association table
 - `2022-12-02T01:11:36Z` — **Kai Nakamura**: Add login page and auth form validation
@@ -44,3 +43,4 @@ Progress: 3655 / 37897
 - `2022-12-02T19:39:25Z` — **Marcus Webb**: Add auth login happy-path test
 - `2022-12-02T20:03:28Z` — **Riley Brooks**: Reduce N+1 on team member listing in API gateway
 - `2022-12-02T20:37:33Z` — **Riley Brooks**: feat: Add role and permission seed data
+- `2022-12-02T20:58:02Z` — **Marcus Webb**: Fix unique email constraint across tenants in API gateway
