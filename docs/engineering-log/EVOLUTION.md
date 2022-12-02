@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3621 / 37897
+Progress: 3622 / 37897
 
-- `2022-12-01T02:53:15Z` — **Leo Petrov**: feat: Add organization create/list API with better error codes
 - `2022-12-01T04:00:27Z` — **Riley Brooks**: fix: Fix missing index on audit_logs.created_at with better error codes
 - `2022-12-01T04:58:35Z` — **Leo Petrov**: Add role and permission seed data in API gateway
 - `2022-12-01T07:32:26Z` — **Theo Martin**: perf: Add composite index on users.email for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 3621 / 37897
 - `2022-12-02T01:11:36Z` — **Kai Nakamura**: Add login page and auth form validation
 - `2022-12-02T02:08:33Z` — **Ava Chen**: perf: Cache permission sets in request context in API gateway
 - `2022-12-02T04:25:10Z` — **Marcus Webb**: perf: Cache permission sets in request context
+- `2022-12-02T05:23:58Z` — **Jonah Blake**: fix: Fix CORS credentials for local web origin after incident review

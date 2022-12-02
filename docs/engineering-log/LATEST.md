@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3621
-- when: 2022-12-02T04:25:10Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 3622
+- when: 2022-12-02T05:23:58Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Cache permission sets in request context
-- checksum: 666f46a609183106a837d9c4b1b25e42f14398504cd0e0724962b4ed57cf97f3
+- kind: fix
+- message: fix: Fix CORS credentials for local web origin after incident review
+- checksum: 3306ab9a530af9533b81a704b77b43c4f0ed884ca2baa0faf9fd8fce10d57e81
