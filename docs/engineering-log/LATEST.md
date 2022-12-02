@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3638
-- when: 2022-12-02T11:25:09Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 3639
+- when: 2022-12-02T11:56:43Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor auth service into modular handlers (#4638)
-- checksum: a11ba96a5d9839906c1bf32eba255d7e0241df4268db0363bab0480c7013b047
+- kind: feat
+- message: feat: Add team membership association table after incident review
+- checksum: 8a6de46b582dc674928748c43b36cb2a6c18be4a71575e686db50911ee56c308
