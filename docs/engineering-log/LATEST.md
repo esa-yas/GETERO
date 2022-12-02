@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3637
-- when: 2022-12-02T11:17:58Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 3638
+- when: 2022-12-02T11:25:09Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: feat
-- message: Add department model and CRUD routes
-- checksum: d00ae615820a4796fb6122b0c4cf48b8fbeb294b70b1e13f19020251b0de2ecc
+- kind: refactor
+- message: Refactor auth service into modular handlers (#4638)
+- checksum: a11ba96a5d9839906c1bf32eba255d7e0241df4268db0363bab0480c7013b047

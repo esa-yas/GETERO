@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3637 / 37897
+Progress: 3638 / 37897
 
-- `2022-12-01T14:00:47Z` — **Marcus Webb**: chore: Pin pnpm workspace package versions with better error codes
 - `2022-12-01T14:41:25Z` — **Elena Rossi**: Add structured logging with request ids after incident review
 - `2022-12-01T14:58:00Z` — **Elena Rossi**: refactor: Refactor tenant middleware shared helper (#4600)
 - `2022-12-01T15:01:49Z` — **Hannah Lind**: security: Harden password policy validation
@@ -44,3 +43,4 @@ Progress: 3637 / 37897
 - `2022-12-02T09:55:48Z` — **Marcus Webb**: Fix department soft-delete filtering for multi-tenant path
 - `2022-12-02T10:34:47Z` — **Marcus Webb**: Fix password hash comparison timing leak path (#4636)
 - `2022-12-02T11:17:58Z` — **Grace Osei**: Add department model and CRUD routes
+- `2022-12-02T11:25:09Z` — **Hannah Lind**: Refactor auth service into modular handlers (#4638)
