@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3625 / 37897
+Progress: 3626 / 37897
 
-- `2022-12-01T07:45:34Z` — **Riley Brooks**: fix: Fix unique email constraint across tenants behind feature flag
 - `2022-12-01T08:08:35Z` — **Sofia Park**: feat: Add OpenAPI swagger plugin registration
 - `2022-12-01T08:22:37Z` — **Grace Osei**: Cache permission sets in request context after incident review
 - `2022-12-01T08:37:24Z` — **Grace Osei**: Add organization isolation query tests behind feature flag
@@ -44,3 +43,4 @@ Progress: 3625 / 37897
 - `2022-12-02T05:55:44Z` — **Leo Petrov**: test: Add organization isolation query tests
 - `2022-12-02T06:53:48Z` — **Leo Petrov**: fix: Fix unique email constraint across tenants
 - `2022-12-02T07:18:50Z` — **Leo Petrov**: chore: Adjust CI cache keys for node modules in API gateway
+- `2022-12-02T07:37:07Z` — **Diego Alvarez**: feat: Add PostgreSQL docker compose service in API gateway
