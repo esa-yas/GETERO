@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3649
-- when: 2022-12-02T17:31:45Z
+- commit_index: 3650
+- when: 2022-12-02T17:35:06Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: test
-- message: Add unit tests for password hashing helpers for multi-tenant path
-- checksum: 2a2a8b73bea9db68b4641c20ee463eb3b49d3104b843f63f21e39ec152c1ed35
+- kind: feat
+- message: feat: Add RBAC middleware for protected routes behind feature flag
+- checksum: 6b4a30c0924269acb593c72c0e521bd2544099c4755cf81ae83b9ddf4f863870
