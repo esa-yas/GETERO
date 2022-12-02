@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3619
-- when: 2022-12-02T01:11:36Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 3620
+- when: 2022-12-02T02:08:33Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: feat
-- message: Add login page and auth form validation
-- checksum: b704d9f2af91501d3d306f98090388e4c136bdd6a480af948b1d0c26ac303740
+- kind: perf
+- message: perf: Cache permission sets in request context in API gateway
+- checksum: befb08a66f8d68305f1de496f8f4bfa61b4340363cc316678b9ecf977c461a81

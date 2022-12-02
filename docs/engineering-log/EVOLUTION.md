@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3619 / 37897
+Progress: 3620 / 37897
 
-- `2022-11-30T21:52:01Z` — **Marcus Webb**: chore: Upgrade TypeScript toolchain across packages
 - `2022-12-01T01:32:39Z` — **Leo Petrov**: test: Add organization isolation query tests
 - `2022-12-01T02:53:15Z` — **Leo Petrov**: feat: Add organization create/list API with better error codes
 - `2022-12-01T04:00:27Z` — **Riley Brooks**: fix: Fix missing index on audit_logs.created_at with better error codes
@@ -44,3 +43,4 @@ Progress: 3619 / 37897
 - `2022-12-01T23:12:38Z` — **Ava Chen**: Fix prisma client singleton hot-reload leak
 - `2022-12-01T23:16:39Z` — **Kai Nakamura**: Add team membership association table
 - `2022-12-02T01:11:36Z` — **Kai Nakamura**: Add login page and auth form validation
+- `2022-12-02T02:08:33Z` — **Ava Chen**: perf: Cache permission sets in request context in API gateway
