@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3623
-- when: 2022-12-02T05:55:44Z
+- commit_index: 3624
+- when: 2022-12-02T06:53:48Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add organization isolation query tests
-- checksum: 5fc2839c0622a92d29a897f411687dd813ba12f1ac97ba98bbab7f39ae933460
+- kind: fix
+- message: fix: Fix unique email constraint across tenants
+- checksum: 95c10aa4a1f83feab370cc9be7250ff7ed80b9669de8b7b0ad4884d21eb6e098
