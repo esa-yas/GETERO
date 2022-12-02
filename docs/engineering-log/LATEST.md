@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3624
-- when: 2022-12-02T06:53:48Z
+- commit_index: 3625
+- when: 2022-12-02T07:18:50Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix unique email constraint across tenants
-- checksum: 95c10aa4a1f83feab370cc9be7250ff7ed80b9669de8b7b0ad4884d21eb6e098
+- kind: chore
+- message: chore: Adjust CI cache keys for node modules in API gateway
+- checksum: 1cdfcf32f110ca8f6e4fcd495d067a876774aada2e9fda3e97b52e62af73a403
