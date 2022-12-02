@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3643
-- when: 2022-12-02T12:38:04Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 3644
+- when: 2022-12-02T14:24:48Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor tenant middleware shared helper
-- checksum: 79a5b7982e597978feacaa4e4ccded57761c1d312098a751ceedaa58d0e12f9e
+- kind: chore
+- message: Sync .env.example with new auth vars for multi-tenant path
+- checksum: ed0d14c0a4bf5cdfc601ceb863229634cc853750c5f70ceef809fecb8d1ee178

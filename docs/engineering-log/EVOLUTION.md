@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3643 / 37897
+Progress: 3644 / 37897
 
-- `2022-12-01T16:33:10Z` — **Amira Hassan**: Fix department soft-delete filtering
 - `2022-12-01T16:45:04Z` — **Riley Brooks**: fix: Fix prisma client singleton hot-reload leak
 - `2022-12-01T16:50:34Z` — **Riley Brooks**: Add auth login happy-path test after incident review
 - `2022-12-01T17:09:39Z` — **Ava Chen**: Add department model and CRUD routes
@@ -44,3 +43,4 @@ Progress: 3643 / 37897
 - `2022-12-02T12:19:07Z` — **Diego Alvarez**: Fix organizationId null on first login across packages
 - `2022-12-02T12:25:21Z` — **Grace Osei**: Add RBAC deny-path coverage (#4642)
 - `2022-12-02T12:38:04Z` — **Noah Okonkwo**: refactor: Refactor tenant middleware shared helper
+- `2022-12-02T14:24:48Z` — **Riley Brooks**: Sync .env.example with new auth vars for multi-tenant path
