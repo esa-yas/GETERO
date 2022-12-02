@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3632
-- when: 2022-12-02T08:54:12Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 3633
+- when: 2022-12-02T09:43:13Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: perf
-- message: Cache permission sets in request context behind feature flag
-- checksum: 16a07977efa917ef2e7d3b6c060b1d008abe4e18866055f8396eaf9b5aba5f41
+- kind: feat
+- message: feat: Add PostgreSQL docker compose service
+- checksum: 26b78833146a3e096040e4d2e0380515bd63ae81eb9c5d1245f0dd2b57a8bedc
