@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3656 / 37897
+Progress: 3657 / 37897
 
-- `2022-12-01T23:12:38Z` — **Ava Chen**: Fix prisma client singleton hot-reload leak
 - `2022-12-01T23:16:39Z` — **Kai Nakamura**: Add team membership association table
 - `2022-12-02T01:11:36Z` — **Kai Nakamura**: Add login page and auth form validation
 - `2022-12-02T02:08:33Z` — **Ava Chen**: perf: Cache permission sets in request context in API gateway
@@ -44,3 +43,4 @@ Progress: 3656 / 37897
 - `2022-12-02T20:03:28Z` — **Riley Brooks**: Reduce N+1 on team member listing in API gateway
 - `2022-12-02T20:37:33Z` — **Riley Brooks**: feat: Add role and permission seed data
 - `2022-12-02T20:58:02Z` — **Marcus Webb**: Fix unique email constraint across tenants in API gateway
+- `2022-12-02T22:09:43Z` — **Leo Petrov**: Refactor error response envelope format
