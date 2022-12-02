@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3635 / 37897
+Progress: 3636 / 37897
 
-- `2022-12-01T12:28:44Z` — **Diego Alvarez**: fix: Fix session refresh race on concurrent tabs
 - `2022-12-01T13:15:20Z` — **Priya Nair**: Pin pnpm workspace package versions behind feature flag
 - `2022-12-01T14:00:47Z` — **Marcus Webb**: chore: Pin pnpm workspace package versions with better error codes
 - `2022-12-01T14:41:25Z` — **Elena Rossi**: Add structured logging with request ids after incident review
@@ -44,3 +43,4 @@ Progress: 3635 / 37897
 - `2022-12-02T09:43:13Z` — **Diego Alvarez**: feat: Add PostgreSQL docker compose service
 - `2022-12-02T09:50:56Z` — **Noah Okonkwo**: Add PostgreSQL docker compose service for multi-tenant path
 - `2022-12-02T09:55:48Z` — **Marcus Webb**: Fix department soft-delete filtering for multi-tenant path
+- `2022-12-02T10:34:47Z` — **Marcus Webb**: Fix password hash comparison timing leak path (#4636)
