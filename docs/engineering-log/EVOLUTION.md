@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3666 / 37897
+Progress: 3667 / 37897
 
-- `2022-12-02T07:56:50Z` — **Hannah Lind**: Update contributing guidelines for API modules
 - `2022-12-02T08:01:35Z` — **Riley Brooks**: Add structured logging with request ids
 - `2022-12-02T08:33:50Z` — **Elena Rossi**: Add unit tests for password hashing helpers (#4629)
 - `2022-12-02T08:36:39Z` — **Marcus Webb**: feat: Add organization create/list API for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 3666 / 37897
 - `2022-12-03T14:01:18Z` — **Amira Hassan**: security: Add rate limiting to auth endpoints
 - `2022-12-03T14:49:30Z` — **Marcus Webb**: feat: Add organization create/list API
 - `2022-12-03T18:10:52Z` — **Elena Rossi**: Add prettier and editorconfig defaults behind feature flag
+- `2022-12-03T18:33:36Z` — **Riley Brooks**: feat: Add RBAC middleware for protected routes

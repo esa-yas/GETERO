@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3666
-- when: 2022-12-03T18:10:52Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 3667
+- when: 2022-12-03T18:33:36Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: chore
-- message: Add prettier and editorconfig defaults behind feature flag
-- checksum: 315efba90a8e6fc4fee3b349a6b846879b8c25317cbac7d3048e7e5d22b6fed9
+- kind: feat
+- message: feat: Add RBAC middleware for protected routes
+- checksum: d97ee191167401eace3cd3400bd2bb05fd55549527dee1f7968bbe7f82951b96
