@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3660 / 37897
+Progress: 3661 / 37897
 
-- `2022-12-02T04:25:10Z` — **Marcus Webb**: perf: Cache permission sets in request context
 - `2022-12-02T05:23:58Z` — **Jonah Blake**: fix: Fix CORS credentials for local web origin after incident review
 - `2022-12-02T05:55:44Z` — **Leo Petrov**: test: Add organization isolation query tests
 - `2022-12-02T06:53:48Z` — **Leo Petrov**: fix: Fix unique email constraint across tenants
@@ -44,3 +43,4 @@ Progress: 3660 / 37897
 - `2022-12-02T22:27:33Z` — **Elena Rossi**: Add RBAC deny-path coverage in API gateway
 - `2022-12-02T23:17:34Z` — **Priya Nair**: feat: Add PostgreSQL docker compose service
 - `2022-12-03T05:14:08Z` — **Kai Nakamura**: fix: Fix organizationId null on first login after incident review
+- `2022-12-03T09:43:04Z` — **Diego Alvarez**: docs: Add ADR for JWT session strategy behind feature flag

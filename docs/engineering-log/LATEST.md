@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3660
-- when: 2022-12-03T05:14:08Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 3661
+- when: 2022-12-03T09:43:04Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix organizationId null on first login after incident review
-- checksum: 30a432bc8ed1fb827072ee744c2c6c07c6a9e4c68e69752d4202ad1a9e574e20
+- kind: docs
+- message: docs: Add ADR for JWT session strategy behind feature flag
+- checksum: 23f35e745c0ae739e6b57d0fd34d7aea6a5582a37952b4f02e7ddfb8658a9a73
