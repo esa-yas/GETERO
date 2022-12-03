@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3670 / 37897
+Progress: 3671 / 37897
 
-- `2022-12-02T08:39:21Z` — **Marcus Webb**: feat: Add health check endpoints for API behind feature flag
 - `2022-12-02T08:54:12Z` — **Amira Hassan**: Cache permission sets in request context behind feature flag
 - `2022-12-02T09:43:13Z` — **Diego Alvarez**: feat: Add PostgreSQL docker compose service
 - `2022-12-02T09:50:56Z` — **Noah Okonkwo**: Add PostgreSQL docker compose service for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 3670 / 37897
 - `2022-12-03T19:09:17Z` — **Hannah Lind**: feat: Add activity tracking event emitter
 - `2022-12-03T20:00:31Z` — **Kai Nakamura**: Fix invite token expiry timezone bug across packages
 - `2022-12-03T20:23:36Z` — **Hannah Lind**: Add team membership association table with better error codes
+- `2022-12-03T22:48:16Z` — **Theo Martin**: feat: Add Next.js app shell and routing across packages

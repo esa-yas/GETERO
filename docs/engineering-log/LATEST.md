@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3670
-- when: 2022-12-03T20:23:36Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 3671
+- when: 2022-12-03T22:48:16Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
 - kind: feat
-- message: Add team membership association table with better error codes
-- checksum: 918dbba65f26dc0daa77fb660015d230f64449f834113510a1e45a2e944cf521
+- message: feat: Add Next.js app shell and routing across packages
+- checksum: 24753378e80bc2f686a1b0b181057aab5c96c18a7616324e86ef25e34efc9d78
