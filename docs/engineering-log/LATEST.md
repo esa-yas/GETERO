@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3664
-- when: 2022-12-03T14:01:18Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 3665
+- when: 2022-12-03T14:49:30Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: security
-- message: security: Add rate limiting to auth endpoints
-- checksum: 5a41867432d28d850ba96525086e8b48da45ec243d6c208b788add7c83c653ee
+- kind: feat
+- message: feat: Add organization create/list API
+- checksum: 423853709c31c05490d6c076af84405e84b78dbba2c42b8c562d9ea499f7c0a8
