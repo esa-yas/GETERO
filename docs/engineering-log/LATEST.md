@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3661
-- when: 2022-12-03T09:43:04Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 3662
+- when: 2022-12-03T11:25:10Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
 - kind: docs
-- message: docs: Add ADR for JWT session strategy behind feature flag
-- checksum: 23f35e745c0ae739e6b57d0fd34d7aea6a5582a37952b4f02e7ddfb8658a9a73
+- message: Add ADR for JWT session strategy
+- checksum: f7007e4c2a5ea3893474955427ee8f7c8ad341568eb5b85c8286f89ab4e80564
