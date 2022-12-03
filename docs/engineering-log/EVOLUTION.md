@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3663 / 37897
+Progress: 3664 / 37897
 
-- `2022-12-02T06:53:48Z` — **Leo Petrov**: fix: Fix unique email constraint across tenants
 - `2022-12-02T07:18:50Z` — **Leo Petrov**: chore: Adjust CI cache keys for node modules in API gateway
 - `2022-12-02T07:37:07Z` — **Diego Alvarez**: feat: Add PostgreSQL docker compose service in API gateway
 - `2022-12-02T07:56:50Z` — **Hannah Lind**: Update contributing guidelines for API modules
@@ -44,3 +43,4 @@ Progress: 3663 / 37897
 - `2022-12-03T09:43:04Z` — **Diego Alvarez**: docs: Add ADR for JWT session strategy behind feature flag
 - `2022-12-03T11:25:10Z` — **Riley Brooks**: Add ADR for JWT session strategy
 - `2022-12-03T12:25:48Z` — **Marcus Webb**: docs: Document architecture decision for monorepo
+- `2022-12-03T14:01:18Z` — **Amira Hassan**: security: Add rate limiting to auth endpoints

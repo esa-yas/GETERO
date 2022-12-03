@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3663
-- when: 2022-12-03T12:25:48Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 3664
+- when: 2022-12-03T14:01:18Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Document architecture decision for monorepo
-- checksum: ed104e7b6bbc1aa212f88a50a5849beac7bfa80fcaa7e4422ae70d824298f7f1
+- kind: security
+- message: security: Add rate limiting to auth endpoints
+- checksum: 5a41867432d28d850ba96525086e8b48da45ec243d6c208b788add7c83c653ee
