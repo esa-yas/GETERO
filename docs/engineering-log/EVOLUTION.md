@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3678 / 37897
+Progress: 3679 / 37897
 
-- `2022-12-02T11:56:43Z` — **Kai Nakamura**: feat: Add team membership association table after incident review
 - `2022-12-02T12:18:59Z` — **Grace Osei**: feat: Add refresh token rotation scaffold
 - `2022-12-02T12:19:07Z` — **Diego Alvarez**: Fix organizationId null on first login across packages
 - `2022-12-02T12:25:21Z` — **Grace Osei**: Add RBAC deny-path coverage (#4642)
@@ -44,3 +43,4 @@ Progress: 3678 / 37897
 - `2022-12-04T13:13:47Z` — **Elena Rossi**: feat: Add team membership association table
 - `2022-12-04T16:01:40Z` — **Grace Osei**: Add prettier and editorconfig defaults
 - `2022-12-04T17:29:46Z` — **Hannah Lind**: fix: Fix JWT expiry skew between api nodes behind feature flag
+- `2022-12-04T17:51:31Z` — **Hannah Lind**: perf: Cache permission sets in request context

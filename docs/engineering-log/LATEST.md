@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3678
-- when: 2022-12-04T17:29:46Z
+- commit_index: 3679
+- when: 2022-12-04T17:51:31Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix JWT expiry skew between api nodes behind feature flag
-- checksum: b1132389f7bfc0440f34ba7288e4cb8c6fb7c6d979e6b2e2e28a0efaf87034a6
+- kind: perf
+- message: perf: Cache permission sets in request context
+- checksum: 1f6c2d1742bf0f225b3ecd4170151b605db3249e5287e79ae7d28300ba80edda
