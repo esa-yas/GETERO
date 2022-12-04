@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3676
-- when: 2022-12-04T13:13:47Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 3677
+- when: 2022-12-04T16:01:40Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add team membership association table
-- checksum: 2b04a71b940f2e70d3ddd879d842a0b6f416c8067c47ac3cc97232c0f320e1cd
+- kind: chore
+- message: Add prettier and editorconfig defaults
+- checksum: e3aaa80e945f6853b9919bb016de74a90e90976080eca53949d618a4338ef0eb
