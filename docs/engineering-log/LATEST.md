@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3672
-- when: 2022-12-04T00:33:08Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 3673
+- when: 2022-12-04T02:46:48Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: docs
-- message: Document multi-tenancy isolation rules
-- checksum: e966498711b57d9c69e194882b718a21161d45d83f04ea3c599790f58fc213ff
+- kind: test
+- message: Add organization isolation query tests for multi-tenant path
+- checksum: 95de1e54a8a39a66d8a61b0bfae4b9fb4c776f988fb010e7b89dbeb09936e805
