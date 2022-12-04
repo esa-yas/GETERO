@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3679
-- when: 2022-12-04T17:51:31Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 3680
+- when: 2022-12-04T19:05:06Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Cache permission sets in request context
-- checksum: 1f6c2d1742bf0f225b3ecd4170151b605db3249e5287e79ae7d28300ba80edda
+- kind: fix
+- message: Fix prisma client singleton hot-reload leak after incident review
+- checksum: 59d70e99b1fa6106d14842e75980bb92bf9e29ef65b3b7fb90833f928e14805b
