@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3675
-- when: 2022-12-04T11:50:24Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 3676
+- when: 2022-12-04T13:13:47Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Extract pagination utility for list endpoints
-- checksum: 3ea7e673e52df301e4d72859f5e30df123e044a88f4c3191c1d6aa4a40972fdf
+- kind: feat
+- message: feat: Add team membership association table
+- checksum: 2b04a71b940f2e70d3ddd879d842a0b6f416c8067c47ac3cc97232c0f320e1cd
