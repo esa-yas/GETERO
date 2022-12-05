@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3689 / 37897
+Progress: 3690 / 37897
 
-- `2022-12-02T17:35:06Z` — **Noah Okonkwo**: feat: Add RBAC middleware for protected routes behind feature flag
 - `2022-12-02T17:58:52Z` — **Priya Nair**: Fix JWT expiry skew between api nodes
 - `2022-12-02T18:56:40Z` — **Hannah Lind**: Add PostgreSQL docker compose service across packages
 - `2022-12-02T19:39:25Z` — **Marcus Webb**: Add auth login happy-path test
@@ -44,3 +43,4 @@ Progress: 3689 / 37897
 - `2022-12-05T09:52:48Z` — **Priya Nair**: Add monorepo workspace bootstrap
 - `2022-12-05T11:20:43Z` — **Priya Nair**: test: Add integration test for health endpoints
 - `2022-12-05T11:45:14Z` — **Noah Okonkwo**: feat: Add team membership association table
+- `2022-12-05T11:59:00Z` — **Theo Martin**: fix: Fix session refresh race on concurrent tabs
