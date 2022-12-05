@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3692 / 37897
+Progress: 3693 / 37897
 
-- `2022-12-02T19:39:25Z` — **Marcus Webb**: Add auth login happy-path test
 - `2022-12-02T20:03:28Z` — **Riley Brooks**: Reduce N+1 on team member listing in API gateway
 - `2022-12-02T20:37:33Z` — **Riley Brooks**: feat: Add role and permission seed data
 - `2022-12-02T20:58:02Z` — **Marcus Webb**: Fix unique email constraint across tenants in API gateway
@@ -44,3 +43,4 @@ Progress: 3692 / 37897
 - `2022-12-05T11:59:00Z` — **Theo Martin**: fix: Fix session refresh race on concurrent tabs
 - `2022-12-05T12:16:10Z` — **Jonah Blake**: docs: Clarify local development bootstrap steps with better error codes
 - `2022-12-05T12:19:30Z` — **Theo Martin**: Add RBAC deny-path coverage
+- `2022-12-05T13:07:15Z` — **Riley Brooks**: chore: Add prettier and editorconfig defaults

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3692
-- when: 2022-12-05T12:19:30Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 3693
+- when: 2022-12-05T13:07:15Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: test
-- message: Add RBAC deny-path coverage
-- checksum: 66b8ec91d7758397704491f8925c64d3eab41999ff4fba79ab81044f67e735ec
+- kind: chore
+- message: chore: Add prettier and editorconfig defaults
+- checksum: ade853f92fe858ef22f16c77549a9f36e2e896228606a5bd807037eda2238f89
