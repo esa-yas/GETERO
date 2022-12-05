@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3695 / 37897
+Progress: 3696 / 37897
 
-- `2022-12-02T20:58:02Z` — **Marcus Webb**: Fix unique email constraint across tenants in API gateway
 - `2022-12-02T22:09:43Z` — **Leo Petrov**: Refactor error response envelope format
 - `2022-12-02T22:27:33Z` — **Elena Rossi**: Add RBAC deny-path coverage in API gateway
 - `2022-12-02T23:17:34Z` — **Priya Nair**: feat: Add PostgreSQL docker compose service
@@ -44,3 +43,4 @@ Progress: 3695 / 37897
 - `2022-12-05T13:07:15Z` — **Riley Brooks**: chore: Add prettier and editorconfig defaults
 - `2022-12-05T15:56:40Z` — **Riley Brooks**: feat: Add organization create/list API
 - `2022-12-05T16:01:08Z` — **Marcus Webb**: Add PostgreSQL docker compose service in API gateway
+- `2022-12-05T16:30:04Z` — **Hannah Lind**: Add refresh token rotation scaffold in API gateway

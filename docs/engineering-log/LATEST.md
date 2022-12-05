@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3695
-- when: 2022-12-05T16:01:08Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 3696
+- when: 2022-12-05T16:30:04Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
 - kind: feat
-- message: Add PostgreSQL docker compose service in API gateway
-- checksum: 81251aed74780c86c8f2e046fc5719b6b7e1cbea838474aa26ea9dd185ad69dc
+- message: Add refresh token rotation scaffold in API gateway
+- checksum: 1d174c9c212594f8d367fd0c1e920e7dda4e50176dac9089dd2f8b6f02a38183
