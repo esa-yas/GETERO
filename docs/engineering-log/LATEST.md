@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3710
-- when: 2022-12-05T20:45:30Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 3711
+- when: 2022-12-05T21:46:11Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: security
-- message: security: Rotate default JWT secrets in examples only for multi-tenant path
-- checksum: a9136f0f8b87ba8461bb35b660927c4f775b6df92e8c9aed05dd828b89c178b1
+- kind: chore
+- message: chore: Add prettier and editorconfig defaults behind feature flag
+- checksum: 4a2acae62fc379720d0e9a52948e3cd7e02536fe87e6bb20c517cd1bf1512728
