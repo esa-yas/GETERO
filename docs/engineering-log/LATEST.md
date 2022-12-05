@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3708
-- when: 2022-12-05T20:30:43Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 3709
+- when: 2022-12-05T20:40:02Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add OpenAPI swagger plugin registration in API gateway
-- checksum: b52bbd7cd5d1a7e48fae20642e83e494c08194e0557ec209910da42db209c4e6
+- kind: perf
+- message: perf: Reduce N+1 on team member listing with better error codes
+- checksum: fcb0f72fc789d9fe8fd28e3bb386d722f90e1038b5105ae486f7f2ec60168511
