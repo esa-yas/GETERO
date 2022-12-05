@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3684
-- when: 2022-12-05T09:34:12Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 3685
+- when: 2022-12-05T09:39:03Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix department soft-delete filtering after incident review
-- checksum: 1fd7e2e52d8f79d5afd74bed984dfe862f2144b53a195b815a2c1c5f476ef4be
+- kind: feat
+- message: Add monorepo workspace bootstrap across packages
+- checksum: 157e320628467cac2bbc7fa090bd4895399273252fefd7249f7702761bc60fbe
