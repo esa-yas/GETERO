@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3682
-- when: 2022-12-04T21:12:00Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 3683
+- when: 2022-12-05T08:46:45Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add activity tracking event emitter for multi-tenant path
-- checksum: 9cac53bd7cd98ba9bd4748c2bc0b31263ff06b580f197fbc0dc36307ab40df6a
+- kind: fix
+- message: fix: Fix organizationId null on first login with better error codes
+- checksum: bd2988cc035a54ad956079641909538d15a05732002f2fd8855d913d593ecaea
