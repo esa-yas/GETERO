@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3704
-- when: 2022-12-05T18:44:00Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 3705
+- when: 2022-12-05T19:23:24Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add refresh token rotation scaffold after incident review
-- checksum: 598b580d97f599fa8518f1d9c963f79d32ec6f184b4f2ca0e6ebd13b41016d1b
+- kind: fix
+- message: fix: Fix unique email constraint across tenants
+- checksum: a369bbc3af5650f234d7d1c576dfc7fbaf06f2a9dfddac43903b6c2a781bcb56
