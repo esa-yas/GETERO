@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3702
-- when: 2022-12-05T18:40:18Z
+- commit_index: 3703
+- when: 2022-12-05T18:43:54Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix session refresh race on concurrent tabs for multi-tenant path
-- checksum: 404f7bcc4624ddbf5b404c2ca43b27ac58e0ff3d34381653b6977e9bb127e28d
+- kind: perf
+- message: perf: Reduce N+1 on team member listing
+- checksum: adcac4ca149c20683e9768c951554e6e519ac3ee6d1f80bd60126f029093f618
