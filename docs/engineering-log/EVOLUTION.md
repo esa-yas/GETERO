@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3703 / 37897
+Progress: 3704 / 37897
 
-- `2022-12-03T14:01:18Z` — **Amira Hassan**: security: Add rate limiting to auth endpoints
 - `2022-12-03T14:49:30Z` — **Marcus Webb**: feat: Add organization create/list API
 - `2022-12-03T18:10:52Z` — **Elena Rossi**: Add prettier and editorconfig defaults behind feature flag
 - `2022-12-03T18:33:36Z` — **Riley Brooks**: feat: Add RBAC middleware for protected routes
@@ -44,3 +43,4 @@ Progress: 3703 / 37897
 - `2022-12-05T18:35:05Z` — **Marcus Webb**: Add RBAC middleware for protected routes
 - `2022-12-05T18:40:18Z` — **Diego Alvarez**: fix: Fix session refresh race on concurrent tabs for multi-tenant path
 - `2022-12-05T18:43:54Z` — **Diego Alvarez**: perf: Reduce N+1 on team member listing
+- `2022-12-05T18:44:00Z` — **Riley Brooks**: feat: Add refresh token rotation scaffold after incident review

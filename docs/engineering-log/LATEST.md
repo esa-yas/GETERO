@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3703
-- when: 2022-12-05T18:43:54Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 3704
+- when: 2022-12-05T18:44:00Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Reduce N+1 on team member listing
-- checksum: adcac4ca149c20683e9768c951554e6e519ac3ee6d1f80bd60126f029093f618
+- kind: feat
+- message: feat: Add refresh token rotation scaffold after incident review
+- checksum: 598b580d97f599fa8518f1d9c963f79d32ec6f184b4f2ca0e6ebd13b41016d1b
