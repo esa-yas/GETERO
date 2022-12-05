@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3700 / 37897
+Progress: 3701 / 37897
 
-- `2022-12-03T09:43:04Z` — **Diego Alvarez**: docs: Add ADR for JWT session strategy behind feature flag
 - `2022-12-03T11:25:10Z` — **Riley Brooks**: Add ADR for JWT session strategy
 - `2022-12-03T12:25:48Z` — **Marcus Webb**: docs: Document architecture decision for monorepo
 - `2022-12-03T14:01:18Z` — **Amira Hassan**: security: Add rate limiting to auth endpoints
@@ -44,3 +43,4 @@ Progress: 3700 / 37897
 - `2022-12-05T17:21:16Z` — **Ava Chen**: fix: Fix JWT expiry skew between api nodes with better error codes
 - `2022-12-05T17:46:35Z` — **Grace Osei**: perf: Optimize organization membership lookup
 - `2022-12-05T18:28:26Z` — **Diego Alvarez**: perf: Optimize organization membership lookup across packages
+- `2022-12-05T18:35:05Z` — **Marcus Webb**: Add RBAC middleware for protected routes
