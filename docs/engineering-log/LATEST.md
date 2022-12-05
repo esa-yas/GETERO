@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3693
-- when: 2022-12-05T13:07:15Z
+- commit_index: 3694
+- when: 2022-12-05T15:56:40Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Add prettier and editorconfig defaults
-- checksum: ade853f92fe858ef22f16c77549a9f36e2e896228606a5bd807037eda2238f89
+- kind: feat
+- message: feat: Add organization create/list API
+- checksum: bfe04cfdb027d513ad10ef6811d0cf6c01d264a6fa9b63da3aa0a0cdf2ad4da7
