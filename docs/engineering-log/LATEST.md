@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3706
-- when: 2022-12-05T19:47:32Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 3707
+- when: 2022-12-05T20:02:40Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix organizationId null on first login across packages
-- checksum: 83b0720b51c51e26755e887e87fccaf9bc35abf4d32e44ea5c964a0c2b5521a4
+- kind: feat
+- message: feat: Add JWT access token issuance in API gateway
+- checksum: 963e8828bf30f31dab1e059bea03b7b5dd8338053e69dbbdc16dca651b87df75

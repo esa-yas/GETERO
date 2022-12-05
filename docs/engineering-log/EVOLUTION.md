@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3706 / 37897
+Progress: 3707 / 37897
 
-- `2022-12-03T18:33:36Z` — **Riley Brooks**: feat: Add RBAC middleware for protected routes
 - `2022-12-03T19:09:17Z` — **Hannah Lind**: feat: Add activity tracking event emitter
 - `2022-12-03T20:00:31Z` — **Kai Nakamura**: Fix invite token expiry timezone bug across packages
 - `2022-12-03T20:23:36Z` — **Hannah Lind**: Add team membership association table with better error codes
@@ -44,3 +43,4 @@ Progress: 3706 / 37897
 - `2022-12-05T18:44:00Z` — **Riley Brooks**: feat: Add refresh token rotation scaffold after incident review
 - `2022-12-05T19:23:24Z` — **Diego Alvarez**: fix: Fix unique email constraint across tenants
 - `2022-12-05T19:47:32Z` — **Leo Petrov**: Fix organizationId null on first login across packages
+- `2022-12-05T20:02:40Z` — **Sofia Park**: feat: Add JWT access token issuance in API gateway
