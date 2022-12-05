@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3685
-- when: 2022-12-05T09:39:03Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 3686
+- when: 2022-12-05T09:43:10Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: feat
-- message: Add monorepo workspace bootstrap across packages
-- checksum: 157e320628467cac2bbc7fa090bd4895399273252fefd7249f7702761bc60fbe
+- kind: refactor
+- message: refactor: Extract pagination utility for list endpoints
+- checksum: a44331bb049254f95d9db30d1bdbb4b5c4169d45f59c3da011e1614ec9525984
