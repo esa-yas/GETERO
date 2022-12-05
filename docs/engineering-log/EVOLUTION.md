@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3694 / 37897
+Progress: 3695 / 37897
 
-- `2022-12-02T20:37:33Z` — **Riley Brooks**: feat: Add role and permission seed data
 - `2022-12-02T20:58:02Z` — **Marcus Webb**: Fix unique email constraint across tenants in API gateway
 - `2022-12-02T22:09:43Z` — **Leo Petrov**: Refactor error response envelope format
 - `2022-12-02T22:27:33Z` — **Elena Rossi**: Add RBAC deny-path coverage in API gateway
@@ -44,3 +43,4 @@ Progress: 3694 / 37897
 - `2022-12-05T12:19:30Z` — **Theo Martin**: Add RBAC deny-path coverage
 - `2022-12-05T13:07:15Z` — **Riley Brooks**: chore: Add prettier and editorconfig defaults
 - `2022-12-05T15:56:40Z` — **Riley Brooks**: feat: Add organization create/list API
+- `2022-12-05T16:01:08Z` — **Marcus Webb**: Add PostgreSQL docker compose service in API gateway

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3694
-- when: 2022-12-05T15:56:40Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 3695
+- when: 2022-12-05T16:01:08Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add organization create/list API
-- checksum: bfe04cfdb027d513ad10ef6811d0cf6c01d264a6fa9b63da3aa0a0cdf2ad4da7
+- message: Add PostgreSQL docker compose service in API gateway
+- checksum: 81251aed74780c86c8f2e046fc5719b6b7e1cbea838474aa26ea9dd185ad69dc
