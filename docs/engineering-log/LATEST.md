@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3743
-- when: 2022-12-06T21:05:16Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 3744
+- when: 2022-12-06T22:56:53Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix unique email constraint across tenants (#4743)
-- checksum: b4f833104a4228d9e3630d64b4ca123f9da65237f14cf09793fe05349fb7e9de
+- kind: feat
+- message: Add structured logging with request ids in API gateway
+- checksum: b440f304648b0d82b6480b58caba7a6951ac6143d8c0af8016c4dc10733b545e
