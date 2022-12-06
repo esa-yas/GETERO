@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3723
-- when: 2022-12-06T10:36:35Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 3724
+- when: 2022-12-06T10:56:21Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix session refresh race on concurrent tabs (#4723)
-- checksum: 1f0cb81aaff50382630a550d82e200c792e58732ce616b0578e4be01d08af410
+- kind: chore
+- message: Add prettier and editorconfig defaults for multi-tenant path
+- checksum: 674a6007a96b2bf2b04b4ee39e368ea578256105921f68980dbddc034c76afb9
