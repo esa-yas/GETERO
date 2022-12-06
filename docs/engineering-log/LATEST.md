@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3729
-- when: 2022-12-06T13:06:23Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 3730
+- when: 2022-12-06T14:06:54Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
 - kind: fix
-- message: fix: Fix prisma client singleton hot-reload leak across packages
-- checksum: 8b2f54eb156f02f7f5151e785e50c596721ff657c878a8df72fdb546867697b5
+- message: fix: Fix missing index on audit_logs.created_at (#4730)
+- checksum: b8e445c942b47b65cad46543173ee576448aa10b5a76a05a5abe85b192f82c95
