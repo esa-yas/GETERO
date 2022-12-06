@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3722
-- when: 2022-12-06T10:18:38Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 3723
+- when: 2022-12-06T10:36:35Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: feat
-- message: Add health check endpoints for API
-- checksum: 2e253e280deeb4c02b2e74b341c376d6cf36bbd917e03d02ff179662825dbe60
+- kind: fix
+- message: fix: Fix session refresh race on concurrent tabs (#4723)
+- checksum: 1f0cb81aaff50382630a550d82e200c792e58732ce616b0578e4be01d08af410
