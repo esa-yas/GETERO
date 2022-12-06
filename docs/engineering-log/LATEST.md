@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3742
-- when: 2022-12-06T19:59:19Z
+- commit_index: 3743
+- when: 2022-12-06T21:05:16Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: test
-- message: Add organization isolation query tests after incident review
-- checksum: dd4512d802fa124a2a9cb7b99f9d9335342d0ea81f9cd2eb052aea8defe920c6
+- kind: fix
+- message: Fix unique email constraint across tenants (#4743)
+- checksum: b4f833104a4228d9e3630d64b4ca123f9da65237f14cf09793fe05349fb7e9de
