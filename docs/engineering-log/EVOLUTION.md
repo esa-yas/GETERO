@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3737 / 37897
+Progress: 3738 / 37897
 
-- `2022-12-05T17:21:16Z` — **Ava Chen**: fix: Fix JWT expiry skew between api nodes with better error codes
 - `2022-12-05T17:46:35Z` — **Grace Osei**: perf: Optimize organization membership lookup
 - `2022-12-05T18:28:26Z` — **Diego Alvarez**: perf: Optimize organization membership lookup across packages
 - `2022-12-05T18:35:05Z` — **Marcus Webb**: Add RBAC middleware for protected routes
@@ -44,3 +43,4 @@ Progress: 3737 / 37897
 - `2022-12-06T16:48:32Z` — **Marcus Webb**: Add ADR for JWT session strategy
 - `2022-12-06T17:07:18Z` — **Diego Alvarez**: feat: Add OpenAPI swagger plugin registration behind feature flag
 - `2022-12-06T19:14:29Z` — **Kai Nakamura**: fix: Fix missing index on audit_logs.created_at across packages
+- `2022-12-06T19:15:15Z` — **Theo Martin**: Fix missing index on audit_logs.created_at
