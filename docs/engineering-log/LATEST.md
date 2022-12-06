@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3717
-- when: 2022-12-06T06:49:24Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 3718
+- when: 2022-12-06T06:56:26Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor error response envelope format for multi-tenant path
-- checksum: 7b7defc1ca532cc2054ab836ef411df6b41223e1c403f3cf26def68b886341b3
+- kind: test
+- message: test: Add organization isolation query tests in API gateway
+- checksum: fbd1315953ce584c5ca2f1ab601d0bdcc8bc2a93f4fca196549eda48ba542edc
