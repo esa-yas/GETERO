@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3731
-- when: 2022-12-06T14:16:38Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 3732
+- when: 2022-12-06T14:25:24Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add PostgreSQL docker compose service (#4731)
-- checksum: 101499959b61c6b97cf3f18af09d7e27c599edc6980d8bbb88d7f56e918dabcb
+- message: feat: Add login page and auth form validation (#4732)
+- checksum: d0db7fc4ce22283eeb9a6e941d3ab78e588994ba0a8f26b78365c05f9b733f83
