@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3718
-- when: 2022-12-06T06:56:26Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 3719
+- when: 2022-12-06T07:12:48Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add organization isolation query tests in API gateway
-- checksum: fbd1315953ce584c5ca2f1ab601d0bdcc8bc2a93f4fca196549eda48ba542edc
+- kind: fix
+- message: Fix missing index on audit_logs.created_at in API gateway
+- checksum: 83570c124341732ce205f7b12ae37cc3cfcf707b6690676e909ac95f83056719
