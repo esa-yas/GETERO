@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3733 / 37897
+Progress: 3734 / 37897
 
-- `2022-12-05T15:56:40Z` — **Riley Brooks**: feat: Add organization create/list API
 - `2022-12-05T16:01:08Z` — **Marcus Webb**: Add PostgreSQL docker compose service in API gateway
 - `2022-12-05T16:30:04Z` — **Hannah Lind**: Add refresh token rotation scaffold in API gateway
 - `2022-12-05T16:41:46Z` — **Hannah Lind**: Add Next.js app shell and routing
@@ -44,3 +43,4 @@ Progress: 3733 / 37897
 - `2022-12-06T14:16:38Z` — **Riley Brooks**: feat: Add PostgreSQL docker compose service (#4731)
 - `2022-12-06T14:25:24Z` — **Diego Alvarez**: feat: Add login page and auth form validation (#4732)
 - `2022-12-06T14:42:36Z` — **Hannah Lind**: feat: Add health check endpoints for API across packages
+- `2022-12-06T16:31:49Z` — **Marcus Webb**: fix: Fix organizationId null on first login
