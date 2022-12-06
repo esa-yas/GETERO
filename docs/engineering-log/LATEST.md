@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3719
-- when: 2022-12-06T07:12:48Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 3720
+- when: 2022-12-06T08:15:41Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
 - kind: fix
-- message: Fix missing index on audit_logs.created_at in API gateway
-- checksum: 83570c124341732ce205f7b12ae37cc3cfcf707b6690676e909ac95f83056719
+- message: fix: Fix department soft-delete filtering
+- checksum: bda773c60ba5b10fb9a72e45f05dacf774a00704499c84c9721210bfe2ee6372
