@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3720
-- when: 2022-12-06T08:15:41Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 3721
+- when: 2022-12-06T09:31:20Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix department soft-delete filtering
-- checksum: bda773c60ba5b10fb9a72e45f05dacf774a00704499c84c9721210bfe2ee6372
+- kind: perf
+- message: Reduce N+1 on team member listing
+- checksum: a707850b4602ae7b0efc099adb94057666ab6493563683649ce71aa1ed927395
