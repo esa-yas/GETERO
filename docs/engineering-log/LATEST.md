@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3728
-- when: 2022-12-06T13:04:40Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 3729
+- when: 2022-12-06T13:06:23Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Upgrade TypeScript toolchain with better error codes
-- checksum: 35d68130f762b63cfd62e3ec8a5feb83fe8550dd1e48de0726d671b777ad696f
+- kind: fix
+- message: fix: Fix prisma client singleton hot-reload leak across packages
+- checksum: 8b2f54eb156f02f7f5151e785e50c596721ff657c878a8df72fdb546867697b5

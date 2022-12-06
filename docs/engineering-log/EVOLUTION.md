@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3728 / 37897
+Progress: 3729 / 37897
 
-- `2022-12-05T11:45:14Z` — **Noah Okonkwo**: feat: Add team membership association table
 - `2022-12-05T11:59:00Z` — **Theo Martin**: fix: Fix session refresh race on concurrent tabs
 - `2022-12-05T12:16:10Z` — **Jonah Blake**: docs: Clarify local development bootstrap steps with better error codes
 - `2022-12-05T12:19:30Z` — **Theo Martin**: Add RBAC deny-path coverage
@@ -44,3 +43,4 @@ Progress: 3728 / 37897
 - `2022-12-06T12:46:41Z` — **Marcus Webb**: Document multi-tenancy isolation rules
 - `2022-12-06T12:54:55Z` — **Grace Osei**: refactor: Simplify organization repository queries in API gateway
 - `2022-12-06T13:04:40Z` — **Hannah Lind**: chore: Upgrade TypeScript toolchain with better error codes
+- `2022-12-06T13:06:23Z` — **Marcus Webb**: fix: Fix prisma client singleton hot-reload leak across packages
