@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3730 / 37897
+Progress: 3731 / 37897
 
-- `2022-12-05T12:16:10Z` — **Jonah Blake**: docs: Clarify local development bootstrap steps with better error codes
 - `2022-12-05T12:19:30Z` — **Theo Martin**: Add RBAC deny-path coverage
 - `2022-12-05T13:07:15Z` — **Riley Brooks**: chore: Add prettier and editorconfig defaults
 - `2022-12-05T15:56:40Z` — **Riley Brooks**: feat: Add organization create/list API
@@ -44,3 +43,4 @@ Progress: 3730 / 37897
 - `2022-12-06T13:04:40Z` — **Hannah Lind**: chore: Upgrade TypeScript toolchain with better error codes
 - `2022-12-06T13:06:23Z` — **Marcus Webb**: fix: Fix prisma client singleton hot-reload leak across packages
 - `2022-12-06T14:06:54Z` — **Kai Nakamura**: fix: Fix missing index on audit_logs.created_at (#4730)
+- `2022-12-06T14:16:38Z` — **Riley Brooks**: feat: Add PostgreSQL docker compose service (#4731)

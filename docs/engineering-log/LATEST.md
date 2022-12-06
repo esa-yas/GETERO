@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3730
-- when: 2022-12-06T14:06:54Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 3731
+- when: 2022-12-06T14:16:38Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix missing index on audit_logs.created_at (#4730)
-- checksum: b8e445c942b47b65cad46543173ee576448aa10b5a76a05a5abe85b192f82c95
+- kind: feat
+- message: feat: Add PostgreSQL docker compose service (#4731)
+- checksum: 101499959b61c6b97cf3f18af09d7e27c599edc6980d8bbb88d7f56e918dabcb
