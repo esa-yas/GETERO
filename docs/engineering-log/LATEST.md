@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3735
-- when: 2022-12-06T16:48:32Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 3736
+- when: 2022-12-06T17:07:18Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: docs
-- message: Add ADR for JWT session strategy
-- checksum: f141fc3c221ab47a48b73b6d5e4c080b2f42bdc89b930c43888c97141c3e47ff
+- kind: feat
+- message: feat: Add OpenAPI swagger plugin registration behind feature flag
+- checksum: 8f50e584bc7e6d062a9a38fe112b22c57d40b2d1085d95528c65df45c2ccfc0a
