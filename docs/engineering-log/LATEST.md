@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3712
-- when: 2022-12-05T23:50:06Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 3713
+- when: 2022-12-06T03:44:46Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Clarify local development bootstrap steps
-- checksum: d110f745d15ae0d3b2ccbd8dc35095b37a1df21813df8bf0cabe580745c744cd
+- kind: fix
+- message: fix: Fix missing index on audit_logs.created_at for multi-tenant path
+- checksum: eb6d079d5eb9dbe2816576a6f37cf48c5bedfe7c350cd353ffd2a5eb8d65302e
