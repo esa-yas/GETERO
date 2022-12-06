@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3713
-- when: 2022-12-06T03:44:46Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 3714
+- when: 2022-12-06T04:52:35Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
 - kind: fix
-- message: fix: Fix missing index on audit_logs.created_at for multi-tenant path
-- checksum: eb6d079d5eb9dbe2816576a6f37cf48c5bedfe7c350cd353ffd2a5eb8d65302e
+- message: fix: Fix JWT expiry skew between api nodes for multi-tenant path
+- checksum: 6901631c6dfb4ea4272cec1e21120abb5d8ae250b426ab76a06b785b9a75b0ca
