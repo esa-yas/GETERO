@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3739 / 37897
+Progress: 3740 / 37897
 
-- `2022-12-05T18:28:26Z` — **Diego Alvarez**: perf: Optimize organization membership lookup across packages
 - `2022-12-05T18:35:05Z` — **Marcus Webb**: Add RBAC middleware for protected routes
 - `2022-12-05T18:40:18Z` — **Diego Alvarez**: fix: Fix session refresh race on concurrent tabs for multi-tenant path
 - `2022-12-05T18:43:54Z` — **Diego Alvarez**: perf: Reduce N+1 on team member listing
@@ -44,3 +43,4 @@ Progress: 3739 / 37897
 - `2022-12-06T19:14:29Z` — **Kai Nakamura**: fix: Fix missing index on audit_logs.created_at across packages
 - `2022-12-06T19:15:15Z` — **Theo Martin**: Fix missing index on audit_logs.created_at
 - `2022-12-06T19:26:34Z` — **Theo Martin**: feat: Add login page and auth form validation
+- `2022-12-06T19:46:14Z` — **Hannah Lind**: refactor: Refactor auth service into modular handlers in API gateway
