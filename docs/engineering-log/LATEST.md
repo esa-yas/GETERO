@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3727
-- when: 2022-12-06T12:54:55Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 3728
+- when: 2022-12-06T13:04:40Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Simplify organization repository queries in API gateway
-- checksum: f67559e6c13ffe4eba8411ac6bc679a1ca240e350f92cbba1c8a9130faeb9e9c
+- kind: chore
+- message: chore: Upgrade TypeScript toolchain with better error codes
+- checksum: 35d68130f762b63cfd62e3ec8a5feb83fe8550dd1e48de0726d671b777ad696f
