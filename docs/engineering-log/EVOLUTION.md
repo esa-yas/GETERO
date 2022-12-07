@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3767 / 37897
+Progress: 3768 / 37897
 
-- `2022-12-06T13:04:40Z` — **Hannah Lind**: chore: Upgrade TypeScript toolchain with better error codes
 - `2022-12-06T13:06:23Z` — **Marcus Webb**: fix: Fix prisma client singleton hot-reload leak across packages
 - `2022-12-06T14:06:54Z` — **Kai Nakamura**: fix: Fix missing index on audit_logs.created_at (#4730)
 - `2022-12-06T14:16:38Z` — **Riley Brooks**: feat: Add PostgreSQL docker compose service (#4731)
@@ -44,3 +43,4 @@ Progress: 3767 / 37897
 - `2022-12-07T14:11:44Z` — **Leo Petrov**: Add organization create/list API for multi-tenant path
 - `2022-12-07T14:18:33Z` — **Elena Rossi**: Update contributing guidelines for API modules
 - `2022-12-07T14:58:36Z` — **Theo Martin**: test: Add unit tests for password hashing helpers after incident review
+- `2022-12-07T16:25:40Z` — **Sofia Park**: Document architecture decision for monorepo behind feature flag

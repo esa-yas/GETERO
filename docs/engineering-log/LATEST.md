@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3767
-- when: 2022-12-07T14:58:36Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 3768
+- when: 2022-12-07T16:25:40Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add unit tests for password hashing helpers after incident review
-- checksum: 1a3f9737b22f7f6001eff9a648e1128e0f2847fa94e2db3fc655329316de77d3
+- kind: docs
+- message: Document architecture decision for monorepo behind feature flag
+- checksum: c0157eafa48dbc93dbe900c4a9c86248afe20c9ec2f89c5f3279bdc3b79936f8
