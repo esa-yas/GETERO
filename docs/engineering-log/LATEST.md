@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3759
-- when: 2022-12-07T10:33:55Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 3760
+- when: 2022-12-07T10:43:27Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: feat
-- message: Add Next.js app shell and routing
-- checksum: db540162146373f7da2cda5e0c1efc8190e49e37ff3a75f1eebfc42be8c4ad8c
+- kind: chore
+- message: Adjust CI cache keys for node modules in API gateway
+- checksum: b890d2d2f7b3050c8a71c28a0d2fc1357af4be384dc10efa92ef082942727c1b

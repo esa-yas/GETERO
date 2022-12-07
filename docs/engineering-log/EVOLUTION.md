@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3759 / 37897
+Progress: 3760 / 37897
 
-- `2022-12-06T08:15:41Z` — **Sofia Park**: fix: Fix department soft-delete filtering
 - `2022-12-06T09:31:20Z` — **Elena Rossi**: Reduce N+1 on team member listing
 - `2022-12-06T10:18:38Z` — **Grace Osei**: Add health check endpoints for API
 - `2022-12-06T10:36:35Z` — **Hannah Lind**: fix: Fix session refresh race on concurrent tabs (#4723)
@@ -44,3 +43,4 @@ Progress: 3759 / 37897
 - `2022-12-07T09:57:54Z` — **Hannah Lind**: Add integration test for health endpoints (#4757)
 - `2022-12-07T10:24:17Z` — **Leo Petrov**: test: Add auth login happy-path test for multi-tenant path
 - `2022-12-07T10:33:55Z` — **Theo Martin**: Add Next.js app shell and routing
+- `2022-12-07T10:43:27Z` — **Riley Brooks**: Adjust CI cache keys for node modules in API gateway
