@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3744
-- when: 2022-12-06T22:56:53Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 3745
+- when: 2022-12-07T00:59:34Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: feat
-- message: Add structured logging with request ids in API gateway
-- checksum: b440f304648b0d82b6480b58caba7a6951ac6143d8c0af8016c4dc10733b545e
+- kind: chore
+- message: chore: Adjust CI cache keys for node modules
+- checksum: 752beb98590a286c8cf67a5a9bdce406b397d29fb8616860116df7b9791a1f74
