@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3765
-- when: 2022-12-07T14:11:44Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 3766
+- when: 2022-12-07T14:18:33Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: feat
-- message: Add organization create/list API for multi-tenant path
-- checksum: 7a6335ad3b6ff0e351effd8becbbf9027982ae5185ab7e5ae2c6f3dc7448e85c
+- kind: docs
+- message: Update contributing guidelines for API modules
+- checksum: af8f5098e7c7cbeb9b8ee669bfc39f4973c52780498a3221212656ba6d0ac186
