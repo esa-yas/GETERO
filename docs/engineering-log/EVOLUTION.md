@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3757 / 37897
+Progress: 3758 / 37897
 
-- `2022-12-06T06:56:26Z` — **Sofia Park**: test: Add organization isolation query tests in API gateway
 - `2022-12-06T07:12:48Z` — **Riley Brooks**: Fix missing index on audit_logs.created_at in API gateway
 - `2022-12-06T08:15:41Z` — **Sofia Park**: fix: Fix department soft-delete filtering
 - `2022-12-06T09:31:20Z` — **Elena Rossi**: Reduce N+1 on team member listing
@@ -44,3 +43,4 @@ Progress: 3757 / 37897
 - `2022-12-07T08:06:52Z` — **Grace Osei**: Fix unique email constraint across tenants (#4755)
 - `2022-12-07T09:30:28Z` — **Priya Nair**: feat: Add PostgreSQL docker compose service behind feature flag
 - `2022-12-07T09:57:54Z` — **Hannah Lind**: Add integration test for health endpoints (#4757)
+- `2022-12-07T10:24:17Z` — **Leo Petrov**: test: Add auth login happy-path test for multi-tenant path
