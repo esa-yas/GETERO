@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3752
-- when: 2022-12-07T07:59:29Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 3753
+- when: 2022-12-07T08:01:04Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix CORS credentials for local web origin behind feature flag
-- checksum: 765995e489be85c64be6597a2293088d432187610c194e2ce1812ac8d60f5748
+- kind: perf
+- message: perf: Cache permission sets in request context
+- checksum: c8449e961d122112329f0fa0d813a3ce0c91b82870af5f26997a1768db7408f1
