@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3764
-- when: 2022-12-07T12:30:18Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 3765
+- when: 2022-12-07T14:11:44Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix organizationId null on first login (#4764)
-- checksum: b92eb10e9ef9268eb7b5d2322e6e53c2fbb934176f84b1308922fe1f90a2695d
+- kind: feat
+- message: Add organization create/list API for multi-tenant path
+- checksum: 7a6335ad3b6ff0e351effd8becbbf9027982ae5185ab7e5ae2c6f3dc7448e85c
