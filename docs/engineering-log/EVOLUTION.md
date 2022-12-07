@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3772 / 37897
+Progress: 3773 / 37897
 
-- `2022-12-06T14:42:36Z` — **Hannah Lind**: feat: Add health check endpoints for API across packages
 - `2022-12-06T16:31:49Z` — **Marcus Webb**: fix: Fix organizationId null on first login
 - `2022-12-06T16:48:32Z` — **Marcus Webb**: Add ADR for JWT session strategy
 - `2022-12-06T17:07:18Z` — **Diego Alvarez**: feat: Add OpenAPI swagger plugin registration behind feature flag
@@ -44,3 +43,4 @@ Progress: 3772 / 37897
 - `2022-12-07T16:35:14Z` — **Priya Nair**: refactor: Refactor auth service into modular handlers
 - `2022-12-07T16:42:14Z` — **Priya Nair**: Fix unique email constraint across tenants
 - `2022-12-07T17:30:32Z` — **Kai Nakamura**: test: Add organization isolation query tests
+- `2022-12-07T17:37:10Z` — **Kai Nakamura**: security: Add rate limiting to auth endpoints for multi-tenant path
