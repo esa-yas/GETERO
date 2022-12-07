@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3771
-- when: 2022-12-07T16:42:14Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 3772
+- when: 2022-12-07T17:30:32Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix unique email constraint across tenants
-- checksum: 2b8959dcbc29867645f3a5446b8522fdc3d5ea5b3bb9fb8b4beef938a6482555
+- kind: test
+- message: test: Add organization isolation query tests
+- checksum: c60ab3949ef816f70662a26b24c5bc16ab5bb06c65b83e77fab6867361f12a7f
