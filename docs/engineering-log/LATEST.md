@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3745
-- when: 2022-12-07T00:59:34Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 3746
+- when: 2022-12-07T05:11:07Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Adjust CI cache keys for node modules
-- checksum: 752beb98590a286c8cf67a5a9bdce406b397d29fb8616860116df7b9791a1f74
+- kind: perf
+- message: Optimize organization membership lookup
+- checksum: 9cb330551005e019b429d28889d61f8eae76b54eac6c89c08cded0912797e446
