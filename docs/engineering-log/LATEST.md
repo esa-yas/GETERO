@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3775
-- when: 2022-12-07T18:21:02Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 3776
+- when: 2022-12-07T18:49:32Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix password hash comparison timing leak path across packages
-- checksum: 53407b767f2922fa680dab7c76c72a4708bce63327b8c4eec3859a649caa0964
+- kind: test
+- message: test: Add unit tests for password hashing helpers across packages
+- checksum: 3180a27a5f7f8de83e0454b76d7a0733f47842eb83befeb56b51170604c5beb4
