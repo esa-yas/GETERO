@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3762 / 37897
+Progress: 3763 / 37897
 
-- `2022-12-06T10:36:35Z` — **Hannah Lind**: fix: Fix session refresh race on concurrent tabs (#4723)
 - `2022-12-06T10:56:21Z` — **Theo Martin**: Add prettier and editorconfig defaults for multi-tenant path
 - `2022-12-06T12:10:18Z` — **Theo Martin**: fix: Fix password hash comparison timing leak path
 - `2022-12-06T12:46:41Z` — **Marcus Webb**: Document multi-tenancy isolation rules
@@ -44,3 +43,4 @@ Progress: 3762 / 37897
 - `2022-12-07T10:43:27Z` — **Riley Brooks**: Adjust CI cache keys for node modules in API gateway
 - `2022-12-07T11:24:22Z` — **Ava Chen**: security: Add rate limiting to auth endpoints behind feature flag
 - `2022-12-07T11:36:27Z` — **Sofia Park**: docs: Document architecture decision for monorepo
+- `2022-12-07T12:29:48Z` — **Diego Alvarez**: security: Rotate default JWT secrets in examples only for multi-tenant path
