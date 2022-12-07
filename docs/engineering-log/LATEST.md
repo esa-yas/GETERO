@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3756
-- when: 2022-12-07T09:30:28Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 3757
+- when: 2022-12-07T09:57:54Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add PostgreSQL docker compose service behind feature flag
-- checksum: 4c3e35c04bb51062783c0b7f081bbe03629353a77b0c08e1f44ebb27db426286
+- kind: test
+- message: Add integration test for health endpoints (#4757)
+- checksum: 409fbe6a1c545445bc2699a1b6e6cf8135776184c4be1292d0e2be212fe89935
