@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3776
-- when: 2022-12-07T18:49:32Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 3777
+- when: 2022-12-07T19:46:49Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add unit tests for password hashing helpers across packages
-- checksum: 3180a27a5f7f8de83e0454b76d7a0733f47842eb83befeb56b51170604c5beb4
+- kind: feat
+- message: feat: Add role and permission seed data across packages
+- checksum: e95ff582183dfa835aa17865109775ee1e6ec419ced3afe8f354741be367e539
