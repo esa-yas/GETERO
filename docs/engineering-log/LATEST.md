@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3773
-- when: 2022-12-07T17:37:10Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 3774
+- when: 2022-12-07T18:19:21Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: security
-- message: security: Add rate limiting to auth endpoints for multi-tenant path
-- checksum: 55d7ff2d92eeafa3e18a4477284e83cea74546f4295f2d8fcb1dbceb56e70410
+- kind: feat
+- message: feat: Add monorepo workspace bootstrap with better error codes
+- checksum: 0eb2f5d78971c8af02489f958eea11d6efc794c0fb2f634497b83e27bf447334
