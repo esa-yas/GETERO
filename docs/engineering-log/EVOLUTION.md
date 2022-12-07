@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3774 / 37897
+Progress: 3775 / 37897
 
-- `2022-12-06T16:48:32Z` — **Marcus Webb**: Add ADR for JWT session strategy
 - `2022-12-06T17:07:18Z` — **Diego Alvarez**: feat: Add OpenAPI swagger plugin registration behind feature flag
 - `2022-12-06T19:14:29Z` — **Kai Nakamura**: fix: Fix missing index on audit_logs.created_at across packages
 - `2022-12-06T19:15:15Z` — **Theo Martin**: Fix missing index on audit_logs.created_at
@@ -44,3 +43,4 @@ Progress: 3774 / 37897
 - `2022-12-07T17:30:32Z` — **Kai Nakamura**: test: Add organization isolation query tests
 - `2022-12-07T17:37:10Z` — **Kai Nakamura**: security: Add rate limiting to auth endpoints for multi-tenant path
 - `2022-12-07T18:19:21Z` — **Riley Brooks**: feat: Add monorepo workspace bootstrap with better error codes
+- `2022-12-07T18:21:02Z` — **Priya Nair**: fix: Fix password hash comparison timing leak path across packages
