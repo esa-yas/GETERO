@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3754 / 37897
+Progress: 3755 / 37897
 
-- `2022-12-06T06:21:41Z` — **Kai Nakamura**: security: Add rate limiting to auth endpoints for multi-tenant path
 - `2022-12-06T06:30:06Z` — **Noah Okonkwo**: refactor: Restructure packages shared types layout
 - `2022-12-06T06:49:24Z` — **Ava Chen**: Refactor error response envelope format for multi-tenant path
 - `2022-12-06T06:56:26Z` — **Sofia Park**: test: Add organization isolation query tests in API gateway
@@ -44,3 +43,4 @@ Progress: 3754 / 37897
 - `2022-12-07T07:59:29Z` — **Amira Hassan**: fix: Fix CORS credentials for local web origin behind feature flag
 - `2022-12-07T08:01:04Z` — **Ava Chen**: perf: Cache permission sets in request context
 - `2022-12-07T08:02:07Z` — **Ava Chen**: Fix CORS credentials for local web origin (#4754)
+- `2022-12-07T08:06:52Z` — **Grace Osei**: Fix unique email constraint across tenants (#4755)
