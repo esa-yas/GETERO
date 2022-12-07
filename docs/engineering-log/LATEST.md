@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3750
-- when: 2022-12-07T07:17:04Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 3751
+- when: 2022-12-07T07:27:19Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Restructure packages shared types layout across packages
-- checksum: df0466fe900935e87ec904701d41da694e2a6b4d37c6b4daf8792617b1aff01d
+- kind: test
+- message: Add unit tests for password hashing helpers across packages
+- checksum: fc4da3148a33869bf706d3be9a84a2ef72903a01f2f0c2d52f934a2e94490872
