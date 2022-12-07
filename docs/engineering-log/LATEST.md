@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3751
-- when: 2022-12-07T07:27:19Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 3752
+- when: 2022-12-07T07:59:29Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: test
-- message: Add unit tests for password hashing helpers across packages
-- checksum: fc4da3148a33869bf706d3be9a84a2ef72903a01f2f0c2d52f934a2e94490872
+- kind: fix
+- message: fix: Fix CORS credentials for local web origin behind feature flag
+- checksum: 765995e489be85c64be6597a2293088d432187610c194e2ce1812ac8d60f5748
