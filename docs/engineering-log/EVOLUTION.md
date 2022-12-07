@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3777 / 37897
+Progress: 3778 / 37897
 
-- `2022-12-06T19:15:15Z` — **Theo Martin**: Fix missing index on audit_logs.created_at
 - `2022-12-06T19:26:34Z` — **Theo Martin**: feat: Add login page and auth form validation
 - `2022-12-06T19:46:14Z` — **Hannah Lind**: refactor: Refactor auth service into modular handlers in API gateway
 - `2022-12-06T19:49:00Z` — **Riley Brooks**: feat: Add audit log table and write helper in API gateway
@@ -44,3 +43,4 @@ Progress: 3777 / 37897
 - `2022-12-07T18:21:02Z` — **Priya Nair**: fix: Fix password hash comparison timing leak path across packages
 - `2022-12-07T18:49:32Z` — **Hannah Lind**: test: Add unit tests for password hashing helpers across packages
 - `2022-12-07T19:46:49Z` — **Priya Nair**: feat: Add role and permission seed data across packages
+- `2022-12-07T20:35:27Z` — **Leo Petrov**: perf: Add composite index on users.email with better error codes

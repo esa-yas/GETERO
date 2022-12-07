@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3777
-- when: 2022-12-07T19:46:49Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 3778
+- when: 2022-12-07T20:35:27Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add role and permission seed data across packages
-- checksum: e95ff582183dfa835aa17865109775ee1e6ec419ced3afe8f354741be367e539
+- kind: perf
+- message: perf: Add composite index on users.email with better error codes
+- checksum: b84a7b260b9e5eaf5b05747bb49ddb599cf51db810a40d6ecba373fa19614471
