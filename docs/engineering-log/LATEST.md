@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3806
-- when: 2022-12-08T20:29:02Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 3807
+- when: 2022-12-08T20:41:28Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
 - kind: fix
-- message: Fix session refresh race on concurrent tabs (#4806)
-- checksum: 9aaa6051ddaf4a80417eb0f91d921edbf497b020e0b0daf7423e621e6d3b8823
+- message: fix: Fix prisma client singleton hot-reload leak (#4807)
+- checksum: c98f7f93bfb90450b8c8596ab2dbe78356dd37a8e97967ce78c2047fba870830
