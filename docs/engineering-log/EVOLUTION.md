@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3794 / 37897
+Progress: 3795 / 37897
 
-- `2022-12-07T08:06:52Z` — **Grace Osei**: Fix unique email constraint across tenants (#4755)
 - `2022-12-07T09:30:28Z` — **Priya Nair**: feat: Add PostgreSQL docker compose service behind feature flag
 - `2022-12-07T09:57:54Z` — **Hannah Lind**: Add integration test for health endpoints (#4757)
 - `2022-12-07T10:24:17Z` — **Leo Petrov**: test: Add auth login happy-path test for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 3794 / 37897
 - `2022-12-08T12:44:43Z` — **Riley Brooks**: Fix invite token expiry timezone bug after incident review
 - `2022-12-08T12:48:19Z` — **Kai Nakamura**: chore: Sync .env.example with new auth vars
 - `2022-12-08T13:04:07Z` — **Grace Osei**: Add user authentication registration endpoint across packages
+- `2022-12-08T13:34:27Z` — **Amira Hassan**: feat: Add role and permission seed data
