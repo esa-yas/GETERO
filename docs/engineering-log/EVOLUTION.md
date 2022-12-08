@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3807 / 37897
+Progress: 3808 / 37897
 
-- `2022-12-07T16:25:40Z` — **Sofia Park**: Document architecture decision for monorepo behind feature flag
 - `2022-12-07T16:34:17Z` — **Kai Nakamura**: Clarify local development bootstrap steps after incident review
 - `2022-12-07T16:35:14Z` — **Priya Nair**: refactor: Refactor auth service into modular handlers
 - `2022-12-07T16:42:14Z` — **Priya Nair**: Fix unique email constraint across tenants
@@ -44,3 +43,4 @@ Progress: 3807 / 37897
 - `2022-12-08T20:24:34Z` — **Kai Nakamura**: chore: Pin pnpm workspace package versions in API gateway
 - `2022-12-08T20:29:02Z` — **Jonah Blake**: Fix session refresh race on concurrent tabs (#4806)
 - `2022-12-08T20:41:28Z` — **Kai Nakamura**: fix: Fix prisma client singleton hot-reload leak (#4807)
+- `2022-12-08T22:19:50Z` — **Elena Rossi**: Add RBAC middleware for protected routes across packages
