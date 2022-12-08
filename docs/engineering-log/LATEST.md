@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3787
-- when: 2022-12-08T11:29:09Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 3788
+- when: 2022-12-08T11:45:03Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: security
-- message: security: Add rate limiting to auth endpoints
-- checksum: e13e8203a8484a214e4004096d881784d45353e6eb23e1a088919ffd224276d4
+- kind: feat
+- message: Add PostgreSQL docker compose service in API gateway
+- checksum: 9e55e05a03e658d620a46ff8f326e0b61c29044011920af700c2d7f1bd98a264
