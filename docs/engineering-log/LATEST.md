@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3784
-- when: 2022-12-08T09:25:47Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 3785
+- when: 2022-12-08T10:49:21Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add department model and CRUD routes
-- checksum: 2817bc774fcb501ce503d56d20de10447594c7b08ddaf9d89334d0bdfa475a10
+- kind: perf
+- message: perf: Optimize organization membership lookup
+- checksum: 42ee688a1fd2c4bd8bd9b29ddc732956c102109563281ad59111c567a656d84a
