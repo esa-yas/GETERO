@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3788
-- when: 2022-12-08T11:45:03Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 3789
+- when: 2022-12-08T12:10:02Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: feat
-- message: Add PostgreSQL docker compose service in API gateway
-- checksum: 9e55e05a03e658d620a46ff8f326e0b61c29044011920af700c2d7f1bd98a264
+- kind: docs
+- message: docs: Update contributing guidelines for API modules
+- checksum: 375ea8a37f45a028cbbb7c54bf794bd806e06f1be67f578af3c910fbe626247f
