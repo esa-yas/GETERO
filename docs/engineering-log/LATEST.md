@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3795
-- when: 2022-12-08T13:34:27Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 3796
+- when: 2022-12-08T15:20:13Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add role and permission seed data
-- checksum: e43f48be667a2fa4bdbcfca4831429c1ceeda7472312d19ad0423e14084b0d5e
+- message: Add structured logging with request ids behind feature flag
+- checksum: 589455af1f31991a665d3a3722578b9407ab28952e6798f506c3cfa6a929e51c
