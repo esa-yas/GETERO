@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3805
-- when: 2022-12-08T20:24:34Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 3806
+- when: 2022-12-08T20:29:02Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Pin pnpm workspace package versions in API gateway
-- checksum: ed0d55cb89bc970163a90d3d511d3760efa693180cc32ce1c1565b9254675004
+- kind: fix
+- message: Fix session refresh race on concurrent tabs (#4806)
+- checksum: 9aaa6051ddaf4a80417eb0f91d921edbf497b020e0b0daf7423e621e6d3b8823
