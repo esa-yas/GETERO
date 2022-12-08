@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3780
-- when: 2022-12-08T05:25:02Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 3781
+- when: 2022-12-08T05:47:38Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix password hash comparison timing leak path after incident review
-- checksum: e5d5129291f526fc3ae95c48b030f35e1176da7884d1704da75afcb77e744aa6
+- kind: chore
+- message: chore: Adjust CI cache keys for node modules across packages
+- checksum: 5ba354d4fde85660b470db9fa1acaad5b41513569fd8ea5eeba51208f73140c3
