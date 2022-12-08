@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3799
-- when: 2022-12-08T17:53:43Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 3800
+- when: 2022-12-08T18:04:30Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add JWT access token issuance
-- checksum: f7c7601f18ff8e26665817ee24be87a5ad8310163203a9283d21cbd02c32225c
+- kind: chore
+- message: Add prettier and editorconfig defaults with better error codes
+- checksum: 3c7c8b20342ffe874bd2d147fad8d40936b9387f821a0dcb576270473181cd91
