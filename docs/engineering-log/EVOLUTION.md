@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3808 / 37897
+Progress: 3809 / 37897
 
-- `2022-12-07T16:34:17Z` — **Kai Nakamura**: Clarify local development bootstrap steps after incident review
 - `2022-12-07T16:35:14Z` — **Priya Nair**: refactor: Refactor auth service into modular handlers
 - `2022-12-07T16:42:14Z` — **Priya Nair**: Fix unique email constraint across tenants
 - `2022-12-07T17:30:32Z` — **Kai Nakamura**: test: Add organization isolation query tests
@@ -44,3 +43,4 @@ Progress: 3808 / 37897
 - `2022-12-08T20:29:02Z` — **Jonah Blake**: Fix session refresh race on concurrent tabs (#4806)
 - `2022-12-08T20:41:28Z` — **Kai Nakamura**: fix: Fix prisma client singleton hot-reload leak (#4807)
 - `2022-12-08T22:19:50Z` — **Elena Rossi**: Add RBAC middleware for protected routes across packages
+- `2022-12-08T23:05:16Z` — **Kai Nakamura**: Cache permission sets in request context behind feature flag
