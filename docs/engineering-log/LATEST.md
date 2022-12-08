@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3781
-- when: 2022-12-08T05:47:38Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 3782
+- when: 2022-12-08T07:19:32Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Adjust CI cache keys for node modules across packages
-- checksum: 5ba354d4fde85660b470db9fa1acaad5b41513569fd8ea5eeba51208f73140c3
+- kind: feat
+- message: Add environment config validation with zod
+- checksum: 031bb248cd48cd636963304785c13dd9ca814bf2d5af956d7025833f673f9364
