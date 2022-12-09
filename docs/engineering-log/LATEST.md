@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3820
-- when: 2022-12-09T09:17:07Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 3821
+- when: 2022-12-09T10:13:19Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor error response envelope format for multi-tenant path
-- checksum: f499d688b99b1b09903b79ffd2ef63174e04b6a12dad9e4db56db2c20f7f75e1
+- kind: fix
+- message: fix: Fix CORS credentials for local web origin
+- checksum: b2ac0b47e071204c492e942e7ffe7078304c79b824037418e4f40042b42227b4
