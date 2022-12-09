@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3816 / 37897
+Progress: 3817 / 37897
 
-- `2022-12-07T19:46:49Z` — **Priya Nair**: feat: Add role and permission seed data across packages
 - `2022-12-07T20:35:27Z` — **Leo Petrov**: perf: Add composite index on users.email with better error codes
 - `2022-12-08T01:25:33Z` — **Leo Petrov**: Update contributing guidelines for API modules behind feature flag
 - `2022-12-08T05:25:02Z` — **Elena Rossi**: fix: Fix password hash comparison timing leak path after incident review
@@ -44,3 +43,4 @@ Progress: 3816 / 37897
 - `2022-12-09T05:52:28Z` — **Priya Nair**: Optimize organization membership lookup
 - `2022-12-09T07:12:35Z` — **Priya Nair**: Fix missing index on audit_logs.created_at across packages
 - `2022-12-09T07:14:13Z` — **Diego Alvarez**: Update contributing guidelines for API modules with better error codes
+- `2022-12-09T07:55:14Z` — **Priya Nair**: chore: Pin pnpm workspace package versions
