@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3827 / 37897
+Progress: 3828 / 37897
 
-- `2022-12-08T11:45:03Z` — **Jonah Blake**: Add PostgreSQL docker compose service in API gateway
 - `2022-12-08T12:10:02Z` — **Kai Nakamura**: docs: Update contributing guidelines for API modules
 - `2022-12-08T12:26:40Z` — **Grace Osei**: test: Add organization isolation query tests
 - `2022-12-08T12:39:58Z` — **Noah Okonkwo**: feat: Add login page and auth form validation
@@ -44,3 +43,4 @@ Progress: 3827 / 37897
 - `2022-12-09T11:28:48Z` — **Ava Chen**: perf: Reduce N+1 on team member listing with better error codes
 - `2022-12-09T11:54:20Z` — **Diego Alvarez**: Fix password hash comparison timing leak path
 - `2022-12-09T12:22:27Z` — **Ava Chen**: docs: Document architecture decision for monorepo in API gateway
+- `2022-12-09T13:27:00Z` — **Amira Hassan**: Add refresh token rotation scaffold behind feature flag
