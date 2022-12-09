@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3810 / 37897
+Progress: 3811 / 37897
 
-- `2022-12-07T16:42:14Z` — **Priya Nair**: Fix unique email constraint across tenants
 - `2022-12-07T17:30:32Z` — **Kai Nakamura**: test: Add organization isolation query tests
 - `2022-12-07T17:37:10Z` — **Kai Nakamura**: security: Add rate limiting to auth endpoints for multi-tenant path
 - `2022-12-07T18:19:21Z` — **Riley Brooks**: feat: Add monorepo workspace bootstrap with better error codes
@@ -44,3 +43,4 @@ Progress: 3810 / 37897
 - `2022-12-08T22:19:50Z` — **Elena Rossi**: Add RBAC middleware for protected routes across packages
 - `2022-12-08T23:05:16Z` — **Kai Nakamura**: Cache permission sets in request context behind feature flag
 - `2022-12-09T00:31:12Z` — **Leo Petrov**: fix: Fix session refresh race on concurrent tabs in API gateway
+- `2022-12-09T01:30:01Z` — **Grace Osei**: Upgrade TypeScript toolchain behind feature flag
