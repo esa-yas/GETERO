@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3814 / 37897
+Progress: 3815 / 37897
 
-- `2022-12-07T18:21:02Z` — **Priya Nair**: fix: Fix password hash comparison timing leak path across packages
 - `2022-12-07T18:49:32Z` — **Hannah Lind**: test: Add unit tests for password hashing helpers across packages
 - `2022-12-07T19:46:49Z` — **Priya Nair**: feat: Add role and permission seed data across packages
 - `2022-12-07T20:35:27Z` — **Leo Petrov**: perf: Add composite index on users.email with better error codes
@@ -44,3 +43,4 @@ Progress: 3814 / 37897
 - `2022-12-09T03:51:30Z` — **Riley Brooks**: Add auth login happy-path test in API gateway
 - `2022-12-09T05:11:45Z` — **Priya Nair**: Update contributing guidelines for API modules
 - `2022-12-09T05:52:28Z` — **Priya Nair**: Optimize organization membership lookup
+- `2022-12-09T07:12:35Z` — **Priya Nair**: Fix missing index on audit_logs.created_at across packages
