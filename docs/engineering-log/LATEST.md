@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3846
-- when: 2022-12-09T21:02:23Z
+- commit_index: 3847
+- when: 2022-12-09T21:38:13Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix session refresh race on concurrent tabs behind feature flag
-- checksum: e6dad285c2cec7fc2d3367df1ac2ada5c2b5a7e7a6f236a3a17d0263f45255e8
+- kind: docs
+- message: Add ADR for JWT session strategy for multi-tenant path
+- checksum: 5e52605263423a006e15febe53f92e003980b8862af67ac2fd30ba6baaf31ae5
