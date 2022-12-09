@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3840 / 37897
+Progress: 3841 / 37897
 
-- `2022-12-08T18:21:15Z` — **Elena Rossi**: Add login page and auth form validation for multi-tenant path
 - `2022-12-08T19:08:24Z` — **Marcus Webb**: Add login page and auth form validation
 - `2022-12-08T19:12:30Z` — **Elena Rossi**: refactor: Refactor tenant middleware shared helper
 - `2022-12-08T19:59:32Z` — **Kai Nakamura**: Update contributing guidelines for API modules (#4804)
@@ -44,3 +43,4 @@ Progress: 3840 / 37897
 - `2022-12-09T17:15:38Z` — **Leo Petrov**: Sanitize error messages in production mode
 - `2022-12-09T17:27:48Z` — **Elena Rossi**: Add PostgreSQL docker compose service after incident review
 - `2022-12-09T17:44:46Z` — **Marcus Webb**: chore: Upgrade TypeScript toolchain
+- `2022-12-09T17:57:35Z` — **Amira Hassan**: Fix department soft-delete filtering
