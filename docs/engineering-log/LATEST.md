@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3835
-- when: 2022-12-09T16:22:02Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 3836
+- when: 2022-12-09T16:45:57Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor tenant middleware shared helper
-- checksum: f1021f89a9cd2281434c9f1d01c3a843877704d671fc96b2e9a59942c4352c09
+- kind: feat
+- message: feat: Add initial Prisma schema for organizations
+- checksum: fd2ed5bc34bcdde043048698fecd34b6f084afd9533f531e6aa08b1f869e69b4
