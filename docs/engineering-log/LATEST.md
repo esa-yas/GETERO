@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3815
-- when: 2022-12-09T07:12:35Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 3816
+- when: 2022-12-09T07:14:13Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix missing index on audit_logs.created_at across packages
-- checksum: 5118f4e0597a596721cdee81eb81b46820a0b91abbba985d76b2068aad87a79b
+- kind: docs
+- message: Update contributing guidelines for API modules with better error codes
+- checksum: 9a4901f3b4a33801ea51d2c284da343dad6333d87aec5f3fcfe0b5d710dc41a5
