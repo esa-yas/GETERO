@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3824 / 37897
+Progress: 3825 / 37897
 
-- `2022-12-08T10:49:21Z` — **Riley Brooks**: perf: Optimize organization membership lookup
 - `2022-12-08T11:07:05Z` — **Riley Brooks**: feat: Add activity tracking event emitter in API gateway
 - `2022-12-08T11:29:09Z` — **Hannah Lind**: security: Add rate limiting to auth endpoints
 - `2022-12-08T11:45:03Z` — **Jonah Blake**: Add PostgreSQL docker compose service in API gateway
@@ -44,3 +43,4 @@ Progress: 3824 / 37897
 - `2022-12-09T10:27:50Z` — **Leo Petrov**: feat: Add activity tracking event emitter with better error codes
 - `2022-12-09T10:37:20Z` — **Ava Chen**: fix: Fix CORS credentials for local web origin behind feature flag
 - `2022-12-09T10:41:55Z` — **Hannah Lind**: Add user authentication registration endpoint
+- `2022-12-09T11:28:48Z` — **Ava Chen**: perf: Reduce N+1 on team member listing with better error codes

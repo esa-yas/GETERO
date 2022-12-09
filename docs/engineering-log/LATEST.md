@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3824
-- when: 2022-12-09T10:41:55Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 3825
+- when: 2022-12-09T11:28:48Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: feat
-- message: Add user authentication registration endpoint
-- checksum: dcda744061757c5f7acc8a1bbd42e4085e0e0c79b7336adda21982508635583b
+- kind: perf
+- message: perf: Reduce N+1 on team member listing with better error codes
+- checksum: 6c05e682cced58537f0b91e5d8b6ee2f8c765df2961961408d4e7cea15310b29
