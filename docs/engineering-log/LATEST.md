@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3817
-- when: 2022-12-09T07:55:14Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 3818
+- when: 2022-12-09T08:29:23Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Pin pnpm workspace package versions
-- checksum: 2a630170d0e0c0475c3b4a99c28d426d01ac8bd349d22b277d4ee3fc0de604d5
+- kind: refactor
+- message: Refactor error response envelope format (#4818)
+- checksum: 6ea1cf664838159e36dbe565b30faf3dd94c674e3247fd25e9b200dd38bc3748
