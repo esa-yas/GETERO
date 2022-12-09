@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3836
-- when: 2022-12-09T16:45:57Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 3837
+- when: 2022-12-09T17:07:02Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add initial Prisma schema for organizations
-- checksum: fd2ed5bc34bcdde043048698fecd34b6f084afd9533f531e6aa08b1f869e69b4
+- kind: chore
+- message: Upgrade TypeScript toolchain in API gateway
+- checksum: fd28d8384c9ca094c85da10f357a77666c49fe18f272894bd36fc444477621a8
