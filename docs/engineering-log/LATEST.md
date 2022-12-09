@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3809
-- when: 2022-12-08T23:05:16Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 3810
+- when: 2022-12-09T00:31:12Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: perf
-- message: Cache permission sets in request context behind feature flag
-- checksum: c4cb054786c566521afc7f787f21630514e88edecf3bcf2ea6c1513ac1794893
+- kind: fix
+- message: fix: Fix session refresh race on concurrent tabs in API gateway
+- checksum: 98b5e78ea5cc16a51695da2f3b5524e1206b95ae927503f81f362bdb84717712
