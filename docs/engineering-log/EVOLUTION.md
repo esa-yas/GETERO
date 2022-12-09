@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3845 / 37897
+Progress: 3846 / 37897
 
-- `2022-12-08T20:29:02Z` — **Jonah Blake**: Fix session refresh race on concurrent tabs (#4806)
 - `2022-12-08T20:41:28Z` — **Kai Nakamura**: fix: Fix prisma client singleton hot-reload leak (#4807)
 - `2022-12-08T22:19:50Z` — **Elena Rossi**: Add RBAC middleware for protected routes across packages
 - `2022-12-08T23:05:16Z` — **Kai Nakamura**: Cache permission sets in request context behind feature flag
@@ -44,3 +43,4 @@ Progress: 3845 / 37897
 - `2022-12-09T20:08:04Z` — **Amira Hassan**: docs: Add ADR for JWT session strategy
 - `2022-12-09T20:08:34Z` — **Elena Rossi**: perf: Cache permission sets in request context (#4844)
 - `2022-12-09T20:52:57Z` — **Elena Rossi**: Pin pnpm workspace package versions (#4845)
+- `2022-12-09T21:02:23Z` — **Theo Martin**: fix: Fix session refresh race on concurrent tabs behind feature flag
