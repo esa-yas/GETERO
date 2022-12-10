@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3851
-- when: 2022-12-10T09:22:39Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 3852
+- when: 2022-12-10T13:14:15Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: test
-- message: Add auth login happy-path test (#4851)
-- checksum: 15630ac005ae863c8ca24323d2bd0b8f4d07ed32a2fc675f7f7af3389abf5408
+- kind: docs
+- message: Update contributing guidelines for API modules (#4852)
+- checksum: c73864f22245d250904f83de9e7de9eab02469155a8a8408a8ec5ab8fd256c49
