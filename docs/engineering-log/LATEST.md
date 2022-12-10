@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3850
-- when: 2022-12-10T08:23:25Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 3851
+- when: 2022-12-10T09:22:39Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: feat
-- message: Add OpenAPI swagger plugin registration after incident review
-- checksum: 5e7ce13c6db0cd4a2798765010e2195af5d00181010bb6aa64497dda83bda3ce
+- kind: test
+- message: Add auth login happy-path test (#4851)
+- checksum: 15630ac005ae863c8ca24323d2bd0b8f4d07ed32a2fc675f7f7af3389abf5408
