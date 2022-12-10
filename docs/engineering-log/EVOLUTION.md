@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3848 / 37897
+Progress: 3849 / 37897
 
-- `2022-12-08T23:05:16Z` — **Kai Nakamura**: Cache permission sets in request context behind feature flag
 - `2022-12-09T00:31:12Z` — **Leo Petrov**: fix: Fix session refresh race on concurrent tabs in API gateway
 - `2022-12-09T01:30:01Z` — **Grace Osei**: Upgrade TypeScript toolchain behind feature flag
 - `2022-12-09T03:51:30Z` — **Riley Brooks**: Add auth login happy-path test in API gateway
@@ -44,3 +43,4 @@ Progress: 3848 / 37897
 - `2022-12-09T21:02:23Z` — **Theo Martin**: fix: Fix session refresh race on concurrent tabs behind feature flag
 - `2022-12-09T21:38:13Z` — **Theo Martin**: Add ADR for JWT session strategy for multi-tenant path
 - `2022-12-09T21:52:58Z` — **Marcus Webb**: fix: Fix JWT expiry skew between api nodes across packages
+- `2022-12-10T07:51:40Z` — **Jonah Blake**: Add initial Prisma schema for organizations behind feature flag

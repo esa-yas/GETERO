@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3848
-- when: 2022-12-09T21:52:58Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 3849
+- when: 2022-12-10T07:51:40Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix JWT expiry skew between api nodes across packages
-- checksum: 18674242d237f23b94831c2021ce7eb48a76f0b92f14f07dd721ed32f2175473
+- kind: feat
+- message: Add initial Prisma schema for organizations behind feature flag
+- checksum: c351f7ace60b630a79005193a30480150be8c1bded2a76f530390c58f7ea4bf4
