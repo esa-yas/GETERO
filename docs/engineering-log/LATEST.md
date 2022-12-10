@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3855
-- when: 2022-12-10T20:00:04Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 3856
+- when: 2022-12-10T21:47:32Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add organization isolation query tests
-- checksum: e534922dfe49a96bf0e534a67e9467c9b9d423490bf3925e1384b9599ac5d93f
+- kind: perf
+- message: perf: Reduce N+1 on team member listing
+- checksum: d52ed4b2480b74f1b3354f98e209d18a6958f95b33e72ddbaad7593671bfa5f1
