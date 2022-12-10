@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3852
-- when: 2022-12-10T13:14:15Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 3853
+- when: 2022-12-10T16:05:11Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: docs
-- message: Update contributing guidelines for API modules (#4852)
-- checksum: c73864f22245d250904f83de9e7de9eab02469155a8a8408a8ec5ab8fd256c49
+- kind: chore
+- message: chore: Sync .env.example with new auth vars after incident review
+- checksum: fff29cccbbd5010179fa3ad3700d34bf89184b04a1ae15816baed47b9f5b2857
