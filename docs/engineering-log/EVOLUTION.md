@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3860 / 37897
+Progress: 3861 / 37897
 
-- `2022-12-09T10:13:19Z` — **Grace Osei**: fix: Fix CORS credentials for local web origin
 - `2022-12-09T10:27:50Z` — **Leo Petrov**: feat: Add activity tracking event emitter with better error codes
 - `2022-12-09T10:37:20Z` — **Ava Chen**: fix: Fix CORS credentials for local web origin behind feature flag
 - `2022-12-09T10:41:55Z` — **Hannah Lind**: Add user authentication registration endpoint
@@ -44,3 +43,4 @@ Progress: 3860 / 37897
 - `2022-12-11T05:04:38Z` — **Amira Hassan**: security: Enforce helmet security headers on API behind feature flag
 - `2022-12-11T08:35:27Z` — **Priya Nair**: test: Add organization isolation query tests
 - `2022-12-11T10:54:29Z` — **Sofia Park**: Add composite index on users.email behind feature flag
+- `2022-12-11T10:58:08Z` — **Theo Martin**: Update contributing guidelines for API modules (#4861)
