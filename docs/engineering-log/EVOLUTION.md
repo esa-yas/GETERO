@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3867 / 37897
+Progress: 3868 / 37897
 
-- `2022-12-09T13:27:00Z` — **Amira Hassan**: Add refresh token rotation scaffold behind feature flag
 - `2022-12-09T14:09:05Z` — **Grace Osei**: fix: Fix missing index on audit_logs.created_at
 - `2022-12-09T14:25:27Z` — **Noah Okonkwo**: Document architecture decision for monorepo
 - `2022-12-09T14:51:35Z` — **Noah Okonkwo**: feat: Add activity tracking event emitter for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 3867 / 37897
 - `2022-12-11T12:51:20Z` — **Leo Petrov**: Add audit log table and write helper (#4865)
 - `2022-12-11T13:59:18Z` — **Leo Petrov**: security: Rotate default JWT secrets in examples only across packages
 - `2022-12-11T14:41:49Z` — **Grace Osei**: feat: Add JWT access token issuance across packages
+- `2022-12-11T15:53:05Z` — **Leo Petrov**: fix: Fix invite token expiry timezone bug after incident review
