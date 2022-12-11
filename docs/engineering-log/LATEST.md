@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3859
-- when: 2022-12-11T08:35:27Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 3860
+- when: 2022-12-11T10:54:29Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add organization isolation query tests
-- checksum: e1ed76d3976952b941953f323f6e505b65289f87b70ac5b10ebcfc02f6774f6c
+- kind: perf
+- message: Add composite index on users.email behind feature flag
+- checksum: 970ea8525b408c79553f1a680fbadfa16f0a4db33c36d3c3ab869304cc2d6bb7
