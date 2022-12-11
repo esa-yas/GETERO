@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3869
-- when: 2022-12-11T16:43:08Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 3870
+- when: 2022-12-11T19:56:40Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: docs
-- message: Add ADR for JWT session strategy in API gateway
-- checksum: 9b729481f528361e41bcf9c986dcf0faec1c5035a89b61cd55c8771598884185
+- kind: test
+- message: Add unit tests for password hashing helpers in API gateway
+- checksum: a88437aaceeb681d354b3c082da24588c10e341b1444aa0c2183c12fb6e29b43
