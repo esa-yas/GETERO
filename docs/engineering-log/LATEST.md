@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3861
-- when: 2022-12-11T10:58:08Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 3862
+- when: 2022-12-11T11:07:30Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: docs
-- message: Update contributing guidelines for API modules (#4861)
-- checksum: a8dea1e066bf8e1a9e75d184f7759fe06230b9c00c9739e88812ab19a9584818
+- kind: feat
+- message: Add Next.js app shell and routing behind feature flag
+- checksum: 3a956c254d9970468a4db85e76a5342abf5ff1fe2bfd519b623c49dc90df9a7d
