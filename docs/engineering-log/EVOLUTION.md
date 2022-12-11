@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3863 / 37897
+Progress: 3864 / 37897
 
-- `2022-12-09T10:41:55Z` — **Hannah Lind**: Add user authentication registration endpoint
 - `2022-12-09T11:28:48Z` — **Ava Chen**: perf: Reduce N+1 on team member listing with better error codes
 - `2022-12-09T11:54:20Z` — **Diego Alvarez**: Fix password hash comparison timing leak path
 - `2022-12-09T12:22:27Z` — **Ava Chen**: docs: Document architecture decision for monorepo in API gateway
@@ -44,3 +43,4 @@ Progress: 3863 / 37897
 - `2022-12-11T10:58:08Z` — **Theo Martin**: Update contributing guidelines for API modules (#4861)
 - `2022-12-11T11:07:30Z` — **Jonah Blake**: Add Next.js app shell and routing behind feature flag
 - `2022-12-11T11:22:02Z` — **Ava Chen**: chore: Pin pnpm workspace package versions
+- `2022-12-11T12:07:32Z` — **Marcus Webb**: Add RBAC deny-path coverage
