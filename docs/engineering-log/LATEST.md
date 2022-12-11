@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3862
-- when: 2022-12-11T11:07:30Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 3863
+- when: 2022-12-11T11:22:02Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: feat
-- message: Add Next.js app shell and routing behind feature flag
-- checksum: 3a956c254d9970468a4db85e76a5342abf5ff1fe2bfd519b623c49dc90df9a7d
+- kind: chore
+- message: chore: Pin pnpm workspace package versions
+- checksum: 33699cb83301dd9bd7713225b88adfb0cc57e65954cdafe95ec7e810522a51b4
