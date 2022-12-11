@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3866 / 37897
+Progress: 3867 / 37897
 
-- `2022-12-09T12:22:27Z` — **Ava Chen**: docs: Document architecture decision for monorepo in API gateway
 - `2022-12-09T13:27:00Z` — **Amira Hassan**: Add refresh token rotation scaffold behind feature flag
 - `2022-12-09T14:09:05Z` — **Grace Osei**: fix: Fix missing index on audit_logs.created_at
 - `2022-12-09T14:25:27Z` — **Noah Okonkwo**: Document architecture decision for monorepo
@@ -44,3 +43,4 @@ Progress: 3866 / 37897
 - `2022-12-11T12:07:32Z` — **Marcus Webb**: Add RBAC deny-path coverage
 - `2022-12-11T12:51:20Z` — **Leo Petrov**: Add audit log table and write helper (#4865)
 - `2022-12-11T13:59:18Z` — **Leo Petrov**: security: Rotate default JWT secrets in examples only across packages
+- `2022-12-11T14:41:49Z` — **Grace Osei**: feat: Add JWT access token issuance across packages
