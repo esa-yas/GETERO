@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3883
-- when: 2022-12-12T11:03:31Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 3884
+- when: 2022-12-12T11:31:20Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: feat
-- message: Add tenant context resolver from JWT claims behind feature flag
-- checksum: f36d71ef9c9c4f07d2308cb3017bc14eb2bee0d34cd2f3f6866689d38536aaed
+- kind: chore
+- message: Add prettier and editorconfig defaults for multi-tenant path
+- checksum: bcc67f38e2a22c7de259ad3f6f959003ee0bd5cd713a571375577d47431fa340
