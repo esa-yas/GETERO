@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3879
-- when: 2022-12-12T07:42:22Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 3880
+- when: 2022-12-12T08:02:01Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix password hash comparison timing leak path
-- checksum: 999915874d81112ba5d977549667b46c28e504358fe5f2d3edb3e225f0ce81ae
+- kind: feat
+- message: feat: Add organization create/list API (#4880)
+- checksum: a31d6b29638f2474fb2d461c2b9c8fc44012cfa168dbda6d781ec522719e21eb
