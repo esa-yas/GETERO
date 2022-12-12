@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3888 / 37897
+Progress: 3889 / 37897
 
-- `2022-12-10T07:51:40Z` — **Jonah Blake**: Add initial Prisma schema for organizations behind feature flag
 - `2022-12-10T08:23:25Z` — **Theo Martin**: Add OpenAPI swagger plugin registration after incident review
 - `2022-12-10T09:22:39Z` — **Grace Osei**: Add auth login happy-path test (#4851)
 - `2022-12-10T13:14:15Z` — **Riley Brooks**: Update contributing guidelines for API modules (#4852)
@@ -44,3 +43,4 @@ Progress: 3888 / 37897
 - `2022-12-12T11:50:24Z` — **Kai Nakamura**: Add unit tests for password hashing helpers after incident review
 - `2022-12-12T12:03:02Z` — **Riley Brooks**: fix: Fix password hash comparison timing leak path for multi-tenant path
 - `2022-12-12T12:12:09Z` — **Diego Alvarez**: test: Add unit tests for password hashing helpers with better error codes
+- `2022-12-12T12:36:59Z` — **Amira Hassan**: test: Add organization isolation query tests for multi-tenant path
