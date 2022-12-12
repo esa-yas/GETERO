@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3872
-- when: 2022-12-12T01:24:17Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 3873
+- when: 2022-12-12T03:46:59Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix invite token expiry timezone bug
-- checksum: 0a074307383a89a7d8c878f713696103dd9899efb9fc772d85e1f2b001306bfd
+- kind: feat
+- message: Add RBAC middleware for protected routes (#4873)
+- checksum: 66086a6309d60ae17702a946cbf2e2f7118c88d512d90c659a19d307765f4b9f
