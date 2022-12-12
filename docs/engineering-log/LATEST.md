@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3897
-- when: 2022-12-12T15:48:13Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 3898
+- when: 2022-12-12T17:07:41Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Clarify local development bootstrap steps for multi-tenant path
-- checksum: cf07b993495061607c26b2d4190ccbd2f100eb471d0d24b87f34b8c43ce393d6
+- kind: feat
+- message: Add RBAC middleware for protected routes
+- checksum: 0cf85bbf136a468496a7e02960a1b76a8c60c664d6aed2fbb6358f2fcb3c7520

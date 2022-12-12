@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3897 / 37897
+Progress: 3898 / 37897
 
-- `2022-12-11T05:04:38Z` — **Amira Hassan**: security: Enforce helmet security headers on API behind feature flag
 - `2022-12-11T08:35:27Z` — **Priya Nair**: test: Add organization isolation query tests
 - `2022-12-11T10:54:29Z` — **Sofia Park**: Add composite index on users.email behind feature flag
 - `2022-12-11T10:58:08Z` — **Theo Martin**: Update contributing guidelines for API modules (#4861)
@@ -44,3 +43,4 @@ Progress: 3897 / 37897
 - `2022-12-12T14:47:46Z` — **Priya Nair**: test: Add integration test for health endpoints with better error codes
 - `2022-12-12T15:44:46Z` — **Leo Petrov**: docs: Clarify local development bootstrap steps
 - `2022-12-12T15:48:13Z` — **Sofia Park**: docs: Clarify local development bootstrap steps for multi-tenant path
+- `2022-12-12T17:07:41Z` — **Amira Hassan**: Add RBAC middleware for protected routes
