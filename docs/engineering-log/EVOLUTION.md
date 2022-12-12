@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3898 / 37897
+Progress: 3899 / 37897
 
-- `2022-12-11T08:35:27Z` — **Priya Nair**: test: Add organization isolation query tests
 - `2022-12-11T10:54:29Z` — **Sofia Park**: Add composite index on users.email behind feature flag
 - `2022-12-11T10:58:08Z` — **Theo Martin**: Update contributing guidelines for API modules (#4861)
 - `2022-12-11T11:07:30Z` — **Jonah Blake**: Add Next.js app shell and routing behind feature flag
@@ -44,3 +43,4 @@ Progress: 3898 / 37897
 - `2022-12-12T15:44:46Z` — **Leo Petrov**: docs: Clarify local development bootstrap steps
 - `2022-12-12T15:48:13Z` — **Sofia Park**: docs: Clarify local development bootstrap steps for multi-tenant path
 - `2022-12-12T17:07:41Z` — **Amira Hassan**: Add RBAC middleware for protected routes
+- `2022-12-12T17:10:15Z` — **Kai Nakamura**: Add unit tests for password hashing helpers
