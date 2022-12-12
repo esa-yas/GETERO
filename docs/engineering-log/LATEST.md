@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3890
-- when: 2022-12-12T12:56:12Z
+- commit_index: 3891
+- when: 2022-12-12T13:10:21Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: test
-- message: Add organization isolation query tests for multi-tenant path
-- checksum: 71c1620a1abf3f3df5f38d0400c6050f051fd75c70c0eda4d268b91b43789d0e
+- kind: refactor
+- message: refactor: Refactor error response envelope format
+- checksum: a2cd7d2187406d7b18732f20144be5af24b2acca40b8d2583d544cb5c4abdad0
