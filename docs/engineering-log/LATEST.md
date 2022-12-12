@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3900
-- when: 2022-12-12T17:12:47Z
+- commit_index: 3901
+- when: 2022-12-12T22:03:48Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: feat
-- message: Add refresh token rotation scaffold
-- checksum: f29373bb2611b4de232ab8473f47d5e428315174bd5e0f20763868c9402c269c
+- kind: refactor
+- message: refactor: Restructure packages shared types layout behind feature flag
+- checksum: 97428e914392bad4f6f2874ab9e41d9d69cd101f5cb1621139449d64be187289

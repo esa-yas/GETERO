@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3900 / 37897
+Progress: 3901 / 37897
 
-- `2022-12-11T10:58:08Z` — **Theo Martin**: Update contributing guidelines for API modules (#4861)
 - `2022-12-11T11:07:30Z` — **Jonah Blake**: Add Next.js app shell and routing behind feature flag
 - `2022-12-11T11:22:02Z` — **Ava Chen**: chore: Pin pnpm workspace package versions
 - `2022-12-11T12:07:32Z` — **Marcus Webb**: Add RBAC deny-path coverage
@@ -44,3 +43,4 @@ Progress: 3900 / 37897
 - `2022-12-12T17:07:41Z` — **Amira Hassan**: Add RBAC middleware for protected routes
 - `2022-12-12T17:10:15Z` — **Kai Nakamura**: Add unit tests for password hashing helpers
 - `2022-12-12T17:12:47Z` — **Diego Alvarez**: Add refresh token rotation scaffold
+- `2022-12-12T22:03:48Z` — **Diego Alvarez**: refactor: Restructure packages shared types layout behind feature flag
