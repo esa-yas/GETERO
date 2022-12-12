@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3878 / 37897
+Progress: 3879 / 37897
 
-- `2022-12-09T17:27:48Z` — **Elena Rossi**: Add PostgreSQL docker compose service after incident review
 - `2022-12-09T17:44:46Z` — **Marcus Webb**: chore: Upgrade TypeScript toolchain
 - `2022-12-09T17:57:35Z` — **Amira Hassan**: Fix department soft-delete filtering
 - `2022-12-09T18:16:32Z` — **Kai Nakamura**: Add Next.js app shell and routing behind feature flag
@@ -44,3 +43,4 @@ Progress: 3878 / 37897
 - `2022-12-12T06:50:30Z` — **Kai Nakamura**: Fix missing index on audit_logs.created_at for multi-tenant path
 - `2022-12-12T07:01:12Z` — **Priya Nair**: Add tenant context resolver from JWT claims in API gateway
 - `2022-12-12T07:17:32Z` — **Elena Rossi**: Update contributing guidelines for API modules
+- `2022-12-12T07:42:22Z` — **Marcus Webb**: Fix password hash comparison timing leak path
