@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3887 / 37897
+Progress: 3888 / 37897
 
-- `2022-12-09T21:52:58Z` — **Marcus Webb**: fix: Fix JWT expiry skew between api nodes across packages
 - `2022-12-10T07:51:40Z` — **Jonah Blake**: Add initial Prisma schema for organizations behind feature flag
 - `2022-12-10T08:23:25Z` — **Theo Martin**: Add OpenAPI swagger plugin registration after incident review
 - `2022-12-10T09:22:39Z` — **Grace Osei**: Add auth login happy-path test (#4851)
@@ -44,3 +43,4 @@ Progress: 3887 / 37897
 - `2022-12-12T11:46:44Z` — **Kai Nakamura**: Fix password hash comparison timing leak path (#4885)
 - `2022-12-12T11:50:24Z` — **Kai Nakamura**: Add unit tests for password hashing helpers after incident review
 - `2022-12-12T12:03:02Z` — **Riley Brooks**: fix: Fix password hash comparison timing leak path for multi-tenant path
+- `2022-12-12T12:12:09Z` — **Diego Alvarez**: test: Add unit tests for password hashing helpers with better error codes
