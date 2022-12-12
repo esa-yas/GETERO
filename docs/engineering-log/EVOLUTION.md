@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3880 / 37897
+Progress: 3881 / 37897
 
-- `2022-12-09T17:57:35Z` — **Amira Hassan**: Fix department soft-delete filtering
 - `2022-12-09T18:16:32Z` — **Kai Nakamura**: Add Next.js app shell and routing behind feature flag
 - `2022-12-09T20:08:04Z` — **Amira Hassan**: docs: Add ADR for JWT session strategy
 - `2022-12-09T20:08:34Z` — **Elena Rossi**: perf: Cache permission sets in request context (#4844)
@@ -44,3 +43,4 @@ Progress: 3880 / 37897
 - `2022-12-12T07:17:32Z` — **Elena Rossi**: Update contributing guidelines for API modules
 - `2022-12-12T07:42:22Z` — **Marcus Webb**: Fix password hash comparison timing leak path
 - `2022-12-12T08:02:01Z` — **Jonah Blake**: feat: Add organization create/list API (#4880)
+- `2022-12-12T09:15:06Z` — **Priya Nair**: feat: Add JWT access token issuance

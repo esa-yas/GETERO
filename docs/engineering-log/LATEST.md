@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3880
-- when: 2022-12-12T08:02:01Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 3881
+- when: 2022-12-12T09:15:06Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add organization create/list API (#4880)
-- checksum: a31d6b29638f2474fb2d461c2b9c8fc44012cfa168dbda6d781ec522719e21eb
+- message: feat: Add JWT access token issuance
+- checksum: a57bfe13091d7c9938aec755595763473d3a9619ee9c48f9930b062021f8b70a
