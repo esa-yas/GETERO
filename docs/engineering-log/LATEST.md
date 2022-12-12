@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3886
-- when: 2022-12-12T11:50:24Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 3887
+- when: 2022-12-12T12:03:02Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: test
-- message: Add unit tests for password hashing helpers after incident review
-- checksum: 3ec7499f45fe1ec134e164a6c3d6b75edd878c62a01ed93e0c0878250f89a294
+- kind: fix
+- message: fix: Fix password hash comparison timing leak path for multi-tenant path
+- checksum: db6f38f3c35e3d5939c308bdcc806699fbdf0c98f9f3c52b0db9ed9b8d896f61
