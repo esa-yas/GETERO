@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3896
-- when: 2022-12-12T15:44:46Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 3897
+- when: 2022-12-12T15:48:13Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
 - kind: docs
-- message: docs: Clarify local development bootstrap steps
-- checksum: fde34e3f82c073b4284ea4e51e01ca1321fac3d49d579e678b0551e2e262e149
+- message: docs: Clarify local development bootstrap steps for multi-tenant path
+- checksum: cf07b993495061607c26b2d4190ccbd2f100eb471d0d24b87f34b8c43ce393d6
