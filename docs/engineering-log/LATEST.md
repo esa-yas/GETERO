@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3884
-- when: 2022-12-12T11:31:20Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 3885
+- when: 2022-12-12T11:46:44Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: chore
-- message: Add prettier and editorconfig defaults for multi-tenant path
-- checksum: bcc67f38e2a22c7de259ad3f6f959003ee0bd5cd713a571375577d47431fa340
+- kind: fix
+- message: Fix password hash comparison timing leak path (#4885)
+- checksum: 001e726943661ddc69c0a0cafb935ec0a9e0777c2aec3d520a7e291f7b9affa6
