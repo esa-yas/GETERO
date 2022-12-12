@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3895
-- when: 2022-12-12T14:47:46Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 3896
+- when: 2022-12-12T15:44:46Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add integration test for health endpoints with better error codes
-- checksum: 667f5035c33d812ca6e6d725f75dc631f4c4980c2cc534925c6986b0356f678b
+- kind: docs
+- message: docs: Clarify local development bootstrap steps
+- checksum: fde34e3f82c073b4284ea4e51e01ca1321fac3d49d579e678b0551e2e262e149
