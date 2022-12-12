@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3871
-- when: 2022-12-12T01:11:26Z
+- commit_index: 3872
+- when: 2022-12-12T01:24:17Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add auth login happy-path test
-- checksum: ecc47e353da79ac33e6aa7f2c9409db4f489ae10a8cc75c956c333da78e1e37d
+- kind: fix
+- message: Fix invite token expiry timezone bug
+- checksum: 0a074307383a89a7d8c878f713696103dd9899efb9fc772d85e1f2b001306bfd
