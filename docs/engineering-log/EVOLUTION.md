@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3876 / 37897
+Progress: 3877 / 37897
 
-- `2022-12-09T17:07:02Z` — **Leo Petrov**: Upgrade TypeScript toolchain in API gateway
 - `2022-12-09T17:15:38Z` — **Leo Petrov**: Sanitize error messages in production mode
 - `2022-12-09T17:27:48Z` — **Elena Rossi**: Add PostgreSQL docker compose service after incident review
 - `2022-12-09T17:44:46Z` — **Marcus Webb**: chore: Upgrade TypeScript toolchain
@@ -44,3 +43,4 @@ Progress: 3876 / 37897
 - `2022-12-12T04:22:36Z` — **Elena Rossi**: chore: Add prettier and editorconfig defaults
 - `2022-12-12T06:23:28Z` — **Kai Nakamura**: Add role and permission seed data with better error codes
 - `2022-12-12T06:50:30Z` — **Kai Nakamura**: Fix missing index on audit_logs.created_at for multi-tenant path
+- `2022-12-12T07:01:12Z` — **Priya Nair**: Add tenant context resolver from JWT claims in API gateway
