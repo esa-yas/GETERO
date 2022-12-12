@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3899
-- when: 2022-12-12T17:10:15Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 3900
+- when: 2022-12-12T17:12:47Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: test
-- message: Add unit tests for password hashing helpers
-- checksum: 0c560f2815f7feba8a8fe3607d6d17b3273ad72c82cb325d01eb939658ac43d5
+- kind: feat
+- message: Add refresh token rotation scaffold
+- checksum: f29373bb2611b4de232ab8473f47d5e428315174bd5e0f20763868c9402c269c
