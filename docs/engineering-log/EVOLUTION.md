@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3892 / 37897
+Progress: 3893 / 37897
 
-- `2022-12-10T16:05:11Z` — **Theo Martin**: chore: Sync .env.example with new auth vars after incident review
 - `2022-12-10T16:11:28Z` — **Theo Martin**: feat: Add refresh token rotation scaffold
 - `2022-12-10T20:00:04Z` — **Kai Nakamura**: test: Add organization isolation query tests
 - `2022-12-10T21:47:32Z` — **Diego Alvarez**: perf: Reduce N+1 on team member listing
@@ -44,3 +43,4 @@ Progress: 3892 / 37897
 - `2022-12-12T12:56:12Z` — **Noah Okonkwo**: Add organization isolation query tests for multi-tenant path
 - `2022-12-12T13:10:21Z` — **Noah Okonkwo**: refactor: Refactor error response envelope format
 - `2022-12-12T13:12:04Z` — **Noah Okonkwo**: fix: Fix prisma client singleton hot-reload leak
+- `2022-12-12T13:25:39Z` — **Theo Martin**: Add RBAC middleware for protected routes across packages

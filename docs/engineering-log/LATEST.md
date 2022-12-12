@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3892
-- when: 2022-12-12T13:12:04Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 3893
+- when: 2022-12-12T13:25:39Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix prisma client singleton hot-reload leak
-- checksum: 417f97aafc4bc54dff337198cceea95096dfd9009fb1807482726d4048100612
+- kind: feat
+- message: Add RBAC middleware for protected routes across packages
+- checksum: 665c72edf26023e6d938b9aaaac1eee81e3f5110969af06f684e5a00b45667fd
