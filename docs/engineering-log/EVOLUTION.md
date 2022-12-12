@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3877 / 37897
+Progress: 3878 / 37897
 
-- `2022-12-09T17:15:38Z` — **Leo Petrov**: Sanitize error messages in production mode
 - `2022-12-09T17:27:48Z` — **Elena Rossi**: Add PostgreSQL docker compose service after incident review
 - `2022-12-09T17:44:46Z` — **Marcus Webb**: chore: Upgrade TypeScript toolchain
 - `2022-12-09T17:57:35Z` — **Amira Hassan**: Fix department soft-delete filtering
@@ -44,3 +43,4 @@ Progress: 3877 / 37897
 - `2022-12-12T06:23:28Z` — **Kai Nakamura**: Add role and permission seed data with better error codes
 - `2022-12-12T06:50:30Z` — **Kai Nakamura**: Fix missing index on audit_logs.created_at for multi-tenant path
 - `2022-12-12T07:01:12Z` — **Priya Nair**: Add tenant context resolver from JWT claims in API gateway
+- `2022-12-12T07:17:32Z` — **Elena Rossi**: Update contributing guidelines for API modules

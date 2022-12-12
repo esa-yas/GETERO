@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3877
-- when: 2022-12-12T07:01:12Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 3878
+- when: 2022-12-12T07:17:32Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: feat
-- message: Add tenant context resolver from JWT claims in API gateway
-- checksum: 0aa7c16d4bd96cf35e13a0dc68d98e51fe6027c77453af164836875010cb7711
+- kind: docs
+- message: Update contributing guidelines for API modules
+- checksum: 250560b124667d5af7b7786f635486a62a60ff4f182528197e04f7e7851adac0
