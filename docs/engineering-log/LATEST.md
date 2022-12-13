@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3929
-- when: 2022-12-13T17:31:47Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 3930
+- when: 2022-12-13T17:39:38Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
 - kind: refactor
-- message: Extract pagination utility for list endpoints
-- checksum: 103cb9e4962685fd32bca42990362946be4e5668be62c010c3034aa372ab8913
+- message: Refactor error response envelope format across packages
+- checksum: 8bbbf29f0ac5e6fbe7f0a0b24b5ad72a63cfd5de83bb8e4cd0b85d6166f5e76d
