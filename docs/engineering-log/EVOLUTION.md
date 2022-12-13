@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3932 / 37897
+Progress: 3933 / 37897
 
-- `2022-12-12T13:25:39Z` — **Theo Martin**: Add RBAC middleware for protected routes across packages
 - `2022-12-12T14:38:33Z` — **Diego Alvarez**: Add user authentication registration endpoint (#4894)
 - `2022-12-12T14:47:46Z` — **Priya Nair**: test: Add integration test for health endpoints with better error codes
 - `2022-12-12T15:44:46Z` — **Leo Petrov**: docs: Clarify local development bootstrap steps
@@ -44,3 +43,4 @@ Progress: 3932 / 37897
 - `2022-12-13T17:39:38Z` — **Noah Okonkwo**: Refactor error response envelope format across packages
 - `2022-12-13T18:06:07Z` — **Kai Nakamura**: Rotate default JWT secrets in examples only
 - `2022-12-13T18:08:16Z` — **Priya Nair**: Extract pagination utility for list endpoints
+- `2022-12-13T18:26:45Z` — **Diego Alvarez**: docs: Update contributing guidelines for API modules in API gateway
