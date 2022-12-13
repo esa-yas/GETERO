@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3934
-- when: 2022-12-13T18:30:04Z
+- commit_index: 3935
+- when: 2022-12-13T18:42:58Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: refactor
-- message: Simplify organization repository queries
-- checksum: dcc3a17543ae94e6f85450ac2763eb86f88829f9202956de700b06c93f9dc5af
+- kind: fix
+- message: fix: Fix prisma client singleton hot-reload leak
+- checksum: c983618b8de4c13ac98953c3f9e6454767d495779c363978de82f707a296614c
