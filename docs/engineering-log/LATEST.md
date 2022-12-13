@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3930
-- when: 2022-12-13T17:39:38Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 3931
+- when: 2022-12-13T18:06:07Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor error response envelope format across packages
-- checksum: 8bbbf29f0ac5e6fbe7f0a0b24b5ad72a63cfd5de83bb8e4cd0b85d6166f5e76d
+- kind: security
+- message: Rotate default JWT secrets in examples only
+- checksum: d6822e2c3c5ebeb486b0037c3f5e5a73ac8ecbddd272ab4bdc074b5533706990
