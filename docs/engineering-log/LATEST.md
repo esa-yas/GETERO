@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3923
-- when: 2022-12-13T15:27:03Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 3924
+- when: 2022-12-13T16:07:57Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: chore
-- message: Pin pnpm workspace package versions
-- checksum: a61f8f05f116186a136fc8f9a539cb4ecc38742f2211910893bc70e276994eb9
+- kind: fix
+- message: fix: Fix CORS credentials for local web origin in API gateway
+- checksum: 0d68cd83ef9153b9a95af60240427d10f58a30d34e41e62ef7481c3a1dd0ce0f
