@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3905 / 37897
+Progress: 3906 / 37897
 
-- `2022-12-11T13:59:18Z` — **Leo Petrov**: security: Rotate default JWT secrets in examples only across packages
 - `2022-12-11T14:41:49Z` — **Grace Osei**: feat: Add JWT access token issuance across packages
 - `2022-12-11T15:53:05Z` — **Leo Petrov**: fix: Fix invite token expiry timezone bug after incident review
 - `2022-12-11T16:43:08Z` — **Leo Petrov**: Add ADR for JWT session strategy in API gateway
@@ -44,3 +43,4 @@ Progress: 3905 / 37897
 - `2022-12-13T02:45:33Z` — **Grace Osei**: feat: Add role and permission seed data
 - `2022-12-13T07:23:53Z` — **Priya Nair**: security: Add rate limiting to auth endpoints behind feature flag
 - `2022-12-13T07:25:45Z` — **Theo Martin**: Restructure packages shared types layout behind feature flag
+- `2022-12-13T08:17:00Z` — **Theo Martin**: fix: Fix missing index on audit_logs.created_at behind feature flag

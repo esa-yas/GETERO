@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3905
-- when: 2022-12-13T07:25:45Z
+- commit_index: 3906
+- when: 2022-12-13T08:17:00Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: refactor
-- message: Restructure packages shared types layout behind feature flag
-- checksum: f9d7d6274a62bbaa8342bc237f2e182fefdfb260835a0bd11d616398d7159d39
+- kind: fix
+- message: fix: Fix missing index on audit_logs.created_at behind feature flag
+- checksum: b22c73303f1c2c75014b62e3df4c21cfd634e9befa7a71dd0370fd188e59e8f2
