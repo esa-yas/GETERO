@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3903
-- when: 2022-12-13T02:45:33Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 3904
+- when: 2022-12-13T07:23:53Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add role and permission seed data
-- checksum: 9731a82f0c2c19107b4dd9935c9c291d4077a64358c2c42a410d4b0ea8955d33
+- kind: security
+- message: security: Add rate limiting to auth endpoints behind feature flag
+- checksum: b26330eeaf48505286bf0064de8d360521055c8809287eaea791c39006893d93

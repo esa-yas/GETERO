@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3903 / 37897
+Progress: 3904 / 37897
 
-- `2022-12-11T12:07:32Z` — **Marcus Webb**: Add RBAC deny-path coverage
 - `2022-12-11T12:51:20Z` — **Leo Petrov**: Add audit log table and write helper (#4865)
 - `2022-12-11T13:59:18Z` — **Leo Petrov**: security: Rotate default JWT secrets in examples only across packages
 - `2022-12-11T14:41:49Z` — **Grace Osei**: feat: Add JWT access token issuance across packages
@@ -44,3 +43,4 @@ Progress: 3903 / 37897
 - `2022-12-12T22:03:48Z` — **Diego Alvarez**: refactor: Restructure packages shared types layout behind feature flag
 - `2022-12-13T01:06:24Z` — **Hannah Lind**: perf: Optimize organization membership lookup with better error codes
 - `2022-12-13T02:45:33Z` — **Grace Osei**: feat: Add role and permission seed data
+- `2022-12-13T07:23:53Z` — **Priya Nair**: security: Add rate limiting to auth endpoints behind feature flag
