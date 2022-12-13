@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3917 / 37897
+Progress: 3918 / 37897
 
-- `2022-12-12T07:17:32Z` — **Elena Rossi**: Update contributing guidelines for API modules
 - `2022-12-12T07:42:22Z` — **Marcus Webb**: Fix password hash comparison timing leak path
 - `2022-12-12T08:02:01Z` — **Jonah Blake**: feat: Add organization create/list API (#4880)
 - `2022-12-12T09:15:06Z` — **Priya Nair**: feat: Add JWT access token issuance
@@ -44,3 +43,4 @@ Progress: 3917 / 37897
 - `2022-12-13T12:28:10Z` — **Grace Osei**: Add department model and CRUD routes for multi-tenant path
 - `2022-12-13T12:41:58Z` — **Kai Nakamura**: perf: Optimize organization membership lookup in API gateway
 - `2022-12-13T12:55:58Z` — **Jonah Blake**: test: Add organization isolation query tests
+- `2022-12-13T13:06:46Z` — **Ava Chen**: fix: Fix unique email constraint across tenants with better error codes
