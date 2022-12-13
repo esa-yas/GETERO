@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3939 / 37897
+Progress: 3940 / 37897
 
-- `2022-12-12T17:12:47Z` — **Diego Alvarez**: Add refresh token rotation scaffold
 - `2022-12-12T22:03:48Z` — **Diego Alvarez**: refactor: Restructure packages shared types layout behind feature flag
 - `2022-12-13T01:06:24Z` — **Hannah Lind**: perf: Optimize organization membership lookup with better error codes
 - `2022-12-13T02:45:33Z` — **Grace Osei**: feat: Add role and permission seed data
@@ -44,3 +43,4 @@ Progress: 3939 / 37897
 - `2022-12-13T18:55:51Z` — **Noah Okonkwo**: Clarify local development bootstrap steps in API gateway
 - `2022-12-13T19:31:59Z` — **Riley Brooks**: Fix missing index on audit_logs.created_at
 - `2022-12-13T20:06:32Z` — **Priya Nair**: refactor: Extract pagination utility for list endpoints across packages
+- `2022-12-13T20:14:15Z` — **Priya Nair**: Sanitize error messages in production mode
