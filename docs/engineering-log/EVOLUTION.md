@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3925 / 37897
+Progress: 3926 / 37897
 
-- `2022-12-12T11:50:24Z` — **Kai Nakamura**: Add unit tests for password hashing helpers after incident review
 - `2022-12-12T12:03:02Z` — **Riley Brooks**: fix: Fix password hash comparison timing leak path for multi-tenant path
 - `2022-12-12T12:12:09Z` — **Diego Alvarez**: test: Add unit tests for password hashing helpers with better error codes
 - `2022-12-12T12:36:59Z` — **Amira Hassan**: test: Add organization isolation query tests for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 3925 / 37897
 - `2022-12-13T15:27:03Z` — **Jonah Blake**: Pin pnpm workspace package versions
 - `2022-12-13T16:07:57Z` — **Riley Brooks**: fix: Fix CORS credentials for local web origin in API gateway
 - `2022-12-13T16:22:21Z` — **Hannah Lind**: test: Add integration test for health endpoints across packages
+- `2022-12-13T16:39:43Z` — **Leo Petrov**: fix: Fix missing index on audit_logs.created_at behind feature flag
