@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3902
-- when: 2022-12-13T01:06:24Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 3903
+- when: 2022-12-13T02:45:33Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Optimize organization membership lookup with better error codes
-- checksum: 510348f4311ebee9977385335b1fc883a786fb4e0adfe509ad7746d9051bc3de
+- kind: feat
+- message: feat: Add role and permission seed data
+- checksum: 9731a82f0c2c19107b4dd9935c9c291d4077a64358c2c42a410d4b0ea8955d33
