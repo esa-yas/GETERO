@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3919
-- when: 2022-12-13T13:25:59Z
+- commit_index: 3920
+- when: 2022-12-13T13:47:54Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
 - kind: fix
-- message: fix: Fix JWT expiry skew between api nodes with better error codes
-- checksum: 0da7db07305ac9ddf5654f8feabde8216381dcfa7765054edf540f865f9cb5b5
+- message: fix: Fix password hash comparison timing leak path in API gateway
+- checksum: 053cfea8452463caca41da61b0b407cb8dae7614a24b5b722d8a5e9ddd28c44e
