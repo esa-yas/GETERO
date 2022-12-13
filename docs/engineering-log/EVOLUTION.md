@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3941 / 37897
+Progress: 3942 / 37897
 
-- `2022-12-13T01:06:24Z` — **Hannah Lind**: perf: Optimize organization membership lookup with better error codes
 - `2022-12-13T02:45:33Z` — **Grace Osei**: feat: Add role and permission seed data
 - `2022-12-13T07:23:53Z` — **Priya Nair**: security: Add rate limiting to auth endpoints behind feature flag
 - `2022-12-13T07:25:45Z` — **Theo Martin**: Restructure packages shared types layout behind feature flag
@@ -44,3 +43,4 @@ Progress: 3941 / 37897
 - `2022-12-13T20:06:32Z` — **Priya Nair**: refactor: Extract pagination utility for list endpoints across packages
 - `2022-12-13T20:14:15Z` — **Priya Nair**: Sanitize error messages in production mode
 - `2022-12-13T20:35:17Z` — **Theo Martin**: Add team membership association table
+- `2022-12-13T20:47:50Z` — **Sofia Park**: feat: Add department model and CRUD routes
