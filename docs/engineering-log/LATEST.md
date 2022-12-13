@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3926
-- when: 2022-12-13T16:39:43Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 3927
+- when: 2022-12-13T16:43:56Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix missing index on audit_logs.created_at behind feature flag
-- checksum: 1b526656f11b58a4797c002f4479edad8e30ea1af9bd7563acffdc2001ce4a0b
+- kind: docs
+- message: Clarify local development bootstrap steps (#4927)
+- checksum: e86ea269382a3384abf2b2bac94b173f3bb37a5261b4cd058e2d898696e6d0bb
