@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3928
-- when: 2022-12-13T17:26:39Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 3929
+- when: 2022-12-13T17:31:47Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
 - kind: refactor
-- message: refactor: Refactor tenant middleware shared helper in API gateway
-- checksum: 4b234ea326008eaf8feaccd8ad899aa083b2fab14bfe17b0afe475da6f738ecb
+- message: Extract pagination utility for list endpoints
+- checksum: 103cb9e4962685fd32bca42990362946be4e5668be62c010c3034aa372ab8913
