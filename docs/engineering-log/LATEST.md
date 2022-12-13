@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3940
-- when: 2022-12-13T20:14:15Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 3941
+- when: 2022-12-13T20:35:17Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: security
-- message: Sanitize error messages in production mode
-- checksum: c0cc8c19ecf8b653b068f8b6593c179e9722b6fc3d4800fb114d892b33535a0e
+- kind: feat
+- message: Add team membership association table
+- checksum: e2c7d444f03ab32fed9d115aa6436e460115df416738f21377eb0ddaf535dc57
