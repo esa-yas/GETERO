@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3935
-- when: 2022-12-13T18:42:58Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 3936
+- when: 2022-12-13T18:51:44Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix prisma client singleton hot-reload leak
-- checksum: c983618b8de4c13ac98953c3f9e6454767d495779c363978de82f707a296614c
+- kind: feat
+- message: feat: Add monorepo workspace bootstrap in API gateway
+- checksum: 3af6ce9d3fb0fcb0cb4e7416e2484907f7635c4d12af5f014cfc6e89f5c059b3
