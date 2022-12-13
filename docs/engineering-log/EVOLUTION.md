@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3907 / 37897
+Progress: 3908 / 37897
 
-- `2022-12-11T15:53:05Z` — **Leo Petrov**: fix: Fix invite token expiry timezone bug after incident review
 - `2022-12-11T16:43:08Z` — **Leo Petrov**: Add ADR for JWT session strategy in API gateway
 - `2022-12-11T19:56:40Z` — **Jonah Blake**: Add unit tests for password hashing helpers in API gateway
 - `2022-12-12T01:11:26Z` — **Jonah Blake**: test: Add auth login happy-path test
@@ -44,3 +43,4 @@ Progress: 3907 / 37897
 - `2022-12-13T07:25:45Z` — **Theo Martin**: Restructure packages shared types layout behind feature flag
 - `2022-12-13T08:17:00Z` — **Theo Martin**: fix: Fix missing index on audit_logs.created_at behind feature flag
 - `2022-12-13T08:20:04Z` — **Ava Chen**: fix: Fix JWT expiry skew between api nodes
+- `2022-12-13T08:45:32Z` — **Riley Brooks**: perf: Reduce N+1 on team member listing with better error codes
