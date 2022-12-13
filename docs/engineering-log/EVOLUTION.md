@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3936 / 37897
+Progress: 3937 / 37897
 
-- `2022-12-12T15:48:13Z` — **Sofia Park**: docs: Clarify local development bootstrap steps for multi-tenant path
 - `2022-12-12T17:07:41Z` — **Amira Hassan**: Add RBAC middleware for protected routes
 - `2022-12-12T17:10:15Z` — **Kai Nakamura**: Add unit tests for password hashing helpers
 - `2022-12-12T17:12:47Z` — **Diego Alvarez**: Add refresh token rotation scaffold
@@ -44,3 +43,4 @@ Progress: 3936 / 37897
 - `2022-12-13T18:30:04Z` — **Leo Petrov**: Simplify organization repository queries
 - `2022-12-13T18:42:58Z` — **Leo Petrov**: fix: Fix prisma client singleton hot-reload leak
 - `2022-12-13T18:51:44Z` — **Noah Okonkwo**: feat: Add monorepo workspace bootstrap in API gateway
+- `2022-12-13T18:55:51Z` — **Noah Okonkwo**: Clarify local development bootstrap steps in API gateway
