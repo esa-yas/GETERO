@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3916
-- when: 2022-12-13T12:41:58Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 3917
+- when: 2022-12-13T12:55:58Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Optimize organization membership lookup in API gateway
-- checksum: 32d755291549146d9ce238c5979202eeca9a97af5ea4c5f877f55bdd3c01403e
+- kind: test
+- message: test: Add organization isolation query tests
+- checksum: 05bbed82a06b87de55957eae93a496bc4be1614a9e550a41b10008d56f1b9383
