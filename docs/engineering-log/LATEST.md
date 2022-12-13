@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3911
-- when: 2022-12-13T09:48:29Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 3912
+- when: 2022-12-13T10:12:47Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Update contributing guidelines for API modules in API gateway
-- checksum: bd67171361c1964043177bcf35e31e701819e4e5c37f7e8a053852ae36f3f6ae
+- kind: security
+- message: security: Sanitize error messages in production mode across packages
+- checksum: 2bd2852a93dfb903b2a8daac8036a17c3bf117ac8c708350b84703cfd45b2d43
