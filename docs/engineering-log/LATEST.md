@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3904
-- when: 2022-12-13T07:23:53Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 3905
+- when: 2022-12-13T07:25:45Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: security
-- message: security: Add rate limiting to auth endpoints behind feature flag
-- checksum: b26330eeaf48505286bf0064de8d360521055c8809287eaea791c39006893d93
+- kind: refactor
+- message: Restructure packages shared types layout behind feature flag
+- checksum: f9d7d6274a62bbaa8342bc237f2e182fefdfb260835a0bd11d616398d7159d39
