@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3937
-- when: 2022-12-13T18:55:51Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 3938
+- when: 2022-12-13T19:31:59Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: docs
-- message: Clarify local development bootstrap steps in API gateway
-- checksum: 0a5bfd18a227e476a3d104ef5da9ab06849e60a241c19d2287f8ad4649f26be1
+- kind: fix
+- message: Fix missing index on audit_logs.created_at
+- checksum: 538c0990280db7fb0bddef6d935821f588842aff28a1e57a3d1d1b9c2d172ab7
