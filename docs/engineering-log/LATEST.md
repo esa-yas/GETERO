@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3927
-- when: 2022-12-13T16:43:56Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 3928
+- when: 2022-12-13T17:26:39Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: docs
-- message: Clarify local development bootstrap steps (#4927)
-- checksum: e86ea269382a3384abf2b2bac94b173f3bb37a5261b4cd058e2d898696e6d0bb
+- kind: refactor
+- message: refactor: Refactor tenant middleware shared helper in API gateway
+- checksum: 4b234ea326008eaf8feaccd8ad899aa083b2fab14bfe17b0afe475da6f738ecb
