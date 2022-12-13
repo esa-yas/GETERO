@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3922 / 37897
+Progress: 3923 / 37897
 
-- `2022-12-12T11:03:31Z` — **Elena Rossi**: Add tenant context resolver from JWT claims behind feature flag
 - `2022-12-12T11:31:20Z` — **Hannah Lind**: Add prettier and editorconfig defaults for multi-tenant path
 - `2022-12-12T11:46:44Z` — **Kai Nakamura**: Fix password hash comparison timing leak path (#4885)
 - `2022-12-12T11:50:24Z` — **Kai Nakamura**: Add unit tests for password hashing helpers after incident review
@@ -44,3 +43,4 @@ Progress: 3922 / 37897
 - `2022-12-13T13:47:54Z` — **Kai Nakamura**: fix: Fix password hash comparison timing leak path in API gateway
 - `2022-12-13T14:31:58Z` — **Hannah Lind**: Add integration test for health endpoints
 - `2022-12-13T15:15:32Z` — **Marcus Webb**: docs: Document multi-tenancy isolation rules
+- `2022-12-13T15:27:03Z` — **Jonah Blake**: Pin pnpm workspace package versions
