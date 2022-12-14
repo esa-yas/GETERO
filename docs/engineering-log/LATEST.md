@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3959
-- when: 2022-12-14T16:10:51Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 3960
+- when: 2022-12-14T16:16:56Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor auth service into modular handlers behind feature flag
-- checksum: 85f0f336d36c703927d7b81ae2759e675fc7e0fdd02aae4b6a3687bc157407d4
+- kind: fix
+- message: Fix CORS credentials for local web origin across packages
+- checksum: a954e99ab987ef9c865f23f0d89850d5414640779c75c8740da650f24737af68
