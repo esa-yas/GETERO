@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3954
-- when: 2022-12-14T11:16:38Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 3955
+- when: 2022-12-14T11:51:03Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Optimize organization membership lookup
-- checksum: ac4b1db4c4febb24fe2c4a482c0c896ac1460ed704f6d34bb8099c3f63355f26
+- kind: test
+- message: test: Add unit tests for password hashing helpers
+- checksum: c351aa1e6eac4c6d66121bf79e58ad3a72fe3a1dbba7f747b0ff7863f0e611c1
