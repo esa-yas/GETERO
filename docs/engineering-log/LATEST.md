@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3955
-- when: 2022-12-14T11:51:03Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 3956
+- when: 2022-12-14T12:26:28Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add unit tests for password hashing helpers
-- checksum: c351aa1e6eac4c6d66121bf79e58ad3a72fe3a1dbba7f747b0ff7863f0e611c1
+- kind: docs
+- message: docs: Document multi-tenancy isolation rules behind feature flag
+- checksum: f896b94732f97cd517160967ea6139787592f8ea0dba5d9945afc0217fa020a7

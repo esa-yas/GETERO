@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3955 / 37897
+Progress: 3956 / 37897
 
-- `2022-12-13T12:41:58Z` — **Kai Nakamura**: perf: Optimize organization membership lookup in API gateway
 - `2022-12-13T12:55:58Z` — **Jonah Blake**: test: Add organization isolation query tests
 - `2022-12-13T13:06:46Z` — **Ava Chen**: fix: Fix unique email constraint across tenants with better error codes
 - `2022-12-13T13:25:59Z` — **Kai Nakamura**: fix: Fix JWT expiry skew between api nodes with better error codes
@@ -44,3 +43,4 @@ Progress: 3955 / 37897
 - `2022-12-14T10:40:26Z` — **Kai Nakamura**: refactor: Refactor error response envelope format across packages
 - `2022-12-14T11:16:38Z` — **Amira Hassan**: perf: Optimize organization membership lookup
 - `2022-12-14T11:51:03Z` — **Kai Nakamura**: test: Add unit tests for password hashing helpers
+- `2022-12-14T12:26:28Z` — **Grace Osei**: docs: Document multi-tenancy isolation rules behind feature flag
