@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3952
-- when: 2022-12-14T10:07:07Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 3953
+- when: 2022-12-14T10:40:26Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Document architecture decision for monorepo
-- checksum: 52563def6ade59d9fb56ff61edf216e518cfc324628fda591033376feaa78ef8
+- kind: refactor
+- message: refactor: Refactor error response envelope format across packages
+- checksum: b35ee97066912d76b9c32d4e9b4cba844bde0e481348e59156eeeb52b1ee36d0
