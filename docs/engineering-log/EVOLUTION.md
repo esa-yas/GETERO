@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3964 / 37897
+Progress: 3965 / 37897
 
-- `2022-12-13T16:22:21Z` — **Hannah Lind**: test: Add integration test for health endpoints across packages
 - `2022-12-13T16:39:43Z` — **Leo Petrov**: fix: Fix missing index on audit_logs.created_at behind feature flag
 - `2022-12-13T16:43:56Z` — **Riley Brooks**: Clarify local development bootstrap steps (#4927)
 - `2022-12-13T17:26:39Z` — **Marcus Webb**: refactor: Refactor tenant middleware shared helper in API gateway
@@ -44,3 +43,4 @@ Progress: 3964 / 37897
 - `2022-12-14T17:43:27Z` — **Grace Osei**: perf: Reduce N+1 on team member listing
 - `2022-12-14T17:46:05Z` — **Riley Brooks**: chore: Add prettier and editorconfig defaults for multi-tenant path
 - `2022-12-14T18:23:43Z` — **Riley Brooks**: feat: Add OpenAPI swagger plugin registration (#4964)
+- `2022-12-14T18:35:55Z` — **Hannah Lind**: docs: Clarify local development bootstrap steps behind feature flag

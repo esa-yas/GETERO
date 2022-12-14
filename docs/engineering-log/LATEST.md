@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3964
-- when: 2022-12-14T18:23:43Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 3965
+- when: 2022-12-14T18:35:55Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add OpenAPI swagger plugin registration (#4964)
-- checksum: 026f6d469e1438a4671907e58cba1994fc3e70da52a58d52e5e48d8551a8f436
+- kind: docs
+- message: docs: Clarify local development bootstrap steps behind feature flag
+- checksum: bde7fea1e9ecde1050031ad169182d19d605c3a44b68485a5f11ecb519b0fadb
