@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3966
-- when: 2022-12-14T18:47:40Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 3967
+- when: 2022-12-14T19:04:07Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: chore
-- message: Sync .env.example with new auth vars (#4966)
-- checksum: cf9fce85db2845666494b6585bffe76eb17485814ef0b205c5b5869163334ac2
+- kind: security
+- message: security: Harden password policy validation after incident review
+- checksum: d1369d6b5687e6ea478b34eae7721083e7b3b700ed5c5d987c7dcf72d2cd8232
