@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3957 / 37897
+Progress: 3958 / 37897
 
-- `2022-12-13T13:06:46Z` — **Ava Chen**: fix: Fix unique email constraint across tenants with better error codes
 - `2022-12-13T13:25:59Z` — **Kai Nakamura**: fix: Fix JWT expiry skew between api nodes with better error codes
 - `2022-12-13T13:47:54Z` — **Kai Nakamura**: fix: Fix password hash comparison timing leak path in API gateway
 - `2022-12-13T14:31:58Z` — **Hannah Lind**: Add integration test for health endpoints
@@ -44,3 +43,4 @@ Progress: 3957 / 37897
 - `2022-12-14T11:51:03Z` — **Kai Nakamura**: test: Add unit tests for password hashing helpers
 - `2022-12-14T12:26:28Z` — **Grace Osei**: docs: Document multi-tenancy isolation rules behind feature flag
 - `2022-12-14T14:19:23Z` — **Diego Alvarez**: docs: Clarify local development bootstrap steps with better error codes
+- `2022-12-14T14:34:34Z` — **Diego Alvarez**: Fix password hash comparison timing leak path
