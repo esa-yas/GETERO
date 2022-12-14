@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3951 / 37897
+Progress: 3952 / 37897
 
-- `2022-12-13T10:12:47Z` — **Amira Hassan**: security: Sanitize error messages in production mode across packages
 - `2022-12-13T10:52:56Z` — **Elena Rossi**: Add login page and auth form validation (#4913)
 - `2022-12-13T11:43:31Z` — **Elena Rossi**: Add environment config validation with zod for multi-tenant path
 - `2022-12-13T12:28:10Z` — **Grace Osei**: Add department model and CRUD routes for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 3951 / 37897
 - `2022-12-14T09:41:47Z` — **Priya Nair**: feat: Add structured logging with request ids for multi-tenant path
 - `2022-12-14T09:48:12Z` — **Priya Nair**: Add PostgreSQL docker compose service
 - `2022-12-14T09:55:47Z` — **Hannah Lind**: feat: Add refresh token rotation scaffold (#4951)
+- `2022-12-14T10:07:07Z` — **Elena Rossi**: docs: Document architecture decision for monorepo
