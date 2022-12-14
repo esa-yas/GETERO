@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3961
-- when: 2022-12-14T17:25:16Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 3962
+- when: 2022-12-14T17:43:27Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Adjust CI cache keys for node modules for multi-tenant path
-- checksum: 98df89985279c8ba8da8879805983a43906e1bc1bb3366177745c84e823d7904
+- kind: perf
+- message: perf: Reduce N+1 on team member listing
+- checksum: 721bd03de9ed3eeb36d93e806ea4a2abcfecfac174a78d101d0aae650a1f5c4b
