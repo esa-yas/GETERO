@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3962
-- when: 2022-12-14T17:43:27Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 3963
+- when: 2022-12-14T17:46:05Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Reduce N+1 on team member listing
-- checksum: 721bd03de9ed3eeb36d93e806ea4a2abcfecfac174a78d101d0aae650a1f5c4b
+- kind: chore
+- message: chore: Add prettier and editorconfig defaults for multi-tenant path
+- checksum: 114dd9d72326d4500e45d349ba3148bf11b4987f13a3a629b38f98b32d1d70c9
