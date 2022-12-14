@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3956 / 37897
+Progress: 3957 / 37897
 
-- `2022-12-13T12:55:58Z` — **Jonah Blake**: test: Add organization isolation query tests
 - `2022-12-13T13:06:46Z` — **Ava Chen**: fix: Fix unique email constraint across tenants with better error codes
 - `2022-12-13T13:25:59Z` — **Kai Nakamura**: fix: Fix JWT expiry skew between api nodes with better error codes
 - `2022-12-13T13:47:54Z` — **Kai Nakamura**: fix: Fix password hash comparison timing leak path in API gateway
@@ -44,3 +43,4 @@ Progress: 3956 / 37897
 - `2022-12-14T11:16:38Z` — **Amira Hassan**: perf: Optimize organization membership lookup
 - `2022-12-14T11:51:03Z` — **Kai Nakamura**: test: Add unit tests for password hashing helpers
 - `2022-12-14T12:26:28Z` — **Grace Osei**: docs: Document multi-tenancy isolation rules behind feature flag
+- `2022-12-14T14:19:23Z` — **Diego Alvarez**: docs: Clarify local development bootstrap steps with better error codes

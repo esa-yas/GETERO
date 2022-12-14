@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3956
-- when: 2022-12-14T12:26:28Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 3957
+- when: 2022-12-14T14:19:23Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
 - kind: docs
-- message: docs: Document multi-tenancy isolation rules behind feature flag
-- checksum: f896b94732f97cd517160967ea6139787592f8ea0dba5d9945afc0217fa020a7
+- message: docs: Clarify local development bootstrap steps with better error codes
+- checksum: bda5afea5d3298936a9b63eee27ed9ae0f8940b8500f2db1579cae34913a9f6a
