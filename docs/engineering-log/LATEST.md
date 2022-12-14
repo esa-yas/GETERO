@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3967
-- when: 2022-12-14T19:04:07Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 3968
+- when: 2022-12-14T20:47:35Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: security
-- message: security: Harden password policy validation after incident review
-- checksum: d1369d6b5687e6ea478b34eae7721083e7b3b700ed5c5d987c7dcf72d2cd8232
+- kind: docs
+- message: docs: Document multi-tenancy isolation rules
+- checksum: c5401d0646f8a4afb33b6bdd1239f380aaf563360e193e64b2daa924acadfc31

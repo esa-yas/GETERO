@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3967 / 37897
+Progress: 3968 / 37897
 
-- `2022-12-13T17:26:39Z` — **Marcus Webb**: refactor: Refactor tenant middleware shared helper in API gateway
 - `2022-12-13T17:31:47Z` — **Theo Martin**: Extract pagination utility for list endpoints
 - `2022-12-13T17:39:38Z` — **Noah Okonkwo**: Refactor error response envelope format across packages
 - `2022-12-13T18:06:07Z` — **Kai Nakamura**: Rotate default JWT secrets in examples only
@@ -44,3 +43,4 @@ Progress: 3967 / 37897
 - `2022-12-14T18:35:55Z` — **Hannah Lind**: docs: Clarify local development bootstrap steps behind feature flag
 - `2022-12-14T18:47:40Z` — **Diego Alvarez**: Sync .env.example with new auth vars (#4966)
 - `2022-12-14T19:04:07Z` — **Grace Osei**: security: Harden password policy validation after incident review
+- `2022-12-14T20:47:35Z` — **Marcus Webb**: docs: Document multi-tenancy isolation rules
