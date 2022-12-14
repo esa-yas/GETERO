@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3960
-- when: 2022-12-14T16:16:56Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 3961
+- when: 2022-12-14T17:25:16Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix CORS credentials for local web origin across packages
-- checksum: a954e99ab987ef9c865f23f0d89850d5414640779c75c8740da650f24737af68
+- kind: chore
+- message: chore: Adjust CI cache keys for node modules for multi-tenant path
+- checksum: 98df89985279c8ba8da8879805983a43906e1bc1bb3366177745c84e823d7904
