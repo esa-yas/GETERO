@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3963 / 37897
+Progress: 3964 / 37897
 
-- `2022-12-13T16:07:57Z` — **Riley Brooks**: fix: Fix CORS credentials for local web origin in API gateway
 - `2022-12-13T16:22:21Z` — **Hannah Lind**: test: Add integration test for health endpoints across packages
 - `2022-12-13T16:39:43Z` — **Leo Petrov**: fix: Fix missing index on audit_logs.created_at behind feature flag
 - `2022-12-13T16:43:56Z` — **Riley Brooks**: Clarify local development bootstrap steps (#4927)
@@ -44,3 +43,4 @@ Progress: 3963 / 37897
 - `2022-12-14T17:25:16Z` — **Priya Nair**: chore: Adjust CI cache keys for node modules for multi-tenant path
 - `2022-12-14T17:43:27Z` — **Grace Osei**: perf: Reduce N+1 on team member listing
 - `2022-12-14T17:46:05Z` — **Riley Brooks**: chore: Add prettier and editorconfig defaults for multi-tenant path
+- `2022-12-14T18:23:43Z` — **Riley Brooks**: feat: Add OpenAPI swagger plugin registration (#4964)
