@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3965
-- when: 2022-12-14T18:35:55Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 3966
+- when: 2022-12-14T18:47:40Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Clarify local development bootstrap steps behind feature flag
-- checksum: bde7fea1e9ecde1050031ad169182d19d605c3a44b68485a5f11ecb519b0fadb
+- kind: chore
+- message: Sync .env.example with new auth vars (#4966)
+- checksum: cf9fce85db2845666494b6585bffe76eb17485814ef0b205c5b5869163334ac2
