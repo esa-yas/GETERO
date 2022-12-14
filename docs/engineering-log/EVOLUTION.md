@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3958 / 37897
+Progress: 3959 / 37897
 
-- `2022-12-13T13:25:59Z` — **Kai Nakamura**: fix: Fix JWT expiry skew between api nodes with better error codes
 - `2022-12-13T13:47:54Z` — **Kai Nakamura**: fix: Fix password hash comparison timing leak path in API gateway
 - `2022-12-13T14:31:58Z` — **Hannah Lind**: Add integration test for health endpoints
 - `2022-12-13T15:15:32Z` — **Marcus Webb**: docs: Document multi-tenancy isolation rules
@@ -44,3 +43,4 @@ Progress: 3958 / 37897
 - `2022-12-14T12:26:28Z` — **Grace Osei**: docs: Document multi-tenancy isolation rules behind feature flag
 - `2022-12-14T14:19:23Z` — **Diego Alvarez**: docs: Clarify local development bootstrap steps with better error codes
 - `2022-12-14T14:34:34Z` — **Diego Alvarez**: Fix password hash comparison timing leak path
+- `2022-12-14T16:10:51Z` — **Sofia Park**: refactor: Refactor auth service into modular handlers behind feature flag
