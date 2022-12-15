@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4008
-- when: 2022-12-15T18:32:32Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 4009
+- when: 2022-12-15T19:38:18Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add environment config validation with zod
-- checksum: 68cdb7acb05676022a7efd53498fdbb38379f08ea5e869f64b2bbc2df4c8db52
+- kind: perf
+- message: Add composite index on users.email after incident review
+- checksum: fcf90e8bdb4ad2c23a2e350b137e6dd04701375830665c078d1932d3d6880dd4

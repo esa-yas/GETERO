@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4008 / 37897
+Progress: 4009 / 37897
 
-- `2022-12-14T20:49:51Z` — **Theo Martin**: Fix JWT expiry skew between api nodes behind feature flag
 - `2022-12-14T23:06:21Z` — **Marcus Webb**: Add organization isolation query tests (#4970)
 - `2022-12-15T02:52:51Z` — **Priya Nair**: feat: Add health check endpoints for API
 - `2022-12-15T04:55:05Z` — **Noah Okonkwo**: Fix invite token expiry timezone bug for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 4008 / 37897
 - `2022-12-15T17:07:22Z` — **Priya Nair**: perf: Optimize organization membership lookup (#5006)
 - `2022-12-15T18:02:05Z` — **Amira Hassan**: Adjust CI cache keys for node modules for multi-tenant path
 - `2022-12-15T18:32:32Z` — **Ava Chen**: feat: Add environment config validation with zod
+- `2022-12-15T19:38:18Z` — **Diego Alvarez**: Add composite index on users.email after incident review
