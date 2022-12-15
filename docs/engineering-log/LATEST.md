@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4000
-- when: 2022-12-15T16:07:51Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 4001
+- when: 2022-12-15T16:14:47Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Clarify local development bootstrap steps in API gateway
-- checksum: d9055781347592ecd2d34190b8db9f89b0c27aaa81990587ee60983a8d9c299f
+- kind: chore
+- message: chore: Upgrade TypeScript toolchain in API gateway
+- checksum: f30390520acaa0980ec50a81382700567ea0123ee40363db675017f339a30373
