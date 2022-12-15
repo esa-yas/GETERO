@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3970
-- when: 2022-12-14T23:06:21Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 3971
+- when: 2022-12-15T02:52:51Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: test
-- message: Add organization isolation query tests (#4970)
-- checksum: ad0015f3b2b0589fa34d81ba602ee10892f509b884655a168d94ebbc89f18b8d
+- kind: feat
+- message: feat: Add health check endpoints for API
+- checksum: a5a5007480514611b3b20a3344336c9d58a425e9380ec35f3c0fcd7fb641aac6
