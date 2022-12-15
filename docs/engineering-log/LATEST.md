@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4010
-- when: 2022-12-15T19:44:48Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 4011
+- when: 2022-12-15T19:54:29Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add RBAC deny-path coverage
-- checksum: d992620ca8984b01ef251480473e4c4b4c5d01c3233871c106a5948fe0f106db
+- kind: fix
+- message: Fix unique email constraint across tenants with better error codes
+- checksum: 45ed7c3ae7976367b0e9d5d01e99437b14310b46c31d09fc595129bb1cbdcd8f
