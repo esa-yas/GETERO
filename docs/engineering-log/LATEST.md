@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3973
-- when: 2022-12-15T06:43:00Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 3974
+- when: 2022-12-15T07:16:25Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
 - kind: feat
 - message: feat: Add RBAC middleware for protected routes
-- checksum: f8b3347f241718eeb6e7ab37fc3d0befd5725049a38aa1685812e271663cc290
+- checksum: 59bb3a3686edd8a27503238cc628b772835f429e3e00c15977a0385140fc305b
