@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3976 / 37897
+Progress: 3977 / 37897
 
-- `2022-12-13T18:55:51Z` — **Noah Okonkwo**: Clarify local development bootstrap steps in API gateway
 - `2022-12-13T19:31:59Z` — **Riley Brooks**: Fix missing index on audit_logs.created_at
 - `2022-12-13T20:06:32Z` — **Priya Nair**: refactor: Extract pagination utility for list endpoints across packages
 - `2022-12-13T20:14:15Z` — **Priya Nair**: Sanitize error messages in production mode
@@ -44,3 +43,4 @@ Progress: 3976 / 37897
 - `2022-12-15T07:16:25Z` — **Noah Okonkwo**: feat: Add RBAC middleware for protected routes
 - `2022-12-15T07:41:44Z` — **Priya Nair**: Add activity tracking event emitter (#4975)
 - `2022-12-15T07:54:49Z` — **Leo Petrov**: Add refresh token rotation scaffold
+- `2022-12-15T07:55:03Z` — **Leo Petrov**: feat: Add team membership association table
