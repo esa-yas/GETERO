@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4004
-- when: 2022-12-15T16:37:01Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 4005
+- when: 2022-12-15T16:51:17Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Simplify organization repository queries after incident review
-- checksum: 873ddeec7dc2e97d25cc7dc5a03c2284b8c78e8229388e4f2a93b2c665a4b544
+- kind: feat
+- message: feat: Add initial Prisma schema for organizations across packages
+- checksum: 94c8a3014bfa26f3129eeea795ecf301eefdb7a9de515055dede478131e1f53e
