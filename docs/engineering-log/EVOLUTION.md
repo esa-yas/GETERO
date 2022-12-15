@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3999 / 37897
+Progress: 4000 / 37897
 
-- `2022-12-14T16:16:56Z` — **Amira Hassan**: Fix CORS credentials for local web origin across packages
 - `2022-12-14T17:25:16Z` — **Priya Nair**: chore: Adjust CI cache keys for node modules for multi-tenant path
 - `2022-12-14T17:43:27Z` — **Grace Osei**: perf: Reduce N+1 on team member listing
 - `2022-12-14T17:46:05Z` — **Riley Brooks**: chore: Add prettier and editorconfig defaults for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 3999 / 37897
 - `2022-12-15T15:35:25Z` — **Elena Rossi**: docs: Clarify local development bootstrap steps for multi-tenant path
 - `2022-12-15T15:59:25Z` — **Ava Chen**: Add composite index on users.email
 - `2022-12-15T16:07:31Z` — **Marcus Webb**: Adjust CI cache keys for node modules across packages
+- `2022-12-15T16:07:51Z` — **Marcus Webb**: docs: Clarify local development bootstrap steps in API gateway
