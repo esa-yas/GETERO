@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3991
-- when: 2022-12-15T12:51:54Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 3992
+- when: 2022-12-15T12:53:09Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor tenant middleware shared helper across packages
-- checksum: 5783139adbfd7a8bcc75061ee6452855dc41f99b4eab02ce9eb5bf1c8490c56f
+- kind: feat
+- message: feat: Add user authentication registration endpoint (#4992)
+- checksum: 6fe6e54b5fccc8d433a59e370fadd7ce23cba81e0f435ed389bd0c6d0ef1bfb0
