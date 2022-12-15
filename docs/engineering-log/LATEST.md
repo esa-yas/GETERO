@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3994
-- when: 2022-12-15T14:20:45Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 3995
+- when: 2022-12-15T14:48:51Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: docs
-- message: Clarify local development bootstrap steps
-- checksum: 45534548259597cdc3aaef74fbeca3c0b7fc18a29febb6dcac905ac13bd668f9
+- kind: perf
+- message: Reduce N+1 on team member listing in API gateway
+- checksum: 92bf1d3d6a8e25ef15b2109f3cb5a166be858c76a03ed7815deaba9ef3094637

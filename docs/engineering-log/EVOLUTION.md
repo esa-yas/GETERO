@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3994 / 37897
+Progress: 3995 / 37897
 
-- `2022-12-14T11:51:03Z` — **Kai Nakamura**: test: Add unit tests for password hashing helpers
 - `2022-12-14T12:26:28Z` — **Grace Osei**: docs: Document multi-tenancy isolation rules behind feature flag
 - `2022-12-14T14:19:23Z` — **Diego Alvarez**: docs: Clarify local development bootstrap steps with better error codes
 - `2022-12-14T14:34:34Z` — **Diego Alvarez**: Fix password hash comparison timing leak path
@@ -44,3 +43,4 @@ Progress: 3994 / 37897
 - `2022-12-15T12:53:09Z` — **Diego Alvarez**: feat: Add user authentication registration endpoint (#4992)
 - `2022-12-15T13:53:44Z` — **Leo Petrov**: Upgrade TypeScript toolchain across packages
 - `2022-12-15T14:20:45Z` — **Priya Nair**: Clarify local development bootstrap steps
+- `2022-12-15T14:48:51Z` — **Marcus Webb**: Reduce N+1 on team member listing in API gateway
