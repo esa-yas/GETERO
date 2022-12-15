@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3975
-- when: 2022-12-15T07:41:44Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 3976
+- when: 2022-12-15T07:54:49Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
 - kind: feat
-- message: Add activity tracking event emitter (#4975)
-- checksum: 3c472cb52377eb468081163785f882a54707b744e87b6874e68faae97b644035
+- message: Add refresh token rotation scaffold
+- checksum: 000640ecd5cf53f6dc5e67f5ed6cadd8077257158e8a551b9b95527028f387ff
