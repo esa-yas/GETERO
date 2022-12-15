@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3992
-- when: 2022-12-15T12:53:09Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 3993
+- when: 2022-12-15T13:53:44Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add user authentication registration endpoint (#4992)
-- checksum: 6fe6e54b5fccc8d433a59e370fadd7ce23cba81e0f435ed389bd0c6d0ef1bfb0
+- kind: chore
+- message: Upgrade TypeScript toolchain across packages
+- checksum: 3a40d28799a05a8fc4676bf5a198240cadcf040c310ebf0418053203d5826e6d
