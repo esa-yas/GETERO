@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3980
-- when: 2022-12-15T08:58:50Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 3981
+- when: 2022-12-15T09:19:56Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add login page and auth form validation in API gateway
-- checksum: 4709248b3ed89bd8c0afd2a8d20c741106650f27fd607ea9e56c9e25549aa156
+- kind: perf
+- message: Add composite index on users.email
+- checksum: e36f2ea59ecae80f09427c1adb83b37b5cc57c044793649d0f175b134ddcad8a
