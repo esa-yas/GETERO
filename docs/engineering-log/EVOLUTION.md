@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3979 / 37897
+Progress: 3980 / 37897
 
-- `2022-12-13T20:14:15Z` — **Priya Nair**: Sanitize error messages in production mode
 - `2022-12-13T20:35:17Z` — **Theo Martin**: Add team membership association table
 - `2022-12-13T20:47:50Z` — **Sofia Park**: feat: Add department model and CRUD routes
 - `2022-12-13T22:28:32Z` — **Priya Nair**: chore: Adjust CI cache keys for node modules after incident review
@@ -44,3 +43,4 @@ Progress: 3979 / 37897
 - `2022-12-15T07:55:03Z` — **Leo Petrov**: feat: Add team membership association table
 - `2022-12-15T08:20:39Z` — **Amira Hassan**: Add RBAC deny-path coverage
 - `2022-12-15T08:51:38Z` — **Hannah Lind**: Add initial Prisma schema for organizations (#4979)
+- `2022-12-15T08:58:50Z` — **Noah Okonkwo**: feat: Add login page and auth form validation in API gateway
