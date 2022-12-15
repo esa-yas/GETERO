@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4001
-- when: 2022-12-15T16:14:47Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 4002
+- when: 2022-12-15T16:26:03Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Upgrade TypeScript toolchain in API gateway
-- checksum: f30390520acaa0980ec50a81382700567ea0123ee40363db675017f339a30373
+- kind: refactor
+- message: Refactor error response envelope format
+- checksum: 256e954724164423eceaac25b0bfea26f0602f14482cb61ef3174582fff33943
