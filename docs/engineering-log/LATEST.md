@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3977
-- when: 2022-12-15T07:55:03Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 3978
+- when: 2022-12-15T08:20:39Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add team membership association table
-- checksum: 28200b05526b88d4c6c26eaf3f4b298eb340b4404d331eaab358a690d5b2782b
+- kind: test
+- message: Add RBAC deny-path coverage
+- checksum: d97a063807af4ae104753aa7dfdc404b58fe874b23a68efd90bd60dffcf8512a
