@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3997
-- when: 2022-12-15T15:35:25Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 3998
+- when: 2022-12-15T15:59:25Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Clarify local development bootstrap steps for multi-tenant path
-- checksum: b2dfa2b255f8a0be0f172418310863965cecb30a6fa6b0969b71479c3f7ccede
+- kind: perf
+- message: Add composite index on users.email
+- checksum: 2f1a5324441e6d4d2262a233d81e955b8e6891a549a5edbe6dd3691c96d3f69b

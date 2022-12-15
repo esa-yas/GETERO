@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 3997 / 37897
+Progress: 3998 / 37897
 
-- `2022-12-14T14:34:34Z` — **Diego Alvarez**: Fix password hash comparison timing leak path
 - `2022-12-14T16:10:51Z` — **Sofia Park**: refactor: Refactor auth service into modular handlers behind feature flag
 - `2022-12-14T16:16:56Z` — **Amira Hassan**: Fix CORS credentials for local web origin across packages
 - `2022-12-14T17:25:16Z` — **Priya Nair**: chore: Adjust CI cache keys for node modules for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 3997 / 37897
 - `2022-12-15T14:48:51Z` — **Marcus Webb**: Reduce N+1 on team member listing in API gateway
 - `2022-12-15T15:20:41Z` — **Amira Hassan**: docs: Document multi-tenancy isolation rules for multi-tenant path
 - `2022-12-15T15:35:25Z` — **Elena Rossi**: docs: Clarify local development bootstrap steps for multi-tenant path
+- `2022-12-15T15:59:25Z` — **Ava Chen**: Add composite index on users.email
