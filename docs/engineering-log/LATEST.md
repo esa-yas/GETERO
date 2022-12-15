@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3993
-- when: 2022-12-15T13:53:44Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 3994
+- when: 2022-12-15T14:20:45Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: chore
-- message: Upgrade TypeScript toolchain across packages
-- checksum: 3a40d28799a05a8fc4676bf5a198240cadcf040c310ebf0418053203d5826e6d
+- kind: docs
+- message: Clarify local development bootstrap steps
+- checksum: 45534548259597cdc3aaef74fbeca3c0b7fc18a29febb6dcac905ac13bd668f9
