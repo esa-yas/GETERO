@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3996
-- when: 2022-12-15T15:20:41Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 3997
+- when: 2022-12-15T15:35:25Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
 - kind: docs
-- message: docs: Document multi-tenancy isolation rules for multi-tenant path
-- checksum: d267e7210a300a6c858f658d14e0175876f5a47299fc50870881e1260aef5712
+- message: docs: Clarify local development bootstrap steps for multi-tenant path
+- checksum: b2dfa2b255f8a0be0f172418310863965cecb30a6fa6b0969b71479c3f7ccede
