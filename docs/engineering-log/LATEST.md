@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3988
-- when: 2022-12-15T11:35:26Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 3989
+- when: 2022-12-15T11:43:37Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add structured logging with request ids across packages
-- checksum: d4358df7603843fb9728448c05d8284eacbb1f736731e897aa87658cba1249e8
+- kind: chore
+- message: Upgrade TypeScript toolchain
+- checksum: 556cc7e2966552ff122ca2e929438a52ec8897ea08b3eeb8b9865287ad277939
