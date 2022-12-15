@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3985
-- when: 2022-12-15T10:01:57Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 3986
+- when: 2022-12-15T10:04:57Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
 - kind: feat
-- message: Add environment config validation with zod behind feature flag
-- checksum: c2134575014116b335460512521681fa590f1577a99786c74616efd3b4a7cfee
+- message: Add login page and auth form validation for multi-tenant path
+- checksum: b27fb9797392f6ca09f5b8c01d21ba565fc516aa0fd1e5849c65281a958085e5
