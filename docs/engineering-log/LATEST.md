@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3990
-- when: 2022-12-15T12:16:03Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 3991
+- when: 2022-12-15T12:51:54Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: chore
-- message: Add prettier and editorconfig defaults behind feature flag
-- checksum: 39d39c3254b0c3d2fb1794aae0825591c5c61a41d8d64453889a29d7322aa8d9
+- kind: refactor
+- message: refactor: Refactor tenant middleware shared helper across packages
+- checksum: 5783139adbfd7a8bcc75061ee6452855dc41f99b4eab02ce9eb5bf1c8490c56f
