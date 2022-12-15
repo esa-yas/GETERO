@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 3998
-- when: 2022-12-15T15:59:25Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 3999
+- when: 2022-12-15T16:07:31Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: perf
-- message: Add composite index on users.email
-- checksum: 2f1a5324441e6d4d2262a233d81e955b8e6891a549a5edbe6dd3691c96d3f69b
+- kind: chore
+- message: Adjust CI cache keys for node modules across packages
+- checksum: ea649bbdc3db45c560f317fb90abd9575448f781106fe51c0db7f009703c373d
