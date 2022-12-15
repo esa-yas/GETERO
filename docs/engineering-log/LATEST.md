@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4009
-- when: 2022-12-15T19:38:18Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 4010
+- when: 2022-12-15T19:44:48Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: perf
-- message: Add composite index on users.email after incident review
-- checksum: fcf90e8bdb4ad2c23a2e350b137e6dd04701375830665c078d1932d3d6880dd4
+- kind: test
+- message: test: Add RBAC deny-path coverage
+- checksum: d992620ca8984b01ef251480473e4c4b4c5d01c3233871c106a5948fe0f106db
