@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4018
-- when: 2022-12-16T08:18:48Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 4019
+- when: 2022-12-16T08:18:56Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix JWT expiry skew between api nodes behind feature flag
-- checksum: e899915ef805d5599192dc57cf87675735ba3fa55917c0515e10c4f93d4aec8d
+- kind: docs
+- message: docs: Update contributing guidelines for API modules for multi-tenant path
+- checksum: 0573889a4afe216dfeff2433913ba629a4ce678750dfdb2eebd40a41e2c52c56
