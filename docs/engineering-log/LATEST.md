@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4040
-- when: 2022-12-16T17:44:41Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 4041
+- when: 2022-12-16T19:03:25Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
 - kind: feat
-- message: Add structured logging with request ids
-- checksum: dde43514fc82c0b5edfb561fa0ec4fa8f87e2eb67e8314a5ba1018126d4de068
+- message: Add initial Prisma schema for organizations (#5041)
+- checksum: b65f5e519eaca3308f3b367b5c7b087491e54d7fc178010e6f54698e5d47f8e1
