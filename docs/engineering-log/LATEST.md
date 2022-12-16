@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4041
-- when: 2022-12-16T19:03:25Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 4042
+- when: 2022-12-16T19:09:10Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
 - kind: feat
-- message: Add initial Prisma schema for organizations (#5041)
-- checksum: b65f5e519eaca3308f3b367b5c7b087491e54d7fc178010e6f54698e5d47f8e1
+- message: feat: Add refresh token rotation scaffold (#5042)
+- checksum: 82dac4df86a4893ee5c0dc518eb6d630fcd7023b4c99b90786a2d7344885fae4
