@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4039
-- when: 2022-12-16T17:41:55Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 4040
+- when: 2022-12-16T17:44:41Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix organizationId null on first login (#5039)
-- checksum: 26080651b55bbd5b0715d08ddab7c978322b06ddf5d6e952082f2fbbab9903c5
+- kind: feat
+- message: Add structured logging with request ids
+- checksum: dde43514fc82c0b5edfb561fa0ec4fa8f87e2eb67e8314a5ba1018126d4de068
