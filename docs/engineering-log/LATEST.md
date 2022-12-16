@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4037
-- when: 2022-12-16T16:29:25Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 4038
+- when: 2022-12-16T16:38:39Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: chore
-- message: Add prettier and editorconfig defaults
-- checksum: 80813507db36194e941f079d79488d6a8c9f0ed4ebba4f154db1b11a98b9f79d
+- kind: feat
+- message: Add login page and auth form validation after incident review
+- checksum: c8e2139e1fba0ea1e84476f65f400ef8e523ad59d949d3c23f03a72eb4165551
