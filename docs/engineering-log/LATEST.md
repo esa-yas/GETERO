@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4030
-- when: 2022-12-16T12:17:36Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 4031
+- when: 2022-12-16T13:03:58Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: chore
-- message: Add prettier and editorconfig defaults
-- checksum: 702b385eb04b5ffb87c05f333cfbdfdf1a3fd52f51cb653ac42a247f0f6435f4
+- kind: fix
+- message: fix: Fix unique email constraint across tenants across packages
+- checksum: 695b59da32e970e305bfe338f00d0009b868f2dd95bbb282dcb11f4904d52993
