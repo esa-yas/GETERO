@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4047
-- when: 2022-12-16T21:57:03Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 4048
+- when: 2022-12-16T22:12:41Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
 - kind: refactor
-- message: refactor: Refactor auth service into modular handlers in API gateway
-- checksum: 1e67b94a98b63c5ae21326e6807f850073aae64b21f9407e381b684c05aecdca
+- message: refactor: Simplify organization repository queries
+- checksum: c51160ee44f3bb87462a783b94f8f1cb9b85e43900de174ddc034e5f9b89d4b8
