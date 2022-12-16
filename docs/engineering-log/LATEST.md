@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4046
-- when: 2022-12-16T20:58:02Z
+- commit_index: 4047
+- when: 2022-12-16T21:57:03Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Optimize organization membership lookup across packages
-- checksum: d412d4a1b9d2667842b0ac45f2b90d45c0c4975332d3f36ab4f8e8e1e7985797
+- kind: refactor
+- message: refactor: Refactor auth service into modular handlers in API gateway
+- checksum: 1e67b94a98b63c5ae21326e6807f850073aae64b21f9407e381b684c05aecdca
