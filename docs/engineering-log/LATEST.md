@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4017
-- when: 2022-12-16T08:18:46Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 4018
+- when: 2022-12-16T08:18:48Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add auth login happy-path test with better error codes
-- checksum: b9c36463c530452024af6520afae83dc50e0476215b68108cc19f6b8d26a8b9d
+- kind: fix
+- message: Fix JWT expiry skew between api nodes behind feature flag
+- checksum: e899915ef805d5599192dc57cf87675735ba3fa55917c0515e10c4f93d4aec8d
