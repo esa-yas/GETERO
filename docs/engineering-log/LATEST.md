@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4038
-- when: 2022-12-16T16:38:39Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 4039
+- when: 2022-12-16T17:41:55Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: feat
-- message: Add login page and auth form validation after incident review
-- checksum: c8e2139e1fba0ea1e84476f65f400ef8e523ad59d949d3c23f03a72eb4165551
+- kind: fix
+- message: fix: Fix organizationId null on first login (#5039)
+- checksum: 26080651b55bbd5b0715d08ddab7c978322b06ddf5d6e952082f2fbbab9903c5
