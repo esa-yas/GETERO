@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4034
-- when: 2022-12-16T14:14:10Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 4035
+- when: 2022-12-16T15:42:56Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix invite token expiry timezone bug across packages
-- checksum: c016386e9b8435e80181f9aca42af79c90c77727ea6b579178077420010748b6
+- kind: refactor
+- message: refactor: Extract pagination utility for list endpoints after incident review
+- checksum: 7a17561c21e7c65c22ddc43b6427edcad3dbbbb42167892d7187d385a19ba4ac
