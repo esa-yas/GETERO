@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4020
-- when: 2022-12-16T08:54:14Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 4021
+- when: 2022-12-16T09:02:59Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
 - kind: test
-- message: Add unit tests for password hashing helpers with better error codes
-- checksum: e4c544f7f5ff22fb9bfe514b87cefbf7bf3ed2c4b823d43cc1edfc5e7101e88a
+- message: test: Add organization isolation query tests for multi-tenant path
+- checksum: 03d09afbd42fd1eed64cd96d2ad0f9ba32ecee18358cc41b16837ef78bee55fe
