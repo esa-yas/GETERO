@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4042 / 37897
+Progress: 4043 / 37897
 
-- `2022-12-15T16:28:21Z` — **Leo Petrov**: Simplify organization repository queries with better error codes
 - `2022-12-15T16:37:01Z` — **Hannah Lind**: refactor: Simplify organization repository queries after incident review
 - `2022-12-15T16:51:17Z` — **Ava Chen**: feat: Add initial Prisma schema for organizations across packages
 - `2022-12-15T17:07:22Z` — **Priya Nair**: perf: Optimize organization membership lookup (#5006)
@@ -44,3 +43,4 @@ Progress: 4042 / 37897
 - `2022-12-16T17:44:41Z` — **Amira Hassan**: Add structured logging with request ids
 - `2022-12-16T19:03:25Z` — **Grace Osei**: Add initial Prisma schema for organizations (#5041)
 - `2022-12-16T19:09:10Z` — **Diego Alvarez**: feat: Add refresh token rotation scaffold (#5042)
+- `2022-12-16T20:37:07Z` — **Amira Hassan**: fix: Fix department soft-delete filtering in API gateway
