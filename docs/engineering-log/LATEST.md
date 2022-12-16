@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4043
-- when: 2022-12-16T20:37:07Z
+- commit_index: 4044
+- when: 2022-12-16T20:48:42Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix department soft-delete filtering in API gateway
-- checksum: 66ed994d5b8d60e52a363ec3c586f344fcab76a41dd731bac72d16b9d542055c
+- kind: docs
+- message: docs: Add ADR for JWT session strategy for multi-tenant path
+- checksum: 428609b0821302e86e5bdfd067bed298462eeac0835172558cbf29bc5de58694
