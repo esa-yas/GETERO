@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4045
-- when: 2022-12-16T20:51:42Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 4046
+- when: 2022-12-16T20:58:02Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add tenant context resolver from JWT claims
-- checksum: a21326bcd614066e5bdaffb9a2d8e33bafdcaffe8f3eaf8ed12417dea65d7c2e
+- kind: perf
+- message: perf: Optimize organization membership lookup across packages
+- checksum: d412d4a1b9d2667842b0ac45f2b90d45c0c4975332d3f36ab4f8e8e1e7985797
