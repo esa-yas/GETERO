@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4014
-- when: 2022-12-16T06:09:23Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 4015
+- when: 2022-12-16T07:27:12Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix CORS credentials for local web origin for multi-tenant path
-- checksum: d405c207168b5453235f1a7420c27ad79a03811688b7ed008e197c5fce899823
+- kind: security
+- message: Harden password policy validation behind feature flag
+- checksum: b66b7d5b05d2c9e10bcd24d294d2d30341c80f6b041086250dd44061d3d7c77c
