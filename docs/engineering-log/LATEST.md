@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4029
-- when: 2022-12-16T12:07:53Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 4030
+- when: 2022-12-16T12:17:36Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor auth service into modular handlers with better error codes
-- checksum: 62c6815e9ef1b36c91e10f3e7cb9a54f9e5496a6eef221ba7b3d444841a093e3
+- kind: chore
+- message: Add prettier and editorconfig defaults
+- checksum: 702b385eb04b5ffb87c05f333cfbdfdf1a3fd52f51cb653ac42a247f0f6435f4
