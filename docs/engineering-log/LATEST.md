@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4051
-- when: 2022-12-17T11:46:12Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 4052
+- when: 2022-12-17T13:29:39Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Reduce N+1 on team member listing after incident review
-- checksum: 624b521516c485f33c586e7e79ffc9e3ba572f0142dbc54be320a38bb2a833bc
+- kind: feat
+- message: feat: Add department model and CRUD routes after incident review
+- checksum: 06b26a27bdfc8882e0f0aefd2d7ad790ea6617315cae69137d7c28834fa3da91

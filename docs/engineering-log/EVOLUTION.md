@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4051 / 37897
+Progress: 4052 / 37897
 
-- `2022-12-15T23:17:37Z` — **Marcus Webb**: feat: Add initial Prisma schema for organizations across packages
 - `2022-12-16T02:31:41Z` — **Sofia Park**: Add integration test for health endpoints
 - `2022-12-16T06:09:23Z` — **Diego Alvarez**: fix: Fix CORS credentials for local web origin for multi-tenant path
 - `2022-12-16T07:27:12Z` — **Jonah Blake**: Harden password policy validation behind feature flag
@@ -44,3 +43,4 @@ Progress: 4051 / 37897
 - `2022-12-16T23:32:54Z` — **Amira Hassan**: feat: Add team membership association table with better error codes
 - `2022-12-17T03:26:01Z` — **Hannah Lind**: feat: Add team membership association table
 - `2022-12-17T11:46:12Z` — **Kai Nakamura**: perf: Reduce N+1 on team member listing after incident review
+- `2022-12-17T13:29:39Z` — **Riley Brooks**: feat: Add department model and CRUD routes after incident review
