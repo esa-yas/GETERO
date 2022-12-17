@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4050
-- when: 2022-12-17T03:26:01Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 4051
+- when: 2022-12-17T11:46:12Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add team membership association table
-- checksum: 5ffabb2cc2da528381a70dd4d03e1cfd30cc388c93736dbbf6eb0fb91854e3a7
+- kind: perf
+- message: perf: Reduce N+1 on team member listing after incident review
+- checksum: 624b521516c485f33c586e7e79ffc9e3ba572f0142dbc54be320a38bb2a833bc
