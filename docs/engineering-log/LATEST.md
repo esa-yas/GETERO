@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4056
-- when: 2022-12-18T05:46:23Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 4057
+- when: 2022-12-18T07:17:09Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Cache permission sets in request context
-- checksum: 9b7b26fc58623b5aa219056545e44da2fe72b679e2439eeacc1091e00b1cdd4e
+- kind: test
+- message: test: Add RBAC deny-path coverage after incident review
+- checksum: 612561b70dc3ada2022602d5239ee29eb8fc58cc18d21443739643cf74972946
