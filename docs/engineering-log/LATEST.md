@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4061
-- when: 2022-12-18T13:37:26Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 4062
+- when: 2022-12-18T14:50:34Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix password hash comparison timing leak path across packages
-- checksum: 384226c464d833939c68fc8b8f6030a4c147238731d606918931e849a6795c0b
+- kind: feat
+- message: Add role and permission seed data across packages
+- checksum: 733866612f6f28354a99f4a2c6dd1c269446b509c358ba0caa3dae9d8ea1dc00
