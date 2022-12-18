@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4054 / 37897
+Progress: 4055 / 37897
 
-- `2022-12-16T07:27:12Z` — **Jonah Blake**: Harden password policy validation behind feature flag
 - `2022-12-16T07:37:52Z` — **Ava Chen**: Add auth login happy-path test
 - `2022-12-16T08:18:46Z` — **Riley Brooks**: test: Add auth login happy-path test with better error codes
 - `2022-12-16T08:18:48Z` — **Grace Osei**: Fix JWT expiry skew between api nodes behind feature flag
@@ -44,3 +43,4 @@ Progress: 4054 / 37897
 - `2022-12-17T13:29:39Z` — **Riley Brooks**: feat: Add department model and CRUD routes after incident review
 - `2022-12-17T14:59:07Z` — **Riley Brooks**: feat: Add refresh token rotation scaffold after incident review
 - `2022-12-17T16:58:26Z` — **Elena Rossi**: Adjust CI cache keys for node modules
+- `2022-12-18T05:11:55Z` — **Riley Brooks**: feat: Add monorepo workspace bootstrap
