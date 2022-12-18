@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4063
-- when: 2022-12-18T16:11:04Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 4064
+- when: 2022-12-18T16:15:49Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add health check endpoints for API (#5063)
-- checksum: 8a566ecf4936306180f85d616260de14b1b1f8f8392bdefc217657ee184cfa1d
+- kind: security
+- message: security: Rotate default JWT secrets in examples only
+- checksum: 62cf77f2345d245772224c37450e91d244d383952391731b49279f0a0411eea1
