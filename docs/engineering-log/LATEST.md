@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4068
-- when: 2022-12-19T04:20:50Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 4069
+- when: 2022-12-19T04:57:43Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix organizationId null on first login after incident review
-- checksum: 7b3f65319b48e4aa1d0d178e34e2ff1abb1f0d64a8ea345838643c9100f2f5a1
+- kind: feat
+- message: feat: Add health check endpoints for API behind feature flag
+- checksum: 5eee9effa088bb05bfc3c7c693983390becd600f0838133fd588d1ee1d020be9
