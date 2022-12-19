@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4064
-- when: 2022-12-18T16:15:49Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 4065
+- when: 2022-12-19T01:14:53Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: security
-- message: security: Rotate default JWT secrets in examples only
-- checksum: 62cf77f2345d245772224c37450e91d244d383952391731b49279f0a0411eea1
+- kind: feat
+- message: Add structured logging with request ids behind feature flag
+- checksum: 7a53ce440aad7e2e2e815745a26209183aa241c6afe14aac0063281f5a4f9d96
