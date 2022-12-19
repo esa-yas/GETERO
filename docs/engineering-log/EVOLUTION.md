@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4089 / 37897
+Progress: 4090 / 37897
 
-- `2022-12-17T03:26:01Z` — **Hannah Lind**: feat: Add team membership association table
 - `2022-12-17T11:46:12Z` — **Kai Nakamura**: perf: Reduce N+1 on team member listing after incident review
 - `2022-12-17T13:29:39Z` — **Riley Brooks**: feat: Add department model and CRUD routes after incident review
 - `2022-12-17T14:59:07Z` — **Riley Brooks**: feat: Add refresh token rotation scaffold after incident review
@@ -44,3 +43,4 @@ Progress: 4089 / 37897
 - `2022-12-19T12:45:41Z` — **Hannah Lind**: Adjust CI cache keys for node modules
 - `2022-12-19T12:53:22Z` — **Sofia Park**: Fix password hash comparison timing leak path
 - `2022-12-19T13:23:13Z` — **Kai Nakamura**: fix: Fix organizationId null on first login after incident review
+- `2022-12-19T13:58:35Z` — **Sofia Park**: feat: Add RBAC middleware for protected routes with better error codes
