@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4094
-- when: 2022-12-19T15:20:44Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 4095
+- when: 2022-12-19T17:21:10Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add refresh token rotation scaffold behind feature flag
-- checksum: b2fd231a601da0a4c18156e50a91ab13396c93da9052a2d1fcdbc2d80262a5bd
+- message: feat: Add monorepo workspace bootstrap behind feature flag
+- checksum: a8145de72c7661dce291e0a8c6bab697804e9d752c88d764c5ca8bcba1f68bc0
