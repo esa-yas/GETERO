@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4098
-- when: 2022-12-19T20:19:03Z
+- commit_index: 4099
+- when: 2022-12-19T20:41:57Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: perf
-- message: Add composite index on users.email after incident review
-- checksum: cbb1a478137001e8628e8ac854e0acd97102108c477d4553c6fa5bd1558c644d
+- kind: chore
+- message: chore: Pin pnpm workspace package versions across packages
+- checksum: f2d0f7bf6c0d2e634f287dbe310c1a4a6cb9047720ac34fc3a6c9bf99a286c9e

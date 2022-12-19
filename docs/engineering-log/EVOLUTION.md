@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4098 / 37897
+Progress: 4099 / 37897
 
-- `2022-12-18T10:55:05Z` — **Ava Chen**: perf: Add composite index on users.email behind feature flag
 - `2022-12-18T12:08:10Z` — **Diego Alvarez**: chore: Upgrade TypeScript toolchain
 - `2022-12-18T13:37:26Z` — **Leo Petrov**: Fix password hash comparison timing leak path across packages
 - `2022-12-18T14:50:34Z` — **Ava Chen**: Add role and permission seed data across packages
@@ -44,3 +43,4 @@ Progress: 4098 / 37897
 - `2022-12-19T19:56:19Z` — **Kai Nakamura**: Sanitize error messages in production mode
 - `2022-12-19T20:12:04Z` — **Leo Petrov**: feat: Add audit log table and write helper
 - `2022-12-19T20:19:03Z` — **Amira Hassan**: Add composite index on users.email after incident review
+- `2022-12-19T20:41:57Z` — **Amira Hassan**: chore: Pin pnpm workspace package versions across packages
