@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4076
-- when: 2022-12-19T08:58:11Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 4077
+- when: 2022-12-19T08:59:20Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
 - kind: fix
-- message: fix: Fix unique email constraint across tenants
-- checksum: 95860c44e7388b842c956ac9feb8678b9d219e4f565043cc72e8c3d663308291
+- message: fix: Fix prisma client singleton hot-reload leak across packages
+- checksum: a368dfb9bb8f55b53cfe4feb4cf70645e210a362d626bdc33bc9eb9d3a784962
