@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4091 / 37897
+Progress: 4092 / 37897
 
-- `2022-12-17T13:29:39Z` — **Riley Brooks**: feat: Add department model and CRUD routes after incident review
 - `2022-12-17T14:59:07Z` — **Riley Brooks**: feat: Add refresh token rotation scaffold after incident review
 - `2022-12-17T16:58:26Z` — **Elena Rossi**: Adjust CI cache keys for node modules
 - `2022-12-18T05:11:55Z` — **Riley Brooks**: feat: Add monorepo workspace bootstrap
@@ -44,3 +43,4 @@ Progress: 4091 / 37897
 - `2022-12-19T13:23:13Z` — **Kai Nakamura**: fix: Fix organizationId null on first login after incident review
 - `2022-12-19T13:58:35Z` — **Sofia Park**: feat: Add RBAC middleware for protected routes with better error codes
 - `2022-12-19T14:00:43Z` — **Hannah Lind**: docs: Document architecture decision for monorepo
+- `2022-12-19T14:47:04Z` — **Jonah Blake**: perf: Reduce N+1 on team member listing across packages
