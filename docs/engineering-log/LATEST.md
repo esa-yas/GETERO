@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4072
-- when: 2022-12-19T06:13:11Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 4073
+- when: 2022-12-19T06:22:27Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: perf
-- message: Optimize organization membership lookup for multi-tenant path
-- checksum: 517c2b437c885ebe61dcc93ad560970edb94a4ff3716a98461dc5c7350ab95bc
+- kind: security
+- message: security: Add rate limiting to auth endpoints
+- checksum: 917ee591732edc3ede6974f8ee936d54406a715f2325ede7da60b0102cb3d6a3
