@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4075
-- when: 2022-12-19T08:40:16Z
+- commit_index: 4076
+- when: 2022-12-19T08:58:11Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: docs
-- message: Document multi-tenancy isolation rules for multi-tenant path
-- checksum: a1c7226401fe4e371005eb4b71121b1386851ba4ff6983ebfe5f247da9a8a974
+- kind: fix
+- message: fix: Fix unique email constraint across tenants
+- checksum: 95860c44e7388b842c956ac9feb8678b9d219e4f565043cc72e8c3d663308291
