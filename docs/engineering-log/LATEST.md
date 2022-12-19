@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4095
-- when: 2022-12-19T17:21:10Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 4096
+- when: 2022-12-19T19:56:19Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add monorepo workspace bootstrap behind feature flag
-- checksum: a8145de72c7661dce291e0a8c6bab697804e9d752c88d764c5ca8bcba1f68bc0
+- kind: security
+- message: Sanitize error messages in production mode
+- checksum: d9f59a3b45734fd03640ee4b4a204fa321de0d55de90f84e220aa32a9cf6657c
