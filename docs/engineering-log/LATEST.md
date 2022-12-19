@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4082
-- when: 2022-12-19T10:19:22Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 4083
+- when: 2022-12-19T10:42:59Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Document architecture decision for monorepo (#5082)
-- checksum: e5401920a4aebc5b5a68796fc1498271e7298fc5da63b3f80f27e2a1e4eb9dd0
+- kind: chore
+- message: Adjust CI cache keys for node modules behind feature flag
+- checksum: e65eb469c5ada430ed9e21d3d03db43f67a392d00af901a1262f46ce40c7bbc8

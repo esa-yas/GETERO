@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4082 / 37897
+Progress: 4083 / 37897
 
-- `2022-12-16T20:37:07Z` — **Amira Hassan**: fix: Fix department soft-delete filtering in API gateway
 - `2022-12-16T20:48:42Z` — **Amira Hassan**: docs: Add ADR for JWT session strategy for multi-tenant path
 - `2022-12-16T20:51:42Z` — **Sofia Park**: feat: Add tenant context resolver from JWT claims
 - `2022-12-16T20:58:02Z` — **Ava Chen**: perf: Optimize organization membership lookup across packages
@@ -44,3 +43,4 @@ Progress: 4082 / 37897
 - `2022-12-19T10:05:38Z` — **Noah Okonkwo**: test: Add organization isolation query tests
 - `2022-12-19T10:10:51Z` — **Riley Brooks**: feat: Add health check endpoints for API
 - `2022-12-19T10:19:22Z` — **Noah Okonkwo**: docs: Document architecture decision for monorepo (#5082)
+- `2022-12-19T10:42:59Z` — **Amira Hassan**: Adjust CI cache keys for node modules behind feature flag
