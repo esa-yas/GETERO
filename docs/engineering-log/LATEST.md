@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4084
-- when: 2022-12-19T10:56:34Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 4085
+- when: 2022-12-19T11:51:26Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
 - kind: fix
-- message: Fix session refresh race on concurrent tabs after incident review
-- checksum: df27a30ca8d178dc753242f048af48417113d51ff5badddbff1af910a4e6b6b0
+- message: fix: Fix prisma client singleton hot-reload leak for multi-tenant path
+- checksum: 445eae4dc10ab206c386d9466480ae52cafae0b71f6a044b628a27fde4a3dafd
