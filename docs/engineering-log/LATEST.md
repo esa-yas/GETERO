@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4083
-- when: 2022-12-19T10:42:59Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 4084
+- when: 2022-12-19T10:56:34Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: chore
-- message: Adjust CI cache keys for node modules behind feature flag
-- checksum: e65eb469c5ada430ed9e21d3d03db43f67a392d00af901a1262f46ce40c7bbc8
+- kind: fix
+- message: Fix session refresh race on concurrent tabs after incident review
+- checksum: df27a30ca8d178dc753242f048af48417113d51ff5badddbff1af910a4e6b6b0
