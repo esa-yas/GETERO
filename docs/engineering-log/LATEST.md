@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4080
-- when: 2022-12-19T10:05:38Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 4081
+- when: 2022-12-19T10:10:51Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add organization isolation query tests
-- checksum: deebd25d54a8baa49c6dae7e630f33beb8bd1e02a9b37b96e104b1a4a963226b
+- kind: feat
+- message: feat: Add health check endpoints for API
+- checksum: f311c2be54e09a479492f1420866a2e083f55061cda2bdfeceff96e1f8dcda05
