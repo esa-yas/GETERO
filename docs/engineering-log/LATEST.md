@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4069
-- when: 2022-12-19T04:57:43Z
+- commit_index: 4070
+- when: 2022-12-19T05:02:04Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add health check endpoints for API behind feature flag
-- checksum: 5eee9effa088bb05bfc3c7c693983390becd600f0838133fd588d1ee1d020be9
+- kind: docs
+- message: docs: Document multi-tenancy isolation rules across packages
+- checksum: b9cd38ff98ee66f1b096a59fde95311d83e6921e507771da264acf140e070746
