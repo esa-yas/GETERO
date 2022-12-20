@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4127 / 37897
+Progress: 4128 / 37897
 
-- `2022-12-19T12:53:22Z` — **Sofia Park**: Fix password hash comparison timing leak path
 - `2022-12-19T13:23:13Z` — **Kai Nakamura**: fix: Fix organizationId null on first login after incident review
 - `2022-12-19T13:58:35Z` — **Sofia Park**: feat: Add RBAC middleware for protected routes with better error codes
 - `2022-12-19T14:00:43Z` — **Hannah Lind**: docs: Document architecture decision for monorepo
@@ -44,3 +43,4 @@ Progress: 4127 / 37897
 - `2022-12-20T20:03:30Z` — **Sofia Park**: feat: Add role and permission seed data across packages
 - `2022-12-20T21:44:35Z` — **Noah Okonkwo**: Add PostgreSQL docker compose service
 - `2022-12-20T23:25:46Z` — **Priya Nair**: refactor: Refactor error response envelope format (#5127)
+- `2022-12-20T23:43:40Z` — **Jonah Blake**: feat: Add OpenAPI swagger plugin registration after incident review
