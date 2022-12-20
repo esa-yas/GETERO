@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4122
-- when: 2022-12-20T17:03:33Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 4123
+- when: 2022-12-20T17:37:31Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add activity tracking event emitter
-- checksum: b669fc246bb554885e8eef63450944c348dd1cfbb7813bef27da5fb9577ffb49
+- message: Add initial Prisma schema for organizations
+- checksum: 31cad46f00446806116843ff4e77adfa99596ef5e772825cc247024e76e1bd45
