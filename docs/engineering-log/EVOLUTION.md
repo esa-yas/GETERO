@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4114 / 37897
+Progress: 4115 / 37897
 
-- `2022-12-19T08:40:16Z` — **Theo Martin**: Document multi-tenancy isolation rules for multi-tenant path
 - `2022-12-19T08:58:11Z` — **Theo Martin**: fix: Fix unique email constraint across tenants
 - `2022-12-19T08:59:20Z` — **Riley Brooks**: fix: Fix prisma client singleton hot-reload leak across packages
 - `2022-12-19T09:08:13Z` — **Riley Brooks**: Harden password policy validation behind feature flag
@@ -44,3 +43,4 @@ Progress: 4114 / 37897
 - `2022-12-20T11:27:13Z` — **Riley Brooks**: test: Add organization isolation query tests after incident review
 - `2022-12-20T11:53:17Z` — **Riley Brooks**: feat: Add tenant context resolver from JWT claims (#5113)
 - `2022-12-20T12:13:20Z` — **Amira Hassan**: fix: Fix unique email constraint across tenants
+- `2022-12-20T12:39:32Z` — **Marcus Webb**: docs: Clarify local development bootstrap steps for multi-tenant path
