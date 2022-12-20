@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4116
-- when: 2022-12-20T13:13:43Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 4117
+- when: 2022-12-20T13:29:37Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add Next.js app shell and routing across packages
-- checksum: 5d6913911e25139e7037f4e88e16ceb12cda09879e1924897a0b67f6ba40c891
+- kind: refactor
+- message: Refactor error response envelope format for multi-tenant path
+- checksum: 85e5fe2501c52f321dd31c4a5b18aade663a49d1d3bdbd5b7737e10aced41a8f
