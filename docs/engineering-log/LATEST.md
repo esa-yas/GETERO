@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4117
-- when: 2022-12-20T13:29:37Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 4118
+- when: 2022-12-20T14:20:27Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor error response envelope format for multi-tenant path
-- checksum: 85e5fe2501c52f321dd31c4a5b18aade663a49d1d3bdbd5b7737e10aced41a8f
+- kind: feat
+- message: feat: Add structured logging with request ids (#5118)
+- checksum: cfd10dba67dc5d04bccd9cd70fc3b1f9f6c2f4b876c6ab7ed69b14d66b18dde2
