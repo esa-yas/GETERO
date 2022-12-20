@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4118
-- when: 2022-12-20T14:20:27Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 4119
+- when: 2022-12-20T15:20:44Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add structured logging with request ids (#5118)
-- checksum: cfd10dba67dc5d04bccd9cd70fc3b1f9f6c2f4b876c6ab7ed69b14d66b18dde2
+- kind: chore
+- message: chore: Sync .env.example with new auth vars in API gateway
+- checksum: d5964ebd1f07aec20951b772229d43d1d8b9b40ec90d74eeda62b760314be844
