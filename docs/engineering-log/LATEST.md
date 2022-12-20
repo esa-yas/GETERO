@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4113
-- when: 2022-12-20T11:53:17Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 4114
+- when: 2022-12-20T12:13:20Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add tenant context resolver from JWT claims (#5113)
-- checksum: 752974024ed6f9e1eab3fafa401dd588469303d4709e81b2d4d4ed5c74c32df7
+- kind: fix
+- message: fix: Fix unique email constraint across tenants
+- checksum: eeef9a65bf99137c52f67e322ded77c10a34020480f0267fb08be2eee7a07b0b
