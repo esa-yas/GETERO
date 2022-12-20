@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4124
-- when: 2022-12-20T19:43:44Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 4125
+- when: 2022-12-20T20:03:30Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix organizationId null on first login behind feature flag
-- checksum: 0e47ff8aad022470037542a13d1c6735bc31e1cbc6e1915618c77ce30b5004d4
+- kind: feat
+- message: feat: Add role and permission seed data across packages
+- checksum: 52d415eaa7072cf6b4d45d9482081d6d08b407605630e605b175af15cd975f97
