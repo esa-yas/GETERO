@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4126
-- when: 2022-12-20T21:44:35Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 4127
+- when: 2022-12-20T23:25:46Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: feat
-- message: Add PostgreSQL docker compose service
-- checksum: d6877260be9041d98406dc153373e9a1797ea7a5b46ceb53a606c65f63ce2840
+- kind: refactor
+- message: refactor: Refactor error response envelope format (#5127)
+- checksum: 0e8bf6011b5cd3f4ff39f556c1b25ec90a1646953043983f2d33ca0ccf34e932
