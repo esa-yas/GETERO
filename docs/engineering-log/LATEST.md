@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4103
-- when: 2022-12-20T07:19:57Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 4104
+- when: 2022-12-20T07:51:46Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: security
-- message: Sanitize error messages in production mode in API gateway
-- checksum: 1693002d7203b1952c18ed4727b83571021441091177d610cdb236fcd33579e1
+- kind: feat
+- message: feat: Add team membership association table (#5104)
+- checksum: 2140ee464f5ccb7e495ed6cd2b54a21c546bad81cd2bdb27209497839a84dfb1
