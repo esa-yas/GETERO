@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4111
-- when: 2022-12-20T10:26:53Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 4112
+- when: 2022-12-20T11:27:13Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix password hash comparison timing leak path with better error codes
-- checksum: 61d01fabf5fc6af283c488b5450506a838322feda747d35c2adb45c4d20eac51
+- kind: test
+- message: test: Add organization isolation query tests after incident review
+- checksum: 9a5c89a93960e0eeecf29dcec4122df6c3e134e5bca934df315c9252b1c43fd4
