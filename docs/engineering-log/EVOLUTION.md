@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4123 / 37897
+Progress: 4124 / 37897
 
-- `2022-12-19T10:56:34Z` — **Priya Nair**: Fix session refresh race on concurrent tabs after incident review
 - `2022-12-19T11:51:26Z` — **Elena Rossi**: fix: Fix prisma client singleton hot-reload leak for multi-tenant path
 - `2022-12-19T12:39:25Z` — **Hannah Lind**: test: Add RBAC deny-path coverage (#5086)
 - `2022-12-19T12:45:41Z` — **Hannah Lind**: Adjust CI cache keys for node modules
@@ -44,3 +43,4 @@ Progress: 4123 / 37897
 - `2022-12-20T16:50:10Z` — **Jonah Blake**: docs: Document multi-tenancy isolation rules across packages
 - `2022-12-20T17:03:33Z` — **Riley Brooks**: feat: Add activity tracking event emitter
 - `2022-12-20T17:37:31Z` — **Noah Okonkwo**: Add initial Prisma schema for organizations
+- `2022-12-20T19:43:44Z` — **Jonah Blake**: fix: Fix organizationId null on first login behind feature flag
