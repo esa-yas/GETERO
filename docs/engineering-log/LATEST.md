@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4128
-- when: 2022-12-20T23:43:40Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 4129
+- when: 2022-12-20T23:46:28Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add OpenAPI swagger plugin registration after incident review
-- checksum: ca2090ef73c61593431d018291ea70324b6e68f9c6ddde80e4b3b579cb34ffb1
+- message: Add initial Prisma schema for organizations for multi-tenant path
+- checksum: 61905c45b6dd8adaafafaa92a3c08ef9e6be6ed6382b23eb082b333890d1e1a7
