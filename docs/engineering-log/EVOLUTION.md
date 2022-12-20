@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4125 / 37897
+Progress: 4126 / 37897
 
-- `2022-12-19T12:39:25Z` — **Hannah Lind**: test: Add RBAC deny-path coverage (#5086)
 - `2022-12-19T12:45:41Z` — **Hannah Lind**: Adjust CI cache keys for node modules
 - `2022-12-19T12:53:22Z` — **Sofia Park**: Fix password hash comparison timing leak path
 - `2022-12-19T13:23:13Z` — **Kai Nakamura**: fix: Fix organizationId null on first login after incident review
@@ -44,3 +43,4 @@ Progress: 4125 / 37897
 - `2022-12-20T17:37:31Z` — **Noah Okonkwo**: Add initial Prisma schema for organizations
 - `2022-12-20T19:43:44Z` — **Jonah Blake**: fix: Fix organizationId null on first login behind feature flag
 - `2022-12-20T20:03:30Z` — **Sofia Park**: feat: Add role and permission seed data across packages
+- `2022-12-20T21:44:35Z` — **Noah Okonkwo**: Add PostgreSQL docker compose service

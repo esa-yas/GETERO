@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4125
-- when: 2022-12-20T20:03:30Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 4126
+- when: 2022-12-20T21:44:35Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add role and permission seed data across packages
-- checksum: 52d415eaa7072cf6b4d45d9482081d6d08b407605630e605b175af15cd975f97
+- message: Add PostgreSQL docker compose service
+- checksum: d6877260be9041d98406dc153373e9a1797ea7a5b46ceb53a606c65f63ce2840
