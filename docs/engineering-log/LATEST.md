@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4150
-- when: 2022-12-21T13:23:56Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 4151
+- when: 2022-12-21T14:15:27Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Update contributing guidelines for API modules behind feature flag
-- checksum: 77ac18241f0e26b648508ffdb1295890e48ec02495ed1be60d7cca479176d43e
+- kind: feat
+- message: feat: Add role and permission seed data with better error codes
+- checksum: 9bf95b2a8b77247b0b35ef252a22fcb5d7d97b29b911e1afc68d9106204a7971
