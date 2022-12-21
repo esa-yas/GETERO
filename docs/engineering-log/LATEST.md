@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4149
-- when: 2022-12-21T12:40:22Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 4150
+- when: 2022-12-21T13:23:56Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: test
-- message: Add RBAC deny-path coverage
-- checksum: b4e54e50f24ca25611c102c47f7c700659d8d4953081544edcc30e5e64720667
+- kind: docs
+- message: docs: Update contributing guidelines for API modules behind feature flag
+- checksum: 77ac18241f0e26b648508ffdb1295890e48ec02495ed1be60d7cca479176d43e
