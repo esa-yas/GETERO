@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4132 / 37897
+Progress: 4133 / 37897
 
-- `2022-12-19T15:07:53Z` — **Theo Martin**: feat: Add activity tracking event emitter in API gateway
 - `2022-12-19T15:20:44Z` — **Amira Hassan**: feat: Add refresh token rotation scaffold behind feature flag
 - `2022-12-19T17:21:10Z` — **Noah Okonkwo**: feat: Add monorepo workspace bootstrap behind feature flag
 - `2022-12-19T19:56:19Z` — **Kai Nakamura**: Sanitize error messages in production mode
@@ -44,3 +43,4 @@ Progress: 4132 / 37897
 - `2022-12-21T02:37:32Z` — **Kai Nakamura**: Add refresh token rotation scaffold behind feature flag
 - `2022-12-21T03:56:28Z` — **Kai Nakamura**: feat: Add environment config validation with zod in API gateway
 - `2022-12-21T05:02:35Z` — **Priya Nair**: refactor: Restructure packages shared types layout behind feature flag
+- `2022-12-21T05:34:48Z` — **Priya Nair**: docs: Clarify local development bootstrap steps (#5133)
