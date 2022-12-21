@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4135
-- when: 2022-12-21T06:16:32Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 4136
+- when: 2022-12-21T06:42:01Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: chore
-- message: Pin pnpm workspace package versions
-- checksum: d47d9029ff5be232fabc117bc43bd72f82cce183a44c38f25bf0d0bb2c9e916b
+- kind: fix
+- message: fix: Fix CORS credentials for local web origin
+- checksum: caaca07f6474535bc1367518a522bf6a58ad016d7bd616338e06043ea8710aef

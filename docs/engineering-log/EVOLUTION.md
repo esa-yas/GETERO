@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4135 / 37897
+Progress: 4136 / 37897
 
-- `2022-12-19T19:56:19Z` — **Kai Nakamura**: Sanitize error messages in production mode
 - `2022-12-19T20:12:04Z` — **Leo Petrov**: feat: Add audit log table and write helper
 - `2022-12-19T20:19:03Z` — **Amira Hassan**: Add composite index on users.email after incident review
 - `2022-12-19T20:41:57Z` — **Amira Hassan**: chore: Pin pnpm workspace package versions across packages
@@ -44,3 +43,4 @@ Progress: 4135 / 37897
 - `2022-12-21T05:34:48Z` — **Priya Nair**: docs: Clarify local development bootstrap steps (#5133)
 - `2022-12-21T06:01:37Z` — **Diego Alvarez**: fix: Fix session refresh race on concurrent tabs across packages
 - `2022-12-21T06:16:32Z` — **Jonah Blake**: Pin pnpm workspace package versions
+- `2022-12-21T06:42:01Z` — **Ava Chen**: fix: Fix CORS credentials for local web origin
