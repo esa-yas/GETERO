@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4145
-- when: 2022-12-21T10:26:09Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 4146
+- when: 2022-12-21T10:37:37Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add PostgreSQL docker compose service across packages
-- checksum: 9ceb6ccc20a60c254ada5f250cace615f95801cc08cf670f219b6947fda79b6e
+- kind: refactor
+- message: refactor: Refactor auth service into modular handlers in API gateway
+- checksum: 6c47bf30d82aac34b6b45cb1210fd69a1adc9876011e0f8468a562ea4174e905
