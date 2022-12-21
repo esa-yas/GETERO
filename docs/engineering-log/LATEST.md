@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4156
-- when: 2022-12-21T18:01:02Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 4157
+- when: 2022-12-21T18:04:53Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: test
-- message: Add integration test for health endpoints
-- checksum: 199df142ecee068055305f7df86d78bb85ece89d9617fb5783f527912c978dbd
+- kind: fix
+- message: fix: Fix unique email constraint across tenants
+- checksum: 1ddb29aa125bdca5d96a4909f7f8f1f475c5130bcad39d508f51d6bc4bdf6b34
