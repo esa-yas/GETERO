@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4137
-- when: 2022-12-21T07:01:26Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 4138
+- when: 2022-12-21T07:35:24Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Reduce N+1 on team member listing after incident review
-- checksum: 5ad2dea65453a9fcd456cae82de336b7462dc6431c38193c3ea75cca4d9f8452
+- kind: security
+- message: security: Harden password policy validation
+- checksum: e6bb3e59b9950fca3e1026d79de23b262e3fbdd141bbaa5640a2ff3a08c9eaab
