@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4162
-- when: 2022-12-21T19:08:48Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 4163
+- when: 2022-12-21T19:23:25Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: feat
-- message: Add activity tracking event emitter
-- checksum: f2aa6b53c9b7233e24a0fbf4c10ba87f1eea868c179c4c8f495b1a31195f5b02
+- kind: docs
+- message: Add ADR for JWT session strategy
+- checksum: 35365f879d9ea31d4a4aa908a9ab21e18ec93b68c92c73730dca5303552cb034
