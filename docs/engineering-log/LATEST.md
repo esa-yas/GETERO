@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4133
-- when: 2022-12-21T05:34:48Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 4134
+- when: 2022-12-21T06:01:37Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Clarify local development bootstrap steps (#5133)
-- checksum: 3ca6ce457b55f2b33abf847442a641e7a2eb8fc8b6739ef3278e51803797609f
+- kind: fix
+- message: fix: Fix session refresh race on concurrent tabs across packages
+- checksum: 7bfad8b92b7cff4cec6cc72e9f0e77caf229eb530fe6a975207d3ace01eca209
