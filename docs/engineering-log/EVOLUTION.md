@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4160 / 37897
+Progress: 4161 / 37897
 
-- `2022-12-20T16:50:10Z` — **Jonah Blake**: docs: Document multi-tenancy isolation rules across packages
 - `2022-12-20T17:03:33Z` — **Riley Brooks**: feat: Add activity tracking event emitter
 - `2022-12-20T17:37:31Z` — **Noah Okonkwo**: Add initial Prisma schema for organizations
 - `2022-12-20T19:43:44Z` — **Jonah Blake**: fix: Fix organizationId null on first login behind feature flag
@@ -44,3 +43,4 @@ Progress: 4160 / 37897
 - `2022-12-21T18:14:42Z` — **Noah Okonkwo**: chore: Add prettier and editorconfig defaults
 - `2022-12-21T18:16:14Z` — **Leo Petrov**: Add user authentication registration endpoint behind feature flag
 - `2022-12-21T18:18:54Z` — **Grace Osei**: docs: Add ADR for JWT session strategy
+- `2022-12-21T18:23:37Z` — **Leo Petrov**: feat: Add login page and auth form validation for multi-tenant path
