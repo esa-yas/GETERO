@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4146
-- when: 2022-12-21T10:37:37Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 4147
+- when: 2022-12-21T11:00:07Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
 - kind: refactor
-- message: refactor: Refactor auth service into modular handlers in API gateway
-- checksum: 6c47bf30d82aac34b6b45cb1210fd69a1adc9876011e0f8468a562ea4174e905
+- message: Refactor tenant middleware shared helper
+- checksum: 5bdb172ac26a626d7936df8a984a3cb86b449d95706721f2728c75410af71514
