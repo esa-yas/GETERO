@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4153 / 37897
+Progress: 4154 / 37897
 
-- `2022-12-20T12:13:20Z` — **Amira Hassan**: fix: Fix unique email constraint across tenants
 - `2022-12-20T12:39:32Z` — **Marcus Webb**: docs: Clarify local development bootstrap steps for multi-tenant path
 - `2022-12-20T13:13:43Z` — **Sofia Park**: feat: Add Next.js app shell and routing across packages
 - `2022-12-20T13:29:37Z` — **Marcus Webb**: Refactor error response envelope format for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 4153 / 37897
 - `2022-12-21T14:15:27Z` — **Sofia Park**: feat: Add role and permission seed data with better error codes
 - `2022-12-21T14:18:29Z` — **Noah Okonkwo**: Add RBAC middleware for protected routes for multi-tenant path
 - `2022-12-21T14:54:10Z` — **Kai Nakamura**: Add environment config validation with zod across packages
+- `2022-12-21T16:53:55Z` — **Hannah Lind**: Update contributing guidelines for API modules
