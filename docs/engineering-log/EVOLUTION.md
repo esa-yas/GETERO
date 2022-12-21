@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4143 / 37897
+Progress: 4144 / 37897
 
-- `2022-12-20T07:51:46Z` — **Riley Brooks**: feat: Add team membership association table (#5104)
 - `2022-12-20T07:55:13Z` — **Kai Nakamura**: Add health check endpoints for API behind feature flag
 - `2022-12-20T08:40:05Z` — **Theo Martin**: docs: Update contributing guidelines for API modules
 - `2022-12-20T09:20:48Z` — **Theo Martin**: test: Add auth login happy-path test
@@ -44,3 +43,4 @@ Progress: 4143 / 37897
 - `2022-12-21T09:06:11Z` — **Amira Hassan**: docs: Document architecture decision for monorepo for multi-tenant path
 - `2022-12-21T09:26:18Z` — **Ava Chen**: Add ADR for JWT session strategy across packages
 - `2022-12-21T09:31:36Z` — **Hannah Lind**: docs: Update contributing guidelines for API modules for multi-tenant path
+- `2022-12-21T10:17:25Z` — **Hannah Lind**: fix: Fix department soft-delete filtering in API gateway
