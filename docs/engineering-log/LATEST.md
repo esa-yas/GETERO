@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4139
-- when: 2022-12-21T08:22:17Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 4140
+- when: 2022-12-21T08:52:52Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
 - kind: feat
-- message: Add audit log table and write helper
-- checksum: c88ba19c01ddec5743c6b612077b2989459b007f225c9a738be1de2645a5a10b
+- message: feat: Add OpenAPI swagger plugin registration behind feature flag
+- checksum: e4413644299d4c6cd93c8606bbb244da156e281963fa917fa2aef8a6a1db1b52
