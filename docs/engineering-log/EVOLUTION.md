@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4142 / 37897
+Progress: 4143 / 37897
 
-- `2022-12-20T07:19:57Z` — **Grace Osei**: Sanitize error messages in production mode in API gateway
 - `2022-12-20T07:51:46Z` — **Riley Brooks**: feat: Add team membership association table (#5104)
 - `2022-12-20T07:55:13Z` — **Kai Nakamura**: Add health check endpoints for API behind feature flag
 - `2022-12-20T08:40:05Z` — **Theo Martin**: docs: Update contributing guidelines for API modules
@@ -44,3 +43,4 @@ Progress: 4142 / 37897
 - `2022-12-21T08:52:52Z` — **Ava Chen**: feat: Add OpenAPI swagger plugin registration behind feature flag
 - `2022-12-21T09:06:11Z` — **Amira Hassan**: docs: Document architecture decision for monorepo for multi-tenant path
 - `2022-12-21T09:26:18Z` — **Ava Chen**: Add ADR for JWT session strategy across packages
+- `2022-12-21T09:31:36Z` — **Hannah Lind**: docs: Update contributing guidelines for API modules for multi-tenant path
