@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4151
-- when: 2022-12-21T14:15:27Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 4152
+- when: 2022-12-21T14:18:29Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add role and permission seed data with better error codes
-- checksum: 9bf95b2a8b77247b0b35ef252a22fcb5d7d97b29b911e1afc68d9106204a7971
+- message: Add RBAC middleware for protected routes for multi-tenant path
+- checksum: 5b2db432fddd7d764b2dbc9d6883a7bac06e642f5cdef22d865ae885f9dcf6e2
