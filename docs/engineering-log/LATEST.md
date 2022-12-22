@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4183
-- when: 2022-12-22T16:08:50Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 4184
+- when: 2022-12-22T16:13:23Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: feat
-- message: Add role and permission seed data with better error codes
-- checksum: 30538765ae94dfbd44e280cb9df2ac7f3bcfa1dc9a5ea452b45c6e8687a9aba2
+- kind: security
+- message: security: Rotate default JWT secrets in examples only behind feature flag
+- checksum: 907b2d06b544317ba054cafa6514e1c78c53b739e1f6b01ba1a41460579b6c66
