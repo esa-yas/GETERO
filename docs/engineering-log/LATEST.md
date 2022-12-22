@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4196
-- when: 2022-12-22T20:51:08Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 4197
+- when: 2022-12-22T23:27:53Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Add composite index on users.email
-- checksum: bf50577d4159983b8958eb078d969225efd05425f1dc8fb19f84f8d8d9c5d182
+- kind: feat
+- message: feat: Add environment config validation with zod across packages
+- checksum: 3b75b7093d7899d89110debe5403d81ba0cf8badfe13e6f5b9a8abe8661c1b54

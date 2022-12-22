@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4196 / 37897
+Progress: 4197 / 37897
 
-- `2022-12-21T18:04:53Z` — **Priya Nair**: fix: Fix unique email constraint across tenants
 - `2022-12-21T18:14:42Z` — **Noah Okonkwo**: chore: Add prettier and editorconfig defaults
 - `2022-12-21T18:16:14Z` — **Leo Petrov**: Add user authentication registration endpoint behind feature flag
 - `2022-12-21T18:18:54Z` — **Grace Osei**: docs: Add ADR for JWT session strategy
@@ -44,3 +43,4 @@ Progress: 4196 / 37897
 - `2022-12-22T20:03:10Z` — **Riley Brooks**: Refactor tenant middleware shared helper
 - `2022-12-22T20:44:24Z` — **Ava Chen**: Add PostgreSQL docker compose service
 - `2022-12-22T20:51:08Z` — **Leo Petrov**: perf: Add composite index on users.email
+- `2022-12-22T23:27:53Z` — **Jonah Blake**: feat: Add environment config validation with zod across packages
