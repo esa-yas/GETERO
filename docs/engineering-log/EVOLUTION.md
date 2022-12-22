@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4169 / 37897
+Progress: 4170 / 37897
 
-- `2022-12-21T02:37:32Z` — **Kai Nakamura**: Add refresh token rotation scaffold behind feature flag
 - `2022-12-21T03:56:28Z` — **Kai Nakamura**: feat: Add environment config validation with zod in API gateway
 - `2022-12-21T05:02:35Z` — **Priya Nair**: refactor: Restructure packages shared types layout behind feature flag
 - `2022-12-21T05:34:48Z` — **Priya Nair**: docs: Clarify local development bootstrap steps (#5133)
@@ -44,3 +43,4 @@ Progress: 4169 / 37897
 - `2022-12-22T03:35:30Z` — **Amira Hassan**: fix: Fix CORS credentials for local web origin with better error codes
 - `2022-12-22T05:46:30Z` — **Diego Alvarez**: Fix department soft-delete filtering
 - `2022-12-22T06:59:15Z` — **Diego Alvarez**: Update contributing guidelines for API modules
+- `2022-12-22T07:22:18Z` — **Hannah Lind**: Rotate default JWT secrets in examples only after incident review
