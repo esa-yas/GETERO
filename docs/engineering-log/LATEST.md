@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4167
-- when: 2022-12-22T03:35:30Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 4168
+- when: 2022-12-22T05:46:30Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
 - kind: fix
-- message: fix: Fix CORS credentials for local web origin with better error codes
-- checksum: 1a1a52c756ccb461e3eecd5caadffbf667657350bce7be05ca788555eda5172f
+- message: Fix department soft-delete filtering
+- checksum: 3fc18336ed495af14973c4cf1cee65940504647489a9b5ce8e46642654ce25a9
