@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4186
-- when: 2022-12-22T17:04:06Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 4187
+- when: 2022-12-22T17:21:47Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
 - kind: fix
-- message: fix: Fix password hash comparison timing leak path
-- checksum: 536b671714e5dc765876eedefa70a36454164554ba315941745ef1f69ba9569c
+- message: fix: Fix session refresh race on concurrent tabs for multi-tenant path
+- checksum: edf7b73ce99603cebe104e7c3cbd0f43a95f01e6fb3980be909d48ca3d74f359
