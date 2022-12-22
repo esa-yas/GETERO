@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4195 / 37897
+Progress: 4196 / 37897
 
-- `2022-12-21T18:01:02Z` — **Amira Hassan**: Add integration test for health endpoints
 - `2022-12-21T18:04:53Z` — **Priya Nair**: fix: Fix unique email constraint across tenants
 - `2022-12-21T18:14:42Z` — **Noah Okonkwo**: chore: Add prettier and editorconfig defaults
 - `2022-12-21T18:16:14Z` — **Leo Petrov**: Add user authentication registration endpoint behind feature flag
@@ -44,3 +43,4 @@ Progress: 4195 / 37897
 - `2022-12-22T19:47:14Z` — **Leo Petrov**: test: Add auth login happy-path test after incident review
 - `2022-12-22T20:03:10Z` — **Riley Brooks**: Refactor tenant middleware shared helper
 - `2022-12-22T20:44:24Z` — **Ava Chen**: Add PostgreSQL docker compose service
+- `2022-12-22T20:51:08Z` — **Leo Petrov**: perf: Add composite index on users.email
