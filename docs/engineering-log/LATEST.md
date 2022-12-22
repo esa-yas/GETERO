@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4188
-- when: 2022-12-22T17:28:55Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 4189
+- when: 2022-12-22T18:31:04Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: feat
-- message: Add PostgreSQL docker compose service
-- checksum: 792871732418cc006e8595adf120a52a2ac3cf659ee786f674fa4a317305bf31
+- kind: refactor
+- message: refactor: Refactor tenant middleware shared helper
+- checksum: a924002460446991143c9183c7e0799f7bd6e51f42b5e71ec8aaf7311fc43b4f
