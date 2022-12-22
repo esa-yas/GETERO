@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4168 / 37897
+Progress: 4169 / 37897
 
-- `2022-12-20T23:46:28Z` — **Priya Nair**: Add initial Prisma schema for organizations for multi-tenant path
 - `2022-12-21T02:37:32Z` — **Kai Nakamura**: Add refresh token rotation scaffold behind feature flag
 - `2022-12-21T03:56:28Z` — **Kai Nakamura**: feat: Add environment config validation with zod in API gateway
 - `2022-12-21T05:02:35Z` — **Priya Nair**: refactor: Restructure packages shared types layout behind feature flag
@@ -44,3 +43,4 @@ Progress: 4168 / 37897
 - `2022-12-21T20:59:17Z` — **Amira Hassan**: feat: Add login page and auth form validation in API gateway
 - `2022-12-22T03:35:30Z` — **Amira Hassan**: fix: Fix CORS credentials for local web origin with better error codes
 - `2022-12-22T05:46:30Z` — **Diego Alvarez**: Fix department soft-delete filtering
+- `2022-12-22T06:59:15Z` — **Diego Alvarez**: Update contributing guidelines for API modules
