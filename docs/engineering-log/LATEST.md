@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4190
-- when: 2022-12-22T18:44:03Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 4191
+- when: 2022-12-22T19:29:33Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: feat
-- message: Add environment config validation with zod (#5190)
-- checksum: 3382b9601bd62af994f96cbdfd8c2c8afca2fb702804bc94e85bf6cc1cb79396
+- kind: security
+- message: security: Harden password policy validation (#5191)
+- checksum: 7763d77e1382e7e363244169d9ed417cdc27fe7d69478819e5f29ce59576c6b7
