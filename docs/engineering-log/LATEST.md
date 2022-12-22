@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4189
-- when: 2022-12-22T18:31:04Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 4190
+- when: 2022-12-22T18:44:03Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor tenant middleware shared helper
-- checksum: a924002460446991143c9183c7e0799f7bd6e51f42b5e71ec8aaf7311fc43b4f
+- kind: feat
+- message: Add environment config validation with zod (#5190)
+- checksum: 3382b9601bd62af994f96cbdfd8c2c8afca2fb702804bc94e85bf6cc1cb79396
