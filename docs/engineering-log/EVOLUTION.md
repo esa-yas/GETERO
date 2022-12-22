@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4181 / 37897
+Progress: 4182 / 37897
 
-- `2022-12-21T09:26:18Z` — **Ava Chen**: Add ADR for JWT session strategy across packages
 - `2022-12-21T09:31:36Z` — **Hannah Lind**: docs: Update contributing guidelines for API modules for multi-tenant path
 - `2022-12-21T10:17:25Z` — **Hannah Lind**: fix: Fix department soft-delete filtering in API gateway
 - `2022-12-21T10:26:09Z` — **Ava Chen**: feat: Add PostgreSQL docker compose service across packages
@@ -44,3 +43,4 @@ Progress: 4181 / 37897
 - `2022-12-22T13:50:22Z` — **Priya Nair**: Add team membership association table in API gateway
 - `2022-12-22T14:19:05Z` — **Ava Chen**: test: Add unit tests for password hashing helpers with better error codes
 - `2022-12-22T14:59:24Z` — **Sofia Park**: feat: Add tenant context resolver from JWT claims behind feature flag
+- `2022-12-22T16:05:14Z` — **Priya Nair**: Fix session refresh race on concurrent tabs

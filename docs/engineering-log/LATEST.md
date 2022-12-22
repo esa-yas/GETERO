@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4181
-- when: 2022-12-22T14:59:24Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 4182
+- when: 2022-12-22T16:05:14Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add tenant context resolver from JWT claims behind feature flag
-- checksum: a056dc51df76d2d1334db32bccaf1a1720b53c886f15ba2e510ab391c8c85241
+- kind: fix
+- message: Fix session refresh race on concurrent tabs
+- checksum: c2d71d9fdf3ba588e7807fac61f46dc8732fdbc2b90523087c78123255feb804
