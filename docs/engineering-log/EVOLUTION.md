@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4185 / 37897
+Progress: 4186 / 37897
 
-- `2022-12-21T10:37:37Z` — **Hannah Lind**: refactor: Refactor auth service into modular handlers in API gateway
 - `2022-12-21T11:00:07Z` — **Grace Osei**: Refactor tenant middleware shared helper
 - `2022-12-21T11:23:37Z` — **Grace Osei**: Add health check endpoints for API
 - `2022-12-21T12:40:22Z` — **Ava Chen**: Add RBAC deny-path coverage
@@ -44,3 +43,4 @@ Progress: 4185 / 37897
 - `2022-12-22T16:08:50Z` — **Noah Okonkwo**: Add role and permission seed data with better error codes
 - `2022-12-22T16:13:23Z` — **Diego Alvarez**: security: Rotate default JWT secrets in examples only behind feature flag
 - `2022-12-22T16:32:25Z` — **Theo Martin**: Fix CORS credentials for local web origin
+- `2022-12-22T17:04:06Z` — **Elena Rossi**: fix: Fix password hash comparison timing leak path
