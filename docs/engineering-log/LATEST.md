@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4193
-- when: 2022-12-22T19:47:14Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 4194
+- when: 2022-12-22T20:03:10Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add auth login happy-path test after incident review
-- checksum: 1f2e3d2cfa72c9847ab6fbe4489b40883d2faf1b56f72101cc24e32b9d53b40e
+- kind: refactor
+- message: Refactor tenant middleware shared helper
+- checksum: b7a6f46b30bf32f41c18e7679b79df2861e42f4d79ac2c199338c79e105990bb
