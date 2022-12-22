@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4175
-- when: 2022-12-22T10:59:44Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 4176
+- when: 2022-12-22T12:22:47Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor auth service into modular handlers across packages
-- checksum: 9593c312c319de1c20947cc4bf7a10868a3a84e96f7bc2252370a56c9ea8eb75
+- kind: chore
+- message: chore: Upgrade TypeScript toolchain behind feature flag
+- checksum: 18e6d35bc40aae3940ab269aaca9763067278a94558ef6fc236eabeb3d7dfd61
