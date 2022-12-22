@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4187
-- when: 2022-12-22T17:21:47Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 4188
+- when: 2022-12-22T17:28:55Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix session refresh race on concurrent tabs for multi-tenant path
-- checksum: edf7b73ce99603cebe104e7c3cbd0f43a95f01e6fb3980be909d48ca3d74f359
+- kind: feat
+- message: Add PostgreSQL docker compose service
+- checksum: 792871732418cc006e8595adf120a52a2ac3cf659ee786f674fa4a317305bf31
