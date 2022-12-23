@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4197
-- when: 2022-12-22T23:27:53Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 4198
+- when: 2022-12-23T02:09:33Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add environment config validation with zod across packages
-- checksum: 3b75b7093d7899d89110debe5403d81ba0cf8badfe13e6f5b9a8abe8661c1b54
+- kind: security
+- message: Add rate limiting to auth endpoints
+- checksum: 5877204519df23074f1fd9db1a153ebaddcd8f8193e3858921c9f6fbae1989f2
