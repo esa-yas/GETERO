@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4221 / 37897
+Progress: 4222 / 37897
 
-- `2022-12-22T16:05:14Z` — **Priya Nair**: Fix session refresh race on concurrent tabs
 - `2022-12-22T16:08:50Z` — **Noah Okonkwo**: Add role and permission seed data with better error codes
 - `2022-12-22T16:13:23Z` — **Diego Alvarez**: security: Rotate default JWT secrets in examples only behind feature flag
 - `2022-12-22T16:32:25Z` — **Theo Martin**: Fix CORS credentials for local web origin
@@ -44,3 +43,4 @@ Progress: 4221 / 37897
 - `2022-12-23T15:46:40Z` — **Noah Okonkwo**: Add OpenAPI swagger plugin registration
 - `2022-12-23T15:48:28Z` — **Jonah Blake**: feat: Add refresh token rotation scaffold with better error codes
 - `2022-12-23T16:07:04Z` — **Noah Okonkwo**: feat: Add environment config validation with zod
+- `2022-12-23T16:23:44Z` — **Priya Nair**: docs: Update contributing guidelines for API modules with better error codes
