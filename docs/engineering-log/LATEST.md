@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4227
-- when: 2022-12-23T18:00:58Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 4228
+- when: 2022-12-23T18:22:41Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: test
-- message: Add auth login happy-path test with better error codes
-- checksum: 7bf9f88ef7210d35626f765a6eb3b87e40628e802539bb87dd02b6df25bead94
+- kind: chore
+- message: chore: Sync .env.example with new auth vars
+- checksum: 1fb7c074260788ad66a5d7107ed74a8ecbc09b800330e53d19cf09cd5c928edb

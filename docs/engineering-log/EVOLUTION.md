@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4227 / 37897
+Progress: 4228 / 37897
 
-- `2022-12-22T17:28:55Z` — **Kai Nakamura**: Add PostgreSQL docker compose service
 - `2022-12-22T18:31:04Z` — **Riley Brooks**: refactor: Refactor tenant middleware shared helper
 - `2022-12-22T18:44:03Z` — **Kai Nakamura**: Add environment config validation with zod (#5190)
 - `2022-12-22T19:29:33Z` — **Hannah Lind**: security: Harden password policy validation (#5191)
@@ -44,3 +43,4 @@ Progress: 4227 / 37897
 - `2022-12-23T17:22:01Z` — **Diego Alvarez**: perf: Reduce N+1 on team member listing
 - `2022-12-23T17:39:08Z` — **Sofia Park**: chore: Adjust CI cache keys for node modules with better error codes
 - `2022-12-23T18:00:58Z` — **Kai Nakamura**: Add auth login happy-path test with better error codes
+- `2022-12-23T18:22:41Z` — **Leo Petrov**: chore: Sync .env.example with new auth vars
