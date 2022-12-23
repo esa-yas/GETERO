@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4229
-- when: 2022-12-23T20:32:29Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 4230
+- when: 2022-12-23T21:01:15Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix invite token expiry timezone bug
-- checksum: 167f8c4d3f5d9ef1866c6f51a3a1b9c5478611821e44cae0a302cbc2051fba71
+- kind: feat
+- message: Add environment config validation with zod
+- checksum: 4c19815e67d5d56a4b10ee6595e2c5277bc4aa7a38b16673034f91f8d61f8ef1
