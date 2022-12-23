@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4230
-- when: 2022-12-23T21:01:15Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 4231
+- when: 2022-12-23T22:15:41Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: feat
-- message: Add environment config validation with zod
-- checksum: 4c19815e67d5d56a4b10ee6595e2c5277bc4aa7a38b16673034f91f8d61f8ef1
+- kind: refactor
+- message: Restructure packages shared types layout
+- checksum: 6450579968cb363adf89876d6135fae7f4c3779c41b40c690b292282c2ff902d
