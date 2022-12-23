@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4199 / 37897
+Progress: 4200 / 37897
 
-- `2022-12-21T18:18:54Z` — **Grace Osei**: docs: Add ADR for JWT session strategy
 - `2022-12-21T18:23:37Z` — **Leo Petrov**: feat: Add login page and auth form validation for multi-tenant path
 - `2022-12-21T19:08:48Z` — **Grace Osei**: Add activity tracking event emitter
 - `2022-12-21T19:23:25Z` — **Amira Hassan**: Add ADR for JWT session strategy
@@ -44,3 +43,4 @@ Progress: 4199 / 37897
 - `2022-12-22T23:27:53Z` — **Jonah Blake**: feat: Add environment config validation with zod across packages
 - `2022-12-23T02:09:33Z` — **Noah Okonkwo**: Add rate limiting to auth endpoints
 - `2022-12-23T04:18:35Z` — **Ava Chen**: fix: Fix CORS credentials for local web origin
+- `2022-12-23T05:55:27Z` — **Amira Hassan**: security: Add rate limiting to auth endpoints (#5200)
