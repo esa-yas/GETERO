@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4220
-- when: 2022-12-23T15:48:28Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 4221
+- when: 2022-12-23T16:07:04Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add refresh token rotation scaffold with better error codes
-- checksum: 8f17646ae4c01ecb555640916d3654a87c00f3debad522f7665eccd8b986b4f2
+- message: feat: Add environment config validation with zod
+- checksum: ae85b33385a205ee1f5d73874d7e9c43bd8a1d85156b2d1ffaa98946b3e964ed
