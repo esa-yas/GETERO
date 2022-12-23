@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4200 / 37897
+Progress: 4201 / 37897
 
-- `2022-12-21T18:23:37Z` — **Leo Petrov**: feat: Add login page and auth form validation for multi-tenant path
 - `2022-12-21T19:08:48Z` — **Grace Osei**: Add activity tracking event emitter
 - `2022-12-21T19:23:25Z` — **Amira Hassan**: Add ADR for JWT session strategy
 - `2022-12-21T19:58:40Z` — **Grace Osei**: feat: Add organization create/list API for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 4200 / 37897
 - `2022-12-23T02:09:33Z` — **Noah Okonkwo**: Add rate limiting to auth endpoints
 - `2022-12-23T04:18:35Z` — **Ava Chen**: fix: Fix CORS credentials for local web origin
 - `2022-12-23T05:55:27Z` — **Amira Hassan**: security: Add rate limiting to auth endpoints (#5200)
+- `2022-12-23T07:08:55Z` — **Ava Chen**: feat: Add department model and CRUD routes behind feature flag
