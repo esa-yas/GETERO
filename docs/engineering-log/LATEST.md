@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4217
-- when: 2022-12-23T14:21:29Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 4218
+- when: 2022-12-23T14:56:52Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add Next.js app shell and routing (#5217)
-- checksum: a133a470ea7f67de3303307b3200b6d28788a816c3e65185a4a270a4a8295ce9
+- message: Add JWT access token issuance for multi-tenant path
+- checksum: 9b273f23adc35f312dc7a61484843141126f0013120fc28c5fc20813aff2a1ac
