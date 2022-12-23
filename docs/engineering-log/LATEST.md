@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4232
-- when: 2022-12-23T22:40:31Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 4233
+- when: 2022-12-23T23:40:15Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: test
-- message: Add organization isolation query tests for multi-tenant path
-- checksum: 65f3066fdaf52c5ae3ca95ef1b8ac79864c9ea6ace01ce67548961ba10444855
+- kind: docs
+- message: docs: Document architecture decision for monorepo
+- checksum: 5d4f402cb1ad08192f22a1ab40fccd2923ab3886001218c1159e2a3e21da7ad8
