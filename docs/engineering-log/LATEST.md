@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4222
-- when: 2022-12-23T16:23:44Z
+- commit_index: 4223
+- when: 2022-12-23T16:27:49Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Update contributing guidelines for API modules with better error codes
-- checksum: 136f755ba73baacbef4ff744039dcb47dd2a12eeebb4dbaa370b919ea703bb1b
+- kind: fix
+- message: fix: Fix invite token expiry timezone bug (#5223)
+- checksum: dca7bc4bca41c5da61fa5521d78e6559840f34802234a1e91605c1fe7e1eb362
