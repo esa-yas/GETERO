@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4212
-- when: 2022-12-23T10:30:38Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 4213
+- when: 2022-12-23T11:49:45Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix organizationId null on first login
-- checksum: 3b1a02e1f16644cd87fdb0be78a71015fa5d7bebe059b202555277ea351b2b90
+- kind: docs
+- message: docs: Document multi-tenancy isolation rules
+- checksum: 7141935a330577cc8f4120f4ef19fa0ad814ef26c879e92d0036344020057e2c

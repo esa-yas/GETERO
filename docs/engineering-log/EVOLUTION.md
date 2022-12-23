@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4212 / 37897
+Progress: 4213 / 37897
 
-- `2022-12-22T09:48:31Z` — **Amira Hassan**: feat: Add RBAC middleware for protected routes across packages
 - `2022-12-22T10:58:19Z` — **Hannah Lind**: refactor: Simplify organization repository queries
 - `2022-12-22T10:59:44Z` — **Elena Rossi**: refactor: Refactor auth service into modular handlers across packages
 - `2022-12-22T12:22:47Z` — **Noah Okonkwo**: chore: Upgrade TypeScript toolchain behind feature flag
@@ -44,3 +43,4 @@ Progress: 4212 / 37897
 - `2022-12-23T10:12:09Z` — **Theo Martin**: fix: Fix session refresh race on concurrent tabs for multi-tenant path
 - `2022-12-23T10:12:20Z` — **Theo Martin**: Fix JWT expiry skew between api nodes
 - `2022-12-23T10:30:38Z` — **Priya Nair**: Fix organizationId null on first login
+- `2022-12-23T11:49:45Z` — **Theo Martin**: docs: Document multi-tenancy isolation rules
