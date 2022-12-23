@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4207
-- when: 2022-12-23T09:37:26Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 4208
+- when: 2022-12-23T09:44:52Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: feat
-- message: Add activity tracking event emitter (#5207)
-- checksum: 3922d6d11b9c51adab380f7c794e1cb5f902f554bd465a62dac2968862459431
+- kind: refactor
+- message: Refactor tenant middleware shared helper with better error codes
+- checksum: ccf9139ab729a75016411e211e2bb3588099a52e7a02918c0d8bcedeba6b96ff
