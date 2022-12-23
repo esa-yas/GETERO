@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4231
-- when: 2022-12-23T22:15:41Z
+- commit_index: 4232
+- when: 2022-12-23T22:40:31Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: refactor
-- message: Restructure packages shared types layout
-- checksum: 6450579968cb363adf89876d6135fae7f4c3779c41b40c690b292282c2ff902d
+- kind: test
+- message: Add organization isolation query tests for multi-tenant path
+- checksum: 65f3066fdaf52c5ae3ca95ef1b8ac79864c9ea6ace01ce67548961ba10444855
