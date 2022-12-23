@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4224 / 37897
+Progress: 4225 / 37897
 
-- `2022-12-22T16:32:25Z` — **Theo Martin**: Fix CORS credentials for local web origin
 - `2022-12-22T17:04:06Z` — **Elena Rossi**: fix: Fix password hash comparison timing leak path
 - `2022-12-22T17:21:47Z` — **Grace Osei**: fix: Fix session refresh race on concurrent tabs for multi-tenant path
 - `2022-12-22T17:28:55Z` — **Kai Nakamura**: Add PostgreSQL docker compose service
@@ -44,3 +43,4 @@ Progress: 4224 / 37897
 - `2022-12-23T16:23:44Z` — **Priya Nair**: docs: Update contributing guidelines for API modules with better error codes
 - `2022-12-23T16:27:49Z` — **Priya Nair**: fix: Fix invite token expiry timezone bug (#5223)
 - `2022-12-23T16:39:17Z` — **Elena Rossi**: fix: Fix department soft-delete filtering
+- `2022-12-23T17:22:01Z` — **Diego Alvarez**: perf: Reduce N+1 on team member listing
