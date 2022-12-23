@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4198 / 37897
+Progress: 4199 / 37897
 
-- `2022-12-21T18:16:14Z` — **Leo Petrov**: Add user authentication registration endpoint behind feature flag
 - `2022-12-21T18:18:54Z` — **Grace Osei**: docs: Add ADR for JWT session strategy
 - `2022-12-21T18:23:37Z` — **Leo Petrov**: feat: Add login page and auth form validation for multi-tenant path
 - `2022-12-21T19:08:48Z` — **Grace Osei**: Add activity tracking event emitter
@@ -44,3 +43,4 @@ Progress: 4198 / 37897
 - `2022-12-22T20:51:08Z` — **Leo Petrov**: perf: Add composite index on users.email
 - `2022-12-22T23:27:53Z` — **Jonah Blake**: feat: Add environment config validation with zod across packages
 - `2022-12-23T02:09:33Z` — **Noah Okonkwo**: Add rate limiting to auth endpoints
+- `2022-12-23T04:18:35Z` — **Ava Chen**: fix: Fix CORS credentials for local web origin
