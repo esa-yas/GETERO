@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4201 / 37897
+Progress: 4202 / 37897
 
-- `2022-12-21T19:08:48Z` — **Grace Osei**: Add activity tracking event emitter
 - `2022-12-21T19:23:25Z` — **Amira Hassan**: Add ADR for JWT session strategy
 - `2022-12-21T19:58:40Z` — **Grace Osei**: feat: Add organization create/list API for multi-tenant path
 - `2022-12-21T20:04:38Z` — **Amira Hassan**: chore: Upgrade TypeScript toolchain
@@ -44,3 +43,4 @@ Progress: 4201 / 37897
 - `2022-12-23T04:18:35Z` — **Ava Chen**: fix: Fix CORS credentials for local web origin
 - `2022-12-23T05:55:27Z` — **Amira Hassan**: security: Add rate limiting to auth endpoints (#5200)
 - `2022-12-23T07:08:55Z` — **Ava Chen**: feat: Add department model and CRUD routes behind feature flag
+- `2022-12-23T07:12:08Z` — **Ava Chen**: security: Add rate limiting to auth endpoints
