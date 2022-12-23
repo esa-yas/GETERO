@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4214
-- when: 2022-12-23T12:57:03Z
+- commit_index: 4215
+- when: 2022-12-23T13:37:29Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Upgrade TypeScript toolchain across packages
-- checksum: 012d79ff95555ace0e768882fdb2edab69b049aa8ebcd7cc0e6599af524a4eb4
+- kind: feat
+- message: feat: Add login page and auth form validation for multi-tenant path
+- checksum: ae98d83fd1734447fc145749513063815b14e86163ead0fd2142ad0de869c2b5
