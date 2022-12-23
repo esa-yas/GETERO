@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4202
-- when: 2022-12-23T07:12:08Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 4203
+- when: 2022-12-23T07:20:23Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: security
-- message: security: Add rate limiting to auth endpoints
-- checksum: 8c0ab18309cc265f87a380ff34ebe8f9bb2757fff20d752fd008551cf3426104
+- kind: chore
+- message: chore: Add prettier and editorconfig defaults
+- checksum: 21d6a23828bf4e19b8251ea1655984a0a1cc71854b699e9dc8e79f1f4c6d190c
