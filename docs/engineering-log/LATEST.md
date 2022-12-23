@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4209
-- when: 2022-12-23T10:06:26Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 4210
+- when: 2022-12-23T10:12:09Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: test
-- message: Add organization isolation query tests in API gateway
-- checksum: 6647494072983677eb27c388597eac96d7231e0061c26c79339a326774aa3d75
+- kind: fix
+- message: fix: Fix session refresh race on concurrent tabs for multi-tenant path
+- checksum: c7320eee79a4261a0c51be2d4e100b509b43f6f3768825d57147323a6aa91ede
