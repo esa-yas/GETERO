@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4238
-- when: 2022-12-24T09:35:56Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 4239
+- when: 2022-12-24T13:12:00Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix session refresh race on concurrent tabs
-- checksum: 871a6b84e799e8349714d1f7cc7110e6be9d65b411afc25c360d7f3a1bbecfe6
+- kind: docs
+- message: docs: Update contributing guidelines for API modules (#5239)
+- checksum: 103ddff2a8afbcc0129084974366e3db8a0fe66b9423299057160804cd0afa9c
