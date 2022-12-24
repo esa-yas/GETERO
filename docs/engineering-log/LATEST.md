@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4243
-- when: 2022-12-24T16:01:08Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 4244
+- when: 2022-12-24T16:31:15Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: feat
-- message: Add department model and CRUD routes after incident review
-- checksum: 6147e7b0d973a461c0f4266588ea0d341bb2d5731d9ea2be1d65b4f8470adc72
+- kind: perf
+- message: Cache permission sets in request context
+- checksum: 0f5aeb3dd2bebbf5ffea15ce8c45f3326c193a80204f191172e6766dcbadd503
