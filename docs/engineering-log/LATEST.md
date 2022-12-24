@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4234
-- when: 2022-12-23T23:57:34Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 4235
+- when: 2022-12-24T01:15:46Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix session refresh race on concurrent tabs (#5234)
-- checksum: 41da926dbacabec862a00530f4a754adbc6d0e8b28f2ba6840ddeb48603ca502
+- kind: perf
+- message: Optimize organization membership lookup for multi-tenant path
+- checksum: 0891cd6b7e3def187c406a4eba664bae0f8604a98878da0ed84cff08f8b718d0

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4234 / 37897
+Progress: 4235 / 37897
 
-- `2022-12-22T20:44:24Z` — **Ava Chen**: Add PostgreSQL docker compose service
 - `2022-12-22T20:51:08Z` — **Leo Petrov**: perf: Add composite index on users.email
 - `2022-12-22T23:27:53Z` — **Jonah Blake**: feat: Add environment config validation with zod across packages
 - `2022-12-23T02:09:33Z` — **Noah Okonkwo**: Add rate limiting to auth endpoints
@@ -44,3 +43,4 @@ Progress: 4234 / 37897
 - `2022-12-23T22:40:31Z` — **Diego Alvarez**: Add organization isolation query tests for multi-tenant path
 - `2022-12-23T23:40:15Z` — **Sofia Park**: docs: Document architecture decision for monorepo
 - `2022-12-23T23:57:34Z` — **Noah Okonkwo**: fix: Fix session refresh race on concurrent tabs (#5234)
+- `2022-12-24T01:15:46Z` — **Jonah Blake**: Optimize organization membership lookup for multi-tenant path
