@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4235 / 37897
+Progress: 4236 / 37897
 
-- `2022-12-22T20:51:08Z` — **Leo Petrov**: perf: Add composite index on users.email
 - `2022-12-22T23:27:53Z` — **Jonah Blake**: feat: Add environment config validation with zod across packages
 - `2022-12-23T02:09:33Z` — **Noah Okonkwo**: Add rate limiting to auth endpoints
 - `2022-12-23T04:18:35Z` — **Ava Chen**: fix: Fix CORS credentials for local web origin
@@ -44,3 +43,4 @@ Progress: 4235 / 37897
 - `2022-12-23T23:40:15Z` — **Sofia Park**: docs: Document architecture decision for monorepo
 - `2022-12-23T23:57:34Z` — **Noah Okonkwo**: fix: Fix session refresh race on concurrent tabs (#5234)
 - `2022-12-24T01:15:46Z` — **Jonah Blake**: Optimize organization membership lookup for multi-tenant path
+- `2022-12-24T05:00:51Z` — **Jonah Blake**: fix: Fix password hash comparison timing leak path (#5236)

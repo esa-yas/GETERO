@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4235
-- when: 2022-12-24T01:15:46Z
+- commit_index: 4236
+- when: 2022-12-24T05:00:51Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: perf
-- message: Optimize organization membership lookup for multi-tenant path
-- checksum: 0891cd6b7e3def187c406a4eba664bae0f8604a98878da0ed84cff08f8b718d0
+- kind: fix
+- message: fix: Fix password hash comparison timing leak path (#5236)
+- checksum: 2a9c6569b5bc285ac507dfb870b06ba1fa4bf40f98d3c45d913cbac54ffd252d
