@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4236
-- when: 2022-12-24T05:00:51Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 4237
+- when: 2022-12-24T06:44:50Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix password hash comparison timing leak path (#5236)
-- checksum: 2a9c6569b5bc285ac507dfb870b06ba1fa4bf40f98d3c45d913cbac54ffd252d
+- kind: test
+- message: test: Add auth login happy-path test after incident review
+- checksum: b9341d2c27cb57eda7ba0b10805ed1470cc461def4e228633cbab87d71159392
