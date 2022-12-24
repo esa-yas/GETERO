@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4240
-- when: 2022-12-24T13:17:48Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 4241
+- when: 2022-12-24T13:22:10Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
 - kind: perf
-- message: perf: Reduce N+1 on team member listing in API gateway
-- checksum: 35d2ca1e99313014e5e690d7768e5b8f18100c6c4ab78c1a0583773b1a83298b
+- message: perf: Optimize organization membership lookup across packages
+- checksum: 460db699051ee52b189b8517036ee9af6cb3c0201c1fe0f206235b3da4a16147
