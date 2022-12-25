@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4249
-- when: 2022-12-25T06:58:59Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 4250
+- when: 2022-12-25T08:51:04Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix department soft-delete filtering
-- checksum: f2bc202a34dd1289eb6fcba5814327dff29933d7c143ac3677ab8ffb17547cd1
+- kind: test
+- message: test: Add auth login happy-path test
+- checksum: 1d8a35dbe085cabb95199c25ba4e534babbd69c9c72dd2c1a433e5559f84fea2
