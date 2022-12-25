@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4254
-- when: 2022-12-25T15:40:46Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 4255
+- when: 2022-12-25T17:30:20Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: feat
-- message: Add environment config validation with zod (#5254)
-- checksum: 40d45234dfb295ff06dd58eba00b7ffa990366d8386f311fa8731be5f23e67de
+- kind: test
+- message: test: Add organization isolation query tests behind feature flag
+- checksum: d95e35def1286def17a414c4ec35bb339ba73878f0452cdd068d18f3dd3d9d88
