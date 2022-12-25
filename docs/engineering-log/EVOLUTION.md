@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4250 / 37897
+Progress: 4251 / 37897
 
-- `2022-12-23T10:12:20Z` — **Theo Martin**: Fix JWT expiry skew between api nodes
 - `2022-12-23T10:30:38Z` — **Priya Nair**: Fix organizationId null on first login
 - `2022-12-23T11:49:45Z` — **Theo Martin**: docs: Document multi-tenancy isolation rules
 - `2022-12-23T12:57:03Z` — **Theo Martin**: chore: Upgrade TypeScript toolchain across packages
@@ -44,3 +43,4 @@ Progress: 4250 / 37897
 - `2022-12-25T05:10:48Z` — **Amira Hassan**: Refactor error response envelope format for multi-tenant path
 - `2022-12-25T06:58:59Z` — **Ava Chen**: Fix department soft-delete filtering
 - `2022-12-25T08:51:04Z` — **Marcus Webb**: test: Add auth login happy-path test
+- `2022-12-25T12:07:31Z` — **Priya Nair**: Fix unique email constraint across tenants

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4250
-- when: 2022-12-25T08:51:04Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 4251
+- when: 2022-12-25T12:07:31Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add auth login happy-path test
-- checksum: 1d8a35dbe085cabb95199c25ba4e534babbd69c9c72dd2c1a433e5559f84fea2
+- kind: fix
+- message: Fix unique email constraint across tenants
+- checksum: d1db98cebbc9c9ff2378c4d0727429f9dea186544fa1e567fa661c047fe6664e
