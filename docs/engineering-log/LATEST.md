@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4255
-- when: 2022-12-25T17:30:20Z
+- commit_index: 4256
+- when: 2022-12-25T19:16:01Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add organization isolation query tests behind feature flag
-- checksum: d95e35def1286def17a414c4ec35bb339ba73878f0452cdd068d18f3dd3d9d88
+- kind: docs
+- message: docs: Document multi-tenancy isolation rules in API gateway
+- checksum: 1eb066af0ad4b3d820153143a3799f9091cd95130a7ed9e516ea1251fb51872e

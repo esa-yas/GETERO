@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4255 / 37897
+Progress: 4256 / 37897
 
-- `2022-12-23T13:50:44Z` — **Noah Okonkwo**: Add integration test for health endpoints (#5216)
 - `2022-12-23T14:21:29Z` — **Noah Okonkwo**: feat: Add Next.js app shell and routing (#5217)
 - `2022-12-23T14:56:52Z` — **Grace Osei**: Add JWT access token issuance for multi-tenant path
 - `2022-12-23T15:46:40Z` — **Noah Okonkwo**: Add OpenAPI swagger plugin registration
@@ -44,3 +43,4 @@ Progress: 4255 / 37897
 - `2022-12-25T14:55:46Z` — **Priya Nair**: Add user authentication registration endpoint for multi-tenant path
 - `2022-12-25T15:40:46Z` — **Grace Osei**: Add environment config validation with zod (#5254)
 - `2022-12-25T17:30:20Z` — **Noah Okonkwo**: test: Add organization isolation query tests behind feature flag
+- `2022-12-25T19:16:01Z` — **Noah Okonkwo**: docs: Document multi-tenancy isolation rules in API gateway
