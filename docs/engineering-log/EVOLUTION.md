@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4247 / 37897
+Progress: 4248 / 37897
 
-- `2022-12-23T09:44:52Z` — **Marcus Webb**: Refactor tenant middleware shared helper with better error codes
 - `2022-12-23T10:06:26Z` — **Priya Nair**: Add organization isolation query tests in API gateway
 - `2022-12-23T10:12:09Z` — **Theo Martin**: fix: Fix session refresh race on concurrent tabs for multi-tenant path
 - `2022-12-23T10:12:20Z` — **Theo Martin**: Fix JWT expiry skew between api nodes
@@ -44,3 +43,4 @@ Progress: 4247 / 37897
 - `2022-12-24T18:11:59Z` — **Ava Chen**: perf: Add composite index on users.email with better error codes
 - `2022-12-24T18:50:44Z` — **Amira Hassan**: docs: Add ADR for JWT session strategy
 - `2022-12-24T20:53:49Z` — **Grace Osei**: test: Add integration test for health endpoints with better error codes
+- `2022-12-25T05:10:48Z` — **Amira Hassan**: Refactor error response envelope format for multi-tenant path

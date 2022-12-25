@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4247
-- when: 2022-12-24T20:53:49Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 4248
+- when: 2022-12-25T05:10:48Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add integration test for health endpoints with better error codes
-- checksum: 7139c0e1c420291417570c08096502493646dc6612dd4d020bca5c6cf862afc1
+- kind: refactor
+- message: Refactor error response envelope format for multi-tenant path
+- checksum: cf2b16b24de95e87fdd6e0a406731fd233c8a0f8585836f99f0115291d7ef0f4
