@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4256
-- when: 2022-12-25T19:16:01Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 4257
+- when: 2022-12-25T19:37:59Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Document multi-tenancy isolation rules in API gateway
-- checksum: 1eb066af0ad4b3d820153143a3799f9091cd95130a7ed9e516ea1251fb51872e
+- kind: test
+- message: Add integration test for health endpoints with better error codes
+- checksum: 90b2fed8059beb9e5db4c5f180a74ae9ad6393274db8ddffa9047eacaeadf578
