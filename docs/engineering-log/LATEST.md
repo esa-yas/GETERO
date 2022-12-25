@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4257
-- when: 2022-12-25T19:37:59Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 4258
+- when: 2022-12-25T23:07:02Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: test
-- message: Add integration test for health endpoints with better error codes
-- checksum: 90b2fed8059beb9e5db4c5f180a74ae9ad6393274db8ddffa9047eacaeadf578
+- kind: feat
+- message: Add health check endpoints for API
+- checksum: c802191b851784da895b89bb63746bbcd4045fdfec4e60ac623f2520f13818a6
