@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4285
-- when: 2022-12-26T17:11:57Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 4286
+- when: 2022-12-26T17:22:32Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add Next.js app shell and routing
-- checksum: e4209076cd70c3ec6cefa6bdbe9131e9ab26f2c9626d865e9835a1fe902ee2fa
+- kind: chore
+- message: chore: Sync .env.example with new auth vars across packages
+- checksum: aed51edca351a930aaeb2d7a9d5fd785b81ae49e723d19f710005e9ed6997b69

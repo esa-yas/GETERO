@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4285 / 37897
+Progress: 4286 / 37897
 
-- `2022-12-24T18:50:44Z` — **Amira Hassan**: docs: Add ADR for JWT session strategy
 - `2022-12-24T20:53:49Z` — **Grace Osei**: test: Add integration test for health endpoints with better error codes
 - `2022-12-25T05:10:48Z` — **Amira Hassan**: Refactor error response envelope format for multi-tenant path
 - `2022-12-25T06:58:59Z` — **Ava Chen**: Fix department soft-delete filtering
@@ -44,3 +43,4 @@ Progress: 4285 / 37897
 - `2022-12-26T15:18:03Z` — **Jonah Blake**: docs: Clarify local development bootstrap steps across packages
 - `2022-12-26T15:40:16Z` — **Jonah Blake**: Add user authentication registration endpoint
 - `2022-12-26T17:11:57Z` — **Amira Hassan**: feat: Add Next.js app shell and routing
+- `2022-12-26T17:22:32Z` — **Jonah Blake**: chore: Sync .env.example with new auth vars across packages
