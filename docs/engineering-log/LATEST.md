@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4292
-- when: 2022-12-26T19:42:17Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 4293
+- when: 2022-12-26T20:27:35Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
 - kind: feat
-- message: Add Next.js app shell and routing across packages
-- checksum: 9599905e1ae452f9c5f1c27c370fddcf345c1f0a7d73989593f5bc8967642291
+- message: feat: Add refresh token rotation scaffold after incident review
+- checksum: 2a17f8a328bde3bbf09fbf3b51245e884411f6e0be9823dc611d2e19d326d4d9
