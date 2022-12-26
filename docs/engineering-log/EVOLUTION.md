@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4272 / 37897
+Progress: 4273 / 37897
 
-- `2022-12-23T23:40:15Z` — **Sofia Park**: docs: Document architecture decision for monorepo
 - `2022-12-23T23:57:34Z` — **Noah Okonkwo**: fix: Fix session refresh race on concurrent tabs (#5234)
 - `2022-12-24T01:15:46Z` — **Jonah Blake**: Optimize organization membership lookup for multi-tenant path
 - `2022-12-24T05:00:51Z` — **Jonah Blake**: fix: Fix password hash comparison timing leak path (#5236)
@@ -44,3 +43,4 @@ Progress: 4272 / 37897
 - `2022-12-26T09:04:49Z` — **Amira Hassan**: chore: Pin pnpm workspace package versions
 - `2022-12-26T09:17:01Z` — **Priya Nair**: test: Add auth login happy-path test
 - `2022-12-26T09:29:30Z` — **Ava Chen**: fix: Fix prisma client singleton hot-reload leak after incident review
+- `2022-12-26T09:49:09Z` — **Priya Nair**: docs: Document multi-tenancy isolation rules behind feature flag

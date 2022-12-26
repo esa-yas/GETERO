@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4272
-- when: 2022-12-26T09:29:30Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 4273
+- when: 2022-12-26T09:49:09Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix prisma client singleton hot-reload leak after incident review
-- checksum: 721bf01bba57094480764df6952909fa5f597258b5eebd7893beb8cec79bcd38
+- kind: docs
+- message: docs: Document multi-tenancy isolation rules behind feature flag
+- checksum: 1bb04960a0fc12b427f79e0c76f3f3720b5960c6f7fca6c27c01da051aa59625
