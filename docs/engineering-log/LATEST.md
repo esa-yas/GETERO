@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4260
-- when: 2022-12-26T01:37:29Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 4261
+- when: 2022-12-26T01:58:14Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: feat
-- message: Add refresh token rotation scaffold
-- checksum: 1f23dcc45926e98744423db1940b166f8ff4da117e3779be64b9eaae0fa93761
+- kind: test
+- message: test: Add organization isolation query tests
+- checksum: 2e5b17c66b8fc0c4455f1babf25104d18c96777cec8cee2675bd94e2d3d3f22e
