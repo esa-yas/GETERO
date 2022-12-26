@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4286
-- when: 2022-12-26T17:22:32Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 4287
+- when: 2022-12-26T17:25:36Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Sync .env.example with new auth vars across packages
-- checksum: aed51edca351a930aaeb2d7a9d5fd785b81ae49e723d19f710005e9ed6997b69
+- kind: fix
+- message: Fix department soft-delete filtering
+- checksum: fd3f2eae6cdb67d3b08e729d1ea7f4a2d129ad7b4ecc02288cb826a5c2d93b75
