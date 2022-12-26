@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4281 / 37897
+Progress: 4282 / 37897
 
-- `2022-12-24T13:49:07Z` — **Riley Brooks**: perf: Optimize organization membership lookup (#5242)
 - `2022-12-24T16:01:08Z` — **Grace Osei**: Add department model and CRUD routes after incident review
 - `2022-12-24T16:31:15Z` — **Noah Okonkwo**: Cache permission sets in request context
 - `2022-12-24T18:11:59Z` — **Ava Chen**: perf: Add composite index on users.email with better error codes
@@ -44,3 +43,4 @@ Progress: 4281 / 37897
 - `2022-12-26T13:28:25Z` — **Riley Brooks**: Sync .env.example with new auth vars in API gateway
 - `2022-12-26T13:53:32Z` — **Riley Brooks**: chore: Upgrade TypeScript toolchain after incident review
 - `2022-12-26T14:18:29Z` — **Jonah Blake**: fix: Fix missing index on audit_logs.created_at
+- `2022-12-26T14:47:23Z` — **Jonah Blake**: Fix JWT expiry skew between api nodes with better error codes
