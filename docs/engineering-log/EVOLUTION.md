@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4261 / 37897
+Progress: 4262 / 37897
 
-- `2022-12-23T16:23:44Z` — **Priya Nair**: docs: Update contributing guidelines for API modules with better error codes
 - `2022-12-23T16:27:49Z` — **Priya Nair**: fix: Fix invite token expiry timezone bug (#5223)
 - `2022-12-23T16:39:17Z` — **Elena Rossi**: fix: Fix department soft-delete filtering
 - `2022-12-23T17:22:01Z` — **Diego Alvarez**: perf: Reduce N+1 on team member listing
@@ -44,3 +43,4 @@ Progress: 4261 / 37897
 - `2022-12-26T00:15:29Z` — **Hannah Lind**: Add department model and CRUD routes (#5259)
 - `2022-12-26T01:37:29Z` — **Elena Rossi**: Add refresh token rotation scaffold
 - `2022-12-26T01:58:14Z` — **Theo Martin**: test: Add organization isolation query tests
+- `2022-12-26T02:32:26Z` — **Theo Martin**: perf: Reduce N+1 on team member listing
