@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4262
-- when: 2022-12-26T02:32:26Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 4263
+- when: 2022-12-26T03:14:41Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Reduce N+1 on team member listing
-- checksum: d8efa2496f62a2115f51cfb6ffcf9b59c5e88b7f0ce3a7f5a4ad966b01f6ee57
+- kind: feat
+- message: feat: Add environment config validation with zod across packages
+- checksum: a7e0dc6066d258a51fa72ebdeb12b45cdf6d9388004521a2d937ae98ee4f7254
