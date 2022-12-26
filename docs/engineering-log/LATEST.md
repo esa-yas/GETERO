@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4268
-- when: 2022-12-26T08:07:07Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 4269
+- when: 2022-12-26T08:59:03Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
 - kind: feat
-- message: Add organization create/list API
-- checksum: f10e9208b11c02a384b89d5229947d81dc14347f526169445be996a6e6a832a3
+- message: feat: Add structured logging with request ids (#5269)
+- checksum: 8b9e3e690fbc123a9106d5e2f63e49e48c159288b49ee861f167c6768b2b2b38
