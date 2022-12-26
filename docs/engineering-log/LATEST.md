@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4280
-- when: 2022-12-26T13:53:32Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 4281
+- when: 2022-12-26T14:18:29Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Upgrade TypeScript toolchain after incident review
-- checksum: 090dd645a7b869f31bb095e048dce59122dffe2c602169d2c50d5c77a5408d15
+- kind: fix
+- message: fix: Fix missing index on audit_logs.created_at
+- checksum: ced742bc8dfb7f7453f35111aedf0ee0b3f16e68760db90e7d43fb917d2eda1b

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4280 / 37897
+Progress: 4281 / 37897
 
-- `2022-12-24T13:22:10Z` — **Diego Alvarez**: perf: Optimize organization membership lookup across packages
 - `2022-12-24T13:49:07Z` — **Riley Brooks**: perf: Optimize organization membership lookup (#5242)
 - `2022-12-24T16:01:08Z` — **Grace Osei**: Add department model and CRUD routes after incident review
 - `2022-12-24T16:31:15Z` — **Noah Okonkwo**: Cache permission sets in request context
@@ -44,3 +43,4 @@ Progress: 4280 / 37897
 - `2022-12-26T13:01:58Z` — **Hannah Lind**: feat: Add department model and CRUD routes for multi-tenant path
 - `2022-12-26T13:28:25Z` — **Riley Brooks**: Sync .env.example with new auth vars in API gateway
 - `2022-12-26T13:53:32Z` — **Riley Brooks**: chore: Upgrade TypeScript toolchain after incident review
+- `2022-12-26T14:18:29Z` — **Jonah Blake**: fix: Fix missing index on audit_logs.created_at
