@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4284
-- when: 2022-12-26T15:40:16Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 4285
+- when: 2022-12-26T17:11:57Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
 - kind: feat
-- message: Add user authentication registration endpoint
-- checksum: f19b7ff9d9e712e8680e2a7553ea888de6d644506b90c46df0b51f3d4935b6bc
+- message: feat: Add Next.js app shell and routing
+- checksum: e4209076cd70c3ec6cefa6bdbe9131e9ab26f2c9626d865e9835a1fe902ee2fa

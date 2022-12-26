@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4284 / 37897
+Progress: 4285 / 37897
 
-- `2022-12-24T18:11:59Z` — **Ava Chen**: perf: Add composite index on users.email with better error codes
 - `2022-12-24T18:50:44Z` — **Amira Hassan**: docs: Add ADR for JWT session strategy
 - `2022-12-24T20:53:49Z` — **Grace Osei**: test: Add integration test for health endpoints with better error codes
 - `2022-12-25T05:10:48Z` — **Amira Hassan**: Refactor error response envelope format for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 4284 / 37897
 - `2022-12-26T14:47:23Z` — **Jonah Blake**: Fix JWT expiry skew between api nodes with better error codes
 - `2022-12-26T15:18:03Z` — **Jonah Blake**: docs: Clarify local development bootstrap steps across packages
 - `2022-12-26T15:40:16Z` — **Jonah Blake**: Add user authentication registration endpoint
+- `2022-12-26T17:11:57Z` — **Amira Hassan**: feat: Add Next.js app shell and routing
