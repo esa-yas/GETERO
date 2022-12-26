@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4269
-- when: 2022-12-26T08:59:03Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 4270
+- when: 2022-12-26T09:04:49Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add structured logging with request ids (#5269)
-- checksum: 8b9e3e690fbc123a9106d5e2f63e49e48c159288b49ee861f167c6768b2b2b38
+- kind: chore
+- message: chore: Pin pnpm workspace package versions
+- checksum: 7ab555dd802485425538d53598413c6cbf2477a19707aa72bff1f1653c3adad1
