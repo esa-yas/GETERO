@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4288 / 37897
+Progress: 4289 / 37897
 
-- `2022-12-25T06:58:59Z` — **Ava Chen**: Fix department soft-delete filtering
 - `2022-12-25T08:51:04Z` — **Marcus Webb**: test: Add auth login happy-path test
 - `2022-12-25T12:07:31Z` — **Priya Nair**: Fix unique email constraint across tenants
 - `2022-12-25T14:37:48Z` — **Priya Nair**: test: Add RBAC deny-path coverage
@@ -44,3 +43,4 @@ Progress: 4288 / 37897
 - `2022-12-26T17:22:32Z` — **Jonah Blake**: chore: Sync .env.example with new auth vars across packages
 - `2022-12-26T17:25:36Z` — **Amira Hassan**: Fix department soft-delete filtering
 - `2022-12-26T18:13:51Z` — **Diego Alvarez**: Add activity tracking event emitter
+- `2022-12-26T18:48:38Z` — **Marcus Webb**: refactor: Simplify organization repository queries across packages
