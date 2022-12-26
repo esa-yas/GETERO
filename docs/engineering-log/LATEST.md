@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4287
-- when: 2022-12-26T17:25:36Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 4288
+- when: 2022-12-26T18:13:51Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix department soft-delete filtering
-- checksum: fd3f2eae6cdb67d3b08e729d1ea7f4a2d129ad7b4ecc02288cb826a5c2d93b75
+- kind: feat
+- message: Add activity tracking event emitter
+- checksum: 020aa0ca26e1afb8805b3332c865cc1f426e63248864613afca069c2e118b72c
