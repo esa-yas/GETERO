@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4263
-- when: 2022-12-26T03:14:41Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 4264
+- when: 2022-12-26T03:18:02Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add environment config validation with zod across packages
-- checksum: a7e0dc6066d258a51fa72ebdeb12b45cdf6d9388004521a2d937ae98ee4f7254
+- kind: fix
+- message: Fix invite token expiry timezone bug
+- checksum: 8ba57d2300df806ca32e6bcc680a6f33f9aeb24ad69829ce6a6ad12690f6ac6a
