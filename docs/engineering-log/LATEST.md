@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4290
-- when: 2022-12-26T19:05:04Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 4291
+- when: 2022-12-26T19:33:33Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix password hash comparison timing leak path with better error codes
-- checksum: b29472e27594929b66a5bde4867801b9b4c291dc4063912a3e1028e6e58c4cd0
+- kind: test
+- message: test: Add RBAC deny-path coverage
+- checksum: f60e9ecb7d759205a5461ffda2c994418689ce47445a63376787a446ae65fc73
