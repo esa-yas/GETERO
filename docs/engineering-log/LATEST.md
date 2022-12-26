@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4258
-- when: 2022-12-25T23:07:02Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 4259
+- when: 2022-12-26T00:15:29Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
 - kind: feat
-- message: Add health check endpoints for API
-- checksum: c802191b851784da895b89bb63746bbcd4045fdfec4e60ac623f2520f13818a6
+- message: Add department model and CRUD routes (#5259)
+- checksum: 656ca1dae713b64c34d7b02a4ae71b2cce19d657c76aa96f8f104bdaffd65dea
