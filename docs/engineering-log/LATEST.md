@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4274
-- when: 2022-12-26T10:09:06Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 4275
+- when: 2022-12-26T12:18:02Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: docs
-- message: Document multi-tenancy isolation rules in API gateway
-- checksum: 5fbf344ba137a40627238c60ba6c4446eba71d332eca6898b9e3c84582108c3d
+- kind: feat
+- message: feat: Add department model and CRUD routes after incident review
+- checksum: 7631b4842d8b115a6b8523cb1907c0d55170de1770b3a2554ecfd5240b997755
