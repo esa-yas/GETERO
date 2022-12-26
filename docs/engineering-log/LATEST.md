@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4283
-- when: 2022-12-26T15:18:03Z
+- commit_index: 4284
+- when: 2022-12-26T15:40:16Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Clarify local development bootstrap steps across packages
-- checksum: f107f3882c7a1780379f11ea1b49516c2c5f66ef2094d377ba020964e14ae1d0
+- kind: feat
+- message: Add user authentication registration endpoint
+- checksum: f19b7ff9d9e712e8680e2a7553ea888de6d644506b90c46df0b51f3d4935b6bc
