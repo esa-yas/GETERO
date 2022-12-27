@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4303
-- when: 2022-12-27T11:57:38Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 4304
+- when: 2022-12-27T12:10:41Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
 - kind: feat
-- message: Add health check endpoints for API across packages
-- checksum: 1c14eed59a49e31c78cf85222f74d08cd0e84290384414a581dca39b15ebcad8
+- message: feat: Add health check endpoints for API with better error codes
+- checksum: 5f10046f4125cd246fd917c5af5965e212d5f39dcdcc6fcf58775f87f8f67834
