@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4300 / 37897
+Progress: 4301 / 37897
 
-- `2022-12-26T01:58:14Z` — **Theo Martin**: test: Add organization isolation query tests
 - `2022-12-26T02:32:26Z` — **Theo Martin**: perf: Reduce N+1 on team member listing
 - `2022-12-26T03:14:41Z` — **Amira Hassan**: feat: Add environment config validation with zod across packages
 - `2022-12-26T03:18:02Z` — **Marcus Webb**: Fix invite token expiry timezone bug
@@ -44,3 +43,4 @@ Progress: 4300 / 37897
 - `2022-12-27T02:09:51Z` — **Jonah Blake**: docs: Document architecture decision for monorepo behind feature flag
 - `2022-12-27T04:07:51Z` — **Riley Brooks**: docs: Document architecture decision for monorepo with better error codes
 - `2022-12-27T05:11:25Z` — **Sofia Park**: Fix JWT expiry skew between api nodes
+- `2022-12-27T07:07:09Z` — **Elena Rossi**: feat: Add refresh token rotation scaffold

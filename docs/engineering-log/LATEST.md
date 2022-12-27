@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4300
-- when: 2022-12-27T05:11:25Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 4301
+- when: 2022-12-27T07:07:09Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix JWT expiry skew between api nodes
-- checksum: a3f5dcc0771fcf2ad27a0b6547190fc83f75bcd224037193f322272d4248848e
+- kind: feat
+- message: feat: Add refresh token rotation scaffold
+- checksum: b64ca2929bff7016bc0d3040a4a171924018d852679b5eac20b4a0a94bd1338f
