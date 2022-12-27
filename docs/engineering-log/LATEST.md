@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4305
-- when: 2022-12-27T12:41:02Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 4306
+- when: 2022-12-27T14:26:38Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix invite token expiry timezone bug behind feature flag
-- checksum: bb94aed97393e1f831a9ceb5cb3e0ee3ef595abe774bc2f08e2b13a706a5d1a2
+- kind: feat
+- message: Add health check endpoints for API with better error codes
+- checksum: 743c547957fa95a2a4f4ab9a7bf9c52ff3c587dc44231da93339cad6fa5dec0b
