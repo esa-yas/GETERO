@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4315
-- when: 2022-12-27T19:24:08Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 4316
+- when: 2022-12-27T19:39:53Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Clarify local development bootstrap steps
-- checksum: b02b0db6ed8e9835bf304872c34db49f75c0aee8244e25bc9ab9f75c831445fd
+- kind: test
+- message: Add organization isolation query tests
+- checksum: 6eecdd4b6b230f4f75d0ab00feb1c8d7c8080a3c7c3b0391f414215826748bf1
