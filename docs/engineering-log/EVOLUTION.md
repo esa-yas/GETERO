@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4314 / 37897
+Progress: 4315 / 37897
 
-- `2022-12-26T12:18:02Z` — **Hannah Lind**: feat: Add department model and CRUD routes after incident review
 - `2022-12-26T12:18:38Z` — **Kai Nakamura**: security: Rotate default JWT secrets in examples only behind feature flag
 - `2022-12-26T12:39:29Z` — **Elena Rossi**: Add tenant context resolver from JWT claims
 - `2022-12-26T13:01:58Z` — **Hannah Lind**: feat: Add department model and CRUD routes for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 4314 / 37897
 - `2022-12-27T18:12:44Z` — **Priya Nair**: Fix prisma client singleton hot-reload leak for multi-tenant path
 - `2022-12-27T18:17:49Z` — **Priya Nair**: Add OpenAPI swagger plugin registration (#5313)
 - `2022-12-27T19:13:01Z` — **Amira Hassan**: test: Add organization isolation query tests in API gateway
+- `2022-12-27T19:24:08Z` — **Noah Okonkwo**: docs: Clarify local development bootstrap steps

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4314
-- when: 2022-12-27T19:13:01Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 4315
+- when: 2022-12-27T19:24:08Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add organization isolation query tests in API gateway
-- checksum: f77552eb252c8ef60c1b14fdea952c1d1b5e8d1a124f9290cc02d9bd5d32caf1
+- kind: docs
+- message: docs: Clarify local development bootstrap steps
+- checksum: b02b0db6ed8e9835bf304872c34db49f75c0aee8244e25bc9ab9f75c831445fd
