@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4306
-- when: 2022-12-27T14:26:38Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 4307
+- when: 2022-12-27T17:11:07Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: feat
-- message: Add health check endpoints for API with better error codes
-- checksum: 743c547957fa95a2a4f4ab9a7bf9c52ff3c587dc44231da93339cad6fa5dec0b
+- kind: chore
+- message: Add prettier and editorconfig defaults (#5307)
+- checksum: 8bb1fd0711a42df91ecfe4622fe69fa067fab0104b4f08427940adbb9a050749
