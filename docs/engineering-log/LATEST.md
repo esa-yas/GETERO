@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4297
-- when: 2022-12-27T00:58:20Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 4298
+- when: 2022-12-27T02:09:51Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix session refresh race on concurrent tabs
-- checksum: 6ae849fab83a47e4c8cdb389cc73b5dd4aa9f29bf2c40239c6baad57b2907804
+- kind: docs
+- message: docs: Document architecture decision for monorepo behind feature flag
+- checksum: 772e62ee3eecde3bf3380b639b23ee794559156100be42a5919f7e83b36fd8b4

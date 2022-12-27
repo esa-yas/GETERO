@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4297 / 37897
+Progress: 4298 / 37897
 
-- `2022-12-25T23:07:02Z` — **Grace Osei**: Add health check endpoints for API
 - `2022-12-26T00:15:29Z` — **Hannah Lind**: Add department model and CRUD routes (#5259)
 - `2022-12-26T01:37:29Z` — **Elena Rossi**: Add refresh token rotation scaffold
 - `2022-12-26T01:58:14Z` — **Theo Martin**: test: Add organization isolation query tests
@@ -44,3 +43,4 @@ Progress: 4297 / 37897
 - `2022-12-26T23:53:04Z` — **Kai Nakamura**: Fix invite token expiry timezone bug for multi-tenant path
 - `2022-12-27T00:57:53Z` — **Hannah Lind**: security: Sanitize error messages in production mode after incident review
 - `2022-12-27T00:58:20Z` — **Hannah Lind**: fix: Fix session refresh race on concurrent tabs
+- `2022-12-27T02:09:51Z` — **Jonah Blake**: docs: Document architecture decision for monorepo behind feature flag
