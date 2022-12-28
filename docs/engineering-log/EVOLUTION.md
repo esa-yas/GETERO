@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4339 / 37897
+Progress: 4340 / 37897
 
-- `2022-12-27T05:11:25Z` — **Sofia Park**: Fix JWT expiry skew between api nodes
 - `2022-12-27T07:07:09Z` — **Elena Rossi**: feat: Add refresh token rotation scaffold
 - `2022-12-27T11:26:33Z` — **Elena Rossi**: Clarify local development bootstrap steps
 - `2022-12-27T11:57:38Z` — **Diego Alvarez**: Add health check endpoints for API across packages
@@ -44,3 +43,4 @@ Progress: 4339 / 37897
 - `2022-12-28T17:55:01Z` — **Jonah Blake**: Add ADR for JWT session strategy (#5337)
 - `2022-12-28T18:14:06Z` — **Kai Nakamura**: Add unit tests for password hashing helpers after incident review
 - `2022-12-28T19:07:54Z` — **Kai Nakamura**: chore: Sync .env.example with new auth vars behind feature flag
+- `2022-12-28T19:13:45Z` — **Kai Nakamura**: Clarify local development bootstrap steps (#5340)
