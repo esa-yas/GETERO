@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4338
-- when: 2022-12-28T18:14:06Z
+- commit_index: 4339
+- when: 2022-12-28T19:07:54Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: test
-- message: Add unit tests for password hashing helpers after incident review
-- checksum: 3a2d6bf53c06223c9c929fb6965ec8a3af445b59dabe21c32c30e6a8f555ddae
+- kind: chore
+- message: chore: Sync .env.example with new auth vars behind feature flag
+- checksum: c27a67611dafdebb488c0fb4d2ef1dfdd431ab4d3399cfdff502a90e7461588f
