@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4333
-- when: 2022-12-28T15:15:00Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 4334
+- when: 2022-12-28T15:42:33Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: chore
-- message: Sync .env.example with new auth vars for multi-tenant path
-- checksum: 48c4c10ea35c76c4f6546503a20803fad3c9d705b7b6f501b81b0aa55c887bd2
+- kind: docs
+- message: Add ADR for JWT session strategy after incident review
+- checksum: a8d3f82bf3ae3cb3a59b07d6819dbdae99d691247e8e4b1cf4a4a9e56bfe2463
