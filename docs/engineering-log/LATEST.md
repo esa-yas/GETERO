@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4321
-- when: 2022-12-28T04:00:39Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 4322
+- when: 2022-12-28T06:48:12Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
 - kind: chore
-- message: chore: Adjust CI cache keys for node modules
-- checksum: 50829a3af83001a240fd35bcf5ce4a09db816725b9269eba742f748ab203747b
+- message: Add prettier and editorconfig defaults behind feature flag
+- checksum: 360975be80adb2b812b720aeebc694f19b2de47a408ebf6b77b208940193f844
