@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4328
-- when: 2022-12-28T09:30:44Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 4329
+- when: 2022-12-28T09:35:22Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: security
-- message: Enforce helmet security headers on API behind feature flag
-- checksum: fffc6fbfab315f04423737b0ebe02d2318bbd51b987899688ee30b23bac043c8
+- kind: perf
+- message: Optimize organization membership lookup
+- checksum: dd72342614bc9720fc44934b0efc480813ebaf934be7b2a4f425a1f5b4493267
