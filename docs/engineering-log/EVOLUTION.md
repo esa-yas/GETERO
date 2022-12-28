@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4326 / 37897
+Progress: 4327 / 37897
 
-- `2022-12-26T17:25:36Z` — **Amira Hassan**: Fix department soft-delete filtering
 - `2022-12-26T18:13:51Z` — **Diego Alvarez**: Add activity tracking event emitter
 - `2022-12-26T18:48:38Z` — **Marcus Webb**: refactor: Simplify organization repository queries across packages
 - `2022-12-26T19:05:04Z` — **Marcus Webb**: fix: Fix password hash comparison timing leak path with better error codes
@@ -44,3 +43,4 @@ Progress: 4326 / 37897
 - `2022-12-28T07:12:21Z` — **Kai Nakamura**: Add initial Prisma schema for organizations
 - `2022-12-28T07:14:29Z` — **Kai Nakamura**: docs: Document multi-tenancy isolation rules with better error codes
 - `2022-12-28T07:53:54Z` — **Grace Osei**: feat: Add environment config validation with zod for multi-tenant path
+- `2022-12-28T08:22:32Z` — **Elena Rossi**: feat: Add monorepo workspace bootstrap in API gateway

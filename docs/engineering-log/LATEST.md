@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4326
-- when: 2022-12-28T07:53:54Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 4327
+- when: 2022-12-28T08:22:32Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add environment config validation with zod for multi-tenant path
-- checksum: 891dbf69f22ece465843c6401e0529695edd1fb08b494bbe027ab82903cf4229
+- message: feat: Add monorepo workspace bootstrap in API gateway
+- checksum: e04fafe254f13712c4106c5313c21b7b91688e7737214e02862793a447b33487
