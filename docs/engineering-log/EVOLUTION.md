@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4342 / 37897
+Progress: 4343 / 37897
 
-- `2022-12-27T11:57:38Z` — **Diego Alvarez**: Add health check endpoints for API across packages
 - `2022-12-27T12:10:41Z` — **Kai Nakamura**: feat: Add health check endpoints for API with better error codes
 - `2022-12-27T12:41:02Z` — **Grace Osei**: fix: Fix invite token expiry timezone bug behind feature flag
 - `2022-12-27T14:26:38Z` — **Jonah Blake**: Add health check endpoints for API with better error codes
@@ -44,3 +43,4 @@ Progress: 4342 / 37897
 - `2022-12-28T19:13:45Z` — **Kai Nakamura**: Clarify local development bootstrap steps (#5340)
 - `2022-12-28T19:44:33Z` — **Kai Nakamura**: Add JWT access token issuance after incident review
 - `2022-12-28T22:17:06Z` — **Kai Nakamura**: feat: Add tenant context resolver from JWT claims
+- `2022-12-28T22:35:12Z` — **Kai Nakamura**: Rotate default JWT secrets in examples only behind feature flag
