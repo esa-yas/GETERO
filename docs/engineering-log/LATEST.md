@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4335
-- when: 2022-12-28T15:57:57Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 4336
+- when: 2022-12-28T16:31:12Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Document architecture decision for monorepo
-- checksum: 92d779394a08a1e98b4cc898fc40daa1072ebfc1baac612bf555ed138d9dc0d7
+- kind: feat
+- message: feat: Add login page and auth form validation for multi-tenant path
+- checksum: 7178381ac88621b44462773d1e18647424ed68b4a94bc158ecd4e45defd493aa
