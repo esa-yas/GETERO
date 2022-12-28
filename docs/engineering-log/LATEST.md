@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4327
-- when: 2022-12-28T08:22:32Z
+- commit_index: 4328
+- when: 2022-12-28T09:30:44Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add monorepo workspace bootstrap in API gateway
-- checksum: e04fafe254f13712c4106c5313c21b7b91688e7737214e02862793a447b33487
+- kind: security
+- message: Enforce helmet security headers on API behind feature flag
+- checksum: fffc6fbfab315f04423737b0ebe02d2318bbd51b987899688ee30b23bac043c8
