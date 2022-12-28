@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4330
-- when: 2022-12-28T10:16:57Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 4331
+- when: 2022-12-28T13:50:00Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix session refresh race on concurrent tabs (#5330)
-- checksum: 6ec6107461d1074b9f1028100f7ba9b1b469de1c5161b8ce30607bcc07383169
+- kind: feat
+- message: feat: Add role and permission seed data
+- checksum: 3c9eb8769d0efbce3b324b3bf93a149ba5e1129d4fe98acbae3e7fdb24d21408

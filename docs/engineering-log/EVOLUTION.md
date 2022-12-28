@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4330 / 37897
+Progress: 4331 / 37897
 
-- `2022-12-26T19:33:33Z` — **Riley Brooks**: test: Add RBAC deny-path coverage
 - `2022-12-26T19:42:17Z` — **Riley Brooks**: Add Next.js app shell and routing across packages
 - `2022-12-26T20:27:35Z` — **Grace Osei**: feat: Add refresh token rotation scaffold after incident review
 - `2022-12-26T21:13:05Z` — **Ava Chen**: Add refresh token rotation scaffold across packages
@@ -44,3 +43,4 @@ Progress: 4330 / 37897
 - `2022-12-28T09:30:44Z` — **Elena Rossi**: Enforce helmet security headers on API behind feature flag
 - `2022-12-28T09:35:22Z` — **Riley Brooks**: Optimize organization membership lookup
 - `2022-12-28T10:16:57Z` — **Kai Nakamura**: Fix session refresh race on concurrent tabs (#5330)
+- `2022-12-28T13:50:00Z` — **Elena Rossi**: feat: Add role and permission seed data
