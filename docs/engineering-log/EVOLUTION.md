@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4336 / 37897
+Progress: 4337 / 37897
 
-- `2022-12-27T00:58:20Z` — **Hannah Lind**: fix: Fix session refresh race on concurrent tabs
 - `2022-12-27T02:09:51Z` — **Jonah Blake**: docs: Document architecture decision for monorepo behind feature flag
 - `2022-12-27T04:07:51Z` — **Riley Brooks**: docs: Document architecture decision for monorepo with better error codes
 - `2022-12-27T05:11:25Z` — **Sofia Park**: Fix JWT expiry skew between api nodes
@@ -44,3 +43,4 @@ Progress: 4336 / 37897
 - `2022-12-28T15:42:33Z` — **Priya Nair**: Add ADR for JWT session strategy after incident review
 - `2022-12-28T15:57:57Z` — **Kai Nakamura**: docs: Document architecture decision for monorepo
 - `2022-12-28T16:31:12Z` — **Elena Rossi**: feat: Add login page and auth form validation for multi-tenant path
+- `2022-12-28T17:55:01Z` — **Jonah Blake**: Add ADR for JWT session strategy (#5337)

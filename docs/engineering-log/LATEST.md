@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4336
-- when: 2022-12-28T16:31:12Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 4337
+- when: 2022-12-28T17:55:01Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add login page and auth form validation for multi-tenant path
-- checksum: 7178381ac88621b44462773d1e18647424ed68b4a94bc158ecd4e45defd493aa
+- kind: docs
+- message: Add ADR for JWT session strategy (#5337)
+- checksum: e881e4d6d09301cdba7467058d53097f335105353f1a9167fe0e51edb95cfc05
