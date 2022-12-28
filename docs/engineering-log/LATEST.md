@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4340
-- when: 2022-12-28T19:13:45Z
+- commit_index: 4341
+- when: 2022-12-28T19:44:33Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: docs
-- message: Clarify local development bootstrap steps (#5340)
-- checksum: 91e1430c204a716fced35eb25c2e436e3ef120f4b9fb4fa4b91eadc096f65209
+- kind: feat
+- message: Add JWT access token issuance after incident review
+- checksum: cacba77acb5fa93c021da3cdd561b48bbb750f244f2a72bf23d94b892c76beb2
