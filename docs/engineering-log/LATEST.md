@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4337
-- when: 2022-12-28T17:55:01Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 4338
+- when: 2022-12-28T18:14:06Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: docs
-- message: Add ADR for JWT session strategy (#5337)
-- checksum: e881e4d6d09301cdba7467058d53097f335105353f1a9167fe0e51edb95cfc05
+- kind: test
+- message: Add unit tests for password hashing helpers after incident review
+- checksum: 3a2d6bf53c06223c9c929fb6965ec8a3af445b59dabe21c32c30e6a8f555ddae
