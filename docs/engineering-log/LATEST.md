@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4350
-- when: 2022-12-29T08:40:51Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 4351
+- when: 2022-12-29T08:43:16Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add unit tests for password hashing helpers
-- checksum: a42fe4ea9657ce77f3ab969e8ad3662ec1299097d483628382340a0c0d5b7804
+- kind: fix
+- message: fix: Fix invite token expiry timezone bug for multi-tenant path
+- checksum: b3cf37efb0c855350e92027528942e8078507858494b69b10e75b564aa63db91
