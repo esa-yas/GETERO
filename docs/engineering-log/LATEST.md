@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4361
-- when: 2022-12-29T14:25:07Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 4362
+- when: 2022-12-29T15:43:11Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix unique email constraint across tenants
-- checksum: a81258e197fbed87153a53e1fa0d4d0936bad7dbf06c0b0f970b0a76b4b1b16b
+- kind: chore
+- message: chore: Pin pnpm workspace package versions
+- checksum: f270cbeac157402b26b123f9186c5ea4a791212a54d5aa2ca86aedb7b2bea62b
