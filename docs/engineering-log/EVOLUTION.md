@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4371 / 37897
+Progress: 4372 / 37897
 
-- `2022-12-28T14:00:27Z` — **Elena Rossi**: Restructure packages shared types layout with better error codes
 - `2022-12-28T15:15:00Z` — **Marcus Webb**: Sync .env.example with new auth vars for multi-tenant path
 - `2022-12-28T15:42:33Z` — **Priya Nair**: Add ADR for JWT session strategy after incident review
 - `2022-12-28T15:57:57Z` — **Kai Nakamura**: docs: Document architecture decision for monorepo
@@ -44,3 +43,4 @@ Progress: 4371 / 37897
 - `2022-12-29T18:41:15Z` — **Jonah Blake**: docs: Clarify local development bootstrap steps with better error codes
 - `2022-12-29T20:01:48Z` — **Priya Nair**: security: Enforce helmet security headers on API in API gateway
 - `2022-12-29T22:10:21Z` — **Diego Alvarez**: test: Add organization isolation query tests for multi-tenant path
+- `2022-12-29T23:33:03Z` — **Ava Chen**: fix: Fix CORS credentials for local web origin
