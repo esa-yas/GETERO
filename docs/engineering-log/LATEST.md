@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4370
-- when: 2022-12-29T20:01:48Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 4371
+- when: 2022-12-29T22:10:21Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: security
-- message: security: Enforce helmet security headers on API in API gateway
-- checksum: 5d11f49b0c956b1551091cbec852d311fc50647cf46eab071cfa8174093a7af2
+- kind: test
+- message: test: Add organization isolation query tests for multi-tenant path
+- checksum: 276d49868d14469fc40af7bd7560c62191d48bbc7c8738f31132591402ff5cab
