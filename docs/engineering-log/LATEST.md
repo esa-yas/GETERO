@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4353
-- when: 2022-12-29T09:02:07Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 4354
+- when: 2022-12-29T09:06:07Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor auth service into modular handlers
-- checksum: 057dfb86564d3fed0932ab416c5169d10f984b088beabf01e617d8583bed8b76
+- kind: feat
+- message: feat: Add login page and auth form validation for multi-tenant path
+- checksum: 00063aeabc88f4f71417db29d9c8539010062ce9d69f84c17e760263b784c8b5

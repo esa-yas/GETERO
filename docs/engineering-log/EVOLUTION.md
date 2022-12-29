@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4353 / 37897
+Progress: 4354 / 37897
 
-- `2022-12-27T19:13:01Z` — **Amira Hassan**: test: Add organization isolation query tests in API gateway
 - `2022-12-27T19:24:08Z` — **Noah Okonkwo**: docs: Clarify local development bootstrap steps
 - `2022-12-27T19:39:53Z` — **Riley Brooks**: Add organization isolation query tests
 - `2022-12-27T20:06:25Z` — **Hannah Lind**: Simplify organization repository queries across packages
@@ -44,3 +43,4 @@ Progress: 4353 / 37897
 - `2022-12-29T08:43:16Z` — **Sofia Park**: fix: Fix invite token expiry timezone bug for multi-tenant path
 - `2022-12-29T08:50:52Z` — **Leo Petrov**: perf: Optimize organization membership lookup behind feature flag
 - `2022-12-29T09:02:07Z` — **Leo Petrov**: Refactor auth service into modular handlers
+- `2022-12-29T09:06:07Z` — **Marcus Webb**: feat: Add login page and auth form validation for multi-tenant path
