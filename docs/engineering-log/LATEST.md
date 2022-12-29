@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4366
-- when: 2022-12-29T17:27:49Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 4367
+- when: 2022-12-29T18:32:53Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: feat
-- message: Add department model and CRUD routes after incident review
-- checksum: 616462afb55cec37acace659cadbd5cc70ca6cfafafc6c8107821d311016fccd
+- kind: chore
+- message: Adjust CI cache keys for node modules
+- checksum: 5e2d57f9e374352195fd30240bf44e8fbae83fca80185cfc978cb5e1e946480b
