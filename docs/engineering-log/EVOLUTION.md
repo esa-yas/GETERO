@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4344 / 37897
+Progress: 4345 / 37897
 
-- `2022-12-27T12:41:02Z` — **Grace Osei**: fix: Fix invite token expiry timezone bug behind feature flag
 - `2022-12-27T14:26:38Z` — **Jonah Blake**: Add health check endpoints for API with better error codes
 - `2022-12-27T17:11:07Z` — **Noah Okonkwo**: Add prettier and editorconfig defaults (#5307)
 - `2022-12-27T17:14:12Z` — **Theo Martin**: Add Next.js app shell and routing in API gateway
@@ -44,3 +43,4 @@ Progress: 4344 / 37897
 - `2022-12-28T22:17:06Z` — **Kai Nakamura**: feat: Add tenant context resolver from JWT claims
 - `2022-12-28T22:35:12Z` — **Kai Nakamura**: Rotate default JWT secrets in examples only behind feature flag
 - `2022-12-28T22:56:46Z` — **Noah Okonkwo**: security: Enforce helmet security headers on API for multi-tenant path
+- `2022-12-29T00:42:26Z` — **Kai Nakamura**: feat: Add JWT access token issuance in API gateway

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4344
-- when: 2022-12-28T22:56:46Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 4345
+- when: 2022-12-29T00:42:26Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: security
-- message: security: Enforce helmet security headers on API for multi-tenant path
-- checksum: ba7de76e66d872adb0b38af21138eb638f321023ce7d381d67aea419009e3403
+- kind: feat
+- message: feat: Add JWT access token issuance in API gateway
+- checksum: 99996fe79c318eae673be9b06a951ff9d7f8b6059f8817ebff503a525ec050cc
