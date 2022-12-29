@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4359
-- when: 2022-12-29T12:08:04Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 4360
+- when: 2022-12-29T13:46:49Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: feat
-- message: Add PostgreSQL docker compose service for multi-tenant path
-- checksum: dfb3822b2e1ef5736fc222766b03d529728c2cf370ccbff17fa4d1347cd6365e
+- kind: security
+- message: security: Add rate limiting to auth endpoints
+- checksum: b631e0d6259bb7b1eb1703296e02d994421ff5307394d362101a0821c7b154fc
