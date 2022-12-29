@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4372 / 37897
+Progress: 4373 / 37897
 
-- `2022-12-28T15:15:00Z` — **Marcus Webb**: Sync .env.example with new auth vars for multi-tenant path
 - `2022-12-28T15:42:33Z` — **Priya Nair**: Add ADR for JWT session strategy after incident review
 - `2022-12-28T15:57:57Z` — **Kai Nakamura**: docs: Document architecture decision for monorepo
 - `2022-12-28T16:31:12Z` — **Elena Rossi**: feat: Add login page and auth form validation for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 4372 / 37897
 - `2022-12-29T20:01:48Z` — **Priya Nair**: security: Enforce helmet security headers on API in API gateway
 - `2022-12-29T22:10:21Z` — **Diego Alvarez**: test: Add organization isolation query tests for multi-tenant path
 - `2022-12-29T23:33:03Z` — **Ava Chen**: fix: Fix CORS credentials for local web origin
+- `2022-12-29T23:53:30Z` — **Ava Chen**: fix: Fix prisma client singleton hot-reload leak behind feature flag
