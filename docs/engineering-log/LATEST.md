@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4351
-- when: 2022-12-29T08:43:16Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 4352
+- when: 2022-12-29T08:50:52Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix invite token expiry timezone bug for multi-tenant path
-- checksum: b3cf37efb0c855350e92027528942e8078507858494b69b10e75b564aa63db91
+- kind: perf
+- message: perf: Optimize organization membership lookup behind feature flag
+- checksum: 6f2ec43286edefaad567d77201a03aba7f639922e3944c2ee66bcac7f6f2e621
