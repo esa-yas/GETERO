@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4365
-- when: 2022-12-29T17:01:58Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 4366
+- when: 2022-12-29T17:27:49Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor auth service into modular handlers across packages
-- checksum: 17d2d74c3a9891e0c3e72c38ca3f58e3f755dcbfbd8f0e186dc4d0ee6049ce98
+- kind: feat
+- message: Add department model and CRUD routes after incident review
+- checksum: 616462afb55cec37acace659cadbd5cc70ca6cfafafc6c8107821d311016fccd
