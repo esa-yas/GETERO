@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4355
-- when: 2022-12-29T09:55:06Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 4356
+- when: 2022-12-29T10:42:19Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: refactor
-- message: Extract pagination utility for list endpoints behind feature flag
-- checksum: 1cdecdd83d258607accb58d837afd9bd14aea689db8747e24b1bbff935c8c10c
+- kind: chore
+- message: Adjust CI cache keys for node modules across packages
+- checksum: 26c83b8803f2fde32113c884a60024ce7427d1e865a319dcdf1153488f3b68b9
