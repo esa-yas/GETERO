@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4364
-- when: 2022-12-29T16:47:37Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 4365
+- when: 2022-12-29T17:01:58Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: feat
-- message: Add user authentication registration endpoint across packages
-- checksum: 83d4b3f049dc87a15735b1eef6aaf1441b2fca6e2aa4c39109d1b8f52189ebfd
+- kind: refactor
+- message: refactor: Refactor auth service into modular handlers across packages
+- checksum: 17d2d74c3a9891e0c3e72c38ca3f58e3f755dcbfbd8f0e186dc4d0ee6049ce98
