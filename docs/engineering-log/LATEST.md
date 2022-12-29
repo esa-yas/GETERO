@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4349
-- when: 2022-12-29T08:35:45Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 4350
+- when: 2022-12-29T08:40:51Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Reduce N+1 on team member listing after incident review
-- checksum: d5b37e16f4034ae7b90fd956550ae4db2e127697390c874886ed0414e753d892
+- kind: test
+- message: test: Add unit tests for password hashing helpers
+- checksum: a42fe4ea9657ce77f3ab969e8ad3662ec1299097d483628382340a0c0d5b7804
