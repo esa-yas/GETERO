@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4352
-- when: 2022-12-29T08:50:52Z
+- commit_index: 4353
+- when: 2022-12-29T09:02:07Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Optimize organization membership lookup behind feature flag
-- checksum: 6f2ec43286edefaad567d77201a03aba7f639922e3944c2ee66bcac7f6f2e621
+- kind: refactor
+- message: Refactor auth service into modular handlers
+- checksum: 057dfb86564d3fed0932ab416c5169d10f984b088beabf01e617d8583bed8b76
