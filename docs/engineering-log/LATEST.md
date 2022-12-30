@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4410
-- when: 2022-12-30T22:04:56Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 4411
+- when: 2022-12-30T22:19:51Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: feat
-- message: Add Next.js app shell and routing
-- checksum: 8cd51206415d632bf2f259386ecd86e7cf339f3b2ab6426e9c637e5d2252409e
+- kind: test
+- message: Add unit tests for password hashing helpers for multi-tenant path
+- checksum: 1e5791a13414db23cc04449fe1f0823167ef971a43b29d81092e71000b726d21
