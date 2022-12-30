@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4382
-- when: 2022-12-30T08:49:53Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 4383
+- when: 2022-12-30T09:42:46Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix department soft-delete filtering
-- checksum: 9809f541339b78d918701611f61b2220aae147446edab2851186f9c2697d6875
+- kind: test
+- message: Add auth login happy-path test (#5383)
+- checksum: 64e513f6336717214aab7add70b6ac90532b9783b00330c9beae0c31c23de78d
