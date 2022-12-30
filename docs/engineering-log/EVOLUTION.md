@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4387 / 37897
+Progress: 4388 / 37897
 
-- `2022-12-29T08:14:11Z` — **Noah Okonkwo**: fix: Fix unique email constraint across tenants
 - `2022-12-29T08:35:45Z` — **Marcus Webb**: perf: Reduce N+1 on team member listing after incident review
 - `2022-12-29T08:40:51Z` — **Ava Chen**: test: Add unit tests for password hashing helpers
 - `2022-12-29T08:43:16Z` — **Sofia Park**: fix: Fix invite token expiry timezone bug for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 4387 / 37897
 - `2022-12-30T11:15:20Z` — **Theo Martin**: docs: Document multi-tenancy isolation rules
 - `2022-12-30T11:40:29Z` — **Theo Martin**: Optimize organization membership lookup with better error codes
 - `2022-12-30T11:55:18Z` — **Elena Rossi**: Fix missing index on audit_logs.created_at
+- `2022-12-30T12:00:35Z` — **Theo Martin**: Add organization create/list API behind feature flag
