@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4400 / 37897
+Progress: 4401 / 37897
 
-- `2022-12-29T14:25:07Z` — **Riley Brooks**: fix: Fix unique email constraint across tenants
 - `2022-12-29T15:43:11Z` — **Elena Rossi**: chore: Pin pnpm workspace package versions
 - `2022-12-29T15:51:13Z` — **Marcus Webb**: fix: Fix missing index on audit_logs.created_at with better error codes
 - `2022-12-29T16:47:37Z` — **Kai Nakamura**: Add user authentication registration endpoint across packages
@@ -44,3 +43,4 @@ Progress: 4400 / 37897
 - `2022-12-30T16:25:17Z` — **Hannah Lind**: Add RBAC deny-path coverage in API gateway
 - `2022-12-30T16:40:12Z` — **Leo Petrov**: perf: Reduce N+1 on team member listing after incident review
 - `2022-12-30T16:41:58Z` — **Kai Nakamura**: Add unit tests for password hashing helpers
+- `2022-12-30T16:48:13Z` — **Amira Hassan**: test: Add unit tests for password hashing helpers
