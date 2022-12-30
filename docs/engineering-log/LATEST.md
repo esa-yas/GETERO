@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4393
-- when: 2022-12-30T13:43:54Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 4394
+- when: 2022-12-30T14:43:59Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix CORS credentials for local web origin
-- checksum: 9dba3c1a89aeb754c56f676889a7c9fbc8d763e72675465ff633ab3e1e3bece8
+- kind: refactor
+- message: refactor: Refactor tenant middleware shared helper
+- checksum: ab379d44d04e4b88d3319bbb6fdc8414dc0a19d3a3bf23b15d208a56e5cca6ba
