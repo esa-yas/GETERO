@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4378
-- when: 2022-12-30T04:06:15Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 4379
+- when: 2022-12-30T04:34:36Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
 - kind: feat
-- message: Add RBAC middleware for protected routes after incident review
-- checksum: bb11400d9e4ffa8149eeee552a58f8191c650e9f39eb8efa844f68e8c2d91c91
+- message: feat: Add OpenAPI swagger plugin registration behind feature flag
+- checksum: 03d585e6e82b3bea2303f0ee42e08d1e3ce92f08062de76d8defe9fbff0c845b

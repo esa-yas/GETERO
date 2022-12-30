@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4378 / 37897
+Progress: 4379 / 37897
 
-- `2022-12-28T19:07:54Z` — **Kai Nakamura**: chore: Sync .env.example with new auth vars behind feature flag
 - `2022-12-28T19:13:45Z` — **Kai Nakamura**: Clarify local development bootstrap steps (#5340)
 - `2022-12-28T19:44:33Z` — **Kai Nakamura**: Add JWT access token issuance after incident review
 - `2022-12-28T22:17:06Z` — **Kai Nakamura**: feat: Add tenant context resolver from JWT claims
@@ -44,3 +43,4 @@ Progress: 4378 / 37897
 - `2022-12-30T02:35:26Z` — **Hannah Lind**: fix: Fix invite token expiry timezone bug across packages
 - `2022-12-30T03:40:14Z` — **Hannah Lind**: fix: Fix password hash comparison timing leak path
 - `2022-12-30T04:06:15Z` — **Grace Osei**: Add RBAC middleware for protected routes after incident review
+- `2022-12-30T04:34:36Z` — **Ava Chen**: feat: Add OpenAPI swagger plugin registration behind feature flag
