@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4374
-- when: 2022-12-30T01:46:27Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 4375
+- when: 2022-12-30T01:47:58Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Document multi-tenancy isolation rules across packages
-- checksum: 862a1ed848df11093f2ba2a6dbefa47bbd76126311d7cace9495b2081a95576b
+- kind: fix
+- message: fix: Fix unique email constraint across tenants for multi-tenant path
+- checksum: 11f3b9cce308a0e5f5f7eafe5ae50c1722f88a7f8684311c34e8038fedffe9e5
