@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4402
-- when: 2022-12-30T17:52:23Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 4403
+- when: 2022-12-30T18:43:24Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add organization isolation query tests
-- checksum: 44f4af178b9198f13430f8200c59942681b58c8f3ea2212eb64eed71997a94cc
+- kind: feat
+- message: Add tenant context resolver from JWT claims
+- checksum: 676b749d7bebac709426caee8ddc1eaf2e1f174db45c97bf1917c8d0e235dbde
