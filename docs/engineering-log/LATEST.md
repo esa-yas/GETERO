@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4373
-- when: 2022-12-29T23:53:30Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 4374
+- when: 2022-12-30T01:46:27Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix prisma client singleton hot-reload leak behind feature flag
-- checksum: 4d2dcdeaae9c0caf23bdf37c8ded828df8f875179bb2b21847ecba74e8e0b503
+- kind: docs
+- message: docs: Document multi-tenancy isolation rules across packages
+- checksum: 862a1ed848df11093f2ba2a6dbefa47bbd76126311d7cace9495b2081a95576b
