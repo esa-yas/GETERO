@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4375 / 37897
+Progress: 4376 / 37897
 
-- `2022-12-28T16:31:12Z` — **Elena Rossi**: feat: Add login page and auth form validation for multi-tenant path
 - `2022-12-28T17:55:01Z` — **Jonah Blake**: Add ADR for JWT session strategy (#5337)
 - `2022-12-28T18:14:06Z` — **Kai Nakamura**: Add unit tests for password hashing helpers after incident review
 - `2022-12-28T19:07:54Z` — **Kai Nakamura**: chore: Sync .env.example with new auth vars behind feature flag
@@ -44,3 +43,4 @@ Progress: 4375 / 37897
 - `2022-12-29T23:53:30Z` — **Ava Chen**: fix: Fix prisma client singleton hot-reload leak behind feature flag
 - `2022-12-30T01:46:27Z` — **Leo Petrov**: docs: Document multi-tenancy isolation rules across packages
 - `2022-12-30T01:47:58Z` — **Kai Nakamura**: fix: Fix unique email constraint across tenants for multi-tenant path
+- `2022-12-30T02:35:26Z` — **Hannah Lind**: fix: Fix invite token expiry timezone bug across packages
