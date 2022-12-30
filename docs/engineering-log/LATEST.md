@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4377
-- when: 2022-12-30T03:40:14Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 4378
+- when: 2022-12-30T04:06:15Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix password hash comparison timing leak path
-- checksum: 4cd9e6bfc820ed9155a49a5f54ff8bba670d41e71564004956d013f3b34d3c45
+- kind: feat
+- message: Add RBAC middleware for protected routes after incident review
+- checksum: bb11400d9e4ffa8149eeee552a58f8191c650e9f39eb8efa844f68e8c2d91c91
