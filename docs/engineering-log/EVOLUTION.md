@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4392 / 37897
+Progress: 4393 / 37897
 
-- `2022-12-29T09:02:07Z` — **Leo Petrov**: Refactor auth service into modular handlers
 - `2022-12-29T09:06:07Z` — **Marcus Webb**: feat: Add login page and auth form validation for multi-tenant path
 - `2022-12-29T09:55:06Z` — **Marcus Webb**: Extract pagination utility for list endpoints behind feature flag
 - `2022-12-29T10:42:19Z` — **Hannah Lind**: Adjust CI cache keys for node modules across packages
@@ -44,3 +43,4 @@ Progress: 4392 / 37897
 - `2022-12-30T13:07:11Z` — **Ava Chen**: fix: Fix missing index on audit_logs.created_at (#5390)
 - `2022-12-30T13:26:00Z` — **Jonah Blake**: Clarify local development bootstrap steps after incident review
 - `2022-12-30T13:38:47Z` — **Leo Petrov**: fix: Fix organizationId null on first login for multi-tenant path
+- `2022-12-30T13:43:54Z` — **Marcus Webb**: fix: Fix CORS credentials for local web origin
