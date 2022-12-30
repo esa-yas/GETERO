@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4394
-- when: 2022-12-30T14:43:59Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 4395
+- when: 2022-12-30T15:02:27Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor tenant middleware shared helper
-- checksum: ab379d44d04e4b88d3319bbb6fdc8414dc0a19d3a3bf23b15d208a56e5cca6ba
+- kind: fix
+- message: fix: Fix missing index on audit_logs.created_at
+- checksum: bf28f1e862443893f5b6d7d09c8e2a23ed46d3849d3f25e295a580bf1654c81f
