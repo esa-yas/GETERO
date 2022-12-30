@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4396 / 37897
+Progress: 4397 / 37897
 
-- `2022-12-29T11:09:48Z` — **Elena Rossi**: fix: Fix password hash comparison timing leak path with better error codes
 - `2022-12-29T11:34:56Z` — **Riley Brooks**: chore: Adjust CI cache keys for node modules (#5358)
 - `2022-12-29T12:08:04Z` — **Marcus Webb**: Add PostgreSQL docker compose service for multi-tenant path
 - `2022-12-29T13:46:49Z` — **Elena Rossi**: security: Add rate limiting to auth endpoints
@@ -44,3 +43,4 @@ Progress: 4396 / 37897
 - `2022-12-30T14:43:59Z` — **Sofia Park**: refactor: Refactor tenant middleware shared helper
 - `2022-12-30T15:02:27Z` — **Hannah Lind**: fix: Fix missing index on audit_logs.created_at
 - `2022-12-30T15:15:29Z` — **Diego Alvarez**: fix: Fix department soft-delete filtering
+- `2022-12-30T16:15:56Z` — **Leo Petrov**: docs: Document multi-tenancy isolation rules with better error codes
