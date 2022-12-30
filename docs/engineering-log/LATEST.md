@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4399
-- when: 2022-12-30T16:40:12Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 4400
+- when: 2022-12-30T16:41:58Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Reduce N+1 on team member listing after incident review
-- checksum: 7c351e6dab5bc9793bef0c9b5bafa54de15bd5eb60ab985904333329d018fc0c
+- kind: test
+- message: Add unit tests for password hashing helpers
+- checksum: 9bcf6ac5b6bd67044b2986343dae38f10dcd93d6c31a303e5b0965a2fc340423
