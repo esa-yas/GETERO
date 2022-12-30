@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4397
-- when: 2022-12-30T16:15:56Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 4398
+- when: 2022-12-30T16:25:17Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Document multi-tenancy isolation rules with better error codes
-- checksum: a5edcc54431b7ea52770a4acb96e0a977a66fe021953ce3370b4d276d3f46bb9
+- kind: test
+- message: Add RBAC deny-path coverage in API gateway
+- checksum: bdc5420611a02c1b76945bf4d56a876ca855021b581710e459c575a9368befac
