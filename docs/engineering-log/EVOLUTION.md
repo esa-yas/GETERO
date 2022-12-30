@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4381 / 37897
+Progress: 4382 / 37897
 
-- `2022-12-28T22:17:06Z` — **Kai Nakamura**: feat: Add tenant context resolver from JWT claims
 - `2022-12-28T22:35:12Z` — **Kai Nakamura**: Rotate default JWT secrets in examples only behind feature flag
 - `2022-12-28T22:56:46Z` — **Noah Okonkwo**: security: Enforce helmet security headers on API for multi-tenant path
 - `2022-12-29T00:42:26Z` — **Kai Nakamura**: feat: Add JWT access token issuance in API gateway
@@ -44,3 +43,4 @@ Progress: 4381 / 37897
 - `2022-12-30T04:34:36Z` — **Ava Chen**: feat: Add OpenAPI swagger plugin registration behind feature flag
 - `2022-12-30T05:50:43Z` — **Theo Martin**: Refactor tenant middleware shared helper after incident review
 - `2022-12-30T07:09:01Z` — **Leo Petrov**: perf: Optimize organization membership lookup
+- `2022-12-30T08:49:53Z` — **Noah Okonkwo**: fix: Fix department soft-delete filtering

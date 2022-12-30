@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4381
-- when: 2022-12-30T07:09:01Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 4382
+- when: 2022-12-30T08:49:53Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Optimize organization membership lookup
-- checksum: dd86099c472cdb64e4e9ac7b8760c6e0127e29687c66f6be6115981e916fffba
+- kind: fix
+- message: fix: Fix department soft-delete filtering
+- checksum: 9809f541339b78d918701611f61b2220aae147446edab2851186f9c2697d6875
