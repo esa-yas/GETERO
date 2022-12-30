@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4384 / 37897
+Progress: 4385 / 37897
 
-- `2022-12-29T00:42:26Z` — **Kai Nakamura**: feat: Add JWT access token issuance in API gateway
 - `2022-12-29T06:14:11Z` — **Kai Nakamura**: refactor: Extract pagination utility for list endpoints (#5346)
 - `2022-12-29T06:57:35Z` — **Leo Petrov**: feat: Add activity tracking event emitter (#5347)
 - `2022-12-29T08:14:11Z` — **Noah Okonkwo**: fix: Fix unique email constraint across tenants
@@ -44,3 +43,4 @@ Progress: 4384 / 37897
 - `2022-12-30T08:49:53Z` — **Noah Okonkwo**: fix: Fix department soft-delete filtering
 - `2022-12-30T09:42:46Z` — **Marcus Webb**: Add auth login happy-path test (#5383)
 - `2022-12-30T10:41:49Z` — **Riley Brooks**: Refactor tenant middleware shared helper across packages
+- `2022-12-30T11:15:20Z` — **Theo Martin**: docs: Document multi-tenancy isolation rules
