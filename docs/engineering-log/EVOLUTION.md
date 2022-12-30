@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4389 / 37897
+Progress: 4390 / 37897
 
-- `2022-12-29T08:40:51Z` — **Ava Chen**: test: Add unit tests for password hashing helpers
 - `2022-12-29T08:43:16Z` — **Sofia Park**: fix: Fix invite token expiry timezone bug for multi-tenant path
 - `2022-12-29T08:50:52Z` — **Leo Petrov**: perf: Optimize organization membership lookup behind feature flag
 - `2022-12-29T09:02:07Z` — **Leo Petrov**: Refactor auth service into modular handlers
@@ -44,3 +43,4 @@ Progress: 4389 / 37897
 - `2022-12-30T11:55:18Z` — **Elena Rossi**: Fix missing index on audit_logs.created_at
 - `2022-12-30T12:00:35Z` — **Theo Martin**: Add organization create/list API behind feature flag
 - `2022-12-30T12:11:07Z` — **Marcus Webb**: feat: Add environment config validation with zod after incident review
+- `2022-12-30T13:07:11Z` — **Ava Chen**: fix: Fix missing index on audit_logs.created_at (#5390)
