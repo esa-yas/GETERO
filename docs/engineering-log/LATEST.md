@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4380
-- when: 2022-12-30T05:50:43Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 4381
+- when: 2022-12-30T07:09:01Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor tenant middleware shared helper after incident review
-- checksum: de338a5941823098dbbe6a233fd3bf265fdbca9572fb2900a52fcee653c3725d
+- kind: perf
+- message: perf: Optimize organization membership lookup
+- checksum: dd86099c472cdb64e4e9ac7b8760c6e0127e29687c66f6be6115981e916fffba
