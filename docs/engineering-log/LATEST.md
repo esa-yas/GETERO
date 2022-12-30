@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4388
-- when: 2022-12-30T12:00:35Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 4389
+- when: 2022-12-30T12:11:07Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
 - kind: feat
-- message: Add organization create/list API behind feature flag
-- checksum: 470ce9323fae8107e5ca04a37e580b37920f7d105a14fef716da915646b45ca4
+- message: feat: Add environment config validation with zod after incident review
+- checksum: 11614e53435cd061a665b3150a6286fda3b4cba46e8cb75eedcb01ad51cc005f
