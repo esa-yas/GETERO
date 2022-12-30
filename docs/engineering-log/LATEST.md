@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4408
-- when: 2022-12-30T19:57:19Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 4409
+- when: 2022-12-30T22:04:13Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Adjust CI cache keys for node modules (#5408)
-- checksum: 794e8543f8cfe1de0cd4a6f8c4831c7abbafbd9b309002ad5387da00171111f4
+- kind: refactor
+- message: refactor: Refactor tenant middleware shared helper
+- checksum: f9aa0676c325bd9fe6a209a7b25c08af9be083b37a61701fadef5fdc47ffa725
