@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4423
-- when: 2022-12-31T18:44:08Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 4424
+- when: 2022-12-31T22:00:24Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: feat
-- message: Add department model and CRUD routes
-- checksum: ceb8b7130fa929c920f6d3c3363b60782b4378728cb075703e51b8a8316abb27
+- kind: test
+- message: Add unit tests for password hashing helpers across packages
+- checksum: 71c3e1eab1f090c42ebafb09a72ab51964fcd100c656646bf8d134b2b4bfc59d
