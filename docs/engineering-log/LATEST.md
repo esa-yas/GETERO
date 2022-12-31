@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4411
-- when: 2022-12-30T22:19:51Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 4412
+- when: 2022-12-31T04:09:53Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: test
-- message: Add unit tests for password hashing helpers for multi-tenant path
-- checksum: 1e5791a13414db23cc04449fe1f0823167ef971a43b29d81092e71000b726d21
+- kind: feat
+- message: feat: Add JWT access token issuance
+- checksum: a08e29d7ebd7395e511661401b83759372d18fea7694bfa4d22acc08d778e599
