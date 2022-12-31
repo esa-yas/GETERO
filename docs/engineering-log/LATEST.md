@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4419
-- when: 2022-12-31T16:35:59Z
+- commit_index: 4420
+- when: 2022-12-31T16:52:01Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: docs
-- message: Document multi-tenancy isolation rules
-- checksum: bb35a4f9b54e65ca9fd552a9549e8293d6f7f1de4f5ca7432759a7b1e73f1aa1
+- kind: feat
+- message: feat: Add user authentication registration endpoint (#5420)
+- checksum: 3ccb7731cb93036d2ef0fe888d6b089f11e2b0b6c05feea32e474173e295a7fd
