@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4415
-- when: 2022-12-31T08:58:34Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 4416
+- when: 2022-12-31T10:33:35Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add Next.js app shell and routing
-- checksum: c6dfedf5e76d956b783ac954abe61cfaf3b8cdff1935784944fd567f222b3cb0
+- message: Add environment config validation with zod behind feature flag
+- checksum: f09ca80962dbda386c4f292cc0b2724918517495fa940d6f64f8e7855b45b22c
