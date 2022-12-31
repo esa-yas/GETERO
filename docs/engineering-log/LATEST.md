@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4418
-- when: 2022-12-31T14:38:28Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 4419
+- when: 2022-12-31T16:35:59Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: security
-- message: Rotate default JWT secrets in examples only in API gateway
-- checksum: d4be1920ea352807909eb3b4b7a46a23b5e06d1eb17d04d379dd4caa70bc4c0e
+- kind: docs
+- message: Document multi-tenancy isolation rules
+- checksum: bb35a4f9b54e65ca9fd552a9549e8293d6f7f1de4f5ca7432759a7b1e73f1aa1
