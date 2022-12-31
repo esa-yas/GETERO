@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4413
-- when: 2022-12-31T06:41:40Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 4414
+- when: 2022-12-31T07:21:30Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: refactor
-- message: Restructure packages shared types layout
-- checksum: 25d8734f37d88d571bcc7f1f9c09212875f5d9b653c8af40a6bebde6b08f092e
+- kind: test
+- message: test: Add integration test for health endpoints for multi-tenant path
+- checksum: 8d5241e7c6d8f878b29c95acab794016bad648c7e6cfbb05b25f5efe437f5e77
