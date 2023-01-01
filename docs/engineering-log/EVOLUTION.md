@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4435 / 37897
+Progress: 4436 / 37897
 
-- `2022-12-30T15:15:29Z` — **Diego Alvarez**: fix: Fix department soft-delete filtering
 - `2022-12-30T16:15:56Z` — **Leo Petrov**: docs: Document multi-tenancy isolation rules with better error codes
 - `2022-12-30T16:25:17Z` — **Hannah Lind**: Add RBAC deny-path coverage in API gateway
 - `2022-12-30T16:40:12Z` — **Leo Petrov**: perf: Reduce N+1 on team member listing after incident review
@@ -44,3 +43,4 @@ Progress: 4435 / 37897
 - `2023-01-01T11:38:57Z` — **Noah Okonkwo**: chore: Adjust CI cache keys for node modules (#5433)
 - `2023-01-01T13:52:37Z` — **Grace Osei**: perf: Cache permission sets in request context
 - `2023-01-01T14:35:26Z` — **Hannah Lind**: Add login page and auth form validation
+- `2023-01-01T18:33:45Z` — **Sofia Park**: docs: Document multi-tenancy isolation rules

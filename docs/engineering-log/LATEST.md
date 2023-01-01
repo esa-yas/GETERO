@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4435
-- when: 2023-01-01T14:35:26Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 4436
+- when: 2023-01-01T18:33:45Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: feat
-- message: Add login page and auth form validation
-- checksum: c80e80e4df5ead1f0a511593e3bf01d1a0f617d2b5877fde9ed9b9e24350bc76
+- kind: docs
+- message: docs: Document multi-tenancy isolation rules
+- checksum: 092d5240a8f5ba8db786e976d64879dd83b985ed87133208f8f223fec9ada1f4
