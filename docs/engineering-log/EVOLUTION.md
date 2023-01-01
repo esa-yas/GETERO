@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4425 / 37897
+Progress: 4426 / 37897
 
-- `2022-12-30T11:40:29Z` — **Theo Martin**: Optimize organization membership lookup with better error codes
 - `2022-12-30T11:55:18Z` — **Elena Rossi**: Fix missing index on audit_logs.created_at
 - `2022-12-30T12:00:35Z` — **Theo Martin**: Add organization create/list API behind feature flag
 - `2022-12-30T12:11:07Z` — **Marcus Webb**: feat: Add environment config validation with zod after incident review
@@ -44,3 +43,4 @@ Progress: 4425 / 37897
 - `2022-12-31T18:44:08Z` — **Leo Petrov**: Add department model and CRUD routes
 - `2022-12-31T22:00:24Z` — **Marcus Webb**: Add unit tests for password hashing helpers across packages
 - `2023-01-01T00:58:08Z` — **Elena Rossi**: security: Harden password policy validation after incident review
+- `2023-01-01T02:50:22Z` — **Elena Rossi**: Reduce N+1 on team member listing
