@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4434
-- when: 2023-01-01T13:52:37Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 4435
+- when: 2023-01-01T14:35:26Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Cache permission sets in request context
-- checksum: 359ceaa6847b7737946dddb576e246c1c8a54ad9ce1834418fa3e69646ea031b
+- kind: feat
+- message: Add login page and auth form validation
+- checksum: c80e80e4df5ead1f0a511593e3bf01d1a0f617d2b5877fde9ed9b9e24350bc76
