@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4429
-- when: 2023-01-01T07:08:55Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 4430
+- when: 2023-01-01T07:47:05Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: test
-- message: Add organization isolation query tests after incident review
-- checksum: 87c5f4f0de9bad4c6a40c0921cd1f074dd5b84ea352a8939898d9230e054b927
+- kind: feat
+- message: feat: Add RBAC middleware for protected routes for multi-tenant path
+- checksum: 5800810e5a4e7fa66cf2996706a7b878674a68d1fac5d7bf566e0db1f6d744cd
