@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4424
-- when: 2022-12-31T22:00:24Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 4425
+- when: 2023-01-01T00:58:08Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: test
-- message: Add unit tests for password hashing helpers across packages
-- checksum: 71c3e1eab1f090c42ebafb09a72ab51964fcd100c656646bf8d134b2b4bfc59d
+- kind: security
+- message: security: Harden password policy validation after incident review
+- checksum: 90353cfee10393970e87bff4f68d4b3191193dd318ef9a02af126fe7b3c419d7
