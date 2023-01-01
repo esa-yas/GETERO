@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4431
-- when: 2023-01-01T09:21:25Z
+- commit_index: 4432
+- when: 2023-01-01T10:06:42Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add organization create/list API behind feature flag
-- checksum: caf3afa89dfd2d51f2096cd9f9885d637e00b1f6d872684ca0b7dac8d21d6663
+- message: Add team membership association table
+- checksum: a98030e6bac7f517a1bc6e8134885fcaa10d24efaff0031e3056381a167c15e2
