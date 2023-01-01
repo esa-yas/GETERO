@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4437
-- when: 2023-01-01T19:27:54Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 4438
+- when: 2023-01-01T20:01:04Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: refactor
-- message: Extract pagination utility for list endpoints in API gateway
-- checksum: e0cda7be19abdb9bfbd5112fe64299b0e8e775351f5beba5a0a6952507788f06
+- kind: docs
+- message: Document multi-tenancy isolation rules (#5438)
+- checksum: 2ad96a5d98cfdbd01b9d36ca54fefdd281a664edfcef7159f8c0db80e660dd00

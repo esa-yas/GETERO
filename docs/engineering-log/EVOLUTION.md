@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4437 / 37897
+Progress: 4438 / 37897
 
-- `2022-12-30T16:25:17Z` — **Hannah Lind**: Add RBAC deny-path coverage in API gateway
 - `2022-12-30T16:40:12Z` — **Leo Petrov**: perf: Reduce N+1 on team member listing after incident review
 - `2022-12-30T16:41:58Z` — **Kai Nakamura**: Add unit tests for password hashing helpers
 - `2022-12-30T16:48:13Z` — **Amira Hassan**: test: Add unit tests for password hashing helpers
@@ -44,3 +43,4 @@ Progress: 4437 / 37897
 - `2023-01-01T14:35:26Z` — **Hannah Lind**: Add login page and auth form validation
 - `2023-01-01T18:33:45Z` — **Sofia Park**: docs: Document multi-tenancy isolation rules
 - `2023-01-01T19:27:54Z` — **Elena Rossi**: Extract pagination utility for list endpoints in API gateway
+- `2023-01-01T20:01:04Z` — **Riley Brooks**: Document multi-tenancy isolation rules (#5438)
