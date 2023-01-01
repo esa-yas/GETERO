@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4433
-- when: 2023-01-01T11:38:57Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 4434
+- when: 2023-01-01T13:52:37Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Adjust CI cache keys for node modules (#5433)
-- checksum: c8815183b141c95fabb85c6eb73c18f95b0d7f92701494dfada5728e78b1002c
+- kind: perf
+- message: perf: Cache permission sets in request context
+- checksum: 359ceaa6847b7737946dddb576e246c1c8a54ad9ce1834418fa3e69646ea031b
