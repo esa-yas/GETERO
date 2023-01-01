@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4432
-- when: 2023-01-01T10:06:42Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 4433
+- when: 2023-01-01T11:38:57Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: feat
-- message: Add team membership association table
-- checksum: a98030e6bac7f517a1bc6e8134885fcaa10d24efaff0031e3056381a167c15e2
+- kind: chore
+- message: chore: Adjust CI cache keys for node modules (#5433)
+- checksum: c8815183b141c95fabb85c6eb73c18f95b0d7f92701494dfada5728e78b1002c
