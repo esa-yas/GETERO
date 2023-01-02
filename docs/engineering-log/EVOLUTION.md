@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4460 / 37897
+Progress: 4461 / 37897
 
-- `2022-12-31T17:12:38Z` — **Diego Alvarez**: test: Add organization isolation query tests
 - `2022-12-31T18:39:16Z` — **Riley Brooks**: feat: Add monorepo workspace bootstrap (#5422)
 - `2022-12-31T18:44:08Z` — **Leo Petrov**: Add department model and CRUD routes
 - `2022-12-31T22:00:24Z` — **Marcus Webb**: Add unit tests for password hashing helpers across packages
@@ -44,3 +43,4 @@ Progress: 4460 / 37897
 - `2023-01-02T15:27:57Z` — **Hannah Lind**: Simplify organization repository queries behind feature flag
 - `2023-01-02T16:02:22Z` — **Leo Petrov**: chore: Adjust CI cache keys for node modules
 - `2023-01-02T17:11:36Z` — **Leo Petrov**: refactor: Refactor error response envelope format
+- `2023-01-02T19:40:03Z` — **Kai Nakamura**: chore: Sync .env.example with new auth vars with better error codes

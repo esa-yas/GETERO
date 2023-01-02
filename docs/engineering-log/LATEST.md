@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4460
-- when: 2023-01-02T17:11:36Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 4461
+- when: 2023-01-02T19:40:03Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor error response envelope format
-- checksum: 5ea679281b43493489739ea205a7a41d863ff0d461f7cb66a6894255f6b9434b
+- kind: chore
+- message: chore: Sync .env.example with new auth vars with better error codes
+- checksum: 92dfe83cd10ba992c59e08dba896f08f7db5f2b5ca750abfdb8cf5ab186ec014
