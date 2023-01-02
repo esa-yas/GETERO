@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4443
-- when: 2023-01-02T03:53:01Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 4444
+- when: 2023-01-02T05:35:54Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: docs
-- message: Clarify local development bootstrap steps for multi-tenant path
-- checksum: 6ecf2a2bc7bb5fde1908996f7811480a52de11f41e5dced0971418422f29da2c
+- kind: feat
+- message: feat: Add user authentication registration endpoint
+- checksum: b24ae76d2d7d9cfcd9a84c802ab082ac15c9355db08d41dc5762cd3993479277
