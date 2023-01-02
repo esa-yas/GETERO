@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4464
-- when: 2023-01-02T20:21:53Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 4465
+- when: 2023-01-02T20:58:37Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: refactor
-- message: Restructure packages shared types layout
-- checksum: 86b74ea4e2945dd58e3cc3cd94b8a9b323cece8315e297d1e9400982cf687b50
+- kind: docs
+- message: Update contributing guidelines for API modules (#5465)
+- checksum: fc9f8e2004ea480029a0c396161b668f1d903f927f3302022c69e736c5e8bfbd
