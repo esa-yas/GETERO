@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4442 / 37897
+Progress: 4443 / 37897
 
-- `2022-12-30T18:43:24Z` — **Theo Martin**: Add tenant context resolver from JWT claims
 - `2022-12-30T18:59:54Z` — **Theo Martin**: Add PostgreSQL docker compose service with better error codes
 - `2022-12-30T19:37:01Z` — **Leo Petrov**: Clarify local development bootstrap steps
 - `2022-12-30T19:54:55Z` — **Amira Hassan**: feat: Add user authentication registration endpoint for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 4442 / 37897
 - `2023-01-02T01:15:30Z` — **Jonah Blake**: security: Sanitize error messages in production mode with better error codes
 - `2023-01-02T01:56:52Z` — **Noah Okonkwo**: test: Add auth login happy-path test across packages
 - `2023-01-02T03:37:38Z` — **Noah Okonkwo**: perf: Reduce N+1 on team member listing in API gateway
+- `2023-01-02T03:53:01Z` — **Amira Hassan**: Clarify local development bootstrap steps for multi-tenant path

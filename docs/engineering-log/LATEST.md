@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4442
-- when: 2023-01-02T03:37:38Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 4443
+- when: 2023-01-02T03:53:01Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Reduce N+1 on team member listing in API gateway
-- checksum: c153aa59dfd480ffef88ae53cf3e6f213a6f5237715ff7cac7cdf58c51f2594e
+- kind: docs
+- message: Clarify local development bootstrap steps for multi-tenant path
+- checksum: 6ecf2a2bc7bb5fde1908996f7811480a52de11f41e5dced0971418422f29da2c
