@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4454
-- when: 2023-01-02T11:47:09Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 4455
+- when: 2023-01-02T11:57:25Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add organization create/list API behind feature flag
-- checksum: a7eba2de76342dbf7acac19a7799986e347e887dbed02e3560d6ef12fdd3034d
+- kind: refactor
+- message: Refactor auth service into modular handlers after incident review
+- checksum: 0df1ed6b1ba2aabb8572f26746441aed1b77bb962121d20caf818e72d744ad8c
