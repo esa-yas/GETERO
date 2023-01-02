@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4441 / 37897
+Progress: 4442 / 37897
 
-- `2022-12-30T17:52:23Z` — **Marcus Webb**: test: Add organization isolation query tests
 - `2022-12-30T18:43:24Z` — **Theo Martin**: Add tenant context resolver from JWT claims
 - `2022-12-30T18:59:54Z` — **Theo Martin**: Add PostgreSQL docker compose service with better error codes
 - `2022-12-30T19:37:01Z` — **Leo Petrov**: Clarify local development bootstrap steps
@@ -44,3 +43,4 @@ Progress: 4441 / 37897
 - `2023-01-02T00:52:38Z` — **Grace Osei**: Add prettier and editorconfig defaults
 - `2023-01-02T01:15:30Z` — **Jonah Blake**: security: Sanitize error messages in production mode with better error codes
 - `2023-01-02T01:56:52Z` — **Noah Okonkwo**: test: Add auth login happy-path test across packages
+- `2023-01-02T03:37:38Z` — **Noah Okonkwo**: perf: Reduce N+1 on team member listing in API gateway
