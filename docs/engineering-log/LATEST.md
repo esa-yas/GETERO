@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4458
-- when: 2023-01-02T15:27:57Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 4459
+- when: 2023-01-02T16:02:22Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: refactor
-- message: Simplify organization repository queries behind feature flag
-- checksum: 3d52741e87c5368a4a14822489291781e16da25c07011b9df7ca329bcd96c47c
+- kind: chore
+- message: chore: Adjust CI cache keys for node modules
+- checksum: 92ff77fab8ce359564165244b4eed4255c1ff149eef473b81fbe175fefa52eb4
