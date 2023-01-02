@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4457
-- when: 2023-01-02T13:06:32Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 4458
+- when: 2023-01-02T15:27:57Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Cache permission sets in request context after incident review
-- checksum: 45bc01a63d247568302b9c305ca974930a796ba3bbecaff4d8481d1ff1661875
+- kind: refactor
+- message: Simplify organization repository queries behind feature flag
+- checksum: 3d52741e87c5368a4a14822489291781e16da25c07011b9df7ca329bcd96c47c
