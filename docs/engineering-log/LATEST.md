@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4449
-- when: 2023-01-02T09:49:47Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 4450
+- when: 2023-01-02T10:32:31Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: feat
-- message: Add RBAC middleware for protected routes for multi-tenant path
-- checksum: 55b1d2237fe227786f11a710880507159594381d85f71f4241f2876b95c537f3
+- kind: test
+- message: Add integration test for health endpoints
+- checksum: 28a714e5069111c641752b513c5a6ef046221bde2ea6f5def83046536aafdd30
