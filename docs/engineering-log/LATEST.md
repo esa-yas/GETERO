@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4453
-- when: 2023-01-02T11:28:09Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 4454
+- when: 2023-01-02T11:47:09Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
 - kind: feat
-- message: Add structured logging with request ids
-- checksum: b2efb39ea3da426500b3ca5f499464ea78a9b5c958a2f5ba4d7ca2952691eb04
+- message: feat: Add organization create/list API behind feature flag
+- checksum: a7eba2de76342dbf7acac19a7799986e347e887dbed02e3560d6ef12fdd3034d
