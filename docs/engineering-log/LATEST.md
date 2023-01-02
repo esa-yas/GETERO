@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4448
-- when: 2023-01-02T09:37:49Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 4449
+- when: 2023-01-02T09:49:47Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix CORS credentials for local web origin in API gateway
-- checksum: 1627198b5a907ba620d9ca09e2714036ae1769fca2acbf8510c8d88768b3fc60
+- kind: feat
+- message: Add RBAC middleware for protected routes for multi-tenant path
+- checksum: 55b1d2237fe227786f11a710880507159594381d85f71f4241f2876b95c537f3
