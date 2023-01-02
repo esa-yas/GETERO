@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4445
-- when: 2023-01-02T06:53:21Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 4446
+- when: 2023-01-02T07:32:13Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix missing index on audit_logs.created_at (#5445)
-- checksum: 0670e4b7b450dca842ce0f870cd5c9f0f3ecbfc356be0012a4f5461f3dfe4452
+- kind: perf
+- message: perf: Optimize organization membership lookup
+- checksum: ccfae649da1cd32f98adc11f22e7c4d3e0d16a14b3e532081f064a299f6911d9
