@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4463 / 37897
+Progress: 4464 / 37897
 
-- `2022-12-31T22:00:24Z` — **Marcus Webb**: Add unit tests for password hashing helpers across packages
 - `2023-01-01T00:58:08Z` — **Elena Rossi**: security: Harden password policy validation after incident review
 - `2023-01-01T02:50:22Z` — **Elena Rossi**: Reduce N+1 on team member listing
 - `2023-01-01T04:32:27Z` — **Marcus Webb**: Refactor auth service into modular handlers
@@ -44,3 +43,4 @@ Progress: 4463 / 37897
 - `2023-01-02T19:40:03Z` — **Kai Nakamura**: chore: Sync .env.example with new auth vars with better error codes
 - `2023-01-02T19:45:31Z` — **Riley Brooks**: chore: Pin pnpm workspace package versions after incident review
 - `2023-01-02T20:01:11Z` — **Priya Nair**: feat: Add structured logging with request ids behind feature flag
+- `2023-01-02T20:21:53Z` — **Grace Osei**: Restructure packages shared types layout
