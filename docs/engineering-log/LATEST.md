@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4490
-- when: 2023-01-03T22:14:18Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 4491
+- when: 2023-01-03T23:51:47Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add organization isolation query tests after incident review
-- checksum: ef8564679fd3a8b7d65073c85958cfe89cad8b62cf1c25990c66c5087279e607
+- kind: chore
+- message: Sync .env.example with new auth vars (#5491)
+- checksum: afb11460a5f64f38c06dedbfd68ba78e8ddfe4fee36968b5289635a4faefce65
