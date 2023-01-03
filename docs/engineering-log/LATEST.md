@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4479
-- when: 2023-01-03T13:19:38Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 4480
+- when: 2023-01-03T14:13:31Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: docs
-- message: Update contributing guidelines for API modules after incident review
-- checksum: 5ad8dd20c34e4064adc8c12476b9e19f40661cae8fc7e622902787844b62b148
+- kind: security
+- message: Harden password policy validation
+- checksum: fcda0531a84a9d49b36ca79de2d36b0d12578aa192b264c73812be86a7b55c5d
