@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4477
-- when: 2023-01-03T11:06:24Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 4478
+- when: 2023-01-03T11:43:52Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: docs
-- message: Document architecture decision for monorepo
-- checksum: b919ffd43c4ab2248a5189c07d6ffc5261d6ef782002bcfcf6560eebb1782c70
+- kind: test
+- message: Add organization isolation query tests in API gateway
+- checksum: 1a4ff6be6b8cf99d830d868054e3a49a17f203dfe9fd702918692d78d5597e72

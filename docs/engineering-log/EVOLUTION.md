@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4477 / 37897
+Progress: 4478 / 37897
 
-- `2023-01-01T20:01:04Z` — **Riley Brooks**: Document multi-tenancy isolation rules (#5438)
 - `2023-01-02T00:52:38Z` — **Grace Osei**: Add prettier and editorconfig defaults
 - `2023-01-02T01:15:30Z` — **Jonah Blake**: security: Sanitize error messages in production mode with better error codes
 - `2023-01-02T01:56:52Z` — **Noah Okonkwo**: test: Add auth login happy-path test across packages
@@ -44,3 +43,4 @@ Progress: 4477 / 37897
 - `2023-01-03T10:41:48Z` — **Diego Alvarez**: Add Next.js app shell and routing (#5475)
 - `2023-01-03T10:49:03Z` — **Sofia Park**: test: Add organization isolation query tests across packages
 - `2023-01-03T11:06:24Z` — **Ava Chen**: Document architecture decision for monorepo
+- `2023-01-03T11:43:52Z` — **Theo Martin**: Add organization isolation query tests in API gateway
