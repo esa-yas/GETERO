@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4472
-- when: 2023-01-03T08:27:50Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 4473
+- when: 2023-01-03T09:16:10Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: feat
-- message: Add login page and auth form validation
-- checksum: 1432b383fca581fd9e25f54c7d19ce36716da94173d18ffba714c21acedc1ba1
+- kind: chore
+- message: Add prettier and editorconfig defaults in API gateway
+- checksum: 4a493599b977a29cbfe0dd9f20e73128ca5721c91836048402c3b0f6dd4268ba
