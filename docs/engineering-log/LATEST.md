@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4468
-- when: 2023-01-03T02:59:14Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 4469
+- when: 2023-01-03T06:14:12Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Extract pagination utility for list endpoints in API gateway
-- checksum: 1b83e7f447bf68d7ddbcb89f108d8ee598083cc2f60ce459ba5cfc36bb4f4afc
+- kind: security
+- message: security: Sanitize error messages in production mode
+- checksum: 312500c65583470610ee68e4e6179c4d3bb0a7e50d284e202513bf9a07e44365
