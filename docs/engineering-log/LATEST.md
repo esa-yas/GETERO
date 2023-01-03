@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4485
-- when: 2023-01-03T19:40:36Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 4486
+- when: 2023-01-03T20:11:28Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor tenant middleware shared helper in API gateway
-- checksum: a5ed7d4dffe2a43adc7b4fdd5a5c0c0e9b0bae45e204592c6b45492e234e7008
+- kind: chore
+- message: Sync .env.example with new auth vars with better error codes
+- checksum: 450f2428e885cc9e0bdc80373060b7898774026667b02a7450769547b11d015b
