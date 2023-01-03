@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4486
-- when: 2023-01-03T20:11:28Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 4487
+- when: 2023-01-03T20:13:31Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: chore
-- message: Sync .env.example with new auth vars with better error codes
-- checksum: 450f2428e885cc9e0bdc80373060b7898774026667b02a7450769547b11d015b
+- kind: test
+- message: test: Add auth login happy-path test behind feature flag
+- checksum: b104b006ec50f750a5c257956f8cfcdf0078dc2ebc13cb4daabef0e527bc82d1
