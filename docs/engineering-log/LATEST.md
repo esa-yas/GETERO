@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4482
-- when: 2023-01-03T17:32:31Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 4483
+- when: 2023-01-03T18:39:06Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Document multi-tenancy isolation rules (#5482)
-- checksum: 275d6a697e78b66b1ba7fb4ecdb46dccd58651bd3159bb9b68268ae653e26645
+- kind: refactor
+- message: refactor: Simplify organization repository queries
+- checksum: b0fbcdb02ebffd9e61aedeb007c661d83c3f50500945d86427e4fce9809b132a
