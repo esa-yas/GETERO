@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4489
-- when: 2023-01-03T20:34:44Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 4490
+- when: 2023-01-03T22:14:18Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
 - kind: test
-- message: Add auth login happy-path test after incident review
-- checksum: 6b2b632fdf67b160b25d7f2c4286118d04723bdec3c1365588bd29388deb8bf6
+- message: test: Add organization isolation query tests after incident review
+- checksum: ef8564679fd3a8b7d65073c85958cfe89cad8b62cf1c25990c66c5087279e607
