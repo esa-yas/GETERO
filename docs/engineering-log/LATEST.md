@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4473
-- when: 2023-01-03T09:16:10Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 4474
+- when: 2023-01-03T09:24:29Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: chore
-- message: Add prettier and editorconfig defaults in API gateway
-- checksum: 4a493599b977a29cbfe0dd9f20e73128ca5721c91836048402c3b0f6dd4268ba
+- kind: fix
+- message: Fix CORS credentials for local web origin
+- checksum: b36e4a84fa80572d98aef5367e749e5da6c0d4684e6bfaf75bbead8cf863fbe0
