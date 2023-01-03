@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4474
-- when: 2023-01-03T09:24:29Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 4475
+- when: 2023-01-03T10:41:48Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix CORS credentials for local web origin
-- checksum: b36e4a84fa80572d98aef5367e749e5da6c0d4684e6bfaf75bbead8cf863fbe0
+- kind: feat
+- message: Add Next.js app shell and routing (#5475)
+- checksum: e28e6ff14a401409ca8a89f86d9739ac32a5f74da64febc367650588cabee33f
