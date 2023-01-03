@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4476
-- when: 2023-01-03T10:49:03Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 4477
+- when: 2023-01-03T11:06:24Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add organization isolation query tests across packages
-- checksum: a0bd65d3867808094b03564d31ed4067c92bc6b7c0fecc31ec17515548bfeb36
+- kind: docs
+- message: Document architecture decision for monorepo
+- checksum: b919ffd43c4ab2248a5189c07d6ffc5261d6ef782002bcfcf6560eebb1782c70
