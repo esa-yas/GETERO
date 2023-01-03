@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4469
-- when: 2023-01-03T06:14:12Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 4470
+- when: 2023-01-03T08:02:51Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: security
-- message: security: Sanitize error messages in production mode
-- checksum: 312500c65583470610ee68e4e6179c4d3bb0a7e50d284e202513bf9a07e44365
+- kind: docs
+- message: Update contributing guidelines for API modules
+- checksum: 5b37a6cd362b79b8f72085bfc75057f9e76c4dce9492643de9c21ae1c4c89de0
