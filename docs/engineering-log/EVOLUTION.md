@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4481 / 37897
+Progress: 4482 / 37897
 
-- `2023-01-02T03:37:38Z` — **Noah Okonkwo**: perf: Reduce N+1 on team member listing in API gateway
 - `2023-01-02T03:53:01Z` — **Amira Hassan**: Clarify local development bootstrap steps for multi-tenant path
 - `2023-01-02T05:35:54Z` — **Marcus Webb**: feat: Add user authentication registration endpoint
 - `2023-01-02T06:53:21Z` — **Sofia Park**: fix: Fix missing index on audit_logs.created_at (#5445)
@@ -44,3 +43,4 @@ Progress: 4481 / 37897
 - `2023-01-03T13:19:38Z` — **Theo Martin**: Update contributing guidelines for API modules after incident review
 - `2023-01-03T14:13:31Z` — **Riley Brooks**: Harden password policy validation
 - `2023-01-03T16:40:38Z` — **Amira Hassan**: Fix password hash comparison timing leak path after incident review
+- `2023-01-03T17:32:31Z` — **Sofia Park**: docs: Document multi-tenancy isolation rules (#5482)
