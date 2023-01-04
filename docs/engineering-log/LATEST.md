@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4517
-- when: 2023-01-04T20:33:42Z
+- commit_index: 4518
+- when: 2023-01-04T22:45:14Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Add ADR for JWT session strategy
-- checksum: 51990831fdc901faac38f16ce97c74b5c943b2257364cc97e51b2ed682c96172
+- kind: refactor
+- message: refactor: Extract pagination utility for list endpoints
+- checksum: 17be91693485478ed65e2446e7384e57b4b0824f9139f8c0c101143dcb0ac473
