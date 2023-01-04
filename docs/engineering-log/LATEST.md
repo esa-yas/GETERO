@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4506
-- when: 2023-01-04T17:02:24Z
+- commit_index: 4507
+- when: 2023-01-04T17:03:36Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: feat
-- message: Add refresh token rotation scaffold
-- checksum: d70d870889d0fdd58452e8ade319cf4caf7edd374a4120b7ec77485771c998d9
+- kind: fix
+- message: fix: Fix unique email constraint across tenants with better error codes
+- checksum: ee87a34f62035a81fc33fb52b4e8753f0eacbe2e613ace2f2efcfe9af167b2ce

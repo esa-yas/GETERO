@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4506 / 37897
+Progress: 4507 / 37897
 
-- `2023-01-03T01:42:28Z` — **Jonah Blake**: feat: Add activity tracking event emitter for multi-tenant path
 - `2023-01-03T02:59:14Z` — **Kai Nakamura**: refactor: Extract pagination utility for list endpoints in API gateway
 - `2023-01-03T06:14:12Z` — **Riley Brooks**: security: Sanitize error messages in production mode
 - `2023-01-03T08:02:51Z` — **Jonah Blake**: Update contributing guidelines for API modules
@@ -44,3 +43,4 @@ Progress: 4506 / 37897
 - `2023-01-04T15:53:39Z` — **Elena Rossi**: Add organization isolation query tests behind feature flag
 - `2023-01-04T16:22:51Z` — **Ava Chen**: feat: Add department model and CRUD routes (#5505)
 - `2023-01-04T17:02:24Z` — **Leo Petrov**: Add refresh token rotation scaffold
+- `2023-01-04T17:03:36Z` — **Leo Petrov**: fix: Fix unique email constraint across tenants with better error codes
