@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4515
-- when: 2023-01-04T19:51:42Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 4516
+- when: 2023-01-04T20:15:50Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
 - kind: test
-- message: test: Add organization isolation query tests after incident review
-- checksum: 8e0779fe02565b9a97c33396c9963c6fbd18691444a21ccd6e80b8e89d8f9048
+- message: test: Add organization isolation query tests with better error codes
+- checksum: 30f9e601685c3b8b2bfaf68cdd556600f807d9043400ecb1a2d4a8cfe55d6920
