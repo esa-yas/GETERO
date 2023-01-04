@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4500 / 37897
+Progress: 4501 / 37897
 
-- `2023-01-02T19:40:03Z` — **Kai Nakamura**: chore: Sync .env.example with new auth vars with better error codes
 - `2023-01-02T19:45:31Z` — **Riley Brooks**: chore: Pin pnpm workspace package versions after incident review
 - `2023-01-02T20:01:11Z` — **Priya Nair**: feat: Add structured logging with request ids behind feature flag
 - `2023-01-02T20:21:53Z` — **Grace Osei**: Restructure packages shared types layout
@@ -44,3 +43,4 @@ Progress: 4500 / 37897
 - `2023-01-04T12:10:20Z` — **Sofia Park**: Add refresh token rotation scaffold
 - `2023-01-04T12:20:37Z` — **Grace Osei**: security: Enforce helmet security headers on API behind feature flag
 - `2023-01-04T12:37:23Z` — **Grace Osei**: feat: Add role and permission seed data
+- `2023-01-04T12:52:37Z` — **Amira Hassan**: Document multi-tenancy isolation rules (#5501)
