@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4512
-- when: 2023-01-04T19:10:29Z
+- commit_index: 4513
+- when: 2023-01-04T19:12:35Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor auth service into modular handlers
-- checksum: e2325ba0089ca9e31a22e8f2725ccfd2169a2d1caac9f8f2a6e6b3bcb6875f22
+- kind: fix
+- message: Fix JWT expiry skew between api nodes in API gateway
+- checksum: a82c7d6ab1b0d98f8992337e45c6cbb3872b382e5b8a2902366ad9ebe26d9cc4
