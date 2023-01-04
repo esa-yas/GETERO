@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4497 / 37897
+Progress: 4498 / 37897
 
-- `2023-01-02T15:27:57Z` — **Hannah Lind**: Simplify organization repository queries behind feature flag
 - `2023-01-02T16:02:22Z` — **Leo Petrov**: chore: Adjust CI cache keys for node modules
 - `2023-01-02T17:11:36Z` — **Leo Petrov**: refactor: Refactor error response envelope format
 - `2023-01-02T19:40:03Z` — **Kai Nakamura**: chore: Sync .env.example with new auth vars with better error codes
@@ -44,3 +43,4 @@ Progress: 4497 / 37897
 - `2023-01-04T06:58:46Z` — **Theo Martin**: fix: Fix JWT expiry skew between api nodes across packages
 - `2023-01-04T08:09:33Z` — **Jonah Blake**: Add auth login happy-path test
 - `2023-01-04T09:53:43Z` — **Riley Brooks**: Add RBAC deny-path coverage behind feature flag
+- `2023-01-04T12:10:20Z` — **Sofia Park**: Add refresh token rotation scaffold
