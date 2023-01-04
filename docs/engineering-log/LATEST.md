@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4508
-- when: 2023-01-04T17:08:56Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 4509
+- when: 2023-01-04T17:47:14Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add integration test for health endpoints (#5508)
-- checksum: e060eb4354e4c94332ba1532362be0f5ffc6c66314db3a0456d25218c1b913b8
+- kind: security
+- message: security: Enforce helmet security headers on API after incident review
+- checksum: 0ddc033f5783e8176163bd5625ffa9be294fab752364cead3ff40881d8d0255f
