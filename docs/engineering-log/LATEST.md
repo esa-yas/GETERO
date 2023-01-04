@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4510
-- when: 2023-01-04T17:48:36Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 4511
+- when: 2023-01-04T18:11:53Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add unit tests for password hashing helpers
-- checksum: 040b88648b63e7280613042cc283d08fc90b383ad2992f6fa39289d9083d7992
+- kind: feat
+- message: Add health check endpoints for API with better error codes
+- checksum: 4667aa09be612d869fc6cd1a650d1ab40d48a0013d4e2e8eb8d0bafeb5efc32c
