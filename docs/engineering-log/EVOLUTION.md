@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4532 / 37897
+Progress: 4533 / 37897
 
-- `2023-01-04T03:11:59Z` — **Hannah Lind**: Add user authentication registration endpoint
 - `2023-01-04T05:58:35Z` — **Theo Martin**: feat: Add environment config validation with zod after incident review
 - `2023-01-04T06:58:46Z` — **Theo Martin**: fix: Fix JWT expiry skew between api nodes across packages
 - `2023-01-04T08:09:33Z` — **Jonah Blake**: Add auth login happy-path test
@@ -44,3 +43,4 @@ Progress: 4532 / 37897
 - `2023-01-05T15:22:58Z` — **Amira Hassan**: feat: Add login page and auth form validation across packages
 - `2023-01-05T16:11:32Z` — **Jonah Blake**: docs: Add ADR for JWT session strategy for multi-tenant path
 - `2023-01-05T16:16:45Z` — **Sofia Park**: Add unit tests for password hashing helpers
+- `2023-01-05T16:26:46Z` — **Sofia Park**: Add rate limiting to auth endpoints
