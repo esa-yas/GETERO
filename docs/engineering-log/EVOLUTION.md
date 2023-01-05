@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4528 / 37897
+Progress: 4529 / 37897
 
-- `2023-01-03T20:34:44Z` — **Hannah Lind**: Add auth login happy-path test after incident review
 - `2023-01-03T22:14:18Z` — **Noah Okonkwo**: test: Add organization isolation query tests after incident review
 - `2023-01-03T23:51:47Z` — **Marcus Webb**: Sync .env.example with new auth vars (#5491)
 - `2023-01-04T02:58:58Z` — **Diego Alvarez**: docs: Clarify local development bootstrap steps
@@ -44,3 +43,4 @@ Progress: 4528 / 37897
 - `2023-01-05T10:58:16Z` — **Kai Nakamura**: feat: Add structured logging with request ids
 - `2023-01-05T11:50:18Z` — **Hannah Lind**: Sync .env.example with new auth vars for multi-tenant path
 - `2023-01-05T11:55:29Z` — **Hannah Lind**: feat: Add health check endpoints for API with better error codes
+- `2023-01-05T13:24:00Z` — **Theo Martin**: feat: Add tenant context resolver from JWT claims
