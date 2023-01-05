@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4527
-- when: 2023-01-05T11:50:18Z
+- commit_index: 4528
+- when: 2023-01-05T11:55:29Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: chore
-- message: Sync .env.example with new auth vars for multi-tenant path
-- checksum: 3697a8628b01b2948f568bb081172068cd00e82c4a5f926abc7e97394f6e9ca4
+- kind: feat
+- message: feat: Add health check endpoints for API with better error codes
+- checksum: 8a08c2a8e29f642c5f97be1d3dd698e8ae790abaf87535af94d4eb4cc6161c17
