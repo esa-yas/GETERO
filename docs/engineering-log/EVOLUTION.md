@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4536 / 37897
+Progress: 4537 / 37897
 
-- `2023-01-04T09:53:43Z` — **Riley Brooks**: Add RBAC deny-path coverage behind feature flag
 - `2023-01-04T12:10:20Z` — **Sofia Park**: Add refresh token rotation scaffold
 - `2023-01-04T12:20:37Z` — **Grace Osei**: security: Enforce helmet security headers on API behind feature flag
 - `2023-01-04T12:37:23Z` — **Grace Osei**: feat: Add role and permission seed data
@@ -44,3 +43,4 @@ Progress: 4536 / 37897
 - `2023-01-05T16:28:39Z` — **Amira Hassan**: Clarify local development bootstrap steps
 - `2023-01-05T17:31:33Z` — **Amira Hassan**: feat: Add refresh token rotation scaffold
 - `2023-01-05T17:40:43Z` — **Priya Nair**: chore: Upgrade TypeScript toolchain
+- `2023-01-05T17:45:32Z` — **Jonah Blake**: Fix prisma client singleton hot-reload leak
