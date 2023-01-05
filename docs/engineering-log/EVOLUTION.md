@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4540 / 37897
+Progress: 4541 / 37897
 
-- `2023-01-04T12:52:37Z` — **Amira Hassan**: Document multi-tenancy isolation rules (#5501)
 - `2023-01-04T13:19:20Z` — **Amira Hassan**: Add environment config validation with zod
 - `2023-01-04T14:18:07Z` — **Leo Petrov**: Fix CORS credentials for local web origin with better error codes
 - `2023-01-04T15:53:39Z` — **Elena Rossi**: Add organization isolation query tests behind feature flag
@@ -44,3 +43,4 @@ Progress: 4540 / 37897
 - `2023-01-05T17:48:08Z` — **Hannah Lind**: feat: Add tenant context resolver from JWT claims after incident review
 - `2023-01-05T17:56:06Z` — **Hannah Lind**: chore: Adjust CI cache keys for node modules
 - `2023-01-05T18:37:56Z` — **Grace Osei**: test: Add RBAC deny-path coverage across packages
+- `2023-01-05T18:57:04Z` — **Grace Osei**: Add unit tests for password hashing helpers in API gateway
