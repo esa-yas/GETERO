@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4522
-- when: 2023-01-05T07:49:54Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 4523
+- when: 2023-01-05T07:56:30Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: feat
-- message: Add initial Prisma schema for organizations
-- checksum: c96c9039bbae3753876180f011e352e943f7b19262752f7b76e01bc715914c4a
+- kind: test
+- message: Add integration test for health endpoints in API gateway
+- checksum: 8d67279ea69be6c9f990172fddd4e992586f90cecc10b2d37537b1bc076fa624
