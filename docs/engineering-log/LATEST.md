@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4519
-- when: 2023-01-05T03:32:43Z
+- commit_index: 4520
+- when: 2023-01-05T03:49:30Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: docs
-- message: Add ADR for JWT session strategy
-- checksum: 0d1ca228f4bfadab2b1efd42ff7d1acb1702eaa5f4ecad8184e1c4d036772c48
+- kind: security
+- message: security: Add rate limiting to auth endpoints across packages
+- checksum: c159f1e37c78e91514ddecace6423354f27c3954da931ae6ccb1db414798be1e

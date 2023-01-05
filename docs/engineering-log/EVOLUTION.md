@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4519 / 37897
+Progress: 4520 / 37897
 
-- `2023-01-03T14:13:31Z` — **Riley Brooks**: Harden password policy validation
 - `2023-01-03T16:40:38Z` — **Amira Hassan**: Fix password hash comparison timing leak path after incident review
 - `2023-01-03T17:32:31Z` — **Sofia Park**: docs: Document multi-tenancy isolation rules (#5482)
 - `2023-01-03T18:39:06Z` — **Amira Hassan**: refactor: Simplify organization repository queries
@@ -44,3 +43,4 @@ Progress: 4519 / 37897
 - `2023-01-04T20:33:42Z` — **Hannah Lind**: docs: Add ADR for JWT session strategy
 - `2023-01-04T22:45:14Z` — **Hannah Lind**: refactor: Extract pagination utility for list endpoints
 - `2023-01-05T03:32:43Z` — **Sofia Park**: Add ADR for JWT session strategy
+- `2023-01-05T03:49:30Z` — **Sofia Park**: security: Add rate limiting to auth endpoints across packages
