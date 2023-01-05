@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4530
-- when: 2023-01-05T15:22:58Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 4531
+- when: 2023-01-05T16:11:32Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add login page and auth form validation across packages
-- checksum: a9adfff08615d4a6e957cb78daf4c7429889854a557f101a8228642e2e93776c
+- kind: docs
+- message: docs: Add ADR for JWT session strategy for multi-tenant path
+- checksum: 324bd083473477857911188b02df222b844f3ddb7926b5de42d97ba1a3ec5bd9

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4530 / 37897
+Progress: 4531 / 37897
 
-- `2023-01-03T23:51:47Z` — **Marcus Webb**: Sync .env.example with new auth vars (#5491)
 - `2023-01-04T02:58:58Z` — **Diego Alvarez**: docs: Clarify local development bootstrap steps
 - `2023-01-04T03:11:59Z` — **Hannah Lind**: Add user authentication registration endpoint
 - `2023-01-04T05:58:35Z` — **Theo Martin**: feat: Add environment config validation with zod after incident review
@@ -44,3 +43,4 @@ Progress: 4530 / 37897
 - `2023-01-05T11:55:29Z` — **Hannah Lind**: feat: Add health check endpoints for API with better error codes
 - `2023-01-05T13:24:00Z` — **Theo Martin**: feat: Add tenant context resolver from JWT claims
 - `2023-01-05T15:22:58Z` — **Amira Hassan**: feat: Add login page and auth form validation across packages
+- `2023-01-05T16:11:32Z` — **Jonah Blake**: docs: Add ADR for JWT session strategy for multi-tenant path
