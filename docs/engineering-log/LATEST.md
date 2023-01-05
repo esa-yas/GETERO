@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4518
-- when: 2023-01-04T22:45:14Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 4519
+- when: 2023-01-05T03:32:43Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Extract pagination utility for list endpoints
-- checksum: 17be91693485478ed65e2446e7384e57b4b0824f9139f8c0c101143dcb0ac473
+- kind: docs
+- message: Add ADR for JWT session strategy
+- checksum: 0d1ca228f4bfadab2b1efd42ff7d1acb1702eaa5f4ecad8184e1c4d036772c48
