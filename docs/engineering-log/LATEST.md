@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4538
-- when: 2023-01-05T17:48:08Z
+- commit_index: 4539
+- when: 2023-01-05T17:56:06Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add tenant context resolver from JWT claims after incident review
-- checksum: 4055e5d078fb75db46736591ba85b22c4752cfaa045c478f57ae59b79c4e71f2
+- kind: chore
+- message: chore: Adjust CI cache keys for node modules
+- checksum: c05278cd20c0af74fa6649b93995b61106ba398bcf92110de48150745fdad600
