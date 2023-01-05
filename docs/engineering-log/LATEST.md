@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4525
-- when: 2023-01-05T08:12:29Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 4526
+- when: 2023-01-05T10:58:16Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Add composite index on users.email
-- checksum: 70d34502a8cd1f0899f2a2fda87eab0de5a884f1a1cab8f466d39adf0f2dd131
+- kind: feat
+- message: feat: Add structured logging with request ids
+- checksum: fd27ae1eaad995855cd8fa3d5840df05eb7b645307dbd3a014b9249e5132f31d
