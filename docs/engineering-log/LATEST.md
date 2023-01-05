@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4521
-- when: 2023-01-05T05:03:15Z
+- commit_index: 4522
+- when: 2023-01-05T07:49:54Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Cache permission sets in request context for multi-tenant path
-- checksum: c6f00a655be8cc62db9ea8dfe188798a4ab67e3a1c18ab3036ac3cb674a73d5b
+- kind: feat
+- message: Add initial Prisma schema for organizations
+- checksum: c96c9039bbae3753876180f011e352e943f7b19262752f7b76e01bc715914c4a
