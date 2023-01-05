@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4520
-- when: 2023-01-05T03:49:30Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 4521
+- when: 2023-01-05T05:03:15Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: security
-- message: security: Add rate limiting to auth endpoints across packages
-- checksum: c159f1e37c78e91514ddecace6423354f27c3954da931ae6ccb1db414798be1e
+- kind: perf
+- message: perf: Cache permission sets in request context for multi-tenant path
+- checksum: c6f00a655be8cc62db9ea8dfe188798a4ab67e3a1c18ab3036ac3cb674a73d5b

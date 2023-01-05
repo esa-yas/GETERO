@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4520 / 37897
+Progress: 4521 / 37897
 
-- `2023-01-03T16:40:38Z` — **Amira Hassan**: Fix password hash comparison timing leak path after incident review
 - `2023-01-03T17:32:31Z` — **Sofia Park**: docs: Document multi-tenancy isolation rules (#5482)
 - `2023-01-03T18:39:06Z` — **Amira Hassan**: refactor: Simplify organization repository queries
 - `2023-01-03T19:27:20Z` — **Grace Osei**: chore: Adjust CI cache keys for node modules in API gateway
@@ -44,3 +43,4 @@ Progress: 4520 / 37897
 - `2023-01-04T22:45:14Z` — **Hannah Lind**: refactor: Extract pagination utility for list endpoints
 - `2023-01-05T03:32:43Z` — **Sofia Park**: Add ADR for JWT session strategy
 - `2023-01-05T03:49:30Z` — **Sofia Park**: security: Add rate limiting to auth endpoints across packages
+- `2023-01-05T05:03:15Z` — **Priya Nair**: perf: Cache permission sets in request context for multi-tenant path
