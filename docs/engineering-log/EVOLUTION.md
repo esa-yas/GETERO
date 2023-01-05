@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4534 / 37897
+Progress: 4535 / 37897
 
-- `2023-01-04T06:58:46Z` — **Theo Martin**: fix: Fix JWT expiry skew between api nodes across packages
 - `2023-01-04T08:09:33Z` — **Jonah Blake**: Add auth login happy-path test
 - `2023-01-04T09:53:43Z` — **Riley Brooks**: Add RBAC deny-path coverage behind feature flag
 - `2023-01-04T12:10:20Z` — **Sofia Park**: Add refresh token rotation scaffold
@@ -44,3 +43,4 @@ Progress: 4534 / 37897
 - `2023-01-05T16:16:45Z` — **Sofia Park**: Add unit tests for password hashing helpers
 - `2023-01-05T16:26:46Z` — **Sofia Park**: Add rate limiting to auth endpoints
 - `2023-01-05T16:28:39Z` — **Amira Hassan**: Clarify local development bootstrap steps
+- `2023-01-05T17:31:33Z` — **Amira Hassan**: feat: Add refresh token rotation scaffold
