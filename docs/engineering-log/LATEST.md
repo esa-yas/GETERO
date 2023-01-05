@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4544
-- when: 2023-01-05T20:17:11Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 4545
+- when: 2023-01-05T22:50:58Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: docs
-- message: Document multi-tenancy isolation rules
-- checksum: 0dd708f71528e225f2e9791fa480a1bacbe4ab9884434779f73890072de4139e
+- kind: security
+- message: security: Add rate limiting to auth endpoints with better error codes
+- checksum: 1db069bb63b908914cda039e7d348db860bad5c139cfcf3ef6443de5621d667a

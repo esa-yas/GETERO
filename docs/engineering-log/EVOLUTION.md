@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4544 / 37897
+Progress: 4545 / 37897
 
-- `2023-01-04T16:22:51Z` — **Ava Chen**: feat: Add department model and CRUD routes (#5505)
 - `2023-01-04T17:02:24Z` — **Leo Petrov**: Add refresh token rotation scaffold
 - `2023-01-04T17:03:36Z` — **Leo Petrov**: fix: Fix unique email constraint across tenants with better error codes
 - `2023-01-04T17:08:56Z` — **Leo Petrov**: test: Add integration test for health endpoints (#5508)
@@ -44,3 +43,4 @@ Progress: 4544 / 37897
 - `2023-01-05T19:22:13Z` — **Priya Nair**: Adjust CI cache keys for node modules across packages
 - `2023-01-05T19:32:59Z` — **Marcus Webb**: Add organization isolation query tests behind feature flag
 - `2023-01-05T20:17:11Z` — **Grace Osei**: Document multi-tenancy isolation rules
+- `2023-01-05T22:50:58Z` — **Riley Brooks**: security: Add rate limiting to auth endpoints with better error codes
