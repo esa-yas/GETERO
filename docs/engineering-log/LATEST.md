@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4574
-- when: 2023-01-06T16:05:14Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 4575
+- when: 2023-01-06T16:31:34Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: chore
-- message: Adjust CI cache keys for node modules across packages
-- checksum: 5b2ca337c4f4f2245d5a0d74c28fa9dd16c4f3a495ffb1c3149d41de01bcf00c
+- kind: feat
+- message: feat: Add initial Prisma schema for organizations
+- checksum: 4bd69b84ae7325330721dd009042a2ee0115f7594ef4e8869c020b8e8014590a
