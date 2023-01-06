@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4563
-- when: 2023-01-06T11:27:56Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 4564
+- when: 2023-01-06T11:47:54Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add RBAC deny-path coverage with better error codes
-- checksum: a776d42be0f6a76ec7971a7b29b777efb91963b7003b8ff296232525fcdf7fc5
+- kind: chore
+- message: Adjust CI cache keys for node modules
+- checksum: d801dbb8e96c226d544b33bb26e08c5c302b8825856ff0d90ae59a06b8aa34ff
