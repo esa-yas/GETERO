@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4560
-- when: 2023-01-06T11:19:47Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 4561
+- when: 2023-01-06T11:21:31Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add RBAC deny-path coverage for multi-tenant path
-- checksum: e960c5b3f1d2e847d7021c6660665173cdaead89479584d1d27a474538d2fda7
+- kind: perf
+- message: perf: Optimize organization membership lookup (#5561)
+- checksum: 58dd50d5593292ae86e98a4a55db2802226dc9eb10e55379128c9c7a54baf545
