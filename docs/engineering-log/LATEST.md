@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4580
-- when: 2023-01-06T17:38:51Z
+- commit_index: 4581
+- when: 2023-01-06T17:54:46Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
 - kind: fix
-- message: fix: Fix prisma client singleton hot-reload leak for multi-tenant path
-- checksum: d283f7fad33bff9e6db5316f9f85089483a2a46eb5a4e4f3cc8c35a5d8beeb38
+- message: Fix CORS credentials for local web origin after incident review
+- checksum: 019ff2a0f62f2b41d8bf164fdf7d435decd3e9b8aaacc0eacd95786fff94ee35

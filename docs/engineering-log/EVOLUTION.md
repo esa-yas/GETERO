@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4580 / 37897
+Progress: 4581 / 37897
 
-- `2023-01-05T18:57:04Z` — **Grace Osei**: Add unit tests for password hashing helpers in API gateway
 - `2023-01-05T19:22:13Z` — **Priya Nair**: Adjust CI cache keys for node modules across packages
 - `2023-01-05T19:32:59Z` — **Marcus Webb**: Add organization isolation query tests behind feature flag
 - `2023-01-05T20:17:11Z` — **Grace Osei**: Document multi-tenancy isolation rules
@@ -44,3 +43,4 @@ Progress: 4580 / 37897
 - `2023-01-06T17:20:59Z` — **Sofia Park**: Document architecture decision for monorepo with better error codes
 - `2023-01-06T17:38:37Z` — **Diego Alvarez**: feat: Add PostgreSQL docker compose service with better error codes
 - `2023-01-06T17:38:51Z` — **Diego Alvarez**: fix: Fix prisma client singleton hot-reload leak for multi-tenant path
+- `2023-01-06T17:54:46Z` — **Diego Alvarez**: Fix CORS credentials for local web origin after incident review
