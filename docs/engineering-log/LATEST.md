@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4552
-- when: 2023-01-06T07:05:37Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 4553
+- when: 2023-01-06T07:10:16Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix CORS credentials for local web origin in API gateway
-- checksum: 8477d031df6e9799c376618d844cce0e58802598ebaa520f82527d5cad8db4fb
+- kind: feat
+- message: Add JWT access token issuance across packages
+- checksum: 3fe2a590f8f3fb07664ca1dd589e04f45ee1911ca132059c70003f49e44af1fc
