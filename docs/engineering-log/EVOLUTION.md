@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4572 / 37897
+Progress: 4573 / 37897
 
-- `2023-01-05T16:26:46Z` — **Sofia Park**: Add rate limiting to auth endpoints
 - `2023-01-05T16:28:39Z` — **Amira Hassan**: Clarify local development bootstrap steps
 - `2023-01-05T17:31:33Z` — **Amira Hassan**: feat: Add refresh token rotation scaffold
 - `2023-01-05T17:40:43Z` — **Priya Nair**: chore: Upgrade TypeScript toolchain
@@ -44,3 +43,4 @@ Progress: 4572 / 37897
 - `2023-01-06T14:22:34Z` — **Theo Martin**: test: Add RBAC deny-path coverage
 - `2023-01-06T14:55:38Z` — **Kai Nakamura**: Add organization create/list API after incident review
 - `2023-01-06T15:38:07Z` — **Diego Alvarez**: docs: Add ADR for JWT session strategy for multi-tenant path
+- `2023-01-06T15:55:19Z` — **Kai Nakamura**: fix: Fix invite token expiry timezone bug
