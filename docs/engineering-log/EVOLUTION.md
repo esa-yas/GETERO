@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4583 / 37897
+Progress: 4584 / 37897
 
-- `2023-01-05T20:17:11Z` — **Grace Osei**: Document multi-tenancy isolation rules
 - `2023-01-05T22:50:58Z` — **Riley Brooks**: security: Add rate limiting to auth endpoints with better error codes
 - `2023-01-05T23:29:14Z` — **Grace Osei**: fix: Fix JWT expiry skew between api nodes
 - `2023-01-06T00:16:56Z` — **Elena Rossi**: feat: Add tenant context resolver from JWT claims behind feature flag
@@ -44,3 +43,4 @@ Progress: 4583 / 37897
 - `2023-01-06T17:54:46Z` — **Diego Alvarez**: Fix CORS credentials for local web origin after incident review
 - `2023-01-06T19:15:10Z` — **Leo Petrov**: Refactor auth service into modular handlers in API gateway
 - `2023-01-06T19:26:42Z` — **Hannah Lind**: feat: Add PostgreSQL docker compose service for multi-tenant path
+- `2023-01-06T19:55:22Z` — **Hannah Lind**: Fix session refresh race on concurrent tabs across packages
