@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4562
-- when: 2023-01-06T11:24:28Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 4563
+- when: 2023-01-06T11:27:56Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix prisma client singleton hot-reload leak after incident review
-- checksum: 876a546e8ee20501890edc9d76dca4236908719530d0d6cbff44a285761de040
+- kind: test
+- message: test: Add RBAC deny-path coverage with better error codes
+- checksum: a776d42be0f6a76ec7971a7b29b777efb91963b7003b8ff296232525fcdf7fc5
