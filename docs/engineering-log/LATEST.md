@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4565
-- when: 2023-01-06T12:37:09Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 4566
+- when: 2023-01-06T12:55:16Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: security
-- message: security: Add rate limiting to auth endpoints
-- checksum: e491ddf942c3875db4fb10860164dfbeb4f8e3bddb63df835c08db5dc5718125
+- kind: test
+- message: Add unit tests for password hashing helpers in API gateway
+- checksum: 0c067355b5df297ab3fe592c23a867a838b74da46fe701d883081883a529cdf8
