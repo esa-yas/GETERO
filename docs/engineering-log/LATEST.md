@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4556
-- when: 2023-01-06T09:22:55Z
+- commit_index: 4557
+- when: 2023-01-06T09:58:24Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: docs
-- message: Clarify local development bootstrap steps after incident review
-- checksum: 05d38fdec975bca48eccaa6766f0a35ee5708cf80814ce69f9eff6be0a8297ec
+- kind: feat
+- message: feat: Add organization create/list API
+- checksum: 60dfc5bb82de3d2842fb4c8953fdf592dedcec3bc2049a7843303b0e9ca5a9f5
