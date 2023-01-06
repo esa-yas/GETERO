@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4567
-- when: 2023-01-06T13:20:51Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 4568
+- when: 2023-01-06T13:51:24Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: security
-- message: security: Rotate default JWT secrets in examples only with better error codes
-- checksum: 5f12d6b9212e7716bc4ebd343be1d1fb5e291341167691c7358dbbfb3f2c2fbc
+- kind: test
+- message: Add organization isolation query tests after incident review
+- checksum: 4fb790700c94ee91989563dbb85a522d0525bdf56ef0a5e2a3b460defed7e3d8
