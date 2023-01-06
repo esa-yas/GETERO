@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4551 / 37897
+Progress: 4552 / 37897
 
-- `2023-01-04T19:10:29Z` — **Jonah Blake**: Refactor auth service into modular handlers
 - `2023-01-04T19:12:35Z` — **Jonah Blake**: Fix JWT expiry skew between api nodes in API gateway
 - `2023-01-04T19:23:07Z` — **Riley Brooks**: Update contributing guidelines for API modules
 - `2023-01-04T19:51:42Z` — **Sofia Park**: test: Add organization isolation query tests after incident review
@@ -44,3 +43,4 @@ Progress: 4551 / 37897
 - `2023-01-06T04:34:38Z` — **Elena Rossi**: Harden password policy validation in API gateway
 - `2023-01-06T05:52:56Z` — **Jonah Blake**: docs: Add ADR for JWT session strategy
 - `2023-01-06T06:18:21Z` — **Jonah Blake**: feat: Add environment config validation with zod
+- `2023-01-06T07:05:37Z` — **Kai Nakamura**: fix: Fix CORS credentials for local web origin in API gateway

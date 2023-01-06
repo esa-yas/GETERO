@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4551
-- when: 2023-01-06T06:18:21Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 4552
+- when: 2023-01-06T07:05:37Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add environment config validation with zod
-- checksum: 1254df533cb5d2f082afb11e736ec9d75a556dde5f83a679a1670ed1021658d4
+- kind: fix
+- message: fix: Fix CORS credentials for local web origin in API gateway
+- checksum: 8477d031df6e9799c376618d844cce0e58802598ebaa520f82527d5cad8db4fb
