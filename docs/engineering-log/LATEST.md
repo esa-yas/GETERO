@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4577
-- when: 2023-01-06T17:18:49Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 4578
+- when: 2023-01-06T17:20:59Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix CORS credentials for local web origin
-- checksum: df295a15de1ee37baaf793c810e7a9586fde01466ef40b5e1eca7754047f25dd
+- kind: docs
+- message: Document architecture decision for monorepo with better error codes
+- checksum: 43a8157bee848805deda161c409a3d1b34c0b0e03bd1c17160a46e52fc280014

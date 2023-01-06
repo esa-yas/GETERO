@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4577 / 37897
+Progress: 4578 / 37897
 
-- `2023-01-05T17:48:08Z` — **Hannah Lind**: feat: Add tenant context resolver from JWT claims after incident review
 - `2023-01-05T17:56:06Z` — **Hannah Lind**: chore: Adjust CI cache keys for node modules
 - `2023-01-05T18:37:56Z` — **Grace Osei**: test: Add RBAC deny-path coverage across packages
 - `2023-01-05T18:57:04Z` — **Grace Osei**: Add unit tests for password hashing helpers in API gateway
@@ -44,3 +43,4 @@ Progress: 4577 / 37897
 - `2023-01-06T16:31:34Z` — **Riley Brooks**: feat: Add initial Prisma schema for organizations
 - `2023-01-06T17:13:39Z` — **Hannah Lind**: security: Sanitize error messages in production mode in API gateway
 - `2023-01-06T17:18:49Z` — **Ava Chen**: fix: Fix CORS credentials for local web origin
+- `2023-01-06T17:20:59Z` — **Sofia Park**: Document architecture decision for monorepo with better error codes
