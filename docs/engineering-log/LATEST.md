@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4546
-- when: 2023-01-05T23:29:14Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 4547
+- when: 2023-01-06T00:16:56Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix JWT expiry skew between api nodes
-- checksum: c9520ee6489285ee038bcfba2b5e53387f3c33e5d3697efd8de1f1b24f721f40
+- kind: feat
+- message: feat: Add tenant context resolver from JWT claims behind feature flag
+- checksum: 26f231c621c346495dcad022460a1fb4df16e35dbd07cad98c0876e5741f2cd3

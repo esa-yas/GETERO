@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4546 / 37897
+Progress: 4547 / 37897
 
-- `2023-01-04T17:03:36Z` — **Leo Petrov**: fix: Fix unique email constraint across tenants with better error codes
 - `2023-01-04T17:08:56Z` — **Leo Petrov**: test: Add integration test for health endpoints (#5508)
 - `2023-01-04T17:47:14Z` — **Marcus Webb**: security: Enforce helmet security headers on API after incident review
 - `2023-01-04T17:48:36Z` — **Ava Chen**: test: Add unit tests for password hashing helpers
@@ -44,3 +43,4 @@ Progress: 4546 / 37897
 - `2023-01-05T20:17:11Z` — **Grace Osei**: Document multi-tenancy isolation rules
 - `2023-01-05T22:50:58Z` — **Riley Brooks**: security: Add rate limiting to auth endpoints with better error codes
 - `2023-01-05T23:29:14Z` — **Grace Osei**: fix: Fix JWT expiry skew between api nodes
+- `2023-01-06T00:16:56Z` — **Elena Rossi**: feat: Add tenant context resolver from JWT claims behind feature flag
