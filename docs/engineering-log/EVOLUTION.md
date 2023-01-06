@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4575 / 37897
+Progress: 4576 / 37897
 
-- `2023-01-05T17:40:43Z` — **Priya Nair**: chore: Upgrade TypeScript toolchain
 - `2023-01-05T17:45:32Z` — **Jonah Blake**: Fix prisma client singleton hot-reload leak
 - `2023-01-05T17:48:08Z` — **Hannah Lind**: feat: Add tenant context resolver from JWT claims after incident review
 - `2023-01-05T17:56:06Z` — **Hannah Lind**: chore: Adjust CI cache keys for node modules
@@ -44,3 +43,4 @@ Progress: 4575 / 37897
 - `2023-01-06T15:55:19Z` — **Kai Nakamura**: fix: Fix invite token expiry timezone bug
 - `2023-01-06T16:05:14Z` — **Marcus Webb**: Adjust CI cache keys for node modules across packages
 - `2023-01-06T16:31:34Z` — **Riley Brooks**: feat: Add initial Prisma schema for organizations
+- `2023-01-06T17:13:39Z` — **Hannah Lind**: security: Sanitize error messages in production mode in API gateway
