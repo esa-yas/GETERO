@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4549 / 37897
+Progress: 4550 / 37897
 
-- `2023-01-04T17:48:36Z` — **Ava Chen**: test: Add unit tests for password hashing helpers
 - `2023-01-04T18:11:53Z` — **Leo Petrov**: Add health check endpoints for API with better error codes
 - `2023-01-04T19:10:29Z` — **Jonah Blake**: Refactor auth service into modular handlers
 - `2023-01-04T19:12:35Z` — **Jonah Blake**: Fix JWT expiry skew between api nodes in API gateway
@@ -44,3 +43,4 @@ Progress: 4549 / 37897
 - `2023-01-06T00:16:56Z` — **Elena Rossi**: feat: Add tenant context resolver from JWT claims behind feature flag
 - `2023-01-06T03:33:10Z` — **Elena Rossi**: feat: Add monorepo workspace bootstrap
 - `2023-01-06T04:34:38Z` — **Elena Rossi**: Harden password policy validation in API gateway
+- `2023-01-06T05:52:56Z` — **Jonah Blake**: docs: Add ADR for JWT session strategy
