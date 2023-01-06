@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4555
-- when: 2023-01-06T08:04:06Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 4556
+- when: 2023-01-06T09:22:55Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: perf
-- message: Optimize organization membership lookup (#5555)
-- checksum: da4f25acbdbda3a9c932c276e7201f2196e0d5bb945700087f8a500b190c99e1
+- kind: docs
+- message: Clarify local development bootstrap steps after incident review
+- checksum: 05d38fdec975bca48eccaa6766f0a35ee5708cf80814ce69f9eff6be0a8297ec
