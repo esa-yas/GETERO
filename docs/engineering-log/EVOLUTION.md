@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4570 / 37897
+Progress: 4571 / 37897
 
-- `2023-01-05T16:11:32Z` — **Jonah Blake**: docs: Add ADR for JWT session strategy for multi-tenant path
 - `2023-01-05T16:16:45Z` — **Sofia Park**: Add unit tests for password hashing helpers
 - `2023-01-05T16:26:46Z` — **Sofia Park**: Add rate limiting to auth endpoints
 - `2023-01-05T16:28:39Z` — **Amira Hassan**: Clarify local development bootstrap steps
@@ -44,3 +43,4 @@ Progress: 4570 / 37897
 - `2023-01-06T13:51:24Z` — **Elena Rossi**: Add organization isolation query tests after incident review
 - `2023-01-06T14:11:13Z` — **Sofia Park**: fix: Fix department soft-delete filtering behind feature flag
 - `2023-01-06T14:22:34Z` — **Theo Martin**: test: Add RBAC deny-path coverage
+- `2023-01-06T14:55:38Z` — **Kai Nakamura**: Add organization create/list API after incident review
