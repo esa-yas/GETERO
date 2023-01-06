@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4571
-- when: 2023-01-06T14:55:38Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 4572
+- when: 2023-01-06T15:38:07Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: feat
-- message: Add organization create/list API after incident review
-- checksum: 488fd3ebba78f816e6672e319f6bf5ed1602319a0fa2989cdc69c7225100419d
+- kind: docs
+- message: docs: Add ADR for JWT session strategy for multi-tenant path
+- checksum: 4d236ed5df151b03a5694d50163761208fc0ec9610dde4b77d174ca69f190f7d
