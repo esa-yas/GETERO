@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4585
-- when: 2023-01-06T20:00:49Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 4586
+- when: 2023-01-06T20:35:29Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add unit tests for password hashing helpers
-- checksum: e226228dc4357bf1d203c02dfb6c6605b0ffab528c4ae00e153128537151f351
+- kind: fix
+- message: Fix organizationId null on first login
+- checksum: e1cb7168a01c532e54b33b5593ba5e0df05c8d58a9f7b64a74b9305d82a41bfd
