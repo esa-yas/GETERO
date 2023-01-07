@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4593
-- when: 2023-01-07T14:30:09Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 4594
+- when: 2023-01-07T15:14:51Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add OpenAPI swagger plugin registration for multi-tenant path
-- checksum: 965ef5688dfb749159089bc8b2d1eab88cb4d3f013614599da39911567f5b072
+- kind: refactor
+- message: Refactor tenant middleware shared helper
+- checksum: 7e0ef8bda1c461da184b7eb8ce3e0af04379891664eca3d841382bff45210401
