@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4586 / 37897
+Progress: 4587 / 37897
 
-- `2023-01-06T00:16:56Z` — **Elena Rossi**: feat: Add tenant context resolver from JWT claims behind feature flag
 - `2023-01-06T03:33:10Z` — **Elena Rossi**: feat: Add monorepo workspace bootstrap
 - `2023-01-06T04:34:38Z` — **Elena Rossi**: Harden password policy validation in API gateway
 - `2023-01-06T05:52:56Z` — **Jonah Blake**: docs: Add ADR for JWT session strategy
@@ -44,3 +43,4 @@ Progress: 4586 / 37897
 - `2023-01-06T19:55:22Z` — **Hannah Lind**: Fix session refresh race on concurrent tabs across packages
 - `2023-01-06T20:00:49Z` — **Hannah Lind**: test: Add unit tests for password hashing helpers
 - `2023-01-06T20:35:29Z` — **Grace Osei**: Fix organizationId null on first login
+- `2023-01-07T07:15:39Z` — **Priya Nair**: feat: Add user authentication registration endpoint (#5587)

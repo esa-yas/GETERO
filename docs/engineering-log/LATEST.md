@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4586
-- when: 2023-01-06T20:35:29Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 4587
+- when: 2023-01-07T07:15:39Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix organizationId null on first login
-- checksum: e1cb7168a01c532e54b33b5593ba5e0df05c8d58a9f7b64a74b9305d82a41bfd
+- kind: feat
+- message: feat: Add user authentication registration endpoint (#5587)
+- checksum: 0d7f2109dd8784b2cd54c0b23e0a201240214a881c8ffacbcb3864563cac3511
