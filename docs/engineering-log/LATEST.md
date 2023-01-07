@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4591
-- when: 2023-01-07T09:31:09Z
+- commit_index: 4592
+- when: 2023-01-07T12:14:42Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Simplify organization repository queries with better error codes
-- checksum: 20f73638f4e36cf4cdf1ca85e509f363b30d1cdd76b2b924e5284df0472e8b37
+- kind: test
+- message: test: Add unit tests for password hashing helpers with better error codes
+- checksum: 1c8463f75c49ce1dfedfaab748f16f52f03ec8f7d0f5e8f5eaa8ebd89eedccf3
