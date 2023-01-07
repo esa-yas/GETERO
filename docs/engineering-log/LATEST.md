@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4594
-- when: 2023-01-07T15:14:51Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 4595
+- when: 2023-01-07T15:47:58Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor tenant middleware shared helper
-- checksum: 7e0ef8bda1c461da184b7eb8ce3e0af04379891664eca3d841382bff45210401
+- kind: perf
+- message: perf: Optimize organization membership lookup (#5595)
+- checksum: a1c531c3ae27c474fdefa226d0e3bf6e20c5ccdf80a6e77a3ca54ea14869b707
