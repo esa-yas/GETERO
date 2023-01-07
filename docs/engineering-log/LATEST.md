@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4592
-- when: 2023-01-07T12:14:42Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 4593
+- when: 2023-01-07T14:30:09Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add unit tests for password hashing helpers with better error codes
-- checksum: 1c8463f75c49ce1dfedfaab748f16f52f03ec8f7d0f5e8f5eaa8ebd89eedccf3
+- kind: feat
+- message: feat: Add OpenAPI swagger plugin registration for multi-tenant path
+- checksum: 965ef5688dfb749159089bc8b2d1eab88cb4d3f013614599da39911567f5b072
