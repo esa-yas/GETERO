@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4595
-- when: 2023-01-07T15:47:58Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 4596
+- when: 2023-01-07T16:18:31Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Optimize organization membership lookup (#5595)
-- checksum: a1c531c3ae27c474fdefa226d0e3bf6e20c5ccdf80a6e77a3ca54ea14869b707
+- kind: refactor
+- message: Restructure packages shared types layout in API gateway
+- checksum: e4a71966583cc565824a4cdf7fdd36bd63b8aaa4e350f2a92f6b99d2d1f3408f
