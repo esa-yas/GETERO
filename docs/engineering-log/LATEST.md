@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4598
-- when: 2023-01-07T18:15:46Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 4599
+- when: 2023-01-08T11:03:00Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix missing index on audit_logs.created_at for multi-tenant path
-- checksum: b97925e2347ec6aeba83f0e9acf32123c7034639e9d0cd39b73ec9d7a25471c0
+- kind: chore
+- message: Upgrade TypeScript toolchain behind feature flag
+- checksum: b6b7342e127bbcb5481ec82488d17ec3218a5af6831a7fb91dec9cb603caf331
