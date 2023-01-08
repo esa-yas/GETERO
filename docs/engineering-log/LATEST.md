@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4602
-- when: 2023-01-08T15:35:37Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 4603
+- when: 2023-01-08T16:48:44Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: perf
-- message: Add composite index on users.email
-- checksum: d6a801e799890aa1335d736ff290ccdc4d1e540d4a068b6d9938b262378a1259
+- kind: fix
+- message: fix: Fix unique email constraint across tenants behind feature flag
+- checksum: e431acdfabffad80ca4ed3bf9afece95a95a48042b0fdff76926cbd00272adfa
