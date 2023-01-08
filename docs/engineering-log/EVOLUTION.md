@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4601 / 37897
+Progress: 4602 / 37897
 
-- `2023-01-06T11:24:28Z` — **Riley Brooks**: fix: Fix prisma client singleton hot-reload leak after incident review
 - `2023-01-06T11:27:56Z` — **Theo Martin**: test: Add RBAC deny-path coverage with better error codes
 - `2023-01-06T11:47:54Z` — **Noah Okonkwo**: Adjust CI cache keys for node modules
 - `2023-01-06T12:37:09Z` — **Diego Alvarez**: security: Add rate limiting to auth endpoints
@@ -44,3 +43,4 @@ Progress: 4601 / 37897
 - `2023-01-08T11:03:00Z` — **Leo Petrov**: Upgrade TypeScript toolchain behind feature flag
 - `2023-01-08T11:19:23Z` — **Priya Nair**: Fix missing index on audit_logs.created_at with better error codes
 - `2023-01-08T14:58:47Z` — **Amira Hassan**: fix: Fix CORS credentials for local web origin
+- `2023-01-08T15:35:37Z` — **Theo Martin**: Add composite index on users.email
