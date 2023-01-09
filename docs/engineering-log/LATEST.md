@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4628
-- when: 2023-01-09T17:28:15Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 4629
+- when: 2023-01-09T17:43:32Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix invite token expiry timezone bug behind feature flag
-- checksum: 398444ad7ba3cdf93ea9239dfb8cb7c6b3e07e985578df1b271d1663da2eac16
+- kind: feat
+- message: feat: Add monorepo workspace bootstrap across packages
+- checksum: 904d2533e71b460fdd74f610b12a58a65a97a058aacf43798102c99e39a7407b

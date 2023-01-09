@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4628 / 37897
+Progress: 4629 / 37897
 
-- `2023-01-07T08:42:30Z` — **Leo Petrov**: Fix CORS credentials for local web origin with better error codes
 - `2023-01-07T09:05:10Z` — **Leo Petrov**: docs: Clarify local development bootstrap steps with better error codes
 - `2023-01-07T09:31:09Z` — **Jonah Blake**: refactor: Simplify organization repository queries with better error codes
 - `2023-01-07T12:14:42Z` — **Jonah Blake**: test: Add unit tests for password hashing helpers with better error codes
@@ -44,3 +43,4 @@ Progress: 4628 / 37897
 - `2023-01-09T16:35:36Z` — **Leo Petrov**: fix: Fix department soft-delete filtering
 - `2023-01-09T17:06:29Z` — **Sofia Park**: test: Add auth login happy-path test
 - `2023-01-09T17:28:15Z` — **Theo Martin**: Fix invite token expiry timezone bug behind feature flag
+- `2023-01-09T17:43:32Z` — **Sofia Park**: feat: Add monorepo workspace bootstrap across packages
