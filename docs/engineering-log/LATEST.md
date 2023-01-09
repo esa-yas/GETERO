@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4634
-- when: 2023-01-09T19:52:51Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 4635
+- when: 2023-01-09T19:53:55Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix unique email constraint across tenants across packages
-- checksum: 8fa78c1505b36e62861dda4d0ab08418af07a1eba9be83df44d2cd8e188b5209
+- kind: perf
+- message: Reduce N+1 on team member listing after incident review
+- checksum: 98530e23b7791c96aedb904ae6723ee22648598f9e1e5a1cea87ab84b1a8a70f
