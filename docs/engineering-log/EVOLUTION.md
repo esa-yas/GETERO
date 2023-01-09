@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4624 / 37897
+Progress: 4625 / 37897
 
-- `2023-01-06T20:00:49Z` — **Hannah Lind**: test: Add unit tests for password hashing helpers
 - `2023-01-06T20:35:29Z` — **Grace Osei**: Fix organizationId null on first login
 - `2023-01-07T07:15:39Z` — **Priya Nair**: feat: Add user authentication registration endpoint (#5587)
 - `2023-01-07T07:54:41Z` — **Amira Hassan**: Add integration test for health endpoints across packages
@@ -44,3 +43,4 @@ Progress: 4624 / 37897
 - `2023-01-09T13:44:45Z` — **Priya Nair**: fix: Fix JWT expiry skew between api nodes
 - `2023-01-09T13:46:22Z` — **Theo Martin**: Add health check endpoints for API
 - `2023-01-09T15:11:30Z` — **Diego Alvarez**: Fix organizationId null on first login
+- `2023-01-09T16:14:00Z` — **Grace Osei**: perf: Reduce N+1 on team member listing (#5625)
