@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4617
-- when: 2023-01-09T11:40:37Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 4618
+- when: 2023-01-09T12:35:07Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add health check endpoints for API
-- checksum: 741af9c2449ea93a353e2c5a4d45859d09500c01fce29d0af6ab6089df2d1bee
+- kind: perf
+- message: Reduce N+1 on team member listing
+- checksum: 4ab0a3872cc3cf8651255e41232a8a47f83bab058dbe159e6a2e2750e69bbbc3
