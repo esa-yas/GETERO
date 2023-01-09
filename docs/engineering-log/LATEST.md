@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4610
-- when: 2023-01-09T08:39:25Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 4611
+- when: 2023-01-09T08:43:09Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix invite token expiry timezone bug
-- checksum: 1c0a613c749990a5f1d15905465e67f16a6613c0809b2d0a04b0e00e8b13061b
+- kind: test
+- message: test: Add RBAC deny-path coverage in API gateway
+- checksum: 2cb5c12e668e9c3ffcb8a4415ed049bef6c6acf10fc76479e5e0ebc0ccfe7d99
