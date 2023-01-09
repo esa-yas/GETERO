@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4622
-- when: 2023-01-09T13:44:45Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 4623
+- when: 2023-01-09T13:46:22Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix JWT expiry skew between api nodes
-- checksum: 82d06f8b2a55c2a98520b259c94eb6bdb87eee93ab42fe12cab71c5a7faaca3b
+- kind: feat
+- message: Add health check endpoints for API
+- checksum: e4b5911ac25478893ab4ecac206c5c9b2530cc6101be77e5a1a6b597ecbb8297
