@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4605 / 37897
+Progress: 4606 / 37897
 
-- `2023-01-06T12:55:16Z` — **Grace Osei**: Add unit tests for password hashing helpers in API gateway
 - `2023-01-06T13:20:51Z` — **Ava Chen**: security: Rotate default JWT secrets in examples only with better error codes
 - `2023-01-06T13:51:24Z` — **Elena Rossi**: Add organization isolation query tests after incident review
 - `2023-01-06T14:11:13Z` — **Sofia Park**: fix: Fix department soft-delete filtering behind feature flag
@@ -44,3 +43,4 @@ Progress: 4605 / 37897
 - `2023-01-08T16:48:44Z` — **Priya Nair**: fix: Fix unique email constraint across tenants behind feature flag
 - `2023-01-08T18:07:26Z` — **Priya Nair**: chore: Pin pnpm workspace package versions
 - `2023-01-08T20:58:57Z` — **Noah Okonkwo**: perf: Reduce N+1 on team member listing
+- `2023-01-09T02:55:48Z` — **Leo Petrov**: Add department model and CRUD routes

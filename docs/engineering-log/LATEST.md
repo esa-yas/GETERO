@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4605
-- when: 2023-01-08T20:58:57Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 4606
+- when: 2023-01-09T02:55:48Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Reduce N+1 on team member listing
-- checksum: 4a371e49ede0700d41bfc642b465508431a8e068e0ed3ace7773085b238d5c11
+- kind: feat
+- message: Add department model and CRUD routes
+- checksum: eb8b9db62278633e549feedc10c45b72d4c977c166922fa93bd5adb5c59f2e14
