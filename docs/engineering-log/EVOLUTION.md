@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4633 / 37897
+Progress: 4634 / 37897
 
-- `2023-01-07T15:14:51Z` — **Hannah Lind**: Refactor tenant middleware shared helper
 - `2023-01-07T15:47:58Z` — **Jonah Blake**: perf: Optimize organization membership lookup (#5595)
 - `2023-01-07T16:18:31Z` — **Amira Hassan**: Restructure packages shared types layout in API gateway
 - `2023-01-07T17:04:38Z` — **Riley Brooks**: Add unit tests for password hashing helpers after incident review
@@ -44,3 +43,4 @@ Progress: 4633 / 37897
 - `2023-01-09T18:30:39Z` — **Marcus Webb**: fix: Fix password hash comparison timing leak path with better error codes
 - `2023-01-09T18:43:50Z` — **Ava Chen**: feat: Add login page and auth form validation
 - `2023-01-09T19:27:17Z` — **Ava Chen**: Refactor auth service into modular handlers across packages
+- `2023-01-09T19:52:51Z` — **Diego Alvarez**: fix: Fix unique email constraint across tenants across packages
