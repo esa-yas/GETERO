@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4614
-- when: 2023-01-09T10:39:51Z
+- commit_index: 4615
+- when: 2023-01-09T10:52:52Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Clarify local development bootstrap steps (#5614)
-- checksum: 519b7dd3a8d7f9ce5d18612ad67b2b82c77571fdff7ee126db5cc1570451f4c2
+- kind: fix
+- message: fix: Fix unique email constraint across tenants with better error codes
+- checksum: 3957dad95abb1057de41711b171111b9cca0cfaabecede0641c8ea0a9fa86e5f
