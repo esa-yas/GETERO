@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4625
-- when: 2023-01-09T16:14:00Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 4626
+- when: 2023-01-09T16:35:36Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Reduce N+1 on team member listing (#5625)
-- checksum: f09aea1e087afe448fa7df5600efa7dce18095eb2302c5a6e6b285143a241d31
+- kind: fix
+- message: fix: Fix department soft-delete filtering
+- checksum: e3142fb03f9b1cea3cd0abbcf65e220c1d1da69ae95004a76883361f2cdccf4d
