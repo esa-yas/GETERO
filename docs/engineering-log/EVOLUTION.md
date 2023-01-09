@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4621 / 37897
+Progress: 4622 / 37897
 
-- `2023-01-06T19:15:10Z` — **Leo Petrov**: Refactor auth service into modular handlers in API gateway
 - `2023-01-06T19:26:42Z` — **Hannah Lind**: feat: Add PostgreSQL docker compose service for multi-tenant path
 - `2023-01-06T19:55:22Z` — **Hannah Lind**: Fix session refresh race on concurrent tabs across packages
 - `2023-01-06T20:00:49Z` — **Hannah Lind**: test: Add unit tests for password hashing helpers
@@ -44,3 +43,4 @@ Progress: 4621 / 37897
 - `2023-01-09T12:47:02Z` — **Leo Petrov**: Add ADR for JWT session strategy
 - `2023-01-09T13:12:09Z` — **Ava Chen**: Add role and permission seed data after incident review
 - `2023-01-09T13:36:11Z` — **Riley Brooks**: Add Next.js app shell and routing across packages
+- `2023-01-09T13:44:45Z` — **Priya Nair**: fix: Fix JWT expiry skew between api nodes

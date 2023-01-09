@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4621
-- when: 2023-01-09T13:36:11Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 4622
+- when: 2023-01-09T13:44:45Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: feat
-- message: Add Next.js app shell and routing across packages
-- checksum: 7fc301e0bad988815ff67880dffe3f5641e47fd0c3498b47768a4e5aebbaa6e7
+- kind: fix
+- message: fix: Fix JWT expiry skew between api nodes
+- checksum: 82d06f8b2a55c2a98520b259c94eb6bdb87eee93ab42fe12cab71c5a7faaca3b
