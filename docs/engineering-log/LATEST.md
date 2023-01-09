@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4635
-- when: 2023-01-09T19:53:55Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 4636
+- when: 2023-01-09T20:01:06Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: perf
-- message: Reduce N+1 on team member listing after incident review
-- checksum: 98530e23b7791c96aedb904ae6723ee22648598f9e1e5a1cea87ab84b1a8a70f
+- kind: test
+- message: test: Add integration test for health endpoints (#5636)
+- checksum: 2bcfc895cf3d037d9fa8052cfe7dd8ce195ad0d1436144ca29971d0c817f035a
