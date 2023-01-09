@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4611 / 37897
+Progress: 4612 / 37897
 
-- `2023-01-06T15:38:07Z` — **Diego Alvarez**: docs: Add ADR for JWT session strategy for multi-tenant path
 - `2023-01-06T15:55:19Z` — **Kai Nakamura**: fix: Fix invite token expiry timezone bug
 - `2023-01-06T16:05:14Z` — **Marcus Webb**: Adjust CI cache keys for node modules across packages
 - `2023-01-06T16:31:34Z` — **Riley Brooks**: feat: Add initial Prisma schema for organizations
@@ -44,3 +43,4 @@ Progress: 4611 / 37897
 - `2023-01-09T04:44:29Z` — **Theo Martin**: Fix password hash comparison timing leak path
 - `2023-01-09T08:39:25Z` — **Hannah Lind**: fix: Fix invite token expiry timezone bug
 - `2023-01-09T08:43:09Z` — **Diego Alvarez**: test: Add RBAC deny-path coverage in API gateway
+- `2023-01-09T08:47:11Z` — **Diego Alvarez**: Fix organizationId null on first login after incident review
