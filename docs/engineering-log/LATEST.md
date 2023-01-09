@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4627
-- when: 2023-01-09T17:06:29Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 4628
+- when: 2023-01-09T17:28:15Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add auth login happy-path test
-- checksum: a53c637b7c96deabf8d62ca1b8912e80f0f1b89eea9dea7968f553bc2bc71a2a
+- kind: fix
+- message: Fix invite token expiry timezone bug behind feature flag
+- checksum: 398444ad7ba3cdf93ea9239dfb8cb7c6b3e07e985578df1b271d1663da2eac16

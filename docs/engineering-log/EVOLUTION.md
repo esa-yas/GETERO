@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4627 / 37897
+Progress: 4628 / 37897
 
-- `2023-01-07T07:54:41Z` — **Amira Hassan**: Add integration test for health endpoints across packages
 - `2023-01-07T08:42:30Z` — **Leo Petrov**: Fix CORS credentials for local web origin with better error codes
 - `2023-01-07T09:05:10Z` — **Leo Petrov**: docs: Clarify local development bootstrap steps with better error codes
 - `2023-01-07T09:31:09Z` — **Jonah Blake**: refactor: Simplify organization repository queries with better error codes
@@ -44,3 +43,4 @@ Progress: 4627 / 37897
 - `2023-01-09T16:14:00Z` — **Grace Osei**: perf: Reduce N+1 on team member listing (#5625)
 - `2023-01-09T16:35:36Z` — **Leo Petrov**: fix: Fix department soft-delete filtering
 - `2023-01-09T17:06:29Z` — **Sofia Park**: test: Add auth login happy-path test
+- `2023-01-09T17:28:15Z` — **Theo Martin**: Fix invite token expiry timezone bug behind feature flag
