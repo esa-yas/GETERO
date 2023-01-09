@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4630
-- when: 2023-01-09T17:52:05Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 4631
+- when: 2023-01-09T18:30:39Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: feat
-- message: Add structured logging with request ids behind feature flag
-- checksum: ad9a864fd32d3f833887ccfefdb15dd5aec24ce756436e740f30032ab980df40
+- kind: fix
+- message: fix: Fix password hash comparison timing leak path with better error codes
+- checksum: dcc50a5f6915e65f98e0fd48adb01969f147d6aa1b57c3c0bc624bac9b502397

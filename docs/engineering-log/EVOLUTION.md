@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4630 / 37897
+Progress: 4631 / 37897
 
-- `2023-01-07T09:31:09Z` — **Jonah Blake**: refactor: Simplify organization repository queries with better error codes
 - `2023-01-07T12:14:42Z` — **Jonah Blake**: test: Add unit tests for password hashing helpers with better error codes
 - `2023-01-07T14:30:09Z` — **Kai Nakamura**: feat: Add OpenAPI swagger plugin registration for multi-tenant path
 - `2023-01-07T15:14:51Z` — **Hannah Lind**: Refactor tenant middleware shared helper
@@ -44,3 +43,4 @@ Progress: 4630 / 37897
 - `2023-01-09T17:28:15Z` — **Theo Martin**: Fix invite token expiry timezone bug behind feature flag
 - `2023-01-09T17:43:32Z` — **Sofia Park**: feat: Add monorepo workspace bootstrap across packages
 - `2023-01-09T17:52:05Z` — **Theo Martin**: Add structured logging with request ids behind feature flag
+- `2023-01-09T18:30:39Z` — **Marcus Webb**: fix: Fix password hash comparison timing leak path with better error codes
