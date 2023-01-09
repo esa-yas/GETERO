@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4613 / 37897
+Progress: 4614 / 37897
 
-- `2023-01-06T16:05:14Z` — **Marcus Webb**: Adjust CI cache keys for node modules across packages
 - `2023-01-06T16:31:34Z` — **Riley Brooks**: feat: Add initial Prisma schema for organizations
 - `2023-01-06T17:13:39Z` — **Hannah Lind**: security: Sanitize error messages in production mode in API gateway
 - `2023-01-06T17:18:49Z` — **Ava Chen**: fix: Fix CORS credentials for local web origin
@@ -44,3 +43,4 @@ Progress: 4613 / 37897
 - `2023-01-09T08:43:09Z` — **Diego Alvarez**: test: Add RBAC deny-path coverage in API gateway
 - `2023-01-09T08:47:11Z` — **Diego Alvarez**: Fix organizationId null on first login after incident review
 - `2023-01-09T09:18:26Z` — **Marcus Webb**: security: Add rate limiting to auth endpoints behind feature flag
+- `2023-01-09T10:39:51Z` — **Noah Okonkwo**: docs: Clarify local development bootstrap steps (#5614)
