@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4623 / 37897
+Progress: 4624 / 37897
 
-- `2023-01-06T19:55:22Z` — **Hannah Lind**: Fix session refresh race on concurrent tabs across packages
 - `2023-01-06T20:00:49Z` — **Hannah Lind**: test: Add unit tests for password hashing helpers
 - `2023-01-06T20:35:29Z` — **Grace Osei**: Fix organizationId null on first login
 - `2023-01-07T07:15:39Z` — **Priya Nair**: feat: Add user authentication registration endpoint (#5587)
@@ -44,3 +43,4 @@ Progress: 4623 / 37897
 - `2023-01-09T13:36:11Z` — **Riley Brooks**: Add Next.js app shell and routing across packages
 - `2023-01-09T13:44:45Z` — **Priya Nair**: fix: Fix JWT expiry skew between api nodes
 - `2023-01-09T13:46:22Z` — **Theo Martin**: Add health check endpoints for API
+- `2023-01-09T15:11:30Z` — **Diego Alvarez**: Fix organizationId null on first login
