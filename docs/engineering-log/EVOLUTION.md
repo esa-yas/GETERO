@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4636 / 37897
+Progress: 4637 / 37897
 
-- `2023-01-07T17:04:38Z` — **Riley Brooks**: Add unit tests for password hashing helpers after incident review
 - `2023-01-07T18:15:46Z` — **Kai Nakamura**: Fix missing index on audit_logs.created_at for multi-tenant path
 - `2023-01-08T11:03:00Z` — **Leo Petrov**: Upgrade TypeScript toolchain behind feature flag
 - `2023-01-08T11:19:23Z` — **Priya Nair**: Fix missing index on audit_logs.created_at with better error codes
@@ -44,3 +43,4 @@ Progress: 4636 / 37897
 - `2023-01-09T19:52:51Z` — **Diego Alvarez**: fix: Fix unique email constraint across tenants across packages
 - `2023-01-09T19:53:55Z` — **Sofia Park**: Reduce N+1 on team member listing after incident review
 - `2023-01-09T20:01:06Z` — **Theo Martin**: test: Add integration test for health endpoints (#5636)
+- `2023-01-09T21:10:20Z` — **Hannah Lind**: Fix missing index on audit_logs.created_at across packages
