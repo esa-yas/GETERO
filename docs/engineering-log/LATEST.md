@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4606
-- when: 2023-01-09T02:55:48Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 4607
+- when: 2023-01-09T03:19:06Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
 - kind: feat
-- message: Add department model and CRUD routes
-- checksum: eb8b9db62278633e549feedc10c45b72d4c977c166922fa93bd5adb5c59f2e14
+- message: feat: Add environment config validation with zod (#5607)
+- checksum: 3741db15e5f69dfb01aa42ffbd764fb289fb0ed3ebe52afda762939a655b9839
