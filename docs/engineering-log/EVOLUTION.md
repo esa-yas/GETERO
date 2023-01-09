@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4607 / 37897
+Progress: 4608 / 37897
 
-- `2023-01-06T13:51:24Z` — **Elena Rossi**: Add organization isolation query tests after incident review
 - `2023-01-06T14:11:13Z` — **Sofia Park**: fix: Fix department soft-delete filtering behind feature flag
 - `2023-01-06T14:22:34Z` — **Theo Martin**: test: Add RBAC deny-path coverage
 - `2023-01-06T14:55:38Z` — **Kai Nakamura**: Add organization create/list API after incident review
@@ -44,3 +43,4 @@ Progress: 4607 / 37897
 - `2023-01-08T20:58:57Z` — **Noah Okonkwo**: perf: Reduce N+1 on team member listing
 - `2023-01-09T02:55:48Z` — **Leo Petrov**: Add department model and CRUD routes
 - `2023-01-09T03:19:06Z` — **Ava Chen**: feat: Add environment config validation with zod (#5607)
+- `2023-01-09T04:41:27Z` — **Noah Okonkwo**: docs: Document architecture decision for monorepo behind feature flag
