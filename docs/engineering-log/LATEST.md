@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4609
-- when: 2023-01-09T04:44:29Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 4610
+- when: 2023-01-09T08:39:25Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
 - kind: fix
-- message: Fix password hash comparison timing leak path
-- checksum: 79e911ca559a13253beefa083091b43ec3b120ade3762b08530c8bac582a0c54
+- message: fix: Fix invite token expiry timezone bug
+- checksum: 1c0a613c749990a5f1d15905465e67f16a6613c0809b2d0a04b0e00e8b13061b
