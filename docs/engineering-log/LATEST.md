@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4641
-- when: 2023-01-10T01:23:45Z
+- commit_index: 4642
+- when: 2023-01-10T03:26:06Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor tenant middleware shared helper (#5641)
-- checksum: 1f9846695062031e9ffe8353a926936c893bc133f6dfd4eedac9fed5635d9cd3
+- kind: test
+- message: test: Add unit tests for password hashing helpers
+- checksum: a16185f6e6ad38ea074cdcbae281b3eec15fc8b7eda8f01610e2c76f1b6311ca
