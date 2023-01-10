@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4660
-- when: 2023-01-10T14:14:55Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 4661
+- when: 2023-01-10T14:47:57Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor tenant middleware shared helper behind feature flag
-- checksum: 8310c9c6ed6b67e9eb3389989e6882c1f044b30d6b4ff73921c37d68126a174f
+- kind: test
+- message: test: Add organization isolation query tests with better error codes
+- checksum: 0fc25a188ef092fb6d8420cc3309440ba762f08bb2a05317f4865cd49ca141b8
