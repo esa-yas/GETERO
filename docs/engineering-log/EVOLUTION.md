@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4642 / 37897
+Progress: 4643 / 37897
 
-- `2023-01-08T16:48:44Z` — **Priya Nair**: fix: Fix unique email constraint across tenants behind feature flag
 - `2023-01-08T18:07:26Z` — **Priya Nair**: chore: Pin pnpm workspace package versions
 - `2023-01-08T20:58:57Z` — **Noah Okonkwo**: perf: Reduce N+1 on team member listing
 - `2023-01-09T02:55:48Z` — **Leo Petrov**: Add department model and CRUD routes
@@ -44,3 +43,4 @@ Progress: 4642 / 37897
 - `2023-01-10T00:40:57Z` — **Marcus Webb**: docs: Document multi-tenancy isolation rules (#5640)
 - `2023-01-10T01:23:45Z` — **Amira Hassan**: refactor: Refactor tenant middleware shared helper (#5641)
 - `2023-01-10T03:26:06Z` — **Amira Hassan**: test: Add unit tests for password hashing helpers
+- `2023-01-10T03:41:19Z` — **Amira Hassan**: test: Add unit tests for password hashing helpers behind feature flag
