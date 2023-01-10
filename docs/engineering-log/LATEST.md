@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4664
-- when: 2023-01-10T16:50:17Z
+- commit_index: 4665
+- when: 2023-01-10T16:58:55Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Update contributing guidelines for API modules
-- checksum: 1f01d8728ac8cee367c92267a7d255cb71e4e6e04f17d0e091e4afec511972d3
+- kind: chore
+- message: Pin pnpm workspace package versions
+- checksum: 834d0020d2d396f6b0a8feb0092a2748eecd563bcc8bdfbd044180d3de0abad4
