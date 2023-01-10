@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4652
-- when: 2023-01-10T10:46:37Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 4653
+- when: 2023-01-10T11:12:30Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add RBAC deny-path coverage
-- checksum: 36d8d6c8247da061aac822dda5f5cb99ca54f0d2588802b2fb36dfc8f20d0347
+- kind: fix
+- message: Fix invite token expiry timezone bug in API gateway
+- checksum: 29b39361e6348c22a63e703377e51bb49e4102c6d33ded838168875c991d6133
