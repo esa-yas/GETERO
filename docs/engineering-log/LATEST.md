@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4673
-- when: 2023-01-10T19:43:39Z
+- commit_index: 4674
+- when: 2023-01-10T19:48:29Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: security
-- message: security: Rotate default JWT secrets in examples only (#5673)
-- checksum: 6a66393a83f595cdda0c527f20360746fddfaa711c6432b7a267a55c82606712
+- kind: refactor
+- message: refactor: Refactor auth service into modular handlers
+- checksum: 4971e4f0037b64b7fd640dfcc380b0e87b8bbdd44b24e9a2fda4e8d921b6df6b
