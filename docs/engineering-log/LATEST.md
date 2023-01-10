@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4656
-- when: 2023-01-10T11:35:55Z
+- commit_index: 4657
+- when: 2023-01-10T12:10:41Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Upgrade TypeScript toolchain in API gateway
-- checksum: dbf1c87a03da1eeab63da567b63b73e773d4970123c212dd9b4a525a54c7f6aa
+- kind: feat
+- message: feat: Add RBAC middleware for protected routes
+- checksum: 3375083f7fe5155acac75a15d2035a985681b58e06f1ff237a89c8675eacce13
