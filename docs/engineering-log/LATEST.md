@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4658
-- when: 2023-01-10T12:11:52Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 4659
+- when: 2023-01-10T13:52:14Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: feat
-- message: Add user authentication registration endpoint for multi-tenant path
-- checksum: 509169b701aad89a035dc007f02011400acb0acc40b58251f42c54d8d375fd70
+- kind: perf
+- message: Optimize organization membership lookup
+- checksum: ef9f2b3e2ae945091161f77cc7cd5e1eaa2a41665392985dfbbbde1c1b9bb9be
