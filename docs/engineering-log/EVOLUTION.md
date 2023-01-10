@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4661 / 37897
+Progress: 4662 / 37897
 
-- `2023-01-09T13:44:45Z` — **Priya Nair**: fix: Fix JWT expiry skew between api nodes
 - `2023-01-09T13:46:22Z` — **Theo Martin**: Add health check endpoints for API
 - `2023-01-09T15:11:30Z` — **Diego Alvarez**: Fix organizationId null on first login
 - `2023-01-09T16:14:00Z` — **Grace Osei**: perf: Reduce N+1 on team member listing (#5625)
@@ -44,3 +43,4 @@ Progress: 4661 / 37897
 - `2023-01-10T13:52:14Z` — **Grace Osei**: Optimize organization membership lookup
 - `2023-01-10T14:14:55Z` — **Grace Osei**: Refactor tenant middleware shared helper behind feature flag
 - `2023-01-10T14:47:57Z` — **Elena Rossi**: test: Add organization isolation query tests with better error codes
+- `2023-01-10T15:17:46Z` — **Grace Osei**: docs: Add ADR for JWT session strategy
