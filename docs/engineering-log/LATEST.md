@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4643
-- when: 2023-01-10T03:41:19Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 4644
+- when: 2023-01-10T04:24:20Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add unit tests for password hashing helpers behind feature flag
-- checksum: 4e50db5b2852a6d4657289d9f5a4dfbca12646ef10aab7e47db2d688a95f031c
+- kind: fix
+- message: fix: Fix invite token expiry timezone bug
+- checksum: aa8d88c2324c56e5a6b7650a4f8b8d2838e0a8508b29ba48634c82f0d987ca77
