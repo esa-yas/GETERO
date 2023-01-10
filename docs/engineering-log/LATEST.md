@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4645
-- when: 2023-01-10T07:43:59Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 4646
+- when: 2023-01-10T07:55:51Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add structured logging with request ids
-- checksum: dbaec37cd7ced37064c693a3506c56a6bea88b68f989360cd769e9fa7d7e12ff
+- message: feat: Add department model and CRUD routes
+- checksum: 841af2ab4d7043d137d26717c34ecbc698dae7e04f1d797e20912e0f73277e76
