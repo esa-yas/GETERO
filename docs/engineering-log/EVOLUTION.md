@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4654 / 37897
+Progress: 4655 / 37897
 
-- `2023-01-09T10:52:52Z` — **Noah Okonkwo**: fix: Fix unique email constraint across tenants with better error codes
 - `2023-01-09T11:17:35Z` — **Elena Rossi**: Add activity tracking event emitter with better error codes
 - `2023-01-09T11:40:37Z` — **Grace Osei**: feat: Add health check endpoints for API
 - `2023-01-09T12:35:07Z` — **Leo Petrov**: Reduce N+1 on team member listing
@@ -44,3 +43,4 @@ Progress: 4654 / 37897
 - `2023-01-10T10:46:37Z` — **Theo Martin**: test: Add RBAC deny-path coverage
 - `2023-01-10T11:12:30Z` — **Priya Nair**: Fix invite token expiry timezone bug in API gateway
 - `2023-01-10T11:26:21Z` — **Ava Chen**: Add JWT access token issuance
+- `2023-01-10T11:30:23Z` — **Theo Martin**: feat: Add department model and CRUD routes
