@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4663 / 37897
+Progress: 4664 / 37897
 
-- `2023-01-09T15:11:30Z` — **Diego Alvarez**: Fix organizationId null on first login
 - `2023-01-09T16:14:00Z` — **Grace Osei**: perf: Reduce N+1 on team member listing (#5625)
 - `2023-01-09T16:35:36Z` — **Leo Petrov**: fix: Fix department soft-delete filtering
 - `2023-01-09T17:06:29Z` — **Sofia Park**: test: Add auth login happy-path test
@@ -44,3 +43,4 @@ Progress: 4663 / 37897
 - `2023-01-10T14:47:57Z` — **Elena Rossi**: test: Add organization isolation query tests with better error codes
 - `2023-01-10T15:17:46Z` — **Grace Osei**: docs: Add ADR for JWT session strategy
 - `2023-01-10T16:38:46Z` — **Marcus Webb**: Add health check endpoints for API (#5663)
+- `2023-01-10T16:50:17Z` — **Jonah Blake**: docs: Update contributing guidelines for API modules
