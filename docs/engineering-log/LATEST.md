@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4655
-- when: 2023-01-10T11:30:23Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 4656
+- when: 2023-01-10T11:35:55Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add department model and CRUD routes
-- checksum: 41970057b1883772edfdd5086af72325b77d05d0f5b8340f5fd52d24df4672c8
+- kind: chore
+- message: chore: Upgrade TypeScript toolchain in API gateway
+- checksum: dbf1c87a03da1eeab63da567b63b73e773d4970123c212dd9b4a525a54c7f6aa
