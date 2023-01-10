@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4651 / 37897
+Progress: 4652 / 37897
 
-- `2023-01-09T08:47:11Z` — **Diego Alvarez**: Fix organizationId null on first login after incident review
 - `2023-01-09T09:18:26Z` — **Marcus Webb**: security: Add rate limiting to auth endpoints behind feature flag
 - `2023-01-09T10:39:51Z` — **Noah Okonkwo**: docs: Clarify local development bootstrap steps (#5614)
 - `2023-01-09T10:52:52Z` — **Noah Okonkwo**: fix: Fix unique email constraint across tenants with better error codes
@@ -44,3 +43,4 @@ Progress: 4651 / 37897
 - `2023-01-10T08:36:36Z` — **Amira Hassan**: Harden password policy validation in API gateway
 - `2023-01-10T10:25:11Z` — **Theo Martin**: fix: Fix invite token expiry timezone bug behind feature flag
 - `2023-01-10T10:31:10Z` — **Marcus Webb**: Add organization create/list API for multi-tenant path
+- `2023-01-10T10:46:37Z` — **Theo Martin**: test: Add RBAC deny-path coverage
