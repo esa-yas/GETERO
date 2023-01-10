@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4667
-- when: 2023-01-10T17:33:19Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 4668
+- when: 2023-01-10T17:39:26Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: feat
-- message: Add JWT access token issuance behind feature flag
-- checksum: 9faafe0c8fa56344bd98f25adb140a9cf344729d5e242d3d9489b6ee69140047
+- kind: docs
+- message: Clarify local development bootstrap steps for multi-tenant path
+- checksum: b6a7ce026419c3b31d6f55f2d7ab6fef149ac41b7d8781bad4d974bb1472e789

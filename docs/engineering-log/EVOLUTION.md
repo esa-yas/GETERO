@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4667 / 37897
+Progress: 4668 / 37897
 
-- `2023-01-09T17:28:15Z` — **Theo Martin**: Fix invite token expiry timezone bug behind feature flag
 - `2023-01-09T17:43:32Z` — **Sofia Park**: feat: Add monorepo workspace bootstrap across packages
 - `2023-01-09T17:52:05Z` — **Theo Martin**: Add structured logging with request ids behind feature flag
 - `2023-01-09T18:30:39Z` — **Marcus Webb**: fix: Fix password hash comparison timing leak path with better error codes
@@ -44,3 +43,4 @@ Progress: 4667 / 37897
 - `2023-01-10T16:58:55Z` — **Jonah Blake**: Pin pnpm workspace package versions
 - `2023-01-10T17:19:31Z` — **Theo Martin**: docs: Document multi-tenancy isolation rules in API gateway
 - `2023-01-10T17:33:19Z` — **Ava Chen**: Add JWT access token issuance behind feature flag
+- `2023-01-10T17:39:26Z` — **Diego Alvarez**: Clarify local development bootstrap steps for multi-tenant path
