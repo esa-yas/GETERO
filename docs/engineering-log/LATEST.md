@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4698
-- when: 2023-01-11T15:32:44Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 4699
+- when: 2023-01-11T15:53:03Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
 - kind: feat
-- message: Add activity tracking event emitter
-- checksum: 301d908cdc63f5b90c8d3253c11fd72ed02d30425f3e2469c35e4fe51897d861
+- message: Add role and permission seed data for multi-tenant path
+- checksum: 61644fdcdb80dfa56782c95f0321424ac1f655a33039acfc30f4c5cfbcdb0a07
