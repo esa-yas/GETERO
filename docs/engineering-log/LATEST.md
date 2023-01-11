@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4682
-- when: 2023-01-11T05:45:57Z
+- commit_index: 4683
+- when: 2023-01-11T05:50:30Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: chore
-- message: Adjust CI cache keys for node modules (#5682)
-- checksum: 54ef9ae6ba9c8fc8ce3f38c822add6431f82d520b8390026ff7558a0073c6f91
+- kind: fix
+- message: fix: Fix department soft-delete filtering
+- checksum: 67f6564301ccb0edea22dc00dcb65907e2bbf02e3bb81236874bff9bdd574242
