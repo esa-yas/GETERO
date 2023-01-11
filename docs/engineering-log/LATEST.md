@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4712
-- when: 2023-01-11T19:35:24Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 4713
+- when: 2023-01-11T21:07:54Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Add composite index on users.email across packages
-- checksum: 490360ed836ea6698c5bd6d7b035e4f976b44ede8bfdcf1da138fc84a9eb18db
+- kind: test
+- message: test: Add integration test for health endpoints
+- checksum: 7104c3fafb73014504724e9d486e625f7b0b57de2b166a1f24efc9f1c2ca6d10
