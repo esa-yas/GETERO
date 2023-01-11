@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4679
-- when: 2023-01-11T04:15:14Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 4680
+- when: 2023-01-11T05:08:59Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor auth service into modular handlers for multi-tenant path
-- checksum: e632b8275876b019cf9e2fcaf9ce654b50c8d28026395e8f098ea5372b5fdbca
+- kind: chore
+- message: Add prettier and editorconfig defaults
+- checksum: de560d10177de7fa97558e5ced7cc79d81765f3012959501606cbf5c6704a57c
