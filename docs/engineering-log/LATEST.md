@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4685
-- when: 2023-01-11T08:30:18Z
+- commit_index: 4686
+- when: 2023-01-11T08:30:21Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Extract pagination utility for list endpoints across packages
-- checksum: 519f8e5538b6531afd746252d7283173fe9fc2ecb19e639eaeaa3928bdcfbfad
+- kind: fix
+- message: Fix JWT expiry skew between api nodes (#5686)
+- checksum: 7c03505cf0de2bdc0c79a96a4000b500ab6ce6446d4cfa1b7a01b77778ffe7b5
