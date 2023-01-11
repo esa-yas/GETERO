@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4681
-- when: 2023-01-11T05:28:54Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 4682
+- when: 2023-01-11T05:45:57Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add OpenAPI swagger plugin registration
-- checksum: 2ff68b6cb65ed50657f1b5c39781e8d011b72cefe448b401fc807f873d662d75
+- kind: chore
+- message: Adjust CI cache keys for node modules (#5682)
+- checksum: 54ef9ae6ba9c8fc8ce3f38c822add6431f82d520b8390026ff7558a0073c6f91
