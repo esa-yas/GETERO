@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4690
-- when: 2023-01-11T10:45:56Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 4691
+- when: 2023-01-11T11:25:04Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: docs
-- message: Document multi-tenancy isolation rules in API gateway
-- checksum: 4f105b462e72513c3a12e68e8b4a061709f2bce29c6c4a8c2bc9c1a611a3339f
+- kind: feat
+- message: Add audit log table and write helper in API gateway
+- checksum: 6bc6b2ada5bbf82d07b7137923fd5a75640ad92637070bd8142b90fe794ff141
