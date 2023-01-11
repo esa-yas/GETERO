@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4703
-- when: 2023-01-11T17:20:03Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 4704
+- when: 2023-01-11T17:45:13Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix organizationId null on first login after incident review
-- checksum: 2ed8169277df9015e314ee826b189616c78f51b8833f26575f10e7a2c6b19129
+- kind: test
+- message: Add organization isolation query tests for multi-tenant path
+- checksum: 43b4d981be377f0d076f88cecd51863995467ab4ef0177cb06fd7665067419fc
