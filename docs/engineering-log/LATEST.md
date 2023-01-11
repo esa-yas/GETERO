@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4684
-- when: 2023-01-11T07:48:06Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 4685
+- when: 2023-01-11T08:30:18Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: feat
-- message: Add environment config validation with zod
-- checksum: f98b91e7037b41720a37322e641c7c5631f6b42b72d14c5dcb0253b3b38fcdc7
+- kind: refactor
+- message: refactor: Extract pagination utility for list endpoints across packages
+- checksum: 519f8e5538b6531afd746252d7283173fe9fc2ecb19e639eaeaa3928bdcfbfad
