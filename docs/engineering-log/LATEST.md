@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4683
-- when: 2023-01-11T05:50:30Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 4684
+- when: 2023-01-11T07:48:06Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix department soft-delete filtering
-- checksum: 67f6564301ccb0edea22dc00dcb65907e2bbf02e3bb81236874bff9bdd574242
+- kind: feat
+- message: Add environment config validation with zod
+- checksum: f98b91e7037b41720a37322e641c7c5631f6b42b72d14c5dcb0253b3b38fcdc7
