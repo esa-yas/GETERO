@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4699
-- when: 2023-01-11T15:53:03Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 4700
+- when: 2023-01-11T16:02:23Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: feat
-- message: Add role and permission seed data for multi-tenant path
-- checksum: 61644fdcdb80dfa56782c95f0321424ac1f655a33039acfc30f4c5cfbcdb0a07
+- kind: fix
+- message: fix: Fix session refresh race on concurrent tabs for multi-tenant path
+- checksum: c7eb4d694115b7b14ea2fb784c1fe104052426f531f9f81b5c3060db9a403473
