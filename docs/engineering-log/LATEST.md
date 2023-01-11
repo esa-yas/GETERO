@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4706
-- when: 2023-01-11T18:17:28Z
+- commit_index: 4707
+- when: 2023-01-11T18:28:21Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Adjust CI cache keys for node modules
-- checksum: 5b476121dc5eb6e276a6585935644e824c782e13edd875ae908828af6f2d9937
+- kind: refactor
+- message: Refactor auth service into modular handlers
+- checksum: 13e2589cc857b7ad5a91fe5b5ccd2c657927b675f3d87106581b4d455750d012
