@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4700
-- when: 2023-01-11T16:02:23Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 4701
+- when: 2023-01-11T16:32:38Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix session refresh race on concurrent tabs for multi-tenant path
-- checksum: c7eb4d694115b7b14ea2fb784c1fe104052426f531f9f81b5c3060db9a403473
+- kind: perf
+- message: perf: Reduce N+1 on team member listing behind feature flag
+- checksum: c97adb712c222e5dc380c8328a49de113d48e8e6d4f4328dc48e02ea40a65a86
