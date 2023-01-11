@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4710 / 37897
+Progress: 4711 / 37897
 
-- `2023-01-10T18:30:49Z` — **Elena Rossi**: security: Sanitize error messages in production mode
 - `2023-01-10T19:25:25Z` — **Kai Nakamura**: refactor: Refactor tenant middleware shared helper (#5672)
 - `2023-01-10T19:43:39Z` — **Sofia Park**: security: Rotate default JWT secrets in examples only (#5673)
 - `2023-01-10T19:48:29Z` — **Sofia Park**: refactor: Refactor auth service into modular handlers
@@ -44,3 +43,4 @@ Progress: 4710 / 37897
 - `2023-01-11T18:29:20Z` — **Diego Alvarez**: perf: Optimize organization membership lookup after incident review
 - `2023-01-11T18:58:43Z` — **Priya Nair**: perf: Optimize organization membership lookup
 - `2023-01-11T19:07:22Z` — **Grace Osei**: test: Add unit tests for password hashing helpers for multi-tenant path
+- `2023-01-11T19:19:20Z` — **Sofia Park**: perf: Add composite index on users.email behind feature flag
