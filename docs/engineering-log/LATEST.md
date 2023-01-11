@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4688
-- when: 2023-01-11T10:33:39Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 4689
+- when: 2023-01-11T10:42:07Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: chore
-- message: Adjust CI cache keys for node modules
-- checksum: bca5e4a594b7f875bb72f59ded5bb31f8ade7852abc898083d18f4508e74bcbd
+- kind: refactor
+- message: refactor: Refactor error response envelope format (#5689)
+- checksum: f28b110e7d39c24cbcd30e649567dc5584c3ca16f912505f2dcfd828101b0e83
