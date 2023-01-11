@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4707
-- when: 2023-01-11T18:28:21Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 4708
+- when: 2023-01-11T18:29:20Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor auth service into modular handlers
-- checksum: 13e2589cc857b7ad5a91fe5b5ccd2c657927b675f3d87106581b4d455750d012
+- kind: perf
+- message: perf: Optimize organization membership lookup after incident review
+- checksum: 3fdffba31568490eb1a65dde230f56ac9df08443f08600b0ac3b9131c8eb6fde
