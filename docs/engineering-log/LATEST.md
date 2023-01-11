@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4680
-- when: 2023-01-11T05:08:59Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 4681
+- when: 2023-01-11T05:28:54Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: chore
-- message: Add prettier and editorconfig defaults
-- checksum: de560d10177de7fa97558e5ced7cc79d81765f3012959501606cbf5c6704a57c
+- kind: feat
+- message: feat: Add OpenAPI swagger plugin registration
+- checksum: 2ff68b6cb65ed50657f1b5c39781e8d011b72cefe448b401fc807f873d662d75
