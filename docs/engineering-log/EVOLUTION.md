@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4692 / 37897
+Progress: 4693 / 37897
 
-- `2023-01-10T11:12:30Z` — **Priya Nair**: Fix invite token expiry timezone bug in API gateway
 - `2023-01-10T11:26:21Z` — **Ava Chen**: Add JWT access token issuance
 - `2023-01-10T11:30:23Z` — **Theo Martin**: feat: Add department model and CRUD routes
 - `2023-01-10T11:35:55Z` — **Elena Rossi**: chore: Upgrade TypeScript toolchain in API gateway
@@ -44,3 +43,4 @@ Progress: 4692 / 37897
 - `2023-01-11T10:45:56Z` — **Hannah Lind**: Document multi-tenancy isolation rules in API gateway
 - `2023-01-11T11:25:04Z` — **Grace Osei**: Add audit log table and write helper in API gateway
 - `2023-01-11T11:33:33Z` — **Sofia Park**: Add auth login happy-path test
+- `2023-01-11T13:23:48Z` — **Noah Okonkwo**: Fix JWT expiry skew between api nodes across packages
