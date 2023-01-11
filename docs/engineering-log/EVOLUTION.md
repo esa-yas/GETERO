@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4704 / 37897
+Progress: 4705 / 37897
 
-- `2023-01-10T16:58:55Z` — **Jonah Blake**: Pin pnpm workspace package versions
 - `2023-01-10T17:19:31Z` — **Theo Martin**: docs: Document multi-tenancy isolation rules in API gateway
 - `2023-01-10T17:33:19Z` — **Ava Chen**: Add JWT access token issuance behind feature flag
 - `2023-01-10T17:39:26Z` — **Diego Alvarez**: Clarify local development bootstrap steps for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 4704 / 37897
 - `2023-01-11T17:12:17Z` — **Jonah Blake**: Adjust CI cache keys for node modules for multi-tenant path
 - `2023-01-11T17:20:03Z` — **Jonah Blake**: fix: Fix organizationId null on first login after incident review
 - `2023-01-11T17:45:13Z` — **Sofia Park**: Add organization isolation query tests for multi-tenant path
+- `2023-01-11T18:03:14Z` — **Kai Nakamura**: test: Add RBAC deny-path coverage (#5705)
