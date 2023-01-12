@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4727
-- when: 2023-01-12T13:02:14Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 4728
+- when: 2023-01-12T13:27:53Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add tenant context resolver from JWT claims after incident review
-- checksum: 249e5a65a297aaf28538ab30cac8501b53451acabb96dbf27d8e5c3c12761337
+- message: Add initial Prisma schema for organizations
+- checksum: 4d76ebc84d0b85919f8d907f58ef7b44836f557e5ec182a5390aeb1f1e48654a
