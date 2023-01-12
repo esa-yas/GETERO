@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4716
-- when: 2023-01-12T00:37:48Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 4717
+- when: 2023-01-12T02:37:40Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Optimize organization membership lookup (#5716)
-- checksum: 0265a01ffc512a99771f048e36e25d1195f0a0ff938d59d6488f02196f6e3f75
+- kind: docs
+- message: docs: Document multi-tenancy isolation rules behind feature flag
+- checksum: 544839d7dd6e01f717038216be998779b251f2d5f0be00531a9ea072b189d9f7
