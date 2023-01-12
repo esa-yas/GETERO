@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4725 / 37897
+Progress: 4726 / 37897
 
-- `2023-01-11T08:30:21Z` — **Noah Okonkwo**: Fix JWT expiry skew between api nodes (#5686)
 - `2023-01-11T09:06:46Z` — **Ava Chen**: feat: Add role and permission seed data
 - `2023-01-11T10:33:39Z` — **Grace Osei**: Adjust CI cache keys for node modules
 - `2023-01-11T10:42:07Z` — **Jonah Blake**: refactor: Refactor error response envelope format (#5689)
@@ -44,3 +43,4 @@ Progress: 4725 / 37897
 - `2023-01-12T10:29:09Z` — **Jonah Blake**: perf: Optimize organization membership lookup
 - `2023-01-12T11:05:24Z` — **Marcus Webb**: Add prettier and editorconfig defaults with better error codes
 - `2023-01-12T12:09:24Z` — **Marcus Webb**: Add Next.js app shell and routing
+- `2023-01-12T12:23:50Z` — **Grace Osei**: Add rate limiting to auth endpoints after incident review

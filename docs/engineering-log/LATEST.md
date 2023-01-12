@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4725
-- when: 2023-01-12T12:09:24Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 4726
+- when: 2023-01-12T12:23:50Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: feat
-- message: Add Next.js app shell and routing
-- checksum: 0ce9c7a2664d90840bd277fc03608c30f19436d0e637baa1a29cea0853fbb5f7
+- kind: security
+- message: Add rate limiting to auth endpoints after incident review
+- checksum: 9ae36cdc3ce3ebd9d6ce0adfa57cf792c6d65680b56d2c94ad6379e9067b374b
