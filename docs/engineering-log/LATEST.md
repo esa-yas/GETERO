@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4719
-- when: 2023-01-12T06:50:03Z
+- commit_index: 4720
+- when: 2023-01-12T08:54:30Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: test
-- message: Add organization isolation query tests across packages
-- checksum: 516d5a21fb5e0dea028f1f019a25bf26d32bee6d4788c8d0e6e956b299550b5b
+- kind: docs
+- message: Clarify local development bootstrap steps in API gateway
+- checksum: bba04baae3de499a87b5e695370dd492019064f96438074b7f60fe5afaa7416a

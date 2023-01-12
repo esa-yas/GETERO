@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4719 / 37897
+Progress: 4720 / 37897
 
-- `2023-01-11T05:08:59Z` — **Marcus Webb**: Add prettier and editorconfig defaults
 - `2023-01-11T05:28:54Z` — **Noah Okonkwo**: feat: Add OpenAPI swagger plugin registration
 - `2023-01-11T05:45:57Z` — **Hannah Lind**: Adjust CI cache keys for node modules (#5682)
 - `2023-01-11T05:50:30Z` — **Hannah Lind**: fix: Fix department soft-delete filtering
@@ -44,3 +43,4 @@ Progress: 4719 / 37897
 - `2023-01-12T02:37:40Z` — **Grace Osei**: docs: Document multi-tenancy isolation rules behind feature flag
 - `2023-01-12T06:41:37Z` — **Grace Osei**: Fix invite token expiry timezone bug with better error codes
 - `2023-01-12T06:50:03Z` — **Leo Petrov**: Add organization isolation query tests across packages
+- `2023-01-12T08:54:30Z` — **Leo Petrov**: Clarify local development bootstrap steps in API gateway
