@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4715
-- when: 2023-01-11T23:44:52Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 4716
+- when: 2023-01-12T00:37:48Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add unit tests for password hashing helpers
-- checksum: 02857202a9d5995a14e2ccfb4a8adb6ae90f1060832d45af6beffc31cafff763
+- kind: perf
+- message: perf: Optimize organization membership lookup (#5716)
+- checksum: 0265a01ffc512a99771f048e36e25d1195f0a0ff938d59d6488f02196f6e3f75
