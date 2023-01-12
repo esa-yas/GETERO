@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4720
-- when: 2023-01-12T08:54:30Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 4721
+- when: 2023-01-12T08:56:21Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: docs
-- message: Clarify local development bootstrap steps in API gateway
-- checksum: bba04baae3de499a87b5e695370dd492019064f96438074b7f60fe5afaa7416a
+- kind: feat
+- message: feat: Add team membership association table (#5721)
+- checksum: 7d94711b386fb1a317baf3dd46cfb301350e22ab143051d2433854942140da8c
