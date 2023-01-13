@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4751 / 37897
+Progress: 4752 / 37897
 
-- `2023-01-11T19:35:24Z` — **Hannah Lind**: perf: Add composite index on users.email across packages
 - `2023-01-11T21:07:54Z` — **Sofia Park**: test: Add integration test for health endpoints
 - `2023-01-11T21:55:26Z` — **Leo Petrov**: Fix organizationId null on first login
 - `2023-01-11T23:44:52Z` — **Grace Osei**: test: Add unit tests for password hashing helpers
@@ -44,3 +43,4 @@ Progress: 4751 / 37897
 - `2023-01-13T08:27:05Z` — **Sofia Park**: refactor: Extract pagination utility for list endpoints
 - `2023-01-13T09:03:22Z` — **Elena Rossi**: Add tenant context resolver from JWT claims in API gateway
 - `2023-01-13T09:20:57Z` — **Hannah Lind**: Add audit log table and write helper after incident review
+- `2023-01-13T09:26:52Z` — **Elena Rossi**: Harden password policy validation in API gateway
