@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4741
-- when: 2023-01-13T05:32:19Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 4742
+- when: 2023-01-13T05:51:07Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add OpenAPI swagger plugin registration (#5741)
-- checksum: fa8a514b882bac313d1febda36eb5a7a17a6aeb96ba993dcb3f1d443f3f51027
+- message: feat: Add PostgreSQL docker compose service behind feature flag
+- checksum: fe7154e29aeae6a047f8ceb2196516cc0daad3a52b10c36d6ecf263b428639b6
