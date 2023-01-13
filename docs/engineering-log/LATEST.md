@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4738
-- when: 2023-01-13T01:47:48Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 4739
+- when: 2023-01-13T01:53:12Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
 - kind: test
-- message: test: Add unit tests for password hashing helpers after incident review
-- checksum: 54d35fba6d08a0bb0535048a2c011810821863061cea8c931a2266189618c1c4
+- message: Add organization isolation query tests after incident review
+- checksum: 7edced3095b3c518a861dc81c2c35da80f15e0d74880848403d29575ad8bf1e9
