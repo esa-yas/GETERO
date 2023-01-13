@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4755 / 37897
+Progress: 4756 / 37897
 
-- `2023-01-12T00:37:48Z` — **Amira Hassan**: perf: Optimize organization membership lookup (#5716)
 - `2023-01-12T02:37:40Z` — **Grace Osei**: docs: Document multi-tenancy isolation rules behind feature flag
 - `2023-01-12T06:41:37Z` — **Grace Osei**: Fix invite token expiry timezone bug with better error codes
 - `2023-01-12T06:50:03Z` — **Leo Petrov**: Add organization isolation query tests across packages
@@ -44,3 +43,4 @@ Progress: 4755 / 37897
 - `2023-01-13T10:41:17Z` — **Leo Petrov**: Fix invite token expiry timezone bug with better error codes
 - `2023-01-13T10:48:42Z` — **Jonah Blake**: Pin pnpm workspace package versions
 - `2023-01-13T11:18:11Z` — **Riley Brooks**: perf: Add composite index on users.email for multi-tenant path
+- `2023-01-13T11:47:44Z` — **Riley Brooks**: Restructure packages shared types layout for multi-tenant path
