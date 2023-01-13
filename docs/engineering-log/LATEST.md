@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4739
-- when: 2023-01-13T01:53:12Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 4740
+- when: 2023-01-13T01:55:15Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: test
-- message: Add organization isolation query tests after incident review
-- checksum: 7edced3095b3c518a861dc81c2c35da80f15e0d74880848403d29575ad8bf1e9
+- kind: chore
+- message: chore: Upgrade TypeScript toolchain
+- checksum: bcbe6cc1b2fd19d0b678bd86c8f60b04e1789aef540a67fab72ae904ae10d657
