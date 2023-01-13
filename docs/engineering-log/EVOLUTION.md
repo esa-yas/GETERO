@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4754 / 37897
+Progress: 4755 / 37897
 
-- `2023-01-11T23:44:52Z` — **Grace Osei**: test: Add unit tests for password hashing helpers
 - `2023-01-12T00:37:48Z` — **Amira Hassan**: perf: Optimize organization membership lookup (#5716)
 - `2023-01-12T02:37:40Z` — **Grace Osei**: docs: Document multi-tenancy isolation rules behind feature flag
 - `2023-01-12T06:41:37Z` — **Grace Osei**: Fix invite token expiry timezone bug with better error codes
@@ -44,3 +43,4 @@ Progress: 4754 / 37897
 - `2023-01-13T09:26:52Z` — **Elena Rossi**: Harden password policy validation in API gateway
 - `2023-01-13T10:41:17Z` — **Leo Petrov**: Fix invite token expiry timezone bug with better error codes
 - `2023-01-13T10:48:42Z` — **Jonah Blake**: Pin pnpm workspace package versions
+- `2023-01-13T11:18:11Z` — **Riley Brooks**: perf: Add composite index on users.email for multi-tenant path

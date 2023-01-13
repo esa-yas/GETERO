@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4754
-- when: 2023-01-13T10:48:42Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 4755
+- when: 2023-01-13T11:18:11Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: chore
-- message: Pin pnpm workspace package versions
-- checksum: 89dbcef8137ba8aa9371e7d8c9bad3e2b2f6ad85e3970a4f9aaec4dddde0f8d2
+- kind: perf
+- message: perf: Add composite index on users.email for multi-tenant path
+- checksum: 8d05bebc585d723ed5fa46daebb7896a3aeb832e6e4cc11ce1a596767dd229b8
