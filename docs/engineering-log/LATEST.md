@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4765
-- when: 2023-01-13T16:23:57Z
+- commit_index: 4766
+- when: 2023-01-13T16:48:56Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
 - kind: feat
-- message: Add role and permission seed data in API gateway
-- checksum: 8ae950a00c567e422f44ad7280944f59b147182458295f741c10ebb7ec6dfd77
+- message: feat: Add tenant context resolver from JWT claims
+- checksum: 593a78cbcfb2a30c89e7e2c242899523db32deae81b80e21ccbb89072fa5603c
