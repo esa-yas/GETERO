@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4769
-- when: 2023-01-13T19:10:23Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 4770
+- when: 2023-01-13T20:03:55Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add department model and CRUD routes
-- checksum: a97988b2f36eb9d2d240b7ddd5ba47a07da4f5b043fc9ac056b9de93d23ea0b2
+- kind: refactor
+- message: Refactor tenant middleware shared helper across packages
+- checksum: 60bbc3c7fd7d81c6ac701498917acd8b6e2af81cf348123e55640b0b296c94c4
