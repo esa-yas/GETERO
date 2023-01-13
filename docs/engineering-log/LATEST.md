@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4770
-- when: 2023-01-13T20:03:55Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 4771
+- when: 2023-01-13T20:08:51Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor tenant middleware shared helper across packages
-- checksum: 60bbc3c7fd7d81c6ac701498917acd8b6e2af81cf348123e55640b0b296c94c4
+- kind: test
+- message: Add auth login happy-path test across packages
+- checksum: f95c7485d255e9da4e7fe1c4ad11df5bf56cf0f94aae541a1f2ee950c354c268
