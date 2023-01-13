@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4757 / 37897
+Progress: 4758 / 37897
 
-- `2023-01-12T06:41:37Z` — **Grace Osei**: Fix invite token expiry timezone bug with better error codes
 - `2023-01-12T06:50:03Z` — **Leo Petrov**: Add organization isolation query tests across packages
 - `2023-01-12T08:54:30Z` — **Leo Petrov**: Clarify local development bootstrap steps in API gateway
 - `2023-01-12T08:56:21Z` — **Priya Nair**: feat: Add team membership association table (#5721)
@@ -44,3 +43,4 @@ Progress: 4757 / 37897
 - `2023-01-13T11:18:11Z` — **Riley Brooks**: perf: Add composite index on users.email for multi-tenant path
 - `2023-01-13T11:47:44Z` — **Riley Brooks**: Restructure packages shared types layout for multi-tenant path
 - `2023-01-13T11:54:50Z` — **Sofia Park**: feat: Add JWT access token issuance after incident review
+- `2023-01-13T12:17:22Z` — **Riley Brooks**: Add ADR for JWT session strategy in API gateway
