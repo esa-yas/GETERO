@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4775
-- when: 2023-01-14T09:08:39Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 4776
+- when: 2023-01-14T12:44:15Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add unit tests for password hashing helpers (#5775)
-- checksum: b9fbf3182b4e6e99b6d4a04ff1ce02be1b3c7e62475dd9b5e9bc895aa167a723
+- kind: docs
+- message: Add ADR for JWT session strategy
+- checksum: 61e77346c639d0df43ddb7572e4341f83c39b7d5fe1f9ca502bd9ebce9853e36

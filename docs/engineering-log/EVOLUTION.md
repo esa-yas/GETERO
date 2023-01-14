@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4775 / 37897
+Progress: 4776 / 37897
 
-- `2023-01-12T20:32:36Z` — **Ava Chen**: feat: Add refresh token rotation scaffold
 - `2023-01-13T01:12:17Z` — **Amira Hassan**: Add prettier and editorconfig defaults
 - `2023-01-13T01:47:48Z` — **Amira Hassan**: test: Add unit tests for password hashing helpers after incident review
 - `2023-01-13T01:53:12Z` — **Sofia Park**: Add organization isolation query tests after incident review
@@ -44,3 +43,4 @@ Progress: 4775 / 37897
 - `2023-01-14T05:21:10Z` — **Jonah Blake**: Add health check endpoints for API
 - `2023-01-14T08:35:28Z` — **Riley Brooks**: Document architecture decision for monorepo across packages
 - `2023-01-14T09:08:39Z` — **Sofia Park**: test: Add unit tests for password hashing helpers (#5775)
+- `2023-01-14T12:44:15Z` — **Hannah Lind**: Add ADR for JWT session strategy
