@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4777
-- when: 2023-01-14T12:49:29Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 4778
+- when: 2023-01-14T15:01:36Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add login page and auth form validation after incident review
-- checksum: d52f0e9207830fa7aae757438e810bab3a7865e319467ada2092241faa041ce9
+- kind: test
+- message: test: Add unit tests for password hashing helpers with better error codes
+- checksum: 6892e255ac0fa12cc2cc1f5c3ad072a82f118f0f7d0636c948cf64da18d3fcfe
