@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4779
-- when: 2023-01-14T15:12:46Z
+- commit_index: 4780
+- when: 2023-01-14T16:22:11Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: docs
-- message: Document architecture decision for monorepo across packages
-- checksum: 3174fe88eaf4a2b8548164749c6bfae6ca11090da3b949eeb37e65e3107cc54c
+- kind: fix
+- message: Fix CORS credentials for local web origin
+- checksum: bbdb3cfafa174eaf0289c8f1b8f2097c5d9ed2372e749b0a68b6e0be8ab032dc
