@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4776
-- when: 2023-01-14T12:44:15Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 4777
+- when: 2023-01-14T12:49:29Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: docs
-- message: Add ADR for JWT session strategy
-- checksum: 61e77346c639d0df43ddb7572e4341f83c39b7d5fe1f9ca502bd9ebce9853e36
+- kind: feat
+- message: feat: Add login page and auth form validation after incident review
+- checksum: d52f0e9207830fa7aae757438e810bab3a7865e319467ada2092241faa041ce9
