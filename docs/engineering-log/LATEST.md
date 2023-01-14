@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4782
-- when: 2023-01-14T17:43:58Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 4783
+- when: 2023-01-14T20:18:42Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: feat
-- message: Add department model and CRUD routes (#5782)
-- checksum: 8372780a88d3fe654f5427f642392e0ef173ab61ac824b8057eab760239ae3ce
+- kind: docs
+- message: docs: Document architecture decision for monorepo after incident review
+- checksum: 83dc653ceef56b2bcc0efb4d3200f18528d975b8d9e918f4d9b29faf4776083d
