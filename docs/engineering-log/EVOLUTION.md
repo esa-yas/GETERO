@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4783 / 37897
+Progress: 4784 / 37897
 
-- `2023-01-13T06:21:22Z` — **Jonah Blake**: feat: Add user authentication registration endpoint for multi-tenant path
 - `2023-01-13T07:40:17Z` — **Kai Nakamura**: refactor: Refactor auth service into modular handlers
 - `2023-01-13T07:50:12Z` — **Kai Nakamura**: Add integration test for health endpoints
 - `2023-01-13T08:05:23Z` — **Kai Nakamura**: chore: Adjust CI cache keys for node modules
@@ -44,3 +43,4 @@ Progress: 4783 / 37897
 - `2023-01-14T17:31:13Z` — **Elena Rossi**: Document architecture decision for monorepo for multi-tenant path
 - `2023-01-14T17:43:58Z` — **Hannah Lind**: Add department model and CRUD routes (#5782)
 - `2023-01-14T20:18:42Z` — **Jonah Blake**: docs: Document architecture decision for monorepo after incident review
+- `2023-01-14T22:45:52Z` — **Priya Nair**: Fix unique email constraint across tenants (#5784)
