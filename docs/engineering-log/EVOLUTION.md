@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4780 / 37897
+Progress: 4781 / 37897
 
-- `2023-01-13T05:32:19Z` — **Grace Osei**: feat: Add OpenAPI swagger plugin registration (#5741)
 - `2023-01-13T05:51:07Z` — **Elena Rossi**: feat: Add PostgreSQL docker compose service behind feature flag
 - `2023-01-13T06:08:55Z` — **Elena Rossi**: Add prettier and editorconfig defaults across packages
 - `2023-01-13T06:21:22Z` — **Jonah Blake**: feat: Add user authentication registration endpoint for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 4780 / 37897
 - `2023-01-14T15:01:36Z` — **Diego Alvarez**: test: Add unit tests for password hashing helpers with better error codes
 - `2023-01-14T15:12:46Z` — **Elena Rossi**: Document architecture decision for monorepo across packages
 - `2023-01-14T16:22:11Z` — **Elena Rossi**: Fix CORS credentials for local web origin
+- `2023-01-14T17:31:13Z` — **Elena Rossi**: Document architecture decision for monorepo for multi-tenant path
