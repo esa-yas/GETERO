@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4773
-- when: 2023-01-14T05:21:10Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 4774
+- when: 2023-01-14T08:35:28Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: feat
-- message: Add health check endpoints for API
-- checksum: 9302ba4191948ec1d186c984a8270fc59178b748a0d807ca77c857eabac9404e
+- kind: docs
+- message: Document architecture decision for monorepo across packages
+- checksum: ec260663f7e22dbf213bbe097a80c16d3011975c2d5f0dc0bf6828ddf925f009
