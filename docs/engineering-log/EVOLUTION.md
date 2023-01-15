@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4787 / 37897
+Progress: 4788 / 37897
 
-- `2023-01-13T08:21:03Z` — **Elena Rossi**: Adjust CI cache keys for node modules
 - `2023-01-13T08:27:05Z` — **Sofia Park**: refactor: Extract pagination utility for list endpoints
 - `2023-01-13T09:03:22Z` — **Elena Rossi**: Add tenant context resolver from JWT claims in API gateway
 - `2023-01-13T09:20:57Z` — **Hannah Lind**: Add audit log table and write helper after incident review
@@ -44,3 +43,4 @@ Progress: 4787 / 37897
 - `2023-01-15T04:24:26Z` — **Sofia Park**: fix: Fix CORS credentials for local web origin
 - `2023-01-15T06:01:43Z` — **Kai Nakamura**: refactor: Extract pagination utility for list endpoints across packages
 - `2023-01-15T07:22:29Z` — **Noah Okonkwo**: Add user authentication registration endpoint for multi-tenant path
+- `2023-01-15T08:39:36Z` — **Sofia Park**: docs: Clarify local development bootstrap steps (#5788)
