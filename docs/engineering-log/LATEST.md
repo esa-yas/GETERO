@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4791
-- when: 2023-01-15T13:21:45Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 4792
+- when: 2023-01-15T14:09:21Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Add prettier and editorconfig defaults in API gateway
-- checksum: 7f53ee76a0a300a996e3ac91a8d1a312a654ea23092db5bb49c7df753cd499ab
+- kind: fix
+- message: fix: Fix organizationId null on first login in API gateway
+- checksum: b064792694aa05a105236e77cd057ec229e925aac97c0f19a440b182285d9949
