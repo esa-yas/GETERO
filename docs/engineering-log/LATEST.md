@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4789
-- when: 2023-01-15T12:18:55Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 4790
+- when: 2023-01-15T12:32:34Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add RBAC deny-path coverage with better error codes
-- checksum: a584c872f3d88fb5adac386fe03ecf5dd5eb3af05f02ec618e7c923cab9642f3
+- kind: security
+- message: security: Enforce helmet security headers on API
+- checksum: 02c57f9de13d478b91bcacf15119a0b6c0af94217f7cea907dd70d41e5565424
