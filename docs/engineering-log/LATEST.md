@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4792
-- when: 2023-01-15T14:09:21Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 4793
+- when: 2023-01-15T14:29:44Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix organizationId null on first login in API gateway
-- checksum: b064792694aa05a105236e77cd057ec229e925aac97c0f19a440b182285d9949
+- kind: feat
+- message: feat: Add structured logging with request ids
+- checksum: 18fb56fd11cb57b8f7e1160b3c2096432d11dfc7e62aa48e3fb5f21836e95511
