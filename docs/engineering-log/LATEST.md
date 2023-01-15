@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4795
-- when: 2023-01-15T17:22:13Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 4796
+- when: 2023-01-15T19:27:54Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: chore
-- message: Adjust CI cache keys for node modules
-- checksum: a414a8cf11771b69aad3b11c2f4e15c1ded62e4137a8c3048517c66353e823d0
+- kind: docs
+- message: Document architecture decision for monorepo across packages
+- checksum: 6823addde57525cf951eb05b87802e637b77cae7993db0cc46510e854d6dd733
