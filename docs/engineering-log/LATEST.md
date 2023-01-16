@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4822
-- when: 2023-01-16T21:28:00Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 4823
+- when: 2023-01-16T22:23:52Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add auth login happy-path test for multi-tenant path
-- checksum: e6d66ffbb169e13da315694e9fcbf29d9d4f524e1b6c79869eb5492197254998
+- kind: security
+- message: Rotate default JWT secrets in examples only across packages
+- checksum: 48470403edac641463549cfc1d968787009aca571b104ca49ec3c5275555cf26
