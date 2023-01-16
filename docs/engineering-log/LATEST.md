@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4805
-- when: 2023-01-16T10:10:14Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 4806
+- when: 2023-01-16T10:53:51Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
 - kind: refactor
-- message: Restructure packages shared types layout
-- checksum: 8cb0769f50bfa4adaa7019d5674c2b0ec0b29f238ed6f24fc321cd92259de3c8
+- message: Simplify organization repository queries
+- checksum: dc6872d7f4ebe117858b9870ce97b6dcd033a91c21cf322db96783a0709b80b7
