@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4806
-- when: 2023-01-16T10:53:51Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 4807
+- when: 2023-01-16T11:25:05Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: refactor
-- message: Simplify organization repository queries
-- checksum: dc6872d7f4ebe117858b9870ce97b6dcd033a91c21cf322db96783a0709b80b7
+- kind: perf
+- message: perf: Add composite index on users.email behind feature flag
+- checksum: aca22c0bbf06192027e1d3e0b5991d362fd201129af385964775ebf744251782
