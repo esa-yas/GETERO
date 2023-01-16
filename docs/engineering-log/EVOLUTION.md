@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4800 / 37897
+Progress: 4801 / 37897
 
-- `2023-01-13T14:47:57Z` — **Ava Chen**: fix: Fix CORS credentials for local web origin behind feature flag
 - `2023-01-13T15:00:53Z` — **Marcus Webb**: test: Add integration test for health endpoints after incident review
 - `2023-01-13T15:23:48Z` — **Theo Martin**: test: Add organization isolation query tests across packages
 - `2023-01-13T15:47:18Z` — **Theo Martin**: Fix unique email constraint across tenants
@@ -44,3 +43,4 @@ Progress: 4800 / 37897
 - `2023-01-16T04:00:49Z` — **Noah Okonkwo**: feat: Add audit log table and write helper with better error codes
 - `2023-01-16T05:26:26Z` — **Hannah Lind**: feat: Add Next.js app shell and routing with better error codes
 - `2023-01-16T09:12:42Z` — **Theo Martin**: feat: Add tenant context resolver from JWT claims
+- `2023-01-16T09:16:10Z` — **Theo Martin**: chore: Add prettier and editorconfig defaults
