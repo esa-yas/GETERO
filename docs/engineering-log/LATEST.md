@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4816
-- when: 2023-01-16T17:47:42Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 4817
+- when: 2023-01-16T18:26:48Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: test
-- message: Add organization isolation query tests across packages
-- checksum: 179c4dea14fc4b35c70a7ae4d8eb740eab5027c8e4d801472865e234750cb14d
+- kind: feat
+- message: Add audit log table and write helper
+- checksum: 54d3044fcbeb3e1794c3344b0ba90c81214b9fb30191f6c4209f11d0370f3c30
