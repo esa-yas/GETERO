@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4807
-- when: 2023-01-16T11:25:05Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 4808
+- when: 2023-01-16T12:14:37Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Add composite index on users.email behind feature flag
-- checksum: aca22c0bbf06192027e1d3e0b5991d362fd201129af385964775ebf744251782
+- kind: feat
+- message: Add tenant context resolver from JWT claims behind feature flag
+- checksum: 2129379130fb05210275c5bc56c27fc41fc2ca1235f2eba80e064ab8a071f11e

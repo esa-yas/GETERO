@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4807 / 37897
+Progress: 4808 / 37897
 
-- `2023-01-13T18:20:13Z` — **Marcus Webb**: feat: Add activity tracking event emitter
 - `2023-01-13T19:10:23Z` — **Theo Martin**: feat: Add department model and CRUD routes
 - `2023-01-13T20:03:55Z` — **Diego Alvarez**: Refactor tenant middleware shared helper across packages
 - `2023-01-13T20:08:51Z` — **Marcus Webb**: Add auth login happy-path test across packages
@@ -44,3 +43,4 @@ Progress: 4807 / 37897
 - `2023-01-16T10:10:14Z` — **Leo Petrov**: Restructure packages shared types layout
 - `2023-01-16T10:53:51Z` — **Noah Okonkwo**: Simplify organization repository queries
 - `2023-01-16T11:25:05Z` — **Marcus Webb**: perf: Add composite index on users.email behind feature flag
+- `2023-01-16T12:14:37Z` — **Theo Martin**: Add tenant context resolver from JWT claims behind feature flag
