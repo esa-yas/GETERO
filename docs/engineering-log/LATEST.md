@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4814
-- when: 2023-01-16T17:34:24Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 4815
+- when: 2023-01-16T17:43:30Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add environment config validation with zod
-- checksum: deef0cec0878bda7699b0ff5b45116ec8d3bd16c74ec63120295355ca0d52d21
+- kind: security
+- message: security: Add rate limiting to auth endpoints behind feature flag
+- checksum: 8dbfb2109dc54aadc928b891efb1b4bf75d9cb133369fd9e1f0f512d1c83a9f5
