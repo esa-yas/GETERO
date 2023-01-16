@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4819
-- when: 2023-01-16T19:15:24Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 4820
+- when: 2023-01-16T20:38:39Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Cache permission sets in request context behind feature flag
-- checksum: 1fecec3be4822a0af537061706fcdb6200f82a1a6bd053f65ce343061793f178
+- kind: feat
+- message: feat: Add JWT access token issuance with better error codes
+- checksum: 09e58d590ecd104cda48eecf288b896afac2830c9367cc16d16e480ec6db5ae6
