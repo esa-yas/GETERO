@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4813
-- when: 2023-01-16T16:37:45Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 4814
+- when: 2023-01-16T17:34:24Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
 - kind: feat
-- message: Add JWT access token issuance
-- checksum: 5fff917d40a34b09365946ae8f27cff0d78afbbe6126ef70131951a2d78f336f
+- message: feat: Add environment config validation with zod
+- checksum: deef0cec0878bda7699b0ff5b45116ec8d3bd16c74ec63120295355ca0d52d21
