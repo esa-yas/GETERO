@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4815 / 37897
+Progress: 4816 / 37897
 
-- `2023-01-14T12:44:15Z` — **Hannah Lind**: Add ADR for JWT session strategy
 - `2023-01-14T12:49:29Z` — **Grace Osei**: feat: Add login page and auth form validation after incident review
 - `2023-01-14T15:01:36Z` — **Diego Alvarez**: test: Add unit tests for password hashing helpers with better error codes
 - `2023-01-14T15:12:46Z` — **Elena Rossi**: Document architecture decision for monorepo across packages
@@ -44,3 +43,4 @@ Progress: 4815 / 37897
 - `2023-01-16T16:37:45Z` — **Jonah Blake**: Add JWT access token issuance
 - `2023-01-16T17:34:24Z` — **Priya Nair**: feat: Add environment config validation with zod
 - `2023-01-16T17:43:30Z` — **Jonah Blake**: security: Add rate limiting to auth endpoints behind feature flag
+- `2023-01-16T17:47:42Z` — **Kai Nakamura**: Add organization isolation query tests across packages
