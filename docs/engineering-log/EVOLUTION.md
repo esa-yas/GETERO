@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4818 / 37897
+Progress: 4819 / 37897
 
-- `2023-01-14T15:12:46Z` — **Elena Rossi**: Document architecture decision for monorepo across packages
 - `2023-01-14T16:22:11Z` — **Elena Rossi**: Fix CORS credentials for local web origin
 - `2023-01-14T17:31:13Z` — **Elena Rossi**: Document architecture decision for monorepo for multi-tenant path
 - `2023-01-14T17:43:58Z` — **Hannah Lind**: Add department model and CRUD routes (#5782)
@@ -44,3 +43,4 @@ Progress: 4818 / 37897
 - `2023-01-16T17:47:42Z` — **Kai Nakamura**: Add organization isolation query tests across packages
 - `2023-01-16T18:26:48Z` — **Riley Brooks**: Add audit log table and write helper
 - `2023-01-16T18:53:21Z` — **Diego Alvarez**: Update contributing guidelines for API modules across packages
+- `2023-01-16T19:15:24Z` — **Elena Rossi**: perf: Cache permission sets in request context behind feature flag
