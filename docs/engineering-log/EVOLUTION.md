@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4817 / 37897
+Progress: 4818 / 37897
 
-- `2023-01-14T15:01:36Z` — **Diego Alvarez**: test: Add unit tests for password hashing helpers with better error codes
 - `2023-01-14T15:12:46Z` — **Elena Rossi**: Document architecture decision for monorepo across packages
 - `2023-01-14T16:22:11Z` — **Elena Rossi**: Fix CORS credentials for local web origin
 - `2023-01-14T17:31:13Z` — **Elena Rossi**: Document architecture decision for monorepo for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 4817 / 37897
 - `2023-01-16T17:43:30Z` — **Jonah Blake**: security: Add rate limiting to auth endpoints behind feature flag
 - `2023-01-16T17:47:42Z` — **Kai Nakamura**: Add organization isolation query tests across packages
 - `2023-01-16T18:26:48Z` — **Riley Brooks**: Add audit log table and write helper
+- `2023-01-16T18:53:21Z` — **Diego Alvarez**: Update contributing guidelines for API modules across packages
