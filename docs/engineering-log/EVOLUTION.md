@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4820 / 37897
+Progress: 4821 / 37897
 
-- `2023-01-14T17:31:13Z` — **Elena Rossi**: Document architecture decision for monorepo for multi-tenant path
 - `2023-01-14T17:43:58Z` — **Hannah Lind**: Add department model and CRUD routes (#5782)
 - `2023-01-14T20:18:42Z` — **Jonah Blake**: docs: Document architecture decision for monorepo after incident review
 - `2023-01-14T22:45:52Z` — **Priya Nair**: Fix unique email constraint across tenants (#5784)
@@ -44,3 +43,4 @@ Progress: 4820 / 37897
 - `2023-01-16T18:53:21Z` — **Diego Alvarez**: Update contributing guidelines for API modules across packages
 - `2023-01-16T19:15:24Z` — **Elena Rossi**: perf: Cache permission sets in request context behind feature flag
 - `2023-01-16T20:38:39Z` — **Priya Nair**: feat: Add JWT access token issuance with better error codes
+- `2023-01-16T21:17:36Z` — **Theo Martin**: fix: Fix prisma client singleton hot-reload leak

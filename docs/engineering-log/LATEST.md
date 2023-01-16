@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4820
-- when: 2023-01-16T20:38:39Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 4821
+- when: 2023-01-16T21:17:36Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add JWT access token issuance with better error codes
-- checksum: 09e58d590ecd104cda48eecf288b896afac2830c9367cc16d16e480ec6db5ae6
+- kind: fix
+- message: fix: Fix prisma client singleton hot-reload leak
+- checksum: bb2e2c548fba0b964536054cd1b782727ca6fb081e6f2b5545bb24a16b2c39e7
