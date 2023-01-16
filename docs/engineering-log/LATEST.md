@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4804
-- when: 2023-01-16T09:24:30Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 4805
+- when: 2023-01-16T10:10:14Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Sync .env.example with new auth vars after incident review
-- checksum: d4445e35cdc7edb6bc8c7e2da8f5adaa0f992b241493fd6bd2f4903af8056502
+- kind: refactor
+- message: Restructure packages shared types layout
+- checksum: 8cb0769f50bfa4adaa7019d5674c2b0ec0b29f238ed6f24fc321cd92259de3c8
