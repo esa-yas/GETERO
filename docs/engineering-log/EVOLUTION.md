@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4844 / 37897
+Progress: 4845 / 37897
 
-- `2023-01-16T10:10:14Z` — **Leo Petrov**: Restructure packages shared types layout
 - `2023-01-16T10:53:51Z` — **Noah Okonkwo**: Simplify organization repository queries
 - `2023-01-16T11:25:05Z` — **Marcus Webb**: perf: Add composite index on users.email behind feature flag
 - `2023-01-16T12:14:37Z` — **Theo Martin**: Add tenant context resolver from JWT claims behind feature flag
@@ -44,3 +43,4 @@ Progress: 4844 / 37897
 - `2023-01-17T12:47:28Z` — **Sofia Park**: Reduce N+1 on team member listing across packages
 - `2023-01-17T12:51:01Z` — **Noah Okonkwo**: feat: Add OpenAPI swagger plugin registration behind feature flag
 - `2023-01-17T13:21:26Z` — **Noah Okonkwo**: Fix invite token expiry timezone bug (#5844)
+- `2023-01-17T14:36:43Z` — **Noah Okonkwo**: docs: Clarify local development bootstrap steps across packages

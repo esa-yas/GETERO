@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4844
-- when: 2023-01-17T13:21:26Z
+- commit_index: 4845
+- when: 2023-01-17T14:36:43Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix invite token expiry timezone bug (#5844)
-- checksum: 36f97e1e7b068e8de065d9f471cc3ed7e93828ed44ff7562898010f1a04f21fa
+- kind: docs
+- message: docs: Clarify local development bootstrap steps across packages
+- checksum: b972a244133bfa479caaff74c1a614a9fbc90456be299a0f56c399207bc5e577
