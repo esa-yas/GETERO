@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4846 / 37897
+Progress: 4847 / 37897
 
-- `2023-01-16T11:25:05Z` — **Marcus Webb**: perf: Add composite index on users.email behind feature flag
 - `2023-01-16T12:14:37Z` — **Theo Martin**: Add tenant context resolver from JWT claims behind feature flag
 - `2023-01-16T13:18:25Z` — **Jonah Blake**: feat: Add department model and CRUD routes in API gateway
 - `2023-01-16T13:22:46Z` — **Sofia Park**: feat: Add activity tracking event emitter in API gateway
@@ -44,3 +43,4 @@ Progress: 4846 / 37897
 - `2023-01-17T13:21:26Z` — **Noah Okonkwo**: Fix invite token expiry timezone bug (#5844)
 - `2023-01-17T14:36:43Z` — **Noah Okonkwo**: docs: Clarify local development bootstrap steps across packages
 - `2023-01-17T14:53:00Z` — **Kai Nakamura**: docs: Add ADR for JWT session strategy with better error codes
+- `2023-01-17T15:10:39Z` — **Kai Nakamura**: feat: Add JWT access token issuance with better error codes
