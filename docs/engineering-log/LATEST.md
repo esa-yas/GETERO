@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4830
-- when: 2023-01-17T08:55:31Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 4831
+- when: 2023-01-17T09:01:27Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Reduce N+1 on team member listing behind feature flag
-- checksum: 6c8747cc3dd055ae28d8f2340612ec03aec40268acdfda02067b07552acce7d6
+- kind: test
+- message: Add RBAC deny-path coverage with better error codes
+- checksum: 9ea6a94b24a3fb8d69f8470ec85fe5dd9a2a588d4d9540520dc24a6674a7f504
