@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4834 / 37897
+Progress: 4835 / 37897
 
-- `2023-01-15T17:22:13Z` — **Hannah Lind**: Adjust CI cache keys for node modules
 - `2023-01-15T19:27:54Z` — **Noah Okonkwo**: Document architecture decision for monorepo across packages
 - `2023-01-16T02:03:46Z` — **Noah Okonkwo**: test: Add auth login happy-path test
 - `2023-01-16T04:00:49Z` — **Noah Okonkwo**: feat: Add audit log table and write helper with better error codes
@@ -44,3 +43,4 @@ Progress: 4834 / 37897
 - `2023-01-17T09:44:48Z` — **Elena Rossi**: Fix password hash comparison timing leak path
 - `2023-01-17T09:45:43Z` — **Marcus Webb**: feat: Add OpenAPI swagger plugin registration
 - `2023-01-17T10:10:49Z` — **Ava Chen**: security: Rotate default JWT secrets in examples only
+- `2023-01-17T10:15:58Z` — **Jonah Blake**: Document multi-tenancy isolation rules
