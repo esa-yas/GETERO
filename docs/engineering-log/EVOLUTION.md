@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4824 / 37897
+Progress: 4825 / 37897
 
-- `2023-01-15T04:24:26Z` — **Sofia Park**: fix: Fix CORS credentials for local web origin
 - `2023-01-15T06:01:43Z` — **Kai Nakamura**: refactor: Extract pagination utility for list endpoints across packages
 - `2023-01-15T07:22:29Z` — **Noah Okonkwo**: Add user authentication registration endpoint for multi-tenant path
 - `2023-01-15T08:39:36Z` — **Sofia Park**: docs: Clarify local development bootstrap steps (#5788)
@@ -44,3 +43,4 @@ Progress: 4824 / 37897
 - `2023-01-16T21:28:00Z` — **Kai Nakamura**: test: Add auth login happy-path test for multi-tenant path
 - `2023-01-16T22:23:52Z` — **Hannah Lind**: Rotate default JWT secrets in examples only across packages
 - `2023-01-16T23:45:22Z` — **Riley Brooks**: refactor: Simplify organization repository queries for multi-tenant path
+- `2023-01-17T05:34:02Z` — **Hannah Lind**: Enforce helmet security headers on API (#5825)
