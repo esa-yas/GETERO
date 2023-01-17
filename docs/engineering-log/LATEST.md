@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4828
-- when: 2023-01-17T07:36:27Z
+- commit_index: 4829
+- when: 2023-01-17T08:16:03Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: feat
-- message: Add RBAC middleware for protected routes across packages
-- checksum: 608bc0d7bcc30dc749517b5bb1d58372f86bcd449df94a3a37bddd9aa0bd3cd1
+- kind: chore
+- message: chore: Adjust CI cache keys for node modules with better error codes
+- checksum: 59176e2a0311edc39df4bccfbf78b97ae608909e59e2d92c97ae73cec4df89bf
