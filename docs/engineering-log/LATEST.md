@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4842
-- when: 2023-01-17T12:47:28Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 4843
+- when: 2023-01-17T12:51:01Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: perf
-- message: Reduce N+1 on team member listing across packages
-- checksum: 27a228292cec25b941f8c4ea2ca577271751a7740a6183e7af8addd0167be59d
+- kind: feat
+- message: feat: Add OpenAPI swagger plugin registration behind feature flag
+- checksum: 2a6868c6d1e77b83b755d7173fc4ed0060e8fadb90c1a19acd5fad0edd7f86e9
