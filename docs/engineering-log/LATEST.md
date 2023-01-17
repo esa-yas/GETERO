@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4843
-- when: 2023-01-17T12:51:01Z
+- commit_index: 4844
+- when: 2023-01-17T13:21:26Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add OpenAPI swagger plugin registration behind feature flag
-- checksum: 2a6868c6d1e77b83b755d7173fc4ed0060e8fadb90c1a19acd5fad0edd7f86e9
+- kind: fix
+- message: Fix invite token expiry timezone bug (#5844)
+- checksum: 36f97e1e7b068e8de065d9f471cc3ed7e93828ed44ff7562898010f1a04f21fa
