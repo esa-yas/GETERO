@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4839
-- when: 2023-01-17T12:04:31Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 4840
+- when: 2023-01-17T12:08:47Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
 - kind: refactor
-- message: Simplify organization repository queries across packages
-- checksum: 3760242eb69d2342b86eef19372926bbe3908aa82eab820122d17ae404719d7b
+- message: refactor: Refactor auth service into modular handlers
+- checksum: 0c7a34bb20cf9a5c0d5c24b0e29f66fb20a5ddd74565c0a418f370e78a2515f2

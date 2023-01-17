@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4839 / 37897
+Progress: 4840 / 37897
 
-- `2023-01-16T09:12:42Z` — **Theo Martin**: feat: Add tenant context resolver from JWT claims
 - `2023-01-16T09:16:10Z` — **Theo Martin**: chore: Add prettier and editorconfig defaults
 - `2023-01-16T09:17:31Z` — **Leo Petrov**: Fix password hash comparison timing leak path behind feature flag
 - `2023-01-16T09:21:46Z` — **Ava Chen**: Optimize organization membership lookup
@@ -44,3 +43,4 @@ Progress: 4839 / 37897
 - `2023-01-17T10:58:52Z` — **Priya Nair**: fix: Fix session refresh race on concurrent tabs in API gateway
 - `2023-01-17T11:28:52Z` — **Priya Nair**: Add login page and auth form validation in API gateway
 - `2023-01-17T12:04:31Z` — **Noah Okonkwo**: Simplify organization repository queries across packages
+- `2023-01-17T12:08:47Z` — **Jonah Blake**: refactor: Refactor auth service into modular handlers
