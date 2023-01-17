@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4825
-- when: 2023-01-17T05:34:02Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 4826
+- when: 2023-01-17T06:24:18Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: security
-- message: Enforce helmet security headers on API (#5825)
-- checksum: c2b0eda0e92d55026550d4992aa6f8a008c293e444574824bdc51aab7dfdcba2
+- kind: chore
+- message: chore: Add prettier and editorconfig defaults after incident review
+- checksum: b921e1bae753f18bd62c8a5d420d39a77c60e5e3fae0e940120d864fa1c050ce
