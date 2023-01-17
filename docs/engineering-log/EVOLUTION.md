@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4852 / 37897
+Progress: 4853 / 37897
 
-- `2023-01-16T16:37:45Z` — **Jonah Blake**: Add JWT access token issuance
 - `2023-01-16T17:34:24Z` — **Priya Nair**: feat: Add environment config validation with zod
 - `2023-01-16T17:43:30Z` — **Jonah Blake**: security: Add rate limiting to auth endpoints behind feature flag
 - `2023-01-16T17:47:42Z` — **Kai Nakamura**: Add organization isolation query tests across packages
@@ -44,3 +43,4 @@ Progress: 4852 / 37897
 - `2023-01-17T16:52:42Z` — **Jonah Blake**: Refactor error response envelope format in API gateway
 - `2023-01-17T17:06:26Z` — **Ava Chen**: Clarify local development bootstrap steps with better error codes
 - `2023-01-17T17:49:56Z` — **Priya Nair**: Harden password policy validation behind feature flag
+- `2023-01-17T18:01:06Z` — **Jonah Blake**: feat: Add Next.js app shell and routing
