@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4827 / 37897
+Progress: 4828 / 37897
 
-- `2023-01-15T08:39:36Z` — **Sofia Park**: docs: Clarify local development bootstrap steps (#5788)
 - `2023-01-15T12:18:55Z` — **Leo Petrov**: test: Add RBAC deny-path coverage with better error codes
 - `2023-01-15T12:32:34Z` — **Marcus Webb**: security: Enforce helmet security headers on API
 - `2023-01-15T13:21:45Z` — **Leo Petrov**: chore: Add prettier and editorconfig defaults in API gateway
@@ -44,3 +43,4 @@ Progress: 4827 / 37897
 - `2023-01-17T05:34:02Z` — **Hannah Lind**: Enforce helmet security headers on API (#5825)
 - `2023-01-17T06:24:18Z` — **Marcus Webb**: chore: Add prettier and editorconfig defaults after incident review
 - `2023-01-17T07:05:46Z` — **Elena Rossi**: chore: Adjust CI cache keys for node modules after incident review
+- `2023-01-17T07:36:27Z` — **Leo Petrov**: Add RBAC middleware for protected routes across packages

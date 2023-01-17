@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4827
-- when: 2023-01-17T07:05:46Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 4828
+- when: 2023-01-17T07:36:27Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Adjust CI cache keys for node modules after incident review
-- checksum: 013ad52a7bbadf1b89a426c34c0fc51a688c83bf867d6273261c5a0cdf9eb034
+- kind: feat
+- message: Add RBAC middleware for protected routes across packages
+- checksum: 608bc0d7bcc30dc749517b5bb1d58372f86bcd449df94a3a37bddd9aa0bd3cd1
