@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4841
-- when: 2023-01-17T12:45:32Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 4842
+- when: 2023-01-17T12:47:28Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add integration test for health endpoints
-- checksum: 781a29334eb2c69e4878093acc8c0703b979b5109e3bb5d6eeda5bab617c2240
+- kind: perf
+- message: Reduce N+1 on team member listing across packages
+- checksum: 27a228292cec25b941f8c4ea2ca577271751a7740a6183e7af8addd0167be59d
