@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4832
-- when: 2023-01-17T09:44:48Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 4833
+- when: 2023-01-17T09:45:43Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix password hash comparison timing leak path
-- checksum: 9a35f4b686483260e7323350503460cf11304a338ba8d48981e74d842c175d65
+- kind: feat
+- message: feat: Add OpenAPI swagger plugin registration
+- checksum: 48999caa60a4e03000869462f15c3ddee664a1063e32d915b9c799a11c270af4
