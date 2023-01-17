@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4855
-- when: 2023-01-17T21:20:09Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 4856
+- when: 2023-01-17T21:30:17Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add integration test for health endpoints
-- checksum: 3b68a981c0af8cb66c327e0fd55041f15722ed616f97ad44dd19a52a42243c4e
+- kind: feat
+- message: feat: Add tenant context resolver from JWT claims
+- checksum: fb6fbfd06df8648ca64523936384f923871f8330831a39338dbd7b7c352a06ff
