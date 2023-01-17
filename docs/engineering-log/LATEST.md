@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4856
-- when: 2023-01-17T21:30:17Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 4857
+- when: 2023-01-17T23:54:01Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add tenant context resolver from JWT claims
-- checksum: fb6fbfd06df8648ca64523936384f923871f8330831a39338dbd7b7c352a06ff
+- message: feat: Add initial Prisma schema for organizations after incident review
+- checksum: 3acc8f6f6a4b280575785fd7b8dc71664ea95c08d89eba67e79fbc29234b63b4
