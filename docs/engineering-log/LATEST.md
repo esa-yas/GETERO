@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4838
-- when: 2023-01-17T11:28:52Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 4839
+- when: 2023-01-17T12:04:31Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: feat
-- message: Add login page and auth form validation in API gateway
-- checksum: 28c76f4bd5437aabe5c577f8a8967f9274fe79d77cf9791e0a6020906f46262a
+- kind: refactor
+- message: Simplify organization repository queries across packages
+- checksum: 3760242eb69d2342b86eef19372926bbe3908aa82eab820122d17ae404719d7b
