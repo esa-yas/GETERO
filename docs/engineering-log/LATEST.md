@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4845
-- when: 2023-01-17T14:36:43Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 4846
+- when: 2023-01-17T14:53:00Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
 - kind: docs
-- message: docs: Clarify local development bootstrap steps across packages
-- checksum: b972a244133bfa479caaff74c1a614a9fbc90456be299a0f56c399207bc5e577
+- message: docs: Add ADR for JWT session strategy with better error codes
+- checksum: 00b181f60bb07fd581871201569997d191447d202476ecf5da1ff45973c40148
