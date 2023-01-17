@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4831 / 37897
+Progress: 4832 / 37897
 
-- `2023-01-15T14:09:21Z` — **Jonah Blake**: fix: Fix organizationId null on first login in API gateway
 - `2023-01-15T14:29:44Z` — **Grace Osei**: feat: Add structured logging with request ids
 - `2023-01-15T16:40:41Z` — **Elena Rossi**: test: Add auth login happy-path test after incident review
 - `2023-01-15T17:22:13Z` — **Hannah Lind**: Adjust CI cache keys for node modules
@@ -44,3 +43,4 @@ Progress: 4831 / 37897
 - `2023-01-17T08:16:03Z` — **Leo Petrov**: chore: Adjust CI cache keys for node modules with better error codes
 - `2023-01-17T08:55:31Z` — **Jonah Blake**: perf: Reduce N+1 on team member listing behind feature flag
 - `2023-01-17T09:01:27Z` — **Elena Rossi**: Add RBAC deny-path coverage with better error codes
+- `2023-01-17T09:44:48Z` — **Elena Rossi**: Fix password hash comparison timing leak path
