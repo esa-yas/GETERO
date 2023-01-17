@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4851
-- when: 2023-01-17T17:06:26Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 4852
+- when: 2023-01-17T17:49:56Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: docs
-- message: Clarify local development bootstrap steps with better error codes
-- checksum: 8b53c00406d630e0d75813203a833c245f3493fd9292db6367f5118612504488
+- kind: security
+- message: Harden password policy validation behind feature flag
+- checksum: 3b66907d2f5d77f97c7730c33ad5638cd923316aea0efb2722c0620ebbe1a93c
