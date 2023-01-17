@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4850
-- when: 2023-01-17T16:52:42Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 4851
+- when: 2023-01-17T17:06:26Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor error response envelope format in API gateway
-- checksum: ed17cab9306784383e8312bc6ddc1e39eeee981b09ddf39aeabd74eba5b7e2f3
+- kind: docs
+- message: Clarify local development bootstrap steps with better error codes
+- checksum: 8b53c00406d630e0d75813203a833c245f3493fd9292db6367f5118612504488
