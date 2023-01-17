@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4847
-- when: 2023-01-17T15:10:39Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 4848
+- when: 2023-01-17T15:18:59Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add JWT access token issuance with better error codes
-- checksum: a8d1ace061a7fd23a432a7cc44358a65e2c0b06ab001fea3e3232fae6004cb05
+- kind: security
+- message: Harden password policy validation across packages
+- checksum: fa0e5f63cf3256ce67c35ed1a608bba1d288f85b2c17165c68b515d4f5fee86e
