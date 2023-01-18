@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4877
-- when: 2023-01-18T15:17:35Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 4878
+- when: 2023-01-18T17:07:23Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add integration test for health endpoints behind feature flag
-- checksum: e6ad7b01cfd83bc4d28e8698f2e0f03e87a964b96befb8230bba3f0e475fed70
+- kind: fix
+- message: Fix password hash comparison timing leak path (#5878)
+- checksum: 4eda9fb0437ed7435246a6c324595c8c82ffb42b3db5d5cf3df3abfff6e1d77e
