@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4863
-- when: 2023-01-18T07:21:09Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 4864
+- when: 2023-01-18T07:43:30Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix JWT expiry skew between api nodes in API gateway
-- checksum: ab066d0775c27361fb61677c5f12a655ee07bfe578fc06ad73bee41b724445f4
+- kind: chore
+- message: chore: Pin pnpm workspace package versions
+- checksum: 74843dbfb7d092fd0358ff43d9679f02e28a8a4763b135aaed3e09764486018b
