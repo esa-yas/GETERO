@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4862
-- when: 2023-01-18T06:51:16Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 4863
+- when: 2023-01-18T07:21:09Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: feat
-- message: Add initial Prisma schema for organizations for multi-tenant path
-- checksum: 1e0dbdd93bf22067a9d51e2d486b8e00b4c134e0dea160ee6011cd9734096e0e
+- kind: fix
+- message: fix: Fix JWT expiry skew between api nodes in API gateway
+- checksum: ab066d0775c27361fb61677c5f12a655ee07bfe578fc06ad73bee41b724445f4
