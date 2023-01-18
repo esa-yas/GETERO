@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4875
-- when: 2023-01-18T14:51:29Z
+- commit_index: 4876
+- when: 2023-01-18T15:13:45Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add initial Prisma schema for organizations with better error codes
-- checksum: 6a2296c6c5c0af4b95e0c76a168f3f30eead4d6918d49ee9fc23adb55926dde8
+- kind: docs
+- message: Document multi-tenancy isolation rules
+- checksum: fdf20e8393163a1fd0f0da9d0be99c908a24b282c7fcef8d60510a2ddf96947b
