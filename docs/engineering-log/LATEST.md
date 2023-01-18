@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4878
-- when: 2023-01-18T17:07:23Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 4879
+- when: 2023-01-18T17:16:47Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix password hash comparison timing leak path (#5878)
-- checksum: 4eda9fb0437ed7435246a6c324595c8c82ffb42b3db5d5cf3df3abfff6e1d77e
+- kind: feat
+- message: Add login page and auth form validation across packages
+- checksum: 266d22d1830c400aedbdb6b60689e270ba7e4f941168c0521d4a1160dc0fe700
