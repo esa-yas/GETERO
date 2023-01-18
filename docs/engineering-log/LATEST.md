@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4865
-- when: 2023-01-18T07:43:53Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 4866
+- when: 2023-01-18T07:52:09Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix missing index on audit_logs.created_at across packages
-- checksum: 139f0104e38d2f99c592bee756b1075a2eab8762c097c1a1545c684ed65b78ac
+- kind: security
+- message: Rotate default JWT secrets in examples only
+- checksum: a9ae66ec6371c5212a2f4c86f697ce4b1a852e5c882d0ff0c19f66abe1c68c8b
