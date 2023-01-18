@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4867
-- when: 2023-01-18T10:25:35Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 4868
+- when: 2023-01-18T11:16:07Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix JWT expiry skew between api nodes across packages
-- checksum: 12547635ab4d6347c306553da7b91371dbefdfb3f820759e3bb882e754a1e943
+- kind: feat
+- message: Add team membership association table across packages
+- checksum: 22ed275135882c5298d269add06c45745ffbbe8aeb7cae9fac6f726aa6c30328
