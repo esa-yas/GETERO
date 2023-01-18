@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4861 / 37897
+Progress: 4862 / 37897
 
-- `2023-01-16T21:28:00Z` — **Kai Nakamura**: test: Add auth login happy-path test for multi-tenant path
 - `2023-01-16T22:23:52Z` — **Hannah Lind**: Rotate default JWT secrets in examples only across packages
 - `2023-01-16T23:45:22Z` — **Riley Brooks**: refactor: Simplify organization repository queries for multi-tenant path
 - `2023-01-17T05:34:02Z` — **Hannah Lind**: Enforce helmet security headers on API (#5825)
@@ -44,3 +43,4 @@ Progress: 4861 / 37897
 - `2023-01-18T01:21:03Z` — **Grace Osei**: Add Next.js app shell and routing behind feature flag
 - `2023-01-18T01:32:27Z` — **Priya Nair**: Sanitize error messages in production mode in API gateway
 - `2023-01-18T03:03:02Z` — **Ava Chen**: docs: Add ADR for JWT session strategy for multi-tenant path
+- `2023-01-18T06:51:16Z` — **Ava Chen**: Add initial Prisma schema for organizations for multi-tenant path
