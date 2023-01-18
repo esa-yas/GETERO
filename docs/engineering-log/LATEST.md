@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4885
-- when: 2023-01-18T20:23:33Z
+- commit_index: 4886
+- when: 2023-01-18T20:30:48Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor auth service into modular handlers
-- checksum: 183a380529f8db4664b7c74cf6d0c5acded6f2677082a3a0dfae4090924241c1
+- kind: security
+- message: security: Sanitize error messages in production mode after incident review
+- checksum: f20575cfe156820b595632bb0e01313716ae96f2b387eeaf1d3dcbb172502e09
