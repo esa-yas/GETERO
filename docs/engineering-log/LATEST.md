@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4871
-- when: 2023-01-18T12:48:45Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 4872
+- when: 2023-01-18T12:54:40Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Add prettier and editorconfig defaults for multi-tenant path
-- checksum: 188c548f0211fd2056168de99219afe0b35a34bee414c12d610f04f11081b510
+- kind: feat
+- message: feat: Add initial Prisma schema for organizations
+- checksum: bd304f553f528acfd5e13756c88c4e1762d7346ed079d12de5403e3ef23fb7e8
