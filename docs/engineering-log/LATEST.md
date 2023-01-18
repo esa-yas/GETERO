@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4884
-- when: 2023-01-18T19:52:56Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 4885
+- when: 2023-01-18T20:23:33Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: test
-- message: Add organization isolation query tests in API gateway
-- checksum: 5982f2fb93f7cf592196ee819a0c802ced39bd8bca5a2bc561d46efe64beec5c
+- kind: refactor
+- message: Refactor auth service into modular handlers
+- checksum: 183a380529f8db4664b7c74cf6d0c5acded6f2677082a3a0dfae4090924241c1
