@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4857 / 37897
+Progress: 4858 / 37897
 
-- `2023-01-16T18:53:21Z` — **Diego Alvarez**: Update contributing guidelines for API modules across packages
 - `2023-01-16T19:15:24Z` — **Elena Rossi**: perf: Cache permission sets in request context behind feature flag
 - `2023-01-16T20:38:39Z` — **Priya Nair**: feat: Add JWT access token issuance with better error codes
 - `2023-01-16T21:17:36Z` — **Theo Martin**: fix: Fix prisma client singleton hot-reload leak
@@ -44,3 +43,4 @@ Progress: 4857 / 37897
 - `2023-01-17T21:20:09Z` — **Jonah Blake**: test: Add integration test for health endpoints
 - `2023-01-17T21:30:17Z` — **Diego Alvarez**: feat: Add tenant context resolver from JWT claims
 - `2023-01-17T23:54:01Z` — **Amira Hassan**: feat: Add initial Prisma schema for organizations after incident review
+- `2023-01-18T01:01:02Z` — **Amira Hassan**: fix: Fix unique email constraint across tenants with better error codes
