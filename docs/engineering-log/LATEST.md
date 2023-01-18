@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4870
-- when: 2023-01-18T12:06:58Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 4871
+- when: 2023-01-18T12:48:45Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add monorepo workspace bootstrap across packages
-- checksum: 5beac3d0c10d75c80fe6823718b98c96c15e1aa3e4806e4ce7e412d967bee5fa
+- kind: chore
+- message: chore: Add prettier and editorconfig defaults for multi-tenant path
+- checksum: 188c548f0211fd2056168de99219afe0b35a34bee414c12d610f04f11081b510
