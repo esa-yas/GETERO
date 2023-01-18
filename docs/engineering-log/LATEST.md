@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4868
-- when: 2023-01-18T11:16:07Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 4869
+- when: 2023-01-18T11:30:08Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
 - kind: feat
-- message: Add team membership association table across packages
-- checksum: 22ed275135882c5298d269add06c45745ffbbe8aeb7cae9fac6f726aa6c30328
+- message: feat: Add department model and CRUD routes
+- checksum: 79f71f8a05b9e1d9921ac342e7d13f81b89ce8c5e22cd031c2db151d5980134f

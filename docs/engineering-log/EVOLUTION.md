@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4868 / 37897
+Progress: 4869 / 37897
 
-- `2023-01-17T08:16:03Z` — **Leo Petrov**: chore: Adjust CI cache keys for node modules with better error codes
 - `2023-01-17T08:55:31Z` — **Jonah Blake**: perf: Reduce N+1 on team member listing behind feature flag
 - `2023-01-17T09:01:27Z` — **Elena Rossi**: Add RBAC deny-path coverage with better error codes
 - `2023-01-17T09:44:48Z` — **Elena Rossi**: Fix password hash comparison timing leak path
@@ -44,3 +43,4 @@ Progress: 4868 / 37897
 - `2023-01-18T07:52:09Z` — **Grace Osei**: Rotate default JWT secrets in examples only
 - `2023-01-18T10:25:35Z` — **Hannah Lind**: Fix JWT expiry skew between api nodes across packages
 - `2023-01-18T11:16:07Z` — **Kai Nakamura**: Add team membership association table across packages
+- `2023-01-18T11:30:08Z` — **Jonah Blake**: feat: Add department model and CRUD routes
