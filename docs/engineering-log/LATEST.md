@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4858
-- when: 2023-01-18T01:01:02Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 4859
+- when: 2023-01-18T01:21:03Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix unique email constraint across tenants with better error codes
-- checksum: 9b8dab8b2e169eca6f4db9ab3305eeef7fc817ff170c3e36190ed9d621b3ade5
+- kind: feat
+- message: Add Next.js app shell and routing behind feature flag
+- checksum: d3a225f7c26283b2a8e0856c3093a06cd2ca5b3caf7d29250cacff07448b950f
