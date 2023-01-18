@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4882
-- when: 2023-01-18T18:44:59Z
+- commit_index: 4883
+- when: 2023-01-18T19:27:55Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: feat
-- message: Add health check endpoints for API with better error codes
-- checksum: acbc21730f741b6a9a26fd710b5dd42832d35cc3cbe14dc654a2bb9b033868d0
+- kind: perf
+- message: Reduce N+1 on team member listing after incident review
+- checksum: 87e42aa2a182fb5289c14f9016ecec0d1dcd9eda0273002072e94b4fa24ac2e0
