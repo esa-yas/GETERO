@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4859
-- when: 2023-01-18T01:21:03Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 4860
+- when: 2023-01-18T01:32:27Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: feat
-- message: Add Next.js app shell and routing behind feature flag
-- checksum: d3a225f7c26283b2a8e0856c3093a06cd2ca5b3caf7d29250cacff07448b950f
+- kind: security
+- message: Sanitize error messages in production mode in API gateway
+- checksum: f98009b3ad1d50c393bdcbdb35e69e47f1e71af5104468b05b858c7e51243233
