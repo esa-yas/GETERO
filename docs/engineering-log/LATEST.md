@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4900
-- when: 2023-01-19T14:50:30Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 4901
+- when: 2023-01-19T14:51:21Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: perf
-- message: Optimize organization membership lookup (#5900)
-- checksum: 1fb98c6b51c1b8498168d95852c062c6463ae69f5731fbc79357732fdb4de473
+- kind: refactor
+- message: Extract pagination utility for list endpoints
+- checksum: 4a4f5ed70e8df65c3b4148af14b38eb159cbfa25dab80b1c65ab6f3a55765118
