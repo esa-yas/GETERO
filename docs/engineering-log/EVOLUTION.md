@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4903 / 37897
+Progress: 4904 / 37897
 
-- `2023-01-18T07:43:30Z` — **Sofia Park**: chore: Pin pnpm workspace package versions
 - `2023-01-18T07:43:53Z` — **Jonah Blake**: fix: Fix missing index on audit_logs.created_at across packages
 - `2023-01-18T07:52:09Z` — **Grace Osei**: Rotate default JWT secrets in examples only
 - `2023-01-18T10:25:35Z` — **Hannah Lind**: Fix JWT expiry skew between api nodes across packages
@@ -44,3 +43,4 @@ Progress: 4903 / 37897
 - `2023-01-19T14:51:21Z` — **Riley Brooks**: Extract pagination utility for list endpoints
 - `2023-01-19T16:00:28Z` — **Hannah Lind**: Restructure packages shared types layout
 - `2023-01-19T16:37:11Z` — **Diego Alvarez**: refactor: Simplify organization repository queries
+- `2023-01-19T16:54:58Z` — **Kai Nakamura**: fix: Fix prisma client singleton hot-reload leak across packages
