@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4895 / 37897
+Progress: 4896 / 37897
 
-- `2023-01-17T21:30:17Z` — **Diego Alvarez**: feat: Add tenant context resolver from JWT claims
 - `2023-01-17T23:54:01Z` — **Amira Hassan**: feat: Add initial Prisma schema for organizations after incident review
 - `2023-01-18T01:01:02Z` — **Amira Hassan**: fix: Fix unique email constraint across tenants with better error codes
 - `2023-01-18T01:21:03Z` — **Grace Osei**: Add Next.js app shell and routing behind feature flag
@@ -44,3 +43,4 @@ Progress: 4895 / 37897
 - `2023-01-19T09:52:46Z` — **Hannah Lind**: Add auth login happy-path test after incident review
 - `2023-01-19T11:03:03Z` — **Jonah Blake**: feat: Add team membership association table
 - `2023-01-19T11:34:51Z` — **Marcus Webb**: Add role and permission seed data across packages
+- `2023-01-19T11:46:16Z` — **Jonah Blake**: Add rate limiting to auth endpoints

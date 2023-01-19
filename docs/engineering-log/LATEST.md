@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4895
-- when: 2023-01-19T11:34:51Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 4896
+- when: 2023-01-19T11:46:16Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: feat
-- message: Add role and permission seed data across packages
-- checksum: f955fb80d9252dbeaa295f4b6ac1505876e446f445575d7fc839e6a2dce5a382
+- kind: security
+- message: Add rate limiting to auth endpoints
+- checksum: 3be2c496c83077fdb90f62bb079e50d078345af8b8c54a6d63a1fbc072850e86
