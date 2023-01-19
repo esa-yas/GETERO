@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4897
-- when: 2023-01-19T12:59:50Z
+- commit_index: 4898
+- when: 2023-01-19T13:10:50Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: feat
-- message: Add department model and CRUD routes for multi-tenant path
-- checksum: d125490fb190f652f1cd26ff02099fd4868d86ccae773989663edf0e2a2a0327
+- kind: fix
+- message: fix: Fix prisma client singleton hot-reload leak (#5898)
+- checksum: 6eddd1b78d36bad1b27d0c3db845d4e787abe3c66b57e14fa06d5985fc3a38a7
