@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4904
-- when: 2023-01-19T16:54:58Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 4905
+- when: 2023-01-19T17:00:59Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix prisma client singleton hot-reload leak across packages
-- checksum: cc53da73ac7466ea503cc2162ba8bfa978c168a47157ed4109039f99e9c3f5ac
+- kind: docs
+- message: Document architecture decision for monorepo for multi-tenant path
+- checksum: 84df0ff4847421b2eb956095824ca98c1946d51c2ebed5542e19f4a018bbba23
