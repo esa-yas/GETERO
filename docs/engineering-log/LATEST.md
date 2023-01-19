@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4892
-- when: 2023-01-19T08:45:23Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 4893
+- when: 2023-01-19T09:52:46Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix unique email constraint across tenants
-- checksum: b788f2414fe962bbc2f4be24afe0bf5194d30f002da99c95ffb1adfbf721343e
+- kind: test
+- message: Add auth login happy-path test after incident review
+- checksum: c3b136ad7dde861fafca53db2eec8ab16a089f04ab6d529f7976fd27a7058161
