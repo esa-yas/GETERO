@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4899
-- when: 2023-01-19T13:55:20Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 4900
+- when: 2023-01-19T14:50:30Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: security
-- message: Enforce helmet security headers on API
-- checksum: ee545afe22e51a577c16d06168cb343985dcf637b07faf0e43d1f17c8e594207
+- kind: perf
+- message: Optimize organization membership lookup (#5900)
+- checksum: 1fb98c6b51c1b8498168d95852c062c6463ae69f5731fbc79357732fdb4de473
