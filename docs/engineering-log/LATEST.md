@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4908
-- when: 2023-01-19T18:27:51Z
+- commit_index: 4909
+- when: 2023-01-19T21:50:46Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add department model and CRUD routes
-- checksum: fc0aaad87f7d1a129b9c4e990e1b494c6fc43052585c56c8e6a4968c0d0e6878
+- message: feat: Add initial Prisma schema for organizations
+- checksum: a9ef3c4d0811ede19416f935c367a02dcfa89bedf48bb7d74c3c1368ba94154f
