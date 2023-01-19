@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4889 / 37897
+Progress: 4890 / 37897
 
-- `2023-01-17T16:52:42Z` — **Jonah Blake**: Refactor error response envelope format in API gateway
 - `2023-01-17T17:06:26Z` — **Ava Chen**: Clarify local development bootstrap steps with better error codes
 - `2023-01-17T17:49:56Z` — **Priya Nair**: Harden password policy validation behind feature flag
 - `2023-01-17T18:01:06Z` — **Jonah Blake**: feat: Add Next.js app shell and routing
@@ -44,3 +43,4 @@ Progress: 4889 / 37897
 - `2023-01-18T23:23:16Z` — **Priya Nair**: chore: Add prettier and editorconfig defaults across packages
 - `2023-01-19T07:20:44Z` — **Sofia Park**: Add ADR for JWT session strategy after incident review
 - `2023-01-19T07:30:44Z` — **Riley Brooks**: Refactor tenant middleware shared helper in API gateway
+- `2023-01-19T07:38:31Z` — **Marcus Webb**: fix: Fix JWT expiry skew between api nodes

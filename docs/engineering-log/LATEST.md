@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4889
-- when: 2023-01-19T07:30:44Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 4890
+- when: 2023-01-19T07:38:31Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor tenant middleware shared helper in API gateway
-- checksum: 07ed310a058fc62e66821255524fb6f598886ca87195091b84b8478d225581e2
+- kind: fix
+- message: fix: Fix JWT expiry skew between api nodes
+- checksum: 17c675b5f85de0c54ce1ab4c7fa065c0afb337a861c7c6778b03b02e1bbc7845
