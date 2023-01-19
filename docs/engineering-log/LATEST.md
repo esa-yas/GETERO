@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4891
-- when: 2023-01-19T08:17:38Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 4892
+- when: 2023-01-19T08:45:23Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: security
-- message: Enforce helmet security headers on API across packages
-- checksum: bb2ce0837d3d54fdcfcf211f1eb56620d3bf991c134459939880b183bc74d391
+- kind: fix
+- message: Fix unique email constraint across tenants
+- checksum: b788f2414fe962bbc2f4be24afe0bf5194d30f002da99c95ffb1adfbf721343e
