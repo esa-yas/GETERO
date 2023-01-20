@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4918
-- when: 2023-01-20T14:23:31Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 4919
+- when: 2023-01-20T14:42:23Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: refactor
-- message: Simplify organization repository queries for multi-tenant path
-- checksum: 9a245ac04ad99a75cffedb52f819369bab742ea652abddaf86f3049c719e9077
+- kind: test
+- message: test: Add RBAC deny-path coverage with better error codes
+- checksum: b734c47a98e8e8b32284daea8f85eb2d1b530a572c58f08ee5103c8617a93888
