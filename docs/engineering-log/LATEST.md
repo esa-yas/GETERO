@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4919
-- when: 2023-01-20T14:42:23Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 4920
+- when: 2023-01-20T15:48:06Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
 - kind: test
-- message: test: Add RBAC deny-path coverage with better error codes
-- checksum: b734c47a98e8e8b32284daea8f85eb2d1b530a572c58f08ee5103c8617a93888
+- message: Add integration test for health endpoints (#5920)
+- checksum: 2c43c7f995a243cf6ffdb1c83c1edca9a1c5da7fe7216dc8ee618a5f91732c88
