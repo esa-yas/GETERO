@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4920
-- when: 2023-01-20T15:48:06Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 4921
+- when: 2023-01-20T17:06:07Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: test
-- message: Add integration test for health endpoints (#5920)
-- checksum: 2c43c7f995a243cf6ffdb1c83c1edca9a1c5da7fe7216dc8ee618a5f91732c88
+- kind: chore
+- message: chore: Upgrade TypeScript toolchain across packages
+- checksum: 78d1d66420ef21953500ee95cc6ce9292bbb4f5ea0341786376b69e269c1fa2b
