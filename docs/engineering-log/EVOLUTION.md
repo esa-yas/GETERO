@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4923 / 37897
+Progress: 4924 / 37897
 
-- `2023-01-18T19:52:56Z` — **Sofia Park**: Add organization isolation query tests in API gateway
 - `2023-01-18T20:23:33Z` — **Riley Brooks**: Refactor auth service into modular handlers
 - `2023-01-18T20:30:48Z` — **Riley Brooks**: security: Sanitize error messages in production mode after incident review
 - `2023-01-18T23:23:16Z` — **Priya Nair**: chore: Add prettier and editorconfig defaults across packages
@@ -44,3 +43,4 @@ Progress: 4923 / 37897
 - `2023-01-20T17:06:07Z` — **Priya Nair**: chore: Upgrade TypeScript toolchain across packages
 - `2023-01-20T17:28:51Z` — **Priya Nair**: Upgrade TypeScript toolchain
 - `2023-01-20T17:45:22Z` — **Priya Nair**: fix: Fix missing index on audit_logs.created_at
+- `2023-01-20T17:47:34Z` — **Jonah Blake**: Add composite index on users.email after incident review
