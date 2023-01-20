@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4925
-- when: 2023-01-20T19:13:18Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 4926
+- when: 2023-01-20T20:00:40Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix JWT expiry skew between api nodes behind feature flag
-- checksum: f3d701ec50b55db95a12fe490ad8f12e9c4d8532b849d11f12f187868b990b53
+- kind: test
+- message: test: Add unit tests for password hashing helpers
+- checksum: 7083aaee62c07c6964551964fcd1a2ce3d76aa3bfea51a359afa65b8837879c3
