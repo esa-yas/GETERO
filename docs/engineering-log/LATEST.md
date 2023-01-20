@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4914
-- when: 2023-01-20T08:47:10Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 4915
+- when: 2023-01-20T11:06:51Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: security
-- message: Enforce helmet security headers on API behind feature flag
-- checksum: 03ba32144934b0a6530c16d8009130ba7e8025d5aed86d4c09ced9180d495ace
+- kind: refactor
+- message: Restructure packages shared types layout with better error codes
+- checksum: 1d7040c44e80cfa76200045cf4a1beb7f413d0d90afc79134ec2d0737a830c43
