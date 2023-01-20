@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4926 / 37897
+Progress: 4927 / 37897
 
-- `2023-01-18T23:23:16Z` — **Priya Nair**: chore: Add prettier and editorconfig defaults across packages
 - `2023-01-19T07:20:44Z` — **Sofia Park**: Add ADR for JWT session strategy after incident review
 - `2023-01-19T07:30:44Z` — **Riley Brooks**: Refactor tenant middleware shared helper in API gateway
 - `2023-01-19T07:38:31Z` — **Marcus Webb**: fix: Fix JWT expiry skew between api nodes
@@ -44,3 +43,4 @@ Progress: 4926 / 37897
 - `2023-01-20T17:47:34Z` — **Jonah Blake**: Add composite index on users.email after incident review
 - `2023-01-20T19:13:18Z` — **Sofia Park**: Fix JWT expiry skew between api nodes behind feature flag
 - `2023-01-20T20:00:40Z` — **Jonah Blake**: test: Add unit tests for password hashing helpers
+- `2023-01-20T20:37:52Z` — **Hannah Lind**: Fix session refresh race on concurrent tabs
