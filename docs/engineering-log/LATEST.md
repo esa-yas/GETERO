@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4912
-- when: 2023-01-20T06:47:37Z
+- commit_index: 4913
+- when: 2023-01-20T06:57:54Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Document architecture decision for monorepo with better error codes
-- checksum: 8561e4bbe106b7c3d3b5fd14c36ea0c153bfb9afc6abd6678b7346e969c0be21
+- kind: refactor
+- message: Simplify organization repository queries across packages
+- checksum: e720a3e081cc71926996b8f9efa5d27e657e052cf208a8aef67dd4340b29b641
