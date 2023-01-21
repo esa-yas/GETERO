@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4929
-- when: 2023-01-20T23:59:08Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 4930
+- when: 2023-01-21T02:45:26Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add initial Prisma schema for organizations behind feature flag
-- checksum: d41007be36537587d95bbfe6230c986267abb7d2deaa9842f2532d1b66454be2
+- kind: test
+- message: test: Add RBAC deny-path coverage with better error codes
+- checksum: 11809b096cff6ddd2058b8ac80625b92f9afc4fdfdcbb5157bd1689fdc9fe27f
