@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4935
-- when: 2023-01-22T03:07:42Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 4936
+- when: 2023-01-22T05:55:58Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix department soft-delete filtering after incident review
-- checksum: a0dab476e144a7b52e1c34237f229a0d3341db66b54b2528cab2320028013c6e
+- kind: refactor
+- message: Refactor error response envelope format behind feature flag
+- checksum: 059ec330bf045ec69f3692395b588f5f007345da06f00d47f22ee7e3b2fd5c69
