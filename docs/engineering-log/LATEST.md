@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4943
-- when: 2023-01-22T12:41:13Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 4944
+- when: 2023-01-22T14:24:54Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Restructure packages shared types layout
-- checksum: 5e7dd954d83bb11ae6b140b25f271fe4b5c954fc0b54d8cbcab45c87e54c0537
+- kind: test
+- message: test: Add auth login happy-path test for multi-tenant path
+- checksum: 31cf42b953d894a32ced0b2e359fc6f79a7f37c5611f0b8afb56920d02828bea
