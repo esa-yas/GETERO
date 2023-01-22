@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4939
-- when: 2023-01-22T10:48:50Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 4940
+- when: 2023-01-22T11:00:43Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix invite token expiry timezone bug after incident review
-- checksum: 513ffa8e11e789f347e65129ca15097be4e741b00061e423ee6fe822683c686c
+- kind: test
+- message: test: Add organization isolation query tests with better error codes
+- checksum: b62ed599396469ec06b7826839cb11f2f4f4281985e3527e8b865dddbc0aa4d1
