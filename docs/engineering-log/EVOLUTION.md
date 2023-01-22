@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4941 / 37897
+Progress: 4942 / 37897
 
-- `2023-01-19T16:00:28Z` — **Hannah Lind**: Restructure packages shared types layout
 - `2023-01-19T16:37:11Z` — **Diego Alvarez**: refactor: Simplify organization repository queries
 - `2023-01-19T16:54:58Z` — **Kai Nakamura**: fix: Fix prisma client singleton hot-reload leak across packages
 - `2023-01-19T17:00:59Z` — **Leo Petrov**: Document architecture decision for monorepo for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 4941 / 37897
 - `2023-01-22T10:48:50Z` — **Leo Petrov**: Fix invite token expiry timezone bug after incident review
 - `2023-01-22T11:00:43Z` — **Amira Hassan**: test: Add organization isolation query tests with better error codes
 - `2023-01-22T11:22:44Z` — **Jonah Blake**: perf: Cache permission sets in request context
+- `2023-01-22T11:22:48Z` — **Noah Okonkwo**: fix: Fix invite token expiry timezone bug
