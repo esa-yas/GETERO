@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4933
-- when: 2023-01-21T20:41:43Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 4934
+- when: 2023-01-22T00:40:08Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Upgrade TypeScript toolchain
-- checksum: a2cd9231eb9c1dee12267d482a9bfaefdb17957a350d14149a70701070f9c8b4
+- kind: refactor
+- message: refactor: Simplify organization repository queries across packages
+- checksum: 2990cdcd663c0c03481f85a9a541d70e1dbb7bd71b372bfb861828a36907f2fc
