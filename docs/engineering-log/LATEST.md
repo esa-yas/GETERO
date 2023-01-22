@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4937
-- when: 2023-01-22T07:03:26Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 4938
+- when: 2023-01-22T08:19:41Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor auth service into modular handlers with better error codes
-- checksum: 9f83ef27d48e242977bd1c7c57a3d4e98d43142b60de70d9c3ba1c3d93bbb94b
+- kind: feat
+- message: feat: Add initial Prisma schema for organizations after incident review
+- checksum: 02e2dffcaa6b77b43259267baf5760f09b53cdfbeccdc96686dfd568c15cca1d
