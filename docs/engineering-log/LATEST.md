@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4940
-- when: 2023-01-22T11:00:43Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 4941
+- when: 2023-01-22T11:22:44Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add organization isolation query tests with better error codes
-- checksum: b62ed599396469ec06b7826839cb11f2f4f4281985e3527e8b865dddbc0aa4d1
+- kind: perf
+- message: perf: Cache permission sets in request context
+- checksum: 35abebf82c02457510de922f2e61598d8e790513c2e374f4e3cbbee6bcecec68
