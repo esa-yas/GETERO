@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4946
-- when: 2023-01-22T15:10:09Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 4947
+- when: 2023-01-22T17:53:00Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: feat
-- message: Add structured logging with request ids after incident review
-- checksum: 29eca45dbdbba6cb9079e1f426e8b97b068079f6c51dbc3c8bb96a0ce9cd967e
+- kind: fix
+- message: Fix CORS credentials for local web origin
+- checksum: 83e749b09ce4c36e50979a075429167a83e0dc1ad5836f9d6c75e61e31fcb1be

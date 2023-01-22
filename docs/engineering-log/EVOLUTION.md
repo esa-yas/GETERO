@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4946 / 37897
+Progress: 4947 / 37897
 
-- `2023-01-19T17:55:42Z` — **Elena Rossi**: Fix prisma client singleton hot-reload leak behind feature flag
 - `2023-01-19T18:27:51Z` — **Noah Okonkwo**: feat: Add department model and CRUD routes
 - `2023-01-19T21:50:46Z` — **Noah Okonkwo**: feat: Add initial Prisma schema for organizations
 - `2023-01-20T05:48:48Z` — **Hannah Lind**: Add health check endpoints for API
@@ -44,3 +43,4 @@ Progress: 4946 / 37897
 - `2023-01-22T14:24:54Z` — **Ava Chen**: test: Add auth login happy-path test for multi-tenant path
 - `2023-01-22T15:06:35Z` — **Diego Alvarez**: Simplify organization repository queries
 - `2023-01-22T15:10:09Z` — **Amira Hassan**: Add structured logging with request ids after incident review
+- `2023-01-22T17:53:00Z` — **Ava Chen**: Fix CORS credentials for local web origin
