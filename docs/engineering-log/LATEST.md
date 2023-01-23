@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4957
-- when: 2023-01-23T08:07:28Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 4958
+- when: 2023-01-23T08:11:31Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add Next.js app shell and routing
-- checksum: 43d0d8e5d3b2ea992a1dac769b5550a0660cc34a76b6ea22cd3f098cb49e5ee7
+- kind: chore
+- message: Pin pnpm workspace package versions across packages
+- checksum: 2b17605fc6889b3eb3e0d078798fd5d19160d28488b3ae43d27d65f948540cbf
