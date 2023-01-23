@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4963
-- when: 2023-01-23T11:47:05Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 4964
+- when: 2023-01-23T11:57:35Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Pin pnpm workspace package versions behind feature flag
-- checksum: 575ff5df5f08ba82551926e06298e55d172d6592ff9672f4ee3178c8a3cdd502
+- kind: feat
+- message: feat: Add OpenAPI swagger plugin registration (#5964)
+- checksum: 738d59785a81443b6296ba30deebfb5c47ad4e8d727484119a363a523e7eb2b1
