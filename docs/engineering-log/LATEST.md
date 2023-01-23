@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4960
-- when: 2023-01-23T09:52:35Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 4961
+- when: 2023-01-23T09:56:31Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix JWT expiry skew between api nodes behind feature flag
-- checksum: 13205336491970c1c4c29a9990479038a04cccadaa8e92a138a579c2703bf451
+- kind: refactor
+- message: refactor: Simplify organization repository queries
+- checksum: eacf77f6b0b9ddfcbbb2f334c2fbd0154ea7716c5ab3bc7636c1e588eb556a9f
