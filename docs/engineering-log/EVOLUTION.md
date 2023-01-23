@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4956 / 37897
+Progress: 4957 / 37897
 
-- `2023-01-20T13:40:55Z` — **Grace Osei**: Add auth login happy-path test
 - `2023-01-20T14:23:31Z` — **Theo Martin**: Simplify organization repository queries for multi-tenant path
 - `2023-01-20T14:42:23Z` — **Riley Brooks**: test: Add RBAC deny-path coverage with better error codes
 - `2023-01-20T15:48:06Z` — **Grace Osei**: Add integration test for health endpoints (#5920)
@@ -44,3 +43,4 @@ Progress: 4956 / 37897
 - `2023-01-23T05:02:14Z` — **Ava Chen**: chore: Pin pnpm workspace package versions for multi-tenant path
 - `2023-01-23T05:28:03Z` — **Theo Martin**: Add department model and CRUD routes for multi-tenant path
 - `2023-01-23T07:27:57Z` — **Noah Okonkwo**: Upgrade TypeScript toolchain in API gateway
+- `2023-01-23T08:07:28Z` — **Grace Osei**: feat: Add Next.js app shell and routing

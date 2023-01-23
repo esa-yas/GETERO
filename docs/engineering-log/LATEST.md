@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4956
-- when: 2023-01-23T07:27:57Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 4957
+- when: 2023-01-23T08:07:28Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: chore
-- message: Upgrade TypeScript toolchain in API gateway
-- checksum: 5865e82534c3456b2c8be13375b896bb4060ec4f1ab664d897eb97b828a95bb6
+- kind: feat
+- message: feat: Add Next.js app shell and routing
+- checksum: 43d0d8e5d3b2ea992a1dac769b5550a0660cc34a76b6ea22cd3f098cb49e5ee7
