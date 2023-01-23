@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4959 / 37897
+Progress: 4960 / 37897
 
-- `2023-01-20T15:48:06Z` — **Grace Osei**: Add integration test for health endpoints (#5920)
 - `2023-01-20T17:06:07Z` — **Priya Nair**: chore: Upgrade TypeScript toolchain across packages
 - `2023-01-20T17:28:51Z` — **Priya Nair**: Upgrade TypeScript toolchain
 - `2023-01-20T17:45:22Z` — **Priya Nair**: fix: Fix missing index on audit_logs.created_at
@@ -44,3 +43,4 @@ Progress: 4959 / 37897
 - `2023-01-23T08:07:28Z` — **Grace Osei**: feat: Add Next.js app shell and routing
 - `2023-01-23T08:11:31Z` — **Jonah Blake**: Pin pnpm workspace package versions across packages
 - `2023-01-23T08:17:03Z` — **Kai Nakamura**: fix: Fix JWT expiry skew between api nodes
+- `2023-01-23T09:52:35Z` — **Diego Alvarez**: fix: Fix JWT expiry skew between api nodes behind feature flag
