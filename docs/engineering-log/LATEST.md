@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4953
-- when: 2023-01-23T04:09:28Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 4954
+- when: 2023-01-23T05:02:14Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor tenant middleware shared helper
-- checksum: fb7ac23d63e7002174ec4e8053d400ec89c1b0fe29fe5b1c855756de131da672
+- kind: chore
+- message: chore: Pin pnpm workspace package versions for multi-tenant path
+- checksum: 599e7f5077ee7c7ed850ce4ab13890b6ee44564a44a7cf82396930908b8bc3fc
