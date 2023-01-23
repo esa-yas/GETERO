@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4968
-- when: 2023-01-23T16:21:05Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 4969
+- when: 2023-01-23T16:33:56Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add role and permission seed data behind feature flag
-- checksum: 49e520fffecd8ed1bd66e4fb9d5b60ac5dc2106336b276c2d7fe93e2b61ee9d1
+- kind: fix
+- message: fix: Fix unique email constraint across tenants behind feature flag
+- checksum: c5e21a1d284ce1ceb1142f42b41ec642ea746833ebfd34332953c806b54bbb32

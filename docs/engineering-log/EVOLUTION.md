@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4968 / 37897
+Progress: 4969 / 37897
 
-- `2023-01-20T23:59:08Z` — **Kai Nakamura**: feat: Add initial Prisma schema for organizations behind feature flag
 - `2023-01-21T02:45:26Z` — **Hannah Lind**: test: Add RBAC deny-path coverage with better error codes
 - `2023-01-21T14:06:50Z` — **Theo Martin**: Add Next.js app shell and routing behind feature flag
 - `2023-01-21T16:37:53Z` — **Theo Martin**: docs: Update contributing guidelines for API modules in API gateway
@@ -44,3 +43,4 @@ Progress: 4968 / 37897
 - `2023-01-23T14:32:57Z` — **Amira Hassan**: feat: Add monorepo workspace bootstrap
 - `2023-01-23T16:04:17Z` — **Riley Brooks**: Add user authentication registration endpoint
 - `2023-01-23T16:21:05Z` — **Marcus Webb**: feat: Add role and permission seed data behind feature flag
+- `2023-01-23T16:33:56Z` — **Priya Nair**: fix: Fix unique email constraint across tenants behind feature flag
