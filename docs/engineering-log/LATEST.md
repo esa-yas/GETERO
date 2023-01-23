@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4954
-- when: 2023-01-23T05:02:14Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 4955
+- when: 2023-01-23T05:28:03Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Pin pnpm workspace package versions for multi-tenant path
-- checksum: 599e7f5077ee7c7ed850ce4ab13890b6ee44564a44a7cf82396930908b8bc3fc
+- kind: feat
+- message: Add department model and CRUD routes for multi-tenant path
+- checksum: af2b535338522faf6c0bfe96ee59ffe9bd42e73f436d6b38e52f88d0ae9acf6e
