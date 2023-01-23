@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4976
-- when: 2023-01-23T22:13:18Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 4977
+- when: 2023-01-23T22:19:10Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add initial Prisma schema for organizations (#5976)
-- checksum: 9e8f104bf64b6fd1fc7262c3e0b7c2bb4d1dba7206f7a3f997b560e44b6fc078
+- kind: chore
+- message: Add prettier and editorconfig defaults behind feature flag
+- checksum: 893b45f24481e33d63dcb7866461eee29217f63e47ab84e66b471770b3c20fd7
