@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4958 / 37897
+Progress: 4959 / 37897
 
-- `2023-01-20T14:42:23Z` — **Riley Brooks**: test: Add RBAC deny-path coverage with better error codes
 - `2023-01-20T15:48:06Z` — **Grace Osei**: Add integration test for health endpoints (#5920)
 - `2023-01-20T17:06:07Z` — **Priya Nair**: chore: Upgrade TypeScript toolchain across packages
 - `2023-01-20T17:28:51Z` — **Priya Nair**: Upgrade TypeScript toolchain
@@ -44,3 +43,4 @@ Progress: 4958 / 37897
 - `2023-01-23T07:27:57Z` — **Noah Okonkwo**: Upgrade TypeScript toolchain in API gateway
 - `2023-01-23T08:07:28Z` — **Grace Osei**: feat: Add Next.js app shell and routing
 - `2023-01-23T08:11:31Z` — **Jonah Blake**: Pin pnpm workspace package versions across packages
+- `2023-01-23T08:17:03Z` — **Kai Nakamura**: fix: Fix JWT expiry skew between api nodes
