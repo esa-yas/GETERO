@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4962
-- when: 2023-01-23T10:20:54Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 4963
+- when: 2023-01-23T11:47:05Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix prisma client singleton hot-reload leak after incident review
-- checksum: efa027ffc5f8c466b9d1751c09c9e2334f5b6475c5d909f498bb09483a08d422
+- kind: chore
+- message: chore: Pin pnpm workspace package versions behind feature flag
+- checksum: 575ff5df5f08ba82551926e06298e55d172d6592ff9672f4ee3178c8a3cdd502
