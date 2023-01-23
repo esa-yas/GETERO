@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4951
-- when: 2023-01-23T01:20:07Z
+- commit_index: 4952
+- when: 2023-01-23T01:53:35Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Reduce N+1 on team member listing for multi-tenant path
-- checksum: 2afe5649fd50fce8bc7cd95fec5dda2e7fe4a0650d8771781a1ef871d19df43b
+- kind: feat
+- message: feat: Add environment config validation with zod
+- checksum: 78baae67aa6a890cef2e4939d7dc2e58679a56ca454ca324968ebec1e6901da1
