@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4961 / 37897
+Progress: 4962 / 37897
 
-- `2023-01-20T17:28:51Z` — **Priya Nair**: Upgrade TypeScript toolchain
 - `2023-01-20T17:45:22Z` — **Priya Nair**: fix: Fix missing index on audit_logs.created_at
 - `2023-01-20T17:47:34Z` — **Jonah Blake**: Add composite index on users.email after incident review
 - `2023-01-20T19:13:18Z` — **Sofia Park**: Fix JWT expiry skew between api nodes behind feature flag
@@ -44,3 +43,4 @@ Progress: 4961 / 37897
 - `2023-01-23T08:17:03Z` — **Kai Nakamura**: fix: Fix JWT expiry skew between api nodes
 - `2023-01-23T09:52:35Z` — **Diego Alvarez**: fix: Fix JWT expiry skew between api nodes behind feature flag
 - `2023-01-23T09:56:31Z` — **Ava Chen**: refactor: Simplify organization repository queries
+- `2023-01-23T10:20:54Z` — **Diego Alvarez**: Fix prisma client singleton hot-reload leak after incident review

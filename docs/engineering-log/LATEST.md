@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4961
-- when: 2023-01-23T09:56:31Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 4962
+- when: 2023-01-23T10:20:54Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Simplify organization repository queries
-- checksum: eacf77f6b0b9ddfcbbb2f334c2fbd0154ea7716c5ab3bc7636c1e588eb556a9f
+- kind: fix
+- message: Fix prisma client singleton hot-reload leak after incident review
+- checksum: efa027ffc5f8c466b9d1751c09c9e2334f5b6475c5d909f498bb09483a08d422
