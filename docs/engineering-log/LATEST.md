@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5010
-- when: 2023-01-24T19:48:42Z
+- commit_index: 5011
+- when: 2023-01-24T20:15:49Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Sync .env.example with new auth vars after incident review
-- checksum: e4a80395af177a53eedc657d49573f015455180fe631a33193e83ad9cbb0cf75
+- kind: fix
+- message: Fix session refresh race on concurrent tabs behind feature flag
+- checksum: 0000f7344021f471f6843c308cedf50b6890dbe285b7dc16a34032ed329793d2
