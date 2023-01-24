@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4984
-- when: 2023-01-24T09:35:07Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 4985
+- when: 2023-01-24T09:36:06Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Cache permission sets in request context after incident review
-- checksum: 57d662fb6a5965e25c762f5156bb69797be16acac080bd189a067549bbfc8a0d
+- kind: feat
+- message: feat: Add RBAC middleware for protected routes after incident review
+- checksum: 2317291bb873d93fefc32b7f996bed8d1ab682d85220cbf5ddddd95a15125d59
