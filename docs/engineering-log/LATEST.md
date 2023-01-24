@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4997
-- when: 2023-01-24T15:41:41Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 4998
+- when: 2023-01-24T15:59:02Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: security
-- message: security: Harden password policy validation
-- checksum: 55226dde4d3b41718911ed1b79265d5192921636d3ede65b1522186b399aece9
+- kind: fix
+- message: Fix JWT expiry skew between api nodes
+- checksum: 0b86b70f35f9f735b3ef23ee074f3ad94d3cb75c4c30cd8996fdbde993644560
