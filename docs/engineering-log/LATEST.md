@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5003
-- when: 2023-01-24T17:26:30Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 5004
+- when: 2023-01-24T17:40:31Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
 - kind: feat
-- message: Add organization create/list API
-- checksum: a3d45fdcecf87e300fdc8c601ddaa01f3ba84db4af45447ecdcc47f0508666c1
+- message: feat: Add audit log table and write helper across packages
+- checksum: 565a3b8dc7b5b4de2cd3d6b253052b2968c3fab0ff882a58c864f265c2f9d541
