@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5008 / 37897
+Progress: 5009 / 37897
 
-- `2023-01-23T16:33:56Z` — **Priya Nair**: fix: Fix unique email constraint across tenants behind feature flag
 - `2023-01-23T19:15:11Z` — **Riley Brooks**: security: Rotate default JWT secrets in examples only for multi-tenant path
 - `2023-01-23T19:17:48Z` — **Riley Brooks**: Add login page and auth form validation in API gateway
 - `2023-01-23T19:45:43Z` — **Theo Martin**: fix: Fix organizationId null on first login
@@ -44,3 +43,4 @@ Progress: 5008 / 37897
 - `2023-01-24T17:46:08Z` — **Diego Alvarez**: refactor: Restructure packages shared types layout
 - `2023-01-24T17:51:32Z` — **Jonah Blake**: feat: Add initial Prisma schema for organizations
 - `2023-01-24T19:29:47Z` — **Diego Alvarez**: Add role and permission seed data in API gateway
+- `2023-01-24T19:32:45Z` — **Jonah Blake**: perf: Optimize organization membership lookup with better error codes
