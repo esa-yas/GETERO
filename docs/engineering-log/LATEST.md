@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4992
-- when: 2023-01-24T11:53:09Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 4993
+- when: 2023-01-24T13:41:38Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add department model and CRUD routes for multi-tenant path
-- checksum: 52fe2b623330940d4670e572389d2119180323ae56b0a452419fca6edbd9e911
+- kind: chore
+- message: chore: Pin pnpm workspace package versions (#5993)
+- checksum: 4ef2e93f18220aa21c08d05f3d9e4be3c8fe8bf0c0440816426ed41d8676ee34
