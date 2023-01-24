@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 4999 / 37897
+Progress: 5000 / 37897
 
-- `2023-01-23T09:52:35Z` — **Diego Alvarez**: fix: Fix JWT expiry skew between api nodes behind feature flag
 - `2023-01-23T09:56:31Z` — **Ava Chen**: refactor: Simplify organization repository queries
 - `2023-01-23T10:20:54Z` — **Diego Alvarez**: Fix prisma client singleton hot-reload leak after incident review
 - `2023-01-23T11:47:05Z` — **Elena Rossi**: chore: Pin pnpm workspace package versions behind feature flag
@@ -44,3 +43,4 @@ Progress: 4999 / 37897
 - `2023-01-24T15:41:41Z` — **Grace Osei**: security: Harden password policy validation
 - `2023-01-24T15:59:02Z` — **Diego Alvarez**: Fix JWT expiry skew between api nodes
 - `2023-01-24T16:07:06Z` — **Diego Alvarez**: Clarify local development bootstrap steps
+- `2023-01-24T16:09:40Z` — **Riley Brooks**: Fix invite token expiry timezone bug with better error codes
