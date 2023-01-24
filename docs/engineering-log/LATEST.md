@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4978
-- when: 2023-01-24T00:18:55Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 4979
+- when: 2023-01-24T01:26:31Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add audit log table and write helper for multi-tenant path
-- checksum: ff163a0467ef373cae894019ef7c5a157a183de7be33a159fe0d7c301b8b0f40
+- message: feat: Add team membership association table
+- checksum: 4fedf2c8b51ec55320cea2ff6faa4f981c609d9709d4c06b58f71453bf806d59
