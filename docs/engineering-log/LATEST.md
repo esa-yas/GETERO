@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4988
-- when: 2023-01-24T09:58:37Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 4989
+- when: 2023-01-24T10:18:19Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add environment config validation with zod after incident review
-- checksum: 132e4292634a4dbbb4c8e384ad235df670f90fb456f7e8f448544239daf0dbdd
+- kind: refactor
+- message: Refactor error response envelope format in API gateway
+- checksum: 1ab7d7a4812222086b468c727279d1338c87e586dd741a30eec12fa97203c5e5
