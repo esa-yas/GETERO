@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4989
-- when: 2023-01-24T10:18:19Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 4990
+- when: 2023-01-24T10:40:37Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor error response envelope format in API gateway
-- checksum: 1ab7d7a4812222086b468c727279d1338c87e586dd741a30eec12fa97203c5e5
+- kind: test
+- message: test: Add RBAC deny-path coverage (#5990)
+- checksum: 243c6af9a03d1faedd9658bf848cb9763463a25abb6f544961687fc59d4754f2
