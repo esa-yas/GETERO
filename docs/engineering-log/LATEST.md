@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4983
-- when: 2023-01-24T08:16:58Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 4984
+- when: 2023-01-24T09:35:07Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
 - kind: perf
-- message: perf: Optimize organization membership lookup for multi-tenant path
-- checksum: 905620eb6e89ee2b704cdd55eced0927b67a44b4f9dde0bcfa347bc6b39a004f
+- message: perf: Cache permission sets in request context after incident review
+- checksum: 57d662fb6a5965e25c762f5156bb69797be16acac080bd189a067549bbfc8a0d
