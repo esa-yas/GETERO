@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4994
-- when: 2023-01-24T14:01:44Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 4995
+- when: 2023-01-24T15:14:09Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Cache permission sets in request context (#5994)
-- checksum: 7c078550298a82a0818859d80cd577ee3df07059e125b7101072bfebba76dbab
+- kind: feat
+- message: Add tenant context resolver from JWT claims (#5995)
+- checksum: 683a795e980e4f903a5f8dd987aa3741a46191dd50e682ebd414a8a4af99805a
