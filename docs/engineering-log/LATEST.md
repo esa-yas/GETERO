@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5001
-- when: 2023-01-24T16:28:19Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 5002
+- when: 2023-01-24T16:33:42Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add organization create/list API (#6001)
-- checksum: 767f41c6c78a9ff2f5f62a71a06bc4c3536da49305ca8f986bb2bc9b427e72fc
+- message: feat: Add JWT access token issuance in API gateway
+- checksum: 1c11f952fa87560046e83c2be40ec90643d248667d20491dea1bde65a8dbc015
