@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4991
-- when: 2023-01-24T11:00:57Z
+- commit_index: 4992
+- when: 2023-01-24T11:53:09Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add Next.js app shell and routing in API gateway
-- checksum: 307c614f161bef4e58fedbebb1aab0687fd2351530c1f22449b47cef690a0ac3
+- message: feat: Add department model and CRUD routes for multi-tenant path
+- checksum: 52fe2b623330940d4670e572389d2119180323ae56b0a452419fca6edbd9e911
