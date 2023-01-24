@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 4987
-- when: 2023-01-24T09:44:12Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 4988
+- when: 2023-01-24T09:58:37Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add integration test for health endpoints
-- checksum: b04ef6fcc952fbab5b8e763b96ee860e63a011e22dda6df6e6bce4aad11729ff
+- kind: feat
+- message: feat: Add environment config validation with zod after incident review
+- checksum: 132e4292634a4dbbb4c8e384ad235df670f90fb456f7e8f448544239daf0dbdd
