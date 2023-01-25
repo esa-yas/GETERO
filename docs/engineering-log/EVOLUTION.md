@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5016 / 37897
+Progress: 5017 / 37897
 
-- `2023-01-23T22:19:10Z` — **Diego Alvarez**: Add prettier and editorconfig defaults behind feature flag
 - `2023-01-24T00:18:55Z` — **Sofia Park**: feat: Add audit log table and write helper for multi-tenant path
 - `2023-01-24T01:26:31Z` — **Kai Nakamura**: feat: Add team membership association table
 - `2023-01-24T03:15:15Z` — **Kai Nakamura**: Add role and permission seed data
@@ -44,3 +43,4 @@ Progress: 5016 / 37897
 - `2023-01-25T02:49:50Z` — **Priya Nair**: Add integration test for health endpoints (#6014)
 - `2023-01-25T04:08:24Z` — **Elena Rossi**: Add structured logging with request ids (#6015)
 - `2023-01-25T04:42:01Z` — **Sofia Park**: test: Add integration test for health endpoints for multi-tenant path
+- `2023-01-25T07:44:43Z` — **Sofia Park**: fix: Fix department soft-delete filtering in API gateway
