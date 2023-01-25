@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5013
-- when: 2023-01-25T01:18:46Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 5014
+- when: 2023-01-25T02:49:50Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Clarify local development bootstrap steps
-- checksum: 17c8fd285b1df55f079a3d7ada665404043ef5a4ce1f7dc2a069ad7c648f9974
+- kind: test
+- message: Add integration test for health endpoints (#6014)
+- checksum: 4d471a45432a17a994c5539a0b3e25ab2b7c238c35ff43d9c5fe0f96265e1953
