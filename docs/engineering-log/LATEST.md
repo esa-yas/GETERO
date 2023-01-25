@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5031
-- when: 2023-01-25T14:21:03Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 5032
+- when: 2023-01-25T14:40:43Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add refresh token rotation scaffold after incident review
-- checksum: f2509605d58246646b7897e4caca7f943446fcc8a04f735b365d4d6b1e9b100a
+- kind: test
+- message: Add integration test for health endpoints for multi-tenant path
+- checksum: 611e8cf1076bbb0c8ebba1e96c95a0845f102d2fa9307aae7690f2636fa7a814
