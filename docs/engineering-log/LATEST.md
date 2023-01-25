@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5012
-- when: 2023-01-24T21:12:07Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 5013
+- when: 2023-01-25T01:18:46Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: perf
-- message: Reduce N+1 on team member listing after incident review
-- checksum: 2d3690db88a97d3e653205c6ccf876276fbccc5746f18d1111dfc25fbe451a25
+- kind: docs
+- message: docs: Clarify local development bootstrap steps
+- checksum: 17c8fd285b1df55f079a3d7ada665404043ef5a4ce1f7dc2a069ad7c648f9974
