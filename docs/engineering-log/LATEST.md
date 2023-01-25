@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5030
-- when: 2023-01-25T14:00:54Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 5031
+- when: 2023-01-25T14:21:03Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix invite token expiry timezone bug
-- checksum: 4143dd44aea5b42398978ff00ceda091501aae43eac3089df0d1e52d5b5a8d2d
+- kind: feat
+- message: feat: Add refresh token rotation scaffold after incident review
+- checksum: f2509605d58246646b7897e4caca7f943446fcc8a04f735b365d4d6b1e9b100a

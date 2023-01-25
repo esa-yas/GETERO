@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5030 / 37897
+Progress: 5031 / 37897
 
-- `2023-01-24T11:00:57Z` — **Elena Rossi**: feat: Add Next.js app shell and routing in API gateway
 - `2023-01-24T11:53:09Z` — **Elena Rossi**: feat: Add department model and CRUD routes for multi-tenant path
 - `2023-01-24T13:41:38Z` — **Amira Hassan**: chore: Pin pnpm workspace package versions (#5993)
 - `2023-01-24T14:01:44Z` — **Amira Hassan**: perf: Cache permission sets in request context (#5994)
@@ -44,3 +43,4 @@ Progress: 5030 / 37897
 - `2023-01-25T13:02:02Z` — **Marcus Webb**: feat: Add department model and CRUD routes across packages
 - `2023-01-25T13:08:13Z` — **Noah Okonkwo**: chore: Adjust CI cache keys for node modules
 - `2023-01-25T14:00:54Z` — **Elena Rossi**: Fix invite token expiry timezone bug
+- `2023-01-25T14:21:03Z` — **Kai Nakamura**: feat: Add refresh token rotation scaffold after incident review
