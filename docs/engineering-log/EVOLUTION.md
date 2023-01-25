@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5018 / 37897
+Progress: 5019 / 37897
 
-- `2023-01-24T01:26:31Z` — **Kai Nakamura**: feat: Add team membership association table
 - `2023-01-24T03:15:15Z` — **Kai Nakamura**: Add role and permission seed data
 - `2023-01-24T04:41:09Z` — **Sofia Park**: fix: Fix JWT expiry skew between api nodes across packages
 - `2023-01-24T07:08:24Z` — **Leo Petrov**: fix: Fix invite token expiry timezone bug
@@ -44,3 +43,4 @@ Progress: 5018 / 37897
 - `2023-01-25T04:42:01Z` — **Sofia Park**: test: Add integration test for health endpoints for multi-tenant path
 - `2023-01-25T07:44:43Z` — **Sofia Park**: fix: Fix department soft-delete filtering in API gateway
 - `2023-01-25T08:32:14Z` — **Priya Nair**: refactor: Refactor auth service into modular handlers with better error codes
+- `2023-01-25T10:04:35Z` — **Hannah Lind**: Add RBAC middleware for protected routes for multi-tenant path
