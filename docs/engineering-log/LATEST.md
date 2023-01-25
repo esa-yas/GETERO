@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5029
-- when: 2023-01-25T13:08:13Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 5030
+- when: 2023-01-25T14:00:54Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Adjust CI cache keys for node modules
-- checksum: 653d63044582cc820d429268fe39fc6e181fb19c23ffb7e0a1e0843b0d06d45f
+- kind: fix
+- message: Fix invite token expiry timezone bug
+- checksum: 4143dd44aea5b42398978ff00ceda091501aae43eac3089df0d1e52d5b5a8d2d
