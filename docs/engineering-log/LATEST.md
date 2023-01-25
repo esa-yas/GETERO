@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5037
-- when: 2023-01-25T20:01:29Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 5038
+- when: 2023-01-25T20:39:35Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Clarify local development bootstrap steps with better error codes
-- checksum: 2e66d73d3eb9fb4c0e7e3b434a4119c6ff50f16232d308af68c27d3c450df886
+- kind: test
+- message: Add RBAC deny-path coverage after incident review
+- checksum: e01101a0e85f4df4adacc7c3e0fa512c249e32146744f5f5e2d42cab49550f72
