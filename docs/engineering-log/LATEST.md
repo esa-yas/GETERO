@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5042
-- when: 2023-01-25T23:14:34Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 5043
+- when: 2023-01-25T23:38:08Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: feat
-- message: Add activity tracking event emitter after incident review
-- checksum: 785ac17a40db48b404bbb9d8ab864fe22b9af1853242891a6831e7f44d922096
+- kind: fix
+- message: fix: Fix JWT expiry skew between api nodes across packages
+- checksum: f4f8295aceb7ed93153a6f4f8c790df4f7640762f2d0c3d5682382b72e7e64fe
