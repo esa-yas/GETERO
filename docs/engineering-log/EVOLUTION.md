@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5024 / 37897
+Progress: 5025 / 37897
 
-- `2023-01-24T09:36:06Z` — **Grace Osei**: feat: Add RBAC middleware for protected routes after incident review
 - `2023-01-24T09:39:30Z` — **Riley Brooks**: Simplify organization repository queries for multi-tenant path
 - `2023-01-24T09:44:12Z` — **Riley Brooks**: test: Add integration test for health endpoints
 - `2023-01-24T09:58:37Z` — **Grace Osei**: feat: Add environment config validation with zod after incident review
@@ -44,3 +43,4 @@ Progress: 5024 / 37897
 - `2023-01-25T11:59:47Z` — **Leo Petrov**: Add JWT access token issuance
 - `2023-01-25T12:15:17Z` — **Leo Petrov**: refactor: Simplify organization repository queries for multi-tenant path
 - `2023-01-25T12:28:55Z` — **Leo Petrov**: Document architecture decision for monorepo with better error codes
+- `2023-01-25T12:35:17Z` — **Diego Alvarez**: Fix organizationId null on first login behind feature flag
