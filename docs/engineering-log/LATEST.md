@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5053
-- when: 2023-01-26T08:46:00Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 5054
+- when: 2023-01-26T09:22:11Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
 - kind: test
-- message: test: Add auth login happy-path test behind feature flag
-- checksum: dd58979dc53b9452277ee0a49d501c3e1e1722b4ca79e3c2faad5fe602e8a7b6
+- message: Add organization isolation query tests with better error codes
+- checksum: 667b4acbf69c1b09751acef7da2490e6d5df696f6e860c997b1c1fe8ddb08cf8
