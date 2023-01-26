@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5057
-- when: 2023-01-26T11:13:14Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 5058
+- when: 2023-01-26T11:26:57Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add OpenAPI swagger plugin registration in API gateway
-- checksum: bda47c8f0376dc8e63b248c36f660e169d2c07490d8646be6a4a0386366f91ef
+- kind: fix
+- message: fix: Fix session refresh race on concurrent tabs with better error codes
+- checksum: d8389498044580cb2448df5e62a8f89a3b4f87447d3158877dbfb103763247f6
