@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5047
-- when: 2023-01-26T05:47:19Z
+- commit_index: 5048
+- when: 2023-01-26T06:19:43Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: feat
-- message: Add initial Prisma schema for organizations with better error codes
-- checksum: 1b18d2274bfcea4d9d9f211ee2869adc4cc87b52fa161cfbd25a38844c9d912b
+- kind: docs
+- message: docs: Document architecture decision for monorepo after incident review
+- checksum: d609fcfa2896f5b3196e3f5fb060b63ba90f61ee475038b8e8af9120b65541dd
