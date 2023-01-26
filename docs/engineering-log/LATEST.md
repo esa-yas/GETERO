@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5052
-- when: 2023-01-26T08:02:37Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 5053
+- when: 2023-01-26T08:46:00Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix unique email constraint across tenants with better error codes
-- checksum: 9e95d4377477e459a278456edf2667987e35f48bbd449a9f6de5b805629d7d6c
+- kind: test
+- message: test: Add auth login happy-path test behind feature flag
+- checksum: dd58979dc53b9452277ee0a49d501c3e1e1722b4ca79e3c2faad5fe602e8a7b6
