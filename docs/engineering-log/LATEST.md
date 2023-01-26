@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5071
-- when: 2023-01-26T20:03:37Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 5072
+- when: 2023-01-26T20:40:59Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Optimize organization membership lookup behind feature flag
-- checksum: d78c55170d1e310aa9bdcd32af612349dc08847eedc40f80a1478635952a0ebe
+- kind: docs
+- message: docs: Update contributing guidelines for API modules for multi-tenant path
+- checksum: b5978ec3fcea24515c6c05d38a21a742a05ab66c93de841311cde6f32776958b
