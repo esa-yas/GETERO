@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5065
-- when: 2023-01-26T15:26:25Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 5066
+- when: 2023-01-26T15:45:36Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: feat
-- message: Add environment config validation with zod in API gateway
-- checksum: 6a7fe70bed19f6bba2c3347af7ae8f5b361c84e9db1de376bac12288b88d966b
+- kind: security
+- message: security: Rotate default JWT secrets in examples only behind feature flag
+- checksum: dac62ea3a3ed2d772369f752769cab118c62b7865a72d3ab51b6b47abe5f26e2
