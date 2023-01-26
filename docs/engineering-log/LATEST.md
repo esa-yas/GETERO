@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5056
-- when: 2023-01-26T10:58:59Z
+- commit_index: 5057
+- when: 2023-01-26T11:13:14Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Adjust CI cache keys for node modules (#6056)
-- checksum: c6d74cf70fc7fac9584d98ec32d4584937765828c5b642919ece9da7f55b0251
+- kind: feat
+- message: feat: Add OpenAPI swagger plugin registration in API gateway
+- checksum: bda47c8f0376dc8e63b248c36f660e169d2c07490d8646be6a4a0386366f91ef

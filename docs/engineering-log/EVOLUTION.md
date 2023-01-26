@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5056 / 37897
+Progress: 5057 / 37897
 
-- `2023-01-25T07:44:43Z` — **Sofia Park**: fix: Fix department soft-delete filtering in API gateway
 - `2023-01-25T08:32:14Z` — **Priya Nair**: refactor: Refactor auth service into modular handlers with better error codes
 - `2023-01-25T10:04:35Z` — **Hannah Lind**: Add RBAC middleware for protected routes for multi-tenant path
 - `2023-01-25T11:44:41Z` — **Hannah Lind**: security: Rotate default JWT secrets in examples only with better error codes
@@ -44,3 +43,4 @@ Progress: 5056 / 37897
 - `2023-01-26T09:22:11Z` — **Leo Petrov**: Add organization isolation query tests with better error codes
 - `2023-01-26T10:39:04Z` — **Hannah Lind**: docs: Document multi-tenancy isolation rules across packages
 - `2023-01-26T10:58:59Z` — **Amira Hassan**: chore: Adjust CI cache keys for node modules (#6056)
+- `2023-01-26T11:13:14Z` — **Amira Hassan**: feat: Add OpenAPI swagger plugin registration in API gateway
