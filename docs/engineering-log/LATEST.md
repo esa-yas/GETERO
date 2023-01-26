@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5068
-- when: 2023-01-26T17:03:34Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 5069
+- when: 2023-01-26T19:10:46Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix prisma client singleton hot-reload leak (#6068)
-- checksum: 8329255a3bc12dc6d5dfb681bd3b690706ddacd9ee86bf3b5d00b9e7ae0c9580
+- kind: docs
+- message: docs: Add ADR for JWT session strategy after incident review
+- checksum: abde54ce65291a22020f3fccc1748662d4aff534423e094cdef9c72735018088
