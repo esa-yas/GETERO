@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5048
-- when: 2023-01-26T06:19:43Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 5049
+- when: 2023-01-26T07:45:10Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Document architecture decision for monorepo after incident review
-- checksum: d609fcfa2896f5b3196e3f5fb060b63ba90f61ee475038b8e8af9120b65541dd
+- kind: test
+- message: test: Add RBAC deny-path coverage
+- checksum: 54bcced89c3e5f7a5c5d7853b5a8c9652bb045661ae0389918328081535bbe4b
