@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5043 / 37897
+Progress: 5044 / 37897
 
-- `2023-01-24T17:40:31Z` — **Grace Osei**: feat: Add audit log table and write helper across packages
 - `2023-01-24T17:43:09Z` — **Priya Nair**: Add audit log table and write helper
 - `2023-01-24T17:46:08Z` — **Diego Alvarez**: refactor: Restructure packages shared types layout
 - `2023-01-24T17:51:32Z` — **Jonah Blake**: feat: Add initial Prisma schema for organizations
@@ -44,3 +43,4 @@ Progress: 5043 / 37897
 - `2023-01-25T22:49:19Z` — **Grace Osei**: docs: Update contributing guidelines for API modules (#6041)
 - `2023-01-25T23:14:34Z` — **Leo Petrov**: Add activity tracking event emitter after incident review
 - `2023-01-25T23:38:08Z` — **Sofia Park**: fix: Fix JWT expiry skew between api nodes across packages
+- `2023-01-26T01:54:43Z` — **Sofia Park**: security: Add rate limiting to auth endpoints with better error codes
