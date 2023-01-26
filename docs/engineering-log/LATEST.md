@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5060
-- when: 2023-01-26T11:32:04Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 5061
+- when: 2023-01-26T11:49:42Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix session refresh race on concurrent tabs (#6060)
-- checksum: 426ff538a5cd07d6205fa9862f4fbc2a963669ef77c5267b7bf728f77d3926e3
+- kind: feat
+- message: Add monorepo workspace bootstrap across packages
+- checksum: 2f6d566b22331c122ed8df2dba99f16082c16e849fae6a6060643b6bd77865a6
