@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5067 / 37897
+Progress: 5068 / 37897
 
-- `2023-01-25T13:02:02Z` — **Marcus Webb**: feat: Add department model and CRUD routes across packages
 - `2023-01-25T13:08:13Z` — **Noah Okonkwo**: chore: Adjust CI cache keys for node modules
 - `2023-01-25T14:00:54Z` — **Elena Rossi**: Fix invite token expiry timezone bug
 - `2023-01-25T14:21:03Z` — **Kai Nakamura**: feat: Add refresh token rotation scaffold after incident review
@@ -44,3 +43,4 @@ Progress: 5067 / 37897
 - `2023-01-26T15:26:25Z` — **Amira Hassan**: Add environment config validation with zod in API gateway
 - `2023-01-26T15:45:36Z` — **Ava Chen**: security: Rotate default JWT secrets in examples only behind feature flag
 - `2023-01-26T16:09:59Z` — **Amira Hassan**: Fix missing index on audit_logs.created_at in API gateway
+- `2023-01-26T17:03:34Z` — **Priya Nair**: Fix prisma client singleton hot-reload leak (#6068)

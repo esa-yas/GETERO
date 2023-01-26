@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5067
-- when: 2023-01-26T16:09:59Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 5068
+- when: 2023-01-26T17:03:34Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
 - kind: fix
-- message: Fix missing index on audit_logs.created_at in API gateway
-- checksum: 9fb6361aa0ee68076a4d7cd030ca136ee64050e6509d66bc3f66daed316ae273
+- message: Fix prisma client singleton hot-reload leak (#6068)
+- checksum: 8329255a3bc12dc6d5dfb681bd3b690706ddacd9ee86bf3b5d00b9e7ae0c9580
