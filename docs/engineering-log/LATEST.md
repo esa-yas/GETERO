@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5051
-- when: 2023-01-26T07:49:44Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 5052
+- when: 2023-01-26T08:02:37Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: test
-- message: Add integration test for health endpoints
-- checksum: 27a566502425cd7cc4e6b519dd688ab6793e34ddaa1694dbdfeabf500fd596f1
+- kind: fix
+- message: Fix unique email constraint across tenants with better error codes
+- checksum: 9e95d4377477e459a278456edf2667987e35f48bbd449a9f6de5b805629d7d6c
