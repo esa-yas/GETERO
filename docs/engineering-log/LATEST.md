@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5070
-- when: 2023-01-26T19:13:50Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 5071
+- when: 2023-01-26T20:03:37Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: feat
-- message: Add team membership association table
-- checksum: 4573b0f28586556b856e89a8b5a4f9bd78b27c754542e2e36644c53e99b8694f
+- kind: perf
+- message: perf: Optimize organization membership lookup behind feature flag
+- checksum: d78c55170d1e310aa9bdcd32af612349dc08847eedc40f80a1478635952a0ebe
