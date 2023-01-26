@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5063 / 37897
+Progress: 5064 / 37897
 
-- `2023-01-25T12:28:55Z` — **Leo Petrov**: Document architecture decision for monorepo with better error codes
 - `2023-01-25T12:35:17Z` — **Diego Alvarez**: Fix organizationId null on first login behind feature flag
 - `2023-01-25T12:48:10Z` — **Diego Alvarez**: Add environment config validation with zod across packages
 - `2023-01-25T13:01:38Z` — **Jonah Blake**: feat: Add OpenAPI swagger plugin registration across packages
@@ -44,3 +43,4 @@ Progress: 5063 / 37897
 - `2023-01-26T11:49:42Z` — **Hannah Lind**: Add monorepo workspace bootstrap across packages
 - `2023-01-26T12:33:20Z` — **Kai Nakamura**: feat: Add JWT access token issuance (#6062)
 - `2023-01-26T12:52:01Z` — **Kai Nakamura**: chore: Sync .env.example with new auth vars across packages
+- `2023-01-26T13:46:22Z` — **Leo Petrov**: feat: Add department model and CRUD routes (#6064)
