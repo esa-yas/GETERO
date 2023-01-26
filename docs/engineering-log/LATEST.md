@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5045
-- when: 2023-01-26T02:38:35Z
+- commit_index: 5046
+- when: 2023-01-26T03:29:20Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add audit log table and write helper in API gateway
-- checksum: 3475ccb6271ce66530547775ced377a687761c7e31a188af6d376cbd1e89f7be
+- kind: refactor
+- message: Refactor tenant middleware shared helper (#6046)
+- checksum: 1c34513b0cc399c39f1d2b2f209448b4d753469a63c57ee8753de31ecdea5807
