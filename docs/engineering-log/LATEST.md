@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5073
-- when: 2023-01-26T21:51:47Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 5074
+- when: 2023-01-27T03:53:28Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add PostgreSQL docker compose service (#6073)
-- checksum: f329dbd3bdd93dea5b561d64be3708af390f39a766fc742b532a2fca834ef98d
+- kind: perf
+- message: perf: Reduce N+1 on team member listing
+- checksum: 5d894023653a3a2aa67356371a7bb0ac2e8d26e9ddd0242db6a76003780626d6
