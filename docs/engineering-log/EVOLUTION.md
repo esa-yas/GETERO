@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5086 / 37897
+Progress: 5087 / 37897
 
-- `2023-01-26T05:47:19Z` — **Diego Alvarez**: Add initial Prisma schema for organizations with better error codes
 - `2023-01-26T06:19:43Z` — **Diego Alvarez**: docs: Document architecture decision for monorepo after incident review
 - `2023-01-26T07:45:10Z` — **Leo Petrov**: test: Add RBAC deny-path coverage
 - `2023-01-26T07:45:33Z` — **Elena Rossi**: feat: Add refresh token rotation scaffold
@@ -44,3 +43,4 @@ Progress: 5086 / 37897
 - `2023-01-27T11:49:25Z` — **Kai Nakamura**: Add integration test for health endpoints
 - `2023-01-27T13:06:13Z` — **Hannah Lind**: security: Add rate limiting to auth endpoints across packages
 - `2023-01-27T13:39:49Z` — **Hannah Lind**: fix: Fix session refresh race on concurrent tabs with better error codes
+- `2023-01-27T13:54:34Z` — **Sofia Park**: test: Add unit tests for password hashing helpers
