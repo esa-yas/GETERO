@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5074
-- when: 2023-01-27T03:53:28Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 5075
+- when: 2023-01-27T07:11:06Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Reduce N+1 on team member listing
-- checksum: 5d894023653a3a2aa67356371a7bb0ac2e8d26e9ddd0242db6a76003780626d6
+- kind: refactor
+- message: refactor: Simplify organization repository queries
+- checksum: 86a579cd7d4c747e14f36ac4a824e8286c6b5533ea46c91c9321ac82bfe87711
