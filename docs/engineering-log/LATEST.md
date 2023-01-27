@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5082
-- when: 2023-01-27T10:41:16Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 5083
+- when: 2023-01-27T10:56:29Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: security
-- message: Add rate limiting to auth endpoints with better error codes
-- checksum: 23e22e6adf6a0d11a57de891a6928aa19da927c708b803cc65b68aee22691818
+- kind: test
+- message: test: Add organization isolation query tests
+- checksum: 58f2c07408b4e71f793ee475350d3087998436879b24569d0539d92c8e021a25
