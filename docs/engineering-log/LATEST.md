@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5091
-- when: 2023-01-27T17:36:32Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 5092
+- when: 2023-01-27T18:48:46Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Pin pnpm workspace package versions in API gateway
-- checksum: 2bc0e2ada5d8329b47dfb5a24f337a203269975430972adc44e126ca942da2cc
+- kind: feat
+- message: Add OpenAPI swagger plugin registration
+- checksum: c081d8e72a2937c0c806ee198b34de6c48d19ac7efabdcca0ac51767706492c1
