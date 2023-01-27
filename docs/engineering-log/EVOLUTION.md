@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5084 / 37897
+Progress: 5085 / 37897
 
-- `2023-01-26T02:38:35Z` — **Theo Martin**: feat: Add audit log table and write helper in API gateway
 - `2023-01-26T03:29:20Z` — **Theo Martin**: Refactor tenant middleware shared helper (#6046)
 - `2023-01-26T05:47:19Z` — **Diego Alvarez**: Add initial Prisma schema for organizations with better error codes
 - `2023-01-26T06:19:43Z` — **Diego Alvarez**: docs: Document architecture decision for monorepo after incident review
@@ -44,3 +43,4 @@ Progress: 5084 / 37897
 - `2023-01-27T10:41:16Z` — **Jonah Blake**: Add rate limiting to auth endpoints with better error codes
 - `2023-01-27T10:56:29Z` — **Kai Nakamura**: test: Add organization isolation query tests
 - `2023-01-27T11:49:25Z` — **Kai Nakamura**: Add integration test for health endpoints
+- `2023-01-27T13:06:13Z` — **Hannah Lind**: security: Add rate limiting to auth endpoints across packages
