@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5081 / 37897
+Progress: 5082 / 37897
 
-- `2023-01-25T23:14:34Z` — **Leo Petrov**: Add activity tracking event emitter after incident review
 - `2023-01-25T23:38:08Z` — **Sofia Park**: fix: Fix JWT expiry skew between api nodes across packages
 - `2023-01-26T01:54:43Z` — **Sofia Park**: security: Add rate limiting to auth endpoints with better error codes
 - `2023-01-26T02:38:35Z` — **Theo Martin**: feat: Add audit log table and write helper in API gateway
@@ -44,3 +43,4 @@ Progress: 5081 / 37897
 - `2023-01-27T07:57:33Z` — **Theo Martin**: Simplify organization repository queries with better error codes
 - `2023-01-27T09:41:23Z` — **Diego Alvarez**: Harden password policy validation
 - `2023-01-27T10:00:05Z` — **Jonah Blake**: Add department model and CRUD routes with better error codes
+- `2023-01-27T10:41:16Z` — **Jonah Blake**: Add rate limiting to auth endpoints with better error codes
