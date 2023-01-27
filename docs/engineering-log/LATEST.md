@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5087
-- when: 2023-01-27T13:54:34Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 5088
+- when: 2023-01-27T16:31:50Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add unit tests for password hashing helpers
-- checksum: 89e2a2189a70e275f1298f22b7d2d03c95375ceedb2ce1d2d3bb757d23045acf
+- kind: refactor
+- message: refactor: Refactor tenant middleware shared helper (#6088)
+- checksum: 86063e823840012f2981ea314fd9e67817b24476b204ebb7af24e52b38894845
