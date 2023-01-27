@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5078
-- when: 2023-01-27T07:50:27Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 5079
+- when: 2023-01-27T07:57:33Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: perf
-- message: Cache permission sets in request context
-- checksum: 6e7162bc942513a7e1edf201402ebd682c3ca9f25e35e5bc083b94a828c3d130
+- kind: refactor
+- message: Simplify organization repository queries with better error codes
+- checksum: afb602022486ef36340ed8f52ec3e722c776e83e4cd7ad6d765455507c956270
