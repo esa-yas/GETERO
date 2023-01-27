@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5094
-- when: 2023-01-27T19:06:04Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 5095
+- when: 2023-01-27T19:44:10Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Pin pnpm workspace package versions
-- checksum: 4f1176e59226427f2e387047d25d76df687e9322ac25e5eeec080251ce1ebc89
+- kind: fix
+- message: fix: Fix JWT expiry skew between api nodes
+- checksum: c70baaa86c24c71aa35af2f484c60bbc186c2b6656d46c4accbca277b9fed6e9
