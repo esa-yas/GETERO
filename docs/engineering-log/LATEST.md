@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5110
-- when: 2023-01-28T15:23:55Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 5111
+- when: 2023-01-28T17:10:36Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
 - kind: refactor
-- message: Simplify organization repository queries (#6110)
-- checksum: bd5ccdbf1246fdd3bc413bce870a6eb18294f3ce7ecf27d1048758cd85c1461b
+- message: refactor: Restructure packages shared types layout
+- checksum: a744e42159b168e71a9575f520dad806e2349352d44737c029e0b9224c364edf
