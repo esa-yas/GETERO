@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5101 / 37897
+Progress: 5102 / 37897
 
-- `2023-01-26T12:33:20Z` — **Kai Nakamura**: feat: Add JWT access token issuance (#6062)
 - `2023-01-26T12:52:01Z` — **Kai Nakamura**: chore: Sync .env.example with new auth vars across packages
 - `2023-01-26T13:46:22Z` — **Leo Petrov**: feat: Add department model and CRUD routes (#6064)
 - `2023-01-26T15:26:25Z` — **Amira Hassan**: Add environment config validation with zod in API gateway
@@ -44,3 +43,4 @@ Progress: 5101 / 37897
 - `2023-01-27T23:44:25Z` — **Amira Hassan**: test: Add RBAC deny-path coverage (#6099)
 - `2023-01-28T01:31:00Z` — **Elena Rossi**: Add organization create/list API with better error codes
 - `2023-01-28T04:22:10Z` — **Amira Hassan**: Document multi-tenancy isolation rules
+- `2023-01-28T05:08:24Z` — **Amira Hassan**: security: Harden password policy validation
