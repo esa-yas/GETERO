@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5102
-- when: 2023-01-28T05:08:24Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 5103
+- when: 2023-01-28T07:25:12Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: security
-- message: security: Harden password policy validation
-- checksum: e335401ac0f832edbbcc9245001b3db09c8ced32631acf904e5ed7f0bf831013
+- kind: docs
+- message: docs: Document architecture decision for monorepo across packages
+- checksum: aeae387101b773d38f1fd969bf59a44456eb8bd5a84795a747cbee3eb96c9540
