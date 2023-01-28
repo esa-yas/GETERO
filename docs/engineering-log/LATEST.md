@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5108
-- when: 2023-01-28T12:33:44Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 5109
+- when: 2023-01-28T14:10:05Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Sync .env.example with new auth vars in API gateway
-- checksum: fa611e880a7dc0f0b1f21a3eb92a6c64a2402ffb43726aeac471ebbce0c79ce5
+- kind: refactor
+- message: Refactor tenant middleware shared helper
+- checksum: 083a72109dd0481a7ecd12e7aa10f954df775718885ed359ad4ed1bfc6f0d014
