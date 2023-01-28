@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5107 / 37897
+Progress: 5108 / 37897
 
-- `2023-01-26T17:03:34Z` — **Priya Nair**: Fix prisma client singleton hot-reload leak (#6068)
 - `2023-01-26T19:10:46Z` — **Riley Brooks**: docs: Add ADR for JWT session strategy after incident review
 - `2023-01-26T19:13:50Z` — **Elena Rossi**: Add team membership association table
 - `2023-01-26T20:03:37Z` — **Diego Alvarez**: perf: Optimize organization membership lookup behind feature flag
@@ -44,3 +43,4 @@ Progress: 5107 / 37897
 - `2023-01-28T08:43:14Z` — **Leo Petrov**: perf: Reduce N+1 on team member listing
 - `2023-01-28T11:57:52Z` — **Riley Brooks**: Clarify local development bootstrap steps across packages
 - `2023-01-28T12:28:16Z` — **Ava Chen**: Add activity tracking event emitter
+- `2023-01-28T12:33:44Z` — **Ava Chen**: chore: Sync .env.example with new auth vars in API gateway
