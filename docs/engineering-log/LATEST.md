@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5099
-- when: 2023-01-27T23:44:25Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 5100
+- when: 2023-01-28T01:31:00Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add RBAC deny-path coverage (#6099)
-- checksum: 24c8cbae50048033fdda37ce94228b9d48339c44329bc36f2bfd43107cf1f942
+- kind: feat
+- message: Add organization create/list API with better error codes
+- checksum: 7345fc4515c9d9b096452d0e0357eecf0122ee44f4d9d54a1079938674322d3b
