@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5105 / 37897
+Progress: 5106 / 37897
 
-- `2023-01-26T15:45:36Z` — **Ava Chen**: security: Rotate default JWT secrets in examples only behind feature flag
 - `2023-01-26T16:09:59Z` — **Amira Hassan**: Fix missing index on audit_logs.created_at in API gateway
 - `2023-01-26T17:03:34Z` — **Priya Nair**: Fix prisma client singleton hot-reload leak (#6068)
 - `2023-01-26T19:10:46Z` — **Riley Brooks**: docs: Add ADR for JWT session strategy after incident review
@@ -44,3 +43,4 @@ Progress: 5105 / 37897
 - `2023-01-28T07:25:12Z` — **Hannah Lind**: docs: Document architecture decision for monorepo across packages
 - `2023-01-28T07:36:11Z` — **Leo Petrov**: Add initial Prisma schema for organizations with better error codes
 - `2023-01-28T08:43:14Z` — **Leo Petrov**: perf: Reduce N+1 on team member listing
+- `2023-01-28T11:57:52Z` — **Riley Brooks**: Clarify local development bootstrap steps across packages

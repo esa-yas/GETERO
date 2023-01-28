@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5105
-- when: 2023-01-28T08:43:14Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 5106
+- when: 2023-01-28T11:57:52Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Reduce N+1 on team member listing
-- checksum: fc345cc00f3c7574bfba3e162d11d5a04b3000ee57138d3f2992b6cbe9480192
+- kind: docs
+- message: Clarify local development bootstrap steps across packages
+- checksum: c3a7eb62b596d6f5901e47a79f724cb4644eea167a49660485d4ea90d35a7493
