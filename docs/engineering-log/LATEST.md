@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5103
-- when: 2023-01-28T07:25:12Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 5104
+- when: 2023-01-28T07:36:11Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Document architecture decision for monorepo across packages
-- checksum: aeae387101b773d38f1fd969bf59a44456eb8bd5a84795a747cbee3eb96c9540
+- kind: feat
+- message: Add initial Prisma schema for organizations with better error codes
+- checksum: 63b9d99824b182bcc6afdc99914e683eef9c68ebd0924b587f9a9af99752ce9e
