@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5122 / 37897
+Progress: 5123 / 37897
 
-- `2023-01-27T10:56:29Z` — **Kai Nakamura**: test: Add organization isolation query tests
 - `2023-01-27T11:49:25Z` — **Kai Nakamura**: Add integration test for health endpoints
 - `2023-01-27T13:06:13Z` — **Hannah Lind**: security: Add rate limiting to auth endpoints across packages
 - `2023-01-27T13:39:49Z` — **Hannah Lind**: fix: Fix session refresh race on concurrent tabs with better error codes
@@ -44,3 +43,4 @@ Progress: 5122 / 37897
 - `2023-01-29T10:53:29Z` — **Hannah Lind**: Add structured logging with request ids behind feature flag
 - `2023-01-29T11:09:54Z` — **Amira Hassan**: refactor: Refactor tenant middleware shared helper (#6121)
 - `2023-01-29T13:53:55Z` — **Kai Nakamura**: Fix session refresh race on concurrent tabs
+- `2023-01-29T15:49:23Z` — **Diego Alvarez**: Pin pnpm workspace package versions across packages
