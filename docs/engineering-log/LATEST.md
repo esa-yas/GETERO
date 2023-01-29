@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5128
-- when: 2023-01-29T22:48:42Z
+- commit_index: 5129
+- when: 2023-01-29T23:47:59Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 0
 - kind: feat
-- message: Add tenant context resolver from JWT claims with better error codes
-- checksum: 94d7577b0ab6ffadd515d7df5120c846fb3faf93f76f39f06704112005605561
+- message: Add PostgreSQL docker compose service
+- checksum: 9b93b012b0858a5a068ca3444646ec5f91a36146d2a57a374c5116b590860127
