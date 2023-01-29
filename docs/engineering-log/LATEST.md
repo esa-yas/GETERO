@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5115
-- when: 2023-01-29T07:56:41Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 5116
+- when: 2023-01-29T09:04:41Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Add ADR for JWT session strategy
-- checksum: 590dfe8e45e0611d94d2adb947230bff0249b02e0c6aac994d84ea4283372004
+- kind: perf
+- message: perf: Add composite index on users.email
+- checksum: 7c28f76ac8de70cdc0efb6436423cd21f9a317f1aed0dd7f2cbb4866a66e8de6

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5115 / 37897
+Progress: 5116 / 37897
 
-- `2023-01-27T07:13:24Z` — **Riley Brooks**: Adjust CI cache keys for node modules
 - `2023-01-27T07:33:04Z` — **Sofia Park**: Harden password policy validation across packages
 - `2023-01-27T07:50:27Z` — **Ava Chen**: Cache permission sets in request context
 - `2023-01-27T07:57:33Z` — **Theo Martin**: Simplify organization repository queries with better error codes
@@ -44,3 +43,4 @@ Progress: 5115 / 37897
 - `2023-01-28T19:21:10Z` — **Kai Nakamura**: fix: Fix prisma client singleton hot-reload leak after incident review
 - `2023-01-29T07:22:17Z` — **Ava Chen**: test: Add RBAC deny-path coverage behind feature flag
 - `2023-01-29T07:56:41Z` — **Ava Chen**: docs: Add ADR for JWT session strategy
+- `2023-01-29T09:04:41Z` — **Amira Hassan**: perf: Add composite index on users.email
