@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5117
-- when: 2023-01-29T09:06:23Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 5118
+- when: 2023-01-29T09:14:46Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add RBAC middleware for protected routes
-- checksum: 87e5c9acb8388eaad367dbd15555c43ac6e6c40e2593965980c426fd5d97a252
+- kind: chore
+- message: Adjust CI cache keys for node modules in API gateway
+- checksum: 3bee5cf9c1fbb6ebc4724fc81fe6f173cfada16350b44c0295c6f53e72762655
