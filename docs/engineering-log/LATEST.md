@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5118
-- when: 2023-01-29T09:14:46Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 5119
+- when: 2023-01-29T10:26:18Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
 - kind: chore
-- message: Adjust CI cache keys for node modules in API gateway
-- checksum: 3bee5cf9c1fbb6ebc4724fc81fe6f173cfada16350b44c0295c6f53e72762655
+- message: chore: Pin pnpm workspace package versions in API gateway
+- checksum: d79ada4c37322d17c2df95addde91ca4dc89f512b1218e78b7e55e7a68c3af7e
