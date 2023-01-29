@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5126 / 37897
+Progress: 5127 / 37897
 
-- `2023-01-27T13:54:34Z` — **Sofia Park**: test: Add unit tests for password hashing helpers
 - `2023-01-27T16:31:50Z` — **Marcus Webb**: refactor: Refactor tenant middleware shared helper (#6088)
 - `2023-01-27T16:33:46Z` — **Priya Nair**: test: Add integration test for health endpoints across packages
 - `2023-01-27T17:32:13Z` — **Grace Osei**: feat: Add tenant context resolver from JWT claims (#6090)
@@ -44,3 +43,4 @@ Progress: 5126 / 37897
 - `2023-01-29T17:46:14Z` — **Jonah Blake**: Fix invite token expiry timezone bug
 - `2023-01-29T19:06:01Z` — **Elena Rossi**: Add user authentication registration endpoint (#6125)
 - `2023-01-29T19:46:24Z` — **Priya Nair**: Pin pnpm workspace package versions in API gateway
+- `2023-01-29T19:50:31Z` — **Priya Nair**: feat: Add refresh token rotation scaffold
