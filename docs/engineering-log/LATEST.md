@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5114
-- when: 2023-01-29T07:22:17Z
+- commit_index: 5115
+- when: 2023-01-29T07:56:41Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add RBAC deny-path coverage behind feature flag
-- checksum: 1baebb330be205616df2b4eaa9c38a8bbac155db8e30f5d18fd69a03bcb1a0f2
+- kind: docs
+- message: docs: Add ADR for JWT session strategy
+- checksum: 590dfe8e45e0611d94d2adb947230bff0249b02e0c6aac994d84ea4283372004
