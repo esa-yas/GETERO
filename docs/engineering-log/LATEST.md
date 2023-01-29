@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5120
-- when: 2023-01-29T10:53:29Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 5121
+- when: 2023-01-29T11:09:54Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: feat
-- message: Add structured logging with request ids behind feature flag
-- checksum: 272b10c76b2b732035fe5e94bd2f3b7f0962829af0d6c1a926604a61efed5d61
+- kind: refactor
+- message: refactor: Refactor tenant middleware shared helper (#6121)
+- checksum: 6676776ca86c57b7aa3a8b913d4d597b970b6f5901465c74abfd95e664b3e4a1
