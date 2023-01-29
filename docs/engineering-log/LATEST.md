@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5123
-- when: 2023-01-29T15:49:23Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 5124
+- when: 2023-01-29T17:46:14Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: chore
-- message: Pin pnpm workspace package versions across packages
-- checksum: f6295df0dc68e975cb22dea27eefd6fddfbffa2a15f9c7af23aaae8ff1b81170
+- kind: fix
+- message: Fix invite token expiry timezone bug
+- checksum: ef7f51a81eb4fbd8b98c9a2c3b088cf7c279a48761d4ee86181de8409914eb65
