@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5145
-- when: 2023-01-30T13:59:19Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 5146
+- when: 2023-01-30T14:04:17Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: security
-- message: security: Enforce helmet security headers on API
-- checksum: bce78bcb9175a5ccc724f814e5ad19621e5e734477f2d8c350c1a66d11dc3410
+- kind: test
+- message: Add unit tests for password hashing helpers
+- checksum: 437ddcc7a2855259fafa116fbdc0e9a3edf3b66ff4bc79eec105c0136b7cf536
