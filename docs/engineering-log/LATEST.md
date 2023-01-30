@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5156
-- when: 2023-01-30T18:46:57Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 5157
+- when: 2023-01-30T19:04:44Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor error response envelope format for multi-tenant path
-- checksum: 4d3b535ad9e4332c7b995e213673904672bdc7c3b2b239fa36eef82cab731a11
+- kind: feat
+- message: Add OpenAPI swagger plugin registration across packages
+- checksum: a963a491a6302b8863376088a9ba265bf0432528675d3ebb7208faabeeed6539
