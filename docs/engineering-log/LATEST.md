@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5140
-- when: 2023-01-30T12:20:44Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 5141
+- when: 2023-01-30T12:41:41Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
 - kind: feat
-- message: Add environment config validation with zod after incident review
-- checksum: d849e9699e28653c58a8d9f2ef08bb6ea27bfaaadebc1874fe31929e5323dc4e
+- message: feat: Add Next.js app shell and routing in API gateway
+- checksum: fc5e0bb853d1ab2db2b4b64fc37f5632133b2b4970debda3cf9011d9e329fbc4
