@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5161
-- when: 2023-01-30T19:55:49Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 5162
+- when: 2023-01-30T22:59:22Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
 - kind: chore
-- message: chore: Pin pnpm workspace package versions in API gateway
-- checksum: 33af06e20685702283b1b55dea9de2892a27bea85bfcb107c3ce7ce5ebe35408
+- message: chore: Pin pnpm workspace package versions with better error codes
+- checksum: e6ee5b151fbe9b3b80f02a002e9e89ea0230de251526a05be28a327c013cdac6
