@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5155
-- when: 2023-01-30T18:33:29Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 5156
+- when: 2023-01-30T18:46:57Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: feat
-- message: Add PostgreSQL docker compose service across packages
-- checksum: ccd7e3be7ea0148d22ca5e50f84786cd2e0916f2cc97e047fd6266941cff9bc1
+- kind: refactor
+- message: refactor: Refactor error response envelope format for multi-tenant path
+- checksum: 4d3b535ad9e4332c7b995e213673904672bdc7c3b2b239fa36eef82cab731a11
