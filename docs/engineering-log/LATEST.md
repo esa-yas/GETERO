@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5138
-- when: 2023-01-30T11:11:29Z
+- commit_index: 5139
+- when: 2023-01-30T11:59:28Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
 - kind: feat
-- message: Add environment config validation with zod with better error codes
-- checksum: da73276aa5aae4a085c16adc81a369d14aa62827fc0e06a6da8c352fc929e198
+- message: feat: Add PostgreSQL docker compose service
+- checksum: 0563f26eb4e292a67054f771d2d77fabb5a7ba5a36193ed3919942c6105881b3
