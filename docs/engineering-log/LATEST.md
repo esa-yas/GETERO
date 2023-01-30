@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5152
-- when: 2023-01-30T16:22:18Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 5153
+- when: 2023-01-30T17:21:56Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix organizationId null on first login after incident review
-- checksum: 3310520f88e42bc4872aafd8b847203b32e3df120b8bf3c27c6ee0022d5ae627
+- kind: feat
+- message: feat: Add organization create/list API across packages
+- checksum: 7fbe5aab593bad0cffead23eaeea85a9793ffd7f7329d0675d05506552dfa4a7
