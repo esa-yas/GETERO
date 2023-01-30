@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5130
-- when: 2023-01-30T01:10:09Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 5131
+- when: 2023-01-30T04:56:19Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add login page and auth form validation behind feature flag
-- checksum: ffe1dcca09e34fce7ddf9a114e3c96948faf39b852fce70376f7f50703fcfeea
+- kind: chore
+- message: chore: Pin pnpm workspace package versions (#6131)
+- checksum: 57eb1dd1fcbc66ca08eea171ed87865094ea2cd9a0077afe128c6a76ef702010
