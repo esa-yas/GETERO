@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5153 / 37897
+Progress: 5154 / 37897
 
-- `2023-01-29T07:22:17Z` — **Ava Chen**: test: Add RBAC deny-path coverage behind feature flag
 - `2023-01-29T07:56:41Z` — **Ava Chen**: docs: Add ADR for JWT session strategy
 - `2023-01-29T09:04:41Z` — **Amira Hassan**: perf: Add composite index on users.email
 - `2023-01-29T09:06:23Z` — **Elena Rossi**: feat: Add RBAC middleware for protected routes
@@ -44,3 +43,4 @@ Progress: 5153 / 37897
 - `2023-01-30T15:40:42Z` — **Elena Rossi**: Fix organizationId null on first login with better error codes
 - `2023-01-30T16:22:18Z` — **Elena Rossi**: Fix organizationId null on first login after incident review
 - `2023-01-30T17:21:56Z` — **Amira Hassan**: feat: Add organization create/list API across packages
+- `2023-01-30T18:00:56Z` — **Diego Alvarez**: Fix JWT expiry skew between api nodes behind feature flag
