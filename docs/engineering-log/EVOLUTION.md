@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5157 / 37897
+Progress: 5158 / 37897
 
-- `2023-01-29T09:14:46Z` — **Priya Nair**: Adjust CI cache keys for node modules in API gateway
 - `2023-01-29T10:26:18Z` — **Sofia Park**: chore: Pin pnpm workspace package versions in API gateway
 - `2023-01-29T10:53:29Z` — **Hannah Lind**: Add structured logging with request ids behind feature flag
 - `2023-01-29T11:09:54Z` — **Amira Hassan**: refactor: Refactor tenant middleware shared helper (#6121)
@@ -44,3 +43,4 @@ Progress: 5157 / 37897
 - `2023-01-30T18:33:29Z` — **Diego Alvarez**: Add PostgreSQL docker compose service across packages
 - `2023-01-30T18:46:57Z` — **Grace Osei**: refactor: Refactor error response envelope format for multi-tenant path
 - `2023-01-30T19:04:44Z` — **Elena Rossi**: Add OpenAPI swagger plugin registration across packages
+- `2023-01-30T19:42:59Z` — **Priya Nair**: chore: Sync .env.example with new auth vars with better error codes
