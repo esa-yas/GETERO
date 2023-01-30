@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5159
-- when: 2023-01-30T19:48:45Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 5160
+- when: 2023-01-30T19:55:11Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Sync .env.example with new auth vars
-- checksum: 5d075a84071e3f0964054746a7047ae91e68ab97d16431da5393438a95323f4c
+- kind: test
+- message: test: Add organization isolation query tests
+- checksum: 75d1a4528f728a06b980edc4aa4d3303a51d53c2297488ec25abdbc5e7ba9eed

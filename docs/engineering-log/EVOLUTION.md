@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5159 / 37897
+Progress: 5160 / 37897
 
-- `2023-01-29T10:53:29Z` — **Hannah Lind**: Add structured logging with request ids behind feature flag
 - `2023-01-29T11:09:54Z` — **Amira Hassan**: refactor: Refactor tenant middleware shared helper (#6121)
 - `2023-01-29T13:53:55Z` — **Kai Nakamura**: Fix session refresh race on concurrent tabs
 - `2023-01-29T15:49:23Z` — **Diego Alvarez**: Pin pnpm workspace package versions across packages
@@ -44,3 +43,4 @@ Progress: 5159 / 37897
 - `2023-01-30T19:04:44Z` — **Elena Rossi**: Add OpenAPI swagger plugin registration across packages
 - `2023-01-30T19:42:59Z` — **Priya Nair**: chore: Sync .env.example with new auth vars with better error codes
 - `2023-01-30T19:48:45Z` — **Priya Nair**: chore: Sync .env.example with new auth vars
+- `2023-01-30T19:55:11Z` — **Kai Nakamura**: test: Add organization isolation query tests
