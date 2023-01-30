@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5149
-- when: 2023-01-30T14:37:17Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 5150
+- when: 2023-01-30T14:39:03Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: feat
-- message: Add activity tracking event emitter for multi-tenant path
-- checksum: 8f3a7d0ea151686cfaabd9a31bdb9a11989a79f16e85d0bae5cbac35a421e888
+- kind: fix
+- message: fix: Fix missing index on audit_logs.created_at
+- checksum: e8f504fedfae128f5660699a3cf7c620a6c46b8e22da01cc05487e648a8c25b5
