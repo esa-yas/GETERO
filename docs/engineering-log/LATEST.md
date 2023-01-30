@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5129
-- when: 2023-01-29T23:47:59Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 5130
+- when: 2023-01-30T01:10:09Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
 - kind: feat
-- message: Add PostgreSQL docker compose service
-- checksum: 9b93b012b0858a5a068ca3444646ec5f91a36146d2a57a374c5116b590860127
+- message: feat: Add login page and auth form validation behind feature flag
+- checksum: ffe1dcca09e34fce7ddf9a114e3c96948faf39b852fce70376f7f50703fcfeea
