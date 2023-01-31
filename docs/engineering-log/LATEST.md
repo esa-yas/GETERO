@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5173
-- when: 2023-01-31T11:38:40Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 5174
+- when: 2023-01-31T11:50:20Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: feat
-- message: Add JWT access token issuance
-- checksum: 1646a99e70b3fff3aae392acaa474fc59dd2364e8de74638b9e23264e44b3ea5
+- kind: fix
+- message: fix: Fix organizationId null on first login
+- checksum: c61d29e31b79bcdc68ae6dff0ccca4b822a16d0bbc1fa8a8665879a3354761ca
