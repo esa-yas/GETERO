@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5166 / 37897
+Progress: 5167 / 37897
 
-- `2023-01-29T19:50:31Z` — **Priya Nair**: feat: Add refresh token rotation scaffold
 - `2023-01-29T22:48:42Z` — **Priya Nair**: Add tenant context resolver from JWT claims with better error codes
 - `2023-01-29T23:47:59Z` — **Priya Nair**: Add PostgreSQL docker compose service
 - `2023-01-30T01:10:09Z` — **Theo Martin**: feat: Add login page and auth form validation behind feature flag
@@ -44,3 +43,4 @@ Progress: 5166 / 37897
 - `2023-01-31T07:02:45Z` — **Hannah Lind**: test: Add organization isolation query tests
 - `2023-01-31T07:37:05Z` — **Hannah Lind**: Fix JWT expiry skew between api nodes (#6165)
 - `2023-01-31T07:59:49Z` — **Grace Osei**: feat: Add JWT access token issuance (#6166)
+- `2023-01-31T08:44:43Z` — **Ava Chen**: perf: Cache permission sets in request context in API gateway
