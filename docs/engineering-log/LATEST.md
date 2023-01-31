@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5176
-- when: 2023-01-31T13:44:42Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 5177
+- when: 2023-01-31T14:50:57Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: chore
-- message: Adjust CI cache keys for node modules
-- checksum: 3f9aab292d0fdc08cc6397c186d17f826d66273950533d11397a1a18153b89fc
+- kind: security
+- message: security: Rotate default JWT secrets in examples only across packages
+- checksum: cfcbf2b994a87b885d0bdc472c51b4bf5469927690a305b28e358db42d188f2d
