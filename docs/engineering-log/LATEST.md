@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5187
-- when: 2023-01-31T18:11:50Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 5188
+- when: 2023-01-31T19:41:15Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: chore
-- message: Add prettier and editorconfig defaults in API gateway
-- checksum: 89bd130c8a61c096213c8280c534b8bfd78a234dfb1d2d04f97a7e1822fe46a4
+- kind: perf
+- message: Cache permission sets in request context
+- checksum: 43abdc90deb274f2fc2c3435411c2b744a76c593addd3c3a5071805c6a813ce8
