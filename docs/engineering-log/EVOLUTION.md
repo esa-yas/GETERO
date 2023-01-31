@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5170 / 37897
+Progress: 5171 / 37897
 
-- `2023-01-30T04:56:19Z` — **Ava Chen**: chore: Pin pnpm workspace package versions (#6131)
 - `2023-01-30T06:44:05Z` — **Leo Petrov**: test: Add integration test for health endpoints for multi-tenant path
 - `2023-01-30T08:38:02Z` — **Leo Petrov**: security: Add rate limiting to auth endpoints with better error codes
 - `2023-01-30T08:50:48Z` — **Elena Rossi**: Fix invite token expiry timezone bug (#6134)
@@ -44,3 +43,4 @@ Progress: 5170 / 37897
 - `2023-01-31T08:56:13Z` — **Leo Petrov**: refactor: Refactor tenant middleware shared helper after incident review
 - `2023-01-31T09:37:16Z` — **Kai Nakamura**: fix: Fix prisma client singleton hot-reload leak
 - `2023-01-31T09:46:53Z` — **Grace Osei**: security: Sanitize error messages in production mode for multi-tenant path
+- `2023-01-31T10:16:25Z` — **Ava Chen**: Clarify local development bootstrap steps in API gateway
