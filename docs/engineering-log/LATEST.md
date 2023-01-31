@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5174
-- when: 2023-01-31T11:50:20Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 5175
+- when: 2023-01-31T12:55:24Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix organizationId null on first login
-- checksum: c61d29e31b79bcdc68ae6dff0ccca4b822a16d0bbc1fa8a8665879a3354761ca
+- kind: chore
+- message: chore: Add prettier and editorconfig defaults across packages
+- checksum: 883980b8cfd7ced1f54f324904f886b20c83e339b415e1c7062aae385dfe900b
