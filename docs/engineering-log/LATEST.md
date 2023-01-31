@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5179
-- when: 2023-01-31T14:58:11Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 5180
+- when: 2023-01-31T15:57:19Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: perf
-- message: Optimize organization membership lookup
-- checksum: fbbdb551bbb9ac5a5ed570f8af61c409a1d9866621bcc9febbee0790d8135093
+- kind: feat
+- message: feat: Add OpenAPI swagger plugin registration for multi-tenant path
+- checksum: f27775ef733aa71e6d280425478d6602ba764b5c3eda87c1655a9971c1dd72b0
