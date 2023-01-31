@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5168
-- when: 2023-01-31T08:56:13Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 5169
+- when: 2023-01-31T09:37:16Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor tenant middleware shared helper after incident review
-- checksum: 09d8a86a2bc01cbeeaaadf74ae0c1fb78340f85d018a1d0275dbed4d57203b60
+- kind: fix
+- message: fix: Fix prisma client singleton hot-reload leak
+- checksum: 71536775a6c1fc1e3d953eb4b4190708e2e92105ed15b0acfbec3e12fd853a61
