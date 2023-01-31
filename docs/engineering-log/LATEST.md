@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5171
-- when: 2023-01-31T10:16:25Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 5172
+- when: 2023-01-31T11:30:11Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: docs
-- message: Clarify local development bootstrap steps in API gateway
-- checksum: ec5de309fa0b7ea76ba25fbb9afb8012e00a18e47029c3c58794f715ad4c0c0b
+- kind: feat
+- message: Add organization create/list API
+- checksum: 6fb0d4ae7e873dc13f53195e07691060dc02269e67e848fc3116603bff1b1d36
