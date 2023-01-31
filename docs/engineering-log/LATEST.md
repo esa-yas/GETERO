@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5184
-- when: 2023-01-31T17:39:10Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 5185
+- when: 2023-01-31T18:01:51Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: chore
-- message: Pin pnpm workspace package versions with better error codes
-- checksum: 68429d88d0795649730ccec6bbade870752e8960d0d4cbbe14076f446438ca9f
+- kind: fix
+- message: fix: Fix unique email constraint across tenants for multi-tenant path
+- checksum: aa47f06bc17ca038b8b5584b50431f4d9db2512df32f1e10695b3b49d26fa6b7
