@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5185
-- when: 2023-01-31T18:01:51Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 5186
+- when: 2023-01-31T18:09:33Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix unique email constraint across tenants for multi-tenant path
-- checksum: aa47f06bc17ca038b8b5584b50431f4d9db2512df32f1e10695b3b49d26fa6b7
+- kind: refactor
+- message: refactor: Restructure packages shared types layout behind feature flag
+- checksum: c830bf8f0eca9b21071734565c07fa2029d41b82bdfdecf587cba48f3c5e3df8
