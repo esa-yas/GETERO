@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5178
-- when: 2023-01-31T14:57:55Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 5179
+- when: 2023-01-31T14:58:11Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Restructure packages shared types layout after incident review
-- checksum: 07c75ebf87aefd1a36dd334ebb83ac63a9e556839095fb7c4265b7859ed3bcf7
+- kind: perf
+- message: Optimize organization membership lookup
+- checksum: fbbdb551bbb9ac5a5ed570f8af61c409a1d9866621bcc9febbee0790d8135093
