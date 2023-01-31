@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5167
-- when: 2023-01-31T08:44:43Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 5168
+- when: 2023-01-31T08:56:13Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Cache permission sets in request context in API gateway
-- checksum: c289b9c596b20e2a14afe5640431ba4cffd17ae9688e19d302de8b5dd25bf911
+- kind: refactor
+- message: refactor: Refactor tenant middleware shared helper after incident review
+- checksum: 09d8a86a2bc01cbeeaaadf74ae0c1fb78340f85d018a1d0275dbed4d57203b60
