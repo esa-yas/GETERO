@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5202
-- when: 2023-02-01T11:45:21Z
+- commit_index: 5203
+- when: 2023-02-01T11:48:41Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: feat
-- message: Add login page and auth form validation
-- checksum: 4209271b6392661780752336ccbb728dcacf9d70b0516574da11a95065552dc7
+- kind: docs
+- message: docs: Update contributing guidelines for API modules
+- checksum: 12fb7ce4897421436c0610c49562fb3a04b5d3b5fa8ef878b54417839c57fd54
