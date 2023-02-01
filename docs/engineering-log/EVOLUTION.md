@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5210 / 37897
+Progress: 5211 / 37897
 
-- `2023-01-31T10:16:25Z` — **Ava Chen**: Clarify local development bootstrap steps in API gateway
 - `2023-01-31T11:30:11Z` — **Marcus Webb**: Add organization create/list API
 - `2023-01-31T11:38:40Z` — **Noah Okonkwo**: Add JWT access token issuance
 - `2023-01-31T11:50:20Z` — **Kai Nakamura**: fix: Fix organizationId null on first login
@@ -44,3 +43,4 @@ Progress: 5210 / 37897
 - `2023-02-01T15:16:45Z` — **Kai Nakamura**: Add RBAC deny-path coverage
 - `2023-02-01T15:32:27Z` — **Marcus Webb**: Add PostgreSQL docker compose service with better error codes
 - `2023-02-01T15:33:22Z` — **Theo Martin**: Add environment config validation with zod
+- `2023-02-01T15:35:59Z` — **Theo Martin**: test: Add unit tests for password hashing helpers
