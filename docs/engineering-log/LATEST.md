@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5218
-- when: 2023-02-01T18:46:13Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 5219
+- when: 2023-02-01T19:00:11Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add login page and auth form validation across packages
-- checksum: 1882b363d684af26c88841b7fbda5ccf9c626e337d5b10ab18049ae0d62aee91
+- kind: fix
+- message: fix: Fix prisma client singleton hot-reload leak in API gateway
+- checksum: c57db19ec0edec7b67d7bcdf77c4ede0c5a968529f455df1c0b106464b821fe6
