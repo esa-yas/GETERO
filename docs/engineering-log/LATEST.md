@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5211
-- when: 2023-02-01T15:35:59Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 5212
+- when: 2023-02-01T15:39:00Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add unit tests for password hashing helpers
-- checksum: 68d9a9c4d962de1bf7041cedd4e8244cdadc78efdc61349553624bb31e14e608
+- kind: feat
+- message: Add login page and auth form validation across packages
+- checksum: be3da30a83ca6fc0afdb6b3e7e119dea41ed6c945d955aee859a5e6a384652fe
