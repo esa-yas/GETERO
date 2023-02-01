@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5197 / 37897
+Progress: 5198 / 37897
 
-- `2023-01-30T19:42:59Z` — **Priya Nair**: chore: Sync .env.example with new auth vars with better error codes
 - `2023-01-30T19:48:45Z` — **Priya Nair**: chore: Sync .env.example with new auth vars
 - `2023-01-30T19:55:11Z` — **Kai Nakamura**: test: Add organization isolation query tests
 - `2023-01-30T19:55:49Z` — **Kai Nakamura**: chore: Pin pnpm workspace package versions in API gateway
@@ -44,3 +43,4 @@ Progress: 5197 / 37897
 - `2023-02-01T08:22:52Z` — **Theo Martin**: feat: Add monorepo workspace bootstrap with better error codes
 - `2023-02-01T09:13:22Z` — **Sofia Park**: Extract pagination utility for list endpoints
 - `2023-02-01T09:23:11Z` — **Amira Hassan**: Fix session refresh race on concurrent tabs in API gateway
+- `2023-02-01T09:43:41Z` — **Elena Rossi**: Fix department soft-delete filtering
