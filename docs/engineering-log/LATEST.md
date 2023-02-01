@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5191
-- when: 2023-02-01T02:45:31Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 5192
+- when: 2023-02-01T05:56:11Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
 - kind: fix
-- message: Fix missing index on audit_logs.created_at after incident review
-- checksum: 1c4b8cf6ef1eaf9ecf4db73f1addb07f431b119fd5ea5dde1834fd14b4cc4ecf
+- message: fix: Fix invite token expiry timezone bug
+- checksum: d6b29e9718e1113430dff83fed096aac149eececb216dffe0a881f171d960a6e

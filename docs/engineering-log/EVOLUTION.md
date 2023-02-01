@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5191 / 37897
+Progress: 5192 / 37897
 
-- `2023-01-30T16:22:18Z` — **Elena Rossi**: Fix organizationId null on first login after incident review
 - `2023-01-30T17:21:56Z` — **Amira Hassan**: feat: Add organization create/list API across packages
 - `2023-01-30T18:00:56Z` — **Diego Alvarez**: Fix JWT expiry skew between api nodes behind feature flag
 - `2023-01-30T18:33:29Z` — **Diego Alvarez**: Add PostgreSQL docker compose service across packages
@@ -44,3 +43,4 @@ Progress: 5191 / 37897
 - `2023-01-31T20:03:02Z` — **Kai Nakamura**: Harden password policy validation
 - `2023-01-31T20:18:30Z` — **Grace Osei**: refactor: Refactor auth service into modular handlers behind feature flag
 - `2023-02-01T02:45:31Z` — **Sofia Park**: Fix missing index on audit_logs.created_at after incident review
+- `2023-02-01T05:56:11Z` — **Priya Nair**: fix: Fix invite token expiry timezone bug
