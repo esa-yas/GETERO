@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5216
-- when: 2023-02-01T17:06:18Z
+- commit_index: 5217
+- when: 2023-02-01T18:31:44Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: chore
-- message: Sync .env.example with new auth vars after incident review
-- checksum: 9f0ec44fd9709b941583a3dd968c44c0018f34e21ffbbe80734e6d765869e3fd
+- kind: test
+- message: test: Add integration test for health endpoints
+- checksum: 2bc97ddca1a2812c81dd2cdb1a59fbe6c218b715d409fc5df679c896a85d39f9
