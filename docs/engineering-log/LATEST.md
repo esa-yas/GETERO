@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5192
-- when: 2023-02-01T05:56:11Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 5193
+- when: 2023-02-01T07:08:51Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix invite token expiry timezone bug
-- checksum: d6b29e9718e1113430dff83fed096aac149eececb216dffe0a881f171d960a6e
+- kind: docs
+- message: Document architecture decision for monorepo with better error codes
+- checksum: 9ad94da44138f0469cf7df60f065ccf98330fa8a0cfdc4849b1a297cf7a3e8e8
