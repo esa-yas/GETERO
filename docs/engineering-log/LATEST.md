@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5220
-- when: 2023-02-01T19:22:27Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 5221
+- when: 2023-02-01T19:40:45Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix unique email constraint across tenants
-- checksum: 667b5ec35401c53d9bd9e757bda19923a63dc7ae2160cd0f4d590106cb713225
+- kind: feat
+- message: Add initial Prisma schema for organizations
+- checksum: 8ddc47a38d24010715a3749b3d840574d4c5585f94b651ff77fdcaacefa28534
