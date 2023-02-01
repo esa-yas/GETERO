@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5215
-- when: 2023-02-01T16:35:03Z
+- commit_index: 5216
+- when: 2023-02-01T17:06:18Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: security
-- message: security: Rotate default JWT secrets in examples only after incident review
-- checksum: 16c759d834fe045733f724261100ee7dea22ce749d131b1f63b044dae35efbb1
+- kind: chore
+- message: Sync .env.example with new auth vars after incident review
+- checksum: 9f0ec44fd9709b941583a3dd968c44c0018f34e21ffbbe80734e6d765869e3fd
