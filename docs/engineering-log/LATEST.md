@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5208
-- when: 2023-02-01T15:16:45Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 5209
+- when: 2023-02-01T15:32:27Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: test
-- message: Add RBAC deny-path coverage
-- checksum: 8f866c22f66ef7dcd62f8aaf30feecf1de5dcf79a7b9fa6212230ccb001f594a
+- kind: feat
+- message: Add PostgreSQL docker compose service with better error codes
+- checksum: d474c5d137ee2f51c60cebf15d06080ac48ba5e24f978707e53b0a977cd339fe
