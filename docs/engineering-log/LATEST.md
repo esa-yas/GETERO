@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5201
-- when: 2023-02-01T11:44:29Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 5202
+- when: 2023-02-01T11:45:21Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: security
-- message: security: Rotate default JWT secrets in examples only
-- checksum: ffca9f8ecc6860d5ed978d8ba4d2554ad2ff5c9efb7e09bf27e0ba987a9bd549
+- kind: feat
+- message: Add login page and auth form validation
+- checksum: 4209271b6392661780752336ccbb728dcacf9d70b0516574da11a95065552dc7
