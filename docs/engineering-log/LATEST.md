@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5204
-- when: 2023-02-01T12:29:27Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 5205
+- when: 2023-02-01T12:36:02Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix session refresh race on concurrent tabs after incident review
-- checksum: b77ec41e9021dd146628d83119a8ac8305bdd4fe6473cf8cc6c0060fc8e4cd68
+- kind: test
+- message: Add integration test for health endpoints for multi-tenant path
+- checksum: 2cc9adad534095da0cc296a3676762318c78b8f30b5c8a7dc7c2484f37d3799a
