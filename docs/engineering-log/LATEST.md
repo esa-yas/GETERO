@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5203
-- when: 2023-02-01T11:48:41Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 5204
+- when: 2023-02-01T12:29:27Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Update contributing guidelines for API modules
-- checksum: 12fb7ce4897421436c0610c49562fb3a04b5d3b5fa8ef878b54417839c57fd54
+- kind: fix
+- message: fix: Fix session refresh race on concurrent tabs after incident review
+- checksum: b77ec41e9021dd146628d83119a8ac8305bdd4fe6473cf8cc6c0060fc8e4cd68
