@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5194
-- when: 2023-02-01T07:38:31Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 5195
+- when: 2023-02-01T08:22:52Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix CORS credentials for local web origin after incident review
-- checksum: 84ddf19795b400ef4c26b2438313adbdb89dfacd0fd0566a2154712e8594f0e2
+- kind: feat
+- message: feat: Add monorepo workspace bootstrap with better error codes
+- checksum: 89626e7305365b449e361065979834407c6be72b55e48cd90d4c1440bd0053f9
