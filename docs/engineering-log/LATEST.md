@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5221
-- when: 2023-02-01T19:40:45Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 5222
+- when: 2023-02-01T20:36:18Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: feat
-- message: Add initial Prisma schema for organizations
-- checksum: 8ddc47a38d24010715a3749b3d840574d4c5585f94b651ff77fdcaacefa28534
+- kind: test
+- message: Add unit tests for password hashing helpers after incident review
+- checksum: 2daf336246debb65a7d606c4d4c9012aab5f934b2b3895f463425c0c041eeec6
