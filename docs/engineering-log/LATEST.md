@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5226
-- when: 2023-02-02T03:28:22Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 5227
+- when: 2023-02-02T03:28:51Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
 - kind: refactor
-- message: refactor: Refactor tenant middleware shared helper
-- checksum: 910af060f5aa7fd21f38591d6ef9c66fc1ce97188255f66cda15be20a4121e1d
+- message: Refactor error response envelope format
+- checksum: 24c326995988009a9c4118779e1b7edd6d99acb8d2c7b3bc9a806dea1d5f0014
