@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5250
-- when: 2023-02-02T17:37:21Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 5251
+- when: 2023-02-02T17:54:25Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Sync .env.example with new auth vars with better error codes
-- checksum: 9bba31e704f88033eaba597fa50a0a3f1fc45565529e1c01eedd75c223c88f38
+- kind: feat
+- message: feat: Add team membership association table across packages
+- checksum: 6f25e0a412c628a28bc67cd0b62d1fbe7afe4443fea832e5280dd4ac04e1d575

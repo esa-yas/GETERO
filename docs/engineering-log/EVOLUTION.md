@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5250 / 37897
+Progress: 5251 / 37897
 
-- `2023-02-01T15:35:59Z` — **Theo Martin**: test: Add unit tests for password hashing helpers
 - `2023-02-01T15:39:00Z` — **Marcus Webb**: Add login page and auth form validation across packages
 - `2023-02-01T16:25:54Z` — **Leo Petrov**: refactor: Restructure packages shared types layout after incident review
 - `2023-02-01T16:29:38Z` — **Leo Petrov**: fix: Fix invite token expiry timezone bug for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 5250 / 37897
 - `2023-02-02T17:01:05Z` — **Marcus Webb**: security: Add rate limiting to auth endpoints with better error codes
 - `2023-02-02T17:26:28Z` — **Sofia Park**: feat: Add RBAC middleware for protected routes with better error codes
 - `2023-02-02T17:37:21Z` — **Leo Petrov**: chore: Sync .env.example with new auth vars with better error codes
+- `2023-02-02T17:54:25Z` — **Diego Alvarez**: feat: Add team membership association table across packages
