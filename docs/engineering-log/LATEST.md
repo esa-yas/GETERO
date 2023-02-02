@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5225
-- when: 2023-02-02T02:27:37Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 5226
+- when: 2023-02-02T03:28:22Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix department soft-delete filtering
-- checksum: 95599411248f53af73457ab63cc814ab108f4a90994e8b120b82c7157c854799
+- kind: refactor
+- message: refactor: Refactor tenant middleware shared helper
+- checksum: 910af060f5aa7fd21f38591d6ef9c66fc1ce97188255f66cda15be20a4121e1d
