@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5235
-- when: 2023-02-02T08:05:01Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 5236
+- when: 2023-02-02T08:10:50Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
 - kind: fix
-- message: fix: Fix invite token expiry timezone bug
-- checksum: 746f7e1aa2d62dd0e43cff639d967b83694c45da194e6ca48f41d3e9abef8083
+- message: fix: Fix prisma client singleton hot-reload leak across packages
+- checksum: 3cb1f879d08f91c43729b75a33c0677f94f52f1767027a134680d9f82a78d8fd
