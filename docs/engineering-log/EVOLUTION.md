@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5247 / 37897
+Progress: 5248 / 37897
 
-- `2023-02-01T15:16:45Z` — **Kai Nakamura**: Add RBAC deny-path coverage
 - `2023-02-01T15:32:27Z` — **Marcus Webb**: Add PostgreSQL docker compose service with better error codes
 - `2023-02-01T15:33:22Z` — **Theo Martin**: Add environment config validation with zod
 - `2023-02-01T15:35:59Z` — **Theo Martin**: test: Add unit tests for password hashing helpers
@@ -44,3 +43,4 @@ Progress: 5247 / 37897
 - `2023-02-02T13:36:54Z` — **Diego Alvarez**: feat: Add monorepo workspace bootstrap in API gateway
 - `2023-02-02T14:44:15Z` — **Sofia Park**: Document architecture decision for monorepo
 - `2023-02-02T14:57:43Z` — **Marcus Webb**: feat: Add JWT access token issuance for multi-tenant path
+- `2023-02-02T17:01:05Z` — **Marcus Webb**: security: Add rate limiting to auth endpoints with better error codes
