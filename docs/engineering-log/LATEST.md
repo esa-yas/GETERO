@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5237
-- when: 2023-02-02T10:14:14Z
+- commit_index: 5238
+- when: 2023-02-02T10:47:24Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
 - kind: docs
-- message: docs: Clarify local development bootstrap steps with better error codes
-- checksum: 22f1727efea7fb1633ac8effdc014489a4f47b182a06a9ab42a114c7629cfd44
+- message: Add ADR for JWT session strategy
+- checksum: 26b31ef94f4228751e04455ce1f87953cb27c7216b656a4867f60210e6bc4f59
