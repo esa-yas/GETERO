@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5243
-- when: 2023-02-02T12:43:06Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 5244
+- when: 2023-02-02T13:35:11Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: refactor
-- message: Simplify organization repository queries
-- checksum: cdb23c292e11bf763bf1e93ab0a4703958dd69414fc4b55d413a30c53ff4f24e
+- kind: chore
+- message: Add prettier and editorconfig defaults
+- checksum: b4fd05143d016ed14384b06389772fa0d22139fee5fd39d60431001471ae5e55
