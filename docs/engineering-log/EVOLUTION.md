@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5245 / 37897
+Progress: 5246 / 37897
 
-- `2023-02-01T13:17:20Z` — **Kai Nakamura**: refactor: Refactor auth service into modular handlers
 - `2023-02-01T14:06:14Z` — **Kai Nakamura**: chore: Pin pnpm workspace package versions
 - `2023-02-01T15:16:45Z` — **Kai Nakamura**: Add RBAC deny-path coverage
 - `2023-02-01T15:32:27Z` — **Marcus Webb**: Add PostgreSQL docker compose service with better error codes
@@ -44,3 +43,4 @@ Progress: 5245 / 37897
 - `2023-02-02T12:43:06Z` — **Jonah Blake**: Simplify organization repository queries
 - `2023-02-02T13:35:11Z` — **Theo Martin**: Add prettier and editorconfig defaults
 - `2023-02-02T13:36:54Z` — **Diego Alvarez**: feat: Add monorepo workspace bootstrap in API gateway
+- `2023-02-02T14:44:15Z` — **Sofia Park**: Document architecture decision for monorepo
