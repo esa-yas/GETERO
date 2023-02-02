@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5227
-- when: 2023-02-02T03:28:51Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 5228
+- when: 2023-02-02T04:58:17Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor error response envelope format
-- checksum: 24c326995988009a9c4118779e1b7edd6d99acb8d2c7b3bc9a806dea1d5f0014
+- kind: security
+- message: Rotate default JWT secrets in examples only behind feature flag
+- checksum: 09e54440664b16701e11fcf923b666fe95f56efd0f5f90aee47cbe930b805e0f
