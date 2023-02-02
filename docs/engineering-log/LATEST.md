@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5241
-- when: 2023-02-02T12:01:43Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 5242
+- when: 2023-02-02T12:27:05Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add activity tracking event emitter (#6241)
-- checksum: e62f0e2413d6f1e7581d67e909da516023eec66e840f24c27e23a88f06680865
+- kind: refactor
+- message: refactor: Refactor auth service into modular handlers across packages
+- checksum: 6a1b2f0f5ca40470411fc0bfc30f68b0ea22e744d0645ffb3c6bd2ff928a2f06
