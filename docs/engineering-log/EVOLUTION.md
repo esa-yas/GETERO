@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5230 / 37897
+Progress: 5231 / 37897
 
-- `2023-02-01T02:45:31Z` — **Sofia Park**: Fix missing index on audit_logs.created_at after incident review
 - `2023-02-01T05:56:11Z` — **Priya Nair**: fix: Fix invite token expiry timezone bug
 - `2023-02-01T07:08:51Z` — **Jonah Blake**: Document architecture decision for monorepo with better error codes
 - `2023-02-01T07:38:31Z` — **Hannah Lind**: Fix CORS credentials for local web origin after incident review
@@ -44,3 +43,4 @@ Progress: 5230 / 37897
 - `2023-02-02T04:58:17Z` — **Grace Osei**: Rotate default JWT secrets in examples only behind feature flag
 - `2023-02-02T05:20:40Z` — **Kai Nakamura**: Adjust CI cache keys for node modules
 - `2023-02-02T05:48:02Z` — **Ava Chen**: test: Add integration test for health endpoints across packages
+- `2023-02-02T05:58:23Z` — **Grace Osei**: chore: Pin pnpm workspace package versions across packages

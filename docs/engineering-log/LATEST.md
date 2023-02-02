@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5230
-- when: 2023-02-02T05:48:02Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 5231
+- when: 2023-02-02T05:58:23Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add integration test for health endpoints across packages
-- checksum: 3d83a4b87ff231dc4cf5c93b395526a87aa5e49489ac851267ba8f4d07042323
+- kind: chore
+- message: chore: Pin pnpm workspace package versions across packages
+- checksum: dad27b3c754da6d04a27c0435923694b94444b4d0782446cfe5c6b7200513136
