@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5255
-- when: 2023-02-02T18:23:54Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 5256
+- when: 2023-02-02T19:09:39Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix organizationId null on first login behind feature flag
-- checksum: df0f2816c0311eb420d018a21111172c2d05cc7cd274e0d843a20083cfc3ef57
+- kind: feat
+- message: feat: Add role and permission seed data
+- checksum: e7ba4a64d07ad3065a7f3c3f91a41f9cd83d65ad6975c2862d643f42d2e2a7db
