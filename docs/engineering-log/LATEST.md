@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5236
-- when: 2023-02-02T08:10:50Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 5237
+- when: 2023-02-02T10:14:14Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix prisma client singleton hot-reload leak across packages
-- checksum: 3cb1f879d08f91c43729b75a33c0677f94f52f1767027a134680d9f82a78d8fd
+- kind: docs
+- message: docs: Clarify local development bootstrap steps with better error codes
+- checksum: 22f1727efea7fb1633ac8effdc014489a4f47b182a06a9ab42a114c7629cfd44
