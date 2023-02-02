@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5258
-- when: 2023-02-02T19:47:29Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 5259
+- when: 2023-02-02T20:48:45Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix organizationId null on first login after incident review
-- checksum: 64d20c1867286e548abc5e8acc0e73221f167c30a9cb12fb0a565c0c8dc48e0c
+- kind: refactor
+- message: Simplify organization repository queries for multi-tenant path
+- checksum: 79bc83434d1feadc3c7be536bc29985851cd613fd6f5fc308982971d123ac9bf
