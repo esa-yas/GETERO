@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5260
-- when: 2023-02-02T20:58:43Z
+- commit_index: 5261
+- when: 2023-02-02T22:15:23Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix prisma client singleton hot-reload leak with better error codes
-- checksum: da4107285c0c376fedfc05699a34ce5a787e6a59b6b726bc777b0c014a27672f
+- kind: feat
+- message: feat: Add audit log table and write helper
+- checksum: 00798d95634436487640ad73c6eae09f0fb08a2cbf8576c71974bfa7ff376201
