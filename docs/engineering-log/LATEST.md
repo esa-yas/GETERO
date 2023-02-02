@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5242
-- when: 2023-02-02T12:27:05Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 5243
+- when: 2023-02-02T12:43:06Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
 - kind: refactor
-- message: refactor: Refactor auth service into modular handlers across packages
-- checksum: 6a1b2f0f5ca40470411fc0bfc30f68b0ea22e744d0645ffb3c6bd2ff928a2f06
+- message: Simplify organization repository queries
+- checksum: cdb23c292e11bf763bf1e93ab0a4703958dd69414fc4b55d413a30c53ff4f24e
