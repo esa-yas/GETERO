@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5269
-- when: 2023-02-03T08:02:24Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 5270
+- when: 2023-02-03T08:10:33Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: docs
-- message: Add ADR for JWT session strategy
-- checksum: 13ab1ae86cd5d560ee630bac5aaf752f8b4b21e6d9d803536d0c425bd9336a83
+- kind: feat
+- message: feat: Add RBAC middleware for protected routes
+- checksum: 11855daaa6fad8f682f490b5bca713c5aed570143e3527cf991a136129b99f72
