@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5274
-- when: 2023-02-03T12:37:25Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 5275
+- when: 2023-02-03T12:54:29Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: security
-- message: Sanitize error messages in production mode with better error codes
-- checksum: d7f7bcafdb6d5edcf0a8ed3022a060709d4a89e6e1e7583b792ce0afafd60525
+- kind: test
+- message: Add integration test for health endpoints (#6275)
+- checksum: 347e92b795a9f03602da720088c5f3c727282e4b73d8fec31148d161caa28a88
