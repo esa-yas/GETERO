@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5268
-- when: 2023-02-03T08:01:11Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 5269
+- when: 2023-02-03T08:02:24Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: feat
-- message: Add RBAC middleware for protected routes (#6268)
-- checksum: 8e6e0fa8499f3829423115544f58ea4570e2b5b1c427184b54d388b115808c08
+- kind: docs
+- message: Add ADR for JWT session strategy
+- checksum: 13ab1ae86cd5d560ee630bac5aaf752f8b4b21e6d9d803536d0c425bd9336a83
