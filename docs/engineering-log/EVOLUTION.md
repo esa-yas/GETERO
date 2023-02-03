@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5270 / 37897
+Progress: 5271 / 37897
 
-- `2023-02-02T05:58:23Z` — **Grace Osei**: chore: Pin pnpm workspace package versions across packages
 - `2023-02-02T06:26:19Z` — **Grace Osei**: feat: Add department model and CRUD routes with better error codes
 - `2023-02-02T07:56:41Z` — **Grace Osei**: Add unit tests for password hashing helpers
 - `2023-02-02T07:59:41Z` — **Marcus Webb**: docs: Document architecture decision for monorepo across packages
@@ -44,3 +43,4 @@ Progress: 5270 / 37897
 - `2023-02-03T08:01:11Z` — **Priya Nair**: Add RBAC middleware for protected routes (#6268)
 - `2023-02-03T08:02:24Z` — **Theo Martin**: Add ADR for JWT session strategy
 - `2023-02-03T08:10:33Z` — **Marcus Webb**: feat: Add RBAC middleware for protected routes
+- `2023-02-03T08:24:13Z` — **Elena Rossi**: fix: Fix invite token expiry timezone bug in API gateway

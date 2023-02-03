@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5270
-- when: 2023-02-03T08:10:33Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 5271
+- when: 2023-02-03T08:24:13Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add RBAC middleware for protected routes
-- checksum: 11855daaa6fad8f682f490b5bca713c5aed570143e3527cf991a136129b99f72
+- kind: fix
+- message: fix: Fix invite token expiry timezone bug in API gateway
+- checksum: f457b1607bd2ad7429dcd3016370b09f2b08fd4473d71351e55895ddfa03e5a4
