@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5273
-- when: 2023-02-03T09:34:17Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 5274
+- when: 2023-02-03T12:37:25Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Pin pnpm workspace package versions
-- checksum: fb9a8592e767ad8c92e7eee2cb2cce0c183f8f84fb9eb2ce245f15c32c51a23f
+- kind: security
+- message: Sanitize error messages in production mode with better error codes
+- checksum: d7f7bcafdb6d5edcf0a8ed3022a060709d4a89e6e1e7583b792ce0afafd60525
