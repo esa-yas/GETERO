@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5283
-- when: 2023-02-03T17:53:42Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 5284
+- when: 2023-02-03T17:55:05Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: chore
-- message: Pin pnpm workspace package versions across packages
-- checksum: 640c03b134bf0fda2a075dfffc043caef5bbe58c5cf2a8b46999e27fdadc88ab
+- kind: feat
+- message: feat: Add structured logging with request ids for multi-tenant path
+- checksum: a28ea9fe2ffe1bd26a6cc5a75b91d1d3960e0c2f32ba4bc290882c3d8db80ac5
