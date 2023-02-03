@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5286
-- when: 2023-02-03T20:38:54Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 5287
+- when: 2023-02-03T22:09:08Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add login page and auth form validation (#6286)
-- checksum: d63b4cca1b2058b0caeb061c11a530eac58b99affd06a5ffa97c98136c9997ab
+- kind: docs
+- message: Add ADR for JWT session strategy
+- checksum: 2d09aa0b5416c147c4a53a71b870c2b567cc6e8872e7ba4d235de218d3d7a470
