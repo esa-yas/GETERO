@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5265
-- when: 2023-02-03T02:26:24Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 5266
+- when: 2023-02-03T04:54:10Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Reduce N+1 on team member listing across packages
-- checksum: 0c722bcf1da0135f3d1900f1b6afca68f1f5f8a1ca5f14ddddfb147867553677
+- kind: security
+- message: Sanitize error messages in production mode in API gateway
+- checksum: 7169f10565e73484027c24cbb9ab68f1e469aa2a66943e1e59727e29091d900c
