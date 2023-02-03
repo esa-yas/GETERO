@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5288
-- when: 2023-02-03T22:19:40Z
+- commit_index: 5289
+- when: 2023-02-03T23:17:13Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: chore
-- message: Upgrade TypeScript toolchain
-- checksum: a9fe75423db471d4d6b39f083d3a6c6447eba8af4f7697769159149efc4bb86e
+- kind: security
+- message: security: Rotate default JWT secrets in examples only
+- checksum: 5fa8a99b87bb51de97b2db05442864d1fba0aa4f3ce1b4fa74f0367117c62921
