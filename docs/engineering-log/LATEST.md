@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5289
-- when: 2023-02-03T23:17:13Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 5290
+- when: 2023-02-04T04:06:09Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: security
-- message: security: Rotate default JWT secrets in examples only
-- checksum: 5fa8a99b87bb51de97b2db05442864d1fba0aa4f3ce1b4fa74f0367117c62921
+- kind: fix
+- message: fix: Fix CORS credentials for local web origin (#6290)
+- checksum: e53830d7ee9005388df4aafa585e72a42af0a535aa917cc22897eae59bd3c0b5

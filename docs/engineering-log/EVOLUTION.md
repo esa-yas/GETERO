@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5289 / 37897
+Progress: 5290 / 37897
 
-- `2023-02-02T17:37:21Z` — **Leo Petrov**: chore: Sync .env.example with new auth vars with better error codes
 - `2023-02-02T17:54:25Z` — **Diego Alvarez**: feat: Add team membership association table across packages
 - `2023-02-02T17:57:31Z` — **Riley Brooks**: feat: Add structured logging with request ids
 - `2023-02-02T18:00:51Z` — **Kai Nakamura**: security: Enforce helmet security headers on API
@@ -44,3 +43,4 @@ Progress: 5289 / 37897
 - `2023-02-03T22:09:08Z` — **Elena Rossi**: Add ADR for JWT session strategy
 - `2023-02-03T22:19:40Z` — **Grace Osei**: Upgrade TypeScript toolchain
 - `2023-02-03T23:17:13Z` — **Grace Osei**: security: Rotate default JWT secrets in examples only
+- `2023-02-04T04:06:09Z` — **Leo Petrov**: fix: Fix CORS credentials for local web origin (#6290)
