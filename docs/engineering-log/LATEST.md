@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5295
-- when: 2023-02-04T14:20:51Z
+- commit_index: 5296
+- when: 2023-02-04T15:57:17Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add structured logging with request ids with better error codes
-- checksum: ea0b852db902666b5626183fd20f4eca4bb077189b3c507e7932f7023847c950
+- kind: refactor
+- message: Refactor tenant middleware shared helper behind feature flag
+- checksum: aa8d8084c3e37abf3fcc5f81c87d0c25ea9b4e02f810b36ed197728e4c77f8ee
