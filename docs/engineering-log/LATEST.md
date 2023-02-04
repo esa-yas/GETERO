@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5293
-- when: 2023-02-04T12:29:49Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 5294
+- when: 2023-02-04T13:40:01Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Extract pagination utility for list endpoints in API gateway
-- checksum: 615eb21b33b3b7c2c1b3770dea0870c0c3da4396068752e2249762208dc14e1d
+- kind: docs
+- message: Clarify local development bootstrap steps
+- checksum: c6f9ba8da87cf6657c4a520cd90b33697eb14c345aae69a183b0e38d5a80ea84
