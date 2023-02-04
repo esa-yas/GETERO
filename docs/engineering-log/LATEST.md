@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5296
-- when: 2023-02-04T15:57:17Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 5297
+- when: 2023-02-04T17:35:27Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor tenant middleware shared helper behind feature flag
-- checksum: aa8d8084c3e37abf3fcc5f81c87d0c25ea9b4e02f810b36ed197728e4c77f8ee
+- kind: feat
+- message: Add initial Prisma schema for organizations
+- checksum: f4f6c6b5711ac77ce2d3ac8f995e489f182c841ac79f3c4f220864a08e16f016
