@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5294
-- when: 2023-02-04T13:40:01Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 5295
+- when: 2023-02-04T14:20:51Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: docs
-- message: Clarify local development bootstrap steps
-- checksum: c6f9ba8da87cf6657c4a520cd90b33697eb14c345aae69a183b0e38d5a80ea84
+- kind: feat
+- message: feat: Add structured logging with request ids with better error codes
+- checksum: ea0b852db902666b5626183fd20f4eca4bb077189b3c507e7932f7023847c950
