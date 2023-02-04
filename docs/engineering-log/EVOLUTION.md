@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5299 / 37897
+Progress: 5300 / 37897
 
-- `2023-02-02T20:58:43Z` — **Priya Nair**: fix: Fix prisma client singleton hot-reload leak with better error codes
 - `2023-02-02T22:15:23Z` — **Priya Nair**: feat: Add audit log table and write helper
 - `2023-02-03T01:14:02Z` — **Sofia Park**: test: Add integration test for health endpoints after incident review
 - `2023-02-03T01:27:48Z` — **Jonah Blake**: Fix CORS credentials for local web origin after incident review
@@ -44,3 +43,4 @@ Progress: 5299 / 37897
 - `2023-02-04T17:35:27Z` — **Sofia Park**: Add initial Prisma schema for organizations
 - `2023-02-04T19:07:31Z` — **Jonah Blake**: fix: Fix unique email constraint across tenants
 - `2023-02-04T20:33:28Z` — **Ava Chen**: Harden password policy validation
+- `2023-02-04T20:37:25Z` — **Grace Osei**: fix: Fix department soft-delete filtering for multi-tenant path

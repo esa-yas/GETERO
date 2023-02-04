@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5299
-- when: 2023-02-04T20:33:28Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 5300
+- when: 2023-02-04T20:37:25Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: security
-- message: Harden password policy validation
-- checksum: 64bf7c2b85cb4f473f43da4078a4e5f1a3c11cc401c13bd53922e3bd2c8420a1
+- kind: fix
+- message: fix: Fix department soft-delete filtering for multi-tenant path
+- checksum: 55b3ab28203d0fbdf73a4d82024215580221f12b8cfbd69e79de44a9667b6998
