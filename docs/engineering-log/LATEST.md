@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5307
-- when: 2023-02-05T15:10:48Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 5308
+- when: 2023-02-05T17:49:06Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add refresh token rotation scaffold across packages
-- checksum: 7f97563c5056bb0f708d48f730f065343001ae48fef1870c69790cc4f03bf20d
+- kind: fix
+- message: Fix department soft-delete filtering (#6308)
+- checksum: dbf765eaa23fcefe5c7123f6e8622103fcafcb7c9c3f52b851a963cfb90fd71e
