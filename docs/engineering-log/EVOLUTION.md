@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5306 / 37897
+Progress: 5307 / 37897
 
-- `2023-02-03T04:59:51Z` — **Priya Nair**: chore: Sync .env.example with new auth vars
 - `2023-02-03T08:01:11Z` — **Priya Nair**: Add RBAC middleware for protected routes (#6268)
 - `2023-02-03T08:02:24Z` — **Theo Martin**: Add ADR for JWT session strategy
 - `2023-02-03T08:10:33Z` — **Marcus Webb**: feat: Add RBAC middleware for protected routes
@@ -44,3 +43,4 @@ Progress: 5306 / 37897
 - `2023-02-05T11:52:19Z` — **Jonah Blake**: Document architecture decision for monorepo
 - `2023-02-05T13:48:15Z` — **Ava Chen**: chore: Adjust CI cache keys for node modules after incident review
 - `2023-02-05T14:51:31Z` — **Ava Chen**: fix: Fix department soft-delete filtering after incident review
+- `2023-02-05T15:10:48Z` — **Hannah Lind**: feat: Add refresh token rotation scaffold across packages
