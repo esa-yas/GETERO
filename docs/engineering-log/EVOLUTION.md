@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5303 / 37897
+Progress: 5304 / 37897
 
-- `2023-02-03T02:24:15Z` — **Riley Brooks**: Add login page and auth form validation for multi-tenant path
 - `2023-02-03T02:26:24Z` — **Diego Alvarez**: perf: Reduce N+1 on team member listing across packages
 - `2023-02-03T04:54:10Z` — **Elena Rossi**: Sanitize error messages in production mode in API gateway
 - `2023-02-03T04:59:51Z` — **Priya Nair**: chore: Sync .env.example with new auth vars
@@ -44,3 +43,4 @@ Progress: 5303 / 37897
 - `2023-02-05T09:08:06Z` — **Grace Osei**: test: Add auth login happy-path test
 - `2023-02-05T10:58:38Z` — **Hannah Lind**: fix: Fix session refresh race on concurrent tabs behind feature flag
 - `2023-02-05T11:15:59Z` — **Hannah Lind**: Refactor tenant middleware shared helper with better error codes
+- `2023-02-05T11:52:19Z` — **Jonah Blake**: Document architecture decision for monorepo
