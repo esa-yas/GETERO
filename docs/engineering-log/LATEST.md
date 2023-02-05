@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5308
-- when: 2023-02-05T17:49:06Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 5309
+- when: 2023-02-05T20:26:48Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix department soft-delete filtering (#6308)
-- checksum: dbf765eaa23fcefe5c7123f6e8622103fcafcb7c9c3f52b851a963cfb90fd71e
+- kind: chore
+- message: Sync .env.example with new auth vars
+- checksum: 0048f0c6e66e311281130346e0251e9198d73f0a24e7bc045af2e77e5821d25d
