@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5343 / 37897
+Progress: 5344 / 37897
 
-- `2023-02-05T11:52:19Z` — **Jonah Blake**: Document architecture decision for monorepo
 - `2023-02-05T13:48:15Z` — **Ava Chen**: chore: Adjust CI cache keys for node modules after incident review
 - `2023-02-05T14:51:31Z` — **Ava Chen**: fix: Fix department soft-delete filtering after incident review
 - `2023-02-05T15:10:48Z` — **Hannah Lind**: feat: Add refresh token rotation scaffold across packages
@@ -44,3 +43,4 @@ Progress: 5343 / 37897
 - `2023-02-06T18:34:46Z` — **Jonah Blake**: Document multi-tenancy isolation rules
 - `2023-02-06T18:49:14Z` — **Ava Chen**: fix: Fix missing index on audit_logs.created_at for multi-tenant path
 - `2023-02-06T18:49:44Z` — **Ava Chen**: Enforce helmet security headers on API
+- `2023-02-06T19:11:45Z` — **Diego Alvarez**: Add composite index on users.email for multi-tenant path
