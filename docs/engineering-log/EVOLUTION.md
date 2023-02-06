@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5315 / 37897
+Progress: 5316 / 37897
 
-- `2023-02-03T13:02:22Z` — **Elena Rossi**: feat: Add monorepo workspace bootstrap
 - `2023-02-03T13:50:53Z` — **Grace Osei**: docs: Update contributing guidelines for API modules
 - `2023-02-03T14:45:23Z` — **Elena Rossi**: Fix JWT expiry skew between api nodes
 - `2023-02-03T15:23:06Z` — **Riley Brooks**: feat: Add team membership association table
@@ -44,3 +43,4 @@ Progress: 5315 / 37897
 - `2023-02-06T03:26:39Z` — **Riley Brooks**: Document multi-tenancy isolation rules
 - `2023-02-06T05:26:22Z` — **Sofia Park**: docs: Document architecture decision for monorepo in API gateway
 - `2023-02-06T06:27:28Z` — **Riley Brooks**: feat: Add team membership association table in API gateway
+- `2023-02-06T08:19:36Z` — **Grace Osei**: Add department model and CRUD routes (#6316)
