@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5344 / 37897
+Progress: 5345 / 37897
 
-- `2023-02-05T13:48:15Z` — **Ava Chen**: chore: Adjust CI cache keys for node modules after incident review
 - `2023-02-05T14:51:31Z` — **Ava Chen**: fix: Fix department soft-delete filtering after incident review
 - `2023-02-05T15:10:48Z` — **Hannah Lind**: feat: Add refresh token rotation scaffold across packages
 - `2023-02-05T17:49:06Z` — **Sofia Park**: Fix department soft-delete filtering (#6308)
@@ -44,3 +43,4 @@ Progress: 5344 / 37897
 - `2023-02-06T18:49:14Z` — **Ava Chen**: fix: Fix missing index on audit_logs.created_at for multi-tenant path
 - `2023-02-06T18:49:44Z` — **Ava Chen**: Enforce helmet security headers on API
 - `2023-02-06T19:11:45Z` — **Diego Alvarez**: Add composite index on users.email for multi-tenant path
+- `2023-02-06T19:25:51Z` — **Riley Brooks**: fix: Fix CORS credentials for local web origin behind feature flag
