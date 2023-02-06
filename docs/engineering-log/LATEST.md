@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5310
-- when: 2023-02-05T21:27:44Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 5311
+- when: 2023-02-06T00:16:44Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor error response envelope format
-- checksum: 1a7d42615bfd2e2f7aff8be5b84660821490f8c697bb3557c1e39ae0361f0c6e
+- kind: fix
+- message: fix: Fix session refresh race on concurrent tabs for multi-tenant path
+- checksum: 6595f6104dc7f8edb155940a7d956b27a884a227dc5edc101dda03e6043026b7
