@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5332
-- when: 2023-02-06T15:21:21Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 5333
+- when: 2023-02-06T16:08:24Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: feat
-- message: Add department model and CRUD routes behind feature flag
-- checksum: 5e80e6ec7b7d6fada50dc8fe3782eb61a83420e8cc2bdba4a195433c7cb500e0
+- kind: test
+- message: test: Add auth login happy-path test for multi-tenant path
+- checksum: f67787469fe19d677253d9ab243227af49d60ee4739ff6ae515e1e1ea9042e12
