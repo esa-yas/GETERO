@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5311
-- when: 2023-02-06T00:16:44Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 5312
+- when: 2023-02-06T03:23:14Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix session refresh race on concurrent tabs for multi-tenant path
-- checksum: 6595f6104dc7f8edb155940a7d956b27a884a227dc5edc101dda03e6043026b7
+- kind: perf
+- message: perf: Optimize organization membership lookup in API gateway
+- checksum: 788e51f21f5c0f27f39a620c725e1ef93c8dabe07192e18b652804bd5f31b190
