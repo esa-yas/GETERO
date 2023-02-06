@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5346 / 37897
+Progress: 5347 / 37897
 
-- `2023-02-05T15:10:48Z` — **Hannah Lind**: feat: Add refresh token rotation scaffold across packages
 - `2023-02-05T17:49:06Z` — **Sofia Park**: Fix department soft-delete filtering (#6308)
 - `2023-02-05T20:26:48Z` — **Priya Nair**: Sync .env.example with new auth vars
 - `2023-02-05T21:27:44Z` — **Sofia Park**: Refactor error response envelope format
@@ -44,3 +43,4 @@ Progress: 5346 / 37897
 - `2023-02-06T19:11:45Z` — **Diego Alvarez**: Add composite index on users.email for multi-tenant path
 - `2023-02-06T19:25:51Z` — **Riley Brooks**: fix: Fix CORS credentials for local web origin behind feature flag
 - `2023-02-06T19:27:19Z` — **Noah Okonkwo**: Add ADR for JWT session strategy in API gateway
+- `2023-02-06T19:30:47Z` — **Noah Okonkwo**: Add unit tests for password hashing helpers with better error codes
