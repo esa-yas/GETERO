@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5347 / 37897
+Progress: 5348 / 37897
 
-- `2023-02-05T17:49:06Z` — **Sofia Park**: Fix department soft-delete filtering (#6308)
 - `2023-02-05T20:26:48Z` — **Priya Nair**: Sync .env.example with new auth vars
 - `2023-02-05T21:27:44Z` — **Sofia Park**: Refactor error response envelope format
 - `2023-02-06T00:16:44Z` — **Leo Petrov**: fix: Fix session refresh race on concurrent tabs for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 5347 / 37897
 - `2023-02-06T19:25:51Z` — **Riley Brooks**: fix: Fix CORS credentials for local web origin behind feature flag
 - `2023-02-06T19:27:19Z` — **Noah Okonkwo**: Add ADR for JWT session strategy in API gateway
 - `2023-02-06T19:30:47Z` — **Noah Okonkwo**: Add unit tests for password hashing helpers with better error codes
+- `2023-02-06T19:55:04Z` — **Riley Brooks**: test: Add RBAC deny-path coverage with better error codes
