@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5339 / 37897
+Progress: 5340 / 37897
 
-- `2023-02-04T20:37:25Z` — **Grace Osei**: fix: Fix department soft-delete filtering for multi-tenant path
 - `2023-02-05T09:08:06Z` — **Grace Osei**: test: Add auth login happy-path test
 - `2023-02-05T10:58:38Z` — **Hannah Lind**: fix: Fix session refresh race on concurrent tabs behind feature flag
 - `2023-02-05T11:15:59Z` — **Hannah Lind**: Refactor tenant middleware shared helper with better error codes
@@ -44,3 +43,4 @@ Progress: 5339 / 37897
 - `2023-02-06T18:02:41Z` — **Diego Alvarez**: Add RBAC deny-path coverage after incident review
 - `2023-02-06T18:21:09Z` — **Sofia Park**: Sync .env.example with new auth vars with better error codes
 - `2023-02-06T18:22:23Z` — **Theo Martin**: test: Add auth login happy-path test in API gateway
+- `2023-02-06T18:28:40Z` — **Elena Rossi**: perf: Optimize organization membership lookup across packages
