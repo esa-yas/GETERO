@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5335
-- when: 2023-02-06T16:57:29Z
+- commit_index: 5336
+- when: 2023-02-06T16:58:26Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Add prettier and editorconfig defaults across packages
-- checksum: 614202f8ae4c9f9c9a5a63a85b39d31723f3a5f80cd70b0975af692f788a1824
+- kind: security
+- message: Add rate limiting to auth endpoints for multi-tenant path
+- checksum: ff53a29912fd6332d0a5e011ebbe69762c69bab40a822a528770ffaf4d8c51ef

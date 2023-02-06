@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5335 / 37897
+Progress: 5336 / 37897
 
-- `2023-02-04T15:57:17Z` — **Noah Okonkwo**: Refactor tenant middleware shared helper behind feature flag
 - `2023-02-04T17:35:27Z` — **Sofia Park**: Add initial Prisma schema for organizations
 - `2023-02-04T19:07:31Z` — **Jonah Blake**: fix: Fix unique email constraint across tenants
 - `2023-02-04T20:33:28Z` — **Ava Chen**: Harden password policy validation
@@ -44,3 +43,4 @@ Progress: 5335 / 37897
 - `2023-02-06T16:08:24Z` — **Amira Hassan**: test: Add auth login happy-path test for multi-tenant path
 - `2023-02-06T16:56:43Z` — **Elena Rossi**: test: Add integration test for health endpoints
 - `2023-02-06T16:57:29Z` — **Noah Okonkwo**: chore: Add prettier and editorconfig defaults across packages
+- `2023-02-06T16:58:26Z` — **Noah Okonkwo**: Add rate limiting to auth endpoints for multi-tenant path
