@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5320
-- when: 2023-02-06T10:02:52Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 5321
+- when: 2023-02-06T10:31:50Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix session refresh race on concurrent tabs
-- checksum: 254084489bd21aa86c561880c6112e2553681c80fd5cb9399691a06a1d9e5c58
+- kind: perf
+- message: perf: Optimize organization membership lookup after incident review
+- checksum: ca613766b0b489ee7b12a34f26b4c13c4fdc9f36e8df164b2eebe25a48a035f7
