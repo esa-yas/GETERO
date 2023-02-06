@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5327
-- when: 2023-02-06T14:08:57Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 5328
+- when: 2023-02-06T14:30:12Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix session refresh race on concurrent tabs in API gateway
-- checksum: 574332a5ea060f2286fa15aa12d3d4258a55e52fc1e5c33e57ba7f08e5c0d3c7
+- kind: chore
+- message: Upgrade TypeScript toolchain with better error codes
+- checksum: bd21bddabcabe875a85c403df17e2c20e9302d4a49a54ee4c5251349fd8fc7c3
