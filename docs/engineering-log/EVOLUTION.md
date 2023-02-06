@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5345 / 37897
+Progress: 5346 / 37897
 
-- `2023-02-05T14:51:31Z` — **Ava Chen**: fix: Fix department soft-delete filtering after incident review
 - `2023-02-05T15:10:48Z` — **Hannah Lind**: feat: Add refresh token rotation scaffold across packages
 - `2023-02-05T17:49:06Z` — **Sofia Park**: Fix department soft-delete filtering (#6308)
 - `2023-02-05T20:26:48Z` — **Priya Nair**: Sync .env.example with new auth vars
@@ -44,3 +43,4 @@ Progress: 5345 / 37897
 - `2023-02-06T18:49:44Z` — **Ava Chen**: Enforce helmet security headers on API
 - `2023-02-06T19:11:45Z` — **Diego Alvarez**: Add composite index on users.email for multi-tenant path
 - `2023-02-06T19:25:51Z` — **Riley Brooks**: fix: Fix CORS credentials for local web origin behind feature flag
+- `2023-02-06T19:27:19Z` — **Noah Okonkwo**: Add ADR for JWT session strategy in API gateway
