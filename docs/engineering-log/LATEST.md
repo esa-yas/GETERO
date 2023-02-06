@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5340
-- when: 2023-02-06T18:28:40Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 5341
+- when: 2023-02-06T18:34:46Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Optimize organization membership lookup across packages
-- checksum: 63c52c688968f3cba7780f06dcab39197bda1e4f721550ecf3efcf22c16b5143
+- kind: docs
+- message: Document multi-tenancy isolation rules
+- checksum: eb05a322b5f97339dfff08bc14c16010d8547b2b29d813ea520e3682de229ddf
