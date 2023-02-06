@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5318
-- when: 2023-02-06T08:38:19Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 5319
+- when: 2023-02-06T09:49:31Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor error response envelope format in API gateway
-- checksum: 6e2f152d94a964e231b422338aac6ec164e9fcd19cdaa5ef3a5a5a2125738d8e
+- kind: test
+- message: Add organization isolation query tests after incident review
+- checksum: 622b3669a45975826006c58f32688c9b93f3cab411e56cf90142692aa7aef822
