@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5313
-- when: 2023-02-06T03:26:39Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 5314
+- when: 2023-02-06T05:26:22Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
 - kind: docs
-- message: Document multi-tenancy isolation rules
-- checksum: 0b2b1689b99e789fb00cee2215b8a9da07391823c85f140835d90dd4e50c0709
+- message: docs: Document architecture decision for monorepo in API gateway
+- checksum: 19fcc9838f241bde592da1192cdb553ca8da99f49d09560fa8a09d656467962e
