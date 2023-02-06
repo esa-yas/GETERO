@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5328
-- when: 2023-02-06T14:30:12Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 5329
+- when: 2023-02-06T15:07:09Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: chore
-- message: Upgrade TypeScript toolchain with better error codes
-- checksum: bd21bddabcabe875a85c403df17e2c20e9302d4a49a54ee4c5251349fd8fc7c3
+- kind: test
+- message: Add integration test for health endpoints
+- checksum: b6ff9d3ac70c061733c5f887b33e7d5924575e2d8d1f7185b8c5a0a39b08eaf5
