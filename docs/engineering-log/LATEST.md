@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5319
-- when: 2023-02-06T09:49:31Z
+- commit_index: 5320
+- when: 2023-02-06T10:02:52Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: test
-- message: Add organization isolation query tests after incident review
-- checksum: 622b3669a45975826006c58f32688c9b93f3cab411e56cf90142692aa7aef822
+- kind: fix
+- message: Fix session refresh race on concurrent tabs
+- checksum: 254084489bd21aa86c561880c6112e2553681c80fd5cb9399691a06a1d9e5c58
