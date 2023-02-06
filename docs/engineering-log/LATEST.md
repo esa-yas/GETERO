@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5314
-- when: 2023-02-06T05:26:22Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 5315
+- when: 2023-02-06T06:27:28Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Document architecture decision for monorepo in API gateway
-- checksum: 19fcc9838f241bde592da1192cdb553ca8da99f49d09560fa8a09d656467962e
+- kind: feat
+- message: feat: Add team membership association table in API gateway
+- checksum: f3869ac63abbcdee903fc8531cac507e36a4a4ca6de231d42117f1c307b45753
