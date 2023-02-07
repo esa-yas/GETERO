@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5383
-- when: 2023-02-07T20:25:07Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 5384
+- when: 2023-02-07T20:48:33Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add monorepo workspace bootstrap across packages
-- checksum: 892c07c5d44f3601ebaeb56131946314c7763015076d8e93c117ac0e0a6c2a80
+- kind: refactor
+- message: refactor: Restructure packages shared types layout
+- checksum: 36da6733998f6b4b7878d785dc37421cc223993461b856b87e39c46fbf887718

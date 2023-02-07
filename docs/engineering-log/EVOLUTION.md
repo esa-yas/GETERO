@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5383 / 37897
+Progress: 5384 / 37897
 
-- `2023-02-06T19:11:45Z` — **Diego Alvarez**: Add composite index on users.email for multi-tenant path
 - `2023-02-06T19:25:51Z` — **Riley Brooks**: fix: Fix CORS credentials for local web origin behind feature flag
 - `2023-02-06T19:27:19Z` — **Noah Okonkwo**: Add ADR for JWT session strategy in API gateway
 - `2023-02-06T19:30:47Z` — **Noah Okonkwo**: Add unit tests for password hashing helpers with better error codes
@@ -44,3 +43,4 @@ Progress: 5383 / 37897
 - `2023-02-07T20:10:47Z` — **Elena Rossi**: feat: Add audit log table and write helper (#6381)
 - `2023-02-07T20:12:20Z` — **Priya Nair**: Simplify organization repository queries for multi-tenant path
 - `2023-02-07T20:25:07Z` — **Diego Alvarez**: feat: Add monorepo workspace bootstrap across packages
+- `2023-02-07T20:48:33Z` — **Marcus Webb**: refactor: Restructure packages shared types layout
