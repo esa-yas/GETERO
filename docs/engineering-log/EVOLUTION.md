@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5353 / 37897
+Progress: 5354 / 37897
 
-- `2023-02-06T05:26:22Z` — **Sofia Park**: docs: Document architecture decision for monorepo in API gateway
 - `2023-02-06T06:27:28Z` — **Riley Brooks**: feat: Add team membership association table in API gateway
 - `2023-02-06T08:19:36Z` — **Grace Osei**: Add department model and CRUD routes (#6316)
 - `2023-02-06T08:26:00Z` — **Hannah Lind**: fix: Fix JWT expiry skew between api nodes behind feature flag
@@ -44,3 +43,4 @@ Progress: 5353 / 37897
 - `2023-02-07T01:13:47Z` — **Priya Nair**: Fix department soft-delete filtering after incident review
 - `2023-02-07T05:36:05Z` — **Theo Martin**: feat: Add RBAC middleware for protected routes with better error codes
 - `2023-02-07T06:58:27Z` — **Ava Chen**: feat: Add initial Prisma schema for organizations after incident review
+- `2023-02-07T07:17:08Z` — **Riley Brooks**: Document multi-tenancy isolation rules

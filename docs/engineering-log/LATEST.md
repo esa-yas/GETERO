@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5353
-- when: 2023-02-07T06:58:27Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 5354
+- when: 2023-02-07T07:17:08Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add initial Prisma schema for organizations after incident review
-- checksum: 41fe7fa2bb3a893c22bf6d06800dffaaa0d6df0dfd48a22af15e6e478f80d1e6
+- kind: docs
+- message: Document multi-tenancy isolation rules
+- checksum: 32a46adb9e14c00d910274215c786a01368427e8a299f06a80793e22af2386b5
