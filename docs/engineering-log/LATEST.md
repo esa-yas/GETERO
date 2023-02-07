@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5352
-- when: 2023-02-07T05:36:05Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 5353
+- when: 2023-02-07T06:58:27Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add RBAC middleware for protected routes with better error codes
-- checksum: fd0acc9e7e2b7c53622a229759abcea53c96f2b517212457c3553a016bc28d39
+- message: feat: Add initial Prisma schema for organizations after incident review
+- checksum: 41fe7fa2bb3a893c22bf6d06800dffaaa0d6df0dfd48a22af15e6e478f80d1e6
