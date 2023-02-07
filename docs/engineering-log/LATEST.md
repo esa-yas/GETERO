@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5355
-- when: 2023-02-07T07:28:47Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 5356
+- when: 2023-02-07T08:17:40Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: refactor
-- message: Extract pagination utility for list endpoints for multi-tenant path
-- checksum: f2114a197877ae1c2735c9dc4bf09e79a2fc6bd443420cffae1b49fb9d657cb8
+- kind: perf
+- message: Reduce N+1 on team member listing
+- checksum: 8da8e9c1d80900503cdc6abc7a588cc7364e98d5affe9fa0a9e5f37053e0f121
