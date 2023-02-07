@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5369 / 37897
+Progress: 5370 / 37897
 
-- `2023-02-06T15:08:02Z` — **Riley Brooks**: Add RBAC middleware for protected routes
 - `2023-02-06T15:15:31Z` — **Elena Rossi**: security: Enforce helmet security headers on API for multi-tenant path
 - `2023-02-06T15:21:21Z` — **Theo Martin**: Add department model and CRUD routes behind feature flag
 - `2023-02-06T16:08:24Z` — **Amira Hassan**: test: Add auth login happy-path test for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 5369 / 37897
 - `2023-02-07T11:29:55Z` — **Ava Chen**: Add role and permission seed data (#6367)
 - `2023-02-07T13:43:14Z` — **Amira Hassan**: chore: Adjust CI cache keys for node modules for multi-tenant path
 - `2023-02-07T14:34:46Z` — **Hannah Lind**: fix: Fix organizationId null on first login across packages
+- `2023-02-07T15:26:09Z` — **Diego Alvarez**: Add login page and auth form validation behind feature flag
