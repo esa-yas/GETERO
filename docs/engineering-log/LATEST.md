@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5350
-- when: 2023-02-07T00:13:06Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 5351
+- when: 2023-02-07T01:13:47Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: perf
-- message: Add composite index on users.email
-- checksum: 0ab2d3e15b13b1e636828192dfc9ac6ccf15352a24ca52ace99c09e22866c630
+- kind: fix
+- message: Fix department soft-delete filtering after incident review
+- checksum: 856949638e8afad38b2424b141be02c40bdd2ee10dc32361865fb9e5c246b764

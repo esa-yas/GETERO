@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5350 / 37897
+Progress: 5351 / 37897
 
-- `2023-02-06T00:16:44Z` — **Leo Petrov**: fix: Fix session refresh race on concurrent tabs for multi-tenant path
 - `2023-02-06T03:23:14Z` — **Ava Chen**: perf: Optimize organization membership lookup in API gateway
 - `2023-02-06T03:26:39Z` — **Riley Brooks**: Document multi-tenancy isolation rules
 - `2023-02-06T05:26:22Z` — **Sofia Park**: docs: Document architecture decision for monorepo in API gateway
@@ -44,3 +43,4 @@ Progress: 5350 / 37897
 - `2023-02-06T19:55:04Z` — **Riley Brooks**: test: Add RBAC deny-path coverage with better error codes
 - `2023-02-06T20:28:43Z` — **Priya Nair**: refactor: Simplify organization repository queries
 - `2023-02-07T00:13:06Z` — **Riley Brooks**: Add composite index on users.email
+- `2023-02-07T01:13:47Z` — **Priya Nair**: Fix department soft-delete filtering after incident review
