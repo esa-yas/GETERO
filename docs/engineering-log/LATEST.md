@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5367
-- when: 2023-02-07T11:29:55Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 5368
+- when: 2023-02-07T13:43:14Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: feat
-- message: Add role and permission seed data (#6367)
-- checksum: 25c19ad7a4fbdda4597e98c360705f8f218fb1f95ef6be1dc77f1364f5715636
+- kind: chore
+- message: chore: Adjust CI cache keys for node modules for multi-tenant path
+- checksum: 43f66488d3f2529f9629558f2caf632d452cdbdeef21ad10e54fdb042d61ffb2
