@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5378
-- when: 2023-02-07T18:15:56Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 5379
+- when: 2023-02-07T19:16:01Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: refactor
-- message: Restructure packages shared types layout for multi-tenant path
-- checksum: cecdba888e8a8fb632abdc92d2ccfa0b539d6206451ff795d30b69acbfb6ef30
+- kind: security
+- message: security: Enforce helmet security headers on API behind feature flag
+- checksum: 9141e5ba209b44bbd5dfb78f71fe18dc2ea1618450c933706857cf8396875aaf
