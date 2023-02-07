@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5365
-- when: 2023-02-07T11:19:26Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 5366
+- when: 2023-02-07T11:22:44Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor auth service into modular handlers in API gateway
-- checksum: 428f1ce18721137a7560c0dc095319846f413e7cba7b0935fdeb72302bfbf817
+- kind: security
+- message: security: Rotate default JWT secrets in examples only
+- checksum: aae1cebb74360ea55b24e13ccb231b3bc01a6e83df514bb6594dcd0f4753ca89
