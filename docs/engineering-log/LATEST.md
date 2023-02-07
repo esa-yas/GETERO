@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5381
-- when: 2023-02-07T20:10:47Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 5382
+- when: 2023-02-07T20:12:20Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add audit log table and write helper (#6381)
-- checksum: 3154d03e8aa9e52650b9c766415ffd1b3c6a0ef1ca7409bf408934df3beb33d3
+- kind: refactor
+- message: Simplify organization repository queries for multi-tenant path
+- checksum: 0f825af0edd646a47d480ddfddeb66e9c634312343e8deb6e20f5ba3c379d8da
