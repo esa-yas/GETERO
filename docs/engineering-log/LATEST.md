@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5368
-- when: 2023-02-07T13:43:14Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 5369
+- when: 2023-02-07T14:34:46Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Adjust CI cache keys for node modules for multi-tenant path
-- checksum: 43f66488d3f2529f9629558f2caf632d452cdbdeef21ad10e54fdb042d61ffb2
+- kind: fix
+- message: fix: Fix organizationId null on first login across packages
+- checksum: 4b23c99061f8bfe7ccfa94118ac1e64db9ad3d7b07cf0f0f4508531a14c4461d
