@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5359
-- when: 2023-02-07T09:39:36Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 5360
+- when: 2023-02-07T09:42:37Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix session refresh race on concurrent tabs in API gateway
-- checksum: e889fc301e3599c9bbf2c6ba7646d6df8e1fd21cf95251e37dcb099810acc890
+- kind: feat
+- message: Add role and permission seed data for multi-tenant path
+- checksum: fca9eae874b12f61f2ed775843258c1319e8bb7e481dc89757cfd34b697ee34c
