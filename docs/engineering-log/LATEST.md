@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5351
-- when: 2023-02-07T01:13:47Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 5352
+- when: 2023-02-07T05:36:05Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix department soft-delete filtering after incident review
-- checksum: 856949638e8afad38b2424b141be02c40bdd2ee10dc32361865fb9e5c246b764
+- kind: feat
+- message: feat: Add RBAC middleware for protected routes with better error codes
+- checksum: fd0acc9e7e2b7c53622a229759abcea53c96f2b517212457c3553a016bc28d39
