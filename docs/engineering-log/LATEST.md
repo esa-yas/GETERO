@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5379
-- when: 2023-02-07T19:16:01Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 5380
+- when: 2023-02-07T20:09:47Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: security
-- message: security: Enforce helmet security headers on API behind feature flag
-- checksum: 9141e5ba209b44bbd5dfb78f71fe18dc2ea1618450c933706857cf8396875aaf
+- kind: fix
+- message: fix: Fix missing index on audit_logs.created_at across packages
+- checksum: 29b802517514e07d5b8f8f679d97717340891aa12026bc68cd66a9fb586d10ee
