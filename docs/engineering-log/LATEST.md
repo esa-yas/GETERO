@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5366
-- when: 2023-02-07T11:22:44Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 5367
+- when: 2023-02-07T11:29:55Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: security
-- message: security: Rotate default JWT secrets in examples only
-- checksum: aae1cebb74360ea55b24e13ccb231b3bc01a6e83df514bb6594dcd0f4753ca89
+- kind: feat
+- message: Add role and permission seed data (#6367)
+- checksum: 25c19ad7a4fbdda4597e98c360705f8f218fb1f95ef6be1dc77f1364f5715636
