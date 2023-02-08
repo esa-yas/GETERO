@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5418
-- when: 2023-02-08T18:56:02Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 5419
+- when: 2023-02-08T19:34:28Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix invite token expiry timezone bug behind feature flag
-- checksum: eb228cccda1ca3e2c3edd8e29d87aee99e7e92b12d415cb6837885d1e8660ffe
+- kind: perf
+- message: perf: Optimize organization membership lookup behind feature flag
+- checksum: 41449edf464aeeeb6d12141c4106dcde2f870b7ea9a5349336a3a6543f57cda9
