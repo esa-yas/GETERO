@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5417 / 37897
+Progress: 5418 / 37897
 
-- `2023-02-07T18:15:56Z` — **Riley Brooks**: Restructure packages shared types layout for multi-tenant path
 - `2023-02-07T19:16:01Z` — **Noah Okonkwo**: security: Enforce helmet security headers on API behind feature flag
 - `2023-02-07T20:09:47Z` — **Riley Brooks**: fix: Fix missing index on audit_logs.created_at across packages
 - `2023-02-07T20:10:47Z` — **Elena Rossi**: feat: Add audit log table and write helper (#6381)
@@ -44,3 +43,4 @@ Progress: 5417 / 37897
 - `2023-02-08T15:11:47Z` — **Leo Petrov**: feat: Add Next.js app shell and routing
 - `2023-02-08T17:41:24Z` — **Riley Brooks**: Fix unique email constraint across tenants for multi-tenant path
 - `2023-02-08T18:30:13Z` — **Riley Brooks**: refactor: Refactor tenant middleware shared helper for multi-tenant path
+- `2023-02-08T18:56:02Z` — **Riley Brooks**: Fix invite token expiry timezone bug behind feature flag
