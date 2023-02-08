@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5388
-- when: 2023-02-08T01:17:40Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 5389
+- when: 2023-02-08T01:27:39Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: test
-- message: Add unit tests for password hashing helpers
-- checksum: f93f827b4abef7e8e11389aa652dc63de6740a88eb4eba39f887c355f5d84e9f
+- kind: fix
+- message: Fix password hash comparison timing leak path across packages
+- checksum: e5397537a6dd240791714f9220feb422905586d9c2d00ede635bf3a5dde9d211
