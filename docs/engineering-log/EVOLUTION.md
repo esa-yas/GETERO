@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5408 / 37897
+Progress: 5409 / 37897
 
-- `2023-02-07T14:34:46Z` — **Hannah Lind**: fix: Fix organizationId null on first login across packages
 - `2023-02-07T15:26:09Z` — **Diego Alvarez**: Add login page and auth form validation behind feature flag
 - `2023-02-07T15:37:49Z` — **Marcus Webb**: Sync .env.example with new auth vars
 - `2023-02-07T16:13:13Z` — **Sofia Park**: Extract pagination utility for list endpoints across packages
@@ -44,3 +43,4 @@ Progress: 5408 / 37897
 - `2023-02-08T11:52:35Z` — **Jonah Blake**: Add RBAC deny-path coverage for multi-tenant path
 - `2023-02-08T12:08:13Z` — **Sofia Park**: Add initial Prisma schema for organizations with better error codes
 - `2023-02-08T12:17:46Z` — **Grace Osei**: feat: Add OpenAPI swagger plugin registration for multi-tenant path
+- `2023-02-08T12:18:08Z` — **Grace Osei**: docs: Update contributing guidelines for API modules for multi-tenant path
