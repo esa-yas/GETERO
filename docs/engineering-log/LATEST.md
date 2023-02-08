@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5414
-- when: 2023-02-08T15:05:07Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 5415
+- when: 2023-02-08T15:11:47Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Update contributing guidelines for API modules
-- checksum: b9b460a014266662b4d5965ddf42b03c1c1df9893ad712ae68d72b6bd5253b61
+- kind: feat
+- message: feat: Add Next.js app shell and routing
+- checksum: af21241363ce35b2f02ce4b80d9d0b72be0d49c9787d6891402b1be65685953b
