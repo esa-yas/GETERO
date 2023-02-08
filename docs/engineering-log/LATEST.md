@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5415
-- when: 2023-02-08T15:11:47Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 5416
+- when: 2023-02-08T17:41:24Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add Next.js app shell and routing
-- checksum: af21241363ce35b2f02ce4b80d9d0b72be0d49c9787d6891402b1be65685953b
+- kind: fix
+- message: Fix unique email constraint across tenants for multi-tenant path
+- checksum: 15503684f45b55a6850b4b7fc02ab7e89d1f326fd00a0605b1aea9d5db5fe855

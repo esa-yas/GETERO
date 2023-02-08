@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5415 / 37897
+Progress: 5416 / 37897
 
-- `2023-02-07T17:56:21Z` — **Kai Nakamura**: Fix session refresh race on concurrent tabs behind feature flag
 - `2023-02-07T18:10:17Z` — **Kai Nakamura**: Add integration test for health endpoints (#6377)
 - `2023-02-07T18:15:56Z` — **Riley Brooks**: Restructure packages shared types layout for multi-tenant path
 - `2023-02-07T19:16:01Z` — **Noah Okonkwo**: security: Enforce helmet security headers on API behind feature flag
@@ -44,3 +43,4 @@ Progress: 5415 / 37897
 - `2023-02-08T14:35:08Z` — **Leo Petrov**: Add activity tracking event emitter
 - `2023-02-08T15:05:07Z` — **Diego Alvarez**: docs: Update contributing guidelines for API modules
 - `2023-02-08T15:11:47Z` — **Leo Petrov**: feat: Add Next.js app shell and routing
+- `2023-02-08T17:41:24Z` — **Riley Brooks**: Fix unique email constraint across tenants for multi-tenant path
