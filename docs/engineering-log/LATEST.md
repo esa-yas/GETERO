@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5421
-- when: 2023-02-08T22:55:05Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 5422
+- when: 2023-02-08T23:38:53Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: security
-- message: Add rate limiting to auth endpoints with better error codes
-- checksum: b81d4b333e3ca134a363dbe39152084397c9bbba166227989edc17731d0c5eb8
+- kind: chore
+- message: Upgrade TypeScript toolchain
+- checksum: c4c357c9809f4125cfb12fe7c3aead96fdfd16f3aa0d42d4d2868131cca80639
