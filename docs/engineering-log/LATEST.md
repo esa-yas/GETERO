@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5402
-- when: 2023-02-08T09:44:04Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 5403
+- when: 2023-02-08T10:09:48Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: feat
-- message: Add JWT access token issuance (#6402)
-- checksum: af0797969015e5c6b83796502f531c70776baf1681768dbe850702f019153ad2
+- kind: refactor
+- message: refactor: Extract pagination utility for list endpoints for multi-tenant path
+- checksum: 9d0a2a243fe5d5916e5aa80c0f6e46112976641c8f618c1847807cca9f4db953
