@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5393
-- when: 2023-02-08T06:17:40Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 5394
+- when: 2023-02-08T06:52:47Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add tenant context resolver from JWT claims after incident review
-- checksum: 86d8c58a0d16f9322807355f95f28392ddee1b491a557439e15a280c75c45c7c
+- kind: refactor
+- message: Refactor auth service into modular handlers
+- checksum: 8a587e0b6a21677ffa24fda4a423b76aac9737ead8cea8e6b9d50b04808db14c
