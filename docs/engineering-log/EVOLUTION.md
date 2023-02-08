@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5398 / 37897
+Progress: 5399 / 37897
 
-- `2023-02-07T09:39:36Z` — **Riley Brooks**: fix: Fix session refresh race on concurrent tabs in API gateway
 - `2023-02-07T09:42:37Z` — **Priya Nair**: Add role and permission seed data for multi-tenant path
 - `2023-02-07T10:23:39Z` — **Amira Hassan**: refactor: Refactor error response envelope format
 - `2023-02-07T10:56:08Z` — **Diego Alvarez**: chore: Upgrade TypeScript toolchain
@@ -44,3 +43,4 @@ Progress: 5398 / 37897
 - `2023-02-08T07:58:01Z` — **Diego Alvarez**: fix: Fix password hash comparison timing leak path
 - `2023-02-08T08:51:34Z` — **Ava Chen**: docs: Document multi-tenancy isolation rules in API gateway
 - `2023-02-08T08:58:21Z` — **Leo Petrov**: Fix prisma client singleton hot-reload leak in API gateway
+- `2023-02-08T09:04:21Z` — **Leo Petrov**: Fix CORS credentials for local web origin

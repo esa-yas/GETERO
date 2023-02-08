@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5398
-- when: 2023-02-08T08:58:21Z
+- commit_index: 5399
+- when: 2023-02-08T09:04:21Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
 - kind: fix
-- message: Fix prisma client singleton hot-reload leak in API gateway
-- checksum: f2a28077ccaa408c957fc4e1e47a61d1433eec50c4e2bde3a649ea5c4930ddbf
+- message: Fix CORS credentials for local web origin
+- checksum: 772e5a5b4cf227a13ac182a32d1eee923e62850865437b1c4d0a95b9056012b3
