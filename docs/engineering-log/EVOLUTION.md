@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5407 / 37897
+Progress: 5408 / 37897
 
-- `2023-02-07T13:43:14Z` — **Amira Hassan**: chore: Adjust CI cache keys for node modules for multi-tenant path
 - `2023-02-07T14:34:46Z` — **Hannah Lind**: fix: Fix organizationId null on first login across packages
 - `2023-02-07T15:26:09Z` — **Diego Alvarez**: Add login page and auth form validation behind feature flag
 - `2023-02-07T15:37:49Z` — **Marcus Webb**: Sync .env.example with new auth vars
@@ -44,3 +43,4 @@ Progress: 5407 / 37897
 - `2023-02-08T11:38:43Z` — **Jonah Blake**: Fix missing index on audit_logs.created_at (#6405)
 - `2023-02-08T11:52:35Z` — **Jonah Blake**: Add RBAC deny-path coverage for multi-tenant path
 - `2023-02-08T12:08:13Z` — **Sofia Park**: Add initial Prisma schema for organizations with better error codes
+- `2023-02-08T12:17:46Z` — **Grace Osei**: feat: Add OpenAPI swagger plugin registration for multi-tenant path
