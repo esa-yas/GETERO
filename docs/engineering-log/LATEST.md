@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5419
-- when: 2023-02-08T19:34:28Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 5420
+- when: 2023-02-08T21:51:42Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
 - kind: perf
-- message: perf: Optimize organization membership lookup behind feature flag
-- checksum: 41449edf464aeeeb6d12141c4106dcde2f870b7ea9a5349336a3a6543f57cda9
+- message: perf: Reduce N+1 on team member listing after incident review
+- checksum: 2b2fef9e1a5695f3741b1d7caf69e6ff9104acebb322712d4f82f1e128e3ea4b

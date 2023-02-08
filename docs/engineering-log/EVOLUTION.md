@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5419 / 37897
+Progress: 5420 / 37897
 
-- `2023-02-07T20:09:47Z` — **Riley Brooks**: fix: Fix missing index on audit_logs.created_at across packages
 - `2023-02-07T20:10:47Z` — **Elena Rossi**: feat: Add audit log table and write helper (#6381)
 - `2023-02-07T20:12:20Z` — **Priya Nair**: Simplify organization repository queries for multi-tenant path
 - `2023-02-07T20:25:07Z` — **Diego Alvarez**: feat: Add monorepo workspace bootstrap across packages
@@ -44,3 +43,4 @@ Progress: 5419 / 37897
 - `2023-02-08T18:30:13Z` — **Riley Brooks**: refactor: Refactor tenant middleware shared helper for multi-tenant path
 - `2023-02-08T18:56:02Z` — **Riley Brooks**: Fix invite token expiry timezone bug behind feature flag
 - `2023-02-08T19:34:28Z` — **Priya Nair**: perf: Optimize organization membership lookup behind feature flag
+- `2023-02-08T21:51:42Z` — **Marcus Webb**: perf: Reduce N+1 on team member listing after incident review
