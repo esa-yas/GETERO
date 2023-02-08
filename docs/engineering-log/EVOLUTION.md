@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5395 / 37897
+Progress: 5396 / 37897
 
-- `2023-02-07T08:17:40Z` — **Grace Osei**: Reduce N+1 on team member listing
 - `2023-02-07T08:34:46Z` — **Elena Rossi**: feat: Add refresh token rotation scaffold
 - `2023-02-07T08:59:10Z` — **Riley Brooks**: Document multi-tenancy isolation rules
 - `2023-02-07T09:39:36Z` — **Riley Brooks**: fix: Fix session refresh race on concurrent tabs in API gateway
@@ -44,3 +43,4 @@ Progress: 5395 / 37897
 - `2023-02-08T06:17:40Z` — **Noah Okonkwo**: feat: Add tenant context resolver from JWT claims after incident review
 - `2023-02-08T06:52:47Z` — **Elena Rossi**: Refactor auth service into modular handlers
 - `2023-02-08T07:12:39Z` — **Elena Rossi**: docs: Add ADR for JWT session strategy after incident review
+- `2023-02-08T07:58:01Z` — **Diego Alvarez**: fix: Fix password hash comparison timing leak path

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5395
-- when: 2023-02-08T07:12:39Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 5396
+- when: 2023-02-08T07:58:01Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Add ADR for JWT session strategy after incident review
-- checksum: edab854c61f62e17e3d260b4caeb07630f98d2e9c9a4f88f28188e284ba19727
+- kind: fix
+- message: fix: Fix password hash comparison timing leak path
+- checksum: 629b38b9dc18953389179175ba165241b883dfbc96f72539750fb8636d5d5ea6
