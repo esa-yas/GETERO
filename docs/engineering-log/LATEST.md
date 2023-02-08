@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5420
-- when: 2023-02-08T21:51:42Z
+- commit_index: 5421
+- when: 2023-02-08T22:55:05Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Reduce N+1 on team member listing after incident review
-- checksum: 2b2fef9e1a5695f3741b1d7caf69e6ff9104acebb322712d4f82f1e128e3ea4b
+- kind: security
+- message: Add rate limiting to auth endpoints with better error codes
+- checksum: b81d4b333e3ca134a363dbe39152084397c9bbba166227989edc17731d0c5eb8

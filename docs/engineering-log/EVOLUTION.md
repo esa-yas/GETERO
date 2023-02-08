@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5420 / 37897
+Progress: 5421 / 37897
 
-- `2023-02-07T20:10:47Z` — **Elena Rossi**: feat: Add audit log table and write helper (#6381)
 - `2023-02-07T20:12:20Z` — **Priya Nair**: Simplify organization repository queries for multi-tenant path
 - `2023-02-07T20:25:07Z` — **Diego Alvarez**: feat: Add monorepo workspace bootstrap across packages
 - `2023-02-07T20:48:33Z` — **Marcus Webb**: refactor: Restructure packages shared types layout
@@ -44,3 +43,4 @@ Progress: 5420 / 37897
 - `2023-02-08T18:56:02Z` — **Riley Brooks**: Fix invite token expiry timezone bug behind feature flag
 - `2023-02-08T19:34:28Z` — **Priya Nair**: perf: Optimize organization membership lookup behind feature flag
 - `2023-02-08T21:51:42Z` — **Marcus Webb**: perf: Reduce N+1 on team member listing after incident review
+- `2023-02-08T22:55:05Z` — **Marcus Webb**: Add rate limiting to auth endpoints with better error codes
