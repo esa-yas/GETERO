@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5406
-- when: 2023-02-08T11:52:35Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 5407
+- when: 2023-02-08T12:08:13Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: test
-- message: Add RBAC deny-path coverage for multi-tenant path
-- checksum: c1b44ca5de3ff4a780a4802d67ed62188299b7c58a7f5cfaaddae3e13edce95b
+- kind: feat
+- message: Add initial Prisma schema for organizations with better error codes
+- checksum: e44dd245cc5955c8f7e9152f3c12f1d0a50d526740b3592e513a01bfdd23ad00
