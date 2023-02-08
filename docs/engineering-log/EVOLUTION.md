@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5385 / 37897
+Progress: 5386 / 37897
 
-- `2023-02-06T19:27:19Z` — **Noah Okonkwo**: Add ADR for JWT session strategy in API gateway
 - `2023-02-06T19:30:47Z` — **Noah Okonkwo**: Add unit tests for password hashing helpers with better error codes
 - `2023-02-06T19:55:04Z` — **Riley Brooks**: test: Add RBAC deny-path coverage with better error codes
 - `2023-02-06T20:28:43Z` — **Priya Nair**: refactor: Simplify organization repository queries
@@ -44,3 +43,4 @@ Progress: 5385 / 37897
 - `2023-02-07T20:25:07Z` — **Diego Alvarez**: feat: Add monorepo workspace bootstrap across packages
 - `2023-02-07T20:48:33Z` — **Marcus Webb**: refactor: Restructure packages shared types layout
 - `2023-02-08T00:20:19Z` — **Marcus Webb**: feat: Add role and permission seed data with better error codes
+- `2023-02-08T00:23:51Z` — **Jonah Blake**: Document multi-tenancy isolation rules in API gateway

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5385
-- when: 2023-02-08T00:20:19Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 5386
+- when: 2023-02-08T00:23:51Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add role and permission seed data with better error codes
-- checksum: 3380fd9cf817e417ef665a60bf8f9638f46e463878bf38526f8a0e62e9e726c6
+- kind: docs
+- message: Document multi-tenancy isolation rules in API gateway
+- checksum: 4ae07d8da2b1be7c91e1d860296fbd315ba3814a8a0af3c9516aa3fc6d79c088
