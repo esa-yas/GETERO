@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5423
-- when: 2023-02-08T23:51:23Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 5424
+- when: 2023-02-09T00:43:45Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix organizationId null on first login
-- checksum: 4fa0aa53a6edd8eee16795ece08cbafff15cbf9d970cdd2adb77941b8a5befd2
+- kind: feat
+- message: Add JWT access token issuance across packages
+- checksum: 9b0793460ae6b82a372afcf2b7812b0e6b93eb0b23f54c276f15344ed3337f95
