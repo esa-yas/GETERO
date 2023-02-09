@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5451
-- when: 2023-02-09T18:09:27Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 5452
+- when: 2023-02-09T18:26:41Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix invite token expiry timezone bug behind feature flag
-- checksum: a5f79c5f5774013b6cea71a746c2e42ec85ad22e12aae8127c7ab5b4267424a2
+- kind: feat
+- message: Add role and permission seed data after incident review
+- checksum: d75c2632d0c213500832bc95b9376a5daaa5b0790deb64c8fbc1dfbcfb59f1c2
