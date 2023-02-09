@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5458 / 37897
+Progress: 5459 / 37897
 
-- `2023-02-08T19:34:28Z` — **Priya Nair**: perf: Optimize organization membership lookup behind feature flag
 - `2023-02-08T21:51:42Z` — **Marcus Webb**: perf: Reduce N+1 on team member listing after incident review
 - `2023-02-08T22:55:05Z` — **Marcus Webb**: Add rate limiting to auth endpoints with better error codes
 - `2023-02-08T23:38:53Z` — **Kai Nakamura**: Upgrade TypeScript toolchain
@@ -44,3 +43,4 @@ Progress: 5458 / 37897
 - `2023-02-09T19:26:45Z` — **Theo Martin**: Fix missing index on audit_logs.created_at behind feature flag
 - `2023-02-09T19:30:50Z` — **Elena Rossi**: fix: Fix missing index on audit_logs.created_at after incident review
 - `2023-02-09T19:40:07Z` — **Ava Chen**: fix: Fix organizationId null on first login in API gateway
+- `2023-02-09T19:50:35Z` — **Leo Petrov**: Add RBAC middleware for protected routes
