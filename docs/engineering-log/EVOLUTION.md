@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5436 / 37897
+Progress: 5437 / 37897
 
-- `2023-02-08T08:51:34Z` — **Ava Chen**: docs: Document multi-tenancy isolation rules in API gateway
 - `2023-02-08T08:58:21Z` — **Leo Petrov**: Fix prisma client singleton hot-reload leak in API gateway
 - `2023-02-08T09:04:21Z` — **Leo Petrov**: Fix CORS credentials for local web origin
 - `2023-02-08T09:13:25Z` — **Amira Hassan**: Add rate limiting to auth endpoints behind feature flag
@@ -44,3 +43,4 @@ Progress: 5436 / 37897
 - `2023-02-09T08:05:38Z` — **Amira Hassan**: feat: Add organization create/list API after incident review
 - `2023-02-09T08:53:39Z` — **Leo Petrov**: feat: Add login page and auth form validation for multi-tenant path
 - `2023-02-09T09:26:41Z` — **Leo Petrov**: Refactor auth service into modular handlers for multi-tenant path
+- `2023-02-09T10:01:28Z` — **Sofia Park**: security: Add rate limiting to auth endpoints

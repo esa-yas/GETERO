@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5436
-- when: 2023-02-09T09:26:41Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 5437
+- when: 2023-02-09T10:01:28Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor auth service into modular handlers for multi-tenant path
-- checksum: 7fd08400604b96638ea235597669c85b012de9bf7fa13e2d8b6cd931a5ae4978
+- kind: security
+- message: security: Add rate limiting to auth endpoints
+- checksum: 05e4e0d9dfbe5ce1808e27151377babbfb76673ceb002ac16f2eb7ba14b6a8f1
