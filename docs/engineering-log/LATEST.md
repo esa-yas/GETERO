@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5443
-- when: 2023-02-09T13:21:58Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 5444
+- when: 2023-02-09T14:12:36Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: feat
-- message: Add department model and CRUD routes
-- checksum: 73b5f248b606ac0f7a9778ea5c3ca02bdeb00945b75943ad6c49db0abaaa4e63
+- kind: docs
+- message: Document architecture decision for monorepo across packages
+- checksum: 6cdc84566455cb738ca9d6d8956c7ce9125c776f7b88b3cfcafedd46c49bd7ca
