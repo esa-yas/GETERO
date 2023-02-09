@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5427
-- when: 2023-02-09T03:11:51Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 5428
+- when: 2023-02-09T03:50:59Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Extract pagination utility for list endpoints (#6427)
-- checksum: ac5daccb6ff9b3664aeeffe5a1ca9e2c9e1a29d146bbac01fafc6551f2b97b40
+- kind: feat
+- message: Add PostgreSQL docker compose service for multi-tenant path
+- checksum: 25e9623e943322985b2f21064f4859bc771df3d2c197f74b4c26e4a52ae0cb4a
