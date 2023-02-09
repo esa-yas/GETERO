@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5456
-- when: 2023-02-09T19:26:45Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 5457
+- when: 2023-02-09T19:30:50Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
 - kind: fix
-- message: Fix missing index on audit_logs.created_at behind feature flag
-- checksum: 59adf3345d001e73f9612ccc8c12b5900933f43212580eb6e2ce474e1c5e156a
+- message: fix: Fix missing index on audit_logs.created_at after incident review
+- checksum: a320493eda9c92e9be665280c2d4fe050a2016d14868bd50266511006104f1d3
