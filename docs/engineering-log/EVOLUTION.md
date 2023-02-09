@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5455 / 37897
+Progress: 5456 / 37897
 
-- `2023-02-08T17:41:24Z` — **Riley Brooks**: Fix unique email constraint across tenants for multi-tenant path
 - `2023-02-08T18:30:13Z` — **Riley Brooks**: refactor: Refactor tenant middleware shared helper for multi-tenant path
 - `2023-02-08T18:56:02Z` — **Riley Brooks**: Fix invite token expiry timezone bug behind feature flag
 - `2023-02-08T19:34:28Z` — **Priya Nair**: perf: Optimize organization membership lookup behind feature flag
@@ -44,3 +43,4 @@ Progress: 5455 / 37897
 - `2023-02-09T18:43:57Z` — **Ava Chen**: Enforce helmet security headers on API after incident review
 - `2023-02-09T19:16:10Z` — **Elena Rossi**: test: Add auth login happy-path test (#6454)
 - `2023-02-09T19:25:42Z` — **Leo Petrov**: Fix JWT expiry skew between api nodes in API gateway
+- `2023-02-09T19:26:45Z` — **Theo Martin**: Fix missing index on audit_logs.created_at behind feature flag
