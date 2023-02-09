@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5431
-- when: 2023-02-09T07:03:10Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 5432
+- when: 2023-02-09T07:05:56Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
 - kind: feat
-- message: Add monorepo workspace bootstrap
-- checksum: 41ed1a8f7a93df05b8115292743ad059b1f5303773d67c359c2c1e4d02c75a80
+- message: feat: Add role and permission seed data across packages
+- checksum: a0328749afef0182d13e9188f375562c99aac702dd37361180c2cc1d7e938f0a
