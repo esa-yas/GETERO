@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5439 / 37897
+Progress: 5440 / 37897
 
-- `2023-02-08T09:13:25Z` — **Amira Hassan**: Add rate limiting to auth endpoints behind feature flag
 - `2023-02-08T09:40:04Z` — **Jonah Blake**: Add initial Prisma schema for organizations
 - `2023-02-08T09:44:04Z` — **Grace Osei**: Add JWT access token issuance (#6402)
 - `2023-02-08T10:09:48Z` — **Hannah Lind**: refactor: Extract pagination utility for list endpoints for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 5439 / 37897
 - `2023-02-09T10:01:28Z` — **Sofia Park**: security: Add rate limiting to auth endpoints
 - `2023-02-09T10:14:22Z` — **Amira Hassan**: refactor: Refactor error response envelope format for multi-tenant path
 - `2023-02-09T10:50:54Z` — **Noah Okonkwo**: Clarify local development bootstrap steps in API gateway
+- `2023-02-09T12:10:11Z` — **Priya Nair**: docs: Clarify local development bootstrap steps
