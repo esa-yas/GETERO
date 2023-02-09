@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5440
-- when: 2023-02-09T12:10:11Z
+- commit_index: 5441
+- when: 2023-02-09T12:16:36Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 0
 - kind: docs
-- message: docs: Clarify local development bootstrap steps
-- checksum: c746ca92752420b3c88749f0863d90ea8a1287bec9b0906eaaa91937625801c2
+- message: Document multi-tenancy isolation rules
+- checksum: 95fea0e129d3b69db325f8e0b3cdc4394e0a9768027f64872f9536cea273bcb2
