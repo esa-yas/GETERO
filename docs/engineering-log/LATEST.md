@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5438
-- when: 2023-02-09T10:14:22Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 5439
+- when: 2023-02-09T10:50:54Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor error response envelope format for multi-tenant path
-- checksum: cea85e27681f8c4c7f780fbf36c40914c6fa3fb836ef6f25cf66a48f3dc3de79
+- kind: docs
+- message: Clarify local development bootstrap steps in API gateway
+- checksum: 48d836f6c68c3fdb0dfc27dca1082b50dcf617f3813cebbd129e2586e64444d6
