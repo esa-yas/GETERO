@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5432
-- when: 2023-02-09T07:05:56Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 5433
+- when: 2023-02-09T07:31:37Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add role and permission seed data across packages
-- checksum: a0328749afef0182d13e9188f375562c99aac702dd37361180c2cc1d7e938f0a
+- kind: chore
+- message: Upgrade TypeScript toolchain
+- checksum: fb64975f2011c4e201c64e3b6cc9e1fd4e977eb38bc66d7c1a9678a3d7c89c0c
