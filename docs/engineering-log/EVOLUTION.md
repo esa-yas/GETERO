@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5444 / 37897
+Progress: 5445 / 37897
 
-- `2023-02-08T11:38:43Z` — **Jonah Blake**: Fix missing index on audit_logs.created_at (#6405)
 - `2023-02-08T11:52:35Z` — **Jonah Blake**: Add RBAC deny-path coverage for multi-tenant path
 - `2023-02-08T12:08:13Z` — **Sofia Park**: Add initial Prisma schema for organizations with better error codes
 - `2023-02-08T12:17:46Z` — **Grace Osei**: feat: Add OpenAPI swagger plugin registration for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 5444 / 37897
 - `2023-02-09T13:02:06Z` — **Leo Petrov**: feat: Add PostgreSQL docker compose service for multi-tenant path
 - `2023-02-09T13:21:58Z` — **Theo Martin**: Add department model and CRUD routes
 - `2023-02-09T14:12:36Z` — **Leo Petrov**: Document architecture decision for monorepo across packages
+- `2023-02-09T14:36:28Z` — **Leo Petrov**: chore: Adjust CI cache keys for node modules in API gateway
