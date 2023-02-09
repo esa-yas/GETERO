@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5457
-- when: 2023-02-09T19:30:50Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 5458
+- when: 2023-02-09T19:40:07Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
 - kind: fix
-- message: fix: Fix missing index on audit_logs.created_at after incident review
-- checksum: a320493eda9c92e9be665280c2d4fe050a2016d14868bd50266511006104f1d3
+- message: fix: Fix organizationId null on first login in API gateway
+- checksum: 391acb91da0142aa3e1856dad075c5c4e093786c1f246d6fe5a31fd5be044ab5
