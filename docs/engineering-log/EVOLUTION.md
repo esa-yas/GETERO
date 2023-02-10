@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5476 / 37897
+Progress: 5477 / 37897
 
-- `2023-02-09T10:01:28Z` — **Sofia Park**: security: Add rate limiting to auth endpoints
 - `2023-02-09T10:14:22Z` — **Amira Hassan**: refactor: Refactor error response envelope format for multi-tenant path
 - `2023-02-09T10:50:54Z` — **Noah Okonkwo**: Clarify local development bootstrap steps in API gateway
 - `2023-02-09T12:10:11Z` — **Priya Nair**: docs: Clarify local development bootstrap steps
@@ -44,3 +43,4 @@ Progress: 5476 / 37897
 - `2023-02-10T12:07:19Z` — **Kai Nakamura**: Simplify organization repository queries for multi-tenant path
 - `2023-02-10T12:27:47Z` — **Hannah Lind**: Fix password hash comparison timing leak path
 - `2023-02-10T13:11:30Z` — **Riley Brooks**: chore: Add prettier and editorconfig defaults in API gateway
+- `2023-02-10T13:25:31Z` — **Riley Brooks**: feat: Add Next.js app shell and routing

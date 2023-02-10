@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5476
-- when: 2023-02-10T13:11:30Z
+- commit_index: 5477
+- when: 2023-02-10T13:25:31Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Add prettier and editorconfig defaults in API gateway
-- checksum: 2949c22a81b839f4ae00ea94fd3038c45f1416f960551b2c6ad0be7f3bede902
+- kind: feat
+- message: feat: Add Next.js app shell and routing
+- checksum: 6b4ac6bfaf017231c5ed503853c88e20450f44f90349399cec6ad584134bc059
