@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5472 / 37897
+Progress: 5473 / 37897
 
-- `2023-02-09T07:31:37Z` — **Riley Brooks**: Upgrade TypeScript toolchain
 - `2023-02-09T08:05:38Z` — **Amira Hassan**: feat: Add organization create/list API after incident review
 - `2023-02-09T08:53:39Z` — **Leo Petrov**: feat: Add login page and auth form validation for multi-tenant path
 - `2023-02-09T09:26:41Z` — **Leo Petrov**: Refactor auth service into modular handlers for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 5472 / 37897
 - `2023-02-10T10:13:04Z` — **Riley Brooks**: Add prettier and editorconfig defaults with better error codes
 - `2023-02-10T10:46:40Z` — **Riley Brooks**: Pin pnpm workspace package versions across packages
 - `2023-02-10T11:08:23Z` — **Riley Brooks**: docs: Document multi-tenancy isolation rules
+- `2023-02-10T11:26:43Z` — **Grace Osei**: fix: Fix CORS credentials for local web origin behind feature flag
