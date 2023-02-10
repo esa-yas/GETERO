@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5485
-- when: 2023-02-10T20:49:22Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 5486
+- when: 2023-02-10T21:33:18Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix department soft-delete filtering
-- checksum: 6eb04f8bba2596dab989d28ac31e8369fbf8aa224218a5f79f64a8493bd17402
+- kind: feat
+- message: feat: Add team membership association table for multi-tenant path
+- checksum: ec01352c7bcbd7583a5aa45fc9cb7cab414e04bf4cadcbfeb336f629e8fe10d2
