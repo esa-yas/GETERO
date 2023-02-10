@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5480 / 37897
+Progress: 5481 / 37897
 
-- `2023-02-09T12:16:36Z` — **Priya Nair**: Document multi-tenancy isolation rules
 - `2023-02-09T13:02:06Z` — **Leo Petrov**: feat: Add PostgreSQL docker compose service for multi-tenant path
 - `2023-02-09T13:21:58Z` — **Theo Martin**: Add department model and CRUD routes
 - `2023-02-09T14:12:36Z` — **Leo Petrov**: Document architecture decision for monorepo across packages
@@ -44,3 +43,4 @@ Progress: 5480 / 37897
 - `2023-02-10T14:55:20Z` — **Leo Petrov**: security: Rotate default JWT secrets in examples only
 - `2023-02-10T15:00:24Z` — **Priya Nair**: Add auth login happy-path test for multi-tenant path
 - `2023-02-10T17:45:11Z` — **Theo Martin**: feat: Add refresh token rotation scaffold behind feature flag
+- `2023-02-10T18:59:49Z` — **Diego Alvarez**: perf: Add composite index on users.email
