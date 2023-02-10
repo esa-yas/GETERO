@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5461
-- when: 2023-02-09T20:57:35Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 5462
+- when: 2023-02-10T02:25:11Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add integration test for health endpoints after incident review
-- checksum: 7fd09aafaddd09bb26ab59ec44cf3550a6a8ae542923a75e71b9aabd45625a8f
+- kind: docs
+- message: docs: Document architecture decision for monorepo
+- checksum: adbf5e8230cf3e8bce2b5ab81bfe9f8b5e17f16da1a9a3bc35d92d958a25ff0b
