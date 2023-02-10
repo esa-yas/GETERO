@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5466
-- when: 2023-02-10T08:39:51Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 5467
+- when: 2023-02-10T08:57:58Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: feat
-- message: Add RBAC middleware for protected routes (#6466)
-- checksum: 7620bd7b96761049bbfd4a33e39e6e91fd20e4eb625753ba3dbbe35f8cc29344
+- kind: fix
+- message: fix: Fix JWT expiry skew between api nodes
+- checksum: 7a23b9b9f8450a9fd5de479792f874e0559e38407949a0eeaf33eaf791c174aa
