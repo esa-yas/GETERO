@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5469
-- when: 2023-02-10T10:11:07Z
+- commit_index: 5470
+- when: 2023-02-10T10:13:04Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix CORS credentials for local web origin
-- checksum: 3b3ff019302b8dc47043a4e36bd51ca9afbf5948f24630b779593486e330c9a7
+- kind: chore
+- message: Add prettier and editorconfig defaults with better error codes
+- checksum: 59efd4560235a82502c1a3b1279cb823dbf5ee6d50561c59fed61bc5a13f917d
