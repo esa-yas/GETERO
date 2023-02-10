@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5467 / 37897
+Progress: 5468 / 37897
 
-- `2023-02-09T03:50:59Z` — **Elena Rossi**: Add PostgreSQL docker compose service for multi-tenant path
 - `2023-02-09T04:53:05Z` — **Elena Rossi**: Document architecture decision for monorepo
 - `2023-02-09T05:50:44Z` — **Jonah Blake**: test: Add organization isolation query tests across packages
 - `2023-02-09T07:03:10Z` — **Amira Hassan**: Add monorepo workspace bootstrap
@@ -44,3 +43,4 @@ Progress: 5467 / 37897
 - `2023-02-10T08:36:45Z` — **Noah Okonkwo**: refactor: Extract pagination utility for list endpoints for multi-tenant path
 - `2023-02-10T08:39:51Z` — **Hannah Lind**: Add RBAC middleware for protected routes (#6466)
 - `2023-02-10T08:57:58Z` — **Ava Chen**: fix: Fix JWT expiry skew between api nodes
+- `2023-02-10T09:01:27Z` — **Jonah Blake**: fix: Fix department soft-delete filtering
