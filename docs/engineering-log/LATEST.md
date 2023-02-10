@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5470
-- when: 2023-02-10T10:13:04Z
+- commit_index: 5471
+- when: 2023-02-10T10:46:40Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
 - kind: chore
-- message: Add prettier and editorconfig defaults with better error codes
-- checksum: 59efd4560235a82502c1a3b1279cb823dbf5ee6d50561c59fed61bc5a13f917d
+- message: Pin pnpm workspace package versions across packages
+- checksum: 3f161e624934c54fc2bed839bd6e1cd21284c36c41bcd49eb05fbf2e7e88a4a5

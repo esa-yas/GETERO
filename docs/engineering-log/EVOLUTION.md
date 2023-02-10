@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5470 / 37897
+Progress: 5471 / 37897
 
-- `2023-02-09T07:03:10Z` — **Amira Hassan**: Add monorepo workspace bootstrap
 - `2023-02-09T07:05:56Z` — **Sofia Park**: feat: Add role and permission seed data across packages
 - `2023-02-09T07:31:37Z` — **Riley Brooks**: Upgrade TypeScript toolchain
 - `2023-02-09T08:05:38Z` — **Amira Hassan**: feat: Add organization create/list API after incident review
@@ -44,3 +43,4 @@ Progress: 5470 / 37897
 - `2023-02-10T09:01:27Z` — **Jonah Blake**: fix: Fix department soft-delete filtering
 - `2023-02-10T10:11:07Z` — **Riley Brooks**: Fix CORS credentials for local web origin
 - `2023-02-10T10:13:04Z` — **Riley Brooks**: Add prettier and editorconfig defaults with better error codes
+- `2023-02-10T10:46:40Z` — **Riley Brooks**: Pin pnpm workspace package versions across packages
