@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5479
-- when: 2023-02-10T15:00:24Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 5480
+- when: 2023-02-10T17:45:11Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: test
-- message: Add auth login happy-path test for multi-tenant path
-- checksum: c52b8f890cbc2393f2057f9a8ab9965f80664da10f38d15d701891e51dd49e35
+- kind: feat
+- message: feat: Add refresh token rotation scaffold behind feature flag
+- checksum: 37cdf14cacc5297aaff7716e9299e72f9c7a439f8a5f04c063dbe2ae1aa2547c
