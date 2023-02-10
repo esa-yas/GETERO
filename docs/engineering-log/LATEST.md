@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5477
-- when: 2023-02-10T13:25:31Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 5478
+- when: 2023-02-10T14:55:20Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add Next.js app shell and routing
-- checksum: 6b4ac6bfaf017231c5ed503853c88e20450f44f90349399cec6ad584134bc059
+- kind: security
+- message: security: Rotate default JWT secrets in examples only
+- checksum: 01f082461019c0603cdd25cfb05f437173e8ff70d0c88bd5c2d00bebdbf78d22
