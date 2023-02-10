@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5483 / 37897
+Progress: 5484 / 37897
 
-- `2023-02-09T14:12:36Z` — **Leo Petrov**: Document architecture decision for monorepo across packages
 - `2023-02-09T14:36:28Z` — **Leo Petrov**: chore: Adjust CI cache keys for node modules in API gateway
 - `2023-02-09T15:49:26Z` — **Priya Nair**: Add monorepo workspace bootstrap
 - `2023-02-09T16:05:17Z` — **Jonah Blake**: security: Harden password policy validation across packages
@@ -44,3 +43,4 @@ Progress: 5483 / 37897
 - `2023-02-10T18:59:49Z` — **Diego Alvarez**: perf: Add composite index on users.email
 - `2023-02-10T19:33:00Z` — **Elena Rossi**: docs: Add ADR for JWT session strategy
 - `2023-02-10T20:06:32Z` — **Elena Rossi**: chore: Add prettier and editorconfig defaults after incident review
+- `2023-02-10T20:06:46Z` — **Elena Rossi**: Fix unique email constraint across tenants
