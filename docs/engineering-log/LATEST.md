@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5481
-- when: 2023-02-10T18:59:49Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 5482
+- when: 2023-02-10T19:33:00Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Add composite index on users.email
-- checksum: 4aa7ee174b68dd46bf5d77973d3d8fff7d3953bef907473360076c4cea92d833
+- kind: docs
+- message: docs: Add ADR for JWT session strategy
+- checksum: a4e3f1cd7dc5bfa8f385bfb3f42b14a388f5ec3025904805087fb3043d3a8e08
