@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5465
-- when: 2023-02-10T08:36:45Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 5466
+- when: 2023-02-10T08:39:51Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Extract pagination utility for list endpoints for multi-tenant path
-- checksum: e80ccf2f64ec55af0e666c1a5bb7c95857a909c7545e4e3713fc41a9f290a6e4
+- kind: feat
+- message: Add RBAC middleware for protected routes (#6466)
+- checksum: 7620bd7b96761049bbfd4a33e39e6e91fd20e4eb625753ba3dbbe35f8cc29344
