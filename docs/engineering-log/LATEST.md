@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5499
-- when: 2023-02-11T18:08:45Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 5500
+- when: 2023-02-11T22:13:16Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: refactor
-- message: Restructure packages shared types layout
-- checksum: 59584b2fe741809785c5aa2c3b9893d45fd6f0cf0b41b9625710ba89b52efef0
+- kind: feat
+- message: Add structured logging with request ids (#6500)
+- checksum: 3d8a9f7833da48853e59b0ffd9b0fba250cc0ad36279c47828dd8d63f3dc9684
