@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5493
-- when: 2023-02-11T13:50:06Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 5494
+- when: 2023-02-11T14:39:57Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Clarify local development bootstrap steps behind feature flag
-- checksum: 1459b5b7e2b69afe8f7b5bf624f15e71c152f337f3b876a32d638d28d49444ff
+- kind: test
+- message: Add unit tests for password hashing helpers
+- checksum: 17239cd52315cd943fbb9d6ccb8abe4e8fdd1941bcf0ca60649341638db893fb
