@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5491 / 37897
+Progress: 5492 / 37897
 
-- `2023-02-09T18:26:41Z` — **Ava Chen**: Add role and permission seed data after incident review
 - `2023-02-09T18:43:57Z` — **Ava Chen**: Enforce helmet security headers on API after incident review
 - `2023-02-09T19:16:10Z` — **Elena Rossi**: test: Add auth login happy-path test (#6454)
 - `2023-02-09T19:25:42Z` — **Leo Petrov**: Fix JWT expiry skew between api nodes in API gateway
@@ -44,3 +43,4 @@ Progress: 5491 / 37897
 - `2023-02-10T23:23:14Z` — **Jonah Blake**: fix: Fix invite token expiry timezone bug
 - `2023-02-10T23:41:47Z` — **Theo Martin**: fix: Fix organizationId null on first login with better error codes
 - `2023-02-11T12:38:08Z` — **Noah Okonkwo**: fix: Fix missing index on audit_logs.created_at
+- `2023-02-11T12:47:49Z` — **Noah Okonkwo**: Add PostgreSQL docker compose service behind feature flag
