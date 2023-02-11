@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5498
-- when: 2023-02-11T18:01:37Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 5499
+- when: 2023-02-11T18:08:45Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add PostgreSQL docker compose service after incident review
-- checksum: ec85ae2f87e2a29351b41584ef6893a5a2f34cf98b3cc279f603c14ff2b12bff
+- kind: refactor
+- message: Restructure packages shared types layout
+- checksum: 59584b2fe741809785c5aa2c3b9893d45fd6f0cf0b41b9625710ba89b52efef0
