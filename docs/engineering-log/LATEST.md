@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5495
-- when: 2023-02-11T15:32:09Z
+- commit_index: 5496
+- when: 2023-02-11T16:20:08Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix organizationId null on first login
-- checksum: d346c9c59903f33f439ac90a92dc7d225763d12ed196d51df6bbc649d835e9f4
+- kind: chore
+- message: Add prettier and editorconfig defaults across packages
+- checksum: 35fada06c36c31d2016ec1874159893fc66884569c52e9e3db526d78d25d5bb2
