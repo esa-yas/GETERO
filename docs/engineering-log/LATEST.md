@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5494
-- when: 2023-02-11T14:39:57Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 5495
+- when: 2023-02-11T15:32:09Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: test
-- message: Add unit tests for password hashing helpers
-- checksum: 17239cd52315cd943fbb9d6ccb8abe4e8fdd1941bcf0ca60649341638db893fb
+- kind: fix
+- message: fix: Fix organizationId null on first login
+- checksum: d346c9c59903f33f439ac90a92dc7d225763d12ed196d51df6bbc649d835e9f4
