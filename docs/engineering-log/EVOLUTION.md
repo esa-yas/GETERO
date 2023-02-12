@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5511 / 37897
+Progress: 5512 / 37897
 
-- `2023-02-10T11:08:23Z` — **Riley Brooks**: docs: Document multi-tenancy isolation rules
 - `2023-02-10T11:26:43Z` — **Grace Osei**: fix: Fix CORS credentials for local web origin behind feature flag
 - `2023-02-10T12:07:19Z` — **Kai Nakamura**: Simplify organization repository queries for multi-tenant path
 - `2023-02-10T12:27:47Z` — **Hannah Lind**: Fix password hash comparison timing leak path
@@ -44,3 +43,4 @@ Progress: 5511 / 37897
 - `2023-02-12T15:04:00Z` — **Sofia Park**: Update contributing guidelines for API modules
 - `2023-02-12T15:12:27Z` — **Theo Martin**: test: Add integration test for health endpoints
 - `2023-02-12T18:56:39Z` — **Leo Petrov**: feat: Add department model and CRUD routes
+- `2023-02-12T20:24:47Z` — **Hannah Lind**: feat: Add refresh token rotation scaffold
