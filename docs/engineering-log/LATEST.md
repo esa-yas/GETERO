@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5512
-- when: 2023-02-12T20:24:47Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 5513
+- when: 2023-02-12T21:35:45Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add refresh token rotation scaffold
-- checksum: 3f2e445ef7a2cb2d65012608612521c4e9074397574726dfe69acd3e8de42e3b
+- kind: security
+- message: security: Add rate limiting to auth endpoints
+- checksum: 618419f2c4c1f60322cea68ece8083f35a774eef838699d3c1c119ddcf5c7685
