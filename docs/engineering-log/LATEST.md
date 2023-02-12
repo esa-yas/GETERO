@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5506
-- when: 2023-02-12T10:48:22Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 5507
+- when: 2023-02-12T14:40:02Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix session refresh race on concurrent tabs for multi-tenant path
-- checksum: e1c8097c7807173ff974c31633b543ecc2efe2cdc21ad1277806feec27b0e580
+- kind: feat
+- message: Add environment config validation with zod
+- checksum: 9d424ab9ffbb1d20dd5a04a03f9b8fba43f0a2475a3bc168a3ac60106421f62d
