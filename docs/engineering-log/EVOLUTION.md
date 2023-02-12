@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5503 / 37897
+Progress: 5504 / 37897
 
-- `2023-02-10T07:04:57Z` — **Riley Brooks**: security: Enforce helmet security headers on API
 - `2023-02-10T08:36:45Z` — **Noah Okonkwo**: refactor: Extract pagination utility for list endpoints for multi-tenant path
 - `2023-02-10T08:39:51Z` — **Hannah Lind**: Add RBAC middleware for protected routes (#6466)
 - `2023-02-10T08:57:58Z` — **Ava Chen**: fix: Fix JWT expiry skew between api nodes
@@ -44,3 +43,4 @@ Progress: 5503 / 37897
 - `2023-02-12T07:36:29Z` — **Sofia Park**: feat: Add team membership association table
 - `2023-02-12T08:46:47Z` — **Jonah Blake**: Add health check endpoints for API across packages
 - `2023-02-12T09:16:53Z` — **Priya Nair**: Add environment config validation with zod
+- `2023-02-12T09:28:28Z` — **Sofia Park**: fix: Fix department soft-delete filtering for multi-tenant path
