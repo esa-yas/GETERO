@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5507 / 37897
+Progress: 5508 / 37897
 
-- `2023-02-10T09:01:27Z` — **Jonah Blake**: fix: Fix department soft-delete filtering
 - `2023-02-10T10:11:07Z` — **Riley Brooks**: Fix CORS credentials for local web origin
 - `2023-02-10T10:13:04Z` — **Riley Brooks**: Add prettier and editorconfig defaults with better error codes
 - `2023-02-10T10:46:40Z` — **Riley Brooks**: Pin pnpm workspace package versions across packages
@@ -44,3 +43,4 @@ Progress: 5507 / 37897
 - `2023-02-12T10:22:38Z` — **Grace Osei**: chore: Pin pnpm workspace package versions behind feature flag
 - `2023-02-12T10:48:22Z` — **Leo Petrov**: fix: Fix session refresh race on concurrent tabs for multi-tenant path
 - `2023-02-12T14:40:02Z` — **Marcus Webb**: Add environment config validation with zod
+- `2023-02-12T14:41:09Z` — **Riley Brooks**: security: Rotate default JWT secrets in examples only across packages
