@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5510
-- when: 2023-02-12T15:12:27Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 5511
+- when: 2023-02-12T18:56:39Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add integration test for health endpoints
-- checksum: d3ee144d34e5ae760725c3cc256029f0d6f35b90b14e5fe0488190cf50340012
+- kind: feat
+- message: feat: Add department model and CRUD routes
+- checksum: 33a86ee826a682d88a2819e68d1a6ad0433f2d19621fe4ffe5937c4cd2e4df62
