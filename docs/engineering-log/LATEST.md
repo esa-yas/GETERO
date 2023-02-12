@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5508
-- when: 2023-02-12T14:41:09Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 5509
+- when: 2023-02-12T15:04:00Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: security
-- message: security: Rotate default JWT secrets in examples only across packages
-- checksum: 184ec5dd18d5fe8ea250e286d1ce8f74fa01cdbe1bbc86c8602c5bc4fcebbc73
+- kind: docs
+- message: Update contributing guidelines for API modules
+- checksum: 80898555bd75adc75727343719ffea85fab07c7cc477b2ad3c3e2779bf4d84f6
