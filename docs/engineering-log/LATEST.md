@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5505
-- when: 2023-02-12T10:22:38Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 5506
+- when: 2023-02-12T10:48:22Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Pin pnpm workspace package versions behind feature flag
-- checksum: e34d38a84a43495bf1304f5a96c2d76e06c2ea25bf897018f8c4accf97995542
+- kind: fix
+- message: fix: Fix session refresh race on concurrent tabs for multi-tenant path
+- checksum: e1c8097c7807173ff974c31633b543ecc2efe2cdc21ad1277806feec27b0e580
