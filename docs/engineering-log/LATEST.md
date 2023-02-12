@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5500
-- when: 2023-02-11T22:13:16Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 5501
+- when: 2023-02-12T07:36:29Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
 - kind: feat
-- message: Add structured logging with request ids (#6500)
-- checksum: 3d8a9f7833da48853e59b0ffd9b0fba250cc0ad36279c47828dd8d63f3dc9684
+- message: feat: Add team membership association table
+- checksum: 71c1dca8385df9c5e18207e1fa940ebb45777079b8bac0b95872181b56727259
