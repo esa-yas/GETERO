@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5536
-- when: 2023-02-13T17:22:35Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 5537
+- when: 2023-02-13T17:50:27Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: feat
-- message: Add OpenAPI swagger plugin registration in API gateway
-- checksum: 2b885d0dd33a74695d1d6a8160f3301e464baeeeac1940316640c4dc5ddfc815
+- kind: fix
+- message: fix: Fix JWT expiry skew between api nodes (#6537)
+- checksum: 9dd4bb78f969d9235fb24af7885ed14e158f118050459cf49eb376251e603703

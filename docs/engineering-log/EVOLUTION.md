@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5536 / 37897
+Progress: 5537 / 37897
 
-- `2023-02-11T17:43:01Z` — **Hannah Lind**: Fix unique email constraint across tenants
 - `2023-02-11T18:01:37Z` — **Sofia Park**: feat: Add PostgreSQL docker compose service after incident review
 - `2023-02-11T18:08:45Z` — **Hannah Lind**: Restructure packages shared types layout
 - `2023-02-11T22:13:16Z` — **Grace Osei**: Add structured logging with request ids (#6500)
@@ -44,3 +43,4 @@ Progress: 5536 / 37897
 - `2023-02-13T17:10:37Z` — **Noah Okonkwo**: feat: Add login page and auth form validation behind feature flag
 - `2023-02-13T17:12:14Z` — **Noah Okonkwo**: perf: Cache permission sets in request context
 - `2023-02-13T17:22:35Z` — **Elena Rossi**: Add OpenAPI swagger plugin registration in API gateway
+- `2023-02-13T17:50:27Z` — **Grace Osei**: fix: Fix JWT expiry skew between api nodes (#6537)
