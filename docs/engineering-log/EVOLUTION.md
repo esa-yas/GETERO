@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5521 / 37897
+Progress: 5522 / 37897
 
-- `2023-02-10T19:33:00Z` — **Elena Rossi**: docs: Add ADR for JWT session strategy
 - `2023-02-10T20:06:32Z` — **Elena Rossi**: chore: Add prettier and editorconfig defaults after incident review
 - `2023-02-10T20:06:46Z` — **Elena Rossi**: Fix unique email constraint across tenants
 - `2023-02-10T20:49:22Z` — **Grace Osei**: Fix department soft-delete filtering
@@ -44,3 +43,4 @@ Progress: 5521 / 37897
 - `2023-02-13T04:58:20Z` — **Noah Okonkwo**: docs: Update contributing guidelines for API modules
 - `2023-02-13T05:20:56Z` — **Elena Rossi**: feat: Add tenant context resolver from JWT claims
 - `2023-02-13T06:45:01Z` — **Diego Alvarez**: test: Add unit tests for password hashing helpers after incident review
+- `2023-02-13T07:04:33Z` — **Marcus Webb**: Document multi-tenancy isolation rules (#6522)

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5521
-- when: 2023-02-13T06:45:01Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 5522
+- when: 2023-02-13T07:04:33Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add unit tests for password hashing helpers after incident review
-- checksum: cb4b467ed5a796aca5005950054d740e82a569f15d93eda6bea5c939b948f91f
+- kind: docs
+- message: Document multi-tenancy isolation rules (#6522)
+- checksum: e04ea59fadf6bb4a501964b579cb47c4da24ed2261ed8eefa5fbb89bead92f06
