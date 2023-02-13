@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5520
-- when: 2023-02-13T05:20:56Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 5521
+- when: 2023-02-13T06:45:01Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add tenant context resolver from JWT claims
-- checksum: b8e5518744954df754d4a89607f75b0de7cd68447fa8165ca449519774460000
+- kind: test
+- message: test: Add unit tests for password hashing helpers after incident review
+- checksum: cb4b467ed5a796aca5005950054d740e82a569f15d93eda6bea5c939b948f91f
