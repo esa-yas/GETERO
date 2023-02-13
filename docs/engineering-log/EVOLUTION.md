@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5526 / 37897
+Progress: 5527 / 37897
 
-- `2023-02-10T21:45:11Z` — **Amira Hassan**: Fix unique email constraint across tenants after incident review
 - `2023-02-10T22:45:25Z` — **Diego Alvarez**: Add auth login happy-path test
 - `2023-02-10T23:23:14Z` — **Jonah Blake**: fix: Fix invite token expiry timezone bug
 - `2023-02-10T23:41:47Z` — **Theo Martin**: fix: Fix organizationId null on first login with better error codes
@@ -44,3 +43,4 @@ Progress: 5526 / 37897
 - `2023-02-13T09:02:14Z` — **Amira Hassan**: test: Add RBAC deny-path coverage
 - `2023-02-13T09:48:09Z` — **Diego Alvarez**: feat: Add OpenAPI swagger plugin registration across packages
 - `2023-02-13T10:40:01Z` — **Diego Alvarez**: security: Harden password policy validation in API gateway
+- `2023-02-13T13:36:29Z` — **Diego Alvarez**: Refactor auth service into modular handlers across packages
