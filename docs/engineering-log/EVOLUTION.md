@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5524 / 37897
+Progress: 5525 / 37897
 
-- `2023-02-10T20:49:22Z` — **Grace Osei**: Fix department soft-delete filtering
 - `2023-02-10T21:33:18Z` — **Leo Petrov**: feat: Add team membership association table for multi-tenant path
 - `2023-02-10T21:45:11Z` — **Amira Hassan**: Fix unique email constraint across tenants after incident review
 - `2023-02-10T22:45:25Z` — **Diego Alvarez**: Add auth login happy-path test
@@ -44,3 +43,4 @@ Progress: 5524 / 37897
 - `2023-02-13T07:04:33Z` — **Marcus Webb**: Document multi-tenancy isolation rules (#6522)
 - `2023-02-13T07:15:11Z` — **Marcus Webb**: perf: Cache permission sets in request context (#6523)
 - `2023-02-13T09:02:14Z` — **Amira Hassan**: test: Add RBAC deny-path coverage
+- `2023-02-13T09:48:09Z` — **Diego Alvarez**: feat: Add OpenAPI swagger plugin registration across packages
