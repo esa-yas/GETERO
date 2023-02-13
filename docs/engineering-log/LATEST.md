@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5527
-- when: 2023-02-13T13:36:29Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 5528
+- when: 2023-02-13T15:25:23Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor auth service into modular handlers across packages
-- checksum: 2e3794d6ee514afe7d611ca015f4cf4947a98fcdc985bc23ac9f0125e1c1af09
+- kind: feat
+- message: Add department model and CRUD routes across packages
+- checksum: 93759559c899b403464adeb66022c594de4ded65fa6a9eab87d34e337fb67779
