@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5519
-- when: 2023-02-13T04:58:20Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 5520
+- when: 2023-02-13T05:20:56Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Update contributing guidelines for API modules
-- checksum: 23d2a6d184f153b208ce072f7aba540a421cf0599730a9cf5e03c053843d0287
+- kind: feat
+- message: feat: Add tenant context resolver from JWT claims
+- checksum: b8e5518744954df754d4a89607f75b0de7cd68447fa8165ca449519774460000

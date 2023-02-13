@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5519 / 37897
+Progress: 5520 / 37897
 
-- `2023-02-10T17:45:11Z` — **Theo Martin**: feat: Add refresh token rotation scaffold behind feature flag
 - `2023-02-10T18:59:49Z` — **Diego Alvarez**: perf: Add composite index on users.email
 - `2023-02-10T19:33:00Z` — **Elena Rossi**: docs: Add ADR for JWT session strategy
 - `2023-02-10T20:06:32Z` — **Elena Rossi**: chore: Add prettier and editorconfig defaults after incident review
@@ -44,3 +43,4 @@ Progress: 5519 / 37897
 - `2023-02-13T03:47:25Z` — **Grace Osei**: Add unit tests for password hashing helpers
 - `2023-02-13T04:37:35Z` — **Diego Alvarez**: Optimize organization membership lookup
 - `2023-02-13T04:58:20Z` — **Noah Okonkwo**: docs: Update contributing guidelines for API modules
+- `2023-02-13T05:20:56Z` — **Elena Rossi**: feat: Add tenant context resolver from JWT claims
