@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5523 / 37897
+Progress: 5524 / 37897
 
-- `2023-02-10T20:06:46Z` — **Elena Rossi**: Fix unique email constraint across tenants
 - `2023-02-10T20:49:22Z` — **Grace Osei**: Fix department soft-delete filtering
 - `2023-02-10T21:33:18Z` — **Leo Petrov**: feat: Add team membership association table for multi-tenant path
 - `2023-02-10T21:45:11Z` — **Amira Hassan**: Fix unique email constraint across tenants after incident review
@@ -44,3 +43,4 @@ Progress: 5523 / 37897
 - `2023-02-13T06:45:01Z` — **Diego Alvarez**: test: Add unit tests for password hashing helpers after incident review
 - `2023-02-13T07:04:33Z` — **Marcus Webb**: Document multi-tenancy isolation rules (#6522)
 - `2023-02-13T07:15:11Z` — **Marcus Webb**: perf: Cache permission sets in request context (#6523)
+- `2023-02-13T09:02:14Z` — **Amira Hassan**: test: Add RBAC deny-path coverage

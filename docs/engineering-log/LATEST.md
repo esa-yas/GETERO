@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5523
-- when: 2023-02-13T07:15:11Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 5524
+- when: 2023-02-13T09:02:14Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Cache permission sets in request context (#6523)
-- checksum: 3b88a29506588811839536c17dee245d0d592d35a31b7a4d29712408d02cb657
+- kind: test
+- message: test: Add RBAC deny-path coverage
+- checksum: 5cbf731fbdde198162daca05cf4d59a68df5b6b7be8592691961d0802a74e560
