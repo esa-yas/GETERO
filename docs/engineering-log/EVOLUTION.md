@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5544 / 37897
+Progress: 5545 / 37897
 
-- `2023-02-12T10:22:38Z` — **Grace Osei**: chore: Pin pnpm workspace package versions behind feature flag
 - `2023-02-12T10:48:22Z` — **Leo Petrov**: fix: Fix session refresh race on concurrent tabs for multi-tenant path
 - `2023-02-12T14:40:02Z` — **Marcus Webb**: Add environment config validation with zod
 - `2023-02-12T14:41:09Z` — **Riley Brooks**: security: Rotate default JWT secrets in examples only across packages
@@ -44,3 +43,4 @@ Progress: 5544 / 37897
 - `2023-02-13T20:27:29Z` — **Kai Nakamura**: fix: Fix prisma client singleton hot-reload leak
 - `2023-02-13T21:36:47Z` — **Theo Martin**: Update contributing guidelines for API modules
 - `2023-02-13T22:10:45Z` — **Riley Brooks**: Sync .env.example with new auth vars
+- `2023-02-13T22:12:14Z` — **Hannah Lind**: test: Add unit tests for password hashing helpers across packages

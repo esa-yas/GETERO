@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5544
-- when: 2023-02-13T22:10:45Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 5545
+- when: 2023-02-13T22:12:14Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: chore
-- message: Sync .env.example with new auth vars
-- checksum: e4d0b22ccef903cebd33222a4ecfa7ac613bf99de43aba4ee6affc71e5c0f58d
+- kind: test
+- message: test: Add unit tests for password hashing helpers across packages
+- checksum: 1101b1abdc5c054f255c5e2ebcc75f367f7e0e78eb004eb3901165dd13d47ccb
