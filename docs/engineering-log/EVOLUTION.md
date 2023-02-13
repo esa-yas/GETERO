@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5513 / 37897
+Progress: 5514 / 37897
 
-- `2023-02-10T12:07:19Z` — **Kai Nakamura**: Simplify organization repository queries for multi-tenant path
 - `2023-02-10T12:27:47Z` — **Hannah Lind**: Fix password hash comparison timing leak path
 - `2023-02-10T13:11:30Z` — **Riley Brooks**: chore: Add prettier and editorconfig defaults in API gateway
 - `2023-02-10T13:25:31Z` — **Riley Brooks**: feat: Add Next.js app shell and routing
@@ -44,3 +43,4 @@ Progress: 5513 / 37897
 - `2023-02-12T18:56:39Z` — **Leo Petrov**: feat: Add department model and CRUD routes
 - `2023-02-12T20:24:47Z` — **Hannah Lind**: feat: Add refresh token rotation scaffold
 - `2023-02-12T21:35:45Z` — **Kai Nakamura**: security: Add rate limiting to auth endpoints
+- `2023-02-13T01:06:40Z` — **Theo Martin**: Fix JWT expiry skew between api nodes
