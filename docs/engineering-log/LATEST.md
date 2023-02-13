@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5525
-- when: 2023-02-13T09:48:09Z
+- commit_index: 5526
+- when: 2023-02-13T10:40:01Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add OpenAPI swagger plugin registration across packages
-- checksum: 79337306d205e3a8f5bac396fbe6a4fe147fc2ff80efd04defa8e73be4b9a088
+- kind: security
+- message: security: Harden password policy validation in API gateway
+- checksum: 1f6c8a55e0c15a1a623394664061cb162a480a1c0f2f36e2535bd594bf97426a
