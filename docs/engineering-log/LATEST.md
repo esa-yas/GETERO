@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5533
-- when: 2023-02-13T17:09:37Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 5534
+- when: 2023-02-13T17:10:37Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix session refresh race on concurrent tabs
-- checksum: 620807f92a693c62c80d57fc39696c98206031d2049960b14f091646e83a8f65
+- kind: feat
+- message: feat: Add login page and auth form validation behind feature flag
+- checksum: d21c73439198a6873e9c9c083857eb53269737190d3cc82ea0ca1d7446e352cb
