@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5516 / 37897
+Progress: 5517 / 37897
 
-- `2023-02-10T13:25:31Z` — **Riley Brooks**: feat: Add Next.js app shell and routing
 - `2023-02-10T14:55:20Z` — **Leo Petrov**: security: Rotate default JWT secrets in examples only
 - `2023-02-10T15:00:24Z` — **Priya Nair**: Add auth login happy-path test for multi-tenant path
 - `2023-02-10T17:45:11Z` — **Theo Martin**: feat: Add refresh token rotation scaffold behind feature flag
@@ -44,3 +43,4 @@ Progress: 5516 / 37897
 - `2023-02-13T01:06:40Z` — **Theo Martin**: Fix JWT expiry skew between api nodes
 - `2023-02-13T02:24:21Z` — **Marcus Webb**: Add team membership association table
 - `2023-02-13T03:33:43Z` — **Amira Hassan**: Add integration test for health endpoints after incident review
+- `2023-02-13T03:47:25Z` — **Grace Osei**: Add unit tests for password hashing helpers
