@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5534 / 37897
+Progress: 5535 / 37897
 
-- `2023-02-11T15:32:09Z` — **Hannah Lind**: fix: Fix organizationId null on first login
 - `2023-02-11T16:20:08Z` — **Hannah Lind**: Add prettier and editorconfig defaults across packages
 - `2023-02-11T17:43:01Z` — **Hannah Lind**: Fix unique email constraint across tenants
 - `2023-02-11T18:01:37Z` — **Sofia Park**: feat: Add PostgreSQL docker compose service after incident review
@@ -44,3 +43,4 @@ Progress: 5534 / 37897
 - `2023-02-13T16:56:33Z` — **Noah Okonkwo**: chore: Adjust CI cache keys for node modules after incident review
 - `2023-02-13T17:09:37Z` — **Elena Rossi**: Fix session refresh race on concurrent tabs
 - `2023-02-13T17:10:37Z` — **Noah Okonkwo**: feat: Add login page and auth form validation behind feature flag
+- `2023-02-13T17:12:14Z` — **Noah Okonkwo**: perf: Cache permission sets in request context
