@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5529
-- when: 2023-02-13T15:39:49Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 5530
+- when: 2023-02-13T15:46:43Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix prisma client singleton hot-reload leak behind feature flag
-- checksum: 9cfbc900cb72e5ee24f2ee98398127f449f10d533c7e20a302facb4fbfb2a4e6
+- kind: chore
+- message: chore: Sync .env.example with new auth vars
+- checksum: d21985bb0635ff88b4ce199733f94e2159b81aa425068db79cd617501046aa0c
