@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5528 / 37897
+Progress: 5529 / 37897
 
-- `2023-02-10T23:23:14Z` — **Jonah Blake**: fix: Fix invite token expiry timezone bug
 - `2023-02-10T23:41:47Z` — **Theo Martin**: fix: Fix organizationId null on first login with better error codes
 - `2023-02-11T12:38:08Z` — **Noah Okonkwo**: fix: Fix missing index on audit_logs.created_at
 - `2023-02-11T12:47:49Z` — **Noah Okonkwo**: Add PostgreSQL docker compose service behind feature flag
@@ -44,3 +43,4 @@ Progress: 5528 / 37897
 - `2023-02-13T10:40:01Z` — **Diego Alvarez**: security: Harden password policy validation in API gateway
 - `2023-02-13T13:36:29Z` — **Diego Alvarez**: Refactor auth service into modular handlers across packages
 - `2023-02-13T15:25:23Z` — **Elena Rossi**: Add department model and CRUD routes across packages
+- `2023-02-13T15:39:49Z` — **Hannah Lind**: Fix prisma client singleton hot-reload leak behind feature flag
