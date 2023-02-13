@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5517
-- when: 2023-02-13T03:47:25Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 5518
+- when: 2023-02-13T04:37:35Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: test
-- message: Add unit tests for password hashing helpers
-- checksum: 5325d947fd6d619ee811acd4389f9801b04dc955c78293461bc900964116c6e8
+- kind: perf
+- message: Optimize organization membership lookup
+- checksum: 8b54e773e7e66affec7bdfca947335ed4b17977cd0fa4a71e889a7a5e5b7ff6b
