@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5532
-- when: 2023-02-13T16:56:33Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 5533
+- when: 2023-02-13T17:09:37Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Adjust CI cache keys for node modules after incident review
-- checksum: 692fbf5311a0c6b1d467d772ec336ab4abdfa0dc0e11aa115e16a6ea42afed18
+- kind: fix
+- message: Fix session refresh race on concurrent tabs
+- checksum: 620807f92a693c62c80d57fc39696c98206031d2049960b14f091646e83a8f65
