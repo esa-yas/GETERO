@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5537
-- when: 2023-02-13T17:50:27Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 5538
+- when: 2023-02-13T18:12:34Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix JWT expiry skew between api nodes (#6537)
-- checksum: 9dd4bb78f969d9235fb24af7885ed14e158f118050459cf49eb376251e603703
+- kind: feat
+- message: feat: Add environment config validation with zod for multi-tenant path
+- checksum: b73d39753c26d04a7939e6d88377107e9c2c84bf8faa8dff4e7a4581300172f2
