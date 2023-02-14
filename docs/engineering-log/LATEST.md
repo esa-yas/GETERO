@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5550
-- when: 2023-02-14T09:14:32Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 5551
+- when: 2023-02-14T10:02:11Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Cache permission sets in request context behind feature flag
-- checksum: 473cc705e0e24cea0cb3c36f05627ba84b83e075fdca7570e776a567a84a95d9
+- kind: chore
+- message: chore: Adjust CI cache keys for node modules with better error codes
+- checksum: 240b65b3332c73edc18a21cce724869be4a08710ee94003c1431c6e39403e738
