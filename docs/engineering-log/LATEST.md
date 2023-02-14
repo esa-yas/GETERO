@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5551
-- when: 2023-02-14T10:02:11Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 5552
+- when: 2023-02-14T10:08:00Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Adjust CI cache keys for node modules with better error codes
-- checksum: 240b65b3332c73edc18a21cce724869be4a08710ee94003c1431c6e39403e738
+- kind: feat
+- message: feat: Add organization create/list API with better error codes
+- checksum: 992ccdd8dd1d0f1f326869c16ef12263d0bfaf8e43028e10f7d2cc9a9d3a0579
