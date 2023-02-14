@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5581
-- when: 2023-02-14T22:03:46Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 5582
+- when: 2023-02-14T22:41:16Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor auth service into modular handlers in API gateway
-- checksum: 5db4f7519ae03657328dc6efc31020d7f79bb7886915583617c384e6baaea374
+- kind: feat
+- message: feat: Add role and permission seed data behind feature flag
+- checksum: 9804f5fd4ea3c42d53504a4c723acf743f4d63a191e258a64f2aa64fa1872b46
