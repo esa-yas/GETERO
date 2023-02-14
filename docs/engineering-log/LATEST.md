@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5554
-- when: 2023-02-14T11:36:36Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 5555
+- when: 2023-02-14T11:55:58Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: test
-- message: Add unit tests for password hashing helpers across packages
-- checksum: 9e5a7b38ff0d33f9af9e12a55a617369f93938d238c3bd8c620c53ca3fb0c562
+- kind: feat
+- message: Add OpenAPI swagger plugin registration in API gateway
+- checksum: 42147737df845594d5ef8d649bcff9cf0a393c584777355cc7090f6d1492d962
