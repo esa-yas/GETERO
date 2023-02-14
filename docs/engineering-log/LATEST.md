@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5552
-- when: 2023-02-14T10:08:00Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 5553
+- when: 2023-02-14T10:42:27Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add organization create/list API with better error codes
-- checksum: 992ccdd8dd1d0f1f326869c16ef12263d0bfaf8e43028e10f7d2cc9a9d3a0579
+- kind: fix
+- message: Fix CORS credentials for local web origin with better error codes
+- checksum: 73e91610e11c636d9d4a171e7f349531bccf4dd14717d266a12d558900b9798e
