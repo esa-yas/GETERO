@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5559
-- when: 2023-02-14T15:28:52Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 5560
+- when: 2023-02-14T15:56:15Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
 - kind: refactor
-- message: refactor: Restructure packages shared types layout (#6559)
-- checksum: 7f1af06c274996a4523e2f69d10225b6e39648b9879857d6f5a1b7f3db983c49
+- message: Restructure packages shared types layout for multi-tenant path
+- checksum: 113c51d37e76eefe95c3e63eb2c0ab618a4b602f525a56397ea80fe71cb94e39
