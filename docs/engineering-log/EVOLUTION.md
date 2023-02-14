@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5553 / 37897
+Progress: 5554 / 37897
 
-- `2023-02-13T01:06:40Z` — **Theo Martin**: Fix JWT expiry skew between api nodes
 - `2023-02-13T02:24:21Z` — **Marcus Webb**: Add team membership association table
 - `2023-02-13T03:33:43Z` — **Amira Hassan**: Add integration test for health endpoints after incident review
 - `2023-02-13T03:47:25Z` — **Grace Osei**: Add unit tests for password hashing helpers
@@ -44,3 +43,4 @@ Progress: 5553 / 37897
 - `2023-02-14T10:02:11Z` — **Jonah Blake**: chore: Adjust CI cache keys for node modules with better error codes
 - `2023-02-14T10:08:00Z` — **Leo Petrov**: feat: Add organization create/list API with better error codes
 - `2023-02-14T10:42:27Z` — **Kai Nakamura**: Fix CORS credentials for local web origin with better error codes
+- `2023-02-14T11:36:36Z` — **Priya Nair**: Add unit tests for password hashing helpers across packages
