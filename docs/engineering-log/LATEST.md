@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5575
-- when: 2023-02-14T20:09:13Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 5576
+- when: 2023-02-14T20:10:33Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
 - kind: feat
-- message: Add login page and auth form validation after incident review
-- checksum: bf16155de8bb68e771002352a6b10850ef6cdfa8536ac964c903f92341e560bd
+- message: Add role and permission seed data across packages
+- checksum: fdd930d43ab4b43aa18d916478442cf7b42a539a1806a46fbd0ae53b254d81ad
