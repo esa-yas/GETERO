@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5560
-- when: 2023-02-14T15:56:15Z
+- commit_index: 5561
+- when: 2023-02-14T16:13:56Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: refactor
-- message: Restructure packages shared types layout for multi-tenant path
-- checksum: 113c51d37e76eefe95c3e63eb2c0ab618a4b602f525a56397ea80fe71cb94e39
+- kind: feat
+- message: Add PostgreSQL docker compose service (#6561)
+- checksum: e151fb12d3746acbfaea6f87c9202039cbcfa844c4a25091896ba68b89ca8bda
