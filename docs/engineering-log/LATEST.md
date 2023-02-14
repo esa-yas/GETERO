@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5557
-- when: 2023-02-14T14:46:01Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 5558
+- when: 2023-02-14T15:20:27Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: chore
-- message: Adjust CI cache keys for node modules
-- checksum: fde33875b4fe53ea3b3359e9c32c2ce04cbda28696d2f5667bba1090775a4b52
+- kind: feat
+- message: Add user authentication registration endpoint (#6558)
+- checksum: a9ce6bce745e3acaf63a21bd2b439b3b231089958a5b8a25e26b8a56499b48e2
