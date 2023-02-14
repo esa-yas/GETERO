@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5561
-- when: 2023-02-14T16:13:56Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 5562
+- when: 2023-02-14T16:17:09Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: feat
-- message: Add PostgreSQL docker compose service (#6561)
-- checksum: e151fb12d3746acbfaea6f87c9202039cbcfa844c4a25091896ba68b89ca8bda
+- kind: test
+- message: test: Add RBAC deny-path coverage for multi-tenant path
+- checksum: 207ba3f47d07e39eaa5de5396d94393cbc77e3dcd9654294bb28d2ac5ada6cb1

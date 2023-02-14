@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5561 / 37897
+Progress: 5562 / 37897
 
-- `2023-02-13T07:04:33Z` — **Marcus Webb**: Document multi-tenancy isolation rules (#6522)
 - `2023-02-13T07:15:11Z` — **Marcus Webb**: perf: Cache permission sets in request context (#6523)
 - `2023-02-13T09:02:14Z` — **Amira Hassan**: test: Add RBAC deny-path coverage
 - `2023-02-13T09:48:09Z` — **Diego Alvarez**: feat: Add OpenAPI swagger plugin registration across packages
@@ -44,3 +43,4 @@ Progress: 5561 / 37897
 - `2023-02-14T15:28:52Z` — **Noah Okonkwo**: refactor: Restructure packages shared types layout (#6559)
 - `2023-02-14T15:56:15Z` — **Elena Rossi**: Restructure packages shared types layout for multi-tenant path
 - `2023-02-14T16:13:56Z` — **Elena Rossi**: Add PostgreSQL docker compose service (#6561)
+- `2023-02-14T16:17:09Z` — **Amira Hassan**: test: Add RBAC deny-path coverage for multi-tenant path
