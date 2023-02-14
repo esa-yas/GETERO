@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5565 / 37897
+Progress: 5566 / 37897
 
-- `2023-02-13T10:40:01Z` — **Diego Alvarez**: security: Harden password policy validation in API gateway
 - `2023-02-13T13:36:29Z` — **Diego Alvarez**: Refactor auth service into modular handlers across packages
 - `2023-02-13T15:25:23Z` — **Elena Rossi**: Add department model and CRUD routes across packages
 - `2023-02-13T15:39:49Z` — **Hannah Lind**: Fix prisma client singleton hot-reload leak behind feature flag
@@ -44,3 +43,4 @@ Progress: 5565 / 37897
 - `2023-02-14T16:31:32Z` — **Grace Osei**: Refactor auth service into modular handlers
 - `2023-02-14T16:40:30Z` — **Jonah Blake**: Add composite index on users.email after incident review
 - `2023-02-14T16:42:22Z` — **Riley Brooks**: Document architecture decision for monorepo
+- `2023-02-14T16:56:39Z` — **Jonah Blake**: Add ADR for JWT session strategy with better error codes
