@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5576
-- when: 2023-02-14T20:10:33Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 5577
+- when: 2023-02-14T20:32:18Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: feat
-- message: Add role and permission seed data across packages
-- checksum: fdd930d43ab4b43aa18d916478442cf7b42a539a1806a46fbd0ae53b254d81ad
+- kind: fix
+- message: fix: Fix prisma client singleton hot-reload leak
+- checksum: 92663cec9c5576d87d4d6245943d090b66a581e3db0519f7e0eab6e741ffc908
