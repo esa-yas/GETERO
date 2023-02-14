@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5549
-- when: 2023-02-14T08:55:19Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 5550
+- when: 2023-02-14T09:14:32Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add auth login happy-path test after incident review
-- checksum: 91918789febeaf171d61959bf8c1949fa23dcd46652516926465adc726747390
+- kind: perf
+- message: perf: Cache permission sets in request context behind feature flag
+- checksum: 473cc705e0e24cea0cb3c36f05627ba84b83e075fdca7570e776a567a84a95d9
