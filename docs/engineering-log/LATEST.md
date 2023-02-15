@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5594
-- when: 2023-02-15T12:58:08Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 5595
+- when: 2023-02-15T13:05:27Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor tenant middleware shared helper for multi-tenant path
-- checksum: 2190c8d865f02d8d33973a4bffc6539ca6887cb68178c5536790f2f8eb9ae659
+- kind: chore
+- message: chore: Upgrade TypeScript toolchain across packages
+- checksum: 2a7de6d5f639bd38290e86a959424e458ccde4f23c2917a4302caee05a41e95e
