@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5587
-- when: 2023-02-15T10:20:17Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 5588
+- when: 2023-02-15T10:30:10Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: security
-- message: Sanitize error messages in production mode with better error codes
-- checksum: b9c3584344c1aaf16726f05798ff217a6a8f9f4a68feb1f4f4aab5fee9480326
+- kind: refactor
+- message: refactor: Extract pagination utility for list endpoints
+- checksum: c33b9deaa6d5a06866d6b98e6b35c227255bcc21531bb34fbe5819f97faa5511
