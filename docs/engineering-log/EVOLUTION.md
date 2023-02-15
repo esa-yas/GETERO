@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5604 / 37897
+Progress: 5605 / 37897
 
-- `2023-02-14T16:42:22Z` — **Riley Brooks**: Document architecture decision for monorepo
 - `2023-02-14T16:56:39Z` — **Jonah Blake**: Add ADR for JWT session strategy with better error codes
 - `2023-02-14T16:58:53Z` — **Sofia Park**: Optimize organization membership lookup with better error codes
 - `2023-02-14T17:13:51Z` — **Sofia Park**: feat: Add login page and auth form validation
@@ -44,3 +43,4 @@ Progress: 5604 / 37897
 - `2023-02-15T17:07:53Z` — **Noah Okonkwo**: fix: Fix prisma client singleton hot-reload leak in API gateway
 - `2023-02-15T17:25:02Z` — **Hannah Lind**: Document multi-tenancy isolation rules with better error codes
 - `2023-02-15T17:25:18Z` — **Noah Okonkwo**: chore: Sync .env.example with new auth vars
+- `2023-02-15T18:05:53Z` — **Leo Petrov**: security: Harden password policy validation behind feature flag
