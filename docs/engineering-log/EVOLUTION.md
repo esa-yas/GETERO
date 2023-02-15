@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5592 / 37897
+Progress: 5593 / 37897
 
-- `2023-02-14T10:42:27Z` — **Kai Nakamura**: Fix CORS credentials for local web origin with better error codes
 - `2023-02-14T11:36:36Z` — **Priya Nair**: Add unit tests for password hashing helpers across packages
 - `2023-02-14T11:55:58Z` — **Grace Osei**: Add OpenAPI swagger plugin registration in API gateway
 - `2023-02-14T13:25:11Z` — **Kai Nakamura**: Add prettier and editorconfig defaults behind feature flag
@@ -44,3 +43,4 @@ Progress: 5592 / 37897
 - `2023-02-15T11:44:41Z` — **Kai Nakamura**: feat: Add audit log table and write helper in API gateway
 - `2023-02-15T12:03:29Z` — **Hannah Lind**: perf: Cache permission sets in request context (#6591)
 - `2023-02-15T12:18:34Z` — **Priya Nair**: Optimize organization membership lookup for multi-tenant path
+- `2023-02-15T12:32:05Z` — **Diego Alvarez**: Fix session refresh race on concurrent tabs

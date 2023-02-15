@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5592
-- when: 2023-02-15T12:18:34Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 5593
+- when: 2023-02-15T12:32:05Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: perf
-- message: Optimize organization membership lookup for multi-tenant path
-- checksum: 14d80814bdc161e73d32e201a461d1b2ae90f9ffc9f806a3d34e99b9c3dfcf57
+- kind: fix
+- message: Fix session refresh race on concurrent tabs
+- checksum: 290fdc9b18f330aed6e6ebc9fbb73b58c0c7090ac7b7ab05dc41102cbac8d048
