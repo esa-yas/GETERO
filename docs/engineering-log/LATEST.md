@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5613
-- when: 2023-02-15T22:11:30Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 5614
+- when: 2023-02-15T22:28:12Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: feat
-- message: Add team membership association table across packages
-- checksum: feb98ea178cddb7b1e5318fceae06bf0df7cbceebb507888ee474e3a6dabfcea
+- kind: fix
+- message: Fix CORS credentials for local web origin (#6614)
+- checksum: 9b28f160ece86ca26f4a60ec4510000f7706f53da4375494b94ea28ed1b2ecc3

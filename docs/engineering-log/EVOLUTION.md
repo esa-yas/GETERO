@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5613 / 37897
+Progress: 5614 / 37897
 
-- `2023-02-14T19:57:56Z` — **Noah Okonkwo**: test: Add organization isolation query tests
 - `2023-02-14T20:09:13Z` — **Noah Okonkwo**: Add login page and auth form validation after incident review
 - `2023-02-14T20:10:33Z` — **Hannah Lind**: Add role and permission seed data across packages
 - `2023-02-14T20:32:18Z` — **Riley Brooks**: fix: Fix prisma client singleton hot-reload leak
@@ -44,3 +43,4 @@ Progress: 5613 / 37897
 - `2023-02-15T20:37:52Z` — **Jonah Blake**: feat: Add refresh token rotation scaffold in API gateway
 - `2023-02-15T20:42:24Z` — **Leo Petrov**: refactor: Refactor error response envelope format (#6612)
 - `2023-02-15T22:11:30Z` — **Leo Petrov**: Add team membership association table across packages
+- `2023-02-15T22:28:12Z` — **Marcus Webb**: Fix CORS credentials for local web origin (#6614)
