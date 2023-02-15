@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5612
-- when: 2023-02-15T20:42:24Z
+- commit_index: 5613
+- when: 2023-02-15T22:11:30Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor error response envelope format (#6612)
-- checksum: 3271c7837d28b3f4e90732e7b0763d5b53e0346e2ca275d6f188e16c4ffbd96f
+- kind: feat
+- message: Add team membership association table across packages
+- checksum: feb98ea178cddb7b1e5318fceae06bf0df7cbceebb507888ee474e3a6dabfcea
