@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5595
-- when: 2023-02-15T13:05:27Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 5596
+- when: 2023-02-15T13:37:50Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Upgrade TypeScript toolchain across packages
-- checksum: 2a7de6d5f639bd38290e86a959424e458ccde4f23c2917a4302caee05a41e95e
+- kind: test
+- message: Add organization isolation query tests
+- checksum: 466338620cc0d632c38f7d4b9be3ab5ad299ed163512e8d26d59592ab32f63e4
