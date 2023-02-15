@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5600
-- when: 2023-02-15T16:13:37Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 5601
+- when: 2023-02-15T16:29:27Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Document multi-tenancy isolation rules in API gateway
-- checksum: de64168e61cc439af4ff37bb325e0c307eaf298ab4e2059cbd2bf0d03b53f4ed
+- kind: security
+- message: security: Enforce helmet security headers on API behind feature flag
+- checksum: 165f018615dfb341c0f71870f538bbf8f19bb9e206537084584c13985394af3a
