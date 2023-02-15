@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5601 / 37897
+Progress: 5602 / 37897
 
-- `2023-02-14T16:17:09Z` — **Amira Hassan**: test: Add RBAC deny-path coverage for multi-tenant path
 - `2023-02-14T16:31:32Z` — **Grace Osei**: Refactor auth service into modular handlers
 - `2023-02-14T16:40:30Z` — **Jonah Blake**: Add composite index on users.email after incident review
 - `2023-02-14T16:42:22Z` — **Riley Brooks**: Document architecture decision for monorepo
@@ -44,3 +43,4 @@ Progress: 5601 / 37897
 - `2023-02-15T15:48:02Z` — **Kai Nakamura**: Add structured logging with request ids after incident review
 - `2023-02-15T16:13:37Z` — **Ava Chen**: docs: Document multi-tenancy isolation rules in API gateway
 - `2023-02-15T16:29:27Z` — **Marcus Webb**: security: Enforce helmet security headers on API behind feature flag
+- `2023-02-15T17:07:53Z` — **Noah Okonkwo**: fix: Fix prisma client singleton hot-reload leak in API gateway

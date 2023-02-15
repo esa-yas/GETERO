@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5601
-- when: 2023-02-15T16:29:27Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 5602
+- when: 2023-02-15T17:07:53Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: security
-- message: security: Enforce helmet security headers on API behind feature flag
-- checksum: 165f018615dfb341c0f71870f538bbf8f19bb9e206537084584c13985394af3a
+- kind: fix
+- message: fix: Fix prisma client singleton hot-reload leak in API gateway
+- checksum: eab2f71a1aa703cf44461276a401fc4f0c390dac92041a0fed679dd282a87f02
