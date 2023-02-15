@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5599
-- when: 2023-02-15T15:48:02Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 5600
+- when: 2023-02-15T16:13:37Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: feat
-- message: Add structured logging with request ids after incident review
-- checksum: 64a7895e6aa1c7bb6a579bca8704e76da3ffef6b97c30a5a832b8207ceada81c
+- kind: docs
+- message: docs: Document multi-tenancy isolation rules in API gateway
+- checksum: de64168e61cc439af4ff37bb325e0c307eaf298ab4e2059cbd2bf0d03b53f4ed
