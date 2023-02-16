@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5621 / 37897
+Progress: 5622 / 37897
 
-- `2023-02-14T22:41:16Z` — **Kai Nakamura**: feat: Add role and permission seed data behind feature flag
 - `2023-02-14T23:49:38Z` — **Elena Rossi**: security: Harden password policy validation across packages
 - `2023-02-15T03:09:37Z` — **Amira Hassan**: feat: Add structured logging with request ids across packages
 - `2023-02-15T08:22:24Z` — **Leo Petrov**: Upgrade TypeScript toolchain for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 5621 / 37897
 - `2023-02-16T06:44:36Z` — **Noah Okonkwo**: Rotate default JWT secrets in examples only behind feature flag
 - `2023-02-16T07:42:48Z` — **Sofia Park**: Add health check endpoints for API
 - `2023-02-16T07:45:08Z` — **Priya Nair**: perf: Add composite index on users.email
+- `2023-02-16T08:35:48Z` — **Priya Nair**: Fix CORS credentials for local web origin
