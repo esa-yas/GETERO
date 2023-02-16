@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5634
-- when: 2023-02-16T13:33:33Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 5635
+- when: 2023-02-16T13:46:59Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix unique email constraint across tenants with better error codes
-- checksum: e9c7278f2a540344159da4aa287176cfe17fc341278e80b46c2b53d80eee4237
+- kind: feat
+- message: feat: Add organization create/list API
+- checksum: 96956be5679acb2afd9c41d851483d45fe493207c1a1725a7052f2be750497ab
