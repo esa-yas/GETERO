@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5636
-- when: 2023-02-16T14:23:06Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 5637
+- when: 2023-02-16T14:40:56Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add environment config validation with zod
-- checksum: fd6ac7b6a51ddacdb95fde018850235e32f82258f40244ccef71346b0dada0cc
+- kind: fix
+- message: Fix password hash comparison timing leak path (#6637)
+- checksum: 223edefaf89cb70fcf91a73034f8114762ad6ef8f9e7210332c232c03d3157bf
