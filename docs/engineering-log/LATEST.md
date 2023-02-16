@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5629
-- when: 2023-02-16T11:16:56Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 5630
+- when: 2023-02-16T11:35:20Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
 - kind: fix
-- message: Fix organizationId null on first login in API gateway
-- checksum: 5a6687f8b98dd5074c295e6780a87b3b1215b5c86822b69e0a11b4f4898e5f90
+- message: fix: Fix session refresh race on concurrent tabs for multi-tenant path
+- checksum: 90c06f977effe327440f22fcf5a34489fbb1774f5871be1ecc86589c59e0d44c
