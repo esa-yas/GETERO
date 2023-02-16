@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5627
-- when: 2023-02-16T09:13:58Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 5628
+- when: 2023-02-16T09:56:14Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
 - kind: fix
-- message: fix: Fix missing index on audit_logs.created_at after incident review
-- checksum: b52cb6b929d47a64d703d625dcb98a9f523cdcb77eeededff28188aacf581021
+- message: fix: Fix CORS credentials for local web origin
+- checksum: 91f7b21c372129413566866ec91bc93e5bf0c025cd6b7a42611cba2b7891ebb7
