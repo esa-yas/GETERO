@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5626 / 37897
+Progress: 5627 / 37897
 
-- `2023-02-15T10:20:17Z` — **Sofia Park**: Sanitize error messages in production mode with better error codes
 - `2023-02-15T10:30:10Z` — **Elena Rossi**: refactor: Extract pagination utility for list endpoints
 - `2023-02-15T11:07:28Z` — **Grace Osei**: Add auth login happy-path test
 - `2023-02-15T11:44:41Z` — **Kai Nakamura**: feat: Add audit log table and write helper in API gateway
@@ -44,3 +43,4 @@ Progress: 5626 / 37897
 - `2023-02-16T08:47:47Z` — **Theo Martin**: fix: Fix CORS credentials for local web origin (#6624)
 - `2023-02-16T08:54:48Z` — **Kai Nakamura**: fix: Fix department soft-delete filtering behind feature flag
 - `2023-02-16T08:57:25Z` — **Riley Brooks**: Fix prisma client singleton hot-reload leak in API gateway
+- `2023-02-16T09:13:58Z` — **Elena Rossi**: fix: Fix missing index on audit_logs.created_at after incident review
