@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5615
-- when: 2023-02-16T00:27:50Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 5616
+- when: 2023-02-16T00:33:15Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: security
-- message: Enforce helmet security headers on API
-- checksum: a046429551dd2cac493ad70137eba9d15832dffaf66963c9a52aaebae5dd5611
+- kind: feat
+- message: feat: Add OpenAPI swagger plugin registration after incident review
+- checksum: 0a0a25cf9ae097a70dc5e18c9ba48e28a5963684dcedfdb6020741b81665338d
