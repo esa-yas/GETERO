@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5628
-- when: 2023-02-16T09:56:14Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 5629
+- when: 2023-02-16T11:16:56Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
 - kind: fix
-- message: fix: Fix CORS credentials for local web origin
-- checksum: 91f7b21c372129413566866ec91bc93e5bf0c025cd6b7a42611cba2b7891ebb7
+- message: Fix organizationId null on first login in API gateway
+- checksum: 5a6687f8b98dd5074c295e6780a87b3b1215b5c86822b69e0a11b4f4898e5f90
