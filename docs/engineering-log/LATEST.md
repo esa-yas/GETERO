@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5633
-- when: 2023-02-16T13:04:16Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 5634
+- when: 2023-02-16T13:33:33Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: chore
-- message: Add prettier and editorconfig defaults (#6633)
-- checksum: 60381f8efb0df83b500c9698de372b0bfa2361918764b0b82f41f2e0b83d3e7c
+- kind: fix
+- message: Fix unique email constraint across tenants with better error codes
+- checksum: e9c7278f2a540344159da4aa287176cfe17fc341278e80b46c2b53d80eee4237

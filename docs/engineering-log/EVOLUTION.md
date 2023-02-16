@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5633 / 37897
+Progress: 5634 / 37897
 
-- `2023-02-15T12:58:08Z` — **Diego Alvarez**: Refactor tenant middleware shared helper for multi-tenant path
 - `2023-02-15T13:05:27Z` — **Hannah Lind**: chore: Upgrade TypeScript toolchain across packages
 - `2023-02-15T13:37:50Z` — **Jonah Blake**: Add organization isolation query tests
 - `2023-02-15T13:51:50Z` — **Sofia Park**: Add integration test for health endpoints in API gateway
@@ -44,3 +43,4 @@ Progress: 5633 / 37897
 - `2023-02-16T12:03:52Z` — **Elena Rossi**: test: Add integration test for health endpoints behind feature flag
 - `2023-02-16T12:10:11Z` — **Elena Rossi**: Add organization isolation query tests
 - `2023-02-16T13:04:16Z` — **Elena Rossi**: Add prettier and editorconfig defaults (#6633)
+- `2023-02-16T13:33:33Z` — **Kai Nakamura**: Fix unique email constraint across tenants with better error codes
