@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5644
-- when: 2023-02-16T15:44:21Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 5645
+- when: 2023-02-16T15:56:22Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: perf
-- message: Add composite index on users.email after incident review
-- checksum: ca237f2c931b59f674f843cf0dcd299f2052b494ac338d717de3ec45088727b1
+- kind: feat
+- message: feat: Add RBAC middleware for protected routes with better error codes
+- checksum: e1656bcf4454bbfed82685e76f4122d2e043a2adab52e751e1a2b44aaabcfcda
