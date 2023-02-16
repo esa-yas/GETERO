@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5624 / 37897
+Progress: 5625 / 37897
 
-- `2023-02-15T08:22:24Z` — **Leo Petrov**: Upgrade TypeScript toolchain for multi-tenant path
 - `2023-02-15T08:50:37Z` — **Amira Hassan**: feat: Add user authentication registration endpoint for multi-tenant path
 - `2023-02-15T10:20:17Z` — **Sofia Park**: Sanitize error messages in production mode with better error codes
 - `2023-02-15T10:30:10Z` — **Elena Rossi**: refactor: Extract pagination utility for list endpoints
@@ -44,3 +43,4 @@ Progress: 5624 / 37897
 - `2023-02-16T08:35:48Z` — **Priya Nair**: Fix CORS credentials for local web origin
 - `2023-02-16T08:41:34Z` — **Diego Alvarez**: feat: Add Next.js app shell and routing
 - `2023-02-16T08:47:47Z` — **Theo Martin**: fix: Fix CORS credentials for local web origin (#6624)
+- `2023-02-16T08:54:48Z` — **Kai Nakamura**: fix: Fix department soft-delete filtering behind feature flag
