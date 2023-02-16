@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5640
-- when: 2023-02-16T15:13:45Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 5641
+- when: 2023-02-16T15:17:00Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: feat
-- message: Add OpenAPI swagger plugin registration after incident review
-- checksum: 17bb233dd97b841c9d70a4a0415961424459379c810df73062df3d4a5ca7ea3a
+- kind: fix
+- message: fix: Fix JWT expiry skew between api nodes (#6641)
+- checksum: a7f818b9eb9652197d902a3629c7563be014508895dbcbc42df5fe11b47ce36a
