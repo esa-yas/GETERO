@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5676
-- when: 2023-02-17T17:58:40Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 5677
+- when: 2023-02-17T18:18:19Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: chore
-- message: Add prettier and editorconfig defaults after incident review
-- checksum: d2add89145d7792c8d56af2df2f7eebf2518705044b725ec75fe07796f8bc037
+- kind: fix
+- message: fix: Fix JWT expiry skew between api nodes (#6677)
+- checksum: 3a2e7716a390a752c6ea147c1869658ee80ed165f035ae168ca2832ca8cbacc1
