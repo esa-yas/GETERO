@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5657
-- when: 2023-02-17T07:07:13Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 5658
+- when: 2023-02-17T07:37:07Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Update contributing guidelines for API modules
-- checksum: 701efa0956e0d5856ea4ea197cbbb983702b55d05515c0b466c671269a49d0b0
+- kind: perf
+- message: perf: Add composite index on users.email
+- checksum: 4a0efa17af37eaba7e710770afe7ccdc74f3d58292a569eb924bf1155247b78e
