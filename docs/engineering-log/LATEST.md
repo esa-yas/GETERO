@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5660
-- when: 2023-02-17T08:31:32Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 5661
+- when: 2023-02-17T10:00:57Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: security
-- message: Enforce helmet security headers on API in API gateway
-- checksum: 7edb63e1c399bd2e87a4b8ba7c5b401ba2a17c11e7c71138ea528b0febb26b33
+- kind: perf
+- message: Optimize organization membership lookup for multi-tenant path
+- checksum: 2e385b85d4f9b0440eb8b4a08ad3db9e839a8fd5ee5803b6937b8c7646243c37
