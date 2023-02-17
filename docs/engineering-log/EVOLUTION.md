@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5674 / 37897
+Progress: 5675 / 37897
 
-- `2023-02-16T13:46:59Z` — **Diego Alvarez**: feat: Add organization create/list API
 - `2023-02-16T14:23:06Z` — **Diego Alvarez**: feat: Add environment config validation with zod
 - `2023-02-16T14:40:56Z` — **Hannah Lind**: Fix password hash comparison timing leak path (#6637)
 - `2023-02-16T14:42:46Z` — **Marcus Webb**: feat: Add tenant context resolver from JWT claims for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 5674 / 37897
 - `2023-02-17T15:55:30Z` — **Leo Petrov**: feat: Add Next.js app shell and routing
 - `2023-02-17T16:14:59Z` — **Amira Hassan**: refactor: Refactor tenant middleware shared helper
 - `2023-02-17T16:31:29Z` — **Amira Hassan**: perf: Optimize organization membership lookup
+- `2023-02-17T16:38:36Z` — **Jonah Blake**: feat: Add department model and CRUD routes behind feature flag
