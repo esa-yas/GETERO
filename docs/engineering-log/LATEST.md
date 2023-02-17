@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5671
-- when: 2023-02-17T15:45:24Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 5672
+- when: 2023-02-17T15:55:30Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
 - kind: feat
-- message: Add monorepo workspace bootstrap in API gateway
-- checksum: b23eaacc55e8284c84c38bdcb8826fd91b59ba133be88dfe3e86db0978b2c7db
+- message: feat: Add Next.js app shell and routing
+- checksum: 470d3f1143a00016af4f793c3865a7f51f8efa2de4e6a7362c11377174f2c92d
