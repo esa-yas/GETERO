@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5677
-- when: 2023-02-17T18:18:19Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 5678
+- when: 2023-02-17T19:45:34Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix JWT expiry skew between api nodes (#6677)
-- checksum: 3a2e7716a390a752c6ea147c1869658ee80ed165f035ae168ca2832ca8cbacc1
+- kind: chore
+- message: chore: Adjust CI cache keys for node modules with better error codes
+- checksum: d1fc0deb07b741d0a08da60ad7519e039bfd28c37a95fc69f4bad8b12ab1c5e9
