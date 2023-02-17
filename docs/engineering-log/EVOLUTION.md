@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5667 / 37897
+Progress: 5668 / 37897
 
-- `2023-02-16T09:56:14Z` — **Ava Chen**: fix: Fix CORS credentials for local web origin
 - `2023-02-16T11:16:56Z` — **Theo Martin**: Fix organizationId null on first login in API gateway
 - `2023-02-16T11:35:20Z` — **Riley Brooks**: fix: Fix session refresh race on concurrent tabs for multi-tenant path
 - `2023-02-16T12:03:52Z` — **Elena Rossi**: test: Add integration test for health endpoints behind feature flag
@@ -44,3 +43,4 @@ Progress: 5667 / 37897
 - `2023-02-17T12:00:16Z` — **Riley Brooks**: Fix password hash comparison timing leak path
 - `2023-02-17T13:11:37Z` — **Riley Brooks**: refactor: Restructure packages shared types layout
 - `2023-02-17T13:13:59Z` — **Hannah Lind**: Fix session refresh race on concurrent tabs for multi-tenant path
+- `2023-02-17T14:41:31Z` — **Kai Nakamura**: docs: Document architecture decision for monorepo with better error codes
