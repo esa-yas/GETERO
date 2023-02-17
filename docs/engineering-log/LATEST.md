@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5672
-- when: 2023-02-17T15:55:30Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 5673
+- when: 2023-02-17T16:14:59Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add Next.js app shell and routing
-- checksum: 470d3f1143a00016af4f793c3865a7f51f8efa2de4e6a7362c11377174f2c92d
+- kind: refactor
+- message: refactor: Refactor tenant middleware shared helper
+- checksum: 448714e537f4e0ce5b5430a5458c47658df4f45760e8615d2fa3463891da7291
