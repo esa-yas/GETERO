@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5680
-- when: 2023-02-17T22:55:35Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 5681
+- when: 2023-02-17T23:32:57Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
 - kind: fix
-- message: Fix invite token expiry timezone bug
-- checksum: e0158402d5ed95a79e6e31ca2c6d9796842912f74a2c05eb4a26d7de71a3173e
+- message: fix: Fix invite token expiry timezone bug (#6681)
+- checksum: c9693b4f11fe716973b9aaf44839b2973f2504f5486666a9da1ecc99bccb6a35
