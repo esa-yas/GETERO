@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5664
-- when: 2023-02-17T11:29:36Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 5665
+- when: 2023-02-17T12:00:16Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Reduce N+1 on team member listing
-- checksum: 1e742b83993169daa75eca678145feebb5c8862024352641133cff036cea088f
+- kind: fix
+- message: Fix password hash comparison timing leak path
+- checksum: 96cd14c13e099f2d707d2877e24599e553c194b1b8d818ce364706193e91387f
