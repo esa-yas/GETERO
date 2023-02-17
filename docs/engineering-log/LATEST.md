@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5662
-- when: 2023-02-17T10:14:58Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 5663
+- when: 2023-02-17T10:31:58Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: perf
-- message: Cache permission sets in request context
-- checksum: 3e7e57511f2f817482baf5e8f9164126ac2f9c5791fa1f26fbaa9e7933f84438
+- kind: fix
+- message: fix: Fix CORS credentials for local web origin after incident review
+- checksum: ca2b59989db2d95e1db4d62d0871b1b7ef6c853b5ee31385fbe70c2c39c3638d
