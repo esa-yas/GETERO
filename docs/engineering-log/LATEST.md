@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5661
-- when: 2023-02-17T10:00:57Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 5662
+- when: 2023-02-17T10:14:58Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
 - kind: perf
-- message: Optimize organization membership lookup for multi-tenant path
-- checksum: 2e385b85d4f9b0440eb8b4a08ad3db9e839a8fd5ee5803b6937b8c7646243c37
+- message: Cache permission sets in request context
+- checksum: 3e7e57511f2f817482baf5e8f9164126ac2f9c5791fa1f26fbaa9e7933f84438
