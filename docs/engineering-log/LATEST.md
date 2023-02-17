@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5668
-- when: 2023-02-17T14:41:31Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 5669
+- when: 2023-02-17T14:43:31Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Document architecture decision for monorepo with better error codes
-- checksum: 5c4b6919c34d24dcaf61b1534ab27f076d2cffc966194a7feab7f7dfcac1fd05
+- kind: feat
+- message: feat: Add Next.js app shell and routing after incident review
+- checksum: 8763fe84f650864af8dcf749a9fcfcec2774d79b948928e6ff937a977c1b422f
