@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5675
-- when: 2023-02-17T16:38:36Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 5676
+- when: 2023-02-17T17:58:40Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add department model and CRUD routes behind feature flag
-- checksum: e1283133743059cb09a8ea4ced1e8b8cb0d04a2470efc6db7eb80d7a2e7a2f94
+- kind: chore
+- message: Add prettier and editorconfig defaults after incident review
+- checksum: d2add89145d7792c8d56af2df2f7eebf2518705044b725ec75fe07796f8bc037
