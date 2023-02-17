@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5673 / 37897
+Progress: 5674 / 37897
 
-- `2023-02-16T13:33:33Z` — **Kai Nakamura**: Fix unique email constraint across tenants with better error codes
 - `2023-02-16T13:46:59Z` — **Diego Alvarez**: feat: Add organization create/list API
 - `2023-02-16T14:23:06Z` — **Diego Alvarez**: feat: Add environment config validation with zod
 - `2023-02-16T14:40:56Z` — **Hannah Lind**: Fix password hash comparison timing leak path (#6637)
@@ -44,3 +43,4 @@ Progress: 5673 / 37897
 - `2023-02-17T15:45:24Z` — **Amira Hassan**: Add monorepo workspace bootstrap in API gateway
 - `2023-02-17T15:55:30Z` — **Leo Petrov**: feat: Add Next.js app shell and routing
 - `2023-02-17T16:14:59Z` — **Amira Hassan**: refactor: Refactor tenant middleware shared helper
+- `2023-02-17T16:31:29Z` — **Amira Hassan**: perf: Optimize organization membership lookup
