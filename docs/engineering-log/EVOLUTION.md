@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5679 / 37897
+Progress: 5680 / 37897
 
-- `2023-02-16T15:13:45Z` — **Leo Petrov**: Add OpenAPI swagger plugin registration after incident review
 - `2023-02-16T15:17:00Z` — **Kai Nakamura**: fix: Fix JWT expiry skew between api nodes (#6641)
 - `2023-02-16T15:23:30Z` — **Riley Brooks**: Enforce helmet security headers on API (#6642)
 - `2023-02-16T15:35:33Z` — **Riley Brooks**: feat: Add Next.js app shell and routing
@@ -44,3 +43,4 @@ Progress: 5679 / 37897
 - `2023-02-17T18:18:19Z` — **Kai Nakamura**: fix: Fix JWT expiry skew between api nodes (#6677)
 - `2023-02-17T19:45:34Z` — **Marcus Webb**: chore: Adjust CI cache keys for node modules with better error codes
 - `2023-02-17T20:01:10Z` — **Kai Nakamura**: Fix unique email constraint across tenants (#6679)
+- `2023-02-17T22:55:35Z` — **Ava Chen**: Fix invite token expiry timezone bug
