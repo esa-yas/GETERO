@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5678
-- when: 2023-02-17T19:45:34Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 5679
+- when: 2023-02-17T20:01:10Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Adjust CI cache keys for node modules with better error codes
-- checksum: d1fc0deb07b741d0a08da60ad7519e039bfd28c37a95fc69f4bad8b12ab1c5e9
+- kind: fix
+- message: Fix unique email constraint across tenants (#6679)
+- checksum: 218a96224581ddb6d5cd12a509e0ad51789174939269edd4b9b67b99fe227fc7
