@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5685
-- when: 2023-02-18T07:55:32Z
+- commit_index: 5686
+- when: 2023-02-18T08:32:18Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add Next.js app shell and routing
-- checksum: 71beb204ff3ff7d680832ac2b0340250464ef70a12918bbd47162d68bebc96b5
+- message: feat: Add JWT access token issuance in API gateway
+- checksum: 02eb22e3a695a7ded700fa3270f36ac5d5695036ae76cf1e7d390404ba0ef5f0
