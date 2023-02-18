@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5689
-- when: 2023-02-18T13:26:01Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 5690
+- when: 2023-02-18T13:40:56Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: feat
-- message: Add environment config validation with zod
-- checksum: 38fb29e15782b4d3e6ab3749fbd1903d376ebc6a82d55818077574ccf26b46a7
+- kind: test
+- message: test: Add integration test for health endpoints behind feature flag
+- checksum: 1c07caf41d592f0817d36538a8c4216c8f1bcb0924145475bb41933e971fba34
