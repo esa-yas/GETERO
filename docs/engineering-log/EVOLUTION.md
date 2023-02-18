@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5690 / 37897
+Progress: 5691 / 37897
 
-- `2023-02-16T19:11:04Z` — **Noah Okonkwo**: feat: Add activity tracking event emitter
 - `2023-02-16T19:27:04Z` — **Noah Okonkwo**: Add user authentication registration endpoint across packages
 - `2023-02-16T20:12:51Z` — **Leo Petrov**: security: Add rate limiting to auth endpoints after incident review
 - `2023-02-16T21:52:25Z` — **Noah Okonkwo**: Add rate limiting to auth endpoints for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 5690 / 37897
 - `2023-02-18T10:46:53Z` — **Diego Alvarez**: Add login page and auth form validation
 - `2023-02-18T13:26:01Z` — **Grace Osei**: Add environment config validation with zod
 - `2023-02-18T13:40:56Z` — **Noah Okonkwo**: test: Add integration test for health endpoints behind feature flag
+- `2023-02-18T13:49:54Z` — **Hannah Lind**: fix: Fix CORS credentials for local web origin behind feature flag

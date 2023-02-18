@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5690
-- when: 2023-02-18T13:40:56Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 5691
+- when: 2023-02-18T13:49:54Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add integration test for health endpoints behind feature flag
-- checksum: 1c07caf41d592f0817d36538a8c4216c8f1bcb0924145475bb41933e971fba34
+- kind: fix
+- message: fix: Fix CORS credentials for local web origin behind feature flag
+- checksum: a6662e68856e4dda7ea36efbb47f0953f6816c591a251bd42851ce4a18d41d0e
