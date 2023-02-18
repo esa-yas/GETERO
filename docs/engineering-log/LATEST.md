@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5683
-- when: 2023-02-18T06:17:48Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 5684
+- when: 2023-02-18T07:45:11Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add login page and auth form validation in API gateway
-- checksum: 799bdedcd049ab75ed24b2b6085ef30ede68190d552b5f2fe155f4d8293f08a5
+- kind: fix
+- message: fix: Fix department soft-delete filtering with better error codes
+- checksum: 46cdfe2db441fa3aad0d700564c4c89c6430b308e4fcdb6d42de3d28d85b0bb1
