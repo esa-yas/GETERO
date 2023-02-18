@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5692 / 37897
+Progress: 5693 / 37897
 
-- `2023-02-16T20:12:51Z` — **Leo Petrov**: security: Add rate limiting to auth endpoints after incident review
 - `2023-02-16T21:52:25Z` — **Noah Okonkwo**: Add rate limiting to auth endpoints for multi-tenant path
 - `2023-02-17T04:12:38Z` — **Leo Petrov**: security: Harden password policy validation after incident review
 - `2023-02-17T07:02:19Z` — **Kai Nakamura**: Add organization create/list API for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 5692 / 37897
 - `2023-02-18T13:40:56Z` — **Noah Okonkwo**: test: Add integration test for health endpoints behind feature flag
 - `2023-02-18T13:49:54Z` — **Hannah Lind**: fix: Fix CORS credentials for local web origin behind feature flag
 - `2023-02-18T13:59:50Z` — **Grace Osei**: feat: Add health check endpoints for API across packages
+- `2023-02-18T15:36:57Z` — **Marcus Webb**: test: Add auth login happy-path test in API gateway
