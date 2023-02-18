@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5691
-- when: 2023-02-18T13:49:54Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 5692
+- when: 2023-02-18T13:59:50Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix CORS credentials for local web origin behind feature flag
-- checksum: a6662e68856e4dda7ea36efbb47f0953f6816c591a251bd42851ce4a18d41d0e
+- kind: feat
+- message: feat: Add health check endpoints for API across packages
+- checksum: 66e4e1ee9089d2697df8c7d6e545b8b0c99791d17143aa55fd4809fb511c56f5
