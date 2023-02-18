@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5684 / 37897
+Progress: 5685 / 37897
 
-- `2023-02-16T15:56:22Z` — **Grace Osei**: feat: Add RBAC middleware for protected routes with better error codes
 - `2023-02-16T16:01:11Z` — **Noah Okonkwo**: Add activity tracking event emitter (#6646)
 - `2023-02-16T16:37:19Z` — **Elena Rossi**: Refactor auth service into modular handlers
 - `2023-02-16T17:11:32Z` — **Grace Osei**: Add unit tests for password hashing helpers
@@ -44,3 +43,4 @@ Progress: 5684 / 37897
 - `2023-02-17T23:43:56Z` — **Jonah Blake**: fix: Fix missing index on audit_logs.created_at across packages
 - `2023-02-18T06:17:48Z` — **Jonah Blake**: feat: Add login page and auth form validation in API gateway
 - `2023-02-18T07:45:11Z` — **Elena Rossi**: fix: Fix department soft-delete filtering with better error codes
+- `2023-02-18T07:55:32Z` — **Sofia Park**: feat: Add Next.js app shell and routing
