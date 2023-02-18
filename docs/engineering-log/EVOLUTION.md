@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5686 / 37897
+Progress: 5687 / 37897
 
-- `2023-02-16T16:37:19Z` — **Elena Rossi**: Refactor auth service into modular handlers
 - `2023-02-16T17:11:32Z` — **Grace Osei**: Add unit tests for password hashing helpers
 - `2023-02-16T17:17:33Z` — **Theo Martin**: Fix missing index on audit_logs.created_at (#6649)
 - `2023-02-16T18:00:47Z` — **Ava Chen**: Fix session refresh race on concurrent tabs for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 5686 / 37897
 - `2023-02-18T07:45:11Z` — **Elena Rossi**: fix: Fix department soft-delete filtering with better error codes
 - `2023-02-18T07:55:32Z` — **Sofia Park**: feat: Add Next.js app shell and routing
 - `2023-02-18T08:32:18Z` — **Sofia Park**: feat: Add JWT access token issuance in API gateway
+- `2023-02-18T08:44:20Z` — **Leo Petrov**: Add role and permission seed data for multi-tenant path
