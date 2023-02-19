@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5711
-- when: 2023-02-19T20:08:01Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 5712
+- when: 2023-02-19T20:12:09Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: test
-- message: Add organization isolation query tests
-- checksum: e01a0c5df49b875cefa410913c5f61244b08af3391d2500eb350252fe16d260a
+- kind: docs
+- message: docs: Add ADR for JWT session strategy after incident review
+- checksum: e88ecce8e6937770ff460b962977e6bc9588f0aba048be3c3d91cb59601f8be7
