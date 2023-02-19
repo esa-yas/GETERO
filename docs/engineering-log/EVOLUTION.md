@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5697 / 37897
+Progress: 5698 / 37897
 
-- `2023-02-17T07:37:07Z` — **Sofia Park**: perf: Add composite index on users.email
 - `2023-02-17T08:04:10Z` — **Elena Rossi**: chore: Add prettier and editorconfig defaults with better error codes
 - `2023-02-17T08:31:32Z` — **Elena Rossi**: Enforce helmet security headers on API in API gateway
 - `2023-02-17T10:00:57Z` — **Jonah Blake**: Optimize organization membership lookup for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 5697 / 37897
 - `2023-02-18T18:38:39Z` — **Hannah Lind**: fix: Fix missing index on audit_logs.created_at
 - `2023-02-18T19:22:30Z` — **Ava Chen**: Pin pnpm workspace package versions for multi-tenant path
 - `2023-02-18T23:29:43Z` — **Hannah Lind**: fix: Fix password hash comparison timing leak path behind feature flag
+- `2023-02-19T01:14:26Z` — **Riley Brooks**: fix: Fix prisma client singleton hot-reload leak across packages
