@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5710
-- when: 2023-02-19T18:45:50Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 5711
+- when: 2023-02-19T20:08:01Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Cache permission sets in request context
-- checksum: 2485d6af08e7005a055b0ffdf4b45e53c6c64fa3ff47a9991c0dd04afab8e6ab
+- kind: test
+- message: Add organization isolation query tests
+- checksum: e01a0c5df49b875cefa410913c5f61244b08af3391d2500eb350252fe16d260a
