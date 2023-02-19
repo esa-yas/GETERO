@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5709
-- when: 2023-02-19T18:00:55Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 5710
+- when: 2023-02-19T18:45:50Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add audit log table and write helper with better error codes
-- checksum: c782051bb2730c8913d0ec30a256f41f2c62bed7a188a58b8c3dbbb3474ec116
+- kind: perf
+- message: perf: Cache permission sets in request context
+- checksum: 2485d6af08e7005a055b0ffdf4b45e53c6c64fa3ff47a9991c0dd04afab8e6ab
