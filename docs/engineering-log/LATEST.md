@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5701
-- when: 2023-02-19T07:07:05Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 5702
+- when: 2023-02-19T08:43:12Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: feat
-- message: Add health check endpoints for API for multi-tenant path
-- checksum: b49c468eaab21a93b03b3d9270bf127619322db3f87929d8930d00f912aeffac
+- kind: perf
+- message: perf: Reduce N+1 on team member listing
+- checksum: d2a764510f2adf8efb8ed4e2e7f9e777b0eec700593d719728d9f040dbe2eef7
