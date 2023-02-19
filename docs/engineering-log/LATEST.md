@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5708
-- when: 2023-02-19T15:46:28Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 5709
+- when: 2023-02-19T18:00:55Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix organizationId null on first login after incident review
-- checksum: c4c9803cc928a7620a33c57926c962080a90c30d25c1c783dec5b831dfd9bbb7
+- kind: feat
+- message: feat: Add audit log table and write helper with better error codes
+- checksum: c782051bb2730c8913d0ec30a256f41f2c62bed7a188a58b8c3dbbb3474ec116
