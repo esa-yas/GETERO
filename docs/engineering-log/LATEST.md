@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5702
-- when: 2023-02-19T08:43:12Z
+- commit_index: 5703
+- when: 2023-02-19T10:46:32Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
 - kind: perf
-- message: perf: Reduce N+1 on team member listing
-- checksum: d2a764510f2adf8efb8ed4e2e7f9e777b0eec700593d719728d9f040dbe2eef7
+- message: Reduce N+1 on team member listing in API gateway
+- checksum: 47781e27b49b4c2022280160d0c431f2c55ceaecf029c7e351264f7ac3363730
