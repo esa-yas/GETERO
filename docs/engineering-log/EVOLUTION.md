@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5704 / 37897
+Progress: 5705 / 37897
 
-- `2023-02-17T12:00:16Z` — **Riley Brooks**: Fix password hash comparison timing leak path
 - `2023-02-17T13:11:37Z` — **Riley Brooks**: refactor: Restructure packages shared types layout
 - `2023-02-17T13:13:59Z` — **Hannah Lind**: Fix session refresh race on concurrent tabs for multi-tenant path
 - `2023-02-17T14:41:31Z` — **Kai Nakamura**: docs: Document architecture decision for monorepo with better error codes
@@ -44,3 +43,4 @@ Progress: 5704 / 37897
 - `2023-02-19T08:43:12Z` — **Leo Petrov**: perf: Reduce N+1 on team member listing
 - `2023-02-19T10:46:32Z` — **Leo Petrov**: Reduce N+1 on team member listing in API gateway
 - `2023-02-19T11:07:51Z` — **Leo Petrov**: fix: Fix JWT expiry skew between api nodes
+- `2023-02-19T11:22:33Z` — **Marcus Webb**: Refactor auth service into modular handlers after incident review
