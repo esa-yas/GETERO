@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5730
-- when: 2023-02-20T11:21:32Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 5731
+- when: 2023-02-20T11:41:36Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add initial Prisma schema for organizations
-- checksum: ed1f8250a58dc58b7af2dd1c8a0234d38af330511beda6cd02067cfea31be25d
+- message: Add JWT access token issuance behind feature flag
+- checksum: 7e2c87b8e5740e8d6e5a916fa5cb5d4f7fc8ff6311f1ea2d732979ebda3cde18

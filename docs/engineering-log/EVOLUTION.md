@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5730 / 37897
+Progress: 5731 / 37897
 
-- `2023-02-18T13:49:54Z` — **Hannah Lind**: fix: Fix CORS credentials for local web origin behind feature flag
 - `2023-02-18T13:59:50Z` — **Grace Osei**: feat: Add health check endpoints for API across packages
 - `2023-02-18T15:36:57Z` — **Marcus Webb**: test: Add auth login happy-path test in API gateway
 - `2023-02-18T16:22:02Z` — **Hannah Lind**: refactor: Refactor error response envelope format (#6694)
@@ -44,3 +43,4 @@ Progress: 5730 / 37897
 - `2023-02-20T10:28:35Z` — **Theo Martin**: perf: Reduce N+1 on team member listing for multi-tenant path
 - `2023-02-20T10:34:10Z` — **Theo Martin**: Reduce N+1 on team member listing
 - `2023-02-20T11:21:32Z` — **Leo Petrov**: feat: Add initial Prisma schema for organizations
+- `2023-02-20T11:41:36Z` — **Priya Nair**: Add JWT access token issuance behind feature flag
