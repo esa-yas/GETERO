@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5729
-- when: 2023-02-20T10:34:10Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 5730
+- when: 2023-02-20T11:21:32Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: perf
-- message: Reduce N+1 on team member listing
-- checksum: a0809fed776df86d107f1e5673f0135ec87d9c92edcc7422fc9733c1dc3efaed
+- kind: feat
+- message: feat: Add initial Prisma schema for organizations
+- checksum: ed1f8250a58dc58b7af2dd1c8a0234d38af330511beda6cd02067cfea31be25d
