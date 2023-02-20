@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5723
-- when: 2023-02-20T08:54:02Z
+- commit_index: 5724
+- when: 2023-02-20T09:19:00Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Upgrade TypeScript toolchain
-- checksum: 235d47d3c2ad40a863069dfd74cf8e46f78b01155d40089be77c2db6e73c21b2
+- kind: feat
+- message: Add monorepo workspace bootstrap across packages
+- checksum: e89192b631073e13b5ed92fb3acaadb996c5d4189b19b884e3befda840aa70e4
