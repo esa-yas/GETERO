@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5713
-- when: 2023-02-19T21:53:02Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 5714
+- when: 2023-02-20T00:04:18Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Adjust CI cache keys for node modules
-- checksum: 47ad284180a28eea37a02e0bb1aed22de31b29c44f36be826ed48c46e1093476
+- kind: feat
+- message: Add audit log table and write helper behind feature flag
+- checksum: bfe428c88eea916929fef273e93126a8d425024f14bcea1138c9737787151e6f
