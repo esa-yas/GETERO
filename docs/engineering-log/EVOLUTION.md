@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5718 / 37897
+Progress: 5719 / 37897
 
-- `2023-02-17T20:01:10Z` — **Kai Nakamura**: Fix unique email constraint across tenants (#6679)
 - `2023-02-17T22:55:35Z` — **Ava Chen**: Fix invite token expiry timezone bug
 - `2023-02-17T23:32:57Z` — **Jonah Blake**: fix: Fix invite token expiry timezone bug (#6681)
 - `2023-02-17T23:43:56Z` — **Jonah Blake**: fix: Fix missing index on audit_logs.created_at across packages
@@ -44,3 +43,4 @@ Progress: 5718 / 37897
 - `2023-02-20T01:49:13Z` — **Theo Martin**: Adjust CI cache keys for node modules in API gateway
 - `2023-02-20T02:46:13Z` — **Amira Hassan**: feat: Add audit log table and write helper (#6717)
 - `2023-02-20T02:47:36Z` — **Kai Nakamura**: perf: Reduce N+1 on team member listing in API gateway
+- `2023-02-20T05:00:57Z` — **Amira Hassan**: fix: Fix invite token expiry timezone bug
