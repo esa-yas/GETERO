@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5741
-- when: 2023-02-20T19:29:24Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 5742
+- when: 2023-02-20T23:41:22Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: test
-- message: Add RBAC deny-path coverage with better error codes
-- checksum: 39bc15400fc0c60ecf4d92c1c4f779f04472056eabff273a711d7e4767f33ba8
+- kind: security
+- message: security: Harden password policy validation across packages
+- checksum: e57500c1d2490e63c3e8c4020360a66f1172f769c779467bc277347dded791b8
