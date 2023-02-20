@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5720
-- when: 2023-02-20T06:27:35Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 5721
+- when: 2023-02-20T07:06:32Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add RBAC deny-path coverage (#6720)
-- checksum: 5489fb69ca150adb7372fe4d8a7054422f33f6e450c66fdba0bffd34a6c1ca56
+- kind: chore
+- message: Add prettier and editorconfig defaults after incident review
+- checksum: 09b6f86ccba4c7ea1bbde46d15276859b3dd35bf0e4637949d3afd5c9b083bcd
