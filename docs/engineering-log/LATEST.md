@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5738
-- when: 2023-02-20T18:11:08Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 5739
+- when: 2023-02-20T18:36:28Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: docs
-- message: Document architecture decision for monorepo
-- checksum: 5181bc8f68fb810286de59f79dbddf57140821756fe2e7971ceea6fa2d2163dd
+- kind: feat
+- message: feat: Add audit log table and write helper behind feature flag
+- checksum: 8722f9efc8f3dbcfd548b02c113944eaf6a514cf99f9fec86eb845ab05d984aa
