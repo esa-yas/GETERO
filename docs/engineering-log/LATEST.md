@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5735
-- when: 2023-02-20T14:18:03Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 5736
+- when: 2023-02-20T14:32:39Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix invite token expiry timezone bug
-- checksum: 7c6ed8756b6c52097de6a1f52c77397f4724d159ce7a8dba1436aabe2a58b4ce
+- kind: security
+- message: Sanitize error messages in production mode
+- checksum: 3aedc218795840adb1d6618b544d535d5d2d486f42c24028e59f06172fe1663b
