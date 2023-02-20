@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5721 / 37897
+Progress: 5722 / 37897
 
-- `2023-02-17T23:43:56Z` — **Jonah Blake**: fix: Fix missing index on audit_logs.created_at across packages
 - `2023-02-18T06:17:48Z` — **Jonah Blake**: feat: Add login page and auth form validation in API gateway
 - `2023-02-18T07:45:11Z` — **Elena Rossi**: fix: Fix department soft-delete filtering with better error codes
 - `2023-02-18T07:55:32Z` — **Sofia Park**: feat: Add Next.js app shell and routing
@@ -44,3 +43,4 @@ Progress: 5721 / 37897
 - `2023-02-20T05:00:57Z` — **Amira Hassan**: fix: Fix invite token expiry timezone bug
 - `2023-02-20T06:27:35Z` — **Marcus Webb**: test: Add RBAC deny-path coverage (#6720)
 - `2023-02-20T07:06:32Z` — **Hannah Lind**: Add prettier and editorconfig defaults after incident review
+- `2023-02-20T07:58:06Z` — **Hannah Lind**: Cache permission sets in request context
