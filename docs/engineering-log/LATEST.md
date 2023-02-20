@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5728
-- when: 2023-02-20T10:28:35Z
+- commit_index: 5729
+- when: 2023-02-20T10:34:10Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 0
 - kind: perf
-- message: perf: Reduce N+1 on team member listing for multi-tenant path
-- checksum: 4d69c19877f3503a7c7e4f91813748585d4065cdd89820f214a3ba0f75728739
+- message: Reduce N+1 on team member listing
+- checksum: a0809fed776df86d107f1e5673f0135ec87d9c92edcc7422fc9733c1dc3efaed
