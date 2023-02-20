@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5732 / 37897
+Progress: 5733 / 37897
 
-- `2023-02-18T15:36:57Z` — **Marcus Webb**: test: Add auth login happy-path test in API gateway
 - `2023-02-18T16:22:02Z` — **Hannah Lind**: refactor: Refactor error response envelope format (#6694)
 - `2023-02-18T18:38:39Z` — **Hannah Lind**: fix: Fix missing index on audit_logs.created_at
 - `2023-02-18T19:22:30Z` — **Ava Chen**: Pin pnpm workspace package versions for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 5732 / 37897
 - `2023-02-20T11:21:32Z` — **Leo Petrov**: feat: Add initial Prisma schema for organizations
 - `2023-02-20T11:41:36Z` — **Priya Nair**: Add JWT access token issuance behind feature flag
 - `2023-02-20T12:46:20Z` — **Theo Martin**: feat: Add team membership association table behind feature flag
+- `2023-02-20T13:40:38Z` — **Marcus Webb**: Fix missing index on audit_logs.created_at in API gateway
