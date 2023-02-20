@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5740
-- when: 2023-02-20T19:21:17Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 5741
+- when: 2023-02-20T19:29:24Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: perf
-- message: Optimize organization membership lookup
-- checksum: 12e8901f83a901be9f0013a6a2ef9147a16f2736c70bc41e1f29f0cdd90cafb8
+- kind: test
+- message: Add RBAC deny-path coverage with better error codes
+- checksum: 39bc15400fc0c60ecf4d92c1c4f779f04472056eabff273a711d7e4767f33ba8
