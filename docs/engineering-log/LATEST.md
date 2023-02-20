@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5725
-- when: 2023-02-20T09:34:29Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 5726
+- when: 2023-02-20T09:43:54Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: chore
-- message: Adjust CI cache keys for node modules with better error codes
-- checksum: 0579542e33b83935baee81e15a7de85f7b31444a2b41033ad5b38e9e4825dad9
+- kind: feat
+- message: Add login page and auth form validation (#6726)
+- checksum: f778a32ebaf8f3f649fa375e08053ab2cccecbed7522a7b81e01abef9350f94a
