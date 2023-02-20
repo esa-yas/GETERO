@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5727 / 37897
+Progress: 5728 / 37897
 
-- `2023-02-18T10:46:53Z` — **Diego Alvarez**: Add login page and auth form validation
 - `2023-02-18T13:26:01Z` — **Grace Osei**: Add environment config validation with zod
 - `2023-02-18T13:40:56Z` — **Noah Okonkwo**: test: Add integration test for health endpoints behind feature flag
 - `2023-02-18T13:49:54Z` — **Hannah Lind**: fix: Fix CORS credentials for local web origin behind feature flag
@@ -44,3 +43,4 @@ Progress: 5727 / 37897
 - `2023-02-20T09:34:29Z` — **Kai Nakamura**: Adjust CI cache keys for node modules with better error codes
 - `2023-02-20T09:43:54Z` — **Grace Osei**: Add login page and auth form validation (#6726)
 - `2023-02-20T10:18:22Z` — **Riley Brooks**: test: Add organization isolation query tests
+- `2023-02-20T10:28:35Z` — **Theo Martin**: perf: Reduce N+1 on team member listing for multi-tenant path
