@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5754
-- when: 2023-02-21T12:13:30Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 5755
+- when: 2023-02-21T13:28:07Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix session refresh race on concurrent tabs in API gateway
-- checksum: 2c68d55f4a75453c6de50ed536e5b024877e24a5d21eac87f0752d96bd94cd6c
+- kind: chore
+- message: chore: Sync .env.example with new auth vars
+- checksum: feebd541f05b922ca3ea3039deb916b8ba8aec604dc3c5aefefe19dbd1a66ecb
