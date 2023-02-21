@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5751 / 37897
+Progress: 5752 / 37897
 
-- `2023-02-19T20:12:09Z` — **Marcus Webb**: docs: Add ADR for JWT session strategy after incident review
 - `2023-02-19T21:53:02Z` — **Kai Nakamura**: chore: Adjust CI cache keys for node modules
 - `2023-02-20T00:04:18Z` — **Theo Martin**: Add audit log table and write helper behind feature flag
 - `2023-02-20T00:46:46Z` — **Riley Brooks**: Add department model and CRUD routes for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 5751 / 37897
 - `2023-02-21T10:01:23Z` — **Priya Nair**: Add monorepo workspace bootstrap
 - `2023-02-21T10:04:19Z` — **Kai Nakamura**: Fix unique email constraint across tenants behind feature flag
 - `2023-02-21T10:32:48Z` — **Noah Okonkwo**: feat: Add activity tracking event emitter (#6751)
+- `2023-02-21T10:42:20Z` — **Marcus Webb**: Add RBAC deny-path coverage
