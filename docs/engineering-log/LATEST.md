@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5756
-- when: 2023-02-21T13:42:11Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 5757
+- when: 2023-02-21T14:08:34Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: docs
-- message: Add ADR for JWT session strategy
-- checksum: 85f6c519c399cb6003f6853f3f2c6964f650af9db8faae58e76813e1088df8e6
+- kind: feat
+- message: Add role and permission seed data in API gateway
+- checksum: dc3fb09881d8d17a9c6682f766ffb611feb03ecf1305af91d816fe1738ceac91
