@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5759 / 37897
+Progress: 5760 / 37897
 
-- `2023-02-20T06:27:35Z` — **Marcus Webb**: test: Add RBAC deny-path coverage (#6720)
 - `2023-02-20T07:06:32Z` — **Hannah Lind**: Add prettier and editorconfig defaults after incident review
 - `2023-02-20T07:58:06Z` — **Hannah Lind**: Cache permission sets in request context
 - `2023-02-20T08:54:02Z` — **Kai Nakamura**: chore: Upgrade TypeScript toolchain
@@ -44,3 +43,4 @@ Progress: 5759 / 37897
 - `2023-02-21T14:08:34Z` — **Jonah Blake**: Add role and permission seed data in API gateway
 - `2023-02-21T14:31:50Z` — **Jonah Blake**: Add ADR for JWT session strategy
 - `2023-02-21T14:33:40Z` — **Theo Martin**: chore: Sync .env.example with new auth vars behind feature flag
+- `2023-02-21T14:36:57Z` — **Theo Martin**: test: Add auth login happy-path test
