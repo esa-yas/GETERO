@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5764
-- when: 2023-02-21T17:49:00Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 5765
+- when: 2023-02-21T19:07:33Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
 - kind: fix
 - message: Fix session refresh race on concurrent tabs
-- checksum: 5292e6ed720253e2f20e9707922a877d3e442198d7dc39db7cd2947918c5fea7
+- checksum: 31c6d872e122281917044befe1614c388241eca010847fd12973aa10744890c6
