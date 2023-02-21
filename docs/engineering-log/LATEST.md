@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5743
-- when: 2023-02-21T03:58:14Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 5744
+- when: 2023-02-21T05:25:01Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix JWT expiry skew between api nodes across packages
-- checksum: aeb178e1f4109e3a63789e015a51d04672b3b64bef04040bae44b0aa8f15fea8
+- kind: chore
+- message: chore: Pin pnpm workspace package versions in API gateway
+- checksum: bd9542ab8e8586c98f454aa94e0723f441bca5a7dc7d83a64bd3ba3c54fbe3b0
