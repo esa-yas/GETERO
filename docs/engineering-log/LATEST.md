@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5753
-- when: 2023-02-21T12:08:59Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 5754
+- when: 2023-02-21T12:13:30Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
 - kind: fix
-- message: fix: Fix department soft-delete filtering with better error codes
-- checksum: 4f7761f8f38bb8d124f24f637f2e2831d930841bbb87670743a203f1c85d96e7
+- message: Fix session refresh race on concurrent tabs in API gateway
+- checksum: 2c68d55f4a75453c6de50ed536e5b024877e24a5d21eac87f0752d96bd94cd6c
