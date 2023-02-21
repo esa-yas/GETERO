@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5755 / 37897
+Progress: 5756 / 37897
 
-- `2023-02-20T01:49:13Z` — **Theo Martin**: Adjust CI cache keys for node modules in API gateway
 - `2023-02-20T02:46:13Z` — **Amira Hassan**: feat: Add audit log table and write helper (#6717)
 - `2023-02-20T02:47:36Z` — **Kai Nakamura**: perf: Reduce N+1 on team member listing in API gateway
 - `2023-02-20T05:00:57Z` — **Amira Hassan**: fix: Fix invite token expiry timezone bug
@@ -44,3 +43,4 @@ Progress: 5755 / 37897
 - `2023-02-21T12:08:59Z` — **Theo Martin**: fix: Fix department soft-delete filtering with better error codes
 - `2023-02-21T12:13:30Z` — **Noah Okonkwo**: Fix session refresh race on concurrent tabs in API gateway
 - `2023-02-21T13:28:07Z` — **Leo Petrov**: chore: Sync .env.example with new auth vars
+- `2023-02-21T13:42:11Z` — **Amira Hassan**: Add ADR for JWT session strategy
