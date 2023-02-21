@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5742 / 37897
+Progress: 5743 / 37897
 
-- `2023-02-19T10:46:32Z` — **Leo Petrov**: Reduce N+1 on team member listing in API gateway
 - `2023-02-19T11:07:51Z` — **Leo Petrov**: fix: Fix JWT expiry skew between api nodes
 - `2023-02-19T11:22:33Z` — **Marcus Webb**: Refactor auth service into modular handlers after incident review
 - `2023-02-19T11:37:49Z` — **Leo Petrov**: chore: Pin pnpm workspace package versions across packages
@@ -44,3 +43,4 @@ Progress: 5742 / 37897
 - `2023-02-20T19:21:17Z` — **Sofia Park**: Optimize organization membership lookup
 - `2023-02-20T19:29:24Z` — **Theo Martin**: Add RBAC deny-path coverage with better error codes
 - `2023-02-20T23:41:22Z` — **Noah Okonkwo**: security: Harden password policy validation across packages
+- `2023-02-21T03:58:14Z` — **Noah Okonkwo**: Fix JWT expiry skew between api nodes across packages
