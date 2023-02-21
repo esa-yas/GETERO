@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5766
-- when: 2023-02-21T19:31:07Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 5767
+- when: 2023-02-21T22:55:40Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add RBAC deny-path coverage across packages
-- checksum: a66d9c34451b623c6bc22ce846a92410bf6f3aa2d8cf7b68a748a3d82ba8788b
+- kind: perf
+- message: perf: Reduce N+1 on team member listing for multi-tenant path
+- checksum: 6774bb99ff6dd2c30a2d76872a506e6578bd914f589b4dd94c65f9a3bf35e199
