@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5747
-- when: 2023-02-21T09:21:50Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 5748
+- when: 2023-02-21T09:23:30Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor tenant middleware shared helper with better error codes
-- checksum: bf7f494b0583d2102eb0d9af8be4a217f6698c4977a612e8b71e7d142841c6d0
+- kind: perf
+- message: perf: Reduce N+1 on team member listing
+- checksum: e907697106de8d59d06a9a16815321343ca0b4913f9ca4980795741dcadc2763
