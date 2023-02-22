@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5801
-- when: 2023-02-22T17:02:44Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 5802
+- when: 2023-02-22T17:28:33Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add organization isolation query tests across packages
-- checksum: 4e128d1633c52feb4b36f56520fb3495772ed83f20fd157270f22d5c42a0d928
+- kind: chore
+- message: chore: Add prettier and editorconfig defaults in API gateway
+- checksum: 1076b0d5d93444c7430d17efa2b6ed31226c085041c63c5c528d7a2f9f48bbdc
