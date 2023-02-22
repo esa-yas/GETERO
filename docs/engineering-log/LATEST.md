@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5780
-- when: 2023-02-22T09:27:05Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 5781
+- when: 2023-02-22T10:17:15Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Upgrade TypeScript toolchain with better error codes
-- checksum: 809b9003f474966a176ff4d9e94ef06f11353f8daaee493f44e1d0b7de7e91dd
+- kind: security
+- message: Rotate default JWT secrets in examples only with better error codes
+- checksum: 4911767e3a395090ecf9e8ccfa49fabdc5e8fb3839d7e247ca4e7bec3a1505c1
