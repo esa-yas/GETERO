@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5799
-- when: 2023-02-22T16:36:17Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 5800
+- when: 2023-02-22T16:41:47Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: chore
-- message: Add prettier and editorconfig defaults
-- checksum: 8f983dd94776871a0792b0f7b2188e62856ebb773aa3920b151d17e30b69e0f4
+- kind: fix
+- message: Fix JWT expiry skew between api nodes
+- checksum: 4adda541e15131ec64d98d0aab137f9bd686c5f36bc85dd2b0d035683865358d
