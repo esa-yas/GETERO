@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5787
-- when: 2023-02-22T12:37:37Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 5788
+- when: 2023-02-22T13:14:07Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
 - kind: chore
-- message: chore: Pin pnpm workspace package versions after incident review
-- checksum: 4f119f75f737ce7b95c9c887f9c51e57a824d2f263834242cab89525d2d6e370
+- message: Sync .env.example with new auth vars in API gateway
+- checksum: 1cb0440ac7bf2ed85d8b043e3cd047ac336741adb61ace8346a9c0584a1e4898

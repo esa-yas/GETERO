@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5787 / 37897
+Progress: 5788 / 37897
 
-- `2023-02-21T09:23:30Z` — **Riley Brooks**: perf: Reduce N+1 on team member listing
 - `2023-02-21T10:01:23Z` — **Priya Nair**: Add monorepo workspace bootstrap
 - `2023-02-21T10:04:19Z` — **Kai Nakamura**: Fix unique email constraint across tenants behind feature flag
 - `2023-02-21T10:32:48Z` — **Noah Okonkwo**: feat: Add activity tracking event emitter (#6751)
@@ -44,3 +43,4 @@ Progress: 5787 / 37897
 - `2023-02-22T12:01:36Z` — **Elena Rossi**: test: Add integration test for health endpoints (#6785)
 - `2023-02-22T12:13:18Z` — **Diego Alvarez**: perf: Add composite index on users.email
 - `2023-02-22T12:37:37Z` — **Jonah Blake**: chore: Pin pnpm workspace package versions after incident review
+- `2023-02-22T13:14:07Z` — **Priya Nair**: Sync .env.example with new auth vars in API gateway
