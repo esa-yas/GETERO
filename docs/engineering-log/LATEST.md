@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5789
-- when: 2023-02-22T13:31:11Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 5790
+- when: 2023-02-22T13:31:21Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: test
-- message: Add organization isolation query tests (#6789)
-- checksum: 7ae9fc06a920db973d64cc7362266daedfd71c943278b25f3efc93e24e26d62d
+- kind: security
+- message: Sanitize error messages in production mode
+- checksum: 822bbf84fe676f6e9a85616a195410c94be077503162532bf55ff9cd0647a3dd
