@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5774
-- when: 2023-02-22T06:50:50Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 5775
+- when: 2023-02-22T07:02:45Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Sync .env.example with new auth vars
-- checksum: dfd28854671173fbaba7e6936f7901d1bc8f735a1738775857d3fa163e0cf88e
+- kind: fix
+- message: Fix JWT expiry skew between api nodes behind feature flag
+- checksum: 4862c2c5b3a8acfb48177d1589fc4d7be5fdb80acd15ca86fd9902dce2b2b7e3
