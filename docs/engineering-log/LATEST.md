@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5767
-- when: 2023-02-21T22:55:40Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 5768
+- when: 2023-02-22T00:05:35Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Reduce N+1 on team member listing for multi-tenant path
-- checksum: 6774bb99ff6dd2c30a2d76872a506e6578bd914f589b4dd94c65f9a3bf35e199
+- kind: docs
+- message: Add ADR for JWT session strategy behind feature flag
+- checksum: 66eb0bfe195ebbdd0b0bdcaca161c728afec008f9b1e4e3a936e9ff34ea5dd42

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5767 / 37897
+Progress: 5768 / 37897
 
-- `2023-02-20T10:28:35Z` — **Theo Martin**: perf: Reduce N+1 on team member listing for multi-tenant path
 - `2023-02-20T10:34:10Z` — **Theo Martin**: Reduce N+1 on team member listing
 - `2023-02-20T11:21:32Z` — **Leo Petrov**: feat: Add initial Prisma schema for organizations
 - `2023-02-20T11:41:36Z` — **Priya Nair**: Add JWT access token issuance behind feature flag
@@ -44,3 +43,4 @@ Progress: 5767 / 37897
 - `2023-02-21T19:07:33Z` — **Riley Brooks**: Fix session refresh race on concurrent tabs
 - `2023-02-21T19:31:07Z` — **Kai Nakamura**: test: Add RBAC deny-path coverage across packages
 - `2023-02-21T22:55:40Z` — **Jonah Blake**: perf: Reduce N+1 on team member listing for multi-tenant path
+- `2023-02-22T00:05:35Z` — **Hannah Lind**: Add ADR for JWT session strategy behind feature flag
