@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5804
-- when: 2023-02-22T18:42:09Z
+- commit_index: 5805
+- when: 2023-02-22T19:17:24Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add auth login happy-path test across packages
-- checksum: db9852d5f4eefda71d07122e5e2011548f0e097234adc30edf1b1f78cec89745
+- kind: refactor
+- message: refactor: Refactor auth service into modular handlers (#6805)
+- checksum: b520e21f622d3bf095c7ad8606b78f929ae73397fa3ef1ba01e93a66617b5ab4
