@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5779 / 37897
+Progress: 5780 / 37897
 
-- `2023-02-20T19:21:17Z` — **Sofia Park**: Optimize organization membership lookup
 - `2023-02-20T19:29:24Z` — **Theo Martin**: Add RBAC deny-path coverage with better error codes
 - `2023-02-20T23:41:22Z` — **Noah Okonkwo**: security: Harden password policy validation across packages
 - `2023-02-21T03:58:14Z` — **Noah Okonkwo**: Fix JWT expiry skew between api nodes across packages
@@ -44,3 +43,4 @@ Progress: 5779 / 37897
 - `2023-02-22T08:40:00Z` — **Diego Alvarez**: Add prettier and editorconfig defaults
 - `2023-02-22T08:59:28Z` — **Grace Osei**: Fix unique email constraint across tenants behind feature flag
 - `2023-02-22T09:10:30Z` — **Elena Rossi**: feat: Add environment config validation with zod with better error codes
+- `2023-02-22T09:27:05Z` — **Elena Rossi**: chore: Upgrade TypeScript toolchain with better error codes
