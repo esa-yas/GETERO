@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5783
-- when: 2023-02-22T11:51:01Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 5784
+- when: 2023-02-22T11:54:21Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Add prettier and editorconfig defaults with better error codes
-- checksum: 49460595288da5a0510d1dc6e57b5d7f037c28ed54cc27b32cdb6b03fb8e748c
+- kind: refactor
+- message: Refactor tenant middleware shared helper
+- checksum: 4caad0fa49735d06d16a00eaf83c7440647d351220e76b33bb3f1eef8507e392
