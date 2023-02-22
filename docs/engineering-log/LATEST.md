@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5768
-- when: 2023-02-22T00:05:35Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 5769
+- when: 2023-02-22T00:15:08Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: docs
-- message: Add ADR for JWT session strategy behind feature flag
-- checksum: 66eb0bfe195ebbdd0b0bdcaca161c728afec008f9b1e4e3a936e9ff34ea5dd42
+- kind: feat
+- message: feat: Add Next.js app shell and routing after incident review
+- checksum: 862359f1dc3dfc9ff3a798154de357e55304a5589b8b3a28e64d59f3a2ccafd8
