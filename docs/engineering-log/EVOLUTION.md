@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5770 / 37897
+Progress: 5771 / 37897
 
-- `2023-02-20T11:41:36Z` — **Priya Nair**: Add JWT access token issuance behind feature flag
 - `2023-02-20T12:46:20Z` — **Theo Martin**: feat: Add team membership association table behind feature flag
 - `2023-02-20T13:40:38Z` — **Marcus Webb**: Fix missing index on audit_logs.created_at in API gateway
 - `2023-02-20T13:40:41Z` — **Amira Hassan**: chore: Adjust CI cache keys for node modules (#6734)
@@ -44,3 +43,4 @@ Progress: 5770 / 37897
 - `2023-02-22T00:05:35Z` — **Hannah Lind**: Add ADR for JWT session strategy behind feature flag
 - `2023-02-22T00:15:08Z` — **Elena Rossi**: feat: Add Next.js app shell and routing after incident review
 - `2023-02-22T00:36:32Z` — **Hannah Lind**: test: Add auth login happy-path test in API gateway
+- `2023-02-22T00:49:58Z` — **Amira Hassan**: chore: Sync .env.example with new auth vars (#6771)

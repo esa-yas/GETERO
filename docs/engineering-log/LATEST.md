@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5770
-- when: 2023-02-22T00:36:32Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 5771
+- when: 2023-02-22T00:49:58Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add auth login happy-path test in API gateway
-- checksum: fcb3ec9f87b1d7fbc33ea3f48b19f78f14112c6e19a0e2fdbfe912163d94c5c5
+- kind: chore
+- message: chore: Sync .env.example with new auth vars (#6771)
+- checksum: 480271659a9442da25a67faeb7f639b553fbcf0c40f21f4533a08500a516679f
