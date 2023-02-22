@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5792 / 37897
+Progress: 5793 / 37897
 
-- `2023-02-21T12:08:59Z` — **Theo Martin**: fix: Fix department soft-delete filtering with better error codes
 - `2023-02-21T12:13:30Z` — **Noah Okonkwo**: Fix session refresh race on concurrent tabs in API gateway
 - `2023-02-21T13:28:07Z` — **Leo Petrov**: chore: Sync .env.example with new auth vars
 - `2023-02-21T13:42:11Z` — **Amira Hassan**: Add ADR for JWT session strategy
@@ -44,3 +43,4 @@ Progress: 5792 / 37897
 - `2023-02-22T13:31:21Z` — **Theo Martin**: Sanitize error messages in production mode
 - `2023-02-22T14:37:41Z` — **Marcus Webb**: Add department model and CRUD routes across packages
 - `2023-02-22T14:48:14Z` — **Marcus Webb**: Clarify local development bootstrap steps
+- `2023-02-22T15:00:55Z` — **Grace Osei**: docs: Clarify local development bootstrap steps after incident review
