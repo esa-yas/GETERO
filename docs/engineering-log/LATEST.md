@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5795
-- when: 2023-02-22T15:16:05Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 5796
+- when: 2023-02-22T15:20:05Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
 - kind: fix
-- message: fix: Fix password hash comparison timing leak path for multi-tenant path
-- checksum: 38a59ae92f3312105c7049cb8ff4b5cf33523462b1fd323f79c06c9b989ddb2e
+- message: Fix missing index on audit_logs.created_at
+- checksum: 129c535bcba485417e8b57fe1467a440f470059fdbdf89d31a5a0d4e1b2eefec
