@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5790 / 37897
+Progress: 5791 / 37897
 
-- `2023-02-21T10:32:48Z` — **Noah Okonkwo**: feat: Add activity tracking event emitter (#6751)
 - `2023-02-21T10:42:20Z` — **Marcus Webb**: Add RBAC deny-path coverage
 - `2023-02-21T12:08:59Z` — **Theo Martin**: fix: Fix department soft-delete filtering with better error codes
 - `2023-02-21T12:13:30Z` — **Noah Okonkwo**: Fix session refresh race on concurrent tabs in API gateway
@@ -44,3 +43,4 @@ Progress: 5790 / 37897
 - `2023-02-22T13:14:07Z` — **Priya Nair**: Sync .env.example with new auth vars in API gateway
 - `2023-02-22T13:31:11Z` — **Priya Nair**: Add organization isolation query tests (#6789)
 - `2023-02-22T13:31:21Z` — **Theo Martin**: Sanitize error messages in production mode
+- `2023-02-22T14:37:41Z` — **Marcus Webb**: Add department model and CRUD routes across packages

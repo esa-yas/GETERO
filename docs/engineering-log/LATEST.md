@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5790
-- when: 2023-02-22T13:31:21Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 5791
+- when: 2023-02-22T14:37:41Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: security
-- message: Sanitize error messages in production mode
-- checksum: 822bbf84fe676f6e9a85616a195410c94be077503162532bf55ff9cd0647a3dd
+- kind: feat
+- message: Add department model and CRUD routes across packages
+- checksum: 7561b525123d98d6f5b75c4abe8854596290736ebf700a2eb7e3e05b27fcac61
