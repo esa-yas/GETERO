@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5793
-- when: 2023-02-22T15:00:55Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 5794
+- when: 2023-02-22T15:15:31Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Clarify local development bootstrap steps after incident review
-- checksum: 5d751eec8ad5cf79062ee89e81d37b7166570a1c43170aa9f04b7ffbca6f0f05
+- kind: fix
+- message: fix: Fix organizationId null on first login
+- checksum: b681ca16c285605d112647b7db7cde12928c979b270c79daed5e04d57840421b
