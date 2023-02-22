@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5796 / 37897
+Progress: 5797 / 37897
 
-- `2023-02-21T14:08:34Z` — **Jonah Blake**: Add role and permission seed data in API gateway
 - `2023-02-21T14:31:50Z` — **Jonah Blake**: Add ADR for JWT session strategy
 - `2023-02-21T14:33:40Z` — **Theo Martin**: chore: Sync .env.example with new auth vars behind feature flag
 - `2023-02-21T14:36:57Z` — **Theo Martin**: test: Add auth login happy-path test
@@ -44,3 +43,4 @@ Progress: 5796 / 37897
 - `2023-02-22T15:15:31Z` — **Leo Petrov**: fix: Fix organizationId null on first login
 - `2023-02-22T15:16:05Z` — **Marcus Webb**: fix: Fix password hash comparison timing leak path for multi-tenant path
 - `2023-02-22T15:20:05Z` — **Jonah Blake**: Fix missing index on audit_logs.created_at
+- `2023-02-22T15:31:29Z` — **Priya Nair**: Add auth login happy-path test with better error codes

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5796
-- when: 2023-02-22T15:20:05Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 5797
+- when: 2023-02-22T15:31:29Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix missing index on audit_logs.created_at
-- checksum: 129c535bcba485417e8b57fe1467a440f470059fdbdf89d31a5a0d4e1b2eefec
+- kind: test
+- message: Add auth login happy-path test with better error codes
+- checksum: 7fecdd22cad2a57225076803de296fac25ed78d0da4bb3639f61570f4cfaa30d
