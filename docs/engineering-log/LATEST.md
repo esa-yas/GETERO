@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5786
-- when: 2023-02-22T12:13:18Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 5787
+- when: 2023-02-22T12:37:37Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Add composite index on users.email
-- checksum: 64878a431d22f666ffb18a99bb361cfaafb5fcf62998c830328ebc3d4c740bc2
+- kind: chore
+- message: chore: Pin pnpm workspace package versions after incident review
+- checksum: 4f119f75f737ce7b95c9c887f9c51e57a824d2f263834242cab89525d2d6e370
