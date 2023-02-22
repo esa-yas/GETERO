@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5798 / 37897
+Progress: 5799 / 37897
 
-- `2023-02-21T14:33:40Z` — **Theo Martin**: chore: Sync .env.example with new auth vars behind feature flag
 - `2023-02-21T14:36:57Z` — **Theo Martin**: test: Add auth login happy-path test
 - `2023-02-21T14:45:47Z` — **Theo Martin**: test: Add auth login happy-path test
 - `2023-02-21T15:40:15Z` — **Marcus Webb**: refactor: Refactor tenant middleware shared helper in API gateway
@@ -44,3 +43,4 @@ Progress: 5798 / 37897
 - `2023-02-22T15:20:05Z` — **Jonah Blake**: Fix missing index on audit_logs.created_at
 - `2023-02-22T15:31:29Z` — **Priya Nair**: Add auth login happy-path test with better error codes
 - `2023-02-22T16:34:34Z` — **Priya Nair**: perf: Cache permission sets in request context
+- `2023-02-22T16:36:17Z` — **Marcus Webb**: Add prettier and editorconfig defaults
