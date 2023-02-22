@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5775
-- when: 2023-02-22T07:02:45Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 5776
+- when: 2023-02-22T07:42:27Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix JWT expiry skew between api nodes behind feature flag
-- checksum: 4862c2c5b3a8acfb48177d1589fc4d7be5fdb80acd15ca86fd9902dce2b2b7e3
+- kind: chore
+- message: Add prettier and editorconfig defaults
+- checksum: 60a4f26c1c3d644a25365fb73b00ef9c8002134ccb31620ade81f3907b2e753f
