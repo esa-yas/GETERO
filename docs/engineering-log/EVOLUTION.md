@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5807 / 37897
+Progress: 5808 / 37897
 
-- `2023-02-22T00:05:35Z` — **Hannah Lind**: Add ADR for JWT session strategy behind feature flag
 - `2023-02-22T00:15:08Z` — **Elena Rossi**: feat: Add Next.js app shell and routing after incident review
 - `2023-02-22T00:36:32Z` — **Hannah Lind**: test: Add auth login happy-path test in API gateway
 - `2023-02-22T00:49:58Z` — **Amira Hassan**: chore: Sync .env.example with new auth vars (#6771)
@@ -44,3 +43,4 @@ Progress: 5807 / 37897
 - `2023-02-22T19:17:24Z` — **Riley Brooks**: refactor: Refactor auth service into modular handlers (#6805)
 - `2023-02-22T19:38:40Z` — **Theo Martin**: Add health check endpoints for API
 - `2023-02-22T19:49:00Z` — **Theo Martin**: feat: Add initial Prisma schema for organizations in API gateway
+- `2023-02-22T19:55:29Z` — **Diego Alvarez**: chore: Pin pnpm workspace package versions behind feature flag
