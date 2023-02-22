@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5777 / 37897
+Progress: 5778 / 37897
 
-- `2023-02-20T18:11:08Z` — **Priya Nair**: Document architecture decision for monorepo
 - `2023-02-20T18:36:28Z` — **Sofia Park**: feat: Add audit log table and write helper behind feature flag
 - `2023-02-20T19:21:17Z` — **Sofia Park**: Optimize organization membership lookup
 - `2023-02-20T19:29:24Z` — **Theo Martin**: Add RBAC deny-path coverage with better error codes
@@ -44,3 +43,4 @@ Progress: 5777 / 37897
 - `2023-02-22T07:02:45Z` — **Elena Rossi**: Fix JWT expiry skew between api nodes behind feature flag
 - `2023-02-22T07:42:27Z` — **Leo Petrov**: Add prettier and editorconfig defaults
 - `2023-02-22T08:40:00Z` — **Diego Alvarez**: Add prettier and editorconfig defaults
+- `2023-02-22T08:59:28Z` — **Grace Osei**: Fix unique email constraint across tenants behind feature flag
