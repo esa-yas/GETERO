@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5832
-- when: 2023-02-23T17:19:02Z
+- commit_index: 5833
+- when: 2023-02-23T17:36:21Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add integration test for health endpoints after incident review
-- checksum: 96daead60f2a697f5b1585ffdcaeabda8ecaecd9ac54308bb01d08a817667dd6
+- kind: refactor
+- message: refactor: Refactor auth service into modular handlers after incident review
+- checksum: 386d1d0cdf6ebcb7a9d7e60835adca36b8f96615419bdb9856ea3ffd505d46a9
