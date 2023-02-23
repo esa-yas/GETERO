@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5834 / 37897
+Progress: 5835 / 37897
 
-- `2023-02-22T15:16:05Z` — **Marcus Webb**: fix: Fix password hash comparison timing leak path for multi-tenant path
 - `2023-02-22T15:20:05Z` — **Jonah Blake**: Fix missing index on audit_logs.created_at
 - `2023-02-22T15:31:29Z` — **Priya Nair**: Add auth login happy-path test with better error codes
 - `2023-02-22T16:34:34Z` — **Priya Nair**: perf: Cache permission sets in request context
@@ -44,3 +43,4 @@ Progress: 5834 / 37897
 - `2023-02-23T17:19:02Z` — **Noah Okonkwo**: test: Add integration test for health endpoints after incident review
 - `2023-02-23T17:36:21Z` — **Noah Okonkwo**: refactor: Refactor auth service into modular handlers after incident review
 - `2023-02-23T18:21:07Z` — **Noah Okonkwo**: Fix unique email constraint across tenants in API gateway
+- `2023-02-23T19:29:26Z` — **Leo Petrov**: Fix CORS credentials for local web origin in API gateway
