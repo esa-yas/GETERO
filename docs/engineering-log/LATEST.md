@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5813
-- when: 2023-02-23T05:57:51Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 5814
+- when: 2023-02-23T06:08:32Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor tenant middleware shared helper
-- checksum: 59fe00340e807e8d3f33a14d8a6b60a6098b7b35a4b246e169cd0f62aef5c60d
+- kind: security
+- message: Enforce helmet security headers on API
+- checksum: 67642b972b6a1c38062c75df639c9ae91109ac848d159380de5f2fc2658708e4
