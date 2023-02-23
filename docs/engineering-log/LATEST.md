@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5825
-- when: 2023-02-23T13:19:01Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 5826
+- when: 2023-02-23T13:54:01Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add audit log table and write helper behind feature flag
-- checksum: 975da4417cbfd08ee432ad85c68f87b582ec93cdda22bba8a18cfd8d8ef7b42f
+- kind: fix
+- message: fix: Fix CORS credentials for local web origin
+- checksum: 492740218a52579cdea88f9ff2606655f9751b7c517bab60724361f106d725c0
