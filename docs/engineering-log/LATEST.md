@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5829
-- when: 2023-02-23T15:52:07Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 5830
+- when: 2023-02-23T15:56:57Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: security
-- message: Rotate default JWT secrets in examples only for multi-tenant path
-- checksum: c935f1a08bf2fbd0c204935db1182bab8fc48915588230934b21f0795fc8e1b9
+- kind: refactor
+- message: Refactor tenant middleware shared helper
+- checksum: 5e7d5e411c78840510c4c5161d14091fc3f1df12f65fb9528d8b2742c77dd209

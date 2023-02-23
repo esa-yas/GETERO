@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5829 / 37897
+Progress: 5830 / 37897
 
-- `2023-02-22T13:31:21Z` — **Theo Martin**: Sanitize error messages in production mode
 - `2023-02-22T14:37:41Z` — **Marcus Webb**: Add department model and CRUD routes across packages
 - `2023-02-22T14:48:14Z` — **Marcus Webb**: Clarify local development bootstrap steps
 - `2023-02-22T15:00:55Z` — **Grace Osei**: docs: Clarify local development bootstrap steps after incident review
@@ -44,3 +43,4 @@ Progress: 5829 / 37897
 - `2023-02-23T14:47:33Z` — **Theo Martin**: test: Add RBAC deny-path coverage for multi-tenant path
 - `2023-02-23T14:57:34Z` — **Riley Brooks**: test: Add auth login happy-path test
 - `2023-02-23T15:52:07Z` — **Grace Osei**: Rotate default JWT secrets in examples only for multi-tenant path
+- `2023-02-23T15:56:57Z` — **Hannah Lind**: Refactor tenant middleware shared helper
