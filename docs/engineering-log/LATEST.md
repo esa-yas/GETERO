@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5820
-- when: 2023-02-23T10:43:24Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 5821
+- when: 2023-02-23T10:48:54Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: perf
-- message: Optimize organization membership lookup
-- checksum: e645b137034690ed5cb56a543165fbc0cbdea08b4eaf8eb369622eaeab27b1ef
+- kind: security
+- message: security: Enforce helmet security headers on API behind feature flag
+- checksum: 544973c68ab83359100d25b541f45226918bf2ee1f942f029dbc3e0fe5ead450
