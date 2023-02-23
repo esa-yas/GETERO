@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5828
-- when: 2023-02-23T14:57:34Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 5829
+- when: 2023-02-23T15:52:07Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add auth login happy-path test
-- checksum: bd12a4eaada0c1c69aa7f644e96c122e521cd218a9aa384b58e2be2167522d24
+- kind: security
+- message: Rotate default JWT secrets in examples only for multi-tenant path
+- checksum: c935f1a08bf2fbd0c204935db1182bab8fc48915588230934b21f0795fc8e1b9
