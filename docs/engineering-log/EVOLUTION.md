@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5810 / 37897
+Progress: 5811 / 37897
 
-- `2023-02-22T00:49:58Z` — **Amira Hassan**: chore: Sync .env.example with new auth vars (#6771)
 - `2023-02-22T02:05:02Z` — **Kai Nakamura**: test: Add auth login happy-path test (#6772)
 - `2023-02-22T02:05:19Z` — **Jonah Blake**: feat: Add monorepo workspace bootstrap across packages
 - `2023-02-22T06:50:50Z` — **Jonah Blake**: chore: Sync .env.example with new auth vars
@@ -44,3 +43,4 @@ Progress: 5810 / 37897
 - `2023-02-22T19:55:29Z` — **Diego Alvarez**: chore: Pin pnpm workspace package versions behind feature flag
 - `2023-02-22T21:58:39Z` — **Sofia Park**: Add JWT access token issuance after incident review
 - `2023-02-22T23:18:46Z` — **Sofia Park**: Cache permission sets in request context with better error codes
+- `2023-02-23T00:30:06Z` — **Kai Nakamura**: Clarify local development bootstrap steps
