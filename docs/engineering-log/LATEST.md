@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5811
-- when: 2023-02-23T00:30:06Z
+- commit_index: 5812
+- when: 2023-02-23T04:13:34Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
 - kind: docs
-- message: Clarify local development bootstrap steps
-- checksum: 43d962cd51235db91656a1748b71a0584fcb47ca46556d3a3128c5e01c5bc4dc
+- message: Document multi-tenancy isolation rules across packages
+- checksum: c6a8825d1058f4dcb003c84a63e54d841f3b56f6134ba2e653612ca2ca41aa18
