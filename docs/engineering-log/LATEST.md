@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5831
-- when: 2023-02-23T16:36:05Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 5832
+- when: 2023-02-23T17:19:02Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: security
-- message: security: Sanitize error messages in production mode with better error codes
-- checksum: 43c0b61ffa7d0a516b08130cac65739781f289013018edda8ac86177d74c23cc
+- kind: test
+- message: test: Add integration test for health endpoints after incident review
+- checksum: 96daead60f2a697f5b1585ffdcaeabda8ecaecd9ac54308bb01d08a817667dd6
