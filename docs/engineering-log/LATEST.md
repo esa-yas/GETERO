@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5830
-- when: 2023-02-23T15:56:57Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 5831
+- when: 2023-02-23T16:36:05Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor tenant middleware shared helper
-- checksum: 5e7d5e411c78840510c4c5161d14091fc3f1df12f65fb9528d8b2742c77dd209
+- kind: security
+- message: security: Sanitize error messages in production mode with better error codes
+- checksum: 43c0b61ffa7d0a516b08130cac65739781f289013018edda8ac86177d74c23cc

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5830 / 37897
+Progress: 5831 / 37897
 
-- `2023-02-22T14:37:41Z` — **Marcus Webb**: Add department model and CRUD routes across packages
 - `2023-02-22T14:48:14Z` — **Marcus Webb**: Clarify local development bootstrap steps
 - `2023-02-22T15:00:55Z` — **Grace Osei**: docs: Clarify local development bootstrap steps after incident review
 - `2023-02-22T15:15:31Z` — **Leo Petrov**: fix: Fix organizationId null on first login
@@ -44,3 +43,4 @@ Progress: 5830 / 37897
 - `2023-02-23T14:57:34Z` — **Riley Brooks**: test: Add auth login happy-path test
 - `2023-02-23T15:52:07Z` — **Grace Osei**: Rotate default JWT secrets in examples only for multi-tenant path
 - `2023-02-23T15:56:57Z` — **Hannah Lind**: Refactor tenant middleware shared helper
+- `2023-02-23T16:36:05Z` — **Priya Nair**: security: Sanitize error messages in production mode with better error codes
