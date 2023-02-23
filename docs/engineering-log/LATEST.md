@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5816
-- when: 2023-02-23T07:29:25Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 5817
+- when: 2023-02-23T09:20:48Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: feat
-- message: Add audit log table and write helper behind feature flag
-- checksum: 79442af140814ab43b9b9b9d34aaefc3008720db3182cb7dbdb0eea33cc22b50
+- kind: test
+- message: Add RBAC deny-path coverage (#6817)
+- checksum: 311a1e7d3c9abdacc5943e293035c734045871237f4c8285b0a18d4b5601a818
