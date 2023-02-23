@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5837 / 37897
+Progress: 5838 / 37897
 
-- `2023-02-22T16:34:34Z` — **Priya Nair**: perf: Cache permission sets in request context
 - `2023-02-22T16:36:17Z` — **Marcus Webb**: Add prettier and editorconfig defaults
 - `2023-02-22T16:41:47Z` — **Theo Martin**: Fix JWT expiry skew between api nodes
 - `2023-02-22T17:02:44Z` — **Noah Okonkwo**: test: Add organization isolation query tests across packages
@@ -44,3 +43,4 @@ Progress: 5837 / 37897
 - `2023-02-23T19:29:26Z` — **Leo Petrov**: Fix CORS credentials for local web origin in API gateway
 - `2023-02-23T19:36:18Z` — **Grace Osei**: feat: Add RBAC middleware for protected routes behind feature flag
 - `2023-02-23T20:09:42Z` — **Noah Okonkwo**: Add refresh token rotation scaffold (#6837)
+- `2023-02-23T20:40:50Z` — **Priya Nair**: Fix invite token expiry timezone bug in API gateway
