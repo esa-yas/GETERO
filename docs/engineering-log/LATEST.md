@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5836
-- when: 2023-02-23T19:36:18Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 5837
+- when: 2023-02-23T20:09:42Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add RBAC middleware for protected routes behind feature flag
-- checksum: 2a68c424bb5fe8afb1e989785fb6500ea7eb6179e26253e8ba8309fb2100ffa7
+- message: Add refresh token rotation scaffold (#6837)
+- checksum: b38725980556eff7102711828372cf762e4bfd91eb90d768306731329ac030dd
