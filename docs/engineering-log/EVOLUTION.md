@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5839 / 37897
+Progress: 5840 / 37897
 
-- `2023-02-22T16:41:47Z` — **Theo Martin**: Fix JWT expiry skew between api nodes
 - `2023-02-22T17:02:44Z` — **Noah Okonkwo**: test: Add organization isolation query tests across packages
 - `2023-02-22T17:28:33Z` — **Grace Osei**: chore: Add prettier and editorconfig defaults in API gateway
 - `2023-02-22T18:21:13Z` — **Kai Nakamura**: Harden password policy validation behind feature flag
@@ -44,3 +43,4 @@ Progress: 5839 / 37897
 - `2023-02-23T20:09:42Z` — **Noah Okonkwo**: Add refresh token rotation scaffold (#6837)
 - `2023-02-23T20:40:50Z` — **Priya Nair**: Fix invite token expiry timezone bug in API gateway
 - `2023-02-23T22:50:29Z` — **Priya Nair**: security: Add rate limiting to auth endpoints
+- `2023-02-24T00:15:58Z` — **Noah Okonkwo**: docs: Clarify local development bootstrap steps

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5839
-- when: 2023-02-23T22:50:29Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 5840
+- when: 2023-02-24T00:15:58Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: security
-- message: security: Add rate limiting to auth endpoints
-- checksum: 55de556055ba07382b6e27d131c562b5431999a0312160e090dbb4b02b4af457
+- kind: docs
+- message: docs: Clarify local development bootstrap steps
+- checksum: 3c4b7bb63134859ee29715d89d0b8e54cfde745b2400b6a12d8089dcaac1561b
