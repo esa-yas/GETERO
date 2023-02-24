@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5844
-- when: 2023-02-24T10:00:07Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 5845
+- when: 2023-02-24T10:17:53Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor error response envelope format (#6844)
-- checksum: 1f53b1234115cbe87c37659c72aafab87caa3adf7549aaba8783013a28262a66
+- kind: security
+- message: Harden password policy validation
+- checksum: 39d1706fbf9a5b7c33e655d68659b95bcf3ddb155703353157246f4b0b76e791
