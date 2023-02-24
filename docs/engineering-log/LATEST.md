@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5852
-- when: 2023-02-24T13:25:20Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 5853
+- when: 2023-02-24T14:35:02Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: refactor
-- message: Restructure packages shared types layout
-- checksum: 0ac707fee34a297128f0d6c97f18d0be684b2d938159de24bf5d07cade5f01c7
+- kind: feat
+- message: feat: Add JWT access token issuance across packages
+- checksum: 06bc733d5003bfbc0cd4c3e50da0d6538777e85127042d6d674bd4d78751c13b
