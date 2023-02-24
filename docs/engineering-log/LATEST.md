@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5851
-- when: 2023-02-24T12:51:48Z
+- commit_index: 5852
+- when: 2023-02-24T13:25:20Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix CORS credentials for local web origin
-- checksum: 92fb84d54adcc631642474cac51886701b7dc0085c21191d137d855acf0c3504
+- kind: refactor
+- message: Restructure packages shared types layout
+- checksum: 0ac707fee34a297128f0d6c97f18d0be684b2d938159de24bf5d07cade5f01c7

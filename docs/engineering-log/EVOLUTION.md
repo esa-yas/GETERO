@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5851 / 37897
+Progress: 5852 / 37897
 
-- `2023-02-23T04:13:34Z` — **Kai Nakamura**: Document multi-tenancy isolation rules across packages
 - `2023-02-23T05:57:51Z` — **Theo Martin**: refactor: Refactor tenant middleware shared helper
 - `2023-02-23T06:08:32Z` — **Leo Petrov**: Enforce helmet security headers on API
 - `2023-02-23T06:55:45Z` — **Theo Martin**: feat: Add role and permission seed data
@@ -44,3 +43,4 @@ Progress: 5851 / 37897
 - `2023-02-24T11:57:16Z` — **Jonah Blake**: Add user authentication registration endpoint with better error codes
 - `2023-02-24T12:38:53Z` — **Kai Nakamura**: Fix department soft-delete filtering across packages
 - `2023-02-24T12:51:48Z` — **Hannah Lind**: fix: Fix CORS credentials for local web origin
+- `2023-02-24T13:25:20Z` — **Hannah Lind**: Restructure packages shared types layout
