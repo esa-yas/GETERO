@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5857
-- when: 2023-02-24T18:54:49Z
+- commit_index: 5858
+- when: 2023-02-24T19:50:39Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor tenant middleware shared helper (#6857)
-- checksum: 514c4b0cdc43937650b81ec0739085b071ae2f279a3eeb4c0557dbf4a8707491
+- kind: feat
+- message: Add JWT access token issuance
+- checksum: 69d107b7d44cf8c72d9bf59a3b411661fd2e9a53dc57d233e12407a6808669cd
