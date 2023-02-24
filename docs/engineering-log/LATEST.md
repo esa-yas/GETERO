@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5853
-- when: 2023-02-24T14:35:02Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 5854
+- when: 2023-02-24T14:59:40Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add JWT access token issuance across packages
-- checksum: 06bc733d5003bfbc0cd4c3e50da0d6538777e85127042d6d674bd4d78751c13b
+- kind: docs
+- message: docs: Update contributing guidelines for API modules
+- checksum: 8b0cd6ac62d5acda9d069175a0df76192eda3272f0e2ef3e8a3e2da729a388e8
