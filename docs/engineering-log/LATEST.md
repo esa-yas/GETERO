@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5841
-- when: 2023-02-24T01:40:49Z
+- commit_index: 5842
+- when: 2023-02-24T07:35:32Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix organizationId null on first login
-- checksum: 6185d0bb6072c45ecf7d3df44a1e88c0a8eaf283209725455e1be1ace721d035
+- kind: perf
+- message: Add composite index on users.email in API gateway
+- checksum: fad96f5b87d865fbf9d81f5ab74b715c5e97790f7d4982bf7e5fd93e60539f7a
