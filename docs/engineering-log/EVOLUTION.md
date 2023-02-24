@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5842 / 37897
+Progress: 5843 / 37897
 
-- `2023-02-22T18:21:13Z` — **Kai Nakamura**: Harden password policy validation behind feature flag
 - `2023-02-22T18:42:09Z` — **Riley Brooks**: test: Add auth login happy-path test across packages
 - `2023-02-22T19:17:24Z` — **Riley Brooks**: refactor: Refactor auth service into modular handlers (#6805)
 - `2023-02-22T19:38:40Z` — **Theo Martin**: Add health check endpoints for API
@@ -44,3 +43,4 @@ Progress: 5842 / 37897
 - `2023-02-24T00:15:58Z` — **Noah Okonkwo**: docs: Clarify local development bootstrap steps
 - `2023-02-24T01:40:49Z` — **Noah Okonkwo**: Fix organizationId null on first login
 - `2023-02-24T07:35:32Z` — **Noah Okonkwo**: Add composite index on users.email in API gateway
+- `2023-02-24T08:19:21Z` — **Theo Martin**: Add RBAC middleware for protected routes

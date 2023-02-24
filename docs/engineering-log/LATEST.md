@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5842
-- when: 2023-02-24T07:35:32Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 5843
+- when: 2023-02-24T08:19:21Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: perf
-- message: Add composite index on users.email in API gateway
-- checksum: fad96f5b87d865fbf9d81f5ab74b715c5e97790f7d4982bf7e5fd93e60539f7a
+- kind: feat
+- message: Add RBAC middleware for protected routes
+- checksum: 4c67adc7479b5f81bf1968fc0c8aa569d573484d9a7ac24f737bb87f1aa7778c
