@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5850 / 37897
+Progress: 5851 / 37897
 
-- `2023-02-23T00:30:06Z` — **Kai Nakamura**: Clarify local development bootstrap steps
 - `2023-02-23T04:13:34Z` — **Kai Nakamura**: Document multi-tenancy isolation rules across packages
 - `2023-02-23T05:57:51Z` — **Theo Martin**: refactor: Refactor tenant middleware shared helper
 - `2023-02-23T06:08:32Z` — **Leo Petrov**: Enforce helmet security headers on API
@@ -44,3 +43,4 @@ Progress: 5850 / 37897
 - `2023-02-24T11:44:42Z` — **Jonah Blake**: Fix prisma client singleton hot-reload leak
 - `2023-02-24T11:57:16Z` — **Jonah Blake**: Add user authentication registration endpoint with better error codes
 - `2023-02-24T12:38:53Z` — **Kai Nakamura**: Fix department soft-delete filtering across packages
+- `2023-02-24T12:51:48Z` — **Hannah Lind**: fix: Fix CORS credentials for local web origin

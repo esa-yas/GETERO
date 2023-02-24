@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5850
-- when: 2023-02-24T12:38:53Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 5851
+- when: 2023-02-24T12:51:48Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
 - kind: fix
-- message: Fix department soft-delete filtering across packages
-- checksum: c1ae2fda82b891b758e77381284fa0852480224d65345a7a300f5461862f7889
+- message: fix: Fix CORS credentials for local web origin
+- checksum: 92fb84d54adcc631642474cac51886701b7dc0085c21191d137d855acf0c3504
