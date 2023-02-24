@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5848 / 37897
+Progress: 5849 / 37897
 
-- `2023-02-22T21:58:39Z` — **Sofia Park**: Add JWT access token issuance after incident review
 - `2023-02-22T23:18:46Z` — **Sofia Park**: Cache permission sets in request context with better error codes
 - `2023-02-23T00:30:06Z` — **Kai Nakamura**: Clarify local development bootstrap steps
 - `2023-02-23T04:13:34Z` — **Kai Nakamura**: Document multi-tenancy isolation rules across packages
@@ -44,3 +43,4 @@ Progress: 5848 / 37897
 - `2023-02-24T10:57:40Z` — **Elena Rossi**: feat: Add organization create/list API
 - `2023-02-24T11:10:20Z` — **Elena Rossi**: Pin pnpm workspace package versions behind feature flag
 - `2023-02-24T11:44:42Z` — **Jonah Blake**: Fix prisma client singleton hot-reload leak
+- `2023-02-24T11:57:16Z` — **Jonah Blake**: Add user authentication registration endpoint with better error codes
