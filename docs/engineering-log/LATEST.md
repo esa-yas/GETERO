@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5862
-- when: 2023-02-25T09:55:39Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 5863
+- when: 2023-02-25T11:38:05Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix invite token expiry timezone bug
-- checksum: 43197cccbe93700d9a51c2aca0b68b80a4d9f1c2b58b866bebf019ca933b14e3
+- kind: test
+- message: Add auth login happy-path test in API gateway
+- checksum: 8d95bb05e9fff720984e1568eacf0bb62060fc7415bcbe6c11ff329ee1fd7729
