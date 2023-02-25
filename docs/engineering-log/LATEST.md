@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5874
-- when: 2023-02-25T20:56:38Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 5875
+- when: 2023-02-25T21:16:37Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Restructure packages shared types layout behind feature flag
-- checksum: 2e5fa9170ffb574c1afe847b12ad89d253de9fa5b2f95255f5b0fccc00c51a86
+- kind: test
+- message: test: Add auth login happy-path test for multi-tenant path
+- checksum: ef56ac7362f51fb9b92d041984fd4c070a26a60939fed8824b3783ff7a85c68d
