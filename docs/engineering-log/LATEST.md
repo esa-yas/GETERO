@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5867
-- when: 2023-02-25T13:06:29Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 5868
+- when: 2023-02-25T14:19:34Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add audit log table and write helper
-- checksum: a53977c16fcc3e68e33ad38edc1161cfd37e8a6bef8addcaaa9dc5482c84b6f5
+- kind: perf
+- message: Cache permission sets in request context
+- checksum: 69f2dd25391254c0b64219d29b5ffa423de272132aec90b568dae972e5ca2c97
