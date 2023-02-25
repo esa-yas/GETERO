@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5866
-- when: 2023-02-25T12:57:04Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 5867
+- when: 2023-02-25T13:06:29Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: security
-- message: Enforce helmet security headers on API across packages
-- checksum: c8f1bb605e3cc991608719f237ffee042825f8cedc9f252477ae56b71cb7c2af
+- kind: feat
+- message: feat: Add audit log table and write helper
+- checksum: a53977c16fcc3e68e33ad38edc1161cfd37e8a6bef8addcaaa9dc5482c84b6f5
