@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5873 / 37897
+Progress: 5874 / 37897
 
-- `2023-02-23T18:21:07Z` — **Noah Okonkwo**: Fix unique email constraint across tenants in API gateway
 - `2023-02-23T19:29:26Z` — **Leo Petrov**: Fix CORS credentials for local web origin in API gateway
 - `2023-02-23T19:36:18Z` — **Grace Osei**: feat: Add RBAC middleware for protected routes behind feature flag
 - `2023-02-23T20:09:42Z` — **Noah Okonkwo**: Add refresh token rotation scaffold (#6837)
@@ -44,3 +43,4 @@ Progress: 5873 / 37897
 - `2023-02-25T19:41:00Z` — **Hannah Lind**: security: Rotate default JWT secrets in examples only
 - `2023-02-25T19:56:39Z` — **Riley Brooks**: docs: Document multi-tenancy isolation rules (#6872)
 - `2023-02-25T20:22:23Z` — **Grace Osei**: feat: Add refresh token rotation scaffold after incident review
+- `2023-02-25T20:56:38Z` — **Elena Rossi**: refactor: Restructure packages shared types layout behind feature flag
