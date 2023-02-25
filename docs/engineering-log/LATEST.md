@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5858
-- when: 2023-02-24T19:50:39Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 5859
+- when: 2023-02-25T00:53:21Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: feat
-- message: Add JWT access token issuance
-- checksum: 69d107b7d44cf8c72d9bf59a3b411661fd2e9a53dc57d233e12407a6808669cd
+- kind: fix
+- message: fix: Fix invite token expiry timezone bug
+- checksum: b93728fb26e6822ebcfdcba0b50f757b305e2b08da9d01b44b041c7f3dc529e9
