@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5870
-- when: 2023-02-25T17:15:34Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 5871
+- when: 2023-02-25T19:41:00Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
 - kind: security
-- message: security: Add rate limiting to auth endpoints across packages
-- checksum: df978aa5e5c3b1d29a2d8ef6e37b805031bcaf4673d68ee48fef9a9c4ef9ba20
+- message: security: Rotate default JWT secrets in examples only
+- checksum: 22211293ffff648238eaefe3891843f4eaa49d0e4265ba8bd0725899e46466fe
