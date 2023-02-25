@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5872 / 37897
+Progress: 5873 / 37897
 
-- `2023-02-23T17:36:21Z` — **Noah Okonkwo**: refactor: Refactor auth service into modular handlers after incident review
 - `2023-02-23T18:21:07Z` — **Noah Okonkwo**: Fix unique email constraint across tenants in API gateway
 - `2023-02-23T19:29:26Z` — **Leo Petrov**: Fix CORS credentials for local web origin in API gateway
 - `2023-02-23T19:36:18Z` — **Grace Osei**: feat: Add RBAC middleware for protected routes behind feature flag
@@ -44,3 +43,4 @@ Progress: 5872 / 37897
 - `2023-02-25T17:15:34Z` — **Theo Martin**: security: Add rate limiting to auth endpoints across packages
 - `2023-02-25T19:41:00Z` — **Hannah Lind**: security: Rotate default JWT secrets in examples only
 - `2023-02-25T19:56:39Z` — **Riley Brooks**: docs: Document multi-tenancy isolation rules (#6872)
+- `2023-02-25T20:22:23Z` — **Grace Osei**: feat: Add refresh token rotation scaffold after incident review

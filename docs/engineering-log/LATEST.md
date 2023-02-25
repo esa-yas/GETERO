@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5872
-- when: 2023-02-25T19:56:39Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 5873
+- when: 2023-02-25T20:22:23Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Document multi-tenancy isolation rules (#6872)
-- checksum: 5411ef31014b95b8fbdf6f144636facc78a1518e09504d24cf2a1a1c882440e3
+- kind: feat
+- message: feat: Add refresh token rotation scaffold after incident review
+- checksum: a858de9895aa22f28347339dbebe05c4f5b3883ea32cb34615336640c05b670e
