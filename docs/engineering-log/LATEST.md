@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5871
-- when: 2023-02-25T19:41:00Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 5872
+- when: 2023-02-25T19:56:39Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: security
-- message: security: Rotate default JWT secrets in examples only
-- checksum: 22211293ffff648238eaefe3891843f4eaa49d0e4265ba8bd0725899e46466fe
+- kind: docs
+- message: docs: Document multi-tenancy isolation rules (#6872)
+- checksum: 5411ef31014b95b8fbdf6f144636facc78a1518e09504d24cf2a1a1c882440e3
