@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5868
-- when: 2023-02-25T14:19:34Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 5869
+- when: 2023-02-25T15:02:38Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: perf
-- message: Cache permission sets in request context
-- checksum: 69f2dd25391254c0b64219d29b5ffa423de272132aec90b568dae972e5ca2c97
+- kind: chore
+- message: Add prettier and editorconfig defaults across packages
+- checksum: d1a9d5af72aa408bccf4a22b463e06904ed88adc8d1af42136a6a50294d40208
