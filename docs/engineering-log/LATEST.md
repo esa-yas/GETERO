@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5864
-- when: 2023-02-25T11:38:55Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 5865
+- when: 2023-02-25T12:41:57Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add RBAC middleware for protected routes
-- checksum: 305486fca00ea5ddf78d45063fb2966896b41dc9a6ba73a6fce57ca5bfc3f839
+- kind: perf
+- message: perf: Add composite index on users.email with better error codes
+- checksum: 418b8b0d6cb0d30484fc4292388eb912334af32e3c348c7df663224cdbf8935a
