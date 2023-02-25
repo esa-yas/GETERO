@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5865
-- when: 2023-02-25T12:41:57Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 5866
+- when: 2023-02-25T12:57:04Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Add composite index on users.email with better error codes
-- checksum: 418b8b0d6cb0d30484fc4292388eb912334af32e3c348c7df663224cdbf8935a
+- kind: security
+- message: Enforce helmet security headers on API across packages
+- checksum: c8f1bb605e3cc991608719f237ffee042825f8cedc9f252477ae56b71cb7c2af
