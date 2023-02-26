@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5880
-- when: 2023-02-26T13:26:34Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 5881
+- when: 2023-02-26T13:28:09Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: chore
-- message: Upgrade TypeScript toolchain
-- checksum: 98ea9719467f7a8a301ef9aff7a125c716e23de2e7c4ed50b8e9ffbbe8781e42
+- kind: refactor
+- message: refactor: Restructure packages shared types layout in API gateway
+- checksum: 5b6acea75610e0edc72f241449446cdfec94141af58ce2332473b12f44d1c64b
