@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5875
-- when: 2023-02-25T21:16:37Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 5876
+- when: 2023-02-26T09:10:02Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add auth login happy-path test for multi-tenant path
-- checksum: ef56ac7362f51fb9b92d041984fd4c070a26a60939fed8824b3783ff7a85c68d
+- kind: refactor
+- message: refactor: Refactor auth service into modular handlers
+- checksum: d5e9ce7e0031d8012b92ccaaa17bb0d4454129be0823690b8113554127803af1
