@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5878
-- when: 2023-02-26T09:58:27Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 5879
+- when: 2023-02-26T10:03:14Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: security
-- message: Rotate default JWT secrets in examples only
-- checksum: d6c73479aa78625e1cb08c16653da3f402f18a18292f3701a64689049f83b7da
+- kind: perf
+- message: perf: Add composite index on users.email
+- checksum: ec8c26fbfc6f153d45ea7e66afd16f2c311a122a32c456785b91f3070539620f
