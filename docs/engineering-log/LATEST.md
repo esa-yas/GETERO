@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5885
-- when: 2023-02-26T18:52:06Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 5886
+- when: 2023-02-26T19:57:12Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor tenant middleware shared helper (#6885)
-- checksum: 01d7575341091aa9b4a964cadb4d1f9fadca3c9c319c7562cd65f1af9a7c4fa5
+- kind: fix
+- message: fix: Fix missing index on audit_logs.created_at
+- checksum: f8e22324a2817bd49b10cceb90a0b00e3c35a9234bbce6f3620aa10c2e13c244
