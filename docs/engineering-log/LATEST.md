@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5879
-- when: 2023-02-26T10:03:14Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 5880
+- when: 2023-02-26T13:26:34Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Add composite index on users.email
-- checksum: ec8c26fbfc6f153d45ea7e66afd16f2c311a122a32c456785b91f3070539620f
+- kind: chore
+- message: Upgrade TypeScript toolchain
+- checksum: 98ea9719467f7a8a301ef9aff7a125c716e23de2e7c4ed50b8e9ffbbe8781e42
