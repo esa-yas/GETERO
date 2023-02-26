@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5876 / 37897
+Progress: 5877 / 37897
 
-- `2023-02-23T20:09:42Z` — **Noah Okonkwo**: Add refresh token rotation scaffold (#6837)
 - `2023-02-23T20:40:50Z` — **Priya Nair**: Fix invite token expiry timezone bug in API gateway
 - `2023-02-23T22:50:29Z` — **Priya Nair**: security: Add rate limiting to auth endpoints
 - `2023-02-24T00:15:58Z` — **Noah Okonkwo**: docs: Clarify local development bootstrap steps
@@ -44,3 +43,4 @@ Progress: 5876 / 37897
 - `2023-02-25T20:56:38Z` — **Elena Rossi**: refactor: Restructure packages shared types layout behind feature flag
 - `2023-02-25T21:16:37Z` — **Theo Martin**: test: Add auth login happy-path test for multi-tenant path
 - `2023-02-26T09:10:02Z` — **Marcus Webb**: refactor: Refactor auth service into modular handlers
+- `2023-02-26T09:28:14Z` — **Priya Nair**: fix: Fix invite token expiry timezone bug behind feature flag
