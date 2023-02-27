@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5886 / 37897
+Progress: 5887 / 37897
 
-- `2023-02-24T11:10:20Z` — **Elena Rossi**: Pin pnpm workspace package versions behind feature flag
 - `2023-02-24T11:44:42Z` — **Jonah Blake**: Fix prisma client singleton hot-reload leak
 - `2023-02-24T11:57:16Z` — **Jonah Blake**: Add user authentication registration endpoint with better error codes
 - `2023-02-24T12:38:53Z` — **Kai Nakamura**: Fix department soft-delete filtering across packages
@@ -44,3 +43,4 @@ Progress: 5886 / 37897
 - `2023-02-26T15:49:33Z` — **Amira Hassan**: Fix missing index on audit_logs.created_at
 - `2023-02-26T18:52:06Z` — **Marcus Webb**: refactor: Refactor tenant middleware shared helper (#6885)
 - `2023-02-26T19:57:12Z` — **Jonah Blake**: fix: Fix missing index on audit_logs.created_at
+- `2023-02-27T01:04:32Z` — **Jonah Blake**: Fix session refresh race on concurrent tabs behind feature flag
