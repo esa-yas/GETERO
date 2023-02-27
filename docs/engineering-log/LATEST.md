@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5916
-- when: 2023-02-27T18:17:58Z
+- commit_index: 5917
+- when: 2023-02-27T18:37:52Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: security
-- message: Harden password policy validation for multi-tenant path
-- checksum: 8b8942d5f4abb70b347f6bbd0d79d20aea130d6ec9d321e25b3ff39fd060b390
+- kind: perf
+- message: perf: Optimize organization membership lookup after incident review
+- checksum: 0f4bfc65bc9cae04f09868b387290884df88df2ca1e626c04fcc53732374453a
