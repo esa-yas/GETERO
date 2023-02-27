@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5891 / 37897
+Progress: 5892 / 37897
 
-- `2023-02-24T13:25:20Z` — **Hannah Lind**: Restructure packages shared types layout
 - `2023-02-24T14:35:02Z` — **Priya Nair**: feat: Add JWT access token issuance across packages
 - `2023-02-24T14:59:40Z` — **Riley Brooks**: docs: Update contributing guidelines for API modules
 - `2023-02-24T16:19:29Z` — **Ava Chen**: chore: Add prettier and editorconfig defaults
@@ -44,3 +43,4 @@ Progress: 5891 / 37897
 - `2023-02-27T02:59:17Z` — **Jonah Blake**: Fix invite token expiry timezone bug (#6889)
 - `2023-02-27T03:38:34Z` — **Jonah Blake**: Fix session refresh race on concurrent tabs
 - `2023-02-27T03:40:38Z` — **Hannah Lind**: feat: Add role and permission seed data
+- `2023-02-27T04:14:40Z` — **Noah Okonkwo**: Add Next.js app shell and routing (#6892)
