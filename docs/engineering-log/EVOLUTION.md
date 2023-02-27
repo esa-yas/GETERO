@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5900 / 37897
+Progress: 5901 / 37897
 
-- `2023-02-25T09:26:11Z` — **Marcus Webb**: fix: Fix missing index on audit_logs.created_at with better error codes
 - `2023-02-25T09:55:39Z` — **Noah Okonkwo**: fix: Fix invite token expiry timezone bug
 - `2023-02-25T11:38:05Z` — **Kai Nakamura**: Add auth login happy-path test in API gateway
 - `2023-02-25T11:38:55Z` — **Sofia Park**: feat: Add RBAC middleware for protected routes
@@ -44,3 +43,4 @@ Progress: 5900 / 37897
 - `2023-02-27T08:31:58Z` — **Marcus Webb**: Add structured logging with request ids
 - `2023-02-27T09:30:32Z` — **Marcus Webb**: docs: Clarify local development bootstrap steps
 - `2023-02-27T09:36:52Z` — **Marcus Webb**: feat: Add tenant context resolver from JWT claims after incident review
+- `2023-02-27T09:44:27Z` — **Marcus Webb**: fix: Fix prisma client singleton hot-reload leak
