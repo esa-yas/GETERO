@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5887
-- when: 2023-02-27T01:04:32Z
+- commit_index: 5888
+- when: 2023-02-27T02:34:08Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix session refresh race on concurrent tabs behind feature flag
-- checksum: f45c372ae2964108cca5e9f9efc705b36d6acf49a994b2e66aee8bd26d3719f6
+- kind: test
+- message: test: Add auth login happy-path test with better error codes
+- checksum: 78b77f8ab4026bcafcdf50c0383402f3fa0c657f922b1f9f17292037d4285fb4
