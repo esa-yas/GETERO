@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5911
-- when: 2023-02-27T16:55:50Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 5912
+- when: 2023-02-27T16:58:24Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
 - kind: security
-- message: security: Rotate default JWT secrets in examples only with better error codes
-- checksum: 8c4a129aac4d3eda2ddb91917e4a06fe1860c8154aced4435d18303e5709638b
+- message: security: Add rate limiting to auth endpoints (#6912)
+- checksum: 357ceb50447f060bd23562b8c8f54b9fcc5600563174cbed0022d91dac0f2d8a
