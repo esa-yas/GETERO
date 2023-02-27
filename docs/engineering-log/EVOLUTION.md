@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5904 / 37897
+Progress: 5905 / 37897
 
-- `2023-02-25T12:41:57Z` — **Priya Nair**: perf: Add composite index on users.email with better error codes
 - `2023-02-25T12:57:04Z` — **Hannah Lind**: Enforce helmet security headers on API across packages
 - `2023-02-25T13:06:29Z` — **Leo Petrov**: feat: Add audit log table and write helper
 - `2023-02-25T14:19:34Z` — **Jonah Blake**: Cache permission sets in request context
@@ -44,3 +43,4 @@ Progress: 5904 / 37897
 - `2023-02-27T10:21:18Z` — **Leo Petrov**: feat: Add user authentication registration endpoint after incident review
 - `2023-02-27T10:37:59Z` — **Hannah Lind**: security: Enforce helmet security headers on API after incident review
 - `2023-02-27T10:44:20Z` — **Theo Martin**: feat: Add RBAC middleware for protected routes
+- `2023-02-27T10:49:12Z` — **Ava Chen**: docs: Add ADR for JWT session strategy for multi-tenant path
