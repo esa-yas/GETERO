@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5899
-- when: 2023-02-27T09:30:32Z
+- commit_index: 5900
+- when: 2023-02-27T09:36:52Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Clarify local development bootstrap steps
-- checksum: cacd40913d6a58d066811d946ca3b55e59ce203b9181368cb31573e19d757673
+- kind: feat
+- message: feat: Add tenant context resolver from JWT claims after incident review
+- checksum: 07e0568b5273b6eb43a5008777470dcf2eb0bf091ac7acabac093eb1aad23a35
