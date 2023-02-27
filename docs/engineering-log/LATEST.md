@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5889
-- when: 2023-02-27T02:59:17Z
+- commit_index: 5890
+- when: 2023-02-27T03:38:34Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
 - kind: fix
-- message: Fix invite token expiry timezone bug (#6889)
-- checksum: 5551e18380fe19988a5edcace5f95a1da15cb86d8b2f9214bc302542e7f3f610
+- message: Fix session refresh race on concurrent tabs
+- checksum: 78f9f93dd3b083e07b527def7698ec91a64dcd406c0ba4eb3a53083f566a5240

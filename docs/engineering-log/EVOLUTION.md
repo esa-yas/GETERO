@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5889 / 37897
+Progress: 5890 / 37897
 
-- `2023-02-24T12:38:53Z` — **Kai Nakamura**: Fix department soft-delete filtering across packages
 - `2023-02-24T12:51:48Z` — **Hannah Lind**: fix: Fix CORS credentials for local web origin
 - `2023-02-24T13:25:20Z` — **Hannah Lind**: Restructure packages shared types layout
 - `2023-02-24T14:35:02Z` — **Priya Nair**: feat: Add JWT access token issuance across packages
@@ -44,3 +43,4 @@ Progress: 5889 / 37897
 - `2023-02-27T01:04:32Z` — **Jonah Blake**: Fix session refresh race on concurrent tabs behind feature flag
 - `2023-02-27T02:34:08Z` — **Jonah Blake**: test: Add auth login happy-path test with better error codes
 - `2023-02-27T02:59:17Z` — **Jonah Blake**: Fix invite token expiry timezone bug (#6889)
+- `2023-02-27T03:38:34Z` — **Jonah Blake**: Fix session refresh race on concurrent tabs
