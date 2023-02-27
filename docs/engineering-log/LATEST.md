@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5922
-- when: 2023-02-27T19:12:13Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 5923
+- when: 2023-02-27T19:12:22Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: feat
-- message: Add JWT access token issuance
-- checksum: df0cf1d5e89a7ada4e06dd165c28834130755380f1e129692d3778cbe1f5eee0
+- kind: perf
+- message: perf: Reduce N+1 on team member listing (#6923)
+- checksum: 731e0f09d4b9106192b08a30de4b659d1221505f07145c5611e7f1240d49ca6e
