@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5917
-- when: 2023-02-27T18:37:52Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 5918
+- when: 2023-02-27T18:44:14Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Optimize organization membership lookup after incident review
-- checksum: 0f4bfc65bc9cae04f09868b387290884df88df2ca1e626c04fcc53732374453a
+- kind: refactor
+- message: refactor: Refactor tenant middleware shared helper for multi-tenant path
+- checksum: e726efd206aabdd402fe12e3ce08f097e27c5b75cb75936bb1ea36cf88dc4438
