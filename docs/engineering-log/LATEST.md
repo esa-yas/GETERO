@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5897
-- when: 2023-02-27T08:22:27Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 5898
+- when: 2023-02-27T08:31:58Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: chore
-- message: Pin pnpm workspace package versions after incident review
-- checksum: 2acb1674597f7fd370fb13475f60f9f567f9b2d18424e1dd058d69bc53222444
+- kind: feat
+- message: Add structured logging with request ids
+- checksum: 6d3193275b6ea3192c5dec4dfccf26c503c7d68c8a91998ddb0c58552299a43c
