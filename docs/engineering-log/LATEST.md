@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5905
-- when: 2023-02-27T10:49:12Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 5906
+- when: 2023-02-27T12:45:16Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Add ADR for JWT session strategy for multi-tenant path
-- checksum: 3622431b56d8e1d47490ed5b867ac013b61b7b09080c706d28a47665a33a15fd
+- kind: feat
+- message: Add user authentication registration endpoint
+- checksum: 7f2757a81223e08fd3a4290bef86fb4f37120b13d9479024d96c5d90d21946ae
