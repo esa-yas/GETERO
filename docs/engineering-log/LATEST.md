@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5912
-- when: 2023-02-27T16:58:24Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 5913
+- when: 2023-02-27T17:18:40Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: security
-- message: security: Add rate limiting to auth endpoints (#6912)
-- checksum: 357ceb50447f060bd23562b8c8f54b9fcc5600563174cbed0022d91dac0f2d8a
+- kind: fix
+- message: fix: Fix organizationId null on first login
+- checksum: e8dd73557665212cb245bb8105ca1e8f800f13801a8b55695c6e6c6d42dfc6f8
