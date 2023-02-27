@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5913
-- when: 2023-02-27T17:18:40Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 5914
+- when: 2023-02-27T17:28:49Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix organizationId null on first login
-- checksum: e8dd73557665212cb245bb8105ca1e8f800f13801a8b55695c6e6c6d42dfc6f8
+- kind: feat
+- message: Add monorepo workspace bootstrap with better error codes
+- checksum: 23bb30ad7fad074dd50d69a7a6d77f1d3c02557b1610455c064547d37f44ca74
