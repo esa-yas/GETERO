@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5910
-- when: 2023-02-27T15:53:26Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 5911
+- when: 2023-02-27T16:55:50Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add login page and auth form validation behind feature flag
-- checksum: 11bfbf74ab8ea6aa83088d42951258fea6bf2b017f163e2fe1c54e17590dc615
+- kind: security
+- message: security: Rotate default JWT secrets in examples only with better error codes
+- checksum: 8c4a129aac4d3eda2ddb91917e4a06fe1860c8154aced4435d18303e5709638b
