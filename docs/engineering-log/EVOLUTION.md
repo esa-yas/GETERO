@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5907 / 37897
+Progress: 5908 / 37897
 
-- `2023-02-25T14:19:34Z` — **Jonah Blake**: Cache permission sets in request context
 - `2023-02-25T15:02:38Z` — **Grace Osei**: Add prettier and editorconfig defaults across packages
 - `2023-02-25T17:15:34Z` — **Theo Martin**: security: Add rate limiting to auth endpoints across packages
 - `2023-02-25T19:41:00Z` — **Hannah Lind**: security: Rotate default JWT secrets in examples only
@@ -44,3 +43,4 @@ Progress: 5907 / 37897
 - `2023-02-27T10:49:12Z` — **Ava Chen**: docs: Add ADR for JWT session strategy for multi-tenant path
 - `2023-02-27T12:45:16Z` — **Amira Hassan**: Add user authentication registration endpoint
 - `2023-02-27T13:45:16Z` — **Leo Petrov**: feat: Add PostgreSQL docker compose service
+- `2023-02-27T15:17:57Z` — **Sofia Park**: fix: Fix password hash comparison timing leak path

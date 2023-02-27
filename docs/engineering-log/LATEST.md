@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5907
-- when: 2023-02-27T13:45:16Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 5908
+- when: 2023-02-27T15:17:57Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add PostgreSQL docker compose service
-- checksum: e2b95436efb5acd5eee49d49fe245128ca1790ed95ce309d7db6738a1f8d78c6
+- kind: fix
+- message: fix: Fix password hash comparison timing leak path
+- checksum: d0207be2d50b425ebe2a15dff36f1d8bab0eacaa7b95d1217142a0bbe9b10bce
