@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5895
-- when: 2023-02-27T06:48:40Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 5896
+- when: 2023-02-27T07:25:10Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add auth login happy-path test with better error codes
-- checksum: e9da608116ac8382212118513f22b8bddbd043d0db5bc54fc66e0d74b738fef3
+- kind: chore
+- message: chore: Add prettier and editorconfig defaults in API gateway
+- checksum: 0c18ee975057622afaad67642be6342ffb53918260bbffc801626a07ca145ac2
