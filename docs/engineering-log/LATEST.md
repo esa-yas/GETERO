@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5941
-- when: 2023-02-28T13:00:40Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 5942
+- when: 2023-02-28T13:02:08Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor error response envelope format
-- checksum: 787505fdb093223e3cba9c2bd33375ba1538eac33cb178a23fd4df90d5c99a90
+- kind: security
+- message: Sanitize error messages in production mode in API gateway
+- checksum: 7128ddb8824df41600e0ad6a8dc2304deac01b436a743c4a9a88137a100ac1b0

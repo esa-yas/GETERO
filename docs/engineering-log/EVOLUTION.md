@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5941 / 37897
+Progress: 5942 / 37897
 
-- `2023-02-27T10:21:18Z` — **Leo Petrov**: feat: Add user authentication registration endpoint after incident review
 - `2023-02-27T10:37:59Z` — **Hannah Lind**: security: Enforce helmet security headers on API after incident review
 - `2023-02-27T10:44:20Z` — **Theo Martin**: feat: Add RBAC middleware for protected routes
 - `2023-02-27T10:49:12Z` — **Ava Chen**: docs: Add ADR for JWT session strategy for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 5941 / 37897
 - `2023-02-28T12:51:09Z` — **Amira Hassan**: fix: Fix department soft-delete filtering
 - `2023-02-28T12:52:31Z` — **Amira Hassan**: Fix invite token expiry timezone bug
 - `2023-02-28T13:00:40Z` — **Diego Alvarez**: Refactor error response envelope format
+- `2023-02-28T13:02:08Z` — **Sofia Park**: Sanitize error messages in production mode in API gateway
