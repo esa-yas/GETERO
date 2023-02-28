@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5932
-- when: 2023-02-28T09:12:11Z
+- commit_index: 5933
+- when: 2023-02-28T09:56:33Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Document multi-tenancy isolation rules behind feature flag
-- checksum: a5f0b78032daca73491a4afc9bb1561cb6d070cc2bd556ae7702e799d3ad8f81
+- kind: feat
+- message: Add role and permission seed data for multi-tenant path
+- checksum: 1dfc342b81d88aa7c9659bb8460b856fc92ef9e3853467c34a4d2640ab068f31
