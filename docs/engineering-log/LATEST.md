@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5950
-- when: 2023-02-28T19:09:25Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 5951
+- when: 2023-02-28T20:19:27Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add health check endpoints for API with better error codes
-- checksum: 77445bf0319fb94faa8dbdb700fc5c3bd1a6df12b5cc74e2f96f1162a0ce150f
+- kind: security
+- message: Sanitize error messages in production mode
+- checksum: 5aef976dad5c7366eca87243143c1eae68a76080e23c05924b8983b432ba3feb
