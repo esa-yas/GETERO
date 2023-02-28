@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5953
-- when: 2023-02-28T20:37:27Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 5954
+- when: 2023-02-28T20:53:16Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Restructure packages shared types layout behind feature flag
-- checksum: 598ce53cfca70a8e943828fbe4dd35aa753766214728fd367010ba1d4ce852a7
+- kind: feat
+- message: feat: Add audit log table and write helper after incident review
+- checksum: cba509bfd88779c18afa01b856f6f5190ccfbf137a6fa9f5909ac1781fd0fd0f
