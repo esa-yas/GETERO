@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5947
-- when: 2023-02-28T16:16:22Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 5948
+- when: 2023-02-28T17:20:24Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: test
-- message: Add organization isolation query tests
-- checksum: 40cc3d14e1685f872ea6721ca6764c998afc0be0de2693bddc3d4063692d0590
+- kind: feat
+- message: feat: Add role and permission seed data
+- checksum: 07a366c127f8d5286f5fa7ea328b4f7d570701cfd404f36fa8826d2100d14186
