@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5934
-- when: 2023-02-28T09:58:49Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 5935
+- when: 2023-02-28T10:48:21Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
 - kind: fix
-- message: fix: Fix password hash comparison timing leak path
-- checksum: 8dd029925119643013eba08bd6d302a934930309f9ff05ba71c46fd8e39f5f1c
+- message: Fix password hash comparison timing leak path in API gateway
+- checksum: 7fa80b1fb995912c67db8c9c07b49898e2f42ec75e2e73b9701870dfceb52283
