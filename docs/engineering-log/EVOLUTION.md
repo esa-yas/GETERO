@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5928 / 37897
+Progress: 5929 / 37897
 
-- `2023-02-27T02:59:17Z` — **Jonah Blake**: Fix invite token expiry timezone bug (#6889)
 - `2023-02-27T03:38:34Z` — **Jonah Blake**: Fix session refresh race on concurrent tabs
 - `2023-02-27T03:40:38Z` — **Hannah Lind**: feat: Add role and permission seed data
 - `2023-02-27T04:14:40Z` — **Noah Okonkwo**: Add Next.js app shell and routing (#6892)
@@ -44,3 +43,4 @@ Progress: 5928 / 37897
 - `2023-02-28T01:38:04Z` — **Amira Hassan**: docs: Update contributing guidelines for API modules
 - `2023-02-28T03:26:02Z` — **Grace Osei**: fix: Fix unique email constraint across tenants after incident review
 - `2023-02-28T03:59:28Z` — **Theo Martin**: fix: Fix organizationId null on first login behind feature flag
+- `2023-02-28T07:02:22Z` — **Theo Martin**: feat: Add initial Prisma schema for organizations
