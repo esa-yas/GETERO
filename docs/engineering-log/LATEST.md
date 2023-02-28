@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5949
-- when: 2023-02-28T17:51:46Z
+- commit_index: 5950
+- when: 2023-02-28T19:09:25Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: test
-- message: Add organization isolation query tests across packages
-- checksum: edce04d3ecded7de5bfdba2fc5e7b80c6e34ac2049e075979341f5fd370e4822
+- kind: feat
+- message: feat: Add health check endpoints for API with better error codes
+- checksum: 77445bf0319fb94faa8dbdb700fc5c3bd1a6df12b5cc74e2f96f1162a0ce150f
