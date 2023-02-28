@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5930 / 37897
+Progress: 5931 / 37897
 
-- `2023-02-27T03:40:38Z` — **Hannah Lind**: feat: Add role and permission seed data
 - `2023-02-27T04:14:40Z` — **Noah Okonkwo**: Add Next.js app shell and routing (#6892)
 - `2023-02-27T05:10:27Z` — **Priya Nair**: refactor: Extract pagination utility for list endpoints
 - `2023-02-27T05:23:06Z` — **Riley Brooks**: feat: Add RBAC middleware for protected routes with better error codes
@@ -44,3 +43,4 @@ Progress: 5930 / 37897
 - `2023-02-28T03:59:28Z` — **Theo Martin**: fix: Fix organizationId null on first login behind feature flag
 - `2023-02-28T07:02:22Z` — **Theo Martin**: feat: Add initial Prisma schema for organizations
 - `2023-02-28T07:03:59Z` — **Priya Nair**: chore: Sync .env.example with new auth vars
+- `2023-02-28T08:45:04Z` — **Amira Hassan**: Add tenant context resolver from JWT claims

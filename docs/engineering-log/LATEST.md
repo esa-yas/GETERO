@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5930
-- when: 2023-02-28T07:03:59Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 5931
+- when: 2023-02-28T08:45:04Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Sync .env.example with new auth vars
-- checksum: 491ff4612bc6997e437abd08ea9feab016774ccf5764a60f92adf606993ec4d9
+- kind: feat
+- message: Add tenant context resolver from JWT claims
+- checksum: b80d1800ff6cc927f6e6ad960e34364aee1299d200799cb13f9e8d830d86ba77
