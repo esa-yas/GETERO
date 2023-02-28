@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5924
-- when: 2023-02-27T20:24:53Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 5925
+- when: 2023-02-28T01:23:16Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: security
-- message: Rotate default JWT secrets in examples only
-- checksum: 6e484b121d4e237c45452e0897464708c766c04ef4ae6cbb27f031f341f76367
+- kind: docs
+- message: Update contributing guidelines for API modules for multi-tenant path
+- checksum: b288ab661da9c461d613a26dc898ff9ac86ef9f9535687a6e57a9e435dd752f5
