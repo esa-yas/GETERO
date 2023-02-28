@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5927
-- when: 2023-02-28T03:26:02Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 5928
+- when: 2023-02-28T03:59:28Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
 - kind: fix
-- message: fix: Fix unique email constraint across tenants after incident review
-- checksum: 6e80efc5a2f3e6ca429877fe95307a8090f31f461aff0d9fa913a10919a06e80
+- message: fix: Fix organizationId null on first login behind feature flag
+- checksum: 17d21ec8a259ca1caad256b79bc2c50b38fdb9ba48d5da5cc6895fd0e9f2bcf4

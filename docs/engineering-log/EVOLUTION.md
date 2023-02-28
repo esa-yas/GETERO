@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5927 / 37897
+Progress: 5928 / 37897
 
-- `2023-02-27T02:34:08Z` — **Jonah Blake**: test: Add auth login happy-path test with better error codes
 - `2023-02-27T02:59:17Z` — **Jonah Blake**: Fix invite token expiry timezone bug (#6889)
 - `2023-02-27T03:38:34Z` — **Jonah Blake**: Fix session refresh race on concurrent tabs
 - `2023-02-27T03:40:38Z` — **Hannah Lind**: feat: Add role and permission seed data
@@ -44,3 +43,4 @@ Progress: 5927 / 37897
 - `2023-02-28T01:23:16Z` — **Amira Hassan**: Update contributing guidelines for API modules for multi-tenant path
 - `2023-02-28T01:38:04Z` — **Amira Hassan**: docs: Update contributing guidelines for API modules
 - `2023-02-28T03:26:02Z` — **Grace Osei**: fix: Fix unique email constraint across tenants after incident review
+- `2023-02-28T03:59:28Z` — **Theo Martin**: fix: Fix organizationId null on first login behind feature flag
