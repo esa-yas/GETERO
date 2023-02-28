@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5945
-- when: 2023-02-28T14:06:46Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 5946
+- when: 2023-02-28T15:43:34Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor tenant middleware shared helper across packages
-- checksum: 26ec9101ce3db2f656ca86d9ca52da3ddb76a4c334632891beea259eed8a7446
+- kind: fix
+- message: fix: Fix JWT expiry skew between api nodes
+- checksum: bcdd1d03e8435f993ae37ca08b4b7a08b9e2393e4d44ddb20a0a46ba77b734e7
