@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5952 / 37897
+Progress: 5953 / 37897
 
-- `2023-02-27T17:18:40Z` — **Priya Nair**: fix: Fix organizationId null on first login
 - `2023-02-27T17:28:49Z` — **Theo Martin**: Add monorepo workspace bootstrap with better error codes
 - `2023-02-27T17:33:55Z` — **Diego Alvarez**: test: Add auth login happy-path test
 - `2023-02-27T18:17:58Z` — **Diego Alvarez**: Harden password policy validation for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 5952 / 37897
 - `2023-02-28T19:09:25Z` — **Priya Nair**: feat: Add health check endpoints for API with better error codes
 - `2023-02-28T20:19:27Z` — **Hannah Lind**: Sanitize error messages in production mode
 - `2023-02-28T20:24:45Z` — **Diego Alvarez**: Fix JWT expiry skew between api nodes
+- `2023-02-28T20:37:27Z` — **Leo Petrov**: refactor: Restructure packages shared types layout behind feature flag

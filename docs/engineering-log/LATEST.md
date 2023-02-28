@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5952
-- when: 2023-02-28T20:24:45Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 5953
+- when: 2023-02-28T20:37:27Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix JWT expiry skew between api nodes
-- checksum: 218c1c59c77dab1f12c41e69cbe83235b7ebe40f4c146199f3c5aee4c2174640
+- kind: refactor
+- message: refactor: Restructure packages shared types layout behind feature flag
+- checksum: 598ce53cfca70a8e943828fbe4dd35aa753766214728fd367010ba1d4ce852a7
