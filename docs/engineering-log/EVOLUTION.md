@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5938 / 37897
+Progress: 5939 / 37897
 
-- `2023-02-27T09:30:32Z` — **Marcus Webb**: docs: Clarify local development bootstrap steps
 - `2023-02-27T09:36:52Z` — **Marcus Webb**: feat: Add tenant context resolver from JWT claims after incident review
 - `2023-02-27T09:44:27Z` — **Marcus Webb**: fix: Fix prisma client singleton hot-reload leak
 - `2023-02-27T10:21:18Z` — **Leo Petrov**: feat: Add user authentication registration endpoint after incident review
@@ -44,3 +43,4 @@ Progress: 5938 / 37897
 - `2023-02-28T10:56:38Z` — **Elena Rossi**: Simplify organization repository queries
 - `2023-02-28T11:46:14Z` — **Noah Okonkwo**: security: Sanitize error messages in production mode for multi-tenant path
 - `2023-02-28T12:45:54Z` — **Amira Hassan**: test: Add organization isolation query tests
+- `2023-02-28T12:51:09Z` — **Amira Hassan**: fix: Fix department soft-delete filtering
