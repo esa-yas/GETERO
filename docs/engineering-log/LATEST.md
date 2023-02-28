@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5933
-- when: 2023-02-28T09:56:33Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 5934
+- when: 2023-02-28T09:58:49Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: feat
-- message: Add role and permission seed data for multi-tenant path
-- checksum: 1dfc342b81d88aa7c9659bb8460b856fc92ef9e3853467c34a4d2640ab068f31
+- kind: fix
+- message: fix: Fix password hash comparison timing leak path
+- checksum: 8dd029925119643013eba08bd6d302a934930309f9ff05ba71c46fd8e39f5f1c
