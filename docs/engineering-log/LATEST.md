@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5925
-- when: 2023-02-28T01:23:16Z
+- commit_index: 5926
+- when: 2023-02-28T01:38:04Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
 - kind: docs
-- message: Update contributing guidelines for API modules for multi-tenant path
-- checksum: b288ab661da9c461d613a26dc898ff9ac86ef9f9535687a6e57a9e435dd752f5
+- message: docs: Update contributing guidelines for API modules
+- checksum: 9b7ce60ba65669004b1a8f1034cb9e11fe8c2e82edd9214f2000743e91101b14

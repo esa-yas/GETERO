@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5925 / 37897
+Progress: 5926 / 37897
 
-- `2023-02-26T19:57:12Z` — **Jonah Blake**: fix: Fix missing index on audit_logs.created_at
 - `2023-02-27T01:04:32Z` — **Jonah Blake**: Fix session refresh race on concurrent tabs behind feature flag
 - `2023-02-27T02:34:08Z` — **Jonah Blake**: test: Add auth login happy-path test with better error codes
 - `2023-02-27T02:59:17Z` — **Jonah Blake**: Fix invite token expiry timezone bug (#6889)
@@ -44,3 +43,4 @@ Progress: 5925 / 37897
 - `2023-02-27T19:12:22Z` — **Kai Nakamura**: perf: Reduce N+1 on team member listing (#6923)
 - `2023-02-27T20:24:53Z` — **Kai Nakamura**: Rotate default JWT secrets in examples only
 - `2023-02-28T01:23:16Z` — **Amira Hassan**: Update contributing guidelines for API modules for multi-tenant path
+- `2023-02-28T01:38:04Z` — **Amira Hassan**: docs: Update contributing guidelines for API modules
