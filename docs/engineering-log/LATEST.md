@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5944
-- when: 2023-02-28T13:26:52Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 5945
+- when: 2023-02-28T14:06:46Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix organizationId null on first login
-- checksum: d4e3c20d97461a2a685f2ca0d240395a8bea61f72d0b7458a222633eaea4e9c4
+- kind: refactor
+- message: refactor: Refactor tenant middleware shared helper across packages
+- checksum: 26ec9101ce3db2f656ca86d9ca52da3ddb76a4c334632891beea259eed8a7446
