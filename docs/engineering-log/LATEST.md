@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5948
-- when: 2023-02-28T17:20:24Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 5949
+- when: 2023-02-28T17:51:46Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add role and permission seed data
-- checksum: 07a366c127f8d5286f5fa7ea328b4f7d570701cfd404f36fa8826d2100d14186
+- kind: test
+- message: Add organization isolation query tests across packages
+- checksum: edce04d3ecded7de5bfdba2fc5e7b80c6e34ac2049e075979341f5fd370e4822
