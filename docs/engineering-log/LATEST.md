@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5943
-- when: 2023-02-28T13:11:31Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 5944
+- when: 2023-02-28T13:26:52Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor error response envelope format
-- checksum: f7fad45f9709ddbbd3409c1acb8fb1127b0e3b2ba2157c8674b62badf6d57b3a
+- kind: fix
+- message: fix: Fix organizationId null on first login
+- checksum: d4e3c20d97461a2a685f2ca0d240395a8bea61f72d0b7458a222633eaea4e9c4

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5943 / 37897
+Progress: 5944 / 37897
 
-- `2023-02-27T10:44:20Z` — **Theo Martin**: feat: Add RBAC middleware for protected routes
 - `2023-02-27T10:49:12Z` — **Ava Chen**: docs: Add ADR for JWT session strategy for multi-tenant path
 - `2023-02-27T12:45:16Z` — **Amira Hassan**: Add user authentication registration endpoint
 - `2023-02-27T13:45:16Z` — **Leo Petrov**: feat: Add PostgreSQL docker compose service
@@ -44,3 +43,4 @@ Progress: 5943 / 37897
 - `2023-02-28T13:00:40Z` — **Diego Alvarez**: Refactor error response envelope format
 - `2023-02-28T13:02:08Z` — **Sofia Park**: Sanitize error messages in production mode in API gateway
 - `2023-02-28T13:11:31Z` — **Sofia Park**: Refactor error response envelope format
+- `2023-02-28T13:26:52Z` — **Grace Osei**: fix: Fix organizationId null on first login
