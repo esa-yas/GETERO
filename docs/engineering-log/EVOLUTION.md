@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5958 / 37897
+Progress: 5959 / 37897
 
-- `2023-02-27T18:59:10Z` — **Riley Brooks**: Extract pagination utility for list endpoints behind feature flag
 - `2023-02-27T18:59:46Z` — **Noah Okonkwo**: Fix CORS credentials for local web origin with better error codes
 - `2023-02-27T19:11:05Z` — **Priya Nair**: Fix prisma client singleton hot-reload leak (#6921)
 - `2023-02-27T19:12:13Z` — **Amira Hassan**: Add JWT access token issuance
@@ -44,3 +43,4 @@ Progress: 5958 / 37897
 - `2023-02-28T22:27:45Z` — **Priya Nair**: refactor: Refactor auth service into modular handlers across packages
 - `2023-02-28T23:50:09Z` — **Marcus Webb**: perf: Reduce N+1 on team member listing
 - `2023-03-01T01:37:48Z` — **Grace Osei**: Fix JWT expiry skew between api nodes for multi-tenant path
+- `2023-03-01T04:05:27Z` — **Amira Hassan**: Document multi-tenancy isolation rules across packages

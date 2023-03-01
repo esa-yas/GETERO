@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5958
-- when: 2023-03-01T01:37:48Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 5959
+- when: 2023-03-01T04:05:27Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix JWT expiry skew between api nodes for multi-tenant path
-- checksum: 59bdfd07742619007fbb0008d52b15c05321ad5a6098414d87472c66e4aabec3
+- kind: docs
+- message: Document multi-tenancy isolation rules across packages
+- checksum: 1ddf8eff044b7e190e692f14b996229c2ba4362b0ce7995944b7c6840ea544db
