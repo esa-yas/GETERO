@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5965
-- when: 2023-03-01T08:28:39Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 5966
+- when: 2023-03-01T08:40:21Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix organizationId null on first login with better error codes
-- checksum: cc01c5f544a2e20f67115626c50d3d9c4197282b38525647c33ca2384e4081e4
+- kind: chore
+- message: chore: Upgrade TypeScript toolchain behind feature flag
+- checksum: 675cf16606db4232366695c082333d4cc93425e8c59eacbc84ee0c5abd4e0ea0
