@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5971
-- when: 2023-03-01T14:10:30Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 5972
+- when: 2023-03-01T14:13:00Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
 - kind: feat
-- message: Add audit log table and write helper for multi-tenant path
-- checksum: 3e54c90e8f379eccd7dd1ec61adc1b2f29ec87f38fea4e124c5545e49c4f4197
+- message: Add audit log table and write helper (#6972)
+- checksum: 67ce3cb66e2e2bb307a3b33923bb3a2efbfc80542aa83448f1e559ffde479108
