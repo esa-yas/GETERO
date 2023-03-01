@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5959
-- when: 2023-03-01T04:05:27Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 5960
+- when: 2023-03-01T05:45:45Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: docs
-- message: Document multi-tenancy isolation rules across packages
-- checksum: 1ddf8eff044b7e190e692f14b996229c2ba4362b0ce7995944b7c6840ea544db
+- kind: feat
+- message: feat: Add role and permission seed data
+- checksum: 8c5e5a559399ca5b14a530374de58c79354d2915d33bf4b48e3a1769204656a3
