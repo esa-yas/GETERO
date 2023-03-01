@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5961
-- when: 2023-03-01T07:23:21Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 5962
+- when: 2023-03-01T07:28:50Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Add ADR for JWT session strategy after incident review
-- checksum: a936ad517922e06210e17f5eb7c9a4a5bfec945eb6354ffc112f9807c6379f4b
+- kind: feat
+- message: Add OpenAPI swagger plugin registration (#6962)
+- checksum: 3bf68bfa3c5db9236e4e6277d05a5d07687cf40b6b54b70dc095853a3f9c42ec
