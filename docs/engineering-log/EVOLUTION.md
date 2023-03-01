@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5987 / 37897
+Progress: 5988 / 37897
 
-- `2023-02-28T17:20:24Z` — **Leo Petrov**: feat: Add role and permission seed data
 - `2023-02-28T17:51:46Z` — **Priya Nair**: Add organization isolation query tests across packages
 - `2023-02-28T19:09:25Z` — **Priya Nair**: feat: Add health check endpoints for API with better error codes
 - `2023-02-28T20:19:27Z` — **Hannah Lind**: Sanitize error messages in production mode
@@ -44,3 +43,4 @@ Progress: 5987 / 37897
 - `2023-03-01T20:30:41Z` — **Diego Alvarez**: docs: Clarify local development bootstrap steps behind feature flag
 - `2023-03-01T20:35:44Z` — **Kai Nakamura**: chore: Add prettier and editorconfig defaults
 - `2023-03-01T20:37:58Z` — **Priya Nair**: docs: Clarify local development bootstrap steps with better error codes
+- `2023-03-01T23:05:58Z` — **Priya Nair**: Add composite index on users.email
