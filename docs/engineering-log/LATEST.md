@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5974
-- when: 2023-03-01T16:37:22Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 5975
+- when: 2023-03-01T16:50:27Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Update contributing guidelines for API modules for multi-tenant path
-- checksum: cd2a4bccd456a59fa7d9422a27843b50201feba2842d351fa32336d227cb1a54
+- kind: security
+- message: security: Rotate default JWT secrets in examples only
+- checksum: f9b6e8b9d4396e01b9e227418ab3f4f12aa51a34c852e5307a99d9547840028f
