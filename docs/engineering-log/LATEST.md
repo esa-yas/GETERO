@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5964
-- when: 2023-03-01T08:27:39Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 5965
+- when: 2023-03-01T08:28:39Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add audit log table and write helper after incident review
-- checksum: e56d544e2a02d21fbd8c12dc28dfd9b9a05213dff5c392fd213f8577406b63a3
+- kind: fix
+- message: fix: Fix organizationId null on first login with better error codes
+- checksum: cc01c5f544a2e20f67115626c50d3d9c4197282b38525647c33ca2384e4081e4
