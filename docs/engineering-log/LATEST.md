@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5963
-- when: 2023-03-01T08:05:44Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 5964
+- when: 2023-03-01T08:27:39Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
 - kind: feat
-- message: Add structured logging with request ids
-- checksum: 29c8aeb894a6f92bce4bc97b916eb0db24a0849040f92faeee4940f44e046518
+- message: feat: Add audit log table and write helper after incident review
+- checksum: e56d544e2a02d21fbd8c12dc28dfd9b9a05213dff5c392fd213f8577406b63a3
