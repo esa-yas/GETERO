@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5977
-- when: 2023-03-01T17:29:53Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 5978
+- when: 2023-03-01T17:40:05Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Pin pnpm workspace package versions
-- checksum: dec0134e7cfbf51f804459252acb6bddcac6a1f6028c685e9fba79866a779b5d
+- kind: test
+- message: Add integration test for health endpoints
+- checksum: 7677ef48da306dc647e5736cdad3c781ebdcfa0d7f5e343f598cf6923b830ca1
