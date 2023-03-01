@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5966
-- when: 2023-03-01T08:40:21Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 5967
+- when: 2023-03-01T09:40:43Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Upgrade TypeScript toolchain behind feature flag
-- checksum: 675cf16606db4232366695c082333d4cc93425e8c59eacbc84ee0c5abd4e0ea0
+- kind: fix
+- message: fix: Fix organizationId null on first login
+- checksum: fdcccbc0c160145f7341d4e9a2aaab7b5d17818d3cc193d41ec851dda4b2b450

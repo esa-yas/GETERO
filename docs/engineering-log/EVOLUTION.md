@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5966 / 37897
+Progress: 5967 / 37897
 
-- `2023-02-28T03:26:02Z` — **Grace Osei**: fix: Fix unique email constraint across tenants after incident review
 - `2023-02-28T03:59:28Z` — **Theo Martin**: fix: Fix organizationId null on first login behind feature flag
 - `2023-02-28T07:02:22Z` — **Theo Martin**: feat: Add initial Prisma schema for organizations
 - `2023-02-28T07:03:59Z` — **Priya Nair**: chore: Sync .env.example with new auth vars
@@ -44,3 +43,4 @@ Progress: 5966 / 37897
 - `2023-03-01T08:27:39Z` — **Riley Brooks**: feat: Add audit log table and write helper after incident review
 - `2023-03-01T08:28:39Z` — **Hannah Lind**: fix: Fix organizationId null on first login with better error codes
 - `2023-03-01T08:40:21Z` — **Noah Okonkwo**: chore: Upgrade TypeScript toolchain behind feature flag
+- `2023-03-01T09:40:43Z` — **Riley Brooks**: fix: Fix organizationId null on first login
