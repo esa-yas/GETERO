@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5983
-- when: 2023-03-01T19:07:49Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 5984
+- when: 2023-03-01T20:04:00Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix department soft-delete filtering
-- checksum: bb0dd19fe5489db49cc38c7d8730668d60c92500c7ca142e3844487909878ed1
+- kind: chore
+- message: chore: Add prettier and editorconfig defaults after incident review
+- checksum: eda40957573329ee5e1443c4674c2621e953c1d282b62a8863e7f233b7361572
