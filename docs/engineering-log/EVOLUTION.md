@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5960 / 37897
+Progress: 5961 / 37897
 
-- `2023-02-27T19:11:05Z` — **Priya Nair**: Fix prisma client singleton hot-reload leak (#6921)
 - `2023-02-27T19:12:13Z` — **Amira Hassan**: Add JWT access token issuance
 - `2023-02-27T19:12:22Z` — **Kai Nakamura**: perf: Reduce N+1 on team member listing (#6923)
 - `2023-02-27T20:24:53Z` — **Kai Nakamura**: Rotate default JWT secrets in examples only
@@ -44,3 +43,4 @@ Progress: 5960 / 37897
 - `2023-03-01T01:37:48Z` — **Grace Osei**: Fix JWT expiry skew between api nodes for multi-tenant path
 - `2023-03-01T04:05:27Z` — **Amira Hassan**: Document multi-tenancy isolation rules across packages
 - `2023-03-01T05:45:45Z` — **Leo Petrov**: feat: Add role and permission seed data
+- `2023-03-01T07:23:21Z` — **Noah Okonkwo**: docs: Add ADR for JWT session strategy after incident review

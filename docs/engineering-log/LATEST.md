@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5960
-- when: 2023-03-01T05:45:45Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 5961
+- when: 2023-03-01T07:23:21Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add role and permission seed data
-- checksum: 8c5e5a559399ca5b14a530374de58c79354d2915d33bf4b48e3a1769204656a3
+- kind: docs
+- message: docs: Add ADR for JWT session strategy after incident review
+- checksum: a936ad517922e06210e17f5eb7c9a4a5bfec945eb6354ffc112f9807c6379f4b
