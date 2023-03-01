@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5976
-- when: 2023-03-01T17:15:12Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 5977
+- when: 2023-03-01T17:29:53Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: security
-- message: security: Rotate default JWT secrets in examples only
-- checksum: c7548f802a585710c668f39314926157ecfda9b0943bd40e3e07109b18b0f92b
+- kind: chore
+- message: chore: Pin pnpm workspace package versions
+- checksum: dec0134e7cfbf51f804459252acb6bddcac6a1f6028c685e9fba79866a779b5d
