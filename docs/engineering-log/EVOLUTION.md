@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6015 / 37897
+Progress: 6016 / 37897
 
-- `2023-03-01T17:15:12Z` — **Sofia Park**: security: Rotate default JWT secrets in examples only
 - `2023-03-01T17:29:53Z` — **Grace Osei**: chore: Pin pnpm workspace package versions
 - `2023-03-01T17:40:05Z` — **Marcus Webb**: Add integration test for health endpoints
 - `2023-03-01T18:00:17Z` — **Sofia Park**: feat: Add monorepo workspace bootstrap behind feature flag
@@ -44,3 +43,4 @@ Progress: 6015 / 37897
 - `2023-03-02T19:45:49Z` — **Leo Petrov**: Add organization isolation query tests with better error codes
 - `2023-03-02T20:00:47Z` — **Hannah Lind**: fix: Fix session refresh race on concurrent tabs
 - `2023-03-02T20:54:39Z` — **Ava Chen**: security: Harden password policy validation
+- `2023-03-02T22:04:17Z` — **Ava Chen**: Document multi-tenancy isolation rules
