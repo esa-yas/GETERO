@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5999
-- when: 2023-03-02T11:38:26Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 6000
+- when: 2023-03-02T13:13:45Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix invite token expiry timezone bug behind feature flag
-- checksum: 8922cdd8413b9fa599bda8fd50772be073ee26550b4d74281ececa7731e5ffb6
+- kind: refactor
+- message: Extract pagination utility for list endpoints across packages
+- checksum: 1089a3de176939835b65229cf5a2b6cab514df869e2b58396581ac1af78758d1
