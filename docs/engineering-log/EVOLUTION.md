@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5990 / 37897
+Progress: 5991 / 37897
 
-- `2023-02-28T20:19:27Z` — **Hannah Lind**: Sanitize error messages in production mode
 - `2023-02-28T20:24:45Z` — **Diego Alvarez**: Fix JWT expiry skew between api nodes
 - `2023-02-28T20:37:27Z` — **Leo Petrov**: refactor: Restructure packages shared types layout behind feature flag
 - `2023-02-28T20:53:16Z` — **Amira Hassan**: feat: Add audit log table and write helper after incident review
@@ -44,3 +43,4 @@ Progress: 5990 / 37897
 - `2023-03-01T23:05:58Z` — **Priya Nair**: Add composite index on users.email
 - `2023-03-02T05:56:49Z` — **Leo Petrov**: fix: Fix JWT expiry skew between api nodes behind feature flag
 - `2023-03-02T06:46:07Z` — **Elena Rossi**: docs: Clarify local development bootstrap steps
+- `2023-03-02T07:38:01Z` — **Priya Nair**: Reduce N+1 on team member listing behind feature flag
