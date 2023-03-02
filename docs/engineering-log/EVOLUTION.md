@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5997 / 37897
+Progress: 5998 / 37897
 
-- `2023-03-01T01:37:48Z` — **Grace Osei**: Fix JWT expiry skew between api nodes for multi-tenant path
 - `2023-03-01T04:05:27Z` — **Amira Hassan**: Document multi-tenancy isolation rules across packages
 - `2023-03-01T05:45:45Z` — **Leo Petrov**: feat: Add role and permission seed data
 - `2023-03-01T07:23:21Z` — **Noah Okonkwo**: docs: Add ADR for JWT session strategy after incident review
@@ -44,3 +43,4 @@ Progress: 5997 / 37897
 - `2023-03-02T10:42:50Z` — **Noah Okonkwo**: Fix CORS credentials for local web origin in API gateway
 - `2023-03-02T10:54:13Z` — **Jonah Blake**: Optimize organization membership lookup
 - `2023-03-02T11:10:16Z` — **Hannah Lind**: Add RBAC deny-path coverage after incident review
+- `2023-03-02T11:36:12Z` — **Sofia Park**: perf: Cache permission sets in request context behind feature flag

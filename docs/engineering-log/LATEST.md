@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5997
-- when: 2023-03-02T11:10:16Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 5998
+- when: 2023-03-02T11:36:12Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: test
-- message: Add RBAC deny-path coverage after incident review
-- checksum: 95b624e8f87433d05ed3cff5db3de53f48dc19a8a5fe599c1e3add88845fcceb
+- kind: perf
+- message: perf: Cache permission sets in request context behind feature flag
+- checksum: 4b9f07a6c857c741017b695ca3c53979bdcfbe86cdbae2351afff08319dec130
