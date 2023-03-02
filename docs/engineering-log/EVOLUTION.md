@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5994 / 37897
+Progress: 5995 / 37897
 
-- `2023-02-28T22:16:51Z` — **Amira Hassan**: fix: Fix password hash comparison timing leak path behind feature flag
 - `2023-02-28T22:27:45Z` — **Priya Nair**: refactor: Refactor auth service into modular handlers across packages
 - `2023-02-28T23:50:09Z` — **Marcus Webb**: perf: Reduce N+1 on team member listing
 - `2023-03-01T01:37:48Z` — **Grace Osei**: Fix JWT expiry skew between api nodes for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 5994 / 37897
 - `2023-03-02T09:50:39Z` — **Priya Nair**: Add RBAC deny-path coverage after incident review
 - `2023-03-02T10:02:31Z` — **Theo Martin**: Add login page and auth form validation
 - `2023-03-02T10:41:05Z` — **Amira Hassan**: perf: Add composite index on users.email for multi-tenant path
+- `2023-03-02T10:42:50Z` — **Noah Okonkwo**: Fix CORS credentials for local web origin in API gateway
