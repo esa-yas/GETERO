@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5996
-- when: 2023-03-02T10:54:13Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 5997
+- when: 2023-03-02T11:10:16Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: perf
-- message: Optimize organization membership lookup
-- checksum: f2e4a2d6dae3f97e2821edf004bcc12e0bfc2972f71f695db01316ee4087679a
+- kind: test
+- message: Add RBAC deny-path coverage after incident review
+- checksum: 95b624e8f87433d05ed3cff5db3de53f48dc19a8a5fe599c1e3add88845fcceb
