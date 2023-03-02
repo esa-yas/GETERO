@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 5988 / 37897
+Progress: 5989 / 37897
 
-- `2023-02-28T17:51:46Z` — **Priya Nair**: Add organization isolation query tests across packages
 - `2023-02-28T19:09:25Z` — **Priya Nair**: feat: Add health check endpoints for API with better error codes
 - `2023-02-28T20:19:27Z` — **Hannah Lind**: Sanitize error messages in production mode
 - `2023-02-28T20:24:45Z` — **Diego Alvarez**: Fix JWT expiry skew between api nodes
@@ -44,3 +43,4 @@ Progress: 5988 / 37897
 - `2023-03-01T20:35:44Z` — **Kai Nakamura**: chore: Add prettier and editorconfig defaults
 - `2023-03-01T20:37:58Z` — **Priya Nair**: docs: Clarify local development bootstrap steps with better error codes
 - `2023-03-01T23:05:58Z` — **Priya Nair**: Add composite index on users.email
+- `2023-03-02T05:56:49Z` — **Leo Petrov**: fix: Fix JWT expiry skew between api nodes behind feature flag
