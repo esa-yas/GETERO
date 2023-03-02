@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6010
-- when: 2023-03-02T19:18:45Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 6011
+- when: 2023-03-02T19:34:58Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add environment config validation with zod
-- checksum: 26a24702445451d3785c9aeb3e0076e488ed7fe008f5fd925f6d5be87c7c06f0
+- message: Add department model and CRUD routes for multi-tenant path
+- checksum: 34cdc97097355c30c1750c41fb8bf1aef69e6f86d200d47ac782e0d48f743c84
