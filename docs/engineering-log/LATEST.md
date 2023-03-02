@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5998
-- when: 2023-03-02T11:36:12Z
+- commit_index: 5999
+- when: 2023-03-02T11:38:26Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Cache permission sets in request context behind feature flag
-- checksum: 4b9f07a6c857c741017b695ca3c53979bdcfbe86cdbae2351afff08319dec130
+- kind: fix
+- message: Fix invite token expiry timezone bug behind feature flag
+- checksum: 8922cdd8413b9fa599bda8fd50772be073ee26550b4d74281ececa7731e5ffb6
