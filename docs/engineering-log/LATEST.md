@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6004
-- when: 2023-03-02T15:52:56Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 6005
+- when: 2023-03-02T18:28:52Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Sync .env.example with new auth vars with better error codes
-- checksum: 7e64329c6f27160bfbb9bcab1ecfa0cc5caa895ffa49a9e5af7311f500da2771
+- kind: test
+- message: test: Add RBAC deny-path coverage behind feature flag
+- checksum: faff9b67ce81a49ca7950f033190c3a8509b53fc28b3d0658a8d289ecab9b7c9
