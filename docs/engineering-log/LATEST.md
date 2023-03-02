@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6007
-- when: 2023-03-02T18:31:24Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 6008
+- when: 2023-03-02T18:40:53Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Add composite index on users.email
-- checksum: a1e60b5c4563f4f0cec76a30748127a8873ca8d0a7120a3db08707ed8adfb113
+- kind: feat
+- message: feat: Add OpenAPI swagger plugin registration for multi-tenant path
+- checksum: 2012aed8b5537f459c856fc3b9432dfb21ccd5459e66e7ba5b14d854b5e92439
