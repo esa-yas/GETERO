@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5989
-- when: 2023-03-02T05:56:49Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 5990
+- when: 2023-03-02T06:46:07Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix JWT expiry skew between api nodes behind feature flag
-- checksum: bf8a5f78c436a17889165e39b15c9ae2074313a19af315e89972c8f786732980
+- kind: docs
+- message: docs: Clarify local development bootstrap steps
+- checksum: 94f4ee4ea3f64abba353af446d8656f45cca69902745eb600572cf0489fc5eca
