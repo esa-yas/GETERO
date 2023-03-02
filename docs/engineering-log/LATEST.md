@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 5995
-- when: 2023-03-02T10:42:50Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 5996
+- when: 2023-03-02T10:54:13Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix CORS credentials for local web origin in API gateway
-- checksum: e0f1e9cec327e58b1244f996913bc50dfaafa67ed0fb0275671532c417cd5ea2
+- kind: perf
+- message: Optimize organization membership lookup
+- checksum: f2e4a2d6dae3f97e2821edf004bcc12e0bfc2972f71f695db01316ee4087679a
