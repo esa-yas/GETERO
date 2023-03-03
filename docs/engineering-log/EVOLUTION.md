@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6050 / 37897
+Progress: 6051 / 37897
 
-- `2023-03-02T19:34:58Z` — **Theo Martin**: Add department model and CRUD routes for multi-tenant path
 - `2023-03-02T19:45:42Z` — **Grace Osei**: feat: Add monorepo workspace bootstrap behind feature flag
 - `2023-03-02T19:45:49Z` — **Leo Petrov**: Add organization isolation query tests with better error codes
 - `2023-03-02T20:00:47Z` — **Hannah Lind**: fix: Fix session refresh race on concurrent tabs
@@ -44,3 +43,4 @@ Progress: 6050 / 37897
 - `2023-03-03T17:58:33Z` — **Hannah Lind**: Reduce N+1 on team member listing in API gateway
 - `2023-03-03T17:59:58Z` — **Jonah Blake**: test: Add unit tests for password hashing helpers
 - `2023-03-03T18:06:53Z` — **Grace Osei**: security: Add rate limiting to auth endpoints with better error codes
+- `2023-03-03T19:36:15Z` — **Sofia Park**: Add composite index on users.email behind feature flag
