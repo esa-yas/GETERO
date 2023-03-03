@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6041
-- when: 2023-03-03T16:14:19Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 6042
+- when: 2023-03-03T16:28:22Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: feat
-- message: Add department model and CRUD routes behind feature flag
-- checksum: cc547a46f180395381177cde7b9bc4450006e7dcedd0d7bdf559c45fc7d2c3c6
+- kind: refactor
+- message: Simplify organization repository queries with better error codes
+- checksum: afa1c3b2a30e3e26e3ec45fd4e7359077f70970eefd0df107cc0b1ceb3d2744e
