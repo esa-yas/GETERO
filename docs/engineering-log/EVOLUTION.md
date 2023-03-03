@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6023 / 37897
+Progress: 6024 / 37897
 
-- `2023-03-01T20:04:00Z` — **Amira Hassan**: chore: Add prettier and editorconfig defaults after incident review
 - `2023-03-01T20:30:41Z` — **Diego Alvarez**: docs: Clarify local development bootstrap steps behind feature flag
 - `2023-03-01T20:35:44Z` — **Kai Nakamura**: chore: Add prettier and editorconfig defaults
 - `2023-03-01T20:37:58Z` — **Priya Nair**: docs: Clarify local development bootstrap steps with better error codes
@@ -44,3 +43,4 @@ Progress: 6023 / 37897
 - `2023-03-03T03:38:13Z` — **Diego Alvarez**: test: Add organization isolation query tests
 - `2023-03-03T07:26:58Z` — **Diego Alvarez**: Reduce N+1 on team member listing behind feature flag
 - `2023-03-03T07:37:39Z` — **Elena Rossi**: docs: Add ADR for JWT session strategy with better error codes
+- `2023-03-03T08:05:37Z` — **Leo Petrov**: fix: Fix unique email constraint across tenants

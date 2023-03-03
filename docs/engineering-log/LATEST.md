@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6023
-- when: 2023-03-03T07:37:39Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 6024
+- when: 2023-03-03T08:05:37Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Add ADR for JWT session strategy with better error codes
-- checksum: ce4de0c545c0f8acfc5d34fd838cc1280ffd8b9e599814615b7d96020df3dda2
+- kind: fix
+- message: fix: Fix unique email constraint across tenants
+- checksum: c0eb1e7c668e51963a5f6d61d9f6fabf98f949d9b3a4272821b6dfb1c6a714cb
