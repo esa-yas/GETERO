@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6036 / 37897
+Progress: 6037 / 37897
 
-- `2023-03-02T11:10:16Z` — **Hannah Lind**: Add RBAC deny-path coverage after incident review
 - `2023-03-02T11:36:12Z` — **Sofia Park**: perf: Cache permission sets in request context behind feature flag
 - `2023-03-02T11:38:26Z` — **Sofia Park**: Fix invite token expiry timezone bug behind feature flag
 - `2023-03-02T13:13:45Z` — **Priya Nair**: Extract pagination utility for list endpoints across packages
@@ -44,3 +43,4 @@ Progress: 6036 / 37897
 - `2023-03-03T11:07:25Z` — **Leo Petrov**: Pin pnpm workspace package versions across packages
 - `2023-03-03T11:50:33Z` — **Riley Brooks**: Fix CORS credentials for local web origin
 - `2023-03-03T12:50:06Z` — **Jonah Blake**: Pin pnpm workspace package versions
+- `2023-03-03T13:33:16Z` — **Jonah Blake**: feat: Add monorepo workspace bootstrap in API gateway
