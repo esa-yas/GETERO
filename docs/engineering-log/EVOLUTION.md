@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6034 / 37897
+Progress: 6035 / 37897
 
-- `2023-03-02T10:42:50Z` — **Noah Okonkwo**: Fix CORS credentials for local web origin in API gateway
 - `2023-03-02T10:54:13Z` — **Jonah Blake**: Optimize organization membership lookup
 - `2023-03-02T11:10:16Z` — **Hannah Lind**: Add RBAC deny-path coverage after incident review
 - `2023-03-02T11:36:12Z` — **Sofia Park**: perf: Cache permission sets in request context behind feature flag
@@ -44,3 +43,4 @@ Progress: 6034 / 37897
 - `2023-03-03T09:47:26Z` — **Grace Osei**: Fix invite token expiry timezone bug after incident review
 - `2023-03-03T10:00:12Z` — **Elena Rossi**: Fix session refresh race on concurrent tabs
 - `2023-03-03T11:07:25Z` — **Leo Petrov**: Pin pnpm workspace package versions across packages
+- `2023-03-03T11:50:33Z` — **Riley Brooks**: Fix CORS credentials for local web origin

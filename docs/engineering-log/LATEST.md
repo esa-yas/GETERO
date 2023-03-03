@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6034
-- when: 2023-03-03T11:07:25Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 6035
+- when: 2023-03-03T11:50:33Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: chore
-- message: Pin pnpm workspace package versions across packages
-- checksum: f6eaab6c8d4e0d4607c0dea6b4ef8041660b90c25d0ae5626d6c50a4aa8cdbed
+- kind: fix
+- message: Fix CORS credentials for local web origin
+- checksum: 082bc8f7e38076a2bb197a50a6299d60da3acaaa2a58524698cd23075520d072
