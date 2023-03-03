@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6029
-- when: 2023-03-03T08:56:33Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 6030
+- when: 2023-03-03T08:58:51Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix invite token expiry timezone bug after incident review
-- checksum: 7b5e9d16e09d7b6295704d2633f8f9331178fe19c82562a52b4d4fbfbe99c594
+- kind: security
+- message: Enforce helmet security headers on API
+- checksum: 8e2d03733a3ad24fe28dfff7ca377303e88ecf1229af12b3377dd304e54b36aa
