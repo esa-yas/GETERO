@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6048
-- when: 2023-03-03T17:58:33Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 6049
+- when: 2023-03-03T17:59:58Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: perf
-- message: Reduce N+1 on team member listing in API gateway
-- checksum: 03d4f183017a4b35618ce91e0f5603e1a93d7d8d2019986fe491a3f9eb910b53
+- kind: test
+- message: test: Add unit tests for password hashing helpers
+- checksum: 301fffbbb153eb5c06994e7adba041526836bf3ea5d064e73ecd13fa18b1a2d7
