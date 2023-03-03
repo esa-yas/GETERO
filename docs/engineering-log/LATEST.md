@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6032
-- when: 2023-03-03T09:47:26Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 6033
+- when: 2023-03-03T10:00:12Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
 - kind: fix
-- message: Fix invite token expiry timezone bug after incident review
-- checksum: 81415e13c104d006fe2bf7a7e371bb7e68b308d0658396d58fda7b5ba93c9fd0
+- message: Fix session refresh race on concurrent tabs
+- checksum: 89a962efb51db8cd140d9aa3350a59ef3e536779cd3bad4ccdb02d8f18b8c5b8
