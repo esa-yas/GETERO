@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6045
-- when: 2023-03-03T17:01:00Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 6046
+- when: 2023-03-03T17:32:53Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Add prettier and editorconfig defaults
-- checksum: 09f1f37bc9a5da93735e5dc134d521efb3fecf5e83e3f51398fd960534228c9e
+- kind: feat
+- message: Add RBAC middleware for protected routes
+- checksum: f31580200c93e065f4c8b03d7792e62f4f82f781192cc6bc786fa0eb3cd7e08e
