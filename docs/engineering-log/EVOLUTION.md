@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6043 / 37897
+Progress: 6044 / 37897
 
-- `2023-03-02T15:52:56Z` — **Grace Osei**: chore: Sync .env.example with new auth vars with better error codes
 - `2023-03-02T18:28:52Z` — **Marcus Webb**: test: Add RBAC deny-path coverage behind feature flag
 - `2023-03-02T18:28:53Z` — **Ava Chen**: feat: Add initial Prisma schema for organizations for multi-tenant path
 - `2023-03-02T18:31:24Z` — **Kai Nakamura**: perf: Add composite index on users.email
@@ -44,3 +43,4 @@ Progress: 6043 / 37897
 - `2023-03-03T16:14:19Z` — **Elena Rossi**: Add department model and CRUD routes behind feature flag
 - `2023-03-03T16:28:22Z` — **Theo Martin**: Simplify organization repository queries with better error codes
 - `2023-03-03T16:51:47Z` — **Diego Alvarez**: security: Add rate limiting to auth endpoints behind feature flag
+- `2023-03-03T16:56:56Z` — **Leo Petrov**: Clarify local development bootstrap steps with better error codes
