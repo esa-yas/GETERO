@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6051 / 37897
+Progress: 6052 / 37897
 
-- `2023-03-02T19:45:42Z` — **Grace Osei**: feat: Add monorepo workspace bootstrap behind feature flag
 - `2023-03-02T19:45:49Z` — **Leo Petrov**: Add organization isolation query tests with better error codes
 - `2023-03-02T20:00:47Z` — **Hannah Lind**: fix: Fix session refresh race on concurrent tabs
 - `2023-03-02T20:54:39Z` — **Ava Chen**: security: Harden password policy validation
@@ -44,3 +43,4 @@ Progress: 6051 / 37897
 - `2023-03-03T17:59:58Z` — **Jonah Blake**: test: Add unit tests for password hashing helpers
 - `2023-03-03T18:06:53Z` — **Grace Osei**: security: Add rate limiting to auth endpoints with better error codes
 - `2023-03-03T19:36:15Z` — **Sofia Park**: Add composite index on users.email behind feature flag
+- `2023-03-03T20:26:49Z` — **Noah Okonkwo**: Add composite index on users.email in API gateway
