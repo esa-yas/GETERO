@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6030 / 37897
+Progress: 6031 / 37897
 
-- `2023-03-02T07:38:01Z` — **Priya Nair**: Reduce N+1 on team member listing behind feature flag
 - `2023-03-02T09:50:39Z` — **Priya Nair**: Add RBAC deny-path coverage after incident review
 - `2023-03-02T10:02:31Z` — **Theo Martin**: Add login page and auth form validation
 - `2023-03-02T10:41:05Z` — **Amira Hassan**: perf: Add composite index on users.email for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 6030 / 37897
 - `2023-03-03T08:52:23Z` — **Kai Nakamura**: Extract pagination utility for list endpoints (#7028)
 - `2023-03-03T08:56:33Z` — **Theo Martin**: fix: Fix invite token expiry timezone bug after incident review
 - `2023-03-03T08:58:51Z` — **Marcus Webb**: Enforce helmet security headers on API
+- `2023-03-03T09:19:55Z` — **Elena Rossi**: feat: Add tenant context resolver from JWT claims with better error codes

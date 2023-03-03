@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6030
-- when: 2023-03-03T08:58:51Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 6031
+- when: 2023-03-03T09:19:55Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: security
-- message: Enforce helmet security headers on API
-- checksum: 8e2d03733a3ad24fe28dfff7ca377303e88ecf1229af12b3377dd304e54b36aa
+- kind: feat
+- message: feat: Add tenant context resolver from JWT claims with better error codes
+- checksum: 3dd0d9f996015072a795215ef9ee8b4cbb2eab1bc98ba279c23fe75372000c78
