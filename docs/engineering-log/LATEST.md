@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6018
-- when: 2023-03-02T22:55:11Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 6019
+- when: 2023-03-03T00:11:40Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
 - kind: docs
-- message: docs: Document multi-tenancy isolation rules
-- checksum: 0e775d8d6715788ddfecda498a03cc348b495a7b11beed01fe898d66bcd0a8d5
+- message: docs: Add ADR for JWT session strategy after incident review
+- checksum: 1bf6319dd357684d67dfa343f34abec41811633a3f7079fcf6e0fe28a30a0bed
