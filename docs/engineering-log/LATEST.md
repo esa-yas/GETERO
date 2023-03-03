@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6037
-- when: 2023-03-03T13:33:16Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 6038
+- when: 2023-03-03T13:43:36Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add monorepo workspace bootstrap in API gateway
-- checksum: 49ac24984494004448615873ad873150a22f3cbf15a23ac63dc1b8cf89f0916f
+- kind: perf
+- message: perf: Cache permission sets in request context in API gateway
+- checksum: f450d369abca0753a0576bc2ee99ec34dccebf43690651fd8e438fd1a0b4c7e9
