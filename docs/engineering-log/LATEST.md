@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6021
-- when: 2023-03-03T03:38:13Z
+- commit_index: 6022
+- when: 2023-03-03T07:26:58Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add organization isolation query tests
-- checksum: 34c01b1ca0086aaf1b3ecc0886be8bf8b7c88c2eed8aabd6761482e7a59ade6d
+- kind: perf
+- message: Reduce N+1 on team member listing behind feature flag
+- checksum: 1cd5c7a2aed46ba2b7811afa22e1960d18306c936eb39a1bae54278dbdc040b4
