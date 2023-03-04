@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6063
-- when: 2023-03-04T15:20:33Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 6064
+- when: 2023-03-04T17:32:34Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix unique email constraint across tenants with better error codes
-- checksum: 4b14b2f44d97a08aad0bae41860738cabda26f0a3497c7c0094ed1b4e8792524
+- kind: chore
+- message: Add prettier and editorconfig defaults with better error codes
+- checksum: ac85f0c09c410e565c86a80f1b3d70bdd1daec2288b3c8217dee7dcb63527d17
