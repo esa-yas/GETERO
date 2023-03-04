@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6065
-- when: 2023-03-04T18:17:35Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 6066
+- when: 2023-03-04T19:31:45Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add health check endpoints for API (#7065)
-- checksum: 6f158d0a5fefe8c5e4b4f02780a9eac6c27624e5c483e2f08267346e4e89af0c
+- kind: fix
+- message: fix: Fix department soft-delete filtering across packages
+- checksum: 21f7ae3a3ff3fb648d529e995d4c448c2c693bb6227c9f29542459e3547ee9f5
