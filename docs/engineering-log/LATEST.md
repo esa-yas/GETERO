@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6060
-- when: 2023-03-04T09:09:22Z
+- commit_index: 6061
+- when: 2023-03-04T11:34:07Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add role and permission seed data behind feature flag
-- checksum: fc8c90b25a7b317be5e27ec8d83d6b465c871058dd08188995b6b1f27a592dc9
+- kind: chore
+- message: chore: Pin pnpm workspace package versions
+- checksum: d84113682e7955ab19377149e836e9986a27079669034d372530a05e4b1c568b
