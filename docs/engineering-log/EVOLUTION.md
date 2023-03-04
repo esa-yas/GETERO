@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6059 / 37897
+Progress: 6060 / 37897
 
-- `2023-03-03T00:16:39Z` — **Diego Alvarez**: fix: Fix missing index on audit_logs.created_at
 - `2023-03-03T03:38:13Z` — **Diego Alvarez**: test: Add organization isolation query tests
 - `2023-03-03T07:26:58Z` — **Diego Alvarez**: Reduce N+1 on team member listing behind feature flag
 - `2023-03-03T07:37:39Z` — **Elena Rossi**: docs: Add ADR for JWT session strategy with better error codes
@@ -44,3 +43,4 @@ Progress: 6059 / 37897
 - `2023-03-04T07:24:35Z` — **Kai Nakamura**: fix: Fix department soft-delete filtering after incident review
 - `2023-03-04T07:27:41Z` — **Kai Nakamura**: Add auth login happy-path test after incident review
 - `2023-03-04T09:04:06Z` — **Diego Alvarez**: Add role and permission seed data
+- `2023-03-04T09:09:22Z` — **Riley Brooks**: feat: Add role and permission seed data behind feature flag
