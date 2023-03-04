@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6061
-- when: 2023-03-04T11:34:07Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 6062
+- when: 2023-03-04T13:23:23Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Pin pnpm workspace package versions
-- checksum: d84113682e7955ab19377149e836e9986a27079669034d372530a05e4b1c568b
+- kind: perf
+- message: perf: Cache permission sets in request context for multi-tenant path
+- checksum: 17e7d52254b49673372ea546a54bdb982a03f66bcb79ae96b8acd0ec233c36df
