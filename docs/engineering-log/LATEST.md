@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6056
-- when: 2023-03-04T07:13:57Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 6057
+- when: 2023-03-04T07:24:35Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: feat
-- message: Add audit log table and write helper
-- checksum: 774222ed19f15826a3ef23a67984b1f0b345b9f129bfe26a3854ef20f53e5461
+- kind: fix
+- message: fix: Fix department soft-delete filtering after incident review
+- checksum: 5dd7f694a6a516802f124ed9b537bcf2e89002dc6f24e285d7ed33e45382e264
