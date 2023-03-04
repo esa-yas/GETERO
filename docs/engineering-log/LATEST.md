@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6055
-- when: 2023-03-04T05:21:20Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 6056
+- when: 2023-03-04T07:13:57Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add tenant context resolver from JWT claims behind feature flag
-- checksum: 198c0bc236ddaa727181074ef484953ce9bb92e70e3b1989b74d0870c20097c6
+- message: Add audit log table and write helper
+- checksum: 774222ed19f15826a3ef23a67984b1f0b345b9f129bfe26a3854ef20f53e5461
