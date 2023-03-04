@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6062 / 37897
+Progress: 6063 / 37897
 
-- `2023-03-03T07:37:39Z` — **Elena Rossi**: docs: Add ADR for JWT session strategy with better error codes
 - `2023-03-03T08:05:37Z` — **Leo Petrov**: fix: Fix unique email constraint across tenants
 - `2023-03-03T08:12:35Z` — **Theo Martin**: perf: Optimize organization membership lookup after incident review
 - `2023-03-03T08:42:06Z` — **Noah Okonkwo**: feat: Add activity tracking event emitter for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 6062 / 37897
 - `2023-03-04T09:09:22Z` — **Riley Brooks**: feat: Add role and permission seed data behind feature flag
 - `2023-03-04T11:34:07Z` — **Riley Brooks**: chore: Pin pnpm workspace package versions
 - `2023-03-04T13:23:23Z` — **Jonah Blake**: perf: Cache permission sets in request context for multi-tenant path
+- `2023-03-04T15:20:33Z` — **Grace Osei**: Fix unique email constraint across tenants with better error codes

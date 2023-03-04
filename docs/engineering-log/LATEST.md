@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6062
-- when: 2023-03-04T13:23:23Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 6063
+- when: 2023-03-04T15:20:33Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Cache permission sets in request context for multi-tenant path
-- checksum: 17e7d52254b49673372ea546a54bdb982a03f66bcb79ae96b8acd0ec233c36df
+- kind: fix
+- message: Fix unique email constraint across tenants with better error codes
+- checksum: 4b14b2f44d97a08aad0bae41860738cabda26f0a3497c7c0094ed1b4e8792524
