@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6058
-- when: 2023-03-04T07:27:41Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 6059
+- when: 2023-03-04T09:04:06Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: test
-- message: Add auth login happy-path test after incident review
-- checksum: 207ba2762b039204f8249dfab78ab5a77ad47cade8c80536a1bf309b3177401d
+- kind: feat
+- message: Add role and permission seed data
+- checksum: 9bb0b990a035f8fd7dd4575e6be3e465b0d5934b0cb989cf343e4a4b4e17dd48
