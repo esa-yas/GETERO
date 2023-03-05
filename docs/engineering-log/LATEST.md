@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6067
-- when: 2023-03-04T20:39:32Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 6068
+- when: 2023-03-05T02:03:51Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add environment config validation with zod
-- checksum: f655b534eba582252aa2c86def079180e319b1fea80e0e8b8e0ccf1bd5284164
+- message: Add user authentication registration endpoint with better error codes
+- checksum: d85a4154ef36ecd5a03db505e1a8f146f541462322a6051c236b72241361b7f9
