@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6073
-- when: 2023-03-05T08:30:03Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 6074
+- when: 2023-03-05T09:27:08Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: perf
-- message: Add composite index on users.email
-- checksum: a18ca56a6df5765d9ac36715679c5d9bb3ac089eed2fb01033904fcc2db7dd76
+- kind: feat
+- message: Add JWT access token issuance (#7074)
+- checksum: 4a7630c8b67e912152759fac8527c0a5862e49029ec02941910dcf2d9b54444f
