@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6079
-- when: 2023-03-05T13:45:33Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 6080
+- when: 2023-03-05T15:39:15Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
 - kind: fix
-- message: Fix CORS credentials for local web origin with better error codes
-- checksum: c2708166ce68e098ea7b31a60975dfc9a02a29dc3a3a7feaa7ce9827da52de85
+- message: Fix organizationId null on first login
+- checksum: db0966e1e4fa51665f6d7c8cd832a28d6944d9330706a3d0a18c86965fd10739
