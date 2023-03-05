@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6068 / 37897
+Progress: 6069 / 37897
 
-- `2023-03-03T08:56:33Z` — **Theo Martin**: fix: Fix invite token expiry timezone bug after incident review
 - `2023-03-03T08:58:51Z` — **Marcus Webb**: Enforce helmet security headers on API
 - `2023-03-03T09:19:55Z` — **Elena Rossi**: feat: Add tenant context resolver from JWT claims with better error codes
 - `2023-03-03T09:47:26Z` — **Grace Osei**: Fix invite token expiry timezone bug after incident review
@@ -44,3 +43,4 @@ Progress: 6068 / 37897
 - `2023-03-04T19:31:45Z` — **Leo Petrov**: fix: Fix department soft-delete filtering across packages
 - `2023-03-04T20:39:32Z` — **Riley Brooks**: feat: Add environment config validation with zod
 - `2023-03-05T02:03:51Z` — **Sofia Park**: Add user authentication registration endpoint with better error codes
+- `2023-03-05T02:54:42Z` — **Grace Osei**: Add composite index on users.email

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6068
-- when: 2023-03-05T02:03:51Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 6069
+- when: 2023-03-05T02:54:42Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: feat
-- message: Add user authentication registration endpoint with better error codes
-- checksum: d85a4154ef36ecd5a03db505e1a8f146f541462322a6051c236b72241361b7f9
+- kind: perf
+- message: Add composite index on users.email
+- checksum: 964e943c6ef7563f420efbe93004d4542b6d64de31f5668f3646dc7f1ca25731
