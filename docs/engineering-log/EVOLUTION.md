@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6069 / 37897
+Progress: 6070 / 37897
 
-- `2023-03-03T08:58:51Z` — **Marcus Webb**: Enforce helmet security headers on API
 - `2023-03-03T09:19:55Z` — **Elena Rossi**: feat: Add tenant context resolver from JWT claims with better error codes
 - `2023-03-03T09:47:26Z` — **Grace Osei**: Fix invite token expiry timezone bug after incident review
 - `2023-03-03T10:00:12Z` — **Elena Rossi**: Fix session refresh race on concurrent tabs
@@ -44,3 +43,4 @@ Progress: 6069 / 37897
 - `2023-03-04T20:39:32Z` — **Riley Brooks**: feat: Add environment config validation with zod
 - `2023-03-05T02:03:51Z` — **Sofia Park**: Add user authentication registration endpoint with better error codes
 - `2023-03-05T02:54:42Z` — **Grace Osei**: Add composite index on users.email
+- `2023-03-05T07:29:54Z` — **Kai Nakamura**: Add RBAC deny-path coverage behind feature flag
