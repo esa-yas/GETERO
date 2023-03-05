@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6080 / 37897
+Progress: 6081 / 37897
 
-- `2023-03-03T16:14:19Z` — **Elena Rossi**: Add department model and CRUD routes behind feature flag
 - `2023-03-03T16:28:22Z` — **Theo Martin**: Simplify organization repository queries with better error codes
 - `2023-03-03T16:51:47Z` — **Diego Alvarez**: security: Add rate limiting to auth endpoints behind feature flag
 - `2023-03-03T16:56:56Z` — **Leo Petrov**: Clarify local development bootstrap steps with better error codes
@@ -44,3 +43,4 @@ Progress: 6080 / 37897
 - `2023-03-05T12:24:19Z` — **Kai Nakamura**: Add role and permission seed data with better error codes
 - `2023-03-05T13:45:33Z` — **Sofia Park**: Fix CORS credentials for local web origin with better error codes
 - `2023-03-05T15:39:15Z` — **Elena Rossi**: Fix organizationId null on first login
+- `2023-03-05T18:50:17Z` — **Leo Petrov**: chore: Sync .env.example with new auth vars with better error codes
