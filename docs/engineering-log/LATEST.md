@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6076
-- when: 2023-03-05T10:57:23Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 6077
+- when: 2023-03-05T11:35:26Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add PostgreSQL docker compose service across packages
-- checksum: b7e02c24a48b5b19db84371c935276cdf183541394e7c1e6c8c4ff7ed992fafe
+- kind: perf
+- message: perf: Optimize organization membership lookup (#7077)
+- checksum: 7a9972e5000ba682d86d623e12b0d651c580f3e6c0b1740498885bd23a4baa31
