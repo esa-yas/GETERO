@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6102 / 37897
+Progress: 6103 / 37897
 
-- `2023-03-04T15:20:33Z` — **Grace Osei**: Fix unique email constraint across tenants with better error codes
 - `2023-03-04T17:32:34Z` — **Priya Nair**: Add prettier and editorconfig defaults with better error codes
 - `2023-03-04T18:17:35Z` — **Jonah Blake**: feat: Add health check endpoints for API (#7065)
 - `2023-03-04T19:31:45Z` — **Leo Petrov**: fix: Fix department soft-delete filtering across packages
@@ -44,3 +43,4 @@ Progress: 6102 / 37897
 - `2023-03-06T11:21:09Z` — **Marcus Webb**: perf: Optimize organization membership lookup in API gateway
 - `2023-03-06T12:03:57Z` — **Grace Osei**: docs: Update contributing guidelines for API modules with better error codes
 - `2023-03-06T12:38:03Z` — **Marcus Webb**: feat: Add health check endpoints for API across packages
+- `2023-03-06T12:51:18Z` — **Diego Alvarez**: Sanitize error messages in production mode (#7103)

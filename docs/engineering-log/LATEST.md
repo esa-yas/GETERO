@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6102
-- when: 2023-03-06T12:38:03Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 6103
+- when: 2023-03-06T12:51:18Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add health check endpoints for API across packages
-- checksum: f3b1822e713a0f5bbfb30d9cbdcc9ecc8209009d6323b4edcb859526c56ff987
+- kind: security
+- message: Sanitize error messages in production mode (#7103)
+- checksum: 05e9855bcaf64b20cbeb494d04d65fe2c721eda348701a618cb8266cc3385eaf
