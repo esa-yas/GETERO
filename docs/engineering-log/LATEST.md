@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6098
-- when: 2023-03-06T10:25:15Z
+- commit_index: 6099
+- when: 2023-03-06T11:20:58Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix prisma client singleton hot-reload leak
-- checksum: 6abb6a0353c1fb5458617a9860c24329fec9334bed71ebad3a93991446428f67
+- kind: security
+- message: security: Add rate limiting to auth endpoints across packages
+- checksum: 04ca1291490fca73bddfff84a5fb0497383ee0fceff7cb26481de7b5f483c2d8

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6098 / 37897
+Progress: 6099 / 37897
 
-- `2023-03-04T09:04:06Z` — **Diego Alvarez**: Add role and permission seed data
 - `2023-03-04T09:09:22Z` — **Riley Brooks**: feat: Add role and permission seed data behind feature flag
 - `2023-03-04T11:34:07Z` — **Riley Brooks**: chore: Pin pnpm workspace package versions
 - `2023-03-04T13:23:23Z` — **Jonah Blake**: perf: Cache permission sets in request context for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 6098 / 37897
 - `2023-03-06T09:55:08Z` — **Elena Rossi**: Fix unique email constraint across tenants after incident review
 - `2023-03-06T10:12:52Z` — **Elena Rossi**: fix: Fix unique email constraint across tenants
 - `2023-03-06T10:25:15Z` — **Hannah Lind**: fix: Fix prisma client singleton hot-reload leak
+- `2023-03-06T11:20:58Z` — **Hannah Lind**: security: Add rate limiting to auth endpoints across packages
