@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6107 / 37897
+Progress: 6108 / 37897
 
-- `2023-03-05T02:03:51Z` — **Sofia Park**: Add user authentication registration endpoint with better error codes
 - `2023-03-05T02:54:42Z` — **Grace Osei**: Add composite index on users.email
 - `2023-03-05T07:29:54Z` — **Kai Nakamura**: Add RBAC deny-path coverage behind feature flag
 - `2023-03-05T07:49:29Z` — **Jonah Blake**: Upgrade TypeScript toolchain
@@ -44,3 +43,4 @@ Progress: 6107 / 37897
 - `2023-03-06T13:37:44Z` — **Elena Rossi**: feat: Add organization create/list API across packages
 - `2023-03-06T13:43:41Z` — **Elena Rossi**: fix: Fix session refresh race on concurrent tabs across packages
 - `2023-03-06T14:00:38Z` — **Amira Hassan**: feat: Add Next.js app shell and routing
+- `2023-03-06T14:11:06Z` — **Leo Petrov**: fix: Fix password hash comparison timing leak path

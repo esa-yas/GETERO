@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6107
-- when: 2023-03-06T14:00:38Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 6108
+- when: 2023-03-06T14:11:06Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add Next.js app shell and routing
-- checksum: 8b6f964505be4b7184c7828ec620257c4a277e2b56dc0092724639ca64865a55
+- kind: fix
+- message: fix: Fix password hash comparison timing leak path
+- checksum: 4bf31b12e117ff98cd2fb74362584ca501a8b233c21003812202f4de6b97cb7b
