@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6118
-- when: 2023-03-06T19:54:39Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 6119
+- when: 2023-03-06T21:13:57Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: docs
-- message: Add ADR for JWT session strategy
-- checksum: dbe1a317cdee77d6b26367715a7abb22bdb5ddd221de959edfcc8cab55b64928
+- kind: feat
+- message: feat: Add login page and auth form validation behind feature flag
+- checksum: f790e2bf0735df46e20f09f1ccf5598cf727120b19c22cfe45c5c3eaa41a07cf

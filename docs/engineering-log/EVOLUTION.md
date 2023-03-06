@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6118 / 37897
+Progress: 6119 / 37897
 
-- `2023-03-05T13:45:33Z` — **Sofia Park**: Fix CORS credentials for local web origin with better error codes
 - `2023-03-05T15:39:15Z` — **Elena Rossi**: Fix organizationId null on first login
 - `2023-03-05T18:50:17Z` — **Leo Petrov**: chore: Sync .env.example with new auth vars with better error codes
 - `2023-03-05T20:07:01Z` — **Priya Nair**: Reduce N+1 on team member listing in API gateway
@@ -44,3 +43,4 @@ Progress: 6118 / 37897
 - `2023-03-06T19:23:41Z` — **Hannah Lind**: test: Add unit tests for password hashing helpers
 - `2023-03-06T19:40:20Z` — **Theo Martin**: perf: Cache permission sets in request context
 - `2023-03-06T19:54:39Z` — **Diego Alvarez**: Add ADR for JWT session strategy
+- `2023-03-06T21:13:57Z` — **Marcus Webb**: feat: Add login page and auth form validation behind feature flag
