@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6088
-- when: 2023-03-06T07:09:24Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 6089
+- when: 2023-03-06T07:44:24Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix JWT expiry skew between api nodes (#7088)
-- checksum: 986aa2c585f56df0b1426c3e855ba658702f4c26dc7d29868c99fc6c5bd2dc94
+- kind: test
+- message: test: Add unit tests for password hashing helpers with better error codes
+- checksum: 084b5c7ebfc560a955a434d386de86c3cb877d164789174a03a0bcfe222ff5e2
