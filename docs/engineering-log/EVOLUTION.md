@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6082 / 37897
+Progress: 6083 / 37897
 
-- `2023-03-03T16:51:47Z` — **Diego Alvarez**: security: Add rate limiting to auth endpoints behind feature flag
 - `2023-03-03T16:56:56Z` — **Leo Petrov**: Clarify local development bootstrap steps with better error codes
 - `2023-03-03T17:01:00Z` — **Theo Martin**: chore: Add prettier and editorconfig defaults
 - `2023-03-03T17:32:53Z` — **Kai Nakamura**: Add RBAC middleware for protected routes
@@ -44,3 +43,4 @@ Progress: 6082 / 37897
 - `2023-03-05T15:39:15Z` — **Elena Rossi**: Fix organizationId null on first login
 - `2023-03-05T18:50:17Z` — **Leo Petrov**: chore: Sync .env.example with new auth vars with better error codes
 - `2023-03-05T20:07:01Z` — **Priya Nair**: Reduce N+1 on team member listing in API gateway
+- `2023-03-06T00:18:33Z` — **Amira Hassan**: fix: Fix session refresh race on concurrent tabs with better error codes
