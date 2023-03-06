@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6106
-- when: 2023-03-06T13:43:41Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 6107
+- when: 2023-03-06T14:00:38Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix session refresh race on concurrent tabs across packages
-- checksum: 0135f747ada6532cac561e987f5e74ec9d3b56e275020cb49002cc64f490d49d
+- kind: feat
+- message: feat: Add Next.js app shell and routing
+- checksum: 8b6f964505be4b7184c7828ec620257c4a277e2b56dc0092724639ca64865a55
