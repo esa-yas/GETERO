@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6094
-- when: 2023-03-06T09:22:26Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 6095
+- when: 2023-03-06T09:22:36Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Optimize organization membership lookup
-- checksum: ad86a30c38ae159e14bb3210a4050826fd96fee9be49145951ede113397ca3e8
+- kind: feat
+- message: Add activity tracking event emitter for multi-tenant path
+- checksum: 03ba0cecdcacd3d6f687149132940f3e2f5c6b13cf418284ccb4f7303e283320
