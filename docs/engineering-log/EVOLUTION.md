@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6096 / 37897
+Progress: 6097 / 37897
 
-- `2023-03-04T07:24:35Z` — **Kai Nakamura**: fix: Fix department soft-delete filtering after incident review
 - `2023-03-04T07:27:41Z` — **Kai Nakamura**: Add auth login happy-path test after incident review
 - `2023-03-04T09:04:06Z` — **Diego Alvarez**: Add role and permission seed data
 - `2023-03-04T09:09:22Z` — **Riley Brooks**: feat: Add role and permission seed data behind feature flag
@@ -44,3 +43,4 @@ Progress: 6096 / 37897
 - `2023-03-06T09:22:26Z` — **Marcus Webb**: perf: Optimize organization membership lookup
 - `2023-03-06T09:22:36Z` — **Elena Rossi**: Add activity tracking event emitter for multi-tenant path
 - `2023-03-06T09:55:08Z` — **Elena Rossi**: Fix unique email constraint across tenants after incident review
+- `2023-03-06T10:12:52Z` — **Elena Rossi**: fix: Fix unique email constraint across tenants
