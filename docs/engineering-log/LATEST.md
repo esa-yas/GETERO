@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6113
-- when: 2023-03-06T18:15:37Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 6114
+- when: 2023-03-06T18:31:16Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
 - kind: fix
-- message: fix: Fix password hash comparison timing leak path with better error codes
-- checksum: ac29dfdc372cff89494b9d49fc9e7bd5da52b700aeae858907f2f112a8bb37de
+- message: fix: Fix password hash comparison timing leak path
+- checksum: 55a77cb105184ffacd8439f8a550723200ea0791251bfab350d576ebfdeb775d
