@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6092 / 37897
+Progress: 6093 / 37897
 
-- `2023-03-03T23:29:09Z` — **Leo Petrov**: Add ADR for JWT session strategy
 - `2023-03-04T04:28:22Z` — **Kai Nakamura**: fix: Fix CORS credentials for local web origin
 - `2023-03-04T05:21:20Z` — **Jonah Blake**: feat: Add tenant context resolver from JWT claims behind feature flag
 - `2023-03-04T07:13:57Z` — **Hannah Lind**: Add audit log table and write helper
@@ -44,3 +43,4 @@ Progress: 6092 / 37897
 - `2023-03-06T07:57:10Z` — **Hannah Lind**: fix: Fix missing index on audit_logs.created_at after incident review
 - `2023-03-06T07:57:27Z` — **Marcus Webb**: perf: Add composite index on users.email (#7091)
 - `2023-03-06T08:20:36Z` — **Grace Osei**: Add role and permission seed data in API gateway
+- `2023-03-06T09:04:45Z` — **Theo Martin**: security: Sanitize error messages in production mode for multi-tenant path
