@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6090
-- when: 2023-03-06T07:57:10Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 6091
+- when: 2023-03-06T07:57:27Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix missing index on audit_logs.created_at after incident review
-- checksum: c20d7ebc1888638f627a0b32698bc1b5524b20ad035e6c55311b810772420374
+- kind: perf
+- message: perf: Add composite index on users.email (#7091)
+- checksum: ece06639be0ada2bfd283e18559dd75861d7520b881b2d74fe2a58f1dfd6a45d

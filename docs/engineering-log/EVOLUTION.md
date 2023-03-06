@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6090 / 37897
+Progress: 6091 / 37897
 
-- `2023-03-03T19:36:15Z` — **Sofia Park**: Add composite index on users.email behind feature flag
 - `2023-03-03T20:26:49Z` — **Noah Okonkwo**: Add composite index on users.email in API gateway
 - `2023-03-03T23:29:09Z` — **Leo Petrov**: Add ADR for JWT session strategy
 - `2023-03-04T04:28:22Z` — **Kai Nakamura**: fix: Fix CORS credentials for local web origin
@@ -44,3 +43,4 @@ Progress: 6090 / 37897
 - `2023-03-06T07:09:24Z` — **Grace Osei**: fix: Fix JWT expiry skew between api nodes (#7088)
 - `2023-03-06T07:44:24Z` — **Riley Brooks**: test: Add unit tests for password hashing helpers with better error codes
 - `2023-03-06T07:57:10Z` — **Hannah Lind**: fix: Fix missing index on audit_logs.created_at after incident review
+- `2023-03-06T07:57:27Z` — **Marcus Webb**: perf: Add composite index on users.email (#7091)
