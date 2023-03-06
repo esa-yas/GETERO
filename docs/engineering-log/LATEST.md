@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6112
-- when: 2023-03-06T17:53:17Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 6113
+- when: 2023-03-06T18:15:37Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor error response envelope format with better error codes
-- checksum: e5805e5dccfda2300efb0e127356b1a7fe80aaf25681760d4fb3648c462fe717
+- kind: fix
+- message: fix: Fix password hash comparison timing leak path with better error codes
+- checksum: ac29dfdc372cff89494b9d49fc9e7bd5da52b700aeae858907f2f112a8bb37de
