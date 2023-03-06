@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6087
-- when: 2023-03-06T06:42:15Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 6088
+- when: 2023-03-06T07:09:24Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: refactor
-- message: Extract pagination utility for list endpoints across packages
-- checksum: 434491bb62d64462eb40f2b537aac8f5653a7fa6e6a0221881642308a4d14e48
+- kind: fix
+- message: fix: Fix JWT expiry skew between api nodes (#7088)
+- checksum: 986aa2c585f56df0b1426c3e855ba658702f4c26dc7d29868c99fc6c5bd2dc94

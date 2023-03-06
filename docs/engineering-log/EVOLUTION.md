@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6087 / 37897
+Progress: 6088 / 37897
 
-- `2023-03-03T17:58:33Z` — **Hannah Lind**: Reduce N+1 on team member listing in API gateway
 - `2023-03-03T17:59:58Z` — **Jonah Blake**: test: Add unit tests for password hashing helpers
 - `2023-03-03T18:06:53Z` — **Grace Osei**: security: Add rate limiting to auth endpoints with better error codes
 - `2023-03-03T19:36:15Z` — **Sofia Park**: Add composite index on users.email behind feature flag
@@ -44,3 +43,4 @@ Progress: 6087 / 37897
 - `2023-03-06T00:43:56Z` — **Jonah Blake**: feat: Add monorepo workspace bootstrap for multi-tenant path
 - `2023-03-06T04:28:40Z` — **Hannah Lind**: feat: Add department model and CRUD routes behind feature flag
 - `2023-03-06T06:42:15Z` — **Hannah Lind**: Extract pagination utility for list endpoints across packages
+- `2023-03-06T07:09:24Z` — **Grace Osei**: fix: Fix JWT expiry skew between api nodes (#7088)
