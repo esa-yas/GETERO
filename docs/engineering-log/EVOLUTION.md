@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6116 / 37897
+Progress: 6117 / 37897
 
-- `2023-03-05T11:35:26Z` — **Leo Petrov**: perf: Optimize organization membership lookup (#7077)
 - `2023-03-05T12:24:19Z` — **Kai Nakamura**: Add role and permission seed data with better error codes
 - `2023-03-05T13:45:33Z` — **Sofia Park**: Fix CORS credentials for local web origin with better error codes
 - `2023-03-05T15:39:15Z` — **Elena Rossi**: Fix organizationId null on first login
@@ -44,3 +43,4 @@ Progress: 6116 / 37897
 - `2023-03-06T18:31:16Z` — **Theo Martin**: fix: Fix password hash comparison timing leak path
 - `2023-03-06T19:18:18Z` — **Theo Martin**: test: Add unit tests for password hashing helpers for multi-tenant path
 - `2023-03-06T19:23:41Z` — **Hannah Lind**: test: Add unit tests for password hashing helpers
+- `2023-03-06T19:40:20Z` — **Theo Martin**: perf: Cache permission sets in request context
