@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6111
-- when: 2023-03-06T17:23:34Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 6112
+- when: 2023-03-06T17:53:17Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
 - kind: refactor
-- message: Refactor error response envelope format (#7111)
-- checksum: 706207b8eba4ad3a5cc666b6f0bd77aea0db758a6d60a33acf4d94af78859b01
+- message: refactor: Refactor error response envelope format with better error codes
+- checksum: e5805e5dccfda2300efb0e127356b1a7fe80aaf25681760d4fb3648c462fe717
