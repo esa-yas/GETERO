@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6144 / 37897
+Progress: 6145 / 37897
 
-- `2023-03-06T13:37:44Z` — **Elena Rossi**: feat: Add organization create/list API across packages
 - `2023-03-06T13:43:41Z` — **Elena Rossi**: fix: Fix session refresh race on concurrent tabs across packages
 - `2023-03-06T14:00:38Z` — **Amira Hassan**: feat: Add Next.js app shell and routing
 - `2023-03-06T14:11:06Z` — **Leo Petrov**: fix: Fix password hash comparison timing leak path
@@ -44,3 +43,4 @@ Progress: 6144 / 37897
 - `2023-03-07T17:32:26Z` — **Riley Brooks**: Refactor error response envelope format
 - `2023-03-07T18:46:40Z` — **Riley Brooks**: Add RBAC deny-path coverage for multi-tenant path
 - `2023-03-07T18:49:48Z` — **Marcus Webb**: fix: Fix password hash comparison timing leak path
+- `2023-03-07T20:00:19Z` — **Hannah Lind**: Fix unique email constraint across tenants in API gateway
