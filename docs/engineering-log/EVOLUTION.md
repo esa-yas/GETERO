@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6127 / 37897
+Progress: 6128 / 37897
 
-- `2023-03-06T07:09:24Z` — **Grace Osei**: fix: Fix JWT expiry skew between api nodes (#7088)
 - `2023-03-06T07:44:24Z` — **Riley Brooks**: test: Add unit tests for password hashing helpers with better error codes
 - `2023-03-06T07:57:10Z` — **Hannah Lind**: fix: Fix missing index on audit_logs.created_at after incident review
 - `2023-03-06T07:57:27Z` — **Marcus Webb**: perf: Add composite index on users.email (#7091)
@@ -44,3 +43,4 @@ Progress: 6127 / 37897
 - `2023-03-07T07:08:46Z` — **Riley Brooks**: perf: Add composite index on users.email (#7125)
 - `2023-03-07T08:02:39Z` — **Riley Brooks**: fix: Fix password hash comparison timing leak path behind feature flag
 - `2023-03-07T08:24:36Z` — **Kai Nakamura**: security: Sanitize error messages in production mode
+- `2023-03-07T08:28:18Z` — **Kai Nakamura**: test: Add unit tests for password hashing helpers for multi-tenant path
