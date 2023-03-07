@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6123
-- when: 2023-03-07T02:30:34Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 6124
+- when: 2023-03-07T05:16:42Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor tenant middleware shared helper for multi-tenant path
-- checksum: 3b5d4e0f153313b35f98d83a82da7b0371329bd54d32a6518e86b9f0405104ba
+- kind: chore
+- message: chore: Add prettier and editorconfig defaults
+- checksum: 98d638c6a327d981c333bc038d29fcaebf242dcf9b588553986d8818efa58768
