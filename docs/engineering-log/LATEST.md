@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6136
-- when: 2023-03-07T15:56:26Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 6137
+- when: 2023-03-07T15:56:38Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: test
-- message: Add integration test for health endpoints (#7136)
-- checksum: b079a362fa0942dfe657dbcb95952ed8e74e79c8a7fa8ad3d378701fba9c5dc4
+- kind: feat
+- message: Add team membership association table
+- checksum: d1d27f491bc9dece3673270a40a69a5a423ca4a985db6e84bc595597fc3f4916
