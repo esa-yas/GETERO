@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6147
-- when: 2023-03-07T20:36:16Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 6148
+- when: 2023-03-07T23:06:20Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add user authentication registration endpoint behind feature flag
-- checksum: 93bf1fd30e28e5589dbd60a08b86789facddf79b590639dfa01c213b7be45aba
+- message: Add organization create/list API behind feature flag
+- checksum: f471c39b512051e2ebfedb2880bcb73fb81ec61b31c83b41973617c06d5bb6f1
