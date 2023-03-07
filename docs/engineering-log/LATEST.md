@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6142
-- when: 2023-03-07T17:32:26Z
+- commit_index: 6143
+- when: 2023-03-07T18:46:40Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor error response envelope format
-- checksum: 6f7b1493b6607978383f4ce6a0554ace42811c2d9234ab6dae58cffe6b0a40d9
+- kind: test
+- message: Add RBAC deny-path coverage for multi-tenant path
+- checksum: cd9ab62be8580a92795d9718c8a6edb1fa9b05571350f20bab52c121a2b092a8
