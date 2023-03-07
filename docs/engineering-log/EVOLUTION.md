@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6124 / 37897
+Progress: 6125 / 37897
 
-- `2023-03-06T00:43:56Z` — **Jonah Blake**: feat: Add monorepo workspace bootstrap for multi-tenant path
 - `2023-03-06T04:28:40Z` — **Hannah Lind**: feat: Add department model and CRUD routes behind feature flag
 - `2023-03-06T06:42:15Z` — **Hannah Lind**: Extract pagination utility for list endpoints across packages
 - `2023-03-06T07:09:24Z` — **Grace Osei**: fix: Fix JWT expiry skew between api nodes (#7088)
@@ -44,3 +43,4 @@ Progress: 6124 / 37897
 - `2023-03-07T02:27:26Z` — **Ava Chen**: fix: Fix prisma client singleton hot-reload leak
 - `2023-03-07T02:30:34Z` — **Priya Nair**: refactor: Refactor tenant middleware shared helper for multi-tenant path
 - `2023-03-07T05:16:42Z` — **Leo Petrov**: chore: Add prettier and editorconfig defaults
+- `2023-03-07T07:08:46Z` — **Riley Brooks**: perf: Add composite index on users.email (#7125)

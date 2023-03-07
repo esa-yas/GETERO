@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6124
-- when: 2023-03-07T05:16:42Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 6125
+- when: 2023-03-07T07:08:46Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Add prettier and editorconfig defaults
-- checksum: 98d638c6a327d981c333bc038d29fcaebf242dcf9b588553986d8818efa58768
+- kind: perf
+- message: perf: Add composite index on users.email (#7125)
+- checksum: 3d9d0c14c96a4d6a965d556920efafdb5cc315a394d3f50a19b298934e5e7615
