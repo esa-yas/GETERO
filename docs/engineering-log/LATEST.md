@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6125
-- when: 2023-03-07T07:08:46Z
+- commit_index: 6126
+- when: 2023-03-07T08:02:39Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Add composite index on users.email (#7125)
-- checksum: 3d9d0c14c96a4d6a965d556920efafdb5cc315a394d3f50a19b298934e5e7615
+- kind: fix
+- message: fix: Fix password hash comparison timing leak path behind feature flag
+- checksum: 9e6bba679983043ae5fbe11e7e07ec0d306e098dc874e9e84b17ffd1472c7e1c
