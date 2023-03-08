@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6170
-- when: 2023-03-08T16:47:03Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 6171
+- when: 2023-03-08T17:03:39Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add organization isolation query tests
-- checksum: 6594e5c9d61fc8e4211a1d0752a241098f217fe3968cada642521eb8e08a5a08
+- kind: refactor
+- message: refactor: Simplify organization repository queries behind feature flag
+- checksum: 324a874c74529847915ba641a0a1878468baaf5b73e9987a14362855f643eca4
