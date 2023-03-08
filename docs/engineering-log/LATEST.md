@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6157
-- when: 2023-03-08T09:55:07Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 6158
+- when: 2023-03-08T10:23:36Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add initial Prisma schema for organizations in API gateway
-- checksum: c27f8258865771dbde41b25e87042ec50fe966c309b3b2306eb29400a1641136
+- kind: chore
+- message: Adjust CI cache keys for node modules with better error codes
+- checksum: e6b53f661845591c7c06e300114a80f2340d514d85ae94f536683d5a522d1c5c
