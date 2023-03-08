@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6172
-- when: 2023-03-08T17:38:32Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 6173
+- when: 2023-03-08T18:09:23Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: docs
-- message: Document architecture decision for monorepo behind feature flag
-- checksum: 7ccfa205a88ef250ea6b6df7d97dc0861f2586ff7d681e352efc54f3eec782b9
+- kind: refactor
+- message: Refactor tenant middleware shared helper for multi-tenant path
+- checksum: d944685c16e0f596a6d28bc33677be18c691c3684edd19f8638b1ef1c4cd6b86
