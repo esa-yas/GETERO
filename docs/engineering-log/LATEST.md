@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6169
-- when: 2023-03-08T16:04:31Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 6170
+- when: 2023-03-08T16:47:03Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: refactor
-- message: Restructure packages shared types layout with better error codes
-- checksum: d0bb2f694a1f07aeadba3b3e2579e37d2a34d136107478bd822ed8203cf8fec7
+- kind: test
+- message: test: Add organization isolation query tests
+- checksum: 6594e5c9d61fc8e4211a1d0752a241098f217fe3968cada642521eb8e08a5a08

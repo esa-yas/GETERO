@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6169 / 37897
+Progress: 6170 / 37897
 
-- `2023-03-07T08:51:24Z` — **Elena Rossi**: fix: Fix CORS credentials for local web origin
 - `2023-03-07T08:56:16Z` — **Elena Rossi**: chore: Upgrade TypeScript toolchain across packages
 - `2023-03-07T12:07:16Z` — **Riley Brooks**: chore: Adjust CI cache keys for node modules
 - `2023-03-07T12:43:15Z` — **Riley Brooks**: fix: Fix prisma client singleton hot-reload leak behind feature flag
@@ -44,3 +43,4 @@ Progress: 6169 / 37897
 - `2023-03-08T15:05:03Z` — **Theo Martin**: Fix department soft-delete filtering across packages
 - `2023-03-08T15:14:56Z` — **Marcus Webb**: Refactor tenant middleware shared helper
 - `2023-03-08T16:04:31Z` — **Riley Brooks**: Restructure packages shared types layout with better error codes
+- `2023-03-08T16:47:03Z` — **Hannah Lind**: test: Add organization isolation query tests
