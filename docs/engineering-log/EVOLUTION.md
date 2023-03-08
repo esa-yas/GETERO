@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6167 / 37897
+Progress: 6168 / 37897
 
-- `2023-03-07T08:28:18Z` — **Kai Nakamura**: test: Add unit tests for password hashing helpers for multi-tenant path
 - `2023-03-07T08:35:24Z` — **Riley Brooks**: feat: Add department model and CRUD routes across packages
 - `2023-03-07T08:51:24Z` — **Elena Rossi**: fix: Fix CORS credentials for local web origin
 - `2023-03-07T08:56:16Z` — **Elena Rossi**: chore: Upgrade TypeScript toolchain across packages
@@ -44,3 +43,4 @@ Progress: 6167 / 37897
 - `2023-03-08T14:09:43Z` — **Leo Petrov**: Fix session refresh race on concurrent tabs behind feature flag
 - `2023-03-08T15:02:46Z` — **Hannah Lind**: chore: Adjust CI cache keys for node modules across packages
 - `2023-03-08T15:05:03Z` — **Theo Martin**: Fix department soft-delete filtering across packages
+- `2023-03-08T15:14:56Z` — **Marcus Webb**: Refactor tenant middleware shared helper
