@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6161
-- when: 2023-03-08T11:31:51Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 6162
+- when: 2023-03-08T11:40:42Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Reduce N+1 on team member listing
-- checksum: 01cf2df83fa47a80573a6d81457daee5f29eef431e0f8894ea3e318785b99be3
+- kind: test
+- message: Add organization isolation query tests (#7162)
+- checksum: 2fbaa40b4f5baf402e0fb0318022286ed032f3db72d64a1fec436169920a1917
