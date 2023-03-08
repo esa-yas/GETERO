@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6162
-- when: 2023-03-08T11:40:42Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 6163
+- when: 2023-03-08T13:43:43Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: test
-- message: Add organization isolation query tests (#7162)
-- checksum: 2fbaa40b4f5baf402e0fb0318022286ed032f3db72d64a1fec436169920a1917
+- kind: perf
+- message: perf: Reduce N+1 on team member listing in API gateway
+- checksum: 2c592ccf8d3754092e24ae4f981bbd440c2b7cac0954d7b95b6fca5ce8f8626a
