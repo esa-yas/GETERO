@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6168 / 37897
+Progress: 6169 / 37897
 
-- `2023-03-07T08:35:24Z` — **Riley Brooks**: feat: Add department model and CRUD routes across packages
 - `2023-03-07T08:51:24Z` — **Elena Rossi**: fix: Fix CORS credentials for local web origin
 - `2023-03-07T08:56:16Z` — **Elena Rossi**: chore: Upgrade TypeScript toolchain across packages
 - `2023-03-07T12:07:16Z` — **Riley Brooks**: chore: Adjust CI cache keys for node modules
@@ -44,3 +43,4 @@ Progress: 6168 / 37897
 - `2023-03-08T15:02:46Z` — **Hannah Lind**: chore: Adjust CI cache keys for node modules across packages
 - `2023-03-08T15:05:03Z` — **Theo Martin**: Fix department soft-delete filtering across packages
 - `2023-03-08T15:14:56Z` — **Marcus Webb**: Refactor tenant middleware shared helper
+- `2023-03-08T16:04:31Z` — **Riley Brooks**: Restructure packages shared types layout with better error codes
