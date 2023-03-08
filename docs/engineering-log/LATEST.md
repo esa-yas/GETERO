@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6164
-- when: 2023-03-08T13:53:59Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 6165
+- when: 2023-03-08T14:09:43Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: docs
-- message: Clarify local development bootstrap steps
-- checksum: 27b896426f9c2cff7043d3085920e63d5882df16fac963a2cc13cf2ac2e3ff77
+- kind: fix
+- message: Fix session refresh race on concurrent tabs behind feature flag
+- checksum: 252a038ab9d269914219f77a052da5bdd7ede6bd878e0f50049b1b0e31d4e60e
