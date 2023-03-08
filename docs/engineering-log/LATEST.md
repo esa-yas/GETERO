@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6156
-- when: 2023-03-08T09:49:59Z
+- commit_index: 6157
+- when: 2023-03-08T09:55:07Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Adjust CI cache keys for node modules after incident review
-- checksum: 35814833097c151dc78bf65a0699e368513b48371f398227e53b9f38c7700718
+- kind: feat
+- message: feat: Add initial Prisma schema for organizations in API gateway
+- checksum: c27f8258865771dbde41b25e87042ec50fe966c309b3b2306eb29400a1641136
