@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6194
-- when: 2023-03-09T12:44:45Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 6195
+- when: 2023-03-09T13:19:35Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix unique email constraint across tenants
-- checksum: 75aa4b3517e527676b06c0574ff927d12b9e7b747835f39b5a902c74c04eb12e
+- kind: refactor
+- message: refactor: Refactor error response envelope format after incident review
+- checksum: 47a91972c2ccde4ff0bf623367804dfcad11221dbdcf2fb1aa1948ed9d0c8306
