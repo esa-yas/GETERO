@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6191
-- when: 2023-03-09T11:32:40Z
+- commit_index: 6192
+- when: 2023-03-09T12:38:27Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add integration test for health endpoints across packages
-- checksum: 4c476063d70c93e88b4608da495d679e382f73421ab5c842341f30a58a5c845a
+- kind: fix
+- message: fix: Fix unique email constraint across tenants behind feature flag
+- checksum: 31c0b3013a8edfb6f7081d6c62736733694830bb79b03b193c1ea63099ba80cf
