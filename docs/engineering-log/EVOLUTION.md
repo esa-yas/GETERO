@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6205 / 37897
+Progress: 6206 / 37897
 
-- `2023-03-08T15:02:46Z` — **Hannah Lind**: chore: Adjust CI cache keys for node modules across packages
 - `2023-03-08T15:05:03Z` — **Theo Martin**: Fix department soft-delete filtering across packages
 - `2023-03-08T15:14:56Z` — **Marcus Webb**: Refactor tenant middleware shared helper
 - `2023-03-08T16:04:31Z` — **Riley Brooks**: Restructure packages shared types layout with better error codes
@@ -44,3 +43,4 @@ Progress: 6205 / 37897
 - `2023-03-09T18:35:08Z` — **Hannah Lind**: Add structured logging with request ids
 - `2023-03-09T18:37:00Z` — **Theo Martin**: Refactor error response envelope format in API gateway
 - `2023-03-09T18:40:38Z` — **Noah Okonkwo**: Add integration test for health endpoints
+- `2023-03-09T18:52:02Z` — **Riley Brooks**: Pin pnpm workspace package versions
