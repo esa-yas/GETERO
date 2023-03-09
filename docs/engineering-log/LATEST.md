@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6206
-- when: 2023-03-09T18:52:02Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 6207
+- when: 2023-03-09T19:12:06Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: chore
-- message: Pin pnpm workspace package versions
-- checksum: b4261b4743214e8bcd5b854975443e8f1974930f0caba104cb32d7be3e5e7e52
+- kind: feat
+- message: Add health check endpoints for API for multi-tenant path
+- checksum: 57053523646e946f7067ae99b901e2bceae87f85d1cfb35e2ac3edafc4e4dffc
