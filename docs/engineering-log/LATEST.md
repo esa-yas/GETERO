@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6187
-- when: 2023-03-09T09:59:10Z
+- commit_index: 6188
+- when: 2023-03-09T10:26:41Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: refactor
-- message: Simplify organization repository queries
-- checksum: 3a8010f8e143e1a51c82adc800126c1f9ed4cde72b977a7f4db59fc22746b9e2
+- kind: test
+- message: test: Add integration test for health endpoints
+- checksum: f58f993a8c3c2a1a6a71e782b978bf289b606aa1e91675c45c9bc584c623dc39
