@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6201 / 37897
+Progress: 6202 / 37897
 
-- `2023-03-08T11:40:42Z` — **Amira Hassan**: Add organization isolation query tests (#7162)
 - `2023-03-08T13:43:43Z` — **Theo Martin**: perf: Reduce N+1 on team member listing in API gateway
 - `2023-03-08T13:53:59Z` — **Amira Hassan**: Clarify local development bootstrap steps
 - `2023-03-08T14:09:43Z` — **Leo Petrov**: Fix session refresh race on concurrent tabs behind feature flag
@@ -44,3 +43,4 @@ Progress: 6201 / 37897
 - `2023-03-09T14:55:16Z` — **Jonah Blake**: docs: Add ADR for JWT session strategy behind feature flag
 - `2023-03-09T15:05:25Z` — **Jonah Blake**: Document architecture decision for monorepo in API gateway
 - `2023-03-09T15:23:40Z` — **Jonah Blake**: Enforce helmet security headers on API
+- `2023-03-09T15:46:39Z` — **Ava Chen**: docs: Add ADR for JWT session strategy

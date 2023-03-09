@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6201
-- when: 2023-03-09T15:23:40Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 6202
+- when: 2023-03-09T15:46:39Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: security
-- message: Enforce helmet security headers on API
-- checksum: a14d42cc3c9969d91c6a9b0f4e4a56ce2c4ae9f1c346f4748a85c0a55519e075
+- kind: docs
+- message: docs: Add ADR for JWT session strategy
+- checksum: 0936344bad89505fb0c28a15b99ba188069a00e46f3e5a7b4d364102f3d3b4f9
