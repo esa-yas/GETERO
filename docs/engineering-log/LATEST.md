@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6185
-- when: 2023-03-09T08:58:10Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 6186
+- when: 2023-03-09T09:22:02Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add integration test for health endpoints for multi-tenant path
-- checksum: 7961bb818d27bd0b3e320de9923e65b71b270666e0d5d07888aa0848e82fc6cb
+- kind: feat
+- message: Add OpenAPI swagger plugin registration (#7186)
+- checksum: 2517352a8a26f87f3a4ec29cef8b86b5fc765d034d1193c17da403fd4eb5ecf3
