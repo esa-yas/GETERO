@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6179
-- when: 2023-03-09T02:43:05Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 6180
+- when: 2023-03-09T05:02:55Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Simplify organization repository queries behind feature flag
-- checksum: fd52e9d4b24af2e3876d3d625f23674c1d8da5fb7ee12a0bbabae2fe0335409e
+- kind: chore
+- message: chore: Adjust CI cache keys for node modules with better error codes
+- checksum: 5e6984a57fe69606d50728118c65c54bea0d552039cedcc801093b02d46228d5
