@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6199 / 37897
+Progress: 6200 / 37897
 
-- `2023-03-08T10:57:48Z` — **Riley Brooks**: Add auth login happy-path test (#7160)
 - `2023-03-08T11:31:51Z` — **Noah Okonkwo**: perf: Reduce N+1 on team member listing
 - `2023-03-08T11:40:42Z` — **Amira Hassan**: Add organization isolation query tests (#7162)
 - `2023-03-08T13:43:43Z` — **Theo Martin**: perf: Reduce N+1 on team member listing in API gateway
@@ -44,3 +43,4 @@ Progress: 6199 / 37897
 - `2023-03-09T13:45:52Z` — **Leo Petrov**: fix: Fix unique email constraint across tenants
 - `2023-03-09T13:47:41Z` — **Riley Brooks**: Add environment config validation with zod for multi-tenant path
 - `2023-03-09T14:55:16Z` — **Jonah Blake**: docs: Add ADR for JWT session strategy behind feature flag
+- `2023-03-09T15:05:25Z` — **Jonah Blake**: Document architecture decision for monorepo in API gateway
