@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6192
-- when: 2023-03-09T12:38:27Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 6193
+- when: 2023-03-09T12:43:23Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
 - kind: fix
-- message: fix: Fix unique email constraint across tenants behind feature flag
-- checksum: 31c0b3013a8edfb6f7081d6c62736733694830bb79b03b193c1ea63099ba80cf
+- message: Fix prisma client singleton hot-reload leak
+- checksum: 47af6fe07bff0184714e14f5f377729662dfd20916795b46fdbf02f1ab4a24f6
