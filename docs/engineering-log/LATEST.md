@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6198
-- when: 2023-03-09T13:47:41Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 6199
+- when: 2023-03-09T14:55:16Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: feat
-- message: Add environment config validation with zod for multi-tenant path
-- checksum: fd46ec3f1f4dd767466cf66468d0454e18a2839c83d5e1ae0fd4035d5a211227
+- kind: docs
+- message: docs: Add ADR for JWT session strategy behind feature flag
+- checksum: cd054926fe6539d19bc3c2b4c3cfd8a559cab1003df248bd77d5580078c270c4
