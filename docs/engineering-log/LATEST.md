@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6211
-- when: 2023-03-09T20:07:21Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 6212
+- when: 2023-03-09T20:20:27Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: security
-- message: Add rate limiting to auth endpoints behind feature flag
-- checksum: ed0866b7079cfa0ac95a7d32e300ce78a9463133acded9e4b94fd45207cb7b4e
+- kind: test
+- message: test: Add integration test for health endpoints in API gateway
+- checksum: f64424088dbff9601709dfaf13f2af467d7ff26908741772ff62afe48acaf61a
