@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6184
-- when: 2023-03-09T08:48:25Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 6185
+- when: 2023-03-09T08:58:10Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix department soft-delete filtering in API gateway
-- checksum: 8e0d25bb8579fb0ccecebfa2ff8e03f80eda349335ce5d56ef4d8bbb5db6c19a
+- kind: test
+- message: test: Add integration test for health endpoints for multi-tenant path
+- checksum: 7961bb818d27bd0b3e320de9923e65b71b270666e0d5d07888aa0848e82fc6cb
