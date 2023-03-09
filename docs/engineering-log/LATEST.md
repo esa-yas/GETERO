@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6208
-- when: 2023-03-09T19:22:43Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 6209
+- when: 2023-03-09T19:31:52Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add tenant context resolver from JWT claims for multi-tenant path
-- checksum: 5d69f76b1872e8ba561277b872bf80bd2f5c934c05233af7ad8a9674c9e777be
+- message: feat: Add role and permission seed data across packages
+- checksum: c792a40f4be2fe69a30cdec1e6fe7b5b5a9a4c404ff84339e3fc29dc836514f7
