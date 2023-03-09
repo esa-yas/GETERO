@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6210
-- when: 2023-03-09T19:43:29Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 6211
+- when: 2023-03-09T20:07:21Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix organizationId null on first login behind feature flag
-- checksum: 18066e1438bc24e5f6d73821d1f576c319e7ca4dc5910448036becedc2978ac6
+- kind: security
+- message: Add rate limiting to auth endpoints behind feature flag
+- checksum: ed0866b7079cfa0ac95a7d32e300ce78a9463133acded9e4b94fd45207cb7b4e
