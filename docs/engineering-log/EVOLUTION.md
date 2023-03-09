@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6183 / 37897
+Progress: 6184 / 37897
 
-- `2023-03-07T18:49:48Z` — **Marcus Webb**: fix: Fix password hash comparison timing leak path
 - `2023-03-07T20:00:19Z` — **Hannah Lind**: Fix unique email constraint across tenants in API gateway
 - `2023-03-07T20:23:31Z` — **Hannah Lind**: Add auth login happy-path test across packages
 - `2023-03-07T20:36:16Z` — **Ava Chen**: feat: Add user authentication registration endpoint behind feature flag
@@ -44,3 +43,4 @@ Progress: 6183 / 37897
 - `2023-03-09T08:00:38Z` — **Jonah Blake**: feat: Add team membership association table with better error codes
 - `2023-03-09T08:23:19Z` — **Ava Chen**: test: Add auth login happy-path test
 - `2023-03-09T08:35:31Z` — **Noah Okonkwo**: chore: Adjust CI cache keys for node modules
+- `2023-03-09T08:48:25Z` — **Ava Chen**: fix: Fix department soft-delete filtering in API gateway
