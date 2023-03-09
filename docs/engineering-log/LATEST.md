@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6202
-- when: 2023-03-09T15:46:39Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 6203
+- when: 2023-03-09T18:35:08Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Add ADR for JWT session strategy
-- checksum: 0936344bad89505fb0c28a15b99ba188069a00e46f3e5a7b4d364102f3d3b4f9
+- kind: feat
+- message: Add structured logging with request ids
+- checksum: 2227b75ebc8caa22a8c62e00688e1acbad8df63f45262bbf0f8a932c615a3548
