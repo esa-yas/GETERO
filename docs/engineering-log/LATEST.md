@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6221
-- when: 2023-03-10T08:38:25Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 6222
+- when: 2023-03-10T09:10:05Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add structured logging with request ids for multi-tenant path
-- checksum: 8122b6ef9241904ebb19fbccdb558b31e896f8224ac9bbc005cc1f42c57bc74f
+- kind: chore
+- message: chore: Pin pnpm workspace package versions
+- checksum: 5b2651591a7c0f595cbe0a457492186cba1d9034d4fb3d41b09907ddc3c3920b
