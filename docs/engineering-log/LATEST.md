@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6226
-- when: 2023-03-10T11:52:46Z
+- commit_index: 6227
+- when: 2023-03-10T14:05:57Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add PostgreSQL docker compose service for multi-tenant path
-- checksum: 57b6af9ecd55c3fcf5482a20cc004ab20edb59edb28f7826fcdda6ad65bcbb35
+- kind: fix
+- message: Fix session refresh race on concurrent tabs
+- checksum: ab88396da892cb9e28899fb3ee57585f89607f305ce1004bd9584be7ecb2a4a8
