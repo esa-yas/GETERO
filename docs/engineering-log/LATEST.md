@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6223
-- when: 2023-03-10T10:40:22Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 6224
+- when: 2023-03-10T10:54:10Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix department soft-delete filtering
-- checksum: 2edb98f93eda3cd7c6b4686958d3176c2331e13571c686efa197f6a966d2644b
+- kind: feat
+- message: feat: Add Next.js app shell and routing with better error codes
+- checksum: 1510f796615445ba80f5555dbbac2f00fd766d48a55ae293d34505c4fae97981
