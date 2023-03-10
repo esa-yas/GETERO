@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6218
-- when: 2023-03-10T07:30:40Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 6219
+- when: 2023-03-10T07:53:44Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: feat
-- message: Add RBAC middleware for protected routes in API gateway
-- checksum: 88d41574535af09c9205466fd6d33139421881c9c3c42dba933fa60a8cdf681f
+- kind: security
+- message: Rotate default JWT secrets in examples only
+- checksum: 5b7e97f9ef536e21b51e01975e9ca913792ddea6de82ca54086c0356f5e96e1e
