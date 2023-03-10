@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6217
-- when: 2023-03-10T02:32:53Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 6218
+- when: 2023-03-10T07:30:40Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add initial Prisma schema for organizations after incident review
-- checksum: 4a2b9d1c74b297ed10bbc47f05cab0178bd0d48364dbc08b35f03260427b84e1
+- message: Add RBAC middleware for protected routes in API gateway
+- checksum: 88d41574535af09c9205466fd6d33139421881c9c3c42dba933fa60a8cdf681f
