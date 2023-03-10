@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6216
-- when: 2023-03-09T23:35:52Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 6217
+- when: 2023-03-10T02:32:53Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: docs
-- message: Update contributing guidelines for API modules for multi-tenant path
-- checksum: 4c1a234152a939387f0eb5e49332ebe00d0816641a5c57c87b3970b928d4dfb3
+- kind: feat
+- message: feat: Add initial Prisma schema for organizations after incident review
+- checksum: 4a2b9d1c74b297ed10bbc47f05cab0178bd0d48364dbc08b35f03260427b84e1
