@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6225
-- when: 2023-03-10T11:12:25Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 6226
+- when: 2023-03-10T11:52:46Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: test
-- message: Add auth login happy-path test behind feature flag
-- checksum: ea539950053e7e7ef64ea7f16875fbd8c0e4656fcd0c9c3c6afea146a2828616
+- kind: feat
+- message: feat: Add PostgreSQL docker compose service for multi-tenant path
+- checksum: 57b6af9ecd55c3fcf5482a20cc004ab20edb59edb28f7826fcdda6ad65bcbb35
