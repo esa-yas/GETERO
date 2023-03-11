@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6240
-- when: 2023-03-11T16:03:35Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 6241
+- when: 2023-03-11T18:27:47Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add auth login happy-path test
-- checksum: 0f35b497148313f67cc256e997100871bfd944c3e937c5ba95220c6043994dc8
+- kind: fix
+- message: Fix unique email constraint across tenants
+- checksum: fc1caa305e2162e24ed7da1520addf1dea9f970c9a59781e9e7a6ec69c2e67a1
