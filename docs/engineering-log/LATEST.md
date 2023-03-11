@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6234
-- when: 2023-03-11T07:22:53Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 6235
+- when: 2023-03-11T07:38:51Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: feat
-- message: Add health check endpoints for API in API gateway
-- checksum: f2792cad3188b8c9c995f5256a94f62c07e1078fce3be36e48707078a046768f
+- kind: chore
+- message: Pin pnpm workspace package versions after incident review
+- checksum: 41847bc8d36eef9a8b6ad112b94b14e8f01a776f5e65e40767287eaecdbee9a5
