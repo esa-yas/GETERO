@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6233
-- when: 2023-03-11T07:21:52Z
+- commit_index: 6234
+- when: 2023-03-11T07:22:53Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add unit tests for password hashing helpers for multi-tenant path
-- checksum: 556f5377b07dffd1a9a17dca3a554db0f456e0bcc7a09d8333cae7e4a841661f
+- kind: feat
+- message: Add health check endpoints for API in API gateway
+- checksum: f2792cad3188b8c9c995f5256a94f62c07e1078fce3be36e48707078a046768f
