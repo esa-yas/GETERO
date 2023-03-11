@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6236
-- when: 2023-03-11T12:10:20Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 6237
+- when: 2023-03-11T12:24:29Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add environment config validation with zod in API gateway
-- checksum: b5e4163c257877771d362f74f03ce63e74efe551fcffa2f66115bf09faca142f
+- message: Add health check endpoints for API with better error codes
+- checksum: 05f79ce1b9502c16d0e8e91561c027b32db78e1122c0b26d0bdbfa0c1a46720d
