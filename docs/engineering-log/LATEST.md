@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6239
-- when: 2023-03-11T15:04:17Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 6240
+- when: 2023-03-11T16:03:35Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: perf
-- message: Reduce N+1 on team member listing behind feature flag
-- checksum: 56417b4ffb9c3ff5eb7ff9a3a61dd25508627614489503a2c1e8485f502389ed
+- kind: test
+- message: test: Add auth login happy-path test
+- checksum: 0f35b497148313f67cc256e997100871bfd944c3e937c5ba95220c6043994dc8
