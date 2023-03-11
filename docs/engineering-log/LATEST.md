@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6235
-- when: 2023-03-11T07:38:51Z
+- commit_index: 6236
+- when: 2023-03-11T12:10:20Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: chore
-- message: Pin pnpm workspace package versions after incident review
-- checksum: 41847bc8d36eef9a8b6ad112b94b14e8f01a776f5e65e40767287eaecdbee9a5
+- kind: feat
+- message: feat: Add environment config validation with zod in API gateway
+- checksum: b5e4163c257877771d362f74f03ce63e74efe551fcffa2f66115bf09faca142f
