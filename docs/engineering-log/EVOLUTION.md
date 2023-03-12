@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6252 / 37897
+Progress: 6253 / 37897
 
-- `2023-03-09T20:25:35Z` — **Theo Martin**: security: Add rate limiting to auth endpoints
 - `2023-03-09T20:51:37Z` — **Theo Martin**: refactor: Extract pagination utility for list endpoints in API gateway
 - `2023-03-09T20:59:56Z` — **Diego Alvarez**: test: Add integration test for health endpoints after incident review
 - `2023-03-09T23:35:52Z` — **Jonah Blake**: Update contributing guidelines for API modules for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 6252 / 37897
 - `2023-03-12T09:52:01Z` — **Priya Nair**: Document architecture decision for monorepo
 - `2023-03-12T11:31:21Z` — **Grace Osei**: feat: Add role and permission seed data
 - `2023-03-12T12:23:41Z` — **Grace Osei**: Fix department soft-delete filtering behind feature flag
+- `2023-03-12T15:33:00Z` — **Riley Brooks**: docs: Document architecture decision for monorepo

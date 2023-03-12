@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6252
-- when: 2023-03-12T12:23:41Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 6253
+- when: 2023-03-12T15:33:00Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix department soft-delete filtering behind feature flag
-- checksum: a0c3654b2fa8c2dc631fd082e50ddf535583b6ce374a67a7d8c9c256ad0a56b5
+- kind: docs
+- message: docs: Document architecture decision for monorepo
+- checksum: 828ffb82b1ec98d5aa2e0898b3dec18781a7c07a2e7283cab0e22734bef354a8
