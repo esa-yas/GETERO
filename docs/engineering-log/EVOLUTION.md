@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6258 / 37897
+Progress: 6259 / 37897
 
-- `2023-03-10T07:53:44Z` — **Riley Brooks**: Rotate default JWT secrets in examples only
 - `2023-03-10T08:04:03Z` — **Sofia Park**: Extract pagination utility for list endpoints after incident review
 - `2023-03-10T08:38:25Z` — **Theo Martin**: feat: Add structured logging with request ids for multi-tenant path
 - `2023-03-10T09:10:05Z` — **Kai Nakamura**: chore: Pin pnpm workspace package versions
@@ -44,3 +43,4 @@ Progress: 6258 / 37897
 - `2023-03-12T18:40:39Z` — **Marcus Webb**: Enforce helmet security headers on API with better error codes
 - `2023-03-12T18:47:36Z` — **Marcus Webb**: docs: Add ADR for JWT session strategy
 - `2023-03-12T20:02:09Z` — **Elena Rossi**: test: Add integration test for health endpoints across packages
+- `2023-03-12T20:29:42Z` — **Theo Martin**: fix: Fix unique email constraint across tenants

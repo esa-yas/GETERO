@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6258
-- when: 2023-03-12T20:02:09Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 6259
+- when: 2023-03-12T20:29:42Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add integration test for health endpoints across packages
-- checksum: 40a54302c1d70cc3add1ad4b327b794078fe2e8d91a1b0dac4b6f3788a1b92f7
+- kind: fix
+- message: fix: Fix unique email constraint across tenants
+- checksum: f2da2f6d2bf23e39ccf7aed232b1ecc23a19ac21e653aaee4618653c3238e1f0
