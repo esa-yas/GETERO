@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6260 / 37897
+Progress: 6261 / 37897
 
-- `2023-03-10T08:38:25Z` — **Theo Martin**: feat: Add structured logging with request ids for multi-tenant path
 - `2023-03-10T09:10:05Z` — **Kai Nakamura**: chore: Pin pnpm workspace package versions
 - `2023-03-10T10:40:22Z` — **Hannah Lind**: Fix department soft-delete filtering
 - `2023-03-10T10:54:10Z` — **Leo Petrov**: feat: Add Next.js app shell and routing with better error codes
@@ -44,3 +43,4 @@ Progress: 6260 / 37897
 - `2023-03-12T20:02:09Z` — **Elena Rossi**: test: Add integration test for health endpoints across packages
 - `2023-03-12T20:29:42Z` — **Theo Martin**: fix: Fix unique email constraint across tenants
 - `2023-03-12T20:31:55Z` — **Theo Martin**: test: Add auth login happy-path test for multi-tenant path
+- `2023-03-12T20:42:06Z` — **Kai Nakamura**: feat: Add role and permission seed data across packages
