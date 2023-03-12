@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6255
-- when: 2023-03-12T18:13:39Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 6256
+- when: 2023-03-12T18:40:39Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix invite token expiry timezone bug
-- checksum: 910e6c120c72f1eafaeec1aff341cb979c23202f706df46ffb59d966738c188c
+- kind: security
+- message: Enforce helmet security headers on API with better error codes
+- checksum: 7acd10b68322cc69c51308b9c3ee03ba239a4337b9a4d69a3ce2fd87ab4c3eaa
