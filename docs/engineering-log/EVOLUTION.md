@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6249 / 37897
+Progress: 6250 / 37897
 
-- `2023-03-09T19:43:29Z` — **Ava Chen**: fix: Fix organizationId null on first login behind feature flag
 - `2023-03-09T20:07:21Z` — **Diego Alvarez**: Add rate limiting to auth endpoints behind feature flag
 - `2023-03-09T20:20:27Z` — **Amira Hassan**: test: Add integration test for health endpoints in API gateway
 - `2023-03-09T20:25:35Z` — **Theo Martin**: security: Add rate limiting to auth endpoints
@@ -44,3 +43,4 @@ Progress: 6249 / 37897
 - `2023-03-12T07:07:45Z` — **Diego Alvarez**: Add Next.js app shell and routing behind feature flag
 - `2023-03-12T07:43:35Z` — **Diego Alvarez**: fix: Fix CORS credentials for local web origin across packages
 - `2023-03-12T08:48:04Z` — **Elena Rossi**: fix: Fix organizationId null on first login
+- `2023-03-12T09:52:01Z` — **Priya Nair**: Document architecture decision for monorepo
