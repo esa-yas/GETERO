@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6257
-- when: 2023-03-12T18:47:36Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 6258
+- when: 2023-03-12T20:02:09Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Add ADR for JWT session strategy
-- checksum: fc8a9d1aab065337a7ea17ef2fc095dcda4ea6f5745bfab41c85c9bf0b3a15e7
+- kind: test
+- message: test: Add integration test for health endpoints across packages
+- checksum: 40a54302c1d70cc3add1ad4b327b794078fe2e8d91a1b0dac4b6f3788a1b92f7
