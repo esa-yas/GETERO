@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6250
-- when: 2023-03-12T09:52:01Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 6251
+- when: 2023-03-12T11:31:21Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: docs
-- message: Document architecture decision for monorepo
-- checksum: e23bdbcad7f131a0d88750d4821204a578525b7785483e55040bc2c9bf178fb8
+- kind: feat
+- message: feat: Add role and permission seed data
+- checksum: 2a038065367cb1f804ed807f4a78f4f76e930f2e30983c4a3cf8e162cbaacec7
