@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6280 / 37897
+Progress: 6281 / 37897
 
-- `2023-03-11T18:27:47Z` — **Diego Alvarez**: Fix unique email constraint across tenants
 - `2023-03-11T18:50:16Z` — **Noah Okonkwo**: Fix JWT expiry skew between api nodes after incident review
 - `2023-03-11T22:15:27Z` — **Noah Okonkwo**: test: Add unit tests for password hashing helpers
 - `2023-03-12T00:02:30Z` — **Riley Brooks**: Add RBAC deny-path coverage
@@ -44,3 +43,4 @@ Progress: 6280 / 37897
 - `2023-03-13T14:20:46Z` — **Theo Martin**: test: Add organization isolation query tests for multi-tenant path
 - `2023-03-13T15:36:11Z` — **Amira Hassan**: Add environment config validation with zod
 - `2023-03-13T15:54:36Z` — **Sofia Park**: fix: Fix JWT expiry skew between api nodes
+- `2023-03-13T15:58:05Z` — **Marcus Webb**: perf: Add composite index on users.email
