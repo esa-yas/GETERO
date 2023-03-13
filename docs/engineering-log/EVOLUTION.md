@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6282 / 37897
+Progress: 6283 / 37897
 
-- `2023-03-11T22:15:27Z` — **Noah Okonkwo**: test: Add unit tests for password hashing helpers
 - `2023-03-12T00:02:30Z` — **Riley Brooks**: Add RBAC deny-path coverage
 - `2023-03-12T03:12:01Z` — **Elena Rossi**: fix: Fix JWT expiry skew between api nodes after incident review
 - `2023-03-12T03:22:35Z` — **Noah Okonkwo**: chore: Pin pnpm workspace package versions
@@ -44,3 +43,4 @@ Progress: 6282 / 37897
 - `2023-03-13T15:54:36Z` — **Sofia Park**: fix: Fix JWT expiry skew between api nodes
 - `2023-03-13T15:58:05Z` — **Marcus Webb**: perf: Add composite index on users.email
 - `2023-03-13T16:27:55Z` — **Sofia Park**: Add refresh token rotation scaffold
+- `2023-03-13T17:14:13Z` — **Amira Hassan**: Add composite index on users.email after incident review

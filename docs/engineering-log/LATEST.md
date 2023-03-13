@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6282
-- when: 2023-03-13T16:27:55Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 6283
+- when: 2023-03-13T17:14:13Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: feat
-- message: Add refresh token rotation scaffold
-- checksum: 978aa5d177b9e609c33bc62de3763c2c7617f9f261111b8e6f751a3637833d63
+- kind: perf
+- message: Add composite index on users.email after incident review
+- checksum: 19db2de1df1680cf509500adeff058f0d676b00ddabdf93b69bfe58e0a91688c
