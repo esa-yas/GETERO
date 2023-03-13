@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6287
-- when: 2023-03-13T19:07:15Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 6288
+- when: 2023-03-13T19:38:11Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: security
-- message: Rotate default JWT secrets in examples only
-- checksum: 75640d7fda53e9a16cdbbd9a4037c708ff280ef586edc9bd9ea66c271c97b328
+- kind: feat
+- message: Add user authentication registration endpoint
+- checksum: a6b73f9025d6863f226a6b224a3445a436b1160aec3deb0bbbafde5131cd66c5
