@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6283 / 37897
+Progress: 6284 / 37897
 
-- `2023-03-12T00:02:30Z` — **Riley Brooks**: Add RBAC deny-path coverage
 - `2023-03-12T03:12:01Z` — **Elena Rossi**: fix: Fix JWT expiry skew between api nodes after incident review
 - `2023-03-12T03:22:35Z` — **Noah Okonkwo**: chore: Pin pnpm workspace package versions
 - `2023-03-12T07:07:45Z` — **Diego Alvarez**: Add Next.js app shell and routing behind feature flag
@@ -44,3 +43,4 @@ Progress: 6283 / 37897
 - `2023-03-13T15:58:05Z` — **Marcus Webb**: perf: Add composite index on users.email
 - `2023-03-13T16:27:55Z` — **Sofia Park**: Add refresh token rotation scaffold
 - `2023-03-13T17:14:13Z` — **Amira Hassan**: Add composite index on users.email after incident review
+- `2023-03-13T17:25:14Z` — **Noah Okonkwo**: Add unit tests for password hashing helpers with better error codes

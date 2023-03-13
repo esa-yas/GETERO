@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6283
-- when: 2023-03-13T17:14:13Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 6284
+- when: 2023-03-13T17:25:14Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: perf
-- message: Add composite index on users.email after incident review
-- checksum: 19db2de1df1680cf509500adeff058f0d676b00ddabdf93b69bfe58e0a91688c
+- kind: test
+- message: Add unit tests for password hashing helpers with better error codes
+- checksum: 44e204b016589a1bffb8340b8ed5c7bba167ab2accc98068d44d965b147a23d1
