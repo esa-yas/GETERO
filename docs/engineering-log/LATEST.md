@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6275
-- when: 2023-03-13T12:42:51Z
+- commit_index: 6276
+- when: 2023-03-13T12:44:58Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
 - kind: docs
-- message: Document architecture decision for monorepo (#7275)
-- checksum: de916a34027efe837de178ee90aa88fa24e1a3e149e90d5a7c7550f8de721e8a
+- message: docs: Update contributing guidelines for API modules with better error codes
+- checksum: 19cb40f9b5f9e9051a8ad0f891c2504f97c24e76e0224e200e544040a71da40a
