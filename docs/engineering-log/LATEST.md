@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6273
-- when: 2023-03-13T10:44:04Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 6274
+- when: 2023-03-13T12:11:01Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add refresh token rotation scaffold
-- checksum: d7135133edd3ddbddf4fc97fa2195457b57b9e21ab4a35c2bb605a334ae16b24
+- kind: fix
+- message: fix: Fix missing index on audit_logs.created_at after incident review
+- checksum: 49f84f49a0c57a6360deff122b54557fb0a616018215a1f23241cdb82d7d0282
