@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6288 / 37897
+Progress: 6289 / 37897
 
-- `2023-03-12T08:48:04Z` — **Elena Rossi**: fix: Fix organizationId null on first login
 - `2023-03-12T09:52:01Z` — **Priya Nair**: Document architecture decision for monorepo
 - `2023-03-12T11:31:21Z` — **Grace Osei**: feat: Add role and permission seed data
 - `2023-03-12T12:23:41Z` — **Grace Osei**: Fix department soft-delete filtering behind feature flag
@@ -44,3 +43,4 @@ Progress: 6288 / 37897
 - `2023-03-13T18:41:38Z` — **Marcus Webb**: Add activity tracking event emitter for multi-tenant path
 - `2023-03-13T19:07:15Z` — **Diego Alvarez**: Rotate default JWT secrets in examples only
 - `2023-03-13T19:38:11Z` — **Noah Okonkwo**: Add user authentication registration endpoint
+- `2023-03-13T20:38:41Z` — **Kai Nakamura**: feat: Add user authentication registration endpoint behind feature flag

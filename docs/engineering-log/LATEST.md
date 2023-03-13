@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6288
-- when: 2023-03-13T19:38:11Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 6289
+- when: 2023-03-13T20:38:41Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
 - kind: feat
-- message: Add user authentication registration endpoint
-- checksum: a6b73f9025d6863f226a6b224a3445a436b1160aec3deb0bbbafde5131cd66c5
+- message: feat: Add user authentication registration endpoint behind feature flag
+- checksum: 3ddfac3eb380743dfa75606670def7750de7db05494a5efa4e4e37e1bda5c51b
