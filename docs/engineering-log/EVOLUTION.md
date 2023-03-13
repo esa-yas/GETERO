@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6284 / 37897
+Progress: 6285 / 37897
 
-- `2023-03-12T03:12:01Z` — **Elena Rossi**: fix: Fix JWT expiry skew between api nodes after incident review
 - `2023-03-12T03:22:35Z` — **Noah Okonkwo**: chore: Pin pnpm workspace package versions
 - `2023-03-12T07:07:45Z` — **Diego Alvarez**: Add Next.js app shell and routing behind feature flag
 - `2023-03-12T07:43:35Z` — **Diego Alvarez**: fix: Fix CORS credentials for local web origin across packages
@@ -44,3 +43,4 @@ Progress: 6284 / 37897
 - `2023-03-13T16:27:55Z` — **Sofia Park**: Add refresh token rotation scaffold
 - `2023-03-13T17:14:13Z` — **Amira Hassan**: Add composite index on users.email after incident review
 - `2023-03-13T17:25:14Z` — **Noah Okonkwo**: Add unit tests for password hashing helpers with better error codes
+- `2023-03-13T17:36:36Z` — **Elena Rossi**: Add RBAC middleware for protected routes

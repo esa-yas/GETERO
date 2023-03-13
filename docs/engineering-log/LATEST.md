@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6284
-- when: 2023-03-13T17:25:14Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 6285
+- when: 2023-03-13T17:36:36Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: test
-- message: Add unit tests for password hashing helpers with better error codes
-- checksum: 44e204b016589a1bffb8340b8ed5c7bba167ab2accc98068d44d965b147a23d1
+- kind: feat
+- message: Add RBAC middleware for protected routes
+- checksum: b89000bc17d595d51bc0cc37ed29716961d3b1c319c9fafa80f73fda0ec68140
