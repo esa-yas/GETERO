@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6296 / 37897
+Progress: 6297 / 37897
 
-- `2023-03-12T18:47:36Z` — **Marcus Webb**: docs: Add ADR for JWT session strategy
 - `2023-03-12T20:02:09Z` — **Elena Rossi**: test: Add integration test for health endpoints across packages
 - `2023-03-12T20:29:42Z` — **Theo Martin**: fix: Fix unique email constraint across tenants
 - `2023-03-12T20:31:55Z` — **Theo Martin**: test: Add auth login happy-path test for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 6296 / 37897
 - `2023-03-14T08:38:45Z` — **Elena Rossi**: Add audit log table and write helper behind feature flag
 - `2023-03-14T09:14:33Z` — **Jonah Blake**: test: Add integration test for health endpoints
 - `2023-03-14T10:07:48Z` — **Jonah Blake**: fix: Fix missing index on audit_logs.created_at across packages
+- `2023-03-14T11:28:35Z` — **Priya Nair**: test: Add RBAC deny-path coverage across packages

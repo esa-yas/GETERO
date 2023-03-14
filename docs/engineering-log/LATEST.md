@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6296
-- when: 2023-03-14T10:07:48Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 6297
+- when: 2023-03-14T11:28:35Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix missing index on audit_logs.created_at across packages
-- checksum: 79c55244085f75a2b6a65b79e0e3c7818f5275cae62d5765adfb8b20b9fb3b36
+- kind: test
+- message: test: Add RBAC deny-path coverage across packages
+- checksum: 7419f0655f9321418dd8a4097aec9172c8c657d9f513a8e8f1633bb332dd30b9
