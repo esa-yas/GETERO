@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6298 / 37897
+Progress: 6299 / 37897
 
-- `2023-03-12T20:29:42Z` — **Theo Martin**: fix: Fix unique email constraint across tenants
 - `2023-03-12T20:31:55Z` — **Theo Martin**: test: Add auth login happy-path test for multi-tenant path
 - `2023-03-12T20:42:06Z` — **Kai Nakamura**: feat: Add role and permission seed data across packages
 - `2023-03-12T20:43:04Z` — **Amira Hassan**: refactor: Refactor tenant middleware shared helper after incident review
@@ -44,3 +43,4 @@ Progress: 6298 / 37897
 - `2023-03-14T10:07:48Z` — **Jonah Blake**: fix: Fix missing index on audit_logs.created_at across packages
 - `2023-03-14T11:28:35Z` — **Priya Nair**: test: Add RBAC deny-path coverage across packages
 - `2023-03-14T11:39:02Z` — **Amira Hassan**: docs: Update contributing guidelines for API modules
+- `2023-03-14T11:40:27Z` — **Riley Brooks**: Restructure packages shared types layout across packages
