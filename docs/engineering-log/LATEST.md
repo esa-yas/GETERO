@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6299
-- when: 2023-03-14T11:40:27Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 6300
+- when: 2023-03-14T13:31:11Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: refactor
-- message: Restructure packages shared types layout across packages
-- checksum: d032bbcc3e3009c6661f6597f185211341dcb8ea8adc5e20c57bcbfa0bb759f7
+- kind: chore
+- message: chore: Add prettier and editorconfig defaults for multi-tenant path
+- checksum: b597b03927d77ce8e0574ce8178415c39212898c274cf59062c59ce8bcf4aaeb
