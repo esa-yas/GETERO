@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6310
-- when: 2023-03-14T17:30:13Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 6311
+- when: 2023-03-14T18:25:28Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: chore
-- message: Upgrade TypeScript toolchain after incident review
-- checksum: 0b55967df6417b145b2b8a4e238aa2c6d3d1d13b25048ba6a76bf273c3263807
+- kind: feat
+- message: feat: Add user authentication registration endpoint behind feature flag
+- checksum: cfc6e4cef431d05864ff9020e7f2da6f8cf84042472a1d35fe83c0380da6cc2d
