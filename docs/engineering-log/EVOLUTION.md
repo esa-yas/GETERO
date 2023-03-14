@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6305 / 37897
+Progress: 6306 / 37897
 
-- `2023-03-13T07:09:48Z` — **Grace Osei**: Add ADR for JWT session strategy
 - `2023-03-13T07:27:38Z` — **Ava Chen**: Add unit tests for password hashing helpers across packages
 - `2023-03-13T07:44:57Z` — **Priya Nair**: test: Add RBAC deny-path coverage
 - `2023-03-13T07:46:43Z` — **Priya Nair**: Add unit tests for password hashing helpers with better error codes
@@ -44,3 +43,4 @@ Progress: 6305 / 37897
 - `2023-03-14T15:01:17Z` — **Riley Brooks**: fix: Fix session refresh race on concurrent tabs
 - `2023-03-14T15:29:20Z` — **Jonah Blake**: Add monorepo workspace bootstrap with better error codes
 - `2023-03-14T16:04:32Z` — **Marcus Webb**: feat: Add organization create/list API for multi-tenant path
+- `2023-03-14T16:26:04Z` — **Kai Nakamura**: chore: Pin pnpm workspace package versions
