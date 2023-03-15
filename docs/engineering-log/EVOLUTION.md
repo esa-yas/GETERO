@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6331 / 37897
+Progress: 6332 / 37897
 
-- `2023-03-14T06:40:56Z` — **Elena Rossi**: Add user authentication registration endpoint
 - `2023-03-14T08:00:22Z` — **Leo Petrov**: Adjust CI cache keys for node modules in API gateway
 - `2023-03-14T08:38:45Z` — **Elena Rossi**: Add audit log table and write helper behind feature flag
 - `2023-03-14T09:14:33Z` — **Jonah Blake**: test: Add integration test for health endpoints
@@ -44,3 +43,4 @@ Progress: 6331 / 37897
 - `2023-03-15T14:20:43Z` — **Marcus Webb**: Sanitize error messages in production mode
 - `2023-03-15T15:28:31Z` — **Sofia Park**: Add role and permission seed data behind feature flag
 - `2023-03-15T16:07:51Z` — **Riley Brooks**: feat: Add login page and auth form validation in API gateway
+- `2023-03-15T17:24:02Z` — **Priya Nair**: fix: Fix department soft-delete filtering
