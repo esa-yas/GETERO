@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6332
-- when: 2023-03-15T17:24:02Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 6333
+- when: 2023-03-15T18:04:11Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
 - kind: fix
-- message: fix: Fix department soft-delete filtering
-- checksum: c5b9000a89e118d992a9a0f918dddfd965f0cd6f72565a3539d08ddf264d4689
+- message: fix: Fix missing index on audit_logs.created_at across packages
+- checksum: dcb919f0bef1c564331c6c11c5c27dd90a90418ce80a5d61c059eb8f7b994acd
