@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6329
-- when: 2023-03-15T14:20:43Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 6330
+- when: 2023-03-15T15:28:31Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: security
-- message: Sanitize error messages in production mode
-- checksum: 366838e302f33e34f465d93faa60a2b49ad148e81b6dc2025d7374d165e71d3e
+- kind: feat
+- message: Add role and permission seed data behind feature flag
+- checksum: c670e18a2d759638a669fe1d8ff52dcb8e1f346fb65a09505cd60ca272064e0b
