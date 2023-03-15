@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6333
-- when: 2023-03-15T18:04:11Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 6334
+- when: 2023-03-15T19:04:06Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix missing index on audit_logs.created_at across packages
-- checksum: dcb919f0bef1c564331c6c11c5c27dd90a90418ce80a5d61c059eb8f7b994acd
+- kind: feat
+- message: Add health check endpoints for API
+- checksum: 6b263fbeac7fed96230fed7fe6f3c5ee1ee366afe0f5048d63ea096ddcfc455e
