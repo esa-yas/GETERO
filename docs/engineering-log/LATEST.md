@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6322
-- when: 2023-03-15T09:46:15Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 6323
+- when: 2023-03-15T10:08:16Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix invite token expiry timezone bug with better error codes
-- checksum: ec575390c7ddfdd88e221ece15dd12370d5726de5f66fffc5fb5367776dccbeb
+- kind: feat
+- message: feat: Add structured logging with request ids for multi-tenant path
+- checksum: aa181d46e323f5cfc1e39bd7c7ff48793756c330747047d80350040f0556b87e
