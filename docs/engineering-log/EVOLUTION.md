@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6319 / 37897
+Progress: 6320 / 37897
 
-- `2023-03-13T15:54:36Z` — **Sofia Park**: fix: Fix JWT expiry skew between api nodes
 - `2023-03-13T15:58:05Z` — **Marcus Webb**: perf: Add composite index on users.email
 - `2023-03-13T16:27:55Z` — **Sofia Park**: Add refresh token rotation scaffold
 - `2023-03-13T17:14:13Z` — **Amira Hassan**: Add composite index on users.email after incident review
@@ -44,3 +43,4 @@ Progress: 6319 / 37897
 - `2023-03-15T04:01:01Z` — **Theo Martin**: Add refresh token rotation scaffold for multi-tenant path
 - `2023-03-15T05:33:49Z` — **Theo Martin**: Add rate limiting to auth endpoints
 - `2023-03-15T05:44:50Z` — **Marcus Webb**: Add OpenAPI swagger plugin registration for multi-tenant path
+- `2023-03-15T08:45:23Z` — **Jonah Blake**: fix: Fix organizationId null on first login

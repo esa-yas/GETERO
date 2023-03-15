@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6319
-- when: 2023-03-15T05:44:50Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 6320
+- when: 2023-03-15T08:45:23Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: feat
-- message: Add OpenAPI swagger plugin registration for multi-tenant path
-- checksum: 4224f7636f1672e7ea2ee5b6676f186a4594de623e4aed794b3e3b40dff82320
+- kind: fix
+- message: fix: Fix organizationId null on first login
+- checksum: 17e9b4f5a1551e070e384b2cf066fbef80ea73eb1ff558f835fb8d01e45af147
