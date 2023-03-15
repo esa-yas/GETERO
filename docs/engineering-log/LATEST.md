@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6321
-- when: 2023-03-15T09:18:48Z
+- commit_index: 6322
+- when: 2023-03-15T09:46:15Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor tenant middleware shared helper with better error codes
-- checksum: 72ea7ebe91a78ac20a2b551dd0254294aec6a13a58df0fbd0595d01eddbb515f
+- kind: fix
+- message: Fix invite token expiry timezone bug with better error codes
+- checksum: ec575390c7ddfdd88e221ece15dd12370d5726de5f66fffc5fb5367776dccbeb
