@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6318
-- when: 2023-03-15T05:33:49Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 6319
+- when: 2023-03-15T05:44:50Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: security
-- message: Add rate limiting to auth endpoints
-- checksum: ed0d9360275eb4dcebd97abcc3679736306554abd4477cadc071454474224258
+- kind: feat
+- message: Add OpenAPI swagger plugin registration for multi-tenant path
+- checksum: 4224f7636f1672e7ea2ee5b6676f186a4594de623e4aed794b3e3b40dff82320
