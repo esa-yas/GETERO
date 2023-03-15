@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6320
-- when: 2023-03-15T08:45:23Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 6321
+- when: 2023-03-15T09:18:48Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix organizationId null on first login
-- checksum: 17e9b4f5a1551e070e384b2cf066fbef80ea73eb1ff558f835fb8d01e45af147
+- kind: refactor
+- message: refactor: Refactor tenant middleware shared helper with better error codes
+- checksum: 72ea7ebe91a78ac20a2b551dd0254294aec6a13a58df0fbd0595d01eddbb515f
