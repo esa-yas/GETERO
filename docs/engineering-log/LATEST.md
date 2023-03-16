@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6368
-- when: 2023-03-16T16:56:17Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 6369
+- when: 2023-03-16T17:00:48Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor auth service into modular handlers with better error codes
-- checksum: 32859e0c7a9330080ceb62a6bd74ea8bc32be30499b103311a0e41af600159b6
+- kind: feat
+- message: Add user authentication registration endpoint (#7369)
+- checksum: 29ecf927fd18ba22ffc04db32d7bf4b1cea04339e253618b9bac2cd42ca26fa9
