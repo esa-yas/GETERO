@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6357 / 37897
+Progress: 6358 / 37897
 
-- `2023-03-15T05:33:49Z` — **Theo Martin**: Add rate limiting to auth endpoints
 - `2023-03-15T05:44:50Z` — **Marcus Webb**: Add OpenAPI swagger plugin registration for multi-tenant path
 - `2023-03-15T08:45:23Z` — **Jonah Blake**: fix: Fix organizationId null on first login
 - `2023-03-15T09:18:48Z` — **Diego Alvarez**: refactor: Refactor tenant middleware shared helper with better error codes
@@ -44,3 +43,4 @@ Progress: 6357 / 37897
 - `2023-03-16T11:55:27Z` — **Jonah Blake**: docs: Document architecture decision for monorepo in API gateway
 - `2023-03-16T11:55:29Z` — **Theo Martin**: fix: Fix invite token expiry timezone bug
 - `2023-03-16T12:20:21Z` — **Amira Hassan**: Adjust CI cache keys for node modules behind feature flag
+- `2023-03-16T13:14:22Z` — **Jonah Blake**: Add auth login happy-path test behind feature flag
