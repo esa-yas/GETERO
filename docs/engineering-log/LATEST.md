@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6373
-- when: 2023-03-16T19:00:37Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 6374
+- when: 2023-03-16T19:58:33Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add user authentication registration endpoint with better error codes
-- checksum: 2ce4967f1f2f66745fcb0a3c4319e071827e087ffb0248c8d69c981ad24bbd26
+- kind: refactor
+- message: Refactor error response envelope format with better error codes
+- checksum: 674aeaddf5f7267264e84e313e6c630fcc8abdb4954d63fce9306dc5249912e4
