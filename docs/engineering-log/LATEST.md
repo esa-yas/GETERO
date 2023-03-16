@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6346
-- when: 2023-03-16T05:16:27Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 6347
+- when: 2023-03-16T08:08:03Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix password hash comparison timing leak path behind feature flag
-- checksum: c5c5d7e659a09d11f0eccce31cc451b23584d539a8b1e94778df134869eae06d
+- kind: security
+- message: Enforce helmet security headers on API
+- checksum: 47b6f365bf97cb79acba9dc205003924203cbe27b6939dc6f07ae8905a2c17f3
