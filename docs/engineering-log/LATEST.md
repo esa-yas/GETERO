@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6361
-- when: 2023-03-16T13:51:25Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 6362
+- when: 2023-03-16T14:18:17Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Add ADR for JWT session strategy behind feature flag
-- checksum: 2d3c7d3a4d129c4964248e859f33e9d409f9aa475819557b440c60702e494d5f
+- kind: chore
+- message: chore: Add prettier and editorconfig defaults behind feature flag
+- checksum: 61c116ed118bb0db3e74c09e09813273a70aeabfed5918418b2435e104e07120
