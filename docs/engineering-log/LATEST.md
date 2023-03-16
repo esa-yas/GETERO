@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6356
-- when: 2023-03-16T11:55:29Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 6357
+- when: 2023-03-16T12:20:21Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix invite token expiry timezone bug
-- checksum: 1badc8696d729297c7d05e6961442cfab637f4fb8a5cdeed4777189614fbc996
+- kind: chore
+- message: Adjust CI cache keys for node modules behind feature flag
+- checksum: 9707563aaab428c9b885b801b1dee2b029ca5cd9bd88e70b6301c9eaad6921d2
