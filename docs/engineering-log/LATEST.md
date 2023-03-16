@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6337
-- when: 2023-03-15T23:49:58Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 6338
+- when: 2023-03-16T00:31:30Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add auth login happy-path test
-- checksum: 58d07de1df41ec44c2412175c351aaaafa3b23a0eeb4f7dd30c2a736a009ee18
+- kind: feat
+- message: feat: Add monorepo workspace bootstrap for multi-tenant path
+- checksum: d7c0963e2ee289579d7cfca5b53e9f5744209aa10f41b1e8de52d26cebdca8c9
