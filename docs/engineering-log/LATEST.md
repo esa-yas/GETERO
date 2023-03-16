@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6369
-- when: 2023-03-16T17:00:48Z
+- commit_index: 6370
+- when: 2023-03-16T17:01:35Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
 - kind: feat
-- message: Add user authentication registration endpoint (#7369)
-- checksum: 29ecf927fd18ba22ffc04db32d7bf4b1cea04339e253618b9bac2cd42ca26fa9
+- message: feat: Add initial Prisma schema for organizations
+- checksum: e928def40bf32aaaa6d6758457ab43a253cd7f0c48a3dcab1f8c255d08cbb68f
