@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6338 / 37897
+Progress: 6339 / 37897
 
-- `2023-03-14T11:40:27Z` — **Riley Brooks**: Restructure packages shared types layout across packages
 - `2023-03-14T13:31:11Z` — **Sofia Park**: chore: Add prettier and editorconfig defaults for multi-tenant path
 - `2023-03-14T14:54:12Z` — **Riley Brooks**: feat: Add department model and CRUD routes in API gateway
 - `2023-03-14T14:54:52Z` — **Theo Martin**: Fix unique email constraint across tenants
@@ -44,3 +43,4 @@ Progress: 6338 / 37897
 - `2023-03-15T23:29:01Z` — **Noah Okonkwo**: Fix prisma client singleton hot-reload leak (#7336)
 - `2023-03-15T23:49:58Z` — **Jonah Blake**: test: Add auth login happy-path test
 - `2023-03-16T00:31:30Z` — **Noah Okonkwo**: feat: Add monorepo workspace bootstrap for multi-tenant path
+- `2023-03-16T00:33:47Z` — **Priya Nair**: docs: Update contributing guidelines for API modules for multi-tenant path
