@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6359 / 37897
+Progress: 6360 / 37897
 
-- `2023-03-15T08:45:23Z` — **Jonah Blake**: fix: Fix organizationId null on first login
 - `2023-03-15T09:18:48Z` — **Diego Alvarez**: refactor: Refactor tenant middleware shared helper with better error codes
 - `2023-03-15T09:46:15Z` — **Diego Alvarez**: Fix invite token expiry timezone bug with better error codes
 - `2023-03-15T10:08:16Z` — **Riley Brooks**: feat: Add structured logging with request ids for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 6359 / 37897
 - `2023-03-16T12:20:21Z` — **Amira Hassan**: Adjust CI cache keys for node modules behind feature flag
 - `2023-03-16T13:14:22Z` — **Jonah Blake**: Add auth login happy-path test behind feature flag
 - `2023-03-16T13:30:22Z` — **Riley Brooks**: Add unit tests for password hashing helpers across packages
+- `2023-03-16T13:44:37Z` — **Diego Alvarez**: docs: Add ADR for JWT session strategy across packages
