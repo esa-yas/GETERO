@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6347
-- when: 2023-03-16T08:08:03Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 6348
+- when: 2023-03-16T08:13:23Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: security
-- message: Enforce helmet security headers on API
-- checksum: 47b6f365bf97cb79acba9dc205003924203cbe27b6939dc6f07ae8905a2c17f3
+- kind: feat
+- message: feat: Add team membership association table with better error codes
+- checksum: 3ced86bfe4b3b53f2206f7d9da237d5d30d08d16b3a9fdd2cab0d1a8e8549a06
