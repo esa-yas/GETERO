@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6352
-- when: 2023-03-16T09:57:08Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 6353
+- when: 2023-03-16T11:23:56Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: security
-- message: Harden password policy validation
-- checksum: 8ce1a0982cc86f8cda14d55f5b7c79bb621480c78a429993697cc5ff780bb037
+- kind: feat
+- message: feat: Add environment config validation with zod across packages
+- checksum: 0869808fef570d47a450b2d592f9505898f0600758eb539cb3c8c6a6fb5f75b8
