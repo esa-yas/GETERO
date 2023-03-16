@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6353
-- when: 2023-03-16T11:23:56Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 6354
+- when: 2023-03-16T11:50:06Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add environment config validation with zod across packages
-- checksum: 0869808fef570d47a450b2d592f9505898f0600758eb539cb3c8c6a6fb5f75b8
+- kind: docs
+- message: docs: Document architecture decision for monorepo for multi-tenant path
+- checksum: e2a3fff295ca2a190195ae453bb00cbc933014ce4fc8171cab08c636ed70bbff
