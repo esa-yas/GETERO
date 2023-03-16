@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6371
-- when: 2023-03-16T17:19:19Z
+- commit_index: 6372
+- when: 2023-03-16T18:39:58Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Update contributing guidelines for API modules across packages
-- checksum: 012ea2404ac4a5df0c1801a1741777da3df9f399638f26bb49468b84172eec5c
+- kind: feat
+- message: Add PostgreSQL docker compose service
+- checksum: a5c0cc714f9169817fbf1807c3839b4ef40c1b2cf2c900352226d97b06aeead3
