@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6355 / 37897
+Progress: 6356 / 37897
 
-- `2023-03-15T00:50:05Z` — **Sofia Park**: feat: Add refresh token rotation scaffold with better error codes
 - `2023-03-15T04:01:01Z` — **Theo Martin**: Add refresh token rotation scaffold for multi-tenant path
 - `2023-03-15T05:33:49Z` — **Theo Martin**: Add rate limiting to auth endpoints
 - `2023-03-15T05:44:50Z` — **Marcus Webb**: Add OpenAPI swagger plugin registration for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 6355 / 37897
 - `2023-03-16T11:23:56Z` — **Leo Petrov**: feat: Add environment config validation with zod across packages
 - `2023-03-16T11:50:06Z` — **Riley Brooks**: docs: Document architecture decision for monorepo for multi-tenant path
 - `2023-03-16T11:55:27Z` — **Jonah Blake**: docs: Document architecture decision for monorepo in API gateway
+- `2023-03-16T11:55:29Z` — **Theo Martin**: fix: Fix invite token expiry timezone bug

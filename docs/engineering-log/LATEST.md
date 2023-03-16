@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6355
-- when: 2023-03-16T11:55:27Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 6356
+- when: 2023-03-16T11:55:29Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Document architecture decision for monorepo in API gateway
-- checksum: e16b1bf83ec90c5000088513046c6117559531d22bf28a53c5463f663b1938a6
+- kind: fix
+- message: fix: Fix invite token expiry timezone bug
+- checksum: 1badc8696d729297c7d05e6961442cfab637f4fb8a5cdeed4777189614fbc996
