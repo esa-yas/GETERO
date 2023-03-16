@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6340
-- when: 2023-03-16T01:33:07Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 6341
+- when: 2023-03-16T01:46:16Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add user authentication registration endpoint
-- checksum: 26db3436f2647ff2df08b0961c10ffd4cb6ef4b3d7f28088e985eb981594bde3
+- kind: fix
+- message: fix: Fix department soft-delete filtering
+- checksum: ef24eeffd9b497a2b3cd9aca7a14b0dab2b13494f052b0859655cddd5474af1c

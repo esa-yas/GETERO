@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6340 / 37897
+Progress: 6341 / 37897
 
-- `2023-03-14T14:54:12Z` — **Riley Brooks**: feat: Add department model and CRUD routes in API gateway
 - `2023-03-14T14:54:52Z` — **Theo Martin**: Fix unique email constraint across tenants
 - `2023-03-14T15:01:17Z` — **Riley Brooks**: fix: Fix session refresh race on concurrent tabs
 - `2023-03-14T15:29:20Z` — **Jonah Blake**: Add monorepo workspace bootstrap with better error codes
@@ -44,3 +43,4 @@ Progress: 6340 / 37897
 - `2023-03-16T00:31:30Z` — **Noah Okonkwo**: feat: Add monorepo workspace bootstrap for multi-tenant path
 - `2023-03-16T00:33:47Z` — **Priya Nair**: docs: Update contributing guidelines for API modules for multi-tenant path
 - `2023-03-16T01:33:07Z` — **Grace Osei**: feat: Add user authentication registration endpoint
+- `2023-03-16T01:46:16Z` — **Theo Martin**: fix: Fix department soft-delete filtering
