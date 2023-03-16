@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6354 / 37897
+Progress: 6355 / 37897
 
-- `2023-03-14T22:35:40Z` — **Leo Petrov**: Adjust CI cache keys for node modules for multi-tenant path
 - `2023-03-15T00:50:05Z` — **Sofia Park**: feat: Add refresh token rotation scaffold with better error codes
 - `2023-03-15T04:01:01Z` — **Theo Martin**: Add refresh token rotation scaffold for multi-tenant path
 - `2023-03-15T05:33:49Z` — **Theo Martin**: Add rate limiting to auth endpoints
@@ -44,3 +43,4 @@ Progress: 6354 / 37897
 - `2023-03-16T09:57:08Z` — **Ava Chen**: Harden password policy validation
 - `2023-03-16T11:23:56Z` — **Leo Petrov**: feat: Add environment config validation with zod across packages
 - `2023-03-16T11:50:06Z` — **Riley Brooks**: docs: Document architecture decision for monorepo for multi-tenant path
+- `2023-03-16T11:55:27Z` — **Jonah Blake**: docs: Document architecture decision for monorepo in API gateway
