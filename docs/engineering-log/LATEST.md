@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6393
-- when: 2023-03-17T12:55:26Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 6394
+- when: 2023-03-17T13:18:12Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: chore
-- message: Upgrade TypeScript toolchain (#7393)
-- checksum: 2438cb72a881c91a457d3b3f9ab8767b04e9f7091d59a8305ceb861deedc1168
+- kind: feat
+- message: feat: Add initial Prisma schema for organizations behind feature flag
+- checksum: 814fd0d4ea723623f6b275bd1b3609bbf627ec361858cb6ee257d86c5d594c04
