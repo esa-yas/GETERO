@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6384
-- when: 2023-03-17T08:20:27Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 6385
+- when: 2023-03-17T08:24:28Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add Next.js app shell and routing (#7384)
-- checksum: 18f7735c2d07fdc00726a8afadaf46822432fe2ce9ba519f45efb12464acf054
+- kind: test
+- message: Add auth login happy-path test for multi-tenant path
+- checksum: 22eae075dfdd46dad8b7a5622d3c4eb600c741152734c4c18b49880627c196e1
