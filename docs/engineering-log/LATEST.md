@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6401
-- when: 2023-03-17T16:49:29Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 6402
+- when: 2023-03-17T17:16:36Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add organization create/list API after incident review
-- checksum: c6539f18d6f2fed69ec8bd313e1c651eccfecb57f7559c9f24dcf052e190eaec
+- kind: test
+- message: test: Add RBAC deny-path coverage
+- checksum: 8722f4c4e61b45fd48894898944d41a1c06b22a83d94df32e2754e12f33909d9
