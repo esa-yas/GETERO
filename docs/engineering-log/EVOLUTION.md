@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6395 / 37897
+Progress: 6396 / 37897
 
-- `2023-03-16T11:55:29Z` — **Theo Martin**: fix: Fix invite token expiry timezone bug
 - `2023-03-16T12:20:21Z` — **Amira Hassan**: Adjust CI cache keys for node modules behind feature flag
 - `2023-03-16T13:14:22Z` — **Jonah Blake**: Add auth login happy-path test behind feature flag
 - `2023-03-16T13:30:22Z` — **Riley Brooks**: Add unit tests for password hashing helpers across packages
@@ -44,3 +43,4 @@ Progress: 6395 / 37897
 - `2023-03-17T12:55:26Z` — **Diego Alvarez**: Upgrade TypeScript toolchain (#7393)
 - `2023-03-17T13:18:12Z` — **Kai Nakamura**: feat: Add initial Prisma schema for organizations behind feature flag
 - `2023-03-17T14:14:28Z` — **Elena Rossi**: feat: Add login page and auth form validation with better error codes
+- `2023-03-17T14:23:17Z` — **Elena Rossi**: Sanitize error messages in production mode with better error codes
