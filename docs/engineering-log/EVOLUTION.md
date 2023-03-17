@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6381 / 37897
+Progress: 6382 / 37897
 
-- `2023-03-16T01:55:56Z` — **Theo Martin**: Add audit log table and write helper
 - `2023-03-16T03:16:59Z` — **Amira Hassan**: chore: Upgrade TypeScript toolchain in API gateway
 - `2023-03-16T03:34:15Z` — **Diego Alvarez**: fix: Fix password hash comparison timing leak path after incident review
 - `2023-03-16T04:37:19Z` — **Marcus Webb**: fix: Fix unique email constraint across tenants behind feature flag
@@ -44,3 +43,4 @@ Progress: 6381 / 37897
 - `2023-03-17T04:33:39Z` — **Leo Petrov**: Fix missing index on audit_logs.created_at across packages
 - `2023-03-17T07:01:07Z` — **Leo Petrov**: fix: Fix password hash comparison timing leak path in API gateway
 - `2023-03-17T07:22:45Z` — **Hannah Lind**: Fix invite token expiry timezone bug (#7381)
+- `2023-03-17T07:30:49Z` — **Kai Nakamura**: fix: Fix unique email constraint across tenants

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6381
-- when: 2023-03-17T07:22:45Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 6382
+- when: 2023-03-17T07:30:49Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
 - kind: fix
-- message: Fix invite token expiry timezone bug (#7381)
-- checksum: 6aaa6ad3a42d7ac8da12287524bfb79c623fa459be599f1a21392d4ced7b3bea
+- message: fix: Fix unique email constraint across tenants
+- checksum: 0b96dc43eaef6bd061ee5270eff5a7b8158413eefade16b8ca90a46dace647b1
