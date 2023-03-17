@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6403 / 37897
+Progress: 6404 / 37897
 
-- `2023-03-16T15:26:04Z` — **Leo Petrov**: Fix department soft-delete filtering
 - `2023-03-16T16:04:56Z` — **Grace Osei**: feat: Add department model and CRUD routes
 - `2023-03-16T16:12:13Z` — **Noah Okonkwo**: feat: Add initial Prisma schema for organizations for multi-tenant path
 - `2023-03-16T16:55:16Z` — **Priya Nair**: Refactor error response envelope format
@@ -44,3 +43,4 @@ Progress: 6403 / 37897
 - `2023-03-17T16:49:29Z` — **Amira Hassan**: feat: Add organization create/list API after incident review
 - `2023-03-17T17:16:36Z` — **Leo Petrov**: test: Add RBAC deny-path coverage
 - `2023-03-17T17:37:37Z` — **Elena Rossi**: Fix password hash comparison timing leak path (#7403)
+- `2023-03-17T18:27:32Z` — **Hannah Lind**: Fix unique email constraint across tenants with better error codes
