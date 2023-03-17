@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6379 / 37897
+Progress: 6380 / 37897
 
-- `2023-03-16T01:33:07Z` — **Grace Osei**: feat: Add user authentication registration endpoint
 - `2023-03-16T01:46:16Z` — **Theo Martin**: fix: Fix department soft-delete filtering
 - `2023-03-16T01:55:56Z` — **Theo Martin**: Add audit log table and write helper
 - `2023-03-16T03:16:59Z` — **Amira Hassan**: chore: Upgrade TypeScript toolchain in API gateway
@@ -44,3 +43,4 @@ Progress: 6379 / 37897
 - `2023-03-16T23:09:59Z` — **Kai Nakamura**: feat: Add environment config validation with zod
 - `2023-03-17T01:53:51Z` — **Riley Brooks**: Cache permission sets in request context behind feature flag
 - `2023-03-17T04:33:39Z` — **Leo Petrov**: Fix missing index on audit_logs.created_at across packages
+- `2023-03-17T07:01:07Z` — **Leo Petrov**: fix: Fix password hash comparison timing leak path in API gateway

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6379
-- when: 2023-03-17T04:33:39Z
+- commit_index: 6380
+- when: 2023-03-17T07:01:07Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
 - kind: fix
-- message: Fix missing index on audit_logs.created_at across packages
-- checksum: 33b1d9b1ce2056a4faa13b18a90ec6c57c631fdafe5e45f118f971e277d858f1
+- message: fix: Fix password hash comparison timing leak path in API gateway
+- checksum: 42c602a8ebcb400355fc6fb9d0021a92e2fe504ba655b831acd76f3aadff2821
