@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6382
-- when: 2023-03-17T07:30:49Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 6383
+- when: 2023-03-17T07:36:15Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix unique email constraint across tenants
-- checksum: 0b96dc43eaef6bd061ee5270eff5a7b8158413eefade16b8ca90a46dace647b1
+- kind: docs
+- message: Add ADR for JWT session strategy across packages
+- checksum: 2373914524fa89c1c538d41e93a892759ed5e5f5c5b623ad6f483d55a34b674e
