@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6386
-- when: 2023-03-17T09:10:27Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 6387
+- when: 2023-03-17T11:03:27Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix JWT expiry skew between api nodes across packages
-- checksum: eea42e68c5e57e2964bb9b14e78cd2df1e20c31b30e029d684f40b4350d06ddd
+- kind: chore
+- message: Sync .env.example with new auth vars after incident review
+- checksum: 54a09c40205e79a6a1aeae50395d5c24c52189b43a5ad333f598c6b3577838fc
