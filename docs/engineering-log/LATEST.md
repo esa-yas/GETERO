@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6412
-- when: 2023-03-17T23:12:53Z
+- commit_index: 6413
+- when: 2023-03-17T23:23:06Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add unit tests for password hashing helpers (#7412)
-- checksum: 14005cab40cf311a91b66e46a59edf6935caf9471e6464cc535b31864e28fd03
+- kind: fix
+- message: Fix session refresh race on concurrent tabs in API gateway
+- checksum: 12cb32b467a0c8d231121ec041f33578aa4b309d929f9af3d61ed9f1d07efa32
