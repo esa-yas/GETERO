@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6387
-- when: 2023-03-17T11:03:27Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 6388
+- when: 2023-03-17T11:21:46Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: chore
-- message: Sync .env.example with new auth vars after incident review
-- checksum: 54a09c40205e79a6a1aeae50395d5c24c52189b43a5ad333f598c6b3577838fc
+- kind: test
+- message: Add organization isolation query tests
+- checksum: 4a20fd28a53040b279ae1e478df85e27c8e4263f77a4790d963b2085b7653078
