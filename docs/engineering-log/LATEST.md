@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6406
-- when: 2023-03-17T19:53:58Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 6407
+- when: 2023-03-17T20:34:51Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix JWT expiry skew between api nodes
-- checksum: ad1ded08b4b8fdd90a291e2c2a8d7de987a1d66de8dedb84b53424285750aa28
+- kind: security
+- message: Sanitize error messages in production mode
+- checksum: 4f734fcb8e446e5dac90ab3f1e38da8b2d87aba3b8daf782f5c0bc39c4acb93c
