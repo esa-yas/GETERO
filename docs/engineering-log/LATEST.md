@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6409
-- when: 2023-03-17T21:08:03Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 6410
+- when: 2023-03-17T22:31:10Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: feat
-- message: Add health check endpoints for API
-- checksum: 9628a6ee5e2aedfd92e5e6ca3ef9bc8a6a00f65a9c33afc442b1f34d78ab90ea
+- kind: test
+- message: Add integration test for health endpoints
+- checksum: 3430f713247b0b8f4eb45d500a7d22ec396c50a5091ea152eea1deb8f371afa0
