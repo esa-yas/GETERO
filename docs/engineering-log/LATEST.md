@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6405
-- when: 2023-03-17T19:08:50Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 6406
+- when: 2023-03-17T19:53:58Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add auth login happy-path test in API gateway
-- checksum: f9652361b5de6f60f4fa1669b9e15781bc7921297d0916d4ed4aca60e114e9a6
+- kind: fix
+- message: fix: Fix JWT expiry skew between api nodes
+- checksum: ad1ded08b4b8fdd90a291e2c2a8d7de987a1d66de8dedb84b53424285750aa28
