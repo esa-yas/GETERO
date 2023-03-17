@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6404
-- when: 2023-03-17T18:27:32Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 6405
+- when: 2023-03-17T19:08:50Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix unique email constraint across tenants with better error codes
-- checksum: fda8e64efface99edc3c4da4ad818eb715ee1c703f56ec7983fcc0e39bfd10bd
+- kind: test
+- message: test: Add auth login happy-path test in API gateway
+- checksum: f9652361b5de6f60f4fa1669b9e15781bc7921297d0916d4ed4aca60e114e9a6
