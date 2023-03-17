@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6411
-- when: 2023-03-17T22:41:58Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 6412
+- when: 2023-03-17T23:12:53Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix missing index on audit_logs.created_at (#7411)
-- checksum: 0917c64d343bdec360fecad7492714aac8df112fa751a18ae849992e81ad61db
+- kind: test
+- message: test: Add unit tests for password hashing helpers (#7412)
+- checksum: 14005cab40cf311a91b66e46a59edf6935caf9471e6464cc535b31864e28fd03
