@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6385 / 37897
+Progress: 6386 / 37897
 
-- `2023-03-16T05:16:27Z` — **Jonah Blake**: Fix password hash comparison timing leak path behind feature flag
 - `2023-03-16T08:08:03Z` — **Priya Nair**: Enforce helmet security headers on API
 - `2023-03-16T08:13:23Z` — **Sofia Park**: feat: Add team membership association table with better error codes
 - `2023-03-16T08:27:24Z` — **Sofia Park**: refactor: Refactor error response envelope format after incident review
@@ -44,3 +43,4 @@ Progress: 6385 / 37897
 - `2023-03-17T07:36:15Z` — **Grace Osei**: Add ADR for JWT session strategy across packages
 - `2023-03-17T08:20:27Z` — **Hannah Lind**: feat: Add Next.js app shell and routing (#7384)
 - `2023-03-17T08:24:28Z` — **Priya Nair**: Add auth login happy-path test for multi-tenant path
+- `2023-03-17T09:10:27Z` — **Ava Chen**: fix: Fix JWT expiry skew between api nodes across packages
