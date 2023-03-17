@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6397 / 37897
+Progress: 6398 / 37897
 
-- `2023-03-16T13:14:22Z` — **Jonah Blake**: Add auth login happy-path test behind feature flag
 - `2023-03-16T13:30:22Z` — **Riley Brooks**: Add unit tests for password hashing helpers across packages
 - `2023-03-16T13:44:37Z` — **Diego Alvarez**: docs: Add ADR for JWT session strategy across packages
 - `2023-03-16T13:51:25Z` — **Leo Petrov**: docs: Add ADR for JWT session strategy behind feature flag
@@ -44,3 +43,4 @@ Progress: 6397 / 37897
 - `2023-03-17T14:14:28Z` — **Elena Rossi**: feat: Add login page and auth form validation with better error codes
 - `2023-03-17T14:23:17Z` — **Elena Rossi**: Sanitize error messages in production mode with better error codes
 - `2023-03-17T14:48:48Z` — **Marcus Webb**: Fix invite token expiry timezone bug
+- `2023-03-17T15:52:31Z` — **Riley Brooks**: fix: Fix missing index on audit_logs.created_at with better error codes
