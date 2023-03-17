@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6378
-- when: 2023-03-17T01:53:51Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 6379
+- when: 2023-03-17T04:33:39Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: perf
-- message: Cache permission sets in request context behind feature flag
-- checksum: ad740fa13c943c7733e53e5b8d6f99f6c12df8df4db12dcaac499d084200873b
+- kind: fix
+- message: Fix missing index on audit_logs.created_at across packages
+- checksum: 33b1d9b1ce2056a4faa13b18a90ec6c57c631fdafe5e45f118f971e277d858f1
