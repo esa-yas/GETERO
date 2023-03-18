@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6422 / 37897
+Progress: 6423 / 37897
 
-- `2023-03-17T07:36:15Z` — **Grace Osei**: Add ADR for JWT session strategy across packages
 - `2023-03-17T08:20:27Z` — **Hannah Lind**: feat: Add Next.js app shell and routing (#7384)
 - `2023-03-17T08:24:28Z` — **Priya Nair**: Add auth login happy-path test for multi-tenant path
 - `2023-03-17T09:10:27Z` — **Ava Chen**: fix: Fix JWT expiry skew between api nodes across packages
@@ -44,3 +43,4 @@ Progress: 6422 / 37897
 - `2023-03-18T14:16:47Z` — **Riley Brooks**: Add OpenAPI swagger plugin registration
 - `2023-03-18T16:01:46Z` — **Riley Brooks**: Sync .env.example with new auth vars for multi-tenant path
 - `2023-03-18T17:01:35Z` — **Amira Hassan**: Fix department soft-delete filtering (#7422)
+- `2023-03-18T18:54:19Z` — **Amira Hassan**: fix: Fix password hash comparison timing leak path
