@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6418
-- when: 2023-03-18T07:59:46Z
+- commit_index: 6419
+- when: 2023-03-18T13:34:54Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: docs
-- message: Clarify local development bootstrap steps with better error codes
-- checksum: 5c75915a00484f97fa2c00bd9d63bc1f14f987066e4380edcdd126e1c2284c3d
+- kind: fix
+- message: Fix invite token expiry timezone bug
+- checksum: 8492a19ac0c83557cc6f05f0e56524ad6621998e51345b3defc3b6a3b4a53ee9
