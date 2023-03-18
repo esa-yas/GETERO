@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6420 / 37897
+Progress: 6421 / 37897
 
-- `2023-03-17T07:22:45Z` — **Hannah Lind**: Fix invite token expiry timezone bug (#7381)
 - `2023-03-17T07:30:49Z` — **Kai Nakamura**: fix: Fix unique email constraint across tenants
 - `2023-03-17T07:36:15Z` — **Grace Osei**: Add ADR for JWT session strategy across packages
 - `2023-03-17T08:20:27Z` — **Hannah Lind**: feat: Add Next.js app shell and routing (#7384)
@@ -44,3 +43,4 @@ Progress: 6420 / 37897
 - `2023-03-18T07:59:46Z` — **Hannah Lind**: Clarify local development bootstrap steps with better error codes
 - `2023-03-18T13:34:54Z` — **Hannah Lind**: Fix invite token expiry timezone bug
 - `2023-03-18T14:16:47Z` — **Riley Brooks**: Add OpenAPI swagger plugin registration
+- `2023-03-18T16:01:46Z` — **Riley Brooks**: Sync .env.example with new auth vars for multi-tenant path
