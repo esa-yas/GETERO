@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6427
-- when: 2023-03-19T05:09:01Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 6428
+- when: 2023-03-19T06:31:00Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix unique email constraint across tenants in API gateway
-- checksum: 81ea5154ca937a883bd7e6328d506a96ff977577094a0cc9b82c340ac6e25828
+- kind: test
+- message: test: Add integration test for health endpoints
+- checksum: 3607c556e30daf94b55face449762c71fb6fcf285188b0ffb4227750ac77673f
