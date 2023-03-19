@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6434
-- when: 2023-03-19T12:53:54Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 6435
+- when: 2023-03-19T14:49:11Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add monorepo workspace bootstrap
-- checksum: aaa946af752aa3add6ddb77c9521c5e36361649d2008d1bd62b12dc125b01c35
+- kind: refactor
+- message: refactor: Refactor auth service into modular handlers after incident review
+- checksum: cdfb8704287619d36ecbba7697fb4a2e5c3667e07cfe8a164f5359be96e561b5
