@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6428
-- when: 2023-03-19T06:31:00Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 6429
+- when: 2023-03-19T07:53:37Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
 - kind: test
-- message: test: Add integration test for health endpoints
-- checksum: 3607c556e30daf94b55face449762c71fb6fcf285188b0ffb4227750ac77673f
+- message: test: Add RBAC deny-path coverage behind feature flag
+- checksum: c17a6bbb04fd0e2d0a03e1da0a1fa4a890ae0cc7c58f00127f5d229ab743759e
