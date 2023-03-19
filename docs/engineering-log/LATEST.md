@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6431
-- when: 2023-03-19T09:29:24Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 6432
+- when: 2023-03-19T10:52:43Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: test
-- message: Add organization isolation query tests for multi-tenant path
-- checksum: 970ce443de676ab7f4781b854c16be2f13251125f5bad2b6e1306e515bdeb8b6
+- kind: feat
+- message: Add team membership association table after incident review
+- checksum: a1645b6abc10687d0eb81faa735b5e53267273f930129f15b2dc6e003520994b
