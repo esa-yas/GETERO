@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6425
-- when: 2023-03-18T20:54:23Z
+- commit_index: 6426
+- when: 2023-03-19T02:17:04Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add Next.js app shell and routing in API gateway
-- checksum: 99c0e072cf6bdd74d0090a1fef0b5c7e99c83fa30d4b9e31a8d67d579d2f5af4
+- kind: test
+- message: Add organization isolation query tests across packages
+- checksum: 17ef971bae15b77879b6db77725a2e21289a247386397da67b6ac8a68d44acb1
