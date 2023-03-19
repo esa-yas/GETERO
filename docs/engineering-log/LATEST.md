@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6435
-- when: 2023-03-19T14:49:11Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 6436
+- when: 2023-03-19T15:27:50Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor auth service into modular handlers after incident review
-- checksum: cdfb8704287619d36ecbba7697fb4a2e5c3667e07cfe8a164f5359be96e561b5
+- kind: feat
+- message: feat: Add OpenAPI swagger plugin registration behind feature flag
+- checksum: c20fe7391e95811548f58bbf6cc9ac6a5acf250e69b51021580f8727971e8c81
