@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6462
-- when: 2023-03-20T18:11:49Z
+- commit_index: 6463
+- when: 2023-03-20T19:10:19Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix JWT expiry skew between api nodes
-- checksum: 098d6fb9b0468a0c7b1e76cf36eb63380b037a8824b4534586caee09f3c1421d
+- kind: feat
+- message: Add PostgreSQL docker compose service
+- checksum: 6fea2a94902f2e38cf0940c2ecb9933f13868638cedaf4d7f361a63f7fa0886c
