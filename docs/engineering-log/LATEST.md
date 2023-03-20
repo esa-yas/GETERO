@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6457
-- when: 2023-03-20T13:53:23Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 6458
+- when: 2023-03-20T14:33:30Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: chore
-- message: Upgrade TypeScript toolchain
-- checksum: 1a529710bc9e65a4bb761f3cd4557c5e01fa1b6c1e225ae872303c1b3d3e26dd
+- kind: refactor
+- message: Restructure packages shared types layout
+- checksum: f1d4c08f774488e5e6aeba3beb714f134da293f4bece1f12e4e00b8bc4b715d0
