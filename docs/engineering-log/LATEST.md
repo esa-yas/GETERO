@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6445
-- when: 2023-03-20T07:22:55Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 6446
+- when: 2023-03-20T08:01:18Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add environment config validation with zod across packages
-- checksum: 216d8b59a7706136c9737dd3da4cf96afacfd8d556213f9b0a325fc562b6e68b
+- kind: fix
+- message: Fix invite token expiry timezone bug with better error codes
+- checksum: a2ad6d5551b5236e8bdfe082b118da63e157b3af572d35391eaeb282cab9de8f
