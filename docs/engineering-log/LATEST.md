@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6463
-- when: 2023-03-20T19:10:19Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 6464
+- when: 2023-03-20T19:18:46Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: feat
-- message: Add PostgreSQL docker compose service
-- checksum: 6fea2a94902f2e38cf0940c2ecb9933f13868638cedaf4d7f361a63f7fa0886c
+- kind: refactor
+- message: refactor: Refactor auth service into modular handlers
+- checksum: 72354adccb544e4f391883210fe8e83b88fb463f959da1789b7b9cf44b5dbe4e
