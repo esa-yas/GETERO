@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6438
-- when: 2023-03-19T20:43:13Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 6439
+- when: 2023-03-20T00:13:11Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
 - kind: fix
-- message: Fix password hash comparison timing leak path (#7438)
-- checksum: e67258319536817d993cc747e2797ec79f229cb42aad9d7ae75369d1d9f05fac
+- message: Fix department soft-delete filtering after incident review
+- checksum: cd85ef7a27b71954006d572ef0ce8d779a6f1ee8bab57b48b797a9a3d20cb781
