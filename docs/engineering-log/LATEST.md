@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6466
-- when: 2023-03-20T20:54:45Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 6467
+- when: 2023-03-20T20:56:21Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: feat
-- message: Add JWT access token issuance in API gateway
-- checksum: 7ef1e99d10e5748120f3f8c0ba2865420c2c82c7a42c25809f13e62aea2f5973
+- kind: fix
+- message: fix: Fix invite token expiry timezone bug for multi-tenant path
+- checksum: 3cf02a62e77819620657762590ebb63782a2c980fd7ae5a39727a29f7ad8802e
