@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6440
-- when: 2023-03-20T01:23:14Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 6441
+- when: 2023-03-20T03:47:19Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: test
-- message: Add organization isolation query tests after incident review
-- checksum: 019fb3ce6cf3908d2b608e97ca19c85cdd1b8b6cbdb644e09c23f107bb2dbde0
+- kind: chore
+- message: Upgrade TypeScript toolchain with better error codes
+- checksum: 1268417f130010996c721104545187bbbfe8fae24ee971607e2d5054c7c7cefd
