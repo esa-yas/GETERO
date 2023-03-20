@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6459
-- when: 2023-03-20T16:30:19Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 6460
+- when: 2023-03-20T17:04:09Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: chore
-- message: Pin pnpm workspace package versions
-- checksum: 66700a373c38771c28d65581418f67d5c7cc4428e5d3fca18bfeb645f8230ff0
+- kind: refactor
+- message: refactor: Refactor error response envelope format
+- checksum: f45599f1cc21645345eb104307ba66bf1b1253e56df0cdab4b3b2c4352295540
