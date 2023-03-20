@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6439
-- when: 2023-03-20T00:13:11Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 6440
+- when: 2023-03-20T01:23:14Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix department soft-delete filtering after incident review
-- checksum: cd85ef7a27b71954006d572ef0ce8d779a6f1ee8bab57b48b797a9a3d20cb781
+- kind: test
+- message: Add organization isolation query tests after incident review
+- checksum: 019fb3ce6cf3908d2b608e97ca19c85cdd1b8b6cbdb644e09c23f107bb2dbde0
