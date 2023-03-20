@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6455
-- when: 2023-03-20T12:19:38Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 6456
+- when: 2023-03-20T12:58:50Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add audit log table and write helper in API gateway
-- checksum: 79609ab8670c1b93856722881c1416250e6527acd9e780a0314c4c4be56618d9
+- kind: fix
+- message: Fix password hash comparison timing leak path behind feature flag
+- checksum: a359b36fbbf059c6137bc9cd0c95da82149b68edcf13054b25f52007aa7e2927
