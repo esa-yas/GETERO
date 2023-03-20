@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6452
-- when: 2023-03-20T09:16:25Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 6453
+- when: 2023-03-20T09:26:02Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix session refresh race on concurrent tabs (#7452)
-- checksum: 9d2f7d59f0d5e08fa85b3de12fd4e6955c620cdd115fc8b211719a6b04384cec
+- kind: refactor
+- message: Extract pagination utility for list endpoints
+- checksum: 2699106e76969ed1a9ba79a8246ce4f0285ca2c9a89d8ce7209110e2281b4d34
