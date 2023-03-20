@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6446
-- when: 2023-03-20T08:01:18Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 6447
+- when: 2023-03-20T08:15:49Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
 - kind: fix
-- message: Fix invite token expiry timezone bug with better error codes
-- checksum: a2ad6d5551b5236e8bdfe082b118da63e157b3af572d35391eaeb282cab9de8f
+- message: Fix organizationId null on first login
+- checksum: c13e5374b2fe4338ef08bebaa2b46b12fbd9d3ae3b7a7120bfe1681ec4c56a81
