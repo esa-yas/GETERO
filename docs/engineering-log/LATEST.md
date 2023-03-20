@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6450
-- when: 2023-03-20T08:31:29Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 6451
+- when: 2023-03-20T08:42:45Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add unit tests for password hashing helpers
-- checksum: bb3039a5d03da30aa15006a4d2688bdb2e0044b3b8562d826cb7477b67f581e0
+- kind: chore
+- message: Sync .env.example with new auth vars (#7451)
+- checksum: bab83f6731a97e61c6cf5ae1fabf219739fa30b65bf5f4f6fa8aa06041ea1aa6
