@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6441 / 37897
+Progress: 6442 / 37897
 
-- `2023-03-17T17:16:36Z` — **Leo Petrov**: test: Add RBAC deny-path coverage
 - `2023-03-17T17:37:37Z` — **Elena Rossi**: Fix password hash comparison timing leak path (#7403)
 - `2023-03-17T18:27:32Z` — **Hannah Lind**: Fix unique email constraint across tenants with better error codes
 - `2023-03-17T19:08:50Z` — **Elena Rossi**: test: Add auth login happy-path test in API gateway
@@ -44,3 +43,4 @@ Progress: 6441 / 37897
 - `2023-03-20T00:13:11Z` — **Noah Okonkwo**: Fix department soft-delete filtering after incident review
 - `2023-03-20T01:23:14Z` — **Kai Nakamura**: Add organization isolation query tests after incident review
 - `2023-03-20T03:47:19Z` — **Noah Okonkwo**: Upgrade TypeScript toolchain with better error codes
+- `2023-03-20T03:51:13Z` — **Jonah Blake**: fix: Fix password hash comparison timing leak path
