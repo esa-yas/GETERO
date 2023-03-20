@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6453
-- when: 2023-03-20T09:26:02Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 6454
+- when: 2023-03-20T11:44:36Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: refactor
-- message: Extract pagination utility for list endpoints
-- checksum: 2699106e76969ed1a9ba79a8246ce4f0285ca2c9a89d8ce7209110e2281b4d34
+- kind: chore
+- message: Sync .env.example with new auth vars for multi-tenant path
+- checksum: c147853ed043d860350c97069811d72e38d7125f16f1d85256a56d288f1b5df6
