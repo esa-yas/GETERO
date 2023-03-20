@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6458 / 37897
+Progress: 6459 / 37897
 
-- `2023-03-18T13:34:54Z` — **Hannah Lind**: Fix invite token expiry timezone bug
 - `2023-03-18T14:16:47Z` — **Riley Brooks**: Add OpenAPI swagger plugin registration
 - `2023-03-18T16:01:46Z` — **Riley Brooks**: Sync .env.example with new auth vars for multi-tenant path
 - `2023-03-18T17:01:35Z` — **Amira Hassan**: Fix department soft-delete filtering (#7422)
@@ -44,3 +43,4 @@ Progress: 6458 / 37897
 - `2023-03-20T12:58:50Z` — **Theo Martin**: Fix password hash comparison timing leak path behind feature flag
 - `2023-03-20T13:53:23Z` — **Diego Alvarez**: Upgrade TypeScript toolchain
 - `2023-03-20T14:33:30Z` — **Kai Nakamura**: Restructure packages shared types layout
+- `2023-03-20T16:30:19Z` — **Amira Hassan**: Pin pnpm workspace package versions

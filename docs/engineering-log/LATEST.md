@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6458
-- when: 2023-03-20T14:33:30Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 6459
+- when: 2023-03-20T16:30:19Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: refactor
-- message: Restructure packages shared types layout
-- checksum: f1d4c08f774488e5e6aeba3beb714f134da293f4bece1f12e4e00b8bc4b715d0
+- kind: chore
+- message: Pin pnpm workspace package versions
+- checksum: 66700a373c38771c28d65581418f67d5c7cc4428e5d3fca18bfeb645f8230ff0
