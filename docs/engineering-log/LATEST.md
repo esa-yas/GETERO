@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6449
-- when: 2023-03-20T08:25:14Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 6450
+- when: 2023-03-20T08:31:29Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: chore
-- message: Pin pnpm workspace package versions behind feature flag
-- checksum: dc125f825262079f0ff2c8e4228e17f6e6d75f4ee7f2aed8a4022ea46a8997e5
+- kind: test
+- message: test: Add unit tests for password hashing helpers
+- checksum: bb3039a5d03da30aa15006a4d2688bdb2e0044b3b8562d826cb7477b67f581e0
