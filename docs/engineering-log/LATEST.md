@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6483
-- when: 2023-03-21T08:59:19Z
+- commit_index: 6484
+- when: 2023-03-21T11:27:23Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 0
 - kind: test
-- message: test: Add organization isolation query tests (#7483)
-- checksum: b511131c15cf698aa28c6ea3ba1e777f241a1b8ef53c127bfc602d7fda0be56c
+- message: Add auth login happy-path test (#7484)
+- checksum: 68ff1ab1300ee9c3f6978293b536ee74719c86d0d3272f9bb081180ce814e838
