@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6490
-- when: 2023-03-21T15:03:11Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 6491
+- when: 2023-03-21T15:19:49Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Add composite index on users.email (#7490)
-- checksum: 6d66df8586bcfaeb035599314195d2c1c14b67ed3a893a5f44de4e4a859c2c7f
+- kind: security
+- message: security: Harden password policy validation behind feature flag
+- checksum: 53d21c96eed3d4c36de1909c18f93ef3b4009621f09ff918bb3137f3e45e9a3a
