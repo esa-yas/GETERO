@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6472
-- when: 2023-03-21T01:14:54Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 6473
+- when: 2023-03-21T02:16:09Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Update contributing guidelines for API modules
-- checksum: ff70861e066f73b47859ab7bbe1b0a02fb551e2e0f93b25616ed587501a27316
+- kind: security
+- message: security: Add rate limiting to auth endpoints behind feature flag
+- checksum: d6a7c5b0736ee6de2a38b9135960202ab468b15a84231b05fab04665763b361d
