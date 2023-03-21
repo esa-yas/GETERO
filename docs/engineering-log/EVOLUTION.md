@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6480 / 37897
+Progress: 6481 / 37897
 
-- `2023-03-20T03:47:19Z` — **Noah Okonkwo**: Upgrade TypeScript toolchain with better error codes
 - `2023-03-20T03:51:13Z` — **Jonah Blake**: fix: Fix password hash comparison timing leak path
 - `2023-03-20T05:33:24Z` — **Kai Nakamura**: Fix session refresh race on concurrent tabs for multi-tenant path
 - `2023-03-20T07:08:32Z` — **Diego Alvarez**: feat: Add login page and auth form validation for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 6480 / 37897
 - `2023-03-21T07:43:06Z` — **Hannah Lind**: feat: Add health check endpoints for API in API gateway
 - `2023-03-21T07:52:39Z` — **Elena Rossi**: security: Enforce helmet security headers on API
 - `2023-03-21T08:28:00Z` — **Elena Rossi**: refactor: Restructure packages shared types layout in API gateway
+- `2023-03-21T08:50:37Z` — **Priya Nair**: fix: Fix department soft-delete filtering (#7481)
