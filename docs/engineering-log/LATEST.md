@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6484
-- when: 2023-03-21T11:27:23Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 6485
+- when: 2023-03-21T11:31:25Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: test
-- message: Add auth login happy-path test (#7484)
-- checksum: 68ff1ab1300ee9c3f6978293b536ee74719c86d0d3272f9bb081180ce814e838
+- kind: fix
+- message: fix: Fix unique email constraint across tenants
+- checksum: c2b9f47554c0c5658d0370097caa5c21fb8b00c031612f827a66aba4b6ec5e3c
