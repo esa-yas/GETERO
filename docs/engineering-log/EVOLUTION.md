@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6485 / 37897
+Progress: 6486 / 37897
 
-- `2023-03-20T08:01:18Z` — **Kai Nakamura**: Fix invite token expiry timezone bug with better error codes
 - `2023-03-20T08:15:49Z` — **Theo Martin**: Fix organizationId null on first login
 - `2023-03-20T08:21:51Z` — **Ava Chen**: Refactor error response envelope format in API gateway
 - `2023-03-20T08:25:14Z` — **Amira Hassan**: Pin pnpm workspace package versions behind feature flag
@@ -44,3 +43,4 @@ Progress: 6485 / 37897
 - `2023-03-21T08:59:19Z` — **Theo Martin**: test: Add organization isolation query tests (#7483)
 - `2023-03-21T11:27:23Z` — **Theo Martin**: Add auth login happy-path test (#7484)
 - `2023-03-21T11:31:25Z` — **Diego Alvarez**: fix: Fix unique email constraint across tenants
+- `2023-03-21T11:44:47Z` — **Priya Nair**: Add department model and CRUD routes
