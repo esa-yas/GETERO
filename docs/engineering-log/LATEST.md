@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6481
-- when: 2023-03-21T08:50:37Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 6482
+- when: 2023-03-21T08:57:37Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix department soft-delete filtering (#7481)
-- checksum: 3994b1a624a2bbffc3516fcf9c532c1aff0e9eda649ddf154925598cccf04015
+- kind: test
+- message: Add RBAC deny-path coverage
+- checksum: 3d8abdc8de6a03d10d85b2f0751b4c5c22443245280bfbad0599189b9c8b8bc8
