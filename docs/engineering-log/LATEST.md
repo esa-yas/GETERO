@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6482
-- when: 2023-03-21T08:57:37Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 6483
+- when: 2023-03-21T08:59:19Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
 - kind: test
-- message: Add RBAC deny-path coverage
-- checksum: 3d8abdc8de6a03d10d85b2f0751b4c5c22443245280bfbad0599189b9c8b8bc8
+- message: test: Add organization isolation query tests (#7483)
+- checksum: b511131c15cf698aa28c6ea3ba1e777f241a1b8ef53c127bfc602d7fda0be56c
