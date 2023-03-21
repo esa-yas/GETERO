@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6470
-- when: 2023-03-21T00:15:14Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 6471
+- when: 2023-03-21T00:48:10Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix prisma client singleton hot-reload leak
-- checksum: e3a2d579bf6299059d86eabb2bdff69dd560aca1c241bfd93f4640f53c72d55f
+- kind: test
+- message: test: Add organization isolation query tests in API gateway
+- checksum: cc4328e9da574f9e1faba202ff1a75c1feaab313ca0192732d2628007f39291f
