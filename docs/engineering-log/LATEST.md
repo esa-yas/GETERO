@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6488
-- when: 2023-03-21T12:26:28Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 6489
+- when: 2023-03-21T14:41:12Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Adjust CI cache keys for node modules
-- checksum: 65d553e565b844298b0702585cc9f0cd2572e4780977c16b075fac11b7ab4897
+- kind: test
+- message: Add organization isolation query tests
+- checksum: 3a7ddc3af02db0bca2fed0fcbebcac69457f39b9775965e5baa4b6d9fc767f7b

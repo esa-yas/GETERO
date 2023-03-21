@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6488 / 37897
+Progress: 6489 / 37897
 
-- `2023-03-20T08:25:14Z` — **Amira Hassan**: Pin pnpm workspace package versions behind feature flag
 - `2023-03-20T08:31:29Z` — **Jonah Blake**: test: Add unit tests for password hashing helpers
 - `2023-03-20T08:42:45Z` — **Amira Hassan**: Sync .env.example with new auth vars (#7451)
 - `2023-03-20T09:16:25Z` — **Leo Petrov**: fix: Fix session refresh race on concurrent tabs (#7452)
@@ -44,3 +43,4 @@ Progress: 6488 / 37897
 - `2023-03-21T11:44:47Z` — **Priya Nair**: Add department model and CRUD routes
 - `2023-03-21T12:14:03Z` — **Ava Chen**: Fix invite token expiry timezone bug for multi-tenant path
 - `2023-03-21T12:26:28Z` — **Priya Nair**: chore: Adjust CI cache keys for node modules
+- `2023-03-21T14:41:12Z` — **Sofia Park**: Add organization isolation query tests
