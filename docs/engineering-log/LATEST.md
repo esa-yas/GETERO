@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6478
-- when: 2023-03-21T07:43:06Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 6479
+- when: 2023-03-21T07:52:39Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add health check endpoints for API in API gateway
-- checksum: 8080f908054b0f2b3a91d5d98331851f901b2c2c9e9a3c63231b0c506ba4a9e1
+- kind: security
+- message: security: Enforce helmet security headers on API
+- checksum: abf96039c89ba3f4e1f6c84c8ff18bc2f316b039b48411d43dce0ae72f96204f

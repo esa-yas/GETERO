@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6478 / 37897
+Progress: 6479 / 37897
 
-- `2023-03-20T00:13:11Z` — **Noah Okonkwo**: Fix department soft-delete filtering after incident review
 - `2023-03-20T01:23:14Z` — **Kai Nakamura**: Add organization isolation query tests after incident review
 - `2023-03-20T03:47:19Z` — **Noah Okonkwo**: Upgrade TypeScript toolchain with better error codes
 - `2023-03-20T03:51:13Z` — **Jonah Blake**: fix: Fix password hash comparison timing leak path
@@ -44,3 +43,4 @@ Progress: 6478 / 37897
 - `2023-03-21T05:50:52Z` — **Elena Rossi**: Fix invite token expiry timezone bug
 - `2023-03-21T06:13:28Z` — **Priya Nair**: feat: Add audit log table and write helper for multi-tenant path
 - `2023-03-21T07:43:06Z` — **Hannah Lind**: feat: Add health check endpoints for API in API gateway
+- `2023-03-21T07:52:39Z` — **Elena Rossi**: security: Enforce helmet security headers on API
