@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6493
-- when: 2023-03-21T16:52:53Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 6494
+- when: 2023-03-21T17:49:22Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: test
-- message: Add organization isolation query tests in API gateway
-- checksum: 97e287450114cf9dea59a55a38a9f40572e93ceeb2f043ac07ab413b2b416264
+- kind: perf
+- message: Reduce N+1 on team member listing across packages
+- checksum: 8501a05d464ed4d173c6b2e5bbd222b4de090a7f8a52cb3805497410234b6289
