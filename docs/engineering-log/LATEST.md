@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6497
-- when: 2023-03-21T19:10:59Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 6498
+- when: 2023-03-22T00:51:22Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix department soft-delete filtering in API gateway
-- checksum: b779ff60e3081cd5b824c6baebed657d1a0c86b4f6496b3359c420826b118f76
+- kind: refactor
+- message: Refactor tenant middleware shared helper in API gateway
+- checksum: 0ac4d9a12104a8799a3b72bf0757aac68c95b852e016c6181e4df7ebf605ba5b
