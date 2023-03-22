@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6526
-- when: 2023-03-22T18:34:27Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 6527
+- when: 2023-03-22T18:35:37Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
 - kind: fix
-- message: Fix prisma client singleton hot-reload leak
-- checksum: f1d7d1000e72e936f3f196eb5a57a1c4d481ed369a7f96e8c8d7df6a30aa8cf3
+- message: fix: Fix prisma client singleton hot-reload leak
+- checksum: 3a4517b7ba82d1267bb8b2875887b5dd7c271edd3d5f3de157224293f80de502
