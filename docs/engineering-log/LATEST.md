@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6527
-- when: 2023-03-22T18:35:37Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 6528
+- when: 2023-03-22T19:01:10Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix prisma client singleton hot-reload leak
-- checksum: 3a4517b7ba82d1267bb8b2875887b5dd7c271edd3d5f3de157224293f80de502
+- kind: test
+- message: test: Add organization isolation query tests
+- checksum: 321045b52bcbc176a1b8d71e2dc32972c37e48c17f93dad2af1099e329673fa1
