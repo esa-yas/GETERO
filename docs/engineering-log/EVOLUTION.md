@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6499 / 37897
+Progress: 6500 / 37897
 
-- `2023-03-20T17:04:09Z` — **Riley Brooks**: refactor: Refactor error response envelope format
 - `2023-03-20T17:48:11Z` — **Riley Brooks**: feat: Add PostgreSQL docker compose service after incident review
 - `2023-03-20T18:11:49Z` — **Kai Nakamura**: Fix JWT expiry skew between api nodes
 - `2023-03-20T19:10:19Z` — **Kai Nakamura**: Add PostgreSQL docker compose service
@@ -44,3 +43,4 @@ Progress: 6499 / 37897
 - `2023-03-21T19:10:59Z` — **Priya Nair**: fix: Fix department soft-delete filtering in API gateway
 - `2023-03-22T00:51:22Z` — **Riley Brooks**: Refactor tenant middleware shared helper in API gateway
 - `2023-03-22T03:53:35Z` — **Elena Rossi**: fix: Fix password hash comparison timing leak path with better error codes
+- `2023-03-22T06:31:02Z` — **Theo Martin**: chore: Sync .env.example with new auth vars
