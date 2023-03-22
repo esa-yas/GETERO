@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6519 / 37897
+Progress: 6520 / 37897
 
-- `2023-03-21T08:28:00Z` — **Elena Rossi**: refactor: Restructure packages shared types layout in API gateway
 - `2023-03-21T08:50:37Z` — **Priya Nair**: fix: Fix department soft-delete filtering (#7481)
 - `2023-03-21T08:57:37Z` — **Sofia Park**: Add RBAC deny-path coverage
 - `2023-03-21T08:59:19Z` — **Theo Martin**: test: Add organization isolation query tests (#7483)
@@ -44,3 +43,4 @@ Progress: 6519 / 37897
 - `2023-03-22T13:41:36Z` — **Grace Osei**: security: Enforce helmet security headers on API
 - `2023-03-22T14:55:57Z` — **Leo Petrov**: Sync .env.example with new auth vars with better error codes
 - `2023-03-22T15:23:34Z` — **Hannah Lind**: docs: Document multi-tenancy isolation rules
+- `2023-03-22T15:38:29Z` — **Hannah Lind**: Fix missing index on audit_logs.created_at for multi-tenant path
