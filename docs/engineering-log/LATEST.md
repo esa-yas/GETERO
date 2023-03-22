@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6509
-- when: 2023-03-22T09:08:00Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 6510
+- when: 2023-03-22T10:11:35Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix unique email constraint across tenants with better error codes
-- checksum: 5efdadf76557586883090581f57cdffd0c210da56fe649fc7020329a522ede4f
+- kind: perf
+- message: perf: Optimize organization membership lookup across packages
+- checksum: 0aeedea7997c4313751eadfc2902218a5f02bf5ffb015375b898bf0d92913f62
