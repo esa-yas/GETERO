@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6514
-- when: 2023-03-22T11:36:40Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 6515
+- when: 2023-03-22T11:53:06Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
 - kind: refactor
-- message: Extract pagination utility for list endpoints
-- checksum: bfe976ea54c1dbc90c689de1a6a666a244b0dab3cb569f72af3d93ebbfaebdc2
+- message: refactor: Refactor tenant middleware shared helper
+- checksum: a5dd8d482e8df212a2e80302798bd294fbb2fcb3e9fc2c5a695f26df45e33ce0
