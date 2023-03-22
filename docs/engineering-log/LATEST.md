@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6498
-- when: 2023-03-22T00:51:22Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 6499
+- when: 2023-03-22T03:53:35Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor tenant middleware shared helper in API gateway
-- checksum: 0ac4d9a12104a8799a3b72bf0757aac68c95b852e016c6181e4df7ebf605ba5b
+- kind: fix
+- message: fix: Fix password hash comparison timing leak path with better error codes
+- checksum: 8719beb03a607bfd325ee0969b156ca6e5e8bfe7e7544dab56e1d1dfc1533401
