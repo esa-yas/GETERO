@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6518
-- when: 2023-03-22T14:55:57Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 6519
+- when: 2023-03-22T15:23:34Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: chore
-- message: Sync .env.example with new auth vars with better error codes
-- checksum: f310f36cc257007b76cc5f147cfbf62293de824666439934682e0e38becaaad2
+- kind: docs
+- message: docs: Document multi-tenancy isolation rules
+- checksum: 7c2c835689637e082fa1213f3c86232e7a70f6d5a683e34127fb933485ca4ab7
