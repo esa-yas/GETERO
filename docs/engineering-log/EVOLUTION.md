@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6524 / 37897
+Progress: 6525 / 37897
 
-- `2023-03-21T11:31:25Z` — **Diego Alvarez**: fix: Fix unique email constraint across tenants
 - `2023-03-21T11:44:47Z` — **Priya Nair**: Add department model and CRUD routes
 - `2023-03-21T12:14:03Z` — **Ava Chen**: Fix invite token expiry timezone bug for multi-tenant path
 - `2023-03-21T12:26:28Z` — **Priya Nair**: chore: Adjust CI cache keys for node modules
@@ -44,3 +43,4 @@ Progress: 6524 / 37897
 - `2023-03-22T15:57:43Z` — **Amira Hassan**: security: Rotate default JWT secrets in examples only
 - `2023-03-22T16:18:59Z` — **Elena Rossi**: security: Rotate default JWT secrets in examples only after incident review
 - `2023-03-22T16:20:23Z` — **Noah Okonkwo**: Fix organizationId null on first login for multi-tenant path
+- `2023-03-22T18:18:23Z` — **Hannah Lind**: Cache permission sets in request context

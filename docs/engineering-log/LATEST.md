@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6524
-- when: 2023-03-22T16:20:23Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 6525
+- when: 2023-03-22T18:18:23Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix organizationId null on first login for multi-tenant path
-- checksum: e4feb27894c2b173b71823d5b403356dfcc362a0e05696f38b441d43389cc579
+- kind: perf
+- message: Cache permission sets in request context
+- checksum: 9d0dccd5b0747b4ea5dbd43d07d3a9e5d462eea61c17f95d42ee697c626c3ad7
