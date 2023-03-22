@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6529 / 37897
+Progress: 6530 / 37897
 
-- `2023-03-21T15:03:11Z` — **Diego Alvarez**: perf: Add composite index on users.email (#7490)
 - `2023-03-21T15:19:49Z` — **Elena Rossi**: security: Harden password policy validation behind feature flag
 - `2023-03-21T16:06:09Z` — **Elena Rossi**: feat: Add activity tracking event emitter
 - `2023-03-21T16:52:53Z` — **Elena Rossi**: Add organization isolation query tests in API gateway
@@ -44,3 +43,4 @@ Progress: 6529 / 37897
 - `2023-03-22T18:35:37Z` — **Diego Alvarez**: fix: Fix prisma client singleton hot-reload leak
 - `2023-03-22T19:01:10Z` — **Sofia Park**: test: Add organization isolation query tests
 - `2023-03-22T19:20:57Z` — **Jonah Blake**: fix: Fix invite token expiry timezone bug
+- `2023-03-22T19:32:41Z` — **Jonah Blake**: security: Sanitize error messages in production mode behind feature flag
