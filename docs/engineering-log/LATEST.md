@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6512
-- when: 2023-03-22T10:57:26Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 6513
+- when: 2023-03-22T11:19:47Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Reduce N+1 on team member listing
-- checksum: fb3c88c772004138d3aff4a638175b6fb24be50d997457791c7f0237be16f25d
+- kind: refactor
+- message: refactor: Extract pagination utility for list endpoints for multi-tenant path
+- checksum: e84449c3fb47c7423ab8445935da6b21670b25b786ba7d6fd9203a2b0f234cc9
