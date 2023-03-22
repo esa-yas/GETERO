@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6521 / 37897
+Progress: 6522 / 37897
 
-- `2023-03-21T08:57:37Z` — **Sofia Park**: Add RBAC deny-path coverage
 - `2023-03-21T08:59:19Z` — **Theo Martin**: test: Add organization isolation query tests (#7483)
 - `2023-03-21T11:27:23Z` — **Theo Martin**: Add auth login happy-path test (#7484)
 - `2023-03-21T11:31:25Z` — **Diego Alvarez**: fix: Fix unique email constraint across tenants
@@ -44,3 +43,4 @@ Progress: 6521 / 37897
 - `2023-03-22T15:23:34Z` — **Hannah Lind**: docs: Document multi-tenancy isolation rules
 - `2023-03-22T15:38:29Z` — **Hannah Lind**: Fix missing index on audit_logs.created_at for multi-tenant path
 - `2023-03-22T15:48:22Z` — **Grace Osei**: feat: Add OpenAPI swagger plugin registration
+- `2023-03-22T15:57:43Z` — **Amira Hassan**: security: Rotate default JWT secrets in examples only
