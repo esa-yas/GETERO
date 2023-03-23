@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6559
-- when: 2023-03-23T19:29:19Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 6560
+- when: 2023-03-23T19:30:29Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor error response envelope format behind feature flag
-- checksum: 529a674d29ed8f7b598512129bb6d5bba1287166ade1b79fbe54a717c45f86ed
+- kind: security
+- message: security: Sanitize error messages in production mode after incident review
+- checksum: d2366a1c931934b48938265465e35bd4d3dee132c7f6f9b5eb57b7d9b6450ec7
