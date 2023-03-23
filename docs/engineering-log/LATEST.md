@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6561
-- when: 2023-03-23T19:54:28Z
+- commit_index: 6562
+- when: 2023-03-23T20:41:33Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: perf
-- message: Cache permission sets in request context
-- checksum: dda93027e90a1db16e0507bce3ac734986ccd595c1282637d7ec8ecfe14c581b
+- kind: feat
+- message: feat: Add login page and auth form validation
+- checksum: 9e3b33dde4486a2f4785e581959be77ca257a8043d8f64aab2e32ce274b2160b
