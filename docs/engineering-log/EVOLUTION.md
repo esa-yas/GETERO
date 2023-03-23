@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6563 / 37897
+Progress: 6564 / 37897
 
-- `2023-03-22T16:20:23Z` — **Noah Okonkwo**: Fix organizationId null on first login for multi-tenant path
 - `2023-03-22T18:18:23Z` — **Hannah Lind**: Cache permission sets in request context
 - `2023-03-22T18:34:27Z` — **Priya Nair**: Fix prisma client singleton hot-reload leak
 - `2023-03-22T18:35:37Z` — **Diego Alvarez**: fix: Fix prisma client singleton hot-reload leak
@@ -44,3 +43,4 @@ Progress: 6563 / 37897
 - `2023-03-23T19:54:28Z` — **Sofia Park**: Cache permission sets in request context
 - `2023-03-23T20:41:33Z` — **Sofia Park**: feat: Add login page and auth form validation
 - `2023-03-23T20:53:25Z` — **Theo Martin**: test: Add RBAC deny-path coverage
+- `2023-03-23T22:06:00Z` — **Theo Martin**: feat: Add user authentication registration endpoint (#7564)
