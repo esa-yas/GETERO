@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6556
-- when: 2023-03-23T17:59:46Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 6557
+- when: 2023-03-23T18:33:04Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Cache permission sets in request context
-- checksum: a0fef70c44f195c4eddc8222911bdd51524c80d3fbfdb445009b6d5ce9fd41a8
+- kind: feat
+- message: feat: Add monorepo workspace bootstrap after incident review
+- checksum: 7ea403eea2972997511239b7aa50b2a63042801fab78e52618ccae8df9180eb4
