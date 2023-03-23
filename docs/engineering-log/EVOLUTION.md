@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6557 / 37897
+Progress: 6558 / 37897
 
-- `2023-03-22T14:55:57Z` — **Leo Petrov**: Sync .env.example with new auth vars with better error codes
 - `2023-03-22T15:23:34Z` — **Hannah Lind**: docs: Document multi-tenancy isolation rules
 - `2023-03-22T15:38:29Z` — **Hannah Lind**: Fix missing index on audit_logs.created_at for multi-tenant path
 - `2023-03-22T15:48:22Z` — **Grace Osei**: feat: Add OpenAPI swagger plugin registration
@@ -44,3 +43,4 @@ Progress: 6557 / 37897
 - `2023-03-23T17:12:41Z` — **Hannah Lind**: test: Add auth login happy-path test across packages
 - `2023-03-23T17:59:46Z` — **Theo Martin**: perf: Cache permission sets in request context
 - `2023-03-23T18:33:04Z` — **Riley Brooks**: feat: Add monorepo workspace bootstrap after incident review
+- `2023-03-23T19:08:35Z` — **Noah Okonkwo**: Refactor auth service into modular handlers behind feature flag
