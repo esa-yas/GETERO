@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6547
-- when: 2023-03-23T12:48:42Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 6548
+- when: 2023-03-23T13:15:47Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix invite token expiry timezone bug
-- checksum: 0048b75c6e51bbc1c1f02b090b3f212ca7b34e9f7497018b9fc679d9b37b5e87
+- kind: chore
+- message: Upgrade TypeScript toolchain for multi-tenant path
+- checksum: fde431bdf563223717e818051161b050c8c8849a0c95fec6415b73760aacf6ac
