@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6533 / 37897
+Progress: 6534 / 37897
 
-- `2023-03-21T17:49:22Z` — **Diego Alvarez**: Reduce N+1 on team member listing across packages
 - `2023-03-21T18:25:57Z` — **Jonah Blake**: Clarify local development bootstrap steps
 - `2023-03-21T18:31:09Z` — **Kai Nakamura**: Add department model and CRUD routes with better error codes
 - `2023-03-21T19:10:59Z` — **Priya Nair**: fix: Fix department soft-delete filtering in API gateway
@@ -44,3 +43,4 @@ Progress: 6533 / 37897
 - `2023-03-22T20:33:29Z` — **Theo Martin**: test: Add integration test for health endpoints in API gateway
 - `2023-03-22T21:47:33Z` — **Amira Hassan**: feat: Add tenant context resolver from JWT claims
 - `2023-03-22T22:20:56Z` — **Ava Chen**: Add monorepo workspace bootstrap for multi-tenant path
+- `2023-03-23T00:45:58Z` — **Kai Nakamura**: chore: Adjust CI cache keys for node modules in API gateway
