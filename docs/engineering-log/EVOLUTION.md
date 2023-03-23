@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6536 / 37897
+Progress: 6537 / 37897
 
-- `2023-03-21T19:10:59Z` — **Priya Nair**: fix: Fix department soft-delete filtering in API gateway
 - `2023-03-22T00:51:22Z` — **Riley Brooks**: Refactor tenant middleware shared helper in API gateway
 - `2023-03-22T03:53:35Z` — **Elena Rossi**: fix: Fix password hash comparison timing leak path with better error codes
 - `2023-03-22T06:31:02Z` — **Theo Martin**: chore: Sync .env.example with new auth vars
@@ -44,3 +43,4 @@ Progress: 6536 / 37897
 - `2023-03-23T00:45:58Z` — **Kai Nakamura**: chore: Adjust CI cache keys for node modules in API gateway
 - `2023-03-23T01:06:33Z` — **Kai Nakamura**: security: Add rate limiting to auth endpoints across packages
 - `2023-03-23T01:41:56Z` — **Kai Nakamura**: Add unit tests for password hashing helpers after incident review
+- `2023-03-23T07:26:11Z` — **Leo Petrov**: Restructure packages shared types layout for multi-tenant path
