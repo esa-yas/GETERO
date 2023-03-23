@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6552
-- when: 2023-03-23T15:22:05Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 6553
+- when: 2023-03-23T15:58:18Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: chore
-- message: Sync .env.example with new auth vars
-- checksum: 7043f4d890763233d4ccd23e72e654207259bf40ad9c98a2ed25b60afa944edd
+- kind: refactor
+- message: Refactor tenant middleware shared helper
+- checksum: 3091a28fa89e1c959e93778fc49f8b669c666915bef4470c0dcb8f42421c6db4
