@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6545 / 37897
+Progress: 6546 / 37897
 
-- `2023-03-22T08:10:30Z` — **Jonah Blake**: Add activity tracking event emitter behind feature flag
 - `2023-03-22T08:25:51Z` — **Theo Martin**: Refactor tenant middleware shared helper for multi-tenant path
 - `2023-03-22T08:56:54Z` — **Ava Chen**: test: Add auth login happy-path test behind feature flag
 - `2023-03-22T09:08:00Z` — **Ava Chen**: fix: Fix unique email constraint across tenants with better error codes
@@ -44,3 +43,4 @@ Progress: 6545 / 37897
 - `2023-03-23T10:32:46Z` — **Leo Petrov**: test: Add organization isolation query tests behind feature flag
 - `2023-03-23T11:54:42Z` — **Hannah Lind**: docs: Clarify local development bootstrap steps with better error codes
 - `2023-03-23T11:59:17Z` — **Hannah Lind**: security: Add rate limiting to auth endpoints across packages
+- `2023-03-23T12:39:50Z` — **Marcus Webb**: Fix prisma client singleton hot-reload leak

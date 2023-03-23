@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6545
-- when: 2023-03-23T11:59:17Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 6546
+- when: 2023-03-23T12:39:50Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: security
-- message: security: Add rate limiting to auth endpoints across packages
-- checksum: 04d276c062da62b559eede86880880e357e6ba49d6d48ac23e0a8f9c44443193
+- kind: fix
+- message: Fix prisma client singleton hot-reload leak
+- checksum: df2a6731e7391c07cbf444d80ffb96cd679f46e1d65a66e6ba9422c545a0ce38
