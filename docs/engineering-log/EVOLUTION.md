@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6583 / 37897
+Progress: 6584 / 37897
 
-- `2023-03-23T11:54:42Z` — **Hannah Lind**: docs: Clarify local development bootstrap steps with better error codes
 - `2023-03-23T11:59:17Z` — **Hannah Lind**: security: Add rate limiting to auth endpoints across packages
 - `2023-03-23T12:39:50Z` — **Marcus Webb**: Fix prisma client singleton hot-reload leak
 - `2023-03-23T12:48:42Z` — **Diego Alvarez**: Fix invite token expiry timezone bug
@@ -44,3 +43,4 @@ Progress: 6583 / 37897
 - `2023-03-24T15:37:14Z` — **Jonah Blake**: perf: Optimize organization membership lookup for multi-tenant path
 - `2023-03-24T16:01:27Z` — **Grace Osei**: Add tenant context resolver from JWT claims
 - `2023-03-24T16:02:24Z` — **Leo Petrov**: Fix CORS credentials for local web origin in API gateway
+- `2023-03-24T16:32:16Z` — **Priya Nair**: Fix CORS credentials for local web origin with better error codes
