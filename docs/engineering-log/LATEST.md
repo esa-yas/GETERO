@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6580
-- when: 2023-03-24T15:30:05Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 6581
+- when: 2023-03-24T15:37:14Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor error response envelope format
-- checksum: 774e0fb92eacfbd8399351bf4dd6ab032a48bb73aba2433bea2059bb4baadeda
+- kind: perf
+- message: perf: Optimize organization membership lookup for multi-tenant path
+- checksum: 978dc73cadc9f7556c601b0d51957ba7d4034fc207ce449a5dfa05d492490131
