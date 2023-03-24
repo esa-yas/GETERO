@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6582
-- when: 2023-03-24T16:01:27Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 6583
+- when: 2023-03-24T16:02:24Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: feat
-- message: Add tenant context resolver from JWT claims
-- checksum: 39b38c4661b9aa4440067ff53f358687a9ad0e8f8dd67abac5cc66c90720aa89
+- kind: fix
+- message: Fix CORS credentials for local web origin in API gateway
+- checksum: f9459cce8ed41b20cb4f75665299e6ce9938f8c88d961c2dcde75d19f4e8a992
