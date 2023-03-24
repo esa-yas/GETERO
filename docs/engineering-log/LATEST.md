@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6574
-- when: 2023-03-24T10:52:25Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 6575
+- when: 2023-03-24T11:06:22Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: perf
-- message: Reduce N+1 on team member listing
-- checksum: 1ee85f06f28aeb446238991553c8b19adab48399c849304a9c29a4cb05d6b0a6
+- kind: test
+- message: test: Add RBAC deny-path coverage
+- checksum: eb03aab7500415cee85f6968818aea9e9aaee744d0aefdb41a118b9ad19db5e7
