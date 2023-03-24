@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6577
-- when: 2023-03-24T12:18:38Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 6578
+- when: 2023-03-24T13:41:26Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Upgrade TypeScript toolchain after incident review
-- checksum: 7a8bc21b623785629e74fd19bac234c2b7f105b0b7ca21ce077db1efc933f9d7
+- kind: test
+- message: test: Add organization isolation query tests across packages
+- checksum: 6a162c3251beed0515dfe5b663ddbc8e2fde9aeefed56011c1b3b041061e8733
