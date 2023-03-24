@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6584
-- when: 2023-03-24T16:32:16Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 6585
+- when: 2023-03-24T16:37:12Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix CORS credentials for local web origin with better error codes
-- checksum: deed3cb867dadf3810158f64162b0012ff184968707c63494b5e861b667bddb3
+- kind: test
+- message: test: Add organization isolation query tests with better error codes
+- checksum: d736e5ea077083acee953bc9986d7cb1070a535ac13c369034d3103a0d2863ec
