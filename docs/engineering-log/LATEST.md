@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6565
-- when: 2023-03-24T03:30:16Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 6566
+- when: 2023-03-24T04:21:32Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: chore
-- message: Pin pnpm workspace package versions
-- checksum: 3f88696882c469fd86358fdbec182e983d6202a620e191263fe6f19a1f2f1352
+- kind: fix
+- message: fix: Fix invite token expiry timezone bug
+- checksum: 328988544e5529137f23e01d1fc898628fc7d4eb24631dba34f23b6031f58c19
