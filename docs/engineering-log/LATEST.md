@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6581
-- when: 2023-03-24T15:37:14Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 6582
+- when: 2023-03-24T16:01:27Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Optimize organization membership lookup for multi-tenant path
-- checksum: 978dc73cadc9f7556c601b0d51957ba7d4034fc207ce449a5dfa05d492490131
+- kind: feat
+- message: Add tenant context resolver from JWT claims
+- checksum: 39b38c4661b9aa4440067ff53f358687a9ad0e8f8dd67abac5cc66c90720aa89
