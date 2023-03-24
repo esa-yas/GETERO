@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6585
-- when: 2023-03-24T16:37:12Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 6586
+- when: 2023-03-24T16:53:01Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add organization isolation query tests with better error codes
-- checksum: d736e5ea077083acee953bc9986d7cb1070a535ac13c369034d3103a0d2863ec
+- kind: feat
+- message: feat: Add tenant context resolver from JWT claims
+- checksum: ccbf1e2ed0772ee0f560345f707e1ccc19d03d28517dd99c2bf9e6633b886326
