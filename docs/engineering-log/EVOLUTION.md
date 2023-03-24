@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6566 / 37897
+Progress: 6567 / 37897
 
-- `2023-03-22T18:35:37Z` — **Diego Alvarez**: fix: Fix prisma client singleton hot-reload leak
 - `2023-03-22T19:01:10Z` — **Sofia Park**: test: Add organization isolation query tests
 - `2023-03-22T19:20:57Z` — **Jonah Blake**: fix: Fix invite token expiry timezone bug
 - `2023-03-22T19:32:41Z` — **Jonah Blake**: security: Sanitize error messages in production mode behind feature flag
@@ -44,3 +43,4 @@ Progress: 6566 / 37897
 - `2023-03-23T22:06:00Z` — **Theo Martin**: feat: Add user authentication registration endpoint (#7564)
 - `2023-03-24T03:30:16Z` — **Elena Rossi**: Pin pnpm workspace package versions
 - `2023-03-24T04:21:32Z` — **Theo Martin**: fix: Fix invite token expiry timezone bug
+- `2023-03-24T07:10:21Z` — **Theo Martin**: Add PostgreSQL docker compose service
