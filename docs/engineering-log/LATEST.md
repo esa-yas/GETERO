@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6588
-- when: 2023-03-24T17:13:33Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 6589
+- when: 2023-03-24T17:34:45Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: test
-- message: Add integration test for health endpoints
-- checksum: bab9dd521df9e71df9b6577c4eb3069f1b244fafd69e86836f932d7dc35b4183
+- kind: fix
+- message: Fix session refresh race on concurrent tabs after incident review
+- checksum: 724ebf6b8f23d7ed033a079f2e08991d1f00383712525dd77dc91e4705f42cb9
