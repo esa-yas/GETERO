@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6568
-- when: 2023-03-24T07:50:44Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 6569
+- when: 2023-03-24T08:48:23Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Add ADR for JWT session strategy behind feature flag
-- checksum: 85295f9da976d090b44fbd3081ae64f01fb0b58fa89bdffdf0f6c0db794978ea
+- kind: feat
+- message: feat: Add department model and CRUD routes
+- checksum: 34a1dc6e15282d0a25832a9ce7b62bcf4ca4df922564ada12b30ac662bceac5e

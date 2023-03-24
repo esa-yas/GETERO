@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6568 / 37897
+Progress: 6569 / 37897
 
-- `2023-03-22T19:20:57Z` — **Jonah Blake**: fix: Fix invite token expiry timezone bug
 - `2023-03-22T19:32:41Z` — **Jonah Blake**: security: Sanitize error messages in production mode behind feature flag
 - `2023-03-22T20:33:29Z` — **Theo Martin**: test: Add integration test for health endpoints in API gateway
 - `2023-03-22T21:47:33Z` — **Amira Hassan**: feat: Add tenant context resolver from JWT claims
@@ -44,3 +43,4 @@ Progress: 6568 / 37897
 - `2023-03-24T04:21:32Z` — **Theo Martin**: fix: Fix invite token expiry timezone bug
 - `2023-03-24T07:10:21Z` — **Theo Martin**: Add PostgreSQL docker compose service
 - `2023-03-24T07:50:44Z` — **Theo Martin**: docs: Add ADR for JWT session strategy behind feature flag
+- `2023-03-24T08:48:23Z` — **Marcus Webb**: feat: Add department model and CRUD routes
