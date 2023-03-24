@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6564
-- when: 2023-03-23T22:06:00Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 6565
+- when: 2023-03-24T03:30:16Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add user authentication registration endpoint (#7564)
-- checksum: feca15b48eb2eb1955f345d523541cf4305f9231a2ebc54069b04182244b7ddf
+- kind: chore
+- message: Pin pnpm workspace package versions
+- checksum: 3f88696882c469fd86358fdbec182e983d6202a620e191263fe6f19a1f2f1352
