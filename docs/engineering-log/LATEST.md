@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6572
-- when: 2023-03-24T10:12:19Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 6573
+- when: 2023-03-24T10:34:09Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add login page and auth form validation after incident review
-- checksum: e9b5384b1579ba62a55a9aa045fbf8e667f80bc0c68682d3db88dac3624baf03
+- kind: refactor
+- message: refactor: Refactor error response envelope format with better error codes
+- checksum: 5f610f34a6fa7f50bbb4ecdfab3b9825588790475c62e61038601ee9ea2d01c1
