@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6589
-- when: 2023-03-24T17:34:45Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 6590
+- when: 2023-03-24T17:43:16Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix session refresh race on concurrent tabs after incident review
-- checksum: 724ebf6b8f23d7ed033a079f2e08991d1f00383712525dd77dc91e4705f42cb9
+- kind: feat
+- message: Add team membership association table across packages
+- checksum: 0606a7e302e28410d2c30410af115030da0bdb507fc03e16dbabdfa2470e02e3
