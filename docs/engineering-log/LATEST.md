@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6590
-- when: 2023-03-24T17:43:16Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 6591
+- when: 2023-03-24T20:48:07Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
 - kind: feat
-- message: Add team membership association table across packages
-- checksum: 0606a7e302e28410d2c30410af115030da0bdb507fc03e16dbabdfa2470e02e3
+- message: feat: Add refresh token rotation scaffold after incident review
+- checksum: 4ca6734551ccba9c235164494b6def1ac240254031efb2aeb7ce212009f7a835
