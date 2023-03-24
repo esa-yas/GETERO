@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6579
-- when: 2023-03-24T15:24:51Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 6580
+- when: 2023-03-24T15:30:05Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix prisma client singleton hot-reload leak across packages
-- checksum: a67b31fb6de524e8fa074db40e045cf77eab505c7f8f055e63b6121ed0f2b66a
+- kind: refactor
+- message: refactor: Refactor error response envelope format
+- checksum: 774e0fb92eacfbd8399351bf4dd6ab032a48bb73aba2433bea2059bb4baadeda
