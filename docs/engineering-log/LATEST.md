@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6599
-- when: 2023-03-25T11:19:26Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 6600
+- when: 2023-03-25T12:25:49Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: security
-- message: Sanitize error messages in production mode
-- checksum: 7ec1a51ba19a788a70b9630057c0737f8cd800b6a4b60dae8922c59028f1aa60
+- kind: refactor
+- message: refactor: Extract pagination utility for list endpoints
+- checksum: a1d7a7e38efee4b1d98537c0643a655bdf9b426bb506ec99e804dd0a6e08d9ca
