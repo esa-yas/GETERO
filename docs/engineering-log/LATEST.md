@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6605
-- when: 2023-03-25T14:48:14Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 6606
+- when: 2023-03-25T18:21:38Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add monorepo workspace bootstrap
-- checksum: 8877318f07fc739c45edaa12cf2fc52e48b0c1a84dd17b401588035a49f05664
+- kind: fix
+- message: fix: Fix unique email constraint across tenants
+- checksum: 04fec7466fef37e2b756490b7b87e18eedef8e4d407354a2234d4b2d53845cce
