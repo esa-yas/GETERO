@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6596
-- when: 2023-03-25T08:35:39Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 6597
+- when: 2023-03-25T10:26:54Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Reduce N+1 on team member listing across packages
-- checksum: 9439b731271f239a87504cedd4c23736f1352a4cc72779f1a9d936d8d356c8f3
+- kind: test
+- message: test: Add RBAC deny-path coverage across packages
+- checksum: e574d00a14ead1f17af643d32452996a016f22bf28793002273bd76bec1957ab
