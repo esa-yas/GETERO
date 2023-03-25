@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6595
-- when: 2023-03-25T08:16:56Z
+- commit_index: 6596
+- when: 2023-03-25T08:35:39Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: feat
-- message: Add health check endpoints for API
-- checksum: f1347a83e2b5f8a9ea12a1e8f5f945b14bc7503454a05404fff5660d07523898
+- kind: perf
+- message: perf: Reduce N+1 on team member listing across packages
+- checksum: 9439b731271f239a87504cedd4c23736f1352a4cc72779f1a9d936d8d356c8f3
