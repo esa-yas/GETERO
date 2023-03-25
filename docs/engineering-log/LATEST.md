@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6608
-- when: 2023-03-25T21:35:19Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 6609
+- when: 2023-03-25T23:48:04Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix JWT expiry skew between api nodes after incident review
-- checksum: 339753bc5c4e33b59def792de48c04da35bb5cb5c85b30d356a4d566d3d02736
+- kind: chore
+- message: chore: Add prettier and editorconfig defaults behind feature flag
+- checksum: 6b28d68e716add392fd58a53bb223e5471144838d666c2b57c758ecf3aeeea88
