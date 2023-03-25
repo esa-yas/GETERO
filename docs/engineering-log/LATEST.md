@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6607
-- when: 2023-03-25T18:33:18Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 6608
+- when: 2023-03-25T21:35:19Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add organization isolation query tests
-- checksum: 7f9f815378790bdb1b026722d0405459d1aeab7d3d2d936b9e60151cb4b64b3d
+- kind: fix
+- message: fix: Fix JWT expiry skew between api nodes after incident review
+- checksum: 339753bc5c4e33b59def792de48c04da35bb5cb5c85b30d356a4d566d3d02736

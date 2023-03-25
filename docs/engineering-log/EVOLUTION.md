@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6607 / 37897
+Progress: 6608 / 37897
 
-- `2023-03-24T07:50:44Z` — **Theo Martin**: docs: Add ADR for JWT session strategy behind feature flag
 - `2023-03-24T08:48:23Z` — **Marcus Webb**: feat: Add department model and CRUD routes
 - `2023-03-24T08:49:33Z` — **Priya Nair**: Refactor auth service into modular handlers in API gateway
 - `2023-03-24T09:37:47Z` — **Grace Osei**: Cache permission sets in request context in API gateway
@@ -44,3 +43,4 @@ Progress: 6607 / 37897
 - `2023-03-25T14:48:14Z` — **Grace Osei**: feat: Add monorepo workspace bootstrap
 - `2023-03-25T18:21:38Z` — **Marcus Webb**: fix: Fix unique email constraint across tenants
 - `2023-03-25T18:33:18Z` — **Diego Alvarez**: test: Add organization isolation query tests
+- `2023-03-25T21:35:19Z` — **Hannah Lind**: fix: Fix JWT expiry skew between api nodes after incident review
