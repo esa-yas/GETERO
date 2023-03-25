@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6597
-- when: 2023-03-25T10:26:54Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 6598
+- when: 2023-03-25T11:11:28Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add RBAC deny-path coverage across packages
-- checksum: e574d00a14ead1f17af643d32452996a016f22bf28793002273bd76bec1957ab
+- kind: chore
+- message: Sync .env.example with new auth vars across packages
+- checksum: b2d4c886b649ad3e5d43fdc178c36bec35d458f10fe2e0e42a83907bfe22b62e
