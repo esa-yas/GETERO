@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6614
-- when: 2023-03-26T18:37:00Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 6615
+- when: 2023-03-26T20:00:16Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Simplify organization repository queries
-- checksum: e0728fa91db6f755c7e8b57b0990ed9b6c751c1c1f48604eb7ee3678c53f7a49
+- kind: chore
+- message: Add prettier and editorconfig defaults across packages
+- checksum: aaf207e61c39e57fcbd5c819069fb06c3dcd36828fba5e462aec9038426f2e68
