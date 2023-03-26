@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6609
-- when: 2023-03-25T23:48:04Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 6610
+- when: 2023-03-26T08:22:55Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Add prettier and editorconfig defaults behind feature flag
-- checksum: 6b28d68e716add392fd58a53bb223e5471144838d666c2b57c758ecf3aeeea88
+- kind: fix
+- message: fix: Fix password hash comparison timing leak path across packages
+- checksum: 9973bdeb340385f04bd1f40851f00f0a36ca4160ee0f409a204316deac0811d6
