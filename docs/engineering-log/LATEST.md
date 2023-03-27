@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6620
-- when: 2023-03-27T07:54:26Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 6621
+- when: 2023-03-27T07:55:41Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Document architecture decision for monorepo after incident review
-- checksum: 46244188f5e804e71e2383cec32726aca4b6a9283d51be85f486793acd241fad
+- kind: feat
+- message: Add audit log table and write helper (#7621)
+- checksum: 82e80c51f66bf612718ea12e367b609d48afce83cf013a47fab5054c27581d09
