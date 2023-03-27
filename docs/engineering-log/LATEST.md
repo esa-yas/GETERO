@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6633
-- when: 2023-03-27T16:44:09Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 6634
+- when: 2023-03-27T17:13:25Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Optimize organization membership lookup
-- checksum: c5eb1dbc4e79d95a3fdc20413432f0068c008e3f7fc23fe33dfc3ffd00f1e271
+- kind: chore
+- message: chore: Adjust CI cache keys for node modules after incident review
+- checksum: ca071188affd5d89ded1275798098169ad5f7072b81a889cd73eb39defc7a2b3
