@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6634
-- when: 2023-03-27T17:13:25Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 6635
+- when: 2023-03-27T17:59:06Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Adjust CI cache keys for node modules after incident review
-- checksum: ca071188affd5d89ded1275798098169ad5f7072b81a889cd73eb39defc7a2b3
+- kind: test
+- message: Add organization isolation query tests in API gateway
+- checksum: 512cd2cc6157acd2dbcb53e56f69df8d257e7fc5af84fcaaeba8b6f80144bac2
