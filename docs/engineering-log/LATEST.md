@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6638
-- when: 2023-03-27T19:08:08Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 6639
+- when: 2023-03-27T19:48:56Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add health check endpoints for API for multi-tenant path
-- checksum: f96fa608b403fd6888c1001870f5c6bcb09f887a69f047d78d19f654dfe9d2fe
+- kind: perf
+- message: perf: Reduce N+1 on team member listing in API gateway
+- checksum: 7ed3cbdbcb749ce967b6a6288b49a3fd72053ef4cbdcc10385fd8e0dc2eb4199
