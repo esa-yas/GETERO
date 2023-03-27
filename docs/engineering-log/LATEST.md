@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6618
-- when: 2023-03-27T05:44:40Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 6619
+- when: 2023-03-27T07:23:20Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: feat
-- message: Add team membership association table in API gateway
-- checksum: 3500484557c1c3a77cdfe76102daaf6114da6b05ccb87fc3ce9aba691df98664
+- kind: security
+- message: security: Harden password policy validation with better error codes
+- checksum: 8e11e54e5497f8a6b74cc3b1d9aaa0dac85eea65217ce27b70924063c0fd9a10
