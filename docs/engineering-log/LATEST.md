@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6625
-- when: 2023-03-27T12:11:14Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 6626
+- when: 2023-03-27T12:28:43Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add organization isolation query tests in API gateway
-- checksum: 490c0baf4afff9cf6077df8983a63d1ef7df01dbec17d6380948066af5d9b23b
+- kind: perf
+- message: Reduce N+1 on team member listing for multi-tenant path
+- checksum: fdfcc1cd820b159623dd51c8902075f357107422c87fa48f649d5d62fbf6a833
