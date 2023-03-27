@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6622
-- when: 2023-03-27T10:44:29Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 6623
+- when: 2023-03-27T10:50:36Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Reduce N+1 on team member listing in API gateway
-- checksum: f4867249c1487cb73744db5691ab244bc788bffd90d4a0d56396a9fcd399078f
+- kind: feat
+- message: Add organization create/list API
+- checksum: 0238a2ed4e27e9e1f4fdbbb46a879e7faa3e0a9695e439d99751b4eee8fc3b5c
