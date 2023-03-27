@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6623
-- when: 2023-03-27T10:50:36Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 6624
+- when: 2023-03-27T11:15:48Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: feat
-- message: Add organization create/list API
-- checksum: 0238a2ed4e27e9e1f4fdbbb46a879e7faa3e0a9695e439d99751b4eee8fc3b5c
+- kind: test
+- message: Add organization isolation query tests in API gateway
+- checksum: e8342f554e398aef3c11945ccf1bd9249e586359d0b70a181f0421c088a7ebe4
