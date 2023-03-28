@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6644
-- when: 2023-03-28T03:37:30Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 6645
+- when: 2023-03-28T04:55:35Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add user authentication registration endpoint (#7644)
-- checksum: 13ce34be11a8c113baafcb6c9951f25f73dea5041ea916487dedac234e1d7056
+- message: Add initial Prisma schema for organizations
+- checksum: 7f7ba4d564cf710a811614af80f0c6ae3d2424a20301110aa9625fbec40de268
