@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6650 / 37897
+Progress: 6651 / 37897
 
-- `2023-03-26T08:49:01Z` — **Ava Chen**: security: Add rate limiting to auth endpoints
 - `2023-03-26T09:23:33Z` — **Ava Chen**: feat: Add role and permission seed data for multi-tenant path
 - `2023-03-26T10:43:48Z` — **Marcus Webb**: Add user authentication registration endpoint
 - `2023-03-26T18:37:00Z` — **Hannah Lind**: refactor: Simplify organization repository queries
@@ -44,3 +43,4 @@ Progress: 6650 / 37897
 - `2023-03-28T08:16:19Z` — **Grace Osei**: chore: Pin pnpm workspace package versions
 - `2023-03-28T09:03:04Z` — **Elena Rossi**: Add department model and CRUD routes for multi-tenant path
 - `2023-03-28T09:31:07Z` — **Noah Okonkwo**: chore: Adjust CI cache keys for node modules with better error codes
+- `2023-03-28T09:48:06Z` — **Marcus Webb**: chore: Pin pnpm workspace package versions behind feature flag
