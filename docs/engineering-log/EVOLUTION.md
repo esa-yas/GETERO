@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6652 / 37897
+Progress: 6653 / 37897
 
-- `2023-03-26T10:43:48Z` — **Marcus Webb**: Add user authentication registration endpoint
 - `2023-03-26T18:37:00Z` — **Hannah Lind**: refactor: Simplify organization repository queries
 - `2023-03-26T20:00:16Z` — **Noah Okonkwo**: Add prettier and editorconfig defaults across packages
 - `2023-03-27T02:30:34Z` — **Jonah Blake**: chore: Upgrade TypeScript toolchain across packages
@@ -44,3 +43,4 @@ Progress: 6652 / 37897
 - `2023-03-28T09:31:07Z` — **Noah Okonkwo**: chore: Adjust CI cache keys for node modules with better error codes
 - `2023-03-28T09:48:06Z` — **Marcus Webb**: chore: Pin pnpm workspace package versions behind feature flag
 - `2023-03-28T09:49:40Z` — **Marcus Webb**: feat: Add JWT access token issuance with better error codes
+- `2023-03-28T11:50:32Z` — **Marcus Webb**: Add Next.js app shell and routing
