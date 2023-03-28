@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6660
-- when: 2023-03-28T12:56:15Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 6661
+- when: 2023-03-28T13:50:05Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix invite token expiry timezone bug
-- checksum: 0415313c7b57b9028389fbd85ff0f74e334c25a5061f81d353ac21ba0980577f
+- kind: feat
+- message: feat: Add department model and CRUD routes
+- checksum: 84033fa16edc5df589472b07b1d414e383fd33a02982bb5acb1bf69be040948e
