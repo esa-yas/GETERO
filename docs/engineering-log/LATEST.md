@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6662
-- when: 2023-03-28T15:08:41Z
+- commit_index: 6663
+- when: 2023-03-28T15:22:19Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix unique email constraint across tenants (#7662)
-- checksum: 2801d4180b3f83eb3fa2480688bd86b771ff5c14069ff46ae1b0f17727735028
+- kind: perf
+- message: Reduce N+1 on team member listing for multi-tenant path
+- checksum: 169a64df38f5a244810ec16297a5b5b971915fe685f64505d0d2fbc7d195befa
