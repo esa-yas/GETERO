@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6645
-- when: 2023-03-28T04:55:35Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 6646
+- when: 2023-03-28T06:22:56Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: feat
-- message: Add initial Prisma schema for organizations
-- checksum: 7f7ba4d564cf710a811614af80f0c6ae3d2424a20301110aa9625fbec40de268
+- kind: test
+- message: Add organization isolation query tests
+- checksum: 61f28ae79bef509d95a0116adf8a81345eb72093fa27f7fcb75fba9f1f3242e7
