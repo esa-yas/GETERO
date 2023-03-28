@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6671
-- when: 2023-03-28T18:48:26Z
+- commit_index: 6672
+- when: 2023-03-28T19:12:52Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add RBAC middleware for protected routes with better error codes
-- checksum: af24d456122c86a763c73c3d95afbc72361c328bc5b6af5923919405a53b821d
+- kind: fix
+- message: fix: Fix invite token expiry timezone bug across packages
+- checksum: 453b22b2c1e4960f0425bb54808b01247d020a1d076d8fc6bb37ee9308523b8e
