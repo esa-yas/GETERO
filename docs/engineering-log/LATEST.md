@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6661
-- when: 2023-03-28T13:50:05Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 6662
+- when: 2023-03-28T15:08:41Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add department model and CRUD routes
-- checksum: 84033fa16edc5df589472b07b1d414e383fd33a02982bb5acb1bf69be040948e
+- kind: fix
+- message: fix: Fix unique email constraint across tenants (#7662)
+- checksum: 2801d4180b3f83eb3fa2480688bd86b771ff5c14069ff46ae1b0f17727735028
