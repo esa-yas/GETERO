@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6670
-- when: 2023-03-28T18:12:13Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 6671
+- when: 2023-03-28T18:48:26Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor auth service into modular handlers in API gateway
-- checksum: a1cad828329de8827d3ec93be4edfad16a11ab2ace30e0cd39698ae5355c4065
+- kind: feat
+- message: feat: Add RBAC middleware for protected routes with better error codes
+- checksum: af24d456122c86a763c73c3d95afbc72361c328bc5b6af5923919405a53b821d
