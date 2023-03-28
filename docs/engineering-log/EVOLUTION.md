@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6667 / 37897
+Progress: 6668 / 37897
 
-- `2023-03-27T13:41:38Z` — **Amira Hassan**: feat: Add organization create/list API after incident review
 - `2023-03-27T13:55:21Z` — **Ava Chen**: feat: Add team membership association table
 - `2023-03-27T13:58:03Z` — **Grace Osei**: fix: Fix session refresh race on concurrent tabs (#7630)
 - `2023-03-27T15:32:21Z` — **Noah Okonkwo**: test: Add auth login happy-path test behind feature flag
@@ -44,3 +43,4 @@ Progress: 6667 / 37897
 - `2023-03-28T15:59:59Z` — **Riley Brooks**: Fix prisma client singleton hot-reload leak
 - `2023-03-28T16:11:28Z` — **Riley Brooks**: perf: Optimize organization membership lookup
 - `2023-03-28T16:45:06Z` — **Hannah Lind**: perf: Add composite index on users.email
+- `2023-03-28T17:42:01Z` — **Marcus Webb**: feat: Add tenant context resolver from JWT claims with better error codes
