@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6659
-- when: 2023-03-28T12:43:19Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 6660
+- when: 2023-03-28T12:56:15Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Cache permission sets in request context after incident review
-- checksum: 5d371c0395045ab204b833c5fee768f8d92a23e561157253abbb73d8622c304c
+- kind: fix
+- message: Fix invite token expiry timezone bug
+- checksum: 0415313c7b57b9028389fbd85ff0f74e334c25a5061f81d353ac21ba0980577f
