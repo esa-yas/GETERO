@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6675
-- when: 2023-03-28T21:58:31Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 6676
+- when: 2023-03-28T23:36:47Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add initial Prisma schema for organizations across packages
-- checksum: f2a90bad06e1ea73084c55b4c1709316c49844977988f6bfaf6ab3f0ac05bbfe
+- kind: test
+- message: test: Add integration test for health endpoints
+- checksum: e6b0906309b2bcb73439d53c0073d11305b6efa59ea80be10f68e7b7988b11a8
