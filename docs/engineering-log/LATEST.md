@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6682
-- when: 2023-03-29T07:33:48Z
+- commit_index: 6683
+- when: 2023-03-29T07:35:31Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: feat
-- message: Add Next.js app shell and routing
-- checksum: 0270ea474acaa7b1d80e825123a7e0f87564c1598c4c4a84d64e8a58d8f60f7c
+- kind: fix
+- message: fix: Fix password hash comparison timing leak path across packages
+- checksum: cef0b70e01bbfbbbabc0e9814b8cac53ae1ac224d7b504d429b28c4827f85950
