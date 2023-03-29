@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6684
-- when: 2023-03-29T08:13:49Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 6685
+- when: 2023-03-29T09:21:57Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
 - kind: fix
-- message: Fix invite token expiry timezone bug
-- checksum: ee4128a442af14ff15e1fe5cda76e447e8f5e78a6602e995c25c8d93bcf8a883
+- message: Fix CORS credentials for local web origin (#7685)
+- checksum: 0ed21157088e153c85cf063ba8249964c1112a31b2a86ddf675b55a52c1a1cf2

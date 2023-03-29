@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6684 / 37897
+Progress: 6685 / 37897
 
-- `2023-03-28T04:55:35Z` — **Sofia Park**: Add initial Prisma schema for organizations
 - `2023-03-28T06:22:56Z` — **Hannah Lind**: Add organization isolation query tests
 - `2023-03-28T07:23:40Z` — **Leo Petrov**: docs: Document architecture decision for monorepo with better error codes
 - `2023-03-28T08:16:19Z` — **Grace Osei**: chore: Pin pnpm workspace package versions
@@ -44,3 +43,4 @@ Progress: 6684 / 37897
 - `2023-03-29T07:33:48Z` — **Noah Okonkwo**: Add Next.js app shell and routing
 - `2023-03-29T07:35:31Z` — **Noah Okonkwo**: fix: Fix password hash comparison timing leak path across packages
 - `2023-03-29T08:13:49Z` — **Noah Okonkwo**: Fix invite token expiry timezone bug
+- `2023-03-29T09:21:57Z` — **Theo Martin**: Fix CORS credentials for local web origin (#7685)
