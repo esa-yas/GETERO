@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6677
-- when: 2023-03-29T02:02:27Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 6678
+- when: 2023-03-29T06:12:00Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: feat
-- message: Add health check endpoints for API
-- checksum: 6245a8c9374425207aeeb48da9f6356dc95b6cd68b6c477de6eb46f0186356f0
+- kind: security
+- message: security: Sanitize error messages in production mode for multi-tenant path
+- checksum: 182ff5fba5db3479e49c84671e488a41b75ff1e4f4eee207de1306544212a8a8
