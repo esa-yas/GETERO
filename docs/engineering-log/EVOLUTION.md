@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6693 / 37897
+Progress: 6694 / 37897
 
-- `2023-03-28T11:53:26Z` — **Leo Petrov**: test: Add auth login happy-path test after incident review
 - `2023-03-28T11:57:00Z` — **Marcus Webb**: Add organization isolation query tests (#7655)
 - `2023-03-28T12:12:41Z` — **Sofia Park**: Add JWT access token issuance
 - `2023-03-28T12:26:30Z` — **Kai Nakamura**: Sync .env.example with new auth vars for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 6693 / 37897
 - `2023-03-29T16:29:40Z` — **Jonah Blake**: Sanitize error messages in production mode
 - `2023-03-29T17:28:48Z` — **Jonah Blake**: security: Harden password policy validation with better error codes
 - `2023-03-29T17:47:36Z` — **Riley Brooks**: Document architecture decision for monorepo across packages
+- `2023-03-29T18:02:25Z` — **Sofia Park**: docs: Add ADR for JWT session strategy
