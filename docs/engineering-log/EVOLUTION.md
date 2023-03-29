@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6696 / 37897
+Progress: 6697 / 37897
 
-- `2023-03-28T12:26:30Z` — **Kai Nakamura**: Sync .env.example with new auth vars for multi-tenant path
 - `2023-03-28T12:40:12Z` — **Hannah Lind**: Add organization create/list API in API gateway
 - `2023-03-28T12:43:19Z` — **Riley Brooks**: perf: Cache permission sets in request context after incident review
 - `2023-03-28T12:56:15Z` — **Ava Chen**: Fix invite token expiry timezone bug
@@ -44,3 +43,4 @@ Progress: 6696 / 37897
 - `2023-03-29T18:02:25Z` — **Sofia Park**: docs: Add ADR for JWT session strategy
 - `2023-03-29T18:32:25Z` — **Leo Petrov**: Fix department soft-delete filtering after incident review
 - `2023-03-29T18:46:36Z` — **Elena Rossi**: Document architecture decision for monorepo in API gateway
+- `2023-03-29T19:34:30Z` — **Elena Rossi**: Fix prisma client singleton hot-reload leak for multi-tenant path
