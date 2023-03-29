@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6694
-- when: 2023-03-29T18:02:25Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 6695
+- when: 2023-03-29T18:32:25Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Add ADR for JWT session strategy
-- checksum: 2426bf20aa329b8efd48b1b311c57e5b24b323edf6777ad053c889adb65e212d
+- kind: fix
+- message: Fix department soft-delete filtering after incident review
+- checksum: e78cc8258fd1a7f720efb35630ace909676a4f114ea6cdfbc71737a1d81bbb33
