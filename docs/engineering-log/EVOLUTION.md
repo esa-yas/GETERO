@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6690 / 37897
+Progress: 6691 / 37897
 
-- `2023-03-28T09:48:06Z` — **Marcus Webb**: chore: Pin pnpm workspace package versions behind feature flag
 - `2023-03-28T09:49:40Z` — **Marcus Webb**: feat: Add JWT access token issuance with better error codes
 - `2023-03-28T11:50:32Z` — **Marcus Webb**: Add Next.js app shell and routing
 - `2023-03-28T11:53:26Z` — **Leo Petrov**: test: Add auth login happy-path test after incident review
@@ -44,3 +43,4 @@ Progress: 6690 / 37897
 - `2023-03-29T13:59:36Z` — **Marcus Webb**: Add role and permission seed data with better error codes
 - `2023-03-29T14:22:59Z` — **Amira Hassan**: chore: Sync .env.example with new auth vars with better error codes
 - `2023-03-29T15:00:22Z` — **Hannah Lind**: test: Add unit tests for password hashing helpers (#7690)
+- `2023-03-29T16:29:40Z` — **Jonah Blake**: Sanitize error messages in production mode
