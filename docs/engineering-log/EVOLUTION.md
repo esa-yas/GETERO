@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6692 / 37897
+Progress: 6693 / 37897
 
-- `2023-03-28T11:50:32Z` — **Marcus Webb**: Add Next.js app shell and routing
 - `2023-03-28T11:53:26Z` — **Leo Petrov**: test: Add auth login happy-path test after incident review
 - `2023-03-28T11:57:00Z` — **Marcus Webb**: Add organization isolation query tests (#7655)
 - `2023-03-28T12:12:41Z` — **Sofia Park**: Add JWT access token issuance
@@ -44,3 +43,4 @@ Progress: 6692 / 37897
 - `2023-03-29T15:00:22Z` — **Hannah Lind**: test: Add unit tests for password hashing helpers (#7690)
 - `2023-03-29T16:29:40Z` — **Jonah Blake**: Sanitize error messages in production mode
 - `2023-03-29T17:28:48Z` — **Jonah Blake**: security: Harden password policy validation with better error codes
+- `2023-03-29T17:47:36Z` — **Riley Brooks**: Document architecture decision for monorepo across packages

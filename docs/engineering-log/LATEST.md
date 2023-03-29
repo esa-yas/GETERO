@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6692
-- when: 2023-03-29T17:28:48Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 6693
+- when: 2023-03-29T17:47:36Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: security
-- message: security: Harden password policy validation with better error codes
-- checksum: 0c8ac0ec14c4e73568e736e45abe75acdc1c41200ef3338272ce10ac807b6c6a
+- kind: docs
+- message: Document architecture decision for monorepo across packages
+- checksum: 40a921dd1c0dcae0972c73262c60f5bc8156582b4085b6ea55f61a866c16af7c
