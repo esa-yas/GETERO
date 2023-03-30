@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6718
-- when: 2023-03-30T17:03:46Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 6719
+- when: 2023-03-30T17:08:20Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Add ADR for JWT session strategy in API gateway
-- checksum: 3791405f5359031c34f6cc2d600bdfc1db6ab38d456d3ef96bc2e876e6c5a77d
+- kind: refactor
+- message: Extract pagination utility for list endpoints with better error codes
+- checksum: 8a10f8ca3ccc6038169936519962a781f7eacd9128334c50c5c725746d39bf2c
