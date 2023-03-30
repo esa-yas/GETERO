@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6720 / 37897
+Progress: 6721 / 37897
 
-- `2023-03-29T07:12:36Z` — **Diego Alvarez**: Document architecture decision for monorepo (#7681)
 - `2023-03-29T07:33:48Z` — **Noah Okonkwo**: Add Next.js app shell and routing
 - `2023-03-29T07:35:31Z` — **Noah Okonkwo**: fix: Fix password hash comparison timing leak path across packages
 - `2023-03-29T08:13:49Z` — **Noah Okonkwo**: Fix invite token expiry timezone bug
@@ -44,3 +43,4 @@ Progress: 6720 / 37897
 - `2023-03-30T17:03:46Z` — **Amira Hassan**: docs: Add ADR for JWT session strategy in API gateway
 - `2023-03-30T17:08:20Z` — **Priya Nair**: Extract pagination utility for list endpoints with better error codes
 - `2023-03-30T17:41:39Z` — **Riley Brooks**: Add activity tracking event emitter
+- `2023-03-30T17:49:20Z` — **Riley Brooks**: feat: Add user authentication registration endpoint behind feature flag
