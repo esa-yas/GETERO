@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6705 / 37897
+Progress: 6706 / 37897
 
-- `2023-03-28T16:11:28Z` — **Riley Brooks**: perf: Optimize organization membership lookup
 - `2023-03-28T16:45:06Z` — **Hannah Lind**: perf: Add composite index on users.email
 - `2023-03-28T17:42:01Z` — **Marcus Webb**: feat: Add tenant context resolver from JWT claims with better error codes
 - `2023-03-28T18:06:05Z` — **Diego Alvarez**: feat: Add activity tracking event emitter for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 6705 / 37897
 - `2023-03-30T05:12:32Z` — **Hannah Lind**: security: Rotate default JWT secrets in examples only with better error codes
 - `2023-03-30T06:42:49Z` — **Elena Rossi**: test: Add integration test for health endpoints for multi-tenant path
 - `2023-03-30T08:41:43Z` — **Hannah Lind**: docs: Add ADR for JWT session strategy
+- `2023-03-30T10:12:17Z` — **Riley Brooks**: security: Add rate limiting to auth endpoints

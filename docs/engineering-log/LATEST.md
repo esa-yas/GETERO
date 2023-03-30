@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6705
-- when: 2023-03-30T08:41:43Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 6706
+- when: 2023-03-30T10:12:17Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Add ADR for JWT session strategy
-- checksum: 64b2e3a07d45bcfcd67edec54c51015be1d3caef3b1dcb329e3e97737ff7ee1b
+- kind: security
+- message: security: Add rate limiting to auth endpoints
+- checksum: d032bd5e56b1cae9e317b0e4a20e6eedf3fdbb69ba2ff30579011bdba0cc9d51
