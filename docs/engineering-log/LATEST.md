@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6700
-- when: 2023-03-30T01:00:50Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 6701
+- when: 2023-03-30T01:54:34Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add JWT access token issuance in API gateway
-- checksum: 439067efae4815216a75b28b19fd03c200ab573576ffe9f3373d770c427bcf3c
+- kind: perf
+- message: perf: Add composite index on users.email
+- checksum: 45b8eb56e8699b6bfe9fe7ec7ff63dde17e37544a04b69eb6e6e9d97c0dde29a
