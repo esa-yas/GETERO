@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6715
-- when: 2023-03-30T16:05:54Z
+- commit_index: 6716
+- when: 2023-03-30T16:21:04Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Extract pagination utility for list endpoints
-- checksum: baa454fc32860ee665a9ae6ba673c400f988c59103011866d0eb5c0f6809433c
+- kind: fix
+- message: Fix JWT expiry skew between api nodes in API gateway
+- checksum: 519d3c34d817818447a2994fb3291f703421cb63fdde5f3c5ec57ab9db090c1c
