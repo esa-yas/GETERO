@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6706
-- when: 2023-03-30T10:12:17Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 6707
+- when: 2023-03-30T10:15:49Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: security
-- message: security: Add rate limiting to auth endpoints
-- checksum: d032bd5e56b1cae9e317b0e4a20e6eedf3fdbb69ba2ff30579011bdba0cc9d51
+- kind: chore
+- message: chore: Upgrade TypeScript toolchain across packages
+- checksum: b54414778f660780a584048234b593f8c97c5c379806c637b24c5a5b932c52d0
