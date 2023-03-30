@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6710 / 37897
+Progress: 6711 / 37897
 
-- `2023-03-28T18:48:26Z` — **Ava Chen**: feat: Add RBAC middleware for protected routes with better error codes
 - `2023-03-28T19:12:52Z` — **Ava Chen**: fix: Fix invite token expiry timezone bug across packages
 - `2023-03-28T19:23:43Z` — **Ava Chen**: Optimize organization membership lookup
 - `2023-03-28T20:29:21Z` — **Ava Chen**: Fix unique email constraint across tenants across packages
@@ -44,3 +43,4 @@ Progress: 6710 / 37897
 - `2023-03-30T10:51:23Z` — **Theo Martin**: Extract pagination utility for list endpoints across packages
 - `2023-03-30T11:27:43Z` — **Amira Hassan**: Simplify organization repository queries behind feature flag
 - `2023-03-30T12:16:31Z` — **Amira Hassan**: chore: Add prettier and editorconfig defaults after incident review
+- `2023-03-30T12:37:12Z` — **Grace Osei**: fix: Fix CORS credentials for local web origin after incident review
