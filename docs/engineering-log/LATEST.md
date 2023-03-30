@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6716
-- when: 2023-03-30T16:21:04Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 6717
+- when: 2023-03-30T16:57:34Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix JWT expiry skew between api nodes in API gateway
-- checksum: 519d3c34d817818447a2994fb3291f703421cb63fdde5f3c5ec57ab9db090c1c
+- kind: test
+- message: test: Add RBAC deny-path coverage for multi-tenant path
+- checksum: 4175cc89600959042a61410e8bb68ea49f5ddfc3b950e7d1b9fc3030819b181f
