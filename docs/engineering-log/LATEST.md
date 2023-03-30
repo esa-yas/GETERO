@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6699
-- when: 2023-03-29T20:28:24Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 6700
+- when: 2023-03-30T01:00:50Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix invite token expiry timezone bug for multi-tenant path
-- checksum: d1006a53aca5cf4861560480eb737cd2668a1d3ac51b218e0b805ac247153b50
+- kind: feat
+- message: feat: Add JWT access token issuance in API gateway
+- checksum: 439067efae4815216a75b28b19fd03c200ab573576ffe9f3373d770c427bcf3c
