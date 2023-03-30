@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6717 / 37897
+Progress: 6718 / 37897
 
-- `2023-03-29T06:12:00Z` — **Sofia Park**: security: Sanitize error messages in production mode for multi-tenant path
 - `2023-03-29T06:19:41Z` — **Hannah Lind**: feat: Add audit log table and write helper (#7679)
 - `2023-03-29T06:51:24Z` — **Noah Okonkwo**: Add PostgreSQL docker compose service with better error codes
 - `2023-03-29T07:12:36Z` — **Diego Alvarez**: Document architecture decision for monorepo (#7681)
@@ -44,3 +43,4 @@ Progress: 6717 / 37897
 - `2023-03-30T16:05:54Z` — **Kai Nakamura**: refactor: Extract pagination utility for list endpoints
 - `2023-03-30T16:21:04Z` — **Kai Nakamura**: Fix JWT expiry skew between api nodes in API gateway
 - `2023-03-30T16:57:34Z` — **Grace Osei**: test: Add RBAC deny-path coverage for multi-tenant path
+- `2023-03-30T17:03:46Z` — **Amira Hassan**: docs: Add ADR for JWT session strategy in API gateway
