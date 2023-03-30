@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6724 / 37897
+Progress: 6725 / 37897
 
-- `2023-03-29T09:21:57Z` — **Theo Martin**: Fix CORS credentials for local web origin (#7685)
 - `2023-03-29T10:56:29Z` — **Grace Osei**: chore: Pin pnpm workspace package versions
 - `2023-03-29T11:56:45Z` — **Jonah Blake**: chore: Sync .env.example with new auth vars
 - `2023-03-29T13:59:36Z` — **Marcus Webb**: Add role and permission seed data with better error codes
@@ -44,3 +43,4 @@ Progress: 6724 / 37897
 - `2023-03-30T18:32:52Z` — **Amira Hassan**: Rotate default JWT secrets in examples only with better error codes
 - `2023-03-30T19:12:07Z` — **Marcus Webb**: Add integration test for health endpoints
 - `2023-03-30T19:20:43Z` — **Jonah Blake**: fix: Fix invite token expiry timezone bug (#7724)
+- `2023-03-30T20:41:13Z` — **Jonah Blake**: Add environment config validation with zod in API gateway

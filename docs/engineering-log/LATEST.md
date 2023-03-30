@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6724
-- when: 2023-03-30T19:20:43Z
+- commit_index: 6725
+- when: 2023-03-30T20:41:13Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix invite token expiry timezone bug (#7724)
-- checksum: 76c27337362915cc919bb1a052812121f29883652f252632ae523fc7ed07a309
+- kind: feat
+- message: Add environment config validation with zod in API gateway
+- checksum: 28477f9eb295b076152d3d4774fd8cf7ace5734055ca4e2d667006e7be5c4fef
