@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6709
-- when: 2023-03-30T11:27:43Z
+- commit_index: 6710
+- when: 2023-03-30T12:16:31Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: refactor
-- message: Simplify organization repository queries behind feature flag
-- checksum: 0fd70261e2978fa56ff0fbcfd462cc30fd0963561df8eec64cbd4d6adff587c1
+- kind: chore
+- message: chore: Add prettier and editorconfig defaults after incident review
+- checksum: 4c9c64260bac6be2b2bc9e4d0404647bba1dcf9ef820e814140838d7a8210fbd
