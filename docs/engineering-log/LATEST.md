@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6708
-- when: 2023-03-30T10:51:23Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 6709
+- when: 2023-03-30T11:27:43Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
 - kind: refactor
-- message: Extract pagination utility for list endpoints across packages
-- checksum: 9c35934e3738fc281870e4429708096122e7b5e8ee6430f3f8336f2ab4133a38
+- message: Simplify organization repository queries behind feature flag
+- checksum: 0fd70261e2978fa56ff0fbcfd462cc30fd0963561df8eec64cbd4d6adff587c1
