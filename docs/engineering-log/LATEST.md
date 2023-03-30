@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6725
-- when: 2023-03-30T20:41:13Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 6726
+- when: 2023-03-30T21:32:46Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
 - kind: feat
-- message: Add environment config validation with zod in API gateway
-- checksum: 28477f9eb295b076152d3d4774fd8cf7ace5734055ca4e2d667006e7be5c4fef
+- message: Add structured logging with request ids behind feature flag
+- checksum: e9b5f2a09de74399e83eb5942a82fc4153f22fd9a8ff88ebf4b36c01cfc348a1
