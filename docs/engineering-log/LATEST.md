@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6723
-- when: 2023-03-30T19:12:07Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 6724
+- when: 2023-03-30T19:20:43Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: test
-- message: Add integration test for health endpoints
-- checksum: 46ecfdcca6f405d4942401aed7702e09c6b05cdb4cdba6597d767f7c179a7ab3
+- kind: fix
+- message: fix: Fix invite token expiry timezone bug (#7724)
+- checksum: 76c27337362915cc919bb1a052812121f29883652f252632ae523fc7ed07a309
