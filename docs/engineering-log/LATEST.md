@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6739
-- when: 2023-03-31T14:07:01Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 6740
+- when: 2023-03-31T14:20:12Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
 - kind: feat
-- message: Add department model and CRUD routes
-- checksum: 5f410a88349ce069032992f957eb96ac4c34f2c085958869b87131d646144f66
+- message: Add JWT access token issuance after incident review
+- checksum: 655cad3daef65a50973f9b604d1dbaa128cee393aabb1b3e82342bc352f179d8
