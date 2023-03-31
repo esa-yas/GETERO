@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6746 / 37897
+Progress: 6747 / 37897
 
-- `2023-03-30T10:15:49Z` — **Theo Martin**: chore: Upgrade TypeScript toolchain across packages
 - `2023-03-30T10:51:23Z` — **Theo Martin**: Extract pagination utility for list endpoints across packages
 - `2023-03-30T11:27:43Z` — **Amira Hassan**: Simplify organization repository queries behind feature flag
 - `2023-03-30T12:16:31Z` — **Amira Hassan**: chore: Add prettier and editorconfig defaults after incident review
@@ -44,3 +43,4 @@ Progress: 6746 / 37897
 - `2023-03-31T14:45:27Z` — **Noah Okonkwo**: refactor: Refactor error response envelope format
 - `2023-03-31T14:54:19Z` — **Marcus Webb**: Add user authentication registration endpoint
 - `2023-03-31T16:09:24Z` — **Leo Petrov**: Fix password hash comparison timing leak path across packages
+- `2023-03-31T16:30:01Z` — **Priya Nair**: security: Add rate limiting to auth endpoints

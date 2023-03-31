@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6746
-- when: 2023-03-31T16:09:24Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 6747
+- when: 2023-03-31T16:30:01Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix password hash comparison timing leak path across packages
-- checksum: eaaf02a68e270dc95447012a733ef81277da8389d0fb1a7316991a4efef842ea
+- kind: security
+- message: security: Add rate limiting to auth endpoints
+- checksum: a79d002eaac71b1af893d78ec5a9d69bbcbbc44b37627af56099510ce9666229
