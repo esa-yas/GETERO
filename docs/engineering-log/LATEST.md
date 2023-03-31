@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6744
-- when: 2023-03-31T14:45:27Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 6745
+- when: 2023-03-31T14:54:19Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor error response envelope format
-- checksum: 92d19758e57aec2a2cdd9683d5fb3a7ed5b6a85a47b1c5923c783a0d40392fc2
+- kind: feat
+- message: Add user authentication registration endpoint
+- checksum: 53f7e0aa5e73f68435faa526893bb91a66955bb09a63e25486f68d3a53d0bdb5
