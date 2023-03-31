@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6734
-- when: 2023-03-31T11:22:04Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 6735
+- when: 2023-03-31T12:06:35Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix password hash comparison timing leak path for multi-tenant path
-- checksum: dd28d394ed6dbb5d6f8d81ac824cb11069b55a6671f4e227cd4ea9ad1dbbf848
+- kind: test
+- message: Add organization isolation query tests in API gateway
+- checksum: 40c6dd7ff579b45ecb1a2841ea594f97e54ca38582a3c24025c2523a6ba0e48b

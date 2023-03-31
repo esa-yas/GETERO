@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6734 / 37897
+Progress: 6735 / 37897
 
-- `2023-03-29T18:32:25Z` — **Leo Petrov**: Fix department soft-delete filtering after incident review
 - `2023-03-29T18:46:36Z` — **Elena Rossi**: Document architecture decision for monorepo in API gateway
 - `2023-03-29T19:34:30Z` — **Elena Rossi**: Fix prisma client singleton hot-reload leak for multi-tenant path
 - `2023-03-29T20:15:07Z` — **Jonah Blake**: Fix missing index on audit_logs.created_at for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 6734 / 37897
 - `2023-03-31T10:26:36Z` — **Grace Osei**: Add structured logging with request ids
 - `2023-03-31T10:55:29Z` — **Amira Hassan**: feat: Add login page and auth form validation for multi-tenant path
 - `2023-03-31T11:22:04Z` — **Marcus Webb**: Fix password hash comparison timing leak path for multi-tenant path
+- `2023-03-31T12:06:35Z` — **Ava Chen**: Add organization isolation query tests in API gateway
