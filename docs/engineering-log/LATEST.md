@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6750
-- when: 2023-03-31T17:13:02Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 6751
+- when: 2023-03-31T17:15:45Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Reduce N+1 on team member listing
-- checksum: 48b17e03470570d424c96625a4f515e1416026c384851f44f6936a7513cdb60c
+- kind: feat
+- message: feat: Add activity tracking event emitter in API gateway
+- checksum: c6428eb4f043363ae2864af7baca936fb403719e1c5806a4fb70e44185942a31
