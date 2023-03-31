@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6742
-- when: 2023-03-31T14:39:00Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 6743
+- when: 2023-03-31T14:42:21Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Optimize organization membership lookup
-- checksum: 714db7cdf39a90ada6c890ed4402b97e4a1db76dac72949be683be137b30ab90
+- kind: docs
+- message: docs: Document architecture decision for monorepo
+- checksum: 6966e4872b5ed89cce34bebd0fd032d42c92d7786939ea995f7925d9e98077b4
