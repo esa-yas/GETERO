@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6745 / 37897
+Progress: 6746 / 37897
 
-- `2023-03-30T10:12:17Z` — **Riley Brooks**: security: Add rate limiting to auth endpoints
 - `2023-03-30T10:15:49Z` — **Theo Martin**: chore: Upgrade TypeScript toolchain across packages
 - `2023-03-30T10:51:23Z` — **Theo Martin**: Extract pagination utility for list endpoints across packages
 - `2023-03-30T11:27:43Z` — **Amira Hassan**: Simplify organization repository queries behind feature flag
@@ -44,3 +43,4 @@ Progress: 6745 / 37897
 - `2023-03-31T14:42:21Z` — **Grace Osei**: docs: Document architecture decision for monorepo
 - `2023-03-31T14:45:27Z` — **Noah Okonkwo**: refactor: Refactor error response envelope format
 - `2023-03-31T14:54:19Z` — **Marcus Webb**: Add user authentication registration endpoint
+- `2023-03-31T16:09:24Z` — **Leo Petrov**: Fix password hash comparison timing leak path across packages
