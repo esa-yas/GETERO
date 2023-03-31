@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6741
-- when: 2023-03-31T14:30:45Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 6742
+- when: 2023-03-31T14:39:00Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add organization isolation query tests with better error codes
-- checksum: a4445b592f99f2fc9622b28e9ec9331a63ea947b60eeb02dc4d55743a4f3708d
+- kind: perf
+- message: perf: Optimize organization membership lookup
+- checksum: 714db7cdf39a90ada6c890ed4402b97e4a1db76dac72949be683be137b30ab90
