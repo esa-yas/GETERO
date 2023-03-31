@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6737
-- when: 2023-03-31T12:58:09Z
+- commit_index: 6738
+- when: 2023-03-31T13:30:59Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add department model and CRUD routes
-- checksum: ff793544555bd3a23bd91b360f80adbe5b92bc6f0083a5462d4742f4299b2138
+- kind: fix
+- message: fix: Fix password hash comparison timing leak path
+- checksum: 30ed615ba5e0985f31248a20c8cd857386d30ce8a093780a26e0eae6da6ebe5a
