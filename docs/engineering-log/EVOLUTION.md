@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6728 / 37897
+Progress: 6729 / 37897
 
-- `2023-03-29T14:22:59Z` — **Amira Hassan**: chore: Sync .env.example with new auth vars with better error codes
 - `2023-03-29T15:00:22Z` — **Hannah Lind**: test: Add unit tests for password hashing helpers (#7690)
 - `2023-03-29T16:29:40Z` — **Jonah Blake**: Sanitize error messages in production mode
 - `2023-03-29T17:28:48Z` — **Jonah Blake**: security: Harden password policy validation with better error codes
@@ -44,3 +43,4 @@ Progress: 6728 / 37897
 - `2023-03-30T21:32:46Z` — **Marcus Webb**: Add structured logging with request ids behind feature flag
 - `2023-03-30T22:48:27Z` — **Jonah Blake**: perf: Add composite index on users.email after incident review
 - `2023-03-30T23:25:27Z` — **Jonah Blake**: refactor: Extract pagination utility for list endpoints in API gateway
+- `2023-03-31T01:43:48Z` — **Grace Osei**: Add composite index on users.email behind feature flag

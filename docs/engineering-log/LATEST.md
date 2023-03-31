@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6728
-- when: 2023-03-30T23:25:27Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 6729
+- when: 2023-03-31T01:43:48Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Extract pagination utility for list endpoints in API gateway
-- checksum: d9ff6aa8572bea54e5c2de9bf3b105817a39a6f69acb2913e78c14b5b2afd7cc
+- kind: perf
+- message: Add composite index on users.email behind feature flag
+- checksum: f4f9fd2ae3d7d9c6cf3aa632be3b00fc0088795b85a9e3c084818cb970be0b76
