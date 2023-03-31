@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6735 / 37897
+Progress: 6736 / 37897
 
-- `2023-03-29T18:46:36Z` — **Elena Rossi**: Document architecture decision for monorepo in API gateway
 - `2023-03-29T19:34:30Z` — **Elena Rossi**: Fix prisma client singleton hot-reload leak for multi-tenant path
 - `2023-03-29T20:15:07Z` — **Jonah Blake**: Fix missing index on audit_logs.created_at for multi-tenant path
 - `2023-03-29T20:28:24Z` — **Grace Osei**: Fix invite token expiry timezone bug for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 6735 / 37897
 - `2023-03-31T10:55:29Z` — **Amira Hassan**: feat: Add login page and auth form validation for multi-tenant path
 - `2023-03-31T11:22:04Z` — **Marcus Webb**: Fix password hash comparison timing leak path for multi-tenant path
 - `2023-03-31T12:06:35Z` — **Ava Chen**: Add organization isolation query tests in API gateway
+- `2023-03-31T12:53:16Z` — **Priya Nair**: refactor: Refactor auth service into modular handlers in API gateway
