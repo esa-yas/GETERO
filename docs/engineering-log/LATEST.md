@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6736
-- when: 2023-03-31T12:53:16Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 6737
+- when: 2023-03-31T12:58:09Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor auth service into modular handlers in API gateway
-- checksum: 0c2966f2bd177ecf6cdf773224df1364b2cb15240fcbc97e0668b2c27d054304
+- kind: feat
+- message: feat: Add department model and CRUD routes
+- checksum: ff793544555bd3a23bd91b360f80adbe5b92bc6f0083a5462d4742f4299b2138
