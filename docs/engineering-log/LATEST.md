@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6747
-- when: 2023-03-31T16:30:01Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 6748
+- when: 2023-03-31T16:47:50Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: security
-- message: security: Add rate limiting to auth endpoints
-- checksum: a79d002eaac71b1af893d78ec5a9d69bbcbbc44b37627af56099510ce9666229
+- kind: chore
+- message: chore: Add prettier and editorconfig defaults behind feature flag
+- checksum: 634b280f32d04ec7b1599b0af6ba1bd8532ea8927a1f5dcb9cddd9e1eff128df
