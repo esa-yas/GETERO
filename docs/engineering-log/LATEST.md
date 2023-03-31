@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6758
-- when: 2023-03-31T21:18:35Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 6759
+- when: 2023-03-31T21:20:47Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix password hash comparison timing leak path across packages
-- checksum: dc2f08e72239c9d055c6945b5506da9d3aa9aa1c6c13b1a21f1d9aa17ef7b805
+- kind: feat
+- message: Add RBAC middleware for protected routes with better error codes
+- checksum: 96d8d11e9845d6f8f1a1d24554748d1dfc2ec75ec05f68fb96a0e1b225e23405
