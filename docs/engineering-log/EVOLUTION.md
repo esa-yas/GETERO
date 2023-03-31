@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6730 / 37897
+Progress: 6731 / 37897
 
-- `2023-03-29T16:29:40Z` — **Jonah Blake**: Sanitize error messages in production mode
 - `2023-03-29T17:28:48Z` — **Jonah Blake**: security: Harden password policy validation with better error codes
 - `2023-03-29T17:47:36Z` — **Riley Brooks**: Document architecture decision for monorepo across packages
 - `2023-03-29T18:02:25Z` — **Sofia Park**: docs: Add ADR for JWT session strategy
@@ -44,3 +43,4 @@ Progress: 6730 / 37897
 - `2023-03-30T23:25:27Z` — **Jonah Blake**: refactor: Extract pagination utility for list endpoints in API gateway
 - `2023-03-31T01:43:48Z` — **Grace Osei**: Add composite index on users.email behind feature flag
 - `2023-03-31T02:24:40Z` — **Priya Nair**: Add prettier and editorconfig defaults with better error codes
+- `2023-03-31T06:04:49Z` — **Elena Rossi**: Add RBAC deny-path coverage behind feature flag
