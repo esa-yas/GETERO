@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6765
-- when: 2023-04-01T07:44:27Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 6766
+- when: 2023-04-01T08:32:35Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add Next.js app shell and routing (#7765)
-- checksum: bdcccdc6e8c278a2326c03cfb0719bc65306195f0f89eea0dc6a14fdf7a9a955
+- kind: docs
+- message: docs: Add ADR for JWT session strategy for multi-tenant path
+- checksum: 0fb449d55db74cef396b765738cd004793f836220f518c0cd289130cc24b1ab7

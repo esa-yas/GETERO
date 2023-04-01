@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6765 / 37897
+Progress: 6766 / 37897
 
-- `2023-03-30T21:32:46Z` — **Marcus Webb**: Add structured logging with request ids behind feature flag
 - `2023-03-30T22:48:27Z` — **Jonah Blake**: perf: Add composite index on users.email after incident review
 - `2023-03-30T23:25:27Z` — **Jonah Blake**: refactor: Extract pagination utility for list endpoints in API gateway
 - `2023-03-31T01:43:48Z` — **Grace Osei**: Add composite index on users.email behind feature flag
@@ -44,3 +43,4 @@ Progress: 6765 / 37897
 - `2023-04-01T03:10:13Z` — **Riley Brooks**: Add login page and auth form validation with better error codes
 - `2023-04-01T07:33:45Z` — **Leo Petrov**: docs: Clarify local development bootstrap steps
 - `2023-04-01T07:44:27Z` — **Leo Petrov**: feat: Add Next.js app shell and routing (#7765)
+- `2023-04-01T08:32:35Z` — **Riley Brooks**: docs: Add ADR for JWT session strategy for multi-tenant path
