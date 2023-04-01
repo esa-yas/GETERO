@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6761
-- when: 2023-03-31T23:22:01Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 6762
+- when: 2023-04-01T01:21:42Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: chore
-- message: Upgrade TypeScript toolchain
-- checksum: 582880d456aa025df56c664c307899cb7a09f212a007d86d04b0afff1aa7e11c
+- kind: fix
+- message: Fix CORS credentials for local web origin
+- checksum: 0a7b8c5c9e9365e1884acbbd93874800adc802f49cfd007bedf8e6a719a53822
