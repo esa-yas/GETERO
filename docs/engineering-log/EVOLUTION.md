@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6768 / 37897
+Progress: 6769 / 37897
 
-- `2023-03-31T01:43:48Z` — **Grace Osei**: Add composite index on users.email behind feature flag
 - `2023-03-31T02:24:40Z` — **Priya Nair**: Add prettier and editorconfig defaults with better error codes
 - `2023-03-31T06:04:49Z` — **Elena Rossi**: Add RBAC deny-path coverage behind feature flag
 - `2023-03-31T10:26:36Z` — **Grace Osei**: Add structured logging with request ids
@@ -44,3 +43,4 @@ Progress: 6768 / 37897
 - `2023-04-01T08:32:35Z` — **Riley Brooks**: docs: Add ADR for JWT session strategy for multi-tenant path
 - `2023-04-01T09:29:20Z` — **Priya Nair**: Add structured logging with request ids
 - `2023-04-01T11:37:28Z` — **Priya Nair**: Cache permission sets in request context with better error codes
+- `2023-04-01T12:59:47Z` — **Kai Nakamura**: Cache permission sets in request context
