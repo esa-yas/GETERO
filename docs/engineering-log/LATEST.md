@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6769
-- when: 2023-04-01T12:59:47Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 6770
+- when: 2023-04-01T13:50:03Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
 - kind: perf
-- message: Cache permission sets in request context
-- checksum: 67cb3565e82e0b31c7b0e612949d6ceab89566a9eb1c130045022fc07325cf7f
+- message: perf: Optimize organization membership lookup with better error codes
+- checksum: 41e699fd68d5eef6aa799f541b2073a6cfb95d09ead73dc2e09058b906308076
