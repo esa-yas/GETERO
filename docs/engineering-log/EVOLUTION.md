@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6773 / 37897
+Progress: 6774 / 37897
 
-- `2023-03-31T11:22:04Z` — **Marcus Webb**: Fix password hash comparison timing leak path for multi-tenant path
 - `2023-03-31T12:06:35Z` — **Ava Chen**: Add organization isolation query tests in API gateway
 - `2023-03-31T12:53:16Z` — **Priya Nair**: refactor: Refactor auth service into modular handlers in API gateway
 - `2023-03-31T12:58:09Z` — **Ava Chen**: feat: Add department model and CRUD routes
@@ -44,3 +43,4 @@ Progress: 6773 / 37897
 - `2023-04-01T18:35:17Z` — **Marcus Webb**: Extract pagination utility for list endpoints
 - `2023-04-01T18:42:11Z` — **Priya Nair**: fix: Fix organizationId null on first login
 - `2023-04-01T19:39:27Z` — **Amira Hassan**: refactor: Simplify organization repository queries for multi-tenant path
+- `2023-04-01T21:40:23Z` — **Priya Nair**: Add user authentication registration endpoint behind feature flag
