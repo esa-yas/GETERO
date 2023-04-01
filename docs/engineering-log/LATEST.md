@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6770
-- when: 2023-04-01T13:50:03Z
+- commit_index: 6771
+- when: 2023-04-01T18:35:17Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Optimize organization membership lookup with better error codes
-- checksum: 41e699fd68d5eef6aa799f541b2073a6cfb95d09ead73dc2e09058b906308076
+- kind: refactor
+- message: Extract pagination utility for list endpoints
+- checksum: e0b834142b98ee4c9946a92ac2671944ec8c54d140b545236a6eb156947c4c2f
