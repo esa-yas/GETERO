@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6776
-- when: 2023-04-02T01:50:22Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 6777
+- when: 2023-04-02T04:24:20Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: docs
-- message: Update contributing guidelines for API modules with better error codes
-- checksum: b07cba225a3ab7b8ac7bba0ea1ab2a5c00a6286e0613310831aa6b471cd7630c
+- kind: security
+- message: Enforce helmet security headers on API across packages
+- checksum: fa061ab9a451bdcde77558feaa69ba06c45e947f334058c8cc8240662a823622
