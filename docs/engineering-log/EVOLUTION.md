@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6778 / 37897
+Progress: 6779 / 37897
 
-- `2023-03-31T14:07:01Z` — **Ava Chen**: Add department model and CRUD routes
 - `2023-03-31T14:20:12Z` — **Grace Osei**: Add JWT access token issuance after incident review
 - `2023-03-31T14:30:45Z` — **Jonah Blake**: test: Add organization isolation query tests with better error codes
 - `2023-03-31T14:39:00Z` — **Elena Rossi**: perf: Optimize organization membership lookup
@@ -44,3 +43,4 @@ Progress: 6778 / 37897
 - `2023-04-02T01:50:22Z` — **Noah Okonkwo**: Update contributing guidelines for API modules with better error codes
 - `2023-04-02T04:24:20Z` — **Diego Alvarez**: Enforce helmet security headers on API across packages
 - `2023-04-02T06:04:00Z` — **Marcus Webb**: Refactor tenant middleware shared helper
+- `2023-04-02T06:34:12Z` — **Marcus Webb**: Clarify local development bootstrap steps in API gateway
