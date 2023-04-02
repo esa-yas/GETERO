@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6781
-- when: 2023-04-02T10:09:14Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 6782
+- when: 2023-04-02T10:37:59Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix missing index on audit_logs.created_at in API gateway
-- checksum: 395e664e5a12d1ee18c167cb5fe55294088f2f9c8472974192c239b78d8a8701
+- kind: docs
+- message: docs: Document multi-tenancy isolation rules
+- checksum: 582edd04bafb9a59ce0c46da83103d49e20f672a7b19469a65b923a80dfdc2bc
