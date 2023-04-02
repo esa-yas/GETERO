@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6787
-- when: 2023-04-02T17:55:53Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 6788
+- when: 2023-04-02T19:54:08Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add role and permission seed data
-- checksum: 1c693aeea3a2694afb4db79f6413ca025e89d3b7ff4cddbd3cc0013d5b2de2cf
+- kind: perf
+- message: perf: Optimize organization membership lookup in API gateway
+- checksum: 7286652d5b9281cb5c3c7970034c57d4fa751a78f804f76d322fd61dc5dd471f
