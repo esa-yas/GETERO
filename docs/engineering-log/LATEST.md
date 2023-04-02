@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6777
-- when: 2023-04-02T04:24:20Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 6778
+- when: 2023-04-02T06:04:00Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: security
-- message: Enforce helmet security headers on API across packages
-- checksum: fa061ab9a451bdcde77558feaa69ba06c45e947f334058c8cc8240662a823622
+- kind: refactor
+- message: Refactor tenant middleware shared helper
+- checksum: 199200a56bde6f318ad9e50b3f86315c2f62726954093fb5f73f4b9bfeb15b0b
