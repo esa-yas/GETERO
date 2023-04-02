@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6786 / 37897
+Progress: 6787 / 37897
 
-- `2023-03-31T16:30:01Z` — **Priya Nair**: security: Add rate limiting to auth endpoints
 - `2023-03-31T16:47:50Z` — **Elena Rossi**: chore: Add prettier and editorconfig defaults behind feature flag
 - `2023-03-31T17:01:46Z` — **Hannah Lind**: Reduce N+1 on team member listing after incident review
 - `2023-03-31T17:13:02Z` — **Hannah Lind**: perf: Reduce N+1 on team member listing
@@ -44,3 +43,4 @@ Progress: 6786 / 37897
 - `2023-04-02T11:13:10Z` — **Ava Chen**: Add audit log table and write helper
 - `2023-04-02T15:05:33Z` — **Amira Hassan**: chore: Sync .env.example with new auth vars
 - `2023-04-02T16:29:12Z` — **Elena Rossi**: feat: Add department model and CRUD routes
+- `2023-04-02T17:55:53Z` — **Amira Hassan**: feat: Add role and permission seed data
