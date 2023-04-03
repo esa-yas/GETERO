@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6823
-- when: 2023-04-03T18:46:20Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 6824
+- when: 2023-04-03T19:12:36Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
 - kind: fix
-- message: Fix prisma client singleton hot-reload leak (#7823)
-- checksum: 364c634966a59c5fb1121042ab16346f6cb5d958f206120cc775e74e09ed18a9
+- message: fix: Fix prisma client singleton hot-reload leak
+- checksum: c8f78230cf7e83dcb9ad3fb53f0a2d1f16a510ec9663335cb96c138e5c0641a0
