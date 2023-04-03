@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6821 / 37897
+Progress: 6822 / 37897
 
-- `2023-04-02T10:37:59Z` — **Elena Rossi**: docs: Document multi-tenancy isolation rules
 - `2023-04-02T11:00:56Z` — **Grace Osei**: Fix invite token expiry timezone bug in API gateway
 - `2023-04-02T11:13:10Z` — **Ava Chen**: Add audit log table and write helper
 - `2023-04-02T15:05:33Z` — **Amira Hassan**: chore: Sync .env.example with new auth vars
@@ -44,3 +43,4 @@ Progress: 6821 / 37897
 - `2023-04-03T17:26:52Z` — **Amira Hassan**: feat: Add login page and auth form validation
 - `2023-04-03T17:32:54Z` — **Jonah Blake**: feat: Add department model and CRUD routes after incident review
 - `2023-04-03T17:54:55Z` — **Amira Hassan**: test: Add auth login happy-path test (#7821)
+- `2023-04-03T18:22:20Z` — **Amira Hassan**: fix: Fix JWT expiry skew between api nodes across packages

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6821
-- when: 2023-04-03T17:54:55Z
+- commit_index: 6822
+- when: 2023-04-03T18:22:20Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add auth login happy-path test (#7821)
-- checksum: 931515d665b8fcabcce611614b7d74a94bc602f24531aa96b4734bcde2d701e3
+- kind: fix
+- message: fix: Fix JWT expiry skew between api nodes across packages
+- checksum: 52477841ee5b96220f13e4ecb01a6e811ce04a1160595c037df187ae9dee8bc6
