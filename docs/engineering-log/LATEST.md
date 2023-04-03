@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6809
-- when: 2023-04-03T12:30:43Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 6810
+- when: 2023-04-03T12:34:27Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor tenant middleware shared helper (#7809)
-- checksum: 7986af215728ee6c8bba2267935f20a3d80a50b6a15b9abd6a7c7062a70cacb0
+- kind: feat
+- message: feat: Add department model and CRUD routes
+- checksum: 80eb2cec0ae7de970afa33c80b2450af050e59751e523af170a5de9fd8abac3c
