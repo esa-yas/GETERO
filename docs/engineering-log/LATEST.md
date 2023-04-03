@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6799
-- when: 2023-04-03T08:22:03Z
+- commit_index: 6800
+- when: 2023-04-03T08:46:29Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: security
-- message: security: Enforce helmet security headers on API
-- checksum: 6a9a5ddc976ba756bf2ace190b72d96088d6e587a0225d30b447ea9a3076313c
+- kind: feat
+- message: feat: Add role and permission seed data (#7800)
+- checksum: 2147db1a7860e80f4e259ed5c46296a51457a2e14c2ae9a583af66186babbfab
