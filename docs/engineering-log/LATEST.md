@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6824
-- when: 2023-04-03T19:12:36Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 6825
+- when: 2023-04-03T19:32:32Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix prisma client singleton hot-reload leak
-- checksum: c8f78230cf7e83dcb9ad3fb53f0a2d1f16a510ec9663335cb96c138e5c0641a0
+- kind: feat
+- message: feat: Add refresh token rotation scaffold with better error codes
+- checksum: f7925fb71517a55943bf01c6686a45601b571bbcad29c02142f940e7b39b3265
