@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6827 / 37897
+Progress: 6828 / 37897
 
-- `2023-04-02T19:54:08Z` — **Riley Brooks**: perf: Optimize organization membership lookup in API gateway
 - `2023-04-02T20:38:03Z` — **Amira Hassan**: Extract pagination utility for list endpoints (#7789)
 - `2023-04-02T23:01:15Z` — **Theo Martin**: Add PostgreSQL docker compose service
 - `2023-04-03T00:14:40Z` — **Theo Martin**: Add PostgreSQL docker compose service across packages
@@ -44,3 +43,4 @@ Progress: 6827 / 37897
 - `2023-04-03T19:32:32Z` — **Diego Alvarez**: feat: Add refresh token rotation scaffold with better error codes
 - `2023-04-03T19:54:07Z` — **Diego Alvarez**: fix: Fix CORS credentials for local web origin (#7826)
 - `2023-04-03T20:07:33Z` — **Riley Brooks**: test: Add unit tests for password hashing helpers across packages
+- `2023-04-03T20:12:03Z` — **Amira Hassan**: Fix invite token expiry timezone bug
