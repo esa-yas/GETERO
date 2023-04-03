@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6791
-- when: 2023-04-03T00:14:40Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 6792
+- when: 2023-04-03T03:08:45Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
 - kind: feat
-- message: Add PostgreSQL docker compose service across packages
-- checksum: adf9d8c63be71efdac8342daa2fb968d570a673a3d513a3ac326bb5aee4ec3e1
+- message: Add organization create/list API
+- checksum: 3d249b27edfa06046a808f053248e933195d8be36bcca04e8ee84393a1089b12
