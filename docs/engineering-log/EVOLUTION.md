@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6802 / 37897
+Progress: 6803 / 37897
 
-- `2023-04-01T03:10:13Z` — **Riley Brooks**: Add login page and auth form validation with better error codes
 - `2023-04-01T07:33:45Z` — **Leo Petrov**: docs: Clarify local development bootstrap steps
 - `2023-04-01T07:44:27Z` — **Leo Petrov**: feat: Add Next.js app shell and routing (#7765)
 - `2023-04-01T08:32:35Z` — **Riley Brooks**: docs: Add ADR for JWT session strategy for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 6802 / 37897
 - `2023-04-03T08:46:29Z` — **Diego Alvarez**: feat: Add role and permission seed data (#7800)
 - `2023-04-03T09:22:23Z` — **Theo Martin**: perf: Add composite index on users.email
 - `2023-04-03T10:04:54Z` — **Hannah Lind**: test: Add integration test for health endpoints
+- `2023-04-03T10:36:31Z` — **Marcus Webb**: chore: Upgrade TypeScript toolchain
