@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6822
-- when: 2023-04-03T18:22:20Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 6823
+- when: 2023-04-03T18:46:20Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
 - kind: fix
-- message: fix: Fix JWT expiry skew between api nodes across packages
-- checksum: 52477841ee5b96220f13e4ecb01a6e811ce04a1160595c037df187ae9dee8bc6
+- message: Fix prisma client singleton hot-reload leak (#7823)
+- checksum: 364c634966a59c5fb1121042ab16346f6cb5d958f206120cc775e74e09ed18a9
