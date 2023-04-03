@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6825 / 37897
+Progress: 6826 / 37897
 
-- `2023-04-02T16:29:12Z` — **Elena Rossi**: feat: Add department model and CRUD routes
 - `2023-04-02T17:55:53Z` — **Amira Hassan**: feat: Add role and permission seed data
 - `2023-04-02T19:54:08Z` — **Riley Brooks**: perf: Optimize organization membership lookup in API gateway
 - `2023-04-02T20:38:03Z` — **Amira Hassan**: Extract pagination utility for list endpoints (#7789)
@@ -44,3 +43,4 @@ Progress: 6825 / 37897
 - `2023-04-03T18:46:20Z` — **Theo Martin**: Fix prisma client singleton hot-reload leak (#7823)
 - `2023-04-03T19:12:36Z` — **Jonah Blake**: fix: Fix prisma client singleton hot-reload leak
 - `2023-04-03T19:32:32Z` — **Diego Alvarez**: feat: Add refresh token rotation scaffold with better error codes
+- `2023-04-03T19:54:07Z` — **Diego Alvarez**: fix: Fix CORS credentials for local web origin (#7826)
