@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6815
-- when: 2023-04-03T15:06:56Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 6816
+- when: 2023-04-03T16:05:11Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
 - kind: fix
-- message: fix: Fix JWT expiry skew between api nodes
-- checksum: f884dc186eca662cacbe60376d928ec2ba37303d3793d324850ad6b30ab13dd4
+- message: Fix organizationId null on first login for multi-tenant path
+- checksum: 2dd32b05187854eb11df7f043ea1267a50cca0cf09e3dad7f3efa0c99cfc5d8b
