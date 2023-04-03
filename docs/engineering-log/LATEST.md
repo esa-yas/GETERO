@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6800
-- when: 2023-04-03T08:46:29Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 6801
+- when: 2023-04-03T09:22:23Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add role and permission seed data (#7800)
-- checksum: 2147db1a7860e80f4e259ed5c46296a51457a2e14c2ae9a583af66186babbfab
+- kind: perf
+- message: perf: Add composite index on users.email
+- checksum: 0c92972ca8aa6f7443769cc21becfc6e602c15efd11632c4278ac324923c8baa
