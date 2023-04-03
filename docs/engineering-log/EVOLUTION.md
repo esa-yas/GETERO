@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6812 / 37897
+Progress: 6813 / 37897
 
-- `2023-04-01T19:39:27Z` — **Amira Hassan**: refactor: Simplify organization repository queries for multi-tenant path
 - `2023-04-01T21:40:23Z` — **Priya Nair**: Add user authentication registration endpoint behind feature flag
 - `2023-04-02T01:29:39Z` — **Diego Alvarez**: feat: Add RBAC middleware for protected routes across packages
 - `2023-04-02T01:50:22Z` — **Noah Okonkwo**: Update contributing guidelines for API modules with better error codes
@@ -44,3 +43,4 @@ Progress: 6812 / 37897
 - `2023-04-03T12:34:27Z` — **Diego Alvarez**: feat: Add department model and CRUD routes
 - `2023-04-03T13:23:55Z` — **Diego Alvarez**: Fix organizationId null on first login after incident review
 - `2023-04-03T13:46:55Z` — **Ava Chen**: Add RBAC deny-path coverage after incident review
+- `2023-04-03T14:16:10Z` — **Elena Rossi**: fix: Fix unique email constraint across tenants in API gateway

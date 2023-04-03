@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6812
-- when: 2023-04-03T13:46:55Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 6813
+- when: 2023-04-03T14:16:10Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: test
-- message: Add RBAC deny-path coverage after incident review
-- checksum: 005463ae53d7913f0dad74bcf36d09f592e50b0f686df1d41b8fbe9b79432cc5
+- kind: fix
+- message: fix: Fix unique email constraint across tenants in API gateway
+- checksum: b50ccda04140f40a6638d7773d4d28d810de3d9ecbd9434fde7a881626d412ff
