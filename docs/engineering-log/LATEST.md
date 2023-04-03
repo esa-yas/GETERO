@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6795
-- when: 2023-04-03T06:52:39Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 6796
+- when: 2023-04-03T06:57:06Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Add composite index on users.email behind feature flag
-- checksum: 862957689331e199ccf8e30169572d643c3c9fa4fc60c9170d4356b316a6d932
+- kind: docs
+- message: Update contributing guidelines for API modules in API gateway
+- checksum: 03d9c815a4b273a2a4bdf1281af55c1a3759b912faaac6c9956489ce0c103db9
