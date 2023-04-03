@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6793 / 37897
+Progress: 6794 / 37897
 
-- `2023-03-31T18:44:54Z` — **Kai Nakamura**: Add PostgreSQL docker compose service
 - `2023-03-31T19:03:18Z` — **Jonah Blake**: fix: Fix password hash comparison timing leak path across packages
 - `2023-03-31T19:42:49Z` — **Leo Petrov**: Upgrade TypeScript toolchain after incident review
 - `2023-03-31T21:04:38Z` — **Ava Chen**: Upgrade TypeScript toolchain
@@ -44,3 +43,4 @@ Progress: 6793 / 37897
 - `2023-04-03T00:14:40Z` — **Theo Martin**: Add PostgreSQL docker compose service across packages
 - `2023-04-03T03:08:45Z` — **Leo Petrov**: Add organization create/list API
 - `2023-04-03T03:15:47Z` — **Grace Osei**: Enforce helmet security headers on API behind feature flag
+- `2023-04-03T03:35:11Z` — **Priya Nair**: Add rate limiting to auth endpoints for multi-tenant path
