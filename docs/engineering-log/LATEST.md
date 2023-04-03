@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6816
-- when: 2023-04-03T16:05:11Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 6817
+- when: 2023-04-03T17:10:47Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix organizationId null on first login for multi-tenant path
-- checksum: 2dd32b05187854eb11df7f043ea1267a50cca0cf09e3dad7f3efa0c99cfc5d8b
+- kind: docs
+- message: docs: Update contributing guidelines for API modules
+- checksum: e90a4d6b07ce0fd4ba4698f9186d74bd69745c9421cdf73fc7616a1f197e66cf
