@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6803 / 37897
+Progress: 6804 / 37897
 
-- `2023-04-01T07:33:45Z` — **Leo Petrov**: docs: Clarify local development bootstrap steps
 - `2023-04-01T07:44:27Z` — **Leo Petrov**: feat: Add Next.js app shell and routing (#7765)
 - `2023-04-01T08:32:35Z` — **Riley Brooks**: docs: Add ADR for JWT session strategy for multi-tenant path
 - `2023-04-01T09:29:20Z` — **Priya Nair**: Add structured logging with request ids
@@ -44,3 +43,4 @@ Progress: 6803 / 37897
 - `2023-04-03T09:22:23Z` — **Theo Martin**: perf: Add composite index on users.email
 - `2023-04-03T10:04:54Z` — **Hannah Lind**: test: Add integration test for health endpoints
 - `2023-04-03T10:36:31Z` — **Marcus Webb**: chore: Upgrade TypeScript toolchain
+- `2023-04-03T11:52:38Z` — **Marcus Webb**: docs: Update contributing guidelines for API modules for multi-tenant path
