@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6826
-- when: 2023-04-03T19:54:07Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 6827
+- when: 2023-04-03T20:07:33Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix CORS credentials for local web origin (#7826)
-- checksum: 05d33fbf898def3059cf85370085fc1282baad089106a4b135896b2928e132b3
+- kind: test
+- message: test: Add unit tests for password hashing helpers across packages
+- checksum: 62e3e28d255a5f9687204e77de914a0c68832d182c177e49ed2ddab80dd5fc26
