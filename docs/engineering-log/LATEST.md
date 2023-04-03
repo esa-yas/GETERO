@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6804
-- when: 2023-04-03T11:52:38Z
+- commit_index: 6805
+- when: 2023-04-03T11:57:14Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
 - kind: docs
-- message: docs: Update contributing guidelines for API modules for multi-tenant path
-- checksum: d8dd6122151f45f120207de3c99bd46cf980f9b94f04fcf6d89619d0b30b0c6d
+- message: docs: Update contributing guidelines for API modules in API gateway
+- checksum: a7a7d70e2c242848215ebf89ca9374348a4da8977fbe915bba62904d7c00e192
