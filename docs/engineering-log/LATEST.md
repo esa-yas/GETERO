@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6843
-- when: 2023-04-04T14:12:36Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 6844
+- when: 2023-04-04T14:14:44Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
 - kind: feat
-- message: Add JWT access token issuance across packages
-- checksum: fbb91e60c274051e57be2e513bf8e7a7c9099eef7b43e61b8f78726cd48b8b56
+- message: Add environment config validation with zod
+- checksum: 69b57efab76021173696ab65d0860fa42b9e48a55a08206727982ae2b93a892e
