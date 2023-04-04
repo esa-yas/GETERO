@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6845 / 37897
+Progress: 6846 / 37897
 
-- `2023-04-03T12:08:17Z` — **Kai Nakamura**: Cache permission sets in request context
 - `2023-04-03T12:08:25Z` — **Priya Nair**: docs: Document architecture decision for monorepo
 - `2023-04-03T12:10:59Z` — **Priya Nair**: feat: Add Next.js app shell and routing
 - `2023-04-03T12:30:43Z` — **Grace Osei**: refactor: Refactor tenant middleware shared helper (#7809)
@@ -44,3 +43,4 @@ Progress: 6845 / 37897
 - `2023-04-04T14:12:36Z` — **Marcus Webb**: Add JWT access token issuance across packages
 - `2023-04-04T14:14:44Z` — **Diego Alvarez**: Add environment config validation with zod
 - `2023-04-04T14:17:28Z` — **Priya Nair**: Fix organizationId null on first login across packages
+- `2023-04-04T14:21:03Z` — **Jonah Blake**: fix: Fix session refresh race on concurrent tabs

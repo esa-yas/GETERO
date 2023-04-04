@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6845
-- when: 2023-04-04T14:17:28Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 6846
+- when: 2023-04-04T14:21:03Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
 - kind: fix
-- message: Fix organizationId null on first login across packages
-- checksum: 6ab2c3540fc1352c9d4416872a128a9d199c5b8918ef5477b6400310999877ea
+- message: fix: Fix session refresh race on concurrent tabs
+- checksum: fd1c1b14e23eefe9ba17b1b1897292341e4eda867562c7ee4b1111368788b23e
