@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6855
-- when: 2023-04-04T19:59:49Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 6856
+- when: 2023-04-04T20:01:02Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
 - kind: fix
-- message: Fix prisma client singleton hot-reload leak behind feature flag
-- checksum: 77904f5593d8c36f80ba852081558ddb939bb7702fe4ed03eca028b45e6ee5aa
+- message: fix: Fix session refresh race on concurrent tabs
+- checksum: 725d70fee79e79a87f93a232302e9c574131f714a91110f008c37fe57a820889

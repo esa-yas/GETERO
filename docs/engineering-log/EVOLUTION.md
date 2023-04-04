@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6855 / 37897
+Progress: 6856 / 37897
 
-- `2023-04-03T16:05:11Z` — **Noah Okonkwo**: Fix organizationId null on first login for multi-tenant path
 - `2023-04-03T17:10:47Z` — **Priya Nair**: docs: Update contributing guidelines for API modules
 - `2023-04-03T17:17:23Z` — **Riley Brooks**: Add JWT access token issuance across packages
 - `2023-04-03T17:26:52Z` — **Amira Hassan**: feat: Add login page and auth form validation
@@ -44,3 +43,4 @@ Progress: 6855 / 37897
 - `2023-04-04T18:10:53Z` — **Noah Okonkwo**: fix: Fix unique email constraint across tenants across packages
 - `2023-04-04T19:30:42Z` — **Diego Alvarez**: feat: Add activity tracking event emitter behind feature flag
 - `2023-04-04T19:59:49Z` — **Sofia Park**: Fix prisma client singleton hot-reload leak behind feature flag
+- `2023-04-04T20:01:02Z` — **Noah Okonkwo**: fix: Fix session refresh race on concurrent tabs
