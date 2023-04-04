@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6829 / 37897
+Progress: 6830 / 37897
 
-- `2023-04-02T23:01:15Z` — **Theo Martin**: Add PostgreSQL docker compose service
 - `2023-04-03T00:14:40Z` — **Theo Martin**: Add PostgreSQL docker compose service across packages
 - `2023-04-03T03:08:45Z` — **Leo Petrov**: Add organization create/list API
 - `2023-04-03T03:15:47Z` — **Grace Osei**: Enforce helmet security headers on API behind feature flag
@@ -44,3 +43,4 @@ Progress: 6829 / 37897
 - `2023-04-03T20:07:33Z` — **Riley Brooks**: test: Add unit tests for password hashing helpers across packages
 - `2023-04-03T20:12:03Z` — **Amira Hassan**: Fix invite token expiry timezone bug
 - `2023-04-03T21:23:52Z` — **Amira Hassan**: docs: Add ADR for JWT session strategy
+- `2023-04-04T00:34:55Z` — **Sofia Park**: security: Enforce helmet security headers on API with better error codes
