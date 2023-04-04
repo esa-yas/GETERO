@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6847 / 37897
+Progress: 6848 / 37897
 
-- `2023-04-03T12:10:59Z` — **Priya Nair**: feat: Add Next.js app shell and routing
 - `2023-04-03T12:30:43Z` — **Grace Osei**: refactor: Refactor tenant middleware shared helper (#7809)
 - `2023-04-03T12:34:27Z` — **Diego Alvarez**: feat: Add department model and CRUD routes
 - `2023-04-03T13:23:55Z` — **Diego Alvarez**: Fix organizationId null on first login after incident review
@@ -44,3 +43,4 @@ Progress: 6847 / 37897
 - `2023-04-04T14:17:28Z` — **Priya Nair**: Fix organizationId null on first login across packages
 - `2023-04-04T14:21:03Z` — **Jonah Blake**: fix: Fix session refresh race on concurrent tabs
 - `2023-04-04T15:30:45Z` — **Amira Hassan**: Sanitize error messages in production mode behind feature flag
+- `2023-04-04T16:08:11Z` — **Amira Hassan**: perf: Reduce N+1 on team member listing for multi-tenant path
