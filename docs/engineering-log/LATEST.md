@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6853
-- when: 2023-04-04T18:10:53Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 6854
+- when: 2023-04-04T19:30:42Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix unique email constraint across tenants across packages
-- checksum: 5ce2ade8b932c506a162348a66a3cb34984ea31b7fcfba6ce6a19b2f65bf38b9
+- kind: feat
+- message: feat: Add activity tracking event emitter behind feature flag
+- checksum: 0caf2598a2acc9f4d240522932d0eedd748584a4f5dbf60e9ed9ce4362d547c0
