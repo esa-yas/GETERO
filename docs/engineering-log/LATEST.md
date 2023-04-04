@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6838
-- when: 2023-04-04T11:05:24Z
+- commit_index: 6839
+- when: 2023-04-04T12:04:37Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add environment config validation with zod in API gateway
-- checksum: 34df0fa7f9cdd48aafb46cd7a361a2149bb0bb22742377746e08c9a3091f40c5
+- kind: fix
+- message: Fix CORS credentials for local web origin after incident review
+- checksum: f911b60164a6ddd2b1819096bbd77f7513e36badf4f1fb7f632d7509551c65a3
