@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6860
-- when: 2023-04-04T20:59:34Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 6861
+- when: 2023-04-04T22:37:19Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix prisma client singleton hot-reload leak for multi-tenant path
-- checksum: ab70ca68ead639636ebcc2ce05725ca81a246e76ca74c93fcb48ec7e28f8597a
+- kind: refactor
+- message: Simplify organization repository queries behind feature flag
+- checksum: 401fcfcc992e6df02d1a5bf5c33b8c276372242169cfbbec49ad7dafbc663d64
