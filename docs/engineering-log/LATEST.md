@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6856
-- when: 2023-04-04T20:01:02Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 6857
+- when: 2023-04-04T20:33:07Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix session refresh race on concurrent tabs
-- checksum: 725d70fee79e79a87f93a232302e9c574131f714a91110f008c37fe57a820889
+- kind: security
+- message: Sanitize error messages in production mode in API gateway
+- checksum: eea02959995b9f51fa0ad7deef709ed0edc097a82f245a6d5320d8c90d2b6dcd
