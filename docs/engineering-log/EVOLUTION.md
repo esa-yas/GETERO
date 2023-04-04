@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6849 / 37897
+Progress: 6850 / 37897
 
-- `2023-04-03T12:34:27Z` — **Diego Alvarez**: feat: Add department model and CRUD routes
 - `2023-04-03T13:23:55Z` — **Diego Alvarez**: Fix organizationId null on first login after incident review
 - `2023-04-03T13:46:55Z` — **Ava Chen**: Add RBAC deny-path coverage after incident review
 - `2023-04-03T14:16:10Z` — **Elena Rossi**: fix: Fix unique email constraint across tenants in API gateway
@@ -44,3 +43,4 @@ Progress: 6849 / 37897
 - `2023-04-04T15:30:45Z` — **Amira Hassan**: Sanitize error messages in production mode behind feature flag
 - `2023-04-04T16:08:11Z` — **Amira Hassan**: perf: Reduce N+1 on team member listing for multi-tenant path
 - `2023-04-04T17:01:27Z` — **Theo Martin**: Add monorepo workspace bootstrap
+- `2023-04-04T17:29:51Z` — **Noah Okonkwo**: fix: Fix organizationId null on first login
