@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6852 / 37897
+Progress: 6853 / 37897
 
-- `2023-04-03T14:16:10Z` — **Elena Rossi**: fix: Fix unique email constraint across tenants in API gateway
 - `2023-04-03T14:32:33Z` — **Grace Osei**: test: Add organization isolation query tests (#7814)
 - `2023-04-03T15:06:56Z` — **Riley Brooks**: fix: Fix JWT expiry skew between api nodes
 - `2023-04-03T16:05:11Z` — **Noah Okonkwo**: Fix organizationId null on first login for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 6852 / 37897
 - `2023-04-04T17:29:51Z` — **Noah Okonkwo**: fix: Fix organizationId null on first login
 - `2023-04-04T18:04:33Z` — **Noah Okonkwo**: Cache permission sets in request context across packages
 - `2023-04-04T18:10:49Z` — **Noah Okonkwo**: feat: Add monorepo workspace bootstrap
+- `2023-04-04T18:10:53Z` — **Noah Okonkwo**: fix: Fix unique email constraint across tenants across packages
