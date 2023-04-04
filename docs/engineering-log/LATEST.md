@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6846
-- when: 2023-04-04T14:21:03Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 6847
+- when: 2023-04-04T15:30:45Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix session refresh race on concurrent tabs
-- checksum: fd1c1b14e23eefe9ba17b1b1897292341e4eda867562c7ee4b1111368788b23e
+- kind: security
+- message: Sanitize error messages in production mode behind feature flag
+- checksum: 56691cc560f084824c740bd87a72486eb24c806c39dde9c88b7b1c66ecba85e7
