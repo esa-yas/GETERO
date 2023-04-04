@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6858 / 37897
+Progress: 6859 / 37897
 
-- `2023-04-03T17:26:52Z` — **Amira Hassan**: feat: Add login page and auth form validation
 - `2023-04-03T17:32:54Z` — **Jonah Blake**: feat: Add department model and CRUD routes after incident review
 - `2023-04-03T17:54:55Z` — **Amira Hassan**: test: Add auth login happy-path test (#7821)
 - `2023-04-03T18:22:20Z` — **Amira Hassan**: fix: Fix JWT expiry skew between api nodes across packages
@@ -44,3 +43,4 @@ Progress: 6858 / 37897
 - `2023-04-04T20:01:02Z` — **Noah Okonkwo**: fix: Fix session refresh race on concurrent tabs
 - `2023-04-04T20:33:07Z` — **Jonah Blake**: Sanitize error messages in production mode in API gateway
 - `2023-04-04T20:43:30Z` — **Kai Nakamura**: test: Add integration test for health endpoints after incident review
+- `2023-04-04T20:53:50Z` — **Riley Brooks**: test: Add RBAC deny-path coverage with better error codes
