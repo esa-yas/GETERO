@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6834 / 37897
+Progress: 6835 / 37897
 
-- `2023-04-03T06:52:39Z` — **Priya Nair**: perf: Add composite index on users.email behind feature flag
 - `2023-04-03T06:57:06Z` — **Kai Nakamura**: Update contributing guidelines for API modules in API gateway
 - `2023-04-03T07:37:44Z` — **Marcus Webb**: Add initial Prisma schema for organizations (#7797)
 - `2023-04-03T07:42:44Z` — **Noah Okonkwo**: security: Enforce helmet security headers on API (#7798)
@@ -44,3 +43,4 @@ Progress: 6834 / 37897
 - `2023-04-04T02:34:58Z` — **Elena Rossi**: refactor: Refactor error response envelope format
 - `2023-04-04T04:04:06Z` — **Priya Nair**: fix: Fix organizationId null on first login
 - `2023-04-04T07:14:02Z` — **Leo Petrov**: feat: Add structured logging with request ids (#7834)
+- `2023-04-04T07:51:42Z` — **Sofia Park**: test: Add unit tests for password hashing helpers across packages
