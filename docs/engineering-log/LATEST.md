@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6867
-- when: 2023-04-05T08:31:42Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 6868
+- when: 2023-04-05T08:49:45Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Optimize organization membership lookup after incident review
-- checksum: 242f63217fdef0f147613fe7108a8808595670d17aace5b315bdc24614ce9f96
+- kind: fix
+- message: Fix CORS credentials for local web origin behind feature flag
+- checksum: 661cc9c890429da444e252f9107c9d592151515d16a78d1393f3a7cc88a55385

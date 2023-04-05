@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6867 / 37897
+Progress: 6868 / 37897
 
-- `2023-04-03T20:12:03Z` — **Amira Hassan**: Fix invite token expiry timezone bug
 - `2023-04-03T21:23:52Z` — **Amira Hassan**: docs: Add ADR for JWT session strategy
 - `2023-04-04T00:34:55Z` — **Sofia Park**: security: Enforce helmet security headers on API with better error codes
 - `2023-04-04T02:10:38Z` — **Kai Nakamura**: Add health check endpoints for API
@@ -44,3 +43,4 @@ Progress: 6867 / 37897
 - `2023-04-05T06:36:48Z` — **Riley Brooks**: refactor: Refactor error response envelope format for multi-tenant path
 - `2023-04-05T08:14:18Z` — **Theo Martin**: security: Sanitize error messages in production mode
 - `2023-04-05T08:31:42Z` — **Grace Osei**: perf: Optimize organization membership lookup after incident review
+- `2023-04-05T08:49:45Z` — **Kai Nakamura**: Fix CORS credentials for local web origin behind feature flag
