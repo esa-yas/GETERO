@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6873
-- when: 2023-04-05T12:05:42Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 6874
+- when: 2023-04-05T12:09:05Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: feat
-- message: Add JWT access token issuance
-- checksum: eb6728bc865e515800d80eaedd1920051e3432f7884d01c65774e18e65e9f323
+- kind: fix
+- message: fix: Fix CORS credentials for local web origin
+- checksum: 2c1b3290d55c7796f66609c4c0a490563dc32c7021febaa925380232759001ad
