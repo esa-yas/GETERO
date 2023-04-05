@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6890
-- when: 2023-04-05T20:25:19Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 6891
+- when: 2023-04-05T22:37:04Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: test
-- message: Add integration test for health endpoints behind feature flag
-- checksum: a4009044ab3ea7081e0d245527cc04f92bc042ad53ba5652c0af96ab758653db
+- kind: refactor
+- message: refactor: Refactor auth service into modular handlers for multi-tenant path
+- checksum: 23dbff196c2cce84839b8eac59bb284ef47570aaf7f88b3c8afbb99bc1657000
