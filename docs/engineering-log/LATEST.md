@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6878
-- when: 2023-04-05T15:11:20Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 6879
+- when: 2023-04-05T15:28:32Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Restructure packages shared types layout across packages
-- checksum: 398b731fb71c7f93d08046c33e558eca65bda6af2c57779b2646b13cc9c77531
+- kind: test
+- message: test: Add unit tests for password hashing helpers for multi-tenant path
+- checksum: da010603d74ccc921bfbf86c7be876b8b1cf33c491d8f255a3f943b466f43c2e
