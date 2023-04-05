@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6862
-- when: 2023-04-04T23:21:34Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 6863
+- when: 2023-04-05T03:47:53Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Extract pagination utility for list endpoints behind feature flag
-- checksum: 92a6f5830a34d4388205d061af550663b1e2a9588dbd50c00e44792948ece10b
+- kind: feat
+- message: feat: Add role and permission seed data
+- checksum: 2c120cefecd23c82f98e51cdaef6f2d482d7f9ca5d6771281480d38396244925
