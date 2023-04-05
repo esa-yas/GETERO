@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6866
-- when: 2023-04-05T08:14:18Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 6867
+- when: 2023-04-05T08:31:42Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: security
-- message: security: Sanitize error messages in production mode
-- checksum: e978634c19a6845359da9a4ca46db059a4b9e2ebfc26dc3c6b5b08bd8eeacdd9
+- kind: perf
+- message: perf: Optimize organization membership lookup after incident review
+- checksum: 242f63217fdef0f147613fe7108a8808595670d17aace5b315bdc24614ce9f96
