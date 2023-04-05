@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6882 / 37897
+Progress: 6883 / 37897
 
-- `2023-04-04T14:12:36Z` — **Marcus Webb**: Add JWT access token issuance across packages
 - `2023-04-04T14:14:44Z` — **Diego Alvarez**: Add environment config validation with zod
 - `2023-04-04T14:17:28Z` — **Priya Nair**: Fix organizationId null on first login across packages
 - `2023-04-04T14:21:03Z` — **Jonah Blake**: fix: Fix session refresh race on concurrent tabs
@@ -44,3 +43,4 @@ Progress: 6882 / 37897
 - `2023-04-05T15:59:38Z` — **Sofia Park**: docs: Add ADR for JWT session strategy
 - `2023-04-05T16:55:17Z` — **Leo Petrov**: Add rate limiting to auth endpoints after incident review
 - `2023-04-05T17:14:07Z` — **Riley Brooks**: docs: Document architecture decision for monorepo
+- `2023-04-05T17:23:34Z` — **Jonah Blake**: Reduce N+1 on team member listing
