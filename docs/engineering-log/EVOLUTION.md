@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6884 / 37897
+Progress: 6885 / 37897
 
-- `2023-04-04T14:17:28Z` — **Priya Nair**: Fix organizationId null on first login across packages
 - `2023-04-04T14:21:03Z` — **Jonah Blake**: fix: Fix session refresh race on concurrent tabs
 - `2023-04-04T15:30:45Z` — **Amira Hassan**: Sanitize error messages in production mode behind feature flag
 - `2023-04-04T16:08:11Z` — **Amira Hassan**: perf: Reduce N+1 on team member listing for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 6884 / 37897
 - `2023-04-05T17:14:07Z` — **Riley Brooks**: docs: Document architecture decision for monorepo
 - `2023-04-05T17:23:34Z` — **Jonah Blake**: Reduce N+1 on team member listing
 - `2023-04-05T18:00:02Z` — **Noah Okonkwo**: chore: Pin pnpm workspace package versions behind feature flag
+- `2023-04-05T18:02:15Z` — **Jonah Blake**: Sanitize error messages in production mode
