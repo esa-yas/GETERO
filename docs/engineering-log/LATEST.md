@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6870
-- when: 2023-04-05T10:16:37Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 6871
+- when: 2023-04-05T10:45:51Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
 - kind: feat
-- message: Add Next.js app shell and routing behind feature flag
-- checksum: 891b55db3d0a3c669bdcb502248b0bab169b401b7458e35a24a3be80929087d3
+- message: feat: Add PostgreSQL docker compose service in API gateway
+- checksum: b9f14212af67cb3443a234dcba1331f82f0d34bff0ec35e0eb5eeba5e5a66d3e
