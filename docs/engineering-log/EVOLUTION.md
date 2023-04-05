@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6880 / 37897
+Progress: 6881 / 37897
 
-- `2023-04-04T12:24:30Z` — **Riley Brooks**: Document multi-tenancy isolation rules after incident review
 - `2023-04-04T12:46:54Z` — **Diego Alvarez**: Refactor error response envelope format (#7842)
 - `2023-04-04T14:12:36Z` — **Marcus Webb**: Add JWT access token issuance across packages
 - `2023-04-04T14:14:44Z` — **Diego Alvarez**: Add environment config validation with zod
@@ -44,3 +43,4 @@ Progress: 6880 / 37897
 - `2023-04-05T15:11:20Z` — **Noah Okonkwo**: refactor: Restructure packages shared types layout across packages
 - `2023-04-05T15:28:32Z` — **Hannah Lind**: test: Add unit tests for password hashing helpers for multi-tenant path
 - `2023-04-05T15:59:38Z` — **Sofia Park**: docs: Add ADR for JWT session strategy
+- `2023-04-05T16:55:17Z` — **Leo Petrov**: Add rate limiting to auth endpoints after incident review
