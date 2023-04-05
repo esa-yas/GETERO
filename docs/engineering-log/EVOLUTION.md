@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6874 / 37897
+Progress: 6875 / 37897
 
-- `2023-04-04T07:51:42Z` — **Sofia Park**: test: Add unit tests for password hashing helpers across packages
 - `2023-04-04T07:54:29Z` — **Noah Okonkwo**: feat: Add login page and auth form validation
 - `2023-04-04T10:58:31Z` — **Elena Rossi**: chore: Add prettier and editorconfig defaults after incident review
 - `2023-04-04T11:05:24Z` — **Jonah Blake**: feat: Add environment config validation with zod in API gateway
@@ -44,3 +43,4 @@ Progress: 6874 / 37897
 - `2023-04-05T10:53:41Z` — **Kai Nakamura**: test: Add organization isolation query tests behind feature flag
 - `2023-04-05T12:05:42Z` — **Kai Nakamura**: Add JWT access token issuance
 - `2023-04-05T12:09:05Z` — **Riley Brooks**: fix: Fix CORS credentials for local web origin
+- `2023-04-05T12:17:16Z` — **Kai Nakamura**: refactor: Refactor auth service into modular handlers across packages
