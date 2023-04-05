@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6863
-- when: 2023-04-05T03:47:53Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 6864
+- when: 2023-04-05T05:20:32Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add role and permission seed data
-- checksum: 2c120cefecd23c82f98e51cdaef6f2d482d7f9ca5d6771281480d38396244925
+- kind: security
+- message: Enforce helmet security headers on API with better error codes
+- checksum: 5931a1172bede64fabc0a872e440d9a9a813d9b48b90a5d695a49bc4fd59e856
