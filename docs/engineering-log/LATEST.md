@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6881
-- when: 2023-04-05T16:55:17Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 6882
+- when: 2023-04-05T17:14:07Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: security
-- message: Add rate limiting to auth endpoints after incident review
-- checksum: 7937d6b4eed2363e13b65919cec6bbe78785bd68936ed2638e9f23c3843b5df2
+- kind: docs
+- message: docs: Document architecture decision for monorepo
+- checksum: b5eafa97fd7b8695202a91d56cda1c24d8099fde67c7982a35e1df315539d058
