@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6883
-- when: 2023-04-05T17:23:34Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 6884
+- when: 2023-04-05T18:00:02Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: perf
-- message: Reduce N+1 on team member listing
-- checksum: 2ecf96d66c5a4db69858aa0f14f52f8b1788dce38c9950c6738e1c92bf439f1e
+- kind: chore
+- message: chore: Pin pnpm workspace package versions behind feature flag
+- checksum: 663ea676f85e889e18c38e97995bddbaff8cbab607d9dd90a06ac6fa3a8b82d6
