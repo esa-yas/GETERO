@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6885
-- when: 2023-04-05T18:02:15Z
+- commit_index: 6886
+- when: 2023-04-05T18:03:00Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: security
-- message: Sanitize error messages in production mode
-- checksum: e1039f3aa5e0ff74e6d30ad1971fe6a8d79324365c49af33fad9168bb27dab75
+- kind: fix
+- message: fix: Fix prisma client singleton hot-reload leak with better error codes
+- checksum: 321dafc36ac2f5b48c35d3851d4b5c53dcddd4f5554f77fb464c1663c2194c72
