@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6888
-- when: 2023-04-05T19:24:08Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 6889
+- when: 2023-04-05T19:36:49Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
 - kind: chore
-- message: chore: Adjust CI cache keys for node modules
-- checksum: 7fad9a5c0f96e123524de53c39fa7306b59f2a437981bd38b9382c7512c16ab3
+- message: chore: Pin pnpm workspace package versions behind feature flag
+- checksum: 96078d29fdb6792d961f9b893e7f2258b2c9d2561caa970a7dbc4a79636f6e97
