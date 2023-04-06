@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6909 / 37897
+Progress: 6910 / 37897
 
-- `2023-04-05T10:16:37Z` — **Amira Hassan**: Add Next.js app shell and routing behind feature flag
 - `2023-04-05T10:45:51Z` — **Theo Martin**: feat: Add PostgreSQL docker compose service in API gateway
 - `2023-04-05T10:53:41Z` — **Kai Nakamura**: test: Add organization isolation query tests behind feature flag
 - `2023-04-05T12:05:42Z` — **Kai Nakamura**: Add JWT access token issuance
@@ -44,3 +43,4 @@ Progress: 6909 / 37897
 - `2023-04-06T12:34:08Z` — **Kai Nakamura**: perf: Add composite index on users.email (#7907)
 - `2023-04-06T13:58:43Z` — **Elena Rossi**: security: Add rate limiting to auth endpoints
 - `2023-04-06T14:10:27Z` — **Sofia Park**: docs: Add ADR for JWT session strategy behind feature flag
+- `2023-04-06T14:46:25Z` — **Sofia Park**: fix: Fix password hash comparison timing leak path with better error codes
