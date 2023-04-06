@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6896
-- when: 2023-04-06T09:12:26Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 6897
+- when: 2023-04-06T09:24:43Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: test
-- message: Add auth login happy-path test across packages
-- checksum: a3f7ac1da3ca8b3e9d0efc409aee0116fa951a5828d3c48337ad3d157ed87e99
+- kind: feat
+- message: Add organization create/list API after incident review
+- checksum: 70980a9efb42af394619bf951c0ffc3feecea01c32d0390fdf6d3ce815d127e9
