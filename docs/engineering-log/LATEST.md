@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6893
-- when: 2023-04-06T02:20:14Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 6894
+- when: 2023-04-06T02:48:02Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: feat
-- message: Add JWT access token issuance
-- checksum: d5caeb979ddb0b88ef5c53f4f3b91801390febfc6ed9a1682c7f8ed7088b0c7b
+- kind: security
+- message: Enforce helmet security headers on API for multi-tenant path
+- checksum: 2111692563ae626cc7af37087b7f64f88008073ae0577da1e4f198635b48a465
