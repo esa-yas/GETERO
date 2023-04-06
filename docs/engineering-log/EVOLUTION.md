@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6907 / 37897
+Progress: 6908 / 37897
 
-- `2023-04-05T08:49:45Z` — **Kai Nakamura**: Fix CORS credentials for local web origin behind feature flag
 - `2023-04-05T09:41:10Z` — **Amira Hassan**: fix: Fix organizationId null on first login
 - `2023-04-05T10:16:37Z` — **Amira Hassan**: Add Next.js app shell and routing behind feature flag
 - `2023-04-05T10:45:51Z` — **Theo Martin**: feat: Add PostgreSQL docker compose service in API gateway
@@ -44,3 +43,4 @@ Progress: 6907 / 37897
 - `2023-04-06T12:01:45Z` — **Diego Alvarez**: Simplify organization repository queries
 - `2023-04-06T12:33:54Z` — **Diego Alvarez**: fix: Fix invite token expiry timezone bug
 - `2023-04-06T12:34:08Z` — **Kai Nakamura**: perf: Add composite index on users.email (#7907)
+- `2023-04-06T13:58:43Z` — **Elena Rossi**: security: Add rate limiting to auth endpoints
