@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6903
-- when: 2023-04-06T10:20:03Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 6904
+- when: 2023-04-06T10:24:13Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix missing index on audit_logs.created_at after incident review
-- checksum: d2a8b95b41bf4eca551d2af008304af901805757cb03d777f08b3c0ab6a11508
+- kind: chore
+- message: chore: Add prettier and editorconfig defaults
+- checksum: 6174369ce858b20ae05058890952893254092a73874973f5fe0cd9359b049959
