@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6908
-- when: 2023-04-06T13:58:43Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 6909
+- when: 2023-04-06T14:10:27Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: security
-- message: security: Add rate limiting to auth endpoints
-- checksum: 70e34676a49a25cf4bbb24ae5032d923813bb89ddeada69ef3876e24e6f5c4ed
+- kind: docs
+- message: docs: Add ADR for JWT session strategy behind feature flag
+- checksum: e812852c8b400ea1e11f6981ba4eab68dbedc404fc589e54c42896d7f16eb4f7
