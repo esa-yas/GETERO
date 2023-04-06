@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6900
-- when: 2023-04-06T10:04:25Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 6901
+- when: 2023-04-06T10:07:23Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: feat
-- message: Add monorepo workspace bootstrap across packages
-- checksum: 8ff44b22501919c982aed1b70fbabb6c5d54b4a2bdc8a59ce548b25609da011e
+- kind: chore
+- message: chore: Adjust CI cache keys for node modules after incident review
+- checksum: 974ee3fd7953251bc701ddabc1db724ea781144b5366f34dd40df5d2d2f14629
