@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6894 / 37897
+Progress: 6895 / 37897
 
-- `2023-04-04T19:59:49Z` — **Sofia Park**: Fix prisma client singleton hot-reload leak behind feature flag
 - `2023-04-04T20:01:02Z` — **Noah Okonkwo**: fix: Fix session refresh race on concurrent tabs
 - `2023-04-04T20:33:07Z` — **Jonah Blake**: Sanitize error messages in production mode in API gateway
 - `2023-04-04T20:43:30Z` — **Kai Nakamura**: test: Add integration test for health endpoints after incident review
@@ -44,3 +43,4 @@ Progress: 6894 / 37897
 - `2023-04-06T01:51:24Z` — **Priya Nair**: Add team membership association table with better error codes
 - `2023-04-06T02:20:14Z` — **Riley Brooks**: Add JWT access token issuance
 - `2023-04-06T02:48:02Z` — **Sofia Park**: Enforce helmet security headers on API for multi-tenant path
+- `2023-04-06T07:10:32Z` — **Sofia Park**: Pin pnpm workspace package versions in API gateway
