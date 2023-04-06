@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6911
-- when: 2023-04-06T15:27:36Z
+- commit_index: 6912
+- when: 2023-04-06T15:57:26Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: feat
-- message: Add monorepo workspace bootstrap
-- checksum: 9c1062ec1820ae69f2888e29fd0a7a76bcb97c48395855715638de2d8959e4a3
+- kind: fix
+- message: fix: Fix session refresh race on concurrent tabs with better error codes
+- checksum: 7481a5946becd03f5e68ae45ab6074c6a55e6d2bc42db5e420b1d3f8e5f93d79
