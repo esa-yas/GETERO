@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6901
-- when: 2023-04-06T10:07:23Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 6902
+- when: 2023-04-06T10:18:28Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Adjust CI cache keys for node modules after incident review
-- checksum: 974ee3fd7953251bc701ddabc1db724ea781144b5366f34dd40df5d2d2f14629
+- kind: perf
+- message: perf: Reduce N+1 on team member listing after incident review
+- checksum: d3176a3379a49b8da2b708145c209911d1b010b77835548fd562cc0404a43573
