@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6905 / 37897
+Progress: 6906 / 37897
 
-- `2023-04-05T08:14:18Z` — **Theo Martin**: security: Sanitize error messages in production mode
 - `2023-04-05T08:31:42Z` — **Grace Osei**: perf: Optimize organization membership lookup after incident review
 - `2023-04-05T08:49:45Z` — **Kai Nakamura**: Fix CORS credentials for local web origin behind feature flag
 - `2023-04-05T09:41:10Z` — **Amira Hassan**: fix: Fix organizationId null on first login
@@ -44,3 +43,4 @@ Progress: 6905 / 37897
 - `2023-04-06T10:20:03Z` — **Jonah Blake**: Fix missing index on audit_logs.created_at after incident review
 - `2023-04-06T10:24:13Z` — **Grace Osei**: chore: Add prettier and editorconfig defaults
 - `2023-04-06T12:01:45Z` — **Diego Alvarez**: Simplify organization repository queries
+- `2023-04-06T12:33:54Z` — **Diego Alvarez**: fix: Fix invite token expiry timezone bug
