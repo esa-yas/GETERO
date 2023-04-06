@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6910
-- when: 2023-04-06T14:46:25Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 6911
+- when: 2023-04-06T15:27:36Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix password hash comparison timing leak path with better error codes
-- checksum: f9192e6e93c95ccdb2f98c2f70d2e741f798f17212cd62a621c5c5fe5c8fa389
+- kind: feat
+- message: Add monorepo workspace bootstrap
+- checksum: 9c1062ec1820ae69f2888e29fd0a7a76bcb97c48395855715638de2d8959e4a3
