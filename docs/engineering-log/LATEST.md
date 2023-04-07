@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6951
-- when: 2023-04-07T20:56:27Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 6952
+- when: 2023-04-07T22:18:50Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: feat
-- message: Add tenant context resolver from JWT claims
-- checksum: 6f0aaa54e93a6fda5a7bf0289c2ff890fd443d23102f3355122e50651cc2b472
+- kind: perf
+- message: perf: Optimize organization membership lookup across packages
+- checksum: 7fd685e72959822eeb56dcbeddcdb386e5dc5cc225b2e9f68a98963aed9c7ce8
