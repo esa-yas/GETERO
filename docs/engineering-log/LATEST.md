@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6926
-- when: 2023-04-07T07:10:11Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 6927
+- when: 2023-04-07T07:39:24Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
 - kind: feat
-- message: Add initial Prisma schema for organizations
-- checksum: 55870ea8fae7154d4a97cbf0f5158cee02de461d7600748fdd19d47faf5952c3
+- message: Add Next.js app shell and routing
+- checksum: 88557b64684720d0eed14ead3065542b4701146cec89342f44224cce8ae857b1

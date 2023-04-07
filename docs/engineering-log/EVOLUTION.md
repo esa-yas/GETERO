@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6926 / 37897
+Progress: 6927 / 37897
 
-- `2023-04-05T18:10:16Z` — **Amira Hassan**: chore: Sync .env.example with new auth vars (#7887)
 - `2023-04-05T19:24:08Z` — **Noah Okonkwo**: chore: Adjust CI cache keys for node modules
 - `2023-04-05T19:36:49Z` — **Grace Osei**: chore: Pin pnpm workspace package versions behind feature flag
 - `2023-04-05T20:25:19Z` — **Grace Osei**: Add integration test for health endpoints behind feature flag
@@ -44,3 +43,4 @@ Progress: 6926 / 37897
 - `2023-04-07T04:28:22Z` — **Amira Hassan**: security: Add rate limiting to auth endpoints
 - `2023-04-07T05:07:36Z` — **Riley Brooks**: test: Add auth login happy-path test across packages
 - `2023-04-07T07:10:11Z` — **Diego Alvarez**: Add initial Prisma schema for organizations
+- `2023-04-07T07:39:24Z` — **Riley Brooks**: Add Next.js app shell and routing
