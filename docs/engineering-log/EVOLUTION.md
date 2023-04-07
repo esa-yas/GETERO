@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6941 / 37897
+Progress: 6942 / 37897
 
-- `2023-04-06T10:18:28Z` — **Marcus Webb**: perf: Reduce N+1 on team member listing after incident review
 - `2023-04-06T10:20:03Z` — **Jonah Blake**: Fix missing index on audit_logs.created_at after incident review
 - `2023-04-06T10:24:13Z` — **Grace Osei**: chore: Add prettier and editorconfig defaults
 - `2023-04-06T12:01:45Z` — **Diego Alvarez**: Simplify organization repository queries
@@ -44,3 +43,4 @@ Progress: 6941 / 37897
 - `2023-04-07T14:17:16Z` — **Theo Martin**: Add unit tests for password hashing helpers behind feature flag
 - `2023-04-07T14:56:06Z` — **Elena Rossi**: feat: Add department model and CRUD routes (#7940)
 - `2023-04-07T15:03:07Z` — **Noah Okonkwo**: fix: Fix unique email constraint across tenants across packages
+- `2023-04-07T15:33:30Z` — **Leo Petrov**: docs: Document multi-tenancy isolation rules in API gateway

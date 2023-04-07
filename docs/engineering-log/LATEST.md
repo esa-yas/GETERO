@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6941
-- when: 2023-04-07T15:03:07Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 6942
+- when: 2023-04-07T15:33:30Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix unique email constraint across tenants across packages
-- checksum: bb6bbe2ccc9534d8c7d931636486fb5165ab2ab348129226140f6de667d9c5e6
+- kind: docs
+- message: docs: Document multi-tenancy isolation rules in API gateway
+- checksum: 2cf6d438cd3454d775f8143e33c54fe7ca4644f9c33bb50e62ecea7434205097
