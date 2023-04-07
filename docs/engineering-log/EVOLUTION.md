@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6938 / 37897
+Progress: 6939 / 37897
 
-- `2023-04-06T09:53:32Z` — **Jonah Blake**: Add auth login happy-path test
 - `2023-04-06T10:04:25Z` — **Hannah Lind**: Add monorepo workspace bootstrap across packages
 - `2023-04-06T10:07:23Z` — **Diego Alvarez**: chore: Adjust CI cache keys for node modules after incident review
 - `2023-04-06T10:18:28Z` — **Marcus Webb**: perf: Reduce N+1 on team member listing after incident review
@@ -44,3 +43,4 @@ Progress: 6938 / 37897
 - `2023-04-07T12:48:16Z` — **Elena Rossi**: Add PostgreSQL docker compose service
 - `2023-04-07T13:22:22Z` — **Amira Hassan**: docs: Update contributing guidelines for API modules
 - `2023-04-07T14:00:31Z` — **Priya Nair**: security: Add rate limiting to auth endpoints behind feature flag
+- `2023-04-07T14:17:16Z` — **Theo Martin**: Add unit tests for password hashing helpers behind feature flag
