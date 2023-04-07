@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6923 / 37897
+Progress: 6924 / 37897
 
-- `2023-04-05T18:00:02Z` — **Noah Okonkwo**: chore: Pin pnpm workspace package versions behind feature flag
 - `2023-04-05T18:02:15Z` — **Jonah Blake**: Sanitize error messages in production mode
 - `2023-04-05T18:03:00Z` — **Jonah Blake**: fix: Fix prisma client singleton hot-reload leak with better error codes
 - `2023-04-05T18:10:16Z` — **Amira Hassan**: chore: Sync .env.example with new auth vars (#7887)
@@ -44,3 +43,4 @@ Progress: 6923 / 37897
 - `2023-04-07T01:01:43Z` — **Priya Nair**: fix: Fix missing index on audit_logs.created_at for multi-tenant path
 - `2023-04-07T03:11:36Z` — **Kai Nakamura**: fix: Fix JWT expiry skew between api nodes across packages
 - `2023-04-07T04:20:36Z` — **Priya Nair**: test: Add unit tests for password hashing helpers
+- `2023-04-07T04:28:22Z` — **Amira Hassan**: security: Add rate limiting to auth endpoints
