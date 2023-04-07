@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6947 / 37897
+Progress: 6948 / 37897
 
-- `2023-04-06T13:58:43Z` — **Elena Rossi**: security: Add rate limiting to auth endpoints
 - `2023-04-06T14:10:27Z` — **Sofia Park**: docs: Add ADR for JWT session strategy behind feature flag
 - `2023-04-06T14:46:25Z` — **Sofia Park**: fix: Fix password hash comparison timing leak path with better error codes
 - `2023-04-06T15:27:36Z` — **Kai Nakamura**: Add monorepo workspace bootstrap
@@ -44,3 +43,4 @@ Progress: 6947 / 37897
 - `2023-04-07T18:33:29Z` — **Sofia Park**: Add activity tracking event emitter for multi-tenant path
 - `2023-04-07T18:50:26Z` — **Riley Brooks**: docs: Document architecture decision for monorepo
 - `2023-04-07T18:55:46Z` — **Riley Brooks**: Refactor error response envelope format (#7947)
+- `2023-04-07T19:15:41Z` — **Riley Brooks**: perf: Cache permission sets in request context behind feature flag
