@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6936
-- when: 2023-04-07T12:48:16Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 6937
+- when: 2023-04-07T13:22:22Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: feat
-- message: Add PostgreSQL docker compose service
-- checksum: 1bc9db175ea5fd638890eac768c521970bb6962efbc205377029675999dc2b93
+- kind: docs
+- message: docs: Update contributing guidelines for API modules
+- checksum: e4acb976f1662b896b230ee3e89bd7c2261b12019e8ced2e96cb2483e3a5f1fe
