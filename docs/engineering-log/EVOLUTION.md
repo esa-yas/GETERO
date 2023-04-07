@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6921 / 37897
+Progress: 6922 / 37897
 
-- `2023-04-05T17:14:07Z` — **Riley Brooks**: docs: Document architecture decision for monorepo
 - `2023-04-05T17:23:34Z` — **Jonah Blake**: Reduce N+1 on team member listing
 - `2023-04-05T18:00:02Z` — **Noah Okonkwo**: chore: Pin pnpm workspace package versions behind feature flag
 - `2023-04-05T18:02:15Z` — **Jonah Blake**: Sanitize error messages in production mode
@@ -44,3 +43,4 @@ Progress: 6921 / 37897
 - `2023-04-06T22:36:01Z` — **Noah Okonkwo**: Add user authentication registration endpoint for multi-tenant path
 - `2023-04-06T23:47:29Z` — **Noah Okonkwo**: Pin pnpm workspace package versions
 - `2023-04-07T01:01:43Z` — **Priya Nair**: fix: Fix missing index on audit_logs.created_at for multi-tenant path
+- `2023-04-07T03:11:36Z` — **Kai Nakamura**: fix: Fix JWT expiry skew between api nodes across packages
