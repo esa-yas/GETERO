@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6933
-- when: 2023-04-07T10:28:00Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 6934
+- when: 2023-04-07T12:07:08Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix session refresh race on concurrent tabs behind feature flag
-- checksum: 5385d18fe1465463d0902966631c96efdc257750ef7a8ee3bea24fe9dfe0ecb5
+- kind: security
+- message: security: Sanitize error messages in production mode
+- checksum: a6ab16219e522e15a7d871d9077ac16ca5b92646ba98844ebcb37d2f31004356
