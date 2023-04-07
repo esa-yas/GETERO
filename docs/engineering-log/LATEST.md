@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6945
-- when: 2023-04-07T18:33:29Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 6946
+- when: 2023-04-07T18:50:26Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: feat
-- message: Add activity tracking event emitter for multi-tenant path
-- checksum: e33584d87219577fd842ca71499820507f854284e5ed46ba6d2e8e1512781035
+- kind: docs
+- message: docs: Document architecture decision for monorepo
+- checksum: b2e466e6ef94f46f64b936114384aa78037bc409c1bb9d8d4b975b91bc23a956
