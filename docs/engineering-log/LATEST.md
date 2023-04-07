@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6950
-- when: 2023-04-07T20:00:31Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 6951
+- when: 2023-04-07T20:56:27Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add role and permission seed data
-- checksum: 08b524797a6c46e0d6e5f9a1cfba30dff5ea4ad33ef481869066ed801b811f37
+- message: Add tenant context resolver from JWT claims
+- checksum: 6f0aaa54e93a6fda5a7bf0289c2ff890fd443d23102f3355122e50651cc2b472
