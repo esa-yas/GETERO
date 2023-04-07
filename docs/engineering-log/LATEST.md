@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6940
-- when: 2023-04-07T14:56:06Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 6941
+- when: 2023-04-07T15:03:07Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add department model and CRUD routes (#7940)
-- checksum: a2b785440d09f9b58ba5ab7f3fde68fab3924ebcc8c6bcc61632b20feda03188
+- kind: fix
+- message: fix: Fix unique email constraint across tenants across packages
+- checksum: bb6bbe2ccc9534d8c7d931636486fb5165ab2ab348129226140f6de667d9c5e6
