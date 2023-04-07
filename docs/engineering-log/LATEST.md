@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6942
-- when: 2023-04-07T15:33:30Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 6943
+- when: 2023-04-07T17:55:31Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Document multi-tenancy isolation rules in API gateway
-- checksum: 2cf6d438cd3454d775f8143e33c54fe7ca4644f9c33bb50e62ecea7434205097
+- kind: chore
+- message: Sync .env.example with new auth vars after incident review
+- checksum: 4c10af505d352e9cc58dfaf57c4d23020c8b0aeb81b893c789220d0f4fb9c45b
