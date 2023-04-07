@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6934 / 37897
+Progress: 6935 / 37897
 
-- `2023-04-06T07:10:32Z` — **Sofia Park**: Pin pnpm workspace package versions in API gateway
 - `2023-04-06T09:12:26Z` — **Marcus Webb**: Add auth login happy-path test across packages
 - `2023-04-06T09:24:43Z` — **Riley Brooks**: Add organization create/list API after incident review
 - `2023-04-06T09:37:28Z` — **Priya Nair**: Add refresh token rotation scaffold with better error codes
@@ -44,3 +43,4 @@ Progress: 6934 / 37897
 - `2023-04-07T10:11:57Z` — **Theo Martin**: feat: Add audit log table and write helper for multi-tenant path
 - `2023-04-07T10:28:00Z` — **Theo Martin**: Fix session refresh race on concurrent tabs behind feature flag
 - `2023-04-07T12:07:08Z` — **Hannah Lind**: security: Sanitize error messages in production mode
+- `2023-04-07T12:24:26Z` — **Elena Rossi**: Fix missing index on audit_logs.created_at
