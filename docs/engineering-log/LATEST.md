@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6922
-- when: 2023-04-07T03:11:36Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 6923
+- when: 2023-04-07T04:20:36Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix JWT expiry skew between api nodes across packages
-- checksum: 3f057337ac206bb824f4a146215f00391b6ed93fb9bb3fee7956d94c318ade66
+- kind: test
+- message: test: Add unit tests for password hashing helpers
+- checksum: 20e04f8c329415ecc4c4ab562d27898cb86367d23207fef60dbfab9f94d35258
