@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6949 / 37897
+Progress: 6950 / 37897
 
-- `2023-04-06T14:46:25Z` — **Sofia Park**: fix: Fix password hash comparison timing leak path with better error codes
 - `2023-04-06T15:27:36Z` — **Kai Nakamura**: Add monorepo workspace bootstrap
 - `2023-04-06T15:57:26Z` — **Kai Nakamura**: fix: Fix session refresh race on concurrent tabs with better error codes
 - `2023-04-06T17:36:44Z` — **Diego Alvarez**: Add unit tests for password hashing helpers with better error codes
@@ -44,3 +43,4 @@ Progress: 6949 / 37897
 - `2023-04-07T18:55:46Z` — **Riley Brooks**: Refactor error response envelope format (#7947)
 - `2023-04-07T19:15:41Z` — **Riley Brooks**: perf: Cache permission sets in request context behind feature flag
 - `2023-04-07T19:22:41Z` — **Theo Martin**: Add organization create/list API
+- `2023-04-07T20:00:31Z` — **Kai Nakamura**: feat: Add role and permission seed data
