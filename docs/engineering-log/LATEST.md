@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6961
-- when: 2023-04-08T16:02:02Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 6962
+- when: 2023-04-08T16:08:10Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: docs
-- message: Add ADR for JWT session strategy in API gateway
-- checksum: 07f4753e3c9f77f6b525944043cad4762ba811d7d90d55d541474c5d5deaa9eb
+- kind: fix
+- message: fix: Fix JWT expiry skew between api nodes
+- checksum: acc7a16a2281593fd61ec303f283f59bb7f568eb436c885d4fc1e4f22935e025
