@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6959
-- when: 2023-04-08T15:11:33Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 6960
+- when: 2023-04-08T15:11:36Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add refresh token rotation scaffold with better error codes
-- checksum: e034ae5ca8f975d4283921d93b354e6ffdf118915ff0520df3fede406172c1ff
+- kind: perf
+- message: Reduce N+1 on team member listing across packages
+- checksum: cd2395f969eb07e582767014fb78b378aaec1aa4eef2f824c6828df293e0c83b
