@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6956
-- when: 2023-04-08T10:01:13Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 6957
+- when: 2023-04-08T11:05:19Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Sync .env.example with new auth vars with better error codes
-- checksum: e96f88008dd6f7e2612b0e1087417880cfc954338cbac8aff42a619e22993a77
+- kind: test
+- message: Add unit tests for password hashing helpers across packages
+- checksum: 71f4f24bdc9e1f7b7bf5d5ec35b658f7e17576d2415a1aef1f706224445ab598

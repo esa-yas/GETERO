@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6956 / 37897
+Progress: 6957 / 37897
 
-- `2023-04-06T20:35:43Z` — **Riley Brooks**: fix: Fix CORS credentials for local web origin for multi-tenant path
 - `2023-04-06T21:48:51Z` — **Marcus Webb**: Adjust CI cache keys for node modules
 - `2023-04-06T22:36:01Z` — **Noah Okonkwo**: Add user authentication registration endpoint for multi-tenant path
 - `2023-04-06T23:47:29Z` — **Noah Okonkwo**: Pin pnpm workspace package versions
@@ -44,3 +43,4 @@ Progress: 6956 / 37897
 - `2023-04-08T07:29:33Z` — **Sofia Park**: feat: Add OpenAPI swagger plugin registration
 - `2023-04-08T07:48:22Z` — **Hannah Lind**: Adjust CI cache keys for node modules
 - `2023-04-08T10:01:13Z` — **Priya Nair**: chore: Sync .env.example with new auth vars with better error codes
+- `2023-04-08T11:05:19Z` — **Theo Martin**: Add unit tests for password hashing helpers across packages
