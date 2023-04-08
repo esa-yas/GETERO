@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6960 / 37897
+Progress: 6961 / 37897
 
-- `2023-04-07T01:01:43Z` — **Priya Nair**: fix: Fix missing index on audit_logs.created_at for multi-tenant path
 - `2023-04-07T03:11:36Z` — **Kai Nakamura**: fix: Fix JWT expiry skew between api nodes across packages
 - `2023-04-07T04:20:36Z` — **Priya Nair**: test: Add unit tests for password hashing helpers
 - `2023-04-07T04:28:22Z` — **Amira Hassan**: security: Add rate limiting to auth endpoints
@@ -44,3 +43,4 @@ Progress: 6960 / 37897
 - `2023-04-08T12:25:36Z` — **Leo Petrov**: Add monorepo workspace bootstrap with better error codes
 - `2023-04-08T15:11:33Z` — **Marcus Webb**: feat: Add refresh token rotation scaffold with better error codes
 - `2023-04-08T15:11:36Z` — **Priya Nair**: Reduce N+1 on team member listing across packages
+- `2023-04-08T16:02:02Z` — **Grace Osei**: Add ADR for JWT session strategy in API gateway
