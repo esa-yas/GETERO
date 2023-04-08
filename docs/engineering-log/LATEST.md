@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6958
-- when: 2023-04-08T12:25:36Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 6959
+- when: 2023-04-08T15:11:33Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
 - kind: feat
-- message: Add monorepo workspace bootstrap with better error codes
-- checksum: ac1c330a6ebc7b17fa0f17dbc9e9921582c6502d47b46f546f6a13b7f3fc0319
+- message: feat: Add refresh token rotation scaffold with better error codes
+- checksum: e034ae5ca8f975d4283921d93b354e6ffdf118915ff0520df3fede406172c1ff
