@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6972 / 37897
+Progress: 6973 / 37897
 
-- `2023-04-07T10:28:00Z` — **Theo Martin**: Fix session refresh race on concurrent tabs behind feature flag
 - `2023-04-07T12:07:08Z` — **Hannah Lind**: security: Sanitize error messages in production mode
 - `2023-04-07T12:24:26Z` — **Elena Rossi**: Fix missing index on audit_logs.created_at
 - `2023-04-07T12:48:16Z` — **Elena Rossi**: Add PostgreSQL docker compose service
@@ -44,3 +43,4 @@ Progress: 6972 / 37897
 - `2023-04-09T13:32:01Z` — **Ava Chen**: Add tenant context resolver from JWT claims behind feature flag
 - `2023-04-09T14:40:13Z` — **Priya Nair**: feat: Add organization create/list API (#7971)
 - `2023-04-09T14:41:08Z` — **Diego Alvarez**: Fix prisma client singleton hot-reload leak (#7972)
+- `2023-04-09T19:51:44Z` — **Diego Alvarez**: refactor: Restructure packages shared types layout for multi-tenant path

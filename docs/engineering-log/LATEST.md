@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6972
-- when: 2023-04-09T14:41:08Z
+- commit_index: 6973
+- when: 2023-04-09T19:51:44Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix prisma client singleton hot-reload leak (#7972)
-- checksum: de0720771dd77414c0628f8ac55a12a8d0c890c68e8ac62c96ea62f0c693d4bf
+- kind: refactor
+- message: refactor: Restructure packages shared types layout for multi-tenant path
+- checksum: 08ce28729aefad85d0405275f7ee2125eb389d52572c6b6e6d909807a081997c
