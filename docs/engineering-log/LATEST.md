@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6971
-- when: 2023-04-09T14:40:13Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 6972
+- when: 2023-04-09T14:41:08Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add organization create/list API (#7971)
-- checksum: 3741cf351dc9a93edf05cf129d575a8de6662b102d1a0e26e97dc90f969a1d60
+- kind: fix
+- message: Fix prisma client singleton hot-reload leak (#7972)
+- checksum: de0720771dd77414c0628f8ac55a12a8d0c890c68e8ac62c96ea62f0c693d4bf
