@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6963
-- when: 2023-04-08T19:40:51Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 6964
+- when: 2023-04-09T00:14:45Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor tenant middleware shared helper (#7963)
-- checksum: ebb9e86a48e679ffd0913b89498e406b8da50e0c5e143e1ecfe6fb5be82198cd
+- kind: feat
+- message: Add JWT access token issuance behind feature flag
+- checksum: 732d4ab16af7079d12540163c57e5353d9ee0091dff8ba132d241c5529022014

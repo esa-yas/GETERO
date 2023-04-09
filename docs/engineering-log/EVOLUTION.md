@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6963 / 37897
+Progress: 6964 / 37897
 
-- `2023-04-07T04:28:22Z` — **Amira Hassan**: security: Add rate limiting to auth endpoints
 - `2023-04-07T05:07:36Z` — **Riley Brooks**: test: Add auth login happy-path test across packages
 - `2023-04-07T07:10:11Z` — **Diego Alvarez**: Add initial Prisma schema for organizations
 - `2023-04-07T07:39:24Z` — **Riley Brooks**: Add Next.js app shell and routing
@@ -44,3 +43,4 @@ Progress: 6963 / 37897
 - `2023-04-08T16:02:02Z` — **Grace Osei**: Add ADR for JWT session strategy in API gateway
 - `2023-04-08T16:08:10Z` — **Priya Nair**: fix: Fix JWT expiry skew between api nodes
 - `2023-04-08T19:40:51Z` — **Marcus Webb**: Refactor tenant middleware shared helper (#7963)
+- `2023-04-09T00:14:45Z` — **Priya Nair**: Add JWT access token issuance behind feature flag
