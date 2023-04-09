@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6967
-- when: 2023-04-09T11:01:52Z
+- commit_index: 6968
+- when: 2023-04-09T11:46:24Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add structured logging with request ids
-- checksum: ae8e62892b656830a07e52cd821bc7758aa5cc5a43c470d986e132bf0a3f3ef5
+- kind: chore
+- message: chore: Add prettier and editorconfig defaults
+- checksum: ada9b1925d8c48e440851b084d9810e1f04b0398e5ab2648548170c546615e70
