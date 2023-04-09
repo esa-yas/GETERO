@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6973
-- when: 2023-04-09T19:51:44Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 6974
+- when: 2023-04-09T20:40:33Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Restructure packages shared types layout for multi-tenant path
-- checksum: 08ce28729aefad85d0405275f7ee2125eb389d52572c6b6e6d909807a081997c
+- kind: security
+- message: security: Harden password policy validation in API gateway
+- checksum: e43c381e249d14a4cce1807bbc5e9cb60325f320d8769b159746a3faaf9bd50a
