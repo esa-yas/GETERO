@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6969
-- when: 2023-04-09T12:19:51Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 6970
+- when: 2023-04-09T13:32:01Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
 - kind: feat
-- message: Add organization create/list API in API gateway
-- checksum: 7ffb4b3ce9569835a632124c9987e4f74cc2aec8f7dac94d5b98c848a7eff434
+- message: Add tenant context resolver from JWT claims behind feature flag
+- checksum: 726f230dcc8998f3e51dea72dfaa4d8408590b1b747420c5fbead25f43d922f6
