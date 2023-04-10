@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6985
-- when: 2023-04-10T09:20:28Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 6986
+- when: 2023-04-10T09:31:16Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix prisma client singleton hot-reload leak
-- checksum: 2c866bf03ae46d25507cf6d0635108d3d52da89507bc1539788c03b818ff1d4d
+- kind: perf
+- message: perf: Optimize organization membership lookup
+- checksum: 828b8e6c6494dd5c85ce3ef8079b939d11bc294fdab70b5fc7c3e17b8474f7a2
