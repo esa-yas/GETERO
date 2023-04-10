@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6999
-- when: 2023-04-10T16:38:44Z
+- commit_index: 7000
+- when: 2023-04-10T16:47:03Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: docs
-- message: Clarify local development bootstrap steps in API gateway
-- checksum: 62ad12832a796805e70eff3135b3dc25db01020f764162bbcf9c98a1faa3e989
+- kind: refactor
+- message: refactor: Simplify organization repository queries in API gateway
+- checksum: d390ef84288e11be62cbd2be78647facdcff378cfffd25a5e8cd3978620442f5
