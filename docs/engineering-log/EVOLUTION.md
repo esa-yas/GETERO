@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6993 / 37897
+Progress: 6994 / 37897
 
-- `2023-04-08T07:29:33Z` — **Sofia Park**: feat: Add OpenAPI swagger plugin registration
 - `2023-04-08T07:48:22Z` — **Hannah Lind**: Adjust CI cache keys for node modules
 - `2023-04-08T10:01:13Z` — **Priya Nair**: chore: Sync .env.example with new auth vars with better error codes
 - `2023-04-08T11:05:19Z` — **Theo Martin**: Add unit tests for password hashing helpers across packages
@@ -44,3 +43,4 @@ Progress: 6993 / 37897
 - `2023-04-10T13:05:43Z` — **Ava Chen**: Add structured logging with request ids across packages
 - `2023-04-10T13:07:02Z` — **Ava Chen**: perf: Cache permission sets in request context
 - `2023-04-10T13:38:12Z` — **Grace Osei**: fix: Fix CORS credentials for local web origin
+- `2023-04-10T14:20:33Z` — **Priya Nair**: feat: Add role and permission seed data
