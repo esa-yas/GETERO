@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6988
-- when: 2023-04-10T10:30:17Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 6989
+- when: 2023-04-10T11:31:08Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: feat
-- message: Add initial Prisma schema for organizations after incident review
-- checksum: ae344e84cc4ee34129996fe44ac78007c70945154c33e6b1978a3f1f6c6ba9ce
+- kind: test
+- message: Add integration test for health endpoints
+- checksum: 3302f00c6bc29972885dfe059a04e65ce9d1d0f79736f627d4aaddadc5f1f4b3
