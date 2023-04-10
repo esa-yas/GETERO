@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6979 / 37897
+Progress: 6980 / 37897
 
-- `2023-04-07T14:56:06Z` — **Elena Rossi**: feat: Add department model and CRUD routes (#7940)
 - `2023-04-07T15:03:07Z` — **Noah Okonkwo**: fix: Fix unique email constraint across tenants across packages
 - `2023-04-07T15:33:30Z` — **Leo Petrov**: docs: Document multi-tenancy isolation rules in API gateway
 - `2023-04-07T17:55:31Z` — **Jonah Blake**: Sync .env.example with new auth vars after incident review
@@ -44,3 +43,4 @@ Progress: 6979 / 37897
 - `2023-04-10T01:32:44Z` — **Elena Rossi**: feat: Add role and permission seed data
 - `2023-04-10T04:36:21Z` — **Hannah Lind**: fix: Fix JWT expiry skew between api nodes (#7978)
 - `2023-04-10T07:20:24Z` — **Marcus Webb**: fix: Fix password hash comparison timing leak path in API gateway
+- `2023-04-10T07:40:12Z` — **Kai Nakamura**: Fix unique email constraint across tenants
