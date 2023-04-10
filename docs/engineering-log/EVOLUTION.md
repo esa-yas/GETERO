@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7008 / 37897
+Progress: 7009 / 37897
 
-- `2023-04-09T12:19:51Z` — **Sofia Park**: Add organization create/list API in API gateway
 - `2023-04-09T13:32:01Z` — **Ava Chen**: Add tenant context resolver from JWT claims behind feature flag
 - `2023-04-09T14:40:13Z` — **Priya Nair**: feat: Add organization create/list API (#7971)
 - `2023-04-09T14:41:08Z` — **Diego Alvarez**: Fix prisma client singleton hot-reload leak (#7972)
@@ -44,3 +43,4 @@ Progress: 7008 / 37897
 - `2023-04-10T22:07:38Z` — **Hannah Lind**: fix: Fix invite token expiry timezone bug after incident review
 - `2023-04-10T22:52:02Z` — **Hannah Lind**: Add organization isolation query tests with better error codes
 - `2023-04-10T23:30:02Z` — **Kai Nakamura**: perf: Add composite index on users.email across packages
+- `2023-04-10T23:54:36Z` — **Kai Nakamura**: fix: Fix password hash comparison timing leak path for multi-tenant path
