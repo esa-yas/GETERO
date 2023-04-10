@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7003 / 37897
+Progress: 7004 / 37897
 
-- `2023-04-09T00:14:45Z` — **Priya Nair**: Add JWT access token issuance behind feature flag
 - `2023-04-09T07:16:59Z` — **Hannah Lind**: chore: Sync .env.example with new auth vars
 - `2023-04-09T09:05:30Z` — **Noah Okonkwo**: chore: Sync .env.example with new auth vars for multi-tenant path
 - `2023-04-09T11:01:52Z` — **Noah Okonkwo**: feat: Add structured logging with request ids
@@ -44,3 +43,4 @@ Progress: 7003 / 37897
 - `2023-04-10T17:52:31Z` — **Diego Alvarez**: Add audit log table and write helper behind feature flag
 - `2023-04-10T18:00:18Z` — **Noah Okonkwo**: fix: Fix session refresh race on concurrent tabs after incident review
 - `2023-04-10T18:12:12Z` — **Leo Petrov**: Update contributing guidelines for API modules
+- `2023-04-10T18:12:31Z` — **Marcus Webb**: chore: Pin pnpm workspace package versions for multi-tenant path
