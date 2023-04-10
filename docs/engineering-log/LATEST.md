@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 6983
-- when: 2023-04-10T08:54:57Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 6984
+- when: 2023-04-10T08:58:03Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix JWT expiry skew between api nodes behind feature flag
-- checksum: 1b208562c383bc1dad59b7366d80e65fb7ba6af1d34117d86809801927a6f7c4
+- kind: perf
+- message: Optimize organization membership lookup for multi-tenant path
+- checksum: bfd8db32440f3a2bf0519c0ba2ede4a07e1c6243fa37f06116cbf51eddd3fdbe
