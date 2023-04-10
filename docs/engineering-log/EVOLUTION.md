@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6996 / 37897
+Progress: 6997 / 37897
 
-- `2023-04-08T11:05:19Z` — **Theo Martin**: Add unit tests for password hashing helpers across packages
 - `2023-04-08T12:25:36Z` — **Leo Petrov**: Add monorepo workspace bootstrap with better error codes
 - `2023-04-08T15:11:33Z` — **Marcus Webb**: feat: Add refresh token rotation scaffold with better error codes
 - `2023-04-08T15:11:36Z` — **Priya Nair**: Reduce N+1 on team member listing across packages
@@ -44,3 +43,4 @@ Progress: 6996 / 37897
 - `2023-04-10T14:20:33Z` — **Priya Nair**: feat: Add role and permission seed data
 - `2023-04-10T14:23:30Z` — **Amira Hassan**: feat: Add activity tracking event emitter across packages
 - `2023-04-10T14:46:08Z` — **Noah Okonkwo**: feat: Add PostgreSQL docker compose service (#7996)
+- `2023-04-10T15:04:49Z` — **Priya Nair**: Add login page and auth form validation in API gateway
