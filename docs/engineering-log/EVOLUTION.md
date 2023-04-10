@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6998 / 37897
+Progress: 6999 / 37897
 
-- `2023-04-08T15:11:33Z` — **Marcus Webb**: feat: Add refresh token rotation scaffold with better error codes
 - `2023-04-08T15:11:36Z` — **Priya Nair**: Reduce N+1 on team member listing across packages
 - `2023-04-08T16:02:02Z` — **Grace Osei**: Add ADR for JWT session strategy in API gateway
 - `2023-04-08T16:08:10Z` — **Priya Nair**: fix: Fix JWT expiry skew between api nodes
@@ -44,3 +43,4 @@ Progress: 6998 / 37897
 - `2023-04-10T14:46:08Z` — **Noah Okonkwo**: feat: Add PostgreSQL docker compose service (#7996)
 - `2023-04-10T15:04:49Z` — **Priya Nair**: Add login page and auth form validation in API gateway
 - `2023-04-10T15:49:42Z` — **Priya Nair**: perf: Cache permission sets in request context behind feature flag
+- `2023-04-10T16:38:44Z` — **Priya Nair**: Clarify local development bootstrap steps in API gateway
