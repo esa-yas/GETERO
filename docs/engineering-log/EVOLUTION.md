@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6978 / 37897
+Progress: 6979 / 37897
 
-- `2023-04-07T14:17:16Z` — **Theo Martin**: Add unit tests for password hashing helpers behind feature flag
 - `2023-04-07T14:56:06Z` — **Elena Rossi**: feat: Add department model and CRUD routes (#7940)
 - `2023-04-07T15:03:07Z` — **Noah Okonkwo**: fix: Fix unique email constraint across tenants across packages
 - `2023-04-07T15:33:30Z` — **Leo Petrov**: docs: Document multi-tenancy isolation rules in API gateway
@@ -44,3 +43,4 @@ Progress: 6978 / 37897
 - `2023-04-10T01:28:45Z` — **Jonah Blake**: Add RBAC deny-path coverage across packages
 - `2023-04-10T01:32:44Z` — **Elena Rossi**: feat: Add role and permission seed data
 - `2023-04-10T04:36:21Z` — **Hannah Lind**: fix: Fix JWT expiry skew between api nodes (#7978)
+- `2023-04-10T07:20:24Z` — **Marcus Webb**: fix: Fix password hash comparison timing leak path in API gateway
