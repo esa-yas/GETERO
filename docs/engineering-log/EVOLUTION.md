@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 6977 / 37897
+Progress: 6978 / 37897
 
-- `2023-04-07T14:00:31Z` — **Priya Nair**: security: Add rate limiting to auth endpoints behind feature flag
 - `2023-04-07T14:17:16Z` — **Theo Martin**: Add unit tests for password hashing helpers behind feature flag
 - `2023-04-07T14:56:06Z` — **Elena Rossi**: feat: Add department model and CRUD routes (#7940)
 - `2023-04-07T15:03:07Z` — **Noah Okonkwo**: fix: Fix unique email constraint across tenants across packages
@@ -44,3 +43,4 @@ Progress: 6977 / 37897
 - `2023-04-10T00:24:11Z` — **Noah Okonkwo**: feat: Add audit log table and write helper
 - `2023-04-10T01:28:45Z` — **Jonah Blake**: Add RBAC deny-path coverage across packages
 - `2023-04-10T01:32:44Z` — **Elena Rossi**: feat: Add role and permission seed data
+- `2023-04-10T04:36:21Z` — **Hannah Lind**: fix: Fix JWT expiry skew between api nodes (#7978)
