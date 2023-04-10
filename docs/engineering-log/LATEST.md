@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7005
-- when: 2023-04-10T18:25:44Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 7006
+- when: 2023-04-10T22:07:38Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: feat
-- message: Add organization create/list API after incident review
-- checksum: 981fb4d9b12eec41107cd636d7d201c311583c1891206bb1cdcc4532cedbd3ea
+- kind: fix
+- message: fix: Fix invite token expiry timezone bug after incident review
+- checksum: 91c2dd560976a906a52d64dcc608da0a98d3ecef8b698e68aa5a25f910b265bb
