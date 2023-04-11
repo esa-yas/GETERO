@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7033
-- when: 2023-04-11T18:00:39Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 7034
+- when: 2023-04-11T18:02:51Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
 - kind: fix
-- message: fix: Fix prisma client singleton hot-reload leak
-- checksum: d7224e8863a547f751999d0ef896a03b44a9516d47b89209224bcbd807ac901e
+- message: Fix invite token expiry timezone bug
+- checksum: 66200636823050f9aa8c74bf4594c3d5791b109fd0f83d78336c8db59d1c56b7
