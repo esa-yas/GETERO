@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7037
-- when: 2023-04-11T18:46:23Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 7038
+- when: 2023-04-11T19:32:54Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
 - kind: feat
-- message: Add JWT access token issuance
-- checksum: f1b4287cdd5bf4d6fea84a157f3e4123a7b54e8b61b3a4ab2c700109a0a3fbbb
+- message: feat: Add environment config validation with zod for multi-tenant path
+- checksum: 929751c80d911a77d07c59b5b454ac39de54da5391ebc53cfb1bb65b5fdc21ea
