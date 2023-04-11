@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7021
-- when: 2023-04-11T12:54:13Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 7022
+- when: 2023-04-11T13:23:29Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: security
-- message: security: Rotate default JWT secrets in examples only in API gateway
-- checksum: 496e78499dd52e425547c151803bfcff194dd7236abfa2880986c04e9c4975ff
+- kind: feat
+- message: Add RBAC middleware for protected routes with better error codes
+- checksum: 1144ab23e1e26bd0c3e61a8fa85617397187aecfd899de4cdf3d6913aad1c2e4
