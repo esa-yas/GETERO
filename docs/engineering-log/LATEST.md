@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7025
-- when: 2023-04-11T14:27:13Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 7026
+- when: 2023-04-11T14:50:48Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: test
-- message: Add unit tests for password hashing helpers after incident review
-- checksum: 78868c0467e7893373d13de4dce1312a4fd61714326f88678cf0fdb41c91f1c0
+- kind: security
+- message: Enforce helmet security headers on API (#8026)
+- checksum: 752e5b3bd35e084ae418bce0d9f1bc0c3c343a0eb774ed14f506e99f0ac510ba
