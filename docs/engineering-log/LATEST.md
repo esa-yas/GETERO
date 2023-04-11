@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7029
-- when: 2023-04-11T15:57:37Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 7030
+- when: 2023-04-11T16:54:59Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: refactor
-- message: Restructure packages shared types layout across packages
-- checksum: e703344080a2bf2dff2e259acc1bd03ebfedb8d908decf2204d1a84a3765e4ca
+- kind: fix
+- message: Fix session refresh race on concurrent tabs with better error codes
+- checksum: e7d259efb75b8d2597f788b6df26a3c743ad0f280ae2040c6fe6ae382e1cd36d
