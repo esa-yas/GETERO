@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7026
-- when: 2023-04-11T14:50:48Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 7027
+- when: 2023-04-11T14:58:35Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: security
-- message: Enforce helmet security headers on API (#8026)
-- checksum: 752e5b3bd35e084ae418bce0d9f1bc0c3c343a0eb774ed14f506e99f0ac510ba
+- kind: test
+- message: Add RBAC deny-path coverage in API gateway
+- checksum: 2fba6fae5df13a967f66b3560147df38802accd44de8bca76234dd83e2590259
