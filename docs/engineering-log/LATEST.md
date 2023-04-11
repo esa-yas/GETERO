@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7011
-- when: 2023-04-11T06:56:55Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 7012
+- when: 2023-04-11T07:22:08Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Restructure packages shared types layout in API gateway
-- checksum: df0cfd80494accbad17582ced142017e3bf48b93601f9b6a9fdc22c32c4b32d6
+- kind: docs
+- message: Update contributing guidelines for API modules with better error codes
+- checksum: 1a2c1442b4c4fc00e948aec71769be524c891519b676b552e045ce1875e77173
