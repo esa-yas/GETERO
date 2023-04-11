@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7016
-- when: 2023-04-11T10:33:45Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 7017
+- when: 2023-04-11T11:34:47Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: test
-- message: Add organization isolation query tests across packages
-- checksum: a53f32b5aef40ddfd46f1dc729bbea4b7d9957e7584b3b25fa37a38c14049944
+- kind: chore
+- message: chore: Sync .env.example with new auth vars
+- checksum: 822a6684e7684616ab76d6e6d2113e3c5af1fbcaba144545227bda2541a62dd9

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7016 / 37897
+Progress: 7017 / 37897
 
-- `2023-04-10T01:32:44Z` — **Elena Rossi**: feat: Add role and permission seed data
 - `2023-04-10T04:36:21Z` — **Hannah Lind**: fix: Fix JWT expiry skew between api nodes (#7978)
 - `2023-04-10T07:20:24Z` — **Marcus Webb**: fix: Fix password hash comparison timing leak path in API gateway
 - `2023-04-10T07:40:12Z` — **Kai Nakamura**: Fix unique email constraint across tenants
@@ -44,3 +43,4 @@ Progress: 7016 / 37897
 - `2023-04-11T08:57:03Z` — **Grace Osei**: Add integration test for health endpoints behind feature flag
 - `2023-04-11T09:17:46Z` — **Kai Nakamura**: Add Next.js app shell and routing
 - `2023-04-11T10:33:45Z` — **Leo Petrov**: Add organization isolation query tests across packages
+- `2023-04-11T11:34:47Z` — **Grace Osei**: chore: Sync .env.example with new auth vars
