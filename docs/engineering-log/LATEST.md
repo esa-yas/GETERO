@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7034
-- when: 2023-04-11T18:02:51Z
+- commit_index: 7035
+- when: 2023-04-11T18:21:28Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix invite token expiry timezone bug
-- checksum: 66200636823050f9aa8c74bf4594c3d5791b109fd0f83d78336c8db59d1c56b7
+- kind: feat
+- message: feat: Add user authentication registration endpoint with better error codes
+- checksum: 69d1e379d0aa27b2ac73ffbf3f20871988ee50dabacc05d7198e742cd8102a89
