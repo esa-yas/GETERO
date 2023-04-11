@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7032
-- when: 2023-04-11T17:57:18Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 7033
+- when: 2023-04-11T18:00:39Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: security
-- message: security: Enforce helmet security headers on API for multi-tenant path
-- checksum: 727aaa5b45fd25dc52a87622149b99de5d62dea04a6b4374c222a37df58aac73
+- kind: fix
+- message: fix: Fix prisma client singleton hot-reload leak
+- checksum: d7224e8863a547f751999d0ef896a03b44a9516d47b89209224bcbd807ac901e
