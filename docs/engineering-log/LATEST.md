@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7048
-- when: 2023-04-12T06:44:17Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 7049
+- when: 2023-04-12T07:10:00Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Restructure packages shared types layout with better error codes
-- checksum: 1b947fdeb7dc2ee3f75ea34f2d916c88f40126d2a8a60c859771d4c27d7ec57c
+- kind: perf
+- message: perf: Cache permission sets in request context
+- checksum: f9c8b8411b6c740ba95aefdeebc110777a15b83198a66293c5c6671b5f85f4d0
