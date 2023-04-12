@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7052
-- when: 2023-04-12T08:59:43Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 7053
+- when: 2023-04-12T09:06:00Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: test
-- message: Add organization isolation query tests
-- checksum: 27f76e631fd17a75f275bab4c18be8b77ea8c6a9e8d8c9c8af0c97d6adae220e
+- kind: feat
+- message: Add organization create/list API
+- checksum: dc1775a6ff1e2978036a251daf180591ef02760944abca6a86b58f6597001568
