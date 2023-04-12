@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7071
-- when: 2023-04-12T17:25:23Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 7072
+- when: 2023-04-12T17:29:26Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: test
-- message: Add organization isolation query tests
-- checksum: 1ea00a516cd488114d3d2bf838db1260670da8a94e61b72d79349c28d4637e0b
+- kind: chore
+- message: Upgrade TypeScript toolchain with better error codes
+- checksum: d69a6f5b55bb7f7bc569f78a07e77fc60d03aeec041a15efb2a2ff5b3926b607
