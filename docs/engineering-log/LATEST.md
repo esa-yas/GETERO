@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7070
-- when: 2023-04-12T15:07:59Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 7071
+- when: 2023-04-12T17:25:23Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: chore
-- message: Pin pnpm workspace package versions
-- checksum: 3ac163be9e634acb278b10d46c12438cdf85e227fc673c3b50ed773fcced5714
+- kind: test
+- message: Add organization isolation query tests
+- checksum: 1ea00a516cd488114d3d2bf838db1260670da8a94e61b72d79349c28d4637e0b
