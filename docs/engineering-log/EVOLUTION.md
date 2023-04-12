@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7072 / 37897
+Progress: 7073 / 37897
 
-- `2023-04-11T18:00:39Z` — **Grace Osei**: fix: Fix prisma client singleton hot-reload leak
 - `2023-04-11T18:02:51Z` — **Jonah Blake**: Fix invite token expiry timezone bug
 - `2023-04-11T18:21:28Z` — **Jonah Blake**: feat: Add user authentication registration endpoint with better error codes
 - `2023-04-11T18:24:46Z` — **Riley Brooks**: feat: Add audit log table and write helper in API gateway
@@ -44,3 +43,4 @@ Progress: 7072 / 37897
 - `2023-04-12T15:07:59Z` — **Theo Martin**: Pin pnpm workspace package versions
 - `2023-04-12T17:25:23Z` — **Leo Petrov**: Add organization isolation query tests
 - `2023-04-12T17:29:26Z` — **Grace Osei**: Upgrade TypeScript toolchain with better error codes
+- `2023-04-12T18:12:15Z` — **Marcus Webb**: Fix prisma client singleton hot-reload leak behind feature flag
