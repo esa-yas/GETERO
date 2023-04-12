@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7042
-- when: 2023-04-11T22:32:20Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 7043
+- when: 2023-04-12T01:06:34Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add OpenAPI swagger plugin registration across packages
-- checksum: 9ab3d79ff5de7dc23e6857afcb006c8f4a27202dd1bfd66301932f07fb51772b
+- kind: fix
+- message: Fix JWT expiry skew between api nodes behind feature flag
+- checksum: 25dcecc905bfce8ae09be843eb12248245dda0217c44d3a1fe560e7f8ae7b5b6
