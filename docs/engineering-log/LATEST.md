@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7049
-- when: 2023-04-12T07:10:00Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 7050
+- when: 2023-04-12T07:29:00Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
 - kind: perf
-- message: perf: Cache permission sets in request context
-- checksum: f9c8b8411b6c740ba95aefdeebc110777a15b83198a66293c5c6671b5f85f4d0
+- message: Reduce N+1 on team member listing
+- checksum: 7163135fb67b9a6ffb9c3add42009516732f25ca28102bc47dec35df05f016c2
