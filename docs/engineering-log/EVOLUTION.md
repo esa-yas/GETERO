@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7044 / 37897
+Progress: 7045 / 37897
 
-- `2023-04-10T18:25:44Z` — **Grace Osei**: Add organization create/list API after incident review
 - `2023-04-10T22:07:38Z` — **Hannah Lind**: fix: Fix invite token expiry timezone bug after incident review
 - `2023-04-10T22:52:02Z` — **Hannah Lind**: Add organization isolation query tests with better error codes
 - `2023-04-10T23:30:02Z` — **Kai Nakamura**: perf: Add composite index on users.email across packages
@@ -44,3 +43,4 @@ Progress: 7044 / 37897
 - `2023-04-11T22:32:20Z` — **Elena Rossi**: feat: Add OpenAPI swagger plugin registration across packages
 - `2023-04-12T01:06:34Z` — **Riley Brooks**: Fix JWT expiry skew between api nodes behind feature flag
 - `2023-04-12T01:16:54Z` — **Grace Osei**: Add structured logging with request ids across packages
+- `2023-04-12T01:41:45Z` — **Priya Nair**: Fix department soft-delete filtering
