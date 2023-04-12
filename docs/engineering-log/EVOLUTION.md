@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7046 / 37897
+Progress: 7047 / 37897
 
-- `2023-04-10T22:52:02Z` — **Hannah Lind**: Add organization isolation query tests with better error codes
 - `2023-04-10T23:30:02Z` — **Kai Nakamura**: perf: Add composite index on users.email across packages
 - `2023-04-10T23:54:36Z` — **Kai Nakamura**: fix: Fix password hash comparison timing leak path for multi-tenant path
 - `2023-04-11T06:27:06Z` — **Marcus Webb**: feat: Add login page and auth form validation with better error codes
@@ -44,3 +43,4 @@ Progress: 7046 / 37897
 - `2023-04-12T01:16:54Z` — **Grace Osei**: Add structured logging with request ids across packages
 - `2023-04-12T01:41:45Z` — **Priya Nair**: Fix department soft-delete filtering
 - `2023-04-12T03:12:10Z` — **Riley Brooks**: fix: Fix prisma client singleton hot-reload leak
+- `2023-04-12T05:13:54Z` — **Diego Alvarez**: fix: Fix unique email constraint across tenants
