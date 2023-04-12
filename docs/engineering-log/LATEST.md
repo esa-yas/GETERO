@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7063
-- when: 2023-04-12T12:46:29Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 7064
+- when: 2023-04-12T12:59:45Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add structured logging with request ids
-- checksum: 2252d8caeee2e0119220988aab44d1409f91badb101238fbc0f2832d3d644ccc
+- kind: fix
+- message: fix: Fix session refresh race on concurrent tabs across packages
+- checksum: e44e62a98e17b8fe9032b330cd2324e48b40571c810e93e01876266bc903c8a6
