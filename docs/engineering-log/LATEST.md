@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7043
-- when: 2023-04-12T01:06:34Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 7044
+- when: 2023-04-12T01:16:54Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix JWT expiry skew between api nodes behind feature flag
-- checksum: 25dcecc905bfce8ae09be843eb12248245dda0217c44d3a1fe560e7f8ae7b5b6
+- kind: feat
+- message: Add structured logging with request ids across packages
+- checksum: 788f796b9ba5b76277b198a615727a3dac00446c63478cf292c54f9e1267508f
