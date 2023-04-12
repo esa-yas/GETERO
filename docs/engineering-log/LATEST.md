@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7053
-- when: 2023-04-12T09:06:00Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 7054
+- when: 2023-04-12T09:28:24Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: feat
-- message: Add organization create/list API
-- checksum: dc1775a6ff1e2978036a251daf180591ef02760944abca6a86b58f6597001568
+- kind: test
+- message: test: Add RBAC deny-path coverage (#8054)
+- checksum: a7091407b6c4e204a1414a7adf818056d47fecc5f3d15bc7eee4374e3b18ebc8
