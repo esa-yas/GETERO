@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7069
-- when: 2023-04-12T14:53:04Z
+- commit_index: 7070
+- when: 2023-04-12T15:07:59Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor auth service into modular handlers (#8069)
-- checksum: be713b1533e4cafd364cf289afd9166f6a439ccf43f80ef42e1b08c6e4a6c83f
+- kind: chore
+- message: Pin pnpm workspace package versions
+- checksum: 3ac163be9e634acb278b10d46c12438cdf85e227fc673c3b50ed773fcced5714
