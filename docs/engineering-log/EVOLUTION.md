@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7061 / 37897
+Progress: 7062 / 37897
 
-- `2023-04-11T13:23:29Z` — **Kai Nakamura**: Add RBAC middleware for protected routes with better error codes
 - `2023-04-11T13:29:41Z` — **Priya Nair**: docs: Clarify local development bootstrap steps after incident review
 - `2023-04-11T14:22:01Z` — **Amira Hassan**: Clarify local development bootstrap steps
 - `2023-04-11T14:27:13Z` — **Sofia Park**: Add unit tests for password hashing helpers after incident review
@@ -44,3 +43,4 @@ Progress: 7061 / 37897
 - `2023-04-12T11:44:55Z` — **Noah Okonkwo**: feat: Add Next.js app shell and routing for multi-tenant path
 - `2023-04-12T12:14:25Z` — **Diego Alvarez**: security: Rotate default JWT secrets in examples only (#8060)
 - `2023-04-12T12:17:28Z` — **Diego Alvarez**: perf: Add composite index on users.email across packages
+- `2023-04-12T12:33:52Z` — **Riley Brooks**: feat: Add user authentication registration endpoint after incident review
