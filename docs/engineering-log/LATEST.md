@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7064
-- when: 2023-04-12T12:59:45Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 7065
+- when: 2023-04-12T13:17:12Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix session refresh race on concurrent tabs across packages
-- checksum: e44e62a98e17b8fe9032b330cd2324e48b40571c810e93e01876266bc903c8a6
+- kind: test
+- message: Add organization isolation query tests (#8065)
+- checksum: bd0626064673f3b175c71934691108871cfdce77fd1346ef9c97d8b87b01b1d8
