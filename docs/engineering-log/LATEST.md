@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7059
-- when: 2023-04-12T11:44:55Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 7060
+- when: 2023-04-12T12:14:25Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add Next.js app shell and routing for multi-tenant path
-- checksum: ae4e2dffccaeac473e1deb284dba5094b3bface322e32f72cc49227511346977
+- kind: security
+- message: security: Rotate default JWT secrets in examples only (#8060)
+- checksum: 8b5f373a4c19c3d2f921b63ab8685cf753b60434c734aaf275686fd3079a8410
