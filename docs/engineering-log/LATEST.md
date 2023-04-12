@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7073
-- when: 2023-04-12T18:12:15Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 7074
+- when: 2023-04-12T18:25:24Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix prisma client singleton hot-reload leak behind feature flag
-- checksum: c17e6c842a684e7d39924cafcdee8b606e0031e259199623ea8454f8091dc016
+- kind: feat
+- message: feat: Add OpenAPI swagger plugin registration with better error codes
+- checksum: 249fdbe0e7de8769d7dca79798ca579130354908c03b5f926460cca5161d6722
