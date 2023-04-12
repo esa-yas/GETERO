@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7067
-- when: 2023-04-12T14:02:53Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 7068
+- when: 2023-04-12T14:28:18Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix CORS credentials for local web origin
-- checksum: 9b5cf2aeb949d932a6f1cbb6895d44ca9169d237231db1600672c4ceb249dafc
+- kind: feat
+- message: feat: Add team membership association table for multi-tenant path
+- checksum: b6f63e9d4a4fd08939908cd93700ca03555f5a5f8ff9084cb4122e23f8c11df9
