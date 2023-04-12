@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7051
-- when: 2023-04-12T08:50:07Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 7052
+- when: 2023-04-12T08:59:43Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: security
-- message: Enforce helmet security headers on API
-- checksum: e95cdb23c92c0b5b0e4b805dc08753242187c25d7e57886be819b808e464f54e
+- kind: test
+- message: Add organization isolation query tests
+- checksum: 27f76e631fd17a75f275bab4c18be8b77ea8c6a9e8d8c9c8af0c97d6adae220e
