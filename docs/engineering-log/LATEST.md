@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7055
-- when: 2023-04-12T10:14:24Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 7056
+- when: 2023-04-12T10:16:37Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Add ADR for JWT session strategy
-- checksum: dda6f9ed2200c8f9771f2d3db65a5222de0201d6775ca8447fc4f43295848213
+- kind: chore
+- message: Add prettier and editorconfig defaults
+- checksum: d20f490e580596d408d935d2b15572762d798705bb07982da3d0346dd18b72f7
