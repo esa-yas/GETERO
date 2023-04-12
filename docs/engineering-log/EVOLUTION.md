@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7066 / 37897
+Progress: 7067 / 37897
 
-- `2023-04-11T14:58:35Z` — **Sofia Park**: Add RBAC deny-path coverage in API gateway
 - `2023-04-11T15:35:27Z` — **Ava Chen**: Fix prisma client singleton hot-reload leak
 - `2023-04-11T15:57:37Z` — **Ava Chen**: Restructure packages shared types layout across packages
 - `2023-04-11T16:54:59Z` — **Theo Martin**: Fix session refresh race on concurrent tabs with better error codes
@@ -44,3 +43,4 @@ Progress: 7066 / 37897
 - `2023-04-12T12:59:45Z` — **Ava Chen**: fix: Fix session refresh race on concurrent tabs across packages
 - `2023-04-12T13:17:12Z` — **Theo Martin**: Add organization isolation query tests (#8065)
 - `2023-04-12T13:17:36Z` — **Elena Rossi**: Refactor auth service into modular handlers across packages
+- `2023-04-12T14:02:53Z` — **Elena Rossi**: fix: Fix CORS credentials for local web origin

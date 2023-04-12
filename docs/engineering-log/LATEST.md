@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7066
-- when: 2023-04-12T13:17:36Z
+- commit_index: 7067
+- when: 2023-04-12T14:02:53Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor auth service into modular handlers across packages
-- checksum: 46e9ce090f4cd504d4bc3a7ead44c1cbe4e63b3bad0037290c78339919c4dda8
+- kind: fix
+- message: fix: Fix CORS credentials for local web origin
+- checksum: 9b5cf2aeb949d932a6f1cbb6895d44ca9169d237231db1600672c4ceb249dafc
