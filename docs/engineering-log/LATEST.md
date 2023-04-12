@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7074
-- when: 2023-04-12T18:25:24Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 7075
+- when: 2023-04-12T18:28:42Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add OpenAPI swagger plugin registration with better error codes
-- checksum: 249fdbe0e7de8769d7dca79798ca579130354908c03b5f926460cca5161d6722
+- kind: fix
+- message: fix: Fix department soft-delete filtering
+- checksum: b8a5de1468e4fdf34d6141ba06618b22f52c21dbf650d13bddbb6f66409b9275
