@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7068
-- when: 2023-04-12T14:28:18Z
+- commit_index: 7069
+- when: 2023-04-12T14:53:04Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add team membership association table for multi-tenant path
-- checksum: b6f63e9d4a4fd08939908cd93700ca03555f5a5f8ff9084cb4122e23f8c11df9
+- kind: refactor
+- message: refactor: Refactor auth service into modular handlers (#8069)
+- checksum: be713b1533e4cafd364cf289afd9166f6a439ccf43f80ef42e1b08c6e4a6c83f
