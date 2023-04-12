@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7050
-- when: 2023-04-12T07:29:00Z
+- commit_index: 7051
+- when: 2023-04-12T08:50:07Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: perf
-- message: Reduce N+1 on team member listing
-- checksum: 7163135fb67b9a6ffb9c3add42009516732f25ca28102bc47dec35df05f016c2
+- kind: security
+- message: Enforce helmet security headers on API
+- checksum: e95cdb23c92c0b5b0e4b805dc08753242187c25d7e57886be819b808e464f54e
