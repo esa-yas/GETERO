@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7113
-- when: 2023-04-13T20:51:48Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 7114
+- when: 2023-04-13T21:11:45Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Pin pnpm workspace package versions (#8113)
-- checksum: 0a2b1954fd53a0056cbf2602580315b7b8f4a5883a44bcb51dcd2aef81d543f7
+- kind: feat
+- message: feat: Add refresh token rotation scaffold behind feature flag
+- checksum: 05bfa90a5fc506eec58e37a865bd1aa80582dd5c5a7accc3921153e676a86dff
