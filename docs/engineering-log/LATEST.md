@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7114
-- when: 2023-04-13T21:11:45Z
+- commit_index: 7115
+- when: 2023-04-13T21:18:22Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add refresh token rotation scaffold behind feature flag
-- checksum: 05bfa90a5fc506eec58e37a865bd1aa80582dd5c5a7accc3921153e676a86dff
+- message: feat: Add login page and auth form validation in API gateway
+- checksum: 690e38a2dcfddf019b6f9ccdf3ffdc88ae1fde23d0a170eed63cf54049be9635
