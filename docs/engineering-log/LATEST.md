@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7088
-- when: 2023-04-13T10:16:53Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 7089
+- when: 2023-04-13T10:57:12Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: refactor
-- message: Restructure packages shared types layout across packages
-- checksum: 865ecdc70d71a61a1600f9e3bc0af3212aca0497b81f778002accf0074c8518c
+- kind: docs
+- message: docs: Add ADR for JWT session strategy after incident review
+- checksum: 823ddde2e58eea13428206472fadef75e5347dee9c9f7effeb862db9287b521c
