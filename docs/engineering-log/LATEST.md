@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7102
-- when: 2023-04-13T16:50:57Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 7103
+- when: 2023-04-13T16:53:09Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add auth login happy-path test
-- checksum: 23c3bffa999258707db472c9010d97ccfa5558ff3eea1c348fcdec8c65c4bcbf
+- kind: chore
+- message: Pin pnpm workspace package versions after incident review
+- checksum: 74fc4d4fa437dc3fb93a2df5b179ffd0f25dc9cdaa83e0fb3c162e7edb335b34
