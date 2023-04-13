@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7103
-- when: 2023-04-13T16:53:09Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 7104
+- when: 2023-04-13T17:02:28Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: chore
-- message: Pin pnpm workspace package versions after incident review
-- checksum: 74fc4d4fa437dc3fb93a2df5b179ffd0f25dc9cdaa83e0fb3c162e7edb335b34
+- kind: docs
+- message: Document multi-tenancy isolation rules after incident review
+- checksum: 534a29869d7f3ad45bfbf7d4422a84a6db8b28cc9afbe5eb2c946846a1971ab4
