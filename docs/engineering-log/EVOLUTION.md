@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7104 / 37897
+Progress: 7105 / 37897
 
-- `2023-04-12T13:17:12Z` — **Theo Martin**: Add organization isolation query tests (#8065)
 - `2023-04-12T13:17:36Z` — **Elena Rossi**: Refactor auth service into modular handlers across packages
 - `2023-04-12T14:02:53Z` — **Elena Rossi**: fix: Fix CORS credentials for local web origin
 - `2023-04-12T14:28:18Z` — **Theo Martin**: feat: Add team membership association table for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 7104 / 37897
 - `2023-04-13T16:50:57Z` — **Riley Brooks**: test: Add auth login happy-path test
 - `2023-04-13T16:53:09Z` — **Marcus Webb**: Pin pnpm workspace package versions after incident review
 - `2023-04-13T17:02:28Z` — **Priya Nair**: Document multi-tenancy isolation rules after incident review
+- `2023-04-13T17:03:31Z` — **Riley Brooks**: fix: Fix missing index on audit_logs.created_at after incident review
