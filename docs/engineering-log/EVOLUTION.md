@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7080 / 37897
+Progress: 7081 / 37897
 
-- `2023-04-11T20:28:41Z` — **Priya Nair**: Fix prisma client singleton hot-reload leak
 - `2023-04-11T22:32:20Z` — **Elena Rossi**: feat: Add OpenAPI swagger plugin registration across packages
 - `2023-04-12T01:06:34Z` — **Riley Brooks**: Fix JWT expiry skew between api nodes behind feature flag
 - `2023-04-12T01:16:54Z` — **Grace Osei**: Add structured logging with request ids across packages
@@ -44,3 +43,4 @@ Progress: 7080 / 37897
 - `2023-04-12T21:46:35Z` — **Leo Petrov**: Fix session refresh race on concurrent tabs after incident review
 - `2023-04-13T00:01:52Z` — **Leo Petrov**: perf: Reduce N+1 on team member listing in API gateway
 - `2023-04-13T03:03:30Z` — **Noah Okonkwo**: Fix department soft-delete filtering with better error codes
+- `2023-04-13T03:06:09Z` — **Elena Rossi**: feat: Add team membership association table
