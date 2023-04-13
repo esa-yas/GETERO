@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7094
-- when: 2023-04-13T12:37:22Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 7095
+- when: 2023-04-13T12:40:38Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor auth service into modular handlers
-- checksum: b68a33a5ed73c8dc4fcf709ffde13aeb7346c2a6b9f569704032a8424239c9d9
+- kind: perf
+- message: perf: Cache permission sets in request context with better error codes
+- checksum: 9c566b76e0427ea9b46b28a47c6e03a0d1106c9d04e0e514d6cb57b7692f8a37
