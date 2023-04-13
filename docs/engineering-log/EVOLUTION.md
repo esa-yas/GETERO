@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7084 / 37897
+Progress: 7085 / 37897
 
-- `2023-04-12T01:41:45Z` — **Priya Nair**: Fix department soft-delete filtering
 - `2023-04-12T03:12:10Z` — **Riley Brooks**: fix: Fix prisma client singleton hot-reload leak
 - `2023-04-12T05:13:54Z` — **Diego Alvarez**: fix: Fix unique email constraint across tenants
 - `2023-04-12T06:44:17Z` — **Grace Osei**: refactor: Restructure packages shared types layout with better error codes
@@ -44,3 +43,4 @@ Progress: 7084 / 37897
 - `2023-04-13T05:48:01Z` — **Priya Nair**: Extract pagination utility for list endpoints
 - `2023-04-13T07:08:28Z` — **Leo Petrov**: fix: Fix department soft-delete filtering (#8083)
 - `2023-04-13T08:30:30Z` — **Sofia Park**: fix: Fix JWT expiry skew between api nodes
+- `2023-04-13T09:28:41Z` — **Priya Nair**: security: Harden password policy validation across packages
