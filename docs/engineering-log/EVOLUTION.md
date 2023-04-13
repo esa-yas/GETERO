@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7082 / 37897
+Progress: 7083 / 37897
 
-- `2023-04-12T01:06:34Z` — **Riley Brooks**: Fix JWT expiry skew between api nodes behind feature flag
 - `2023-04-12T01:16:54Z` — **Grace Osei**: Add structured logging with request ids across packages
 - `2023-04-12T01:41:45Z` — **Priya Nair**: Fix department soft-delete filtering
 - `2023-04-12T03:12:10Z` — **Riley Brooks**: fix: Fix prisma client singleton hot-reload leak
@@ -44,3 +43,4 @@ Progress: 7082 / 37897
 - `2023-04-13T03:03:30Z` — **Noah Okonkwo**: Fix department soft-delete filtering with better error codes
 - `2023-04-13T03:06:09Z` — **Elena Rossi**: feat: Add team membership association table
 - `2023-04-13T05:48:01Z` — **Priya Nair**: Extract pagination utility for list endpoints
+- `2023-04-13T07:08:28Z` — **Leo Petrov**: fix: Fix department soft-delete filtering (#8083)

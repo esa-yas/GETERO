@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7082
-- when: 2023-04-13T05:48:01Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 7083
+- when: 2023-04-13T07:08:28Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: refactor
-- message: Extract pagination utility for list endpoints
-- checksum: 5b62dbff5e953c81bb0b76984f588ddcc6fe7398f7faf40f66367d8380df55f2
+- kind: fix
+- message: fix: Fix department soft-delete filtering (#8083)
+- checksum: a461a553a73f0d0dba4aebee4f0038f1d5ed62b8215381e86e12f7d35846aea5
