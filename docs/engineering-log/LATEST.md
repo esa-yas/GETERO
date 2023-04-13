@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7097
-- when: 2023-04-13T13:21:59Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 7098
+- when: 2023-04-13T14:00:09Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix JWT expiry skew between api nodes with better error codes
-- checksum: dc4f53203298081541902b05a38bc7efde2a9949a4c1f3a9af5a1bc7cb24836e
+- kind: feat
+- message: feat: Add JWT access token issuance with better error codes
+- checksum: 7b814a9be29a21545152f658e17b3115736ff423ce888c887bf8a1220792fe39
