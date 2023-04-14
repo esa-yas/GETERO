@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7116 / 37897
+Progress: 7117 / 37897
 
-- `2023-04-12T18:39:53Z` — **Ava Chen**: feat: Add structured logging with request ids
 - `2023-04-12T21:46:35Z` — **Leo Petrov**: Fix session refresh race on concurrent tabs after incident review
 - `2023-04-13T00:01:52Z` — **Leo Petrov**: perf: Reduce N+1 on team member listing in API gateway
 - `2023-04-13T03:03:30Z` — **Noah Okonkwo**: Fix department soft-delete filtering with better error codes
@@ -44,3 +43,4 @@ Progress: 7116 / 37897
 - `2023-04-13T21:11:45Z` — **Leo Petrov**: feat: Add refresh token rotation scaffold behind feature flag
 - `2023-04-13T21:18:22Z` — **Leo Petrov**: feat: Add login page and auth form validation in API gateway
 - `2023-04-14T04:53:48Z` — **Grace Osei**: fix: Fix CORS credentials for local web origin
+- `2023-04-14T04:59:07Z` — **Grace Osei**: fix: Fix unique email constraint across tenants after incident review
