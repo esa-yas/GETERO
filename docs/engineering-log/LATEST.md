@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7128
-- when: 2023-04-14T11:09:14Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 7129
+- when: 2023-04-14T11:39:03Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
 - kind: fix
-- message: fix: Fix organizationId null on first login after incident review
-- checksum: bed417fe02502d71ca84398e044a72f3272f635872f5c251b13fe7b8055c2ede
+- message: fix: Fix department soft-delete filtering
+- checksum: ffcf4a0efff74ad76dd394b64806cf90493cc56c381fbf0e4eb8155447af8a5f
