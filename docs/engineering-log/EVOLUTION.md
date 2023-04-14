@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7118 / 37897
+Progress: 7119 / 37897
 
-- `2023-04-13T00:01:52Z` — **Leo Petrov**: perf: Reduce N+1 on team member listing in API gateway
 - `2023-04-13T03:03:30Z` — **Noah Okonkwo**: Fix department soft-delete filtering with better error codes
 - `2023-04-13T03:06:09Z` — **Elena Rossi**: feat: Add team membership association table
 - `2023-04-13T05:48:01Z` — **Priya Nair**: Extract pagination utility for list endpoints
@@ -44,3 +43,4 @@ Progress: 7118 / 37897
 - `2023-04-14T04:53:48Z` — **Grace Osei**: fix: Fix CORS credentials for local web origin
 - `2023-04-14T04:59:07Z` — **Grace Osei**: fix: Fix unique email constraint across tenants after incident review
 - `2023-04-14T05:54:55Z` — **Noah Okonkwo**: chore: Upgrade TypeScript toolchain behind feature flag
+- `2023-04-14T06:56:08Z` — **Sofia Park**: Simplify organization repository queries across packages
