@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7131
-- when: 2023-04-14T13:40:20Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 7132
+- when: 2023-04-14T14:15:05Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Document architecture decision for monorepo after incident review
-- checksum: 8a815eeebf3069d1e24546bea675dc9d989558821a8382f0af1474cce5ce57ae
+- kind: test
+- message: Add integration test for health endpoints
+- checksum: 4a2396cef4d6295d3007b42a72645e2165a75a419741a97d8cb6c6288c116d23
