@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7140 / 37897
+Progress: 7141 / 37897
 
-- `2023-04-13T16:38:44Z` — **Riley Brooks**: refactor: Refactor tenant middleware shared helper after incident review
 - `2023-04-13T16:50:57Z` — **Riley Brooks**: test: Add auth login happy-path test
 - `2023-04-13T16:53:09Z` — **Marcus Webb**: Pin pnpm workspace package versions after incident review
 - `2023-04-13T17:02:28Z` — **Priya Nair**: Document multi-tenancy isolation rules after incident review
@@ -44,3 +43,4 @@ Progress: 7140 / 37897
 - `2023-04-14T16:58:40Z` — **Theo Martin**: Add user authentication registration endpoint
 - `2023-04-14T18:16:51Z` — **Ava Chen**: Fix session refresh race on concurrent tabs
 - `2023-04-14T18:56:22Z` — **Jonah Blake**: chore: Sync .env.example with new auth vars
+- `2023-04-14T20:24:13Z` — **Elena Rossi**: docs: Document architecture decision for monorepo behind feature flag
