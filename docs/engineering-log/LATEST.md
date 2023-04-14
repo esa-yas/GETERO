@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7130
-- when: 2023-04-14T13:22:24Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 7131
+- when: 2023-04-14T13:40:20Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix organizationId null on first login for multi-tenant path
-- checksum: 152545595bc98a38380131da5da148a1a488289ded90490c9241ae49b9235c85
+- kind: docs
+- message: docs: Document architecture decision for monorepo after incident review
+- checksum: 8a815eeebf3069d1e24546bea675dc9d989558821a8382f0af1474cce5ce57ae
