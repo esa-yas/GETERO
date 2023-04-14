@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7129 / 37897
+Progress: 7130 / 37897
 
-- `2023-04-13T11:18:11Z` — **Ava Chen**: refactor: Refactor auth service into modular handlers with better error codes
 - `2023-04-13T11:25:04Z` — **Kai Nakamura**: feat: Add activity tracking event emitter
 - `2023-04-13T11:36:05Z` — **Sofia Park**: Fix session refresh race on concurrent tabs with better error codes
 - `2023-04-13T11:36:29Z` — **Ava Chen**: feat: Add audit log table and write helper across packages
@@ -44,3 +43,4 @@ Progress: 7129 / 37897
 - `2023-04-14T11:03:43Z` — **Leo Petrov**: fix: Fix session refresh race on concurrent tabs
 - `2023-04-14T11:09:14Z` — **Elena Rossi**: fix: Fix organizationId null on first login after incident review
 - `2023-04-14T11:39:03Z` — **Amira Hassan**: fix: Fix department soft-delete filtering
+- `2023-04-14T13:22:24Z` — **Hannah Lind**: Fix organizationId null on first login for multi-tenant path
