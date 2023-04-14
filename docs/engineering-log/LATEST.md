@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7115
-- when: 2023-04-13T21:18:22Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 7116
+- when: 2023-04-14T04:53:48Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add login page and auth form validation in API gateway
-- checksum: 690e38a2dcfddf019b6f9ccdf3ffdc88ae1fde23d0a170eed63cf54049be9635
+- kind: fix
+- message: fix: Fix CORS credentials for local web origin
+- checksum: 372ed6f97cb2c946c6813021142c34e67805350d17ef1892eb8b2ba01744ac02
