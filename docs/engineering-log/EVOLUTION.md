@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7134 / 37897
+Progress: 7135 / 37897
 
-- `2023-04-13T12:40:38Z` — **Marcus Webb**: perf: Cache permission sets in request context with better error codes
 - `2023-04-13T13:08:36Z` — **Jonah Blake**: refactor: Restructure packages shared types layout with better error codes
 - `2023-04-13T13:21:59Z` — **Jonah Blake**: fix: Fix JWT expiry skew between api nodes with better error codes
 - `2023-04-13T14:00:09Z` — **Marcus Webb**: feat: Add JWT access token issuance with better error codes
@@ -44,3 +43,4 @@ Progress: 7134 / 37897
 - `2023-04-14T14:15:05Z` — **Kai Nakamura**: Add integration test for health endpoints
 - `2023-04-14T15:11:06Z` — **Hannah Lind**: perf: Add composite index on users.email (#8133)
 - `2023-04-14T15:32:45Z` — **Hannah Lind**: Add role and permission seed data
+- `2023-04-14T15:49:37Z` — **Hannah Lind**: docs: Add ADR for JWT session strategy (#8135)
