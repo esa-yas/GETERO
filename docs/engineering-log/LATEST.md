@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7126
-- when: 2023-04-14T10:57:08Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 7127
+- when: 2023-04-14T11:03:43Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add integration test for health endpoints behind feature flag
-- checksum: 7550e9610d540aa8fcef3d5f442ef6a6055f2261838a19ef0d75f4f9b38a8fb0
+- kind: fix
+- message: fix: Fix session refresh race on concurrent tabs
+- checksum: 65ae3ecaf23c5ffe2f68487353cf7eecd80af8e01967043446ee4dc3b78072ba
