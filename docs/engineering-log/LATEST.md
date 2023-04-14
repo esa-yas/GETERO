@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7124
-- when: 2023-04-14T09:48:25Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 7125
+- when: 2023-04-14T09:59:55Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: feat
-- message: Add team membership association table
-- checksum: 6b506eed2bd2f69bc038caf2227c64dd1d259726c0751332e6d065612a062b91
+- kind: perf
+- message: perf: Cache permission sets in request context
+- checksum: 8edd2de0d35e058d388eecc25a17fa491e9478e84820bc952f995007c5dc9a77
