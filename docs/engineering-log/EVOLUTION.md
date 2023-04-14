@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7122 / 37897
+Progress: 7123 / 37897
 
-- `2023-04-13T07:08:28Z` — **Leo Petrov**: fix: Fix department soft-delete filtering (#8083)
 - `2023-04-13T08:30:30Z` — **Sofia Park**: fix: Fix JWT expiry skew between api nodes
 - `2023-04-13T09:28:41Z` — **Priya Nair**: security: Harden password policy validation across packages
 - `2023-04-13T09:33:31Z` — **Priya Nair**: Add auth login happy-path test
@@ -44,3 +43,4 @@ Progress: 7122 / 37897
 - `2023-04-14T06:58:20Z` — **Riley Brooks**: Simplify organization repository queries
 - `2023-04-14T07:03:01Z` — **Grace Osei**: Cache permission sets in request context across packages
 - `2023-04-14T07:08:17Z` — **Priya Nair**: Fix CORS credentials for local web origin across packages
+- `2023-04-14T09:19:09Z` — **Kai Nakamura**: Add unit tests for password hashing helpers in API gateway
