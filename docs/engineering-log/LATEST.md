@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7127
-- when: 2023-04-14T11:03:43Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 7128
+- when: 2023-04-14T11:09:14Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
 - kind: fix
-- message: fix: Fix session refresh race on concurrent tabs
-- checksum: 65ae3ecaf23c5ffe2f68487353cf7eecd80af8e01967043446ee4dc3b78072ba
+- message: fix: Fix organizationId null on first login after incident review
+- checksum: bed417fe02502d71ca84398e044a72f3272f635872f5c251b13fe7b8055c2ede
