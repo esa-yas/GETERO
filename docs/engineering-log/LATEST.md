@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7143
-- when: 2023-04-15T07:23:31Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 7144
+- when: 2023-04-15T11:00:18Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Add prettier and editorconfig defaults in API gateway
-- checksum: 70861d6f6344c6383eddf6b73d12a0891d45f9cac551368d7064634bd2c3189a
+- kind: feat
+- message: feat: Add monorepo workspace bootstrap
+- checksum: 4a7c7346ccd623a0df8d265a01ae0e243b1ab8a825fb0ad9325b0d23cd3cae27
