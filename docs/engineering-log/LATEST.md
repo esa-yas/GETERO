@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7145
-- when: 2023-04-15T11:36:11Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 7146
+- when: 2023-04-15T12:23:38Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: security
-- message: Add rate limiting to auth endpoints for multi-tenant path
-- checksum: eae2704d5ad2ff2fc917b3c55377b2b2fefa5961b2c8e729a0a290104d3dcee0
+- kind: feat
+- message: Add organization create/list API with better error codes
+- checksum: 86fc6858a83a80c43fccfd4eafc51b53dfce3366d8a6284c4497031032e2fe24
