@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7146
-- when: 2023-04-15T12:23:38Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 7147
+- when: 2023-04-15T12:35:55Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: feat
-- message: Add organization create/list API with better error codes
-- checksum: 86fc6858a83a80c43fccfd4eafc51b53dfce3366d8a6284c4497031032e2fe24
+- kind: docs
+- message: Clarify local development bootstrap steps behind feature flag
+- checksum: 12855994833410ae4ce5ccee96609a87018f32787a37a9f7704b002209ef78f0

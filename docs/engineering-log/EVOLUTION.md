@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7146 / 37897
+Progress: 7147 / 37897
 
-- `2023-04-13T18:22:01Z` — **Hannah Lind**: Update contributing guidelines for API modules
 - `2023-04-13T18:34:15Z` — **Diego Alvarez**: Add refresh token rotation scaffold for multi-tenant path
 - `2023-04-13T19:52:24Z` — **Elena Rossi**: Add refresh token rotation scaffold for multi-tenant path
 - `2023-04-13T20:05:59Z` — **Marcus Webb**: feat: Add audit log table and write helper across packages
@@ -44,3 +43,4 @@ Progress: 7146 / 37897
 - `2023-04-15T11:00:18Z` — **Diego Alvarez**: feat: Add monorepo workspace bootstrap
 - `2023-04-15T11:36:11Z` — **Jonah Blake**: Add rate limiting to auth endpoints for multi-tenant path
 - `2023-04-15T12:23:38Z` — **Grace Osei**: Add organization create/list API with better error codes
+- `2023-04-15T12:35:55Z` — **Kai Nakamura**: Clarify local development bootstrap steps behind feature flag
