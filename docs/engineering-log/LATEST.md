@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7149
-- when: 2023-04-15T15:59:53Z
+- commit_index: 7150
+- when: 2023-04-15T17:16:24Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Add prettier and editorconfig defaults
-- checksum: fc737c1ee1db2419b3bf4fd6cb99b7cdbfef70c60c2b98f7f3f3293eb2a49439
+- kind: test
+- message: test: Add RBAC deny-path coverage in API gateway
+- checksum: bfd1202162bad9f3fbc371001d15c5cb1079c870eeb1c3baa8e011d3134d372d
