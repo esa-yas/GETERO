@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7144 / 37897
+Progress: 7145 / 37897
 
-- `2023-04-13T17:03:31Z` — **Riley Brooks**: fix: Fix missing index on audit_logs.created_at after incident review
 - `2023-04-13T17:45:56Z` — **Grace Osei**: feat: Add environment config validation with zod in API gateway
 - `2023-04-13T18:22:01Z` — **Hannah Lind**: Update contributing guidelines for API modules
 - `2023-04-13T18:34:15Z` — **Diego Alvarez**: Add refresh token rotation scaffold for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 7144 / 37897
 - `2023-04-15T03:30:27Z` — **Ava Chen**: test: Add RBAC deny-path coverage
 - `2023-04-15T07:23:31Z` — **Amira Hassan**: chore: Add prettier and editorconfig defaults in API gateway
 - `2023-04-15T11:00:18Z` — **Diego Alvarez**: feat: Add monorepo workspace bootstrap
+- `2023-04-15T11:36:11Z` — **Jonah Blake**: Add rate limiting to auth endpoints for multi-tenant path
