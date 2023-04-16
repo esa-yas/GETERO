@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7152 / 37897
+Progress: 7153 / 37897
 
-- `2023-04-13T20:51:48Z` — **Amira Hassan**: chore: Pin pnpm workspace package versions (#8113)
 - `2023-04-13T21:11:45Z` — **Leo Petrov**: feat: Add refresh token rotation scaffold behind feature flag
 - `2023-04-13T21:18:22Z` — **Leo Petrov**: feat: Add login page and auth form validation in API gateway
 - `2023-04-14T04:53:48Z` — **Grace Osei**: fix: Fix CORS credentials for local web origin
@@ -44,3 +43,4 @@ Progress: 7152 / 37897
 - `2023-04-15T17:16:24Z` — **Jonah Blake**: test: Add RBAC deny-path coverage in API gateway
 - `2023-04-15T19:47:11Z` — **Jonah Blake**: fix: Fix CORS credentials for local web origin with better error codes
 - `2023-04-15T20:13:36Z` — **Ava Chen**: fix: Fix session refresh race on concurrent tabs behind feature flag
+- `2023-04-16T08:39:14Z` — **Hannah Lind**: Sync .env.example with new auth vars
