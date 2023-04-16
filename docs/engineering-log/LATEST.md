@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7157
-- when: 2023-04-16T10:49:58Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 7158
+- when: 2023-04-16T12:25:12Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix organizationId null on first login across packages
-- checksum: 5133f7d7027f1e337aa22822eb12dd7d92bcbac5e317c2a2987f378999c6f99b
+- kind: feat
+- message: Add structured logging with request ids
+- checksum: 13d61a02c2be4280f802519322ffa0f41738ad86d540ccf4fbda37ba72c8afe0
