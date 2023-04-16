@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7153
-- when: 2023-04-16T08:39:14Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 7154
+- when: 2023-04-16T09:18:21Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: chore
-- message: Sync .env.example with new auth vars
-- checksum: 8bc3014f1aa6cdd412351ea271d52252f0ed996fd9aa4375e0aaf68eff116e5b
+- kind: feat
+- message: Add initial Prisma schema for organizations with better error codes
+- checksum: ea426a7b3cfcb14017cd46ec9fe440f550df63e66640023ba5e8ec2b8fb6061d
