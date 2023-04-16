@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7161 / 37897
+Progress: 7162 / 37897
 
-- `2023-04-14T07:08:17Z` — **Priya Nair**: Fix CORS credentials for local web origin across packages
 - `2023-04-14T09:19:09Z` — **Kai Nakamura**: Add unit tests for password hashing helpers in API gateway
 - `2023-04-14T09:48:25Z` — **Kai Nakamura**: Add team membership association table
 - `2023-04-14T09:59:55Z` — **Jonah Blake**: perf: Cache permission sets in request context
@@ -44,3 +43,4 @@ Progress: 7161 / 37897
 - `2023-04-16T13:07:07Z` — **Elena Rossi**: security: Enforce helmet security headers on API after incident review
 - `2023-04-16T13:12:30Z` — **Riley Brooks**: test: Add organization isolation query tests behind feature flag
 - `2023-04-16T14:20:16Z` — **Theo Martin**: feat: Add refresh token rotation scaffold
+- `2023-04-16T17:19:35Z` — **Theo Martin**: docs: Add ADR for JWT session strategy in API gateway
