@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7199
-- when: 2023-04-17T19:51:12Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 7200
+- when: 2023-04-17T20:52:12Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add login page and auth form validation with better error codes
-- checksum: 884e07d60a20a7b6a31923b8f71fc9afdc16224b50361684906bf8c72dbc515d
+- kind: security
+- message: Harden password policy validation after incident review
+- checksum: 781e20b2cf73de73c428463e4e1475abbbe8ebd6b43f0fcd838f572a494984bb

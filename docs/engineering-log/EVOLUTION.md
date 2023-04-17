@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7199 / 37897
+Progress: 7200 / 37897
 
-- `2023-04-16T13:12:30Z` — **Riley Brooks**: test: Add organization isolation query tests behind feature flag
 - `2023-04-16T14:20:16Z` — **Theo Martin**: feat: Add refresh token rotation scaffold
 - `2023-04-16T17:19:35Z` — **Theo Martin**: docs: Add ADR for JWT session strategy in API gateway
 - `2023-04-16T17:34:09Z` — **Noah Okonkwo**: perf: Cache permission sets in request context with better error codes
@@ -44,3 +43,4 @@ Progress: 7199 / 37897
 - `2023-04-17T17:50:32Z` — **Elena Rossi**: Add Next.js app shell and routing after incident review
 - `2023-04-17T18:43:09Z` — **Hannah Lind**: chore: Adjust CI cache keys for node modules behind feature flag
 - `2023-04-17T19:51:12Z` — **Ava Chen**: feat: Add login page and auth form validation with better error codes
+- `2023-04-17T20:52:12Z` — **Sofia Park**: Harden password policy validation after incident review
