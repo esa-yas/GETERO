@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7173
-- when: 2023-04-17T08:30:54Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 7174
+- when: 2023-04-17T08:57:48Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix password hash comparison timing leak path
-- checksum: c72ee7731c11de2f00036df0805ffc59ac687522b28b331f6cc18133433efb2a
+- kind: test
+- message: test: Add RBAC deny-path coverage across packages
+- checksum: 29905221cdc31ddd10974368e329e8ecc55f77fe54abec1acb7b090809056d8b
