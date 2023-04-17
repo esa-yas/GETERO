@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7174
-- when: 2023-04-17T08:57:48Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 7175
+- when: 2023-04-17T09:03:51Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add RBAC deny-path coverage across packages
-- checksum: 29905221cdc31ddd10974368e329e8ecc55f77fe54abec1acb7b090809056d8b
+- kind: chore
+- message: chore: Adjust CI cache keys for node modules
+- checksum: cd3f8a5d4e5355e12fa84f017c62538d13e9e11b6e1bc8e2d6af9966894c1b70
