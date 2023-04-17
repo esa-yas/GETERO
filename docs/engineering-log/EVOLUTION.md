@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7166 / 37897
+Progress: 7167 / 37897
 
-- `2023-04-14T11:03:43Z` — **Leo Petrov**: fix: Fix session refresh race on concurrent tabs
 - `2023-04-14T11:09:14Z` — **Elena Rossi**: fix: Fix organizationId null on first login after incident review
 - `2023-04-14T11:39:03Z` — **Amira Hassan**: fix: Fix department soft-delete filtering
 - `2023-04-14T13:22:24Z` — **Hannah Lind**: Fix organizationId null on first login for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 7166 / 37897
 - `2023-04-17T03:12:48Z` — **Amira Hassan**: fix: Fix session refresh race on concurrent tabs across packages
 - `2023-04-17T03:49:13Z` — **Priya Nair**: feat: Add user authentication registration endpoint
 - `2023-04-17T04:18:14Z` — **Priya Nair**: docs: Add ADR for JWT session strategy after incident review
+- `2023-04-17T05:46:50Z` — **Kai Nakamura**: Document architecture decision for monorepo across packages
