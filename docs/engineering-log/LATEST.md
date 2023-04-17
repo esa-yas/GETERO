@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7190
-- when: 2023-04-17T14:44:24Z
+- commit_index: 7191
+- when: 2023-04-17T15:18:26Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: chore
-- message: Upgrade TypeScript toolchain (#8190)
-- checksum: d4669185c89f847766f02a60d21e1bc7675adbe8d11484c1afa810c8b792d905
+- kind: feat
+- message: feat: Add Next.js app shell and routing
+- checksum: 40f5031713e08158cc08dde6213f4b192529c3d9fb47ace71b705f8813e4a573
