@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7185 / 37897
+Progress: 7186 / 37897
 
-- `2023-04-15T12:23:38Z` — **Grace Osei**: Add organization create/list API with better error codes
 - `2023-04-15T12:35:55Z` — **Kai Nakamura**: Clarify local development bootstrap steps behind feature flag
 - `2023-04-15T15:20:39Z` — **Jonah Blake**: feat: Add audit log table and write helper for multi-tenant path
 - `2023-04-15T15:59:53Z` — **Jonah Blake**: chore: Add prettier and editorconfig defaults
@@ -44,3 +43,4 @@ Progress: 7185 / 37897
 - `2023-04-17T12:43:26Z` — **Jonah Blake**: feat: Add organization create/list API
 - `2023-04-17T12:50:18Z` — **Jonah Blake**: Rotate default JWT secrets in examples only across packages
 - `2023-04-17T13:14:03Z` — **Priya Nair**: perf: Reduce N+1 on team member listing (#8185)
+- `2023-04-17T13:23:28Z` — **Kai Nakamura**: Cache permission sets in request context
