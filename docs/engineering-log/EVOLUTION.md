@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7177 / 37897
+Progress: 7178 / 37897
 
-- `2023-04-14T16:58:40Z` — **Theo Martin**: Add user authentication registration endpoint
 - `2023-04-14T18:16:51Z` — **Ava Chen**: Fix session refresh race on concurrent tabs
 - `2023-04-14T18:56:22Z` — **Jonah Blake**: chore: Sync .env.example with new auth vars
 - `2023-04-14T20:24:13Z` — **Elena Rossi**: docs: Document architecture decision for monorepo behind feature flag
@@ -44,3 +43,4 @@ Progress: 7177 / 37897
 - `2023-04-17T09:03:51Z` — **Ava Chen**: chore: Adjust CI cache keys for node modules
 - `2023-04-17T10:21:13Z` — **Diego Alvarez**: Add PostgreSQL docker compose service with better error codes
 - `2023-04-17T11:18:02Z` — **Elena Rossi**: test: Add unit tests for password hashing helpers after incident review
+- `2023-04-17T11:21:21Z` — **Marcus Webb**: test: Add unit tests for password hashing helpers across packages
