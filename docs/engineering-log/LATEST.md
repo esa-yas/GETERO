@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7179
-- when: 2023-04-17T11:21:32Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 7180
+- when: 2023-04-17T11:38:40Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix unique email constraint across tenants
-- checksum: c48a9a221c10e51a6f2b56673152e819c6d1e65cf82e6789dfd2f9a90fb95b0a
+- kind: perf
+- message: Cache permission sets in request context (#8180)
+- checksum: c9607fb7e4b870709de309903638284498a803ff17d6a9de4a11fc9075b2e633
