@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7189
-- when: 2023-04-17T14:39:15Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 7190
+- when: 2023-04-17T14:44:24Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add RBAC deny-path coverage across packages
-- checksum: 19fbf3110fc550bb84b926f416d1153c21a861717c07e85885939f524c5f4990
+- kind: chore
+- message: Upgrade TypeScript toolchain (#8190)
+- checksum: d4669185c89f847766f02a60d21e1bc7675adbe8d11484c1afa810c8b792d905
