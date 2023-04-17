@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7184
-- when: 2023-04-17T12:50:18Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 7185
+- when: 2023-04-17T13:14:03Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: security
-- message: Rotate default JWT secrets in examples only across packages
-- checksum: a3dd82800c6ed905e5c3d7dcbe94e8249cbc90c02ba75743dc4c3f26455d2e22
+- kind: perf
+- message: perf: Reduce N+1 on team member listing (#8185)
+- checksum: 5b5502b5fae70455b55a242edabff294fc1848ac6b7fc70567ee7a33d4908c2e
