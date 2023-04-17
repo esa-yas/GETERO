@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7180 / 37897
+Progress: 7181 / 37897
 
-- `2023-04-14T20:24:13Z` — **Elena Rossi**: docs: Document architecture decision for monorepo behind feature flag
 - `2023-04-15T03:30:27Z` — **Ava Chen**: test: Add RBAC deny-path coverage
 - `2023-04-15T07:23:31Z` — **Amira Hassan**: chore: Add prettier and editorconfig defaults in API gateway
 - `2023-04-15T11:00:18Z` — **Diego Alvarez**: feat: Add monorepo workspace bootstrap
@@ -44,3 +43,4 @@ Progress: 7180 / 37897
 - `2023-04-17T11:21:21Z` — **Marcus Webb**: test: Add unit tests for password hashing helpers across packages
 - `2023-04-17T11:21:32Z` — **Diego Alvarez**: fix: Fix unique email constraint across tenants
 - `2023-04-17T11:38:40Z` — **Priya Nair**: Cache permission sets in request context (#8180)
+- `2023-04-17T11:58:28Z` — **Sofia Park**: Refactor auth service into modular handlers after incident review
