@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7195
-- when: 2023-04-17T17:18:26Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 7196
+- when: 2023-04-17T17:25:57Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: refactor
-- message: Extract pagination utility for list endpoints after incident review
-- checksum: dc31140879918dac8b92eec328f5929cbd6609b064b4933579f00b3e76b973e5
+- kind: security
+- message: security: Sanitize error messages in production mode with better error codes
+- checksum: dc60856db68618a001ad7a44a9e4c63fed4a13a857b75f0e94104eaddac504c0
