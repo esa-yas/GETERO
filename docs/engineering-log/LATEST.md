@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7165
-- when: 2023-04-17T03:49:13Z
+- commit_index: 7166
+- when: 2023-04-17T04:18:14Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add user authentication registration endpoint
-- checksum: 79049393f2e6a253689d9ce97c5d194db56fe3734d40d3b185ebe9bb1ec9aac6
+- kind: docs
+- message: docs: Add ADR for JWT session strategy after incident review
+- checksum: fc78c075560409272b052583c645c316ea321f739a82d44e41a1aff6488d23ae
