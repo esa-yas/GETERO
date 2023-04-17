@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7188
-- when: 2023-04-17T14:15:58Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 7189
+- when: 2023-04-17T14:39:15Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: docs
-- message: Update contributing guidelines for API modules behind feature flag
-- checksum: a6dc50eca8b81abad10a797a887355e9e9a753c4b5a708c65117d163299ad81b
+- kind: test
+- message: test: Add RBAC deny-path coverage across packages
+- checksum: 19fbf3110fc550bb84b926f416d1153c21a861717c07e85885939f524c5f4990
