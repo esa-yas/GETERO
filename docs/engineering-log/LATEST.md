@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7178
-- when: 2023-04-17T11:21:21Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 7179
+- when: 2023-04-17T11:21:32Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add unit tests for password hashing helpers across packages
-- checksum: a8930349b308d384c53c7657098b120f554a803c6ff0c6febe51d4f28d6d4668
+- kind: fix
+- message: fix: Fix unique email constraint across tenants
+- checksum: c48a9a221c10e51a6f2b56673152e819c6d1e65cf82e6789dfd2f9a90fb95b0a
