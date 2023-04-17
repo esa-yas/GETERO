@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7176
-- when: 2023-04-17T10:21:13Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 7177
+- when: 2023-04-17T11:18:02Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: feat
-- message: Add PostgreSQL docker compose service with better error codes
-- checksum: 2126b2c81ce587336f8d9526812b7802d254e4b18f2e63a1df431b2c889af336
+- kind: test
+- message: test: Add unit tests for password hashing helpers after incident review
+- checksum: c2ab74593e259c18bb877a435eb18adb8d95822e4fce01c441131bdd3c2a8c64
