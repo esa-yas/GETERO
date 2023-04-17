@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7193
-- when: 2023-04-17T16:35:29Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 7194
+- when: 2023-04-17T16:38:08Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix missing index on audit_logs.created_at
-- checksum: 0f81243bc71ce29dbedde00d315eb7074d773e3aaade377cc8318d4cfeb97f8a
+- kind: chore
+- message: chore: Upgrade TypeScript toolchain
+- checksum: 85508a0210e586e92026603aeacd16be5fe910e77b59db674dc8e758f3c1319d
