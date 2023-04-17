@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7171
-- when: 2023-04-17T07:46:26Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 7172
+- when: 2023-04-17T08:27:59Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add team membership association table after incident review
-- checksum: bfba2f452673aa5fab874c225c3ad71b14296bb22f3b88644df01aac4645c211
+- kind: docs
+- message: docs: Add ADR for JWT session strategy in API gateway
+- checksum: 17a5640b7b0477c7a33abad48684368f76ef824c6e7a3ece727aebb2002c620c
