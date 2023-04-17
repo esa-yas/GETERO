@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7181
-- when: 2023-04-17T11:58:28Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 7182
+- when: 2023-04-17T12:14:55Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
 - kind: refactor
-- message: Refactor auth service into modular handlers after incident review
-- checksum: 0834e31198f273272fa1e7370981a0bf47328768487f0298e4960b12147ef638
+- message: Simplify organization repository queries
+- checksum: 12675bf8827ec0324dd26b0462c81c5f815b3c0665a43bf7020ffccecd8f7752
