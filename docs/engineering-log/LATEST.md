@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7198
-- when: 2023-04-17T18:43:09Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 7199
+- when: 2023-04-17T19:51:12Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Adjust CI cache keys for node modules behind feature flag
-- checksum: f91a82b7dc4a2da41dcec5f6cda3b274ce39da8cf88a06b6621acc1e2e7bdb08
+- kind: feat
+- message: feat: Add login page and auth form validation with better error codes
+- checksum: 884e07d60a20a7b6a31923b8f71fc9afdc16224b50361684906bf8c72dbc515d
