@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7212
-- when: 2023-04-18T12:48:42Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 7213
+- when: 2023-04-18T14:14:21Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
 - kind: fix
-- message: fix: Fix unique email constraint across tenants
-- checksum: 4db9e879ffe1f2b675cf5bfb218bb57293acd0679a00edd375c824684fc2797c
+- message: fix: Fix session refresh race on concurrent tabs after incident review
+- checksum: 96d79862164c6aa40a39a2f99c70511745fc4ab1660ea5fc5e7911ff8b9d0332
