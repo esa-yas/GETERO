@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7225 / 37897
+Progress: 7226 / 37897
 
-- `2023-04-17T13:23:28Z` — **Kai Nakamura**: Cache permission sets in request context
 - `2023-04-17T13:48:27Z` — **Hannah Lind**: Simplify organization repository queries
 - `2023-04-17T14:15:58Z` — **Leo Petrov**: Update contributing guidelines for API modules behind feature flag
 - `2023-04-17T14:39:15Z` — **Riley Brooks**: test: Add RBAC deny-path coverage across packages
@@ -44,3 +43,4 @@ Progress: 7225 / 37897
 - `2023-04-18T19:57:06Z` — **Ava Chen**: security: Harden password policy validation behind feature flag
 - `2023-04-18T20:18:25Z` — **Noah Okonkwo**: Add Next.js app shell and routing
 - `2023-04-18T21:04:37Z` — **Noah Okonkwo**: test: Add organization isolation query tests
+- `2023-04-18T21:13:35Z` — **Sofia Park**: fix: Fix organizationId null on first login across packages
