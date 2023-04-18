@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7222
-- when: 2023-04-18T18:56:20Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 7223
+- when: 2023-04-18T19:57:06Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor error response envelope format in API gateway
-- checksum: 4197753de5729eefb1a4ef8bc45368c5f23ac8ac57b5a28f20ad22bb5bf162fc
+- kind: security
+- message: security: Harden password policy validation behind feature flag
+- checksum: 4de7e12e8ddfd97e773efc069a85747d07898d974710c708f69d04a5e0155917

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7222 / 37897
+Progress: 7223 / 37897
 
-- `2023-04-17T12:43:26Z` — **Jonah Blake**: feat: Add organization create/list API
 - `2023-04-17T12:50:18Z` — **Jonah Blake**: Rotate default JWT secrets in examples only across packages
 - `2023-04-17T13:14:03Z` — **Priya Nair**: perf: Reduce N+1 on team member listing (#8185)
 - `2023-04-17T13:23:28Z` — **Kai Nakamura**: Cache permission sets in request context
@@ -44,3 +43,4 @@ Progress: 7222 / 37897
 - `2023-04-18T18:53:58Z` — **Diego Alvarez**: fix: Fix organizationId null on first login behind feature flag
 - `2023-04-18T18:55:06Z` — **Diego Alvarez**: Refactor tenant middleware shared helper in API gateway
 - `2023-04-18T18:56:20Z` — **Hannah Lind**: Refactor error response envelope format in API gateway
+- `2023-04-18T19:57:06Z` — **Ava Chen**: security: Harden password policy validation behind feature flag
