@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7211
-- when: 2023-04-18T12:36:31Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 7212
+- when: 2023-04-18T12:48:42Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add login page and auth form validation for multi-tenant path
-- checksum: 6b513c6917dd90cbdbd5cbdd7a3f841b3571ae4040cad2000818288f465779c3
+- kind: fix
+- message: fix: Fix unique email constraint across tenants
+- checksum: 4db9e879ffe1f2b675cf5bfb218bb57293acd0679a00edd375c824684fc2797c
