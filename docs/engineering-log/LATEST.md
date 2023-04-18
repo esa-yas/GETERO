@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7208
-- when: 2023-04-18T10:52:43Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 7209
+- when: 2023-04-18T11:07:54Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
 - kind: fix
-- message: fix: Fix organizationId null on first login
-- checksum: 78696c1fbe2c91bea089d4ed2823ede150628303ec65bd704ca3a1fdf37ed002
+- message: Fix prisma client singleton hot-reload leak in API gateway
+- checksum: 5dc88243a049a15bba2959a24fa025ef617e71cc5ae9e7d12ee4befeeee45909
