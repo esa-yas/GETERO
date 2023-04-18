@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7224
-- when: 2023-04-18T20:18:25Z
+- commit_index: 7225
+- when: 2023-04-18T21:04:37Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: feat
-- message: Add Next.js app shell and routing
-- checksum: d3b7516d36057c9b5e200355df208fec962b0af8f931bd618697bc9403c315f4
+- kind: test
+- message: test: Add organization isolation query tests
+- checksum: 3c2441e00b20f8ad83d865eee8bd23a4b341c769c6f2426943cec4531eda3ce7
