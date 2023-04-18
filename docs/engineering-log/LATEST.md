@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7223
-- when: 2023-04-18T19:57:06Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 7224
+- when: 2023-04-18T20:18:25Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: security
-- message: security: Harden password policy validation behind feature flag
-- checksum: 4de7e12e8ddfd97e773efc069a85747d07898d974710c708f69d04a5e0155917
+- kind: feat
+- message: Add Next.js app shell and routing
+- checksum: d3b7516d36057c9b5e200355df208fec962b0af8f931bd618697bc9403c315f4
