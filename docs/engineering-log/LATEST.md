@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7202
-- when: 2023-04-18T03:47:49Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 7203
+- when: 2023-04-18T03:56:19Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
 - kind: feat
-- message: Add structured logging with request ids with better error codes
-- checksum: a4dd7782a1c1ef94fb16aa748145ed0437dabed21fdbce064206ae557ccf6d70
+- message: Add team membership association table for multi-tenant path
+- checksum: 96919496cd5799156b379233e312cf24db1711b430ff908aa825397600b540fb
