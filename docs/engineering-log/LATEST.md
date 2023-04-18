@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7216
-- when: 2023-04-18T16:52:35Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 7217
+- when: 2023-04-18T18:08:49Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix invite token expiry timezone bug in API gateway
-- checksum: e1e804169bd1572b99d2604e7d21854592db1897fa7624203b73d65fad5da4aa
+- kind: feat
+- message: feat: Add health check endpoints for API
+- checksum: bf5c967c307fab08d5f467813ff5a3b8e6ddf58e1c17d7b4df4757985c8f57d4
