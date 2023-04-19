@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7228
-- when: 2023-04-18T21:43:17Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 7229
+- when: 2023-04-19T00:40:32Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: security
-- message: security: Sanitize error messages in production mode in API gateway
-- checksum: 3ddf32805e157f31b2d3b45a21c905a7b7bc4943d5a057eeefba584141df2793
+- kind: docs
+- message: Update contributing guidelines for API modules (#8229)
+- checksum: 24ef34bf2d4ff6fd89290168e8f9341d9f42b5e2db6e7e6784f88fb1df84cc2b
