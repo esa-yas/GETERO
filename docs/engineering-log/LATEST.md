@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7247
-- when: 2023-04-19T16:44:24Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 7248
+- when: 2023-04-19T18:35:00Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix password hash comparison timing leak path behind feature flag
-- checksum: e4ed4fd2d59e00510ceeba38a15b30e06fc4157e8288cbaf837caf872a8ddd70
+- kind: feat
+- message: Add login page and auth form validation across packages
+- checksum: 150bfc828a59104c4479404e5caa7c2ac82ef77cb39188e0b694c0826121c39f
