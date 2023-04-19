@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7233
-- when: 2023-04-19T09:10:34Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 7234
+- when: 2023-04-19T09:33:18Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: security
-- message: security: Sanitize error messages in production mode
-- checksum: 44e5b1bb1c0f3c299618333228ccf0f375fda35ea99cd9398d1c867f21712797
+- kind: feat
+- message: feat: Add tenant context resolver from JWT claims
+- checksum: 287cb516a857351657d888225a848de8667dc67417178be4a38297f5244e3616
