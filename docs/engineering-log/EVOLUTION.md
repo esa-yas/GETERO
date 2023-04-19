@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7240 / 37897
+Progress: 7241 / 37897
 
-- `2023-04-18T02:55:35Z` — **Sofia Park**: Add composite index on users.email after incident review
 - `2023-04-18T03:47:49Z` — **Marcus Webb**: Add structured logging with request ids with better error codes
 - `2023-04-18T03:56:19Z` — **Kai Nakamura**: Add team membership association table for multi-tenant path
 - `2023-04-18T04:10:28Z` — **Priya Nair**: chore: Adjust CI cache keys for node modules
@@ -44,3 +43,4 @@ Progress: 7240 / 37897
 - `2023-04-19T11:35:53Z` — **Hannah Lind**: Refactor auth service into modular handlers (#8238)
 - `2023-04-19T11:58:14Z` — **Hannah Lind**: security: Rotate default JWT secrets in examples only (#8239)
 - `2023-04-19T13:03:30Z` — **Hannah Lind**: Add tenant context resolver from JWT claims behind feature flag
+- `2023-04-19T13:36:21Z` — **Riley Brooks**: test: Add organization isolation query tests with better error codes
