@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7245 / 37897
+Progress: 7246 / 37897
 
-- `2023-04-18T09:31:56Z` — **Noah Okonkwo**: chore: Upgrade TypeScript toolchain
 - `2023-04-18T09:57:04Z` — **Noah Okonkwo**: Refactor tenant middleware shared helper
 - `2023-04-18T10:52:43Z` — **Grace Osei**: fix: Fix organizationId null on first login
 - `2023-04-18T11:07:54Z` — **Noah Okonkwo**: Fix prisma client singleton hot-reload leak in API gateway
@@ -44,3 +43,4 @@ Progress: 7245 / 37897
 - `2023-04-19T14:41:33Z` — **Amira Hassan**: Refactor auth service into modular handlers
 - `2023-04-19T15:53:03Z` — **Grace Osei**: chore: Adjust CI cache keys for node modules behind feature flag
 - `2023-04-19T16:05:52Z` — **Marcus Webb**: feat: Add login page and auth form validation
+- `2023-04-19T16:42:48Z` — **Marcus Webb**: perf: Add composite index on users.email for multi-tenant path
