@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7242
-- when: 2023-04-19T13:44:03Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 7243
+- when: 2023-04-19T14:41:33Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add monorepo workspace bootstrap
-- checksum: e96b69f1de9fc1cd64ea08c77559228695858aa3a1302a37bc9c294807ae6e56
+- kind: refactor
+- message: Refactor auth service into modular handlers
+- checksum: 3d38d69a7dc33bc10e17d51c5c142e8ee19d8a7b853de6b1355131acecaed56f
