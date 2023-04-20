@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7262
-- when: 2023-04-20T09:38:19Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 7263
+- when: 2023-04-20T09:39:15Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
 - kind: chore
-- message: Upgrade TypeScript toolchain in API gateway
-- checksum: 102d441720b89c58292e8f444232679e8be6ce27b5db56573c265e00d8b98bbc
+- message: chore: Pin pnpm workspace package versions with better error codes
+- checksum: 3948be408a547bf4363f70ebbe9e9aa5d4f2e39653560b045b9b6bdf7ba87a9a
