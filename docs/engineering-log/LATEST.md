@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7263
-- when: 2023-04-20T09:39:15Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 7264
+- when: 2023-04-20T09:53:07Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Pin pnpm workspace package versions with better error codes
-- checksum: 3948be408a547bf4363f70ebbe9e9aa5d4f2e39653560b045b9b6bdf7ba87a9a
+- kind: feat
+- message: Add PostgreSQL docker compose service across packages
+- checksum: 3a0350b33113089a36d21d2ac9b895d0ec652ccee6e5730c03d299ac5d245574
