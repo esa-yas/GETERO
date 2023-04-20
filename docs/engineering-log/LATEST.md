@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7282
-- when: 2023-04-20T19:42:55Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 7283
+- when: 2023-04-20T20:39:26Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: docs
-- message: Add ADR for JWT session strategy across packages
-- checksum: bc4f2ca11fc5afaf28780e7f9abae98d4a486a93d7c37ca3896988fc549d6e09
+- kind: security
+- message: Sanitize error messages in production mode for multi-tenant path
+- checksum: ec0d7b2bbd6a05ece9ba3ae8cff7fdea32f57cf2b87003e0f838c552d68697ca
