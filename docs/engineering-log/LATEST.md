@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7268
-- when: 2023-04-20T11:58:50Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 7269
+- when: 2023-04-20T12:02:09Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Add prettier and editorconfig defaults across packages
-- checksum: 44c9b39dc42440a52793f93dee3ceb9a05dbc688a786fd56c40641eccbe0dd0b
+- kind: feat
+- message: Add team membership association table behind feature flag
+- checksum: 0ef4cd3de7b68d11e8bea8ca71bd00cdafd08384d10c5ed8215ce335ea9fddbd
