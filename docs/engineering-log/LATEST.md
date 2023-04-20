@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7261
-- when: 2023-04-20T09:08:31Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 7262
+- when: 2023-04-20T09:38:19Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
 - kind: chore
-- message: chore: Pin pnpm workspace package versions in API gateway
-- checksum: 727d7b63f1851f77ce7abbe0cdd4f497158f03889a2904dbe1471d1301f296dc
+- message: Upgrade TypeScript toolchain in API gateway
+- checksum: 102d441720b89c58292e8f444232679e8be6ce27b5db56573c265e00d8b98bbc
