@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7278 / 37897
+Progress: 7279 / 37897
 
-- `2023-04-19T11:58:14Z` — **Hannah Lind**: security: Rotate default JWT secrets in examples only (#8239)
 - `2023-04-19T13:03:30Z` — **Hannah Lind**: Add tenant context resolver from JWT claims behind feature flag
 - `2023-04-19T13:36:21Z` — **Riley Brooks**: test: Add organization isolation query tests with better error codes
 - `2023-04-19T13:44:03Z` — **Grace Osei**: feat: Add monorepo workspace bootstrap
@@ -44,3 +43,4 @@ Progress: 7278 / 37897
 - `2023-04-20T17:06:50Z` — **Sofia Park**: Update contributing guidelines for API modules after incident review
 - `2023-04-20T17:28:40Z` — **Diego Alvarez**: Sync .env.example with new auth vars with better error codes
 - `2023-04-20T17:56:14Z` — **Riley Brooks**: feat: Add activity tracking event emitter
+- `2023-04-20T18:38:10Z` — **Hannah Lind**: perf: Add composite index on users.email in API gateway
