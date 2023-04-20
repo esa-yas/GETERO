@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7271
-- when: 2023-04-20T13:27:49Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 7272
+- when: 2023-04-20T14:26:17Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor tenant middleware shared helper in API gateway
-- checksum: 2239af1041ead3625cd5c7b18a3d85cafb8f7f1769c30303a8030984a4980e12
+- kind: security
+- message: security: Sanitize error messages in production mode for multi-tenant path
+- checksum: c09bc4e6dccd2532947574944845db868c5ede3145009100872a79de5fc84e63
