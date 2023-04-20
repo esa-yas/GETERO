@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7259
-- when: 2023-04-20T08:05:03Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 7260
+- when: 2023-04-20T08:06:45Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix JWT expiry skew between api nodes
-- checksum: 0c68169abbca5d20036ac0d58e1c87d70810a8fb222ac4087d7b604989b5f4d6
+- kind: refactor
+- message: refactor: Extract pagination utility for list endpoints
+- checksum: 8cdb408f191a97314f5dfa5e0bf3d01722d8440bd7b8d622157688e628be8118
