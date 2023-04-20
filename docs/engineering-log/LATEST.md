@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7264
-- when: 2023-04-20T09:53:07Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 7265
+- when: 2023-04-20T09:58:46Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: feat
-- message: Add PostgreSQL docker compose service across packages
-- checksum: 3a0350b33113089a36d21d2ac9b895d0ec652ccee6e5730c03d299ac5d245574
+- kind: fix
+- message: fix: Fix organizationId null on first login for multi-tenant path
+- checksum: 12f78ece6e37f85b6ef7e51b4767db7c3d90f411e6365aa243366f5d08edf364

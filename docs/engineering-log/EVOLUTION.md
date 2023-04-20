@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7264 / 37897
+Progress: 7265 / 37897
 
-- `2023-04-18T21:04:37Z` — **Noah Okonkwo**: test: Add organization isolation query tests
 - `2023-04-18T21:13:35Z` — **Sofia Park**: fix: Fix organizationId null on first login across packages
 - `2023-04-18T21:28:01Z` — **Sofia Park**: feat: Add monorepo workspace bootstrap
 - `2023-04-18T21:43:17Z` — **Leo Petrov**: security: Sanitize error messages in production mode in API gateway
@@ -44,3 +43,4 @@ Progress: 7264 / 37897
 - `2023-04-20T09:38:19Z` — **Hannah Lind**: Upgrade TypeScript toolchain in API gateway
 - `2023-04-20T09:39:15Z` — **Grace Osei**: chore: Pin pnpm workspace package versions with better error codes
 - `2023-04-20T09:53:07Z` — **Leo Petrov**: Add PostgreSQL docker compose service across packages
+- `2023-04-20T09:58:46Z` — **Kai Nakamura**: fix: Fix organizationId null on first login for multi-tenant path
