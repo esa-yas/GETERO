@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7279 / 37897
+Progress: 7280 / 37897
 
-- `2023-04-19T13:03:30Z` — **Hannah Lind**: Add tenant context resolver from JWT claims behind feature flag
 - `2023-04-19T13:36:21Z` — **Riley Brooks**: test: Add organization isolation query tests with better error codes
 - `2023-04-19T13:44:03Z` — **Grace Osei**: feat: Add monorepo workspace bootstrap
 - `2023-04-19T14:41:33Z` — **Amira Hassan**: Refactor auth service into modular handlers
@@ -44,3 +43,4 @@ Progress: 7279 / 37897
 - `2023-04-20T17:28:40Z` — **Diego Alvarez**: Sync .env.example with new auth vars with better error codes
 - `2023-04-20T17:56:14Z` — **Riley Brooks**: feat: Add activity tracking event emitter
 - `2023-04-20T18:38:10Z` — **Hannah Lind**: perf: Add composite index on users.email in API gateway
+- `2023-04-20T19:17:37Z` — **Theo Martin**: refactor: Refactor auth service into modular handlers
