@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7281
-- when: 2023-04-20T19:19:07Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 7282
+- when: 2023-04-20T19:42:55Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: security
-- message: security: Sanitize error messages in production mode across packages
-- checksum: 3423b9b1fa06161490bb13415e1966831ccfc4f587361d8b40a97012959b13fb
+- kind: docs
+- message: Add ADR for JWT session strategy across packages
+- checksum: bc4f2ca11fc5afaf28780e7f9abae98d4a486a93d7c37ca3896988fc549d6e09
