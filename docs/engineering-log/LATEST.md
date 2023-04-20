@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7274
-- when: 2023-04-20T16:10:45Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 7275
+- when: 2023-04-20T16:21:17Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: feat
-- message: Add structured logging with request ids for multi-tenant path
-- checksum: ae6d085109ca286f4531eb865b5b2e92dfd36cfa360f7e0989a47d37c2bd0c1d
+- kind: fix
+- message: Fix password hash comparison timing leak path
+- checksum: 84c35b664a561b024fc376d9af1f7c83624803ca4667314f00027319a50dd3e1
