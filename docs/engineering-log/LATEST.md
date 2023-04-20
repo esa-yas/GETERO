@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7254
-- when: 2023-04-20T03:24:15Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 7255
+- when: 2023-04-20T03:37:30Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Clarify local development bootstrap steps in API gateway
-- checksum: 14dd1b356cae394f40ee8a11f770714956ffc7502ddcae41562d056a93f0d3d9
+- kind: feat
+- message: Add PostgreSQL docker compose service
+- checksum: a635558624bd7e43ab8d86533186e45911ed0b9a5842ba02ac4a7ae2c82de169
