@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7258 / 37897
+Progress: 7259 / 37897
 
-- `2023-04-18T18:39:02Z` — **Theo Martin**: Add structured logging with request ids
 - `2023-04-18T18:53:58Z` — **Diego Alvarez**: fix: Fix organizationId null on first login behind feature flag
 - `2023-04-18T18:55:06Z` — **Diego Alvarez**: Refactor tenant middleware shared helper in API gateway
 - `2023-04-18T18:56:20Z` — **Hannah Lind**: Refactor error response envelope format in API gateway
@@ -44,3 +43,4 @@ Progress: 7258 / 37897
 - `2023-04-20T05:20:05Z` — **Hannah Lind**: Add refresh token rotation scaffold with better error codes
 - `2023-04-20T06:20:57Z` — **Jonah Blake**: Pin pnpm workspace package versions with better error codes
 - `2023-04-20T07:18:08Z` — **Jonah Blake**: perf: Cache permission sets in request context
+- `2023-04-20T08:05:03Z` — **Diego Alvarez**: Fix JWT expiry skew between api nodes
