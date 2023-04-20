@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7253 / 37897
+Progress: 7254 / 37897
 
-- `2023-04-18T14:35:01Z` — **Elena Rossi**: feat: Add login page and auth form validation with better error codes
 - `2023-04-18T16:28:50Z` — **Jonah Blake**: Update contributing guidelines for API modules behind feature flag
 - `2023-04-18T16:52:35Z` — **Diego Alvarez**: Fix invite token expiry timezone bug in API gateway
 - `2023-04-18T18:08:49Z` — **Leo Petrov**: feat: Add health check endpoints for API
@@ -44,3 +43,4 @@ Progress: 7253 / 37897
 - `2023-04-20T01:41:17Z` — **Grace Osei**: Pin pnpm workspace package versions across packages
 - `2023-04-20T03:12:58Z` — **Elena Rossi**: Fix password hash comparison timing leak path
 - `2023-04-20T03:16:03Z` — **Hannah Lind**: fix: Fix session refresh race on concurrent tabs
+- `2023-04-20T03:24:15Z` — **Leo Petrov**: docs: Clarify local development bootstrap steps in API gateway

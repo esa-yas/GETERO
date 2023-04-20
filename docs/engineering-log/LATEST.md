@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7253
-- when: 2023-04-20T03:16:03Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 7254
+- when: 2023-04-20T03:24:15Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix session refresh race on concurrent tabs
-- checksum: 94b70a28842562c580edb1417e9ee6061e6667b1b14f159eb9565849a9f179fe
+- kind: docs
+- message: docs: Clarify local development bootstrap steps in API gateway
+- checksum: 14dd1b356cae394f40ee8a11f770714956ffc7502ddcae41562d056a93f0d3d9
