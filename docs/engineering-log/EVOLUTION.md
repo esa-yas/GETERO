@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7311 / 37897
+Progress: 7312 / 37897
 
-- `2023-04-20T14:26:17Z` — **Diego Alvarez**: security: Sanitize error messages in production mode for multi-tenant path
 - `2023-04-20T15:10:15Z` — **Grace Osei**: Enforce helmet security headers on API for multi-tenant path
 - `2023-04-20T16:10:45Z` — **Marcus Webb**: Add structured logging with request ids for multi-tenant path
 - `2023-04-20T16:21:17Z` — **Sofia Park**: Fix password hash comparison timing leak path
@@ -44,3 +43,4 @@ Progress: 7311 / 37897
 - `2023-04-21T18:48:06Z` — **Noah Okonkwo**: chore: Add prettier and editorconfig defaults
 - `2023-04-21T19:38:11Z` — **Jonah Blake**: Add environment config validation with zod for multi-tenant path
 - `2023-04-21T19:51:31Z` — **Jonah Blake**: feat: Add role and permission seed data
+- `2023-04-21T20:04:38Z` — **Sofia Park**: Fix department soft-delete filtering in API gateway
