@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7294
-- when: 2023-04-21T09:45:04Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 7295
+- when: 2023-04-21T09:57:22Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: docs
-- message: Update contributing guidelines for API modules
-- checksum: b59220d3988eb886ee67d62e09ceb6238b97a0ca8bf4cc067c56c0e376bc53ea
+- kind: chore
+- message: Sync .env.example with new auth vars after incident review
+- checksum: 2e5b52f994d2f67c2b5e2b944619e0f9479c64736d53fb63197992454554ac03
