@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7305
-- when: 2023-04-21T16:22:57Z
+- commit_index: 7306
+- when: 2023-04-21T16:42:44Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Extract pagination utility for list endpoints with better error codes
-- checksum: 4910f11b91746f521d4130647e9eedeb59cdfdde7cac5b288cfdb03b2b45337e
+- kind: docs
+- message: Document multi-tenancy isolation rules
+- checksum: a35bccc0247edcdd33324884d47a27f4aa4bc71bee7d85171d7874bcc5c6c973

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7305 / 37897
+Progress: 7306 / 37897
 
-- `2023-04-20T10:47:06Z` — **Grace Osei**: Fix missing index on audit_logs.created_at
 - `2023-04-20T11:55:07Z` — **Grace Osei**: feat: Add structured logging with request ids behind feature flag
 - `2023-04-20T11:58:50Z` — **Grace Osei**: chore: Add prettier and editorconfig defaults across packages
 - `2023-04-20T12:02:09Z` — **Kai Nakamura**: Add team membership association table behind feature flag
@@ -44,3 +43,4 @@ Progress: 7305 / 37897
 - `2023-04-21T15:47:56Z` — **Sofia Park**: Fix unique email constraint across tenants
 - `2023-04-21T15:58:21Z` — **Diego Alvarez**: feat: Add refresh token rotation scaffold
 - `2023-04-21T16:22:57Z` — **Jonah Blake**: refactor: Extract pagination utility for list endpoints with better error codes
+- `2023-04-21T16:42:44Z` — **Jonah Blake**: Document multi-tenancy isolation rules
