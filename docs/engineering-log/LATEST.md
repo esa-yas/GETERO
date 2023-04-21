@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7300
-- when: 2023-04-21T13:31:42Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 7301
+- when: 2023-04-21T13:32:50Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: feat
-- message: Add monorepo workspace bootstrap with better error codes
-- checksum: e6be58b8dc3a22f249eb39140ffab1b5a8f6a19b262d177c01483c892f400a2b
+- kind: refactor
+- message: refactor: Refactor error response envelope format
+- checksum: 7411deaf035a7e42fae4c711d14a05d71b97d81866c3493a04fb61a9235c29f3
