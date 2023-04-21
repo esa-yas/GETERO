@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7303
-- when: 2023-04-21T15:47:56Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 7304
+- when: 2023-04-21T15:58:21Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix unique email constraint across tenants
-- checksum: 78550ccc2fde1c7a4ae0b56f3fc830da38eefbafcadd20a109c35935c29cc8ec
+- kind: feat
+- message: feat: Add refresh token rotation scaffold
+- checksum: 32dae392a5364ac5ae5e1b8940c3523138605be685613da228f8a9dc89fe0728

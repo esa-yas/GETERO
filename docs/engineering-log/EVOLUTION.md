@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7303 / 37897
+Progress: 7304 / 37897
 
-- `2023-04-20T09:53:07Z` — **Leo Petrov**: Add PostgreSQL docker compose service across packages
 - `2023-04-20T09:58:46Z` — **Kai Nakamura**: fix: Fix organizationId null on first login for multi-tenant path
 - `2023-04-20T10:47:06Z` — **Grace Osei**: Fix missing index on audit_logs.created_at
 - `2023-04-20T11:55:07Z` — **Grace Osei**: feat: Add structured logging with request ids behind feature flag
@@ -44,3 +43,4 @@ Progress: 7303 / 37897
 - `2023-04-21T13:32:50Z` — **Riley Brooks**: refactor: Refactor error response envelope format
 - `2023-04-21T14:32:11Z` — **Riley Brooks**: Fix missing index on audit_logs.created_at (#8302)
 - `2023-04-21T15:47:56Z` — **Sofia Park**: Fix unique email constraint across tenants
+- `2023-04-21T15:58:21Z` — **Diego Alvarez**: feat: Add refresh token rotation scaffold
