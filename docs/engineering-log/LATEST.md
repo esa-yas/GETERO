@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7309
-- when: 2023-04-21T18:48:06Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 7310
+- when: 2023-04-21T19:38:11Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Add prettier and editorconfig defaults
-- checksum: b47bdc32122685b9d2d15fa0b71609923091e7a4fab4da0c249384798a02f2dd
+- kind: feat
+- message: Add environment config validation with zod for multi-tenant path
+- checksum: 86b437a9a137a46f93edbb9468ef0612025183b7859e1092d34d553a452ac8a9
