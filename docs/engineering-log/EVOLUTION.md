@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7292 / 37897
+Progress: 7293 / 37897
 
-- `2023-04-20T03:16:03Z` — **Hannah Lind**: fix: Fix session refresh race on concurrent tabs
 - `2023-04-20T03:24:15Z` — **Leo Petrov**: docs: Clarify local development bootstrap steps in API gateway
 - `2023-04-20T03:37:30Z` — **Diego Alvarez**: Add PostgreSQL docker compose service
 - `2023-04-20T05:20:05Z` — **Hannah Lind**: Add refresh token rotation scaffold with better error codes
@@ -44,3 +43,4 @@ Progress: 7292 / 37897
 - `2023-04-21T03:37:51Z` — **Hannah Lind**: Cache permission sets in request context behind feature flag
 - `2023-04-21T05:04:08Z` — **Priya Nair**: feat: Add organization create/list API (#8291)
 - `2023-04-21T07:03:49Z` — **Ava Chen**: feat: Add team membership association table
+- `2023-04-21T08:07:19Z` — **Theo Martin**: docs: Clarify local development bootstrap steps with better error codes
