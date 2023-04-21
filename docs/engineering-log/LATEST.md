@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7286
-- when: 2023-04-21T01:28:32Z
+- commit_index: 7287
+- when: 2023-04-21T02:18:46Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Upgrade TypeScript toolchain behind feature flag
-- checksum: 478783292d04932d994aa2f88d75ca73ec2583a1365d7929b4406ad8bbb9fc42
+- kind: feat
+- message: Add refresh token rotation scaffold for multi-tenant path
+- checksum: 4dadbc84602aa6ba144ef5d23f4e7a32b62748f91419a46ca066123e1dc7184c
