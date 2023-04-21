@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7301 / 37897
+Progress: 7302 / 37897
 
-- `2023-04-20T09:38:19Z` — **Hannah Lind**: Upgrade TypeScript toolchain in API gateway
 - `2023-04-20T09:39:15Z` — **Grace Osei**: chore: Pin pnpm workspace package versions with better error codes
 - `2023-04-20T09:53:07Z` — **Leo Petrov**: Add PostgreSQL docker compose service across packages
 - `2023-04-20T09:58:46Z` — **Kai Nakamura**: fix: Fix organizationId null on first login for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 7301 / 37897
 - `2023-04-21T12:11:40Z` — **Diego Alvarez**: feat: Add monorepo workspace bootstrap in API gateway
 - `2023-04-21T13:31:42Z` — **Diego Alvarez**: Add monorepo workspace bootstrap with better error codes
 - `2023-04-21T13:32:50Z` — **Riley Brooks**: refactor: Refactor error response envelope format
+- `2023-04-21T14:32:11Z` — **Riley Brooks**: Fix missing index on audit_logs.created_at (#8302)
