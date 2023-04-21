@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7304 / 37897
+Progress: 7305 / 37897
 
-- `2023-04-20T09:58:46Z` — **Kai Nakamura**: fix: Fix organizationId null on first login for multi-tenant path
 - `2023-04-20T10:47:06Z` — **Grace Osei**: Fix missing index on audit_logs.created_at
 - `2023-04-20T11:55:07Z` — **Grace Osei**: feat: Add structured logging with request ids behind feature flag
 - `2023-04-20T11:58:50Z` — **Grace Osei**: chore: Add prettier and editorconfig defaults across packages
@@ -44,3 +43,4 @@ Progress: 7304 / 37897
 - `2023-04-21T14:32:11Z` — **Riley Brooks**: Fix missing index on audit_logs.created_at (#8302)
 - `2023-04-21T15:47:56Z` — **Sofia Park**: Fix unique email constraint across tenants
 - `2023-04-21T15:58:21Z` — **Diego Alvarez**: feat: Add refresh token rotation scaffold
+- `2023-04-21T16:22:57Z` — **Jonah Blake**: refactor: Extract pagination utility for list endpoints with better error codes

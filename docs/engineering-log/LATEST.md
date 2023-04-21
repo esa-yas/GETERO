@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7304
-- when: 2023-04-21T15:58:21Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 7305
+- when: 2023-04-21T16:22:57Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add refresh token rotation scaffold
-- checksum: 32dae392a5364ac5ae5e1b8940c3523138605be685613da228f8a9dc89fe0728
+- kind: refactor
+- message: refactor: Extract pagination utility for list endpoints with better error codes
+- checksum: 4910f11b91746f521d4130647e9eedeb59cdfdde7cac5b288cfdb03b2b45337e
