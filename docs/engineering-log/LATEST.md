@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7302
-- when: 2023-04-21T14:32:11Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 7303
+- when: 2023-04-21T15:47:56Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
 - kind: fix
-- message: Fix missing index on audit_logs.created_at (#8302)
-- checksum: bbd9ee3b3a6cbae53434f708cb39b80bfbc3fc876d7d777ae9154c9891f2d596
+- message: Fix unique email constraint across tenants
+- checksum: 78550ccc2fde1c7a4ae0b56f3fc830da38eefbafcadd20a109c35935c29cc8ec
