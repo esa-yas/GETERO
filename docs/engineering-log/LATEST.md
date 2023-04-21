@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7295
-- when: 2023-04-21T09:57:22Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 7296
+- when: 2023-04-21T10:54:59Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: chore
-- message: Sync .env.example with new auth vars after incident review
-- checksum: 2e5b52f994d2f67c2b5e2b944619e0f9479c64736d53fb63197992454554ac03
+- kind: perf
+- message: Add composite index on users.email for multi-tenant path
+- checksum: 62262a5633bc493eff52193c0690008ce3394557017d357f6b09e0285e01e9b8
