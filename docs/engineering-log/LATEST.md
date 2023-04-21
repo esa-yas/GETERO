@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7296
-- when: 2023-04-21T10:54:59Z
+- commit_index: 7297
+- when: 2023-04-21T11:09:33Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: perf
-- message: Add composite index on users.email for multi-tenant path
-- checksum: 62262a5633bc493eff52193c0690008ce3394557017d357f6b09e0285e01e9b8
+- kind: fix
+- message: fix: Fix JWT expiry skew between api nodes in API gateway
+- checksum: 520ae8af4e0796a66c13ac4c1c059226cfbdb67ca379f1d0cb535a14d3939d06

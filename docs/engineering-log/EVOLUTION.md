@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7296 / 37897
+Progress: 7297 / 37897
 
-- `2023-04-20T06:20:57Z` — **Jonah Blake**: Pin pnpm workspace package versions with better error codes
 - `2023-04-20T07:18:08Z` — **Jonah Blake**: perf: Cache permission sets in request context
 - `2023-04-20T08:05:03Z` — **Diego Alvarez**: Fix JWT expiry skew between api nodes
 - `2023-04-20T08:06:45Z` — **Elena Rossi**: refactor: Extract pagination utility for list endpoints
@@ -44,3 +43,4 @@ Progress: 7296 / 37897
 - `2023-04-21T09:45:04Z` — **Priya Nair**: Update contributing guidelines for API modules
 - `2023-04-21T09:57:22Z` — **Grace Osei**: Sync .env.example with new auth vars after incident review
 - `2023-04-21T10:54:59Z` — **Marcus Webb**: Add composite index on users.email for multi-tenant path
+- `2023-04-21T11:09:33Z` — **Marcus Webb**: fix: Fix JWT expiry skew between api nodes in API gateway
