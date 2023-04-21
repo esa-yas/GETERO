@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7298
-- when: 2023-04-21T11:24:02Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 7299
+- when: 2023-04-21T12:11:40Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Add prettier and editorconfig defaults across packages
-- checksum: b0f9f8b47fe21b30c30b0824c19e7afa71c6b127827efa026549c535671886a3
+- kind: feat
+- message: feat: Add monorepo workspace bootstrap in API gateway
+- checksum: 11a92c11330f8c301281ae4c0ccbab5f877b110fb79fdb30be353ebf5a3e15b8
