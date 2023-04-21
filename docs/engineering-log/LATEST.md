@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7287
-- when: 2023-04-21T02:18:46Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 7288
+- when: 2023-04-21T02:39:59Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: feat
-- message: Add refresh token rotation scaffold for multi-tenant path
-- checksum: 4dadbc84602aa6ba144ef5d23f4e7a32b62748f91419a46ca066123e1dc7184c
+- kind: docs
+- message: docs: Add ADR for JWT session strategy
+- checksum: 129efd3cc59d5a961e10a0de758c22513627a4fe28c610871628bed8e331c0a0
