@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7318 / 37897
+Progress: 7319 / 37897
 
-- `2023-04-20T18:38:10Z` — **Hannah Lind**: perf: Add composite index on users.email in API gateway
 - `2023-04-20T19:17:37Z` — **Theo Martin**: refactor: Refactor auth service into modular handlers
 - `2023-04-20T19:19:07Z` — **Riley Brooks**: security: Sanitize error messages in production mode across packages
 - `2023-04-20T19:42:55Z` — **Hannah Lind**: Add ADR for JWT session strategy across packages
@@ -44,3 +43,4 @@ Progress: 7318 / 37897
 - `2023-04-22T02:41:05Z` — **Riley Brooks**: refactor: Extract pagination utility for list endpoints (#8316)
 - `2023-04-22T05:25:16Z` — **Elena Rossi**: Reduce N+1 on team member listing behind feature flag
 - `2023-04-22T07:27:41Z` — **Hannah Lind**: feat: Add organization create/list API for multi-tenant path
+- `2023-04-22T11:18:47Z` — **Ava Chen**: Document architecture decision for monorepo
