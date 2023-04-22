@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7320
-- when: 2023-04-22T12:52:07Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 7321
+- when: 2023-04-22T14:13:03Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix CORS credentials for local web origin
-- checksum: b0a1cd7011a69ff22d03eb23584f0d9416d82195505f689cd326229dfdf124f5
+- kind: feat
+- message: feat: Add environment config validation with zod
+- checksum: 874dc16d8d60eb8fc8659f12cf304615c80f4fe145578c4d2d7d2df6d8ab6eb0
