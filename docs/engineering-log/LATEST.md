@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7326
-- when: 2023-04-22T19:00:05Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 7327
+- when: 2023-04-22T21:04:17Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: security
-- message: Add rate limiting to auth endpoints after incident review
-- checksum: df3aa16b6de38c909ce7b6063c26877bdd91655e2c14d9345e1bace4c6188a7b
+- kind: chore
+- message: chore: Add prettier and editorconfig defaults (#8327)
+- checksum: 27347e03edddbc82ee9a55b44ee3b4bad56495e2737ad01386413f089ef8afdb
