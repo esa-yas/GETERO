@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7324 / 37897
+Progress: 7325 / 37897
 
-- `2023-04-20T21:04:25Z` — **Sofia Park**: refactor: Extract pagination utility for list endpoints with better error codes
 - `2023-04-21T01:28:32Z` — **Leo Petrov**: chore: Upgrade TypeScript toolchain behind feature flag
 - `2023-04-21T02:18:46Z` — **Leo Petrov**: Add refresh token rotation scaffold for multi-tenant path
 - `2023-04-21T02:39:59Z` — **Hannah Lind**: docs: Add ADR for JWT session strategy
@@ -44,3 +43,4 @@ Progress: 7324 / 37897
 - `2023-04-22T14:44:08Z` — **Hannah Lind**: feat: Add tenant context resolver from JWT claims
 - `2023-04-22T16:45:50Z` — **Elena Rossi**: Add OpenAPI swagger plugin registration with better error codes
 - `2023-04-22T16:47:51Z` — **Elena Rossi**: fix: Fix unique email constraint across tenants behind feature flag
+- `2023-04-22T17:48:56Z` — **Priya Nair**: Fix unique email constraint across tenants behind feature flag
