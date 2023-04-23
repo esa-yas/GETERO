@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7331
-- when: 2023-04-23T09:42:25Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 7332
+- when: 2023-04-23T12:13:39Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: refactor
-- message: Extract pagination utility for list endpoints
-- checksum: 27a1fc07711e859b2fe61faea6abce70f6132f857f485bb24b7ef5333dfc98c1
+- kind: chore
+- message: Sync .env.example with new auth vars (#8332)
+- checksum: fbaaf53de18a024a0957a973ebcaef813fd661c344d24c9360fcae1fb3b2ff01
