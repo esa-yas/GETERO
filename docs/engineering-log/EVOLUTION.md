@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7329 / 37897
+Progress: 7330 / 37897
 
-- `2023-04-21T03:37:51Z` — **Hannah Lind**: Cache permission sets in request context behind feature flag
 - `2023-04-21T05:04:08Z` — **Priya Nair**: feat: Add organization create/list API (#8291)
 - `2023-04-21T07:03:49Z` — **Ava Chen**: feat: Add team membership association table
 - `2023-04-21T08:07:19Z` — **Theo Martin**: docs: Clarify local development bootstrap steps with better error codes
@@ -44,3 +43,4 @@ Progress: 7329 / 37897
 - `2023-04-22T21:04:17Z` — **Hannah Lind**: chore: Add prettier and editorconfig defaults (#8327)
 - `2023-04-23T01:18:25Z` — **Noah Okonkwo**: Add unit tests for password hashing helpers behind feature flag
 - `2023-04-23T03:40:20Z` — **Grace Osei**: Add health check endpoints for API
+- `2023-04-23T08:09:17Z` — **Elena Rossi**: Add ADR for JWT session strategy (#8330)
