@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7332
-- when: 2023-04-23T12:13:39Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 7333
+- when: 2023-04-23T12:26:57Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
 - kind: chore
-- message: Sync .env.example with new auth vars (#8332)
-- checksum: fbaaf53de18a024a0957a973ebcaef813fd661c344d24c9360fcae1fb3b2ff01
+- message: chore: Add prettier and editorconfig defaults with better error codes
+- checksum: 2249dc6ca146ebd8a55bf08e59a30170db7d552c9dd22e9905561f6e0e663dcc
