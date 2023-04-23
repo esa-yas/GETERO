@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7330
-- when: 2023-04-23T08:09:17Z
+- commit_index: 7331
+- when: 2023-04-23T09:42:25Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: docs
-- message: Add ADR for JWT session strategy (#8330)
-- checksum: 3d6e68065dba15778d42e1a32e921fae87a777ee858d09618c75fbbc14ac65c0
+- kind: refactor
+- message: Extract pagination utility for list endpoints
+- checksum: 27a1fc07711e859b2fe61faea6abce70f6132f857f485bb24b7ef5333dfc98c1
