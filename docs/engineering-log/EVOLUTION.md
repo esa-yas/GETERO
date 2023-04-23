@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7327 / 37897
+Progress: 7328 / 37897
 
-- `2023-04-21T02:39:59Z` — **Hannah Lind**: docs: Add ADR for JWT session strategy
 - `2023-04-21T03:03:44Z` — **Diego Alvarez**: test: Add auth login happy-path test across packages
 - `2023-04-21T03:37:51Z` — **Hannah Lind**: Cache permission sets in request context behind feature flag
 - `2023-04-21T05:04:08Z` — **Priya Nair**: feat: Add organization create/list API (#8291)
@@ -44,3 +43,4 @@ Progress: 7327 / 37897
 - `2023-04-22T17:48:56Z` — **Priya Nair**: Fix unique email constraint across tenants behind feature flag
 - `2023-04-22T19:00:05Z` — **Sofia Park**: Add rate limiting to auth endpoints after incident review
 - `2023-04-22T21:04:17Z` — **Hannah Lind**: chore: Add prettier and editorconfig defaults (#8327)
+- `2023-04-23T01:18:25Z` — **Noah Okonkwo**: Add unit tests for password hashing helpers behind feature flag

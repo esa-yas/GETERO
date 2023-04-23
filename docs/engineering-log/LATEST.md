@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7327
-- when: 2023-04-22T21:04:17Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 7328
+- when: 2023-04-23T01:18:25Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Add prettier and editorconfig defaults (#8327)
-- checksum: 27347e03edddbc82ee9a55b44ee3b4bad56495e2737ad01386413f089ef8afdb
+- kind: test
+- message: Add unit tests for password hashing helpers behind feature flag
+- checksum: 47f59735ad5862e89e654f0e55afa2a3a1230a2dee474a35e5f8de9c4ddbd4e1
