@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7333 / 37897
+Progress: 7334 / 37897
 
-- `2023-04-21T09:45:04Z` — **Priya Nair**: Update contributing guidelines for API modules
 - `2023-04-21T09:57:22Z` — **Grace Osei**: Sync .env.example with new auth vars after incident review
 - `2023-04-21T10:54:59Z` — **Marcus Webb**: Add composite index on users.email for multi-tenant path
 - `2023-04-21T11:09:33Z` — **Marcus Webb**: fix: Fix JWT expiry skew between api nodes in API gateway
@@ -44,3 +43,4 @@ Progress: 7333 / 37897
 - `2023-04-23T09:42:25Z` — **Elena Rossi**: Extract pagination utility for list endpoints
 - `2023-04-23T12:13:39Z` — **Sofia Park**: Sync .env.example with new auth vars (#8332)
 - `2023-04-23T12:26:57Z` — **Ava Chen**: chore: Add prettier and editorconfig defaults with better error codes
+- `2023-04-23T13:16:02Z` — **Elena Rossi**: docs: Clarify local development bootstrap steps for multi-tenant path
