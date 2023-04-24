@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7351 / 37897
+Progress: 7352 / 37897
 
-- `2023-04-21T20:04:38Z` — **Sofia Park**: Fix department soft-delete filtering in API gateway
 - `2023-04-21T22:12:48Z` — **Kai Nakamura**: fix: Fix password hash comparison timing leak path
 - `2023-04-21T23:04:56Z` — **Priya Nair**: feat: Add user authentication registration endpoint across packages
 - `2023-04-22T01:17:28Z` — **Diego Alvarez**: docs: Add ADR for JWT session strategy
@@ -44,3 +43,4 @@ Progress: 7351 / 37897
 - `2023-04-24T10:25:00Z` — **Marcus Webb**: Add prettier and editorconfig defaults across packages
 - `2023-04-24T11:14:41Z` — **Priya Nair**: feat: Add JWT access token issuance (#8350)
 - `2023-04-24T11:51:06Z` — **Elena Rossi**: Add integration test for health endpoints
+- `2023-04-24T12:50:18Z` — **Priya Nair**: Fix missing index on audit_logs.created_at after incident review
