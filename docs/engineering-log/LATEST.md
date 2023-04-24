@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7345
-- when: 2023-04-24T07:43:05Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 7346
+- when: 2023-04-24T08:38:42Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: test
-- message: Add integration test for health endpoints
-- checksum: 48372de810e0c9441d579da78c7207cea0d88a7640f1b685da0feecf71177c4f
+- kind: docs
+- message: docs: Update contributing guidelines for API modules across packages
+- checksum: 6990a66ef33246a3a042c4f89dcffe83900410f6c947703e76376473cd81befd
