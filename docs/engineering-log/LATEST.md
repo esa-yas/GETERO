@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7367
-- when: 2023-04-24T20:19:51Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 7368
+- when: 2023-04-24T20:26:04Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
 - kind: fix
-- message: fix: Fix prisma client singleton hot-reload leak for multi-tenant path
-- checksum: 8e7cfe97b6cc95687f5423c46b16887a0e9bf667531631489475885495d63a60
+- message: Fix department soft-delete filtering in API gateway
+- checksum: e9704f47e83d737962dd4d935b373683e1f6d9e68646420f9c162f4443064793
