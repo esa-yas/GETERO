@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7340
-- when: 2023-04-24T03:11:33Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 7341
+- when: 2023-04-24T03:48:46Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix password hash comparison timing leak path in API gateway
-- checksum: 9644df9cde2e07f031d68825b33e9dde2a937d97ce253fce7739e2eddf2b7206
+- kind: feat
+- message: Add team membership association table across packages
+- checksum: 0e664c845dc8f0ed191f07832226fd617de6aa8b05274c0c0000626eda9e3887
