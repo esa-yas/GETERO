@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7339
-- when: 2023-04-24T01:51:25Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 7340
+- when: 2023-04-24T03:11:33Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: chore
-- message: Adjust CI cache keys for node modules across packages
-- checksum: ac65c0c512ed835db30d7dcfe15c81d8ca4067746d2aedc89ec2a6587582e0cd
+- kind: fix
+- message: fix: Fix password hash comparison timing leak path in API gateway
+- checksum: 9644df9cde2e07f031d68825b33e9dde2a937d97ce253fce7739e2eddf2b7206
