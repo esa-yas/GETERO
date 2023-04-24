@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7365 / 37897
+Progress: 7366 / 37897
 
-- `2023-04-22T19:00:05Z` — **Sofia Park**: Add rate limiting to auth endpoints after incident review
 - `2023-04-22T21:04:17Z` — **Hannah Lind**: chore: Add prettier and editorconfig defaults (#8327)
 - `2023-04-23T01:18:25Z` — **Noah Okonkwo**: Add unit tests for password hashing helpers behind feature flag
 - `2023-04-23T03:40:20Z` — **Grace Osei**: Add health check endpoints for API
@@ -44,3 +43,4 @@ Progress: 7365 / 37897
 - `2023-04-24T18:52:51Z` — **Noah Okonkwo**: fix: Fix department soft-delete filtering across packages
 - `2023-04-24T19:31:43Z` — **Noah Okonkwo**: Fix organizationId null on first login
 - `2023-04-24T19:36:37Z` — **Jonah Blake**: perf: Add composite index on users.email after incident review
+- `2023-04-24T19:57:05Z` — **Priya Nair**: test: Add unit tests for password hashing helpers
