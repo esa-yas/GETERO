@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7344
-- when: 2023-04-24T07:03:41Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 7345
+- when: 2023-04-24T07:43:05Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix organizationId null on first login for multi-tenant path
-- checksum: 3fe82082dd52f68fdfbc07a7c4ca9529ce6bd2e61931baf77f1a13e272fd8e05
+- kind: test
+- message: Add integration test for health endpoints
+- checksum: 48372de810e0c9441d579da78c7207cea0d88a7640f1b685da0feecf71177c4f
