@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7347 / 37897
+Progress: 7348 / 37897
 
-- `2023-04-21T18:29:23Z` — **Marcus Webb**: refactor: Refactor tenant middleware shared helper behind feature flag
 - `2023-04-21T18:48:06Z` — **Noah Okonkwo**: chore: Add prettier and editorconfig defaults
 - `2023-04-21T19:38:11Z` — **Jonah Blake**: Add environment config validation with zod for multi-tenant path
 - `2023-04-21T19:51:31Z` — **Jonah Blake**: feat: Add role and permission seed data
@@ -44,3 +43,4 @@ Progress: 7347 / 37897
 - `2023-04-24T07:43:05Z` — **Jonah Blake**: Add integration test for health endpoints
 - `2023-04-24T08:38:42Z` — **Marcus Webb**: docs: Update contributing guidelines for API modules across packages
 - `2023-04-24T09:32:48Z` — **Hannah Lind**: Add ADR for JWT session strategy after incident review
+- `2023-04-24T10:05:25Z` — **Hannah Lind**: Add rate limiting to auth endpoints with better error codes
