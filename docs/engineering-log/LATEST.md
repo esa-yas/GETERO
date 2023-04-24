@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7348
-- when: 2023-04-24T10:05:25Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 7349
+- when: 2023-04-24T10:25:00Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: security
-- message: Add rate limiting to auth endpoints with better error codes
-- checksum: 277e3e6f5fdbb0828a129276965216f466c6c180c30361fabbf265727760cca7
+- kind: chore
+- message: Add prettier and editorconfig defaults across packages
+- checksum: dfaf29f870118e44510fa110334d8126c9174579e3c07808c4b14f6dc32923e3
