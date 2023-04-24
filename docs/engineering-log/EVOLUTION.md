@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7356 / 37897
+Progress: 7357 / 37897
 
-- `2023-04-22T05:25:16Z` — **Elena Rossi**: Reduce N+1 on team member listing behind feature flag
 - `2023-04-22T07:27:41Z` — **Hannah Lind**: feat: Add organization create/list API for multi-tenant path
 - `2023-04-22T11:18:47Z` — **Ava Chen**: Document architecture decision for monorepo
 - `2023-04-22T12:52:07Z` — **Priya Nair**: Fix CORS credentials for local web origin
@@ -44,3 +43,4 @@ Progress: 7356 / 37897
 - `2023-04-24T13:56:44Z` — **Amira Hassan**: Add health check endpoints for API
 - `2023-04-24T14:11:40Z` — **Riley Brooks**: Document architecture decision for monorepo in API gateway
 - `2023-04-24T15:33:59Z` — **Grace Osei**: refactor: Refactor tenant middleware shared helper behind feature flag
+- `2023-04-24T15:44:44Z` — **Grace Osei**: docs: Document multi-tenancy isolation rules across packages
