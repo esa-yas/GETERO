@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7369 / 37897
+Progress: 7370 / 37897
 
-- `2023-04-23T08:09:17Z` — **Elena Rossi**: Add ADR for JWT session strategy (#8330)
 - `2023-04-23T09:42:25Z` — **Elena Rossi**: Extract pagination utility for list endpoints
 - `2023-04-23T12:13:39Z` — **Sofia Park**: Sync .env.example with new auth vars (#8332)
 - `2023-04-23T12:26:57Z` — **Ava Chen**: chore: Add prettier and editorconfig defaults with better error codes
@@ -44,3 +43,4 @@ Progress: 7369 / 37897
 - `2023-04-24T20:19:51Z` — **Kai Nakamura**: fix: Fix prisma client singleton hot-reload leak for multi-tenant path
 - `2023-04-24T20:26:04Z` — **Sofia Park**: Fix department soft-delete filtering in API gateway
 - `2023-04-24T20:41:09Z` — **Kai Nakamura**: feat: Add monorepo workspace bootstrap in API gateway
+- `2023-04-24T23:45:04Z` — **Priya Nair**: fix: Fix password hash comparison timing leak path behind feature flag
