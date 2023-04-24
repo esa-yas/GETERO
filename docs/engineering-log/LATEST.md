@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7364
-- when: 2023-04-24T19:31:43Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 7365
+- when: 2023-04-24T19:36:37Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix organizationId null on first login
-- checksum: 800a9a71e8a7babcfed226abfb133d7aca94660e7347a4ca5a9e6dcbe706c140
+- kind: perf
+- message: perf: Add composite index on users.email after incident review
+- checksum: 4d5f742d5b8ca4882f97f91df89970e41ec9edc130011e800e705b1970694e6a
