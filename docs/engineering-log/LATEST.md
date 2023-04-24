@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7361
-- when: 2023-04-24T18:01:31Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 7362
+- when: 2023-04-24T18:08:37Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor tenant middleware shared helper (#8361)
-- checksum: d273bb8c07ab2e5d14a28dfaff4d1add9f249513fb2c5383d97bbbe7f22e1a46
+- kind: feat
+- message: feat: Add role and permission seed data across packages
+- checksum: 574dad135bce9747b0a149eba6a83cfa19bc52d74f4f45610dac4171eecc2aa5
