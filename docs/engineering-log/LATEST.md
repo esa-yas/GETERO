@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7390
-- when: 2023-04-25T18:37:17Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 7391
+- when: 2023-04-25T19:19:39Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
 - kind: security
-- message: security: Enforce helmet security headers on API (#8390)
-- checksum: c49df4199e285be9cd9fc2f87f63619bb59650b9cf407412066f9f6a4cd25934
+- message: security: Sanitize error messages in production mode
+- checksum: 6021b134e65ecc2b7fd88e9d0bd8b223f55ab02f0568c8fae61693ba7fa48a92
