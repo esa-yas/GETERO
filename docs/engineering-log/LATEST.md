@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7386
-- when: 2023-04-25T16:05:35Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 7387
+- when: 2023-04-25T16:14:15Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix password hash comparison timing leak path
-- checksum: 886cb2e75a3da49963dcbab48201fa7c4076ad2f809532bf083db80f50baf0b1
+- kind: chore
+- message: Add prettier and editorconfig defaults
+- checksum: e0e3a8d5244e4790cd9a9f93df0d504f5b9bf97ef320bf2f2537b659b3f68d2c
