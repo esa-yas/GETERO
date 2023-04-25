@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7388 / 37897
+Progress: 7389 / 37897
 
-- `2023-04-24T10:25:00Z` — **Marcus Webb**: Add prettier and editorconfig defaults across packages
 - `2023-04-24T11:14:41Z` — **Priya Nair**: feat: Add JWT access token issuance (#8350)
 - `2023-04-24T11:51:06Z` — **Elena Rossi**: Add integration test for health endpoints
 - `2023-04-24T12:50:18Z` — **Priya Nair**: Fix missing index on audit_logs.created_at after incident review
@@ -44,3 +43,4 @@ Progress: 7388 / 37897
 - `2023-04-25T16:05:35Z` — **Amira Hassan**: Fix password hash comparison timing leak path
 - `2023-04-25T16:14:15Z` — **Jonah Blake**: Add prettier and editorconfig defaults
 - `2023-04-25T16:26:52Z` — **Grace Osei**: Add unit tests for password hashing helpers with better error codes
+- `2023-04-25T17:36:36Z` — **Grace Osei**: Fix CORS credentials for local web origin behind feature flag
