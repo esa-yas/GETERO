@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7370
-- when: 2023-04-24T23:45:04Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 7371
+- when: 2023-04-25T00:09:57Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix password hash comparison timing leak path behind feature flag
-- checksum: 329a9171aac9319c7719854f7619323ce46afce90f71a184cb00e0004b84adfd
+- kind: test
+- message: Add integration test for health endpoints
+- checksum: 876fdcac3a799ecc10261f622efee64329989e76f1f7859d152029bc9f0efb4c
