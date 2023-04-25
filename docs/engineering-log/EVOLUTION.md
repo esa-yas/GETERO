@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7381 / 37897
+Progress: 7382 / 37897
 
-- `2023-04-24T04:18:48Z` — **Riley Brooks**: refactor: Restructure packages shared types layout across packages
 - `2023-04-24T06:17:57Z` — **Hannah Lind**: fix: Fix missing index on audit_logs.created_at
 - `2023-04-24T07:03:41Z` — **Sofia Park**: Fix organizationId null on first login for multi-tenant path
 - `2023-04-24T07:43:05Z` — **Jonah Blake**: Add integration test for health endpoints
@@ -44,3 +43,4 @@ Progress: 7381 / 37897
 - `2023-04-25T11:06:19Z` — **Grace Osei**: Sync .env.example with new auth vars (#8379)
 - `2023-04-25T11:13:28Z` — **Grace Osei**: feat: Add team membership association table
 - `2023-04-25T12:40:51Z` — **Grace Osei**: security: Sanitize error messages in production mode with better error codes
+- `2023-04-25T13:14:42Z` — **Grace Osei**: fix: Fix invite token expiry timezone bug
