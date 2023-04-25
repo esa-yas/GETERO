@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7378
-- when: 2023-04-25T10:39:42Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 7379
+- when: 2023-04-25T11:06:19Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: test
-- message: Add unit tests for password hashing helpers for multi-tenant path
-- checksum: a581772b300b97e66ca51336975bdfca72bc71242714e2326330f902a7ab3cbb
+- kind: chore
+- message: Sync .env.example with new auth vars (#8379)
+- checksum: d76b1555fe4055271df955a4503ea9197792d43efcb9302a2d0eb12a91088d0e
