@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7394
-- when: 2023-04-25T20:46:55Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 7395
+- when: 2023-04-25T20:54:45Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: perf
-- message: Optimize organization membership lookup in API gateway
-- checksum: fa8c4e8674b5e60524fc11bc7c98594532a800eec10a470c7eeb6f519f96dacd
+- kind: fix
+- message: fix: Fix prisma client singleton hot-reload leak
+- checksum: 3597e247b02bc60a95be6a3a4901f54b82a5842c1abbd4ee005183699f41fccf

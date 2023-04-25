@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7394 / 37897
+Progress: 7395 / 37897
 
-- `2023-04-24T14:11:40Z` — **Riley Brooks**: Document architecture decision for monorepo in API gateway
 - `2023-04-24T15:33:59Z` — **Grace Osei**: refactor: Refactor tenant middleware shared helper behind feature flag
 - `2023-04-24T15:44:44Z` — **Grace Osei**: docs: Document multi-tenancy isolation rules across packages
 - `2023-04-24T17:00:24Z` — **Grace Osei**: chore: Pin pnpm workspace package versions after incident review
@@ -44,3 +43,4 @@ Progress: 7394 / 37897
 - `2023-04-25T19:39:09Z` — **Theo Martin**: security: Harden password policy validation with better error codes
 - `2023-04-25T20:34:49Z` — **Elena Rossi**: fix: Fix password hash comparison timing leak path
 - `2023-04-25T20:46:55Z` — **Ava Chen**: Optimize organization membership lookup in API gateway
+- `2023-04-25T20:54:45Z` — **Marcus Webb**: fix: Fix prisma client singleton hot-reload leak
