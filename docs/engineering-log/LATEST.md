@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7392
-- when: 2023-04-25T19:39:09Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 7393
+- when: 2023-04-25T20:34:49Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: security
-- message: security: Harden password policy validation with better error codes
-- checksum: 7c4d0093845e7bbeb032ba590e3892198edb3437a7f3a4e54c6a55f41de753d7
+- kind: fix
+- message: fix: Fix password hash comparison timing leak path
+- checksum: 2f7a503261b52a7748749b22c638046ae0b36480bae1edfb50d6fa3926ca3227
