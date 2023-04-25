@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7391
-- when: 2023-04-25T19:19:39Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 7392
+- when: 2023-04-25T19:39:09Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
 - kind: security
-- message: security: Sanitize error messages in production mode
-- checksum: 6021b134e65ecc2b7fd88e9d0bd8b223f55ab02f0568c8fae61693ba7fa48a92
+- message: security: Harden password policy validation with better error codes
+- checksum: 7c4d0093845e7bbeb032ba590e3892198edb3437a7f3a4e54c6a55f41de753d7

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7391 / 37897
+Progress: 7392 / 37897
 
-- `2023-04-24T12:50:18Z` — **Priya Nair**: Fix missing index on audit_logs.created_at after incident review
 - `2023-04-24T13:40:31Z` — **Hannah Lind**: test: Add integration test for health endpoints with better error codes
 - `2023-04-24T13:56:44Z` — **Amira Hassan**: Add health check endpoints for API
 - `2023-04-24T14:11:40Z` — **Riley Brooks**: Document architecture decision for monorepo in API gateway
@@ -44,3 +43,4 @@ Progress: 7391 / 37897
 - `2023-04-25T17:36:36Z` — **Grace Osei**: Fix CORS credentials for local web origin behind feature flag
 - `2023-04-25T18:37:17Z` — **Sofia Park**: security: Enforce helmet security headers on API (#8390)
 - `2023-04-25T19:19:39Z` — **Ava Chen**: security: Sanitize error messages in production mode
+- `2023-04-25T19:39:09Z` — **Theo Martin**: security: Harden password policy validation with better error codes
