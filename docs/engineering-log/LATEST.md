@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7426
-- when: 2023-04-26T18:28:31Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 7427
+- when: 2023-04-26T18:41:12Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: perf
-- message: Optimize organization membership lookup after incident review
-- checksum: 94f214f0bdb395925034b5fb20b08cccca5bd9f294f55c000c751a96aa014cb8
+- kind: security
+- message: Sanitize error messages in production mode across packages
+- checksum: 55e5b7b3a1221c247a8afc3fe0eda3ce8081f678616f5729e1ad9e93c5c26dd0
