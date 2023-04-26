@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7411 / 37897
+Progress: 7412 / 37897
 
-- `2023-04-25T01:27:41Z` — **Noah Okonkwo**: Fix organizationId null on first login
 - `2023-04-25T05:43:25Z` — **Ava Chen**: docs: Clarify local development bootstrap steps in API gateway
 - `2023-04-25T09:35:58Z` — **Sofia Park**: Fix missing index on audit_logs.created_at
 - `2023-04-25T09:40:58Z` — **Amira Hassan**: Fix invite token expiry timezone bug behind feature flag
@@ -44,3 +43,4 @@ Progress: 7411 / 37897
 - `2023-04-26T10:49:03Z` — **Ava Chen**: fix: Fix unique email constraint across tenants (#8409)
 - `2023-04-26T11:18:43Z` — **Ava Chen**: feat: Add PostgreSQL docker compose service behind feature flag
 - `2023-04-26T12:02:11Z` — **Theo Martin**: chore: Sync .env.example with new auth vars (#8411)
+- `2023-04-26T12:02:20Z` — **Diego Alvarez**: docs: Document architecture decision for monorepo across packages
