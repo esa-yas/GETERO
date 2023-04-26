@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7415
-- when: 2023-04-26T13:27:43Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 7416
+- when: 2023-04-26T13:40:13Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
 - kind: feat
-- message: Add monorepo workspace bootstrap behind feature flag
-- checksum: 3848a232bf5460a3d6ffb5974a99d169b136a414e23088c06d043085087bb53d
+- message: feat: Add monorepo workspace bootstrap across packages
+- checksum: dfd598a4f8d5510adaf0df2cd817d13e0e908c9cd98393ed0863b72b24cc9409
