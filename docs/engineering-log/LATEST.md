@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7417
-- when: 2023-04-26T13:53:35Z
+- commit_index: 7418
+- when: 2023-04-26T14:36:21Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
 - kind: feat
-- message: Add OpenAPI swagger plugin registration
-- checksum: df19ba4e4783b70b0f3d1747057799d831ba0c3ed500942ea384abf4b5fb1220
+- message: Add environment config validation with zod in API gateway
+- checksum: 882732ef6e9bac39d0ba5311afbdb942f308d13201f9fc9a7e2d4cdca5a51a39
