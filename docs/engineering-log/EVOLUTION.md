@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7420 / 37897
+Progress: 7421 / 37897
 
-- `2023-04-25T12:40:51Z` — **Grace Osei**: security: Sanitize error messages in production mode with better error codes
 - `2023-04-25T13:14:42Z` — **Grace Osei**: fix: Fix invite token expiry timezone bug
 - `2023-04-25T13:20:35Z` — **Leo Petrov**: refactor: Refactor error response envelope format with better error codes
 - `2023-04-25T15:27:32Z` — **Leo Petrov**: chore: Adjust CI cache keys for node modules after incident review
@@ -44,3 +43,4 @@ Progress: 7420 / 37897
 - `2023-04-26T14:36:21Z` — **Marcus Webb**: Add environment config validation with zod in API gateway
 - `2023-04-26T14:43:16Z` — **Hannah Lind**: fix: Fix session refresh race on concurrent tabs in API gateway
 - `2023-04-26T15:20:02Z` — **Sofia Park**: Add audit log table and write helper for multi-tenant path
+- `2023-04-26T15:24:34Z` — **Diego Alvarez**: docs: Document multi-tenancy isolation rules
