@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7418
-- when: 2023-04-26T14:36:21Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 7419
+- when: 2023-04-26T14:43:16Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: feat
-- message: Add environment config validation with zod in API gateway
-- checksum: 882732ef6e9bac39d0ba5311afbdb942f308d13201f9fc9a7e2d4cdca5a51a39
+- kind: fix
+- message: fix: Fix session refresh race on concurrent tabs in API gateway
+- checksum: 46aff03bcac1481235774d928d71d821eae6edd22d45349823330cd7562e6794
