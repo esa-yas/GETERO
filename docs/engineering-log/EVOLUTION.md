@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7402 / 37897
+Progress: 7403 / 37897
 
-- `2023-04-24T18:52:51Z` — **Noah Okonkwo**: fix: Fix department soft-delete filtering across packages
 - `2023-04-24T19:31:43Z` — **Noah Okonkwo**: Fix organizationId null on first login
 - `2023-04-24T19:36:37Z` — **Jonah Blake**: perf: Add composite index on users.email after incident review
 - `2023-04-24T19:57:05Z` — **Priya Nair**: test: Add unit tests for password hashing helpers
@@ -44,3 +43,4 @@ Progress: 7402 / 37897
 - `2023-04-26T01:44:00Z` — **Theo Martin**: Fix prisma client singleton hot-reload leak in API gateway
 - `2023-04-26T02:09:01Z` — **Grace Osei**: Fix CORS credentials for local web origin for multi-tenant path
 - `2023-04-26T02:43:04Z` — **Ava Chen**: fix: Fix missing index on audit_logs.created_at in API gateway
+- `2023-04-26T07:46:28Z` — **Diego Alvarez**: fix: Fix organizationId null on first login

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7402
-- when: 2023-04-26T02:43:04Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 7403
+- when: 2023-04-26T07:46:28Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
 - kind: fix
-- message: fix: Fix missing index on audit_logs.created_at in API gateway
-- checksum: cf246c57e9dfc8f65809024dd08189a1a803c26b1e85d73814306659acce4226
+- message: fix: Fix organizationId null on first login
+- checksum: bda87603a6f7d9edb7ef6f34c7a3d3719b715aab4ccb7446e3cc9eb69eedaad8
