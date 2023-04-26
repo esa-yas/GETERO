@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7434
-- when: 2023-04-26T21:32:42Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 7435
+- when: 2023-04-26T23:44:17Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Extract pagination utility for list endpoints
-- checksum: 1b5ebfc40efa56d9f70494137d0e10ac3bb42848f432dfec2356a6819147fb3b
+- kind: fix
+- message: fix: Fix session refresh race on concurrent tabs after incident review
+- checksum: 7f19d08f59ff5da1d826ba54c8075b16d05cc19f7e8a52474261a0da5e531fb2
