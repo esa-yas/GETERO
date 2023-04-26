@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7416 / 37897
+Progress: 7417 / 37897
 
-- `2023-04-25T09:57:32Z` — **Hannah Lind**: Fix unique email constraint across tenants for multi-tenant path
 - `2023-04-25T10:39:42Z` — **Hannah Lind**: Add unit tests for password hashing helpers for multi-tenant path
 - `2023-04-25T11:06:19Z` — **Grace Osei**: Sync .env.example with new auth vars (#8379)
 - `2023-04-25T11:13:28Z` — **Grace Osei**: feat: Add team membership association table
@@ -44,3 +43,4 @@ Progress: 7416 / 37897
 - `2023-04-26T13:22:09Z` — **Priya Nair**: fix: Fix prisma client singleton hot-reload leak
 - `2023-04-26T13:27:43Z` — **Diego Alvarez**: Add monorepo workspace bootstrap behind feature flag
 - `2023-04-26T13:40:13Z` — **Elena Rossi**: feat: Add monorepo workspace bootstrap across packages
+- `2023-04-26T13:53:35Z` — **Marcus Webb**: Add OpenAPI swagger plugin registration
