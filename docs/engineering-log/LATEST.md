@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7423
-- when: 2023-04-26T16:54:06Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 7424
+- when: 2023-04-26T16:56:53Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: feat
-- message: Add user authentication registration endpoint for multi-tenant path
-- checksum: 44e22624f07eced1db18ffce3e26edc039820fe0b0d771e6eaf1cc7c41800d54
+- kind: fix
+- message: Fix missing index on audit_logs.created_at (#8424)
+- checksum: c573acf0de34f4d22d9e5c72be746e27c42d41eea445283e2ac99d70b785b201
