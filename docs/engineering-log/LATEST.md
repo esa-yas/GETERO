@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7410
-- when: 2023-04-26T11:18:43Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 7411
+- when: 2023-04-26T12:02:11Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add PostgreSQL docker compose service behind feature flag
-- checksum: 7ce9033bcc1e899b83c582e157b705d4c59987bfb05668e42945a9c77d8b885e
+- kind: chore
+- message: chore: Sync .env.example with new auth vars (#8411)
+- checksum: 4372ea79399fdf5db9c7f2e6ef08133e2774c0e8030d97e3c8646f33d0deb37f
