@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7425
-- when: 2023-04-26T17:56:09Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 7426
+- when: 2023-04-26T18:28:31Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor error response envelope format in API gateway
-- checksum: 845b1a19b35ce835ca279a0cad2e35e99333c92a99e1bff11748f06945eaef93
+- kind: perf
+- message: Optimize organization membership lookup after incident review
+- checksum: 94f214f0bdb395925034b5fb20b08cccca5bd9f294f55c000c751a96aa014cb8
