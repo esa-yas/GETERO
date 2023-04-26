@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7403
-- when: 2023-04-26T07:46:28Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 7404
+- when: 2023-04-26T08:13:17Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix organizationId null on first login
-- checksum: bda87603a6f7d9edb7ef6f34c7a3d3719b715aab4ccb7446e3cc9eb69eedaad8
+- kind: test
+- message: Add unit tests for password hashing helpers for multi-tenant path
+- checksum: e36139716829c9a8d90a674f90050ef074f93045bfca49fd7f4f8376587b97d6
