@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7404
-- when: 2023-04-26T08:13:17Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 7405
+- when: 2023-04-26T08:36:22Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
 - kind: test
-- message: Add unit tests for password hashing helpers for multi-tenant path
-- checksum: e36139716829c9a8d90a674f90050ef074f93045bfca49fd7f4f8376587b97d6
+- message: test: Add organization isolation query tests in API gateway
+- checksum: e6e3a49c13efc71f1fbb12334a1979bd739a6fbda4df3d5630e4575855ec0377
