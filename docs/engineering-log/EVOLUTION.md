@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7428 / 37897
+Progress: 7429 / 37897
 
-- `2023-04-25T17:36:36Z` — **Grace Osei**: Fix CORS credentials for local web origin behind feature flag
 - `2023-04-25T18:37:17Z` — **Sofia Park**: security: Enforce helmet security headers on API (#8390)
 - `2023-04-25T19:19:39Z` — **Ava Chen**: security: Sanitize error messages in production mode
 - `2023-04-25T19:39:09Z` — **Theo Martin**: security: Harden password policy validation with better error codes
@@ -44,3 +43,4 @@ Progress: 7428 / 37897
 - `2023-04-26T18:28:31Z` — **Jonah Blake**: Optimize organization membership lookup after incident review
 - `2023-04-26T18:41:12Z` — **Kai Nakamura**: Sanitize error messages in production mode across packages
 - `2023-04-26T18:42:28Z` — **Ava Chen**: Add user authentication registration endpoint in API gateway
+- `2023-04-26T18:59:48Z` — **Hannah Lind**: docs: Clarify local development bootstrap steps after incident review
