@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7400 / 37897
+Progress: 7401 / 37897
 
-- `2023-04-24T18:01:31Z` — **Kai Nakamura**: Refactor tenant middleware shared helper (#8361)
 - `2023-04-24T18:08:37Z` — **Priya Nair**: feat: Add role and permission seed data across packages
 - `2023-04-24T18:52:51Z` — **Noah Okonkwo**: fix: Fix department soft-delete filtering across packages
 - `2023-04-24T19:31:43Z` — **Noah Okonkwo**: Fix organizationId null on first login
@@ -44,3 +43,4 @@ Progress: 7400 / 37897
 - `2023-04-26T00:16:47Z` — **Ava Chen**: Fix password hash comparison timing leak path
 - `2023-04-26T00:47:11Z` — **Ava Chen**: test: Add RBAC deny-path coverage behind feature flag
 - `2023-04-26T01:44:00Z` — **Theo Martin**: Fix prisma client singleton hot-reload leak in API gateway
+- `2023-04-26T02:09:01Z` — **Grace Osei**: Fix CORS credentials for local web origin for multi-tenant path
