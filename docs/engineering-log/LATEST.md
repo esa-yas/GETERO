@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7421
-- when: 2023-04-26T15:24:34Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 7422
+- when: 2023-04-26T16:26:51Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Document multi-tenancy isolation rules
-- checksum: a5b112487b1b16772f9edb05b18ca9f3e49412d46f0338b8270cd68b94c02484
+- kind: feat
+- message: feat: Add tenant context resolver from JWT claims with better error codes
+- checksum: fb7ae7bd0e32b7d7463fabac67d603f6047f334ed51cd83167914394a5cc2bea
