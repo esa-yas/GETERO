@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7413 / 37897
+Progress: 7414 / 37897
 
-- `2023-04-25T09:35:58Z` — **Sofia Park**: Fix missing index on audit_logs.created_at
 - `2023-04-25T09:40:58Z` — **Amira Hassan**: Fix invite token expiry timezone bug behind feature flag
 - `2023-04-25T09:50:55Z` — **Jonah Blake**: security: Enforce helmet security headers on API
 - `2023-04-25T09:57:32Z` — **Hannah Lind**: Fix unique email constraint across tenants for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 7413 / 37897
 - `2023-04-26T12:02:11Z` — **Theo Martin**: chore: Sync .env.example with new auth vars (#8411)
 - `2023-04-26T12:02:20Z` — **Diego Alvarez**: docs: Document architecture decision for monorepo across packages
 - `2023-04-26T12:02:25Z` — **Marcus Webb**: feat: Add login page and auth form validation
+- `2023-04-26T13:22:09Z` — **Priya Nair**: fix: Fix prisma client singleton hot-reload leak

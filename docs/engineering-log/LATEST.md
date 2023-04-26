@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7413
-- when: 2023-04-26T12:02:25Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 7414
+- when: 2023-04-26T13:22:09Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add login page and auth form validation
-- checksum: 84971133305884e06be3ea4a10603a564a1aa665f2bdce8be2d661f45b43e613
+- kind: fix
+- message: fix: Fix prisma client singleton hot-reload leak
+- checksum: 5afda256fb0dc8b905608acde1380f8b49e02f5f1e356f345e38f11a17764081
