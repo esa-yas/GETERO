@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7408 / 37897
+Progress: 7409 / 37897
 
-- `2023-04-24T20:41:09Z` — **Kai Nakamura**: feat: Add monorepo workspace bootstrap in API gateway
 - `2023-04-24T23:45:04Z` — **Priya Nair**: fix: Fix password hash comparison timing leak path behind feature flag
 - `2023-04-25T00:09:57Z` — **Noah Okonkwo**: Add integration test for health endpoints
 - `2023-04-25T01:27:41Z` — **Noah Okonkwo**: Fix organizationId null on first login
@@ -44,3 +43,4 @@ Progress: 7408 / 37897
 - `2023-04-26T09:38:55Z` — **Ava Chen**: docs: Document multi-tenancy isolation rules behind feature flag
 - `2023-04-26T10:08:35Z` — **Noah Okonkwo**: fix: Fix department soft-delete filtering (#8407)
 - `2023-04-26T10:31:26Z` — **Ava Chen**: Upgrade TypeScript toolchain
+- `2023-04-26T10:49:03Z` — **Ava Chen**: fix: Fix unique email constraint across tenants (#8409)
