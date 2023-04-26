@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7429
-- when: 2023-04-26T18:59:48Z
+- commit_index: 7430
+- when: 2023-04-26T19:40:53Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Clarify local development bootstrap steps after incident review
-- checksum: e55e7933a85b68e8225c6708770dd54e3ad1c6a7e6aa3b8b6448511e85a59777
+- kind: feat
+- message: feat: Add JWT access token issuance
+- checksum: a827d77b679395dfaca47711328422dc4243fff250c24dc75f8334cbf2cb48a0
