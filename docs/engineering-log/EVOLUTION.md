@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7405 / 37897
+Progress: 7406 / 37897
 
-- `2023-04-24T19:57:05Z` — **Priya Nair**: test: Add unit tests for password hashing helpers
 - `2023-04-24T20:19:51Z` — **Kai Nakamura**: fix: Fix prisma client singleton hot-reload leak for multi-tenant path
 - `2023-04-24T20:26:04Z` — **Sofia Park**: Fix department soft-delete filtering in API gateway
 - `2023-04-24T20:41:09Z` — **Kai Nakamura**: feat: Add monorepo workspace bootstrap in API gateway
@@ -44,3 +43,4 @@ Progress: 7405 / 37897
 - `2023-04-26T07:46:28Z` — **Diego Alvarez**: fix: Fix organizationId null on first login
 - `2023-04-26T08:13:17Z` — **Elena Rossi**: Add unit tests for password hashing helpers for multi-tenant path
 - `2023-04-26T08:36:22Z` — **Jonah Blake**: test: Add organization isolation query tests in API gateway
+- `2023-04-26T09:38:55Z` — **Ava Chen**: docs: Document multi-tenancy isolation rules behind feature flag

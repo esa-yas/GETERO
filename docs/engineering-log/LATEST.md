@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7405
-- when: 2023-04-26T08:36:22Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 7406
+- when: 2023-04-26T09:38:55Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add organization isolation query tests in API gateway
-- checksum: e6e3a49c13efc71f1fbb12334a1979bd739a6fbda4df3d5630e4575855ec0377
+- kind: docs
+- message: docs: Document multi-tenancy isolation rules behind feature flag
+- checksum: 82f83e657f0a8f32d898b58cbe8fe9d35920aa99925667f28d58031097239a17
