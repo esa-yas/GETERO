@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7401
-- when: 2023-04-26T02:09:01Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 7402
+- when: 2023-04-26T02:43:04Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
 - kind: fix
-- message: Fix CORS credentials for local web origin for multi-tenant path
-- checksum: 944f307f1199d69e1589817602e832f130d9e9f17d6a004b55caeebc74f8e9b4
+- message: fix: Fix missing index on audit_logs.created_at in API gateway
+- checksum: cf246c57e9dfc8f65809024dd08189a1a803c26b1e85d73814306659acce4226
