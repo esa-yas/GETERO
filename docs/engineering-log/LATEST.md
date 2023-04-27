@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7468
-- when: 2023-04-27T19:38:18Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 7469
+- when: 2023-04-27T20:55:21Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
 - kind: feat
-- message: Add role and permission seed data
-- checksum: 9534961d3b8942181d96ff8595ba05a49b2c1524c91a7f87a739612ae579961b
+- message: feat: Add OpenAPI swagger plugin registration after incident review
+- checksum: 96541cb445f7e2aab50798461199eed60e16edccf8bed5907e8c22b7e4ee67d0
