@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7469
-- when: 2023-04-27T20:55:21Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 7470
+- when: 2023-04-27T23:46:10Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add OpenAPI swagger plugin registration after incident review
-- checksum: 96541cb445f7e2aab50798461199eed60e16edccf8bed5907e8c22b7e4ee67d0
+- kind: refactor
+- message: refactor: Refactor tenant middleware shared helper (#8470)
+- checksum: f5d6b48bda2ceb52de60260507013894ec9cf66969f848ff054615c1f9366c17
