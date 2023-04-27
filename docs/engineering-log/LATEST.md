@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7452
-- when: 2023-04-27T14:16:39Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 7453
+- when: 2023-04-27T14:29:46Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: security
-- message: security: Sanitize error messages in production mode (#8452)
-- checksum: fd624603aa3d2b1b6e18bb9a1487c05042118bbc7d14cf671ee5ff2191a68eee
+- kind: fix
+- message: fix: Fix missing index on audit_logs.created_at across packages
+- checksum: 97a55ac055963e89183b02814e113878ec22575c6487ccba057f838175c3ec6e
