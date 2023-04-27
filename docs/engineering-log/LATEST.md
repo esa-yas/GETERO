@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7438
-- when: 2023-04-27T03:59:31Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 7439
+- when: 2023-04-27T06:01:10Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Add prettier and editorconfig defaults after incident review
-- checksum: 417b2a54068ad29317baf6007da1ca1bfe44abd198dc59f95be4e4b113ff16d3
+- kind: feat
+- message: feat: Add monorepo workspace bootstrap behind feature flag
+- checksum: d6e54d61d347c4f7a28a2aabfd708b21f0eb251b14966c117a4eaf6f6dffea53
