@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7445 / 37897
+Progress: 7446 / 37897
 
-- `2023-04-26T09:38:55Z` — **Ava Chen**: docs: Document multi-tenancy isolation rules behind feature flag
 - `2023-04-26T10:08:35Z` — **Noah Okonkwo**: fix: Fix department soft-delete filtering (#8407)
 - `2023-04-26T10:31:26Z` — **Ava Chen**: Upgrade TypeScript toolchain
 - `2023-04-26T10:49:03Z` — **Ava Chen**: fix: Fix unique email constraint across tenants (#8409)
@@ -44,3 +43,4 @@ Progress: 7445 / 37897
 - `2023-04-27T09:46:00Z` — **Jonah Blake**: fix: Fix prisma client singleton hot-reload leak (#8443)
 - `2023-04-27T11:28:27Z` — **Jonah Blake**: security: Rotate default JWT secrets in examples only
 - `2023-04-27T11:31:58Z` — **Marcus Webb**: Upgrade TypeScript toolchain
+- `2023-04-27T11:55:38Z` — **Jonah Blake**: Fix session refresh race on concurrent tabs (#8446)
