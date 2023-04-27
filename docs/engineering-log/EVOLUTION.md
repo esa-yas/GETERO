@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7446 / 37897
+Progress: 7447 / 37897
 
-- `2023-04-26T10:08:35Z` — **Noah Okonkwo**: fix: Fix department soft-delete filtering (#8407)
 - `2023-04-26T10:31:26Z` — **Ava Chen**: Upgrade TypeScript toolchain
 - `2023-04-26T10:49:03Z` — **Ava Chen**: fix: Fix unique email constraint across tenants (#8409)
 - `2023-04-26T11:18:43Z` — **Ava Chen**: feat: Add PostgreSQL docker compose service behind feature flag
@@ -44,3 +43,4 @@ Progress: 7446 / 37897
 - `2023-04-27T11:28:27Z` — **Jonah Blake**: security: Rotate default JWT secrets in examples only
 - `2023-04-27T11:31:58Z` — **Marcus Webb**: Upgrade TypeScript toolchain
 - `2023-04-27T11:55:38Z` — **Jonah Blake**: Fix session refresh race on concurrent tabs (#8446)
+- `2023-04-27T11:56:33Z` — **Jonah Blake**: Add role and permission seed data (#8447)

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7446
-- when: 2023-04-27T11:55:38Z
+- commit_index: 7447
+- when: 2023-04-27T11:56:33Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix session refresh race on concurrent tabs (#8446)
-- checksum: 319b374f54a24a668e24351613cf958cc1312aed92ebc1e678e5ca166d8e42c8
+- kind: feat
+- message: Add role and permission seed data (#8447)
+- checksum: 052edbc7d4ab5441d5675118373dbf7909bb5e61be91ed22afa9bbe8e99f7b37
