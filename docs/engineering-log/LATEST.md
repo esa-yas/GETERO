@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7436
-- when: 2023-04-27T00:37:57Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 7437
+- when: 2023-04-27T03:41:50Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add auth login happy-path test
-- checksum: 5e67300fd38fb9edf1eb361baa0c754de73a76e601bfa30827abbe39709bfdd2
+- kind: security
+- message: Add rate limiting to auth endpoints across packages
+- checksum: 111144fde06fbbfd48e9dc3bf54b3dba3bb02534b773a50785707dab49b424f9
