@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7451 / 37897
+Progress: 7452 / 37897
 
-- `2023-04-26T12:02:20Z` — **Diego Alvarez**: docs: Document architecture decision for monorepo across packages
 - `2023-04-26T12:02:25Z` — **Marcus Webb**: feat: Add login page and auth form validation
 - `2023-04-26T13:22:09Z` — **Priya Nair**: fix: Fix prisma client singleton hot-reload leak
 - `2023-04-26T13:27:43Z` — **Diego Alvarez**: Add monorepo workspace bootstrap behind feature flag
@@ -44,3 +43,4 @@ Progress: 7451 / 37897
 - `2023-04-27T12:04:59Z` — **Kai Nakamura**: perf: Cache permission sets in request context with better error codes
 - `2023-04-27T13:16:16Z` — **Riley Brooks**: test: Add integration test for health endpoints across packages
 - `2023-04-27T13:22:37Z` — **Priya Nair**: Sanitize error messages in production mode
+- `2023-04-27T14:16:39Z` — **Elena Rossi**: security: Sanitize error messages in production mode (#8452)
