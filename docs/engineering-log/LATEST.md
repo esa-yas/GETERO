@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7455
-- when: 2023-04-27T15:53:35Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 7456
+- when: 2023-04-27T16:06:40Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add refresh token rotation scaffold for multi-tenant path
-- checksum: 321c5fb2f000cf57c391bc7c86c9f70cf583a58c57f90edf7b399cb17393e360
+- kind: fix
+- message: fix: Fix prisma client singleton hot-reload leak
+- checksum: 922a1443b59effa32e462263cc157ba80cf2094391bb7de69a1f7973ea12e855
