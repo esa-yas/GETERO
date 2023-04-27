@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7450
-- when: 2023-04-27T13:16:16Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 7451
+- when: 2023-04-27T13:22:37Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add integration test for health endpoints across packages
-- checksum: 83f48f98580433e5232660ffde2288aaa75886d724d48b7667a6774bf4fd861b
+- kind: security
+- message: Sanitize error messages in production mode
+- checksum: 350971d0956bb945a20fd8edf2af6a4d9dec20fcd2a7c6a2863603eaba8876f9
