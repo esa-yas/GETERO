@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7448
-- when: 2023-04-27T12:01:49Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 7449
+- when: 2023-04-27T12:04:59Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: docs
-- message: Add ADR for JWT session strategy in API gateway
-- checksum: 2310f6e946c66514cc909666eded81ee517f39e4a82407db5fc60b5b0d335638
+- kind: perf
+- message: perf: Cache permission sets in request context with better error codes
+- checksum: 840a77256f9813726b0d00c611bf711f95e5acfe776edb3a995648fd5df9de21

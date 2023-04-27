@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7448 / 37897
+Progress: 7449 / 37897
 
-- `2023-04-26T10:49:03Z` — **Ava Chen**: fix: Fix unique email constraint across tenants (#8409)
 - `2023-04-26T11:18:43Z` — **Ava Chen**: feat: Add PostgreSQL docker compose service behind feature flag
 - `2023-04-26T12:02:11Z` — **Theo Martin**: chore: Sync .env.example with new auth vars (#8411)
 - `2023-04-26T12:02:20Z` — **Diego Alvarez**: docs: Document architecture decision for monorepo across packages
@@ -44,3 +43,4 @@ Progress: 7448 / 37897
 - `2023-04-27T11:55:38Z` — **Jonah Blake**: Fix session refresh race on concurrent tabs (#8446)
 - `2023-04-27T11:56:33Z` — **Jonah Blake**: Add role and permission seed data (#8447)
 - `2023-04-27T12:01:49Z` — **Hannah Lind**: Add ADR for JWT session strategy in API gateway
+- `2023-04-27T12:04:59Z` — **Kai Nakamura**: perf: Cache permission sets in request context with better error codes
