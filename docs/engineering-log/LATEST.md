@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7466
-- when: 2023-04-27T19:26:15Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 7467
+- when: 2023-04-27T19:29:59Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add activity tracking event emitter
-- checksum: d086002e50b97e4788a42e5c8993780e6e90da4541450379bfc64f95c58e62bb
+- kind: refactor
+- message: refactor: Restructure packages shared types layout after incident review
+- checksum: 7b73e8daf9dcdb1a1143eaf0110da54fe468b9524f963c8b86348dddb4a96ee2
