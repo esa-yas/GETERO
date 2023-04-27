@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7463
-- when: 2023-04-27T17:31:42Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 7464
+- when: 2023-04-27T19:02:21Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Simplify organization repository queries across packages
-- checksum: d00b2cc21d579df9a372a81330c7ace284bc026a3261dde2189531caead89080
+- kind: fix
+- message: Fix prisma client singleton hot-reload leak for multi-tenant path
+- checksum: 86b1a347f35f28cb87078925e13a66aca1c60c26e5716f0c2bbcca136d078ffe
