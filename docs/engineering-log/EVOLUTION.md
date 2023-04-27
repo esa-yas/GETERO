@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7456 / 37897
+Progress: 7457 / 37897
 
-- `2023-04-26T13:53:35Z` — **Marcus Webb**: Add OpenAPI swagger plugin registration
 - `2023-04-26T14:36:21Z` — **Marcus Webb**: Add environment config validation with zod in API gateway
 - `2023-04-26T14:43:16Z` — **Hannah Lind**: fix: Fix session refresh race on concurrent tabs in API gateway
 - `2023-04-26T15:20:02Z` — **Sofia Park**: Add audit log table and write helper for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 7456 / 37897
 - `2023-04-27T15:04:03Z` — **Theo Martin**: Add initial Prisma schema for organizations for multi-tenant path
 - `2023-04-27T15:53:35Z` — **Theo Martin**: feat: Add refresh token rotation scaffold for multi-tenant path
 - `2023-04-27T16:06:40Z` — **Riley Brooks**: fix: Fix prisma client singleton hot-reload leak
+- `2023-04-27T16:20:31Z` — **Priya Nair**: Refactor auth service into modular handlers for multi-tenant path

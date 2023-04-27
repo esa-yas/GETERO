@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7456
-- when: 2023-04-27T16:06:40Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 7457
+- when: 2023-04-27T16:20:31Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix prisma client singleton hot-reload leak
-- checksum: 922a1443b59effa32e462263cc157ba80cf2094391bb7de69a1f7973ea12e855
+- kind: refactor
+- message: Refactor auth service into modular handlers for multi-tenant path
+- checksum: 023570c56b54e0c370fbaaef50edd52a14790f6ba2d0d4c97ac4c97c74ca61b9
