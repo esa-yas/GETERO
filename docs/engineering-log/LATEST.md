@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7454
-- when: 2023-04-27T15:04:03Z
+- commit_index: 7455
+- when: 2023-04-27T15:53:35Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 0
 - kind: feat
-- message: Add initial Prisma schema for organizations for multi-tenant path
-- checksum: 7753dc047ae64b07c4ccf0db14c3468ac097c89f2a36a6e4626f7ac2864c3689
+- message: feat: Add refresh token rotation scaffold for multi-tenant path
+- checksum: 321c5fb2f000cf57c391bc7c86c9f70cf583a58c57f90edf7b399cb17393e360
