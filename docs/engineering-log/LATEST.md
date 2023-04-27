@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7441
-- when: 2023-04-27T06:23:49Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 7442
+- when: 2023-04-27T08:15:24Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add login page and auth form validation after incident review
-- checksum: c019cd2b86a23882cf96cbd65502486faa49c86600b0fd88deb5873729e0f9ad
+- kind: chore
+- message: Adjust CI cache keys for node modules across packages
+- checksum: 3e95d05abc2f5fc31b1e7922d18df51c4c4c911d4bd8ece654c97d123df459d7
