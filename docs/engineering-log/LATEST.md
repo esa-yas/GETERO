@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7464
-- when: 2023-04-27T19:02:21Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 7465
+- when: 2023-04-27T19:15:23Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix prisma client singleton hot-reload leak for multi-tenant path
-- checksum: 86b1a347f35f28cb87078925e13a66aca1c60c26e5716f0c2bbcca136d078ffe
+- kind: chore
+- message: chore: Sync .env.example with new auth vars with better error codes
+- checksum: 5d806c3c57fa31abf0aa875f11461a04fd53d26a213556f13ee5e52a676461da
