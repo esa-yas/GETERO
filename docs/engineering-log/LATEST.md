@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7457
-- when: 2023-04-27T16:20:31Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 7458
+- when: 2023-04-27T16:34:00Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor auth service into modular handlers for multi-tenant path
-- checksum: 023570c56b54e0c370fbaaef50edd52a14790f6ba2d0d4c97ac4c97c74ca61b9
+- kind: fix
+- message: Fix invite token expiry timezone bug
+- checksum: 3a51f1e1b2d29b5631f5e1ae5313f4ca01837713f0277eee5b9e489be911229a
