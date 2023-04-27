@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7444 / 37897
+Progress: 7445 / 37897
 
-- `2023-04-26T08:36:22Z` — **Jonah Blake**: test: Add organization isolation query tests in API gateway
 - `2023-04-26T09:38:55Z` — **Ava Chen**: docs: Document multi-tenancy isolation rules behind feature flag
 - `2023-04-26T10:08:35Z` — **Noah Okonkwo**: fix: Fix department soft-delete filtering (#8407)
 - `2023-04-26T10:31:26Z` — **Ava Chen**: Upgrade TypeScript toolchain
@@ -44,3 +43,4 @@ Progress: 7444 / 37897
 - `2023-04-27T08:15:24Z` — **Theo Martin**: Adjust CI cache keys for node modules across packages
 - `2023-04-27T09:46:00Z` — **Jonah Blake**: fix: Fix prisma client singleton hot-reload leak (#8443)
 - `2023-04-27T11:28:27Z` — **Jonah Blake**: security: Rotate default JWT secrets in examples only
+- `2023-04-27T11:31:58Z` — **Marcus Webb**: Upgrade TypeScript toolchain
