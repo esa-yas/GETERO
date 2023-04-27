@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7461
-- when: 2023-04-27T17:13:17Z
+- commit_index: 7462
+- when: 2023-04-27T17:26:36Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: docs
-- message: Update contributing guidelines for API modules across packages
-- checksum: 8a2dad424db78c00deb2a6adef493b91efd4f256ceb6eae33c4ef14e1a8e52fe
+- kind: test
+- message: test: Add integration test for health endpoints behind feature flag
+- checksum: 8be65d0dbf7094659e323b3aec64b48f40de22684a57b020a920f52f620434ce
