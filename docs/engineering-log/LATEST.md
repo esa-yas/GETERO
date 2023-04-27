@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7437
-- when: 2023-04-27T03:41:50Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 7438
+- when: 2023-04-27T03:59:31Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: security
-- message: Add rate limiting to auth endpoints across packages
-- checksum: 111144fde06fbbfd48e9dc3bf54b3dba3bb02534b773a50785707dab49b424f9
+- kind: chore
+- message: chore: Add prettier and editorconfig defaults after incident review
+- checksum: 417b2a54068ad29317baf6007da1ca1bfe44abd198dc59f95be4e4b113ff16d3
