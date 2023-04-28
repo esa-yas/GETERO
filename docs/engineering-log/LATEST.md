@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7482
-- when: 2023-04-28T12:06:04Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 7483
+- when: 2023-04-28T13:28:55Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add tenant context resolver from JWT claims behind feature flag
-- checksum: fcca69ca9ea0e9a0268bea91178059c651429da68db2a3366984159c41dcaacc
+- message: feat: Add team membership association table across packages
+- checksum: a232d01afc79609bc11772879a0ab3553dbebcb99a6307871ff4408ff04aa75a
