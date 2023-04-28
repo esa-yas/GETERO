@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7473
-- when: 2023-04-28T05:20:57Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 7474
+- when: 2023-04-28T07:48:58Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: feat
-- message: Add role and permission seed data
-- checksum: ae2e6ab7282c04fca93ed1284aadf6dae11caa9a365f6476dc664516f609af37
+- kind: fix
+- message: Fix password hash comparison timing leak path
+- checksum: f2f140cf3313c87551eccce28c60c24f127752cb9061339056c132fb972080e3
