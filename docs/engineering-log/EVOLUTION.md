@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7483 / 37897
+Progress: 7484 / 37897
 
-- `2023-04-27T11:28:27Z` — **Jonah Blake**: security: Rotate default JWT secrets in examples only
 - `2023-04-27T11:31:58Z` — **Marcus Webb**: Upgrade TypeScript toolchain
 - `2023-04-27T11:55:38Z` — **Jonah Blake**: Fix session refresh race on concurrent tabs (#8446)
 - `2023-04-27T11:56:33Z` — **Jonah Blake**: Add role and permission seed data (#8447)
@@ -44,3 +43,4 @@ Progress: 7483 / 37897
 - `2023-04-28T10:54:21Z` — **Noah Okonkwo**: Update contributing guidelines for API modules
 - `2023-04-28T12:06:04Z` — **Noah Okonkwo**: feat: Add tenant context resolver from JWT claims behind feature flag
 - `2023-04-28T13:28:55Z` — **Jonah Blake**: feat: Add team membership association table across packages
+- `2023-04-28T13:46:01Z` — **Riley Brooks**: Document architecture decision for monorepo

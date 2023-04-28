@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7483
-- when: 2023-04-28T13:28:55Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 7484
+- when: 2023-04-28T13:46:01Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add team membership association table across packages
-- checksum: a232d01afc79609bc11772879a0ab3553dbebcb99a6307871ff4408ff04aa75a
+- kind: docs
+- message: Document architecture decision for monorepo
+- checksum: 1980daad462178cd76d3b417965982130d3079e8af934c01481b227aa8f0366a
