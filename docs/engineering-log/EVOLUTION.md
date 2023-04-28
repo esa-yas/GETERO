@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7484 / 37897
+Progress: 7485 / 37897
 
-- `2023-04-27T11:31:58Z` — **Marcus Webb**: Upgrade TypeScript toolchain
 - `2023-04-27T11:55:38Z` — **Jonah Blake**: Fix session refresh race on concurrent tabs (#8446)
 - `2023-04-27T11:56:33Z` — **Jonah Blake**: Add role and permission seed data (#8447)
 - `2023-04-27T12:01:49Z` — **Hannah Lind**: Add ADR for JWT session strategy in API gateway
@@ -44,3 +43,4 @@ Progress: 7484 / 37897
 - `2023-04-28T12:06:04Z` — **Noah Okonkwo**: feat: Add tenant context resolver from JWT claims behind feature flag
 - `2023-04-28T13:28:55Z` — **Jonah Blake**: feat: Add team membership association table across packages
 - `2023-04-28T13:46:01Z` — **Riley Brooks**: Document architecture decision for monorepo
+- `2023-04-28T15:40:19Z` — **Riley Brooks**: Add RBAC middleware for protected routes in API gateway

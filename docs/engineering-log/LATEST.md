@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7484
-- when: 2023-04-28T13:46:01Z
+- commit_index: 7485
+- when: 2023-04-28T15:40:19Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: docs
-- message: Document architecture decision for monorepo
-- checksum: 1980daad462178cd76d3b417965982130d3079e8af934c01481b227aa8f0366a
+- kind: feat
+- message: Add RBAC middleware for protected routes in API gateway
+- checksum: 7fc5624879102af6eb214436d88471bf9a6819729898e355f23cb638404c77be
