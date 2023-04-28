@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7471
-- when: 2023-04-28T01:19:48Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 7472
+- when: 2023-04-28T04:04:14Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix password hash comparison timing leak path
-- checksum: c5d665262c76f7eaeb7e891dd4d8215cf0309846b76945e9f98aef99640a0519
+- kind: feat
+- message: Add structured logging with request ids (#8472)
+- checksum: 7b889d1bd36863ce4fa8e8f95aa0e5155fea0d24f9d77384f556cf66bde55c0a
