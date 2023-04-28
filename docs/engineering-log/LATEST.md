@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7493
-- when: 2023-04-28T18:36:17Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 7494
+- when: 2023-04-28T18:54:15Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add organization isolation query tests after incident review
-- checksum: 70098168df06b3445c92eb66693bded7acf28ecf2c39a87429aff3d960169a04
+- kind: fix
+- message: fix: Fix password hash comparison timing leak path
+- checksum: b295b1bd8ae61c9738c7cbf25b097d5ef166a9ad59ff1b5440bd326d8442d2fa
