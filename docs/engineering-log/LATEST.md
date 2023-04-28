@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7476
-- when: 2023-04-28T08:23:58Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 7477
+- when: 2023-04-28T08:54:09Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add unit tests for password hashing helpers
-- checksum: 28df226b22fb09dee4f83d97232f3ef6f4700a3c386c2269f5b97e60544565a2
+- kind: perf
+- message: perf: Reduce N+1 on team member listing behind feature flag
+- checksum: 0abb27c5ff0b383bc7c90cfda221c9252d3dc47e2eff02e8d31ac0146e7c68fb
