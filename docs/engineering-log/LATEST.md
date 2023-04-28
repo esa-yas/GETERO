@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7477
-- when: 2023-04-28T08:54:09Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 7478
+- when: 2023-04-28T09:04:43Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
 - kind: perf
-- message: perf: Reduce N+1 on team member listing behind feature flag
-- checksum: 0abb27c5ff0b383bc7c90cfda221c9252d3dc47e2eff02e8d31ac0146e7c68fb
+- message: Optimize organization membership lookup
+- checksum: 2e8964b73abffa7260b5f5b87e6e0b2e5df74fb095d3b366146854bcd439ab28
