@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7492 / 37897
+Progress: 7493 / 37897
 
-- `2023-04-27T14:29:46Z` — **Leo Petrov**: fix: Fix missing index on audit_logs.created_at across packages
 - `2023-04-27T15:04:03Z` — **Theo Martin**: Add initial Prisma schema for organizations for multi-tenant path
 - `2023-04-27T15:53:35Z` — **Theo Martin**: feat: Add refresh token rotation scaffold for multi-tenant path
 - `2023-04-27T16:06:40Z` — **Riley Brooks**: fix: Fix prisma client singleton hot-reload leak
@@ -44,3 +43,4 @@ Progress: 7492 / 37897
 - `2023-04-28T18:05:03Z` — **Sofia Park**: Fix invite token expiry timezone bug
 - `2023-04-28T18:08:57Z` — **Hannah Lind**: Fix password hash comparison timing leak path
 - `2023-04-28T18:20:09Z` — **Priya Nair**: Fix unique email constraint across tenants after incident review
+- `2023-04-28T18:36:17Z` — **Riley Brooks**: test: Add organization isolation query tests after incident review

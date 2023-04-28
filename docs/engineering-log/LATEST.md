@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7492
-- when: 2023-04-28T18:20:09Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 7493
+- when: 2023-04-28T18:36:17Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix unique email constraint across tenants after incident review
-- checksum: 6f8321468350beafaf83f3528192be504f52483c3ff216fd7deed14adc355a53
+- kind: test
+- message: test: Add organization isolation query tests after incident review
+- checksum: 70098168df06b3445c92eb66693bded7acf28ecf2c39a87429aff3d960169a04
