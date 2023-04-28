@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7486 / 37897
+Progress: 7487 / 37897
 
-- `2023-04-27T11:56:33Z` — **Jonah Blake**: Add role and permission seed data (#8447)
 - `2023-04-27T12:01:49Z` — **Hannah Lind**: Add ADR for JWT session strategy in API gateway
 - `2023-04-27T12:04:59Z` — **Kai Nakamura**: perf: Cache permission sets in request context with better error codes
 - `2023-04-27T13:16:16Z` — **Riley Brooks**: test: Add integration test for health endpoints across packages
@@ -44,3 +43,4 @@ Progress: 7486 / 37897
 - `2023-04-28T13:46:01Z` — **Riley Brooks**: Document architecture decision for monorepo
 - `2023-04-28T15:40:19Z` — **Riley Brooks**: Add RBAC middleware for protected routes in API gateway
 - `2023-04-28T16:17:02Z` — **Diego Alvarez**: refactor: Refactor error response envelope format with better error codes
+- `2023-04-28T17:14:41Z` — **Theo Martin**: docs: Clarify local development bootstrap steps across packages
