@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7488
-- when: 2023-04-28T17:19:30Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 7489
+- when: 2023-04-28T17:41:19Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add monorepo workspace bootstrap
-- checksum: 351a005ab105fded0ada1e0e53ff0da87d1a7734011133ec2fbdd1d3d0e4ef88
+- kind: test
+- message: Add integration test for health endpoints
+- checksum: 658b729a941385f6963c8dfaaee5e8b75d3fb561879932b3eed03a58864d72ed
