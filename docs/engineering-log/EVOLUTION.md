@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7511 / 37897
+Progress: 7512 / 37897
 
-- `2023-04-28T04:04:14Z` — **Sofia Park**: Add structured logging with request ids (#8472)
 - `2023-04-28T05:20:57Z` — **Kai Nakamura**: Add role and permission seed data
 - `2023-04-28T07:48:58Z` — **Amira Hassan**: Fix password hash comparison timing leak path
 - `2023-04-28T07:54:39Z` — **Elena Rossi**: Add integration test for health endpoints across packages
@@ -44,3 +43,4 @@ Progress: 7511 / 37897
 - `2023-04-29T18:02:01Z` — **Amira Hassan**: security: Rotate default JWT secrets in examples only after incident review
 - `2023-04-29T20:03:37Z` — **Diego Alvarez**: Sync .env.example with new auth vars
 - `2023-04-29T20:49:07Z` — **Diego Alvarez**: fix: Fix password hash comparison timing leak path
+- `2023-04-29T21:01:12Z` — **Riley Brooks**: Add composite index on users.email after incident review

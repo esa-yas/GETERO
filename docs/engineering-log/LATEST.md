@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7511
-- when: 2023-04-29T20:49:07Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 7512
+- when: 2023-04-29T21:01:12Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix password hash comparison timing leak path
-- checksum: 2faba74a4f95665c32c6af732756ce5707097cda021c61f1d49293973f15d99c
+- kind: perf
+- message: Add composite index on users.email after incident review
+- checksum: 9ef64efc93a029c8ee2bfd988d9a5536b8f0b03c093f2f9635c61f01cb99601a
