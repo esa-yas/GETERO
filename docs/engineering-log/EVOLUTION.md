@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7504 / 37897
+Progress: 7505 / 37897
 
-- `2023-04-27T19:15:23Z` — **Riley Brooks**: chore: Sync .env.example with new auth vars with better error codes
 - `2023-04-27T19:26:15Z` — **Riley Brooks**: feat: Add activity tracking event emitter
 - `2023-04-27T19:29:59Z` — **Jonah Blake**: refactor: Restructure packages shared types layout after incident review
 - `2023-04-27T19:38:18Z` — **Leo Petrov**: Add role and permission seed data
@@ -44,3 +43,4 @@ Progress: 7504 / 37897
 - `2023-04-29T09:15:30Z` — **Leo Petrov**: Sync .env.example with new auth vars with better error codes
 - `2023-04-29T11:06:48Z` — **Sofia Park**: Add auth login happy-path test for multi-tenant path
 - `2023-04-29T11:34:54Z` — **Kai Nakamura**: perf: Optimize organization membership lookup
+- `2023-04-29T12:17:29Z` — **Theo Martin**: fix: Fix missing index on audit_logs.created_at across packages
