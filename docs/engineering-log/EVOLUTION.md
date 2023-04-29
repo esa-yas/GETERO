@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7508 / 37897
+Progress: 7509 / 37897
 
-- `2023-04-27T20:55:21Z` — **Kai Nakamura**: feat: Add OpenAPI swagger plugin registration after incident review
 - `2023-04-27T23:46:10Z` — **Grace Osei**: refactor: Refactor tenant middleware shared helper (#8470)
 - `2023-04-28T01:19:48Z` — **Grace Osei**: fix: Fix password hash comparison timing leak path
 - `2023-04-28T04:04:14Z` — **Sofia Park**: Add structured logging with request ids (#8472)
@@ -44,3 +43,4 @@ Progress: 7508 / 37897
 - `2023-04-29T13:38:43Z` — **Elena Rossi**: fix: Fix prisma client singleton hot-reload leak
 - `2023-04-29T14:33:13Z` — **Kai Nakamura**: Add PostgreSQL docker compose service behind feature flag
 - `2023-04-29T14:34:47Z` — **Kai Nakamura**: fix: Fix department soft-delete filtering across packages
+- `2023-04-29T18:02:01Z` — **Amira Hassan**: security: Rotate default JWT secrets in examples only after incident review
