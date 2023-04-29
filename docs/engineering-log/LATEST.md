@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7501
-- when: 2023-04-29T08:24:55Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 7502
+- when: 2023-04-29T09:15:30Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: feat
-- message: Add organization create/list API across packages
-- checksum: 1e14140a1fa12eba79ac454d4e504127863f1eca2e7b696bc1a78a9a11bc37a1
+- kind: chore
+- message: Sync .env.example with new auth vars with better error codes
+- checksum: f1f0e498c45c97e6f8e48123d868188f011fe719f32ad70323f15d3d1ea8f895
