@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7517 / 37897
+Progress: 7518 / 37897
 
-- `2023-04-28T09:04:43Z` — **Sofia Park**: Optimize organization membership lookup
 - `2023-04-28T09:49:06Z` — **Noah Okonkwo**: chore: Pin pnpm workspace package versions in API gateway
 - `2023-04-28T10:32:57Z` — **Noah Okonkwo**: Add structured logging with request ids (#8480)
 - `2023-04-28T10:54:21Z` — **Noah Okonkwo**: Update contributing guidelines for API modules
@@ -44,3 +43,4 @@ Progress: 7517 / 37897
 - `2023-04-30T07:12:13Z` — **Ava Chen**: fix: Fix CORS credentials for local web origin
 - `2023-04-30T09:38:19Z` — **Theo Martin**: fix: Fix CORS credentials for local web origin
 - `2023-04-30T14:38:41Z` — **Diego Alvarez**: docs: Document multi-tenancy isolation rules (#8517)
+- `2023-04-30T15:28:36Z` — **Diego Alvarez**: test: Add organization isolation query tests behind feature flag
