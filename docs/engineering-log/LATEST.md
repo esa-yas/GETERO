@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7514
-- when: 2023-04-30T06:53:28Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 7515
+- when: 2023-04-30T07:12:13Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add login page and auth form validation behind feature flag
-- checksum: 3de7378da4c360a09e17d62895d93a9110938b0e1e043e6479197c795dedc20b
+- kind: fix
+- message: fix: Fix CORS credentials for local web origin
+- checksum: 969d5fc9c39f43a31a6080cb017a4e1b655983ab2acf878dd98a029d4f7da659
