@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7515 / 37897
+Progress: 7516 / 37897
 
-- `2023-04-28T08:23:58Z` — **Noah Okonkwo**: test: Add unit tests for password hashing helpers
 - `2023-04-28T08:54:09Z` — **Diego Alvarez**: perf: Reduce N+1 on team member listing behind feature flag
 - `2023-04-28T09:04:43Z` — **Sofia Park**: Optimize organization membership lookup
 - `2023-04-28T09:49:06Z` — **Noah Okonkwo**: chore: Pin pnpm workspace package versions in API gateway
@@ -44,3 +43,4 @@ Progress: 7515 / 37897
 - `2023-04-30T05:50:51Z` — **Amira Hassan**: Document architecture decision for monorepo (#8513)
 - `2023-04-30T06:53:28Z` — **Grace Osei**: feat: Add login page and auth form validation behind feature flag
 - `2023-04-30T07:12:13Z` — **Ava Chen**: fix: Fix CORS credentials for local web origin
+- `2023-04-30T09:38:19Z` — **Theo Martin**: fix: Fix CORS credentials for local web origin
