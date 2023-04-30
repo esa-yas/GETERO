@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7518
-- when: 2023-04-30T15:28:36Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 7519
+- when: 2023-04-30T15:57:37Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add organization isolation query tests behind feature flag
-- checksum: b87251ea24390cef8c1f8a883c050d8435e2fe21365a3fa8998cf55ec279aa19
+- kind: feat
+- message: Add activity tracking event emitter
+- checksum: 30065481e1349fd412e73863855d08a39e53b723ae67d3a5acf97fd4f00c0fe2
