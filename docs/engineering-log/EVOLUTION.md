@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7516 / 37897
+Progress: 7517 / 37897
 
-- `2023-04-28T08:54:09Z` — **Diego Alvarez**: perf: Reduce N+1 on team member listing behind feature flag
 - `2023-04-28T09:04:43Z` — **Sofia Park**: Optimize organization membership lookup
 - `2023-04-28T09:49:06Z` — **Noah Okonkwo**: chore: Pin pnpm workspace package versions in API gateway
 - `2023-04-28T10:32:57Z` — **Noah Okonkwo**: Add structured logging with request ids (#8480)
@@ -44,3 +43,4 @@ Progress: 7516 / 37897
 - `2023-04-30T06:53:28Z` — **Grace Osei**: feat: Add login page and auth form validation behind feature flag
 - `2023-04-30T07:12:13Z` — **Ava Chen**: fix: Fix CORS credentials for local web origin
 - `2023-04-30T09:38:19Z` — **Theo Martin**: fix: Fix CORS credentials for local web origin
+- `2023-04-30T14:38:41Z` — **Diego Alvarez**: docs: Document multi-tenancy isolation rules (#8517)

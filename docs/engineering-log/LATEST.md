@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7516
-- when: 2023-04-30T09:38:19Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 7517
+- when: 2023-04-30T14:38:41Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix CORS credentials for local web origin
-- checksum: 86f948729174c3a1dd5ca597f34f4bf5f123abd30b851136828308066397c410
+- kind: docs
+- message: docs: Document multi-tenancy isolation rules (#8517)
+- checksum: a9e3e324c01c245abda3ae3d2149a82b7696eda28617e780c9335b5f55910a9b
