@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7512 / 37897
+Progress: 7513 / 37897
 
-- `2023-04-28T05:20:57Z` — **Kai Nakamura**: Add role and permission seed data
 - `2023-04-28T07:48:58Z` — **Amira Hassan**: Fix password hash comparison timing leak path
 - `2023-04-28T07:54:39Z` — **Elena Rossi**: Add integration test for health endpoints across packages
 - `2023-04-28T08:23:58Z` — **Noah Okonkwo**: test: Add unit tests for password hashing helpers
@@ -44,3 +43,4 @@ Progress: 7512 / 37897
 - `2023-04-29T20:03:37Z` — **Diego Alvarez**: Sync .env.example with new auth vars
 - `2023-04-29T20:49:07Z` — **Diego Alvarez**: fix: Fix password hash comparison timing leak path
 - `2023-04-29T21:01:12Z` — **Riley Brooks**: Add composite index on users.email after incident review
+- `2023-04-30T05:50:51Z` — **Amira Hassan**: Document architecture decision for monorepo (#8513)

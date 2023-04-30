@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7512
-- when: 2023-04-29T21:01:12Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 7513
+- when: 2023-04-30T05:50:51Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: perf
-- message: Add composite index on users.email after incident review
-- checksum: 9ef64efc93a029c8ee2bfd988d9a5536b8f0b03c093f2f9635c61f01cb99601a
+- kind: docs
+- message: Document architecture decision for monorepo (#8513)
+- checksum: 4a8dc2ef34c817eaaf69661c174606e38873020151edd787dc9c543b7835d5d2
