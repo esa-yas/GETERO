@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7539
-- when: 2023-05-01T14:04:11Z
+- commit_index: 7540
+- when: 2023-05-01T14:30:40Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Add ADR for JWT session strategy for multi-tenant path
-- checksum: 74ce2456b9d320a49ee9125bba4064edfcfe8990450e1f98632c542fc83bee49
+- kind: feat
+- message: feat: Add JWT access token issuance in API gateway
+- checksum: 20473a41ca3799ff77befbfdfb29290ab510193b1018a2990092718a796b34bf
