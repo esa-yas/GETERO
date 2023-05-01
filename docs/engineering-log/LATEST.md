@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7537
-- when: 2023-05-01T13:18:49Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 7538
+- when: 2023-05-01T13:56:46Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: chore
-- message: Pin pnpm workspace package versions for multi-tenant path
-- checksum: ecc316006bef4fef886199df0056064012f5789de9ed037c8f9e316eb202bba4
+- kind: test
+- message: Add organization isolation query tests
+- checksum: 3060406f55f4c327064cf4ec5a4cea14c82b9a2368fdedea64ea65381ee4e009
