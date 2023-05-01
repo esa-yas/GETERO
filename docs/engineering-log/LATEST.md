@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7524
-- when: 2023-05-01T07:52:37Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 7525
+- when: 2023-05-01T08:19:04Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Extract pagination utility for list endpoints (#8524)
-- checksum: 4b9f80787d66423c0ec73bc472c20963947fd39f0b0cfabe54dd6c6e10ff68aa
+- kind: fix
+- message: Fix session refresh race on concurrent tabs after incident review
+- checksum: 662c6e3ac567abac3e7cc94b4ed2b0bb9f40b40b72affb8133677feb5e7d60ba
