@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7527
-- when: 2023-05-01T09:40:19Z
+- commit_index: 7528
+- when: 2023-05-01T09:51:41Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: test
-- message: Add auth login happy-path test (#8527)
-- checksum: f7b2fddd4bee463812258e3cec7d268e35f7ed3134754b917644843ff2553247
+- kind: feat
+- message: Add team membership association table across packages
+- checksum: 87ca3dce6f0f7e425ec2b59f7a255492f88fd9afc8e3efb6472269e40bac1e98
