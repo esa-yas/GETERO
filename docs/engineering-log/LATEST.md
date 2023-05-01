@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7525
-- when: 2023-05-01T08:19:04Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 7526
+- when: 2023-05-01T08:44:02Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix session refresh race on concurrent tabs after incident review
-- checksum: 662c6e3ac567abac3e7cc94b4ed2b0bb9f40b40b72affb8133677feb5e7d60ba
+- kind: security
+- message: security: Add rate limiting to auth endpoints behind feature flag
+- checksum: 38cd2d01e7e027cfec7a6b7845a293fbfb1fdcdec60715b3cf2f9e81cc62e692
