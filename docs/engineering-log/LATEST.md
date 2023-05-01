@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7544
-- when: 2023-05-01T15:45:29Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 7545
+- when: 2023-05-01T17:20:48Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Adjust CI cache keys for node modules in API gateway
-- checksum: 5c9c1f5a0a18adae145a53ea0a2d1dd0aa14210c5a6233a6fdf21f2d0efa57b4
+- kind: test
+- message: Add unit tests for password hashing helpers for multi-tenant path
+- checksum: 3fcd167d809ffa99d874581a9223a7d1e80b43763373e61224470f70966a901d
