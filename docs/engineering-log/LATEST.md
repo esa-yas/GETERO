@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7523
-- when: 2023-05-01T04:21:32Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 7524
+- when: 2023-05-01T07:52:37Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
 - kind: refactor
-- message: Refactor error response envelope format after incident review
-- checksum: d3052ac145ce6ff13d042e2f68b12f10d040226eb68970731a1e36c0cf82cabb
+- message: refactor: Extract pagination utility for list endpoints (#8524)
+- checksum: 4b9f80787d66423c0ec73bc472c20963947fd39f0b0cfabe54dd6c6e10ff68aa
