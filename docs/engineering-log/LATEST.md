@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7530
-- when: 2023-05-01T11:01:38Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 7531
+- when: 2023-05-01T11:13:00Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor tenant middleware shared helper across packages
-- checksum: 3968ddee2a38631974f3bdb0c322e15c960465c1818203ffa4a52b65d263ecb4
+- kind: perf
+- message: Optimize organization membership lookup across packages
+- checksum: 52089615cbbd0628b5c6e48ed14ee06a5183614f9f4a32c4d76a569af976510d
