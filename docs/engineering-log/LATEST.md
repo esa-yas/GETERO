@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7545
-- when: 2023-05-01T17:20:48Z
+- commit_index: 7546
+- when: 2023-05-01T17:41:03Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: test
-- message: Add unit tests for password hashing helpers for multi-tenant path
-- checksum: 3fcd167d809ffa99d874581a9223a7d1e80b43763373e61224470f70966a901d
+- kind: feat
+- message: Add initial Prisma schema for organizations
+- checksum: 9a2f57b01a85892afd80d03242275592ffe3bd66afd985de5bc0baf2615f8ed2
