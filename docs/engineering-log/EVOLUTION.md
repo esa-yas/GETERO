@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7546 / 37897
+Progress: 7547 / 37897
 
-- `2023-04-29T14:33:13Z` — **Kai Nakamura**: Add PostgreSQL docker compose service behind feature flag
 - `2023-04-29T14:34:47Z` — **Kai Nakamura**: fix: Fix department soft-delete filtering across packages
 - `2023-04-29T18:02:01Z` — **Amira Hassan**: security: Rotate default JWT secrets in examples only after incident review
 - `2023-04-29T20:03:37Z` — **Diego Alvarez**: Sync .env.example with new auth vars
@@ -44,3 +43,4 @@ Progress: 7546 / 37897
 - `2023-05-01T15:45:29Z` — **Priya Nair**: chore: Adjust CI cache keys for node modules in API gateway
 - `2023-05-01T17:20:48Z` — **Marcus Webb**: Add unit tests for password hashing helpers for multi-tenant path
 - `2023-05-01T17:41:03Z` — **Marcus Webb**: Add initial Prisma schema for organizations
+- `2023-05-01T17:43:55Z` — **Marcus Webb**: Add organization isolation query tests after incident review
