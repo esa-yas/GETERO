@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7538
-- when: 2023-05-01T13:56:46Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 7539
+- when: 2023-05-01T14:04:11Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: test
-- message: Add organization isolation query tests
-- checksum: 3060406f55f4c327064cf4ec5a4cea14c82b9a2368fdedea64ea65381ee4e009
+- kind: docs
+- message: docs: Add ADR for JWT session strategy for multi-tenant path
+- checksum: 74ce2456b9d320a49ee9125bba4064edfcfe8990450e1f98632c542fc83bee49

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7538 / 37897
+Progress: 7539 / 37897
 
-- `2023-04-28T22:23:07Z` — **Sofia Park**: fix: Fix prisma client singleton hot-reload leak (#8499)
 - `2023-04-29T03:47:09Z` — **Sofia Park**: Add organization isolation query tests (#8500)
 - `2023-04-29T08:24:55Z` — **Sofia Park**: Add organization create/list API across packages
 - `2023-04-29T09:15:30Z` — **Leo Petrov**: Sync .env.example with new auth vars with better error codes
@@ -44,3 +43,4 @@ Progress: 7538 / 37897
 - `2023-05-01T12:57:02Z` — **Priya Nair**: test: Add auth login happy-path test
 - `2023-05-01T13:18:49Z` — **Riley Brooks**: Pin pnpm workspace package versions for multi-tenant path
 - `2023-05-01T13:56:46Z` — **Kai Nakamura**: Add organization isolation query tests
+- `2023-05-01T14:04:11Z` — **Riley Brooks**: docs: Add ADR for JWT session strategy for multi-tenant path
