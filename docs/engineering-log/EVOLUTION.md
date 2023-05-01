@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7543 / 37897
+Progress: 7544 / 37897
 
-- `2023-04-29T11:34:54Z` — **Kai Nakamura**: perf: Optimize organization membership lookup
 - `2023-04-29T12:17:29Z` — **Theo Martin**: fix: Fix missing index on audit_logs.created_at across packages
 - `2023-04-29T13:38:43Z` — **Elena Rossi**: fix: Fix prisma client singleton hot-reload leak
 - `2023-04-29T14:33:13Z` — **Kai Nakamura**: Add PostgreSQL docker compose service behind feature flag
@@ -44,3 +43,4 @@ Progress: 7543 / 37897
 - `2023-05-01T14:56:36Z` — **Noah Okonkwo**: Fix department soft-delete filtering for multi-tenant path
 - `2023-05-01T15:19:06Z` — **Diego Alvarez**: Add initial Prisma schema for organizations behind feature flag
 - `2023-05-01T15:40:14Z` — **Priya Nair**: Add RBAC deny-path coverage after incident review
+- `2023-05-01T15:45:29Z` — **Priya Nair**: chore: Adjust CI cache keys for node modules in API gateway
