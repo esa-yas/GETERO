@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7520
-- when: 2023-04-30T17:49:09Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 7521
+- when: 2023-05-01T00:34:00Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add health check endpoints for API with better error codes
-- checksum: 64162c95f435da1554b37fab8b51ca714642dcba3bc3646383798e59ab378287
+- kind: perf
+- message: perf: Add composite index on users.email
+- checksum: 5aa6c66008842ba781200ff844f1aba2b10c3248f2591f7e84eef92917743dcf

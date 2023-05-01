@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7520 / 37897
+Progress: 7521 / 37897
 
-- `2023-04-28T10:54:21Z` — **Noah Okonkwo**: Update contributing guidelines for API modules
 - `2023-04-28T12:06:04Z` — **Noah Okonkwo**: feat: Add tenant context resolver from JWT claims behind feature flag
 - `2023-04-28T13:28:55Z` — **Jonah Blake**: feat: Add team membership association table across packages
 - `2023-04-28T13:46:01Z` — **Riley Brooks**: Document architecture decision for monorepo
@@ -44,3 +43,4 @@ Progress: 7520 / 37897
 - `2023-04-30T15:28:36Z` — **Diego Alvarez**: test: Add organization isolation query tests behind feature flag
 - `2023-04-30T15:57:37Z` — **Marcus Webb**: Add activity tracking event emitter
 - `2023-04-30T17:49:09Z` — **Marcus Webb**: feat: Add health check endpoints for API with better error codes
+- `2023-05-01T00:34:00Z` — **Theo Martin**: perf: Add composite index on users.email
