@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7570
-- when: 2023-05-02T17:33:43Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 7571
+- when: 2023-05-02T17:36:21Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: security
-- message: Sanitize error messages in production mode
-- checksum: 636b8c20ded0a0205bc98135070d876dc65fdb26b6c9d156400946784ac17600
+- kind: feat
+- message: feat: Add organization create/list API across packages
+- checksum: 9f73c80c37ad76e491ef0c5e235a67f8b1a2a206bed861f3649a3667cec18c7a

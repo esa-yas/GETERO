@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7570 / 37897
+Progress: 7571 / 37897
 
-- `2023-05-01T11:13:00Z` — **Diego Alvarez**: Optimize organization membership lookup across packages
 - `2023-05-01T11:22:39Z` — **Diego Alvarez**: Simplify organization repository queries behind feature flag
 - `2023-05-01T11:29:25Z` — **Diego Alvarez**: test: Add auth login happy-path test for multi-tenant path
 - `2023-05-01T12:25:46Z` — **Hannah Lind**: docs: Clarify local development bootstrap steps
@@ -44,3 +43,4 @@ Progress: 7570 / 37897
 - `2023-05-02T16:09:00Z` — **Kai Nakamura**: test: Add unit tests for password hashing helpers (#8568)
 - `2023-05-02T16:43:17Z` — **Jonah Blake**: Add monorepo workspace bootstrap behind feature flag
 - `2023-05-02T17:33:43Z` — **Jonah Blake**: Sanitize error messages in production mode
+- `2023-05-02T17:36:21Z` — **Marcus Webb**: feat: Add organization create/list API across packages
