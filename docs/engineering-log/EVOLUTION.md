@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7555 / 37897
+Progress: 7556 / 37897
 
-- `2023-04-30T09:38:19Z` — **Theo Martin**: fix: Fix CORS credentials for local web origin
 - `2023-04-30T14:38:41Z` — **Diego Alvarez**: docs: Document multi-tenancy isolation rules (#8517)
 - `2023-04-30T15:28:36Z` — **Diego Alvarez**: test: Add organization isolation query tests behind feature flag
 - `2023-04-30T15:57:37Z` — **Marcus Webb**: Add activity tracking event emitter
@@ -44,3 +43,4 @@ Progress: 7555 / 37897
 - `2023-05-02T06:50:45Z` — **Marcus Webb**: Add unit tests for password hashing helpers
 - `2023-05-02T07:07:37Z` — **Marcus Webb**: Add audit log table and write helper (#8554)
 - `2023-05-02T07:08:15Z` — **Amira Hassan**: fix: Fix organizationId null on first login behind feature flag
+- `2023-05-02T07:38:34Z` — **Elena Rossi**: Add unit tests for password hashing helpers
