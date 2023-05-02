@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7552
-- when: 2023-05-02T06:37:30Z
+- commit_index: 7553
+- when: 2023-05-02T06:50:45Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
 - kind: test
-- message: test: Add RBAC deny-path coverage
-- checksum: d69511c890c750f118d7255cd70f92ee7b4a00ae327bf747aa56e4a9b438e549
+- message: Add unit tests for password hashing helpers
+- checksum: f4d763d74900ac6198948408c2d66306d44bc01f7a590365f2617feabdacc66c
