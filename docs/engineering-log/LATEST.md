@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7560
-- when: 2023-05-02T10:50:38Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 7561
+- when: 2023-05-02T12:15:44Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add Next.js app shell and routing with better error codes
-- checksum: c76a4c814908521c37f5ce1d2643c3366dfc056e768ecbebbb25a815718971c3
+- kind: chore
+- message: chore: Add prettier and editorconfig defaults
+- checksum: a9af3873b7d4218636fc8f94d5232479bb1ed86a979b808bf4c1f3a21a2841e5
