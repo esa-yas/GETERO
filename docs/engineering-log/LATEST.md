@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7553
-- when: 2023-05-02T06:50:45Z
+- commit_index: 7554
+- when: 2023-05-02T07:07:37Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: test
-- message: Add unit tests for password hashing helpers
-- checksum: f4d763d74900ac6198948408c2d66306d44bc01f7a590365f2617feabdacc66c
+- kind: feat
+- message: Add audit log table and write helper (#8554)
+- checksum: d10e007ff1811c67e637ffd69c823e410bc6e189fcc298be22097f60930c8ad7
