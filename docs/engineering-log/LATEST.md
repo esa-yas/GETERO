@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7578
-- when: 2023-05-02T22:57:47Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 7579
+- when: 2023-05-02T23:58:25Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add tenant context resolver from JWT claims for multi-tenant path
-- checksum: e3bb1ce30e89accfc68e86fa6ad0df120524fb2d90bf424cca1c225b149bdd91
+- message: feat: Add department model and CRUD routes
+- checksum: 3840b95a6f58cff6895726db8da6500069f0bebc3fba08b99b7606e889d55281

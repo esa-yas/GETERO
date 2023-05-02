@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7578 / 37897
+Progress: 7579 / 37897
 
-- `2023-05-01T14:04:11Z` — **Riley Brooks**: docs: Add ADR for JWT session strategy for multi-tenant path
 - `2023-05-01T14:30:40Z` — **Riley Brooks**: feat: Add JWT access token issuance in API gateway
 - `2023-05-01T14:56:36Z` — **Noah Okonkwo**: Fix department soft-delete filtering for multi-tenant path
 - `2023-05-01T15:19:06Z` — **Diego Alvarez**: Add initial Prisma schema for organizations behind feature flag
@@ -44,3 +43,4 @@ Progress: 7578 / 37897
 - `2023-05-02T20:17:09Z` — **Sofia Park**: fix: Fix session refresh race on concurrent tabs (#8576)
 - `2023-05-02T21:27:30Z` — **Jonah Blake**: feat: Add PostgreSQL docker compose service after incident review
 - `2023-05-02T22:57:47Z` — **Noah Okonkwo**: feat: Add tenant context resolver from JWT claims for multi-tenant path
+- `2023-05-02T23:58:25Z` — **Grace Osei**: feat: Add department model and CRUD routes
