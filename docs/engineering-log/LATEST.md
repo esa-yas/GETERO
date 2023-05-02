@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7559
-- when: 2023-05-02T10:19:30Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 7560
+- when: 2023-05-02T10:50:38Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add JWT access token issuance behind feature flag
-- checksum: 272bdf151f86b87218957b1655dbad9c0c0f0861450eedf4cee08be73f6db3b8
+- message: feat: Add Next.js app shell and routing with better error codes
+- checksum: c76a4c814908521c37f5ce1d2643c3366dfc056e768ecbebbb25a815718971c3
