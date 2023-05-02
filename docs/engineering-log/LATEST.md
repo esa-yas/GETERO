@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7561
-- when: 2023-05-02T12:15:44Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 7562
+- when: 2023-05-02T13:01:14Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Add prettier and editorconfig defaults
-- checksum: a9af3873b7d4218636fc8f94d5232479bb1ed86a979b808bf4c1f3a21a2841e5
+- kind: refactor
+- message: Refactor auth service into modular handlers after incident review
+- checksum: d30627816dac50d6b443cbb99bb70312a3e8e27ee780b6274e7270f70a70793a
