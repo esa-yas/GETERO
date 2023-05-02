@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7571 / 37897
+Progress: 7572 / 37897
 
-- `2023-05-01T11:22:39Z` — **Diego Alvarez**: Simplify organization repository queries behind feature flag
 - `2023-05-01T11:29:25Z` — **Diego Alvarez**: test: Add auth login happy-path test for multi-tenant path
 - `2023-05-01T12:25:46Z` — **Hannah Lind**: docs: Clarify local development bootstrap steps
 - `2023-05-01T12:52:19Z` — **Diego Alvarez**: feat: Add refresh token rotation scaffold across packages
@@ -44,3 +43,4 @@ Progress: 7571 / 37897
 - `2023-05-02T16:43:17Z` — **Jonah Blake**: Add monorepo workspace bootstrap behind feature flag
 - `2023-05-02T17:33:43Z` — **Jonah Blake**: Sanitize error messages in production mode
 - `2023-05-02T17:36:21Z` — **Marcus Webb**: feat: Add organization create/list API across packages
+- `2023-05-02T18:24:27Z` — **Marcus Webb**: Fix session refresh race on concurrent tabs for multi-tenant path
