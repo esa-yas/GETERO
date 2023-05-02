@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7574 / 37897
+Progress: 7575 / 37897
 
-- `2023-05-01T12:52:19Z` — **Diego Alvarez**: feat: Add refresh token rotation scaffold across packages
 - `2023-05-01T12:57:02Z` — **Priya Nair**: test: Add auth login happy-path test
 - `2023-05-01T13:18:49Z` — **Riley Brooks**: Pin pnpm workspace package versions for multi-tenant path
 - `2023-05-01T13:56:46Z` — **Kai Nakamura**: Add organization isolation query tests
@@ -44,3 +43,4 @@ Progress: 7574 / 37897
 - `2023-05-02T18:24:27Z` — **Marcus Webb**: Fix session refresh race on concurrent tabs for multi-tenant path
 - `2023-05-02T18:25:47Z` — **Theo Martin**: fix: Fix invite token expiry timezone bug
 - `2023-05-02T19:33:25Z` — **Marcus Webb**: chore: Adjust CI cache keys for node modules behind feature flag
+- `2023-05-02T19:47:39Z` — **Ava Chen**: Fix department soft-delete filtering
