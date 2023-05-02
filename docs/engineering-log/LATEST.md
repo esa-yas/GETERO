@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7577
-- when: 2023-05-02T21:27:30Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 7578
+- when: 2023-05-02T22:57:47Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add PostgreSQL docker compose service after incident review
-- checksum: 612f50f0cb64a2cb8d7692b5ebb320f73e663b836a0aea824a3c4b2034e2f8f5
+- message: feat: Add tenant context resolver from JWT claims for multi-tenant path
+- checksum: e3bb1ce30e89accfc68e86fa6ad0df120524fb2d90bf424cca1c225b149bdd91
