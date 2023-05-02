@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7575
-- when: 2023-05-02T19:47:39Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 7576
+- when: 2023-05-02T20:17:09Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
 - kind: fix
-- message: Fix department soft-delete filtering
-- checksum: 5ec1c59031e5a642850b708a44072588d211df7a4a347479080313900c0c5e1b
+- message: fix: Fix session refresh race on concurrent tabs (#8576)
+- checksum: 5887271c7090c11ff11bdda8293d4f3ba9bcfac464f90b0e233909a7c2bdf536
