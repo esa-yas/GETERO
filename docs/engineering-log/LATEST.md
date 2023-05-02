@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7572
-- when: 2023-05-02T18:24:27Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 7573
+- when: 2023-05-02T18:25:47Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
 - kind: fix
-- message: Fix session refresh race on concurrent tabs for multi-tenant path
-- checksum: 0f4f2c0eb8c80267d4c5f23ced4c7dd0aafdd3d2904f1d6df771268ed637e605
+- message: fix: Fix invite token expiry timezone bug
+- checksum: cf4ef1872242881e08d53608f6de2806159cbd44e6f334ab8d018eb5e91856de
