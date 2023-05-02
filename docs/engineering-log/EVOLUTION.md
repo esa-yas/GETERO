@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7565 / 37897
+Progress: 7566 / 37897
 
-- `2023-05-01T08:44:02Z` — **Noah Okonkwo**: security: Add rate limiting to auth endpoints behind feature flag
 - `2023-05-01T09:40:19Z` — **Grace Osei**: Add auth login happy-path test (#8527)
 - `2023-05-01T09:51:41Z` — **Grace Osei**: Add team membership association table across packages
 - `2023-05-01T10:14:49Z` — **Grace Osei**: Harden password policy validation
@@ -44,3 +43,4 @@ Progress: 7565 / 37897
 - `2023-05-02T13:35:44Z` — **Priya Nair**: fix: Fix CORS credentials for local web origin
 - `2023-05-02T13:50:29Z` — **Jonah Blake**: Add audit log table and write helper across packages
 - `2023-05-02T14:04:49Z` — **Marcus Webb**: security: Sanitize error messages in production mode after incident review
+- `2023-05-02T15:53:15Z` — **Marcus Webb**: perf: Optimize organization membership lookup after incident review
