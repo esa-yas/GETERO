@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7594
-- when: 2023-05-03T15:34:14Z
+- commit_index: 7595
+- when: 2023-05-03T16:08:47Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add Next.js app shell and routing (#8594)
-- checksum: e6a8c42681917b790cb9e5b86d594ceb24047fb5469c5a825252cec9cd32ebf9
+- kind: fix
+- message: fix: Fix unique email constraint across tenants across packages
+- checksum: 3a01ae23faa4fb07ba820ade0bc09e027af5838f50ad825cc91b8e130b17ec53
