@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7597 / 37897
+Progress: 7598 / 37897
 
-- `2023-05-02T09:08:47Z` — **Ava Chen**: chore: Add prettier and editorconfig defaults (#8558)
 - `2023-05-02T10:19:30Z` — **Elena Rossi**: feat: Add JWT access token issuance behind feature flag
 - `2023-05-02T10:50:38Z` — **Hannah Lind**: feat: Add Next.js app shell and routing with better error codes
 - `2023-05-02T12:15:44Z` — **Kai Nakamura**: chore: Add prettier and editorconfig defaults
@@ -44,3 +43,4 @@ Progress: 7597 / 37897
 - `2023-05-03T16:08:47Z` — **Theo Martin**: fix: Fix unique email constraint across tenants across packages
 - `2023-05-03T16:13:48Z` — **Priya Nair**: fix: Fix CORS credentials for local web origin behind feature flag
 - `2023-05-03T16:25:21Z` — **Noah Okonkwo**: chore: Pin pnpm workspace package versions
+- `2023-05-03T16:55:04Z` — **Theo Martin**: Document multi-tenancy isolation rules after incident review
