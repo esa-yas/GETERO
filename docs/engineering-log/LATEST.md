@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7600
-- when: 2023-05-03T17:29:07Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 7601
+- when: 2023-05-03T18:34:47Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: feat
-- message: Add refresh token rotation scaffold
-- checksum: d713b12a879b21ccdb64b435c522be3dbeb9812f82323febc0297e67f19ce66d
+- kind: refactor
+- message: Refactor auth service into modular handlers across packages
+- checksum: 613d1bae93499c025eabefa2882f240506b026623fbd2687ef1b98bc241c053f
