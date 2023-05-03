@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7590 / 37897
+Progress: 7591 / 37897
 
-- `2023-05-02T04:24:56Z` — **Ava Chen**: docs: Document multi-tenancy isolation rules with better error codes
 - `2023-05-02T06:37:30Z` — **Marcus Webb**: test: Add RBAC deny-path coverage
 - `2023-05-02T06:50:45Z` — **Marcus Webb**: Add unit tests for password hashing helpers
 - `2023-05-02T07:07:37Z` — **Marcus Webb**: Add audit log table and write helper (#8554)
@@ -44,3 +43,4 @@ Progress: 7590 / 37897
 - `2023-05-03T10:49:54Z` — **Elena Rossi**: feat: Add department model and CRUD routes
 - `2023-05-03T11:32:02Z` — **Elena Rossi**: chore: Sync .env.example with new auth vars for multi-tenant path
 - `2023-05-03T13:21:23Z` — **Sofia Park**: Fix JWT expiry skew between api nodes
+- `2023-05-03T14:21:52Z` — **Riley Brooks**: Upgrade TypeScript toolchain
