@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7592
-- when: 2023-05-03T14:34:25Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 7593
+- when: 2023-05-03T15:29:39Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix unique email constraint across tenants with better error codes
-- checksum: cea620350f1e944489b286ab22c0e048666789824d03a0d998496616087b9ab7
+- kind: security
+- message: Rotate default JWT secrets in examples only in API gateway
+- checksum: f64a9908f2088fdbdbf49433a55763660bf6338dd29a68cedeaeff6975cfbc71

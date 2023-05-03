@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7592 / 37897
+Progress: 7593 / 37897
 
-- `2023-05-02T06:50:45Z` — **Marcus Webb**: Add unit tests for password hashing helpers
 - `2023-05-02T07:07:37Z` — **Marcus Webb**: Add audit log table and write helper (#8554)
 - `2023-05-02T07:08:15Z` — **Amira Hassan**: fix: Fix organizationId null on first login behind feature flag
 - `2023-05-02T07:38:34Z` — **Elena Rossi**: Add unit tests for password hashing helpers
@@ -44,3 +43,4 @@ Progress: 7592 / 37897
 - `2023-05-03T13:21:23Z` — **Sofia Park**: Fix JWT expiry skew between api nodes
 - `2023-05-03T14:21:52Z` — **Riley Brooks**: Upgrade TypeScript toolchain
 - `2023-05-03T14:34:25Z` — **Grace Osei**: fix: Fix unique email constraint across tenants with better error codes
+- `2023-05-03T15:29:39Z` — **Diego Alvarez**: Rotate default JWT secrets in examples only in API gateway
