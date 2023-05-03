@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7588 / 37897
+Progress: 7589 / 37897
 
-- `2023-05-01T18:29:17Z` — **Jonah Blake**: Document multi-tenancy isolation rules across packages
 - `2023-05-01T21:03:01Z` — **Ava Chen**: feat: Add monorepo workspace bootstrap after incident review
 - `2023-05-02T04:24:56Z` — **Ava Chen**: docs: Document multi-tenancy isolation rules with better error codes
 - `2023-05-02T06:37:30Z` — **Marcus Webb**: test: Add RBAC deny-path coverage
@@ -44,3 +43,4 @@ Progress: 7588 / 37897
 - `2023-05-03T09:57:50Z` — **Leo Petrov**: fix: Fix missing index on audit_logs.created_at
 - `2023-05-03T10:32:53Z` — **Marcus Webb**: Adjust CI cache keys for node modules behind feature flag
 - `2023-05-03T10:49:54Z` — **Elena Rossi**: feat: Add department model and CRUD routes
+- `2023-05-03T11:32:02Z` — **Elena Rossi**: chore: Sync .env.example with new auth vars for multi-tenant path
