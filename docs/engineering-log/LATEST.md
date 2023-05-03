@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7587
-- when: 2023-05-03T10:32:53Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 7588
+- when: 2023-05-03T10:49:54Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: chore
-- message: Adjust CI cache keys for node modules behind feature flag
-- checksum: eba7db75cb29ebbcb98d28bb1601b3b4149a504d2de68bdc18873053312202ea
+- kind: feat
+- message: feat: Add department model and CRUD routes
+- checksum: 72bb5786ba4c5eb63fb2c60e3fed4e46254d6150f9ede57e5122ccc3175a2924
