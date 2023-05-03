@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7603
-- when: 2023-05-03T19:09:42Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 7604
+- when: 2023-05-03T19:58:58Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Restructure packages shared types layout
-- checksum: 7a22dc69fb52acb5cdb66ee2883b217d6239fb852a81b12614dc5ad053183da1
+- kind: perf
+- message: Cache permission sets in request context for multi-tenant path
+- checksum: 50954d06d22c6596555e70c0c8d9fb58d78b7e685aa41f99328b49a15286a7bb
