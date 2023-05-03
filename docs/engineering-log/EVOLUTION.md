@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7602 / 37897
+Progress: 7603 / 37897
 
-- `2023-05-02T13:35:44Z` — **Priya Nair**: fix: Fix CORS credentials for local web origin
 - `2023-05-02T13:50:29Z` — **Jonah Blake**: Add audit log table and write helper across packages
 - `2023-05-02T14:04:49Z` — **Marcus Webb**: security: Sanitize error messages in production mode after incident review
 - `2023-05-02T15:53:15Z` — **Marcus Webb**: perf: Optimize organization membership lookup after incident review
@@ -44,3 +43,4 @@ Progress: 7602 / 37897
 - `2023-05-03T17:29:07Z` — **Amira Hassan**: Add refresh token rotation scaffold
 - `2023-05-03T18:34:47Z` — **Noah Okonkwo**: Refactor auth service into modular handlers across packages
 - `2023-05-03T18:38:11Z` — **Leo Petrov**: Update contributing guidelines for API modules in API gateway
+- `2023-05-03T19:09:42Z` — **Riley Brooks**: refactor: Restructure packages shared types layout
