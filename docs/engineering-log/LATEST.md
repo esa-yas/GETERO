@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7593
-- when: 2023-05-03T15:29:39Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 7594
+- when: 2023-05-03T15:34:14Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: security
-- message: Rotate default JWT secrets in examples only in API gateway
-- checksum: f64a9908f2088fdbdbf49433a55763660bf6338dd29a68cedeaeff6975cfbc71
+- kind: feat
+- message: feat: Add Next.js app shell and routing (#8594)
+- checksum: e6a8c42681917b790cb9e5b86d594ceb24047fb5469c5a825252cec9cd32ebf9

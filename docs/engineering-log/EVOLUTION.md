@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7593 / 37897
+Progress: 7594 / 37897
 
-- `2023-05-02T07:07:37Z` — **Marcus Webb**: Add audit log table and write helper (#8554)
 - `2023-05-02T07:08:15Z` — **Amira Hassan**: fix: Fix organizationId null on first login behind feature flag
 - `2023-05-02T07:38:34Z` — **Elena Rossi**: Add unit tests for password hashing helpers
 - `2023-05-02T08:25:35Z` — **Leo Petrov**: feat: Add refresh token rotation scaffold
@@ -44,3 +43,4 @@ Progress: 7593 / 37897
 - `2023-05-03T14:21:52Z` — **Riley Brooks**: Upgrade TypeScript toolchain
 - `2023-05-03T14:34:25Z` — **Grace Osei**: fix: Fix unique email constraint across tenants with better error codes
 - `2023-05-03T15:29:39Z` — **Diego Alvarez**: Rotate default JWT secrets in examples only in API gateway
+- `2023-05-03T15:34:14Z` — **Theo Martin**: feat: Add Next.js app shell and routing (#8594)
