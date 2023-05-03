@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7596 / 37897
+Progress: 7597 / 37897
 
-- `2023-05-02T08:25:35Z` — **Leo Petrov**: feat: Add refresh token rotation scaffold
 - `2023-05-02T09:08:47Z` — **Ava Chen**: chore: Add prettier and editorconfig defaults (#8558)
 - `2023-05-02T10:19:30Z` — **Elena Rossi**: feat: Add JWT access token issuance behind feature flag
 - `2023-05-02T10:50:38Z` — **Hannah Lind**: feat: Add Next.js app shell and routing with better error codes
@@ -44,3 +43,4 @@ Progress: 7596 / 37897
 - `2023-05-03T15:34:14Z` — **Theo Martin**: feat: Add Next.js app shell and routing (#8594)
 - `2023-05-03T16:08:47Z` — **Theo Martin**: fix: Fix unique email constraint across tenants across packages
 - `2023-05-03T16:13:48Z` — **Priya Nair**: fix: Fix CORS credentials for local web origin behind feature flag
+- `2023-05-03T16:25:21Z` — **Noah Okonkwo**: chore: Pin pnpm workspace package versions
