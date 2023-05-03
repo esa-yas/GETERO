@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7584 / 37897
+Progress: 7585 / 37897
 
-- `2023-05-01T17:20:48Z` — **Marcus Webb**: Add unit tests for password hashing helpers for multi-tenant path
 - `2023-05-01T17:41:03Z` — **Marcus Webb**: Add initial Prisma schema for organizations
 - `2023-05-01T17:43:55Z` — **Marcus Webb**: Add organization isolation query tests after incident review
 - `2023-05-01T17:50:07Z` — **Jonah Blake**: feat: Add RBAC middleware for protected routes
@@ -44,3 +43,4 @@ Progress: 7584 / 37897
 - `2023-05-03T03:45:30Z` — **Priya Nair**: refactor: Simplify organization repository queries (#8582)
 - `2023-05-03T07:12:25Z` — **Theo Martin**: test: Add integration test for health endpoints
 - `2023-05-03T07:59:05Z` — **Sofia Park**: Add structured logging with request ids
+- `2023-05-03T09:12:24Z` — **Leo Petrov**: docs: Clarify local development bootstrap steps

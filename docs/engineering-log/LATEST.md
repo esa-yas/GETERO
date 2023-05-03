@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7584
-- when: 2023-05-03T07:59:05Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 7585
+- when: 2023-05-03T09:12:24Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: feat
-- message: Add structured logging with request ids
-- checksum: 4c2ff3d6c848a5b01284bd71546cf7ec0dfd4fb93a13910f42cfdaf7d5260acc
+- kind: docs
+- message: docs: Clarify local development bootstrap steps
+- checksum: 17c9ffe58d428b6cf83d40ef25fcb9a0b3d71ed6824a9c6429e0dabc8f439ea2
