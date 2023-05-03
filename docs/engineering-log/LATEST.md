@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7579
-- when: 2023-05-02T23:58:25Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 7580
+- when: 2023-05-03T00:40:50Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add department model and CRUD routes
-- checksum: 3840b95a6f58cff6895726db8da6500069f0bebc3fba08b99b7606e889d55281
+- kind: test
+- message: Add unit tests for password hashing helpers behind feature flag
+- checksum: c4a50f60ae02d0d374f48692b2c59976ab4f43534944cca74e11c0bac100a8d3
