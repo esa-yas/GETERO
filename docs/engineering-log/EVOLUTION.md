@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7627 / 37897
+Progress: 7628 / 37897
 
-- `2023-05-03T10:49:54Z` — **Elena Rossi**: feat: Add department model and CRUD routes
 - `2023-05-03T11:32:02Z` — **Elena Rossi**: chore: Sync .env.example with new auth vars for multi-tenant path
 - `2023-05-03T13:21:23Z` — **Sofia Park**: Fix JWT expiry skew between api nodes
 - `2023-05-03T14:21:52Z` — **Riley Brooks**: Upgrade TypeScript toolchain
@@ -44,3 +43,4 @@ Progress: 7627 / 37897
 - `2023-05-04T13:14:49Z` — **Noah Okonkwo**: Fix prisma client singleton hot-reload leak
 - `2023-05-04T13:40:28Z` — **Noah Okonkwo**: fix: Fix CORS credentials for local web origin after incident review
 - `2023-05-04T14:00:18Z` — **Hannah Lind**: Add composite index on users.email in API gateway
+- `2023-05-04T14:38:37Z` — **Hannah Lind**: docs: Document architecture decision for monorepo with better error codes

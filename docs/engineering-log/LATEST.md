@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7627
-- when: 2023-05-04T14:00:18Z
+- commit_index: 7628
+- when: 2023-05-04T14:38:37Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: perf
-- message: Add composite index on users.email in API gateway
-- checksum: 17cfbe3e7459f3b4329a4023a54f4f3cc61dc6d5736576477bc62fb14d65a178
+- kind: docs
+- message: docs: Document architecture decision for monorepo with better error codes
+- checksum: b042e4c1d379790c7539e5a7c1172971f8c28e53667556dc1a4ee32de7c34b66
