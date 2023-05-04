@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7611
-- when: 2023-05-04T07:24:48Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 7612
+- when: 2023-05-04T08:32:15Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Restructure packages shared types layout with better error codes
-- checksum: 19574198c8ed50661f0dc204e199dab4c241584ee550f47a4f27b752eabe31fd
+- kind: feat
+- message: feat: Add tenant context resolver from JWT claims
+- checksum: c3f94cafaa41a0d6a9740f5f33ed36de9e7885361edff1fe53834b4a61a46afc
