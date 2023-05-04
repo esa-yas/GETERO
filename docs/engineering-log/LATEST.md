@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7607
-- when: 2023-05-04T03:12:23Z
+- commit_index: 7608
+- when: 2023-05-04T06:08:11Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add user authentication registration endpoint with better error codes
-- checksum: 44f3e7f6f75f70f0d12ddd1e5747909785bc2cf8c97bfdc7a6a500cd096f1241
+- kind: fix
+- message: Fix session refresh race on concurrent tabs
+- checksum: 492933161cef8e09fb01a249395dd1e4eef7a868731d2ebc90f02ba1a21dfd21
