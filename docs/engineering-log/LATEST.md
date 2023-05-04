@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7612
-- when: 2023-05-04T08:32:15Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 7613
+- when: 2023-05-04T08:52:20Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add tenant context resolver from JWT claims
-- checksum: c3f94cafaa41a0d6a9740f5f33ed36de9e7885361edff1fe53834b4a61a46afc
+- kind: docs
+- message: docs: Add ADR for JWT session strategy
+- checksum: 2fd587ec4ce1542a4170eb1ec7046b7e0a07d0368126bd862ccca4a93e64744a

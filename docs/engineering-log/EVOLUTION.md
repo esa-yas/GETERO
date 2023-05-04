@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7612 / 37897
+Progress: 7613 / 37897
 
-- `2023-05-02T18:25:47Z` — **Theo Martin**: fix: Fix invite token expiry timezone bug
 - `2023-05-02T19:33:25Z` — **Marcus Webb**: chore: Adjust CI cache keys for node modules behind feature flag
 - `2023-05-02T19:47:39Z` — **Ava Chen**: Fix department soft-delete filtering
 - `2023-05-02T20:17:09Z` — **Sofia Park**: fix: Fix session refresh race on concurrent tabs (#8576)
@@ -44,3 +43,4 @@ Progress: 7612 / 37897
 - `2023-05-04T07:07:23Z` — **Ava Chen**: Add audit log table and write helper with better error codes
 - `2023-05-04T07:24:48Z` — **Priya Nair**: refactor: Restructure packages shared types layout with better error codes
 - `2023-05-04T08:32:15Z` — **Grace Osei**: feat: Add tenant context resolver from JWT claims
+- `2023-05-04T08:52:20Z` — **Elena Rossi**: docs: Add ADR for JWT session strategy
