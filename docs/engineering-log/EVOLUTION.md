@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7610 / 37897
+Progress: 7611 / 37897
 
-- `2023-05-02T17:36:21Z` — **Marcus Webb**: feat: Add organization create/list API across packages
 - `2023-05-02T18:24:27Z` — **Marcus Webb**: Fix session refresh race on concurrent tabs for multi-tenant path
 - `2023-05-02T18:25:47Z` — **Theo Martin**: fix: Fix invite token expiry timezone bug
 - `2023-05-02T19:33:25Z` — **Marcus Webb**: chore: Adjust CI cache keys for node modules behind feature flag
@@ -44,3 +43,4 @@ Progress: 7610 / 37897
 - `2023-05-04T06:08:11Z` — **Noah Okonkwo**: Fix session refresh race on concurrent tabs
 - `2023-05-04T06:33:30Z` — **Grace Osei**: fix: Fix session refresh race on concurrent tabs
 - `2023-05-04T07:07:23Z` — **Ava Chen**: Add audit log table and write helper with better error codes
+- `2023-05-04T07:24:48Z` — **Priya Nair**: refactor: Restructure packages shared types layout with better error codes
