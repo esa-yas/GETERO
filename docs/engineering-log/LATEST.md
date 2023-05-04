@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7619
-- when: 2023-05-04T10:16:18Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 7620
+- when: 2023-05-04T10:30:22Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add environment config validation with zod
-- checksum: cc9f12a55ef81e86284df40ea74d395c9fc2a9199a86db1d9cde5fcdd3d4af99
+- kind: docs
+- message: docs: Clarify local development bootstrap steps after incident review
+- checksum: 8444fe60a920d319c716f4cd41b145d3d7e90654f0a755d5174701c3dcc0517c
