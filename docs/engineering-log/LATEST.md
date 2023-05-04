@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7621
-- when: 2023-05-04T11:18:18Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 7622
+- when: 2023-05-04T11:37:22Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: docs
-- message: Clarify local development bootstrap steps
-- checksum: 52eae6b0172dc47e34a375346e40b031be53d46582707496f2d8e596a67979d9
+- kind: feat
+- message: Add login page and auth form validation
+- checksum: 33380d98823856a2c65a6eb4e71b829018ef40f0fe481473bb99d26fd4421356
