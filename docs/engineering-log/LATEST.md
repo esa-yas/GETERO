@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7613
-- when: 2023-05-04T08:52:20Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 7614
+- when: 2023-05-04T08:53:33Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Add ADR for JWT session strategy
-- checksum: 2fd587ec4ce1542a4170eb1ec7046b7e0a07d0368126bd862ccca4a93e64744a
+- kind: security
+- message: Sanitize error messages in production mode across packages
+- checksum: f4eda6a9553f4e41bef847c5cda5fac3b64a34ae6c5a8dffdec3c75eb9865b17
