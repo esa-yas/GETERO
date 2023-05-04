@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7639
-- when: 2023-05-04T21:22:54Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 7640
+- when: 2023-05-04T23:36:33Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: test
-- message: Add unit tests for password hashing helpers after incident review
-- checksum: 128cf8537473c79c55de58e16f372e5ef6f6b640de94acb4a54dc6db4ef9c3e7
+- kind: feat
+- message: feat: Add JWT access token issuance
+- checksum: 2eb4bf5f54451fab6f44f411b1c71b61fe0008b9be805ae79b4469273e0da512
