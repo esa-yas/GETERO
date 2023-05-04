@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7633 / 37897
+Progress: 7634 / 37897
 
-- `2023-05-03T15:34:14Z` — **Theo Martin**: feat: Add Next.js app shell and routing (#8594)
 - `2023-05-03T16:08:47Z` — **Theo Martin**: fix: Fix unique email constraint across tenants across packages
 - `2023-05-03T16:13:48Z` — **Priya Nair**: fix: Fix CORS credentials for local web origin behind feature flag
 - `2023-05-03T16:25:21Z` — **Noah Okonkwo**: chore: Pin pnpm workspace package versions
@@ -44,3 +43,4 @@ Progress: 7633 / 37897
 - `2023-05-04T15:23:02Z` — **Noah Okonkwo**: fix: Fix department soft-delete filtering behind feature flag
 - `2023-05-04T15:46:05Z` — **Jonah Blake**: chore: Sync .env.example with new auth vars across packages
 - `2023-05-04T15:51:42Z` — **Amira Hassan**: fix: Fix department soft-delete filtering
+- `2023-05-04T16:05:40Z` — **Hannah Lind**: refactor: Simplify organization repository queries (#8634)
