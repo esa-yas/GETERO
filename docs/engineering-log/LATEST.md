@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7628
-- when: 2023-05-04T14:38:37Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 7629
+- when: 2023-05-04T15:04:33Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Document architecture decision for monorepo with better error codes
-- checksum: b042e4c1d379790c7539e5a7c1172971f8c28e53667556dc1a4ee32de7c34b66
+- kind: fix
+- message: fix: Fix department soft-delete filtering across packages
+- checksum: 4b72aacc3e7749ff3ab2834c1dda96c12eca594f468c8a81d5b8b0f24d4b3b1b
