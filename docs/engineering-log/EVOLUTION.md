@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7617 / 37897
+Progress: 7618 / 37897
 
-- `2023-05-02T22:57:47Z` — **Noah Okonkwo**: feat: Add tenant context resolver from JWT claims for multi-tenant path
 - `2023-05-02T23:58:25Z` — **Grace Osei**: feat: Add department model and CRUD routes
 - `2023-05-03T00:40:50Z` — **Kai Nakamura**: Add unit tests for password hashing helpers behind feature flag
 - `2023-05-03T02:06:46Z` — **Marcus Webb**: Sanitize error messages in production mode
@@ -44,3 +43,4 @@ Progress: 7617 / 37897
 - `2023-05-04T08:57:27Z` — **Noah Okonkwo**: Fix unique email constraint across tenants
 - `2023-05-04T09:10:51Z` — **Riley Brooks**: fix: Fix department soft-delete filtering
 - `2023-05-04T09:11:44Z` — **Leo Petrov**: feat: Add audit log table and write helper
+- `2023-05-04T10:14:14Z` — **Jonah Blake**: security: Enforce helmet security headers on API (#8618)

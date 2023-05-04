@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7617
-- when: 2023-05-04T09:11:44Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 7618
+- when: 2023-05-04T10:14:14Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add audit log table and write helper
-- checksum: 9f6abf19eecb3896968e448fa3000c26bb640a6540739dca896a6fb8e60867f2
+- kind: security
+- message: security: Enforce helmet security headers on API (#8618)
+- checksum: fac8d766841367b15d65cd37bbd717e94211612f3b33801281c241292670629e
