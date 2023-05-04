@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7615
-- when: 2023-05-04T08:57:27Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 7616
+- when: 2023-05-04T09:10:51Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
 - kind: fix
-- message: Fix unique email constraint across tenants
-- checksum: 418c90e92cb62b738c79d17adaa07b303140c540700fe2f4c6124b95a913ad21
+- message: fix: Fix department soft-delete filtering
+- checksum: 6de6bf32adde210d07260d18d49eade0b520d2646c2e73bd764072e21df69eaf
