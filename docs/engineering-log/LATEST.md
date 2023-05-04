@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7637
-- when: 2023-05-04T18:48:32Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 7638
+- when: 2023-05-04T19:56:33Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Pin pnpm workspace package versions after incident review
-- checksum: 93231b76988ce3d6a29b939e67ff65cd4527b62fe170fdeb377da4769aba9022
+- kind: test
+- message: Add RBAC deny-path coverage behind feature flag
+- checksum: e6c8ba96eb1e656d8f38b966d48e1c28ec60d922aa9cdc099dd2b29a7997e438
