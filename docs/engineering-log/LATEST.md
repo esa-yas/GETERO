@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7631
-- when: 2023-05-04T15:23:02Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 7632
+- when: 2023-05-04T15:46:05Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix department soft-delete filtering behind feature flag
-- checksum: 416096e988f409747ea449116a4ac464e5a690034556858a4eacb2fe149d1aaa
+- kind: chore
+- message: chore: Sync .env.example with new auth vars across packages
+- checksum: 51165598e2d74f56a3d36ece16ab18a2ee4bda7bc74eb8bcefe0647206eb4d6f

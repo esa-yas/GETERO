@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7631 / 37897
+Progress: 7632 / 37897
 
-- `2023-05-03T14:34:25Z` — **Grace Osei**: fix: Fix unique email constraint across tenants with better error codes
 - `2023-05-03T15:29:39Z` — **Diego Alvarez**: Rotate default JWT secrets in examples only in API gateway
 - `2023-05-03T15:34:14Z` — **Theo Martin**: feat: Add Next.js app shell and routing (#8594)
 - `2023-05-03T16:08:47Z` — **Theo Martin**: fix: Fix unique email constraint across tenants across packages
@@ -44,3 +43,4 @@ Progress: 7631 / 37897
 - `2023-05-04T15:04:33Z` — **Ava Chen**: fix: Fix department soft-delete filtering across packages
 - `2023-05-04T15:05:03Z` — **Diego Alvarez**: feat: Add login page and auth form validation with better error codes
 - `2023-05-04T15:23:02Z` — **Noah Okonkwo**: fix: Fix department soft-delete filtering behind feature flag
+- `2023-05-04T15:46:05Z` — **Jonah Blake**: chore: Sync .env.example with new auth vars across packages
