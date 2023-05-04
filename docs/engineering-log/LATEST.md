@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7626
-- when: 2023-05-04T13:40:28Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 7627
+- when: 2023-05-04T14:00:18Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix CORS credentials for local web origin after incident review
-- checksum: 0791a1ee4f70873f1a5dec0c391d0eaecb27bf6d615094a85aca8d781986de19
+- kind: perf
+- message: Add composite index on users.email in API gateway
+- checksum: 17cfbe3e7459f3b4329a4023a54f4f3cc61dc6d5736576477bc62fb14d65a178

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7626 / 37897
+Progress: 7627 / 37897
 
-- `2023-05-03T10:32:53Z` — **Marcus Webb**: Adjust CI cache keys for node modules behind feature flag
 - `2023-05-03T10:49:54Z` — **Elena Rossi**: feat: Add department model and CRUD routes
 - `2023-05-03T11:32:02Z` — **Elena Rossi**: chore: Sync .env.example with new auth vars for multi-tenant path
 - `2023-05-03T13:21:23Z` — **Sofia Park**: Fix JWT expiry skew between api nodes
@@ -44,3 +43,4 @@ Progress: 7626 / 37897
 - `2023-05-04T12:47:56Z` — **Noah Okonkwo**: feat: Add tenant context resolver from JWT claims
 - `2023-05-04T13:14:49Z` — **Noah Okonkwo**: Fix prisma client singleton hot-reload leak
 - `2023-05-04T13:40:28Z` — **Noah Okonkwo**: fix: Fix CORS credentials for local web origin after incident review
+- `2023-05-04T14:00:18Z` — **Hannah Lind**: Add composite index on users.email in API gateway
