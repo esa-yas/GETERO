@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7623
-- when: 2023-05-04T11:49:53Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 7624
+- when: 2023-05-04T12:47:56Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor tenant middleware shared helper behind feature flag
-- checksum: c87c4bf1f7fe5aacbf68bf4d82982100b5e0bf4e4251cbea64a6b5215fb3494d
+- kind: feat
+- message: feat: Add tenant context resolver from JWT claims
+- checksum: 7c307932c2b866d750d1908156255c968edf6cb5fd450dfdf8532aeea5d40bc3
