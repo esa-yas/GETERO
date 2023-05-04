@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7614
-- when: 2023-05-04T08:53:33Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 7615
+- when: 2023-05-04T08:57:27Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: security
-- message: Sanitize error messages in production mode across packages
-- checksum: f4eda6a9553f4e41bef847c5cda5fac3b64a34ae6c5a8dffdec3c75eb9865b17
+- kind: fix
+- message: Fix unique email constraint across tenants
+- checksum: 418c90e92cb62b738c79d17adaa07b303140c540700fe2f4c6124b95a913ad21
