@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7629
-- when: 2023-05-04T15:04:33Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 7630
+- when: 2023-05-04T15:05:03Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix department soft-delete filtering across packages
-- checksum: 4b72aacc3e7749ff3ab2834c1dda96c12eca594f468c8a81d5b8b0f24d4b3b1b
+- kind: feat
+- message: feat: Add login page and auth form validation with better error codes
+- checksum: 0acf9336e70b31e22c217c601d1cb8ff4140d9613f2015e344d4d886c306b14c
