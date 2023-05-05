@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7668
-- when: 2023-05-05T16:02:01Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 7669
+- when: 2023-05-05T18:24:34Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add auth login happy-path test
-- checksum: 2ab73cd6601c6517b0427be8ec55094212686a4f7ee9f0499cb4ca2638aecd95
+- kind: fix
+- message: Fix unique email constraint across tenants in API gateway
+- checksum: b71b1e5493fc1612a5016b5fa6fc69338994f6238aa7451a3c256bcb8aa7f77f
