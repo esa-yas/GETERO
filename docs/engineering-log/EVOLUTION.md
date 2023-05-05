@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7664 / 37897
+Progress: 7665 / 37897
 
-- `2023-05-04T13:14:49Z` — **Noah Okonkwo**: Fix prisma client singleton hot-reload leak
 - `2023-05-04T13:40:28Z` — **Noah Okonkwo**: fix: Fix CORS credentials for local web origin after incident review
 - `2023-05-04T14:00:18Z` — **Hannah Lind**: Add composite index on users.email in API gateway
 - `2023-05-04T14:38:37Z` — **Hannah Lind**: docs: Document architecture decision for monorepo with better error codes
@@ -44,3 +43,4 @@ Progress: 7664 / 37897
 - `2023-05-05T12:50:23Z` — **Leo Petrov**: Clarify local development bootstrap steps in API gateway
 - `2023-05-05T13:13:40Z` — **Noah Okonkwo**: Add RBAC deny-path coverage
 - `2023-05-05T13:13:54Z` — **Leo Petrov**: chore: Sync .env.example with new auth vars
+- `2023-05-05T13:48:52Z` — **Marcus Webb**: Enforce helmet security headers on API in API gateway

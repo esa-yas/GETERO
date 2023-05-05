@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7664
-- when: 2023-05-05T13:13:54Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 7665
+- when: 2023-05-05T13:48:52Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Sync .env.example with new auth vars
-- checksum: dbb6827437b660fce417de4105ee6de85d6379501b9218cf847a93aeb01f2da6
+- kind: security
+- message: Enforce helmet security headers on API in API gateway
+- checksum: 18deb78111d9918e71b6bad5d7c967ed2d9b376e5b3ec0f8812df1d4dfd6ee09
