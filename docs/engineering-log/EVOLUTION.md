@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7653 / 37897
+Progress: 7654 / 37897
 
-- `2023-05-04T08:53:33Z` — **Priya Nair**: Sanitize error messages in production mode across packages
 - `2023-05-04T08:57:27Z` — **Noah Okonkwo**: Fix unique email constraint across tenants
 - `2023-05-04T09:10:51Z` — **Riley Brooks**: fix: Fix department soft-delete filtering
 - `2023-05-04T09:11:44Z` — **Leo Petrov**: feat: Add audit log table and write helper
@@ -44,3 +43,4 @@ Progress: 7653 / 37897
 - `2023-05-05T08:22:04Z` — **Ava Chen**: Add JWT access token issuance in API gateway
 - `2023-05-05T08:36:55Z` — **Jonah Blake**: Fix prisma client singleton hot-reload leak behind feature flag
 - `2023-05-05T09:19:08Z` — **Priya Nair**: Rotate default JWT secrets in examples only
+- `2023-05-05T09:55:07Z` — **Priya Nair**: Sync .env.example with new auth vars with better error codes
