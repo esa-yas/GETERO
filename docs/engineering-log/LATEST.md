@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7662
-- when: 2023-05-05T12:50:23Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 7663
+- when: 2023-05-05T13:13:40Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: docs
-- message: Clarify local development bootstrap steps in API gateway
-- checksum: 44e2852912f4236df819e5b8d00eca8f4197dc2a35394f34ce948a7b3861f6d5
+- kind: test
+- message: Add RBAC deny-path coverage
+- checksum: 7850cc5f7cd978ade4379a8579c203371b4be2a76862afeec9561e38ee87eb82
