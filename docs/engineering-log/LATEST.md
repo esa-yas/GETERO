@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7651
-- when: 2023-05-05T08:22:04Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 7652
+- when: 2023-05-05T08:36:55Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: feat
-- message: Add JWT access token issuance in API gateway
-- checksum: 509a8cdb19dfb8f42397b347eeaa439641314c92366249fa41f3d75e3105622d
+- kind: fix
+- message: Fix prisma client singleton hot-reload leak behind feature flag
+- checksum: 0344046f6c2d4a57edf146dcc0c231b0731384b0ac505ed210abff27318f7d0f
