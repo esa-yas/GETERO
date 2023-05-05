@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7656
-- when: 2023-05-05T10:12:16Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 7657
+- when: 2023-05-05T10:36:38Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix unique email constraint across tenants
-- checksum: 5cb56224f62fe76ffef522febdc0681a9196b07c3a53933819f5f43dd94695ac
+- kind: refactor
+- message: refactor: Extract pagination utility for list endpoints in API gateway
+- checksum: 25ea9fd81b0ee9afa7cdfb56e1dabad3122930fee52149aaa7cf3afebce59252
