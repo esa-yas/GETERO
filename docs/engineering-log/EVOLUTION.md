@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7669 / 37897
+Progress: 7670 / 37897
 
-- `2023-05-04T15:05:03Z` — **Diego Alvarez**: feat: Add login page and auth form validation with better error codes
 - `2023-05-04T15:23:02Z` — **Noah Okonkwo**: fix: Fix department soft-delete filtering behind feature flag
 - `2023-05-04T15:46:05Z` — **Jonah Blake**: chore: Sync .env.example with new auth vars across packages
 - `2023-05-04T15:51:42Z` — **Amira Hassan**: fix: Fix department soft-delete filtering
@@ -44,3 +43,4 @@ Progress: 7669 / 37897
 - `2023-05-05T14:38:32Z` — **Sofia Park**: Add auth login happy-path test
 - `2023-05-05T16:02:01Z` — **Kai Nakamura**: test: Add auth login happy-path test
 - `2023-05-05T18:24:34Z` — **Leo Petrov**: Fix unique email constraint across tenants in API gateway
+- `2023-05-05T19:39:21Z` — **Grace Osei**: fix: Fix CORS credentials for local web origin
