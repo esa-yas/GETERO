@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7647
-- when: 2023-05-05T06:07:20Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 7648
+- when: 2023-05-05T06:43:41Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix session refresh race on concurrent tabs after incident review
-- checksum: aed16bddd733c6a78a012edc4b772fde8b9052806f17cdebea7575d0f675cd3b
+- kind: perf
+- message: perf: Reduce N+1 on team member listing
+- checksum: 66a29f05972458e90b30972d3fcc416f8c8855b350545f0680d7081351f1ebf9
