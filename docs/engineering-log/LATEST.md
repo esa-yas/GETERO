@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7644
-- when: 2023-05-05T01:20:00Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 7645
+- when: 2023-05-05T02:49:53Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: chore
-- message: Adjust CI cache keys for node modules
-- checksum: 8e8fabee0612a3a730556a627f12469e94fc07977ec7e71ff698dc0ca7fcc446
+- kind: fix
+- message: Fix missing index on audit_logs.created_at in API gateway
+- checksum: 37d3eb6756ee4745783ecb32e8803b34d0c78e9c59d588ad905540ed670fa9a0
