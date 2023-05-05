@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7655
-- when: 2023-05-05T09:55:15Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 7656
+- when: 2023-05-05T10:12:16Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Restructure packages shared types layout in API gateway
-- checksum: 884a7c31d1fff80443a1e583b4fe4a9ef191db1eab788ef965f32c846d345cb2
+- kind: fix
+- message: Fix unique email constraint across tenants
+- checksum: 5cb56224f62fe76ffef522febdc0681a9196b07c3a53933819f5f43dd94695ac
