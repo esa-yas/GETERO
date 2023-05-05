@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7670
-- when: 2023-05-05T19:39:21Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 7671
+- when: 2023-05-05T20:30:14Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix CORS credentials for local web origin
-- checksum: 0f8001833f0a912be0f63114bf1b1820c3eea09c28c64cf770b482597f052602
+- kind: feat
+- message: feat: Add environment config validation with zod
+- checksum: 88e29d6e3701fdf28eb7ef7e1b30ac225a11b9f97a16f16e474322710f5b38e3
