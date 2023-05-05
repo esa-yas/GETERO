@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7659 / 37897
+Progress: 7660 / 37897
 
-- `2023-05-04T10:30:22Z` — **Priya Nair**: docs: Clarify local development bootstrap steps after incident review
 - `2023-05-04T11:18:18Z` — **Elena Rossi**: Clarify local development bootstrap steps
 - `2023-05-04T11:37:22Z` — **Sofia Park**: Add login page and auth form validation
 - `2023-05-04T11:49:53Z` — **Priya Nair**: refactor: Refactor tenant middleware shared helper behind feature flag
@@ -44,3 +43,4 @@ Progress: 7659 / 37897
 - `2023-05-05T10:36:38Z` — **Diego Alvarez**: refactor: Extract pagination utility for list endpoints in API gateway
 - `2023-05-05T11:39:43Z` — **Hannah Lind**: Add tenant context resolver from JWT claims in API gateway
 - `2023-05-05T11:57:20Z` — **Kai Nakamura**: Add unit tests for password hashing helpers
+- `2023-05-05T12:01:21Z` — **Jonah Blake**: fix: Fix JWT expiry skew between api nodes (#8660)
