@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7650
-- when: 2023-05-05T07:51:05Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 7651
+- when: 2023-05-05T08:22:04Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: security
-- message: security: Harden password policy validation after incident review
-- checksum: 6f8ec3f81b1af373dd75c9580e7c4531a20aadcc594e589b4a1cf98f01e8a971
+- kind: feat
+- message: Add JWT access token issuance in API gateway
+- checksum: 509a8cdb19dfb8f42397b347eeaa439641314c92366249fa41f3d75e3105622d
