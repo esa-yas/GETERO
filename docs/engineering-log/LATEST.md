@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7657
-- when: 2023-05-05T10:36:38Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 7658
+- when: 2023-05-05T11:39:43Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Extract pagination utility for list endpoints in API gateway
-- checksum: 25ea9fd81b0ee9afa7cdfb56e1dabad3122930fee52149aaa7cf3afebce59252
+- kind: feat
+- message: Add tenant context resolver from JWT claims in API gateway
+- checksum: b8211f741da3962791afd33de9b8c88f9c1bc70aecfc31804709ba9ef340c43e
