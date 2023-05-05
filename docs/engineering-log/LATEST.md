@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7652
-- when: 2023-05-05T08:36:55Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 7653
+- when: 2023-05-05T09:19:08Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix prisma client singleton hot-reload leak behind feature flag
-- checksum: 0344046f6c2d4a57edf146dcc0c231b0731384b0ac505ed210abff27318f7d0f
+- kind: security
+- message: Rotate default JWT secrets in examples only
+- checksum: 47cf98078f3ff1398f0c6f2bc6907a1b04c3a1d6ee9d671f05a90e38e6c5926a
