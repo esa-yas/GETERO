@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7661 / 37897
+Progress: 7662 / 37897
 
-- `2023-05-04T11:37:22Z` — **Sofia Park**: Add login page and auth form validation
 - `2023-05-04T11:49:53Z` — **Priya Nair**: refactor: Refactor tenant middleware shared helper behind feature flag
 - `2023-05-04T12:47:56Z` — **Noah Okonkwo**: feat: Add tenant context resolver from JWT claims
 - `2023-05-04T13:14:49Z` — **Noah Okonkwo**: Fix prisma client singleton hot-reload leak
@@ -44,3 +43,4 @@ Progress: 7661 / 37897
 - `2023-05-05T11:57:20Z` — **Kai Nakamura**: Add unit tests for password hashing helpers
 - `2023-05-05T12:01:21Z` — **Jonah Blake**: fix: Fix JWT expiry skew between api nodes (#8660)
 - `2023-05-05T12:01:30Z` — **Jonah Blake**: Extract pagination utility for list endpoints behind feature flag
+- `2023-05-05T12:50:23Z` — **Leo Petrov**: Clarify local development bootstrap steps in API gateway

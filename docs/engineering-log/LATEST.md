@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7661
-- when: 2023-05-05T12:01:30Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 7662
+- when: 2023-05-05T12:50:23Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: refactor
-- message: Extract pagination utility for list endpoints behind feature flag
-- checksum: 617f6374aa99d9715ccc8b24cfa0376a43737413d8f7e1140476b1826217df96
+- kind: docs
+- message: Clarify local development bootstrap steps in API gateway
+- checksum: 44e2852912f4236df819e5b8d00eca8f4197dc2a35394f34ce948a7b3861f6d5
