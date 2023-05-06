@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7672 / 37897
+Progress: 7673 / 37897
 
-- `2023-05-04T15:51:42Z` — **Amira Hassan**: fix: Fix department soft-delete filtering
 - `2023-05-04T16:05:40Z` — **Hannah Lind**: refactor: Simplify organization repository queries (#8634)
 - `2023-05-04T18:07:21Z` — **Riley Brooks**: Fix prisma client singleton hot-reload leak across packages
 - `2023-05-04T18:35:51Z` — **Leo Petrov**: Add JWT access token issuance after incident review
@@ -44,3 +43,4 @@ Progress: 7672 / 37897
 - `2023-05-05T19:39:21Z` — **Grace Osei**: fix: Fix CORS credentials for local web origin
 - `2023-05-05T20:30:14Z` — **Amira Hassan**: feat: Add environment config validation with zod
 - `2023-05-06T07:14:15Z` — **Elena Rossi**: Add initial Prisma schema for organizations
+- `2023-05-06T13:46:22Z` — **Jonah Blake**: Fix missing index on audit_logs.created_at
