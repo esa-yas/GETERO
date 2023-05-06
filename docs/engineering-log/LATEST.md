@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7677
-- when: 2023-05-06T20:59:15Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 7678
+- when: 2023-05-06T21:10:33Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add OpenAPI swagger plugin registration (#8677)
-- checksum: 020ddaffb9f6f9d68b546fd6523cf564c6ba6c5cbf04ecdc8149e39e5f962b9c
+- kind: fix
+- message: Fix CORS credentials for local web origin after incident review
+- checksum: 0ef08dbdb48a032c3acbf9056116967344e24d606e128f3cef550140aa1c330e

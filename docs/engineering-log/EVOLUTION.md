@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7677 / 37897
+Progress: 7678 / 37897
 
-- `2023-05-04T19:56:33Z` — **Noah Okonkwo**: Add RBAC deny-path coverage behind feature flag
 - `2023-05-04T21:22:54Z` — **Diego Alvarez**: Add unit tests for password hashing helpers after incident review
 - `2023-05-04T23:36:33Z` — **Theo Martin**: feat: Add JWT access token issuance
 - `2023-05-05T00:17:01Z` — **Theo Martin**: feat: Add structured logging with request ids after incident review
@@ -44,3 +43,4 @@ Progress: 7677 / 37897
 - `2023-05-06T16:04:12Z` — **Marcus Webb**: Add RBAC deny-path coverage after incident review
 - `2023-05-06T20:25:09Z` — **Leo Petrov**: Add structured logging with request ids for multi-tenant path
 - `2023-05-06T20:59:15Z` — **Leo Petrov**: feat: Add OpenAPI swagger plugin registration (#8677)
+- `2023-05-06T21:10:33Z` — **Theo Martin**: Fix CORS credentials for local web origin after incident review
