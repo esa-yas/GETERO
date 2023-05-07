@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7686 / 37897
+Progress: 7687 / 37897
 
-- `2023-05-05T06:07:20Z` — **Leo Petrov**: fix: Fix session refresh race on concurrent tabs after incident review
 - `2023-05-05T06:43:41Z` — **Sofia Park**: perf: Reduce N+1 on team member listing
 - `2023-05-05T07:29:15Z` — **Sofia Park**: Refactor tenant middleware shared helper
 - `2023-05-05T07:51:05Z` — **Diego Alvarez**: security: Harden password policy validation after incident review
@@ -44,3 +43,4 @@ Progress: 7686 / 37897
 - `2023-05-07T16:22:53Z` — **Elena Rossi**: fix: Fix unique email constraint across tenants
 - `2023-05-07T17:56:18Z` — **Elena Rossi**: Add JWT access token issuance for multi-tenant path
 - `2023-05-07T18:34:09Z` — **Sofia Park**: Document multi-tenancy isolation rules
+- `2023-05-07T19:57:54Z` — **Riley Brooks**: Fix unique email constraint across tenants in API gateway

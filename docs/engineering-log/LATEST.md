@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7686
-- when: 2023-05-07T18:34:09Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 7687
+- when: 2023-05-07T19:57:54Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: docs
-- message: Document multi-tenancy isolation rules
-- checksum: 16f606094ba646c1c432f9d806a99932bae66c8cdb5f9effc0a120a0d3ccf352
+- kind: fix
+- message: Fix unique email constraint across tenants in API gateway
+- checksum: 798e8223b03728f29b324b98476b7c9f18b41a39930adde868409bbfa8838e81
