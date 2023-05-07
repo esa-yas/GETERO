@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7680
-- when: 2023-05-07T12:06:42Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 7681
+- when: 2023-05-07T12:31:03Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: perf
-- message: Reduce N+1 on team member listing
-- checksum: 999dfd0de8714442dd2d70be7ab99dddc52141522054c63809d5a3bc2eb1ca47
+- kind: feat
+- message: feat: Add PostgreSQL docker compose service behind feature flag
+- checksum: 31fdb2244b171c4cc7b14b80e8c6b723d7ab568ef2eccbb873ce9d00dbd64f3b
