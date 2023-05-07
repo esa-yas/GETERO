@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7682
-- when: 2023-05-07T12:36:54Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 7683
+- when: 2023-05-07T15:38:50Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Upgrade TypeScript toolchain
-- checksum: 4c9dc8ce7b362bc0f9077947bda12a6381d6efe103009ec29339011fd0eeac66
+- kind: feat
+- message: feat: Add refresh token rotation scaffold for multi-tenant path
+- checksum: 9598ddc95cc31322a3cf284ae69ed0ce5284d60642fe7f977686d4e4e9053a86
