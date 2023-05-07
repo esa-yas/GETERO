@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7685
-- when: 2023-05-07T17:56:18Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 7686
+- when: 2023-05-07T18:34:09Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: feat
-- message: Add JWT access token issuance for multi-tenant path
-- checksum: e29c83c0d30e61605b7face7d2c6e25715faee8a7c2d0e1abf622553c55d52fc
+- kind: docs
+- message: Document multi-tenancy isolation rules
+- checksum: 16f606094ba646c1c432f9d806a99932bae66c8cdb5f9effc0a120a0d3ccf352
