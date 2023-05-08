@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7697
-- when: 2023-05-08T11:30:50Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 7698
+- when: 2023-05-08T11:33:25Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix missing index on audit_logs.created_at
-- checksum: 2bf58b15f724c95c77b6bb11801611547768ad893a1d1e8c90b3251bc9b67056
+- kind: feat
+- message: Add Next.js app shell and routing
+- checksum: ff2db275c8a30be401dbd120b857fc647b471cc0185dc520cccd5de35a7bc76f
