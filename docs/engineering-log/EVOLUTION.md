@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7717 / 37897
+Progress: 7718 / 37897
 
-- `2023-05-06T21:10:33Z` — **Theo Martin**: Fix CORS credentials for local web origin after incident review
 - `2023-05-07T10:07:27Z` — **Amira Hassan**: feat: Add monorepo workspace bootstrap
 - `2023-05-07T12:06:42Z` — **Ava Chen**: Reduce N+1 on team member listing
 - `2023-05-07T12:31:03Z` — **Riley Brooks**: feat: Add PostgreSQL docker compose service behind feature flag
@@ -44,3 +43,4 @@ Progress: 7717 / 37897
 - `2023-05-08T19:53:21Z` — **Theo Martin**: Fix missing index on audit_logs.created_at (#8715)
 - `2023-05-08T20:06:50Z` — **Noah Okonkwo**: security: Enforce helmet security headers on API
 - `2023-05-08T20:31:20Z` — **Leo Petrov**: Fix department soft-delete filtering
+- `2023-05-08T20:51:05Z` — **Theo Martin**: Fix invite token expiry timezone bug in API gateway
