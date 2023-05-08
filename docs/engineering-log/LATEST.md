@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7706
-- when: 2023-05-08T14:50:12Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 7707
+- when: 2023-05-08T16:05:39Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add organization create/list API
-- checksum: 986ded8b0a365a23e62bbd731efc0c1ddfff11196537de65801d1cd24ef404b1
+- kind: test
+- message: test: Add auth login happy-path test (#8707)
+- checksum: 27c51ef747e3a12d5d72e3fe4bfc0f1f3d9a344acaab98c7eb519f2859cd4d83
