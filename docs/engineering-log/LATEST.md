@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7713
-- when: 2023-05-08T17:59:45Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 7714
+- when: 2023-05-08T19:35:30Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: test
-- message: Add integration test for health endpoints (#8713)
-- checksum: f654133dd1e2f589b54dbf36df857e01acd831c416b6a9c1af4866af6a7bea7b
+- kind: security
+- message: security: Sanitize error messages in production mode after incident review
+- checksum: a565b73ef66a91fb74c16660397aaeb483ebb920544c0f64c4ff83599b3fbc47
