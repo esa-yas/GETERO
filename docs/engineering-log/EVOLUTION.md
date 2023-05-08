@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7720 / 37897
+Progress: 7721 / 37897
 
-- `2023-05-07T12:31:03Z` — **Riley Brooks**: feat: Add PostgreSQL docker compose service behind feature flag
 - `2023-05-07T12:36:54Z` — **Ava Chen**: chore: Upgrade TypeScript toolchain
 - `2023-05-07T15:38:50Z` — **Jonah Blake**: feat: Add refresh token rotation scaffold for multi-tenant path
 - `2023-05-07T16:22:53Z` — **Elena Rossi**: fix: Fix unique email constraint across tenants
@@ -44,3 +43,4 @@ Progress: 7720 / 37897
 - `2023-05-08T20:51:05Z` — **Theo Martin**: Fix invite token expiry timezone bug in API gateway
 - `2023-05-08T21:03:48Z` — **Jonah Blake**: Document architecture decision for monorepo with better error codes
 - `2023-05-08T21:20:24Z` — **Grace Osei**: chore: Upgrade TypeScript toolchain
+- `2023-05-08T22:14:22Z` — **Amira Hassan**: Fix session refresh race on concurrent tabs (#8721)
