@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7705
+- commit_index: 7706
 - when: 2023-05-08T14:50:12Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Optimize organization membership lookup across packages
-- checksum: cf27f0db4c54c6d689e3a654349cac3830ea96db84822f2eba8a8c6bf83e028c
+- kind: feat
+- message: feat: Add organization create/list API
+- checksum: 986ded8b0a365a23e62bbd731efc0c1ddfff11196537de65801d1cd24ef404b1
