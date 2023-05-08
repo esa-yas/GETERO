@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7701 / 37897
+Progress: 7702 / 37897
 
-- `2023-05-05T12:50:23Z` — **Leo Petrov**: Clarify local development bootstrap steps in API gateway
 - `2023-05-05T13:13:40Z` — **Noah Okonkwo**: Add RBAC deny-path coverage
 - `2023-05-05T13:13:54Z` — **Leo Petrov**: chore: Sync .env.example with new auth vars
 - `2023-05-05T13:48:52Z` — **Marcus Webb**: Enforce helmet security headers on API in API gateway
@@ -44,3 +43,4 @@ Progress: 7701 / 37897
 - `2023-05-08T11:38:35Z` — **Grace Osei**: chore: Upgrade TypeScript toolchain
 - `2023-05-08T11:43:31Z` — **Grace Osei**: Rotate default JWT secrets in examples only in API gateway
 - `2023-05-08T11:45:29Z` — **Kai Nakamura**: refactor: Simplify organization repository queries after incident review
+- `2023-05-08T11:46:50Z` — **Elena Rossi**: docs: Update contributing guidelines for API modules behind feature flag
