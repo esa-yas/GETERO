@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7711
-- when: 2023-05-08T17:40:14Z
+- commit_index: 7712
+- when: 2023-05-08T17:42:19Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor tenant middleware shared helper in API gateway
-- checksum: ed8ac3c2c4be765e4cfd3f252679830effed9545bf4b8416f2e7340a3bd35e53
+- kind: fix
+- message: fix: Fix department soft-delete filtering behind feature flag
+- checksum: c929386f5aa2b27e166d0930be766d61cc367dbee16c4ed6a73b5329bd3475a8
