@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7716
-- when: 2023-05-08T20:06:50Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 7717
+- when: 2023-05-08T20:31:20Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: security
-- message: security: Enforce helmet security headers on API
-- checksum: a576672b08c0578d10f8607cc3ea2c0fdf33b881ee25f62e824b60451c066f04
+- kind: fix
+- message: Fix department soft-delete filtering
+- checksum: 910d46ec2e6b40268396aa372ec62ecef3620a3fb56e8d27c3afcd00fda1abb7
