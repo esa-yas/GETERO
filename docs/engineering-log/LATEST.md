@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7690
-- when: 2023-05-08T07:51:34Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 7691
+- when: 2023-05-08T08:29:47Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: feat
-- message: Add structured logging with request ids
-- checksum: 0aefe2363e27ee9bf677ab2489a14b19ef5f5598dbaa34f3ba97aeca10e4fa70
+- kind: docs
+- message: Document architecture decision for monorepo behind feature flag
+- checksum: 706ba9b0c1abd96448b57cfe8bee0b6dcc9910c2fd7d96e652717dbd83feda86
