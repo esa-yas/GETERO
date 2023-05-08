@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7710
-- when: 2023-05-08T17:21:09Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 7711
+- when: 2023-05-08T17:40:14Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add activity tracking event emitter after incident review
-- checksum: 12245e6399e53fed499fa4fedf1579a0f0a774f91ce9e7d24c599e0b56862105
+- kind: refactor
+- message: refactor: Refactor tenant middleware shared helper in API gateway
+- checksum: ed8ac3c2c4be765e4cfd3f252679830effed9545bf4b8416f2e7340a3bd35e53
