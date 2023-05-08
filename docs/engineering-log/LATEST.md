@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7712
-- when: 2023-05-08T17:42:19Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 7713
+- when: 2023-05-08T17:59:45Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix department soft-delete filtering behind feature flag
-- checksum: c929386f5aa2b27e166d0930be766d61cc367dbee16c4ed6a73b5329bd3475a8
+- kind: test
+- message: Add integration test for health endpoints (#8713)
+- checksum: f654133dd1e2f589b54dbf36df857e01acd831c416b6a9c1af4866af6a7bea7b
