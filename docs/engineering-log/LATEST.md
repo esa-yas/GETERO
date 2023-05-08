@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7715
-- when: 2023-05-08T19:53:21Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 7716
+- when: 2023-05-08T20:06:50Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix missing index on audit_logs.created_at (#8715)
-- checksum: e0acb66bc3b5d438d5c67d4808c839e23d72128837fb957632e0416eb9b8b15d
+- kind: security
+- message: security: Enforce helmet security headers on API
+- checksum: a576672b08c0578d10f8607cc3ea2c0fdf33b881ee25f62e824b60451c066f04
