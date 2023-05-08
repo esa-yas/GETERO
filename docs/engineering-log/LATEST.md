@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7698
-- when: 2023-05-08T11:33:25Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 7699
+- when: 2023-05-08T11:38:35Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: feat
-- message: Add Next.js app shell and routing
-- checksum: ff2db275c8a30be401dbd120b857fc647b471cc0185dc520cccd5de35a7bc76f
+- kind: chore
+- message: chore: Upgrade TypeScript toolchain
+- checksum: cb5759b9b27e07aca48ef99d634eeb9ec5e49b85aafadbbc46fe1dc75e2d168d
