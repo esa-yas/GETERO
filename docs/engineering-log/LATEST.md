@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7707
-- when: 2023-05-08T16:05:39Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 7708
+- when: 2023-05-08T16:09:30Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add auth login happy-path test (#8707)
-- checksum: 27c51ef747e3a12d5d72e3fe4bfc0f1f3d9a344acaab98c7eb519f2859cd4d83
+- kind: feat
+- message: feat: Add JWT access token issuance
+- checksum: 2838a1e6b0030780a49bd6ce43008def1dc5c0275b0aa230507cfd1844ee348e
