@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7719
-- when: 2023-05-08T21:03:48Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 7720
+- when: 2023-05-08T21:20:24Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: docs
-- message: Document architecture decision for monorepo with better error codes
-- checksum: 891c94ad281951a94595272a6c4c6fab57998d6ec3561dc9102a0c06bd65ba13
+- kind: chore
+- message: chore: Upgrade TypeScript toolchain
+- checksum: c8e6c999e86c74462749c67ae96dcd762ec9faf0a6da974fa3734ad68ad997f4
