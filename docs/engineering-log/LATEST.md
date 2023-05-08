@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7688
-- when: 2023-05-08T02:27:26Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 7689
+- when: 2023-05-08T04:32:45Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix password hash comparison timing leak path
-- checksum: d3ad1bc5041b3cdcd87790307125a2386136ded432494ccb66ce929007dcfc35
+- kind: security
+- message: security: Rotate default JWT secrets in examples only
+- checksum: fb6f0edb1b72d034101b77cd75621f4289503c59878c682107ac064455719763
