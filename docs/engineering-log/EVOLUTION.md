@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7695 / 37897
+Progress: 7696 / 37897
 
-- `2023-05-05T10:12:16Z` — **Jonah Blake**: Fix unique email constraint across tenants
 - `2023-05-05T10:36:38Z` — **Diego Alvarez**: refactor: Extract pagination utility for list endpoints in API gateway
 - `2023-05-05T11:39:43Z` — **Hannah Lind**: Add tenant context resolver from JWT claims in API gateway
 - `2023-05-05T11:57:20Z` — **Kai Nakamura**: Add unit tests for password hashing helpers
@@ -44,3 +43,4 @@ Progress: 7695 / 37897
 - `2023-05-08T08:53:10Z` — **Elena Rossi**: feat: Add RBAC middleware for protected routes
 - `2023-05-08T09:10:17Z` — **Marcus Webb**: feat: Add tenant context resolver from JWT claims
 - `2023-05-08T09:22:14Z` — **Marcus Webb**: feat: Add environment config validation with zod after incident review
+- `2023-05-08T10:33:33Z` — **Riley Brooks**: Refactor tenant middleware shared helper (#8696)
