@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7692 / 37897
+Progress: 7693 / 37897
 
-- `2023-05-05T09:19:08Z` — **Priya Nair**: Rotate default JWT secrets in examples only
 - `2023-05-05T09:55:07Z` — **Priya Nair**: Sync .env.example with new auth vars with better error codes
 - `2023-05-05T09:55:15Z` — **Marcus Webb**: refactor: Restructure packages shared types layout in API gateway
 - `2023-05-05T10:12:16Z` — **Jonah Blake**: Fix unique email constraint across tenants
@@ -44,3 +43,4 @@ Progress: 7692 / 37897
 - `2023-05-08T07:51:34Z` — **Noah Okonkwo**: Add structured logging with request ids
 - `2023-05-08T08:29:47Z` — **Priya Nair**: Document architecture decision for monorepo behind feature flag
 - `2023-05-08T08:48:02Z` — **Riley Brooks**: Enforce helmet security headers on API in API gateway
+- `2023-05-08T08:53:10Z` — **Elena Rossi**: feat: Add RBAC middleware for protected routes
