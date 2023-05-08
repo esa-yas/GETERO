@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7689
-- when: 2023-05-08T04:32:45Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 7690
+- when: 2023-05-08T07:51:34Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: security
-- message: security: Rotate default JWT secrets in examples only
-- checksum: fb6f0edb1b72d034101b77cd75621f4289503c59878c682107ac064455719763
+- kind: feat
+- message: Add structured logging with request ids
+- checksum: 0aefe2363e27ee9bf677ab2489a14b19ef5f5598dbaa34f3ba97aeca10e4fa70
