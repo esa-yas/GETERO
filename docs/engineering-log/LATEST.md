@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7696
-- when: 2023-05-08T10:33:33Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 7697
+- when: 2023-05-08T11:30:50Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor tenant middleware shared helper (#8696)
-- checksum: 8dbac525bc9d358e6743d7d74f4f41a0c8dee016c9057c0b3dd9804876114256
+- kind: fix
+- message: Fix missing index on audit_logs.created_at
+- checksum: 2bf58b15f724c95c77b6bb11801611547768ad893a1d1e8c90b3251bc9b67056
