@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7691
-- when: 2023-05-08T08:29:47Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 7692
+- when: 2023-05-08T08:48:02Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: docs
-- message: Document architecture decision for monorepo behind feature flag
-- checksum: 706ba9b0c1abd96448b57cfe8bee0b6dcc9910c2fd7d96e652717dbd83feda86
+- kind: security
+- message: Enforce helmet security headers on API in API gateway
+- checksum: 0019712dcc7f975c3995f20e2a9ff9016c3d43e1b8d956c574953cbadc708a1c
