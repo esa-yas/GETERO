@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7727
-- when: 2023-05-09T04:49:42Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 7728
+- when: 2023-05-09T07:57:23Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: chore
-- message: Adjust CI cache keys for node modules behind feature flag
-- checksum: 6b4a4d54cbeb6ccc9f4d476dbae4911756bb79b0a14b1ef54ec0f8d7b7f5d9f6
+- kind: feat
+- message: Add environment config validation with zod behind feature flag
+- checksum: 8b644a997ef787e6c06ebd88a4e071c39a69a30189515611bf317c55077a5211
