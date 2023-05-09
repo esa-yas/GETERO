@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7733
-- when: 2023-05-09T13:45:39Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 7734
+- when: 2023-05-09T15:21:28Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add RBAC middleware for protected routes for multi-tenant path
-- checksum: 5a43e82f5b209957f7798bd01a90819782c269f86ef320fc9ab0085ea58fd6bf
+- message: feat: Add initial Prisma schema for organizations
+- checksum: a5f3fa6e4549bee84b15f695f311e5fab6a202f522dbff48c7a7738c06a1a514
