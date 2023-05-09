@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7725
-- when: 2023-05-09T03:08:16Z
+- commit_index: 7726
+- when: 2023-05-09T04:41:58Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add OpenAPI swagger plugin registration
-- checksum: 86f5ada6a9ed8e536042dad2a3c15e0f7e59daedd3b25292cc9fedaae56ea0af
+- message: feat: Add team membership association table
+- checksum: e1ddb996a3af933461c3adbe2c722c84fbf5823898f4ac6aaeeff963b84d64a9
