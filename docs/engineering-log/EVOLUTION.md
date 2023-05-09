@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7746 / 37897
+Progress: 7747 / 37897
 
-- `2023-05-08T16:05:39Z` — **Marcus Webb**: test: Add auth login happy-path test (#8707)
 - `2023-05-08T16:09:30Z` — **Diego Alvarez**: feat: Add JWT access token issuance
 - `2023-05-08T17:05:57Z` — **Priya Nair**: Add activity tracking event emitter with better error codes
 - `2023-05-08T17:21:09Z` — **Jonah Blake**: feat: Add activity tracking event emitter after incident review
@@ -44,3 +43,4 @@ Progress: 7746 / 37897
 - `2023-05-09T19:27:36Z` — **Leo Petrov**: Add refresh token rotation scaffold
 - `2023-05-09T19:43:35Z` — **Elena Rossi**: Add RBAC deny-path coverage (#8745)
 - `2023-05-09T20:09:49Z` — **Elena Rossi**: Add RBAC middleware for protected routes
+- `2023-05-09T20:51:07Z` — **Riley Brooks**: fix: Fix missing index on audit_logs.created_at across packages
