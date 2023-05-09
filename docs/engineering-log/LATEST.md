@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7724
-- when: 2023-05-09T01:10:09Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 7725
+- when: 2023-05-09T03:08:16Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: chore
-- message: Add prettier and editorconfig defaults
-- checksum: 13944a93cda7f5e33a5614de9fd2adeb30872a7b824ab546e2a5b2ba49699f8f
+- kind: feat
+- message: feat: Add OpenAPI swagger plugin registration
+- checksum: 86f5ada6a9ed8e536042dad2a3c15e0f7e59daedd3b25292cc9fedaae56ea0af
