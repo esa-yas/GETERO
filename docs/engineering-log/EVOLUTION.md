@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7737 / 37897
+Progress: 7738 / 37897
 
-- `2023-05-08T11:33:25Z` — **Kai Nakamura**: Add Next.js app shell and routing
 - `2023-05-08T11:38:35Z` — **Grace Osei**: chore: Upgrade TypeScript toolchain
 - `2023-05-08T11:43:31Z` — **Grace Osei**: Rotate default JWT secrets in examples only in API gateway
 - `2023-05-08T11:45:29Z` — **Kai Nakamura**: refactor: Simplify organization repository queries after incident review
@@ -44,3 +43,4 @@ Progress: 7737 / 37897
 - `2023-05-09T15:23:58Z` — **Jonah Blake**: feat: Add JWT access token issuance
 - `2023-05-09T15:52:06Z` — **Theo Martin**: test: Add organization isolation query tests
 - `2023-05-09T16:14:22Z` — **Leo Petrov**: Add OpenAPI swagger plugin registration behind feature flag
+- `2023-05-09T16:39:29Z` — **Elena Rossi**: docs: Document multi-tenancy isolation rules in API gateway
