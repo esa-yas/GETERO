@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7741
-- when: 2023-05-09T18:18:39Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 7742
+- when: 2023-05-09T18:29:08Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add PostgreSQL docker compose service
-- checksum: 14f648b9d2370d1f1954b34a1ee0c66e8ddc4c25eec6a3edb05299b412448da8
+- kind: docs
+- message: docs: Add ADR for JWT session strategy behind feature flag
+- checksum: 7a588c164f2f4b58c576080ed0941aa6cff6df96b79be5e51b309f88e84b930d
