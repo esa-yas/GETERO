@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7732
-- when: 2023-05-09T12:57:51Z
+- commit_index: 7733
+- when: 2023-05-09T13:45:39Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Sync .env.example with new auth vars (#8732)
-- checksum: 531c22ff0ee3509e4727dc88f2af05a3d4113a89dacd559e311626c7bef1d7d6
+- kind: feat
+- message: feat: Add RBAC middleware for protected routes for multi-tenant path
+- checksum: 5a43e82f5b209957f7798bd01a90819782c269f86ef320fc9ab0085ea58fd6bf
