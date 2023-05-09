@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7726 / 37897
+Progress: 7727 / 37897
 
-- `2023-05-07T19:57:54Z` — **Riley Brooks**: Fix unique email constraint across tenants in API gateway
 - `2023-05-08T02:27:26Z` — **Sofia Park**: Fix password hash comparison timing leak path
 - `2023-05-08T04:32:45Z` — **Elena Rossi**: security: Rotate default JWT secrets in examples only
 - `2023-05-08T07:51:34Z` — **Noah Okonkwo**: Add structured logging with request ids
@@ -44,3 +43,4 @@ Progress: 7726 / 37897
 - `2023-05-09T01:10:09Z` — **Noah Okonkwo**: Add prettier and editorconfig defaults
 - `2023-05-09T03:08:16Z` — **Priya Nair**: feat: Add OpenAPI swagger plugin registration
 - `2023-05-09T04:41:58Z` — **Priya Nair**: feat: Add team membership association table
+- `2023-05-09T04:49:42Z` — **Marcus Webb**: Adjust CI cache keys for node modules behind feature flag
