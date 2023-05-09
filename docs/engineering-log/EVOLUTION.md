@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7735 / 37897
+Progress: 7736 / 37897
 
-- `2023-05-08T10:33:33Z` — **Riley Brooks**: Refactor tenant middleware shared helper (#8696)
 - `2023-05-08T11:30:50Z` — **Hannah Lind**: Fix missing index on audit_logs.created_at
 - `2023-05-08T11:33:25Z` — **Kai Nakamura**: Add Next.js app shell and routing
 - `2023-05-08T11:38:35Z` — **Grace Osei**: chore: Upgrade TypeScript toolchain
@@ -44,3 +43,4 @@ Progress: 7735 / 37897
 - `2023-05-09T13:45:39Z` — **Hannah Lind**: feat: Add RBAC middleware for protected routes for multi-tenant path
 - `2023-05-09T15:21:28Z` — **Amira Hassan**: feat: Add initial Prisma schema for organizations
 - `2023-05-09T15:23:58Z` — **Jonah Blake**: feat: Add JWT access token issuance
+- `2023-05-09T15:52:06Z` — **Theo Martin**: test: Add organization isolation query tests
