@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7742 / 37897
+Progress: 7743 / 37897
 
-- `2023-05-08T12:45:08Z` — **Ava Chen**: Clarify local development bootstrap steps with better error codes
 - `2023-05-08T13:42:53Z` — **Marcus Webb**: feat: Add PostgreSQL docker compose service after incident review
 - `2023-05-08T14:50:12Z` — **Kai Nakamura**: perf: Optimize organization membership lookup across packages
 - `2023-05-08T14:50:12Z` — **Diego Alvarez**: feat: Add organization create/list API
@@ -44,3 +43,4 @@ Progress: 7742 / 37897
 - `2023-05-09T18:14:23Z` — **Theo Martin**: feat: Add refresh token rotation scaffold behind feature flag
 - `2023-05-09T18:18:39Z` — **Hannah Lind**: feat: Add PostgreSQL docker compose service
 - `2023-05-09T18:29:08Z` — **Jonah Blake**: docs: Add ADR for JWT session strategy behind feature flag
+- `2023-05-09T18:49:09Z` — **Ava Chen**: test: Add RBAC deny-path coverage (#8743)
