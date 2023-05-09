@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7744
-- when: 2023-05-09T19:27:36Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 7745
+- when: 2023-05-09T19:43:35Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: feat
-- message: Add refresh token rotation scaffold
-- checksum: 47105bfd729b15f06ec088c0bb55611c74f3bfa1215de27b1ed6c354de6b060b
+- kind: test
+- message: Add RBAC deny-path coverage (#8745)
+- checksum: 8c969f086413b1b666797a3b60b62ad18bcc53d7c49a6687a4a9c2174f1ace18
