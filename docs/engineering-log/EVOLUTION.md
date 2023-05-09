@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7731 / 37897
+Progress: 7732 / 37897
 
-- `2023-05-08T08:48:02Z` — **Riley Brooks**: Enforce helmet security headers on API in API gateway
 - `2023-05-08T08:53:10Z` — **Elena Rossi**: feat: Add RBAC middleware for protected routes
 - `2023-05-08T09:10:17Z` — **Marcus Webb**: feat: Add tenant context resolver from JWT claims
 - `2023-05-08T09:22:14Z` — **Marcus Webb**: feat: Add environment config validation with zod after incident review
@@ -44,3 +43,4 @@ Progress: 7731 / 37897
 - `2023-05-09T10:40:39Z` — **Hannah Lind**: Add refresh token rotation scaffold after incident review
 - `2023-05-09T10:55:00Z` — **Hannah Lind**: Upgrade TypeScript toolchain
 - `2023-05-09T12:16:12Z` — **Riley Brooks**: Add organization isolation query tests after incident review
+- `2023-05-09T12:57:51Z` — **Hannah Lind**: chore: Sync .env.example with new auth vars (#8732)

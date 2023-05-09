@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7731
-- when: 2023-05-09T12:16:12Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 7732
+- when: 2023-05-09T12:57:51Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: test
-- message: Add organization isolation query tests after incident review
-- checksum: 5b0d1de9363b56dd2eb8c48950461235907142cab0acb3c8472addf0cacab0f0
+- kind: chore
+- message: chore: Sync .env.example with new auth vars (#8732)
+- checksum: 531c22ff0ee3509e4727dc88f2af05a3d4113a89dacd559e311626c7bef1d7d6
