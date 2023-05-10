@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7758 / 37897
+Progress: 7759 / 37897
 
-- `2023-05-08T21:03:48Z` — **Jonah Blake**: Document architecture decision for monorepo with better error codes
 - `2023-05-08T21:20:24Z` — **Grace Osei**: chore: Upgrade TypeScript toolchain
 - `2023-05-08T22:14:22Z` — **Amira Hassan**: Fix session refresh race on concurrent tabs (#8721)
 - `2023-05-08T23:44:37Z` — **Theo Martin**: security: Harden password policy validation with better error codes
@@ -44,3 +43,4 @@ Progress: 7758 / 37897
 - `2023-05-10T08:30:31Z` — **Amira Hassan**: feat: Add role and permission seed data after incident review
 - `2023-05-10T08:36:47Z` — **Ava Chen**: test: Add auth login happy-path test
 - `2023-05-10T09:16:45Z` — **Theo Martin**: fix: Fix CORS credentials for local web origin after incident review
+- `2023-05-10T09:36:27Z` — **Sofia Park**: docs: Add ADR for JWT session strategy
