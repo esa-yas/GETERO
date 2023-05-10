@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7770
-- when: 2023-05-10T15:57:24Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 7771
+- when: 2023-05-10T16:23:25Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Document multi-tenancy isolation rules
-- checksum: c4914520aa97cf8f9cd348a26bf0d36570a54a367dc016142c6113aca4611f99
+- kind: chore
+- message: chore: Sync .env.example with new auth vars behind feature flag
+- checksum: 5d0e5dce19a8bd53599ef018bf3a0f1b584b26986141fbfba0975f81a82b3ef8
