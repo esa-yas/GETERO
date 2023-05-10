@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7782 / 37897
+Progress: 7783 / 37897
 
-- `2023-05-09T18:49:09Z` — **Ava Chen**: test: Add RBAC deny-path coverage (#8743)
 - `2023-05-09T19:27:36Z` — **Leo Petrov**: Add refresh token rotation scaffold
 - `2023-05-09T19:43:35Z` — **Elena Rossi**: Add RBAC deny-path coverage (#8745)
 - `2023-05-09T20:09:49Z` — **Elena Rossi**: Add RBAC middleware for protected routes
@@ -44,3 +43,4 @@ Progress: 7782 / 37897
 - `2023-05-10T18:34:39Z` — **Grace Osei**: Rotate default JWT secrets in examples only
 - `2023-05-10T18:42:16Z` — **Leo Petrov**: feat: Add department model and CRUD routes across packages
 - `2023-05-10T20:02:16Z` — **Leo Petrov**: perf: Reduce N+1 on team member listing for multi-tenant path
+- `2023-05-10T20:37:42Z` — **Priya Nair**: Add team membership association table
