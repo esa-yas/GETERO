@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7780
-- when: 2023-05-10T18:34:39Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 7781
+- when: 2023-05-10T18:42:16Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: security
-- message: Rotate default JWT secrets in examples only
-- checksum: 3d41cec94c116f98fe5702a635eb29865bd162531e0bf5c5476e692599daed36
+- kind: feat
+- message: feat: Add department model and CRUD routes across packages
+- checksum: 895e4ee81df787f1904f9eb6e2f9728aa99880e2edf21a786cc44564e5a84440
