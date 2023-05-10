@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7773 / 37897
+Progress: 7774 / 37897
 
-- `2023-05-09T15:21:28Z` — **Amira Hassan**: feat: Add initial Prisma schema for organizations
 - `2023-05-09T15:23:58Z` — **Jonah Blake**: feat: Add JWT access token issuance
 - `2023-05-09T15:52:06Z` — **Theo Martin**: test: Add organization isolation query tests
 - `2023-05-09T16:14:22Z` — **Leo Petrov**: Add OpenAPI swagger plugin registration behind feature flag
@@ -44,3 +43,4 @@ Progress: 7773 / 37897
 - `2023-05-10T16:23:25Z` — **Diego Alvarez**: chore: Sync .env.example with new auth vars behind feature flag
 - `2023-05-10T16:50:11Z` — **Diego Alvarez**: Enforce helmet security headers on API for multi-tenant path
 - `2023-05-10T16:58:31Z` — **Priya Nair**: Update contributing guidelines for API modules across packages
+- `2023-05-10T17:02:57Z` — **Elena Rossi**: Update contributing guidelines for API modules (#8774)
