@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7765 / 37897
+Progress: 7766 / 37897
 
-- `2023-05-09T04:41:58Z` — **Priya Nair**: feat: Add team membership association table
 - `2023-05-09T04:49:42Z` — **Marcus Webb**: Adjust CI cache keys for node modules behind feature flag
 - `2023-05-09T07:57:23Z` — **Priya Nair**: Add environment config validation with zod behind feature flag
 - `2023-05-09T10:40:39Z` — **Hannah Lind**: Add refresh token rotation scaffold after incident review
@@ -44,3 +43,4 @@ Progress: 7765 / 37897
 - `2023-05-10T12:37:31Z` — **Priya Nair**: Add initial Prisma schema for organizations across packages
 - `2023-05-10T13:55:22Z` — **Noah Okonkwo**: security: Rotate default JWT secrets in examples only for multi-tenant path
 - `2023-05-10T14:10:25Z` — **Marcus Webb**: test: Add integration test for health endpoints
+- `2023-05-10T14:24:14Z` — **Ava Chen**: Restructure packages shared types layout
