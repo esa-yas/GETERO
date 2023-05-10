@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7760
-- when: 2023-05-10T10:43:03Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 7761
+- when: 2023-05-10T11:51:58Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add health check endpoints for API behind feature flag
-- checksum: 4e7bae4d860ba1ba0110ddc329d971fba375061e218f63c791aeaf07e273d301
+- kind: refactor
+- message: refactor: Simplify organization repository queries
+- checksum: f69a31771e9a19aedc7ea73cfb6a64e42c2ab4a8515caefad3cfb5d890ef5962
