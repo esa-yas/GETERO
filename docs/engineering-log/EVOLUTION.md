@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7778 / 37897
+Progress: 7779 / 37897
 
-- `2023-05-09T18:05:40Z` — **Sofia Park**: Add prettier and editorconfig defaults behind feature flag
 - `2023-05-09T18:14:23Z` — **Theo Martin**: feat: Add refresh token rotation scaffold behind feature flag
 - `2023-05-09T18:18:39Z` — **Hannah Lind**: feat: Add PostgreSQL docker compose service
 - `2023-05-09T18:29:08Z` — **Jonah Blake**: docs: Add ADR for JWT session strategy behind feature flag
@@ -44,3 +43,4 @@ Progress: 7778 / 37897
 - `2023-05-10T18:00:21Z` — **Hannah Lind**: Add monorepo workspace bootstrap
 - `2023-05-10T18:13:24Z` — **Priya Nair**: Add user authentication registration endpoint after incident review
 - `2023-05-10T18:24:14Z` — **Leo Petrov**: Reduce N+1 on team member listing
+- `2023-05-10T18:29:14Z` — **Grace Osei**: test: Add unit tests for password hashing helpers
