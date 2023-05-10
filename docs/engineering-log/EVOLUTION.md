@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7783 / 37897
+Progress: 7784 / 37897
 
-- `2023-05-09T19:27:36Z` — **Leo Petrov**: Add refresh token rotation scaffold
 - `2023-05-09T19:43:35Z` — **Elena Rossi**: Add RBAC deny-path coverage (#8745)
 - `2023-05-09T20:09:49Z` — **Elena Rossi**: Add RBAC middleware for protected routes
 - `2023-05-09T20:51:07Z` — **Riley Brooks**: fix: Fix missing index on audit_logs.created_at across packages
@@ -44,3 +43,4 @@ Progress: 7783 / 37897
 - `2023-05-10T18:42:16Z` — **Leo Petrov**: feat: Add department model and CRUD routes across packages
 - `2023-05-10T20:02:16Z` — **Leo Petrov**: perf: Reduce N+1 on team member listing for multi-tenant path
 - `2023-05-10T20:37:42Z` — **Priya Nair**: Add team membership association table
+- `2023-05-10T21:01:36Z` — **Theo Martin**: perf: Reduce N+1 on team member listing (#8784)
