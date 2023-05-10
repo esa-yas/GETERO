@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7768
-- when: 2023-05-10T14:55:25Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 7769
+- when: 2023-05-10T15:50:41Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Document multi-tenancy isolation rules behind feature flag
-- checksum: a82100165e366efe51059b08b578eb3d37c2ac1c2f0ec8bd5d8811bbeb66b97d
+- kind: feat
+- message: Add structured logging with request ids (#8769)
+- checksum: 984c0a937ce5f7a661fe0f4a5e7d415f8829a62be9edc0e3aec7f287e91d81e9
