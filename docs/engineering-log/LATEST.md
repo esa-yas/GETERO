@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7754
-- when: 2023-05-10T08:11:10Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 7755
+- when: 2023-05-10T08:16:02Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: test
-- message: Add unit tests for password hashing helpers
-- checksum: 500c7c36e805f5fce37b9e10c04a862079417fa1298b34bec740c4b8e9d6a884
+- kind: refactor
+- message: Refactor error response envelope format across packages
+- checksum: 9c5b2f1167e5d5bf449beb344760a8a3063ea6f200a20bb84afdee61cb6493d3
