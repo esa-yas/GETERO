@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7762
-- when: 2023-05-10T12:10:53Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 7763
+- when: 2023-05-10T12:37:31Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Document architecture decision for monorepo for multi-tenant path
-- checksum: 889c33afdf808711ab578ef5f5f18633a2d5aa6d1c13dcc23d1407a04eb598d7
+- kind: feat
+- message: Add initial Prisma schema for organizations across packages
+- checksum: 74516af840a6849a593517ff113727c0907a75587f216ab675d635bdd5d3d496
