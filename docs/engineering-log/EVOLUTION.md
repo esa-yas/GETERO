@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7750 / 37897
+Progress: 7751 / 37897
 
-- `2023-05-08T17:40:14Z` — **Riley Brooks**: refactor: Refactor tenant middleware shared helper in API gateway
 - `2023-05-08T17:42:19Z` — **Riley Brooks**: fix: Fix department soft-delete filtering behind feature flag
 - `2023-05-08T17:59:45Z` — **Theo Martin**: Add integration test for health endpoints (#8713)
 - `2023-05-08T19:35:30Z` — **Priya Nair**: security: Sanitize error messages in production mode after incident review
@@ -44,3 +43,4 @@ Progress: 7750 / 37897
 - `2023-05-09T21:14:36Z` — **Priya Nair**: test: Add unit tests for password hashing helpers (#8748)
 - `2023-05-09T23:24:58Z` — **Amira Hassan**: test: Add auth login happy-path test
 - `2023-05-10T00:54:49Z` — **Ava Chen**: Add composite index on users.email (#8750)
+- `2023-05-10T03:55:00Z` — **Leo Petrov**: feat: Add department model and CRUD routes with better error codes
