@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7764
-- when: 2023-05-10T13:55:22Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 7765
+- when: 2023-05-10T14:10:25Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: security
-- message: security: Rotate default JWT secrets in examples only for multi-tenant path
-- checksum: 18ae9cc56fd9d914b2fcc095def0bf5f85d2a43768908c3ae861b070055b768e
+- kind: test
+- message: test: Add integration test for health endpoints
+- checksum: c9675806da09dfb2546df6a060de46e167eb6085a6236ca18f98e85d9212865d
