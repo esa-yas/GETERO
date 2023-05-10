@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7751
-- when: 2023-05-10T03:55:00Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 7752
+- when: 2023-05-10T06:49:36Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add department model and CRUD routes with better error codes
-- checksum: 3ac58f964f9be77b278566d14ddea9658ad90e84cb037c31eee34a2cb2a1baf2
+- kind: security
+- message: Sanitize error messages in production mode after incident review
+- checksum: 1ac1f9ec085eddcefb9dabb923e453d938dccbdda7f184c183cc63a3c33c165e
