@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7763
-- when: 2023-05-10T12:37:31Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 7764
+- when: 2023-05-10T13:55:22Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: feat
-- message: Add initial Prisma schema for organizations across packages
-- checksum: 74516af840a6849a593517ff113727c0907a75587f216ab675d635bdd5d3d496
+- kind: security
+- message: security: Rotate default JWT secrets in examples only for multi-tenant path
+- checksum: 18ae9cc56fd9d914b2fcc095def0bf5f85d2a43768908c3ae861b070055b768e
