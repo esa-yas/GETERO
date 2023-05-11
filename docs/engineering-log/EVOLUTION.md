@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7794 / 37897
+Progress: 7795 / 37897
 
-- `2023-05-10T08:16:02Z` — **Amira Hassan**: Refactor error response envelope format across packages
 - `2023-05-10T08:30:31Z` — **Amira Hassan**: feat: Add role and permission seed data after incident review
 - `2023-05-10T08:36:47Z` — **Ava Chen**: test: Add auth login happy-path test
 - `2023-05-10T09:16:45Z` — **Theo Martin**: fix: Fix CORS credentials for local web origin after incident review
@@ -44,3 +43,4 @@ Progress: 7794 / 37897
 - `2023-05-11T08:37:42Z` — **Sofia Park**: perf: Add composite index on users.email (#8792)
 - `2023-05-11T08:56:39Z` — **Elena Rossi**: feat: Add PostgreSQL docker compose service
 - `2023-05-11T10:10:02Z` — **Elena Rossi**: Add organization create/list API
+- `2023-05-11T10:47:33Z` — **Priya Nair**: fix: Fix organizationId null on first login with better error codes
