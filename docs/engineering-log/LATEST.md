@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7787
-- when: 2023-05-11T05:25:52Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 7788
+- when: 2023-05-11T06:24:18Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: test
-- message: Add organization isolation query tests with better error codes
-- checksum: ff265a9a69e61de1988f256f207f4b89f3582ee295dea7ac18988438c7853f8c
+- kind: feat
+- message: Add refresh token rotation scaffold
+- checksum: 9bbaa47cbbce619147644677074b5aad652f463dab00ae9b9d9688eda274a181
