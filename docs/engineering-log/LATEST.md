@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7797
-- when: 2023-05-11T11:22:16Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 7798
+- when: 2023-05-11T12:14:24Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix CORS credentials for local web origin (#8797)
-- checksum: cd1519fe5579db1842209627698916bafd1b153f7970b4a2df75c1f9baf8c265
+- kind: chore
+- message: chore: Add prettier and editorconfig defaults
+- checksum: 25f994dd225d990636a63f624c10c64bf13f4a5c91d84f8ebd528eba1d8d10fe
