@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7805
-- when: 2023-05-11T17:54:42Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 7806
+- when: 2023-05-11T18:29:57Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: security
-- message: security: Rotate default JWT secrets in examples only
-- checksum: 6f254e4c8a99bec049bbd7386d35e025f96d510dfa45595e8e6457959e8ff27a
+- kind: fix
+- message: Fix password hash comparison timing leak path in API gateway
+- checksum: 05a759527d911ae1814db71ab4bdc1befa3cdd14516ac2a0cf6493122c7d98ae
