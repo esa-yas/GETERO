@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7789
-- when: 2023-05-11T07:46:44Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 7790
+- when: 2023-05-11T07:52:35Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Document multi-tenancy isolation rules for multi-tenant path
-- checksum: 3e8bf0e3be95510a91ffb9fd553aa07ef7cd03cb11536d0629dc1f66612521da
+- kind: chore
+- message: Pin pnpm workspace package versions behind feature flag
+- checksum: 153a6a0c5be0e7c50db495bc47f757895e03429f5669796d3272793d1186f54e
