@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7784
-- when: 2023-05-10T21:01:36Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 7785
+- when: 2023-05-11T01:20:28Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Reduce N+1 on team member listing (#8784)
-- checksum: 47d1e05aeb0c71710274824e9d48a741e98dc82ff1edd00eaa96d9cf07acfafb
+- kind: fix
+- message: Fix organizationId null on first login
+- checksum: 274e3fdcca867310ccf4d7a0567f2f116f7ea040a1c60e32e576d398f321680e
