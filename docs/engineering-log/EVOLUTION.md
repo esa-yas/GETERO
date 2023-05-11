@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7798 / 37897
+Progress: 7799 / 37897
 
-- `2023-05-10T09:36:27Z` — **Sofia Park**: docs: Add ADR for JWT session strategy
 - `2023-05-10T10:43:03Z` — **Grace Osei**: feat: Add health check endpoints for API behind feature flag
 - `2023-05-10T11:51:58Z` — **Theo Martin**: refactor: Simplify organization repository queries
 - `2023-05-10T12:10:53Z` — **Theo Martin**: docs: Document architecture decision for monorepo for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 7798 / 37897
 - `2023-05-11T10:58:21Z` — **Kai Nakamura**: Simplify organization repository queries
 - `2023-05-11T11:22:16Z` — **Hannah Lind**: fix: Fix CORS credentials for local web origin (#8797)
 - `2023-05-11T12:14:24Z` — **Elena Rossi**: chore: Add prettier and editorconfig defaults
+- `2023-05-11T12:21:36Z` — **Amira Hassan**: perf: Cache permission sets in request context with better error codes
