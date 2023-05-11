@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7796
-- when: 2023-05-11T10:58:21Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 7797
+- when: 2023-05-11T11:22:16Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: refactor
-- message: Simplify organization repository queries
-- checksum: 48cd5bdf38d2075dc3357f73604e095dab31cbd7ddafa4f488643326b9bd6787
+- kind: fix
+- message: fix: Fix CORS credentials for local web origin (#8797)
+- checksum: cd1519fe5579db1842209627698916bafd1b153f7970b4a2df75c1f9baf8c265
