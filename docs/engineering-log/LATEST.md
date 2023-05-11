@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7790
-- when: 2023-05-11T07:52:35Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 7791
+- when: 2023-05-11T08:16:16Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: chore
-- message: Pin pnpm workspace package versions behind feature flag
-- checksum: 153a6a0c5be0e7c50db495bc47f757895e03429f5669796d3272793d1186f54e
+- kind: test
+- message: Add integration test for health endpoints behind feature flag
+- checksum: 7b4713c9820e67e29b1e95abf6f8772eaeb0c116373a0cd206ca4520b4b24136
