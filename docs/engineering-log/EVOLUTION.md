@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7791 / 37897
+Progress: 7792 / 37897
 
-- `2023-05-10T06:49:36Z` — **Amira Hassan**: Sanitize error messages in production mode after incident review
 - `2023-05-10T07:49:12Z` — **Amira Hassan**: Extract pagination utility for list endpoints in API gateway
 - `2023-05-10T08:11:10Z` — **Ava Chen**: Add unit tests for password hashing helpers
 - `2023-05-10T08:16:02Z` — **Amira Hassan**: Refactor error response envelope format across packages
@@ -44,3 +43,4 @@ Progress: 7791 / 37897
 - `2023-05-11T07:46:44Z` — **Priya Nair**: docs: Document multi-tenancy isolation rules for multi-tenant path
 - `2023-05-11T07:52:35Z` — **Kai Nakamura**: Pin pnpm workspace package versions behind feature flag
 - `2023-05-11T08:16:16Z` — **Theo Martin**: Add integration test for health endpoints behind feature flag
+- `2023-05-11T08:37:42Z` — **Sofia Park**: perf: Add composite index on users.email (#8792)
