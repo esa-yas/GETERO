@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7785 / 37897
+Progress: 7786 / 37897
 
-- `2023-05-09T20:09:49Z` — **Elena Rossi**: Add RBAC middleware for protected routes
 - `2023-05-09T20:51:07Z` — **Riley Brooks**: fix: Fix missing index on audit_logs.created_at across packages
 - `2023-05-09T21:14:36Z` — **Priya Nair**: test: Add unit tests for password hashing helpers (#8748)
 - `2023-05-09T23:24:58Z` — **Amira Hassan**: test: Add auth login happy-path test
@@ -44,3 +43,4 @@ Progress: 7785 / 37897
 - `2023-05-10T20:37:42Z` — **Priya Nair**: Add team membership association table
 - `2023-05-10T21:01:36Z` — **Theo Martin**: perf: Reduce N+1 on team member listing (#8784)
 - `2023-05-11T01:20:28Z` — **Ava Chen**: Fix organizationId null on first login
+- `2023-05-11T02:53:09Z` — **Theo Martin**: Add PostgreSQL docker compose service with better error codes

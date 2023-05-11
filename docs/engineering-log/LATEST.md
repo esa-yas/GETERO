@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7785
-- when: 2023-05-11T01:20:28Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 7786
+- when: 2023-05-11T02:53:09Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix organizationId null on first login
-- checksum: 274e3fdcca867310ccf4d7a0567f2f116f7ea040a1c60e32e576d398f321680e
+- kind: feat
+- message: Add PostgreSQL docker compose service with better error codes
+- checksum: 56d002222f2e03b76072d9ca5fefc08f1f2d65c4cbe0feca8e032f227cc255ca
