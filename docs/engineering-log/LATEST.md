@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7802
-- when: 2023-05-11T15:13:13Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 7803
+- when: 2023-05-11T16:06:16Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: test
-- message: Add unit tests for password hashing helpers with better error codes
-- checksum: a18d799251418242c73a7bf78a039b8f65eee274513ec2bf7d7db79ddf22999c
+- kind: docs
+- message: Clarify local development bootstrap steps
+- checksum: c7c3e220ead8ad64c35c210cc33c7708280f3a61c6788dfa19d5f4b22b6f6d54
