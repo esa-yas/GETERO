@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7788 / 37897
+Progress: 7789 / 37897
 
-- `2023-05-09T23:24:58Z` — **Amira Hassan**: test: Add auth login happy-path test
 - `2023-05-10T00:54:49Z` — **Ava Chen**: Add composite index on users.email (#8750)
 - `2023-05-10T03:55:00Z` — **Leo Petrov**: feat: Add department model and CRUD routes with better error codes
 - `2023-05-10T06:49:36Z` — **Amira Hassan**: Sanitize error messages in production mode after incident review
@@ -44,3 +43,4 @@ Progress: 7788 / 37897
 - `2023-05-11T02:53:09Z` — **Theo Martin**: Add PostgreSQL docker compose service with better error codes
 - `2023-05-11T05:25:52Z` — **Theo Martin**: Add organization isolation query tests with better error codes
 - `2023-05-11T06:24:18Z` — **Marcus Webb**: Add refresh token rotation scaffold
+- `2023-05-11T07:46:44Z` — **Priya Nair**: docs: Document multi-tenancy isolation rules for multi-tenant path

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7788
-- when: 2023-05-11T06:24:18Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 7789
+- when: 2023-05-11T07:46:44Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: feat
-- message: Add refresh token rotation scaffold
-- checksum: 9bbaa47cbbce619147644677074b5aad652f463dab00ae9b9d9688eda274a181
+- kind: docs
+- message: docs: Document multi-tenancy isolation rules for multi-tenant path
+- checksum: 3e8bf0e3be95510a91ffb9fd553aa07ef7cd03cb11536d0629dc1f66612521da
