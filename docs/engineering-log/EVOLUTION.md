@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7834 / 37897
+Progress: 7835 / 37897
 
-- `2023-05-11T10:47:33Z` — **Priya Nair**: fix: Fix organizationId null on first login with better error codes
 - `2023-05-11T10:58:21Z` — **Kai Nakamura**: Simplify organization repository queries
 - `2023-05-11T11:22:16Z` — **Hannah Lind**: fix: Fix CORS credentials for local web origin (#8797)
 - `2023-05-11T12:14:24Z` — **Elena Rossi**: chore: Add prettier and editorconfig defaults
@@ -44,3 +43,4 @@ Progress: 7834 / 37897
 - `2023-05-12T18:49:33Z` — **Priya Nair**: chore: Sync .env.example with new auth vars
 - `2023-05-12T19:38:38Z` — **Elena Rossi**: docs: Document multi-tenancy isolation rules in API gateway
 - `2023-05-12T20:21:25Z` — **Leo Petrov**: feat: Add RBAC middleware for protected routes
+- `2023-05-12T20:36:41Z` — **Leo Petrov**: perf: Add composite index on users.email
