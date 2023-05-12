@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7818
-- when: 2023-05-12T10:43:05Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 7819
+- when: 2023-05-12T11:12:24Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: refactor
-- message: Extract pagination utility for list endpoints after incident review
-- checksum: 411326f266a84a83fa8b59c3a1e817572bd6af4bba75defd7ad340e7a59a5aca
+- kind: perf
+- message: Cache permission sets in request context
+- checksum: dc6dea7ca59fdd30cdb01d802bf74a293f3be40bfdf6350ada344d77a68fbad8
