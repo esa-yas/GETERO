@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7832
-- when: 2023-05-12T18:49:33Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 7833
+- when: 2023-05-12T19:38:38Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Sync .env.example with new auth vars
-- checksum: 4b7008743480964af511aa44efacf1813e5d955b50d5a5d043b68e840f3c6646
+- kind: docs
+- message: docs: Document multi-tenancy isolation rules in API gateway
+- checksum: 9619b5d22a1aa88a9e1d1b740d9b093885b2e3bb851f990fa790b69232dbecff
