@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7807
-- when: 2023-05-11T19:15:52Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 7808
+- when: 2023-05-12T01:19:05Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix password hash comparison timing leak path in API gateway
-- checksum: 16e51e23991d20662c2676329a8417674bec4ce187d33095185e70090245ce1c
+- kind: test
+- message: test: Add auth login happy-path test with better error codes
+- checksum: 7da6850627c9d4f58a7643fb2b1cf6a392c8e0cafb437d53230f94e6109643f6
