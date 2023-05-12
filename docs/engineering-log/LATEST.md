@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7825
-- when: 2023-05-12T14:00:05Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 7826
+- when: 2023-05-12T15:00:56Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: docs
-- message: Document architecture decision for monorepo after incident review
-- checksum: 2344c031b604c1a098dae66f26e6ebc0bcdb7c36d79c5ded8cfdc5a75c8cd1c0
+- kind: feat
+- message: Add department model and CRUD routes
+- checksum: c9ea15f494edb15feecb532956805ef7cda35dd806bb1fb63e964695e080ee09
