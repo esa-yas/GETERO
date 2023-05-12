@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7824 / 37897
+Progress: 7825 / 37897
 
-- `2023-05-11T01:20:28Z` — **Ava Chen**: Fix organizationId null on first login
 - `2023-05-11T02:53:09Z` — **Theo Martin**: Add PostgreSQL docker compose service with better error codes
 - `2023-05-11T05:25:52Z` — **Theo Martin**: Add organization isolation query tests with better error codes
 - `2023-05-11T06:24:18Z` — **Marcus Webb**: Add refresh token rotation scaffold
@@ -44,3 +43,4 @@ Progress: 7824 / 37897
 - `2023-05-12T13:01:27Z` — **Amira Hassan**: test: Add unit tests for password hashing helpers in API gateway
 - `2023-05-12T13:59:40Z` — **Riley Brooks**: chore: Upgrade TypeScript toolchain
 - `2023-05-12T13:59:50Z` — **Marcus Webb**: Add PostgreSQL docker compose service behind feature flag
+- `2023-05-12T14:00:05Z` — **Marcus Webb**: Document architecture decision for monorepo after incident review
