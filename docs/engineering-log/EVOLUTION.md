@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7826 / 37897
+Progress: 7827 / 37897
 
-- `2023-05-11T05:25:52Z` — **Theo Martin**: Add organization isolation query tests with better error codes
 - `2023-05-11T06:24:18Z` — **Marcus Webb**: Add refresh token rotation scaffold
 - `2023-05-11T07:46:44Z` — **Priya Nair**: docs: Document multi-tenancy isolation rules for multi-tenant path
 - `2023-05-11T07:52:35Z` — **Kai Nakamura**: Pin pnpm workspace package versions behind feature flag
@@ -44,3 +43,4 @@ Progress: 7826 / 37897
 - `2023-05-12T13:59:50Z` — **Marcus Webb**: Add PostgreSQL docker compose service behind feature flag
 - `2023-05-12T14:00:05Z` — **Marcus Webb**: Document architecture decision for monorepo after incident review
 - `2023-05-12T15:00:56Z` — **Elena Rossi**: Add department model and CRUD routes
+- `2023-05-12T15:22:30Z` — **Elena Rossi**: feat: Add user authentication registration endpoint after incident review
