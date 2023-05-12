@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7819
-- when: 2023-05-12T11:12:24Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 7820
+- when: 2023-05-12T11:38:20Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: perf
-- message: Cache permission sets in request context
-- checksum: dc6dea7ca59fdd30cdb01d802bf74a293f3be40bfdf6350ada344d77a68fbad8
+- kind: test
+- message: test: Add organization isolation query tests
+- checksum: d0d950191982b4650ca2347d804c9f114bc0005959f2cbb93069911e9c4ab839
