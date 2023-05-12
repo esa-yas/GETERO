@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7821 / 37897
+Progress: 7822 / 37897
 
-- `2023-05-10T20:02:16Z` — **Leo Petrov**: perf: Reduce N+1 on team member listing for multi-tenant path
 - `2023-05-10T20:37:42Z` — **Priya Nair**: Add team membership association table
 - `2023-05-10T21:01:36Z` — **Theo Martin**: perf: Reduce N+1 on team member listing (#8784)
 - `2023-05-11T01:20:28Z` — **Ava Chen**: Fix organizationId null on first login
@@ -44,3 +43,4 @@ Progress: 7821 / 37897
 - `2023-05-12T11:12:24Z` — **Jonah Blake**: Cache permission sets in request context
 - `2023-05-12T11:38:20Z` — **Noah Okonkwo**: test: Add organization isolation query tests
 - `2023-05-12T11:38:23Z` — **Kai Nakamura**: Optimize organization membership lookup (#8821)
+- `2023-05-12T13:01:27Z` — **Amira Hassan**: test: Add unit tests for password hashing helpers in API gateway
