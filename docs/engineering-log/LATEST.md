@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7814
-- when: 2023-05-12T08:17:07Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 7815
+- when: 2023-05-12T09:08:40Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix password hash comparison timing leak path in API gateway
-- checksum: cf6d9803674deef3c1fc4cbd3aee8b47e7fa86c1609a1c52c4b73415c418c8df
+- kind: feat
+- message: Add login page and auth form validation (#8815)
+- checksum: b65e251413246693879a11e23148d5f2b15a18303f5df970c5372a5cb3a03d77
