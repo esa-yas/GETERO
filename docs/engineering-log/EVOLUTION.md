@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7816 / 37897
+Progress: 7817 / 37897
 
-- `2023-05-10T18:13:24Z` — **Priya Nair**: Add user authentication registration endpoint after incident review
 - `2023-05-10T18:24:14Z` — **Leo Petrov**: Reduce N+1 on team member listing
 - `2023-05-10T18:29:14Z` — **Grace Osei**: test: Add unit tests for password hashing helpers
 - `2023-05-10T18:34:39Z` — **Grace Osei**: Rotate default JWT secrets in examples only
@@ -44,3 +43,4 @@ Progress: 7816 / 37897
 - `2023-05-12T08:17:07Z` — **Noah Okonkwo**: Fix password hash comparison timing leak path in API gateway
 - `2023-05-12T09:08:40Z` — **Theo Martin**: Add login page and auth form validation (#8815)
 - `2023-05-12T10:14:59Z` — **Amira Hassan**: refactor: Restructure packages shared types layout (#8816)
+- `2023-05-12T10:26:19Z` — **Elena Rossi**: fix: Fix organizationId null on first login (#8817)

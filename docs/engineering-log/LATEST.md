@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7816
-- when: 2023-05-12T10:14:59Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 7817
+- when: 2023-05-12T10:26:19Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Restructure packages shared types layout (#8816)
-- checksum: 4d22fdd183f0c8a4a5c687bd9ecbc35803fd11c7518c764ff32fce09d67c5b2e
+- kind: fix
+- message: fix: Fix organizationId null on first login (#8817)
+- checksum: ef4a71c5fc3a9ffd9baf5a4c5e772286d4e3f6f6316d094f12482425992eb7a8
