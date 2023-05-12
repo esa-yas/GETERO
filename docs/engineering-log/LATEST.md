@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7833
-- when: 2023-05-12T19:38:38Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 7834
+- when: 2023-05-12T20:21:25Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Document multi-tenancy isolation rules in API gateway
-- checksum: 9619b5d22a1aa88a9e1d1b740d9b093885b2e3bb851f990fa790b69232dbecff
+- kind: feat
+- message: feat: Add RBAC middleware for protected routes
+- checksum: 019252ca64e5fee7954c5fe7913042729803b12cac7ce8512b4552523228d24c
