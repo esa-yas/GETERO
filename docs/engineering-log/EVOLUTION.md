@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7808 / 37897
+Progress: 7809 / 37897
 
-- `2023-05-10T15:50:41Z` — **Grace Osei**: Add structured logging with request ids (#8769)
 - `2023-05-10T15:57:24Z` — **Grace Osei**: docs: Document multi-tenancy isolation rules
 - `2023-05-10T16:23:25Z` — **Diego Alvarez**: chore: Sync .env.example with new auth vars behind feature flag
 - `2023-05-10T16:50:11Z` — **Diego Alvarez**: Enforce helmet security headers on API for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 7808 / 37897
 - `2023-05-11T18:29:57Z` — **Kai Nakamura**: Fix password hash comparison timing leak path in API gateway
 - `2023-05-11T19:15:52Z` — **Grace Osei**: Fix password hash comparison timing leak path in API gateway
 - `2023-05-12T01:19:05Z` — **Leo Petrov**: test: Add auth login happy-path test with better error codes
+- `2023-05-12T03:48:44Z` — **Leo Petrov**: Upgrade TypeScript toolchain behind feature flag
