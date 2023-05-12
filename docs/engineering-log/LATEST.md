@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7822
-- when: 2023-05-12T13:01:27Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 7823
+- when: 2023-05-12T13:59:40Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add unit tests for password hashing helpers in API gateway
-- checksum: 10e618623d8eaa90c5b57b3f9ea35c3671bb4605b7a24bfafaef2fe429a36f5d
+- kind: chore
+- message: chore: Upgrade TypeScript toolchain
+- checksum: 88a4d67f5c422317a208c33bd41ea7bcb3ba5193f6f08f896f6761f0dca7a8d9
