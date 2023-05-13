@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7843
-- when: 2023-05-13T05:59:23Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 7844
+- when: 2023-05-13T10:57:47Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor error response envelope format behind feature flag
-- checksum: 974ccf6df62cbbcb91361d1e1e8b9f0ff65eb6bb320993c23c3030438c8d017f
+- kind: feat
+- message: Add Next.js app shell and routing across packages
+- checksum: ac1a7d8d998e4ddade6b764dc0a4a2d1721546b0748f4d8ffc40ac7cbb3b7d32
