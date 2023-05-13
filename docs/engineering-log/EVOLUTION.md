@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7847 / 37897
+Progress: 7848 / 37897
 
-- `2023-05-12T01:19:05Z` — **Leo Petrov**: test: Add auth login happy-path test with better error codes
 - `2023-05-12T03:48:44Z` — **Leo Petrov**: Upgrade TypeScript toolchain behind feature flag
 - `2023-05-12T05:27:43Z` — **Theo Martin**: Add unit tests for password hashing helpers
 - `2023-05-12T06:36:04Z` — **Grace Osei**: Add initial Prisma schema for organizations
@@ -44,3 +43,4 @@ Progress: 7847 / 37897
 - `2023-05-13T12:46:23Z` — **Priya Nair**: Simplify organization repository queries
 - `2023-05-13T14:28:08Z` — **Leo Petrov**: fix: Fix department soft-delete filtering in API gateway
 - `2023-05-13T14:38:45Z` — **Grace Osei**: fix: Fix prisma client singleton hot-reload leak with better error codes
+- `2023-05-13T16:10:01Z` — **Ava Chen**: Pin pnpm workspace package versions across packages

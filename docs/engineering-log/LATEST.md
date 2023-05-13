@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7847
-- when: 2023-05-13T14:38:45Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 7848
+- when: 2023-05-13T16:10:01Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix prisma client singleton hot-reload leak with better error codes
-- checksum: 330de4391e6b47340eff92be1eb9bdfad292008b7012d2f6375b87a3721ac6aa
+- kind: chore
+- message: Pin pnpm workspace package versions across packages
+- checksum: a1011bac9b038fce4c81201fd5da26400d1a4f4626ec8daa8559f5d6c581b51e
