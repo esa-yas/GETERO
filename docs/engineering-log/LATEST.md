@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7846
-- when: 2023-05-13T14:28:08Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 7847
+- when: 2023-05-13T14:38:45Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
 - kind: fix
-- message: fix: Fix department soft-delete filtering in API gateway
-- checksum: 07941816ddcdc29e0653442f859a21556db029f13968fe15aee03e8032118253
+- message: fix: Fix prisma client singleton hot-reload leak with better error codes
+- checksum: 330de4391e6b47340eff92be1eb9bdfad292008b7012d2f6375b87a3721ac6aa
