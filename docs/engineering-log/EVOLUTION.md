@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7845 / 37897
+Progress: 7846 / 37897
 
-- `2023-05-11T18:29:57Z` — **Kai Nakamura**: Fix password hash comparison timing leak path in API gateway
 - `2023-05-11T19:15:52Z` — **Grace Osei**: Fix password hash comparison timing leak path in API gateway
 - `2023-05-12T01:19:05Z` — **Leo Petrov**: test: Add auth login happy-path test with better error codes
 - `2023-05-12T03:48:44Z` — **Leo Petrov**: Upgrade TypeScript toolchain behind feature flag
@@ -44,3 +43,4 @@ Progress: 7845 / 37897
 - `2023-05-13T05:59:23Z` — **Priya Nair**: refactor: Refactor error response envelope format behind feature flag
 - `2023-05-13T10:57:47Z` — **Jonah Blake**: Add Next.js app shell and routing across packages
 - `2023-05-13T12:46:23Z` — **Priya Nair**: Simplify organization repository queries
+- `2023-05-13T14:28:08Z` — **Leo Petrov**: fix: Fix department soft-delete filtering in API gateway

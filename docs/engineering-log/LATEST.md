@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7845
-- when: 2023-05-13T12:46:23Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 7846
+- when: 2023-05-13T14:28:08Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: refactor
-- message: Simplify organization repository queries
-- checksum: 2318187c60e381f4289f5b13c715a3818cbbf2ee93982b94bae6f6f60d4d7b96
+- kind: fix
+- message: fix: Fix department soft-delete filtering in API gateway
+- checksum: 07941816ddcdc29e0653442f859a21556db029f13968fe15aee03e8032118253
