@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7842
-- when: 2023-05-13T05:23:07Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 7843
+- when: 2023-05-13T05:59:23Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Pin pnpm workspace package versions
-- checksum: 0e74399d7fbbe46584086453b4794857ab7b96b238cf1792332f222d34d29060
+- kind: refactor
+- message: refactor: Refactor error response envelope format behind feature flag
+- checksum: 974ccf6df62cbbcb91361d1e1e8b9f0ff65eb6bb320993c23c3030438c8d017f
