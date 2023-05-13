@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7848 / 37897
+Progress: 7849 / 37897
 
-- `2023-05-12T03:48:44Z` — **Leo Petrov**: Upgrade TypeScript toolchain behind feature flag
 - `2023-05-12T05:27:43Z` — **Theo Martin**: Add unit tests for password hashing helpers
 - `2023-05-12T06:36:04Z` — **Grace Osei**: Add initial Prisma schema for organizations
 - `2023-05-12T07:03:09Z` — **Amira Hassan**: fix: Fix invite token expiry timezone bug (#8812)
@@ -44,3 +43,4 @@ Progress: 7848 / 37897
 - `2023-05-13T14:28:08Z` — **Leo Petrov**: fix: Fix department soft-delete filtering in API gateway
 - `2023-05-13T14:38:45Z` — **Grace Osei**: fix: Fix prisma client singleton hot-reload leak with better error codes
 - `2023-05-13T16:10:01Z` — **Ava Chen**: Pin pnpm workspace package versions across packages
+- `2023-05-13T16:49:05Z` — **Marcus Webb**: Sanitize error messages in production mode (#8849)

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7848
-- when: 2023-05-13T16:10:01Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 7849
+- when: 2023-05-13T16:49:05Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: chore
-- message: Pin pnpm workspace package versions across packages
-- checksum: a1011bac9b038fce4c81201fd5da26400d1a4f4626ec8daa8559f5d6c581b51e
+- kind: security
+- message: Sanitize error messages in production mode (#8849)
+- checksum: 1b3b1f1614378aff8fb71ba5dcee6477432a8f3e91597ae010aaf2c0c76ae16a
