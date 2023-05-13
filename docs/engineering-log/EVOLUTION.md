@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7849 / 37897
+Progress: 7850 / 37897
 
-- `2023-05-12T05:27:43Z` — **Theo Martin**: Add unit tests for password hashing helpers
 - `2023-05-12T06:36:04Z` — **Grace Osei**: Add initial Prisma schema for organizations
 - `2023-05-12T07:03:09Z` — **Amira Hassan**: fix: Fix invite token expiry timezone bug (#8812)
 - `2023-05-12T07:29:17Z` — **Elena Rossi**: refactor: Restructure packages shared types layout behind feature flag
@@ -44,3 +43,4 @@ Progress: 7849 / 37897
 - `2023-05-13T14:38:45Z` — **Grace Osei**: fix: Fix prisma client singleton hot-reload leak with better error codes
 - `2023-05-13T16:10:01Z` — **Ava Chen**: Pin pnpm workspace package versions across packages
 - `2023-05-13T16:49:05Z` — **Marcus Webb**: Sanitize error messages in production mode (#8849)
+- `2023-05-13T22:28:07Z` — **Hannah Lind**: Fix prisma client singleton hot-reload leak

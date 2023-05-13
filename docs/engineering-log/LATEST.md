@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7849
-- when: 2023-05-13T16:49:05Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 7850
+- when: 2023-05-13T22:28:07Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: security
-- message: Sanitize error messages in production mode (#8849)
-- checksum: 1b3b1f1614378aff8fb71ba5dcee6477432a8f3e91597ae010aaf2c0c76ae16a
+- kind: fix
+- message: Fix prisma client singleton hot-reload leak
+- checksum: b19d6074c8d43021ea7aba7a1368425e48bc636b052df6f980723895a4738de5
