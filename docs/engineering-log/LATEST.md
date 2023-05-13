@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7844
-- when: 2023-05-13T10:57:47Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 7845
+- when: 2023-05-13T12:46:23Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: feat
-- message: Add Next.js app shell and routing across packages
-- checksum: ac1a7d8d998e4ddade6b764dc0a4a2d1721546b0748f4d8ffc40ac7cbb3b7d32
+- kind: refactor
+- message: Simplify organization repository queries
+- checksum: 2318187c60e381f4289f5b13c715a3818cbbf2ee93982b94bae6f6f60d4d7b96
