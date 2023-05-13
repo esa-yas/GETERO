@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7840 / 37897
+Progress: 7841 / 37897
 
-- `2023-05-11T14:55:49Z` — **Theo Martin**: feat: Add PostgreSQL docker compose service for multi-tenant path
 - `2023-05-11T15:13:13Z` — **Sofia Park**: Add unit tests for password hashing helpers with better error codes
 - `2023-05-11T16:06:16Z` — **Diego Alvarez**: Clarify local development bootstrap steps
 - `2023-05-11T16:35:20Z` — **Diego Alvarez**: test: Add organization isolation query tests for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 7840 / 37897
 - `2023-05-12T22:02:36Z` — **Diego Alvarez**: docs: Document architecture decision for monorepo after incident review
 - `2023-05-12T22:33:54Z` — **Diego Alvarez**: fix: Fix prisma client singleton hot-reload leak with better error codes
 - `2023-05-12T23:54:23Z` — **Leo Petrov**: feat: Add OpenAPI swagger plugin registration
+- `2023-05-13T01:33:40Z` — **Leo Petrov**: Simplify organization repository queries (#8841)

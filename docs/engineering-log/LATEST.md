@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7840
-- when: 2023-05-12T23:54:23Z
+- commit_index: 7841
+- when: 2023-05-13T01:33:40Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add OpenAPI swagger plugin registration
-- checksum: 09b600ca818d293b73d766bf8ef9b5c1146dc81f552a40274e61a631cda2ec33
+- kind: refactor
+- message: Simplify organization repository queries (#8841)
+- checksum: b6b95652e69517e5443d8fff85df60bf2650e4993bc60d221b289a7b23e465ef
