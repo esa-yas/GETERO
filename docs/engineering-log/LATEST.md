@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7865
-- when: 2023-05-14T19:06:11Z
+- commit_index: 7866
+- when: 2023-05-14T20:51:26Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix missing index on audit_logs.created_at after incident review
-- checksum: cee1e87a2c3b64509c85d2c6c36241153cc6702355ee327b291b8e39188afc15
+- kind: docs
+- message: docs: Add ADR for JWT session strategy
+- checksum: ab502ac40ab660fddf616205401268795eb681048fa978bb0661dc3877f822bf
