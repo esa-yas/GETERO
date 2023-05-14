@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7864
-- when: 2023-05-14T19:05:58Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 7865
+- when: 2023-05-14T19:06:11Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: chore
-- message: Sync .env.example with new auth vars across packages
-- checksum: b326a1d8945cf8beb897b5f569f0eae9cb387ffda485e0ac8a4d1d2306b674cd
+- kind: fix
+- message: fix: Fix missing index on audit_logs.created_at after incident review
+- checksum: cee1e87a2c3b64509c85d2c6c36241153cc6702355ee327b291b8e39188afc15
