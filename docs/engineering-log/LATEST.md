@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7858
-- when: 2023-05-14T12:55:12Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 7859
+- when: 2023-05-14T13:26:33Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: test
-- message: Add unit tests for password hashing helpers across packages
-- checksum: 0083271dbfa0b08b0ef57f2bd23e459940583a9fda57483ed324a0c7d44f6972
+- kind: feat
+- message: feat: Add environment config validation with zod (#8859)
+- checksum: 66c4ed453cd9479cddfb85c7808f9bc3b81d4d125d24d898a79b10bf0c7b791d
