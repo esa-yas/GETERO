@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7866
-- when: 2023-05-14T20:51:26Z
+- commit_index: 7867
+- when: 2023-05-14T22:43:49Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Add ADR for JWT session strategy
-- checksum: ab502ac40ab660fddf616205401268795eb681048fa978bb0661dc3877f822bf
+- kind: feat
+- message: Add health check endpoints for API across packages
+- checksum: b35c1f632a6ab06d842e70773ab6bc2090c05a17510c3731d1912439716cc108
