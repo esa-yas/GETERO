@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7852
-- when: 2023-05-14T09:25:00Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 7853
+- when: 2023-05-14T09:35:47Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
 - kind: feat
-- message: Add OpenAPI swagger plugin registration for multi-tenant path
-- checksum: 5145317510f8f7109978fcd71aab830c935b713b7d768246daa628c6a3176020
+- message: feat: Add RBAC middleware for protected routes behind feature flag
+- checksum: ed799a6c10aa61fe2f87e2b9d38590c19b0522cce77eaa8c06cae60be3e09c18
