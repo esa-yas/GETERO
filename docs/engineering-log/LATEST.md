@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7859
-- when: 2023-05-14T13:26:33Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 7860
+- when: 2023-05-14T13:46:28Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add environment config validation with zod (#8859)
-- checksum: 66c4ed453cd9479cddfb85c7808f9bc3b81d4d125d24d898a79b10bf0c7b791d
+- kind: fix
+- message: Fix prisma client singleton hot-reload leak across packages
+- checksum: 7082150d4b0ae7cfd898c8d67272305b461670dac30661243f0f5fc5310435b1
