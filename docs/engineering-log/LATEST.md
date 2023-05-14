@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7851
-- when: 2023-05-14T06:02:53Z
+- commit_index: 7852
+- when: 2023-05-14T09:25:00Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Upgrade TypeScript toolchain
-- checksum: fe0957683ce034a47072cbff72bfb9a1cf86cdfc2927148fc1f5d1c8e241b241
+- kind: feat
+- message: Add OpenAPI swagger plugin registration for multi-tenant path
+- checksum: 5145317510f8f7109978fcd71aab830c935b713b7d768246daa628c6a3176020
