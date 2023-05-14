@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7853
-- when: 2023-05-14T09:35:47Z
+- commit_index: 7854
+- when: 2023-05-14T10:04:44Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add RBAC middleware for protected routes behind feature flag
-- checksum: ed799a6c10aa61fe2f87e2b9d38590c19b0522cce77eaa8c06cae60be3e09c18
+- kind: security
+- message: security: Enforce helmet security headers on API across packages
+- checksum: 3845feb288175daa0a8d9332e65b009d7314224e91a83bb0a640baa6019a1389
