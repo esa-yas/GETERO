@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7854
-- when: 2023-05-14T10:04:44Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 7855
+- when: 2023-05-14T11:16:01Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: security
-- message: security: Enforce helmet security headers on API across packages
-- checksum: 3845feb288175daa0a8d9332e65b009d7314224e91a83bb0a640baa6019a1389
+- kind: refactor
+- message: Refactor tenant middleware shared helper in API gateway
+- checksum: b3d169b9f48d245fee9655b64363f202213980effd4510faf0140d55836737ab
