@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7863 / 37897
+Progress: 7864 / 37897
 
-- `2023-05-12T13:59:50Z` — **Marcus Webb**: Add PostgreSQL docker compose service behind feature flag
 - `2023-05-12T14:00:05Z` — **Marcus Webb**: Document architecture decision for monorepo after incident review
 - `2023-05-12T15:00:56Z` — **Elena Rossi**: Add department model and CRUD routes
 - `2023-05-12T15:22:30Z` — **Elena Rossi**: feat: Add user authentication registration endpoint after incident review
@@ -44,3 +43,4 @@ Progress: 7863 / 37897
 - `2023-05-14T15:12:29Z` — **Grace Osei**: feat: Add team membership association table behind feature flag
 - `2023-05-14T15:58:36Z` — **Amira Hassan**: Add prettier and editorconfig defaults
 - `2023-05-14T17:09:39Z` — **Noah Okonkwo**: feat: Add refresh token rotation scaffold after incident review
+- `2023-05-14T19:05:58Z` — **Sofia Park**: Sync .env.example with new auth vars across packages
