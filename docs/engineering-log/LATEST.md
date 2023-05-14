@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7856
-- when: 2023-05-14T12:13:34Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 7857
+- when: 2023-05-14T12:20:29Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: perf
-- message: Reduce N+1 on team member listing
-- checksum: 953d69937c992bd281f20eaf0f50f0ad0314e8ddae4783a6fce18d90409d7d49
+- kind: security
+- message: security: Add rate limiting to auth endpoints
+- checksum: b2445b25965b45430f49b393ca35d2393ad42c0cd67da6664890ecb00221fa97

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7856 / 37897
+Progress: 7857 / 37897
 
-- `2023-05-12T10:26:19Z` — **Elena Rossi**: fix: Fix organizationId null on first login (#8817)
 - `2023-05-12T10:43:05Z` — **Marcus Webb**: Extract pagination utility for list endpoints after incident review
 - `2023-05-12T11:12:24Z` — **Jonah Blake**: Cache permission sets in request context
 - `2023-05-12T11:38:20Z` — **Noah Okonkwo**: test: Add organization isolation query tests
@@ -44,3 +43,4 @@ Progress: 7856 / 37897
 - `2023-05-14T10:04:44Z` — **Sofia Park**: security: Enforce helmet security headers on API across packages
 - `2023-05-14T11:16:01Z` — **Hannah Lind**: Refactor tenant middleware shared helper in API gateway
 - `2023-05-14T12:13:34Z` — **Hannah Lind**: Reduce N+1 on team member listing
+- `2023-05-14T12:20:29Z` — **Marcus Webb**: security: Add rate limiting to auth endpoints
