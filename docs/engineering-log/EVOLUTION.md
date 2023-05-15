@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7888 / 37897
+Progress: 7889 / 37897
 
-- `2023-05-13T16:49:05Z` — **Marcus Webb**: Sanitize error messages in production mode (#8849)
 - `2023-05-13T22:28:07Z` — **Hannah Lind**: Fix prisma client singleton hot-reload leak
 - `2023-05-14T06:02:53Z` — **Amira Hassan**: chore: Upgrade TypeScript toolchain
 - `2023-05-14T09:25:00Z` — **Amira Hassan**: Add OpenAPI swagger plugin registration for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 7888 / 37897
 - `2023-05-15T15:37:15Z` — **Jonah Blake**: feat: Add initial Prisma schema for organizations with better error codes
 - `2023-05-15T16:18:56Z` — **Amira Hassan**: Fix organizationId null on first login
 - `2023-05-15T16:29:36Z` — **Marcus Webb**: perf: Add composite index on users.email (#8888)
+- `2023-05-15T17:18:25Z` — **Hannah Lind**: Add prettier and editorconfig defaults
