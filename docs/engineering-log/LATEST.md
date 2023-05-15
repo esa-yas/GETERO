@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7867
-- when: 2023-05-14T22:43:49Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 7868
+- when: 2023-05-15T03:17:47Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: feat
-- message: Add health check endpoints for API across packages
-- checksum: b35c1f632a6ab06d842e70773ab6bc2090c05a17510c3731d1912439716cc108
+- kind: perf
+- message: perf: Optimize organization membership lookup in API gateway
+- checksum: bd62606d98a1ce0afe77fd6426b6748eeae0adbc770c52e9574e3556817a2922
