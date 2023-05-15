@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7872
-- when: 2023-05-15T09:24:11Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 7873
+- when: 2023-05-15T09:30:23Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: perf
-- message: Optimize organization membership lookup across packages
-- checksum: c21267920d437f58c157d8221aeaa4d5815957ac276bdac7dd3e535e73d2d8c2
+- kind: fix
+- message: Fix session refresh race on concurrent tabs behind feature flag
+- checksum: 94fe0a32ec5d8c1d08bbb064a2b6647fc3c9af0469b2bd87461ffb0562a9a834
