@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7879
-- when: 2023-05-15T11:16:35Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 7880
+- when: 2023-05-15T11:28:28Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: docs
-- message: Update contributing guidelines for API modules behind feature flag
-- checksum: e2d69ba709b00f8faf169fa918cb2fea542e69ca1ffd3bb73dba9dd4e3bc0b5b
+- kind: feat
+- message: Add PostgreSQL docker compose service
+- checksum: c422677fd11cbe6b5e8bc0f05a31958d46bb1bcd58da8e96f42fd79dbba97562
