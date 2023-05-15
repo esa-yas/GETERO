@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7873
-- when: 2023-05-15T09:30:23Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 7874
+- when: 2023-05-15T09:46:45Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix session refresh race on concurrent tabs behind feature flag
-- checksum: 94fe0a32ec5d8c1d08bbb064a2b6647fc3c9af0469b2bd87461ffb0562a9a834
+- kind: feat
+- message: Add structured logging with request ids for multi-tenant path
+- checksum: ae608647da02ae3c3e5a710e4aee678aaf73ba74556104df653e651041d32a28
