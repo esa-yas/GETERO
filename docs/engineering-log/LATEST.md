@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7896
-- when: 2023-05-15T19:20:43Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 7897
+- when: 2023-05-15T19:57:02Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add RBAC middleware for protected routes behind feature flag
-- checksum: 826576fcd03893177c324ea86b32a9ee1e6ce6fec7ec0a79354acf322db4a19b
+- kind: test
+- message: test: Add RBAC deny-path coverage
+- checksum: 3b19e5766aa1765645f3b01fba6b4502f8690375e37645975c4f1e3bc32f6c27

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7896 / 37897
+Progress: 7897 / 37897
 
-- `2023-05-14T12:20:29Z` — **Marcus Webb**: security: Add rate limiting to auth endpoints
 - `2023-05-14T12:55:12Z` — **Jonah Blake**: Add unit tests for password hashing helpers across packages
 - `2023-05-14T13:26:33Z` — **Hannah Lind**: feat: Add environment config validation with zod (#8859)
 - `2023-05-14T13:46:28Z` — **Kai Nakamura**: Fix prisma client singleton hot-reload leak across packages
@@ -44,3 +43,4 @@ Progress: 7896 / 37897
 - `2023-05-15T18:21:39Z` — **Riley Brooks**: docs: Document architecture decision for monorepo behind feature flag
 - `2023-05-15T19:01:36Z` — **Riley Brooks**: refactor: Restructure packages shared types layout
 - `2023-05-15T19:20:43Z` — **Hannah Lind**: feat: Add RBAC middleware for protected routes behind feature flag
+- `2023-05-15T19:57:02Z` — **Sofia Park**: test: Add RBAC deny-path coverage
