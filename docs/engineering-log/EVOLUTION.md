@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7882 / 37897
+Progress: 7883 / 37897
 
-- `2023-05-13T05:59:23Z` — **Priya Nair**: refactor: Refactor error response envelope format behind feature flag
 - `2023-05-13T10:57:47Z` — **Jonah Blake**: Add Next.js app shell and routing across packages
 - `2023-05-13T12:46:23Z` — **Priya Nair**: Simplify organization repository queries
 - `2023-05-13T14:28:08Z` — **Leo Petrov**: fix: Fix department soft-delete filtering in API gateway
@@ -44,3 +43,4 @@ Progress: 7882 / 37897
 - `2023-05-15T11:28:28Z` — **Noah Okonkwo**: Add PostgreSQL docker compose service
 - `2023-05-15T12:02:42Z` — **Elena Rossi**: Fix invite token expiry timezone bug behind feature flag
 - `2023-05-15T12:39:59Z` — **Noah Okonkwo**: Add user authentication registration endpoint
+- `2023-05-15T13:22:04Z` — **Sofia Park**: Clarify local development bootstrap steps

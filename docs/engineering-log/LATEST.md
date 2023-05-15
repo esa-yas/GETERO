@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7882
-- when: 2023-05-15T12:39:59Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 7883
+- when: 2023-05-15T13:22:04Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: feat
-- message: Add user authentication registration endpoint
-- checksum: 0163292cca9048213bdaa20e2b6804f15eda352982cbeafd7c1d51ef6fbbe0c7
+- kind: docs
+- message: Clarify local development bootstrap steps
+- checksum: 56c82ce21a4579ddc6936ade20bfb837d687cda8e622291d848ed98a78e9746e
