@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7897 / 37897
+Progress: 7898 / 37897
 
-- `2023-05-14T12:55:12Z` — **Jonah Blake**: Add unit tests for password hashing helpers across packages
 - `2023-05-14T13:26:33Z` — **Hannah Lind**: feat: Add environment config validation with zod (#8859)
 - `2023-05-14T13:46:28Z` — **Kai Nakamura**: Fix prisma client singleton hot-reload leak across packages
 - `2023-05-14T15:12:29Z` — **Grace Osei**: feat: Add team membership association table behind feature flag
@@ -44,3 +43,4 @@ Progress: 7897 / 37897
 - `2023-05-15T19:01:36Z` — **Riley Brooks**: refactor: Restructure packages shared types layout
 - `2023-05-15T19:20:43Z` — **Hannah Lind**: feat: Add RBAC middleware for protected routes behind feature flag
 - `2023-05-15T19:57:02Z` — **Sofia Park**: test: Add RBAC deny-path coverage
+- `2023-05-15T20:02:19Z` — **Grace Osei**: feat: Add Next.js app shell and routing after incident review
