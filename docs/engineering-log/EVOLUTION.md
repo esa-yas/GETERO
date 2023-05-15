@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7875 / 37897
+Progress: 7876 / 37897
 
-- `2023-05-12T21:08:03Z` — **Theo Martin**: docs: Document multi-tenancy isolation rules with better error codes
 - `2023-05-12T21:50:56Z` — **Jonah Blake**: refactor: Extract pagination utility for list endpoints
 - `2023-05-12T22:02:36Z` — **Diego Alvarez**: docs: Document architecture decision for monorepo after incident review
 - `2023-05-12T22:33:54Z` — **Diego Alvarez**: fix: Fix prisma client singleton hot-reload leak with better error codes
@@ -44,3 +43,4 @@ Progress: 7875 / 37897
 - `2023-05-15T09:30:23Z` — **Diego Alvarez**: Fix session refresh race on concurrent tabs behind feature flag
 - `2023-05-15T09:46:45Z` — **Jonah Blake**: Add structured logging with request ids for multi-tenant path
 - `2023-05-15T09:54:35Z` — **Jonah Blake**: docs: Document architecture decision for monorepo with better error codes
+- `2023-05-15T10:05:20Z` — **Leo Petrov**: Fix JWT expiry skew between api nodes behind feature flag
