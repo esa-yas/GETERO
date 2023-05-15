@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7891 / 37897
+Progress: 7892 / 37897
 
-- `2023-05-14T09:25:00Z` — **Amira Hassan**: Add OpenAPI swagger plugin registration for multi-tenant path
 - `2023-05-14T09:35:47Z` — **Sofia Park**: feat: Add RBAC middleware for protected routes behind feature flag
 - `2023-05-14T10:04:44Z` — **Sofia Park**: security: Enforce helmet security headers on API across packages
 - `2023-05-14T11:16:01Z` — **Hannah Lind**: Refactor tenant middleware shared helper in API gateway
@@ -44,3 +43,4 @@ Progress: 7891 / 37897
 - `2023-05-15T17:18:25Z` — **Hannah Lind**: Add prettier and editorconfig defaults
 - `2023-05-15T17:24:32Z` — **Theo Martin**: feat: Add department model and CRUD routes behind feature flag
 - `2023-05-15T17:29:27Z` — **Elena Rossi**: test: Add organization isolation query tests with better error codes
+- `2023-05-15T17:39:27Z` — **Theo Martin**: docs: Clarify local development bootstrap steps after incident review

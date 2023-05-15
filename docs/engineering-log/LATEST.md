@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7891
-- when: 2023-05-15T17:29:27Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 7892
+- when: 2023-05-15T17:39:27Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add organization isolation query tests with better error codes
-- checksum: 49f0d030479b780f3ff14f9fba37cbc0511f11d6d5dbc7b5d71b01bdd6ba19e8
+- kind: docs
+- message: docs: Clarify local development bootstrap steps after incident review
+- checksum: b05d587de6245ec93f7a0c334d76c6927222debf752859129ad8f143c4102e76
