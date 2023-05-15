@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7876
-- when: 2023-05-15T10:05:20Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 7877
+- when: 2023-05-15T10:34:53Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix JWT expiry skew between api nodes behind feature flag
-- checksum: 0cbb5b0ed4486adfee24dba21afd8672334e416c8f4cdcd11d833f413df16e27
+- kind: feat
+- message: feat: Add user authentication registration endpoint in API gateway
+- checksum: 3b0fcc5fc052da0586eca6f2c2354c1a05d1a06d055f29a9c898145b00b61ab0
