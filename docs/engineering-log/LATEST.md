@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7877
-- when: 2023-05-15T10:34:53Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 7878
+- when: 2023-05-15T10:43:00Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add user authentication registration endpoint in API gateway
-- checksum: 3b0fcc5fc052da0586eca6f2c2354c1a05d1a06d055f29a9c898145b00b61ab0
+- kind: docs
+- message: docs: Document multi-tenancy isolation rules behind feature flag
+- checksum: 8e6ac08cdd0c207646a4fa5ee7acafe10f3f2ac74d952f852b17d96b9ec971b2
