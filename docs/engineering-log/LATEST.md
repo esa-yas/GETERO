@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7893
-- when: 2023-05-15T17:50:41Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 7894
+- when: 2023-05-15T18:21:39Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add audit log table and write helper
-- checksum: ff27a8423da4911936361a399d5f4a5452637fa4e9076941f515d3e92549452e
+- kind: docs
+- message: docs: Document architecture decision for monorepo behind feature flag
+- checksum: 22d2981c33b24c291b15e6458694144e24411d7fae214771f8b359154d58d343
