@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7884
-- when: 2023-05-15T13:51:15Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 7885
+- when: 2023-05-15T14:55:14Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: refactor
-- message: Simplify organization repository queries in API gateway
-- checksum: 511a67f5e715539b8388b143aa197afa05809c93670f26604d75e094d560bfd9
+- kind: feat
+- message: feat: Add monorepo workspace bootstrap across packages
+- checksum: 045cdcfe8d1109e870c0ef2a4277469dcb7551ab9d8419d3c56454929762e389
