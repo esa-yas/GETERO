@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7902 / 37897
+Progress: 7903 / 37897
 
-- `2023-05-14T17:09:39Z` — **Noah Okonkwo**: feat: Add refresh token rotation scaffold after incident review
 - `2023-05-14T19:05:58Z` — **Sofia Park**: Sync .env.example with new auth vars across packages
 - `2023-05-14T19:06:11Z` — **Priya Nair**: fix: Fix missing index on audit_logs.created_at after incident review
 - `2023-05-14T20:51:26Z` — **Priya Nair**: docs: Add ADR for JWT session strategy
@@ -44,3 +43,4 @@ Progress: 7902 / 37897
 - `2023-05-15T20:16:19Z` — **Kai Nakamura**: Harden password policy validation
 - `2023-05-15T20:19:31Z` — **Sofia Park**: feat: Add monorepo workspace bootstrap behind feature flag
 - `2023-05-15T20:42:54Z` — **Marcus Webb**: Add integration test for health endpoints for multi-tenant path
+- `2023-05-15T21:09:13Z` — **Leo Petrov**: fix: Fix unique email constraint across tenants
