@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7871
-- when: 2023-05-15T06:47:46Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 7872
+- when: 2023-05-15T09:24:11Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: feat
-- message: Add login page and auth form validation
-- checksum: 19393b4bd10e8b46be7a9e9ce6eaeb43d7ab7e816b7c4c2d09e06ec1d7590513
+- kind: perf
+- message: Optimize organization membership lookup across packages
+- checksum: c21267920d437f58c157d8221aeaa4d5815957ac276bdac7dd3e535e73d2d8c2
