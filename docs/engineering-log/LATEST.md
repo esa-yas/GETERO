@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7881
-- when: 2023-05-15T12:02:42Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 7882
+- when: 2023-05-15T12:39:59Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix invite token expiry timezone bug behind feature flag
-- checksum: cff82ada53aaefc5073db65b2c045f7fe0439cc9e189c5e6a8539a5034c65c71
+- kind: feat
+- message: Add user authentication registration endpoint
+- checksum: 0163292cca9048213bdaa20e2b6804f15eda352982cbeafd7c1d51ef6fbbe0c7
