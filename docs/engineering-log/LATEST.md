@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7930
-- when: 2023-05-16T14:34:44Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 7931
+- when: 2023-05-16T15:34:22Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add RBAC deny-path coverage for multi-tenant path
-- checksum: 21bcb2cf43e10614c6a47f2daa892c9e63ecf7e035bd372a8e412bf98e3cd15a
+- kind: docs
+- message: Document architecture decision for monorepo
+- checksum: 3dbcefd25ea94aa41b8b97e583e04bf583ad29e7847d3de1f70124fa8c0a1070
