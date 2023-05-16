@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7917
-- when: 2023-05-16T10:43:54Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 7918
+- when: 2023-05-16T11:14:15Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: security
-- message: security: Sanitize error messages in production mode
-- checksum: 16f85611c1f7ed6da1eb2ec4c2c103c4adf13c3a96960050c13c27d9fcbeca63
+- kind: fix
+- message: fix: Fix JWT expiry skew between api nodes across packages
+- checksum: f71112f86b834cc55c2a5e0b6c65c8aa94becde19af959551b9752da3350d480

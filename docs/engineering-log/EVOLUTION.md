@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7917 / 37897
+Progress: 7918 / 37897
 
-- `2023-05-15T10:43:00Z` — **Jonah Blake**: docs: Document multi-tenancy isolation rules behind feature flag
 - `2023-05-15T11:16:35Z` — **Leo Petrov**: Update contributing guidelines for API modules behind feature flag
 - `2023-05-15T11:28:28Z` — **Noah Okonkwo**: Add PostgreSQL docker compose service
 - `2023-05-15T12:02:42Z` — **Elena Rossi**: Fix invite token expiry timezone bug behind feature flag
@@ -44,3 +43,4 @@ Progress: 7917 / 37897
 - `2023-05-16T08:27:58Z` — **Elena Rossi**: Document architecture decision for monorepo
 - `2023-05-16T09:07:53Z` — **Theo Martin**: fix: Fix prisma client singleton hot-reload leak
 - `2023-05-16T10:43:54Z` — **Leo Petrov**: security: Sanitize error messages in production mode
+- `2023-05-16T11:14:15Z` — **Marcus Webb**: fix: Fix JWT expiry skew between api nodes across packages
