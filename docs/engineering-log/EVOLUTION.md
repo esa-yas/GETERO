@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7919 / 37897
+Progress: 7920 / 37897
 
-- `2023-05-15T11:28:28Z` — **Noah Okonkwo**: Add PostgreSQL docker compose service
 - `2023-05-15T12:02:42Z` — **Elena Rossi**: Fix invite token expiry timezone bug behind feature flag
 - `2023-05-15T12:39:59Z` — **Noah Okonkwo**: Add user authentication registration endpoint
 - `2023-05-15T13:22:04Z` — **Sofia Park**: Clarify local development bootstrap steps
@@ -44,3 +43,4 @@ Progress: 7919 / 37897
 - `2023-05-16T10:43:54Z` — **Leo Petrov**: security: Sanitize error messages in production mode
 - `2023-05-16T11:14:15Z` — **Marcus Webb**: fix: Fix JWT expiry skew between api nodes across packages
 - `2023-05-16T11:30:11Z` — **Diego Alvarez**: refactor: Extract pagination utility for list endpoints in API gateway
+- `2023-05-16T11:49:53Z` — **Diego Alvarez**: test: Add unit tests for password hashing helpers with better error codes
