@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7924
-- when: 2023-05-16T12:28:05Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 7925
+- when: 2023-05-16T13:07:50Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add Next.js app shell and routing
-- checksum: c15fb3edc9ac27424d7c71c05cad7524454db4f00037f637a3c888c0d29943a5
+- kind: test
+- message: Add organization isolation query tests for multi-tenant path
+- checksum: f3264f59865b6e5b18096676ea3e323004c89d3b5f6fbcd290f7a98ed6c47cde
