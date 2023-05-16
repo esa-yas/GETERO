@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7934 / 37897
+Progress: 7935 / 37897
 
-- `2023-05-15T19:01:36Z` — **Riley Brooks**: refactor: Restructure packages shared types layout
 - `2023-05-15T19:20:43Z` — **Hannah Lind**: feat: Add RBAC middleware for protected routes behind feature flag
 - `2023-05-15T19:57:02Z` — **Sofia Park**: test: Add RBAC deny-path coverage
 - `2023-05-15T20:02:19Z` — **Grace Osei**: feat: Add Next.js app shell and routing after incident review
@@ -44,3 +43,4 @@ Progress: 7934 / 37897
 - `2023-05-16T17:21:10Z` — **Jonah Blake**: Add auth login happy-path test (#8932)
 - `2023-05-16T17:40:27Z` — **Theo Martin**: Fix unique email constraint across tenants
 - `2023-05-16T20:39:26Z` — **Marcus Webb**: feat: Add initial Prisma schema for organizations (#8934)
+- `2023-05-16T20:44:06Z` — **Hannah Lind**: Add health check endpoints for API
