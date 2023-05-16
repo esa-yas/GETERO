@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7906
-- when: 2023-05-16T05:01:07Z
+- commit_index: 7907
+- when: 2023-05-16T06:31:20Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix JWT expiry skew between api nodes after incident review
-- checksum: ccbb406b2498f51993d92a324d16cfbd2ee8b16810054881b9e0131bdb979d23
+- kind: chore
+- message: chore: Adjust CI cache keys for node modules in API gateway
+- checksum: d9310670b58f7cbc57dad71714d1167e57b49eb9beb182160bf80bde98bb3adf
