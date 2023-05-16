@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7909
-- when: 2023-05-16T07:03:34Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 7910
+- when: 2023-05-16T07:25:47Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: feat
-- message: Add tenant context resolver from JWT claims
-- checksum: 57375d7d75a10e01b9e3c8212f0f8667c14fd5d42abc55dc570114af7b394629
+- kind: chore
+- message: Upgrade TypeScript toolchain behind feature flag
+- checksum: e3477a15ef26cf86097a7015de55e69688515d67c547856ede4923bbd663273a
