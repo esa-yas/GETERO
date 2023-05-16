@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7927 / 37897
+Progress: 7928 / 37897
 
-- `2023-05-15T16:29:36Z` — **Marcus Webb**: perf: Add composite index on users.email (#8888)
 - `2023-05-15T17:18:25Z` — **Hannah Lind**: Add prettier and editorconfig defaults
 - `2023-05-15T17:24:32Z` — **Theo Martin**: feat: Add department model and CRUD routes behind feature flag
 - `2023-05-15T17:29:27Z` — **Elena Rossi**: test: Add organization isolation query tests with better error codes
@@ -44,3 +43,4 @@ Progress: 7927 / 37897
 - `2023-05-16T13:07:50Z` — **Theo Martin**: Add organization isolation query tests for multi-tenant path
 - `2023-05-16T13:19:31Z` — **Jonah Blake**: Document multi-tenancy isolation rules behind feature flag
 - `2023-05-16T13:37:27Z` — **Theo Martin**: feat: Add tenant context resolver from JWT claims for multi-tenant path
+- `2023-05-16T13:45:17Z` — **Jonah Blake**: test: Add auth login happy-path test after incident review
