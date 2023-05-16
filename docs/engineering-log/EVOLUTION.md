@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7915 / 37897
+Progress: 7916 / 37897
 
-- `2023-05-15T10:05:20Z` — **Leo Petrov**: Fix JWT expiry skew between api nodes behind feature flag
 - `2023-05-15T10:34:53Z` — **Theo Martin**: feat: Add user authentication registration endpoint in API gateway
 - `2023-05-15T10:43:00Z` — **Jonah Blake**: docs: Document multi-tenancy isolation rules behind feature flag
 - `2023-05-15T11:16:35Z` — **Leo Petrov**: Update contributing guidelines for API modules behind feature flag
@@ -44,3 +43,4 @@ Progress: 7915 / 37897
 - `2023-05-16T08:11:49Z` — **Sofia Park**: test: Add auth login happy-path test for multi-tenant path
 - `2023-05-16T08:26:06Z` — **Riley Brooks**: perf: Add composite index on users.email across packages
 - `2023-05-16T08:27:58Z` — **Elena Rossi**: Document architecture decision for monorepo
+- `2023-05-16T09:07:53Z` — **Theo Martin**: fix: Fix prisma client singleton hot-reload leak
