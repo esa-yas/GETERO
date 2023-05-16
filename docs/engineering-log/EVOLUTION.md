@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7925 / 37897
+Progress: 7926 / 37897
 
-- `2023-05-15T15:37:15Z` — **Jonah Blake**: feat: Add initial Prisma schema for organizations with better error codes
 - `2023-05-15T16:18:56Z` — **Amira Hassan**: Fix organizationId null on first login
 - `2023-05-15T16:29:36Z` — **Marcus Webb**: perf: Add composite index on users.email (#8888)
 - `2023-05-15T17:18:25Z` — **Hannah Lind**: Add prettier and editorconfig defaults
@@ -44,3 +43,4 @@ Progress: 7925 / 37897
 - `2023-05-16T12:21:34Z` — **Kai Nakamura**: chore: Adjust CI cache keys for node modules (#8923)
 - `2023-05-16T12:28:05Z` — **Amira Hassan**: feat: Add Next.js app shell and routing
 - `2023-05-16T13:07:50Z` — **Theo Martin**: Add organization isolation query tests for multi-tenant path
+- `2023-05-16T13:19:31Z` — **Jonah Blake**: Document multi-tenancy isolation rules behind feature flag
