@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7910
-- when: 2023-05-16T07:25:47Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 7911
+- when: 2023-05-16T07:29:20Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: chore
-- message: Upgrade TypeScript toolchain behind feature flag
-- checksum: e3477a15ef26cf86097a7015de55e69688515d67c547856ede4923bbd663273a
+- kind: fix
+- message: Fix prisma client singleton hot-reload leak
+- checksum: 6af45e5068df2c2518789b47d533d9fb9a4854ee7e573de451c0857ac7e8aeb2
