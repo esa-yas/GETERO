@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7929 / 37897
+Progress: 7930 / 37897
 
-- `2023-05-15T17:24:32Z` — **Theo Martin**: feat: Add department model and CRUD routes behind feature flag
 - `2023-05-15T17:29:27Z` — **Elena Rossi**: test: Add organization isolation query tests with better error codes
 - `2023-05-15T17:39:27Z` — **Theo Martin**: docs: Clarify local development bootstrap steps after incident review
 - `2023-05-15T17:50:41Z` — **Hannah Lind**: feat: Add audit log table and write helper
@@ -44,3 +43,4 @@ Progress: 7929 / 37897
 - `2023-05-16T13:37:27Z` — **Theo Martin**: feat: Add tenant context resolver from JWT claims for multi-tenant path
 - `2023-05-16T13:45:17Z` — **Jonah Blake**: test: Add auth login happy-path test after incident review
 - `2023-05-16T14:02:39Z` — **Jonah Blake**: feat: Add monorepo workspace bootstrap for multi-tenant path
+- `2023-05-16T14:34:44Z` — **Ava Chen**: test: Add RBAC deny-path coverage for multi-tenant path
