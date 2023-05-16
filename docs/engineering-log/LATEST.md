@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7923
-- when: 2023-05-16T12:21:34Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 7924
+- when: 2023-05-16T12:28:05Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Adjust CI cache keys for node modules (#8923)
-- checksum: 6aabd4fe37a7be5ad83805def172f36fb4d11b7a11a69bdf641e3f0909e303b4
+- kind: feat
+- message: feat: Add Next.js app shell and routing
+- checksum: c15fb3edc9ac27424d7c71c05cad7524454db4f00037f637a3c888c0d29943a5
