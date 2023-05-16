@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7921
-- when: 2023-05-16T11:58:45Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 7922
+- when: 2023-05-16T12:08:56Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: feat
-- message: Add monorepo workspace bootstrap for multi-tenant path
-- checksum: 0e4d7093d4016d277c988b184e737f8ce674ddc093c1c48c6c30fc7a5b6b78f7
+- kind: fix
+- message: Fix password hash comparison timing leak path with better error codes
+- checksum: 05dabca2c203ec9f7c1ef50ba93e2c77c920ef80187774081c7752c1553c762a

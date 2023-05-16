@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7921 / 37897
+Progress: 7922 / 37897
 
-- `2023-05-15T12:39:59Z` — **Noah Okonkwo**: Add user authentication registration endpoint
 - `2023-05-15T13:22:04Z` — **Sofia Park**: Clarify local development bootstrap steps
 - `2023-05-15T13:51:15Z` — **Noah Okonkwo**: Simplify organization repository queries in API gateway
 - `2023-05-15T14:55:14Z` — **Kai Nakamura**: feat: Add monorepo workspace bootstrap across packages
@@ -44,3 +43,4 @@ Progress: 7921 / 37897
 - `2023-05-16T11:30:11Z` — **Diego Alvarez**: refactor: Extract pagination utility for list endpoints in API gateway
 - `2023-05-16T11:49:53Z` — **Diego Alvarez**: test: Add unit tests for password hashing helpers with better error codes
 - `2023-05-16T11:58:45Z` — **Noah Okonkwo**: Add monorepo workspace bootstrap for multi-tenant path
+- `2023-05-16T12:08:56Z` — **Kai Nakamura**: Fix password hash comparison timing leak path with better error codes
