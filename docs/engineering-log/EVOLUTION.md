@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7932 / 37897
+Progress: 7933 / 37897
 
-- `2023-05-15T17:50:41Z` — **Hannah Lind**: feat: Add audit log table and write helper
 - `2023-05-15T18:21:39Z` — **Riley Brooks**: docs: Document architecture decision for monorepo behind feature flag
 - `2023-05-15T19:01:36Z` — **Riley Brooks**: refactor: Restructure packages shared types layout
 - `2023-05-15T19:20:43Z` — **Hannah Lind**: feat: Add RBAC middleware for protected routes behind feature flag
@@ -44,3 +43,4 @@ Progress: 7932 / 37897
 - `2023-05-16T14:34:44Z` — **Ava Chen**: test: Add RBAC deny-path coverage for multi-tenant path
 - `2023-05-16T15:34:22Z` — **Diego Alvarez**: Document architecture decision for monorepo
 - `2023-05-16T17:21:10Z` — **Jonah Blake**: Add auth login happy-path test (#8932)
+- `2023-05-16T17:40:27Z` — **Theo Martin**: Fix unique email constraint across tenants
