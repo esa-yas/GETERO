@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7952
-- when: 2023-05-17T16:08:18Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 7953
+- when: 2023-05-17T16:23:37Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: feat
-- message: Add Next.js app shell and routing for multi-tenant path
-- checksum: 9167ee2d6adb7525e2c979f8497d260d3b9891143a612881d16690b0fce0efc7
+- kind: docs
+- message: Add ADR for JWT session strategy in API gateway
+- checksum: e8dcdcd65a4015c05f8dc2c143364dba41b66f6f567d2ed085d80a7800ab1203
