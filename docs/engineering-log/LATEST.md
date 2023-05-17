@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7943
-- when: 2023-05-17T09:11:06Z
+- commit_index: 7944
+- when: 2023-05-17T10:20:35Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix missing index on audit_logs.created_at
-- checksum: 98cfe7e64864c0d3eb67241c15424e6dd35f2cbb010c3fc6d74938ed18540f22
+- kind: security
+- message: Sanitize error messages in production mode after incident review
+- checksum: 94b2f92b50aa6dfb0c15bbfea8514dd54b97d3d89acfded8e4d4edc0cb1e82e1
