@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7956 / 37897
+Progress: 7957 / 37897
 
-- `2023-05-16T10:43:54Z` — **Leo Petrov**: security: Sanitize error messages in production mode
 - `2023-05-16T11:14:15Z` — **Marcus Webb**: fix: Fix JWT expiry skew between api nodes across packages
 - `2023-05-16T11:30:11Z` — **Diego Alvarez**: refactor: Extract pagination utility for list endpoints in API gateway
 - `2023-05-16T11:49:53Z` — **Diego Alvarez**: test: Add unit tests for password hashing helpers with better error codes
@@ -44,3 +43,4 @@ Progress: 7956 / 37897
 - `2023-05-17T16:35:13Z` — **Theo Martin**: security: Sanitize error messages in production mode (#8954)
 - `2023-05-17T16:41:20Z` — **Elena Rossi**: perf: Add composite index on users.email behind feature flag
 - `2023-05-17T17:20:54Z` — **Hannah Lind**: feat: Add department model and CRUD routes (#8956)
+- `2023-05-17T19:27:05Z` — **Kai Nakamura**: Add tenant context resolver from JWT claims
