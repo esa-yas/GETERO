@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7937 / 37897
+Progress: 7938 / 37897
 
-- `2023-05-15T20:02:19Z` — **Grace Osei**: feat: Add Next.js app shell and routing after incident review
 - `2023-05-15T20:04:17Z` — **Diego Alvarez**: refactor: Refactor auth service into modular handlers
 - `2023-05-15T20:16:19Z` — **Kai Nakamura**: Harden password policy validation
 - `2023-05-15T20:19:31Z` — **Sofia Park**: feat: Add monorepo workspace bootstrap behind feature flag
@@ -44,3 +43,4 @@ Progress: 7937 / 37897
 - `2023-05-16T20:44:06Z` — **Hannah Lind**: Add health check endpoints for API
 - `2023-05-17T00:55:42Z` — **Hannah Lind**: Fix password hash comparison timing leak path after incident review
 - `2023-05-17T02:10:42Z` — **Hannah Lind**: fix: Fix missing index on audit_logs.created_at
+- `2023-05-17T04:28:17Z` — **Noah Okonkwo**: chore: Adjust CI cache keys for node modules behind feature flag
