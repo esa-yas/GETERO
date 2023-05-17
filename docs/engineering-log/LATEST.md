@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7942
-- when: 2023-05-17T08:40:26Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 7943
+- when: 2023-05-17T09:11:06Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add health check endpoints for API
-- checksum: 05fa427a3eb7d03970b13c049d07427854df893475d51e0a9a35f45427697e16
+- kind: fix
+- message: fix: Fix missing index on audit_logs.created_at
+- checksum: 98cfe7e64864c0d3eb67241c15424e6dd35f2cbb010c3fc6d74938ed18540f22

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7942 / 37897
+Progress: 7943 / 37897
 
-- `2023-05-15T21:09:13Z` — **Leo Petrov**: fix: Fix unique email constraint across tenants
 - `2023-05-15T21:10:57Z` — **Kai Nakamura**: feat: Add RBAC middleware for protected routes (#8904)
 - `2023-05-15T22:22:55Z` — **Hannah Lind**: Add monorepo workspace bootstrap after incident review
 - `2023-05-16T05:01:07Z` — **Hannah Lind**: fix: Fix JWT expiry skew between api nodes after incident review
@@ -44,3 +43,4 @@ Progress: 7942 / 37897
 - `2023-05-17T07:13:29Z` — **Hannah Lind**: Fix invite token expiry timezone bug
 - `2023-05-17T08:40:06Z` — **Leo Petrov**: chore: Add prettier and editorconfig defaults
 - `2023-05-17T08:40:26Z` — **Diego Alvarez**: feat: Add health check endpoints for API
+- `2023-05-17T09:11:06Z` — **Elena Rossi**: fix: Fix missing index on audit_logs.created_at
