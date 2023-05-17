@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7955
-- when: 2023-05-17T16:41:20Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 7956
+- when: 2023-05-17T17:20:54Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Add composite index on users.email behind feature flag
-- checksum: cee1525752078cfa0aa70c002b5c3058166ab2f7c6c30f39e40852994206e899
+- kind: feat
+- message: feat: Add department model and CRUD routes (#8956)
+- checksum: 326a1741e9b532120ab183a4a34190d10b61a16af6d5e8b87e37e2091b18a5b7

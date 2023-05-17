@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7955 / 37897
+Progress: 7956 / 37897
 
-- `2023-05-16T09:07:53Z` — **Theo Martin**: fix: Fix prisma client singleton hot-reload leak
 - `2023-05-16T10:43:54Z` — **Leo Petrov**: security: Sanitize error messages in production mode
 - `2023-05-16T11:14:15Z` — **Marcus Webb**: fix: Fix JWT expiry skew between api nodes across packages
 - `2023-05-16T11:30:11Z` — **Diego Alvarez**: refactor: Extract pagination utility for list endpoints in API gateway
@@ -44,3 +43,4 @@ Progress: 7955 / 37897
 - `2023-05-17T16:23:37Z` — **Priya Nair**: Add ADR for JWT session strategy in API gateway
 - `2023-05-17T16:35:13Z` — **Theo Martin**: security: Sanitize error messages in production mode (#8954)
 - `2023-05-17T16:41:20Z` — **Elena Rossi**: perf: Add composite index on users.email behind feature flag
+- `2023-05-17T17:20:54Z` — **Hannah Lind**: feat: Add department model and CRUD routes (#8956)
