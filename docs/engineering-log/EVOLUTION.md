@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7948 / 37897
+Progress: 7949 / 37897
 
-- `2023-05-16T07:03:34Z` — **Noah Okonkwo**: Add tenant context resolver from JWT claims
 - `2023-05-16T07:25:47Z` — **Riley Brooks**: Upgrade TypeScript toolchain behind feature flag
 - `2023-05-16T07:29:20Z` — **Sofia Park**: Fix prisma client singleton hot-reload leak
 - `2023-05-16T07:44:27Z` — **Sofia Park**: docs: Clarify local development bootstrap steps behind feature flag
@@ -44,3 +43,4 @@ Progress: 7948 / 37897
 - `2023-05-17T11:23:28Z` — **Riley Brooks**: Add organization create/list API after incident review
 - `2023-05-17T12:43:56Z` — **Kai Nakamura**: feat: Add Next.js app shell and routing behind feature flag
 - `2023-05-17T12:47:31Z` — **Ava Chen**: Add prettier and editorconfig defaults
+- `2023-05-17T13:25:54Z` — **Sofia Park**: Simplify organization repository queries in API gateway
