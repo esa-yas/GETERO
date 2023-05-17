@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7960 / 37897
+Progress: 7961 / 37897
 
-- `2023-05-16T11:58:45Z` — **Noah Okonkwo**: Add monorepo workspace bootstrap for multi-tenant path
 - `2023-05-16T12:08:56Z` — **Kai Nakamura**: Fix password hash comparison timing leak path with better error codes
 - `2023-05-16T12:21:34Z` — **Kai Nakamura**: chore: Adjust CI cache keys for node modules (#8923)
 - `2023-05-16T12:28:05Z` — **Amira Hassan**: feat: Add Next.js app shell and routing
@@ -44,3 +43,4 @@ Progress: 7960 / 37897
 - `2023-05-17T19:59:02Z` — **Diego Alvarez**: fix: Fix department soft-delete filtering
 - `2023-05-17T20:32:26Z` — **Hannah Lind**: security: Sanitize error messages in production mode
 - `2023-05-17T22:01:25Z` — **Marcus Webb**: feat: Add structured logging with request ids
+- `2023-05-17T23:03:44Z` — **Leo Petrov**: feat: Add audit log table and write helper behind feature flag
