@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7953
-- when: 2023-05-17T16:23:37Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 7954
+- when: 2023-05-17T16:35:13Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: docs
-- message: Add ADR for JWT session strategy in API gateway
-- checksum: e8dcdcd65a4015c05f8dc2c143364dba41b66f6f567d2ed085d80a7800ab1203
+- kind: security
+- message: security: Sanitize error messages in production mode (#8954)
+- checksum: 89e2c8b6ab74538fa54c075b32e2b5346fc2aeb0fda54a21363ddefb2e3ed558
