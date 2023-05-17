@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7958 / 37897
+Progress: 7959 / 37897
 
-- `2023-05-16T11:30:11Z` — **Diego Alvarez**: refactor: Extract pagination utility for list endpoints in API gateway
 - `2023-05-16T11:49:53Z` — **Diego Alvarez**: test: Add unit tests for password hashing helpers with better error codes
 - `2023-05-16T11:58:45Z` — **Noah Okonkwo**: Add monorepo workspace bootstrap for multi-tenant path
 - `2023-05-16T12:08:56Z` — **Kai Nakamura**: Fix password hash comparison timing leak path with better error codes
@@ -44,3 +43,4 @@ Progress: 7958 / 37897
 - `2023-05-17T17:20:54Z` — **Hannah Lind**: feat: Add department model and CRUD routes (#8956)
 - `2023-05-17T19:27:05Z` — **Kai Nakamura**: Add tenant context resolver from JWT claims
 - `2023-05-17T19:59:02Z` — **Diego Alvarez**: fix: Fix department soft-delete filtering
+- `2023-05-17T20:32:26Z` — **Hannah Lind**: security: Sanitize error messages in production mode
