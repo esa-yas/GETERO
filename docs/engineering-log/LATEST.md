@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7935
-- when: 2023-05-16T20:44:06Z
+- commit_index: 7936
+- when: 2023-05-17T00:55:42Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: feat
-- message: Add health check endpoints for API
-- checksum: e7954a2a9e500c2914516579994f680706355c6c469aed1cf43125ad5d5332f1
+- kind: fix
+- message: Fix password hash comparison timing leak path after incident review
+- checksum: 3e1191d6fd4426253d6e2f9f5784d32826d2d0c22096dcbc506c9ecb88401136
