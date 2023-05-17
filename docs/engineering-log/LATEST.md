@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7941
-- when: 2023-05-17T08:40:06Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 7942
+- when: 2023-05-17T08:40:26Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Add prettier and editorconfig defaults
-- checksum: 2d459b87aac4666f33b583effb708e0993b3329a84498e21520551e41d971e51
+- kind: feat
+- message: feat: Add health check endpoints for API
+- checksum: 05fa427a3eb7d03970b13c049d07427854df893475d51e0a9a35f45427697e16
