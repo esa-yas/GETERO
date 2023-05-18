@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7987
-- when: 2023-05-18T17:49:30Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 7988
+- when: 2023-05-18T17:55:16Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Clarify local development bootstrap steps
-- checksum: a1ba90216804f30fd4c1786fd0913503a354f09ae1a392b831363e47ef0a01a5
+- kind: feat
+- message: feat: Add monorepo workspace bootstrap in API gateway
+- checksum: 96257c719d73fe114556898c2d208e9fbcea1230835dd086d1a975ebcf237730
