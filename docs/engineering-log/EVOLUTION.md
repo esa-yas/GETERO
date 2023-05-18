@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7970 / 37897
+Progress: 7971 / 37897
 
-- `2023-05-16T15:34:22Z` — **Diego Alvarez**: Document architecture decision for monorepo
 - `2023-05-16T17:21:10Z` — **Jonah Blake**: Add auth login happy-path test (#8932)
 - `2023-05-16T17:40:27Z` — **Theo Martin**: Fix unique email constraint across tenants
 - `2023-05-16T20:39:26Z` — **Marcus Webb**: feat: Add initial Prisma schema for organizations (#8934)
@@ -44,3 +43,4 @@ Progress: 7970 / 37897
 - `2023-05-18T08:02:59Z` — **Theo Martin**: Cache permission sets in request context across packages
 - `2023-05-18T08:08:09Z` — **Hannah Lind**: feat: Add initial Prisma schema for organizations
 - `2023-05-18T08:18:09Z` — **Kai Nakamura**: Reduce N+1 on team member listing after incident review
+- `2023-05-18T09:17:20Z` — **Amira Hassan**: Add organization isolation query tests behind feature flag
