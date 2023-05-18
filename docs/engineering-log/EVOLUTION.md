@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7973 / 37897
+Progress: 7974 / 37897
 
-- `2023-05-16T20:39:26Z` — **Marcus Webb**: feat: Add initial Prisma schema for organizations (#8934)
 - `2023-05-16T20:44:06Z` — **Hannah Lind**: Add health check endpoints for API
 - `2023-05-17T00:55:42Z` — **Hannah Lind**: Fix password hash comparison timing leak path after incident review
 - `2023-05-17T02:10:42Z` — **Hannah Lind**: fix: Fix missing index on audit_logs.created_at
@@ -44,3 +43,4 @@ Progress: 7973 / 37897
 - `2023-05-18T09:17:20Z` — **Amira Hassan**: Add organization isolation query tests behind feature flag
 - `2023-05-18T09:29:52Z` — **Ava Chen**: Fix unique email constraint across tenants
 - `2023-05-18T10:01:38Z` — **Priya Nair**: feat: Add refresh token rotation scaffold after incident review
+- `2023-05-18T10:20:32Z` — **Amira Hassan**: Fix missing index on audit_logs.created_at with better error codes
