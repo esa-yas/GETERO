@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7971
-- when: 2023-05-18T09:17:20Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 7972
+- when: 2023-05-18T09:29:52Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: test
-- message: Add organization isolation query tests behind feature flag
-- checksum: c3e081fcb1ca23c4fa84a18adc7c11ba2225a3f0c7f3945aac968fbabe9ffbc0
+- kind: fix
+- message: Fix unique email constraint across tenants
+- checksum: 1a09751678efdb0b78e2cd9317022df8b0bf9d694e9594527b430be92ba59642
