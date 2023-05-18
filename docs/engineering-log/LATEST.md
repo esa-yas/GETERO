@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7968
-- when: 2023-05-18T08:02:59Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 7969
+- when: 2023-05-18T08:08:09Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: perf
-- message: Cache permission sets in request context across packages
-- checksum: 58dfebbbc695af38a9da8396a3d75eaf38e1bd7016ca9dc567e7285b8dbd62b6
+- kind: feat
+- message: feat: Add initial Prisma schema for organizations
+- checksum: 8b2cebed11608fe9b01673e62479b85f1e0d1c1f69e1ccdbe73c884575cbb1c6
