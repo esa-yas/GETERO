@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7992 / 37897
+Progress: 7993 / 37897
 
-- `2023-05-17T16:23:37Z` — **Priya Nair**: Add ADR for JWT session strategy in API gateway
 - `2023-05-17T16:35:13Z` — **Theo Martin**: security: Sanitize error messages in production mode (#8954)
 - `2023-05-17T16:41:20Z` — **Elena Rossi**: perf: Add composite index on users.email behind feature flag
 - `2023-05-17T17:20:54Z` — **Hannah Lind**: feat: Add department model and CRUD routes (#8956)
@@ -44,3 +43,4 @@ Progress: 7992 / 37897
 - `2023-05-18T18:42:32Z` — **Priya Nair**: fix: Fix JWT expiry skew between api nodes
 - `2023-05-18T19:08:10Z` — **Grace Osei**: Extract pagination utility for list endpoints
 - `2023-05-18T19:25:15Z` — **Riley Brooks**: Add monorepo workspace bootstrap for multi-tenant path
+- `2023-05-18T20:04:54Z` — **Diego Alvarez**: security: Rotate default JWT secrets in examples only
