@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7961
-- when: 2023-05-17T23:03:44Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 7962
+- when: 2023-05-18T00:38:56Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add audit log table and write helper behind feature flag
-- checksum: 8256c55d820d67d958f38bfedcba542e2a998cb8b7cc4904c8c460eb73fffdba
+- message: Add department model and CRUD routes in API gateway
+- checksum: 22be3b76d950c34e0ac07b1ff58beb4eb9eced0cb83bc60bae3ffa18a88de330
