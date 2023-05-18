@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7975
-- when: 2023-05-18T10:53:22Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 7976
+- when: 2023-05-18T10:57:07Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: chore
-- message: Adjust CI cache keys for node modules with better error codes
-- checksum: a0d5b1d51ff53f1a3b3a530a2c7348097534a29327547cf13a445e330f377de7
+- kind: perf
+- message: Cache permission sets in request context for multi-tenant path
+- checksum: 5ac1c33f2f6873612a918f3956c83970540eaf926bb3c06d301a50ed7b3516a9

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7975 / 37897
+Progress: 7976 / 37897
 
-- `2023-05-17T00:55:42Z` — **Hannah Lind**: Fix password hash comparison timing leak path after incident review
 - `2023-05-17T02:10:42Z` — **Hannah Lind**: fix: Fix missing index on audit_logs.created_at
 - `2023-05-17T04:28:17Z` — **Noah Okonkwo**: chore: Adjust CI cache keys for node modules behind feature flag
 - `2023-05-17T05:43:35Z` — **Priya Nair**: chore: Pin pnpm workspace package versions behind feature flag
@@ -44,3 +43,4 @@ Progress: 7975 / 37897
 - `2023-05-18T10:01:38Z` — **Priya Nair**: feat: Add refresh token rotation scaffold after incident review
 - `2023-05-18T10:20:32Z` — **Amira Hassan**: Fix missing index on audit_logs.created_at with better error codes
 - `2023-05-18T10:53:22Z` — **Amira Hassan**: Adjust CI cache keys for node modules with better error codes
+- `2023-05-18T10:57:07Z` — **Ava Chen**: Cache permission sets in request context for multi-tenant path
