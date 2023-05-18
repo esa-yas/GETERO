@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7991
-- when: 2023-05-18T19:08:10Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 7992
+- when: 2023-05-18T19:25:15Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: refactor
-- message: Extract pagination utility for list endpoints
-- checksum: f8339a54c3e867e9ee325be10c4cc9ea1a24e20ba8699a83ceba00f0d31cc0c2
+- kind: feat
+- message: Add monorepo workspace bootstrap for multi-tenant path
+- checksum: d4cbac3fb80bedd7b0367c38874578f5b204b30e23aed8e9938ef379f97d7ce2
