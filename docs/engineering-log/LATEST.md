@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7967
-- when: 2023-05-18T07:38:44Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 7968
+- when: 2023-05-18T08:02:59Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Update contributing guidelines for API modules after incident review
-- checksum: 1ae4e2094f799ab6ae9fcc992979eb7561e8d67eda63336686fd245929492994
+- kind: perf
+- message: Cache permission sets in request context across packages
+- checksum: 58dfebbbc695af38a9da8396a3d75eaf38e1bd7016ca9dc567e7285b8dbd62b6
