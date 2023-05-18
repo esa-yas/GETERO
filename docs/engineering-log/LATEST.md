@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7982
-- when: 2023-05-18T14:55:23Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 7983
+- when: 2023-05-18T15:24:38Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: perf
-- message: Cache permission sets in request context
-- checksum: 74155592ad0d44fc6a8d4ced03ae29e21efddb6f763b454512393fbf969748f7
+- kind: refactor
+- message: refactor: Extract pagination utility for list endpoints behind feature flag
+- checksum: 88b29c2ff71b99c38c636748c34152d02e7c07950cee31e2489d34dd3827f508
