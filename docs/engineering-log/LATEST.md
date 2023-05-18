@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7969
-- when: 2023-05-18T08:08:09Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 7970
+- when: 2023-05-18T08:18:09Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add initial Prisma schema for organizations
-- checksum: 8b2cebed11608fe9b01673e62479b85f1e0d1c1f69e1ccdbe73c884575cbb1c6
+- kind: perf
+- message: Reduce N+1 on team member listing after incident review
+- checksum: ae02c190862fcb36b57537918cdb629404d74c3b3e8f7ec0dfd4d01fdfc692ec
