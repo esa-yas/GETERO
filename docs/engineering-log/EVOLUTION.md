@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7986 / 37897
+Progress: 7987 / 37897
 
-- `2023-05-17T12:43:56Z` — **Kai Nakamura**: feat: Add Next.js app shell and routing behind feature flag
 - `2023-05-17T12:47:31Z` — **Ava Chen**: Add prettier and editorconfig defaults
 - `2023-05-17T13:25:54Z` — **Sofia Park**: Simplify organization repository queries in API gateway
 - `2023-05-17T13:27:36Z` — **Diego Alvarez**: Extract pagination utility for list endpoints
@@ -44,3 +43,4 @@ Progress: 7986 / 37897
 - `2023-05-18T15:31:06Z` — **Diego Alvarez**: Simplify organization repository queries in API gateway
 - `2023-05-18T16:45:38Z` — **Jonah Blake**: Fix CORS credentials for local web origin across packages
 - `2023-05-18T16:54:55Z` — **Jonah Blake**: chore: Adjust CI cache keys for node modules across packages
+- `2023-05-18T17:49:30Z` — **Priya Nair**: docs: Clarify local development bootstrap steps
