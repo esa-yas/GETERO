@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7984 / 37897
+Progress: 7985 / 37897
 
-- `2023-05-17T11:14:46Z` — **Grace Osei**: docs: Update contributing guidelines for API modules in API gateway
 - `2023-05-17T11:23:28Z` — **Riley Brooks**: Add organization create/list API after incident review
 - `2023-05-17T12:43:56Z` — **Kai Nakamura**: feat: Add Next.js app shell and routing behind feature flag
 - `2023-05-17T12:47:31Z` — **Ava Chen**: Add prettier and editorconfig defaults
@@ -44,3 +43,4 @@ Progress: 7984 / 37897
 - `2023-05-18T14:55:23Z` — **Amira Hassan**: Cache permission sets in request context
 - `2023-05-18T15:24:38Z` — **Theo Martin**: refactor: Extract pagination utility for list endpoints behind feature flag
 - `2023-05-18T15:31:06Z` — **Diego Alvarez**: Simplify organization repository queries in API gateway
+- `2023-05-18T16:45:38Z` — **Jonah Blake**: Fix CORS credentials for local web origin across packages
