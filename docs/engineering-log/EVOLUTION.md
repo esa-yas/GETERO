@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7977 / 37897
+Progress: 7978 / 37897
 
-- `2023-05-17T04:28:17Z` — **Noah Okonkwo**: chore: Adjust CI cache keys for node modules behind feature flag
 - `2023-05-17T05:43:35Z` — **Priya Nair**: chore: Pin pnpm workspace package versions behind feature flag
 - `2023-05-17T07:13:29Z` — **Hannah Lind**: Fix invite token expiry timezone bug
 - `2023-05-17T08:40:06Z` — **Leo Petrov**: chore: Add prettier and editorconfig defaults
@@ -44,3 +43,4 @@ Progress: 7977 / 37897
 - `2023-05-18T10:53:22Z` — **Amira Hassan**: Adjust CI cache keys for node modules with better error codes
 - `2023-05-18T10:57:07Z` — **Ava Chen**: Cache permission sets in request context for multi-tenant path
 - `2023-05-18T11:45:46Z` — **Ava Chen**: Add login page and auth form validation for multi-tenant path
+- `2023-05-18T13:04:36Z` — **Riley Brooks**: chore: Sync .env.example with new auth vars for multi-tenant path
