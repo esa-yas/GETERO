@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7994 / 37897
+Progress: 7995 / 37897
 
-- `2023-05-17T16:41:20Z` — **Elena Rossi**: perf: Add composite index on users.email behind feature flag
 - `2023-05-17T17:20:54Z` — **Hannah Lind**: feat: Add department model and CRUD routes (#8956)
 - `2023-05-17T19:27:05Z` — **Kai Nakamura**: Add tenant context resolver from JWT claims
 - `2023-05-17T19:59:02Z` — **Diego Alvarez**: fix: Fix department soft-delete filtering
@@ -44,3 +43,4 @@ Progress: 7994 / 37897
 - `2023-05-18T19:25:15Z` — **Riley Brooks**: Add monorepo workspace bootstrap for multi-tenant path
 - `2023-05-18T20:04:54Z` — **Diego Alvarez**: security: Rotate default JWT secrets in examples only
 - `2023-05-18T20:12:01Z` — **Diego Alvarez**: docs: Document multi-tenancy isolation rules for multi-tenant path
+- `2023-05-18T20:24:42Z` — **Grace Osei**: Cache permission sets in request context
