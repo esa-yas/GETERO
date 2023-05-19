@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8000 / 37897
+Progress: 8001 / 37897
 
-- `2023-05-17T23:03:44Z` — **Leo Petrov**: feat: Add audit log table and write helper behind feature flag
 - `2023-05-18T00:38:56Z` — **Diego Alvarez**: Add department model and CRUD routes in API gateway
 - `2023-05-18T00:46:28Z` — **Diego Alvarez**: feat: Add JWT access token issuance after incident review
 - `2023-05-18T01:56:03Z` — **Diego Alvarez**: fix: Fix unique email constraint across tenants across packages
@@ -44,3 +43,4 @@ Progress: 8000 / 37897
 - `2023-05-19T02:46:51Z` — **Theo Martin**: Add tenant context resolver from JWT claims for multi-tenant path
 - `2023-05-19T03:21:29Z` — **Noah Okonkwo**: refactor: Refactor auth service into modular handlers in API gateway
 - `2023-05-19T06:20:18Z` — **Noah Okonkwo**: feat: Add monorepo workspace bootstrap with better error codes
+- `2023-05-19T07:02:44Z` — **Elena Rossi**: docs: Document multi-tenancy isolation rules
