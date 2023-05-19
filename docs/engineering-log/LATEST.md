@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8007
-- when: 2023-05-19T10:44:56Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 8008
+- when: 2023-05-19T11:23:11Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: chore
-- message: Adjust CI cache keys for node modules (#9007)
-- checksum: cbd8c466413f059ad4885374ad224cbe8b9db19080fbc4310f577b0eb383fb89
+- kind: test
+- message: Add integration test for health endpoints with better error codes
+- checksum: 94047568eda50db5372bf1ab9215435eeb3d93f82a32181de5090a2d017d4e57
