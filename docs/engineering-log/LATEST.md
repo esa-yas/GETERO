@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8010
-- when: 2023-05-19T11:23:38Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 8011
+- when: 2023-05-19T11:50:03Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix missing index on audit_logs.created_at (#9010)
-- checksum: e9c5cee881178c4c2ccab2dc23ff285336ef3041e731af43b6dc7fc6b64293dc
+- kind: feat
+- message: feat: Add Next.js app shell and routing
+- checksum: 6470add4dbf00efcd41f276360fbe1c43c0bbf3ecad57ffbf988cdb8849f9a73
