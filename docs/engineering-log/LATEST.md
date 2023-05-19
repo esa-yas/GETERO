@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8005
-- when: 2023-05-19T09:27:04Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 8006
+- when: 2023-05-19T10:25:00Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
 - kind: fix
-- message: fix: Fix JWT expiry skew between api nodes
-- checksum: 510d3628b8d8d6f7e6c55e03bd860f0ea76067d236247aba512692c89b9fdcea
+- message: fix: Fix session refresh race on concurrent tabs in API gateway
+- checksum: d183866d646d84e869a79d0136c3d6057927e893a1011d7b1c818da6a588a674
