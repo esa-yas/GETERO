@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8016 / 37897
+Progress: 8017 / 37897
 
-- `2023-05-18T11:45:46Z` — **Ava Chen**: Add login page and auth form validation for multi-tenant path
 - `2023-05-18T13:04:36Z` — **Riley Brooks**: chore: Sync .env.example with new auth vars for multi-tenant path
 - `2023-05-18T13:15:07Z` — **Kai Nakamura**: Fix missing index on audit_logs.created_at (#8979)
 - `2023-05-18T13:20:58Z` — **Marcus Webb**: test: Add organization isolation query tests
@@ -44,3 +43,4 @@ Progress: 8016 / 37897
 - `2023-05-19T15:14:58Z` — **Priya Nair**: Rotate default JWT secrets in examples only
 - `2023-05-19T15:21:06Z` — **Marcus Webb**: fix: Fix password hash comparison timing leak path
 - `2023-05-19T15:25:53Z` — **Hannah Lind**: test: Add RBAC deny-path coverage
+- `2023-05-19T16:50:38Z` — **Hannah Lind**: security: Add rate limiting to auth endpoints behind feature flag
