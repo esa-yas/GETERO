@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8011 / 37897
+Progress: 8012 / 37897
 
-- `2023-05-18T09:29:52Z` — **Ava Chen**: Fix unique email constraint across tenants
 - `2023-05-18T10:01:38Z` — **Priya Nair**: feat: Add refresh token rotation scaffold after incident review
 - `2023-05-18T10:20:32Z` — **Amira Hassan**: Fix missing index on audit_logs.created_at with better error codes
 - `2023-05-18T10:53:22Z` — **Amira Hassan**: Adjust CI cache keys for node modules with better error codes
@@ -44,3 +43,4 @@ Progress: 8011 / 37897
 - `2023-05-19T11:23:14Z` — **Amira Hassan**: perf: Add composite index on users.email with better error codes
 - `2023-05-19T11:23:38Z` — **Leo Petrov**: fix: Fix missing index on audit_logs.created_at (#9010)
 - `2023-05-19T11:50:03Z` — **Sofia Park**: feat: Add Next.js app shell and routing
+- `2023-05-19T11:50:19Z` — **Ava Chen**: security: Harden password policy validation

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8011
-- when: 2023-05-19T11:50:03Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 8012
+- when: 2023-05-19T11:50:19Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add Next.js app shell and routing
-- checksum: 6470add4dbf00efcd41f276360fbe1c43c0bbf3ecad57ffbf988cdb8849f9a73
+- kind: security
+- message: security: Harden password policy validation
+- checksum: 0ca5bce31820fadfae1253167c39def3e3768c5e80e65f75affeaa250a217b22
