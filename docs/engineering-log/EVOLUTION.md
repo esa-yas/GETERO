@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8019 / 37897
+Progress: 8020 / 37897
 
-- `2023-05-18T13:20:58Z` — **Marcus Webb**: test: Add organization isolation query tests
 - `2023-05-18T13:33:06Z` — **Diego Alvarez**: Add integration test for health endpoints after incident review
 - `2023-05-18T14:55:23Z` — **Amira Hassan**: Cache permission sets in request context
 - `2023-05-18T15:24:38Z` — **Theo Martin**: refactor: Extract pagination utility for list endpoints behind feature flag
@@ -44,3 +43,4 @@ Progress: 8019 / 37897
 - `2023-05-19T16:50:38Z` — **Hannah Lind**: security: Add rate limiting to auth endpoints behind feature flag
 - `2023-05-19T17:00:46Z` — **Riley Brooks**: refactor: Simplify organization repository queries across packages
 - `2023-05-19T17:55:52Z` — **Riley Brooks**: refactor: Refactor error response envelope format (#9019)
+- `2023-05-19T18:44:34Z` — **Marcus Webb**: fix: Fix prisma client singleton hot-reload leak after incident review
