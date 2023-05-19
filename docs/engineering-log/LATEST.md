@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7996
-- when: 2023-05-18T21:41:26Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 7997
+- when: 2023-05-19T01:57:53Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
 - kind: docs
-- message: Add ADR for JWT session strategy with better error codes
-- checksum: 01ba932899746360e6f94ef6585d4ef720c7ee67597a8dd63cbed960d573af06
+- message: Document architecture decision for monorepo with better error codes
+- checksum: f8b828299e53801a65557303f76ef39e330be234b57fb60779180816c6a2ee53
