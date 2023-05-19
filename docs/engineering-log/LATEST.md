@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 7998
-- when: 2023-05-19T02:46:51Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 7999
+- when: 2023-05-19T03:21:29Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: feat
-- message: Add tenant context resolver from JWT claims for multi-tenant path
-- checksum: 6a96599d4d04952490aa3b1045f91523b2be3b615d35ca88975926ef9c476767
+- kind: refactor
+- message: refactor: Refactor auth service into modular handlers in API gateway
+- checksum: 54093b72ad659b7bc6bc18bee552cd641fa96abd5975c7da675685fe5f674e6f

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 7998 / 37897
+Progress: 7999 / 37897
 
-- `2023-05-17T20:32:26Z` — **Hannah Lind**: security: Sanitize error messages in production mode
 - `2023-05-17T22:01:25Z` — **Marcus Webb**: feat: Add structured logging with request ids
 - `2023-05-17T23:03:44Z` — **Leo Petrov**: feat: Add audit log table and write helper behind feature flag
 - `2023-05-18T00:38:56Z` — **Diego Alvarez**: Add department model and CRUD routes in API gateway
@@ -44,3 +43,4 @@ Progress: 7998 / 37897
 - `2023-05-18T21:41:26Z` — **Kai Nakamura**: Add ADR for JWT session strategy with better error codes
 - `2023-05-19T01:57:53Z` — **Ava Chen**: Document architecture decision for monorepo with better error codes
 - `2023-05-19T02:46:51Z` — **Theo Martin**: Add tenant context resolver from JWT claims for multi-tenant path
+- `2023-05-19T03:21:29Z` — **Noah Okonkwo**: refactor: Refactor auth service into modular handlers in API gateway
