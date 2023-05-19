@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8012
-- when: 2023-05-19T11:50:19Z
+- commit_index: 8013
+- when: 2023-05-19T12:10:50Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: security
-- message: security: Harden password policy validation
-- checksum: 0ca5bce31820fadfae1253167c39def3e3768c5e80e65f75affeaa250a217b22
+- kind: chore
+- message: Upgrade TypeScript toolchain for multi-tenant path
+- checksum: 39c64b47c544ce524a2b4bf2a1ec14f825fa2d58222d27926cdab5f388ab23b6
