@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8006
-- when: 2023-05-19T10:25:00Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 8007
+- when: 2023-05-19T10:44:56Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix session refresh race on concurrent tabs in API gateway
-- checksum: d183866d646d84e869a79d0136c3d6057927e893a1011d7b1c818da6a588a674
+- kind: chore
+- message: Adjust CI cache keys for node modules (#9007)
+- checksum: cbd8c466413f059ad4885374ad224cbe8b9db19080fbc4310f577b0eb383fb89
