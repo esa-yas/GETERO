@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8014
-- when: 2023-05-19T15:14:58Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 8015
+- when: 2023-05-19T15:21:06Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: security
-- message: Rotate default JWT secrets in examples only
-- checksum: e8ea5d0cab6c5903c2304360321bede93783533483486b5a996e3103fc6b3b59
+- kind: fix
+- message: fix: Fix password hash comparison timing leak path
+- checksum: 74fe968fdf95c9db83874430a6f98456417fc977d5ebdc132ccf2ef539a5ff70
