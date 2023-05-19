@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8008
-- when: 2023-05-19T11:23:11Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 8009
+- when: 2023-05-19T11:23:14Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: test
-- message: Add integration test for health endpoints with better error codes
-- checksum: 94047568eda50db5372bf1ab9215435eeb3d93f82a32181de5090a2d017d4e57
+- kind: perf
+- message: perf: Add composite index on users.email with better error codes
+- checksum: c6bbd0fae70361328d111f3407ab4ff6fb0bcd9dd5fbffbca4a56d9320cf5397
