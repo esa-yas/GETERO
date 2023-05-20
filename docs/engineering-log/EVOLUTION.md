@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8024 / 37897
+Progress: 8025 / 37897
 
-- `2023-05-18T16:45:38Z` — **Jonah Blake**: Fix CORS credentials for local web origin across packages
 - `2023-05-18T16:54:55Z` — **Jonah Blake**: chore: Adjust CI cache keys for node modules across packages
 - `2023-05-18T17:49:30Z` — **Priya Nair**: docs: Clarify local development bootstrap steps
 - `2023-05-18T17:55:16Z` — **Marcus Webb**: feat: Add monorepo workspace bootstrap in API gateway
@@ -44,3 +43,4 @@ Progress: 8024 / 37897
 - `2023-05-19T23:15:37Z` — **Priya Nair**: Add integration test for health endpoints
 - `2023-05-20T08:02:30Z` — **Priya Nair**: Harden password policy validation with better error codes
 - `2023-05-20T14:26:45Z` — **Riley Brooks**: Add auth login happy-path test
+- `2023-05-20T18:37:35Z` — **Theo Martin**: Add unit tests for password hashing helpers behind feature flag

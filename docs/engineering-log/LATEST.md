@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8024
-- when: 2023-05-20T14:26:45Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 8025
+- when: 2023-05-20T18:37:35Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
 - kind: test
-- message: Add auth login happy-path test
-- checksum: d2da4cfa0e7cb4ff3a27a33ecceb7525c78b898cdcdc685735d645f55235a6ed
+- message: Add unit tests for password hashing helpers behind feature flag
+- checksum: 4639903f77f1b576df603b7d7e924801515ba3d5c216357a5708c897ed789461
