@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8025
-- when: 2023-05-20T18:37:35Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 8026
+- when: 2023-05-20T19:40:13Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: test
-- message: Add unit tests for password hashing helpers behind feature flag
-- checksum: 4639903f77f1b576df603b7d7e924801515ba3d5c216357a5708c897ed789461
+- kind: feat
+- message: Add login page and auth form validation
+- checksum: fca22d7daa3ec3d6c6d7f827db9e4a1a5929f576237eaaa098c99ac7bddacedb
