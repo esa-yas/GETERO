@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8030
-- when: 2023-05-21T11:55:48Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 8031
+- when: 2023-05-21T12:19:27Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
 - kind: fix
-- message: fix: Fix missing index on audit_logs.created_at behind feature flag
-- checksum: 91646da20b6a567f124cd00d075f0f28318e7a78274189173f7bb10ab83b65d4
+- message: fix: Fix invite token expiry timezone bug across packages
+- checksum: 637e8773ce7649af796a3911f5b8863050852f4b0828ae8efa278de6abe3624e
