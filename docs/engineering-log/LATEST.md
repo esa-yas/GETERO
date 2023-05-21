@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8031
-- when: 2023-05-21T12:19:27Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 8032
+- when: 2023-05-21T15:18:42Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix invite token expiry timezone bug across packages
-- checksum: 637e8773ce7649af796a3911f5b8863050852f4b0828ae8efa278de6abe3624e
+- kind: chore
+- message: Upgrade TypeScript toolchain
+- checksum: 309b3831defd9d2585796280717bbed6640b4ceed8c74960ff086b08efd14ab3
