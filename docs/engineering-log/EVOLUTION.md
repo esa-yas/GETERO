@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8032 / 37897
+Progress: 8033 / 37897
 
-- `2023-05-18T20:04:54Z` — **Diego Alvarez**: security: Rotate default JWT secrets in examples only
 - `2023-05-18T20:12:01Z` — **Diego Alvarez**: docs: Document multi-tenancy isolation rules for multi-tenant path
 - `2023-05-18T20:24:42Z` — **Grace Osei**: Cache permission sets in request context
 - `2023-05-18T21:41:26Z` — **Kai Nakamura**: Add ADR for JWT session strategy with better error codes
@@ -44,3 +43,4 @@ Progress: 8032 / 37897
 - `2023-05-21T11:55:48Z` — **Ava Chen**: fix: Fix missing index on audit_logs.created_at behind feature flag
 - `2023-05-21T12:19:27Z` — **Elena Rossi**: fix: Fix invite token expiry timezone bug across packages
 - `2023-05-21T15:18:42Z` — **Ava Chen**: Upgrade TypeScript toolchain
+- `2023-05-21T17:39:32Z` — **Hannah Lind**: feat: Add refresh token rotation scaffold

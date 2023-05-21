@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8032
-- when: 2023-05-21T15:18:42Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 8033
+- when: 2023-05-21T17:39:32Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: chore
-- message: Upgrade TypeScript toolchain
-- checksum: 309b3831defd9d2585796280717bbed6640b4ceed8c74960ff086b08efd14ab3
+- kind: feat
+- message: feat: Add refresh token rotation scaffold
+- checksum: 8c20dc6f19d43586f03cd8d4ad1021a42222f22926408865bb19a32af98ea4c6
