@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8028
-- when: 2023-05-21T08:54:24Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 8029
+- when: 2023-05-21T10:24:32Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: test
-- message: Add auth login happy-path test
-- checksum: 86ce5771cb7b9265cb905109dda76427cce66bff8ead724ffc7e4ea3b42e7156
+- kind: feat
+- message: Add Next.js app shell and routing across packages
+- checksum: 184470ab08740d882e0dc19878bb75bb33f94feb4a460c6dfa2f519c284c4330

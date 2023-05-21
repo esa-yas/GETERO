@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8028 / 37897
+Progress: 8029 / 37897
 
-- `2023-05-18T18:33:52Z` — **Marcus Webb**: Add PostgreSQL docker compose service after incident review
 - `2023-05-18T18:42:32Z` — **Priya Nair**: fix: Fix JWT expiry skew between api nodes
 - `2023-05-18T19:08:10Z` — **Grace Osei**: Extract pagination utility for list endpoints
 - `2023-05-18T19:25:15Z` — **Riley Brooks**: Add monorepo workspace bootstrap for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 8028 / 37897
 - `2023-05-20T19:40:13Z` — **Hannah Lind**: Add login page and auth form validation
 - `2023-05-21T08:14:06Z` — **Elena Rossi**: Fix session refresh race on concurrent tabs (#9027)
 - `2023-05-21T08:54:24Z` — **Amira Hassan**: Add auth login happy-path test
+- `2023-05-21T10:24:32Z` — **Theo Martin**: Add Next.js app shell and routing across packages
