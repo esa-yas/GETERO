@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8034 / 37897
+Progress: 8035 / 37897
 
-- `2023-05-18T20:24:42Z` — **Grace Osei**: Cache permission sets in request context
 - `2023-05-18T21:41:26Z` — **Kai Nakamura**: Add ADR for JWT session strategy with better error codes
 - `2023-05-19T01:57:53Z` — **Ava Chen**: Document architecture decision for monorepo with better error codes
 - `2023-05-19T02:46:51Z` — **Theo Martin**: Add tenant context resolver from JWT claims for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 8034 / 37897
 - `2023-05-21T15:18:42Z` — **Ava Chen**: Upgrade TypeScript toolchain
 - `2023-05-21T17:39:32Z` — **Hannah Lind**: feat: Add refresh token rotation scaffold
 - `2023-05-21T18:09:38Z` — **Hannah Lind**: Upgrade TypeScript toolchain (#9034)
+- `2023-05-21T19:26:27Z` — **Marcus Webb**: fix: Fix department soft-delete filtering behind feature flag

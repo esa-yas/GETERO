@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8034
-- when: 2023-05-21T18:09:38Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 8035
+- when: 2023-05-21T19:26:27Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: chore
-- message: Upgrade TypeScript toolchain (#9034)
-- checksum: 5ca76255687083b0bfa6afacb09a1faaa8d5907ce06ad289f7ca3548c4df323c
+- kind: fix
+- message: fix: Fix department soft-delete filtering behind feature flag
+- checksum: 63eee00f6bc49d7528c28021b60049a5aa04433e901838416a5dd8e6ef3838f4
