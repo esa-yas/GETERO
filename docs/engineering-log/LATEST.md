@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8029
-- when: 2023-05-21T10:24:32Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 8030
+- when: 2023-05-21T11:55:48Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: feat
-- message: Add Next.js app shell and routing across packages
-- checksum: 184470ab08740d882e0dc19878bb75bb33f94feb4a460c6dfa2f519c284c4330
+- kind: fix
+- message: fix: Fix missing index on audit_logs.created_at behind feature flag
+- checksum: 91646da20b6a567f124cd00d075f0f28318e7a78274189173f7bb10ab83b65d4
