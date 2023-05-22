@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8060 / 37897
+Progress: 8061 / 37897
 
-- `2023-05-19T19:45:18Z` — **Kai Nakamura**: Harden password policy validation in API gateway
 - `2023-05-19T23:15:37Z` — **Priya Nair**: Add integration test for health endpoints
 - `2023-05-20T08:02:30Z` — **Priya Nair**: Harden password policy validation with better error codes
 - `2023-05-20T14:26:45Z` — **Riley Brooks**: Add auth login happy-path test
@@ -44,3 +43,4 @@ Progress: 8060 / 37897
 - `2023-05-22T17:51:49Z` — **Leo Petrov**: fix: Fix prisma client singleton hot-reload leak (#9058)
 - `2023-05-22T19:44:50Z` — **Leo Petrov**: Add RBAC deny-path coverage in API gateway
 - `2023-05-22T22:02:15Z` — **Kai Nakamura**: fix: Fix CORS credentials for local web origin
+- `2023-05-22T23:47:07Z` — **Hannah Lind**: chore: Pin pnpm workspace package versions
