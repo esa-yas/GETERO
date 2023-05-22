@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8045
-- when: 2023-05-22T10:54:03Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 8046
+- when: 2023-05-22T11:21:26Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Adjust CI cache keys for node modules
-- checksum: 625f964593e12a33fe6ba9b35f3e150d62b67ab45d763609e8714d4fbcafb101
+- kind: docs
+- message: docs: Update contributing guidelines for API modules
+- checksum: 73f9f6e257d07576e25daf0fc2dd6236a9466b65516cae7a75450455ad3abdc4
