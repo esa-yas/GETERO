@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8059
-- when: 2023-05-22T19:44:50Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 8060
+- when: 2023-05-22T22:02:15Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: test
-- message: Add RBAC deny-path coverage in API gateway
-- checksum: 63096a3d8fcbe1f2b91d7ab0ed6cb1a8b922399620433521358fc3137f4c4610
+- kind: fix
+- message: fix: Fix CORS credentials for local web origin
+- checksum: f611822c608d789cc636820f2c3a1b00d1d1e937d45929db333b49b657c7588b
