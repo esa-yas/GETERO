@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8038 / 37897
+Progress: 8039 / 37897
 
-- `2023-05-19T03:21:29Z` — **Noah Okonkwo**: refactor: Refactor auth service into modular handlers in API gateway
 - `2023-05-19T06:20:18Z` — **Noah Okonkwo**: feat: Add monorepo workspace bootstrap with better error codes
 - `2023-05-19T07:02:44Z` — **Elena Rossi**: docs: Document multi-tenancy isolation rules
 - `2023-05-19T07:29:01Z` — **Elena Rossi**: test: Add auth login happy-path test
@@ -44,3 +43,4 @@ Progress: 8038 / 37897
 - `2023-05-22T02:17:24Z` — **Ava Chen**: chore: Sync .env.example with new auth vars across packages
 - `2023-05-22T06:39:39Z` — **Leo Petrov**: Document architecture decision for monorepo with better error codes
 - `2023-05-22T07:01:02Z` — **Hannah Lind**: security: Harden password policy validation in API gateway
+- `2023-05-22T07:21:54Z` — **Noah Okonkwo**: Add RBAC deny-path coverage
