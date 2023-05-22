@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8035
-- when: 2023-05-21T19:26:27Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 8036
+- when: 2023-05-22T02:17:24Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix department soft-delete filtering behind feature flag
-- checksum: 63eee00f6bc49d7528c28021b60049a5aa04433e901838416a5dd8e6ef3838f4
+- kind: chore
+- message: chore: Sync .env.example with new auth vars across packages
+- checksum: f2b276c2ecf3890dd6fc79b156ced7954c32a75c069adc08355eee550f4fb12f
