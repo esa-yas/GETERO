@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8047
-- when: 2023-05-22T12:15:13Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 8048
+- when: 2023-05-22T12:45:43Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: chore
-- message: Add prettier and editorconfig defaults for multi-tenant path
-- checksum: dd81871815485bd955f1e925c09146dcaed3d2abd64aa7c1afa8b34f930a6e76
+- kind: fix
+- message: Fix department soft-delete filtering in API gateway
+- checksum: 466782ec56a540e5b26861f0a5714552e8cff2434af51e45a14e2365bd40633c
