@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8044
-- when: 2023-05-22T09:48:35Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 8045
+- when: 2023-05-22T10:54:03Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: feat
-- message: Add JWT access token issuance (#9044)
-- checksum: 9d39536ae3bdf9844bc0b4ffb4bedef107d1df266c9d9a263d5cbffd641d9b67
+- kind: chore
+- message: chore: Adjust CI cache keys for node modules
+- checksum: 625f964593e12a33fe6ba9b35f3e150d62b67ab45d763609e8714d4fbcafb101
