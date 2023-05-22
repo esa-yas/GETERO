@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8036 / 37897
+Progress: 8037 / 37897
 
-- `2023-05-19T01:57:53Z` — **Ava Chen**: Document architecture decision for monorepo with better error codes
 - `2023-05-19T02:46:51Z` — **Theo Martin**: Add tenant context resolver from JWT claims for multi-tenant path
 - `2023-05-19T03:21:29Z` — **Noah Okonkwo**: refactor: Refactor auth service into modular handlers in API gateway
 - `2023-05-19T06:20:18Z` — **Noah Okonkwo**: feat: Add monorepo workspace bootstrap with better error codes
@@ -44,3 +43,4 @@ Progress: 8036 / 37897
 - `2023-05-21T18:09:38Z` — **Hannah Lind**: Upgrade TypeScript toolchain (#9034)
 - `2023-05-21T19:26:27Z` — **Marcus Webb**: fix: Fix department soft-delete filtering behind feature flag
 - `2023-05-22T02:17:24Z` — **Ava Chen**: chore: Sync .env.example with new auth vars across packages
+- `2023-05-22T06:39:39Z` — **Leo Petrov**: Document architecture decision for monorepo with better error codes

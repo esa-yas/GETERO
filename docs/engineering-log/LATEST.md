@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8036
-- when: 2023-05-22T02:17:24Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 8037
+- when: 2023-05-22T06:39:39Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Sync .env.example with new auth vars across packages
-- checksum: f2b276c2ecf3890dd6fc79b156ced7954c32a75c069adc08355eee550f4fb12f
+- kind: docs
+- message: Document architecture decision for monorepo with better error codes
+- checksum: dc411d60b23b3e357a9cb02523acd7e90d7ef313e41a918dcb3e7422eba17aa3
