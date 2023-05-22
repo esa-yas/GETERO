@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8051
-- when: 2023-05-22T14:04:15Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 8052
+- when: 2023-05-22T14:19:16Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Restructure packages shared types layout
-- checksum: 2d3a44820927f84546a4870c25d2e4dcab031a35f5661e3afcfa001e016095f9
+- kind: fix
+- message: fix: Fix CORS credentials for local web origin for multi-tenant path
+- checksum: e88c8fad618e1452860c9c66bab2b3287c97790771bab3a89e38869b5b88ce05
