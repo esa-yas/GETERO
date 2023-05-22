@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8037
-- when: 2023-05-22T06:39:39Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 8038
+- when: 2023-05-22T07:01:02Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: docs
-- message: Document architecture decision for monorepo with better error codes
-- checksum: dc411d60b23b3e357a9cb02523acd7e90d7ef313e41a918dcb3e7422eba17aa3
+- kind: security
+- message: security: Harden password policy validation in API gateway
+- checksum: 040df752b2a653ee7e096c57b2b3e3b6801fe2c7486c9669437f78de7dee2828
