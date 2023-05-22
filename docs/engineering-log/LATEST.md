@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8058
-- when: 2023-05-22T17:51:49Z
+- commit_index: 8059
+- when: 2023-05-22T19:44:50Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix prisma client singleton hot-reload leak (#9058)
-- checksum: c44af88f64a54663aa69d999dd64a5177e683eef86f6993e9b60f9a1d20687ee
+- kind: test
+- message: Add RBAC deny-path coverage in API gateway
+- checksum: 63096a3d8fcbe1f2b91d7ab0ed6cb1a8b922399620433521358fc3137f4c4610
