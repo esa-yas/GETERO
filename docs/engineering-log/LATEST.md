@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8042
-- when: 2023-05-22T08:06:18Z
+- commit_index: 8043
+- when: 2023-05-22T09:18:36Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix session refresh race on concurrent tabs for multi-tenant path
-- checksum: 07bf96b31bec4c34820da065bf7ab42650417fb4797227a1e2f239ae2b0daa86
+- kind: test
+- message: Add auth login happy-path test with better error codes
+- checksum: 01fc4b3e5bfae724213b7e40a06dca3dba1e149329ecd5b1fdabce1d813ff9dc
