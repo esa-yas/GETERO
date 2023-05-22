@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8046
-- when: 2023-05-22T11:21:26Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 8047
+- when: 2023-05-22T12:15:13Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Update contributing guidelines for API modules
-- checksum: 73f9f6e257d07576e25daf0fc2dd6236a9466b65516cae7a75450455ad3abdc4
+- kind: chore
+- message: Add prettier and editorconfig defaults for multi-tenant path
+- checksum: dd81871815485bd955f1e925c09146dcaed3d2abd64aa7c1afa8b34f930a6e76
