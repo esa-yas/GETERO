@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8053
-- when: 2023-05-22T14:21:17Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 8054
+- when: 2023-05-22T15:08:49Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix missing index on audit_logs.created_at with better error codes
-- checksum: b4cb2082a0e7536fcc81af83bb885aa916249519ccb4107aad7a111c6acb0586
+- kind: feat
+- message: Add health check endpoints for API
+- checksum: b707c21f49d922240186ff28b3983e6da086e2f6edbe6cf45b9b935842bf8b4e
