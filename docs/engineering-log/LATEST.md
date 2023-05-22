@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8055
-- when: 2023-05-22T15:15:56Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 8056
+- when: 2023-05-22T15:36:20Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Add prettier and editorconfig defaults (#9055)
-- checksum: 6908c0ba1a4edbb147ad3759f3f15f1ced1cf31166e7487bd221efafbc3f1714
+- kind: feat
+- message: Add Next.js app shell and routing (#9056)
+- checksum: c5aedc1254a22ccce4563109179749169c545e62c5c24768c630e49385db97f2

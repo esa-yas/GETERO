@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8055 / 37897
+Progress: 8056 / 37897
 
-- `2023-05-19T15:25:53Z` — **Hannah Lind**: test: Add RBAC deny-path coverage
 - `2023-05-19T16:50:38Z` — **Hannah Lind**: security: Add rate limiting to auth endpoints behind feature flag
 - `2023-05-19T17:00:46Z` — **Riley Brooks**: refactor: Simplify organization repository queries across packages
 - `2023-05-19T17:55:52Z` — **Riley Brooks**: refactor: Refactor error response envelope format (#9019)
@@ -44,3 +43,4 @@ Progress: 8055 / 37897
 - `2023-05-22T14:21:17Z` — **Elena Rossi**: fix: Fix missing index on audit_logs.created_at with better error codes
 - `2023-05-22T15:08:49Z` — **Sofia Park**: Add health check endpoints for API
 - `2023-05-22T15:15:56Z` — **Ava Chen**: chore: Add prettier and editorconfig defaults (#9055)
+- `2023-05-22T15:36:20Z` — **Leo Petrov**: Add Next.js app shell and routing (#9056)
