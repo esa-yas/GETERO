@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8096 / 37897
+Progress: 8097 / 37897
 
-- `2023-05-22T16:32:28Z` — **Leo Petrov**: Add role and permission seed data
 - `2023-05-22T17:51:49Z` — **Leo Petrov**: fix: Fix prisma client singleton hot-reload leak (#9058)
 - `2023-05-22T19:44:50Z` — **Leo Petrov**: Add RBAC deny-path coverage in API gateway
 - `2023-05-22T22:02:15Z` — **Kai Nakamura**: fix: Fix CORS credentials for local web origin
@@ -44,3 +43,4 @@ Progress: 8096 / 37897
 - `2023-05-23T20:12:28Z` — **Amira Hassan**: security: Add rate limiting to auth endpoints
 - `2023-05-23T20:35:13Z` — **Elena Rossi**: Add refresh token rotation scaffold
 - `2023-05-23T20:45:07Z` — **Jonah Blake**: Fix missing index on audit_logs.created_at behind feature flag
+- `2023-05-23T23:47:48Z` — **Ava Chen**: feat: Add initial Prisma schema for organizations in API gateway

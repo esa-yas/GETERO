@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8096
-- when: 2023-05-23T20:45:07Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 8097
+- when: 2023-05-23T23:47:48Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix missing index on audit_logs.created_at behind feature flag
-- checksum: 93b3c3811c6eff0a1d6781bbeeaa962737e6e6bee3a6ee238b72c9c94228f65f
+- kind: feat
+- message: feat: Add initial Prisma schema for organizations in API gateway
+- checksum: 7a8f90586a928ff43c254585f51aac5ebdad6632b709753e753a715f793fa972
