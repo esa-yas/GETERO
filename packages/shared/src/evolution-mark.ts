@@ -1,2 +1,2 @@
-// evolution mark 8077
-export const EVOLUTION_MARK = 8077 as const;
+// evolution mark 8088
+export const EVOLUTION_MARK = 8088 as const;

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8087 / 37897
+Progress: 8088 / 37897
 
-- `2023-05-22T12:45:43Z` — **Jonah Blake**: Fix department soft-delete filtering in API gateway
 - `2023-05-22T12:47:34Z` — **Leo Petrov**: test: Add auth login happy-path test after incident review
 - `2023-05-22T13:11:46Z` — **Marcus Webb**: Fix CORS credentials for local web origin
 - `2023-05-22T14:04:15Z` — **Theo Martin**: refactor: Restructure packages shared types layout
@@ -44,3 +43,4 @@ Progress: 8087 / 37897
 - `2023-05-23T18:00:28Z` — **Riley Brooks**: perf: Cache permission sets in request context in API gateway
 - `2023-05-23T18:11:58Z` — **Riley Brooks**: feat: Add team membership association table in API gateway
 - `2023-05-23T18:22:15Z` — **Riley Brooks**: Rotate default JWT secrets in examples only behind feature flag
+- `2023-05-23T18:56:05Z` — **Noah Okonkwo**: test: Add RBAC deny-path coverage
