@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8068
-- when: 2023-05-23T06:36:15Z
+- commit_index: 8069
+- when: 2023-05-23T07:46:51Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add OpenAPI swagger plugin registration
-- checksum: c84af4208914a802ec0418539905eabfd26dc09afbd8699f57e6cb4e8cbe373c
+- message: feat: Add Next.js app shell and routing across packages
+- checksum: 5e38ef6b0fe4dd73c6f946b8995e58dbb4a83c8b43e53eba033e4b1753dc6506
