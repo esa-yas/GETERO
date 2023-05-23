@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8088
-- when: 2023-05-23T18:56:05Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 8089
+- when: 2023-05-23T18:56:36Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add RBAC deny-path coverage
-- checksum: aaf87525e1609679052f7afad7c31dcfcdb3d41a7473d8bb6de2d1a7f0dc3599
+- kind: security
+- message: security: Harden password policy validation after incident review
+- checksum: 48c95046c2252a662ee6c9249dbc75cd589fc959d8d7443ea468d2083bf6cdfa
