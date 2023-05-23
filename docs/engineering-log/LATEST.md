@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8082
-- when: 2023-05-23T15:53:32Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 8083
+- when: 2023-05-23T17:28:05Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: feat
-- message: Add OpenAPI swagger plugin registration after incident review
-- checksum: 9534f988af6fd079271027c2e21ae95b9b5020a090c3aad9ff3de9d52a06a64d
+- kind: docs
+- message: docs: Update contributing guidelines for API modules in API gateway
+- checksum: e3bebf6e489d7492af03f953a0097a0d7bc39088a38d0177a1057018d5ab38a9
