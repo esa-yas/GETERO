@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8090
-- when: 2023-05-23T19:37:03Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 8091
+- when: 2023-05-23T19:44:05Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add tenant context resolver from JWT claims in API gateway
-- checksum: 287f996975a811e1f4091c30b1eb879609f700a03fac0a89005a6687432fd3f8
+- kind: fix
+- message: Fix CORS credentials for local web origin across packages
+- checksum: 362236af8407d6aa037079bfb19c4a5078cc8fc478aecf29f580d52a460f360c

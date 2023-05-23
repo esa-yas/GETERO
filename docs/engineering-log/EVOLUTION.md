@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8090 / 37897
+Progress: 8091 / 37897
 
-- `2023-05-22T14:04:15Z` — **Theo Martin**: refactor: Restructure packages shared types layout
 - `2023-05-22T14:19:16Z` — **Elena Rossi**: fix: Fix CORS credentials for local web origin for multi-tenant path
 - `2023-05-22T14:21:17Z` — **Elena Rossi**: fix: Fix missing index on audit_logs.created_at with better error codes
 - `2023-05-22T15:08:49Z` — **Sofia Park**: Add health check endpoints for API
@@ -44,3 +43,4 @@ Progress: 8090 / 37897
 - `2023-05-23T18:56:05Z` — **Noah Okonkwo**: test: Add RBAC deny-path coverage
 - `2023-05-23T18:56:36Z` — **Hannah Lind**: security: Harden password policy validation after incident review
 - `2023-05-23T19:37:03Z` — **Priya Nair**: feat: Add tenant context resolver from JWT claims in API gateway
+- `2023-05-23T19:44:05Z` — **Grace Osei**: Fix CORS credentials for local web origin across packages
