@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8061 / 37897
+Progress: 8062 / 37897
 
-- `2023-05-19T23:15:37Z` — **Priya Nair**: Add integration test for health endpoints
 - `2023-05-20T08:02:30Z` — **Priya Nair**: Harden password policy validation with better error codes
 - `2023-05-20T14:26:45Z` — **Riley Brooks**: Add auth login happy-path test
 - `2023-05-20T18:37:35Z` — **Theo Martin**: Add unit tests for password hashing helpers behind feature flag
@@ -44,3 +43,4 @@ Progress: 8061 / 37897
 - `2023-05-22T19:44:50Z` — **Leo Petrov**: Add RBAC deny-path coverage in API gateway
 - `2023-05-22T22:02:15Z` — **Kai Nakamura**: fix: Fix CORS credentials for local web origin
 - `2023-05-22T23:47:07Z` — **Hannah Lind**: chore: Pin pnpm workspace package versions
+- `2023-05-23T01:08:14Z` — **Riley Brooks**: fix: Fix invite token expiry timezone bug across packages
