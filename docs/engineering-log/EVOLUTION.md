@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8073 / 37897
+Progress: 8074 / 37897
 
-- `2023-05-21T18:09:38Z` — **Hannah Lind**: Upgrade TypeScript toolchain (#9034)
 - `2023-05-21T19:26:27Z` — **Marcus Webb**: fix: Fix department soft-delete filtering behind feature flag
 - `2023-05-22T02:17:24Z` — **Ava Chen**: chore: Sync .env.example with new auth vars across packages
 - `2023-05-22T06:39:39Z` — **Leo Petrov**: Document architecture decision for monorepo with better error codes
@@ -44,3 +43,4 @@ Progress: 8073 / 37897
 - `2023-05-23T08:28:24Z` — **Priya Nair**: test: Add organization isolation query tests after incident review
 - `2023-05-23T08:40:59Z` — **Priya Nair**: feat: Add OpenAPI swagger plugin registration after incident review
 - `2023-05-23T09:56:59Z` — **Riley Brooks**: perf: Optimize organization membership lookup
+- `2023-05-23T11:02:15Z` — **Riley Brooks**: chore: Adjust CI cache keys for node modules across packages
