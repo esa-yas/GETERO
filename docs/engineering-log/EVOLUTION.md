@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8063 / 37897
+Progress: 8064 / 37897
 
-- `2023-05-20T14:26:45Z` — **Riley Brooks**: Add auth login happy-path test
 - `2023-05-20T18:37:35Z` — **Theo Martin**: Add unit tests for password hashing helpers behind feature flag
 - `2023-05-20T19:40:13Z` — **Hannah Lind**: Add login page and auth form validation
 - `2023-05-21T08:14:06Z` — **Elena Rossi**: Fix session refresh race on concurrent tabs (#9027)
@@ -44,3 +43,4 @@ Progress: 8063 / 37897
 - `2023-05-22T23:47:07Z` — **Hannah Lind**: chore: Pin pnpm workspace package versions
 - `2023-05-23T01:08:14Z` — **Riley Brooks**: fix: Fix invite token expiry timezone bug across packages
 - `2023-05-23T01:19:27Z` — **Amira Hassan**: Add initial Prisma schema for organizations
+- `2023-05-23T01:36:23Z` — **Riley Brooks**: docs: Document multi-tenancy isolation rules behind feature flag

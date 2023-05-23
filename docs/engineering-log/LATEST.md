@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8063
-- when: 2023-05-23T01:19:27Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 8064
+- when: 2023-05-23T01:36:23Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: feat
-- message: Add initial Prisma schema for organizations
-- checksum: 9ac93c2e7797cc5525b560e62b26924d6bf76c2a0eed3833a5174e298896e54c
+- kind: docs
+- message: docs: Document multi-tenancy isolation rules behind feature flag
+- checksum: 39799066d52439842079da65e998d56201186b66c04e5170749c560e4a2ca642
