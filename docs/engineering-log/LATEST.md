@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8079
-- when: 2023-05-23T13:48:43Z
+- commit_index: 8080
+- when: 2023-05-23T15:27:20Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: security
-- message: security: Harden password policy validation for multi-tenant path
-- checksum: 8fb58c13cd0f3782d24b7be32e5e4648da2622a64de6c2023048d21ee9c1a25d
+- kind: test
+- message: test: Add organization isolation query tests across packages
+- checksum: 24ae5f241a286c719cd4a363b3d82e4682af0d3baac1baa2bfff38b38bb12c63
