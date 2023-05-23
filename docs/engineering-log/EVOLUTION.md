@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8074 / 37897
+Progress: 8075 / 37897
 
-- `2023-05-21T19:26:27Z` — **Marcus Webb**: fix: Fix department soft-delete filtering behind feature flag
 - `2023-05-22T02:17:24Z` — **Ava Chen**: chore: Sync .env.example with new auth vars across packages
 - `2023-05-22T06:39:39Z` — **Leo Petrov**: Document architecture decision for monorepo with better error codes
 - `2023-05-22T07:01:02Z` — **Hannah Lind**: security: Harden password policy validation in API gateway
@@ -44,3 +43,4 @@ Progress: 8074 / 37897
 - `2023-05-23T08:40:59Z` — **Priya Nair**: feat: Add OpenAPI swagger plugin registration after incident review
 - `2023-05-23T09:56:59Z` — **Riley Brooks**: perf: Optimize organization membership lookup
 - `2023-05-23T11:02:15Z` — **Riley Brooks**: chore: Adjust CI cache keys for node modules across packages
+- `2023-05-23T11:40:04Z` — **Riley Brooks**: feat: Add Next.js app shell and routing across packages
