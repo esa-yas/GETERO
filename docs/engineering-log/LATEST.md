@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8094
-- when: 2023-05-23T20:12:28Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 8095
+- when: 2023-05-23T20:35:13Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: security
-- message: security: Add rate limiting to auth endpoints
-- checksum: 1f5a4882daa1c78e85619f32bb7bfa369b6ae19e43b06a3c3a824e90b755c54a
+- kind: feat
+- message: Add refresh token rotation scaffold
+- checksum: 0f679bd16572eb52b0d927c9956c810d34e4efaf7f4c92e8b21a8974fce8264d
