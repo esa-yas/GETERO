@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8067
-- when: 2023-05-23T05:19:07Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 8068
+- when: 2023-05-23T06:36:15Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add unit tests for password hashing helpers with better error codes
-- checksum: fe296346fb737924cff7310d9e8976a8c4751d3c3c8924c916cb5c5c3fcfe847
+- kind: feat
+- message: feat: Add OpenAPI swagger plugin registration
+- checksum: c84af4208914a802ec0418539905eabfd26dc09afbd8699f57e6cb4e8cbe373c
