@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8089
-- when: 2023-05-23T18:56:36Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 8090
+- when: 2023-05-23T19:37:03Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: security
-- message: security: Harden password policy validation after incident review
-- checksum: 48c95046c2252a662ee6c9249dbc75cd589fc959d8d7443ea468d2083bf6cdfa
+- kind: feat
+- message: feat: Add tenant context resolver from JWT claims in API gateway
+- checksum: 287f996975a811e1f4091c30b1eb879609f700a03fac0a89005a6687432fd3f8
