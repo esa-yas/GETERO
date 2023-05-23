@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8085
-- when: 2023-05-23T18:00:28Z
+- commit_index: 8086
+- when: 2023-05-23T18:11:58Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Cache permission sets in request context in API gateway
-- checksum: 9b0e80376d657ba1f00ea3c31e2dfa5fe80373dec38550f6d8ce36ef4b07cfa9
+- kind: feat
+- message: feat: Add team membership association table in API gateway
+- checksum: 3a38cf2f4b96497be3da250efbfcaa17e43477e7c6ac0c57d535798fd8916c50
