@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8086
-- when: 2023-05-23T18:11:58Z
+- commit_index: 8087
+- when: 2023-05-23T18:22:15Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add team membership association table in API gateway
-- checksum: 3a38cf2f4b96497be3da250efbfcaa17e43477e7c6ac0c57d535798fd8916c50
+- kind: security
+- message: Rotate default JWT secrets in examples only behind feature flag
+- checksum: dbfdf6aa4a34d00c5dedd66bb88796f247389eb3f4bce853940d20f8ea654458
