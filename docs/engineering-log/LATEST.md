@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8081
-- when: 2023-05-23T15:38:25Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 8082
+- when: 2023-05-23T15:53:32Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: security
-- message: security: Rotate default JWT secrets in examples only for multi-tenant path
-- checksum: da2b5c6da57ddf30cfc474f7f439a0105f3dec2c6e05603be5e7fdf5eddc09ea
+- kind: feat
+- message: Add OpenAPI swagger plugin registration after incident review
+- checksum: 9534f988af6fd079271027c2e21ae95b9b5020a090c3aad9ff3de9d52a06a64d
