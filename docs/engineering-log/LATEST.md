@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8064
-- when: 2023-05-23T01:36:23Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 8065
+- when: 2023-05-23T01:37:31Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Document multi-tenancy isolation rules behind feature flag
-- checksum: 39799066d52439842079da65e998d56201186b66c04e5170749c560e4a2ca642
+- kind: test
+- message: test: Add integration test for health endpoints
+- checksum: b614348f9fbb52d5e708e397859e4f8ac7c9901a4df55edf61a4c358c5938675
