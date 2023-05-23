@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8095
-- when: 2023-05-23T20:35:13Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 8096
+- when: 2023-05-23T20:45:07Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: feat
-- message: Add refresh token rotation scaffold
-- checksum: 0f679bd16572eb52b0d927c9956c810d34e4efaf7f4c92e8b21a8974fce8264d
+- kind: fix
+- message: Fix missing index on audit_logs.created_at behind feature flag
+- checksum: 93b3c3811c6eff0a1d6781bbeeaa962737e6e6bee3a6ee238b72c9c94228f65f
