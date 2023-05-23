@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8062
-- when: 2023-05-23T01:08:14Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 8063
+- when: 2023-05-23T01:19:27Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix invite token expiry timezone bug across packages
-- checksum: c08bad32c287d66393c985d955158899786e26f69529292f8ecc1c273b15e067
+- kind: feat
+- message: Add initial Prisma schema for organizations
+- checksum: 9ac93c2e7797cc5525b560e62b26924d6bf76c2a0eed3833a5174e298896e54c
