@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8084
-- when: 2023-05-23T17:28:32Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 8085
+- when: 2023-05-23T18:00:28Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: feat
-- message: Add department model and CRUD routes behind feature flag
-- checksum: c7dd3f92d3aa0acbe1e38260a3f8c4f7c7ceb2933215c30d19b1b0c8347904ee
+- kind: perf
+- message: perf: Cache permission sets in request context in API gateway
+- checksum: 9b0e80376d657ba1f00ea3c31e2dfa5fe80373dec38550f6d8ce36ef4b07cfa9
