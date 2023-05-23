@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8093
-- when: 2023-05-23T20:05:40Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 8094
+- when: 2023-05-23T20:12:28Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: test
-- message: Add auth login happy-path test behind feature flag
-- checksum: b5beb062694f1e38e7ee78554dc1c0e21bacb49f6d8f9b4f775db1a489fae724
+- kind: security
+- message: security: Add rate limiting to auth endpoints
+- checksum: 1f5a4882daa1c78e85619f32bb7bfa369b6ae19e43b06a3c3a824e90b755c54a

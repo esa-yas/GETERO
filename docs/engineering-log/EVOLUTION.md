@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8093 / 37897
+Progress: 8094 / 37897
 
-- `2023-05-22T15:08:49Z` — **Sofia Park**: Add health check endpoints for API
 - `2023-05-22T15:15:56Z` — **Ava Chen**: chore: Add prettier and editorconfig defaults (#9055)
 - `2023-05-22T15:36:20Z` — **Leo Petrov**: Add Next.js app shell and routing (#9056)
 - `2023-05-22T16:32:28Z` — **Leo Petrov**: Add role and permission seed data
@@ -44,3 +43,4 @@ Progress: 8093 / 37897
 - `2023-05-23T19:44:05Z` — **Grace Osei**: Fix CORS credentials for local web origin across packages
 - `2023-05-23T19:48:34Z` — **Sofia Park**: Clarify local development bootstrap steps behind feature flag
 - `2023-05-23T20:05:40Z` — **Sofia Park**: Add auth login happy-path test behind feature flag
+- `2023-05-23T20:12:28Z` — **Amira Hassan**: security: Add rate limiting to auth endpoints
