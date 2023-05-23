@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8080
-- when: 2023-05-23T15:27:20Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 8081
+- when: 2023-05-23T15:38:25Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add organization isolation query tests across packages
-- checksum: 24ae5f241a286c719cd4a363b3d82e4682af0d3baac1baa2bfff38b38bb12c63
+- kind: security
+- message: security: Rotate default JWT secrets in examples only for multi-tenant path
+- checksum: da2b5c6da57ddf30cfc474f7f439a0105f3dec2c6e05603be5e7fdf5eddc09ea
