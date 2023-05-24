@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8126
-- when: 2023-05-24T19:14:56Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 8127
+- when: 2023-05-24T19:24:39Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: security
-- message: security: Enforce helmet security headers on API with better error codes
-- checksum: 89aa7781ee12c0ab6d8a99f56f7ce5b63917b9f92eed9fd362b67a89bdd11ebb
+- kind: fix
+- message: Fix department soft-delete filtering for multi-tenant path
+- checksum: 0b4134d6835ff10f8873ff8aab97c20a98b8aab55de2e1401abf424b92ef1cef
