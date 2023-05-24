@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8099 / 37897
+Progress: 8100 / 37897
 
-- `2023-05-22T22:02:15Z` — **Kai Nakamura**: fix: Fix CORS credentials for local web origin
 - `2023-05-22T23:47:07Z` — **Hannah Lind**: chore: Pin pnpm workspace package versions
 - `2023-05-23T01:08:14Z` — **Riley Brooks**: fix: Fix invite token expiry timezone bug across packages
 - `2023-05-23T01:19:27Z` — **Amira Hassan**: Add initial Prisma schema for organizations
@@ -44,3 +43,4 @@ Progress: 8099 / 37897
 - `2023-05-23T23:47:48Z` — **Ava Chen**: feat: Add initial Prisma schema for organizations in API gateway
 - `2023-05-24T00:16:15Z` — **Grace Osei**: Fix password hash comparison timing leak path across packages
 - `2023-05-24T00:20:45Z` — **Grace Osei**: security: Rotate default JWT secrets in examples only (#9099)
+- `2023-05-24T01:22:12Z` — **Amira Hassan**: Fix CORS credentials for local web origin for multi-tenant path

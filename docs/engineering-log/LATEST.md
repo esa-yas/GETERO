@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8099
-- when: 2023-05-24T00:20:45Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 8100
+- when: 2023-05-24T01:22:12Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: security
-- message: security: Rotate default JWT secrets in examples only (#9099)
-- checksum: cc1373ab3b2d17758b34eb0d317ae210bf2c816fa342b9a665b495af6a43a68c
+- kind: fix
+- message: Fix CORS credentials for local web origin for multi-tenant path
+- checksum: 384f1dc24c13347205e9bb90dd61f24662b9586aa0e5ef2440e947c3e2cef866
