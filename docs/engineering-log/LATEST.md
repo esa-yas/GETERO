@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8131
-- when: 2023-05-24T20:48:42Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 8132
+- when: 2023-05-24T21:28:07Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
 - kind: fix
-- message: Fix invite token expiry timezone bug (#9131)
-- checksum: f509bf3f5b2ca9e28f9db008eefa9b0f06777f1160ca597360746a875099631f
+- message: Fix CORS credentials for local web origin after incident review
+- checksum: 4b865128fbb0ab90b3d6454a27aff05c35f08fbc90520143d5055c76b0f71e61
