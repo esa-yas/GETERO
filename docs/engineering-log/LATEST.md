@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8110
-- when: 2023-05-24T10:22:04Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 8111
+- when: 2023-05-24T10:23:58Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Cache permission sets in request context after incident review
-- checksum: 1196d0aed6707c65401c00538c16ef9ab0d74e092af1354a6237e36e2bff68b3
+- kind: chore
+- message: Upgrade TypeScript toolchain behind feature flag
+- checksum: 015f1b5e1336bcfb823bb85c171207bfd9546d042aa3cb59ee624c6da74a98c7
