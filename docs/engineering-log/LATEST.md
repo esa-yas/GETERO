@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8116
-- when: 2023-05-24T13:14:18Z
+- commit_index: 8117
+- when: 2023-05-24T14:39:58Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add JWT access token issuance
-- checksum: 47e7441937347a52a5136cdd35115fc269d516cab1e82919ca2a792267bff0d7
+- kind: security
+- message: security: Rotate default JWT secrets in examples only
+- checksum: 675727da271ed3309194f80068c649956ca1e9f00f07bee55a3b6ee523eaec24

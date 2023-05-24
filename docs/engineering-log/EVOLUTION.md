@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8116 / 37897
+Progress: 8117 / 37897
 
-- `2023-05-23T11:54:18Z` — **Ava Chen**: docs: Document multi-tenancy isolation rules with better error codes
 - `2023-05-23T12:31:35Z` — **Priya Nair**: feat: Add refresh token rotation scaffold across packages
 - `2023-05-23T13:48:43Z` — **Leo Petrov**: security: Harden password policy validation for multi-tenant path
 - `2023-05-23T15:27:20Z` — **Leo Petrov**: test: Add organization isolation query tests across packages
@@ -44,3 +43,4 @@ Progress: 8116 / 37897
 - `2023-05-24T11:56:00Z` — **Diego Alvarez**: Optimize organization membership lookup behind feature flag
 - `2023-05-24T12:28:35Z` — **Noah Okonkwo**: Add integration test for health endpoints
 - `2023-05-24T13:14:18Z` — **Noah Okonkwo**: feat: Add JWT access token issuance
+- `2023-05-24T14:39:58Z` — **Noah Okonkwo**: security: Rotate default JWT secrets in examples only
