@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8117
-- when: 2023-05-24T14:39:58Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 8118
+- when: 2023-05-24T15:34:05Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: security
-- message: security: Rotate default JWT secrets in examples only
-- checksum: 675727da271ed3309194f80068c649956ca1e9f00f07bee55a3b6ee523eaec24
+- kind: fix
+- message: Fix session refresh race on concurrent tabs after incident review
+- checksum: 93b203a827717b1e767efdf7c250d036f63c7c8de6b5285e405bdc39bfbe788f
