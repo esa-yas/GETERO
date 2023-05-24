@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8130 / 37897
+Progress: 8131 / 37897
 
-- `2023-05-23T19:44:05Z` — **Grace Osei**: Fix CORS credentials for local web origin across packages
 - `2023-05-23T19:48:34Z` — **Sofia Park**: Clarify local development bootstrap steps behind feature flag
 - `2023-05-23T20:05:40Z` — **Sofia Park**: Add auth login happy-path test behind feature flag
 - `2023-05-23T20:12:28Z` — **Amira Hassan**: security: Add rate limiting to auth endpoints
@@ -44,3 +43,4 @@ Progress: 8130 / 37897
 - `2023-05-24T19:40:44Z` — **Kai Nakamura**: refactor: Extract pagination utility for list endpoints
 - `2023-05-24T20:28:16Z` — **Theo Martin**: fix: Fix CORS credentials for local web origin behind feature flag
 - `2023-05-24T20:36:13Z` — **Theo Martin**: Add login page and auth form validation behind feature flag
+- `2023-05-24T20:48:42Z` — **Riley Brooks**: Fix invite token expiry timezone bug (#9131)
