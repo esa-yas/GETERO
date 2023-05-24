@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8097 / 37897
+Progress: 8098 / 37897
 
-- `2023-05-22T17:51:49Z` — **Leo Petrov**: fix: Fix prisma client singleton hot-reload leak (#9058)
 - `2023-05-22T19:44:50Z` — **Leo Petrov**: Add RBAC deny-path coverage in API gateway
 - `2023-05-22T22:02:15Z` — **Kai Nakamura**: fix: Fix CORS credentials for local web origin
 - `2023-05-22T23:47:07Z` — **Hannah Lind**: chore: Pin pnpm workspace package versions
@@ -44,3 +43,4 @@ Progress: 8097 / 37897
 - `2023-05-23T20:35:13Z` — **Elena Rossi**: Add refresh token rotation scaffold
 - `2023-05-23T20:45:07Z` — **Jonah Blake**: Fix missing index on audit_logs.created_at behind feature flag
 - `2023-05-23T23:47:48Z` — **Ava Chen**: feat: Add initial Prisma schema for organizations in API gateway
+- `2023-05-24T00:16:15Z` — **Grace Osei**: Fix password hash comparison timing leak path across packages
