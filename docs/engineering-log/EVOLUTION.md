@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8123 / 37897
+Progress: 8124 / 37897
 
-- `2023-05-23T17:28:32Z` — **Sofia Park**: Add department model and CRUD routes behind feature flag
 - `2023-05-23T18:00:28Z` — **Riley Brooks**: perf: Cache permission sets in request context in API gateway
 - `2023-05-23T18:11:58Z` — **Riley Brooks**: feat: Add team membership association table in API gateway
 - `2023-05-23T18:22:15Z` — **Riley Brooks**: Rotate default JWT secrets in examples only behind feature flag
@@ -44,3 +43,4 @@ Progress: 8123 / 37897
 - `2023-05-24T18:00:47Z` — **Elena Rossi**: fix: Fix department soft-delete filtering in API gateway
 - `2023-05-24T18:01:33Z` — **Priya Nair**: feat: Add JWT access token issuance for multi-tenant path
 - `2023-05-24T18:45:13Z` — **Diego Alvarez**: Add audit log table and write helper (#9123)
+- `2023-05-24T18:59:26Z` — **Priya Nair**: Add RBAC deny-path coverage
