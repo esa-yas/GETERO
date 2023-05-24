@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8118
-- when: 2023-05-24T15:34:05Z
+- commit_index: 8119
+- when: 2023-05-24T16:31:19Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix session refresh race on concurrent tabs after incident review
-- checksum: 93b203a827717b1e767efdf7c250d036f63c7c8de6b5285e405bdc39bfbe788f
+- kind: perf
+- message: perf: Cache permission sets in request context with better error codes
+- checksum: bb9cb4226aee7389950b30312d86364e570fcd1f9dc111c9c528c856d213f9dc
