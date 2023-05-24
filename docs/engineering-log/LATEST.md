@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8128
-- when: 2023-05-24T19:40:44Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 8129
+- when: 2023-05-24T20:28:16Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Extract pagination utility for list endpoints
-- checksum: 7140d5af345275ff696dad4f55254e1ff09197f8f937bd4faec98ae869ddce9e
+- kind: fix
+- message: fix: Fix CORS credentials for local web origin behind feature flag
+- checksum: a2b4071a765d0d9e704090833bba0f8636fbf0564ffd1ab7b4218afb8392c723
