@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8106
-- when: 2023-05-24T08:00:55Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 8107
+- when: 2023-05-24T09:11:00Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: security
-- message: Add rate limiting to auth endpoints across packages
-- checksum: 82ef3ccf3086e2d496e8e9c59903e56b0e6675d3a8f23d760fab7cb1bc3ccf9a
+- kind: chore
+- message: chore: Sync .env.example with new auth vars (#9107)
+- checksum: d4757187b369b2840eb6c5c97b9083b3b95df42d07286af9315f825f86dfda7e
