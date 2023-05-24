@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8111
-- when: 2023-05-24T10:23:58Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 8112
+- when: 2023-05-24T10:51:18Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: chore
-- message: Upgrade TypeScript toolchain behind feature flag
-- checksum: 015f1b5e1336bcfb823bb85c171207bfd9546d042aa3cb59ee624c6da74a98c7
+- kind: test
+- message: test: Add integration test for health endpoints for multi-tenant path
+- checksum: 9ca0670c9a33b3f14d27dc6b4cad8fee6e9ad9a3542eb888553c35f77f7d0d8b
