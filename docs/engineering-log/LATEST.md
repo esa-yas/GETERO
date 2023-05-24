@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8127
-- when: 2023-05-24T19:24:39Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 8128
+- when: 2023-05-24T19:40:44Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix department soft-delete filtering for multi-tenant path
-- checksum: 0b4134d6835ff10f8873ff8aab97c20a98b8aab55de2e1401abf424b92ef1cef
+- kind: refactor
+- message: refactor: Extract pagination utility for list endpoints
+- checksum: 7140d5af345275ff696dad4f55254e1ff09197f8f937bd4faec98ae869ddce9e
