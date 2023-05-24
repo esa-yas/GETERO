@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8129
-- when: 2023-05-24T20:28:16Z
+- commit_index: 8130
+- when: 2023-05-24T20:36:13Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix CORS credentials for local web origin behind feature flag
-- checksum: a2b4071a765d0d9e704090833bba0f8636fbf0564ffd1ab7b4218afb8392c723
+- kind: feat
+- message: Add login page and auth form validation behind feature flag
+- checksum: 6cb7baf5a7fac8da8d2f2a3c307a19c3d996ad70056df4f0bfd9fbfc20c94b93
