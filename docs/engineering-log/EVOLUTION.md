@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8140 / 37897
+Progress: 8141 / 37897
 
-- `2023-05-24T02:18:13Z` — **Marcus Webb**: security: Enforce helmet security headers on API after incident review
 - `2023-05-24T02:43:14Z` — **Marcus Webb**: fix: Fix CORS credentials for local web origin
 - `2023-05-24T03:00:03Z` — **Marcus Webb**: feat: Add structured logging with request ids with better error codes
 - `2023-05-24T07:23:22Z` — **Riley Brooks**: perf: Reduce N+1 on team member listing
@@ -44,3 +43,4 @@ Progress: 8140 / 37897
 - `2023-05-25T10:51:19Z` — **Priya Nair**: chore: Pin pnpm workspace package versions with better error codes
 - `2023-05-25T10:55:03Z` — **Theo Martin**: test: Add unit tests for password hashing helpers in API gateway
 - `2023-05-25T11:22:20Z` — **Jonah Blake**: Fix JWT expiry skew between api nodes for multi-tenant path
+- `2023-05-25T11:27:19Z` — **Noah Okonkwo**: Add department model and CRUD routes (#9141)
