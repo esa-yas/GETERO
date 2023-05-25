@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8155
-- when: 2023-05-25T19:39:12Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 8156
+- when: 2023-05-25T20:40:28Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix JWT expiry skew between api nodes across packages
-- checksum: 688e5b36d492e8025e933ecd428cef794f6c356e5ddd9f14ee48249859359aaa
+- kind: feat
+- message: Add environment config validation with zod behind feature flag
+- checksum: d6967b678803d9ed9908b075ef977be3565897bcbb778da64c0340ecf14bb9e0

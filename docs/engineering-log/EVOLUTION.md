@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8155 / 37897
+Progress: 8156 / 37897
 
-- `2023-05-24T13:14:18Z` — **Noah Okonkwo**: feat: Add JWT access token issuance
 - `2023-05-24T14:39:58Z` — **Noah Okonkwo**: security: Rotate default JWT secrets in examples only
 - `2023-05-24T15:34:05Z` — **Hannah Lind**: Fix session refresh race on concurrent tabs after incident review
 - `2023-05-24T16:31:19Z` — **Hannah Lind**: perf: Cache permission sets in request context with better error codes
@@ -44,3 +43,4 @@ Progress: 8155 / 37897
 - `2023-05-25T18:33:40Z` — **Diego Alvarez**: Fix department soft-delete filtering with better error codes
 - `2023-05-25T18:40:33Z` — **Marcus Webb**: Rotate default JWT secrets in examples only
 - `2023-05-25T19:39:12Z` — **Theo Martin**: Fix JWT expiry skew between api nodes across packages
+- `2023-05-25T20:40:28Z` — **Leo Petrov**: Add environment config validation with zod behind feature flag
