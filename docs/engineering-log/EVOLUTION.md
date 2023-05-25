@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8133 / 37897
+Progress: 8134 / 37897
 
-- `2023-05-23T20:12:28Z` — **Amira Hassan**: security: Add rate limiting to auth endpoints
 - `2023-05-23T20:35:13Z` — **Elena Rossi**: Add refresh token rotation scaffold
 - `2023-05-23T20:45:07Z` — **Jonah Blake**: Fix missing index on audit_logs.created_at behind feature flag
 - `2023-05-23T23:47:48Z` — **Ava Chen**: feat: Add initial Prisma schema for organizations in API gateway
@@ -44,3 +43,4 @@ Progress: 8133 / 37897
 - `2023-05-24T20:48:42Z` — **Riley Brooks**: Fix invite token expiry timezone bug (#9131)
 - `2023-05-24T21:28:07Z` — **Elena Rossi**: Fix CORS credentials for local web origin after incident review
 - `2023-05-24T21:47:39Z` — **Theo Martin**: test: Add integration test for health endpoints (#9133)
+- `2023-05-25T03:00:45Z` — **Leo Petrov**: test: Add organization isolation query tests

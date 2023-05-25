@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8133
-- when: 2023-05-24T21:47:39Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 8134
+- when: 2023-05-25T03:00:45Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
 - kind: test
-- message: test: Add integration test for health endpoints (#9133)
-- checksum: dea936cb7557786abb615461c810f99415be89de9ae78695a968381ea56f3d19
+- message: test: Add organization isolation query tests
+- checksum: 55f9cbe8f3106aec20af21b3cdc53c276f4561c533415b90cfda58b95c001e15
