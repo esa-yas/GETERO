@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8136
-- when: 2023-05-25T08:44:39Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 8137
+- when: 2023-05-25T09:49:18Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: docs
-- message: Update contributing guidelines for API modules
-- checksum: 46eb3a0f37af76f8bcc58702f898499701bcca681a590a6c39eb10153135df07
+- kind: security
+- message: security: Add rate limiting to auth endpoints across packages
+- checksum: 758c5f11371c06e57d6732946f9aa8face7c47f9c2a2c673cffdce7e5a64d421

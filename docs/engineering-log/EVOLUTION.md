@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8136 / 37897
+Progress: 8137 / 37897
 
-- `2023-05-23T23:47:48Z` — **Ava Chen**: feat: Add initial Prisma schema for organizations in API gateway
 - `2023-05-24T00:16:15Z` — **Grace Osei**: Fix password hash comparison timing leak path across packages
 - `2023-05-24T00:20:45Z` — **Grace Osei**: security: Rotate default JWT secrets in examples only (#9099)
 - `2023-05-24T01:22:12Z` — **Amira Hassan**: Fix CORS credentials for local web origin for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 8136 / 37897
 - `2023-05-25T03:00:45Z` — **Leo Petrov**: test: Add organization isolation query tests
 - `2023-05-25T06:15:00Z` — **Jonah Blake**: Fix organizationId null on first login after incident review
 - `2023-05-25T08:44:39Z` — **Noah Okonkwo**: Update contributing guidelines for API modules
+- `2023-05-25T09:49:18Z` — **Elena Rossi**: security: Add rate limiting to auth endpoints across packages
