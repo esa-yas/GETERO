@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8153
-- when: 2023-05-25T18:33:40Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 8154
+- when: 2023-05-25T18:40:33Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix department soft-delete filtering with better error codes
-- checksum: 52f3e3407bf1f2d4bec2dbe18fcf98ed0b1852e7ebfe1405fb9e7c8113db8d01
+- kind: security
+- message: Rotate default JWT secrets in examples only
+- checksum: 93d72f8fe813ed971026c10aeaf7326b288aef6c3cee15150c3402a962d053f5
