@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8151
-- when: 2023-05-25T17:38:42Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 8152
+- when: 2023-05-25T18:07:41Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix missing index on audit_logs.created_at
-- checksum: 423e75e0a6fe70fbf351a2c57d161c8de2c534fd32acbbc7819d9092d30f75fd
+- kind: security
+- message: security: Harden password policy validation in API gateway
+- checksum: c4641b16031329dbdd53820112570df6259e38e2fdeb44b0ac1825d9308eb1ca
