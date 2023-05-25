@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8147 / 37897
+Progress: 8148 / 37897
 
-- `2023-05-24T09:30:07Z` — **Noah Okonkwo**: test: Add organization isolation query tests
 - `2023-05-24T10:10:15Z` — **Jonah Blake**: chore: Upgrade TypeScript toolchain with better error codes
 - `2023-05-24T10:22:04Z` — **Elena Rossi**: perf: Cache permission sets in request context after incident review
 - `2023-05-24T10:23:58Z` — **Ava Chen**: Upgrade TypeScript toolchain behind feature flag
@@ -44,3 +43,4 @@ Progress: 8147 / 37897
 - `2023-05-25T14:42:37Z` — **Elena Rossi**: Adjust CI cache keys for node modules with better error codes
 - `2023-05-25T15:37:25Z` — **Kai Nakamura**: Add unit tests for password hashing helpers (#9146)
 - `2023-05-25T15:50:52Z` — **Leo Petrov**: Document architecture decision for monorepo
+- `2023-05-25T16:32:06Z` — **Kai Nakamura**: Fix prisma client singleton hot-reload leak in API gateway
