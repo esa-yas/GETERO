@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8145 / 37897
+Progress: 8146 / 37897
 
-- `2023-05-24T08:00:55Z` — **Riley Brooks**: Add rate limiting to auth endpoints across packages
 - `2023-05-24T09:11:00Z` — **Priya Nair**: chore: Sync .env.example with new auth vars (#9107)
 - `2023-05-24T09:30:07Z` — **Noah Okonkwo**: test: Add organization isolation query tests
 - `2023-05-24T10:10:15Z` — **Jonah Blake**: chore: Upgrade TypeScript toolchain with better error codes
@@ -44,3 +43,4 @@ Progress: 8145 / 37897
 - `2023-05-25T13:46:08Z` — **Noah Okonkwo**: Upgrade TypeScript toolchain
 - `2023-05-25T14:42:22Z` — **Priya Nair**: Harden password policy validation after incident review
 - `2023-05-25T14:42:37Z` — **Elena Rossi**: Adjust CI cache keys for node modules with better error codes
+- `2023-05-25T15:37:25Z` — **Kai Nakamura**: Add unit tests for password hashing helpers (#9146)
