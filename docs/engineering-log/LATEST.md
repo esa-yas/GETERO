@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8146
-- when: 2023-05-25T15:37:25Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 8147
+- when: 2023-05-25T15:50:52Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: test
-- message: Add unit tests for password hashing helpers (#9146)
-- checksum: fff5679a50011f589f444eae38ddf80896188b967b7424148982cf3bafdc8b24
+- kind: docs
+- message: Document architecture decision for monorepo
+- checksum: 8d4a861e96e4c54d92c9206e8b46879f248356557b0e971f2207f44beff8ab87
