@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8144
-- when: 2023-05-25T14:42:22Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 8145
+- when: 2023-05-25T14:42:37Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: security
-- message: Harden password policy validation after incident review
-- checksum: 14227ab08041435180775521ab440122f9f2709294a64d46d6a43dec5056d83d
+- kind: chore
+- message: Adjust CI cache keys for node modules with better error codes
+- checksum: 2e6c2781e11b9fd8d889d581fd0596f87715b8282680bffaedde65ba86b8fe17
