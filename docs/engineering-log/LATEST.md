@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8154
-- when: 2023-05-25T18:40:33Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 8155
+- when: 2023-05-25T19:39:12Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: security
-- message: Rotate default JWT secrets in examples only
-- checksum: 93d72f8fe813ed971026c10aeaf7326b288aef6c3cee15150c3402a962d053f5
+- kind: fix
+- message: Fix JWT expiry skew between api nodes across packages
+- checksum: 688e5b36d492e8025e933ecd428cef794f6c356e5ddd9f14ee48249859359aaa
