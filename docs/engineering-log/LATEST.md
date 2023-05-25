@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8141
-- when: 2023-05-25T11:27:19Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 8142
+- when: 2023-05-25T11:41:50Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: feat
-- message: Add department model and CRUD routes (#9141)
-- checksum: ed32169024e8a923c6ede20d7d14cfd4fac6f9c60489c9d91570fbadf5f49d0d
+- kind: test
+- message: Add integration test for health endpoints (#9142)
+- checksum: ecb207cdf3af0311a0a5aa83e4b502ec5c63bde4751ce4d684443a963785ed71
