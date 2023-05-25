@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8137
-- when: 2023-05-25T09:49:18Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 8138
+- when: 2023-05-25T10:51:19Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: security
-- message: security: Add rate limiting to auth endpoints across packages
-- checksum: 758c5f11371c06e57d6732946f9aa8face7c47f9c2a2c673cffdce7e5a64d421
+- kind: chore
+- message: chore: Pin pnpm workspace package versions with better error codes
+- checksum: 01de3d1c4455e9813b692decead165dcaf7ce2c723ce070d79002498a2802a42
