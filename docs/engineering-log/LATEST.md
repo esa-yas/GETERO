@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8186
-- when: 2023-05-26T18:35:30Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 8187
+- when: 2023-05-26T19:21:36Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Reduce N+1 on team member listing after incident review
-- checksum: a1b48b291170058428dad1a1eb45559b2881d01e3f1c4d189acdd3182f271dbe
+- kind: fix
+- message: fix: Fix CORS credentials for local web origin
+- checksum: e5b71056ad188cd1116274c881ef567a4ea31f5b643500823ce22c33b1e9f98f
