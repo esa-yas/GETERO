@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8176
-- when: 2023-05-26T15:22:57Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 8177
+- when: 2023-05-26T16:16:46Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix unique email constraint across tenants across packages
-- checksum: 47b20fc480646e2d49f37a517c802d5557c485371aaf7582742eae7f868c3d41
+- kind: chore
+- message: chore: Adjust CI cache keys for node modules across packages
+- checksum: 4c1f390a121e1d6db739b4a8646a9c67438c4a2c33a2cf8a6e10f4e2f2594ab0

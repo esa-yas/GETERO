@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8176 / 37897
+Progress: 8177 / 37897
 
-- `2023-05-25T09:49:18Z` — **Elena Rossi**: security: Add rate limiting to auth endpoints across packages
 - `2023-05-25T10:51:19Z` — **Priya Nair**: chore: Pin pnpm workspace package versions with better error codes
 - `2023-05-25T10:55:03Z` — **Theo Martin**: test: Add unit tests for password hashing helpers in API gateway
 - `2023-05-25T11:22:20Z` — **Jonah Blake**: Fix JWT expiry skew between api nodes for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 8176 / 37897
 - `2023-05-26T14:08:49Z` — **Priya Nair**: Add activity tracking event emitter
 - `2023-05-26T15:11:03Z` — **Leo Petrov**: feat: Add RBAC middleware for protected routes in API gateway
 - `2023-05-26T15:22:57Z` — **Amira Hassan**: fix: Fix unique email constraint across tenants across packages
+- `2023-05-26T16:16:46Z` — **Riley Brooks**: chore: Adjust CI cache keys for node modules across packages
