@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8163
-- when: 2023-05-26T08:25:55Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 8164
+- when: 2023-05-26T10:34:22Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix JWT expiry skew between api nodes
-- checksum: a4969ca9a30fa616de207faef11314663ce2963627ada808b5f29f27e2c62620
+- kind: docs
+- message: Add ADR for JWT session strategy (#9164)
+- checksum: 09a24b5a476c6605c272686847188a93289608e1f915f86caf7655f27e667468
