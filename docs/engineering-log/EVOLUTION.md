@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8160 / 37897
+Progress: 8161 / 37897
 
-- `2023-05-24T18:00:47Z` — **Elena Rossi**: fix: Fix department soft-delete filtering in API gateway
 - `2023-05-24T18:01:33Z` — **Priya Nair**: feat: Add JWT access token issuance for multi-tenant path
 - `2023-05-24T18:45:13Z` — **Diego Alvarez**: Add audit log table and write helper (#9123)
 - `2023-05-24T18:59:26Z` — **Priya Nair**: Add RBAC deny-path coverage
@@ -44,3 +43,4 @@ Progress: 8160 / 37897
 - `2023-05-26T02:33:25Z` — **Kai Nakamura**: Sanitize error messages in production mode for multi-tenant path
 - `2023-05-26T05:56:19Z` — **Marcus Webb**: docs: Clarify local development bootstrap steps behind feature flag
 - `2023-05-26T07:13:16Z` — **Riley Brooks**: feat: Add department model and CRUD routes
+- `2023-05-26T07:18:22Z` — **Riley Brooks**: Add ADR for JWT session strategy (#9161)
