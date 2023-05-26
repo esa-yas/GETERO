@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8187
-- when: 2023-05-26T19:21:36Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 8188
+- when: 2023-05-26T19:37:25Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix CORS credentials for local web origin
-- checksum: e5b71056ad188cd1116274c881ef567a4ea31f5b643500823ce22c33b1e9f98f
+- kind: chore
+- message: chore: Upgrade TypeScript toolchain behind feature flag
+- checksum: fd0af73f00cb959954952feb8743dfc318afdf943bbb8df6fda6637a79b1b833
