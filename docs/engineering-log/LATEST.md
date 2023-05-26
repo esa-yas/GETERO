@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8179
-- when: 2023-05-26T16:32:21Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 8180
+- when: 2023-05-26T16:32:53Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
 - kind: fix
-- message: Fix unique email constraint across tenants for multi-tenant path
-- checksum: e15b4f09a06eca916eb66b3d1f62a29e818a244e0ecf9e42350e12c4751aa7ba
+- message: fix: Fix department soft-delete filtering after incident review
+- checksum: 36c5bce84299b0485e0c3d05f56563f6575011b8ba441002ea95b8fa673f07d7
