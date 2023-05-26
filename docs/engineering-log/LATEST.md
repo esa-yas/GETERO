@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8188
-- when: 2023-05-26T19:37:25Z
+- commit_index: 8189
+- when: 2023-05-26T20:34:14Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Upgrade TypeScript toolchain behind feature flag
-- checksum: fd0af73f00cb959954952feb8743dfc318afdf943bbb8df6fda6637a79b1b833
+- kind: refactor
+- message: Refactor auth service into modular handlers for multi-tenant path
+- checksum: ed28dc803e8664c3e36dd1cae2dec0f7443edf1ac18f63a7d01f243894dd5641
