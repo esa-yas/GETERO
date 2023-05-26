@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8171 / 37897
+Progress: 8172 / 37897
 
-- `2023-05-24T21:28:07Z` — **Elena Rossi**: Fix CORS credentials for local web origin after incident review
 - `2023-05-24T21:47:39Z` — **Theo Martin**: test: Add integration test for health endpoints (#9133)
 - `2023-05-25T03:00:45Z` — **Leo Petrov**: test: Add organization isolation query tests
 - `2023-05-25T06:15:00Z` — **Jonah Blake**: Fix organizationId null on first login after incident review
@@ -44,3 +43,4 @@ Progress: 8171 / 37897
 - `2023-05-26T12:55:45Z` — **Jonah Blake**: Add health check endpoints for API for multi-tenant path
 - `2023-05-26T13:03:16Z` — **Hannah Lind**: fix: Fix JWT expiry skew between api nodes behind feature flag
 - `2023-05-26T13:35:21Z` — **Ava Chen**: Update contributing guidelines for API modules in API gateway
+- `2023-05-26T13:49:14Z` — **Hannah Lind**: docs: Clarify local development bootstrap steps
