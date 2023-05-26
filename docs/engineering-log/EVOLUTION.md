@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8189 / 37897
+Progress: 8190 / 37897
 
-- `2023-05-25T16:57:38Z` — **Leo Petrov**: fix: Fix department soft-delete filtering behind feature flag
 - `2023-05-25T17:38:42Z` — **Amira Hassan**: fix: Fix missing index on audit_logs.created_at
 - `2023-05-25T18:07:41Z` — **Leo Petrov**: security: Harden password policy validation in API gateway
 - `2023-05-25T18:33:40Z` — **Diego Alvarez**: Fix department soft-delete filtering with better error codes
@@ -44,3 +43,4 @@ Progress: 8189 / 37897
 - `2023-05-26T19:21:36Z` — **Ava Chen**: fix: Fix CORS credentials for local web origin
 - `2023-05-26T19:37:25Z` — **Diego Alvarez**: chore: Upgrade TypeScript toolchain behind feature flag
 - `2023-05-26T20:34:14Z` — **Diego Alvarez**: Refactor auth service into modular handlers for multi-tenant path
+- `2023-05-26T21:58:19Z` — **Kai Nakamura**: Harden password policy validation across packages

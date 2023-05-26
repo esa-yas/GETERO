@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8189
-- when: 2023-05-26T20:34:14Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 8190
+- when: 2023-05-26T21:58:19Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor auth service into modular handlers for multi-tenant path
-- checksum: ed28dc803e8664c3e36dd1cae2dec0f7443edf1ac18f63a7d01f243894dd5641
+- kind: security
+- message: Harden password policy validation across packages
+- checksum: 8828f3b4bd1f87a43bfff64e2839a321eebae0f9f3c64bf9e82f74bf3dae670b
