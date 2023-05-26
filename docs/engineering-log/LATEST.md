@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8174
-- when: 2023-05-26T14:08:49Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 8175
+- when: 2023-05-26T15:11:03Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
 - kind: feat
-- message: Add activity tracking event emitter
-- checksum: f7d4d904c7411a9de75dd2e9530700e5e710d5e05d3ebd58b50e38f70147d784
+- message: feat: Add RBAC middleware for protected routes in API gateway
+- checksum: 103f8a9beea52814ab6fefad3c8773f9085997fc17b5d7aef82050909570b042
