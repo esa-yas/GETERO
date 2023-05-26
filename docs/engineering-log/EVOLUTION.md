@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8178 / 37897
+Progress: 8179 / 37897
 
-- `2023-05-25T10:55:03Z` — **Theo Martin**: test: Add unit tests for password hashing helpers in API gateway
 - `2023-05-25T11:22:20Z` — **Jonah Blake**: Fix JWT expiry skew between api nodes for multi-tenant path
 - `2023-05-25T11:27:19Z` — **Noah Okonkwo**: Add department model and CRUD routes (#9141)
 - `2023-05-25T11:41:50Z` — **Diego Alvarez**: Add integration test for health endpoints (#9142)
@@ -44,3 +43,4 @@ Progress: 8178 / 37897
 - `2023-05-26T15:22:57Z` — **Amira Hassan**: fix: Fix unique email constraint across tenants across packages
 - `2023-05-26T16:16:46Z` — **Riley Brooks**: chore: Adjust CI cache keys for node modules across packages
 - `2023-05-26T16:28:00Z` — **Elena Rossi**: Fix invite token expiry timezone bug
+- `2023-05-26T16:32:21Z` — **Marcus Webb**: Fix unique email constraint across tenants for multi-tenant path
