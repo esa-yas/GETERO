@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8158
-- when: 2023-05-26T02:33:25Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 8159
+- when: 2023-05-26T05:56:19Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: security
-- message: Sanitize error messages in production mode for multi-tenant path
-- checksum: 861bc4e3ad574cb3a6aa260d94ad66844677b8665fa78c0c7989fc60ea362e33
+- kind: docs
+- message: docs: Clarify local development bootstrap steps behind feature flag
+- checksum: 0c7667389239e2dbe648727e27afae45c5ad72780ba785d6c83a0d256c2c3955
