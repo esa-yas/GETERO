@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8164 / 37897
+Progress: 8165 / 37897
 
-- `2023-05-24T19:14:13Z` — **Riley Brooks**: security: Harden password policy validation
 - `2023-05-24T19:14:56Z` — **Riley Brooks**: security: Enforce helmet security headers on API with better error codes
 - `2023-05-24T19:24:39Z` — **Leo Petrov**: Fix department soft-delete filtering for multi-tenant path
 - `2023-05-24T19:40:44Z` — **Kai Nakamura**: refactor: Extract pagination utility for list endpoints
@@ -44,3 +43,4 @@ Progress: 8164 / 37897
 - `2023-05-26T08:17:52Z` — **Jonah Blake**: test: Add unit tests for password hashing helpers behind feature flag
 - `2023-05-26T08:25:55Z` — **Kai Nakamura**: fix: Fix JWT expiry skew between api nodes
 - `2023-05-26T10:34:22Z` — **Ava Chen**: Add ADR for JWT session strategy (#9164)
+- `2023-05-26T11:04:53Z` — **Priya Nair**: feat: Add login page and auth form validation
