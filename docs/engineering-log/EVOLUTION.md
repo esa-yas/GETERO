@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8157 / 37897
+Progress: 8158 / 37897
 
-- `2023-05-24T15:34:05Z` — **Hannah Lind**: Fix session refresh race on concurrent tabs after incident review
 - `2023-05-24T16:31:19Z` — **Hannah Lind**: perf: Cache permission sets in request context with better error codes
 - `2023-05-24T17:27:15Z` — **Amira Hassan**: feat: Add team membership association table across packages
 - `2023-05-24T18:00:47Z` — **Elena Rossi**: fix: Fix department soft-delete filtering in API gateway
@@ -44,3 +43,4 @@ Progress: 8157 / 37897
 - `2023-05-25T19:39:12Z` — **Theo Martin**: Fix JWT expiry skew between api nodes across packages
 - `2023-05-25T20:40:28Z` — **Leo Petrov**: Add environment config validation with zod behind feature flag
 - `2023-05-25T22:33:42Z` — **Noah Okonkwo**: feat: Add activity tracking event emitter
+- `2023-05-26T02:33:25Z` — **Kai Nakamura**: Sanitize error messages in production mode for multi-tenant path
