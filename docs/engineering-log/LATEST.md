@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8177
-- when: 2023-05-26T16:16:46Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 8178
+- when: 2023-05-26T16:28:00Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Adjust CI cache keys for node modules across packages
-- checksum: 4c1f390a121e1d6db739b4a8646a9c67438c4a2c33a2cf8a6e10f4e2f2594ab0
+- kind: fix
+- message: Fix invite token expiry timezone bug
+- checksum: 525d67982d74a80e4a9aa1dd831095a70eafcf22aa4bd7d90a6eb4332f03f027
