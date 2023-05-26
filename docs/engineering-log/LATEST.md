@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8172
-- when: 2023-05-26T13:49:14Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 8173
+- when: 2023-05-26T13:53:41Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Clarify local development bootstrap steps
-- checksum: 93e7a8c148bb6cbe3e2afbb01c5bc7f152a4482237a4b5f7a7742473dcd5ac6c
+- kind: security
+- message: Rotate default JWT secrets in examples only
+- checksum: 13c6c7c2da215658d6a73951cd999bfec9e9ba4e295d49ae64297b128d22ed82
