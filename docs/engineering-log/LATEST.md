@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8191
-- when: 2023-05-26T22:02:40Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 8192
+- when: 2023-05-26T23:28:56Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Add prettier and editorconfig defaults (#9191)
-- checksum: 1ac22f057dfa1519eb81d785411888083fd30e3c949093dc237243cbf9ff84bd
+- kind: refactor
+- message: refactor: Refactor tenant middleware shared helper
+- checksum: 00818ca11352f09c16191f03de0eb4697d7fba2c516162e260508b6184b0ae51
