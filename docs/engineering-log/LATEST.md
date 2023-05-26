@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8159
-- when: 2023-05-26T05:56:19Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 8160
+- when: 2023-05-26T07:13:16Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Clarify local development bootstrap steps behind feature flag
-- checksum: 0c7667389239e2dbe648727e27afae45c5ad72780ba785d6c83a0d256c2c3955
+- kind: feat
+- message: feat: Add department model and CRUD routes
+- checksum: 9dbb443b9617e1da7f2fcedc12287146d4a8bb6e2bffafc5d80a57a422741775
