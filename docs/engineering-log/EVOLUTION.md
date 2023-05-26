@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8169 / 37897
+Progress: 8170 / 37897
 
-- `2023-05-24T20:36:13Z` — **Theo Martin**: Add login page and auth form validation behind feature flag
 - `2023-05-24T20:48:42Z` — **Riley Brooks**: Fix invite token expiry timezone bug (#9131)
 - `2023-05-24T21:28:07Z` — **Elena Rossi**: Fix CORS credentials for local web origin after incident review
 - `2023-05-24T21:47:39Z` — **Theo Martin**: test: Add integration test for health endpoints (#9133)
@@ -44,3 +43,4 @@ Progress: 8169 / 37897
 - `2023-05-26T12:16:32Z` — **Kai Nakamura**: Fix CORS credentials for local web origin
 - `2023-05-26T12:34:42Z` — **Theo Martin**: Add environment config validation with zod
 - `2023-05-26T12:55:45Z` — **Jonah Blake**: Add health check endpoints for API for multi-tenant path
+- `2023-05-26T13:03:16Z` — **Hannah Lind**: fix: Fix JWT expiry skew between api nodes behind feature flag
