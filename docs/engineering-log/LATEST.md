@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8161
-- when: 2023-05-26T07:18:22Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 8162
+- when: 2023-05-26T08:17:52Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: docs
-- message: Add ADR for JWT session strategy (#9161)
-- checksum: 76ef118de9fe4e405821c34f73b802f06b4050c516f94d8400bc0e21088f9fa6
+- kind: test
+- message: test: Add unit tests for password hashing helpers behind feature flag
+- checksum: feae5833207d09414c00a7bdf0f5201ee32bb092e6c084189b190de48e40d016
