@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8184
-- when: 2023-05-26T17:34:01Z
+- commit_index: 8185
+- when: 2023-05-26T17:35:34Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix JWT expiry skew between api nodes in API gateway
-- checksum: ea98c41bb0ab32df2e5960dbd6887f3b1fb22460b7be88c6e1606d91e308a798
+- kind: feat
+- message: feat: Add user authentication registration endpoint for multi-tenant path
+- checksum: 67d17b1329da4879e060988335ab37d5371fd5faaa5f7302b3df7b77c1451921
