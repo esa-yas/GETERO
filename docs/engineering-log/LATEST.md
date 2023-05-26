@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8166
-- when: 2023-05-26T12:11:10Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 8167
+- when: 2023-05-26T12:16:32Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: chore
-- message: Pin pnpm workspace package versions across packages
-- checksum: 82f3bd7bb02849db7b5a14ebb792e36d31d59ddf4e70eae01498787afc045fdd
+- kind: fix
+- message: Fix CORS credentials for local web origin
+- checksum: b4410e560a6e3c8a8587db96df83f330502ad7c4105ddd419ed4c3d86f5119fe

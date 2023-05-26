@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8166 / 37897
+Progress: 8167 / 37897
 
-- `2023-05-24T19:24:39Z` — **Leo Petrov**: Fix department soft-delete filtering for multi-tenant path
 - `2023-05-24T19:40:44Z` — **Kai Nakamura**: refactor: Extract pagination utility for list endpoints
 - `2023-05-24T20:28:16Z` — **Theo Martin**: fix: Fix CORS credentials for local web origin behind feature flag
 - `2023-05-24T20:36:13Z` — **Theo Martin**: Add login page and auth form validation behind feature flag
@@ -44,3 +43,4 @@ Progress: 8166 / 37897
 - `2023-05-26T10:34:22Z` — **Ava Chen**: Add ADR for JWT session strategy (#9164)
 - `2023-05-26T11:04:53Z` — **Priya Nair**: feat: Add login page and auth form validation
 - `2023-05-26T12:11:10Z` — **Ava Chen**: Pin pnpm workspace package versions across packages
+- `2023-05-26T12:16:32Z` — **Kai Nakamura**: Fix CORS credentials for local web origin
