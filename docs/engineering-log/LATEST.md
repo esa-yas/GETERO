@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8194
-- when: 2023-05-27T14:54:50Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 8195
+- when: 2023-05-27T15:02:09Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: chore
-- message: Adjust CI cache keys for node modules
-- checksum: 7ce7820fd13d8dc18cf899210b36141e1c88ab6977223b1542af706cc19625e0
+- kind: security
+- message: security: Sanitize error messages in production mode
+- checksum: 25cf91a94504685e920f39205a17d943ed254777be938440c7d7bd3f4a98c945
