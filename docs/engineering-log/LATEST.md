@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8192
-- when: 2023-05-26T23:28:56Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 8193
+- when: 2023-05-27T08:07:21Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor tenant middleware shared helper
-- checksum: 00818ca11352f09c16191f03de0eb4697d7fba2c516162e260508b6184b0ae51
+- kind: security
+- message: security: Harden password policy validation
+- checksum: 899d8d0269ade7d8f98e720547cd71770c4167c3c2a242054f9ee0f585a57b43
