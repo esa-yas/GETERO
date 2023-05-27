@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8195
-- when: 2023-05-27T15:02:09Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 8196
+- when: 2023-05-27T18:06:13Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
 - kind: security
-- message: security: Sanitize error messages in production mode
-- checksum: 25cf91a94504685e920f39205a17d943ed254777be938440c7d7bd3f4a98c945
+- message: Enforce helmet security headers on API
+- checksum: 4f4c94fab417e7b867820643e6e89ccac49d05a96af4c15bcf3c7fd6b0af08b1
