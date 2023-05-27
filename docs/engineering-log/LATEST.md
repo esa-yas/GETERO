@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8196
-- when: 2023-05-27T18:06:13Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 8197
+- when: 2023-05-27T20:21:59Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: security
-- message: Enforce helmet security headers on API
-- checksum: 4f4c94fab417e7b867820643e6e89ccac49d05a96af4c15bcf3c7fd6b0af08b1
+- kind: feat
+- message: feat: Add user authentication registration endpoint for multi-tenant path
+- checksum: 1745312967aad26ed75d5e05d709e46d9a025dbccba5763505b2972761455d6c
