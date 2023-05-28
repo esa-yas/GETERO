@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8200
-- when: 2023-05-28T12:59:59Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 8201
+- when: 2023-05-28T14:51:14Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: chore
-- message: Pin pnpm workspace package versions
-- checksum: 888ceccf14de2f6ad9053cffefefd163a5c26fc5b94b6bc6c36d0a42f4f254a0
+- kind: refactor
+- message: refactor: Restructure packages shared types layout for multi-tenant path
+- checksum: 726103a6eac6b8a0fd75c8ddbe19f87f3e8b8b60f34d5e5cbf79fcab7aeb8ffa

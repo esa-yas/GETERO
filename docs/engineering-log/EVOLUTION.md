@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8200 / 37897
+Progress: 8201 / 37897
 
-- `2023-05-26T07:18:22Z` — **Riley Brooks**: Add ADR for JWT session strategy (#9161)
 - `2023-05-26T08:17:52Z` — **Jonah Blake**: test: Add unit tests for password hashing helpers behind feature flag
 - `2023-05-26T08:25:55Z` — **Kai Nakamura**: fix: Fix JWT expiry skew between api nodes
 - `2023-05-26T10:34:22Z` — **Ava Chen**: Add ADR for JWT session strategy (#9164)
@@ -44,3 +43,4 @@ Progress: 8200 / 37897
 - `2023-05-27T20:59:55Z` — **Leo Petrov**: feat: Add health check endpoints for API
 - `2023-05-28T09:21:19Z` — **Noah Okonkwo**: perf: Cache permission sets in request context
 - `2023-05-28T12:59:59Z` — **Marcus Webb**: Pin pnpm workspace package versions
+- `2023-05-28T14:51:14Z` — **Theo Martin**: refactor: Restructure packages shared types layout for multi-tenant path
