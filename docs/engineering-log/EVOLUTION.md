@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8203 / 37897
+Progress: 8204 / 37897
 
-- `2023-05-26T10:34:22Z` — **Ava Chen**: Add ADR for JWT session strategy (#9164)
 - `2023-05-26T11:04:53Z` — **Priya Nair**: feat: Add login page and auth form validation
 - `2023-05-26T12:11:10Z` — **Ava Chen**: Pin pnpm workspace package versions across packages
 - `2023-05-26T12:16:32Z` — **Kai Nakamura**: Fix CORS credentials for local web origin
@@ -44,3 +43,4 @@ Progress: 8203 / 37897
 - `2023-05-28T14:51:14Z` — **Theo Martin**: refactor: Restructure packages shared types layout for multi-tenant path
 - `2023-05-28T15:25:14Z` — **Hannah Lind**: refactor: Refactor auth service into modular handlers across packages
 - `2023-05-28T17:47:09Z` — **Hannah Lind**: security: Rotate default JWT secrets in examples only
+- `2023-05-28T17:59:29Z` — **Jonah Blake**: Add user authentication registration endpoint
