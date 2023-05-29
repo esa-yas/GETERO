@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8233
-- when: 2023-05-29T18:23:55Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 8234
+- when: 2023-05-29T19:01:28Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: feat
-- message: Add department model and CRUD routes
-- checksum: d2170fcd32e99d1f8154cf0bacafed9fafc67ac615bc71c77ad22fdc4e589836
+- kind: perf
+- message: perf: Optimize organization membership lookup in API gateway
+- checksum: 27be0fa4f05196ce2170f1002c7b9aed6e154e61bcf8c9018e5bb3a1ced0be6d
