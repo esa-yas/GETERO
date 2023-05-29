@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8215 / 37897
+Progress: 8216 / 37897
 
-- `2023-05-26T15:22:57Z` — **Amira Hassan**: fix: Fix unique email constraint across tenants across packages
 - `2023-05-26T16:16:46Z` — **Riley Brooks**: chore: Adjust CI cache keys for node modules across packages
 - `2023-05-26T16:28:00Z` — **Elena Rossi**: Fix invite token expiry timezone bug
 - `2023-05-26T16:32:21Z` — **Marcus Webb**: Fix unique email constraint across tenants for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 8215 / 37897
 - `2023-05-29T04:29:09Z` — **Jonah Blake**: Refactor auth service into modular handlers for multi-tenant path
 - `2023-05-29T04:34:40Z` — **Jonah Blake**: docs: Clarify local development bootstrap steps after incident review
 - `2023-05-29T07:54:47Z` — **Sofia Park**: fix: Fix prisma client singleton hot-reload leak for multi-tenant path
+- `2023-05-29T08:17:30Z` — **Sofia Park**: feat: Add department model and CRUD routes behind feature flag
