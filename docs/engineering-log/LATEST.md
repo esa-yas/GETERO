@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8235
-- when: 2023-05-29T19:16:47Z
+- commit_index: 8236
+- when: 2023-05-29T19:59:57Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add tenant context resolver from JWT claims across packages
-- checksum: 5388c774d99486fa1af87050b6fb0df11932cfacde315008e35540406d47167f
+- kind: docs
+- message: docs: Add ADR for JWT session strategy
+- checksum: c2ab094b17cb1ab6381a8a53af01dbfabc295517654744d4372cda03d901dba8
