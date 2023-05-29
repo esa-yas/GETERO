@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8229
-- when: 2023-05-29T15:57:06Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 8230
+- when: 2023-05-29T15:59:41Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add JWT access token issuance behind feature flag
-- checksum: dc0b3467534e6871464e8cb095a2553c91c91cbb8a081489d3c9f513c575c5d5
+- kind: perf
+- message: perf: Cache permission sets in request context
+- checksum: c193583152619b0baf85eb7a3e9f84b87a4694a750b895248e98e3353bc14c0b
