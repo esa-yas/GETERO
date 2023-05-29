@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8217
-- when: 2023-05-29T08:44:17Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 8218
+- when: 2023-05-29T09:14:13Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: security
-- message: security: Add rate limiting to auth endpoints across packages
-- checksum: b57a6f6503c7668c3aea018df068ff60e2b2edab328dbf1e8dff9e06b5941258
+- kind: fix
+- message: fix: Fix department soft-delete filtering
+- checksum: 3e9a21e368c846068d2da491d3a4064b7e0b683191381a358ff8d1607193ac3a
