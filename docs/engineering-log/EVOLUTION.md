@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8218 / 37897
+Progress: 8219 / 37897
 
-- `2023-05-26T16:32:21Z` — **Marcus Webb**: Fix unique email constraint across tenants for multi-tenant path
 - `2023-05-26T16:32:53Z` — **Sofia Park**: fix: Fix department soft-delete filtering after incident review
 - `2023-05-26T16:48:16Z` — **Theo Martin**: Cache permission sets in request context after incident review
 - `2023-05-26T16:53:49Z` — **Sofia Park**: Add department model and CRUD routes for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 8218 / 37897
 - `2023-05-29T08:17:30Z` — **Sofia Park**: feat: Add department model and CRUD routes behind feature flag
 - `2023-05-29T08:44:17Z` — **Sofia Park**: security: Add rate limiting to auth endpoints across packages
 - `2023-05-29T09:14:13Z` — **Kai Nakamura**: fix: Fix department soft-delete filtering
+- `2023-05-29T09:37:41Z` — **Priya Nair**: Refactor error response envelope format for multi-tenant path
