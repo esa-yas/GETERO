@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8231
-- when: 2023-05-29T16:49:13Z
+- commit_index: 8232
+- when: 2023-05-29T17:45:00Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 0
 - kind: refactor
-- message: Refactor tenant middleware shared helper
-- checksum: 50f9dde76cfd767a7922b5e6dc877b015ebbcf7686378a79824309923a956f8e
+- message: refactor: Simplify organization repository queries after incident review
+- checksum: 6d5f910349da97f6fb18f965e6434cfa02acc9a6a708fdf082266d7f60780fe5
