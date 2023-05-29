@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8220 / 37897
+Progress: 8221 / 37897
 
-- `2023-05-26T16:48:16Z` — **Theo Martin**: Cache permission sets in request context after incident review
 - `2023-05-26T16:53:49Z` — **Sofia Park**: Add department model and CRUD routes for multi-tenant path
 - `2023-05-26T17:28:55Z` — **Sofia Park**: feat: Add audit log table and write helper across packages
 - `2023-05-26T17:34:01Z` — **Noah Okonkwo**: Fix JWT expiry skew between api nodes in API gateway
@@ -44,3 +43,4 @@ Progress: 8220 / 37897
 - `2023-05-29T09:14:13Z` — **Kai Nakamura**: fix: Fix department soft-delete filtering
 - `2023-05-29T09:37:41Z` — **Priya Nair**: Refactor error response envelope format for multi-tenant path
 - `2023-05-29T10:07:56Z` — **Noah Okonkwo**: feat: Add organization create/list API behind feature flag
+- `2023-05-29T11:58:12Z` — **Noah Okonkwo**: Fix JWT expiry skew between api nodes
