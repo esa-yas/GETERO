@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8209
-- when: 2023-05-29T01:07:07Z
+- commit_index: 8210
+- when: 2023-05-29T01:11:26Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
 - kind: refactor
-- message: Refactor auth service into modular handlers
-- checksum: 0e26ac8e153aa395ec559be813bd34a44c40f532890b17388e733e9216ed932b
+- message: refactor: Restructure packages shared types layout
+- checksum: d5ab223490788e0bfbf174ed6922fa5f435a148fe02cdea9d152687de4afa62c

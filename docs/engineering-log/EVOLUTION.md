@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8209 / 37897
+Progress: 8210 / 37897
 
-- `2023-05-26T13:03:16Z` — **Hannah Lind**: fix: Fix JWT expiry skew between api nodes behind feature flag
 - `2023-05-26T13:35:21Z` — **Ava Chen**: Update contributing guidelines for API modules in API gateway
 - `2023-05-26T13:49:14Z` — **Hannah Lind**: docs: Clarify local development bootstrap steps
 - `2023-05-26T13:53:41Z` — **Priya Nair**: Rotate default JWT secrets in examples only
@@ -44,3 +43,4 @@ Progress: 8209 / 37897
 - `2023-05-28T21:58:53Z` — **Hannah Lind**: Add department model and CRUD routes across packages
 - `2023-05-29T00:34:47Z` — **Priya Nair**: feat: Add Next.js app shell and routing across packages
 - `2023-05-29T01:07:07Z` — **Leo Petrov**: Refactor auth service into modular handlers
+- `2023-05-29T01:11:26Z` — **Leo Petrov**: refactor: Restructure packages shared types layout
