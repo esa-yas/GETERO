@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8225
-- when: 2023-05-29T13:21:05Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 8226
+- when: 2023-05-29T13:30:41Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: feat
-- message: Add PostgreSQL docker compose service after incident review
-- checksum: 7c429d50902d5f6674b23fe9cbc9c210e8bf190c1649b4dc4932a3b7f087ec75
+- kind: test
+- message: Add auth login happy-path test
+- checksum: 0276ed0917d69210f6707dc1d9048a71d997a2f6915bbfca0be2facd3eb6dedf
