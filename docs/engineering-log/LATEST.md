@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8210
-- when: 2023-05-29T01:11:26Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 8211
+- when: 2023-05-29T02:01:35Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
 - kind: refactor
-- message: refactor: Restructure packages shared types layout
-- checksum: d5ab223490788e0bfbf174ed6922fa5f435a148fe02cdea9d152687de4afa62c
+- message: refactor: Refactor error response envelope format for multi-tenant path
+- checksum: db3ea40fbcb2575c28928a516819fa9fc041b7f6f362478bf24a77bb418f222a
