@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8207
-- when: 2023-05-28T21:58:53Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 8208
+- when: 2023-05-29T00:34:47Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
 - kind: feat
-- message: Add department model and CRUD routes across packages
-- checksum: 180911212087be754159911e14810c6cf9d2923f35f210f263382fef7f363319
+- message: feat: Add Next.js app shell and routing across packages
+- checksum: 4cd31bda225ec117600f56f4d6db242fcdc23be96a2b2d65c2583f0f0207431b

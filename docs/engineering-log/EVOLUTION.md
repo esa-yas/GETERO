@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8207 / 37897
+Progress: 8208 / 37897
 
-- `2023-05-26T12:34:42Z` — **Theo Martin**: Add environment config validation with zod
 - `2023-05-26T12:55:45Z` — **Jonah Blake**: Add health check endpoints for API for multi-tenant path
 - `2023-05-26T13:03:16Z` — **Hannah Lind**: fix: Fix JWT expiry skew between api nodes behind feature flag
 - `2023-05-26T13:35:21Z` — **Ava Chen**: Update contributing guidelines for API modules in API gateway
@@ -44,3 +43,4 @@ Progress: 8207 / 37897
 - `2023-05-28T18:10:03Z` — **Ava Chen**: chore: Pin pnpm workspace package versions behind feature flag
 - `2023-05-28T18:50:56Z` — **Sofia Park**: Add ADR for JWT session strategy with better error codes
 - `2023-05-28T21:58:53Z` — **Hannah Lind**: Add department model and CRUD routes across packages
+- `2023-05-29T00:34:47Z` — **Priya Nair**: feat: Add Next.js app shell and routing across packages
