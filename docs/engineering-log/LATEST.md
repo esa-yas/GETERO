@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8214
-- when: 2023-05-29T04:34:40Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 8215
+- when: 2023-05-29T07:54:47Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Clarify local development bootstrap steps after incident review
-- checksum: 30bd913ccf3ef9078adb9c80f435e90b5099570cb62051977ec0e648da9417ac
+- kind: fix
+- message: fix: Fix prisma client singleton hot-reload leak for multi-tenant path
+- checksum: b9dc525185c39c30f0c6be04073db3890efdce89c9d6bfc9cb31ad0274012112
