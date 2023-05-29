@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8237
-- when: 2023-05-29T20:25:45Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 8238
+- when: 2023-05-29T21:51:14Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix JWT expiry skew between api nodes
-- checksum: 5bd4697ab3e80e6a4b301cfd4e34b5bf78d191c107564dd7f8eb4c9ec4a99a78
+- kind: feat
+- message: feat: Add role and permission seed data (#9238)
+- checksum: 089d526d6b3b2bc02eeb236d1f951ec1c74ffec84c4eb1059fd161bd3010a822

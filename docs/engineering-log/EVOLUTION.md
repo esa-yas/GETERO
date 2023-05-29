@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8237 / 37897
+Progress: 8238 / 37897
 
-- `2023-05-27T20:59:55Z` — **Leo Petrov**: feat: Add health check endpoints for API
 - `2023-05-28T09:21:19Z` — **Noah Okonkwo**: perf: Cache permission sets in request context
 - `2023-05-28T12:59:59Z` — **Marcus Webb**: Pin pnpm workspace package versions
 - `2023-05-28T14:51:14Z` — **Theo Martin**: refactor: Restructure packages shared types layout for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 8237 / 37897
 - `2023-05-29T19:16:47Z` — **Kai Nakamura**: feat: Add tenant context resolver from JWT claims across packages
 - `2023-05-29T19:59:57Z` — **Kai Nakamura**: docs: Add ADR for JWT session strategy
 - `2023-05-29T20:25:45Z` — **Leo Petrov**: Fix JWT expiry skew between api nodes
+- `2023-05-29T21:51:14Z` — **Theo Martin**: feat: Add role and permission seed data (#9238)
