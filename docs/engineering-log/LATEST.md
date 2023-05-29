@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8216
-- when: 2023-05-29T08:17:30Z
+- commit_index: 8217
+- when: 2023-05-29T08:44:17Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add department model and CRUD routes behind feature flag
-- checksum: 1e3aa79e4fd8d5c438259417078892323430894202191301d90cb5805f06ec44
+- kind: security
+- message: security: Add rate limiting to auth endpoints across packages
+- checksum: b57a6f6503c7668c3aea018df068ff60e2b2edab328dbf1e8dff9e06b5941258
