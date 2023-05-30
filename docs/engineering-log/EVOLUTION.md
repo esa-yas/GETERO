@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8255 / 37897
+Progress: 8256 / 37897
 
-- `2023-05-29T08:17:30Z` — **Sofia Park**: feat: Add department model and CRUD routes behind feature flag
 - `2023-05-29T08:44:17Z` — **Sofia Park**: security: Add rate limiting to auth endpoints across packages
 - `2023-05-29T09:14:13Z` — **Kai Nakamura**: fix: Fix department soft-delete filtering
 - `2023-05-29T09:37:41Z` — **Priya Nair**: Refactor error response envelope format for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 8255 / 37897
 - `2023-05-30T11:01:43Z` — **Kai Nakamura**: Fix session refresh race on concurrent tabs across packages
 - `2023-05-30T12:50:39Z` — **Riley Brooks**: Add role and permission seed data
 - `2023-05-30T14:06:42Z` — **Leo Petrov**: Clarify local development bootstrap steps with better error codes
+- `2023-05-30T14:27:02Z` — **Marcus Webb**: fix: Fix JWT expiry skew between api nodes after incident review
