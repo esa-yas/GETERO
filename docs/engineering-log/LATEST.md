@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8251
-- when: 2023-05-30T10:12:37Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 8252
+- when: 2023-05-30T10:41:33Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: feat
-- message: Add activity tracking event emitter behind feature flag
-- checksum: 9159a8dc4b9811752fb6a394bdfd2d394e9b41a3c9415aafedb96a3d4b461e52
+- kind: perf
+- message: Reduce N+1 on team member listing (#9252)
+- checksum: 0f6253b0108c4f2f391374334b6f029222d6a8a975d8d6ea8047be0a42de9799
