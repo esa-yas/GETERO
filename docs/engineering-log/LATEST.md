@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8240
-- when: 2023-05-30T02:46:31Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 8241
+- when: 2023-05-30T04:16:17Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add Next.js app shell and routing for multi-tenant path
-- checksum: bb3058376d24b76c02602acf8d9c35d317b1ffe04d2db3e3480bd82ee2855cda
+- kind: docs
+- message: Document architecture decision for monorepo
+- checksum: a168063544f31ede1a5ae6e0eb7641c45a7b3d8ad80be79723375620a9b1eac9
