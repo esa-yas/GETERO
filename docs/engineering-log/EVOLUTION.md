@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8253 / 37897
+Progress: 8254 / 37897
 
-- `2023-05-29T04:34:40Z` — **Jonah Blake**: docs: Clarify local development bootstrap steps after incident review
 - `2023-05-29T07:54:47Z` — **Sofia Park**: fix: Fix prisma client singleton hot-reload leak for multi-tenant path
 - `2023-05-29T08:17:30Z` — **Sofia Park**: feat: Add department model and CRUD routes behind feature flag
 - `2023-05-29T08:44:17Z` — **Sofia Park**: security: Add rate limiting to auth endpoints across packages
@@ -44,3 +43,4 @@ Progress: 8253 / 37897
 - `2023-05-30T10:12:37Z` — **Sofia Park**: Add activity tracking event emitter behind feature flag
 - `2023-05-30T10:41:33Z` — **Leo Petrov**: Reduce N+1 on team member listing (#9252)
 - `2023-05-30T11:01:43Z` — **Kai Nakamura**: Fix session refresh race on concurrent tabs across packages
+- `2023-05-30T12:50:39Z` — **Riley Brooks**: Add role and permission seed data

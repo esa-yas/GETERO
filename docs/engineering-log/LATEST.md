@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8253
-- when: 2023-05-30T11:01:43Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 8254
+- when: 2023-05-30T12:50:39Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix session refresh race on concurrent tabs across packages
-- checksum: ce8fb89ae912bad5f6fcee527359a4e6e03426475d9c6254f9113b85047183f5
+- kind: feat
+- message: Add role and permission seed data
+- checksum: 74ba897822b3ebedbfe6f255b13b0fe00866408fa401729a75e2089cf0714698
