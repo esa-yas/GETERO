@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8244 / 37897
+Progress: 8245 / 37897
 
-- `2023-05-28T18:10:03Z` — **Ava Chen**: chore: Pin pnpm workspace package versions behind feature flag
 - `2023-05-28T18:50:56Z` — **Sofia Park**: Add ADR for JWT session strategy with better error codes
 - `2023-05-28T21:58:53Z` — **Hannah Lind**: Add department model and CRUD routes across packages
 - `2023-05-29T00:34:47Z` — **Priya Nair**: feat: Add Next.js app shell and routing across packages
@@ -44,3 +43,4 @@ Progress: 8244 / 37897
 - `2023-05-30T04:21:03Z` — **Theo Martin**: docs: Clarify local development bootstrap steps behind feature flag
 - `2023-05-30T04:43:00Z` — **Amira Hassan**: Add RBAC middleware for protected routes after incident review
 - `2023-05-30T04:51:43Z` — **Amira Hassan**: Add unit tests for password hashing helpers across packages
+- `2023-05-30T05:53:58Z` — **Amira Hassan**: Restructure packages shared types layout after incident review
