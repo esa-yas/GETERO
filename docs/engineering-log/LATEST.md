@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8246
-- when: 2023-05-30T06:29:18Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 8247
+- when: 2023-05-30T07:33:55Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add login page and auth form validation
-- checksum: 964663644f9b80381654293ea724a8fc2106d755be157288466af3631335d737
+- kind: test
+- message: test: Add auth login happy-path test (#9247)
+- checksum: 4e3aee3e8136a6b0568cf298e455f2a2d08f52946e91902427422fbe2e20042a

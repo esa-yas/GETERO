@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8246 / 37897
+Progress: 8247 / 37897
 
-- `2023-05-28T21:58:53Z` — **Hannah Lind**: Add department model and CRUD routes across packages
 - `2023-05-29T00:34:47Z` — **Priya Nair**: feat: Add Next.js app shell and routing across packages
 - `2023-05-29T01:07:07Z` — **Leo Petrov**: Refactor auth service into modular handlers
 - `2023-05-29T01:11:26Z` — **Leo Petrov**: refactor: Restructure packages shared types layout
@@ -44,3 +43,4 @@ Progress: 8246 / 37897
 - `2023-05-30T04:51:43Z` — **Amira Hassan**: Add unit tests for password hashing helpers across packages
 - `2023-05-30T05:53:58Z` — **Amira Hassan**: Restructure packages shared types layout after incident review
 - `2023-05-30T06:29:18Z` — **Theo Martin**: feat: Add login page and auth form validation
+- `2023-05-30T07:33:55Z` — **Hannah Lind**: test: Add auth login happy-path test (#9247)
