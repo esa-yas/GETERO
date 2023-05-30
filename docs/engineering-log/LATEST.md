@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8241
-- when: 2023-05-30T04:16:17Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 8242
+- when: 2023-05-30T04:21:03Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
 - kind: docs
-- message: Document architecture decision for monorepo
-- checksum: a168063544f31ede1a5ae6e0eb7641c45a7b3d8ad80be79723375620a9b1eac9
+- message: docs: Clarify local development bootstrap steps behind feature flag
+- checksum: 85ac3f842f127dcc008f816a6e79459948773b24d34f8bc99adda238ea1e32a1
