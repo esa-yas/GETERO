@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8242
-- when: 2023-05-30T04:21:03Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 8243
+- when: 2023-05-30T04:43:00Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Clarify local development bootstrap steps behind feature flag
-- checksum: 85ac3f842f127dcc008f816a6e79459948773b24d34f8bc99adda238ea1e32a1
+- kind: feat
+- message: Add RBAC middleware for protected routes after incident review
+- checksum: d11bb4ec807d24b4a4ec7435457f90463f30b892777be7111239f5723156fa9d

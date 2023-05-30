@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8242 / 37897
+Progress: 8243 / 37897
 
-- `2023-05-28T17:47:09Z` — **Hannah Lind**: security: Rotate default JWT secrets in examples only
 - `2023-05-28T17:59:29Z` — **Jonah Blake**: Add user authentication registration endpoint
 - `2023-05-28T18:10:03Z` — **Ava Chen**: chore: Pin pnpm workspace package versions behind feature flag
 - `2023-05-28T18:50:56Z` — **Sofia Park**: Add ADR for JWT session strategy with better error codes
@@ -44,3 +43,4 @@ Progress: 8242 / 37897
 - `2023-05-30T02:46:31Z` — **Hannah Lind**: feat: Add Next.js app shell and routing for multi-tenant path
 - `2023-05-30T04:16:17Z` — **Jonah Blake**: Document architecture decision for monorepo
 - `2023-05-30T04:21:03Z` — **Theo Martin**: docs: Clarify local development bootstrap steps behind feature flag
+- `2023-05-30T04:43:00Z` — **Amira Hassan**: Add RBAC middleware for protected routes after incident review
