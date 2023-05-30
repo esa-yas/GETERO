@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8238
-- when: 2023-05-29T21:51:14Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 8239
+- when: 2023-05-30T01:27:02Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add role and permission seed data (#9238)
-- checksum: 089d526d6b3b2bc02eeb236d1f951ec1c74ffec84c4eb1059fd161bd3010a822
+- kind: docs
+- message: docs: Document architecture decision for monorepo
+- checksum: 7736401ff6c59a41bc79979a3e7fc9f89b348fa55018b237e2ec08e4cfc3c4c9
