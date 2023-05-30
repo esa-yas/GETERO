@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8245
-- when: 2023-05-30T05:53:58Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 8246
+- when: 2023-05-30T06:29:18Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: refactor
-- message: Restructure packages shared types layout after incident review
-- checksum: 27b40fbbb841fb42c4c24147eb1bcd86c5b3aa727acac5e83afc786460eb5842
+- kind: feat
+- message: feat: Add login page and auth form validation
+- checksum: 964663644f9b80381654293ea724a8fc2106d755be157288466af3631335d737
