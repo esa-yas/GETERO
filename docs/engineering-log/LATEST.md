@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8258
-- when: 2023-05-30T18:18:37Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 8259
+- when: 2023-05-30T18:52:10Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add health check endpoints for API after incident review
-- checksum: 5cfd6546d299f9280f8409df979c303ea0679dba1f37f7adc387f5d896b75a6f
+- kind: test
+- message: test: Add organization isolation query tests
+- checksum: 2f22e5c2eb2c85fc4cc5dc5d27eb68c0f1fe2a3ee05466ec5c68686522d3a712
