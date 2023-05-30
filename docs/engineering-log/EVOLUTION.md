@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8249 / 37897
+Progress: 8250 / 37897
 
-- `2023-05-29T01:11:26Z` — **Leo Petrov**: refactor: Restructure packages shared types layout
 - `2023-05-29T02:01:35Z` — **Diego Alvarez**: refactor: Refactor error response envelope format for multi-tenant path
 - `2023-05-29T03:39:29Z` — **Grace Osei**: feat: Add user authentication registration endpoint for multi-tenant path
 - `2023-05-29T04:29:09Z` — **Jonah Blake**: Refactor auth service into modular handlers for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 8249 / 37897
 - `2023-05-30T07:33:55Z` — **Hannah Lind**: test: Add auth login happy-path test (#9247)
 - `2023-05-30T07:36:50Z` — **Hannah Lind**: test: Add RBAC deny-path coverage behind feature flag
 - `2023-05-30T09:46:36Z` — **Riley Brooks**: fix: Fix CORS credentials for local web origin for multi-tenant path
+- `2023-05-30T09:53:19Z` — **Jonah Blake**: docs: Document architecture decision for monorepo (#9250)
