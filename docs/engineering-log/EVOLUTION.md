@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8256 / 37897
+Progress: 8257 / 37897
 
-- `2023-05-29T08:44:17Z` — **Sofia Park**: security: Add rate limiting to auth endpoints across packages
 - `2023-05-29T09:14:13Z` — **Kai Nakamura**: fix: Fix department soft-delete filtering
 - `2023-05-29T09:37:41Z` — **Priya Nair**: Refactor error response envelope format for multi-tenant path
 - `2023-05-29T10:07:56Z` — **Noah Okonkwo**: feat: Add organization create/list API behind feature flag
@@ -44,3 +43,4 @@ Progress: 8256 / 37897
 - `2023-05-30T12:50:39Z` — **Riley Brooks**: Add role and permission seed data
 - `2023-05-30T14:06:42Z` — **Leo Petrov**: Clarify local development bootstrap steps with better error codes
 - `2023-05-30T14:27:02Z` — **Marcus Webb**: fix: Fix JWT expiry skew between api nodes after incident review
+- `2023-05-30T17:43:17Z` — **Priya Nair**: Add team membership association table across packages
