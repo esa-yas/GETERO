@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8257
-- when: 2023-05-30T17:43:17Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 8258
+- when: 2023-05-30T18:18:37Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
 - kind: feat
-- message: Add team membership association table across packages
-- checksum: 347cd874c838babf46c32e3b066c34b6b801ebb85ce38433b2605fe465c0ab10
+- message: feat: Add health check endpoints for API after incident review
+- checksum: 5cfd6546d299f9280f8409df979c303ea0679dba1f37f7adc387f5d896b75a6f
