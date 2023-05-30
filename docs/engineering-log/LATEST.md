@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8250
-- when: 2023-05-30T09:53:19Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 8251
+- when: 2023-05-30T10:12:37Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Document architecture decision for monorepo (#9250)
-- checksum: 83d70d51bfa7b02a5cbbd4c6166f65d08c0e58f4b89802ba369a9772bc0bea4d
+- kind: feat
+- message: Add activity tracking event emitter behind feature flag
+- checksum: 9159a8dc4b9811752fb6a394bdfd2d394e9b41a3c9415aafedb96a3d4b461e52
