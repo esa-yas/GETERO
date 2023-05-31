@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8281
-- when: 2023-05-31T12:44:58Z
+- commit_index: 8282
+- when: 2023-05-31T13:22:01Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Document multi-tenancy isolation rules
-- checksum: 213b8e3212bc39297d9b664348adeb5c4bc30647bb7bc3ac551d681b977cd4db
+- kind: feat
+- message: feat: Add initial Prisma schema for organizations
+- checksum: 6c2061cd71626924fbfebec9d51906ec4e3ece87a9b3a9c3abe5dfb9c76b0f0c

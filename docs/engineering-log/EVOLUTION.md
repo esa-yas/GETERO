@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8281 / 37897
+Progress: 8282 / 37897
 
-- `2023-05-30T04:21:03Z` — **Theo Martin**: docs: Clarify local development bootstrap steps behind feature flag
 - `2023-05-30T04:43:00Z` — **Amira Hassan**: Add RBAC middleware for protected routes after incident review
 - `2023-05-30T04:51:43Z` — **Amira Hassan**: Add unit tests for password hashing helpers across packages
 - `2023-05-30T05:53:58Z` — **Amira Hassan**: Restructure packages shared types layout after incident review
@@ -44,3 +43,4 @@ Progress: 8281 / 37897
 - `2023-05-31T12:14:46Z` — **Hannah Lind**: Add auth login happy-path test behind feature flag
 - `2023-05-31T12:31:43Z` — **Kai Nakamura**: feat: Add Next.js app shell and routing
 - `2023-05-31T12:44:58Z` — **Grace Osei**: docs: Document multi-tenancy isolation rules
+- `2023-05-31T13:22:01Z` — **Grace Osei**: feat: Add initial Prisma schema for organizations
