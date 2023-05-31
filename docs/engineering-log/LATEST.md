@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8275
-- when: 2023-05-31T10:58:37Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 8276
+- when: 2023-05-31T11:16:29Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Pin pnpm workspace package versions
-- checksum: 65e9d333932c3ebb595e569140655eb644ef4c8f6791837c544217e414788ad5
+- kind: feat
+- message: Add initial Prisma schema for organizations (#9276)
+- checksum: 0aee48010960e173c445b0c9c1d0111b3cb425bd98b6361ed21fde4efc0ab2d6

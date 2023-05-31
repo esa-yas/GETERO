@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8275 / 37897
+Progress: 8276 / 37897
 
-- `2023-05-29T19:59:57Z` — **Kai Nakamura**: docs: Add ADR for JWT session strategy
 - `2023-05-29T20:25:45Z` — **Leo Petrov**: Fix JWT expiry skew between api nodes
 - `2023-05-29T21:51:14Z` — **Theo Martin**: feat: Add role and permission seed data (#9238)
 - `2023-05-30T01:27:02Z` — **Riley Brooks**: docs: Document architecture decision for monorepo
@@ -44,3 +43,4 @@ Progress: 8275 / 37897
 - `2023-05-31T10:12:26Z` — **Elena Rossi**: refactor: Refactor auth service into modular handlers after incident review
 - `2023-05-31T10:19:24Z` — **Grace Osei**: Refactor auth service into modular handlers after incident review
 - `2023-05-31T10:58:37Z` — **Ava Chen**: chore: Pin pnpm workspace package versions
+- `2023-05-31T11:16:29Z` — **Sofia Park**: Add initial Prisma schema for organizations (#9276)
