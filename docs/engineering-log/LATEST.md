@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8276
-- when: 2023-05-31T11:16:29Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 8277
+- when: 2023-05-31T11:27:40Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: feat
-- message: Add initial Prisma schema for organizations (#9276)
-- checksum: 0aee48010960e173c445b0c9c1d0111b3cb425bd98b6361ed21fde4efc0ab2d6
+- kind: refactor
+- message: refactor: Extract pagination utility for list endpoints across packages
+- checksum: 47dc1d666c3c2f9b72930142012af5f1562ae45ca34dbac954d47c1d6ddb409b
