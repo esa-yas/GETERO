@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8283
-- when: 2023-05-31T13:43:46Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 8284
+- when: 2023-05-31T14:57:26Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Adjust CI cache keys for node modules with better error codes
-- checksum: 0e5db4820b9326c8a2a5cbcdd28275087dbd54f3f08925f389636b3a896aedb2
+- kind: test
+- message: test: Add auth login happy-path test across packages
+- checksum: 5076f5a5c941cad42fa3f0aff7f75f967172ea7b5e86f9929dde812fc759e6c0
