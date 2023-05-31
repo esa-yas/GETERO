@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8277 / 37897
+Progress: 8278 / 37897
 
-- `2023-05-29T21:51:14Z` — **Theo Martin**: feat: Add role and permission seed data (#9238)
 - `2023-05-30T01:27:02Z` — **Riley Brooks**: docs: Document architecture decision for monorepo
 - `2023-05-30T02:46:31Z` — **Hannah Lind**: feat: Add Next.js app shell and routing for multi-tenant path
 - `2023-05-30T04:16:17Z` — **Jonah Blake**: Document architecture decision for monorepo
@@ -44,3 +43,4 @@ Progress: 8277 / 37897
 - `2023-05-31T10:58:37Z` — **Ava Chen**: chore: Pin pnpm workspace package versions
 - `2023-05-31T11:16:29Z` — **Sofia Park**: Add initial Prisma schema for organizations (#9276)
 - `2023-05-31T11:27:40Z` — **Leo Petrov**: refactor: Extract pagination utility for list endpoints across packages
+- `2023-05-31T11:31:58Z` — **Priya Nair**: Fix CORS credentials for local web origin for multi-tenant path

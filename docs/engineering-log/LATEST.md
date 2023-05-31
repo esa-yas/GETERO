@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8277
-- when: 2023-05-31T11:27:40Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 8278
+- when: 2023-05-31T11:31:58Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Extract pagination utility for list endpoints across packages
-- checksum: 47dc1d666c3c2f9b72930142012af5f1562ae45ca34dbac954d47c1d6ddb409b
+- kind: fix
+- message: Fix CORS credentials for local web origin for multi-tenant path
+- checksum: e13a7fd3b129fb551e0ca200aad08422696d12f32a18b1c912b670438b651d30
