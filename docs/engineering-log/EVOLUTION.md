@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8261 / 37897
+Progress: 8262 / 37897
 
-- `2023-05-29T12:56:44Z` — **Diego Alvarez**: fix: Fix missing index on audit_logs.created_at
 - `2023-05-29T13:08:25Z` — **Diego Alvarez**: fix: Fix CORS credentials for local web origin with better error codes
 - `2023-05-29T13:11:28Z` — **Riley Brooks**: perf: Cache permission sets in request context (#9224)
 - `2023-05-29T13:21:05Z` — **Leo Petrov**: Add PostgreSQL docker compose service after incident review
@@ -44,3 +43,4 @@ Progress: 8261 / 37897
 - `2023-05-30T18:52:10Z` — **Diego Alvarez**: test: Add organization isolation query tests
 - `2023-05-30T20:50:13Z` — **Diego Alvarez**: test: Add auth login happy-path test
 - `2023-05-30T23:32:12Z` — **Diego Alvarez**: refactor: Refactor tenant middleware shared helper across packages
+- `2023-05-31T00:28:10Z` — **Kai Nakamura**: perf: Reduce N+1 on team member listing with better error codes

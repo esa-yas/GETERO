@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8261
-- when: 2023-05-30T23:32:12Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 8262
+- when: 2023-05-31T00:28:10Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor tenant middleware shared helper across packages
-- checksum: f58c9018e90844ba8b68eb4223766e6d92cea69ff7d254759e5e5e693d10c8ed
+- kind: perf
+- message: perf: Reduce N+1 on team member listing with better error codes
+- checksum: 40eae133b2ca97d778a14fc3aae6b615e07e803b1f0075b9bf8123fc23599d80
