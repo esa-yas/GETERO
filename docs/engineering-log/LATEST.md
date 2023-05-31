@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8297
-- when: 2023-05-31T21:35:21Z
+- commit_index: 8298
+- when: 2023-05-31T21:52:28Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix unique email constraint across tenants
-- checksum: 5877397bb91c492eb60ad9a81d76f99d77eadf4e39f44ae1369efba97c3c0323
+- kind: perf
+- message: perf: Reduce N+1 on team member listing
+- checksum: ddaa578b72cd1229a4d33ce9dd7bac53644e7726f2b1b6bfd2882b3401def09b
