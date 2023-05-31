@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8285
-- when: 2023-05-31T16:50:51Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 8286
+- when: 2023-05-31T16:51:46Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: feat
-- message: Add RBAC middleware for protected routes after incident review
-- checksum: e92d932d911b624a7537cbe58de2e4b321e54f0e64e7fa0ef19d72c89f55aa1c
+- kind: fix
+- message: fix: Fix invite token expiry timezone bug (#9286)
+- checksum: 5b86d9f40ad2061a50efad9287ba64b0f1066020464e01d41e16705950ec38fb
