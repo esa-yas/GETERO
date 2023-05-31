@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8291
-- when: 2023-05-31T19:20:23Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 8292
+- when: 2023-05-31T19:39:25Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
 - kind: feat
-- message: Add organization create/list API for multi-tenant path
-- checksum: 9fb9d3b1750710f77f34a9c5e8e2459af5877bed2e003d0df2eb7d3e2a271127
+- message: feat: Add environment config validation with zod (#9292)
+- checksum: f01630f57608ed2b942fec416757050a56872b129ee72a2ec3c8d17424426448
