@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8293 / 37897
+Progress: 8294 / 37897
 
-- `2023-05-30T12:50:39Z` — **Riley Brooks**: Add role and permission seed data
 - `2023-05-30T14:06:42Z` — **Leo Petrov**: Clarify local development bootstrap steps with better error codes
 - `2023-05-30T14:27:02Z` — **Marcus Webb**: fix: Fix JWT expiry skew between api nodes after incident review
 - `2023-05-30T17:43:17Z` — **Priya Nair**: Add team membership association table across packages
@@ -44,3 +43,4 @@ Progress: 8293 / 37897
 - `2023-05-31T19:20:23Z` — **Diego Alvarez**: Add organization create/list API for multi-tenant path
 - `2023-05-31T19:39:25Z` — **Kai Nakamura**: feat: Add environment config validation with zod (#9292)
 - `2023-05-31T19:43:12Z` — **Kai Nakamura**: feat: Add activity tracking event emitter
+- `2023-05-31T19:43:27Z` — **Grace Osei**: Add rate limiting to auth endpoints across packages
