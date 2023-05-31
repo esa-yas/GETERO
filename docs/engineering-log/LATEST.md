@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8280
-- when: 2023-05-31T12:31:43Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 8281
+- when: 2023-05-31T12:44:58Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add Next.js app shell and routing
-- checksum: 3253354fa988948b40e1256ee89c60ef29cfe0439088e5c8cbf276b167380f7b
+- kind: docs
+- message: docs: Document multi-tenancy isolation rules
+- checksum: 213b8e3212bc39297d9b664348adeb5c4bc30647bb7bc3ac551d681b977cd4db
