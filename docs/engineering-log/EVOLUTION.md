@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8266 / 37897
+Progress: 8267 / 37897
 
-- `2023-05-29T14:57:13Z` — **Diego Alvarez**: Add organization isolation query tests after incident review
 - `2023-05-29T15:20:56Z` — **Leo Petrov**: fix: Fix unique email constraint across tenants
 - `2023-05-29T15:57:06Z` — **Diego Alvarez**: feat: Add JWT access token issuance behind feature flag
 - `2023-05-29T15:59:41Z` — **Sofia Park**: perf: Cache permission sets in request context
@@ -44,3 +43,4 @@ Progress: 8266 / 37897
 - `2023-05-31T01:57:05Z` — **Amira Hassan**: Add OpenAPI swagger plugin registration in API gateway
 - `2023-05-31T02:34:46Z` — **Leo Petrov**: Add environment config validation with zod (#9265)
 - `2023-05-31T02:51:17Z` — **Grace Osei**: feat: Add structured logging with request ids
+- `2023-05-31T04:11:22Z` — **Noah Okonkwo**: feat: Add tenant context resolver from JWT claims

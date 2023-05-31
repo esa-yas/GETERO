@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8266
-- when: 2023-05-31T02:51:17Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 8267
+- when: 2023-05-31T04:11:22Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add structured logging with request ids
-- checksum: d72db0e5a19617778a7eb4508c82fd186474d00e9eba7dddbb8ea84fa76288a7
+- message: feat: Add tenant context resolver from JWT claims
+- checksum: 996f718ecd01d4f77b5068dbb3b64a4247ce2187efbb98fa02ae72f240b38e91
