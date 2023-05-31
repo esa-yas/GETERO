@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8296 / 37897
+Progress: 8297 / 37897
 
-- `2023-05-30T17:43:17Z` — **Priya Nair**: Add team membership association table across packages
 - `2023-05-30T18:18:37Z` — **Amira Hassan**: feat: Add health check endpoints for API after incident review
 - `2023-05-30T18:52:10Z` — **Diego Alvarez**: test: Add organization isolation query tests
 - `2023-05-30T20:50:13Z` — **Diego Alvarez**: test: Add auth login happy-path test
@@ -44,3 +43,4 @@ Progress: 8296 / 37897
 - `2023-05-31T19:43:27Z` — **Grace Osei**: Add rate limiting to auth endpoints across packages
 - `2023-05-31T20:16:12Z` — **Riley Brooks**: docs: Update contributing guidelines for API modules
 - `2023-05-31T21:22:34Z` — **Grace Osei**: Add RBAC middleware for protected routes
+- `2023-05-31T21:35:21Z` — **Grace Osei**: Fix unique email constraint across tenants
