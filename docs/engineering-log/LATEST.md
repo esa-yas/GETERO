@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8278
-- when: 2023-05-31T11:31:58Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 8279
+- when: 2023-05-31T12:14:46Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix CORS credentials for local web origin for multi-tenant path
-- checksum: e13a7fd3b129fb551e0ca200aad08422696d12f32a18b1c912b670438b651d30
+- kind: test
+- message: Add auth login happy-path test behind feature flag
+- checksum: ce7c48286d3c92194d9381364086b1b94fd38e892356b3ef17bcb5d2c6bf3d61
