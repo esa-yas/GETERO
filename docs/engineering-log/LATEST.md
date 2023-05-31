@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8279
-- when: 2023-05-31T12:14:46Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 8280
+- when: 2023-05-31T12:31:43Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: test
-- message: Add auth login happy-path test behind feature flag
-- checksum: ce7c48286d3c92194d9381364086b1b94fd38e892356b3ef17bcb5d2c6bf3d61
+- kind: feat
+- message: feat: Add Next.js app shell and routing
+- checksum: 3253354fa988948b40e1256ee89c60ef29cfe0439088e5c8cbf276b167380f7b
