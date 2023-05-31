@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8272
-- when: 2023-05-31T08:57:18Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 8273
+- when: 2023-05-31T10:12:26Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix invite token expiry timezone bug in API gateway
-- checksum: c402688cf12094bc3f436b37fc3bd74d169f07db0792d87a72017a56b9b43d7b
+- kind: refactor
+- message: refactor: Refactor auth service into modular handlers after incident review
+- checksum: 4573ca89e4ca513fd75de4c1a440f2096d39f140264512d762de97ec16a585ac
