@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8286
-- when: 2023-05-31T16:51:46Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 8287
+- when: 2023-05-31T17:05:03Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix invite token expiry timezone bug (#9286)
-- checksum: 5b86d9f40ad2061a50efad9287ba64b0f1066020464e01d41e16705950ec38fb
+- kind: docs
+- message: Clarify local development bootstrap steps in API gateway
+- checksum: 74b3919928ac4b112434a7ea5edad6b81080be32d981d146d922592ca776cf60
