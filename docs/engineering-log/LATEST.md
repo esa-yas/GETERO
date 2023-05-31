@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8264
-- when: 2023-05-31T01:57:05Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 8265
+- when: 2023-05-31T02:34:46Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
 - kind: feat
-- message: Add OpenAPI swagger plugin registration in API gateway
-- checksum: d64ce602ff401f0d5875a3100aa7793de4f8a29daf94c2f559fb5d103afc4b36
+- message: Add environment config validation with zod (#9265)
+- checksum: 20904e07d798a027047af684210f7b54958da2874198323296ac2f9565dacb3b
