@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8282
-- when: 2023-05-31T13:22:01Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 8283
+- when: 2023-05-31T13:43:46Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add initial Prisma schema for organizations
-- checksum: 6c2061cd71626924fbfebec9d51906ec4e3ece87a9b3a9c3abe5dfb9c76b0f0c
+- kind: chore
+- message: chore: Adjust CI cache keys for node modules with better error codes
+- checksum: 0e5db4820b9326c8a2a5cbcdd28275087dbd54f3f08925f389636b3a896aedb2
