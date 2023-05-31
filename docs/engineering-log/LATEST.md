@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8267
-- when: 2023-05-31T04:11:22Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 8268
+- when: 2023-05-31T04:54:19Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add tenant context resolver from JWT claims
-- checksum: 996f718ecd01d4f77b5068dbb3b64a4247ce2187efbb98fa02ae72f240b38e91
+- kind: perf
+- message: perf: Optimize organization membership lookup
+- checksum: a9024ce14a139f571b87161475f81360e059f76a853c3b07783752af6b71be4c
