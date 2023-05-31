@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8289 / 37897
+Progress: 8290 / 37897
 
-- `2023-05-30T09:53:19Z` — **Jonah Blake**: docs: Document architecture decision for monorepo (#9250)
 - `2023-05-30T10:12:37Z` — **Sofia Park**: Add activity tracking event emitter behind feature flag
 - `2023-05-30T10:41:33Z` — **Leo Petrov**: Reduce N+1 on team member listing (#9252)
 - `2023-05-30T11:01:43Z` — **Kai Nakamura**: Fix session refresh race on concurrent tabs across packages
@@ -44,3 +43,4 @@ Progress: 8289 / 37897
 - `2023-05-31T17:05:03Z` — **Riley Brooks**: Clarify local development bootstrap steps in API gateway
 - `2023-05-31T17:27:07Z` — **Sofia Park**: Adjust CI cache keys for node modules
 - `2023-05-31T17:39:20Z` — **Noah Okonkwo**: test: Add organization isolation query tests across packages
+- `2023-05-31T17:39:47Z` — **Grace Osei**: Upgrade TypeScript toolchain for multi-tenant path
