@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8303
-- when: 2023-06-01T07:05:59Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 8304
+- when: 2023-06-01T07:08:10Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Simplify organization repository queries in API gateway
-- checksum: 4e533cd804cf19ebcb3390bc6811d4c0952af49294db1fdfff2f4795d6108c07
+- kind: fix
+- message: Fix prisma client singleton hot-reload leak in API gateway
+- checksum: eab6ed16cd2c4b78a316c9acee0fabec1a8166a5141199e42401921bea34daf4
