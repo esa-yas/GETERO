@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8311
-- when: 2023-06-01T10:01:19Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 8312
+- when: 2023-06-01T11:09:19Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: feat
-- message: Add activity tracking event emitter in API gateway
-- checksum: 54ca8044b2c8a427204ae2b4663c79d62282baaf65f69f146342b68c1b86ccf8
+- kind: fix
+- message: fix: Fix unique email constraint across tenants after incident review
+- checksum: 314b8b6f118abce338e2531f7dc3441a019bebc329d5c6c350a7fb38818707b2
