@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8330
-- when: 2023-06-01T20:42:53Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 8331
+- when: 2023-06-01T21:43:44Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add organization isolation query tests behind feature flag
-- checksum: df03e93eab3d68cdf1770bb97d08d7e754a95cc77e7c12daed47a6b9e2cd93c5
+- kind: perf
+- message: Optimize organization membership lookup
+- checksum: 5a1d569e99eb751ac9a77d79cb42764f2db8ae6507b244e0676503077fcf333d
