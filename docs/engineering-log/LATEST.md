@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8316
-- when: 2023-06-01T12:14:50Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 8317
+- when: 2023-06-01T14:03:15Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: docs
-- message: Document architecture decision for monorepo across packages
-- checksum: fbfec9374ecd05bea0964f3521749ad8e87e3154c3b23f51068a38dd91a93bd8
+- kind: feat
+- message: Add OpenAPI swagger plugin registration in API gateway
+- checksum: 26369a8eba511d1f180f5b3050fcb91079c6317417801b084605c89b86158f4d
