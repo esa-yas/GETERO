@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8299
-- when: 2023-06-01T00:44:13Z
+- commit_index: 8300
+- when: 2023-06-01T02:15:33Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add environment config validation with zod (#9299)
-- checksum: 39cebcd9334fcec1a3883400a215b4f8ae6f66bfab84c4824e87ed9d774cbed2
+- kind: refactor
+- message: Simplify organization repository queries for multi-tenant path
+- checksum: dcfbda7aa6ae7b26ae918904140ad498c9eac01e7cb91e492f32cd63ec2a6fa9
