@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8328
-- when: 2023-06-01T19:07:17Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 8329
+- when: 2023-06-01T20:10:52Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix organizationId null on first login with better error codes
-- checksum: 109ee7d10fa4edc21783f6192411492d595390b71f3ba53a11fea8fed8f7c685
+- kind: chore
+- message: Pin pnpm workspace package versions across packages
+- checksum: 0aa1f73eecaf1a62f69e8d8a4f9e83e3f388180990d08dd1764365c9ec4abf3a

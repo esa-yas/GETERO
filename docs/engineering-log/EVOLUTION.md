@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8328 / 37897
+Progress: 8329 / 37897
 
-- `2023-05-31T17:39:20Z` — **Noah Okonkwo**: test: Add organization isolation query tests across packages
 - `2023-05-31T17:39:47Z` — **Grace Osei**: Upgrade TypeScript toolchain for multi-tenant path
 - `2023-05-31T19:20:23Z` — **Diego Alvarez**: Add organization create/list API for multi-tenant path
 - `2023-05-31T19:39:25Z` — **Kai Nakamura**: feat: Add environment config validation with zod (#9292)
@@ -44,3 +43,4 @@ Progress: 8328 / 37897
 - `2023-06-01T17:02:14Z` — **Marcus Webb**: Adjust CI cache keys for node modules behind feature flag
 - `2023-06-01T19:02:15Z` — **Diego Alvarez**: Add ADR for JWT session strategy
 - `2023-06-01T19:07:17Z` — **Noah Okonkwo**: fix: Fix organizationId null on first login with better error codes
+- `2023-06-01T20:10:52Z` — **Hannah Lind**: Pin pnpm workspace package versions across packages
