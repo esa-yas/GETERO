@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8312
-- when: 2023-06-01T11:09:19Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 8313
+- when: 2023-06-01T11:17:03Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
 - kind: fix
-- message: fix: Fix unique email constraint across tenants after incident review
-- checksum: 314b8b6f118abce338e2531f7dc3441a019bebc329d5c6c350a7fb38818707b2
+- message: Fix JWT expiry skew between api nodes for multi-tenant path
+- checksum: b705c2604905c2e3a723bb8c621a156c6615ed350f5a71ec28c23947cc5f6008
