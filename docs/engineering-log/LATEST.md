@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8325
-- when: 2023-06-01T16:38:58Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 8326
+- when: 2023-06-01T17:02:14Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Document architecture decision for monorepo in API gateway
-- checksum: ba45ca98651ff9bb19e087b61fc71e72bd9820ceef5e627c3c3b00cd9ae7cb5d
+- kind: chore
+- message: Adjust CI cache keys for node modules behind feature flag
+- checksum: f0b7f14202606671a75c994a7c66f5cbd23795da3e3c0af8b0a95f8ba868b8f0

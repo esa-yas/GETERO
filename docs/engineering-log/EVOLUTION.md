@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8325 / 37897
+Progress: 8326 / 37897
 
-- `2023-05-31T16:51:46Z` — **Elena Rossi**: fix: Fix invite token expiry timezone bug (#9286)
 - `2023-05-31T17:05:03Z` — **Riley Brooks**: Clarify local development bootstrap steps in API gateway
 - `2023-05-31T17:27:07Z` — **Sofia Park**: Adjust CI cache keys for node modules
 - `2023-05-31T17:39:20Z` — **Noah Okonkwo**: test: Add organization isolation query tests across packages
@@ -44,3 +43,4 @@ Progress: 8325 / 37897
 - `2023-06-01T15:41:46Z` — **Kai Nakamura**: feat: Add activity tracking event emitter across packages
 - `2023-06-01T16:03:18Z` — **Noah Okonkwo**: Add prettier and editorconfig defaults across packages
 - `2023-06-01T16:38:58Z` — **Leo Petrov**: docs: Document architecture decision for monorepo in API gateway
+- `2023-06-01T17:02:14Z` — **Marcus Webb**: Adjust CI cache keys for node modules behind feature flag
