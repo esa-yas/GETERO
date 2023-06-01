@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8317
-- when: 2023-06-01T14:03:15Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 8318
+- when: 2023-06-01T14:04:00Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: feat
-- message: Add OpenAPI swagger plugin registration in API gateway
-- checksum: 26369a8eba511d1f180f5b3050fcb91079c6317417801b084605c89b86158f4d
+- kind: test
+- message: Add integration test for health endpoints across packages
+- checksum: f240e9514cc8036dbcd87036776fe2f853fe6161b815b291da342c4599629f17

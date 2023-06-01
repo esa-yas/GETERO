@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8317 / 37897
+Progress: 8318 / 37897
 
-- `2023-05-31T11:31:58Z` — **Priya Nair**: Fix CORS credentials for local web origin for multi-tenant path
 - `2023-05-31T12:14:46Z` — **Hannah Lind**: Add auth login happy-path test behind feature flag
 - `2023-05-31T12:31:43Z` — **Kai Nakamura**: feat: Add Next.js app shell and routing
 - `2023-05-31T12:44:58Z` — **Grace Osei**: docs: Document multi-tenancy isolation rules
@@ -44,3 +43,4 @@ Progress: 8317 / 37897
 - `2023-06-01T12:04:04Z` — **Kai Nakamura**: perf: Cache permission sets in request context in API gateway
 - `2023-06-01T12:14:50Z` — **Kai Nakamura**: Document architecture decision for monorepo across packages
 - `2023-06-01T14:03:15Z` — **Sofia Park**: Add OpenAPI swagger plugin registration in API gateway
+- `2023-06-01T14:04:00Z` — **Kai Nakamura**: Add integration test for health endpoints across packages
