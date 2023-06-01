@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8298
-- when: 2023-05-31T21:52:28Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 8299
+- when: 2023-06-01T00:44:13Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Reduce N+1 on team member listing
-- checksum: ddaa578b72cd1229a4d33ce9dd7bac53644e7726f2b1b6bfd2882b3401def09b
+- kind: feat
+- message: feat: Add environment config validation with zod (#9299)
+- checksum: 39cebcd9334fcec1a3883400a215b4f8ae6f66bfab84c4824e87ed9d774cbed2
