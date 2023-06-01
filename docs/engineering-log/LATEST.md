@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8329
-- when: 2023-06-01T20:10:52Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 8330
+- when: 2023-06-01T20:42:53Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: chore
-- message: Pin pnpm workspace package versions across packages
-- checksum: 0aa1f73eecaf1a62f69e8d8a4f9e83e3f388180990d08dd1764365c9ec4abf3a
+- kind: test
+- message: test: Add organization isolation query tests behind feature flag
+- checksum: df03e93eab3d68cdf1770bb97d08d7e754a95cc77e7c12daed47a6b9e2cd93c5
