@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8320
-- when: 2023-06-01T14:46:42Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 8321
+- when: 2023-06-01T15:19:16Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: perf
-- message: Optimize organization membership lookup after incident review
-- checksum: 432ea7dcfff278ec4d5f8ef28589aa320f5d80c7f33ef32068642f07a846a46e
+- kind: feat
+- message: feat: Add environment config validation with zod in API gateway
+- checksum: 317c820fa95aa2b830c79d4b21ae25d5a776d6156bf41187816a948f639d2059
