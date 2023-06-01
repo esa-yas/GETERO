@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8324
-- when: 2023-06-01T16:03:18Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 8325
+- when: 2023-06-01T16:38:58Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: chore
-- message: Add prettier and editorconfig defaults across packages
-- checksum: d222c853a98e3dd7a2f1179c70d684816810b2c7f2c6a8d4983c5fa66f17734a
+- kind: docs
+- message: docs: Document architecture decision for monorepo in API gateway
+- checksum: ba45ca98651ff9bb19e087b61fc71e72bd9820ceef5e627c3c3b00cd9ae7cb5d
