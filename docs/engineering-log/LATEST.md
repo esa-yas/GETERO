@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8319
-- when: 2023-06-01T14:41:36Z
+- commit_index: 8320
+- when: 2023-06-01T14:46:42Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add RBAC middleware for protected routes
-- checksum: 0468cb98179810fac41babf6a205f36ee02a8aa0689a8c5ece653f58d714cfcb
+- kind: perf
+- message: Optimize organization membership lookup after incident review
+- checksum: 432ea7dcfff278ec4d5f8ef28589aa320f5d80c7f33ef32068642f07a846a46e
