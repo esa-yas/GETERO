@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8304
-- when: 2023-06-01T07:08:10Z
+- commit_index: 8305
+- when: 2023-06-01T07:23:51Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix prisma client singleton hot-reload leak in API gateway
-- checksum: eab6ed16cd2c4b78a316c9acee0fabec1a8166a5141199e42401921bea34daf4
+- kind: chore
+- message: Pin pnpm workspace package versions
+- checksum: 127c6377d8e642fe3c0f86f0cddca834e712f7933b9abd5471397a5fc2b1ce47
