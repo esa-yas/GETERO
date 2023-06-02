@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8342 / 37897
+Progress: 8343 / 37897
 
-- `2023-06-01T07:05:59Z` — **Jonah Blake**: refactor: Simplify organization repository queries in API gateway
 - `2023-06-01T07:08:10Z` — **Amira Hassan**: Fix prisma client singleton hot-reload leak in API gateway
 - `2023-06-01T07:23:51Z` — **Amira Hassan**: Pin pnpm workspace package versions
 - `2023-06-01T07:32:02Z` — **Amira Hassan**: feat: Add role and permission seed data in API gateway
@@ -44,3 +43,4 @@ Progress: 8342 / 37897
 - `2023-06-02T10:01:56Z` — **Noah Okonkwo**: fix: Fix department soft-delete filtering across packages
 - `2023-06-02T10:18:13Z` — **Priya Nair**: Add prettier and editorconfig defaults in API gateway
 - `2023-06-02T10:59:18Z` — **Hannah Lind**: feat: Add activity tracking event emitter
+- `2023-06-02T11:48:48Z` — **Marcus Webb**: fix: Fix unique email constraint across tenants
