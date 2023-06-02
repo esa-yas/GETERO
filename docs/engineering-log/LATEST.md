@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8349
-- when: 2023-06-02T14:39:17Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 8350
+- when: 2023-06-02T14:53:11Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: chore
-- message: Pin pnpm workspace package versions after incident review
-- checksum: 39d4394e98fa05b83b0ce9c2d405da340e6502c6f2756de060b51e5c166dc87b
+- kind: security
+- message: Harden password policy validation
+- checksum: 996b57912c33eb2928b6d91506ceb0e0523575dcea13724098356506f06f436c
