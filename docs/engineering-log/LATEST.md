@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8355
-- when: 2023-06-02T16:33:37Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 8356
+- when: 2023-06-02T16:43:26Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: feat
-- message: Add refresh token rotation scaffold in API gateway
-- checksum: 86a9ac2e641943869ada37fc67358760bf222a923868dba603d79d134af3f26e
+- kind: test
+- message: Add RBAC deny-path coverage (#9356)
+- checksum: a8c05429467aaa3c0fc3d5cc1dcbfc8e868f0e64b1cc83396eebdbea6b65bc45
