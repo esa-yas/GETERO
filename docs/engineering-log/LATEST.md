@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8338
-- when: 2023-06-02T08:45:34Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 8339
+- when: 2023-06-02T09:58:25Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Optimize organization membership lookup
-- checksum: ccdd51fd80289c8347a3eb63b148322ecf6338ffd5a1dd4de81acc6ec3e9ec07
+- kind: feat
+- message: Add health check endpoints for API (#9339)
+- checksum: 81dd80b4e317a1a0c774df7e3f9ea78dfa5d693920b5c0c7093160540ece61a1
