@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8335
-- when: 2023-06-02T07:37:31Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 8336
+- when: 2023-06-02T08:09:20Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: chore
-- message: Add prettier and editorconfig defaults in API gateway
-- checksum: 92c9c88d5ac506e1c806943407d2c6b328c51066c297c4221d6b49034ba804e6
+- kind: feat
+- message: feat: Add user authentication registration endpoint for multi-tenant path
+- checksum: 96a4e5dcfd81e42960661b905cc80bafeaaa4f91ad0fcf83e09ee0f97774d710
