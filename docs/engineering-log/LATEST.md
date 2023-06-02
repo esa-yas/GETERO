@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8356
-- when: 2023-06-02T16:43:26Z
+- commit_index: 8357
+- when: 2023-06-02T18:48:10Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: test
-- message: Add RBAC deny-path coverage (#9356)
-- checksum: a8c05429467aaa3c0fc3d5cc1dcbfc8e868f0e64b1cc83396eebdbea6b65bc45
+- kind: feat
+- message: Add OpenAPI swagger plugin registration
+- checksum: 4bc185dcb88bdc286fc01ca76e5720dd2ab2bd6d750e0589435673ec990c5bed
