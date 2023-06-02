@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8348
-- when: 2023-06-02T14:14:46Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 8349
+- when: 2023-06-02T14:39:17Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: feat
-- message: Add JWT access token issuance with better error codes
-- checksum: f40c0a904184da2d29b2a34ec98c7ac6d52c3b22dc70a138a3ee9d42e2064740
+- kind: chore
+- message: Pin pnpm workspace package versions after incident review
+- checksum: 39d4394e98fa05b83b0ce9c2d405da340e6502c6f2756de060b51e5c166dc87b

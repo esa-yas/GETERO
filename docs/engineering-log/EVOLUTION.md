@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8348 / 37897
+Progress: 8349 / 37897
 
-- `2023-06-01T08:55:09Z` — **Grace Osei**: feat: Add tenant context resolver from JWT claims
 - `2023-06-01T09:40:59Z` — **Grace Osei**: chore: Upgrade TypeScript toolchain
 - `2023-06-01T10:01:19Z` — **Kai Nakamura**: Add activity tracking event emitter in API gateway
 - `2023-06-01T11:09:19Z` — **Noah Okonkwo**: fix: Fix unique email constraint across tenants after incident review
@@ -44,3 +43,4 @@ Progress: 8348 / 37897
 - `2023-06-02T13:48:52Z` — **Grace Osei**: feat: Add activity tracking event emitter
 - `2023-06-02T14:05:29Z` — **Grace Osei**: fix: Fix prisma client singleton hot-reload leak for multi-tenant path
 - `2023-06-02T14:14:46Z` — **Theo Martin**: Add JWT access token issuance with better error codes
+- `2023-06-02T14:39:17Z` — **Marcus Webb**: Pin pnpm workspace package versions after incident review
