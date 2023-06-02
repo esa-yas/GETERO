@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8354 / 37897
+Progress: 8355 / 37897
 
-- `2023-06-01T12:04:04Z` — **Kai Nakamura**: perf: Cache permission sets in request context in API gateway
 - `2023-06-01T12:14:50Z` — **Kai Nakamura**: Document architecture decision for monorepo across packages
 - `2023-06-01T14:03:15Z` — **Sofia Park**: Add OpenAPI swagger plugin registration in API gateway
 - `2023-06-01T14:04:00Z` — **Kai Nakamura**: Add integration test for health endpoints across packages
@@ -44,3 +43,4 @@ Progress: 8354 / 37897
 - `2023-06-02T15:38:31Z` — **Elena Rossi**: fix: Fix password hash comparison timing leak path
 - `2023-06-02T15:59:23Z` — **Kai Nakamura**: Add role and permission seed data for multi-tenant path
 - `2023-06-02T16:30:06Z` — **Noah Okonkwo**: Add composite index on users.email behind feature flag
+- `2023-06-02T16:33:37Z` — **Noah Okonkwo**: Add refresh token rotation scaffold in API gateway
