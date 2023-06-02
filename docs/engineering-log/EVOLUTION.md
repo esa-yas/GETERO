@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8352 / 37897
+Progress: 8353 / 37897
 
-- `2023-06-01T11:17:03Z` — **Leo Petrov**: Fix JWT expiry skew between api nodes for multi-tenant path
 - `2023-06-01T11:56:48Z` — **Priya Nair**: fix: Fix password hash comparison timing leak path in API gateway
 - `2023-06-01T12:04:04Z` — **Kai Nakamura**: perf: Cache permission sets in request context in API gateway
 - `2023-06-01T12:14:50Z` — **Kai Nakamura**: Document architecture decision for monorepo across packages
@@ -44,3 +43,4 @@ Progress: 8352 / 37897
 - `2023-06-02T14:53:11Z` — **Sofia Park**: Harden password policy validation
 - `2023-06-02T15:10:27Z` — **Kai Nakamura**: Fix unique email constraint across tenants
 - `2023-06-02T15:38:31Z` — **Elena Rossi**: fix: Fix password hash comparison timing leak path
+- `2023-06-02T15:59:23Z` — **Kai Nakamura**: Add role and permission seed data for multi-tenant path
