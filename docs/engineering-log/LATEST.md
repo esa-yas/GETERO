@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8357
-- when: 2023-06-02T18:48:10Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 8358
+- when: 2023-06-02T20:08:50Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: feat
-- message: Add OpenAPI swagger plugin registration
-- checksum: 4bc185dcb88bdc286fc01ca76e5720dd2ab2bd6d750e0589435673ec990c5bed
+- kind: test
+- message: test: Add unit tests for password hashing helpers
+- checksum: 4fe490aff7c39708c88988cbe108cf91650dbd1d4df1b14d84b829e24e087ccb
