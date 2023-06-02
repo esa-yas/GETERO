@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8359
-- when: 2023-06-02T20:18:40Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 8360
+- when: 2023-06-02T20:42:05Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: security
-- message: security: Sanitize error messages in production mode (#9359)
-- checksum: 5fcfd00188856e79e1e32b82d47874922e1a9090672b31cbcee7c13a3777ae12
+- kind: feat
+- message: feat: Add environment config validation with zod
+- checksum: ef627c78f7a5227671df4ec2d11890eb6ed5f689352e39aa23b83f3cca5b829f
