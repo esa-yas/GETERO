@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8358 / 37897
+Progress: 8359 / 37897
 
-- `2023-06-01T14:41:36Z` — **Priya Nair**: feat: Add RBAC middleware for protected routes
 - `2023-06-01T14:46:42Z` — **Priya Nair**: Optimize organization membership lookup after incident review
 - `2023-06-01T15:19:16Z` — **Kai Nakamura**: feat: Add environment config validation with zod in API gateway
 - `2023-06-01T15:33:03Z` — **Sofia Park**: test: Add auth login happy-path test
@@ -44,3 +43,4 @@ Progress: 8358 / 37897
 - `2023-06-02T16:43:26Z` — **Leo Petrov**: Add RBAC deny-path coverage (#9356)
 - `2023-06-02T18:48:10Z` — **Leo Petrov**: Add OpenAPI swagger plugin registration
 - `2023-06-02T20:08:50Z` — **Jonah Blake**: test: Add unit tests for password hashing helpers
+- `2023-06-02T20:18:40Z` — **Theo Martin**: security: Sanitize error messages in production mode (#9359)

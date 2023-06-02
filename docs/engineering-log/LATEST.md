@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8358
-- when: 2023-06-02T20:08:50Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 8359
+- when: 2023-06-02T20:18:40Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add unit tests for password hashing helpers
-- checksum: 4fe490aff7c39708c88988cbe108cf91650dbd1d4df1b14d84b829e24e087ccb
+- kind: security
+- message: security: Sanitize error messages in production mode (#9359)
+- checksum: 5fcfd00188856e79e1e32b82d47874922e1a9090672b31cbcee7c13a3777ae12
