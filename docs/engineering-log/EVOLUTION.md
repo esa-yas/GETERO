@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8339 / 37897
+Progress: 8340 / 37897
 
-- `2023-06-01T02:15:33Z` — **Sofia Park**: Simplify organization repository queries for multi-tenant path
 - `2023-06-01T02:43:37Z` — **Leo Petrov**: feat: Add RBAC middleware for protected routes for multi-tenant path
 - `2023-06-01T02:55:33Z` — **Ava Chen**: Harden password policy validation for multi-tenant path
 - `2023-06-01T07:05:59Z` — **Jonah Blake**: refactor: Simplify organization repository queries in API gateway
@@ -44,3 +43,4 @@ Progress: 8339 / 37897
 - `2023-06-02T08:36:48Z` — **Priya Nair**: Refactor tenant middleware shared helper behind feature flag
 - `2023-06-02T08:45:34Z` — **Priya Nair**: perf: Optimize organization membership lookup
 - `2023-06-02T09:58:25Z` — **Jonah Blake**: Add health check endpoints for API (#9339)
+- `2023-06-02T10:01:56Z` — **Noah Okonkwo**: fix: Fix department soft-delete filtering across packages
