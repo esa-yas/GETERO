@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8350
-- when: 2023-06-02T14:53:11Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 8351
+- when: 2023-06-02T15:10:27Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: security
-- message: Harden password policy validation
-- checksum: 996b57912c33eb2928b6d91506ceb0e0523575dcea13724098356506f06f436c
+- kind: fix
+- message: Fix unique email constraint across tenants
+- checksum: b83e4591e2687d88eb7730ee72b0c44c8fe9c4958356badfb23842d2f1645af5
