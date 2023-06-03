@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8366
-- when: 2023-06-03T09:01:35Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 8367
+- when: 2023-06-03T09:55:08Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
 - kind: feat
-- message: Add user authentication registration endpoint
-- checksum: 2239bd6876da9a00e47373228b73e1247628b0df40316253d4ab8073e577daed
+- message: feat: Add PostgreSQL docker compose service in API gateway
+- checksum: cdf475c80481edeee7b84375bfae36394f3fa06649da300e0b23aed8d8552094
