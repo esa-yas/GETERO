@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8362
-- when: 2023-06-03T03:29:34Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 8363
+- when: 2023-06-03T03:50:02Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
 - kind: refactor
-- message: refactor: Simplify organization repository queries in API gateway
-- checksum: d5e407be1dc410f46141191e9185b14f79c192cf1b880321e8818c1bcde12ed9
+- message: refactor: Refactor auth service into modular handlers
+- checksum: 52ddcf94562cb30c6eb2a06eb0c1daf46341c7ee17c6a1617526d01500b65f04
