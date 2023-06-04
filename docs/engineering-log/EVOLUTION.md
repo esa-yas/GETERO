@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8379 / 37897
+Progress: 8380 / 37897
 
-- `2023-06-02T10:01:56Z` — **Noah Okonkwo**: fix: Fix department soft-delete filtering across packages
 - `2023-06-02T10:18:13Z` — **Priya Nair**: Add prettier and editorconfig defaults in API gateway
 - `2023-06-02T10:59:18Z` — **Hannah Lind**: feat: Add activity tracking event emitter
 - `2023-06-02T11:48:48Z` — **Marcus Webb**: fix: Fix unique email constraint across tenants
@@ -44,3 +43,4 @@ Progress: 8379 / 37897
 - `2023-06-04T13:15:49Z` — **Amira Hassan**: refactor: Refactor auth service into modular handlers
 - `2023-06-04T13:40:11Z` — **Noah Okonkwo**: chore: Add prettier and editorconfig defaults across packages
 - `2023-06-04T14:44:12Z` — **Amira Hassan**: Fix unique email constraint across tenants
+- `2023-06-04T16:11:02Z` — **Priya Nair**: feat: Add initial Prisma schema for organizations for multi-tenant path
