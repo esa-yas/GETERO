@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8377
-- when: 2023-06-04T13:15:49Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 8378
+- when: 2023-06-04T13:40:11Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor auth service into modular handlers
-- checksum: 51d25621d4794fb0c3a9ea36e4e57abdc8c3efef4a93ef93bafca2173ef93feb
+- kind: chore
+- message: chore: Add prettier and editorconfig defaults across packages
+- checksum: b05e38c170e390294aa6b16d746a4b75c0cc00d9e5168895bac5944f83f042bc
