@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8376
-- when: 2023-06-04T02:58:05Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 8377
+- when: 2023-06-04T13:15:49Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: feat
-- message: Add JWT access token issuance
-- checksum: 0911eacec1340fe059dbc7ee24fbebfe4e17e6aeb12fbb282279adfd078885fa
+- kind: refactor
+- message: refactor: Refactor auth service into modular handlers
+- checksum: 51d25621d4794fb0c3a9ea36e4e57abdc8c3efef4a93ef93bafca2173ef93feb
