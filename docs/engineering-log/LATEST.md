@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8375
-- when: 2023-06-04T02:41:58Z
+- commit_index: 8376
+- when: 2023-06-04T02:58:05Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Pin pnpm workspace package versions in API gateway
-- checksum: a8404de13d821413f13b977f43070bfbb7e355f3be31b5e7aea2f4c8d1708d73
+- kind: feat
+- message: Add JWT access token issuance
+- checksum: 0911eacec1340fe059dbc7ee24fbebfe4e17e6aeb12fbb282279adfd078885fa
