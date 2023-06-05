@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8390 / 37897
+Progress: 8391 / 37897
 
-- `2023-06-02T15:10:27Z` — **Kai Nakamura**: Fix unique email constraint across tenants
 - `2023-06-02T15:38:31Z` — **Elena Rossi**: fix: Fix password hash comparison timing leak path
 - `2023-06-02T15:59:23Z` — **Kai Nakamura**: Add role and permission seed data for multi-tenant path
 - `2023-06-02T16:30:06Z` — **Noah Okonkwo**: Add composite index on users.email behind feature flag
@@ -44,3 +43,4 @@ Progress: 8390 / 37897
 - `2023-06-05T08:00:59Z` — **Marcus Webb**: test: Add unit tests for password hashing helpers (#9388)
 - `2023-06-05T08:17:25Z` — **Ava Chen**: docs: Add ADR for JWT session strategy across packages
 - `2023-06-05T08:26:20Z` — **Sofia Park**: feat: Add user authentication registration endpoint behind feature flag
+- `2023-06-05T10:25:22Z` — **Sofia Park**: Rotate default JWT secrets in examples only
