@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8396
-- when: 2023-06-05T12:29:31Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 8397
+- when: 2023-06-05T14:05:52Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add RBAC middleware for protected routes
-- checksum: f327fbaf1dd5083429416ed345ce174f5f75194de1a72df2dfb299851eeb1b3e
+- kind: test
+- message: Add auth login happy-path test behind feature flag
+- checksum: d00dc82d18655f7b1f56ec4440c1fd631315cdd9cad386f5c125ba37ec8b033d
