@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8385
-- when: 2023-06-05T07:31:33Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 8386
+- when: 2023-06-05T07:39:57Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add organization isolation query tests
-- checksum: 570a3b3bc63c9988ad2ae07e3a09085e7d56f7b972fa9ce874bb270d0e742331
+- kind: feat
+- message: feat: Add audit log table and write helper after incident review
+- checksum: d3a7170e66e448de06102d6c1d61f27dbfae3bdd4937c7eaf0194844efebb503
