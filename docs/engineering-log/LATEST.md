@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8388
-- when: 2023-06-05T08:00:59Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 8389
+- when: 2023-06-05T08:17:25Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add unit tests for password hashing helpers (#9388)
-- checksum: 6d17d767a4e02bae1fdd7279b3bc01ed8058e48c2756040931ad5914df5ad39f
+- kind: docs
+- message: docs: Add ADR for JWT session strategy across packages
+- checksum: de71e72dd5cdb377c474f07f503c3cd09fa488b923c140ad1b56c0f8911f2a43

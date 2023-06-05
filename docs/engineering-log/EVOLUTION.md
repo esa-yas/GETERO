@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8388 / 37897
+Progress: 8389 / 37897
 
-- `2023-06-02T14:39:17Z` — **Marcus Webb**: Pin pnpm workspace package versions after incident review
 - `2023-06-02T14:53:11Z` — **Sofia Park**: Harden password policy validation
 - `2023-06-02T15:10:27Z` — **Kai Nakamura**: Fix unique email constraint across tenants
 - `2023-06-02T15:38:31Z` — **Elena Rossi**: fix: Fix password hash comparison timing leak path
@@ -44,3 +43,4 @@ Progress: 8388 / 37897
 - `2023-06-05T07:39:57Z` — **Ava Chen**: feat: Add audit log table and write helper after incident review
 - `2023-06-05T07:43:56Z` — **Theo Martin**: feat: Add Next.js app shell and routing
 - `2023-06-05T08:00:59Z` — **Marcus Webb**: test: Add unit tests for password hashing helpers (#9388)
+- `2023-06-05T08:17:25Z` — **Ava Chen**: docs: Add ADR for JWT session strategy across packages
