@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8394 / 37897
+Progress: 8395 / 37897
 
-- `2023-06-02T16:33:37Z` — **Noah Okonkwo**: Add refresh token rotation scaffold in API gateway
 - `2023-06-02T16:43:26Z` — **Leo Petrov**: Add RBAC deny-path coverage (#9356)
 - `2023-06-02T18:48:10Z` — **Leo Petrov**: Add OpenAPI swagger plugin registration
 - `2023-06-02T20:08:50Z` — **Jonah Blake**: test: Add unit tests for password hashing helpers
@@ -44,3 +43,4 @@ Progress: 8394 / 37897
 - `2023-06-05T11:24:52Z` — **Riley Brooks**: perf: Reduce N+1 on team member listing
 - `2023-06-05T11:34:31Z` — **Hannah Lind**: feat: Add department model and CRUD routes (#9393)
 - `2023-06-05T11:40:16Z` — **Priya Nair**: Add organization isolation query tests
+- `2023-06-05T12:07:41Z` — **Leo Petrov**: test: Add RBAC deny-path coverage for multi-tenant path
