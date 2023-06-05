@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8398 / 37897
+Progress: 8399 / 37897
 
-- `2023-06-02T20:18:40Z` — **Theo Martin**: security: Sanitize error messages in production mode (#9359)
 - `2023-06-02T20:42:05Z` — **Amira Hassan**: feat: Add environment config validation with zod
 - `2023-06-02T22:32:47Z` — **Jonah Blake**: Reduce N+1 on team member listing
 - `2023-06-03T03:29:34Z` — **Leo Petrov**: refactor: Simplify organization repository queries in API gateway
@@ -44,3 +43,4 @@ Progress: 8398 / 37897
 - `2023-06-05T12:29:31Z` — **Hannah Lind**: feat: Add RBAC middleware for protected routes
 - `2023-06-05T14:05:52Z` — **Sofia Park**: Add auth login happy-path test behind feature flag
 - `2023-06-05T14:10:24Z` — **Riley Brooks**: Add composite index on users.email
+- `2023-06-05T14:22:37Z` — **Riley Brooks**: security: Harden password policy validation with better error codes
