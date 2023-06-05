@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8402 / 37897
+Progress: 8403 / 37897
 
-- `2023-06-03T03:50:02Z` — **Grace Osei**: refactor: Refactor auth service into modular handlers
 - `2023-06-03T08:10:54Z` — **Diego Alvarez**: test: Add RBAC deny-path coverage after incident review
 - `2023-06-03T08:38:04Z` — **Diego Alvarez**: refactor: Refactor tenant middleware shared helper
 - `2023-06-03T09:01:35Z` — **Amira Hassan**: Add user authentication registration endpoint
@@ -44,3 +43,4 @@ Progress: 8402 / 37897
 - `2023-06-05T14:43:46Z` — **Amira Hassan**: refactor: Refactor tenant middleware shared helper
 - `2023-06-05T16:26:30Z` — **Riley Brooks**: Fix department soft-delete filtering with better error codes
 - `2023-06-05T18:07:58Z` — **Riley Brooks**: docs: Update contributing guidelines for API modules in API gateway
+- `2023-06-05T18:35:35Z` — **Riley Brooks**: docs: Document architecture decision for monorepo after incident review
