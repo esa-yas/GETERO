@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8393
-- when: 2023-06-05T11:34:31Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 8394
+- when: 2023-06-05T11:40:16Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add department model and CRUD routes (#9393)
-- checksum: 228beeaa22a6d60eeae94baacb246e4b48560eeb5015192c9e91bd29df982cfd
+- kind: test
+- message: Add organization isolation query tests
+- checksum: 0036e62a00ebfe2c788435479854308fe3920197f9d772a91d2236c81fbde44e
