@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8399
-- when: 2023-06-05T14:22:37Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 8400
+- when: 2023-06-05T14:43:46Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: security
-- message: security: Harden password policy validation with better error codes
-- checksum: cbfcb2fb65327ed43444fec9521b8b331807d440de7dadfbbdc70c4c6be24a38
+- kind: refactor
+- message: refactor: Refactor tenant middleware shared helper
+- checksum: 96a8695b16db53d58ceceec5d536bbd7788df80eebc4909d57728a52cd305c07
