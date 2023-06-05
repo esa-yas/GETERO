@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8389
-- when: 2023-06-05T08:17:25Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 8390
+- when: 2023-06-05T08:26:20Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Add ADR for JWT session strategy across packages
-- checksum: de71e72dd5cdb377c474f07f503c3cd09fa488b923c140ad1b56c0f8911f2a43
+- kind: feat
+- message: feat: Add user authentication registration endpoint behind feature flag
+- checksum: ab6ee85a4cba602f9556f489a6a4e5e2305cc5f5f4beadd5e98103bd4ffec0ab
