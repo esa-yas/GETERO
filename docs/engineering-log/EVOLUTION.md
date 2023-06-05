@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8392 / 37897
+Progress: 8393 / 37897
 
-- `2023-06-02T15:59:23Z` — **Kai Nakamura**: Add role and permission seed data for multi-tenant path
 - `2023-06-02T16:30:06Z` — **Noah Okonkwo**: Add composite index on users.email behind feature flag
 - `2023-06-02T16:33:37Z` — **Noah Okonkwo**: Add refresh token rotation scaffold in API gateway
 - `2023-06-02T16:43:26Z` — **Leo Petrov**: Add RBAC deny-path coverage (#9356)
@@ -44,3 +43,4 @@ Progress: 8392 / 37897
 - `2023-06-05T08:26:20Z` — **Sofia Park**: feat: Add user authentication registration endpoint behind feature flag
 - `2023-06-05T10:25:22Z` — **Sofia Park**: Rotate default JWT secrets in examples only
 - `2023-06-05T11:24:52Z` — **Riley Brooks**: perf: Reduce N+1 on team member listing
+- `2023-06-05T11:34:31Z` — **Hannah Lind**: feat: Add department model and CRUD routes (#9393)
