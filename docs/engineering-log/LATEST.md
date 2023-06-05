@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8384
-- when: 2023-06-05T05:35:59Z
+- commit_index: 8385
+- when: 2023-06-05T07:31:33Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
 - kind: test
-- message: Add organization isolation query tests with better error codes
-- checksum: a7d5511d4310a252e7f39dad40d732fd6208b666f7ddbb33d3d63aa7b2860a3a
+- message: test: Add organization isolation query tests
+- checksum: 570a3b3bc63c9988ad2ae07e3a09085e7d56f7b972fa9ce874bb270d0e742331
