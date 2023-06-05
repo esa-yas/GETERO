@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8386 / 37897
+Progress: 8387 / 37897
 
-- `2023-06-02T14:05:29Z` — **Grace Osei**: fix: Fix prisma client singleton hot-reload leak for multi-tenant path
 - `2023-06-02T14:14:46Z` — **Theo Martin**: Add JWT access token issuance with better error codes
 - `2023-06-02T14:39:17Z` — **Marcus Webb**: Pin pnpm workspace package versions after incident review
 - `2023-06-02T14:53:11Z` — **Sofia Park**: Harden password policy validation
@@ -44,3 +43,4 @@ Progress: 8386 / 37897
 - `2023-06-05T05:35:59Z` — **Kai Nakamura**: Add organization isolation query tests with better error codes
 - `2023-06-05T07:31:33Z` — **Kai Nakamura**: test: Add organization isolation query tests
 - `2023-06-05T07:39:57Z` — **Ava Chen**: feat: Add audit log table and write helper after incident review
+- `2023-06-05T07:43:56Z` — **Theo Martin**: feat: Add Next.js app shell and routing
