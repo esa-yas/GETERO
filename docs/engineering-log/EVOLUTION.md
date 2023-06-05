@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8397 / 37897
+Progress: 8398 / 37897
 
-- `2023-06-02T20:08:50Z` — **Jonah Blake**: test: Add unit tests for password hashing helpers
 - `2023-06-02T20:18:40Z` — **Theo Martin**: security: Sanitize error messages in production mode (#9359)
 - `2023-06-02T20:42:05Z` — **Amira Hassan**: feat: Add environment config validation with zod
 - `2023-06-02T22:32:47Z` — **Jonah Blake**: Reduce N+1 on team member listing
@@ -44,3 +43,4 @@ Progress: 8397 / 37897
 - `2023-06-05T12:07:41Z` — **Leo Petrov**: test: Add RBAC deny-path coverage for multi-tenant path
 - `2023-06-05T12:29:31Z` — **Hannah Lind**: feat: Add RBAC middleware for protected routes
 - `2023-06-05T14:05:52Z` — **Sofia Park**: Add auth login happy-path test behind feature flag
+- `2023-06-05T14:10:24Z` — **Riley Brooks**: Add composite index on users.email
