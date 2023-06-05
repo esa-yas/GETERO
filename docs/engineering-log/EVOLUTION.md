@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8382 / 37897
+Progress: 8383 / 37897
 
-- `2023-06-02T11:48:48Z` — **Marcus Webb**: fix: Fix unique email constraint across tenants
 - `2023-06-02T11:56:34Z` — **Noah Okonkwo**: feat: Add structured logging with request ids
 - `2023-06-02T12:38:36Z` — **Theo Martin**: chore: Adjust CI cache keys for node modules with better error codes
 - `2023-06-02T13:48:52Z` — **Grace Osei**: feat: Add activity tracking event emitter
@@ -44,3 +43,4 @@ Progress: 8382 / 37897
 - `2023-06-04T16:11:02Z` — **Priya Nair**: feat: Add initial Prisma schema for organizations for multi-tenant path
 - `2023-06-04T20:57:51Z` — **Jonah Blake**: perf: Optimize organization membership lookup
 - `2023-06-05T00:16:36Z` — **Diego Alvarez**: test: Add RBAC deny-path coverage
+- `2023-06-05T03:24:52Z` — **Amira Hassan**: test: Add organization isolation query tests
