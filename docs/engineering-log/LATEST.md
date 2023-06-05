@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8400
-- when: 2023-06-05T14:43:46Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 8401
+- when: 2023-06-05T16:26:30Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor tenant middleware shared helper
-- checksum: 96a8695b16db53d58ceceec5d536bbd7788df80eebc4909d57728a52cd305c07
+- kind: fix
+- message: Fix department soft-delete filtering with better error codes
+- checksum: 0157cb6681074c6969eb19e34a8f83941f1ad343b5a07add7f26f85d3f79df9b
