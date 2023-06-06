@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8434
-- when: 2023-06-06T18:34:37Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 8435
+- when: 2023-06-06T18:36:20Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: security
-- message: Enforce helmet security headers on API behind feature flag
-- checksum: 7b840c5377b31d193d20f2376de6caca0974fb104f8b2e18e85bcf7229d544b5
+- kind: perf
+- message: perf: Add composite index on users.email behind feature flag
+- checksum: 4c88e3b051668e76ccf53bf399075edca35c5685975709bad8b17772cb5dad90
