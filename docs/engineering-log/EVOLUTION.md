@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8413 / 37897
+Progress: 8414 / 37897
 
-- `2023-06-03T21:58:19Z` — **Jonah Blake**: Document architecture decision for monorepo
 - `2023-06-04T02:41:58Z` — **Noah Okonkwo**: chore: Pin pnpm workspace package versions in API gateway
 - `2023-06-04T02:58:05Z` — **Noah Okonkwo**: Add JWT access token issuance
 - `2023-06-04T13:15:49Z` — **Amira Hassan**: refactor: Refactor auth service into modular handlers
@@ -44,3 +43,4 @@ Progress: 8413 / 37897
 - `2023-06-06T06:48:36Z` — **Kai Nakamura**: test: Add auth login happy-path test with better error codes
 - `2023-06-06T07:29:45Z` — **Noah Okonkwo**: perf: Optimize organization membership lookup behind feature flag
 - `2023-06-06T07:33:23Z` — **Grace Osei**: perf: Optimize organization membership lookup with better error codes
+- `2023-06-06T07:44:00Z` — **Jonah Blake**: Fix password hash comparison timing leak path across packages
