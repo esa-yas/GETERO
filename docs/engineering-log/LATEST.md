@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8418
-- when: 2023-06-06T11:17:53Z
+- commit_index: 8419
+- when: 2023-06-06T12:01:46Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: perf
-- message: Optimize organization membership lookup across packages
-- checksum: baaa2020e3b68a705ba5306bae3c22cacb0e9aa84012301ee31c75e0472defad
+- kind: security
+- message: security: Add rate limiting to auth endpoints in API gateway
+- checksum: 42734e9bf1ac6893cf76816b17f5d4f961f7fde63e5d76193338648c412cba12

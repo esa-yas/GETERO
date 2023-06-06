@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8418 / 37897
+Progress: 8419 / 37897
 
-- `2023-06-04T14:44:12Z` — **Amira Hassan**: Fix unique email constraint across tenants
 - `2023-06-04T16:11:02Z` — **Priya Nair**: feat: Add initial Prisma schema for organizations for multi-tenant path
 - `2023-06-04T20:57:51Z` — **Jonah Blake**: perf: Optimize organization membership lookup
 - `2023-06-05T00:16:36Z` — **Diego Alvarez**: test: Add RBAC deny-path coverage
@@ -44,3 +43,4 @@ Progress: 8418 / 37897
 - `2023-06-06T10:37:00Z` — **Priya Nair**: fix: Fix JWT expiry skew between api nodes in API gateway
 - `2023-06-06T11:16:43Z` — **Ava Chen**: Add Next.js app shell and routing after incident review
 - `2023-06-06T11:17:53Z` — **Marcus Webb**: Optimize organization membership lookup across packages
+- `2023-06-06T12:01:46Z` — **Marcus Webb**: security: Add rate limiting to auth endpoints in API gateway
