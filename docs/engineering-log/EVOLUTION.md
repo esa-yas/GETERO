@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8425 / 37897
+Progress: 8426 / 37897
 
-- `2023-06-05T07:39:57Z` — **Ava Chen**: feat: Add audit log table and write helper after incident review
 - `2023-06-05T07:43:56Z` — **Theo Martin**: feat: Add Next.js app shell and routing
 - `2023-06-05T08:00:59Z` — **Marcus Webb**: test: Add unit tests for password hashing helpers (#9388)
 - `2023-06-05T08:17:25Z` — **Ava Chen**: docs: Add ADR for JWT session strategy across packages
@@ -44,3 +43,4 @@ Progress: 8425 / 37897
 - `2023-06-06T14:13:23Z` — **Priya Nair**: fix: Fix password hash comparison timing leak path
 - `2023-06-06T14:17:10Z` — **Elena Rossi**: Cache permission sets in request context (#9424)
 - `2023-06-06T14:18:33Z` — **Sofia Park**: fix: Fix missing index on audit_logs.created_at
+- `2023-06-06T15:21:59Z` — **Marcus Webb**: Fix department soft-delete filtering with better error codes

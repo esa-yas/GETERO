@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8425
-- when: 2023-06-06T14:18:33Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 8426
+- when: 2023-06-06T15:21:59Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
 - kind: fix
-- message: fix: Fix missing index on audit_logs.created_at
-- checksum: 8ea32c4243e33d612e328b584f9b6acf7b146a12763e2244637296e276dd19ee
+- message: Fix department soft-delete filtering with better error codes
+- checksum: a3d0f81de7f016b67d91ec91826f7c2e04325bcc9ec00a5071b1b187c14989c1
