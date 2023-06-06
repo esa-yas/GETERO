@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8421
-- when: 2023-06-06T12:29:00Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 8422
+- when: 2023-06-06T13:53:15Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Pin pnpm workspace package versions in API gateway
-- checksum: 2a7e03ba5f118f53fa406795d9989f1322c5c4cba52bc3f747c61f46c0f8b1f8
+- kind: feat
+- message: feat: Add user authentication registration endpoint after incident review
+- checksum: 051357bc2332fa9dc1353cb334f21a178a188cae1a73e3ee9b3d12f6af01f23b
