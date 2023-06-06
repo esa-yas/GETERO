@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8437
-- when: 2023-06-06T19:46:07Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 8438
+- when: 2023-06-06T20:05:32Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add integration test for health endpoints
-- checksum: 7eb3eb7ad7439742ed580a6161e236f8f50938fe2f8d1d5a9eef6c2ea2a13c8d
+- kind: feat
+- message: Add tenant context resolver from JWT claims after incident review
+- checksum: b4dad028e8f16c2ea268e922f4c02d2c4446c64f71dba0780a12daad668baf9f
