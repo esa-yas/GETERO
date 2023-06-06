@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8420 / 37897
+Progress: 8421 / 37897
 
-- `2023-06-04T20:57:51Z` — **Jonah Blake**: perf: Optimize organization membership lookup
 - `2023-06-05T00:16:36Z` — **Diego Alvarez**: test: Add RBAC deny-path coverage
 - `2023-06-05T03:24:52Z` — **Amira Hassan**: test: Add organization isolation query tests
 - `2023-06-05T05:35:59Z` — **Kai Nakamura**: Add organization isolation query tests with better error codes
@@ -44,3 +43,4 @@ Progress: 8420 / 37897
 - `2023-06-06T11:17:53Z` — **Marcus Webb**: Optimize organization membership lookup across packages
 - `2023-06-06T12:01:46Z` — **Marcus Webb**: security: Add rate limiting to auth endpoints in API gateway
 - `2023-06-06T12:02:24Z` — **Amira Hassan**: Upgrade TypeScript toolchain
+- `2023-06-06T12:29:00Z` — **Diego Alvarez**: chore: Pin pnpm workspace package versions in API gateway

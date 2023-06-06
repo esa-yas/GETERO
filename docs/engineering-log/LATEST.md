@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8420
-- when: 2023-06-06T12:02:24Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 8421
+- when: 2023-06-06T12:29:00Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
 - kind: chore
-- message: Upgrade TypeScript toolchain
-- checksum: 3f2a0f0096c6b38c591b6ac5821021f10c3e0477dd848cbfe2ef6ffe298f779b
+- message: chore: Pin pnpm workspace package versions in API gateway
+- checksum: 2a7e03ba5f118f53fa406795d9989f1322c5c4cba52bc3f747c61f46c0f8b1f8
