@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8435 / 37897
+Progress: 8436 / 37897
 
-- `2023-06-05T12:29:31Z` — **Hannah Lind**: feat: Add RBAC middleware for protected routes
 - `2023-06-05T14:05:52Z` — **Sofia Park**: Add auth login happy-path test behind feature flag
 - `2023-06-05T14:10:24Z` — **Riley Brooks**: Add composite index on users.email
 - `2023-06-05T14:22:37Z` — **Riley Brooks**: security: Harden password policy validation with better error codes
@@ -44,3 +43,4 @@ Progress: 8435 / 37897
 - `2023-06-06T18:33:35Z` — **Marcus Webb**: Add team membership association table with better error codes
 - `2023-06-06T18:34:37Z` — **Jonah Blake**: Enforce helmet security headers on API behind feature flag
 - `2023-06-06T18:36:20Z` — **Theo Martin**: perf: Add composite index on users.email behind feature flag
+- `2023-06-06T19:38:42Z` — **Theo Martin**: test: Add RBAC deny-path coverage (#9436)
