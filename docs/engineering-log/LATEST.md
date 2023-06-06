@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8417
-- when: 2023-06-06T11:16:43Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 8418
+- when: 2023-06-06T11:17:53Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: feat
-- message: Add Next.js app shell and routing after incident review
-- checksum: 0372f9dbe227c41709c720cef467548359b4398ea7c2560b2272aac75b537e84
+- kind: perf
+- message: Optimize organization membership lookup across packages
+- checksum: baaa2020e3b68a705ba5306bae3c22cacb0e9aa84012301ee31c75e0472defad
