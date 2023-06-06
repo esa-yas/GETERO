@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8424 / 37897
+Progress: 8425 / 37897
 
-- `2023-06-05T07:31:33Z` — **Kai Nakamura**: test: Add organization isolation query tests
 - `2023-06-05T07:39:57Z` — **Ava Chen**: feat: Add audit log table and write helper after incident review
 - `2023-06-05T07:43:56Z` — **Theo Martin**: feat: Add Next.js app shell and routing
 - `2023-06-05T08:00:59Z` — **Marcus Webb**: test: Add unit tests for password hashing helpers (#9388)
@@ -44,3 +43,4 @@ Progress: 8424 / 37897
 - `2023-06-06T13:53:15Z` — **Priya Nair**: feat: Add user authentication registration endpoint after incident review
 - `2023-06-06T14:13:23Z` — **Priya Nair**: fix: Fix password hash comparison timing leak path
 - `2023-06-06T14:17:10Z` — **Elena Rossi**: Cache permission sets in request context (#9424)
+- `2023-06-06T14:18:33Z` — **Sofia Park**: fix: Fix missing index on audit_logs.created_at
