@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8407
-- when: 2023-06-05T23:46:33Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 8408
+- when: 2023-06-06T01:54:23Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add activity tracking event emitter across packages
-- checksum: 721a397068f20d273dda63451e4db323d966617f0f75176f97166cbf4940afc6
+- kind: fix
+- message: Fix JWT expiry skew between api nodes for multi-tenant path
+- checksum: 2b0bc1d3e6c0ac4e5f1c9e4f119d754cdb8aa670702636134433978aa8f0366b
