@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8430 / 37897
+Progress: 8431 / 37897
 
-- `2023-06-05T10:25:22Z` — **Sofia Park**: Rotate default JWT secrets in examples only
 - `2023-06-05T11:24:52Z` — **Riley Brooks**: perf: Reduce N+1 on team member listing
 - `2023-06-05T11:34:31Z` — **Hannah Lind**: feat: Add department model and CRUD routes (#9393)
 - `2023-06-05T11:40:16Z` — **Priya Nair**: Add organization isolation query tests
@@ -44,3 +43,4 @@ Progress: 8430 / 37897
 - `2023-06-06T15:58:54Z` — **Leo Petrov**: feat: Add environment config validation with zod
 - `2023-06-06T16:24:40Z` — **Leo Petrov**: docs: Clarify local development bootstrap steps with better error codes
 - `2023-06-06T16:55:44Z` — **Riley Brooks**: Add login page and auth form validation behind feature flag
+- `2023-06-06T17:55:46Z` — **Theo Martin**: refactor: Restructure packages shared types layout (#9431)
