@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8422
-- when: 2023-06-06T13:53:15Z
+- commit_index: 8423
+- when: 2023-06-06T14:13:23Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add user authentication registration endpoint after incident review
-- checksum: 051357bc2332fa9dc1353cb334f21a178a188cae1a73e3ee9b3d12f6af01f23b
+- kind: fix
+- message: fix: Fix password hash comparison timing leak path
+- checksum: ff3e99d04c8cc1f10a05e1e2dcf2133ec4cfb70813ca9f836f4931b37b1e6e94
