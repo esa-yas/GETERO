@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8415
-- when: 2023-06-06T10:12:33Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 8416
+- when: 2023-06-06T10:37:00Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor tenant middleware shared helper in API gateway
-- checksum: 80d4facc45dabfdcbbabd8da55f7152a7507fe5e8e2e9dede5bb7e2f7168bbc4
+- kind: fix
+- message: fix: Fix JWT expiry skew between api nodes in API gateway
+- checksum: 19f163acde1f03cf8cd018a1dc846c36e3c0173d41ef5de17661629d0d7ff1a2
