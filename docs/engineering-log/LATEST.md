@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8428
-- when: 2023-06-06T15:58:54Z
+- commit_index: 8429
+- when: 2023-06-06T16:24:40Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add environment config validation with zod
-- checksum: 2cbff5e5865dfb85f051fb7eb91ba4b59cc8e03776ede11d84f748e250811080
+- kind: docs
+- message: docs: Clarify local development bootstrap steps with better error codes
+- checksum: 6933629667d47fec7bbb0463ba3939ac2b769f78ed34f1ea171c12855fca56e7

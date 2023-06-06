@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8428 / 37897
+Progress: 8429 / 37897
 
-- `2023-06-05T08:17:25Z` — **Ava Chen**: docs: Add ADR for JWT session strategy across packages
 - `2023-06-05T08:26:20Z` — **Sofia Park**: feat: Add user authentication registration endpoint behind feature flag
 - `2023-06-05T10:25:22Z` — **Sofia Park**: Rotate default JWT secrets in examples only
 - `2023-06-05T11:24:52Z` — **Riley Brooks**: perf: Reduce N+1 on team member listing
@@ -44,3 +43,4 @@ Progress: 8428 / 37897
 - `2023-06-06T15:21:59Z` — **Marcus Webb**: Fix department soft-delete filtering with better error codes
 - `2023-06-06T15:29:34Z` — **Kai Nakamura**: feat: Add JWT access token issuance after incident review
 - `2023-06-06T15:58:54Z` — **Leo Petrov**: feat: Add environment config validation with zod
+- `2023-06-06T16:24:40Z` — **Leo Petrov**: docs: Clarify local development bootstrap steps with better error codes
