@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8408
-- when: 2023-06-06T01:54:23Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 8409
+- when: 2023-06-06T02:54:41Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix JWT expiry skew between api nodes for multi-tenant path
-- checksum: 2b0bc1d3e6c0ac4e5f1c9e4f119d754cdb8aa670702636134433978aa8f0366b
+- kind: refactor
+- message: refactor: Simplify organization repository queries
+- checksum: 01e67700116b62fe2335c9d9efdbb551e8d5e65a38dad5ec65dc177118369a92
