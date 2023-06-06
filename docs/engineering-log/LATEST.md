@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8426
-- when: 2023-06-06T15:21:59Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 8427
+- when: 2023-06-06T15:29:34Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix department soft-delete filtering with better error codes
-- checksum: a3d0f81de7f016b67d91ec91826f7c2e04325bcc9ec00a5071b1b187c14989c1
+- kind: feat
+- message: feat: Add JWT access token issuance after incident review
+- checksum: 5dd4e74367b2731f7df500c233fc13b1eb796955df2dbc0937b6b57a9d884269
