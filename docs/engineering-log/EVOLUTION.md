@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8438 / 37897
+Progress: 8439 / 37897
 
-- `2023-06-05T14:22:37Z` — **Riley Brooks**: security: Harden password policy validation with better error codes
 - `2023-06-05T14:43:46Z` — **Amira Hassan**: refactor: Refactor tenant middleware shared helper
 - `2023-06-05T16:26:30Z` — **Riley Brooks**: Fix department soft-delete filtering with better error codes
 - `2023-06-05T18:07:58Z` — **Riley Brooks**: docs: Update contributing guidelines for API modules in API gateway
@@ -44,3 +43,4 @@ Progress: 8438 / 37897
 - `2023-06-06T19:38:42Z` — **Theo Martin**: test: Add RBAC deny-path coverage (#9436)
 - `2023-06-06T19:46:07Z` — **Grace Osei**: test: Add integration test for health endpoints
 - `2023-06-06T20:05:32Z` — **Hannah Lind**: Add tenant context resolver from JWT claims after incident review
+- `2023-06-06T20:17:11Z` — **Leo Petrov**: perf: Add composite index on users.email in API gateway

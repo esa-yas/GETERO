@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8438
-- when: 2023-06-06T20:05:32Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 8439
+- when: 2023-06-06T20:17:11Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: feat
-- message: Add tenant context resolver from JWT claims after incident review
-- checksum: b4dad028e8f16c2ea268e922f4c02d2c4446c64f71dba0780a12daad668baf9f
+- kind: perf
+- message: perf: Add composite index on users.email in API gateway
+- checksum: 9b5751b6568c1c71e385a176cca318c2cf36a543db06822afa15e2ada14248f9
