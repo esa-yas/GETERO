@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8429
-- when: 2023-06-06T16:24:40Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 8430
+- when: 2023-06-06T16:55:44Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Clarify local development bootstrap steps with better error codes
-- checksum: 6933629667d47fec7bbb0463ba3939ac2b769f78ed34f1ea171c12855fca56e7
+- kind: feat
+- message: Add login page and auth form validation behind feature flag
+- checksum: 6b8b63977a8f1774c72163be4f92f98838dfe53fac760c537cff5c8bd5572bc1
