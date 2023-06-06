@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8419
-- when: 2023-06-06T12:01:46Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 8420
+- when: 2023-06-06T12:02:24Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: security
-- message: security: Add rate limiting to auth endpoints in API gateway
-- checksum: 42734e9bf1ac6893cf76816b17f5d4f961f7fde63e5d76193338648c412cba12
+- kind: chore
+- message: Upgrade TypeScript toolchain
+- checksum: 3f2a0f0096c6b38c591b6ac5821021f10c3e0477dd848cbfe2ef6ffe298f779b
