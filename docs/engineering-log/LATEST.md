@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8457
-- when: 2023-06-07T13:05:50Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 8458
+- when: 2023-06-07T13:14:40Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: test
-- message: Add auth login happy-path test
-- checksum: 7edbaf5f40e74fdcc8ee0bb614c9fc3a89f68a34a240a423afc69d2797608c61
+- kind: feat
+- message: Add environment config validation with zod
+- checksum: 1a6af32ec7da4d9c22503c2a5bf1085ea90d53901d64a2fd6854d15c7982cf8c
