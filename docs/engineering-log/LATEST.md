@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8465
-- when: 2023-06-07T16:26:55Z
+- commit_index: 8466
+- when: 2023-06-07T16:41:24Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add unit tests for password hashing helpers
-- checksum: f6e7ba17554cf3f4a5be6e549cfe56e953372ae4dd82fdcee5f41b6007819aaf
+- kind: security
+- message: security: Harden password policy validation for multi-tenant path
+- checksum: 8ddc614755d8954f869aa4d84ba7c41f14c9b47e3aca9db5bd616465b23ec560
