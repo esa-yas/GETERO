@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8440
-- when: 2023-06-06T21:25:58Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 8441
+- when: 2023-06-07T01:10:26Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Optimize organization membership lookup
-- checksum: 503f400e5500ce6085127c52e7dce1fda144095251a52b437f9295c8fb04c706
+- kind: feat
+- message: feat: Add environment config validation with zod
+- checksum: f83d86d9c88c4ae98d4177c2b0b4f461dee087075c936147b29c3c988b547be7
