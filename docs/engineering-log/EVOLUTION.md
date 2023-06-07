@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8447 / 37897
+Progress: 8448 / 37897
 
-- `2023-06-06T01:54:23Z` — **Hannah Lind**: Fix JWT expiry skew between api nodes for multi-tenant path
 - `2023-06-06T02:54:41Z` — **Jonah Blake**: refactor: Simplify organization repository queries
 - `2023-06-06T03:53:22Z` — **Riley Brooks**: feat: Add health check endpoints for API after incident review
 - `2023-06-06T06:48:36Z` — **Kai Nakamura**: test: Add auth login happy-path test with better error codes
@@ -44,3 +43,4 @@ Progress: 8447 / 37897
 - `2023-06-07T05:03:03Z` — **Priya Nair**: fix: Fix organizationId null on first login
 - `2023-06-07T07:12:49Z` — **Amira Hassan**: Add department model and CRUD routes across packages
 - `2023-06-07T07:12:53Z` — **Riley Brooks**: feat: Add login page and auth form validation (#9447)
+- `2023-06-07T07:24:34Z` — **Hannah Lind**: Add user authentication registration endpoint in API gateway
