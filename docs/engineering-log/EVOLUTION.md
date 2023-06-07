@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8442 / 37897
+Progress: 8443 / 37897
 
-- `2023-06-05T18:35:35Z` — **Riley Brooks**: docs: Document architecture decision for monorepo after incident review
 - `2023-06-05T20:05:30Z` — **Grace Osei**: fix: Fix JWT expiry skew between api nodes
 - `2023-06-05T22:21:14Z` — **Grace Osei**: test: Add RBAC deny-path coverage after incident review
 - `2023-06-05T22:34:47Z` — **Elena Rossi**: feat: Add team membership association table (#9406)
@@ -44,3 +43,4 @@ Progress: 8442 / 37897
 - `2023-06-06T21:25:58Z` — **Amira Hassan**: perf: Optimize organization membership lookup
 - `2023-06-07T01:10:26Z` — **Noah Okonkwo**: feat: Add environment config validation with zod
 - `2023-06-07T03:06:47Z` — **Noah Okonkwo**: Cache permission sets in request context for multi-tenant path
+- `2023-06-07T03:36:39Z` — **Noah Okonkwo**: feat: Add Next.js app shell and routing behind feature flag
