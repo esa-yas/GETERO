@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8473
-- when: 2023-06-07T20:00:52Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 8474
+- when: 2023-06-07T20:26:26Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Reduce N+1 on team member listing with better error codes
-- checksum: b9adae27828660238be2d2a035446aece1dedba5ac11d8a0f709d60522724343
+- kind: test
+- message: test: Add organization isolation query tests after incident review
+- checksum: 7349ad5d5b4ba973d95a940b42378ae2705f5081a78f97cb273dce821b75e6a5
