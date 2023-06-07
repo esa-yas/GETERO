@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8469 / 37897
+Progress: 8470 / 37897
 
-- `2023-06-06T16:55:44Z` — **Riley Brooks**: Add login page and auth form validation behind feature flag
 - `2023-06-06T17:55:46Z` — **Theo Martin**: refactor: Restructure packages shared types layout (#9431)
 - `2023-06-06T18:29:07Z` — **Marcus Webb**: feat: Add organization create/list API
 - `2023-06-06T18:33:35Z` — **Marcus Webb**: Add team membership association table with better error codes
@@ -44,3 +43,4 @@ Progress: 8469 / 37897
 - `2023-06-07T17:04:00Z` — **Sofia Park**: Fix unique email constraint across tenants
 - `2023-06-07T17:09:14Z` — **Priya Nair**: Add unit tests for password hashing helpers for multi-tenant path
 - `2023-06-07T17:40:19Z` — **Priya Nair**: test: Add integration test for health endpoints
+- `2023-06-07T17:57:23Z` — **Priya Nair**: refactor: Refactor auth service into modular handlers (#9470)
