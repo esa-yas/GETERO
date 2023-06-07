@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8472 / 37897
+Progress: 8473 / 37897
 
-- `2023-06-06T18:33:35Z` — **Marcus Webb**: Add team membership association table with better error codes
 - `2023-06-06T18:34:37Z` — **Jonah Blake**: Enforce helmet security headers on API behind feature flag
 - `2023-06-06T18:36:20Z` — **Theo Martin**: perf: Add composite index on users.email behind feature flag
 - `2023-06-06T19:38:42Z` — **Theo Martin**: test: Add RBAC deny-path coverage (#9436)
@@ -44,3 +43,4 @@ Progress: 8472 / 37897
 - `2023-06-07T17:57:23Z` — **Priya Nair**: refactor: Refactor auth service into modular handlers (#9470)
 - `2023-06-07T18:08:31Z` — **Sofia Park**: Extract pagination utility for list endpoints
 - `2023-06-07T18:17:15Z` — **Leo Petrov**: Add activity tracking event emitter
+- `2023-06-07T20:00:52Z` — **Jonah Blake**: perf: Reduce N+1 on team member listing with better error codes
