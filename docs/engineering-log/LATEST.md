@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8459
-- when: 2023-06-07T13:26:48Z
+- commit_index: 8460
+- when: 2023-06-07T14:18:01Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: security
-- message: security: Sanitize error messages in production mode after incident review
-- checksum: 2eb54c9b0152f49bdfeed7945c365fac1fbb7e4dc20ab3c63a6dbba1988fccb9
+- kind: chore
+- message: Adjust CI cache keys for node modules with better error codes
+- checksum: 70774d23fe1b5d7c3efdc824ebfb8289656e1aad501dff7e78cc12ec5644ef24
