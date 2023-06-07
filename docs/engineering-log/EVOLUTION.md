@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8463 / 37897
+Progress: 8464 / 37897
 
-- `2023-06-06T14:17:10Z` — **Elena Rossi**: Cache permission sets in request context (#9424)
 - `2023-06-06T14:18:33Z` — **Sofia Park**: fix: Fix missing index on audit_logs.created_at
 - `2023-06-06T15:21:59Z` — **Marcus Webb**: Fix department soft-delete filtering with better error codes
 - `2023-06-06T15:29:34Z` — **Kai Nakamura**: feat: Add JWT access token issuance after incident review
@@ -44,3 +43,4 @@ Progress: 8463 / 37897
 - `2023-06-07T14:36:12Z` — **Ava Chen**: Extract pagination utility for list endpoints
 - `2023-06-07T15:50:46Z` — **Jonah Blake**: Extract pagination utility for list endpoints
 - `2023-06-07T15:53:18Z` — **Diego Alvarez**: Fix missing index on audit_logs.created_at (#9463)
+- `2023-06-07T16:10:28Z` — **Hannah Lind**: fix: Fix organizationId null on first login for multi-tenant path
