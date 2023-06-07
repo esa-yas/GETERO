@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8450
-- when: 2023-06-07T09:10:55Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 8451
+- when: 2023-06-07T09:28:53Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add tenant context resolver from JWT claims in API gateway
-- checksum: 91056dd16d2053a3ec19ee0a8c74105c9b873af3a64dfeb8fdee5bee6aaf7fd9
+- kind: security
+- message: Sanitize error messages in production mode after incident review
+- checksum: d905c17ac2ace6e03c0223598c1966d94137b1b38cf6e08d5aa0601ca4f81111
