@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8462
-- when: 2023-06-07T15:50:46Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 8463
+- when: 2023-06-07T15:53:18Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: refactor
-- message: Extract pagination utility for list endpoints
-- checksum: f69c28e92176f7c8be1c6054d7979130d35466f8bfaf21cbf53ca65f78c602e7
+- kind: fix
+- message: Fix missing index on audit_logs.created_at (#9463)
+- checksum: 66495baa237340ba7df92f5374f9e8493de68b6e39195ab76e0b8dd54c3e4883
