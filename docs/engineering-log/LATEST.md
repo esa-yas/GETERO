@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8446
-- when: 2023-06-07T07:12:49Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 8447
+- when: 2023-06-07T07:12:53Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
 - kind: feat
-- message: Add department model and CRUD routes across packages
-- checksum: dcd6a98f4795dae5338ee7b57c1b7676f4ac4d51b35488b14e223c35332c1603
+- message: feat: Add login page and auth form validation (#9447)
+- checksum: 94891f52416bfa12e07dd43ba6869ccb7d4982ba00e932a4262bd0e65651726f
