@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8474 / 37897
+Progress: 8475 / 37897
 
-- `2023-06-06T18:36:20Z` — **Theo Martin**: perf: Add composite index on users.email behind feature flag
 - `2023-06-06T19:38:42Z` — **Theo Martin**: test: Add RBAC deny-path coverage (#9436)
 - `2023-06-06T19:46:07Z` — **Grace Osei**: test: Add integration test for health endpoints
 - `2023-06-06T20:05:32Z` — **Hannah Lind**: Add tenant context resolver from JWT claims after incident review
@@ -44,3 +43,4 @@ Progress: 8474 / 37897
 - `2023-06-07T18:17:15Z` — **Leo Petrov**: Add activity tracking event emitter
 - `2023-06-07T20:00:52Z` — **Jonah Blake**: perf: Reduce N+1 on team member listing with better error codes
 - `2023-06-07T20:26:26Z` — **Grace Osei**: test: Add organization isolation query tests after incident review
+- `2023-06-07T22:38:53Z` — **Theo Martin**: chore: Adjust CI cache keys for node modules across packages
