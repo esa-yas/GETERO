@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8458
-- when: 2023-06-07T13:14:40Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 8459
+- when: 2023-06-07T13:26:48Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: feat
-- message: Add environment config validation with zod
-- checksum: 1a6af32ec7da4d9c22503c2a5bf1085ea90d53901d64a2fd6854d15c7982cf8c
+- kind: security
+- message: security: Sanitize error messages in production mode after incident review
+- checksum: 2eb54c9b0152f49bdfeed7945c365fac1fbb7e4dc20ab3c63a6dbba1988fccb9
