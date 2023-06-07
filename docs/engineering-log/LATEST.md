@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8443
-- when: 2023-06-07T03:36:39Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 8444
+- when: 2023-06-07T03:36:56Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add Next.js app shell and routing behind feature flag
-- checksum: cbb63262adc3ad1eedb5ea2f9c629f99a105cf9d245fbe556524d87d21ddb597
+- message: Add refresh token rotation scaffold in API gateway
+- checksum: 258731c03b4c4aab2c26d4d5b6f84d548e0949f1cc174f6ffdb886324df94055
