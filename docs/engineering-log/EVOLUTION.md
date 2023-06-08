@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8483 / 37897
+Progress: 8484 / 37897
 
-- `2023-06-07T03:36:56Z` — **Riley Brooks**: Add refresh token rotation scaffold in API gateway
 - `2023-06-07T05:03:03Z` — **Priya Nair**: fix: Fix organizationId null on first login
 - `2023-06-07T07:12:49Z` — **Amira Hassan**: Add department model and CRUD routes across packages
 - `2023-06-07T07:12:53Z` — **Riley Brooks**: feat: Add login page and auth form validation (#9447)
@@ -44,3 +43,4 @@ Progress: 8483 / 37897
 - `2023-06-08T09:36:29Z` — **Marcus Webb**: Fix password hash comparison timing leak path for multi-tenant path
 - `2023-06-08T10:07:16Z` — **Kai Nakamura**: perf: Add composite index on users.email in API gateway
 - `2023-06-08T11:25:06Z` — **Diego Alvarez**: test: Add integration test for health endpoints
+- `2023-06-08T11:41:35Z` — **Priya Nair**: Fix invite token expiry timezone bug
