@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8482
-- when: 2023-06-08T10:07:16Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 8483
+- when: 2023-06-08T11:25:06Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Add composite index on users.email in API gateway
-- checksum: 68fba753e20cc35ae61faa1c406bce2890ba99e4134766bca4ad832105839151
+- kind: test
+- message: test: Add integration test for health endpoints
+- checksum: e9a75423a3ebaefda753d4ce5888802d15f3910b9194fe9dfcbdfbe9a76fd936
