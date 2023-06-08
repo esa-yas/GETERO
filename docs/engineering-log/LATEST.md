@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8499
-- when: 2023-06-08T18:27:20Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 8500
+- when: 2023-06-08T19:20:45Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
 - kind: feat
-- message: Add team membership association table with better error codes
-- checksum: d45f7ee094a9dcdbb671b07936fc3c1816f9f7c29b2e28120d6ca426d726616a
+- message: feat: Add activity tracking event emitter after incident review
+- checksum: d649e3034dc48389f036e120ffa4b7ebb1b5fc292de9174761d43c600179374a
