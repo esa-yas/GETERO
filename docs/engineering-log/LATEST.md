@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8495
-- when: 2023-06-08T17:23:31Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 8496
+- when: 2023-06-08T17:38:36Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
 - kind: fix
-- message: Fix prisma client singleton hot-reload leak
-- checksum: 35f8a638bb090c743ae1d95f2577ab0f378a9069615d5c422c9c003d0684078b
+- message: fix: Fix CORS credentials for local web origin
+- checksum: e36b5076366cde53377346d0104f4b9e9bbd971195c131b8b6d8c046181fab13
