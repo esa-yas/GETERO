@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8503
-- when: 2023-06-08T23:34:15Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 8504
+- when: 2023-06-08T23:39:00Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: docs
-- message: Add ADR for JWT session strategy
-- checksum: d38d29d89a84266707d50d45dacf22636ad2291fa19ec41ebce883e0e76b661d
+- kind: test
+- message: Add organization isolation query tests with better error codes
+- checksum: f64c683373e894045a5918de2aa429b3aec5cc9082645cf3189d42a34f5e7618
