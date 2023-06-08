@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8502
-- when: 2023-06-08T23:18:43Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 8503
+- when: 2023-06-08T23:34:15Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: feat
-- message: Add refresh token rotation scaffold
-- checksum: 9b5cd5649384dc590709ac8d687feaef011506de647e351dfab79587046520e2
+- kind: docs
+- message: Add ADR for JWT session strategy
+- checksum: d38d29d89a84266707d50d45dacf22636ad2291fa19ec41ebce883e0e76b661d

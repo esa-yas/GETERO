@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8502 / 37897
+Progress: 8503 / 37897
 
-- `2023-06-07T15:53:18Z` — **Diego Alvarez**: Fix missing index on audit_logs.created_at (#9463)
 - `2023-06-07T16:10:28Z` — **Hannah Lind**: fix: Fix organizationId null on first login for multi-tenant path
 - `2023-06-07T16:26:55Z` — **Hannah Lind**: test: Add unit tests for password hashing helpers
 - `2023-06-07T16:41:24Z` — **Hannah Lind**: security: Harden password policy validation for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 8502 / 37897
 - `2023-06-08T19:20:45Z` — **Leo Petrov**: feat: Add activity tracking event emitter after incident review
 - `2023-06-08T21:18:46Z` — **Leo Petrov**: feat: Add environment config validation with zod across packages
 - `2023-06-08T23:18:43Z` — **Ava Chen**: Add refresh token rotation scaffold
+- `2023-06-08T23:34:15Z` — **Elena Rossi**: Add ADR for JWT session strategy
