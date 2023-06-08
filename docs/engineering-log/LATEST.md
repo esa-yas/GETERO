@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8475
-- when: 2023-06-07T22:38:53Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 8476
+- when: 2023-06-08T03:31:08Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Adjust CI cache keys for node modules across packages
-- checksum: 62015da9ab74e68ad06fde2612bc5b04cb8b668f39e6e95c239163abd8ce526c
+- kind: refactor
+- message: Refactor auth service into modular handlers after incident review
+- checksum: 26add4ef149d71e4cb7b17dc2de9cb88cfe90d2822a26f80bc8be9b6a6349d42
