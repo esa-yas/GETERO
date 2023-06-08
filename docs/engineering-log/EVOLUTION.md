@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8486 / 37897
+Progress: 8487 / 37897
 
-- `2023-06-07T07:12:53Z` — **Riley Brooks**: feat: Add login page and auth form validation (#9447)
 - `2023-06-07T07:24:34Z` — **Hannah Lind**: Add user authentication registration endpoint in API gateway
 - `2023-06-07T08:44:20Z` — **Riley Brooks**: test: Add integration test for health endpoints (#9449)
 - `2023-06-07T09:10:55Z` — **Riley Brooks**: feat: Add tenant context resolver from JWT claims in API gateway
@@ -44,3 +43,4 @@ Progress: 8486 / 37897
 - `2023-06-08T11:41:35Z` — **Priya Nair**: Fix invite token expiry timezone bug
 - `2023-06-08T13:48:05Z` — **Riley Brooks**: fix: Fix invite token expiry timezone bug behind feature flag
 - `2023-06-08T14:28:20Z` — **Grace Osei**: Cache permission sets in request context (#9486)
+- `2023-06-08T14:52:07Z` — **Hannah Lind**: fix: Fix CORS credentials for local web origin

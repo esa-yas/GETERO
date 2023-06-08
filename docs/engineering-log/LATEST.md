@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8486
-- when: 2023-06-08T14:28:20Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 8487
+- when: 2023-06-08T14:52:07Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: perf
-- message: Cache permission sets in request context (#9486)
-- checksum: 36bd365235c43f875b9563709a760b5634455080b9ea80912a08649b166b3b76
+- kind: fix
+- message: fix: Fix CORS credentials for local web origin
+- checksum: c8483476fbefe3887f3b2ee086c9be640ac9646371cd005c05e32e5a08f98c0a
