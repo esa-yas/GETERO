@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8493
-- when: 2023-06-08T17:14:55Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 8494
+- when: 2023-06-08T17:23:17Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix JWT expiry skew between api nodes
-- checksum: 0d300901da6d26cf3e559ae9758f43392322576759429fc5a2638c1b44278327
+- kind: security
+- message: security: Add rate limiting to auth endpoints after incident review
+- checksum: 029f42161b8704cc900195f499f4558208bff3901eef529dbc7cbf3050f1f576
