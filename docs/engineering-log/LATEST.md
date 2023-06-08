@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8488
-- when: 2023-06-08T14:59:50Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 8489
+- when: 2023-06-08T15:35:40Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor auth service into modular handlers with better error codes
-- checksum: 248f2442692128c50094a882b2aaea636272cf81d284d53cb54dce2a4ea4f465
+- kind: feat
+- message: feat: Add department model and CRUD routes
+- checksum: a2a9d592850cbe243d7498e9565ca8618462f0f6d9d2511037698f677ab31100
