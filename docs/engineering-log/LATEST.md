@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8477
-- when: 2023-06-08T07:08:19Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 8478
+- when: 2023-06-08T08:34:46Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: feat
-- message: Add organization create/list API (#9477)
-- checksum: 56320cd42e98ad092cc1245bee4b766adfd360d6f7aa29fc7443edb396121528
+- kind: docs
+- message: docs: Clarify local development bootstrap steps
+- checksum: c9589dad1a5621ccc1579d159e47c5fda19b8cbcd2dabd1caff8bb11ea21fb1f
