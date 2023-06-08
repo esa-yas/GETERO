@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8487
-- when: 2023-06-08T14:52:07Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 8488
+- when: 2023-06-08T14:59:50Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix CORS credentials for local web origin
-- checksum: c8483476fbefe3887f3b2ee086c9be640ac9646371cd005c05e32e5a08f98c0a
+- kind: refactor
+- message: Refactor auth service into modular handlers with better error codes
+- checksum: 248f2442692128c50094a882b2aaea636272cf81d284d53cb54dce2a4ea4f465
