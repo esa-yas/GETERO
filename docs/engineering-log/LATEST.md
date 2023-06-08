@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8485
-- when: 2023-06-08T13:48:05Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 8486
+- when: 2023-06-08T14:28:20Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix invite token expiry timezone bug behind feature flag
-- checksum: 87972f9f848ae20b9f6d83f8eb025bdb1bf63ff3556584d8b8238d0b3f348191
+- kind: perf
+- message: Cache permission sets in request context (#9486)
+- checksum: 36bd365235c43f875b9563709a760b5634455080b9ea80912a08649b166b3b76
