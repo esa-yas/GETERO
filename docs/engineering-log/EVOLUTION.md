@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8504 / 37897
+Progress: 8505 / 37897
 
-- `2023-06-07T16:26:55Z` — **Hannah Lind**: test: Add unit tests for password hashing helpers
 - `2023-06-07T16:41:24Z` — **Hannah Lind**: security: Harden password policy validation for multi-tenant path
 - `2023-06-07T17:04:00Z` — **Sofia Park**: Fix unique email constraint across tenants
 - `2023-06-07T17:09:14Z` — **Priya Nair**: Add unit tests for password hashing helpers for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 8504 / 37897
 - `2023-06-08T23:18:43Z` — **Ava Chen**: Add refresh token rotation scaffold
 - `2023-06-08T23:34:15Z` — **Elena Rossi**: Add ADR for JWT session strategy
 - `2023-06-08T23:39:00Z` — **Kai Nakamura**: Add organization isolation query tests with better error codes
+- `2023-06-08T23:50:43Z` — **Hannah Lind**: Add environment config validation with zod
