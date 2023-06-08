@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8481
-- when: 2023-06-08T09:36:29Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 8482
+- when: 2023-06-08T10:07:16Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix password hash comparison timing leak path for multi-tenant path
-- checksum: d904664c91fa89710ea24737cfd59511a850a249b50b41f3c335abd8ea6d2da3
+- kind: perf
+- message: perf: Add composite index on users.email in API gateway
+- checksum: 68fba753e20cc35ae61faa1c406bce2890ba99e4134766bca4ad832105839151

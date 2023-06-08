@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8481 / 37897
+Progress: 8482 / 37897
 
-- `2023-06-07T03:06:47Z` — **Noah Okonkwo**: Cache permission sets in request context for multi-tenant path
 - `2023-06-07T03:36:39Z` — **Noah Okonkwo**: feat: Add Next.js app shell and routing behind feature flag
 - `2023-06-07T03:36:56Z` — **Riley Brooks**: Add refresh token rotation scaffold in API gateway
 - `2023-06-07T05:03:03Z` — **Priya Nair**: fix: Fix organizationId null on first login
@@ -44,3 +43,4 @@ Progress: 8481 / 37897
 - `2023-06-08T08:35:27Z` — **Jonah Blake**: Add initial Prisma schema for organizations
 - `2023-06-08T09:21:25Z` — **Grace Osei**: feat: Add refresh token rotation scaffold
 - `2023-06-08T09:36:29Z` — **Marcus Webb**: Fix password hash comparison timing leak path for multi-tenant path
+- `2023-06-08T10:07:16Z` — **Kai Nakamura**: perf: Add composite index on users.email in API gateway
