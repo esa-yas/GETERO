@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8498
-- when: 2023-06-08T17:53:53Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 8499
+- when: 2023-06-08T18:27:20Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add RBAC deny-path coverage
-- checksum: 0519ab1bc98e08a06d6e3bf05dcadf617a3aa54d2bff66d5365a928ba17a9cf3
+- kind: feat
+- message: Add team membership association table with better error codes
+- checksum: d45f7ee094a9dcdbb671b07936fc3c1816f9f7c29b2e28120d6ca426d726616a
