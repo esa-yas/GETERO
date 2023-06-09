@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8512
-- when: 2023-06-09T07:24:07Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 8513
+- when: 2023-06-09T08:11:42Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Simplify organization repository queries in API gateway
-- checksum: 1a007059440df712ae79c649e7555f4fa7c3487e063c5218f8032871c06601b2
+- kind: feat
+- message: Add tenant context resolver from JWT claims behind feature flag
+- checksum: 3d9916ecaa68b4adcd547eb21fe9f7d1159142f322feb4964d0f72d271c8800c
