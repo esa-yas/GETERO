@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8535
-- when: 2023-06-09T16:48:37Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 8536
+- when: 2023-06-09T18:16:43Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
 - kind: feat
-- message: Add PostgreSQL docker compose service for multi-tenant path
-- checksum: 67b32104592242572660167e51b714eee450c618f6a64397b879c3156ec74628
+- message: feat: Add monorepo workspace bootstrap
+- checksum: d4bcb9fe1b811dbb1b21ae5e20da00dd7bfa8055c35dc858b07e6921a567a25a
