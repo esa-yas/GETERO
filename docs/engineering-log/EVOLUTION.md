@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8517 / 37897
+Progress: 8518 / 37897
 
-- `2023-06-08T08:34:46Z` — **Ava Chen**: docs: Clarify local development bootstrap steps
 - `2023-06-08T08:35:27Z` — **Jonah Blake**: Add initial Prisma schema for organizations
 - `2023-06-08T09:21:25Z` — **Grace Osei**: feat: Add refresh token rotation scaffold
 - `2023-06-08T09:36:29Z` — **Marcus Webb**: Fix password hash comparison timing leak path for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 8517 / 37897
 - `2023-06-09T08:45:29Z` — **Hannah Lind**: feat: Add RBAC middleware for protected routes across packages
 - `2023-06-09T09:09:30Z` — **Priya Nair**: feat: Add structured logging with request ids for multi-tenant path
 - `2023-06-09T10:04:10Z` — **Hannah Lind**: security: Rotate default JWT secrets in examples only after incident review
+- `2023-06-09T10:13:58Z` — **Theo Martin**: Update contributing guidelines for API modules (#9518)
