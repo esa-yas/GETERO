@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8513
-- when: 2023-06-09T08:11:42Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 8514
+- when: 2023-06-09T08:15:11Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
 - kind: feat
-- message: Add tenant context resolver from JWT claims behind feature flag
-- checksum: 3d9916ecaa68b4adcd547eb21fe9f7d1159142f322feb4964d0f72d271c8800c
+- message: Add login page and auth form validation in API gateway
+- checksum: 9d4bd2fdbf02cffbb049a54bb00b6a988459fbb3bc0625ffddfdc39a0c5068f8
