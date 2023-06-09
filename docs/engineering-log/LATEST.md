@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8508
-- when: 2023-06-09T03:30:54Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 8509
+- when: 2023-06-09T05:37:48Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: docs
-- message: Document multi-tenancy isolation rules
-- checksum: f681f36d5b6d244bb74f77a655996ff4fa1a05f6210aa3c7c46bc173015f9009
+- kind: chore
+- message: chore: Sync .env.example with new auth vars with better error codes
+- checksum: 5da0ed9b189eba85129b024acf19e90e550e12e57f81433e1b1d3987f9ba40e0
