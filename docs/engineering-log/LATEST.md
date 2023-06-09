@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8510
-- when: 2023-06-09T06:06:21Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 8511
+- when: 2023-06-09T06:37:26Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor error response envelope format
-- checksum: c32a5d1f3ad1ee90262163b96eadc85299220867f8425b60799adec96953d33f
+- kind: perf
+- message: perf: Reduce N+1 on team member listing
+- checksum: f1cbbbb111b4f15ed9b222cfc0d7bdd69a9df6ad8c399fd66f0220bc923ccc04
