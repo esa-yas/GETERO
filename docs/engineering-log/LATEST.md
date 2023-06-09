@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8520
-- when: 2023-06-09T10:45:23Z
+- commit_index: 8521
+- when: 2023-06-09T11:01:18Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix CORS credentials for local web origin with better error codes
-- checksum: 9d85f091fcb647eadcd315aaaaf5b325ac10df36f790051505e9a58e599e324d
+- kind: chore
+- message: Add prettier and editorconfig defaults
+- checksum: 3e9ec6adaa17b32b416bc769c2fba7c99dc19a85957a35285cf6e3fef170cf28
