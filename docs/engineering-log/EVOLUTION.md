@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8519 / 37897
+Progress: 8520 / 37897
 
-- `2023-06-08T09:21:25Z` — **Grace Osei**: feat: Add refresh token rotation scaffold
 - `2023-06-08T09:36:29Z` — **Marcus Webb**: Fix password hash comparison timing leak path for multi-tenant path
 - `2023-06-08T10:07:16Z` — **Kai Nakamura**: perf: Add composite index on users.email in API gateway
 - `2023-06-08T11:25:06Z` — **Diego Alvarez**: test: Add integration test for health endpoints
@@ -44,3 +43,4 @@ Progress: 8519 / 37897
 - `2023-06-09T10:04:10Z` — **Hannah Lind**: security: Rotate default JWT secrets in examples only after incident review
 - `2023-06-09T10:13:58Z` — **Theo Martin**: Update contributing guidelines for API modules (#9518)
 - `2023-06-09T10:24:34Z` — **Kai Nakamura**: Add refresh token rotation scaffold
+- `2023-06-09T10:45:23Z` — **Kai Nakamura**: Fix CORS credentials for local web origin with better error codes

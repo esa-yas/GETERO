@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8519
-- when: 2023-06-09T10:24:34Z
+- commit_index: 8520
+- when: 2023-06-09T10:45:23Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: feat
-- message: Add refresh token rotation scaffold
-- checksum: dc393dbf3c4e8cd2c2cb7ac20e311714862430fa71ba1ea7cb42b9154caab559
+- kind: fix
+- message: Fix CORS credentials for local web origin with better error codes
+- checksum: 9d85f091fcb647eadcd315aaaaf5b325ac10df36f790051505e9a58e599e324d
