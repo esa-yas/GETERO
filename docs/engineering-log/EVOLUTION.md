@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8533 / 37897
+Progress: 8534 / 37897
 
-- `2023-06-08T17:23:17Z` — **Theo Martin**: security: Add rate limiting to auth endpoints after incident review
 - `2023-06-08T17:23:31Z` — **Jonah Blake**: Fix prisma client singleton hot-reload leak
 - `2023-06-08T17:38:36Z` — **Priya Nair**: fix: Fix CORS credentials for local web origin
 - `2023-06-08T17:39:23Z` — **Ava Chen**: Fix prisma client singleton hot-reload leak
@@ -44,3 +43,4 @@ Progress: 8533 / 37897
 - `2023-06-09T15:39:01Z` — **Theo Martin**: Fix invite token expiry timezone bug
 - `2023-06-09T16:24:15Z` — **Hannah Lind**: fix: Fix CORS credentials for local web origin in API gateway
 - `2023-06-09T16:33:31Z` — **Grace Osei**: Adjust CI cache keys for node modules behind feature flag
+- `2023-06-09T16:36:38Z` — **Elena Rossi**: Reduce N+1 on team member listing
