@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8532
-- when: 2023-06-09T16:24:15Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 8533
+- when: 2023-06-09T16:33:31Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix CORS credentials for local web origin in API gateway
-- checksum: 8ec02440a7e3f4e791690f78f29924b42d5d522daa7ef911e1cd702fd7e29a4b
+- kind: chore
+- message: Adjust CI cache keys for node modules behind feature flag
+- checksum: 7ff1a543c65205d04b8773a733cba013f6b468b4bb316a32b702380abd7d5faa
