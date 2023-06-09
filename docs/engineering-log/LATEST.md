@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8514
-- when: 2023-06-09T08:15:11Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 8515
+- when: 2023-06-09T08:45:29Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
 - kind: feat
-- message: Add login page and auth form validation in API gateway
-- checksum: 9d4bd2fdbf02cffbb049a54bb00b6a988459fbb3bc0625ffddfdc39a0c5068f8
+- message: feat: Add RBAC middleware for protected routes across packages
+- checksum: a7ba8e6f9e1503c14654f74814575bf042f94ed4652df8cdd24150949157fb58
