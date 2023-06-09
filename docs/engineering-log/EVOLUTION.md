@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8521 / 37897
+Progress: 8522 / 37897
 
-- `2023-06-08T10:07:16Z` — **Kai Nakamura**: perf: Add composite index on users.email in API gateway
 - `2023-06-08T11:25:06Z` — **Diego Alvarez**: test: Add integration test for health endpoints
 - `2023-06-08T11:41:35Z` — **Priya Nair**: Fix invite token expiry timezone bug
 - `2023-06-08T13:48:05Z` — **Riley Brooks**: fix: Fix invite token expiry timezone bug behind feature flag
@@ -44,3 +43,4 @@ Progress: 8521 / 37897
 - `2023-06-09T10:24:34Z` — **Kai Nakamura**: Add refresh token rotation scaffold
 - `2023-06-09T10:45:23Z` — **Kai Nakamura**: Fix CORS credentials for local web origin with better error codes
 - `2023-06-09T11:01:18Z` — **Kai Nakamura**: Add prettier and editorconfig defaults
+- `2023-06-09T12:31:48Z` — **Grace Osei**: Add RBAC middleware for protected routes

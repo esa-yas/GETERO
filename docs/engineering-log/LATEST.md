@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8521
-- when: 2023-06-09T11:01:18Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 8522
+- when: 2023-06-09T12:31:48Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: chore
-- message: Add prettier and editorconfig defaults
-- checksum: 3e9ec6adaa17b32b416bc769c2fba7c99dc19a85957a35285cf6e3fef170cf28
+- kind: feat
+- message: Add RBAC middleware for protected routes
+- checksum: 5ad9d9404b6ed5155a8bf4111377db6ba115cea8f9011a007ad7a0af270918f5
