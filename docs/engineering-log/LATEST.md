@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8528
-- when: 2023-06-09T14:32:56Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 8529
+- when: 2023-06-09T14:40:19Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add user authentication registration endpoint for multi-tenant path
-- checksum: 6753497679a9ae92455f9f867f1b772b25547ace6be4229a417d2253940504d8
+- message: Add PostgreSQL docker compose service for multi-tenant path
+- checksum: e32b312b7278aa409658418860e407b4d034b92d1a26addcfc49bf8005346c84
