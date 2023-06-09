@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8523
-- when: 2023-06-09T12:41:07Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 8524
+- when: 2023-06-09T12:47:16Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Adjust CI cache keys for node modules
-- checksum: 49e508cd4a34c0dd0e310bad0a7ed19054b62831326b5887b454952064fa684b
+- kind: docs
+- message: docs: Document architecture decision for monorepo
+- checksum: 000175ff40ec845e90805a817d608c79176cff297dcbd0b8f78dfb8df6f23389
