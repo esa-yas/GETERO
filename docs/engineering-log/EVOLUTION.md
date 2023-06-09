@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8506 / 37897
+Progress: 8507 / 37897
 
-- `2023-06-07T17:04:00Z` — **Sofia Park**: Fix unique email constraint across tenants
 - `2023-06-07T17:09:14Z` — **Priya Nair**: Add unit tests for password hashing helpers for multi-tenant path
 - `2023-06-07T17:40:19Z` — **Priya Nair**: test: Add integration test for health endpoints
 - `2023-06-07T17:57:23Z` — **Priya Nair**: refactor: Refactor auth service into modular handlers (#9470)
@@ -44,3 +43,4 @@ Progress: 8506 / 37897
 - `2023-06-08T23:39:00Z` — **Kai Nakamura**: Add organization isolation query tests with better error codes
 - `2023-06-08T23:50:43Z` — **Hannah Lind**: Add environment config validation with zod
 - `2023-06-09T02:57:46Z` — **Hannah Lind**: Add login page and auth form validation for multi-tenant path
+- `2023-06-09T03:30:11Z` — **Priya Nair**: feat: Add tenant context resolver from JWT claims (#9507)

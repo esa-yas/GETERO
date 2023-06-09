@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8506
-- when: 2023-06-09T02:57:46Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 8507
+- when: 2023-06-09T03:30:11Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
 - kind: feat
-- message: Add login page and auth form validation for multi-tenant path
-- checksum: a1e0084aee134c88dac889e8e343b927ee373dc9d00a097efb269b8203d10c0a
+- message: feat: Add tenant context resolver from JWT claims (#9507)
+- checksum: 393edf91c19a26b75370ffcfb1f0b20a05b17300f91d993f8786362af2cbc970
