@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8525
-- when: 2023-06-09T13:20:14Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 8526
+- when: 2023-06-09T13:57:44Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Restructure packages shared types layout with better error codes
-- checksum: e27a28a39a46be461da4f3fa80ef0547e097625d1f3513f2f9c9540c565f591b
+- kind: docs
+- message: docs: Document architecture decision for monorepo in API gateway
+- checksum: 425692ba3a8ce3a76ad6d26e7baa42df5903a73f4f47e79e69910ecaa4e790af
