@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8524 / 37897
+Progress: 8525 / 37897
 
-- `2023-06-08T13:48:05Z` — **Riley Brooks**: fix: Fix invite token expiry timezone bug behind feature flag
 - `2023-06-08T14:28:20Z` — **Grace Osei**: Cache permission sets in request context (#9486)
 - `2023-06-08T14:52:07Z` — **Hannah Lind**: fix: Fix CORS credentials for local web origin
 - `2023-06-08T14:59:50Z` — **Amira Hassan**: Refactor auth service into modular handlers with better error codes
@@ -44,3 +43,4 @@ Progress: 8524 / 37897
 - `2023-06-09T12:31:48Z` — **Grace Osei**: Add RBAC middleware for protected routes
 - `2023-06-09T12:41:07Z` — **Priya Nair**: chore: Adjust CI cache keys for node modules
 - `2023-06-09T12:47:16Z` — **Jonah Blake**: docs: Document architecture decision for monorepo
+- `2023-06-09T13:20:14Z` — **Grace Osei**: refactor: Restructure packages shared types layout with better error codes
