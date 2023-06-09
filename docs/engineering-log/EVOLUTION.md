@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8531 / 37897
+Progress: 8532 / 37897
 
-- `2023-06-08T17:14:52Z` — **Priya Nair**: Upgrade TypeScript toolchain (#9492)
 - `2023-06-08T17:14:55Z` — **Leo Petrov**: Fix JWT expiry skew between api nodes
 - `2023-06-08T17:23:17Z` — **Theo Martin**: security: Add rate limiting to auth endpoints after incident review
 - `2023-06-08T17:23:31Z` — **Jonah Blake**: Fix prisma client singleton hot-reload leak
@@ -44,3 +43,4 @@ Progress: 8531 / 37897
 - `2023-06-09T14:40:19Z` — **Kai Nakamura**: Add PostgreSQL docker compose service for multi-tenant path
 - `2023-06-09T15:23:53Z` — **Riley Brooks**: fix: Fix JWT expiry skew between api nodes after incident review
 - `2023-06-09T15:39:01Z` — **Theo Martin**: Fix invite token expiry timezone bug
+- `2023-06-09T16:24:15Z` — **Hannah Lind**: fix: Fix CORS credentials for local web origin in API gateway

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8531
-- when: 2023-06-09T15:39:01Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 8532
+- when: 2023-06-09T16:24:15Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
 - kind: fix
-- message: Fix invite token expiry timezone bug
-- checksum: f5307f4c942777b9c21e607f7355ba12c7d5c9e76d0291f7da8abfbfe8f00f69
+- message: fix: Fix CORS credentials for local web origin in API gateway
+- checksum: 8ec02440a7e3f4e791690f78f29924b42d5d522daa7ef911e1cd702fd7e29a4b
