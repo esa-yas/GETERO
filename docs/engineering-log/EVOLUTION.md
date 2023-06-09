@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8507 / 37897
+Progress: 8508 / 37897
 
-- `2023-06-07T17:09:14Z` — **Priya Nair**: Add unit tests for password hashing helpers for multi-tenant path
 - `2023-06-07T17:40:19Z` — **Priya Nair**: test: Add integration test for health endpoints
 - `2023-06-07T17:57:23Z` — **Priya Nair**: refactor: Refactor auth service into modular handlers (#9470)
 - `2023-06-07T18:08:31Z` — **Sofia Park**: Extract pagination utility for list endpoints
@@ -44,3 +43,4 @@ Progress: 8507 / 37897
 - `2023-06-08T23:50:43Z` — **Hannah Lind**: Add environment config validation with zod
 - `2023-06-09T02:57:46Z` — **Hannah Lind**: Add login page and auth form validation for multi-tenant path
 - `2023-06-09T03:30:11Z` — **Priya Nair**: feat: Add tenant context resolver from JWT claims (#9507)
+- `2023-06-09T03:30:54Z` — **Priya Nair**: Document multi-tenancy isolation rules
