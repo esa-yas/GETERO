@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8518
-- when: 2023-06-09T10:13:58Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 8519
+- when: 2023-06-09T10:24:34Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: docs
-- message: Update contributing guidelines for API modules (#9518)
-- checksum: e0e2348efa482582b88dbbda660f3cd7aed5483d9ac43d296eda996f8c663cec
+- kind: feat
+- message: Add refresh token rotation scaffold
+- checksum: dc393dbf3c4e8cd2c2cb7ac20e311714862430fa71ba1ea7cb42b9154caab559
