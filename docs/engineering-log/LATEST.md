@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8529
-- when: 2023-06-09T14:40:19Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 8530
+- when: 2023-06-09T15:23:53Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: feat
-- message: Add PostgreSQL docker compose service for multi-tenant path
-- checksum: e32b312b7278aa409658418860e407b4d034b92d1a26addcfc49bf8005346c84
+- kind: fix
+- message: fix: Fix JWT expiry skew between api nodes after incident review
+- checksum: ba0ea7420dfd707f5d20f468ff62e676ce82b1b36f31ee4afb892d2ddd3e3dd4
