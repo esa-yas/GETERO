@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8545
-- when: 2023-06-10T11:49:26Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 8546
+- when: 2023-06-10T12:19:15Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix prisma client singleton hot-reload leak across packages
-- checksum: b772144eab24be1547966f01e86e90ba71eec45eed2e405c4c35ca2aec5d337d
+- kind: test
+- message: test: Add organization isolation query tests with better error codes
+- checksum: e6a07de02cad2d313709cd6f2a7f3a632a5dcc992dbd1a0750fcae5bcd443b95

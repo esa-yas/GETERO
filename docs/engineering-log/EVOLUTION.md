@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8545 / 37897
+Progress: 8546 / 37897
 
-- `2023-06-09T02:57:46Z` — **Hannah Lind**: Add login page and auth form validation for multi-tenant path
 - `2023-06-09T03:30:11Z` — **Priya Nair**: feat: Add tenant context resolver from JWT claims (#9507)
 - `2023-06-09T03:30:54Z` — **Priya Nair**: Document multi-tenancy isolation rules
 - `2023-06-09T05:37:48Z` — **Grace Osei**: chore: Sync .env.example with new auth vars with better error codes
@@ -44,3 +43,4 @@ Progress: 8545 / 37897
 - `2023-06-10T02:08:21Z` — **Sofia Park**: Add integration test for health endpoints behind feature flag
 - `2023-06-10T03:42:47Z` — **Marcus Webb**: Simplify organization repository queries across packages
 - `2023-06-10T11:49:26Z` — **Leo Petrov**: fix: Fix prisma client singleton hot-reload leak across packages
+- `2023-06-10T12:19:15Z` — **Jonah Blake**: test: Add organization isolation query tests with better error codes
