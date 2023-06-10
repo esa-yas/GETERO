@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8547 / 37897
+Progress: 8548 / 37897
 
-- `2023-06-09T03:30:54Z` — **Priya Nair**: Document multi-tenancy isolation rules
 - `2023-06-09T05:37:48Z` — **Grace Osei**: chore: Sync .env.example with new auth vars with better error codes
 - `2023-06-09T06:06:21Z` — **Marcus Webb**: refactor: Refactor error response envelope format
 - `2023-06-09T06:37:26Z` — **Diego Alvarez**: perf: Reduce N+1 on team member listing
@@ -44,3 +43,4 @@ Progress: 8547 / 37897
 - `2023-06-10T11:49:26Z` — **Leo Petrov**: fix: Fix prisma client singleton hot-reload leak across packages
 - `2023-06-10T12:19:15Z` — **Jonah Blake**: test: Add organization isolation query tests with better error codes
 - `2023-06-10T14:38:32Z` — **Riley Brooks**: Refactor error response envelope format in API gateway
+- `2023-06-10T19:26:09Z` — **Amira Hassan**: feat: Add Next.js app shell and routing behind feature flag
