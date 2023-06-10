@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8548
-- when: 2023-06-10T19:26:09Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 8549
+- when: 2023-06-10T20:39:04Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add Next.js app shell and routing behind feature flag
-- checksum: eb50789781c0df44468683d48b3602cae16c05e7e3e4104eb0e67ae43abe76e0
+- kind: security
+- message: Rotate default JWT secrets in examples only
+- checksum: 73b4c26ccae95176edcc3e79acc3c6d2452d6f3e7491153a6222bd731775e7d5
