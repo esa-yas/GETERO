@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8546
-- when: 2023-06-10T12:19:15Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 8547
+- when: 2023-06-10T14:38:32Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add organization isolation query tests with better error codes
-- checksum: e6a07de02cad2d313709cd6f2a7f3a632a5dcc992dbd1a0750fcae5bcd443b95
+- kind: refactor
+- message: Refactor error response envelope format in API gateway
+- checksum: 925bccc7578cb99e017afcd5f131074a77fbef33b9873bc09fa23ac41ff67d36
