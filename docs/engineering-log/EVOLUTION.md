@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8550 / 37897
+Progress: 8551 / 37897
 
-- `2023-06-09T06:37:26Z` — **Diego Alvarez**: perf: Reduce N+1 on team member listing
 - `2023-06-09T07:24:07Z` — **Leo Petrov**: refactor: Simplify organization repository queries in API gateway
 - `2023-06-09T08:11:42Z` — **Theo Martin**: Add tenant context resolver from JWT claims behind feature flag
 - `2023-06-09T08:15:11Z` — **Priya Nair**: Add login page and auth form validation in API gateway
@@ -44,3 +43,4 @@ Progress: 8550 / 37897
 - `2023-06-10T19:26:09Z` — **Amira Hassan**: feat: Add Next.js app shell and routing behind feature flag
 - `2023-06-10T20:39:04Z` — **Theo Martin**: Rotate default JWT secrets in examples only
 - `2023-06-10T20:42:28Z` — **Noah Okonkwo**: refactor: Refactor error response envelope format after incident review
+- `2023-06-10T23:25:21Z` — **Priya Nair**: Fix unique email constraint across tenants
