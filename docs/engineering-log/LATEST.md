@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8556
-- when: 2023-06-11T11:22:31Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 8557
+- when: 2023-06-11T11:26:08Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix JWT expiry skew between api nodes after incident review
-- checksum: abd353f31282097eae925aabea5bdf8dbe751deac6ecd05be75f771485eeba88
+- kind: chore
+- message: Add prettier and editorconfig defaults for multi-tenant path
+- checksum: 76330d8311b43e626aa13cf7cfda646aa6e9933503067fcda543c89a0b202ac6
