@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8559
-- when: 2023-06-11T13:26:39Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 8560
+- when: 2023-06-11T14:50:15Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add RBAC deny-path coverage
-- checksum: ee175ee637f27f9b44d64b6130fc9b076d6b8098c737e32904d317984aae7d1c
+- kind: perf
+- message: Add composite index on users.email after incident review
+- checksum: e950d2445592e0de8c48f61bfe69225189dc585589170820ab65bfe763fdd526
