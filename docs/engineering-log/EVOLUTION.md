@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8561 / 37897
+Progress: 8562 / 37897
 
-- `2023-06-09T12:31:48Z` — **Grace Osei**: Add RBAC middleware for protected routes
 - `2023-06-09T12:41:07Z` — **Priya Nair**: chore: Adjust CI cache keys for node modules
 - `2023-06-09T12:47:16Z` — **Jonah Blake**: docs: Document architecture decision for monorepo
 - `2023-06-09T13:20:14Z` — **Grace Osei**: refactor: Restructure packages shared types layout with better error codes
@@ -44,3 +43,4 @@ Progress: 8561 / 37897
 - `2023-06-11T13:26:39Z` — **Hannah Lind**: test: Add RBAC deny-path coverage
 - `2023-06-11T14:50:15Z` — **Kai Nakamura**: Add composite index on users.email after incident review
 - `2023-06-11T16:54:03Z` — **Diego Alvarez**: Fix CORS credentials for local web origin
+- `2023-06-11T18:18:57Z` — **Grace Osei**: Upgrade TypeScript toolchain across packages
