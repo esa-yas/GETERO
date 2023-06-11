@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8562
-- when: 2023-06-11T18:18:57Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 8563
+- when: 2023-06-11T20:01:19Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
 - kind: chore
-- message: Upgrade TypeScript toolchain across packages
-- checksum: 1032321f29eb9898d58374e1a3b52b46106d9d309728ccd0f19fa43ca15ba02b
+- message: chore: Pin pnpm workspace package versions behind feature flag
+- checksum: ee49951c048c07f6b93c398667e3650c8fbc581ed63a33a619dee2215e7690b0

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8562 / 37897
+Progress: 8563 / 37897
 
-- `2023-06-09T12:41:07Z` — **Priya Nair**: chore: Adjust CI cache keys for node modules
 - `2023-06-09T12:47:16Z` — **Jonah Blake**: docs: Document architecture decision for monorepo
 - `2023-06-09T13:20:14Z` — **Grace Osei**: refactor: Restructure packages shared types layout with better error codes
 - `2023-06-09T13:57:44Z` — **Amira Hassan**: docs: Document architecture decision for monorepo in API gateway
@@ -44,3 +43,4 @@ Progress: 8562 / 37897
 - `2023-06-11T14:50:15Z` — **Kai Nakamura**: Add composite index on users.email after incident review
 - `2023-06-11T16:54:03Z` — **Diego Alvarez**: Fix CORS credentials for local web origin
 - `2023-06-11T18:18:57Z` — **Grace Osei**: Upgrade TypeScript toolchain across packages
+- `2023-06-11T20:01:19Z` — **Noah Okonkwo**: chore: Pin pnpm workspace package versions behind feature flag
