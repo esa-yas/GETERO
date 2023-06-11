@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8565
-- when: 2023-06-11T20:46:10Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 8566
+- when: 2023-06-11T20:47:30Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Reduce N+1 on team member listing for multi-tenant path
-- checksum: 7ea0149d661780ee3d51bc4be25b6cff36ac7e19d1e0fafdfb98c0e261e4cf05
+- kind: feat
+- message: feat: Add organization create/list API (#9566)
+- checksum: 7dd5480cc776a67a524fa6277e8281768c7d5d8d3a2a6ea3a962be0900efbb20

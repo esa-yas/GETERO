@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8565 / 37897
+Progress: 8566 / 37897
 
-- `2023-06-09T13:57:44Z` — **Amira Hassan**: docs: Document architecture decision for monorepo in API gateway
 - `2023-06-09T14:18:32Z` — **Riley Brooks**: Add activity tracking event emitter
 - `2023-06-09T14:32:56Z` — **Hannah Lind**: feat: Add user authentication registration endpoint for multi-tenant path
 - `2023-06-09T14:40:19Z` — **Kai Nakamura**: Add PostgreSQL docker compose service for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 8565 / 37897
 - `2023-06-11T20:01:19Z` — **Noah Okonkwo**: chore: Pin pnpm workspace package versions behind feature flag
 - `2023-06-11T20:07:10Z` — **Elena Rossi**: Refactor error response envelope format
 - `2023-06-11T20:46:10Z` — **Hannah Lind**: perf: Reduce N+1 on team member listing for multi-tenant path
+- `2023-06-11T20:47:30Z` — **Kai Nakamura**: feat: Add organization create/list API (#9566)
