@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8552 / 37897
+Progress: 8553 / 37897
 
-- `2023-06-09T08:11:42Z` — **Theo Martin**: Add tenant context resolver from JWT claims behind feature flag
 - `2023-06-09T08:15:11Z` — **Priya Nair**: Add login page and auth form validation in API gateway
 - `2023-06-09T08:45:29Z` — **Hannah Lind**: feat: Add RBAC middleware for protected routes across packages
 - `2023-06-09T09:09:30Z` — **Priya Nair**: feat: Add structured logging with request ids for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 8552 / 37897
 - `2023-06-10T20:42:28Z` — **Noah Okonkwo**: refactor: Refactor error response envelope format after incident review
 - `2023-06-10T23:25:21Z` — **Priya Nair**: Fix unique email constraint across tenants
 - `2023-06-11T04:16:11Z` — **Marcus Webb**: docs: Document architecture decision for monorepo across packages
+- `2023-06-11T04:52:41Z` — **Noah Okonkwo**: security: Sanitize error messages in production mode in API gateway

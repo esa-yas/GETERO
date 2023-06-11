@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8552
-- when: 2023-06-11T04:16:11Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 8553
+- when: 2023-06-11T04:52:41Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Document architecture decision for monorepo across packages
-- checksum: 020d1c70833c6f4928dcd88ba545ea250336e255e2c0f921b42269eea6c0aa8e
+- kind: security
+- message: security: Sanitize error messages in production mode in API gateway
+- checksum: b7cbaf60985e84f151e991fa9f9e0e870d266477500226d1d6b7e2c8cbb3fbdc
