@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8553
-- when: 2023-06-11T04:52:41Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 8554
+- when: 2023-06-11T07:18:15Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: security
-- message: security: Sanitize error messages in production mode in API gateway
-- checksum: b7cbaf60985e84f151e991fa9f9e0e870d266477500226d1d6b7e2c8cbb3fbdc
+- kind: chore
+- message: chore: Sync .env.example with new auth vars
+- checksum: 9493cc0a126924f139fb1623c42a133c6778823295600173c38d3ae052eeabbb
