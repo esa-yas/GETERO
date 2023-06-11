@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8558 / 37897
+Progress: 8559 / 37897
 
-- `2023-06-09T10:24:34Z` — **Kai Nakamura**: Add refresh token rotation scaffold
 - `2023-06-09T10:45:23Z` — **Kai Nakamura**: Fix CORS credentials for local web origin with better error codes
 - `2023-06-09T11:01:18Z` — **Kai Nakamura**: Add prettier and editorconfig defaults
 - `2023-06-09T12:31:48Z` — **Grace Osei**: Add RBAC middleware for protected routes
@@ -44,3 +43,4 @@ Progress: 8558 / 37897
 - `2023-06-11T11:22:31Z` — **Noah Okonkwo**: fix: Fix JWT expiry skew between api nodes after incident review
 - `2023-06-11T11:26:08Z` — **Kai Nakamura**: Add prettier and editorconfig defaults for multi-tenant path
 - `2023-06-11T12:44:55Z` — **Hannah Lind**: security: Sanitize error messages in production mode
+- `2023-06-11T13:26:39Z` — **Hannah Lind**: test: Add RBAC deny-path coverage

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8558
-- when: 2023-06-11T12:44:55Z
+- commit_index: 8559
+- when: 2023-06-11T13:26:39Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: security
-- message: security: Sanitize error messages in production mode
-- checksum: 5f33dfe9f8859905f8022701c497ee9645a75cbacc7db37e917fce728761ac1f
+- kind: test
+- message: test: Add RBAC deny-path coverage
+- checksum: ee175ee637f27f9b44d64b6130fc9b076d6b8098c737e32904d317984aae7d1c
