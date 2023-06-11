@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8554
-- when: 2023-06-11T07:18:15Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 8555
+- when: 2023-06-11T07:41:28Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Sync .env.example with new auth vars
-- checksum: 9493cc0a126924f139fb1623c42a133c6778823295600173c38d3ae052eeabbb
+- kind: perf
+- message: Add composite index on users.email
+- checksum: 39ebd6a742430950bbf80a03c1592b44b8ef66fbd2c8e6b6df93b419acadfb3a
