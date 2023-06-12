@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8578 / 37897
+Progress: 8579 / 37897
 
-- `2023-06-09T19:50:35Z` — **Ava Chen**: feat: Add RBAC middleware for protected routes (#9539)
 - `2023-06-09T20:41:05Z` — **Jonah Blake**: Add activity tracking event emitter for multi-tenant path
 - `2023-06-09T21:38:49Z` — **Hannah Lind**: Fix unique email constraint across tenants (#9541)
 - `2023-06-09T23:38:23Z` — **Grace Osei**: Adjust CI cache keys for node modules
@@ -44,3 +43,4 @@ Progress: 8578 / 37897
 - `2023-06-12T09:59:16Z` — **Theo Martin**: Add RBAC deny-path coverage across packages
 - `2023-06-12T10:05:51Z` — **Hannah Lind**: Add RBAC deny-path coverage across packages
 - `2023-06-12T10:42:19Z` — **Marcus Webb**: chore: Upgrade TypeScript toolchain (#9578)
+- `2023-06-12T10:58:03Z` — **Marcus Webb**: test: Add unit tests for password hashing helpers behind feature flag
