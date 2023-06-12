@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8574 / 37897
+Progress: 8575 / 37897
 
-- `2023-06-09T16:48:37Z` — **Elena Rossi**: Add PostgreSQL docker compose service for multi-tenant path
 - `2023-06-09T18:16:43Z` — **Hannah Lind**: feat: Add monorepo workspace bootstrap
 - `2023-06-09T19:15:02Z` — **Kai Nakamura**: fix: Fix password hash comparison timing leak path
 - `2023-06-09T19:38:13Z` — **Hannah Lind**: test: Add unit tests for password hashing helpers
@@ -44,3 +43,4 @@ Progress: 8574 / 37897
 - `2023-06-12T07:58:19Z` — **Noah Okonkwo**: Add organization create/list API
 - `2023-06-12T08:33:38Z` — **Ava Chen**: Add tenant context resolver from JWT claims with better error codes
 - `2023-06-12T09:05:42Z` — **Grace Osei**: chore: Upgrade TypeScript toolchain in API gateway
+- `2023-06-12T09:34:24Z` — **Priya Nair**: docs: Document architecture decision for monorepo

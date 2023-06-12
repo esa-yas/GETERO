@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8574
-- when: 2023-06-12T09:05:42Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 8575
+- when: 2023-06-12T09:34:24Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Upgrade TypeScript toolchain in API gateway
-- checksum: b62f2c2177eccb847c060e23f2082a9bcc8a2132f4f05f7e72ac3026884472bd
+- kind: docs
+- message: docs: Document architecture decision for monorepo
+- checksum: d42913facff86e2bf95046bf597bc79f75b7dc5662b10436298761eb6fa8e383
