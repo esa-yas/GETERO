@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8580
-- when: 2023-06-12T11:42:57Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 8581
+- when: 2023-06-12T11:49:54Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Sync .env.example with new auth vars behind feature flag
-- checksum: e0e567c834e076d64476221bc2743a688e0c4a6a91769b17e45ebb61ca6f9c31
+- kind: refactor
+- message: refactor: Extract pagination utility for list endpoints
+- checksum: 6a7d3c4875384096b214bc047c7a0a37e681f59852066bb07ea3e2c4df11ad8f
