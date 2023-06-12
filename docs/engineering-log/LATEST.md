@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8595
-- when: 2023-06-12T18:30:55Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 8596
+- when: 2023-06-12T19:20:25Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Restructure packages shared types layout after incident review
-- checksum: 370fe9b328a64e15203e3800ac5be979aa0beef3cafb469d1e77874644dfad4f
+- kind: docs
+- message: Document architecture decision for monorepo after incident review
+- checksum: 8a35a34c9c459f6e17ef198b65d78b3b2f6bd372d8fe1f7ba9270d33294450ee
