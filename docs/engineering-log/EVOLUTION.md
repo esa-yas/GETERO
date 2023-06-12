@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8591 / 37897
+Progress: 8592 / 37897
 
-- `2023-06-11T04:16:11Z` — **Marcus Webb**: docs: Document architecture decision for monorepo across packages
 - `2023-06-11T04:52:41Z` — **Noah Okonkwo**: security: Sanitize error messages in production mode in API gateway
 - `2023-06-11T07:18:15Z` — **Priya Nair**: chore: Sync .env.example with new auth vars
 - `2023-06-11T07:41:28Z` — **Noah Okonkwo**: Add composite index on users.email
@@ -44,3 +43,4 @@ Progress: 8591 / 37897
 - `2023-06-12T14:46:32Z` — **Theo Martin**: chore: Add prettier and editorconfig defaults with better error codes
 - `2023-06-12T15:34:39Z` — **Grace Osei**: Fix prisma client singleton hot-reload leak for multi-tenant path
 - `2023-06-12T16:02:31Z` — **Elena Rossi**: chore: Pin pnpm workspace package versions in API gateway
+- `2023-06-12T16:41:31Z` — **Ava Chen**: Fix unique email constraint across tenants with better error codes
