@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8585 / 37897
+Progress: 8586 / 37897
 
-- `2023-06-10T12:19:15Z` — **Jonah Blake**: test: Add organization isolation query tests with better error codes
 - `2023-06-10T14:38:32Z` — **Riley Brooks**: Refactor error response envelope format in API gateway
 - `2023-06-10T19:26:09Z` — **Amira Hassan**: feat: Add Next.js app shell and routing behind feature flag
 - `2023-06-10T20:39:04Z` — **Theo Martin**: Rotate default JWT secrets in examples only
@@ -44,3 +43,4 @@ Progress: 8585 / 37897
 - `2023-06-12T13:12:54Z` — **Elena Rossi**: Pin pnpm workspace package versions (#9583)
 - `2023-06-12T13:17:21Z` — **Kai Nakamura**: security: Sanitize error messages in production mode with better error codes
 - `2023-06-12T13:30:10Z` — **Diego Alvarez**: docs: Document architecture decision for monorepo
+- `2023-06-12T13:54:08Z` — **Riley Brooks**: test: Add organization isolation query tests behind feature flag

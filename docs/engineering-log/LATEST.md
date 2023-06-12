@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8585
-- when: 2023-06-12T13:30:10Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 8586
+- when: 2023-06-12T13:54:08Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Document architecture decision for monorepo
-- checksum: 84b7852f0800e1a3e53472df99e5ce9c1d17a92563819c1dbb5c3edee5f4ca9f
+- kind: test
+- message: test: Add organization isolation query tests behind feature flag
+- checksum: 5a9a9aec3d2ff68f52da1f133832f15620a97d5d64c0b404678a4968b94e02f5
