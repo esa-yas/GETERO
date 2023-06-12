@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8599 / 37897
+Progress: 8600 / 37897
 
-- `2023-06-11T14:50:15Z` — **Kai Nakamura**: Add composite index on users.email after incident review
 - `2023-06-11T16:54:03Z` — **Diego Alvarez**: Fix CORS credentials for local web origin
 - `2023-06-11T18:18:57Z` — **Grace Osei**: Upgrade TypeScript toolchain across packages
 - `2023-06-11T20:01:19Z` — **Noah Okonkwo**: chore: Pin pnpm workspace package versions behind feature flag
@@ -44,3 +43,4 @@ Progress: 8599 / 37897
 - `2023-06-12T19:42:30Z` — **Amira Hassan**: refactor: Extract pagination utility for list endpoints
 - `2023-06-12T20:13:03Z` — **Priya Nair**: fix: Fix prisma client singleton hot-reload leak
 - `2023-06-12T20:36:08Z` — **Leo Petrov**: feat: Add RBAC middleware for protected routes in API gateway
+- `2023-06-12T20:51:45Z` — **Elena Rossi**: fix: Fix unique email constraint across tenants across packages

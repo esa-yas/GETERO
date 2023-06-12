@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8599
-- when: 2023-06-12T20:36:08Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 8600
+- when: 2023-06-12T20:51:45Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add RBAC middleware for protected routes in API gateway
-- checksum: d8592b0c320bd051aeb24f1fee229138b3a4a8034b6ac238bc38bab48be363a1
+- kind: fix
+- message: fix: Fix unique email constraint across tenants across packages
+- checksum: 0e146534fb9cc24dbeb03d23cbed0685f91553371b2fdc77400c8e5f8ca65423
