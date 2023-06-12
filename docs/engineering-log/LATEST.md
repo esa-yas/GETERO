@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8571
-- when: 2023-06-12T07:21:51Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 8572
+- when: 2023-06-12T07:58:19Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add OpenAPI swagger plugin registration
-- checksum: 3f965430699845b83bc67342a3436cdd29a8c00b69ccbd7e0a2a1592d050a128
+- message: Add organization create/list API
+- checksum: 0cfa4b818f64a73bf49660265371d76a6e5356d20e8897db47e636174ea549f2
