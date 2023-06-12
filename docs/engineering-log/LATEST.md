@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8567
-- when: 2023-06-12T02:21:07Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 8568
+- when: 2023-06-12T04:35:03Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Add prettier and editorconfig defaults
-- checksum: 7b1cc7051bd1ca3ea7399af9f41d0277fcefaf5ab1acdf9cb342fa6066e7a052
+- kind: test
+- message: Add unit tests for password hashing helpers
+- checksum: 58d57b3cbba9df6802dca1a1a55b358dfdde8023e156776f37cd65ed277d45b8
