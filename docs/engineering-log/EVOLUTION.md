@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8584 / 37897
+Progress: 8585 / 37897
 
-- `2023-06-10T11:49:26Z` — **Leo Petrov**: fix: Fix prisma client singleton hot-reload leak across packages
 - `2023-06-10T12:19:15Z` — **Jonah Blake**: test: Add organization isolation query tests with better error codes
 - `2023-06-10T14:38:32Z` — **Riley Brooks**: Refactor error response envelope format in API gateway
 - `2023-06-10T19:26:09Z` — **Amira Hassan**: feat: Add Next.js app shell and routing behind feature flag
@@ -44,3 +43,4 @@ Progress: 8584 / 37897
 - `2023-06-12T12:48:49Z` — **Marcus Webb**: Add monorepo workspace bootstrap with better error codes
 - `2023-06-12T13:12:54Z` — **Elena Rossi**: Pin pnpm workspace package versions (#9583)
 - `2023-06-12T13:17:21Z` — **Kai Nakamura**: security: Sanitize error messages in production mode with better error codes
+- `2023-06-12T13:30:10Z` — **Diego Alvarez**: docs: Document architecture decision for monorepo
