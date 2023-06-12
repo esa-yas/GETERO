@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8579
-- when: 2023-06-12T10:58:03Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 8580
+- when: 2023-06-12T11:42:57Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add unit tests for password hashing helpers behind feature flag
-- checksum: 8679f9fedc800d472b1dc57a8c94cb1a5f71e34106b0685f15494dbd719720d9
+- kind: chore
+- message: chore: Sync .env.example with new auth vars behind feature flag
+- checksum: e0e567c834e076d64476221bc2743a688e0c4a6a91769b17e45ebb61ca6f9c31
