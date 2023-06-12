@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8594 / 37897
+Progress: 8595 / 37897
 
-- `2023-06-11T07:41:28Z` — **Noah Okonkwo**: Add composite index on users.email
 - `2023-06-11T11:22:31Z` — **Noah Okonkwo**: fix: Fix JWT expiry skew between api nodes after incident review
 - `2023-06-11T11:26:08Z` — **Kai Nakamura**: Add prettier and editorconfig defaults for multi-tenant path
 - `2023-06-11T12:44:55Z` — **Hannah Lind**: security: Sanitize error messages in production mode
@@ -44,3 +43,4 @@ Progress: 8594 / 37897
 - `2023-06-12T16:41:31Z` — **Ava Chen**: Fix unique email constraint across tenants with better error codes
 - `2023-06-12T17:04:39Z` — **Diego Alvarez**: Add department model and CRUD routes after incident review
 - `2023-06-12T18:25:52Z` — **Jonah Blake**: feat: Add environment config validation with zod
+- `2023-06-12T18:30:55Z` — **Kai Nakamura**: refactor: Restructure packages shared types layout after incident review

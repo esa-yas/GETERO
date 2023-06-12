@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8594
-- when: 2023-06-12T18:25:52Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 8595
+- when: 2023-06-12T18:30:55Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add environment config validation with zod
-- checksum: 4026b07ec47ec57dd9b5679779917c54ca3a3cdc29f80c195b1c0808c7e9dc3c
+- kind: refactor
+- message: refactor: Restructure packages shared types layout after incident review
+- checksum: 370fe9b328a64e15203e3800ac5be979aa0beef3cafb469d1e77874644dfad4f
