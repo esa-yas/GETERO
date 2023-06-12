@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8587 / 37897
+Progress: 8588 / 37897
 
-- `2023-06-10T19:26:09Z` — **Amira Hassan**: feat: Add Next.js app shell and routing behind feature flag
 - `2023-06-10T20:39:04Z` — **Theo Martin**: Rotate default JWT secrets in examples only
 - `2023-06-10T20:42:28Z` — **Noah Okonkwo**: refactor: Refactor error response envelope format after incident review
 - `2023-06-10T23:25:21Z` — **Priya Nair**: Fix unique email constraint across tenants
@@ -44,3 +43,4 @@ Progress: 8587 / 37897
 - `2023-06-12T13:30:10Z` — **Diego Alvarez**: docs: Document architecture decision for monorepo
 - `2023-06-12T13:54:08Z` — **Riley Brooks**: test: Add organization isolation query tests behind feature flag
 - `2023-06-12T14:00:08Z` — **Hannah Lind**: test: Add unit tests for password hashing helpers after incident review
+- `2023-06-12T14:00:28Z` — **Hannah Lind**: perf: Cache permission sets in request context for multi-tenant path
