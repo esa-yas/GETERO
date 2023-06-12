@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8568
-- when: 2023-06-12T04:35:03Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 8569
+- when: 2023-06-12T05:39:20Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: test
-- message: Add unit tests for password hashing helpers
-- checksum: 58d57b3cbba9df6802dca1a1a55b358dfdde8023e156776f37cd65ed277d45b8
+- kind: feat
+- message: Add audit log table and write helper
+- checksum: 6e57302fa48dcc1bbfcf5e204955e343a8552ea3998d3f75eb5ba8d639aad598
