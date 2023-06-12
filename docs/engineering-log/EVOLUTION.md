@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8600 / 37897
+Progress: 8601 / 37897
 
-- `2023-06-11T16:54:03Z` — **Diego Alvarez**: Fix CORS credentials for local web origin
 - `2023-06-11T18:18:57Z` — **Grace Osei**: Upgrade TypeScript toolchain across packages
 - `2023-06-11T20:01:19Z` — **Noah Okonkwo**: chore: Pin pnpm workspace package versions behind feature flag
 - `2023-06-11T20:07:10Z` — **Elena Rossi**: Refactor error response envelope format
@@ -44,3 +43,4 @@ Progress: 8600 / 37897
 - `2023-06-12T20:13:03Z` — **Priya Nair**: fix: Fix prisma client singleton hot-reload leak
 - `2023-06-12T20:36:08Z` — **Leo Petrov**: feat: Add RBAC middleware for protected routes in API gateway
 - `2023-06-12T20:51:45Z` — **Elena Rossi**: fix: Fix unique email constraint across tenants across packages
+- `2023-06-12T21:57:52Z` — **Kai Nakamura**: fix: Fix JWT expiry skew between api nodes behind feature flag
