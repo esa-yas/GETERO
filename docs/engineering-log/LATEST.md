@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8597
-- when: 2023-06-12T19:42:30Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 8598
+- when: 2023-06-12T20:13:03Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Extract pagination utility for list endpoints
-- checksum: aa271553338d2c1dba9ca5ef1fcbdd30c057da39f472ef86dce0a439293ded24
+- kind: fix
+- message: fix: Fix prisma client singleton hot-reload leak
+- checksum: e333765ca0c4ef63e90ee42d3bc582ec6d125aab17f76d87c795cd40635eaa5c

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8597 / 37897
+Progress: 8598 / 37897
 
-- `2023-06-11T12:44:55Z` — **Hannah Lind**: security: Sanitize error messages in production mode
 - `2023-06-11T13:26:39Z` — **Hannah Lind**: test: Add RBAC deny-path coverage
 - `2023-06-11T14:50:15Z` — **Kai Nakamura**: Add composite index on users.email after incident review
 - `2023-06-11T16:54:03Z` — **Diego Alvarez**: Fix CORS credentials for local web origin
@@ -44,3 +43,4 @@ Progress: 8597 / 37897
 - `2023-06-12T18:30:55Z` — **Kai Nakamura**: refactor: Restructure packages shared types layout after incident review
 - `2023-06-12T19:20:25Z` — **Leo Petrov**: Document architecture decision for monorepo after incident review
 - `2023-06-12T19:42:30Z` — **Amira Hassan**: refactor: Extract pagination utility for list endpoints
+- `2023-06-12T20:13:03Z` — **Priya Nair**: fix: Fix prisma client singleton hot-reload leak
