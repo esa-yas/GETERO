@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8592 / 37897
+Progress: 8593 / 37897
 
-- `2023-06-11T04:52:41Z` — **Noah Okonkwo**: security: Sanitize error messages in production mode in API gateway
 - `2023-06-11T07:18:15Z` — **Priya Nair**: chore: Sync .env.example with new auth vars
 - `2023-06-11T07:41:28Z` — **Noah Okonkwo**: Add composite index on users.email
 - `2023-06-11T11:22:31Z` — **Noah Okonkwo**: fix: Fix JWT expiry skew between api nodes after incident review
@@ -44,3 +43,4 @@ Progress: 8592 / 37897
 - `2023-06-12T15:34:39Z` — **Grace Osei**: Fix prisma client singleton hot-reload leak for multi-tenant path
 - `2023-06-12T16:02:31Z` — **Elena Rossi**: chore: Pin pnpm workspace package versions in API gateway
 - `2023-06-12T16:41:31Z` — **Ava Chen**: Fix unique email constraint across tenants with better error codes
+- `2023-06-12T17:04:39Z` — **Diego Alvarez**: Add department model and CRUD routes after incident review
