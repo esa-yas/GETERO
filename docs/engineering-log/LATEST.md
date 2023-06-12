@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8593
-- when: 2023-06-12T17:04:39Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 8594
+- when: 2023-06-12T18:25:52Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
 - kind: feat
-- message: Add department model and CRUD routes after incident review
-- checksum: d0c6db8e886b6a5b6a6dfea17baa81031727e8ea9bd14f56f2d734ec0d6c6e93
+- message: feat: Add environment config validation with zod
+- checksum: 4026b07ec47ec57dd9b5679779917c54ca3a3cdc29f80c195b1c0808c7e9dc3c
