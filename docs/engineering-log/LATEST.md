@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8583
-- when: 2023-06-12T13:12:54Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 8584
+- when: 2023-06-12T13:17:21Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: chore
-- message: Pin pnpm workspace package versions (#9583)
-- checksum: a68509fd5c2d7dd83f26203a0eed889437cc2183b5e563c721aa8ced8fdc1238
+- kind: security
+- message: security: Sanitize error messages in production mode with better error codes
+- checksum: c4ab42690564cf8ce7e0bc54da363e8affdbc1626456d32f7cc119fca8426751
