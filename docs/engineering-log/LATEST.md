@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8596
-- when: 2023-06-12T19:20:25Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 8597
+- when: 2023-06-12T19:42:30Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: docs
-- message: Document architecture decision for monorepo after incident review
-- checksum: 8a35a34c9c459f6e17ef198b65d78b3b2f6bd372d8fe1f7ba9270d33294450ee
+- kind: refactor
+- message: refactor: Extract pagination utility for list endpoints
+- checksum: aa271553338d2c1dba9ca5ef1fcbdd30c057da39f472ef86dce0a439293ded24
