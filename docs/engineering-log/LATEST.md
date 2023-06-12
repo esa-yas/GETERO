@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8569
-- when: 2023-06-12T05:39:20Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 8570
+- when: 2023-06-12T06:14:59Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: feat
-- message: Add audit log table and write helper
-- checksum: 6e57302fa48dcc1bbfcf5e204955e343a8552ea3998d3f75eb5ba8d639aad598
+- kind: chore
+- message: chore: Add prettier and editorconfig defaults behind feature flag
+- checksum: 18d6bd5d2391b03ac82e8d4e4b741fec9e552b37bb2ecc7df5bf48b3bd66532b
