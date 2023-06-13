@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8618 / 37897
+Progress: 8619 / 37897
 
-- `2023-06-12T10:58:03Z` — **Marcus Webb**: test: Add unit tests for password hashing helpers behind feature flag
 - `2023-06-12T11:42:57Z` — **Jonah Blake**: chore: Sync .env.example with new auth vars behind feature flag
 - `2023-06-12T11:49:54Z` — **Diego Alvarez**: refactor: Extract pagination utility for list endpoints
 - `2023-06-12T12:48:49Z` — **Marcus Webb**: Add monorepo workspace bootstrap with better error codes
@@ -44,3 +43,4 @@ Progress: 8618 / 37897
 - `2023-06-13T13:31:49Z` — **Elena Rossi**: feat: Add role and permission seed data after incident review
 - `2023-06-13T13:43:33Z` — **Riley Brooks**: chore: Add prettier and editorconfig defaults behind feature flag
 - `2023-06-13T14:12:52Z` — **Priya Nair**: refactor: Restructure packages shared types layout for multi-tenant path
+- `2023-06-13T15:35:30Z` — **Priya Nair**: fix: Fix JWT expiry skew between api nodes for multi-tenant path
