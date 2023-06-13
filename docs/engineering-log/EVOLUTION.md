@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8625 / 37897
+Progress: 8626 / 37897
 
-- `2023-06-12T13:54:08Z` — **Riley Brooks**: test: Add organization isolation query tests behind feature flag
 - `2023-06-12T14:00:08Z` — **Hannah Lind**: test: Add unit tests for password hashing helpers after incident review
 - `2023-06-12T14:00:28Z` — **Hannah Lind**: perf: Cache permission sets in request context for multi-tenant path
 - `2023-06-12T14:46:32Z` — **Theo Martin**: chore: Add prettier and editorconfig defaults with better error codes
@@ -44,3 +43,4 @@ Progress: 8625 / 37897
 - `2023-06-13T17:52:22Z` — **Diego Alvarez**: Add monorepo workspace bootstrap (#9623)
 - `2023-06-13T18:46:57Z` — **Hannah Lind**: chore: Adjust CI cache keys for node modules
 - `2023-06-13T19:15:28Z` — **Ava Chen**: perf: Add composite index on users.email across packages
+- `2023-06-13T20:04:05Z` — **Amira Hassan**: Add ADR for JWT session strategy after incident review
