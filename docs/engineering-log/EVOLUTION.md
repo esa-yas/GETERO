@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8612 / 37897
+Progress: 8613 / 37897
 
-- `2023-06-12T08:33:38Z` — **Ava Chen**: Add tenant context resolver from JWT claims with better error codes
 - `2023-06-12T09:05:42Z` — **Grace Osei**: chore: Upgrade TypeScript toolchain in API gateway
 - `2023-06-12T09:34:24Z` — **Priya Nair**: docs: Document architecture decision for monorepo
 - `2023-06-12T09:59:16Z` — **Theo Martin**: Add RBAC deny-path coverage across packages
@@ -44,3 +43,4 @@ Progress: 8612 / 37897
 - `2023-06-13T09:58:27Z` — **Ava Chen**: feat: Add monorepo workspace bootstrap in API gateway
 - `2023-06-13T10:08:58Z` — **Amira Hassan**: chore: Add prettier and editorconfig defaults in API gateway
 - `2023-06-13T11:23:40Z` — **Amira Hassan**: Add initial Prisma schema for organizations behind feature flag
+- `2023-06-13T11:52:55Z` — **Priya Nair**: Pin pnpm workspace package versions
