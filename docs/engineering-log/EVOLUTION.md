@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8614 / 37897
+Progress: 8615 / 37897
 
-- `2023-06-12T09:34:24Z` — **Priya Nair**: docs: Document architecture decision for monorepo
 - `2023-06-12T09:59:16Z` — **Theo Martin**: Add RBAC deny-path coverage across packages
 - `2023-06-12T10:05:51Z` — **Hannah Lind**: Add RBAC deny-path coverage across packages
 - `2023-06-12T10:42:19Z` — **Marcus Webb**: chore: Upgrade TypeScript toolchain (#9578)
@@ -44,3 +43,4 @@ Progress: 8614 / 37897
 - `2023-06-13T11:23:40Z` — **Amira Hassan**: Add initial Prisma schema for organizations behind feature flag
 - `2023-06-13T11:52:55Z` — **Priya Nair**: Pin pnpm workspace package versions
 - `2023-06-13T12:15:44Z` — **Theo Martin**: Extract pagination utility for list endpoints
+- `2023-06-13T12:43:38Z` — **Priya Nair**: refactor: Simplify organization repository queries in API gateway
