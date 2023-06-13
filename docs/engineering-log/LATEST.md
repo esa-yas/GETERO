@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8617
-- when: 2023-06-13T13:43:33Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 8618
+- when: 2023-06-13T14:12:52Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Add prettier and editorconfig defaults behind feature flag
-- checksum: 82ef2ff9c5d165c18162ec1be5fdf36ff0470a1817ed2033d6377864c4d1f0a2
+- kind: refactor
+- message: refactor: Restructure packages shared types layout for multi-tenant path
+- checksum: 0f662cf22841c9ecd01c30c4d6aac8b2d044896d1627f21bbad29916a1dadd67
