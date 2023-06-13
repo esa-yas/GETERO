@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8606 / 37897
+Progress: 8607 / 37897
 
-- `2023-06-12T02:21:07Z` — **Elena Rossi**: chore: Add prettier and editorconfig defaults
 - `2023-06-12T04:35:03Z` — **Hannah Lind**: Add unit tests for password hashing helpers
 - `2023-06-12T05:39:20Z` — **Priya Nair**: Add audit log table and write helper
 - `2023-06-12T06:14:59Z` — **Riley Brooks**: chore: Add prettier and editorconfig defaults behind feature flag
@@ -44,3 +43,4 @@ Progress: 8606 / 37897
 - `2023-06-13T06:34:35Z` — **Grace Osei**: fix: Fix unique email constraint across tenants
 - `2023-06-13T07:34:05Z` — **Leo Petrov**: Add team membership association table
 - `2023-06-13T08:03:07Z` — **Jonah Blake**: Document multi-tenancy isolation rules
+- `2023-06-13T08:21:39Z` — **Sofia Park**: fix: Fix unique email constraint across tenants after incident review
