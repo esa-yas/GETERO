@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8610
-- when: 2023-06-13T09:58:27Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 8611
+- when: 2023-06-13T10:08:58Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add monorepo workspace bootstrap in API gateway
-- checksum: 20de7e40e9b8d5be2f9a769a76822396640e3ea0bee2643c5bc12b63b91fd558
+- kind: chore
+- message: chore: Add prettier and editorconfig defaults in API gateway
+- checksum: 78e0f474269c719f1f60e3cd38ab3685795342526c5306ebb43512b443223f7b
