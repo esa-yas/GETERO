@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8608
-- when: 2023-06-13T09:08:53Z
+- commit_index: 8609
+- when: 2023-06-13T09:57:12Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add tenant context resolver from JWT claims for multi-tenant path
-- checksum: 6d0e2d4f29d5a3ff2675b3f419bf3e772c0659d4bc9af311d1b73d2efc105263
+- kind: refactor
+- message: Refactor auth service into modular handlers
+- checksum: 09bc24a5fef5c10aaf98b8931ba265e250bc535a072eb1d9122d9e60b667f5f4

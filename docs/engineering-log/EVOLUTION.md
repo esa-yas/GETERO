@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8608 / 37897
+Progress: 8609 / 37897
 
-- `2023-06-12T05:39:20Z` — **Priya Nair**: Add audit log table and write helper
 - `2023-06-12T06:14:59Z` — **Riley Brooks**: chore: Add prettier and editorconfig defaults behind feature flag
 - `2023-06-12T07:21:51Z` — **Riley Brooks**: feat: Add OpenAPI swagger plugin registration
 - `2023-06-12T07:58:19Z` — **Noah Okonkwo**: Add organization create/list API
@@ -44,3 +43,4 @@ Progress: 8608 / 37897
 - `2023-06-13T08:03:07Z` — **Jonah Blake**: Document multi-tenancy isolation rules
 - `2023-06-13T08:21:39Z` — **Sofia Park**: fix: Fix unique email constraint across tenants after incident review
 - `2023-06-13T09:08:53Z` — **Leo Petrov**: feat: Add tenant context resolver from JWT claims for multi-tenant path
+- `2023-06-13T09:57:12Z` — **Leo Petrov**: Refactor auth service into modular handlers
