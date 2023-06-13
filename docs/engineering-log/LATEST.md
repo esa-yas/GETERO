@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8613
-- when: 2023-06-13T11:52:55Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 8614
+- when: 2023-06-13T12:15:44Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: chore
-- message: Pin pnpm workspace package versions
-- checksum: 36570bc4657bb1b813d498ea732c2170f19a217c3284b70f722821e9bd9b9fcb
+- kind: refactor
+- message: Extract pagination utility for list endpoints
+- checksum: f7aadb28c47317a4624c6bee2499dac4189d06e28120bb70e984c74381db54d3
