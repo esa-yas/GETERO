@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8624
-- when: 2023-06-13T18:46:57Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 8625
+- when: 2023-06-13T19:15:28Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Adjust CI cache keys for node modules
-- checksum: afc1ce431326068db32c0b2455e6e3a74b876fc5e6cc25ff0cbfc653ae36a030
+- kind: perf
+- message: perf: Add composite index on users.email across packages
+- checksum: c3db499f4c1ac4ae479f93d4f23d03c2d8032e8491b5b3c592558bf49142c0a0
