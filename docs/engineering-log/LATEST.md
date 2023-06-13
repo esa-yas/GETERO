@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8626
-- when: 2023-06-13T20:04:05Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 8627
+- when: 2023-06-13T22:03:02Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: docs
-- message: Add ADR for JWT session strategy after incident review
-- checksum: 15f702f325c3f359c2adc2bde399a898c835ffe048facb971d31be68c505cc17
+- kind: refactor
+- message: refactor: Refactor auth service into modular handlers
+- checksum: b1e480f09e7eda72063ea9e5cd31b5ea395d528c10ffdb7b8005c3e7c2bd198c
