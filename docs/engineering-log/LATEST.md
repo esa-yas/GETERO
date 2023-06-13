@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8621
-- when: 2023-06-13T17:11:02Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 8622
+- when: 2023-06-13T17:30:00Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix session refresh race on concurrent tabs for multi-tenant path
-- checksum: 5d62dedd48d97ebe170ce8c8c96a61fa8fa21a9d7392f3a927202760e3922c3b
+- kind: refactor
+- message: refactor: Refactor tenant middleware shared helper (#9622)
+- checksum: 39e654ab04ceaaf9f3251f040eee91c5152d5d733dc34f11b626037630783b19
