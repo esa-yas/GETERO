@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8622 / 37897
+Progress: 8623 / 37897
 
-- `2023-06-12T13:12:54Z` — **Elena Rossi**: Pin pnpm workspace package versions (#9583)
 - `2023-06-12T13:17:21Z` — **Kai Nakamura**: security: Sanitize error messages in production mode with better error codes
 - `2023-06-12T13:30:10Z` — **Diego Alvarez**: docs: Document architecture decision for monorepo
 - `2023-06-12T13:54:08Z` — **Riley Brooks**: test: Add organization isolation query tests behind feature flag
@@ -44,3 +43,4 @@ Progress: 8622 / 37897
 - `2023-06-13T16:13:28Z` — **Amira Hassan**: fix: Fix password hash comparison timing leak path with better error codes
 - `2023-06-13T17:11:02Z` — **Amira Hassan**: fix: Fix session refresh race on concurrent tabs for multi-tenant path
 - `2023-06-13T17:30:00Z` — **Kai Nakamura**: refactor: Refactor tenant middleware shared helper (#9622)
+- `2023-06-13T17:52:22Z` — **Diego Alvarez**: Add monorepo workspace bootstrap (#9623)

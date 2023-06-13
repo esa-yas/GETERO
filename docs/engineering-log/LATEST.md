@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8622
-- when: 2023-06-13T17:30:00Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 8623
+- when: 2023-06-13T17:52:22Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor tenant middleware shared helper (#9622)
-- checksum: 39e654ab04ceaaf9f3251f040eee91c5152d5d733dc34f11b626037630783b19
+- kind: feat
+- message: Add monorepo workspace bootstrap (#9623)
+- checksum: 4af7eec0a7295cbc631335871aeb47c0c345d18203965e6c3a3af312bb483aaa
