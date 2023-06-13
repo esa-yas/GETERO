@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8619
-- when: 2023-06-13T15:35:30Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 8620
+- when: 2023-06-13T16:13:28Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
 - kind: fix
-- message: fix: Fix JWT expiry skew between api nodes for multi-tenant path
-- checksum: d49453bed5f79ebb2ccfc24e039b3757020c9bf5f1389b38f5457bb525366b3d
+- message: fix: Fix password hash comparison timing leak path with better error codes
+- checksum: 2d322085aceb5b3e37cc06c7574e9c199198be072ad7d3afc08e974da4e847cd
