@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8611
-- when: 2023-06-13T10:08:58Z
+- commit_index: 8612
+- when: 2023-06-13T11:23:40Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Add prettier and editorconfig defaults in API gateway
-- checksum: 78e0f474269c719f1f60e3cd38ab3685795342526c5306ebb43512b443223f7b
+- kind: feat
+- message: Add initial Prisma schema for organizations behind feature flag
+- checksum: 2061f040ec3ee9a3067131a1f8742eaa151c3b9fac1c7974560f9c74399e942c
