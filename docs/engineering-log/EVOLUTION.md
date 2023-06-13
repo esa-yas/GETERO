@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8604 / 37897
+Progress: 8605 / 37897
 
-- `2023-06-11T20:46:10Z` — **Hannah Lind**: perf: Reduce N+1 on team member listing for multi-tenant path
 - `2023-06-11T20:47:30Z` — **Kai Nakamura**: feat: Add organization create/list API (#9566)
 - `2023-06-12T02:21:07Z` — **Elena Rossi**: chore: Add prettier and editorconfig defaults
 - `2023-06-12T04:35:03Z` — **Hannah Lind**: Add unit tests for password hashing helpers
@@ -44,3 +43,4 @@ Progress: 8604 / 37897
 - `2023-06-12T23:22:25Z` — **Kai Nakamura**: test: Add organization isolation query tests in API gateway
 - `2023-06-13T05:51:09Z` — **Ava Chen**: test: Add integration test for health endpoints
 - `2023-06-13T06:34:35Z` — **Grace Osei**: fix: Fix unique email constraint across tenants
+- `2023-06-13T07:34:05Z` — **Leo Petrov**: Add team membership association table
