@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8630
-- when: 2023-06-14T01:42:22Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 8631
+- when: 2023-06-14T01:52:48Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: docs
-- message: Document architecture decision for monorepo across packages
-- checksum: b7a826da89510a39696199ee6507fa305d6f0a073b5cbdbc81a9ff7d73913a8a
+- kind: chore
+- message: chore: Adjust CI cache keys for node modules
+- checksum: 29912237346f1944cb9e3854e53c26ad7a827e592933a208bd16ef5c4917bb31
