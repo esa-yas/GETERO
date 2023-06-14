@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8646
-- when: 2023-06-14T12:17:29Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 8647
+- when: 2023-06-14T12:21:59Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add RBAC deny-path coverage
-- checksum: 086c61de8071f17e09e36cbe9e117db4cd959c5a023f25f504fba99c9b4f7c4b
+- kind: perf
+- message: perf: Add composite index on users.email (#9647)
+- checksum: c5598a8eb1bb0be2dfc3d02d752dec4968ddd3bfb5fbf327f831fffaa89a2a59

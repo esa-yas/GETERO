@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8646 / 37897
+Progress: 8647 / 37897
 
-- `2023-06-13T08:21:39Z` — **Sofia Park**: fix: Fix unique email constraint across tenants after incident review
 - `2023-06-13T09:08:53Z` — **Leo Petrov**: feat: Add tenant context resolver from JWT claims for multi-tenant path
 - `2023-06-13T09:57:12Z` — **Leo Petrov**: Refactor auth service into modular handlers
 - `2023-06-13T09:58:27Z` — **Ava Chen**: feat: Add monorepo workspace bootstrap in API gateway
@@ -44,3 +43,4 @@ Progress: 8646 / 37897
 - `2023-06-14T12:07:55Z` — **Ava Chen**: Add unit tests for password hashing helpers (#9644)
 - `2023-06-14T12:13:05Z` — **Amira Hassan**: chore: Upgrade TypeScript toolchain
 - `2023-06-14T12:17:29Z` — **Ava Chen**: test: Add RBAC deny-path coverage
+- `2023-06-14T12:21:59Z` — **Leo Petrov**: perf: Add composite index on users.email (#9647)
