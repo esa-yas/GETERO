@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8655
-- when: 2023-06-14T14:52:38Z
+- commit_index: 8656
+- when: 2023-06-14T15:01:14Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add user authentication registration endpoint
-- checksum: 5e2d39a2d5971e5304e867c06f55cb2559fe2bd0f6206cc0b30d2e4e703546a3
+- kind: fix
+- message: Fix unique email constraint across tenants
+- checksum: 6731a5c1dbd8d0429d74ad7e6ca970b9b8ef054c7af74b7a8dda4b73845ada6d
