@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8639
-- when: 2023-06-14T11:24:01Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 8640
+- when: 2023-06-14T11:29:48Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add unit tests for password hashing helpers (#9639)
-- checksum: addf47d887d873fe41ec7c11e277bfc20d4a2dcf99822463000ef0c20c0d8ee5
+- kind: feat
+- message: feat: Add health check endpoints for API in API gateway
+- checksum: c8b8c4f247f26e589c1b1ac87a72aa4d5c55a72d6cc0489a15297e08c3464993
