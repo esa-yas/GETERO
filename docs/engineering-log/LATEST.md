@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8659
-- when: 2023-06-14T17:43:29Z
+- commit_index: 8660
+- when: 2023-06-14T18:03:09Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: feat
-- message: Add audit log table and write helper across packages
-- checksum: 2f5936ae1932faa5c8e1e847e8c011eae7368bb5eea69eeb5d38df5136c61a2b
+- kind: fix
+- message: Fix unique email constraint across tenants across packages
+- checksum: e96434eeb88b45f957e01c02d9a636ec3f5e2b2d165c127f3e63c22c7ce01306

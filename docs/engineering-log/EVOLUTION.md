@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8659 / 37897
+Progress: 8660 / 37897
 
-- `2023-06-13T16:13:28Z` — **Amira Hassan**: fix: Fix password hash comparison timing leak path with better error codes
 - `2023-06-13T17:11:02Z` — **Amira Hassan**: fix: Fix session refresh race on concurrent tabs for multi-tenant path
 - `2023-06-13T17:30:00Z` — **Kai Nakamura**: refactor: Refactor tenant middleware shared helper (#9622)
 - `2023-06-13T17:52:22Z` — **Diego Alvarez**: Add monorepo workspace bootstrap (#9623)
@@ -44,3 +43,4 @@ Progress: 8659 / 37897
 - `2023-06-14T15:23:10Z` — **Priya Nair**: feat: Add audit log table and write helper after incident review
 - `2023-06-14T15:32:54Z` — **Riley Brooks**: Add login page and auth form validation
 - `2023-06-14T17:43:29Z` — **Diego Alvarez**: Add audit log table and write helper across packages
+- `2023-06-14T18:03:09Z` — **Diego Alvarez**: Fix unique email constraint across tenants across packages
