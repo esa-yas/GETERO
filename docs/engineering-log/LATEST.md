@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8634
-- when: 2023-06-14T07:00:20Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 8635
+- when: 2023-06-14T07:14:54Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: test
-- message: Add organization isolation query tests (#9634)
-- checksum: 6933e60315c0227da455e6a68fdcadb69cd07eab551eb24c0a719b93260915b8
+- kind: docs
+- message: Document architecture decision for monorepo
+- checksum: 3b879fe8d020f54738e8f8ebd6fb761de40e05ddcac8e66c99b14f92244ac3c7
