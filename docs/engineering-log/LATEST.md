@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8667
-- when: 2023-06-14T20:04:46Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 8668
+- when: 2023-06-14T23:13:08Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
 - kind: test
-- message: Add RBAC deny-path coverage for multi-tenant path
-- checksum: a49cc5b0b93852079a92a3c3532cf3200a5356686c92204b05dd74c9932b7c2a
+- message: test: Add organization isolation query tests with better error codes
+- checksum: cb0c443f491f1a994c1d32b4f38147f489c2a7c05a5b66d699268e4970c91a56
