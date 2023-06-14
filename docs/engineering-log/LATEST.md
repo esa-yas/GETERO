@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8636
-- when: 2023-06-14T07:20:13Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 8637
+- when: 2023-06-14T09:37:17Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix JWT expiry skew between api nodes
-- checksum: 1f9c80c1319a9c9ed5123808c88813c1bc8b46965f8f7601ef60c2ffe0d71d3c
+- kind: docs
+- message: docs: Update contributing guidelines for API modules
+- checksum: 23f2f9aac7fccbbc4d5b3e1ece3d5a0c1fc270c7af5be2981cdbfcfe7b29226d
