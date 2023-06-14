@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8649
-- when: 2023-06-14T13:35:44Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 8650
+- when: 2023-06-14T14:08:19Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
 - kind: refactor
-- message: Refactor auth service into modular handlers
-- checksum: db3f85018c354b00945a59499e781ef290fb0140556fed4acf987e5bff6f4f75
+- message: Simplify organization repository queries with better error codes
+- checksum: 6b07be2ae01ee815b3a7005be7fb1cc20c4dbc836ec23d60564bb265bb6fd20e
