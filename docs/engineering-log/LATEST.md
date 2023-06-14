@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8650
-- when: 2023-06-14T14:08:19Z
+- commit_index: 8651
+- when: 2023-06-14T14:17:54Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: refactor
-- message: Simplify organization repository queries with better error codes
-- checksum: 6b07be2ae01ee815b3a7005be7fb1cc20c4dbc836ec23d60564bb265bb6fd20e
+- kind: security
+- message: Sanitize error messages in production mode
+- checksum: 9a57f6e3f613f52a28b39d0689fda16d58be5219a4d867e0659ec2c3640c0e8c
