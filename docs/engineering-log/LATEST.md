@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8663
-- when: 2023-06-14T18:55:32Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 8664
+- when: 2023-06-14T19:17:44Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: docs
-- message: Document multi-tenancy isolation rules across packages
-- checksum: ee65a65813aa05fa2d0a40a0763fea6e9eb9a114fe52e82ee53d35b11407d368
+- kind: feat
+- message: Add initial Prisma schema for organizations behind feature flag
+- checksum: a877d87e0fba77afb56e86c02149d37ea80d1f89634334e30b71037401276df5
