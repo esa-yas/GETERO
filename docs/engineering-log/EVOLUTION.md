@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8637 / 37897
+Progress: 8638 / 37897
 
-- `2023-06-12T20:13:03Z` — **Priya Nair**: fix: Fix prisma client singleton hot-reload leak
 - `2023-06-12T20:36:08Z` — **Leo Petrov**: feat: Add RBAC middleware for protected routes in API gateway
 - `2023-06-12T20:51:45Z` — **Elena Rossi**: fix: Fix unique email constraint across tenants across packages
 - `2023-06-12T21:57:52Z` — **Kai Nakamura**: fix: Fix JWT expiry skew between api nodes behind feature flag
@@ -44,3 +43,4 @@ Progress: 8637 / 37897
 - `2023-06-14T07:14:54Z` — **Grace Osei**: Document architecture decision for monorepo
 - `2023-06-14T07:20:13Z` — **Theo Martin**: fix: Fix JWT expiry skew between api nodes
 - `2023-06-14T09:37:17Z` — **Diego Alvarez**: docs: Update contributing guidelines for API modules
+- `2023-06-14T11:12:24Z` — **Theo Martin**: fix: Fix organizationId null on first login for multi-tenant path
