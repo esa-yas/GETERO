@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8666
-- when: 2023-06-14T19:31:57Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 8667
+- when: 2023-06-14T20:04:46Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: perf
-- message: Optimize organization membership lookup across packages
-- checksum: b468d777c61034825ee5103b931774fed4c826fbd88fa301957d73d4c8805bbc
+- kind: test
+- message: Add RBAC deny-path coverage for multi-tenant path
+- checksum: a49cc5b0b93852079a92a3c3532cf3200a5356686c92204b05dd74c9932b7c2a
