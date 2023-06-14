@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8660
-- when: 2023-06-14T18:03:09Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 8661
+- when: 2023-06-14T18:32:29Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix unique email constraint across tenants across packages
-- checksum: e96434eeb88b45f957e01c02d9a636ec3f5e2b2d165c127f3e63c22c7ce01306
+- kind: refactor
+- message: Refactor error response envelope format for multi-tenant path
+- checksum: 75259c6ccbd3b14c6f916f84d394c9d145cd75e5d8c3672f0b5ab252736eb5c2
