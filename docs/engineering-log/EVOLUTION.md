@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8638 / 37897
+Progress: 8639 / 37897
 
-- `2023-06-12T20:36:08Z` — **Leo Petrov**: feat: Add RBAC middleware for protected routes in API gateway
 - `2023-06-12T20:51:45Z` — **Elena Rossi**: fix: Fix unique email constraint across tenants across packages
 - `2023-06-12T21:57:52Z` — **Kai Nakamura**: fix: Fix JWT expiry skew between api nodes behind feature flag
 - `2023-06-12T23:22:25Z` — **Kai Nakamura**: test: Add organization isolation query tests in API gateway
@@ -44,3 +43,4 @@ Progress: 8638 / 37897
 - `2023-06-14T07:20:13Z` — **Theo Martin**: fix: Fix JWT expiry skew between api nodes
 - `2023-06-14T09:37:17Z` — **Diego Alvarez**: docs: Update contributing guidelines for API modules
 - `2023-06-14T11:12:24Z` — **Theo Martin**: fix: Fix organizationId null on first login for multi-tenant path
+- `2023-06-14T11:24:01Z` — **Marcus Webb**: test: Add unit tests for password hashing helpers (#9639)

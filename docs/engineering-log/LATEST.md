@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8638
-- when: 2023-06-14T11:12:24Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 8639
+- when: 2023-06-14T11:24:01Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix organizationId null on first login for multi-tenant path
-- checksum: 63fee2baa3f78db94de6f192291c175191ba0aacd5c2134667ebf55218711d96
+- kind: test
+- message: test: Add unit tests for password hashing helpers (#9639)
+- checksum: addf47d887d873fe41ec7c11e277bfc20d4a2dcf99822463000ef0c20c0d8ee5
