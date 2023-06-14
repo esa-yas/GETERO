@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8648
-- when: 2023-06-14T12:54:34Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 8649
+- when: 2023-06-14T13:35:44Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: chore
-- message: Sync .env.example with new auth vars
-- checksum: 94d9e6b99e2841bd1d7ec71c6befbc572a8ef0a1417ee729d6cee7731bd05c9e
+- kind: refactor
+- message: Refactor auth service into modular handlers
+- checksum: db3f85018c354b00945a59499e781ef290fb0140556fed4acf987e5bff6f4f75
