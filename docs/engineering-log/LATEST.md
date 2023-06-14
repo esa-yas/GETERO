@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8645
-- when: 2023-06-14T12:13:05Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 8646
+- when: 2023-06-14T12:17:29Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Upgrade TypeScript toolchain
-- checksum: ac38e7191210dfd2f9936b698f817288eb4653fadfb074f74ab93e688172124f
+- kind: test
+- message: test: Add RBAC deny-path coverage
+- checksum: 086c61de8071f17e09e36cbe9e117db4cd959c5a023f25f504fba99c9b4f7c4b
