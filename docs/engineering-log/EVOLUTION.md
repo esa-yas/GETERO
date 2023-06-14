@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8632 / 37897
+Progress: 8633 / 37897
 
-- `2023-06-12T17:04:39Z` — **Diego Alvarez**: Add department model and CRUD routes after incident review
 - `2023-06-12T18:25:52Z` — **Jonah Blake**: feat: Add environment config validation with zod
 - `2023-06-12T18:30:55Z` — **Kai Nakamura**: refactor: Restructure packages shared types layout after incident review
 - `2023-06-12T19:20:25Z` — **Leo Petrov**: Document architecture decision for monorepo after incident review
@@ -44,3 +43,4 @@ Progress: 8632 / 37897
 - `2023-06-14T01:42:22Z` — **Riley Brooks**: Document architecture decision for monorepo across packages
 - `2023-06-14T01:52:48Z` — **Kai Nakamura**: chore: Adjust CI cache keys for node modules
 - `2023-06-14T02:56:25Z` — **Amira Hassan**: Add auth login happy-path test (#9632)
+- `2023-06-14T06:56:59Z` — **Leo Petrov**: refactor: Simplify organization repository queries after incident review

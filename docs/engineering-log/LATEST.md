@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8632
-- when: 2023-06-14T02:56:25Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 8633
+- when: 2023-06-14T06:56:59Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: test
-- message: Add auth login happy-path test (#9632)
-- checksum: 7c353b643742bf8d46cc94dd885f4c1f8e138bb18bb1b75b47eb06fcd654d58d
+- kind: refactor
+- message: refactor: Simplify organization repository queries after incident review
+- checksum: 8d7a15185a73eb6b9caad56445c915cd5bcd958ed18bffc0c67cb6f96fe1f99b
