@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8688 / 37897
+Progress: 8689 / 37897
 
-- `2023-06-14T13:35:44Z` — **Jonah Blake**: Refactor auth service into modular handlers
 - `2023-06-14T14:08:19Z` — **Diego Alvarez**: Simplify organization repository queries with better error codes
 - `2023-06-14T14:17:54Z` — **Diego Alvarez**: Sanitize error messages in production mode
 - `2023-06-14T14:18:25Z` — **Theo Martin**: Add Next.js app shell and routing
@@ -44,3 +43,4 @@ Progress: 8688 / 37897
 - `2023-06-15T14:02:20Z` — **Sofia Park**: Add organization isolation query tests behind feature flag
 - `2023-06-15T14:44:58Z` — **Hannah Lind**: docs: Document architecture decision for monorepo behind feature flag
 - `2023-06-15T16:06:59Z` — **Diego Alvarez**: Refactor error response envelope format in API gateway
+- `2023-06-15T16:55:03Z` — **Ava Chen**: fix: Fix CORS credentials for local web origin
