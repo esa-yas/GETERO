@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8682 / 37897
+Progress: 8683 / 37897
 
-- `2023-06-14T12:04:16Z` — **Sofia Park**: docs: Document multi-tenancy isolation rules in API gateway
 - `2023-06-14T12:07:55Z` — **Ava Chen**: Add unit tests for password hashing helpers (#9644)
 - `2023-06-14T12:13:05Z` — **Amira Hassan**: chore: Upgrade TypeScript toolchain
 - `2023-06-14T12:17:29Z` — **Ava Chen**: test: Add RBAC deny-path coverage
@@ -44,3 +43,4 @@ Progress: 8682 / 37897
 - `2023-06-15T11:49:42Z` — **Kai Nakamura**: Fix missing index on audit_logs.created_at
 - `2023-06-15T11:56:20Z` — **Grace Osei**: chore: Sync .env.example with new auth vars behind feature flag
 - `2023-06-15T12:10:21Z` — **Sofia Park**: fix: Fix session refresh race on concurrent tabs
+- `2023-06-15T12:14:47Z` — **Sofia Park**: fix: Fix CORS credentials for local web origin after incident review
