@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8679
-- when: 2023-06-15T10:34:19Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 8680
+- when: 2023-06-15T11:49:42Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor tenant middleware shared helper (#9679)
-- checksum: 82b393e1f2760efca19528c85900e4047e40351168005c8fb00ecc21712755dc
+- kind: fix
+- message: Fix missing index on audit_logs.created_at
+- checksum: 807daae448d0ebd8acbe350ce2a03e24a0e14a30cafc662d6ca63ea606184188
