@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8684
-- when: 2023-06-15T12:48:39Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 8685
+- when: 2023-06-15T13:46:59Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
 - kind: feat
-- message: Add health check endpoints for API across packages
-- checksum: ba632c35fd2754cba8fea8dd279d0919ea5f402f5d13a0becc5f58b401d67546
+- message: Add monorepo workspace bootstrap across packages
+- checksum: 922b8bdc9e966fd613fa153ea0b63482dc9c6872a8908927c7fb44614173971f
