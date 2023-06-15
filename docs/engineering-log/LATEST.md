@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8687
-- when: 2023-06-15T14:44:58Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 8688
+- when: 2023-06-15T16:06:59Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Document architecture decision for monorepo behind feature flag
-- checksum: 26eb1d8c008499dcade3e72a113d0687fd6fad4e904ad0f9eb36f9e1c823eb32
+- kind: refactor
+- message: Refactor error response envelope format in API gateway
+- checksum: 9f0515bf481d84fcb0f263d9392e7aded69a8ca7b854f814b4122e8306bfe95b
