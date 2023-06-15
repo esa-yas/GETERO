@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8699 / 37897
+Progress: 8700 / 37897
 
-- `2023-06-14T18:03:09Z` — **Diego Alvarez**: Fix unique email constraint across tenants across packages
 - `2023-06-14T18:32:29Z` — **Sofia Park**: Refactor error response envelope format for multi-tenant path
 - `2023-06-14T18:52:08Z` — **Kai Nakamura**: Fix prisma client singleton hot-reload leak in API gateway
 - `2023-06-14T18:55:32Z` — **Noah Okonkwo**: Document multi-tenancy isolation rules across packages
@@ -44,3 +43,4 @@ Progress: 8699 / 37897
 - `2023-06-15T19:34:54Z` — **Leo Petrov**: feat: Add OpenAPI swagger plugin registration
 - `2023-06-15T22:33:31Z` — **Riley Brooks**: Add composite index on users.email for multi-tenant path
 - `2023-06-15T22:38:09Z` — **Jonah Blake**: Document architecture decision for monorepo in API gateway
+- `2023-06-15T23:01:29Z` — **Riley Brooks**: test: Add auth login happy-path test
