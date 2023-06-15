@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8690
-- when: 2023-06-15T17:09:04Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 8691
+- when: 2023-06-15T18:15:02Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add login page and auth form validation with better error codes
-- checksum: 3ecfab388a474f755155af5b8bf700dbfb80f42fa3934937ea695a5e864bf109
+- message: feat: Add Next.js app shell and routing
+- checksum: b0867bd27685c4ff60f01f6af006f09e58513bbf9339336116980e4d0a9bedea
