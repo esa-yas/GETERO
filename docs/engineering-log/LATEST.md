@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8694
-- when: 2023-06-15T18:49:43Z
+- commit_index: 8695
+- when: 2023-06-15T18:56:42Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: test
-- message: Add organization isolation query tests
-- checksum: 16388044219ca456dc74ec8aa11ab77dce6e9fb7f822b7780562e8182495f294
+- kind: fix
+- message: Fix missing index on audit_logs.created_at
+- checksum: 08377dafa0e76926cc70a2f9c9b96840093ace89a646ba1ce832c48ed14efb6d
