@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8672 / 37897
+Progress: 8673 / 37897
 
-- `2023-06-14T06:56:59Z` — **Leo Petrov**: refactor: Simplify organization repository queries after incident review
 - `2023-06-14T07:00:20Z` — **Leo Petrov**: Add organization isolation query tests (#9634)
 - `2023-06-14T07:14:54Z` — **Grace Osei**: Document architecture decision for monorepo
 - `2023-06-14T07:20:13Z` — **Theo Martin**: fix: Fix JWT expiry skew between api nodes
@@ -44,3 +43,4 @@ Progress: 8672 / 37897
 - `2023-06-15T01:47:38Z` — **Marcus Webb**: chore: Upgrade TypeScript toolchain after incident review
 - `2023-06-15T02:04:38Z` — **Diego Alvarez**: fix: Fix unique email constraint across tenants in API gateway
 - `2023-06-15T04:22:50Z` — **Diego Alvarez**: Add unit tests for password hashing helpers after incident review
+- `2023-06-15T07:25:44Z` — **Jonah Blake**: Add RBAC middleware for protected routes in API gateway
