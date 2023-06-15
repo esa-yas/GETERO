@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8668
-- when: 2023-06-14T23:13:08Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 8669
+- when: 2023-06-15T00:22:25Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add organization isolation query tests with better error codes
-- checksum: cb0c443f491f1a994c1d32b4f38147f489c2a7c05a5b66d699268e4970c91a56
+- kind: chore
+- message: chore: Adjust CI cache keys for node modules behind feature flag
+- checksum: bfccf289be75978e0c7a188113befa92e2c3b8efacb2bbb9eae4060185c5cf85
