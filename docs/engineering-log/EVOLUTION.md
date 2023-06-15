@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8669 / 37897
+Progress: 8670 / 37897
 
-- `2023-06-14T01:42:22Z` — **Riley Brooks**: Document architecture decision for monorepo across packages
 - `2023-06-14T01:52:48Z` — **Kai Nakamura**: chore: Adjust CI cache keys for node modules
 - `2023-06-14T02:56:25Z` — **Amira Hassan**: Add auth login happy-path test (#9632)
 - `2023-06-14T06:56:59Z` — **Leo Petrov**: refactor: Simplify organization repository queries after incident review
@@ -44,3 +43,4 @@ Progress: 8669 / 37897
 - `2023-06-14T20:04:46Z` — **Jonah Blake**: Add RBAC deny-path coverage for multi-tenant path
 - `2023-06-14T23:13:08Z` — **Sofia Park**: test: Add organization isolation query tests with better error codes
 - `2023-06-15T00:22:25Z` — **Amira Hassan**: chore: Adjust CI cache keys for node modules behind feature flag
+- `2023-06-15T01:47:38Z` — **Marcus Webb**: chore: Upgrade TypeScript toolchain after incident review

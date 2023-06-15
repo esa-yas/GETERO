@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8669
-- when: 2023-06-15T00:22:25Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 8670
+- when: 2023-06-15T01:47:38Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
 - kind: chore
-- message: chore: Adjust CI cache keys for node modules behind feature flag
-- checksum: bfccf289be75978e0c7a188113befa92e2c3b8efacb2bbb9eae4060185c5cf85
+- message: chore: Upgrade TypeScript toolchain after incident review
+- checksum: e5aa589c5cbb9821d924965bfa87dbeb8d67fd5f1ec54cea90680742ec16252c
