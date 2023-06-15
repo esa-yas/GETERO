@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8689
-- when: 2023-06-15T16:55:03Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 8690
+- when: 2023-06-15T17:09:04Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix CORS credentials for local web origin
-- checksum: 3092228cdd77d6cfed7d3f4e6fe1cfa560086b9e24ec1908c02bb77506e2adf7
+- kind: feat
+- message: feat: Add login page and auth form validation with better error codes
+- checksum: 3ecfab388a474f755155af5b8bf700dbfb80f42fa3934937ea695a5e864bf109
