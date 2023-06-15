@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8695
-- when: 2023-06-15T18:56:42Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 8696
+- when: 2023-06-15T19:19:25Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix missing index on audit_logs.created_at
-- checksum: 08377dafa0e76926cc70a2f9c9b96840093ace89a646ba1ce832c48ed14efb6d
+- kind: feat
+- message: Add team membership association table after incident review
+- checksum: b024c8ea044f6f960c5e77a81a98c2d7a03f47698e6c343fa0be6c40990f4462
