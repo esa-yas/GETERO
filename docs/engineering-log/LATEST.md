@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8671
-- when: 2023-06-15T02:04:38Z
+- commit_index: 8672
+- when: 2023-06-15T04:22:50Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix unique email constraint across tenants in API gateway
-- checksum: a44e9988b80a14cada76951c1e20191681d91dbe22496a1f4d138b40a2f7a252
+- kind: test
+- message: Add unit tests for password hashing helpers after incident review
+- checksum: 8548b9d2a68ed3b3e72f575a3f1c8cfd19671c63032e2a7b8da2d2195808c726
