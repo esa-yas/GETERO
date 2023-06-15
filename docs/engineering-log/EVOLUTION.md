@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8685 / 37897
+Progress: 8686 / 37897
 
-- `2023-06-14T12:17:29Z` — **Ava Chen**: test: Add RBAC deny-path coverage
 - `2023-06-14T12:21:59Z` — **Leo Petrov**: perf: Add composite index on users.email (#9647)
 - `2023-06-14T12:54:34Z` — **Leo Petrov**: Sync .env.example with new auth vars
 - `2023-06-14T13:35:44Z` — **Jonah Blake**: Refactor auth service into modular handlers
@@ -44,3 +43,4 @@ Progress: 8685 / 37897
 - `2023-06-15T12:14:47Z` — **Sofia Park**: fix: Fix CORS credentials for local web origin after incident review
 - `2023-06-15T12:48:39Z` — **Amira Hassan**: Add health check endpoints for API across packages
 - `2023-06-15T13:46:59Z` — **Sofia Park**: Add monorepo workspace bootstrap across packages
+- `2023-06-15T14:02:20Z` — **Sofia Park**: Add organization isolation query tests behind feature flag
