@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8680
-- when: 2023-06-15T11:49:42Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 8681
+- when: 2023-06-15T11:56:20Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix missing index on audit_logs.created_at
-- checksum: 807daae448d0ebd8acbe350ce2a03e24a0e14a30cafc662d6ca63ea606184188
+- kind: chore
+- message: chore: Sync .env.example with new auth vars behind feature flag
+- checksum: a4ccf53cc8be3ee68721e886fdc1696c2f02180df00e4e3f1f44133315614e2d
