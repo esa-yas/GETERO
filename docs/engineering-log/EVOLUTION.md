@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8670 / 37897
+Progress: 8671 / 37897
 
-- `2023-06-14T01:52:48Z` — **Kai Nakamura**: chore: Adjust CI cache keys for node modules
 - `2023-06-14T02:56:25Z` — **Amira Hassan**: Add auth login happy-path test (#9632)
 - `2023-06-14T06:56:59Z` — **Leo Petrov**: refactor: Simplify organization repository queries after incident review
 - `2023-06-14T07:00:20Z` — **Leo Petrov**: Add organization isolation query tests (#9634)
@@ -44,3 +43,4 @@ Progress: 8670 / 37897
 - `2023-06-14T23:13:08Z` — **Sofia Park**: test: Add organization isolation query tests with better error codes
 - `2023-06-15T00:22:25Z` — **Amira Hassan**: chore: Adjust CI cache keys for node modules behind feature flag
 - `2023-06-15T01:47:38Z` — **Marcus Webb**: chore: Upgrade TypeScript toolchain after incident review
+- `2023-06-15T02:04:38Z` — **Diego Alvarez**: fix: Fix unique email constraint across tenants in API gateway
