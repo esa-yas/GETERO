@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8724
-- when: 2023-06-16T17:18:08Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 8725
+- when: 2023-06-16T17:43:13Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Restructure packages shared types layout
-- checksum: 778b7e40ea30ae5b1dc56b41b0363ba3f03cbb48ba36888262959ac80ec7e15c
+- kind: feat
+- message: feat: Add login page and auth form validation behind feature flag
+- checksum: 39895474b90e5699717cb4d6e56ffc325120162180d475d70788906963dc2eee
