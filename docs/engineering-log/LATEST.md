@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8709
-- when: 2023-06-16T08:35:10Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 8710
+- when: 2023-06-16T08:36:59Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor error response envelope format for multi-tenant path
-- checksum: d29944c99a8086dcc05e89bf0b1056a16a3ddd6cdda5a90ab2a743275506d2bc
+- kind: perf
+- message: Cache permission sets in request context in API gateway
+- checksum: 168c32578e5d778049e2bb5a321bbb55071ea16a086497bd18f65822d23a13e7
