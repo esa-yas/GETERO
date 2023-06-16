@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8703
-- when: 2023-06-16T02:35:55Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 8704
+- when: 2023-06-16T07:05:03Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix prisma client singleton hot-reload leak
-- checksum: ef26cb00ca359787adf507b553ee588e106ffacc169e39773b3a806d1e8fda64
+- kind: chore
+- message: Pin pnpm workspace package versions
+- checksum: ecf16a6af8e8f2b093b0d2ca38dc07366c02ed626e572abe36871424b6c1d5a7
