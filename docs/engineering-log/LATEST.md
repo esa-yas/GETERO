@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8731
-- when: 2023-06-16T19:38:24Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 8732
+- when: 2023-06-16T20:52:19Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Clarify local development bootstrap steps
-- checksum: 36d3335cefb13304dc7fee3b50d46ab7cace3f89d93a0e101bf17ad03d8590a6
+- kind: test
+- message: Add auth login happy-path test in API gateway
+- checksum: 1f3db9eec6631fbc71dfe76aec8fceb207a78d062debc2012553d97ad5e57286
