@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8716
-- when: 2023-06-16T12:17:21Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 8717
+- when: 2023-06-16T12:44:45Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Add composite index on users.email
-- checksum: 5c5aaf26bb5d29db3a30565c45dfba8447e0f0066e6cef9d942727f3ab1d6712
+- kind: test
+- message: Add organization isolation query tests (#9717)
+- checksum: 1f2c347b2058b4552470c7a3540393670c3776459e8e35734a5de121a8102056
