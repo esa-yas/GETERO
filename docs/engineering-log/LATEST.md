@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8714
-- when: 2023-06-16T10:24:33Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 8715
+- when: 2023-06-16T10:55:32Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: perf
-- message: Reduce N+1 on team member listing (#9714)
-- checksum: 6c4e4f7384b4320ebdeccde4024049828ed25abd8781ce7bcdb904fbc42f4e48
+- kind: chore
+- message: Adjust CI cache keys for node modules with better error codes
+- checksum: 9c3c6d9b419a462bde4ff3017c6b2cfad0af12715cd3618f4aea4db28f6c07c2
