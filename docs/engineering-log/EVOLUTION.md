@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8730 / 37897
+Progress: 8731 / 37897
 
-- `2023-06-15T18:15:02Z` — **Noah Okonkwo**: feat: Add Next.js app shell and routing
 - `2023-06-15T18:39:01Z` — **Noah Okonkwo**: refactor: Extract pagination utility for list endpoints across packages
 - `2023-06-15T18:48:54Z` — **Amira Hassan**: Add unit tests for password hashing helpers
 - `2023-06-15T18:49:43Z` — **Diego Alvarez**: Add organization isolation query tests
@@ -44,3 +43,4 @@ Progress: 8730 / 37897
 - `2023-06-16T19:06:32Z` — **Priya Nair**: fix: Fix prisma client singleton hot-reload leak
 - `2023-06-16T19:27:42Z` — **Leo Petrov**: feat: Add login page and auth form validation (#9729)
 - `2023-06-16T19:31:03Z` — **Priya Nair**: Refactor auth service into modular handlers for multi-tenant path
+- `2023-06-16T19:38:24Z` — **Priya Nair**: docs: Clarify local development bootstrap steps
