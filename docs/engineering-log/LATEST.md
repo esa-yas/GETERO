@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8727
-- when: 2023-06-16T18:47:03Z
+- commit_index: 8728
+- when: 2023-06-16T19:06:32Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: chore
-- message: Add prettier and editorconfig defaults after incident review
-- checksum: eab3b10de1f975ef570adece4da988777669c79e3202283cf2f36a635c5f5501
+- kind: fix
+- message: fix: Fix prisma client singleton hot-reload leak
+- checksum: 1384278f752d8479778ef755e5905781c3f6b6c61cab06b8a3ebb76e198519e6
