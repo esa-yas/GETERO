@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8733 / 37897
+Progress: 8734 / 37897
 
-- `2023-06-15T18:49:43Z` — **Diego Alvarez**: Add organization isolation query tests
 - `2023-06-15T18:56:42Z` — **Diego Alvarez**: Fix missing index on audit_logs.created_at
 - `2023-06-15T19:19:25Z` — **Leo Petrov**: Add team membership association table after incident review
 - `2023-06-15T19:34:54Z` — **Leo Petrov**: feat: Add OpenAPI swagger plugin registration
@@ -44,3 +43,4 @@ Progress: 8733 / 37897
 - `2023-06-16T19:38:24Z` — **Priya Nair**: docs: Clarify local development bootstrap steps
 - `2023-06-16T20:52:19Z` — **Diego Alvarez**: Add auth login happy-path test in API gateway
 - `2023-06-16T20:54:23Z` — **Hannah Lind**: Add PostgreSQL docker compose service in API gateway
+- `2023-06-16T21:29:31Z` — **Grace Osei**: Fix department soft-delete filtering
