@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8710
-- when: 2023-06-16T08:36:59Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 8711
+- when: 2023-06-16T09:14:52Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: perf
-- message: Cache permission sets in request context in API gateway
-- checksum: 168c32578e5d778049e2bb5a321bbb55071ea16a086497bd18f65822d23a13e7
+- kind: security
+- message: security: Enforce helmet security headers on API
+- checksum: a7c7f39b588b26686a08decddbf797b84a0275a59e65dd145f47007b901e5628
