@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8723
-- when: 2023-06-16T16:04:35Z
+- commit_index: 8724
+- when: 2023-06-16T17:18:08Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add refresh token rotation scaffold after incident review
-- checksum: 862065b643d3f8b2e00984ebf09b1a26944075fa31b28f33cf4be591920a4616
+- kind: refactor
+- message: refactor: Restructure packages shared types layout
+- checksum: 778b7e40ea30ae5b1dc56b41b0363ba3f03cbb48ba36888262959ac80ec7e15c
