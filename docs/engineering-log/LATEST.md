@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8704
-- when: 2023-06-16T07:05:03Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 8705
+- when: 2023-06-16T07:34:19Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: chore
-- message: Pin pnpm workspace package versions
-- checksum: ecf16a6af8e8f2b093b0d2ca38dc07366c02ed626e572abe36871424b6c1d5a7
+- kind: refactor
+- message: Refactor auth service into modular handlers for multi-tenant path
+- checksum: 3fdb2640da83de753975838d2342439282f45f0ca464deadfa053904b65741d1

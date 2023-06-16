@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8704 / 37897
+Progress: 8705 / 37897
 
-- `2023-06-14T19:31:33Z` — **Leo Petrov**: perf: Reduce N+1 on team member listing (#9665)
 - `2023-06-14T19:31:57Z` — **Amira Hassan**: Optimize organization membership lookup across packages
 - `2023-06-14T20:04:46Z` — **Jonah Blake**: Add RBAC deny-path coverage for multi-tenant path
 - `2023-06-14T23:13:08Z` — **Sofia Park**: test: Add organization isolation query tests with better error codes
@@ -44,3 +43,4 @@ Progress: 8704 / 37897
 - `2023-06-16T00:56:45Z` — **Noah Okonkwo**: perf: Reduce N+1 on team member listing after incident review
 - `2023-06-16T02:35:55Z` — **Grace Osei**: fix: Fix prisma client singleton hot-reload leak
 - `2023-06-16T07:05:03Z` — **Priya Nair**: Pin pnpm workspace package versions
+- `2023-06-16T07:34:19Z` — **Marcus Webb**: Refactor auth service into modular handlers for multi-tenant path
