@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8717 / 37897
+Progress: 8718 / 37897
 
-- `2023-06-15T10:18:30Z` — **Noah Okonkwo**: Fix CORS credentials for local web origin across packages
 - `2023-06-15T10:34:19Z` — **Hannah Lind**: refactor: Refactor tenant middleware shared helper (#9679)
 - `2023-06-15T11:49:42Z` — **Kai Nakamura**: Fix missing index on audit_logs.created_at
 - `2023-06-15T11:56:20Z` — **Grace Osei**: chore: Sync .env.example with new auth vars behind feature flag
@@ -44,3 +43,4 @@ Progress: 8717 / 37897
 - `2023-06-16T10:55:32Z` — **Sofia Park**: Adjust CI cache keys for node modules with better error codes
 - `2023-06-16T12:17:21Z` — **Sofia Park**: perf: Add composite index on users.email
 - `2023-06-16T12:44:45Z` — **Marcus Webb**: Add organization isolation query tests (#9717)
+- `2023-06-16T13:00:02Z` — **Theo Martin**: feat: Add structured logging with request ids (#9718)
