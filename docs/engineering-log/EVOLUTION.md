@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8715 / 37897
+Progress: 8716 / 37897
 
-- `2023-06-15T09:24:58Z` — **Noah Okonkwo**: refactor: Refactor auth service into modular handlers
 - `2023-06-15T09:31:22Z` — **Ava Chen**: test: Add integration test for health endpoints for multi-tenant path
 - `2023-06-15T10:18:30Z` — **Noah Okonkwo**: Fix CORS credentials for local web origin across packages
 - `2023-06-15T10:34:19Z` — **Hannah Lind**: refactor: Refactor tenant middleware shared helper (#9679)
@@ -44,3 +43,4 @@ Progress: 8715 / 37897
 - `2023-06-16T10:23:21Z` — **Amira Hassan**: test: Add RBAC deny-path coverage
 - `2023-06-16T10:24:33Z` — **Kai Nakamura**: Reduce N+1 on team member listing (#9714)
 - `2023-06-16T10:55:32Z` — **Sofia Park**: Adjust CI cache keys for node modules with better error codes
+- `2023-06-16T12:17:21Z` — **Sofia Park**: perf: Add composite index on users.email
