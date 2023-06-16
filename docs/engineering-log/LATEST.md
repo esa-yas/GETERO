@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8729
-- when: 2023-06-16T19:27:42Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 8730
+- when: 2023-06-16T19:31:03Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add login page and auth form validation (#9729)
-- checksum: 1ae506b46fc958cddca032840a3f65da86e17a7d1e2edab396c46c314f85833a
+- kind: refactor
+- message: Refactor auth service into modular handlers for multi-tenant path
+- checksum: 3651d451d3f80d03734f0a4462b438b8b1e34e2c98b856863d61304a4e038794
