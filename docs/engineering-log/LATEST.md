@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8706
-- when: 2023-06-16T07:44:18Z
+- commit_index: 8707
+- when: 2023-06-16T08:03:43Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor error response envelope format across packages
-- checksum: d2544b025b4baa47968f20dd665f2a100528ffe808ba1327a84d90b559e00a28
+- kind: feat
+- message: feat: Add role and permission seed data
+- checksum: 94b5f05b43f0d81332c2b19c8c3f2336e9e5f419a8b08b4075b73b88f2f712da

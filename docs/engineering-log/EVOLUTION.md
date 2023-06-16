@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8706 / 37897
+Progress: 8707 / 37897
 
-- `2023-06-14T20:04:46Z` — **Jonah Blake**: Add RBAC deny-path coverage for multi-tenant path
 - `2023-06-14T23:13:08Z` — **Sofia Park**: test: Add organization isolation query tests with better error codes
 - `2023-06-15T00:22:25Z` — **Amira Hassan**: chore: Adjust CI cache keys for node modules behind feature flag
 - `2023-06-15T01:47:38Z` — **Marcus Webb**: chore: Upgrade TypeScript toolchain after incident review
@@ -44,3 +43,4 @@ Progress: 8706 / 37897
 - `2023-06-16T07:05:03Z` — **Priya Nair**: Pin pnpm workspace package versions
 - `2023-06-16T07:34:19Z` — **Marcus Webb**: Refactor auth service into modular handlers for multi-tenant path
 - `2023-06-16T07:44:18Z` — **Marcus Webb**: refactor: Refactor error response envelope format across packages
+- `2023-06-16T08:03:43Z` — **Marcus Webb**: feat: Add role and permission seed data
