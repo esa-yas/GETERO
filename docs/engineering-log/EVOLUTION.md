@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8711 / 37897
+Progress: 8712 / 37897
 
-- `2023-06-15T04:22:50Z` — **Diego Alvarez**: Add unit tests for password hashing helpers after incident review
 - `2023-06-15T07:25:44Z` — **Jonah Blake**: Add RBAC middleware for protected routes in API gateway
 - `2023-06-15T08:03:05Z` — **Jonah Blake**: chore: Pin pnpm workspace package versions after incident review
 - `2023-06-15T09:22:15Z` — **Amira Hassan**: fix: Fix JWT expiry skew between api nodes across packages
@@ -44,3 +43,4 @@ Progress: 8711 / 37897
 - `2023-06-16T08:35:10Z` — **Jonah Blake**: refactor: Refactor error response envelope format for multi-tenant path
 - `2023-06-16T08:36:59Z` — **Ava Chen**: Cache permission sets in request context in API gateway
 - `2023-06-16T09:14:52Z` — **Sofia Park**: security: Enforce helmet security headers on API
+- `2023-06-16T09:47:50Z` — **Marcus Webb**: test: Add RBAC deny-path coverage
