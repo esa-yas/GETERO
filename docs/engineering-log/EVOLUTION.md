@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8701 / 37897
+Progress: 8702 / 37897
 
-- `2023-06-14T18:52:08Z` — **Kai Nakamura**: Fix prisma client singleton hot-reload leak in API gateway
 - `2023-06-14T18:55:32Z` — **Noah Okonkwo**: Document multi-tenancy isolation rules across packages
 - `2023-06-14T19:17:44Z` — **Leo Petrov**: Add initial Prisma schema for organizations behind feature flag
 - `2023-06-14T19:31:33Z` — **Leo Petrov**: perf: Reduce N+1 on team member listing (#9665)
@@ -44,3 +43,4 @@ Progress: 8701 / 37897
 - `2023-06-15T22:38:09Z` — **Jonah Blake**: Document architecture decision for monorepo in API gateway
 - `2023-06-15T23:01:29Z` — **Riley Brooks**: test: Add auth login happy-path test
 - `2023-06-15T23:10:23Z` — **Noah Okonkwo**: feat: Add Next.js app shell and routing
+- `2023-06-16T00:56:45Z` — **Noah Okonkwo**: perf: Reduce N+1 on team member listing after incident review
