@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8726 / 37897
+Progress: 8727 / 37897
 
-- `2023-06-15T14:44:58Z` — **Hannah Lind**: docs: Document architecture decision for monorepo behind feature flag
 - `2023-06-15T16:06:59Z` — **Diego Alvarez**: Refactor error response envelope format in API gateway
 - `2023-06-15T16:55:03Z` — **Ava Chen**: fix: Fix CORS credentials for local web origin
 - `2023-06-15T17:09:04Z` — **Priya Nair**: feat: Add login page and auth form validation with better error codes
@@ -44,3 +43,4 @@ Progress: 8726 / 37897
 - `2023-06-16T17:18:08Z` — **Elena Rossi**: refactor: Restructure packages shared types layout
 - `2023-06-16T17:43:13Z` — **Priya Nair**: feat: Add login page and auth form validation behind feature flag
 - `2023-06-16T18:00:09Z` — **Priya Nair**: Add unit tests for password hashing helpers across packages
+- `2023-06-16T18:47:03Z` — **Priya Nair**: Add prettier and editorconfig defaults after incident review

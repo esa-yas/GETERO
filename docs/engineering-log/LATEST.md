@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8726
-- when: 2023-06-16T18:00:09Z
+- commit_index: 8727
+- when: 2023-06-16T18:47:03Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: test
-- message: Add unit tests for password hashing helpers across packages
-- checksum: a963f2a76df29848787736e8d2113c378f6353f0c7bf4b5774ac130df618388f
+- kind: chore
+- message: Add prettier and editorconfig defaults after incident review
+- checksum: eab3b10de1f975ef570adece4da988777669c79e3202283cf2f36a635c5f5501
