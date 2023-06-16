@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8720 / 37897
+Progress: 8721 / 37897
 
-- `2023-06-15T11:56:20Z` — **Grace Osei**: chore: Sync .env.example with new auth vars behind feature flag
 - `2023-06-15T12:10:21Z` — **Sofia Park**: fix: Fix session refresh race on concurrent tabs
 - `2023-06-15T12:14:47Z` — **Sofia Park**: fix: Fix CORS credentials for local web origin after incident review
 - `2023-06-15T12:48:39Z` — **Amira Hassan**: Add health check endpoints for API across packages
@@ -44,3 +43,4 @@ Progress: 8720 / 37897
 - `2023-06-16T13:00:02Z` — **Theo Martin**: feat: Add structured logging with request ids (#9718)
 - `2023-06-16T13:32:03Z` — **Leo Petrov**: fix: Fix CORS credentials for local web origin for multi-tenant path
 - `2023-06-16T13:48:23Z` — **Priya Nair**: feat: Add health check endpoints for API
+- `2023-06-16T15:09:35Z` — **Priya Nair**: feat: Add department model and CRUD routes
