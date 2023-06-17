@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8735
-- when: 2023-06-17T02:38:03Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 8736
+- when: 2023-06-17T03:10:38Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: refactor
-- message: Extract pagination utility for list endpoints after incident review
-- checksum: 04a1207480a65e50678dd1a3ecc5f03f174154db2bd51b83251efbc33b0224fe
+- kind: feat
+- message: Add team membership association table
+- checksum: a515f0fa77eae98546ec436def85749da4702e557fb675d912dbc10eb15f3558
