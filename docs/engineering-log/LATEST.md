@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8734
-- when: 2023-06-16T21:29:31Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 8735
+- when: 2023-06-17T02:38:03Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix department soft-delete filtering
-- checksum: fc78704cca907b9aa3bcf86ff8e5a59cb9ca8135a55f6986830479927c69c73d
+- kind: refactor
+- message: Extract pagination utility for list endpoints after incident review
+- checksum: 04a1207480a65e50678dd1a3ecc5f03f174154db2bd51b83251efbc33b0224fe
