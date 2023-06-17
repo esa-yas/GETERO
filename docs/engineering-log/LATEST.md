@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8736
-- when: 2023-06-17T03:10:38Z
+- commit_index: 8737
+- when: 2023-06-17T04:20:34Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 0
 - kind: feat
-- message: Add team membership association table
-- checksum: a515f0fa77eae98546ec436def85749da4702e557fb675d912dbc10eb15f3558
+- message: feat: Add JWT access token issuance for multi-tenant path
+- checksum: 34102e3c5a841953d4dc8f7f50da66d4adc63c52a7ca56fd4296ba1ad5c2b15c
