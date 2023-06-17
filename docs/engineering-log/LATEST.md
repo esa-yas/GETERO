@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8741
-- when: 2023-06-17T14:52:44Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 8742
+- when: 2023-06-17T18:43:13Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: feat
-- message: Add team membership association table
-- checksum: f48fadcd8ec19f112f455010c525fe1bf54f62e6c7ac4e5b4fc451cf46111713
+- kind: chore
+- message: Upgrade TypeScript toolchain (#9742)
+- checksum: 6fc7d627d89a992a801870da6034ff1dd2d02657ca115cf912b2d944dac20842
