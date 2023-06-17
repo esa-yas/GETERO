@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8743
-- when: 2023-06-17T18:47:55Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 8744
+- when: 2023-06-17T22:43:21Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: feat
-- message: Add tenant context resolver from JWT claims across packages
-- checksum: 005f11b0344e87007c5122b382db7bdf96ebfe6b293cc737c775d7e4258c2170
+- kind: security
+- message: Enforce helmet security headers on API
+- checksum: 3d56dcbf18fe9347fa99219def16a3495e4e9f8575dd0e6816a6f5ce23e00349
