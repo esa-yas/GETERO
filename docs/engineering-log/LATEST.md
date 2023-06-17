@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8742
-- when: 2023-06-17T18:43:13Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 8743
+- when: 2023-06-17T18:47:55Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: chore
-- message: Upgrade TypeScript toolchain (#9742)
-- checksum: 6fc7d627d89a992a801870da6034ff1dd2d02657ca115cf912b2d944dac20842
+- kind: feat
+- message: Add tenant context resolver from JWT claims across packages
+- checksum: 005f11b0344e87007c5122b382db7bdf96ebfe6b293cc737c775d7e4258c2170
