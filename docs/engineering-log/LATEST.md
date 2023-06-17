@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8739
-- when: 2023-06-17T13:29:52Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 8740
+- when: 2023-06-17T14:00:37Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Pin pnpm workspace package versions for multi-tenant path
-- checksum: 0c343bc39c5a4ff9e86c64937f4cc0a7c971a797214e58e2d5313b3138be793b
+- kind: fix
+- message: fix: Fix department soft-delete filtering
+- checksum: 20c942974e949437aa025ac152d46b9548478083c729033c5f35d63e69df2a13
