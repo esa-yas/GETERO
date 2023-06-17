@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8738
-- when: 2023-06-17T10:20:59Z
+- commit_index: 8739
+- when: 2023-06-17T13:29:52Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Extract pagination utility for list endpoints across packages
-- checksum: f33ef26e96fd0bc53bd64b3b730c9d177f7021623421e4320ebaefc08947a2d3
+- kind: chore
+- message: chore: Pin pnpm workspace package versions for multi-tenant path
+- checksum: 0c343bc39c5a4ff9e86c64937f4cc0a7c971a797214e58e2d5313b3138be793b

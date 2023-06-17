@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8738 / 37897
+Progress: 8739 / 37897
 
-- `2023-06-15T22:38:09Z` — **Jonah Blake**: Document architecture decision for monorepo in API gateway
 - `2023-06-15T23:01:29Z` — **Riley Brooks**: test: Add auth login happy-path test
 - `2023-06-15T23:10:23Z` — **Noah Okonkwo**: feat: Add Next.js app shell and routing
 - `2023-06-16T00:56:45Z` — **Noah Okonkwo**: perf: Reduce N+1 on team member listing after incident review
@@ -44,3 +43,4 @@ Progress: 8738 / 37897
 - `2023-06-17T03:10:38Z` — **Grace Osei**: Add team membership association table
 - `2023-06-17T04:20:34Z` — **Grace Osei**: feat: Add JWT access token issuance for multi-tenant path
 - `2023-06-17T10:20:59Z` — **Ava Chen**: refactor: Extract pagination utility for list endpoints across packages
+- `2023-06-17T13:29:52Z` — **Ava Chen**: chore: Pin pnpm workspace package versions for multi-tenant path
