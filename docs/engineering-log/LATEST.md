@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8749
-- when: 2023-06-18T09:36:06Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 8750
+- when: 2023-06-18T11:19:37Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: security
-- message: security: Sanitize error messages in production mode with better error codes
-- checksum: c63d0b8136c473a2f8a50507676a405de02cea51161ce288e6de19a4f1181aa8
+- kind: fix
+- message: Fix CORS credentials for local web origin
+- checksum: b47aafe5515684f1884f0de2a03530b771860c5ae6a8f20ec050762a13988f66

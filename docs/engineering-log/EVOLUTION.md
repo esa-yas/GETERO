@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8749 / 37897
+Progress: 8750 / 37897
 
-- `2023-06-16T08:36:59Z` — **Ava Chen**: Cache permission sets in request context in API gateway
 - `2023-06-16T09:14:52Z` — **Sofia Park**: security: Enforce helmet security headers on API
 - `2023-06-16T09:47:50Z` — **Marcus Webb**: test: Add RBAC deny-path coverage
 - `2023-06-16T10:23:21Z` — **Amira Hassan**: test: Add RBAC deny-path coverage
@@ -44,3 +43,4 @@ Progress: 8749 / 37897
 - `2023-06-18T07:51:49Z` — **Noah Okonkwo**: fix: Fix session refresh race on concurrent tabs for multi-tenant path
 - `2023-06-18T09:32:22Z` — **Hannah Lind**: Add PostgreSQL docker compose service in API gateway
 - `2023-06-18T09:36:06Z` — **Elena Rossi**: security: Sanitize error messages in production mode with better error codes
+- `2023-06-18T11:19:37Z` — **Riley Brooks**: Fix CORS credentials for local web origin
