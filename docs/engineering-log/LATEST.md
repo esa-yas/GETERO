@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8747
-- when: 2023-06-18T07:51:49Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 8748
+- when: 2023-06-18T09:32:22Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix session refresh race on concurrent tabs for multi-tenant path
-- checksum: 6e9d9d5d992e560b2cf3a909c138a4517f7dc51b7d8195cda0c42b8743fda3f8
+- kind: feat
+- message: Add PostgreSQL docker compose service in API gateway
+- checksum: f813cc238b98d5f4a5b2818b2ec91ff4fb1589de9a3d0a8cd53cfe24db1a21c6
