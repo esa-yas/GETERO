@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8755 / 37897
+Progress: 8756 / 37897
 
-- `2023-06-16T12:17:21Z` — **Sofia Park**: perf: Add composite index on users.email
 - `2023-06-16T12:44:45Z` — **Marcus Webb**: Add organization isolation query tests (#9717)
 - `2023-06-16T13:00:02Z` — **Theo Martin**: feat: Add structured logging with request ids (#9718)
 - `2023-06-16T13:32:03Z` — **Leo Petrov**: fix: Fix CORS credentials for local web origin for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 8755 / 37897
 - `2023-06-18T12:32:30Z` — **Amira Hassan**: Cache permission sets in request context after incident review
 - `2023-06-18T14:51:53Z` — **Noah Okonkwo**: perf: Optimize organization membership lookup
 - `2023-06-18T15:33:28Z` — **Theo Martin**: Restructure packages shared types layout across packages
+- `2023-06-18T15:56:51Z` — **Kai Nakamura**: Optimize organization membership lookup for multi-tenant path
