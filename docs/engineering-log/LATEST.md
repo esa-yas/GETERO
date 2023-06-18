@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8761
-- when: 2023-06-18T21:29:17Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 8762
+- when: 2023-06-18T22:22:29Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: security
-- message: security: Harden password policy validation (#9761)
-- checksum: 420ba839697d0d9bf427476888ff6af670b7f243c41b58fe336821f4b8721cb2
+- kind: fix
+- message: fix: Fix password hash comparison timing leak path for multi-tenant path
+- checksum: c1c7b0ee63f3df278014907d396ef60705eb8245995a13bc1a1cc2550e294d61
