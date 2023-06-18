@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8750
-- when: 2023-06-18T11:19:37Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 8751
+- when: 2023-06-18T11:47:41Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix CORS credentials for local web origin
-- checksum: b47aafe5515684f1884f0de2a03530b771860c5ae6a8f20ec050762a13988f66
+- kind: chore
+- message: chore: Upgrade TypeScript toolchain in API gateway
+- checksum: 530d119917cfeefb829d7b09f8599ceacbd84e7b5c7167d941f58d5711817e86
