@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8746 / 37897
+Progress: 8747 / 37897
 
-- `2023-06-16T08:03:43Z` — **Marcus Webb**: feat: Add role and permission seed data
 - `2023-06-16T08:35:06Z` — **Diego Alvarez**: fix: Fix unique email constraint across tenants (#9708)
 - `2023-06-16T08:35:10Z` — **Jonah Blake**: refactor: Refactor error response envelope format for multi-tenant path
 - `2023-06-16T08:36:59Z` — **Ava Chen**: Cache permission sets in request context in API gateway
@@ -44,3 +43,4 @@ Progress: 8746 / 37897
 - `2023-06-17T22:43:21Z` — **Leo Petrov**: Enforce helmet security headers on API
 - `2023-06-18T05:47:07Z` — **Diego Alvarez**: security: Enforce helmet security headers on API with better error codes
 - `2023-06-18T07:46:41Z` — **Noah Okonkwo**: Add auth login happy-path test
+- `2023-06-18T07:51:49Z` — **Noah Okonkwo**: fix: Fix session refresh race on concurrent tabs for multi-tenant path
