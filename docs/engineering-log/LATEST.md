@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8758
-- when: 2023-06-18T17:15:53Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 8759
+- when: 2023-06-18T18:16:58Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
 - kind: fix
-- message: Fix session refresh race on concurrent tabs in API gateway
-- checksum: 289f30f52469c68c5f65fc4528e7f73825cec848f28a606abdf9b047cc04bc88
+- message: fix: Fix unique email constraint across tenants for multi-tenant path
+- checksum: b43bcbd27e261bc9eed0fccb9a513d8d893f1683c3f071e4701ee9e4faeaa375
