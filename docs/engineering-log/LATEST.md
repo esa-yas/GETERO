@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8751
-- when: 2023-06-18T11:47:41Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 8752
+- when: 2023-06-18T12:01:43Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Upgrade TypeScript toolchain in API gateway
-- checksum: 530d119917cfeefb829d7b09f8599ceacbd84e7b5c7167d941f58d5711817e86
+- kind: test
+- message: test: Add RBAC deny-path coverage for multi-tenant path
+- checksum: e4a0896bd9b9bd0d869ab6fb56a4fbdc4570a0f972f6154f23d8783587b8d788
