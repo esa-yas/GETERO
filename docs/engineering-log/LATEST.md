@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8760
-- when: 2023-06-18T20:53:19Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 8761
+- when: 2023-06-18T21:29:17Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
 - kind: security
-- message: Sanitize error messages in production mode behind feature flag
-- checksum: 03c6b4b14e9335f0d0a8746d15ef34fe416f1e2ef0505420f7ab32ccab1193cd
+- message: security: Harden password policy validation (#9761)
+- checksum: 420ba839697d0d9bf427476888ff6af670b7f243c41b58fe336821f4b8721cb2
