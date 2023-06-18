@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8756
-- when: 2023-06-18T15:56:51Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 8757
+- when: 2023-06-18T16:36:54Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: perf
-- message: Optimize organization membership lookup for multi-tenant path
-- checksum: d66a7675f981e9ed7288d5362e24308bc49207856093c4f200339285283bf608
+- kind: test
+- message: test: Add unit tests for password hashing helpers for multi-tenant path
+- checksum: 181083551c009651ab32126cdfb7897ebf53a10ff849f55beb5a34810a78729f
