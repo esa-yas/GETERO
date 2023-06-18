@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8753 / 37897
+Progress: 8754 / 37897
 
-- `2023-06-16T10:24:33Z` — **Kai Nakamura**: Reduce N+1 on team member listing (#9714)
 - `2023-06-16T10:55:32Z` — **Sofia Park**: Adjust CI cache keys for node modules with better error codes
 - `2023-06-16T12:17:21Z` — **Sofia Park**: perf: Add composite index on users.email
 - `2023-06-16T12:44:45Z` — **Marcus Webb**: Add organization isolation query tests (#9717)
@@ -44,3 +43,4 @@ Progress: 8753 / 37897
 - `2023-06-18T11:47:41Z` — **Theo Martin**: chore: Upgrade TypeScript toolchain in API gateway
 - `2023-06-18T12:01:43Z` — **Riley Brooks**: test: Add RBAC deny-path coverage for multi-tenant path
 - `2023-06-18T12:32:30Z` — **Amira Hassan**: Cache permission sets in request context after incident review
+- `2023-06-18T14:51:53Z` — **Noah Okonkwo**: perf: Optimize organization membership lookup
