@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8790
-- when: 2023-06-19T20:16:52Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 8791
+- when: 2023-06-19T23:10:24Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: perf
-- message: Add composite index on users.email for multi-tenant path
-- checksum: d19317563b0b45ef8a2c84398b642416c64ad0aed4a9decec5f28b5a1269ea1f
+- kind: feat
+- message: feat: Add structured logging with request ids across packages
+- checksum: 0221cc35a0f8a9184edb2f596f480e13560c777b4921553f594794ab722f22a1
