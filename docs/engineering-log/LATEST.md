@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8764
-- when: 2023-06-19T03:25:30Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 8765
+- when: 2023-06-19T05:15:36Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Document multi-tenancy isolation rules
-- checksum: 6cf88da4a80281007ba0cb1e0dd6572b3f64f5e5abd4dfa663640bcb0fc49de5
+- kind: security
+- message: security: Rotate default JWT secrets in examples only
+- checksum: a74b6347a07a995ba4d61216e2bc6664f4c1998312146feba8ef6e83d90bd781
