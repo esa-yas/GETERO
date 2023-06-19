@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8788
-- when: 2023-06-19T18:23:53Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 8789
+- when: 2023-06-19T18:51:29Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add integration test for health endpoints after incident review
-- checksum: 93d87327a73d2d5a104c1ad4adc459ed13e66a396b1c1f684e97442fb1ba4db7
+- kind: feat
+- message: Add user authentication registration endpoint
+- checksum: 8bfe3a097ba8f22041c5d22da0b999813042c435b3374fcdc9c3a8f715ecd5fa
