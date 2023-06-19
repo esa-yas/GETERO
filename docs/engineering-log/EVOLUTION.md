@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8767 / 37897
+Progress: 8768 / 37897
 
-- `2023-06-16T19:06:32Z` — **Priya Nair**: fix: Fix prisma client singleton hot-reload leak
 - `2023-06-16T19:27:42Z` — **Leo Petrov**: feat: Add login page and auth form validation (#9729)
 - `2023-06-16T19:31:03Z` — **Priya Nair**: Refactor auth service into modular handlers for multi-tenant path
 - `2023-06-16T19:38:24Z` — **Priya Nair**: docs: Clarify local development bootstrap steps
@@ -44,3 +43,4 @@ Progress: 8767 / 37897
 - `2023-06-19T05:15:36Z` — **Noah Okonkwo**: security: Rotate default JWT secrets in examples only
 - `2023-06-19T06:27:58Z` — **Sofia Park**: Add environment config validation with zod
 - `2023-06-19T08:14:54Z` — **Sofia Park**: Add JWT access token issuance across packages
+- `2023-06-19T08:32:54Z` — **Hannah Lind**: Fix invite token expiry timezone bug behind feature flag
