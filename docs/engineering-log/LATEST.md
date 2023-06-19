@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8782
-- when: 2023-06-19T15:16:05Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 8783
+- when: 2023-06-19T15:58:29Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add organization isolation query tests
-- checksum: 4c29edf761f21c6365b14a9b91b905f973cd94acf70cfab88423c96ba12b5a4b
+- kind: perf
+- message: Add composite index on users.email
+- checksum: c1d2a7ef9496aad0c98c2aea12bad6f7d1949d1b0b35e5c8e8b72038f52da07e

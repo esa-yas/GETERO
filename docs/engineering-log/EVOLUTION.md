@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8782 / 37897
+Progress: 8783 / 37897
 
-- `2023-06-17T18:47:55Z` — **Sofia Park**: Add tenant context resolver from JWT claims across packages
 - `2023-06-17T22:43:21Z` — **Leo Petrov**: Enforce helmet security headers on API
 - `2023-06-18T05:47:07Z` — **Diego Alvarez**: security: Enforce helmet security headers on API with better error codes
 - `2023-06-18T07:46:41Z` — **Noah Okonkwo**: Add auth login happy-path test
@@ -44,3 +43,4 @@ Progress: 8782 / 37897
 - `2023-06-19T13:06:59Z` — **Priya Nair**: refactor: Extract pagination utility for list endpoints after incident review
 - `2023-06-19T14:49:18Z` — **Kai Nakamura**: feat: Add OpenAPI swagger plugin registration across packages
 - `2023-06-19T15:16:05Z` — **Riley Brooks**: test: Add organization isolation query tests
+- `2023-06-19T15:58:29Z` — **Marcus Webb**: Add composite index on users.email
