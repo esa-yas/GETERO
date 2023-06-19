@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8770 / 37897
+Progress: 8771 / 37897
 
-- `2023-06-16T19:38:24Z` — **Priya Nair**: docs: Clarify local development bootstrap steps
 - `2023-06-16T20:52:19Z` — **Diego Alvarez**: Add auth login happy-path test in API gateway
 - `2023-06-16T20:54:23Z` — **Hannah Lind**: Add PostgreSQL docker compose service in API gateway
 - `2023-06-16T21:29:31Z` — **Grace Osei**: Fix department soft-delete filtering
@@ -44,3 +43,4 @@ Progress: 8770 / 37897
 - `2023-06-19T08:32:54Z` — **Hannah Lind**: Fix invite token expiry timezone bug behind feature flag
 - `2023-06-19T08:58:08Z` — **Leo Petrov**: Add prettier and editorconfig defaults
 - `2023-06-19T09:26:38Z` — **Jonah Blake**: fix: Fix JWT expiry skew between api nodes in API gateway
+- `2023-06-19T09:49:57Z` — **Diego Alvarez**: Add user authentication registration endpoint

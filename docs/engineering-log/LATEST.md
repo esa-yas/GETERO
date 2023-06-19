@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8770
-- when: 2023-06-19T09:26:38Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 8771
+- when: 2023-06-19T09:49:57Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix JWT expiry skew between api nodes in API gateway
-- checksum: c0f85c3ae85d08466352730900e53d4a2a9e38005be84b8fb1e01590fec06cd9
+- kind: feat
+- message: Add user authentication registration endpoint
+- checksum: 1b2fcdf3bf6fdd16b3e0363e95916611a4a2b43458b464971d076dfc8a2bfbaa
