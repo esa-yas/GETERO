@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8783
-- when: 2023-06-19T15:58:29Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 8784
+- when: 2023-06-19T16:51:36Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: perf
-- message: Add composite index on users.email
-- checksum: c1d2a7ef9496aad0c98c2aea12bad6f7d1949d1b0b35e5c8e8b72038f52da07e
+- kind: chore
+- message: chore: Add prettier and editorconfig defaults
+- checksum: 8f41be4e314960b273255f0ac34332060e3e761f3bc37d021052b6cffa376185
