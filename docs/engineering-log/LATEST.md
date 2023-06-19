@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8762
-- when: 2023-06-18T22:22:29Z
+- commit_index: 8763
+- when: 2023-06-19T03:14:16Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix password hash comparison timing leak path for multi-tenant path
-- checksum: c1c7b0ee63f3df278014907d396ef60705eb8245995a13bc1a1cc2550e294d61
+- kind: refactor
+- message: Refactor error response envelope format (#9763)
+- checksum: a23f6bd8a20eae03c0b7eda67c421c0d27ddc3fb1d86b2a23ba46e690f32da8b
