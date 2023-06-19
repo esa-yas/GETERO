@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8789 / 37897
+Progress: 8790 / 37897
 
-- `2023-06-18T11:19:37Z` — **Riley Brooks**: Fix CORS credentials for local web origin
 - `2023-06-18T11:47:41Z` — **Theo Martin**: chore: Upgrade TypeScript toolchain in API gateway
 - `2023-06-18T12:01:43Z` — **Riley Brooks**: test: Add RBAC deny-path coverage for multi-tenant path
 - `2023-06-18T12:32:30Z` — **Amira Hassan**: Cache permission sets in request context after incident review
@@ -44,3 +43,4 @@ Progress: 8789 / 37897
 - `2023-06-19T18:21:36Z` — **Theo Martin**: feat: Add RBAC middleware for protected routes after incident review
 - `2023-06-19T18:23:53Z` — **Theo Martin**: test: Add integration test for health endpoints after incident review
 - `2023-06-19T18:51:29Z` — **Diego Alvarez**: Add user authentication registration endpoint
+- `2023-06-19T20:16:52Z` — **Diego Alvarez**: Add composite index on users.email for multi-tenant path

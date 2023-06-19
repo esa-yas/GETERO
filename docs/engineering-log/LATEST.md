@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8789
-- when: 2023-06-19T18:51:29Z
+- commit_index: 8790
+- when: 2023-06-19T20:16:52Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: feat
-- message: Add user authentication registration endpoint
-- checksum: 8bfe3a097ba8f22041c5d22da0b999813042c435b3374fcdc9c3a8f715ecd5fa
+- kind: perf
+- message: Add composite index on users.email for multi-tenant path
+- checksum: d19317563b0b45ef8a2c84398b642416c64ad0aed4a9decec5f28b5a1269ea1f
