@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8781
-- when: 2023-06-19T14:49:18Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 8782
+- when: 2023-06-19T15:16:05Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add OpenAPI swagger plugin registration across packages
-- checksum: 75e36d8294898a7544b3c7afddc71179093055fb2a0533737b55e5ffc83df76b
+- kind: test
+- message: test: Add organization isolation query tests
+- checksum: 4c29edf761f21c6365b14a9b91b905f973cd94acf70cfab88423c96ba12b5a4b
