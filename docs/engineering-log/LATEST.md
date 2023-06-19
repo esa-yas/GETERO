@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8772
-- when: 2023-06-19T10:15:03Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 8773
+- when: 2023-06-19T10:57:23Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: refactor
-- message: Restructure packages shared types layout for multi-tenant path
-- checksum: c7bc948128519e538a6f0e3810d274c483a1691ec434fe088f84c9b4bbfc3258
+- kind: chore
+- message: Upgrade TypeScript toolchain
+- checksum: 502f876c120b8d37db7d8534b98c542c4124aca330780a011cf4fc13fe529361
