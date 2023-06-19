@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8771
-- when: 2023-06-19T09:49:57Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 8772
+- when: 2023-06-19T10:15:03Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: feat
-- message: Add user authentication registration endpoint
-- checksum: 1b2fcdf3bf6fdd16b3e0363e95916611a4a2b43458b464971d076dfc8a2bfbaa
+- kind: refactor
+- message: Restructure packages shared types layout for multi-tenant path
+- checksum: c7bc948128519e538a6f0e3810d274c483a1691ec434fe088f84c9b4bbfc3258
