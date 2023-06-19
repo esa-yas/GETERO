@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8769
-- when: 2023-06-19T08:58:08Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 8770
+- when: 2023-06-19T09:26:38Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: chore
-- message: Add prettier and editorconfig defaults
-- checksum: 8345d0ebf0cd6205f11bc350f33d270b005219ce03b94988d8f0ac9967984c01
+- kind: fix
+- message: fix: Fix JWT expiry skew between api nodes in API gateway
+- checksum: c0f85c3ae85d08466352730900e53d4a2a9e38005be84b8fb1e01590fec06cd9
