@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8778
-- when: 2023-06-19T12:41:22Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 8779
+- when: 2023-06-19T12:56:43Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add unit tests for password hashing helpers
-- checksum: ea2b56217b4443c7efda28463e9288ab5f12af925f82c0b61a9216072ff1dfc7
+- kind: feat
+- message: feat: Add initial Prisma schema for organizations for multi-tenant path
+- checksum: d65e978ee0d782adfc7608bd6043b79d1691ea09612f5400e62f8f980543d884
