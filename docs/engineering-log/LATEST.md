@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8773
-- when: 2023-06-19T10:57:23Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 8774
+- when: 2023-06-19T11:07:42Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: chore
-- message: Upgrade TypeScript toolchain
-- checksum: 502f876c120b8d37db7d8534b98c542c4124aca330780a011cf4fc13fe529361
+- kind: feat
+- message: feat: Add role and permission seed data (#9774)
+- checksum: bf3d3313f6d5746e1b5809b6b9f3843659065a52ec9f9c9356d85c9feb0a914a
