@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8774
-- when: 2023-06-19T11:07:42Z
+- commit_index: 8775
+- when: 2023-06-19T11:50:14Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add role and permission seed data (#9774)
-- checksum: bf3d3313f6d5746e1b5809b6b9f3843659065a52ec9f9c9356d85c9feb0a914a
+- message: Add environment config validation with zod after incident review
+- checksum: a62a27a7e7346c4e0ae61060f2e6f302a396ce9ae8fdf9ff14dd49a597780a26
