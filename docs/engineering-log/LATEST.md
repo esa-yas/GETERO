@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8822
-- when: 2023-06-20T20:24:42Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 8823
+- when: 2023-06-20T20:44:53Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: perf
-- message: Optimize organization membership lookup
-- checksum: e0fb46e694f654ec1d1774e0eb7674072935420289c206b7a80bf2a36ae7023e
+- kind: test
+- message: Add integration test for health endpoints after incident review
+- checksum: 8e06347218bedb7b28aa84a4b91b8ea99a0c4114baa31ea67b616f5887c0917f
