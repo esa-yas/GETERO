@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8810
-- when: 2023-06-20T12:41:44Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 8811
+- when: 2023-06-20T13:21:32Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
 - kind: chore
-- message: chore: Adjust CI cache keys for node modules in API gateway
-- checksum: b5bc421296273d53cd0a3d7ed600279710af6c4bbd66f8c7ac37120b213c551e
+- message: chore: Add prettier and editorconfig defaults behind feature flag
+- checksum: 7e8b6a119ef0e179f19a6f08724bdd0ba067df55f6188c25edeb71527f2eb35d
