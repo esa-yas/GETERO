@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8805
-- when: 2023-06-20T10:30:12Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 8806
+- when: 2023-06-20T11:17:55Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Extract pagination utility for list endpoints with better error codes
-- checksum: 41a6095dc55ca3c1d82847d49ac1db50953916b97b82c0cbc4a7bda3bf11accc
+- kind: chore
+- message: chore: Pin pnpm workspace package versions across packages
+- checksum: 281a9e33ccee81de9d43eed7e01346d5e79ace6524d90a73e245aa327fb6ef32
