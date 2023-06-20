@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8808
-- when: 2023-06-20T11:41:43Z
+- commit_index: 8809
+- when: 2023-06-20T12:14:18Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor tenant middleware shared helper
-- checksum: bf6bd84c34f48e58bb7977b557049de2fe1c244729e970d1289e25325b206e87
+- kind: test
+- message: Add unit tests for password hashing helpers
+- checksum: 28c4e52a3f24ca2364806a5fff27a4e0006a3b050036434d7ff48ff5461586d8
