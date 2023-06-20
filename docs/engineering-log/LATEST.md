@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8800
-- when: 2023-06-20T09:10:46Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 8801
+- when: 2023-06-20T09:27:41Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add team membership association table
-- checksum: bb3482f7df3dae82d76442bfc5eeb1509223773a344700d0d81e5071ad48c939
+- kind: security
+- message: Add rate limiting to auth endpoints across packages
+- checksum: 6a83f46eabf7ec639b1355ab04d200015ab9e1bf982d41d10727bb2f12df0494

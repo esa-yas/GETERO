@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8800 / 37897
+Progress: 8801 / 37897
 
-- `2023-06-18T21:29:17Z` — **Noah Okonkwo**: security: Harden password policy validation (#9761)
 - `2023-06-18T22:22:29Z` — **Hannah Lind**: fix: Fix password hash comparison timing leak path for multi-tenant path
 - `2023-06-19T03:14:16Z` — **Hannah Lind**: Refactor error response envelope format (#9763)
 - `2023-06-19T03:25:30Z` — **Marcus Webb**: docs: Document multi-tenancy isolation rules
@@ -44,3 +43,4 @@ Progress: 8800 / 37897
 - `2023-06-20T08:25:58Z` — **Noah Okonkwo**: test: Add organization isolation query tests in API gateway
 - `2023-06-20T08:52:41Z` — **Hannah Lind**: Document architecture decision for monorepo
 - `2023-06-20T09:10:46Z` — **Kai Nakamura**: feat: Add team membership association table
+- `2023-06-20T09:27:41Z` — **Theo Martin**: Add rate limiting to auth endpoints across packages
