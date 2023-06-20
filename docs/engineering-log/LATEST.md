@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8814
-- when: 2023-06-20T16:12:04Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 8815
+- when: 2023-06-20T16:27:51Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix prisma client singleton hot-reload leak for multi-tenant path
-- checksum: 3c4111b693e6becd5101942cfbb5a723bc4eb4d1114f22e16e11e76524bc7b38
+- kind: feat
+- message: Add tenant context resolver from JWT claims
+- checksum: dc4d5f8738f81f938b02ba4ea54f73a5daffeed481db5f476061f89d88e0e4d2
