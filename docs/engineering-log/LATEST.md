@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8812
-- when: 2023-06-20T13:42:22Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 8813
+- when: 2023-06-20T14:40:31Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: chore
-- message: Pin pnpm workspace package versions (#9812)
-- checksum: ee838fd0f21397b9a92aa685605c8f05a5b445ce423a04fd58cddc758412e586
+- kind: feat
+- message: feat: Add activity tracking event emitter after incident review
+- checksum: 4c92c102cc950432043650249f12bcee91f4ac0c0a845a5dc74eb6034b906c34
