@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8798 / 37897
+Progress: 8799 / 37897
 
-- `2023-06-18T18:16:58Z` — **Kai Nakamura**: fix: Fix unique email constraint across tenants for multi-tenant path
 - `2023-06-18T20:53:19Z` — **Leo Petrov**: Sanitize error messages in production mode behind feature flag
 - `2023-06-18T21:29:17Z` — **Noah Okonkwo**: security: Harden password policy validation (#9761)
 - `2023-06-18T22:22:29Z` — **Hannah Lind**: fix: Fix password hash comparison timing leak path for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 8798 / 37897
 - `2023-06-20T07:49:54Z` — **Marcus Webb**: Add login page and auth form validation with better error codes
 - `2023-06-20T08:19:52Z` — **Noah Okonkwo**: Fix password hash comparison timing leak path
 - `2023-06-20T08:25:58Z` — **Noah Okonkwo**: test: Add organization isolation query tests in API gateway
+- `2023-06-20T08:52:41Z` — **Hannah Lind**: Document architecture decision for monorepo

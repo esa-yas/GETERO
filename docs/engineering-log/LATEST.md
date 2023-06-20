@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8798
-- when: 2023-06-20T08:25:58Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 8799
+- when: 2023-06-20T08:52:41Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add organization isolation query tests in API gateway
-- checksum: 25fe651b03537c513540cbf9d85850dab1bcaa244ff7080a46c30b16c5aece95
+- kind: docs
+- message: Document architecture decision for monorepo
+- checksum: e6dd749aab486dd031e5561d37aa11db9d69ebd224b89af6fee952e596460a21
