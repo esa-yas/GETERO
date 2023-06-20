@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8797
-- when: 2023-06-20T08:19:52Z
+- commit_index: 8798
+- when: 2023-06-20T08:25:58Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix password hash comparison timing leak path
-- checksum: 7a1e977a603fabde7a263af8bfcbee10215931a43690274548895813dbcf5b65
+- kind: test
+- message: test: Add organization isolation query tests in API gateway
+- checksum: 25fe651b03537c513540cbf9d85850dab1bcaa244ff7080a46c30b16c5aece95
