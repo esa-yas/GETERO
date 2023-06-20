@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8821
-- when: 2023-06-20T19:49:26Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 8822
+- when: 2023-06-20T20:24:42Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Document architecture decision for monorepo in API gateway
-- checksum: bc0a67654655b9fee04bccfc4b5b8e15511074406701a6de925d616dde27fe9e
+- kind: perf
+- message: Optimize organization membership lookup
+- checksum: e0fb46e694f654ec1d1774e0eb7674072935420289c206b7a80bf2a36ae7023e
