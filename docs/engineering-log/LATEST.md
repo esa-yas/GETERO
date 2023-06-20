@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8809
-- when: 2023-06-20T12:14:18Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 8810
+- when: 2023-06-20T12:41:44Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: test
-- message: Add unit tests for password hashing helpers
-- checksum: 28c4e52a3f24ca2364806a5fff27a4e0006a3b050036434d7ff48ff5461586d8
+- kind: chore
+- message: chore: Adjust CI cache keys for node modules in API gateway
+- checksum: b5bc421296273d53cd0a3d7ed600279710af6c4bbd66f8c7ac37120b213c551e
