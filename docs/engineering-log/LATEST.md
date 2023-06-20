@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8793
-- when: 2023-06-20T01:01:49Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 8794
+- when: 2023-06-20T05:28:27Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: docs
-- message: Clarify local development bootstrap steps
-- checksum: eee4d3f098703826dd600bc9f49eebecc60a55d99cf57eb379c62ddce2c729da
+- kind: feat
+- message: Add role and permission seed data
+- checksum: f57ab42d53dc9869e4cc8f52be861d00ccff0b499832757379678ce84a163e19
