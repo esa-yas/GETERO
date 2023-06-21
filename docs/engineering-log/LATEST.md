@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8850
-- when: 2023-06-21T17:48:27Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 8851
+- when: 2023-06-21T18:06:39Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: chore
-- message: Sync .env.example with new auth vars
-- checksum: 60a8faa91d4fe7aac2dcf03895efb530fcf224008015898bfa4ba1c2f4e04185
+- kind: fix
+- message: fix: Fix invite token expiry timezone bug for multi-tenant path
+- checksum: 2089fc7fbdedd19fb4fd3fb46639a3e25ac17f269a8a9479c9a2dba3ec1e658a
