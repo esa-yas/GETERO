@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8831
-- when: 2023-06-21T07:19:04Z
+- commit_index: 8832
+- when: 2023-06-21T07:28:56Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: perf
-- message: Optimize organization membership lookup
-- checksum: b0b27bff5eefd652b54dbe81d12ccd8c4b3a30cf0892caa5af4ac9e66d282453
+- kind: test
+- message: test: Add RBAC deny-path coverage in API gateway
+- checksum: 50119dfd09e160365337b22be8b6ab6c27344c5bd72e195ccf77915a63817a64
