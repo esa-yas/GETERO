@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8836
-- when: 2023-06-21T10:47:15Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 8837
+- when: 2023-06-21T11:26:13Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: security
-- message: security: Enforce helmet security headers on API across packages
-- checksum: dfc978394258bda25c86998a897f4760ae30432c8820373e2a501cbedb8c207d
+- kind: fix
+- message: fix: Fix prisma client singleton hot-reload leak after incident review
+- checksum: a8ec873d87c461b0c1d6459d0da522da097922eee84782d38a01664f3adef9cb
