@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8837 / 37897
+Progress: 8838 / 37897
 
-- `2023-06-20T08:25:58Z` — **Noah Okonkwo**: test: Add organization isolation query tests in API gateway
 - `2023-06-20T08:52:41Z` — **Hannah Lind**: Document architecture decision for monorepo
 - `2023-06-20T09:10:46Z` — **Kai Nakamura**: feat: Add team membership association table
 - `2023-06-20T09:27:41Z` — **Theo Martin**: Add rate limiting to auth endpoints across packages
@@ -44,3 +43,4 @@ Progress: 8837 / 37897
 - `2023-06-21T09:14:01Z` — **Diego Alvarez**: Extract pagination utility for list endpoints
 - `2023-06-21T10:47:15Z` — **Riley Brooks**: security: Enforce helmet security headers on API across packages
 - `2023-06-21T11:26:13Z` — **Grace Osei**: fix: Fix prisma client singleton hot-reload leak after incident review
+- `2023-06-21T12:00:46Z` — **Diego Alvarez**: fix: Fix organizationId null on first login across packages
