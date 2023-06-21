@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8847
-- when: 2023-06-21T15:42:32Z
+- commit_index: 8848
+- when: 2023-06-21T15:55:15Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Upgrade TypeScript toolchain
-- checksum: 186dd7d1370162d93e2185e69631df17f4b7b428fe6930b087caf693df484e6f
+- kind: refactor
+- message: refactor: Refactor tenant middleware shared helper across packages
+- checksum: 0728f22f44f336f3fcee9361fb959034dff1e068c22e405d2644d6678900f543
