@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8834
-- when: 2023-06-21T08:06:56Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 8835
+- when: 2023-06-21T09:14:01Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
 - kind: refactor
-- message: Simplify organization repository queries for multi-tenant path
-- checksum: ca8c8432601c3c2ba92ad5c95de1af8fb92b6d95a3004df3a182cadb645fe455
+- message: Extract pagination utility for list endpoints
+- checksum: c690677af1b89c55f30486fac550c486713055ec4b29e06ecddfeab2518e372a
