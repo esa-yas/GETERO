@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8857
-- when: 2023-06-21T19:37:17Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 8858
+- when: 2023-06-21T19:47:33Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add unit tests for password hashing helpers for multi-tenant path
-- checksum: df54360dbec225e5f3b6c2b858893e09c0ea8faacaeea9aef97f36afae1cfb87
+- kind: refactor
+- message: refactor: Restructure packages shared types layout
+- checksum: dd0ba60b53ec54434583d091c6db00718389994d01dfe5adc1cb5c1adcced715
