@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8839
-- when: 2023-06-21T12:05:41Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 8840
+- when: 2023-06-21T12:20:28Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix missing index on audit_logs.created_at in API gateway
-- checksum: 13472e300e5d83cdd8224e6e841945a2f6542f83438e6d6c9294c90cfd9f5a4d
+- kind: refactor
+- message: Simplify organization repository queries
+- checksum: dd998bcd883cdb07789c215dd0a049b7232e85b4ea0f800c1558a539697a04a6
