@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8840 / 37897
+Progress: 8841 / 37897
 
-- `2023-06-20T09:27:41Z` — **Theo Martin**: Add rate limiting to auth endpoints across packages
 - `2023-06-20T10:05:38Z` — **Theo Martin**: Add OpenAPI swagger plugin registration for multi-tenant path
 - `2023-06-20T10:11:04Z` — **Noah Okonkwo**: perf: Optimize organization membership lookup (#9803)
 - `2023-06-20T10:13:47Z` — **Priya Nair**: security: Enforce helmet security headers on API after incident review
@@ -44,3 +43,4 @@ Progress: 8840 / 37897
 - `2023-06-21T12:00:46Z` — **Diego Alvarez**: fix: Fix organizationId null on first login across packages
 - `2023-06-21T12:05:41Z` — **Jonah Blake**: fix: Fix missing index on audit_logs.created_at in API gateway
 - `2023-06-21T12:20:28Z` — **Sofia Park**: Simplify organization repository queries
+- `2023-06-21T12:30:55Z` — **Ava Chen**: Fix prisma client singleton hot-reload leak after incident review
