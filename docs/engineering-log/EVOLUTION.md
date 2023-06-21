@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8828 / 37897
+Progress: 8829 / 37897
 
-- `2023-06-19T18:51:29Z` — **Diego Alvarez**: Add user authentication registration endpoint
 - `2023-06-19T20:16:52Z` — **Diego Alvarez**: Add composite index on users.email for multi-tenant path
 - `2023-06-19T23:10:24Z` — **Leo Petrov**: feat: Add structured logging with request ids across packages
 - `2023-06-20T00:39:46Z` — **Grace Osei**: Add auth login happy-path test after incident review
@@ -44,3 +43,4 @@ Progress: 8828 / 37897
 - `2023-06-20T23:33:02Z` — **Jonah Blake**: Add audit log table and write helper for multi-tenant path
 - `2023-06-21T01:36:17Z` — **Grace Osei**: docs: Clarify local development bootstrap steps
 - `2023-06-21T03:30:15Z` — **Ava Chen**: Fix department soft-delete filtering with better error codes
+- `2023-06-21T05:14:18Z` — **Priya Nair**: chore: Add prettier and editorconfig defaults in API gateway

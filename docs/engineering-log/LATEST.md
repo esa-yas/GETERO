@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8828
-- when: 2023-06-21T03:30:15Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 8829
+- when: 2023-06-21T05:14:18Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix department soft-delete filtering with better error codes
-- checksum: 6aa867b955eb2437d01565142966ec596560a716fd86476546016843f9ff142b
+- kind: chore
+- message: chore: Add prettier and editorconfig defaults in API gateway
+- checksum: 58e3c5e603c3fe63709d2ba002203d71e358d6480212ea56a8489168cac8d335
