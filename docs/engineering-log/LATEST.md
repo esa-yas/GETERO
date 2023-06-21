@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8846
-- when: 2023-06-21T15:41:20Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 8847
+- when: 2023-06-21T15:42:32Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor error response envelope format
-- checksum: 4cab24c4ab8efaeef59e9b4d701f955f30eb89a05d04ca944e0412ecc94a195c
+- kind: chore
+- message: chore: Upgrade TypeScript toolchain
+- checksum: 186dd7d1370162d93e2185e69631df17f4b7b428fe6930b087caf693df484e6f
