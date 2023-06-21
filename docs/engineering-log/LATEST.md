@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8827
-- when: 2023-06-21T01:36:17Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 8828
+- when: 2023-06-21T03:30:15Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Clarify local development bootstrap steps
-- checksum: ce0710ed347179da575bfbf605a886ef081fed2d9b417a1de69fdfbbc914b6fc
+- kind: fix
+- message: Fix department soft-delete filtering with better error codes
+- checksum: 6aa867b955eb2437d01565142966ec596560a716fd86476546016843f9ff142b
