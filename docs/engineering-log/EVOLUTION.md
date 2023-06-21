@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8835 / 37897
+Progress: 8836 / 37897
 
-- `2023-06-20T07:49:54Z` — **Marcus Webb**: Add login page and auth form validation with better error codes
 - `2023-06-20T08:19:52Z` — **Noah Okonkwo**: Fix password hash comparison timing leak path
 - `2023-06-20T08:25:58Z` — **Noah Okonkwo**: test: Add organization isolation query tests in API gateway
 - `2023-06-20T08:52:41Z` — **Hannah Lind**: Document architecture decision for monorepo
@@ -44,3 +43,4 @@ Progress: 8835 / 37897
 - `2023-06-21T07:56:29Z` — **Marcus Webb**: fix: Fix invite token expiry timezone bug
 - `2023-06-21T08:06:56Z` — **Grace Osei**: Simplify organization repository queries for multi-tenant path
 - `2023-06-21T09:14:01Z` — **Diego Alvarez**: Extract pagination utility for list endpoints
+- `2023-06-21T10:47:15Z` — **Riley Brooks**: security: Enforce helmet security headers on API across packages
