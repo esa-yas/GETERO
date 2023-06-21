@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8851
-- when: 2023-06-21T18:06:39Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 8852
+- when: 2023-06-21T18:31:19Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix invite token expiry timezone bug for multi-tenant path
-- checksum: 2089fc7fbdedd19fb4fd3fb46639a3e25ac17f269a8a9479c9a2dba3ec1e658a
+- kind: security
+- message: security: Rotate default JWT secrets in examples only
+- checksum: 40d3eb462dfd5666e38f00babfebe7af402dc67fe30b35b990757532441fe60e

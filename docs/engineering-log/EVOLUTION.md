@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8851 / 37897
+Progress: 8852 / 37897
 
-- `2023-06-20T13:42:22Z` — **Jonah Blake**: Pin pnpm workspace package versions (#9812)
 - `2023-06-20T14:40:31Z` — **Hannah Lind**: feat: Add activity tracking event emitter after incident review
 - `2023-06-20T16:12:04Z` — **Grace Osei**: fix: Fix prisma client singleton hot-reload leak for multi-tenant path
 - `2023-06-20T16:27:51Z` — **Marcus Webb**: Add tenant context resolver from JWT claims
@@ -44,3 +43,4 @@ Progress: 8851 / 37897
 - `2023-06-21T16:41:50Z` — **Sofia Park**: feat: Add audit log table and write helper with better error codes
 - `2023-06-21T17:48:27Z` — **Sofia Park**: Sync .env.example with new auth vars
 - `2023-06-21T18:06:39Z` — **Jonah Blake**: fix: Fix invite token expiry timezone bug for multi-tenant path
+- `2023-06-21T18:31:19Z` — **Elena Rossi**: security: Rotate default JWT secrets in examples only
