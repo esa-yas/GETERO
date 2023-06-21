@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8829
-- when: 2023-06-21T05:14:18Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 8830
+- when: 2023-06-21T05:38:54Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Add prettier and editorconfig defaults in API gateway
-- checksum: 58e3c5e603c3fe63709d2ba002203d71e358d6480212ea56a8489168cac8d335
+- kind: perf
+- message: Reduce N+1 on team member listing with better error codes
+- checksum: 1a0d1449ba55df86e581c70e272dddcc35badeea9c60272eb83a7c9bbd52f74c
