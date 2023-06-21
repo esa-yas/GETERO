@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8841
-- when: 2023-06-21T12:30:55Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 8842
+- when: 2023-06-21T14:30:37Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix prisma client singleton hot-reload leak after incident review
-- checksum: 2d74e996e50d93f774beb0b297181b875afde7b4d8fc9d447ad1044144817286
+- kind: feat
+- message: Add monorepo workspace bootstrap
+- checksum: e98d6a0d1341d9776b3651045365768d2ac766d60abb92f1e50c9315fc1a6424
