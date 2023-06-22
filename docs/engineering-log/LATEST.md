@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8870
-- when: 2023-06-22T09:23:52Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 8871
+- when: 2023-06-22T10:02:35Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: chore
-- message: Adjust CI cache keys for node modules after incident review
-- checksum: 52b34fe8ccc696c49e1bd586484099f41fa30a5f65e8c56e0e27d7fc3a766495
+- kind: refactor
+- message: Extract pagination utility for list endpoints (#9871)
+- checksum: ffddd91a2dccb341a1f4828ab4bedde165ae584ad3b5bf922bfab51801516a75
