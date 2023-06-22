@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8883
-- when: 2023-06-22T20:04:29Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 8884
+- when: 2023-06-22T20:13:48Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: security
-- message: Add rate limiting to auth endpoints across packages
-- checksum: 8090f7e7ad7a28a863f039f568fcf3f4d6c7dd9293aeb5848390fb9c07fae29b
+- kind: test
+- message: Add RBAC deny-path coverage
+- checksum: ce8f2f2ab23a5290d14b9b61bc7d98d5c9535b740ad70077103bb3b3333be125
