@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8864
-- when: 2023-06-22T05:30:32Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 8865
+- when: 2023-06-22T06:22:49Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Reduce N+1 on team member listing with better error codes
-- checksum: 7957559e4235c4a269b75c712ccef7f0710ea513280a9e929aca71763a438bc9
+- kind: security
+- message: Sanitize error messages in production mode in API gateway
+- checksum: ed5bc77501d2101743586c4a48d9940098feeaad589dbccb5dbbcd0ef858eab1
