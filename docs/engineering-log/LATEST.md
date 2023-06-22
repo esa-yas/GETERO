@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8872
-- when: 2023-06-22T11:32:57Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 8873
+- when: 2023-06-22T12:18:19Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add team membership association table
-- checksum: c06c8f93e802a9121418bf090779341215187e41cd7bcc39c0398397322d1916
+- kind: chore
+- message: chore: Sync .env.example with new auth vars
+- checksum: 0ccb9936a6c959757ab297eafc67d728e78f6d6d85966714807b683cf49dd0a9
