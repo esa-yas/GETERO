@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8873
-- when: 2023-06-22T12:18:19Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 8874
+- when: 2023-06-22T12:32:34Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Sync .env.example with new auth vars
-- checksum: 0ccb9936a6c959757ab297eafc67d728e78f6d6d85966714807b683cf49dd0a9
+- kind: fix
+- message: fix: Fix invite token expiry timezone bug
+- checksum: 3a344e5b8f3661dee2e9c5f9cafe290645e8515851e06fd0324c6286496da2e5
