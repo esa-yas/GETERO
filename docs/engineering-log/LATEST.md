@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8879
-- when: 2023-06-22T18:50:50Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 8880
+- when: 2023-06-22T19:13:27Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: docs
-- message: Document architecture decision for monorepo for multi-tenant path
-- checksum: 5f503b2e7d34931c3307fb0e8e7b710492e23052148b7c21cac20285fc999c0d
+- kind: refactor
+- message: Refactor tenant middleware shared helper
+- checksum: b7176afae60c7dc55d10d17f38f122f1c8c7f073dfaf14cbfa67fde1c9d7f17e
