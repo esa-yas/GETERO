@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8885
-- when: 2023-06-22T21:58:11Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 8886
+- when: 2023-06-22T22:50:37Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor error response envelope format with better error codes
-- checksum: 51cb3ac591c3a17f930579719184f8c0d60a8b486251b1461c3069b0141209fe
+- kind: fix
+- message: fix: Fix JWT expiry skew between api nodes for multi-tenant path
+- checksum: 27dd916b44ebfb39bc58c092083a3fc4e3d32cafdea2c63ce31a5d1ba3c8c7a2
