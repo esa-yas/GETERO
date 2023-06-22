@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8863
-- when: 2023-06-22T03:09:28Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 8864
+- when: 2023-06-22T05:30:32Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add activity tracking event emitter
-- checksum: 9353766d812885bff932c155da29954535c148307fba2e0dd895783c0368635f
+- kind: perf
+- message: perf: Reduce N+1 on team member listing with better error codes
+- checksum: 7957559e4235c4a269b75c712ccef7f0710ea513280a9e929aca71763a438bc9
