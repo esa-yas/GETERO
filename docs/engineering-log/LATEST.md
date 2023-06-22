@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8871
-- when: 2023-06-22T10:02:35Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 8872
+- when: 2023-06-22T11:32:57Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: refactor
-- message: Extract pagination utility for list endpoints (#9871)
-- checksum: ffddd91a2dccb341a1f4828ab4bedde165ae584ad3b5bf922bfab51801516a75
+- kind: feat
+- message: feat: Add team membership association table
+- checksum: c06c8f93e802a9121418bf090779341215187e41cd7bcc39c0398397322d1916
