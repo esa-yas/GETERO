@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8874
-- when: 2023-06-22T12:32:34Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 8875
+- when: 2023-06-22T13:03:58Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix invite token expiry timezone bug
-- checksum: 3a344e5b8f3661dee2e9c5f9cafe290645e8515851e06fd0324c6286496da2e5
+- kind: perf
+- message: Reduce N+1 on team member listing across packages
+- checksum: 05c3bed0c810ad4134d778273d27b9bdca243ffd416e89abbbdcc23908ed0049
