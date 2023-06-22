@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8878 / 37897
+Progress: 8879 / 37897
 
-- `2023-06-21T12:05:41Z` — **Jonah Blake**: fix: Fix missing index on audit_logs.created_at in API gateway
 - `2023-06-21T12:20:28Z` — **Sofia Park**: Simplify organization repository queries
 - `2023-06-21T12:30:55Z` — **Ava Chen**: Fix prisma client singleton hot-reload leak after incident review
 - `2023-06-21T14:30:37Z` — **Theo Martin**: Add monorepo workspace bootstrap
@@ -44,3 +43,4 @@ Progress: 8878 / 37897
 - `2023-06-22T14:43:35Z` — **Priya Nair**: Fix department soft-delete filtering in API gateway
 - `2023-06-22T14:55:58Z` — **Jonah Blake**: fix: Fix CORS credentials for local web origin
 - `2023-06-22T15:08:36Z` — **Sofia Park**: Add team membership association table for multi-tenant path
+- `2023-06-22T18:50:50Z` — **Leo Petrov**: Document architecture decision for monorepo for multi-tenant path
