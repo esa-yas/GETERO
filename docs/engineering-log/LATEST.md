@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8866
-- when: 2023-06-22T07:54:14Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 8867
+- when: 2023-06-22T08:39:55Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: chore
-- message: Pin pnpm workspace package versions after incident review
-- checksum: 5068546ada5158615573c2db715482f3366dd689b7d26f29c2691fe193efab7f
+- kind: feat
+- message: feat: Add health check endpoints for API behind feature flag
+- checksum: 9cbc33a01e381d4e35c1977f1dbc3e807f56bf46dd1896d9a6ac3f0d02622a4a
