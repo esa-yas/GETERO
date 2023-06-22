@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8881
-- when: 2023-06-22T19:52:00Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 8882
+- when: 2023-06-22T20:00:38Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: refactor
-- message: Restructure packages shared types layout (#9881)
-- checksum: 599a1c2646c22c27514c178282ccc0d965dac0f94a63a8e52c058fbc2ec1eaf9
+- kind: feat
+- message: feat: Add PostgreSQL docker compose service
+- checksum: eb3150b2fae3a0f413423e76e2121f77488efb648e6f4e237bb35f495a060f7a
