@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8865
-- when: 2023-06-22T06:22:49Z
+- commit_index: 8866
+- when: 2023-06-22T07:54:14Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: security
-- message: Sanitize error messages in production mode in API gateway
-- checksum: ed5bc77501d2101743586c4a48d9940098feeaad589dbccb5dbbcd0ef858eab1
+- kind: chore
+- message: Pin pnpm workspace package versions after incident review
+- checksum: 5068546ada5158615573c2db715482f3366dd689b7d26f29c2691fe193efab7f
