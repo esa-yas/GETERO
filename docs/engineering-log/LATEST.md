@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8875
-- when: 2023-06-22T13:03:58Z
+- commit_index: 8876
+- when: 2023-06-22T14:43:35Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: perf
-- message: Reduce N+1 on team member listing across packages
-- checksum: 05c3bed0c810ad4134d778273d27b9bdca243ffd416e89abbbdcc23908ed0049
+- kind: fix
+- message: Fix department soft-delete filtering in API gateway
+- checksum: 1181deb78ea67b9621670448a7288646744d1994ebb6e4462272b6071534a635

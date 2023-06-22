@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8875 / 37897
+Progress: 8876 / 37897
 
-- `2023-06-21T10:47:15Z` — **Riley Brooks**: security: Enforce helmet security headers on API across packages
 - `2023-06-21T11:26:13Z` — **Grace Osei**: fix: Fix prisma client singleton hot-reload leak after incident review
 - `2023-06-21T12:00:46Z` — **Diego Alvarez**: fix: Fix organizationId null on first login across packages
 - `2023-06-21T12:05:41Z` — **Jonah Blake**: fix: Fix missing index on audit_logs.created_at in API gateway
@@ -44,3 +43,4 @@ Progress: 8875 / 37897
 - `2023-06-22T12:18:19Z` — **Amira Hassan**: chore: Sync .env.example with new auth vars
 - `2023-06-22T12:32:34Z` — **Theo Martin**: fix: Fix invite token expiry timezone bug
 - `2023-06-22T13:03:58Z` — **Priya Nair**: Reduce N+1 on team member listing across packages
+- `2023-06-22T14:43:35Z` — **Priya Nair**: Fix department soft-delete filtering in API gateway
