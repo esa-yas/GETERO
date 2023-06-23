@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8890 / 37897
+Progress: 8891 / 37897
 
-- `2023-06-21T18:06:39Z` — **Jonah Blake**: fix: Fix invite token expiry timezone bug for multi-tenant path
 - `2023-06-21T18:31:19Z` — **Elena Rossi**: security: Rotate default JWT secrets in examples only
 - `2023-06-21T18:43:03Z` — **Amira Hassan**: Pin pnpm workspace package versions
 - `2023-06-21T18:59:20Z` — **Noah Okonkwo**: feat: Add health check endpoints for API
@@ -44,3 +43,4 @@ Progress: 8890 / 37897
 - `2023-06-23T01:55:30Z` — **Grace Osei**: perf: Cache permission sets in request context across packages
 - `2023-06-23T03:04:14Z` — **Hannah Lind**: Add refresh token rotation scaffold behind feature flag
 - `2023-06-23T03:29:30Z` — **Amira Hassan**: Add department model and CRUD routes for multi-tenant path
+- `2023-06-23T03:46:21Z` — **Jonah Blake**: fix: Fix session refresh race on concurrent tabs behind feature flag
