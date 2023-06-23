@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8925 / 37897
+Progress: 8926 / 37897
 
-- `2023-06-22T22:50:37Z` — **Theo Martin**: fix: Fix JWT expiry skew between api nodes for multi-tenant path
 - `2023-06-23T00:35:27Z` — **Grace Osei**: Adjust CI cache keys for node modules
 - `2023-06-23T01:55:30Z` — **Grace Osei**: perf: Cache permission sets in request context across packages
 - `2023-06-23T03:04:14Z` — **Hannah Lind**: Add refresh token rotation scaffold behind feature flag
@@ -44,3 +43,4 @@ Progress: 8925 / 37897
 - `2023-06-23T20:55:22Z` — **Ava Chen**: Add ADR for JWT session strategy behind feature flag
 - `2023-06-23T21:04:24Z` — **Jonah Blake**: chore: Sync .env.example with new auth vars
 - `2023-06-23T21:55:35Z` — **Jonah Blake**: Add ADR for JWT session strategy behind feature flag
+- `2023-06-23T21:59:23Z` — **Theo Martin**: Refactor auth service into modular handlers (#9926)
