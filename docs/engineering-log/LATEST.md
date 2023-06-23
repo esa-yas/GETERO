@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8927
-- when: 2023-06-23T22:34:52Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 8928
+- when: 2023-06-23T23:33:12Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix prisma client singleton hot-reload leak
-- checksum: c34403c33bceb8dad2aafdc9d10d4955bc883b855adf2bccdc1eb947f5169660
+- kind: feat
+- message: Add Next.js app shell and routing
+- checksum: 91c21a8b5eff0a6d4e7b7782dfcb12354c2e6a881db3fc6d6045fc3b002c24fd
