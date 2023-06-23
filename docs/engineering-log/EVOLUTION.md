@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8915 / 37897
+Progress: 8916 / 37897
 
-- `2023-06-22T14:43:35Z` — **Priya Nair**: Fix department soft-delete filtering in API gateway
 - `2023-06-22T14:55:58Z` — **Jonah Blake**: fix: Fix CORS credentials for local web origin
 - `2023-06-22T15:08:36Z` — **Sofia Park**: Add team membership association table for multi-tenant path
 - `2023-06-22T18:50:50Z` — **Leo Petrov**: Document architecture decision for monorepo for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 8915 / 37897
 - `2023-06-23T15:50:51Z` — **Kai Nakamura**: feat: Add monorepo workspace bootstrap
 - `2023-06-23T16:23:27Z` — **Diego Alvarez**: fix: Fix CORS credentials for local web origin
 - `2023-06-23T16:29:05Z` — **Noah Okonkwo**: feat: Add PostgreSQL docker compose service behind feature flag
+- `2023-06-23T17:22:58Z` — **Ava Chen**: Fix unique email constraint across tenants with better error codes
