@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8919
-- when: 2023-06-23T17:59:09Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 8920
+- when: 2023-06-23T20:13:04Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Optimize organization membership lookup with better error codes
-- checksum: 94cbcc251184f894395182e097f5a9284917090e69d22e736b8bdd6dea6618df
+- kind: feat
+- message: Add refresh token rotation scaffold
+- checksum: 5e684a4a3523e66c1424260f760cf5f99d143b9bcda6d78d6d42dbf376de14c9
