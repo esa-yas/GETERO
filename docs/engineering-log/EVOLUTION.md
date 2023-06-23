@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8888 / 37897
+Progress: 8889 / 37897
 
-- `2023-06-21T16:41:50Z` — **Sofia Park**: feat: Add audit log table and write helper with better error codes
 - `2023-06-21T17:48:27Z` — **Sofia Park**: Sync .env.example with new auth vars
 - `2023-06-21T18:06:39Z` — **Jonah Blake**: fix: Fix invite token expiry timezone bug for multi-tenant path
 - `2023-06-21T18:31:19Z` — **Elena Rossi**: security: Rotate default JWT secrets in examples only
@@ -44,3 +43,4 @@ Progress: 8888 / 37897
 - `2023-06-22T22:50:37Z` — **Theo Martin**: fix: Fix JWT expiry skew between api nodes for multi-tenant path
 - `2023-06-23T00:35:27Z` — **Grace Osei**: Adjust CI cache keys for node modules
 - `2023-06-23T01:55:30Z` — **Grace Osei**: perf: Cache permission sets in request context across packages
+- `2023-06-23T03:04:14Z` — **Hannah Lind**: Add refresh token rotation scaffold behind feature flag

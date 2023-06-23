@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8888
-- when: 2023-06-23T01:55:30Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 8889
+- when: 2023-06-23T03:04:14Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Cache permission sets in request context across packages
-- checksum: 872803f475ccfc24b0328c56ad263486de9612eab52c6af658aac73c39c01bc3
+- kind: feat
+- message: Add refresh token rotation scaffold behind feature flag
+- checksum: 53565f1df1bd705bf780ae71deaa2b8c14a8868069026d9500ff9ab933138f59
