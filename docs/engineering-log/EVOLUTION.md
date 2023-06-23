@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8922 / 37897
+Progress: 8923 / 37897
 
-- `2023-06-22T20:04:29Z` — **Riley Brooks**: Add rate limiting to auth endpoints across packages
 - `2023-06-22T20:13:48Z` — **Grace Osei**: Add RBAC deny-path coverage
 - `2023-06-22T21:58:11Z` — **Leo Petrov**: refactor: Refactor error response envelope format with better error codes
 - `2023-06-22T22:50:37Z` — **Theo Martin**: fix: Fix JWT expiry skew between api nodes for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 8922 / 37897
 - `2023-06-23T20:13:04Z` — **Leo Petrov**: Add refresh token rotation scaffold
 - `2023-06-23T20:19:50Z` — **Riley Brooks**: Fix JWT expiry skew between api nodes behind feature flag
 - `2023-06-23T20:38:23Z` — **Riley Brooks**: Add audit log table and write helper
+- `2023-06-23T20:55:22Z` — **Ava Chen**: Add ADR for JWT session strategy behind feature flag
