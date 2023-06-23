@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8912
-- when: 2023-06-23T15:05:25Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 8913
+- when: 2023-06-23T15:50:51Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Add prettier and editorconfig defaults for multi-tenant path
-- checksum: 2bac7b62d6479ccf24b7537f292d5ec054c53d9a3776a968876480babaed5edd
+- kind: feat
+- message: feat: Add monorepo workspace bootstrap
+- checksum: b195358cbb144df8f48f8029eb7a019939f80a8f236d68ea53d1723e33a08800
