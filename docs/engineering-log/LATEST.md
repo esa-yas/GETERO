@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8909
-- when: 2023-06-23T13:24:29Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 8910
+- when: 2023-06-23T13:49:13Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add structured logging with request ids with better error codes
-- checksum: 43efcfc46c8b5bacfa3b5ff7f719e8fbfe1ecaa1e9f9cfd764b6f58bad388464
+- message: feat: Add role and permission seed data after incident review
+- checksum: ab644252545ccc4363fcc9261916ee361da52bdb6c589376636e567a1c6320c2
