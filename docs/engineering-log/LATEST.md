@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8893
-- when: 2023-06-23T05:58:23Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 8894
+- when: 2023-06-23T07:23:11Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: feat
-- message: Add structured logging with request ids (#9893)
-- checksum: 9e75c200c8b600fd55f84bc9d0974dec670500b1b77d092537889d593938eaaa
+- kind: test
+- message: test: Add unit tests for password hashing helpers (#9894)
+- checksum: 5b445d6800c87ecadbb9a575c666aff173638fe30ef68204590fa545ac873872
