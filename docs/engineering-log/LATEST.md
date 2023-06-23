@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8926
-- when: 2023-06-23T21:59:23Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 8927
+- when: 2023-06-23T22:34:52Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor auth service into modular handlers (#9926)
-- checksum: c4db5bd128f7cbdeff4f2b7c1164c96078cc269b7d9a272f8828dd982f43c12b
+- kind: fix
+- message: fix: Fix prisma client singleton hot-reload leak
+- checksum: c34403c33bceb8dad2aafdc9d10d4955bc883b855adf2bccdc1eb947f5169660
