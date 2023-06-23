@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8916
-- when: 2023-06-23T17:22:58Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 8917
+- when: 2023-06-23T17:29:53Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix unique email constraint across tenants with better error codes
-- checksum: dbb52fbb5bfec4b4928054ce48322ad55c029e23c8662ea2b952b73d0b47c8d8
+- kind: feat
+- message: Add team membership association table
+- checksum: fbf3b1477056895a9164bd6e1aa5f2c55c448554665656f9d4ee7350c855d370
