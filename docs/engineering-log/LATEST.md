@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8918
-- when: 2023-06-23T17:45:02Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 8919
+- when: 2023-06-23T17:59:09Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor error response envelope format in API gateway
-- checksum: 51307d177d6d8d90de6f04b9d23aceca93b78df0e6990e6351208a9639ce640c
+- kind: perf
+- message: perf: Optimize organization membership lookup with better error codes
+- checksum: 94cbcc251184f894395182e097f5a9284917090e69d22e736b8bdd6dea6618df
