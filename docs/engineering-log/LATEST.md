@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8892
-- when: 2023-06-23T04:17:31Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 8893
+- when: 2023-06-23T05:58:23Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: security
-- message: security: Harden password policy validation in API gateway
-- checksum: b02070624064974c9e7fd13df6fb1de6a7f28ea4d0928cd74e9271dda5ca4d87
+- kind: feat
+- message: Add structured logging with request ids (#9893)
+- checksum: 9e75c200c8b600fd55f84bc9d0974dec670500b1b77d092537889d593938eaaa
