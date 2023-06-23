@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8886
-- when: 2023-06-22T22:50:37Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 8887
+- when: 2023-06-23T00:35:27Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix JWT expiry skew between api nodes for multi-tenant path
-- checksum: 27dd916b44ebfb39bc58c092083a3fc4e3d32cafdea2c63ce31a5d1ba3c8c7a2
+- kind: chore
+- message: Adjust CI cache keys for node modules
+- checksum: 1cfbdfe49ea16fe75a75a3ed2354cd1a69157c3b4e7718ab6a53d40760a236b6
