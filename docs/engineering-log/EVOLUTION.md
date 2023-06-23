@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8920 / 37897
+Progress: 8921 / 37897
 
-- `2023-06-22T19:52:00Z` — **Leo Petrov**: Restructure packages shared types layout (#9881)
 - `2023-06-22T20:00:38Z` — **Priya Nair**: feat: Add PostgreSQL docker compose service
 - `2023-06-22T20:04:29Z` — **Riley Brooks**: Add rate limiting to auth endpoints across packages
 - `2023-06-22T20:13:48Z` — **Grace Osei**: Add RBAC deny-path coverage
@@ -44,3 +43,4 @@ Progress: 8920 / 37897
 - `2023-06-23T17:45:02Z` — **Noah Okonkwo**: refactor: Refactor error response envelope format in API gateway
 - `2023-06-23T17:59:09Z` — **Grace Osei**: perf: Optimize organization membership lookup with better error codes
 - `2023-06-23T20:13:04Z` — **Leo Petrov**: Add refresh token rotation scaffold
+- `2023-06-23T20:19:50Z` — **Riley Brooks**: Fix JWT expiry skew between api nodes behind feature flag

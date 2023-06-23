@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8920
-- when: 2023-06-23T20:13:04Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 8921
+- when: 2023-06-23T20:19:50Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: feat
-- message: Add refresh token rotation scaffold
-- checksum: 5e684a4a3523e66c1424260f760cf5f99d143b9bcda6d78d6d42dbf376de14c9
+- kind: fix
+- message: Fix JWT expiry skew between api nodes behind feature flag
+- checksum: a82c298bfc0d2db5dd23bac022531a8a3338e47a45e6fa6c609cabf1a112f2fc
