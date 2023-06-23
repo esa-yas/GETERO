@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8894
-- when: 2023-06-23T07:23:11Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 8895
+- when: 2023-06-23T08:16:11Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add unit tests for password hashing helpers (#9894)
-- checksum: 5b445d6800c87ecadbb9a575c666aff173638fe30ef68204590fa545ac873872
+- kind: feat
+- message: feat: Add department model and CRUD routes in API gateway
+- checksum: 34e2b7b4c581ebabb768af2fed04b658bc88bbb4545be8550c630657e2a0dda9
