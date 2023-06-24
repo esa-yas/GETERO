@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8930 / 37897
+Progress: 8931 / 37897
 
-- `2023-06-23T03:46:21Z` — **Jonah Blake**: fix: Fix session refresh race on concurrent tabs behind feature flag
 - `2023-06-23T04:17:31Z` — **Priya Nair**: security: Harden password policy validation in API gateway
 - `2023-06-23T05:58:23Z` — **Hannah Lind**: Add structured logging with request ids (#9893)
 - `2023-06-23T07:23:11Z` — **Sofia Park**: test: Add unit tests for password hashing helpers (#9894)
@@ -44,3 +43,4 @@ Progress: 8930 / 37897
 - `2023-06-23T23:33:12Z` — **Theo Martin**: Add Next.js app shell and routing
 - `2023-06-24T05:40:58Z` — **Kai Nakamura**: refactor: Refactor auth service into modular handlers with better error codes
 - `2023-06-24T08:06:52Z` — **Jonah Blake**: refactor: Refactor tenant middleware shared helper after incident review
+- `2023-06-24T09:24:20Z` — **Diego Alvarez**: docs: Add ADR for JWT session strategy (#9931)

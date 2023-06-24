@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8930
-- when: 2023-06-24T08:06:52Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 8931
+- when: 2023-06-24T09:24:20Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: refactor
-- message: refactor: Refactor tenant middleware shared helper after incident review
-- checksum: 2a898d953a2c9a98ed759fe4f5936fd20db0c41311bced7ec372df950d83025f
+- kind: docs
+- message: docs: Add ADR for JWT session strategy (#9931)
+- checksum: 5745ed641186be64c2c16a3367d75d84b77b21675e49e1e6b65b9a2d7b9c0ba5
