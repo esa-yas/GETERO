@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8928 / 37897
+Progress: 8929 / 37897
 
-- `2023-06-23T03:04:14Z` — **Hannah Lind**: Add refresh token rotation scaffold behind feature flag
 - `2023-06-23T03:29:30Z` — **Amira Hassan**: Add department model and CRUD routes for multi-tenant path
 - `2023-06-23T03:46:21Z` — **Jonah Blake**: fix: Fix session refresh race on concurrent tabs behind feature flag
 - `2023-06-23T04:17:31Z` — **Priya Nair**: security: Harden password policy validation in API gateway
@@ -44,3 +43,4 @@ Progress: 8928 / 37897
 - `2023-06-23T21:59:23Z` — **Theo Martin**: Refactor auth service into modular handlers (#9926)
 - `2023-06-23T22:34:52Z` — **Diego Alvarez**: fix: Fix prisma client singleton hot-reload leak
 - `2023-06-23T23:33:12Z` — **Theo Martin**: Add Next.js app shell and routing
+- `2023-06-24T05:40:58Z` — **Kai Nakamura**: refactor: Refactor auth service into modular handlers with better error codes

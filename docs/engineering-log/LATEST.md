@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8928
-- when: 2023-06-23T23:33:12Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 8929
+- when: 2023-06-24T05:40:58Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: feat
-- message: Add Next.js app shell and routing
-- checksum: 91c21a8b5eff0a6d4e7b7782dfcb12354c2e6a881db3fc6d6045fc3b002c24fd
+- kind: refactor
+- message: refactor: Refactor auth service into modular handlers with better error codes
+- checksum: 0d91e81eb89941690f96c5cb3da325184e54b8d7f6987d1f7c499d3c865c8ad8
