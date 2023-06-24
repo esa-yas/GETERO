@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8929
-- when: 2023-06-24T05:40:58Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 8930
+- when: 2023-06-24T08:06:52Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
 - kind: refactor
-- message: refactor: Refactor auth service into modular handlers with better error codes
-- checksum: 0d91e81eb89941690f96c5cb3da325184e54b8d7f6987d1f7c499d3c865c8ad8
+- message: refactor: Refactor tenant middleware shared helper after incident review
+- checksum: 2a898d953a2c9a98ed759fe4f5936fd20db0c41311bced7ec372df950d83025f
