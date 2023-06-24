@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8934 / 37897
+Progress: 8935 / 37897
 
-- `2023-06-23T08:16:11Z` — **Amira Hassan**: feat: Add department model and CRUD routes in API gateway
 - `2023-06-23T08:29:52Z` — **Amira Hassan**: Fix session refresh race on concurrent tabs behind feature flag
 - `2023-06-23T08:35:14Z` — **Elena Rossi**: Enforce helmet security headers on API (#9897)
 - `2023-06-23T09:06:46Z` — **Theo Martin**: perf: Reduce N+1 on team member listing
@@ -44,3 +43,4 @@ Progress: 8934 / 37897
 - `2023-06-24T12:32:12Z` — **Elena Rossi**: Fix department soft-delete filtering in API gateway
 - `2023-06-24T15:53:42Z` — **Priya Nair**: chore: Add prettier and editorconfig defaults
 - `2023-06-24T16:18:42Z` — **Jonah Blake**: test: Add auth login happy-path test (#9934)
+- `2023-06-24T19:29:00Z` — **Hannah Lind**: feat: Add refresh token rotation scaffold behind feature flag

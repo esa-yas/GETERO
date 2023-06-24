@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8934
-- when: 2023-06-24T16:18:42Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 8935
+- when: 2023-06-24T19:29:00Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add auth login happy-path test (#9934)
-- checksum: fa370d579fd8652fc52082b8f1e0b99decdbe68c54a536b215531c7dde2f6497
+- kind: feat
+- message: feat: Add refresh token rotation scaffold behind feature flag
+- checksum: 978f1d1c21dda7d74c62facd9dd9d13079bf8b8aff6b41c828785ee13b6fc857
