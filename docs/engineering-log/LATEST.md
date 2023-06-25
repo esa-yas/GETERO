@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8937
-- when: 2023-06-25T11:41:37Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 8938
+- when: 2023-06-25T12:53:48Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: feat
-- message: Add user authentication registration endpoint across packages
-- checksum: a6265c80b91d8e78756acad77fff251b3ecc8e7c2c355229a6c443ecff9f9fcc
+- kind: refactor
+- message: Refactor auth service into modular handlers
+- checksum: 98d9a2384dc646be5621d958f105e68a23285a83ca511c046c877d5ca4392175

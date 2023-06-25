@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8937 / 37897
+Progress: 8938 / 37897
 
-- `2023-06-23T09:06:46Z` — **Theo Martin**: perf: Reduce N+1 on team member listing
 - `2023-06-23T09:35:21Z` — **Kai Nakamura**: chore: Add prettier and editorconfig defaults across packages
 - `2023-06-23T09:36:29Z` — **Elena Rossi**: Add integration test for health endpoints with better error codes
 - `2023-06-23T09:38:26Z` — **Jonah Blake**: Add department model and CRUD routes behind feature flag
@@ -44,3 +43,4 @@ Progress: 8937 / 37897
 - `2023-06-24T19:29:00Z` — **Hannah Lind**: feat: Add refresh token rotation scaffold behind feature flag
 - `2023-06-25T05:02:45Z` — **Leo Petrov**: Add structured logging with request ids behind feature flag
 - `2023-06-25T11:41:37Z` — **Elena Rossi**: Add user authentication registration endpoint across packages
+- `2023-06-25T12:53:48Z` — **Theo Martin**: Refactor auth service into modular handlers
