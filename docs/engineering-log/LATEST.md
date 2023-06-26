@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8963
-- when: 2023-06-26T19:35:33Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 8964
+- when: 2023-06-26T19:41:28Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix department soft-delete filtering in API gateway
-- checksum: 6dc17c4f772b820323a5bf27903036bbd6d8c6d43c60f7ab817f99d5f0fcad55
+- kind: feat
+- message: feat: Add team membership association table
+- checksum: 69292ea497ff784f41f549053e6008b49e87a81a12d995123e7d93157a1f2f23

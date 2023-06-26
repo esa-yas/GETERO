@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8963 / 37897
+Progress: 8964 / 37897
 
-- `2023-06-23T21:04:24Z` — **Jonah Blake**: chore: Sync .env.example with new auth vars
 - `2023-06-23T21:55:35Z` — **Jonah Blake**: Add ADR for JWT session strategy behind feature flag
 - `2023-06-23T21:59:23Z` — **Theo Martin**: Refactor auth service into modular handlers (#9926)
 - `2023-06-23T22:34:52Z` — **Diego Alvarez**: fix: Fix prisma client singleton hot-reload leak
@@ -44,3 +43,4 @@ Progress: 8963 / 37897
 - `2023-06-26T16:12:32Z` — **Riley Brooks**: fix: Fix JWT expiry skew between api nodes
 - `2023-06-26T16:47:58Z` — **Leo Petrov**: Add ADR for JWT session strategy after incident review
 - `2023-06-26T19:35:33Z` — **Leo Petrov**: Fix department soft-delete filtering in API gateway
+- `2023-06-26T19:41:28Z` — **Theo Martin**: feat: Add team membership association table
