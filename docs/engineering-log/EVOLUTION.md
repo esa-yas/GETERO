@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8967 / 37897
+Progress: 8968 / 37897
 
-- `2023-06-23T23:33:12Z` — **Theo Martin**: Add Next.js app shell and routing
 - `2023-06-24T05:40:58Z` — **Kai Nakamura**: refactor: Refactor auth service into modular handlers with better error codes
 - `2023-06-24T08:06:52Z` — **Jonah Blake**: refactor: Refactor tenant middleware shared helper after incident review
 - `2023-06-24T09:24:20Z` — **Diego Alvarez**: docs: Add ADR for JWT session strategy (#9931)
@@ -44,3 +43,4 @@ Progress: 8967 / 37897
 - `2023-06-26T19:51:53Z` — **Noah Okonkwo**: refactor: Restructure packages shared types layout in API gateway
 - `2023-06-26T20:40:45Z` — **Leo Petrov**: feat: Add team membership association table behind feature flag
 - `2023-06-26T20:52:02Z` — **Leo Petrov**: Add unit tests for password hashing helpers behind feature flag
+- `2023-06-26T21:50:07Z` — **Hannah Lind**: docs: Document architecture decision for monorepo
