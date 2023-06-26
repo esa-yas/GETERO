@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8951
-- when: 2023-06-26T12:20:50Z
+- commit_index: 8952
+- when: 2023-06-26T13:37:33Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: perf
-- message: Optimize organization membership lookup for multi-tenant path
-- checksum: a9c5f3e09531c7d0f86341b6ea52450637c718d45040a88a16508cfa21408ddc
+- kind: docs
+- message: docs: Document multi-tenancy isolation rules
+- checksum: 5ebe7f73761973f1b94d3dfe3f4d7147a8d09481f933d67a4aa8fabf06931bcd
