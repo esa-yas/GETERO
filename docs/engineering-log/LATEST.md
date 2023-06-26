@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8941
-- when: 2023-06-25T21:31:28Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 8942
+- when: 2023-06-26T02:36:43Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add user authentication registration endpoint
-- checksum: ada9c473db95dfe6a521c2a0f2dbbe40fe668edc4b9f584eec4a73beb8a7f5e9
+- kind: refactor
+- message: Refactor tenant middleware shared helper across packages
+- checksum: b8097c550f2778b5f8376f782f7370368730db41ffae795f051fd74b8218885b
