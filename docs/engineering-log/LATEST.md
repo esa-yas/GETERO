@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8964
-- when: 2023-06-26T19:41:28Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 8965
+- when: 2023-06-26T19:51:53Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add team membership association table
-- checksum: 69292ea497ff784f41f549053e6008b49e87a81a12d995123e7d93157a1f2f23
+- kind: refactor
+- message: refactor: Restructure packages shared types layout in API gateway
+- checksum: 528aee6712a6d5ed141e3dd971af98e9ac0aee9a94e109f4b1ce5faa15ac9748

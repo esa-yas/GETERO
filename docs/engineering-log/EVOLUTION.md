@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8964 / 37897
+Progress: 8965 / 37897
 
-- `2023-06-23T21:55:35Z` — **Jonah Blake**: Add ADR for JWT session strategy behind feature flag
 - `2023-06-23T21:59:23Z` — **Theo Martin**: Refactor auth service into modular handlers (#9926)
 - `2023-06-23T22:34:52Z` — **Diego Alvarez**: fix: Fix prisma client singleton hot-reload leak
 - `2023-06-23T23:33:12Z` — **Theo Martin**: Add Next.js app shell and routing
@@ -44,3 +43,4 @@ Progress: 8964 / 37897
 - `2023-06-26T16:47:58Z` — **Leo Petrov**: Add ADR for JWT session strategy after incident review
 - `2023-06-26T19:35:33Z` — **Leo Petrov**: Fix department soft-delete filtering in API gateway
 - `2023-06-26T19:41:28Z` — **Theo Martin**: feat: Add team membership association table
+- `2023-06-26T19:51:53Z` — **Noah Okonkwo**: refactor: Restructure packages shared types layout in API gateway
