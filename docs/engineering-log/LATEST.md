@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8961
-- when: 2023-06-26T16:12:32Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 8962
+- when: 2023-06-26T16:47:58Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix JWT expiry skew between api nodes
-- checksum: acf0d7b29f3e64963d30cd98c133ff014cd3a84f74387536d4aeabb7dc47c3f5
+- kind: docs
+- message: Add ADR for JWT session strategy after incident review
+- checksum: b8c023505cc34986874f64487e57b020a37fa2d82c05a7be67fae338ec9b4178
