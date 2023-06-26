@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8958 / 37897
+Progress: 8959 / 37897
 
-- `2023-06-23T17:59:09Z` — **Grace Osei**: perf: Optimize organization membership lookup with better error codes
 - `2023-06-23T20:13:04Z` — **Leo Petrov**: Add refresh token rotation scaffold
 - `2023-06-23T20:19:50Z` — **Riley Brooks**: Fix JWT expiry skew between api nodes behind feature flag
 - `2023-06-23T20:38:23Z` — **Riley Brooks**: Add audit log table and write helper
@@ -44,3 +43,4 @@ Progress: 8958 / 37897
 - `2023-06-26T13:53:41Z` — **Ava Chen**: Upgrade TypeScript toolchain
 - `2023-06-26T14:08:37Z` — **Ava Chen**: refactor: Refactor auth service into modular handlers across packages
 - `2023-06-26T15:14:25Z` — **Riley Brooks**: Refactor error response envelope format (#9958)
+- `2023-06-26T15:57:25Z` — **Riley Brooks**: refactor: Refactor tenant middleware shared helper in API gateway
