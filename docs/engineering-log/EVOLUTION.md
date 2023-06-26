@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8945 / 37897
+Progress: 8946 / 37897
 
-- `2023-06-23T11:50:36Z` — **Marcus Webb**: feat: Add Next.js app shell and routing for multi-tenant path
 - `2023-06-23T12:22:53Z` — **Kai Nakamura**: docs: Document multi-tenancy isolation rules
 - `2023-06-23T12:59:11Z` — **Amira Hassan**: Refactor error response envelope format
 - `2023-06-23T13:24:29Z` — **Amira Hassan**: feat: Add structured logging with request ids with better error codes
@@ -44,3 +43,4 @@ Progress: 8945 / 37897
 - `2023-06-26T05:30:38Z` — **Ava Chen**: fix: Fix invite token expiry timezone bug in API gateway
 - `2023-06-26T07:56:11Z` — **Riley Brooks**: fix: Fix JWT expiry skew between api nodes
 - `2023-06-26T08:28:48Z` — **Diego Alvarez**: Reduce N+1 on team member listing with better error codes
+- `2023-06-26T08:47:52Z` — **Elena Rossi**: refactor: Refactor error response envelope format behind feature flag
