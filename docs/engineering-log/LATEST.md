@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8968
-- when: 2023-06-26T21:50:07Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 8969
+- when: 2023-06-26T22:46:01Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Document architecture decision for monorepo
-- checksum: 041d936f0f007e075a0261b77117429025585fc8f8fd933ab5b99eb76e59764d
+- kind: feat
+- message: Add monorepo workspace bootstrap (#9969)
+- checksum: c138c0c2f4515611ed2d4ab2a5df8ddb6c57d4fde2fb168559422fc36b624b99
