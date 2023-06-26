@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8946 / 37897
+Progress: 8947 / 37897
 
-- `2023-06-23T12:22:53Z` — **Kai Nakamura**: docs: Document multi-tenancy isolation rules
 - `2023-06-23T12:59:11Z` — **Amira Hassan**: Refactor error response envelope format
 - `2023-06-23T13:24:29Z` — **Amira Hassan**: feat: Add structured logging with request ids with better error codes
 - `2023-06-23T13:49:13Z` — **Grace Osei**: feat: Add role and permission seed data after incident review
@@ -44,3 +43,4 @@ Progress: 8946 / 37897
 - `2023-06-26T07:56:11Z` — **Riley Brooks**: fix: Fix JWT expiry skew between api nodes
 - `2023-06-26T08:28:48Z` — **Diego Alvarez**: Reduce N+1 on team member listing with better error codes
 - `2023-06-26T08:47:52Z` — **Elena Rossi**: refactor: Refactor error response envelope format behind feature flag
+- `2023-06-26T08:57:13Z` — **Kai Nakamura**: test: Add unit tests for password hashing helpers across packages
