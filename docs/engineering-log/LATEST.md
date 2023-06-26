@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8966
-- when: 2023-06-26T20:40:45Z
+- commit_index: 8967
+- when: 2023-06-26T20:52:02Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add team membership association table behind feature flag
-- checksum: dda75092dfdad6acbfdc5c47a8c18ddc4b8f3a8022124df3796dfdbd493f5cc5
+- kind: test
+- message: Add unit tests for password hashing helpers behind feature flag
+- checksum: 63f2427e8e71bb958f2a3b5d63c52308b1c761644d13960f4f97c95710f6ed20
