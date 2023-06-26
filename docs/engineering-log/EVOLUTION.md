@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8960 / 37897
+Progress: 8961 / 37897
 
-- `2023-06-23T20:19:50Z` — **Riley Brooks**: Fix JWT expiry skew between api nodes behind feature flag
 - `2023-06-23T20:38:23Z` — **Riley Brooks**: Add audit log table and write helper
 - `2023-06-23T20:55:22Z` — **Ava Chen**: Add ADR for JWT session strategy behind feature flag
 - `2023-06-23T21:04:24Z` — **Jonah Blake**: chore: Sync .env.example with new auth vars
@@ -44,3 +43,4 @@ Progress: 8960 / 37897
 - `2023-06-26T15:14:25Z` — **Riley Brooks**: Refactor error response envelope format (#9958)
 - `2023-06-26T15:57:25Z` — **Riley Brooks**: refactor: Refactor tenant middleware shared helper in API gateway
 - `2023-06-26T15:58:54Z` — **Riley Brooks**: Pin pnpm workspace package versions across packages
+- `2023-06-26T16:12:32Z` — **Riley Brooks**: fix: Fix JWT expiry skew between api nodes
