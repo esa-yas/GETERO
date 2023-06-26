@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8954
-- when: 2023-06-26T13:39:26Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 8955
+- when: 2023-06-26T13:43:08Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
 - kind: feat
-- message: feat: Add environment config validation with zod with better error codes
-- checksum: 4b7b97d7fa1dbed6471a59391a067c32895f60e7e27cf3ac26d8120c8a793e08
+- message: feat: Add initial Prisma schema for organizations behind feature flag
+- checksum: 2ac79d767a4fc7f14064f92ad2981ea068dced9aa35c3abce72f883ad7d6ab75
