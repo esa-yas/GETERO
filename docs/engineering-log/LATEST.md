@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8975
-- when: 2023-06-27T09:20:15Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 8976
+- when: 2023-06-27T10:14:15Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: security
-- message: security: Harden password policy validation
-- checksum: 125ab5d528c16d0dce3f10f8ced5fbd49bbe2e9d2e6d8f6f05c06b7d612e58ad
+- kind: perf
+- message: perf: Add composite index on users.email (#9976)
+- checksum: 795d6e6e2200a4c0ff40d09c217315d2747c58d63c5011745c1f435b2eb19cf9
