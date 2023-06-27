@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8970 / 37897
+Progress: 8971 / 37897
 
-- `2023-06-24T09:24:20Z` — **Diego Alvarez**: docs: Add ADR for JWT session strategy (#9931)
 - `2023-06-24T12:32:12Z` — **Elena Rossi**: Fix department soft-delete filtering in API gateway
 - `2023-06-24T15:53:42Z` — **Priya Nair**: chore: Add prettier and editorconfig defaults
 - `2023-06-24T16:18:42Z` — **Jonah Blake**: test: Add auth login happy-path test (#9934)
@@ -44,3 +43,4 @@ Progress: 8970 / 37897
 - `2023-06-26T21:50:07Z` — **Hannah Lind**: docs: Document architecture decision for monorepo
 - `2023-06-26T22:46:01Z` — **Sofia Park**: Add monorepo workspace bootstrap (#9969)
 - `2023-06-27T00:13:51Z` — **Elena Rossi**: Add composite index on users.email (#9970)
+- `2023-06-27T06:19:39Z` — **Kai Nakamura**: docs: Update contributing guidelines for API modules
