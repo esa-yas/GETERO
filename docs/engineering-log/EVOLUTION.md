@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8971 / 37897
+Progress: 8972 / 37897
 
-- `2023-06-24T12:32:12Z` — **Elena Rossi**: Fix department soft-delete filtering in API gateway
 - `2023-06-24T15:53:42Z` — **Priya Nair**: chore: Add prettier and editorconfig defaults
 - `2023-06-24T16:18:42Z` — **Jonah Blake**: test: Add auth login happy-path test (#9934)
 - `2023-06-24T19:29:00Z` — **Hannah Lind**: feat: Add refresh token rotation scaffold behind feature flag
@@ -44,3 +43,4 @@ Progress: 8971 / 37897
 - `2023-06-26T22:46:01Z` — **Sofia Park**: Add monorepo workspace bootstrap (#9969)
 - `2023-06-27T00:13:51Z` — **Elena Rossi**: Add composite index on users.email (#9970)
 - `2023-06-27T06:19:39Z` — **Kai Nakamura**: docs: Update contributing guidelines for API modules
+- `2023-06-27T06:50:03Z` — **Sofia Park**: feat: Add audit log table and write helper
