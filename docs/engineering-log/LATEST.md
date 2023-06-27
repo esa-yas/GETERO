@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8976
-- when: 2023-06-27T10:14:15Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 8977
+- when: 2023-06-27T10:25:47Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Add composite index on users.email (#9976)
-- checksum: 795d6e6e2200a4c0ff40d09c217315d2747c58d63c5011745c1f435b2eb19cf9
+- kind: security
+- message: security: Sanitize error messages in production mode with better error codes
+- checksum: 1ba2b7c6b455f39cec6504fd91b61a7cf2a0e4900f9083e8b67c93b4f3c0eb39
