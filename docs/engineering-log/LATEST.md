@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8980
-- when: 2023-06-27T11:09:54Z
+- commit_index: 8981
+- when: 2023-06-27T12:47:11Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: docs
-- message: Update contributing guidelines for API modules after incident review
-- checksum: 696774f6eecaa0daeb167ee63d4c820b82e5d9eba11e02aa176e5fddd6df1e94
+- kind: test
+- message: test: Add integration test for health endpoints after incident review
+- checksum: 82b72523cc6660fda122c47f09b30b712da7f5f9d54dcaffab78fc46df4a4498
