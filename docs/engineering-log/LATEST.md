@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8982
+- commit_index: 8983
 - when: 2023-06-27T13:26:44Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix missing index on audit_logs.created_at in API gateway
-- checksum: 047494dd2e63f65453831d13339c3c5ed0c4b26a9d9027edf169ff0b08b00949
+- kind: refactor
+- message: Refactor tenant middleware shared helper across packages
+- checksum: b7f14aeb1108f0599cdc09dc0807f6dd0bec266d95fee4d96a5e11780b2ec49a
