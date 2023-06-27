@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8991
-- when: 2023-06-27T23:30:05Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 8992
+- when: 2023-06-27T23:55:04Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: feat
-- message: Add organization create/list API
-- checksum: 3840605f715bdb1dd68a33e5b0a9d1933cb0870e8907136beb7d668e64643bf3
+- kind: fix
+- message: fix: Fix CORS credentials for local web origin
+- checksum: da1ea0252e492ea0641cd5a8e6e9e42892ccc232dcb1dcca4ffbf4ecff9520bc
