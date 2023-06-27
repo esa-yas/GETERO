@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8983
-- when: 2023-06-27T13:26:44Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 8984
+- when: 2023-06-27T14:23:32Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: refactor
-- message: Refactor tenant middleware shared helper across packages
-- checksum: b7f14aeb1108f0599cdc09dc0807f6dd0bec266d95fee4d96a5e11780b2ec49a
+- kind: feat
+- message: Add structured logging with request ids behind feature flag
+- checksum: c3f6218fe205e4181245a40792abe23b5710cf14ca26d6cdf91ac247ca184296
