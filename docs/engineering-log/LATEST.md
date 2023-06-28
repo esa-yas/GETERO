@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9010
-- when: 2023-06-28T12:53:19Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 9011
+- when: 2023-06-28T13:01:27Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: feat
-- message: Add initial Prisma schema for organizations (#1010)
-- checksum: d1d2978e8603bab2d328010eaae1cd941717a1e851a641baf18028a5f5a4cc3d
+- kind: fix
+- message: fix: Fix prisma client singleton hot-reload leak for multi-tenant path
+- checksum: 3b7bfd0049038b57f85fcc90ad6ba267e710c656cf1b49c8b91932e1a736253c
