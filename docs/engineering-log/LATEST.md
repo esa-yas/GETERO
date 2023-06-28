@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9022
-- when: 2023-06-28T17:24:11Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 9023
+- when: 2023-06-28T18:47:40Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add environment config validation with zod (#1022)
-- checksum: fd3f2459d26a1218f757e0776dc230dcda3bb7de968eb39f74a7c3ce09a8a9ff
+- kind: test
+- message: Add RBAC deny-path coverage in API gateway
+- checksum: 484c87c673685b0711618162c995d4cbad6c7bb4a13cac47b8f44f0263f4e113
