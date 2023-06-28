@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9028
-- when: 2023-06-28T20:45:47Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 9029
+- when: 2023-06-28T20:48:40Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Cache permission sets in request context in API gateway
-- checksum: 6ef699ff22fb320b0567ad1f7b2a3f96c977637e1074f3d349e8241403dfdb67
+- kind: fix
+- message: Fix organizationId null on first login (#1029)
+- checksum: 693111abf8472c42b37c23cacf0a23504e41c7a3350ccc2f5b790b4986a138f8
