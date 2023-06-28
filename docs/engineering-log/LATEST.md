@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9005
-- when: 2023-06-28T09:45:54Z
+- commit_index: 9006
+- when: 2023-06-28T10:07:48Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix department soft-delete filtering in API gateway
-- checksum: e1466bd72989957047ff74b7e0f8f97fb79d076a530a5fa4f7936c901187d829
+- kind: feat
+- message: feat: Add RBAC middleware for protected routes
+- checksum: e678b1fd54f158c6b7464f27dfc457149bd7d1fd3b5e27879133341d301f3371
