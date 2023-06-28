@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9000
-- when: 2023-06-28T07:04:45Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 9001
+- when: 2023-06-28T07:37:39Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Document architecture decision for monorepo across packages
-- checksum: ead2bfc5ba4764fdeb1f392b3c8e7555c66711f3ab29df2a3635addc96a94401
+- kind: fix
+- message: Fix invite token expiry timezone bug behind feature flag
+- checksum: 998a60b76b33a328c805cbff915371c2288e8bb1cf767764c3faef825e808a04
