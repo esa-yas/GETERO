@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9027
-- when: 2023-06-28T19:54:39Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 9028
+- when: 2023-06-28T20:45:47Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 0
-- kind: chore
-- message: Add prettier and editorconfig defaults across packages
-- checksum: 44f127be1a9217a51712f50279c4cfa36e6a4071e5dba99828f234e5798f5349
+- kind: perf
+- message: perf: Cache permission sets in request context in API gateway
+- checksum: 6ef699ff22fb320b0567ad1f7b2a3f96c977637e1074f3d349e8241403dfdb67
