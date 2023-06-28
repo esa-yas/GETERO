@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9002 / 37897
+Progress: 9003 / 37897
 
-- `2023-06-26T19:35:33Z` — **Leo Petrov**: Fix department soft-delete filtering in API gateway
 - `2023-06-26T19:41:28Z` — **Theo Martin**: feat: Add team membership association table
 - `2023-06-26T19:51:53Z` — **Noah Okonkwo**: refactor: Restructure packages shared types layout in API gateway
 - `2023-06-26T20:40:45Z` — **Leo Petrov**: feat: Add team membership association table behind feature flag
@@ -44,3 +43,4 @@ Progress: 9002 / 37897
 - `2023-06-28T07:04:45Z` — **Noah Okonkwo**: docs: Document architecture decision for monorepo across packages
 - `2023-06-28T07:37:39Z` — **Sofia Park**: Fix invite token expiry timezone bug behind feature flag
 - `2023-06-28T07:48:59Z` — **Priya Nair**: feat: Add initial Prisma schema for organizations
+- `2023-06-28T08:01:32Z` — **Marcus Webb**: feat: Add team membership association table
