@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8996
-- when: 2023-06-28T01:54:38Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 8997
+- when: 2023-06-28T04:01:36Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add RBAC deny-path coverage
-- checksum: 187ff864ee5b2d8f098175b75ec75012676b3c9dffdf4650d611acac1ded8107
+- kind: feat
+- message: feat: Add audit log table and write helper across packages
+- checksum: a7311d7d1761133a911e14aa9fdbc7006ce371d9ea71c6536a64b0d418e8a354
