@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9006 / 37897
+Progress: 9007 / 37897
 
-- `2023-06-26T20:52:02Z` — **Leo Petrov**: Add unit tests for password hashing helpers behind feature flag
 - `2023-06-26T21:50:07Z` — **Hannah Lind**: docs: Document architecture decision for monorepo
 - `2023-06-26T22:46:01Z` — **Sofia Park**: Add monorepo workspace bootstrap (#9969)
 - `2023-06-27T00:13:51Z` — **Elena Rossi**: Add composite index on users.email (#9970)
@@ -44,3 +43,4 @@ Progress: 9006 / 37897
 - `2023-06-28T08:55:31Z` — **Noah Okonkwo**: perf: Add composite index on users.email
 - `2023-06-28T09:45:54Z` — **Diego Alvarez**: Fix department soft-delete filtering in API gateway
 - `2023-06-28T10:07:48Z` — **Diego Alvarez**: feat: Add RBAC middleware for protected routes
+- `2023-06-28T10:12:50Z` — **Priya Nair**: Fix missing index on audit_logs.created_at
