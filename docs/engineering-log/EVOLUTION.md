@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8998 / 37897
+Progress: 8999 / 37897
 
-- `2023-06-26T15:57:25Z` — **Riley Brooks**: refactor: Refactor tenant middleware shared helper in API gateway
 - `2023-06-26T15:58:54Z` — **Riley Brooks**: Pin pnpm workspace package versions across packages
 - `2023-06-26T16:12:32Z` — **Riley Brooks**: fix: Fix JWT expiry skew between api nodes
 - `2023-06-26T16:47:58Z` — **Leo Petrov**: Add ADR for JWT session strategy after incident review
@@ -44,3 +43,4 @@ Progress: 8998 / 37897
 - `2023-06-28T01:54:38Z` — **Leo Petrov**: test: Add RBAC deny-path coverage
 - `2023-06-28T04:01:36Z` — **Noah Okonkwo**: feat: Add audit log table and write helper across packages
 - `2023-06-28T05:55:16Z` — **Priya Nair**: Document architecture decision for monorepo across packages
+- `2023-06-28T06:58:39Z` — **Leo Petrov**: perf: Reduce N+1 on team member listing across packages
