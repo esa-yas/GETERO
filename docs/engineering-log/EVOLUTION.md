@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8994 / 37897
+Progress: 8995 / 37897
 
-- `2023-06-26T13:43:08Z` — **Sofia Park**: feat: Add initial Prisma schema for organizations behind feature flag
 - `2023-06-26T13:53:41Z` — **Ava Chen**: Upgrade TypeScript toolchain
 - `2023-06-26T14:08:37Z` — **Ava Chen**: refactor: Refactor auth service into modular handlers across packages
 - `2023-06-26T15:14:25Z` — **Riley Brooks**: Refactor error response envelope format (#9958)
@@ -44,3 +43,4 @@ Progress: 8994 / 37897
 - `2023-06-27T23:55:04Z` — **Grace Osei**: fix: Fix CORS credentials for local web origin
 - `2023-06-28T00:25:24Z` — **Ava Chen**: Reduce N+1 on team member listing
 - `2023-06-28T01:38:16Z` — **Marcus Webb**: Fix session refresh race on concurrent tabs
+- `2023-06-28T01:45:25Z` — **Riley Brooks**: feat: Add department model and CRUD routes
