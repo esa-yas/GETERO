@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9009
-- when: 2023-06-28T12:52:20Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 9010
+- when: 2023-06-28T12:53:19Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: chore
-- message: Pin pnpm workspace package versions (#1009)
-- checksum: b526c0cb2bab5c53ec45fa47bee303ec4922943f2d168e182abf790a93b4d7dd
+- kind: feat
+- message: Add initial Prisma schema for organizations (#1010)
+- checksum: d1d2978e8603bab2d328010eaae1cd941717a1e851a641baf18028a5f5a4cc3d
