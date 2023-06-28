@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9004
-- when: 2023-06-28T08:55:31Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 9005
+- when: 2023-06-28T09:45:54Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Add composite index on users.email
-- checksum: 93ab04a6d917ee68d97c46b3ad67d54486dd42b54ded5bbe054a4356f274486a
+- kind: fix
+- message: Fix department soft-delete filtering in API gateway
+- checksum: e1466bd72989957047ff74b7e0f8f97fb79d076a530a5fa4f7936c901187d829

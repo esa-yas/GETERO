@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9004 / 37897
+Progress: 9005 / 37897
 
-- `2023-06-26T19:51:53Z` — **Noah Okonkwo**: refactor: Restructure packages shared types layout in API gateway
 - `2023-06-26T20:40:45Z` — **Leo Petrov**: feat: Add team membership association table behind feature flag
 - `2023-06-26T20:52:02Z` — **Leo Petrov**: Add unit tests for password hashing helpers behind feature flag
 - `2023-06-26T21:50:07Z` — **Hannah Lind**: docs: Document architecture decision for monorepo
@@ -44,3 +43,4 @@ Progress: 9004 / 37897
 - `2023-06-28T07:48:59Z` — **Priya Nair**: feat: Add initial Prisma schema for organizations
 - `2023-06-28T08:01:32Z` — **Marcus Webb**: feat: Add team membership association table
 - `2023-06-28T08:55:31Z` — **Noah Okonkwo**: perf: Add composite index on users.email
+- `2023-06-28T09:45:54Z` — **Diego Alvarez**: Fix department soft-delete filtering in API gateway
