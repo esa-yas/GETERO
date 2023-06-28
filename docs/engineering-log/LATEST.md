@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 8999
-- when: 2023-06-28T06:58:39Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 9000
+- when: 2023-06-28T07:04:45Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: perf
-- message: perf: Reduce N+1 on team member listing across packages
-- checksum: d75dd4b68cb564a7f50604d7cd9820f72b8c38471d4a931e5c7bb1d2c9f49b5d
+- kind: docs
+- message: docs: Document architecture decision for monorepo across packages
+- checksum: ead2bfc5ba4764fdeb1f392b3c8e7555c66711f3ab29df2a3635addc96a94401
