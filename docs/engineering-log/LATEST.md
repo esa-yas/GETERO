@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9003
-- when: 2023-06-28T08:01:32Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 9004
+- when: 2023-06-28T08:55:31Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add team membership association table
-- checksum: d76c19e469bbbd51410df27ec4fc7151e58f2f8abde2274cb1fbc834aef2d40c
+- kind: perf
+- message: perf: Add composite index on users.email
+- checksum: 93ab04a6d917ee68d97c46b3ad67d54486dd42b54ded5bbe054a4356f274486a
