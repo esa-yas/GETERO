@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9001
-- when: 2023-06-28T07:37:39Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 9002
+- when: 2023-06-28T07:48:59Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix invite token expiry timezone bug behind feature flag
-- checksum: 998a60b76b33a328c805cbff915371c2288e8bb1cf767764c3faef825e808a04
+- kind: feat
+- message: feat: Add initial Prisma schema for organizations
+- checksum: b9008986f924379f63b6fb66b7176c8088a32cb936273210936eff1318d87305
