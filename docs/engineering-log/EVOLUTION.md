@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9015 / 37897
+Progress: 9016 / 37897
 
-- `2023-06-27T10:14:15Z` — **Priya Nair**: perf: Add composite index on users.email (#9976)
 - `2023-06-27T10:25:47Z` — **Theo Martin**: security: Sanitize error messages in production mode with better error codes
 - `2023-06-27T10:54:59Z` — **Diego Alvarez**: fix: Fix missing index on audit_logs.created_at
 - `2023-06-27T10:58:31Z` — **Marcus Webb**: Fix CORS credentials for local web origin
@@ -44,3 +43,4 @@ Progress: 9015 / 37897
 - `2023-06-28T13:08:25Z` — **Ava Chen**: docs: Clarify local development bootstrap steps
 - `2023-06-28T13:40:53Z` — **Priya Nair**: feat: Add OpenAPI swagger plugin registration behind feature flag
 - `2023-06-28T13:42:45Z` — **Diego Alvarez**: feat: Add department model and CRUD routes with better error codes
+- `2023-06-28T14:10:11Z` — **Elena Rossi**: docs: Add ADR for JWT session strategy with better error codes
