@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9021
-- when: 2023-06-28T16:45:45Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 9022
+- when: 2023-06-28T17:24:11Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: security
-- message: Enforce helmet security headers on API
-- checksum: 1301c7952d25c52f4ad7e6f66510e2448b9d4b1338222dd856233100b41d6593
+- kind: feat
+- message: feat: Add environment config validation with zod (#1022)
+- checksum: fd3f2459d26a1218f757e0776dc230dcda3bb7de968eb39f74a7c3ce09a8a9ff
