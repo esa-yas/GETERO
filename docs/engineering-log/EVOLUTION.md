@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 8995 / 37897
+Progress: 8996 / 37897
 
-- `2023-06-26T13:53:41Z` — **Ava Chen**: Upgrade TypeScript toolchain
 - `2023-06-26T14:08:37Z` — **Ava Chen**: refactor: Refactor auth service into modular handlers across packages
 - `2023-06-26T15:14:25Z` — **Riley Brooks**: Refactor error response envelope format (#9958)
 - `2023-06-26T15:57:25Z` — **Riley Brooks**: refactor: Refactor tenant middleware shared helper in API gateway
@@ -44,3 +43,4 @@ Progress: 8995 / 37897
 - `2023-06-28T00:25:24Z` — **Ava Chen**: Reduce N+1 on team member listing
 - `2023-06-28T01:38:16Z` — **Marcus Webb**: Fix session refresh race on concurrent tabs
 - `2023-06-28T01:45:25Z` — **Riley Brooks**: feat: Add department model and CRUD routes
+- `2023-06-28T01:54:38Z` — **Leo Petrov**: test: Add RBAC deny-path coverage
