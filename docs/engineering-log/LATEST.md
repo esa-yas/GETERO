@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9025
-- when: 2023-06-28T19:19:11Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 9026
+- when: 2023-06-28T19:44:49Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add team membership association table across packages
-- checksum: 6a2dcf0cdf21decc65c05542d58a8fd4cbaa360ea1e4395e2a0cb2fcf68a3dc7
+- kind: fix
+- message: fix: Fix session refresh race on concurrent tabs (#1026)
+- checksum: 6f6ebb6d331bf3930fe6a85bfe3c88083b3710420c0fe183d894bf797a70fa2c
