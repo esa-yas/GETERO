@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9007
-- when: 2023-06-28T10:12:50Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 9008
+- when: 2023-06-28T11:50:24Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix missing index on audit_logs.created_at
-- checksum: 957adca933b0bda833461599f0988059885c973cfb49d20beb615776f3b4f2fa
+- kind: chore
+- message: chore: Add prettier and editorconfig defaults (#1008)
+- checksum: 59ea51ffdb85e23a1f4de240ceaef5933ab69bd167dde724834edffb4bdf732d
