@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9016
-- when: 2023-06-28T14:10:11Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 9017
+- when: 2023-06-28T15:17:25Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: docs
-- message: docs: Add ADR for JWT session strategy with better error codes
-- checksum: a5732b150a8f6dd4b2ced4629c781bddf27cb5ae2db5f5aa38709d25335816d6
+- kind: security
+- message: security: Harden password policy validation in API gateway
+- checksum: 8dea2befd05507d1117b73ae847cbca6286a91499353c8a5b0c555c1ec09fb9d
