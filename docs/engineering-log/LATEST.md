@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9033
-- when: 2023-06-29T08:01:21Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 9034
+- when: 2023-06-29T08:14:47Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix organizationId null on first login
-- checksum: cc3efa9067f416072182633966a2fd3d30706e0a21ad8372aa57cd968f97a2d9
+- kind: test
+- message: test: Add unit tests for password hashing helpers
+- checksum: 6e25072812f98f381be1018d748cc9f77a56aa3fdb204b04622ff88c542ba891
