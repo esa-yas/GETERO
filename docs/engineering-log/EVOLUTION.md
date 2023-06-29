@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9029 / 37897
+Progress: 9030 / 37897
 
-- `2023-06-27T22:43:57Z` — **Leo Petrov**: chore: Adjust CI cache keys for node modules
 - `2023-06-27T23:30:05Z` — **Sofia Park**: Add organization create/list API
 - `2023-06-27T23:55:04Z` — **Grace Osei**: fix: Fix CORS credentials for local web origin
 - `2023-06-28T00:25:24Z` — **Ava Chen**: Reduce N+1 on team member listing
@@ -44,3 +43,4 @@ Progress: 9029 / 37897
 - `2023-06-28T19:54:39Z` — **Elena Rossi**: Add prettier and editorconfig defaults across packages
 - `2023-06-28T20:45:47Z` — **Amira Hassan**: perf: Cache permission sets in request context in API gateway
 - `2023-06-28T20:48:40Z` — **Kai Nakamura**: Fix organizationId null on first login (#1029)
+- `2023-06-29T00:54:55Z` — **Kai Nakamura**: Document multi-tenancy isolation rules in API gateway
