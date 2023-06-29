@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9032 / 37897
+Progress: 9033 / 37897
 
-- `2023-06-28T00:25:24Z` — **Ava Chen**: Reduce N+1 on team member listing
 - `2023-06-28T01:38:16Z` — **Marcus Webb**: Fix session refresh race on concurrent tabs
 - `2023-06-28T01:45:25Z` — **Riley Brooks**: feat: Add department model and CRUD routes
 - `2023-06-28T01:54:38Z` — **Leo Petrov**: test: Add RBAC deny-path coverage
@@ -44,3 +43,4 @@ Progress: 9032 / 37897
 - `2023-06-29T00:54:55Z` — **Kai Nakamura**: Document multi-tenancy isolation rules in API gateway
 - `2023-06-29T06:49:30Z` — **Marcus Webb**: refactor: Refactor tenant middleware shared helper
 - `2023-06-29T07:38:06Z` — **Kai Nakamura**: test: Add unit tests for password hashing helpers
+- `2023-06-29T08:01:21Z` — **Amira Hassan**: Fix organizationId null on first login
