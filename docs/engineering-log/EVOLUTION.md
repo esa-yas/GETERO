@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9031 / 37897
+Progress: 9032 / 37897
 
-- `2023-06-27T23:55:04Z` — **Grace Osei**: fix: Fix CORS credentials for local web origin
 - `2023-06-28T00:25:24Z` — **Ava Chen**: Reduce N+1 on team member listing
 - `2023-06-28T01:38:16Z` — **Marcus Webb**: Fix session refresh race on concurrent tabs
 - `2023-06-28T01:45:25Z` — **Riley Brooks**: feat: Add department model and CRUD routes
@@ -44,3 +43,4 @@ Progress: 9031 / 37897
 - `2023-06-28T20:48:40Z` — **Kai Nakamura**: Fix organizationId null on first login (#1029)
 - `2023-06-29T00:54:55Z` — **Kai Nakamura**: Document multi-tenancy isolation rules in API gateway
 - `2023-06-29T06:49:30Z` — **Marcus Webb**: refactor: Refactor tenant middleware shared helper
+- `2023-06-29T07:38:06Z` — **Kai Nakamura**: test: Add unit tests for password hashing helpers
