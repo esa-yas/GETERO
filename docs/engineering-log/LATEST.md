@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9045
-- when: 2023-06-29T12:25:08Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 9046
+- when: 2023-06-29T13:30:02Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add audit log table and write helper in API gateway
-- checksum: 8ddeaaeb32e76041045787d4eb485e868bad6a48595195fbc46dc7f9636b3e2c
+- kind: fix
+- message: fix: Fix prisma client singleton hot-reload leak for multi-tenant path
+- checksum: ffcd916d1bb5ffc51e50c8834e7f2b90de9f103036d9c75bf1bbd716b409ec77
