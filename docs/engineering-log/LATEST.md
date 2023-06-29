@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9056
-- when: 2023-06-29T20:13:21Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 9057
+- when: 2023-06-29T20:20:58Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: feat
-- message: feat: Add JWT access token issuance
-- checksum: 433b8c88a2e0843055be68acce05207a2736e4303a4ecfd5bde269d1a8ee864d
+- kind: refactor
+- message: Simplify organization repository queries
+- checksum: 6e74bf0a55b1b78f9aff669ed14e696f1a6f00f4c3e7c016555427aeb65fa7e0
