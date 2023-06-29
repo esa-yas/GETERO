@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9036
-- when: 2023-06-29T08:55:22Z
+- commit_index: 9037
+- when: 2023-06-29T09:46:25Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix password hash comparison timing leak path behind feature flag
-- checksum: cf2f1bd2f245d1071fdcbcd5805579c41e3e7ba6bc62a942c028de862497f98c
+- kind: feat
+- message: Add department model and CRUD routes after incident review
+- checksum: e8944f00980d3b24a164d6dda1e8b553c450d1e99026c0fd9dd348990946045e

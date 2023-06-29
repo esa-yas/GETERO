@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9036 / 37897
+Progress: 9037 / 37897
 
-- `2023-06-28T04:01:36Z` — **Noah Okonkwo**: feat: Add audit log table and write helper across packages
 - `2023-06-28T05:55:16Z` — **Priya Nair**: Document architecture decision for monorepo across packages
 - `2023-06-28T06:58:39Z` — **Leo Petrov**: perf: Reduce N+1 on team member listing across packages
 - `2023-06-28T07:04:45Z` — **Noah Okonkwo**: docs: Document architecture decision for monorepo across packages
@@ -44,3 +43,4 @@ Progress: 9036 / 37897
 - `2023-06-29T08:14:47Z` — **Marcus Webb**: test: Add unit tests for password hashing helpers
 - `2023-06-29T08:52:26Z` — **Marcus Webb**: Fix missing index on audit_logs.created_at across packages
 - `2023-06-29T08:55:22Z` — **Theo Martin**: fix: Fix password hash comparison timing leak path behind feature flag
+- `2023-06-29T09:46:25Z` — **Theo Martin**: Add department model and CRUD routes after incident review
