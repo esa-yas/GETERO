@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9051
-- when: 2023-06-29T15:35:47Z
+- commit_index: 9052
+- when: 2023-06-29T17:01:33Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: feat
-- message: Add initial Prisma schema for organizations
-- checksum: b5c1303b49176fa4253777037073c4ea171a807df10dcc468f0fd2d8370c47e9
+- kind: chore
+- message: chore: Upgrade TypeScript toolchain across packages
+- checksum: 3433cfa9f23869212a1d8ef89d29776c6cd1c2a01d18a8cd4dc321a0412ae5c7
