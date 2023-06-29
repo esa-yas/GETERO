@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9046 / 37897
+Progress: 9047 / 37897
 
-- `2023-06-28T10:12:50Z` — **Priya Nair**: Fix missing index on audit_logs.created_at
 - `2023-06-28T11:50:24Z` — **Noah Okonkwo**: chore: Add prettier and editorconfig defaults (#1008)
 - `2023-06-28T12:52:20Z` — **Diego Alvarez**: Pin pnpm workspace package versions (#1009)
 - `2023-06-28T12:53:19Z` — **Priya Nair**: Add initial Prisma schema for organizations (#1010)
@@ -44,3 +43,4 @@ Progress: 9046 / 37897
 - `2023-06-29T12:09:44Z` — **Jonah Blake**: perf: Optimize organization membership lookup
 - `2023-06-29T12:25:08Z` — **Jonah Blake**: feat: Add audit log table and write helper in API gateway
 - `2023-06-29T13:30:02Z` — **Theo Martin**: fix: Fix prisma client singleton hot-reload leak for multi-tenant path
+- `2023-06-29T14:06:25Z` — **Hannah Lind**: feat: Add audit log table and write helper (#1047)

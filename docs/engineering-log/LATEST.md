@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9046
-- when: 2023-06-29T13:30:02Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 9047
+- when: 2023-06-29T14:06:25Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix prisma client singleton hot-reload leak for multi-tenant path
-- checksum: ffcd916d1bb5ffc51e50c8834e7f2b90de9f103036d9c75bf1bbd716b409ec77
+- kind: feat
+- message: feat: Add audit log table and write helper (#1047)
+- checksum: 33f627fcda4b3b195c55739c07d99a9f8451dc915e075f4ea7ea6469ec2c6fa4
