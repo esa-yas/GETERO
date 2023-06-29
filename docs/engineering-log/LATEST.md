@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9041
-- when: 2023-06-29T10:52:28Z
+- commit_index: 9042
+- when: 2023-06-29T11:13:06Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: security
-- message: security: Harden password policy validation behind feature flag
-- checksum: 80b95f611acf1ee7e4b952dd75c5ccc3aae1f8e9989c8c1744feaa7eb3f80b56
+- kind: refactor
+- message: refactor: Refactor tenant middleware shared helper
+- checksum: a2799643e6cdb40980173e170ad3af890885f493d050e0c52053edca7a801bed
