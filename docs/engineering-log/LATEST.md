@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9040
-- when: 2023-06-29T10:05:07Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 9041
+- when: 2023-06-29T10:52:28Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 0
-- kind: perf
-- message: Reduce N+1 on team member listing
-- checksum: 6aef2bacf7885ca247b368eedb52567bc11ac4bf936298f91b6fbe5321a2a550
+- kind: security
+- message: security: Harden password policy validation behind feature flag
+- checksum: 80b95f611acf1ee7e4b952dd75c5ccc3aae1f8e9989c8c1744feaa7eb3f80b56
