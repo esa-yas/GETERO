@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9037 / 37897
+Progress: 9038 / 37897
 
-- `2023-06-28T05:55:16Z` — **Priya Nair**: Document architecture decision for monorepo across packages
 - `2023-06-28T06:58:39Z` — **Leo Petrov**: perf: Reduce N+1 on team member listing across packages
 - `2023-06-28T07:04:45Z` — **Noah Okonkwo**: docs: Document architecture decision for monorepo across packages
 - `2023-06-28T07:37:39Z` — **Sofia Park**: Fix invite token expiry timezone bug behind feature flag
@@ -44,3 +43,4 @@ Progress: 9037 / 37897
 - `2023-06-29T08:52:26Z` — **Marcus Webb**: Fix missing index on audit_logs.created_at across packages
 - `2023-06-29T08:55:22Z` — **Theo Martin**: fix: Fix password hash comparison timing leak path behind feature flag
 - `2023-06-29T09:46:25Z` — **Theo Martin**: Add department model and CRUD routes after incident review
+- `2023-06-29T09:47:46Z` — **Kai Nakamura**: chore: Sync .env.example with new auth vars for multi-tenant path

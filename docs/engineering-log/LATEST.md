@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9037
-- when: 2023-06-29T09:46:25Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 9038
+- when: 2023-06-29T09:47:46Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: feat
-- message: Add department model and CRUD routes after incident review
-- checksum: e8944f00980d3b24a164d6dda1e8b553c450d1e99026c0fd9dd348990946045e
+- kind: chore
+- message: chore: Sync .env.example with new auth vars for multi-tenant path
+- checksum: 4fa5d5d21bfd00db9b27004b420af49fc141d1a351c69ccd1634c734ad254df7
