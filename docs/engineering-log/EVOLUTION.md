@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9034 / 37897
+Progress: 9035 / 37897
 
-- `2023-06-28T01:45:25Z` — **Riley Brooks**: feat: Add department model and CRUD routes
 - `2023-06-28T01:54:38Z` — **Leo Petrov**: test: Add RBAC deny-path coverage
 - `2023-06-28T04:01:36Z` — **Noah Okonkwo**: feat: Add audit log table and write helper across packages
 - `2023-06-28T05:55:16Z` — **Priya Nair**: Document architecture decision for monorepo across packages
@@ -44,3 +43,4 @@ Progress: 9034 / 37897
 - `2023-06-29T07:38:06Z` — **Kai Nakamura**: test: Add unit tests for password hashing helpers
 - `2023-06-29T08:01:21Z` — **Amira Hassan**: Fix organizationId null on first login
 - `2023-06-29T08:14:47Z` — **Marcus Webb**: test: Add unit tests for password hashing helpers
+- `2023-06-29T08:52:26Z` — **Marcus Webb**: Fix missing index on audit_logs.created_at across packages
