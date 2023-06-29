@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9050
-- when: 2023-06-29T15:15:46Z
+- commit_index: 9051
+- when: 2023-06-29T15:35:47Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix department soft-delete filtering across packages
-- checksum: bfd5e6567758645ea9524da06eba7368dce3f32685090c66c4326672c169a353
+- kind: feat
+- message: Add initial Prisma schema for organizations
+- checksum: b5c1303b49176fa4253777037073c4ea171a807df10dcc468f0fd2d8370c47e9
