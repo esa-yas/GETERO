@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9076 / 37897
+Progress: 9077 / 37897
 
-- `2023-06-29T09:46:25Z` — **Theo Martin**: Add department model and CRUD routes after incident review
 - `2023-06-29T09:47:46Z` — **Kai Nakamura**: chore: Sync .env.example with new auth vars for multi-tenant path
 - `2023-06-29T09:54:40Z` — **Theo Martin**: feat: Add activity tracking event emitter after incident review
 - `2023-06-29T10:05:07Z` — **Priya Nair**: Reduce N+1 on team member listing
@@ -44,3 +43,4 @@ Progress: 9076 / 37897
 - `2023-06-30T14:23:01Z` — **Riley Brooks**: Fix JWT expiry skew between api nodes behind feature flag
 - `2023-06-30T15:21:42Z` — **Hannah Lind**: feat: Add Next.js app shell and routing behind feature flag
 - `2023-06-30T16:31:32Z` — **Hannah Lind**: feat: Add department model and CRUD routes across packages
+- `2023-06-30T17:00:15Z` — **Elena Rossi**: test: Add organization isolation query tests behind feature flag
