@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9067 / 37897
+Progress: 9068 / 37897
 
-- `2023-06-28T20:45:47Z` — **Amira Hassan**: perf: Cache permission sets in request context in API gateway
 - `2023-06-28T20:48:40Z` — **Kai Nakamura**: Fix organizationId null on first login (#1029)
 - `2023-06-29T00:54:55Z` — **Kai Nakamura**: Document multi-tenancy isolation rules in API gateway
 - `2023-06-29T06:49:30Z` — **Marcus Webb**: refactor: Refactor tenant middleware shared helper
@@ -44,3 +43,4 @@ Progress: 9067 / 37897
 - `2023-06-30T08:49:06Z` — **Amira Hassan**: fix: Fix department soft-delete filtering for multi-tenant path
 - `2023-06-30T11:25:24Z` — **Riley Brooks**: chore: Pin pnpm workspace package versions
 - `2023-06-30T11:51:31Z` — **Leo Petrov**: chore: Adjust CI cache keys for node modules after incident review
+- `2023-06-30T12:23:26Z` — **Jonah Blake**: perf: Add composite index on users.email behind feature flag

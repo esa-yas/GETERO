@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9067
-- when: 2023-06-30T11:51:31Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 9068
+- when: 2023-06-30T12:23:26Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Adjust CI cache keys for node modules after incident review
-- checksum: f3d6e48f8d8b9c1a2907957b5e59ad4fed6df8729f1fbfce36fe889f0f604458
+- kind: perf
+- message: perf: Add composite index on users.email behind feature flag
+- checksum: 0006af718e668c429e3d08f8597fc0da7c251f006e1cf9fa64bde42f6dbf2d76
