@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9059
-- when: 2023-06-30T00:17:46Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 9060
+- when: 2023-06-30T00:25:55Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 0
-- kind: chore
-- message: Sync .env.example with new auth vars
-- checksum: b1d49bf742189289e899b19994736716c6873cd350978997f6a2e2419473c86c
+- kind: fix
+- message: Fix department soft-delete filtering behind feature flag
+- checksum: bc9cabd44a86e143c7d57bd97f73e643b2cdb0872fe75185ffd8ae3e355c87c0

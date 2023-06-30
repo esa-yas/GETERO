@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9059 / 37897
+Progress: 9060 / 37897
 
-- `2023-06-28T16:07:57Z` — **Elena Rossi**: feat: Add RBAC middleware for protected routes with better error codes
 - `2023-06-28T16:45:45Z` — **Ava Chen**: Enforce helmet security headers on API
 - `2023-06-28T17:24:11Z` — **Priya Nair**: feat: Add environment config validation with zod (#1022)
 - `2023-06-28T18:47:40Z` — **Marcus Webb**: Add RBAC deny-path coverage in API gateway
@@ -44,3 +43,4 @@ Progress: 9059 / 37897
 - `2023-06-29T20:20:58Z` — **Riley Brooks**: Simplify organization repository queries
 - `2023-06-29T22:52:55Z` — **Kai Nakamura**: test: Add auth login happy-path test
 - `2023-06-30T00:17:46Z` — **Elena Rossi**: Sync .env.example with new auth vars
+- `2023-06-30T00:25:55Z` — **Marcus Webb**: Fix department soft-delete filtering behind feature flag
