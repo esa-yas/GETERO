@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9069
-- when: 2023-06-30T12:47:59Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 9070
+- when: 2023-06-30T12:58:03Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: chore
-- message: chore: Add prettier and editorconfig defaults
-- checksum: 06cfc93775c52c44a54fae32ac76b14c15444447bcf66d26d304d272056dcd95
+- kind: feat
+- message: feat: Add PostgreSQL docker compose service (#1070)
+- checksum: 4b4edc8cd8197bf3fc846b68072007a1ae326fa41526d9dd7822a4998be25147
