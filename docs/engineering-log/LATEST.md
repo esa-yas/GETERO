@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9073
-- when: 2023-06-30T13:52:03Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 9074
+- when: 2023-06-30T14:23:01Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: feat
-- message: Add monorepo workspace bootstrap (#1073)
-- checksum: 9fec7f3f43299897910ed92415034c302a0cdb799f8924115cd9391b73575cf9
+- kind: fix
+- message: Fix JWT expiry skew between api nodes behind feature flag
+- checksum: 909e6e15c3fbcaeaef8248b4a908f239d3cff1e610dc3614bfe4feecaa5a5152
