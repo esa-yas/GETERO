@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9074
-- when: 2023-06-30T14:23:01Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 9075
+- when: 2023-06-30T15:21:42Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 0
-- kind: fix
-- message: Fix JWT expiry skew between api nodes behind feature flag
-- checksum: 909e6e15c3fbcaeaef8248b4a908f239d3cff1e610dc3614bfe4feecaa5a5152
+- kind: feat
+- message: feat: Add Next.js app shell and routing behind feature flag
+- checksum: b9b1f8a7d97b86c64ec5b963d4a3d9d1a9540b77225cda33677920939ae7b69b

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9074 / 37897
+Progress: 9075 / 37897
 
-- `2023-06-29T08:52:26Z` — **Marcus Webb**: Fix missing index on audit_logs.created_at across packages
 - `2023-06-29T08:55:22Z` — **Theo Martin**: fix: Fix password hash comparison timing leak path behind feature flag
 - `2023-06-29T09:46:25Z` — **Theo Martin**: Add department model and CRUD routes after incident review
 - `2023-06-29T09:47:46Z` — **Kai Nakamura**: chore: Sync .env.example with new auth vars for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 9074 / 37897
 - `2023-06-30T13:24:25Z` — **Hannah Lind**: Harden password policy validation with better error codes
 - `2023-06-30T13:52:03Z` — **Hannah Lind**: Add monorepo workspace bootstrap (#1073)
 - `2023-06-30T14:23:01Z` — **Riley Brooks**: Fix JWT expiry skew between api nodes behind feature flag
+- `2023-06-30T15:21:42Z` — **Hannah Lind**: feat: Add Next.js app shell and routing behind feature flag
