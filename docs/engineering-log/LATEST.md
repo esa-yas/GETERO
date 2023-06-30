@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9061
-- when: 2023-06-30T02:01:39Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 9062
+- when: 2023-06-30T04:15:43Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 0
-- kind: security
-- message: Enforce helmet security headers on API behind feature flag
-- checksum: f31de9e92438c29478cfff34a225cf9d34ef94364c20dd2242f8916e719963ca
+- kind: feat
+- message: feat: Add monorepo workspace bootstrap
+- checksum: f6f1556dded9d9e498eebdc19bc7b8b01bcc7e18e57f9e2d1304b1d02d20e465
