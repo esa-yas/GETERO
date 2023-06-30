@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9083
-- when: 2023-06-30T20:33:26Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 9084
+- when: 2023-06-30T20:59:14Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 0
-- kind: security
-- message: security: Sanitize error messages in production mode with better error codes
-- checksum: 60712b0d2eb744953a3265504253210464803b04234f7f283261b5283b13f418
+- kind: docs
+- message: docs: Document architecture decision for monorepo in API gateway
+- checksum: 6347f06a7695059f41aae197e46f4674c37ab9f83bcb5792097804dda21cbbf5
