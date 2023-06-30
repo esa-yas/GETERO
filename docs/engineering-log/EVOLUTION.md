@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9064 / 37897
+Progress: 9065 / 37897
 
-- `2023-06-28T19:19:11Z` — **Theo Martin**: feat: Add team membership association table across packages
 - `2023-06-28T19:44:49Z` — **Noah Okonkwo**: fix: Fix session refresh race on concurrent tabs (#1026)
 - `2023-06-28T19:54:39Z` — **Elena Rossi**: Add prettier and editorconfig defaults across packages
 - `2023-06-28T20:45:47Z` — **Amira Hassan**: perf: Cache permission sets in request context in API gateway
@@ -44,3 +43,4 @@ Progress: 9064 / 37897
 - `2023-06-30T04:15:43Z` — **Ava Chen**: feat: Add monorepo workspace bootstrap
 - `2023-06-30T08:17:16Z` — **Jonah Blake**: Add composite index on users.email
 - `2023-06-30T08:25:23Z` — **Sofia Park**: Add ADR for JWT session strategy across packages
+- `2023-06-30T08:49:06Z` — **Amira Hassan**: fix: Fix department soft-delete filtering for multi-tenant path
