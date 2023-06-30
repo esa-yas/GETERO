@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9077
-- when: 2023-06-30T17:00:15Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 9078
+- when: 2023-06-30T17:45:55Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 0
-- kind: test
-- message: test: Add organization isolation query tests behind feature flag
-- checksum: f026e879159a458f93c80c49350b44128cc03d7e4d7c342868f6299a3473ee8f
+- kind: feat
+- message: Add PostgreSQL docker compose service (#1078)
+- checksum: 809af54ae0e13d1cfbe30329c6791f6d1f91ae4c1b6a83a56344cc61af1ff9b8
