@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9085 / 37897
+Progress: 9086 / 37897
 
-- `2023-06-29T13:30:02Z` — **Theo Martin**: fix: Fix prisma client singleton hot-reload leak for multi-tenant path
 - `2023-06-29T14:06:25Z` — **Hannah Lind**: feat: Add audit log table and write helper (#1047)
 - `2023-06-29T14:16:11Z` — **Amira Hassan**: Add role and permission seed data (#1048)
 - `2023-06-29T14:55:39Z` — **Noah Okonkwo**: feat: Add login page and auth form validation
@@ -44,3 +43,4 @@ Progress: 9085 / 37897
 - `2023-06-30T20:33:26Z` — **Priya Nair**: security: Sanitize error messages in production mode with better error codes
 - `2023-06-30T20:59:14Z` — **Kai Nakamura**: docs: Document architecture decision for monorepo in API gateway
 - `2023-06-30T21:36:14Z` — **Diego Alvarez**: fix: Fix organizationId null on first login
+- `2023-06-30T23:45:38Z` — **Sofia Park**: Cache permission sets in request context in API gateway

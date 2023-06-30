@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9085
-- when: 2023-06-30T21:36:14Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 9086
+- when: 2023-06-30T23:45:38Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix organizationId null on first login
-- checksum: b0b25a03891ea92754d1b3f4b893218aa3af378c5248b200f24fcb3743ffd4e5
+- kind: perf
+- message: Cache permission sets in request context in API gateway
+- checksum: eb4fc426091625ef2dc00e636f81b3a0011814e4e46c8768aeefb6e5a3287921
