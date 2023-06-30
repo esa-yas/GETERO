@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9065 / 37897
+Progress: 9066 / 37897
 
-- `2023-06-28T19:44:49Z` — **Noah Okonkwo**: fix: Fix session refresh race on concurrent tabs (#1026)
 - `2023-06-28T19:54:39Z` — **Elena Rossi**: Add prettier and editorconfig defaults across packages
 - `2023-06-28T20:45:47Z` — **Amira Hassan**: perf: Cache permission sets in request context in API gateway
 - `2023-06-28T20:48:40Z` — **Kai Nakamura**: Fix organizationId null on first login (#1029)
@@ -44,3 +43,4 @@ Progress: 9065 / 37897
 - `2023-06-30T08:17:16Z` — **Jonah Blake**: Add composite index on users.email
 - `2023-06-30T08:25:23Z` — **Sofia Park**: Add ADR for JWT session strategy across packages
 - `2023-06-30T08:49:06Z` — **Amira Hassan**: fix: Fix department soft-delete filtering for multi-tenant path
+- `2023-06-30T11:25:24Z` — **Riley Brooks**: chore: Pin pnpm workspace package versions

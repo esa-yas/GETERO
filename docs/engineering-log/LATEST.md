@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9065
-- when: 2023-06-30T08:49:06Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 9066
+- when: 2023-06-30T11:25:24Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 0
-- kind: fix
-- message: fix: Fix department soft-delete filtering for multi-tenant path
-- checksum: 809bfe088ea9e9c9b22571c7825078bc97a8570e815c79879cb5c23ab469b265
+- kind: chore
+- message: chore: Pin pnpm workspace package versions
+- checksum: 34d2c0881d1c50fbf1d8b1a94c41e35217dc45292dba324e58bb2b71ccc93884
