@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9092
-- when: 2023-07-01T15:45:43Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 9093
+- when: 2023-07-01T16:34:24Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add lesson progress tracking for multi-tenant path
-- checksum: cd8816dcf0e5fd8756bc33fce82661a59f0fb5c8e83720b4e2427e00801001b6
+- message: feat: Add learning path composition behind feature flag
+- checksum: bc7906d68d0deb22c4226f2c79c2f3e56384a808888146afd8f29c2f63b9c8d4

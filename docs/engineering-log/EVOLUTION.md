@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9092 / 37897
+Progress: 9093 / 37897
 
-- `2023-06-29T17:16:30Z` — **Priya Nair**: Pin pnpm workspace package versions behind feature flag
 - `2023-06-29T18:37:11Z` — **Grace Osei**: Harden password policy validation in API gateway
 - `2023-06-29T18:41:36Z` — **Noah Okonkwo**: Add integration test for health endpoints (#1055)
 - `2023-06-29T20:13:21Z` — **Noah Okonkwo**: feat: Add JWT access token issuance
@@ -44,3 +43,4 @@ Progress: 9092 / 37897
 - `2023-07-01T10:18:46Z` — **Elena Rossi**: fix: Fix leave balance double-decrement in API gateway
 - `2023-07-01T10:41:27Z` — **Amira Hassan**: fix: Fix pipeline stage reorder off-by-one across packages
 - `2023-07-01T15:45:43Z` — **Amira Hassan**: feat: Add lesson progress tracking for multi-tenant path
+- `2023-07-01T16:34:24Z` — **Leo Petrov**: feat: Add learning path composition behind feature flag
