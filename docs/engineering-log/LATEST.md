@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9090
-- when: 2023-07-01T10:18:46Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 9091
+- when: 2023-07-01T10:41:27Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
 - kind: fix
-- message: fix: Fix leave balance double-decrement in API gateway
-- checksum: 60ebd4c84f61abc3ef48933c7ef863bf43e893a07b95ee9a868b2d50a3265ab1
+- message: fix: Fix pipeline stage reorder off-by-one across packages
+- checksum: 7cb4c8d7ace25be333f2de44556354bb8f8b684e9bd64e837db207f14ed7822a
