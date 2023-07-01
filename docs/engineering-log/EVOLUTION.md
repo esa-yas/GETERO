@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9089 / 37897
+Progress: 9090 / 37897
 
-- `2023-06-29T15:15:46Z` — **Riley Brooks**: Fix department soft-delete filtering across packages
 - `2023-06-29T15:35:47Z` — **Riley Brooks**: Add initial Prisma schema for organizations
 - `2023-06-29T17:01:33Z` — **Riley Brooks**: chore: Upgrade TypeScript toolchain across packages
 - `2023-06-29T17:16:30Z` — **Priya Nair**: Pin pnpm workspace package versions behind feature flag
@@ -44,3 +43,4 @@ Progress: 9089 / 37897
 - `2023-07-01T02:05:48Z` — **Theo Martin**: fix: Fix exam attempt score rounding with better error codes
 - `2023-07-01T09:04:34Z` — **Riley Brooks**: chore: Upgrade Prisma and regenerate client with better error codes
 - `2023-07-01T10:14:49Z` — **Grace Osei**: test: Add leave approval workflow tests in API gateway
+- `2023-07-01T10:18:46Z` — **Elena Rossi**: fix: Fix leave balance double-decrement in API gateway
