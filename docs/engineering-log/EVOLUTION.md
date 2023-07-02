@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9098 / 37897
+Progress: 9099 / 37897
 
-- `2023-06-30T00:17:46Z` — **Elena Rossi**: Sync .env.example with new auth vars
 - `2023-06-30T00:25:55Z` — **Marcus Webb**: Fix department soft-delete filtering behind feature flag
 - `2023-06-30T02:01:39Z` — **Diego Alvarez**: Enforce helmet security headers on API behind feature flag
 - `2023-06-30T04:15:43Z` — **Ava Chen**: feat: Add monorepo workspace bootstrap
@@ -44,3 +43,4 @@ Progress: 9098 / 37897
 - `2023-07-01T19:59:07Z` — **Jonah Blake**: Add task comments and mentions in API gateway
 - `2023-07-02T04:00:01Z` — **Amira Hassan**: Document LMS certificate generation rules for multi-tenant path
 - `2023-07-02T13:22:35Z` — **Riley Brooks**: Refactor CRM repositories for tenant scoping after incident review
+- `2023-07-02T15:00:16Z` — **Kai Nakamura**: test: Add project kanban move regression tests
