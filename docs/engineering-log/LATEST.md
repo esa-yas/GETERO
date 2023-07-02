@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9099
-- when: 2023-07-02T15:00:16Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 9100
+- when: 2023-07-02T16:26:35Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add project kanban move regression tests
-- checksum: aa17f151690dfd381d501d0612d3a61ba597020df4b4829fb461cf1712067706
+- kind: refactor
+- message: refactor: Normalize list DTO mappers across modules (#1100)
+- checksum: f87c729c99a2d6698c74b6b64afb010ffe7b4fe52c0d2bcb322af63d75376dd7
