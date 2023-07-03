@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9105
-- when: 2023-07-03T02:12:22Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 9106
+- when: 2023-07-03T05:51:04Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add LMS course and lesson schema across packages
-- checksum: 22450c79483729ad6ac398cdb3163e07968f9f28e16c5ebc826583902663807a
+- kind: refactor
+- message: Reorganize Fastify plugin registration order
+- checksum: 6355acb6b6fc46ff02939ec2e59408fdf22dd94227b16ce01d3b6cccec043044
