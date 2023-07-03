@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9111 / 37897
+Progress: 9112 / 37897
 
-- `2023-06-30T13:24:25Z` — **Hannah Lind**: Harden password policy validation with better error codes
 - `2023-06-30T13:52:03Z` — **Hannah Lind**: Add monorepo workspace bootstrap (#1073)
 - `2023-06-30T14:23:01Z` — **Riley Brooks**: Fix JWT expiry skew between api nodes behind feature flag
 - `2023-06-30T15:21:42Z` — **Hannah Lind**: feat: Add Next.js app shell and routing behind feature flag
@@ -44,3 +43,4 @@ Progress: 9111 / 37897
 - `2023-07-03T08:32:29Z` — **Amira Hassan**: chore: Upgrade Prisma and regenerate client
 - `2023-07-03T08:36:13Z` — **Amira Hassan**: refactor: Refactor CRM repositories for tenant scoping after incident review
 - `2023-07-03T09:00:07Z` — **Grace Osei**: refactor: Reorganize Fastify plugin registration order
+- `2023-07-03T11:21:38Z` — **Sofia Park**: perf: Add covering indexes for task board queries (#1112)
