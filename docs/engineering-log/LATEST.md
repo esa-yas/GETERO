@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9117
-- when: 2023-07-03T14:23:19Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 9118
+- when: 2023-07-03T16:21:08Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: test
-- message: Add leave approval workflow tests behind feature flag
-- checksum: 213736656d2830573bcd7a6e877b01745adbb49a808b942f6f1754d2b6f51044
+- kind: chore
+- message: chore: Bump Fastify and security-related plugins across packages
+- checksum: 76c975b61dc85c96392004a7422f1d2b0067289a616825b3396439f5b26a1ebb

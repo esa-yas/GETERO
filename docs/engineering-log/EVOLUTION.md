@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9117 / 37897
+Progress: 9118 / 37897
 
-- `2023-06-30T17:45:55Z` — **Priya Nair**: Add PostgreSQL docker compose service (#1078)
 - `2023-06-30T19:15:51Z` — **Grace Osei**: Add refresh token rotation scaffold across packages
 - `2023-06-30T19:41:48Z` — **Grace Osei**: fix: Fix password hash comparison timing leak path behind feature flag
 - `2023-06-30T19:58:24Z` — **Ava Chen**: fix: Fix prisma client singleton hot-reload leak
@@ -44,3 +43,4 @@ Progress: 9117 / 37897
 - `2023-07-03T13:21:17Z` — **Riley Brooks**: docs: Expand roadmap for education module epics after incident review
 - `2023-07-03T13:59:31Z` — **Diego Alvarez**: test: Add integration tests for lead conversion
 - `2023-07-03T14:23:19Z` — **Ava Chen**: Add leave approval workflow tests behind feature flag
+- `2023-07-03T16:21:08Z` — **Riley Brooks**: chore: Bump Fastify and security-related plugins across packages
