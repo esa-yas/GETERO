@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9106
-- when: 2023-07-03T05:51:04Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 9107
+- when: 2023-07-03T08:00:20Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
 - kind: refactor
-- message: Reorganize Fastify plugin registration order
-- checksum: 6355acb6b6fc46ff02939ec2e59408fdf22dd94227b16ce01d3b6cccec043044
+- message: refactor: Refactor CRM repositories for tenant scoping for multi-tenant path
+- checksum: ed9a79248d407aeb8184df5439618fb5a3d2675af5c991e9e4f0b8441cc986c6
