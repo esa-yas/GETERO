@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9116
-- when: 2023-07-03T13:59:31Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 9117
+- when: 2023-07-03T14:23:19Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
 - kind: test
-- message: test: Add integration tests for lead conversion
-- checksum: ee3acc5d29ab26a770521316d90daff81a54c3a55f829c4fa06da3e81f3a8cf6
+- message: Add leave approval workflow tests behind feature flag
+- checksum: 213736656d2830573bcd7a6e877b01745adbb49a808b942f6f1754d2b6f51044
