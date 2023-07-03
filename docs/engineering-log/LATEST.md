@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9120
-- when: 2023-07-03T17:45:41Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 9121
+- when: 2023-07-03T19:21:11Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add webhook endpoint registration across packages
-- checksum: a544dbe2747855522100bacfb082bd34e6b93d65df1fdf11e33341528df834e8
+- kind: fix
+- message: Fix course enrollment capacity race in API gateway
+- checksum: 244c064a155c1bee0c96237ae7bc3d3c0957c55d11308145c64e08169c0533b2
