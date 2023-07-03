@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9113
-- when: 2023-07-03T11:29:05Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 9114
+- when: 2023-07-03T12:44:28Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add project kanban move regression tests
-- checksum: e2ddf7c06585e3688cd7c7c15c4e3adf33e54884689acaddd357bec0d853200a
+- kind: chore
+- message: Align ESLint rules across packages across packages
+- checksum: ee9e609145555acdd6a285f0071248dab7b464de3f0f958f5382946d7b98a55b
