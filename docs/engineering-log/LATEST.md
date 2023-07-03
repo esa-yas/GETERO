@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9118
-- when: 2023-07-03T16:21:08Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 9119
+- when: 2023-07-03T17:08:48Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Bump Fastify and security-related plugins across packages
-- checksum: 76c975b61dc85c96392004a7422f1d2b0067289a616825b3396439f5b26a1ebb
+- kind: feat
+- message: Add API key management for integrations after incident review
+- checksum: 12e04c32342c1e9c43d6a097f529c5e4c02248fb539aa860a97dbbd43764b590
