@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9121
-- when: 2023-07-03T19:21:11Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 9122
+- when: 2023-07-03T20:39:00Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
 - kind: fix
-- message: Fix course enrollment capacity race in API gateway
-- checksum: 244c064a155c1bee0c96237ae7bc3d3c0957c55d11308145c64e08169c0533b2
+- message: fix: Fix task assignee unique constraint clash behind feature flag
+- checksum: 6b7c28e72086f0050382336cc1c673670eeccca875def70df446dde70006cae4
