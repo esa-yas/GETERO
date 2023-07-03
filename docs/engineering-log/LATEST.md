@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9108
-- when: 2023-07-03T08:09:40Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 9109
+- when: 2023-07-03T08:32:29Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: feat
-- message: Add time entry logging API behind feature flag
-- checksum: 925af95595d71a8d03052a0cc59d7fc2e6001cc3bd5a0b6978ed1eda5e92e866
+- kind: chore
+- message: chore: Upgrade Prisma and regenerate client
+- checksum: ed7b7d286b64b3c384e5ae5659dfdfa5b53cc78039650614ab23cd2b2ccaa362
