@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9114 / 37897
+Progress: 9115 / 37897
 
-- `2023-06-30T15:21:42Z` — **Hannah Lind**: feat: Add Next.js app shell and routing behind feature flag
 - `2023-06-30T16:31:32Z` — **Hannah Lind**: feat: Add department model and CRUD routes across packages
 - `2023-06-30T17:00:15Z` — **Elena Rossi**: test: Add organization isolation query tests behind feature flag
 - `2023-06-30T17:45:55Z` — **Priya Nair**: Add PostgreSQL docker compose service (#1078)
@@ -44,3 +43,4 @@ Progress: 9114 / 37897
 - `2023-07-03T11:21:38Z` — **Sofia Park**: perf: Add covering indexes for task board queries (#1112)
 - `2023-07-03T11:29:05Z` — **Riley Brooks**: test: Add project kanban move regression tests
 - `2023-07-03T12:44:28Z` — **Marcus Webb**: Align ESLint rules across packages across packages
+- `2023-07-03T13:21:17Z` — **Riley Brooks**: docs: Expand roadmap for education module epics after incident review
