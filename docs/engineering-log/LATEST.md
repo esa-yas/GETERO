@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9119
-- when: 2023-07-03T17:08:48Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 9120
+- when: 2023-07-03T17:45:41Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
 - kind: feat
-- message: Add API key management for integrations after incident review
-- checksum: 12e04c32342c1e9c43d6a097f529c5e4c02248fb539aa860a97dbbd43764b590
+- message: feat: Add webhook endpoint registration across packages
+- checksum: a544dbe2747855522100bacfb082bd34e6b93d65df1fdf11e33341528df834e8
