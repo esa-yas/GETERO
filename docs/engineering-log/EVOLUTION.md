@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9149 / 37897
+Progress: 9150 / 37897
 
-- `2023-07-03T08:36:13Z` — **Amira Hassan**: refactor: Refactor CRM repositories for tenant scoping after incident review
 - `2023-07-03T09:00:07Z` — **Grace Osei**: refactor: Reorganize Fastify plugin registration order
 - `2023-07-03T11:21:38Z` — **Sofia Park**: perf: Add covering indexes for task board queries (#1112)
 - `2023-07-03T11:29:05Z` — **Riley Brooks**: test: Add project kanban move regression tests
@@ -44,3 +43,4 @@ Progress: 9149 / 37897
 - `2023-07-04T16:57:17Z` — **Riley Brooks**: security: Restrict role assignment to org admins
 - `2023-07-04T18:30:00Z` — **Theo Martin**: test: Add leave approval workflow tests after incident review
 - `2023-07-04T19:09:21Z` — **Marcus Webb**: fix: Fix leave balance double-decrement
+- `2023-07-04T19:20:51Z` — **Leo Petrov**: docs: Update API docs for project time entries
