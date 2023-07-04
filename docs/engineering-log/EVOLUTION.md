@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9144 / 37897
+Progress: 9145 / 37897
 
-- `2023-07-03T02:12:22Z` — **Priya Nair**: feat: Add LMS course and lesson schema across packages
 - `2023-07-03T05:51:04Z` — **Amira Hassan**: Reorganize Fastify plugin registration order
 - `2023-07-03T08:00:20Z` — **Ava Chen**: refactor: Refactor CRM repositories for tenant scoping for multi-tenant path
 - `2023-07-03T08:09:40Z` — **Kai Nakamura**: Add time entry logging API behind feature flag
@@ -44,3 +43,4 @@ Progress: 9144 / 37897
 - `2023-07-04T14:18:24Z` — **Kai Nakamura**: fix: Fix attendance timezone boundary (#1142)
 - `2023-07-04T14:45:47Z` — **Diego Alvarez**: docs: Add HR leave policy configuration guide (#1143)
 - `2023-07-04T14:48:28Z` — **Jonah Blake**: feat: Add notification center scaffolding behind feature flag
+- `2023-07-04T15:48:00Z` — **Riley Brooks**: test: Add project kanban move regression tests
