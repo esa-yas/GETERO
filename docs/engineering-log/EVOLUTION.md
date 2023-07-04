@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9140 / 37897
+Progress: 9141 / 37897
 
-- `2023-07-02T18:38:41Z` — **Priya Nair**: test: Expand CRM customer search unit tests
 - `2023-07-02T19:34:04Z` — **Marcus Webb**: test: Expand CRM customer search unit tests
 - `2023-07-02T20:21:42Z` — **Diego Alvarez**: Fix soft-deleted customers appearing in search across packages
 - `2023-07-03T01:36:03Z` — **Diego Alvarez**: Add employee goals and check-ins after incident review
@@ -44,3 +43,4 @@ Progress: 9140 / 37897
 - `2023-07-04T13:37:58Z` — **Leo Petrov**: Add lesson progress tracking with better error codes
 - `2023-07-04T13:48:01Z` — **Amira Hassan**: Extract project permission checks shared helper
 - `2023-07-04T14:13:01Z` — **Amira Hassan**: Expand roadmap for education module epics (#1140)
+- `2023-07-04T14:15:34Z` — **Elena Rossi**: Enforce tenant isolation on CRM list endpoints
