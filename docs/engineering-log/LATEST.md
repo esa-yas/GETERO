@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9136
-- when: 2023-07-04T11:38:59Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 9137
+- when: 2023-07-04T12:30:56Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: feat
-- message: Add employment contract storage model
-- checksum: 7e87b598ca355a3e3981f5d32281ffd1973dc777bc5c05c397c029258cfe73aa
+- kind: fix
+- message: Fix pipeline stage reorder off-by-one (#1137)
+- checksum: f8de151522aac85baf0184cbae1bd89616b0f8e0b3351d75993f7ef88bee1fa9

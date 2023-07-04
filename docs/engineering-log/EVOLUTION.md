@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9136 / 37897
+Progress: 9137 / 37897
 
-- `2023-07-02T04:00:01Z` — **Amira Hassan**: Document LMS certificate generation rules for multi-tenant path
 - `2023-07-02T13:22:35Z` — **Riley Brooks**: Refactor CRM repositories for tenant scoping after incident review
 - `2023-07-02T15:00:16Z` — **Kai Nakamura**: test: Add project kanban move regression tests
 - `2023-07-02T16:26:35Z` — **Riley Brooks**: refactor: Normalize list DTO mappers across modules (#1100)
@@ -44,3 +43,4 @@ Progress: 9136 / 37897
 - `2023-07-04T10:35:56Z` — **Grace Osei**: test: Expand CRM customer search unit tests
 - `2023-07-04T10:46:53Z` — **Jonah Blake**: Add project kanban move regression tests behind feature flag
 - `2023-07-04T11:38:59Z` — **Jonah Blake**: Add employment contract storage model
+- `2023-07-04T12:30:56Z` — **Kai Nakamura**: Fix pipeline stage reorder off-by-one (#1137)
