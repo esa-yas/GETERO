@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9134
-- when: 2023-07-04T10:35:56Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 9135
+- when: 2023-07-04T10:46:53Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
 - kind: test
-- message: test: Expand CRM customer search unit tests
-- checksum: 64429084b5fc15dbfa1d01820ececb510a0bf1867cae6f78199ba7311e237eb0
+- message: Add project kanban move regression tests behind feature flag
+- checksum: 6f26b6b9eb6c92170e8ff8f931f5643e8f740db42441bd71b1230cc2302b6bc3
