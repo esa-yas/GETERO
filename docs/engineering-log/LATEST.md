@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9138
-- when: 2023-07-04T13:37:58Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 9139
+- when: 2023-07-04T13:48:01Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: feat
-- message: Add lesson progress tracking with better error codes
-- checksum: f1738dac85b09985eab9e62eb54c5542e769e86b05e225e7a2bde6c63f1df1f6
+- kind: refactor
+- message: Extract project permission checks shared helper
+- checksum: 50de0e4e2f663a89b28c39cc94556e2e784958ee293c8dedfac016dbea48e5ec
