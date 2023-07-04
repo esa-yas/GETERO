@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9150 / 37897
+Progress: 9151 / 37897
 
-- `2023-07-03T09:00:07Z` — **Grace Osei**: refactor: Reorganize Fastify plugin registration order
 - `2023-07-03T11:21:38Z` — **Sofia Park**: perf: Add covering indexes for task board queries (#1112)
 - `2023-07-03T11:29:05Z` — **Riley Brooks**: test: Add project kanban move regression tests
 - `2023-07-03T12:44:28Z` — **Marcus Webb**: Align ESLint rules across packages across packages
@@ -44,3 +43,4 @@ Progress: 9150 / 37897
 - `2023-07-04T18:30:00Z` — **Theo Martin**: test: Add leave approval workflow tests after incident review
 - `2023-07-04T19:09:21Z` — **Marcus Webb**: fix: Fix leave balance double-decrement
 - `2023-07-04T19:20:51Z` — **Leo Petrov**: docs: Update API docs for project time entries
+- `2023-07-04T20:44:22Z` — **Grace Osei**: Extract project permission checks shared helper behind feature flag

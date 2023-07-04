@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9150
-- when: 2023-07-04T19:20:51Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 9151
+- when: 2023-07-04T20:44:22Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Update API docs for project time entries
-- checksum: a52987e900ca81e7940fb810a3fb695b9eac6b7619609683d5da712bca18c6f4
+- kind: refactor
+- message: Extract project permission checks shared helper behind feature flag
+- checksum: 4cccdce50d941f769fce0fd0b3d021c7a51ada6f3c1c9ba8521398449a151525
