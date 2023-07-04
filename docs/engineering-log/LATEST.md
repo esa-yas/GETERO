@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9143
-- when: 2023-07-04T14:45:47Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 9144
+- when: 2023-07-04T14:48:28Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Add HR leave policy configuration guide (#1143)
-- checksum: 06490804b1d043344183d308a9d53a8030cecb2ea59b6f49945a290f0f728f5e
+- kind: feat
+- message: feat: Add notification center scaffolding behind feature flag
+- checksum: a19c9a7d971f973804d3d5deeed83e0439405030307423a643d0b4fd441f5392
