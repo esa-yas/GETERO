@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9152 / 37897
+Progress: 9153 / 37897
 
-- `2023-07-03T11:29:05Z` — **Riley Brooks**: test: Add project kanban move regression tests
 - `2023-07-03T12:44:28Z` — **Marcus Webb**: Align ESLint rules across packages across packages
 - `2023-07-03T13:21:17Z` — **Riley Brooks**: docs: Expand roadmap for education module epics after incident review
 - `2023-07-03T13:59:31Z` — **Diego Alvarez**: test: Add integration tests for lead conversion
@@ -44,3 +43,4 @@ Progress: 9152 / 37897
 - `2023-07-04T19:20:51Z` — **Leo Petrov**: docs: Update API docs for project time entries
 - `2023-07-04T20:44:22Z` — **Grace Osei**: Extract project permission checks shared helper behind feature flag
 - `2023-07-04T20:51:36Z` — **Noah Okonkwo**: Add notification center scaffolding
+- `2023-07-04T22:44:39Z` — **Sofia Park**: test: Add leave approval workflow tests with better error codes
