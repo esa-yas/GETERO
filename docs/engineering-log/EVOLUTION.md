@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9146 / 37897
+Progress: 9147 / 37897
 
-- `2023-07-03T08:00:20Z` — **Ava Chen**: refactor: Refactor CRM repositories for tenant scoping for multi-tenant path
 - `2023-07-03T08:09:40Z` — **Kai Nakamura**: Add time entry logging API behind feature flag
 - `2023-07-03T08:32:29Z` — **Amira Hassan**: chore: Upgrade Prisma and regenerate client
 - `2023-07-03T08:36:13Z` — **Amira Hassan**: refactor: Refactor CRM repositories for tenant scoping after incident review
@@ -44,3 +43,4 @@ Progress: 9146 / 37897
 - `2023-07-04T14:48:28Z` — **Jonah Blake**: feat: Add notification center scaffolding behind feature flag
 - `2023-07-04T15:48:00Z` — **Riley Brooks**: test: Add project kanban move regression tests
 - `2023-07-04T16:28:58Z` — **Riley Brooks**: fix: Fix CRM search pagination total count behind feature flag
+- `2023-07-04T16:57:17Z` — **Riley Brooks**: security: Restrict role assignment to org admins
