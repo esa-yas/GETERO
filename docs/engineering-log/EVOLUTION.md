@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9142 / 37897
+Progress: 9143 / 37897
 
-- `2023-07-02T20:21:42Z` — **Diego Alvarez**: Fix soft-deleted customers appearing in search across packages
 - `2023-07-03T01:36:03Z` — **Diego Alvarez**: Add employee goals and check-ins after incident review
 - `2023-07-03T02:12:22Z` — **Priya Nair**: feat: Add LMS course and lesson schema across packages
 - `2023-07-03T05:51:04Z` — **Amira Hassan**: Reorganize Fastify plugin registration order
@@ -44,3 +43,4 @@ Progress: 9142 / 37897
 - `2023-07-04T14:13:01Z` — **Amira Hassan**: Expand roadmap for education module epics (#1140)
 - `2023-07-04T14:15:34Z` — **Elena Rossi**: Enforce tenant isolation on CRM list endpoints
 - `2023-07-04T14:18:24Z` — **Kai Nakamura**: fix: Fix attendance timezone boundary (#1142)
+- `2023-07-04T14:45:47Z` — **Diego Alvarez**: docs: Add HR leave policy configuration guide (#1143)
