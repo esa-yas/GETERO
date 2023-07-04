@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9128
-- when: 2023-07-04T07:26:11Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 9129
+- when: 2023-07-04T08:06:22Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Refresh seed data for demo organization in API gateway
-- checksum: bea02ee3e5c744e742417768d8b39e4d174e784781c1d07f54b94f5234124cf0
+- kind: perf
+- message: perf: Optimize customer search query performance
+- checksum: da603e8bc93e3207cccaf3af2235fc99acb260abd3ffb12f52d9c8a2127193b2
