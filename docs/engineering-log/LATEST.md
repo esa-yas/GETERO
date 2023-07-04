@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9137
-- when: 2023-07-04T12:30:56Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 9138
+- when: 2023-07-04T13:37:58Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix pipeline stage reorder off-by-one (#1137)
-- checksum: f8de151522aac85baf0184cbae1bd89616b0f8e0b3351d75993f7ef88bee1fa9
+- kind: feat
+- message: Add lesson progress tracking with better error codes
+- checksum: f1738dac85b09985eab9e62eb54c5542e769e86b05e225e7a2bde6c63f1df1f6
