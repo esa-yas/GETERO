@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9180
-- when: 2023-07-05T19:56:38Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 9181
+- when: 2023-07-05T20:16:24Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: docs
-- message: Expand roadmap for education module epics
-- checksum: 515f9bcf78c06f870b5238d8565d9616921c63de4de952cd61c393027c745206
+- kind: perf
+- message: perf: Optimize customer search query performance
+- checksum: 7bbd5faa410441e8a048888f16be58c3dc73c4d0d4dcded81d4e18c55c2cae42
