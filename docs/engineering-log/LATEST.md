@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9173
-- when: 2023-07-05T16:46:18Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 9174
+- when: 2023-07-05T17:00:47Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: security
-- message: Add signed URL pattern for file downloads after incident review
-- checksum: acd9687dcdbc12bca08c2be38a3711bf7f6b9b74436cbe2c066d361cf8b220b0
+- kind: feat
+- message: Add skills taxonomy and employee skills after incident review
+- checksum: 64e3a5c61caa42853f7596e19e6b62d1367221c6410571dab8c55978b41cdaf7
