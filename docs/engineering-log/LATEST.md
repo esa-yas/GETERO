@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9178
-- when: 2023-07-05T19:04:03Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 9179
+- when: 2023-07-05T19:31:58Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: perf
-- message: Cache dashboard KPI partial aggregates in API gateway
-- checksum: bc5c02623e081fd2a044f6043a6c78a97c410314bda42e8c59c7a96b6f5a69ff
+- kind: feat
+- message: Add project and task domain models
+- checksum: 5b9e7dad7279050bb74197c24a9e23b5449998203e82d9c067dfcfca1e903051
