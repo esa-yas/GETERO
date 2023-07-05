@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9160
-- when: 2023-07-05T08:42:04Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 9161
+- when: 2023-07-05T09:17:25Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: chore
-- message: Upgrade Prisma and regenerate client
-- checksum: afee189eeecbbd7fa5ff162cb094facf46d17b7786be6baa6d7e79e4c2236ddc
+- kind: fix
+- message: Fix attendance timezone boundary for multi-tenant path
+- checksum: 05239334e97d90755cd9285aea1c406d18ef34dd2f0200adda6ba38e32ae12e0
