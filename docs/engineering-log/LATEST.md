@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9183
-- when: 2023-07-05T20:49:01Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 9184
+- when: 2023-07-05T23:31:03Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add lead capture and qualification workflow in API gateway
-- checksum: 644917adc8f854d89b9b865d2fdcda7443df9ff7d4a90e737c6bc3492cdb7716
+- kind: fix
+- message: fix: Fix course enrollment capacity race behind feature flag
+- checksum: 349111d035dd221862e628ddf7008a1e1cf509b3177a3c239666b40fceb6082b
