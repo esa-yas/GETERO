@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9156
-- when: 2023-07-05T04:30:04Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 9157
+- when: 2023-07-05T06:37:20Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: security
-- message: security: Audit log permission grant/revoke events across packages
-- checksum: ae8a97a3bc8188a64eb9df64021706a130f4daadce2f66e542ea7e0800a681d2
+- kind: fix
+- message: fix: Fix sprint date validation when overlapping behind feature flag
+- checksum: b2d1ca6ca034edbd9442f654e191cd897b71ef8a2995257e0f20073653347078
