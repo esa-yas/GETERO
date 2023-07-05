@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9182
-- when: 2023-07-05T20:40:25Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 9183
+- when: 2023-07-05T20:49:01Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Add HR leave policy configuration guide
-- checksum: 6441ff04a9b3bb40f4bb658198f22e45367025e6b1f8052517da9e8e1198d98a
+- kind: feat
+- message: feat: Add lead capture and qualification workflow in API gateway
+- checksum: 644917adc8f854d89b9b865d2fdcda7443df9ff7d4a90e737c6bc3492cdb7716
