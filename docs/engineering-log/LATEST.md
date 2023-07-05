@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9181
-- when: 2023-07-05T20:16:24Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 9182
+- when: 2023-07-05T20:40:25Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Optimize customer search query performance
-- checksum: 7bbd5faa410441e8a048888f16be58c3dc73c4d0d4dcded81d4e18c55c2cae42
+- kind: docs
+- message: docs: Add HR leave policy configuration guide
+- checksum: 6441ff04a9b3bb40f4bb658198f22e45367025e6b1f8052517da9e8e1198d98a
