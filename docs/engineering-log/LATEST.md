@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9177
-- when: 2023-07-05T19:00:18Z
+- commit_index: 9178
+- when: 2023-07-05T19:04:03Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 1
 - kind: perf
-- message: Improve database indexing strategy for CRM (#1177)
-- checksum: f3c9dd9d26d93fba381981f1330a12be47a6793237dcab503f3fbb42de1cccf3
+- message: Cache dashboard KPI partial aggregates in API gateway
+- checksum: bc5c02623e081fd2a044f6043a6c78a97c410314bda42e8c59c7a96b6f5a69ff
