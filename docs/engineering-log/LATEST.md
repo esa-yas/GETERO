@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9154
-- when: 2023-07-04T22:51:12Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 9155
+- when: 2023-07-05T03:54:52Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Add HR leave policy configuration guide behind feature flag
-- checksum: 49fda80b1fe82f91c7f4c81e4eadf8f6dd39818bb0b062269bc682cbf5100f6f
+- kind: feat
+- message: feat: Add notification center scaffolding after incident review
+- checksum: ea2ba807b3a418e3bf1def8f4d9fb7ecd25b833bd50a064a90d4a466b6df634b
