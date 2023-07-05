@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9174 / 37897
+Progress: 9175 / 37897
 
-- `2023-07-04T10:46:53Z` — **Jonah Blake**: Add project kanban move regression tests behind feature flag
 - `2023-07-04T11:38:59Z` — **Jonah Blake**: Add employment contract storage model
 - `2023-07-04T12:30:56Z` — **Kai Nakamura**: Fix pipeline stage reorder off-by-one (#1137)
 - `2023-07-04T13:37:58Z` — **Leo Petrov**: Add lesson progress tracking with better error codes
@@ -44,3 +43,4 @@ Progress: 9174 / 37897
 - `2023-07-05T16:12:29Z` — **Grace Osei**: Add project kanban move regression tests
 - `2023-07-05T16:46:18Z` — **Grace Osei**: Add signed URL pattern for file downloads after incident review
 - `2023-07-05T17:00:47Z` — **Riley Brooks**: Add skills taxonomy and employee skills after incident review
+- `2023-07-05T17:12:47Z` — **Sofia Park**: Add task comments and mentions in API gateway
