@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9168
-- when: 2023-07-05T13:16:25Z
+- commit_index: 9169
+- when: 2023-07-05T14:35:43Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add opportunity amount forecasting fields across packages
-- checksum: c77ba7de46c080b3f915cff21961f6cfa49fce9272308c65627e628696255dc6
+- kind: test
+- message: Expand CRM customer search unit tests
+- checksum: 433ddd6ad6184c13c409f14d16edad885c0c65a69c345100d88c4c438dec536f
