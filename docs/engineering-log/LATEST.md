@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9157
-- when: 2023-07-05T06:37:20Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 9158
+- when: 2023-07-05T08:03:37Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix sprint date validation when overlapping behind feature flag
-- checksum: b2d1ca6ca034edbd9442f654e191cd897b71ef8a2995257e0f20073653347078
+- kind: chore
+- message: chore: Bump Fastify and security-related plugins
+- checksum: 33fbe4d685e75139e080fd3768c123875b569ca0cc3e7d21cac989e1e766475b
