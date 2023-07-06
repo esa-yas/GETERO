@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9205
-- when: 2023-07-06T14:59:53Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 9206
+- when: 2023-07-06T16:05:13Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: chore
-- message: Upgrade Prisma and regenerate client
-- checksum: d199447fd54c331f8ac342322f5b3bcc1266474c9ad2ae5285dc6f990cc4d7ee
+- kind: feat
+- message: feat: Add notification center scaffolding after incident review
+- checksum: 1eb75a6ca1e5146843a153b040cba8fb8f23b47fac6f9af8f10d50087f5b122e
