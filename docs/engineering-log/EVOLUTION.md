@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9189 / 37897
+Progress: 9190 / 37897
 
-- `2023-07-04T19:20:51Z` — **Leo Petrov**: docs: Update API docs for project time entries
 - `2023-07-04T20:44:22Z` — **Grace Osei**: Extract project permission checks shared helper behind feature flag
 - `2023-07-04T20:51:36Z` — **Noah Okonkwo**: Add notification center scaffolding
 - `2023-07-04T22:44:39Z` — **Sofia Park**: test: Add leave approval workflow tests with better error codes
@@ -44,3 +43,4 @@ Progress: 9189 / 37897
 - `2023-07-06T01:56:56Z` — **Theo Martin**: Audit log permission grant/revoke events
 - `2023-07-06T04:24:58Z` — **Marcus Webb**: test: Add project kanban move regression tests for multi-tenant path
 - `2023-07-06T05:00:41Z` — **Amira Hassan**: fix: Fix CRM search pagination total count across packages
+- `2023-07-06T06:31:06Z` — **Kai Nakamura**: Extract project permission checks shared helper in API gateway
