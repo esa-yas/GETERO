@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9200
-- when: 2023-07-06T12:13:46Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 9201
+- when: 2023-07-06T12:55:24Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: docs
-- message: Add HR leave policy configuration guide in API gateway
-- checksum: b847d0330dec86aebc82e30fc7645256ee94717fac1c078b773408b5e9154380
+- kind: perf
+- message: Cache dashboard KPI partial aggregates
+- checksum: 6bb601e314312a1db9dd50cf56dbb4b2e17de237ec318b711dd5c594bacc62b3
