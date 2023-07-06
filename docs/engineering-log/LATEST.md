@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9194
-- when: 2023-07-06T08:57:19Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 9195
+- when: 2023-07-06T09:06:00Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: feat
-- message: Add learning path composition across packages
-- checksum: 7e2e97623112a95dd399804542e1974cb3fadf8075270ae90ed908f781a4b4cc
+- kind: refactor
+- message: refactor: Simplify LMS progress calculation pipeline
+- checksum: 5650836c8f6010fc1d6b4a4ba21d9c52f1a94675c005a2af0ce8fff6ae4344ba
