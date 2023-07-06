@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9187 / 37897
+Progress: 9188 / 37897
 
-- `2023-07-04T18:30:00Z` — **Theo Martin**: test: Add leave approval workflow tests after incident review
 - `2023-07-04T19:09:21Z` — **Marcus Webb**: fix: Fix leave balance double-decrement
 - `2023-07-04T19:20:51Z` — **Leo Petrov**: docs: Update API docs for project time entries
 - `2023-07-04T20:44:22Z` — **Grace Osei**: Extract project permission checks shared helper behind feature flag
@@ -44,3 +43,4 @@ Progress: 9187 / 37897
 - `2023-07-05T23:40:03Z` — **Kai Nakamura**: Add milestone tracking for projects with better error codes
 - `2023-07-05T23:58:30Z` — **Kai Nakamura**: fix: Fix exam attempt score rounding (#1186)
 - `2023-07-06T01:56:56Z` — **Theo Martin**: Audit log permission grant/revoke events
+- `2023-07-06T04:24:58Z` — **Marcus Webb**: test: Add project kanban move regression tests for multi-tenant path
