@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9186 / 37897
+Progress: 9187 / 37897
 
-- `2023-07-04T16:57:17Z` — **Riley Brooks**: security: Restrict role assignment to org admins
 - `2023-07-04T18:30:00Z` — **Theo Martin**: test: Add leave approval workflow tests after incident review
 - `2023-07-04T19:09:21Z` — **Marcus Webb**: fix: Fix leave balance double-decrement
 - `2023-07-04T19:20:51Z` — **Leo Petrov**: docs: Update API docs for project time entries
@@ -44,3 +43,4 @@ Progress: 9186 / 37897
 - `2023-07-05T23:31:03Z` — **Sofia Park**: fix: Fix course enrollment capacity race behind feature flag
 - `2023-07-05T23:40:03Z` — **Kai Nakamura**: Add milestone tracking for projects with better error codes
 - `2023-07-05T23:58:30Z` — **Kai Nakamura**: fix: Fix exam attempt score rounding (#1186)
+- `2023-07-06T01:56:56Z` — **Theo Martin**: Audit log permission grant/revoke events
