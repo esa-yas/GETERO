@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9206
-- when: 2023-07-06T16:05:13Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 9207
+- when: 2023-07-06T18:21:29Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add notification center scaffolding after incident review
-- checksum: 1eb75a6ca1e5146843a153b040cba8fb8f23b47fac6f9af8f10d50087f5b122e
+- message: feat: Add skills taxonomy and employee skills
+- checksum: 9974f1641889bbddd3d33748edf422a08a2f546684aba54bb392f92ce11bc77c
