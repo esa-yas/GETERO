@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9188 / 37897
+Progress: 9189 / 37897
 
-- `2023-07-04T19:09:21Z` — **Marcus Webb**: fix: Fix leave balance double-decrement
 - `2023-07-04T19:20:51Z` — **Leo Petrov**: docs: Update API docs for project time entries
 - `2023-07-04T20:44:22Z` — **Grace Osei**: Extract project permission checks shared helper behind feature flag
 - `2023-07-04T20:51:36Z` — **Noah Okonkwo**: Add notification center scaffolding
@@ -44,3 +43,4 @@ Progress: 9188 / 37897
 - `2023-07-05T23:58:30Z` — **Kai Nakamura**: fix: Fix exam attempt score rounding (#1186)
 - `2023-07-06T01:56:56Z` — **Theo Martin**: Audit log permission grant/revoke events
 - `2023-07-06T04:24:58Z` — **Marcus Webb**: test: Add project kanban move regression tests for multi-tenant path
+- `2023-07-06T05:00:41Z` — **Amira Hassan**: fix: Fix CRM search pagination total count across packages
