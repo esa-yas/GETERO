@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9195
-- when: 2023-07-06T09:06:00Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 9196
+- when: 2023-07-06T10:11:38Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Simplify LMS progress calculation pipeline
-- checksum: 5650836c8f6010fc1d6b4a4ba21d9c52f1a94675c005a2af0ce8fff6ae4344ba
+- kind: feat
+- message: feat: Add lesson progress tracking (#1196)
+- checksum: dc37b2e30a42356208011b79a4a17cb22ec15e0a2f3a7edff6e719e92b8fd514
