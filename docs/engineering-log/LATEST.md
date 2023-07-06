@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9210
-- when: 2023-07-06T22:15:17Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 9211
+- when: 2023-07-06T22:20:03Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: perf
-- message: Cache dashboard KPI partial aggregates
-- checksum: 66cb4c7fbb4def8e782ec71c8877fcd74f2f5877967ad1bb3b099a00da9d9d34
+- kind: feat
+- message: Add notification center scaffolding
+- checksum: 2d11fbea473afd1c038ddea54d80a1409669a85657859519115bad3c50e536d9
