@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9233
-- when: 2023-07-07T18:23:12Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 9234
+- when: 2023-07-07T18:32:12Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Bump Fastify and security-related plugins across packages
-- checksum: 8cc98659b04905666fe5ffa03ae59d1783f0be04237b7f2fc207bee4b129f6de
+- kind: docs
+- message: docs: Update API docs for project time entries (#1234)
+- checksum: 804563f2400584f3d9a085913583a834f5160420e8a45cc7234a22bed6523eee
