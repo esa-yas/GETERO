@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9228
-- when: 2023-07-07T15:36:31Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 9229
+- when: 2023-07-07T15:41:14Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: security
-- message: security: Audit log permission grant/revoke events with better error codes
-- checksum: ec0fc09d2ec3a84b9ba8ce6a7a000f8ed2636cbb8894906f7f8d7c55dd2ef39c
+- kind: test
+- message: Add leave approval workflow tests (#1229)
+- checksum: 5af0127a8f847f201e7460590c304fb818d5272f0e3449ea7830c1654e9600a0
