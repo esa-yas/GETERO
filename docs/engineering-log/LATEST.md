@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9225
-- when: 2023-07-07T13:50:21Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 9226
+- when: 2023-07-07T15:18:24Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add certificate issuance records with better error codes
-- checksum: 7c1b660572a78df8b1d8824ccbad0dadc2bff65ebb81a7e85b17f03606ef4928
+- kind: perf
+- message: Add covering indexes for task board queries
+- checksum: 6df92f8c88d2d47448170426c03d06f9448a60c1e43ee70879234d94197897ce
