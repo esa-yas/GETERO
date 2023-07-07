@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9221 / 37897
+Progress: 9222 / 37897
 
-- `2023-07-05T20:40:25Z` — **Priya Nair**: docs: Add HR leave policy configuration guide
 - `2023-07-05T20:49:01Z` — **Kai Nakamura**: feat: Add lead capture and qualification workflow in API gateway
 - `2023-07-05T23:31:03Z` — **Sofia Park**: fix: Fix course enrollment capacity race behind feature flag
 - `2023-07-05T23:40:03Z` — **Kai Nakamura**: Add milestone tracking for projects with better error codes
@@ -44,3 +43,4 @@ Progress: 9221 / 37897
 - `2023-07-07T10:05:10Z` — **Hannah Lind**: Document CRM pipeline stage contracts
 - `2023-07-07T11:56:29Z` — **Diego Alvarez**: Fix exam attempt score rounding
 - `2023-07-07T11:57:59Z` — **Hannah Lind**: Fix leave balance double-decrement
+- `2023-07-07T12:26:40Z` — **Riley Brooks**: perf: Optimize customer search query performance for multi-tenant path
