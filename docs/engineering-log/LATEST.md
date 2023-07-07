@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9236
-- when: 2023-07-07T20:34:32Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 9237
+- when: 2023-07-07T21:55:36Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add skills taxonomy and employee skills
-- checksum: 9f87017379bd0d69fb22bf82bbc2aee5edff9af03c781d0ff46db789a2b63405
+- kind: chore
+- message: chore: Upgrade Prisma and regenerate client
+- checksum: 429acda7fd64ec41491e258fb89032713dcebd43ca66313528a4e17e5e48966d
