@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9219
-- when: 2023-07-07T10:05:10Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 9220
+- when: 2023-07-07T11:56:29Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: docs
-- message: Document CRM pipeline stage contracts
-- checksum: 66b4640de66d3f5cc3f3b41166cba6373602411629ab61b998d72e642eb56da3
+- kind: fix
+- message: Fix exam attempt score rounding
+- checksum: f7b8761e7329b7d311a950c28290bbc6ef867d17f6df27a1c5a2503b544c8fb2
