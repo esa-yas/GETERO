@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9215
-- when: 2023-07-07T08:36:06Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 9216
+- when: 2023-07-07T08:44:44Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Update API docs for project time entries for multi-tenant path
-- checksum: c6dfe47b7afd4b5adf8152e534e95ba77cb2f927cdbae9bf2777761ab20b5c2d
+- kind: test
+- message: test: Add integration tests for lead conversion
+- checksum: 4b591091d3a3f5833543cb1b74d0776cdb35b825a7afbbb4529c3d81eaa7a453
