@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9227
-- when: 2023-07-07T15:29:05Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 9228
+- when: 2023-07-07T15:36:31Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Align ESLint rules across packages across packages
-- checksum: 7389061942efe5d86cefe2e342d8ce65847d5a0b806c53acee520d9604a08f7a
+- kind: security
+- message: security: Audit log permission grant/revoke events with better error codes
+- checksum: ec0fc09d2ec3a84b9ba8ce6a7a000f8ed2636cbb8894906f7f8d7c55dd2ef39c
