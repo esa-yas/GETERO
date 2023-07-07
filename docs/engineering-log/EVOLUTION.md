@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9223 / 37897
+Progress: 9224 / 37897
 
-- `2023-07-05T23:31:03Z` — **Sofia Park**: fix: Fix course enrollment capacity race behind feature flag
 - `2023-07-05T23:40:03Z` — **Kai Nakamura**: Add milestone tracking for projects with better error codes
 - `2023-07-05T23:58:30Z` — **Kai Nakamura**: fix: Fix exam attempt score rounding (#1186)
 - `2023-07-06T01:56:56Z` — **Theo Martin**: Audit log permission grant/revoke events
@@ -44,3 +43,4 @@ Progress: 9223 / 37897
 - `2023-07-07T11:57:59Z` — **Hannah Lind**: Fix leave balance double-decrement
 - `2023-07-07T12:26:40Z` — **Riley Brooks**: perf: Optimize customer search query performance for multi-tenant path
 - `2023-07-07T13:30:53Z` — **Sofia Park**: feat: Add project and task domain models after incident review
+- `2023-07-07T13:36:24Z` — **Leo Petrov**: refactor: Refactor CRM repositories for tenant scoping after incident review

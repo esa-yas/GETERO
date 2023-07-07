@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9223
-- when: 2023-07-07T13:30:53Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 9224
+- when: 2023-07-07T13:36:24Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add project and task domain models after incident review
-- checksum: 2063e751e8aba255dd098fec2dc173e4c5d2b0dd0752182e533d21fc592498f3
+- kind: refactor
+- message: refactor: Refactor CRM repositories for tenant scoping after incident review
+- checksum: decfe8517f20cb9b199c2e606c9f5bf72488168131fde06f35b32f32d6017c17
