@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9216 / 37897
+Progress: 9217 / 37897
 
-- `2023-07-05T19:00:18Z` — **Grace Osei**: Improve database indexing strategy for CRM (#1177)
 - `2023-07-05T19:04:03Z` — **Grace Osei**: Cache dashboard KPI partial aggregates in API gateway
 - `2023-07-05T19:31:58Z` — **Hannah Lind**: Add project and task domain models
 - `2023-07-05T19:56:38Z` — **Ava Chen**: Expand roadmap for education module epics
@@ -44,3 +43,4 @@ Progress: 9216 / 37897
 - `2023-07-07T07:17:10Z` — **Hannah Lind**: refactor: Split HR module into attendance and leave services
 - `2023-07-07T08:36:06Z` — **Hannah Lind**: docs: Update API docs for project time entries for multi-tenant path
 - `2023-07-07T08:44:44Z` — **Ava Chen**: test: Add integration tests for lead conversion
+- `2023-07-07T09:11:29Z` — **Theo Martin**: perf: Batch notification inserts for burst events
