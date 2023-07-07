@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9226 / 37897
+Progress: 9227 / 37897
 
-- `2023-07-06T01:56:56Z` — **Theo Martin**: Audit log permission grant/revoke events
 - `2023-07-06T04:24:58Z` — **Marcus Webb**: test: Add project kanban move regression tests for multi-tenant path
 - `2023-07-06T05:00:41Z` — **Amira Hassan**: fix: Fix CRM search pagination total count across packages
 - `2023-07-06T06:31:06Z` — **Kai Nakamura**: Extract project permission checks shared helper in API gateway
@@ -44,3 +43,4 @@ Progress: 9226 / 37897
 - `2023-07-07T13:36:24Z` — **Leo Petrov**: refactor: Refactor CRM repositories for tenant scoping after incident review
 - `2023-07-07T13:50:21Z` — **Diego Alvarez**: feat: Add certificate issuance records with better error codes
 - `2023-07-07T15:18:24Z` — **Marcus Webb**: Add covering indexes for task board queries
+- `2023-07-07T15:29:05Z` — **Marcus Webb**: chore: Align ESLint rules across packages across packages
