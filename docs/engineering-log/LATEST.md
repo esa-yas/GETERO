@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9235
-- when: 2023-07-07T19:56:21Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 9236
+- when: 2023-07-07T20:34:32Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
 - kind: feat
-- message: Add deal tracking activity timeline
-- checksum: fac6a8d9b4bba6f04f0b5615139d0b6788fa7d74aca6a607fd8a134dac54528c
+- message: feat: Add skills taxonomy and employee skills
+- checksum: 9f87017379bd0d69fb22bf82bbc2aee5edff9af03c781d0ff46db789a2b63405
