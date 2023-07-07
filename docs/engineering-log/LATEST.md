@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9211
-- when: 2023-07-06T22:20:03Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 9212
+- when: 2023-07-07T02:39:10Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
 - kind: feat
-- message: Add notification center scaffolding
-- checksum: 2d11fbea473afd1c038ddea54d80a1409669a85657859519115bad3c50e536d9
+- message: feat: Add project and task domain models in API gateway
+- checksum: f77c812e4efc68d797b62cd6c8196a97c881d9c012e4dc65e37d2f51b3aa09e3
