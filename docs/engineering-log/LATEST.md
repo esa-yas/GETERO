@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9237
-- when: 2023-07-07T21:55:36Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 9238
+- when: 2023-07-07T22:42:17Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Upgrade Prisma and regenerate client
-- checksum: 429acda7fd64ec41491e258fb89032713dcebd43ca66313528a4e17e5e48966d
+- kind: docs
+- message: Document LMS certificate generation rules with better error codes
+- checksum: 0305a2b1878301c16bd72778f26eac8b8b1dc3586a39d7bb41a7bdce8206cf10
