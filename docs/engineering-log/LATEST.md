@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9231
-- when: 2023-07-07T18:13:19Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 9232
+- when: 2023-07-07T18:13:50Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix attendance timezone boundary
-- checksum: 57748c6e9a21acab20a23a57f895bcb4600ba1599a3af2772d517339049428c5
+- kind: feat
+- message: feat: Add instructor dashboard aggregate queries
+- checksum: 385dad147566f754c2fd83560cf4e0beeb0bc16ed37ff29a3d2f6c068b1060e0

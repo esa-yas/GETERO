@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9231 / 37897
+Progress: 9232 / 37897
 
-- `2023-07-06T08:49:42Z` — **Ava Chen**: Add course enrollment integration coverage across packages
 - `2023-07-06T08:54:10Z` — **Sofia Park**: feat: Add file attachment metadata model for multi-tenant path
 - `2023-07-06T08:57:19Z` — **Jonah Blake**: Add learning path composition across packages
 - `2023-07-06T09:06:00Z` — **Theo Martin**: refactor: Simplify LMS progress calculation pipeline
@@ -44,3 +43,4 @@ Progress: 9231 / 37897
 - `2023-07-07T15:41:14Z` — **Jonah Blake**: Add leave approval workflow tests (#1229)
 - `2023-07-07T16:41:31Z` — **Elena Rossi**: test: Add project kanban move regression tests with better error codes
 - `2023-07-07T18:13:19Z` — **Priya Nair**: fix: Fix attendance timezone boundary
+- `2023-07-07T18:13:50Z` — **Elena Rossi**: feat: Add instructor dashboard aggregate queries
