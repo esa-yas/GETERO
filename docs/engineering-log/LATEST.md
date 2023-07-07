@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9229
-- when: 2023-07-07T15:41:14Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 9230
+- when: 2023-07-07T16:41:31Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
 - kind: test
-- message: Add leave approval workflow tests (#1229)
-- checksum: 5af0127a8f847f201e7460590c304fb818d5272f0e3449ea7830c1654e9600a0
+- message: test: Add project kanban move regression tests with better error codes
+- checksum: 107c42914cea7f2b80e88f411b62c968cdcf7f89602977216f4b832ed9eb14b5

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9229 / 37897
+Progress: 9230 / 37897
 
-- `2023-07-06T06:31:06Z` — **Kai Nakamura**: Extract project permission checks shared helper in API gateway
 - `2023-07-06T07:42:03Z` — **Ava Chen**: Add time entry logging API (#1191)
 - `2023-07-06T08:49:42Z` — **Ava Chen**: Add course enrollment integration coverage across packages
 - `2023-07-06T08:54:10Z` — **Sofia Park**: feat: Add file attachment metadata model for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 9229 / 37897
 - `2023-07-07T15:29:05Z` — **Marcus Webb**: chore: Align ESLint rules across packages across packages
 - `2023-07-07T15:36:31Z` — **Ava Chen**: security: Audit log permission grant/revoke events with better error codes
 - `2023-07-07T15:41:14Z` — **Jonah Blake**: Add leave approval workflow tests (#1229)
+- `2023-07-07T16:41:31Z` — **Elena Rossi**: test: Add project kanban move regression tests with better error codes
