@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9250
-- when: 2023-07-08T13:55:46Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 9251
+- when: 2023-07-08T15:02:04Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
 - kind: chore
-- message: chore: Bump Fastify and security-related plugins
-- checksum: a58b3a3903c01cf385b279d291845d5b72db5119dd6338be4f44707e531a6c0f
+- message: Bump Fastify and security-related plugins behind feature flag
+- checksum: e8818b6ae1f2ff69a6df2757c359dd3182d51503d1ead3cbfc5c484f98132369
