@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9251 / 37897
+Progress: 9252 / 37897
 
-- `2023-07-07T02:39:10Z` — **Jonah Blake**: feat: Add project and task domain models in API gateway
 - `2023-07-07T05:52:52Z` — **Diego Alvarez**: Optimize customer search query performance in API gateway
 - `2023-07-07T07:17:10Z` — **Hannah Lind**: refactor: Split HR module into attendance and leave services
 - `2023-07-07T08:36:06Z` — **Hannah Lind**: docs: Update API docs for project time entries for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 9251 / 37897
 - `2023-07-08T13:49:37Z` — **Leo Petrov**: Add HR leave policy configuration guide with better error codes
 - `2023-07-08T13:55:46Z` — **Jonah Blake**: chore: Bump Fastify and security-related plugins
 - `2023-07-08T15:02:04Z` — **Amira Hassan**: Bump Fastify and security-related plugins behind feature flag
+- `2023-07-08T15:08:55Z` — **Elena Rossi**: security: Enforce tenant isolation on CRM list endpoints

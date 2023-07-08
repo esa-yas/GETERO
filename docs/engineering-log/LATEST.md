@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9251
-- when: 2023-07-08T15:02:04Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 9252
+- when: 2023-07-08T15:08:55Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: chore
-- message: Bump Fastify and security-related plugins behind feature flag
-- checksum: e8818b6ae1f2ff69a6df2757c359dd3182d51503d1ead3cbfc5c484f98132369
+- kind: security
+- message: security: Enforce tenant isolation on CRM list endpoints
+- checksum: 7e1ed2afa0a97bf0a6e45894039dc51fab130444e90f70db89bd21878fda8c6c
