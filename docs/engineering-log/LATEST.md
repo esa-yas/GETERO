@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9244
-- when: 2023-07-08T10:43:04Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 9245
+- when: 2023-07-08T11:52:48Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add webhook endpoint registration
-- checksum: 44ad47f74f200cb14f8fd1291c76f740662096e9fd4a4204573430ca6b0d703a
+- message: Add API key management for integrations with better error codes
+- checksum: 4be01ddffbf976edb2dbfae55fa545e7f59aa1eeccb5268c685d64fc89fcc6f5
