@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9247
-- when: 2023-07-08T13:39:01Z
+- commit_index: 9248
+- when: 2023-07-08T13:39:03Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix pipeline stage reorder off-by-one behind feature flag
-- checksum: f2814ce0b92289733c293930602f22497c82c59f6bfe41e351d857df3a623972
+- kind: feat
+- message: feat: Add exam and question bank models
+- checksum: 09e3bbb34a4bffc334ba11aa93dddf2cfafcb969ef1842d67cb28556c3953d71
