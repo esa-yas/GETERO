@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9249
-- when: 2023-07-08T13:49:37Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 9250
+- when: 2023-07-08T13:55:46Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: docs
-- message: Add HR leave policy configuration guide with better error codes
-- checksum: 0188178dadba71549b8855b8237bc0ac272fb6eff18c64082a5769e55fbf7282
+- kind: chore
+- message: chore: Bump Fastify and security-related plugins
+- checksum: a58b3a3903c01cf385b279d291845d5b72db5119dd6338be4f44707e531a6c0f
