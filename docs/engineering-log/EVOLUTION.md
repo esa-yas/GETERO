@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9253 / 37897
+Progress: 9254 / 37897
 
-- `2023-07-07T07:17:10Z` — **Hannah Lind**: refactor: Split HR module into attendance and leave services
 - `2023-07-07T08:36:06Z` — **Hannah Lind**: docs: Update API docs for project time entries for multi-tenant path
 - `2023-07-07T08:44:44Z` — **Ava Chen**: test: Add integration tests for lead conversion
 - `2023-07-07T09:11:29Z` — **Theo Martin**: perf: Batch notification inserts for burst events
@@ -44,3 +43,4 @@ Progress: 9253 / 37897
 - `2023-07-08T15:02:04Z` — **Amira Hassan**: Bump Fastify and security-related plugins behind feature flag
 - `2023-07-08T15:08:55Z` — **Elena Rossi**: security: Enforce tenant isolation on CRM list endpoints
 - `2023-07-08T15:13:47Z` — **Sofia Park**: test: Add integration tests for lead conversion
+- `2023-07-08T15:24:35Z` — **Kai Nakamura**: Fix leave balance double-decrement
