@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9258 / 37897
+Progress: 9259 / 37897
 
-- `2023-07-07T10:05:10Z` — **Hannah Lind**: Document CRM pipeline stage contracts
 - `2023-07-07T11:56:29Z` — **Diego Alvarez**: Fix exam attempt score rounding
 - `2023-07-07T11:57:59Z` — **Hannah Lind**: Fix leave balance double-decrement
 - `2023-07-07T12:26:40Z` — **Riley Brooks**: perf: Optimize customer search query performance for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 9258 / 37897
 - `2023-07-08T16:35:04Z` — **Diego Alvarez**: feat: Add file attachment metadata model across packages
 - `2023-07-08T16:48:33Z` — **Diego Alvarez**: Normalize list DTO mappers across modules
 - `2023-07-08T17:19:31Z` — **Diego Alvarez**: chore: Align ESLint rules across packages behind feature flag
+- `2023-07-08T22:36:17Z` — **Leo Petrov**: Add HR leave policy configuration guide after incident review
