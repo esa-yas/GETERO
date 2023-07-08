@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9248
-- when: 2023-07-08T13:39:03Z
+- commit_index: 9249
+- when: 2023-07-08T13:49:37Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add exam and question bank models
-- checksum: 09e3bbb34a4bffc334ba11aa93dddf2cfafcb969ef1842d67cb28556c3953d71
+- kind: docs
+- message: Add HR leave policy configuration guide with better error codes
+- checksum: 0188178dadba71549b8855b8237bc0ac272fb6eff18c64082a5769e55fbf7282
