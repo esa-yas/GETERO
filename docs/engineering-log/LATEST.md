@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9256
-- when: 2023-07-08T16:35:04Z
+- commit_index: 9257
+- when: 2023-07-08T16:48:33Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add file attachment metadata model across packages
-- checksum: 11b8c097d62e16bc276d09336b98f333b3a8b33be6a6a71f72bc5a0bad39a4d8
+- kind: refactor
+- message: Normalize list DTO mappers across modules
+- checksum: 163f89be9ee576d9d8caf32c24ec8419aaa58e9ad166a96fda9b23b60973b542

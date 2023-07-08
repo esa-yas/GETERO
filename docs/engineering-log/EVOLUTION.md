@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9256 / 37897
+Progress: 9257 / 37897
 
-- `2023-07-07T09:11:29Z` — **Theo Martin**: perf: Batch notification inserts for burst events
 - `2023-07-07T10:00:21Z` — **Theo Martin**: chore: Update React Query defaults for stale times
 - `2023-07-07T10:05:10Z` — **Hannah Lind**: Document CRM pipeline stage contracts
 - `2023-07-07T11:56:29Z` — **Diego Alvarez**: Fix exam attempt score rounding
@@ -44,3 +43,4 @@ Progress: 9256 / 37897
 - `2023-07-08T15:24:35Z` — **Kai Nakamura**: Fix leave balance double-decrement
 - `2023-07-08T16:26:18Z` — **Diego Alvarez**: refactor: Reorganize Fastify plugin registration order
 - `2023-07-08T16:35:04Z` — **Diego Alvarez**: feat: Add file attachment metadata model across packages
+- `2023-07-08T16:48:33Z` — **Diego Alvarez**: Normalize list DTO mappers across modules
