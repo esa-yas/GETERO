@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9259 / 37897
+Progress: 9260 / 37897
 
-- `2023-07-07T11:56:29Z` — **Diego Alvarez**: Fix exam attempt score rounding
 - `2023-07-07T11:57:59Z` — **Hannah Lind**: Fix leave balance double-decrement
 - `2023-07-07T12:26:40Z` — **Riley Brooks**: perf: Optimize customer search query performance for multi-tenant path
 - `2023-07-07T13:30:53Z` — **Sofia Park**: feat: Add project and task domain models after incident review
@@ -44,3 +43,4 @@ Progress: 9259 / 37897
 - `2023-07-08T16:48:33Z` — **Diego Alvarez**: Normalize list DTO mappers across modules
 - `2023-07-08T17:19:31Z` — **Diego Alvarez**: chore: Align ESLint rules across packages behind feature flag
 - `2023-07-08T22:36:17Z` — **Leo Petrov**: Add HR leave policy configuration guide after incident review
+- `2023-07-09T07:24:57Z` — **Sofia Park**: refactor: Extract project permission checks shared helper in API gateway
