@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9264
-- when: 2023-07-09T17:38:03Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 9265
+- when: 2023-07-09T22:19:50Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
 - kind: refactor
-- message: Extract project permission checks shared helper
-- checksum: a2b60fc93971d140a9c2bb46d622d391dfe396676095019039bab6735f7ffe7f
+- message: Simplify LMS progress calculation pipeline behind feature flag
+- checksum: 42a29b1eaabeeedced26e8dd09153ca21c15c5c117e57d65a9ccbd36e0118565
