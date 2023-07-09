@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9263 / 37897
+Progress: 9264 / 37897
 
-- `2023-07-07T13:36:24Z` — **Leo Petrov**: refactor: Refactor CRM repositories for tenant scoping after incident review
 - `2023-07-07T13:50:21Z` — **Diego Alvarez**: feat: Add certificate issuance records with better error codes
 - `2023-07-07T15:18:24Z` — **Marcus Webb**: Add covering indexes for task board queries
 - `2023-07-07T15:29:05Z` — **Marcus Webb**: chore: Align ESLint rules across packages across packages
@@ -44,3 +43,4 @@ Progress: 9263 / 37897
 - `2023-07-09T07:43:14Z` — **Grace Osei**: Add project kanban move regression tests for multi-tenant path
 - `2023-07-09T11:17:00Z` — **Marcus Webb**: Add contract validation schema tests
 - `2023-07-09T14:03:56Z` — **Ava Chen**: feat: Add deal tracking activity timeline behind feature flag
+- `2023-07-09T17:38:03Z` — **Leo Petrov**: Extract project permission checks shared helper
