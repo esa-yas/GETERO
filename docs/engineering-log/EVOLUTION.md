@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9292 / 37897
+Progress: 9293 / 37897
 
-- `2023-07-08T15:13:47Z` — **Sofia Park**: test: Add integration tests for lead conversion
 - `2023-07-08T15:24:35Z` — **Kai Nakamura**: Fix leave balance double-decrement
 - `2023-07-08T16:26:18Z` — **Diego Alvarez**: refactor: Reorganize Fastify plugin registration order
 - `2023-07-08T16:35:04Z` — **Diego Alvarez**: feat: Add file attachment metadata model across packages
@@ -44,3 +43,4 @@ Progress: 9292 / 37897
 - `2023-07-10T15:28:26Z` — **Hannah Lind**: test: Add project kanban move regression tests behind feature flag
 - `2023-07-10T15:32:49Z` — **Jonah Blake**: perf: Improve database indexing strategy for CRM for multi-tenant path
 - `2023-07-10T16:30:39Z` — **Leo Petrov**: Document LMS certificate generation rules in API gateway
+- `2023-07-10T16:45:28Z` — **Leo Petrov**: fix: Fix leave balance double-decrement
