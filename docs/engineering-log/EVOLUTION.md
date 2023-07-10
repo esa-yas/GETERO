@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9268 / 37897
+Progress: 9269 / 37897
 
-- `2023-07-07T15:41:14Z` — **Jonah Blake**: Add leave approval workflow tests (#1229)
 - `2023-07-07T16:41:31Z` — **Elena Rossi**: test: Add project kanban move regression tests with better error codes
 - `2023-07-07T18:13:19Z` — **Priya Nair**: fix: Fix attendance timezone boundary
 - `2023-07-07T18:13:50Z` — **Elena Rossi**: feat: Add instructor dashboard aggregate queries
@@ -44,3 +43,4 @@ Progress: 9268 / 37897
 - `2023-07-10T02:22:32Z` — **Priya Nair**: feat: Add lead capture and qualification workflow behind feature flag
 - `2023-07-10T05:59:37Z` — **Riley Brooks**: Upgrade Prisma and regenerate client with better error codes
 - `2023-07-10T08:24:50Z` — **Diego Alvarez**: test: Add project kanban move regression tests after incident review
+- `2023-07-10T08:37:09Z` — **Jonah Blake**: feat: Add exam and question bank models
