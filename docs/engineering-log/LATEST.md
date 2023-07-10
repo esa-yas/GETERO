@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9277
-- when: 2023-07-10T10:38:57Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 9278
+- when: 2023-07-10T11:27:34Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Bump Fastify and security-related plugins
-- checksum: 4ba5f46c82f3b389b2ef005c4f5a0a9d6d7ea2de73711a653ed1d655f40ef8c6
+- kind: feat
+- message: Add employee profile linked to users with better error codes
+- checksum: 39e753015e55d7184abe4e2fb117d53892f077193a722de1800d89e64c34f2fb
