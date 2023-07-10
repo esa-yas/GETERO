@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9269
-- when: 2023-07-10T08:37:09Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 9270
+- when: 2023-07-10T08:43:51Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add exam and question bank models
-- checksum: 27d3efa2d172078c61069d5df5f29ec593d78b6939258cff91501000d64b3a80
+- kind: fix
+- message: Fix attendance timezone boundary across packages
+- checksum: 7042d83c284a6c115429eac997c9f20de764eb2f771f7d95cb1faf533114a4b0
