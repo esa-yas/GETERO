@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9275
-- when: 2023-07-10T09:25:39Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 9276
+- when: 2023-07-10T10:24:07Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix CRM search pagination total count
-- checksum: a9510175d6355c3974cd1da6c27432cdee5cd94928d0083388af42485d2bd6ee
+- kind: test
+- message: test: Add integration tests for lead conversion behind feature flag
+- checksum: fedb8ae3dd701de6218a47fa7185b077ebc8bdf06583c89cd47c20212d211b37
