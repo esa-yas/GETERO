@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9290 / 37897
+Progress: 9291 / 37897
 
-- `2023-07-08T15:02:04Z` — **Amira Hassan**: Bump Fastify and security-related plugins behind feature flag
 - `2023-07-08T15:08:55Z` — **Elena Rossi**: security: Enforce tenant isolation on CRM list endpoints
 - `2023-07-08T15:13:47Z` — **Sofia Park**: test: Add integration tests for lead conversion
 - `2023-07-08T15:24:35Z` — **Kai Nakamura**: Fix leave balance double-decrement
@@ -44,3 +43,4 @@ Progress: 9290 / 37897
 - `2023-07-10T14:50:45Z` — **Jonah Blake**: Add webhook endpoint registration (#1288)
 - `2023-07-10T14:56:54Z` — **Jonah Blake**: Add task comments and mentions
 - `2023-07-10T15:28:26Z` — **Hannah Lind**: test: Add project kanban move regression tests behind feature flag
+- `2023-07-10T15:32:49Z` — **Jonah Blake**: perf: Improve database indexing strategy for CRM for multi-tenant path

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9290
-- when: 2023-07-10T15:28:26Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 9291
+- when: 2023-07-10T15:32:49Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add project kanban move regression tests behind feature flag
-- checksum: ea652b90b78d6b5dc1e2f1d583a97cbc49d91e079c0afa08be3c59f3c3d70e9c
+- kind: perf
+- message: perf: Improve database indexing strategy for CRM for multi-tenant path
+- checksum: 4b53943565669df9385094f676b5380479007d3521172d4adb9f5122ccefe9d5
