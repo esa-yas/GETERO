@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9274
-- when: 2023-07-10T09:17:21Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 9275
+- when: 2023-07-10T09:25:39Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Add HR leave policy configuration guide
-- checksum: 3379a51c0eb2235529f63143faa0953baf40ff6d62763dafb9be97a53044f834
+- kind: fix
+- message: Fix CRM search pagination total count
+- checksum: a9510175d6355c3974cd1da6c27432cdee5cd94928d0083388af42485d2bd6ee
