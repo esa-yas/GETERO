@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9293
-- when: 2023-07-10T16:45:28Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 9294
+- when: 2023-07-10T18:37:36Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix leave balance double-decrement
-- checksum: 3df7de9e81bbda08fd8f08559fa23afc473d27200efd209b7d6bca0bebae0537
+- kind: feat
+- message: Add task comments and mentions
+- checksum: d3e105e481e6430088cd44fdb912495e14869ca8ef196cb5b1581c1f4036d483
