@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9278
-- when: 2023-07-10T11:27:34Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 9279
+- when: 2023-07-10T12:15:19Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: feat
-- message: Add employee profile linked to users with better error codes
-- checksum: 39e753015e55d7184abe4e2fb117d53892f077193a722de1800d89e64c34f2fb
+- kind: docs
+- message: docs: Add HR leave policy configuration guide
+- checksum: b4febc9155d2650598df2cc3718dd5bead9f903798d0d57a67e40c20fa63fe58

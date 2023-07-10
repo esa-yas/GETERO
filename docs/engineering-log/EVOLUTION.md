@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9278 / 37897
+Progress: 9279 / 37897
 
-- `2023-07-08T01:44:15Z` — **Priya Nair**: fix: Fix race condition in notification queue
 - `2023-07-08T02:14:51Z` — **Priya Nair**: Add customer communication history notes across packages
 - `2023-07-08T04:41:04Z` — **Jonah Blake**: refactor: Extract project permission checks shared helper behind feature flag
 - `2023-07-08T10:24:40Z` — **Jonah Blake**: refactor: Simplify LMS progress calculation pipeline
@@ -44,3 +43,4 @@ Progress: 9278 / 37897
 - `2023-07-10T10:24:07Z` — **Amira Hassan**: test: Add integration tests for lead conversion behind feature flag
 - `2023-07-10T10:38:57Z` — **Diego Alvarez**: chore: Bump Fastify and security-related plugins
 - `2023-07-10T11:27:34Z` — **Noah Okonkwo**: Add employee profile linked to users with better error codes
+- `2023-07-10T12:15:19Z` — **Grace Osei**: docs: Add HR leave policy configuration guide
