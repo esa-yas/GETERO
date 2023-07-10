@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9271
-- when: 2023-07-10T08:51:00Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 9272
+- when: 2023-07-10T08:59:53Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
 - kind: feat
-- message: Add milestone tracking for projects across packages
-- checksum: 93794eb33e8a20de78031fd18a5d85fe30e525cc1dc8adfc073e1ace62e6b468
+- message: feat: Add sprint planning entities for multi-tenant path
+- checksum: 31b6062831651778108d6ed70b97351f90ee801590f2262f8e5cd5b4b50cd615
