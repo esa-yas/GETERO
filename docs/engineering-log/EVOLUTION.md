@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9286 / 37897
+Progress: 9287 / 37897
 
-- `2023-07-08T13:39:01Z` — **Leo Petrov**: fix: Fix pipeline stage reorder off-by-one behind feature flag
 - `2023-07-08T13:39:03Z` — **Leo Petrov**: feat: Add exam and question bank models
 - `2023-07-08T13:49:37Z` — **Leo Petrov**: Add HR leave policy configuration guide with better error codes
 - `2023-07-08T13:55:46Z` — **Jonah Blake**: chore: Bump Fastify and security-related plugins
@@ -44,3 +43,4 @@ Progress: 9286 / 37897
 - `2023-07-10T13:32:30Z` — **Elena Rossi**: Add sprint planning entities with better error codes
 - `2023-07-10T13:45:21Z` — **Hannah Lind**: docs: Update API docs for project time entries across packages
 - `2023-07-10T14:02:30Z` — **Riley Brooks**: feat: Add learning path composition with better error codes
+- `2023-07-10T14:46:00Z` — **Hannah Lind**: feat: Add sprint planning entities
