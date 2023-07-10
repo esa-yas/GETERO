@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9288
-- when: 2023-07-10T14:50:45Z
+- commit_index: 9289
+- when: 2023-07-10T14:56:54Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
 - kind: feat
-- message: Add webhook endpoint registration (#1288)
-- checksum: 1c6081279266702aefaed62a303aa0b91997f7b333b672b79a9f51b898936c50
+- message: Add task comments and mentions
+- checksum: 8c75131dea6d71d77379cf351a5d4366bd744b1f7700a20693322e0ea7cc9b0d
