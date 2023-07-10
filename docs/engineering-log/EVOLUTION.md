@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9298 / 37897
+Progress: 9299 / 37897
 
-- `2023-07-08T22:36:17Z` — **Leo Petrov**: Add HR leave policy configuration guide after incident review
 - `2023-07-09T07:24:57Z` — **Sofia Park**: refactor: Extract project permission checks shared helper in API gateway
 - `2023-07-09T07:43:14Z` — **Grace Osei**: Add project kanban move regression tests for multi-tenant path
 - `2023-07-09T11:17:00Z` — **Marcus Webb**: Add contract validation schema tests
@@ -44,3 +43,4 @@ Progress: 9298 / 37897
 - `2023-07-10T20:15:41Z` — **Kai Nakamura**: Fix leave balance double-decrement
 - `2023-07-10T20:16:15Z` — **Theo Martin**: feat: Add employee goals and check-ins
 - `2023-07-10T20:23:37Z` — **Theo Martin**: feat: Add notification center scaffolding
+- `2023-07-10T20:24:28Z` — **Jonah Blake**: test: Add course enrollment integration coverage across packages
