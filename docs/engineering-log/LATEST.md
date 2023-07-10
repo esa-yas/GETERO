@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9291
-- when: 2023-07-10T15:32:49Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 9292
+- when: 2023-07-10T16:30:39Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Improve database indexing strategy for CRM for multi-tenant path
-- checksum: 4b53943565669df9385094f676b5380479007d3521172d4adb9f5122ccefe9d5
+- kind: docs
+- message: Document LMS certificate generation rules in API gateway
+- checksum: a38be5aaecd3e711cbc182a963138496287072c3c59d632cedd94e753ae0381f
