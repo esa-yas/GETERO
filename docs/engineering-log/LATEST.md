@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9289
-- when: 2023-07-10T14:56:54Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 9290
+- when: 2023-07-10T15:28:26Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: feat
-- message: Add task comments and mentions
-- checksum: 8c75131dea6d71d77379cf351a5d4366bd744b1f7700a20693322e0ea7cc9b0d
+- kind: test
+- message: test: Add project kanban move regression tests behind feature flag
+- checksum: ea652b90b78d6b5dc1e2f1d583a97cbc49d91e079c0afa08be3c59f3c3d70e9c
