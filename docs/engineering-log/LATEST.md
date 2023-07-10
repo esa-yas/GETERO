@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9266
-- when: 2023-07-10T02:22:32Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 9267
+- when: 2023-07-10T05:59:37Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add lead capture and qualification workflow behind feature flag
-- checksum: 21b9e386ca8108201075e00705b5e5993286941a34d04ea6c4f952692ee49c12
+- kind: chore
+- message: Upgrade Prisma and regenerate client with better error codes
+- checksum: 28270422b45aee1dd3825abdc0a5648cd28d72be27b1ce2949e915add2210fda
