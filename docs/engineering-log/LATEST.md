@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9276
-- when: 2023-07-10T10:24:07Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 9277
+- when: 2023-07-10T10:38:57Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add integration tests for lead conversion behind feature flag
-- checksum: fedb8ae3dd701de6218a47fa7185b077ebc8bdf06583c89cd47c20212d211b37
+- kind: chore
+- message: chore: Bump Fastify and security-related plugins
+- checksum: 4ba5f46c82f3b389b2ef005c4f5a0a9d6d7ea2de73711a653ed1d655f40ef8c6
