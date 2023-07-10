@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9272
-- when: 2023-07-10T08:59:53Z
+- commit_index: 9273
+- when: 2023-07-10T09:09:39Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add sprint planning entities for multi-tenant path
-- checksum: 31b6062831651778108d6ed70b97351f90ee801590f2262f8e5cd5b4b50cd615
+- kind: refactor
+- message: refactor: Refactor CRM repositories for tenant scoping
+- checksum: 79d026dcf09044b18c09ae0a2f43a0c0a39046e3116f7a0ca30174d40068eb20

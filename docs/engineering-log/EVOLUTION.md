@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9272 / 37897
+Progress: 9273 / 37897
 
-- `2023-07-07T18:23:12Z` — **Jonah Blake**: chore: Bump Fastify and security-related plugins across packages
 - `2023-07-07T18:32:12Z` — **Diego Alvarez**: docs: Update API docs for project time entries (#1234)
 - `2023-07-07T19:56:21Z` — **Hannah Lind**: Add deal tracking activity timeline
 - `2023-07-07T20:34:32Z` — **Riley Brooks**: feat: Add skills taxonomy and employee skills
@@ -44,3 +43,4 @@ Progress: 9272 / 37897
 - `2023-07-10T08:43:51Z` — **Leo Petrov**: Fix attendance timezone boundary across packages
 - `2023-07-10T08:51:00Z` — **Grace Osei**: Add milestone tracking for projects across packages
 - `2023-07-10T08:59:53Z` — **Marcus Webb**: feat: Add sprint planning entities for multi-tenant path
+- `2023-07-10T09:09:39Z` — **Marcus Webb**: refactor: Refactor CRM repositories for tenant scoping
