@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9265 / 37897
+Progress: 9266 / 37897
 
-- `2023-07-07T15:18:24Z` — **Marcus Webb**: Add covering indexes for task board queries
 - `2023-07-07T15:29:05Z` — **Marcus Webb**: chore: Align ESLint rules across packages across packages
 - `2023-07-07T15:36:31Z` — **Ava Chen**: security: Audit log permission grant/revoke events with better error codes
 - `2023-07-07T15:41:14Z` — **Jonah Blake**: Add leave approval workflow tests (#1229)
@@ -44,3 +43,4 @@ Progress: 9265 / 37897
 - `2023-07-09T14:03:56Z` — **Ava Chen**: feat: Add deal tracking activity timeline behind feature flag
 - `2023-07-09T17:38:03Z` — **Leo Petrov**: Extract project permission checks shared helper
 - `2023-07-09T22:19:50Z` — **Diego Alvarez**: Simplify LMS progress calculation pipeline behind feature flag
+- `2023-07-10T02:22:32Z` — **Priya Nair**: feat: Add lead capture and qualification workflow behind feature flag
