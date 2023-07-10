@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9295 / 37897
+Progress: 9296 / 37897
 
-- `2023-07-08T16:35:04Z` — **Diego Alvarez**: feat: Add file attachment metadata model across packages
 - `2023-07-08T16:48:33Z` — **Diego Alvarez**: Normalize list DTO mappers across modules
 - `2023-07-08T17:19:31Z` — **Diego Alvarez**: chore: Align ESLint rules across packages behind feature flag
 - `2023-07-08T22:36:17Z` — **Leo Petrov**: Add HR leave policy configuration guide after incident review
@@ -44,3 +43,4 @@ Progress: 9295 / 37897
 - `2023-07-10T16:45:28Z` — **Leo Petrov**: fix: Fix leave balance double-decrement
 - `2023-07-10T18:37:36Z` — **Diego Alvarez**: Add task comments and mentions
 - `2023-07-10T19:18:57Z` — **Riley Brooks**: Add deal tracking activity timeline (#1295)
+- `2023-07-10T20:15:41Z` — **Kai Nakamura**: Fix leave balance double-decrement
