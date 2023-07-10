@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9296
-- when: 2023-07-10T20:15:41Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 9297
+- when: 2023-07-10T20:16:15Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix leave balance double-decrement
-- checksum: dfc9110abee8ff794c111365901ba7a40d198c4baef00057e2fb8a77cb90616c
+- kind: feat
+- message: feat: Add employee goals and check-ins
+- checksum: 973e9fadfc542431411aa59ad40386b294df79c0ed6da4feadd2c8da952ac019
