@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9283
-- when: 2023-07-10T13:18:01Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 9284
+- when: 2023-07-10T13:32:30Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Upgrade Prisma and regenerate client
-- checksum: 7d06852fa4a06325f6ffd1505c1a08769ee0e3714bbb946ef151f28f73d1953f
+- kind: feat
+- message: Add sprint planning entities with better error codes
+- checksum: 1de864b08a483c7209959defba547bba74253a0e42097f4e586f21a334904071
