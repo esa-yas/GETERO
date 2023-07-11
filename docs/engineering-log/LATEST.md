@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9313
-- when: 2023-07-11T09:35:51Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 9314
+- when: 2023-07-11T09:36:32Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Refresh seed data for demo organization (#1313)
-- checksum: 60b23dc01983a18554ba4f718086a9d93f12d5dd8c9cc122ae36ca913ca9bf2c
+- kind: fix
+- message: Fix exam attempt score rounding
+- checksum: c6602d8478f76b4c49bc7b8b921eca7c6fbdec135bcd3516b287fb2d50276ac0
