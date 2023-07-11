@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9312
-- when: 2023-07-11T09:25:41Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 9313
+- when: 2023-07-11T09:35:51Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add assignment submission flow
-- checksum: 59ceded678f76965c9dc32905abf4d7e1db371920faf24b6f2ff16a0e43197d3
+- kind: chore
+- message: chore: Refresh seed data for demo organization (#1313)
+- checksum: 60b23dc01983a18554ba4f718086a9d93f12d5dd8c9cc122ae36ca913ca9bf2c

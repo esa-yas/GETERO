@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9312 / 37897
+Progress: 9313 / 37897
 
-- `2023-07-10T09:09:39Z` — **Marcus Webb**: refactor: Refactor CRM repositories for tenant scoping
 - `2023-07-10T09:17:21Z` — **Marcus Webb**: docs: Add HR leave policy configuration guide
 - `2023-07-10T09:25:39Z` — **Noah Okonkwo**: Fix CRM search pagination total count
 - `2023-07-10T10:24:07Z` — **Amira Hassan**: test: Add integration tests for lead conversion behind feature flag
@@ -44,3 +43,4 @@ Progress: 9312 / 37897
 - `2023-07-11T08:47:39Z` — **Amira Hassan**: Fix CRM search pagination total count across packages
 - `2023-07-11T08:51:12Z` — **Priya Nair**: docs: Add HR leave policy configuration guide for multi-tenant path
 - `2023-07-11T09:25:41Z` — **Elena Rossi**: feat: Add assignment submission flow
+- `2023-07-11T09:35:51Z` — **Kai Nakamura**: chore: Refresh seed data for demo organization (#1313)
