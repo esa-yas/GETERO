@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9320
-- when: 2023-07-11T11:16:41Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 9321
+- when: 2023-07-11T11:35:29Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
 - kind: feat
-- message: Add lead capture and qualification workflow across packages
-- checksum: bc143ca65476d3ded8bb3e7f1a348fc2f78d8e8a269924c0bbad6dfba87e4c3b
+- message: Add employee goals and check-ins
+- checksum: 42dfdd96ccdca4df42877cde1c25e8c85b4232f2d3421b03eacd9a0a34a2aa68
