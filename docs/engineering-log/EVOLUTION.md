@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9307 / 37897
+Progress: 9308 / 37897
 
-- `2023-07-10T08:24:50Z` — **Diego Alvarez**: test: Add project kanban move regression tests after incident review
 - `2023-07-10T08:37:09Z` — **Jonah Blake**: feat: Add exam and question bank models
 - `2023-07-10T08:43:51Z` — **Leo Petrov**: Fix attendance timezone boundary across packages
 - `2023-07-10T08:51:00Z` — **Grace Osei**: Add milestone tracking for projects across packages
@@ -44,3 +43,4 @@ Progress: 9307 / 37897
 - `2023-07-11T04:46:39Z` — **Elena Rossi**: Fix leave balance double-decrement after incident review
 - `2023-07-11T06:12:22Z` — **Elena Rossi**: chore: Bump Fastify and security-related plugins for multi-tenant path
 - `2023-07-11T07:24:46Z` — **Ava Chen**: Simplify LMS progress calculation pipeline (#1307)
+- `2023-07-11T08:12:16Z` — **Amira Hassan**: Add Kanban column configuration per project

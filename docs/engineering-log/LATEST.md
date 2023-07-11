@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9307
-- when: 2023-07-11T07:24:46Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 9308
+- when: 2023-07-11T08:12:16Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: refactor
-- message: Simplify LMS progress calculation pipeline (#1307)
-- checksum: daffa407fad177f44eae063b1689ed176718e48987442bf7751d444413e1780e
+- kind: feat
+- message: Add Kanban column configuration per project
+- checksum: 40beaaf05527b20e38f28ee15b0745a6830fd6b20977b59e4246ffb767557dcc
