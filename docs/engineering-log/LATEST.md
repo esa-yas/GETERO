@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9305
-- when: 2023-07-11T04:46:39Z
+- commit_index: 9306
+- when: 2023-07-11T06:12:22Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix leave balance double-decrement after incident review
-- checksum: d2c210da2e0d72a490a0b942d646b300b06404dd26491b2738c6bc124caa9489
+- kind: chore
+- message: chore: Bump Fastify and security-related plugins for multi-tenant path
+- checksum: 56c350d599d723fcfe1c8b0a7df489825e91139c077a31187f213c89ef4d8153
