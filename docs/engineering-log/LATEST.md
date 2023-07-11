@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9330
-- when: 2023-07-11T15:15:03Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 9331
+- when: 2023-07-11T17:27:05Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Add covering indexes for task board queries across packages
-- checksum: 3883c94d261354f250a7f7febf2d2db7f492b19e41d4558b79659ff4e848267d
+- kind: fix
+- message: Fix course enrollment capacity race with better error codes
+- checksum: 6b84bd9d23d32c47c0712a7423013b323c2d57c199eed54611962f2d69feee4e
