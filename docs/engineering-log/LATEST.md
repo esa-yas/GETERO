@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9310
-- when: 2023-07-11T08:47:39Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 9311
+- when: 2023-07-11T08:51:12Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix CRM search pagination total count across packages
-- checksum: 3c44e47f673bde0837cf37c26c8e9caaef7b7f59d65bf9086fd13982a3897d39
+- kind: docs
+- message: docs: Add HR leave policy configuration guide for multi-tenant path
+- checksum: 3e16752dde5f481cedf6ca0b1de40a05ed3763aacee55df3b82fe0b47f7de747
