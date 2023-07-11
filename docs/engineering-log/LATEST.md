@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9314
-- when: 2023-07-11T09:36:32Z
+- commit_index: 9315
+- when: 2023-07-11T10:16:54Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix exam attempt score rounding
-- checksum: c6602d8478f76b4c49bc7b8b921eca7c6fbdec135bcd3516b287fb2d50276ac0
+- kind: docs
+- message: docs: Document CRM pipeline stage contracts behind feature flag
+- checksum: 9e06c132981fa9c8175c83ad729dd20ae30a64f37de176e1bea1a895b688bdef
