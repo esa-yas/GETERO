@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9311
-- when: 2023-07-11T08:51:12Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 9312
+- when: 2023-07-11T09:25:41Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Add HR leave policy configuration guide for multi-tenant path
-- checksum: 3e16752dde5f481cedf6ca0b1de40a05ed3763aacee55df3b82fe0b47f7de747
+- kind: feat
+- message: feat: Add assignment submission flow
+- checksum: 59ceded678f76965c9dc32905abf4d7e1db371920faf24b6f2ff16a0e43197d3
