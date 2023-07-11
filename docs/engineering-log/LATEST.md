@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9308
-- when: 2023-07-11T08:12:16Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 9309
+- when: 2023-07-11T08:32:34Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
 - kind: feat
-- message: Add Kanban column configuration per project
-- checksum: 40beaaf05527b20e38f28ee15b0745a6830fd6b20977b59e4246ffb767557dcc
+- message: feat: Add file attachment metadata model
+- checksum: c3dd850afeabc4b1b6f228cb835b9d61e0977559b87d31f703f6bb90a210e45f
