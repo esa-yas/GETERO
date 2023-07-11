@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9334
-- when: 2023-07-11T18:03:24Z
+- commit_index: 9335
+- when: 2023-07-11T18:07:34Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add course enrollment integration coverage for multi-tenant path
-- checksum: 802a8b3cdfdb76f3fcba61d2fe7e9275372beae50f8b5f50e90d13ac23f4b098
+- kind: feat
+- message: Add leave request approval workflow (#1335)
+- checksum: ddd72ca20d549f9f062c347513ba8e2b7d8b1f3339bea976fd1ed435723ef0a0

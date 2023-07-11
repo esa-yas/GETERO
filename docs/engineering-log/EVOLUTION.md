@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9334 / 37897
+Progress: 9335 / 37897
 
-- `2023-07-10T19:18:57Z` — **Riley Brooks**: Add deal tracking activity timeline (#1295)
 - `2023-07-10T20:15:41Z` — **Kai Nakamura**: Fix leave balance double-decrement
 - `2023-07-10T20:16:15Z` — **Theo Martin**: feat: Add employee goals and check-ins
 - `2023-07-10T20:23:37Z` — **Theo Martin**: feat: Add notification center scaffolding
@@ -44,3 +43,4 @@ Progress: 9334 / 37897
 - `2023-07-11T18:01:11Z` — **Sofia Park**: fix: Fix sprint date validation when overlapping in API gateway
 - `2023-07-11T18:03:12Z` — **Elena Rossi**: chore: Update React Query defaults for stale times (#1333)
 - `2023-07-11T18:03:24Z` — **Priya Nair**: test: Add course enrollment integration coverage for multi-tenant path
+- `2023-07-11T18:07:34Z` — **Priya Nair**: Add leave request approval workflow (#1335)
