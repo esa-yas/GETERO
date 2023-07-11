@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9339
-- when: 2023-07-11T19:49:06Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 9340
+- when: 2023-07-11T20:33:26Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Simplify LMS progress calculation pipeline
-- checksum: b1597c8f26f51bbbfd74c36fa850e7d7109660420927ba2fba37657babbf8a19
+- kind: chore
+- message: chore: Bump Fastify and security-related plugins
+- checksum: 772fa9ece16f3f8a7ddc809003cbe3c7ccb1ca1eb60354fbc948553945da1b61
