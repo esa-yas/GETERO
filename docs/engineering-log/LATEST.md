@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9333
-- when: 2023-07-11T18:03:12Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 9334
+- when: 2023-07-11T18:03:24Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Update React Query defaults for stale times (#1333)
-- checksum: 0fb733db304e3fb6549cfd5736d8bc255b40c9ab739622771cc12f60c6c7714a
+- kind: test
+- message: test: Add course enrollment integration coverage for multi-tenant path
+- checksum: 802a8b3cdfdb76f3fcba61d2fe7e9275372beae50f8b5f50e90d13ac23f4b098
