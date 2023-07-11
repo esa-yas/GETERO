@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9318
-- when: 2023-07-11T11:03:08Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 9319
+- when: 2023-07-11T11:06:59Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix CRM search pagination total count
-- checksum: 9a40e780383a32c34281d2caf2919833ebd641aa1213006c42c48f2e16cb48d3
+- kind: chore
+- message: Align ESLint rules across packages after incident review
+- checksum: b66d9f718d4b40b11199b1bbe6c3e50765395bb793413497783469c2ed4e59c8
