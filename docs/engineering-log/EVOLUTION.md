@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9336 / 37897
+Progress: 9337 / 37897
 
-- `2023-07-10T20:16:15Z` — **Theo Martin**: feat: Add employee goals and check-ins
 - `2023-07-10T20:23:37Z` — **Theo Martin**: feat: Add notification center scaffolding
 - `2023-07-10T20:24:28Z` — **Jonah Blake**: test: Add course enrollment integration coverage across packages
 - `2023-07-10T20:52:56Z` — **Riley Brooks**: docs: Add HR leave policy configuration guide
@@ -44,3 +43,4 @@ Progress: 9336 / 37897
 - `2023-07-11T18:03:24Z` — **Priya Nair**: test: Add course enrollment integration coverage for multi-tenant path
 - `2023-07-11T18:07:34Z` — **Priya Nair**: Add leave request approval workflow (#1335)
 - `2023-07-11T18:16:00Z` — **Kai Nakamura**: Fix course enrollment capacity race (#1336)
+- `2023-07-11T18:16:41Z` — **Kai Nakamura**: Fix race condition in notification queue after incident review
