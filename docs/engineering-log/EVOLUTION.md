@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9329 / 37897
+Progress: 9330 / 37897
 
-- `2023-07-10T15:28:26Z` — **Hannah Lind**: test: Add project kanban move regression tests behind feature flag
 - `2023-07-10T15:32:49Z` — **Jonah Blake**: perf: Improve database indexing strategy for CRM for multi-tenant path
 - `2023-07-10T16:30:39Z` — **Leo Petrov**: Document LMS certificate generation rules in API gateway
 - `2023-07-10T16:45:28Z` — **Leo Petrov**: fix: Fix leave balance double-decrement
@@ -44,3 +43,4 @@ Progress: 9329 / 37897
 - `2023-07-11T14:11:11Z` — **Priya Nair**: perf: Cache dashboard KPI partial aggregates (#1327)
 - `2023-07-11T14:58:14Z` — **Theo Martin**: test: Add project kanban move regression tests behind feature flag
 - `2023-07-11T15:11:14Z` — **Ava Chen**: fix: Fix course enrollment capacity race
+- `2023-07-11T15:15:03Z` — **Elena Rossi**: perf: Add covering indexes for task board queries across packages
