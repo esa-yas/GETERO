@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9342 / 37897
+Progress: 9343 / 37897
 
-- `2023-07-11T01:42:17Z` — **Priya Nair**: perf: Cache dashboard KPI partial aggregates with better error codes
 - `2023-07-11T01:54:43Z` — **Priya Nair**: Add sales pipeline and stage transitions for multi-tenant path
 - `2023-07-11T04:46:39Z` — **Elena Rossi**: Fix leave balance double-decrement after incident review
 - `2023-07-11T06:12:22Z` — **Elena Rossi**: chore: Bump Fastify and security-related plugins for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 9342 / 37897
 - `2023-07-11T20:33:26Z` — **Noah Okonkwo**: chore: Bump Fastify and security-related plugins
 - `2023-07-11T20:34:41Z` — **Sofia Park**: Add LMS course and lesson schema across packages
 - `2023-07-11T20:53:41Z` — **Theo Martin**: Audit log permission grant/revoke events
+- `2023-07-11T20:56:12Z` — **Kai Nakamura**: Add exam and question bank models

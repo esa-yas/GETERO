@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9342
-- when: 2023-07-11T20:53:41Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 9343
+- when: 2023-07-11T20:56:12Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: security
-- message: Audit log permission grant/revoke events
-- checksum: faca07e32e6b5f5706690e18b7ddbae95c5c2a3498d21c377985ceaa402b9a44
+- kind: feat
+- message: Add exam and question bank models
+- checksum: 915688537ebb26dbda541f101b7399bcb4720a6bd2a32609540627b6de3ffb54
