@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9315
-- when: 2023-07-11T10:16:54Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 9316
+- when: 2023-07-11T10:29:01Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Document CRM pipeline stage contracts behind feature flag
-- checksum: 9e06c132981fa9c8175c83ad729dd20ae30a64f37de176e1bea1a895b688bdef
+- kind: test
+- message: Add integration tests for lead conversion
+- checksum: 5b519d574b1a139c12bcbaa9b6db30d636571866cbb345039c77aa1f3b5cedf1
