@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9302
-- when: 2023-07-10T23:24:12Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 9303
+- when: 2023-07-11T01:42:17Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: test
-- message: test: Expand CRM customer search unit tests in API gateway
-- checksum: 8059d8cf11a3dbde9814f2f13ea2fe14d3a1cf2cec82cedb5ab99d9fa21fa885
+- kind: perf
+- message: perf: Cache dashboard KPI partial aggregates with better error codes
+- checksum: 2ba7fcb1a625194d698301b62266ec9e41f55124b0eb136e13d11d651dd670ca
