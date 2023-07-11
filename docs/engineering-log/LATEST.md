@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9309
-- when: 2023-07-11T08:32:34Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 9310
+- when: 2023-07-11T08:47:39Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add file attachment metadata model
-- checksum: c3dd850afeabc4b1b6f228cb835b9d61e0977559b87d31f703f6bb90a210e45f
+- kind: fix
+- message: Fix CRM search pagination total count across packages
+- checksum: 3c44e47f673bde0837cf37c26c8e9caaef7b7f59d65bf9086fd13982a3897d39
