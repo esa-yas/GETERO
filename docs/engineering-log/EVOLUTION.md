@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9303 / 37897
+Progress: 9304 / 37897
 
-- `2023-07-09T17:38:03Z` — **Leo Petrov**: Extract project permission checks shared helper
 - `2023-07-09T22:19:50Z` — **Diego Alvarez**: Simplify LMS progress calculation pipeline behind feature flag
 - `2023-07-10T02:22:32Z` — **Priya Nair**: feat: Add lead capture and qualification workflow behind feature flag
 - `2023-07-10T05:59:37Z` — **Riley Brooks**: Upgrade Prisma and regenerate client with better error codes
@@ -44,3 +43,4 @@ Progress: 9303 / 37897
 - `2023-07-10T22:55:16Z` — **Elena Rossi**: Reorganize Fastify plugin registration order with better error codes
 - `2023-07-10T23:24:12Z` — **Theo Martin**: test: Expand CRM customer search unit tests in API gateway
 - `2023-07-11T01:42:17Z` — **Priya Nair**: perf: Cache dashboard KPI partial aggregates with better error codes
+- `2023-07-11T01:54:43Z` — **Priya Nair**: Add sales pipeline and stage transitions for multi-tenant path
