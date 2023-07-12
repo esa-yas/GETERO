@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9350
-- when: 2023-07-12T10:04:54Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 9351
+- when: 2023-07-12T10:43:02Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add project kanban move regression tests
-- checksum: 933b4a04418d0a5cdc4e24820b3a6c6b5c3398691a6747523d09ca726b93cf4c
+- kind: chore
+- message: chore: Upgrade Prisma and regenerate client after incident review
+- checksum: d73991db231fdaa9795e5986c5153ca0cfac3a952130cf6e45093c380b39bf33
