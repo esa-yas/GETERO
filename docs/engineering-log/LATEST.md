@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9352
-- when: 2023-07-12T11:00:35Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 9353
+- when: 2023-07-12T11:28:54Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add leave approval workflow tests in API gateway
-- checksum: 239fb264209bb733f2f86a29510e56180da15bcb90fc7784fe554af64bd666f8
+- kind: chore
+- message: chore: Bump Fastify and security-related plugins
+- checksum: a6e818716b8f8550799db85d479287d0d3bb7aeea220497f8d95aa49c22228f4
