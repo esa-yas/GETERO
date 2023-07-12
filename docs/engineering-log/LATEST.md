@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9364
-- when: 2023-07-12T17:42:56Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 9365
+- when: 2023-07-12T17:59:49Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: docs
-- message: Update API docs for project time entries after incident review
-- checksum: 9345b98c739c242b95cd9e7ac3687ba88e4914d8d02a6f52cf8a4e62f5e3b633
+- kind: refactor
+- message: refactor: Refactor CRM repositories for tenant scoping for multi-tenant path
+- checksum: 5078d552cb2040e5f7e3558040adb4db04cb22315d778ddbf758846f7426b33b
