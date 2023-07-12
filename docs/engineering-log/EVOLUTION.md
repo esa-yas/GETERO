@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9346 / 37897
+Progress: 9347 / 37897
 
-- `2023-07-11T07:24:46Z` — **Ava Chen**: Simplify LMS progress calculation pipeline (#1307)
 - `2023-07-11T08:12:16Z` — **Amira Hassan**: Add Kanban column configuration per project
 - `2023-07-11T08:32:34Z` — **Noah Okonkwo**: feat: Add file attachment metadata model
 - `2023-07-11T08:47:39Z` — **Amira Hassan**: Fix CRM search pagination total count across packages
@@ -44,3 +43,4 @@ Progress: 9346 / 37897
 - `2023-07-12T06:36:01Z` — **Priya Nair**: feat: Add time entry logging API for multi-tenant path
 - `2023-07-12T07:54:37Z` — **Priya Nair**: test: Add contract validation schema tests
 - `2023-07-12T08:38:14Z` — **Priya Nair**: Fix course enrollment capacity race with better error codes
+- `2023-07-12T08:43:22Z` — **Hannah Lind**: refactor: Refactor CRM repositories for tenant scoping
