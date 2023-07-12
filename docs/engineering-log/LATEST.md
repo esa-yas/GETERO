@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9359
-- when: 2023-07-12T15:58:45Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 9360
+- when: 2023-07-12T16:07:17Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Normalize list DTO mappers across modules
-- checksum: bfe3340f1a8b5eb9cae4ab300e390e4a575fe2307018e33e1d7fa7190ed483f9
+- kind: fix
+- message: fix: Fix leave balance double-decrement
+- checksum: d6b513fca6197287f9d37030ee0e426b9c57a4d011daf412743f6bc1cb9aab3e

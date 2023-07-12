@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9359 / 37897
+Progress: 9360 / 37897
 
-- `2023-07-11T11:16:41Z` — **Riley Brooks**: Add lead capture and qualification workflow across packages
 - `2023-07-11T11:35:29Z` — **Theo Martin**: Add employee goals and check-ins
 - `2023-07-11T11:45:03Z` — **Grace Osei**: Add lead capture and qualification workflow
 - `2023-07-11T12:56:00Z` — **Grace Osei**: Add assignment submission flow with better error codes
@@ -44,3 +43,4 @@ Progress: 9359 / 37897
 - `2023-07-12T15:56:44Z` — **Priya Nair**: chore: Align ESLint rules across packages behind feature flag
 - `2023-07-12T15:57:58Z` — **Elena Rossi**: fix: Fix task assignee unique constraint clash
 - `2023-07-12T15:58:45Z` — **Jonah Blake**: refactor: Normalize list DTO mappers across modules
+- `2023-07-12T16:07:17Z` — **Priya Nair**: fix: Fix leave balance double-decrement
