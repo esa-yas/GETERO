@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9367
-- when: 2023-07-12T19:23:15Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 9368
+- when: 2023-07-12T20:17:13Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Document LMS certificate generation rules
-- checksum: fc32146cd4f1f43e9faf4fbff9323d52be261e75f3203ffc0a0974f9f63eea36
+- kind: chore
+- message: Bump Fastify and security-related plugins in API gateway
+- checksum: a550563d6b614a2bb1c12f939d69cc62f3c32a18371c556a3a86a136e34f9624

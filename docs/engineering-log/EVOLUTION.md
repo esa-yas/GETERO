@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9367 / 37897
+Progress: 9368 / 37897
 
-- `2023-07-11T14:58:14Z` — **Theo Martin**: test: Add project kanban move regression tests behind feature flag
 - `2023-07-11T15:11:14Z` — **Ava Chen**: fix: Fix course enrollment capacity race
 - `2023-07-11T15:15:03Z` — **Elena Rossi**: perf: Add covering indexes for task board queries across packages
 - `2023-07-11T17:27:05Z` — **Jonah Blake**: Fix course enrollment capacity race with better error codes
@@ -44,3 +43,4 @@ Progress: 9367 / 37897
 - `2023-07-12T17:59:49Z` — **Hannah Lind**: refactor: Refactor CRM repositories for tenant scoping for multi-tenant path
 - `2023-07-12T18:23:53Z` — **Amira Hassan**: Add attendance clock-in/out endpoints with better error codes
 - `2023-07-12T19:23:15Z` — **Leo Petrov**: docs: Document LMS certificate generation rules
+- `2023-07-12T20:17:13Z` — **Jonah Blake**: Bump Fastify and security-related plugins in API gateway
