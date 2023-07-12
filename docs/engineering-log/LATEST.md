@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9358
-- when: 2023-07-12T15:57:58Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 9359
+- when: 2023-07-12T15:58:45Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix task assignee unique constraint clash
-- checksum: 10b7e6044d8ce272cdef15e8ab3703673ba6dc0a8c2fc2f4bd0161eea8135cd4
+- kind: refactor
+- message: refactor: Normalize list DTO mappers across modules
+- checksum: bfe3340f1a8b5eb9cae4ab300e390e4a575fe2307018e33e1d7fa7190ed483f9
