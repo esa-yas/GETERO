@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9365
-- when: 2023-07-12T17:59:49Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 9366
+- when: 2023-07-12T18:23:53Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Refactor CRM repositories for tenant scoping for multi-tenant path
-- checksum: 5078d552cb2040e5f7e3558040adb4db04cb22315d778ddbf758846f7426b33b
+- kind: feat
+- message: Add attendance clock-in/out endpoints with better error codes
+- checksum: caa328e3b0f7f25692657e19a8f5b5a2b630d4c4e4b222c78c7290e4423f776c
