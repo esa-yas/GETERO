@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9369 / 37897
+Progress: 9370 / 37897
 
-- `2023-07-11T15:15:03Z` — **Elena Rossi**: perf: Add covering indexes for task board queries across packages
 - `2023-07-11T17:27:05Z` — **Jonah Blake**: Fix course enrollment capacity race with better error codes
 - `2023-07-11T18:01:11Z` — **Sofia Park**: fix: Fix sprint date validation when overlapping in API gateway
 - `2023-07-11T18:03:12Z` — **Elena Rossi**: chore: Update React Query defaults for stale times (#1333)
@@ -44,3 +43,4 @@ Progress: 9369 / 37897
 - `2023-07-12T19:23:15Z` — **Leo Petrov**: docs: Document LMS certificate generation rules
 - `2023-07-12T20:17:13Z` — **Jonah Blake**: Bump Fastify and security-related plugins in API gateway
 - `2023-07-12T20:51:34Z` — **Ava Chen**: fix: Fix course enrollment capacity race
+- `2023-07-12T22:46:52Z` — **Theo Martin**: refactor: Normalize list DTO mappers across modules for multi-tenant path

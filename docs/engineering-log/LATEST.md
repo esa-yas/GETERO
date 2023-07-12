@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9369
-- when: 2023-07-12T20:51:34Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 9370
+- when: 2023-07-12T22:46:52Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix course enrollment capacity race
-- checksum: 6025909d31d6cf205e55ce123d9d4c160d3bad10f022a4309f17a6aedb33d77a
+- kind: refactor
+- message: refactor: Normalize list DTO mappers across modules for multi-tenant path
+- checksum: 772ef91fbca3a55ceb5ef2d71215831d26f20ea0099428fcba50ac09a9ab8839
