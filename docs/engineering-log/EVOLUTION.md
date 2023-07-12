@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9349 / 37897
+Progress: 9350 / 37897
 
-- `2023-07-11T08:47:39Z` — **Amira Hassan**: Fix CRM search pagination total count across packages
 - `2023-07-11T08:51:12Z` — **Priya Nair**: docs: Add HR leave policy configuration guide for multi-tenant path
 - `2023-07-11T09:25:41Z` — **Elena Rossi**: feat: Add assignment submission flow
 - `2023-07-11T09:35:51Z` — **Kai Nakamura**: chore: Refresh seed data for demo organization (#1313)
@@ -44,3 +43,4 @@ Progress: 9349 / 37897
 - `2023-07-12T08:43:22Z` — **Hannah Lind**: refactor: Refactor CRM repositories for tenant scoping
 - `2023-07-12T09:09:58Z` — **Sofia Park**: Add time entry logging API with better error codes
 - `2023-07-12T09:24:47Z` — **Sofia Park**: Document LMS certificate generation rules
+- `2023-07-12T10:04:54Z` — **Theo Martin**: test: Add project kanban move regression tests
