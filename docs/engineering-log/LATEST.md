@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9348
-- when: 2023-07-12T09:09:58Z
+- commit_index: 9349
+- when: 2023-07-12T09:24:47Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: feat
-- message: Add time entry logging API with better error codes
-- checksum: 8acfb5dbc7536939be92f5737123644d88cd00d451ca636b62c3a68f79922e41
+- kind: docs
+- message: Document LMS certificate generation rules
+- checksum: babae844233c8ab8f11e1e0e22761cc05e77a3a93fcec91ca1695c440312d700
