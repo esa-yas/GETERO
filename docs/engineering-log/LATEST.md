@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9381
-- when: 2023-07-13T09:24:34Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 9382
+- when: 2023-07-13T09:26:11Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add employee profile linked to users
-- checksum: d9fca730ad4cc76f42fa384cf0010ede4f614f2d804a32adbdc147d4040a0235
+- message: feat: Add employee goals and check-ins for multi-tenant path
+- checksum: 76474b2f11906dbd4dc4cb5684438876439b4c2f517461378e3387e25d9c233e
