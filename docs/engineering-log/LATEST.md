@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9378
-- when: 2023-07-13T08:28:10Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 9379
+- when: 2023-07-13T08:38:59Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add project kanban move regression tests for multi-tenant path
-- checksum: 2f4ceaf3fc47b417d031365c090dc1a158f43f1d9ca6a0c69c9c64a801053e06
+- kind: feat
+- message: feat: Add milestone tracking for projects with better error codes
+- checksum: c13a957713a4261ab855f4d5b8a40765df015997da11bdb081093622c9eace92
