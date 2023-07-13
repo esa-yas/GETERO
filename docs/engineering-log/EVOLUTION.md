@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9389 / 37897
+Progress: 9390 / 37897
 
-- `2023-07-12T10:04:54Z` — **Theo Martin**: test: Add project kanban move regression tests
 - `2023-07-12T10:43:02Z` — **Marcus Webb**: chore: Upgrade Prisma and regenerate client after incident review
 - `2023-07-12T11:00:35Z` — **Leo Petrov**: test: Add leave approval workflow tests in API gateway
 - `2023-07-12T11:28:54Z` — **Grace Osei**: chore: Bump Fastify and security-related plugins
@@ -44,3 +43,4 @@ Progress: 9389 / 37897
 - `2023-07-13T14:13:53Z` — **Leo Petrov**: Add signed URL pattern for file downloads
 - `2023-07-13T14:25:09Z` — **Leo Petrov**: Add sales pipeline and stage transitions (#1388)
 - `2023-07-13T14:51:39Z` — **Leo Petrov**: refactor: Reorganize Fastify plugin registration order behind feature flag
+- `2023-07-13T14:56:18Z` — **Riley Brooks**: Add webhook endpoint registration across packages
