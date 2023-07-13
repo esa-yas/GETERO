@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9379
-- when: 2023-07-13T08:38:59Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 9380
+- when: 2023-07-13T08:42:15Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add milestone tracking for projects with better error codes
-- checksum: c13a957713a4261ab855f4d5b8a40765df015997da11bdb081093622c9eace92
+- kind: chore
+- message: chore: Align ESLint rules across packages with better error codes
+- checksum: 2160adf46cead0f8f6c88920aa0cfeeb87ce1dab6f0c3dd2e2cbf69a039c7e55
