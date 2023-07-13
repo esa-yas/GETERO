@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9391
-- when: 2023-07-13T14:56:57Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 9392
+- when: 2023-07-13T15:39:29Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add project and task domain models
-- checksum: 8ac589fb75152bd24e15882b16cdaf5a0a280960eb86f05f722d4e9844397944
+- kind: test
+- message: test: Add leave approval workflow tests in API gateway
+- checksum: cf34f0156d61ff58ce6c45d5dd4a51306a946a4738fa157d6ae37fe265d93a85
