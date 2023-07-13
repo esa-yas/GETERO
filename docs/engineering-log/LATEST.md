@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9383
-- when: 2023-07-13T09:48:03Z
+- commit_index: 9384
+- when: 2023-07-13T10:36:45Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: security
-- message: Restrict role assignment to org admins (#1383)
-- checksum: 30969c10996eb02841ca69c797bb9f6b6b250f14ea7abe814211bccf284a874a
+- kind: test
+- message: Add project kanban move regression tests for multi-tenant path
+- checksum: 7db2d602f4657a8c81272bb0c6d75d707a970fc743a3e16fe09b71b9456b4a15
