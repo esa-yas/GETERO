@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9399 / 37897
+Progress: 9400 / 37897
 
-- `2023-07-12T16:07:17Z` — **Priya Nair**: fix: Fix leave balance double-decrement
 - `2023-07-12T16:28:10Z` — **Priya Nair**: chore: Align ESLint rules across packages for multi-tenant path
 - `2023-07-12T16:34:09Z` — **Kai Nakamura**: Cache dashboard KPI partial aggregates
 - `2023-07-12T17:06:03Z` — **Diego Alvarez**: chore: Upgrade Prisma and regenerate client with better error codes
@@ -44,3 +43,4 @@ Progress: 9399 / 37897
 - `2023-07-13T18:14:34Z` — **Elena Rossi**: fix: Fix task assignee unique constraint clash for multi-tenant path
 - `2023-07-13T19:44:26Z` — **Ava Chen**: docs: Document LMS certificate generation rules
 - `2023-07-13T19:53:59Z` — **Diego Alvarez**: Refactor CRM repositories for tenant scoping behind feature flag
+- `2023-07-13T19:55:16Z` — **Priya Nair**: refactor: Reorganize Fastify plugin registration order after incident review
