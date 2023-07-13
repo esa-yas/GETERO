@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9373
-- when: 2023-07-13T03:38:43Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 9374
+- when: 2023-07-13T04:25:19Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Add HR leave policy configuration guide behind feature flag
-- checksum: e197df842b60925f67d49b830607b0377849ed7380ea8e2116b3af7a507b6dd7
+- kind: feat
+- message: feat: Add Kanban column configuration per project (#1374)
+- checksum: 7485d85213aa0f69755a91a99496f9de532ffbc7c1bb30b0f1f14887387d8346

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9373 / 37897
+Progress: 9374 / 37897
 
-- `2023-07-11T18:03:24Z` — **Priya Nair**: test: Add course enrollment integration coverage for multi-tenant path
 - `2023-07-11T18:07:34Z` — **Priya Nair**: Add leave request approval workflow (#1335)
 - `2023-07-11T18:16:00Z` — **Kai Nakamura**: Fix course enrollment capacity race (#1336)
 - `2023-07-11T18:16:41Z` — **Kai Nakamura**: Fix race condition in notification queue after incident review
@@ -44,3 +43,4 @@ Progress: 9373 / 37897
 - `2023-07-12T23:20:18Z` — **Jonah Blake**: Improve database indexing strategy for CRM with better error codes
 - `2023-07-13T01:36:25Z` — **Ava Chen**: refactor: Reorganize Fastify plugin registration order in API gateway
 - `2023-07-13T03:38:43Z` — **Theo Martin**: docs: Add HR leave policy configuration guide behind feature flag
+- `2023-07-13T04:25:19Z` — **Kai Nakamura**: feat: Add Kanban column configuration per project (#1374)
