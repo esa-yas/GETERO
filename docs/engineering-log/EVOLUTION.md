@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9385 / 37897
+Progress: 9386 / 37897
 
-- `2023-07-12T08:38:14Z` — **Priya Nair**: Fix course enrollment capacity race with better error codes
 - `2023-07-12T08:43:22Z` — **Hannah Lind**: refactor: Refactor CRM repositories for tenant scoping
 - `2023-07-12T09:09:58Z` — **Sofia Park**: Add time entry logging API with better error codes
 - `2023-07-12T09:24:47Z` — **Sofia Park**: Document LMS certificate generation rules
@@ -44,3 +43,4 @@ Progress: 9385 / 37897
 - `2023-07-13T09:48:03Z` — **Theo Martin**: Restrict role assignment to org admins (#1383)
 - `2023-07-13T10:36:45Z` — **Theo Martin**: Add project kanban move regression tests for multi-tenant path
 - `2023-07-13T10:45:29Z` — **Sofia Park**: test: Expand CRM customer search unit tests for multi-tenant path
+- `2023-07-13T13:01:40Z` — **Leo Petrov**: perf: Cache dashboard KPI partial aggregates
