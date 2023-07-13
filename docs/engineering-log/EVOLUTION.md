@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9375 / 37897
+Progress: 9376 / 37897
 
-- `2023-07-11T18:16:00Z` — **Kai Nakamura**: Fix course enrollment capacity race (#1336)
 - `2023-07-11T18:16:41Z` — **Kai Nakamura**: Fix race condition in notification queue after incident review
 - `2023-07-11T19:42:49Z` — **Grace Osei**: feat: Add employee goals and check-ins
 - `2023-07-11T19:49:06Z` — **Elena Rossi**: refactor: Simplify LMS progress calculation pipeline
@@ -44,3 +43,4 @@ Progress: 9375 / 37897
 - `2023-07-13T03:38:43Z` — **Theo Martin**: docs: Add HR leave policy configuration guide behind feature flag
 - `2023-07-13T04:25:19Z` — **Kai Nakamura**: feat: Add Kanban column configuration per project (#1374)
 - `2023-07-13T07:03:54Z` — **Noah Okonkwo**: security: Validate webhook secret length requirements for multi-tenant path
+- `2023-07-13T07:23:01Z` — **Noah Okonkwo**: test: Add project kanban move regression tests
