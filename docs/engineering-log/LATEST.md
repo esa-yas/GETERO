@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9390
-- when: 2023-07-13T14:56:18Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 9391
+- when: 2023-07-13T14:56:57Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
 - kind: feat
-- message: Add webhook endpoint registration across packages
-- checksum: d4658075c76d1dff558cf41be8e9776843941a7ac7c41bb556dd6f15615d827e
+- message: feat: Add project and task domain models
+- checksum: 8ac589fb75152bd24e15882b16cdaf5a0a280960eb86f05f722d4e9844397944
