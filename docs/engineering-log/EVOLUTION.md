@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9380 / 37897
+Progress: 9381 / 37897
 
-- `2023-07-11T20:34:41Z` — **Sofia Park**: Add LMS course and lesson schema across packages
 - `2023-07-11T20:53:41Z` — **Theo Martin**: Audit log permission grant/revoke events
 - `2023-07-11T20:56:12Z` — **Kai Nakamura**: Add exam and question bank models
 - `2023-07-12T06:36:01Z` — **Priya Nair**: feat: Add time entry logging API for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 9380 / 37897
 - `2023-07-13T08:28:10Z` — **Noah Okonkwo**: test: Add project kanban move regression tests for multi-tenant path
 - `2023-07-13T08:38:59Z` — **Riley Brooks**: feat: Add milestone tracking for projects with better error codes
 - `2023-07-13T08:42:15Z` — **Jonah Blake**: chore: Align ESLint rules across packages with better error codes
+- `2023-07-13T09:24:34Z` — **Ava Chen**: feat: Add employee profile linked to users
