@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9394 / 37897
+Progress: 9395 / 37897
 
-- `2023-07-12T14:52:35Z` — **Jonah Blake**: Add employment contract storage model (#1355)
 - `2023-07-12T14:59:25Z` — **Kai Nakamura**: Add sales pipeline and stage transitions across packages
 - `2023-07-12T15:56:44Z` — **Priya Nair**: chore: Align ESLint rules across packages behind feature flag
 - `2023-07-12T15:57:58Z` — **Elena Rossi**: fix: Fix task assignee unique constraint clash
@@ -44,3 +43,4 @@ Progress: 9394 / 37897
 - `2023-07-13T15:39:29Z` — **Kai Nakamura**: test: Add leave approval workflow tests in API gateway
 - `2023-07-13T15:49:09Z` — **Diego Alvarez**: refactor: Refactor CRM repositories for tenant scoping after incident review
 - `2023-07-13T16:55:47Z` — **Elena Rossi**: Add project kanban move regression tests for multi-tenant path
+- `2023-07-13T17:10:22Z` — **Sofia Park**: Enforce tenant isolation on CRM list endpoints (#1395)
