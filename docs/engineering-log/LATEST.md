@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9377
-- when: 2023-07-13T07:47:23Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 9378
+- when: 2023-07-13T08:28:10Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: security
-- message: security: Add signed URL pattern for file downloads
-- checksum: eb1373df1a5788d39abacec69271368f4cf4e7e62b4c11a83f6cf19f03766476
+- kind: test
+- message: test: Add project kanban move regression tests for multi-tenant path
+- checksum: 2f4ceaf3fc47b417d031365c090dc1a158f43f1d9ca6a0c69c9c64a801053e06
