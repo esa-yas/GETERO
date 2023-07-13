@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9382
-- when: 2023-07-13T09:26:11Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 9383
+- when: 2023-07-13T09:48:03Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add employee goals and check-ins for multi-tenant path
-- checksum: 76474b2f11906dbd4dc4cb5684438876439b4c2f517461378e3387e25d9c233e
+- kind: security
+- message: Restrict role assignment to org admins (#1383)
+- checksum: 30969c10996eb02841ca69c797bb9f6b6b250f14ea7abe814211bccf284a874a
