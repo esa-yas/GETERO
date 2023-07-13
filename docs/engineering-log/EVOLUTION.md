@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9387 / 37897
+Progress: 9388 / 37897
 
-- `2023-07-12T09:09:58Z` — **Sofia Park**: Add time entry logging API with better error codes
 - `2023-07-12T09:24:47Z` — **Sofia Park**: Document LMS certificate generation rules
 - `2023-07-12T10:04:54Z` — **Theo Martin**: test: Add project kanban move regression tests
 - `2023-07-12T10:43:02Z` — **Marcus Webb**: chore: Upgrade Prisma and regenerate client after incident review
@@ -44,3 +43,4 @@ Progress: 9387 / 37897
 - `2023-07-13T10:45:29Z` — **Sofia Park**: test: Expand CRM customer search unit tests for multi-tenant path
 - `2023-07-13T13:01:40Z` — **Leo Petrov**: perf: Cache dashboard KPI partial aggregates
 - `2023-07-13T14:13:53Z` — **Leo Petrov**: Add signed URL pattern for file downloads
+- `2023-07-13T14:25:09Z` — **Leo Petrov**: Add sales pipeline and stage transitions (#1388)

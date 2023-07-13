@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9387
-- when: 2023-07-13T14:13:53Z
+- commit_index: 9388
+- when: 2023-07-13T14:25:09Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: security
-- message: Add signed URL pattern for file downloads
-- checksum: a371d2a92dfab1363cf2525ee7465f976ded903638959fd8b6190d15a2c4df3b
+- kind: feat
+- message: Add sales pipeline and stage transitions (#1388)
+- checksum: 1a94858da34dfb788ee53d3720a89c8334a41c80206e3c7fb236c4e67e854caa
