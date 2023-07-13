@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9398 / 37897
+Progress: 9399 / 37897
 
-- `2023-07-12T15:58:45Z` — **Jonah Blake**: refactor: Normalize list DTO mappers across modules
 - `2023-07-12T16:07:17Z` — **Priya Nair**: fix: Fix leave balance double-decrement
 - `2023-07-12T16:28:10Z` — **Priya Nair**: chore: Align ESLint rules across packages for multi-tenant path
 - `2023-07-12T16:34:09Z` — **Kai Nakamura**: Cache dashboard KPI partial aggregates
@@ -44,3 +43,4 @@ Progress: 9398 / 37897
 - `2023-07-13T17:22:27Z` — **Ava Chen**: chore: Refresh seed data for demo organization
 - `2023-07-13T18:14:34Z` — **Elena Rossi**: fix: Fix task assignee unique constraint clash for multi-tenant path
 - `2023-07-13T19:44:26Z` — **Ava Chen**: docs: Document LMS certificate generation rules
+- `2023-07-13T19:53:59Z` — **Diego Alvarez**: Refactor CRM repositories for tenant scoping behind feature flag
