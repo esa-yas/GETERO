@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9372
-- when: 2023-07-13T01:36:25Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 9373
+- when: 2023-07-13T03:38:43Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Reorganize Fastify plugin registration order in API gateway
-- checksum: 16e5295a5eb65040935812e2735fdf8f2275cc13356a25db05a743c6f10d3edd
+- kind: docs
+- message: docs: Add HR leave policy configuration guide behind feature flag
+- checksum: e197df842b60925f67d49b830607b0377849ed7380ea8e2116b3af7a507b6dd7
