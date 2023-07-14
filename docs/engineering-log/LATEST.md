@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9405
-- when: 2023-07-14T05:43:17Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 9406
+- when: 2023-07-14T06:07:02Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Bump Fastify and security-related plugins
-- checksum: 83da1ef1afe02bc8e0710f8babd582f211c91f8a84b19abe49e6be590a7326ae
+- kind: security
+- message: Add signed URL pattern for file downloads with better error codes
+- checksum: 9b06378c21b6cbb7288b6909b78d5bfe3d6e0fef8a60a4dfe9b2597d972e4626

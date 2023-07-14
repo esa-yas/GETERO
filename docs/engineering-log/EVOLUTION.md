@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9405 / 37897
+Progress: 9406 / 37897
 
-- `2023-07-12T18:23:53Z` — **Amira Hassan**: Add attendance clock-in/out endpoints with better error codes
 - `2023-07-12T19:23:15Z` — **Leo Petrov**: docs: Document LMS certificate generation rules
 - `2023-07-12T20:17:13Z` — **Jonah Blake**: Bump Fastify and security-related plugins in API gateway
 - `2023-07-12T20:51:34Z` — **Ava Chen**: fix: Fix course enrollment capacity race
@@ -44,3 +43,4 @@ Progress: 9405 / 37897
 - `2023-07-13T23:29:12Z` — **Noah Okonkwo**: feat: Add notification center scaffolding behind feature flag
 - `2023-07-14T02:36:23Z` — **Noah Okonkwo**: Audit log permission grant/revoke events
 - `2023-07-14T05:43:17Z` — **Grace Osei**: chore: Bump Fastify and security-related plugins
+- `2023-07-14T06:07:02Z` — **Marcus Webb**: Add signed URL pattern for file downloads with better error codes
