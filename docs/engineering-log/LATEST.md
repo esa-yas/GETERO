@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9419
-- when: 2023-07-14T12:32:51Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 9420
+- when: 2023-07-14T12:38:51Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
 - kind: feat
-- message: Add instructor dashboard aggregate queries after incident review
-- checksum: 5d71be449be3abec9fff59f35d0e260cbcb883a618492ceee4ebc35a35926833
+- message: Add lesson progress tracking
+- checksum: 3c828b63220c2740f257368afb1adec79d1a600e84b62b20a2bfba70ca86bbab
