@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9416
-- when: 2023-07-14T11:17:54Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 9417
+- when: 2023-07-14T11:23:03Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix soft-deleted customers appearing in search after incident review
-- checksum: 0550fb13911b14a77d7741d8dcb3de84797c33dc887fe73599e3f9bf3f7fd672
+- kind: feat
+- message: feat: Add assignment submission flow
+- checksum: 1cc8faaced2c5fca0f0bdff9cf8c0beb0c5a3c6aabca89e6d1a2a20cfa0a51a1
