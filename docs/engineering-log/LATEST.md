@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9409
-- when: 2023-07-14T07:34:00Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 9410
+- when: 2023-07-14T08:08:42Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add learning path composition with better error codes
-- checksum: e1037c41536165a0d1c9884d6fa0904230370f481a751b7dd5589e09962a68ae
+- kind: fix
+- message: fix: Fix course enrollment capacity race (#1410)
+- checksum: 463b94631e66217482d42632442654010f38d6030eae64247356193cab1e722a
