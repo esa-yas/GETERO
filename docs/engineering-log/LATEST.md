@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9415
-- when: 2023-07-14T09:57:37Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 9416
+- when: 2023-07-14T11:17:54Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
 - kind: fix
-- message: fix: Fix file upload MIME allowlist bypass with better error codes
-- checksum: 761a040aa1b018b9e3c18557f0da5369cfef96d05021fd4a59c5e7bfb5e01c85
+- message: fix: Fix soft-deleted customers appearing in search after incident review
+- checksum: 0550fb13911b14a77d7741d8dcb3de84797c33dc887fe73599e3f9bf3f7fd672
