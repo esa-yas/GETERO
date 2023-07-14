@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9411 / 37897
+Progress: 9412 / 37897
 
-- `2023-07-13T01:36:25Z` — **Ava Chen**: refactor: Reorganize Fastify plugin registration order in API gateway
 - `2023-07-13T03:38:43Z` — **Theo Martin**: docs: Add HR leave policy configuration guide behind feature flag
 - `2023-07-13T04:25:19Z` — **Kai Nakamura**: feat: Add Kanban column configuration per project (#1374)
 - `2023-07-13T07:03:54Z` — **Noah Okonkwo**: security: Validate webhook secret length requirements for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 9411 / 37897
 - `2023-07-14T07:34:00Z` — **Elena Rossi**: feat: Add learning path composition with better error codes
 - `2023-07-14T08:08:42Z` — **Kai Nakamura**: fix: Fix course enrollment capacity race (#1410)
 - `2023-07-14T08:13:01Z` — **Priya Nair**: feat: Add skills taxonomy and employee skills for multi-tenant path
+- `2023-07-14T08:29:51Z` — **Priya Nair**: test: Add project kanban move regression tests behind feature flag
