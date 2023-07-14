@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9404
-- when: 2023-07-14T02:36:23Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 9405
+- when: 2023-07-14T05:43:17Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: security
-- message: Audit log permission grant/revoke events
-- checksum: 3ec7467f067639aefc81add26ebc1dc719351da39b06a3f0e0cb6503d19faef0
+- kind: chore
+- message: chore: Bump Fastify and security-related plugins
+- checksum: 83da1ef1afe02bc8e0710f8babd582f211c91f8a84b19abe49e6be590a7326ae
