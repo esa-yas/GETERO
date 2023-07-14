@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9431 / 37897
+Progress: 9432 / 37897
 
-- `2023-07-13T15:39:29Z` — **Kai Nakamura**: test: Add leave approval workflow tests in API gateway
 - `2023-07-13T15:49:09Z` — **Diego Alvarez**: refactor: Refactor CRM repositories for tenant scoping after incident review
 - `2023-07-13T16:55:47Z` — **Elena Rossi**: Add project kanban move regression tests for multi-tenant path
 - `2023-07-13T17:10:22Z` — **Sofia Park**: Enforce tenant isolation on CRM list endpoints (#1395)
@@ -44,3 +43,4 @@ Progress: 9431 / 37897
 - `2023-07-14T16:08:46Z` — **Leo Petrov**: Fix sprint date validation when overlapping
 - `2023-07-14T16:14:29Z` — **Kai Nakamura**: Fix task assignee unique constraint clash
 - `2023-07-14T16:32:46Z` — **Leo Petrov**: feat: Add leave request approval workflow behind feature flag
+- `2023-07-14T17:10:45Z` — **Theo Martin**: feat: Add employee profile linked to users with better error codes

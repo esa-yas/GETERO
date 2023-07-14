@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9431
-- when: 2023-07-14T16:32:46Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 9432
+- when: 2023-07-14T17:10:45Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add leave request approval workflow behind feature flag
-- checksum: 58db0b3d8f3a7c8a76c90267c6d91e75328b818f01ea47605e721d4cf3c922e2
+- message: feat: Add employee profile linked to users with better error codes
+- checksum: 651860cdc66dcc96c641d3ed128f5dc62fc21d5a9ff20385925beb236dcf2ee6
