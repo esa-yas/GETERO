@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9433 / 37897
+Progress: 9434 / 37897
 
-- `2023-07-13T16:55:47Z` — **Elena Rossi**: Add project kanban move regression tests for multi-tenant path
 - `2023-07-13T17:10:22Z` — **Sofia Park**: Enforce tenant isolation on CRM list endpoints (#1395)
 - `2023-07-13T17:22:27Z` — **Ava Chen**: chore: Refresh seed data for demo organization
 - `2023-07-13T18:14:34Z` — **Elena Rossi**: fix: Fix task assignee unique constraint clash for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 9433 / 37897
 - `2023-07-14T16:32:46Z` — **Leo Petrov**: feat: Add leave request approval workflow behind feature flag
 - `2023-07-14T17:10:45Z` — **Theo Martin**: feat: Add employee profile linked to users with better error codes
 - `2023-07-14T18:28:17Z` — **Theo Martin**: chore: Upgrade Prisma and regenerate client
+- `2023-07-14T19:55:10Z` — **Diego Alvarez**: Add LMS course and lesson schema (#1434)

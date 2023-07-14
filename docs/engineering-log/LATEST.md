@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9433
-- when: 2023-07-14T18:28:17Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 9434
+- when: 2023-07-14T19:55:10Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Upgrade Prisma and regenerate client
-- checksum: d3c7153ac6e8c440106b7724162051fe06803d6fde09c379dcfff8a247b32b4f
+- kind: feat
+- message: Add LMS course and lesson schema (#1434)
+- checksum: 2e311540231b19e7403b6d641236be1d651fb22a59f4340aa977267d3dff9a28
