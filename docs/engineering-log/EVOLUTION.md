@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9429 / 37897
+Progress: 9430 / 37897
 
-- `2023-07-13T14:56:18Z` — **Riley Brooks**: Add webhook endpoint registration across packages
 - `2023-07-13T14:56:57Z` — **Diego Alvarez**: feat: Add project and task domain models
 - `2023-07-13T15:39:29Z` — **Kai Nakamura**: test: Add leave approval workflow tests in API gateway
 - `2023-07-13T15:49:09Z` — **Diego Alvarez**: refactor: Refactor CRM repositories for tenant scoping after incident review
@@ -44,3 +43,4 @@ Progress: 9429 / 37897
 - `2023-07-14T15:22:29Z` — **Hannah Lind**: test: Add leave approval workflow tests across packages
 - `2023-07-14T15:44:09Z` — **Leo Petrov**: Add project and task domain models for multi-tenant path
 - `2023-07-14T16:08:46Z` — **Leo Petrov**: Fix sprint date validation when overlapping
+- `2023-07-14T16:14:29Z` — **Kai Nakamura**: Fix task assignee unique constraint clash
