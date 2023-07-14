@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9434
-- when: 2023-07-14T19:55:10Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 9435
+- when: 2023-07-14T20:36:53Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: feat
-- message: Add LMS course and lesson schema (#1434)
-- checksum: 2e311540231b19e7403b6d641236be1d651fb22a59f4340aa977267d3dff9a28
+- kind: test
+- message: test: Add contract validation schema tests
+- checksum: f1e9de284b308e80581bd0c233e13d953ca585689383538f150aa6d108fa6e9e
