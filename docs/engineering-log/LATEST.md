@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9406
-- when: 2023-07-14T06:07:02Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 9407
+- when: 2023-07-14T06:33:17Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: security
-- message: Add signed URL pattern for file downloads with better error codes
-- checksum: 9b06378c21b6cbb7288b6909b78d5bfe3d6e0fef8a60a4dfe9b2597d972e4626
+- kind: feat
+- message: feat: Add project and task domain models after incident review
+- checksum: c1f3ae4a048855693de21db51e95667b85fdfbcb263205cd12495ea13e422ced
