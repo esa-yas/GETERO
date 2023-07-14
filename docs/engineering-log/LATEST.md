@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9435
-- when: 2023-07-14T20:36:53Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 9436
+- when: 2023-07-14T20:54:14Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add contract validation schema tests
-- checksum: f1e9de284b308e80581bd0c233e13d953ca585689383538f150aa6d108fa6e9e
+- kind: refactor
+- message: refactor: Split HR module into attendance and leave services
+- checksum: 89c0b0bacb470a93458c47058d9c342cd6dca0fc74ef40cce6414027161a869c
