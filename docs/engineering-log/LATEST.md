@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9414
-- when: 2023-07-14T09:55:24Z
+- commit_index: 9415
+- when: 2023-07-14T09:57:37Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
 - kind: fix
-- message: fix: Fix soft-deleted customers appearing in search (#1414)
-- checksum: d76079ddc3b0de9850482f17628e14aa79c1e8282c88913e5e9eaf4dd614d858
+- message: fix: Fix file upload MIME allowlist bypass with better error codes
+- checksum: 761a040aa1b018b9e3c18557f0da5369cfef96d05021fd4a59c5e7bfb5e01c85
