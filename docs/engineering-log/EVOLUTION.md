@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9436 / 37897
+Progress: 9437 / 37897
 
-- `2023-07-13T18:14:34Z` — **Elena Rossi**: fix: Fix task assignee unique constraint clash for multi-tenant path
 - `2023-07-13T19:44:26Z` — **Ava Chen**: docs: Document LMS certificate generation rules
 - `2023-07-13T19:53:59Z` — **Diego Alvarez**: Refactor CRM repositories for tenant scoping behind feature flag
 - `2023-07-13T19:55:16Z` — **Priya Nair**: refactor: Reorganize Fastify plugin registration order after incident review
@@ -44,3 +43,4 @@ Progress: 9436 / 37897
 - `2023-07-14T19:55:10Z` — **Diego Alvarez**: Add LMS course and lesson schema (#1434)
 - `2023-07-14T20:36:53Z` — **Elena Rossi**: test: Add contract validation schema tests
 - `2023-07-14T20:54:14Z` — **Hannah Lind**: refactor: Split HR module into attendance and leave services
+- `2023-07-14T21:15:47Z` — **Hannah Lind**: Update React Query defaults for stale times after incident review
