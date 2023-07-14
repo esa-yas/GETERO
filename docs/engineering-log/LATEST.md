@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9430
-- when: 2023-07-14T16:14:29Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 9431
+- when: 2023-07-14T16:32:46Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix task assignee unique constraint clash
-- checksum: e11fc90f1bb6b1b26eefe44eec9611e62aaa579d0efc71bf3e4b4287126811a4
+- kind: feat
+- message: feat: Add leave request approval workflow behind feature flag
+- checksum: 58db0b3d8f3a7c8a76c90267c6d91e75328b818f01ea47605e721d4cf3c922e2

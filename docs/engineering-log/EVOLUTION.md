@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9430 / 37897
+Progress: 9431 / 37897
 
-- `2023-07-13T14:56:57Z` — **Diego Alvarez**: feat: Add project and task domain models
 - `2023-07-13T15:39:29Z` — **Kai Nakamura**: test: Add leave approval workflow tests in API gateway
 - `2023-07-13T15:49:09Z` — **Diego Alvarez**: refactor: Refactor CRM repositories for tenant scoping after incident review
 - `2023-07-13T16:55:47Z` — **Elena Rossi**: Add project kanban move regression tests for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 9430 / 37897
 - `2023-07-14T15:44:09Z` — **Leo Petrov**: Add project and task domain models for multi-tenant path
 - `2023-07-14T16:08:46Z` — **Leo Petrov**: Fix sprint date validation when overlapping
 - `2023-07-14T16:14:29Z` — **Kai Nakamura**: Fix task assignee unique constraint clash
+- `2023-07-14T16:32:46Z` — **Leo Petrov**: feat: Add leave request approval workflow behind feature flag
