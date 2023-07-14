@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9413
-- when: 2023-07-14T08:57:42Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 9414
+- when: 2023-07-14T09:55:24Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: refactor
-- message: Normalize list DTO mappers across modules with better error codes
-- checksum: 4d32eee3e007f7281ff5138de691c48939cde1ab764e0ee6c5a31e0162093591
+- kind: fix
+- message: fix: Fix soft-deleted customers appearing in search (#1414)
+- checksum: d76079ddc3b0de9850482f17628e14aa79c1e8282c88913e5e9eaf4dd614d858

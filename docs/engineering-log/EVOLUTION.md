@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9413 / 37897
+Progress: 9414 / 37897
 
-- `2023-07-13T04:25:19Z` — **Kai Nakamura**: feat: Add Kanban column configuration per project (#1374)
 - `2023-07-13T07:03:54Z` — **Noah Okonkwo**: security: Validate webhook secret length requirements for multi-tenant path
 - `2023-07-13T07:23:01Z` — **Noah Okonkwo**: test: Add project kanban move regression tests
 - `2023-07-13T07:47:23Z` — **Priya Nair**: security: Add signed URL pattern for file downloads
@@ -44,3 +43,4 @@ Progress: 9413 / 37897
 - `2023-07-14T08:13:01Z` — **Priya Nair**: feat: Add skills taxonomy and employee skills for multi-tenant path
 - `2023-07-14T08:29:51Z` — **Priya Nair**: test: Add project kanban move regression tests behind feature flag
 - `2023-07-14T08:57:42Z` — **Priya Nair**: Normalize list DTO mappers across modules with better error codes
+- `2023-07-14T09:55:24Z` — **Jonah Blake**: fix: Fix soft-deleted customers appearing in search (#1414)
