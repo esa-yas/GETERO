@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9427
-- when: 2023-07-14T15:22:29Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 9428
+- when: 2023-07-14T15:44:09Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add leave approval workflow tests across packages
-- checksum: 1fc7b55197f20c2cbd537da39d984aaf854566c39e9cb36973bdd1e753a01425
+- kind: feat
+- message: Add project and task domain models for multi-tenant path
+- checksum: 8f14cc5d93a810ae652e40ccbf48e6dedb0424c02e15637d5ba8de2d2187d8f7
