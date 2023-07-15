@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9438
-- when: 2023-07-15T01:24:42Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 9439
+- when: 2023-07-15T01:43:02Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: test
-- message: Expand CRM customer search unit tests
-- checksum: 1cec0e1f9fbb9ec71a563c407bebcb3ebfcb9196c537c46a981e47053e209587
+- kind: fix
+- message: Fix race condition in notification queue across packages
+- checksum: 52499c792429b644ebfd01983043f5246f8a2b8c188bbefb78ab3b58f4f71745

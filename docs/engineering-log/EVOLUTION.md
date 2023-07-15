@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9438 / 37897
+Progress: 9439 / 37897
 
-- `2023-07-13T19:53:59Z` — **Diego Alvarez**: Refactor CRM repositories for tenant scoping behind feature flag
 - `2023-07-13T19:55:16Z` — **Priya Nair**: refactor: Reorganize Fastify plugin registration order after incident review
 - `2023-07-13T21:24:36Z` — **Priya Nair**: Fix race condition in notification queue in API gateway
 - `2023-07-13T22:34:41Z` — **Amira Hassan**: Add project and task domain models after incident review
@@ -44,3 +43,4 @@ Progress: 9438 / 37897
 - `2023-07-14T20:54:14Z` — **Hannah Lind**: refactor: Split HR module into attendance and leave services
 - `2023-07-14T21:15:47Z` — **Hannah Lind**: Update React Query defaults for stale times after incident review
 - `2023-07-15T01:24:42Z` — **Hannah Lind**: Expand CRM customer search unit tests
+- `2023-07-15T01:43:02Z` — **Diego Alvarez**: Fix race condition in notification queue across packages
