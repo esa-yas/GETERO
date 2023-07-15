@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9449
-- when: 2023-07-15T20:09:26Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 9450
+- when: 2023-07-15T21:31:45Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Add covering indexes for task board queries with better error codes
-- checksum: 6d2c1d4a126e4e188f59c3984e3c2c56d76905417930b07fec7e678d8f06d4c5
+- kind: feat
+- message: Add certificate issuance records (#1450)
+- checksum: dce758a5dbc52e69c97c347eb3c0875021aa939454cf4ddd46c3dcfd3b2946b0
