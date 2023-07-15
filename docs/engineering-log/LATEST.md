@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9442
-- when: 2023-07-15T07:43:20Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 9443
+- when: 2023-07-15T11:48:55Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add lead capture and qualification workflow after incident review
-- checksum: 8e3ac7a63516310b4143f181928d9bcb882da1ba17ecfff87d6b36a406a1a642
+- kind: test
+- message: test: Add project kanban move regression tests behind feature flag
+- checksum: b682e1a7ada88d1b2eb7e1737198b5333a194a8bbd4c3f11422ce8f0e7dd3ef6
