@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9447
-- when: 2023-07-15T16:44:03Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 9448
+- when: 2023-07-15T17:47:48Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: docs
-- message: Add HR leave policy configuration guide
-- checksum: 3e5e800edbf456d663f106b2f87db015a4e092b170695bf88a07fc0b2ca6fe78
+- kind: fix
+- message: Fix exam attempt score rounding with better error codes
+- checksum: 5b06bc3fd717a3eb8d0b6ec03448f789f86889ece31b14883008cfe494f6e719
