@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9446 / 37897
+Progress: 9447 / 37897
 
-- `2023-07-14T06:33:17Z` — **Grace Osei**: feat: Add project and task domain models after incident review
 - `2023-07-14T07:22:45Z` — **Hannah Lind**: chore: Align ESLint rules across packages
 - `2023-07-14T07:34:00Z` — **Elena Rossi**: feat: Add learning path composition with better error codes
 - `2023-07-14T08:08:42Z` — **Kai Nakamura**: fix: Fix course enrollment capacity race (#1410)
@@ -44,3 +43,4 @@ Progress: 9446 / 37897
 - `2023-07-15T15:03:05Z` — **Hannah Lind**: refactor: Reorganize Fastify plugin registration order after incident review
 - `2023-07-15T15:05:10Z` — **Hannah Lind**: Batch notification inserts for burst events
 - `2023-07-15T15:25:59Z` — **Diego Alvarez**: Upgrade Prisma and regenerate client
+- `2023-07-15T16:44:03Z` — **Elena Rossi**: Add HR leave policy configuration guide
