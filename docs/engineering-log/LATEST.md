@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9445
-- when: 2023-07-15T15:05:10Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 9446
+- when: 2023-07-15T15:25:59Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: perf
-- message: Batch notification inserts for burst events
-- checksum: 898b69e39b33663f9a387b9b59c4934e751d0aea4916fd6cc2ec3c1c5a7041de
+- kind: chore
+- message: Upgrade Prisma and regenerate client
+- checksum: f12f5e9d7f9fa8966c045cbaa04e4041a916f4327d3f13828f47598b7b5f0e71
