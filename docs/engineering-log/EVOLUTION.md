@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9450 / 37897
+Progress: 9451 / 37897
 
-- `2023-07-14T08:13:01Z` — **Priya Nair**: feat: Add skills taxonomy and employee skills for multi-tenant path
 - `2023-07-14T08:29:51Z` — **Priya Nair**: test: Add project kanban move regression tests behind feature flag
 - `2023-07-14T08:57:42Z` — **Priya Nair**: Normalize list DTO mappers across modules with better error codes
 - `2023-07-14T09:55:24Z` — **Jonah Blake**: fix: Fix soft-deleted customers appearing in search (#1414)
@@ -44,3 +43,4 @@ Progress: 9450 / 37897
 - `2023-07-15T17:47:48Z` — **Hannah Lind**: Fix exam attempt score rounding with better error codes
 - `2023-07-15T20:09:26Z` — **Hannah Lind**: perf: Add covering indexes for task board queries with better error codes
 - `2023-07-15T21:31:45Z` — **Amira Hassan**: Add certificate issuance records (#1450)
+- `2023-07-15T21:42:05Z` — **Marcus Webb**: feat: Add assignment submission flow for multi-tenant path
