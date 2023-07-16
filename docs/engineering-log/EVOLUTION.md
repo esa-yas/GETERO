@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9453 / 37897
+Progress: 9454 / 37897
 
-- `2023-07-14T09:55:24Z` — **Jonah Blake**: fix: Fix soft-deleted customers appearing in search (#1414)
 - `2023-07-14T09:57:37Z` — **Jonah Blake**: fix: Fix file upload MIME allowlist bypass with better error codes
 - `2023-07-14T11:17:54Z` — **Marcus Webb**: fix: Fix soft-deleted customers appearing in search after incident review
 - `2023-07-14T11:23:03Z` — **Theo Martin**: feat: Add assignment submission flow
@@ -44,3 +43,4 @@ Progress: 9453 / 37897
 - `2023-07-15T21:42:05Z` — **Marcus Webb**: feat: Add assignment submission flow for multi-tenant path
 - `2023-07-16T04:05:39Z` — **Sofia Park**: test: Add contract validation schema tests across packages
 - `2023-07-16T08:46:17Z` — **Jonah Blake**: fix: Fix WebSocket reconnect storm on mobile networks
+- `2023-07-16T09:27:21Z` — **Noah Okonkwo**: Restrict role assignment to org admins
