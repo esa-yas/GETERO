@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9452
-- when: 2023-07-16T04:05:39Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 9453
+- when: 2023-07-16T08:46:17Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add contract validation schema tests across packages
-- checksum: 7bd996a7d592a5fc1f2124a870c09bd4ce4d9021946626641174fb978af93b05
+- kind: fix
+- message: fix: Fix WebSocket reconnect storm on mobile networks
+- checksum: 1d5c36e5c739bf1099e5d23a1d39657ed2bcd3cdde0d21e0b4e7e6a4ed045f6a
