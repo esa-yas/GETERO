@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9454
-- when: 2023-07-16T09:27:21Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 9455
+- when: 2023-07-16T09:55:17Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: security
-- message: Restrict role assignment to org admins
-- checksum: 0111d2218f22a307f5ae4f433dcde1fed2d583680ce870f5f2c2231227376989
+- kind: perf
+- message: Cache dashboard KPI partial aggregates
+- checksum: 5a69d99059e07b41eb4be4d51f500512d61e397d0b2ab5672ecccc7d0f18ac80
