@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9456
-- when: 2023-07-16T10:54:43Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 9457
+- when: 2023-07-16T12:10:18Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
 - kind: test
-- message: test: Add course enrollment integration coverage across packages
-- checksum: 96e03659d4d5aa3f64dd52d1d21cf527dc50dccb560bb531adae32ace705f901
+- message: test: Add project kanban move regression tests
+- checksum: 341429b3e7a5c1a792072aea1373161a2b5396b56e6b5e17008e089067fb9682

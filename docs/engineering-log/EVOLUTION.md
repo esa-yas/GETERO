@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9456 / 37897
+Progress: 9457 / 37897
 
-- `2023-07-14T11:23:03Z` — **Theo Martin**: feat: Add assignment submission flow
 - `2023-07-14T12:04:52Z` — **Grace Osei**: feat: Add attendance clock-in/out endpoints with better error codes
 - `2023-07-14T12:32:51Z` — **Hannah Lind**: Add instructor dashboard aggregate queries after incident review
 - `2023-07-14T12:38:51Z` — **Jonah Blake**: Add lesson progress tracking
@@ -44,3 +43,4 @@ Progress: 9456 / 37897
 - `2023-07-16T09:27:21Z` — **Noah Okonkwo**: Restrict role assignment to org admins
 - `2023-07-16T09:55:17Z` — **Diego Alvarez**: Cache dashboard KPI partial aggregates
 - `2023-07-16T10:54:43Z` — **Priya Nair**: test: Add course enrollment integration coverage across packages
+- `2023-07-16T12:10:18Z` — **Amira Hassan**: test: Add project kanban move regression tests
