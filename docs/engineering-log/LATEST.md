@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9462
-- when: 2023-07-17T07:10:57Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 9463
+- when: 2023-07-17T08:04:55Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: test
-- message: Add course enrollment integration coverage for multi-tenant path
-- checksum: 8afc6582082e5a31091679216ecbd9db144c717366d9343fa7f45d4043d9496c
+- kind: refactor
+- message: Refactor CRM repositories for tenant scoping
+- checksum: 0d36097e02cf0a7deadae41a208d395e2f001171634124f87278420d2eb9dd00
