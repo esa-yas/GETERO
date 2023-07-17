@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9481 / 37897
+Progress: 9482 / 37897
 
-- `2023-07-15T07:43:20Z` — **Theo Martin**: feat: Add lead capture and qualification workflow after incident review
 - `2023-07-15T11:48:55Z` — **Kai Nakamura**: test: Add project kanban move regression tests behind feature flag
 - `2023-07-15T15:03:05Z` — **Hannah Lind**: refactor: Reorganize Fastify plugin registration order after incident review
 - `2023-07-15T15:05:10Z` — **Hannah Lind**: Batch notification inserts for burst events
@@ -44,3 +43,4 @@ Progress: 9481 / 37897
 - `2023-07-17T16:12:32Z` — **Diego Alvarez**: refactor: Extract project permission checks shared helper
 - `2023-07-17T16:59:02Z` — **Jonah Blake**: Add lesson progress tracking
 - `2023-07-17T18:08:05Z` — **Noah Okonkwo**: fix: Fix CRM search pagination total count behind feature flag
+- `2023-07-17T18:19:23Z` — **Leo Petrov**: fix: Fix file upload MIME allowlist bypass in API gateway
