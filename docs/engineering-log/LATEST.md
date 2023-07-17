@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9469
-- when: 2023-07-17T13:02:20Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 9470
+- when: 2023-07-17T14:26:17Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix pipeline stage reorder off-by-one
-- checksum: 73843ad70732f89f8fcd2ccb0aa36408dbc4a05b72a77c2572ba428833603ba7
+- kind: docs
+- message: docs: Update API docs for project time entries
+- checksum: aaf1ec262dfb5db246ddde7bd59ae015298be4ca6c092c297d43f02c26797036

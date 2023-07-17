@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9469 / 37897
+Progress: 9470 / 37897
 
-- `2023-07-14T16:14:29Z` — **Kai Nakamura**: Fix task assignee unique constraint clash
 - `2023-07-14T16:32:46Z` — **Leo Petrov**: feat: Add leave request approval workflow behind feature flag
 - `2023-07-14T17:10:45Z` — **Theo Martin**: feat: Add employee profile linked to users with better error codes
 - `2023-07-14T18:28:17Z` — **Theo Martin**: chore: Upgrade Prisma and regenerate client
@@ -44,3 +43,4 @@ Progress: 9469 / 37897
 - `2023-07-17T11:38:56Z` — **Diego Alvarez**: Fix race condition in notification queue after incident review
 - `2023-07-17T11:54:26Z` — **Sofia Park**: docs: Expand roadmap for education module epics behind feature flag
 - `2023-07-17T13:02:20Z` — **Ava Chen**: Fix pipeline stage reorder off-by-one
+- `2023-07-17T14:26:17Z` — **Marcus Webb**: docs: Update API docs for project time entries
