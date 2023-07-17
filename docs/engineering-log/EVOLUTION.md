@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9479 / 37897
+Progress: 9480 / 37897
 
-- `2023-07-15T05:27:14Z` — **Grace Osei**: Align ESLint rules across packages
 - `2023-07-15T07:37:04Z` — **Hannah Lind**: fix: Fix course enrollment capacity race
 - `2023-07-15T07:43:20Z` — **Theo Martin**: feat: Add lead capture and qualification workflow after incident review
 - `2023-07-15T11:48:55Z` — **Kai Nakamura**: test: Add project kanban move regression tests behind feature flag
@@ -44,3 +43,4 @@ Progress: 9479 / 37897
 - `2023-07-17T15:42:36Z` — **Grace Osei**: Add sales pipeline and stage transitions for multi-tenant path
 - `2023-07-17T15:56:24Z` — **Diego Alvarez**: perf: Add covering indexes for task board queries behind feature flag
 - `2023-07-17T16:12:32Z` — **Diego Alvarez**: refactor: Extract project permission checks shared helper
+- `2023-07-17T16:59:02Z` — **Jonah Blake**: Add lesson progress tracking
