@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9477 / 37897
+Progress: 9478 / 37897
 
-- `2023-07-15T01:24:42Z` — **Hannah Lind**: Expand CRM customer search unit tests
 - `2023-07-15T01:43:02Z` — **Diego Alvarez**: Fix race condition in notification queue across packages
 - `2023-07-15T05:27:14Z` — **Grace Osei**: Align ESLint rules across packages
 - `2023-07-15T07:37:04Z` — **Hannah Lind**: fix: Fix course enrollment capacity race
@@ -44,3 +43,4 @@ Progress: 9477 / 37897
 - `2023-07-17T15:31:18Z` — **Kai Nakamura**: Fix sprint date validation when overlapping
 - `2023-07-17T15:34:17Z` — **Grace Osei**: chore: Bump Fastify and security-related plugins for multi-tenant path
 - `2023-07-17T15:42:36Z` — **Grace Osei**: Add sales pipeline and stage transitions for multi-tenant path
+- `2023-07-17T15:56:24Z` — **Diego Alvarez**: perf: Add covering indexes for task board queries behind feature flag

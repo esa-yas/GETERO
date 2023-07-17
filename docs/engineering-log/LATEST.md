@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9477
-- when: 2023-07-17T15:42:36Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 9478
+- when: 2023-07-17T15:56:24Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: feat
-- message: Add sales pipeline and stage transitions for multi-tenant path
-- checksum: e0009d9e844b97fce82c40b1ef376bfd6a5dafa09a5fb9b9c546740364f5ffc2
+- kind: perf
+- message: perf: Add covering indexes for task board queries behind feature flag
+- checksum: 164b2df7d4a45f829327afa81971a217d83656ed13488493c041ad7108dac1de
