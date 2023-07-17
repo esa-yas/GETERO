@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9478
-- when: 2023-07-17T15:56:24Z
+- commit_index: 9479
+- when: 2023-07-17T16:12:32Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Add covering indexes for task board queries behind feature flag
-- checksum: 164b2df7d4a45f829327afa81971a217d83656ed13488493c041ad7108dac1de
+- kind: refactor
+- message: refactor: Extract project permission checks shared helper
+- checksum: 8d1b9de8e9aa12b05c9e843777bc0f41a0e3852639057ed71453bce26702f5e6
