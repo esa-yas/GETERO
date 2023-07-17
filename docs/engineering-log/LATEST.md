@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9460
-- when: 2023-07-17T01:59:54Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 9461
+- when: 2023-07-17T02:00:56Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Add HR leave policy configuration guide
-- checksum: 4fbecb962371bcdd59fb0ac08dcb3092c1954650cc75b87d5eb6b355f3f17f4b
+- kind: security
+- message: security: Validate webhook secret length requirements after incident review
+- checksum: 91eb608331e29d4f7978beacf791772c3b7bf2984a920b93da5e67dc4a582c4e
