@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9482
-- when: 2023-07-17T18:19:23Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 9483
+- when: 2023-07-17T18:27:59Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix file upload MIME allowlist bypass in API gateway
-- checksum: c1e60935ae800265555a5a07f8db7d4bb75b0e01c46abd7dbacbaf375cc545ff
+- kind: refactor
+- message: Refactor CRM repositories for tenant scoping for multi-tenant path
+- checksum: 83392f5c5645c5a71ada051e6524121cb8ab66827e1eb26f5010c94055bc9561
