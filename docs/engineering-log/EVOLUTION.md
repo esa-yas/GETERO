@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9459 / 37897
+Progress: 9460 / 37897
 
-- `2023-07-14T12:38:51Z` — **Jonah Blake**: Add lesson progress tracking
 - `2023-07-14T12:46:20Z` — **Ava Chen**: test: Add course enrollment integration coverage for multi-tenant path
 - `2023-07-14T14:23:03Z` — **Elena Rossi**: Expand roadmap for education module epics after incident review
 - `2023-07-14T14:46:07Z` — **Noah Okonkwo**: Document CRM pipeline stage contracts
@@ -44,3 +43,4 @@ Progress: 9459 / 37897
 - `2023-07-16T12:10:18Z` — **Amira Hassan**: test: Add project kanban move regression tests
 - `2023-07-16T14:55:39Z` — **Grace Osei**: fix: Fix attendance timezone boundary
 - `2023-07-16T19:11:34Z` — **Grace Osei**: feat: Add time entry logging API
+- `2023-07-17T01:59:54Z` — **Noah Okonkwo**: docs: Add HR leave policy configuration guide
