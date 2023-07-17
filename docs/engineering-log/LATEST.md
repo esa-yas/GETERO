@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9474
-- when: 2023-07-17T15:23:21Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 9475
+- when: 2023-07-17T15:31:18Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add sales pipeline and stage transitions behind feature flag
-- checksum: 4fce5e3009496bf4212d9981c8f1817e3f571b1ae949a8a2f2abe9f03c841786
+- kind: fix
+- message: Fix sprint date validation when overlapping
+- checksum: 86274089f2ef01971608ac9a6fa09c3bb82a21eb1ca125f817ddcd652582eaf1
