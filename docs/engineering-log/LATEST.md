@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9485
-- when: 2023-07-17T19:24:54Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 9486
+- when: 2023-07-17T19:44:48Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: perf
-- message: Improve database indexing strategy for CRM
-- checksum: ae12b93bad68cf9174e347ffbb4179869174a96d5fd423bb55375f0a7dbb68a0
+- kind: feat
+- message: Add certificate issuance records
+- checksum: 5f2e3aad87e24a9a77865fc444e985cc40d126e6adb2259a5fee26be6670521e
