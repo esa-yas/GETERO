@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9480
-- when: 2023-07-17T16:59:02Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 9481
+- when: 2023-07-17T18:08:05Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: feat
-- message: Add lesson progress tracking
-- checksum: c6bc9fef9b285202ff6385d0b36770a90770f7c6064b4ddbd3c6e1a5e3979442
+- kind: fix
+- message: fix: Fix CRM search pagination total count behind feature flag
+- checksum: e302a5afe7c82eefff4a1aa1262cc57e709580f0e589ad11b065efe2964fb9c5
