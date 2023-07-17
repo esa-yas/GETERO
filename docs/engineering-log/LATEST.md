@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9470
-- when: 2023-07-17T14:26:17Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 9471
+- when: 2023-07-17T14:31:49Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Update API docs for project time entries
-- checksum: aaf1ec262dfb5db246ddde7bd59ae015298be4ca6c092c297d43f02c26797036
+- kind: chore
+- message: chore: Update React Query defaults for stale times
+- checksum: aa8078cef89cd878593a89cd5e8a91adff7c0a3213e7f63832b332f7f30049f8
