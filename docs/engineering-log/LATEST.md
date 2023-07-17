@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9472
-- when: 2023-07-17T15:07:10Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 9473
+- when: 2023-07-17T15:08:18Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add lead capture and qualification workflow across packages
-- checksum: 6e2a35c308d3b16b139ee9c2dadc562bc42bf207569e07df716434b09651857a
+- kind: fix
+- message: Fix CRM search pagination total count
+- checksum: b3f892444e70823d3dfcd6b38f85082a6df352d556db985cabe1a23f9ed9b5b6
