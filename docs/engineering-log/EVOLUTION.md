@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9500 / 37897
+Progress: 9501 / 37897
 
-- `2023-07-17T02:00:56Z` — **Marcus Webb**: security: Validate webhook secret length requirements after incident review
 - `2023-07-17T07:10:57Z` — **Grace Osei**: Add course enrollment integration coverage for multi-tenant path
 - `2023-07-17T08:04:55Z` — **Riley Brooks**: Refactor CRM repositories for tenant scoping
 - `2023-07-17T08:41:07Z` — **Ava Chen**: Add integration tests for lead conversion in API gateway
@@ -44,3 +43,4 @@ Progress: 9500 / 37897
 - `2023-07-18T08:23:39Z` — **Jonah Blake**: Align ESLint rules across packages with better error codes
 - `2023-07-18T08:31:42Z` — **Elena Rossi**: Expand roadmap for education module epics after incident review
 - `2023-07-18T09:30:15Z` — **Diego Alvarez**: fix: Fix task assignee unique constraint clash
+- `2023-07-18T09:33:50Z` — **Marcus Webb**: Document LMS certificate generation rules

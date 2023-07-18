@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9500
-- when: 2023-07-18T09:30:15Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 9501
+- when: 2023-07-18T09:33:50Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix task assignee unique constraint clash
-- checksum: 36ad80f17c3411288eff395953ecdae434d52a2bb670e42f299e5e737224297c
+- kind: docs
+- message: Document LMS certificate generation rules
+- checksum: 69cd1fa70e0136db83e7fcc8e24f0bc62da5a455209275eee44cc9eae803fda7
