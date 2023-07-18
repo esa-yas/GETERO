@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9490
-- when: 2023-07-18T00:18:08Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 9491
+- when: 2023-07-18T02:19:51Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: refactor
-- message: Normalize list DTO mappers across modules with better error codes
-- checksum: 08231d2582bfcd6e9dbea1b738509f0b13deebe30b577c3a26eb80a330e575d3
+- kind: fix
+- message: fix: Fix WebSocket reconnect storm on mobile networks
+- checksum: 01d996d89aa7a74e892897c9b84fb118353476a9ddb24df159317dd7128b6f62
