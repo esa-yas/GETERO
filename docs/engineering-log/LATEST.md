@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9492
-- when: 2023-07-18T03:56:17Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 9493
+- when: 2023-07-18T04:43:58Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: feat
-- message: Add sprint planning entities with better error codes
-- checksum: a2a0414fbea478d6ed9d66ceba0f155688d6f9c9e16d0fa2e04226c4e30608cd
+- kind: test
+- message: Add leave approval workflow tests
+- checksum: 0f52ec1999ab97b55a533cf43bc2fdb7d867053cbdfc937331313c3dc7e32d94
