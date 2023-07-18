@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9511
-- when: 2023-07-18T12:37:23Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 9512
+- when: 2023-07-18T12:42:16Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add employee goals and check-ins after incident review
-- checksum: db4bcb83d8bfa129f7a9a4a2de8425f313a28032cf3c537fb587ac5ba03669b4
+- message: Add LMS course and lesson schema for multi-tenant path
+- checksum: 566624ee958735c16c8232568d188c2a3f0e67d68bc1d3436366b0713e50f997
