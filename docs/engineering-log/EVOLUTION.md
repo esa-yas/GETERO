@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9524 / 37897
+Progress: 9525 / 37897
 
-- `2023-07-17T19:24:54Z` — **Sofia Park**: Improve database indexing strategy for CRM
 - `2023-07-17T19:44:48Z` — **Noah Okonkwo**: Add certificate issuance records
 - `2023-07-17T20:36:22Z` — **Hannah Lind**: fix: Fix sprint date validation when overlapping
 - `2023-07-17T20:51:30Z` — **Hannah Lind**: Align ESLint rules across packages
@@ -44,3 +43,4 @@ Progress: 9524 / 37897
 - `2023-07-18T17:08:44Z` — **Noah Okonkwo**: Add course enrollment integration coverage after incident review
 - `2023-07-18T17:56:57Z` — **Marcus Webb**: Update API docs for project time entries behind feature flag
 - `2023-07-18T18:22:38Z` — **Hannah Lind**: test: Add contract validation schema tests
+- `2023-07-18T19:20:55Z` — **Priya Nair**: fix: Fix WebSocket reconnect storm on mobile networks (#1525)
