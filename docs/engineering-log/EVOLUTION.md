@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9493 / 37897
+Progress: 9494 / 37897
 
-- `2023-07-16T09:27:21Z` — **Noah Okonkwo**: Restrict role assignment to org admins
 - `2023-07-16T09:55:17Z` — **Diego Alvarez**: Cache dashboard KPI partial aggregates
 - `2023-07-16T10:54:43Z` — **Priya Nair**: test: Add course enrollment integration coverage across packages
 - `2023-07-16T12:10:18Z` — **Amira Hassan**: test: Add project kanban move regression tests
@@ -44,3 +43,4 @@ Progress: 9493 / 37897
 - `2023-07-18T02:19:51Z` — **Noah Okonkwo**: fix: Fix WebSocket reconnect storm on mobile networks
 - `2023-07-18T03:56:17Z` — **Leo Petrov**: Add sprint planning entities with better error codes
 - `2023-07-18T04:43:58Z` — **Jonah Blake**: Add leave approval workflow tests
+- `2023-07-18T07:22:01Z` — **Amira Hassan**: security: Audit log permission grant/revoke events for multi-tenant path
