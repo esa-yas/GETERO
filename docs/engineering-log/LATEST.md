@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9522
-- when: 2023-07-18T17:08:44Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 9523
+- when: 2023-07-18T17:56:57Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: test
-- message: Add course enrollment integration coverage after incident review
-- checksum: 504fe1d4cb033bff8f4daf0e09449f492229580824cc9c62d0c09589d1d40ed0
+- kind: docs
+- message: Update API docs for project time entries behind feature flag
+- checksum: 00aca9548786151b07b669e9dc7f0570e976260f19163ecbc1d5e7685f5d821f
