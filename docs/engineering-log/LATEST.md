@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9528
-- when: 2023-07-18T20:12:38Z
+- commit_index: 9529
+- when: 2023-07-18T20:20:36Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: test
-- message: Add contract validation schema tests (#1528)
-- checksum: 01424ee84d7ac92b54608d18b60d1f6c026362572137524f152aafd25f795a70
+- kind: fix
+- message: Fix WebSocket reconnect storm on mobile networks after incident review
+- checksum: 5649cbe2995bed2115ecba8dc1c11b7850e8da4cc6d5a8e1c193c24151eb18ae
