@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9509
-- when: 2023-07-18T12:20:51Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 9510
+- when: 2023-07-18T12:22:47Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add task comments and mentions
-- checksum: 0fcb2aa170ce7a1611a5bb9d8bd3f203523845ff55436af214ce42893124819a
+- kind: docs
+- message: Add HR leave policy configuration guide after incident review
+- checksum: 31996fa4e7dde07640088267e40da91709d59549d1cc04696c0fa098065f1b93
