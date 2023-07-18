@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9497
-- when: 2023-07-18T08:04:42Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 9498
+- when: 2023-07-18T08:23:39Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix sprint date validation when overlapping
-- checksum: 938216e9e6c4db536533938db796ba13dcaa02e808390bdf3c788c284cc71058
+- kind: chore
+- message: Align ESLint rules across packages with better error codes
+- checksum: 21076e1aa1a4af0c7b6cd444c190836d6f0e2e572352677bcc47bdebcda38fe0
