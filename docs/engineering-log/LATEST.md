@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9494
-- when: 2023-07-18T07:22:01Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 9495
+- when: 2023-07-18T07:23:46Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
 - kind: security
-- message: security: Audit log permission grant/revoke events for multi-tenant path
-- checksum: 01d1e7b21317e09bf2b3819542e80267378987d862d33d98b8bd6ea37b8f0a63
+- message: Audit log permission grant/revoke events (#1495)
+- checksum: ff50e00df57742472fd1ff46d9b5c7d08495391ab36937358453bdb5d25962aa
