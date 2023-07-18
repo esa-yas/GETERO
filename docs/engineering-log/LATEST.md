@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9520
-- when: 2023-07-18T16:35:52Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 9521
+- when: 2023-07-18T16:43:35Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix soft-deleted customers appearing in search after incident review
-- checksum: 7e7ecb973f0db4ffd7866fec0b2e3269e41263751ff43f0629dedde7fac86f64
+- kind: test
+- message: Expand CRM customer search unit tests
+- checksum: d151d9b77775816a023589940c04aa1016f63e17b53ed50f8651b2e4f1cdd708
