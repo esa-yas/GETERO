@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9514
-- when: 2023-07-18T13:33:09Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 9515
+- when: 2023-07-18T13:45:16Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add employee profile linked to users in API gateway
-- checksum: 10e12133698594c92b70b8559a9038504d0a13506b549e764bf965742dbc1992
+- kind: fix
+- message: Fix course enrollment capacity race
+- checksum: 09b46251310bd2ba9680e19ea6bea2fdfddefcb16b64a13b5ba0935c28460180
