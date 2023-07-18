@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9489
-- when: 2023-07-17T21:56:53Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 9490
+- when: 2023-07-18T00:18:08Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
 - kind: refactor
-- message: refactor: Normalize list DTO mappers across modules for multi-tenant path
-- checksum: 145ac8a198705acf017b51b0abb7c8b0b96e8303c37cfd9e20ac0437958f2a13
+- message: Normalize list DTO mappers across modules with better error codes
+- checksum: 08231d2582bfcd6e9dbea1b738509f0b13deebe30b577c3a26eb80a330e575d3
