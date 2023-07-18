@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9506
-- when: 2023-07-18T11:00:49Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 9507
+- when: 2023-07-18T11:09:49Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix WebSocket reconnect storm on mobile networks behind feature flag
-- checksum: 8e34ac6f011e9e83187f92f17121d32c0584215f21d537593851adea40193115
+- kind: refactor
+- message: Extract project permission checks shared helper in API gateway
+- checksum: db6885b6819481adde88b1146567bf8a0b79250a6b0db506ee9e472146d0ef54
