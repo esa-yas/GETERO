@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9525
-- when: 2023-07-18T19:20:55Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 9526
+- when: 2023-07-18T19:46:37Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix WebSocket reconnect storm on mobile networks (#1525)
-- checksum: 810dcbe65b41494e90555c9a46f8375a00b4aa776e4369ff768db9cb332ac7be
+- kind: feat
+- message: Add milestone tracking for projects
+- checksum: 05caa9fc2489fe6a830f114ae802d7eafb6331d1e6fcf4aa4995da4026aecf77
