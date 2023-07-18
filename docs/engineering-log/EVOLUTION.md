@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9529 / 37897
+Progress: 9530 / 37897
 
-- `2023-07-18T00:18:08Z` — **Amira Hassan**: Normalize list DTO mappers across modules with better error codes
 - `2023-07-18T02:19:51Z` — **Noah Okonkwo**: fix: Fix WebSocket reconnect storm on mobile networks
 - `2023-07-18T03:56:17Z` — **Leo Petrov**: Add sprint planning entities with better error codes
 - `2023-07-18T04:43:58Z` — **Jonah Blake**: Add leave approval workflow tests
@@ -44,3 +43,4 @@ Progress: 9529 / 37897
 - `2023-07-18T20:03:56Z` — **Riley Brooks**: refactor: Simplify LMS progress calculation pipeline across packages
 - `2023-07-18T20:12:38Z` — **Diego Alvarez**: Add contract validation schema tests (#1528)
 - `2023-07-18T20:20:36Z` — **Diego Alvarez**: Fix WebSocket reconnect storm on mobile networks after incident review
+- `2023-07-18T20:43:44Z` — **Amira Hassan**: Add course enrollment integration coverage (#1530)

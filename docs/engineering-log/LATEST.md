@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9529
-- when: 2023-07-18T20:20:36Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 9530
+- when: 2023-07-18T20:43:44Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix WebSocket reconnect storm on mobile networks after incident review
-- checksum: 5649cbe2995bed2115ecba8dc1c11b7850e8da4cc6d5a8e1c193c24151eb18ae
+- kind: test
+- message: Add course enrollment integration coverage (#1530)
+- checksum: 3dcc47f2a0f71c2c98c63d49b91ae6d31bb77efdf3e0046b637d8b12112192e7
