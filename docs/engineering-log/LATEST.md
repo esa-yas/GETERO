@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9510
-- when: 2023-07-18T12:22:47Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 9511
+- when: 2023-07-18T12:37:23Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: docs
-- message: Add HR leave policy configuration guide after incident review
-- checksum: 31996fa4e7dde07640088267e40da91709d59549d1cc04696c0fa098065f1b93
+- kind: feat
+- message: feat: Add employee goals and check-ins after incident review
+- checksum: db4bcb83d8bfa129f7a9a4a2de8425f313a28032cf3c537fb587ac5ba03669b4
