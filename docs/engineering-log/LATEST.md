@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9491
-- when: 2023-07-18T02:19:51Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 9492
+- when: 2023-07-18T03:56:17Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix WebSocket reconnect storm on mobile networks
-- checksum: 01d996d89aa7a74e892897c9b84fb118353476a9ddb24df159317dd7128b6f62
+- kind: feat
+- message: Add sprint planning entities with better error codes
+- checksum: a2a0414fbea478d6ed9d66ceba0f155688d6f9c9e16d0fa2e04226c4e30608cd
