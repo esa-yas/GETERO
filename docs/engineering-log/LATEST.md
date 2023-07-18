@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9496
-- when: 2023-07-18T07:34:43Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 9497
+- when: 2023-07-18T08:04:42Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add notification center scaffolding (#1496)
-- checksum: c26ffd0bf7c5dd9effe345157ba576b649d69bf5cbcd2d2b6f4f0e84e1a0572f
+- kind: fix
+- message: Fix sprint date validation when overlapping
+- checksum: 938216e9e6c4db536533938db796ba13dcaa02e808390bdf3c788c284cc71058

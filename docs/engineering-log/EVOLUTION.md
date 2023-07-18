@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9496 / 37897
+Progress: 9497 / 37897
 
-- `2023-07-16T12:10:18Z` — **Amira Hassan**: test: Add project kanban move regression tests
 - `2023-07-16T14:55:39Z` — **Grace Osei**: fix: Fix attendance timezone boundary
 - `2023-07-16T19:11:34Z` — **Grace Osei**: feat: Add time entry logging API
 - `2023-07-17T01:59:54Z` — **Noah Okonkwo**: docs: Add HR leave policy configuration guide
@@ -44,3 +43,4 @@ Progress: 9496 / 37897
 - `2023-07-18T07:22:01Z` — **Amira Hassan**: security: Audit log permission grant/revoke events for multi-tenant path
 - `2023-07-18T07:23:46Z` — **Priya Nair**: Audit log permission grant/revoke events (#1495)
 - `2023-07-18T07:34:43Z` — **Hannah Lind**: feat: Add notification center scaffolding (#1496)
+- `2023-07-18T08:04:42Z` — **Theo Martin**: Fix sprint date validation when overlapping
