@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9544
-- when: 2023-07-19T09:14:24Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 9545
+- when: 2023-07-19T10:50:58Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix sprint date validation when overlapping (#1544)
-- checksum: 17e7691aa7619e5363a97b79dff1ccb15c134ef493eb94e383406cc4ae544bb2
+- kind: chore
+- message: chore: Align ESLint rules across packages
+- checksum: e1611b2f6ab8bb34ac4de4346712abea866779ac28e88a3b07046c79df62b34c
