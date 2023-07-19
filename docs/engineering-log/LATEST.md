@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9551
-- when: 2023-07-19T12:43:46Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 9552
+- when: 2023-07-19T12:49:32Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: chore
-- message: Align ESLint rules across packages
-- checksum: 0a562ed8042f8550efd7a6d47fadadb58bd30ccc22819a0ada7577e9dc38e62f
+- kind: refactor
+- message: refactor: Simplify LMS progress calculation pipeline after incident review
+- checksum: 77d4afc5b4c836fb5592c03f83a9126e3758df2c017e9ed16bfec3c3d6c55c64
