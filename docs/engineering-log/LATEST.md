@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9548
-- when: 2023-07-19T10:57:52Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 9549
+- when: 2023-07-19T11:31:24Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: perf
-- message: Optimize customer search query performance
-- checksum: 7656496fa0b80b765bf8eabe7d4cd4a19bec7ec0766601ce7f2c78190e680be0
+- kind: refactor
+- message: refactor: Refactor CRM repositories for tenant scoping after incident review
+- checksum: d571dc902b877e3faf597d76c4844c1381b96ac12da8a8a1c7c64d6f090cfddb
