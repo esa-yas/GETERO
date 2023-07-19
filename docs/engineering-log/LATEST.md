@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9547
-- when: 2023-07-19T10:56:43Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 9548
+- when: 2023-07-19T10:57:52Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix sprint date validation when overlapping
-- checksum: 23d9257e645f20ca99ebe5ec36965be58a0ba31af15beed4d77497bd79de5103
+- kind: perf
+- message: Optimize customer search query performance
+- checksum: 7656496fa0b80b765bf8eabe7d4cd4a19bec7ec0766601ce7f2c78190e680be0
