@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9546
-- when: 2023-07-19T10:56:11Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 9547
+- when: 2023-07-19T10:56:43Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add leave approval workflow tests
-- checksum: c4e0e11d4f563366b22ba2b1caa0f7717d6f2bf6eeee53117af8f3f2d4872336
+- kind: fix
+- message: fix: Fix sprint date validation when overlapping
+- checksum: 23d9257e645f20ca99ebe5ec36965be58a0ba31af15beed4d77497bd79de5103
