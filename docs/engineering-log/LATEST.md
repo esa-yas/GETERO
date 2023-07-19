@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9560
-- when: 2023-07-19T17:14:16Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 9561
+- when: 2023-07-19T17:18:16Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: feat
-- message: Add CRM customer profile model for multi-tenant path
-- checksum: e710a8daf8217038f6d46f6d42f1e7f62f99e64673c1938786c60e9d7cde46be
+- kind: fix
+- message: fix: Fix task assignee unique constraint clash
+- checksum: dda3b67f31be6a9740bd4c963f880e67e49e505506250a8642b11bd3bc8eabab
