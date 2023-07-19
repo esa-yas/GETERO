@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9567
-- when: 2023-07-19T21:38:12Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 9568
+- when: 2023-07-19T21:50:57Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: test
-- message: Add course enrollment integration coverage
-- checksum: fd13ef77e9780be76f041ff76150c502ef2b16ea5b07c9a28bd736e868e331b8
+- kind: security
+- message: Restrict role assignment to org admins across packages
+- checksum: 2c6d7634a50535664452e1ead98d1fa08ab112e3a647b5700e64c3b4f8c00819
