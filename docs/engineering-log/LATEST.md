@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9539
-- when: 2023-07-19T07:24:21Z
+- commit_index: 9540
+- when: 2023-07-19T08:00:27Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: test
-- message: Add leave approval workflow tests with better error codes
-- checksum: 194b74a108bbd82195114e38bcda6309367250417df0440e5811840570b90b9d
+- kind: docs
+- message: docs: Expand roadmap for education module epics with better error codes
+- checksum: 64a1362ffcc14d270dc67573cc477b32fc8aac20ebdd8cec09554a571c8ac3f7
