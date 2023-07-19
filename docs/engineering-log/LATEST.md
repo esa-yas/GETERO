@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9563
-- when: 2023-07-19T17:42:20Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 9564
+- when: 2023-07-19T18:18:32Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add API key management for integrations
-- checksum: 92ad47ba844616b694d684d21ff8a16e55b877b7d178d0bc01fe4e8f838173bd
+- kind: refactor
+- message: refactor: Extract project permission checks shared helper for multi-tenant path
+- checksum: ab000af3a7eff5028b3db4fb4683e3479ccdb385651a8a3551dbc02174dff121
