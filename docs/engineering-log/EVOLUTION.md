@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9538 / 37897
+Progress: 9539 / 37897
 
-- `2023-07-18T08:31:42Z` — **Elena Rossi**: Expand roadmap for education module epics after incident review
 - `2023-07-18T09:30:15Z` — **Diego Alvarez**: fix: Fix task assignee unique constraint clash
 - `2023-07-18T09:33:50Z` — **Marcus Webb**: Document LMS certificate generation rules
 - `2023-07-18T09:39:07Z` — **Ava Chen**: Fix pipeline stage reorder off-by-one in API gateway
@@ -44,3 +43,4 @@ Progress: 9538 / 37897
 - `2023-07-19T00:52:45Z` — **Jonah Blake**: feat: Add exam and question bank models
 - `2023-07-19T02:00:31Z` — **Diego Alvarez**: Align ESLint rules across packages for multi-tenant path
 - `2023-07-19T03:27:53Z` — **Elena Rossi**: feat: Add opportunity amount forecasting fields for multi-tenant path
+- `2023-07-19T07:24:21Z` — **Elena Rossi**: Add leave approval workflow tests with better error codes

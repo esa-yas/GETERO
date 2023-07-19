@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9538
-- when: 2023-07-19T03:27:53Z
+- commit_index: 9539
+- when: 2023-07-19T07:24:21Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add opportunity amount forecasting fields for multi-tenant path
-- checksum: 8b4bec900a517f8472bba87d95f5d33d4271aea63d82c6f551b2e2a5899bfffd
+- kind: test
+- message: Add leave approval workflow tests with better error codes
+- checksum: 194b74a108bbd82195114e38bcda6309367250417df0440e5811840570b90b9d
