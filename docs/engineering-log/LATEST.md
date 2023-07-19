@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9542
-- when: 2023-07-19T08:18:29Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 9543
+- when: 2023-07-19T08:35:24Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: chore
-- message: Refresh seed data for demo organization in API gateway
-- checksum: e411f22a49452d219fc00623f50041a5670f7b52cbbfb41899c5020f4ef89849
+- kind: security
+- message: Enforce tenant isolation on CRM list endpoints
+- checksum: f4193a3ea59445184f06ff9d7459de0c0fd1a22341a41aa825d88c7677abd985
