@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9553
-- when: 2023-07-19T13:35:31Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 9554
+- when: 2023-07-19T13:36:25Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
 - kind: chore
-- message: Align ESLint rules across packages
-- checksum: 97bda3434ded041760b5fc5b9e6889766e60e46d228c305e33da70b3d70c65ae
+- message: chore: Update React Query defaults for stale times after incident review
+- checksum: e65766e9a2ee8602a28fbf575c1e7be6f52c4e7c8583fde6a7816673b6d35205
