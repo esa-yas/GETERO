@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9557
-- when: 2023-07-19T14:35:26Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 9558
+- when: 2023-07-19T14:53:28Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: test
-- message: test: Expand CRM customer search unit tests
-- checksum: 6e5a902f621eb291f7db85246057ff3218fd9ee934f00b3e8e95b6b635d66a04
+- kind: chore
+- message: Update React Query defaults for stale times in API gateway
+- checksum: 398442ee1febf10ac79c3ab7d0a18d97531120d7cdca695818aa187eafb472f6
