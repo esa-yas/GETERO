@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9543
-- when: 2023-07-19T08:35:24Z
+- commit_index: 9544
+- when: 2023-07-19T09:14:24Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: security
-- message: Enforce tenant isolation on CRM list endpoints
-- checksum: f4193a3ea59445184f06ff9d7459de0c0fd1a22341a41aa825d88c7677abd985
+- kind: fix
+- message: fix: Fix sprint date validation when overlapping (#1544)
+- checksum: 17e7691aa7619e5363a97b79dff1ccb15c134ef493eb94e383406cc4ae544bb2
