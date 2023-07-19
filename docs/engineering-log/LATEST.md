@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9535
-- when: 2023-07-19T00:25:14Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 9536
+- when: 2023-07-19T00:52:45Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
 - kind: feat
-- message: Add deal tracking activity timeline for multi-tenant path
-- checksum: 2e3e653410f17a2e0f6b85a11b1099a38664d4e37ed960f41f107a9196ac53f4
+- message: feat: Add exam and question bank models
+- checksum: 525260872eb30e3c275bcda96593095821309ad589f2e89e180337025da57e21

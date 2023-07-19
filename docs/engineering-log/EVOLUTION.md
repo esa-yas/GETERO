@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9535 / 37897
+Progress: 9536 / 37897
 
-- `2023-07-18T07:34:43Z` — **Hannah Lind**: feat: Add notification center scaffolding (#1496)
 - `2023-07-18T08:04:42Z` — **Theo Martin**: Fix sprint date validation when overlapping
 - `2023-07-18T08:23:39Z` — **Jonah Blake**: Align ESLint rules across packages with better error codes
 - `2023-07-18T08:31:42Z` — **Elena Rossi**: Expand roadmap for education module epics after incident review
@@ -44,3 +43,4 @@ Progress: 9535 / 37897
 - `2023-07-18T21:49:12Z` — **Jonah Blake**: fix: Fix pipeline stage reorder off-by-one after incident review
 - `2023-07-18T22:49:35Z` — **Diego Alvarez**: feat: Add attendance clock-in/out endpoints behind feature flag
 - `2023-07-19T00:25:14Z` — **Hannah Lind**: Add deal tracking activity timeline for multi-tenant path
+- `2023-07-19T00:52:45Z` — **Jonah Blake**: feat: Add exam and question bank models
