@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9550
-- when: 2023-07-19T12:11:46Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 9551
+- when: 2023-07-19T12:43:46Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: feat
-- message: Add LMS course and lesson schema
-- checksum: 3c2700a41f5a978241443b7a30e62b472f22bc45eca6cfab32425ad2857faf3a
+- kind: chore
+- message: Align ESLint rules across packages
+- checksum: 0a562ed8042f8550efd7a6d47fadadb58bd30ccc22819a0ada7577e9dc38e62f
