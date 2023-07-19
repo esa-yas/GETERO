@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9558
-- when: 2023-07-19T14:53:28Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 9559
+- when: 2023-07-19T15:59:14Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: chore
-- message: Update React Query defaults for stale times in API gateway
-- checksum: 398442ee1febf10ac79c3ab7d0a18d97531120d7cdca695818aa187eafb472f6
+- kind: feat
+- message: feat: Add notification center scaffolding
+- checksum: 66c913f97544a6f234ef6d37e8b4bfad39b6a4462de195a167fe8e97f08ee6fe

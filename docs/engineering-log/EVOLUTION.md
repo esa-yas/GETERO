@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9558 / 37897
+Progress: 9559 / 37897
 
-- `2023-07-18T16:02:08Z` — **Kai Nakamura**: security: Enforce tenant isolation on CRM list endpoints
 - `2023-07-18T16:35:52Z` — **Riley Brooks**: Fix soft-deleted customers appearing in search after incident review
 - `2023-07-18T16:43:35Z` — **Jonah Blake**: Expand CRM customer search unit tests
 - `2023-07-18T17:08:44Z` — **Noah Okonkwo**: Add course enrollment integration coverage after incident review
@@ -44,3 +43,4 @@ Progress: 9558 / 37897
 - `2023-07-19T14:15:20Z` — **Elena Rossi**: feat: Add lesson progress tracking for multi-tenant path
 - `2023-07-19T14:35:26Z` — **Elena Rossi**: test: Expand CRM customer search unit tests
 - `2023-07-19T14:53:28Z` — **Marcus Webb**: Update React Query defaults for stale times in API gateway
+- `2023-07-19T15:59:14Z` — **Riley Brooks**: feat: Add notification center scaffolding
