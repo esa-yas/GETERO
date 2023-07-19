@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9545 / 37897
+Progress: 9546 / 37897
 
-- `2023-07-18T11:00:49Z` — **Leo Petrov**: fix: Fix WebSocket reconnect storm on mobile networks behind feature flag
 - `2023-07-18T11:09:49Z` — **Diego Alvarez**: Extract project permission checks shared helper in API gateway
 - `2023-07-18T12:05:32Z` — **Ava Chen**: chore: Bump Fastify and security-related plugins after incident review
 - `2023-07-18T12:20:51Z` — **Leo Petrov**: feat: Add task comments and mentions
@@ -44,3 +43,4 @@ Progress: 9545 / 37897
 - `2023-07-19T08:35:24Z` — **Marcus Webb**: Enforce tenant isolation on CRM list endpoints
 - `2023-07-19T09:14:24Z` — **Marcus Webb**: fix: Fix sprint date validation when overlapping (#1544)
 - `2023-07-19T10:50:58Z` — **Amira Hassan**: chore: Align ESLint rules across packages
+- `2023-07-19T10:56:11Z` — **Theo Martin**: test: Add leave approval workflow tests

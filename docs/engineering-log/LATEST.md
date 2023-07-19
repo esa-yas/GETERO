@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9545
-- when: 2023-07-19T10:50:58Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 9546
+- when: 2023-07-19T10:56:11Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Align ESLint rules across packages
-- checksum: e1611b2f6ab8bb34ac4de4346712abea866779ac28e88a3b07046c79df62b34c
+- kind: test
+- message: test: Add leave approval workflow tests
+- checksum: c4e0e11d4f563366b22ba2b1caa0f7717d6f2bf6eeee53117af8f3f2d4872336
