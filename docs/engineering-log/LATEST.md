@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9549
-- when: 2023-07-19T11:31:24Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 9550
+- when: 2023-07-19T12:11:46Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Refactor CRM repositories for tenant scoping after incident review
-- checksum: d571dc902b877e3faf597d76c4844c1381b96ac12da8a8a1c7c64d6f090cfddb
+- kind: feat
+- message: Add LMS course and lesson schema
+- checksum: 3c2700a41f5a978241443b7a30e62b472f22bc45eca6cfab32425ad2857faf3a
