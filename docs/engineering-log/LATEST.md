@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9575
-- when: 2023-07-20T08:54:04Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 9576
+- when: 2023-07-20T11:46:44Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Normalize list DTO mappers across modules across packages
-- checksum: 41e4310c350dc1300231b433faabab284eb3844d3df953981232d783ae528a76
+- kind: feat
+- message: Add project and task domain models behind feature flag
+- checksum: bf2d5c45e9179b69716c2cf4350f2322ca41546830af2f468a2f5fe0a098dbd7
