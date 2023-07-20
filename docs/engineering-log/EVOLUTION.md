@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9570 / 37897
+Progress: 9571 / 37897
 
-- `2023-07-18T20:50:46Z` — **Leo Petrov**: test: Add leave approval workflow tests (#1531)
 - `2023-07-18T20:53:27Z` — **Jonah Blake**: Document CRM pipeline stage contracts
 - `2023-07-18T21:49:12Z` — **Jonah Blake**: fix: Fix pipeline stage reorder off-by-one after incident review
 - `2023-07-18T22:49:35Z` — **Diego Alvarez**: feat: Add attendance clock-in/out endpoints behind feature flag
@@ -44,3 +43,4 @@ Progress: 9570 / 37897
 - `2023-07-19T21:50:57Z` — **Noah Okonkwo**: Restrict role assignment to org admins across packages
 - `2023-07-20T06:05:12Z` — **Noah Okonkwo**: fix: Fix task assignee unique constraint clash across packages
 - `2023-07-20T07:07:38Z` — **Elena Rossi**: chore: Upgrade Prisma and regenerate client behind feature flag
+- `2023-07-20T07:08:29Z` — **Elena Rossi**: test: Expand CRM customer search unit tests
