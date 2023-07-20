@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9574
-- when: 2023-07-20T08:30:34Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 9575
+- when: 2023-07-20T08:54:04Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix WebSocket reconnect storm on mobile networks in API gateway
-- checksum: fbe8fa442ffe314b6ea1088c08fdbdb11edc97ae6878bc00abc43c7b2ec279db
+- kind: refactor
+- message: refactor: Normalize list DTO mappers across modules across packages
+- checksum: 41e4310c350dc1300231b433faabab284eb3844d3df953981232d783ae528a76
