@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9588
-- when: 2023-07-20T15:09:40Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 9589
+- when: 2023-07-20T15:30:28Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: perf
-- message: Optimize customer search query performance behind feature flag
-- checksum: 0f9389b54d2ecb122cfdd00181e8af65d1b5d7f670fc4c40647c98666eb929ca
+- kind: test
+- message: test: Add leave approval workflow tests (#1589)
+- checksum: 7784d85b67a6bc174aaea4122f9401046c733632ab7661b8682709e87ade7447
