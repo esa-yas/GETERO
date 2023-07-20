@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9571
-- when: 2023-07-20T07:08:29Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 9572
+- when: 2023-07-20T08:01:41Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
 - kind: test
-- message: test: Expand CRM customer search unit tests
-- checksum: 2faac6d8e7f11cc5833dc55e54002e75255e12929f3d53c768818bee5dd4d4bb
+- message: test: Add integration tests for lead conversion behind feature flag
+- checksum: f01927235c0f2f7f0cfff5ca387f882351f95942097ffe2eb3d4d84068baed82
