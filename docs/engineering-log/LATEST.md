@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9593
-- when: 2023-07-20T19:29:23Z
+- commit_index: 9594
+- when: 2023-07-20T23:50:59Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: test
-- message: Add project kanban move regression tests in API gateway
-- checksum: 0a0dcf69ebfa0790b72578520b0dfde7c570dd711ca15d52905057306bc85af6
+- kind: fix
+- message: fix: Fix file upload MIME allowlist bypass for multi-tenant path
+- checksum: 254cb4159ed255207eb295323a6583ba39a6bf90cf66fc3a8c18310c081dc1be

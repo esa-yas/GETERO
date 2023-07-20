@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9593 / 37897
+Progress: 9594 / 37897
 
-- `2023-07-19T13:36:25Z` — **Ava Chen**: chore: Update React Query defaults for stale times after incident review
 - `2023-07-19T14:12:15Z` — **Ava Chen**: refactor: Split HR module into attendance and leave services for multi-tenant path
 - `2023-07-19T14:15:20Z` — **Elena Rossi**: feat: Add lesson progress tracking for multi-tenant path
 - `2023-07-19T14:35:26Z` — **Elena Rossi**: test: Expand CRM customer search unit tests
@@ -44,3 +43,4 @@ Progress: 9593 / 37897
 - `2023-07-20T16:52:08Z` — **Priya Nair**: Optimize customer search query performance in API gateway
 - `2023-07-20T18:59:06Z` — **Priya Nair**: test: Add project kanban move regression tests
 - `2023-07-20T19:29:23Z` — **Theo Martin**: Add project kanban move regression tests in API gateway
+- `2023-07-20T23:50:59Z` — **Theo Martin**: fix: Fix file upload MIME allowlist bypass for multi-tenant path
