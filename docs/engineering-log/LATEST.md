@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9569
-- when: 2023-07-20T06:05:12Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 9570
+- when: 2023-07-20T07:07:38Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix task assignee unique constraint clash across packages
-- checksum: 1d63f87cd964aaeddab365f4e70cda3bf85fc4448da1ec3e95caba1f85de38e3
+- kind: chore
+- message: chore: Upgrade Prisma and regenerate client behind feature flag
+- checksum: 7a6286ec77f0389dd5cc6ecc034cd1c2b064feec36b2d9768119173628a7d3e4
