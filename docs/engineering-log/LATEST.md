@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9572
-- when: 2023-07-20T08:01:41Z
+- commit_index: 9573
+- when: 2023-07-20T08:26:13Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add integration tests for lead conversion behind feature flag
-- checksum: f01927235c0f2f7f0cfff5ca387f882351f95942097ffe2eb3d4d84068baed82
+- kind: docs
+- message: docs: Document CRM pipeline stage contracts (#1573)
+- checksum: 1ffa48e703bc7e6a9248719784cc548ddc40f03b677fea9605de3205b78d5605
