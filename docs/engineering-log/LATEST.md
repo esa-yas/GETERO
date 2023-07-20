@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9573
-- when: 2023-07-20T08:26:13Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 9574
+- when: 2023-07-20T08:30:34Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Document CRM pipeline stage contracts (#1573)
-- checksum: 1ffa48e703bc7e6a9248719784cc548ddc40f03b677fea9605de3205b78d5605
+- kind: fix
+- message: fix: Fix WebSocket reconnect storm on mobile networks in API gateway
+- checksum: fbe8fa442ffe314b6ea1088c08fdbdb11edc97ae6878bc00abc43c7b2ec279db
