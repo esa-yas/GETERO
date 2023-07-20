@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9581
-- when: 2023-07-20T13:48:46Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 9582
+- when: 2023-07-20T13:51:24Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix attendance timezone boundary
-- checksum: 319c30bf683cc58598b290af950d135f578e0fecf43b990aae63cd8e320871c8
+- kind: security
+- message: security: Validate webhook secret length requirements
+- checksum: e578abf25ca618f3d9d521a435207b92377c777a67721c51c29507d3155ec575
