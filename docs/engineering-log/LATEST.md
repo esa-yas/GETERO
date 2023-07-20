@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9587
-- when: 2023-07-20T15:04:00Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 9588
+- when: 2023-07-20T15:09:40Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix CRM search pagination total count behind feature flag
-- checksum: 00945d893019a8d28c87c3b7bddac85ef86919c5213782fcb322184b2048fd48
+- kind: perf
+- message: Optimize customer search query performance behind feature flag
+- checksum: 0f9389b54d2ecb122cfdd00181e8af65d1b5d7f670fc4c40647c98666eb929ca
