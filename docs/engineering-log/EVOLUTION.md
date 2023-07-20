@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9585 / 37897
+Progress: 9586 / 37897
 
-- `2023-07-19T10:56:11Z` — **Theo Martin**: test: Add leave approval workflow tests
 - `2023-07-19T10:56:43Z` — **Amira Hassan**: fix: Fix sprint date validation when overlapping
 - `2023-07-19T10:57:52Z` — **Theo Martin**: Optimize customer search query performance
 - `2023-07-19T11:31:24Z` — **Kai Nakamura**: refactor: Refactor CRM repositories for tenant scoping after incident review
@@ -44,3 +43,4 @@ Progress: 9585 / 37897
 - `2023-07-20T14:01:57Z` — **Diego Alvarez**: refactor: Reorganize Fastify plugin registration order
 - `2023-07-20T14:16:34Z` — **Diego Alvarez**: feat: Add certificate issuance records (#1584)
 - `2023-07-20T14:25:38Z` — **Jonah Blake**: chore: Bump Fastify and security-related plugins
+- `2023-07-20T14:28:53Z` — **Jonah Blake**: Add certificate issuance records behind feature flag

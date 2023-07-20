@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9585
-- when: 2023-07-20T14:25:38Z
+- commit_index: 9586
+- when: 2023-07-20T14:28:53Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Bump Fastify and security-related plugins
-- checksum: a47c9df4f1363ede7e71294adaa1d3697cc65c5fbac43b20aff3011e7bb40b5a
+- kind: feat
+- message: Add certificate issuance records behind feature flag
+- checksum: bedc85fc09da7839eb8b829ea18d1d1e042ff570e7e3ba62b6e8d37d419b2d14
