@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9589 / 37897
+Progress: 9590 / 37897
 
-- `2023-07-19T12:11:46Z` — **Sofia Park**: Add LMS course and lesson schema
 - `2023-07-19T12:43:46Z` — **Noah Okonkwo**: Align ESLint rules across packages
 - `2023-07-19T12:49:32Z` — **Sofia Park**: refactor: Simplify LMS progress calculation pipeline after incident review
 - `2023-07-19T13:35:31Z` — **Kai Nakamura**: Align ESLint rules across packages
@@ -44,3 +43,4 @@ Progress: 9589 / 37897
 - `2023-07-20T15:04:00Z` — **Kai Nakamura**: Fix CRM search pagination total count behind feature flag
 - `2023-07-20T15:09:40Z` — **Riley Brooks**: Optimize customer search query performance behind feature flag
 - `2023-07-20T15:30:28Z` — **Theo Martin**: test: Add leave approval workflow tests (#1589)
+- `2023-07-20T15:37:19Z` — **Priya Nair**: fix: Fix exam attempt score rounding
