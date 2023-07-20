@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9568
-- when: 2023-07-19T21:50:57Z
+- commit_index: 9569
+- when: 2023-07-20T06:05:12Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: security
-- message: Restrict role assignment to org admins across packages
-- checksum: 2c6d7634a50535664452e1ead98d1fa08ab112e3a647b5700e64c3b4f8c00819
+- kind: fix
+- message: fix: Fix task assignee unique constraint clash across packages
+- checksum: 1d63f87cd964aaeddab365f4e70cda3bf85fc4448da1ec3e95caba1f85de38e3
