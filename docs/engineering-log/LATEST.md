@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9583
-- when: 2023-07-20T14:01:57Z
+- commit_index: 9584
+- when: 2023-07-20T14:16:34Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Reorganize Fastify plugin registration order
-- checksum: e0b7949b3dafc4eb92b554418378aa387e81d2dece050d727ac5a7031b310437
+- kind: feat
+- message: feat: Add certificate issuance records (#1584)
+- checksum: 51a67bb5fbb20d3fa63c1ebf11abbbe0074149ec6d858cdd15cfc24b49a12930

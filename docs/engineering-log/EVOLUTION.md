@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9583 / 37897
+Progress: 9584 / 37897
 
-- `2023-07-19T09:14:24Z` — **Marcus Webb**: fix: Fix sprint date validation when overlapping (#1544)
 - `2023-07-19T10:50:58Z` — **Amira Hassan**: chore: Align ESLint rules across packages
 - `2023-07-19T10:56:11Z` — **Theo Martin**: test: Add leave approval workflow tests
 - `2023-07-19T10:56:43Z` — **Amira Hassan**: fix: Fix sprint date validation when overlapping
@@ -44,3 +43,4 @@ Progress: 9583 / 37897
 - `2023-07-20T13:48:46Z` — **Marcus Webb**: Fix attendance timezone boundary
 - `2023-07-20T13:51:24Z` — **Jonah Blake**: security: Validate webhook secret length requirements
 - `2023-07-20T14:01:57Z` — **Diego Alvarez**: refactor: Reorganize Fastify plugin registration order
+- `2023-07-20T14:16:34Z` — **Diego Alvarez**: feat: Add certificate issuance records (#1584)
