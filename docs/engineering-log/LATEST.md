@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9579
-- when: 2023-07-20T12:05:38Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 9580
+- when: 2023-07-20T12:12:13Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add webhook endpoint registration
-- checksum: 275923e83ad956db75d0cf156d09d1804ed442ec79c7e8f415e86b7ff71d96a0
+- message: feat: Add learning path composition
+- checksum: a24b045ced3ef59055c4ec9236604d8bfd59cf8041b44c7ef318bd7e9238391f
