@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9580
-- when: 2023-07-20T12:12:13Z
+- commit_index: 9581
+- when: 2023-07-20T13:48:46Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add learning path composition
-- checksum: a24b045ced3ef59055c4ec9236604d8bfd59cf8041b44c7ef318bd7e9238391f
+- kind: fix
+- message: Fix attendance timezone boundary
+- checksum: 319c30bf683cc58598b290af950d135f578e0fecf43b990aae63cd8e320871c8
