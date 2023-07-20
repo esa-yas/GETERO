@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9584
-- when: 2023-07-20T14:16:34Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 9585
+- when: 2023-07-20T14:25:38Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add certificate issuance records (#1584)
-- checksum: 51a67bb5fbb20d3fa63c1ebf11abbbe0074149ec6d858cdd15cfc24b49a12930
+- kind: chore
+- message: chore: Bump Fastify and security-related plugins
+- checksum: a47c9df4f1363ede7e71294adaa1d3697cc65c5fbac43b20aff3011e7bb40b5a
