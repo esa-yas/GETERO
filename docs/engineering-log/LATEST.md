@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9607
-- when: 2023-07-21T13:45:54Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 9608
+- when: 2023-07-21T13:57:51Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Extract project permission checks shared helper after incident review
-- checksum: 7ef0072a654693c3e4631ae26c5c4219547b5e722e0fdb984fec3ee41bceb7af
+- kind: fix
+- message: Fix task assignee unique constraint clash for multi-tenant path
+- checksum: 733dab38819165f3fb609b5b08379bc477d76b0c54e10f1746bdc1756d7dfc81
