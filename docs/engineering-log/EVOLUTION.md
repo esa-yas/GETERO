@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9611 / 37897
+Progress: 9612 / 37897
 
-- `2023-07-20T08:01:41Z` — **Grace Osei**: test: Add integration tests for lead conversion behind feature flag
 - `2023-07-20T08:26:13Z` — **Grace Osei**: docs: Document CRM pipeline stage contracts (#1573)
 - `2023-07-20T08:30:34Z` — **Priya Nair**: fix: Fix WebSocket reconnect storm on mobile networks in API gateway
 - `2023-07-20T08:54:04Z` — **Jonah Blake**: refactor: Normalize list DTO mappers across modules across packages
@@ -44,3 +43,4 @@ Progress: 9611 / 37897
 - `2023-07-21T14:28:16Z` — **Riley Brooks**: fix: Fix attendance timezone boundary behind feature flag
 - `2023-07-21T14:35:59Z` — **Diego Alvarez**: docs: Add HR leave policy configuration guide for multi-tenant path
 - `2023-07-21T14:48:57Z` — **Grace Osei**: Add course enrollment integration coverage behind feature flag
+- `2023-07-21T15:06:46Z` — **Grace Osei**: Fix file upload MIME allowlist bypass with better error codes
