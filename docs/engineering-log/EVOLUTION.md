@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9598 / 37897
+Progress: 9599 / 37897
 
-- `2023-07-19T15:59:14Z` — **Riley Brooks**: feat: Add notification center scaffolding
 - `2023-07-19T17:14:16Z` — **Noah Okonkwo**: Add CRM customer profile model for multi-tenant path
 - `2023-07-19T17:18:16Z` — **Leo Petrov**: fix: Fix task assignee unique constraint clash
 - `2023-07-19T17:19:59Z` — **Leo Petrov**: Document CRM pipeline stage contracts
@@ -44,3 +43,4 @@ Progress: 9598 / 37897
 - `2023-07-21T04:06:33Z` — **Kai Nakamura**: refactor: Simplify LMS progress calculation pipeline
 - `2023-07-21T07:06:16Z` — **Diego Alvarez**: perf: Improve database indexing strategy for CRM after incident review
 - `2023-07-21T07:42:29Z` — **Riley Brooks**: Add project and task domain models
+- `2023-07-21T08:13:59Z` — **Leo Petrov**: chore: Align ESLint rules across packages
