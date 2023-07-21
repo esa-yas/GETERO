@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9609 / 37897
+Progress: 9610 / 37897
 
-- `2023-07-20T07:07:38Z` — **Elena Rossi**: chore: Upgrade Prisma and regenerate client behind feature flag
 - `2023-07-20T07:08:29Z` — **Elena Rossi**: test: Expand CRM customer search unit tests
 - `2023-07-20T08:01:41Z` — **Grace Osei**: test: Add integration tests for lead conversion behind feature flag
 - `2023-07-20T08:26:13Z` — **Grace Osei**: docs: Document CRM pipeline stage contracts (#1573)
@@ -44,3 +43,4 @@ Progress: 9609 / 37897
 - `2023-07-21T13:45:54Z` — **Ava Chen**: refactor: Extract project permission checks shared helper after incident review
 - `2023-07-21T13:57:51Z` — **Riley Brooks**: Fix task assignee unique constraint clash for multi-tenant path
 - `2023-07-21T14:28:16Z` — **Riley Brooks**: fix: Fix attendance timezone boundary behind feature flag
+- `2023-07-21T14:35:59Z` — **Diego Alvarez**: docs: Add HR leave policy configuration guide for multi-tenant path
