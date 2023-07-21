@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9606
-- when: 2023-07-21T13:01:04Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 9607
+- when: 2023-07-21T13:45:54Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: test
-- message: Add leave approval workflow tests
-- checksum: 5e095af2d5c5a52959de3663261ced75acb8a02ef0ccb76e6ec10c5ca9c16e7d
+- kind: refactor
+- message: refactor: Extract project permission checks shared helper after incident review
+- checksum: 7ef0072a654693c3e4631ae26c5c4219547b5e722e0fdb984fec3ee41bceb7af

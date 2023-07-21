@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9606 / 37897
+Progress: 9607 / 37897
 
-- `2023-07-19T21:38:12Z` — **Jonah Blake**: Add course enrollment integration coverage
 - `2023-07-19T21:50:57Z` — **Noah Okonkwo**: Restrict role assignment to org admins across packages
 - `2023-07-20T06:05:12Z` — **Noah Okonkwo**: fix: Fix task assignee unique constraint clash across packages
 - `2023-07-20T07:07:38Z` — **Elena Rossi**: chore: Upgrade Prisma and regenerate client behind feature flag
@@ -44,3 +43,4 @@ Progress: 9606 / 37897
 - `2023-07-21T11:31:24Z` — **Grace Osei**: feat: Add webhook endpoint registration
 - `2023-07-21T11:57:35Z` — **Kai Nakamura**: Normalize list DTO mappers across modules behind feature flag
 - `2023-07-21T13:01:04Z` — **Marcus Webb**: Add leave approval workflow tests
+- `2023-07-21T13:45:54Z` — **Ava Chen**: refactor: Extract project permission checks shared helper after incident review
