@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9604
-- when: 2023-07-21T11:31:24Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 9605
+- when: 2023-07-21T11:57:35Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add webhook endpoint registration
-- checksum: eefc953954473dedf538b79490667cc3a82328e97f9a629c563afb7d8cad5a5a
+- kind: refactor
+- message: Normalize list DTO mappers across modules behind feature flag
+- checksum: 4f34063bb1bff3ef88f6d92b5e67d7db43c3e8fd564f6ac0fbb2d3de36dca6bd
