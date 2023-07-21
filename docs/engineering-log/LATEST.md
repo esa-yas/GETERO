@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9597
-- when: 2023-07-21T07:06:16Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 9598
+- when: 2023-07-21T07:42:29Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Improve database indexing strategy for CRM after incident review
-- checksum: 96d828f34c3932e208cc0a8ff9960e00d04d0f1ae07a5adc8340e1d515f1a6bb
+- kind: feat
+- message: Add project and task domain models
+- checksum: 5395a54822153e1fd6a38eacfb1d3d9003dbfe836847d4d40b442a65388b4a49
