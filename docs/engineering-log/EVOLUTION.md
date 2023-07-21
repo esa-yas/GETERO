@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9603 / 37897
+Progress: 9604 / 37897
 
-- `2023-07-19T18:18:32Z` — **Grace Osei**: refactor: Extract project permission checks shared helper for multi-tenant path
 - `2023-07-19T18:58:15Z` — **Noah Okonkwo**: Audit log permission grant/revoke events
 - `2023-07-19T20:17:01Z` — **Priya Nair**: fix: Fix sprint date validation when overlapping
 - `2023-07-19T21:38:12Z` — **Jonah Blake**: Add course enrollment integration coverage
@@ -44,3 +43,4 @@ Progress: 9603 / 37897
 - `2023-07-21T09:18:44Z` — **Priya Nair**: Update React Query defaults for stale times after incident review
 - `2023-07-21T09:31:19Z` — **Grace Osei**: docs: Document LMS certificate generation rules
 - `2023-07-21T10:23:10Z` — **Grace Osei**: Validate webhook secret length requirements (#1603)
+- `2023-07-21T11:31:24Z` — **Grace Osei**: feat: Add webhook endpoint registration
