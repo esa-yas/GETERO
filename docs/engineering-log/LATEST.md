@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9628
-- when: 2023-07-22T10:18:30Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 9629
+- when: 2023-07-22T13:23:02Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Upgrade Prisma and regenerate client
-- checksum: dd3eab748af23d8ed9625edf38fda1fee502ef75b16386dfb8f46686229456f0
+- kind: feat
+- message: feat: Add attendance clock-in/out endpoints across packages
+- checksum: 83e09c3a838408a30cf72fd3ce7d551425d12557f65b8287a4eac674f496419f
