@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9627
-- when: 2023-07-22T07:03:20Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 9628
+- when: 2023-07-22T10:18:30Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: feat
-- message: Add learning path composition with better error codes
-- checksum: ffba5f486c2366e8edaa9b2ae29f6ea9cf9987036ff8e22324f8541faa34d4c4
+- kind: chore
+- message: chore: Upgrade Prisma and regenerate client
+- checksum: dd3eab748af23d8ed9625edf38fda1fee502ef75b16386dfb8f46686229456f0
