@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9629
-- when: 2023-07-22T13:23:02Z
+- commit_index: 9630
+- when: 2023-07-22T14:53:48Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add attendance clock-in/out endpoints across packages
-- checksum: 83e09c3a838408a30cf72fd3ce7d551425d12557f65b8287a4eac674f496419f
+- kind: perf
+- message: perf: Optimize customer search query performance
+- checksum: aa660455e59c8efaa423328d2c7c42cdcb8138e0cc87f7e8fc9727a471404d11
