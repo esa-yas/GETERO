@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9631
-- when: 2023-07-22T16:03:09Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 9632
+- when: 2023-07-23T07:27:38Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Batch notification inserts for burst events for multi-tenant path
-- checksum: 984c4d16814eb3401a4c484ad890035a38cddf5134463650ecafaa6890d69bd3
+- kind: security
+- message: security: Audit log permission grant/revoke events
+- checksum: bd9919fd743f01a8074ddf7990da6bf3e6fba37d9c49125813b37985feb44ffc
