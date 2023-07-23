@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9633
-- when: 2023-07-23T07:36:17Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 9634
+- when: 2023-07-23T10:08:41Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: security
-- message: security: Audit log permission grant/revoke events
-- checksum: f894d6c81cefa45aa6cd53a9d36fbd30640b52d356d10fde3d9b261e3026f6f5
+- kind: chore
+- message: chore: Refresh seed data for demo organization (#1634)
+- checksum: 92f9dd7cce16418de5a968d7b07984d461694a06e0145f0d3ce08e322ca251a7
