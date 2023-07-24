@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9642
-- when: 2023-07-24T04:45:43Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 9643
+- when: 2023-07-24T05:35:01Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add exam and question bank models with better error codes
-- checksum: a84fc8464a3a18658c3b59af2c9eefb0569c3073535258d822cab35c34903d65
+- kind: chore
+- message: Refresh seed data for demo organization across packages
+- checksum: 8e8fc4ad21e1bfa1f7b3086f04e465156cc080f6e56b57c29d9c8f6eb7607c98
