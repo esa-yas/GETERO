@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9645 / 37897
+Progress: 9646 / 37897
 
-- `2023-07-21T13:01:04Z` — **Marcus Webb**: Add leave approval workflow tests
 - `2023-07-21T13:45:54Z` — **Ava Chen**: refactor: Extract project permission checks shared helper after incident review
 - `2023-07-21T13:57:51Z` — **Riley Brooks**: Fix task assignee unique constraint clash for multi-tenant path
 - `2023-07-21T14:28:16Z` — **Riley Brooks**: fix: Fix attendance timezone boundary behind feature flag
@@ -44,3 +43,4 @@ Progress: 9645 / 37897
 - `2023-07-24T05:35:01Z` — **Noah Okonkwo**: Refresh seed data for demo organization across packages
 - `2023-07-24T06:49:43Z` — **Grace Osei**: fix: Fix course enrollment capacity race behind feature flag
 - `2023-07-24T06:53:17Z` — **Leo Petrov**: refactor: Refactor CRM repositories for tenant scoping for multi-tenant path
+- `2023-07-24T08:01:20Z` — **Diego Alvarez**: Normalize list DTO mappers across modules

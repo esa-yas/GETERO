@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9645
-- when: 2023-07-24T06:53:17Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 9646
+- when: 2023-07-24T08:01:20Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
 - kind: refactor
-- message: refactor: Refactor CRM repositories for tenant scoping for multi-tenant path
-- checksum: 51b57e1aa3740098d331bae387221d8997f322a5fbd8e4804c11e87e37ef43d3
+- message: Normalize list DTO mappers across modules
+- checksum: ddbf16032ff1807d95fc769b1c88e314c19f1217afcb37f060aef6b155b859aa
