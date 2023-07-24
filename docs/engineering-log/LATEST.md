@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9656
-- when: 2023-07-24T14:49:17Z
+- commit_index: 9657
+- when: 2023-07-24T16:03:22Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: feat
-- message: Add file attachment metadata model for multi-tenant path
-- checksum: 61085d60a622f6b3c03ce9be8ee173c483cbc099549349633269326411d5f2f8
+- kind: fix
+- message: Fix task assignee unique constraint clash
+- checksum: 1d819680ff1b8b586fc3450302c14efbdfc31c4b0ef12f6577fd8b369013423d

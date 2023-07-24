@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9656 / 37897
+Progress: 9657 / 37897
 
-- `2023-07-21T16:51:38Z` — **Elena Rossi**: refactor: Normalize list DTO mappers across modules
 - `2023-07-21T17:02:53Z` — **Priya Nair**: perf: Optimize customer search query performance
 - `2023-07-21T17:12:37Z` — **Sofia Park**: Add project kanban move regression tests
 - `2023-07-21T17:37:06Z` — **Elena Rossi**: feat: Add skills taxonomy and employee skills with better error codes
@@ -44,3 +43,4 @@ Progress: 9656 / 37897
 - `2023-07-24T12:52:40Z` — **Leo Petrov**: Add sprint planning entities
 - `2023-07-24T14:37:56Z` — **Ava Chen**: refactor: Simplify LMS progress calculation pipeline behind feature flag
 - `2023-07-24T14:49:17Z` — **Leo Petrov**: Add file attachment metadata model for multi-tenant path
+- `2023-07-24T16:03:22Z` — **Leo Petrov**: Fix task assignee unique constraint clash
