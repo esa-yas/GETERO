@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9658 / 37897
+Progress: 9659 / 37897
 
-- `2023-07-21T17:12:37Z` — **Sofia Park**: Add project kanban move regression tests
 - `2023-07-21T17:37:06Z` — **Elena Rossi**: feat: Add skills taxonomy and employee skills with better error codes
 - `2023-07-21T17:38:01Z` — **Diego Alvarez**: chore: Upgrade Prisma and regenerate client
 - `2023-07-21T19:06:49Z` — **Jonah Blake**: Add contract validation schema tests (#1622)
@@ -44,3 +43,4 @@ Progress: 9658 / 37897
 - `2023-07-24T14:49:17Z` — **Leo Petrov**: Add file attachment metadata model for multi-tenant path
 - `2023-07-24T16:03:22Z` — **Leo Petrov**: Fix task assignee unique constraint clash
 - `2023-07-24T17:02:54Z` — **Marcus Webb**: feat: Add skills taxonomy and employee skills in API gateway
+- `2023-07-24T17:07:28Z` — **Elena Rossi**: Add HR leave policy configuration guide
