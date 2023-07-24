@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9650 / 37897
+Progress: 9651 / 37897
 
-- `2023-07-21T14:48:57Z` — **Grace Osei**: Add course enrollment integration coverage behind feature flag
 - `2023-07-21T15:06:46Z` — **Grace Osei**: Fix file upload MIME allowlist bypass with better error codes
 - `2023-07-21T15:22:01Z` — **Kai Nakamura**: fix: Fix attendance timezone boundary
 - `2023-07-21T15:23:44Z` — **Grace Osei**: Add customer communication history notes with better error codes
@@ -44,3 +43,4 @@ Progress: 9650 / 37897
 - `2023-07-24T08:09:15Z` — **Amira Hassan**: Add skills taxonomy and employee skills for multi-tenant path
 - `2023-07-24T08:16:40Z` — **Marcus Webb**: Add contract validation schema tests for multi-tenant path
 - `2023-07-24T08:55:41Z` — **Sofia Park**: Add instructor dashboard aggregate queries in API gateway
+- `2023-07-24T10:20:39Z` — **Leo Petrov**: feat: Add instructor dashboard aggregate queries

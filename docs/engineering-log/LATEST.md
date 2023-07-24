@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9650
-- when: 2023-07-24T08:55:41Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 9651
+- when: 2023-07-24T10:20:39Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
 - kind: feat
-- message: Add instructor dashboard aggregate queries in API gateway
-- checksum: 854700d625428f29b02126c73eee76a0e6aedcf502109da193c61e8ee034d043
+- message: feat: Add instructor dashboard aggregate queries
+- checksum: ebdd6ba3268e1190084ae7765d289e55348a6ba0f711ae584af2b0b87d41a474
