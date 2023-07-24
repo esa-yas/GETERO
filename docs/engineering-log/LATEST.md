@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9662
-- when: 2023-07-24T17:55:02Z
+- commit_index: 9663
+- when: 2023-07-24T18:02:13Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: chore
-- message: Refresh seed data for demo organization
-- checksum: c66aa3d0e8f853ffe913c0144a1debc28d439395401f56c48a12624fe41d1f24
+- kind: feat
+- message: feat: Add lead capture and qualification workflow for multi-tenant path
+- checksum: 12c6a42fd182189d04943aa020c00d287022a618c66746aeddfec98e4c86a044
