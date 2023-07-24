@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9661
-- when: 2023-07-24T17:42:57Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 9662
+- when: 2023-07-24T17:55:02Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add project kanban move regression tests for multi-tenant path
-- checksum: 6f83fde468ebcb93f84ddf7b4d64d1c578c938ea6e22ec69840765c2cfa16ba9
+- kind: chore
+- message: Refresh seed data for demo organization
+- checksum: c66aa3d0e8f853ffe913c0144a1debc28d439395401f56c48a12624fe41d1f24
