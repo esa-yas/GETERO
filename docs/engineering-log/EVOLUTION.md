@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9649 / 37897
+Progress: 9650 / 37897
 
-- `2023-07-21T14:35:59Z` — **Diego Alvarez**: docs: Add HR leave policy configuration guide for multi-tenant path
 - `2023-07-21T14:48:57Z` — **Grace Osei**: Add course enrollment integration coverage behind feature flag
 - `2023-07-21T15:06:46Z` — **Grace Osei**: Fix file upload MIME allowlist bypass with better error codes
 - `2023-07-21T15:22:01Z` — **Kai Nakamura**: fix: Fix attendance timezone boundary
@@ -44,3 +43,4 @@ Progress: 9649 / 37897
 - `2023-07-24T08:04:44Z` — **Sofia Park**: Add deal tracking activity timeline in API gateway
 - `2023-07-24T08:09:15Z` — **Amira Hassan**: Add skills taxonomy and employee skills for multi-tenant path
 - `2023-07-24T08:16:40Z` — **Marcus Webb**: Add contract validation schema tests for multi-tenant path
+- `2023-07-24T08:55:41Z` — **Sofia Park**: Add instructor dashboard aggregate queries in API gateway
