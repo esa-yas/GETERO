@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9667
-- when: 2023-07-24T19:01:58Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 9668
+- when: 2023-07-24T20:13:48Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
 - kind: feat
-- message: Add exam and question bank models across packages
-- checksum: 5a8d1690d3121e92835da99160b4cafd3cead4ee30ace02f00b8e8d07b3000e1
+- message: Add employment contract storage model behind feature flag
+- checksum: 5e1121f982a58c13b36021544ae7c9e75ef287f9a342ac005a64ae26262bd6d1
