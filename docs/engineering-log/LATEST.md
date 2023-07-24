@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9669
-- when: 2023-07-24T20:27:33Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 9670
+- when: 2023-07-24T23:24:52Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: feat
-- message: Add leave request approval workflow with better error codes
-- checksum: 60c022845c20fd0912cc6668678688458fb47f02d7bcbd24e42562914fc42f37
+- kind: docs
+- message: docs: Add HR leave policy configuration guide behind feature flag
+- checksum: 212726ead968550201a2067b1cf91387f95b72b56877bbb496678919629ed8aa
