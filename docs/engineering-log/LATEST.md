@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9672
-- when: 2023-07-25T03:01:08Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 9673
+- when: 2023-07-25T03:02:49Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: feat
-- message: Add LMS course and lesson schema
-- checksum: 5a1c2df193aff359266aa67f6d083963faba1b2c4d31a629f1afb450fe5e6aec
+- kind: docs
+- message: Expand roadmap for education module epics after incident review
+- checksum: fcfdfdbccbdfb1adf122464fa1484c682ffa00f91c3d7ecfd54338a545582ebf
