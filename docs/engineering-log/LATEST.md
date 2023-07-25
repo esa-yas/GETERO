@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9680
-- when: 2023-07-25T09:59:56Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 9681
+- when: 2023-07-25T10:03:02Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: security
-- message: Enforce tenant isolation on CRM list endpoints (#1680)
-- checksum: 8d919502ca531bc9000ced8cd8b21665fdce9e6a1d0f7424bdc973796010ad5b
+- kind: refactor
+- message: refactor: Refactor CRM repositories for tenant scoping across packages
+- checksum: 140459fdec2b3f88a6ce74b38273d0f518bed60ada538fc824782e90a48cfd2d
