@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9705
-- when: 2023-07-25T20:13:50Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 9706
+- when: 2023-07-25T22:10:34Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: docs
-- message: Expand roadmap for education module epics (#1705)
-- checksum: 64d8bf86edd459dc60b64d9e396b15a8af262a8515bd4e03d718c9576d5b6d60
+- kind: chore
+- message: chore: Bump Fastify and security-related plugins after incident review
+- checksum: 9af695fc57eb5c04ddf46ad4ebbda03cc837c3ce968721c804ec88a35cc8cef7
