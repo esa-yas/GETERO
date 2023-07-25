@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9701 / 37897
+Progress: 9702 / 37897
 
-- `2023-07-24T17:55:02Z` — **Grace Osei**: Refresh seed data for demo organization
 - `2023-07-24T18:02:13Z` — **Grace Osei**: feat: Add lead capture and qualification workflow for multi-tenant path
 - `2023-07-24T18:02:28Z` — **Leo Petrov**: Add deal tracking activity timeline after incident review
 - `2023-07-24T18:11:41Z` — **Leo Petrov**: Update API docs for project time entries
@@ -44,3 +43,4 @@ Progress: 9701 / 37897
 - `2023-07-25T17:27:48Z` — **Hannah Lind**: Document LMS certificate generation rules
 - `2023-07-25T17:45:09Z` — **Hannah Lind**: Fix course enrollment capacity race for multi-tenant path
 - `2023-07-25T18:41:45Z` — **Priya Nair**: Cache dashboard KPI partial aggregates
+- `2023-07-25T19:46:44Z` — **Priya Nair**: Fix file upload MIME allowlist bypass for multi-tenant path
