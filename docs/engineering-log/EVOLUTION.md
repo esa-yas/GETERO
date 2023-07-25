@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9688 / 37897
+Progress: 9689 / 37897
 
-- `2023-07-24T08:16:40Z` — **Marcus Webb**: Add contract validation schema tests for multi-tenant path
 - `2023-07-24T08:55:41Z` — **Sofia Park**: Add instructor dashboard aggregate queries in API gateway
 - `2023-07-24T10:20:39Z` — **Leo Petrov**: feat: Add instructor dashboard aggregate queries
 - `2023-07-24T11:16:57Z` — **Kai Nakamura**: refactor: Refactor CRM repositories for tenant scoping (#1652)
@@ -44,3 +43,4 @@ Progress: 9688 / 37897
 - `2023-07-25T10:42:18Z` — **Kai Nakamura**: Add webhook endpoint registration with better error codes
 - `2023-07-25T11:07:59Z` — **Sofia Park**: docs: Document CRM pipeline stage contracts with better error codes
 - `2023-07-25T11:59:23Z` — **Marcus Webb**: feat: Add opportunity amount forecasting fields
+- `2023-07-25T12:50:37Z` — **Riley Brooks**: Add lesson progress tracking behind feature flag
