@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9704
-- when: 2023-07-25T20:10:44Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 9705
+- when: 2023-07-25T20:13:50Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add project and task domain models with better error codes
-- checksum: 675d275ddfb5bd1a12a473a6a6679112e238074a1019d0ac516eb76108b35aed
+- kind: docs
+- message: Expand roadmap for education module epics (#1705)
+- checksum: 64d8bf86edd459dc60b64d9e396b15a8af262a8515bd4e03d718c9576d5b6d60
