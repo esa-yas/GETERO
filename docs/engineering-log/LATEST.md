@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9670
-- when: 2023-07-24T23:24:52Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 9671
+- when: 2023-07-25T02:39:10Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Add HR leave policy configuration guide behind feature flag
-- checksum: 212726ead968550201a2067b1cf91387f95b72b56877bbb496678919629ed8aa
+- kind: fix
+- message: fix: Fix CRM search pagination total count for multi-tenant path
+- checksum: 613240209dd89f950f5dbaaa876494b75304538e687062d23ea325b743669479
