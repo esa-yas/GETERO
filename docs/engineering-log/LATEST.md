@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9690
-- when: 2023-07-25T13:28:34Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 9691
+- when: 2023-07-25T13:34:57Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Reorganize Fastify plugin registration order in API gateway
-- checksum: 2f92b42bc250419dbc11cabe473dfd5c83f1287a729bfe8e6ccd15af4a46b0fa
+- kind: feat
+- message: Add opportunity amount forecasting fields behind feature flag
+- checksum: 740e56d04da7c24c94c308fdb29fcd8151241035f145d9aceb69af402ea621be
