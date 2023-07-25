@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9697
-- when: 2023-07-25T15:56:47Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 9698
+- when: 2023-07-25T16:23:06Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
 - kind: security
-- message: security: Enforce tenant isolation on CRM list endpoints behind feature flag
-- checksum: 7e985ff869323b11f54ef5a9404f81104fb2c480a1f9bc3347610c7f656c2174
+- message: security: Restrict role assignment to org admins
+- checksum: c3574f625792110226e53732ef047bb0f4ed8f21d81bc71dd68207f22f50500c
