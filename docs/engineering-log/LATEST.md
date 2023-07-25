@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9679
-- when: 2023-07-25T09:04:30Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 9680
+- when: 2023-07-25T09:59:56Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: feat
-- message: Add lead capture and qualification workflow after incident review
-- checksum: 42609360e695c26446039662a7dd98c8ad372ff1fc3d85d9573e2fa0328a81d1
+- kind: security
+- message: Enforce tenant isolation on CRM list endpoints (#1680)
+- checksum: 8d919502ca531bc9000ced8cd8b21665fdce9e6a1d0f7424bdc973796010ad5b

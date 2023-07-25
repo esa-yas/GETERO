@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9679 / 37897
+Progress: 9680 / 37897
 
-- `2023-07-23T19:50:48Z` — **Grace Osei**: test: Expand CRM customer search unit tests in API gateway
 - `2023-07-23T22:53:14Z` — **Noah Okonkwo**: Add task comments and mentions (#1641)
 - `2023-07-24T04:45:43Z` — **Priya Nair**: feat: Add exam and question bank models with better error codes
 - `2023-07-24T05:35:01Z` — **Noah Okonkwo**: Refresh seed data for demo organization across packages
@@ -44,3 +43,4 @@ Progress: 9679 / 37897
 - `2023-07-25T07:47:51Z` — **Riley Brooks**: chore: Align ESLint rules across packages for multi-tenant path
 - `2023-07-25T08:13:22Z` — **Priya Nair**: Fix race condition in notification queue (#1678)
 - `2023-07-25T09:04:30Z` — **Diego Alvarez**: Add lead capture and qualification workflow after incident review
+- `2023-07-25T09:59:56Z` — **Amira Hassan**: Enforce tenant isolation on CRM list endpoints (#1680)
