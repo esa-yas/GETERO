@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9673 / 37897
+Progress: 9674 / 37897
 
-- `2023-07-23T10:08:41Z` — **Jonah Blake**: chore: Refresh seed data for demo organization (#1634)
 - `2023-07-23T14:12:14Z` — **Jonah Blake**: test: Add course enrollment integration coverage across packages
 - `2023-07-23T14:28:36Z` — **Jonah Blake**: feat: Add opportunity amount forecasting fields with better error codes
 - `2023-07-23T15:29:27Z` — **Theo Martin**: Update React Query defaults for stale times across packages
@@ -44,3 +43,4 @@ Progress: 9673 / 37897
 - `2023-07-25T02:39:10Z` — **Hannah Lind**: fix: Fix CRM search pagination total count for multi-tenant path
 - `2023-07-25T03:01:08Z` — **Elena Rossi**: Add LMS course and lesson schema
 - `2023-07-25T03:02:49Z` — **Kai Nakamura**: Expand roadmap for education module epics after incident review
+- `2023-07-25T07:14:53Z` — **Diego Alvarez**: docs: Update API docs for project time entries across packages
