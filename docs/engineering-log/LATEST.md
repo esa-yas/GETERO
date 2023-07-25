@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9703
-- when: 2023-07-25T19:51:13Z
+- commit_index: 9704
+- when: 2023-07-25T20:10:44Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix race condition in notification queue
-- checksum: 3f918820444d313244db8ddc6c9a35667108b2c52f968b0924dbc9db6c80502b
+- kind: feat
+- message: feat: Add project and task domain models with better error codes
+- checksum: 675d275ddfb5bd1a12a473a6a6679112e238074a1019d0ac516eb76108b35aed

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9703 / 37897
+Progress: 9704 / 37897
 
-- `2023-07-24T18:02:28Z` — **Leo Petrov**: Add deal tracking activity timeline after incident review
 - `2023-07-24T18:11:41Z` — **Leo Petrov**: Update API docs for project time entries
 - `2023-07-24T19:00:14Z` — **Jonah Blake**: Add exam and question bank models
 - `2023-07-24T19:01:58Z` — **Hannah Lind**: Add exam and question bank models across packages
@@ -44,3 +43,4 @@ Progress: 9703 / 37897
 - `2023-07-25T18:41:45Z` — **Priya Nair**: Cache dashboard KPI partial aggregates
 - `2023-07-25T19:46:44Z` — **Priya Nair**: Fix file upload MIME allowlist bypass for multi-tenant path
 - `2023-07-25T19:51:13Z` — **Priya Nair**: Fix race condition in notification queue
+- `2023-07-25T20:10:44Z` — **Priya Nair**: feat: Add project and task domain models with better error codes
