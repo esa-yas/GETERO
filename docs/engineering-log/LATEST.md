@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9693
-- when: 2023-07-25T14:34:44Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 9694
+- when: 2023-07-25T14:45:45Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: refactor
-- message: Reorganize Fastify plugin registration order behind feature flag
-- checksum: 2dcfdb5e1f36f22fff8c151829b3e051841b5908db7ee16c4491a03359d1e836
+- kind: chore
+- message: Upgrade Prisma and regenerate client in API gateway
+- checksum: 34935994b6d93f48238d19a9ef7ef7eb60d5bf434d81c31f8ccd7aab3a3b973c

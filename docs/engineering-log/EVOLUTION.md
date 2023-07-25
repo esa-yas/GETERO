@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9693 / 37897
+Progress: 9694 / 37897
 
-- `2023-07-24T12:52:40Z` — **Leo Petrov**: Add sprint planning entities
 - `2023-07-24T14:37:56Z` — **Ava Chen**: refactor: Simplify LMS progress calculation pipeline behind feature flag
 - `2023-07-24T14:49:17Z` — **Leo Petrov**: Add file attachment metadata model for multi-tenant path
 - `2023-07-24T16:03:22Z` — **Leo Petrov**: Fix task assignee unique constraint clash
@@ -44,3 +43,4 @@ Progress: 9693 / 37897
 - `2023-07-25T13:34:57Z` — **Grace Osei**: Add opportunity amount forecasting fields behind feature flag
 - `2023-07-25T14:01:28Z` — **Theo Martin**: fix: Fix course enrollment capacity race
 - `2023-07-25T14:34:44Z` — **Hannah Lind**: Reorganize Fastify plugin registration order behind feature flag
+- `2023-07-25T14:45:45Z` — **Noah Okonkwo**: Upgrade Prisma and regenerate client in API gateway
