@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9685
-- when: 2023-07-25T10:38:55Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 9686
+- when: 2023-07-25T10:42:18Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
 - kind: feat
-- message: Add skills taxonomy and employee skills
-- checksum: 6aabe7dfe82eb6f9178c796127ea02361b21dcf4fef5442b32b7836d32482be9
+- message: Add webhook endpoint registration with better error codes
+- checksum: 2faf3d96dae9d7da470e632efb64ea242f86660d9229007f538d681317dcb2b1
