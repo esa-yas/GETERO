@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9681 / 37897
+Progress: 9682 / 37897
 
-- `2023-07-24T04:45:43Z` — **Priya Nair**: feat: Add exam and question bank models with better error codes
 - `2023-07-24T05:35:01Z` — **Noah Okonkwo**: Refresh seed data for demo organization across packages
 - `2023-07-24T06:49:43Z` — **Grace Osei**: fix: Fix course enrollment capacity race behind feature flag
 - `2023-07-24T06:53:17Z` — **Leo Petrov**: refactor: Refactor CRM repositories for tenant scoping for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 9681 / 37897
 - `2023-07-25T09:04:30Z` — **Diego Alvarez**: Add lead capture and qualification workflow after incident review
 - `2023-07-25T09:59:56Z` — **Amira Hassan**: Enforce tenant isolation on CRM list endpoints (#1680)
 - `2023-07-25T10:03:02Z` — **Noah Okonkwo**: refactor: Refactor CRM repositories for tenant scoping across packages
+- `2023-07-25T10:03:21Z` — **Sofia Park**: Expand roadmap for education module epics
