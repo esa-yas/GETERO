@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9698
-- when: 2023-07-25T16:23:06Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 9699
+- when: 2023-07-25T17:27:48Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: security
-- message: security: Restrict role assignment to org admins
-- checksum: c3574f625792110226e53732ef047bb0f4ed8f21d81bc71dd68207f22f50500c
+- kind: docs
+- message: Document LMS certificate generation rules
+- checksum: 5cf67307d6d6d7e1746cb5c53cc2d9776021db9b74db85df4f437a62776a206a
