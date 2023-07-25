@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9696
-- when: 2023-07-25T15:54:46Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 9697
+- when: 2023-07-25T15:56:47Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix pipeline stage reorder off-by-one (#1696)
-- checksum: a292d4f19c892141714ee4c3c936964c9ebe6a6c45dcd686beb0aa8c2d3b2045
+- kind: security
+- message: security: Enforce tenant isolation on CRM list endpoints behind feature flag
+- checksum: 7e985ff869323b11f54ef5a9404f81104fb2c480a1f9bc3347610c7f656c2174

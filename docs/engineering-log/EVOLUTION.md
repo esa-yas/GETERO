@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9696 / 37897
+Progress: 9697 / 37897
 
-- `2023-07-24T16:03:22Z` — **Leo Petrov**: Fix task assignee unique constraint clash
 - `2023-07-24T17:02:54Z` — **Marcus Webb**: feat: Add skills taxonomy and employee skills in API gateway
 - `2023-07-24T17:07:28Z` — **Elena Rossi**: Add HR leave policy configuration guide
 - `2023-07-24T17:25:59Z` — **Kai Nakamura**: Update React Query defaults for stale times
@@ -44,3 +43,4 @@ Progress: 9696 / 37897
 - `2023-07-25T14:45:45Z` — **Noah Okonkwo**: Upgrade Prisma and regenerate client in API gateway
 - `2023-07-25T15:03:10Z` — **Leo Petrov**: Add leave approval workflow tests after incident review
 - `2023-07-25T15:54:46Z` — **Elena Rossi**: fix: Fix pipeline stage reorder off-by-one (#1696)
+- `2023-07-25T15:56:47Z` — **Kai Nakamura**: security: Enforce tenant isolation on CRM list endpoints behind feature flag
