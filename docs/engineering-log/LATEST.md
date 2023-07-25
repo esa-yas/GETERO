@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9674
-- when: 2023-07-25T07:14:53Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 9675
+- when: 2023-07-25T07:47:03Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Update API docs for project time entries across packages
-- checksum: 660bf75f10312f92401e496339cffa222487b9fda436bba4a5e508f4d0554c37
+- kind: feat
+- message: feat: Add task comments and mentions after incident review
+- checksum: 7cabc02384df30d546832dee8c419c4565cae4431356b7beb2eaf7827708f295
