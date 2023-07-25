@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9671 / 37897
+Progress: 9672 / 37897
 
-- `2023-07-23T07:27:38Z` — **Grace Osei**: security: Audit log permission grant/revoke events
 - `2023-07-23T07:36:17Z` — **Kai Nakamura**: security: Audit log permission grant/revoke events
 - `2023-07-23T10:08:41Z` — **Jonah Blake**: chore: Refresh seed data for demo organization (#1634)
 - `2023-07-23T14:12:14Z` — **Jonah Blake**: test: Add course enrollment integration coverage across packages
@@ -44,3 +43,4 @@ Progress: 9671 / 37897
 - `2023-07-24T20:27:33Z` — **Noah Okonkwo**: Add leave request approval workflow with better error codes
 - `2023-07-24T23:24:52Z` — **Elena Rossi**: docs: Add HR leave policy configuration guide behind feature flag
 - `2023-07-25T02:39:10Z` — **Hannah Lind**: fix: Fix CRM search pagination total count for multi-tenant path
+- `2023-07-25T03:01:08Z` — **Elena Rossi**: Add LMS course and lesson schema
