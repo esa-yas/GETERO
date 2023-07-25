@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9694
-- when: 2023-07-25T14:45:45Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 9695
+- when: 2023-07-25T15:03:10Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: chore
-- message: Upgrade Prisma and regenerate client in API gateway
-- checksum: 34935994b6d93f48238d19a9ef7ef7eb60d5bf434d81c31f8ccd7aab3a3b973c
+- kind: test
+- message: Add leave approval workflow tests after incident review
+- checksum: 2957ab5a3fd2c7f8014f39a6edd24d71d07f3fbd3aecc77bed309f707764518c
