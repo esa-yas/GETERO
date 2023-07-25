@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9684
-- when: 2023-07-25T10:25:33Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 9685
+- when: 2023-07-25T10:38:55Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: test
-- message: Add project kanban move regression tests with better error codes
-- checksum: 5bbc0a34b1e5e6b238898abc93fabe1ceb17f83226618ddfccd4ebb7d4732cca
+- kind: feat
+- message: Add skills taxonomy and employee skills
+- checksum: 6aabe7dfe82eb6f9178c796127ea02361b21dcf4fef5442b32b7836d32482be9
