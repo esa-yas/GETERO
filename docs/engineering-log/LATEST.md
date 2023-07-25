@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9692
-- when: 2023-07-25T14:01:28Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 9693
+- when: 2023-07-25T14:34:44Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix course enrollment capacity race
-- checksum: f61dd71486c2c914ff80edc4d4eb78126f8c0354d3ceeaeaaf514d3bc8f576df
+- kind: refactor
+- message: Reorganize Fastify plugin registration order behind feature flag
+- checksum: 2dcfdb5e1f36f22fff8c151829b3e051841b5908db7ee16c4491a03359d1e836
