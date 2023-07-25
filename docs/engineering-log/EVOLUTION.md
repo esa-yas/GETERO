@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9699 / 37897
+Progress: 9700 / 37897
 
-- `2023-07-24T17:25:59Z` — **Kai Nakamura**: Update React Query defaults for stale times
 - `2023-07-24T17:42:57Z` — **Ava Chen**: test: Add project kanban move regression tests for multi-tenant path
 - `2023-07-24T17:55:02Z` — **Grace Osei**: Refresh seed data for demo organization
 - `2023-07-24T18:02:13Z` — **Grace Osei**: feat: Add lead capture and qualification workflow for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 9699 / 37897
 - `2023-07-25T15:56:47Z` — **Kai Nakamura**: security: Enforce tenant isolation on CRM list endpoints behind feature flag
 - `2023-07-25T16:23:06Z` — **Jonah Blake**: security: Restrict role assignment to org admins
 - `2023-07-25T17:27:48Z` — **Hannah Lind**: Document LMS certificate generation rules
+- `2023-07-25T17:45:09Z` — **Hannah Lind**: Fix course enrollment capacity race for multi-tenant path
