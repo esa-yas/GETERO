@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9676 / 37897
+Progress: 9677 / 37897
 
-- `2023-07-23T15:29:27Z` — **Theo Martin**: Update React Query defaults for stale times across packages
 - `2023-07-23T16:28:32Z` — **Sofia Park**: Expand CRM customer search unit tests
 - `2023-07-23T16:36:41Z` — **Diego Alvarez**: Fix WebSocket reconnect storm on mobile networks
 - `2023-07-23T19:50:48Z` — **Grace Osei**: test: Expand CRM customer search unit tests in API gateway
@@ -44,3 +43,4 @@ Progress: 9676 / 37897
 - `2023-07-25T07:14:53Z` — **Diego Alvarez**: docs: Update API docs for project time entries across packages
 - `2023-07-25T07:47:03Z` — **Grace Osei**: feat: Add task comments and mentions after incident review
 - `2023-07-25T07:47:28Z` — **Theo Martin**: Split HR module into attendance and leave services
+- `2023-07-25T07:47:51Z` — **Riley Brooks**: chore: Align ESLint rules across packages for multi-tenant path

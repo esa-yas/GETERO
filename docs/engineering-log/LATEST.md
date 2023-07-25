@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9676
-- when: 2023-07-25T07:47:28Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 9677
+- when: 2023-07-25T07:47:51Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: refactor
-- message: Split HR module into attendance and leave services
-- checksum: f8ebca13086a9d0da623855fb1c21523b2e4f63dc5d695961719f40a1ed16593
+- kind: chore
+- message: chore: Align ESLint rules across packages for multi-tenant path
+- checksum: 3e110ab1ad8909ca41e63c349b4cb3af0e049ba2d512a5ea5c2ef5802d219495
