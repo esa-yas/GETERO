@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9695
-- when: 2023-07-25T15:03:10Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 9696
+- when: 2023-07-25T15:54:46Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: test
-- message: Add leave approval workflow tests after incident review
-- checksum: 2957ab5a3fd2c7f8014f39a6edd24d71d07f3fbd3aecc77bed309f707764518c
+- kind: fix
+- message: fix: Fix pipeline stage reorder off-by-one (#1696)
+- checksum: a292d4f19c892141714ee4c3c936964c9ebe6a6c45dcd686beb0aa8c2d3b2045
