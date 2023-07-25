@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9702
-- when: 2023-07-25T19:46:44Z
+- commit_index: 9703
+- when: 2023-07-25T19:51:13Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 1
 - kind: fix
-- message: Fix file upload MIME allowlist bypass for multi-tenant path
-- checksum: 27fa15fe014c10354050c6cb8e1dde09d6d5b135d5763893f7f4ef0543668c75
+- message: Fix race condition in notification queue
+- checksum: 3f918820444d313244db8ddc6c9a35667108b2c52f968b0924dbc9db6c80502b
