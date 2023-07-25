@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9683 / 37897
+Progress: 9684 / 37897
 
-- `2023-07-24T06:49:43Z` — **Grace Osei**: fix: Fix course enrollment capacity race behind feature flag
 - `2023-07-24T06:53:17Z` — **Leo Petrov**: refactor: Refactor CRM repositories for tenant scoping for multi-tenant path
 - `2023-07-24T08:01:20Z` — **Diego Alvarez**: Normalize list DTO mappers across modules
 - `2023-07-24T08:04:44Z` — **Sofia Park**: Add deal tracking activity timeline in API gateway
@@ -44,3 +43,4 @@ Progress: 9683 / 37897
 - `2023-07-25T10:03:02Z` — **Noah Okonkwo**: refactor: Refactor CRM repositories for tenant scoping across packages
 - `2023-07-25T10:03:21Z` — **Sofia Park**: Expand roadmap for education module epics
 - `2023-07-25T10:04:19Z` — **Theo Martin**: security: Audit log permission grant/revoke events in API gateway
+- `2023-07-25T10:25:33Z` — **Noah Okonkwo**: Add project kanban move regression tests with better error codes
