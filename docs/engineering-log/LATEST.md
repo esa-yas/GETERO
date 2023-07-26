@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9715
-- when: 2023-07-26T07:47:17Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 9716
+- when: 2023-07-26T08:02:56Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: security
-- message: Add signed URL pattern for file downloads
-- checksum: 9b6d97e312afd748b6a843e672bbf8f7ae9b97939fcb1ab1475dfebfea845099
+- kind: feat
+- message: Add notification center scaffolding (#1716)
+- checksum: a1423f43898efc15c69eb54285ecdab491ab2d9a241ab5c207c35ccd378d5b39
