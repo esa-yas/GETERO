@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9728 / 37897
+Progress: 9729 / 37897
 
-- `2023-07-25T12:50:37Z` — **Riley Brooks**: Add lesson progress tracking behind feature flag
 - `2023-07-25T13:28:34Z` — **Elena Rossi**: refactor: Reorganize Fastify plugin registration order in API gateway
 - `2023-07-25T13:34:57Z` — **Grace Osei**: Add opportunity amount forecasting fields behind feature flag
 - `2023-07-25T14:01:28Z` — **Theo Martin**: fix: Fix course enrollment capacity race
@@ -44,3 +43,4 @@ Progress: 9728 / 37897
 - `2023-07-26T11:56:11Z` — **Sofia Park**: feat: Add task comments and mentions
 - `2023-07-26T12:16:24Z` — **Elena Rossi**: feat: Add customer communication history notes
 - `2023-07-26T12:18:37Z` — **Riley Brooks**: Fix attendance timezone boundary for multi-tenant path
+- `2023-07-26T12:37:50Z` — **Riley Brooks**: Update API docs for project time entries (#1729)

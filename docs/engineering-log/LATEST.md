@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9728
-- when: 2023-07-26T12:18:37Z
+- commit_index: 9729
+- when: 2023-07-26T12:37:50Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix attendance timezone boundary for multi-tenant path
-- checksum: 144158a58d1ec79d188763b6747478af99ed1459640ab28510d43cfffa9d3e99
+- kind: docs
+- message: Update API docs for project time entries (#1729)
+- checksum: b17e28725ed4382a4fbc34282e387698f701dc0a1dfd480a724b423ac292cea4
