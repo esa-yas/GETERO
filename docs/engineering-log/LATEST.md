@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9740
-- when: 2023-07-26T16:50:21Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 9741
+- when: 2023-07-26T17:03:07Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: security
-- message: security: Enforce tenant isolation on CRM list endpoints across packages
-- checksum: 93420d9e3375c3a6a81e32ac53cab493aadb08c85d9020bd7d095ea026d25927
+- kind: feat
+- message: feat: Add sales pipeline and stage transitions with better error codes
+- checksum: 6d00618ae9f4a25e75b7377b09fa787e489a4522a6dab0a63ffd38204a8c34a1

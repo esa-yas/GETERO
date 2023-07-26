@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9740 / 37897
+Progress: 9741 / 37897
 
-- `2023-07-25T18:41:45Z` — **Priya Nair**: Cache dashboard KPI partial aggregates
 - `2023-07-25T19:46:44Z` — **Priya Nair**: Fix file upload MIME allowlist bypass for multi-tenant path
 - `2023-07-25T19:51:13Z` — **Priya Nair**: Fix race condition in notification queue
 - `2023-07-25T20:10:44Z` — **Priya Nair**: feat: Add project and task domain models with better error codes
@@ -44,3 +43,4 @@ Progress: 9740 / 37897
 - `2023-07-26T15:57:54Z` — **Jonah Blake**: docs: Expand roadmap for education module epics for multi-tenant path
 - `2023-07-26T16:12:43Z` — **Jonah Blake**: docs: Expand roadmap for education module epics
 - `2023-07-26T16:50:21Z` — **Kai Nakamura**: security: Enforce tenant isolation on CRM list endpoints across packages
+- `2023-07-26T17:03:07Z` — **Hannah Lind**: feat: Add sales pipeline and stage transitions with better error codes
