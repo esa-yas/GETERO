@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9719 / 37897
+Progress: 9720 / 37897
 
-- `2023-07-25T09:59:56Z` — **Amira Hassan**: Enforce tenant isolation on CRM list endpoints (#1680)
 - `2023-07-25T10:03:02Z` — **Noah Okonkwo**: refactor: Refactor CRM repositories for tenant scoping across packages
 - `2023-07-25T10:03:21Z` — **Sofia Park**: Expand roadmap for education module epics
 - `2023-07-25T10:04:19Z` — **Theo Martin**: security: Audit log permission grant/revoke events in API gateway
@@ -44,3 +43,4 @@ Progress: 9719 / 37897
 - `2023-07-26T09:25:50Z` — **Hannah Lind**: Fix pipeline stage reorder off-by-one behind feature flag
 - `2023-07-26T09:27:13Z` — **Hannah Lind**: refactor: Refactor CRM repositories for tenant scoping in API gateway
 - `2023-07-26T10:04:09Z` — **Elena Rossi**: feat: Add project and task domain models across packages
+- `2023-07-26T10:05:20Z` — **Jonah Blake**: test: Add project kanban move regression tests with better error codes
