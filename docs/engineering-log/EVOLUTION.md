@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9736 / 37897
+Progress: 9737 / 37897
 
-- `2023-07-25T15:56:47Z` — **Kai Nakamura**: security: Enforce tenant isolation on CRM list endpoints behind feature flag
 - `2023-07-25T16:23:06Z` — **Jonah Blake**: security: Restrict role assignment to org admins
 - `2023-07-25T17:27:48Z` — **Hannah Lind**: Document LMS certificate generation rules
 - `2023-07-25T17:45:09Z` — **Hannah Lind**: Fix course enrollment capacity race for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 9736 / 37897
 - `2023-07-26T14:21:58Z` — **Ava Chen**: Refactor CRM repositories for tenant scoping
 - `2023-07-26T14:31:25Z` — **Ava Chen**: feat: Add file attachment metadata model behind feature flag
 - `2023-07-26T15:24:19Z` — **Theo Martin**: Refresh seed data for demo organization after incident review
+- `2023-07-26T15:26:58Z` — **Elena Rossi**: refactor: Extract project permission checks shared helper with better error codes

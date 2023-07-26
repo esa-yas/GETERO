@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9736
-- when: 2023-07-26T15:24:19Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 9737
+- when: 2023-07-26T15:26:58Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: chore
-- message: Refresh seed data for demo organization after incident review
-- checksum: 4c9d6c346090a787b26c9472147e00d6cdaf5cbb58c0944c815b2dc94c7afbf9
+- kind: refactor
+- message: refactor: Extract project permission checks shared helper with better error codes
+- checksum: c853aa8e5be4f404e251d5ed46ae3af5472aa1e7a96021ac8b82ee4036876ff7
