@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9727
-- when: 2023-07-26T12:16:24Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 9728
+- when: 2023-07-26T12:18:37Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add customer communication history notes
-- checksum: 18a3e2b27c3d96ae479c308914fc2445378ea134292821f33441836d88208781
+- kind: fix
+- message: Fix attendance timezone boundary for multi-tenant path
+- checksum: 144158a58d1ec79d188763b6747478af99ed1459640ab28510d43cfffa9d3e99
