@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9721 / 37897
+Progress: 9722 / 37897
 
-- `2023-07-25T10:03:21Z` — **Sofia Park**: Expand roadmap for education module epics
 - `2023-07-25T10:04:19Z` — **Theo Martin**: security: Audit log permission grant/revoke events in API gateway
 - `2023-07-25T10:25:33Z` — **Noah Okonkwo**: Add project kanban move regression tests with better error codes
 - `2023-07-25T10:38:55Z` — **Jonah Blake**: Add skills taxonomy and employee skills
@@ -44,3 +43,4 @@ Progress: 9721 / 37897
 - `2023-07-26T10:04:09Z` — **Elena Rossi**: feat: Add project and task domain models across packages
 - `2023-07-26T10:05:20Z` — **Jonah Blake**: test: Add project kanban move regression tests with better error codes
 - `2023-07-26T10:39:20Z` — **Jonah Blake**: Upgrade Prisma and regenerate client across packages
+- `2023-07-26T10:44:31Z` — **Ava Chen**: Refactor CRM repositories for tenant scoping behind feature flag

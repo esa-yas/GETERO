@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9721
-- when: 2023-07-26T10:39:20Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 9722
+- when: 2023-07-26T10:44:31Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: chore
-- message: Upgrade Prisma and regenerate client across packages
-- checksum: ccdf3d07a7ece993b9d8b02684e23d39454dfe2c6d751e461958a549abfda951
+- kind: refactor
+- message: Refactor CRM repositories for tenant scoping behind feature flag
+- checksum: 3d904285b99e1ae5c4150ad613fdfd1dcc979e971940002886a5f0f5eb05cbf4
