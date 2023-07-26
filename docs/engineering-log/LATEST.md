@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9716
-- when: 2023-07-26T08:02:56Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 9717
+- when: 2023-07-26T09:25:50Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: feat
-- message: Add notification center scaffolding (#1716)
-- checksum: a1423f43898efc15c69eb54285ecdab491ab2d9a241ab5c207c35ccd378d5b39
+- kind: fix
+- message: Fix pipeline stage reorder off-by-one behind feature flag
+- checksum: 21ba6b21a2a9820917eb38804ffd51d93cdc21192ddd346e077553456b005ff0

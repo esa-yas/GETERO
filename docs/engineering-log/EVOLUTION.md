@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9716 / 37897
+Progress: 9717 / 37897
 
-- `2023-07-25T07:47:51Z` — **Riley Brooks**: chore: Align ESLint rules across packages for multi-tenant path
 - `2023-07-25T08:13:22Z` — **Priya Nair**: Fix race condition in notification queue (#1678)
 - `2023-07-25T09:04:30Z` — **Diego Alvarez**: Add lead capture and qualification workflow after incident review
 - `2023-07-25T09:59:56Z` — **Amira Hassan**: Enforce tenant isolation on CRM list endpoints (#1680)
@@ -44,3 +43,4 @@ Progress: 9716 / 37897
 - `2023-07-26T07:37:02Z` — **Leo Petrov**: Add deal tracking activity timeline
 - `2023-07-26T07:47:17Z` — **Jonah Blake**: Add signed URL pattern for file downloads
 - `2023-07-26T08:02:56Z` — **Marcus Webb**: Add notification center scaffolding (#1716)
+- `2023-07-26T09:25:50Z` — **Hannah Lind**: Fix pipeline stage reorder off-by-one behind feature flag
