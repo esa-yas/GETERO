@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9734 / 37897
+Progress: 9735 / 37897
 
-- `2023-07-25T15:03:10Z` — **Leo Petrov**: Add leave approval workflow tests after incident review
 - `2023-07-25T15:54:46Z` — **Elena Rossi**: fix: Fix pipeline stage reorder off-by-one (#1696)
 - `2023-07-25T15:56:47Z` — **Kai Nakamura**: security: Enforce tenant isolation on CRM list endpoints behind feature flag
 - `2023-07-25T16:23:06Z` — **Jonah Blake**: security: Restrict role assignment to org admins
@@ -44,3 +43,4 @@ Progress: 9734 / 37897
 - `2023-07-26T12:50:45Z` — **Marcus Webb**: Extract project permission checks shared helper behind feature flag
 - `2023-07-26T13:59:34Z` — **Grace Osei**: refactor: Split HR module into attendance and leave services in API gateway
 - `2023-07-26T14:21:58Z` — **Ava Chen**: Refactor CRM repositories for tenant scoping
+- `2023-07-26T14:31:25Z` — **Ava Chen**: feat: Add file attachment metadata model behind feature flag
