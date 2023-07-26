@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9739
-- when: 2023-07-26T16:12:43Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 9740
+- when: 2023-07-26T16:50:21Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Expand roadmap for education module epics
-- checksum: dc7f6cc9085ce1a95e82645a6f4cfa8e1332a5ae1bbab9d89a9e27a7cd411a5a
+- kind: security
+- message: security: Enforce tenant isolation on CRM list endpoints across packages
+- checksum: 93420d9e3375c3a6a81e32ac53cab493aadb08c85d9020bd7d095ea026d25927
