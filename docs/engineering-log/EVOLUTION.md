@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9723 / 37897
+Progress: 9724 / 37897
 
-- `2023-07-25T10:25:33Z` — **Noah Okonkwo**: Add project kanban move regression tests with better error codes
 - `2023-07-25T10:38:55Z` — **Jonah Blake**: Add skills taxonomy and employee skills
 - `2023-07-25T10:42:18Z` — **Kai Nakamura**: Add webhook endpoint registration with better error codes
 - `2023-07-25T11:07:59Z` — **Sofia Park**: docs: Document CRM pipeline stage contracts with better error codes
@@ -44,3 +43,4 @@ Progress: 9723 / 37897
 - `2023-07-26T10:39:20Z` — **Jonah Blake**: Upgrade Prisma and regenerate client across packages
 - `2023-07-26T10:44:31Z` — **Ava Chen**: Refactor CRM repositories for tenant scoping behind feature flag
 - `2023-07-26T10:44:58Z` — **Hannah Lind**: security: Validate webhook secret length requirements
+- `2023-07-26T10:48:47Z` — **Jonah Blake**: test: Add integration tests for lead conversion for multi-tenant path
