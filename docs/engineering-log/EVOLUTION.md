@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9709 / 37897
+Progress: 9710 / 37897
 
-- `2023-07-24T23:24:52Z` — **Elena Rossi**: docs: Add HR leave policy configuration guide behind feature flag
 - `2023-07-25T02:39:10Z` — **Hannah Lind**: fix: Fix CRM search pagination total count for multi-tenant path
 - `2023-07-25T03:01:08Z` — **Elena Rossi**: Add LMS course and lesson schema
 - `2023-07-25T03:02:49Z` — **Kai Nakamura**: Expand roadmap for education module epics after incident review
@@ -44,3 +43,4 @@ Progress: 9709 / 37897
 - `2023-07-26T00:32:10Z` — **Priya Nair**: Expand CRM customer search unit tests across packages
 - `2023-07-26T00:48:53Z` — **Hannah Lind**: fix: Fix race condition in notification queue after incident review
 - `2023-07-26T01:09:27Z` — **Diego Alvarez**: refactor: Reorganize Fastify plugin registration order with better error codes
+- `2023-07-26T01:15:31Z` — **Amira Hassan**: Fix file upload MIME allowlist bypass for multi-tenant path
