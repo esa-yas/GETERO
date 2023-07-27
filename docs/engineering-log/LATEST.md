@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9752
-- when: 2023-07-27T03:48:10Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 9753
+- when: 2023-07-27T07:10:58Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add lesson progress tracking in API gateway
-- checksum: 47ab15a45aae5965dc4f6f67e47b9fcb6869ace78ea1b4bcf4e42fccbc4b7ed8
+- kind: fix
+- message: Fix attendance timezone boundary behind feature flag
+- checksum: 7399bd073a032393ebc005e80872164a6d5938fac8960886b11ff91d892721ff
