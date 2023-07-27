@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9774
-- when: 2023-07-27T20:13:03Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 9775
+- when: 2023-07-27T20:52:53Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: feat
-- message: Add CRM customer profile model
-- checksum: da273615878504389e808663a5ee390d09e6889d31d6546190a3c692d095ccd1
+- kind: fix
+- message: fix: Fix exam attempt score rounding in API gateway
+- checksum: fc2f0e57078ffa01cfad371ef8c01ffa6b5e99ae0964e621f22145556c72299f
