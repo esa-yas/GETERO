@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9758
-- when: 2023-07-27T09:25:14Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 9759
+- when: 2023-07-27T09:33:07Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Simplify LMS progress calculation pipeline
-- checksum: c2d404ee1e5fe141e25904829de78d9642eae5dd1fc2f0a908476978fb239db7
+- kind: perf
+- message: perf: Optimize customer search query performance for multi-tenant path
+- checksum: 7f7132b93c21631abc088723f31535159bbeee5e235a2993753ec54619625786
