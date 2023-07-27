@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9754 / 37897
+Progress: 9755 / 37897
 
-- `2023-07-26T07:47:17Z` — **Jonah Blake**: Add signed URL pattern for file downloads
 - `2023-07-26T08:02:56Z` — **Marcus Webb**: Add notification center scaffolding (#1716)
 - `2023-07-26T09:25:50Z` — **Hannah Lind**: Fix pipeline stage reorder off-by-one behind feature flag
 - `2023-07-26T09:27:13Z` — **Hannah Lind**: refactor: Refactor CRM repositories for tenant scoping in API gateway
@@ -44,3 +43,4 @@ Progress: 9754 / 37897
 - `2023-07-27T03:48:10Z` — **Jonah Blake**: feat: Add lesson progress tracking in API gateway
 - `2023-07-27T07:10:58Z` — **Theo Martin**: Fix attendance timezone boundary behind feature flag
 - `2023-07-27T07:41:21Z` — **Ava Chen**: Add course enrollment integration coverage for multi-tenant path
+- `2023-07-27T08:03:42Z` — **Grace Osei**: feat: Add sales pipeline and stage transitions (#1755)
