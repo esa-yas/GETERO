@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9761
-- when: 2023-07-27T10:21:30Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 9762
+- when: 2023-07-27T10:30:14Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add leave approval workflow tests (#1761)
-- checksum: 3cd4d51ad5b5b0b7bf0c3cafd807c972e27ae587097a2c2f1302263aa1709217
+- kind: feat
+- message: Add Kanban column configuration per project after incident review
+- checksum: e052e8d491744f53344f303c95ef72c3f82b44e92e790f3b4b14ed6695a55c6f
