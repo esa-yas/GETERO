@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9759 / 37897
+Progress: 9760 / 37897
 
-- `2023-07-26T10:05:20Z` — **Jonah Blake**: test: Add project kanban move regression tests with better error codes
 - `2023-07-26T10:39:20Z` — **Jonah Blake**: Upgrade Prisma and regenerate client across packages
 - `2023-07-26T10:44:31Z` — **Ava Chen**: Refactor CRM repositories for tenant scoping behind feature flag
 - `2023-07-26T10:44:58Z` — **Hannah Lind**: security: Validate webhook secret length requirements
@@ -44,3 +43,4 @@ Progress: 9759 / 37897
 - `2023-07-27T08:36:27Z` — **Noah Okonkwo**: refactor: Reorganize Fastify plugin registration order for multi-tenant path
 - `2023-07-27T09:25:14Z` — **Theo Martin**: refactor: Simplify LMS progress calculation pipeline
 - `2023-07-27T09:33:07Z` — **Elena Rossi**: perf: Optimize customer search query performance for multi-tenant path
+- `2023-07-27T10:05:24Z` — **Jonah Blake**: docs: Add HR leave policy configuration guide behind feature flag
