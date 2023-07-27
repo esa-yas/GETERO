@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9765
-- when: 2023-07-27T11:38:09Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 9766
+- when: 2023-07-27T12:51:06Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix WebSocket reconnect storm on mobile networks
-- checksum: e16b14a251da016110439b6e737f2d6597135e94b4b046e2a888e0e74adb4ef3
+- kind: feat
+- message: feat: Add exam and question bank models
+- checksum: 384a10f46824bf9b94b9a96fbff84022d01774a5cca5cc513b0b69ea1d3a2bcc
