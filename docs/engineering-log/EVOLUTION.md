@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9769 / 37897
+Progress: 9770 / 37897
 
-- `2023-07-26T12:39:34Z` — **Priya Nair**: perf: Add covering indexes for task board queries
 - `2023-07-26T12:46:29Z` — **Marcus Webb**: Add performance review cycle entities across packages
 - `2023-07-26T12:50:45Z` — **Marcus Webb**: Extract project permission checks shared helper behind feature flag
 - `2023-07-26T13:59:34Z` — **Grace Osei**: refactor: Split HR module into attendance and leave services in API gateway
@@ -44,3 +43,4 @@ Progress: 9769 / 37897
 - `2023-07-27T15:45:35Z` — **Kai Nakamura**: test: Add project kanban move regression tests
 - `2023-07-27T15:59:58Z` — **Elena Rossi**: Add skills taxonomy and employee skills
 - `2023-07-27T17:10:55Z` — **Theo Martin**: refactor: Normalize list DTO mappers across modules
+- `2023-07-27T17:21:12Z` — **Grace Osei**: Add attendance clock-in/out endpoints
