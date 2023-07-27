@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9773 / 37897
+Progress: 9774 / 37897
 
-- `2023-07-26T14:21:58Z` — **Ava Chen**: Refactor CRM repositories for tenant scoping
 - `2023-07-26T14:31:25Z` — **Ava Chen**: feat: Add file attachment metadata model behind feature flag
 - `2023-07-26T15:24:19Z` — **Theo Martin**: Refresh seed data for demo organization after incident review
 - `2023-07-26T15:26:58Z` — **Elena Rossi**: refactor: Extract project permission checks shared helper with better error codes
@@ -44,3 +43,4 @@ Progress: 9773 / 37897
 - `2023-07-27T18:05:59Z` — **Grace Osei**: refactor: Normalize list DTO mappers across modules
 - `2023-07-27T19:01:04Z` — **Diego Alvarez**: Expand CRM customer search unit tests for multi-tenant path
 - `2023-07-27T19:09:20Z` — **Grace Osei**: Split HR module into attendance and leave services
+- `2023-07-27T20:13:03Z` — **Sofia Park**: Add CRM customer profile model
