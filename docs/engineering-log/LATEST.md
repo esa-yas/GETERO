@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9756
-- when: 2023-07-27T08:28:46Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 9757
+- when: 2023-07-27T08:36:27Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix attendance timezone boundary
-- checksum: e1a9461a404fe0a0a2fcfdbc39a9215490e2d9493f7af8845a21e230e7935103
+- kind: refactor
+- message: refactor: Reorganize Fastify plugin registration order for multi-tenant path
+- checksum: 740c1b41e0e684d605aff9e17407065e6838eb5123a4cbb5521061c84a2b1800
