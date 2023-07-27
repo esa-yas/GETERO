@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9753
-- when: 2023-07-27T07:10:58Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 9754
+- when: 2023-07-27T07:41:21Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix attendance timezone boundary behind feature flag
-- checksum: 7399bd073a032393ebc005e80872164a6d5938fac8960886b11ff91d892721ff
+- kind: test
+- message: Add course enrollment integration coverage for multi-tenant path
+- checksum: 3c8ac162cd4407366243c92ee11a6533e9ef1363a2b1eec9b723edbde3d2b12d
