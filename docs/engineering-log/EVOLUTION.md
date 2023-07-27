@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9776 / 37897
+Progress: 9777 / 37897
 
-- `2023-07-26T15:26:58Z` — **Elena Rossi**: refactor: Extract project permission checks shared helper with better error codes
 - `2023-07-26T15:57:54Z` — **Jonah Blake**: docs: Expand roadmap for education module epics for multi-tenant path
 - `2023-07-26T16:12:43Z` — **Jonah Blake**: docs: Expand roadmap for education module epics
 - `2023-07-26T16:50:21Z` — **Kai Nakamura**: security: Enforce tenant isolation on CRM list endpoints across packages
@@ -44,3 +43,4 @@ Progress: 9776 / 37897
 - `2023-07-27T20:13:03Z` — **Sofia Park**: Add CRM customer profile model
 - `2023-07-27T20:52:53Z` — **Priya Nair**: fix: Fix exam attempt score rounding in API gateway
 - `2023-07-27T21:11:36Z` — **Ava Chen**: test: Add project kanban move regression tests across packages
+- `2023-07-27T21:18:41Z` — **Priya Nair**: Update React Query defaults for stale times

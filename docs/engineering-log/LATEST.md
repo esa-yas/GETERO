@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9776
-- when: 2023-07-27T21:11:36Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 9777
+- when: 2023-07-27T21:18:41Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add project kanban move regression tests across packages
-- checksum: 9e4f794c6c4e3f97f0bdb22f4ed3a3f0122d79cbf78953b911c5751c84bf2677
+- kind: chore
+- message: Update React Query defaults for stale times
+- checksum: 30d621891b6f652c9a8535259d6dcffe1d725a8a932f06ee8b07d8701a9586c1
