@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9757
-- when: 2023-07-27T08:36:27Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 9758
+- when: 2023-07-27T09:25:14Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
 - kind: refactor
-- message: refactor: Reorganize Fastify plugin registration order for multi-tenant path
-- checksum: 740c1b41e0e684d605aff9e17407065e6838eb5123a4cbb5521061c84a2b1800
+- message: refactor: Simplify LMS progress calculation pipeline
+- checksum: c2d404ee1e5fe141e25904829de78d9642eae5dd1fc2f0a908476978fb239db7
