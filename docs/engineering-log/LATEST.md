@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9770
-- when: 2023-07-27T17:21:12Z
+- commit_index: 9771
+- when: 2023-07-27T18:05:59Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: feat
-- message: Add attendance clock-in/out endpoints
-- checksum: 551ad0f6393310be2f8501b063b4da2d5db60be9b392644d500c674ba681ad7b
+- kind: refactor
+- message: refactor: Normalize list DTO mappers across modules
+- checksum: 94bf2cfa44d4570612ae09a97c0c1dd79d21c443a2ec3dd406a7e9ff0234fae3
