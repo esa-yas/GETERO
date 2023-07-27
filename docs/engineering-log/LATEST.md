@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9775
-- when: 2023-07-27T20:52:53Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 9776
+- when: 2023-07-27T21:11:36Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix exam attempt score rounding in API gateway
-- checksum: fc2f0e57078ffa01cfad371ef8c01ffa6b5e99ae0964e621f22145556c72299f
+- kind: test
+- message: test: Add project kanban move regression tests across packages
+- checksum: 9e4f794c6c4e3f97f0bdb22f4ed3a3f0122d79cbf78953b911c5751c84bf2677
