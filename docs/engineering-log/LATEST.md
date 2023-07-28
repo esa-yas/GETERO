@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9809
-- when: 2023-07-28T19:53:22Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 9810
+- when: 2023-07-28T20:16:12Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add lesson progress tracking (#1809)
-- checksum: 974093ea38c90dc70d6494e839a25cb99c3960cb86e679403d9d91a69b309ccc
+- kind: fix
+- message: Fix race condition in notification queue in API gateway
+- checksum: 1dc0db705d7e1884abe43e93239eb48e0d0023a6866b4fe359b5b9d8e2e92a23

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9809 / 37897
+Progress: 9810 / 37897
 
-- `2023-07-27T17:21:12Z` — **Grace Osei**: Add attendance clock-in/out endpoints
 - `2023-07-27T18:05:59Z` — **Grace Osei**: refactor: Normalize list DTO mappers across modules
 - `2023-07-27T19:01:04Z` — **Diego Alvarez**: Expand CRM customer search unit tests for multi-tenant path
 - `2023-07-27T19:09:20Z` — **Grace Osei**: Split HR module into attendance and leave services
@@ -44,3 +43,4 @@ Progress: 9809 / 37897
 - `2023-07-28T19:50:30Z` — **Sofia Park**: Add leave approval workflow tests (#1807)
 - `2023-07-28T19:51:20Z` — **Noah Okonkwo**: fix: Fix WebSocket reconnect storm on mobile networks
 - `2023-07-28T19:53:22Z` — **Amira Hassan**: feat: Add lesson progress tracking (#1809)
+- `2023-07-28T20:16:12Z` — **Grace Osei**: Fix race condition in notification queue in API gateway
