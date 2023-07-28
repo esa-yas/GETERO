@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9802
-- when: 2023-07-28T14:41:09Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 9803
+- when: 2023-07-28T15:59:09Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: security
-- message: Audit log permission grant/revoke events behind feature flag
-- checksum: c5233b508fe4c638d3c146b15373e224fb21eafb56025b50be09611917150c2b
+- kind: feat
+- message: feat: Add exam and question bank models
+- checksum: 9e650874002e3a266a2a88b2ae47d1757aaadee3cc5fadacf6d0beb7df7cf02a
