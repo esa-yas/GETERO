@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9797
-- when: 2023-07-28T13:20:27Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 9798
+- when: 2023-07-28T13:23:30Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Improve database indexing strategy for CRM
-- checksum: 9a8adcc4c29ac158f9793dbad8e5f6cbbda81d88850b2fe4d9637eab95a27558
+- kind: test
+- message: Add integration tests for lead conversion with better error codes
+- checksum: 80afafc653bc2216c31fad1725af353f5b248a0c7d5f8b11b9e82c6956a7a866
