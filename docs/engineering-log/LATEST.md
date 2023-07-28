@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9789
-- when: 2023-07-28T10:41:12Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 9790
+- when: 2023-07-28T10:43:46Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: refactor
-- message: Extract project permission checks shared helper behind feature flag
-- checksum: 478b078207520bc20b80061de1f118fd29021e7f14e25e39c972457aa8757301
+- kind: feat
+- message: Add CRM customer profile model (#1790)
+- checksum: 566b77b98584325110168aaf3340d8b81304bb59d577caf6ebb6a8b0c953cb01
