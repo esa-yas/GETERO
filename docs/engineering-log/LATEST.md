@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9806
-- when: 2023-07-28T19:10:07Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 9807
+- when: 2023-07-28T19:50:30Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: security
-- message: Audit log permission grant/revoke events
-- checksum: 2da04a4d30cd9c22cd41b3af26a5fee57082a9e507cbe8b41784d2c8edc81df7
+- kind: test
+- message: Add leave approval workflow tests (#1807)
+- checksum: b0930ba5dd0675fac6b689cd3ddeae5bdb916051b10aa4243c7928cd898a39bc

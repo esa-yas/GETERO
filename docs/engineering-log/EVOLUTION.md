@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9806 / 37897
+Progress: 9807 / 37897
 
-- `2023-07-27T15:45:35Z` — **Kai Nakamura**: test: Add project kanban move regression tests
 - `2023-07-27T15:59:58Z` — **Elena Rossi**: Add skills taxonomy and employee skills
 - `2023-07-27T17:10:55Z` — **Theo Martin**: refactor: Normalize list DTO mappers across modules
 - `2023-07-27T17:21:12Z` — **Grace Osei**: Add attendance clock-in/out endpoints
@@ -44,3 +43,4 @@ Progress: 9806 / 37897
 - `2023-07-28T17:03:43Z` — **Theo Martin**: Add deal tracking activity timeline
 - `2023-07-28T17:41:36Z` — **Marcus Webb**: feat: Add notification center scaffolding across packages
 - `2023-07-28T19:10:07Z` — **Grace Osei**: Audit log permission grant/revoke events
+- `2023-07-28T19:50:30Z` — **Sofia Park**: Add leave approval workflow tests (#1807)
