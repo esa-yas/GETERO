@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9801
-- when: 2023-07-28T14:34:17Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 9802
+- when: 2023-07-28T14:41:09Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: docs
-- message: Document CRM pipeline stage contracts
-- checksum: 57a9137ab46107ad4080a43396dac3d8dd04c3b328c764b6b44204e4e222ee91
+- kind: security
+- message: Audit log permission grant/revoke events behind feature flag
+- checksum: c5233b508fe4c638d3c146b15373e224fb21eafb56025b50be09611917150c2b
