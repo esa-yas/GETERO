@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9813 / 37897
+Progress: 9814 / 37897
 
-- `2023-07-27T20:13:03Z` — **Sofia Park**: Add CRM customer profile model
 - `2023-07-27T20:52:53Z` — **Priya Nair**: fix: Fix exam attempt score rounding in API gateway
 - `2023-07-27T21:11:36Z` — **Ava Chen**: test: Add project kanban move regression tests across packages
 - `2023-07-27T21:18:41Z` — **Priya Nair**: Update React Query defaults for stale times
@@ -44,3 +43,4 @@ Progress: 9813 / 37897
 - `2023-07-28T20:31:02Z` — **Grace Osei**: refactor: Split HR module into attendance and leave services
 - `2023-07-28T20:43:08Z` — **Noah Okonkwo**: Add signed URL pattern for file downloads for multi-tenant path
 - `2023-07-28T20:50:20Z` — **Priya Nair**: docs: Update API docs for project time entries
+- `2023-07-28T21:38:39Z` — **Leo Petrov**: docs: Expand roadmap for education module epics

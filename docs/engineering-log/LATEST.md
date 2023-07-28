@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9813
-- when: 2023-07-28T20:50:20Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 9814
+- when: 2023-07-28T21:38:39Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
 - kind: docs
-- message: docs: Update API docs for project time entries
-- checksum: 5196d62e4d53bcda322277d02e89e08d943849ac81cb9daf846ccda7f10821c3
+- message: docs: Expand roadmap for education module epics
+- checksum: a780aa71b049078bf9ed4ab2beaf0dcaca3d541b3caec1ec75fb05f5e250d33e
