@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9778
-- when: 2023-07-27T21:30:40Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 9779
+- when: 2023-07-28T01:34:29Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix course enrollment capacity race across packages
-- checksum: dc077510489a637d0deed5c7957b21e7c4f960d0a96d2af504084e2103bee97e
+- kind: perf
+- message: Cache dashboard KPI partial aggregates after incident review
+- checksum: e9a71b116bdc04aec3b414612767d6327afc5421a5fde0f0fbe15687011c6103

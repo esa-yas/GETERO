@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9778 / 37897
+Progress: 9779 / 37897
 
-- `2023-07-26T16:12:43Z` — **Jonah Blake**: docs: Expand roadmap for education module epics
 - `2023-07-26T16:50:21Z` — **Kai Nakamura**: security: Enforce tenant isolation on CRM list endpoints across packages
 - `2023-07-26T17:03:07Z` — **Hannah Lind**: feat: Add sales pipeline and stage transitions with better error codes
 - `2023-07-26T17:41:19Z` — **Ava Chen**: Fix attendance timezone boundary in API gateway
@@ -44,3 +43,4 @@ Progress: 9778 / 37897
 - `2023-07-27T21:11:36Z` — **Ava Chen**: test: Add project kanban move regression tests across packages
 - `2023-07-27T21:18:41Z` — **Priya Nair**: Update React Query defaults for stale times
 - `2023-07-27T21:30:40Z` — **Priya Nair**: fix: Fix course enrollment capacity race across packages
+- `2023-07-28T01:34:29Z` — **Marcus Webb**: Cache dashboard KPI partial aggregates after incident review
