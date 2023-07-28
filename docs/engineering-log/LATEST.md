@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9791
-- when: 2023-07-28T11:00:50Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 9792
+- when: 2023-07-28T11:25:49Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: feat
-- message: Add webhook endpoint registration in API gateway
-- checksum: 3db757a0af5f3d468da25bf74f303758a4f839188de7e4e3166ab745c0a2e925
+- kind: chore
+- message: chore: Upgrade Prisma and regenerate client for multi-tenant path
+- checksum: 0578422d9df46449777502800fb72de2e83b9d5473caa1445087d92ae072bdd5
