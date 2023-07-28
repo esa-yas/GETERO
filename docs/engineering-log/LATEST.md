@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9781
-- when: 2023-07-28T06:14:02Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 9782
+- when: 2023-07-28T07:05:14Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: test
-- message: Expand CRM customer search unit tests across packages
-- checksum: 432a5b9667637dc30b355a2df877f234291f61f9b3634ec3edefc56ff4416359
+- kind: feat
+- message: Add assignment submission flow (#1782)
+- checksum: 2642d8dcb27d6bbcaad1d2e1cee42f10d36b90acff00a0e09bed999873e4a242
