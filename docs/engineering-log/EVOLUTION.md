@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9794 / 37897
+Progress: 9795 / 37897
 
-- `2023-07-27T08:03:42Z` — **Grace Osei**: feat: Add sales pipeline and stage transitions (#1755)
 - `2023-07-27T08:28:46Z` — **Jonah Blake**: Fix attendance timezone boundary
 - `2023-07-27T08:36:27Z` — **Noah Okonkwo**: refactor: Reorganize Fastify plugin registration order for multi-tenant path
 - `2023-07-27T09:25:14Z` — **Theo Martin**: refactor: Simplify LMS progress calculation pipeline
@@ -44,3 +43,4 @@ Progress: 9794 / 37897
 - `2023-07-28T11:25:49Z` — **Leo Petrov**: chore: Upgrade Prisma and regenerate client for multi-tenant path
 - `2023-07-28T11:40:53Z` — **Priya Nair**: Fix task assignee unique constraint clash across packages
 - `2023-07-28T11:47:18Z` — **Hannah Lind**: security: Add signed URL pattern for file downloads across packages
+- `2023-07-28T12:09:07Z` — **Hannah Lind**: Fix task assignee unique constraint clash in API gateway
