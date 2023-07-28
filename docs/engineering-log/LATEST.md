@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9808
-- when: 2023-07-28T19:51:20Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 9809
+- when: 2023-07-28T19:53:22Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix WebSocket reconnect storm on mobile networks
-- checksum: 39af46c2cf9499c2ebae8b1e9fb660a270cd52cf0604f94f846c5b13f125076a
+- kind: feat
+- message: feat: Add lesson progress tracking (#1809)
+- checksum: 974093ea38c90dc70d6494e839a25cb99c3960cb86e679403d9d91a69b309ccc
