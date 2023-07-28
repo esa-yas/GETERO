@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9792
-- when: 2023-07-28T11:25:49Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 9793
+- when: 2023-07-28T11:40:53Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Upgrade Prisma and regenerate client for multi-tenant path
-- checksum: 0578422d9df46449777502800fb72de2e83b9d5473caa1445087d92ae072bdd5
+- kind: fix
+- message: Fix task assignee unique constraint clash across packages
+- checksum: ad33a5bf5be5e2744f9081aa74f0057a226646feedac336c7ae7e22f1ece0a54
