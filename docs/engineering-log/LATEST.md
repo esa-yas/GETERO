@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9790
-- when: 2023-07-28T10:43:46Z
+- commit_index: 9791
+- when: 2023-07-28T11:00:50Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
 - kind: feat
-- message: Add CRM customer profile model (#1790)
-- checksum: 566b77b98584325110168aaf3340d8b81304bb59d577caf6ebb6a8b0c953cb01
+- message: Add webhook endpoint registration in API gateway
+- checksum: 3db757a0af5f3d468da25bf74f303758a4f839188de7e4e3166ab745c0a2e925
