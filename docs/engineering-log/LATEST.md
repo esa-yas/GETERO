@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9814
-- when: 2023-07-28T21:38:39Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 9815
+- when: 2023-07-28T22:19:10Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
 - kind: docs
-- message: docs: Expand roadmap for education module epics
-- checksum: a780aa71b049078bf9ed4ab2beaf0dcaca3d541b3caec1ec75fb05f5e250d33e
+- message: Document LMS certificate generation rules for multi-tenant path
+- checksum: 2367caf73d48bb3f0d7838f747599a07c8afce86847721a0d815ab1f333c4856
