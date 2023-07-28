@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9812
-- when: 2023-07-28T20:43:08Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 9813
+- when: 2023-07-28T20:50:20Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: security
-- message: Add signed URL pattern for file downloads for multi-tenant path
-- checksum: 09da2a54e27094405bed470130c1ad5b82d6cab6fc0d3340cd995b918073d950
+- kind: docs
+- message: docs: Update API docs for project time entries
+- checksum: 5196d62e4d53bcda322277d02e89e08d943849ac81cb9daf846ccda7f10821c3
