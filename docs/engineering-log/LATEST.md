@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9788
-- when: 2023-07-28T09:31:56Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 9789
+- when: 2023-07-28T10:41:12Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Upgrade Prisma and regenerate client after incident review
-- checksum: bc2efcbc1d03567cb5d92639dbba1d32473da247b3524c94bd66853a0144afe4
+- kind: refactor
+- message: Extract project permission checks shared helper behind feature flag
+- checksum: 478b078207520bc20b80061de1f118fd29021e7f14e25e39c972457aa8757301
