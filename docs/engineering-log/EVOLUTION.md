@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9822 / 37897
+Progress: 9823 / 37897
 
-- `2023-07-28T07:24:01Z` — **Kai Nakamura**: chore: Bump Fastify and security-related plugins across packages
 - `2023-07-28T08:26:15Z` — **Kai Nakamura**: security: Enforce tenant isolation on CRM list endpoints
 - `2023-07-28T08:27:28Z` — **Leo Petrov**: feat: Add deal tracking activity timeline with better error codes
 - `2023-07-28T08:32:17Z` — **Noah Okonkwo**: feat: Add time entry logging API
@@ -44,3 +43,4 @@ Progress: 9822 / 37897
 - `2023-07-29T12:53:39Z` — **Riley Brooks**: fix: Fix course enrollment capacity race
 - `2023-07-29T13:31:33Z` — **Grace Osei**: Add contract validation schema tests
 - `2023-07-29T15:33:19Z` — **Kai Nakamura**: chore: Bump Fastify and security-related plugins after incident review
+- `2023-07-29T15:52:17Z` — **Sofia Park**: Fix task assignee unique constraint clash across packages
