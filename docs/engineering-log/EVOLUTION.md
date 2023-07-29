@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9818 / 37897
+Progress: 9819 / 37897
 
-- `2023-07-28T01:34:29Z` — **Marcus Webb**: Cache dashboard KPI partial aggregates after incident review
 - `2023-07-28T03:19:55Z` — **Jonah Blake**: test: Add contract validation schema tests
 - `2023-07-28T06:14:02Z` — **Grace Osei**: Expand CRM customer search unit tests across packages
 - `2023-07-28T07:05:14Z` — **Riley Brooks**: Add assignment submission flow (#1782)
@@ -44,3 +43,4 @@ Progress: 9818 / 37897
 - `2023-07-28T22:49:39Z` — **Riley Brooks**: Reorganize Fastify plugin registration order
 - `2023-07-29T00:43:42Z` — **Riley Brooks**: Fix sprint date validation when overlapping (#1817)
 - `2023-07-29T03:18:42Z` — **Kai Nakamura**: test: Add integration tests for lead conversion with better error codes
+- `2023-07-29T12:38:34Z` — **Jonah Blake**: Fix course enrollment capacity race

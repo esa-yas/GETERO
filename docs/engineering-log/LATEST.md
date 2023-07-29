@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9818
-- when: 2023-07-29T03:18:42Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 9819
+- when: 2023-07-29T12:38:34Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add integration tests for lead conversion with better error codes
-- checksum: 9c5d1125927605ad7b096ec73ae3cba09245797d666cbff4a640dc87cfeb5992
+- kind: fix
+- message: Fix course enrollment capacity race
+- checksum: 2316c152d2baee992899a2fc20535b83d2b97b218ed361050b536f118f97b46e
