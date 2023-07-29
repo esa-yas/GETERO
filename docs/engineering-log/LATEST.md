@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9819
-- when: 2023-07-29T12:38:34Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 9820
+- when: 2023-07-29T12:53:39Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
 - kind: fix
-- message: Fix course enrollment capacity race
-- checksum: 2316c152d2baee992899a2fc20535b83d2b97b218ed361050b536f118f97b46e
+- message: fix: Fix course enrollment capacity race
+- checksum: 6e3866077ac8b88b1af06ddca2b0760931255517d92b91dc144a33cde4485efa
