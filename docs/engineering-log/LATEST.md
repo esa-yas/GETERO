@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9817
-- when: 2023-07-29T00:43:42Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 9818
+- when: 2023-07-29T03:18:42Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix sprint date validation when overlapping (#1817)
-- checksum: 1fec52de3f955c655860333256b1cde7c89a94b7091b472ddbf2da7f66b77da3
+- kind: test
+- message: test: Add integration tests for lead conversion with better error codes
+- checksum: 9c5d1125927605ad7b096ec73ae3cba09245797d666cbff4a640dc87cfeb5992
