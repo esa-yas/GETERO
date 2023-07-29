@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9816 / 37897
+Progress: 9817 / 37897
 
-- `2023-07-27T21:18:41Z` — **Priya Nair**: Update React Query defaults for stale times
 - `2023-07-27T21:30:40Z` — **Priya Nair**: fix: Fix course enrollment capacity race across packages
 - `2023-07-28T01:34:29Z` — **Marcus Webb**: Cache dashboard KPI partial aggregates after incident review
 - `2023-07-28T03:19:55Z` — **Jonah Blake**: test: Add contract validation schema tests
@@ -44,3 +43,4 @@ Progress: 9816 / 37897
 - `2023-07-28T21:38:39Z` — **Leo Petrov**: docs: Expand roadmap for education module epics
 - `2023-07-28T22:19:10Z` — **Grace Osei**: Document LMS certificate generation rules for multi-tenant path
 - `2023-07-28T22:49:39Z` — **Riley Brooks**: Reorganize Fastify plugin registration order
+- `2023-07-29T00:43:42Z` — **Riley Brooks**: Fix sprint date validation when overlapping (#1817)
