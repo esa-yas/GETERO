@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9830
-- when: 2023-07-30T08:24:30Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 9831
+- when: 2023-07-30T09:01:43Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: chore
-- message: Upgrade Prisma and regenerate client
-- checksum: 5301fa1cfcae73c2583c102e8cbe9273154f5fde86dbe85a0f8fdbecd48cd4b7
+- kind: refactor
+- message: refactor: Reorganize Fastify plugin registration order behind feature flag
+- checksum: 6cfe667acb856a7192ba8e9824883071d59d25d6daf8cd24bd7fe246dbdf0045
