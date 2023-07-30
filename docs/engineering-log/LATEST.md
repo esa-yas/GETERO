@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9836
-- when: 2023-07-30T13:04:38Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 9837
+- when: 2023-07-30T13:13:00Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Add HR leave policy configuration guide
-- checksum: a8a94059d10dc3c07341bbeb71760f52e97d660eba4ccad0062c4cc35cca51fc
+- kind: refactor
+- message: refactor: Refactor CRM repositories for tenant scoping after incident review
+- checksum: 4f9ab3aefec3639a14ffec6dbc980d04788ba1317055f6ce65bf6312e5aa7414
