@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9839
-- when: 2023-07-30T18:27:13Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 9840
+- when: 2023-07-30T18:48:50Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix exam attempt score rounding
-- checksum: a9893a6386454c5a1f9ce78811fc5502597f29227ff79350d4bb92520c6453d8
+- kind: feat
+- message: feat: Add CRM customer profile model
+- checksum: 89c885c646e7097c7dc997d78addb57f260f3939d04ffc2accc0e2340e85f0cd
