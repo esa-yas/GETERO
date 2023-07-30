@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9833 / 37897
+Progress: 9834 / 37897
 
-- `2023-07-28T11:47:18Z` — **Hannah Lind**: security: Add signed URL pattern for file downloads across packages
 - `2023-07-28T12:09:07Z` — **Hannah Lind**: Fix task assignee unique constraint clash in API gateway
 - `2023-07-28T13:05:10Z` — **Hannah Lind**: feat: Add task comments and mentions
 - `2023-07-28T13:20:27Z` — **Riley Brooks**: perf: Improve database indexing strategy for CRM
@@ -44,3 +43,4 @@ Progress: 9833 / 37897
 - `2023-07-30T09:01:43Z` — **Grace Osei**: refactor: Reorganize Fastify plugin registration order behind feature flag
 - `2023-07-30T09:48:01Z` — **Grace Osei**: chore: Align ESLint rules across packages
 - `2023-07-30T11:00:20Z` — **Sofia Park**: Fix race condition in notification queue
+- `2023-07-30T12:04:13Z` — **Sofia Park**: Simplify LMS progress calculation pipeline (#1834)
