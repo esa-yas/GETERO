@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9837 / 37897
+Progress: 9838 / 37897
 
-- `2023-07-28T13:23:30Z` — **Noah Okonkwo**: Add integration tests for lead conversion with better error codes
 - `2023-07-28T13:28:00Z` — **Noah Okonkwo**: feat: Add customer communication history notes with better error codes
 - `2023-07-28T14:16:07Z` — **Riley Brooks**: Normalize list DTO mappers across modules in API gateway
 - `2023-07-28T14:34:17Z` — **Marcus Webb**: Document CRM pipeline stage contracts
@@ -44,3 +43,4 @@ Progress: 9837 / 37897
 - `2023-07-30T12:34:05Z` — **Leo Petrov**: refactor: Normalize list DTO mappers across modules
 - `2023-07-30T13:04:38Z` — **Leo Petrov**: docs: Add HR leave policy configuration guide
 - `2023-07-30T13:13:00Z` — **Jonah Blake**: refactor: Refactor CRM repositories for tenant scoping after incident review
+- `2023-07-30T16:21:34Z` — **Kai Nakamura**: feat: Add lead capture and qualification workflow
