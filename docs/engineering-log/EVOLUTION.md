@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9828 / 37897
+Progress: 9829 / 37897
 
-- `2023-07-28T10:41:12Z` — **Jonah Blake**: Extract project permission checks shared helper behind feature flag
 - `2023-07-28T10:43:46Z` — **Noah Okonkwo**: Add CRM customer profile model (#1790)
 - `2023-07-28T11:00:50Z` — **Noah Okonkwo**: Add webhook endpoint registration in API gateway
 - `2023-07-28T11:25:49Z` — **Leo Petrov**: chore: Upgrade Prisma and regenerate client for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 9828 / 37897
 - `2023-07-29T20:11:15Z` — **Elena Rossi**: chore: Bump Fastify and security-related plugins after incident review
 - `2023-07-30T00:06:50Z` — **Leo Petrov**: Document CRM pipeline stage contracts
 - `2023-07-30T02:39:26Z` — **Amira Hassan**: Add signed URL pattern for file downloads with better error codes
+- `2023-07-30T08:06:16Z` — **Marcus Webb**: chore: Align ESLint rules across packages (#1829)
