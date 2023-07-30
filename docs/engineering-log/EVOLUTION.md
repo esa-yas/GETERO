@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9840 / 37897
+Progress: 9841 / 37897
 
-- `2023-07-28T14:34:17Z` — **Marcus Webb**: Document CRM pipeline stage contracts
 - `2023-07-28T14:41:09Z` — **Leo Petrov**: Audit log permission grant/revoke events behind feature flag
 - `2023-07-28T15:59:09Z` — **Kai Nakamura**: feat: Add exam and question bank models
 - `2023-07-28T17:03:43Z` — **Theo Martin**: Add deal tracking activity timeline
@@ -44,3 +43,4 @@ Progress: 9840 / 37897
 - `2023-07-30T16:21:34Z` — **Kai Nakamura**: feat: Add lead capture and qualification workflow
 - `2023-07-30T18:27:13Z` — **Kai Nakamura**: fix: Fix exam attempt score rounding
 - `2023-07-30T18:48:50Z` — **Ava Chen**: feat: Add CRM customer profile model
+- `2023-07-30T20:20:44Z` — **Ava Chen**: chore: Update React Query defaults for stale times

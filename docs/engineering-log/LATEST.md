@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9840
-- when: 2023-07-30T18:48:50Z
+- commit_index: 9841
+- when: 2023-07-30T20:20:44Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add CRM customer profile model
-- checksum: 89c885c646e7097c7dc997d78addb57f260f3939d04ffc2accc0e2340e85f0cd
+- kind: chore
+- message: chore: Update React Query defaults for stale times
+- checksum: 72c603aa014a8f5ec19e8359cfade54f4dfa4b87e7f20de7a32c66a7f7a7a923
