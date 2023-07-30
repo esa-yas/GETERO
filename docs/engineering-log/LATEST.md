@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9842
-- when: 2023-07-30T20:32:38Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 9843
+- when: 2023-07-30T20:45:11Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: chore
-- message: Align ESLint rules across packages (#1842)
-- checksum: 32b63583069eb303cf0bd83ea69f2cae64c97a51f2ea23c46cb636818aa2e5c7
+- kind: feat
+- message: Add exam and question bank models after incident review
+- checksum: f3aa6fedd0aa0d3edc61ef26b0272c4d1497fe78ade0955534b8ba2a65642416
