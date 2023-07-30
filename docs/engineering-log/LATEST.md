@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9835
-- when: 2023-07-30T12:34:05Z
+- commit_index: 9836
+- when: 2023-07-30T13:04:38Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Normalize list DTO mappers across modules
-- checksum: 130239da18bdcbb41c49dd98719ed83a2718f49a8b58cf09cbf81e374660562b
+- kind: docs
+- message: docs: Add HR leave policy configuration guide
+- checksum: a8a94059d10dc3c07341bbeb71760f52e97d660eba4ccad0062c4cc35cca51fc
