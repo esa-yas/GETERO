@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9834
-- when: 2023-07-30T12:04:13Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 9835
+- when: 2023-07-30T12:34:05Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
 - kind: refactor
-- message: Simplify LMS progress calculation pipeline (#1834)
-- checksum: 608a4bce12fe934b2d13bb07447133a16fbcbe3ec0ad786725b429196a7eea40
+- message: refactor: Normalize list DTO mappers across modules
+- checksum: 130239da18bdcbb41c49dd98719ed83a2718f49a8b58cf09cbf81e374660562b
