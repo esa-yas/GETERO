@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9832
-- when: 2023-07-30T09:48:01Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 9833
+- when: 2023-07-30T11:00:20Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Align ESLint rules across packages
-- checksum: 01cde8311c132bdbdac372eeb2159e906f59681701e7c343432a47c7dfe261cb
+- kind: fix
+- message: Fix race condition in notification queue
+- checksum: 8d4378390aecd5e94df253202e8025e2170266e877fe4fd3a9a21cb7d9a8543e
