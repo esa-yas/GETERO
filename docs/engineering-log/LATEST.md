@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9829
-- when: 2023-07-30T08:06:16Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 9830
+- when: 2023-07-30T08:24:30Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
 - kind: chore
-- message: chore: Align ESLint rules across packages (#1829)
-- checksum: d03e063072c9afd8a4f9480edc39aeda08c5d629f5bb45668de563d8f68eedd2
+- message: Upgrade Prisma and regenerate client
+- checksum: 5301fa1cfcae73c2583c102e8cbe9273154f5fde86dbe85a0f8fdbecd48cd4b7
