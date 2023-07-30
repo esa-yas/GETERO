@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9841
-- when: 2023-07-30T20:20:44Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 9842
+- when: 2023-07-30T20:32:38Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
 - kind: chore
-- message: chore: Update React Query defaults for stale times
-- checksum: 72c603aa014a8f5ec19e8359cfade54f4dfa4b87e7f20de7a32c66a7f7a7a923
+- message: Align ESLint rules across packages (#1842)
+- checksum: 32b63583069eb303cf0bd83ea69f2cae64c97a51f2ea23c46cb636818aa2e5c7
