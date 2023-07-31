@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9865
-- when: 2023-07-31T17:12:25Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 9866
+- when: 2023-07-31T17:45:32Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: security
-- message: security: Restrict role assignment to org admins across packages
-- checksum: 619e69673f0f779c8f4ae3bee44938572b96f8b6ecfaa8a701bfba76c8c1ec9e
+- kind: chore
+- message: Upgrade Prisma and regenerate client (#1866)
+- checksum: 3d581df5bfc22ec2b2dabbbe6cda04de9b0b7fc84052686845b7e765d218bd37
