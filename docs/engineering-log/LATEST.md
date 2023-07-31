@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9856
-- when: 2023-07-31T13:38:28Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 9857
+- when: 2023-07-31T13:52:43Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: refactor
-- message: Simplify LMS progress calculation pipeline behind feature flag
-- checksum: fb0fede001f2ffdd5bc2e9ebad04fea8c4fbf0fce2bceda713cb796ea49aad92
+- kind: fix
+- message: Fix course enrollment capacity race (#1857)
+- checksum: 7b962b5303bd8782b38d17c566a3f7769e74b303724a36eab960c4d7e670daca
