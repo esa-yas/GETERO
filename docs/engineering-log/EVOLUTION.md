@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9864 / 37897
+Progress: 9865 / 37897
 
-- `2023-07-29T18:16:08Z` — **Elena Rossi**: refactor: Normalize list DTO mappers across modules after incident review
 - `2023-07-29T20:11:15Z` — **Elena Rossi**: chore: Bump Fastify and security-related plugins after incident review
 - `2023-07-30T00:06:50Z` — **Leo Petrov**: Document CRM pipeline stage contracts
 - `2023-07-30T02:39:26Z` — **Amira Hassan**: Add signed URL pattern for file downloads with better error codes
@@ -44,3 +43,4 @@ Progress: 9864 / 37897
 - `2023-07-31T15:36:21Z` — **Diego Alvarez**: Add LMS course and lesson schema with better error codes
 - `2023-07-31T16:02:12Z` — **Theo Martin**: security: Add signed URL pattern for file downloads for multi-tenant path
 - `2023-07-31T17:01:52Z` — **Diego Alvarez**: security: Restrict role assignment to org admins
+- `2023-07-31T17:12:25Z` — **Noah Okonkwo**: security: Restrict role assignment to org admins across packages

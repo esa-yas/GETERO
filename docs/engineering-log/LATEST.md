@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9864
-- when: 2023-07-31T17:01:52Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 9865
+- when: 2023-07-31T17:12:25Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
 - kind: security
-- message: security: Restrict role assignment to org admins
-- checksum: cabeeff6f9840e257d03a991b03a57e44e6b7564a367ac204fce8e889365bc05
+- message: security: Restrict role assignment to org admins across packages
+- checksum: 619e69673f0f779c8f4ae3bee44938572b96f8b6ecfaa8a701bfba76c8c1ec9e
