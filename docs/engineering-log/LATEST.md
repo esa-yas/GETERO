@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9861
-- when: 2023-07-31T15:35:27Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 9862
+- when: 2023-07-31T15:36:21Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Improve database indexing strategy for CRM
-- checksum: 5d3026045008776730ae91799b4a0cf14e405f9fe5c9a84095609010785e1e78
+- kind: feat
+- message: Add LMS course and lesson schema with better error codes
+- checksum: 143d90ca81b75ce3529bef1615b1ba34924b6a401d96e03021b588a143f29bbe
