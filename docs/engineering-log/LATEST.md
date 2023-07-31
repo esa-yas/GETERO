@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9853
-- when: 2023-07-31T11:00:33Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 9854
+- when: 2023-07-31T12:40:45Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix WebSocket reconnect storm on mobile networks
-- checksum: 445f53f129ccf0fb327aab45d437bae5a3fbb04a29b8c54575f78373874e143d
+- kind: perf
+- message: Add covering indexes for task board queries with better error codes
+- checksum: 9e9ebcb37d52a33ba5f43aedee3ac52375802b028e3efd25a9282342c75a1033

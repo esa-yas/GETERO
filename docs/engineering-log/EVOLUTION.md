@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9853 / 37897
+Progress: 9854 / 37897
 
-- `2023-07-28T21:38:39Z` — **Leo Petrov**: docs: Expand roadmap for education module epics
 - `2023-07-28T22:19:10Z` — **Grace Osei**: Document LMS certificate generation rules for multi-tenant path
 - `2023-07-28T22:49:39Z` — **Riley Brooks**: Reorganize Fastify plugin registration order
 - `2023-07-29T00:43:42Z` — **Riley Brooks**: Fix sprint date validation when overlapping (#1817)
@@ -44,3 +43,4 @@ Progress: 9853 / 37897
 - `2023-07-31T10:20:15Z` — **Diego Alvarez**: feat: Add employee goals and check-ins with better error codes
 - `2023-07-31T10:59:53Z` — **Ava Chen**: refactor: Normalize list DTO mappers across modules after incident review
 - `2023-07-31T11:00:33Z` — **Noah Okonkwo**: fix: Fix WebSocket reconnect storm on mobile networks
+- `2023-07-31T12:40:45Z` — **Priya Nair**: Add covering indexes for task board queries with better error codes
