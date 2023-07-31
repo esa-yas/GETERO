@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9868
-- when: 2023-07-31T17:58:19Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 9869
+- when: 2023-07-31T19:19:34Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
 - kind: feat
-- message: Add lead capture and qualification workflow behind feature flag
-- checksum: 1ba4dee28c52f2ecfe5131d6084882d5a1ecc9bbd09a48beb40ecb14b196c4ea
+- message: Add Kanban column configuration per project
+- checksum: c5d433c4f7141e3dbb6a6056e7983843bc37e07974d45880469f470012ea3f7b
