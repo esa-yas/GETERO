@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9845
-- when: 2023-07-31T04:25:45Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 9846
+- when: 2023-07-31T07:11:41Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: security
-- message: Audit log permission grant/revoke events in API gateway
-- checksum: 817405dc4c905440cc9ab1515e6c976299fdf493482295c74bd6a4ab9d36301e
+- kind: fix
+- message: fix: Fix file upload MIME allowlist bypass
+- checksum: efcf7b8db060b322202ec9ed89b4930e979692e020341864ca8f5fd08d21c232
