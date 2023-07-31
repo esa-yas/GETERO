@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9846 / 37897
+Progress: 9847 / 37897
 
-- `2023-07-28T19:50:30Z` — **Sofia Park**: Add leave approval workflow tests (#1807)
 - `2023-07-28T19:51:20Z` — **Noah Okonkwo**: fix: Fix WebSocket reconnect storm on mobile networks
 - `2023-07-28T19:53:22Z` — **Amira Hassan**: feat: Add lesson progress tracking (#1809)
 - `2023-07-28T20:16:12Z` — **Grace Osei**: Fix race condition in notification queue in API gateway
@@ -44,3 +43,4 @@ Progress: 9846 / 37897
 - `2023-07-31T04:04:59Z` — **Grace Osei**: Refactor CRM repositories for tenant scoping behind feature flag
 - `2023-07-31T04:25:45Z` — **Leo Petrov**: Audit log permission grant/revoke events in API gateway
 - `2023-07-31T07:11:41Z` — **Marcus Webb**: fix: Fix file upload MIME allowlist bypass
+- `2023-07-31T07:27:39Z` — **Kai Nakamura**: docs: Document LMS certificate generation rules
