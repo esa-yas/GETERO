@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9854 / 37897
+Progress: 9855 / 37897
 
-- `2023-07-28T22:19:10Z` — **Grace Osei**: Document LMS certificate generation rules for multi-tenant path
 - `2023-07-28T22:49:39Z` — **Riley Brooks**: Reorganize Fastify plugin registration order
 - `2023-07-29T00:43:42Z` — **Riley Brooks**: Fix sprint date validation when overlapping (#1817)
 - `2023-07-29T03:18:42Z` — **Kai Nakamura**: test: Add integration tests for lead conversion with better error codes
@@ -44,3 +43,4 @@ Progress: 9854 / 37897
 - `2023-07-31T10:59:53Z` — **Ava Chen**: refactor: Normalize list DTO mappers across modules after incident review
 - `2023-07-31T11:00:33Z` — **Noah Okonkwo**: fix: Fix WebSocket reconnect storm on mobile networks
 - `2023-07-31T12:40:45Z` — **Priya Nair**: Add covering indexes for task board queries with better error codes
+- `2023-07-31T12:54:30Z` — **Grace Osei**: Add sales pipeline and stage transitions in API gateway

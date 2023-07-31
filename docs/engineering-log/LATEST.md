@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9854
-- when: 2023-07-31T12:40:45Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 9855
+- when: 2023-07-31T12:54:30Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: perf
-- message: Add covering indexes for task board queries with better error codes
-- checksum: 9e9ebcb37d52a33ba5f43aedee3ac52375802b028e3efd25a9282342c75a1033
+- kind: feat
+- message: Add sales pipeline and stage transitions in API gateway
+- checksum: d3bf3e85f1848271268eb38aac650b2c4ebb87374f51d8439e35807e0de02a96
