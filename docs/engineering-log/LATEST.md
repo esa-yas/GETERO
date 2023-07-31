@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9857
-- when: 2023-07-31T13:52:43Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 9858
+- when: 2023-07-31T14:24:35Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix course enrollment capacity race (#1857)
-- checksum: 7b962b5303bd8782b38d17c566a3f7769e74b303724a36eab960c4d7e670daca
+- kind: feat
+- message: feat: Add webhook endpoint registration for multi-tenant path
+- checksum: 1027fe3309b7c326e232d09ca05f0be1431c856b5dbf2ee194d55fec4dd9a073
