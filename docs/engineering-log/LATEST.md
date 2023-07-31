@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9858
-- when: 2023-07-31T14:24:35Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 9859
+- when: 2023-07-31T15:08:34Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add webhook endpoint registration for multi-tenant path
-- checksum: 1027fe3309b7c326e232d09ca05f0be1431c856b5dbf2ee194d55fec4dd9a073
+- message: feat: Add performance review cycle entities with better error codes
+- checksum: 0411c4b6b0030ab73d2d46a4f3b113d4e5c0e49f8c9421b0944f0efb5fedb2c0
