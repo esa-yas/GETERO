@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9866
-- when: 2023-07-31T17:45:32Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 9867
+- when: 2023-07-31T17:52:45Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: chore
-- message: Upgrade Prisma and regenerate client (#1866)
-- checksum: 3d581df5bfc22ec2b2dabbbe6cda04de9b0b7fc84052686845b7e765d218bd37
+- kind: fix
+- message: Fix pipeline stage reorder off-by-one
+- checksum: 1948b869e4ea520f68bd9c204772609e464c5409481ea2e4fe13ecbf1b3ea0ff
