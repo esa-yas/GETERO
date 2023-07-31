@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9851
-- when: 2023-07-31T10:20:15Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 9852
+- when: 2023-07-31T10:59:53Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add employee goals and check-ins with better error codes
-- checksum: 9a03dd628227b2e8794107433f8fc04208b09f1c9e02f5cc11b3a65cfde39023
+- kind: refactor
+- message: refactor: Normalize list DTO mappers across modules after incident review
+- checksum: b21f815ca4ac3d8355fe233643a96dee5b9a202901160cea1dfd96aed42adff6
