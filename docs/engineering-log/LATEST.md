@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9855
-- when: 2023-07-31T12:54:30Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 9856
+- when: 2023-07-31T13:38:28Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: feat
-- message: Add sales pipeline and stage transitions in API gateway
-- checksum: d3bf3e85f1848271268eb38aac650b2c4ebb87374f51d8439e35807e0de02a96
+- kind: refactor
+- message: Simplify LMS progress calculation pipeline behind feature flag
+- checksum: fb0fede001f2ffdd5bc2e9ebad04fea8c4fbf0fce2bceda713cb796ea49aad92
