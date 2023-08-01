@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9872
-- when: 2023-08-01T01:12:26Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 9873
+- when: 2023-08-01T02:16:00Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: refactor
-- message: Simplify LMS progress calculation pipeline with better error codes
-- checksum: 0e521db96f2620346abd50ab11c6ee10743a6b3a1b35d246470f6f3f6b6859e7
+- kind: test
+- message: Add project kanban move regression tests
+- checksum: 8dbafc128290f96d9fa1e3f344525d55c09629ff6907e847aacd6a9b7c69ac6c
