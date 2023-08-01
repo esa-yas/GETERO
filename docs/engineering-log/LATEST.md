@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9874
-- when: 2023-08-01T02:19:27Z
+- commit_index: 9875
+- when: 2023-08-01T06:58:55Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: security
-- message: security: Validate webhook secret length requirements for multi-tenant path
-- checksum: c095c3c188637e236699c30f2607b4351092c6378b3bd073b7fa0199ecf124f9
+- kind: docs
+- message: docs: Expand roadmap for education module epics for multi-tenant path
+- checksum: 6575d645035567f5035760866dd49d34d10875e70ad86b8005198089facfca25
