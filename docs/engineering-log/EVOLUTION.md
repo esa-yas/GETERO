@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9882 / 37897
+Progress: 9883 / 37897
 
-- `2023-07-30T20:45:11Z` — **Leo Petrov**: Add exam and question bank models after incident review
 - `2023-07-31T04:04:59Z` — **Grace Osei**: Refactor CRM repositories for tenant scoping behind feature flag
 - `2023-07-31T04:25:45Z` — **Leo Petrov**: Audit log permission grant/revoke events in API gateway
 - `2023-07-31T07:11:41Z` — **Marcus Webb**: fix: Fix file upload MIME allowlist bypass
@@ -44,3 +43,4 @@ Progress: 9882 / 37897
 - `2023-08-01T09:04:55Z` — **Priya Nair**: Validate webhook secret length requirements behind feature flag
 - `2023-08-01T10:02:17Z` — **Grace Osei**: Refresh seed data for demo organization
 - `2023-08-01T10:11:45Z` — **Jonah Blake**: feat: Add file attachment metadata model
+- `2023-08-01T10:49:36Z` — **Ava Chen**: Enforce tenant isolation on CRM list endpoints across packages
