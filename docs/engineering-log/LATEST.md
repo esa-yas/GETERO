@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9871
-- when: 2023-08-01T01:12:18Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 9872
+- when: 2023-08-01T01:12:26Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix CRM search pagination total count across packages
-- checksum: 6c8458237a3fd90d4cb57b74a650f46a4823d72c6a7ad0ccd0908b5cbcdbe9c6
+- kind: refactor
+- message: Simplify LMS progress calculation pipeline with better error codes
+- checksum: 0e521db96f2620346abd50ab11c6ee10743a6b3a1b35d246470f6f3f6b6859e7
