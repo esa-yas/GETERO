@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9883
-- when: 2023-08-01T10:49:36Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 9884
+- when: 2023-08-01T10:56:28Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: security
-- message: Enforce tenant isolation on CRM list endpoints across packages
-- checksum: c657b571daa3076ad0fdaf65783654e9e92dd48248c02f817e0ed6f13469cb64
+- kind: feat
+- message: Add leave request approval workflow across packages
+- checksum: 9c4f3ec5fe4eb5981a6094b675b61530fa02a8a6b8b17db6495e360e9d56b811
