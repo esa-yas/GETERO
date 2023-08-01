@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9884
-- when: 2023-08-01T10:56:28Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 9885
+- when: 2023-08-01T11:11:46Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: feat
-- message: Add leave request approval workflow across packages
-- checksum: 9c4f3ec5fe4eb5981a6094b675b61530fa02a8a6b8b17db6495e360e9d56b811
+- kind: test
+- message: Add project kanban move regression tests (#1885)
+- checksum: 2a15a6ee185693a34769a931c309c0442c56d07a44b54bed9d3263cdd02cfca1

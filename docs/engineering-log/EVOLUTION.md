@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9884 / 37897
+Progress: 9885 / 37897
 
-- `2023-07-31T04:25:45Z` — **Leo Petrov**: Audit log permission grant/revoke events in API gateway
 - `2023-07-31T07:11:41Z` — **Marcus Webb**: fix: Fix file upload MIME allowlist bypass
 - `2023-07-31T07:27:39Z` — **Kai Nakamura**: docs: Document LMS certificate generation rules
 - `2023-07-31T07:29:47Z` — **Diego Alvarez**: chore: Update React Query defaults for stale times
@@ -44,3 +43,4 @@ Progress: 9884 / 37897
 - `2023-08-01T10:11:45Z` — **Jonah Blake**: feat: Add file attachment metadata model
 - `2023-08-01T10:49:36Z` — **Ava Chen**: Enforce tenant isolation on CRM list endpoints across packages
 - `2023-08-01T10:56:28Z` — **Theo Martin**: Add leave request approval workflow across packages
+- `2023-08-01T11:11:46Z` — **Priya Nair**: Add project kanban move regression tests (#1885)
