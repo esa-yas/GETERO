@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9878 / 37897
+Progress: 9879 / 37897
 
-- `2023-07-30T18:27:13Z` — **Kai Nakamura**: fix: Fix exam attempt score rounding
 - `2023-07-30T18:48:50Z` — **Ava Chen**: feat: Add CRM customer profile model
 - `2023-07-30T20:20:44Z` — **Ava Chen**: chore: Update React Query defaults for stale times
 - `2023-07-30T20:32:38Z` — **Diego Alvarez**: Align ESLint rules across packages (#1842)
@@ -44,3 +43,4 @@ Progress: 9878 / 37897
 - `2023-08-01T07:12:45Z` — **Theo Martin**: docs: Document CRM pipeline stage contracts across packages
 - `2023-08-01T07:41:04Z` — **Priya Nair**: Fix soft-deleted customers appearing in search
 - `2023-08-01T08:08:02Z` — **Priya Nair**: Split HR module into attendance and leave services after incident review
+- `2023-08-01T08:24:11Z` — **Priya Nair**: Normalize list DTO mappers across modules behind feature flag

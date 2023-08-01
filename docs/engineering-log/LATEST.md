@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9878
-- when: 2023-08-01T08:08:02Z
+- commit_index: 9879
+- when: 2023-08-01T08:24:11Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 1
 - kind: refactor
-- message: Split HR module into attendance and leave services after incident review
-- checksum: 7d18e5bf702fef0b6f707d240f99bb88fd911e540f5c206131131eecd3284e61
+- message: Normalize list DTO mappers across modules behind feature flag
+- checksum: c5421f03ebbec3504eedb7cc74abd6551f5925a9f36b176fcbd9a6ddcc21fd3c
