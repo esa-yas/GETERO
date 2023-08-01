@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9886
-- when: 2023-08-01T11:45:52Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 9887
+- when: 2023-08-01T12:02:40Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix sprint date validation when overlapping
-- checksum: 1e9738d83d3d50a0f4b0229785da5b17c52bece0fcc4b85a5691aa769c3c1f27
+- kind: feat
+- message: Add skills taxonomy and employee skills
+- checksum: 5d51fdee60345677ff0b14f867fb458d377b8a9354ec67cd80b96ddeb710ec97

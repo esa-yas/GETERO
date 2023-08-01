@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9886 / 37897
+Progress: 9887 / 37897
 
-- `2023-07-31T07:27:39Z` — **Kai Nakamura**: docs: Document LMS certificate generation rules
 - `2023-07-31T07:29:47Z` — **Diego Alvarez**: chore: Update React Query defaults for stale times
 - `2023-07-31T08:32:36Z` — **Diego Alvarez**: Add HR leave policy configuration guide in API gateway
 - `2023-07-31T10:07:36Z` — **Diego Alvarez**: chore: Refresh seed data for demo organization
@@ -44,3 +43,4 @@ Progress: 9886 / 37897
 - `2023-08-01T10:56:28Z` — **Theo Martin**: Add leave request approval workflow across packages
 - `2023-08-01T11:11:46Z` — **Priya Nair**: Add project kanban move regression tests (#1885)
 - `2023-08-01T11:45:52Z` — **Jonah Blake**: Fix sprint date validation when overlapping
+- `2023-08-01T12:02:40Z` — **Noah Okonkwo**: Add skills taxonomy and employee skills
