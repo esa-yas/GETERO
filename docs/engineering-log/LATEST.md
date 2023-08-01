@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9876
-- when: 2023-08-01T07:12:45Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 9877
+- when: 2023-08-01T07:41:04Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Document CRM pipeline stage contracts across packages
-- checksum: 17c983a377b2c5d4aef21a7249804762e173aa568e2d40d629b96848082caa70
+- kind: fix
+- message: Fix soft-deleted customers appearing in search
+- checksum: 9cb28a8c4d32140745d3916d708bd9353f09f3cabf1c4fa52566714bbed11e68
