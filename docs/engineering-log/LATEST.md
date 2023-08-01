@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9881
-- when: 2023-08-01T10:02:17Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 9882
+- when: 2023-08-01T10:11:45Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: chore
-- message: Refresh seed data for demo organization
-- checksum: f18ddd1d7abc7eea2ce9fc64cc3fe0259a5583434bd2533aa969e3ac54034d13
+- kind: feat
+- message: feat: Add file attachment metadata model
+- checksum: f1c0c76f26117fafd650111612136b05d59bb248342f4edb6f0ddba056aa9f99
