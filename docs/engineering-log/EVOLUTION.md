@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9894 / 37897
+Progress: 9895 / 37897
 
-- `2023-07-31T12:54:30Z` — **Grace Osei**: Add sales pipeline and stage transitions in API gateway
 - `2023-07-31T13:38:28Z` — **Diego Alvarez**: Simplify LMS progress calculation pipeline behind feature flag
 - `2023-07-31T13:52:43Z` — **Theo Martin**: Fix course enrollment capacity race (#1857)
 - `2023-07-31T14:24:35Z` — **Jonah Blake**: feat: Add webhook endpoint registration for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 9894 / 37897
 - `2023-08-01T18:56:42Z` — **Marcus Webb**: security: Enforce tenant isolation on CRM list endpoints across packages
 - `2023-08-01T20:14:21Z` — **Leo Petrov**: Optimize customer search query performance (#1893)
 - `2023-08-01T20:55:35Z` — **Hannah Lind**: security: Add signed URL pattern for file downloads
+- `2023-08-01T23:06:23Z` — **Sofia Park**: Fix attendance timezone boundary across packages
