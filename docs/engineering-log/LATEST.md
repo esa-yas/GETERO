@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9895
-- when: 2023-08-01T23:06:23Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 9896
+- when: 2023-08-01T23:18:17Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix attendance timezone boundary across packages
-- checksum: 9a284933314ab811c4a7fb8829feb4ef064c11011c8ce9c39c7f9649519847a3
+- kind: chore
+- message: Align ESLint rules across packages in API gateway
+- checksum: 0b26ee62d6b194289f2eff15992c93d8b7c29c7d76b2e1005fc8e420ee6505a0
