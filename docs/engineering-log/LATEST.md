@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9893
-- when: 2023-08-01T20:14:21Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 9894
+- when: 2023-08-01T20:55:35Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: perf
-- message: Optimize customer search query performance (#1893)
-- checksum: 547ecd9c9eb3a7a871052c4778938dfa66784b8d61e9b7f5655b6d8ec2d67766
+- kind: security
+- message: security: Add signed URL pattern for file downloads
+- checksum: 1894afffed5f26487e962a483e8f0d6f6214e0cbd0e795ae133296840374ad7d
