@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9875 / 37897
+Progress: 9876 / 37897
 
-- `2023-07-30T13:04:38Z` — **Leo Petrov**: docs: Add HR leave policy configuration guide
 - `2023-07-30T13:13:00Z` — **Jonah Blake**: refactor: Refactor CRM repositories for tenant scoping after incident review
 - `2023-07-30T16:21:34Z` — **Kai Nakamura**: feat: Add lead capture and qualification workflow
 - `2023-07-30T18:27:13Z` — **Kai Nakamura**: fix: Fix exam attempt score rounding
@@ -44,3 +43,4 @@ Progress: 9875 / 37897
 - `2023-08-01T02:16:00Z` — **Jonah Blake**: Add project kanban move regression tests
 - `2023-08-01T02:19:27Z` — **Elena Rossi**: security: Validate webhook secret length requirements for multi-tenant path
 - `2023-08-01T06:58:55Z` — **Elena Rossi**: docs: Expand roadmap for education module epics for multi-tenant path
+- `2023-08-01T07:12:45Z` — **Theo Martin**: docs: Document CRM pipeline stage contracts across packages
