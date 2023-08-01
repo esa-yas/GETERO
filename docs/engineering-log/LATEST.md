@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9887
-- when: 2023-08-01T12:02:40Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 9888
+- when: 2023-08-01T12:34:02Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: feat
-- message: Add skills taxonomy and employee skills
-- checksum: 5d51fdee60345677ff0b14f867fb458d377b8a9354ec67cd80b96ddeb710ec97
+- kind: perf
+- message: perf: Add covering indexes for task board queries
+- checksum: 0f852ca6723b94727439ca5dec048c0d6e7ae481f3f2087921c79f7bc98f8ce5
