@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9885
-- when: 2023-08-01T11:11:46Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 9886
+- when: 2023-08-01T11:45:52Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: test
-- message: Add project kanban move regression tests (#1885)
-- checksum: 2a15a6ee185693a34769a931c309c0442c56d07a44b54bed9d3263cdd02cfca1
+- kind: fix
+- message: Fix sprint date validation when overlapping
+- checksum: 1e9738d83d3d50a0f4b0229785da5b17c52bece0fcc4b85a5691aa769c3c1f27
