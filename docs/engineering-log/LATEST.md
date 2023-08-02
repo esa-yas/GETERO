@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9922
-- when: 2023-08-02T19:52:28Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 9923
+- when: 2023-08-02T20:08:14Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: docs
-- message: Add HR leave policy configuration guide
-- checksum: 664d7b37e377120d73ec540c7d011c17c9670181ba3a1679d1b9c6dabeddeda3
+- kind: fix
+- message: Fix WebSocket reconnect storm on mobile networks with better error codes
+- checksum: 0ff4b82013d91c6ae1a732b1c67520b3afb4fe91503acf0ea3f3deb67acdadd2

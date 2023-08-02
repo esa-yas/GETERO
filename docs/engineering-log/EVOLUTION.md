@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9922 / 37897
+Progress: 9923 / 37897
 
-- `2023-08-01T10:49:36Z` — **Ava Chen**: Enforce tenant isolation on CRM list endpoints across packages
 - `2023-08-01T10:56:28Z` — **Theo Martin**: Add leave request approval workflow across packages
 - `2023-08-01T11:11:46Z` — **Priya Nair**: Add project kanban move regression tests (#1885)
 - `2023-08-01T11:45:52Z` — **Jonah Blake**: Fix sprint date validation when overlapping
@@ -44,3 +43,4 @@ Progress: 9922 / 37897
 - `2023-08-02T18:54:43Z` — **Sofia Park**: Add CRM customer profile model (#1920)
 - `2023-08-02T19:07:18Z` — **Jonah Blake**: chore: Upgrade Prisma and regenerate client
 - `2023-08-02T19:52:28Z` — **Noah Okonkwo**: Add HR leave policy configuration guide
+- `2023-08-02T20:08:14Z` — **Amira Hassan**: Fix WebSocket reconnect storm on mobile networks with better error codes
