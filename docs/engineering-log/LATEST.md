@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9915
-- when: 2023-08-02T17:05:37Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 9916
+- when: 2023-08-02T17:11:32Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Upgrade Prisma and regenerate client
-- checksum: c1b4020a60123fc010350ff90b5a99d176487693c274adaea5feaa00c9568f67
+- kind: feat
+- message: feat: Add instructor dashboard aggregate queries
+- checksum: cb94cc4f0a743945adb8c1f08fa016c256b1bf6953e682edbd4027975f88d091
