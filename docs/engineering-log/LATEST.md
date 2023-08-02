@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9900
-- when: 2023-08-02T08:25:04Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 9901
+- when: 2023-08-02T08:40:14Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add contract validation schema tests in API gateway
-- checksum: 76c69aae3eff5e22a143a5bc7c73452193a095a45b224447f4568de7e4a37a22
+- kind: fix
+- message: fix: Fix attendance timezone boundary (#1901)
+- checksum: 77ca1e8aa1dd1604ddd93c1da5470ef3668fd8b5dbec2d24bbe8e35c3536cb8a
