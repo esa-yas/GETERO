@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9907 / 37897
+Progress: 9908 / 37897
 
-- `2023-07-31T17:58:19Z` — **Kai Nakamura**: Add lead capture and qualification workflow behind feature flag
 - `2023-07-31T19:19:34Z` — **Amira Hassan**: Add Kanban column configuration per project
 - `2023-07-31T19:38:13Z` — **Hannah Lind**: Reorganize Fastify plugin registration order
 - `2023-08-01T01:12:18Z` — **Hannah Lind**: Fix CRM search pagination total count across packages
@@ -44,3 +43,4 @@ Progress: 9907 / 37897
 - `2023-08-02T11:54:49Z` — **Jonah Blake**: Fix WebSocket reconnect storm on mobile networks after incident review
 - `2023-08-02T13:48:28Z` — **Priya Nair**: chore: Refresh seed data for demo organization across packages
 - `2023-08-02T13:57:24Z` — **Grace Osei**: Add sales pipeline and stage transitions (#1907)
+- `2023-08-02T13:58:53Z` — **Jonah Blake**: Add project kanban move regression tests behind feature flag
