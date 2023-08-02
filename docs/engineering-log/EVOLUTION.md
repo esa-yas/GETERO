@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9924 / 37897
+Progress: 9925 / 37897
 
-- `2023-08-01T11:11:46Z` — **Priya Nair**: Add project kanban move regression tests (#1885)
 - `2023-08-01T11:45:52Z` — **Jonah Blake**: Fix sprint date validation when overlapping
 - `2023-08-01T12:02:40Z` — **Noah Okonkwo**: Add skills taxonomy and employee skills
 - `2023-08-01T12:34:02Z` — **Jonah Blake**: perf: Add covering indexes for task board queries
@@ -44,3 +43,4 @@ Progress: 9924 / 37897
 - `2023-08-02T19:52:28Z` — **Noah Okonkwo**: Add HR leave policy configuration guide
 - `2023-08-02T20:08:14Z` — **Amira Hassan**: Fix WebSocket reconnect storm on mobile networks with better error codes
 - `2023-08-02T20:19:18Z` — **Priya Nair**: feat: Add lesson progress tracking behind feature flag
+- `2023-08-02T21:54:24Z` — **Amira Hassan**: feat: Add employee profile linked to users in API gateway
