@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9905
-- when: 2023-08-02T11:54:49Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 9906
+- when: 2023-08-02T13:48:28Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix WebSocket reconnect storm on mobile networks after incident review
-- checksum: a55cdd76172c354b09335430e0589246765fce08326b7bc643f6165e6850b819
+- kind: chore
+- message: chore: Refresh seed data for demo organization across packages
+- checksum: bd24ffd9c5e7961ceb5a84956f094508e11666c974db93e2a194b73750911edc
