@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9908
-- when: 2023-08-02T13:58:53Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 9909
+- when: 2023-08-02T14:11:00Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: test
-- message: Add project kanban move regression tests behind feature flag
-- checksum: a8d204c6516c02b3fcfb33d0f992bfd4d32c8eba4f3b99ee0cfe155a2d2ff3c1
+- kind: feat
+- message: feat: Add API key management for integrations
+- checksum: 80708876300cc41676fdcfd9e76fb23fa2ff8d984ec00ef89a88d8b88a4162e6
