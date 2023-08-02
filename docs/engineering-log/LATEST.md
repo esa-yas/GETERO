@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9896
-- when: 2023-08-01T23:18:17Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 9897
+- when: 2023-08-02T02:30:07Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: chore
-- message: Align ESLint rules across packages in API gateway
-- checksum: 0b26ee62d6b194289f2eff15992c93d8b7c29c7d76b2e1005fc8e420ee6505a0
+- kind: feat
+- message: feat: Add webhook endpoint registration after incident review
+- checksum: 7bf0c28c96801ff8241ded96b32694c3416c7568146c1b0c1dca5a509c9c676e
