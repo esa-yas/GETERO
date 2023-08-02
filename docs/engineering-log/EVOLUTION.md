@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9918 / 37897
+Progress: 9919 / 37897
 
-- `2023-08-01T08:24:11Z` — **Priya Nair**: Normalize list DTO mappers across modules behind feature flag
 - `2023-08-01T09:04:55Z` — **Priya Nair**: Validate webhook secret length requirements behind feature flag
 - `2023-08-01T10:02:17Z` — **Grace Osei**: Refresh seed data for demo organization
 - `2023-08-01T10:11:45Z` — **Jonah Blake**: feat: Add file attachment metadata model
@@ -44,3 +43,4 @@ Progress: 9918 / 37897
 - `2023-08-02T17:11:32Z` — **Sofia Park**: feat: Add instructor dashboard aggregate queries
 - `2023-08-02T17:54:23Z` — **Riley Brooks**: test: Add project kanban move regression tests
 - `2023-08-02T18:11:54Z` — **Noah Okonkwo**: feat: Add leave request approval workflow behind feature flag
+- `2023-08-02T18:29:49Z` — **Amira Hassan**: feat: Add LMS course and lesson schema
