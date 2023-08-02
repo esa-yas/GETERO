@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9919
-- when: 2023-08-02T18:29:49Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 9920
+- when: 2023-08-02T18:54:43Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add LMS course and lesson schema
-- checksum: 1a5643a22adbb6b9261d5707ecd10a9aab0748688d2190291325034cb8a718aa
+- message: Add CRM customer profile model (#1920)
+- checksum: bf6a2f35c27a1345bfe99a8b9ee08040bb971e01b93c3b5ae002f143372af3a0
