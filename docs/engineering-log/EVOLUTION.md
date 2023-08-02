@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9904 / 37897
+Progress: 9905 / 37897
 
-- `2023-07-31T17:12:25Z` — **Noah Okonkwo**: security: Restrict role assignment to org admins across packages
 - `2023-07-31T17:45:32Z` — **Amira Hassan**: Upgrade Prisma and regenerate client (#1866)
 - `2023-07-31T17:52:45Z` — **Grace Osei**: Fix pipeline stage reorder off-by-one
 - `2023-07-31T17:58:19Z` — **Kai Nakamura**: Add lead capture and qualification workflow behind feature flag
@@ -44,3 +43,4 @@ Progress: 9904 / 37897
 - `2023-08-02T09:51:26Z` — **Riley Brooks**: Add project kanban move regression tests in API gateway
 - `2023-08-02T10:02:39Z` — **Riley Brooks**: fix: Fix race condition in notification queue across packages
 - `2023-08-02T10:52:15Z` — **Riley Brooks**: Document CRM pipeline stage contracts behind feature flag
+- `2023-08-02T11:54:49Z` — **Jonah Blake**: Fix WebSocket reconnect storm on mobile networks after incident review
