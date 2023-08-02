@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9920
-- when: 2023-08-02T18:54:43Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 9921
+- when: 2023-08-02T19:07:18Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: feat
-- message: Add CRM customer profile model (#1920)
-- checksum: bf6a2f35c27a1345bfe99a8b9ee08040bb971e01b93c3b5ae002f143372af3a0
+- kind: chore
+- message: chore: Upgrade Prisma and regenerate client
+- checksum: f16b2b7b2f89d6882ce2a09aed59fdfcc5cf144fe053b0b9ac16f40c0d914763
