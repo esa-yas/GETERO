@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9906
-- when: 2023-08-02T13:48:28Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 9907
+- when: 2023-08-02T13:57:24Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Refresh seed data for demo organization across packages
-- checksum: bd24ffd9c5e7961ceb5a84956f094508e11666c974db93e2a194b73750911edc
+- kind: feat
+- message: Add sales pipeline and stage transitions (#1907)
+- checksum: 00216c9ea1a7050d38b393467dc28443d43ce8c84d49491c1a05ea54328b9387
