@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9917 / 37897
+Progress: 9918 / 37897
 
-- `2023-08-01T08:08:02Z` — **Priya Nair**: Split HR module into attendance and leave services after incident review
 - `2023-08-01T08:24:11Z` — **Priya Nair**: Normalize list DTO mappers across modules behind feature flag
 - `2023-08-01T09:04:55Z` — **Priya Nair**: Validate webhook secret length requirements behind feature flag
 - `2023-08-01T10:02:17Z` — **Grace Osei**: Refresh seed data for demo organization
@@ -44,3 +43,4 @@ Progress: 9917 / 37897
 - `2023-08-02T17:05:37Z` — **Elena Rossi**: chore: Upgrade Prisma and regenerate client
 - `2023-08-02T17:11:32Z` — **Sofia Park**: feat: Add instructor dashboard aggregate queries
 - `2023-08-02T17:54:23Z` — **Riley Brooks**: test: Add project kanban move regression tests
+- `2023-08-02T18:11:54Z` — **Noah Okonkwo**: feat: Add leave request approval workflow behind feature flag
