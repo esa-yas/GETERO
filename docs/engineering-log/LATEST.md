@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9902
-- when: 2023-08-02T09:51:26Z
+- commit_index: 9903
+- when: 2023-08-02T10:02:39Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: test
-- message: Add project kanban move regression tests in API gateway
-- checksum: 11fb47f13434a44ecff591105b0515c3630c12bd625ac97341998b6bc3e33691
+- kind: fix
+- message: fix: Fix race condition in notification queue across packages
+- checksum: 84a3a8199326b6cabccd1fab2706f49e7b80740127de16fbc6c692c5ba0e3e0e
