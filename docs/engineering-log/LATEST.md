@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9923
-- when: 2023-08-02T20:08:14Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 9924
+- when: 2023-08-02T20:19:18Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix WebSocket reconnect storm on mobile networks with better error codes
-- checksum: 0ff4b82013d91c6ae1a732b1c67520b3afb4fe91503acf0ea3f3deb67acdadd2
+- kind: feat
+- message: feat: Add lesson progress tracking behind feature flag
+- checksum: 3e78b05143aca6423b2d2980ae4d5024be5a1adf864900367dcbb3413000c9eb
