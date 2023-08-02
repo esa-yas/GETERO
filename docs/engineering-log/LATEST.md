@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9921
-- when: 2023-08-02T19:07:18Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 9922
+- when: 2023-08-02T19:52:28Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Upgrade Prisma and regenerate client
-- checksum: f16b2b7b2f89d6882ce2a09aed59fdfcc5cf144fe053b0b9ac16f40c0d914763
+- kind: docs
+- message: Add HR leave policy configuration guide
+- checksum: 664d7b37e377120d73ec540c7d011c17c9670181ba3a1679d1b9c6dabeddeda3

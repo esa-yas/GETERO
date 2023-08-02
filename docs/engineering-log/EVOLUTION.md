@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9921 / 37897
+Progress: 9922 / 37897
 
-- `2023-08-01T10:11:45Z` — **Jonah Blake**: feat: Add file attachment metadata model
 - `2023-08-01T10:49:36Z` — **Ava Chen**: Enforce tenant isolation on CRM list endpoints across packages
 - `2023-08-01T10:56:28Z` — **Theo Martin**: Add leave request approval workflow across packages
 - `2023-08-01T11:11:46Z` — **Priya Nair**: Add project kanban move regression tests (#1885)
@@ -44,3 +43,4 @@ Progress: 9921 / 37897
 - `2023-08-02T18:29:49Z` — **Amira Hassan**: feat: Add LMS course and lesson schema
 - `2023-08-02T18:54:43Z` — **Sofia Park**: Add CRM customer profile model (#1920)
 - `2023-08-02T19:07:18Z` — **Jonah Blake**: chore: Upgrade Prisma and regenerate client
+- `2023-08-02T19:52:28Z` — **Noah Okonkwo**: Add HR leave policy configuration guide
