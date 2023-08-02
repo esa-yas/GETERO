@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9914
-- when: 2023-08-02T16:01:28Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 9915
+- when: 2023-08-02T17:05:37Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: feat
-- message: Add instructor dashboard aggregate queries in API gateway
-- checksum: c4b8f69b3a5bb6ee1f03ecd07d5fe8c4302bcbd77341f82b45405ed1e4d26f6c
+- kind: chore
+- message: chore: Upgrade Prisma and regenerate client
+- checksum: c1b4020a60123fc010350ff90b5a99d176487693c274adaea5feaa00c9568f67
