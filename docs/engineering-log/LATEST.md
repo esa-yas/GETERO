@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9897
-- when: 2023-08-02T02:30:07Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 9898
+- when: 2023-08-02T07:36:34Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add webhook endpoint registration after incident review
-- checksum: 7bf0c28c96801ff8241ded96b32694c3416c7568146c1b0c1dca5a509c9c676e
+- kind: chore
+- message: chore: Upgrade Prisma and regenerate client
+- checksum: 96dba62ed279392406e70b6472c7eaaa482504bed0163cb826821b02f5aaf2f2
