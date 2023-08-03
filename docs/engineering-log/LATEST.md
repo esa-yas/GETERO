@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9941
-- when: 2023-08-03T09:55:08Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 9942
+- when: 2023-08-03T09:56:51Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix course enrollment capacity race for multi-tenant path
-- checksum: 1db42f2f6de93b7cf1cce6c4eaa350eb830515725e4b80a1cdc47744faecf828
+- kind: feat
+- message: Add skills taxonomy and employee skills across packages
+- checksum: 58ce825f160acce73d9215adb8b03487fdd63554107577ede2f7220b3dad91c4
