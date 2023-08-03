@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9932
-- when: 2023-08-03T06:49:14Z
+- commit_index: 9933
+- when: 2023-08-03T07:11:55Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Upgrade Prisma and regenerate client across packages
-- checksum: b6d182317f3c0c0a06321cdad6fec9f0ce1304dc8a4b5a4f7c76d842973d3b8c
+- kind: perf
+- message: Cache dashboard KPI partial aggregates across packages
+- checksum: dae6063b18b15f2428accb32b30ce048b562800bc25889d5dae15a8c056a2303
