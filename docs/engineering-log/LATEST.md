@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9938
-- when: 2023-08-03T08:43:05Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 9939
+- when: 2023-08-03T08:50:37Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
 - kind: feat
-- message: Add notification center scaffolding
-- checksum: c70b0e7881b3e3bde8eb71bf21519f7ef4e31ec5c8050143f01a036578a22d50
+- message: feat: Add performance review cycle entities for multi-tenant path
+- checksum: 7da793b97c3a776053312723e3e0d70a56ffaaf5349efee921ff6357ed402bf7
