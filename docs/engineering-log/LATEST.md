@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9955
-- when: 2023-08-03T16:34:58Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 9956
+- when: 2023-08-03T16:38:56Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: feat
-- message: Add performance review cycle entities for multi-tenant path
-- checksum: 8bdcda2aa620e4fc203f9070f5ea1e24b570336ad09e1ed4dd8fa7a5018650ec
+- kind: refactor
+- message: refactor: Extract project permission checks shared helper
+- checksum: c937ee62112692e78e71e9a6f8de39ecc6fbc368d9b0a81cd0e391290c7c8254
