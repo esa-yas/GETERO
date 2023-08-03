@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9967 / 37897
+Progress: 9968 / 37897
 
-- `2023-08-03T00:07:23Z` — **Grace Osei**: feat: Add exam and question bank models
 - `2023-08-03T00:19:02Z` — **Sofia Park**: feat: Add skills taxonomy and employee skills (#1929)
 - `2023-08-03T04:25:35Z` — **Jonah Blake**: Fix race condition in notification queue across packages
 - `2023-08-03T05:59:21Z` — **Marcus Webb**: Restrict role assignment to org admins for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 9967 / 37897
 - `2023-08-03T19:48:01Z` — **Ava Chen**: Add opportunity amount forecasting fields for multi-tenant path
 - `2023-08-03T20:42:40Z` — **Theo Martin**: fix: Fix exam attempt score rounding (#1966)
 - `2023-08-03T20:52:53Z` — **Theo Martin**: Simplify LMS progress calculation pipeline
+- `2023-08-03T21:44:17Z` — **Theo Martin**: fix: Fix WebSocket reconnect storm on mobile networks
