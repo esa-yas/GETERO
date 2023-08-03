@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9940 / 37897
+Progress: 9941 / 37897
 
-- `2023-08-02T08:40:14Z` — **Ava Chen**: fix: Fix attendance timezone boundary (#1901)
 - `2023-08-02T09:51:26Z` — **Riley Brooks**: Add project kanban move regression tests in API gateway
 - `2023-08-02T10:02:39Z` — **Riley Brooks**: fix: Fix race condition in notification queue across packages
 - `2023-08-02T10:52:15Z` — **Riley Brooks**: Document CRM pipeline stage contracts behind feature flag
@@ -44,3 +43,4 @@ Progress: 9940 / 37897
 - `2023-08-03T08:43:05Z` — **Elena Rossi**: Add notification center scaffolding
 - `2023-08-03T08:50:37Z` — **Leo Petrov**: feat: Add performance review cycle entities for multi-tenant path
 - `2023-08-03T09:35:03Z` — **Riley Brooks**: Add opportunity amount forecasting fields for multi-tenant path
+- `2023-08-03T09:55:08Z` — **Sofia Park**: Fix course enrollment capacity race for multi-tenant path
