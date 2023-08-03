@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9937
-- when: 2023-08-03T08:06:58Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 9938
+- when: 2023-08-03T08:43:05Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: security
-- message: security: Restrict role assignment to org admins
-- checksum: 19e22dc6d7a59d13b689f702c8b3b84d0136851aed2ae004094b665ac28c76f5
+- kind: feat
+- message: Add notification center scaffolding
+- checksum: c70b0e7881b3e3bde8eb71bf21519f7ef4e31ec5c8050143f01a036578a22d50
