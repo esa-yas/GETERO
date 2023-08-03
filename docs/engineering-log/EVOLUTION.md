@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9935 / 37897
+Progress: 9936 / 37897
 
-- `2023-08-01T23:18:17Z` — **Priya Nair**: Align ESLint rules across packages in API gateway
 - `2023-08-02T02:30:07Z` — **Riley Brooks**: feat: Add webhook endpoint registration after incident review
 - `2023-08-02T07:36:34Z` — **Theo Martin**: chore: Upgrade Prisma and regenerate client
 - `2023-08-02T07:41:31Z` — **Priya Nair**: perf: Batch notification inserts for burst events after incident review
@@ -44,3 +43,4 @@ Progress: 9935 / 37897
 - `2023-08-03T07:11:55Z` — **Ava Chen**: Cache dashboard KPI partial aggregates across packages
 - `2023-08-03T07:25:23Z` — **Ava Chen**: Add project kanban move regression tests after incident review
 - `2023-08-03T07:25:49Z` — **Diego Alvarez**: Fix sprint date validation when overlapping with better error codes
+- `2023-08-03T07:41:10Z` — **Marcus Webb**: fix: Fix race condition in notification queue

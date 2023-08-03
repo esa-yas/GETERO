@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9935
-- when: 2023-08-03T07:25:49Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 9936
+- when: 2023-08-03T07:41:10Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
 - kind: fix
-- message: Fix sprint date validation when overlapping with better error codes
-- checksum: 1e1ab773898ac5fb4219db242c219bdb94db33b53378464dfcd26c13cb0a829f
+- message: fix: Fix race condition in notification queue
+- checksum: 8210978a7eca32fb618742a776b7d8488acaf4c90a5b865d4fb39bd835736871
