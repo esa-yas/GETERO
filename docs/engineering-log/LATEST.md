@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9936
-- when: 2023-08-03T07:41:10Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 9937
+- when: 2023-08-03T08:06:58Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix race condition in notification queue
-- checksum: 8210978a7eca32fb618742a776b7d8488acaf4c90a5b865d4fb39bd835736871
+- kind: security
+- message: security: Restrict role assignment to org admins
+- checksum: 19e22dc6d7a59d13b689f702c8b3b84d0136851aed2ae004094b665ac28c76f5
