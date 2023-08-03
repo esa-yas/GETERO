@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9930
-- when: 2023-08-03T04:25:35Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 9931
+- when: 2023-08-03T05:59:21Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix race condition in notification queue across packages
-- checksum: ca00e6866deea440b9b0bac23167ca51860aea516d56b33eb8b33d6152f7e89b
+- kind: security
+- message: Restrict role assignment to org admins for multi-tenant path
+- checksum: 2b0da97c7bed7e2bf19d0e28b8a9fc8667c3fdc0537b69561049667a94a6c81e

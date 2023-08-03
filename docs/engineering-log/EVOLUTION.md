@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9930 / 37897
+Progress: 9931 / 37897
 
-- `2023-08-01T18:54:16Z` — **Priya Nair**: Expand CRM customer search unit tests across packages
 - `2023-08-01T18:56:42Z` — **Marcus Webb**: security: Enforce tenant isolation on CRM list endpoints across packages
 - `2023-08-01T20:14:21Z` — **Leo Petrov**: Optimize customer search query performance (#1893)
 - `2023-08-01T20:55:35Z` — **Hannah Lind**: security: Add signed URL pattern for file downloads
@@ -44,3 +43,4 @@ Progress: 9930 / 37897
 - `2023-08-03T00:07:23Z` — **Grace Osei**: feat: Add exam and question bank models
 - `2023-08-03T00:19:02Z` — **Sofia Park**: feat: Add skills taxonomy and employee skills (#1929)
 - `2023-08-03T04:25:35Z` — **Jonah Blake**: Fix race condition in notification queue across packages
+- `2023-08-03T05:59:21Z` — **Marcus Webb**: Restrict role assignment to org admins for multi-tenant path
