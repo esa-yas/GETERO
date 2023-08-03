@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9968
-- when: 2023-08-03T21:44:17Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 9969
+- when: 2023-08-03T22:52:08Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix WebSocket reconnect storm on mobile networks
-- checksum: 25504f3f692a413a917085fe804a43ae359f9de49d95a668de9b60d7d7b0674c
+- kind: docs
+- message: docs: Add HR leave policy configuration guide with better error codes
+- checksum: 9adc40f6347703db4b9e87a74ac5285cf28a46e48c9dffe4cd4b852b6d7b95ad
