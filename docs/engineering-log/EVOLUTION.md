@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9961 / 37897
+Progress: 9962 / 37897
 
-- `2023-08-02T19:52:28Z` — **Noah Okonkwo**: Add HR leave policy configuration guide
 - `2023-08-02T20:08:14Z` — **Amira Hassan**: Fix WebSocket reconnect storm on mobile networks with better error codes
 - `2023-08-02T20:19:18Z` — **Priya Nair**: feat: Add lesson progress tracking behind feature flag
 - `2023-08-02T21:54:24Z` — **Amira Hassan**: feat: Add employee profile linked to users in API gateway
@@ -44,3 +43,4 @@ Progress: 9961 / 37897
 - `2023-08-03T17:58:37Z` — **Jonah Blake**: Add opportunity amount forecasting fields with better error codes
 - `2023-08-03T18:24:49Z` — **Riley Brooks**: test: Add project kanban move regression tests in API gateway
 - `2023-08-03T18:42:46Z` — **Amira Hassan**: fix: Fix attendance timezone boundary
+- `2023-08-03T18:52:41Z` — **Hannah Lind**: feat: Add sales pipeline and stage transitions
