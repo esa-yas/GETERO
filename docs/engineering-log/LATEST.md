@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9960
-- when: 2023-08-03T18:24:49Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 9961
+- when: 2023-08-03T18:42:46Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add project kanban move regression tests in API gateway
-- checksum: e8f41a722181f070c7563fbd38e26410ff4ce2fd37387ddf09504d4f7c70f55d
+- kind: fix
+- message: fix: Fix attendance timezone boundary
+- checksum: 7931ab9798da9bfb5728c2a63e4ec2673738517fe45835f79db9f5ffca90cfd2
