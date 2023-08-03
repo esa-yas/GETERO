@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9957
-- when: 2023-08-03T16:54:44Z
+- commit_index: 9958
+- when: 2023-08-03T17:13:37Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 1
 - kind: security
-- message: Restrict role assignment to org admins with better error codes
-- checksum: ab99cdbf1cdaabd4989fb28b1f197480215af74a54d0474c39af024251cb7f45
+- message: Enforce tenant isolation on CRM list endpoints
+- checksum: 27643f3e394884d184171d37a1c1c5ea018b7744dcc10bd281b3ee832f940439
