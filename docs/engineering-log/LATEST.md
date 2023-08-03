@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9963
-- when: 2023-08-03T19:15:44Z
+- commit_index: 9964
+- when: 2023-08-03T19:18:01Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix soft-deleted customers appearing in search across packages
-- checksum: 4a010445670709d20c300558cb60e40897e209f6377c4ed6bc2a76a4f22e53f3
+- kind: test
+- message: test: Add leave approval workflow tests behind feature flag
+- checksum: e937d289e48527ab6454b1067e75b2fbcf9bad3d67ad957cb80701b133caf744
