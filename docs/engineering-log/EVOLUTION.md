@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9945 / 37897
+Progress: 9946 / 37897
 
-- `2023-08-02T13:48:28Z` — **Priya Nair**: chore: Refresh seed data for demo organization across packages
 - `2023-08-02T13:57:24Z` — **Grace Osei**: Add sales pipeline and stage transitions (#1907)
 - `2023-08-02T13:58:53Z` — **Jonah Blake**: Add project kanban move regression tests behind feature flag
 - `2023-08-02T14:11:00Z` — **Kai Nakamura**: feat: Add API key management for integrations
@@ -44,3 +43,4 @@ Progress: 9945 / 37897
 - `2023-08-03T11:11:24Z` — **Priya Nair**: fix: Fix task assignee unique constraint clash across packages
 - `2023-08-03T11:11:49Z` — **Diego Alvarez**: Add leave approval workflow tests
 - `2023-08-03T11:18:48Z` — **Hannah Lind**: docs: Update API docs for project time entries
+- `2023-08-03T11:34:41Z` — **Kai Nakamura**: Add instructor dashboard aggregate queries behind feature flag
