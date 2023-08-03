@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9928
-- when: 2023-08-03T00:07:23Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 9929
+- when: 2023-08-03T00:19:02Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add exam and question bank models
-- checksum: b2c95b669a033e6b9d4867af7a789d96d88f57f789af8da39f305908160a11bd
+- message: feat: Add skills taxonomy and employee skills (#1929)
+- checksum: bdf8c5605bcc304e4e9bb119481c2b3cb2e30cfd4b802bb4ba50044eea167eb7
