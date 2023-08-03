@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9942 / 37897
+Progress: 9943 / 37897
 
-- `2023-08-02T10:02:39Z` — **Riley Brooks**: fix: Fix race condition in notification queue across packages
 - `2023-08-02T10:52:15Z` — **Riley Brooks**: Document CRM pipeline stage contracts behind feature flag
 - `2023-08-02T11:54:49Z` — **Jonah Blake**: Fix WebSocket reconnect storm on mobile networks after incident review
 - `2023-08-02T13:48:28Z` — **Priya Nair**: chore: Refresh seed data for demo organization across packages
@@ -44,3 +43,4 @@ Progress: 9942 / 37897
 - `2023-08-03T09:35:03Z` — **Riley Brooks**: Add opportunity amount forecasting fields for multi-tenant path
 - `2023-08-03T09:55:08Z` — **Sofia Park**: Fix course enrollment capacity race for multi-tenant path
 - `2023-08-03T09:56:51Z` — **Amira Hassan**: Add skills taxonomy and employee skills across packages
+- `2023-08-03T11:11:24Z` — **Priya Nair**: fix: Fix task assignee unique constraint clash across packages
