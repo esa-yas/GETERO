@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9958
-- when: 2023-08-03T17:13:37Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 9959
+- when: 2023-08-03T17:58:37Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: security
-- message: Enforce tenant isolation on CRM list endpoints
-- checksum: 27643f3e394884d184171d37a1c1c5ea018b7744dcc10bd281b3ee832f940439
+- kind: feat
+- message: Add opportunity amount forecasting fields with better error codes
+- checksum: 7af59d9d483d6fa05736173effc96ddd605c3bfbf52326d57e09f58bdfa0dae4

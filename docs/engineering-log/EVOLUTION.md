@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9958 / 37897
+Progress: 9959 / 37897
 
-- `2023-08-02T18:29:49Z` — **Amira Hassan**: feat: Add LMS course and lesson schema
 - `2023-08-02T18:54:43Z` — **Sofia Park**: Add CRM customer profile model (#1920)
 - `2023-08-02T19:07:18Z` — **Jonah Blake**: chore: Upgrade Prisma and regenerate client
 - `2023-08-02T19:52:28Z` — **Noah Okonkwo**: Add HR leave policy configuration guide
@@ -44,3 +43,4 @@ Progress: 9958 / 37897
 - `2023-08-03T16:38:56Z` — **Sofia Park**: refactor: Extract project permission checks shared helper
 - `2023-08-03T16:54:44Z` — **Priya Nair**: Restrict role assignment to org admins with better error codes
 - `2023-08-03T17:13:37Z` — **Priya Nair**: Enforce tenant isolation on CRM list endpoints
+- `2023-08-03T17:58:37Z` — **Jonah Blake**: Add opportunity amount forecasting fields with better error codes
