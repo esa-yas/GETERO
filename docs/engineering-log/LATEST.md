@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9964
-- when: 2023-08-03T19:18:01Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 9965
+- when: 2023-08-03T19:48:01Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add leave approval workflow tests behind feature flag
-- checksum: e937d289e48527ab6454b1067e75b2fbcf9bad3d67ad957cb80701b133caf744
+- kind: feat
+- message: Add opportunity amount forecasting fields for multi-tenant path
+- checksum: 5d59fd589ebd0640b7ec817adc1398abcf61681c1a9df245992ce07e27df377e
