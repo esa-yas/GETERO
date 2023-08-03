@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9931
-- when: 2023-08-03T05:59:21Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 9932
+- when: 2023-08-03T06:49:14Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: security
-- message: Restrict role assignment to org admins for multi-tenant path
-- checksum: 2b0da97c7bed7e2bf19d0e28b8a9fc8667c3fdc0537b69561049667a94a6c81e
+- kind: chore
+- message: chore: Upgrade Prisma and regenerate client across packages
+- checksum: b6d182317f3c0c0a06321cdad6fec9f0ce1304dc8a4b5a4f7c76d842973d3b8c
