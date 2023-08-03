@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9933 / 37897
+Progress: 9934 / 37897
 
-- `2023-08-01T20:55:35Z` — **Hannah Lind**: security: Add signed URL pattern for file downloads
 - `2023-08-01T23:06:23Z` — **Sofia Park**: Fix attendance timezone boundary across packages
 - `2023-08-01T23:18:17Z` — **Priya Nair**: Align ESLint rules across packages in API gateway
 - `2023-08-02T02:30:07Z` — **Riley Brooks**: feat: Add webhook endpoint registration after incident review
@@ -44,3 +43,4 @@ Progress: 9933 / 37897
 - `2023-08-03T05:59:21Z` — **Marcus Webb**: Restrict role assignment to org admins for multi-tenant path
 - `2023-08-03T06:49:14Z` — **Ava Chen**: chore: Upgrade Prisma and regenerate client across packages
 - `2023-08-03T07:11:55Z` — **Ava Chen**: Cache dashboard KPI partial aggregates across packages
+- `2023-08-03T07:25:23Z` — **Ava Chen**: Add project kanban move regression tests after incident review
