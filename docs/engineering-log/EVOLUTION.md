@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9956 / 37897
+Progress: 9957 / 37897
 
-- `2023-08-02T17:54:23Z` — **Riley Brooks**: test: Add project kanban move regression tests
 - `2023-08-02T18:11:54Z` — **Noah Okonkwo**: feat: Add leave request approval workflow behind feature flag
 - `2023-08-02T18:29:49Z` — **Amira Hassan**: feat: Add LMS course and lesson schema
 - `2023-08-02T18:54:43Z` — **Sofia Park**: Add CRM customer profile model (#1920)
@@ -44,3 +43,4 @@ Progress: 9956 / 37897
 - `2023-08-03T16:31:47Z` — **Grace Osei**: fix: Fix attendance timezone boundary (#1954)
 - `2023-08-03T16:34:58Z` — **Hannah Lind**: Add performance review cycle entities for multi-tenant path
 - `2023-08-03T16:38:56Z` — **Sofia Park**: refactor: Extract project permission checks shared helper
+- `2023-08-03T16:54:44Z` — **Priya Nair**: Restrict role assignment to org admins with better error codes
