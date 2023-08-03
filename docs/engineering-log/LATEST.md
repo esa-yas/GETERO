@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9952
-- when: 2023-08-03T15:56:20Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 9953
+- when: 2023-08-03T16:12:09Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: perf
-- message: Improve database indexing strategy for CRM with better error codes
-- checksum: e697d1dd3c99fd567538972cc6e7d644b8bda3e80be371e9bec5dee2a42147de
+- kind: docs
+- message: Add HR leave policy configuration guide
+- checksum: 07c4e94da81a3ed0a1b354d1f55aa35e6a4d0fe57581b5f35a054374ffd78835
