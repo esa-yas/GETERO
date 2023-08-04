@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9995
-- when: 2023-08-04T17:14:04Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 9996
+- when: 2023-08-04T18:34:49Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
 - kind: fix
-- message: Fix exam attempt score rounding in API gateway
-- checksum: 3d5bebf7220cbe9a1acd12da9b81083e1873c8c3dcfe9942070c08b000e3ae04
+- message: Fix file upload MIME allowlist bypass
+- checksum: 7b43006ef9c6a216d87abdf321ef4acfb7757cdb89ed38ff359875519d6a2584
