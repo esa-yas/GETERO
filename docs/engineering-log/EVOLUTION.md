@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10001 / 37897
+Progress: 10002 / 37897
 
-- `2023-08-03T18:52:41Z` — **Hannah Lind**: feat: Add sales pipeline and stage transitions
 - `2023-08-03T19:15:44Z` — **Theo Martin**: Fix soft-deleted customers appearing in search across packages
 - `2023-08-03T19:18:01Z` — **Theo Martin**: test: Add leave approval workflow tests behind feature flag
 - `2023-08-03T19:48:01Z` — **Ava Chen**: Add opportunity amount forecasting fields for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 10001 / 37897
 - `2023-08-04T18:53:12Z` — **Marcus Webb**: Fix leave balance double-decrement
 - `2023-08-04T19:02:24Z` — **Leo Petrov**: Batch notification inserts for burst events
 - `2023-08-04T19:03:16Z` — **Elena Rossi**: perf: Add covering indexes for task board queries for multi-tenant path
+- `2023-08-04T19:20:08Z` — **Sofia Park**: test: Add project kanban move regression tests
