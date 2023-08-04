@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9974
-- when: 2023-08-04T07:16:42Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 9975
+- when: 2023-08-04T07:30:38Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add integration tests for lead conversion behind feature flag
-- checksum: 8cc2f978cb5b4a4767af87fabdcebfe60a7f0d999a8b15165ad3d2baaa5566da
+- kind: refactor
+- message: refactor: Split HR module into attendance and leave services
+- checksum: d0de93652b6f6ca9c87a70a7d29e39249c28ff765912cf2aaa57b31fc71d634d

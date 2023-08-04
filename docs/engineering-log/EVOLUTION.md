@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9974 / 37897
+Progress: 9975 / 37897
 
-- `2023-08-03T07:25:49Z` — **Diego Alvarez**: Fix sprint date validation when overlapping with better error codes
 - `2023-08-03T07:41:10Z` — **Marcus Webb**: fix: Fix race condition in notification queue
 - `2023-08-03T08:06:58Z` — **Diego Alvarez**: security: Restrict role assignment to org admins
 - `2023-08-03T08:43:05Z` — **Elena Rossi**: Add notification center scaffolding
@@ -44,3 +43,4 @@ Progress: 9974 / 37897
 - `2023-08-04T06:03:33Z` — **Jonah Blake**: Audit log permission grant/revoke events
 - `2023-08-04T07:02:23Z` — **Diego Alvarez**: Fix sprint date validation when overlapping for multi-tenant path
 - `2023-08-04T07:16:42Z` — **Priya Nair**: test: Add integration tests for lead conversion behind feature flag
+- `2023-08-04T07:30:38Z` — **Amira Hassan**: refactor: Split HR module into attendance and leave services
