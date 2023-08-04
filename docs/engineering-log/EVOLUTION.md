@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9984 / 37897
+Progress: 9985 / 37897
 
-- `2023-08-03T11:18:48Z` — **Hannah Lind**: docs: Update API docs for project time entries
 - `2023-08-03T11:34:41Z` — **Kai Nakamura**: Add instructor dashboard aggregate queries behind feature flag
 - `2023-08-03T11:56:32Z` — **Elena Rossi**: Refresh seed data for demo organization
 - `2023-08-03T13:51:33Z` — **Grace Osei**: Add milestone tracking for projects
@@ -44,3 +43,4 @@ Progress: 9984 / 37897
 - `2023-08-04T10:10:53Z` — **Riley Brooks**: Add deal tracking activity timeline
 - `2023-08-04T11:02:36Z` — **Riley Brooks**: feat: Add opportunity amount forecasting fields
 - `2023-08-04T11:03:30Z` — **Kai Nakamura**: fix: Fix leave balance double-decrement with better error codes
+- `2023-08-04T11:42:36Z` — **Priya Nair**: fix: Fix exam attempt score rounding with better error codes
