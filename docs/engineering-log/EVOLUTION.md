@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10000 / 37897
+Progress: 10001 / 37897
 
-- `2023-08-03T18:42:46Z` — **Amira Hassan**: fix: Fix attendance timezone boundary
 - `2023-08-03T18:52:41Z` — **Hannah Lind**: feat: Add sales pipeline and stage transitions
 - `2023-08-03T19:15:44Z` — **Theo Martin**: Fix soft-deleted customers appearing in search across packages
 - `2023-08-03T19:18:01Z` — **Theo Martin**: test: Add leave approval workflow tests behind feature flag
@@ -44,3 +43,4 @@ Progress: 10000 / 37897
 - `2023-08-04T18:50:05Z` — **Noah Okonkwo**: Align ESLint rules across packages with better error codes
 - `2023-08-04T18:53:12Z` — **Marcus Webb**: Fix leave balance double-decrement
 - `2023-08-04T19:02:24Z` — **Leo Petrov**: Batch notification inserts for burst events
+- `2023-08-04T19:03:16Z` — **Elena Rossi**: perf: Add covering indexes for task board queries for multi-tenant path

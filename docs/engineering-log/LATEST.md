@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10000
-- when: 2023-08-04T19:02:24Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 10001
+- when: 2023-08-04T19:03:16Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
 - kind: perf
-- message: Batch notification inserts for burst events
-- checksum: b35a22cb7c0461af2aa5780ab85505440372c77eae8d2ef85a6e317f668651a2
+- message: perf: Add covering indexes for task board queries for multi-tenant path
+- checksum: 47e9fc17b3ed8aaf00bbaeeb6968d3b67213f55cc2e454d8ec2b2fa8b985bf5d
