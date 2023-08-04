@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9970
-- when: 2023-08-04T01:04:50Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 9971
+- when: 2023-08-04T04:41:49Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add leave request approval workflow behind feature flag
-- checksum: fe91e7cbb476ed67a7942be2b7958b29cc20d47614905f60d77b23bc8107ef7c
+- kind: test
+- message: test: Add course enrollment integration coverage
+- checksum: 4107363aa88ee5c0063e13835f56ebcf80d175812daf391c3501d0baf2262906
