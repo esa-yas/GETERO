@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9989
-- when: 2023-08-04T14:23:28Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 9990
+- when: 2023-08-04T14:46:43Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: docs
-- message: Expand roadmap for education module epics
-- checksum: 315a5ba1bf563c87a18106c40ee05223addb77b0cfcc85bce1ef637db58188f2
+- kind: feat
+- message: feat: Add performance review cycle entities with better error codes
+- checksum: 9a68c66d6abb45b4735d27d65c87f388a5dfcb05688ea2ec8dea4d08e27c408f
