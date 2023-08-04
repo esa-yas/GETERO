@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9986
-- when: 2023-08-04T13:01:32Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 9987
+- when: 2023-08-04T13:12:25Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: refactor
-- message: Refactor CRM repositories for tenant scoping
-- checksum: 9af43bea59c3d87606a4ec5c5181bc2ff8b10762bb1fc89763ab475c03e98ec3
+- kind: feat
+- message: feat: Add customer communication history notes
+- checksum: 2af0d5edefdfe8d7d51eb28e6e50f871ebe08f94b7d2b45af8d6105c1a038a30
