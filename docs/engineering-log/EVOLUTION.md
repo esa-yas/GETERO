@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9969 / 37897
+Progress: 9970 / 37897
 
-- `2023-08-03T04:25:35Z` — **Jonah Blake**: Fix race condition in notification queue across packages
 - `2023-08-03T05:59:21Z` — **Marcus Webb**: Restrict role assignment to org admins for multi-tenant path
 - `2023-08-03T06:49:14Z` — **Ava Chen**: chore: Upgrade Prisma and regenerate client across packages
 - `2023-08-03T07:11:55Z` — **Ava Chen**: Cache dashboard KPI partial aggregates across packages
@@ -44,3 +43,4 @@ Progress: 9969 / 37897
 - `2023-08-03T20:52:53Z` — **Theo Martin**: Simplify LMS progress calculation pipeline
 - `2023-08-03T21:44:17Z` — **Theo Martin**: fix: Fix WebSocket reconnect storm on mobile networks
 - `2023-08-03T22:52:08Z` — **Hannah Lind**: docs: Add HR leave policy configuration guide with better error codes
+- `2023-08-04T01:04:50Z` — **Kai Nakamura**: feat: Add leave request approval workflow behind feature flag

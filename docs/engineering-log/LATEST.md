@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9969
-- when: 2023-08-03T22:52:08Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 9970
+- when: 2023-08-04T01:04:50Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Add HR leave policy configuration guide with better error codes
-- checksum: 9adc40f6347703db4b9e87a74ac5285cf28a46e48c9dffe4cd4b852b6d7b95ad
+- kind: feat
+- message: feat: Add leave request approval workflow behind feature flag
+- checksum: fe91e7cbb476ed67a7942be2b7958b29cc20d47614905f60d77b23bc8107ef7c
