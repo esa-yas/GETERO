@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10002
-- when: 2023-08-04T19:20:08Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 10003
+- when: 2023-08-04T19:34:25Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add project kanban move regression tests
-- checksum: 80e1e5dc11bdfbb91d9f3cb21345e6957061ddb2ead1823df1aa5c9895f35d7d
+- kind: feat
+- message: Add opportunity amount forecasting fields in API gateway
+- checksum: c71483d1d6aef36eff785e436c0513130d1fa55b160183994607933990574bca
