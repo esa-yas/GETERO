@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9996 / 37897
+Progress: 9997 / 37897
 
-- `2023-08-03T16:54:44Z` — **Priya Nair**: Restrict role assignment to org admins with better error codes
 - `2023-08-03T17:13:37Z` — **Priya Nair**: Enforce tenant isolation on CRM list endpoints
 - `2023-08-03T17:58:37Z` — **Jonah Blake**: Add opportunity amount forecasting fields with better error codes
 - `2023-08-03T18:24:49Z` — **Riley Brooks**: test: Add project kanban move regression tests in API gateway
@@ -44,3 +43,4 @@ Progress: 9996 / 37897
 - `2023-08-04T17:08:35Z` — **Elena Rossi**: test: Add project kanban move regression tests after incident review
 - `2023-08-04T17:14:04Z` — **Grace Osei**: Fix exam attempt score rounding in API gateway
 - `2023-08-04T18:34:49Z` — **Diego Alvarez**: Fix file upload MIME allowlist bypass
+- `2023-08-04T18:48:24Z` — **Grace Osei**: test: Add course enrollment integration coverage for multi-tenant path
