@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9985
-- when: 2023-08-04T11:42:36Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 9986
+- when: 2023-08-04T13:01:32Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix exam attempt score rounding with better error codes
-- checksum: 206ba4df3342fc831d4f694b3c311d2cbc811f9aa457bd9bc68684e75091db4f
+- kind: refactor
+- message: Refactor CRM repositories for tenant scoping
+- checksum: 9af43bea59c3d87606a4ec5c5181bc2ff8b10762bb1fc89763ab475c03e98ec3
