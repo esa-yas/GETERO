@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9977
-- when: 2023-08-04T07:40:42Z
+- commit_index: 9978
+- when: 2023-08-04T07:51:50Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: feat
-- message: Add employee goals and check-ins with better error codes
-- checksum: 68ef827ddd1151ceee9d01a8c509137db613793612e1b3982a6519883689c627
+- kind: security
+- message: security: Add signed URL pattern for file downloads
+- checksum: 87ced9bc276b3a77d88b9db10ae7d9c85bbcdfbbf82d7116382ce5fa055d7740
