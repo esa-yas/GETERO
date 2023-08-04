@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9976
-- when: 2023-08-04T07:38:48Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 9977
+- when: 2023-08-04T07:40:42Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Refresh seed data for demo organization
-- checksum: a5eea974ce25a6a2105c62a88db0ac3d00be6cc667909b6489489b9789b44966
+- kind: feat
+- message: Add employee goals and check-ins with better error codes
+- checksum: 68ef827ddd1151ceee9d01a8c509137db613793612e1b3982a6519883689c627
