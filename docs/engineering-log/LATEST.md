@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9983
-- when: 2023-08-04T11:02:36Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 9984
+- when: 2023-08-04T11:03:30Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add opportunity amount forecasting fields
-- checksum: ca0b731cba052b6811f510612387dc2a11427ed0a75090c92955237b7055239d
+- kind: fix
+- message: fix: Fix leave balance double-decrement with better error codes
+- checksum: 125143f170a5174d448b8ea598987df253fc4425e6d8df9a617edfe9150defc8
