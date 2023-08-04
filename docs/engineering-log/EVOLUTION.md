@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9998 / 37897
+Progress: 9999 / 37897
 
-- `2023-08-03T17:58:37Z` — **Jonah Blake**: Add opportunity amount forecasting fields with better error codes
 - `2023-08-03T18:24:49Z` — **Riley Brooks**: test: Add project kanban move regression tests in API gateway
 - `2023-08-03T18:42:46Z` — **Amira Hassan**: fix: Fix attendance timezone boundary
 - `2023-08-03T18:52:41Z` — **Hannah Lind**: feat: Add sales pipeline and stage transitions
@@ -44,3 +43,4 @@ Progress: 9998 / 37897
 - `2023-08-04T18:34:49Z` — **Diego Alvarez**: Fix file upload MIME allowlist bypass
 - `2023-08-04T18:48:24Z` — **Grace Osei**: test: Add course enrollment integration coverage for multi-tenant path
 - `2023-08-04T18:50:05Z` — **Noah Okonkwo**: Align ESLint rules across packages with better error codes
+- `2023-08-04T18:53:12Z` — **Marcus Webb**: Fix leave balance double-decrement

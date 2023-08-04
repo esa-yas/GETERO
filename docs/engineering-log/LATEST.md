@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9998
-- when: 2023-08-04T18:50:05Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 9999
+- when: 2023-08-04T18:53:12Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: chore
-- message: Align ESLint rules across packages with better error codes
-- checksum: 5aa4879573a6f581129288e434bf9da5a924df3edec8754693f280587a82446b
+- kind: fix
+- message: Fix leave balance double-decrement
+- checksum: f47d110be4197ed52e9ff45b4ecd1fb8816c12f6ca2bd89b6f2d8818060fb9ca
