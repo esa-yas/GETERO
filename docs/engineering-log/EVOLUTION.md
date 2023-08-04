@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10003 / 37897
+Progress: 10004 / 37897
 
-- `2023-08-03T19:18:01Z` — **Theo Martin**: test: Add leave approval workflow tests behind feature flag
 - `2023-08-03T19:48:01Z` — **Ava Chen**: Add opportunity amount forecasting fields for multi-tenant path
 - `2023-08-03T20:42:40Z` — **Theo Martin**: fix: Fix exam attempt score rounding (#1966)
 - `2023-08-03T20:52:53Z` — **Theo Martin**: Simplify LMS progress calculation pipeline
@@ -44,3 +43,4 @@ Progress: 10003 / 37897
 - `2023-08-04T19:03:16Z` — **Elena Rossi**: perf: Add covering indexes for task board queries for multi-tenant path
 - `2023-08-04T19:20:08Z` — **Sofia Park**: test: Add project kanban move regression tests
 - `2023-08-04T19:34:25Z` — **Kai Nakamura**: Add opportunity amount forecasting fields in API gateway
+- `2023-08-04T19:59:17Z` — **Leo Petrov**: Upgrade Prisma and regenerate client

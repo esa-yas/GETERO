@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10003
-- when: 2023-08-04T19:34:25Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 10004
+- when: 2023-08-04T19:59:17Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: feat
-- message: Add opportunity amount forecasting fields in API gateway
-- checksum: c71483d1d6aef36eff785e436c0513130d1fa55b160183994607933990574bca
+- kind: chore
+- message: Upgrade Prisma and regenerate client
+- checksum: 725ebffe7a3a5ef3703b2a1e885eeb1d0db7eaa17911b9bd0e932cb78ed8c585
