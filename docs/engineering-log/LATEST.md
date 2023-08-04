@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10004
-- when: 2023-08-04T19:59:17Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 10005
+- when: 2023-08-04T20:44:15Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: chore
-- message: Upgrade Prisma and regenerate client
-- checksum: 725ebffe7a3a5ef3703b2a1e885eeb1d0db7eaa17911b9bd0e932cb78ed8c585
+- kind: refactor
+- message: Extract project permission checks shared helper with better error codes
+- checksum: 0303fbf9d97020fda7eb4cc30019e1b6d4e66c751bed4de36d53d2519621b087
