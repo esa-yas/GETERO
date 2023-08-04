@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9972 / 37897
+Progress: 9973 / 37897
 
-- `2023-08-03T07:11:55Z` — **Ava Chen**: Cache dashboard KPI partial aggregates across packages
 - `2023-08-03T07:25:23Z` — **Ava Chen**: Add project kanban move regression tests after incident review
 - `2023-08-03T07:25:49Z` — **Diego Alvarez**: Fix sprint date validation when overlapping with better error codes
 - `2023-08-03T07:41:10Z` — **Marcus Webb**: fix: Fix race condition in notification queue
@@ -44,3 +43,4 @@ Progress: 9972 / 37897
 - `2023-08-04T01:04:50Z` — **Kai Nakamura**: feat: Add leave request approval workflow behind feature flag
 - `2023-08-04T04:41:49Z` — **Hannah Lind**: test: Add course enrollment integration coverage
 - `2023-08-04T06:03:33Z` — **Jonah Blake**: Audit log permission grant/revoke events
+- `2023-08-04T07:02:23Z` — **Diego Alvarez**: Fix sprint date validation when overlapping for multi-tenant path

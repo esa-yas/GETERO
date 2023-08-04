@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9972
-- when: 2023-08-04T06:03:33Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 9973
+- when: 2023-08-04T07:02:23Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: security
-- message: Audit log permission grant/revoke events
-- checksum: 999d7c9cdb7d740c2b611f78e462825841a357359df0058472eac02b493369d4
+- kind: fix
+- message: Fix sprint date validation when overlapping for multi-tenant path
+- checksum: 9b71a9b1e0c3d1fe77436a6e9093884d81b60be74784be8e62de65d21f20f8e9
