@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9994 / 37897
+Progress: 9995 / 37897
 
-- `2023-08-03T16:34:58Z` — **Hannah Lind**: Add performance review cycle entities for multi-tenant path
 - `2023-08-03T16:38:56Z` — **Sofia Park**: refactor: Extract project permission checks shared helper
 - `2023-08-03T16:54:44Z` — **Priya Nair**: Restrict role assignment to org admins with better error codes
 - `2023-08-03T17:13:37Z` — **Priya Nair**: Enforce tenant isolation on CRM list endpoints
@@ -44,3 +43,4 @@ Progress: 9994 / 37897
 - `2023-08-04T16:33:20Z` — **Noah Okonkwo**: test: Expand CRM customer search unit tests (#1992)
 - `2023-08-04T17:07:37Z` — **Elena Rossi**: feat: Add deal tracking activity timeline behind feature flag
 - `2023-08-04T17:08:35Z` — **Elena Rossi**: test: Add project kanban move regression tests after incident review
+- `2023-08-04T17:14:04Z` — **Grace Osei**: Fix exam attempt score rounding in API gateway
