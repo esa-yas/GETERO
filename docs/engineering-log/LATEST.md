@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 9990
-- when: 2023-08-04T14:46:43Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 9991
+- when: 2023-08-04T15:39:19Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add performance review cycle entities with better error codes
-- checksum: 9a68c66d6abb45b4735d27d65c87f388a5dfcb05688ea2ec8dea4d08e27c408f
+- kind: security
+- message: Add signed URL pattern for file downloads in API gateway
+- checksum: 3b01b88384d982c95e776a5077a766235c2c392ee55a978d6a3f1ef54c57eeb9
