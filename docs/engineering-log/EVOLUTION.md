@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 9987 / 37897
+Progress: 9988 / 37897
 
-- `2023-08-03T13:51:33Z` — **Grace Osei**: Add milestone tracking for projects
 - `2023-08-03T14:29:08Z` — **Jonah Blake**: Add employment contract storage model in API gateway
 - `2023-08-03T14:44:15Z` — **Theo Martin**: feat: Add task comments and mentions
 - `2023-08-03T15:40:27Z` — **Theo Martin**: test: Expand CRM customer search unit tests with better error codes
@@ -44,3 +43,4 @@ Progress: 9987 / 37897
 - `2023-08-04T11:42:36Z` — **Priya Nair**: fix: Fix exam attempt score rounding with better error codes
 - `2023-08-04T13:01:32Z` — **Theo Martin**: Refactor CRM repositories for tenant scoping
 - `2023-08-04T13:12:25Z` — **Hannah Lind**: feat: Add customer communication history notes
+- `2023-08-04T14:10:41Z` — **Sofia Park**: feat: Add lesson progress tracking behind feature flag
