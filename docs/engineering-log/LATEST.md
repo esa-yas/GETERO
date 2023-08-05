@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10008
-- when: 2023-08-04T22:43:05Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 10009
+- when: 2023-08-05T11:21:48Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add API key management for integrations for multi-tenant path
-- checksum: cec9f26ff64525fdf406cef4080cd9439ee1fe43da9e333633b16099d3444905
+- message: Add Kanban column configuration per project after incident review
+- checksum: 76c3ebe7387128b5e5cf10c352cc7cf1b8eb393654d8990c296fe8805a27be80
