@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10012
-- when: 2023-08-05T18:50:00Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 10013
+- when: 2023-08-05T19:03:03Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix pipeline stage reorder off-by-one in API gateway
-- checksum: 8ccc7c071d31ef2be0741ed2fd8a06ff2aff448b33cdc0ca10624fc4cc2ef923
+- kind: feat
+- message: Add leave request approval workflow with better error codes
+- checksum: 78b2fe852dea6f5f76f9555ce32610648c43463ff1f082d71a34f91c44488103
