@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10009 / 37897
+Progress: 10010 / 37897
 
-- `2023-08-04T01:04:50Z` — **Kai Nakamura**: feat: Add leave request approval workflow behind feature flag
 - `2023-08-04T04:41:49Z` — **Hannah Lind**: test: Add course enrollment integration coverage
 - `2023-08-04T06:03:33Z` — **Jonah Blake**: Audit log permission grant/revoke events
 - `2023-08-04T07:02:23Z` — **Diego Alvarez**: Fix sprint date validation when overlapping for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 10009 / 37897
 - `2023-08-04T21:50:06Z` — **Grace Osei**: feat: Add employment contract storage model across packages
 - `2023-08-04T22:43:05Z` — **Amira Hassan**: feat: Add API key management for integrations for multi-tenant path
 - `2023-08-05T11:21:48Z` — **Sofia Park**: Add Kanban column configuration per project after incident review
+- `2023-08-05T14:46:14Z` — **Sofia Park**: Fix pipeline stage reorder off-by-one
