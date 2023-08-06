@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10018
-- when: 2023-08-06T17:44:55Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 10019
+- when: 2023-08-06T20:05:10Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add integration tests for lead conversion with better error codes
-- checksum: bd11e79cf48661560377279d14f3a50e793400e10fd0f6294f42100e9eb2ea3e
+- kind: feat
+- message: feat: Add sprint planning entities for multi-tenant path
+- checksum: 1f8526a707a03a1627effc05939650eaa3697dbec9289303ffa2d5bc1f118005
