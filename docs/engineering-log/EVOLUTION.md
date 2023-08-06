@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10017 / 37897
+Progress: 10018 / 37897
 
-- `2023-08-04T07:51:50Z` — **Marcus Webb**: security: Add signed URL pattern for file downloads
 - `2023-08-04T08:29:02Z` — **Kai Nakamura**: Update React Query defaults for stale times for multi-tenant path
 - `2023-08-04T09:01:07Z` — **Theo Martin**: Add task comments and mentions behind feature flag
 - `2023-08-04T10:00:14Z` — **Elena Rossi**: Add contract validation schema tests
@@ -44,3 +43,4 @@ Progress: 10017 / 37897
 - `2023-08-06T09:34:34Z` — **Amira Hassan**: Add notification center scaffolding across packages
 - `2023-08-06T15:30:18Z` — **Elena Rossi**: feat: Add skills taxonomy and employee skills across packages
 - `2023-08-06T16:50:32Z` — **Elena Rossi**: feat: Add sprint planning entities
+- `2023-08-06T17:44:55Z` — **Hannah Lind**: test: Add integration tests for lead conversion with better error codes
