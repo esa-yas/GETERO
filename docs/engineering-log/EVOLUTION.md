@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10015 / 37897
+Progress: 10016 / 37897
 
-- `2023-08-04T07:38:48Z` — **Riley Brooks**: chore: Refresh seed data for demo organization
 - `2023-08-04T07:40:42Z` — **Marcus Webb**: Add employee goals and check-ins with better error codes
 - `2023-08-04T07:51:50Z` — **Marcus Webb**: security: Add signed URL pattern for file downloads
 - `2023-08-04T08:29:02Z` — **Kai Nakamura**: Update React Query defaults for stale times for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 10015 / 37897
 - `2023-08-05T19:03:03Z` — **Amira Hassan**: Add leave request approval workflow with better error codes
 - `2023-08-06T08:48:14Z` — **Leo Petrov**: Cache dashboard KPI partial aggregates behind feature flag
 - `2023-08-06T09:34:34Z` — **Amira Hassan**: Add notification center scaffolding across packages
+- `2023-08-06T15:30:18Z` — **Elena Rossi**: feat: Add skills taxonomy and employee skills across packages
