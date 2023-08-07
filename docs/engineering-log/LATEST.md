@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10029
-- when: 2023-08-07T09:54:55Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 10030
+- when: 2023-08-07T10:16:16Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix soft-deleted customers appearing in search
-- checksum: 43938eee71319c7ee6751f293df941d48922923105fc39b5e88c1b92c05c80ca
+- kind: feat
+- message: Add CRM customer profile model
+- checksum: 37fdd5bb3d3fc7f9d7a35dbf694a8e74d6d7e77c408dec9036a6881eebb5c20e
