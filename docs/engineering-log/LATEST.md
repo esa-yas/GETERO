@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10024
-- when: 2023-08-07T07:27:44Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 10025
+- when: 2023-08-07T07:58:45Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add course enrollment integration coverage
-- checksum: 451b0ecfca6de63b05f6464f6c4ea09ef49e8c34325fda817f92c61d0ce6aacc
+- kind: chore
+- message: Bump Fastify and security-related plugins after incident review
+- checksum: 2ebcbdfa654ec8f6f84dd3dd24964e97f440ba36785f123a9141cf8c259c0a05

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10024 / 37897
+Progress: 10025 / 37897
 
-- `2023-08-04T11:42:36Z` — **Priya Nair**: fix: Fix exam attempt score rounding with better error codes
 - `2023-08-04T13:01:32Z` — **Theo Martin**: Refactor CRM repositories for tenant scoping
 - `2023-08-04T13:12:25Z` — **Hannah Lind**: feat: Add customer communication history notes
 - `2023-08-04T14:10:41Z` — **Sofia Park**: feat: Add lesson progress tracking behind feature flag
@@ -44,3 +43,4 @@ Progress: 10024 / 37897
 - `2023-08-07T00:11:55Z` — **Priya Nair**: Add attendance clock-in/out endpoints
 - `2023-08-07T03:13:16Z` — **Sofia Park**: test: Add course enrollment integration coverage behind feature flag
 - `2023-08-07T07:27:44Z` — **Sofia Park**: test: Add course enrollment integration coverage
+- `2023-08-07T07:58:45Z` — **Priya Nair**: Bump Fastify and security-related plugins after incident review
