@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10033
-- when: 2023-08-07T11:16:25Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 10034
+- when: 2023-08-07T11:22:22Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
 - kind: feat
-- message: Add employment contract storage model
-- checksum: 1ebe8202af46f22f5f6ca3a20abd50ef5af554bc97d08ae46f8cfea6175675c9
+- message: feat: Add sprint planning entities with better error codes
+- checksum: e6ab087560ff1116ab0cb1d36fe1b182c36f339bb0694156d84042999dbed765
