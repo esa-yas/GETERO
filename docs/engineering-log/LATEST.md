@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10032
-- when: 2023-08-07T11:12:32Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 10033
+- when: 2023-08-07T11:16:25Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix race condition in notification queue (#2032)
-- checksum: 6a22d0852906d724bfeca1b36c37938f03d969cec402e8777ee57d861699e244
+- kind: feat
+- message: Add employment contract storage model
+- checksum: 1ebe8202af46f22f5f6ca3a20abd50ef5af554bc97d08ae46f8cfea6175675c9
