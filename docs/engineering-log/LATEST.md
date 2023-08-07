@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10034
-- when: 2023-08-07T11:22:22Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 10035
+- when: 2023-08-07T12:44:07Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add sprint planning entities with better error codes
-- checksum: e6ab087560ff1116ab0cb1d36fe1b182c36f339bb0694156d84042999dbed765
+- kind: fix
+- message: fix: Fix task assignee unique constraint clash for multi-tenant path
+- checksum: d0875829a0e7311156d51b2532d033a31f732004d9a9f2d4c3d3d4290c6a3954
