@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10055
-- when: 2023-08-07T21:59:18Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 10056
+- when: 2023-08-07T22:08:54Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: feat
-- message: Add deal tracking activity timeline
-- checksum: 42cca7eda30e876b13ca0f39e92b5a6bb7b40ea0bedc9378c04418c2040a459c
+- kind: chore
+- message: Upgrade Prisma and regenerate client for multi-tenant path
+- checksum: de108bc182adbc4e314ef6434016dfc631e0a53d7452c52a209813d2a802a75f
