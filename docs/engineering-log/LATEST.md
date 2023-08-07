@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10031
-- when: 2023-08-07T10:19:46Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 10032
+- when: 2023-08-07T11:12:32Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: refactor
-- message: Normalize list DTO mappers across modules
-- checksum: ed09f8da3d6726fe87e30944f141fd4a22e67c2dbbbd782fd195588f37dc95c2
+- kind: fix
+- message: fix: Fix race condition in notification queue (#2032)
+- checksum: 6a22d0852906d724bfeca1b36c37938f03d969cec402e8777ee57d861699e244
