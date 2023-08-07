@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10035
-- when: 2023-08-07T12:44:07Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 10036
+- when: 2023-08-07T12:50:52Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix task assignee unique constraint clash for multi-tenant path
-- checksum: d0875829a0e7311156d51b2532d033a31f732004d9a9f2d4c3d3d4290c6a3954
+- kind: feat
+- message: Add project and task domain models
+- checksum: 45e7ba98eeb645ebbee53c56cc4d74b3d306ad6184a3b1d67ae738632db1116b
