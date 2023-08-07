@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10028
-- when: 2023-08-07T09:48:09Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 10029
+- when: 2023-08-07T09:54:55Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: chore
-- message: Refresh seed data for demo organization
-- checksum: e97ffd4a7c1662be4157112b8130543a7dc8352b1338b2215264c6f1d1366a65
+- kind: fix
+- message: fix: Fix soft-deleted customers appearing in search
+- checksum: 43938eee71319c7ee6751f293df941d48922923105fc39b5e88c1b92c05c80ca

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10028 / 37897
+Progress: 10029 / 37897
 
-- `2023-08-04T14:23:28Z` — **Priya Nair**: Expand roadmap for education module epics
 - `2023-08-04T14:46:43Z` — **Ava Chen**: feat: Add performance review cycle entities with better error codes
 - `2023-08-04T15:39:19Z` — **Priya Nair**: Add signed URL pattern for file downloads in API gateway
 - `2023-08-04T16:33:20Z` — **Noah Okonkwo**: test: Expand CRM customer search unit tests (#1992)
@@ -44,3 +43,4 @@ Progress: 10028 / 37897
 - `2023-08-07T08:48:20Z` — **Diego Alvarez**: Add integration tests for lead conversion
 - `2023-08-07T09:43:55Z` — **Marcus Webb**: chore: Bump Fastify and security-related plugins
 - `2023-08-07T09:48:09Z` — **Priya Nair**: Refresh seed data for demo organization
+- `2023-08-07T09:54:55Z` — **Sofia Park**: fix: Fix soft-deleted customers appearing in search
