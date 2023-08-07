@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10036 / 37897
+Progress: 10037 / 37897
 
-- `2023-08-04T18:48:24Z` — **Grace Osei**: test: Add course enrollment integration coverage for multi-tenant path
 - `2023-08-04T18:50:05Z` — **Noah Okonkwo**: Align ESLint rules across packages with better error codes
 - `2023-08-04T18:53:12Z` — **Marcus Webb**: Fix leave balance double-decrement
 - `2023-08-04T19:02:24Z` — **Leo Petrov**: Batch notification inserts for burst events
@@ -44,3 +43,4 @@ Progress: 10036 / 37897
 - `2023-08-07T11:22:22Z` — **Kai Nakamura**: feat: Add sprint planning entities with better error codes
 - `2023-08-07T12:44:07Z` — **Diego Alvarez**: fix: Fix task assignee unique constraint clash for multi-tenant path
 - `2023-08-07T12:50:52Z` — **Leo Petrov**: Add project and task domain models
+- `2023-08-07T13:10:56Z` — **Hannah Lind**: test: Add integration tests for lead conversion

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10036
-- when: 2023-08-07T12:50:52Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 10037
+- when: 2023-08-07T13:10:56Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: feat
-- message: Add project and task domain models
-- checksum: 45e7ba98eeb645ebbee53c56cc4d74b3d306ad6184a3b1d67ae738632db1116b
+- kind: test
+- message: test: Add integration tests for lead conversion
+- checksum: 86537e142e53839da068f46989d995bbf77ed1654f9bc3e8375fac634d315c4e
