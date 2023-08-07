@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10022 / 37897
+Progress: 10023 / 37897
 
-- `2023-08-04T11:02:36Z` — **Riley Brooks**: feat: Add opportunity amount forecasting fields
 - `2023-08-04T11:03:30Z` — **Kai Nakamura**: fix: Fix leave balance double-decrement with better error codes
 - `2023-08-04T11:42:36Z` — **Priya Nair**: fix: Fix exam attempt score rounding with better error codes
 - `2023-08-04T13:01:32Z` — **Theo Martin**: Refactor CRM repositories for tenant scoping
@@ -44,3 +43,4 @@ Progress: 10022 / 37897
 - `2023-08-06T22:15:32Z` — **Jonah Blake**: test: Expand CRM customer search unit tests (#2020)
 - `2023-08-06T22:55:27Z` — **Jonah Blake**: refactor: Normalize list DTO mappers across modules with better error codes
 - `2023-08-07T00:11:55Z` — **Priya Nair**: Add attendance clock-in/out endpoints
+- `2023-08-07T03:13:16Z` — **Sofia Park**: test: Add course enrollment integration coverage behind feature flag
