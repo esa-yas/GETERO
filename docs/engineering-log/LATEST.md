@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10027
-- when: 2023-08-07T09:43:55Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 10028
+- when: 2023-08-07T09:48:09Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
 - kind: chore
-- message: chore: Bump Fastify and security-related plugins
-- checksum: 595ff717ea5b6e887f3e405eaf1d0025db5e04a60e36309cd59442f464b62cce
+- message: Refresh seed data for demo organization
+- checksum: e97ffd4a7c1662be4157112b8130543a7dc8352b1338b2215264c6f1d1366a65
