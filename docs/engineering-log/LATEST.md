@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10049
-- when: 2023-08-07T18:10:03Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 10050
+- when: 2023-08-07T19:35:30Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
 - kind: fix
-- message: Fix CRM search pagination total count
-- checksum: a4864830de3a87894451d4953817fcf6bbe72726f1b00c2a452321bbca9fee45
+- message: fix: Fix file upload MIME allowlist bypass with better error codes
+- checksum: 8d56bfeb1e71516091bcbd2cf9cb4a5a7430af3f6714168ca978ff68be006b05
