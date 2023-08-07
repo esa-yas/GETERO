@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10023
-- when: 2023-08-07T03:13:16Z
+- commit_index: 10024
+- when: 2023-08-07T07:27:44Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 1
 - kind: test
-- message: test: Add course enrollment integration coverage behind feature flag
-- checksum: fc4c46dd545f8a34c1c42db9b2b5897fd1edcdd574773fd3d56e4a7a4dd70e6a
+- message: test: Add course enrollment integration coverage
+- checksum: 451b0ecfca6de63b05f6464f6c4ea09ef49e8c34325fda817f92c61d0ce6aacc
