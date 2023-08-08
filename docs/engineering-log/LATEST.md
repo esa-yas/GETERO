@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10067
-- when: 2023-08-08T10:46:34Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 10068
+- when: 2023-08-08T10:46:52Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Cache dashboard KPI partial aggregates
-- checksum: 51fe45c78f12dcf14e9fe5e60069768a229c54543d97ec3691c207396f625d0c
+- kind: fix
+- message: fix: Fix race condition in notification queue
+- checksum: 3b086622948ff9552de0f960fbdc88250a05899d03a9d6e5951b50eb1b568bfe
