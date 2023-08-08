@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10068 / 37897
+Progress: 10069 / 37897
 
-- `2023-08-07T09:54:55Z` — **Sofia Park**: fix: Fix soft-deleted customers appearing in search
 - `2023-08-07T10:16:16Z` — **Kai Nakamura**: Add CRM customer profile model
 - `2023-08-07T10:19:46Z` — **Kai Nakamura**: Normalize list DTO mappers across modules
 - `2023-08-07T11:12:32Z` — **Riley Brooks**: fix: Fix race condition in notification queue (#2032)
@@ -44,3 +43,4 @@ Progress: 10068 / 37897
 - `2023-08-08T09:42:31Z` — **Ava Chen**: Fix course enrollment capacity race after incident review
 - `2023-08-08T10:46:34Z` — **Priya Nair**: perf: Cache dashboard KPI partial aggregates
 - `2023-08-08T10:46:52Z` — **Jonah Blake**: fix: Fix race condition in notification queue
+- `2023-08-08T10:52:07Z` — **Grace Osei**: Add webhook endpoint registration

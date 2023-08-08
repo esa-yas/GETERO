@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10068
-- when: 2023-08-08T10:46:52Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 10069
+- when: 2023-08-08T10:52:07Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix race condition in notification queue
-- checksum: 3b086622948ff9552de0f960fbdc88250a05899d03a9d6e5951b50eb1b568bfe
+- kind: feat
+- message: Add webhook endpoint registration
+- checksum: 506fff8d072bf92bceb4ffc070d70d603bf264dbfbd760189ee388aac4ae4ebd
