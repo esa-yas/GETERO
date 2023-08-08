@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10072
-- when: 2023-08-08T11:35:25Z
+- commit_index: 10073
+- when: 2023-08-08T12:09:51Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add sprint planning entities
-- checksum: b355b043cc9472c055ccaeed40bf68c7944e7178847205c2fc4eabe322cf388a
+- kind: refactor
+- message: refactor: Normalize list DTO mappers across modules after incident review
+- checksum: 244912f6b4a2cfdb79d36de5cce26fcc5c29796a39686fe9d366024bd77d8716
