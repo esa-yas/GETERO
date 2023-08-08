@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10082
-- when: 2023-08-08T16:15:33Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 10083
+- when: 2023-08-08T16:20:31Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix attendance timezone boundary with better error codes
-- checksum: 4d73b3ae82bd4bbfa91db70beb347d335e502e213f70ed47d2d42f9c0d8a7dc1
+- kind: security
+- message: Validate webhook secret length requirements in API gateway
+- checksum: 484a677dba54a2cca7cca900c5827538b8307f7c8129739d4fd97e561efb60cb
