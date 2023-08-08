@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10070
-- when: 2023-08-08T11:23:56Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 10071
+- when: 2023-08-08T11:27:53Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: perf
-- message: Optimize customer search query performance
-- checksum: 79291cbf2c538868bc5fe2fefc41a8ecb378d4917bda1569f6e3a679082bc303
+- kind: security
+- message: Restrict role assignment to org admins
+- checksum: a1b81ba45ab64eff922de104138f43defb4898955a99862ad09168221a22aab3
