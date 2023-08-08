@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10065 / 37897
+Progress: 10066 / 37897
 
-- `2023-08-07T08:48:20Z` — **Diego Alvarez**: Add integration tests for lead conversion
 - `2023-08-07T09:43:55Z` — **Marcus Webb**: chore: Bump Fastify and security-related plugins
 - `2023-08-07T09:48:09Z` — **Priya Nair**: Refresh seed data for demo organization
 - `2023-08-07T09:54:55Z` — **Sofia Park**: fix: Fix soft-deleted customers appearing in search
@@ -44,3 +43,4 @@ Progress: 10065 / 37897
 - `2023-08-08T08:05:19Z` — **Theo Martin**: Update React Query defaults for stale times after incident review
 - `2023-08-08T08:29:49Z` — **Noah Okonkwo**: Fix pipeline stage reorder off-by-one
 - `2023-08-08T09:18:24Z` — **Noah Okonkwo**: perf: Batch notification inserts for burst events (#2065)
+- `2023-08-08T09:42:31Z` — **Ava Chen**: Fix course enrollment capacity race after incident review
