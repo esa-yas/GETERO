@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10076
-- when: 2023-08-08T13:28:03Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 10077
+- when: 2023-08-08T13:56:17Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: refactor
-- message: Simplify LMS progress calculation pipeline (#2076)
-- checksum: 706f3568e51161cb04e5eb309594ee5e3ee236a6fc6b47bf3b4bf68d26c72d1d
+- kind: test
+- message: test: Add project kanban move regression tests for multi-tenant path
+- checksum: 44e2b556c077e519329898f5755c0e5a554eddfe879e0eb3353f1738c69075d3
