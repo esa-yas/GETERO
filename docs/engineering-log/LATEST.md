@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10061
-- when: 2023-08-08T06:07:07Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 10062
+- when: 2023-08-08T08:02:09Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
 - kind: fix
-- message: fix: Fix attendance timezone boundary after incident review
-- checksum: efc5da606ff1e8845eac94be50d0c4b9e6e77292b49b88d03e52416b7cf9f7b2
+- message: Fix leave balance double-decrement behind feature flag
+- checksum: e8033988cc634d7f6cc6ffa787011980997dc9a6cd9e26129b8a58bcb9dc8c02
