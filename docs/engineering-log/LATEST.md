@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10087
-- when: 2023-08-08T22:08:15Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 10088
+- when: 2023-08-08T22:26:40Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
 - kind: test
-- message: Add project kanban move regression tests for multi-tenant path
-- checksum: 716cf9a39fe217e1b9098487e2ac131786122129438aa2a5c1086d0fa4df443f
+- message: test: Add course enrollment integration coverage with better error codes
+- checksum: 1e523ca7e8436fa1cc0b5608b7402a7d4e591ad3b3dd51025cef81403e376c11
