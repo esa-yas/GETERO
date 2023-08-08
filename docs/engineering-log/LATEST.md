@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10071
-- when: 2023-08-08T11:27:53Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 10072
+- when: 2023-08-08T11:35:25Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: security
-- message: Restrict role assignment to org admins
-- checksum: a1b81ba45ab64eff922de104138f43defb4898955a99862ad09168221a22aab3
+- kind: feat
+- message: feat: Add sprint planning entities
+- checksum: b355b043cc9472c055ccaeed40bf68c7944e7178847205c2fc4eabe322cf388a
