@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10078
-- when: 2023-08-08T14:44:11Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 10079
+- when: 2023-08-08T15:24:56Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: test
-- message: test: Expand CRM customer search unit tests with better error codes
-- checksum: f5abe9d207bb404390a55267d9b97a8dd1872245a2e998c66068feb58d87059b
+- kind: feat
+- message: Add file attachment metadata model after incident review
+- checksum: 8849f9fc4f5e302114c65db3edb36443306a6310adba19f81eed519240e7136a
