@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10074 / 37897
+Progress: 10075 / 37897
 
-- `2023-08-07T12:44:07Z` — **Diego Alvarez**: fix: Fix task assignee unique constraint clash for multi-tenant path
 - `2023-08-07T12:50:52Z` — **Leo Petrov**: Add project and task domain models
 - `2023-08-07T13:10:56Z` — **Hannah Lind**: test: Add integration tests for lead conversion
 - `2023-08-07T13:40:35Z` — **Jonah Blake**: security: Validate webhook secret length requirements
@@ -44,3 +43,4 @@ Progress: 10074 / 37897
 - `2023-08-08T11:35:25Z` — **Sofia Park**: feat: Add sprint planning entities
 - `2023-08-08T12:09:51Z` — **Sofia Park**: refactor: Normalize list DTO mappers across modules after incident review
 - `2023-08-08T12:27:49Z` — **Amira Hassan**: Add LMS course and lesson schema with better error codes
+- `2023-08-08T12:56:37Z` — **Priya Nair**: test: Add leave approval workflow tests with better error codes

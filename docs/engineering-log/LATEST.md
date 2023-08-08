@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10074
-- when: 2023-08-08T12:27:49Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 10075
+- when: 2023-08-08T12:56:37Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: feat
-- message: Add LMS course and lesson schema with better error codes
-- checksum: 571950180ab952deaab656ea43fb0de2d00762f304f76031b3e43116fab389b1
+- kind: test
+- message: test: Add leave approval workflow tests with better error codes
+- checksum: 3da91864e212974b9ae440f2767d2e2bcf249b46846271f2b988d46b3605ed5b
