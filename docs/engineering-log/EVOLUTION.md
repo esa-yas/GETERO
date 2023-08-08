@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10058 / 37897
+Progress: 10059 / 37897
 
-- `2023-08-06T20:05:10Z` — **Ava Chen**: feat: Add sprint planning entities for multi-tenant path
 - `2023-08-06T22:15:32Z` — **Jonah Blake**: test: Expand CRM customer search unit tests (#2020)
 - `2023-08-06T22:55:27Z` — **Jonah Blake**: refactor: Normalize list DTO mappers across modules with better error codes
 - `2023-08-07T00:11:55Z` — **Priya Nair**: Add attendance clock-in/out endpoints
@@ -44,3 +43,4 @@ Progress: 10058 / 37897
 - `2023-08-07T22:08:54Z` — **Kai Nakamura**: Upgrade Prisma and regenerate client for multi-tenant path
 - `2023-08-08T00:31:37Z` — **Hannah Lind**: Add performance review cycle entities
 - `2023-08-08T03:56:25Z` — **Grace Osei**: refactor: Reorganize Fastify plugin registration order
+- `2023-08-08T04:52:47Z` — **Hannah Lind**: Fix task assignee unique constraint clash for multi-tenant path
