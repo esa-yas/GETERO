@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10075
-- when: 2023-08-08T12:56:37Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 10076
+- when: 2023-08-08T13:28:03Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add leave approval workflow tests with better error codes
-- checksum: 3da91864e212974b9ae440f2767d2e2bcf249b46846271f2b988d46b3605ed5b
+- kind: refactor
+- message: Simplify LMS progress calculation pipeline (#2076)
+- checksum: 706f3568e51161cb04e5eb309594ee5e3ee236a6fc6b47bf3b4bf68d26c72d1d
