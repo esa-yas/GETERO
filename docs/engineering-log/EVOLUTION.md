@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10080 / 37897
+Progress: 10081 / 37897
 
-- `2023-08-07T15:55:42Z` — **Sofia Park**: Split HR module into attendance and leave services
 - `2023-08-07T16:06:17Z` — **Sofia Park**: security: Validate webhook secret length requirements with better error codes
 - `2023-08-07T16:22:15Z` — **Sofia Park**: docs: Update API docs for project time entries
 - `2023-08-07T16:39:49Z` — **Kai Nakamura**: chore: Update React Query defaults for stale times
@@ -44,3 +43,4 @@ Progress: 10080 / 37897
 - `2023-08-08T14:44:11Z` — **Amira Hassan**: test: Expand CRM customer search unit tests with better error codes
 - `2023-08-08T15:24:56Z` — **Priya Nair**: Add file attachment metadata model after incident review
 - `2023-08-08T15:26:54Z` — **Priya Nair**: fix: Fix leave balance double-decrement (#2080)
+- `2023-08-08T15:41:46Z` — **Riley Brooks**: chore: Bump Fastify and security-related plugins behind feature flag
