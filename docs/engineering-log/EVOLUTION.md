@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10084 / 37897
+Progress: 10085 / 37897
 
-- `2023-08-07T16:55:49Z` — **Grace Osei**: Expand roadmap for education module epics
 - `2023-08-07T17:44:08Z` — **Marcus Webb**: Add API key management for integrations
 - `2023-08-07T17:45:35Z` — **Elena Rossi**: fix: Fix exam attempt score rounding behind feature flag
 - `2023-08-07T17:51:26Z` — **Jonah Blake**: Update React Query defaults for stale times
@@ -44,3 +43,4 @@ Progress: 10084 / 37897
 - `2023-08-08T16:15:33Z` — **Elena Rossi**: fix: Fix attendance timezone boundary with better error codes
 - `2023-08-08T16:20:31Z` — **Amira Hassan**: Validate webhook secret length requirements in API gateway
 - `2023-08-08T16:40:23Z` — **Amira Hassan**: Refactor CRM repositories for tenant scoping
+- `2023-08-08T16:47:33Z` — **Leo Petrov**: Normalize list DTO mappers across modules
