@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10081
-- when: 2023-08-08T15:41:46Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 10082
+- when: 2023-08-08T16:15:33Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Bump Fastify and security-related plugins behind feature flag
-- checksum: 6a84d84ecb6846fe6a31900076f4f070444f94e7b11872b9c25cb0b64830fa24
+- kind: fix
+- message: fix: Fix attendance timezone boundary with better error codes
+- checksum: 4d73b3ae82bd4bbfa91db70beb347d335e502e213f70ed47d2d42f9c0d8a7dc1
