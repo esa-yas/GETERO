@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10066
-- when: 2023-08-08T09:42:31Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 10067
+- when: 2023-08-08T10:46:34Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix course enrollment capacity race after incident review
-- checksum: c41b06fe08348f5eb1d2f89e25d7b8a9576654eb44bc3ff3744f3babc6d40e2d
+- kind: perf
+- message: perf: Cache dashboard KPI partial aggregates
+- checksum: 51fe45c78f12dcf14e9fe5e60069768a229c54543d97ec3691c207396f625d0c
