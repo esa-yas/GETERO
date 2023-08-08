@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10060
-- when: 2023-08-08T06:05:39Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 10061
+- when: 2023-08-08T06:07:07Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
 - kind: fix
-- message: fix: Fix task assignee unique constraint clash
-- checksum: ed84b103f5c7818fc2ac03f6c8cfe5c04a0c334e22aeea7aa4d12add581c64c8
+- message: fix: Fix attendance timezone boundary after incident review
+- checksum: efc5da606ff1e8845eac94be50d0c4b9e6e77292b49b88d03e52416b7cf9f7b2
