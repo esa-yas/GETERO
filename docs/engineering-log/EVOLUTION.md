@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10091 / 37897
+Progress: 10092 / 37897
 
-- `2023-08-07T20:55:15Z` — **Kai Nakamura**: feat: Add deal tracking activity timeline
 - `2023-08-07T21:45:51Z` — **Grace Osei**: Expand CRM customer search unit tests for multi-tenant path
 - `2023-08-07T21:58:35Z` — **Leo Petrov**: security: Audit log permission grant/revoke events (#2054)
 - `2023-08-07T21:59:18Z` — **Jonah Blake**: Add deal tracking activity timeline
@@ -44,3 +43,4 @@ Progress: 10091 / 37897
 - `2023-08-09T01:53:48Z` — **Theo Martin**: Extract project permission checks shared helper across packages
 - `2023-08-09T01:54:58Z` — **Hannah Lind**: security: Validate webhook secret length requirements
 - `2023-08-09T06:15:31Z` — **Grace Osei**: Enforce tenant isolation on CRM list endpoints across packages
+- `2023-08-09T07:07:14Z` — **Grace Osei**: Fix leave balance double-decrement
