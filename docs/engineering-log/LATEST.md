@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10111
-- when: 2023-08-09T20:34:32Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 10112
+- when: 2023-08-09T21:20:05Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix exam attempt score rounding (#2111)
-- checksum: 37513a39e64cf0b4032deaf346962c5078ec587bef336b22b1d0e3794782ed11
+- kind: chore
+- message: Align ESLint rules across packages for multi-tenant path
+- checksum: 462cd20a10c61b86c7e4132501d398c16c5e9d31e3f1e4f7997d6c3755987730
