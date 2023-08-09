@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10112 / 37897
+Progress: 10113 / 37897
 
-- `2023-08-08T12:09:51Z` — **Sofia Park**: refactor: Normalize list DTO mappers across modules after incident review
 - `2023-08-08T12:27:49Z` — **Amira Hassan**: Add LMS course and lesson schema with better error codes
 - `2023-08-08T12:56:37Z` — **Priya Nair**: test: Add leave approval workflow tests with better error codes
 - `2023-08-08T13:28:03Z` — **Elena Rossi**: Simplify LMS progress calculation pipeline (#2076)
@@ -44,3 +43,4 @@ Progress: 10112 / 37897
 - `2023-08-09T20:19:28Z` — **Diego Alvarez**: refactor: Refactor CRM repositories for tenant scoping
 - `2023-08-09T20:34:32Z` — **Kai Nakamura**: fix: Fix exam attempt score rounding (#2111)
 - `2023-08-09T21:20:05Z` — **Leo Petrov**: Align ESLint rules across packages for multi-tenant path
+- `2023-08-09T22:36:02Z` — **Elena Rossi**: docs: Expand roadmap for education module epics behind feature flag

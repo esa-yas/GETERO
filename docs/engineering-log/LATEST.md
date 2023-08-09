@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10112
-- when: 2023-08-09T21:20:05Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 10113
+- when: 2023-08-09T22:36:02Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: chore
-- message: Align ESLint rules across packages for multi-tenant path
-- checksum: 462cd20a10c61b86c7e4132501d398c16c5e9d31e3f1e4f7997d6c3755987730
+- kind: docs
+- message: docs: Expand roadmap for education module epics behind feature flag
+- checksum: c3cb51e71bc4ae44521e4710950b5b7434192c1e50216ba44d71f3c54e738bf7
