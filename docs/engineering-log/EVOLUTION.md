@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10096 / 37897
+Progress: 10097 / 37897
 
-- `2023-08-08T00:31:37Z` — **Hannah Lind**: Add performance review cycle entities
 - `2023-08-08T03:56:25Z` — **Grace Osei**: refactor: Reorganize Fastify plugin registration order
 - `2023-08-08T04:52:47Z` — **Hannah Lind**: Fix task assignee unique constraint clash for multi-tenant path
 - `2023-08-08T06:05:39Z` — **Hannah Lind**: fix: Fix task assignee unique constraint clash
@@ -44,3 +43,4 @@ Progress: 10096 / 37897
 - `2023-08-09T09:47:35Z` — **Leo Petrov**: Add sales pipeline and stage transitions for multi-tenant path
 - `2023-08-09T10:03:15Z` — **Amira Hassan**: Add assignment submission flow for multi-tenant path
 - `2023-08-09T10:24:31Z` — **Ava Chen**: docs: Add HR leave policy configuration guide
+- `2023-08-09T10:27:44Z` — **Priya Nair**: Add HR leave policy configuration guide after incident review

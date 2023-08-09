@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10096
-- when: 2023-08-09T10:24:31Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 10097
+- when: 2023-08-09T10:27:44Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
 - kind: docs
-- message: docs: Add HR leave policy configuration guide
-- checksum: a994ae23b21ba9418f84a97668e229fd4cd0a43efb87899da777d1ca561e49ff
+- message: Add HR leave policy configuration guide after incident review
+- checksum: 91d413e7dd3b07a6a60073dfcf960cf2c252a811cbfe3156903ca35c11936d70
