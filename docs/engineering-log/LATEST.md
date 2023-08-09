@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10097
-- when: 2023-08-09T10:27:44Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 10098
+- when: 2023-08-09T11:18:14Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: docs
-- message: Add HR leave policy configuration guide after incident review
-- checksum: 91d413e7dd3b07a6a60073dfcf960cf2c252a811cbfe3156903ca35c11936d70
+- kind: fix
+- message: fix: Fix file upload MIME allowlist bypass behind feature flag
+- checksum: f148ea0d0d1b6d4da4572dc1799a856d156f57a601864fb80e26f4d3766458a0
