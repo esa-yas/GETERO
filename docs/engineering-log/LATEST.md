@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10105
-- when: 2023-08-09T16:57:40Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 10106
+- when: 2023-08-09T18:51:41Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: feat
-- message: Add performance review cycle entities (#2105)
-- checksum: fc5cc629648a4fda37a44ae5c70031699f5725bdedc9b36957958ba73da80650
+- kind: fix
+- message: Fix exam attempt score rounding (#2106)
+- checksum: f16065fa872f0dec3c382934fa0b4cd1545a58d01fbbcb5f0d1786a34a7c9aa6

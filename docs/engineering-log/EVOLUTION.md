@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10105 / 37897
+Progress: 10106 / 37897
 
-- `2023-08-08T09:42:31Z` — **Ava Chen**: Fix course enrollment capacity race after incident review
 - `2023-08-08T10:46:34Z` — **Priya Nair**: perf: Cache dashboard KPI partial aggregates
 - `2023-08-08T10:46:52Z` — **Jonah Blake**: fix: Fix race condition in notification queue
 - `2023-08-08T10:52:07Z` — **Grace Osei**: Add webhook endpoint registration
@@ -44,3 +43,4 @@ Progress: 10105 / 37897
 - `2023-08-09T15:45:12Z` — **Riley Brooks**: Improve database indexing strategy for CRM across packages
 - `2023-08-09T16:38:13Z` — **Hannah Lind**: Add leave request approval workflow with better error codes
 - `2023-08-09T16:57:40Z` — **Riley Brooks**: Add performance review cycle entities (#2105)
+- `2023-08-09T18:51:41Z` — **Diego Alvarez**: Fix exam attempt score rounding (#2106)
