@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10090
-- when: 2023-08-09T01:54:58Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 10091
+- when: 2023-08-09T06:15:31Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
 - kind: security
-- message: security: Validate webhook secret length requirements
-- checksum: 022c9dd03acae6a801350514126824b9335f97185a9249049feb1f86f26d64a2
+- message: Enforce tenant isolation on CRM list endpoints across packages
+- checksum: ac52affab7b581702225b8506dfb9663bc00a87412cbccb291c53a92e0b3f773
