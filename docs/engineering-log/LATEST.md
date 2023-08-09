@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10110
-- when: 2023-08-09T20:19:28Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 10111
+- when: 2023-08-09T20:34:32Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Refactor CRM repositories for tenant scoping
-- checksum: 052dd15fdeef026b9ca8d5457b35880d3b731b12c5dca5795926503a84f7e248
+- kind: fix
+- message: fix: Fix exam attempt score rounding (#2111)
+- checksum: 37513a39e64cf0b4032deaf346962c5078ec587bef336b22b1d0e3794782ed11
