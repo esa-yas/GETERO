@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10109
-- when: 2023-08-09T20:12:56Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 10110
+- when: 2023-08-09T20:19:28Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add webhook endpoint registration with better error codes
-- checksum: 888fc2b5068de5454c72bd0659a685e24ef0e7a4194d6c6b7d011ec8b9b20b58
+- kind: refactor
+- message: refactor: Refactor CRM repositories for tenant scoping
+- checksum: 052dd15fdeef026b9ca8d5457b35880d3b731b12c5dca5795926503a84f7e248
