@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10099 / 37897
+Progress: 10100 / 37897
 
-- `2023-08-08T06:05:39Z` — **Hannah Lind**: fix: Fix task assignee unique constraint clash
 - `2023-08-08T06:07:07Z` — **Grace Osei**: fix: Fix attendance timezone boundary after incident review
 - `2023-08-08T08:02:09Z` — **Noah Okonkwo**: Fix leave balance double-decrement behind feature flag
 - `2023-08-08T08:05:19Z` — **Theo Martin**: Update React Query defaults for stale times after incident review
@@ -44,3 +43,4 @@ Progress: 10099 / 37897
 - `2023-08-09T10:27:44Z` — **Priya Nair**: Add HR leave policy configuration guide after incident review
 - `2023-08-09T11:18:14Z` — **Elena Rossi**: fix: Fix file upload MIME allowlist bypass behind feature flag
 - `2023-08-09T12:38:36Z` — **Priya Nair**: Add covering indexes for task board queries
+- `2023-08-09T12:57:05Z` — **Jonah Blake**: Add integration tests for lead conversion after incident review
