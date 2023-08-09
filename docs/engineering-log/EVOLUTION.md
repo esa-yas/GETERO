@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10107 / 37897
+Progress: 10108 / 37897
 
-- `2023-08-08T10:46:52Z` — **Jonah Blake**: fix: Fix race condition in notification queue
 - `2023-08-08T10:52:07Z` — **Grace Osei**: Add webhook endpoint registration
 - `2023-08-08T11:23:56Z` — **Grace Osei**: Optimize customer search query performance
 - `2023-08-08T11:27:53Z` — **Jonah Blake**: Restrict role assignment to org admins
@@ -44,3 +43,4 @@ Progress: 10107 / 37897
 - `2023-08-09T16:57:40Z` — **Riley Brooks**: Add performance review cycle entities (#2105)
 - `2023-08-09T18:51:41Z` — **Diego Alvarez**: Fix exam attempt score rounding (#2106)
 - `2023-08-09T19:39:36Z` — **Theo Martin**: test: Expand CRM customer search unit tests behind feature flag
+- `2023-08-09T19:51:32Z` — **Sofia Park**: test: Add course enrollment integration coverage after incident review
