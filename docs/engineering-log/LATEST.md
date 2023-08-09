@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10102
-- when: 2023-08-09T14:45:51Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 10103
+- when: 2023-08-09T15:45:12Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: test
-- message: Add contract validation schema tests
-- checksum: f37b24ec194c2f8b540d6ad05fe26c4ffe0c3dc1b837f95d11b89bba86ea7342
+- kind: perf
+- message: Improve database indexing strategy for CRM across packages
+- checksum: 2009c3bef124cd81dbca100105ff81a24be455c86a804c77cd809223f914dda3
