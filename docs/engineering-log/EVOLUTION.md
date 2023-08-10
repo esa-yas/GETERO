@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10135 / 37897
+Progress: 10136 / 37897
 
-- `2023-08-09T10:24:31Z` — **Ava Chen**: docs: Add HR leave policy configuration guide
 - `2023-08-09T10:27:44Z` — **Priya Nair**: Add HR leave policy configuration guide after incident review
 - `2023-08-09T11:18:14Z` — **Elena Rossi**: fix: Fix file upload MIME allowlist bypass behind feature flag
 - `2023-08-09T12:38:36Z` — **Priya Nair**: Add covering indexes for task board queries
@@ -44,3 +43,4 @@ Progress: 10135 / 37897
 - `2023-08-10T16:48:05Z` — **Amira Hassan**: chore: Update React Query defaults for stale times (#2133)
 - `2023-08-10T16:55:09Z` — **Jonah Blake**: fix: Fix exam attempt score rounding
 - `2023-08-10T16:57:02Z` — **Theo Martin**: Add task comments and mentions
+- `2023-08-10T18:28:35Z` — **Ava Chen**: Simplify LMS progress calculation pipeline

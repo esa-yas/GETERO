@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10135
-- when: 2023-08-10T16:57:02Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 10136
+- when: 2023-08-10T18:28:35Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: feat
-- message: Add task comments and mentions
-- checksum: 525985e530932173466b30704a8190b8618bd338eed3faf556306de896571652
+- kind: refactor
+- message: Simplify LMS progress calculation pipeline
+- checksum: 4df9c64063192d230b784fae1106ac3a77ebdd130ba930bd9aaf5630dddeed1b
