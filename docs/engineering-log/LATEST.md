@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10136
-- when: 2023-08-10T18:28:35Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 10137
+- when: 2023-08-10T19:38:52Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: refactor
-- message: Simplify LMS progress calculation pipeline
-- checksum: 4df9c64063192d230b784fae1106ac3a77ebdd130ba930bd9aaf5630dddeed1b
+- kind: test
+- message: test: Expand CRM customer search unit tests after incident review
+- checksum: 1405c86dfebfc2668e9f7204b864e2d12fd2733a46fb1178665836b4e98b5587
