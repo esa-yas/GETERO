@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10128 / 37897
+Progress: 10129 / 37897
 
-- `2023-08-09T01:53:48Z` — **Theo Martin**: Extract project permission checks shared helper across packages
 - `2023-08-09T01:54:58Z` — **Hannah Lind**: security: Validate webhook secret length requirements
 - `2023-08-09T06:15:31Z` — **Grace Osei**: Enforce tenant isolation on CRM list endpoints across packages
 - `2023-08-09T07:07:14Z` — **Grace Osei**: Fix leave balance double-decrement
@@ -44,3 +43,4 @@ Progress: 10128 / 37897
 - `2023-08-10T10:42:31Z` — **Theo Martin**: refactor: Reorganize Fastify plugin registration order across packages
 - `2023-08-10T11:46:55Z` — **Ava Chen**: Align ESLint rules across packages in API gateway
 - `2023-08-10T12:59:41Z` — **Hannah Lind**: Add sprint planning entities
+- `2023-08-10T14:42:14Z` — **Sofia Park**: feat: Add Kanban column configuration per project after incident review
