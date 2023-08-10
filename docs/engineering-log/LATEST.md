@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10140
-- when: 2023-08-10T21:13:56Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 10141
+- when: 2023-08-10T21:19:31Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add opportunity amount forecasting fields in API gateway
-- checksum: b8b294aeec1b5687ec084f78eed219662d253827aaf9e8ef89d5f4e814edab1d
+- kind: refactor
+- message: refactor: Simplify LMS progress calculation pipeline with better error codes
+- checksum: b7e3c2f55c5a8be95405f992acfef2c77f162ac58d3572d3fb174d4c87b055c3
