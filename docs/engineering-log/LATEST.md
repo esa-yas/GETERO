@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10134
-- when: 2023-08-10T16:55:09Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 10135
+- when: 2023-08-10T16:57:02Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix exam attempt score rounding
-- checksum: b22779945c77352b2f8a8ff9bc9e1a3d640228e6043253e44400038dec52a333
+- kind: feat
+- message: Add task comments and mentions
+- checksum: 525985e530932173466b30704a8190b8618bd338eed3faf556306de896571652
