@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10119 / 37897
+Progress: 10120 / 37897
 
-- `2023-08-08T15:26:54Z` — **Priya Nair**: fix: Fix leave balance double-decrement (#2080)
 - `2023-08-08T15:41:46Z` — **Riley Brooks**: chore: Bump Fastify and security-related plugins behind feature flag
 - `2023-08-08T16:15:33Z` — **Elena Rossi**: fix: Fix attendance timezone boundary with better error codes
 - `2023-08-08T16:20:31Z` — **Amira Hassan**: Validate webhook secret length requirements in API gateway
@@ -44,3 +43,4 @@ Progress: 10119 / 37897
 - `2023-08-10T07:25:29Z` — **Riley Brooks**: feat: Add certificate issuance records in API gateway
 - `2023-08-10T07:37:04Z` — **Riley Brooks**: feat: Add instructor dashboard aggregate queries
 - `2023-08-10T08:15:27Z` — **Riley Brooks**: feat: Add time entry logging API across packages
+- `2023-08-10T08:25:37Z` — **Diego Alvarez**: refactor: Refactor CRM repositories for tenant scoping with better error codes
