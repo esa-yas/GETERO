@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10113
-- when: 2023-08-09T22:36:02Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 10114
+- when: 2023-08-10T02:56:57Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Expand roadmap for education module epics behind feature flag
-- checksum: c3cb51e71bc4ae44521e4710950b5b7434192c1e50216ba44d71f3c54e738bf7
+- kind: fix
+- message: fix: Fix file upload MIME allowlist bypass with better error codes
+- checksum: 7b646758d24b4b5214a4f137d6fd9fbe1a9443d2f422eed0891cca072af1af33
