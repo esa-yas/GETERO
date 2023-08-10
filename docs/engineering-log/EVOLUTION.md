@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10131 / 37897
+Progress: 10132 / 37897
 
-- `2023-08-09T07:07:14Z` — **Grace Osei**: Fix leave balance double-decrement
 - `2023-08-09T07:59:08Z` — **Leo Petrov**: Validate webhook secret length requirements for multi-tenant path
 - `2023-08-09T09:47:35Z` — **Leo Petrov**: Add sales pipeline and stage transitions for multi-tenant path
 - `2023-08-09T10:03:15Z` — **Amira Hassan**: Add assignment submission flow for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 10131 / 37897
 - `2023-08-10T14:42:14Z` — **Sofia Park**: feat: Add Kanban column configuration per project after incident review
 - `2023-08-10T15:32:18Z` — **Elena Rossi**: test: Add contract validation schema tests behind feature flag
 - `2023-08-10T16:10:38Z` — **Elena Rossi**: security: Validate webhook secret length requirements
+- `2023-08-10T16:28:43Z` — **Amira Hassan**: security: Enforce tenant isolation on CRM list endpoints with better error codes
