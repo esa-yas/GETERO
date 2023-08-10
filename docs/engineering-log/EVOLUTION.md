@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10117 / 37897
+Progress: 10118 / 37897
 
-- `2023-08-08T14:44:11Z` — **Amira Hassan**: test: Expand CRM customer search unit tests with better error codes
 - `2023-08-08T15:24:56Z` — **Priya Nair**: Add file attachment metadata model after incident review
 - `2023-08-08T15:26:54Z` — **Priya Nair**: fix: Fix leave balance double-decrement (#2080)
 - `2023-08-08T15:41:46Z` — **Riley Brooks**: chore: Bump Fastify and security-related plugins behind feature flag
@@ -44,3 +43,4 @@ Progress: 10117 / 37897
 - `2023-08-10T06:16:31Z` — **Kai Nakamura**: chore: Bump Fastify and security-related plugins
 - `2023-08-10T07:13:49Z` — **Diego Alvarez**: Add contract validation schema tests with better error codes
 - `2023-08-10T07:25:29Z` — **Riley Brooks**: feat: Add certificate issuance records in API gateway
+- `2023-08-10T07:37:04Z` — **Riley Brooks**: feat: Add instructor dashboard aggregate queries
