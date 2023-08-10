@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10115
-- when: 2023-08-10T06:16:31Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 10116
+- when: 2023-08-10T07:13:49Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Bump Fastify and security-related plugins
-- checksum: 6058b93126525548b3930896cdf08b534f0dcd5b5e2165011ddfb283245051be
+- kind: test
+- message: Add contract validation schema tests with better error codes
+- checksum: 6359338138cf811a8c29f6cc02911df554203779c74e4b76f223f94f94587f0f
