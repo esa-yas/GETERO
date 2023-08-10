@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10137 / 37897
+Progress: 10138 / 37897
 
-- `2023-08-09T11:18:14Z` — **Elena Rossi**: fix: Fix file upload MIME allowlist bypass behind feature flag
 - `2023-08-09T12:38:36Z` — **Priya Nair**: Add covering indexes for task board queries
 - `2023-08-09T12:57:05Z` — **Jonah Blake**: Add integration tests for lead conversion after incident review
 - `2023-08-09T14:39:09Z` — **Amira Hassan**: Add customer communication history notes behind feature flag
@@ -44,3 +43,4 @@ Progress: 10137 / 37897
 - `2023-08-10T16:57:02Z` — **Theo Martin**: Add task comments and mentions
 - `2023-08-10T18:28:35Z` — **Ava Chen**: Simplify LMS progress calculation pipeline
 - `2023-08-10T19:38:52Z` — **Marcus Webb**: test: Expand CRM customer search unit tests after incident review
+- `2023-08-10T20:07:52Z` — **Sofia Park**: security: Add signed URL pattern for file downloads
