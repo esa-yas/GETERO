@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10125
-- when: 2023-08-10T10:40:31Z
+- commit_index: 10126
+- when: 2023-08-10T10:42:31Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 1
 - kind: refactor
-- message: refactor: Refactor CRM repositories for tenant scoping across packages
-- checksum: b455c71ba6306014086b8cb0892ee3efd6f34bed7386b0170ef5e553cb05fc79
+- message: refactor: Reorganize Fastify plugin registration order across packages
+- checksum: 009dc3a71e5d002f75fb885cdd269bbb83dc1907a6814755ab503f2e7f308394
