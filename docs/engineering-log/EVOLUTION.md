@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10133 / 37897
+Progress: 10134 / 37897
 
-- `2023-08-09T09:47:35Z` — **Leo Petrov**: Add sales pipeline and stage transitions for multi-tenant path
 - `2023-08-09T10:03:15Z` — **Amira Hassan**: Add assignment submission flow for multi-tenant path
 - `2023-08-09T10:24:31Z` — **Ava Chen**: docs: Add HR leave policy configuration guide
 - `2023-08-09T10:27:44Z` — **Priya Nair**: Add HR leave policy configuration guide after incident review
@@ -44,3 +43,4 @@ Progress: 10133 / 37897
 - `2023-08-10T16:10:38Z` — **Elena Rossi**: security: Validate webhook secret length requirements
 - `2023-08-10T16:28:43Z` — **Amira Hassan**: security: Enforce tenant isolation on CRM list endpoints with better error codes
 - `2023-08-10T16:48:05Z` — **Amira Hassan**: chore: Update React Query defaults for stale times (#2133)
+- `2023-08-10T16:55:09Z` — **Jonah Blake**: fix: Fix exam attempt score rounding
