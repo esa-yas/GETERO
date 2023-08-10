@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10123
-- when: 2023-08-10T09:21:47Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 10124
+- when: 2023-08-10T09:58:23Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: docs
-- message: Expand roadmap for education module epics
-- checksum: 75d278f22b3deb91f9e175077c3abafe37b84d1d27e045c62eb0fcb09c10f629
+- kind: feat
+- message: Add learning path composition across packages
+- checksum: 2be8eb4164815c5114caac5b4c4ee47fd8de0914b36a5a921bbf2d34501a3b20
