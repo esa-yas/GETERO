@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10127 / 37897
+Progress: 10128 / 37897
 
-- `2023-08-08T22:26:40Z` — **Theo Martin**: test: Add course enrollment integration coverage with better error codes
 - `2023-08-09T01:53:48Z` — **Theo Martin**: Extract project permission checks shared helper across packages
 - `2023-08-09T01:54:58Z` — **Hannah Lind**: security: Validate webhook secret length requirements
 - `2023-08-09T06:15:31Z` — **Grace Osei**: Enforce tenant isolation on CRM list endpoints across packages
@@ -44,3 +43,4 @@ Progress: 10127 / 37897
 - `2023-08-10T10:40:31Z` — **Theo Martin**: refactor: Refactor CRM repositories for tenant scoping across packages
 - `2023-08-10T10:42:31Z` — **Theo Martin**: refactor: Reorganize Fastify plugin registration order across packages
 - `2023-08-10T11:46:55Z` — **Ava Chen**: Align ESLint rules across packages in API gateway
+- `2023-08-10T12:59:41Z` — **Hannah Lind**: Add sprint planning entities

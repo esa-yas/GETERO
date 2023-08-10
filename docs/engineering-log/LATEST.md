@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10127
-- when: 2023-08-10T11:46:55Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 10128
+- when: 2023-08-10T12:59:41Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: chore
-- message: Align ESLint rules across packages in API gateway
-- checksum: 799e8f66a5a8dd8284e22e1ac9d5eaef95a302e587a7f9b66dbc2b6c13b508ce
+- kind: feat
+- message: Add sprint planning entities
+- checksum: 5bfa527702b2a71e48f3a7777ad4d5c2e56a40e70aff9aab7b358e40d4e0bc80
