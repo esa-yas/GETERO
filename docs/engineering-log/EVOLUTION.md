@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10124 / 37897
+Progress: 10125 / 37897
 
-- `2023-08-08T16:47:33Z` — **Leo Petrov**: Normalize list DTO mappers across modules
 - `2023-08-08T17:54:03Z` — **Leo Petrov**: feat: Add sprint planning entities (#2086)
 - `2023-08-08T22:08:15Z` — **Riley Brooks**: Add project kanban move regression tests for multi-tenant path
 - `2023-08-08T22:26:40Z` — **Theo Martin**: test: Add course enrollment integration coverage with better error codes
@@ -44,3 +43,4 @@ Progress: 10124 / 37897
 - `2023-08-10T09:10:31Z` — **Grace Osei**: refactor: Split HR module into attendance and leave services with better error codes
 - `2023-08-10T09:21:47Z` — **Leo Petrov**: Expand roadmap for education module epics
 - `2023-08-10T09:58:23Z` — **Theo Martin**: Add learning path composition across packages
+- `2023-08-10T10:40:31Z` — **Theo Martin**: refactor: Refactor CRM repositories for tenant scoping across packages
