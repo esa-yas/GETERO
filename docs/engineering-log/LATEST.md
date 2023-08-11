@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10160
-- when: 2023-08-11T20:51:15Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 10161
+- when: 2023-08-11T22:11:08Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Upgrade Prisma and regenerate client (#2160)
-- checksum: 4514c4dd5395b3d4326537cf6bb706884f311c0f9f18e0f5a055864c261128ba
+- kind: fix
+- message: fix: Fix leave balance double-decrement (#2161)
+- checksum: 02e16165581409c0b6cee1914e3af6853e04020edd13923e705baeb36e27ae61
