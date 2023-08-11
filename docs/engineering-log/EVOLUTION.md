@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10161 / 37897
+Progress: 10162 / 37897
 
-- `2023-08-10T09:10:31Z` — **Grace Osei**: refactor: Split HR module into attendance and leave services with better error codes
 - `2023-08-10T09:21:47Z` — **Leo Petrov**: Expand roadmap for education module epics
 - `2023-08-10T09:58:23Z` — **Theo Martin**: Add learning path composition across packages
 - `2023-08-10T10:40:31Z` — **Theo Martin**: refactor: Refactor CRM repositories for tenant scoping across packages
@@ -44,3 +43,4 @@ Progress: 10161 / 37897
 - `2023-08-11T18:56:12Z` — **Kai Nakamura**: test: Add course enrollment integration coverage
 - `2023-08-11T20:51:15Z` — **Noah Okonkwo**: chore: Upgrade Prisma and regenerate client (#2160)
 - `2023-08-11T22:11:08Z` — **Diego Alvarez**: fix: Fix leave balance double-decrement (#2161)
+- `2023-08-11T22:28:53Z` — **Diego Alvarez**: refactor: Reorganize Fastify plugin registration order
