@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10151
-- when: 2023-08-11T12:23:17Z
+- commit_index: 10152
+- when: 2023-08-11T12:43:21Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix pipeline stage reorder off-by-one for multi-tenant path
-- checksum: ff7e60b2b26d652f4dd2b5997ca30cdc4a83bb12382cc9dadc203c787e3c5dda
+- kind: refactor
+- message: Split HR module into attendance and leave services in API gateway
+- checksum: 9082667c97fb7bcf56213cb3e8c5732da13222a38c6a8f7a3d0060fd2039a00f

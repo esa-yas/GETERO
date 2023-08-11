@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10151 / 37897
+Progress: 10152 / 37897
 
-- `2023-08-09T21:20:05Z` — **Leo Petrov**: Align ESLint rules across packages for multi-tenant path
 - `2023-08-09T22:36:02Z` — **Elena Rossi**: docs: Expand roadmap for education module epics behind feature flag
 - `2023-08-10T02:56:57Z` — **Theo Martin**: fix: Fix file upload MIME allowlist bypass with better error codes
 - `2023-08-10T06:16:31Z` — **Kai Nakamura**: chore: Bump Fastify and security-related plugins
@@ -44,3 +43,4 @@ Progress: 10151 / 37897
 - `2023-08-11T10:03:31Z` — **Hannah Lind**: feat: Add attendance clock-in/out endpoints
 - `2023-08-11T12:13:27Z` — **Diego Alvarez**: Update React Query defaults for stale times for multi-tenant path
 - `2023-08-11T12:23:17Z` — **Sofia Park**: Fix pipeline stage reorder off-by-one for multi-tenant path
+- `2023-08-11T12:43:21Z` — **Sofia Park**: Split HR module into attendance and leave services in API gateway
