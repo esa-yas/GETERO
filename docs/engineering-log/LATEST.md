@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10155
-- when: 2023-08-11T15:01:03Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 10156
+- when: 2023-08-11T16:19:28Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add deal tracking activity timeline
-- checksum: 5326bb87dc73315ec7f7e89985346d5cf1ccda1533f0113220b372f86c916354
+- kind: chore
+- message: Update React Query defaults for stale times with better error codes
+- checksum: 51b6eede5a6705fc238faf773d834db088713ecad98508814839139d9e3b983d
