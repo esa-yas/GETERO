@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10146 / 37897
+Progress: 10147 / 37897
 
-- `2023-08-09T19:39:36Z` — **Theo Martin**: test: Expand CRM customer search unit tests behind feature flag
 - `2023-08-09T19:51:32Z` — **Sofia Park**: test: Add course enrollment integration coverage after incident review
 - `2023-08-09T20:12:56Z` — **Grace Osei**: feat: Add webhook endpoint registration with better error codes
 - `2023-08-09T20:19:28Z` — **Diego Alvarez**: refactor: Refactor CRM repositories for tenant scoping
@@ -44,3 +43,4 @@ Progress: 10146 / 37897
 - `2023-08-11T04:46:12Z` — **Diego Alvarez**: Document CRM pipeline stage contracts
 - `2023-08-11T05:43:59Z` — **Priya Nair**: Add learning path composition
 - `2023-08-11T07:18:38Z` — **Leo Petrov**: Update React Query defaults for stale times
+- `2023-08-11T08:37:54Z` — **Theo Martin**: security: Audit log permission grant/revoke events
