@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10141
-- when: 2023-08-10T21:19:31Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 10142
+- when: 2023-08-11T01:54:55Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Simplify LMS progress calculation pipeline with better error codes
-- checksum: b7e3c2f55c5a8be95405f992acfef2c77f162ac58d3572d3fb174d4c87b055c3
+- kind: test
+- message: test: Add integration tests for lead conversion
+- checksum: e9082f8b4f57083165f5a353b33d55056b092cc4d0a9a832c014d952e7c6859e
