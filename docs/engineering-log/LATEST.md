@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10159
-- when: 2023-08-11T18:56:12Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 10160
+- when: 2023-08-11T20:51:15Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add course enrollment integration coverage
-- checksum: a93418a06df8b8e48a50b69aece572117b174c3ce30a38fe4605b5930364dd3e
+- kind: chore
+- message: chore: Upgrade Prisma and regenerate client (#2160)
+- checksum: 4514c4dd5395b3d4326537cf6bb706884f311c0f9f18e0f5a055864c261128ba
