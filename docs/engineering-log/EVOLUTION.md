@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10156 / 37897
+Progress: 10157 / 37897
 
-- `2023-08-10T07:25:29Z` — **Riley Brooks**: feat: Add certificate issuance records in API gateway
 - `2023-08-10T07:37:04Z` — **Riley Brooks**: feat: Add instructor dashboard aggregate queries
 - `2023-08-10T08:15:27Z` — **Riley Brooks**: feat: Add time entry logging API across packages
 - `2023-08-10T08:25:37Z` — **Diego Alvarez**: refactor: Refactor CRM repositories for tenant scoping with better error codes
@@ -44,3 +43,4 @@ Progress: 10156 / 37897
 - `2023-08-11T14:37:27Z` — **Hannah Lind**: feat: Add lesson progress tracking
 - `2023-08-11T15:01:03Z` — **Hannah Lind**: feat: Add deal tracking activity timeline
 - `2023-08-11T16:19:28Z` — **Amira Hassan**: Update React Query defaults for stale times with better error codes
+- `2023-08-11T17:02:50Z` — **Ava Chen**: Add employee profile linked to users behind feature flag

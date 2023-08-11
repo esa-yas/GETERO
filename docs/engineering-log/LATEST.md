@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10156
-- when: 2023-08-11T16:19:28Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 10157
+- when: 2023-08-11T17:02:50Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: chore
-- message: Update React Query defaults for stale times with better error codes
-- checksum: 51b6eede5a6705fc238faf773d834db088713ecad98508814839139d9e3b983d
+- kind: feat
+- message: Add employee profile linked to users behind feature flag
+- checksum: 89539930c514206e1dda08a6f0806d11d00dc8ced770c1a2b48eeae0a6ce4e9a
