@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10145
-- when: 2023-08-11T05:43:59Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 10146
+- when: 2023-08-11T07:18:38Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: feat
-- message: Add learning path composition
-- checksum: ae39df0d0b51601a79205aeef7d6d38b1c3c98b3bfc784683958e7c936ad4c61
+- kind: chore
+- message: Update React Query defaults for stale times
+- checksum: 9a8bee22eb0ce173c6dad2a10863c7972c36d0bdcfba0ddb95ecf9ad18e68d90
