@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10148 / 37897
+Progress: 10149 / 37897
 
-- `2023-08-09T20:12:56Z` — **Grace Osei**: feat: Add webhook endpoint registration with better error codes
 - `2023-08-09T20:19:28Z` — **Diego Alvarez**: refactor: Refactor CRM repositories for tenant scoping
 - `2023-08-09T20:34:32Z` — **Kai Nakamura**: fix: Fix exam attempt score rounding (#2111)
 - `2023-08-09T21:20:05Z` — **Leo Petrov**: Align ESLint rules across packages for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 10148 / 37897
 - `2023-08-11T07:18:38Z` — **Leo Petrov**: Update React Query defaults for stale times
 - `2023-08-11T08:37:54Z` — **Theo Martin**: security: Audit log permission grant/revoke events
 - `2023-08-11T09:51:26Z` — **Hannah Lind**: refactor: Normalize list DTO mappers across modules in API gateway
+- `2023-08-11T10:03:31Z` — **Hannah Lind**: feat: Add attendance clock-in/out endpoints
