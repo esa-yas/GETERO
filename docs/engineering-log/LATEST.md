@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10162
-- when: 2023-08-11T22:28:53Z
+- commit_index: 10163
+- when: 2023-08-12T06:47:02Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Reorganize Fastify plugin registration order
-- checksum: 97106d517239c0ec4c37f8002a3911dfc872187322d91179b1fbca321caa76d6
+- kind: test
+- message: Add course enrollment integration coverage behind feature flag
+- checksum: 6309f1d8606fd7490dd046bef3f6038065c0588e501838f28f87f34ed0548161
