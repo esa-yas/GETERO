@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10169
-- when: 2023-08-12T19:00:44Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 10170
+- when: 2023-08-12T19:52:22Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: test
-- message: Add contract validation schema tests (#2169)
-- checksum: f3c4f262e8b8400d0c0446842c1979341d293aa56f0f0cb11635b4e4991622b0
+- kind: docs
+- message: Document LMS certificate generation rules for multi-tenant path
+- checksum: 7d87fcfd533eea0457502343907e807c5bdfbd94765bff61e3b0d9dd373ef682
