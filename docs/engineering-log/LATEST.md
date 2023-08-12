@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10165
-- when: 2023-08-12T11:03:59Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 10166
+- when: 2023-08-12T13:58:45Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add milestone tracking for projects
-- checksum: 4a9ac9c88a666f512df8f72d627d0447a84692c9665d40aa6a482812818915cb
+- kind: docs
+- message: Document CRM pipeline stage contracts after incident review
+- checksum: 1337be09cec519f82d851076720dd251878a88e45721cbb0c34472cd81e19db9
