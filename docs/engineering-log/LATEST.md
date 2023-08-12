@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10164
-- when: 2023-08-12T09:05:37Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 10165
+- when: 2023-08-12T11:03:59Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix file upload MIME allowlist bypass
-- checksum: 62447706a9a6752de203e8b5be8d1ccc0f5106132dc80181e94be15d6a1a7e02
+- kind: feat
+- message: feat: Add milestone tracking for projects
+- checksum: 4a9ac9c88a666f512df8f72d627d0447a84692c9665d40aa6a482812818915cb

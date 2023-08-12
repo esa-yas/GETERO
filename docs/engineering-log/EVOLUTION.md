@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10164 / 37897
+Progress: 10165 / 37897
 
-- `2023-08-10T10:40:31Z` — **Theo Martin**: refactor: Refactor CRM repositories for tenant scoping across packages
 - `2023-08-10T10:42:31Z` — **Theo Martin**: refactor: Reorganize Fastify plugin registration order across packages
 - `2023-08-10T11:46:55Z` — **Ava Chen**: Align ESLint rules across packages in API gateway
 - `2023-08-10T12:59:41Z` — **Hannah Lind**: Add sprint planning entities
@@ -44,3 +43,4 @@ Progress: 10164 / 37897
 - `2023-08-11T22:28:53Z` — **Diego Alvarez**: refactor: Reorganize Fastify plugin registration order
 - `2023-08-12T06:47:02Z` — **Diego Alvarez**: Add course enrollment integration coverage behind feature flag
 - `2023-08-12T09:05:37Z` — **Sofia Park**: fix: Fix file upload MIME allowlist bypass
+- `2023-08-12T11:03:59Z` — **Priya Nair**: feat: Add milestone tracking for projects
