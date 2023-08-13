@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10171
-- when: 2023-08-13T00:59:22Z
+- commit_index: 10172
+- when: 2023-08-13T06:33:53Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add lead capture and qualification workflow (#2171)
-- checksum: dc29cae816ca956783cd32efc7c4e000dee051538bd566bbdd42d76ea628abb5
+- kind: security
+- message: security: Add signed URL pattern for file downloads in API gateway
+- checksum: 8b12f4674bd9b84b4e9bec07c92f471e8a7fc44db558a59e38747c554e6e9476
