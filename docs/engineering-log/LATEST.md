@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10170
-- when: 2023-08-12T19:52:22Z
+- commit_index: 10171
+- when: 2023-08-13T00:59:22Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: docs
-- message: Document LMS certificate generation rules for multi-tenant path
-- checksum: 7d87fcfd533eea0457502343907e807c5bdfbd94765bff61e3b0d9dd373ef682
+- kind: feat
+- message: feat: Add lead capture and qualification workflow (#2171)
+- checksum: dc29cae816ca956783cd32efc7c4e000dee051538bd566bbdd42d76ea628abb5
