@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10200 / 37897
+Progress: 10201 / 37897
 
-- `2023-08-11T22:11:08Z` — **Diego Alvarez**: fix: Fix leave balance double-decrement (#2161)
 - `2023-08-11T22:28:53Z` — **Diego Alvarez**: refactor: Reorganize Fastify plugin registration order
 - `2023-08-12T06:47:02Z` — **Diego Alvarez**: Add course enrollment integration coverage behind feature flag
 - `2023-08-12T09:05:37Z` — **Sofia Park**: fix: Fix file upload MIME allowlist bypass
@@ -44,3 +43,4 @@ Progress: 10200 / 37897
 - `2023-08-14T14:42:18Z` — **Sofia Park**: test: Add integration tests for lead conversion after incident review
 - `2023-08-14T14:54:16Z` — **Riley Brooks**: Add sales pipeline and stage transitions after incident review
 - `2023-08-14T14:55:54Z` — **Grace Osei**: refactor: Reorganize Fastify plugin registration order
+- `2023-08-14T15:22:29Z` — **Grace Osei**: feat: Add employee profile linked to users across packages
