@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10196
-- when: 2023-08-14T14:11:24Z
+- commit_index: 10197
+- when: 2023-08-14T14:33:02Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: chore
-- message: Align ESLint rules across packages
-- checksum: 294cdb4ee99fcc076809d2e9c0d43f858c18ff79438f5c0e6155c11a563bcd3c
+- kind: feat
+- message: Add milestone tracking for projects across packages
+- checksum: 593e1b762aeadf4ed4c360aa8bf08f6fd49bb0bf9f8459b87e3ba021eb14005a
