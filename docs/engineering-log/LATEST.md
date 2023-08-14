@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10178
-- when: 2023-08-14T07:09:30Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 10179
+- when: 2023-08-14T07:20:19Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add sprint planning entities
-- checksum: e8323183688dce595b47a09ef4bb6d287bae7014922695a8419d37474dc17e86
+- kind: fix
+- message: fix: Fix CRM search pagination total count
+- checksum: e3c1e05d405f59f12e223869c73981d222ead61bf2ad76a568213d2539e93108
