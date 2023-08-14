@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10193 / 37897
+Progress: 10194 / 37897
 
-- `2023-08-11T14:37:27Z` — **Hannah Lind**: feat: Add lesson progress tracking
 - `2023-08-11T15:01:03Z` — **Hannah Lind**: feat: Add deal tracking activity timeline
 - `2023-08-11T16:19:28Z` — **Amira Hassan**: Update React Query defaults for stale times with better error codes
 - `2023-08-11T17:02:50Z` — **Ava Chen**: Add employee profile linked to users behind feature flag
@@ -44,3 +43,4 @@ Progress: 10193 / 37897
 - `2023-08-14T11:56:51Z` — **Amira Hassan**: Expand roadmap for education module epics after incident review
 - `2023-08-14T11:59:15Z` — **Elena Rossi**: Add assignment submission flow
 - `2023-08-14T12:15:44Z` — **Riley Brooks**: Fix soft-deleted customers appearing in search across packages
+- `2023-08-14T13:19:26Z` — **Leo Petrov**: Normalize list DTO mappers across modules across packages
