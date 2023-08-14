@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10191
-- when: 2023-08-14T11:56:51Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 10192
+- when: 2023-08-14T11:59:15Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: docs
-- message: Expand roadmap for education module epics after incident review
-- checksum: 305f49b7c38dabe20ba3258a36fcd72cde03cddf15367b8ca3f4b09f3f7bf2e0
+- kind: feat
+- message: Add assignment submission flow
+- checksum: 62c477848ce6cd47b570da588a0adb3eca1041836e3e0177409b02caa4840102
