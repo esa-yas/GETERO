@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10187 / 37897
+Progress: 10188 / 37897
 
-- `2023-08-11T09:51:26Z` — **Hannah Lind**: refactor: Normalize list DTO mappers across modules in API gateway
 - `2023-08-11T10:03:31Z` — **Hannah Lind**: feat: Add attendance clock-in/out endpoints
 - `2023-08-11T12:13:27Z` — **Diego Alvarez**: Update React Query defaults for stale times for multi-tenant path
 - `2023-08-11T12:23:17Z` — **Sofia Park**: Fix pipeline stage reorder off-by-one for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 10187 / 37897
 - `2023-08-14T10:43:11Z` — **Grace Osei**: fix: Fix soft-deleted customers appearing in search with better error codes
 - `2023-08-14T10:45:28Z` — **Elena Rossi**: Add integration tests for lead conversion
 - `2023-08-14T10:47:33Z` — **Elena Rossi**: fix: Fix exam attempt score rounding in API gateway
+- `2023-08-14T10:59:06Z` — **Marcus Webb**: fix: Fix sprint date validation when overlapping with better error codes
