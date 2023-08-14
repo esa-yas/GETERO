@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10205
-- when: 2023-08-14T16:21:07Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 10206
+- when: 2023-08-14T16:35:33Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add skills taxonomy and employee skills (#2205)
-- checksum: 97a571c4e6a84b8e18f753524c6473cdd387d16e5cc4b20c9c505d0a991aca4d
+- message: Add notification center scaffolding
+- checksum: 7af3882938d62c95ced8f6e625ccc4cbc0055c5f51cdd33414649779916b1dc1
