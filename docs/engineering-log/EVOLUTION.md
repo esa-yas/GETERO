@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10181 / 37897
+Progress: 10182 / 37897
 
-- `2023-08-11T01:54:55Z` — **Leo Petrov**: test: Add integration tests for lead conversion
 - `2023-08-11T02:25:52Z` — **Grace Osei**: Fix pipeline stage reorder off-by-one
 - `2023-08-11T04:46:12Z` — **Diego Alvarez**: Document CRM pipeline stage contracts
 - `2023-08-11T05:43:59Z` — **Priya Nair**: Add learning path composition
@@ -44,3 +43,4 @@ Progress: 10181 / 37897
 - `2023-08-14T07:20:19Z` — **Jonah Blake**: fix: Fix CRM search pagination total count
 - `2023-08-14T07:26:43Z` — **Diego Alvarez**: fix: Fix attendance timezone boundary
 - `2023-08-14T08:32:48Z` — **Ava Chen**: Add webhook endpoint registration in API gateway
+- `2023-08-14T09:17:45Z` — **Theo Martin**: fix: Fix leave balance double-decrement after incident review
