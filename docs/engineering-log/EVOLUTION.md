@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10216 / 37897
+Progress: 10217 / 37897
 
-- `2023-08-14T07:06:21Z` — **Sofia Park**: Add opportunity amount forecasting fields after incident review
 - `2023-08-14T07:09:30Z` — **Elena Rossi**: feat: Add sprint planning entities
 - `2023-08-14T07:20:19Z` — **Jonah Blake**: fix: Fix CRM search pagination total count
 - `2023-08-14T07:26:43Z` — **Diego Alvarez**: fix: Fix attendance timezone boundary
@@ -44,3 +43,4 @@ Progress: 10216 / 37897
 - `2023-08-14T19:49:56Z` — **Riley Brooks**: docs: Update API docs for project time entries across packages
 - `2023-08-14T20:30:37Z` — **Leo Petrov**: Add opportunity amount forecasting fields across packages
 - `2023-08-14T20:45:55Z` — **Hannah Lind**: chore: Align ESLint rules across packages
+- `2023-08-14T23:34:08Z` — **Hannah Lind**: feat: Add project and task domain models with better error codes
