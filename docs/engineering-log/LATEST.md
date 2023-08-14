@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10204
-- when: 2023-08-14T16:05:02Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 10205
+- when: 2023-08-14T16:21:07Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
 - kind: feat
-- message: Add project and task domain models (#2204)
-- checksum: 049edee36e252df758910212629bdc7c9692b0d7d4b49737d6cc87a6decad3fb
+- message: feat: Add skills taxonomy and employee skills (#2205)
+- checksum: 97a571c4e6a84b8e18f753524c6473cdd387d16e5cc4b20c9c505d0a991aca4d
