@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10212
-- when: 2023-08-14T19:14:15Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 10213
+- when: 2023-08-14T19:31:51Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add leave approval workflow tests across packages
-- checksum: 666d5180c5da1b37c51a315c9134511e4c6bbdbfc9e1140f297d80f688c2f594
+- kind: refactor
+- message: refactor: Split HR module into attendance and leave services
+- checksum: 9566f5a7833a4445b19925d42515fb182fef0108e9fe4cecda3746596139d728
