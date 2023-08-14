@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10185
-- when: 2023-08-14T10:43:11Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 10186
+- when: 2023-08-14T10:45:28Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix soft-deleted customers appearing in search with better error codes
-- checksum: 9bcb60efdd852ee36d0cfd35410863826beb6eee06a800220a2fcd98e8840c31
+- kind: test
+- message: Add integration tests for lead conversion
+- checksum: b66986b542118ca46e49bf8e8cc7786a20682fd421ce8271d6683ba500ed582e

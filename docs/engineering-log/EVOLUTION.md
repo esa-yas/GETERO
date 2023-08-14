@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10185 / 37897
+Progress: 10186 / 37897
 
-- `2023-08-11T07:18:38Z` — **Leo Petrov**: Update React Query defaults for stale times
 - `2023-08-11T08:37:54Z` — **Theo Martin**: security: Audit log permission grant/revoke events
 - `2023-08-11T09:51:26Z` — **Hannah Lind**: refactor: Normalize list DTO mappers across modules in API gateway
 - `2023-08-11T10:03:31Z` — **Hannah Lind**: feat: Add attendance clock-in/out endpoints
@@ -44,3 +43,4 @@ Progress: 10185 / 37897
 - `2023-08-14T09:38:23Z` — **Theo Martin**: Add lesson progress tracking in API gateway
 - `2023-08-14T10:31:31Z` — **Hannah Lind**: Add sales pipeline and stage transitions for multi-tenant path
 - `2023-08-14T10:43:11Z` — **Grace Osei**: fix: Fix soft-deleted customers appearing in search with better error codes
+- `2023-08-14T10:45:28Z` — **Elena Rossi**: Add integration tests for lead conversion
