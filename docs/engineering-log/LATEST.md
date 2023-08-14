@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10209
-- when: 2023-08-14T17:03:42Z
+- commit_index: 10210
+- when: 2023-08-14T17:26:03Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: feat
-- message: Add lesson progress tracking behind feature flag
-- checksum: ad10fa3cf44101d219dd541b70ec36579a6af5c7f7e7a7ce97a15b290c9365a4
+- kind: refactor
+- message: refactor: Reorganize Fastify plugin registration order across packages
+- checksum: ad7c47d85fc401c1cbf8f5a689ef6a4b3f6c5765c8b3503622b383ff4fcba9a9
