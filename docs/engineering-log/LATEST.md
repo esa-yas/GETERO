@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10202
-- when: 2023-08-14T15:43:22Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 10203
+- when: 2023-08-14T15:58:01Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: security
-- message: Restrict role assignment to org admins behind feature flag
-- checksum: 9e2666430937f463c9db71ea7beef0dbc4164f1103ac00c4179cf2a17b310894
+- kind: docs
+- message: Update API docs for project time entries
+- checksum: d753c0c6ff8e87e9c5acd8eb4da308d08603b629b71b7e8dc778026c813cce4e
