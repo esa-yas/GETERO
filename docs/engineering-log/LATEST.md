@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10215
-- when: 2023-08-14T20:30:37Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 10216
+- when: 2023-08-14T20:45:55Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: feat
-- message: Add opportunity amount forecasting fields across packages
-- checksum: 0a0008d5775057840bf4d09f33054557b6a9b082e5cf9a51f230ccfc844f958f
+- kind: chore
+- message: chore: Align ESLint rules across packages
+- checksum: 4329a9e0d5dc075b8845c9873a533aa787b7ac48fd0ea6b0e055829a84126d2c
