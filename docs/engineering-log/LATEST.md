@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10208
-- when: 2023-08-14T16:36:57Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 10209
+- when: 2023-08-14T17:03:42Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Improve database indexing strategy for CRM
-- checksum: fa34e65013f79fc92debf3ff25901d495d23e6b3ae53da0b0c8feac02dfdaf2d
+- kind: feat
+- message: Add lesson progress tracking behind feature flag
+- checksum: ad10fa3cf44101d219dd541b70ec36579a6af5c7f7e7a7ce97a15b290c9365a4
