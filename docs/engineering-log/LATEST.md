@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10184
-- when: 2023-08-14T10:31:31Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 10185
+- when: 2023-08-14T10:43:11Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: feat
-- message: Add sales pipeline and stage transitions for multi-tenant path
-- checksum: 79aded938006314ba10cddf71f7062dc5870e75b132e66ec352cc813bc4aedd6
+- kind: fix
+- message: fix: Fix soft-deleted customers appearing in search with better error codes
+- checksum: 9bcb60efdd852ee36d0cfd35410863826beb6eee06a800220a2fcd98e8840c31
