@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10214
-- when: 2023-08-14T19:49:56Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 10215
+- when: 2023-08-14T20:30:37Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Update API docs for project time entries across packages
-- checksum: c3248c65fd13eeca187ff99e5096e8024c8cc8809ebe299b353b993a44a0a5d8
+- kind: feat
+- message: Add opportunity amount forecasting fields across packages
+- checksum: 0a0008d5775057840bf4d09f33054557b6a9b082e5cf9a51f230ccfc844f958f
