@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10207
-- when: 2023-08-14T16:36:34Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 10208
+- when: 2023-08-14T16:36:57Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add assignment submission flow in API gateway
-- checksum: ac71f6379f9b4d68b0b5bd28bce9a0d27229416540cc7ee575f30d3c5e6f4b71
+- kind: perf
+- message: perf: Improve database indexing strategy for CRM
+- checksum: fa34e65013f79fc92debf3ff25901d495d23e6b3ae53da0b0c8feac02dfdaf2d
