@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10179
-- when: 2023-08-14T07:20:19Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 10180
+- when: 2023-08-14T07:26:43Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
 - kind: fix
-- message: fix: Fix CRM search pagination total count
-- checksum: e3c1e05d405f59f12e223869c73981d222ead61bf2ad76a568213d2539e93108
+- message: fix: Fix attendance timezone boundary
+- checksum: 636782bab57eed899d16a9b0bbf9d9a67fc6106ab859444dc02595b7a6cb01c4
