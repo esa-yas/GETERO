@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10222
-- when: 2023-08-15T07:48:55Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 10223
+- when: 2023-08-15T08:29:29Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: feat
-- message: Add assignment submission flow
-- checksum: b18113e8263e4f743b7dbc06684fd2793e47bf08a063383c214e261d83738822
+- kind: chore
+- message: chore: Refresh seed data for demo organization for multi-tenant path
+- checksum: 1fc316f887660ca75a40f2831ad0235867d1725727ef3f3261749332e4121725
