@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10231
-- when: 2023-08-15T14:29:22Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 10232
+- when: 2023-08-15T14:46:11Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: feat
-- message: Add employee goals and check-ins across packages
-- checksum: 88f974c8e5762db0cab84c67c2d9d3bc53266f4d6fb46968815be8f1d1caee09
+- kind: fix
+- message: Fix CRM search pagination total count
+- checksum: 90f546536c883bb71a6e92ba23dd20c7cf0eb1bb148c58cd346c5eb15de3a0a9
