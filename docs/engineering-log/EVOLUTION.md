@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10230 / 37897
+Progress: 10231 / 37897
 
-- `2023-08-14T11:56:51Z` — **Amira Hassan**: Expand roadmap for education module epics after incident review
 - `2023-08-14T11:59:15Z` — **Elena Rossi**: Add assignment submission flow
 - `2023-08-14T12:15:44Z` — **Riley Brooks**: Fix soft-deleted customers appearing in search across packages
 - `2023-08-14T13:19:26Z` — **Leo Petrov**: Normalize list DTO mappers across modules across packages
@@ -44,3 +43,4 @@ Progress: 10230 / 37897
 - `2023-08-15T13:48:58Z` — **Amira Hassan**: refactor: Split HR module into attendance and leave services
 - `2023-08-15T13:52:53Z` — **Noah Okonkwo**: Update React Query defaults for stale times
 - `2023-08-15T13:58:32Z` — **Noah Okonkwo**: feat: Add lead capture and qualification workflow
+- `2023-08-15T14:29:22Z` — **Sofia Park**: Add employee goals and check-ins across packages

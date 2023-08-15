@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10230
-- when: 2023-08-15T13:58:32Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 10231
+- when: 2023-08-15T14:29:22Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add lead capture and qualification workflow
-- checksum: e83d42fdd49ad4da65f98aaf7d76bbbedb5e5fb8008688fee4340dd00e3fe4ce
+- message: Add employee goals and check-ins across packages
+- checksum: 88f974c8e5762db0cab84c67c2d9d3bc53266f4d6fb46968815be8f1d1caee09
