@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10232
-- when: 2023-08-15T14:46:11Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 10233
+- when: 2023-08-15T17:38:48Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix CRM search pagination total count
-- checksum: 90f546536c883bb71a6e92ba23dd20c7cf0eb1bb148c58cd346c5eb15de3a0a9
+- kind: chore
+- message: Bump Fastify and security-related plugins
+- checksum: 1263a8c280ab364343f37937317d6c62a2bff5a47c2ea10aa09ad492100d10c2
