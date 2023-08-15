@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10226 / 37897
+Progress: 10227 / 37897
 
-- `2023-08-14T10:47:33Z` — **Elena Rossi**: fix: Fix exam attempt score rounding in API gateway
 - `2023-08-14T10:59:06Z` — **Marcus Webb**: fix: Fix sprint date validation when overlapping with better error codes
 - `2023-08-14T11:01:21Z` — **Ava Chen**: test: Add contract validation schema tests for multi-tenant path
 - `2023-08-14T11:32:58Z` — **Amira Hassan**: Document CRM pipeline stage contracts across packages
@@ -44,3 +43,4 @@ Progress: 10226 / 37897
 - `2023-08-15T09:02:47Z` — **Ava Chen**: fix: Fix CRM search pagination total count for multi-tenant path
 - `2023-08-15T10:59:50Z` — **Priya Nair**: security: Restrict role assignment to org admins in API gateway
 - `2023-08-15T11:27:18Z` — **Kai Nakamura**: Cache dashboard KPI partial aggregates behind feature flag
+- `2023-08-15T11:49:47Z` — **Diego Alvarez**: fix: Fix leave balance double-decrement

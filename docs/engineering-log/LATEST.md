@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10226
-- when: 2023-08-15T11:27:18Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 10227
+- when: 2023-08-15T11:49:47Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: perf
-- message: Cache dashboard KPI partial aggregates behind feature flag
-- checksum: 989d4e74f1d1f1b7ab195cb74d132be683a0afd86f7959ea7777b864634f9df0
+- kind: fix
+- message: fix: Fix leave balance double-decrement
+- checksum: 894d920f53a785cfe249718262fc0a84c7ad351af9f5001ff60c1884d684bd1e
