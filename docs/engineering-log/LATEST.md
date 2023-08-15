@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10246
-- when: 2023-08-15T20:40:51Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 10247
+- when: 2023-08-15T20:52:29Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add customer communication history notes behind feature flag
-- checksum: 9021b56804e812f9015e506c2d4783981c64335c8a031b9bd74974c265ca643d
+- kind: fix
+- message: fix: Fix race condition in notification queue
+- checksum: 149c84f2631ca32685731a050efdf664725884a48c4f78c072f8ed2afa7c6b63
