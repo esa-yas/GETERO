@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10218 / 37897
+Progress: 10219 / 37897
 
-- `2023-08-14T07:20:19Z` — **Jonah Blake**: fix: Fix CRM search pagination total count
 - `2023-08-14T07:26:43Z` — **Diego Alvarez**: fix: Fix attendance timezone boundary
 - `2023-08-14T08:32:48Z` — **Ava Chen**: Add webhook endpoint registration in API gateway
 - `2023-08-14T09:17:45Z` — **Theo Martin**: fix: Fix leave balance double-decrement after incident review
@@ -44,3 +43,4 @@ Progress: 10218 / 37897
 - `2023-08-14T20:45:55Z` — **Hannah Lind**: chore: Align ESLint rules across packages
 - `2023-08-14T23:34:08Z` — **Hannah Lind**: feat: Add project and task domain models with better error codes
 - `2023-08-15T00:43:12Z` — **Priya Nair**: Add exam and question bank models behind feature flag
+- `2023-08-15T03:51:25Z` — **Riley Brooks**: fix: Fix race condition in notification queue for multi-tenant path
