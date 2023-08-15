@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10240
-- when: 2023-08-15T19:27:17Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 10241
+- when: 2023-08-15T19:44:01Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix pipeline stage reorder off-by-one behind feature flag
-- checksum: cac0e30def0dc4b0593fd65eaea83a67e9c69d7d99d9673873952bfd9584e744
+- kind: docs
+- message: docs: Document LMS certificate generation rules for multi-tenant path
+- checksum: b69b42903d9dce441f66e000c7e8a976d61f72e495b844ed1a91b9045708f015
