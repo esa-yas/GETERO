@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10241 / 37897
+Progress: 10242 / 37897
 
-- `2023-08-14T15:43:22Z` — **Grace Osei**: Restrict role assignment to org admins behind feature flag
 - `2023-08-14T15:58:01Z` — **Ava Chen**: Update API docs for project time entries
 - `2023-08-14T16:05:02Z` — **Diego Alvarez**: Add project and task domain models (#2204)
 - `2023-08-14T16:21:07Z` — **Jonah Blake**: feat: Add skills taxonomy and employee skills (#2205)
@@ -44,3 +43,4 @@ Progress: 10241 / 37897
 - `2023-08-15T19:25:10Z` — **Marcus Webb**: perf: Add covering indexes for task board queries (#2239)
 - `2023-08-15T19:27:17Z` — **Marcus Webb**: Fix pipeline stage reorder off-by-one behind feature flag
 - `2023-08-15T19:44:01Z` — **Theo Martin**: docs: Document LMS certificate generation rules for multi-tenant path
+- `2023-08-15T19:44:46Z` — **Diego Alvarez**: Simplify LMS progress calculation pipeline

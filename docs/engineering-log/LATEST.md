@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10241
-- when: 2023-08-15T19:44:01Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 10242
+- when: 2023-08-15T19:44:46Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Document LMS certificate generation rules for multi-tenant path
-- checksum: b69b42903d9dce441f66e000c7e8a976d61f72e495b844ed1a91b9045708f015
+- kind: refactor
+- message: Simplify LMS progress calculation pipeline
+- checksum: 568c138aaaa6302c5a60a3ab05ffb26d00f546323411e62368355804b7f281af
