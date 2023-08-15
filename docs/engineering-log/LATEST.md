@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10249
-- when: 2023-08-15T21:46:20Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 10250
+- when: 2023-08-15T22:04:43Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix soft-deleted customers appearing in search with better error codes
-- checksum: 61ddcb6a346e191e64943b126b9b3fb87d55472b39e5bbd332ee31b705aa9e1c
+- kind: feat
+- message: feat: Add assignment submission flow
+- checksum: f568211ee9eb1b36a1252a1b084918a110dfe2bbf75ef66468b342f8b1bc8ca8
