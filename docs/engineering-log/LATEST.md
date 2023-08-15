@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10223
-- when: 2023-08-15T08:29:29Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 10224
+- when: 2023-08-15T09:02:47Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Refresh seed data for demo organization for multi-tenant path
-- checksum: 1fc316f887660ca75a40f2831ad0235867d1725727ef3f3261749332e4121725
+- kind: fix
+- message: fix: Fix CRM search pagination total count for multi-tenant path
+- checksum: 8ab02eb010ad7407998780ea4c6166085cdc435bb37cfe773b9bbe285758e101

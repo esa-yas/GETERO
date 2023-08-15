@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10223 / 37897
+Progress: 10224 / 37897
 
-- `2023-08-14T10:31:31Z` — **Hannah Lind**: Add sales pipeline and stage transitions for multi-tenant path
 - `2023-08-14T10:43:11Z` — **Grace Osei**: fix: Fix soft-deleted customers appearing in search with better error codes
 - `2023-08-14T10:45:28Z` — **Elena Rossi**: Add integration tests for lead conversion
 - `2023-08-14T10:47:33Z` — **Elena Rossi**: fix: Fix exam attempt score rounding in API gateway
@@ -44,3 +43,4 @@ Progress: 10223 / 37897
 - `2023-08-15T07:06:04Z` — **Diego Alvarez**: refactor: Simplify LMS progress calculation pipeline
 - `2023-08-15T07:48:55Z` — **Diego Alvarez**: Add assignment submission flow
 - `2023-08-15T08:29:29Z` — **Jonah Blake**: chore: Refresh seed data for demo organization for multi-tenant path
+- `2023-08-15T09:02:47Z` — **Ava Chen**: fix: Fix CRM search pagination total count for multi-tenant path
