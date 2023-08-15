@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10225
-- when: 2023-08-15T10:59:50Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 10226
+- when: 2023-08-15T11:27:18Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: security
-- message: security: Restrict role assignment to org admins in API gateway
-- checksum: a1514c20c5e2970159c96513209c1450e8f3225afcc7a548fa5ea19568070ed8
+- kind: perf
+- message: Cache dashboard KPI partial aggregates behind feature flag
+- checksum: 989d4e74f1d1f1b7ab195cb74d132be683a0afd86f7959ea7777b864634f9df0
