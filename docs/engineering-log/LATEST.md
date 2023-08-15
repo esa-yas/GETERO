@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10235
-- when: 2023-08-15T18:32:07Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 10236
+- when: 2023-08-15T18:55:09Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
 - kind: security
-- message: security: Add signed URL pattern for file downloads
-- checksum: cb50f50c627ce4df64bb92f50c4339821ea63b0ec807c5a3752a15101d6d6835
+- message: security: Audit log permission grant/revoke events
+- checksum: eaf1b7407177c90a36506750a80aebb4e386bb058dc59b8c4aaf935dfdb002b0
