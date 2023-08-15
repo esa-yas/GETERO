@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10234
-- when: 2023-08-15T18:04:51Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 10235
+- when: 2023-08-15T18:32:07Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Document LMS certificate generation rules for multi-tenant path
-- checksum: df2e97a20d24d7f054644299d2161cabb97900fc3300a627eded4eab1b7acc87
+- kind: security
+- message: security: Add signed URL pattern for file downloads
+- checksum: cb50f50c627ce4df64bb92f50c4339821ea63b0ec807c5a3752a15101d6d6835
