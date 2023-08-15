@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10247
-- when: 2023-08-15T20:52:29Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 10248
+- when: 2023-08-15T21:04:10Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix race condition in notification queue
-- checksum: 149c84f2631ca32685731a050efdf664725884a48c4f78c072f8ed2afa7c6b63
+- kind: security
+- message: security: Add signed URL pattern for file downloads
+- checksum: a292f99bab6b12fa504a02c0af3909090981f2b0f850ed002948c8625911602c
