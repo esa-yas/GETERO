@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10217
-- when: 2023-08-14T23:34:08Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 10218
+- when: 2023-08-15T00:43:12Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add project and task domain models with better error codes
-- checksum: b2d9feef41ec0bdc9bf7884f8b881f55345ceafdc1cb6d3f8014cb8c71f5d815
+- message: Add exam and question bank models behind feature flag
+- checksum: 63ac843ed9134437e5e57744b7f0e0f056b6ccfbb0558a246efb2cb284a8ed5d
