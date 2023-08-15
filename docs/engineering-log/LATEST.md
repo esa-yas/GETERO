@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10228
-- when: 2023-08-15T13:48:58Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 10229
+- when: 2023-08-15T13:52:53Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Split HR module into attendance and leave services
-- checksum: 980e73ca081ef292a54bcc16a48ceaa1d51efd06ec763ff2ce012a1fac14f5c7
+- kind: chore
+- message: Update React Query defaults for stale times
+- checksum: bd0494fabad84adfbb7a8d99f43e44a32ab7cb09cf57ec683ef4c421b7363c72
