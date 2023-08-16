@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10257 / 37897
+Progress: 10258 / 37897
 
-- `2023-08-15T00:43:12Z` — **Priya Nair**: Add exam and question bank models behind feature flag
 - `2023-08-15T03:51:25Z` — **Riley Brooks**: fix: Fix race condition in notification queue for multi-tenant path
 - `2023-08-15T04:30:21Z` — **Elena Rossi**: Reorganize Fastify plugin registration order
 - `2023-08-15T07:06:04Z` — **Diego Alvarez**: refactor: Simplify LMS progress calculation pipeline
@@ -44,3 +43,4 @@ Progress: 10257 / 37897
 - `2023-08-16T11:40:12Z` — **Kai Nakamura**: Add sprint planning entities
 - `2023-08-16T12:16:07Z` — **Riley Brooks**: feat: Add Kanban column configuration per project after incident review
 - `2023-08-16T12:19:38Z` — **Riley Brooks**: Fix leave balance double-decrement
+- `2023-08-16T12:56:00Z` — **Kai Nakamura**: fix: Fix exam attempt score rounding in API gateway
