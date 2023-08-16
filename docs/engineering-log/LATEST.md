@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10269
-- when: 2023-08-16T17:40:47Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 10270
+- when: 2023-08-16T18:01:30Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
 - kind: test
-- message: test: Add integration tests for lead conversion in API gateway
-- checksum: 3065ed937efd642ecccbfc994117ebe0222dfee3480a6214d59533ca56236b60
+- message: Add leave approval workflow tests across packages
+- checksum: e08ded7cf1484f0fb97907178f63a8f2bfa0871ec2442d5569507c7e568c7ead
