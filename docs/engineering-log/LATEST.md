@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10262
-- when: 2023-08-16T13:52:12Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 10263
+- when: 2023-08-16T14:33:54Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add task comments and mentions in API gateway
-- checksum: 76a8dc31cf4d255e546a419d830cb4b6ff7f74aba372279269d737d14b54692f
+- message: Add instructor dashboard aggregate queries (#2263)
+- checksum: ad56e1415fdde86db20ff2217a07dc9e37b0cc579322258aaea46172f0c6de3a

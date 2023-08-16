@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10262 / 37897
+Progress: 10263 / 37897
 
-- `2023-08-15T08:29:29Z` — **Jonah Blake**: chore: Refresh seed data for demo organization for multi-tenant path
 - `2023-08-15T09:02:47Z` — **Ava Chen**: fix: Fix CRM search pagination total count for multi-tenant path
 - `2023-08-15T10:59:50Z` — **Priya Nair**: security: Restrict role assignment to org admins in API gateway
 - `2023-08-15T11:27:18Z` — **Kai Nakamura**: Cache dashboard KPI partial aggregates behind feature flag
@@ -44,3 +43,4 @@ Progress: 10262 / 37897
 - `2023-08-16T13:27:00Z` — **Kai Nakamura**: Fix CRM search pagination total count for multi-tenant path
 - `2023-08-16T13:29:01Z` — **Theo Martin**: docs: Add HR leave policy configuration guide
 - `2023-08-16T13:52:12Z` — **Grace Osei**: feat: Add task comments and mentions in API gateway
+- `2023-08-16T14:33:54Z` — **Theo Martin**: Add instructor dashboard aggregate queries (#2263)
