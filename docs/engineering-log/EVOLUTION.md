@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10270 / 37897
+Progress: 10271 / 37897
 
-- `2023-08-15T14:29:22Z` — **Sofia Park**: Add employee goals and check-ins across packages
 - `2023-08-15T14:46:11Z` — **Priya Nair**: Fix CRM search pagination total count
 - `2023-08-15T17:38:48Z` — **Leo Petrov**: Bump Fastify and security-related plugins
 - `2023-08-15T18:04:51Z` — **Diego Alvarez**: docs: Document LMS certificate generation rules for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 10270 / 37897
 - `2023-08-16T17:22:28Z` — **Jonah Blake**: Add employee goals and check-ins with better error codes
 - `2023-08-16T17:40:47Z` — **Jonah Blake**: test: Add integration tests for lead conversion in API gateway
 - `2023-08-16T18:01:30Z` — **Priya Nair**: Add leave approval workflow tests across packages
+- `2023-08-16T18:07:27Z` — **Priya Nair**: Add leave request approval workflow
