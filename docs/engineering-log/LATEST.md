@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10266
-- when: 2023-08-16T16:26:07Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 10267
+- when: 2023-08-16T17:14:36Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Normalize list DTO mappers across modules for multi-tenant path
-- checksum: febe70a80bd6cf8aba9b389ca0e25dc86917acc552008985e045717ed44f2356
+- kind: feat
+- message: Add CRM customer profile model in API gateway
+- checksum: afb268db1d2469805bcc49075745a1d78d4209018a5ea6b98aa2c6e6eb1cacef
