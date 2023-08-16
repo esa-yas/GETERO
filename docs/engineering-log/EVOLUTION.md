@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10268 / 37897
+Progress: 10269 / 37897
 
-- `2023-08-15T13:52:53Z` — **Noah Okonkwo**: Update React Query defaults for stale times
 - `2023-08-15T13:58:32Z` — **Noah Okonkwo**: feat: Add lead capture and qualification workflow
 - `2023-08-15T14:29:22Z` — **Sofia Park**: Add employee goals and check-ins across packages
 - `2023-08-15T14:46:11Z` — **Priya Nair**: Fix CRM search pagination total count
@@ -44,3 +43,4 @@ Progress: 10268 / 37897
 - `2023-08-16T16:26:07Z` — **Theo Martin**: refactor: Normalize list DTO mappers across modules for multi-tenant path
 - `2023-08-16T17:14:36Z` — **Priya Nair**: Add CRM customer profile model in API gateway
 - `2023-08-16T17:22:28Z` — **Jonah Blake**: Add employee goals and check-ins with better error codes
+- `2023-08-16T17:40:47Z` — **Jonah Blake**: test: Add integration tests for lead conversion in API gateway
