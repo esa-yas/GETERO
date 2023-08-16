@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10251
-- when: 2023-08-16T02:32:20Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 10252
+- when: 2023-08-16T05:20:57Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add employment contract storage model for multi-tenant path
-- checksum: 2ae1adc69a2f9a25dd38911e1edd6893dc8a1a816da7a02354333dfbfb10de28
+- kind: perf
+- message: Improve database indexing strategy for CRM in API gateway
+- checksum: f2778ffd38b01ac6a72f6fc558b1c76f8da7b9c36b5b6046fbcfc4b27ba70e06
