@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10253 / 37897
+Progress: 10254 / 37897
 
-- `2023-08-14T19:49:56Z` — **Riley Brooks**: docs: Update API docs for project time entries across packages
 - `2023-08-14T20:30:37Z` — **Leo Petrov**: Add opportunity amount forecasting fields across packages
 - `2023-08-14T20:45:55Z` — **Hannah Lind**: chore: Align ESLint rules across packages
 - `2023-08-14T23:34:08Z` — **Hannah Lind**: feat: Add project and task domain models with better error codes
@@ -44,3 +43,4 @@ Progress: 10253 / 37897
 - `2023-08-16T02:32:20Z` — **Priya Nair**: feat: Add employment contract storage model for multi-tenant path
 - `2023-08-16T05:20:57Z` — **Diego Alvarez**: Improve database indexing strategy for CRM in API gateway
 - `2023-08-16T07:48:51Z` — **Leo Petrov**: test: Add leave approval workflow tests for multi-tenant path
+- `2023-08-16T10:15:09Z` — **Priya Nair**: Restrict role assignment to org admins for multi-tenant path
