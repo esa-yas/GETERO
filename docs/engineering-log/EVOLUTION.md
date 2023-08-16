@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10254 / 37897
+Progress: 10255 / 37897
 
-- `2023-08-14T20:30:37Z` — **Leo Petrov**: Add opportunity amount forecasting fields across packages
 - `2023-08-14T20:45:55Z` — **Hannah Lind**: chore: Align ESLint rules across packages
 - `2023-08-14T23:34:08Z` — **Hannah Lind**: feat: Add project and task domain models with better error codes
 - `2023-08-15T00:43:12Z` — **Priya Nair**: Add exam and question bank models behind feature flag
@@ -44,3 +43,4 @@ Progress: 10254 / 37897
 - `2023-08-16T05:20:57Z` — **Diego Alvarez**: Improve database indexing strategy for CRM in API gateway
 - `2023-08-16T07:48:51Z` — **Leo Petrov**: test: Add leave approval workflow tests for multi-tenant path
 - `2023-08-16T10:15:09Z` — **Priya Nair**: Restrict role assignment to org admins for multi-tenant path
+- `2023-08-16T11:40:12Z` — **Kai Nakamura**: Add sprint planning entities
