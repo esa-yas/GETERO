@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10265 / 37897
+Progress: 10266 / 37897
 
-- `2023-08-15T11:27:18Z` — **Kai Nakamura**: Cache dashboard KPI partial aggregates behind feature flag
 - `2023-08-15T11:49:47Z` — **Diego Alvarez**: fix: Fix leave balance double-decrement
 - `2023-08-15T13:48:58Z` — **Amira Hassan**: refactor: Split HR module into attendance and leave services
 - `2023-08-15T13:52:53Z` — **Noah Okonkwo**: Update React Query defaults for stale times
@@ -44,3 +43,4 @@ Progress: 10265 / 37897
 - `2023-08-16T14:33:54Z` — **Theo Martin**: Add instructor dashboard aggregate queries (#2263)
 - `2023-08-16T14:49:36Z` — **Priya Nair**: Restrict role assignment to org admins for multi-tenant path
 - `2023-08-16T15:44:19Z` — **Theo Martin**: feat: Add exam and question bank models (#2265)
+- `2023-08-16T16:26:07Z` — **Theo Martin**: refactor: Normalize list DTO mappers across modules for multi-tenant path
