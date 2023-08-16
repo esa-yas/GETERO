@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10259
-- when: 2023-08-16T13:18:55Z
+- commit_index: 10260
+- when: 2023-08-16T13:27:00Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add performance review cycle entities (#2259)
-- checksum: ae6c54a61358fa16fca1840f372bdc4e017889e4615457c121120a202a88e400
+- kind: fix
+- message: Fix CRM search pagination total count for multi-tenant path
+- checksum: d16bc37e2e14ec11cf27ea61e8e532478ff89e74ceecddb6e70ee70a5c64c80b
