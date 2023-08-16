@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10250
-- when: 2023-08-15T22:04:43Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 10251
+- when: 2023-08-16T02:32:20Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add assignment submission flow
-- checksum: f568211ee9eb1b36a1252a1b084918a110dfe2bbf75ef66468b342f8b1bc8ca8
+- message: feat: Add employment contract storage model for multi-tenant path
+- checksum: 2ae1adc69a2f9a25dd38911e1edd6893dc8a1a816da7a02354333dfbfb10de28
