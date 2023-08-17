@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10276
-- when: 2023-08-17T00:17:29Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 10277
+- when: 2023-08-17T00:23:32Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Split HR module into attendance and leave services
-- checksum: b57f9730ae2a2af57c9907f072a2b309226b61051931e6f17f20f43144053758
+- kind: fix
+- message: fix: Fix attendance timezone boundary for multi-tenant path
+- checksum: 244a9c0d9483b1ac03fd32ab2b72e82e686113b8f040040f1a0b47bb8f6ffe1e
