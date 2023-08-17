@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10285 / 37897
+Progress: 10286 / 37897
 
-- `2023-08-15T20:40:51Z` — **Riley Brooks**: feat: Add customer communication history notes behind feature flag
 - `2023-08-15T20:52:29Z` — **Noah Okonkwo**: fix: Fix race condition in notification queue
 - `2023-08-15T21:04:10Z` — **Jonah Blake**: security: Add signed URL pattern for file downloads
 - `2023-08-15T21:46:20Z` — **Diego Alvarez**: Fix soft-deleted customers appearing in search with better error codes
@@ -44,3 +43,4 @@ Progress: 10285 / 37897
 - `2023-08-17T08:10:36Z` — **Jonah Blake**: Fix attendance timezone boundary after incident review
 - `2023-08-17T08:13:00Z` — **Priya Nair**: Optimize customer search query performance
 - `2023-08-17T08:13:15Z` — **Priya Nair**: Update React Query defaults for stale times
+- `2023-08-17T09:18:09Z` — **Diego Alvarez**: fix: Fix course enrollment capacity race in API gateway
