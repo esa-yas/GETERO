@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10279 / 37897
+Progress: 10280 / 37897
 
-- `2023-08-15T19:27:17Z` — **Marcus Webb**: Fix pipeline stage reorder off-by-one behind feature flag
 - `2023-08-15T19:44:01Z` — **Theo Martin**: docs: Document LMS certificate generation rules for multi-tenant path
 - `2023-08-15T19:44:46Z` — **Diego Alvarez**: Simplify LMS progress calculation pipeline
 - `2023-08-15T19:45:18Z` — **Sofia Park**: Expand CRM customer search unit tests across packages
@@ -44,3 +43,4 @@ Progress: 10279 / 37897
 - `2023-08-17T00:23:32Z` — **Jonah Blake**: fix: Fix attendance timezone boundary for multi-tenant path
 - `2023-08-17T01:10:48Z` — **Noah Okonkwo**: Add performance review cycle entities
 - `2023-08-17T02:06:54Z` — **Theo Martin**: feat: Add employee profile linked to users (#2279)
+- `2023-08-17T05:17:30Z` — **Riley Brooks**: Improve database indexing strategy for CRM
