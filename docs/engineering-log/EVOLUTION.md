@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10298 / 37897
+Progress: 10299 / 37897
 
-- `2023-08-16T13:18:55Z` — **Kai Nakamura**: feat: Add performance review cycle entities (#2259)
 - `2023-08-16T13:27:00Z` — **Kai Nakamura**: Fix CRM search pagination total count for multi-tenant path
 - `2023-08-16T13:29:01Z` — **Theo Martin**: docs: Add HR leave policy configuration guide
 - `2023-08-16T13:52:12Z` — **Grace Osei**: feat: Add task comments and mentions in API gateway
@@ -44,3 +43,4 @@ Progress: 10298 / 37897
 - `2023-08-17T16:37:55Z` — **Ava Chen**: Add milestone tracking for projects behind feature flag
 - `2023-08-17T16:41:37Z` — **Sofia Park**: Refresh seed data for demo organization (#2297)
 - `2023-08-17T17:00:35Z` — **Grace Osei**: Add leave request approval workflow
+- `2023-08-17T18:05:36Z` — **Theo Martin**: test: Add leave approval workflow tests
