@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10290
-- when: 2023-08-17T13:52:51Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 10291
+- when: 2023-08-17T14:34:20Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: chore
-- message: Align ESLint rules across packages for multi-tenant path
-- checksum: 7b0443afda5ca3091a59fa99a7986b8957f84b7b781328b4c1efa25e5d759068
+- kind: docs
+- message: Update API docs for project time entries for multi-tenant path
+- checksum: f0c61b8062ce6a2fc448a6bd814e1af91614af0cfc7f4332cf60481f5a521f0a
