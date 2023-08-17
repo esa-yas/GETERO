@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10278 / 37897
+Progress: 10279 / 37897
 
-- `2023-08-15T19:25:10Z` — **Marcus Webb**: perf: Add covering indexes for task board queries (#2239)
 - `2023-08-15T19:27:17Z` — **Marcus Webb**: Fix pipeline stage reorder off-by-one behind feature flag
 - `2023-08-15T19:44:01Z` — **Theo Martin**: docs: Document LMS certificate generation rules for multi-tenant path
 - `2023-08-15T19:44:46Z` — **Diego Alvarez**: Simplify LMS progress calculation pipeline
@@ -44,3 +43,4 @@ Progress: 10278 / 37897
 - `2023-08-17T00:17:29Z` — **Sofia Park**: refactor: Split HR module into attendance and leave services
 - `2023-08-17T00:23:32Z` — **Jonah Blake**: fix: Fix attendance timezone boundary for multi-tenant path
 - `2023-08-17T01:10:48Z` — **Noah Okonkwo**: Add performance review cycle entities
+- `2023-08-17T02:06:54Z` — **Theo Martin**: feat: Add employee profile linked to users (#2279)
