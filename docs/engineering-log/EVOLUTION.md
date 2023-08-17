@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10287 / 37897
+Progress: 10288 / 37897
 
-- `2023-08-15T21:04:10Z` — **Jonah Blake**: security: Add signed URL pattern for file downloads
 - `2023-08-15T21:46:20Z` — **Diego Alvarez**: Fix soft-deleted customers appearing in search with better error codes
 - `2023-08-15T22:04:43Z` — **Grace Osei**: feat: Add assignment submission flow
 - `2023-08-16T02:32:20Z` — **Priya Nair**: feat: Add employment contract storage model for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 10287 / 37897
 - `2023-08-17T08:13:15Z` — **Priya Nair**: Update React Query defaults for stale times
 - `2023-08-17T09:18:09Z` — **Diego Alvarez**: fix: Fix course enrollment capacity race in API gateway
 - `2023-08-17T11:47:34Z` — **Kai Nakamura**: fix: Fix task assignee unique constraint clash for multi-tenant path
+- `2023-08-17T13:30:58Z` — **Kai Nakamura**: Fix sprint date validation when overlapping
