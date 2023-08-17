@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10295 / 37897
+Progress: 10296 / 37897
 
-- `2023-08-16T12:16:07Z` — **Riley Brooks**: feat: Add Kanban column configuration per project after incident review
 - `2023-08-16T12:19:38Z` — **Riley Brooks**: Fix leave balance double-decrement
 - `2023-08-16T12:56:00Z` — **Kai Nakamura**: fix: Fix exam attempt score rounding in API gateway
 - `2023-08-16T13:18:55Z` — **Kai Nakamura**: feat: Add performance review cycle entities (#2259)
@@ -44,3 +43,4 @@ Progress: 10295 / 37897
 - `2023-08-17T15:23:09Z` — **Leo Petrov**: Split HR module into attendance and leave services
 - `2023-08-17T16:00:06Z` — **Noah Okonkwo**: Extract project permission checks shared helper with better error codes
 - `2023-08-17T16:24:07Z` — **Ava Chen**: chore: Bump Fastify and security-related plugins behind feature flag
+- `2023-08-17T16:37:55Z` — **Ava Chen**: Add milestone tracking for projects behind feature flag
