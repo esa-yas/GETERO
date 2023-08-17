@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10296 / 37897
+Progress: 10297 / 37897
 
-- `2023-08-16T12:19:38Z` — **Riley Brooks**: Fix leave balance double-decrement
 - `2023-08-16T12:56:00Z` — **Kai Nakamura**: fix: Fix exam attempt score rounding in API gateway
 - `2023-08-16T13:18:55Z` — **Kai Nakamura**: feat: Add performance review cycle entities (#2259)
 - `2023-08-16T13:27:00Z` — **Kai Nakamura**: Fix CRM search pagination total count for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 10296 / 37897
 - `2023-08-17T16:00:06Z` — **Noah Okonkwo**: Extract project permission checks shared helper with better error codes
 - `2023-08-17T16:24:07Z` — **Ava Chen**: chore: Bump Fastify and security-related plugins behind feature flag
 - `2023-08-17T16:37:55Z` — **Ava Chen**: Add milestone tracking for projects behind feature flag
+- `2023-08-17T16:41:37Z` — **Sofia Park**: Refresh seed data for demo organization (#2297)
