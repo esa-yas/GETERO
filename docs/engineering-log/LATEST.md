@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10284
-- when: 2023-08-17T08:13:00Z
+- commit_index: 10285
+- when: 2023-08-17T08:13:15Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: perf
-- message: Optimize customer search query performance
-- checksum: b4151865c885ebbdf9493b7294f461c5464c9bce81fbe117452ec68b66a4063f
+- kind: chore
+- message: Update React Query defaults for stale times
+- checksum: f43efc06866bc88c7b244c0deab9ba4a440761d3548c75d0cef754773b37754f
