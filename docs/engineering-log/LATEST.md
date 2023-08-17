@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10275
-- when: 2023-08-16T23:32:45Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 10276
+- when: 2023-08-17T00:17:29Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: perf
-- message: Cache dashboard KPI partial aggregates
-- checksum: c98697377c9edbe86145240c69be8e8cdd7ddfc67076dd3068e936a545ffd2be
+- kind: refactor
+- message: refactor: Split HR module into attendance and leave services
+- checksum: b57f9730ae2a2af57c9907f072a2b309226b61051931e6f17f20f43144053758

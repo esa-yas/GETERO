@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10275 / 37897
+Progress: 10276 / 37897
 
-- `2023-08-15T18:55:09Z` — **Hannah Lind**: security: Audit log permission grant/revoke events
 - `2023-08-15T19:09:33Z` — **Hannah Lind**: Update API docs for project time entries with better error codes
 - `2023-08-15T19:18:37Z` — **Sofia Park**: docs: Document CRM pipeline stage contracts
 - `2023-08-15T19:25:10Z` — **Marcus Webb**: perf: Add covering indexes for task board queries (#2239)
@@ -44,3 +43,4 @@ Progress: 10275 / 37897
 - `2023-08-16T22:49:39Z` — **Theo Martin**: refactor: Reorganize Fastify plugin registration order
 - `2023-08-16T23:30:32Z` — **Sofia Park**: chore: Upgrade Prisma and regenerate client with better error codes
 - `2023-08-16T23:32:45Z` — **Amira Hassan**: Cache dashboard KPI partial aggregates
+- `2023-08-17T00:17:29Z` — **Sofia Park**: refactor: Split HR module into attendance and leave services
