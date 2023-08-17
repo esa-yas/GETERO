@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10302
-- when: 2023-08-17T19:17:52Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 10303
+- when: 2023-08-17T20:10:56Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: refactor
-- message: Simplify LMS progress calculation pipeline
-- checksum: c3e6a2f0e91111ee4d7b502814b9f2fab161ea56c3a7f926ae48279fabac3d42
+- kind: docs
+- message: docs: Expand roadmap for education module epics (#2303)
+- checksum: 2be5f464511b86409c3fd7e36d1476295cb8c6fb424c87acb53f2e4dde1e3f7c
