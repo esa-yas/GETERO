@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10294
-- when: 2023-08-17T16:00:06Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 10295
+- when: 2023-08-17T16:24:07Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: refactor
-- message: Extract project permission checks shared helper with better error codes
-- checksum: 6a5481fa5738bbac9104dfc0218b3307b7c0ca5127a1e79f34ba0eae07064535
+- kind: chore
+- message: chore: Bump Fastify and security-related plugins behind feature flag
+- checksum: b2bf0ac1b9c6f15e3d409d198996669f4dea2505f5bd1bef10bd47727db6607a
