@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10301 / 37897
+Progress: 10302 / 37897
 
-- `2023-08-16T13:52:12Z` — **Grace Osei**: feat: Add task comments and mentions in API gateway
 - `2023-08-16T14:33:54Z` — **Theo Martin**: Add instructor dashboard aggregate queries (#2263)
 - `2023-08-16T14:49:36Z` — **Priya Nair**: Restrict role assignment to org admins for multi-tenant path
 - `2023-08-16T15:44:19Z` — **Theo Martin**: feat: Add exam and question bank models (#2265)
@@ -44,3 +43,4 @@ Progress: 10301 / 37897
 - `2023-08-17T18:05:36Z` — **Theo Martin**: test: Add leave approval workflow tests
 - `2023-08-17T18:40:30Z` — **Sofia Park**: fix: Fix sprint date validation when overlapping with better error codes
 - `2023-08-17T18:53:07Z` — **Sofia Park**: Add Kanban column configuration per project with better error codes
+- `2023-08-17T19:17:52Z` — **Noah Okonkwo**: Simplify LMS progress calculation pipeline
