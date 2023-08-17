@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10293 / 37897
+Progress: 10294 / 37897
 
-- `2023-08-16T10:15:09Z` — **Priya Nair**: Restrict role assignment to org admins for multi-tenant path
 - `2023-08-16T11:40:12Z` — **Kai Nakamura**: Add sprint planning entities
 - `2023-08-16T12:16:07Z` — **Riley Brooks**: feat: Add Kanban column configuration per project after incident review
 - `2023-08-16T12:19:38Z` — **Riley Brooks**: Fix leave balance double-decrement
@@ -44,3 +43,4 @@ Progress: 10293 / 37897
 - `2023-08-17T14:34:20Z` — **Amira Hassan**: Update API docs for project time entries for multi-tenant path
 - `2023-08-17T15:00:18Z` — **Leo Petrov**: feat: Add sprint planning entities (#2292)
 - `2023-08-17T15:23:09Z` — **Leo Petrov**: Split HR module into attendance and leave services
+- `2023-08-17T16:00:06Z` — **Noah Okonkwo**: Extract project permission checks shared helper with better error codes
