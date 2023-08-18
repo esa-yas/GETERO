@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10334
-- when: 2023-08-18T19:54:24Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 10335
+- when: 2023-08-18T21:29:40Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add Kanban column configuration per project
-- checksum: d70861e852974bf2349bbc0961f61c2e218cd84aa98c13b22ec7dd9de7bed9f5
+- kind: docs
+- message: Document LMS certificate generation rules
+- checksum: 6bc35f36abbe3dd16872db0f369b67821d42b999cfa9e03a4d0c6a8636eae6b3

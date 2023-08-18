@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10334 / 37897
+Progress: 10335 / 37897
 
-- `2023-08-17T16:24:07Z` — **Ava Chen**: chore: Bump Fastify and security-related plugins behind feature flag
 - `2023-08-17T16:37:55Z` — **Ava Chen**: Add milestone tracking for projects behind feature flag
 - `2023-08-17T16:41:37Z` — **Sofia Park**: Refresh seed data for demo organization (#2297)
 - `2023-08-17T17:00:35Z` — **Grace Osei**: Add leave request approval workflow
@@ -44,3 +43,4 @@ Progress: 10334 / 37897
 - `2023-08-18T18:24:48Z` — **Diego Alvarez**: security: Audit log permission grant/revoke events with better error codes
 - `2023-08-18T19:42:25Z` — **Noah Okonkwo**: Add CRM customer profile model for multi-tenant path
 - `2023-08-18T19:54:24Z` — **Noah Okonkwo**: feat: Add Kanban column configuration per project
+- `2023-08-18T21:29:40Z` — **Theo Martin**: Document LMS certificate generation rules
