@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10303
-- when: 2023-08-17T20:10:56Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 10304
+- when: 2023-08-18T00:22:45Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Expand roadmap for education module epics (#2303)
-- checksum: 2be5f464511b86409c3fd7e36d1476295cb8c6fb424c87acb53f2e4dde1e3f7c
+- kind: chore
+- message: chore: Bump Fastify and security-related plugins (#2304)
+- checksum: 3c29bc95c6cf92b8b3fd6d9961c2941a0ba6e1d5dc538eb4f99cd8a3b04ba17f

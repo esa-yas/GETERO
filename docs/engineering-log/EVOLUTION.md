@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10303 / 37897
+Progress: 10304 / 37897
 
-- `2023-08-16T14:49:36Z` — **Priya Nair**: Restrict role assignment to org admins for multi-tenant path
 - `2023-08-16T15:44:19Z` — **Theo Martin**: feat: Add exam and question bank models (#2265)
 - `2023-08-16T16:26:07Z` — **Theo Martin**: refactor: Normalize list DTO mappers across modules for multi-tenant path
 - `2023-08-16T17:14:36Z` — **Priya Nair**: Add CRM customer profile model in API gateway
@@ -44,3 +43,4 @@ Progress: 10303 / 37897
 - `2023-08-17T18:53:07Z` — **Sofia Park**: Add Kanban column configuration per project with better error codes
 - `2023-08-17T19:17:52Z` — **Noah Okonkwo**: Simplify LMS progress calculation pipeline
 - `2023-08-17T20:10:56Z` — **Kai Nakamura**: docs: Expand roadmap for education module epics (#2303)
+- `2023-08-18T00:22:45Z` — **Theo Martin**: chore: Bump Fastify and security-related plugins (#2304)
