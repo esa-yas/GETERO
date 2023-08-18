@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10312
-- when: 2023-08-18T08:55:59Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 10313
+- when: 2023-08-18T09:06:54Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: refactor
-- message: Refactor CRM repositories for tenant scoping after incident review
-- checksum: 1f22592050ae0be2236d4941de2313728a568a4864237a7cf7f3aae3a7c1de6d
+- kind: fix
+- message: Fix course enrollment capacity race
+- checksum: 323c40df015f3c47f4cd3aa344a296c245c00699aa6f9c9842bc76def5b7fd2f
