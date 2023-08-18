@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10330
-- when: 2023-08-18T17:10:32Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 10331
+- when: 2023-08-18T18:16:25Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: test
-- message: Add leave approval workflow tests (#2330)
-- checksum: c5745552aad610638e497d885e36426ddb636d87b992358525e593723f17eaa8
+- kind: perf
+- message: perf: Improve database indexing strategy for CRM
+- checksum: 057242104912340aa97e6e4689f0c68d1de28719aef36bebbab61e168f728c81
