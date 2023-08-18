@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10304
-- when: 2023-08-18T00:22:45Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 10305
+- when: 2023-08-18T00:52:27Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Bump Fastify and security-related plugins (#2304)
-- checksum: 3c29bc95c6cf92b8b3fd6d9961c2941a0ba6e1d5dc538eb4f99cd8a3b04ba17f
+- kind: test
+- message: Add integration tests for lead conversion across packages
+- checksum: 5a007d7476c63e30f8e7dac7028d0bb70393a69c29234ac979859ea197e6c5fc
