@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10331
-- when: 2023-08-18T18:16:25Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 10332
+- when: 2023-08-18T18:24:48Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Improve database indexing strategy for CRM
-- checksum: 057242104912340aa97e6e4689f0c68d1de28719aef36bebbab61e168f728c81
+- kind: security
+- message: security: Audit log permission grant/revoke events with better error codes
+- checksum: 0252e7b2870b79cc807e11ddcd2753fb03b63b64e3390a039b609ee6301988e0
