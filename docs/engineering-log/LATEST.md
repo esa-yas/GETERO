@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10328
-- when: 2023-08-18T15:15:59Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 10329
+- when: 2023-08-18T16:27:58Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix leave balance double-decrement after incident review
-- checksum: c1a8510eaa5ea3d47728491999922119a867153982fff748bf3f85621d298c8c
+- kind: refactor
+- message: refactor: Normalize list DTO mappers across modules behind feature flag
+- checksum: 9e8e230d64e2f56872ba6a86eb264cdf1dbe3a9c344dbac49b316f31f013dd53

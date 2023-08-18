@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10328 / 37897
+Progress: 10329 / 37897
 
-- `2023-08-17T13:45:57Z` — **Jonah Blake**: feat: Add skills taxonomy and employee skills for multi-tenant path
 - `2023-08-17T13:52:51Z` — **Leo Petrov**: Align ESLint rules across packages for multi-tenant path
 - `2023-08-17T14:34:20Z` — **Amira Hassan**: Update API docs for project time entries for multi-tenant path
 - `2023-08-17T15:00:18Z` — **Leo Petrov**: feat: Add sprint planning entities (#2292)
@@ -44,3 +43,4 @@ Progress: 10328 / 37897
 - `2023-08-18T15:04:25Z` — **Leo Petrov**: Add project kanban move regression tests
 - `2023-08-18T15:07:40Z` — **Elena Rossi**: Add deal tracking activity timeline across packages
 - `2023-08-18T15:15:59Z` — **Priya Nair**: fix: Fix leave balance double-decrement after incident review
+- `2023-08-18T16:27:58Z` — **Elena Rossi**: refactor: Normalize list DTO mappers across modules behind feature flag
