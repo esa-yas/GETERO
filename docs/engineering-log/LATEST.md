@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10311
-- when: 2023-08-18T08:35:17Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 10312
+- when: 2023-08-18T08:55:59Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: test
-- message: Add project kanban move regression tests
-- checksum: 82215930101bf116bf1bf6c0014c280b55d73c3da7c7c6a54c402f6645b81762
+- kind: refactor
+- message: Refactor CRM repositories for tenant scoping after incident review
+- checksum: 1f22592050ae0be2236d4941de2313728a568a4864237a7cf7f3aae3a7c1de6d
