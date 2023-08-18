@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10325 / 37897
+Progress: 10326 / 37897
 
-- `2023-08-17T09:18:09Z` — **Diego Alvarez**: fix: Fix course enrollment capacity race in API gateway
 - `2023-08-17T11:47:34Z` — **Kai Nakamura**: fix: Fix task assignee unique constraint clash for multi-tenant path
 - `2023-08-17T13:30:58Z` — **Kai Nakamura**: Fix sprint date validation when overlapping
 - `2023-08-17T13:45:57Z` — **Jonah Blake**: feat: Add skills taxonomy and employee skills for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 10325 / 37897
 - `2023-08-18T13:43:28Z` — **Sofia Park**: perf: Optimize customer search query performance
 - `2023-08-18T13:47:15Z` — **Amira Hassan**: test: Add project kanban move regression tests
 - `2023-08-18T14:55:40Z` — **Diego Alvarez**: fix: Fix CRM search pagination total count across packages
+- `2023-08-18T15:04:25Z` — **Leo Petrov**: Add project kanban move regression tests
