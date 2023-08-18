@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10313
-- when: 2023-08-18T09:06:54Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 10314
+- when: 2023-08-18T09:08:00Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix course enrollment capacity race
-- checksum: 323c40df015f3c47f4cd3aa344a296c245c00699aa6f9c9842bc76def5b7fd2f
+- kind: refactor
+- message: Normalize list DTO mappers across modules across packages
+- checksum: 1e21bb8d7828845c33bc95f315e34013a6f8c910b8d08a71a22580ce3aa6a182

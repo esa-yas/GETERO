@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10313 / 37897
+Progress: 10314 / 37897
 
-- `2023-08-16T23:30:32Z` — **Sofia Park**: chore: Upgrade Prisma and regenerate client with better error codes
 - `2023-08-16T23:32:45Z` — **Amira Hassan**: Cache dashboard KPI partial aggregates
 - `2023-08-17T00:17:29Z` — **Sofia Park**: refactor: Split HR module into attendance and leave services
 - `2023-08-17T00:23:32Z` — **Jonah Blake**: fix: Fix attendance timezone boundary for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 10313 / 37897
 - `2023-08-18T08:35:17Z` — **Priya Nair**: Add project kanban move regression tests
 - `2023-08-18T08:55:59Z` — **Sofia Park**: Refactor CRM repositories for tenant scoping after incident review
 - `2023-08-18T09:06:54Z` — **Ava Chen**: Fix course enrollment capacity race
+- `2023-08-18T09:08:00Z` — **Hannah Lind**: Normalize list DTO mappers across modules across packages
