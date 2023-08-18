@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10326
-- when: 2023-08-18T15:04:25Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 10327
+- when: 2023-08-18T15:07:40Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: test
-- message: Add project kanban move regression tests
-- checksum: 82b56e0193e0bd9aca885e8d58f3c925f6c000bda38173c187e3403ac8594c44
+- kind: feat
+- message: Add deal tracking activity timeline across packages
+- checksum: 25e06d0461474ff9a397cad319b8c8a3da621fc65fd0fda2e59c6750b8fbdc2b
