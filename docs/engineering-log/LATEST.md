@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10323
-- when: 2023-08-18T13:43:28Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 10324
+- when: 2023-08-18T13:47:15Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Optimize customer search query performance
-- checksum: 835f41cd464262164db0e4e0a276763245b502a8e702bcd91149ada6c30bab95
+- kind: test
+- message: test: Add project kanban move regression tests
+- checksum: ffa0784b9073ba43d88d4841303854e069b77d9469a26dffc981e5a4df50eae7
