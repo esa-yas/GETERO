@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10329 / 37897
+Progress: 10330 / 37897
 
-- `2023-08-17T13:52:51Z` — **Leo Petrov**: Align ESLint rules across packages for multi-tenant path
 - `2023-08-17T14:34:20Z` — **Amira Hassan**: Update API docs for project time entries for multi-tenant path
 - `2023-08-17T15:00:18Z` — **Leo Petrov**: feat: Add sprint planning entities (#2292)
 - `2023-08-17T15:23:09Z` — **Leo Petrov**: Split HR module into attendance and leave services
@@ -44,3 +43,4 @@ Progress: 10329 / 37897
 - `2023-08-18T15:07:40Z` — **Elena Rossi**: Add deal tracking activity timeline across packages
 - `2023-08-18T15:15:59Z` — **Priya Nair**: fix: Fix leave balance double-decrement after incident review
 - `2023-08-18T16:27:58Z` — **Elena Rossi**: refactor: Normalize list DTO mappers across modules behind feature flag
+- `2023-08-18T17:10:32Z` — **Priya Nair**: Add leave approval workflow tests (#2330)
