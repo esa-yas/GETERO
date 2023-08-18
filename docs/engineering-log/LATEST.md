@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10309
-- when: 2023-08-18T06:52:41Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 10310
+- when: 2023-08-18T08:34:17Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: security
-- message: security: Enforce tenant isolation on CRM list endpoints
-- checksum: 68d96f1dcd68b94482bc8c2e91e369cdd853bcfa87097f4f78f8e6577666e437
+- kind: perf
+- message: perf: Improve database indexing strategy for CRM
+- checksum: 79d12e0f6ed33e8aeb34cd989d0aac5af76acde8d87d530816f03235b08d1a7f
