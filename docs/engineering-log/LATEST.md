@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10305
-- when: 2023-08-18T00:52:27Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 10306
+- when: 2023-08-18T00:59:21Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: test
-- message: Add integration tests for lead conversion across packages
-- checksum: 5a007d7476c63e30f8e7dac7028d0bb70393a69c29234ac979859ea197e6c5fc
+- kind: security
+- message: security: Restrict role assignment to org admins after incident review
+- checksum: 3b8232aedf3b3567fbaa695da50b0d8fee63de5df38afaf5c512a74c0d6f3757
