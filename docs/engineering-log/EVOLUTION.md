@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10307 / 37897
+Progress: 10308 / 37897
 
-- `2023-08-16T17:22:28Z` — **Jonah Blake**: Add employee goals and check-ins with better error codes
 - `2023-08-16T17:40:47Z` — **Jonah Blake**: test: Add integration tests for lead conversion in API gateway
 - `2023-08-16T18:01:30Z` — **Priya Nair**: Add leave approval workflow tests across packages
 - `2023-08-16T18:07:27Z` — **Priya Nair**: Add leave request approval workflow
@@ -44,3 +43,4 @@ Progress: 10307 / 37897
 - `2023-08-18T00:52:27Z` — **Diego Alvarez**: Add integration tests for lead conversion across packages
 - `2023-08-18T00:59:21Z` — **Leo Petrov**: security: Restrict role assignment to org admins after incident review
 - `2023-08-18T03:48:40Z` — **Leo Petrov**: fix: Fix CRM search pagination total count in API gateway
+- `2023-08-18T04:22:59Z` — **Noah Okonkwo**: security: Enforce tenant isolation on CRM list endpoints
