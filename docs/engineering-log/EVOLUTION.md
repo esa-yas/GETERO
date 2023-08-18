@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10315 / 37897
+Progress: 10316 / 37897
 
-- `2023-08-17T00:17:29Z` — **Sofia Park**: refactor: Split HR module into attendance and leave services
 - `2023-08-17T00:23:32Z` — **Jonah Blake**: fix: Fix attendance timezone boundary for multi-tenant path
 - `2023-08-17T01:10:48Z` — **Noah Okonkwo**: Add performance review cycle entities
 - `2023-08-17T02:06:54Z` — **Theo Martin**: feat: Add employee profile linked to users (#2279)
@@ -44,3 +43,4 @@ Progress: 10315 / 37897
 - `2023-08-18T09:06:54Z` — **Ava Chen**: Fix course enrollment capacity race
 - `2023-08-18T09:08:00Z` — **Hannah Lind**: Normalize list DTO mappers across modules across packages
 - `2023-08-18T10:14:08Z` — **Ava Chen**: chore: Align ESLint rules across packages
+- `2023-08-18T10:28:08Z` — **Diego Alvarez**: feat: Add sprint planning entities (#2316)
