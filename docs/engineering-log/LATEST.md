@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10319
-- when: 2023-08-18T11:11:58Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 10320
+- when: 2023-08-18T12:42:34Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: chore
-- message: Bump Fastify and security-related plugins
-- checksum: 208e3df6003203aa8bf76bfcf07a1c2a168ab85c1dab4801abc05c54fd9a5aa3
+- kind: feat
+- message: Add Kanban column configuration per project behind feature flag
+- checksum: 83004777da994cd971c45fa803911c3dd71c69063f2812d8de8c77c8596f1aca
