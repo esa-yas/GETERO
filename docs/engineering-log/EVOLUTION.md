@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10306 / 37897
+Progress: 10307 / 37897
 
-- `2023-08-16T17:14:36Z` — **Priya Nair**: Add CRM customer profile model in API gateway
 - `2023-08-16T17:22:28Z` — **Jonah Blake**: Add employee goals and check-ins with better error codes
 - `2023-08-16T17:40:47Z` — **Jonah Blake**: test: Add integration tests for lead conversion in API gateway
 - `2023-08-16T18:01:30Z` — **Priya Nair**: Add leave approval workflow tests across packages
@@ -44,3 +43,4 @@ Progress: 10306 / 37897
 - `2023-08-18T00:22:45Z` — **Theo Martin**: chore: Bump Fastify and security-related plugins (#2304)
 - `2023-08-18T00:52:27Z` — **Diego Alvarez**: Add integration tests for lead conversion across packages
 - `2023-08-18T00:59:21Z` — **Leo Petrov**: security: Restrict role assignment to org admins after incident review
+- `2023-08-18T03:48:40Z` — **Leo Petrov**: fix: Fix CRM search pagination total count in API gateway
