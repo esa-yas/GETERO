@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10335 / 37897
+Progress: 10336 / 37897
 
-- `2023-08-17T16:37:55Z` — **Ava Chen**: Add milestone tracking for projects behind feature flag
 - `2023-08-17T16:41:37Z` — **Sofia Park**: Refresh seed data for demo organization (#2297)
 - `2023-08-17T17:00:35Z` — **Grace Osei**: Add leave request approval workflow
 - `2023-08-17T18:05:36Z` — **Theo Martin**: test: Add leave approval workflow tests
@@ -44,3 +43,4 @@ Progress: 10335 / 37897
 - `2023-08-18T19:42:25Z` — **Noah Okonkwo**: Add CRM customer profile model for multi-tenant path
 - `2023-08-18T19:54:24Z` — **Noah Okonkwo**: feat: Add Kanban column configuration per project
 - `2023-08-18T21:29:40Z` — **Theo Martin**: Document LMS certificate generation rules
+- `2023-08-19T12:34:23Z` — **Diego Alvarez**: Update React Query defaults for stale times for multi-tenant path

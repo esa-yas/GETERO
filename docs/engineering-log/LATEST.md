@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10335
-- when: 2023-08-18T21:29:40Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 10336
+- when: 2023-08-19T12:34:23Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: docs
-- message: Document LMS certificate generation rules
-- checksum: 6bc35f36abbe3dd16872db0f369b67821d42b999cfa9e03a4d0c6a8636eae6b3
+- kind: chore
+- message: Update React Query defaults for stale times for multi-tenant path
+- checksum: 8c12330651872f9238bbbcab0fbd7c70c3aa6093ed6b079688d542b6b0a2bc59
