@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10338 / 37897
+Progress: 10339 / 37897
 
-- `2023-08-17T18:05:36Z` — **Theo Martin**: test: Add leave approval workflow tests
 - `2023-08-17T18:40:30Z` — **Sofia Park**: fix: Fix sprint date validation when overlapping with better error codes
 - `2023-08-17T18:53:07Z` — **Sofia Park**: Add Kanban column configuration per project with better error codes
 - `2023-08-17T19:17:52Z` — **Noah Okonkwo**: Simplify LMS progress calculation pipeline
@@ -44,3 +43,4 @@ Progress: 10338 / 37897
 - `2023-08-19T12:34:23Z` — **Diego Alvarez**: Update React Query defaults for stale times for multi-tenant path
 - `2023-08-19T16:43:30Z` — **Diego Alvarez**: test: Add contract validation schema tests after incident review
 - `2023-08-19T19:24:08Z` — **Diego Alvarez**: docs: Document CRM pipeline stage contracts for multi-tenant path
+- `2023-08-19T20:02:53Z` — **Priya Nair**: test: Expand CRM customer search unit tests behind feature flag
