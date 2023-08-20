@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10343 / 37897
+Progress: 10344 / 37897
 
-- `2023-08-18T00:22:45Z` — **Theo Martin**: chore: Bump Fastify and security-related plugins (#2304)
 - `2023-08-18T00:52:27Z` — **Diego Alvarez**: Add integration tests for lead conversion across packages
 - `2023-08-18T00:59:21Z` — **Leo Petrov**: security: Restrict role assignment to org admins after incident review
 - `2023-08-18T03:48:40Z` — **Leo Petrov**: fix: Fix CRM search pagination total count in API gateway
@@ -44,3 +43,4 @@ Progress: 10343 / 37897
 - `2023-08-20T09:12:33Z` — **Jonah Blake**: fix: Fix attendance timezone boundary with better error codes
 - `2023-08-20T10:33:56Z` — **Theo Martin**: feat: Add learning path composition
 - `2023-08-20T10:45:06Z` — **Elena Rossi**: Fix task assignee unique constraint clash in API gateway
+- `2023-08-20T15:23:57Z` — **Hannah Lind**: Batch notification inserts for burst events across packages

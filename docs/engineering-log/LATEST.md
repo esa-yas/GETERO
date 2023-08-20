@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10343
-- when: 2023-08-20T10:45:06Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 10344
+- when: 2023-08-20T15:23:57Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix task assignee unique constraint clash in API gateway
-- checksum: 03622884c52379383ea0079814e7f37c04b3867fdcf800a555dcf3f87eb0af38
+- kind: perf
+- message: Batch notification inserts for burst events across packages
+- checksum: 9195347024a6f9762b32d4684ac96aeeb7bb71ccab8c9a46bf30f9dc3f49885d
