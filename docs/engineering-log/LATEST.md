@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10340
-- when: 2023-08-19T22:07:45Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 10341
+- when: 2023-08-20T09:12:33Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: feat
-- message: Add deal tracking activity timeline after incident review
-- checksum: f4fee1da7a7cb4676b66099ac29dfcc77edc82595b6ddd21eccc5f1015de67a4
+- kind: fix
+- message: fix: Fix attendance timezone boundary with better error codes
+- checksum: 3ba9858983a2664a43438d1698d052a5ca8b7cd83d6d69da9f56cde60039acc3
