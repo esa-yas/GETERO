@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10342 / 37897
+Progress: 10343 / 37897
 
-- `2023-08-17T20:10:56Z` — **Kai Nakamura**: docs: Expand roadmap for education module epics (#2303)
 - `2023-08-18T00:22:45Z` — **Theo Martin**: chore: Bump Fastify and security-related plugins (#2304)
 - `2023-08-18T00:52:27Z` — **Diego Alvarez**: Add integration tests for lead conversion across packages
 - `2023-08-18T00:59:21Z` — **Leo Petrov**: security: Restrict role assignment to org admins after incident review
@@ -44,3 +43,4 @@ Progress: 10342 / 37897
 - `2023-08-19T22:07:45Z` — **Riley Brooks**: Add deal tracking activity timeline after incident review
 - `2023-08-20T09:12:33Z` — **Jonah Blake**: fix: Fix attendance timezone boundary with better error codes
 - `2023-08-20T10:33:56Z` — **Theo Martin**: feat: Add learning path composition
+- `2023-08-20T10:45:06Z` — **Elena Rossi**: Fix task assignee unique constraint clash in API gateway
