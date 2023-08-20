@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10345
-- when: 2023-08-20T15:44:50Z
+- commit_index: 10346
+- when: 2023-08-20T18:23:53Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Improve database indexing strategy for CRM in API gateway
-- checksum: 0066f26433805bdd2485a35b72c991531a6eafe0aca7279cc804eaf72d1daf2c
+- kind: test
+- message: test: Add leave approval workflow tests
+- checksum: 3cb0767844f592abc24d37de7aaa92137c6a381571a34ad489e1cd7085e9fb5f
