@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10346
-- when: 2023-08-20T18:23:53Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 10347
+- when: 2023-08-20T19:29:41Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add leave approval workflow tests
-- checksum: 3cb0767844f592abc24d37de7aaa92137c6a381571a34ad489e1cd7085e9fb5f
+- kind: chore
+- message: chore: Update React Query defaults for stale times in API gateway
+- checksum: cf282eeb0a0285fe2df4fc01cdc1d185cff14d67b9e82d63abce8ae7e78f21ff
