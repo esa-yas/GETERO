@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10351
-- when: 2023-08-21T05:24:18Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 10352
+- when: 2023-08-21T08:32:11Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Upgrade Prisma and regenerate client behind feature flag
-- checksum: 5be5fb9750ee74f63d31d5bd66bdb6360b28318c69d3ae2fa71732536de5b8c9
+- kind: feat
+- message: feat: Add lead capture and qualification workflow in API gateway
+- checksum: ba2c0afccd71b3934e1cdc7d031c5377ef2586340c99aa586eddfc2ed9df2731

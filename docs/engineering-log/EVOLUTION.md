@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10351 / 37897
+Progress: 10352 / 37897
 
-- `2023-08-18T08:55:59Z` — **Sofia Park**: Refactor CRM repositories for tenant scoping after incident review
 - `2023-08-18T09:06:54Z` — **Ava Chen**: Fix course enrollment capacity race
 - `2023-08-18T09:08:00Z` — **Hannah Lind**: Normalize list DTO mappers across modules across packages
 - `2023-08-18T10:14:08Z` — **Ava Chen**: chore: Align ESLint rules across packages
@@ -44,3 +43,4 @@ Progress: 10351 / 37897
 - `2023-08-21T02:55:20Z` — **Elena Rossi**: fix: Fix CRM search pagination total count with better error codes
 - `2023-08-21T04:31:25Z` — **Theo Martin**: Restrict role assignment to org admins
 - `2023-08-21T05:24:18Z` — **Marcus Webb**: chore: Upgrade Prisma and regenerate client behind feature flag
+- `2023-08-21T08:32:11Z` — **Grace Osei**: feat: Add lead capture and qualification workflow in API gateway
