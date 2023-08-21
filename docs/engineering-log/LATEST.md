@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10358
-- when: 2023-08-21T10:55:13Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 10359
+- when: 2023-08-21T12:24:18Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: chore
-- message: Refresh seed data for demo organization
-- checksum: e14c563eabeeeed2728d2dcb7fc9c64e184e5eccb4a344e92a944a520f8b6f6e
+- kind: fix
+- message: fix: Fix exam attempt score rounding
+- checksum: e93f3a565879331677b78dddc989648228886a1bba4758814e1eea51286bcdf0
