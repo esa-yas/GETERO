@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10359 / 37897
+Progress: 10360 / 37897
 
-- `2023-08-18T12:42:34Z` — **Amira Hassan**: Add Kanban column configuration per project behind feature flag
 - `2023-08-18T13:15:58Z` — **Noah Okonkwo**: docs: Document CRM pipeline stage contracts after incident review
 - `2023-08-18T13:38:32Z` — **Grace Osei**: feat: Add exam and question bank models
 - `2023-08-18T13:43:28Z` — **Sofia Park**: perf: Optimize customer search query performance
@@ -44,3 +43,4 @@ Progress: 10359 / 37897
 - `2023-08-21T10:51:52Z` — **Diego Alvarez**: security: Restrict role assignment to org admins
 - `2023-08-21T10:55:13Z` — **Ava Chen**: Refresh seed data for demo organization
 - `2023-08-21T12:24:18Z` — **Hannah Lind**: fix: Fix exam attempt score rounding
+- `2023-08-21T15:08:47Z` — **Grace Osei**: refactor: Extract project permission checks shared helper (#2360)

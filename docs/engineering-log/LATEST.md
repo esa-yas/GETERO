@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10359
-- when: 2023-08-21T12:24:18Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 10360
+- when: 2023-08-21T15:08:47Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix exam attempt score rounding
-- checksum: e93f3a565879331677b78dddc989648228886a1bba4758814e1eea51286bcdf0
+- kind: refactor
+- message: refactor: Extract project permission checks shared helper (#2360)
+- checksum: a2779f8056cbf68b3ae3a50d8b96d56ddfe2de4214e56df79ff5b764c842a9e4
