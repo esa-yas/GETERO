@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10356 / 37897
+Progress: 10357 / 37897
 
-- `2023-08-18T10:44:19Z` — **Amira Hassan**: Reorganize Fastify plugin registration order after incident review
 - `2023-08-18T10:59:43Z` — **Riley Brooks**: chore: Align ESLint rules across packages
 - `2023-08-18T11:11:58Z` — **Riley Brooks**: Bump Fastify and security-related plugins
 - `2023-08-18T12:42:34Z` — **Amira Hassan**: Add Kanban column configuration per project behind feature flag
@@ -44,3 +43,4 @@ Progress: 10356 / 37897
 - `2023-08-21T09:02:20Z` — **Jonah Blake**: Add project kanban move regression tests (#2354)
 - `2023-08-21T09:47:24Z` — **Noah Okonkwo**: Fix attendance timezone boundary for multi-tenant path
 - `2023-08-21T09:51:59Z` — **Kai Nakamura**: Fix file upload MIME allowlist bypass
+- `2023-08-21T10:51:52Z` — **Diego Alvarez**: security: Restrict role assignment to org admins
