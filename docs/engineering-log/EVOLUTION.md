@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10368 / 37897
+Progress: 10369 / 37897
 
-- `2023-08-18T16:27:58Z` — **Elena Rossi**: refactor: Normalize list DTO mappers across modules behind feature flag
 - `2023-08-18T17:10:32Z` — **Priya Nair**: Add leave approval workflow tests (#2330)
 - `2023-08-18T18:16:25Z` — **Riley Brooks**: perf: Improve database indexing strategy for CRM
 - `2023-08-18T18:24:48Z` — **Diego Alvarez**: security: Audit log permission grant/revoke events with better error codes
@@ -44,3 +43,4 @@ Progress: 10368 / 37897
 - `2023-08-21T16:50:52Z` — **Grace Osei**: Validate webhook secret length requirements
 - `2023-08-21T16:53:56Z` — **Sofia Park**: Fix pipeline stage reorder off-by-one
 - `2023-08-21T17:11:17Z` — **Elena Rossi**: test: Add course enrollment integration coverage for multi-tenant path
+- `2023-08-21T17:47:17Z` — **Elena Rossi**: feat: Add API key management for integrations across packages
