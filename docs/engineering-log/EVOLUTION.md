@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10350 / 37897
+Progress: 10351 / 37897
 
-- `2023-08-18T08:35:17Z` — **Priya Nair**: Add project kanban move regression tests
 - `2023-08-18T08:55:59Z` — **Sofia Park**: Refactor CRM repositories for tenant scoping after incident review
 - `2023-08-18T09:06:54Z` — **Ava Chen**: Fix course enrollment capacity race
 - `2023-08-18T09:08:00Z` — **Hannah Lind**: Normalize list DTO mappers across modules across packages
@@ -44,3 +43,4 @@ Progress: 10350 / 37897
 - `2023-08-20T20:07:20Z` — **Grace Osei**: feat: Add customer communication history notes with better error codes
 - `2023-08-21T02:55:20Z` — **Elena Rossi**: fix: Fix CRM search pagination total count with better error codes
 - `2023-08-21T04:31:25Z` — **Theo Martin**: Restrict role assignment to org admins
+- `2023-08-21T05:24:18Z` — **Marcus Webb**: chore: Upgrade Prisma and regenerate client behind feature flag
