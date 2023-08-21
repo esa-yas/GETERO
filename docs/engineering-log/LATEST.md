@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10361
-- when: 2023-08-21T15:29:55Z
+- commit_index: 10362
+- when: 2023-08-21T15:31:59Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add skills taxonomy and employee skills for multi-tenant path
-- checksum: f2281020b3a332a5cfaed87b5928bf55bef1f1e501b36bfa79cdcf8c2a97ee3d
+- kind: chore
+- message: chore: Bump Fastify and security-related plugins
+- checksum: d40162982c6f32ccd94bb8139b0dca82e927f2fabe6a7e7b26260f0982bcb4c9
