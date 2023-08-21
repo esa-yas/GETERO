@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10373
-- when: 2023-08-21T20:10:50Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 10374
+- when: 2023-08-21T22:36:43Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix race condition in notification queue
-- checksum: 2110e04bd59c7a2556642486aa0ef4c2de664e90f6069ee75bdb919a8391123f
+- kind: perf
+- message: Optimize customer search query performance
+- checksum: d36353009aabb1860103ed0eab0415a69ba186bdc5166965fa264b1eb591487c
