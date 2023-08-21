@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10354
-- when: 2023-08-21T09:02:20Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 10355
+- when: 2023-08-21T09:47:24Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: test
-- message: Add project kanban move regression tests (#2354)
-- checksum: 33686fef87566b4eaa1cb0ac6dc40f8a93f80303b61ab06e47e2186b3f459ad7
+- kind: fix
+- message: Fix attendance timezone boundary for multi-tenant path
+- checksum: 76b0d44f3a5b91f15dc948b9280f18e3234430f7a2f9d379cd207225fe4f4785
