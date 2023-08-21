@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10348
-- when: 2023-08-20T20:07:20Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 10349
+- when: 2023-08-21T02:55:20Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add customer communication history notes with better error codes
-- checksum: f1487c7bc8f82e381053e088a5819776bc3f3ba649ea662b296fa7a958451c3d
+- kind: fix
+- message: fix: Fix CRM search pagination total count with better error codes
+- checksum: ab283f817bf7ea1a886572cb26b52426dc04af4ee094a6de58eefded475ea392
