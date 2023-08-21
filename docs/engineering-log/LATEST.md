@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10355
-- when: 2023-08-21T09:47:24Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 10356
+- when: 2023-08-21T09:51:59Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
 - kind: fix
-- message: Fix attendance timezone boundary for multi-tenant path
-- checksum: 76b0d44f3a5b91f15dc948b9280f18e3234430f7a2f9d379cd207225fe4f4785
+- message: Fix file upload MIME allowlist bypass
+- checksum: 69de41f718a0b89132627ab69414c4e584098177815e23f56ace34c771210bd5
