@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10353
-- when: 2023-08-21T08:54:27Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 10354
+- when: 2023-08-21T09:02:20Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: security
-- message: security: Restrict role assignment to org admins across packages
-- checksum: 6f0d04ad6838c291155e2a454fffe02f72a519ace471b6fad35090c9f70d2b9c
+- kind: test
+- message: Add project kanban move regression tests (#2354)
+- checksum: 33686fef87566b4eaa1cb0ac6dc40f8a93f80303b61ab06e47e2186b3f459ad7

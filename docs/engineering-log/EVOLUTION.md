@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10353 / 37897
+Progress: 10354 / 37897
 
-- `2023-08-18T09:08:00Z` — **Hannah Lind**: Normalize list DTO mappers across modules across packages
 - `2023-08-18T10:14:08Z` — **Ava Chen**: chore: Align ESLint rules across packages
 - `2023-08-18T10:28:08Z` — **Diego Alvarez**: feat: Add sprint planning entities (#2316)
 - `2023-08-18T10:44:19Z` — **Amira Hassan**: Reorganize Fastify plugin registration order after incident review
@@ -44,3 +43,4 @@ Progress: 10353 / 37897
 - `2023-08-21T05:24:18Z` — **Marcus Webb**: chore: Upgrade Prisma and regenerate client behind feature flag
 - `2023-08-21T08:32:11Z` — **Grace Osei**: feat: Add lead capture and qualification workflow in API gateway
 - `2023-08-21T08:54:27Z` — **Grace Osei**: security: Restrict role assignment to org admins across packages
+- `2023-08-21T09:02:20Z` — **Jonah Blake**: Add project kanban move regression tests (#2354)
