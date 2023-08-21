@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10357 / 37897
+Progress: 10358 / 37897
 
-- `2023-08-18T10:59:43Z` — **Riley Brooks**: chore: Align ESLint rules across packages
 - `2023-08-18T11:11:58Z` — **Riley Brooks**: Bump Fastify and security-related plugins
 - `2023-08-18T12:42:34Z` — **Amira Hassan**: Add Kanban column configuration per project behind feature flag
 - `2023-08-18T13:15:58Z` — **Noah Okonkwo**: docs: Document CRM pipeline stage contracts after incident review
@@ -44,3 +43,4 @@ Progress: 10357 / 37897
 - `2023-08-21T09:47:24Z` — **Noah Okonkwo**: Fix attendance timezone boundary for multi-tenant path
 - `2023-08-21T09:51:59Z` — **Kai Nakamura**: Fix file upload MIME allowlist bypass
 - `2023-08-21T10:51:52Z` — **Diego Alvarez**: security: Restrict role assignment to org admins
+- `2023-08-21T10:55:13Z` — **Ava Chen**: Refresh seed data for demo organization
