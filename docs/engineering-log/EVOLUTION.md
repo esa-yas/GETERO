@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10366 / 37897
+Progress: 10367 / 37897
 
-- `2023-08-18T15:07:40Z` — **Elena Rossi**: Add deal tracking activity timeline across packages
 - `2023-08-18T15:15:59Z` — **Priya Nair**: fix: Fix leave balance double-decrement after incident review
 - `2023-08-18T16:27:58Z` — **Elena Rossi**: refactor: Normalize list DTO mappers across modules behind feature flag
 - `2023-08-18T17:10:32Z` — **Priya Nair**: Add leave approval workflow tests (#2330)
@@ -44,3 +43,4 @@ Progress: 10366 / 37897
 - `2023-08-21T16:11:01Z` — **Jonah Blake**: Add exam and question bank models
 - `2023-08-21T16:36:21Z` — **Grace Osei**: feat: Add attendance clock-in/out endpoints
 - `2023-08-21T16:50:52Z` — **Grace Osei**: Validate webhook secret length requirements
+- `2023-08-21T16:53:56Z` — **Sofia Park**: Fix pipeline stage reorder off-by-one
