@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10364
-- when: 2023-08-21T16:11:01Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 10365
+- when: 2023-08-21T16:36:21Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
 - kind: feat
-- message: Add exam and question bank models
-- checksum: 5cf357a0874823ff2ad89591eeabeaea359ee54252f9ac1343fb781a3fba088c
+- message: feat: Add attendance clock-in/out endpoints
+- checksum: 34bd478244de4cf0ac7442c5b1715ecaa580002b2791327df1dbb56ac2ed1b21
