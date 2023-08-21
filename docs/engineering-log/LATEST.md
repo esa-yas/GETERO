@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10360
-- when: 2023-08-21T15:08:47Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 10361
+- when: 2023-08-21T15:29:55Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Extract project permission checks shared helper (#2360)
-- checksum: a2779f8056cbf68b3ae3a50d8b96d56ddfe2de4214e56df79ff5b764c842a9e4
+- kind: feat
+- message: feat: Add skills taxonomy and employee skills for multi-tenant path
+- checksum: f2281020b3a332a5cfaed87b5928bf55bef1f1e501b36bfa79cdcf8c2a97ee3d
