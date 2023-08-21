@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10371
-- when: 2023-08-21T17:54:58Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 10372
+- when: 2023-08-21T19:51:44Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix WebSocket reconnect storm on mobile networks for multi-tenant path
-- checksum: 7bd00c097d7fcb9d97d107fa6eba5ac763f1a5da4b8f16815bd2726483b91a18
+- kind: feat
+- message: feat: Add opportunity amount forecasting fields in API gateway
+- checksum: bdc5a8fcbf2f8014d39f3f9244b1dc745c39779bf74864078d2bbe5c9dce4e78
