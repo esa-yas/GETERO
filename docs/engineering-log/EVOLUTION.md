@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10372 / 37897
+Progress: 10373 / 37897
 
-- `2023-08-18T19:42:25Z` — **Noah Okonkwo**: Add CRM customer profile model for multi-tenant path
 - `2023-08-18T19:54:24Z` — **Noah Okonkwo**: feat: Add Kanban column configuration per project
 - `2023-08-18T21:29:40Z` — **Theo Martin**: Document LMS certificate generation rules
 - `2023-08-19T12:34:23Z` — **Diego Alvarez**: Update React Query defaults for stale times for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 10372 / 37897
 - `2023-08-21T17:54:50Z` — **Theo Martin**: Validate webhook secret length requirements behind feature flag
 - `2023-08-21T17:54:58Z` — **Riley Brooks**: Fix WebSocket reconnect storm on mobile networks for multi-tenant path
 - `2023-08-21T19:51:44Z` — **Jonah Blake**: feat: Add opportunity amount forecasting fields in API gateway
+- `2023-08-21T20:10:50Z` — **Priya Nair**: fix: Fix race condition in notification queue
