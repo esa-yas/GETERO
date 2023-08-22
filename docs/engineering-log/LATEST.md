@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10394
-- when: 2023-08-22T18:30:23Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 10395
+- when: 2023-08-22T18:42:08Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Document LMS certificate generation rules (#2394)
-- checksum: 9120b71d4687e54b0062315294838c6b0324212411ff8e2607dd8475aea9e800
+- kind: feat
+- message: Add sprint planning entities
+- checksum: 6d9cfff41a8916e0816a992986f4c408491ee08a4439c3e2cc2f1a710708bbd4
