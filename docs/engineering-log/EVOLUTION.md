@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10395 / 37897
+Progress: 10396 / 37897
 
-- `2023-08-21T09:51:59Z` — **Kai Nakamura**: Fix file upload MIME allowlist bypass
 - `2023-08-21T10:51:52Z` — **Diego Alvarez**: security: Restrict role assignment to org admins
 - `2023-08-21T10:55:13Z` — **Ava Chen**: Refresh seed data for demo organization
 - `2023-08-21T12:24:18Z` — **Hannah Lind**: fix: Fix exam attempt score rounding
@@ -44,3 +43,4 @@ Progress: 10395 / 37897
 - `2023-08-22T18:04:09Z` — **Elena Rossi**: docs: Add HR leave policy configuration guide
 - `2023-08-22T18:30:23Z` — **Noah Okonkwo**: docs: Document LMS certificate generation rules (#2394)
 - `2023-08-22T18:42:08Z` — **Riley Brooks**: Add sprint planning entities
+- `2023-08-22T18:57:00Z` — **Grace Osei**: Normalize list DTO mappers across modules
