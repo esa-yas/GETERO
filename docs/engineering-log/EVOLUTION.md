@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10392 / 37897
+Progress: 10393 / 37897
 
-- `2023-08-21T08:54:27Z` — **Grace Osei**: security: Restrict role assignment to org admins across packages
 - `2023-08-21T09:02:20Z` — **Jonah Blake**: Add project kanban move regression tests (#2354)
 - `2023-08-21T09:47:24Z` — **Noah Okonkwo**: Fix attendance timezone boundary for multi-tenant path
 - `2023-08-21T09:51:59Z` — **Kai Nakamura**: Fix file upload MIME allowlist bypass
@@ -44,3 +43,4 @@ Progress: 10392 / 37897
 - `2023-08-22T15:27:32Z` — **Diego Alvarez**: Add certificate issuance records (#2390)
 - `2023-08-22T16:04:09Z` — **Jonah Blake**: feat: Add lead capture and qualification workflow
 - `2023-08-22T16:11:21Z` — **Leo Petrov**: docs: Update API docs for project time entries
+- `2023-08-22T18:04:09Z` — **Elena Rossi**: docs: Add HR leave policy configuration guide
