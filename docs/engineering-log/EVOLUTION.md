@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10397 / 37897
+Progress: 10398 / 37897
 
-- `2023-08-21T10:55:13Z` — **Ava Chen**: Refresh seed data for demo organization
 - `2023-08-21T12:24:18Z` — **Hannah Lind**: fix: Fix exam attempt score rounding
 - `2023-08-21T15:08:47Z` — **Grace Osei**: refactor: Extract project permission checks shared helper (#2360)
 - `2023-08-21T15:29:55Z` — **Elena Rossi**: feat: Add skills taxonomy and employee skills for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 10397 / 37897
 - `2023-08-22T18:42:08Z` — **Riley Brooks**: Add sprint planning entities
 - `2023-08-22T18:57:00Z` — **Grace Osei**: Normalize list DTO mappers across modules
 - `2023-08-22T20:36:36Z` — **Sofia Park**: fix: Fix race condition in notification queue behind feature flag
+- `2023-08-22T20:37:22Z` — **Marcus Webb**: Fix exam attempt score rounding (#2398)
