@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10375
-- when: 2023-08-22T00:00:47Z
+- commit_index: 10376
+- when: 2023-08-22T00:07:25Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
 - kind: chore
-- message: chore: Align ESLint rules across packages
-- checksum: 907c5b1feb54e96bdaf75e7bdd7d1398cb7a4f792d017f95646e479a7ba004b6
+- message: Update React Query defaults for stale times for multi-tenant path
+- checksum: 7ab68467b00ac47ada5bb341f193f7564adedf72624cd17befa30caa49f45fac
