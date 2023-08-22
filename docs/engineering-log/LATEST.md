@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10379
-- when: 2023-08-22T06:15:28Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 10380
+- when: 2023-08-22T06:22:00Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix leave balance double-decrement in API gateway
-- checksum: 6901fdc144f5a5047fea1b5961aa39dc2ded3d9b5d338ded3dbe031a9f73d2f8
+- kind: feat
+- message: feat: Add lead capture and qualification workflow behind feature flag
+- checksum: 51ad64542bf2d7c68db62a892b3a86f246a72a2b3b5f221bacb719b00366630c
