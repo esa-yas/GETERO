@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10391
-- when: 2023-08-22T16:04:09Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 10392
+- when: 2023-08-22T16:11:21Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add lead capture and qualification workflow
-- checksum: 02504563f1f8b27765e5080eece2a9f170a80377c5e31778fc564da72e215626
+- kind: docs
+- message: docs: Update API docs for project time entries
+- checksum: 1834ef1d8994bee62c986845bcee341480196642c6e3fd84232532adb9678cda
