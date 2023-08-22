@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10382
-- when: 2023-08-22T09:12:30Z
+- commit_index: 10383
+- when: 2023-08-22T10:00:27Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: refactor
-- message: Simplify LMS progress calculation pipeline
-- checksum: cd061a49cea6871b1de6bad8aeeab51c0ad9cbb550018d9198920df72b42070a
+- kind: security
+- message: security: Audit log permission grant/revoke events
+- checksum: 83c147fbb53bdf86b115d0532e3c70a4d31561c2566da94031de842e002cd737
