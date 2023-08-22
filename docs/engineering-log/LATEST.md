@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10385
-- when: 2023-08-22T11:21:37Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 10386
+- when: 2023-08-22T12:10:58Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: perf
-- message: Optimize customer search query performance with better error codes
-- checksum: addeafc954df7085f17fa1d079421eba2a9aaff89a4c139e72f4c9426f1e154b
+- kind: feat
+- message: feat: Add leave request approval workflow behind feature flag
+- checksum: 63d35990042b5844454d9b911469ae5390230c0e06d5dce00ac0aaaf190611f1
