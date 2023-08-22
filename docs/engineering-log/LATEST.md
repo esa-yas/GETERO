@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10387
-- when: 2023-08-22T13:26:37Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 10388
+- when: 2023-08-22T14:48:07Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Cache dashboard KPI partial aggregates after incident review
-- checksum: 9812d400be418ae3580b590656730dcecb604c129095e1fb94b35424e2c2cb25
+- kind: fix
+- message: fix: Fix leave balance double-decrement across packages
+- checksum: b649995b0169ecd777c80c186de980722b668bda7dd8eb49b993e68172e2b283

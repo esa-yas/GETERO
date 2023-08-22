@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10387 / 37897
+Progress: 10388 / 37897
 
-- `2023-08-20T20:07:20Z` — **Grace Osei**: feat: Add customer communication history notes with better error codes
 - `2023-08-21T02:55:20Z` — **Elena Rossi**: fix: Fix CRM search pagination total count with better error codes
 - `2023-08-21T04:31:25Z` — **Theo Martin**: Restrict role assignment to org admins
 - `2023-08-21T05:24:18Z` — **Marcus Webb**: chore: Upgrade Prisma and regenerate client behind feature flag
@@ -44,3 +43,4 @@ Progress: 10387 / 37897
 - `2023-08-22T11:21:37Z` — **Noah Okonkwo**: Optimize customer search query performance with better error codes
 - `2023-08-22T12:10:58Z` — **Ava Chen**: feat: Add leave request approval workflow behind feature flag
 - `2023-08-22T13:26:37Z` — **Amira Hassan**: perf: Cache dashboard KPI partial aggregates after incident review
+- `2023-08-22T14:48:07Z` — **Hannah Lind**: fix: Fix leave balance double-decrement across packages
