@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10378 / 37897
+Progress: 10379 / 37897
 
-- `2023-08-19T20:02:53Z` — **Priya Nair**: test: Expand CRM customer search unit tests behind feature flag
 - `2023-08-19T22:07:45Z` — **Riley Brooks**: Add deal tracking activity timeline after incident review
 - `2023-08-20T09:12:33Z` — **Jonah Blake**: fix: Fix attendance timezone boundary with better error codes
 - `2023-08-20T10:33:56Z` — **Theo Martin**: feat: Add learning path composition
@@ -44,3 +43,4 @@ Progress: 10378 / 37897
 - `2023-08-22T00:07:25Z` — **Amira Hassan**: Update React Query defaults for stale times for multi-tenant path
 - `2023-08-22T03:50:39Z` — **Diego Alvarez**: Fix sprint date validation when overlapping
 - `2023-08-22T04:02:45Z` — **Elena Rossi**: feat: Add file attachment metadata model after incident review
+- `2023-08-22T06:15:28Z` — **Marcus Webb**: fix: Fix leave balance double-decrement in API gateway
