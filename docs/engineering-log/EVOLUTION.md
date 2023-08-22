@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10389 / 37897
+Progress: 10390 / 37897
 
-- `2023-08-21T04:31:25Z` — **Theo Martin**: Restrict role assignment to org admins
 - `2023-08-21T05:24:18Z` — **Marcus Webb**: chore: Upgrade Prisma and regenerate client behind feature flag
 - `2023-08-21T08:32:11Z` — **Grace Osei**: feat: Add lead capture and qualification workflow in API gateway
 - `2023-08-21T08:54:27Z` — **Grace Osei**: security: Restrict role assignment to org admins across packages
@@ -44,3 +43,4 @@ Progress: 10389 / 37897
 - `2023-08-22T13:26:37Z` — **Amira Hassan**: perf: Cache dashboard KPI partial aggregates after incident review
 - `2023-08-22T14:48:07Z` — **Hannah Lind**: fix: Fix leave balance double-decrement across packages
 - `2023-08-22T15:05:03Z` — **Riley Brooks**: Upgrade Prisma and regenerate client
+- `2023-08-22T15:27:32Z` — **Diego Alvarez**: Add certificate issuance records (#2390)
