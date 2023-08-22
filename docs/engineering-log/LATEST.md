@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10396
-- when: 2023-08-22T18:57:00Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 10397
+- when: 2023-08-22T20:36:36Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: refactor
-- message: Normalize list DTO mappers across modules
-- checksum: 0110fb812b2b0df7da395d6c69ab18ad38c783b040e8b4941fd5d656f650636a
+- kind: fix
+- message: fix: Fix race condition in notification queue behind feature flag
+- checksum: db8dc9cf3ad3e0b09d37e90d14fe86cf63d41adaa4a73e29af0a11d0e60c3482
