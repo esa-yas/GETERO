@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10388
-- when: 2023-08-22T14:48:07Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 10389
+- when: 2023-08-22T15:05:03Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix leave balance double-decrement across packages
-- checksum: b649995b0169ecd777c80c186de980722b668bda7dd8eb49b993e68172e2b283
+- kind: chore
+- message: Upgrade Prisma and regenerate client
+- checksum: 6b0a6f0b3c2ee6b79d170ea12eb277aa46f085c472e5a330a476a69bf81dcb39
