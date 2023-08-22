@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10376
-- when: 2023-08-22T00:07:25Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 10377
+- when: 2023-08-22T03:50:39Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: chore
-- message: Update React Query defaults for stale times for multi-tenant path
-- checksum: 7ab68467b00ac47ada5bb341f193f7564adedf72624cd17befa30caa49f45fac
+- kind: fix
+- message: Fix sprint date validation when overlapping
+- checksum: 7ecac9c21b84c7e88bdec6addfe229ccf32f6b0c5c5ab5fdfac88ec51763317c
