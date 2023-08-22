@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10380
-- when: 2023-08-22T06:22:00Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 10381
+- when: 2023-08-22T08:56:18Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add lead capture and qualification workflow behind feature flag
-- checksum: 51ad64542bf2d7c68db62a892b3a86f246a72a2b3b5f221bacb719b00366630c
+- kind: fix
+- message: fix: Fix CRM search pagination total count
+- checksum: 321c5a50aed62f4be007f823f8026f9ae4550aa405523109544d319bd4cca7e6
