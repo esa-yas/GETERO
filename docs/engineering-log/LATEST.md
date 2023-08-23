@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10408
-- when: 2023-08-23T09:15:57Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 10409
+- when: 2023-08-23T09:19:15Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add learning path composition after incident review
-- checksum: ea6d51d2e783a553d7324c89a3514bb19b391a4020f3791deb38810eef30ada0
+- message: feat: Add project and task domain models in API gateway
+- checksum: 9c4a2d63ee4811251346089bd07b7e4e9f23348080dba726364205142d3f12b0
