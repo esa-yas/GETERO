@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10427
-- when: 2023-08-23T17:21:36Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 10428
+- when: 2023-08-23T17:49:09Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: docs
-- message: Add HR leave policy configuration guide with better error codes
-- checksum: 9606f5e802a7241debfed6252b9d83bceaeb1d615aa8141100d1a6c18e507624
+- kind: test
+- message: Expand CRM customer search unit tests
+- checksum: 209cbcac41c693f8b3654f0b729f96dcb87a40ee70260e07953624b83f63ddf5

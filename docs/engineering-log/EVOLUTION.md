@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10427 / 37897
+Progress: 10428 / 37897
 
-- `2023-08-22T14:48:07Z` — **Hannah Lind**: fix: Fix leave balance double-decrement across packages
 - `2023-08-22T15:05:03Z` — **Riley Brooks**: Upgrade Prisma and regenerate client
 - `2023-08-22T15:27:32Z` — **Diego Alvarez**: Add certificate issuance records (#2390)
 - `2023-08-22T16:04:09Z` — **Jonah Blake**: feat: Add lead capture and qualification workflow
@@ -44,3 +43,4 @@ Progress: 10427 / 37897
 - `2023-08-23T16:19:23Z` — **Priya Nair**: chore: Bump Fastify and security-related plugins after incident review
 - `2023-08-23T16:46:19Z` — **Priya Nair**: feat: Add project and task domain models
 - `2023-08-23T17:21:36Z` — **Noah Okonkwo**: Add HR leave policy configuration guide with better error codes
+- `2023-08-23T17:49:09Z` — **Sofia Park**: Expand CRM customer search unit tests
