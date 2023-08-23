@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10422 / 37897
+Progress: 10423 / 37897
 
-- `2023-08-22T10:00:27Z` — **Noah Okonkwo**: security: Audit log permission grant/revoke events
 - `2023-08-22T10:34:24Z` — **Jonah Blake**: chore: Upgrade Prisma and regenerate client after incident review
 - `2023-08-22T11:21:37Z` — **Noah Okonkwo**: Optimize customer search query performance with better error codes
 - `2023-08-22T12:10:58Z` — **Ava Chen**: feat: Add leave request approval workflow behind feature flag
@@ -44,3 +43,4 @@ Progress: 10422 / 37897
 - `2023-08-23T14:42:02Z` — **Kai Nakamura**: Add lead capture and qualification workflow behind feature flag
 - `2023-08-23T14:44:22Z` — **Priya Nair**: feat: Add notification center scaffolding
 - `2023-08-23T14:54:13Z` — **Jonah Blake**: Fix attendance timezone boundary across packages
+- `2023-08-23T15:34:15Z` — **Ava Chen**: Fix leave balance double-decrement behind feature flag
