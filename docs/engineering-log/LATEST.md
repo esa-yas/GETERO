@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10404
-- when: 2023-08-23T05:32:56Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 10405
+- when: 2023-08-23T06:20:41Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: refactor
-- message: Extract project permission checks shared helper for multi-tenant path
-- checksum: b6d6d3480c75d1f6887ea27929d5e04234da5b626fc5e725437eb838d569ae2c
+- kind: test
+- message: Add integration tests for lead conversion
+- checksum: 225ef30c2a0f8d70717104092e8f4ec12ca66e4c9c23293709bf5fe40c857911
