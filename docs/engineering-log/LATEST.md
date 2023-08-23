@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10417
-- when: 2023-08-23T13:19:25Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 10418
+- when: 2023-08-23T14:00:56Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: refactor
-- message: Normalize list DTO mappers across modules with better error codes
-- checksum: dd1d7fdb0e1dce73a6215ad4d2f4de2787714212ff4a072088664507840d8dba
+- kind: feat
+- message: feat: Add sales pipeline and stage transitions behind feature flag
+- checksum: 72744592780f49313dc4a959bff0fe96523bcae9c0665e73d7728878173c9f09
