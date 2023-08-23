@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10412
-- when: 2023-08-23T10:48:45Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 10413
+- when: 2023-08-23T10:51:58Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: test
-- message: Add integration tests for lead conversion
-- checksum: 6d12f8fe810ed724b951a722bf0a979acc20f20585d01b7aa75f966bcefc7cf8
+- kind: feat
+- message: Add project and task domain models
+- checksum: 91e7a4955eba917f0a5d2ca0618c89edae819a2501e20587572d0eb56293026b
