@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10428 / 37897
+Progress: 10429 / 37897
 
-- `2023-08-22T15:05:03Z` — **Riley Brooks**: Upgrade Prisma and regenerate client
 - `2023-08-22T15:27:32Z` — **Diego Alvarez**: Add certificate issuance records (#2390)
 - `2023-08-22T16:04:09Z` — **Jonah Blake**: feat: Add lead capture and qualification workflow
 - `2023-08-22T16:11:21Z` — **Leo Petrov**: docs: Update API docs for project time entries
@@ -44,3 +43,4 @@ Progress: 10428 / 37897
 - `2023-08-23T16:46:19Z` — **Priya Nair**: feat: Add project and task domain models
 - `2023-08-23T17:21:36Z` — **Noah Okonkwo**: Add HR leave policy configuration guide with better error codes
 - `2023-08-23T17:49:09Z` — **Sofia Park**: Expand CRM customer search unit tests
+- `2023-08-23T17:53:08Z` — **Ava Chen**: Add instructor dashboard aggregate queries (#2429)

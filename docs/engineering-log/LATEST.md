@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10428
-- when: 2023-08-23T17:49:09Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 10429
+- when: 2023-08-23T17:53:08Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: test
-- message: Expand CRM customer search unit tests
-- checksum: 209cbcac41c693f8b3654f0b729f96dcb87a40ee70260e07953624b83f63ddf5
+- kind: feat
+- message: Add instructor dashboard aggregate queries (#2429)
+- checksum: 1a0af2f1103721c6207d7102f60a7a487057f5b41ea336f6709763c0e3f94885
