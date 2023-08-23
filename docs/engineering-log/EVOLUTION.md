@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10430 / 37897
+Progress: 10431 / 37897
 
-- `2023-08-22T16:04:09Z` — **Jonah Blake**: feat: Add lead capture and qualification workflow
 - `2023-08-22T16:11:21Z` — **Leo Petrov**: docs: Update API docs for project time entries
 - `2023-08-22T18:04:09Z` — **Elena Rossi**: docs: Add HR leave policy configuration guide
 - `2023-08-22T18:30:23Z` — **Noah Okonkwo**: docs: Document LMS certificate generation rules (#2394)
@@ -44,3 +43,4 @@ Progress: 10430 / 37897
 - `2023-08-23T17:49:09Z` — **Sofia Park**: Expand CRM customer search unit tests
 - `2023-08-23T17:53:08Z` — **Ava Chen**: Add instructor dashboard aggregate queries (#2429)
 - `2023-08-23T19:17:40Z` — **Ava Chen**: fix: Fix CRM search pagination total count in API gateway
+- `2023-08-23T19:51:43Z` — **Ava Chen**: refactor: Extract project permission checks shared helper
