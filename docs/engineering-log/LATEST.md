@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10402
-- when: 2023-08-22T23:25:02Z
+- commit_index: 10403
+- when: 2023-08-23T02:00:39Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add employee profile linked to users in API gateway
-- checksum: fb3a20f38fb5cbdd93cd39ac6f5cdd608aead2d43fb9287b91403201fd6cc48e
+- kind: chore
+- message: Update React Query defaults for stale times
+- checksum: ce43089b0595e6269b2a34aa83bf0952f46038195d584a357ffcf8c83192a27c

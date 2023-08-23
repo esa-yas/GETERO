@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10402 / 37897
+Progress: 10403 / 37897
 
-- `2023-08-21T16:09:46Z` — **Marcus Webb**: chore: Refresh seed data for demo organization
 - `2023-08-21T16:11:01Z` — **Jonah Blake**: Add exam and question bank models
 - `2023-08-21T16:36:21Z` — **Grace Osei**: feat: Add attendance clock-in/out endpoints
 - `2023-08-21T16:50:52Z` — **Grace Osei**: Validate webhook secret length requirements
@@ -44,3 +43,4 @@ Progress: 10402 / 37897
 - `2023-08-22T20:42:43Z` — **Riley Brooks**: chore: Align ESLint rules across packages
 - `2023-08-22T22:23:27Z` — **Noah Okonkwo**: Add leave approval workflow tests (#2401)
 - `2023-08-22T23:25:02Z` — **Noah Okonkwo**: feat: Add employee profile linked to users in API gateway
+- `2023-08-23T02:00:39Z` — **Noah Okonkwo**: Update React Query defaults for stale times
