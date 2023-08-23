@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10413
-- when: 2023-08-23T10:51:58Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 10414
+- when: 2023-08-23T11:26:38Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
 - kind: feat
-- message: Add project and task domain models
-- checksum: 91e7a4955eba917f0a5d2ca0618c89edae819a2501e20587572d0eb56293026b
+- message: feat: Add webhook endpoint registration
+- checksum: 9582f0381a6031a03d94f256cd371b4968d714ec32e0bdf8b59844c929acb9ea
