@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10403
-- when: 2023-08-23T02:00:39Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 10404
+- when: 2023-08-23T05:32:56Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: chore
-- message: Update React Query defaults for stale times
-- checksum: ce43089b0595e6269b2a34aa83bf0952f46038195d584a357ffcf8c83192a27c
+- kind: refactor
+- message: Extract project permission checks shared helper for multi-tenant path
+- checksum: b6d6d3480c75d1f6887ea27929d5e04234da5b626fc5e725437eb838d569ae2c
