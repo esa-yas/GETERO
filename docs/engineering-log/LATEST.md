@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10406
-- when: 2023-08-23T08:09:57Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 10407
+- when: 2023-08-23T08:56:06Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Batch notification inserts for burst events for multi-tenant path
-- checksum: 4690336d314bc25ac13477580809de34b3519bf10d797975fc04b87d2f656180
+- kind: feat
+- message: feat: Add performance review cycle entities
+- checksum: b366e26ef0622f902884570e2658b0cea09b79a1e8db1ee7524ca6ed7777abe9
