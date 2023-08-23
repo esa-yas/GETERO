@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10429
-- when: 2023-08-23T17:53:08Z
+- commit_index: 10430
+- when: 2023-08-23T19:17:40Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: feat
-- message: Add instructor dashboard aggregate queries (#2429)
-- checksum: 1a0af2f1103721c6207d7102f60a7a487057f5b41ea336f6709763c0e3f94885
+- kind: fix
+- message: fix: Fix CRM search pagination total count in API gateway
+- checksum: 840716d7d288ee3cb26d5a052b6f874a41e78ef012820a672f4b0a385330d54d
