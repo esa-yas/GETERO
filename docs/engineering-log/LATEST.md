@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10416
-- when: 2023-08-23T13:11:34Z
+- commit_index: 10417
+- when: 2023-08-23T13:19:25Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add time entry logging API in API gateway
-- checksum: efe8418523d3d6aad36091c80662c10e6e5b369fc0a68067af642ccbd854cf54
+- kind: refactor
+- message: Normalize list DTO mappers across modules with better error codes
+- checksum: dd1d7fdb0e1dce73a6215ad4d2f4de2787714212ff4a072088664507840d8dba
