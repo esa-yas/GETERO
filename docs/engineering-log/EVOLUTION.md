@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10425 / 37897
+Progress: 10426 / 37897
 
-- `2023-08-22T12:10:58Z` — **Ava Chen**: feat: Add leave request approval workflow behind feature flag
 - `2023-08-22T13:26:37Z` — **Amira Hassan**: perf: Cache dashboard KPI partial aggregates after incident review
 - `2023-08-22T14:48:07Z` — **Hannah Lind**: fix: Fix leave balance double-decrement across packages
 - `2023-08-22T15:05:03Z` — **Riley Brooks**: Upgrade Prisma and regenerate client
@@ -44,3 +43,4 @@ Progress: 10425 / 37897
 - `2023-08-23T15:34:15Z` — **Ava Chen**: Fix leave balance double-decrement behind feature flag
 - `2023-08-23T15:45:27Z` — **Priya Nair**: docs: Expand roadmap for education module epics
 - `2023-08-23T16:19:23Z` — **Priya Nair**: chore: Bump Fastify and security-related plugins after incident review
+- `2023-08-23T16:46:19Z` — **Priya Nair**: feat: Add project and task domain models
