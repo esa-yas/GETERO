@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10414
-- when: 2023-08-23T11:26:38Z
+- commit_index: 10415
+- when: 2023-08-23T11:46:30Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add webhook endpoint registration
-- checksum: 9582f0381a6031a03d94f256cd371b4968d714ec32e0bdf8b59844c929acb9ea
+- kind: perf
+- message: perf: Batch notification inserts for burst events
+- checksum: 53a9404d20b83e9f76af503ab37de0967e6c08b21877ea4f6deb65dab64eba32
