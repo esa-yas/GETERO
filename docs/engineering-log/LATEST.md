@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10424
-- when: 2023-08-23T15:45:27Z
+- commit_index: 10425
+- when: 2023-08-23T16:19:23Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Expand roadmap for education module epics
-- checksum: 4d9d52763ae97a0cb3b46f6ce8b40c27867ace5c76079da4ddc37fb50dda0f7d
+- kind: chore
+- message: chore: Bump Fastify and security-related plugins after incident review
+- checksum: b32e2eed1d8a78b39f8ff736569057ff0b9bf08d4cefc871fae0c89ae8ee43d8
