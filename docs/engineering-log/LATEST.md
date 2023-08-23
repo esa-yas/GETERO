@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10433
-- when: 2023-08-23T21:51:48Z
+- commit_index: 10434
+- when: 2023-08-23T22:28:01Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: docs
-- message: Document LMS certificate generation rules in API gateway
-- checksum: 2651c2ef8e067d537080c9b3965fbc4be22bea873e49687b2373a1c26ec3ba31
+- kind: refactor
+- message: Refactor CRM repositories for tenant scoping in API gateway
+- checksum: 1a4d2a405857cba915bdab9ad9c8573d117964682e8531edb93d6dfccfb1fc88
