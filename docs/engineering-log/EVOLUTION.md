@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10432 / 37897
+Progress: 10433 / 37897
 
-- `2023-08-22T18:04:09Z` — **Elena Rossi**: docs: Add HR leave policy configuration guide
 - `2023-08-22T18:30:23Z` — **Noah Okonkwo**: docs: Document LMS certificate generation rules (#2394)
 - `2023-08-22T18:42:08Z` — **Riley Brooks**: Add sprint planning entities
 - `2023-08-22T18:57:00Z` — **Grace Osei**: Normalize list DTO mappers across modules
@@ -44,3 +43,4 @@ Progress: 10432 / 37897
 - `2023-08-23T19:17:40Z` — **Ava Chen**: fix: Fix CRM search pagination total count in API gateway
 - `2023-08-23T19:51:43Z` — **Ava Chen**: refactor: Extract project permission checks shared helper
 - `2023-08-23T20:18:58Z` — **Noah Okonkwo**: Add covering indexes for task board queries across packages
+- `2023-08-23T21:51:48Z` — **Ava Chen**: Document LMS certificate generation rules in API gateway

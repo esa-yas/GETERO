@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10432
-- when: 2023-08-23T20:18:58Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 10433
+- when: 2023-08-23T21:51:48Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: perf
-- message: Add covering indexes for task board queries across packages
-- checksum: 04f000bce16907935dea5b68b79da2b6b182242ed2b6df8bdd158f8e387dfa00
+- kind: docs
+- message: Document LMS certificate generation rules in API gateway
+- checksum: 2651c2ef8e067d537080c9b3965fbc4be22bea873e49687b2373a1c26ec3ba31
