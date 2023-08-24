@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10445
-- when: 2023-08-24T11:01:20Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 10446
+- when: 2023-08-24T11:59:05Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add notification center scaffolding across packages
-- checksum: 36c4767206eafdec9d2c3e31f7308844fd9e37ff5a5569874151a94a93ee0a9e
+- kind: chore
+- message: chore: Refresh seed data for demo organization with better error codes
+- checksum: 7584d6044277a6ea9c6aad411c14c6cbe0fd139b0fe7cf1511c08d7b1bc83022
