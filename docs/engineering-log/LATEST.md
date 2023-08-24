@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10453
-- when: 2023-08-24T15:14:22Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 10454
+- when: 2023-08-24T15:14:42Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add customer communication history notes
-- checksum: d7be4ecf2e69b2b9c7ce4aae0b52ce09320790fa070bb4e24bc3713a1a25aa86
+- kind: docs
+- message: docs: Expand roadmap for education module epics (#2454)
+- checksum: 2ddedd0453eb9fef76d99a7fd3084c8fa6813f1cfd6f12ded46833daff369264

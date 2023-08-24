@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10453 / 37897
+Progress: 10454 / 37897
 
-- `2023-08-23T11:26:38Z` — **Elena Rossi**: feat: Add webhook endpoint registration
 - `2023-08-23T11:46:30Z` — **Elena Rossi**: perf: Batch notification inserts for burst events
 - `2023-08-23T13:11:34Z` — **Elena Rossi**: feat: Add time entry logging API in API gateway
 - `2023-08-23T13:19:25Z` — **Elena Rossi**: Normalize list DTO mappers across modules with better error codes
@@ -44,3 +43,4 @@ Progress: 10453 / 37897
 - `2023-08-24T14:48:52Z` — **Theo Martin**: feat: Add API key management for integrations
 - `2023-08-24T15:01:26Z` — **Kai Nakamura**: fix: Fix CRM search pagination total count across packages
 - `2023-08-24T15:14:22Z` — **Elena Rossi**: feat: Add customer communication history notes
+- `2023-08-24T15:14:42Z` — **Hannah Lind**: docs: Expand roadmap for education module epics (#2454)
