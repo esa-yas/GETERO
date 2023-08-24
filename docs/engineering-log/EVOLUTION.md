@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10466 / 37897
+Progress: 10467 / 37897
 
-- `2023-08-23T17:21:36Z` — **Noah Okonkwo**: Add HR leave policy configuration guide with better error codes
 - `2023-08-23T17:49:09Z` — **Sofia Park**: Expand CRM customer search unit tests
 - `2023-08-23T17:53:08Z` — **Ava Chen**: Add instructor dashboard aggregate queries (#2429)
 - `2023-08-23T19:17:40Z` — **Ava Chen**: fix: Fix CRM search pagination total count in API gateway
@@ -44,3 +43,4 @@ Progress: 10466 / 37897
 - `2023-08-24T20:07:05Z` — **Kai Nakamura**: Add leave request approval workflow
 - `2023-08-24T20:53:00Z` — **Riley Brooks**: feat: Add assignment submission flow behind feature flag
 - `2023-08-24T20:59:54Z` — **Ava Chen**: perf: Improve database indexing strategy for CRM
+- `2023-08-24T21:43:31Z` — **Elena Rossi**: Add API key management for integrations (#2467)
