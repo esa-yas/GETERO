@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10435 / 37897
+Progress: 10436 / 37897
 
-- `2023-08-22T18:57:00Z` — **Grace Osei**: Normalize list DTO mappers across modules
 - `2023-08-22T20:36:36Z` — **Sofia Park**: fix: Fix race condition in notification queue behind feature flag
 - `2023-08-22T20:37:22Z` — **Marcus Webb**: Fix exam attempt score rounding (#2398)
 - `2023-08-22T20:39:38Z` — **Marcus Webb**: refactor: Split HR module into attendance and leave services after incident review
@@ -44,3 +43,4 @@ Progress: 10435 / 37897
 - `2023-08-23T21:51:48Z` — **Ava Chen**: Document LMS certificate generation rules in API gateway
 - `2023-08-23T22:28:01Z` — **Ava Chen**: Refactor CRM repositories for tenant scoping in API gateway
 - `2023-08-24T02:21:10Z` — **Riley Brooks**: refactor: Split HR module into attendance and leave services across packages
+- `2023-08-24T03:55:47Z` — **Riley Brooks**: feat: Add assignment submission flow (#2436)
