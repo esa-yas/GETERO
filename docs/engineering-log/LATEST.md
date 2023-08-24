@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10469
-- when: 2023-08-24T22:25:01Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 10470
+- when: 2023-08-24T22:54:38Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix WebSocket reconnect storm on mobile networks
-- checksum: 3245edb5f68564fcdd19cfec6252fe1ec3f49f6a9185ef64cfb0fde0f8386343
+- kind: feat
+- message: Add milestone tracking for projects for multi-tenant path
+- checksum: 60e1cc4d32cb7a189a71f2c6dadb40eea7155246752b76d74b50fc80e9652337
