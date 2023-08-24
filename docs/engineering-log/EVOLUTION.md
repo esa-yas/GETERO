@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10457 / 37897
+Progress: 10458 / 37897
 
-- `2023-08-23T14:00:56Z` — **Riley Brooks**: feat: Add sales pipeline and stage transitions behind feature flag
 - `2023-08-23T14:03:12Z` — **Kai Nakamura**: docs: Document LMS certificate generation rules behind feature flag
 - `2023-08-23T14:42:02Z` — **Kai Nakamura**: Add lead capture and qualification workflow behind feature flag
 - `2023-08-23T14:44:22Z` — **Priya Nair**: feat: Add notification center scaffolding
@@ -44,3 +43,4 @@ Progress: 10457 / 37897
 - `2023-08-24T15:36:56Z` — **Hannah Lind**: perf: Batch notification inserts for burst events with better error codes
 - `2023-08-24T16:11:35Z` — **Grace Osei**: Expand CRM customer search unit tests across packages
 - `2023-08-24T16:30:26Z` — **Leo Petrov**: feat: Add instructor dashboard aggregate queries in API gateway
+- `2023-08-24T16:39:03Z` — **Ava Chen**: test: Add integration tests for lead conversion for multi-tenant path
