@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10449
-- when: 2023-08-24T14:02:51Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 10450
+- when: 2023-08-24T14:08:09Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add leave approval workflow tests behind feature flag
-- checksum: 576685f732cb557095eae731b6d1f6155218a751573c12a4a064fdf5f3c17440
+- kind: feat
+- message: Add lesson progress tracking after incident review
+- checksum: 48503df2ad24f05b15cd3a0bee0158630dc95f0257897c2c6390d9575975732c
