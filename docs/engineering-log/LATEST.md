@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10443
-- when: 2023-08-24T10:14:48Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 10444
+- when: 2023-08-24T10:35:09Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Upgrade Prisma and regenerate client
-- checksum: 047fa5fd1ca7a56e8eb19a0dd355dbb1a9747b405112600b085ec95aed4eeef0
+- kind: test
+- message: test: Expand CRM customer search unit tests behind feature flag
+- checksum: 31b437944b07772e6b09fc078fcdd651ef7750ccd955f3b137f821d142117e30
