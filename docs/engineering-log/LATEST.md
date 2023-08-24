@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10450
-- when: 2023-08-24T14:08:09Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 10451
+- when: 2023-08-24T14:48:52Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
 - kind: feat
-- message: Add lesson progress tracking after incident review
-- checksum: 48503df2ad24f05b15cd3a0bee0158630dc95f0257897c2c6390d9575975732c
+- message: feat: Add API key management for integrations
+- checksum: be8abf25d02564cb9b93e52bf23cbc595c826436918f6a6630ddc7c1f336b6f5
