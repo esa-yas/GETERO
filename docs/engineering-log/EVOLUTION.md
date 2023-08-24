@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10448 / 37897
+Progress: 10449 / 37897
 
-- `2023-08-23T09:19:15Z` — **Priya Nair**: feat: Add project and task domain models in API gateway
 - `2023-08-23T10:20:31Z` — **Leo Petrov**: security: Enforce tenant isolation on CRM list endpoints
 - `2023-08-23T10:44:41Z` — **Grace Osei**: fix: Fix race condition in notification queue (#2411)
 - `2023-08-23T10:48:45Z` — **Elena Rossi**: Add integration tests for lead conversion
@@ -44,3 +43,4 @@ Progress: 10448 / 37897
 - `2023-08-24T11:59:05Z` — **Hannah Lind**: chore: Refresh seed data for demo organization with better error codes
 - `2023-08-24T12:59:25Z` — **Theo Martin**: feat: Add notification center scaffolding
 - `2023-08-24T13:43:42Z` — **Leo Petrov**: feat: Add exam and question bank models with better error codes
+- `2023-08-24T14:02:51Z` — **Noah Okonkwo**: test: Add leave approval workflow tests behind feature flag
