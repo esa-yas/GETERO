@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10444
-- when: 2023-08-24T10:35:09Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 10445
+- when: 2023-08-24T11:01:20Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: test
-- message: test: Expand CRM customer search unit tests behind feature flag
-- checksum: 31b437944b07772e6b09fc078fcdd651ef7750ccd955f3b137f821d142117e30
+- kind: feat
+- message: feat: Add notification center scaffolding across packages
+- checksum: 36c4767206eafdec9d2c3e31f7308844fd9e37ff5a5569874151a94a93ee0a9e
