@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10461 / 37897
+Progress: 10462 / 37897
 
-- `2023-08-23T14:54:13Z` — **Jonah Blake**: Fix attendance timezone boundary across packages
 - `2023-08-23T15:34:15Z` — **Ava Chen**: Fix leave balance double-decrement behind feature flag
 - `2023-08-23T15:45:27Z` — **Priya Nair**: docs: Expand roadmap for education module epics
 - `2023-08-23T16:19:23Z` — **Priya Nair**: chore: Bump Fastify and security-related plugins after incident review
@@ -44,3 +43,4 @@ Progress: 10461 / 37897
 - `2023-08-24T17:32:35Z` — **Diego Alvarez**: docs: Document LMS certificate generation rules in API gateway
 - `2023-08-24T18:17:43Z` — **Grace Osei**: security: Enforce tenant isolation on CRM list endpoints (#2460)
 - `2023-08-24T19:11:23Z` — **Theo Martin**: fix: Fix CRM search pagination total count after incident review
+- `2023-08-24T19:26:03Z` — **Noah Okonkwo**: fix: Fix sprint date validation when overlapping across packages
