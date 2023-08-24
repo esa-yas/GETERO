@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10451
-- when: 2023-08-24T14:48:52Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 10452
+- when: 2023-08-24T15:01:26Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add API key management for integrations
-- checksum: be8abf25d02564cb9b93e52bf23cbc595c826436918f6a6630ddc7c1f336b6f5
+- kind: fix
+- message: fix: Fix CRM search pagination total count across packages
+- checksum: 12e08e89239e8b40caea891f7966f9f27185ce3159b4290f1bc08fe9f2a03122

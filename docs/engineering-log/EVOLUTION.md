@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10451 / 37897
+Progress: 10452 / 37897
 
-- `2023-08-23T10:48:45Z` — **Elena Rossi**: Add integration tests for lead conversion
 - `2023-08-23T10:51:58Z` — **Kai Nakamura**: Add project and task domain models
 - `2023-08-23T11:26:38Z` — **Elena Rossi**: feat: Add webhook endpoint registration
 - `2023-08-23T11:46:30Z` — **Elena Rossi**: perf: Batch notification inserts for burst events
@@ -44,3 +43,4 @@ Progress: 10451 / 37897
 - `2023-08-24T14:02:51Z` — **Noah Okonkwo**: test: Add leave approval workflow tests behind feature flag
 - `2023-08-24T14:08:09Z` — **Jonah Blake**: Add lesson progress tracking after incident review
 - `2023-08-24T14:48:52Z` — **Theo Martin**: feat: Add API key management for integrations
+- `2023-08-24T15:01:26Z` — **Kai Nakamura**: fix: Fix CRM search pagination total count across packages
