@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10436
-- when: 2023-08-24T03:55:47Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 10437
+- when: 2023-08-24T04:48:09Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add assignment submission flow (#2436)
-- checksum: 2b8926cb7a94035e37ba525d8446963e886548c153fbea70eb3e6d536593cb9e
+- kind: fix
+- message: Fix WebSocket reconnect storm on mobile networks
+- checksum: 8374d152d6f3cb92b06d614928ec4bbe5fab33fa4248a96918a0c7798fb98447
