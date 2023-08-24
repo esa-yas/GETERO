@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10440 / 37897
+Progress: 10441 / 37897
 
-- `2023-08-22T22:23:27Z` — **Noah Okonkwo**: Add leave approval workflow tests (#2401)
 - `2023-08-22T23:25:02Z` — **Noah Okonkwo**: feat: Add employee profile linked to users in API gateway
 - `2023-08-23T02:00:39Z` — **Noah Okonkwo**: Update React Query defaults for stale times
 - `2023-08-23T05:32:56Z` — **Elena Rossi**: Extract project permission checks shared helper for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 10440 / 37897
 - `2023-08-24T07:13:35Z` — **Marcus Webb**: test: Add contract validation schema tests
 - `2023-08-24T08:23:49Z` — **Hannah Lind**: Bump Fastify and security-related plugins
 - `2023-08-24T09:40:39Z` — **Marcus Webb**: docs: Update API docs for project time entries across packages
+- `2023-08-24T10:08:13Z` — **Marcus Webb**: feat: Add Kanban column configuration per project

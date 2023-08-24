@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10440
-- when: 2023-08-24T09:40:39Z
+- commit_index: 10441
+- when: 2023-08-24T10:08:13Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Update API docs for project time entries across packages
-- checksum: ca4f95878787588a75d3bdcdfb6864e4724b92e899bb4469cc6088d16139d001
+- kind: feat
+- message: feat: Add Kanban column configuration per project
+- checksum: ce4c464a34be0cd9774b66ae7410c9ce77e01211e10eed956bc9203ac55ca628
