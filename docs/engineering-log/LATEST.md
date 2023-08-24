@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10446
-- when: 2023-08-24T11:59:05Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 10447
+- when: 2023-08-24T12:59:25Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Refresh seed data for demo organization with better error codes
-- checksum: 7584d6044277a6ea9c6aad411c14c6cbe0fd139b0fe7cf1511c08d7b1bc83022
+- kind: feat
+- message: feat: Add notification center scaffolding
+- checksum: 951b0846523cd2ffbf68996a7251fb2f900eb3f83ba63bffb5868a69793d1ff1
