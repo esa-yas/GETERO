@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10459 / 37897
+Progress: 10460 / 37897
 
-- `2023-08-23T14:42:02Z` — **Kai Nakamura**: Add lead capture and qualification workflow behind feature flag
 - `2023-08-23T14:44:22Z` — **Priya Nair**: feat: Add notification center scaffolding
 - `2023-08-23T14:54:13Z` — **Jonah Blake**: Fix attendance timezone boundary across packages
 - `2023-08-23T15:34:15Z` — **Ava Chen**: Fix leave balance double-decrement behind feature flag
@@ -44,3 +43,4 @@ Progress: 10459 / 37897
 - `2023-08-24T16:30:26Z` — **Leo Petrov**: feat: Add instructor dashboard aggregate queries in API gateway
 - `2023-08-24T16:39:03Z` — **Ava Chen**: test: Add integration tests for lead conversion for multi-tenant path
 - `2023-08-24T17:32:35Z` — **Diego Alvarez**: docs: Document LMS certificate generation rules in API gateway
+- `2023-08-24T18:17:43Z` — **Grace Osei**: security: Enforce tenant isolation on CRM list endpoints (#2460)
