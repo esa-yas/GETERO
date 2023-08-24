@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10441
-- when: 2023-08-24T10:08:13Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 10442
+- when: 2023-08-24T10:11:25Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add Kanban column configuration per project
-- checksum: ce4c464a34be0cd9774b66ae7410c9ce77e01211e10eed956bc9203ac55ca628
+- kind: refactor
+- message: refactor: Split HR module into attendance and leave services across packages
+- checksum: 32b5e8a6d1be533cbcbb404d38333da4317791a136ba223781ef838cca258801
