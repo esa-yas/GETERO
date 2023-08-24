@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10465
-- when: 2023-08-24T20:53:00Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 10466
+- when: 2023-08-24T20:59:54Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add assignment submission flow behind feature flag
-- checksum: db1c73735beaaa1f8358eb0ab845ecf6a89535e817f7a499ca4a31a9eb3f6c7c
+- kind: perf
+- message: perf: Improve database indexing strategy for CRM
+- checksum: 0b47d1d7ddd33513797bac8a998d56de87868af553fc3af938c3458a6a54b5a8
