@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10439
-- when: 2023-08-24T08:23:49Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 10440
+- when: 2023-08-24T09:40:39Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: chore
-- message: Bump Fastify and security-related plugins
-- checksum: 40f8b14e342c094550e5815fa0d77f1bd1600ea0db88b03470f3aebeaaa26fff
+- kind: docs
+- message: docs: Update API docs for project time entries across packages
+- checksum: ca4f95878787588a75d3bdcdfb6864e4724b92e899bb4469cc6088d16139d001
