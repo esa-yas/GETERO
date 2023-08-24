@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10454
-- when: 2023-08-24T15:14:42Z
+- commit_index: 10455
+- when: 2023-08-24T15:36:56Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Expand roadmap for education module epics (#2454)
-- checksum: 2ddedd0453eb9fef76d99a7fd3084c8fa6813f1cfd6f12ded46833daff369264
+- kind: perf
+- message: perf: Batch notification inserts for burst events with better error codes
+- checksum: fe9d64b7b6c8a9da32cfde2dd5af299c94ce6fb987adef9f405618b4cdcf355d
