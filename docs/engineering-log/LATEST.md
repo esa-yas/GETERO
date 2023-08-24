@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10438
-- when: 2023-08-24T07:13:35Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 10439
+- when: 2023-08-24T08:23:49Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add contract validation schema tests
-- checksum: f25f8ccd4e595b51d0093000fb4314e6e4d685ad25d2ef74572b89df1df9d6cd
+- kind: chore
+- message: Bump Fastify and security-related plugins
+- checksum: 40f8b14e342c094550e5815fa0d77f1bd1600ea0db88b03470f3aebeaaa26fff
