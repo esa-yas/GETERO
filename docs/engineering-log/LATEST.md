@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10470
-- when: 2023-08-24T22:54:38Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 10471
+- when: 2023-08-25T00:05:29Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: feat
-- message: Add milestone tracking for projects for multi-tenant path
-- checksum: 60e1cc4d32cb7a189a71f2c6dadb40eea7155246752b76d74b50fc80e9652337
+- kind: docs
+- message: docs: Document CRM pipeline stage contracts after incident review
+- checksum: 61ed060ccf8ad04c0a82355d295f1d2b647c132b7f6e58982b8f63ee285d844f
