@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10487
-- when: 2023-08-25T08:26:56Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 10488
+- when: 2023-08-25T09:05:32Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: security
-- message: security: Enforce tenant isolation on CRM list endpoints
-- checksum: 222d3adbc604d8bf606f9cf81c501a5bd9bb9a02fc1f1aea42572c74d0af18cc
+- kind: refactor
+- message: Refactor CRM repositories for tenant scoping for multi-tenant path
+- checksum: f2476b76eb9728f168bdbdbe9e82193b8c73fea4d33545a4efbbd3d5a94f5420
