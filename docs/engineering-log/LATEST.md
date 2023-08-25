@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10495
-- when: 2023-08-25T16:05:55Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 10496
+- when: 2023-08-25T16:12:08Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix file upload MIME allowlist bypass for multi-tenant path
-- checksum: c236e053d48140f83b172a3848492f1c904b52a3bc48b0835b93e8995305e8be
+- kind: security
+- message: security: Add signed URL pattern for file downloads across packages
+- checksum: 1243774a4ec4d1cd8f06d549bb84b48ee32ce5bde9af7290716f0e86e893172e
