@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10474
-- when: 2023-08-25T01:46:29Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 10475
+- when: 2023-08-25T02:17:11Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: security
-- message: security: Audit log permission grant/revoke events for multi-tenant path
-- checksum: 4338adfe53cb79a8c00022fb9d1ffbe8de9d931fdd358cc7be57e84c2be1d73d
+- kind: docs
+- message: Add HR leave policy configuration guide across packages
+- checksum: ba6981186a42da9eca9f58371dd97d3669af0253c6e5187193abbd81e8af31fe
