@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10473
-- when: 2023-08-25T01:25:41Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 10474
+- when: 2023-08-25T01:46:29Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix CRM search pagination total count in API gateway
-- checksum: 5a8cf7d6a210820f2e8d8f07621dede0b9a2e849319ac553d90a7cb47d719d69
+- kind: security
+- message: security: Audit log permission grant/revoke events for multi-tenant path
+- checksum: 4338adfe53cb79a8c00022fb9d1ffbe8de9d931fdd358cc7be57e84c2be1d73d
