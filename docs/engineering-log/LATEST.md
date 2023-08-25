@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10500
-- when: 2023-08-25T20:21:03Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 10501
+- when: 2023-08-25T20:34:18Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: refactor
-- message: Simplify LMS progress calculation pipeline
-- checksum: 54f6af0cdf99a89ca0583d0f34909c2a5a5d2168247ad35c5015f5fcaf533b35
+- kind: fix
+- message: fix: Fix attendance timezone boundary
+- checksum: 0d262a6f0070555ad5044e7dda47473aab6159957355878fcf9158d58bf93f26
