@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10497 / 37897
+Progress: 10498 / 37897
 
-- `2023-08-24T16:39:03Z` — **Ava Chen**: test: Add integration tests for lead conversion for multi-tenant path
 - `2023-08-24T17:32:35Z` — **Diego Alvarez**: docs: Document LMS certificate generation rules in API gateway
 - `2023-08-24T18:17:43Z` — **Grace Osei**: security: Enforce tenant isolation on CRM list endpoints (#2460)
 - `2023-08-24T19:11:23Z` — **Theo Martin**: fix: Fix CRM search pagination total count after incident review
@@ -44,3 +43,4 @@ Progress: 10497 / 37897
 - `2023-08-25T16:05:55Z` — **Grace Osei**: fix: Fix file upload MIME allowlist bypass for multi-tenant path
 - `2023-08-25T16:12:08Z` — **Priya Nair**: security: Add signed URL pattern for file downloads across packages
 - `2023-08-25T17:10:34Z` — **Diego Alvarez**: feat: Add exam and question bank models across packages
+- `2023-08-25T17:55:38Z` — **Sofia Park**: Improve database indexing strategy for CRM behind feature flag
