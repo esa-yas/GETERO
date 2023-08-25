@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10478
-- when: 2023-08-25T03:44:39Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 10479
+- when: 2023-08-25T04:31:55Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Add covering indexes for task board queries
-- checksum: 0d0e2d0b805a4fae8473fb6f2c2ddf50acdc5f7d8206059e00385eb393529591
+- kind: feat
+- message: Add file attachment metadata model after incident review
+- checksum: 59ae3e9de4c8cdd591da5748af37150e3f95c5ea0a2f2bc890494dabd0a76cf0
