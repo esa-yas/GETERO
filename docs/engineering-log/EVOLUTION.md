@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10496 / 37897
+Progress: 10497 / 37897
 
-- `2023-08-24T16:30:26Z` — **Leo Petrov**: feat: Add instructor dashboard aggregate queries in API gateway
 - `2023-08-24T16:39:03Z` — **Ava Chen**: test: Add integration tests for lead conversion for multi-tenant path
 - `2023-08-24T17:32:35Z` — **Diego Alvarez**: docs: Document LMS certificate generation rules in API gateway
 - `2023-08-24T18:17:43Z` — **Grace Osei**: security: Enforce tenant isolation on CRM list endpoints (#2460)
@@ -44,3 +43,4 @@ Progress: 10496 / 37897
 - `2023-08-25T15:09:21Z` — **Diego Alvarez**: fix: Fix sprint date validation when overlapping
 - `2023-08-25T16:05:55Z` — **Grace Osei**: fix: Fix file upload MIME allowlist bypass for multi-tenant path
 - `2023-08-25T16:12:08Z` — **Priya Nair**: security: Add signed URL pattern for file downloads across packages
+- `2023-08-25T17:10:34Z` — **Diego Alvarez**: feat: Add exam and question bank models across packages
