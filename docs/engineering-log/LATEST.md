@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10493
-- when: 2023-08-25T14:23:14Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 10494
+- when: 2023-08-25T15:09:21Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: feat
-- message: Add customer communication history notes with better error codes
-- checksum: 2659888851536ca8b38bc8167503b904a17e6601deb0b2f7fee4bcbd10abbba4
+- kind: fix
+- message: fix: Fix sprint date validation when overlapping
+- checksum: 686b2cb50f31eafc0ffa6a4f411be3a139cd9682a711f2ecee517e441f6d6178
