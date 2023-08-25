@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10488 / 37897
+Progress: 10489 / 37897
 
-- `2023-08-24T14:02:51Z` — **Noah Okonkwo**: test: Add leave approval workflow tests behind feature flag
 - `2023-08-24T14:08:09Z` — **Jonah Blake**: Add lesson progress tracking after incident review
 - `2023-08-24T14:48:52Z` — **Theo Martin**: feat: Add API key management for integrations
 - `2023-08-24T15:01:26Z` — **Kai Nakamura**: fix: Fix CRM search pagination total count across packages
@@ -44,3 +43,4 @@ Progress: 10488 / 37897
 - `2023-08-25T08:25:26Z` — **Priya Nair**: Add employee goals and check-ins in API gateway
 - `2023-08-25T08:26:56Z` — **Kai Nakamura**: security: Enforce tenant isolation on CRM list endpoints
 - `2023-08-25T09:05:32Z` — **Grace Osei**: Refactor CRM repositories for tenant scoping for multi-tenant path
+- `2023-08-25T09:47:32Z` — **Grace Osei**: fix: Fix pipeline stage reorder off-by-one with better error codes
