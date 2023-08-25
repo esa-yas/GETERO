@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10494
-- when: 2023-08-25T15:09:21Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 10495
+- when: 2023-08-25T16:05:55Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
 - kind: fix
-- message: fix: Fix sprint date validation when overlapping
-- checksum: 686b2cb50f31eafc0ffa6a4f411be3a139cd9682a711f2ecee517e441f6d6178
+- message: fix: Fix file upload MIME allowlist bypass for multi-tenant path
+- checksum: c236e053d48140f83b172a3848492f1c904b52a3bc48b0835b93e8995305e8be
