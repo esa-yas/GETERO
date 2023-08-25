@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10501
-- when: 2023-08-25T20:34:18Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 10502
+- when: 2023-08-25T22:04:40Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix attendance timezone boundary
-- checksum: 0d262a6f0070555ad5044e7dda47473aab6159957355878fcf9158d58bf93f26
+- kind: test
+- message: test: Add course enrollment integration coverage in API gateway
+- checksum: 04cfc36625f518a35b726ecef395dbd54ac5be7dbd468e7822510cbbca0f5f4c
