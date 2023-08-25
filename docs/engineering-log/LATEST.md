@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10484
-- when: 2023-08-25T07:56:13Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 10485
+- when: 2023-08-25T08:15:57Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: chore
-- message: Upgrade Prisma and regenerate client across packages
-- checksum: f702ab2e2f13491c2d9a491332b4bf88383875bc7eac0de1598dc8b03f753efd
+- kind: feat
+- message: Add milestone tracking for projects in API gateway
+- checksum: 08850434ae257ebb8381e1d75fe17914698a42f879eb82b83b62582be817423f
