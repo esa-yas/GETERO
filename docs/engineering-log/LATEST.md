@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10479
-- when: 2023-08-25T04:31:55Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 10480
+- when: 2023-08-25T07:08:46Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: feat
-- message: Add file attachment metadata model after incident review
-- checksum: 59ae3e9de4c8cdd591da5748af37150e3f95c5ea0a2f2bc890494dabd0a76cf0
+- kind: docs
+- message: docs: Update API docs for project time entries (#2480)
+- checksum: 08ee17c3dbadece895582512ec002c6c514b707308241811e205d90b5090f30d
