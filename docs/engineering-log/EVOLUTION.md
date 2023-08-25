@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10491 / 37897
+Progress: 10492 / 37897
 
-- `2023-08-24T15:01:26Z` — **Kai Nakamura**: fix: Fix CRM search pagination total count across packages
 - `2023-08-24T15:14:22Z` — **Elena Rossi**: feat: Add customer communication history notes
 - `2023-08-24T15:14:42Z` — **Hannah Lind**: docs: Expand roadmap for education module epics (#2454)
 - `2023-08-24T15:36:56Z` — **Hannah Lind**: perf: Batch notification inserts for burst events with better error codes
@@ -44,3 +43,4 @@ Progress: 10491 / 37897
 - `2023-08-25T09:47:32Z` — **Grace Osei**: fix: Fix pipeline stage reorder off-by-one with better error codes
 - `2023-08-25T10:08:19Z` — **Leo Petrov**: fix: Fix WebSocket reconnect storm on mobile networks
 - `2023-08-25T13:57:27Z` — **Priya Nair**: chore: Refresh seed data for demo organization (#2491)
+- `2023-08-25T14:06:10Z` — **Diego Alvarez**: fix: Fix leave balance double-decrement

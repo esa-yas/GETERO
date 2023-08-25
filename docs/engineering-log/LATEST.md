@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10491
-- when: 2023-08-25T13:57:27Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 10492
+- when: 2023-08-25T14:06:10Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Refresh seed data for demo organization (#2491)
-- checksum: 3b6ae0db9388431bca67c8cf7e04d0496a3ce8cbf281df3d83a6bc5283792e65
+- kind: fix
+- message: fix: Fix leave balance double-decrement
+- checksum: e42fe7c7d52b57501596338630ed3d2c5935d504ff20cb378d1b1bf4fc150d45
