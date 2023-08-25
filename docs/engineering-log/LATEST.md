@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10499
-- when: 2023-08-25T19:45:12Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 10500
+- when: 2023-08-25T20:21:03Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add notification center scaffolding
-- checksum: 580754a4ff51a1f4c658a749c899f1f23209525b4bc071d80153568a461bee62
+- kind: refactor
+- message: Simplify LMS progress calculation pipeline
+- checksum: 54f6af0cdf99a89ca0583d0f34909c2a5a5d2168247ad35c5015f5fcaf533b35
