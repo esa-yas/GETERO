@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10486
-- when: 2023-08-25T08:25:26Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 10487
+- when: 2023-08-25T08:26:56Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: feat
-- message: Add employee goals and check-ins in API gateway
-- checksum: 63bed71c09e0e167894e3bafe041a3688b6a825ee14b4d388bc463b421329e61
+- kind: security
+- message: security: Enforce tenant isolation on CRM list endpoints
+- checksum: 222d3adbc604d8bf606f9cf81c501a5bd9bb9a02fc1f1aea42572c74d0af18cc
