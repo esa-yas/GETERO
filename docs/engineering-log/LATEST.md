@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10516
-- when: 2023-08-26T20:01:39Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 10517
+- when: 2023-08-26T20:49:42Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add lesson progress tracking
-- checksum: 4107a2a22e5fa3f22b2c9321aa084e3e8d03fc3f0eeabab7c64f52c68d0cfaf0
+- kind: security
+- message: security: Enforce tenant isolation on CRM list endpoints for multi-tenant path
+- checksum: fe28cb21b41ca99a852f90b6db665aed70acf777020810cefe5d8aa56739ee32
