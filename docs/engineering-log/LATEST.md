@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10507
-- when: 2023-08-26T09:04:35Z
+- commit_index: 10508
+- when: 2023-08-26T10:57:57Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: security
-- message: Audit log permission grant/revoke events (#2507)
-- checksum: f9a6bdf5fc105bb16b0416ee462be2fb609b47e244e0dc2389e654fee6da4712
+- kind: feat
+- message: Add notification center scaffolding behind feature flag
+- checksum: 308d1f332697d8cf0cc576ebbf543ab47d4e62b5fbb4afd59d276b89e9699a0f
