@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10508
-- when: 2023-08-26T10:57:57Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 10509
+- when: 2023-08-26T14:15:42Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
 - kind: feat
-- message: Add notification center scaffolding behind feature flag
-- checksum: 308d1f332697d8cf0cc576ebbf543ab47d4e62b5fbb4afd59d276b89e9699a0f
+- message: feat: Add employment contract storage model behind feature flag
+- checksum: 61abe3cbea9b55a874934a0cdb738b2fa5933b890bc22c1dc377e454549af3ad
