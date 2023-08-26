@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10505
-- when: 2023-08-26T08:53:42Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 10506
+- when: 2023-08-26T09:00:50Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: docs
-- message: Document CRM pipeline stage contracts for multi-tenant path
-- checksum: 7e82063665287f52fb5fa735698f3132972acb3117c456e9a12b31fcc1f04f10
+- kind: feat
+- message: feat: Add Kanban column configuration per project in API gateway
+- checksum: 08cb90c58728e2057c8014bbdb5d51c08603e1eb99dba2b9e46ce76834864dcd
