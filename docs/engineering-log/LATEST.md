@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10503
-- when: 2023-08-25T23:38:21Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 10504
+- when: 2023-08-26T04:36:43Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Refactor CRM repositories for tenant scoping
-- checksum: 75f4d07f2343b6b7c17a48b476bb4f7181bc5fd043777c1091ba16deefb295e1
+- kind: perf
+- message: perf: Optimize customer search query performance
+- checksum: f1d6e64635cd2bc6656e0a3a6a7ae1d2e601afb4a99e78008268718b3694e10f
