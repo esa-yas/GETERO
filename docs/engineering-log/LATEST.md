@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10512
-- when: 2023-08-26T16:20:54Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 10513
+- when: 2023-08-26T17:17:53Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: perf
-- message: Improve database indexing strategy for CRM across packages
-- checksum: 0c1bb1b5ad6ee5778105f3ce645deeedac023fbc0e7a9ac12e6c39df584c04bc
+- kind: docs
+- message: Update API docs for project time entries after incident review
+- checksum: 8a2c925d50784aa6e932e347ff4aeed4c3b9e088e01dcfaf2f087010013ec243
