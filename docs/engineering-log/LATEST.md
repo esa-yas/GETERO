@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10506
-- when: 2023-08-26T09:00:50Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 10507
+- when: 2023-08-26T09:04:35Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add Kanban column configuration per project in API gateway
-- checksum: 08cb90c58728e2057c8014bbdb5d51c08603e1eb99dba2b9e46ce76834864dcd
+- kind: security
+- message: Audit log permission grant/revoke events (#2507)
+- checksum: f9a6bdf5fc105bb16b0416ee462be2fb609b47e244e0dc2389e654fee6da4712
