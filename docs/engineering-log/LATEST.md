@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10511
-- when: 2023-08-26T16:04:25Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 10512
+- when: 2023-08-26T16:20:54Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix exam attempt score rounding
-- checksum: 815a69a6cbda62614000ba4cc279e3cf9cd8b5a062d49bd75f588d9dc36b8f1d
+- kind: perf
+- message: Improve database indexing strategy for CRM across packages
+- checksum: 0c1bb1b5ad6ee5778105f3ce645deeedac023fbc0e7a9ac12e6c39df584c04bc
