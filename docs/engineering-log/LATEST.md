@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10521
-- when: 2023-08-27T11:13:09Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 10522
+- when: 2023-08-27T12:52:10Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Document LMS certificate generation rules (#2521)
-- checksum: 6b8d8e1ea8cb4479518d0770bbc8b6362df69cdcd4e27d367144ce9ff925e8f2
+- kind: fix
+- message: fix: Fix file upload MIME allowlist bypass
+- checksum: 972b4ab9cc0a890deb580e09ba21aecc000362cb7698c2baa174d4404da4661c
