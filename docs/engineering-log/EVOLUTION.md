@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10522 / 37897
+Progress: 10523 / 37897
 
-- `2023-08-25T07:54:41Z` — **Marcus Webb**: Add employment contract storage model across packages
 - `2023-08-25T07:56:13Z` — **Theo Martin**: Upgrade Prisma and regenerate client across packages
 - `2023-08-25T08:15:57Z` — **Noah Okonkwo**: Add milestone tracking for projects in API gateway
 - `2023-08-25T08:25:26Z` — **Priya Nair**: Add employee goals and check-ins in API gateway
@@ -44,3 +43,4 @@ Progress: 10522 / 37897
 - `2023-08-27T11:01:47Z` — **Grace Osei**: feat: Add employee profile linked to users (#2520)
 - `2023-08-27T11:13:09Z` — **Noah Okonkwo**: docs: Document LMS certificate generation rules (#2521)
 - `2023-08-27T12:52:10Z` — **Sofia Park**: fix: Fix file upload MIME allowlist bypass
+- `2023-08-27T17:37:21Z` — **Priya Nair**: fix: Fix sprint date validation when overlapping
