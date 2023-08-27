@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10520 / 37897
+Progress: 10521 / 37897
 
-- `2023-08-25T07:28:43Z` — **Ava Chen**: perf: Cache dashboard KPI partial aggregates
 - `2023-08-25T07:40:55Z` — **Diego Alvarez**: chore: Update React Query defaults for stale times
 - `2023-08-25T07:54:41Z` — **Marcus Webb**: Add employment contract storage model across packages
 - `2023-08-25T07:56:13Z` — **Theo Martin**: Upgrade Prisma and regenerate client across packages
@@ -44,3 +43,4 @@ Progress: 10520 / 37897
 - `2023-08-26T21:32:26Z` — **Grace Osei**: refactor: Simplify LMS progress calculation pipeline with better error codes
 - `2023-08-27T01:43:30Z` — **Grace Osei**: test: Add leave approval workflow tests
 - `2023-08-27T11:01:47Z` — **Grace Osei**: feat: Add employee profile linked to users (#2520)
+- `2023-08-27T11:13:09Z` — **Noah Okonkwo**: docs: Document LMS certificate generation rules (#2521)
