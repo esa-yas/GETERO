@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10519
-- when: 2023-08-27T01:43:30Z
+- commit_index: 10520
+- when: 2023-08-27T11:01:47Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add leave approval workflow tests
-- checksum: 3e2c449804512674b2792e6d9e0e65d9e50a61bde2b0e91c5e098e8f9d752df5
+- kind: feat
+- message: feat: Add employee profile linked to users (#2520)
+- checksum: f06de6e2b398c582564f70bab8cd423426edf80375aa3943a878c85fe18cb08c
