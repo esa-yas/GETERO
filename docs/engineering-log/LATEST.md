@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10518
-- when: 2023-08-26T21:32:26Z
+- commit_index: 10519
+- when: 2023-08-27T01:43:30Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Simplify LMS progress calculation pipeline with better error codes
-- checksum: 0b86da2a78b7144325c1fa969ea99566c84c4817feb050f9b94aa192005b8d10
+- kind: test
+- message: test: Add leave approval workflow tests
+- checksum: 3e2c449804512674b2792e6d9e0e65d9e50a61bde2b0e91c5e098e8f9d752df5
