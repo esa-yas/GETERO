@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10545
-- when: 2023-08-28T17:38:29Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 10546
+- when: 2023-08-28T18:06:15Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
 - kind: fix
-- message: fix: Fix leave balance double-decrement with better error codes
-- checksum: 739ba838c5f5b055e6c4ac475290ca309186a879d63e79cd477727afa8d7a7d6
+- message: fix: Fix file upload MIME allowlist bypass for multi-tenant path
+- checksum: 5e0cc061567e8ac663f2b7d00b5aff5e03ad39c01f1781ba217bfddc1e12e8c7
