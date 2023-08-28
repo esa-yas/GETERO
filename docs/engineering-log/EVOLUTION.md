@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10532 / 37897
+Progress: 10533 / 37897
 
-- `2023-08-25T14:23:14Z` — **Priya Nair**: Add customer communication history notes with better error codes
 - `2023-08-25T15:09:21Z` — **Diego Alvarez**: fix: Fix sprint date validation when overlapping
 - `2023-08-25T16:05:55Z` — **Grace Osei**: fix: Fix file upload MIME allowlist bypass for multi-tenant path
 - `2023-08-25T16:12:08Z` — **Priya Nair**: security: Add signed URL pattern for file downloads across packages
@@ -44,3 +43,4 @@ Progress: 10532 / 37897
 - `2023-08-28T08:13:36Z` — **Theo Martin**: Reorganize Fastify plugin registration order
 - `2023-08-28T09:11:41Z` — **Noah Okonkwo**: Validate webhook secret length requirements (#2531)
 - `2023-08-28T09:25:14Z` — **Amira Hassan**: Align ESLint rules across packages
+- `2023-08-28T10:11:45Z` — **Riley Brooks**: Restrict role assignment to org admins (#2533)
