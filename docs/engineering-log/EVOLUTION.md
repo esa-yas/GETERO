@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10524 / 37897
+Progress: 10525 / 37897
 
-- `2023-08-25T08:15:57Z` — **Noah Okonkwo**: Add milestone tracking for projects in API gateway
 - `2023-08-25T08:25:26Z` — **Priya Nair**: Add employee goals and check-ins in API gateway
 - `2023-08-25T08:26:56Z` — **Kai Nakamura**: security: Enforce tenant isolation on CRM list endpoints
 - `2023-08-25T09:05:32Z` — **Grace Osei**: Refactor CRM repositories for tenant scoping for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 10524 / 37897
 - `2023-08-27T12:52:10Z` — **Sofia Park**: fix: Fix file upload MIME allowlist bypass
 - `2023-08-27T17:37:21Z` — **Priya Nair**: fix: Fix sprint date validation when overlapping
 - `2023-08-28T00:42:41Z` — **Theo Martin**: feat: Add leave request approval workflow
+- `2023-08-28T02:50:02Z` — **Noah Okonkwo**: Refactor CRM repositories for tenant scoping
