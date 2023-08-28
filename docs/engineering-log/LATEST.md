@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10528
-- when: 2023-08-28T07:18:28Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 10529
+- when: 2023-08-28T07:52:47Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix file upload MIME allowlist bypass
-- checksum: 75044f0b37c272553bf56c0be3ae69561dd8d60a23848585767b0ca2b9200466
+- kind: test
+- message: test: Add course enrollment integration coverage
+- checksum: a3189653ae49ec8754e2d58d8d558dec79b99243aca4640d9def21c357617c4e
