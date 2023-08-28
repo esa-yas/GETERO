@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10537
-- when: 2023-08-28T12:50:31Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 10538
+- when: 2023-08-28T13:25:40Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: docs
-- message: Document CRM pipeline stage contracts behind feature flag
-- checksum: 16d39a96eeb689142c02670aab8ada97a1f508dda07e7c49145141f42d48d98f
+- kind: perf
+- message: perf: Add covering indexes for task board queries (#2538)
+- checksum: 6f2cd3eb215924d99dc4274c9ff527258463b9a83cde0ec48a5bf6b1f75735a9

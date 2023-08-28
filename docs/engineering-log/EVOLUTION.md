@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10537 / 37897
+Progress: 10538 / 37897
 
-- `2023-08-25T17:55:38Z` — **Sofia Park**: Improve database indexing strategy for CRM behind feature flag
 - `2023-08-25T19:45:12Z` — **Hannah Lind**: feat: Add notification center scaffolding
 - `2023-08-25T20:21:03Z` — **Ava Chen**: Simplify LMS progress calculation pipeline
 - `2023-08-25T20:34:18Z` — **Kai Nakamura**: fix: Fix attendance timezone boundary
@@ -44,3 +43,4 @@ Progress: 10537 / 37897
 - `2023-08-28T12:19:09Z` — **Marcus Webb**: test: Add project kanban move regression tests
 - `2023-08-28T12:49:46Z` — **Hannah Lind**: Refresh seed data for demo organization
 - `2023-08-28T12:50:31Z` — **Grace Osei**: Document CRM pipeline stage contracts behind feature flag
+- `2023-08-28T13:25:40Z` — **Priya Nair**: perf: Add covering indexes for task board queries (#2538)
