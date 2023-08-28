@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10527 / 37897
+Progress: 10528 / 37897
 
-- `2023-08-25T09:05:32Z` — **Grace Osei**: Refactor CRM repositories for tenant scoping for multi-tenant path
 - `2023-08-25T09:47:32Z` — **Grace Osei**: fix: Fix pipeline stage reorder off-by-one with better error codes
 - `2023-08-25T10:08:19Z` — **Leo Petrov**: fix: Fix WebSocket reconnect storm on mobile networks
 - `2023-08-25T13:57:27Z` — **Priya Nair**: chore: Refresh seed data for demo organization (#2491)
@@ -44,3 +43,4 @@ Progress: 10527 / 37897
 - `2023-08-28T02:50:02Z` — **Noah Okonkwo**: Refactor CRM repositories for tenant scoping
 - `2023-08-28T05:44:44Z` — **Noah Okonkwo**: Add API key management for integrations in API gateway
 - `2023-08-28T06:50:19Z` — **Sofia Park**: Validate webhook secret length requirements
+- `2023-08-28T07:18:28Z` — **Elena Rossi**: fix: Fix file upload MIME allowlist bypass
