@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10547
-- when: 2023-08-28T18:47:50Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 10548
+- when: 2023-08-28T18:53:21Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Bump Fastify and security-related plugins across packages
-- checksum: 9f4baba2163421ad908c3821cf50793941638cb165af0ff7bf99d1c42c701a8f
+- kind: fix
+- message: Fix leave balance double-decrement (#2548)
+- checksum: c48c40f7da73285678725eb07935f658c854f2c6ed28d20f58c86d777cff1a5a
