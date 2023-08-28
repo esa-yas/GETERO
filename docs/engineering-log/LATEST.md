@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10530
-- when: 2023-08-28T08:13:36Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 10531
+- when: 2023-08-28T09:11:41Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: refactor
-- message: Reorganize Fastify plugin registration order
-- checksum: 1f12fcabd9d9a8a5b8adcf38a65b9f0ec7c232c5667d7879d302ae03bdb216f5
+- kind: security
+- message: Validate webhook secret length requirements (#2531)
+- checksum: b3c0ae6c98dda000c4ddb06f2dc24a28d7ad87e3dd6f45199e4bb7fe5c9d3358
