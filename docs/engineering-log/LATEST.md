@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10533
-- when: 2023-08-28T10:11:45Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 10534
+- when: 2023-08-28T11:37:29Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: security
-- message: Restrict role assignment to org admins (#2533)
-- checksum: dcab8720bda984f7e54ed8c2311b45ecb5f8801ead5fa6ac1a0b297c5c275a83
+- kind: refactor
+- message: refactor: Extract project permission checks shared helper for multi-tenant path
+- checksum: 0d9fb4bddb044f13b833d2306c4bd9661265e4b2eaf356729766f5fbd5a03188
