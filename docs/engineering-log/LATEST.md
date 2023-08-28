@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10531
-- when: 2023-08-28T09:11:41Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 10532
+- when: 2023-08-28T09:25:14Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: security
-- message: Validate webhook secret length requirements (#2531)
-- checksum: b3c0ae6c98dda000c4ddb06f2dc24a28d7ad87e3dd6f45199e4bb7fe5c9d3358
+- kind: chore
+- message: Align ESLint rules across packages
+- checksum: dc9633f81b13fb933dc3b63fe5ba2a5e9dc4650d332ec69d925e836357bd2f55
