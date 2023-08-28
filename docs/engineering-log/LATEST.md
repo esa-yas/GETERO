@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10534
-- when: 2023-08-28T11:37:29Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 10535
+- when: 2023-08-28T12:19:09Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Extract project permission checks shared helper for multi-tenant path
-- checksum: 0d9fb4bddb044f13b833d2306c4bd9661265e4b2eaf356729766f5fbd5a03188
+- kind: test
+- message: test: Add project kanban move regression tests
+- checksum: 6c1093cf0f3f975243bc65a8a6b8235fc1d68b3e5313457c8878a74ba45b25ae
