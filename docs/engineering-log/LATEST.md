@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10553
-- when: 2023-08-28T19:45:22Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 10554
+- when: 2023-08-28T20:42:07Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Refresh seed data for demo organization
-- checksum: 098db3b25bb8bd14eebacd73d4992836e0ddfcb07a6ed16eb2310d9b014d591c
+- kind: feat
+- message: feat: Add opportunity amount forecasting fields
+- checksum: a11d189c50e21eb82d06acb77fa78ae5f78e511aca8396bdb4eee946c6fdbd34

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10553 / 37897
+Progress: 10554 / 37897
 
-- `2023-08-26T17:43:02Z` — **Riley Brooks**: Add leave approval workflow tests after incident review
 - `2023-08-26T18:30:49Z` — **Jonah Blake**: security: Restrict role assignment to org admins in API gateway
 - `2023-08-26T20:01:39Z` — **Riley Brooks**: feat: Add lesson progress tracking
 - `2023-08-26T20:49:42Z` — **Jonah Blake**: security: Enforce tenant isolation on CRM list endpoints for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 10553 / 37897
 - `2023-08-28T19:27:05Z` — **Grace Osei**: fix: Fix soft-deleted customers appearing in search (#2551)
 - `2023-08-28T19:40:03Z` — **Noah Okonkwo**: refactor: Normalize list DTO mappers across modules for multi-tenant path
 - `2023-08-28T19:45:22Z` — **Kai Nakamura**: chore: Refresh seed data for demo organization
+- `2023-08-28T20:42:07Z` — **Noah Okonkwo**: feat: Add opportunity amount forecasting fields
