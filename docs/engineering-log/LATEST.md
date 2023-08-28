@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10544
-- when: 2023-08-28T16:36:08Z
+- commit_index: 10545
+- when: 2023-08-28T17:38:29Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: docs
-- message: Add HR leave policy configuration guide across packages
-- checksum: 17bb57d1586cb9d1b37ab91430833f4716d0f4253e7f43dec1e26db7389a33aa
+- kind: fix
+- message: fix: Fix leave balance double-decrement with better error codes
+- checksum: 739ba838c5f5b055e6c4ac475290ca309186a879d63e79cd477727afa8d7a7d6

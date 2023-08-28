@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10544 / 37897
+Progress: 10545 / 37897
 
-- `2023-08-26T08:53:42Z` — **Sofia Park**: Document CRM pipeline stage contracts for multi-tenant path
 - `2023-08-26T09:00:50Z` — **Priya Nair**: feat: Add Kanban column configuration per project in API gateway
 - `2023-08-26T09:04:35Z` — **Kai Nakamura**: Audit log permission grant/revoke events (#2507)
 - `2023-08-26T10:57:57Z` — **Kai Nakamura**: Add notification center scaffolding behind feature flag
@@ -44,3 +43,4 @@ Progress: 10544 / 37897
 - `2023-08-28T14:52:54Z` — **Leo Petrov**: Split HR module into attendance and leave services
 - `2023-08-28T16:03:06Z` — **Kai Nakamura**: security: Add signed URL pattern for file downloads
 - `2023-08-28T16:36:08Z` — **Kai Nakamura**: Add HR leave policy configuration guide across packages
+- `2023-08-28T17:38:29Z` — **Kai Nakamura**: fix: Fix leave balance double-decrement with better error codes
