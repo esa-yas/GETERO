@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10552
-- when: 2023-08-28T19:40:03Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 10553
+- when: 2023-08-28T19:45:22Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Normalize list DTO mappers across modules for multi-tenant path
-- checksum: 328ddb636294f8b8a1f5f6e7fd496b804d9813d3bb354d8679cab418b147a123
+- kind: chore
+- message: chore: Refresh seed data for demo organization
+- checksum: 098db3b25bb8bd14eebacd73d4992836e0ddfcb07a6ed16eb2310d9b014d591c
