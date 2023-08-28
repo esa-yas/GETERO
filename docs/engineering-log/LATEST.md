@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10548
-- when: 2023-08-28T18:53:21Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 10549
+- when: 2023-08-28T19:00:11Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix leave balance double-decrement (#2548)
-- checksum: c48c40f7da73285678725eb07935f658c854f2c6ed28d20f58c86d777cff1a5a
+- kind: feat
+- message: Add lead capture and qualification workflow in API gateway
+- checksum: 11fc4170c5587f93ba3d922666604619124a9acf5f5d604f7c196834768875b1
