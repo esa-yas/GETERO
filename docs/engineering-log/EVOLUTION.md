@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10535 / 37897
+Progress: 10536 / 37897
 
-- `2023-08-25T16:12:08Z` — **Priya Nair**: security: Add signed URL pattern for file downloads across packages
 - `2023-08-25T17:10:34Z` — **Diego Alvarez**: feat: Add exam and question bank models across packages
 - `2023-08-25T17:55:38Z` — **Sofia Park**: Improve database indexing strategy for CRM behind feature flag
 - `2023-08-25T19:45:12Z` — **Hannah Lind**: feat: Add notification center scaffolding
@@ -44,3 +43,4 @@ Progress: 10535 / 37897
 - `2023-08-28T10:11:45Z` — **Riley Brooks**: Restrict role assignment to org admins (#2533)
 - `2023-08-28T11:37:29Z` — **Theo Martin**: refactor: Extract project permission checks shared helper for multi-tenant path
 - `2023-08-28T12:19:09Z` — **Marcus Webb**: test: Add project kanban move regression tests
+- `2023-08-28T12:49:46Z` — **Hannah Lind**: Refresh seed data for demo organization
