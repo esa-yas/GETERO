@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10568 / 37897
+Progress: 10569 / 37897
 
-- `2023-08-28T07:52:47Z` — **Theo Martin**: test: Add course enrollment integration coverage
 - `2023-08-28T08:13:36Z` — **Theo Martin**: Reorganize Fastify plugin registration order
 - `2023-08-28T09:11:41Z` — **Noah Okonkwo**: Validate webhook secret length requirements (#2531)
 - `2023-08-28T09:25:14Z` — **Amira Hassan**: Align ESLint rules across packages
@@ -44,3 +43,4 @@ Progress: 10568 / 37897
 - `2023-08-29T12:01:41Z` — **Riley Brooks**: Optimize customer search query performance
 - `2023-08-29T12:53:20Z` — **Jonah Blake**: refactor: Refactor CRM repositories for tenant scoping behind feature flag
 - `2023-08-29T13:51:52Z` — **Elena Rossi**: feat: Add sales pipeline and stage transitions
+- `2023-08-29T14:05:41Z` — **Jonah Blake**: docs: Document LMS certificate generation rules in API gateway
