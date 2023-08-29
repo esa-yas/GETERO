@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10558 / 37897
+Progress: 10559 / 37897
 
-- `2023-08-27T01:43:30Z` — **Grace Osei**: test: Add leave approval workflow tests
 - `2023-08-27T11:01:47Z` — **Grace Osei**: feat: Add employee profile linked to users (#2520)
 - `2023-08-27T11:13:09Z` — **Noah Okonkwo**: docs: Document LMS certificate generation rules (#2521)
 - `2023-08-27T12:52:10Z` — **Sofia Park**: fix: Fix file upload MIME allowlist bypass
@@ -44,3 +43,4 @@ Progress: 10558 / 37897
 - `2023-08-29T07:22:54Z` — **Kai Nakamura**: refactor: Refactor CRM repositories for tenant scoping for multi-tenant path
 - `2023-08-29T07:36:57Z` — **Noah Okonkwo**: refactor: Reorganize Fastify plugin registration order in API gateway
 - `2023-08-29T09:17:42Z` — **Elena Rossi**: Update API docs for project time entries after incident review
+- `2023-08-29T09:33:47Z` — **Theo Martin**: Update API docs for project time entries for multi-tenant path
