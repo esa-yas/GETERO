@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10580
-- when: 2023-08-29T18:33:03Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 10581
+- when: 2023-08-29T19:49:14Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: refactor
-- message: Simplify LMS progress calculation pipeline in API gateway
-- checksum: 4d36b4e72c608e83dab588e3690d5dd4bc6ba1972da396ad65b938798f911ab6
+- kind: fix
+- message: Fix WebSocket reconnect storm on mobile networks in API gateway
+- checksum: 38cc9d9a807a33e908bc22477d4365fd23f006aaae01e0581e142a9a6c304d53
