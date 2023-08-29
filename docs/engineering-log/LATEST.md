@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10563
-- when: 2023-08-29T11:14:35Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 10564
+- when: 2023-08-29T11:24:52Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Batch notification inserts for burst events in API gateway
-- checksum: 872f9ebf6b1e5aa3378305c9c50a8c66116391f15a56ecd544cd1c41b8fd6807
+- kind: security
+- message: security: Audit log permission grant/revoke events
+- checksum: ae97ac85fd56596e07619fb78a9fe681102ed281b9e2c3a860752a30b5de0408
