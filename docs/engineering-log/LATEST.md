@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10556
-- when: 2023-08-29T07:22:54Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 10557
+- when: 2023-08-29T07:36:57Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
 - kind: refactor
-- message: refactor: Refactor CRM repositories for tenant scoping for multi-tenant path
-- checksum: e3303215a01a4b9940cbc8d5b9f651052f14f5920fd107738daf9ad9997260bb
+- message: refactor: Reorganize Fastify plugin registration order in API gateway
+- checksum: 8d75b87435f6cc7d68db768ab0a1318b8f0142b755ce2a1f06b132cf21a14f8a
