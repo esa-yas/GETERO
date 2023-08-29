@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10570
-- when: 2023-08-29T14:18:55Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 10571
+- when: 2023-08-29T14:31:46Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add project and task domain models
-- checksum: feef84da1bdcfd1146fc805660d930569433b5cc413d5950c1ee5225b7ad4a52
+- kind: fix
+- message: fix: Fix leave balance double-decrement with better error codes
+- checksum: 2469de892c7afa5392bd583abee84a0dc02e42424201ccaf13df6fa19e60a713
