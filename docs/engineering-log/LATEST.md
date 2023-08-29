@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10565
-- when: 2023-08-29T11:44:35Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 10566
+- when: 2023-08-29T12:01:41Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: chore
-- message: Upgrade Prisma and regenerate client for multi-tenant path
-- checksum: 1bc3d55af00d29fde64f30a99843a6cff497e9f20f6760717cf542431519285d
+- kind: perf
+- message: Optimize customer search query performance
+- checksum: 1d823674e777174c4eaee701851879df2b6e9b2dd1d788b934d86f5f495c8ee4
