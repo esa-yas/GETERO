@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10567
-- when: 2023-08-29T12:53:20Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 10568
+- when: 2023-08-29T13:51:52Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Refactor CRM repositories for tenant scoping behind feature flag
-- checksum: 65a2ee380116480eec984c38eb4a840c5034599207028c9b1f06bd6dd365c752
+- kind: feat
+- message: feat: Add sales pipeline and stage transitions
+- checksum: 256c604e397bd113b94037412221ac722cda45bd705993fcb645f5ad02dec09f
