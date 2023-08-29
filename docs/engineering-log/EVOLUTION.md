@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10572 / 37897
+Progress: 10573 / 37897
 
-- `2023-08-28T10:11:45Z` — **Riley Brooks**: Restrict role assignment to org admins (#2533)
 - `2023-08-28T11:37:29Z` — **Theo Martin**: refactor: Extract project permission checks shared helper for multi-tenant path
 - `2023-08-28T12:19:09Z` — **Marcus Webb**: test: Add project kanban move regression tests
 - `2023-08-28T12:49:46Z` — **Hannah Lind**: Refresh seed data for demo organization
@@ -44,3 +43,4 @@ Progress: 10572 / 37897
 - `2023-08-29T14:18:55Z` — **Leo Petrov**: feat: Add project and task domain models
 - `2023-08-29T14:31:46Z` — **Kai Nakamura**: fix: Fix leave balance double-decrement with better error codes
 - `2023-08-29T14:48:07Z` — **Amira Hassan**: refactor: Reorganize Fastify plugin registration order in API gateway
+- `2023-08-29T15:03:22Z` — **Hannah Lind**: refactor: Normalize list DTO mappers across modules
