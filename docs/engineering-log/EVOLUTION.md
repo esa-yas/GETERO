@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10571 / 37897
+Progress: 10572 / 37897
 
-- `2023-08-28T09:25:14Z` — **Amira Hassan**: Align ESLint rules across packages
 - `2023-08-28T10:11:45Z` — **Riley Brooks**: Restrict role assignment to org admins (#2533)
 - `2023-08-28T11:37:29Z` — **Theo Martin**: refactor: Extract project permission checks shared helper for multi-tenant path
 - `2023-08-28T12:19:09Z` — **Marcus Webb**: test: Add project kanban move regression tests
@@ -44,3 +43,4 @@ Progress: 10571 / 37897
 - `2023-08-29T14:05:41Z` — **Jonah Blake**: docs: Document LMS certificate generation rules in API gateway
 - `2023-08-29T14:18:55Z` — **Leo Petrov**: feat: Add project and task domain models
 - `2023-08-29T14:31:46Z` — **Kai Nakamura**: fix: Fix leave balance double-decrement with better error codes
+- `2023-08-29T14:48:07Z` — **Amira Hassan**: refactor: Reorganize Fastify plugin registration order in API gateway

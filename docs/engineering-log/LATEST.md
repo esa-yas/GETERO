@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10571
-- when: 2023-08-29T14:31:46Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 10572
+- when: 2023-08-29T14:48:07Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix leave balance double-decrement with better error codes
-- checksum: 2469de892c7afa5392bd583abee84a0dc02e42424201ccaf13df6fa19e60a713
+- kind: refactor
+- message: refactor: Reorganize Fastify plugin registration order in API gateway
+- checksum: 5a51f529c7d3c34e4feb610ed1966c3bd65bf428ebea82eb285c1d2d275dfb3a
