@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10581
-- when: 2023-08-29T19:49:14Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 10582
+- when: 2023-08-29T20:02:34Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix WebSocket reconnect storm on mobile networks in API gateway
-- checksum: 38cc9d9a807a33e908bc22477d4365fd23f006aaae01e0581e142a9a6c304d53
+- kind: feat
+- message: feat: Add LMS course and lesson schema with better error codes
+- checksum: f81b6a1c6d9222fd1c0afd90e421206b62f987ec20c602d58c366e46763de140
