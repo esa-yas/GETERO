@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10578
-- when: 2023-08-29T17:28:56Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 10579
+- when: 2023-08-29T18:17:28Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add leave approval workflow tests
-- checksum: e1ea38780874c70d70e5b81f2ae035a297070b59bd420dd61921318afab03083
+- kind: feat
+- message: Add leave request approval workflow for multi-tenant path
+- checksum: 3bacb723a0eaf4a429dbede013e3b7db2c15dc46a306582a6f0d3c4cc5bdb63f
