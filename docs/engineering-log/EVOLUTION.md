@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10583 / 37897
+Progress: 10584 / 37897
 
-- `2023-08-28T16:36:08Z` — **Kai Nakamura**: Add HR leave policy configuration guide across packages
 - `2023-08-28T17:38:29Z` — **Kai Nakamura**: fix: Fix leave balance double-decrement with better error codes
 - `2023-08-28T18:06:15Z` — **Grace Osei**: fix: Fix file upload MIME allowlist bypass for multi-tenant path
 - `2023-08-28T18:47:50Z` — **Sofia Park**: chore: Bump Fastify and security-related plugins across packages
@@ -44,3 +43,4 @@ Progress: 10583 / 37897
 - `2023-08-29T19:49:14Z` — **Amira Hassan**: Fix WebSocket reconnect storm on mobile networks in API gateway
 - `2023-08-29T20:02:34Z` — **Marcus Webb**: feat: Add LMS course and lesson schema with better error codes
 - `2023-08-29T20:09:17Z` — **Elena Rossi**: docs: Document LMS certificate generation rules behind feature flag
+- `2023-08-29T20:24:30Z` — **Noah Okonkwo**: Add employee profile linked to users in API gateway
