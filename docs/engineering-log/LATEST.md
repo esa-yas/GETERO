@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10569
-- when: 2023-08-29T14:05:41Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 10570
+- when: 2023-08-29T14:18:55Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Document LMS certificate generation rules in API gateway
-- checksum: d451b690732d724889fd30236878c2c6dfa8cf74cc1ebf0209bae2a65c71e62b
+- kind: feat
+- message: feat: Add project and task domain models
+- checksum: feef84da1bdcfd1146fc805660d930569433b5cc413d5950c1ee5225b7ad4a52
