@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10582
-- when: 2023-08-29T20:02:34Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 10583
+- when: 2023-08-29T20:09:17Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add LMS course and lesson schema with better error codes
-- checksum: f81b6a1c6d9222fd1c0afd90e421206b62f987ec20c602d58c366e46763de140
+- kind: docs
+- message: docs: Document LMS certificate generation rules behind feature flag
+- checksum: f15cd65ed086afb6d69f7722ba3418ad55eb68c7d111b78fcf4ea8af7406a261
