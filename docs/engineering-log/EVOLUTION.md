@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10555 / 37897
+Progress: 10556 / 37897
 
-- `2023-08-26T20:01:39Z` — **Riley Brooks**: feat: Add lesson progress tracking
 - `2023-08-26T20:49:42Z` — **Jonah Blake**: security: Enforce tenant isolation on CRM list endpoints for multi-tenant path
 - `2023-08-26T21:32:26Z` — **Grace Osei**: refactor: Simplify LMS progress calculation pipeline with better error codes
 - `2023-08-27T01:43:30Z` — **Grace Osei**: test: Add leave approval workflow tests
@@ -44,3 +43,4 @@ Progress: 10555 / 37897
 - `2023-08-28T19:45:22Z` — **Kai Nakamura**: chore: Refresh seed data for demo organization
 - `2023-08-28T20:42:07Z` — **Noah Okonkwo**: feat: Add opportunity amount forecasting fields
 - `2023-08-29T05:45:17Z` — **Elena Rossi**: feat: Add time entry logging API after incident review
+- `2023-08-29T07:22:54Z` — **Kai Nakamura**: refactor: Refactor CRM repositories for tenant scoping for multi-tenant path

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10555
-- when: 2023-08-29T05:45:17Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 10556
+- when: 2023-08-29T07:22:54Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add time entry logging API after incident review
-- checksum: 9d4fea13015e7198e1e067657ef0618abcfb7d4531527f08251160693e2d6b60
+- kind: refactor
+- message: refactor: Refactor CRM repositories for tenant scoping for multi-tenant path
+- checksum: e3303215a01a4b9940cbc8d5b9f651052f14f5920fd107738daf9ad9997260bb
