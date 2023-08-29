@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10574 / 37897
+Progress: 10575 / 37897
 
-- `2023-08-28T12:19:09Z` — **Marcus Webb**: test: Add project kanban move regression tests
 - `2023-08-28T12:49:46Z` — **Hannah Lind**: Refresh seed data for demo organization
 - `2023-08-28T12:50:31Z` — **Grace Osei**: Document CRM pipeline stage contracts behind feature flag
 - `2023-08-28T13:25:40Z` — **Priya Nair**: perf: Add covering indexes for task board queries (#2538)
@@ -44,3 +43,4 @@ Progress: 10574 / 37897
 - `2023-08-29T14:48:07Z` — **Amira Hassan**: refactor: Reorganize Fastify plugin registration order in API gateway
 - `2023-08-29T15:03:22Z` — **Hannah Lind**: refactor: Normalize list DTO mappers across modules
 - `2023-08-29T16:14:29Z` — **Noah Okonkwo**: Add leave approval workflow tests in API gateway
+- `2023-08-29T16:22:06Z` — **Theo Martin**: fix: Fix course enrollment capacity race
