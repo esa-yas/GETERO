@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10559 / 37897
+Progress: 10560 / 37897
 
-- `2023-08-27T11:01:47Z` — **Grace Osei**: feat: Add employee profile linked to users (#2520)
 - `2023-08-27T11:13:09Z` — **Noah Okonkwo**: docs: Document LMS certificate generation rules (#2521)
 - `2023-08-27T12:52:10Z` — **Sofia Park**: fix: Fix file upload MIME allowlist bypass
 - `2023-08-27T17:37:21Z` — **Priya Nair**: fix: Fix sprint date validation when overlapping
@@ -44,3 +43,4 @@ Progress: 10559 / 37897
 - `2023-08-29T07:36:57Z` — **Noah Okonkwo**: refactor: Reorganize Fastify plugin registration order in API gateway
 - `2023-08-29T09:17:42Z` — **Elena Rossi**: Update API docs for project time entries after incident review
 - `2023-08-29T09:33:47Z` — **Theo Martin**: Update API docs for project time entries for multi-tenant path
+- `2023-08-29T09:55:38Z` — **Jonah Blake**: fix: Fix leave balance double-decrement
