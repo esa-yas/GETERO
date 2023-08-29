@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10575
-- when: 2023-08-29T16:22:06Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 10576
+- when: 2023-08-29T16:37:04Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix course enrollment capacity race
-- checksum: f848c6125d9da59023f6eac3532e0aba3873e25889b157a701c0cce121dd6153
+- kind: feat
+- message: feat: Add learning path composition for multi-tenant path
+- checksum: 8909356a8e9dc6fed88db7d64f3ba968740ee2fcf7d05aa066115028dc4ae7f1
