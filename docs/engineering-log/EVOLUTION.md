@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10614 / 37897
+Progress: 10615 / 37897
 
-- `2023-08-29T16:22:06Z` — **Theo Martin**: fix: Fix course enrollment capacity race
 - `2023-08-29T16:37:04Z` — **Ava Chen**: feat: Add learning path composition for multi-tenant path
 - `2023-08-29T16:55:18Z` — **Kai Nakamura**: Validate webhook secret length requirements
 - `2023-08-29T17:28:56Z` — **Priya Nair**: test: Add leave approval workflow tests
@@ -44,3 +43,4 @@ Progress: 10614 / 37897
 - `2023-08-30T17:33:25Z` — **Kai Nakamura**: Add signed URL pattern for file downloads (#2612)
 - `2023-08-30T17:57:54Z` — **Kai Nakamura**: feat: Add instructor dashboard aggregate queries across packages
 - `2023-08-30T18:30:24Z` — **Kai Nakamura**: chore: Bump Fastify and security-related plugins in API gateway
+- `2023-08-30T19:04:30Z` — **Marcus Webb**: fix: Fix task assignee unique constraint clash across packages
