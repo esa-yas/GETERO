@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10586
-- when: 2023-08-30T07:00:01Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 10587
+- when: 2023-08-30T07:10:51Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add sprint planning entities
-- checksum: 66a5ccf731cac658231ae8c5d059203c56c43cf5ac0554af5870cda6e8a3a0ad
+- message: feat: Add project and task domain models for multi-tenant path
+- checksum: d16b0bdec7b6e1be02fb92b693cb7e584b047b2e102fca8456659e4d8900287b
