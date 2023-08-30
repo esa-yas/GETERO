@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10607 / 37897
+Progress: 10608 / 37897
 
-- `2023-08-29T13:51:52Z` — **Elena Rossi**: feat: Add sales pipeline and stage transitions
 - `2023-08-29T14:05:41Z` — **Jonah Blake**: docs: Document LMS certificate generation rules in API gateway
 - `2023-08-29T14:18:55Z` — **Leo Petrov**: feat: Add project and task domain models
 - `2023-08-29T14:31:46Z` — **Kai Nakamura**: fix: Fix leave balance double-decrement with better error codes
@@ -44,3 +43,4 @@ Progress: 10607 / 37897
 - `2023-08-30T15:07:02Z` — **Jonah Blake**: feat: Add notification center scaffolding across packages
 - `2023-08-30T15:07:12Z` — **Amira Hassan**: Add attendance clock-in/out endpoints
 - `2023-08-30T15:16:57Z` — **Leo Petrov**: Expand roadmap for education module epics (#2607)
+- `2023-08-30T15:25:40Z` — **Priya Nair**: Simplify LMS progress calculation pipeline (#2608)
