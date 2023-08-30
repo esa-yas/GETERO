@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10585
-- when: 2023-08-30T06:03:30Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 10586
+- when: 2023-08-30T07:00:01Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Bump Fastify and security-related plugins after incident review
-- checksum: f1ab4e6146e4f5c9afeca1bb8d13952224850d35a6083b90b4dc3ea173f36b60
+- kind: feat
+- message: feat: Add sprint planning entities
+- checksum: 66a5ccf731cac658231ae8c5d059203c56c43cf5ac0554af5870cda6e8a3a0ad
