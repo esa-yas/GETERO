@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10584
-- when: 2023-08-29T20:24:30Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 10585
+- when: 2023-08-30T06:03:30Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: feat
-- message: Add employee profile linked to users in API gateway
-- checksum: 803410d124e515e43ae49aad8e43cfb451a93039afdcc63f6496bae4bf2c7785
+- kind: chore
+- message: chore: Bump Fastify and security-related plugins after incident review
+- checksum: f1ab4e6146e4f5c9afeca1bb8d13952224850d35a6083b90b4dc3ea173f36b60
