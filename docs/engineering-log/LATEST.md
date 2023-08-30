@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10616
-- when: 2023-08-30T19:22:13Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 10617
+- when: 2023-08-30T20:16:16Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Refresh seed data for demo organization after incident review
-- checksum: 4c3e0df25bf5341e450dacbb4dc0acaca2bd43f265323486ab851ab885460327
+- kind: perf
+- message: perf: Optimize customer search query performance (#2617)
+- checksum: ef8d112cd4eec3b047c406e2300c630cb3728a3c55fff5ad4a7a32ce750ebce0
