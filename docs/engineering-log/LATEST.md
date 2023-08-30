@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10591
-- when: 2023-08-30T09:28:01Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 10592
+- when: 2023-08-30T09:56:39Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: perf
-- message: Add covering indexes for task board queries after incident review
-- checksum: c489b0a57f82491616dea8d162d4fdd399fcfd270d6dc002e95388cfcfc186e3
+- kind: refactor
+- message: Extract project permission checks shared helper across packages
+- checksum: 21d639c631eda83468139471d6b96375a56a9ce82e5a2ff0e46e9aaff0fd80ad
