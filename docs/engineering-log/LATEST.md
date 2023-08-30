@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10588
-- when: 2023-08-30T08:42:17Z
+- commit_index: 10589
+- when: 2023-08-30T08:44:55Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: feat
-- message: Add webhook endpoint registration across packages
-- checksum: 49d4858494b4e67d11b864452f69277f790c8107b87dbd5cf40badf2986e0cbc
+- kind: perf
+- message: Batch notification inserts for burst events with better error codes
+- checksum: c6bc8e5d762d4af19e7a36044a73ca09f99db00b13397ca1e3e9ff9ee523fd3d
