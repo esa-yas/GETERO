@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10602
-- when: 2023-08-30T14:20:37Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 10603
+- when: 2023-08-30T14:22:47Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix sprint date validation when overlapping
-- checksum: cab5661c2f9c01512892679e5747bbb6b403586f4f3139aa0d4aa57d1efff13e
+- kind: test
+- message: Add integration tests for lead conversion
+- checksum: 3d25ce050ebd8748344939e53e328ff881d63c1f2bcb8b06a763fa4c199f9ba8
