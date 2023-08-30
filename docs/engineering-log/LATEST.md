@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10613
-- when: 2023-08-30T17:57:54Z
+- commit_index: 10614
+- when: 2023-08-30T18:30:24Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add instructor dashboard aggregate queries across packages
-- checksum: 7f65260b9abcc7a5b0c755500f530250de4ecff675c42a973c7291933ee2ae32
+- kind: chore
+- message: chore: Bump Fastify and security-related plugins in API gateway
+- checksum: eeb2b572920fff17228bbd930c0184fe790b465d7bdf8749832b7c24bc1f53c2
