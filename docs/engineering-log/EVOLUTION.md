@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10592 / 37897
+Progress: 10593 / 37897
 
-- `2023-08-28T19:45:22Z` — **Kai Nakamura**: chore: Refresh seed data for demo organization
 - `2023-08-28T20:42:07Z` — **Noah Okonkwo**: feat: Add opportunity amount forecasting fields
 - `2023-08-29T05:45:17Z` — **Elena Rossi**: feat: Add time entry logging API after incident review
 - `2023-08-29T07:22:54Z` — **Kai Nakamura**: refactor: Refactor CRM repositories for tenant scoping for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 10592 / 37897
 - `2023-08-30T08:54:17Z` — **Marcus Webb**: Expand roadmap for education module epics
 - `2023-08-30T09:28:01Z` — **Marcus Webb**: Add covering indexes for task board queries after incident review
 - `2023-08-30T09:56:39Z` — **Sofia Park**: Extract project permission checks shared helper across packages
+- `2023-08-30T10:24:35Z` — **Marcus Webb**: Add CRM customer profile model behind feature flag
