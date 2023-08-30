@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10604
-- when: 2023-08-30T14:28:54Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 10605
+- when: 2023-08-30T15:07:02Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Batch notification inserts for burst events across packages
-- checksum: e04287cd2feb202a64fffab721fba357ddb0d607e23d9737cf69515745237935
+- kind: feat
+- message: feat: Add notification center scaffolding across packages
+- checksum: f2d70cbff197e9263a9796e6d936d1e3aee662f04166144525667fd17afd0189
