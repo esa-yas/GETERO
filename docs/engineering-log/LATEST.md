@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10619
-- when: 2023-08-30T20:41:08Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 10620
+- when: 2023-08-30T21:17:30Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Improve database indexing strategy for CRM
-- checksum: 16cef68fc308ec6575f9bacadb6bf144553b8850e6801092df3f65af58927f50
+- kind: security
+- message: Add signed URL pattern for file downloads in API gateway
+- checksum: 591eb711bbd65abc7a3d364b2f55ce654e379710a08aa4e4cb4d397530140c57
