@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10589
-- when: 2023-08-30T08:44:55Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 10590
+- when: 2023-08-30T08:54:17Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: perf
-- message: Batch notification inserts for burst events with better error codes
-- checksum: c6bc8e5d762d4af19e7a36044a73ca09f99db00b13397ca1e3e9ff9ee523fd3d
+- kind: docs
+- message: Expand roadmap for education module epics
+- checksum: 811eab232843f2587a8707437b0e43eec3ebb0b3578b353480f4b1f0c7243559
