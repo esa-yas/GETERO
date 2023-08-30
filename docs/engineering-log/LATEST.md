@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10603
-- when: 2023-08-30T14:22:47Z
+- commit_index: 10604
+- when: 2023-08-30T14:28:54Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: test
-- message: Add integration tests for lead conversion
-- checksum: 3d25ce050ebd8748344939e53e328ff881d63c1f2bcb8b06a763fa4c199f9ba8
+- kind: perf
+- message: perf: Batch notification inserts for burst events across packages
+- checksum: e04287cd2feb202a64fffab721fba357ddb0d607e23d9737cf69515745237935
