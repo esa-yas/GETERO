@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10595
-- when: 2023-08-30T11:00:10Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 10596
+- when: 2023-08-30T11:04:26Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: docs
-- message: Expand roadmap for education module epics
-- checksum: c94e224b53ea8dfaef5e4f8975b5baf695d267481e258444f61a4e77a9abaac8
+- kind: feat
+- message: feat: Add opportunity amount forecasting fields
+- checksum: 5906525ab3aa20493f99050125b43b7b5adfb430a0a986224db7ead22c7ab3bb
