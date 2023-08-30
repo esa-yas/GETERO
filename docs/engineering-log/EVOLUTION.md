@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10601 / 37897
+Progress: 10602 / 37897
 
-- `2023-08-29T10:54:53Z` — **Riley Brooks**: perf: Improve database indexing strategy for CRM for multi-tenant path
 - `2023-08-29T11:14:35Z` — **Noah Okonkwo**: perf: Batch notification inserts for burst events in API gateway
 - `2023-08-29T11:24:52Z` — **Kai Nakamura**: security: Audit log permission grant/revoke events
 - `2023-08-29T11:44:35Z` — **Amira Hassan**: Upgrade Prisma and regenerate client for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 10601 / 37897
 - `2023-08-30T13:26:54Z` — **Jonah Blake**: Fix soft-deleted customers appearing in search (#2599)
 - `2023-08-30T13:38:28Z` — **Kai Nakamura**: Fix exam attempt score rounding
 - `2023-08-30T14:12:28Z` — **Kai Nakamura**: fix: Fix attendance timezone boundary
+- `2023-08-30T14:20:37Z` — **Hannah Lind**: Fix sprint date validation when overlapping
