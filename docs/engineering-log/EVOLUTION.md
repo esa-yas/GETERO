@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10620 / 37897
+Progress: 10621 / 37897
 
-- `2023-08-29T19:49:14Z` — **Amira Hassan**: Fix WebSocket reconnect storm on mobile networks in API gateway
 - `2023-08-29T20:02:34Z` — **Marcus Webb**: feat: Add LMS course and lesson schema with better error codes
 - `2023-08-29T20:09:17Z` — **Elena Rossi**: docs: Document LMS certificate generation rules behind feature flag
 - `2023-08-29T20:24:30Z` — **Noah Okonkwo**: Add employee profile linked to users in API gateway
@@ -44,3 +43,4 @@ Progress: 10620 / 37897
 - `2023-08-30T20:25:59Z` — **Riley Brooks**: Fix CRM search pagination total count after incident review
 - `2023-08-30T20:41:08Z` — **Riley Brooks**: perf: Improve database indexing strategy for CRM
 - `2023-08-30T21:17:30Z` — **Hannah Lind**: Add signed URL pattern for file downloads in API gateway
+- `2023-08-30T22:57:05Z` — **Riley Brooks**: feat: Add lesson progress tracking behind feature flag
