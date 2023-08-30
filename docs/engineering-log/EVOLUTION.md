@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10590 / 37897
+Progress: 10591 / 37897
 
-- `2023-08-28T19:27:05Z` — **Grace Osei**: fix: Fix soft-deleted customers appearing in search (#2551)
 - `2023-08-28T19:40:03Z` — **Noah Okonkwo**: refactor: Normalize list DTO mappers across modules for multi-tenant path
 - `2023-08-28T19:45:22Z` — **Kai Nakamura**: chore: Refresh seed data for demo organization
 - `2023-08-28T20:42:07Z` — **Noah Okonkwo**: feat: Add opportunity amount forecasting fields
@@ -44,3 +43,4 @@ Progress: 10590 / 37897
 - `2023-08-30T08:42:17Z` — **Priya Nair**: Add webhook endpoint registration across packages
 - `2023-08-30T08:44:55Z` — **Priya Nair**: Batch notification inserts for burst events with better error codes
 - `2023-08-30T08:54:17Z` — **Marcus Webb**: Expand roadmap for education module epics
+- `2023-08-30T09:28:01Z` — **Marcus Webb**: Add covering indexes for task board queries after incident review

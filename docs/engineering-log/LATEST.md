@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10590
-- when: 2023-08-30T08:54:17Z
+- commit_index: 10591
+- when: 2023-08-30T09:28:01Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: docs
-- message: Expand roadmap for education module epics
-- checksum: 811eab232843f2587a8707437b0e43eec3ebb0b3578b353480f4b1f0c7243559
+- kind: perf
+- message: Add covering indexes for task board queries after incident review
+- checksum: c489b0a57f82491616dea8d162d4fdd399fcfd270d6dc002e95388cfcfc186e3
