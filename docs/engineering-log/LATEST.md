@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10647
-- when: 2023-08-31T21:39:11Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 10648
+- when: 2023-08-31T22:14:58Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Bump Fastify and security-related plugins
-- checksum: 1d8ad159a9a85525a4316f826a4240d7a0bef9c194955512990009b578944b47
+- kind: docs
+- message: Update API docs for project time entries for multi-tenant path
+- checksum: cf69331610cb1abcea7d85dada247bef7e32d80d497e537b94e8c2ca3e3d90fd
