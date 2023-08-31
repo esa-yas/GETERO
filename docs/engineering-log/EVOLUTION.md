@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10641 / 37897
+Progress: 10642 / 37897
 
-- `2023-08-30T14:20:37Z` — **Hannah Lind**: Fix sprint date validation when overlapping
 - `2023-08-30T14:22:47Z` — **Riley Brooks**: Add integration tests for lead conversion
 - `2023-08-30T14:28:54Z` — **Riley Brooks**: perf: Batch notification inserts for burst events across packages
 - `2023-08-30T15:07:02Z` — **Jonah Blake**: feat: Add notification center scaffolding across packages
@@ -44,3 +43,4 @@ Progress: 10641 / 37897
 - `2023-08-31T16:37:44Z` — **Priya Nair**: fix: Fix race condition in notification queue with better error codes
 - `2023-08-31T18:10:17Z` — **Leo Petrov**: Add lead capture and qualification workflow in API gateway
 - `2023-08-31T18:30:52Z` — **Riley Brooks**: test: Expand CRM customer search unit tests across packages
+- `2023-08-31T18:30:56Z` — **Amira Hassan**: fix: Fix pipeline stage reorder off-by-one behind feature flag
