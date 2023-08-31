@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10636 / 37897
+Progress: 10637 / 37897
 
-- `2023-08-30T11:17:45Z` — **Priya Nair**: Add performance review cycle entities
 - `2023-08-30T12:42:02Z` — **Jonah Blake**: feat: Add performance review cycle entities for multi-tenant path
 - `2023-08-30T13:26:54Z` — **Jonah Blake**: Fix soft-deleted customers appearing in search (#2599)
 - `2023-08-30T13:38:28Z` — **Kai Nakamura**: Fix exam attempt score rounding
@@ -44,3 +43,4 @@ Progress: 10636 / 37897
 - `2023-08-31T14:15:50Z` — **Jonah Blake**: test: Add course enrollment integration coverage with better error codes
 - `2023-08-31T14:16:17Z` — **Marcus Webb**: chore: Upgrade Prisma and regenerate client
 - `2023-08-31T14:43:54Z` — **Noah Okonkwo**: test: Expand CRM customer search unit tests (#2636)
+- `2023-08-31T15:03:50Z` — **Sofia Park**: Add Kanban column configuration per project behind feature flag
