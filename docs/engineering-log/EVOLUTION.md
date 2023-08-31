@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10634 / 37897
+Progress: 10635 / 37897
 
-- `2023-08-30T11:00:10Z` — **Jonah Blake**: Expand roadmap for education module epics
 - `2023-08-30T11:04:26Z` — **Ava Chen**: feat: Add opportunity amount forecasting fields
 - `2023-08-30T11:17:45Z` — **Priya Nair**: Add performance review cycle entities
 - `2023-08-30T12:42:02Z` — **Jonah Blake**: feat: Add performance review cycle entities for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 10634 / 37897
 - `2023-08-31T13:07:54Z` — **Elena Rossi**: fix: Fix leave balance double-decrement (#2632)
 - `2023-08-31T14:00:51Z` — **Hannah Lind**: chore: Bump Fastify and security-related plugins with better error codes
 - `2023-08-31T14:15:50Z` — **Jonah Blake**: test: Add course enrollment integration coverage with better error codes
+- `2023-08-31T14:16:17Z` — **Marcus Webb**: chore: Upgrade Prisma and regenerate client

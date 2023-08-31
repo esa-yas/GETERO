@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10634
-- when: 2023-08-31T14:15:50Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 10635
+- when: 2023-08-31T14:16:17Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add course enrollment integration coverage with better error codes
-- checksum: 56fc288d53d10264b1e7c8d87f1e8927c566a3a06760bc292385fb96864ec446
+- kind: chore
+- message: chore: Upgrade Prisma and regenerate client
+- checksum: 7dd35a824569af94b8a33a8a468c5d04c9635de5a918cbc04ce3f7f434e0bb9b
