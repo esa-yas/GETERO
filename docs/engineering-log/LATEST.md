@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10627
-- when: 2023-08-31T08:40:32Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 10628
+- when: 2023-08-31T09:26:12Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: chore
-- message: Bump Fastify and security-related plugins
-- checksum: 00c9351b4399e5e8e9c451826845c3abeaa50bfca8c924d3de79cba5b1c56915
+- kind: feat
+- message: feat: Add skills taxonomy and employee skills behind feature flag
+- checksum: 07d3203925d7923650239745d44ea2ddfe4ce536bb4ee877a943d28b7039bab2
