@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10643
-- when: 2023-08-31T18:38:30Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 10644
+- when: 2023-08-31T18:50:21Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Update API docs for project time entries
-- checksum: 5a1ae6e39c82715eb24dacb950295628cd0f696b873f910da22af797860aff12
+- kind: feat
+- message: feat: Add API key management for integrations behind feature flag
+- checksum: a9c5412c77130a3fdf453f3c62d343581f9bf0a1c719f4e1186e7f31895b3782

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10643 / 37897
+Progress: 10644 / 37897
 
-- `2023-08-30T14:28:54Z` — **Riley Brooks**: perf: Batch notification inserts for burst events across packages
 - `2023-08-30T15:07:02Z` — **Jonah Blake**: feat: Add notification center scaffolding across packages
 - `2023-08-30T15:07:12Z` — **Amira Hassan**: Add attendance clock-in/out endpoints
 - `2023-08-30T15:16:57Z` — **Leo Petrov**: Expand roadmap for education module epics (#2607)
@@ -44,3 +43,4 @@ Progress: 10643 / 37897
 - `2023-08-31T18:30:52Z` — **Riley Brooks**: test: Expand CRM customer search unit tests across packages
 - `2023-08-31T18:30:56Z` — **Amira Hassan**: fix: Fix pipeline stage reorder off-by-one behind feature flag
 - `2023-08-31T18:38:30Z` — **Elena Rossi**: docs: Update API docs for project time entries
+- `2023-08-31T18:50:21Z` — **Ava Chen**: feat: Add API key management for integrations behind feature flag
