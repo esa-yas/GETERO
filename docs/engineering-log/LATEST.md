@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10646
-- when: 2023-08-31T20:09:48Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 10647
+- when: 2023-08-31T21:39:11Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: refactor
-- message: Reorganize Fastify plugin registration order (#2646)
-- checksum: 21b77979ee30702b210a080309d0096bea9cff0a7effb3f7dade16c63ef3196e
+- kind: chore
+- message: chore: Bump Fastify and security-related plugins
+- checksum: 1d8ad159a9a85525a4316f826a4240d7a0bef9c194955512990009b578944b47
