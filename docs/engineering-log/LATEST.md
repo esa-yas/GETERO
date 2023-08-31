@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10639
-- when: 2023-08-31T16:37:44Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 10640
+- when: 2023-08-31T18:10:17Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix race condition in notification queue with better error codes
-- checksum: 1e86f008c5a920dce119a1857669fa3ebe43cdb9eb7800e925ef15db18342db8
+- kind: feat
+- message: Add lead capture and qualification workflow in API gateway
+- checksum: a9f25e29e9ae23aaf966a8ac163689fe77c9afa98a1652677248d601abe08675
