@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10624
-- when: 2023-08-31T07:30:05Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 10625
+- when: 2023-08-31T07:43:39Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Expand roadmap for education module epics
-- checksum: 2f7df1aa0e3669466b67447c6e5b1f21fc01fa84335fedab01534701f80e3f58
+- kind: security
+- message: security: Validate webhook secret length requirements (#2625)
+- checksum: 770083f5a8b0bea019a21677b1c057dd92fcbd7f9e7ecc24a2a330f5bb09d2c6
