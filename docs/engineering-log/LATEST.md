@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10628
-- when: 2023-08-31T09:26:12Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 10629
+- when: 2023-08-31T10:39:25Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add skills taxonomy and employee skills behind feature flag
-- checksum: 07d3203925d7923650239745d44ea2ddfe4ce536bb4ee877a943d28b7039bab2
+- kind: fix
+- message: fix: Fix attendance timezone boundary (#2629)
+- checksum: bf8f4b6478f466df3306916782c29496141fd68ac76af0b15c1bdc1757b48a57

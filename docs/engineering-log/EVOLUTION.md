@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10628 / 37897
+Progress: 10629 / 37897
 
-- `2023-08-30T08:44:55Z` — **Priya Nair**: Batch notification inserts for burst events with better error codes
 - `2023-08-30T08:54:17Z` — **Marcus Webb**: Expand roadmap for education module epics
 - `2023-08-30T09:28:01Z` — **Marcus Webb**: Add covering indexes for task board queries after incident review
 - `2023-08-30T09:56:39Z` — **Sofia Park**: Extract project permission checks shared helper across packages
@@ -44,3 +43,4 @@ Progress: 10628 / 37897
 - `2023-08-31T08:00:15Z` — **Riley Brooks**: Fix leave balance double-decrement (#2626)
 - `2023-08-31T08:40:32Z` — **Riley Brooks**: Bump Fastify and security-related plugins
 - `2023-08-31T09:26:12Z` — **Kai Nakamura**: feat: Add skills taxonomy and employee skills behind feature flag
+- `2023-08-31T10:39:25Z` — **Sofia Park**: fix: Fix attendance timezone boundary (#2629)
