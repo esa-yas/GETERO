@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10625
-- when: 2023-08-31T07:43:39Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 10626
+- when: 2023-08-31T08:00:15Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: security
-- message: security: Validate webhook secret length requirements (#2625)
-- checksum: 770083f5a8b0bea019a21677b1c057dd92fcbd7f9e7ecc24a2a330f5bb09d2c6
+- kind: fix
+- message: Fix leave balance double-decrement (#2626)
+- checksum: 90768297518ba15c5f47907d2fd516e928716484d6d28a5d9405dbaebd76615e
