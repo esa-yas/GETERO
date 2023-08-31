@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10642
-- when: 2023-08-31T18:30:56Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 10643
+- when: 2023-08-31T18:38:30Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix pipeline stage reorder off-by-one behind feature flag
-- checksum: 53f4ce09bc6ee7e9c04c108d75044ec0c9fba91f51f46083ba829929670eb28a
+- kind: docs
+- message: docs: Update API docs for project time entries
+- checksum: 5a1ae6e39c82715eb24dacb950295628cd0f696b873f910da22af797860aff12
