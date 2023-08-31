@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10635
-- when: 2023-08-31T14:16:17Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 10636
+- when: 2023-08-31T14:43:54Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Upgrade Prisma and regenerate client
-- checksum: 7dd35a824569af94b8a33a8a468c5d04c9635de5a918cbc04ce3f7f434e0bb9b
+- kind: test
+- message: test: Expand CRM customer search unit tests (#2636)
+- checksum: 072f676bb163eea1e9012320ec1d992c9f8eb9eed1143023d1e7a230357c0a1e
