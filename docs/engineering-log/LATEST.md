@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10623
-- when: 2023-08-31T05:19:41Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 10624
+- when: 2023-08-31T07:30:05Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: test
-- message: Add contract validation schema tests (#2623)
-- checksum: ab77d28c5030871ff4649dbc63aa9eaafffcfa93fbb5204c99379a4373d0110e
+- kind: docs
+- message: docs: Expand roadmap for education module epics
+- checksum: 2f7df1aa0e3669466b67447c6e5b1f21fc01fa84335fedab01534701f80e3f58
