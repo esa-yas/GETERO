@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10632 / 37897
+Progress: 10633 / 37897
 
-- `2023-08-30T10:24:35Z` — **Marcus Webb**: Add CRM customer profile model behind feature flag
 - `2023-08-30T10:57:03Z` — **Jonah Blake**: Add contract validation schema tests with better error codes
 - `2023-08-30T11:00:10Z` — **Jonah Blake**: Expand roadmap for education module epics
 - `2023-08-30T11:04:26Z` — **Ava Chen**: feat: Add opportunity amount forecasting fields
@@ -44,3 +43,4 @@ Progress: 10632 / 37897
 - `2023-08-31T11:12:59Z` — **Priya Nair**: docs: Document LMS certificate generation rules
 - `2023-08-31T12:07:36Z` — **Kai Nakamura**: Update React Query defaults for stale times
 - `2023-08-31T13:07:54Z` — **Elena Rossi**: fix: Fix leave balance double-decrement (#2632)
+- `2023-08-31T14:00:51Z` — **Hannah Lind**: chore: Bump Fastify and security-related plugins with better error codes
