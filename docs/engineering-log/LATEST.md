@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10638
-- when: 2023-08-31T16:31:19Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 10639
+- when: 2023-08-31T16:37:44Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: feat
-- message: Add LMS course and lesson schema in API gateway
-- checksum: 24dd3cc93acf931f07f4d7c399cbc2d0000c8b47f638bcc12b2563df5976fdab
+- kind: fix
+- message: fix: Fix race condition in notification queue with better error codes
+- checksum: 1e86f008c5a920dce119a1857669fa3ebe43cdb9eb7800e925ef15db18342db8

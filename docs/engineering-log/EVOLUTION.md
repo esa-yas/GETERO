@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10638 / 37897
+Progress: 10639 / 37897
 
-- `2023-08-30T13:26:54Z` — **Jonah Blake**: Fix soft-deleted customers appearing in search (#2599)
 - `2023-08-30T13:38:28Z` — **Kai Nakamura**: Fix exam attempt score rounding
 - `2023-08-30T14:12:28Z` — **Kai Nakamura**: fix: Fix attendance timezone boundary
 - `2023-08-30T14:20:37Z` — **Hannah Lind**: Fix sprint date validation when overlapping
@@ -44,3 +43,4 @@ Progress: 10638 / 37897
 - `2023-08-31T14:43:54Z` — **Noah Okonkwo**: test: Expand CRM customer search unit tests (#2636)
 - `2023-08-31T15:03:50Z` — **Sofia Park**: Add Kanban column configuration per project behind feature flag
 - `2023-08-31T16:31:19Z` — **Ava Chen**: Add LMS course and lesson schema in API gateway
+- `2023-08-31T16:37:44Z` — **Priya Nair**: fix: Fix race condition in notification queue with better error codes
