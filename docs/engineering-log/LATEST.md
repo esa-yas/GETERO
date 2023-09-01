@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10683
-- when: 2023-09-01T20:22:30Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 10684
+- when: 2023-09-01T20:43:01Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add course enrollment integration coverage (#2683)
-- checksum: bc26648014e6e3614a4dfd4cbf2a6bbc1b9d51f525e12967bc434a6cf9ea336e
+- kind: fix
+- message: fix: Fix attendance timezone boundary after incident review
+- checksum: af477fd89ea8a7ae0603e77cdf6ce9bbda89e5fae23ceb2b966aaa80685954af
