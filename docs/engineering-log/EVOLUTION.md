@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10674 / 37897
+Progress: 10675 / 37897
 
-- `2023-08-31T14:16:17Z` — **Marcus Webb**: chore: Upgrade Prisma and regenerate client
 - `2023-08-31T14:43:54Z` — **Noah Okonkwo**: test: Expand CRM customer search unit tests (#2636)
 - `2023-08-31T15:03:50Z` — **Sofia Park**: Add Kanban column configuration per project behind feature flag
 - `2023-08-31T16:31:19Z` — **Ava Chen**: Add LMS course and lesson schema in API gateway
@@ -44,3 +43,4 @@ Progress: 10674 / 37897
 - `2023-09-01T16:07:05Z` — **Sofia Park**: Fix file upload MIME allowlist bypass
 - `2023-09-01T16:12:38Z` — **Sofia Park**: Add leave approval workflow tests with better error codes
 - `2023-09-01T17:13:35Z` — **Marcus Webb**: fix: Fix file upload MIME allowlist bypass (#2674)
+- `2023-09-01T17:16:36Z` — **Kai Nakamura**: docs: Update API docs for project time entries behind feature flag
