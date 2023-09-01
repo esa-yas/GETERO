@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10658
-- when: 2023-09-01T09:22:44Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 10659
+- when: 2023-09-01T10:08:06Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: feat
-- message: Add CRM customer profile model across packages
-- checksum: 41d1ce163dd15b929abf27ee8103c627ac0d0061862b8782bdc0ba2b6327961c
+- kind: fix
+- message: Fix pipeline stage reorder off-by-one (#2659)
+- checksum: a801a4aac68d1de5dcb4cf3e5109f876a79238783a8748f49ab518ab1e0b464d

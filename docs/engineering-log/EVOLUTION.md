@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10658 / 37897
+Progress: 10659 / 37897
 
-- `2023-08-30T20:41:08Z` — **Riley Brooks**: perf: Improve database indexing strategy for CRM
 - `2023-08-30T21:17:30Z` — **Hannah Lind**: Add signed URL pattern for file downloads in API gateway
 - `2023-08-30T22:57:05Z` — **Riley Brooks**: feat: Add lesson progress tracking behind feature flag
 - `2023-08-30T23:38:49Z` — **Sofia Park**: Update React Query defaults for stale times
@@ -44,3 +43,4 @@ Progress: 10658 / 37897
 - `2023-09-01T08:26:46Z` — **Riley Brooks**: feat: Add certificate issuance records
 - `2023-09-01T08:37:26Z` — **Diego Alvarez**: Add leave approval workflow tests
 - `2023-09-01T09:22:44Z` — **Jonah Blake**: Add CRM customer profile model across packages
+- `2023-09-01T10:08:06Z` — **Riley Brooks**: Fix pipeline stage reorder off-by-one (#2659)
