@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10659
-- when: 2023-09-01T10:08:06Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 10660
+- when: 2023-09-01T10:57:35Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
 - kind: fix
-- message: Fix pipeline stage reorder off-by-one (#2659)
-- checksum: a801a4aac68d1de5dcb4cf3e5109f876a79238783a8748f49ab518ab1e0b464d
+- message: Fix exam attempt score rounding (#2660)
+- checksum: 659a728fc36823e536fd4a8773855f94b769a1401d1ea11682d502404a87e098
