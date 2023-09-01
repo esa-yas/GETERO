@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10682
-- when: 2023-09-01T19:27:31Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 10683
+- when: 2023-09-01T20:22:30Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: feat
-- message: Add task comments and mentions after incident review
-- checksum: 72446709b2e7c1d9a608423c8237a9845d72afa7ee11f4d0f981e20d1a1b5570
+- kind: test
+- message: test: Add course enrollment integration coverage (#2683)
+- checksum: bc26648014e6e3614a4dfd4cbf2a6bbc1b9d51f525e12967bc434a6cf9ea336e
