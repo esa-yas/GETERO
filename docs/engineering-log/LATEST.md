@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10675
-- when: 2023-09-01T17:16:36Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 10676
+- when: 2023-09-01T18:34:26Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Update API docs for project time entries behind feature flag
-- checksum: 8cf872e05be74c5b0e8fa705947990b5698ed1f7c4b3ccdf376776c0b7d1e811
+- kind: perf
+- message: Cache dashboard KPI partial aggregates
+- checksum: f6b607b6e0af398c896af1deaeed178e8414dab68f7a8a5b54547ccf765c56e9
