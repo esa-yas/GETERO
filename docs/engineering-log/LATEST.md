@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10662
-- when: 2023-09-01T11:27:56Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 10663
+- when: 2023-09-01T11:44:57Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add learning path composition with better error codes
-- checksum: 5175504852226026271713a7f34dd92a2719027b2854b24f5bcf039919d54fb4
+- message: Add employee profile linked to users (#2663)
+- checksum: 02cada42d5b93bfd16c2a0871ea34c6674776abc5a7fee12d8555de918728dcc
