@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10679 / 37897
+Progress: 10680 / 37897
 
-- `2023-08-31T18:10:17Z` — **Leo Petrov**: Add lead capture and qualification workflow in API gateway
 - `2023-08-31T18:30:52Z` — **Riley Brooks**: test: Expand CRM customer search unit tests across packages
 - `2023-08-31T18:30:56Z` — **Amira Hassan**: fix: Fix pipeline stage reorder off-by-one behind feature flag
 - `2023-08-31T18:38:30Z` — **Elena Rossi**: docs: Update API docs for project time entries
@@ -44,3 +43,4 @@ Progress: 10679 / 37897
 - `2023-09-01T18:49:20Z` — **Elena Rossi**: Fix soft-deleted customers appearing in search (#2677)
 - `2023-09-01T18:49:25Z` — **Elena Rossi**: Add employee goals and check-ins in API gateway
 - `2023-09-01T18:49:59Z` — **Ava Chen**: security: Validate webhook secret length requirements in API gateway
+- `2023-09-01T19:04:08Z` — **Amira Hassan**: feat: Add task comments and mentions
