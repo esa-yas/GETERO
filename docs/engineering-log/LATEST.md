@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10649
-- when: 2023-09-01T01:01:06Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 10650
+- when: 2023-09-01T01:08:23Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: security
-- message: security: Audit log permission grant/revoke events behind feature flag
-- checksum: 73f538e030509a37a5d20826fb0efb8bcc4244e30717398eba2b16af25284c2e
+- kind: chore
+- message: chore: Update React Query defaults for stale times across packages
+- checksum: 43dbea99250125478cf4bd3db72999b3015bcc8b1137aa93ecab173a739fcdd1
