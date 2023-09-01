@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10664
-- when: 2023-09-01T12:14:18Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 10665
+- when: 2023-09-01T12:30:07Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix race condition in notification queue
-- checksum: 5d85dda5e603bb19d28e70fe86de8957c9cbbccd80182eca4e8e344a7bb0647f
+- kind: feat
+- message: Add instructor dashboard aggregate queries with better error codes
+- checksum: 1fc843bd7d509b741ffb80e4c6599d3139ffeb5ffe60b35271683495a13f45c3

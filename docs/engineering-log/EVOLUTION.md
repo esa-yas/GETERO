@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10664 / 37897
+Progress: 10665 / 37897
 
-- `2023-08-31T07:43:39Z` — **Noah Okonkwo**: security: Validate webhook secret length requirements (#2625)
 - `2023-08-31T08:00:15Z` — **Riley Brooks**: Fix leave balance double-decrement (#2626)
 - `2023-08-31T08:40:32Z` — **Riley Brooks**: Bump Fastify and security-related plugins
 - `2023-08-31T09:26:12Z` — **Kai Nakamura**: feat: Add skills taxonomy and employee skills behind feature flag
@@ -44,3 +43,4 @@ Progress: 10664 / 37897
 - `2023-09-01T11:27:56Z` — **Marcus Webb**: feat: Add learning path composition with better error codes
 - `2023-09-01T11:44:57Z` — **Leo Petrov**: Add employee profile linked to users (#2663)
 - `2023-09-01T12:14:18Z` — **Elena Rossi**: Fix race condition in notification queue
+- `2023-09-01T12:30:07Z` — **Marcus Webb**: Add instructor dashboard aggregate queries with better error codes
