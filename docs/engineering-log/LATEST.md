@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10668
-- when: 2023-09-01T14:15:27Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 10669
+- when: 2023-09-01T14:34:31Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
 - kind: feat
-- message: Add customer communication history notes across packages
-- checksum: 120b3f67821f44da969377679a45cec08b7dc9538432bb2b1b02df3319a39837
+- message: feat: Add employee goals and check-ins with better error codes
+- checksum: b7b201f77eb1db0c2f386d9f5ab2a221c149566ad251b19a0c7cbce0e36d90a7
