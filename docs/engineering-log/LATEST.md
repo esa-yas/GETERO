@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10665
-- when: 2023-09-01T12:30:07Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 10666
+- when: 2023-09-01T12:48:37Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: feat
-- message: Add instructor dashboard aggregate queries with better error codes
-- checksum: 1fc843bd7d509b741ffb80e4c6599d3139ffeb5ffe60b35271683495a13f45c3
+- kind: docs
+- message: docs: Document LMS certificate generation rules behind feature flag
+- checksum: 4d4d5f398281b52f1e8ac3e8657cb57586f4486196db644930e29979592a495b
