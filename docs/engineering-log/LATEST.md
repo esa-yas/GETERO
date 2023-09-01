@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10666
-- when: 2023-09-01T12:48:37Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 10667
+- when: 2023-09-01T13:08:58Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Document LMS certificate generation rules behind feature flag
-- checksum: 4d4d5f398281b52f1e8ac3e8657cb57586f4486196db644930e29979592a495b
+- kind: fix
+- message: Fix file upload MIME allowlist bypass (#2667)
+- checksum: 2c1443dcb49d0545dbf111f98b1fa99a9c89b3ffedbec3331ec6577ee904be62

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10666 / 37897
+Progress: 10667 / 37897
 
-- `2023-08-31T08:40:32Z` — **Riley Brooks**: Bump Fastify and security-related plugins
 - `2023-08-31T09:26:12Z` — **Kai Nakamura**: feat: Add skills taxonomy and employee skills behind feature flag
 - `2023-08-31T10:39:25Z` — **Sofia Park**: fix: Fix attendance timezone boundary (#2629)
 - `2023-08-31T11:12:59Z` — **Priya Nair**: docs: Document LMS certificate generation rules
@@ -44,3 +43,4 @@ Progress: 10666 / 37897
 - `2023-09-01T12:14:18Z` — **Elena Rossi**: Fix race condition in notification queue
 - `2023-09-01T12:30:07Z` — **Marcus Webb**: Add instructor dashboard aggregate queries with better error codes
 - `2023-09-01T12:48:37Z` — **Elena Rossi**: docs: Document LMS certificate generation rules behind feature flag
+- `2023-09-01T13:08:58Z` — **Jonah Blake**: Fix file upload MIME allowlist bypass (#2667)
