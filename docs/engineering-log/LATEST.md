@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10661
-- when: 2023-09-01T11:09:35Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 10662
+- when: 2023-09-01T11:27:56Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
 - kind: feat
-- message: Add file attachment metadata model
-- checksum: 1372bf864c7a693c5e7f9326a7cb8426fb860102a8f5c4dcfad451385d661f19
+- message: feat: Add learning path composition with better error codes
+- checksum: 5175504852226026271713a7f34dd92a2719027b2854b24f5bcf039919d54fb4
