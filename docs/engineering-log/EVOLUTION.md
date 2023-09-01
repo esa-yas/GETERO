@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10676 / 37897
+Progress: 10677 / 37897
 
-- `2023-08-31T15:03:50Z` — **Sofia Park**: Add Kanban column configuration per project behind feature flag
 - `2023-08-31T16:31:19Z` — **Ava Chen**: Add LMS course and lesson schema in API gateway
 - `2023-08-31T16:37:44Z` — **Priya Nair**: fix: Fix race condition in notification queue with better error codes
 - `2023-08-31T18:10:17Z` — **Leo Petrov**: Add lead capture and qualification workflow in API gateway
@@ -44,3 +43,4 @@ Progress: 10676 / 37897
 - `2023-09-01T17:13:35Z` — **Marcus Webb**: fix: Fix file upload MIME allowlist bypass (#2674)
 - `2023-09-01T17:16:36Z` — **Kai Nakamura**: docs: Update API docs for project time entries behind feature flag
 - `2023-09-01T18:34:26Z` — **Leo Petrov**: Cache dashboard KPI partial aggregates
+- `2023-09-01T18:49:20Z` — **Elena Rossi**: Fix soft-deleted customers appearing in search (#2677)
