@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10660 / 37897
+Progress: 10661 / 37897
 
-- `2023-08-30T22:57:05Z` — **Riley Brooks**: feat: Add lesson progress tracking behind feature flag
 - `2023-08-30T23:38:49Z` — **Sofia Park**: Update React Query defaults for stale times
 - `2023-08-31T05:19:41Z` — **Elena Rossi**: Add contract validation schema tests (#2623)
 - `2023-08-31T07:30:05Z` — **Jonah Blake**: docs: Expand roadmap for education module epics
@@ -44,3 +43,4 @@ Progress: 10660 / 37897
 - `2023-09-01T09:22:44Z` — **Jonah Blake**: Add CRM customer profile model across packages
 - `2023-09-01T10:08:06Z` — **Riley Brooks**: Fix pipeline stage reorder off-by-one (#2659)
 - `2023-09-01T10:57:35Z` — **Leo Petrov**: Fix exam attempt score rounding (#2660)
+- `2023-09-01T11:09:35Z` — **Leo Petrov**: Add file attachment metadata model
