@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10652
-- when: 2023-09-01T03:07:28Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 10653
+- when: 2023-09-01T03:21:20Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: test
-- message: Add integration tests for lead conversion
-- checksum: 1b360930e0f9eba3e3167fa122c0d2bae1084ca7a6f52128074a39cbf6ed5d90
+- kind: chore
+- message: Align ESLint rules across packages with better error codes
+- checksum: ba626d9019a8ea4084df556815ac8ab916beb52ff28d421e160cf44ee5ef73f6
