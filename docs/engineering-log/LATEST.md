@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10692
-- when: 2023-09-02T16:51:56Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 10693
+- when: 2023-09-02T17:06:20Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: security
-- message: security: Audit log permission grant/revoke events with better error codes
-- checksum: 7137af77c7e339f8ebd4b7fb0fd57e8d2eb61db090fef9452cd8bbf0d6a895de
+- kind: fix
+- message: fix: Fix sprint date validation when overlapping for multi-tenant path
+- checksum: 19f5b915da72256587107260f83f9d0f24afed07ffacf3fcb4d7167d59294014
