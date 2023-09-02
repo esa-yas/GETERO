@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10687
-- when: 2023-09-02T07:05:43Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 10688
+- when: 2023-09-02T08:56:57Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix pipeline stage reorder off-by-one with better error codes
-- checksum: ab9000627baefcf526cd5c12ce0fcdcb74bd2cd746255e364ba03674d2aef2a6
+- kind: perf
+- message: perf: Improve database indexing strategy for CRM after incident review
+- checksum: 5c7b9a8756e8b65fe474067868bcf8647ee4019c7c9048282924067fee6fac0b
