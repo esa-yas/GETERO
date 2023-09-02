@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10686
-- when: 2023-09-01T23:29:43Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 10687
+- when: 2023-09-02T07:05:43Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add employment contract storage model
-- checksum: dc191d5ec93cd9d080ef3833c30d20df3b99ae16f9a52be5097675629a9ea1b1
+- kind: fix
+- message: fix: Fix pipeline stage reorder off-by-one with better error codes
+- checksum: ab9000627baefcf526cd5c12ce0fcdcb74bd2cd746255e364ba03674d2aef2a6
