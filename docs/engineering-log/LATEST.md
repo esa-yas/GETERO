@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10691
-- when: 2023-09-02T16:23:43Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 10692
+- when: 2023-09-02T16:51:56Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: test
-- message: Expand CRM customer search unit tests for multi-tenant path
-- checksum: 21dcabef1df6a8553f4b5703757da9615357630e1fea37e81212fdfa5b501c5d
+- kind: security
+- message: security: Audit log permission grant/revoke events with better error codes
+- checksum: 7137af77c7e339f8ebd4b7fb0fd57e8d2eb61db090fef9452cd8bbf0d6a895de
