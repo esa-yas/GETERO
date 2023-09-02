@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10688
-- when: 2023-09-02T08:56:57Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 10689
+- when: 2023-09-02T09:37:03Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Improve database indexing strategy for CRM after incident review
-- checksum: 5c7b9a8756e8b65fe474067868bcf8647ee4019c7c9048282924067fee6fac0b
+- kind: feat
+- message: feat: Add milestone tracking for projects with better error codes
+- checksum: 7a246b71e7a52a6a3224f8ae5c449290914eedb644c0cb506e3c1cba404692b7
