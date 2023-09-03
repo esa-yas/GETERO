@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10698 / 37897
+Progress: 10699 / 37897
 
-- `2023-09-01T10:08:06Z` — **Riley Brooks**: Fix pipeline stage reorder off-by-one (#2659)
 - `2023-09-01T10:57:35Z` — **Leo Petrov**: Fix exam attempt score rounding (#2660)
 - `2023-09-01T11:09:35Z` — **Leo Petrov**: Add file attachment metadata model
 - `2023-09-01T11:27:56Z` — **Marcus Webb**: feat: Add learning path composition with better error codes
@@ -44,3 +43,4 @@ Progress: 10698 / 37897
 - `2023-09-02T22:26:50Z` — **Kai Nakamura**: feat: Add attendance clock-in/out endpoints behind feature flag
 - `2023-09-03T09:20:53Z` — **Marcus Webb**: Document LMS certificate generation rules across packages
 - `2023-09-03T11:19:29Z` — **Jonah Blake**: Normalize list DTO mappers across modules (#2698)
+- `2023-09-03T14:44:19Z` — **Ava Chen**: Add instructor dashboard aggregate queries across packages

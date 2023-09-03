@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10698
-- when: 2023-09-03T11:19:29Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 10699
+- when: 2023-09-03T14:44:19Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: refactor
-- message: Normalize list DTO mappers across modules (#2698)
-- checksum: 57a1afe6034f6fb5a117e6c35c04f8560e8f0c7eeb0b6159afa50b37471881a2
+- kind: feat
+- message: Add instructor dashboard aggregate queries across packages
+- checksum: da065d8cb502ad3f50ad056a53a73e1b31687f713898bd4fc9e22be3c109855d
