@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10703 / 37897
+Progress: 10704 / 37897
 
-- `2023-09-01T12:14:18Z` — **Elena Rossi**: Fix race condition in notification queue
 - `2023-09-01T12:30:07Z` — **Marcus Webb**: Add instructor dashboard aggregate queries with better error codes
 - `2023-09-01T12:48:37Z` — **Elena Rossi**: docs: Document LMS certificate generation rules behind feature flag
 - `2023-09-01T13:08:58Z` — **Jonah Blake**: Fix file upload MIME allowlist bypass (#2667)
@@ -44,3 +43,4 @@ Progress: 10703 / 37897
 - `2023-09-03T16:37:38Z` — **Kai Nakamura**: test: Expand CRM customer search unit tests
 - `2023-09-03T18:12:31Z` — **Grace Osei**: Align ESLint rules across packages
 - `2023-09-03T19:27:20Z` — **Noah Okonkwo**: Fix exam attempt score rounding with better error codes
+- `2023-09-03T20:05:16Z` — **Riley Brooks**: chore: Refresh seed data for demo organization for multi-tenant path
