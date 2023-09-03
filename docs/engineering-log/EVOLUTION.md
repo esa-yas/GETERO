@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10696 / 37897
+Progress: 10697 / 37897
 
-- `2023-09-01T08:37:26Z` — **Diego Alvarez**: Add leave approval workflow tests
 - `2023-09-01T09:22:44Z` — **Jonah Blake**: Add CRM customer profile model across packages
 - `2023-09-01T10:08:06Z` — **Riley Brooks**: Fix pipeline stage reorder off-by-one (#2659)
 - `2023-09-01T10:57:35Z` — **Leo Petrov**: Fix exam attempt score rounding (#2660)
@@ -44,3 +43,4 @@ Progress: 10696 / 37897
 - `2023-09-02T19:07:18Z` — **Priya Nair**: Add time entry logging API
 - `2023-09-02T19:10:44Z` — **Ava Chen**: Upgrade Prisma and regenerate client behind feature flag
 - `2023-09-02T22:26:50Z` — **Kai Nakamura**: feat: Add attendance clock-in/out endpoints behind feature flag
+- `2023-09-03T09:20:53Z` — **Marcus Webb**: Document LMS certificate generation rules across packages

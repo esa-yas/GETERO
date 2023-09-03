@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10696
-- when: 2023-09-02T22:26:50Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 10697
+- when: 2023-09-03T09:20:53Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add attendance clock-in/out endpoints behind feature flag
-- checksum: 786648625cf92a8ee0c31fe9e381506443ce619aae314c37c7e98065f57294e7
+- kind: docs
+- message: Document LMS certificate generation rules across packages
+- checksum: b8b06170be4850a4bc2256ca6aa421bbe19e436557f65a7ff63149d420a82423
