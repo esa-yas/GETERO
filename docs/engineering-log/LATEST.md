@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10699
-- when: 2023-09-03T14:44:19Z
+- commit_index: 10700
+- when: 2023-09-03T16:17:05Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 1
 - kind: feat
-- message: Add instructor dashboard aggregate queries across packages
-- checksum: da065d8cb502ad3f50ad056a53a73e1b31687f713898bd4fc9e22be3c109855d
+- message: feat: Add skills taxonomy and employee skills with better error codes
+- checksum: d7feaf6925155a4f646c76539a7b689091ffb453eba212d5dcbe7a5ac007156d
