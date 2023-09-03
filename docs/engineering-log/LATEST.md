@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10700
-- when: 2023-09-03T16:17:05Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 10701
+- when: 2023-09-03T16:37:38Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add skills taxonomy and employee skills with better error codes
-- checksum: d7feaf6925155a4f646c76539a7b689091ffb453eba212d5dcbe7a5ac007156d
+- kind: test
+- message: test: Expand CRM customer search unit tests
+- checksum: d9554d3508f7ca6ebefacd987975224c9240cc86285fff03cce79f68a4594480
