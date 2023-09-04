@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10729
-- when: 2023-09-04T16:21:32Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 10730
+- when: 2023-09-04T17:34:25Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add learning path composition with better error codes
-- checksum: 86f40e75dfc742bfdf1dfdd83ef088ee3e8d9e16066b52e1ac123888a5efb7cc
+- kind: security
+- message: security: Validate webhook secret length requirements
+- checksum: 8f6e64f5524e5b6d13ba57149ef1d60c2db159bc3b72f930e1081c58c5019421
