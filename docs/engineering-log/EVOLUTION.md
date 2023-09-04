@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10722 / 37897
+Progress: 10723 / 37897
 
-- `2023-09-01T20:22:30Z` — **Riley Brooks**: test: Add course enrollment integration coverage (#2683)
 - `2023-09-01T20:43:01Z` — **Leo Petrov**: fix: Fix attendance timezone boundary after incident review
 - `2023-09-01T22:54:37Z` — **Diego Alvarez**: Add instructor dashboard aggregate queries across packages
 - `2023-09-01T23:29:43Z` — **Grace Osei**: feat: Add employment contract storage model
@@ -44,3 +43,4 @@ Progress: 10722 / 37897
 - `2023-09-04T13:15:21Z` — **Diego Alvarez**: chore: Align ESLint rules across packages
 - `2023-09-04T13:23:27Z` — **Sofia Park**: Add HR leave policy configuration guide
 - `2023-09-04T13:30:59Z` — **Priya Nair**: feat: Add LMS course and lesson schema across packages
+- `2023-09-04T13:47:29Z` — **Noah Okonkwo**: perf: Batch notification inserts for burst events for multi-tenant path
