@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10707
-- when: 2023-09-04T03:45:14Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 10708
+- when: 2023-09-04T04:26:41Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add deal tracking activity timeline with better error codes
-- checksum: 5200af8a6d1d08361c96a479c0a3075b8e342b2488d0806b35524a8f2cf69a15
+- message: Add employee goals and check-ins across packages
+- checksum: 28d2ce2661fbd8910ad8718764a7c39fe54751addb620a252d482d7b2955ddf5
