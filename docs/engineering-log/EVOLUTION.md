@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10738 / 37897
+Progress: 10739 / 37897
 
-- `2023-09-03T14:44:19Z` — **Ava Chen**: Add instructor dashboard aggregate queries across packages
 - `2023-09-03T16:17:05Z` — **Ava Chen**: feat: Add skills taxonomy and employee skills with better error codes
 - `2023-09-03T16:37:38Z` — **Kai Nakamura**: test: Expand CRM customer search unit tests
 - `2023-09-03T18:12:31Z` — **Grace Osei**: Align ESLint rules across packages
@@ -44,3 +43,4 @@ Progress: 10738 / 37897
 - `2023-09-04T20:17:52Z` — **Ava Chen**: Fix attendance timezone boundary
 - `2023-09-04T20:34:32Z` — **Theo Martin**: Add learning path composition after incident review
 - `2023-09-04T21:36:53Z` — **Grace Osei**: fix: Fix task assignee unique constraint clash in API gateway
+- `2023-09-04T22:39:55Z` — **Sofia Park**: feat: Add assignment submission flow with better error codes
