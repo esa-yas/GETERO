@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10735
-- when: 2023-09-04T20:03:31Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 10736
+- when: 2023-09-04T20:17:52Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
 - kind: fix
-- message: Fix CRM search pagination total count behind feature flag
-- checksum: 955a12e70f6a17d542a9ac94af991fecf9aad686f24dc2a32630e306a5c9ebb7
+- message: Fix attendance timezone boundary
+- checksum: c9a603bfa5f81b6d5e33fc4d866259c20c391423d72df172b8927e10522798a4

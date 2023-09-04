@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10735 / 37897
+Progress: 10736 / 37897
 
-- `2023-09-02T22:26:50Z` — **Kai Nakamura**: feat: Add attendance clock-in/out endpoints behind feature flag
 - `2023-09-03T09:20:53Z` — **Marcus Webb**: Document LMS certificate generation rules across packages
 - `2023-09-03T11:19:29Z` — **Jonah Blake**: Normalize list DTO mappers across modules (#2698)
 - `2023-09-03T14:44:19Z` — **Ava Chen**: Add instructor dashboard aggregate queries across packages
@@ -44,3 +43,4 @@ Progress: 10735 / 37897
 - `2023-09-04T18:38:44Z` — **Hannah Lind**: feat: Add employment contract storage model after incident review
 - `2023-09-04T19:56:00Z` — **Leo Petrov**: test: Add course enrollment integration coverage
 - `2023-09-04T20:03:31Z` — **Theo Martin**: Fix CRM search pagination total count behind feature flag
+- `2023-09-04T20:17:52Z` — **Ava Chen**: Fix attendance timezone boundary
