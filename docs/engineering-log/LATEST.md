@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10717
-- when: 2023-09-04T11:06:08Z
+- commit_index: 10718
+- when: 2023-09-04T11:45:03Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: chore
-- message: Align ESLint rules across packages behind feature flag
-- checksum: 655f44b7b9d72c1eed87ce78029cd6a1839ccebd2c3b6a474c5b73db475aa2a1
+- kind: feat
+- message: Add employee goals and check-ins
+- checksum: 4ea80de8bf3154ebaeaf9640ffac7b9b850f300c0efbaa378b58fd192223f44a
