@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10715
-- when: 2023-09-04T10:38:58Z
+- commit_index: 10716
+- when: 2023-09-04T10:57:54Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: test
-- message: Add contract validation schema tests
-- checksum: f13a573a86f5fa1d1aff10a64c94bfb61e94471c9005c15d168ea2d712085035
+- kind: feat
+- message: Add performance review cycle entities (#2716)
+- checksum: 21ac2a99cfaaa1de55298cf0fca0f17f8afc1a423a1eb7405164666db36c1053
