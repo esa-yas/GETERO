@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10708
-- when: 2023-09-04T04:26:41Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 10709
+- when: 2023-09-04T06:02:14Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: feat
-- message: Add employee goals and check-ins across packages
-- checksum: 28d2ce2661fbd8910ad8718764a7c39fe54751addb620a252d482d7b2955ddf5
+- kind: fix
+- message: fix: Fix pipeline stage reorder off-by-one
+- checksum: 8efb9dd322cdd8baeb98a20c87894a5e6199dfd1ce30ca4c663a62d57872f238
