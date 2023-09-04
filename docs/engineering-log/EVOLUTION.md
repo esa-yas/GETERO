@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10713 / 37897
+Progress: 10714 / 37897
 
-- `2023-09-01T17:13:35Z` — **Marcus Webb**: fix: Fix file upload MIME allowlist bypass (#2674)
 - `2023-09-01T17:16:36Z` — **Kai Nakamura**: docs: Update API docs for project time entries behind feature flag
 - `2023-09-01T18:34:26Z` — **Leo Petrov**: Cache dashboard KPI partial aggregates
 - `2023-09-01T18:49:20Z` — **Elena Rossi**: Fix soft-deleted customers appearing in search (#2677)
@@ -44,3 +43,4 @@ Progress: 10713 / 37897
 - `2023-09-04T07:25:55Z` — **Marcus Webb**: security: Validate webhook secret length requirements
 - `2023-09-04T08:15:34Z` — **Elena Rossi**: feat: Add CRM customer profile model behind feature flag
 - `2023-09-04T09:15:24Z` — **Noah Okonkwo**: Add integration tests for lead conversion with better error codes
+- `2023-09-04T09:49:43Z` — **Leo Petrov**: Add project and task domain models with better error codes
