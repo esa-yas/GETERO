@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10731 / 37897
+Progress: 10732 / 37897
 
-- `2023-09-02T16:51:56Z` — **Elena Rossi**: security: Audit log permission grant/revoke events with better error codes
 - `2023-09-02T17:06:20Z` — **Jonah Blake**: fix: Fix sprint date validation when overlapping for multi-tenant path
 - `2023-09-02T19:07:18Z` — **Priya Nair**: Add time entry logging API
 - `2023-09-02T19:10:44Z` — **Ava Chen**: Upgrade Prisma and regenerate client behind feature flag
@@ -44,3 +43,4 @@ Progress: 10731 / 37897
 - `2023-09-04T16:21:32Z` — **Diego Alvarez**: feat: Add learning path composition with better error codes
 - `2023-09-04T17:34:25Z` — **Elena Rossi**: security: Validate webhook secret length requirements
 - `2023-09-04T17:36:26Z` — **Marcus Webb**: Add leave approval workflow tests
+- `2023-09-04T18:00:14Z` — **Elena Rossi**: Fix course enrollment capacity race across packages
