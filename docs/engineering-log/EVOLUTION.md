@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10726 / 37897
+Progress: 10727 / 37897
 
-- `2023-09-02T07:05:43Z` — **Theo Martin**: fix: Fix pipeline stage reorder off-by-one with better error codes
 - `2023-09-02T08:56:57Z` — **Riley Brooks**: perf: Improve database indexing strategy for CRM after incident review
 - `2023-09-02T09:37:03Z` — **Marcus Webb**: feat: Add milestone tracking for projects with better error codes
 - `2023-09-02T14:26:30Z` — **Elena Rossi**: Reorganize Fastify plugin registration order
@@ -44,3 +43,4 @@ Progress: 10726 / 37897
 - `2023-09-04T14:10:06Z` — **Leo Petrov**: Fix pipeline stage reorder off-by-one in API gateway
 - `2023-09-04T14:39:33Z` — **Diego Alvarez**: fix: Fix soft-deleted customers appearing in search
 - `2023-09-04T15:06:56Z` — **Riley Brooks**: refactor: Split HR module into attendance and leave services for multi-tenant path
+- `2023-09-04T15:19:50Z` — **Riley Brooks**: Align ESLint rules across packages behind feature flag
