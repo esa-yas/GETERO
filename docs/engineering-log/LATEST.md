@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10712
-- when: 2023-09-04T08:15:34Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 10713
+- when: 2023-09-04T09:15:24Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add CRM customer profile model behind feature flag
-- checksum: 845f1d6453e9e887d15cf2eeedf1438cbe83cda8edf6251c6cc18bf13490f9e8
+- kind: test
+- message: Add integration tests for lead conversion with better error codes
+- checksum: e763829652cd8d093edd61e6ac7af91315bf36130d6c4a2b7097e5b92eb08c94
