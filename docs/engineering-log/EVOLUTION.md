@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10705 / 37897
+Progress: 10706 / 37897
 
-- `2023-09-01T12:48:37Z` — **Elena Rossi**: docs: Document LMS certificate generation rules behind feature flag
 - `2023-09-01T13:08:58Z` — **Jonah Blake**: Fix file upload MIME allowlist bypass (#2667)
 - `2023-09-01T14:15:27Z` — **Noah Okonkwo**: Add customer communication history notes across packages
 - `2023-09-01T14:34:31Z` — **Diego Alvarez**: feat: Add employee goals and check-ins with better error codes
@@ -44,3 +43,4 @@ Progress: 10705 / 37897
 - `2023-09-03T19:27:20Z` — **Noah Okonkwo**: Fix exam attempt score rounding with better error codes
 - `2023-09-03T20:05:16Z` — **Riley Brooks**: chore: Refresh seed data for demo organization for multi-tenant path
 - `2023-09-03T20:22:11Z` — **Ava Chen**: refactor: Split HR module into attendance and leave services
+- `2023-09-04T02:12:18Z` — **Noah Okonkwo**: Add lesson progress tracking in API gateway
