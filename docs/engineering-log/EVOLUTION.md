@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10741 / 37897
+Progress: 10742 / 37897
 
-- `2023-09-03T18:12:31Z` — **Grace Osei**: Align ESLint rules across packages
 - `2023-09-03T19:27:20Z` — **Noah Okonkwo**: Fix exam attempt score rounding with better error codes
 - `2023-09-03T20:05:16Z` — **Riley Brooks**: chore: Refresh seed data for demo organization for multi-tenant path
 - `2023-09-03T20:22:11Z` — **Ava Chen**: refactor: Split HR module into attendance and leave services
@@ -44,3 +43,4 @@ Progress: 10741 / 37897
 - `2023-09-04T22:39:55Z` — **Sofia Park**: feat: Add assignment submission flow with better error codes
 - `2023-09-04T22:53:07Z` — **Riley Brooks**: Fix file upload MIME allowlist bypass
 - `2023-09-05T00:12:32Z` — **Marcus Webb**: Add contract validation schema tests with better error codes
+- `2023-09-05T00:51:46Z` — **Kai Nakamura**: feat: Add exam and question bank models (#2742)

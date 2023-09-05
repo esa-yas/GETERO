@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10741
-- when: 2023-09-05T00:12:32Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 10742
+- when: 2023-09-05T00:51:46Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: test
-- message: Add contract validation schema tests with better error codes
-- checksum: 80b549bae330d3f0ce14b48d7a028e58d6310e1789d6975e2791eb57080ba56a
+- kind: feat
+- message: feat: Add exam and question bank models (#2742)
+- checksum: a45e96368d92799cf788df3066e02780620507989c4700eb253eccacdfec9a80
