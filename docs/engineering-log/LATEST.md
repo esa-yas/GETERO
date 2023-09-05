@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10761
-- when: 2023-09-05T19:17:59Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 10762
+- when: 2023-09-05T19:23:27Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Refresh seed data for demo organization
-- checksum: 97eb1155a6da3bdd583af739095da39b43875b336216f151fed2147d7100cef7
+- kind: test
+- message: test: Add course enrollment integration coverage with better error codes
+- checksum: 36eb2decddb63da49bc9556a12fafaf0d899f885edb035b667e1fda3ca442249
