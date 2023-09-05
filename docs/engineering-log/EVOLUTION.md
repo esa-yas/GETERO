@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10744 / 37897
+Progress: 10745 / 37897
 
-- `2023-09-03T20:22:11Z` — **Ava Chen**: refactor: Split HR module into attendance and leave services
 - `2023-09-04T02:12:18Z` — **Noah Okonkwo**: Add lesson progress tracking in API gateway
 - `2023-09-04T03:45:14Z` — **Ava Chen**: feat: Add deal tracking activity timeline with better error codes
 - `2023-09-04T04:26:41Z` — **Noah Okonkwo**: Add employee goals and check-ins across packages
@@ -44,3 +43,4 @@ Progress: 10744 / 37897
 - `2023-09-05T00:51:46Z` — **Kai Nakamura**: feat: Add exam and question bank models (#2742)
 - `2023-09-05T02:29:09Z` — **Elena Rossi**: docs: Document CRM pipeline stage contracts
 - `2023-09-05T02:33:24Z` — **Hannah Lind**: refactor: Normalize list DTO mappers across modules with better error codes
+- `2023-09-05T03:55:03Z` — **Elena Rossi**: docs: Add HR leave policy configuration guide
