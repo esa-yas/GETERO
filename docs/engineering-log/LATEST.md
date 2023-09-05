@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10752
-- when: 2023-09-05T10:10:24Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 10753
+- when: 2023-09-05T11:43:59Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add project kanban move regression tests
-- checksum: 54dcdf19af5097b5eb56849a29e08a09e1d3c8c707ab4fdc09e8f054882a5cdd
+- kind: fix
+- message: fix: Fix soft-deleted customers appearing in search for multi-tenant path
+- checksum: ac12d39b607b67116bd3bc4c3c8aa58e710ea3c237ddb16949cdc2fa2d1204c1
