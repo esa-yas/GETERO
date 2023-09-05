@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10747
-- when: 2023-09-05T04:24:36Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 10748
+- when: 2023-09-05T06:08:34Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: test
-- message: Add project kanban move regression tests after incident review
-- checksum: a456c9577abb58a8c6dd3a966ef44a1960a1747d25ea58a48438c683e44d6960
+- kind: feat
+- message: Add lesson progress tracking in API gateway
+- checksum: 7dc6e2ad948986f2b61a8ade4061204fbb4c43103d549b373b0e7310242b3301
