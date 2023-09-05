@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10763
-- when: 2023-09-05T19:49:56Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 10764
+- when: 2023-09-05T20:25:30Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: test
-- message: test: Expand CRM customer search unit tests
-- checksum: 2e3be0bbc5471df5cb33121318ef21bea97106f09dcd4cb8d7194e11014f610a
+- kind: feat
+- message: Add employment contract storage model behind feature flag
+- checksum: 4a1201488b2efb725f4ccf6a0b3fe104a9f02a84ed1bde53ed1e1afee944dba3
