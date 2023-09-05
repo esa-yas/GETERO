@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10751 / 37897
+Progress: 10752 / 37897
 
-- `2023-09-04T08:15:34Z` — **Elena Rossi**: feat: Add CRM customer profile model behind feature flag
 - `2023-09-04T09:15:24Z` — **Noah Okonkwo**: Add integration tests for lead conversion with better error codes
 - `2023-09-04T09:49:43Z` — **Leo Petrov**: Add project and task domain models with better error codes
 - `2023-09-04T10:38:58Z` — **Leo Petrov**: Add contract validation schema tests
@@ -44,3 +43,4 @@ Progress: 10751 / 37897
 - `2023-09-05T07:13:20Z` — **Noah Okonkwo**: Align ESLint rules across packages after incident review
 - `2023-09-05T08:21:16Z` — **Diego Alvarez**: Audit log permission grant/revoke events (#2750)
 - `2023-09-05T09:20:15Z` — **Theo Martin**: fix: Fix sprint date validation when overlapping after incident review
+- `2023-09-05T10:10:24Z` — **Grace Osei**: test: Add project kanban move regression tests
