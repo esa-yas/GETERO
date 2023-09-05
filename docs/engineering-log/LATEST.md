@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10753
-- when: 2023-09-05T11:43:59Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 10754
+- when: 2023-09-05T11:53:30Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
 - kind: fix
-- message: fix: Fix soft-deleted customers appearing in search for multi-tenant path
-- checksum: ac12d39b607b67116bd3bc4c3c8aa58e710ea3c237ddb16949cdc2fa2d1204c1
+- message: Fix task assignee unique constraint clash
+- checksum: f3a3c8be1fa3151da290a76e2d398960b5adbc525470a1d255d9de353dba6cc9
