@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10765
-- when: 2023-09-06T00:00:36Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 10766
+- when: 2023-09-06T00:10:03Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
 - kind: docs
-- message: Expand roadmap for education module epics across packages
-- checksum: 8ecd64ba1a76417f1fb8e70f66ff653ac9013740a9502237cb62f4187a90bfaf
+- message: docs: Document LMS certificate generation rules
+- checksum: df24bd500316a331ac675f87102bda41059a00e5043334b0432464fecd504052

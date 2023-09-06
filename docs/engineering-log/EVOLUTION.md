@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10765 / 37897
+Progress: 10766 / 37897
 
-- `2023-09-04T15:06:56Z` — **Riley Brooks**: refactor: Split HR module into attendance and leave services for multi-tenant path
 - `2023-09-04T15:19:50Z` — **Riley Brooks**: Align ESLint rules across packages behind feature flag
 - `2023-09-04T16:01:09Z` — **Elena Rossi**: fix: Fix attendance timezone boundary across packages
 - `2023-09-04T16:21:32Z` — **Diego Alvarez**: feat: Add learning path composition with better error codes
@@ -44,3 +43,4 @@ Progress: 10765 / 37897
 - `2023-09-05T19:49:56Z` — **Kai Nakamura**: test: Expand CRM customer search unit tests
 - `2023-09-05T20:25:30Z` — **Elena Rossi**: Add employment contract storage model behind feature flag
 - `2023-09-06T00:00:36Z` — **Kai Nakamura**: Expand roadmap for education module epics across packages
+- `2023-09-06T00:10:03Z` — **Marcus Webb**: docs: Document LMS certificate generation rules
