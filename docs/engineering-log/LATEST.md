@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10774
-- when: 2023-09-06T09:30:27Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 10775
+- when: 2023-09-06T09:52:18Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Add HR leave policy configuration guide
-- checksum: fba08a2de6dee4a14451571a01879af0f2c95562e3b771cb16f971137bc63672
+- kind: feat
+- message: feat: Add opportunity amount forecasting fields for multi-tenant path
+- checksum: b03d689996903129674456a324363c455e9b3928cd628fbc0a101ad7f9a99098

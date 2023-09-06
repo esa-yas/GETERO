@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10774 / 37897
+Progress: 10775 / 37897
 
-- `2023-09-04T20:03:31Z` — **Theo Martin**: Fix CRM search pagination total count behind feature flag
 - `2023-09-04T20:17:52Z` — **Ava Chen**: Fix attendance timezone boundary
 - `2023-09-04T20:34:32Z` — **Theo Martin**: Add learning path composition after incident review
 - `2023-09-04T21:36:53Z` — **Grace Osei**: fix: Fix task assignee unique constraint clash in API gateway
@@ -44,3 +43,4 @@ Progress: 10774 / 37897
 - `2023-09-06T08:22:14Z` — **Marcus Webb**: Validate webhook secret length requirements
 - `2023-09-06T08:30:40Z` — **Marcus Webb**: Refactor CRM repositories for tenant scoping behind feature flag
 - `2023-09-06T09:30:27Z` — **Riley Brooks**: docs: Add HR leave policy configuration guide
+- `2023-09-06T09:52:18Z` — **Grace Osei**: feat: Add opportunity amount forecasting fields for multi-tenant path
