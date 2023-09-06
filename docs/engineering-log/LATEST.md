@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10793
-- when: 2023-09-06T20:53:51Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 10794
+- when: 2023-09-06T21:51:31Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add project and task domain models across packages
-- checksum: aff14c52f4ad5feeabb01ccdfe48cf7b893a7a566a82691fdc0faa10a4625138
+- kind: refactor
+- message: Simplify LMS progress calculation pipeline (#2794)
+- checksum: 083a948169948db0228e76d3a5b827270664573d55dbe2fd9d8d18f273af0ca8

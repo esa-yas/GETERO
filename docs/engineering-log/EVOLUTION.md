@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10793 / 37897
+Progress: 10794 / 37897
 
-- `2023-09-05T11:53:30Z` — **Hannah Lind**: Fix task assignee unique constraint clash
 - `2023-09-05T14:21:00Z` — **Priya Nair**: feat: Add lesson progress tracking
 - `2023-09-05T14:55:58Z` — **Marcus Webb**: test: Add contract validation schema tests
 - `2023-09-05T16:30:59Z` — **Marcus Webb**: Fix pipeline stage reorder off-by-one after incident review
@@ -44,3 +43,4 @@ Progress: 10793 / 37897
 - `2023-09-06T20:17:06Z` — **Jonah Blake**: perf: Batch notification inserts for burst events
 - `2023-09-06T20:31:55Z` — **Jonah Blake**: Normalize list DTO mappers across modules (#2792)
 - `2023-09-06T20:53:51Z` — **Grace Osei**: feat: Add project and task domain models across packages
+- `2023-09-06T21:51:31Z` — **Theo Martin**: Simplify LMS progress calculation pipeline (#2794)
