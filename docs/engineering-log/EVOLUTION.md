@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10777 / 37897
+Progress: 10778 / 37897
 
-- `2023-09-04T21:36:53Z` — **Grace Osei**: fix: Fix task assignee unique constraint clash in API gateway
 - `2023-09-04T22:39:55Z` — **Sofia Park**: feat: Add assignment submission flow with better error codes
 - `2023-09-04T22:53:07Z` — **Riley Brooks**: Fix file upload MIME allowlist bypass
 - `2023-09-05T00:12:32Z` — **Marcus Webb**: Add contract validation schema tests with better error codes
@@ -44,3 +43,4 @@ Progress: 10777 / 37897
 - `2023-09-06T09:52:18Z` — **Grace Osei**: feat: Add opportunity amount forecasting fields for multi-tenant path
 - `2023-09-06T10:00:28Z` — **Sofia Park**: docs: Document LMS certificate generation rules
 - `2023-09-06T10:30:59Z` — **Theo Martin**: test: Add integration tests for lead conversion in API gateway
+- `2023-09-06T10:54:04Z` — **Theo Martin**: Add signed URL pattern for file downloads with better error codes
