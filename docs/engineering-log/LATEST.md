@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10784
-- when: 2023-09-06T13:55:24Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 10785
+- when: 2023-09-06T14:43:17Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix exam attempt score rounding after incident review
-- checksum: f4ce5f1983eb8cc7d71ef479b8a29278c57306e6fa108d9fa3722c34b729a141
+- kind: feat
+- message: feat: Add skills taxonomy and employee skills with better error codes
+- checksum: bb6717996e1f9898ac2f5af286ea94918659453d7ba4906616122bf4459b7e9f
