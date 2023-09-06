@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10785 / 37897
+Progress: 10786 / 37897
 
-- `2023-09-05T03:57:04Z` — **Sofia Park**: refactor: Split HR module into attendance and leave services behind feature flag
 - `2023-09-05T04:24:36Z` — **Noah Okonkwo**: Add project kanban move regression tests after incident review
 - `2023-09-05T06:08:34Z` — **Grace Osei**: Add lesson progress tracking in API gateway
 - `2023-09-05T07:13:20Z` — **Noah Okonkwo**: Align ESLint rules across packages after incident review
@@ -44,3 +43,4 @@ Progress: 10785 / 37897
 - `2023-09-06T13:44:56Z` — **Amira Hassan**: refactor: Split HR module into attendance and leave services with better error codes
 - `2023-09-06T13:55:24Z` — **Ava Chen**: Fix exam attempt score rounding after incident review
 - `2023-09-06T14:43:17Z` — **Theo Martin**: feat: Add skills taxonomy and employee skills with better error codes
+- `2023-09-06T15:01:07Z` — **Kai Nakamura**: feat: Add sprint planning entities in API gateway

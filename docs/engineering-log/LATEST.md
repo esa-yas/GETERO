@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10785
-- when: 2023-09-06T14:43:17Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 10786
+- when: 2023-09-06T15:01:07Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add skills taxonomy and employee skills with better error codes
-- checksum: bb6717996e1f9898ac2f5af286ea94918659453d7ba4906616122bf4459b7e9f
+- message: feat: Add sprint planning entities in API gateway
+- checksum: 7fc2f2c51fbac827d0cddbe9bcdb9bf9ff10a89becbce73d0dba3b289d77e544
