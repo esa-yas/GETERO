@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10769
-- when: 2023-09-06T07:42:00Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 10770
+- when: 2023-09-06T07:46:00Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Update API docs for project time entries with better error codes
-- checksum: 23f3623dc5cecade288116558d96ce9622775b82b0133475a93b9837bd22da32
+- kind: perf
+- message: Cache dashboard KPI partial aggregates across packages
+- checksum: 776863f3084b2380f3c959b80688f24308235a2027acab069ca603509dc5b5da
