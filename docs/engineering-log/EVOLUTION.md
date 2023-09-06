@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10779 / 37897
+Progress: 10780 / 37897
 
-- `2023-09-04T22:53:07Z` — **Riley Brooks**: Fix file upload MIME allowlist bypass
 - `2023-09-05T00:12:32Z` — **Marcus Webb**: Add contract validation schema tests with better error codes
 - `2023-09-05T00:51:46Z` — **Kai Nakamura**: feat: Add exam and question bank models (#2742)
 - `2023-09-05T02:29:09Z` — **Elena Rossi**: docs: Document CRM pipeline stage contracts
@@ -44,3 +43,4 @@ Progress: 10779 / 37897
 - `2023-09-06T10:30:59Z` — **Theo Martin**: test: Add integration tests for lead conversion in API gateway
 - `2023-09-06T10:54:04Z` — **Theo Martin**: Add signed URL pattern for file downloads with better error codes
 - `2023-09-06T11:02:51Z` — **Grace Osei**: docs: Update API docs for project time entries across packages
+- `2023-09-06T11:10:24Z` — **Ava Chen**: Add integration tests for lead conversion in API gateway
