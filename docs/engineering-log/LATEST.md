@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10795
-- when: 2023-09-06T22:22:20Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 10796
+- when: 2023-09-06T22:50:32Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: docs
-- message: Document CRM pipeline stage contracts
-- checksum: 1dabb849c26be2c76f3f5da9b98853ea445c93538fdac300a10adc6ec3cbf4c0
+- kind: feat
+- message: feat: Add exam and question bank models behind feature flag
+- checksum: fc2d65774f0ce770c51afb40a6d45e7e18cfc086a55e60f2905583b91bca9998
