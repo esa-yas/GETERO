@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10776
-- when: 2023-09-06T10:00:28Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 10777
+- when: 2023-09-06T10:30:59Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Document LMS certificate generation rules
-- checksum: fc0381397501cec8c77f0f5a5f24f032133dc3a3db00cf290e805cad68c3f6db
+- kind: test
+- message: test: Add integration tests for lead conversion in API gateway
+- checksum: 58be9275653a8cc799e8e4e68f75ae30abc9a9390a4d191b8b7a9d465cb239dc
