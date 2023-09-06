@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10780
-- when: 2023-09-06T11:10:24Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 10781
+- when: 2023-09-06T12:01:09Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: test
-- message: Add integration tests for lead conversion in API gateway
-- checksum: 00bd82a8f5d54e70ceeb1b5e9280acb0a0b2e17a262416cb8efa4e0ec134ae2f
+- kind: perf
+- message: Optimize customer search query performance behind feature flag
+- checksum: bfda46357e9c845cf0d23e29653861f8f78ee9574751afe0d1b241d812abac94
