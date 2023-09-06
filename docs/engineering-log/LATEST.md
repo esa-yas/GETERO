@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10781
-- when: 2023-09-06T12:01:09Z
+- commit_index: 10782
+- when: 2023-09-06T12:29:31Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: perf
-- message: Optimize customer search query performance behind feature flag
-- checksum: bfda46357e9c845cf0d23e29653861f8f78ee9574751afe0d1b241d812abac94
+- kind: security
+- message: security: Validate webhook secret length requirements in API gateway
+- checksum: 1d3d8e36bff33b910b9f40a29150c7c9bd1b80dbd1c6e353229fc66dcf6f149b
