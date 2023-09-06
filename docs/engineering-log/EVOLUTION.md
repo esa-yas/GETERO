@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10789 / 37897
+Progress: 10790 / 37897
 
-- `2023-09-05T08:21:16Z` — **Diego Alvarez**: Audit log permission grant/revoke events (#2750)
 - `2023-09-05T09:20:15Z` — **Theo Martin**: fix: Fix sprint date validation when overlapping after incident review
 - `2023-09-05T10:10:24Z` — **Grace Osei**: test: Add project kanban move regression tests
 - `2023-09-05T11:43:59Z` — **Leo Petrov**: fix: Fix soft-deleted customers appearing in search for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 10789 / 37897
 - `2023-09-06T15:28:35Z` — **Kai Nakamura**: refactor: Split HR module into attendance and leave services
 - `2023-09-06T15:39:08Z` — **Riley Brooks**: chore: Bump Fastify and security-related plugins with better error codes
 - `2023-09-06T16:04:40Z` — **Hannah Lind**: feat: Add milestone tracking for projects after incident review
+- `2023-09-06T18:55:55Z` — **Diego Alvarez**: fix: Fix task assignee unique constraint clash for multi-tenant path

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10789
-- when: 2023-09-06T16:04:40Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 10790
+- when: 2023-09-06T18:55:55Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add milestone tracking for projects after incident review
-- checksum: ec2a08a752ffa97415db8fb4f1c157ad62b76f2adcf848ac740de083d3b42e2f
+- kind: fix
+- message: fix: Fix task assignee unique constraint clash for multi-tenant path
+- checksum: 073855b2941b715f8f9e8294b7a5aedbda73469023f804df76f6c22da3c26204
