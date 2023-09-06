@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10775
-- when: 2023-09-06T09:52:18Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 10776
+- when: 2023-09-06T10:00:28Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add opportunity amount forecasting fields for multi-tenant path
-- checksum: b03d689996903129674456a324363c455e9b3928cd628fbc0a101ad7f9a99098
+- kind: docs
+- message: docs: Document LMS certificate generation rules
+- checksum: fc0381397501cec8c77f0f5a5f24f032133dc3a3db00cf290e805cad68c3f6db
