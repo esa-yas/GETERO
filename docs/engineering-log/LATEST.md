@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10782
-- when: 2023-09-06T12:29:31Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 10783
+- when: 2023-09-06T13:44:56Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: security
-- message: security: Validate webhook secret length requirements in API gateway
-- checksum: 1d3d8e36bff33b910b9f40a29150c7c9bd1b80dbd1c6e353229fc66dcf6f149b
+- kind: refactor
+- message: refactor: Split HR module into attendance and leave services with better error codes
+- checksum: a9160cf3af5a661d16407525a8ecd15e8f7a604f5e1803ab1f4fc43bd37b7243
