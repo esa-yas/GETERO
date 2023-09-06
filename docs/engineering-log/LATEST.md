@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10764
-- when: 2023-09-05T20:25:30Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 10765
+- when: 2023-09-06T00:00:36Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: feat
-- message: Add employment contract storage model behind feature flag
-- checksum: 4a1201488b2efb725f4ccf6a0b3fe104a9f02a84ed1bde53ed1e1afee944dba3
+- kind: docs
+- message: Expand roadmap for education module epics across packages
+- checksum: 8ecd64ba1a76417f1fb8e70f66ff653ac9013740a9502237cb62f4187a90bfaf
