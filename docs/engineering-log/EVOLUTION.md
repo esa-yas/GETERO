@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10791 / 37897
+Progress: 10792 / 37897
 
-- `2023-09-05T10:10:24Z` — **Grace Osei**: test: Add project kanban move regression tests
 - `2023-09-05T11:43:59Z` — **Leo Petrov**: fix: Fix soft-deleted customers appearing in search for multi-tenant path
 - `2023-09-05T11:53:30Z` — **Hannah Lind**: Fix task assignee unique constraint clash
 - `2023-09-05T14:21:00Z` — **Priya Nair**: feat: Add lesson progress tracking
@@ -44,3 +43,4 @@ Progress: 10791 / 37897
 - `2023-09-06T16:04:40Z` — **Hannah Lind**: feat: Add milestone tracking for projects after incident review
 - `2023-09-06T18:55:55Z` — **Diego Alvarez**: fix: Fix task assignee unique constraint clash for multi-tenant path
 - `2023-09-06T20:17:06Z` — **Jonah Blake**: perf: Batch notification inserts for burst events
+- `2023-09-06T20:31:55Z` — **Jonah Blake**: Normalize list DTO mappers across modules (#2792)

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10791
-- when: 2023-09-06T20:17:06Z
+- commit_index: 10792
+- when: 2023-09-06T20:31:55Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Batch notification inserts for burst events
-- checksum: 81c6db3993f2334676d0a845e9c84178c1ca041dfe3e948900f478719fcd45c6
+- kind: refactor
+- message: Normalize list DTO mappers across modules (#2792)
+- checksum: f28a86926cb2165496292c46df0f4e699fc93ecf87779b8fcdbfc791cbfbf080
