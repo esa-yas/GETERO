@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10766 / 37897
+Progress: 10767 / 37897
 
-- `2023-09-04T15:19:50Z` — **Riley Brooks**: Align ESLint rules across packages behind feature flag
 - `2023-09-04T16:01:09Z` — **Elena Rossi**: fix: Fix attendance timezone boundary across packages
 - `2023-09-04T16:21:32Z` — **Diego Alvarez**: feat: Add learning path composition with better error codes
 - `2023-09-04T17:34:25Z` — **Elena Rossi**: security: Validate webhook secret length requirements
@@ -44,3 +43,4 @@ Progress: 10766 / 37897
 - `2023-09-05T20:25:30Z` — **Elena Rossi**: Add employment contract storage model behind feature flag
 - `2023-09-06T00:00:36Z` — **Kai Nakamura**: Expand roadmap for education module epics across packages
 - `2023-09-06T00:10:03Z` — **Marcus Webb**: docs: Document LMS certificate generation rules
+- `2023-09-06T04:33:09Z` — **Grace Osei**: Add attendance clock-in/out endpoints across packages
