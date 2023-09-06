@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10790
-- when: 2023-09-06T18:55:55Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 10791
+- when: 2023-09-06T20:17:06Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix task assignee unique constraint clash for multi-tenant path
-- checksum: 073855b2941b715f8f9e8294b7a5aedbda73469023f804df76f6c22da3c26204
+- kind: perf
+- message: perf: Batch notification inserts for burst events
+- checksum: 81c6db3993f2334676d0a845e9c84178c1ca041dfe3e948900f478719fcd45c6
