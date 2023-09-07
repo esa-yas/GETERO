@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10798
-- when: 2023-09-07T02:31:58Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 10799
+- when: 2023-09-07T03:07:07Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: docs
-- message: Document CRM pipeline stage contracts
-- checksum: 522d4badd9dac7a5e9e80830ad7234c40cb995f20083a6b46c523bd9666200ee
+- kind: fix
+- message: fix: Fix race condition in notification queue across packages
+- checksum: 030b1dd9c3499a1dd48dcd2716963b81e5e988bca0a6e23a8b1b72c19de74503
