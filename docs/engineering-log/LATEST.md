@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10809
-- when: 2023-09-07T14:10:09Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 10810
+- when: 2023-09-07T14:19:22Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: security
-- message: Enforce tenant isolation on CRM list endpoints (#2809)
-- checksum: 468904a1fd9ddbf2c468db12c36f9356266b06329795ade9cc86cb63e6a9d3da
+- kind: feat
+- message: Add skills taxonomy and employee skills (#2810)
+- checksum: adadab6bb849e91164ef35330b109f4ddac2d7d5b8655f605c09c61c76d83908
