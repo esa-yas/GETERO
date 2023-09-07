@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10808 / 37897
+Progress: 10809 / 37897
 
-- `2023-09-06T07:42:00Z` — **Marcus Webb**: docs: Update API docs for project time entries with better error codes
 - `2023-09-06T07:46:00Z` — **Sofia Park**: Cache dashboard KPI partial aggregates across packages
 - `2023-09-06T07:50:47Z` — **Diego Alvarez**: Add leave approval workflow tests for multi-tenant path
 - `2023-09-06T08:22:14Z` — **Marcus Webb**: Validate webhook secret length requirements
@@ -44,3 +43,4 @@ Progress: 10808 / 37897
 - `2023-09-07T12:06:43Z` — **Grace Osei**: docs: Expand roadmap for education module epics
 - `2023-09-07T12:08:54Z` — **Kai Nakamura**: test: Add contract validation schema tests for multi-tenant path
 - `2023-09-07T13:21:00Z` — **Diego Alvarez**: Reorganize Fastify plugin registration order across packages
+- `2023-09-07T14:10:09Z` — **Sofia Park**: Enforce tenant isolation on CRM list endpoints (#2809)
