@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10816
-- when: 2023-09-07T19:10:14Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 10817
+- when: 2023-09-07T19:32:52Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add opportunity amount forecasting fields
-- checksum: acc87c34fb6b993bfe8fa5fa8ce4c472ef576883c9bac6cb2083a972782345ad
+- kind: refactor
+- message: Normalize list DTO mappers across modules across packages
+- checksum: 1c910b287149586ea3c0c0e9b1c7dc167886e22a33ff4ff0abd993d058508031
