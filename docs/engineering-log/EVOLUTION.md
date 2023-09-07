@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10815 / 37897
+Progress: 10816 / 37897
 
-- `2023-09-06T10:00:28Z` — **Sofia Park**: docs: Document LMS certificate generation rules
 - `2023-09-06T10:30:59Z` — **Theo Martin**: test: Add integration tests for lead conversion in API gateway
 - `2023-09-06T10:54:04Z` — **Theo Martin**: Add signed URL pattern for file downloads with better error codes
 - `2023-09-06T11:02:51Z` — **Grace Osei**: docs: Update API docs for project time entries across packages
@@ -44,3 +43,4 @@ Progress: 10815 / 37897
 - `2023-09-07T16:36:30Z` — **Noah Okonkwo**: feat: Add deal tracking activity timeline
 - `2023-09-07T17:49:19Z` — **Diego Alvarez**: Fix task assignee unique constraint clash
 - `2023-09-07T18:58:13Z` — **Noah Okonkwo**: feat: Add notification center scaffolding in API gateway
+- `2023-09-07T19:10:14Z` — **Ava Chen**: feat: Add opportunity amount forecasting fields

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10815
-- when: 2023-09-07T18:58:13Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 10816
+- when: 2023-09-07T19:10:14Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add notification center scaffolding in API gateway
-- checksum: 7057c683e2d163a4552687c95e00dcd944dd503c2333aa8e008c67ca257ebd4e
+- message: feat: Add opportunity amount forecasting fields
+- checksum: acc87c34fb6b993bfe8fa5fa8ce4c472ef576883c9bac6cb2083a972782345ad
