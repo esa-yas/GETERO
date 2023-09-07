@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10802
-- when: 2023-09-07T07:39:23Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 10803
+- when: 2023-09-07T07:48:31Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add leave approval workflow tests (#2802)
-- checksum: df4a2819798abf3cdc209a06e660f008b6e8604bedcb8499ec9c6f8e3095d74a
+- kind: docs
+- message: Document CRM pipeline stage contracts
+- checksum: 0b6d822eb0659e357bc44e30e2b599dcdaadd4b3c2e91fb01b61b03a7f1f5c4e
