@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10810
-- when: 2023-09-07T14:19:22Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 10811
+- when: 2023-09-07T15:58:33Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
 - kind: feat
-- message: Add skills taxonomy and employee skills (#2810)
-- checksum: adadab6bb849e91164ef35330b109f4ddac2d7d5b8655f605c09c61c76d83908
+- message: feat: Add LMS course and lesson schema
+- checksum: 62c79162c9a04c899ca1299bbd0dbee6458b16b0f8e2c40e82edb5e8d1d9db5c
