@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10796
-- when: 2023-09-06T22:50:32Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 10797
+- when: 2023-09-07T01:30:12Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add exam and question bank models behind feature flag
-- checksum: fc2d65774f0ce770c51afb40a6d45e7e18cfc086a55e60f2905583b91bca9998
+- message: Add leave request approval workflow (#2797)
+- checksum: e58bfd1f50a873afee1c80b0d4622bfae09c42700a5ce3879d4c7a84cc762903
