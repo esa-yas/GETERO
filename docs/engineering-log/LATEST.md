@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10817
-- when: 2023-09-07T19:32:52Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 10818
+- when: 2023-09-07T19:57:23Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: refactor
-- message: Normalize list DTO mappers across modules across packages
-- checksum: 1c910b287149586ea3c0c0e9b1c7dc167886e22a33ff4ff0abd993d058508031
+- kind: feat
+- message: feat: Add sprint planning entities
+- checksum: 85e52c1c88d2fc5f84f3adafb6fc396826be359bf466022358f98d4bbdef03ff
