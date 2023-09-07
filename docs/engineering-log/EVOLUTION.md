@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10813 / 37897
+Progress: 10814 / 37897
 
-- `2023-09-06T09:30:27Z` — **Riley Brooks**: docs: Add HR leave policy configuration guide
 - `2023-09-06T09:52:18Z` — **Grace Osei**: feat: Add opportunity amount forecasting fields for multi-tenant path
 - `2023-09-06T10:00:28Z` — **Sofia Park**: docs: Document LMS certificate generation rules
 - `2023-09-06T10:30:59Z` — **Theo Martin**: test: Add integration tests for lead conversion in API gateway
@@ -44,3 +43,4 @@ Progress: 10813 / 37897
 - `2023-09-07T15:58:33Z` — **Diego Alvarez**: feat: Add LMS course and lesson schema
 - `2023-09-07T16:21:19Z` — **Elena Rossi**: test: Add contract validation schema tests
 - `2023-09-07T16:36:30Z` — **Noah Okonkwo**: feat: Add deal tracking activity timeline
+- `2023-09-07T17:49:19Z` — **Diego Alvarez**: Fix task assignee unique constraint clash

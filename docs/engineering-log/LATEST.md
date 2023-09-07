@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10813
-- when: 2023-09-07T16:36:30Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 10814
+- when: 2023-09-07T17:49:19Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add deal tracking activity timeline
-- checksum: 068e280f535a5d3ac00682ae08301c0909db9fd22b450efb4db648a428a8e515
+- kind: fix
+- message: Fix task assignee unique constraint clash
+- checksum: 1e31f0355530467df6a7a2ee8896a4cf8600318b33f2be52001376ef4c2c9450
