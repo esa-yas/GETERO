@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10824
-- when: 2023-09-08T05:01:12Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 10825
+- when: 2023-09-08T07:40:24Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
 - kind: feat
-- message: Add attendance clock-in/out endpoints (#2824)
-- checksum: f5ec997a946b3913edd3481e86f99eeff873c7d98dcd924d8ccaa660b7ec2194
+- message: Add assignment submission flow
+- checksum: 50077a5faf81daa48bd4cbcb8d8e25075bc1148f424bd8f7f51ffe5040882f07
