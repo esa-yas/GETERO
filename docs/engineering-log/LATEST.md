@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10820
-- when: 2023-09-07T23:03:16Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 10821
+- when: 2023-09-08T02:01:46Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add sprint planning entities behind feature flag
-- checksum: 3a96b50f0d899a9486e61c10f34d74a0cef53d15440a914a809e77634c442cb1
+- message: feat: Add opportunity amount forecasting fields (#2821)
+- checksum: 8f01c0af6748f9f8c239a9db531ff8e049a67e418fd40cc19f741ac3001bbc75
