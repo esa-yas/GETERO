@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10826
-- when: 2023-09-08T08:50:18Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 10827
+- when: 2023-09-08T09:03:31Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: perf
-- message: Add covering indexes for task board queries for multi-tenant path
-- checksum: 714433a58d159ff562728298f9539022d96231959d757aa86f31d0f153196d62
+- kind: fix
+- message: fix: Fix race condition in notification queue after incident review
+- checksum: e8e20be6f5e4a6a8f074dcdfd451f9e87cd2b33937138883b3c466c8d10cd4cc

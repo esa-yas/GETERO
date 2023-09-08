@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10826 / 37897
+Progress: 10827 / 37897
 
-- `2023-09-06T15:28:35Z` — **Kai Nakamura**: refactor: Split HR module into attendance and leave services
 - `2023-09-06T15:39:08Z` — **Riley Brooks**: chore: Bump Fastify and security-related plugins with better error codes
 - `2023-09-06T16:04:40Z` — **Hannah Lind**: feat: Add milestone tracking for projects after incident review
 - `2023-09-06T18:55:55Z` — **Diego Alvarez**: fix: Fix task assignee unique constraint clash for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 10826 / 37897
 - `2023-09-08T05:01:12Z` — **Elena Rossi**: Add attendance clock-in/out endpoints (#2824)
 - `2023-09-08T07:40:24Z` — **Amira Hassan**: Add assignment submission flow
 - `2023-09-08T08:50:18Z` — **Jonah Blake**: Add covering indexes for task board queries for multi-tenant path
+- `2023-09-08T09:03:31Z` — **Priya Nair**: fix: Fix race condition in notification queue after incident review
