@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10838
-- when: 2023-09-08T16:52:52Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 10839
+- when: 2023-09-08T17:19:53Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix course enrollment capacity race (#2838)
-- checksum: e977ea0fe7d75fdfacda941b6b844df9ea236f62fe38f17faa0ceb2eb4917d14
+- kind: perf
+- message: perf: Add covering indexes for task board queries in API gateway
+- checksum: 47dbcb01cf4f764a34c722b09512ce7129069ed43224757484f7133d306e5364
