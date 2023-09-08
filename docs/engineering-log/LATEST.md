@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10827
-- when: 2023-09-08T09:03:31Z
+- commit_index: 10828
+- when: 2023-09-08T09:59:24Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix race condition in notification queue after incident review
-- checksum: e8e20be6f5e4a6a8f074dcdfd451f9e87cd2b33937138883b3c466c8d10cd4cc
+- kind: feat
+- message: Add employment contract storage model
+- checksum: ee2561120daa27156910b3c7cdde194746afd510c0fd67defca72d44cd004566
