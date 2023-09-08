@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10822 / 37897
+Progress: 10823 / 37897
 
-- `2023-09-06T13:44:56Z` — **Amira Hassan**: refactor: Split HR module into attendance and leave services with better error codes
 - `2023-09-06T13:55:24Z` — **Ava Chen**: Fix exam attempt score rounding after incident review
 - `2023-09-06T14:43:17Z` — **Theo Martin**: feat: Add skills taxonomy and employee skills with better error codes
 - `2023-09-06T15:01:07Z` — **Kai Nakamura**: feat: Add sprint planning entities in API gateway
@@ -44,3 +43,4 @@ Progress: 10822 / 37897
 - `2023-09-07T23:03:16Z` — **Diego Alvarez**: feat: Add sprint planning entities behind feature flag
 - `2023-09-08T02:01:46Z` — **Theo Martin**: feat: Add opportunity amount forecasting fields (#2821)
 - `2023-09-08T04:48:44Z` — **Ava Chen**: test: Add integration tests for lead conversion for multi-tenant path
+- `2023-09-08T04:55:23Z` — **Jonah Blake**: test: Add project kanban move regression tests across packages
