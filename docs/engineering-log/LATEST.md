@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10837
-- when: 2023-09-08T16:35:11Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 10838
+- when: 2023-09-08T16:52:52Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add performance review cycle entities for multi-tenant path
-- checksum: 020c19328c413e9b213d66ede4cde42bf205889a1d23aa7118595086209498cb
+- kind: fix
+- message: Fix course enrollment capacity race (#2838)
+- checksum: e977ea0fe7d75fdfacda941b6b844df9ea236f62fe38f17faa0ceb2eb4917d14

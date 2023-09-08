@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10837 / 37897
+Progress: 10838 / 37897
 
-- `2023-09-07T02:31:58Z` — **Kai Nakamura**: Document CRM pipeline stage contracts
 - `2023-09-07T03:07:07Z` — **Elena Rossi**: fix: Fix race condition in notification queue across packages
 - `2023-09-07T03:52:33Z` — **Elena Rossi**: test: Add contract validation schema tests in API gateway
 - `2023-09-07T07:27:03Z` — **Elena Rossi**: Add webhook endpoint registration
@@ -44,3 +43,4 @@ Progress: 10837 / 37897
 - `2023-09-08T15:43:28Z` — **Riley Brooks**: security: Enforce tenant isolation on CRM list endpoints across packages
 - `2023-09-08T16:24:37Z` — **Amira Hassan**: docs: Expand roadmap for education module epics behind feature flag
 - `2023-09-08T16:35:11Z` — **Grace Osei**: feat: Add performance review cycle entities for multi-tenant path
+- `2023-09-08T16:52:52Z` — **Elena Rossi**: Fix course enrollment capacity race (#2838)
