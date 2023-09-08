@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10844
-- when: 2023-09-08T19:58:45Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 10845
+- when: 2023-09-08T20:05:23Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
 - kind: fix
-- message: Fix sprint date validation when overlapping
-- checksum: dc717910ef9e0b05b0d85677e396e96aece8165861cb1b1126f9960be449504b
+- message: fix: Fix soft-deleted customers appearing in search
+- checksum: c4a85e2b124df729c51ecd8e4de3b43607a23c04058411316ea157175a2451ef
