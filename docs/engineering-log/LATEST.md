@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10832
-- when: 2023-09-08T12:56:06Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 10833
+- when: 2023-09-08T13:07:14Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add performance review cycle entities
-- checksum: 70dd26c59c35e949cd2aa23381ddfd190ef02a806d63499544fd40a513ee7701
+- message: feat: Add milestone tracking for projects in API gateway
+- checksum: 4ad7233127a43dadca9f747607f8f5e25ace412d8b580acac0e3c11378ac28d2
