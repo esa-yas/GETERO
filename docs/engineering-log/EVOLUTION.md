@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10835 / 37897
+Progress: 10836 / 37897
 
-- `2023-09-06T22:50:32Z` — **Kai Nakamura**: feat: Add exam and question bank models behind feature flag
 - `2023-09-07T01:30:12Z` — **Marcus Webb**: Add leave request approval workflow (#2797)
 - `2023-09-07T02:31:58Z` — **Kai Nakamura**: Document CRM pipeline stage contracts
 - `2023-09-07T03:07:07Z` — **Elena Rossi**: fix: Fix race condition in notification queue across packages
@@ -44,3 +43,4 @@ Progress: 10835 / 37897
 - `2023-09-08T13:07:14Z` — **Elena Rossi**: feat: Add milestone tracking for projects in API gateway
 - `2023-09-08T14:38:58Z` — **Ava Chen**: chore: Bump Fastify and security-related plugins behind feature flag
 - `2023-09-08T15:43:28Z` — **Riley Brooks**: security: Enforce tenant isolation on CRM list endpoints across packages
+- `2023-09-08T16:24:37Z` — **Amira Hassan**: docs: Expand roadmap for education module epics behind feature flag

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10835
-- when: 2023-09-08T15:43:28Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 10836
+- when: 2023-09-08T16:24:37Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: security
-- message: security: Enforce tenant isolation on CRM list endpoints across packages
-- checksum: f8e1fff35ec06632196c778209c5069b3a4da97807bdbb0d3c524a318302449f
+- kind: docs
+- message: docs: Expand roadmap for education module epics behind feature flag
+- checksum: df93fa16af809aca07594479294499aecaf248cafd36f1781b729e1e73d38f7c
