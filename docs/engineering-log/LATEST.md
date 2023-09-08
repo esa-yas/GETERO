@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10821
-- when: 2023-09-08T02:01:46Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 10822
+- when: 2023-09-08T04:48:44Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add opportunity amount forecasting fields (#2821)
-- checksum: 8f01c0af6748f9f8c239a9db531ff8e049a67e418fd40cc19f741ac3001bbc75
+- kind: test
+- message: test: Add integration tests for lead conversion for multi-tenant path
+- checksum: 9c148aff5e6590ac874f0aa0542d90b05bda6234f364561b315c0e31f5caa5cd
