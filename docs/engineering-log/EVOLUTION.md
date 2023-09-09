@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10857 / 37897
+Progress: 10858 / 37897
 
-- `2023-09-07T19:57:23Z` — **Diego Alvarez**: feat: Add sprint planning entities
 - `2023-09-07T20:55:41Z` — **Diego Alvarez**: fix: Fix CRM search pagination total count in API gateway
 - `2023-09-07T23:03:16Z` — **Diego Alvarez**: feat: Add sprint planning entities behind feature flag
 - `2023-09-08T02:01:46Z` — **Theo Martin**: feat: Add opportunity amount forecasting fields (#2821)
@@ -44,3 +43,4 @@ Progress: 10857 / 37897
 - `2023-09-09T17:20:55Z` — **Jonah Blake**: fix: Fix course enrollment capacity race
 - `2023-09-09T17:37:59Z` — **Priya Nair**: Restrict role assignment to org admins across packages
 - `2023-09-09T18:22:06Z` — **Noah Okonkwo**: Simplify LMS progress calculation pipeline for multi-tenant path
+- `2023-09-09T20:22:05Z` — **Noah Okonkwo**: Add task comments and mentions for multi-tenant path
