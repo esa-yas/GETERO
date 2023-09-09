@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10853
-- when: 2023-09-09T17:07:47Z
+- commit_index: 10854
+- when: 2023-09-09T17:11:05Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add Kanban column configuration per project
-- checksum: 3205ac18d0fe0d4a98c7bca051c9fd07dd97cb619295e63b3264224ee7612df0
+- kind: docs
+- message: docs: Document LMS certificate generation rules
+- checksum: f5721ebf89eb1b6c151f2c1f248264cea85eac1204eadfb14e28a889689dc68b

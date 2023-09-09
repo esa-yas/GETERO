@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10853 / 37897
+Progress: 10854 / 37897
 
-- `2023-09-07T17:49:19Z` — **Diego Alvarez**: Fix task assignee unique constraint clash
 - `2023-09-07T18:58:13Z` — **Noah Okonkwo**: feat: Add notification center scaffolding in API gateway
 - `2023-09-07T19:10:14Z` — **Ava Chen**: feat: Add opportunity amount forecasting fields
 - `2023-09-07T19:32:52Z` — **Priya Nair**: Normalize list DTO mappers across modules across packages
@@ -44,3 +43,4 @@ Progress: 10853 / 37897
 - `2023-09-09T10:18:55Z` — **Hannah Lind**: feat: Add skills taxonomy and employee skills with better error codes
 - `2023-09-09T13:54:25Z` — **Ava Chen**: chore: Bump Fastify and security-related plugins
 - `2023-09-09T17:07:47Z` — **Jonah Blake**: feat: Add Kanban column configuration per project
+- `2023-09-09T17:11:05Z` — **Jonah Blake**: docs: Document LMS certificate generation rules
