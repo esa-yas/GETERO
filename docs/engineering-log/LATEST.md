@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10855
-- when: 2023-09-09T17:20:55Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 10856
+- when: 2023-09-09T17:37:59Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix course enrollment capacity race
-- checksum: ccb43fea55697207ee1c587f73a9aed169f21d950cfc317cbc5f4bba9a0e5e05
+- kind: security
+- message: Restrict role assignment to org admins across packages
+- checksum: ab3f8adb51eb8c3c216e54ebe2c36f56a6edb5f8d49206cab8730694c9fc5b69
