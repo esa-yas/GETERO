@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10847 / 37897
+Progress: 10848 / 37897
 
-- `2023-09-07T13:21:00Z` — **Diego Alvarez**: Reorganize Fastify plugin registration order across packages
 - `2023-09-07T14:10:09Z` — **Sofia Park**: Enforce tenant isolation on CRM list endpoints (#2809)
 - `2023-09-07T14:19:22Z` — **Priya Nair**: Add skills taxonomy and employee skills (#2810)
 - `2023-09-07T15:58:33Z` — **Diego Alvarez**: feat: Add LMS course and lesson schema
@@ -44,3 +43,4 @@ Progress: 10847 / 37897
 - `2023-09-08T20:05:23Z` — **Amira Hassan**: fix: Fix soft-deleted customers appearing in search
 - `2023-09-08T21:07:24Z` — **Theo Martin**: Add contract validation schema tests
 - `2023-09-09T01:49:41Z` — **Leo Petrov**: perf: Improve database indexing strategy for CRM
+- `2023-09-09T01:52:24Z` — **Leo Petrov**: refactor: Simplify LMS progress calculation pipeline in API gateway
