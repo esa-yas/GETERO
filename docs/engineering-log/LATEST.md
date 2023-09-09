@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10852
-- when: 2023-09-09T13:54:25Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 10853
+- when: 2023-09-09T17:07:47Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Bump Fastify and security-related plugins
-- checksum: 6d0a947b8ee837cdc5871093986c64d4f0b0e42f50f695e828ee1c94bf83df01
+- kind: feat
+- message: feat: Add Kanban column configuration per project
+- checksum: 3205ac18d0fe0d4a98c7bca051c9fd07dd97cb619295e63b3264224ee7612df0
