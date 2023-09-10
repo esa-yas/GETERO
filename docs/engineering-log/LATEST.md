@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10861
-- when: 2023-09-10T07:20:24Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 10862
+- when: 2023-09-10T07:27:16Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Extract project permission checks shared helper for multi-tenant path
-- checksum: c85e1f1d894a6f6eb85cdc25753674ca6f7adb6ac9dddb450613fa75fdc9c840
+- kind: feat
+- message: feat: Add file attachment metadata model across packages
+- checksum: 5ad9383a4b836ef90458a7d26ef2b7feae48ce7f9ccbfd01c7fa58a354c1a95d
