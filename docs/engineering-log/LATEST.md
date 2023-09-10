@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10859
-- when: 2023-09-10T01:42:43Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 10860
+- when: 2023-09-10T05:31:44Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add CRM customer profile model with better error codes
-- checksum: e85a5d124196fd8b5ad34e794c0bf65e856c7901a071fbe47afad397c1cefab5
+- kind: perf
+- message: Add covering indexes for task board queries in API gateway
+- checksum: a0deee125c97fadd52d1168f542385242a91d003ea4be9ce1f40b37f578ef944
