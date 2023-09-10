@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10863
-- when: 2023-09-10T08:48:32Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 10864
+- when: 2023-09-10T10:33:47Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: docs
-- message: Update API docs for project time entries
-- checksum: 04f3cff5040369c02fd5c06bd3a43e82e704b36570066e573c391fe12c6f6cc4
+- kind: feat
+- message: feat: Add sprint planning entities (#2864)
+- checksum: adcb88b0f1b5a9e2398dd97c8c6546fa0914f5b560e04e43ec7cd9664ea23fe5
