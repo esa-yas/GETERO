@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10865
-- when: 2023-09-10T14:15:54Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 10866
+- when: 2023-09-10T15:20:07Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: docs
-- message: Document CRM pipeline stage contracts
-- checksum: d3fce288187f8de1dc4858221a1c7ca8bbd96783c5327967fcac9f4f0f9bbfdd
+- kind: feat
+- message: Add learning path composition
+- checksum: 8939997c207982015dae0c5aff42ccc28fb1c2bdc0ca08bfe0c4758cbc4c6115
