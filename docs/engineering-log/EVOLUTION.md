@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10866 / 37897
+Progress: 10867 / 37897
 
-- `2023-09-08T09:03:31Z` — **Priya Nair**: fix: Fix race condition in notification queue after incident review
 - `2023-09-08T09:59:24Z` — **Priya Nair**: Add employment contract storage model
 - `2023-09-08T11:09:09Z` — **Leo Petrov**: Add webhook endpoint registration after incident review
 - `2023-09-08T11:17:48Z` — **Jonah Blake**: feat: Add customer communication history notes for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 10866 / 37897
 - `2023-09-10T10:33:47Z` — **Grace Osei**: feat: Add sprint planning entities (#2864)
 - `2023-09-10T14:15:54Z` — **Marcus Webb**: Document CRM pipeline stage contracts
 - `2023-09-10T15:20:07Z` — **Grace Osei**: Add learning path composition
+- `2023-09-10T15:41:07Z` — **Grace Osei**: Fix task assignee unique constraint clash behind feature flag
