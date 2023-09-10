@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10862
-- when: 2023-09-10T07:27:16Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 10863
+- when: 2023-09-10T08:48:32Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add file attachment metadata model across packages
-- checksum: 5ad9383a4b836ef90458a7d26ef2b7feae48ce7f9ccbfd01c7fa58a354c1a95d
+- kind: docs
+- message: Update API docs for project time entries
+- checksum: 04f3cff5040369c02fd5c06bd3a43e82e704b36570066e573c391fe12c6f6cc4
