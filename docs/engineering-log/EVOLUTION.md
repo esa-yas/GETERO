@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10877 / 37897
+Progress: 10878 / 37897
 
-- `2023-09-08T16:52:52Z` — **Elena Rossi**: Fix course enrollment capacity race (#2838)
 - `2023-09-08T17:19:53Z` — **Marcus Webb**: perf: Add covering indexes for task board queries in API gateway
 - `2023-09-08T17:48:11Z` — **Amira Hassan**: Update API docs for project time entries in API gateway
 - `2023-09-08T17:52:31Z` — **Ava Chen**: Validate webhook secret length requirements
@@ -44,3 +43,4 @@ Progress: 10877 / 37897
 - `2023-09-11T06:42:16Z` — **Priya Nair**: test: Expand CRM customer search unit tests
 - `2023-09-11T07:10:21Z` — **Noah Okonkwo**: Add skills taxonomy and employee skills across packages
 - `2023-09-11T07:27:10Z` — **Jonah Blake**: Expand roadmap for education module epics across packages
+- `2023-09-11T08:11:48Z` — **Ava Chen**: security: Restrict role assignment to org admins across packages
