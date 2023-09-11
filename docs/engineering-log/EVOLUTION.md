@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10895 / 37897
+Progress: 10896 / 37897
 
-- `2023-09-09T17:37:59Z` — **Priya Nair**: Restrict role assignment to org admins across packages
 - `2023-09-09T18:22:06Z` — **Noah Okonkwo**: Simplify LMS progress calculation pipeline for multi-tenant path
 - `2023-09-09T20:22:05Z` — **Noah Okonkwo**: Add task comments and mentions for multi-tenant path
 - `2023-09-10T01:42:43Z` — **Sofia Park**: feat: Add CRM customer profile model with better error codes
@@ -44,3 +43,4 @@ Progress: 10895 / 37897
 - `2023-09-11T13:23:24Z` — **Riley Brooks**: docs: Update API docs for project time entries
 - `2023-09-11T13:54:28Z` — **Riley Brooks**: test: Expand CRM customer search unit tests
 - `2023-09-11T14:05:50Z` — **Riley Brooks**: Improve database indexing strategy for CRM after incident review
+- `2023-09-11T14:06:47Z` — **Amira Hassan**: perf: Batch notification inserts for burst events

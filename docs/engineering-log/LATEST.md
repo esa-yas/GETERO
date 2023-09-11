@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10895
-- when: 2023-09-11T14:05:50Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 10896
+- when: 2023-09-11T14:06:47Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
 - kind: perf
-- message: Improve database indexing strategy for CRM after incident review
-- checksum: bc25fa88d733dd103990ff719d9eedfa31aebf834ffd34390c3ccf4ee2eabb8b
+- message: perf: Batch notification inserts for burst events
+- checksum: 97f57b908a2efcd3b2b13c65be1229a1cbb1e3500f02e87751b1ba72c8993555
