@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10899 / 37897
+Progress: 10900 / 37897
 
-- `2023-09-10T05:31:44Z` — **Priya Nair**: Add covering indexes for task board queries in API gateway
 - `2023-09-10T07:20:24Z` — **Ava Chen**: refactor: Extract project permission checks shared helper for multi-tenant path
 - `2023-09-10T07:27:16Z` — **Riley Brooks**: feat: Add file attachment metadata model across packages
 - `2023-09-10T08:48:32Z` — **Kai Nakamura**: Update API docs for project time entries
@@ -44,3 +43,4 @@ Progress: 10899 / 37897
 - `2023-09-11T14:07:29Z` — **Kai Nakamura**: fix: Fix file upload MIME allowlist bypass for multi-tenant path
 - `2023-09-11T14:32:45Z` — **Priya Nair**: Fix pipeline stage reorder off-by-one across packages
 - `2023-09-11T15:37:52Z` — **Elena Rossi**: Add integration tests for lead conversion (#2899)
+- `2023-09-11T16:04:36Z` — **Hannah Lind**: docs: Add HR leave policy configuration guide for multi-tenant path
