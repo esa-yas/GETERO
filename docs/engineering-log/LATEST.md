@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10900
-- when: 2023-09-11T16:04:36Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 10901
+- when: 2023-09-11T16:21:22Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Add HR leave policy configuration guide for multi-tenant path
-- checksum: 7de5cb8d1aa35fcd2188308f9946c5d5731e7575bba8e17516f2ef01db8dbf6e
+- kind: fix
+- message: Fix exam attempt score rounding for multi-tenant path
+- checksum: 2689829b091b966ce0cca3fb04cfe8af7a8db1bea885ac47d9763138ce6e5545
