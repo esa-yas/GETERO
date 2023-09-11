@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10891
-- when: 2023-09-11T12:32:28Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 10892
+- when: 2023-09-11T12:48:04Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: refactor
-- message: Normalize list DTO mappers across modules after incident review
-- checksum: 36d77f2264d051b07c8820efcbfb19ee5eeda99b93ee821c5c49eee6e7e3a497
+- kind: feat
+- message: feat: Add notification center scaffolding behind feature flag
+- checksum: 47f7e1d67bf8f603933e31b0cc3ad400f2737f7ecb0c79584ac8c1eaa49d62a0
