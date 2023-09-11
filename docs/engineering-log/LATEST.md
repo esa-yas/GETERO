@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10881
-- when: 2023-09-11T09:34:33Z
+- commit_index: 10882
+- when: 2023-09-11T09:47:56Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: security
-- message: Audit log permission grant/revoke events with better error codes
-- checksum: c010861e5af424d6c5f48533940129c144be181f37aa4f33dfa8ea17f7625685
+- kind: docs
+- message: docs: Update API docs for project time entries
+- checksum: 9a245cf624cbefed8ffd25e17af47a634cd54443a348faf39ed5ce7344d24106
