@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10878
-- when: 2023-09-11T08:11:48Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 10879
+- when: 2023-09-11T08:34:00Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
 - kind: security
-- message: security: Restrict role assignment to org admins across packages
-- checksum: af3a349b3889cb5765e92c3bb5c70b89dda1bb8bf1cd9caac918e9f92f48b309
+- message: security: Restrict role assignment to org admins
+- checksum: c1ad41ddbf3e0f5aff9b385b957ef0bd09ca7a04e09570616793fd602d888e6e
