@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10874 / 37897
+Progress: 10875 / 37897
 
-- `2023-09-08T15:43:28Z` — **Riley Brooks**: security: Enforce tenant isolation on CRM list endpoints across packages
 - `2023-09-08T16:24:37Z` — **Amira Hassan**: docs: Expand roadmap for education module epics behind feature flag
 - `2023-09-08T16:35:11Z` — **Grace Osei**: feat: Add performance review cycle entities for multi-tenant path
 - `2023-09-08T16:52:52Z` — **Elena Rossi**: Fix course enrollment capacity race (#2838)
@@ -44,3 +43,4 @@ Progress: 10874 / 37897
 - `2023-09-11T04:08:40Z` — **Grace Osei**: Document LMS certificate generation rules in API gateway
 - `2023-09-11T04:30:41Z` — **Noah Okonkwo**: Fix course enrollment capacity race after incident review
 - `2023-09-11T05:48:21Z` — **Grace Osei**: Add covering indexes for task board queries
+- `2023-09-11T06:42:16Z` — **Priya Nair**: test: Expand CRM customer search unit tests
