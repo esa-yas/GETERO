@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10875 / 37897
+Progress: 10876 / 37897
 
-- `2023-09-08T16:24:37Z` — **Amira Hassan**: docs: Expand roadmap for education module epics behind feature flag
 - `2023-09-08T16:35:11Z` — **Grace Osei**: feat: Add performance review cycle entities for multi-tenant path
 - `2023-09-08T16:52:52Z` — **Elena Rossi**: Fix course enrollment capacity race (#2838)
 - `2023-09-08T17:19:53Z` — **Marcus Webb**: perf: Add covering indexes for task board queries in API gateway
@@ -44,3 +43,4 @@ Progress: 10875 / 37897
 - `2023-09-11T04:30:41Z` — **Noah Okonkwo**: Fix course enrollment capacity race after incident review
 - `2023-09-11T05:48:21Z` — **Grace Osei**: Add covering indexes for task board queries
 - `2023-09-11T06:42:16Z` — **Priya Nair**: test: Expand CRM customer search unit tests
+- `2023-09-11T07:10:21Z` — **Noah Okonkwo**: Add skills taxonomy and employee skills across packages
