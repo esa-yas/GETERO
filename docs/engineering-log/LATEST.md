@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10887
-- when: 2023-09-11T11:32:55Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 10888
+- when: 2023-09-11T11:41:19Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
 - kind: test
-- message: test: Add leave approval workflow tests in API gateway
-- checksum: 03d98716b206ea1b53bca3d7ab0d0992ae20455cfdf73253e8c3e908d8547f8e
+- message: Add integration tests for lead conversion
+- checksum: 0b0e0d2917bd3d5bcc560c0428851e8d7381aeae19ecbd3add392366bc9ab34d
