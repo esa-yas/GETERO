@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10911
-- when: 2023-09-11T19:48:00Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 10912
+- when: 2023-09-11T20:43:49Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add performance review cycle entities
-- checksum: 5c70e5330fc581321f35523a4df19931544e5324c30be4322e7c31d421999943
+- message: feat: Add webhook endpoint registration
+- checksum: d38c5745bbdc5e2cfa2239bb22fef52f661f65bff4c9d8909a5ba68dcb02a6bd
