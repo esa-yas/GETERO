@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10896
-- when: 2023-09-11T14:06:47Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 10897
+- when: 2023-09-11T14:07:29Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Batch notification inserts for burst events
-- checksum: 97f57b908a2efcd3b2b13c65be1229a1cbb1e3500f02e87751b1ba72c8993555
+- kind: fix
+- message: fix: Fix file upload MIME allowlist bypass for multi-tenant path
+- checksum: 2cdcb278ea54dcb411c2ef6f962bc6e13c2f9e7681b75bf49b83c62fd37a11a4
