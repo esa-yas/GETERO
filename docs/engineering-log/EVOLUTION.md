@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10884 / 37897
+Progress: 10885 / 37897
 
-- `2023-09-08T20:05:23Z` — **Amira Hassan**: fix: Fix soft-deleted customers appearing in search
 - `2023-09-08T21:07:24Z` — **Theo Martin**: Add contract validation schema tests
 - `2023-09-09T01:49:41Z` — **Leo Petrov**: perf: Improve database indexing strategy for CRM
 - `2023-09-09T01:52:24Z` — **Leo Petrov**: refactor: Simplify LMS progress calculation pipeline in API gateway
@@ -44,3 +43,4 @@ Progress: 10884 / 37897
 - `2023-09-11T09:47:56Z` — **Priya Nair**: docs: Update API docs for project time entries
 - `2023-09-11T10:38:07Z` — **Theo Martin**: Align ESLint rules across packages in API gateway
 - `2023-09-11T10:51:36Z` — **Grace Osei**: feat: Add performance review cycle entities
+- `2023-09-11T11:02:15Z` — **Hannah Lind**: chore: Refresh seed data for demo organization (#2885)
