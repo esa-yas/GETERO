@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10873
-- when: 2023-09-11T04:30:41Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 10874
+- when: 2023-09-11T05:48:21Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix course enrollment capacity race after incident review
-- checksum: d65d1ce8ae59a4e2ae4ffa74dff9bca06eb4dd28029768c947676c3484fc824f
+- kind: perf
+- message: Add covering indexes for task board queries
+- checksum: 65854c948bda2c3fb865153a3c4c8cf88e4f2d8f3d3106f3b2dcb546e7e874e3
