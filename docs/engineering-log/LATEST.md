@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10908
-- when: 2023-09-11T17:58:10Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 10909
+- when: 2023-09-11T18:25:37Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: feat
-- message: Add learning path composition
-- checksum: 1467d59671b6da72e08340441a6e3c5d819f60af5119b8ff51cd43b31d04305a
+- kind: chore
+- message: chore: Align ESLint rules across packages for multi-tenant path
+- checksum: de3713f0bb90a5d1453c912300d2127b25894589ec160a03a1d430b93cc84ead
