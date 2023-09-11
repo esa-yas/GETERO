@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10890
-- when: 2023-09-11T12:29:08Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 10891
+- when: 2023-09-11T12:32:28Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: docs
-- message: Add HR leave policy configuration guide
-- checksum: f996afcea037718433d0ec3f2ffd21e8283ace920e09c7b0df246c526ac3d0c5
+- kind: refactor
+- message: Normalize list DTO mappers across modules after incident review
+- checksum: 36d77f2264d051b07c8820efcbfb19ee5eeda99b93ee821c5c49eee6e7e3a497
