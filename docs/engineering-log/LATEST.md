@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10907
-- when: 2023-09-11T17:32:54Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 10908
+- when: 2023-09-11T17:58:10Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Update React Query defaults for stale times with better error codes
-- checksum: e1d908e77b6247f864fc5e9d8135483f35fa2e44f911ab2c45b5c751d9169197
+- kind: feat
+- message: Add learning path composition
+- checksum: 1467d59671b6da72e08340441a6e3c5d819f60af5119b8ff51cd43b31d04305a
