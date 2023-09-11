@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10905
-- when: 2023-09-11T17:21:25Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 10906
+- when: 2023-09-11T17:31:27Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: test
-- message: test: Expand CRM customer search unit tests in API gateway
-- checksum: 516d1231cb424e43116348a9456b49ae1db148c3ac3ac6b8b51503d2f040930a
+- kind: fix
+- message: Fix exam attempt score rounding
+- checksum: e7be0b51efe1ec07aec6a58e1ea39149ad3fbc483e7ecfaf62137ca85bf4e820
