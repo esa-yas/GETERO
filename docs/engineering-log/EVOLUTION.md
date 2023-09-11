@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10906 / 37897
+Progress: 10907 / 37897
 
-- `2023-09-10T15:41:07Z` — **Grace Osei**: Fix task assignee unique constraint clash behind feature flag
 - `2023-09-10T16:02:14Z` — **Riley Brooks**: Add time entry logging API after incident review
 - `2023-09-10T16:06:17Z` — **Marcus Webb**: Add course enrollment integration coverage with better error codes
 - `2023-09-10T22:28:09Z` — **Noah Okonkwo**: Add webhook endpoint registration
@@ -44,3 +43,4 @@ Progress: 10906 / 37897
 - `2023-09-11T16:55:20Z` — **Diego Alvarez**: fix: Fix race condition in notification queue
 - `2023-09-11T17:21:25Z` — **Marcus Webb**: test: Expand CRM customer search unit tests in API gateway
 - `2023-09-11T17:31:27Z` — **Theo Martin**: Fix exam attempt score rounding
+- `2023-09-11T17:32:54Z` — **Marcus Webb**: chore: Update React Query defaults for stale times with better error codes

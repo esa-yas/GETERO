@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10906
-- when: 2023-09-11T17:31:27Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 10907
+- when: 2023-09-11T17:32:54Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix exam attempt score rounding
-- checksum: e7be0b51efe1ec07aec6a58e1ea39149ad3fbc483e7ecfaf62137ca85bf4e820
+- kind: chore
+- message: chore: Update React Query defaults for stale times with better error codes
+- checksum: e1d908e77b6247f864fc5e9d8135483f35fa2e44f911ab2c45b5c751d9169197
