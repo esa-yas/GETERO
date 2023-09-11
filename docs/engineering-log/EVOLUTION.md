@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10892 / 37897
+Progress: 10893 / 37897
 
-- `2023-09-09T17:07:47Z` — **Jonah Blake**: feat: Add Kanban column configuration per project
 - `2023-09-09T17:11:05Z` — **Jonah Blake**: docs: Document LMS certificate generation rules
 - `2023-09-09T17:20:55Z` — **Jonah Blake**: fix: Fix course enrollment capacity race
 - `2023-09-09T17:37:59Z` — **Priya Nair**: Restrict role assignment to org admins across packages
@@ -44,3 +43,4 @@ Progress: 10892 / 37897
 - `2023-09-11T12:29:08Z` — **Ava Chen**: Add HR leave policy configuration guide
 - `2023-09-11T12:32:28Z` — **Riley Brooks**: Normalize list DTO mappers across modules after incident review
 - `2023-09-11T12:48:04Z` — **Ava Chen**: feat: Add notification center scaffolding behind feature flag
+- `2023-09-11T13:23:24Z` — **Riley Brooks**: docs: Update API docs for project time entries

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10892
-- when: 2023-09-11T12:48:04Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 10893
+- when: 2023-09-11T13:23:24Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add notification center scaffolding behind feature flag
-- checksum: 47f7e1d67bf8f603933e31b0cc3ad400f2737f7ecb0c79584ac8c1eaa49d62a0
+- kind: docs
+- message: docs: Update API docs for project time entries
+- checksum: 83f4d6eb3bc7f117fa7283edde62dbb4e4de219bef82d1a02881c88e142b9e5b
