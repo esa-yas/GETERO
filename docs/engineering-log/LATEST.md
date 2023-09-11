@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10872
-- when: 2023-09-11T04:08:40Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 10873
+- when: 2023-09-11T04:30:41Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: docs
-- message: Document LMS certificate generation rules in API gateway
-- checksum: 04ff8efd770e160e612acac3dbc8628a521654c1512ba8c835c96df4400da797
+- kind: fix
+- message: Fix course enrollment capacity race after incident review
+- checksum: d65d1ce8ae59a4e2ae4ffa74dff9bca06eb4dd28029768c947676c3484fc824f
