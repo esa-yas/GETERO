@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10919
-- when: 2023-09-12T08:33:11Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 10920
+- when: 2023-09-12T08:35:06Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix sprint date validation when overlapping in API gateway
-- checksum: d48848eacea85cb8afd21e7476fccc80eb23594df6382267649c70372811d861
+- kind: feat
+- message: feat: Add employee profile linked to users
+- checksum: eedd9b1ce20f3b02aa3a4a6e4d76f33809f12e537b9803a80289d4b6542ba564
