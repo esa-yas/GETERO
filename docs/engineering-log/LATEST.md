@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10932
-- when: 2023-09-12T18:17:08Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 10933
+- when: 2023-09-12T18:58:08Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add learning path composition across packages
-- checksum: d907b3227279970f46808e010bad2da6be3056fec4f612b666bd69a5becb7edf
+- kind: fix
+- message: fix: Fix WebSocket reconnect storm on mobile networks (#2933)
+- checksum: 5c7f32704068ca5b7df7cc1a340d88133e8e0ff1021f3343f2fa348bf977f4b4
