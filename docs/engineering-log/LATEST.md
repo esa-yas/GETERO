@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10931
-- when: 2023-09-12T18:07:18Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 10932
+- when: 2023-09-12T18:17:08Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add notification center scaffolding
-- checksum: 7823a703c94d679670984d4127da83435fa33b7e0ffd46f1c52c1eed0a0871b8
+- message: feat: Add learning path composition across packages
+- checksum: d907b3227279970f46808e010bad2da6be3056fec4f612b666bd69a5becb7edf
