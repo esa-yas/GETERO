@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10926
-- when: 2023-09-12T13:53:02Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 10927
+- when: 2023-09-12T14:46:39Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
 - kind: test
-- message: test: Expand CRM customer search unit tests
-- checksum: de158d3afe51c72661d7c7eee8701c1185d2519d561e796bbe41bf08159fb2ec
+- message: test: Add integration tests for lead conversion
+- checksum: f4cb1ab5b50032b17c41bc210ad5ef2f36e60576a783f9c57dca3386e110a242
