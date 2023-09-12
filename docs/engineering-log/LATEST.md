@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10915
-- when: 2023-09-12T05:12:29Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 10916
+- when: 2023-09-12T06:27:06Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Align ESLint rules across packages
-- checksum: 6d1fb6d1609a0e45d172272bd73b0f401c205a7e925aa934ca618db0d843842e
+- kind: fix
+- message: fix: Fix race condition in notification queue for multi-tenant path
+- checksum: 9643acf83ea5a715451b19fbdd61016048136107c6a13df381f79e2d3625d2c0
