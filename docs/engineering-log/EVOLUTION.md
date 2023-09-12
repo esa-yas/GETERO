@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10916 / 37897
+Progress: 10917 / 37897
 
-- `2023-09-11T07:27:10Z` — **Jonah Blake**: Expand roadmap for education module epics across packages
 - `2023-09-11T08:11:48Z` — **Ava Chen**: security: Restrict role assignment to org admins across packages
 - `2023-09-11T08:34:00Z` — **Marcus Webb**: security: Restrict role assignment to org admins
 - `2023-09-11T08:55:04Z` — **Kai Nakamura**: feat: Add milestone tracking for projects in API gateway
@@ -44,3 +43,4 @@ Progress: 10916 / 37897
 - `2023-09-11T21:00:53Z` — **Priya Nair**: Add webhook endpoint registration
 - `2023-09-12T05:12:29Z` — **Riley Brooks**: chore: Align ESLint rules across packages
 - `2023-09-12T06:27:06Z` — **Noah Okonkwo**: fix: Fix race condition in notification queue for multi-tenant path
+- `2023-09-12T07:25:52Z` — **Noah Okonkwo**: feat: Add instructor dashboard aggregate queries with better error codes
