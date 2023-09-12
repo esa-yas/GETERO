@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10917 / 37897
+Progress: 10918 / 37897
 
-- `2023-09-11T08:11:48Z` — **Ava Chen**: security: Restrict role assignment to org admins across packages
 - `2023-09-11T08:34:00Z` — **Marcus Webb**: security: Restrict role assignment to org admins
 - `2023-09-11T08:55:04Z` — **Kai Nakamura**: feat: Add milestone tracking for projects in API gateway
 - `2023-09-11T09:34:33Z` — **Priya Nair**: Audit log permission grant/revoke events with better error codes
@@ -44,3 +43,4 @@ Progress: 10917 / 37897
 - `2023-09-12T05:12:29Z` — **Riley Brooks**: chore: Align ESLint rules across packages
 - `2023-09-12T06:27:06Z` — **Noah Okonkwo**: fix: Fix race condition in notification queue for multi-tenant path
 - `2023-09-12T07:25:52Z` — **Noah Okonkwo**: feat: Add instructor dashboard aggregate queries with better error codes
+- `2023-09-12T08:10:06Z` — **Kai Nakamura**: Add employee profile linked to users
