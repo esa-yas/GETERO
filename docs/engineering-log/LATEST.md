@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10922
-- when: 2023-09-12T12:22:38Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 10923
+- when: 2023-09-12T12:50:21Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Refactor CRM repositories for tenant scoping with better error codes
-- checksum: b1d10524503479f37c97820353ed55231d20452eb4af9c8578c7f38ee07e651a
+- kind: chore
+- message: Bump Fastify and security-related plugins with better error codes
+- checksum: c59f9daac47eb327104729dbf5368adaee0a87d98303686c7cdacafe7224502d
