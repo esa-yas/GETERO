@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10923
-- when: 2023-09-12T12:50:21Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 10924
+- when: 2023-09-12T13:21:41Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: chore
-- message: Bump Fastify and security-related plugins with better error codes
-- checksum: c59f9daac47eb327104729dbf5368adaee0a87d98303686c7cdacafe7224502d
+- kind: fix
+- message: fix: Fix exam attempt score rounding for multi-tenant path
+- checksum: 212dad9ed239245977eccf005dbfbb185ecdcd78efed9720877ef966ad5b084d

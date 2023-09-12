@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10923 / 37897
+Progress: 10924 / 37897
 
-- `2023-09-11T10:51:36Z` — **Grace Osei**: feat: Add performance review cycle entities
 - `2023-09-11T11:02:15Z` — **Hannah Lind**: chore: Refresh seed data for demo organization (#2885)
 - `2023-09-11T11:05:50Z` — **Hannah Lind**: Add milestone tracking for projects with better error codes
 - `2023-09-11T11:32:55Z` — **Hannah Lind**: test: Add leave approval workflow tests in API gateway
@@ -44,3 +43,4 @@ Progress: 10923 / 37897
 - `2023-09-12T11:02:01Z` — **Hannah Lind**: fix: Fix race condition in notification queue
 - `2023-09-12T12:22:38Z` — **Hannah Lind**: refactor: Refactor CRM repositories for tenant scoping with better error codes
 - `2023-09-12T12:50:21Z` — **Diego Alvarez**: Bump Fastify and security-related plugins with better error codes
+- `2023-09-12T13:21:41Z` — **Noah Okonkwo**: fix: Fix exam attempt score rounding for multi-tenant path
