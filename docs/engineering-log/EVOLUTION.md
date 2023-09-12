@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10928 / 37897
+Progress: 10929 / 37897
 
-- `2023-09-11T11:41:27Z` — **Elena Rossi**: Add employee goals and check-ins
 - `2023-09-11T12:29:08Z` — **Ava Chen**: Add HR leave policy configuration guide
 - `2023-09-11T12:32:28Z` — **Riley Brooks**: Normalize list DTO mappers across modules after incident review
 - `2023-09-11T12:48:04Z` — **Ava Chen**: feat: Add notification center scaffolding behind feature flag
@@ -44,3 +43,4 @@ Progress: 10928 / 37897
 - `2023-09-12T13:53:02Z` — **Theo Martin**: test: Expand CRM customer search unit tests
 - `2023-09-12T14:46:39Z` — **Elena Rossi**: test: Add integration tests for lead conversion
 - `2023-09-12T15:52:53Z` — **Elena Rossi**: feat: Add lead capture and qualification workflow with better error codes
+- `2023-09-12T17:34:17Z` — **Sofia Park**: Refresh seed data for demo organization after incident review
