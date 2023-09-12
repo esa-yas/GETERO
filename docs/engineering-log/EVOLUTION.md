@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10936 / 37897
+Progress: 10937 / 37897
 
-- `2023-09-11T14:07:29Z` — **Kai Nakamura**: fix: Fix file upload MIME allowlist bypass for multi-tenant path
 - `2023-09-11T14:32:45Z` — **Priya Nair**: Fix pipeline stage reorder off-by-one across packages
 - `2023-09-11T15:37:52Z` — **Elena Rossi**: Add integration tests for lead conversion (#2899)
 - `2023-09-11T16:04:36Z` — **Hannah Lind**: docs: Add HR leave policy configuration guide for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 10936 / 37897
 - `2023-09-12T20:28:09Z` — **Ava Chen**: refactor: Normalize list DTO mappers across modules behind feature flag
 - `2023-09-12T20:44:33Z` — **Ava Chen**: Add employment contract storage model (#2935)
 - `2023-09-12T20:46:27Z` — **Ava Chen**: feat: Add skills taxonomy and employee skills across packages
+- `2023-09-12T23:05:45Z` — **Ava Chen**: Normalize list DTO mappers across modules (#2937)
