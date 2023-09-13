@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10944 / 37897
+Progress: 10945 / 37897
 
-- `2023-09-11T17:21:25Z` — **Marcus Webb**: test: Expand CRM customer search unit tests in API gateway
 - `2023-09-11T17:31:27Z` — **Theo Martin**: Fix exam attempt score rounding
 - `2023-09-11T17:32:54Z` — **Marcus Webb**: chore: Update React Query defaults for stale times with better error codes
 - `2023-09-11T17:58:10Z` — **Priya Nair**: Add learning path composition
@@ -44,3 +43,4 @@ Progress: 10944 / 37897
 - `2023-09-13T06:43:15Z` — **Noah Okonkwo**: perf: Batch notification inserts for burst events
 - `2023-09-13T07:12:18Z` — **Leo Petrov**: feat: Add file attachment metadata model (#2943)
 - `2023-09-13T07:31:59Z` — **Elena Rossi**: Enforce tenant isolation on CRM list endpoints (#2944)
+- `2023-09-13T07:59:31Z` — **Hannah Lind**: feat: Add employee profile linked to users
