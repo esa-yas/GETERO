@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10942
-- when: 2023-09-13T06:43:15Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 10943
+- when: 2023-09-13T07:12:18Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Batch notification inserts for burst events
-- checksum: c13a983d360e77c8fa97debee503638ccc7fe3af9c33209cfc223583774da123
+- kind: feat
+- message: feat: Add file attachment metadata model (#2943)
+- checksum: 903629559c6e75b28ec551572ce152c5c2c35488ed43c40d79b2d2060f981f6c
