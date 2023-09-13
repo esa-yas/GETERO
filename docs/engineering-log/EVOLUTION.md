@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10938 / 37897
+Progress: 10939 / 37897
 
-- `2023-09-11T15:37:52Z` — **Elena Rossi**: Add integration tests for lead conversion (#2899)
 - `2023-09-11T16:04:36Z` — **Hannah Lind**: docs: Add HR leave policy configuration guide for multi-tenant path
 - `2023-09-11T16:21:22Z` — **Amira Hassan**: Fix exam attempt score rounding for multi-tenant path
 - `2023-09-11T16:31:44Z` — **Amira Hassan**: Document CRM pipeline stage contracts after incident review
@@ -44,3 +43,4 @@ Progress: 10938 / 37897
 - `2023-09-12T20:46:27Z` — **Ava Chen**: feat: Add skills taxonomy and employee skills across packages
 - `2023-09-12T23:05:45Z` — **Ava Chen**: Normalize list DTO mappers across modules (#2937)
 - `2023-09-13T00:53:42Z` — **Kai Nakamura**: feat: Add learning path composition
+- `2023-09-13T03:43:28Z` — **Priya Nair**: Add lead capture and qualification workflow after incident review
