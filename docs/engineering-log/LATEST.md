@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10955
-- when: 2023-09-13T21:44:04Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 10956
+- when: 2023-09-13T23:39:37Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: docs
-- message: Update API docs for project time entries for multi-tenant path
-- checksum: 8d90d5cd012c46781110e18d3a6c12e11737ba1786dd1bde6aca1a60a913380e
+- kind: chore
+- message: chore: Align ESLint rules across packages (#2956)
+- checksum: 3527e73d659b5ba1a3a37baa957f691f71e3cde3502d824d6599b6e037e30391
