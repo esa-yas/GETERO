@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10941
-- when: 2023-09-13T04:49:08Z
+- commit_index: 10942
+- when: 2023-09-13T06:43:15Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix sprint date validation when overlapping
-- checksum: 78eb704edca5208a7faf6fd7ec83b18bc40632d450bb536c5326e99f8544b6ed
+- kind: perf
+- message: perf: Batch notification inserts for burst events
+- checksum: c13a983d360e77c8fa97debee503638ccc7fe3af9c33209cfc223583774da123
