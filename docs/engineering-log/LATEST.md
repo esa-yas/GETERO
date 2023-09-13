@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10940
-- when: 2023-09-13T04:14:48Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 10941
+- when: 2023-09-13T04:49:08Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: chore
-- message: Align ESLint rules across packages with better error codes
-- checksum: 00c17b2cb89145a2e4a77b9ea1bcce0e8a8f24399fa275fa10f30b473463a28e
+- kind: fix
+- message: fix: Fix sprint date validation when overlapping
+- checksum: 78eb704edca5208a7faf6fd7ec83b18bc40632d450bb536c5326e99f8544b6ed

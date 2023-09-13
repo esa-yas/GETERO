@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10940 / 37897
+Progress: 10941 / 37897
 
-- `2023-09-11T16:21:22Z` — **Amira Hassan**: Fix exam attempt score rounding for multi-tenant path
 - `2023-09-11T16:31:44Z` — **Amira Hassan**: Document CRM pipeline stage contracts after incident review
 - `2023-09-11T16:38:03Z` — **Kai Nakamura**: Bump Fastify and security-related plugins across packages
 - `2023-09-11T16:55:20Z` — **Diego Alvarez**: fix: Fix race condition in notification queue
@@ -44,3 +43,4 @@ Progress: 10940 / 37897
 - `2023-09-13T00:53:42Z` — **Kai Nakamura**: feat: Add learning path composition
 - `2023-09-13T03:43:28Z` — **Priya Nair**: Add lead capture and qualification workflow after incident review
 - `2023-09-13T04:14:48Z` — **Priya Nair**: Align ESLint rules across packages with better error codes
+- `2023-09-13T04:49:08Z` — **Noah Okonkwo**: fix: Fix sprint date validation when overlapping
