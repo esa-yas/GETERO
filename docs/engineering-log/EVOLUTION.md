@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10943 / 37897
+Progress: 10944 / 37897
 
-- `2023-09-11T16:55:20Z` — **Diego Alvarez**: fix: Fix race condition in notification queue
 - `2023-09-11T17:21:25Z` — **Marcus Webb**: test: Expand CRM customer search unit tests in API gateway
 - `2023-09-11T17:31:27Z` — **Theo Martin**: Fix exam attempt score rounding
 - `2023-09-11T17:32:54Z` — **Marcus Webb**: chore: Update React Query defaults for stale times with better error codes
@@ -44,3 +43,4 @@ Progress: 10943 / 37897
 - `2023-09-13T04:49:08Z` — **Noah Okonkwo**: fix: Fix sprint date validation when overlapping
 - `2023-09-13T06:43:15Z` — **Noah Okonkwo**: perf: Batch notification inserts for burst events
 - `2023-09-13T07:12:18Z` — **Leo Petrov**: feat: Add file attachment metadata model (#2943)
+- `2023-09-13T07:31:59Z` — **Elena Rossi**: Enforce tenant isolation on CRM list endpoints (#2944)
