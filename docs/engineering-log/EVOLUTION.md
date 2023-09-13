@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10948 / 37897
+Progress: 10949 / 37897
 
-- `2023-09-11T18:25:37Z` — **Theo Martin**: chore: Align ESLint rules across packages for multi-tenant path
 - `2023-09-11T18:37:51Z` — **Marcus Webb**: security: Add signed URL pattern for file downloads behind feature flag
 - `2023-09-11T19:48:00Z` — **Diego Alvarez**: feat: Add performance review cycle entities
 - `2023-09-11T20:43:49Z` — **Hannah Lind**: feat: Add webhook endpoint registration
@@ -44,3 +43,4 @@ Progress: 10948 / 37897
 - `2023-09-13T07:59:58Z` — **Kai Nakamura**: Add CRM customer profile model
 - `2023-09-13T08:35:49Z` — **Kai Nakamura**: test: Add contract validation schema tests
 - `2023-09-13T10:54:03Z` — **Theo Martin**: test: Expand CRM customer search unit tests after incident review
+- `2023-09-13T11:13:37Z` — **Grace Osei**: fix: Fix file upload MIME allowlist bypass for multi-tenant path
