@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10945
-- when: 2023-09-13T07:59:31Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 10946
+- when: 2023-09-13T07:59:58Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add employee profile linked to users
-- checksum: 498244d7929f22d2d58d51f2ede9b8d24d560b8210469740703221b963ed6529
+- message: Add CRM customer profile model
+- checksum: e659447c4aabdf9dac0896a7b74b663da1d1e11e43e4a468c39fda0d5a67092a
