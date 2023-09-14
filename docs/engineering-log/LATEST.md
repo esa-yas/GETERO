@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10978
-- when: 2023-09-14T17:45:41Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 10979
+- when: 2023-09-14T18:07:46Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add CRM customer profile model
-- checksum: f49f985a1fa0f32412ea0b918ffb8e90cd4a89dc67f5fced4de91ff6485c8631
+- kind: fix
+- message: Fix WebSocket reconnect storm on mobile networks behind feature flag
+- checksum: 6e1dc9c77c44b8cfee8221db885613b57e4adf2c80aa9ebde0fbc3e97c6ae011

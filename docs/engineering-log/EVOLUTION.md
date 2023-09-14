@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10978 / 37897
+Progress: 10979 / 37897
 
-- `2023-09-13T03:43:28Z` — **Priya Nair**: Add lead capture and qualification workflow after incident review
 - `2023-09-13T04:14:48Z` — **Priya Nair**: Align ESLint rules across packages with better error codes
 - `2023-09-13T04:49:08Z` — **Noah Okonkwo**: fix: Fix sprint date validation when overlapping
 - `2023-09-13T06:43:15Z` — **Noah Okonkwo**: perf: Batch notification inserts for burst events
@@ -44,3 +43,4 @@ Progress: 10978 / 37897
 - `2023-09-14T17:17:14Z` — **Hannah Lind**: perf: Add covering indexes for task board queries behind feature flag
 - `2023-09-14T17:44:47Z` — **Hannah Lind**: Add deal tracking activity timeline across packages
 - `2023-09-14T17:45:41Z` — **Riley Brooks**: feat: Add CRM customer profile model
+- `2023-09-14T18:07:46Z` — **Marcus Webb**: Fix WebSocket reconnect storm on mobile networks behind feature flag
