@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10957
-- when: 2023-09-14T01:37:10Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 10958
+- when: 2023-09-14T05:07:01Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: test
-- message: Add contract validation schema tests
-- checksum: 7217126ddfcf83e54a9c6be3f1cf3eaa949773051edc28d3ddc30fd30c86f869
+- kind: feat
+- message: feat: Add CRM customer profile model across packages
+- checksum: 4bde55a93d0429da5f6f1e538c73bca14c81d889e30b2c6b37fefcd7d71ee409
