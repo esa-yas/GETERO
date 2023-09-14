@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10976
-- when: 2023-09-14T17:17:14Z
+- commit_index: 10977
+- when: 2023-09-14T17:44:47Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Add covering indexes for task board queries behind feature flag
-- checksum: 061a7b07be580d6e583514b093d54b89fbd05e33a3317033670ac01af9cfdb71
+- kind: feat
+- message: Add deal tracking activity timeline across packages
+- checksum: 8411f16ec113b6f10aa060bd7cdcc7d159a1706632fd9e9d38685fc4c77291b9
