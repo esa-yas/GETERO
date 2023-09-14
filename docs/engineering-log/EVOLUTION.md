@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10966 / 37897
+Progress: 10967 / 37897
 
-- `2023-09-12T14:46:39Z` — **Elena Rossi**: test: Add integration tests for lead conversion
 - `2023-09-12T15:52:53Z` — **Elena Rossi**: feat: Add lead capture and qualification workflow with better error codes
 - `2023-09-12T17:34:17Z` — **Sofia Park**: Refresh seed data for demo organization after incident review
 - `2023-09-12T17:44:08Z` — **Priya Nair**: Add LMS course and lesson schema
@@ -44,3 +43,4 @@ Progress: 10966 / 37897
 - `2023-09-14T11:55:24Z` — **Riley Brooks**: Fix WebSocket reconnect storm on mobile networks across packages
 - `2023-09-14T11:58:52Z` — **Diego Alvarez**: Add assignment submission flow after incident review
 - `2023-09-14T12:32:20Z` — **Amira Hassan**: Add learning path composition behind feature flag
+- `2023-09-14T12:41:39Z` — **Diego Alvarez**: Split HR module into attendance and leave services behind feature flag

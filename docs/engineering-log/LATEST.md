@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10966
-- when: 2023-09-14T12:32:20Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 10967
+- when: 2023-09-14T12:41:39Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: feat
-- message: Add learning path composition behind feature flag
-- checksum: c192ab0b797e067a686502a9af01156f5013d4a4da6e510f767c0bfbdb32b3b4
+- kind: refactor
+- message: Split HR module into attendance and leave services behind feature flag
+- checksum: 7c3c6926fbff65e935bf8f76a3ebd79aa241d0dfe37b8d5befbbf12e13e325be
