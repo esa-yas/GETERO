@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10982
-- when: 2023-09-14T19:08:54Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 10983
+- when: 2023-09-14T20:41:11Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add LMS course and lesson schema behind feature flag
-- checksum: 3b075cd129abfebf7af85fa24d35d9e05dfdd89a9f3b0233b0ca1d0fb0dbae77
+- kind: refactor
+- message: Simplify LMS progress calculation pipeline (#2983)
+- checksum: e6f855da25df98c635300bb311d64db6a1987243609ae569be4dd86439822c09

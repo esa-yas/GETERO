@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10982 / 37897
+Progress: 10983 / 37897
 
-- `2023-09-13T07:12:18Z` — **Leo Petrov**: feat: Add file attachment metadata model (#2943)
 - `2023-09-13T07:31:59Z` — **Elena Rossi**: Enforce tenant isolation on CRM list endpoints (#2944)
 - `2023-09-13T07:59:31Z` — **Hannah Lind**: feat: Add employee profile linked to users
 - `2023-09-13T07:59:58Z` — **Kai Nakamura**: Add CRM customer profile model
@@ -44,3 +43,4 @@ Progress: 10982 / 37897
 - `2023-09-14T18:19:38Z` — **Ava Chen**: Add file attachment metadata model
 - `2023-09-14T19:03:07Z` — **Diego Alvarez**: Add covering indexes for task board queries behind feature flag
 - `2023-09-14T19:08:54Z` — **Noah Okonkwo**: feat: Add LMS course and lesson schema behind feature flag
+- `2023-09-14T20:41:11Z` — **Riley Brooks**: Simplify LMS progress calculation pipeline (#2983)
