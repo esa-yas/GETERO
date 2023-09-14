@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10979
-- when: 2023-09-14T18:07:46Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 10980
+- when: 2023-09-14T18:19:38Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix WebSocket reconnect storm on mobile networks behind feature flag
-- checksum: 6e1dc9c77c44b8cfee8221db885613b57e4adf2c80aa9ebde0fbc3e97c6ae011
+- kind: feat
+- message: Add file attachment metadata model
+- checksum: 55c6f261796b7c88d511dae39ed572303f763d04f81d2868f5cfc608406942e0
