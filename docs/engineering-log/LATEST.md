@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10963
-- when: 2023-09-14T11:37:02Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 10964
+- when: 2023-09-14T11:55:24Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: security
-- message: Audit log permission grant/revoke events across packages
-- checksum: a300a857ece2d1103b29387e1b8ea5926a63f22b0aee0321f3c7e321dfe58d8d
+- kind: fix
+- message: Fix WebSocket reconnect storm on mobile networks across packages
+- checksum: 2bc0f78e0c25ff3a1c99592ed2ec1e0d8562a8d6f31ff99a446d2a9e75584662
