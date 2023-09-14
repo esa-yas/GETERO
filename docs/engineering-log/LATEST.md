@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10962
-- when: 2023-09-14T11:17:57Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 10963
+- when: 2023-09-14T11:37:02Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Align ESLint rules across packages behind feature flag
-- checksum: adba24aa1ca96afaf0cc1f0b312f4e8bb62f70e8bcd105f3f110c518cf21f4cd
+- kind: security
+- message: Audit log permission grant/revoke events across packages
+- checksum: a300a857ece2d1103b29387e1b8ea5926a63f22b0aee0321f3c7e321dfe58d8d
