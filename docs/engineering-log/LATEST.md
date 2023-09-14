@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10977
-- when: 2023-09-14T17:44:47Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 10978
+- when: 2023-09-14T17:45:41Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
 - kind: feat
-- message: Add deal tracking activity timeline across packages
-- checksum: 8411f16ec113b6f10aa060bd7cdcc7d159a1706632fd9e9d38685fc4c77291b9
+- message: feat: Add CRM customer profile model
+- checksum: f49f985a1fa0f32412ea0b918ffb8e90cd4a89dc67f5fced4de91ff6485c8631
