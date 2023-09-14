@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10969
-- when: 2023-09-14T14:58:07Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 10970
+- when: 2023-09-14T15:32:32Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add lesson progress tracking with better error codes
-- checksum: cad02fb7e818e7c2e812574bfbdde63434992abbe90736445aa53e9242817d9c
+- kind: refactor
+- message: refactor: Split HR module into attendance and leave services after incident review
+- checksum: 62ff261fe304560c151e7b0fbfe71d2f7de3f66a58ad76bf3574dd9598f2067a

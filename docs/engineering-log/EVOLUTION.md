@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10969 / 37897
+Progress: 10970 / 37897
 
-- `2023-09-12T17:44:08Z` — **Priya Nair**: Add LMS course and lesson schema
 - `2023-09-12T18:07:18Z` — **Noah Okonkwo**: feat: Add notification center scaffolding
 - `2023-09-12T18:17:08Z` — **Sofia Park**: feat: Add learning path composition across packages
 - `2023-09-12T18:58:08Z` — **Ava Chen**: fix: Fix WebSocket reconnect storm on mobile networks (#2933)
@@ -44,3 +43,4 @@ Progress: 10969 / 37897
 - `2023-09-14T12:41:39Z` — **Diego Alvarez**: Split HR module into attendance and leave services behind feature flag
 - `2023-09-14T13:49:20Z` — **Diego Alvarez**: Update React Query defaults for stale times for multi-tenant path
 - `2023-09-14T14:58:07Z` — **Sofia Park**: feat: Add lesson progress tracking with better error codes
+- `2023-09-14T15:32:32Z` — **Leo Petrov**: refactor: Split HR module into attendance and leave services after incident review
