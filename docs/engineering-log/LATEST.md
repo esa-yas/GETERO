@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10975
-- when: 2023-09-14T17:08:29Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 10976
+- when: 2023-09-14T17:17:14Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix CRM search pagination total count
-- checksum: 5c3969c662cc68a3273dd21db83b38892b4c8452ecdac9bc57202077a0607688
+- kind: perf
+- message: perf: Add covering indexes for task board queries behind feature flag
+- checksum: 061a7b07be580d6e583514b093d54b89fbd05e33a3317033670ac01af9cfdb71
