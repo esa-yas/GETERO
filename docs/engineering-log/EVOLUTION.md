@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10971 / 37897
+Progress: 10972 / 37897
 
-- `2023-09-12T18:17:08Z` — **Sofia Park**: feat: Add learning path composition across packages
 - `2023-09-12T18:58:08Z` — **Ava Chen**: fix: Fix WebSocket reconnect storm on mobile networks (#2933)
 - `2023-09-12T20:28:09Z` — **Ava Chen**: refactor: Normalize list DTO mappers across modules behind feature flag
 - `2023-09-12T20:44:33Z` — **Ava Chen**: Add employment contract storage model (#2935)
@@ -44,3 +43,4 @@ Progress: 10971 / 37897
 - `2023-09-14T14:58:07Z` — **Sofia Park**: feat: Add lesson progress tracking with better error codes
 - `2023-09-14T15:32:32Z` — **Leo Petrov**: refactor: Split HR module into attendance and leave services after incident review
 - `2023-09-14T15:40:23Z` — **Elena Rossi**: refactor: Reorganize Fastify plugin registration order across packages
+- `2023-09-14T15:59:49Z` — **Noah Okonkwo**: test: Add project kanban move regression tests
