@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10980
-- when: 2023-09-14T18:19:38Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 10981
+- when: 2023-09-14T19:03:07Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: feat
-- message: Add file attachment metadata model
-- checksum: 55c6f261796b7c88d511dae39ed572303f763d04f81d2868f5cfc608406942e0
+- kind: perf
+- message: Add covering indexes for task board queries behind feature flag
+- checksum: e707267baed7daebaa56e8deb5e8d7734d7f72aa5d663b634e975171e9cdeac7
