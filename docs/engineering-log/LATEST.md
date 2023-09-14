@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10968
-- when: 2023-09-14T13:49:20Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 10969
+- when: 2023-09-14T14:58:07Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: chore
-- message: Update React Query defaults for stale times for multi-tenant path
-- checksum: a446c4349c8c7a672643c3e7f19db114c40769243c568f2fc95f08ea6c0214cc
+- kind: feat
+- message: feat: Add lesson progress tracking with better error codes
+- checksum: cad02fb7e818e7c2e812574bfbdde63434992abbe90736445aa53e9242817d9c
