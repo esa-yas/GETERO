@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11009 / 37897
+Progress: 11010 / 37897
 
-- `2023-09-14T15:32:32Z` — **Leo Petrov**: refactor: Split HR module into attendance and leave services after incident review
 - `2023-09-14T15:40:23Z` — **Elena Rossi**: refactor: Reorganize Fastify plugin registration order across packages
 - `2023-09-14T15:59:49Z` — **Noah Okonkwo**: test: Add project kanban move regression tests
 - `2023-09-14T16:56:49Z` — **Priya Nair**: security: Validate webhook secret length requirements
@@ -44,3 +43,4 @@ Progress: 11009 / 37897
 - `2023-09-15T16:02:50Z` — **Kai Nakamura**: Add milestone tracking for projects
 - `2023-09-15T16:04:21Z` — **Kai Nakamura**: test: Add contract validation schema tests in API gateway
 - `2023-09-15T16:36:47Z` — **Theo Martin**: fix: Fix leave balance double-decrement after incident review
+- `2023-09-15T16:43:04Z` — **Theo Martin**: fix: Fix course enrollment capacity race

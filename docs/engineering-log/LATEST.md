@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11009
-- when: 2023-09-15T16:36:47Z
+- commit_index: 11010
+- when: 2023-09-15T16:43:04Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 1
 - kind: fix
-- message: fix: Fix leave balance double-decrement after incident review
-- checksum: 8f9d6b7b7736ede28669adc2f97ac129166f562e69610ac8b63413b981c4e146
+- message: fix: Fix course enrollment capacity race
+- checksum: 215eeb7e98b9017b48e6202d094bc23eab1a99d13bb8c9a8bc4c7baafaeb1d0f
