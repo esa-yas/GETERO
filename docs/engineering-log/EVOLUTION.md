@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10988 / 37897
+Progress: 10989 / 37897
 
-- `2023-09-13T11:13:37Z` — **Grace Osei**: fix: Fix file upload MIME allowlist bypass for multi-tenant path
 - `2023-09-13T12:16:31Z` — **Grace Osei**: Add milestone tracking for projects after incident review
 - `2023-09-13T13:44:54Z` — **Grace Osei**: refactor: Reorganize Fastify plugin registration order with better error codes
 - `2023-09-13T14:28:59Z` — **Kai Nakamura**: Fix sprint date validation when overlapping
@@ -44,3 +43,4 @@ Progress: 10988 / 37897
 - `2023-09-15T02:45:16Z` — **Sofia Park**: feat: Add skills taxonomy and employee skills (#2986)
 - `2023-09-15T03:14:48Z` — **Elena Rossi**: Update React Query defaults for stale times in API gateway
 - `2023-09-15T03:40:07Z` — **Amira Hassan**: Fix WebSocket reconnect storm on mobile networks across packages
+- `2023-09-15T04:21:10Z` — **Elena Rossi**: Add HR leave policy configuration guide
