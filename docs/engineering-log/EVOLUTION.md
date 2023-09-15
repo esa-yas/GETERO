@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11000 / 37897
+Progress: 11001 / 37897
 
-- `2023-09-14T11:05:47Z` — **Ava Chen**: Split HR module into attendance and leave services
 - `2023-09-14T11:17:57Z` — **Marcus Webb**: chore: Align ESLint rules across packages behind feature flag
 - `2023-09-14T11:37:02Z` — **Leo Petrov**: Audit log permission grant/revoke events across packages
 - `2023-09-14T11:55:24Z` — **Riley Brooks**: Fix WebSocket reconnect storm on mobile networks across packages
@@ -44,3 +43,4 @@ Progress: 11000 / 37897
 - `2023-09-15T13:04:22Z` — **Riley Brooks**: Enforce tenant isolation on CRM list endpoints (#2998)
 - `2023-09-15T13:18:34Z` — **Amira Hassan**: fix: Fix exam attempt score rounding behind feature flag
 - `2023-09-15T14:03:03Z` — **Theo Martin**: Fix leave balance double-decrement (#3000)
+- `2023-09-15T14:11:21Z` — **Noah Okonkwo**: Add notification center scaffolding in API gateway

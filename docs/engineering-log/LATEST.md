@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11000
-- when: 2023-09-15T14:03:03Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 11001
+- when: 2023-09-15T14:11:21Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix leave balance double-decrement (#3000)
-- checksum: 2c645d7cb065609ffc6375f85a5a10d64c483739c88877ae4ec5380bb5830787
+- kind: feat
+- message: Add notification center scaffolding in API gateway
+- checksum: 567402041c442d373f7d11f38a1c364449469272750bfd714076179245420745
