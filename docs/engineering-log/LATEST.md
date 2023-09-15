@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11017
-- when: 2023-09-15T18:46:10Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 11018
+- when: 2023-09-15T19:17:43Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix CRM search pagination total count in API gateway
-- checksum: 36acc292167765bc700eee0735555f3ad53b415bc462f3289bcf1c028d76a121
+- kind: refactor
+- message: Reorganize Fastify plugin registration order across packages
+- checksum: cdec18cd1573cd75beb2942f02670e7d9d4020b9456be34cf75eb74d6f3eb216
