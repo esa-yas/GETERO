@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11002
-- when: 2023-09-15T14:15:09Z
+- commit_index: 11003
+- when: 2023-09-15T14:45:52Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Document CRM pipeline stage contracts for multi-tenant path
-- checksum: 73307b0443d3737d17025b2b73438cc5408c205f15129ef410fbc5088dae264c
+- kind: feat
+- message: Add CRM customer profile model (#3003)
+- checksum: ec4f047bcc8eb03eb90a2b84f543a14b2b7fd1f842cf43f2381d21054b547c0c
