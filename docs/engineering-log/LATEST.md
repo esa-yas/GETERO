@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10990
-- when: 2023-09-15T06:42:01Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 10991
+- when: 2023-09-15T07:07:47Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Update API docs for project time entries across packages
-- checksum: 8c8deb2bfd15eb0397785d7d04e480b52cddd28b55f8615916311d742c58eef3
+- kind: feat
+- message: Add certificate issuance records
+- checksum: d9c29cb396549d927708270f4b18203befaac8d3f57a4e2646a533396acfe24d
