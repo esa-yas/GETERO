@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11015
-- when: 2023-09-15T18:18:59Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 11016
+- when: 2023-09-15T18:32:42Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: test
-- message: Add course enrollment integration coverage
-- checksum: ca1ccfaddc9cfa8ec6328778e1a25c7dd2ced8870f2497af310773632c7647a3
+- kind: fix
+- message: Fix exam attempt score rounding in API gateway
+- checksum: 88d77342ecff4c222eb24b623415faa9ced4d258082e2743193108d1c29cbe31

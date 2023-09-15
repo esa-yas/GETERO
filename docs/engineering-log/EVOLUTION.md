@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11015 / 37897
+Progress: 11016 / 37897
 
-- `2023-09-14T17:17:14Z` — **Hannah Lind**: perf: Add covering indexes for task board queries behind feature flag
 - `2023-09-14T17:44:47Z` — **Hannah Lind**: Add deal tracking activity timeline across packages
 - `2023-09-14T17:45:41Z` — **Riley Brooks**: feat: Add CRM customer profile model
 - `2023-09-14T18:07:46Z` — **Marcus Webb**: Fix WebSocket reconnect storm on mobile networks behind feature flag
@@ -44,3 +43,4 @@ Progress: 11015 / 37897
 - `2023-09-15T17:35:48Z` — **Jonah Blake**: test: Add course enrollment integration coverage in API gateway
 - `2023-09-15T18:10:07Z` — **Hannah Lind**: fix: Fix attendance timezone boundary in API gateway
 - `2023-09-15T18:18:59Z` — **Elena Rossi**: Add course enrollment integration coverage
+- `2023-09-15T18:32:42Z` — **Hannah Lind**: Fix exam attempt score rounding in API gateway
