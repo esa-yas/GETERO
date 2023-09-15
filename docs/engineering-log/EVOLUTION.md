@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10998 / 37897
+Progress: 10999 / 37897
 
-- `2023-09-14T07:04:37Z` — **Ava Chen**: Add Kanban column configuration per project for multi-tenant path
 - `2023-09-14T08:40:00Z` — **Ava Chen**: Validate webhook secret length requirements behind feature flag
 - `2023-09-14T11:05:47Z` — **Ava Chen**: Split HR module into attendance and leave services
 - `2023-09-14T11:17:57Z` — **Marcus Webb**: chore: Align ESLint rules across packages behind feature flag
@@ -44,3 +43,4 @@ Progress: 10998 / 37897
 - `2023-09-15T10:54:51Z` — **Ava Chen**: Upgrade Prisma and regenerate client
 - `2023-09-15T12:34:28Z` — **Grace Osei**: chore: Update React Query defaults for stale times (#2997)
 - `2023-09-15T13:04:22Z` — **Riley Brooks**: Enforce tenant isolation on CRM list endpoints (#2998)
+- `2023-09-15T13:18:34Z` — **Amira Hassan**: fix: Fix exam attempt score rounding behind feature flag
