@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11019 / 37897
+Progress: 11020 / 37897
 
-- `2023-09-14T18:19:38Z` — **Ava Chen**: Add file attachment metadata model
 - `2023-09-14T19:03:07Z` — **Diego Alvarez**: Add covering indexes for task board queries behind feature flag
 - `2023-09-14T19:08:54Z` — **Noah Okonkwo**: feat: Add LMS course and lesson schema behind feature flag
 - `2023-09-14T20:41:11Z` — **Riley Brooks**: Simplify LMS progress calculation pipeline (#2983)
@@ -44,3 +43,4 @@ Progress: 11019 / 37897
 - `2023-09-15T18:46:10Z` — **Hannah Lind**: fix: Fix CRM search pagination total count in API gateway
 - `2023-09-15T19:17:43Z` — **Elena Rossi**: Reorganize Fastify plugin registration order across packages
 - `2023-09-15T20:30:38Z` — **Kai Nakamura**: Add HR leave policy configuration guide
+- `2023-09-15T23:03:59Z` — **Jonah Blake**: Add signed URL pattern for file downloads across packages
