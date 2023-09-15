@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10997
-- when: 2023-09-15T12:34:28Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 10998
+- when: 2023-09-15T13:04:22Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Update React Query defaults for stale times (#2997)
-- checksum: 32e5e9a86bfce16a45d6fd43467b4053b2d97cae763cf2f3a0c6b1cbc36c12d5
+- kind: security
+- message: Enforce tenant isolation on CRM list endpoints (#2998)
+- checksum: 773cb6de487378a25e4fa9cc856cb43297c159e1bd9e185f7424d9a011559300
