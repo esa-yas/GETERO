@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11008
-- when: 2023-09-15T16:04:21Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 11009
+- when: 2023-09-15T16:36:47Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add contract validation schema tests in API gateway
-- checksum: 586da34d7b6877cac72df77663c8ae8e9cecd82bdbf5cc40cc313dd39fb36501
+- kind: fix
+- message: fix: Fix leave balance double-decrement after incident review
+- checksum: 8f9d6b7b7736ede28669adc2f97ac129166f562e69610ac8b63413b981c4e146
