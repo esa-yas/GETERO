@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11010
-- when: 2023-09-15T16:43:04Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 11011
+- when: 2023-09-15T17:04:10Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix course enrollment capacity race
-- checksum: 215eeb7e98b9017b48e6202d094bc23eab1a99d13bb8c9a8bc4c7baafaeb1d0f
+- kind: perf
+- message: Batch notification inserts for burst events
+- checksum: 9107a79b4d603bfb55ee93364f137db1527ce1a31bb316dbeae72707c8ea93c0
