@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11005 / 37897
+Progress: 11006 / 37897
 
-- `2023-09-14T12:32:20Z` — **Amira Hassan**: Add learning path composition behind feature flag
 - `2023-09-14T12:41:39Z` — **Diego Alvarez**: Split HR module into attendance and leave services behind feature flag
 - `2023-09-14T13:49:20Z` — **Diego Alvarez**: Update React Query defaults for stale times for multi-tenant path
 - `2023-09-14T14:58:07Z` — **Sofia Park**: feat: Add lesson progress tracking with better error codes
@@ -44,3 +43,4 @@ Progress: 11005 / 37897
 - `2023-09-15T14:45:52Z` — **Elena Rossi**: Add CRM customer profile model (#3003)
 - `2023-09-15T14:54:50Z` — **Sofia Park**: Cache dashboard KPI partial aggregates
 - `2023-09-15T15:21:33Z` — **Priya Nair**: chore: Bump Fastify and security-related plugins
+- `2023-09-15T15:31:20Z` — **Theo Martin**: fix: Fix race condition in notification queue

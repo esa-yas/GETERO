@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11005
-- when: 2023-09-15T15:21:33Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 11006
+- when: 2023-09-15T15:31:20Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Bump Fastify and security-related plugins
-- checksum: d8fc2e7f60134ed07f9169b37318e3ebc0bc290fe04f19d594857873d56e85de
+- kind: fix
+- message: fix: Fix race condition in notification queue
+- checksum: 77d11ebdb791063b6a4f82c9ea25874f951cdccd31a6376e4b4aa2b23b65bb7d
