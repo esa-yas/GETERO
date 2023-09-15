@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11018
-- when: 2023-09-15T19:17:43Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 11019
+- when: 2023-09-15T20:30:38Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: refactor
-- message: Reorganize Fastify plugin registration order across packages
-- checksum: cdec18cd1573cd75beb2942f02670e7d9d4020b9456be34cf75eb74d6f3eb216
+- kind: docs
+- message: Add HR leave policy configuration guide
+- checksum: 6277ff86252a31fe805c68ac756f494e8d867021b6b2ded4526c2a1b95ad273c
