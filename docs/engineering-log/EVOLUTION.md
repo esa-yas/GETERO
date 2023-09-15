@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 10985 / 37897
+Progress: 10986 / 37897
 
-- `2023-09-13T07:59:58Z` — **Kai Nakamura**: Add CRM customer profile model
 - `2023-09-13T08:35:49Z` — **Kai Nakamura**: test: Add contract validation schema tests
 - `2023-09-13T10:54:03Z` — **Theo Martin**: test: Expand CRM customer search unit tests after incident review
 - `2023-09-13T11:13:37Z` — **Grace Osei**: fix: Fix file upload MIME allowlist bypass for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 10985 / 37897
 - `2023-09-14T20:41:11Z` — **Riley Brooks**: Simplify LMS progress calculation pipeline (#2983)
 - `2023-09-14T22:08:50Z` — **Kai Nakamura**: Update API docs for project time entries in API gateway
 - `2023-09-15T00:38:09Z` — **Ava Chen**: perf: Cache dashboard KPI partial aggregates (#2985)
+- `2023-09-15T02:45:16Z` — **Sofia Park**: feat: Add skills taxonomy and employee skills (#2986)
