@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10987
-- when: 2023-09-15T03:14:48Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 10988
+- when: 2023-09-15T03:40:07Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: chore
-- message: Update React Query defaults for stale times in API gateway
-- checksum: 1596d58163ee40000a761e3856d1e046832fd971aa6c1be1ee13f9bb40a834a3
+- kind: fix
+- message: Fix WebSocket reconnect storm on mobile networks across packages
+- checksum: db0b3195c76c4e49b5b710c29925c0c4848da67fdd4297bd5bb9ee263b13b92a
