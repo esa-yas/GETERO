@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 10993
-- when: 2023-09-15T09:01:33Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 10994
+- when: 2023-09-15T09:47:23Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: refactor
-- message: Simplify LMS progress calculation pipeline
-- checksum: 72711ca47a0f14fe0b4ea4f9027a6df989e9715c616d9933a603fbc1cbc428a3
+- kind: chore
+- message: Update React Query defaults for stale times with better error codes
+- checksum: 3bdbde241e7a6039e7d225d8e1f97d4c2c6e518d06f4e8aa674e84a4441a3244
