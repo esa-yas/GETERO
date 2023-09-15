@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11003
-- when: 2023-09-15T14:45:52Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 11004
+- when: 2023-09-15T14:54:50Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: feat
-- message: Add CRM customer profile model (#3003)
-- checksum: ec4f047bcc8eb03eb90a2b84f543a14b2b7fd1f842cf43f2381d21054b547c0c
+- kind: perf
+- message: Cache dashboard KPI partial aggregates
+- checksum: 50dfd40fa63e6df98b1f6a2503b237035318b550697a382ac789da2bce087979
