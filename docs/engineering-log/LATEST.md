@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11006
-- when: 2023-09-15T15:31:20Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 11007
+- when: 2023-09-15T16:02:50Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix race condition in notification queue
-- checksum: 77d11ebdb791063b6a4f82c9ea25874f951cdccd31a6376e4b4aa2b23b65bb7d
+- kind: feat
+- message: Add milestone tracking for projects
+- checksum: 1f0305e1160417a6484180ec71f7c33301e5452a676746893874ffab79c8dce5
