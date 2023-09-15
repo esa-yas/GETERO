@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11004
-- when: 2023-09-15T14:54:50Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 11005
+- when: 2023-09-15T15:21:33Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: perf
-- message: Cache dashboard KPI partial aggregates
-- checksum: 50dfd40fa63e6df98b1f6a2503b237035318b550697a382ac789da2bce087979
+- kind: chore
+- message: chore: Bump Fastify and security-related plugins
+- checksum: d8fc2e7f60134ed07f9169b37318e3ebc0bc290fe04f19d594857873d56e85de
