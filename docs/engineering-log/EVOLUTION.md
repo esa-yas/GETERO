@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11023 / 37897
+Progress: 11024 / 37897
 
-- `2023-09-14T22:08:50Z` — **Kai Nakamura**: Update API docs for project time entries in API gateway
 - `2023-09-15T00:38:09Z` — **Ava Chen**: perf: Cache dashboard KPI partial aggregates (#2985)
 - `2023-09-15T02:45:16Z` — **Sofia Park**: feat: Add skills taxonomy and employee skills (#2986)
 - `2023-09-15T03:14:48Z` — **Elena Rossi**: Update React Query defaults for stale times in API gateway
@@ -44,3 +43,4 @@ Progress: 11023 / 37897
 - `2023-09-16T06:24:53Z` — **Jonah Blake**: perf: Improve database indexing strategy for CRM
 - `2023-09-16T10:24:41Z` — **Jonah Blake**: fix: Fix file upload MIME allowlist bypass
 - `2023-09-16T10:59:13Z` — **Kai Nakamura**: refactor: Split HR module into attendance and leave services (#3023)
+- `2023-09-16T11:28:55Z` — **Kai Nakamura**: fix: Fix pipeline stage reorder off-by-one behind feature flag
