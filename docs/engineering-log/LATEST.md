@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11024
-- when: 2023-09-16T11:28:55Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 11025
+- when: 2023-09-16T14:58:41Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix pipeline stage reorder off-by-one behind feature flag
-- checksum: aaa316fce2c1e0dc11140999d230f0710175876234e980e5493e1acac13e291b
+- kind: feat
+- message: feat: Add lead capture and qualification workflow for multi-tenant path
+- checksum: 2f90d491804a216f63f5a047e9bbaf3fd4779f0c87877e4a7677944332aa3621
