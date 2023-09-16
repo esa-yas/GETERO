@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11022
-- when: 2023-09-16T10:24:41Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 11023
+- when: 2023-09-16T10:59:13Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix file upload MIME allowlist bypass
-- checksum: 5f77e123cab2bcbe36a7fc1bdc19ae8d3602bc629d78f8b5dd4211ef32a652d6
+- kind: refactor
+- message: refactor: Split HR module into attendance and leave services (#3023)
+- checksum: d761591b7868da0a205038f3389cf25ddb579d4f185dc8d1b59c8b6a844f556c
