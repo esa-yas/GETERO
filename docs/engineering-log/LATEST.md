@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11025
-- when: 2023-09-16T14:58:41Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 11026
+- when: 2023-09-16T15:53:20Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add lead capture and qualification workflow for multi-tenant path
-- checksum: 2f90d491804a216f63f5a047e9bbaf3fd4779f0c87877e4a7677944332aa3621
+- kind: docs
+- message: docs: Expand roadmap for education module epics (#3026)
+- checksum: 23f14436d2064ea4c56ac0aea8c1a6dbe8aea8bfdb99b68729ef1053133a06fd

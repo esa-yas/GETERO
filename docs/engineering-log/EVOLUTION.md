@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11025 / 37897
+Progress: 11026 / 37897
 
-- `2023-09-15T02:45:16Z` — **Sofia Park**: feat: Add skills taxonomy and employee skills (#2986)
 - `2023-09-15T03:14:48Z` — **Elena Rossi**: Update React Query defaults for stale times in API gateway
 - `2023-09-15T03:40:07Z` — **Amira Hassan**: Fix WebSocket reconnect storm on mobile networks across packages
 - `2023-09-15T04:21:10Z` — **Elena Rossi**: Add HR leave policy configuration guide
@@ -44,3 +43,4 @@ Progress: 11025 / 37897
 - `2023-09-16T10:59:13Z` — **Kai Nakamura**: refactor: Split HR module into attendance and leave services (#3023)
 - `2023-09-16T11:28:55Z` — **Kai Nakamura**: fix: Fix pipeline stage reorder off-by-one behind feature flag
 - `2023-09-16T14:58:41Z` — **Elena Rossi**: feat: Add lead capture and qualification workflow for multi-tenant path
+- `2023-09-16T15:53:20Z` — **Grace Osei**: docs: Expand roadmap for education module epics (#3026)
