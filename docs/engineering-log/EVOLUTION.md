@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11021 / 37897
+Progress: 11022 / 37897
 
-- `2023-09-14T19:08:54Z` — **Noah Okonkwo**: feat: Add LMS course and lesson schema behind feature flag
 - `2023-09-14T20:41:11Z` — **Riley Brooks**: Simplify LMS progress calculation pipeline (#2983)
 - `2023-09-14T22:08:50Z` — **Kai Nakamura**: Update API docs for project time entries in API gateway
 - `2023-09-15T00:38:09Z` — **Ava Chen**: perf: Cache dashboard KPI partial aggregates (#2985)
@@ -44,3 +43,4 @@ Progress: 11021 / 37897
 - `2023-09-15T20:30:38Z` — **Kai Nakamura**: Add HR leave policy configuration guide
 - `2023-09-15T23:03:59Z` — **Jonah Blake**: Add signed URL pattern for file downloads across packages
 - `2023-09-16T06:24:53Z` — **Jonah Blake**: perf: Improve database indexing strategy for CRM
+- `2023-09-16T10:24:41Z` — **Jonah Blake**: fix: Fix file upload MIME allowlist bypass
