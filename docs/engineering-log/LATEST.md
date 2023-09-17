@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11028
-- when: 2023-09-16T19:14:05Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 11029
+- when: 2023-09-17T09:19:37Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add webhook endpoint registration across packages
-- checksum: e8cec5dde70eb810ba9119860febb6dcf1995d76d32afb36016bd0b2dd7c03c2
+- kind: fix
+- message: fix: Fix WebSocket reconnect storm on mobile networks after incident review
+- checksum: d4f35c0f2365a859ffc8d79fb2bb820774042736c723fd62bd07d59dbdee18be
