@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11031
-- when: 2023-09-17T14:54:24Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 11032
+- when: 2023-09-17T15:42:26Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: test
-- message: Add course enrollment integration coverage
-- checksum: 474c49aaa18d0d0039b1dc4e032c9bc546625ec6f676813f0f905ec9b1ebc51c
+- kind: refactor
+- message: refactor: Refactor CRM repositories for tenant scoping
+- checksum: e8cd3aba292ef6546e3a84c63ba3ccf6a96de07953922a52c3b497cc35454a65
