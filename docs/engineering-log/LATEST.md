@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11041
-- when: 2023-09-18T08:59:47Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 11042
+- when: 2023-09-18T10:32:00Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
 - kind: feat
-- message: Add notification center scaffolding in API gateway
-- checksum: 8c556dd5bcfaca5ac1734b537ad41abe52d24c2480c71e39d75cb6cbee451dc2
+- message: Add employee goals and check-ins
+- checksum: 39f93a7e84ed2eb0de5a8a7904a31004b9e5d2e07129096af3556872b2feb47d
