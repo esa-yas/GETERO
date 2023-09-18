@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11055
-- when: 2023-09-18T17:59:23Z
+- commit_index: 11056
+- when: 2023-09-18T19:20:20Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix task assignee unique constraint clash
-- checksum: e5ddd28cfbc4c5ca2349ff922b0a7293501ad797d2b512769406a92459ec0b8e
+- kind: docs
+- message: Document CRM pipeline stage contracts behind feature flag
+- checksum: f7a76da8dacce3256566038c6be1a0be0500bad3058b9d8960f6ff4fbfe1908c
