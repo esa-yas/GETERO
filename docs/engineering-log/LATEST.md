@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11033
-- when: 2023-09-17T19:06:32Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 11034
+- when: 2023-09-18T02:27:41Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add leave approval workflow tests
-- checksum: b33ad74fe23ff64d6f1cb8337ed30a58a6cc27c3913fd55f4fe0361fdab9e322
+- kind: refactor
+- message: Refactor CRM repositories for tenant scoping across packages
+- checksum: b0acce4cb4720774a39bb9d9890e95e93876b8d5ced91cbadd1a064fd2a6d4a8
