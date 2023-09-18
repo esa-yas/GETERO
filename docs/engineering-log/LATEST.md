@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11050
-- when: 2023-09-18T14:27:31Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 11051
+- when: 2023-09-18T14:51:14Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: security
-- message: security: Restrict role assignment to org admins
-- checksum: ff02ae91a1c0ada13bb429497716fcf66ba53827d8e32a73e96379a376fab302
+- kind: fix
+- message: fix: Fix file upload MIME allowlist bypass
+- checksum: 84ec883a2000d36815a057ce44b16c474c782b153190dabbf564a7398ad3d8a8

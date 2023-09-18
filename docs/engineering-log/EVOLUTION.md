@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11050 / 37897
+Progress: 11051 / 37897
 
-- `2023-09-15T17:04:10Z` — **Leo Petrov**: Batch notification inserts for burst events
 - `2023-09-15T17:06:29Z` — **Leo Petrov**: test: Expand CRM customer search unit tests
 - `2023-09-15T17:35:48Z` — **Jonah Blake**: test: Add course enrollment integration coverage in API gateway
 - `2023-09-15T18:10:07Z` — **Hannah Lind**: fix: Fix attendance timezone boundary in API gateway
@@ -44,3 +43,4 @@ Progress: 11050 / 37897
 - `2023-09-18T13:57:28Z` — **Jonah Blake**: Align ESLint rules across packages after incident review
 - `2023-09-18T14:15:46Z` — **Elena Rossi**: docs: Add HR leave policy configuration guide in API gateway
 - `2023-09-18T14:27:31Z` — **Amira Hassan**: security: Restrict role assignment to org admins
+- `2023-09-18T14:51:14Z` — **Elena Rossi**: fix: Fix file upload MIME allowlist bypass
