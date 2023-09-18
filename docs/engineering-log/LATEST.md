@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11057
-- when: 2023-09-18T19:36:11Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 11058
+- when: 2023-09-18T20:23:22Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add course enrollment integration coverage
-- checksum: 6692cb4b983f610e55c3f40c022c4c28c6e64494ed51c6e708e08a77492e6cc0
+- kind: docs
+- message: docs: Add HR leave policy configuration guide
+- checksum: b9670493222937ed53f04865b866a80289a0247d9193f6d9b9318e70ca1f4ca3
