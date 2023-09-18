@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11037 / 37897
+Progress: 11038 / 37897
 
-- `2023-09-15T13:04:22Z` — **Riley Brooks**: Enforce tenant isolation on CRM list endpoints (#2998)
 - `2023-09-15T13:18:34Z` — **Amira Hassan**: fix: Fix exam attempt score rounding behind feature flag
 - `2023-09-15T14:03:03Z` — **Theo Martin**: Fix leave balance double-decrement (#3000)
 - `2023-09-15T14:11:21Z` — **Noah Okonkwo**: Add notification center scaffolding in API gateway
@@ -44,3 +43,4 @@ Progress: 11037 / 37897
 - `2023-09-18T04:27:34Z` — **Priya Nair**: Add project kanban move regression tests
 - `2023-09-18T06:36:32Z` — **Marcus Webb**: Expand CRM customer search unit tests
 - `2023-09-18T07:02:44Z` — **Jonah Blake**: Audit log permission grant/revoke events in API gateway
+- `2023-09-18T07:04:53Z` — **Diego Alvarez**: fix: Fix CRM search pagination total count (#3038)

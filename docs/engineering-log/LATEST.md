@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11037
-- when: 2023-09-18T07:02:44Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 11038
+- when: 2023-09-18T07:04:53Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: security
-- message: Audit log permission grant/revoke events in API gateway
-- checksum: e2dfb9affcbd47a2f580801a1dc1f7cd52281a637014d0e66f17e8561e759a63
+- kind: fix
+- message: fix: Fix CRM search pagination total count (#3038)
+- checksum: cbbd57da8524450723770e18eeabc0f4c45df508f8bd939e908f52285895f165
