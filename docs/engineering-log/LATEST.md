@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11048
-- when: 2023-09-18T13:57:28Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 11049
+- when: 2023-09-18T14:15:46Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: chore
-- message: Align ESLint rules across packages after incident review
-- checksum: 14a33e045433bf3d4917b3e5d891d0717d7d7cbca5924f68b5218a09b8390e37
+- kind: docs
+- message: docs: Add HR leave policy configuration guide in API gateway
+- checksum: 612c354e3e381a40ad06892073d1e96aaf9346ce8edb23679abf6407f466333d
