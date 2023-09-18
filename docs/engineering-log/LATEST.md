@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11053
-- when: 2023-09-18T16:39:22Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 11054
+- when: 2023-09-18T17:38:24Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: test
-- message: Add project kanban move regression tests across packages
-- checksum: 91283cfd72e36d79af08f62b038d3c1741b8954739ee77d5cdbd56857d271452
+- kind: feat
+- message: feat: Add Kanban column configuration per project across packages
+- checksum: 73cb9214a3cd7dc640674c28e8e6d6f6459f7aefb89eba4ec3d0e4ca97c6b820
