@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11043
-- when: 2023-09-18T10:42:01Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 11044
+- when: 2023-09-18T10:47:46Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Extract project permission checks shared helper after incident review
-- checksum: c675057b2e195b37c8d0c1a2564f8180c3cb26dc1a6114905ca9aeb654994157
+- kind: feat
+- message: feat: Add performance review cycle entities
+- checksum: 618c425f86186020a8a5b2984ab5e202b5f685b774c0d0386f7e3a04536f9e91
