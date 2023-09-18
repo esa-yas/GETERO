@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11054 / 37897
+Progress: 11055 / 37897
 
-- `2023-09-15T18:18:59Z` — **Elena Rossi**: Add course enrollment integration coverage
 - `2023-09-15T18:32:42Z` — **Hannah Lind**: Fix exam attempt score rounding in API gateway
 - `2023-09-15T18:46:10Z` — **Hannah Lind**: fix: Fix CRM search pagination total count in API gateway
 - `2023-09-15T19:17:43Z` — **Elena Rossi**: Reorganize Fastify plugin registration order across packages
@@ -44,3 +43,4 @@ Progress: 11054 / 37897
 - `2023-09-18T16:35:18Z` — **Priya Nair**: fix: Fix pipeline stage reorder off-by-one for multi-tenant path
 - `2023-09-18T16:39:22Z` — **Leo Petrov**: Add project kanban move regression tests across packages
 - `2023-09-18T17:38:24Z` — **Elena Rossi**: feat: Add Kanban column configuration per project across packages
+- `2023-09-18T17:59:23Z` — **Priya Nair**: fix: Fix task assignee unique constraint clash

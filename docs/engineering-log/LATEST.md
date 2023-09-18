@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11054
-- when: 2023-09-18T17:38:24Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 11055
+- when: 2023-09-18T17:59:23Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add Kanban column configuration per project across packages
-- checksum: 73cb9214a3cd7dc640674c28e8e6d6f6459f7aefb89eba4ec3d0e4ca97c6b820
+- kind: fix
+- message: fix: Fix task assignee unique constraint clash
+- checksum: e5ddd28cfbc4c5ca2349ff922b0a7293501ad797d2b512769406a92459ec0b8e
