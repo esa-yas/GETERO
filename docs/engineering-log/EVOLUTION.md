@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11046 / 37897
+Progress: 11047 / 37897
 
-- `2023-09-15T16:02:50Z` — **Kai Nakamura**: Add milestone tracking for projects
 - `2023-09-15T16:04:21Z` — **Kai Nakamura**: test: Add contract validation schema tests in API gateway
 - `2023-09-15T16:36:47Z` — **Theo Martin**: fix: Fix leave balance double-decrement after incident review
 - `2023-09-15T16:43:04Z` — **Theo Martin**: fix: Fix course enrollment capacity race
@@ -44,3 +43,4 @@ Progress: 11046 / 37897
 - `2023-09-18T10:47:46Z` — **Amira Hassan**: feat: Add performance review cycle entities
 - `2023-09-18T11:27:31Z` — **Leo Petrov**: fix: Fix WebSocket reconnect storm on mobile networks behind feature flag
 - `2023-09-18T12:14:33Z` — **Noah Okonkwo**: fix: Fix soft-deleted customers appearing in search behind feature flag
+- `2023-09-18T13:25:32Z` — **Marcus Webb**: Add attendance clock-in/out endpoints

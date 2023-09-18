@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11046
-- when: 2023-09-18T12:14:33Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 11047
+- when: 2023-09-18T13:25:32Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix soft-deleted customers appearing in search behind feature flag
-- checksum: 8dac964c21263b7f6aac565d2134eaf264fc9a2f380a555fcb1394e3c2b08d82
+- kind: feat
+- message: Add attendance clock-in/out endpoints
+- checksum: 92efcc3029d20a2d72471a9693b866c7340383d76cadb2f64234bc30ea2d3462
