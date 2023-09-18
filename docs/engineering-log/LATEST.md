@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11061
-- when: 2023-09-18T22:19:01Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 11062
+- when: 2023-09-18T23:34:37Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: feat
-- message: Add API key management for integrations (#3061)
-- checksum: e6a5fa22901bcc65f2a10d4dc52bfef2ce2e0000eaeef89994513fdedab1da8f
+- kind: security
+- message: security: Audit log permission grant/revoke events in API gateway
+- checksum: bdbbb4b30a51f9fa22d55cf551ba1bb65af50a66c25c79c743b57f5ca748773e
