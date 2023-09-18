@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11038
-- when: 2023-09-18T07:04:53Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 11039
+- when: 2023-09-18T07:33:24Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix CRM search pagination total count (#3038)
-- checksum: cbbd57da8524450723770e18eeabc0f4c45df508f8bd939e908f52285895f165
+- kind: docs
+- message: docs: Expand roadmap for education module epics
+- checksum: 454c7001dfcbc970086f0cf7ee35d3e836aa4f889ce5c97ee0e8390f11589a28
