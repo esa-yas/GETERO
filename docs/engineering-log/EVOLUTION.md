@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11034 / 37897
+Progress: 11035 / 37897
 
-- `2023-09-15T10:22:08Z` — **Priya Nair**: feat: Add webhook endpoint registration
 - `2023-09-15T10:54:51Z` — **Ava Chen**: Upgrade Prisma and regenerate client
 - `2023-09-15T12:34:28Z` — **Grace Osei**: chore: Update React Query defaults for stale times (#2997)
 - `2023-09-15T13:04:22Z` — **Riley Brooks**: Enforce tenant isolation on CRM list endpoints (#2998)
@@ -44,3 +43,4 @@ Progress: 11034 / 37897
 - `2023-09-17T15:42:26Z` — **Marcus Webb**: refactor: Refactor CRM repositories for tenant scoping
 - `2023-09-17T19:06:32Z` — **Ava Chen**: test: Add leave approval workflow tests
 - `2023-09-18T02:27:41Z` — **Diego Alvarez**: Refactor CRM repositories for tenant scoping across packages
+- `2023-09-18T04:27:34Z` — **Priya Nair**: Add project kanban move regression tests
