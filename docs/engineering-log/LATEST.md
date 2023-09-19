@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11075
-- when: 2023-09-19T12:17:16Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 11076
+- when: 2023-09-19T15:34:17Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: test
-- message: Add project kanban move regression tests across packages
-- checksum: 9a06d3bd127baae0a67e12767f1ee210e077310fb4a927ab0aac536319f789a5
+- kind: chore
+- message: Upgrade Prisma and regenerate client
+- checksum: bdb1c1a8a95bd86e595184ca67f6099d6e63637f621008f4be28b7d6efb36dfe
