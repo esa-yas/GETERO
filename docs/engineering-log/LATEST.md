@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11076
-- when: 2023-09-19T15:34:17Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 11077
+- when: 2023-09-19T15:34:35Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
 - kind: chore
-- message: Upgrade Prisma and regenerate client
-- checksum: bdb1c1a8a95bd86e595184ca67f6099d6e63637f621008f4be28b7d6efb36dfe
+- message: Bump Fastify and security-related plugins
+- checksum: 1e9da159bb02c1e38b6ccf704e96a5aa410cbb234977af6f5272fd6259cac930
