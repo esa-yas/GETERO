@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11077
-- when: 2023-09-19T15:34:35Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 11078
+- when: 2023-09-19T15:55:40Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: chore
-- message: Bump Fastify and security-related plugins
-- checksum: 1e9da159bb02c1e38b6ccf704e96a5aa410cbb234977af6f5272fd6259cac930
+- kind: security
+- message: Validate webhook secret length requirements
+- checksum: 2b1435308e934a5c059dfca24251b567f9b105237bf18c6fcdb2f728cb366d31
