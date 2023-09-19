@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11085
-- when: 2023-09-19T19:59:32Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 11086
+- when: 2023-09-19T22:21:06Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: feat
-- message: Add milestone tracking for projects in API gateway
-- checksum: a7776a4f8a7482590a40edd4c702ebd4a116309e5514737e8ee9e533ddd4f9cb
+- kind: refactor
+- message: refactor: Extract project permission checks shared helper
+- checksum: 2f871ba54c7dd3620b64c45b75dd6fc0335fb03f9b9055d5c4f91ad447dffc98
