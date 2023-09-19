@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11067
-- when: 2023-09-19T08:05:13Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 11068
+- when: 2023-09-19T08:10:25Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: feat
-- message: Add attendance clock-in/out endpoints across packages
-- checksum: 115cf51e06d90eab22f77ceb07a6ed121825d3c999f354894820ae3f6e7cd5d7
+- kind: refactor
+- message: refactor: Normalize list DTO mappers across modules across packages
+- checksum: f69debe9dd5fe01350b62349d65a816b58f9076af2ac1a3dcd64fbb00d234fe0
