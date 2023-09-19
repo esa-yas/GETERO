@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11070
-- when: 2023-09-19T08:55:00Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 11071
+- when: 2023-09-19T09:00:55Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix exam attempt score rounding
-- checksum: 4565e36553612ab1d6e1a60c7537ffc662c264a560607acd8788b280ef220779
+- kind: test
+- message: Add course enrollment integration coverage behind feature flag
+- checksum: 83c0c4a128990e70920a3f632b4ee6120dab022b01c2e6a94d5c594799ed28fa
