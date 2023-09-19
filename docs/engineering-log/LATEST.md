@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11065
-- when: 2023-09-19T07:02:51Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 11066
+- when: 2023-09-19T07:24:53Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Optimize customer search query performance
-- checksum: 8bd0676cb7d872b89033d0525cc71f8deb5becc0d3e852f99df993c2a16d25f1
+- kind: refactor
+- message: refactor: Extract project permission checks shared helper across packages
+- checksum: 53737195436861d234709eee62f52745578f788f43bb32c603dcf5c4795b7113
