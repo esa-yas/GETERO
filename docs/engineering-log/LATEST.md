@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11080
-- when: 2023-09-19T17:19:53Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 11081
+- when: 2023-09-19T17:48:44Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add learning path composition behind feature flag
-- checksum: 370672b8ae2af1a60a2c5a7e958f9adab2a2fb866c8c7b0763ad6ef7d79cfe67
+- kind: docs
+- message: Add HR leave policy configuration guide behind feature flag
+- checksum: 5c6b5dcd7e8757924864c53fb77ce0f29f09fd73872a5382f006eff53a4ae717
