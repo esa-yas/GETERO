@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11081
-- when: 2023-09-19T17:48:44Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 11082
+- when: 2023-09-19T17:53:56Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: docs
-- message: Add HR leave policy configuration guide behind feature flag
-- checksum: 5c6b5dcd7e8757924864c53fb77ce0f29f09fd73872a5382f006eff53a4ae717
+- kind: test
+- message: test: Expand CRM customer search unit tests for multi-tenant path
+- checksum: 434bfb8f614efd2c4b4680be259916428eaf790d7bdaaada03cbbd7f25610b6d
