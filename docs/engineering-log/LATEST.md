@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11066
-- when: 2023-09-19T07:24:53Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 11067
+- when: 2023-09-19T08:05:13Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Extract project permission checks shared helper across packages
-- checksum: 53737195436861d234709eee62f52745578f788f43bb32c603dcf5c4795b7113
+- kind: feat
+- message: Add attendance clock-in/out endpoints across packages
+- checksum: 115cf51e06d90eab22f77ceb07a6ed121825d3c999f354894820ae3f6e7cd5d7
