@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11082 / 37897
+Progress: 11083 / 37897
 
-- `2023-09-18T10:42:01Z` — **Ava Chen**: refactor: Extract project permission checks shared helper after incident review
 - `2023-09-18T10:47:46Z` — **Amira Hassan**: feat: Add performance review cycle entities
 - `2023-09-18T11:27:31Z` — **Leo Petrov**: fix: Fix WebSocket reconnect storm on mobile networks behind feature flag
 - `2023-09-18T12:14:33Z` — **Noah Okonkwo**: fix: Fix soft-deleted customers appearing in search behind feature flag
@@ -44,3 +43,4 @@ Progress: 11082 / 37897
 - `2023-09-19T17:19:53Z` — **Hannah Lind**: feat: Add learning path composition behind feature flag
 - `2023-09-19T17:48:44Z` — **Jonah Blake**: Add HR leave policy configuration guide behind feature flag
 - `2023-09-19T17:53:56Z` — **Riley Brooks**: test: Expand CRM customer search unit tests for multi-tenant path
+- `2023-09-19T17:58:10Z` — **Riley Brooks**: fix: Fix sprint date validation when overlapping for multi-tenant path
