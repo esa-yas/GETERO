@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11079 / 37897
+Progress: 11080 / 37897
 
-- `2023-09-18T08:48:04Z` — **Riley Brooks**: Restrict role assignment to org admins
 - `2023-09-18T08:59:47Z` — **Diego Alvarez**: Add notification center scaffolding in API gateway
 - `2023-09-18T10:32:00Z` — **Sofia Park**: Add employee goals and check-ins
 - `2023-09-18T10:42:01Z` — **Ava Chen**: refactor: Extract project permission checks shared helper after incident review
@@ -44,3 +43,4 @@ Progress: 11079 / 37897
 - `2023-09-19T15:34:35Z` — **Hannah Lind**: Bump Fastify and security-related plugins
 - `2023-09-19T15:55:40Z` — **Elena Rossi**: Validate webhook secret length requirements
 - `2023-09-19T17:00:49Z` — **Riley Brooks**: Fix sprint date validation when overlapping
+- `2023-09-19T17:19:53Z` — **Hannah Lind**: feat: Add learning path composition behind feature flag

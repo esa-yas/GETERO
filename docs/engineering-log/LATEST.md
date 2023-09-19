@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11079
-- when: 2023-09-19T17:00:49Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 11080
+- when: 2023-09-19T17:19:53Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix sprint date validation when overlapping
-- checksum: 1c7e1c721c98c600356244e72ffe44de6ef4a3adeb2191159593f1f41d0cb489
+- kind: feat
+- message: feat: Add learning path composition behind feature flag
+- checksum: 370672b8ae2af1a60a2c5a7e958f9adab2a2fb866c8c7b0763ad6ef7d79cfe67
