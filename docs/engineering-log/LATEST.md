@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11074
-- when: 2023-09-19T09:36:46Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 11075
+- when: 2023-09-19T12:17:16Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
 - kind: test
-- message: Expand CRM customer search unit tests (#3074)
-- checksum: 3419d0a7b2c6889ca79db833dfdbd36a5d516146bdac49a0a1dca546c8b0f4bb
+- message: Add project kanban move regression tests across packages
+- checksum: 9a06d3bd127baae0a67e12767f1ee210e077310fb4a927ab0aac536319f789a5
