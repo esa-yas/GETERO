@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11084
-- when: 2023-09-19T19:36:48Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 11085
+- when: 2023-09-19T19:59:32Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Refresh seed data for demo organization in API gateway
-- checksum: c7c6e40a6ee2ef38ca6d4f8739af170ca898cfd1e6981e2ddfe28d89ce326c79
+- kind: feat
+- message: Add milestone tracking for projects in API gateway
+- checksum: a7776a4f8a7482590a40edd4c702ebd4a116309e5514737e8ee9e533ddd4f9cb
