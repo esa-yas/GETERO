@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11088 / 37897
+Progress: 11089 / 37897
 
-- `2023-09-18T14:15:46Z` — **Elena Rossi**: docs: Add HR leave policy configuration guide in API gateway
 - `2023-09-18T14:27:31Z` — **Amira Hassan**: security: Restrict role assignment to org admins
 - `2023-09-18T14:51:14Z` — **Elena Rossi**: fix: Fix file upload MIME allowlist bypass
 - `2023-09-18T16:35:18Z` — **Priya Nair**: fix: Fix pipeline stage reorder off-by-one for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 11088 / 37897
 - `2023-09-19T22:21:06Z` — **Amira Hassan**: refactor: Extract project permission checks shared helper
 - `2023-09-19T22:35:14Z` — **Grace Osei**: refactor: Normalize list DTO mappers across modules
 - `2023-09-20T06:04:26Z` — **Theo Martin**: fix: Fix leave balance double-decrement across packages
+- `2023-09-20T06:16:20Z` — **Ava Chen**: feat: Add API key management for integrations
