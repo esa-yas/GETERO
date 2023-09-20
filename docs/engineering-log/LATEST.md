@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11106
-- when: 2023-09-20T14:57:46Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 11107
+- when: 2023-09-20T15:11:47Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: feat
-- message: Add learning path composition
-- checksum: cf33256fe2c997b9db8edcf3f89e32f4adb6850bcc77bba4c73a236b38ca995d
+- kind: security
+- message: Restrict role assignment to org admins
+- checksum: a28ccca74f1932095b75bc429ddad9d210a53972c9ba4c52c33961c9b845c8b7

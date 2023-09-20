@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11106 / 37897
+Progress: 11107 / 37897
 
-- `2023-09-19T08:05:13Z` — **Theo Martin**: Add attendance clock-in/out endpoints across packages
 - `2023-09-19T08:10:25Z` — **Marcus Webb**: refactor: Normalize list DTO mappers across modules across packages
 - `2023-09-19T08:52:17Z` — **Marcus Webb**: Add time entry logging API
 - `2023-09-19T08:55:00Z` — **Leo Petrov**: fix: Fix exam attempt score rounding
@@ -44,3 +43,4 @@ Progress: 11106 / 37897
 - `2023-09-20T14:33:08Z` — **Jonah Blake**: fix: Fix soft-deleted customers appearing in search in API gateway
 - `2023-09-20T14:33:12Z` — **Theo Martin**: chore: Bump Fastify and security-related plugins
 - `2023-09-20T14:57:46Z` — **Theo Martin**: Add learning path composition
+- `2023-09-20T15:11:47Z` — **Ava Chen**: Restrict role assignment to org admins
