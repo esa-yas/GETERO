@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11107
-- when: 2023-09-20T15:11:47Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 11108
+- when: 2023-09-20T15:52:03Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: security
-- message: Restrict role assignment to org admins
-- checksum: a28ccca74f1932095b75bc429ddad9d210a53972c9ba4c52c33961c9b845c8b7
+- kind: chore
+- message: Bump Fastify and security-related plugins
+- checksum: 6c37adc61526455f91e3664849f013a5bd0564e66cb8a1c0132c8e1e36d8b8c9
