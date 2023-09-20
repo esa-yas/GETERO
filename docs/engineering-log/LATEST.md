@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11110
-- when: 2023-09-20T18:21:59Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 11111
+- when: 2023-09-20T18:49:29Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Bump Fastify and security-related plugins for multi-tenant path
-- checksum: 6406da520ec817acb216a5cecafbec72786be4f74df57ee75fd97f704f5e3868
+- kind: fix
+- message: Fix race condition in notification queue
+- checksum: e82f2325fc6a53e9500c3c867f5207455d5d8992f8af444adc77ac88bb7815d0
