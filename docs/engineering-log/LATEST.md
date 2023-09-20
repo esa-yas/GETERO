@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11105
-- when: 2023-09-20T14:33:12Z
+- commit_index: 11106
+- when: 2023-09-20T14:57:46Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Bump Fastify and security-related plugins
-- checksum: 8cf8538c39306f0f1fa2d991261fabc9ebbe49a5a2355ee9be37ab6a33f85ad7
+- kind: feat
+- message: Add learning path composition
+- checksum: cf33256fe2c997b9db8edcf3f89e32f4adb6850bcc77bba4c73a236b38ca995d
