@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11109
-- when: 2023-09-20T16:45:37Z
+- commit_index: 11110
+- when: 2023-09-20T18:21:59Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix soft-deleted customers appearing in search
-- checksum: 4fcb49555122dfce050759317c35b60f087fb041517a08d376f944b9443573b0
+- kind: chore
+- message: chore: Bump Fastify and security-related plugins for multi-tenant path
+- checksum: 6406da520ec817acb216a5cecafbec72786be4f74df57ee75fd97f704f5e3868
