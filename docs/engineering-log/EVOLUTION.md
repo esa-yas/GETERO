@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11090 / 37897
+Progress: 11091 / 37897
 
-- `2023-09-18T14:51:14Z` — **Elena Rossi**: fix: Fix file upload MIME allowlist bypass
 - `2023-09-18T16:35:18Z` — **Priya Nair**: fix: Fix pipeline stage reorder off-by-one for multi-tenant path
 - `2023-09-18T16:39:22Z` — **Leo Petrov**: Add project kanban move regression tests across packages
 - `2023-09-18T17:38:24Z` — **Elena Rossi**: feat: Add Kanban column configuration per project across packages
@@ -44,3 +43,4 @@ Progress: 11090 / 37897
 - `2023-09-20T06:04:26Z` — **Theo Martin**: fix: Fix leave balance double-decrement across packages
 - `2023-09-20T06:16:20Z` — **Ava Chen**: feat: Add API key management for integrations
 - `2023-09-20T07:17:27Z` — **Leo Petrov**: perf: Improve database indexing strategy for CRM after incident review
+- `2023-09-20T07:44:49Z` — **Riley Brooks**: Fix soft-deleted customers appearing in search in API gateway
