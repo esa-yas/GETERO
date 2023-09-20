@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11102
-- when: 2023-09-20T13:24:28Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 11103
+- when: 2023-09-20T13:54:37Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: test
-- message: Add leave approval workflow tests
-- checksum: 4f8a4bfd8a78796910ce79ea87a17b4c53e8c95e8cd48b9b8618c2c44d02d57c
+- kind: perf
+- message: Cache dashboard KPI partial aggregates
+- checksum: cac941d8258dc71b89abd5f9d1f7b9a826983f22ffc15334859f4c4b96601612
