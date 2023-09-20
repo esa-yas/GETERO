@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11104
-- when: 2023-09-20T14:33:08Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 11105
+- when: 2023-09-20T14:33:12Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix soft-deleted customers appearing in search in API gateway
-- checksum: d0efaef089fda190bc4a61625a4392722b48c8b367327cd5a20bb419585a82f1
+- kind: chore
+- message: chore: Bump Fastify and security-related plugins
+- checksum: 8cf8538c39306f0f1fa2d991261fabc9ebbe49a5a2355ee9be37ab6a33f85ad7
