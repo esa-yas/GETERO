@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11094 / 37897
+Progress: 11095 / 37897
 
-- `2023-09-18T17:59:23Z` — **Priya Nair**: fix: Fix task assignee unique constraint clash
 - `2023-09-18T19:20:20Z` — **Priya Nair**: Document CRM pipeline stage contracts behind feature flag
 - `2023-09-18T19:36:11Z` — **Noah Okonkwo**: test: Add course enrollment integration coverage
 - `2023-09-18T20:23:22Z` — **Kai Nakamura**: docs: Add HR leave policy configuration guide
@@ -44,3 +43,4 @@ Progress: 11094 / 37897
 - `2023-09-20T08:00:30Z` — **Noah Okonkwo**: Add API key management for integrations
 - `2023-09-20T08:11:56Z` — **Diego Alvarez**: Fix sprint date validation when overlapping (#3093)
 - `2023-09-20T08:33:02Z` — **Noah Okonkwo**: chore: Bump Fastify and security-related plugins behind feature flag
+- `2023-09-20T08:44:08Z` — **Theo Martin**: Fix pipeline stage reorder off-by-one in API gateway
