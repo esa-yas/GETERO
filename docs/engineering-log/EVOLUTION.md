@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11092 / 37897
+Progress: 11093 / 37897
 
-- `2023-09-18T16:39:22Z` — **Leo Petrov**: Add project kanban move regression tests across packages
 - `2023-09-18T17:38:24Z` — **Elena Rossi**: feat: Add Kanban column configuration per project across packages
 - `2023-09-18T17:59:23Z` — **Priya Nair**: fix: Fix task assignee unique constraint clash
 - `2023-09-18T19:20:20Z` — **Priya Nair**: Document CRM pipeline stage contracts behind feature flag
@@ -44,3 +43,4 @@ Progress: 11092 / 37897
 - `2023-09-20T07:17:27Z` — **Leo Petrov**: perf: Improve database indexing strategy for CRM after incident review
 - `2023-09-20T07:44:49Z` — **Riley Brooks**: Fix soft-deleted customers appearing in search in API gateway
 - `2023-09-20T08:00:30Z` — **Noah Okonkwo**: Add API key management for integrations
+- `2023-09-20T08:11:56Z` — **Diego Alvarez**: Fix sprint date validation when overlapping (#3093)

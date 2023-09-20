@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11092
-- when: 2023-09-20T08:00:30Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 11093
+- when: 2023-09-20T08:11:56Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: feat
-- message: Add API key management for integrations
-- checksum: 931a85a4710673fcb36167791c3859caef0c10e0e4729b360953ec1bea370196
+- kind: fix
+- message: Fix sprint date validation when overlapping (#3093)
+- checksum: 304a9310e3bdf3d0bcfd8618c24cc43e9be56125faccaeb7ce2e2e883b60e58c
