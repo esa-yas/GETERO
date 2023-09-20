@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11100
-- when: 2023-09-20T11:37:42Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 11101
+- when: 2023-09-20T11:58:11Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: chore
-- message: Update React Query defaults for stale times across packages
-- checksum: e5cd0688b8e4548d385ee8f130705487963e64d04536451350818ae61e838eda
+- kind: fix
+- message: Fix attendance timezone boundary behind feature flag
+- checksum: 17417c0a0cdf9a7d18cc67bd3f1c0ceaff4535570c772d4a85875219eae09eec
