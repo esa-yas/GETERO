@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11112 / 37897
+Progress: 11113 / 37897
 
-- `2023-09-19T09:30:43Z` — **Priya Nair**: Fix soft-deleted customers appearing in search across packages
 - `2023-09-19T09:36:46Z` — **Sofia Park**: Expand CRM customer search unit tests (#3074)
 - `2023-09-19T12:17:16Z` — **Marcus Webb**: Add project kanban move regression tests across packages
 - `2023-09-19T15:34:17Z` — **Diego Alvarez**: Upgrade Prisma and regenerate client
@@ -44,3 +43,4 @@ Progress: 11112 / 37897
 - `2023-09-20T18:21:59Z` — **Amira Hassan**: chore: Bump Fastify and security-related plugins for multi-tenant path
 - `2023-09-20T18:49:29Z` — **Theo Martin**: Fix race condition in notification queue
 - `2023-09-20T19:01:57Z` — **Riley Brooks**: feat: Add CRM customer profile model across packages
+- `2023-09-20T20:15:01Z` — **Amira Hassan**: Enforce tenant isolation on CRM list endpoints
