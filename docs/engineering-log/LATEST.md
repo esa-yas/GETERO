@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11144
-- when: 2023-09-21T18:40:44Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 11145
+- when: 2023-09-21T19:37:22Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: feat
-- message: Add notification center scaffolding across packages
-- checksum: ab0392945b7a82f15e28cf8446e5827cf103a17c8b013df28505df9d3323025d
+- kind: fix
+- message: Fix task assignee unique constraint clash
+- checksum: dc7cc244be276fb47a8f08cff737f2c1cd7c2a113c444e7d16c64bac7ed4629a
