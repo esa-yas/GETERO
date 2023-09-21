@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11125
-- when: 2023-09-21T08:22:41Z
+- commit_index: 11126
+- when: 2023-09-21T08:40:01Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: feat
-- message: Add API key management for integrations for multi-tenant path
-- checksum: 966d051c676586a524267318150d56b190c9acf49bcb0c1b5a1ab7db9d7e713a
+- kind: chore
+- message: Upgrade Prisma and regenerate client
+- checksum: 37a217ca260e6b77fc51c6f7e01b6bf80f091a70b369089f9f779627e2709ee2
