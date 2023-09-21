@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11134
-- when: 2023-09-21T14:12:10Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 11135
+- when: 2023-09-21T14:40:24Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: feat
-- message: Add Kanban column configuration per project
-- checksum: 87f80d5312f4182d005aa662a3b77f7500de3d3adb604e649f195d67a46d878f
+- kind: chore
+- message: chore: Update React Query defaults for stale times
+- checksum: 8d6ba53980fd49aecf5c18dc4732a9c450085f3924fd3c064becf86c13fbe90b
