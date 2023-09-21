@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11150 / 37897
+Progress: 11151 / 37897
 
-- `2023-09-20T18:49:29Z` — **Theo Martin**: Fix race condition in notification queue
 - `2023-09-20T19:01:57Z` — **Riley Brooks**: feat: Add CRM customer profile model across packages
 - `2023-09-20T20:15:01Z` — **Amira Hassan**: Enforce tenant isolation on CRM list endpoints
 - `2023-09-20T20:34:28Z` — **Noah Okonkwo**: Add leave approval workflow tests
@@ -44,3 +43,4 @@ Progress: 11150 / 37897
 - `2023-09-21T22:20:37Z` — **Diego Alvarez**: fix: Fix WebSocket reconnect storm on mobile networks
 - `2023-09-21T22:26:41Z` — **Jonah Blake**: docs: Expand roadmap for education module epics behind feature flag
 - `2023-09-21T23:04:32Z` — **Amira Hassan**: Fix race condition in notification queue in API gateway
+- `2023-09-21T23:52:21Z` — **Sofia Park**: Add skills taxonomy and employee skills in API gateway
