@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11119
-- when: 2023-09-21T04:35:44Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 11120
+- when: 2023-09-21T06:29:05Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: security
-- message: security: Enforce tenant isolation on CRM list endpoints (#3119)
-- checksum: 8ab6d04cdbf8890d169b8dbf3f142ab751651416089ffad2f03a5149ba0ff876
+- kind: feat
+- message: Add lead capture and qualification workflow
+- checksum: e1207be1e7c3a41c8f8759221e5bf1c64417e0525a7b539a35a2127d888b1042
