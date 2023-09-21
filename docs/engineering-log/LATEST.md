@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11129
-- when: 2023-09-21T12:00:43Z
+- commit_index: 11130
+- when: 2023-09-21T12:32:16Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: docs
-- message: Document LMS certificate generation rules (#3129)
-- checksum: f0ef9602cbd1ac5a0481136433d350ffa45b7ae6a0f496321cee5bcdd0f2b7b4
+- kind: refactor
+- message: Split HR module into attendance and leave services across packages
+- checksum: e3771142b2eb12bc029cbb40e5ee6ed2dc7bf2719a25e9b34c85939af1b1e875
