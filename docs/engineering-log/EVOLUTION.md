@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11143 / 37897
+Progress: 11144 / 37897
 
-- `2023-09-20T14:33:08Z` — **Jonah Blake**: fix: Fix soft-deleted customers appearing in search in API gateway
 - `2023-09-20T14:33:12Z` — **Theo Martin**: chore: Bump Fastify and security-related plugins
 - `2023-09-20T14:57:46Z` — **Theo Martin**: Add learning path composition
 - `2023-09-20T15:11:47Z` — **Ava Chen**: Restrict role assignment to org admins
@@ -44,3 +43,4 @@ Progress: 11143 / 37897
 - `2023-09-21T17:53:17Z` — **Priya Nair**: feat: Add employee goals and check-ins
 - `2023-09-21T17:54:27Z` — **Diego Alvarez**: feat: Add sales pipeline and stage transitions
 - `2023-09-21T18:27:51Z` — **Diego Alvarez**: perf: Batch notification inserts for burst events for multi-tenant path
+- `2023-09-21T18:40:44Z` — **Amira Hassan**: Add notification center scaffolding across packages
