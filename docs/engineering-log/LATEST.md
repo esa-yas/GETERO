@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11120
-- when: 2023-09-21T06:29:05Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 11121
+- when: 2023-09-21T06:53:28Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: feat
-- message: Add lead capture and qualification workflow
-- checksum: e1207be1e7c3a41c8f8759221e5bf1c64417e0525a7b539a35a2127d888b1042
+- kind: refactor
+- message: refactor: Reorganize Fastify plugin registration order behind feature flag
+- checksum: 85e0f79affc1ff481a1b28129fcc19cf2fd578dec13ce959ccd446183e4ac6de
