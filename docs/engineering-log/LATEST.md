@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11151
-- when: 2023-09-21T23:52:21Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 11152
+- when: 2023-09-21T23:52:59Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: feat
-- message: Add skills taxonomy and employee skills in API gateway
-- checksum: 987df8bdb52d95cfa89075f057f1e353f64911911a4c766f5b2406cf11c203e3
+- kind: chore
+- message: Update React Query defaults for stale times for multi-tenant path
+- checksum: c8cb90c39003f96ae90af958e6c5cc6c5eb075051bd7c917db7218de045ee10d
