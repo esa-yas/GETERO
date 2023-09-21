@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11117
-- when: 2023-09-21T02:40:59Z
+- commit_index: 11118
+- when: 2023-09-21T04:28:15Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add webhook endpoint registration after incident review
-- checksum: 509c9693baf83f05908b3b6cfe30ef66a095ede69093ccf95a7e4a187d1a8b7a
+- kind: chore
+- message: chore: Bump Fastify and security-related plugins
+- checksum: d5714d3237fda1c4729cd01c65f46d5219674cf692554aac8aca6b656ee10716
