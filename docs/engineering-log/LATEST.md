@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11128
-- when: 2023-09-21T11:42:46Z
+- commit_index: 11129
+- when: 2023-09-21T12:00:43Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
 - kind: docs
-- message: Document LMS certificate generation rules behind feature flag
-- checksum: beab4ff7c9fa58b3810b6e779c2bd13fda2129cf2f667f0e98f95d1853b36c5f
+- message: Document LMS certificate generation rules (#3129)
+- checksum: f0ef9602cbd1ac5a0481136433d350ffa45b7ae6a0f496321cee5bcdd0f2b7b4

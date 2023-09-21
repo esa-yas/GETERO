@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11128 / 37897
+Progress: 11129 / 37897
 
-- `2023-09-20T06:16:20Z` — **Ava Chen**: feat: Add API key management for integrations
 - `2023-09-20T07:17:27Z` — **Leo Petrov**: perf: Improve database indexing strategy for CRM after incident review
 - `2023-09-20T07:44:49Z` — **Riley Brooks**: Fix soft-deleted customers appearing in search in API gateway
 - `2023-09-20T08:00:30Z` — **Noah Okonkwo**: Add API key management for integrations
@@ -44,3 +43,4 @@ Progress: 11128 / 37897
 - `2023-09-21T08:40:01Z` — **Hannah Lind**: Upgrade Prisma and regenerate client
 - `2023-09-21T09:46:47Z` — **Hannah Lind**: refactor: Split HR module into attendance and leave services behind feature flag
 - `2023-09-21T11:42:46Z` — **Elena Rossi**: Document LMS certificate generation rules behind feature flag
+- `2023-09-21T12:00:43Z` — **Elena Rossi**: Document LMS certificate generation rules (#3129)
