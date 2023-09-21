@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11127
-- when: 2023-09-21T09:46:47Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 11128
+- when: 2023-09-21T11:42:46Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Split HR module into attendance and leave services behind feature flag
-- checksum: aeb025a7777e2d748d35da5fc7999c9e0222a957be4c0004032c2a1c290a94de
+- kind: docs
+- message: Document LMS certificate generation rules behind feature flag
+- checksum: beab4ff7c9fa58b3810b6e779c2bd13fda2129cf2f667f0e98f95d1853b36c5f
