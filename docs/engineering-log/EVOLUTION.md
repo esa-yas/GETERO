@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11141 / 37897
+Progress: 11142 / 37897
 
-- `2023-09-20T13:24:28Z` — **Elena Rossi**: Add leave approval workflow tests
 - `2023-09-20T13:54:37Z` — **Diego Alvarez**: Cache dashboard KPI partial aggregates
 - `2023-09-20T14:33:08Z` — **Jonah Blake**: fix: Fix soft-deleted customers appearing in search in API gateway
 - `2023-09-20T14:33:12Z` — **Theo Martin**: chore: Bump Fastify and security-related plugins
@@ -44,3 +43,4 @@ Progress: 11141 / 37897
 - `2023-09-21T17:07:40Z` — **Jonah Blake**: feat: Add lesson progress tracking in API gateway
 - `2023-09-21T17:15:20Z` — **Noah Okonkwo**: feat: Add employee goals and check-ins across packages
 - `2023-09-21T17:53:17Z` — **Priya Nair**: feat: Add employee goals and check-ins
+- `2023-09-21T17:54:27Z` — **Diego Alvarez**: feat: Add sales pipeline and stage transitions
