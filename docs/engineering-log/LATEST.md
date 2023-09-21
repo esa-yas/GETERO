@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11135
-- when: 2023-09-21T14:40:24Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 11136
+- when: 2023-09-21T15:31:51Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Update React Query defaults for stale times
-- checksum: 8d6ba53980fd49aecf5c18dc4732a9c450085f3924fd3c064becf86c13fbe90b
+- kind: fix
+- message: Fix WebSocket reconnect storm on mobile networks across packages
+- checksum: b9cace5ec11a493231942e3e84e9afc737114a1a058540b2157bae1b69424c2f
