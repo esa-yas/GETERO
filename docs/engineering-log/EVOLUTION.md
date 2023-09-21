@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11122 / 37897
+Progress: 11123 / 37897
 
-- `2023-09-19T17:58:10Z` — **Riley Brooks**: fix: Fix sprint date validation when overlapping for multi-tenant path
 - `2023-09-19T19:36:48Z` — **Theo Martin**: chore: Refresh seed data for demo organization in API gateway
 - `2023-09-19T19:59:32Z` — **Hannah Lind**: Add milestone tracking for projects in API gateway
 - `2023-09-19T22:21:06Z` — **Amira Hassan**: refactor: Extract project permission checks shared helper
@@ -44,3 +43,4 @@ Progress: 11122 / 37897
 - `2023-09-21T06:29:05Z` — **Ava Chen**: Add lead capture and qualification workflow
 - `2023-09-21T06:53:28Z` — **Sofia Park**: refactor: Reorganize Fastify plugin registration order behind feature flag
 - `2023-09-21T07:08:08Z` — **Amira Hassan**: fix: Fix soft-deleted customers appearing in search after incident review
+- `2023-09-21T07:32:37Z` — **Marcus Webb**: test: Add project kanban move regression tests after incident review
