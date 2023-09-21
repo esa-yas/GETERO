@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11130 / 37897
+Progress: 11131 / 37897
 
-- `2023-09-20T07:44:49Z` — **Riley Brooks**: Fix soft-deleted customers appearing in search in API gateway
 - `2023-09-20T08:00:30Z` — **Noah Okonkwo**: Add API key management for integrations
 - `2023-09-20T08:11:56Z` — **Diego Alvarez**: Fix sprint date validation when overlapping (#3093)
 - `2023-09-20T08:33:02Z` — **Noah Okonkwo**: chore: Bump Fastify and security-related plugins behind feature flag
@@ -44,3 +43,4 @@ Progress: 11130 / 37897
 - `2023-09-21T11:42:46Z` — **Elena Rossi**: Document LMS certificate generation rules behind feature flag
 - `2023-09-21T12:00:43Z` — **Elena Rossi**: Document LMS certificate generation rules (#3129)
 - `2023-09-21T12:32:16Z` — **Elena Rossi**: Split HR module into attendance and leave services across packages
+- `2023-09-21T12:56:47Z` — **Diego Alvarez**: docs: Update API docs for project time entries after incident review

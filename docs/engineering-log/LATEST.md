@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11130
-- when: 2023-09-21T12:32:16Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 11131
+- when: 2023-09-21T12:56:47Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: refactor
-- message: Split HR module into attendance and leave services across packages
-- checksum: e3771142b2eb12bc029cbb40e5ee6ed2dc7bf2719a25e9b34c85939af1b1e875
+- kind: docs
+- message: docs: Update API docs for project time entries after incident review
+- checksum: 4ab12b22ba9486eccc29f99eb058d1a1fb2e31170e84983eed0e1c22a9af0b11
