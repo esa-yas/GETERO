@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11118 / 37897
+Progress: 11119 / 37897
 
-- `2023-09-19T17:00:49Z` — **Riley Brooks**: Fix sprint date validation when overlapping
 - `2023-09-19T17:19:53Z` — **Hannah Lind**: feat: Add learning path composition behind feature flag
 - `2023-09-19T17:48:44Z` — **Jonah Blake**: Add HR leave policy configuration guide behind feature flag
 - `2023-09-19T17:53:56Z` — **Riley Brooks**: test: Expand CRM customer search unit tests for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 11118 / 37897
 - `2023-09-20T23:35:24Z` — **Priya Nair**: feat: Add milestone tracking for projects after incident review
 - `2023-09-21T02:40:59Z` — **Marcus Webb**: feat: Add webhook endpoint registration after incident review
 - `2023-09-21T04:28:15Z` — **Marcus Webb**: chore: Bump Fastify and security-related plugins
+- `2023-09-21T04:35:44Z` — **Sofia Park**: security: Enforce tenant isolation on CRM list endpoints (#3119)
