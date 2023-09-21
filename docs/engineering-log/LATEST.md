@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11142
-- when: 2023-09-21T17:54:27Z
+- commit_index: 11143
+- when: 2023-09-21T18:27:51Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add sales pipeline and stage transitions
-- checksum: d01e195e3736768c95b3ac1e01b83e433d7b63967d4a9a655eb1837b868b8fd1
+- kind: perf
+- message: perf: Batch notification inserts for burst events for multi-tenant path
+- checksum: e8099d960be01d45e78fc503c2e5cc1b748b4a73a610bd90033ddcc8efc7e0a0
