@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11136
-- when: 2023-09-21T15:31:51Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 11137
+- when: 2023-09-21T16:05:41Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix WebSocket reconnect storm on mobile networks across packages
-- checksum: b9cace5ec11a493231942e3e84e9afc737114a1a058540b2157bae1b69424c2f
+- kind: feat
+- message: feat: Add instructor dashboard aggregate queries (#3137)
+- checksum: 97299f1e41d30e26eb4f0414ae4c983a006bca21c5969f4cd9678d3721301337

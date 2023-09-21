@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11136 / 37897
+Progress: 11137 / 37897
 
-- `2023-09-20T10:59:15Z` — **Diego Alvarez**: fix: Fix race condition in notification queue after incident review
 - `2023-09-20T11:09:43Z` — **Priya Nair**: Fix CRM search pagination total count
 - `2023-09-20T11:36:25Z` — **Elena Rossi**: Fix leave balance double-decrement
 - `2023-09-20T11:37:42Z` — **Leo Petrov**: Update React Query defaults for stale times across packages
@@ -44,3 +43,4 @@ Progress: 11136 / 37897
 - `2023-09-21T14:12:10Z` — **Jonah Blake**: Add Kanban column configuration per project
 - `2023-09-21T14:40:24Z` — **Elena Rossi**: chore: Update React Query defaults for stale times
 - `2023-09-21T15:31:51Z` — **Leo Petrov**: Fix WebSocket reconnect storm on mobile networks across packages
+- `2023-09-21T16:05:41Z` — **Kai Nakamura**: feat: Add instructor dashboard aggregate queries (#3137)
