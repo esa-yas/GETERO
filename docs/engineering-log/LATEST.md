@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11149
-- when: 2023-09-21T22:26:41Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 11150
+- when: 2023-09-21T23:04:32Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Expand roadmap for education module epics behind feature flag
-- checksum: 4ed55335d3afbb030ca8d517107b285c7d301e4ce03c2be3c39accb6eb0045fe
+- kind: fix
+- message: Fix race condition in notification queue in API gateway
+- checksum: 2a44ebdebc56fc90c255d9d1c9fed8ac4a10efc6e2316f3b1d21ac680f1560b8
