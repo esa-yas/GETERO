@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11157
-- when: 2023-09-22T08:50:44Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 11158
+- when: 2023-09-22T09:36:15Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: feat
-- message: Add lead capture and qualification workflow after incident review
-- checksum: 0a437708357ba4aebf17d583f76f543a180fc78f559d13603ebd5d36b868092c
+- kind: perf
+- message: perf: Cache dashboard KPI partial aggregates for multi-tenant path
+- checksum: 9a4442c6513d9c979e4e59696e99b5bfb7c1a66bb82cffd85eb804974fa4fd18
