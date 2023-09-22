@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11154
-- when: 2023-09-22T05:43:28Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 11155
+- when: 2023-09-22T07:24:42Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
 - kind: feat
-- message: Add opportunity amount forecasting fields with better error codes
-- checksum: cafb20472020cacb9922da36295bedbe07aaf72e554754a227a03b9f942b12c4
+- message: feat: Add skills taxonomy and employee skills for multi-tenant path
+- checksum: 13719248827118b0332e3ba710cba686072344cbd63675edf84946f1a62e5bfc
