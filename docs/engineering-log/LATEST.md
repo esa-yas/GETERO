@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11168
-- when: 2023-09-22T13:03:25Z
+- commit_index: 11169
+- when: 2023-09-22T13:16:47Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: security
-- message: security: Audit log permission grant/revoke events in API gateway
-- checksum: 7c840474d18dabf0e6a0c96304513b22fb76f942194a40ce1bc6801c8ffe9a0d
+- kind: test
+- message: test: Add project kanban move regression tests with better error codes
+- checksum: 0e3028304d99e19d4dfc63ccb247881e06f256836df5e9df666b401428239433
