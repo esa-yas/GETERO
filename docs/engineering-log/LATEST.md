@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11169
-- when: 2023-09-22T13:16:47Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 11170
+- when: 2023-09-22T15:48:49Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add project kanban move regression tests with better error codes
-- checksum: 0e3028304d99e19d4dfc63ccb247881e06f256836df5e9df666b401428239433
+- kind: feat
+- message: feat: Add attendance clock-in/out endpoints
+- checksum: 7b789a0e5c832ef0d0eb6646c57d3dee6da7f45e47039b0668b60043a8296596
