@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11170
-- when: 2023-09-22T15:48:49Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 11171
+- when: 2023-09-22T16:06:09Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add attendance clock-in/out endpoints
-- checksum: 7b789a0e5c832ef0d0eb6646c57d3dee6da7f45e47039b0668b60043a8296596
+- kind: docs
+- message: Add HR leave policy configuration guide behind feature flag
+- checksum: 6b5b0949b8849a76f5639deb1fb632600414dd819dca4b454127e6ab5841e5d3
