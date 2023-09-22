@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11161
-- when: 2023-09-22T10:24:11Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 11162
+- when: 2023-09-22T10:34:54Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: chore
-- message: Bump Fastify and security-related plugins in API gateway
-- checksum: b01c0f7bf7409730fd67833add11f87a58d0c32d0493f765bc6e20646d813114
+- kind: perf
+- message: Add covering indexes for task board queries
+- checksum: 063cf3bfc10ce23e6c8167d75ae6de37bc367f5c9a5c8306ae9aa335b5f97287
