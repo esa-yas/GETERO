@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11167
-- when: 2023-09-22T12:32:31Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 11168
+- when: 2023-09-22T13:03:25Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: test
-- message: Add contract validation schema tests
-- checksum: ab85ea54361bebaf5c69a27e7947d99ffd1af6fb03a145f08122700637732500
+- kind: security
+- message: security: Audit log permission grant/revoke events in API gateway
+- checksum: 7c840474d18dabf0e6a0c96304513b22fb76f942194a40ce1bc6801c8ffe9a0d
