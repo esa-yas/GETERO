@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11158
-- when: 2023-09-22T09:36:15Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 11159
+- when: 2023-09-22T09:38:19Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Cache dashboard KPI partial aggregates for multi-tenant path
-- checksum: 9a4442c6513d9c979e4e59696e99b5bfb7c1a66bb82cffd85eb804974fa4fd18
+- kind: feat
+- message: Add notification center scaffolding (#3159)
+- checksum: 05b73d44406e2f214369238924ac7e67dde2efb29cade0bdb7857437d5b77a18
