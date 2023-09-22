@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11172 / 37897
+Progress: 11173 / 37897
 
-- `2023-09-21T13:35:06Z` — **Noah Okonkwo**: Add webhook endpoint registration
 - `2023-09-21T14:12:10Z` — **Jonah Blake**: Add Kanban column configuration per project
 - `2023-09-21T14:40:24Z` — **Elena Rossi**: chore: Update React Query defaults for stale times
 - `2023-09-21T15:31:51Z` — **Leo Petrov**: Fix WebSocket reconnect storm on mobile networks across packages
@@ -44,3 +43,4 @@ Progress: 11172 / 37897
 - `2023-09-22T15:48:49Z` — **Jonah Blake**: feat: Add attendance clock-in/out endpoints
 - `2023-09-22T16:06:09Z` — **Ava Chen**: Add HR leave policy configuration guide behind feature flag
 - `2023-09-22T16:40:28Z` — **Hannah Lind**: feat: Add employee profile linked to users
+- `2023-09-22T16:48:38Z` — **Hannah Lind**: Add project kanban move regression tests (#3173)
