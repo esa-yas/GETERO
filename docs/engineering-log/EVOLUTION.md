@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11162 / 37897
+Progress: 11163 / 37897
 
-- `2023-09-21T07:32:37Z` — **Marcus Webb**: test: Add project kanban move regression tests after incident review
 - `2023-09-21T07:57:16Z` — **Jonah Blake**: feat: Add notification center scaffolding behind feature flag
 - `2023-09-21T08:22:41Z` — **Hannah Lind**: Add API key management for integrations for multi-tenant path
 - `2023-09-21T08:40:01Z` — **Hannah Lind**: Upgrade Prisma and regenerate client
@@ -44,3 +43,4 @@ Progress: 11162 / 37897
 - `2023-09-22T09:49:09Z` — **Amira Hassan**: Add time entry logging API (#3160)
 - `2023-09-22T10:24:11Z` — **Marcus Webb**: Bump Fastify and security-related plugins in API gateway
 - `2023-09-22T10:34:54Z` — **Grace Osei**: Add covering indexes for task board queries
+- `2023-09-22T10:35:08Z` — **Elena Rossi**: Fix course enrollment capacity race
