@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11155
-- when: 2023-09-22T07:24:42Z
+- commit_index: 11156
+- when: 2023-09-22T07:53:30Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add skills taxonomy and employee skills for multi-tenant path
-- checksum: 13719248827118b0332e3ba710cba686072344cbd63675edf84946f1a62e5bfc
+- kind: perf
+- message: Optimize customer search query performance
+- checksum: d422ae3ae95b3ee2d19898bacb47a028d256fd0fd2d7770abab80a95fb93bd63
