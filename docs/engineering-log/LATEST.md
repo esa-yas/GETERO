@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11152
-- when: 2023-09-21T23:52:59Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 11153
+- when: 2023-09-22T01:21:59Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: chore
-- message: Update React Query defaults for stale times for multi-tenant path
-- checksum: c8cb90c39003f96ae90af958e6c5cc6c5eb075051bd7c917db7218de045ee10d
+- kind: test
+- message: test: Expand CRM customer search unit tests with better error codes
+- checksum: 93a920451b913f85df02ffef97525523c3bd769256d7503f4dc7d78b102b6609

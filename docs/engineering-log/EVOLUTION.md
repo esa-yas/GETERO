@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11152 / 37897
+Progress: 11153 / 37897
 
-- `2023-09-20T20:15:01Z` — **Amira Hassan**: Enforce tenant isolation on CRM list endpoints
 - `2023-09-20T20:34:28Z` — **Noah Okonkwo**: Add leave approval workflow tests
 - `2023-09-20T22:57:47Z` — **Grace Osei**: Add time entry logging API for multi-tenant path
 - `2023-09-20T23:35:24Z` — **Priya Nair**: feat: Add milestone tracking for projects after incident review
@@ -44,3 +43,4 @@ Progress: 11152 / 37897
 - `2023-09-21T23:04:32Z` — **Amira Hassan**: Fix race condition in notification queue in API gateway
 - `2023-09-21T23:52:21Z` — **Sofia Park**: Add skills taxonomy and employee skills in API gateway
 - `2023-09-21T23:52:59Z` — **Noah Okonkwo**: Update React Query defaults for stale times for multi-tenant path
+- `2023-09-22T01:21:59Z` — **Kai Nakamura**: test: Expand CRM customer search unit tests with better error codes
