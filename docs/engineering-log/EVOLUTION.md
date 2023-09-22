@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11163 / 37897
+Progress: 11164 / 37897
 
-- `2023-09-21T07:57:16Z` — **Jonah Blake**: feat: Add notification center scaffolding behind feature flag
 - `2023-09-21T08:22:41Z` — **Hannah Lind**: Add API key management for integrations for multi-tenant path
 - `2023-09-21T08:40:01Z` — **Hannah Lind**: Upgrade Prisma and regenerate client
 - `2023-09-21T09:46:47Z` — **Hannah Lind**: refactor: Split HR module into attendance and leave services behind feature flag
@@ -44,3 +43,4 @@ Progress: 11163 / 37897
 - `2023-09-22T10:24:11Z` — **Marcus Webb**: Bump Fastify and security-related plugins in API gateway
 - `2023-09-22T10:34:54Z` — **Grace Osei**: Add covering indexes for task board queries
 - `2023-09-22T10:35:08Z` — **Elena Rossi**: Fix course enrollment capacity race
+- `2023-09-22T10:37:45Z` — **Elena Rossi**: feat: Add lead capture and qualification workflow across packages
