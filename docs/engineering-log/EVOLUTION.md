@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11164 / 37897
+Progress: 11165 / 37897
 
-- `2023-09-21T08:22:41Z` — **Hannah Lind**: Add API key management for integrations for multi-tenant path
 - `2023-09-21T08:40:01Z` — **Hannah Lind**: Upgrade Prisma and regenerate client
 - `2023-09-21T09:46:47Z` — **Hannah Lind**: refactor: Split HR module into attendance and leave services behind feature flag
 - `2023-09-21T11:42:46Z` — **Elena Rossi**: Document LMS certificate generation rules behind feature flag
@@ -44,3 +43,4 @@ Progress: 11164 / 37897
 - `2023-09-22T10:34:54Z` — **Grace Osei**: Add covering indexes for task board queries
 - `2023-09-22T10:35:08Z` — **Elena Rossi**: Fix course enrollment capacity race
 - `2023-09-22T10:37:45Z` — **Elena Rossi**: feat: Add lead capture and qualification workflow across packages
+- `2023-09-22T11:49:37Z` — **Jonah Blake**: Restrict role assignment to org admins (#3165)

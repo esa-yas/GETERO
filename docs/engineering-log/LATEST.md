@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11164
-- when: 2023-09-22T10:37:45Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 11165
+- when: 2023-09-22T11:49:37Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add lead capture and qualification workflow across packages
-- checksum: 2e2d8e5f8630bc69825ea648a123a10ff798e2d99359840cbce11fad2fbceefe
+- kind: security
+- message: Restrict role assignment to org admins (#3165)
+- checksum: 1cb43dfb29c6df1c3c68fbb6527d6007cec27a84a9f2b5beb1b90c58732d207f
