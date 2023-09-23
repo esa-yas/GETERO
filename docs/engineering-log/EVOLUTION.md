@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11182 / 37897
+Progress: 11183 / 37897
 
-- `2023-09-21T18:27:51Z` — **Diego Alvarez**: perf: Batch notification inserts for burst events for multi-tenant path
 - `2023-09-21T18:40:44Z` — **Amira Hassan**: Add notification center scaffolding across packages
 - `2023-09-21T19:37:22Z` — **Jonah Blake**: Fix task assignee unique constraint clash
 - `2023-09-21T20:04:18Z` — **Leo Petrov**: docs: Add HR leave policy configuration guide with better error codes
@@ -44,3 +43,4 @@ Progress: 11182 / 37897
 - `2023-09-23T07:19:48Z` — **Kai Nakamura**: feat: Add employee profile linked to users
 - `2023-09-23T08:42:04Z` — **Priya Nair**: Update React Query defaults for stale times (#3181)
 - `2023-09-23T10:33:18Z` — **Amira Hassan**: Add Kanban column configuration per project behind feature flag
+- `2023-09-23T10:38:58Z` — **Elena Rossi**: Split HR module into attendance and leave services
