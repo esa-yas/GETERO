@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11186
-- when: 2023-09-23T16:49:01Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 11187
+- when: 2023-09-23T18:44:07Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add course enrollment integration coverage for multi-tenant path
-- checksum: 0671e64ab8ca68203cc4a2014ba821762da940f83622554f662b26012d272499
+- kind: fix
+- message: fix: Fix CRM search pagination total count
+- checksum: eaa5be874bd18139bc17f81f96e094c452234133277989d03a8b9f4f33374ba1
