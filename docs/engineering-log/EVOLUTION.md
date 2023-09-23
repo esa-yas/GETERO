@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11185 / 37897
+Progress: 11186 / 37897
 
-- `2023-09-21T20:04:18Z` — **Leo Petrov**: docs: Add HR leave policy configuration guide with better error codes
 - `2023-09-21T21:45:02Z` — **Diego Alvarez**: feat: Add attendance clock-in/out endpoints
 - `2023-09-21T22:20:37Z` — **Diego Alvarez**: fix: Fix WebSocket reconnect storm on mobile networks
 - `2023-09-21T22:26:41Z` — **Jonah Blake**: docs: Expand roadmap for education module epics behind feature flag
@@ -44,3 +43,4 @@ Progress: 11185 / 37897
 - `2023-09-23T10:38:58Z` — **Elena Rossi**: Split HR module into attendance and leave services
 - `2023-09-23T13:31:06Z` — **Leo Petrov**: docs: Document CRM pipeline stage contracts
 - `2023-09-23T16:21:12Z` — **Priya Nair**: chore: Upgrade Prisma and regenerate client across packages
+- `2023-09-23T16:49:01Z` — **Theo Martin**: test: Add course enrollment integration coverage for multi-tenant path

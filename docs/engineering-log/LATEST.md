@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11185
-- when: 2023-09-23T16:21:12Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 11186
+- when: 2023-09-23T16:49:01Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Upgrade Prisma and regenerate client across packages
-- checksum: d6c12c055018567d89b5f76438a724f3563a0c7d7494da1209ec8293301d826d
+- kind: test
+- message: test: Add course enrollment integration coverage for multi-tenant path
+- checksum: 0671e64ab8ca68203cc4a2014ba821762da940f83622554f662b26012d272499
