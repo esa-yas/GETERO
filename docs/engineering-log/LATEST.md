@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11179
-- when: 2023-09-22T19:06:07Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 11180
+- when: 2023-09-23T07:19:48Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: security
-- message: security: Validate webhook secret length requirements
-- checksum: 5e30a0b3b5bd3090522e19d7e0860443a195592b27509bcffa65255b0d6c2ebe
+- kind: feat
+- message: feat: Add employee profile linked to users
+- checksum: 0d3abe597908a6352647f3fac78de0ed6852f309d40ca26f2d7f215eea151d11
