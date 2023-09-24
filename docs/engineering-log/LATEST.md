@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11193
-- when: 2023-09-24T13:25:26Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 11194
+- when: 2023-09-24T14:01:00Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: test
-- message: Add course enrollment integration coverage in API gateway
-- checksum: 4e5c336edcddf84e7c8cedc3e1744b424e26aff6795215ce8052ffd5ef204763
+- kind: fix
+- message: Fix course enrollment capacity race
+- checksum: 39d67f165f1fa88c06c99a23bb774e36ffb628edff5d7f9e221168dd3ada5870

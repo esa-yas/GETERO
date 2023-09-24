@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11193 / 37897
+Progress: 11194 / 37897
 
-- `2023-09-22T05:43:28Z` — **Elena Rossi**: Add opportunity amount forecasting fields with better error codes
 - `2023-09-22T07:24:42Z` — **Diego Alvarez**: feat: Add skills taxonomy and employee skills for multi-tenant path
 - `2023-09-22T07:53:30Z` — **Diego Alvarez**: Optimize customer search query performance
 - `2023-09-22T08:50:44Z` — **Grace Osei**: Add lead capture and qualification workflow after incident review
@@ -44,3 +43,4 @@ Progress: 11193 / 37897
 - `2023-09-24T11:03:37Z` — **Sofia Park**: fix: Fix task assignee unique constraint clash across packages
 - `2023-09-24T11:17:11Z` — **Elena Rossi**: Optimize customer search query performance
 - `2023-09-24T13:25:26Z` — **Elena Rossi**: Add course enrollment integration coverage in API gateway
+- `2023-09-24T14:01:00Z` — **Amira Hassan**: Fix course enrollment capacity race
