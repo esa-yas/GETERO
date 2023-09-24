@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11187 / 37897
+Progress: 11188 / 37897
 
-- `2023-09-21T22:20:37Z` — **Diego Alvarez**: fix: Fix WebSocket reconnect storm on mobile networks
 - `2023-09-21T22:26:41Z` — **Jonah Blake**: docs: Expand roadmap for education module epics behind feature flag
 - `2023-09-21T23:04:32Z` — **Amira Hassan**: Fix race condition in notification queue in API gateway
 - `2023-09-21T23:52:21Z` — **Sofia Park**: Add skills taxonomy and employee skills in API gateway
@@ -44,3 +43,4 @@ Progress: 11187 / 37897
 - `2023-09-23T16:21:12Z` — **Priya Nair**: chore: Upgrade Prisma and regenerate client across packages
 - `2023-09-23T16:49:01Z` — **Theo Martin**: test: Add course enrollment integration coverage for multi-tenant path
 - `2023-09-23T18:44:07Z` — **Hannah Lind**: fix: Fix CRM search pagination total count
+- `2023-09-24T06:44:24Z` — **Marcus Webb**: fix: Fix WebSocket reconnect storm on mobile networks across packages
