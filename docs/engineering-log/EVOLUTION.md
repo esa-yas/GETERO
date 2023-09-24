@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11190 / 37897
+Progress: 11191 / 37897
 
-- `2023-09-21T23:52:21Z` — **Sofia Park**: Add skills taxonomy and employee skills in API gateway
 - `2023-09-21T23:52:59Z` — **Noah Okonkwo**: Update React Query defaults for stale times for multi-tenant path
 - `2023-09-22T01:21:59Z` — **Kai Nakamura**: test: Expand CRM customer search unit tests with better error codes
 - `2023-09-22T05:43:28Z` — **Elena Rossi**: Add opportunity amount forecasting fields with better error codes
@@ -44,3 +43,4 @@ Progress: 11190 / 37897
 - `2023-09-24T06:44:24Z` — **Marcus Webb**: fix: Fix WebSocket reconnect storm on mobile networks across packages
 - `2023-09-24T08:02:38Z` — **Theo Martin**: docs: Document CRM pipeline stage contracts
 - `2023-09-24T10:40:08Z` — **Marcus Webb**: Validate webhook secret length requirements across packages
+- `2023-09-24T11:03:37Z` — **Sofia Park**: fix: Fix task assignee unique constraint clash across packages

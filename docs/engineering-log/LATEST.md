@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11190
-- when: 2023-09-24T10:40:08Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 11191
+- when: 2023-09-24T11:03:37Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: security
-- message: Validate webhook secret length requirements across packages
-- checksum: a8637404f8fdfd448dfcb275d81b3992410109a52100e1f86a83223bd0541623
+- kind: fix
+- message: fix: Fix task assignee unique constraint clash across packages
+- checksum: 76aefdf1224caa194bfcd66294548c2be10277f27f1488988e113bbcf209512e
