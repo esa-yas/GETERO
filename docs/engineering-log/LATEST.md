@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11189
-- when: 2023-09-24T08:02:38Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 11190
+- when: 2023-09-24T10:40:08Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Document CRM pipeline stage contracts
-- checksum: b61b9e78dedc7640146e3757a77e4f289043aa9e19d51a04ee98c8826e15b797
+- kind: security
+- message: Validate webhook secret length requirements across packages
+- checksum: a8637404f8fdfd448dfcb275d81b3992410109a52100e1f86a83223bd0541623
