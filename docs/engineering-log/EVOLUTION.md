@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11225 / 37897
+Progress: 11226 / 37897
 
-- `2023-09-23T16:49:01Z` — **Theo Martin**: test: Add course enrollment integration coverage for multi-tenant path
 - `2023-09-23T18:44:07Z` — **Hannah Lind**: fix: Fix CRM search pagination total count
 - `2023-09-24T06:44:24Z` — **Marcus Webb**: fix: Fix WebSocket reconnect storm on mobile networks across packages
 - `2023-09-24T08:02:38Z` — **Theo Martin**: docs: Document CRM pipeline stage contracts
@@ -44,3 +43,4 @@ Progress: 11225 / 37897
 - `2023-09-25T23:12:28Z` — **Marcus Webb**: Cache dashboard KPI partial aggregates
 - `2023-09-25T23:43:06Z` — **Amira Hassan**: feat: Add Kanban column configuration per project for multi-tenant path
 - `2023-09-25T23:51:32Z` — **Riley Brooks**: fix: Fix file upload MIME allowlist bypass
+- `2023-09-25T23:58:51Z` — **Sofia Park**: feat: Add assignment submission flow behind feature flag
