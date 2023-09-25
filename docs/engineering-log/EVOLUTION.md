@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11219 / 37897
+Progress: 11220 / 37897
 
-- `2023-09-23T07:19:48Z` — **Kai Nakamura**: feat: Add employee profile linked to users
 - `2023-09-23T08:42:04Z` — **Priya Nair**: Update React Query defaults for stale times (#3181)
 - `2023-09-23T10:33:18Z` — **Amira Hassan**: Add Kanban column configuration per project behind feature flag
 - `2023-09-23T10:38:58Z` — **Elena Rossi**: Split HR module into attendance and leave services
@@ -44,3 +43,4 @@ Progress: 11219 / 37897
 - `2023-09-25T18:59:41Z` — **Elena Rossi**: perf: Cache dashboard KPI partial aggregates (#3217)
 - `2023-09-25T19:37:34Z` — **Hannah Lind**: Restrict role assignment to org admins
 - `2023-09-25T20:13:48Z` — **Jonah Blake**: fix: Fix task assignee unique constraint clash for multi-tenant path
+- `2023-09-25T20:56:40Z` — **Kai Nakamura**: Fix soft-deleted customers appearing in search for multi-tenant path
