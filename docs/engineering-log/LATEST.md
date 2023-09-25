@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11220
-- when: 2023-09-25T20:56:40Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 11221
+- when: 2023-09-25T22:21:00Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
 - kind: fix
-- message: Fix soft-deleted customers appearing in search for multi-tenant path
-- checksum: 30e2e5f55c231c25d91be9fcc7e7c6276457b4645b6a90e7358e72cb159766c1
+- message: fix: Fix course enrollment capacity race with better error codes
+- checksum: 671d7b1b92561993c86936bac6e7b2ee33d66f8c0e0a68b7987bf96db315f8fb
