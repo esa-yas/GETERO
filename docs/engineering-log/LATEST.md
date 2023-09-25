@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11200
-- when: 2023-09-25T04:29:47Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 11201
+- when: 2023-09-25T05:10:14Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Refactor CRM repositories for tenant scoping
-- checksum: c3785de59008b81be74f7a6ba8c94153483425767378200de981617a247a1c95
+- kind: chore
+- message: chore: Upgrade Prisma and regenerate client (#3201)
+- checksum: 67261b57f6c9bc539c8ff7724c4204a4d9eb9d4fada68833526e5a7ef63e137d
