@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11210 / 37897
+Progress: 11211 / 37897
 
-- `2023-09-22T16:06:09Z` — **Ava Chen**: Add HR leave policy configuration guide behind feature flag
 - `2023-09-22T16:40:28Z` — **Hannah Lind**: feat: Add employee profile linked to users
 - `2023-09-22T16:48:38Z` — **Hannah Lind**: Add project kanban move regression tests (#3173)
 - `2023-09-22T17:15:27Z` — **Jonah Blake**: Add contract validation schema tests
@@ -44,3 +43,4 @@ Progress: 11210 / 37897
 - `2023-09-25T11:47:19Z` — **Riley Brooks**: Expand roadmap for education module epics across packages
 - `2023-09-25T11:58:11Z` — **Hannah Lind**: refactor: Normalize list DTO mappers across modules with better error codes
 - `2023-09-25T11:59:45Z` — **Priya Nair**: Add time entry logging API
+- `2023-09-25T13:33:14Z` — **Leo Petrov**: Add lead capture and qualification workflow
