@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11222 / 37897
+Progress: 11223 / 37897
 
-- `2023-09-23T10:38:58Z` — **Elena Rossi**: Split HR module into attendance and leave services
 - `2023-09-23T13:31:06Z` — **Leo Petrov**: docs: Document CRM pipeline stage contracts
 - `2023-09-23T16:21:12Z` — **Priya Nair**: chore: Upgrade Prisma and regenerate client across packages
 - `2023-09-23T16:49:01Z` — **Theo Martin**: test: Add course enrollment integration coverage for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 11222 / 37897
 - `2023-09-25T20:56:40Z` — **Kai Nakamura**: Fix soft-deleted customers appearing in search for multi-tenant path
 - `2023-09-25T22:21:00Z` — **Jonah Blake**: fix: Fix course enrollment capacity race with better error codes
 - `2023-09-25T22:42:52Z` — **Hannah Lind**: fix: Fix course enrollment capacity race with better error codes
+- `2023-09-25T23:12:28Z` — **Marcus Webb**: Cache dashboard KPI partial aggregates
