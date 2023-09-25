@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11215 / 37897
+Progress: 11216 / 37897
 
-- `2023-09-22T18:07:05Z` — **Marcus Webb**: Fix course enrollment capacity race
 - `2023-09-22T18:47:17Z` — **Ava Chen**: Extract project permission checks shared helper
 - `2023-09-22T18:56:57Z` — **Priya Nair**: Add Kanban column configuration per project after incident review
 - `2023-09-22T19:06:07Z` — **Amira Hassan**: security: Validate webhook secret length requirements
@@ -44,3 +43,4 @@ Progress: 11215 / 37897
 - `2023-09-25T17:11:15Z` — **Noah Okonkwo**: chore: Update React Query defaults for stale times after incident review
 - `2023-09-25T17:19:49Z` — **Jonah Blake**: Document LMS certificate generation rules
 - `2023-09-25T17:32:44Z` — **Kai Nakamura**: chore: Upgrade Prisma and regenerate client in API gateway
+- `2023-09-25T18:45:25Z` — **Hannah Lind**: Add signed URL pattern for file downloads in API gateway
