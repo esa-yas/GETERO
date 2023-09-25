@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11199 / 37897
+Progress: 11200 / 37897
 
-- `2023-09-22T09:49:09Z` — **Amira Hassan**: Add time entry logging API (#3160)
 - `2023-09-22T10:24:11Z` — **Marcus Webb**: Bump Fastify and security-related plugins in API gateway
 - `2023-09-22T10:34:54Z` — **Grace Osei**: Add covering indexes for task board queries
 - `2023-09-22T10:35:08Z` — **Elena Rossi**: Fix course enrollment capacity race
@@ -44,3 +43,4 @@ Progress: 11199 / 37897
 - `2023-09-24T20:22:10Z` — **Leo Petrov**: docs: Document CRM pipeline stage contracts
 - `2023-09-25T01:16:28Z` — **Kai Nakamura**: test: Add course enrollment integration coverage behind feature flag
 - `2023-09-25T03:33:19Z` — **Priya Nair**: Reorganize Fastify plugin registration order across packages
+- `2023-09-25T04:29:47Z` — **Priya Nair**: refactor: Refactor CRM repositories for tenant scoping

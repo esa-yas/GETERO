@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11199
-- when: 2023-09-25T03:33:19Z
+- commit_index: 11200
+- when: 2023-09-25T04:29:47Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 1
 - kind: refactor
-- message: Reorganize Fastify plugin registration order across packages
-- checksum: be9f4302372dbf1e66ccf670b466dd50057118119061fc35a32ba72a3de545fb
+- message: refactor: Refactor CRM repositories for tenant scoping
+- checksum: c3785de59008b81be74f7a6ba8c94153483425767378200de981617a247a1c95
