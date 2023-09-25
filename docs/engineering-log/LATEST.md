@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11224
-- when: 2023-09-25T23:43:06Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 11225
+- when: 2023-09-25T23:51:32Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add Kanban column configuration per project for multi-tenant path
-- checksum: cc4a747bf5beaf5bea905d07886cff441c9d96ae2a23eea67e21a61af77d7993
+- kind: fix
+- message: fix: Fix file upload MIME allowlist bypass
+- checksum: eec6fdb4a5f4e7a5dc39c36233dbb55daf23e4e22ca3ef811eed29a9f3c5deb0
