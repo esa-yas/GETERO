@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11217
-- when: 2023-09-25T18:59:41Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 11218
+- when: 2023-09-25T19:37:34Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Cache dashboard KPI partial aggregates (#3217)
-- checksum: c28f14c55a505f007d7d659c105eb5170f0d044edd6f931a906d3661f389e7b3
+- kind: security
+- message: Restrict role assignment to org admins
+- checksum: ac33dadc093315049f6a9c7e7a2b9ba8cdc09d47c423ac2a097859172bad22e9
