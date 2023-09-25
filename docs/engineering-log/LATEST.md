@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11208
-- when: 2023-09-25T11:47:19Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 11209
+- when: 2023-09-25T11:58:11Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: docs
-- message: Expand roadmap for education module epics across packages
-- checksum: 5b14478786c8dc7c4a73b7896d7797705eaf76e22d2387549c1d1c54b0b7251b
+- kind: refactor
+- message: refactor: Normalize list DTO mappers across modules with better error codes
+- checksum: bcb1c6b327a9a88366239bf9ed666abe36f111bf638d82f1b57d671fea320d8c

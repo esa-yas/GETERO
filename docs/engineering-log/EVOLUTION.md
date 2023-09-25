@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11208 / 37897
+Progress: 11209 / 37897
 
-- `2023-09-22T13:16:47Z` — **Amira Hassan**: test: Add project kanban move regression tests with better error codes
 - `2023-09-22T15:48:49Z` — **Jonah Blake**: feat: Add attendance clock-in/out endpoints
 - `2023-09-22T16:06:09Z` — **Ava Chen**: Add HR leave policy configuration guide behind feature flag
 - `2023-09-22T16:40:28Z` — **Hannah Lind**: feat: Add employee profile linked to users
@@ -44,3 +43,4 @@ Progress: 11208 / 37897
 - `2023-09-25T10:40:49Z` — **Jonah Blake**: Update React Query defaults for stale times in API gateway
 - `2023-09-25T11:42:31Z` — **Jonah Blake**: Enforce tenant isolation on CRM list endpoints with better error codes
 - `2023-09-25T11:47:19Z` — **Riley Brooks**: Expand roadmap for education module epics across packages
+- `2023-09-25T11:58:11Z` — **Hannah Lind**: refactor: Normalize list DTO mappers across modules with better error codes
