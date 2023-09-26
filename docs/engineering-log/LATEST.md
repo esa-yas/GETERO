@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11240
-- when: 2023-09-26T13:57:49Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 11241
+- when: 2023-09-26T15:26:04Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
 - kind: fix
-- message: fix: Fix exam attempt score rounding
-- checksum: e9cfd6fc6d0ea454bc92b95420fc7e947067607ebfdcff23d35edc0669b263c3
+- message: Fix race condition in notification queue
+- checksum: 8203ab8cce1efb921805d1c02e4ddea188fe89ccccbd644b5615efdcfa25193f
