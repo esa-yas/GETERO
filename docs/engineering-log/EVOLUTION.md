@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11230 / 37897
+Progress: 11231 / 37897
 
-- `2023-09-24T11:03:37Z` — **Sofia Park**: fix: Fix task assignee unique constraint clash across packages
 - `2023-09-24T11:17:11Z` — **Elena Rossi**: Optimize customer search query performance
 - `2023-09-24T13:25:26Z` — **Elena Rossi**: Add course enrollment integration coverage in API gateway
 - `2023-09-24T14:01:00Z` — **Amira Hassan**: Fix course enrollment capacity race
@@ -44,3 +43,4 @@ Progress: 11230 / 37897
 - `2023-09-26T07:01:45Z` — **Diego Alvarez**: Refresh seed data for demo organization
 - `2023-09-26T07:55:21Z` — **Diego Alvarez**: security: Enforce tenant isolation on CRM list endpoints in API gateway
 - `2023-09-26T08:31:23Z` — **Kai Nakamura**: Fix soft-deleted customers appearing in search
+- `2023-09-26T09:37:22Z` — **Sofia Park**: feat: Add employee goals and check-ins with better error codes
