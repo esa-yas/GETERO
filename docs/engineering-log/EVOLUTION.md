@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11233 / 37897
+Progress: 11234 / 37897
 
-- `2023-09-24T14:01:00Z` — **Amira Hassan**: Fix course enrollment capacity race
 - `2023-09-24T16:47:34Z` — **Amira Hassan**: docs: Document LMS certificate generation rules
 - `2023-09-24T18:41:46Z` — **Priya Nair**: Document CRM pipeline stage contracts
 - `2023-09-24T20:22:10Z` — **Leo Petrov**: docs: Document CRM pipeline stage contracts
@@ -44,3 +43,4 @@ Progress: 11233 / 37897
 - `2023-09-26T09:37:22Z` — **Sofia Park**: feat: Add employee goals and check-ins with better error codes
 - `2023-09-26T09:43:42Z` — **Kai Nakamura**: Restrict role assignment to org admins (#3232)
 - `2023-09-26T10:02:00Z` — **Kai Nakamura**: test: Add contract validation schema tests across packages
+- `2023-09-26T10:39:19Z` — **Theo Martin**: Refresh seed data for demo organization
