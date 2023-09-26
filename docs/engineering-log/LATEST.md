@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11244
-- when: 2023-09-26T17:10:21Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 11245
+- when: 2023-09-26T17:17:55Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add performance review cycle entities with better error codes
-- checksum: edc2af50e5a23e41c0951464a7e1df99a9cbe58572f15f5c2c82fdd9fb5fe887
+- kind: test
+- message: test: Add integration tests for lead conversion
+- checksum: b4d7e24cbeaff90254e163f357c1675decc499e688f19f05329456eb5c611cf4
