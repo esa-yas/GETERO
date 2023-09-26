@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11236
-- when: 2023-09-26T11:03:10Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 11237
+- when: 2023-09-26T11:11:11Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix course enrollment capacity race in API gateway
-- checksum: 029483c11a5dac6a264998906cce971f798eb4ab0a8d3888973044198bd939f6
+- kind: feat
+- message: feat: Add instructor dashboard aggregate queries
+- checksum: a477885d50bc4a3c3f4a36414a744b78d19c60cb23500609853d6e1a84bdf406
