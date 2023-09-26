@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11247
-- when: 2023-09-26T17:48:53Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 11248
+- when: 2023-09-26T17:49:02Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: security
-- message: security: Validate webhook secret length requirements
-- checksum: fc43a597bf9fa5069a21251149221c7df2aa4e61571f930b16fbea83121b6e17
+- kind: feat
+- message: Add employee profile linked to users
+- checksum: f4e283985bd0d9dbcc3bb52329908cd3cd4fae57e1be7c2fcd309796d89125f3
