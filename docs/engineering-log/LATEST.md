@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11246
-- when: 2023-09-26T17:37:14Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 11247
+- when: 2023-09-26T17:48:53Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Bump Fastify and security-related plugins behind feature flag
-- checksum: 2da43fac2dc1cae148348badf4cd5fe6d386780775fd4db7ce900be0a4c8284d
+- kind: security
+- message: security: Validate webhook secret length requirements
+- checksum: fc43a597bf9fa5069a21251149221c7df2aa4e61571f930b16fbea83121b6e17
