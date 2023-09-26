@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11231
-- when: 2023-09-26T09:37:22Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 11232
+- when: 2023-09-26T09:43:42Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add employee goals and check-ins with better error codes
-- checksum: ee480fc02cf64cda365b4348ee15690ba3ebc37a74440230ee13a6bc73b7ea25
+- kind: security
+- message: Restrict role assignment to org admins (#3232)
+- checksum: 0fbfaeb521ee98e6c80efd86ddaa090e186c6614632f02b5d29de302fe4074db
