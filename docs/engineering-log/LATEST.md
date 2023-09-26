@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11238
-- when: 2023-09-26T12:07:56Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 11239
+- when: 2023-09-26T12:37:06Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add task comments and mentions
-- checksum: bca4d7c6f0072002743754456f750d291f00ae9c728614390aaec0237cb54546
+- kind: fix
+- message: Fix race condition in notification queue
+- checksum: 1ba0d32245a95e3923c063ce4a13c77d096455064b895a37d003e56b869f814a
