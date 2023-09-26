@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11228 / 37897
+Progress: 11229 / 37897
 
-- `2023-09-24T08:02:38Z` — **Theo Martin**: docs: Document CRM pipeline stage contracts
 - `2023-09-24T10:40:08Z` — **Marcus Webb**: Validate webhook secret length requirements across packages
 - `2023-09-24T11:03:37Z` — **Sofia Park**: fix: Fix task assignee unique constraint clash across packages
 - `2023-09-24T11:17:11Z` — **Elena Rossi**: Optimize customer search query performance
@@ -44,3 +43,4 @@ Progress: 11228 / 37897
 - `2023-09-25T23:58:51Z` — **Sofia Park**: feat: Add assignment submission flow behind feature flag
 - `2023-09-26T03:09:39Z` — **Amira Hassan**: Add time entry logging API in API gateway
 - `2023-09-26T07:01:45Z` — **Diego Alvarez**: Refresh seed data for demo organization
+- `2023-09-26T07:55:21Z` — **Diego Alvarez**: security: Enforce tenant isolation on CRM list endpoints in API gateway
