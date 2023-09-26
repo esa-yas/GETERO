@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11235 / 37897
+Progress: 11236 / 37897
 
-- `2023-09-24T18:41:46Z` — **Priya Nair**: Document CRM pipeline stage contracts
 - `2023-09-24T20:22:10Z` — **Leo Petrov**: docs: Document CRM pipeline stage contracts
 - `2023-09-25T01:16:28Z` — **Kai Nakamura**: test: Add course enrollment integration coverage behind feature flag
 - `2023-09-25T03:33:19Z` — **Priya Nair**: Reorganize Fastify plugin registration order across packages
@@ -44,3 +43,4 @@ Progress: 11235 / 37897
 - `2023-09-26T10:02:00Z` — **Kai Nakamura**: test: Add contract validation schema tests across packages
 - `2023-09-26T10:39:19Z` — **Theo Martin**: Refresh seed data for demo organization
 - `2023-09-26T10:52:56Z` — **Jonah Blake**: feat: Add employee profile linked to users behind feature flag
+- `2023-09-26T11:03:10Z` — **Sofia Park**: fix: Fix course enrollment capacity race in API gateway

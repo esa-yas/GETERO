@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11235
-- when: 2023-09-26T10:52:56Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 11236
+- when: 2023-09-26T11:03:10Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add employee profile linked to users behind feature flag
-- checksum: a0b563fb0cc3754f6fa9f69dff63b0b80406abb3c87a69fe6b3b059412fbf68b
+- kind: fix
+- message: fix: Fix course enrollment capacity race in API gateway
+- checksum: 029483c11a5dac6a264998906cce971f798eb4ab0a8d3888973044198bd939f6
