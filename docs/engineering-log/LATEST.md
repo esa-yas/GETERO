@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11229
-- when: 2023-09-26T07:55:21Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 11230
+- when: 2023-09-26T08:31:23Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: security
-- message: security: Enforce tenant isolation on CRM list endpoints in API gateway
-- checksum: 72af07dadd51d888a7206ed13c1357ff06d9c7f3891a161a19a6f4c9feb9e243
+- kind: fix
+- message: Fix soft-deleted customers appearing in search
+- checksum: 60b1a3ef9170fedb1f7d8c76de6ad2805fdaf0f7d4fe8e4eab556dbb46d3483a
