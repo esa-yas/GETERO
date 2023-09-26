@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11245 / 37897
+Progress: 11246 / 37897
 
-- `2023-09-25T10:40:49Z` — **Jonah Blake**: Update React Query defaults for stale times in API gateway
 - `2023-09-25T11:42:31Z` — **Jonah Blake**: Enforce tenant isolation on CRM list endpoints with better error codes
 - `2023-09-25T11:47:19Z` — **Riley Brooks**: Expand roadmap for education module epics across packages
 - `2023-09-25T11:58:11Z` — **Hannah Lind**: refactor: Normalize list DTO mappers across modules with better error codes
@@ -44,3 +43,4 @@ Progress: 11245 / 37897
 - `2023-09-26T16:25:02Z` — **Marcus Webb**: Fix attendance timezone boundary
 - `2023-09-26T17:10:21Z` — **Elena Rossi**: feat: Add performance review cycle entities with better error codes
 - `2023-09-26T17:17:55Z` — **Priya Nair**: test: Add integration tests for lead conversion
+- `2023-09-26T17:37:14Z` — **Leo Petrov**: chore: Bump Fastify and security-related plugins behind feature flag

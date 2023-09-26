@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11245
-- when: 2023-09-26T17:17:55Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 11246
+- when: 2023-09-26T17:37:14Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add integration tests for lead conversion
-- checksum: b4d7e24cbeaff90254e163f357c1675decc499e688f19f05329456eb5c611cf4
+- kind: chore
+- message: chore: Bump Fastify and security-related plugins behind feature flag
+- checksum: 2da43fac2dc1cae148348badf4cd5fe6d386780775fd4db7ce900be0a4c8284d
