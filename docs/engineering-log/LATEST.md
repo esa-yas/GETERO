@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11248
-- when: 2023-09-26T17:49:02Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 11249
+- when: 2023-09-26T17:53:30Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
 - kind: feat
-- message: Add employee profile linked to users
-- checksum: f4e283985bd0d9dbcc3bb52329908cd3cd4fae57e1be7c2fcd309796d89125f3
+- message: Add API key management for integrations
+- checksum: bfca1cdf0396717ab16b3c3f93d8fe57b0e170f6129eff65512666bf199484dc
