@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11241
-- when: 2023-09-26T15:26:04Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 11242
+- when: 2023-09-26T15:26:49Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
 - kind: fix
-- message: Fix race condition in notification queue
-- checksum: 8203ab8cce1efb921805d1c02e4ddea188fe89ccccbd644b5615efdcfa25193f
+- message: fix: Fix exam attempt score rounding
+- checksum: 0fd6337d04e9ad429afb3d11e627f145d9d0a4e9198836007309e9f87f491cb8
