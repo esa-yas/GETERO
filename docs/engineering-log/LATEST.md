@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11256
-- when: 2023-09-27T08:11:58Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 11257
+- when: 2023-09-27T08:15:19Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Refresh seed data for demo organization
-- checksum: c78bfd4636fa062b926bfc3d51a248a1afae18761c39e7396a9f3a0d79a644f9
+- kind: feat
+- message: feat: Add employee profile linked to users behind feature flag
+- checksum: cd14e752ff586571c4315002013f93d8df50b7ed114c930154de86da3d2ed3a9
