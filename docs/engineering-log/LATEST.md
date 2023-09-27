@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11268
-- when: 2023-09-27T14:12:27Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 11269
+- when: 2023-09-27T16:47:36Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add notification center scaffolding
-- checksum: ca28035021c0a838907316c548511834fb4a1b394cbc6d9b3aefbcc19a901c47
+- kind: perf
+- message: Cache dashboard KPI partial aggregates behind feature flag
+- checksum: c60831d54d76dacd97daad0f0e0c6db5310ffed06946933d762e92f8e67d2db0
