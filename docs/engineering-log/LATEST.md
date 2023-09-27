@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11253
-- when: 2023-09-27T04:08:21Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 11254
+- when: 2023-09-27T06:15:50Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: feat
-- message: Add Kanban column configuration per project
-- checksum: d3583a4e89d16f3d65588320d04812962279e792dfdeeaef3705fb36d58b1e4a
+- kind: fix
+- message: Fix file upload MIME allowlist bypass in API gateway
+- checksum: 3238102d8f144c756d69413f3db5649f00455d97a6c9abbb3c0753a557e929ec
