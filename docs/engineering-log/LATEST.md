@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11259
-- when: 2023-09-27T09:21:35Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 11260
+- when: 2023-09-27T09:41:03Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
 - kind: fix
-- message: Fix WebSocket reconnect storm on mobile networks
-- checksum: 7cf56d784e157b363d1a31ad6a044499a585a56bd57236330e2be3a9368e15f3
+- message: Fix task assignee unique constraint clash
+- checksum: 96046e0b2c9c775c5b0a996c1a4f40320883eca010a9ff2bd269d1d75dee621f

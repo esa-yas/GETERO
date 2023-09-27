@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11259 / 37897
+Progress: 11260 / 37897
 
-- `2023-09-25T20:56:40Z` — **Kai Nakamura**: Fix soft-deleted customers appearing in search for multi-tenant path
 - `2023-09-25T22:21:00Z` — **Jonah Blake**: fix: Fix course enrollment capacity race with better error codes
 - `2023-09-25T22:42:52Z` — **Hannah Lind**: fix: Fix course enrollment capacity race with better error codes
 - `2023-09-25T23:12:28Z` — **Marcus Webb**: Cache dashboard KPI partial aggregates
@@ -44,3 +43,4 @@ Progress: 11259 / 37897
 - `2023-09-27T08:15:19Z` — **Diego Alvarez**: feat: Add employee profile linked to users behind feature flag
 - `2023-09-27T08:51:26Z` — **Jonah Blake**: Refactor CRM repositories for tenant scoping
 - `2023-09-27T09:21:35Z` — **Priya Nair**: Fix WebSocket reconnect storm on mobile networks
+- `2023-09-27T09:41:03Z` — **Jonah Blake**: Fix task assignee unique constraint clash
