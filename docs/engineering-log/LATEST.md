@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11262
-- when: 2023-09-27T10:00:56Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 11263
+- when: 2023-09-27T10:30:12Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add API key management for integrations
-- checksum: 2f836c16511a99908f8aa331088dd1efe2e087fe0e1a6e530433699ca3220d49
+- kind: fix
+- message: fix: Fix soft-deleted customers appearing in search in API gateway
+- checksum: 1bfb8fca446278cbef7097a40580617a47f941e860af505e5d4cee1bbc52f760

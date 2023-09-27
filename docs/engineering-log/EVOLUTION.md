@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11262 / 37897
+Progress: 11263 / 37897
 
-- `2023-09-25T23:12:28Z` — **Marcus Webb**: Cache dashboard KPI partial aggregates
 - `2023-09-25T23:43:06Z` — **Amira Hassan**: feat: Add Kanban column configuration per project for multi-tenant path
 - `2023-09-25T23:51:32Z` — **Riley Brooks**: fix: Fix file upload MIME allowlist bypass
 - `2023-09-25T23:58:51Z` — **Sofia Park**: feat: Add assignment submission flow behind feature flag
@@ -44,3 +43,4 @@ Progress: 11262 / 37897
 - `2023-09-27T09:41:03Z` — **Jonah Blake**: Fix task assignee unique constraint clash
 - `2023-09-27T09:54:35Z` — **Grace Osei**: fix: Fix WebSocket reconnect storm on mobile networks for multi-tenant path
 - `2023-09-27T10:00:56Z` — **Jonah Blake**: feat: Add API key management for integrations
+- `2023-09-27T10:30:12Z` — **Noah Okonkwo**: fix: Fix soft-deleted customers appearing in search in API gateway
