@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11273 / 37897
+Progress: 11274 / 37897
 
-- `2023-09-26T10:39:19Z` — **Theo Martin**: Refresh seed data for demo organization
 - `2023-09-26T10:52:56Z` — **Jonah Blake**: feat: Add employee profile linked to users behind feature flag
 - `2023-09-26T11:03:10Z` — **Sofia Park**: fix: Fix course enrollment capacity race in API gateway
 - `2023-09-26T11:11:11Z` — **Theo Martin**: feat: Add instructor dashboard aggregate queries
@@ -44,3 +43,4 @@ Progress: 11273 / 37897
 - `2023-09-27T17:32:23Z` — **Jonah Blake**: feat: Add time entry logging API with better error codes
 - `2023-09-27T18:08:28Z` — **Elena Rossi**: Add contract validation schema tests across packages
 - `2023-09-27T19:33:25Z` — **Amira Hassan**: feat: Add leave request approval workflow
+- `2023-09-27T19:37:39Z` — **Amira Hassan**: Fix pipeline stage reorder off-by-one
