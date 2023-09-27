@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11252
-- when: 2023-09-27T03:58:53Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 11253
+- when: 2023-09-27T04:08:21Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add file attachment metadata model after incident review
-- checksum: 0a1b7860b8333eeeef2f2eb891ec813fc495b250df0329ada82f639b53b688f0
+- message: Add Kanban column configuration per project
+- checksum: d3583a4e89d16f3d65588320d04812962279e792dfdeeaef3705fb36d58b1e4a
