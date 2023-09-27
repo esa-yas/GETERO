@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11264 / 37897
+Progress: 11265 / 37897
 
-- `2023-09-25T23:51:32Z` — **Riley Brooks**: fix: Fix file upload MIME allowlist bypass
 - `2023-09-25T23:58:51Z` — **Sofia Park**: feat: Add assignment submission flow behind feature flag
 - `2023-09-26T03:09:39Z` — **Amira Hassan**: Add time entry logging API in API gateway
 - `2023-09-26T07:01:45Z` — **Diego Alvarez**: Refresh seed data for demo organization
@@ -44,3 +43,4 @@ Progress: 11264 / 37897
 - `2023-09-27T10:00:56Z` — **Jonah Blake**: feat: Add API key management for integrations
 - `2023-09-27T10:30:12Z` — **Noah Okonkwo**: fix: Fix soft-deleted customers appearing in search in API gateway
 - `2023-09-27T10:57:03Z` — **Noah Okonkwo**: fix: Fix soft-deleted customers appearing in search after incident review
+- `2023-09-27T11:37:16Z` — **Diego Alvarez**: Normalize list DTO mappers across modules in API gateway
