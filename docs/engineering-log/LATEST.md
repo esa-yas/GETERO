@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11272
-- when: 2023-09-27T18:08:28Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 11273
+- when: 2023-09-27T19:33:25Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: test
-- message: Add contract validation schema tests across packages
-- checksum: 8b2a98c94ddc8e4c4bd0dedad36c2be7593c393df41992f2b9a82cf634ea9289
+- kind: feat
+- message: feat: Add leave request approval workflow
+- checksum: 9e046d529a5d544ededc6dc9d11cf40279ea335521b81e9017ca30eeb8479a07
