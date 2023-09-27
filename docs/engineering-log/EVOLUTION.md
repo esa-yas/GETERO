@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11261 / 37897
+Progress: 11262 / 37897
 
-- `2023-09-25T22:42:52Z` — **Hannah Lind**: fix: Fix course enrollment capacity race with better error codes
 - `2023-09-25T23:12:28Z` — **Marcus Webb**: Cache dashboard KPI partial aggregates
 - `2023-09-25T23:43:06Z` — **Amira Hassan**: feat: Add Kanban column configuration per project for multi-tenant path
 - `2023-09-25T23:51:32Z` — **Riley Brooks**: fix: Fix file upload MIME allowlist bypass
@@ -44,3 +43,4 @@ Progress: 11261 / 37897
 - `2023-09-27T09:21:35Z` — **Priya Nair**: Fix WebSocket reconnect storm on mobile networks
 - `2023-09-27T09:41:03Z` — **Jonah Blake**: Fix task assignee unique constraint clash
 - `2023-09-27T09:54:35Z` — **Grace Osei**: fix: Fix WebSocket reconnect storm on mobile networks for multi-tenant path
+- `2023-09-27T10:00:56Z` — **Jonah Blake**: feat: Add API key management for integrations
