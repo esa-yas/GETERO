@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11276 / 37897
+Progress: 11277 / 37897
 
-- `2023-09-26T11:11:11Z` — **Theo Martin**: feat: Add instructor dashboard aggregate queries
 - `2023-09-26T12:07:56Z` — **Riley Brooks**: feat: Add task comments and mentions
 - `2023-09-26T12:37:06Z` — **Diego Alvarez**: Fix race condition in notification queue
 - `2023-09-26T13:57:49Z` — **Diego Alvarez**: fix: Fix exam attempt score rounding
@@ -44,3 +43,4 @@ Progress: 11276 / 37897
 - `2023-09-27T19:37:39Z` — **Amira Hassan**: Fix pipeline stage reorder off-by-one
 - `2023-09-27T20:48:00Z` — **Diego Alvarez**: Fix soft-deleted customers appearing in search after incident review
 - `2023-09-27T21:02:28Z` — **Priya Nair**: Fix race condition in notification queue across packages
+- `2023-09-27T23:19:28Z` — **Amira Hassan**: fix: Fix CRM search pagination total count behind feature flag
