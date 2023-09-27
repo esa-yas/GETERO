@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11251 / 37897
+Progress: 11252 / 37897
 
-- `2023-09-25T16:54:35Z` — **Noah Okonkwo**: feat: Add LMS course and lesson schema (#3212)
 - `2023-09-25T17:11:15Z` — **Noah Okonkwo**: chore: Update React Query defaults for stale times after incident review
 - `2023-09-25T17:19:49Z` — **Jonah Blake**: Document LMS certificate generation rules
 - `2023-09-25T17:32:44Z` — **Kai Nakamura**: chore: Upgrade Prisma and regenerate client in API gateway
@@ -44,3 +43,4 @@ Progress: 11251 / 37897
 - `2023-09-26T17:53:30Z` — **Diego Alvarez**: Add API key management for integrations
 - `2023-09-26T19:22:02Z` — **Diego Alvarez**: chore: Refresh seed data for demo organization
 - `2023-09-27T03:46:14Z` — **Ava Chen**: Upgrade Prisma and regenerate client
+- `2023-09-27T03:58:53Z` — **Marcus Webb**: feat: Add file attachment metadata model after incident review

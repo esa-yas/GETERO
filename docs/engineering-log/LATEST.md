@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11251
-- when: 2023-09-27T03:46:14Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 11252
+- when: 2023-09-27T03:58:53Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: chore
-- message: Upgrade Prisma and regenerate client
-- checksum: 081e16389d845d359339a7843cdf8a9b5982e97ae1026faf05c1dfcf6f979b42
+- kind: feat
+- message: feat: Add file attachment metadata model after incident review
+- checksum: 0a1b7860b8333eeeef2f2eb891ec813fc495b250df0329ada82f639b53b688f0
