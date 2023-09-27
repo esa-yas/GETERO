@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11269 / 37897
+Progress: 11270 / 37897
 
-- `2023-09-26T08:31:23Z` — **Kai Nakamura**: Fix soft-deleted customers appearing in search
 - `2023-09-26T09:37:22Z` — **Sofia Park**: feat: Add employee goals and check-ins with better error codes
 - `2023-09-26T09:43:42Z` — **Kai Nakamura**: Restrict role assignment to org admins (#3232)
 - `2023-09-26T10:02:00Z` — **Kai Nakamura**: test: Add contract validation schema tests across packages
@@ -44,3 +43,4 @@ Progress: 11269 / 37897
 - `2023-09-27T13:54:55Z` — **Diego Alvarez**: feat: Add learning path composition with better error codes
 - `2023-09-27T14:12:27Z` — **Diego Alvarez**: feat: Add notification center scaffolding
 - `2023-09-27T16:47:36Z` — **Ava Chen**: Cache dashboard KPI partial aggregates behind feature flag
+- `2023-09-27T16:58:37Z` — **Marcus Webb**: feat: Add task comments and mentions across packages
