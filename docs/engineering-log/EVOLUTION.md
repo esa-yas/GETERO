@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11312 / 37897
+Progress: 11313 / 37897
 
-- `2023-09-27T19:33:25Z` — **Amira Hassan**: feat: Add leave request approval workflow
 - `2023-09-27T19:37:39Z` — **Amira Hassan**: Fix pipeline stage reorder off-by-one
 - `2023-09-27T20:48:00Z` — **Diego Alvarez**: Fix soft-deleted customers appearing in search after incident review
 - `2023-09-27T21:02:28Z` — **Priya Nair**: Fix race condition in notification queue across packages
@@ -44,3 +43,4 @@ Progress: 11312 / 37897
 - `2023-09-28T17:25:15Z` — **Theo Martin**: Add opportunity amount forecasting fields behind feature flag
 - `2023-09-28T17:53:36Z` — **Theo Martin**: docs: Document CRM pipeline stage contracts
 - `2023-09-28T17:57:04Z` — **Jonah Blake**: feat: Add instructor dashboard aggregate queries behind feature flag
+- `2023-09-28T18:13:26Z` — **Jonah Blake**: feat: Add notification center scaffolding

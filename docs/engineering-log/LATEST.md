@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11312
-- when: 2023-09-28T17:57:04Z
+- commit_index: 11313
+- when: 2023-09-28T18:13:26Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add instructor dashboard aggregate queries behind feature flag
-- checksum: 856ce3b1f95d7c59ae5f9c7ac7f3952e1631a3dd42363ff18e523d729c5ec9e7
+- message: feat: Add notification center scaffolding
+- checksum: f038f5dd16c3a6dd8c89ddcd5b127fbf0379f0e5cca2aab782c5618bb06b10f1
