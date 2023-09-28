@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11279
-- when: 2023-09-28T01:03:27Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 11280
+- when: 2023-09-28T02:01:44Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Improve database indexing strategy for CRM
-- checksum: 0a91e9c1756d9eace1e5ebe5d62897c819b9a07fa19e71a0c8443761aa3243c1
+- kind: test
+- message: test: Add project kanban move regression tests after incident review
+- checksum: f814e74b6eeef87f1eb5b47034730e09b9448445f8156f84f47ad517af4c5b3f
