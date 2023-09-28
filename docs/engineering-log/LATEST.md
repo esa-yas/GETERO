@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11292
-- when: 2023-09-28T10:18:44Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 11293
+- when: 2023-09-28T10:31:31Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: feat
-- message: Add employee goals and check-ins after incident review
-- checksum: 2d3a04955189f5008c7edc12c00bcb86f14b1101ecec7ab2ec81f2ea201245d7
+- kind: chore
+- message: Align ESLint rules across packages
+- checksum: 5be699a7f124ebdab567cac8913f68c8de77936e978d99109769402f3a6eceed
