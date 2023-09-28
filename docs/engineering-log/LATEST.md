@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11289
-- when: 2023-09-28T08:03:54Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 11290
+- when: 2023-09-28T10:00:14Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add time entry logging API
-- checksum: 999037f71beeea36ac368a18de77a1f72f20270876675d68130bac4c84de8138
+- kind: perf
+- message: Cache dashboard KPI partial aggregates after incident review
+- checksum: e0a98c6d65a43927a19d5546230134d49d4b2497d06a7114516a842d3daa236b
