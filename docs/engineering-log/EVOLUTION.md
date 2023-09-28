@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11297 / 37897
+Progress: 11298 / 37897
 
-- `2023-09-27T08:51:26Z` — **Jonah Blake**: Refactor CRM repositories for tenant scoping
 - `2023-09-27T09:21:35Z` — **Priya Nair**: Fix WebSocket reconnect storm on mobile networks
 - `2023-09-27T09:41:03Z` — **Jonah Blake**: Fix task assignee unique constraint clash
 - `2023-09-27T09:54:35Z` — **Grace Osei**: fix: Fix WebSocket reconnect storm on mobile networks for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 11297 / 37897
 - `2023-09-28T11:10:13Z` — **Grace Osei**: test: Add course enrollment integration coverage across packages
 - `2023-09-28T11:58:29Z` — **Theo Martin**: test: Add integration tests for lead conversion behind feature flag
 - `2023-09-28T12:22:52Z` — **Jonah Blake**: Fix exam attempt score rounding
+- `2023-09-28T12:25:32Z` — **Jonah Blake**: Add employee profile linked to users
