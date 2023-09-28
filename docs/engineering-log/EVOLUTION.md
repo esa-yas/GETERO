@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11284 / 37897
+Progress: 11285 / 37897
 
-- `2023-09-26T17:17:55Z` — **Priya Nair**: test: Add integration tests for lead conversion
 - `2023-09-26T17:37:14Z` — **Leo Petrov**: chore: Bump Fastify and security-related plugins behind feature flag
 - `2023-09-26T17:48:53Z` — **Amira Hassan**: security: Validate webhook secret length requirements
 - `2023-09-26T17:49:02Z` — **Elena Rossi**: Add employee profile linked to users
@@ -44,3 +43,4 @@ Progress: 11284 / 37897
 - `2023-09-28T02:36:23Z` — **Jonah Blake**: Add project kanban move regression tests in API gateway
 - `2023-09-28T03:17:54Z` — **Diego Alvarez**: Add leave approval workflow tests
 - `2023-09-28T07:25:47Z` — **Grace Osei**: refactor: Refactor CRM repositories for tenant scoping behind feature flag
+- `2023-09-28T07:37:25Z` — **Grace Osei**: Add course enrollment integration coverage
