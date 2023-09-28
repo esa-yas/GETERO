@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11291
-- when: 2023-09-28T10:12:41Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 11292
+- when: 2023-09-28T10:18:44Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: security
-- message: security: Enforce tenant isolation on CRM list endpoints
-- checksum: 92f465e0d89c956b467f9cb63ead1641cc39dd5fd55b6be646e143994bccc694
+- kind: feat
+- message: Add employee goals and check-ins after incident review
+- checksum: 2d3a04955189f5008c7edc12c00bcb86f14b1101ecec7ab2ec81f2ea201245d7
