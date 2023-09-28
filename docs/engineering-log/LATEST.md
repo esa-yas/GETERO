@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11307
-- when: 2023-09-28T16:21:38Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 11308
+- when: 2023-09-28T16:33:53Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix pipeline stage reorder off-by-one behind feature flag
-- checksum: 139e69492f3e88a172d1f2b8ad33883dc1ca99b212f7a0e32f7a6082586d3077
+- kind: security
+- message: security: Enforce tenant isolation on CRM list endpoints
+- checksum: 9362c16ae4b1c92438253487dfe26eae6ab30b6abf586cd790f4488c983e9003

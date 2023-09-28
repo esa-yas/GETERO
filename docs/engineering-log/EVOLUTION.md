@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11307 / 37897
+Progress: 11308 / 37897
 
-- `2023-09-27T14:12:27Z` — **Diego Alvarez**: feat: Add notification center scaffolding
 - `2023-09-27T16:47:36Z` — **Ava Chen**: Cache dashboard KPI partial aggregates behind feature flag
 - `2023-09-27T16:58:37Z` — **Marcus Webb**: feat: Add task comments and mentions across packages
 - `2023-09-27T17:32:23Z` — **Jonah Blake**: feat: Add time entry logging API with better error codes
@@ -44,3 +43,4 @@ Progress: 11307 / 37897
 - `2023-09-28T15:08:28Z` — **Theo Martin**: docs: Update API docs for project time entries with better error codes
 - `2023-09-28T15:37:06Z` — **Amira Hassan**: Expand CRM customer search unit tests for multi-tenant path
 - `2023-09-28T16:21:38Z` — **Amira Hassan**: Fix pipeline stage reorder off-by-one behind feature flag
+- `2023-09-28T16:33:53Z` — **Sofia Park**: security: Enforce tenant isolation on CRM list endpoints
