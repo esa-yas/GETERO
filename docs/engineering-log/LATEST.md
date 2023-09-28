@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11299
-- when: 2023-09-28T12:30:29Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 11300
+- when: 2023-09-28T13:55:57Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix race condition in notification queue across packages
-- checksum: 2b4d5158ee7dab58b51f7ed2c32d67f4c2d36f2e7edb4c43db8228374c6e5bde
+- kind: feat
+- message: Add milestone tracking for projects
+- checksum: 8c63690761cebe834db7c49a996c3bf7c3db5b7727946117c15777807de38850
