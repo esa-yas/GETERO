@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11310
-- when: 2023-09-28T17:25:15Z
+- commit_index: 11311
+- when: 2023-09-28T17:53:36Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: feat
-- message: Add opportunity amount forecasting fields behind feature flag
-- checksum: 95b92572c16940577d6dc7227e1e56c5c779122181dd17f302d2eecace3d96bc
+- kind: docs
+- message: docs: Document CRM pipeline stage contracts
+- checksum: 327ca2125ce81ff1225336916471184d7a5aa0bd60cc6ac64ab6572ce1416b6c
