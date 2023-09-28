@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11313
-- when: 2023-09-28T18:13:26Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 11314
+- when: 2023-09-28T18:15:48Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add notification center scaffolding
-- checksum: f038f5dd16c3a6dd8c89ddcd5b127fbf0379f0e5cca2aab782c5618bb06b10f1
+- kind: test
+- message: Add project kanban move regression tests behind feature flag
+- checksum: 7cad81a512d545711e86c0faf041f6aff46da875b8cc73201d4c5603015fa14e
