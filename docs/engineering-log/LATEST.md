@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11283
-- when: 2023-09-28T03:17:54Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 11284
+- when: 2023-09-28T07:25:47Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: test
-- message: Add leave approval workflow tests
-- checksum: a72bc0b73bf0226ee60a15fcfe605d333c6fd324d8912b0f2b9ddf97b928ee6f
+- kind: refactor
+- message: refactor: Refactor CRM repositories for tenant scoping behind feature flag
+- checksum: a0771a84a8a042cdea888045e305a0d92e77e6676a6770eac3d6b3c990ae69d7
