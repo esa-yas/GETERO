@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11281 / 37897
+Progress: 11282 / 37897
 
-- `2023-09-26T15:26:49Z` — **Riley Brooks**: fix: Fix exam attempt score rounding
 - `2023-09-26T16:25:02Z` — **Marcus Webb**: Fix attendance timezone boundary
 - `2023-09-26T17:10:21Z` — **Elena Rossi**: feat: Add performance review cycle entities with better error codes
 - `2023-09-26T17:17:55Z` — **Priya Nair**: test: Add integration tests for lead conversion
@@ -44,3 +43,4 @@ Progress: 11281 / 37897
 - `2023-09-28T01:03:27Z` — **Amira Hassan**: perf: Improve database indexing strategy for CRM
 - `2023-09-28T02:01:44Z` — **Kai Nakamura**: test: Add project kanban move regression tests after incident review
 - `2023-09-28T02:06:26Z` — **Kai Nakamura**: feat: Add opportunity amount forecasting fields
+- `2023-09-28T02:36:23Z` — **Jonah Blake**: Add project kanban move regression tests in API gateway
