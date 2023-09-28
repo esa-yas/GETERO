@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11296
-- when: 2023-09-28T11:58:29Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 11297
+- when: 2023-09-28T12:22:52Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add integration tests for lead conversion behind feature flag
-- checksum: e0e285e50480d04c0539340e7600537b958f4aba36c546fc7671254d607993d0
+- kind: fix
+- message: Fix exam attempt score rounding
+- checksum: 61e5d165e22af5e29361ccf87f8a11d03f52917877dc4a1c61537b3d9d816f63
