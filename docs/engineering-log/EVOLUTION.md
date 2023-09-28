@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11304 / 37897
+Progress: 11305 / 37897
 
-- `2023-09-27T11:37:16Z` — **Diego Alvarez**: Normalize list DTO mappers across modules in API gateway
 - `2023-09-27T12:10:30Z` — **Amira Hassan**: docs: Document CRM pipeline stage contracts for multi-tenant path
 - `2023-09-27T13:54:55Z` — **Diego Alvarez**: feat: Add learning path composition with better error codes
 - `2023-09-27T14:12:27Z` — **Diego Alvarez**: feat: Add notification center scaffolding
@@ -44,3 +43,4 @@ Progress: 11304 / 37897
 - `2023-09-28T14:02:47Z` — **Grace Osei**: feat: Add file attachment metadata model in API gateway
 - `2023-09-28T14:31:00Z` — **Jonah Blake**: Add project and task domain models for multi-tenant path
 - `2023-09-28T15:01:48Z` — **Theo Martin**: fix: Fix leave balance double-decrement
+- `2023-09-28T15:08:28Z` — **Theo Martin**: docs: Update API docs for project time entries with better error codes
