@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11287
-- when: 2023-09-28T07:42:10Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 11288
+- when: 2023-09-28T07:54:02Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add performance review cycle entities after incident review
-- checksum: 1f1fcffd529419d4d2dc836002ad13b3b935e436edf94c72e7b74e1fe54b6273
+- kind: refactor
+- message: refactor: Normalize list DTO mappers across modules with better error codes
+- checksum: f5b824b87eabbdae33ece1a6f6e9f874429562fca0bf3125e17dcce395587eeb
