@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11295 / 37897
+Progress: 11296 / 37897
 
-- `2023-09-27T08:11:58Z` — **Noah Okonkwo**: chore: Refresh seed data for demo organization
 - `2023-09-27T08:15:19Z` — **Diego Alvarez**: feat: Add employee profile linked to users behind feature flag
 - `2023-09-27T08:51:26Z` — **Jonah Blake**: Refactor CRM repositories for tenant scoping
 - `2023-09-27T09:21:35Z` — **Priya Nair**: Fix WebSocket reconnect storm on mobile networks
@@ -44,3 +43,4 @@ Progress: 11295 / 37897
 - `2023-09-28T10:31:31Z` — **Noah Okonkwo**: Align ESLint rules across packages
 - `2023-09-28T10:53:44Z` — **Grace Osei**: Validate webhook secret length requirements after incident review
 - `2023-09-28T11:10:13Z` — **Grace Osei**: test: Add course enrollment integration coverage across packages
+- `2023-09-28T11:58:29Z` — **Theo Martin**: test: Add integration tests for lead conversion behind feature flag
