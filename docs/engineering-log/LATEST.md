@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11308
-- when: 2023-09-28T16:33:53Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 11309
+- when: 2023-09-28T17:06:27Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: security
-- message: security: Enforce tenant isolation on CRM list endpoints
-- checksum: 9362c16ae4b1c92438253487dfe26eae6ab30b6abf586cd790f4488c983e9003
+- kind: chore
+- message: Update React Query defaults for stale times
+- checksum: 94c46caf92a1eeb2200ec46e9f62f6157c8a2acde6146cc3ce796ccc952dccf3
