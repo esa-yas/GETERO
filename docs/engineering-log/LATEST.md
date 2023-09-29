@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11337
-- when: 2023-09-29T17:59:42Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 11338
+- when: 2023-09-29T18:00:26Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: refactor
-- message: Reorganize Fastify plugin registration order
-- checksum: 4a6a366a373cc9ab58a9e8f5662fd32b19ffeddc57cd7fa97397d738ea0a43df
+- kind: test
+- message: test: Add project kanban move regression tests for multi-tenant path
+- checksum: c3378b9e7eef6803e32892ab80208e5ba39745ff100521ebf60675ec23368c28
