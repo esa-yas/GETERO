@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11319
-- when: 2023-09-29T06:30:45Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 11320
+- when: 2023-09-29T07:16:30Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Cache dashboard KPI partial aggregates
-- checksum: b2d842684a6f18362a3729da457fab4cd94453c8026b66d46887a148bd74beee
+- kind: feat
+- message: feat: Add file attachment metadata model behind feature flag
+- checksum: 4c4bf263cae2e2c0d2ddf67abdb619b0d8b1724d9f221abcebdc620dd4c3388f
