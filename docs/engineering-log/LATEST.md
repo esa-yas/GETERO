@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11346
-- when: 2023-09-29T22:22:35Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 11347
+- when: 2023-09-29T22:33:17Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add integration tests for lead conversion
-- checksum: 1412da59fe7e76b5c88b7297b30db9a15b05d9425ba3b7eaf4cd4bc16d72e3ab
+- kind: fix
+- message: fix: Fix race condition in notification queue after incident review
+- checksum: 4dda4fb1ed92cf5dbf9edbf73d0d704f605827e995db6874c2d14f862aa303e7
