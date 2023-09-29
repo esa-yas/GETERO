@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11344 / 37897
+Progress: 11345 / 37897
 
-- `2023-09-28T15:08:28Z` — **Theo Martin**: docs: Update API docs for project time entries with better error codes
 - `2023-09-28T15:37:06Z` — **Amira Hassan**: Expand CRM customer search unit tests for multi-tenant path
 - `2023-09-28T16:21:38Z` — **Amira Hassan**: Fix pipeline stage reorder off-by-one behind feature flag
 - `2023-09-28T16:33:53Z` — **Sofia Park**: security: Enforce tenant isolation on CRM list endpoints
@@ -44,3 +43,4 @@ Progress: 11344 / 37897
 - `2023-09-29T19:15:47Z` — **Grace Osei**: Add leave approval workflow tests for multi-tenant path
 - `2023-09-29T19:55:12Z` — **Grace Osei**: perf: Optimize customer search query performance in API gateway
 - `2023-09-29T21:24:36Z` — **Grace Osei**: refactor: Extract project permission checks shared helper across packages
+- `2023-09-29T21:39:08Z` — **Diego Alvarez**: Fix task assignee unique constraint clash after incident review
