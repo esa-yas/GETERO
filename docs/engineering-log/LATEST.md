@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11325
-- when: 2023-09-29T11:20:18Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 11326
+- when: 2023-09-29T11:26:54Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Split HR module into attendance and leave services
-- checksum: 0e99040f0dac6652b551f726ab4170096e12b039fdc1380311740f662223f732
+- kind: feat
+- message: Add leave request approval workflow
+- checksum: 4dba807f46321449789c086ef59b3f9eceb53247fb9176452ea832490c5eb00c
