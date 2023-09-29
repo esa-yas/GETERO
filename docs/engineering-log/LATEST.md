@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11329
-- when: 2023-09-29T12:49:21Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 11330
+- when: 2023-09-29T13:41:05Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add contract validation schema tests (#3329)
-- checksum: 9e4062fc1c8b1a434b572f29a8e62c4ac5e62af15f13909bf1d490199cd33c58
+- kind: fix
+- message: fix: Fix WebSocket reconnect storm on mobile networks
+- checksum: af0aa0b03d7431cfde9ccefd12b3cc2cdf64b49a5054f6074f56b35601cbadda
