@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11317 / 37897
+Progress: 11318 / 37897
 
-- `2023-09-28T00:57:53Z` — **Noah Okonkwo**: feat: Add CRM customer profile model
 - `2023-09-28T01:03:27Z` — **Amira Hassan**: perf: Improve database indexing strategy for CRM
 - `2023-09-28T02:01:44Z` — **Kai Nakamura**: test: Add project kanban move regression tests after incident review
 - `2023-09-28T02:06:26Z` — **Kai Nakamura**: feat: Add opportunity amount forecasting fields
@@ -44,3 +43,4 @@ Progress: 11317 / 37897
 - `2023-09-28T18:28:39Z` — **Theo Martin**: feat: Add time entry logging API for multi-tenant path
 - `2023-09-28T18:36:06Z` — **Riley Brooks**: Document CRM pipeline stage contracts behind feature flag
 - `2023-09-29T01:24:49Z` — **Riley Brooks**: chore: Refresh seed data for demo organization behind feature flag
+- `2023-09-29T04:33:04Z` — **Noah Okonkwo**: test: Add project kanban move regression tests across packages

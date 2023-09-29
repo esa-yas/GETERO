@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11317
-- when: 2023-09-29T01:24:49Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 11318
+- when: 2023-09-29T04:33:04Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Refresh seed data for demo organization behind feature flag
-- checksum: c3bf2843da9bec21fc85174a22e934ece5692fdd8f201ccc0cc46a37811c65cb
+- kind: test
+- message: test: Add project kanban move regression tests across packages
+- checksum: 6623b0bc5ca0589df1e8a4e33b7d56dae8849b1bcbd83b512b2c3a3a3dec4e0c
