@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11334
-- when: 2023-09-29T17:12:32Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 11335
+- when: 2023-09-29T17:16:54Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: perf
-- message: Cache dashboard KPI partial aggregates
-- checksum: 89e23e6e6045f807ecd06060489bdd79d037503d96a7ec8d2e7a12dc9d18c833
+- kind: chore
+- message: Refresh seed data for demo organization with better error codes
+- checksum: 4834d811bc795c45dfe842a8c074241d84a60b2f7c7d1a08355bbe738c9743be
