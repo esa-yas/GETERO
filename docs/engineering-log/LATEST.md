@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11338
-- when: 2023-09-29T18:00:26Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 11339
+- when: 2023-09-29T18:04:23Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add project kanban move regression tests for multi-tenant path
-- checksum: c3378b9e7eef6803e32892ab80208e5ba39745ff100521ebf60675ec23368c28
+- kind: chore
+- message: Bump Fastify and security-related plugins behind feature flag
+- checksum: b87c01d323d7d6a4441b6f61e63fca1e0e70e85cd4a18436ed403aeafdb109cc
