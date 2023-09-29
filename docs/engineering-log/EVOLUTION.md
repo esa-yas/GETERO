@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11321 / 37897
+Progress: 11322 / 37897
 
-- `2023-09-28T02:36:23Z` — **Jonah Blake**: Add project kanban move regression tests in API gateway
 - `2023-09-28T03:17:54Z` — **Diego Alvarez**: Add leave approval workflow tests
 - `2023-09-28T07:25:47Z` — **Grace Osei**: refactor: Refactor CRM repositories for tenant scoping behind feature flag
 - `2023-09-28T07:37:25Z` — **Grace Osei**: Add course enrollment integration coverage
@@ -44,3 +43,4 @@ Progress: 11321 / 37897
 - `2023-09-29T06:30:45Z` — **Theo Martin**: perf: Cache dashboard KPI partial aggregates
 - `2023-09-29T07:16:30Z` — **Amira Hassan**: feat: Add file attachment metadata model behind feature flag
 - `2023-09-29T07:26:01Z` — **Jonah Blake**: perf: Cache dashboard KPI partial aggregates behind feature flag
+- `2023-09-29T10:02:06Z` — **Riley Brooks**: refactor: Extract project permission checks shared helper across packages

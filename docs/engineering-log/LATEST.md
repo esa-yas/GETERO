@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11321
-- when: 2023-09-29T07:26:01Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 11322
+- when: 2023-09-29T10:02:06Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Cache dashboard KPI partial aggregates behind feature flag
-- checksum: cd316a09827b8aa4ada086e4d4688b5395f5e19e862d4df18757e2c89ec21f99
+- kind: refactor
+- message: refactor: Extract project permission checks shared helper across packages
+- checksum: 2c5579bae4c9be9c45c2d414c3e069b41e0ddf6777a40d6793f9eb6bf962c46a
