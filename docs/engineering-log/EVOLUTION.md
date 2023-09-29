@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11324 / 37897
+Progress: 11325 / 37897
 
-- `2023-09-28T07:37:25Z` — **Grace Osei**: Add course enrollment integration coverage
 - `2023-09-28T07:37:34Z` — **Elena Rossi**: Add employee goals and check-ins
 - `2023-09-28T07:42:10Z` — **Kai Nakamura**: feat: Add performance review cycle entities after incident review
 - `2023-09-28T07:54:02Z` — **Theo Martin**: refactor: Normalize list DTO mappers across modules with better error codes
@@ -44,3 +43,4 @@ Progress: 11324 / 37897
 - `2023-09-29T10:02:06Z` — **Riley Brooks**: refactor: Extract project permission checks shared helper across packages
 - `2023-09-29T10:30:22Z` — **Riley Brooks**: Add opportunity amount forecasting fields
 - `2023-09-29T11:11:18Z` — **Theo Martin**: Add notification center scaffolding
+- `2023-09-29T11:20:18Z` — **Hannah Lind**: refactor: Split HR module into attendance and leave services
