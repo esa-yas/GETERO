@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11335 / 37897
+Progress: 11336 / 37897
 
-- `2023-09-28T11:58:29Z` — **Theo Martin**: test: Add integration tests for lead conversion behind feature flag
 - `2023-09-28T12:22:52Z` — **Jonah Blake**: Fix exam attempt score rounding
 - `2023-09-28T12:25:32Z` — **Jonah Blake**: Add employee profile linked to users
 - `2023-09-28T12:30:29Z` — **Elena Rossi**: fix: Fix race condition in notification queue across packages
@@ -44,3 +43,4 @@ Progress: 11335 / 37897
 - `2023-09-29T17:09:38Z` — **Leo Petrov**: feat: Add deal tracking activity timeline for multi-tenant path
 - `2023-09-29T17:12:32Z` — **Amira Hassan**: Cache dashboard KPI partial aggregates
 - `2023-09-29T17:16:54Z` — **Marcus Webb**: Refresh seed data for demo organization with better error codes
+- `2023-09-29T17:21:21Z` — **Priya Nair**: feat: Add milestone tracking for projects behind feature flag

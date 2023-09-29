@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11335
-- when: 2023-09-29T17:16:54Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 11336
+- when: 2023-09-29T17:21:21Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: chore
-- message: Refresh seed data for demo organization with better error codes
-- checksum: 4834d811bc795c45dfe842a8c074241d84a60b2f7c7d1a08355bbe738c9743be
+- kind: feat
+- message: feat: Add milestone tracking for projects behind feature flag
+- checksum: 5211ab1cb7e0c7aab74391356a3ae6e32da4808559f802b400c01ade2accafe3
