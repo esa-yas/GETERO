@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11351
-- when: 2023-09-30T10:31:02Z
+- commit_index: 11352
+- when: 2023-09-30T13:12:39Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: test
-- message: Add contract validation schema tests in API gateway
-- checksum: 448373d7ba43106ed843eadb1b76e1cd5891875a66c868b518b5983fadf39189
+- kind: fix
+- message: Fix file upload MIME allowlist bypass behind feature flag
+- checksum: 0a0ae99ccf544a87cfd7dd764d0206d998cf208256a921a091fb9394d8ce5a0f
