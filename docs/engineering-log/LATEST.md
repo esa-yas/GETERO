@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11354
-- when: 2023-09-30T13:42:11Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 11355
+- when: 2023-09-30T18:48:27Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: security
-- message: security: Enforce tenant isolation on CRM list endpoints
-- checksum: ae6ebad1f2afe5231f88d941e70c68afa9f6722016a07e0e9060541379a196e0
+- kind: feat
+- message: feat: Add leave request approval workflow behind feature flag
+- checksum: 289485b0afa87f1bf59f84410a6673d9a151cf221f1fe4f12dbacb9130d5ca61

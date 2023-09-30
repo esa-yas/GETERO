@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11354 / 37897
+Progress: 11355 / 37897
 
-- `2023-09-28T18:28:39Z` — **Theo Martin**: feat: Add time entry logging API for multi-tenant path
 - `2023-09-28T18:36:06Z` — **Riley Brooks**: Document CRM pipeline stage contracts behind feature flag
 - `2023-09-29T01:24:49Z` — **Riley Brooks**: chore: Refresh seed data for demo organization behind feature flag
 - `2023-09-29T04:33:04Z` — **Noah Okonkwo**: test: Add project kanban move regression tests across packages
@@ -44,3 +43,4 @@ Progress: 11354 / 37897
 - `2023-09-30T13:12:39Z` — **Hannah Lind**: Fix file upload MIME allowlist bypass behind feature flag
 - `2023-09-30T13:21:41Z` — **Riley Brooks**: Add leave request approval workflow for multi-tenant path
 - `2023-09-30T13:42:11Z` — **Hannah Lind**: security: Enforce tenant isolation on CRM list endpoints
+- `2023-09-30T18:48:27Z` — **Marcus Webb**: feat: Add leave request approval workflow behind feature flag
