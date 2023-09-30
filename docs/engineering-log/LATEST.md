@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11347
-- when: 2023-09-29T22:33:17Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 11348
+- when: 2023-09-30T02:14:13Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix race condition in notification queue after incident review
-- checksum: 4dda4fb1ed92cf5dbf9edbf73d0d704f605827e995db6874c2d14f862aa303e7
+- kind: refactor
+- message: refactor: Normalize list DTO mappers across modules
+- checksum: 52c68c90b6641d8f7daeec03f42955e59301a6d2adc77f6d7d45575360e39f94

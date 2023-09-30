@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11347 / 37897
+Progress: 11348 / 37897
 
-- `2023-09-28T16:33:53Z` — **Sofia Park**: security: Enforce tenant isolation on CRM list endpoints
 - `2023-09-28T17:06:27Z` — **Jonah Blake**: Update React Query defaults for stale times
 - `2023-09-28T17:25:15Z` — **Theo Martin**: Add opportunity amount forecasting fields behind feature flag
 - `2023-09-28T17:53:36Z` — **Theo Martin**: docs: Document CRM pipeline stage contracts
@@ -44,3 +43,4 @@ Progress: 11347 / 37897
 - `2023-09-29T21:39:08Z` — **Diego Alvarez**: Fix task assignee unique constraint clash after incident review
 - `2023-09-29T22:22:35Z` — **Sofia Park**: test: Add integration tests for lead conversion
 - `2023-09-29T22:33:17Z` — **Leo Petrov**: fix: Fix race condition in notification queue after incident review
+- `2023-09-30T02:14:13Z` — **Priya Nair**: refactor: Normalize list DTO mappers across modules
