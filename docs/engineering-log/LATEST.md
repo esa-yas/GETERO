@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11348
-- when: 2023-09-30T02:14:13Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 11349
+- when: 2023-09-30T04:03:15Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
 - kind: refactor
-- message: refactor: Normalize list DTO mappers across modules
-- checksum: 52c68c90b6641d8f7daeec03f42955e59301a6d2adc77f6d7d45575360e39f94
+- message: refactor: Extract project permission checks shared helper with better error codes
+- checksum: 67a00f8cbc0ef91296fe91c950f5ec9a2ef71df2a94b8c5378fc2aad62528ddd
