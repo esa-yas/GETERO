@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11349 / 37897
+Progress: 11350 / 37897
 
-- `2023-09-28T17:25:15Z` — **Theo Martin**: Add opportunity amount forecasting fields behind feature flag
 - `2023-09-28T17:53:36Z` — **Theo Martin**: docs: Document CRM pipeline stage contracts
 - `2023-09-28T17:57:04Z` — **Jonah Blake**: feat: Add instructor dashboard aggregate queries behind feature flag
 - `2023-09-28T18:13:26Z` — **Jonah Blake**: feat: Add notification center scaffolding
@@ -44,3 +43,4 @@ Progress: 11349 / 37897
 - `2023-09-29T22:33:17Z` — **Leo Petrov**: fix: Fix race condition in notification queue after incident review
 - `2023-09-30T02:14:13Z` — **Priya Nair**: refactor: Normalize list DTO mappers across modules
 - `2023-09-30T04:03:15Z` — **Jonah Blake**: refactor: Extract project permission checks shared helper with better error codes
+- `2023-09-30T08:35:36Z` — **Amira Hassan**: Add HR leave policy configuration guide with better error codes
