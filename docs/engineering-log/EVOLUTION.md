@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11356 / 37897
+Progress: 11357 / 37897
 
-- `2023-09-29T01:24:49Z` — **Riley Brooks**: chore: Refresh seed data for demo organization behind feature flag
 - `2023-09-29T04:33:04Z` — **Noah Okonkwo**: test: Add project kanban move regression tests across packages
 - `2023-09-29T06:30:45Z` — **Theo Martin**: perf: Cache dashboard KPI partial aggregates
 - `2023-09-29T07:16:30Z` — **Amira Hassan**: feat: Add file attachment metadata model behind feature flag
@@ -44,3 +43,4 @@ Progress: 11356 / 37897
 - `2023-09-30T13:42:11Z` — **Hannah Lind**: security: Enforce tenant isolation on CRM list endpoints
 - `2023-09-30T18:48:27Z` — **Marcus Webb**: feat: Add leave request approval workflow behind feature flag
 - `2023-09-30T20:03:31Z` — **Noah Okonkwo**: Add project kanban move regression tests with better error codes
+- `2023-09-30T20:40:36Z` — **Elena Rossi**: fix: Fix leave balance double-decrement for multi-tenant path
