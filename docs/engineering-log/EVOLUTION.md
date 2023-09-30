@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11352 / 37897
+Progress: 11353 / 37897
 
-- `2023-09-28T18:13:26Z` — **Jonah Blake**: feat: Add notification center scaffolding
 - `2023-09-28T18:15:48Z` — **Leo Petrov**: Add project kanban move regression tests behind feature flag
 - `2023-09-28T18:28:39Z` — **Theo Martin**: feat: Add time entry logging API for multi-tenant path
 - `2023-09-28T18:36:06Z` — **Riley Brooks**: Document CRM pipeline stage contracts behind feature flag
@@ -44,3 +43,4 @@ Progress: 11352 / 37897
 - `2023-09-30T08:35:36Z` — **Amira Hassan**: Add HR leave policy configuration guide with better error codes
 - `2023-09-30T10:31:02Z` — **Hannah Lind**: Add contract validation schema tests in API gateway
 - `2023-09-30T13:12:39Z` — **Hannah Lind**: Fix file upload MIME allowlist bypass behind feature flag
+- `2023-09-30T13:21:41Z` — **Riley Brooks**: Add leave request approval workflow for multi-tenant path
