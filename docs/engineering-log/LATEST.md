@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11367
-- when: 2023-10-01T16:43:41Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 11368
+- when: 2023-10-01T16:58:30Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Document CRM pipeline stage contracts for multi-tenant path
-- checksum: 77c51aff6321daf487cc13020ca5f40641d5734f193e43ae5923af18a57ddcdf
+- kind: fix
+- message: fix: Fix leave balance double-decrement
+- checksum: e7ea5e5d73a078d1fb8b486bcdfaee09553c05edcee0d0fcb2c1c69727578dcc
