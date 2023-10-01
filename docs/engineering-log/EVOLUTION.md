@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11362 / 37897
+Progress: 11363 / 37897
 
-- `2023-09-29T10:30:22Z` — **Riley Brooks**: Add opportunity amount forecasting fields
 - `2023-09-29T11:11:18Z` — **Theo Martin**: Add notification center scaffolding
 - `2023-09-29T11:20:18Z` — **Hannah Lind**: refactor: Split HR module into attendance and leave services
 - `2023-09-29T11:26:54Z` — **Noah Okonkwo**: Add leave request approval workflow
@@ -44,3 +43,4 @@ Progress: 11362 / 37897
 - `2023-10-01T09:18:41Z` — **Kai Nakamura**: refactor: Refactor CRM repositories for tenant scoping
 - `2023-10-01T10:33:04Z` — **Kai Nakamura**: Add customer communication history notes across packages
 - `2023-10-01T12:41:16Z` — **Amira Hassan**: Add employment contract storage model
+- `2023-10-01T12:53:47Z` — **Priya Nair**: Normalize list DTO mappers across modules behind feature flag
