@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11359 / 37897
+Progress: 11360 / 37897
 
-- `2023-09-29T07:16:30Z` — **Amira Hassan**: feat: Add file attachment metadata model behind feature flag
 - `2023-09-29T07:26:01Z` — **Jonah Blake**: perf: Cache dashboard KPI partial aggregates behind feature flag
 - `2023-09-29T10:02:06Z` — **Riley Brooks**: refactor: Extract project permission checks shared helper across packages
 - `2023-09-29T10:30:22Z` — **Riley Brooks**: Add opportunity amount forecasting fields
@@ -44,3 +43,4 @@ Progress: 11359 / 37897
 - `2023-09-30T20:40:36Z` — **Elena Rossi**: fix: Fix leave balance double-decrement for multi-tenant path
 - `2023-10-01T02:49:04Z` — **Riley Brooks**: fix: Fix attendance timezone boundary
 - `2023-10-01T07:59:07Z` — **Riley Brooks**: Fix attendance timezone boundary in API gateway
+- `2023-10-01T09:18:41Z` — **Kai Nakamura**: refactor: Refactor CRM repositories for tenant scoping
