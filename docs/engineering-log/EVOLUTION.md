@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11369 / 37897
+Progress: 11370 / 37897
 
-- `2023-09-29T13:41:05Z` — **Jonah Blake**: fix: Fix WebSocket reconnect storm on mobile networks
 - `2023-09-29T14:29:53Z` — **Sofia Park**: feat: Add employee goals and check-ins in API gateway
 - `2023-09-29T15:49:28Z` — **Leo Petrov**: test: Add contract validation schema tests with better error codes
 - `2023-09-29T17:09:38Z` — **Leo Petrov**: feat: Add deal tracking activity timeline for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 11369 / 37897
 - `2023-10-01T16:43:41Z` — **Priya Nair**: docs: Document CRM pipeline stage contracts for multi-tenant path
 - `2023-10-01T16:58:30Z` — **Amira Hassan**: fix: Fix leave balance double-decrement
 - `2023-10-01T17:32:32Z` — **Elena Rossi**: Batch notification inserts for burst events across packages
+- `2023-10-01T17:49:08Z` — **Leo Petrov**: docs: Add HR leave policy configuration guide behind feature flag
