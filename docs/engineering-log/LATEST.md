@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11364
-- when: 2023-10-01T13:01:59Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 11365
+- when: 2023-10-01T13:04:41Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: refactor
-- message: Extract project permission checks shared helper in API gateway
-- checksum: 044891345d1aab06c2fe261df40ce02597c77c7208953610ac97b23b093a4a34
+- kind: feat
+- message: feat: Add project and task domain models in API gateway
+- checksum: 7563da1a508731f8b74737a4813eceb179dd0c37a4ae8d2377447f003c0bf447
