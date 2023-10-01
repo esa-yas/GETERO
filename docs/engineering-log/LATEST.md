@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11363
-- when: 2023-10-01T12:53:47Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 11364
+- when: 2023-10-01T13:01:59Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
 - kind: refactor
-- message: Normalize list DTO mappers across modules behind feature flag
-- checksum: 9b8c5751e525a739a5b73e88cea97a11f06d85b83291ca62003aaccb1e73cd33
+- message: Extract project permission checks shared helper in API gateway
+- checksum: 044891345d1aab06c2fe261df40ce02597c77c7208953610ac97b23b093a4a34
