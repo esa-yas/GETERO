@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11406
-- when: 2023-10-02T19:44:16Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 11407
+- when: 2023-10-02T19:45:17Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: perf
-- message: Improve database indexing strategy for CRM behind feature flag
-- checksum: 4ae3092e55b1d4cebb116120774cfc539b2f9fa5af759149176b375b94b0c860
+- kind: feat
+- message: Add notification center scaffolding
+- checksum: 755499255d29d63e2c0c6af12564c2c4f70b4a51f4aad965366b8aed3016acf8
