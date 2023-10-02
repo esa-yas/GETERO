@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11396
-- when: 2023-10-02T13:58:55Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 11397
+- when: 2023-10-02T15:11:25Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: feat
-- message: Add sales pipeline and stage transitions across packages
-- checksum: eb6bbb17c02572241b65b968936923c0c7d4b84c3cf8659543ff87381249b5a4
+- kind: perf
+- message: perf: Optimize customer search query performance after incident review
+- checksum: d51d67548913f9add21b5572ff5adeafa5ec0fa2df3c0aaf3e46ddf8a11292fa
