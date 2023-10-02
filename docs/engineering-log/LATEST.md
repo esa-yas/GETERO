@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11409
-- when: 2023-10-02T20:07:44Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 11410
+- when: 2023-10-02T20:16:51Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: test
-- message: Add leave approval workflow tests
-- checksum: c0981a87dd60d80ce049736be24bae9d5ecc8f358ce079434697840fff463023
+- kind: feat
+- message: feat: Add notification center scaffolding (#3410)
+- checksum: 1e4fbb8b948c3cedcc4ed445f2a36ebb0f007b43230f62863ea8183be6783e79

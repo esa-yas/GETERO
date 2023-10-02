@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11409 / 37897
+Progress: 11410 / 37897
 
-- `2023-10-01T17:49:08Z` — **Leo Petrov**: docs: Add HR leave policy configuration guide behind feature flag
 - `2023-10-01T22:38:21Z` — **Marcus Webb**: feat: Add employee profile linked to users for multi-tenant path
 - `2023-10-02T00:54:34Z` — **Priya Nair**: fix: Fix CRM search pagination total count for multi-tenant path
 - `2023-10-02T02:58:46Z` — **Marcus Webb**: Bump Fastify and security-related plugins
@@ -44,3 +43,4 @@ Progress: 11409 / 37897
 - `2023-10-02T19:45:17Z` — **Grace Osei**: Add notification center scaffolding
 - `2023-10-02T20:07:30Z` — **Hannah Lind**: Fix race condition in notification queue
 - `2023-10-02T20:07:44Z` — **Elena Rossi**: Add leave approval workflow tests
+- `2023-10-02T20:16:51Z` — **Grace Osei**: feat: Add notification center scaffolding (#3410)
