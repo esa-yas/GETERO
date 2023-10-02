@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11392 / 37897
+Progress: 11393 / 37897
 
-- `2023-09-30T13:21:41Z` — **Riley Brooks**: Add leave request approval workflow for multi-tenant path
 - `2023-09-30T13:42:11Z` — **Hannah Lind**: security: Enforce tenant isolation on CRM list endpoints
 - `2023-09-30T18:48:27Z` — **Marcus Webb**: feat: Add leave request approval workflow behind feature flag
 - `2023-09-30T20:03:31Z` — **Noah Okonkwo**: Add project kanban move regression tests with better error codes
@@ -44,3 +43,4 @@ Progress: 11392 / 37897
 - `2023-10-02T12:29:53Z` — **Theo Martin**: security: Enforce tenant isolation on CRM list endpoints
 - `2023-10-02T12:33:03Z` — **Theo Martin**: Add signed URL pattern for file downloads across packages
 - `2023-10-02T12:34:13Z` — **Diego Alvarez**: Add task comments and mentions after incident review
+- `2023-10-02T13:11:56Z` — **Grace Osei**: Fix sprint date validation when overlapping
