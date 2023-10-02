@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11400
-- when: 2023-10-02T16:46:57Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 11401
+- when: 2023-10-02T17:18:36Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Simplify LMS progress calculation pipeline (#3400)
-- checksum: 48cd51dd69bffd28eda8092647ed66761518d302fccd681065be496dfe6b258f
+- kind: docs
+- message: docs: Expand roadmap for education module epics
+- checksum: 80fd78061d988cd44f560e80618839d91223c4f8f7d3f849038501af243a93d4
