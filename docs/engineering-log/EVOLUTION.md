@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11394 / 37897
+Progress: 11395 / 37897
 
-- `2023-09-30T18:48:27Z` — **Marcus Webb**: feat: Add leave request approval workflow behind feature flag
 - `2023-09-30T20:03:31Z` — **Noah Okonkwo**: Add project kanban move regression tests with better error codes
 - `2023-09-30T20:40:36Z` — **Elena Rossi**: fix: Fix leave balance double-decrement for multi-tenant path
 - `2023-10-01T02:49:04Z` — **Riley Brooks**: fix: Fix attendance timezone boundary
@@ -44,3 +43,4 @@ Progress: 11394 / 37897
 - `2023-10-02T12:34:13Z` — **Diego Alvarez**: Add task comments and mentions after incident review
 - `2023-10-02T13:11:56Z` — **Grace Osei**: Fix sprint date validation when overlapping
 - `2023-10-02T13:34:15Z` — **Priya Nair**: feat: Add learning path composition
+- `2023-10-02T13:54:40Z` — **Sofia Park**: Update API docs for project time entries in API gateway
