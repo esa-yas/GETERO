@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11399 / 37897
+Progress: 11400 / 37897
 
-- `2023-10-01T09:18:41Z` — **Kai Nakamura**: refactor: Refactor CRM repositories for tenant scoping
 - `2023-10-01T10:33:04Z` — **Kai Nakamura**: Add customer communication history notes across packages
 - `2023-10-01T12:41:16Z` — **Amira Hassan**: Add employment contract storage model
 - `2023-10-01T12:53:47Z` — **Priya Nair**: Normalize list DTO mappers across modules behind feature flag
@@ -44,3 +43,4 @@ Progress: 11399 / 37897
 - `2023-10-02T15:11:25Z` — **Theo Martin**: perf: Optimize customer search query performance after incident review
 - `2023-10-02T15:30:12Z` — **Theo Martin**: Add leave approval workflow tests
 - `2023-10-02T15:50:09Z` — **Priya Nair**: Fix attendance timezone boundary
+- `2023-10-02T16:46:57Z` — **Ava Chen**: refactor: Simplify LMS progress calculation pipeline (#3400)
