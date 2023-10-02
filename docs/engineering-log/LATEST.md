@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11402
-- when: 2023-10-02T17:48:34Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 11403
+- when: 2023-10-02T18:17:51Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
 - kind: chore
-- message: Bump Fastify and security-related plugins
-- checksum: ff3250a11f2a8bc739fb491eff6ffd66cadd817e172f3bb3733b1302a1c41ae9
+- message: chore: Align ESLint rules across packages in API gateway
+- checksum: a41e2190d4b56e35d8f0c162e4b9ca411c882da34c0a1753836b758f22349e8f
