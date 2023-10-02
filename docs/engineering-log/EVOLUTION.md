@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11411 / 37897
+Progress: 11412 / 37897
 
-- `2023-10-02T00:54:34Z` — **Priya Nair**: fix: Fix CRM search pagination total count for multi-tenant path
 - `2023-10-02T02:58:46Z` — **Marcus Webb**: Bump Fastify and security-related plugins
 - `2023-10-02T03:16:45Z` — **Riley Brooks**: test: Add leave approval workflow tests
 - `2023-10-02T04:15:53Z` — **Priya Nair**: security: Validate webhook secret length requirements in API gateway
@@ -44,3 +43,4 @@ Progress: 11411 / 37897
 - `2023-10-02T20:07:44Z` — **Elena Rossi**: Add leave approval workflow tests
 - `2023-10-02T20:16:51Z` — **Grace Osei**: feat: Add notification center scaffolding (#3410)
 - `2023-10-02T20:36:17Z` — **Hannah Lind**: Add lesson progress tracking with better error codes
+- `2023-10-02T20:47:27Z` — **Riley Brooks**: fix: Fix soft-deleted customers appearing in search
