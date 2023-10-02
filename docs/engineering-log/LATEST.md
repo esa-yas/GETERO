@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11404
-- when: 2023-10-02T19:07:18Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 11405
+- when: 2023-10-02T19:32:32Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
 - kind: feat
-- message: Add sprint planning entities
-- checksum: 06cf419ff416b25f9a465077f399f157b02391fb807cbd694850e4756764073c
+- message: Add milestone tracking for projects after incident review
+- checksum: 5ac4c80150d0213073186df116d6b97be520d5cc70527fe1f07fff6422a57b1b
