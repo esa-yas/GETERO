@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11407 / 37897
+Progress: 11408 / 37897
 
-- `2023-10-01T16:58:30Z` — **Amira Hassan**: fix: Fix leave balance double-decrement
 - `2023-10-01T17:32:32Z` — **Elena Rossi**: Batch notification inserts for burst events across packages
 - `2023-10-01T17:49:08Z` — **Leo Petrov**: docs: Add HR leave policy configuration guide behind feature flag
 - `2023-10-01T22:38:21Z` — **Marcus Webb**: feat: Add employee profile linked to users for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 11407 / 37897
 - `2023-10-02T19:32:32Z` — **Diego Alvarez**: Add milestone tracking for projects after incident review
 - `2023-10-02T19:44:16Z` — **Leo Petrov**: Improve database indexing strategy for CRM behind feature flag
 - `2023-10-02T19:45:17Z` — **Grace Osei**: Add notification center scaffolding
+- `2023-10-02T20:07:30Z` — **Hannah Lind**: Fix race condition in notification queue
