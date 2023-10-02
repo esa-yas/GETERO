@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11375 / 37897
+Progress: 11376 / 37897
 
-- `2023-09-29T17:21:21Z` — **Priya Nair**: feat: Add milestone tracking for projects behind feature flag
 - `2023-09-29T17:59:42Z` — **Noah Okonkwo**: Reorganize Fastify plugin registration order
 - `2023-09-29T18:00:26Z` — **Marcus Webb**: test: Add project kanban move regression tests for multi-tenant path
 - `2023-09-29T18:04:23Z` — **Noah Okonkwo**: Bump Fastify and security-related plugins behind feature flag
@@ -44,3 +43,4 @@ Progress: 11375 / 37897
 - `2023-10-02T02:58:46Z` — **Marcus Webb**: Bump Fastify and security-related plugins
 - `2023-10-02T03:16:45Z` — **Riley Brooks**: test: Add leave approval workflow tests
 - `2023-10-02T04:15:53Z` — **Priya Nair**: security: Validate webhook secret length requirements in API gateway
+- `2023-10-02T06:21:07Z` — **Priya Nair**: fix: Fix file upload MIME allowlist bypass with better error codes

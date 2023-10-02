@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11375
-- when: 2023-10-02T04:15:53Z
+- commit_index: 11376
+- when: 2023-10-02T06:21:07Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: security
-- message: security: Validate webhook secret length requirements in API gateway
-- checksum: 576c605fd647819270e9ba5e3561291814d5069144c1d229da4aecbf1b5aeadc
+- kind: fix
+- message: fix: Fix file upload MIME allowlist bypass with better error codes
+- checksum: 1f53de70b0ea4a197fe3e9452d977b2fa1324873e593d22d2fc682c022b7ebbc
