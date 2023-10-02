@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11372
-- when: 2023-10-02T00:54:34Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 11373
+- when: 2023-10-02T02:58:46Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix CRM search pagination total count for multi-tenant path
-- checksum: 342c5d646175bb0711eb7749bc717a6f02be5fb23cd4088f79b7a85bc53844df
+- kind: chore
+- message: Bump Fastify and security-related plugins
+- checksum: b92e175c03f457a3f9429b39a4e60b2a2acd475dc12872664fe48344d185b731
