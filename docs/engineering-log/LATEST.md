@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11371
-- when: 2023-10-01T22:38:21Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 11372
+- when: 2023-10-02T00:54:34Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add employee profile linked to users for multi-tenant path
-- checksum: e0a82a5f67a874b7e9f515e1e2c8513aae869917772f69d9677b902b82b7c6af
+- kind: fix
+- message: fix: Fix CRM search pagination total count for multi-tenant path
+- checksum: 342c5d646175bb0711eb7749bc717a6f02be5fb23cd4088f79b7a85bc53844df
