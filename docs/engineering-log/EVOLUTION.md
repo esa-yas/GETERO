@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11377 / 37897
+Progress: 11378 / 37897
 
-- `2023-09-29T18:00:26Z` — **Marcus Webb**: test: Add project kanban move regression tests for multi-tenant path
 - `2023-09-29T18:04:23Z` — **Noah Okonkwo**: Bump Fastify and security-related plugins behind feature flag
 - `2023-09-29T18:18:38Z` — **Diego Alvarez**: Add customer communication history notes across packages
 - `2023-09-29T18:21:57Z` — **Grace Osei**: Add course enrollment integration coverage (#3341)
@@ -44,3 +43,4 @@ Progress: 11377 / 37897
 - `2023-10-02T04:15:53Z` — **Priya Nair**: security: Validate webhook secret length requirements in API gateway
 - `2023-10-02T06:21:07Z` — **Priya Nair**: fix: Fix file upload MIME allowlist bypass with better error codes
 - `2023-10-02T06:55:37Z` — **Marcus Webb**: Add leave approval workflow tests behind feature flag
+- `2023-10-02T08:16:23Z` — **Leo Petrov**: feat: Add customer communication history notes across packages

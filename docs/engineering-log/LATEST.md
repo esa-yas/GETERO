@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11377
-- when: 2023-10-02T06:55:37Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 11378
+- when: 2023-10-02T08:16:23Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: test
-- message: Add leave approval workflow tests behind feature flag
-- checksum: f327c1bccbe1ed47317624b139242bad48b9fd55bcac06cf4ba85aaa930c3107
+- kind: feat
+- message: feat: Add customer communication history notes across packages
+- checksum: 8290a7ea2972d653a49786e85bd89825dbde8977a67683ec71149015e4a396cc
