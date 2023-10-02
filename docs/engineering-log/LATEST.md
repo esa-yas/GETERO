@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11390
-- when: 2023-10-02T12:29:53Z
+- commit_index: 11391
+- when: 2023-10-02T12:33:03Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 1
 - kind: security
-- message: security: Enforce tenant isolation on CRM list endpoints
-- checksum: d48fbde632f9725817266fd285c250f002cf1a85c0bec212a320dc8cbba48e2e
+- message: Add signed URL pattern for file downloads across packages
+- checksum: 403902a11eda9cdab59e1f818ef2815b383ef7c9909a0a3cf6e2d1c2e7bbfb90
