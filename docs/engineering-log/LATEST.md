@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11393
-- when: 2023-10-02T13:11:56Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 11394
+- when: 2023-10-02T13:34:15Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix sprint date validation when overlapping
-- checksum: cb1e3e0a371e097f37c157cf184fc709647d04b755caabfc7c6e04568d7209a5
+- kind: feat
+- message: feat: Add learning path composition
+- checksum: c2c830058966a792946ee5ba66628ddf5e52e597117bdb8b2ee59e0278149ed3
