@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11376
-- when: 2023-10-02T06:21:07Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 11377
+- when: 2023-10-02T06:55:37Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix file upload MIME allowlist bypass with better error codes
-- checksum: 1f53de70b0ea4a197fe3e9452d977b2fa1324873e593d22d2fc682c022b7ebbc
+- kind: test
+- message: Add leave approval workflow tests behind feature flag
+- checksum: f327c1bccbe1ed47317624b139242bad48b9fd55bcac06cf4ba85aaa930c3107
