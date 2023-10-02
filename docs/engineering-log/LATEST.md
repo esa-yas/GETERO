@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11380
-- when: 2023-10-02T08:42:29Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 11381
+- when: 2023-10-02T09:19:38Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add customer communication history notes
-- checksum: 9bb94b6bf319adac1c501b99a97428dc77a2df749091ae02b785dbfae8132c38
+- message: feat: Add leave request approval workflow
+- checksum: e90ec2745adb943ecec52acd8a291d7d0028d87257280be296214ed2a8768810
