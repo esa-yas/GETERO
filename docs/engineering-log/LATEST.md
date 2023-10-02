@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11389
-- when: 2023-10-02T12:18:27Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 11390
+- when: 2023-10-02T12:29:53Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add opportunity amount forecasting fields
-- checksum: d1d2f2b770a43dcecfdbc751bf5c3e4c898dc31ea6f906b7ece2cd7cf423d279
+- kind: security
+- message: security: Enforce tenant isolation on CRM list endpoints
+- checksum: d48fbde632f9725817266fd285c250f002cf1a85c0bec212a320dc8cbba48e2e
