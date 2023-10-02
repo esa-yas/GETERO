@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11398
-- when: 2023-10-02T15:30:12Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 11399
+- when: 2023-10-02T15:50:09Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: test
-- message: Add leave approval workflow tests
-- checksum: da0fde6e81eef4cb195ba4877c376394a53bc84060790589770d7a8ea4f316e9
+- kind: fix
+- message: Fix attendance timezone boundary
+- checksum: 897ae23987d373b559a874a4cec66e78364a365564203e66cd8a5b64e822cfc7
