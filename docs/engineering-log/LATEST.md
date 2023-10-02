@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11387
-- when: 2023-10-02T11:54:06Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 11388
+- when: 2023-10-02T11:56:25Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: perf
-- message: Add covering indexes for task board queries for multi-tenant path
-- checksum: b289069d0afc042d0dd7426f0961a2d55e39b5023628d155b1f083790737f6bc
+- kind: security
+- message: security: Enforce tenant isolation on CRM list endpoints
+- checksum: 8fed2149e221e140b35488bf608d7efd68a185d5bb5aa44ded68bda239d2c14b
