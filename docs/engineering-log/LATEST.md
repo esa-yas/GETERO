@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11405
-- when: 2023-10-02T19:32:32Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 11406
+- when: 2023-10-02T19:44:16Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: feat
-- message: Add milestone tracking for projects after incident review
-- checksum: 5ac4c80150d0213073186df116d6b97be520d5cc70527fe1f07fff6422a57b1b
+- kind: perf
+- message: Improve database indexing strategy for CRM behind feature flag
+- checksum: 4ae3092e55b1d4cebb116120774cfc539b2f9fa5af759149176b375b94b0c860
