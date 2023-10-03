@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11430
-- when: 2023-10-03T16:34:29Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 11431
+- when: 2023-10-03T17:08:14Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: security
-- message: Enforce tenant isolation on CRM list endpoints (#3430)
-- checksum: 6825937463b65151df2b9c7bcb4b997c433be5a5ec2415c0e28b8b7804185fd9
+- kind: test
+- message: Add project kanban move regression tests with better error codes
+- checksum: 830e7783ab9dc8900d13afbdca357c75202b86891bd88c68d99560c801488625

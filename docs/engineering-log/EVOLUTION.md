@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11430 / 37897
+Progress: 11431 / 37897
 
-- `2023-10-02T12:33:03Z` — **Theo Martin**: Add signed URL pattern for file downloads across packages
 - `2023-10-02T12:34:13Z` — **Diego Alvarez**: Add task comments and mentions after incident review
 - `2023-10-02T13:11:56Z` — **Grace Osei**: Fix sprint date validation when overlapping
 - `2023-10-02T13:34:15Z` — **Priya Nair**: feat: Add learning path composition
@@ -44,3 +43,4 @@ Progress: 11430 / 37897
 - `2023-10-03T13:39:46Z` — **Diego Alvarez**: Fix race condition in notification queue
 - `2023-10-03T15:51:54Z` — **Kai Nakamura**: Simplify LMS progress calculation pipeline
 - `2023-10-03T16:34:29Z` — **Priya Nair**: Enforce tenant isolation on CRM list endpoints (#3430)
+- `2023-10-03T17:08:14Z` — **Ava Chen**: Add project kanban move regression tests with better error codes
