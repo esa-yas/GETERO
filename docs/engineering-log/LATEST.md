@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11431
-- when: 2023-10-03T17:08:14Z
+- commit_index: 11432
+- when: 2023-10-03T17:58:31Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: test
-- message: Add project kanban move regression tests with better error codes
-- checksum: 830e7783ab9dc8900d13afbdca357c75202b86891bd88c68d99560c801488625
+- kind: feat
+- message: feat: Add opportunity amount forecasting fields
+- checksum: 165b457251a8cc20d5351e39a9faf2aa79ba3ba3f76c53bbc18cc0678b484cdb
