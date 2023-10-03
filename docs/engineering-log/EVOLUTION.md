@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11421 / 37897
+Progress: 11422 / 37897
 
-- `2023-10-02T10:04:20Z` — **Hannah Lind**: Refresh seed data for demo organization
 - `2023-10-02T10:25:31Z` — **Hannah Lind**: Add deal tracking activity timeline
 - `2023-10-02T10:47:11Z` — **Ava Chen**: test: Add leave approval workflow tests (#3384)
 - `2023-10-02T10:52:34Z` — **Noah Okonkwo**: Upgrade Prisma and regenerate client with better error codes
@@ -44,3 +43,4 @@ Progress: 11421 / 37897
 - `2023-10-03T04:55:02Z` — **Leo Petrov**: Add leave request approval workflow (#3419)
 - `2023-10-03T07:26:51Z` — **Elena Rossi**: Fix file upload MIME allowlist bypass
 - `2023-10-03T08:21:15Z` — **Leo Petrov**: perf: Improve database indexing strategy for CRM
+- `2023-10-03T09:44:41Z` — **Elena Rossi**: Add course enrollment integration coverage
