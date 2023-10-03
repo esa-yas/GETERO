@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11440 / 37897
+Progress: 11441 / 37897
 
-- `2023-10-02T17:18:36Z` — **Amira Hassan**: docs: Expand roadmap for education module epics
 - `2023-10-02T17:48:34Z` — **Leo Petrov**: Bump Fastify and security-related plugins
 - `2023-10-02T18:17:51Z` — **Priya Nair**: chore: Align ESLint rules across packages in API gateway
 - `2023-10-02T19:07:18Z` — **Amira Hassan**: Add sprint planning entities
@@ -44,3 +43,4 @@ Progress: 11440 / 37897
 - `2023-10-03T18:43:05Z` — **Theo Martin**: fix: Fix file upload MIME allowlist bypass for multi-tenant path
 - `2023-10-03T19:40:46Z` — **Ava Chen**: Fix soft-deleted customers appearing in search
 - `2023-10-03T19:50:16Z` — **Noah Okonkwo**: fix: Fix file upload MIME allowlist bypass
+- `2023-10-03T20:17:20Z` — **Leo Petrov**: Fix soft-deleted customers appearing in search in API gateway

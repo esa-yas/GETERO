@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11440
-- when: 2023-10-03T19:50:16Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 11441
+- when: 2023-10-03T20:17:20Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
 - kind: fix
-- message: fix: Fix file upload MIME allowlist bypass
-- checksum: 1241bfde19fad8908f793f648011d2b363077cf9d234f323842631351666dcbb
+- message: Fix soft-deleted customers appearing in search in API gateway
+- checksum: 7bc9e72debbda56a8707dfe7384c74cb8499eb405ca03aeb8812a2784bcba676
