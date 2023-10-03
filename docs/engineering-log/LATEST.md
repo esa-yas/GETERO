@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11434
-- when: 2023-10-03T18:06:54Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 11435
+- when: 2023-10-03T18:16:29Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add project and task domain models (#3434)
-- checksum: fd166dc15ab9f91b9344690b864231de082cd9cab6f20a55d3a99f964ee045aa
+- message: feat: Add attendance clock-in/out endpoints (#3435)
+- checksum: 34c8bc5d40d4276df49570f34382124cbd46d5694ca1d0b2e1de13808b6c87a9
