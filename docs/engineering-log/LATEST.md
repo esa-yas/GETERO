@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11416
-- when: 2023-10-03T02:15:01Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 11417
+- when: 2023-10-03T03:33:49Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add employee profile linked to users with better error codes
-- checksum: 29e5911c67cc09e6270e50451c2d8b7eb0eb7a29e9c69251be8fdc79d7d077bd
+- kind: docs
+- message: Expand roadmap for education module epics after incident review
+- checksum: 99d30097f4b45dd12591efbdd51eebc737f48dd951ad773a66284d2bc57b1d9f
