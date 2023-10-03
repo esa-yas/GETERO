@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11427 / 37897
+Progress: 11428 / 37897
 
-- `2023-10-02T11:56:25Z` — **Marcus Webb**: security: Enforce tenant isolation on CRM list endpoints
 - `2023-10-02T12:18:27Z` — **Amira Hassan**: feat: Add opportunity amount forecasting fields
 - `2023-10-02T12:29:53Z` — **Theo Martin**: security: Enforce tenant isolation on CRM list endpoints
 - `2023-10-02T12:33:03Z` — **Theo Martin**: Add signed URL pattern for file downloads across packages
@@ -44,3 +43,4 @@ Progress: 11427 / 37897
 - `2023-10-03T10:53:28Z` — **Riley Brooks**: Add Kanban column configuration per project
 - `2023-10-03T11:46:58Z` — **Riley Brooks**: docs: Document CRM pipeline stage contracts for multi-tenant path
 - `2023-10-03T12:20:31Z` — **Riley Brooks**: Add leave request approval workflow
+- `2023-10-03T13:39:46Z` — **Diego Alvarez**: Fix race condition in notification queue
