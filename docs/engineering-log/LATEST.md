@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11442
-- when: 2023-10-03T21:30:54Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 11443
+- when: 2023-10-03T21:33:29Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add notification center scaffolding for multi-tenant path
-- checksum: 904df0f73222be082b74556e78bb3e63213ee6b3ce21aa102e6dc0cf93342c7b
+- kind: fix
+- message: fix: Fix course enrollment capacity race
+- checksum: 6fdbfcb6b53e66f13a03fa2929f9591a3f1db3d064b1fed9cad0749c2f2d4249
