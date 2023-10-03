@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11423 / 37897
+Progress: 11424 / 37897
 
-- `2023-10-02T10:47:11Z` — **Ava Chen**: test: Add leave approval workflow tests (#3384)
 - `2023-10-02T10:52:34Z` — **Noah Okonkwo**: Upgrade Prisma and regenerate client with better error codes
 - `2023-10-02T11:40:33Z` — **Noah Okonkwo**: Audit log permission grant/revoke events with better error codes
 - `2023-10-02T11:54:06Z` — **Diego Alvarez**: Add covering indexes for task board queries for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 11423 / 37897
 - `2023-10-03T08:21:15Z` — **Leo Petrov**: perf: Improve database indexing strategy for CRM
 - `2023-10-03T09:44:41Z` — **Elena Rossi**: Add course enrollment integration coverage
 - `2023-10-03T10:28:37Z` — **Marcus Webb**: fix: Fix WebSocket reconnect storm on mobile networks in API gateway
+- `2023-10-03T10:47:04Z` — **Diego Alvarez**: Fix exam attempt score rounding
