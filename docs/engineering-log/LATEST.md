@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11429
-- when: 2023-10-03T15:51:54Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 11430
+- when: 2023-10-03T16:34:29Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: refactor
-- message: Simplify LMS progress calculation pipeline
-- checksum: b214f9e7813ce2ba43c677034d4df10af3e5c23c47cc04c32dc9612c7c9a9c2b
+- kind: security
+- message: Enforce tenant isolation on CRM list endpoints (#3430)
+- checksum: 6825937463b65151df2b9c7bcb4b997c433be5a5ec2415c0e28b8b7804185fd9
