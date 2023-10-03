@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11432 / 37897
+Progress: 11433 / 37897
 
-- `2023-10-02T13:11:56Z` — **Grace Osei**: Fix sprint date validation when overlapping
 - `2023-10-02T13:34:15Z` — **Priya Nair**: feat: Add learning path composition
 - `2023-10-02T13:54:40Z` — **Sofia Park**: Update API docs for project time entries in API gateway
 - `2023-10-02T13:58:55Z` — **Amira Hassan**: Add sales pipeline and stage transitions across packages
@@ -44,3 +43,4 @@ Progress: 11432 / 37897
 - `2023-10-03T16:34:29Z` — **Priya Nair**: Enforce tenant isolation on CRM list endpoints (#3430)
 - `2023-10-03T17:08:14Z` — **Ava Chen**: Add project kanban move regression tests with better error codes
 - `2023-10-03T17:58:31Z` — **Ava Chen**: feat: Add opportunity amount forecasting fields
+- `2023-10-03T18:03:43Z` — **Jonah Blake**: feat: Add lesson progress tracking with better error codes
