@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11437 / 37897
+Progress: 11438 / 37897
 
-- `2023-10-02T15:30:12Z` — **Theo Martin**: Add leave approval workflow tests
 - `2023-10-02T15:50:09Z` — **Priya Nair**: Fix attendance timezone boundary
 - `2023-10-02T16:46:57Z` — **Ava Chen**: refactor: Simplify LMS progress calculation pipeline (#3400)
 - `2023-10-02T17:18:36Z` — **Amira Hassan**: docs: Expand roadmap for education module epics
@@ -44,3 +43,4 @@ Progress: 11437 / 37897
 - `2023-10-03T18:16:29Z` — **Grace Osei**: feat: Add attendance clock-in/out endpoints (#3435)
 - `2023-10-03T18:17:41Z` — **Elena Rossi**: fix: Fix soft-deleted customers appearing in search behind feature flag
 - `2023-10-03T18:23:43Z` — **Theo Martin**: test: Add integration tests for lead conversion behind feature flag
+- `2023-10-03T18:43:05Z` — **Theo Martin**: fix: Fix file upload MIME allowlist bypass for multi-tenant path
