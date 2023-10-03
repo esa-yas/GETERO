@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11439
-- when: 2023-10-03T19:40:46Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 11440
+- when: 2023-10-03T19:50:16Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
 - kind: fix
-- message: Fix soft-deleted customers appearing in search
-- checksum: 40adb92250f3cb1f19128fb3db9e76eb52edf2ba5d528bde118b1c4f0f781099
+- message: fix: Fix file upload MIME allowlist bypass
+- checksum: 1241bfde19fad8908f793f648011d2b363077cf9d234f323842631351666dcbb
