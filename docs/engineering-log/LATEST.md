@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11428
-- when: 2023-10-03T13:39:46Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 11429
+- when: 2023-10-03T15:51:54Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix race condition in notification queue
-- checksum: cc2cfc10034543010197e8fc54f72e64862d4a1518299f9e259f80a53d6aa110
+- kind: refactor
+- message: Simplify LMS progress calculation pipeline
+- checksum: b214f9e7813ce2ba43c677034d4df10af3e5c23c47cc04c32dc9612c7c9a9c2b
