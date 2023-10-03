@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11443
-- when: 2023-10-03T21:33:29Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 11444
+- when: 2023-10-03T22:40:52Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix course enrollment capacity race
-- checksum: 6fdbfcb6b53e66f13a03fa2929f9591a3f1db3d064b1fed9cad0749c2f2d4249
+- kind: refactor
+- message: refactor: Refactor CRM repositories for tenant scoping after incident review
+- checksum: 9763f542d1f18c0655ea74f69cd8bd02ae107ab6700f957cfdc81a41bf8a6458
