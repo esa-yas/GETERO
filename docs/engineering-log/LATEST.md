@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11441
-- when: 2023-10-03T20:17:20Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 11442
+- when: 2023-10-03T21:30:54Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix soft-deleted customers appearing in search in API gateway
-- checksum: 7bc9e72debbda56a8707dfe7384c74cb8499eb405ca03aeb8812a2784bcba676
+- kind: feat
+- message: feat: Add notification center scaffolding for multi-tenant path
+- checksum: 904df0f73222be082b74556e78bb3e63213ee6b3ce21aa102e6dc0cf93342c7b
