@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11435
-- when: 2023-10-03T18:16:29Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 11436
+- when: 2023-10-03T18:17:41Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add attendance clock-in/out endpoints (#3435)
-- checksum: 34c8bc5d40d4276df49570f34382124cbd46d5694ca1d0b2e1de13808b6c87a9
+- kind: fix
+- message: fix: Fix soft-deleted customers appearing in search behind feature flag
+- checksum: aac8acf2425691ed819330460435568b306ff6f42593210c35e816f176292cd2
