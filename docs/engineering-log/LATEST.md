@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11424
-- when: 2023-10-03T10:47:04Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 11425
+- when: 2023-10-03T10:53:28Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix exam attempt score rounding
-- checksum: ed3044cda02a4f9834beb02a8681ab6de3fef48000f7d49c9263def2004e263e
+- kind: feat
+- message: Add Kanban column configuration per project
+- checksum: a3a957a60a64d6baa6f89a663580f4607621898b54c3ba8f5ed93dd4cc61ec3f

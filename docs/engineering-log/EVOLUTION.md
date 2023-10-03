@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11424 / 37897
+Progress: 11425 / 37897
 
-- `2023-10-02T10:52:34Z` — **Noah Okonkwo**: Upgrade Prisma and regenerate client with better error codes
 - `2023-10-02T11:40:33Z` — **Noah Okonkwo**: Audit log permission grant/revoke events with better error codes
 - `2023-10-02T11:54:06Z` — **Diego Alvarez**: Add covering indexes for task board queries for multi-tenant path
 - `2023-10-02T11:56:25Z` — **Marcus Webb**: security: Enforce tenant isolation on CRM list endpoints
@@ -44,3 +43,4 @@ Progress: 11424 / 37897
 - `2023-10-03T09:44:41Z` — **Elena Rossi**: Add course enrollment integration coverage
 - `2023-10-03T10:28:37Z` — **Marcus Webb**: fix: Fix WebSocket reconnect storm on mobile networks in API gateway
 - `2023-10-03T10:47:04Z` — **Diego Alvarez**: Fix exam attempt score rounding
+- `2023-10-03T10:53:28Z` — **Riley Brooks**: Add Kanban column configuration per project
