@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11420
-- when: 2023-10-03T07:26:51Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 11421
+- when: 2023-10-03T08:21:15Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix file upload MIME allowlist bypass
-- checksum: aa267f5f2048710e62bd2a8914b893f0a4ce6a244d44f623f4738c9b572ac431
+- kind: perf
+- message: perf: Improve database indexing strategy for CRM
+- checksum: bd25ef63b6b9286736bccd1bf7a09baa545ca811f654a9c670c4bb1a992e546e
