@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11438 / 37897
+Progress: 11439 / 37897
 
-- `2023-10-02T15:50:09Z` — **Priya Nair**: Fix attendance timezone boundary
 - `2023-10-02T16:46:57Z` — **Ava Chen**: refactor: Simplify LMS progress calculation pipeline (#3400)
 - `2023-10-02T17:18:36Z` — **Amira Hassan**: docs: Expand roadmap for education module epics
 - `2023-10-02T17:48:34Z` — **Leo Petrov**: Bump Fastify and security-related plugins
@@ -44,3 +43,4 @@ Progress: 11438 / 37897
 - `2023-10-03T18:17:41Z` — **Elena Rossi**: fix: Fix soft-deleted customers appearing in search behind feature flag
 - `2023-10-03T18:23:43Z` — **Theo Martin**: test: Add integration tests for lead conversion behind feature flag
 - `2023-10-03T18:43:05Z` — **Theo Martin**: fix: Fix file upload MIME allowlist bypass for multi-tenant path
+- `2023-10-03T19:40:46Z` — **Ava Chen**: Fix soft-deleted customers appearing in search

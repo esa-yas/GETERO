@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11438
-- when: 2023-10-03T18:43:05Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 11439
+- when: 2023-10-03T19:40:46Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
 - kind: fix
-- message: fix: Fix file upload MIME allowlist bypass for multi-tenant path
-- checksum: 292ec5087cbf50a63e0a3a26dca450b15b264ee0d27ea14ed2a2a2ecee7b1ddb
+- message: Fix soft-deleted customers appearing in search
+- checksum: 40adb92250f3cb1f19128fb3db9e76eb52edf2ba5d528bde118b1c4f0f781099
