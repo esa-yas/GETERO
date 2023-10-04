@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11457
-- when: 2023-10-04T09:43:37Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 11458
+- when: 2023-10-04T10:02:27Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Refactor CRM repositories for tenant scoping
-- checksum: 2d97598e8fc85acc736e8ce70627fb60d2359edc1622c4bdd849becc894720e7
+- kind: feat
+- message: Add CRM customer profile model for multi-tenant path
+- checksum: 2af089a8806fb24946299b3d70c6d6ab2427c9834eb51bb1b4a7a6e8c190e15c
