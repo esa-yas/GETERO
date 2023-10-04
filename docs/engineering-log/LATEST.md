@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11472
-- when: 2023-10-04T18:23:32Z
+- commit_index: 11473
+- when: 2023-10-04T20:10:29Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: docs
-- message: Document CRM pipeline stage contracts
-- checksum: 817818b3319b6208fa4cd8ed000a55eb295e8e27f87c4583934bcb27ec614483
+- kind: feat
+- message: Add leave request approval workflow for multi-tenant path
+- checksum: 7884316207a9ae183dd93bcdf5e92486f243048210a81ce860583f5df23c497c
