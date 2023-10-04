@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11450 / 37897
+Progress: 11451 / 37897
 
-- `2023-10-02T20:36:17Z` — **Hannah Lind**: Add lesson progress tracking with better error codes
 - `2023-10-02T20:47:27Z` — **Riley Brooks**: fix: Fix soft-deleted customers appearing in search
 - `2023-10-02T21:29:04Z` — **Jonah Blake**: feat: Add customer communication history notes after incident review
 - `2023-10-02T22:48:36Z` — **Elena Rossi**: security: Validate webhook secret length requirements
@@ -44,3 +43,4 @@ Progress: 11450 / 37897
 - `2023-10-04T02:45:39Z` — **Elena Rossi**: Add leave approval workflow tests for multi-tenant path
 - `2023-10-04T04:40:34Z` — **Jonah Blake**: Batch notification inserts for burst events (#3449)
 - `2023-10-04T05:27:24Z` — **Diego Alvarez**: test: Add integration tests for lead conversion
+- `2023-10-04T06:54:14Z` — **Leo Petrov**: feat: Add instructor dashboard aggregate queries

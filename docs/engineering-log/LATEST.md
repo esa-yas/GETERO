@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11450
-- when: 2023-10-04T05:27:24Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 11451
+- when: 2023-10-04T06:54:14Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add integration tests for lead conversion
-- checksum: 6ca843b81158f3a663a270d4e59bc2f3e050a031e8831f2498ff7746dfe37663
+- kind: feat
+- message: feat: Add instructor dashboard aggregate queries
+- checksum: f4997d87b452d36d74394144c6a536a4b982537d78934761329bd30cf4f80220
