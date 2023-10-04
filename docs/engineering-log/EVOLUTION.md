@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11447 / 37897
+Progress: 11448 / 37897
 
-- `2023-10-02T20:07:30Z` — **Hannah Lind**: Fix race condition in notification queue
 - `2023-10-02T20:07:44Z` — **Elena Rossi**: Add leave approval workflow tests
 - `2023-10-02T20:16:51Z` — **Grace Osei**: feat: Add notification center scaffolding (#3410)
 - `2023-10-02T20:36:17Z` — **Hannah Lind**: Add lesson progress tracking with better error codes
@@ -44,3 +43,4 @@ Progress: 11447 / 37897
 - `2023-10-03T23:40:26Z` — **Grace Osei**: Normalize list DTO mappers across modules (#3445)
 - `2023-10-04T01:47:05Z` — **Riley Brooks**: Simplify LMS progress calculation pipeline across packages
 - `2023-10-04T02:23:12Z` — **Kai Nakamura**: Add project and task domain models in API gateway
+- `2023-10-04T02:45:39Z` — **Elena Rossi**: Add leave approval workflow tests for multi-tenant path

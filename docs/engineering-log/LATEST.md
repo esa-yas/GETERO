@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11447
-- when: 2023-10-04T02:23:12Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 11448
+- when: 2023-10-04T02:45:39Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: feat
-- message: Add project and task domain models in API gateway
-- checksum: 1825b16250c4b422da4440dcb232d82e2ddaa15e389b0202b9b92f0f43194e3d
+- kind: test
+- message: Add leave approval workflow tests for multi-tenant path
+- checksum: c1f1d5c509e9704960cc299cf6d9d7f52367e5ae447be2c2e5106e43617135aa
