@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11470
-- when: 2023-10-04T15:36:38Z
+- commit_index: 11471
+- when: 2023-10-04T18:16:11Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: feat
-- message: Add instructor dashboard aggregate queries
-- checksum: d38842363ffa6104235763ad37e7400f087091777f1330208bda912c3056f5ce
+- kind: fix
+- message: Fix race condition in notification queue with better error codes
+- checksum: 2fa8f3a36777d572cec6462805c00bcba5a746fe1a83cd9515948ea77ced7a0b

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11470 / 37897
+Progress: 11471 / 37897
 
-- `2023-10-03T17:08:14Z` — **Ava Chen**: Add project kanban move regression tests with better error codes
 - `2023-10-03T17:58:31Z` — **Ava Chen**: feat: Add opportunity amount forecasting fields
 - `2023-10-03T18:03:43Z` — **Jonah Blake**: feat: Add lesson progress tracking with better error codes
 - `2023-10-03T18:06:54Z` — **Kai Nakamura**: feat: Add project and task domain models (#3434)
@@ -44,3 +43,4 @@ Progress: 11470 / 37897
 - `2023-10-04T12:15:38Z` — **Kai Nakamura**: Document LMS certificate generation rules in API gateway
 - `2023-10-04T15:10:52Z` — **Theo Martin**: Add exam and question bank models in API gateway
 - `2023-10-04T15:36:38Z` — **Elena Rossi**: Add instructor dashboard aggregate queries
+- `2023-10-04T18:16:11Z` — **Elena Rossi**: Fix race condition in notification queue with better error codes
