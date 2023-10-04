@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11454
-- when: 2023-10-04T07:35:53Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 11455
+- when: 2023-10-04T07:49:06Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: feat
-- message: Add task comments and mentions behind feature flag
-- checksum: f82ec31c33a7bece596c156bc730070ba643f57ad4baff08a2558a948082def6
+- kind: fix
+- message: fix: Fix race condition in notification queue behind feature flag
+- checksum: 16fa179275c98f1889e98cfd368588279241e5f01b40109706d763767aede7de

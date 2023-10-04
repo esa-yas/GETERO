@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11454 / 37897
+Progress: 11455 / 37897
 
-- `2023-10-03T02:07:03Z` — **Elena Rossi**: refactor: Split HR module into attendance and leave services after incident review
 - `2023-10-03T02:15:01Z` — **Elena Rossi**: feat: Add employee profile linked to users with better error codes
 - `2023-10-03T03:33:49Z` — **Ava Chen**: Expand roadmap for education module epics after incident review
 - `2023-10-03T04:50:28Z` — **Ava Chen**: Add sales pipeline and stage transitions
@@ -44,3 +43,4 @@ Progress: 11454 / 37897
 - `2023-10-04T06:54:44Z` — **Sofia Park**: Bump Fastify and security-related plugins
 - `2023-10-04T07:24:14Z` — **Grace Osei**: Reorganize Fastify plugin registration order for multi-tenant path
 - `2023-10-04T07:35:53Z` — **Grace Osei**: Add task comments and mentions behind feature flag
+- `2023-10-04T07:49:06Z` — **Sofia Park**: fix: Fix race condition in notification queue behind feature flag
