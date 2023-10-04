@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11466 / 37897
+Progress: 11467 / 37897
 
-- `2023-10-03T12:20:31Z` — **Riley Brooks**: Add leave request approval workflow
 - `2023-10-03T13:39:46Z` — **Diego Alvarez**: Fix race condition in notification queue
 - `2023-10-03T15:51:54Z` — **Kai Nakamura**: Simplify LMS progress calculation pipeline
 - `2023-10-03T16:34:29Z` — **Priya Nair**: Enforce tenant isolation on CRM list endpoints (#3430)
@@ -44,3 +43,4 @@ Progress: 11466 / 37897
 - `2023-10-04T11:52:30Z` — **Ava Chen**: Fix pipeline stage reorder off-by-one after incident review
 - `2023-10-04T11:57:51Z` — **Amira Hassan**: Normalize list DTO mappers across modules
 - `2023-10-04T12:09:16Z` — **Riley Brooks**: feat: Add performance review cycle entities in API gateway
+- `2023-10-04T12:09:35Z` — **Hannah Lind**: Add course enrollment integration coverage across packages
