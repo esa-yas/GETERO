@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11449
-- when: 2023-10-04T04:40:34Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 11450
+- when: 2023-10-04T05:27:24Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: perf
-- message: Batch notification inserts for burst events (#3449)
-- checksum: c2d405c7c3753c163e01994e72fa6d559803f0c577c5e5bbac243c00468e57f8
+- kind: test
+- message: test: Add integration tests for lead conversion
+- checksum: 6ca843b81158f3a663a270d4e59bc2f3e050a031e8831f2498ff7746dfe37663
