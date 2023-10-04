@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11456 / 37897
+Progress: 11457 / 37897
 
-- `2023-10-03T03:33:49Z` — **Ava Chen**: Expand roadmap for education module epics after incident review
 - `2023-10-03T04:50:28Z` — **Ava Chen**: Add sales pipeline and stage transitions
 - `2023-10-03T04:55:02Z` — **Leo Petrov**: Add leave request approval workflow (#3419)
 - `2023-10-03T07:26:51Z` — **Elena Rossi**: Fix file upload MIME allowlist bypass
@@ -44,3 +43,4 @@ Progress: 11456 / 37897
 - `2023-10-04T07:35:53Z` — **Grace Osei**: Add task comments and mentions behind feature flag
 - `2023-10-04T07:49:06Z` — **Sofia Park**: fix: Fix race condition in notification queue behind feature flag
 - `2023-10-04T09:29:53Z` — **Grace Osei**: feat: Add time entry logging API after incident review
+- `2023-10-04T09:43:37Z` — **Sofia Park**: refactor: Refactor CRM repositories for tenant scoping
