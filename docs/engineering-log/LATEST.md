@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11446
-- when: 2023-10-04T01:47:05Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 11447
+- when: 2023-10-04T02:23:12Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: refactor
-- message: Simplify LMS progress calculation pipeline across packages
-- checksum: 29cde9ff4ec75b2d72c31bc7a63c29af132384ec7436f86a42f00b8a22633511
+- kind: feat
+- message: Add project and task domain models in API gateway
+- checksum: 1825b16250c4b422da4440dcb232d82e2ddaa15e389b0202b9b92f0f43194e3d
