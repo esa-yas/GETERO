@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11468
-- when: 2023-10-04T12:15:38Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 11469
+- when: 2023-10-04T15:10:52Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: docs
-- message: Document LMS certificate generation rules in API gateway
-- checksum: 9dcacc757c29a084bf3c8488916ad749c7a94bc61148b20a974db5e6a3399a18
+- kind: feat
+- message: Add exam and question bank models in API gateway
+- checksum: 87ee11db6e5f08657d74c6f5ca502b64812a8c016df349c73a6bf86fdab8edd9
