@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11473 / 37897
+Progress: 11474 / 37897
 
-- `2023-10-03T18:06:54Z` — **Kai Nakamura**: feat: Add project and task domain models (#3434)
 - `2023-10-03T18:16:29Z` — **Grace Osei**: feat: Add attendance clock-in/out endpoints (#3435)
 - `2023-10-03T18:17:41Z` — **Elena Rossi**: fix: Fix soft-deleted customers appearing in search behind feature flag
 - `2023-10-03T18:23:43Z` — **Theo Martin**: test: Add integration tests for lead conversion behind feature flag
@@ -44,3 +43,4 @@ Progress: 11473 / 37897
 - `2023-10-04T18:16:11Z` — **Elena Rossi**: Fix race condition in notification queue with better error codes
 - `2023-10-04T18:23:32Z` — **Amira Hassan**: Document CRM pipeline stage contracts
 - `2023-10-04T20:10:29Z` — **Amira Hassan**: Add leave request approval workflow for multi-tenant path
+- `2023-10-04T20:50:05Z` — **Leo Petrov**: Add sales pipeline and stage transitions
