@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11451
-- when: 2023-10-04T06:54:14Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 11452
+- when: 2023-10-04T06:54:44Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add instructor dashboard aggregate queries
-- checksum: f4997d87b452d36d74394144c6a536a4b982537d78934761329bd30cf4f80220
+- kind: chore
+- message: Bump Fastify and security-related plugins
+- checksum: d3e9a8bea5371a9665173c52e7998a21113360d0b2574b98aa8059288b69d252
