@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11467
-- when: 2023-10-04T12:09:35Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 11468
+- when: 2023-10-04T12:15:38Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: test
-- message: Add course enrollment integration coverage across packages
-- checksum: 220d8acb30b1f44c2a660f5fc205a8a27002ba9b12b9c380cd00d41ae0f1778d
+- kind: docs
+- message: Document LMS certificate generation rules in API gateway
+- checksum: 9dcacc757c29a084bf3c8488916ad749c7a94bc61148b20a974db5e6a3399a18
