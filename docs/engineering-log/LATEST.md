@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11445
-- when: 2023-10-03T23:40:26Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 11446
+- when: 2023-10-04T01:47:05Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
 - kind: refactor
-- message: Normalize list DTO mappers across modules (#3445)
-- checksum: 9a86a35f19f0487a7b7fc51fe0e297b3c71baf9d51b4df3284400fd9f05b38cb
+- message: Simplify LMS progress calculation pipeline across packages
+- checksum: 29cde9ff4ec75b2d72c31bc7a63c29af132384ec7436f86a42f00b8a22633511
