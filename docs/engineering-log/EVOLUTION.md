@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11474 / 37897
+Progress: 11475 / 37897
 
-- `2023-10-03T18:16:29Z` — **Grace Osei**: feat: Add attendance clock-in/out endpoints (#3435)
 - `2023-10-03T18:17:41Z` — **Elena Rossi**: fix: Fix soft-deleted customers appearing in search behind feature flag
 - `2023-10-03T18:23:43Z` — **Theo Martin**: test: Add integration tests for lead conversion behind feature flag
 - `2023-10-03T18:43:05Z` — **Theo Martin**: fix: Fix file upload MIME allowlist bypass for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 11474 / 37897
 - `2023-10-04T18:23:32Z` — **Amira Hassan**: Document CRM pipeline stage contracts
 - `2023-10-04T20:10:29Z` — **Amira Hassan**: Add leave request approval workflow for multi-tenant path
 - `2023-10-04T20:50:05Z` — **Leo Petrov**: Add sales pipeline and stage transitions
+- `2023-10-04T20:56:51Z` — **Leo Petrov**: Add task comments and mentions across packages
