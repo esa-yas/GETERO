@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11448
-- when: 2023-10-04T02:45:39Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 11449
+- when: 2023-10-04T04:40:34Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: test
-- message: Add leave approval workflow tests for multi-tenant path
-- checksum: c1f1d5c509e9704960cc299cf6d9d7f52367e5ae447be2c2e5106e43617135aa
+- kind: perf
+- message: Batch notification inserts for burst events (#3449)
+- checksum: c2d405c7c3753c163e01994e72fa6d559803f0c577c5e5bbac243c00468e57f8

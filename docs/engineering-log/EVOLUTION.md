@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11448 / 37897
+Progress: 11449 / 37897
 
-- `2023-10-02T20:07:44Z` — **Elena Rossi**: Add leave approval workflow tests
 - `2023-10-02T20:16:51Z` — **Grace Osei**: feat: Add notification center scaffolding (#3410)
 - `2023-10-02T20:36:17Z` — **Hannah Lind**: Add lesson progress tracking with better error codes
 - `2023-10-02T20:47:27Z` — **Riley Brooks**: fix: Fix soft-deleted customers appearing in search
@@ -44,3 +43,4 @@ Progress: 11448 / 37897
 - `2023-10-04T01:47:05Z` — **Riley Brooks**: Simplify LMS progress calculation pipeline across packages
 - `2023-10-04T02:23:12Z` — **Kai Nakamura**: Add project and task domain models in API gateway
 - `2023-10-04T02:45:39Z` — **Elena Rossi**: Add leave approval workflow tests for multi-tenant path
+- `2023-10-04T04:40:34Z` — **Jonah Blake**: Batch notification inserts for burst events (#3449)
