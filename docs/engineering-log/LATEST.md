@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11463
-- when: 2023-10-04T11:52:04Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 11464
+- when: 2023-10-04T11:52:30Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: perf
-- message: Batch notification inserts for burst events behind feature flag
-- checksum: a863e51dc9ec7ee3b8520ae59ae98c42bfc6cb97ca1f4d16b6cba5c396be853a
+- kind: fix
+- message: Fix pipeline stage reorder off-by-one after incident review
+- checksum: fcc61727c37214c6bab085d12e20c4d01bc925a84ea315a7b2e4ec6f56791906
