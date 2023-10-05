@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11477
-- when: 2023-10-05T01:43:39Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 11478
+- when: 2023-10-05T03:02:44Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Optimize customer search query performance (#3477)
-- checksum: c46c4fc4d16d6b743fe0bcc15d596ab5bd97dd224d70d1f4de1c91c3838bb879
+- kind: feat
+- message: feat: Add performance review cycle entities (#3478)
+- checksum: 2a7c1ab87fdda80d0512bf244810d4e43331f1636ef8acb9299df93367514679
