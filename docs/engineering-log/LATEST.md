@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11493
-- when: 2023-10-05T13:16:52Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 11494
+- when: 2023-10-05T13:27:15Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add contract validation schema tests across packages
-- checksum: c3267ae19318581f6015edf652e4021bc3e82d611ebf3a9c7874e584a698b8db
+- kind: feat
+- message: feat: Add certificate issuance records behind feature flag
+- checksum: d8353914d2b2a8d419031b3a0236b79130f4c9a0387024aeaa216a7c36d308bd
