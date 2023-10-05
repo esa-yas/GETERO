@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11507 / 37897
+Progress: 11508 / 37897
 
-- `2023-10-04T12:15:38Z` — **Kai Nakamura**: Document LMS certificate generation rules in API gateway
 - `2023-10-04T15:10:52Z` — **Theo Martin**: Add exam and question bank models in API gateway
 - `2023-10-04T15:36:38Z` — **Elena Rossi**: Add instructor dashboard aggregate queries
 - `2023-10-04T18:16:11Z` — **Elena Rossi**: Fix race condition in notification queue with better error codes
@@ -44,3 +43,4 @@ Progress: 11507 / 37897
 - `2023-10-05T20:43:17Z` — **Diego Alvarez**: Validate webhook secret length requirements across packages
 - `2023-10-05T20:44:21Z` — **Diego Alvarez**: refactor: Extract project permission checks shared helper for multi-tenant path
 - `2023-10-05T20:54:29Z` — **Hannah Lind**: feat: Add certificate issuance records behind feature flag
+- `2023-10-05T21:21:34Z` — **Leo Petrov**: Fix leave balance double-decrement after incident review

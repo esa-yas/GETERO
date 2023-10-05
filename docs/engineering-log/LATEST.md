@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11507
-- when: 2023-10-05T20:54:29Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 11508
+- when: 2023-10-05T21:21:34Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add certificate issuance records behind feature flag
-- checksum: ee1bb02d4e3e4ca3f56bce5e99efdc0db503c47e25a59bd18205e6d005e3e5d1
+- kind: fix
+- message: Fix leave balance double-decrement after incident review
+- checksum: 1fb6c7905ce6fea744081cc6cf3886abecb11cb41d495c14a92951c8b215b02d
