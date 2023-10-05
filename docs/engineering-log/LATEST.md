@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11494
-- when: 2023-10-05T13:27:15Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 11495
+- when: 2023-10-05T13:30:34Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add certificate issuance records behind feature flag
-- checksum: d8353914d2b2a8d419031b3a0236b79130f4c9a0387024aeaa216a7c36d308bd
+- kind: fix
+- message: fix: Fix race condition in notification queue across packages
+- checksum: 194b94c14ccc295bb60b6d794fc55f93a04d749265a6cf37bbafd06b59928149
