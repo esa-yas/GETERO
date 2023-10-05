@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11495
-- when: 2023-10-05T13:30:34Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 11496
+- when: 2023-10-05T13:40:11Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix race condition in notification queue across packages
-- checksum: 194b94c14ccc295bb60b6d794fc55f93a04d749265a6cf37bbafd06b59928149
+- kind: refactor
+- message: refactor: Reorganize Fastify plugin registration order
+- checksum: 6fab9c021a7fca5cc2abc5da62d6daeb7c173d68d7c7225ec8976ab8220c27a5
