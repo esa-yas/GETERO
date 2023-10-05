@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11485
-- when: 2023-10-05T08:48:34Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 11486
+- when: 2023-10-05T08:50:19Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Refactor CRM repositories for tenant scoping (#3485)
-- checksum: 6208ddb9a947274b68bbc8d9a8c2f630a4415260f546b8462e1926465cd03130
+- kind: fix
+- message: Fix CRM search pagination total count after incident review
+- checksum: e7f7346d07647b20f19e774d58f8f625582894e36e3ba2b367824dde27d3938d
