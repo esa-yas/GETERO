@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11490
-- when: 2023-10-05T12:48:51Z
+- commit_index: 11491
+- when: 2023-10-05T13:04:47Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Optimize customer search query performance after incident review
-- checksum: 5c57a70b2ae32ae8f14e306af432271862887b03c4d2481e19a015085d669b7e
+- kind: chore
+- message: Update React Query defaults for stale times
+- checksum: d790c67cb355fbc48081e2b4206cacee167efcb1e9f5c621ab56437f86b80689
