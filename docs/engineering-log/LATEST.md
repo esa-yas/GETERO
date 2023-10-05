@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11487
-- when: 2023-10-05T08:58:59Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 11488
+- when: 2023-10-05T09:42:34Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Improve database indexing strategy for CRM behind feature flag
-- checksum: aef00e2869c40725b1845ca981ed63e1aba1656445c6a1b9bc83a9565e24ee56
+- kind: fix
+- message: fix: Fix leave balance double-decrement after incident review
+- checksum: d7fee341eb0e7a6a69b83debd01772253089620dd0a0bec1838d6e16fe48915c
