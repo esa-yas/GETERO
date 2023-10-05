@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11496
-- when: 2023-10-05T13:40:11Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 11497
+- when: 2023-10-05T14:36:57Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Reorganize Fastify plugin registration order
-- checksum: 6fab9c021a7fca5cc2abc5da62d6daeb7c173d68d7c7225ec8976ab8220c27a5
+- kind: fix
+- message: Fix soft-deleted customers appearing in search behind feature flag
+- checksum: e2e47e7d354a6e41e6539d7825c9dfe42bb9bdd4b68299f5523cb7a21c843139
