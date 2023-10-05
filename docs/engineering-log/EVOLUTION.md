@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11499 / 37897
+Progress: 11500 / 37897
 
-- `2023-10-04T10:42:24Z` — **Kai Nakamura**: feat: Add attendance clock-in/out endpoints after incident review
 - `2023-10-04T10:44:02Z` — **Riley Brooks**: feat: Add lesson progress tracking behind feature flag
 - `2023-10-04T10:55:25Z` — **Diego Alvarez**: Optimize customer search query performance
 - `2023-10-04T11:52:04Z` — **Riley Brooks**: Batch notification inserts for burst events behind feature flag
@@ -44,3 +43,4 @@ Progress: 11499 / 37897
 - `2023-10-05T14:36:57Z` — **Diego Alvarez**: Fix soft-deleted customers appearing in search behind feature flag
 - `2023-10-05T14:45:00Z` — **Diego Alvarez**: test: Add contract validation schema tests with better error codes
 - `2023-10-05T15:25:34Z` — **Ava Chen**: perf: Add covering indexes for task board queries
+- `2023-10-05T17:38:38Z` — **Riley Brooks**: perf: Optimize customer search query performance
