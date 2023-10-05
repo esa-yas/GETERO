@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11508 / 37897
+Progress: 11509 / 37897
 
-- `2023-10-04T15:10:52Z` — **Theo Martin**: Add exam and question bank models in API gateway
 - `2023-10-04T15:36:38Z` — **Elena Rossi**: Add instructor dashboard aggregate queries
 - `2023-10-04T18:16:11Z` — **Elena Rossi**: Fix race condition in notification queue with better error codes
 - `2023-10-04T18:23:32Z` — **Amira Hassan**: Document CRM pipeline stage contracts
@@ -44,3 +43,4 @@ Progress: 11508 / 37897
 - `2023-10-05T20:44:21Z` — **Diego Alvarez**: refactor: Extract project permission checks shared helper for multi-tenant path
 - `2023-10-05T20:54:29Z` — **Hannah Lind**: feat: Add certificate issuance records behind feature flag
 - `2023-10-05T21:21:34Z` — **Leo Petrov**: Fix leave balance double-decrement after incident review
+- `2023-10-05T22:44:39Z` — **Jonah Blake**: Add API key management for integrations in API gateway

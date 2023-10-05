@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11508
-- when: 2023-10-05T21:21:34Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 11509
+- when: 2023-10-05T22:44:39Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix leave balance double-decrement after incident review
-- checksum: 1fb6c7905ce6fea744081cc6cf3886abecb11cb41d495c14a92951c8b215b02d
+- kind: feat
+- message: Add API key management for integrations in API gateway
+- checksum: b95bb8af53a624fb7fe7718c1bf4d21c2eada4ddc7ec61b50875328acf36ba1f
