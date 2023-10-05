@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11497
-- when: 2023-10-05T14:36:57Z
+- commit_index: 11498
+- when: 2023-10-05T14:45:00Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix soft-deleted customers appearing in search behind feature flag
-- checksum: e2e47e7d354a6e41e6539d7825c9dfe42bb9bdd4b68299f5523cb7a21c843139
+- kind: test
+- message: test: Add contract validation schema tests with better error codes
+- checksum: cec02dcbe24dd86c1db8ec7bd224b7a6990a301de7bec978d11854fe29bcb40b
