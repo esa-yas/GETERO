@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11484
-- when: 2023-10-05T08:23:21Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 11485
+- when: 2023-10-05T08:48:34Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: security
-- message: Validate webhook secret length requirements
-- checksum: 41e16ab4f6cead4bfe89d9cb79d7d720be1114a43dd41044dcc7987079b9a2d6
+- kind: refactor
+- message: refactor: Refactor CRM repositories for tenant scoping (#3485)
+- checksum: 6208ddb9a947274b68bbc8d9a8c2f630a4415260f546b8462e1926465cd03130
