@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11503
-- when: 2023-10-05T20:05:40Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 11504
+- when: 2023-10-05T20:37:14Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add assignment submission flow across packages
-- checksum: 498aacf9af125cbc3a897f104006e38ebd2214c9d022878f2699a717b1a24a2b
+- kind: docs
+- message: docs: Update API docs for project time entries for multi-tenant path
+- checksum: 5ec2fd56a6a6a3516758343ab5452ed68888d0cc248c6632a01649b3ca655fad
