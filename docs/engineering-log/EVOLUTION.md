@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11476 / 37897
+Progress: 11477 / 37897
 
-- `2023-10-03T18:23:43Z` — **Theo Martin**: test: Add integration tests for lead conversion behind feature flag
 - `2023-10-03T18:43:05Z` — **Theo Martin**: fix: Fix file upload MIME allowlist bypass for multi-tenant path
 - `2023-10-03T19:40:46Z` — **Ava Chen**: Fix soft-deleted customers appearing in search
 - `2023-10-03T19:50:16Z` — **Noah Okonkwo**: fix: Fix file upload MIME allowlist bypass
@@ -44,3 +43,4 @@ Progress: 11476 / 37897
 - `2023-10-04T20:50:05Z` — **Leo Petrov**: Add sales pipeline and stage transitions
 - `2023-10-04T20:56:51Z` — **Leo Petrov**: Add task comments and mentions across packages
 - `2023-10-04T21:30:06Z` — **Amira Hassan**: Add certificate issuance records with better error codes
+- `2023-10-05T01:43:39Z` — **Ava Chen**: perf: Optimize customer search query performance (#3477)
