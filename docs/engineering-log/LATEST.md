@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11479
-- when: 2023-10-05T04:13:33Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 11480
+- when: 2023-10-05T06:45:56Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix WebSocket reconnect storm on mobile networks for multi-tenant path
-- checksum: 8dca44a0d4d064f0934a488c675239786204307443566c448a32d0eeb45aa817
+- kind: refactor
+- message: refactor: Reorganize Fastify plugin registration order across packages
+- checksum: b19a49cc98f819d9e299abb0f3d6d3b2d7b0c8ea8adc9856b76ae4f0a272086a
