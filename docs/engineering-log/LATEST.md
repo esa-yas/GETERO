@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11482
-- when: 2023-10-05T07:51:45Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 11483
+- when: 2023-10-05T08:07:54Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: feat
-- message: Add lesson progress tracking after incident review
-- checksum: e46c52abd615083fbf50f35a7bdd9c85e5ac1fba5f7e92cbf02ae9a486aea2a0
+- kind: test
+- message: test: Add leave approval workflow tests for multi-tenant path
+- checksum: 79e6fe6360bd869dc22ba2bafe2c8ca72feeb936a66f62bab35179aabb098c88
