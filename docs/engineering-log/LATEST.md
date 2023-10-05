@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11486
-- when: 2023-10-05T08:50:19Z
+- commit_index: 11487
+- when: 2023-10-05T08:58:59Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix CRM search pagination total count after incident review
-- checksum: e7f7346d07647b20f19e774d58f8f625582894e36e3ba2b367824dde27d3938d
+- kind: perf
+- message: perf: Improve database indexing strategy for CRM behind feature flag
+- checksum: aef00e2869c40725b1845ca981ed63e1aba1656445c6a1b9bc83a9565e24ee56
