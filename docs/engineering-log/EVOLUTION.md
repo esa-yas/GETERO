@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11488 / 37897
+Progress: 11489 / 37897
 
-- `2023-10-04T04:40:34Z` — **Jonah Blake**: Batch notification inserts for burst events (#3449)
 - `2023-10-04T05:27:24Z` — **Diego Alvarez**: test: Add integration tests for lead conversion
 - `2023-10-04T06:54:14Z` — **Leo Petrov**: feat: Add instructor dashboard aggregate queries
 - `2023-10-04T06:54:44Z` — **Sofia Park**: Bump Fastify and security-related plugins
@@ -44,3 +43,4 @@ Progress: 11488 / 37897
 - `2023-10-05T08:50:19Z` — **Hannah Lind**: Fix CRM search pagination total count after incident review
 - `2023-10-05T08:58:59Z` — **Hannah Lind**: perf: Improve database indexing strategy for CRM behind feature flag
 - `2023-10-05T09:42:34Z` — **Marcus Webb**: fix: Fix leave balance double-decrement after incident review
+- `2023-10-05T12:28:35Z` — **Kai Nakamura**: Optimize customer search query performance behind feature flag
