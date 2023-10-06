@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11538
-- when: 2023-10-06T23:20:25Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 11539
+- when: 2023-10-06T23:41:29Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add performance review cycle entities
-- checksum: 6f51b19754b81c89ef860b0cf2bff70ca75e8c358d204630be5cf46a093f4476
+- kind: fix
+- message: Fix leave balance double-decrement (#3539)
+- checksum: 9d48d290c20f249f096bb3431f02ff63414eb175ea263b7faeb9ae735627a531
