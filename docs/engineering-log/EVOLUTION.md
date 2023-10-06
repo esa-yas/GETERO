@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11536 / 37897
+Progress: 11537 / 37897
 
-- `2023-10-05T14:36:57Z` — **Diego Alvarez**: Fix soft-deleted customers appearing in search behind feature flag
 - `2023-10-05T14:45:00Z` — **Diego Alvarez**: test: Add contract validation schema tests with better error codes
 - `2023-10-05T15:25:34Z` — **Ava Chen**: perf: Add covering indexes for task board queries
 - `2023-10-05T17:38:38Z` — **Riley Brooks**: perf: Optimize customer search query performance
@@ -44,3 +43,4 @@ Progress: 11536 / 37897
 - `2023-10-06T17:01:20Z` — **Amira Hassan**: fix: Fix CRM search pagination total count
 - `2023-10-06T17:51:20Z` — **Sofia Park**: chore: Refresh seed data for demo organization with better error codes
 - `2023-10-06T20:08:47Z` — **Sofia Park**: feat: Add opportunity amount forecasting fields
+- `2023-10-06T20:15:10Z` — **Priya Nair**: chore: Upgrade Prisma and regenerate client across packages
