@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11526 / 37897
+Progress: 11527 / 37897
 
-- `2023-10-05T08:58:59Z` — **Hannah Lind**: perf: Improve database indexing strategy for CRM behind feature flag
 - `2023-10-05T09:42:34Z` — **Marcus Webb**: fix: Fix leave balance double-decrement after incident review
 - `2023-10-05T12:28:35Z` — **Kai Nakamura**: Optimize customer search query performance behind feature flag
 - `2023-10-05T12:48:51Z` — **Kai Nakamura**: perf: Optimize customer search query performance after incident review
@@ -44,3 +43,4 @@ Progress: 11526 / 37897
 - `2023-10-06T12:00:09Z` — **Kai Nakamura**: Fix CRM search pagination total count
 - `2023-10-06T13:25:47Z` — **Jonah Blake**: refactor: Reorganize Fastify plugin registration order behind feature flag
 - `2023-10-06T13:37:18Z` — **Priya Nair**: test: Add contract validation schema tests (#3526)
+- `2023-10-06T14:00:07Z` — **Diego Alvarez**: Add attendance clock-in/out endpoints in API gateway

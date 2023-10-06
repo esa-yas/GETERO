@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11526
-- when: 2023-10-06T13:37:18Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 11527
+- when: 2023-10-06T14:00:07Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add contract validation schema tests (#3526)
-- checksum: fdd41fa1496050799a777617279d0756ad08a06eac0ef768c507aace33ce3098
+- kind: feat
+- message: Add attendance clock-in/out endpoints in API gateway
+- checksum: d422b5a9c5ea3324d42304c40cad6fb3e3bf8afc60e159b1775e3eb958eaad38
