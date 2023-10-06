@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11527
-- when: 2023-10-06T14:00:07Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 11528
+- when: 2023-10-06T14:10:09Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
 - kind: feat
-- message: Add attendance clock-in/out endpoints in API gateway
-- checksum: d422b5a9c5ea3324d42304c40cad6fb3e3bf8afc60e159b1775e3eb958eaad38
+- message: feat: Add LMS course and lesson schema across packages
+- checksum: 9337d862f114e7f02f7d84e03b788acb37e3cb0f6404f7a86da0774ca4c9c08f
