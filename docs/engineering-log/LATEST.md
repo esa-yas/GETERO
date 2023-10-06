@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11512
-- when: 2023-10-06T05:18:14Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 11513
+- when: 2023-10-06T06:04:37Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: security
-- message: Validate webhook secret length requirements behind feature flag
-- checksum: 7572af77a2f541713065c4205f9d09398b3a6bf89585a8df7911b9633649f7e6
+- kind: refactor
+- message: Simplify LMS progress calculation pipeline
+- checksum: 6c71cf5535813bb4971cef2b522ac8a31c17a959a8d7947e309ab1bcf44a209c
