@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11535 / 37897
+Progress: 11536 / 37897
 
-- `2023-10-05T13:40:11Z` — **Hannah Lind**: refactor: Reorganize Fastify plugin registration order
 - `2023-10-05T14:36:57Z` — **Diego Alvarez**: Fix soft-deleted customers appearing in search behind feature flag
 - `2023-10-05T14:45:00Z` — **Diego Alvarez**: test: Add contract validation schema tests with better error codes
 - `2023-10-05T15:25:34Z` — **Ava Chen**: perf: Add covering indexes for task board queries
@@ -44,3 +43,4 @@ Progress: 11535 / 37897
 - `2023-10-06T16:55:10Z` — **Theo Martin**: Add LMS course and lesson schema
 - `2023-10-06T17:01:20Z` — **Amira Hassan**: fix: Fix CRM search pagination total count
 - `2023-10-06T17:51:20Z` — **Sofia Park**: chore: Refresh seed data for demo organization with better error codes
+- `2023-10-06T20:08:47Z` — **Sofia Park**: feat: Add opportunity amount forecasting fields
