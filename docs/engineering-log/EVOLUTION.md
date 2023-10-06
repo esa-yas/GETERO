@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11513 / 37897
+Progress: 11514 / 37897
 
-- `2023-10-04T20:50:05Z` — **Leo Petrov**: Add sales pipeline and stage transitions
 - `2023-10-04T20:56:51Z` — **Leo Petrov**: Add task comments and mentions across packages
 - `2023-10-04T21:30:06Z` — **Amira Hassan**: Add certificate issuance records with better error codes
 - `2023-10-05T01:43:39Z` — **Ava Chen**: perf: Optimize customer search query performance (#3477)
@@ -44,3 +43,4 @@ Progress: 11513 / 37897
 - `2023-10-06T00:45:47Z` — **Diego Alvarez**: Add project kanban move regression tests
 - `2023-10-06T05:18:14Z` — **Diego Alvarez**: Validate webhook secret length requirements behind feature flag
 - `2023-10-06T06:04:37Z` — **Hannah Lind**: Simplify LMS progress calculation pipeline
+- `2023-10-06T06:42:42Z` — **Jonah Blake**: feat: Add LMS course and lesson schema

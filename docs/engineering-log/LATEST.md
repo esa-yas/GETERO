@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11513
-- when: 2023-10-06T06:04:37Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 11514
+- when: 2023-10-06T06:42:42Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: refactor
-- message: Simplify LMS progress calculation pipeline
-- checksum: 6c71cf5535813bb4971cef2b522ac8a31c17a959a8d7947e309ab1bcf44a209c
+- kind: feat
+- message: feat: Add LMS course and lesson schema
+- checksum: 0d50c1348d4d04ea6ff2dde69b5cea665bcdf138b16f32d0284abaea27b86d15
