@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11528
-- when: 2023-10-06T14:10:09Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 11529
+- when: 2023-10-06T14:20:51Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add LMS course and lesson schema across packages
-- checksum: 9337d862f114e7f02f7d84e03b788acb37e3cb0f6404f7a86da0774ca4c9c08f
+- kind: fix
+- message: Fix WebSocket reconnect storm on mobile networks
+- checksum: a96a8ee2ce3b5be4a1fbd5e16ed868a0a2a46a51fbd29d71fa6f0454b7cf7cb9
