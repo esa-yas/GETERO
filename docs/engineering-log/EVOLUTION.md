@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11524 / 37897
+Progress: 11525 / 37897
 
-- `2023-10-05T08:48:34Z` — **Amira Hassan**: refactor: Refactor CRM repositories for tenant scoping (#3485)
 - `2023-10-05T08:50:19Z` — **Hannah Lind**: Fix CRM search pagination total count after incident review
 - `2023-10-05T08:58:59Z` — **Hannah Lind**: perf: Improve database indexing strategy for CRM behind feature flag
 - `2023-10-05T09:42:34Z` — **Marcus Webb**: fix: Fix leave balance double-decrement after incident review
@@ -44,3 +43,4 @@ Progress: 11524 / 37897
 - `2023-10-06T10:55:50Z` — **Hannah Lind**: fix: Fix WebSocket reconnect storm on mobile networks
 - `2023-10-06T11:34:29Z` — **Theo Martin**: feat: Add CRM customer profile model
 - `2023-10-06T12:00:09Z` — **Kai Nakamura**: Fix CRM search pagination total count
+- `2023-10-06T13:25:47Z` — **Jonah Blake**: refactor: Reorganize Fastify plugin registration order behind feature flag

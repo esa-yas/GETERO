@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11524
-- when: 2023-10-06T12:00:09Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 11525
+- when: 2023-10-06T13:25:47Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix CRM search pagination total count
-- checksum: 020fb2edd7c7cd3e14519e6a33db8795ffc4ad9555bbd9287f6cba0f11545237
+- kind: refactor
+- message: refactor: Reorganize Fastify plugin registration order behind feature flag
+- checksum: d0e34c9373c03819d21bff54de076cfd6bbd99ac3721bcf1191a9c7c9314a950
