@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11510
-- when: 2023-10-06T00:33:25Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 11511
+- when: 2023-10-06T00:45:47Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: feat
-- message: Add file attachment metadata model for multi-tenant path
-- checksum: d65647e0d3fb3e6c99f326d30face3f0902c7d828288c7f1a11319d00660dbd2
+- kind: test
+- message: Add project kanban move regression tests
+- checksum: d6b251121ec6092100de9a6a3105093a111c59b102a44688f3dff19a7a2a752f
