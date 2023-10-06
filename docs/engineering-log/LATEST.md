@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11522
-- when: 2023-10-06T10:55:50Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 11523
+- when: 2023-10-06T11:34:29Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix WebSocket reconnect storm on mobile networks
-- checksum: 2c68988980ab9112b818ebc9d4bdc6c1ac9912864fd821c98f69a0d8bf742910
+- kind: feat
+- message: feat: Add CRM customer profile model
+- checksum: 1fd8fe2ccc123993fdb061002b71f37f96b4bc6910bbdd1fd37eb96d9852e859
