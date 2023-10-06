@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11521
-- when: 2023-10-06T09:32:26Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 11522
+- when: 2023-10-06T10:55:50Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: test
-- message: test: Expand CRM customer search unit tests
-- checksum: 8a49fd64530c4f8688ab6c00985da9b21ec1e69a0c97ba43bf1d2f402389b6d4
+- kind: fix
+- message: fix: Fix WebSocket reconnect storm on mobile networks
+- checksum: 2c68988980ab9112b818ebc9d4bdc6c1ac9912864fd821c98f69a0d8bf742910
