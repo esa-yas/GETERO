@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11514
-- when: 2023-10-06T06:42:42Z
+- commit_index: 11515
+- when: 2023-10-06T06:52:35Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add LMS course and lesson schema
-- checksum: 0d50c1348d4d04ea6ff2dde69b5cea665bcdf138b16f32d0284abaea27b86d15
+- message: Add skills taxonomy and employee skills behind feature flag
+- checksum: fe7ade520158ed40e57e0f6296cd39e9b24bb375ad7322045395185c04a641d5
