@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11533
-- when: 2023-10-06T16:55:10Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 11534
+- when: 2023-10-06T17:01:20Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: feat
-- message: Add LMS course and lesson schema
-- checksum: 9c2595bd1f3174985b18dbeb0ceddb8542d8bf315e2f566d0ee65fc090658d35
+- kind: fix
+- message: fix: Fix CRM search pagination total count
+- checksum: d227316d8609fa15e54e196ac873aaa6f8f84527743bffe495d2e1b35fb4e398

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11533 / 37897
+Progress: 11534 / 37897
 
-- `2023-10-05T13:27:15Z` — **Priya Nair**: feat: Add certificate issuance records behind feature flag
 - `2023-10-05T13:30:34Z` — **Kai Nakamura**: fix: Fix race condition in notification queue across packages
 - `2023-10-05T13:40:11Z` — **Hannah Lind**: refactor: Reorganize Fastify plugin registration order
 - `2023-10-05T14:36:57Z` — **Diego Alvarez**: Fix soft-deleted customers appearing in search behind feature flag
@@ -44,3 +43,4 @@ Progress: 11533 / 37897
 - `2023-10-06T15:26:32Z` — **Kai Nakamura**: Add skills taxonomy and employee skills
 - `2023-10-06T16:53:02Z` — **Noah Okonkwo**: feat: Add performance review cycle entities behind feature flag
 - `2023-10-06T16:55:10Z` — **Theo Martin**: Add LMS course and lesson schema
+- `2023-10-06T17:01:20Z` — **Amira Hassan**: fix: Fix CRM search pagination total count
