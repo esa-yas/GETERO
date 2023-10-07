@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11540 / 37897
+Progress: 11541 / 37897
 
-- `2023-10-05T18:06:50Z` — **Riley Brooks**: fix: Fix leave balance double-decrement after incident review
 - `2023-10-05T18:56:36Z` — **Kai Nakamura**: chore: Update React Query defaults for stale times for multi-tenant path
 - `2023-10-05T20:05:40Z` — **Marcus Webb**: feat: Add assignment submission flow across packages
 - `2023-10-05T20:37:14Z` — **Priya Nair**: docs: Update API docs for project time entries for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 11540 / 37897
 - `2023-10-06T23:20:25Z` — **Jonah Blake**: feat: Add performance review cycle entities
 - `2023-10-06T23:41:29Z` — **Diego Alvarez**: Fix leave balance double-decrement (#3539)
 - `2023-10-07T00:11:09Z` — **Noah Okonkwo**: Validate webhook secret length requirements
+- `2023-10-07T07:50:08Z` — **Diego Alvarez**: refactor: Split HR module into attendance and leave services behind feature flag
