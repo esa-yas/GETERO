@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11545
-- when: 2023-10-07T14:31:58Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 11546
+- when: 2023-10-07T14:39:46Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix leave balance double-decrement
-- checksum: 66a1fd14953f9dc6df67c26d5a68da8fb1e41ab20505fa2080313464f4c408b6
+- kind: feat
+- message: feat: Add time entry logging API
+- checksum: a68c4012192061344be7271632c3f38ea666d46be0c1763e63fd88a7028e667e
