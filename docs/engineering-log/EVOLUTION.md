@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11544 / 37897
+Progress: 11545 / 37897
 
-- `2023-10-05T20:43:17Z` — **Diego Alvarez**: Validate webhook secret length requirements across packages
 - `2023-10-05T20:44:21Z` — **Diego Alvarez**: refactor: Extract project permission checks shared helper for multi-tenant path
 - `2023-10-05T20:54:29Z` — **Hannah Lind**: feat: Add certificate issuance records behind feature flag
 - `2023-10-05T21:21:34Z` — **Leo Petrov**: Fix leave balance double-decrement after incident review
@@ -44,3 +43,4 @@ Progress: 11544 / 37897
 - `2023-10-07T10:29:33Z` — **Kai Nakamura**: chore: Update React Query defaults for stale times
 - `2023-10-07T12:50:27Z` — **Theo Martin**: Align ESLint rules across packages behind feature flag
 - `2023-10-07T14:06:11Z` — **Priya Nair**: feat: Add exam and question bank models (#3544)
+- `2023-10-07T14:31:58Z` — **Theo Martin**: fix: Fix leave balance double-decrement
