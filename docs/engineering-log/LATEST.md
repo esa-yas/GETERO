@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11541
-- when: 2023-10-07T07:50:08Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 11542
+- when: 2023-10-07T10:29:33Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Split HR module into attendance and leave services behind feature flag
-- checksum: cd64a06151502c8167eefe01d940d28b94a50bfd677334aef93f9081d752e18e
+- kind: chore
+- message: chore: Update React Query defaults for stale times
+- checksum: b93d66b8a4154b3fd1e5509dabf47487d1a108c62b28b51d7c62679d6eb07cef
