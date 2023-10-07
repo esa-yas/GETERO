@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11548 / 37897
+Progress: 11549 / 37897
 
-- `2023-10-05T22:44:39Z` — **Jonah Blake**: Add API key management for integrations in API gateway
 - `2023-10-06T00:33:25Z` — **Ava Chen**: Add file attachment metadata model for multi-tenant path
 - `2023-10-06T00:45:47Z` — **Diego Alvarez**: Add project kanban move regression tests
 - `2023-10-06T05:18:14Z` — **Diego Alvarez**: Validate webhook secret length requirements behind feature flag
@@ -44,3 +43,4 @@ Progress: 11548 / 37897
 - `2023-10-07T14:39:46Z` — **Marcus Webb**: feat: Add time entry logging API
 - `2023-10-07T15:53:37Z` — **Marcus Webb**: Add certificate issuance records in API gateway
 - `2023-10-07T16:29:31Z` — **Marcus Webb**: Add project kanban move regression tests across packages
+- `2023-10-07T17:15:47Z` — **Grace Osei**: Refactor CRM repositories for tenant scoping
