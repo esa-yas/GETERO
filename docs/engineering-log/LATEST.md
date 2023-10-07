@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11539
-- when: 2023-10-06T23:41:29Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 11540
+- when: 2023-10-07T00:11:09Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix leave balance double-decrement (#3539)
-- checksum: 9d48d290c20f249f096bb3431f02ff63414eb175ea263b7faeb9ae735627a531
+- kind: security
+- message: Validate webhook secret length requirements
+- checksum: dc842ada8b7b4929bae2e308ad6a51c1098f145158e9a430a534e728180061d9
