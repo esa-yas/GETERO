@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11542 / 37897
+Progress: 11543 / 37897
 
-- `2023-10-05T20:05:40Z` — **Marcus Webb**: feat: Add assignment submission flow across packages
 - `2023-10-05T20:37:14Z` — **Priya Nair**: docs: Update API docs for project time entries for multi-tenant path
 - `2023-10-05T20:43:17Z` — **Diego Alvarez**: Validate webhook secret length requirements across packages
 - `2023-10-05T20:44:21Z` — **Diego Alvarez**: refactor: Extract project permission checks shared helper for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 11542 / 37897
 - `2023-10-07T00:11:09Z` — **Noah Okonkwo**: Validate webhook secret length requirements
 - `2023-10-07T07:50:08Z` — **Diego Alvarez**: refactor: Split HR module into attendance and leave services behind feature flag
 - `2023-10-07T10:29:33Z` — **Kai Nakamura**: chore: Update React Query defaults for stale times
+- `2023-10-07T12:50:27Z` — **Theo Martin**: Align ESLint rules across packages behind feature flag
