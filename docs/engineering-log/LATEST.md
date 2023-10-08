@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11551
-- when: 2023-10-07T18:50:14Z
+- commit_index: 11552
+- when: 2023-10-08T07:42:44Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: security
-- message: security: Add signed URL pattern for file downloads
-- checksum: 6ae35c80f1c7f55c3c99c89d9044945e75ec40452d8b0674da097e5a16f20771
+- kind: refactor
+- message: refactor: Reorganize Fastify plugin registration order in API gateway
+- checksum: 4718ab98876201aff5e0cd7bc11111e20413d3b56bacba72b4d7d6322db35bcf
