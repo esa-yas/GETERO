@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11555
-- when: 2023-10-08T11:01:27Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 11556
+- when: 2023-10-08T11:06:21Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: feat
-- message: Add skills taxonomy and employee skills after incident review
-- checksum: 0f2803b0779a8b1b88218ccf8fefc10f0557fb8db41cc8ef7b715a771ea862fb
+- kind: test
+- message: test: Add leave approval workflow tests
+- checksum: 2b7f09495296e442baeda22946a65ae8f62b2bb8d78db2388ad9a3fc0ec1ac21
