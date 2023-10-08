@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11560
-- when: 2023-10-08T14:59:17Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 11561
+- when: 2023-10-08T17:37:30Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix race condition in notification queue
-- checksum: 407c267e23c82207562a9e4e47e8564c4719909e03836379ea3b9b8c25b75e68
+- kind: security
+- message: security: Audit log permission grant/revoke events for multi-tenant path
+- checksum: 8e6294238fe4f051be765f515eaab80c0363155da4b5dffb288b94532bd1cbf5
