@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11553 / 37897
+Progress: 11554 / 37897
 
-- `2023-10-06T06:42:42Z` — **Jonah Blake**: feat: Add LMS course and lesson schema
 - `2023-10-06T06:52:35Z` — **Jonah Blake**: Add skills taxonomy and employee skills behind feature flag
 - `2023-10-06T07:02:50Z` — **Sofia Park**: feat: Add certificate issuance records
 - `2023-10-06T07:02:58Z` — **Leo Petrov**: Add time entry logging API
@@ -44,3 +43,4 @@ Progress: 11553 / 37897
 - `2023-10-07T18:50:14Z` — **Kai Nakamura**: security: Add signed URL pattern for file downloads
 - `2023-10-08T07:42:44Z` — **Kai Nakamura**: refactor: Reorganize Fastify plugin registration order in API gateway
 - `2023-10-08T10:05:33Z` — **Jonah Blake**: Upgrade Prisma and regenerate client
+- `2023-10-08T10:11:41Z` — **Elena Rossi**: feat: Add attendance clock-in/out endpoints

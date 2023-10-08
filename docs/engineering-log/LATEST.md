@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11553
-- when: 2023-10-08T10:05:33Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 11554
+- when: 2023-10-08T10:11:41Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: chore
-- message: Upgrade Prisma and regenerate client
-- checksum: b21edc92f7d4f2ee47b4fde5b8dc9078966550e9c874019c6b30c11bd72dd4d7
+- kind: feat
+- message: feat: Add attendance clock-in/out endpoints
+- checksum: 7049479c1776ba45a48dabfc9a5ebf9a243feb332821508f2c0d8c4fda138202
