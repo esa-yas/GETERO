@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11557
-- when: 2023-10-08T11:13:36Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 11558
+- when: 2023-10-08T12:41:38Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: test
-- message: Add leave approval workflow tests across packages
-- checksum: 39ce945ecea6f42f2523cb041029ac21743d73a762ad5b2b8fed0f3230edd9c7
+- kind: feat
+- message: feat: Add lesson progress tracking
+- checksum: 1b56dbad58c5cb115defee0687f4c617b948fdf0c9e63bba03b5d9327ec64236
