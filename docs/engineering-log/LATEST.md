@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11561
-- when: 2023-10-08T17:37:30Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 11562
+- when: 2023-10-08T18:08:45Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: security
-- message: security: Audit log permission grant/revoke events for multi-tenant path
-- checksum: 8e6294238fe4f051be765f515eaab80c0363155da4b5dffb288b94532bd1cbf5
+- kind: feat
+- message: feat: Add milestone tracking for projects for multi-tenant path
+- checksum: 960c8245f510cc373974e36dd4a1c674c4d8311476b9084118d321f5d9730f6a
