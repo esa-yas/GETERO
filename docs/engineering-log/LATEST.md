@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11552
-- when: 2023-10-08T07:42:44Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 11553
+- when: 2023-10-08T10:05:33Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Reorganize Fastify plugin registration order in API gateway
-- checksum: 4718ab98876201aff5e0cd7bc11111e20413d3b56bacba72b4d7d6322db35bcf
+- kind: chore
+- message: Upgrade Prisma and regenerate client
+- checksum: b21edc92f7d4f2ee47b4fde5b8dc9078966550e9c874019c6b30c11bd72dd4d7
