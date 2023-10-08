@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11558
-- when: 2023-10-08T12:41:38Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 11559
+- when: 2023-10-08T14:08:38Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add lesson progress tracking
-- checksum: 1b56dbad58c5cb115defee0687f4c617b948fdf0c9e63bba03b5d9327ec64236
+- kind: docs
+- message: docs: Document LMS certificate generation rules with better error codes
+- checksum: cc5a32b9ffbe26c7387feaa7be4a3fcd0f5598bb1cf6cad8e35bdba2889ca99a
