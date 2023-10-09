@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11599 / 37897
+Progress: 11600 / 37897
 
-- `2023-10-08T14:59:17Z` — **Sofia Park**: fix: Fix race condition in notification queue
 - `2023-10-08T17:37:30Z` — **Marcus Webb**: security: Audit log permission grant/revoke events for multi-tenant path
 - `2023-10-08T18:08:45Z` — **Noah Okonkwo**: feat: Add milestone tracking for projects for multi-tenant path
 - `2023-10-08T20:56:09Z` — **Riley Brooks**: fix: Fix task assignee unique constraint clash behind feature flag
@@ -44,3 +43,4 @@ Progress: 11599 / 37897
 - `2023-10-09T18:37:55Z` — **Riley Brooks**: perf: Batch notification inserts for burst events
 - `2023-10-09T18:39:30Z` — **Riley Brooks**: feat: Add time entry logging API for multi-tenant path
 - `2023-10-09T18:55:32Z` — **Sofia Park**: Add contract validation schema tests
+- `2023-10-09T20:12:22Z` — **Sofia Park**: Update React Query defaults for stale times
