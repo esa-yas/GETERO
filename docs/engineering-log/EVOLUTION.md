@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11587 / 37897
+Progress: 11588 / 37897
 
-- `2023-10-07T16:29:31Z` — **Marcus Webb**: Add project kanban move regression tests across packages
 - `2023-10-07T17:15:47Z` — **Grace Osei**: Refactor CRM repositories for tenant scoping
 - `2023-10-07T17:39:27Z` — **Grace Osei**: feat: Add Kanban column configuration per project in API gateway
 - `2023-10-07T18:50:14Z` — **Kai Nakamura**: security: Add signed URL pattern for file downloads
@@ -44,3 +43,4 @@ Progress: 11587 / 37897
 - `2023-10-09T14:30:17Z` — **Theo Martin**: perf: Add covering indexes for task board queries
 - `2023-10-09T14:53:45Z` — **Priya Nair**: refactor: Refactor CRM repositories for tenant scoping
 - `2023-10-09T16:24:15Z` — **Riley Brooks**: Update API docs for project time entries for multi-tenant path
+- `2023-10-09T16:49:38Z` — **Riley Brooks**: fix: Fix exam attempt score rounding behind feature flag
