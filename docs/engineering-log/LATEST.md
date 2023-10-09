@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11567
-- when: 2023-10-09T07:50:05Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 11568
+- when: 2023-10-09T08:19:53Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
 - kind: fix
-- message: fix: Fix pipeline stage reorder off-by-one
-- checksum: 4c15dcaeb2e171424ddcb603b1b55ea87e4a1ce1020a6411d2a066d510e17677
+- message: fix: Fix WebSocket reconnect storm on mobile networks
+- checksum: 1ce5f520fa772d271baec3c2a5fe0f665fd0e7116f217ceef3486346944b7240
