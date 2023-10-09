@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11595
-- when: 2023-10-09T18:06:31Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 11596
+- when: 2023-10-09T18:12:13Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Upgrade Prisma and regenerate client
-- checksum: fcb6b91f97f57f66e448f48ff24a9d4dd463941023327ac55ca7fa0c08b0738a
+- kind: fix
+- message: fix: Fix WebSocket reconnect storm on mobile networks with better error codes
+- checksum: 4d0a6ff5930e2ba8a3382493ff786fe91ee1c25f36554d804d555148aaa7f409
