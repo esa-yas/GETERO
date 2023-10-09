@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11602 / 37897
+Progress: 11603 / 37897
 
-- `2023-10-08T20:56:09Z` — **Riley Brooks**: fix: Fix task assignee unique constraint clash behind feature flag
 - `2023-10-09T00:23:28Z` — **Leo Petrov**: Refactor CRM repositories for tenant scoping behind feature flag
 - `2023-10-09T05:46:44Z` — **Elena Rossi**: perf: Batch notification inserts for burst events in API gateway
 - `2023-10-09T07:43:14Z` — **Elena Rossi**: Batch notification inserts for burst events behind feature flag
@@ -44,3 +43,4 @@ Progress: 11602 / 37897
 - `2023-10-09T20:12:22Z` — **Sofia Park**: Update React Query defaults for stale times
 - `2023-10-09T20:23:04Z` — **Grace Osei**: test: Add contract validation schema tests
 - `2023-10-09T20:27:38Z` — **Kai Nakamura**: Cache dashboard KPI partial aggregates behind feature flag
+- `2023-10-09T21:19:32Z` — **Grace Osei**: Add deal tracking activity timeline for multi-tenant path
