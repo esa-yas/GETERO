@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11596 / 37897
+Progress: 11597 / 37897
 
-- `2023-10-08T11:13:36Z` — **Kai Nakamura**: Add leave approval workflow tests across packages
 - `2023-10-08T12:41:38Z` — **Ava Chen**: feat: Add lesson progress tracking
 - `2023-10-08T14:08:38Z` — **Sofia Park**: docs: Document LMS certificate generation rules with better error codes
 - `2023-10-08T14:59:17Z` — **Sofia Park**: fix: Fix race condition in notification queue
@@ -44,3 +43,4 @@ Progress: 11596 / 37897
 - `2023-10-09T17:59:50Z` — **Hannah Lind**: test: Add integration tests for lead conversion in API gateway
 - `2023-10-09T18:06:31Z` — **Priya Nair**: chore: Upgrade Prisma and regenerate client
 - `2023-10-09T18:12:13Z` — **Riley Brooks**: fix: Fix WebSocket reconnect storm on mobile networks with better error codes
+- `2023-10-09T18:37:55Z` — **Riley Brooks**: perf: Batch notification inserts for burst events
