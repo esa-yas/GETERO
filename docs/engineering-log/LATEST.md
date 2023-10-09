@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11563
-- when: 2023-10-08T20:56:09Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 11564
+- when: 2023-10-09T00:23:28Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix task assignee unique constraint clash behind feature flag
-- checksum: da5cd6dce1061b46bf693a75581625630a46430afc9ea13ba8200c25c1168ff6
+- kind: refactor
+- message: Refactor CRM repositories for tenant scoping behind feature flag
+- checksum: 8e590d1b9adee95f76e36945d3421824d865ea49dc1fd3bb7cac1dbc233b60c9

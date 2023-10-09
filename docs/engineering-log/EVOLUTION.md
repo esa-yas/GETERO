@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11563 / 37897
+Progress: 11564 / 37897
 
-- `2023-10-06T12:00:09Z` — **Kai Nakamura**: Fix CRM search pagination total count
 - `2023-10-06T13:25:47Z` — **Jonah Blake**: refactor: Reorganize Fastify plugin registration order behind feature flag
 - `2023-10-06T13:37:18Z` — **Priya Nair**: test: Add contract validation schema tests (#3526)
 - `2023-10-06T14:00:07Z` — **Diego Alvarez**: Add attendance clock-in/out endpoints in API gateway
@@ -44,3 +43,4 @@ Progress: 11563 / 37897
 - `2023-10-08T17:37:30Z` — **Marcus Webb**: security: Audit log permission grant/revoke events for multi-tenant path
 - `2023-10-08T18:08:45Z` — **Noah Okonkwo**: feat: Add milestone tracking for projects for multi-tenant path
 - `2023-10-08T20:56:09Z` — **Riley Brooks**: fix: Fix task assignee unique constraint clash behind feature flag
+- `2023-10-09T00:23:28Z` — **Leo Petrov**: Refactor CRM repositories for tenant scoping behind feature flag
