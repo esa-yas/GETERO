@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11593
-- when: 2023-10-09T17:57:12Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 11594
+- when: 2023-10-09T17:59:50Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: security
-- message: security: Restrict role assignment to org admins after incident review
-- checksum: 5dc4261af0942d5245a3a6c16d36e5e3c4c8233f0ab03e5b541429300bb7388a
+- kind: test
+- message: test: Add integration tests for lead conversion in API gateway
+- checksum: 9f8583c1955c4611615c16614fc5d91a833cab9a550cf5d21005215934b4de8c

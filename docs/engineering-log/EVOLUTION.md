@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11593 / 37897
+Progress: 11594 / 37897
 
-- `2023-10-08T10:11:41Z` — **Elena Rossi**: feat: Add attendance clock-in/out endpoints
 - `2023-10-08T11:01:27Z` — **Noah Okonkwo**: Add skills taxonomy and employee skills after incident review
 - `2023-10-08T11:06:21Z` — **Marcus Webb**: test: Add leave approval workflow tests
 - `2023-10-08T11:13:36Z` — **Kai Nakamura**: Add leave approval workflow tests across packages
@@ -44,3 +43,4 @@ Progress: 11593 / 37897
 - `2023-10-09T17:52:19Z` — **Priya Nair**: fix: Fix file upload MIME allowlist bypass
 - `2023-10-09T17:54:12Z` — **Noah Okonkwo**: docs: Expand roadmap for education module epics across packages
 - `2023-10-09T17:57:12Z` — **Diego Alvarez**: security: Restrict role assignment to org admins after incident review
+- `2023-10-09T17:59:50Z` — **Hannah Lind**: test: Add integration tests for lead conversion in API gateway
