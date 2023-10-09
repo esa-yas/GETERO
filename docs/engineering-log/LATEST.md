@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11606
-- when: 2023-10-09T22:17:33Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 11607
+- when: 2023-10-09T23:52:56Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: feat
-- message: Add skills taxonomy and employee skills with better error codes
-- checksum: 4a21d63313535e6f64859b1a0c65ff718b18812f3c122dd2bb84bff9943d4f28
+- kind: perf
+- message: perf: Cache dashboard KPI partial aggregates (#3607)
+- checksum: 1233d1d4d2193ae76350ad62e6fcaec4c859fa62988bcac254ab436bb0e4f39c
