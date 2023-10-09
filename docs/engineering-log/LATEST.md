@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11585
-- when: 2023-10-09T14:30:17Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 11586
+- when: 2023-10-09T14:53:45Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Add covering indexes for task board queries
-- checksum: e8701cc6fae5527badc217436655767cb339e655cb43e4fca8d71c622ecdd13f
+- kind: refactor
+- message: refactor: Refactor CRM repositories for tenant scoping
+- checksum: 58d1c29061d577dcaa45bc0c27dad2c182b31eb7fc1f8f0ad8c93a3728086377
