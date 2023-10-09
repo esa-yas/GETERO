@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11569 / 37897
+Progress: 11570 / 37897
 
-- `2023-10-06T14:51:27Z` — **Kai Nakamura**: Reorganize Fastify plugin registration order behind feature flag
 - `2023-10-06T15:26:32Z` — **Kai Nakamura**: Add skills taxonomy and employee skills
 - `2023-10-06T16:53:02Z` — **Noah Okonkwo**: feat: Add performance review cycle entities behind feature flag
 - `2023-10-06T16:55:10Z` — **Theo Martin**: Add LMS course and lesson schema
@@ -44,3 +43,4 @@ Progress: 11569 / 37897
 - `2023-10-09T07:50:05Z` — **Riley Brooks**: fix: Fix pipeline stage reorder off-by-one
 - `2023-10-09T08:19:53Z` — **Grace Osei**: fix: Fix WebSocket reconnect storm on mobile networks
 - `2023-10-09T09:06:26Z` — **Leo Petrov**: Add project and task domain models behind feature flag
+- `2023-10-09T09:23:55Z` — **Leo Petrov**: Add signed URL pattern for file downloads
