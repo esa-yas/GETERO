@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11603
-- when: 2023-10-09T21:19:32Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 11604
+- when: 2023-10-09T22:05:01Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: feat
-- message: Add deal tracking activity timeline for multi-tenant path
-- checksum: 3932236d08558fff09dc18b48083f091ce60c260891a0a75db31d09c6c6b3dfd
+- kind: fix
+- message: Fix attendance timezone boundary after incident review
+- checksum: c5d72823d23afd20613fcf7dc4fa69475d3fb9123db844ec174da3185a56703d
