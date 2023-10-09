@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11566 / 37897
+Progress: 11567 / 37897
 
-- `2023-10-06T14:00:07Z` — **Diego Alvarez**: Add attendance clock-in/out endpoints in API gateway
 - `2023-10-06T14:10:09Z` — **Jonah Blake**: feat: Add LMS course and lesson schema across packages
 - `2023-10-06T14:20:51Z` — **Diego Alvarez**: Fix WebSocket reconnect storm on mobile networks
 - `2023-10-06T14:51:27Z` — **Kai Nakamura**: Reorganize Fastify plugin registration order behind feature flag
@@ -44,3 +43,4 @@ Progress: 11566 / 37897
 - `2023-10-09T00:23:28Z` — **Leo Petrov**: Refactor CRM repositories for tenant scoping behind feature flag
 - `2023-10-09T05:46:44Z` — **Elena Rossi**: perf: Batch notification inserts for burst events in API gateway
 - `2023-10-09T07:43:14Z` — **Elena Rossi**: Batch notification inserts for burst events behind feature flag
+- `2023-10-09T07:50:05Z` — **Riley Brooks**: fix: Fix pipeline stage reorder off-by-one
