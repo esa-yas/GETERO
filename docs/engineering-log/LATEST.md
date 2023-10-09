@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11572
-- when: 2023-10-09T10:23:05Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 11573
+- when: 2023-10-09T10:32:09Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Refresh seed data for demo organization (#3572)
-- checksum: 008fc0480235180746591a129b179223717455105a977ae3362a08856bc3e3a9
+- kind: security
+- message: security: Restrict role assignment to org admins (#3573)
+- checksum: 080dbed12ac10c01285da8c48417dc5b2fd89579b5d0f5fecc638659838fd896
