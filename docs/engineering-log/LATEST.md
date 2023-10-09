@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11570
-- when: 2023-10-09T09:23:55Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 11571
+- when: 2023-10-09T09:35:03Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: security
-- message: Add signed URL pattern for file downloads
-- checksum: 3afbfdcef87cf0b2f410699cd05bdc6bd2ae91a71157bea0625da7378e8860ad
+- kind: test
+- message: Add leave approval workflow tests
+- checksum: bf2646fd9ca0be1d5c0ebb85951df37dd6e6f3817bfb44c12c56d2d06ac0b92b
