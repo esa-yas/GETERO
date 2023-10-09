@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11581
-- when: 2023-10-09T12:28:30Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 11582
+- when: 2023-10-09T12:46:39Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add notification center scaffolding in API gateway
-- checksum: 273218106d30436e5b5234622f46c6284931872a6ead12145501fc1c859297b7
+- kind: refactor
+- message: refactor: Reorganize Fastify plugin registration order
+- checksum: c31b3ec52037503bcaa7452950f909019bdc7121f3ad0787d2dbb387dde8b90d

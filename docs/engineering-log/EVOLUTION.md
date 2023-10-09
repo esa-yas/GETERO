@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11581 / 37897
+Progress: 11582 / 37897
 
-- `2023-10-07T10:29:33Z` — **Kai Nakamura**: chore: Update React Query defaults for stale times
 - `2023-10-07T12:50:27Z` — **Theo Martin**: Align ESLint rules across packages behind feature flag
 - `2023-10-07T14:06:11Z` — **Priya Nair**: feat: Add exam and question bank models (#3544)
 - `2023-10-07T14:31:58Z` — **Theo Martin**: fix: Fix leave balance double-decrement
@@ -44,3 +43,4 @@ Progress: 11581 / 37897
 - `2023-10-09T12:27:50Z` — **Leo Petrov**: Bump Fastify and security-related plugins
 - `2023-10-09T12:28:21Z` — **Noah Okonkwo**: Expand CRM customer search unit tests with better error codes
 - `2023-10-09T12:28:30Z` — **Noah Okonkwo**: feat: Add notification center scaffolding in API gateway
+- `2023-10-09T12:46:39Z` — **Theo Martin**: refactor: Reorganize Fastify plugin registration order
