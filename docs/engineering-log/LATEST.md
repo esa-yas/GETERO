@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11586
-- when: 2023-10-09T14:53:45Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 11587
+- when: 2023-10-09T16:24:15Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Refactor CRM repositories for tenant scoping
-- checksum: 58d1c29061d577dcaa45bc0c27dad2c182b31eb7fc1f8f0ad8c93a3728086377
+- kind: docs
+- message: Update API docs for project time entries for multi-tenant path
+- checksum: 136e46eaa3ffa6f9991c23096e79686030a62233707ca34101861ef28a0ad6f4
