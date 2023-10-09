@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11589
-- when: 2023-10-09T16:50:01Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 11590
+- when: 2023-10-09T17:49:16Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: docs
-- message: Document CRM pipeline stage contracts
-- checksum: e07f51d8a93552fcd65f02af205ed01afdb5e30da028ed2580722a979c26ef87
+- kind: fix
+- message: fix: Fix exam attempt score rounding
+- checksum: 59e70326474497f210db1479f2c8f7c8fd2364d53f1c0e64e51c06e68d34a859
