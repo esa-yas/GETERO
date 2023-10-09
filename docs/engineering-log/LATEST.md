@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11591
-- when: 2023-10-09T17:52:19Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 11592
+- when: 2023-10-09T17:54:12Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix file upload MIME allowlist bypass
-- checksum: 01b7cc315f9205a10ee8373aec2a2847578d07e4914ccf925862172272b7abea
+- kind: docs
+- message: docs: Expand roadmap for education module epics across packages
+- checksum: 465a9314bc8a1c4350fd2d4b0ffdef8206ced983ea7e44f45395f70d1be5c229
