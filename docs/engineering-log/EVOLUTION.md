@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11605 / 37897
+Progress: 11606 / 37897
 
-- `2023-10-09T07:43:14Z` — **Elena Rossi**: Batch notification inserts for burst events behind feature flag
 - `2023-10-09T07:50:05Z` — **Riley Brooks**: fix: Fix pipeline stage reorder off-by-one
 - `2023-10-09T08:19:53Z` — **Grace Osei**: fix: Fix WebSocket reconnect storm on mobile networks
 - `2023-10-09T09:06:26Z` — **Leo Petrov**: Add project and task domain models behind feature flag
@@ -44,3 +43,4 @@ Progress: 11605 / 37897
 - `2023-10-09T21:19:32Z` — **Grace Osei**: Add deal tracking activity timeline for multi-tenant path
 - `2023-10-09T22:05:01Z` — **Sofia Park**: Fix attendance timezone boundary after incident review
 - `2023-10-09T22:17:30Z` — **Hannah Lind**: docs: Expand roadmap for education module epics
+- `2023-10-09T22:17:33Z` — **Noah Okonkwo**: Add skills taxonomy and employee skills with better error codes

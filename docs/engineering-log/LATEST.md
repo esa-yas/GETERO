@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11605
-- when: 2023-10-09T22:17:30Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 11606
+- when: 2023-10-09T22:17:33Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Expand roadmap for education module epics
-- checksum: 27c48dbe572a31658ad2b145c2feab8e8a2f4cad6497a67cea135a4618b20394
+- kind: feat
+- message: Add skills taxonomy and employee skills with better error codes
+- checksum: 4a21d63313535e6f64859b1a0c65ff718b18812f3c122dd2bb84bff9943d4f28
