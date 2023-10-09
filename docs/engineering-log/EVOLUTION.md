@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11573 / 37897
+Progress: 11574 / 37897
 
-- `2023-10-06T17:01:20Z` — **Amira Hassan**: fix: Fix CRM search pagination total count
 - `2023-10-06T17:51:20Z` — **Sofia Park**: chore: Refresh seed data for demo organization with better error codes
 - `2023-10-06T20:08:47Z` — **Sofia Park**: feat: Add opportunity amount forecasting fields
 - `2023-10-06T20:15:10Z` — **Priya Nair**: chore: Upgrade Prisma and regenerate client across packages
@@ -44,3 +43,4 @@ Progress: 11573 / 37897
 - `2023-10-09T09:35:03Z` — **Marcus Webb**: Add leave approval workflow tests
 - `2023-10-09T10:23:05Z` — **Marcus Webb**: chore: Refresh seed data for demo organization (#3572)
 - `2023-10-09T10:32:09Z` — **Priya Nair**: security: Restrict role assignment to org admins (#3573)
+- `2023-10-09T10:57:39Z` — **Priya Nair**: perf: Optimize customer search query performance across packages
