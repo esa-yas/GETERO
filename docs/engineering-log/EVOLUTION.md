@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11577 / 37897
+Progress: 11578 / 37897
 
-- `2023-10-06T23:20:25Z` — **Jonah Blake**: feat: Add performance review cycle entities
 - `2023-10-06T23:41:29Z` — **Diego Alvarez**: Fix leave balance double-decrement (#3539)
 - `2023-10-07T00:11:09Z` — **Noah Okonkwo**: Validate webhook secret length requirements
 - `2023-10-07T07:50:08Z` — **Diego Alvarez**: refactor: Split HR module into attendance and leave services behind feature flag
@@ -44,3 +43,4 @@ Progress: 11577 / 37897
 - `2023-10-09T11:26:18Z` — **Riley Brooks**: feat: Add webhook endpoint registration for multi-tenant path
 - `2023-10-09T11:29:05Z` — **Jonah Blake**: feat: Add CRM customer profile model behind feature flag
 - `2023-10-09T12:04:25Z` — **Elena Rossi**: Add notification center scaffolding in API gateway
+- `2023-10-09T12:24:58Z` — **Sofia Park**: test: Add project kanban move regression tests (#3578)

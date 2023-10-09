@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11577
-- when: 2023-10-09T12:04:25Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 11578
+- when: 2023-10-09T12:24:58Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: feat
-- message: Add notification center scaffolding in API gateway
-- checksum: b43a09e241e189d315d9d1c97e5581a47b7b452de81ba0c88f54558f5477dd9d
+- kind: test
+- message: test: Add project kanban move regression tests (#3578)
+- checksum: 352cfcc37be0a2b99965d5a9b1db8051acd128e880daf6bc527354e65700504e
