@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11583 / 37897
+Progress: 11584 / 37897
 
-- `2023-10-07T14:06:11Z` — **Priya Nair**: feat: Add exam and question bank models (#3544)
 - `2023-10-07T14:31:58Z` — **Theo Martin**: fix: Fix leave balance double-decrement
 - `2023-10-07T14:39:46Z` — **Marcus Webb**: feat: Add time entry logging API
 - `2023-10-07T15:53:37Z` — **Marcus Webb**: Add certificate issuance records in API gateway
@@ -44,3 +43,4 @@ Progress: 11583 / 37897
 - `2023-10-09T12:28:30Z` — **Noah Okonkwo**: feat: Add notification center scaffolding in API gateway
 - `2023-10-09T12:46:39Z` — **Theo Martin**: refactor: Reorganize Fastify plugin registration order
 - `2023-10-09T13:39:57Z` — **Amira Hassan**: feat: Add lead capture and qualification workflow in API gateway
+- `2023-10-09T13:49:23Z` — **Theo Martin**: perf: Batch notification inserts for burst events
