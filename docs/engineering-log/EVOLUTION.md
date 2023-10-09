@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11565 / 37897
+Progress: 11566 / 37897
 
-- `2023-10-06T13:37:18Z` — **Priya Nair**: test: Add contract validation schema tests (#3526)
 - `2023-10-06T14:00:07Z` — **Diego Alvarez**: Add attendance clock-in/out endpoints in API gateway
 - `2023-10-06T14:10:09Z` — **Jonah Blake**: feat: Add LMS course and lesson schema across packages
 - `2023-10-06T14:20:51Z` — **Diego Alvarez**: Fix WebSocket reconnect storm on mobile networks
@@ -44,3 +43,4 @@ Progress: 11565 / 37897
 - `2023-10-08T20:56:09Z` — **Riley Brooks**: fix: Fix task assignee unique constraint clash behind feature flag
 - `2023-10-09T00:23:28Z` — **Leo Petrov**: Refactor CRM repositories for tenant scoping behind feature flag
 - `2023-10-09T05:46:44Z` — **Elena Rossi**: perf: Batch notification inserts for burst events in API gateway
+- `2023-10-09T07:43:14Z` — **Elena Rossi**: Batch notification inserts for burst events behind feature flag
