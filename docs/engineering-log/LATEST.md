@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11604
-- when: 2023-10-09T22:05:01Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 11605
+- when: 2023-10-09T22:17:30Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix attendance timezone boundary after incident review
-- checksum: c5d72823d23afd20613fcf7dc4fa69475d3fb9123db844ec174da3185a56703d
+- kind: docs
+- message: docs: Expand roadmap for education module epics
+- checksum: 27c48dbe572a31658ad2b145c2feab8e8a2f4cad6497a67cea135a4618b20394
