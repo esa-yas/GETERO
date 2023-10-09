@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11575 / 37897
+Progress: 11576 / 37897
 
-- `2023-10-06T20:08:47Z` — **Sofia Park**: feat: Add opportunity amount forecasting fields
 - `2023-10-06T20:15:10Z` — **Priya Nair**: chore: Upgrade Prisma and regenerate client across packages
 - `2023-10-06T23:20:25Z` — **Jonah Blake**: feat: Add performance review cycle entities
 - `2023-10-06T23:41:29Z` — **Diego Alvarez**: Fix leave balance double-decrement (#3539)
@@ -44,3 +43,4 @@ Progress: 11575 / 37897
 - `2023-10-09T10:32:09Z` — **Priya Nair**: security: Restrict role assignment to org admins (#3573)
 - `2023-10-09T10:57:39Z` — **Priya Nair**: perf: Optimize customer search query performance across packages
 - `2023-10-09T11:26:18Z` — **Riley Brooks**: feat: Add webhook endpoint registration for multi-tenant path
+- `2023-10-09T11:29:05Z` — **Jonah Blake**: feat: Add CRM customer profile model behind feature flag
