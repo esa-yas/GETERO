@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11594
-- when: 2023-10-09T17:59:50Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 11595
+- when: 2023-10-09T18:06:31Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add integration tests for lead conversion in API gateway
-- checksum: 9f8583c1955c4611615c16614fc5d91a833cab9a550cf5d21005215934b4de8c
+- kind: chore
+- message: chore: Upgrade Prisma and regenerate client
+- checksum: fcb6b91f97f57f66e448f48ff24a9d4dd463941023327ac55ca7fa0c08b0738a
