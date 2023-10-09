@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11571 / 37897
+Progress: 11572 / 37897
 
-- `2023-10-06T16:53:02Z` — **Noah Okonkwo**: feat: Add performance review cycle entities behind feature flag
 - `2023-10-06T16:55:10Z` — **Theo Martin**: Add LMS course and lesson schema
 - `2023-10-06T17:01:20Z` — **Amira Hassan**: fix: Fix CRM search pagination total count
 - `2023-10-06T17:51:20Z` — **Sofia Park**: chore: Refresh seed data for demo organization with better error codes
@@ -44,3 +43,4 @@ Progress: 11571 / 37897
 - `2023-10-09T09:06:26Z` — **Leo Petrov**: Add project and task domain models behind feature flag
 - `2023-10-09T09:23:55Z` — **Leo Petrov**: Add signed URL pattern for file downloads
 - `2023-10-09T09:35:03Z` — **Marcus Webb**: Add leave approval workflow tests
+- `2023-10-09T10:23:05Z` — **Marcus Webb**: chore: Refresh seed data for demo organization (#3572)
