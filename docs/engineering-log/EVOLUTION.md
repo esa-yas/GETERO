@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11611 / 37897
+Progress: 11612 / 37897
 
-- `2023-10-09T10:23:05Z` — **Marcus Webb**: chore: Refresh seed data for demo organization (#3572)
 - `2023-10-09T10:32:09Z` — **Priya Nair**: security: Restrict role assignment to org admins (#3573)
 - `2023-10-09T10:57:39Z` — **Priya Nair**: perf: Optimize customer search query performance across packages
 - `2023-10-09T11:26:18Z` — **Riley Brooks**: feat: Add webhook endpoint registration for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 11611 / 37897
 - `2023-10-10T08:23:12Z` — **Theo Martin**: Restrict role assignment to org admins with better error codes
 - `2023-10-10T08:38:47Z` — **Amira Hassan**: Fix WebSocket reconnect storm on mobile networks
 - `2023-10-10T08:56:29Z` — **Theo Martin**: Validate webhook secret length requirements (#3611)
+- `2023-10-10T09:06:28Z` — **Marcus Webb**: fix: Fix course enrollment capacity race

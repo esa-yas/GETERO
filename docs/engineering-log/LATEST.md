@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11611
-- when: 2023-10-10T08:56:29Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 11612
+- when: 2023-10-10T09:06:28Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: security
-- message: Validate webhook secret length requirements (#3611)
-- checksum: 78c4a426a950aed9eed91998163889f94cfedf03d584705e0b8c904f6e902bf9
+- kind: fix
+- message: fix: Fix course enrollment capacity race
+- checksum: 6695a62c57772bad2e074bff9ec08465ba03678a08c9494b7d1d3901b83b5559
