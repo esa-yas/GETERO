@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11631
-- when: 2023-10-10T19:20:23Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 11632
+- when: 2023-10-10T19:43:47Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: refactor
-- message: Split HR module into attendance and leave services (#3631)
-- checksum: c762f1e773a53b754f7f294a5bebd7f42ac50b29676a0aec381848ea1814db4e
+- kind: feat
+- message: feat: Add CRM customer profile model for multi-tenant path
+- checksum: 6c4471b44a48db21834ef085eda979a15aea3fec3d58777701c2516f2d4f4cc8
