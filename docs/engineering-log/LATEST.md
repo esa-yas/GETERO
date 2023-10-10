@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11610
-- when: 2023-10-10T08:38:47Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 11611
+- when: 2023-10-10T08:56:29Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix WebSocket reconnect storm on mobile networks
-- checksum: 0f33636a367cda94fde0bb2c3133395e40f26223ccd04d3298258a060603621b
+- kind: security
+- message: Validate webhook secret length requirements (#3611)
+- checksum: 78c4a426a950aed9eed91998163889f94cfedf03d584705e0b8c904f6e902bf9
