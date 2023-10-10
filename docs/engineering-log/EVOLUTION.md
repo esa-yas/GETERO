@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11633 / 37897
+Progress: 11634 / 37897
 
-- `2023-10-09T17:59:50Z` — **Hannah Lind**: test: Add integration tests for lead conversion in API gateway
 - `2023-10-09T18:06:31Z` — **Priya Nair**: chore: Upgrade Prisma and regenerate client
 - `2023-10-09T18:12:13Z` — **Riley Brooks**: fix: Fix WebSocket reconnect storm on mobile networks with better error codes
 - `2023-10-09T18:37:55Z` — **Riley Brooks**: perf: Batch notification inserts for burst events
@@ -44,3 +43,4 @@ Progress: 11633 / 37897
 - `2023-10-10T19:20:23Z` — **Sofia Park**: Split HR module into attendance and leave services (#3631)
 - `2023-10-10T19:43:47Z` — **Grace Osei**: feat: Add CRM customer profile model for multi-tenant path
 - `2023-10-10T20:49:47Z` — **Sofia Park**: Add leave approval workflow tests for multi-tenant path
+- `2023-10-10T23:52:12Z` — **Amira Hassan**: Add leave approval workflow tests (#3634)
