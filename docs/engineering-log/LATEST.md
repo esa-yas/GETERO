@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11624
-- when: 2023-10-10T15:21:02Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 11625
+- when: 2023-10-10T15:42:04Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
 - kind: fix
-- message: fix: Fix WebSocket reconnect storm on mobile networks in API gateway
-- checksum: 5e313ed55e17af0663f46a06740a36532f24fb0a6c25f597920df8f6e80843fe
+- message: fix: Fix pipeline stage reorder off-by-one
+- checksum: 81ef01ca6bc989e1e17780313f320242d90856d5166ae3c07f2c9f3bd614278c
