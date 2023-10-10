@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11621
-- when: 2023-10-10T14:02:21Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 11622
+- when: 2023-10-10T14:38:09Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: feat
-- message: Add project and task domain models
-- checksum: da163fa6af64d3fc4153c0c43eb4e52941705f2abd81ac01f25ce674b39152ce
+- kind: perf
+- message: Batch notification inserts for burst events in API gateway
+- checksum: d745f1abe98caf85803bcf5f83d96d0bd71f0cd6e06697e354d78d75f089a149
