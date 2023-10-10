@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11622
-- when: 2023-10-10T14:38:09Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 11623
+- when: 2023-10-10T14:57:44Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
 - kind: perf
-- message: Batch notification inserts for burst events in API gateway
-- checksum: d745f1abe98caf85803bcf5f83d96d0bd71f0cd6e06697e354d78d75f089a149
+- message: perf: Batch notification inserts for burst events with better error codes
+- checksum: 8c055436b338aa94647a87c35608a597f0f178140d2a937b3b1f167adea4f7aa
