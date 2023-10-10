@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11607 / 37897
+Progress: 11608 / 37897
 
-- `2023-10-09T08:19:53Z` — **Grace Osei**: fix: Fix WebSocket reconnect storm on mobile networks
 - `2023-10-09T09:06:26Z` — **Leo Petrov**: Add project and task domain models behind feature flag
 - `2023-10-09T09:23:55Z` — **Leo Petrov**: Add signed URL pattern for file downloads
 - `2023-10-09T09:35:03Z` — **Marcus Webb**: Add leave approval workflow tests
@@ -44,3 +43,4 @@ Progress: 11607 / 37897
 - `2023-10-09T22:17:30Z` — **Hannah Lind**: docs: Expand roadmap for education module epics
 - `2023-10-09T22:17:33Z` — **Noah Okonkwo**: Add skills taxonomy and employee skills with better error codes
 - `2023-10-09T23:52:56Z` — **Grace Osei**: perf: Cache dashboard KPI partial aggregates (#3607)
+- `2023-10-10T07:21:11Z` — **Kai Nakamura**: security: Add signed URL pattern for file downloads across packages

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11607
-- when: 2023-10-09T23:52:56Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 11608
+- when: 2023-10-10T07:21:11Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Cache dashboard KPI partial aggregates (#3607)
-- checksum: 1233d1d4d2193ae76350ad62e6fcaec4c859fa62988bcac254ab436bb0e4f39c
+- kind: security
+- message: security: Add signed URL pattern for file downloads across packages
+- checksum: c4b06f9e75ea86f688359c26a2a54bb8835debaddfb41269f198cf809651259a
