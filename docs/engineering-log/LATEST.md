@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11620
-- when: 2023-10-10T13:39:50Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 11621
+- when: 2023-10-10T14:02:21Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add project kanban move regression tests
-- checksum: 535c98f9db624263721ef8447cfd5e2764b2b4a4a255e1a4073b7ef3c75c1138
+- kind: feat
+- message: Add project and task domain models
+- checksum: da163fa6af64d3fc4153c0c43eb4e52941705f2abd81ac01f25ce674b39152ce
