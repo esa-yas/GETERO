@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11613
-- when: 2023-10-10T10:26:38Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 11614
+- when: 2023-10-10T10:29:49Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add sales pipeline and stage transitions after incident review
-- checksum: 253ca837b00f8dfb9d19d52a57c09533ab7550be450079b9f48a317892f4ca0b
+- kind: chore
+- message: chore: Align ESLint rules across packages in API gateway
+- checksum: aca4b89661ddd80f97af70a11c01619827f189a249a05355e7d2ece856f010ed
