@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11629 / 37897
+Progress: 11630 / 37897
 
-- `2023-10-09T17:49:16Z` — **Amira Hassan**: fix: Fix exam attempt score rounding
 - `2023-10-09T17:52:19Z` — **Priya Nair**: fix: Fix file upload MIME allowlist bypass
 - `2023-10-09T17:54:12Z` — **Noah Okonkwo**: docs: Expand roadmap for education module epics across packages
 - `2023-10-09T17:57:12Z` — **Diego Alvarez**: security: Restrict role assignment to org admins after incident review
@@ -44,3 +43,4 @@ Progress: 11629 / 37897
 - `2023-10-10T17:56:52Z` — **Marcus Webb**: Add deal tracking activity timeline with better error codes
 - `2023-10-10T18:33:53Z` — **Jonah Blake**: Add course enrollment integration coverage
 - `2023-10-10T19:05:41Z` — **Theo Martin**: feat: Add employee profile linked to users
+- `2023-10-10T19:18:35Z` — **Theo Martin**: test: Add project kanban move regression tests (#3630)
