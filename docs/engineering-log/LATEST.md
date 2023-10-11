@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11637
-- when: 2023-10-11T07:02:44Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 11638
+- when: 2023-10-11T07:19:10Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
 - kind: feat
-- message: Add skills taxonomy and employee skills behind feature flag
-- checksum: fa2165d626538e4e41e61f9be03f5f0530edfd121c0df6f0dda2fc3c2602bc26
+- message: feat: Add employment contract storage model
+- checksum: f29957fa257c519bb0c161bd3d8654e2cb87ff5b4101394e35a6408cb488123c
