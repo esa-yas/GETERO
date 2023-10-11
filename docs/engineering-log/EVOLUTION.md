@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11659 / 37897
+Progress: 11660 / 37897
 
-- `2023-10-10T13:39:50Z` — **Marcus Webb**: test: Add project kanban move regression tests
 - `2023-10-10T14:02:21Z` — **Amira Hassan**: Add project and task domain models
 - `2023-10-10T14:38:09Z` — **Jonah Blake**: Batch notification inserts for burst events in API gateway
 - `2023-10-10T14:57:44Z` — **Leo Petrov**: perf: Batch notification inserts for burst events with better error codes
@@ -44,3 +43,4 @@ Progress: 11659 / 37897
 - `2023-10-11T16:35:56Z` — **Theo Martin**: Add leave approval workflow tests after incident review
 - `2023-10-11T16:42:41Z` — **Riley Brooks**: feat: Add leave request approval workflow
 - `2023-10-11T18:15:44Z` — **Sofia Park**: chore: Bump Fastify and security-related plugins
+- `2023-10-11T18:18:21Z` — **Amira Hassan**: Extract project permission checks shared helper across packages
