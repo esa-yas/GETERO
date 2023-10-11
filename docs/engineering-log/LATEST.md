@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11640
-- when: 2023-10-11T07:41:06Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 11641
+- when: 2023-10-11T07:47:31Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: test
-- message: test: Expand CRM customer search unit tests
-- checksum: aef71b6b139da2ffb78755b4df9969bc56c1360c807c276a0d2de191bdb76767
+- kind: fix
+- message: Fix WebSocket reconnect storm on mobile networks for multi-tenant path
+- checksum: ae663fa1b68ee80e04c65f1edbab64c91966aa1c61183baa686b3685acf5d8be
