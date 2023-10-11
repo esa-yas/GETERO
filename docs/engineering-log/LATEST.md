@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11641
-- when: 2023-10-11T07:47:31Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 11642
+- when: 2023-10-11T09:31:48Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
 - kind: fix
-- message: Fix WebSocket reconnect storm on mobile networks for multi-tenant path
-- checksum: ae663fa1b68ee80e04c65f1edbab64c91966aa1c61183baa686b3685acf5d8be
+- message: fix: Fix course enrollment capacity race for multi-tenant path
+- checksum: be5b28eba71c7989253a058d05834f274546200dd65054d5d4170105a7e8565b
