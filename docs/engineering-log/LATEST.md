@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11667
-- when: 2023-10-11T20:29:37Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 11668
+- when: 2023-10-11T20:54:30Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix CRM search pagination total count
-- checksum: 46c327784cb4601586ad90ae1a1eed0e0e76bb2746750b9dbc4abb4073c0cf68
+- kind: feat
+- message: feat: Add sprint planning entities
+- checksum: 82c9d22af4c0714d56e3017d0665c5bd51128f1a1b4f42fecf4118fb779d35eb
