@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11636
-- when: 2023-10-11T04:16:52Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 11637
+- when: 2023-10-11T07:02:44Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Normalize list DTO mappers across modules for multi-tenant path
-- checksum: 61b103b469a2bb572c415e1033b41bf3acd2c0420215cc6e45cbf5d9ab9f3b62
+- kind: feat
+- message: Add skills taxonomy and employee skills behind feature flag
+- checksum: fa2165d626538e4e41e61f9be03f5f0530edfd121c0df6f0dda2fc3c2602bc26
