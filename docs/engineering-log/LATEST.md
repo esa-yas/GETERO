@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11665
-- when: 2023-10-11T20:18:35Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 11666
+- when: 2023-10-11T20:18:51Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: feat
-- message: Add LMS course and lesson schema for multi-tenant path
-- checksum: 424b8b096fc67104d5759dc857c668d87af0bca4933724209f99709b4cd56f0f
+- kind: docs
+- message: docs: Add HR leave policy configuration guide in API gateway
+- checksum: 8ce99fb2fa2184968ddc127b66bd2ba8bdaac844eddc1210f360f2e458ce3827
