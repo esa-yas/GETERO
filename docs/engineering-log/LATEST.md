@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11635
-- when: 2023-10-11T00:54:16Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 11636
+- when: 2023-10-11T04:16:52Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix CRM search pagination total count (#3635)
-- checksum: 54c3bfe0655fcd429487dded776099a63436e44154b189042238074b7f8651da
+- kind: refactor
+- message: refactor: Normalize list DTO mappers across modules for multi-tenant path
+- checksum: 61b103b469a2bb572c415e1033b41bf3acd2c0420215cc6e45cbf5d9ab9f3b62
