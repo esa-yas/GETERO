@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11634
-- when: 2023-10-10T23:52:12Z
+- commit_index: 11635
+- when: 2023-10-11T00:54:16Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: test
-- message: Add leave approval workflow tests (#3634)
-- checksum: e8853ae9aa92e9710c66a0e7a82fb3a566eac4af41019d9236b3003ddd87aa73
+- kind: fix
+- message: Fix CRM search pagination total count (#3635)
+- checksum: 54c3bfe0655fcd429487dded776099a63436e44154b189042238074b7f8651da
