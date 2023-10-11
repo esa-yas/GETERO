@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11645
-- when: 2023-10-11T11:04:54Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 11646
+- when: 2023-10-11T11:13:12Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: security
-- message: security: Restrict role assignment to org admins
-- checksum: 4901680e806d5094eb174827dceaafb24e2bc5daff23de2b813bc7ddb21391e0
+- kind: chore
+- message: Bump Fastify and security-related plugins in API gateway
+- checksum: 7a06d848631e541df538e7e75b7bc5cfd52dee29ed83a4b1621f7b2782b34b0a
