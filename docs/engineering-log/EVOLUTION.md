@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11644 / 37897
+Progress: 11645 / 37897
 
-- `2023-10-09T22:17:30Z` — **Hannah Lind**: docs: Expand roadmap for education module epics
 - `2023-10-09T22:17:33Z` — **Noah Okonkwo**: Add skills taxonomy and employee skills with better error codes
 - `2023-10-09T23:52:56Z` — **Grace Osei**: perf: Cache dashboard KPI partial aggregates (#3607)
 - `2023-10-10T07:21:11Z` — **Kai Nakamura**: security: Add signed URL pattern for file downloads across packages
@@ -44,3 +43,4 @@ Progress: 11644 / 37897
 - `2023-10-11T09:31:48Z` — **Elena Rossi**: fix: Fix course enrollment capacity race for multi-tenant path
 - `2023-10-11T10:20:07Z` — **Ava Chen**: feat: Add instructor dashboard aggregate queries for multi-tenant path
 - `2023-10-11T10:41:47Z` — **Elena Rossi**: Restrict role assignment to org admins in API gateway
+- `2023-10-11T11:04:54Z` — **Theo Martin**: security: Restrict role assignment to org admins
