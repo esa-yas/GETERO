@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11653
-- when: 2023-10-11T14:31:49Z
+- commit_index: 11654
+- when: 2023-10-11T14:41:34Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: refactor
-- message: Reorganize Fastify plugin registration order
-- checksum: b38edbf1b5e17d2aa960fff714ccc80a9876b71fd655abfd40292254953023a1
+- kind: security
+- message: security: Audit log permission grant/revoke events in API gateway
+- checksum: 957c6db0ff318633bc70299f4622e8a0b90387945709a7c9ce7fe5c84825770d
