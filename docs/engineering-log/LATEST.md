@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11647
-- when: 2023-10-11T11:50:37Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 11648
+- when: 2023-10-11T11:50:39Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: test
-- message: Expand CRM customer search unit tests after incident review
-- checksum: acf25d881bf37f77ab9f672bb119c89101378dd5f0250a92f7db896bb6fc266e
+- kind: perf
+- message: Batch notification inserts for burst events
+- checksum: 64282649a08f7bcf27ea85ad937c4c2725e2cf689abe325038b5c5c812da3064
