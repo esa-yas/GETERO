@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11643 / 37897
+Progress: 11644 / 37897
 
-- `2023-10-09T22:05:01Z` — **Sofia Park**: Fix attendance timezone boundary after incident review
 - `2023-10-09T22:17:30Z` — **Hannah Lind**: docs: Expand roadmap for education module epics
 - `2023-10-09T22:17:33Z` — **Noah Okonkwo**: Add skills taxonomy and employee skills with better error codes
 - `2023-10-09T23:52:56Z` — **Grace Osei**: perf: Cache dashboard KPI partial aggregates (#3607)
@@ -44,3 +43,4 @@ Progress: 11643 / 37897
 - `2023-10-11T07:47:31Z` — **Leo Petrov**: Fix WebSocket reconnect storm on mobile networks for multi-tenant path
 - `2023-10-11T09:31:48Z` — **Elena Rossi**: fix: Fix course enrollment capacity race for multi-tenant path
 - `2023-10-11T10:20:07Z` — **Ava Chen**: feat: Add instructor dashboard aggregate queries for multi-tenant path
+- `2023-10-11T10:41:47Z` — **Elena Rossi**: Restrict role assignment to org admins in API gateway

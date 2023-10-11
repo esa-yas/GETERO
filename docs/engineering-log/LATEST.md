@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11643
-- when: 2023-10-11T10:20:07Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 11644
+- when: 2023-10-11T10:41:47Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add instructor dashboard aggregate queries for multi-tenant path
-- checksum: c2d6025fa021ff8c3be5b297e42a6660976ee9f530f1206104a1c2316f6b9206
+- kind: security
+- message: Restrict role assignment to org admins in API gateway
+- checksum: be186eb34032ba6d1436689cc6e7433524597c1a30412d3f65e1e6ffb3862ba6
