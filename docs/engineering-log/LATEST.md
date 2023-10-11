@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11648
-- when: 2023-10-11T11:50:39Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 11649
+- when: 2023-10-11T12:00:31Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
 - kind: perf
-- message: Batch notification inserts for burst events
-- checksum: 64282649a08f7bcf27ea85ad937c4c2725e2cf689abe325038b5c5c812da3064
+- message: Optimize customer search query performance behind feature flag
+- checksum: b062d34cf328ff884f576fe969878de4b1cd4c70fed0b1cab7a30801180cb205
