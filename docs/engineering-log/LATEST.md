@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11666
-- when: 2023-10-11T20:18:51Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 11667
+- when: 2023-10-11T20:29:37Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Add HR leave policy configuration guide in API gateway
-- checksum: 8ce99fb2fa2184968ddc127b66bd2ba8bdaac844eddc1210f360f2e458ce3827
+- kind: fix
+- message: Fix CRM search pagination total count
+- checksum: 46c327784cb4601586ad90ae1a1eed0e0e76bb2746750b9dbc4abb4073c0cf68
