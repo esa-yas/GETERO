@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11642 / 37897
+Progress: 11643 / 37897
 
-- `2023-10-09T21:19:32Z` — **Grace Osei**: Add deal tracking activity timeline for multi-tenant path
 - `2023-10-09T22:05:01Z` — **Sofia Park**: Fix attendance timezone boundary after incident review
 - `2023-10-09T22:17:30Z` — **Hannah Lind**: docs: Expand roadmap for education module epics
 - `2023-10-09T22:17:33Z` — **Noah Okonkwo**: Add skills taxonomy and employee skills with better error codes
@@ -44,3 +43,4 @@ Progress: 11642 / 37897
 - `2023-10-11T07:41:06Z` — **Noah Okonkwo**: test: Expand CRM customer search unit tests
 - `2023-10-11T07:47:31Z` — **Leo Petrov**: Fix WebSocket reconnect storm on mobile networks for multi-tenant path
 - `2023-10-11T09:31:48Z` — **Elena Rossi**: fix: Fix course enrollment capacity race for multi-tenant path
+- `2023-10-11T10:20:07Z` — **Ava Chen**: feat: Add instructor dashboard aggregate queries for multi-tenant path
