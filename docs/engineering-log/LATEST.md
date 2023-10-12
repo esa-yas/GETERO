@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11681
-- when: 2023-10-12T12:30:18Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 11682
+- when: 2023-10-12T12:30:35Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: feat
-- message: Add learning path composition in API gateway
-- checksum: bbe52f291ed4dba378271ca7659ed2c7a9b05e0fe61ee807303a66ee393cccf6
+- kind: fix
+- message: fix: Fix race condition in notification queue behind feature flag
+- checksum: 41afaceb076b7e7e1119a950afbebfe1f672945851f67a84a019c1fb55db232b
