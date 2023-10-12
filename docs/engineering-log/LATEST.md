@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11697
-- when: 2023-10-12T20:06:10Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 11698
+- when: 2023-10-12T20:07:10Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Align ESLint rules across packages (#3697)
-- checksum: 94a5ec1a347096fa7fc37a9a805b02247d0c4e1551d0908a8205ada11baa7374
+- kind: docs
+- message: docs: Document LMS certificate generation rules with better error codes
+- checksum: 16c18b2b3b0b461eb545e6b86b44ae6d812e99c3dc1dfbe6688cb2254f1b1ac4
