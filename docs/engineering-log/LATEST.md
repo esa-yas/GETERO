@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11679
-- when: 2023-10-12T11:20:32Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 11680
+- when: 2023-10-12T12:10:17Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: test
-- message: Add course enrollment integration coverage in API gateway
-- checksum: a8909665267330eb6d4077814e2bf385e885c66d904c3de2937153aa08e4e6d7
+- kind: fix
+- message: fix: Fix sprint date validation when overlapping
+- checksum: 6bc85376e200578992292a478400873bb665524fa1606e9c83cfbcca1599a198
