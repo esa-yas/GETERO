@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11689
-- when: 2023-10-12T16:09:00Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 11690
+- when: 2023-10-12T16:41:08Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: feat
-- message: Add deal tracking activity timeline for multi-tenant path
-- checksum: e9d40576abd653a936488fec89037b7be13bd1de052a47f5f24cfec256f99c38
+- kind: test
+- message: test: Add integration tests for lead conversion after incident review
+- checksum: f8f869b1ff6e15de6a12baee7a41bcf10b8d891c0f4b7d3e3ea3b0881feee6f2
