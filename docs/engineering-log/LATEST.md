@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11698
-- when: 2023-10-12T20:07:10Z
+- commit_index: 11699
+- when: 2023-10-12T20:21:27Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Document LMS certificate generation rules with better error codes
-- checksum: 16c18b2b3b0b461eb545e6b86b44ae6d812e99c3dc1dfbe6688cb2254f1b1ac4
+- kind: feat
+- message: Add assignment submission flow (#3699)
+- checksum: 8bd2e7973f6898c8806af11c0b0c6865dc9ac9573d3de4b0f9886dc68d2b8f58
