@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11669
-- when: 2023-10-11T21:24:28Z
+- commit_index: 11670
+- when: 2023-10-12T00:20:34Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: security
-- message: security: Audit log permission grant/revoke events
-- checksum: 5831c322c867cd6275e3a0228297c2804616b7ae950d4a46a5b982c691f95822
+- kind: feat
+- message: Add sprint planning entities after incident review
+- checksum: 60c4bc7f2b57e3e37b013bf74d17ec3c6c7f6c69b206115b76cd49754b28131c
