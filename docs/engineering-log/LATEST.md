@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11690
-- when: 2023-10-12T16:41:08Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 11691
+- when: 2023-10-12T16:52:51Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add integration tests for lead conversion after incident review
-- checksum: f8f869b1ff6e15de6a12baee7a41bcf10b8d891c0f4b7d3e3ea3b0881feee6f2
+- kind: perf
+- message: Batch notification inserts for burst events across packages
+- checksum: 9a908a424c3324d7ed42baeff1376eb0cd2f8cbfc252285c42b222afbc6585b8
