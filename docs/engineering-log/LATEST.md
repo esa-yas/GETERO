@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11675
-- when: 2023-10-12T07:27:32Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 11676
+- when: 2023-10-12T10:36:25Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Normalize list DTO mappers across modules
-- checksum: 04c8cc429160da9e58d14da53b3a98dcce5aaa67503906402271374fa2748b31
+- kind: test
+- message: Add integration tests for lead conversion for multi-tenant path
+- checksum: a8c1ff9a1a5fb7d28ac92d42da719eef4cfc55cbd2d49fe771a0960f5c58245f
