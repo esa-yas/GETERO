@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11688
-- when: 2023-10-12T16:04:02Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 11689
+- when: 2023-10-12T16:09:00Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix race condition in notification queue across packages
-- checksum: 08e25323cd2de33bc8479a0afb3c1d5cbb0ad88ff948dd175a41bcc3e3cf4cef
+- kind: feat
+- message: Add deal tracking activity timeline for multi-tenant path
+- checksum: e9d40576abd653a936488fec89037b7be13bd1de052a47f5f24cfec256f99c38
