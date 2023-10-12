@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11700 / 37897
+Progress: 11701 / 37897
 
-- `2023-10-11T18:28:27Z` — **Amira Hassan**: perf: Add covering indexes for task board queries
 - `2023-10-11T18:48:38Z` — **Riley Brooks**: Fix attendance timezone boundary with better error codes
 - `2023-10-11T18:53:43Z` — **Marcus Webb**: Validate webhook secret length requirements in API gateway
 - `2023-10-11T19:24:47Z` — **Ava Chen**: feat: Add CRM customer profile model with better error codes
@@ -44,3 +43,4 @@ Progress: 11700 / 37897
 - `2023-10-12T20:07:10Z` — **Marcus Webb**: docs: Document LMS certificate generation rules with better error codes
 - `2023-10-12T20:21:27Z` — **Marcus Webb**: Add assignment submission flow (#3699)
 - `2023-10-12T22:14:28Z` — **Ava Chen**: feat: Add file attachment metadata model behind feature flag
+- `2023-10-12T23:17:05Z` — **Ava Chen**: refactor: Refactor CRM repositories for tenant scoping
