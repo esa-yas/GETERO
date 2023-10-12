@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11673 / 37897
+Progress: 11674 / 37897
 
-- `2023-10-10T23:52:12Z` — **Amira Hassan**: Add leave approval workflow tests (#3634)
 - `2023-10-11T00:54:16Z` — **Amira Hassan**: Fix CRM search pagination total count (#3635)
 - `2023-10-11T04:16:52Z` — **Diego Alvarez**: refactor: Normalize list DTO mappers across modules for multi-tenant path
 - `2023-10-11T07:02:44Z` — **Priya Nair**: Add skills taxonomy and employee skills behind feature flag
@@ -44,3 +43,4 @@ Progress: 11673 / 37897
 - `2023-10-12T00:27:16Z` — **Grace Osei**: test: Add contract validation schema tests after incident review
 - `2023-10-12T03:58:49Z` — **Amira Hassan**: perf: Add covering indexes for task board queries for multi-tenant path
 - `2023-10-12T07:06:32Z` — **Marcus Webb**: docs: Expand roadmap for education module epics for multi-tenant path
+- `2023-10-12T07:24:42Z` — **Ava Chen**: Refactor CRM repositories for tenant scoping in API gateway

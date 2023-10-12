@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11673
-- when: 2023-10-12T07:06:32Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 11674
+- when: 2023-10-12T07:24:42Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Expand roadmap for education module epics for multi-tenant path
-- checksum: 730e91520703c868b2c593edcb91407214a5f9165e9485ad4b58f9b85f48df20
+- kind: refactor
+- message: Refactor CRM repositories for tenant scoping in API gateway
+- checksum: c300a05b106609f1ae84b376a11301bab9d56f47611b2941a10e2c976700201d
