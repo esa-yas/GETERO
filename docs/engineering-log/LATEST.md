@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11674
-- when: 2023-10-12T07:24:42Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 11675
+- when: 2023-10-12T07:27:32Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
 - kind: refactor
-- message: Refactor CRM repositories for tenant scoping in API gateway
-- checksum: c300a05b106609f1ae84b376a11301bab9d56f47611b2941a10e2c976700201d
+- message: refactor: Normalize list DTO mappers across modules
+- checksum: 04c8cc429160da9e58d14da53b3a98dcce5aaa67503906402271374fa2748b31
