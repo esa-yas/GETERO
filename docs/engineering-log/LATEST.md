@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11683
-- when: 2023-10-12T13:05:15Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 11684
+- when: 2023-10-12T13:10:40Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: feat
-- message: Add opportunity amount forecasting fields behind feature flag
-- checksum: 8eca884bee97a83bd71b28f08bf11174806afae52e155305a102ef65cd2ff090
+- kind: chore
+- message: chore: Upgrade Prisma and regenerate client
+- checksum: 52f6f08c6926dd6ff2eeb126fc0bbf6f91bd6b3ebc253099b4b05bd912bd5a62
