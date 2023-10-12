@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11685
-- when: 2023-10-12T13:14:52Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 11686
+- when: 2023-10-12T14:38:29Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Align ESLint rules across packages
-- checksum: 53e6b910e4a03cd19baa1ead043e4f56483466986a33a80a94ae0a1d6bbddae8
+- kind: refactor
+- message: refactor: Extract project permission checks shared helper
+- checksum: 6583b7c9652ca7d6bd64640d90179820e165748367ea917804228a3bb7153acb
