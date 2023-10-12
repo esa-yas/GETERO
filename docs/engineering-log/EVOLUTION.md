@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11684 / 37897
+Progress: 11685 / 37897
 
-- `2023-10-11T11:04:54Z` — **Theo Martin**: security: Restrict role assignment to org admins
 - `2023-10-11T11:13:12Z` — **Elena Rossi**: Bump Fastify and security-related plugins in API gateway
 - `2023-10-11T11:50:37Z` — **Ava Chen**: Expand CRM customer search unit tests after incident review
 - `2023-10-11T11:50:39Z` — **Diego Alvarez**: Batch notification inserts for burst events
@@ -44,3 +43,4 @@ Progress: 11684 / 37897
 - `2023-10-12T12:30:35Z` — **Leo Petrov**: fix: Fix race condition in notification queue behind feature flag
 - `2023-10-12T13:05:15Z` — **Marcus Webb**: Add opportunity amount forecasting fields behind feature flag
 - `2023-10-12T13:10:40Z` — **Noah Okonkwo**: chore: Upgrade Prisma and regenerate client
+- `2023-10-12T13:14:52Z` — **Noah Okonkwo**: chore: Align ESLint rules across packages
