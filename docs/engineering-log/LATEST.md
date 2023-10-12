@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11682
-- when: 2023-10-12T12:30:35Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 11683
+- when: 2023-10-12T13:05:15Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix race condition in notification queue behind feature flag
-- checksum: 41afaceb076b7e7e1119a950afbebfe1f672945851f67a84a019c1fb55db232b
+- kind: feat
+- message: Add opportunity amount forecasting fields behind feature flag
+- checksum: 8eca884bee97a83bd71b28f08bf11174806afae52e155305a102ef65cd2ff090

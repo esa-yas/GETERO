@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11682 / 37897
+Progress: 11683 / 37897
 
-- `2023-10-11T10:20:07Z` — **Ava Chen**: feat: Add instructor dashboard aggregate queries for multi-tenant path
 - `2023-10-11T10:41:47Z` — **Elena Rossi**: Restrict role assignment to org admins in API gateway
 - `2023-10-11T11:04:54Z` — **Theo Martin**: security: Restrict role assignment to org admins
 - `2023-10-11T11:13:12Z` — **Elena Rossi**: Bump Fastify and security-related plugins in API gateway
@@ -44,3 +43,4 @@ Progress: 11682 / 37897
 - `2023-10-12T12:10:17Z` — **Riley Brooks**: fix: Fix sprint date validation when overlapping
 - `2023-10-12T12:30:18Z` — **Amira Hassan**: Add learning path composition in API gateway
 - `2023-10-12T12:30:35Z` — **Leo Petrov**: fix: Fix race condition in notification queue behind feature flag
+- `2023-10-12T13:05:15Z` — **Marcus Webb**: Add opportunity amount forecasting fields behind feature flag
