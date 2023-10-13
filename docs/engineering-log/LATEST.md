@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11702
-- when: 2023-10-13T00:55:06Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 11703
+- when: 2023-10-13T01:01:57Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix soft-deleted customers appearing in search across packages
-- checksum: e9f229c72cee9bdd81da22fb84598bb30d60c54351b7526dcaf84a1a52a77fae
+- kind: security
+- message: Restrict role assignment to org admins
+- checksum: 0004b530bc75f17e07f90d9c4ad6ff5707ba4d549adbf8a18ed0403a1d4a873e

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11702 / 37897
+Progress: 11703 / 37897
 
-- `2023-10-11T18:53:43Z` — **Marcus Webb**: Validate webhook secret length requirements in API gateway
 - `2023-10-11T19:24:47Z` — **Ava Chen**: feat: Add CRM customer profile model with better error codes
 - `2023-10-11T20:18:35Z` — **Priya Nair**: Add LMS course and lesson schema for multi-tenant path
 - `2023-10-11T20:18:51Z` — **Elena Rossi**: docs: Add HR leave policy configuration guide in API gateway
@@ -44,3 +43,4 @@ Progress: 11702 / 37897
 - `2023-10-12T22:14:28Z` — **Ava Chen**: feat: Add file attachment metadata model behind feature flag
 - `2023-10-12T23:17:05Z` — **Ava Chen**: refactor: Refactor CRM repositories for tenant scoping
 - `2023-10-13T00:55:06Z` — **Ava Chen**: fix: Fix soft-deleted customers appearing in search across packages
+- `2023-10-13T01:01:57Z` — **Elena Rossi**: Restrict role assignment to org admins
