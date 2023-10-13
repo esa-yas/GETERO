@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11716
-- when: 2023-10-13T11:47:18Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 11717
+- when: 2023-10-13T12:29:54Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add customer communication history notes with better error codes
-- checksum: 8d8bcb907c4e7c38a60a727c24c204408f2681422f70448d8de2470edbdd41ea
+- kind: security
+- message: security: Validate webhook secret length requirements with better error codes
+- checksum: b4e2a1aa2113fb2232136543ae7f62f4923a120fee4dbafa55e035e364a375ee
