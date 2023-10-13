@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11710
-- when: 2023-10-13T08:54:19Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 11711
+- when: 2023-10-13T08:59:33Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix attendance timezone boundary
-- checksum: 092756546a0b2f8bd0fda360377992bdde06d4c23e4ffe1c61a2fffb47459e37
+- kind: refactor
+- message: Split HR module into attendance and leave services
+- checksum: 1be071b88cfe6203c876bbf07750a45ffbd6dd877b6df28f18d88ac875ea799f
