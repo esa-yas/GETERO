@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11732 / 37897
+Progress: 11733 / 37897
 
-- `2023-10-12T18:58:43Z` — **Priya Nair**: test: Add integration tests for lead conversion
 - `2023-10-12T19:21:29Z` — **Marcus Webb**: Add CRM customer profile model after incident review
 - `2023-10-12T19:29:57Z` — **Elena Rossi**: Add course enrollment integration coverage behind feature flag
 - `2023-10-12T19:59:56Z` — **Elena Rossi**: refactor: Reorganize Fastify plugin registration order
@@ -44,3 +43,4 @@ Progress: 11732 / 37897
 - `2023-10-13T19:49:38Z` — **Sofia Park**: Fix leave balance double-decrement across packages
 - `2023-10-13T20:38:28Z` — **Jonah Blake**: Add leave approval workflow tests
 - `2023-10-13T21:19:55Z` — **Grace Osei**: test: Add course enrollment integration coverage behind feature flag
+- `2023-10-13T21:49:53Z` — **Hannah Lind**: refactor: Extract project permission checks shared helper
