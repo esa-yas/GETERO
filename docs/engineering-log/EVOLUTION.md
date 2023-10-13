@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11719 / 37897
+Progress: 11720 / 37897
 
-- `2023-10-12T12:10:17Z` — **Riley Brooks**: fix: Fix sprint date validation when overlapping
 - `2023-10-12T12:30:18Z` — **Amira Hassan**: Add learning path composition in API gateway
 - `2023-10-12T12:30:35Z` — **Leo Petrov**: fix: Fix race condition in notification queue behind feature flag
 - `2023-10-12T13:05:15Z` — **Marcus Webb**: Add opportunity amount forecasting fields behind feature flag
@@ -44,3 +43,4 @@ Progress: 11719 / 37897
 - `2023-10-13T12:29:54Z` — **Diego Alvarez**: security: Validate webhook secret length requirements with better error codes
 - `2023-10-13T12:37:36Z` — **Diego Alvarez**: fix: Fix soft-deleted customers appearing in search
 - `2023-10-13T12:52:38Z` — **Diego Alvarez**: refactor: Simplify LMS progress calculation pipeline
+- `2023-10-13T13:58:50Z` — **Diego Alvarez**: chore: Update React Query defaults for stale times
