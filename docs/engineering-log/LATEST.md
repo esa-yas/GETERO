@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11731
-- when: 2023-10-13T20:38:28Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 11732
+- when: 2023-10-13T21:19:55Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
 - kind: test
-- message: Add leave approval workflow tests
-- checksum: 3995a7924d0e7abd901577b156580891499e8fe010861c32ace22860b915b335
+- message: test: Add course enrollment integration coverage behind feature flag
+- checksum: 86de08e500e1191b75e4f819a1d9ee9fa1f40a84ce8c09917fc19a827e41d701

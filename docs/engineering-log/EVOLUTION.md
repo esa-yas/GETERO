@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11731 / 37897
+Progress: 11732 / 37897
 
-- `2023-10-12T17:31:07Z` — **Sofia Park**: feat: Add certificate issuance records for multi-tenant path
 - `2023-10-12T18:58:43Z` — **Priya Nair**: test: Add integration tests for lead conversion
 - `2023-10-12T19:21:29Z` — **Marcus Webb**: Add CRM customer profile model after incident review
 - `2023-10-12T19:29:57Z` — **Elena Rossi**: Add course enrollment integration coverage behind feature flag
@@ -44,3 +43,4 @@ Progress: 11731 / 37897
 - `2023-10-13T19:19:17Z` — **Kai Nakamura**: test: Add course enrollment integration coverage
 - `2023-10-13T19:49:38Z` — **Sofia Park**: Fix leave balance double-decrement across packages
 - `2023-10-13T20:38:28Z` — **Jonah Blake**: Add leave approval workflow tests
+- `2023-10-13T21:19:55Z` — **Grace Osei**: test: Add course enrollment integration coverage behind feature flag
