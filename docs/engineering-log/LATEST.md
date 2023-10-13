@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11703
-- when: 2023-10-13T01:01:57Z
+- commit_index: 11704
+- when: 2023-10-13T04:45:32Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: security
-- message: Restrict role assignment to org admins
-- checksum: 0004b530bc75f17e07f90d9c4ad6ff5707ba4d549adbf8a18ed0403a1d4a873e
+- kind: refactor
+- message: refactor: Split HR module into attendance and leave services (#3704)
+- checksum: 65426cb4ecc1523571cf03f8dcae3c3480209c34c72960bbbacb05462bbf8685
