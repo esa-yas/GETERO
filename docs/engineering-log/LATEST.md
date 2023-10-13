@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11714
-- when: 2023-10-13T10:15:31Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 11715
+- when: 2023-10-13T10:34:24Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix attendance timezone boundary for multi-tenant path
-- checksum: 4569283bcdc02f8b48bb07655d16e659ccd3a68068b7d1251aa5e47a9945aa66
+- kind: chore
+- message: chore: Align ESLint rules across packages
+- checksum: 01fa939adbc5f8d24a25124f5d8e6b0387b75e2c7ea0b449ba7670005b25a85a
