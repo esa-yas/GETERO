@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11701
-- when: 2023-10-12T23:17:05Z
+- commit_index: 11702
+- when: 2023-10-13T00:55:06Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Refactor CRM repositories for tenant scoping
-- checksum: 359672efa788992e1483f56989f1f4228dc263a1288f091087ed9863a47f2346
+- kind: fix
+- message: fix: Fix soft-deleted customers appearing in search across packages
+- checksum: e9f229c72cee9bdd81da22fb84598bb30d60c54351b7526dcaf84a1a52a77fae
