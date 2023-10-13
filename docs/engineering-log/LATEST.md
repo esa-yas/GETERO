@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11723
-- when: 2023-10-13T15:07:45Z
+- commit_index: 11724
+- when: 2023-10-13T16:20:08Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add sales pipeline and stage transitions
-- checksum: f00f1d164d64eede8f0df18cb5b44dfb4b581ddb00732c34a599295550e3c6e5
+- kind: chore
+- message: Upgrade Prisma and regenerate client with better error codes
+- checksum: a77f9dc2c5bc2717bf69a8cc90c5c0e4c214e878dd4531629cb99ebc45440205
