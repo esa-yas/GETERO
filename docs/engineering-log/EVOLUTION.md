@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11727 / 37897
+Progress: 11728 / 37897
 
-- `2023-10-12T16:04:02Z` — **Theo Martin**: Fix race condition in notification queue across packages
 - `2023-10-12T16:09:00Z` — **Jonah Blake**: Add deal tracking activity timeline for multi-tenant path
 - `2023-10-12T16:41:08Z` — **Sofia Park**: test: Add integration tests for lead conversion after incident review
 - `2023-10-12T16:52:51Z` — **Noah Okonkwo**: Batch notification inserts for burst events across packages
@@ -44,3 +43,4 @@ Progress: 11727 / 37897
 - `2023-10-13T16:58:15Z` — **Riley Brooks**: Add attendance clock-in/out endpoints
 - `2023-10-13T17:52:57Z` — **Riley Brooks**: Add file attachment metadata model after incident review
 - `2023-10-13T18:15:31Z` — **Sofia Park**: Add opportunity amount forecasting fields in API gateway
+- `2023-10-13T18:51:52Z` — **Leo Petrov**: refactor: Extract project permission checks shared helper across packages
