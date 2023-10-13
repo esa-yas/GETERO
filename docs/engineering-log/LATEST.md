@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11724
-- when: 2023-10-13T16:20:08Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 11725
+- when: 2023-10-13T16:58:15Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: chore
-- message: Upgrade Prisma and regenerate client with better error codes
-- checksum: a77f9dc2c5bc2717bf69a8cc90c5c0e4c214e878dd4531629cb99ebc45440205
+- kind: feat
+- message: Add attendance clock-in/out endpoints
+- checksum: 31d6385024a01a9d3c630136ba920e449b0acf400c36d0247415d3d0b9f3ea68
