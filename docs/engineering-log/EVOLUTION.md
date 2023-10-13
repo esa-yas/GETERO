@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11733 / 37897
+Progress: 11734 / 37897
 
-- `2023-10-12T19:21:29Z` — **Marcus Webb**: Add CRM customer profile model after incident review
 - `2023-10-12T19:29:57Z` — **Elena Rossi**: Add course enrollment integration coverage behind feature flag
 - `2023-10-12T19:59:56Z` — **Elena Rossi**: refactor: Reorganize Fastify plugin registration order
 - `2023-10-12T20:06:10Z` — **Grace Osei**: chore: Align ESLint rules across packages (#3697)
@@ -44,3 +43,4 @@ Progress: 11733 / 37897
 - `2023-10-13T20:38:28Z` — **Jonah Blake**: Add leave approval workflow tests
 - `2023-10-13T21:19:55Z` — **Grace Osei**: test: Add course enrollment integration coverage behind feature flag
 - `2023-10-13T21:49:53Z` — **Hannah Lind**: refactor: Extract project permission checks shared helper
+- `2023-10-13T23:15:36Z` — **Elena Rossi**: fix: Fix task assignee unique constraint clash (#3734)
