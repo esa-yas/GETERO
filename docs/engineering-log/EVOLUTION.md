@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11721 / 37897
+Progress: 11722 / 37897
 
-- `2023-10-12T12:30:35Z` — **Leo Petrov**: fix: Fix race condition in notification queue behind feature flag
 - `2023-10-12T13:05:15Z` — **Marcus Webb**: Add opportunity amount forecasting fields behind feature flag
 - `2023-10-12T13:10:40Z` — **Noah Okonkwo**: chore: Upgrade Prisma and regenerate client
 - `2023-10-12T13:14:52Z` — **Noah Okonkwo**: chore: Align ESLint rules across packages
@@ -44,3 +43,4 @@ Progress: 11721 / 37897
 - `2023-10-13T12:52:38Z` — **Diego Alvarez**: refactor: Simplify LMS progress calculation pipeline
 - `2023-10-13T13:58:50Z` — **Diego Alvarez**: chore: Update React Query defaults for stale times
 - `2023-10-13T14:29:52Z` — **Marcus Webb**: Fix leave balance double-decrement behind feature flag
+- `2023-10-13T14:44:27Z` — **Elena Rossi**: Add deal tracking activity timeline across packages
