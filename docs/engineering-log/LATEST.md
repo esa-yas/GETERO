@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11722
-- when: 2023-10-13T14:44:27Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 11723
+- when: 2023-10-13T15:07:45Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
 - kind: feat
-- message: Add deal tracking activity timeline across packages
-- checksum: 08b1edca3ffe36af22a5c94d81532d6d96a993ce3dd0fae0b76dbb962c28a8bc
+- message: feat: Add sales pipeline and stage transitions
+- checksum: f00f1d164d64eede8f0df18cb5b44dfb4b581ddb00732c34a599295550e3c6e5
