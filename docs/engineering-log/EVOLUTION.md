@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11712 / 37897
+Progress: 11713 / 37897
 
-- `2023-10-12T07:06:32Z` — **Marcus Webb**: docs: Expand roadmap for education module epics for multi-tenant path
 - `2023-10-12T07:24:42Z` — **Ava Chen**: Refactor CRM repositories for tenant scoping in API gateway
 - `2023-10-12T07:27:32Z` — **Grace Osei**: refactor: Normalize list DTO mappers across modules
 - `2023-10-12T10:36:25Z` — **Diego Alvarez**: Add integration tests for lead conversion for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 11712 / 37897
 - `2023-10-13T08:54:19Z` — **Diego Alvarez**: Fix attendance timezone boundary
 - `2023-10-13T08:59:33Z` — **Theo Martin**: Split HR module into attendance and leave services
 - `2023-10-13T08:59:36Z` — **Hannah Lind**: Reorganize Fastify plugin registration order
+- `2023-10-13T09:59:17Z` — **Leo Petrov**: Fix attendance timezone boundary (#3713)

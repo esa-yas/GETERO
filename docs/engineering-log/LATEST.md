@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11712
-- when: 2023-10-13T08:59:36Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 11713
+- when: 2023-10-13T09:59:17Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: refactor
-- message: Reorganize Fastify plugin registration order
-- checksum: 44b2bfdcc5d370757892878610b6eb7604cccf912a7330d0a3df53c361c63cb8
+- kind: fix
+- message: Fix attendance timezone boundary (#3713)
+- checksum: 64d4ae29d488741645de1d145e447a88da5eb2875fbe521ad1f03840407c599c
