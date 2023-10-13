@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11730
-- when: 2023-10-13T19:49:38Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 11731
+- when: 2023-10-13T20:38:28Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix leave balance double-decrement across packages
-- checksum: 271ff9e43cb27ccb66c5f3915b91c4bd707015dff03f8eaab33514377ef2e96e
+- kind: test
+- message: Add leave approval workflow tests
+- checksum: 3995a7924d0e7abd901577b156580891499e8fe010861c32ace22860b915b335
