@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11704
-- when: 2023-10-13T04:45:32Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 11705
+- when: 2023-10-13T05:38:11Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
 - kind: refactor
-- message: refactor: Split HR module into attendance and leave services (#3704)
-- checksum: 65426cb4ecc1523571cf03f8dcae3c3480209c34c72960bbbacb05462bbf8685
+- message: refactor: Simplify LMS progress calculation pipeline
+- checksum: 3f01c27e0effd03f223baea1e92bc861320d7ca9f7e04af711d794d2bee413f6
