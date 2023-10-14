@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11743
-- when: 2023-10-14T16:16:06Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 11744
+- when: 2023-10-14T16:30:57Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix sprint date validation when overlapping behind feature flag
-- checksum: 9763210e39a5785ba31e023bdc1f7d93123b50fba98875ce8467c2f6c65d23b0
+- kind: chore
+- message: Align ESLint rules across packages across packages
+- checksum: 041baab46febaec2c37178855f09dfae10c1f03633c2ba7d6bca038d14ff8828
