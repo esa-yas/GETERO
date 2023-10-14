@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11737
-- when: 2023-10-14T11:14:10Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 11738
+- when: 2023-10-14T11:22:13Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
 - kind: feat
-- message: Add lead capture and qualification workflow behind feature flag
-- checksum: 5cd65d5d0cf45ce90e50abbbb988c00489b7f0c7fae78c308dd55b52b3707909
+- message: feat: Add project and task domain models across packages
+- checksum: 8781a4604571f706c3a1cfa3dd124b8d456111a52965d9f67336b4532cdcf14c
