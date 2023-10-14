@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11749
-- when: 2023-10-14T21:37:09Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 11750
+- when: 2023-10-14T22:01:21Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add notification center scaffolding with better error codes
-- checksum: a82e6f7dd4bcfd08a3686377df93ab9a1c4a19586c33204dfcc7d79c63eae822
+- kind: test
+- message: Expand CRM customer search unit tests for multi-tenant path
+- checksum: 3b52fe391d733f71386fc261a05c9483698bd412e5cda5c6826cf3a9344a2af2
