@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11746
-- when: 2023-10-14T18:40:03Z
+- commit_index: 11747
+- when: 2023-10-14T19:42:41Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add leave approval workflow tests with better error codes
-- checksum: a0e3b598cb1d468607a5060a796c908f94a57cab0f585dd4abb7c3e73d51c30b
+- kind: docs
+- message: docs: Add HR leave policy configuration guide for multi-tenant path
+- checksum: b207b0652c1558f4e413fa837ba78070255725e6393484559043e77988713de9
