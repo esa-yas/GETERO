@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11742 / 37897
+Progress: 11743 / 37897
 
-- `2023-10-13T01:01:57Z` — **Elena Rossi**: Restrict role assignment to org admins
 - `2023-10-13T04:45:32Z` — **Elena Rossi**: refactor: Split HR module into attendance and leave services (#3704)
 - `2023-10-13T05:38:11Z` — **Noah Okonkwo**: refactor: Simplify LMS progress calculation pipeline
 - `2023-10-13T07:12:33Z` — **Jonah Blake**: Add deal tracking activity timeline for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 11742 / 37897
 - `2023-10-14T14:20:17Z` — **Marcus Webb**: feat: Add employment contract storage model
 - `2023-10-14T14:57:16Z` — **Elena Rossi**: test: Add contract validation schema tests with better error codes
 - `2023-10-14T16:04:45Z` — **Riley Brooks**: Add covering indexes for task board queries (#3742)
+- `2023-10-14T16:16:06Z` — **Priya Nair**: Fix sprint date validation when overlapping behind feature flag
