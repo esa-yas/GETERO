@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11734
-- when: 2023-10-13T23:15:36Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 11735
+- when: 2023-10-14T07:03:35Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix task assignee unique constraint clash (#3734)
-- checksum: 8d3b42e148b9b2e6d05a3fe2a6bbd6f0e77250d04fe7d84e1016dbc072718fd9
+- kind: test
+- message: Add integration tests for lead conversion across packages
+- checksum: e609f52c8cec3e6726b7c78c01281ad643617cfc24ca95023f5eb4a8c97f31bb
