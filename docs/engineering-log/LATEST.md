@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11739
-- when: 2023-10-14T12:45:07Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 11740
+- when: 2023-10-14T14:20:17Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: security
-- message: Add signed URL pattern for file downloads after incident review
-- checksum: 4193fb7f39060d854829da9b7be65c7b83d68914c88629f1179c43825ff1497a
+- kind: feat
+- message: feat: Add employment contract storage model
+- checksum: a566147d9ffebd6ec8738a325118b315905c543ea60b44af4d970a865e02d340
