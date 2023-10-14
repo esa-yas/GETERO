@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11745
-- when: 2023-10-14T16:38:32Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 11746
+- when: 2023-10-14T18:40:03Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix CRM search pagination total count for multi-tenant path
-- checksum: b9e468e0fa2aa0eb8f4603ab2fc26a2d323a06bd775073d55b08a95ecec54ac9
+- kind: test
+- message: test: Add leave approval workflow tests with better error codes
+- checksum: a0e3b598cb1d468607a5060a796c908f94a57cab0f585dd4abb7c3e73d51c30b

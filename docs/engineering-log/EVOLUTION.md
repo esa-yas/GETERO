@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11745 / 37897
+Progress: 11746 / 37897
 
-- `2023-10-13T07:12:33Z` — **Jonah Blake**: Add deal tracking activity timeline for multi-tenant path
 - `2023-10-13T07:48:47Z` — **Amira Hassan**: chore: Update React Query defaults for stale times behind feature flag
 - `2023-10-13T07:56:40Z` — **Sofia Park**: Add task comments and mentions with better error codes
 - `2023-10-13T08:03:22Z` — **Sofia Park**: feat: Add file attachment metadata model
@@ -44,3 +43,4 @@ Progress: 11745 / 37897
 - `2023-10-14T16:16:06Z` — **Priya Nair**: Fix sprint date validation when overlapping behind feature flag
 - `2023-10-14T16:30:57Z` — **Theo Martin**: Align ESLint rules across packages across packages
 - `2023-10-14T16:38:32Z` — **Diego Alvarez**: Fix CRM search pagination total count for multi-tenant path
+- `2023-10-14T18:40:03Z` — **Riley Brooks**: test: Add leave approval workflow tests with better error codes
