@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11738
-- when: 2023-10-14T11:22:13Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 11739
+- when: 2023-10-14T12:45:07Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add project and task domain models across packages
-- checksum: 8781a4604571f706c3a1cfa3dd124b8d456111a52965d9f67336b4532cdcf14c
+- kind: security
+- message: Add signed URL pattern for file downloads after incident review
+- checksum: 4193fb7f39060d854829da9b7be65c7b83d68914c88629f1179c43825ff1497a
