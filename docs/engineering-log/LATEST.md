@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11747
-- when: 2023-10-14T19:42:41Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 11748
+- when: 2023-10-14T20:11:51Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Add HR leave policy configuration guide for multi-tenant path
-- checksum: b207b0652c1558f4e413fa837ba78070255725e6393484559043e77988713de9
+- kind: feat
+- message: feat: Add Kanban column configuration per project (#3748)
+- checksum: 964574a59a9fa1e2795118a6d0d10178059ce7adc4bf95046070df6a8e768609
