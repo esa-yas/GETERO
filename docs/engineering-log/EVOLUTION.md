@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11736 / 37897
+Progress: 11737 / 37897
 
-- `2023-10-12T20:06:10Z` — **Grace Osei**: chore: Align ESLint rules across packages (#3697)
 - `2023-10-12T20:07:10Z` — **Marcus Webb**: docs: Document LMS certificate generation rules with better error codes
 - `2023-10-12T20:21:27Z` — **Marcus Webb**: Add assignment submission flow (#3699)
 - `2023-10-12T22:14:28Z` — **Ava Chen**: feat: Add file attachment metadata model behind feature flag
@@ -44,3 +43,4 @@ Progress: 11736 / 37897
 - `2023-10-13T23:15:36Z` — **Elena Rossi**: fix: Fix task assignee unique constraint clash (#3734)
 - `2023-10-14T07:03:35Z` — **Sofia Park**: Add integration tests for lead conversion across packages
 - `2023-10-14T10:45:59Z` — **Amira Hassan**: test: Add leave approval workflow tests with better error codes
+- `2023-10-14T11:14:10Z` — **Marcus Webb**: Add lead capture and qualification workflow behind feature flag
