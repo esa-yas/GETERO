@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11753
-- when: 2023-10-15T14:25:49Z
+- commit_index: 11754
+- when: 2023-10-15T15:36:18Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Update React Query defaults for stale times (#3753)
-- checksum: 91c8a3be1d95a1fe900028316287c98bdd8e0bac4aebdf1b2d67cf192d9c42f9
+- kind: fix
+- message: Fix exam attempt score rounding
+- checksum: 68d3524a652fa054998020e2ab17c5c65289b057e4df8003dc9437bf733dc60f

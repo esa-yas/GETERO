@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11753 / 37897
+Progress: 11754 / 37897
 
-- `2023-10-13T10:15:31Z` — **Diego Alvarez**: Fix attendance timezone boundary for multi-tenant path
 - `2023-10-13T10:34:24Z` — **Jonah Blake**: chore: Align ESLint rules across packages
 - `2023-10-13T11:47:18Z` — **Sofia Park**: feat: Add customer communication history notes with better error codes
 - `2023-10-13T12:29:54Z` — **Diego Alvarez**: security: Validate webhook secret length requirements with better error codes
@@ -44,3 +43,4 @@ Progress: 11753 / 37897
 - `2023-10-15T05:45:11Z` — **Noah Okonkwo**: Fix sprint date validation when overlapping
 - `2023-10-15T10:50:10Z` — **Diego Alvarez**: Extract project permission checks shared helper across packages
 - `2023-10-15T14:25:49Z` — **Diego Alvarez**: chore: Update React Query defaults for stale times (#3753)
+- `2023-10-15T15:36:18Z` — **Diego Alvarez**: Fix exam attempt score rounding
