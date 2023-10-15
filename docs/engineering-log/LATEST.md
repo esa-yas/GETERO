@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11755
-- when: 2023-10-15T15:55:31Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 11756
+- when: 2023-10-15T18:36:04Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Reorganize Fastify plugin registration order (#3755)
-- checksum: 3cc1e9763ab4bf556d34dfbc85cce417d29a3cdbb34334ac82c32cb26a316f90
+- kind: fix
+- message: Fix CRM search pagination total count in API gateway
+- checksum: f7ddcf57c321eb1dbba30167ae97dfd51f8073e04c7ac59c19feed8bd9f75ad1

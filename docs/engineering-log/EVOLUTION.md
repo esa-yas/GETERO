@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11755 / 37897
+Progress: 11756 / 37897
 
-- `2023-10-13T11:47:18Z` — **Sofia Park**: feat: Add customer communication history notes with better error codes
 - `2023-10-13T12:29:54Z` — **Diego Alvarez**: security: Validate webhook secret length requirements with better error codes
 - `2023-10-13T12:37:36Z` — **Diego Alvarez**: fix: Fix soft-deleted customers appearing in search
 - `2023-10-13T12:52:38Z` — **Diego Alvarez**: refactor: Simplify LMS progress calculation pipeline
@@ -44,3 +43,4 @@ Progress: 11755 / 37897
 - `2023-10-15T14:25:49Z` — **Diego Alvarez**: chore: Update React Query defaults for stale times (#3753)
 - `2023-10-15T15:36:18Z` — **Diego Alvarez**: Fix exam attempt score rounding
 - `2023-10-15T15:55:31Z` — **Diego Alvarez**: refactor: Reorganize Fastify plugin registration order (#3755)
+- `2023-10-15T18:36:04Z` — **Elena Rossi**: Fix CRM search pagination total count in API gateway
