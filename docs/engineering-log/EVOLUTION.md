@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11752 / 37897
+Progress: 11753 / 37897
 
-- `2023-10-13T09:59:17Z` — **Leo Petrov**: Fix attendance timezone boundary (#3713)
 - `2023-10-13T10:15:31Z` — **Diego Alvarez**: Fix attendance timezone boundary for multi-tenant path
 - `2023-10-13T10:34:24Z` — **Jonah Blake**: chore: Align ESLint rules across packages
 - `2023-10-13T11:47:18Z` — **Sofia Park**: feat: Add customer communication history notes with better error codes
@@ -44,3 +43,4 @@ Progress: 11752 / 37897
 - `2023-10-14T22:01:21Z` — **Leo Petrov**: Expand CRM customer search unit tests for multi-tenant path
 - `2023-10-15T05:45:11Z` — **Noah Okonkwo**: Fix sprint date validation when overlapping
 - `2023-10-15T10:50:10Z` — **Diego Alvarez**: Extract project permission checks shared helper across packages
+- `2023-10-15T14:25:49Z` — **Diego Alvarez**: chore: Update React Query defaults for stale times (#3753)
