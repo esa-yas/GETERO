@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11751
-- when: 2023-10-15T05:45:11Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 11752
+- when: 2023-10-15T10:50:10Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix sprint date validation when overlapping
-- checksum: 9a99113c150426502f6295141a46839c3c2b465be4bb4498c303dfe3d7b8a557
+- kind: refactor
+- message: Extract project permission checks shared helper across packages
+- checksum: a3a98c3124b9964f1b7e566364c6257bc23f853cf8c53bef5d5401897582895e
