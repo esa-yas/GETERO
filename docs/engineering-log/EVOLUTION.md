@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11779 / 37897
+Progress: 11780 / 37897
 
-- `2023-10-14T14:20:17Z` — **Marcus Webb**: feat: Add employment contract storage model
 - `2023-10-14T14:57:16Z` — **Elena Rossi**: test: Add contract validation schema tests with better error codes
 - `2023-10-14T16:04:45Z` — **Riley Brooks**: Add covering indexes for task board queries (#3742)
 - `2023-10-14T16:16:06Z` — **Priya Nair**: Fix sprint date validation when overlapping behind feature flag
@@ -44,3 +43,4 @@ Progress: 11779 / 37897
 - `2023-10-16T17:00:37Z` — **Theo Martin**: Split HR module into attendance and leave services
 - `2023-10-16T17:20:27Z` — **Kai Nakamura**: perf: Batch notification inserts for burst events (#3778)
 - `2023-10-16T17:25:04Z` — **Amira Hassan**: Refresh seed data for demo organization
+- `2023-10-16T18:00:29Z` — **Marcus Webb**: docs: Expand roadmap for education module epics

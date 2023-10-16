@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11779
-- when: 2023-10-16T17:25:04Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 11780
+- when: 2023-10-16T18:00:29Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: chore
-- message: Refresh seed data for demo organization
-- checksum: eaa8f89f924236672c7d7bf3f0cea19e1f6189e057eb6d7c2353a2d6328d675f
+- kind: docs
+- message: docs: Expand roadmap for education module epics
+- checksum: 80d1111ddf897eb4aeabe927ce95a708b0256305e1408a6bd239b4708b2e3953
