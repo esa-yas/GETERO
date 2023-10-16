@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11761
-- when: 2023-10-16T08:38:10Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 11762
+- when: 2023-10-16T09:12:24Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: feat
-- message: Add assignment submission flow across packages
-- checksum: a5870e96fbfb77e67fdac4f4dabaade082a428c2280fa7e085b93fa87cbaee65
+- kind: perf
+- message: perf: Improve database indexing strategy for CRM
+- checksum: 730481ca7ecef3473296de96742fb9d2226ca3b6f3c6dadb9821964d1c40f948
