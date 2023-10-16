@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11773
-- when: 2023-10-16T16:17:04Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 11774
+- when: 2023-10-16T16:25:07Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Batch notification inserts for burst events with better error codes
-- checksum: b2d7922507d0f8a5aadb719ab40942a82bfee2b7e65d6224b46e7ec8fe547406
+- kind: test
+- message: Add integration tests for lead conversion
+- checksum: 783d0f6d05638e2e2b3df7c0c6e5212e3155ec3fec447a450918dce1f00b29b3
