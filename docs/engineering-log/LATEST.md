@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11786
-- when: 2023-10-16T20:15:52Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 11787
+- when: 2023-10-16T20:58:37Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Improve database indexing strategy for CRM across packages
-- checksum: 3ce0f038ea6e9484b258640fcc6ad73c3484b02237d38c9fb92ff125e0bac002
+- kind: docs
+- message: docs: Add HR leave policy configuration guide with better error codes
+- checksum: 22b4bc9788c2d6b0628d9fc7a4956a4e7a3f28d07fcff42175dc588c58a7f04d
