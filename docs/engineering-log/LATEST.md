@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11771
-- when: 2023-10-16T14:58:49Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 11772
+- when: 2023-10-16T15:11:30Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: feat
-- message: Add attendance clock-in/out endpoints after incident review
-- checksum: 3303b1a38bfa1e7c0e4be5cad36b5e1a3feaced3b6ccd8c61d606bfa0b8b6c76
+- kind: refactor
+- message: Simplify LMS progress calculation pipeline
+- checksum: 9a5a765e08d5bea7d9ab20676d3c5094f17a7328aa64ed224119272e10eae051
