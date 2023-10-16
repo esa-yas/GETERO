@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11758 / 37897
+Progress: 11759 / 37897
 
-- `2023-10-13T12:52:38Z` — **Diego Alvarez**: refactor: Simplify LMS progress calculation pipeline
 - `2023-10-13T13:58:50Z` — **Diego Alvarez**: chore: Update React Query defaults for stale times
 - `2023-10-13T14:29:52Z` — **Marcus Webb**: Fix leave balance double-decrement behind feature flag
 - `2023-10-13T14:44:27Z` — **Elena Rossi**: Add deal tracking activity timeline across packages
@@ -44,3 +43,4 @@ Progress: 11758 / 37897
 - `2023-10-15T18:36:04Z` — **Elena Rossi**: Fix CRM search pagination total count in API gateway
 - `2023-10-16T01:59:43Z` — **Ava Chen**: chore: Bump Fastify and security-related plugins behind feature flag
 - `2023-10-16T03:33:07Z` — **Noah Okonkwo**: chore: Refresh seed data for demo organization (#3758)
+- `2023-10-16T07:16:42Z` — **Sofia Park**: Fix soft-deleted customers appearing in search for multi-tenant path

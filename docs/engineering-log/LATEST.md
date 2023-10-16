@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11758
-- when: 2023-10-16T03:33:07Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 11759
+- when: 2023-10-16T07:16:42Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Refresh seed data for demo organization (#3758)
-- checksum: adff44023bc449f2067310cb2098caf80b85d499507cec3eefd6f41a725e4de8
+- kind: fix
+- message: Fix soft-deleted customers appearing in search for multi-tenant path
+- checksum: 6b4c9ca224ced80b957de59b95b6235f91a9e873b73d0a2f78fa2c32b7fe4601
