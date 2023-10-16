@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11782
-- when: 2023-10-16T18:24:56Z
+- commit_index: 11783
+- when: 2023-10-16T19:37:38Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: test
-- message: Add contract validation schema tests
-- checksum: 7ffe75825c1fd9850b6509345eee78b6be5f8b8ab6ca64710ddc1e29ad6eb088
+- kind: feat
+- message: feat: Add leave request approval workflow
+- checksum: cd62a5b2417c556b8abfdabf754bc10e1ff4b920dedf2891d28706bea07f6300

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11782 / 37897
+Progress: 11783 / 37897
 
-- `2023-10-14T16:16:06Z` — **Priya Nair**: Fix sprint date validation when overlapping behind feature flag
 - `2023-10-14T16:30:57Z` — **Theo Martin**: Align ESLint rules across packages across packages
 - `2023-10-14T16:38:32Z` — **Diego Alvarez**: Fix CRM search pagination total count for multi-tenant path
 - `2023-10-14T18:40:03Z` — **Riley Brooks**: test: Add leave approval workflow tests with better error codes
@@ -44,3 +43,4 @@ Progress: 11782 / 37897
 - `2023-10-16T18:00:29Z` — **Marcus Webb**: docs: Expand roadmap for education module epics
 - `2023-10-16T18:13:51Z` — **Elena Rossi**: Fix course enrollment capacity race
 - `2023-10-16T18:24:56Z` — **Sofia Park**: Add contract validation schema tests
+- `2023-10-16T19:37:38Z` — **Sofia Park**: feat: Add leave request approval workflow
