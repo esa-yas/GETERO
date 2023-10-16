@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11772
-- when: 2023-10-16T15:11:30Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 11773
+- when: 2023-10-16T16:17:04Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: refactor
-- message: Simplify LMS progress calculation pipeline
-- checksum: 9a5a765e08d5bea7d9ab20676d3c5094f17a7328aa64ed224119272e10eae051
+- kind: perf
+- message: perf: Batch notification inserts for burst events with better error codes
+- checksum: b2d7922507d0f8a5aadb719ab40942a82bfee2b7e65d6224b46e7ec8fe547406
