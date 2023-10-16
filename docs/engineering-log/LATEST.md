@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11785
-- when: 2023-10-16T20:14:57Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 11786
+- when: 2023-10-16T20:15:52Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: security
-- message: Enforce tenant isolation on CRM list endpoints in API gateway
-- checksum: ed5adf3434a22c1c43a65b924c35a21961aba885943ac37b01087c7a31d95fcd
+- kind: perf
+- message: perf: Improve database indexing strategy for CRM across packages
+- checksum: 3ce0f038ea6e9484b258640fcc6ad73c3484b02237d38c9fb92ff125e0bac002
