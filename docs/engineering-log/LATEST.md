@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11780
-- when: 2023-10-16T18:00:29Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 11781
+- when: 2023-10-16T18:13:51Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Expand roadmap for education module epics
-- checksum: 80d1111ddf897eb4aeabe927ce95a708b0256305e1408a6bd239b4708b2e3953
+- kind: fix
+- message: Fix course enrollment capacity race
+- checksum: 80acf743ecded49f78c72fef57ae75f1e6bd3c820b448e4b885ad90324001232
