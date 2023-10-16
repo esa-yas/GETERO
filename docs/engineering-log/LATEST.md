@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11768
-- when: 2023-10-16T14:10:37Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 11769
+- when: 2023-10-16T14:23:52Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix soft-deleted customers appearing in search in API gateway
-- checksum: 63fb8dd6c11df65a7865fdb5581abf88af3eba9bf2624a7d6b88232742282eba
+- kind: feat
+- message: feat: Add performance review cycle entities (#3769)
+- checksum: caa551552e49ac9eceb459618232e493b403084d8911ef077101e555bbfc6aa2
