@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11783
-- when: 2023-10-16T19:37:38Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 11784
+- when: 2023-10-16T20:04:00Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add leave request approval workflow
-- checksum: cd62a5b2417c556b8abfdabf754bc10e1ff4b920dedf2891d28706bea07f6300
+- message: feat: Add employee profile linked to users
+- checksum: 9dffbe66e6abb2945f46dd95acb65a6a7aee90efe1d6c4945f284920e2068123

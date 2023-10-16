@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11783 / 37897
+Progress: 11784 / 37897
 
-- `2023-10-14T16:30:57Z` — **Theo Martin**: Align ESLint rules across packages across packages
 - `2023-10-14T16:38:32Z` — **Diego Alvarez**: Fix CRM search pagination total count for multi-tenant path
 - `2023-10-14T18:40:03Z` — **Riley Brooks**: test: Add leave approval workflow tests with better error codes
 - `2023-10-14T19:42:41Z` — **Riley Brooks**: docs: Add HR leave policy configuration guide for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 11783 / 37897
 - `2023-10-16T18:13:51Z` — **Elena Rossi**: Fix course enrollment capacity race
 - `2023-10-16T18:24:56Z` — **Sofia Park**: Add contract validation schema tests
 - `2023-10-16T19:37:38Z` — **Sofia Park**: feat: Add leave request approval workflow
+- `2023-10-16T20:04:00Z` — **Leo Petrov**: feat: Add employee profile linked to users
