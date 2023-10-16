@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11757
-- when: 2023-10-16T01:59:43Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 11758
+- when: 2023-10-16T03:33:07Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
 - kind: chore
-- message: chore: Bump Fastify and security-related plugins behind feature flag
-- checksum: d02dc3e1f3b2d9e410ec0e577e2f2906d2acccf78468b8acc4276c5a00efac17
+- message: chore: Refresh seed data for demo organization (#3758)
+- checksum: adff44023bc449f2067310cb2098caf80b85d499507cec3eefd6f41a725e4de8
