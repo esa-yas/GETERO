@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11774 / 37897
+Progress: 11775 / 37897
 
-- `2023-10-14T07:03:35Z` — **Sofia Park**: Add integration tests for lead conversion across packages
 - `2023-10-14T10:45:59Z` — **Amira Hassan**: test: Add leave approval workflow tests with better error codes
 - `2023-10-14T11:14:10Z` — **Marcus Webb**: Add lead capture and qualification workflow behind feature flag
 - `2023-10-14T11:22:13Z` — **Kai Nakamura**: feat: Add project and task domain models across packages
@@ -44,3 +43,4 @@ Progress: 11774 / 37897
 - `2023-10-16T15:11:30Z` — **Hannah Lind**: Simplify LMS progress calculation pipeline
 - `2023-10-16T16:17:04Z` — **Noah Okonkwo**: perf: Batch notification inserts for burst events with better error codes
 - `2023-10-16T16:25:07Z` — **Diego Alvarez**: Add integration tests for lead conversion
+- `2023-10-16T16:32:43Z` — **Leo Petrov**: Fix attendance timezone boundary behind feature flag
