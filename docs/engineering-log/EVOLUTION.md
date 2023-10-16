@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11766 / 37897
+Progress: 11767 / 37897
 
-- `2023-10-13T18:15:31Z` — **Sofia Park**: Add opportunity amount forecasting fields in API gateway
 - `2023-10-13T18:51:52Z` — **Leo Petrov**: refactor: Extract project permission checks shared helper across packages
 - `2023-10-13T19:19:17Z` — **Kai Nakamura**: test: Add course enrollment integration coverage
 - `2023-10-13T19:49:38Z` — **Sofia Park**: Fix leave balance double-decrement across packages
@@ -44,3 +43,4 @@ Progress: 11766 / 37897
 - `2023-10-16T10:50:59Z` — **Ava Chen**: Reorganize Fastify plugin registration order with better error codes
 - `2023-10-16T12:01:56Z` — **Leo Petrov**: Add customer communication history notes after incident review
 - `2023-10-16T13:14:57Z` — **Amira Hassan**: test: Add leave approval workflow tests
+- `2023-10-16T13:22:23Z` — **Priya Nair**: Fix soft-deleted customers appearing in search behind feature flag
