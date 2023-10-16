@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11776
-- when: 2023-10-16T16:38:24Z
+- commit_index: 11777
+- when: 2023-10-16T17:00:37Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: feat
-- message: Add customer communication history notes
-- checksum: 68b4d91f09b785440993b03cac732868a383444625947818e373c3009c3b0a86
+- kind: refactor
+- message: Split HR module into attendance and leave services
+- checksum: 40e4a000cfe48312731b5287b5d1f2156ee3fd87241187604f26c3485bb2491f
