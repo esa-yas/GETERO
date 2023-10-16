@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11767
-- when: 2023-10-16T13:22:23Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 11768
+- when: 2023-10-16T14:10:37Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
 - kind: fix
-- message: Fix soft-deleted customers appearing in search behind feature flag
-- checksum: 25e7455039d1c39767e6e05e11ff77a291178c4ccc5d589e43233facd00e932c
+- message: fix: Fix soft-deleted customers appearing in search in API gateway
+- checksum: 63fb8dd6c11df65a7865fdb5581abf88af3eba9bf2624a7d6b88232742282eba
