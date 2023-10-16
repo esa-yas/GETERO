@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11770
-- when: 2023-10-16T14:40:21Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 11771
+- when: 2023-10-16T14:58:49Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix CRM search pagination total count
-- checksum: b65d2ea0cb1f7d9a2540d3815e165de9f3fdeeefdef445a55cdd7ff73923f44b
+- kind: feat
+- message: Add attendance clock-in/out endpoints after incident review
+- checksum: 3303b1a38bfa1e7c0e4be5cad36b5e1a3feaced3b6ccd8c61d606bfa0b8b6c76

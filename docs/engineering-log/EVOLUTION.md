@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11770 / 37897
+Progress: 11771 / 37897
 
-- `2023-10-13T20:38:28Z` — **Jonah Blake**: Add leave approval workflow tests
 - `2023-10-13T21:19:55Z` — **Grace Osei**: test: Add course enrollment integration coverage behind feature flag
 - `2023-10-13T21:49:53Z` — **Hannah Lind**: refactor: Extract project permission checks shared helper
 - `2023-10-13T23:15:36Z` — **Elena Rossi**: fix: Fix task assignee unique constraint clash (#3734)
@@ -44,3 +43,4 @@ Progress: 11770 / 37897
 - `2023-10-16T14:10:37Z` — **Sofia Park**: fix: Fix soft-deleted customers appearing in search in API gateway
 - `2023-10-16T14:23:52Z` — **Amira Hassan**: feat: Add performance review cycle entities (#3769)
 - `2023-10-16T14:40:21Z` — **Amira Hassan**: Fix CRM search pagination total count
+- `2023-10-16T14:58:49Z` — **Theo Martin**: Add attendance clock-in/out endpoints after incident review
