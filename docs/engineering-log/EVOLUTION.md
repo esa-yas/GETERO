@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11769 / 37897
+Progress: 11770 / 37897
 
-- `2023-10-13T19:49:38Z` — **Sofia Park**: Fix leave balance double-decrement across packages
 - `2023-10-13T20:38:28Z` — **Jonah Blake**: Add leave approval workflow tests
 - `2023-10-13T21:19:55Z` — **Grace Osei**: test: Add course enrollment integration coverage behind feature flag
 - `2023-10-13T21:49:53Z` — **Hannah Lind**: refactor: Extract project permission checks shared helper
@@ -44,3 +43,4 @@ Progress: 11769 / 37897
 - `2023-10-16T13:22:23Z` — **Priya Nair**: Fix soft-deleted customers appearing in search behind feature flag
 - `2023-10-16T14:10:37Z` — **Sofia Park**: fix: Fix soft-deleted customers appearing in search in API gateway
 - `2023-10-16T14:23:52Z` — **Amira Hassan**: feat: Add performance review cycle entities (#3769)
+- `2023-10-16T14:40:21Z` — **Amira Hassan**: Fix CRM search pagination total count

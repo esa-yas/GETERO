@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11769
-- when: 2023-10-16T14:23:52Z
+- commit_index: 11770
+- when: 2023-10-16T14:40:21Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add performance review cycle entities (#3769)
-- checksum: caa551552e49ac9eceb459618232e493b403084d8911ef077101e555bbfc6aa2
+- kind: fix
+- message: Fix CRM search pagination total count
+- checksum: b65d2ea0cb1f7d9a2540d3815e165de9f3fdeeefdef445a55cdd7ff73923f44b
