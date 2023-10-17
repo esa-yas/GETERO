@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11788
-- when: 2023-10-16T21:53:46Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 11789
+- when: 2023-10-17T02:33:27Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: feat
-- message: Add deal tracking activity timeline
-- checksum: c1b6e75df259719f43b4e563472fc47a42c21940922c522cd5e42a6aa8fa622c
+- kind: perf
+- message: perf: Cache dashboard KPI partial aggregates
+- checksum: ca2ec45312dd3780f5d7811f99a2ecf30414c606b46a75798e17618e675815c1
