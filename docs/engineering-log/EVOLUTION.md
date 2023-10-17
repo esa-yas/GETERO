@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11801 / 37897
+Progress: 11802 / 37897
 
-- `2023-10-16T09:12:24Z` — **Noah Okonkwo**: perf: Improve database indexing strategy for CRM
 - `2023-10-16T09:26:51Z` — **Hannah Lind**: Restrict role assignment to org admins for multi-tenant path
 - `2023-10-16T10:50:59Z` — **Ava Chen**: Reorganize Fastify plugin registration order with better error codes
 - `2023-10-16T12:01:56Z` — **Leo Petrov**: Add customer communication history notes after incident review
@@ -44,3 +43,4 @@ Progress: 11801 / 37897
 - `2023-10-17T14:51:18Z` — **Leo Petrov**: Normalize list DTO mappers across modules for multi-tenant path
 - `2023-10-17T15:27:55Z` — **Leo Petrov**: Add opportunity amount forecasting fields (#3800)
 - `2023-10-17T15:44:34Z` — **Leo Petrov**: test: Expand CRM customer search unit tests with better error codes
+- `2023-10-17T16:25:31Z` — **Elena Rossi**: test: Add leave approval workflow tests
