@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11812
-- when: 2023-10-17T21:39:41Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 11813
+- when: 2023-10-17T22:36:49Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add project kanban move regression tests behind feature flag
-- checksum: b47e517f125cfc3ef9a847e8280ceb67e4b022916cb9139427483d13fbfc1088
+- kind: feat
+- message: Add skills taxonomy and employee skills (#3813)
+- checksum: 7784cd53ca0992069de1018979e97f9b13eb7c07cd97efcacabfdf6882c1e0a4
