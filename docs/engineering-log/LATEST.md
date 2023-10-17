@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11802
-- when: 2023-10-17T16:25:31Z
+- commit_index: 11803
+- when: 2023-10-17T16:48:55Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add leave approval workflow tests
-- checksum: 117f378e877bc9f4dd610f06840bf0dbac3a78f68783262fb586f565eb6586d0
+- kind: fix
+- message: fix: Fix WebSocket reconnect storm on mobile networks after incident review
+- checksum: 69d03d418afaa113423a0791b6095eb4f88f64745600aa72f69417cfecbfd71f
