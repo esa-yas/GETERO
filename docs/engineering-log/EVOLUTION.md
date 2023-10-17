@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11804 / 37897
+Progress: 11805 / 37897
 
-- `2023-10-16T12:01:56Z` — **Leo Petrov**: Add customer communication history notes after incident review
 - `2023-10-16T13:14:57Z` — **Amira Hassan**: test: Add leave approval workflow tests
 - `2023-10-16T13:22:23Z` — **Priya Nair**: Fix soft-deleted customers appearing in search behind feature flag
 - `2023-10-16T14:10:37Z` — **Sofia Park**: fix: Fix soft-deleted customers appearing in search in API gateway
@@ -44,3 +43,4 @@ Progress: 11804 / 37897
 - `2023-10-17T16:25:31Z` — **Elena Rossi**: test: Add leave approval workflow tests
 - `2023-10-17T16:48:55Z` — **Elena Rossi**: fix: Fix WebSocket reconnect storm on mobile networks after incident review
 - `2023-10-17T17:01:33Z` — **Elena Rossi**: Add leave approval workflow tests across packages
+- `2023-10-17T17:02:38Z` — **Elena Rossi**: security: Enforce tenant isolation on CRM list endpoints

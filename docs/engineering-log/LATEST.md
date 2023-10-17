@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11804
-- when: 2023-10-17T17:01:33Z
+- commit_index: 11805
+- when: 2023-10-17T17:02:38Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: test
-- message: Add leave approval workflow tests across packages
-- checksum: 2b724f90431a0b107cc934cb842343b1e89a4c6366882152f7252cab035d1898
+- kind: security
+- message: security: Enforce tenant isolation on CRM list endpoints
+- checksum: 3f326c3cc3e1e167bb8af3b150e3a096cb7dddc49fd0452bb13705024b4d9b04
