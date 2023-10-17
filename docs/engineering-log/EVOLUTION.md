@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11811 / 37897
+Progress: 11812 / 37897
 
-- `2023-10-16T15:11:30Z` — **Hannah Lind**: Simplify LMS progress calculation pipeline
 - `2023-10-16T16:17:04Z` — **Noah Okonkwo**: perf: Batch notification inserts for burst events with better error codes
 - `2023-10-16T16:25:07Z` — **Diego Alvarez**: Add integration tests for lead conversion
 - `2023-10-16T16:32:43Z` — **Leo Petrov**: Fix attendance timezone boundary behind feature flag
@@ -44,3 +43,4 @@ Progress: 11811 / 37897
 - `2023-10-17T20:30:09Z` — **Jonah Blake**: Add project kanban move regression tests after incident review
 - `2023-10-17T20:42:58Z` — **Hannah Lind**: Split HR module into attendance and leave services behind feature flag
 - `2023-10-17T20:44:55Z` — **Ava Chen**: feat: Add attendance clock-in/out endpoints in API gateway
+- `2023-10-17T21:39:41Z` — **Kai Nakamura**: test: Add project kanban move regression tests behind feature flag
