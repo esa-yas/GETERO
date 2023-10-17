@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11809 / 37897
+Progress: 11810 / 37897
 
-- `2023-10-16T14:40:21Z` — **Amira Hassan**: Fix CRM search pagination total count
 - `2023-10-16T14:58:49Z` — **Theo Martin**: Add attendance clock-in/out endpoints after incident review
 - `2023-10-16T15:11:30Z` — **Hannah Lind**: Simplify LMS progress calculation pipeline
 - `2023-10-16T16:17:04Z` — **Noah Okonkwo**: perf: Batch notification inserts for burst events with better error codes
@@ -44,3 +43,4 @@ Progress: 11809 / 37897
 - `2023-10-17T19:37:40Z` — **Elena Rossi**: security: Enforce tenant isolation on CRM list endpoints
 - `2023-10-17T20:19:01Z` — **Elena Rossi**: perf: Add covering indexes for task board queries for multi-tenant path
 - `2023-10-17T20:30:09Z` — **Jonah Blake**: Add project kanban move regression tests after incident review
+- `2023-10-17T20:42:58Z` — **Hannah Lind**: Split HR module into attendance and leave services behind feature flag
