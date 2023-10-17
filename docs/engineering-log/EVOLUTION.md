@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11806 / 37897
+Progress: 11807 / 37897
 
-- `2023-10-16T13:22:23Z` — **Priya Nair**: Fix soft-deleted customers appearing in search behind feature flag
 - `2023-10-16T14:10:37Z` — **Sofia Park**: fix: Fix soft-deleted customers appearing in search in API gateway
 - `2023-10-16T14:23:52Z` — **Amira Hassan**: feat: Add performance review cycle entities (#3769)
 - `2023-10-16T14:40:21Z` — **Amira Hassan**: Fix CRM search pagination total count
@@ -44,3 +43,4 @@ Progress: 11806 / 37897
 - `2023-10-17T17:01:33Z` — **Elena Rossi**: Add leave approval workflow tests across packages
 - `2023-10-17T17:02:38Z` — **Elena Rossi**: security: Enforce tenant isolation on CRM list endpoints
 - `2023-10-17T19:36:45Z` — **Priya Nair**: Add leave approval workflow tests
+- `2023-10-17T19:37:40Z` — **Elena Rossi**: security: Enforce tenant isolation on CRM list endpoints
