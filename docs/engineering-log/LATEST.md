@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11790
-- when: 2023-10-17T03:27:45Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 11791
+- when: 2023-10-17T06:05:02Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add performance review cycle entities with better error codes
-- checksum: 91974f861ddfba4992fb3ae3fea985aab39f351477dbaffcdf3a1afa70e42df9
+- kind: perf
+- message: perf: Add covering indexes for task board queries
+- checksum: f8d69a56ccfd8ea815d5426fddb9184d0037bab12faea43ca6f4210987d56c41

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11790 / 37897
+Progress: 11791 / 37897
 
-- `2023-10-15T05:45:11Z` — **Noah Okonkwo**: Fix sprint date validation when overlapping
 - `2023-10-15T10:50:10Z` — **Diego Alvarez**: Extract project permission checks shared helper across packages
 - `2023-10-15T14:25:49Z` — **Diego Alvarez**: chore: Update React Query defaults for stale times (#3753)
 - `2023-10-15T15:36:18Z` — **Diego Alvarez**: Fix exam attempt score rounding
@@ -44,3 +43,4 @@ Progress: 11790 / 37897
 - `2023-10-16T21:53:46Z` — **Kai Nakamura**: Add deal tracking activity timeline
 - `2023-10-17T02:33:27Z` — **Marcus Webb**: perf: Cache dashboard KPI partial aggregates
 - `2023-10-17T03:27:45Z` — **Sofia Park**: feat: Add performance review cycle entities with better error codes
+- `2023-10-17T06:05:02Z` — **Grace Osei**: perf: Add covering indexes for task board queries
