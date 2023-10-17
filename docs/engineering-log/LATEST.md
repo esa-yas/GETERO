@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11798
-- when: 2023-10-17T14:36:53Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 11799
+- when: 2023-10-17T14:51:18Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add employee goals and check-ins across packages
-- checksum: ffd7ccf9d8331696fb202b283b33ba7853d7283d22f00ebbfcc72eb1e5edf408
+- kind: refactor
+- message: Normalize list DTO mappers across modules for multi-tenant path
+- checksum: 9f452806229d544b10cbf14300cb4acf7f04b79f396e64e875646d44bbcef0e7

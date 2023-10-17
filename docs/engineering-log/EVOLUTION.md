@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11798 / 37897
+Progress: 11799 / 37897
 
-- `2023-10-16T07:16:42Z` — **Sofia Park**: Fix soft-deleted customers appearing in search for multi-tenant path
 - `2023-10-16T08:01:34Z` — **Priya Nair**: chore: Upgrade Prisma and regenerate client after incident review
 - `2023-10-16T08:38:10Z` — **Priya Nair**: Add assignment submission flow across packages
 - `2023-10-16T09:12:24Z` — **Noah Okonkwo**: perf: Improve database indexing strategy for CRM
@@ -44,3 +43,4 @@ Progress: 11798 / 37897
 - `2023-10-17T13:17:52Z` — **Priya Nair**: docs: Expand roadmap for education module epics
 - `2023-10-17T13:38:32Z` — **Jonah Blake**: fix: Fix leave balance double-decrement with better error codes
 - `2023-10-17T14:36:53Z` — **Marcus Webb**: feat: Add employee goals and check-ins across packages
+- `2023-10-17T14:51:18Z` — **Leo Petrov**: Normalize list DTO mappers across modules for multi-tenant path
