@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11793
-- when: 2023-10-17T08:39:01Z
+- commit_index: 11794
+- when: 2023-10-17T12:40:23Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: feat
-- message: Add task comments and mentions in API gateway
-- checksum: 34cafd7ceb92eec5e1ef025bef931349ad36416498e8aa1c47906746878f699b
+- kind: refactor
+- message: refactor: Split HR module into attendance and leave services with better error codes
+- checksum: 9f07faf2948670075ca9eabbff49739d2f1df771698863b5c7682260d442f032

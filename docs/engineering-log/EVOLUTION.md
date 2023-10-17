@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11793 / 37897
+Progress: 11794 / 37897
 
-- `2023-10-15T15:36:18Z` — **Diego Alvarez**: Fix exam attempt score rounding
 - `2023-10-15T15:55:31Z` — **Diego Alvarez**: refactor: Reorganize Fastify plugin registration order (#3755)
 - `2023-10-15T18:36:04Z` — **Elena Rossi**: Fix CRM search pagination total count in API gateway
 - `2023-10-16T01:59:43Z` — **Ava Chen**: chore: Bump Fastify and security-related plugins behind feature flag
@@ -44,3 +43,4 @@ Progress: 11793 / 37897
 - `2023-10-17T06:05:02Z` — **Grace Osei**: perf: Add covering indexes for task board queries
 - `2023-10-17T07:29:44Z` — **Grace Osei**: perf: Add covering indexes for task board queries
 - `2023-10-17T08:39:01Z` — **Elena Rossi**: Add task comments and mentions in API gateway
+- `2023-10-17T12:40:23Z` — **Elena Rossi**: refactor: Split HR module into attendance and leave services with better error codes
