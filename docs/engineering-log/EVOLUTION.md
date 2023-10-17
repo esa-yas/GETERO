@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11803 / 37897
+Progress: 11804 / 37897
 
-- `2023-10-16T10:50:59Z` — **Ava Chen**: Reorganize Fastify plugin registration order with better error codes
 - `2023-10-16T12:01:56Z` — **Leo Petrov**: Add customer communication history notes after incident review
 - `2023-10-16T13:14:57Z` — **Amira Hassan**: test: Add leave approval workflow tests
 - `2023-10-16T13:22:23Z` — **Priya Nair**: Fix soft-deleted customers appearing in search behind feature flag
@@ -44,3 +43,4 @@ Progress: 11803 / 37897
 - `2023-10-17T15:44:34Z` — **Leo Petrov**: test: Expand CRM customer search unit tests with better error codes
 - `2023-10-17T16:25:31Z` — **Elena Rossi**: test: Add leave approval workflow tests
 - `2023-10-17T16:48:55Z` — **Elena Rossi**: fix: Fix WebSocket reconnect storm on mobile networks after incident review
+- `2023-10-17T17:01:33Z` — **Elena Rossi**: Add leave approval workflow tests across packages
