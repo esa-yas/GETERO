@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11823 / 37897
+Progress: 11824 / 37897
 
-- `2023-10-16T20:04:00Z` — **Leo Petrov**: feat: Add employee profile linked to users
 - `2023-10-16T20:14:57Z` — **Grace Osei**: Enforce tenant isolation on CRM list endpoints in API gateway
 - `2023-10-16T20:15:52Z` — **Ava Chen**: perf: Improve database indexing strategy for CRM across packages
 - `2023-10-16T20:58:37Z` — **Hannah Lind**: docs: Add HR leave policy configuration guide with better error codes
@@ -44,3 +43,4 @@ Progress: 11823 / 37897
 - `2023-10-18T11:15:02Z` — **Kai Nakamura**: docs: Document CRM pipeline stage contracts
 - `2023-10-18T11:52:18Z` — **Jonah Blake**: Add API key management for integrations
 - `2023-10-18T11:53:03Z` — **Jonah Blake**: refactor: Refactor CRM repositories for tenant scoping behind feature flag
+- `2023-10-18T12:20:30Z` — **Jonah Blake**: chore: Update React Query defaults for stale times across packages
