@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11820 / 37897
+Progress: 11821 / 37897
 
-- `2023-10-16T18:13:51Z` — **Elena Rossi**: Fix course enrollment capacity race
 - `2023-10-16T18:24:56Z` — **Sofia Park**: Add contract validation schema tests
 - `2023-10-16T19:37:38Z` — **Sofia Park**: feat: Add leave request approval workflow
 - `2023-10-16T20:04:00Z` — **Leo Petrov**: feat: Add employee profile linked to users
@@ -44,3 +43,4 @@ Progress: 11820 / 37897
 - `2023-10-18T09:17:29Z` — **Leo Petrov**: Validate webhook secret length requirements behind feature flag
 - `2023-10-18T09:21:14Z` — **Jonah Blake**: Update React Query defaults for stale times across packages
 - `2023-10-18T09:49:06Z` — **Riley Brooks**: feat: Add exam and question bank models
+- `2023-10-18T11:15:02Z` — **Kai Nakamura**: docs: Document CRM pipeline stage contracts
