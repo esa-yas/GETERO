@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11835 / 37897
+Progress: 11836 / 37897
 
-- `2023-10-17T13:17:52Z` — **Priya Nair**: docs: Expand roadmap for education module epics
 - `2023-10-17T13:38:32Z` — **Jonah Blake**: fix: Fix leave balance double-decrement with better error codes
 - `2023-10-17T14:36:53Z` — **Marcus Webb**: feat: Add employee goals and check-ins across packages
 - `2023-10-17T14:51:18Z` — **Leo Petrov**: Normalize list DTO mappers across modules for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 11835 / 37897
 - `2023-10-18T14:34:00Z` — **Marcus Webb**: Document CRM pipeline stage contracts
 - `2023-10-18T15:01:47Z` — **Riley Brooks**: refactor: Split HR module into attendance and leave services
 - `2023-10-18T15:43:18Z` — **Noah Okonkwo**: feat: Add sprint planning entities with better error codes
+- `2023-10-18T16:34:28Z` — **Ava Chen**: feat: Add employee goals and check-ins with better error codes
