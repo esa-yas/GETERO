@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11845 / 37897
+Progress: 11846 / 37897
 
-- `2023-10-17T19:36:45Z` — **Priya Nair**: Add leave approval workflow tests
 - `2023-10-17T19:37:40Z` — **Elena Rossi**: security: Enforce tenant isolation on CRM list endpoints
 - `2023-10-17T20:19:01Z` — **Elena Rossi**: perf: Add covering indexes for task board queries for multi-tenant path
 - `2023-10-17T20:30:09Z` — **Jonah Blake**: Add project kanban move regression tests after incident review
@@ -44,3 +43,4 @@ Progress: 11845 / 37897
 - `2023-10-18T19:43:59Z` — **Priya Nair**: fix: Fix pipeline stage reorder off-by-one
 - `2023-10-18T19:44:40Z` — **Noah Okonkwo**: fix: Fix soft-deleted customers appearing in search
 - `2023-10-18T19:53:26Z` — **Riley Brooks**: fix: Fix file upload MIME allowlist bypass for multi-tenant path
+- `2023-10-18T20:03:59Z` — **Marcus Webb**: Add course enrollment integration coverage

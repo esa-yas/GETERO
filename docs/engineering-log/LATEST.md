@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11845
-- when: 2023-10-18T19:53:26Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 11846
+- when: 2023-10-18T20:03:59Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix file upload MIME allowlist bypass for multi-tenant path
-- checksum: 32473fec597bf2f1fa458e911412cfe906a6cef073028683f99c4335180d6ed8
+- kind: test
+- message: Add course enrollment integration coverage
+- checksum: 5780ecbec3219cf2c38f07a50fbcc1219f9a6e3f200b7fbf46119434144e6726
