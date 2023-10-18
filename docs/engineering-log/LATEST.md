@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11843
-- when: 2023-10-18T19:43:59Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 11844
+- when: 2023-10-18T19:44:40Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
 - kind: fix
-- message: fix: Fix pipeline stage reorder off-by-one
-- checksum: 56f1f86a5e393fe12562749a4ae9b90dc717d024bc86ba98dff795866ba016b7
+- message: fix: Fix soft-deleted customers appearing in search
+- checksum: 822b1c2fada307d0ac8b50ec637ef11e831ca9211bc4ae7640dac786d8644b74

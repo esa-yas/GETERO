@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11843 / 37897
+Progress: 11844 / 37897
 
-- `2023-10-17T17:01:33Z` — **Elena Rossi**: Add leave approval workflow tests across packages
 - `2023-10-17T17:02:38Z` — **Elena Rossi**: security: Enforce tenant isolation on CRM list endpoints
 - `2023-10-17T19:36:45Z` — **Priya Nair**: Add leave approval workflow tests
 - `2023-10-17T19:37:40Z` — **Elena Rossi**: security: Enforce tenant isolation on CRM list endpoints
@@ -44,3 +43,4 @@ Progress: 11843 / 37897
 - `2023-10-18T18:20:23Z` — **Marcus Webb**: fix: Fix soft-deleted customers appearing in search
 - `2023-10-18T19:04:49Z` — **Theo Martin**: fix: Fix race condition in notification queue behind feature flag
 - `2023-10-18T19:43:59Z` — **Priya Nair**: fix: Fix pipeline stage reorder off-by-one
+- `2023-10-18T19:44:40Z` — **Noah Okonkwo**: fix: Fix soft-deleted customers appearing in search
