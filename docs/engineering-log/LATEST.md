@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11827
-- when: 2023-10-18T12:32:45Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 11828
+- when: 2023-10-18T12:40:09Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
 - kind: refactor
-- message: Simplify LMS progress calculation pipeline in API gateway
-- checksum: b7919448d7b86957c559ad895eb53b57995219f793e6d4eee91e2ba588180e04
+- message: Refactor CRM repositories for tenant scoping
+- checksum: 054e883792f8220436d7f9703505ab506fbeb536b9b7f9c9509f5b3416836e6f
