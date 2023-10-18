@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11844
-- when: 2023-10-18T19:44:40Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 11845
+- when: 2023-10-18T19:53:26Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
 - kind: fix
-- message: fix: Fix soft-deleted customers appearing in search
-- checksum: 822b1c2fada307d0ac8b50ec637ef11e831ca9211bc4ae7640dac786d8644b74
+- message: fix: Fix file upload MIME allowlist bypass for multi-tenant path
+- checksum: 32473fec597bf2f1fa458e911412cfe906a6cef073028683f99c4335180d6ed8
