@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11842
-- when: 2023-10-18T19:04:49Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 11843
+- when: 2023-10-18T19:43:59Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
 - kind: fix
-- message: fix: Fix race condition in notification queue behind feature flag
-- checksum: 469c93cd5832cbb31d9f9fddb88477c5b17d6e12fe5fbd869d6364624cb8d1e8
+- message: fix: Fix pipeline stage reorder off-by-one
+- checksum: 56f1f86a5e393fe12562749a4ae9b90dc717d024bc86ba98dff795866ba016b7

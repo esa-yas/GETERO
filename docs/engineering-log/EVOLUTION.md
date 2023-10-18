@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11842 / 37897
+Progress: 11843 / 37897
 
-- `2023-10-17T16:48:55Z` — **Elena Rossi**: fix: Fix WebSocket reconnect storm on mobile networks after incident review
 - `2023-10-17T17:01:33Z` — **Elena Rossi**: Add leave approval workflow tests across packages
 - `2023-10-17T17:02:38Z` — **Elena Rossi**: security: Enforce tenant isolation on CRM list endpoints
 - `2023-10-17T19:36:45Z` — **Priya Nair**: Add leave approval workflow tests
@@ -44,3 +43,4 @@ Progress: 11842 / 37897
 - `2023-10-18T17:46:19Z` — **Theo Martin**: fix: Fix file upload MIME allowlist bypass
 - `2023-10-18T18:20:23Z` — **Marcus Webb**: fix: Fix soft-deleted customers appearing in search
 - `2023-10-18T19:04:49Z` — **Theo Martin**: fix: Fix race condition in notification queue behind feature flag
+- `2023-10-18T19:43:59Z` — **Priya Nair**: fix: Fix pipeline stage reorder off-by-one
