@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11826 / 37897
+Progress: 11827 / 37897
 
-- `2023-10-16T20:58:37Z` — **Hannah Lind**: docs: Add HR leave policy configuration guide with better error codes
 - `2023-10-16T21:53:46Z` — **Kai Nakamura**: Add deal tracking activity timeline
 - `2023-10-17T02:33:27Z` — **Marcus Webb**: perf: Cache dashboard KPI partial aggregates
 - `2023-10-17T03:27:45Z` — **Sofia Park**: feat: Add performance review cycle entities with better error codes
@@ -44,3 +43,4 @@ Progress: 11826 / 37897
 - `2023-10-18T12:20:30Z` — **Jonah Blake**: chore: Update React Query defaults for stale times across packages
 - `2023-10-18T12:23:54Z` — **Ava Chen**: security: Add signed URL pattern for file downloads after incident review
 - `2023-10-18T12:29:52Z` — **Noah Okonkwo**: Add time entry logging API (#3826)
+- `2023-10-18T12:32:45Z` — **Ava Chen**: Simplify LMS progress calculation pipeline in API gateway
