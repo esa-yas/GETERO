@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11824
-- when: 2023-10-18T12:20:30Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 11825
+- when: 2023-10-18T12:23:54Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Update React Query defaults for stale times across packages
-- checksum: f0d9bd9ee048e215cea448d4f2753022677a7dcb553e8b36ea38f61fbb914256
+- kind: security
+- message: security: Add signed URL pattern for file downloads after incident review
+- checksum: 87dddecafc20075b15b393eb54df9fdfa835281c3d097ebbb8ce25c0b77333c7
