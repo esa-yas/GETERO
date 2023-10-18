@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11829
-- when: 2023-10-18T12:58:55Z
+- commit_index: 11830
+- when: 2023-10-18T14:08:13Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix attendance timezone boundary (#3829)
-- checksum: abbe37da7669d5530fffbd8ac964437a8f1c0ac6c0091c4c52e06b7458420bb2
+- kind: chore
+- message: Refresh seed data for demo organization
+- checksum: b28bbfa66a67ed7051bfdef28cf43bcacce034532df1e3172c70e05d9664e063
