@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11828
-- when: 2023-10-18T12:40:09Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 11829
+- when: 2023-10-18T12:58:55Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: refactor
-- message: Refactor CRM repositories for tenant scoping
-- checksum: 054e883792f8220436d7f9703505ab506fbeb536b9b7f9c9509f5b3416836e6f
+- kind: fix
+- message: fix: Fix attendance timezone boundary (#3829)
+- checksum: abbe37da7669d5530fffbd8ac964437a8f1c0ac6c0091c4c52e06b7458420bb2
