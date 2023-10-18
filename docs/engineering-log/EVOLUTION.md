@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11814 / 37897
+Progress: 11815 / 37897
 
-- `2023-10-16T16:32:43Z` — **Leo Petrov**: Fix attendance timezone boundary behind feature flag
 - `2023-10-16T16:38:24Z` — **Theo Martin**: Add customer communication history notes
 - `2023-10-16T17:00:37Z` — **Theo Martin**: Split HR module into attendance and leave services
 - `2023-10-16T17:20:27Z` — **Kai Nakamura**: perf: Batch notification inserts for burst events (#3778)
@@ -44,3 +43,4 @@ Progress: 11814 / 37897
 - `2023-10-17T21:39:41Z` — **Kai Nakamura**: test: Add project kanban move regression tests behind feature flag
 - `2023-10-17T22:36:49Z` — **Grace Osei**: Add skills taxonomy and employee skills (#3813)
 - `2023-10-17T23:36:52Z` — **Amira Hassan**: test: Add leave approval workflow tests after incident review
+- `2023-10-18T00:00:40Z` — **Hannah Lind**: perf: Add covering indexes for task board queries behind feature flag

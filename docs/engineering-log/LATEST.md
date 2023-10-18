@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11814
-- when: 2023-10-17T23:36:52Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 11815
+- when: 2023-10-18T00:00:40Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add leave approval workflow tests after incident review
-- checksum: 9508525b8a825ee31cc36260d6a115bd371f3dbdb976b7f910d24d0ff7bf8751
+- kind: perf
+- message: perf: Add covering indexes for task board queries behind feature flag
+- checksum: 7a12a1312c7c085c12be25ae91efad9775200f06b7783547329ad1976a64e4c6
