@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11834
-- when: 2023-10-18T15:01:47Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 11835
+- when: 2023-10-18T15:43:18Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Split HR module into attendance and leave services
-- checksum: 7918e2814d99e9145bc2e45d731dd0765ba90081aaef26699e81fe8c7b6dc8eb
+- kind: feat
+- message: feat: Add sprint planning entities with better error codes
+- checksum: 0a9220ccec644df8c33dc38a031d42cd15e58c938700727eb337fc61cb4263e6
