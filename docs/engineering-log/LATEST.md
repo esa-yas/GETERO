@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11830
-- when: 2023-10-18T14:08:13Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 11831
+- when: 2023-10-18T14:28:08Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: chore
-- message: Refresh seed data for demo organization
-- checksum: b28bbfa66a67ed7051bfdef28cf43bcacce034532df1e3172c70e05d9664e063
+- kind: feat
+- message: feat: Add skills taxonomy and employee skills for multi-tenant path
+- checksum: b760c15d99e912eca95740dbbe5b7a248b4ffec1b8a310dc4fc79a4827b92139
