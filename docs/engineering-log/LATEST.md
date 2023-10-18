@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11833
-- when: 2023-10-18T14:34:00Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 11834
+- when: 2023-10-18T15:01:47Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: docs
-- message: Document CRM pipeline stage contracts
-- checksum: b66857fd6c839eb98f4c849adfa44e27f6ea932f5d7e06c200ae304840d1fcb8
+- kind: refactor
+- message: refactor: Split HR module into attendance and leave services
+- checksum: 7918e2814d99e9145bc2e45d731dd0765ba90081aaef26699e81fe8c7b6dc8eb
