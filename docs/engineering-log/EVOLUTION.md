@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11839 / 37897
+Progress: 11840 / 37897
 
-- `2023-10-17T15:27:55Z` — **Leo Petrov**: Add opportunity amount forecasting fields (#3800)
 - `2023-10-17T15:44:34Z` — **Leo Petrov**: test: Expand CRM customer search unit tests with better error codes
 - `2023-10-17T16:25:31Z` — **Elena Rossi**: test: Add leave approval workflow tests
 - `2023-10-17T16:48:55Z` — **Elena Rossi**: fix: Fix WebSocket reconnect storm on mobile networks after incident review
@@ -44,3 +43,4 @@ Progress: 11839 / 37897
 - `2023-10-18T16:54:50Z` — **Priya Nair**: Audit log permission grant/revoke events (#3837)
 - `2023-10-18T17:09:43Z` — **Kai Nakamura**: chore: Update React Query defaults for stale times
 - `2023-10-18T17:32:32Z` — **Noah Okonkwo**: perf: Batch notification inserts for burst events (#3839)
+- `2023-10-18T17:46:19Z` — **Theo Martin**: fix: Fix file upload MIME allowlist bypass

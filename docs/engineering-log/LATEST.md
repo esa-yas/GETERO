@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11839
-- when: 2023-10-18T17:32:32Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 11840
+- when: 2023-10-18T17:46:19Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Batch notification inserts for burst events (#3839)
-- checksum: 55e0912bdf0b8c9e71f02d7fa2e1df9de14c7c63c8aead865d061aa2171e5d7e
+- kind: fix
+- message: fix: Fix file upload MIME allowlist bypass
+- checksum: afcb5d7d4ee3ca73ba39391692ee8460130c33035a0fddb097c0ae66e2e1e69d
