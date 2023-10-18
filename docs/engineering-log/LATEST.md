@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11817
-- when: 2023-10-18T08:45:24Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 11818
+- when: 2023-10-18T09:17:29Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Add HR leave policy configuration guide
-- checksum: 3b52f2a6e356cdff1def2a752fad1c22faece0c7fdb4ed78a6f54673a6de6299
+- kind: security
+- message: Validate webhook secret length requirements behind feature flag
+- checksum: 995378a975cc09c824e56c6cbe337c2d167b9e8800d2cd17d10d928158eea5f2
