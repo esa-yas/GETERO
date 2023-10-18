@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11819 / 37897
+Progress: 11820 / 37897
 
-- `2023-10-16T18:00:29Z` — **Marcus Webb**: docs: Expand roadmap for education module epics
 - `2023-10-16T18:13:51Z` — **Elena Rossi**: Fix course enrollment capacity race
 - `2023-10-16T18:24:56Z` — **Sofia Park**: Add contract validation schema tests
 - `2023-10-16T19:37:38Z` — **Sofia Park**: feat: Add leave request approval workflow
@@ -44,3 +43,4 @@ Progress: 11819 / 37897
 - `2023-10-18T08:45:24Z` — **Marcus Webb**: docs: Add HR leave policy configuration guide
 - `2023-10-18T09:17:29Z` — **Leo Petrov**: Validate webhook secret length requirements behind feature flag
 - `2023-10-18T09:21:14Z` — **Jonah Blake**: Update React Query defaults for stale times across packages
+- `2023-10-18T09:49:06Z` — **Riley Brooks**: feat: Add exam and question bank models
