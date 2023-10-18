@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11832
-- when: 2023-10-18T14:28:25Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 11833
+- when: 2023-10-18T14:34:00Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
 - kind: docs
-- message: docs: Expand roadmap for education module epics
-- checksum: fff19cdec076cf65b5e155334a5bd298e5b25831755a274e08617c4394059a8b
+- message: Document CRM pipeline stage contracts
+- checksum: b66857fd6c839eb98f4c849adfa44e27f6ea932f5d7e06c200ae304840d1fcb8
