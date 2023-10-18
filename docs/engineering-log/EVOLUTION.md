@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11822 / 37897
+Progress: 11823 / 37897
 
-- `2023-10-16T19:37:38Z` — **Sofia Park**: feat: Add leave request approval workflow
 - `2023-10-16T20:04:00Z` — **Leo Petrov**: feat: Add employee profile linked to users
 - `2023-10-16T20:14:57Z` — **Grace Osei**: Enforce tenant isolation on CRM list endpoints in API gateway
 - `2023-10-16T20:15:52Z` — **Ava Chen**: perf: Improve database indexing strategy for CRM across packages
@@ -44,3 +43,4 @@ Progress: 11822 / 37897
 - `2023-10-18T09:49:06Z` — **Riley Brooks**: feat: Add exam and question bank models
 - `2023-10-18T11:15:02Z` — **Kai Nakamura**: docs: Document CRM pipeline stage contracts
 - `2023-10-18T11:52:18Z` — **Jonah Blake**: Add API key management for integrations
+- `2023-10-18T11:53:03Z` — **Jonah Blake**: refactor: Refactor CRM repositories for tenant scoping behind feature flag

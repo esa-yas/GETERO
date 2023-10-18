@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11822
-- when: 2023-10-18T11:52:18Z
+- commit_index: 11823
+- when: 2023-10-18T11:53:03Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: feat
-- message: Add API key management for integrations
-- checksum: 9ea3f8a07f372f84c129ea73222031b8c46d755de046c66112f2032dd7653363
+- kind: refactor
+- message: refactor: Refactor CRM repositories for tenant scoping behind feature flag
+- checksum: 8b1880c046ac05014cebee23c198e059c7d80a9a32a357ace5d8286cff40b098
