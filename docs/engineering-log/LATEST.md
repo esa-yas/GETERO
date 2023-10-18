@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11821
-- when: 2023-10-18T11:15:02Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 11822
+- when: 2023-10-18T11:52:18Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Document CRM pipeline stage contracts
-- checksum: 112495449e2fb92e30953b5bbb0774832785c5b8307e1893f831d352c60b62c2
+- kind: feat
+- message: Add API key management for integrations
+- checksum: 9ea3f8a07f372f84c129ea73222031b8c46d755de046c66112f2032dd7653363
