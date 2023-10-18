@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11815 / 37897
+Progress: 11816 / 37897
 
-- `2023-10-16T16:38:24Z` — **Theo Martin**: Add customer communication history notes
 - `2023-10-16T17:00:37Z` — **Theo Martin**: Split HR module into attendance and leave services
 - `2023-10-16T17:20:27Z` — **Kai Nakamura**: perf: Batch notification inserts for burst events (#3778)
 - `2023-10-16T17:25:04Z` — **Amira Hassan**: Refresh seed data for demo organization
@@ -44,3 +43,4 @@ Progress: 11815 / 37897
 - `2023-10-17T22:36:49Z` — **Grace Osei**: Add skills taxonomy and employee skills (#3813)
 - `2023-10-17T23:36:52Z` — **Amira Hassan**: test: Add leave approval workflow tests after incident review
 - `2023-10-18T00:00:40Z` — **Hannah Lind**: perf: Add covering indexes for task board queries behind feature flag
+- `2023-10-18T06:42:14Z` — **Theo Martin**: feat: Add assignment submission flow behind feature flag
