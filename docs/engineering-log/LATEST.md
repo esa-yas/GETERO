@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11838
-- when: 2023-10-18T17:09:43Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 11839
+- when: 2023-10-18T17:32:32Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Update React Query defaults for stale times
-- checksum: 6d539f12d50e1e8b65522f70eb215cb104c62b09e7f618f8f7ff1c6ad4454d37
+- kind: perf
+- message: perf: Batch notification inserts for burst events (#3839)
+- checksum: 55e0912bdf0b8c9e71f02d7fa2e1df9de14c7c63c8aead865d061aa2171e5d7e
