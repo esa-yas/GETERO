@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11869
-- when: 2023-10-19T18:33:30Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 11870
+- when: 2023-10-19T19:07:20Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add LMS course and lesson schema
-- checksum: 87abe5cb0c10132059398c8c79ae765b2c3e806b7552f451bf87fa4ef31a8f0d
+- kind: refactor
+- message: Simplify LMS progress calculation pipeline
+- checksum: 4d0cbd9a72ea01e2c1588ca7d9275616a9db8af9a276623f3d781e08495f6a2f
