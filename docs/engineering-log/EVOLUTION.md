@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11851 / 37897
+Progress: 11852 / 37897
 
-- `2023-10-17T21:39:41Z` — **Kai Nakamura**: test: Add project kanban move regression tests behind feature flag
 - `2023-10-17T22:36:49Z` — **Grace Osei**: Add skills taxonomy and employee skills (#3813)
 - `2023-10-17T23:36:52Z` — **Amira Hassan**: test: Add leave approval workflow tests after incident review
 - `2023-10-18T00:00:40Z` — **Hannah Lind**: perf: Add covering indexes for task board queries behind feature flag
@@ -44,3 +43,4 @@ Progress: 11851 / 37897
 - `2023-10-18T22:56:24Z` — **Sofia Park**: Improve database indexing strategy for CRM
 - `2023-10-19T01:54:21Z` — **Elena Rossi**: fix: Fix file upload MIME allowlist bypass across packages
 - `2023-10-19T02:06:59Z` — **Elena Rossi**: fix: Fix task assignee unique constraint clash after incident review
+- `2023-10-19T05:30:19Z` — **Sofia Park**: Add integration tests for lead conversion
