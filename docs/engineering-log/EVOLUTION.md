@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11870 / 37897
+Progress: 11871 / 37897
 
-- `2023-10-18T14:28:08Z` — **Sofia Park**: feat: Add skills taxonomy and employee skills for multi-tenant path
 - `2023-10-18T14:28:25Z` — **Jonah Blake**: docs: Expand roadmap for education module epics
 - `2023-10-18T14:34:00Z` — **Marcus Webb**: Document CRM pipeline stage contracts
 - `2023-10-18T15:01:47Z` — **Riley Brooks**: refactor: Split HR module into attendance and leave services
@@ -44,3 +43,4 @@ Progress: 11870 / 37897
 - `2023-10-19T18:10:41Z` — **Amira Hassan**: feat: Add certificate issuance records behind feature flag
 - `2023-10-19T18:33:30Z` — **Hannah Lind**: feat: Add LMS course and lesson schema
 - `2023-10-19T19:07:20Z` — **Priya Nair**: Simplify LMS progress calculation pipeline
+- `2023-10-19T19:55:52Z` — **Priya Nair**: Fix task assignee unique constraint clash
