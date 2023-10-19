@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11857
-- when: 2023-10-19T10:08:42Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 11858
+- when: 2023-10-19T10:11:16Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add attendance clock-in/out endpoints with better error codes
-- checksum: 353e1d49ec4979a8f1ae8a88bd147031162b5067bf57a68eb354c2c61dedf25d
+- kind: fix
+- message: fix: Fix exam attempt score rounding after incident review
+- checksum: a4ac89df8501ea58620fbbe6f0e5dbb3229698682f05ce701b10f05a66fa6f7a
