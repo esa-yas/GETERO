@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11859
-- when: 2023-10-19T10:46:05Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 11860
+- when: 2023-10-19T11:45:33Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add LMS course and lesson schema for multi-tenant path
-- checksum: a8442a2f649c193dd948fcf618c2ea13a4a3d4339d829e860f44a4bc04439569
+- kind: test
+- message: test: Add course enrollment integration coverage after incident review
+- checksum: 606306894987e5f4f6af40e92d4fbb0f8af73d58a6e98a86a99c0f79d9859515
