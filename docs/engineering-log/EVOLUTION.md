@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11867 / 37897
+Progress: 11868 / 37897
 
-- `2023-10-18T12:40:09Z` — **Jonah Blake**: Refactor CRM repositories for tenant scoping
 - `2023-10-18T12:58:55Z` — **Diego Alvarez**: fix: Fix attendance timezone boundary (#3829)
 - `2023-10-18T14:08:13Z` — **Diego Alvarez**: Refresh seed data for demo organization
 - `2023-10-18T14:28:08Z` — **Sofia Park**: feat: Add skills taxonomy and employee skills for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 11867 / 37897
 - `2023-10-19T16:17:54Z` — **Ava Chen**: refactor: Simplify LMS progress calculation pipeline with better error codes
 - `2023-10-19T17:04:56Z` — **Hannah Lind**: Add course enrollment integration coverage
 - `2023-10-19T18:08:21Z` — **Diego Alvarez**: Fix CRM search pagination total count after incident review
+- `2023-10-19T18:10:41Z` — **Amira Hassan**: feat: Add certificate issuance records behind feature flag
