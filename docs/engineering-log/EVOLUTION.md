@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11856 / 37897
+Progress: 11857 / 37897
 
-- `2023-10-18T08:45:24Z` — **Marcus Webb**: docs: Add HR leave policy configuration guide
 - `2023-10-18T09:17:29Z` — **Leo Petrov**: Validate webhook secret length requirements behind feature flag
 - `2023-10-18T09:21:14Z` — **Jonah Blake**: Update React Query defaults for stale times across packages
 - `2023-10-18T09:49:06Z` — **Riley Brooks**: feat: Add exam and question bank models
@@ -44,3 +43,4 @@ Progress: 11856 / 37897
 - `2023-10-19T08:01:23Z` — **Elena Rossi**: fix: Fix task assignee unique constraint clash in API gateway
 - `2023-10-19T08:41:48Z` — **Kai Nakamura**: Fix sprint date validation when overlapping for multi-tenant path
 - `2023-10-19T09:37:00Z` — **Elena Rossi**: Improve database indexing strategy for CRM
+- `2023-10-19T10:08:42Z` — **Riley Brooks**: feat: Add attendance clock-in/out endpoints with better error codes

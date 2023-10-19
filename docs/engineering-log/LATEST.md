@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11856
-- when: 2023-10-19T09:37:00Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 11857
+- when: 2023-10-19T10:08:42Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: perf
-- message: Improve database indexing strategy for CRM
-- checksum: 73fd446948976e558fc8f3d45e933955a768a6aede8a6c00dc98972347fbf808
+- kind: feat
+- message: feat: Add attendance clock-in/out endpoints with better error codes
+- checksum: 353e1d49ec4979a8f1ae8a88bd147031162b5067bf57a68eb354c2c61dedf25d
