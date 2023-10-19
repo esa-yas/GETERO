@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11873
-- when: 2023-10-19T22:08:41Z
+- commit_index: 11874
+- when: 2023-10-19T23:35:51Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add time entry logging API across packages
-- checksum: 755b3ae9bfa89f1c2dda1a26712ac59bf5703d6bfc3b56621ea2a83387362910
+- message: Add API key management for integrations
+- checksum: 9e68a12d9dc29363a98b1eaf4a9e75603bfc61dedf4a21e1a03e232d346fa460
