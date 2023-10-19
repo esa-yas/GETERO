@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11868
-- when: 2023-10-19T18:10:41Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 11869
+- when: 2023-10-19T18:33:30Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add certificate issuance records behind feature flag
-- checksum: 1b64ea5cf04e22a2abcd6eb217f25a91e0d4d03c3605f1e0c5b413382b8f73e7
+- message: feat: Add LMS course and lesson schema
+- checksum: 87abe5cb0c10132059398c8c79ae765b2c3e806b7552f451bf87fa4ef31a8f0d
