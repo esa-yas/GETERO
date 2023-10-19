@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11861 / 37897
+Progress: 11862 / 37897
 
-- `2023-10-18T11:52:18Z` — **Jonah Blake**: Add API key management for integrations
 - `2023-10-18T11:53:03Z` — **Jonah Blake**: refactor: Refactor CRM repositories for tenant scoping behind feature flag
 - `2023-10-18T12:20:30Z` — **Jonah Blake**: chore: Update React Query defaults for stale times across packages
 - `2023-10-18T12:23:54Z` — **Ava Chen**: security: Add signed URL pattern for file downloads after incident review
@@ -44,3 +43,4 @@ Progress: 11861 / 37897
 - `2023-10-19T10:46:05Z` — **Riley Brooks**: feat: Add LMS course and lesson schema for multi-tenant path
 - `2023-10-19T11:45:33Z` — **Theo Martin**: test: Add course enrollment integration coverage after incident review
 - `2023-10-19T12:47:51Z` — **Theo Martin**: test: Expand CRM customer search unit tests for multi-tenant path
+- `2023-10-19T13:49:18Z` — **Sofia Park**: feat: Add leave request approval workflow after incident review

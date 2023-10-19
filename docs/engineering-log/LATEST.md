@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11861
-- when: 2023-10-19T12:47:51Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 11862
+- when: 2023-10-19T13:49:18Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: test
-- message: test: Expand CRM customer search unit tests for multi-tenant path
-- checksum: badb08d6e2509660aaa02657ac0aad453bf4129926efde3f269378e2ed8882a2
+- kind: feat
+- message: feat: Add leave request approval workflow after incident review
+- checksum: 133cee6e804cd2f152d6d483b2bc775a60c22cd4f06bb81c468e6d4db6c0c2f7
