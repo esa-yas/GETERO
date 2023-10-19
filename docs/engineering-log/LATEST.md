@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11852
-- when: 2023-10-19T05:30:19Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 11853
+- when: 2023-10-19T07:06:13Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: test
-- message: Add integration tests for lead conversion
-- checksum: a6741bfbbfb5a04a2974e2453fe1526d9847ac29c86a32202c8f9e29251a4b75
+- kind: docs
+- message: docs: Expand roadmap for education module epics after incident review
+- checksum: e4ee8279ec67c26791000799e3918649799959027be6ef20d43d7fd43c0d0336

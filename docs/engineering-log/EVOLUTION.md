@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11852 / 37897
+Progress: 11853 / 37897
 
-- `2023-10-17T22:36:49Z` — **Grace Osei**: Add skills taxonomy and employee skills (#3813)
 - `2023-10-17T23:36:52Z` — **Amira Hassan**: test: Add leave approval workflow tests after incident review
 - `2023-10-18T00:00:40Z` — **Hannah Lind**: perf: Add covering indexes for task board queries behind feature flag
 - `2023-10-18T06:42:14Z` — **Theo Martin**: feat: Add assignment submission flow behind feature flag
@@ -44,3 +43,4 @@ Progress: 11852 / 37897
 - `2023-10-19T01:54:21Z` — **Elena Rossi**: fix: Fix file upload MIME allowlist bypass across packages
 - `2023-10-19T02:06:59Z` — **Elena Rossi**: fix: Fix task assignee unique constraint clash after incident review
 - `2023-10-19T05:30:19Z` — **Sofia Park**: Add integration tests for lead conversion
+- `2023-10-19T07:06:13Z` — **Noah Okonkwo**: docs: Expand roadmap for education module epics after incident review
