@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11853
-- when: 2023-10-19T07:06:13Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 11854
+- when: 2023-10-19T08:01:23Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Expand roadmap for education module epics after incident review
-- checksum: e4ee8279ec67c26791000799e3918649799959027be6ef20d43d7fd43c0d0336
+- kind: fix
+- message: fix: Fix task assignee unique constraint clash in API gateway
+- checksum: 4f65c125d5bbafa767d22f28695601b172d77134920955cb750503806dab0b9c
