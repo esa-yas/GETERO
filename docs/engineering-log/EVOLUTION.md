@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11850 / 37897
+Progress: 11851 / 37897
 
-- `2023-10-17T20:44:55Z` — **Ava Chen**: feat: Add attendance clock-in/out endpoints in API gateway
 - `2023-10-17T21:39:41Z` — **Kai Nakamura**: test: Add project kanban move regression tests behind feature flag
 - `2023-10-17T22:36:49Z` — **Grace Osei**: Add skills taxonomy and employee skills (#3813)
 - `2023-10-17T23:36:52Z` — **Amira Hassan**: test: Add leave approval workflow tests after incident review
@@ -44,3 +43,4 @@ Progress: 11850 / 37897
 - `2023-10-18T22:52:46Z` — **Kai Nakamura**: Bump Fastify and security-related plugins
 - `2023-10-18T22:56:24Z` — **Sofia Park**: Improve database indexing strategy for CRM
 - `2023-10-19T01:54:21Z` — **Elena Rossi**: fix: Fix file upload MIME allowlist bypass across packages
+- `2023-10-19T02:06:59Z` — **Elena Rossi**: fix: Fix task assignee unique constraint clash after incident review
