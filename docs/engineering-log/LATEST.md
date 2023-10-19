@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11858
-- when: 2023-10-19T10:11:16Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 11859
+- when: 2023-10-19T10:46:05Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix exam attempt score rounding after incident review
-- checksum: a4ac89df8501ea58620fbbe6f0e5dbb3229698682f05ce701b10f05a66fa6f7a
+- kind: feat
+- message: feat: Add LMS course and lesson schema for multi-tenant path
+- checksum: a8442a2f649c193dd948fcf618c2ea13a4a3d4339d829e860f44a4bc04439569

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11858 / 37897
+Progress: 11859 / 37897
 
-- `2023-10-18T09:21:14Z` — **Jonah Blake**: Update React Query defaults for stale times across packages
 - `2023-10-18T09:49:06Z` — **Riley Brooks**: feat: Add exam and question bank models
 - `2023-10-18T11:15:02Z` — **Kai Nakamura**: docs: Document CRM pipeline stage contracts
 - `2023-10-18T11:52:18Z` — **Jonah Blake**: Add API key management for integrations
@@ -44,3 +43,4 @@ Progress: 11858 / 37897
 - `2023-10-19T09:37:00Z` — **Elena Rossi**: Improve database indexing strategy for CRM
 - `2023-10-19T10:08:42Z` — **Riley Brooks**: feat: Add attendance clock-in/out endpoints with better error codes
 - `2023-10-19T10:11:16Z` — **Diego Alvarez**: fix: Fix exam attempt score rounding after incident review
+- `2023-10-19T10:46:05Z` — **Riley Brooks**: feat: Add LMS course and lesson schema for multi-tenant path
