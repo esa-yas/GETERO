@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11880
-- when: 2023-10-20T06:56:22Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 11881
+- when: 2023-10-20T07:22:24Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Bump Fastify and security-related plugins for multi-tenant path
-- checksum: 54055368cec3bfe46e33dc32f35e96e5286ece202f41d5b4bc75467ab165a937
+- kind: fix
+- message: Fix sprint date validation when overlapping across packages
+- checksum: 32a97700c8dfa377c42757c65d3c3c98465ebcb8cba4afd7dcbe5cdc40a887bf

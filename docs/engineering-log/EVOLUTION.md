@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11880 / 37897
+Progress: 11881 / 37897
 
-- `2023-10-18T18:20:23Z` — **Marcus Webb**: fix: Fix soft-deleted customers appearing in search
 - `2023-10-18T19:04:49Z` — **Theo Martin**: fix: Fix race condition in notification queue behind feature flag
 - `2023-10-18T19:43:59Z` — **Priya Nair**: fix: Fix pipeline stage reorder off-by-one
 - `2023-10-18T19:44:40Z` — **Noah Okonkwo**: fix: Fix soft-deleted customers appearing in search
@@ -44,3 +43,4 @@ Progress: 11880 / 37897
 - `2023-10-20T03:40:50Z` — **Elena Rossi**: Normalize list DTO mappers across modules
 - `2023-10-20T05:15:44Z` — **Riley Brooks**: feat: Add performance review cycle entities
 - `2023-10-20T06:56:22Z` — **Grace Osei**: chore: Bump Fastify and security-related plugins for multi-tenant path
+- `2023-10-20T07:22:24Z` — **Sofia Park**: Fix sprint date validation when overlapping across packages
