@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11878
-- when: 2023-10-20T03:40:50Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 11879
+- when: 2023-10-20T05:15:44Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: refactor
-- message: Normalize list DTO mappers across modules
-- checksum: f05640964ecc52586f7e88ac9012c6fb4105c03f26bd93ff985d003b634597c7
+- kind: feat
+- message: feat: Add performance review cycle entities
+- checksum: 2937082a842ed057119b4b8a5d68397617e917c07c0e5ac1799ba7779d6a580c
