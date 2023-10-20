@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11896
-- when: 2023-10-20T19:34:02Z
+- commit_index: 11897
+- when: 2023-10-20T20:34:22Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Add HR leave policy configuration guide for multi-tenant path
-- checksum: 4d90a75570f86994381ce8f12b44c1c67040b71b98bf03276d89b856751cc1ff
+- kind: feat
+- message: Add API key management for integrations
+- checksum: d375716f1702ff44c0a9dcb074ab187323183c251a7dabf443cde2c4cea674f1
