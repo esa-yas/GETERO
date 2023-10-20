@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11895 / 37897
+Progress: 11896 / 37897
 
-- `2023-10-19T09:37:00Z` — **Elena Rossi**: Improve database indexing strategy for CRM
 - `2023-10-19T10:08:42Z` — **Riley Brooks**: feat: Add attendance clock-in/out endpoints with better error codes
 - `2023-10-19T10:11:16Z` — **Diego Alvarez**: fix: Fix exam attempt score rounding after incident review
 - `2023-10-19T10:46:05Z` — **Riley Brooks**: feat: Add LMS course and lesson schema for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 11895 / 37897
 - `2023-10-20T17:43:40Z` — **Hannah Lind**: feat: Add Kanban column configuration per project with better error codes
 - `2023-10-20T18:16:07Z` — **Theo Martin**: Add leave approval workflow tests behind feature flag
 - `2023-10-20T19:20:20Z` — **Ava Chen**: Add course enrollment integration coverage
+- `2023-10-20T19:34:02Z` — **Priya Nair**: docs: Add HR leave policy configuration guide for multi-tenant path

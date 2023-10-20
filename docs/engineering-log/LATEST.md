@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11895
-- when: 2023-10-20T19:20:20Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 11896
+- when: 2023-10-20T19:34:02Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: test
-- message: Add course enrollment integration coverage
-- checksum: 1fd759b9f53d8d6159287fd907f58742cd08695381a88edb284094e3a6f1653e
+- kind: docs
+- message: docs: Add HR leave policy configuration guide for multi-tenant path
+- checksum: 4d90a75570f86994381ce8f12b44c1c67040b71b98bf03276d89b856751cc1ff
