@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11894
-- when: 2023-10-20T18:16:07Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 11895
+- when: 2023-10-20T19:20:20Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
 - kind: test
-- message: Add leave approval workflow tests behind feature flag
-- checksum: 984fb437ae5560bcfca1af57f09d9e86660f0d2dccddccc22e7b6c4882b3cf91
+- message: Add course enrollment integration coverage
+- checksum: 1fd759b9f53d8d6159287fd907f58742cd08695381a88edb284094e3a6f1653e
