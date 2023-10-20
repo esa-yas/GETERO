@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11885
-- when: 2023-10-20T08:42:28Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 11886
+- when: 2023-10-20T10:08:22Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: feat
-- message: Add certificate issuance records with better error codes
-- checksum: 4353f576795b5d6aa86a6c45f308fd72cf540ad4834323f1ea18d64670313123
+- kind: fix
+- message: Fix race condition in notification queue for multi-tenant path
+- checksum: 60e9b10c35b439a9940e8652607b11f69aaf3c7806850413a6a6c6b7047acec9
