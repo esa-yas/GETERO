@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11893 / 37897
+Progress: 11894 / 37897
 
-- `2023-10-19T08:01:23Z` — **Elena Rossi**: fix: Fix task assignee unique constraint clash in API gateway
 - `2023-10-19T08:41:48Z` — **Kai Nakamura**: Fix sprint date validation when overlapping for multi-tenant path
 - `2023-10-19T09:37:00Z` — **Elena Rossi**: Improve database indexing strategy for CRM
 - `2023-10-19T10:08:42Z` — **Riley Brooks**: feat: Add attendance clock-in/out endpoints with better error codes
@@ -44,3 +43,4 @@ Progress: 11893 / 37897
 - `2023-10-20T17:16:52Z` — **Hannah Lind**: Add deal tracking activity timeline after incident review
 - `2023-10-20T17:32:24Z` — **Ava Chen**: chore: Update React Query defaults for stale times
 - `2023-10-20T17:43:40Z` — **Hannah Lind**: feat: Add Kanban column configuration per project with better error codes
+- `2023-10-20T18:16:07Z` — **Theo Martin**: Add leave approval workflow tests behind feature flag
