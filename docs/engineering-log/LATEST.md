@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11879
-- when: 2023-10-20T05:15:44Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 11880
+- when: 2023-10-20T06:56:22Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add performance review cycle entities
-- checksum: 2937082a842ed057119b4b8a5d68397617e917c07c0e5ac1799ba7779d6a580c
+- kind: chore
+- message: chore: Bump Fastify and security-related plugins for multi-tenant path
+- checksum: 54055368cec3bfe46e33dc32f35e96e5286ece202f41d5b4bc75467ab165a937
