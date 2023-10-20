@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11881
-- when: 2023-10-20T07:22:24Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 11882
+- when: 2023-10-20T08:06:52Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix sprint date validation when overlapping across packages
-- checksum: 32a97700c8dfa377c42757c65d3c3c98465ebcb8cba4afd7dcbe5cdc40a887bf
+- kind: security
+- message: Audit log permission grant/revoke events behind feature flag
+- checksum: e4357f169817352ca57c386aa2c0530a828db3fe04aa6d68b25b94fce05ec896
