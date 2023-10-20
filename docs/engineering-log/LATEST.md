@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11891
-- when: 2023-10-20T17:16:52Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 11892
+- when: 2023-10-20T17:32:24Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: feat
-- message: Add deal tracking activity timeline after incident review
-- checksum: 304d2cf463cb20007758b6c896be6b5c14ea079d53e0056674c08c4760cd75ac
+- kind: chore
+- message: chore: Update React Query defaults for stale times
+- checksum: c088c2f33aba027ae523157692a29705f71d95af88fe1a84cce40853b9b61034
