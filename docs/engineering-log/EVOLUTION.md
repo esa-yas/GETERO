@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11884 / 37897
+Progress: 11885 / 37897
 
-- `2023-10-18T19:53:26Z` — **Riley Brooks**: fix: Fix file upload MIME allowlist bypass for multi-tenant path
 - `2023-10-18T20:03:59Z` — **Marcus Webb**: Add course enrollment integration coverage
 - `2023-10-18T20:12:00Z` — **Marcus Webb**: feat: Add lesson progress tracking in API gateway
 - `2023-10-18T22:52:46Z` — **Kai Nakamura**: Bump Fastify and security-related plugins
@@ -44,3 +43,4 @@ Progress: 11884 / 37897
 - `2023-10-20T08:06:52Z` — **Amira Hassan**: Audit log permission grant/revoke events behind feature flag
 - `2023-10-20T08:30:14Z` — **Amira Hassan**: security: Enforce tenant isolation on CRM list endpoints
 - `2023-10-20T08:37:00Z` — **Elena Rossi**: feat: Add file attachment metadata model with better error codes
+- `2023-10-20T08:42:28Z` — **Priya Nair**: Add certificate issuance records with better error codes
