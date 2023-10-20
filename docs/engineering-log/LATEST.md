@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11889
-- when: 2023-10-20T14:49:34Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 11890
+- when: 2023-10-20T16:07:21Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: refactor
-- message: Extract project permission checks shared helper (#3889)
-- checksum: 26d0d699567705b6f6a926138c14c9e25857dd2d5f20a7396369677edc361784
+- kind: test
+- message: test: Add project kanban move regression tests
+- checksum: 9ff0e639bbd0117d21cba7bcce9008600582c5c54f1d4b6bcd61a7896b9d59a5

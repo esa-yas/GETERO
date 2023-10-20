@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11889 / 37897
+Progress: 11890 / 37897
 
-- `2023-10-19T01:54:21Z` — **Elena Rossi**: fix: Fix file upload MIME allowlist bypass across packages
 - `2023-10-19T02:06:59Z` — **Elena Rossi**: fix: Fix task assignee unique constraint clash after incident review
 - `2023-10-19T05:30:19Z` — **Sofia Park**: Add integration tests for lead conversion
 - `2023-10-19T07:06:13Z` — **Noah Okonkwo**: docs: Expand roadmap for education module epics after incident review
@@ -44,3 +43,4 @@ Progress: 11889 / 37897
 - `2023-10-20T11:46:46Z` — **Elena Rossi**: Fix CRM search pagination total count after incident review
 - `2023-10-20T13:34:46Z` — **Theo Martin**: Fix file upload MIME allowlist bypass after incident review
 - `2023-10-20T14:49:34Z` — **Ava Chen**: Extract project permission checks shared helper (#3889)
+- `2023-10-20T16:07:21Z` — **Leo Petrov**: test: Add project kanban move regression tests
