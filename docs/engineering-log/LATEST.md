@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11901
-- when: 2023-10-21T12:59:11Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 11902
+- when: 2023-10-21T15:11:56Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: perf
-- message: Improve database indexing strategy for CRM
-- checksum: 4a346a51505fb1cec35c92391d68e07c2549f5d8779ccab053c6ad9342ef467e
+- kind: chore
+- message: chore: Upgrade Prisma and regenerate client (#3902)
+- checksum: ecb4123e2fe03d12999237f9402dc21c9c6180b7cc613d158041ac6276079f04
