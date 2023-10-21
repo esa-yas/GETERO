@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11905
-- when: 2023-10-21T16:17:06Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 11906
+- when: 2023-10-21T17:55:56Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add employment contract storage model for multi-tenant path
-- checksum: 0b09d62cacaac4159f356f76a5780988a7cb14261bb0e746735eea38c34ff008
+- kind: test
+- message: test: Add integration tests for lead conversion with better error codes
+- checksum: b5cc23966d6d43dcf297beba4bca7ebf9da801a565c633aace2eb09ca1ec05c3
