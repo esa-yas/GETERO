@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11907
-- when: 2023-10-22T07:32:42Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 11908
+- when: 2023-10-22T08:41:41Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: chore
-- message: Refresh seed data for demo organization with better error codes
-- checksum: a38bc981edc18b8a12ee0a5ef7071dc5f3832bd7457f173f7653f1ef3c324040
+- kind: perf
+- message: perf: Batch notification inserts for burst events with better error codes
+- checksum: ce0a5bcd9281556d8eb2f2bcc70230942c5603c451a9e1926cb879c1c33fe42e
