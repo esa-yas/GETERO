@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11911
-- when: 2023-10-22T14:22:28Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 11912
+- when: 2023-10-22T14:39:33Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: perf
-- message: Cache dashboard KPI partial aggregates in API gateway
-- checksum: f2b11bda77464e163c07fe111434bf231d8da441fde6358d3fe060938878ecf4
+- kind: security
+- message: security: Enforce tenant isolation on CRM list endpoints behind feature flag
+- checksum: d7a9f42e832671884c45eb4a5716f904845e9a3190cb26aa5d52fc47aff71bd9
