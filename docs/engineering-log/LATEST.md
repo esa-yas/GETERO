@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11913
-- when: 2023-10-22T16:37:02Z
+- commit_index: 11914
+- when: 2023-10-22T17:56:13Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: security
-- message: security: Audit log permission grant/revoke events after incident review
-- checksum: 504896bee08ca0088c8789d1c6037b1f27f0ff22e3e0f22c88b0a89b461d5ba8
+- kind: fix
+- message: Fix attendance timezone boundary
+- checksum: 231c99da61d4a4e90ea9e7e88cac2855bd71e67db2465a9160dc35909d4c9f3c
