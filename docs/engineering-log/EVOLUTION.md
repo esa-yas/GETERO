@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11908 / 37897
+Progress: 11909 / 37897
 
-- `2023-10-19T18:33:30Z` — **Hannah Lind**: feat: Add LMS course and lesson schema
 - `2023-10-19T19:07:20Z` — **Priya Nair**: Simplify LMS progress calculation pipeline
 - `2023-10-19T19:55:52Z` — **Priya Nair**: Fix task assignee unique constraint clash
 - `2023-10-19T20:23:45Z` — **Jonah Blake**: feat: Add employee goals and check-ins (#3872)
@@ -44,3 +43,4 @@ Progress: 11908 / 37897
 - `2023-10-21T17:55:56Z` — **Elena Rossi**: test: Add integration tests for lead conversion with better error codes
 - `2023-10-22T07:32:42Z` — **Diego Alvarez**: Refresh seed data for demo organization with better error codes
 - `2023-10-22T08:41:41Z` — **Amira Hassan**: perf: Batch notification inserts for burst events with better error codes
+- `2023-10-22T09:22:06Z` — **Amira Hassan**: Add API key management for integrations for multi-tenant path
