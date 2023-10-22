@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11906
-- when: 2023-10-21T17:55:56Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 11907
+- when: 2023-10-22T07:32:42Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add integration tests for lead conversion with better error codes
-- checksum: b5cc23966d6d43dcf297beba4bca7ebf9da801a565c633aace2eb09ca1ec05c3
+- kind: chore
+- message: Refresh seed data for demo organization with better error codes
+- checksum: a38bc981edc18b8a12ee0a5ef7071dc5f3832bd7457f173f7653f1ef3c324040
