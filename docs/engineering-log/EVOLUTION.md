@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11914 / 37897
+Progress: 11915 / 37897
 
-- `2023-10-20T01:07:52Z` — **Theo Martin**: perf: Improve database indexing strategy for CRM after incident review
 - `2023-10-20T01:19:09Z` — **Kai Nakamura**: test: Add leave approval workflow tests across packages
 - `2023-10-20T03:25:46Z` — **Kai Nakamura**: test: Add project kanban move regression tests
 - `2023-10-20T03:40:50Z` — **Elena Rossi**: Normalize list DTO mappers across modules
@@ -44,3 +43,4 @@ Progress: 11914 / 37897
 - `2023-10-22T14:39:33Z` — **Jonah Blake**: security: Enforce tenant isolation on CRM list endpoints behind feature flag
 - `2023-10-22T16:37:02Z` — **Jonah Blake**: security: Audit log permission grant/revoke events after incident review
 - `2023-10-22T17:56:13Z` — **Jonah Blake**: Fix attendance timezone boundary
+- `2023-10-22T20:24:43Z` — **Grace Osei**: Add HR leave policy configuration guide across packages

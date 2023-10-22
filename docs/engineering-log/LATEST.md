@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11914
-- when: 2023-10-22T17:56:13Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 11915
+- when: 2023-10-22T20:24:43Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix attendance timezone boundary
-- checksum: 231c99da61d4a4e90ea9e7e88cac2855bd71e67db2465a9160dc35909d4c9f3c
+- kind: docs
+- message: Add HR leave policy configuration guide across packages
+- checksum: 7fcf55367be0ec15f2fb4ad2fc1380a9c387154cb00f255b47b9ce5a0efac110
