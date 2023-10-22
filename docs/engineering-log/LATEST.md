@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11910
-- when: 2023-10-22T09:58:23Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 11911
+- when: 2023-10-22T14:22:28Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add skills taxonomy and employee skills in API gateway
-- checksum: cf371a97c7e70cc013baad68248a3c9eff4d267f0ba69fdfa00887888e9e596e
+- kind: perf
+- message: Cache dashboard KPI partial aggregates in API gateway
+- checksum: f2b11bda77464e163c07fe111434bf231d8da441fde6358d3fe060938878ecf4
