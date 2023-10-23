@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11943
-- when: 2023-10-23T17:15:57Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 11944
+- when: 2023-10-23T18:23:50Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: feat
-- message: Add employee profile linked to users (#3943)
-- checksum: 2d4b651376a211f044d644b1ae476ed291f8ed750597bb6846ce444e063304ba
+- kind: perf
+- message: Improve database indexing strategy for CRM
+- checksum: ca7dcdc6f3a0a05d1ce8e574c97df3efd7f83f083ed0751f9199427e8fc3b1f2
