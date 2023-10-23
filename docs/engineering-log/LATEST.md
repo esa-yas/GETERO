@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11933
-- when: 2023-10-23T14:03:48Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 11934
+- when: 2023-10-23T14:34:03Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: perf
-- message: Optimize customer search query performance in API gateway
-- checksum: 7a6d9c9f067ff9b3729306142931601d059cf494a7b1a02b9c8c69d2beec7110
+- kind: feat
+- message: Add project and task domain models
+- checksum: 9534625cdcdc373bad25ab97c8c9bc1dcd4d67730ca7ccc8077cf988306d5cac
