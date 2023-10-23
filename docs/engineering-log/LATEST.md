@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11922
-- when: 2023-10-23T06:34:10Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 11923
+- when: 2023-10-23T07:55:14Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix WebSocket reconnect storm on mobile networks
-- checksum: 02b499666c3237bc1edb3cc027635a6f1a38047425bad7e6b48546fde65b8d96
+- kind: perf
+- message: perf: Cache dashboard KPI partial aggregates after incident review
+- checksum: 808196ad2e6aeabedc146e9cfa680a592c4a4f9908981a675f3f0f65bd53a6f6
