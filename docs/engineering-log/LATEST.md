@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11937
-- when: 2023-10-23T14:56:56Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 11938
+- when: 2023-10-23T15:11:12Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: feat
-- message: Add webhook endpoint registration after incident review
-- checksum: 3a65f333fc655168c507de861c6440214c7e88183f39f1b860d0f521965a5b43
+- kind: security
+- message: security: Restrict role assignment to org admins
+- checksum: 5b5fe24f1dac32582a583c341df1394abb486d57cef5dda013b3a09de913b298
