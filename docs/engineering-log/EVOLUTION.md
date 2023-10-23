@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11926 / 37897
+Progress: 11927 / 37897
 
-- `2023-10-20T11:46:46Z` — **Elena Rossi**: Fix CRM search pagination total count after incident review
 - `2023-10-20T13:34:46Z` — **Theo Martin**: Fix file upload MIME allowlist bypass after incident review
 - `2023-10-20T14:49:34Z` — **Ava Chen**: Extract project permission checks shared helper (#3889)
 - `2023-10-20T16:07:21Z` — **Leo Petrov**: test: Add project kanban move regression tests
@@ -44,3 +43,4 @@ Progress: 11926 / 37897
 - `2023-10-23T09:14:29Z` — **Marcus Webb**: Add contract validation schema tests
 - `2023-10-23T10:20:26Z` — **Jonah Blake**: security: Add signed URL pattern for file downloads across packages
 - `2023-10-23T10:43:07Z` — **Jonah Blake**: fix: Fix attendance timezone boundary in API gateway
+- `2023-10-23T11:40:19Z` — **Sofia Park**: refactor: Split HR module into attendance and leave services behind feature flag
