@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11940
-- when: 2023-10-23T15:44:06Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 11941
+- when: 2023-10-23T16:12:11Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Extract project permission checks shared helper
-- checksum: 6639afe21fa778d8c821417ff7262a264d30ed48c2519592a1ac5ba6ebc3e0bf
+- kind: perf
+- message: perf: Batch notification inserts for burst events
+- checksum: 418ccf05e938f0fa5d8ca6dc8025800505de169bc485a78bb6edf434cc6fe385
