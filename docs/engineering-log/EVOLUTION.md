@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11928 / 37897
+Progress: 11929 / 37897
 
-- `2023-10-20T14:49:34Z` — **Ava Chen**: Extract project permission checks shared helper (#3889)
 - `2023-10-20T16:07:21Z` — **Leo Petrov**: test: Add project kanban move regression tests
 - `2023-10-20T17:16:52Z` — **Hannah Lind**: Add deal tracking activity timeline after incident review
 - `2023-10-20T17:32:24Z` — **Ava Chen**: chore: Update React Query defaults for stale times
@@ -44,3 +43,4 @@ Progress: 11928 / 37897
 - `2023-10-23T10:43:07Z` — **Jonah Blake**: fix: Fix attendance timezone boundary in API gateway
 - `2023-10-23T11:40:19Z` — **Sofia Park**: refactor: Split HR module into attendance and leave services behind feature flag
 - `2023-10-23T12:01:37Z` — **Riley Brooks**: Refactor CRM repositories for tenant scoping for multi-tenant path
+- `2023-10-23T12:07:47Z` — **Riley Brooks**: fix: Fix attendance timezone boundary after incident review

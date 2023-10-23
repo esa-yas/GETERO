@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11928
-- when: 2023-10-23T12:01:37Z
+- commit_index: 11929
+- when: 2023-10-23T12:07:47Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: refactor
-- message: Refactor CRM repositories for tenant scoping for multi-tenant path
-- checksum: 7bc817379a1d9142d6881a57751312473ae681538bf191d0c4d28387f4765cf2
+- kind: fix
+- message: fix: Fix attendance timezone boundary after incident review
+- checksum: 1d07182582a1909bf4cc7941fd5a95ab7a0005820dd7c6500f4e0a7867cc0ab1
