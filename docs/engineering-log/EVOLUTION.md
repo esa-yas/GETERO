@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11924 / 37897
+Progress: 11925 / 37897
 
-- `2023-10-20T08:42:28Z` — **Priya Nair**: Add certificate issuance records with better error codes
 - `2023-10-20T10:08:22Z` — **Diego Alvarez**: Fix race condition in notification queue for multi-tenant path
 - `2023-10-20T11:46:46Z` — **Elena Rossi**: Fix CRM search pagination total count after incident review
 - `2023-10-20T13:34:46Z` — **Theo Martin**: Fix file upload MIME allowlist bypass after incident review
@@ -44,3 +43,4 @@ Progress: 11924 / 37897
 - `2023-10-23T06:34:10Z` — **Kai Nakamura**: Fix WebSocket reconnect storm on mobile networks
 - `2023-10-23T07:55:14Z` — **Elena Rossi**: perf: Cache dashboard KPI partial aggregates after incident review
 - `2023-10-23T09:14:29Z` — **Marcus Webb**: Add contract validation schema tests
+- `2023-10-23T10:20:26Z` — **Jonah Blake**: security: Add signed URL pattern for file downloads across packages

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11924
-- when: 2023-10-23T09:14:29Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 11925
+- when: 2023-10-23T10:20:26Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: test
-- message: Add contract validation schema tests
-- checksum: f1fc8a71d645dc266f90a3b004b60525e7269a15a697f9771fe2ae2fb4f12412
+- kind: security
+- message: security: Add signed URL pattern for file downloads across packages
+- checksum: 581068ff14fc7b7d221da513460f019240e0363b751308f7619f622affb4eea7
