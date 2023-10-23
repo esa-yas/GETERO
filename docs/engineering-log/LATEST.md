@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11921
-- when: 2023-10-23T05:32:48Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 11922
+- when: 2023-10-23T06:34:10Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: test
-- message: Add course enrollment integration coverage across packages
-- checksum: 1759ef85a9a68ba964cff563a76fa836bcf51b67622400a583cf76a936c786d4
+- kind: fix
+- message: Fix WebSocket reconnect storm on mobile networks
+- checksum: 02b499666c3237bc1edb3cc027635a6f1a38047425bad7e6b48546fde65b8d96
