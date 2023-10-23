@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11915
-- when: 2023-10-22T20:24:43Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 11916
+- when: 2023-10-23T00:13:21Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
 - kind: docs
-- message: Add HR leave policy configuration guide across packages
-- checksum: 7fcf55367be0ec15f2fb4ad2fc1380a9c387154cb00f255b47b9ce5a0efac110
+- message: Add HR leave policy configuration guide
+- checksum: 2392808c650eb8705cdad38adb1defe8dacc365221df1bdfc6de712e69f8a1fb
