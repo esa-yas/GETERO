@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11917
-- when: 2023-10-23T01:32:53Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 11918
+- when: 2023-10-23T02:43:59Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix WebSocket reconnect storm on mobile networks for multi-tenant path
-- checksum: e0ef5c7ed89c7d878d16c60772566305f304062efa7c47a29d4c3cb9219db37a
+- kind: docs
+- message: docs: Expand roadmap for education module epics
+- checksum: d733c2c536bba0eb6e748564a901625e8397419e1e0566bb347aa676f42b3b0f
