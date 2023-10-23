@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11919
-- when: 2023-10-23T04:20:13Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 11920
+- when: 2023-10-23T05:04:29Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Batch notification inserts for burst events
-- checksum: 7be24ccd4b15d31bc83c42875fff8c76762b2ad3aad20be4bc8347c183083f77
+- kind: fix
+- message: Fix sprint date validation when overlapping for multi-tenant path
+- checksum: 74b2ca83af85dd564efbdb0f0ec92d93a1016a5d69589165c3d9c2928e8748ce
