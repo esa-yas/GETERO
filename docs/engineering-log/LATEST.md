@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11935
-- when: 2023-10-23T14:38:17Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 11936
+- when: 2023-10-23T14:56:29Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: security
-- message: Add signed URL pattern for file downloads
-- checksum: 53adce9094c99e26f9c74ead450472662a70294680496bb4b2210b3b684b4d30
+- kind: perf
+- message: perf: Optimize customer search query performance with better error codes
+- checksum: 2dedea422323539fde4466508a4a1a57db977c490739c0109d5a06f61fafce3c
