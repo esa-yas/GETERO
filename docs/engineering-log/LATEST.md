@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11944
-- when: 2023-10-23T18:23:50Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 11945
+- when: 2023-10-23T21:01:59Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
 - kind: perf
-- message: Improve database indexing strategy for CRM
-- checksum: ca7dcdc6f3a0a05d1ce8e574c97df3efd7f83f083ed0751f9199427e8fc3b1f2
+- message: perf: Improve database indexing strategy for CRM in API gateway
+- checksum: d35268e6a5ad4ebea57ace361a0a4a1d3ba00bdcc6aba550ae3939ed78ad0da8
