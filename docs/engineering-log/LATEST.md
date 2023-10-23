@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11938
-- when: 2023-10-23T15:11:12Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 11939
+- when: 2023-10-23T15:17:09Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: security
-- message: security: Restrict role assignment to org admins
-- checksum: 5b5fe24f1dac32582a583c341df1394abb486d57cef5dda013b3a09de913b298
+- kind: perf
+- message: Batch notification inserts for burst events
+- checksum: 3a3b3ecdab3fdae208076c2753e9a6ce45fabb1c80614536475610f8c756c6b2
