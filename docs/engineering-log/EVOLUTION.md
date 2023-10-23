@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11920 / 37897
+Progress: 11921 / 37897
 
-- `2023-10-20T07:22:24Z` — **Sofia Park**: Fix sprint date validation when overlapping across packages
 - `2023-10-20T08:06:52Z` — **Amira Hassan**: Audit log permission grant/revoke events behind feature flag
 - `2023-10-20T08:30:14Z` — **Amira Hassan**: security: Enforce tenant isolation on CRM list endpoints
 - `2023-10-20T08:37:00Z` — **Elena Rossi**: feat: Add file attachment metadata model with better error codes
@@ -44,3 +43,4 @@ Progress: 11920 / 37897
 - `2023-10-23T02:43:59Z` — **Diego Alvarez**: docs: Expand roadmap for education module epics
 - `2023-10-23T04:20:13Z` — **Elena Rossi**: perf: Batch notification inserts for burst events
 - `2023-10-23T05:04:29Z` — **Ava Chen**: Fix sprint date validation when overlapping for multi-tenant path
+- `2023-10-23T05:32:48Z` — **Leo Petrov**: Add course enrollment integration coverage across packages
