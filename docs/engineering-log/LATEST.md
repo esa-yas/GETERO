@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11959
-- when: 2023-10-24T13:08:24Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 11960
+- when: 2023-10-24T14:10:31Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Update API docs for project time entries
-- checksum: a1957d193a1320115823379d91c315ece3a2cf181c937b832757441c5b8e6405
+- kind: chore
+- message: chore: Update React Query defaults for stale times
+- checksum: 0697a76e647a12e9d4d8a964eb7f674ffa58f74ddefb95ffe8aab278a462f920
