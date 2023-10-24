@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11947
-- when: 2023-10-24T01:21:37Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 11948
+- when: 2023-10-24T02:24:41Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: chore
-- message: Refresh seed data for demo organization after incident review
-- checksum: 98878b11ab144e338d10205a64e880aa683e03ff4e7dc64a2ed2b721491cc983
+- kind: feat
+- message: Add lesson progress tracking across packages
+- checksum: 7d9f15b4db1f68ef53a233a0614f2fd38bb10a2030edf01c62b2e1f0ad860f2b
