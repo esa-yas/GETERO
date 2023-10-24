@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11962
-- when: 2023-10-24T14:45:29Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 11963
+- when: 2023-10-24T15:42:09Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add course enrollment integration coverage in API gateway
-- checksum: e43edb65355d57f7cf9fbb2d95d60c62089eb57591471df52dc4c8f6c76000ab
+- kind: refactor
+- message: Split HR module into attendance and leave services (#3963)
+- checksum: b0ba138746631a5bbdc9e958f054e9d83173b7231de09361878d1f8795d394e1
