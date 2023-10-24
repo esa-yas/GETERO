@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11951 / 37897
+Progress: 11952 / 37897
 
-- `2023-10-22T14:39:33Z` — **Jonah Blake**: security: Enforce tenant isolation on CRM list endpoints behind feature flag
 - `2023-10-22T16:37:02Z` — **Jonah Blake**: security: Audit log permission grant/revoke events after incident review
 - `2023-10-22T17:56:13Z` — **Jonah Blake**: Fix attendance timezone boundary
 - `2023-10-22T20:24:43Z` — **Grace Osei**: Add HR leave policy configuration guide across packages
@@ -44,3 +43,4 @@ Progress: 11951 / 37897
 - `2023-10-24T03:30:37Z` — **Grace Osei**: refactor: Refactor CRM repositories for tenant scoping (#3949)
 - `2023-10-24T04:08:11Z` — **Amira Hassan**: chore: Bump Fastify and security-related plugins with better error codes
 - `2023-10-24T05:49:02Z` — **Theo Martin**: chore: Refresh seed data for demo organization
+- `2023-10-24T08:51:42Z` — **Ava Chen**: perf: Improve database indexing strategy for CRM
