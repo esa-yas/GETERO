@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11948 / 37897
+Progress: 11949 / 37897
 
-- `2023-10-22T09:22:06Z` — **Amira Hassan**: Add API key management for integrations for multi-tenant path
 - `2023-10-22T09:58:23Z` — **Jonah Blake**: feat: Add skills taxonomy and employee skills in API gateway
 - `2023-10-22T14:22:28Z` — **Diego Alvarez**: Cache dashboard KPI partial aggregates in API gateway
 - `2023-10-22T14:39:33Z` — **Jonah Blake**: security: Enforce tenant isolation on CRM list endpoints behind feature flag
@@ -44,3 +43,4 @@ Progress: 11948 / 37897
 - `2023-10-23T21:47:19Z` — **Hannah Lind**: test: Add leave approval workflow tests for multi-tenant path
 - `2023-10-24T01:21:37Z` — **Leo Petrov**: Refresh seed data for demo organization after incident review
 - `2023-10-24T02:24:41Z` — **Marcus Webb**: Add lesson progress tracking across packages
+- `2023-10-24T03:30:37Z` — **Grace Osei**: refactor: Refactor CRM repositories for tenant scoping (#3949)
