@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11961
-- when: 2023-10-24T14:17:34Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 11962
+- when: 2023-10-24T14:45:29Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: chore
-- message: Bump Fastify and security-related plugins (#3961)
-- checksum: 22dc0420683ca140978b38379f2d8526729a56c6b20584745f24d717e392c284
+- kind: test
+- message: test: Add course enrollment integration coverage in API gateway
+- checksum: e43edb65355d57f7cf9fbb2d95d60c62089eb57591471df52dc4c8f6c76000ab
