@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11957 / 37897
+Progress: 11958 / 37897
 
-- `2023-10-23T02:43:59Z` — **Diego Alvarez**: docs: Expand roadmap for education module epics
 - `2023-10-23T04:20:13Z` — **Elena Rossi**: perf: Batch notification inserts for burst events
 - `2023-10-23T05:04:29Z` — **Ava Chen**: Fix sprint date validation when overlapping for multi-tenant path
 - `2023-10-23T05:32:48Z` — **Leo Petrov**: Add course enrollment integration coverage across packages
@@ -44,3 +43,4 @@ Progress: 11957 / 37897
 - `2023-10-24T09:34:56Z` — **Leo Petrov**: fix: Fix attendance timezone boundary
 - `2023-10-24T09:49:00Z` — **Jonah Blake**: perf: Cache dashboard KPI partial aggregates after incident review
 - `2023-10-24T11:15:11Z` — **Grace Osei**: Align ESLint rules across packages
+- `2023-10-24T11:31:52Z` — **Grace Osei**: Fix task assignee unique constraint clash behind feature flag
