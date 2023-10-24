@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11956
-- when: 2023-10-24T09:49:00Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 11957
+- when: 2023-10-24T11:15:11Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Cache dashboard KPI partial aggregates after incident review
-- checksum: 5785cf4af9b96b8ac7ff2e3daa699a3d464f602cbaa859733f87f0ba02fda452
+- kind: chore
+- message: Align ESLint rules across packages
+- checksum: 4842588448b627489ad1d7a55a6ebdbebd372c8bec9901cc120baba67e08a13c
