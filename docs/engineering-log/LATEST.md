@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11955
-- when: 2023-10-24T09:34:56Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 11956
+- when: 2023-10-24T09:49:00Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix attendance timezone boundary
-- checksum: 69e3789875b32ba4a5814c8f00c1065c76cbfa1754d296498a5fee6360a82bba
+- kind: perf
+- message: perf: Cache dashboard KPI partial aggregates after incident review
+- checksum: 5785cf4af9b96b8ac7ff2e3daa699a3d464f602cbaa859733f87f0ba02fda452
