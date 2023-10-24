@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11965
-- when: 2023-10-24T17:31:51Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 11966
+- when: 2023-10-24T18:58:13Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: test
-- message: Add course enrollment integration coverage across packages
-- checksum: 11f84974ac8cd4606542c153e1e34344d09d01ffc2ab300c4c2842d5cd9177af
+- kind: fix
+- message: Fix CRM search pagination total count
+- checksum: 1d775d58fc23f64ee4e233f90d0284880d59d94bc052b2e86d365a2e9ac0f88a
