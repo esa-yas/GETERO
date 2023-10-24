@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11949
-- when: 2023-10-24T03:30:37Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 11950
+- when: 2023-10-24T04:08:11Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Refactor CRM repositories for tenant scoping (#3949)
-- checksum: 780805abde72a5aa97e38ea76312f285523844df0f03750afa840b676eb1adff
+- kind: chore
+- message: chore: Bump Fastify and security-related plugins with better error codes
+- checksum: 1de650958fd2bb1310e53f20896e32775479b20db990b444bbab73c7d52a39b1
