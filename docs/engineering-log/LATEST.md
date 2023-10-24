@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11958
-- when: 2023-10-24T11:31:52Z
+- commit_index: 11959
+- when: 2023-10-24T13:08:24Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix task assignee unique constraint clash behind feature flag
-- checksum: 18b640e740769d350f592916cc28efe460233cb340166be0c60fa37a6d2cae56
+- kind: docs
+- message: docs: Update API docs for project time entries
+- checksum: a1957d193a1320115823379d91c315ece3a2cf181c937b832757441c5b8e6405
