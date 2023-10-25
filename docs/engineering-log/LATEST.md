@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11997
-- when: 2023-10-25T16:26:17Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 11998
+- when: 2023-10-25T16:28:23Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: test
-- message: test: Expand CRM customer search unit tests for multi-tenant path
-- checksum: 332bca98e46e777e47c569ff04f4b262814798a8ad6a338858eb3e67fb4c4110
+- kind: perf
+- message: perf: Optimize customer search query performance
+- checksum: cc0a755bea0006a8fc62f4da60b2f016169eae64a815a1c22b1e49899c5a999e
