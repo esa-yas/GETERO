@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12003
-- when: 2023-10-25T19:07:12Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 12004
+- when: 2023-10-25T19:50:51Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Split HR module into attendance and leave services with better error codes
-- checksum: 50786ac659835f1c49c229e1d565e19ca09d5e5f4ab880442f6a0135bc581a05
+- kind: perf
+- message: Optimize customer search query performance
+- checksum: d94207f07051e2b3cf7ffe52dc79d6a7b14ee7808eab3bb54d7747754135b8eb
