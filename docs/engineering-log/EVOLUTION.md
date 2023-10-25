@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11978 / 37897
+Progress: 11979 / 37897
 
-- `2023-10-23T15:17:09Z` — **Priya Nair**: Batch notification inserts for burst events
 - `2023-10-23T15:44:06Z` — **Amira Hassan**: refactor: Extract project permission checks shared helper
 - `2023-10-23T16:12:11Z` — **Jonah Blake**: perf: Batch notification inserts for burst events
 - `2023-10-23T16:58:56Z` — **Elena Rossi**: Fix exam attempt score rounding
@@ -44,3 +43,4 @@ Progress: 11978 / 37897
 - `2023-10-25T07:50:02Z` — **Marcus Webb**: Add task comments and mentions
 - `2023-10-25T07:53:13Z` — **Marcus Webb**: feat: Add customer communication history notes for multi-tenant path
 - `2023-10-25T08:41:38Z` — **Marcus Webb**: fix: Fix WebSocket reconnect storm on mobile networks
+- `2023-10-25T08:56:03Z` — **Marcus Webb**: Expand roadmap for education module epics (#3979)
