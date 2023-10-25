@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11987
-- when: 2023-10-25T12:29:19Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 11988
+- when: 2023-10-25T12:30:22Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add milestone tracking for projects (#3987)
-- checksum: 6500500cefea28fb56ff2f4fb68d3ddbcc2787b3694f27d4b15f9df270db1dde
+- kind: perf
+- message: perf: Batch notification inserts for burst events
+- checksum: 537de58ad954d88f978195b5dcce2b40f5a7de2b0ac9e73b270d0a340a58446b
