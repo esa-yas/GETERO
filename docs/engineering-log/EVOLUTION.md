@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11986 / 37897
+Progress: 11987 / 37897
 
-- `2023-10-24T01:21:37Z` — **Leo Petrov**: Refresh seed data for demo organization after incident review
 - `2023-10-24T02:24:41Z` — **Marcus Webb**: Add lesson progress tracking across packages
 - `2023-10-24T03:30:37Z` — **Grace Osei**: refactor: Refactor CRM repositories for tenant scoping (#3949)
 - `2023-10-24T04:08:11Z` — **Amira Hassan**: chore: Bump Fastify and security-related plugins with better error codes
@@ -44,3 +43,4 @@ Progress: 11986 / 37897
 - `2023-10-25T11:12:00Z` — **Ava Chen**: feat: Add leave request approval workflow behind feature flag
 - `2023-10-25T11:40:51Z` — **Grace Osei**: test: Add contract validation schema tests for multi-tenant path
 - `2023-10-25T12:11:06Z` — **Priya Nair**: Fix pipeline stage reorder off-by-one behind feature flag
+- `2023-10-25T12:29:19Z` — **Marcus Webb**: feat: Add milestone tracking for projects (#3987)
