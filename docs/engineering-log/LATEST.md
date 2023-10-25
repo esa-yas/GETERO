@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11975
-- when: 2023-10-25T06:30:07Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 11976
+- when: 2023-10-25T07:50:02Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix course enrollment capacity race
-- checksum: 36dac8b5642627f8ba376ef2dad7024fa2d6e511df50d7d1a07d96eaa585bdd5
+- kind: feat
+- message: Add task comments and mentions
+- checksum: 2cc2686615cfa44fd20985fb4ddd5d61ab1c3db45aa28820d40e614873d41a4d
