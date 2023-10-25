@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11977
-- when: 2023-10-25T07:53:13Z
+- commit_index: 11978
+- when: 2023-10-25T08:41:38Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add customer communication history notes for multi-tenant path
-- checksum: 5c28b01fe23fce1d97148b6eff2fe7ec262a190fffc35b2f14e0ae70c4c9aa8b
+- kind: fix
+- message: fix: Fix WebSocket reconnect storm on mobile networks
+- checksum: c28b5baa7ed0626653a3249896dc92cbbebf0e1c4cecd51d95e87d9da2e93a1f

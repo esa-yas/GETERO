@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11977 / 37897
+Progress: 11978 / 37897
 
-- `2023-10-23T15:11:12Z` — **Noah Okonkwo**: security: Restrict role assignment to org admins
 - `2023-10-23T15:17:09Z` — **Priya Nair**: Batch notification inserts for burst events
 - `2023-10-23T15:44:06Z` — **Amira Hassan**: refactor: Extract project permission checks shared helper
 - `2023-10-23T16:12:11Z` — **Jonah Blake**: perf: Batch notification inserts for burst events
@@ -44,3 +43,4 @@ Progress: 11977 / 37897
 - `2023-10-25T06:30:07Z` — **Noah Okonkwo**: Fix course enrollment capacity race
 - `2023-10-25T07:50:02Z` — **Marcus Webb**: Add task comments and mentions
 - `2023-10-25T07:53:13Z` — **Marcus Webb**: feat: Add customer communication history notes for multi-tenant path
+- `2023-10-25T08:41:38Z` — **Marcus Webb**: fix: Fix WebSocket reconnect storm on mobile networks
