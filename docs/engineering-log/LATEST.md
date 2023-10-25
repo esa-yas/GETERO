@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11993
-- when: 2023-10-25T14:55:35Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 11994
+- when: 2023-10-25T15:47:20Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add learning path composition (#3993)
-- checksum: 5f5c8c5d24e2a776902e49ac529e9cac78e024e0ce65b14829d45f0500daa46f
+- kind: fix
+- message: fix: Fix task assignee unique constraint clash
+- checksum: b5da7b837fccbad1080f6a0ec69604a966cb700250176fe2da8c094015d9f117
