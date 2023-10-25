@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11981 / 37897
+Progress: 11982 / 37897
 
-- `2023-10-23T16:58:56Z` — **Elena Rossi**: Fix exam attempt score rounding
 - `2023-10-23T17:15:57Z` — **Noah Okonkwo**: Add employee profile linked to users (#3943)
 - `2023-10-23T18:23:50Z` — **Leo Petrov**: Improve database indexing strategy for CRM
 - `2023-10-23T21:01:59Z` — **Riley Brooks**: perf: Improve database indexing strategy for CRM in API gateway
@@ -44,3 +43,4 @@ Progress: 11981 / 37897
 - `2023-10-25T08:56:03Z` — **Marcus Webb**: Expand roadmap for education module epics (#3979)
 - `2023-10-25T09:05:39Z` — **Sofia Park**: feat: Add skills taxonomy and employee skills for multi-tenant path
 - `2023-10-25T09:10:49Z` — **Riley Brooks**: Audit log permission grant/revoke events across packages
+- `2023-10-25T09:23:57Z` — **Leo Petrov**: perf: Add covering indexes for task board queries

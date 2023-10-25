@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11981
-- when: 2023-10-25T09:10:49Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 11982
+- when: 2023-10-25T09:23:57Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: security
-- message: Audit log permission grant/revoke events across packages
-- checksum: dc016f75aa0b8335e8dfacaca73f0001d330c85d09bad70c5e1ab47a35445ad6
+- kind: perf
+- message: perf: Add covering indexes for task board queries
+- checksum: d08f72ad8ccfaa8a96c959fe1198ca377892d61f3bbf886b90efefc0d146a8c3
