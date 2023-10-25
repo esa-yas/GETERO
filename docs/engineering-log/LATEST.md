@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12001
-- when: 2023-10-25T17:38:45Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 12002
+- when: 2023-10-25T18:42:33Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: chore
-- message: Refresh seed data for demo organization across packages
-- checksum: 085e9777161337f21f07a014efa29557e7c71f372a67fa2fc852cd3017acb403
+- kind: test
+- message: test: Add leave approval workflow tests in API gateway
+- checksum: 79cf0de244b160fcb6e9184df93ccd3700c7e78ae32656d4451c3449f99f390f
