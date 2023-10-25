@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12007
-- when: 2023-10-25T21:00:41Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 12008
+- when: 2023-10-25T21:30:04Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: refactor
-- message: Extract project permission checks shared helper after incident review
-- checksum: 19b60f2ffbcd8bc14a7954650b22c95d54b44d38dab82d40f93c15ef47982223
+- kind: chore
+- message: chore: Bump Fastify and security-related plugins for multi-tenant path
+- checksum: ec8677226bc5b0544279058583fa376960728869803aa3022a4ab68f6ed6e345
