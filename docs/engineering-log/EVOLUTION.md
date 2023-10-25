@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11996 / 37897
+Progress: 11997 / 37897
 
-- `2023-10-24T11:15:11Z` — **Grace Osei**: Align ESLint rules across packages
 - `2023-10-24T11:31:52Z` — **Grace Osei**: Fix task assignee unique constraint clash behind feature flag
 - `2023-10-24T13:08:24Z` — **Grace Osei**: docs: Update API docs for project time entries
 - `2023-10-24T14:10:31Z` — **Leo Petrov**: chore: Update React Query defaults for stale times
@@ -44,3 +43,4 @@ Progress: 11996 / 37897
 - `2023-10-25T15:47:20Z` — **Hannah Lind**: fix: Fix task assignee unique constraint clash
 - `2023-10-25T16:00:39Z` — **Grace Osei**: docs: Expand roadmap for education module epics
 - `2023-10-25T16:13:38Z` — **Theo Martin**: test: Add leave approval workflow tests
+- `2023-10-25T16:26:17Z` — **Theo Martin**: test: Expand CRM customer search unit tests for multi-tenant path
