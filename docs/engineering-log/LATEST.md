@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12004
-- when: 2023-10-25T19:50:51Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 12005
+- when: 2023-10-25T20:26:56Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: perf
-- message: Optimize customer search query performance
-- checksum: d94207f07051e2b3cf7ffe52dc79d6a7b14ee7808eab3bb54d7747754135b8eb
+- kind: feat
+- message: feat: Add exam and question bank models (#4005)
+- checksum: cdd1b51a5ad4e5a67164a44270455ea6701bd7bfc9a7368031291317f498d5e8
