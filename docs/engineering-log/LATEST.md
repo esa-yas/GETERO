@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11994
-- when: 2023-10-25T15:47:20Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 11995
+- when: 2023-10-25T16:00:39Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix task assignee unique constraint clash
-- checksum: b5da7b837fccbad1080f6a0ec69604a966cb700250176fe2da8c094015d9f117
+- kind: docs
+- message: docs: Expand roadmap for education module epics
+- checksum: e0d5096f463804e231c298f40367163495ae01087ad16d04911afbb6f5971467
