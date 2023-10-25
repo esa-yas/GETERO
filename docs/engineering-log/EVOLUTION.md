@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11983 / 37897
+Progress: 11984 / 37897
 
-- `2023-10-23T18:23:50Z` — **Leo Petrov**: Improve database indexing strategy for CRM
 - `2023-10-23T21:01:59Z` — **Riley Brooks**: perf: Improve database indexing strategy for CRM in API gateway
 - `2023-10-23T21:47:19Z` — **Hannah Lind**: test: Add leave approval workflow tests for multi-tenant path
 - `2023-10-24T01:21:37Z` — **Leo Petrov**: Refresh seed data for demo organization after incident review
@@ -44,3 +43,4 @@ Progress: 11983 / 37897
 - `2023-10-25T09:10:49Z` — **Riley Brooks**: Audit log permission grant/revoke events across packages
 - `2023-10-25T09:23:57Z` — **Leo Petrov**: perf: Add covering indexes for task board queries
 - `2023-10-25T10:18:35Z` — **Kai Nakamura**: Add project and task domain models with better error codes
+- `2023-10-25T11:12:00Z` — **Ava Chen**: feat: Add leave request approval workflow behind feature flag
