@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11992 / 37897
+Progress: 11993 / 37897
 
-- `2023-10-24T09:07:04Z` — **Priya Nair**: Add HR leave policy configuration guide after incident review
 - `2023-10-24T09:09:52Z` — **Amira Hassan**: Bump Fastify and security-related plugins (#3954)
 - `2023-10-24T09:34:56Z` — **Leo Petrov**: fix: Fix attendance timezone boundary
 - `2023-10-24T09:49:00Z` — **Jonah Blake**: perf: Cache dashboard KPI partial aggregates after incident review
@@ -44,3 +43,4 @@ Progress: 11992 / 37897
 - `2023-10-25T12:59:22Z` — **Diego Alvarez**: feat: Add file attachment metadata model in API gateway
 - `2023-10-25T14:08:03Z` — **Noah Okonkwo**: Update API docs for project time entries
 - `2023-10-25T14:36:38Z` — **Marcus Webb**: Expand roadmap for education module epics for multi-tenant path
+- `2023-10-25T14:55:35Z` — **Priya Nair**: feat: Add learning path composition (#3993)
