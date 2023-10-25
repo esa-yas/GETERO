@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11998
-- when: 2023-10-25T16:28:23Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 11999
+- when: 2023-10-25T17:07:58Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
 - kind: perf
-- message: perf: Optimize customer search query performance
-- checksum: cc0a755bea0006a8fc62f4da60b2f016169eae64a815a1c22b1e49899c5a999e
+- message: Optimize customer search query performance
+- checksum: e3d436850dbda8ef71017d3e4dcf14a3006f723f97f8bc82ecafdfff8163530a
