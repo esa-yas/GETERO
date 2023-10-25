@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 11988 / 37897
+Progress: 11989 / 37897
 
-- `2023-10-24T03:30:37Z` — **Grace Osei**: refactor: Refactor CRM repositories for tenant scoping (#3949)
 - `2023-10-24T04:08:11Z` — **Amira Hassan**: chore: Bump Fastify and security-related plugins with better error codes
 - `2023-10-24T05:49:02Z` — **Theo Martin**: chore: Refresh seed data for demo organization
 - `2023-10-24T08:51:42Z` — **Ava Chen**: perf: Improve database indexing strategy for CRM
@@ -44,3 +43,4 @@ Progress: 11988 / 37897
 - `2023-10-25T12:11:06Z` — **Priya Nair**: Fix pipeline stage reorder off-by-one behind feature flag
 - `2023-10-25T12:29:19Z` — **Marcus Webb**: feat: Add milestone tracking for projects (#3987)
 - `2023-10-25T12:30:22Z` — **Noah Okonkwo**: perf: Batch notification inserts for burst events
+- `2023-10-25T12:55:57Z` — **Ava Chen**: Add integration tests for lead conversion
