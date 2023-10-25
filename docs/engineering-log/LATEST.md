@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 11995
-- when: 2023-10-25T16:00:39Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 11996
+- when: 2023-10-25T16:13:38Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Expand roadmap for education module epics
-- checksum: e0d5096f463804e231c298f40367163495ae01087ad16d04911afbb6f5971467
+- kind: test
+- message: test: Add leave approval workflow tests
+- checksum: ea99308be42fed045bf18821b43a677ef5bf045d458426040d784797abb417ef
