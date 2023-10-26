@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12016 / 37897
+Progress: 12017 / 37897
 
-- `2023-10-25T07:53:13Z` — **Marcus Webb**: feat: Add customer communication history notes for multi-tenant path
 - `2023-10-25T08:41:38Z` — **Marcus Webb**: fix: Fix WebSocket reconnect storm on mobile networks
 - `2023-10-25T08:56:03Z` — **Marcus Webb**: Expand roadmap for education module epics (#3979)
 - `2023-10-25T09:05:39Z` — **Sofia Park**: feat: Add skills taxonomy and employee skills for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 12016 / 37897
 - `2023-10-26T06:09:58Z` — **Jonah Blake**: Fix attendance timezone boundary
 - `2023-10-26T07:33:37Z` — **Jonah Blake**: Add deal tracking activity timeline across packages
 - `2023-10-26T07:42:53Z` — **Theo Martin**: Add contract validation schema tests
+- `2023-10-26T09:37:33Z` — **Grace Osei**: Add integration tests for lead conversion (#4017)
