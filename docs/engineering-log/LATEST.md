@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12025
-- when: 2023-10-26T16:23:52Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 12026
+- when: 2023-10-26T16:33:32Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Normalize list DTO mappers across modules across packages
-- checksum: 6175f4e5e8332bfbeaeb9ee0bb37633a9bc13d044f99c05065dd5dbb412969ae
+- kind: chore
+- message: Update React Query defaults for stale times behind feature flag
+- checksum: 87eb1bc2df4ffac1d50b6f54af30bf183ac5d027b992088c3af88204b8688f9e
