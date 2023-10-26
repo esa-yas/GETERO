@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12019
-- when: 2023-10-26T10:46:31Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 12020
+- when: 2023-10-26T12:57:02Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: chore
-- message: Update React Query defaults for stale times across packages
-- checksum: 7cdd5fe97f4c65a940bd9eea9426d8be9e0131e4da9edebbcd757292ac3b5fab
+- kind: feat
+- message: Add employment contract storage model with better error codes
+- checksum: c1df4b43f8394d46faee2b867174840b86005957431e975adb6c585ff019aa6b
