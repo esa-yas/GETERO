@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12012
-- when: 2023-10-26T05:58:56Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 12013
+- when: 2023-10-26T06:04:59Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Simplify LMS progress calculation pipeline behind feature flag
-- checksum: 57555884ad549b708701d09392f120f765198ce549a4e09a2b8444eb3cde8653
+- kind: fix
+- message: fix: Fix soft-deleted customers appearing in search for multi-tenant path
+- checksum: eec154e36e95a8a5d7ade661ba6d39c74c639e8adfd7712467ee80ef74274d8c

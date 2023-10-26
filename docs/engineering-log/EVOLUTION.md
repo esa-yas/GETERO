@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12012 / 37897
+Progress: 12013 / 37897
 
-- `2023-10-25T00:08:34Z` — **Priya Nair**: Fix task assignee unique constraint clash
 - `2023-10-25T06:19:33Z` — **Elena Rossi**: Add skills taxonomy and employee skills in API gateway
 - `2023-10-25T06:30:07Z` — **Noah Okonkwo**: Fix course enrollment capacity race
 - `2023-10-25T07:50:02Z` — **Marcus Webb**: Add task comments and mentions
@@ -44,3 +43,4 @@ Progress: 12012 / 37897
 - `2023-10-26T04:43:24Z` — **Ava Chen**: docs: Document CRM pipeline stage contracts (#4010)
 - `2023-10-26T05:25:04Z` — **Grace Osei**: Split HR module into attendance and leave services across packages
 - `2023-10-26T05:58:56Z` — **Jonah Blake**: refactor: Simplify LMS progress calculation pipeline behind feature flag
+- `2023-10-26T06:04:59Z` — **Kai Nakamura**: fix: Fix soft-deleted customers appearing in search for multi-tenant path
