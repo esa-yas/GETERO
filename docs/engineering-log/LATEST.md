@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12022
-- when: 2023-10-26T14:47:36Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 12023
+- when: 2023-10-26T15:25:31Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix WebSocket reconnect storm on mobile networks (#4022)
-- checksum: e71a6cdaa707b220b3464c3e0456cdf7f6a15a1956eda2d1cfb53b56101b24a2
+- kind: feat
+- message: feat: Add milestone tracking for projects with better error codes
+- checksum: ffb9920210d1d9e80cf01c1ea412d51889518a457605c18b20190769b5af4f3c
