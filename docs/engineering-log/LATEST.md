@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12024
-- when: 2023-10-26T15:42:49Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 12025
+- when: 2023-10-26T16:23:52Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add employment contract storage model
-- checksum: 16cf8f1c9c65e4f1166d23eb0f5eaf842d1ac98d1b17ed3c1e93cc4af437f1ba
+- kind: refactor
+- message: refactor: Normalize list DTO mappers across modules across packages
+- checksum: 6175f4e5e8332bfbeaeb9ee0bb37633a9bc13d044f99c05065dd5dbb412969ae
