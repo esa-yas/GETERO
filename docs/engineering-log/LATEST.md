@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12026
-- when: 2023-10-26T16:33:32Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 12027
+- when: 2023-10-26T16:52:54Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: chore
-- message: Update React Query defaults for stale times behind feature flag
-- checksum: 87eb1bc2df4ffac1d50b6f54af30bf183ac5d027b992088c3af88204b8688f9e
+- kind: perf
+- message: perf: Optimize customer search query performance after incident review
+- checksum: aa647c6c648922fcc7a18157858489363e5eabff2e7f2a5f3312fcab2b343869
