@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12033
-- when: 2023-10-26T22:28:14Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 12034
+- when: 2023-10-26T23:37:53Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: docs
-- message: Document LMS certificate generation rules with better error codes
-- checksum: 700306f223adcb5e30cc2d838f49ad709d48ab4e862d0c3fb05b145478991f79
+- kind: fix
+- message: fix: Fix soft-deleted customers appearing in search
+- checksum: 16fc14cd712ec23d0c1771b8fe475e3aaf1d9d6ba4eab885edf5dadabfcf06f3

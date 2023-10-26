@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12033 / 37897
+Progress: 12034 / 37897
 
-- `2023-10-25T15:47:20Z` — **Hannah Lind**: fix: Fix task assignee unique constraint clash
 - `2023-10-25T16:00:39Z` — **Grace Osei**: docs: Expand roadmap for education module epics
 - `2023-10-25T16:13:38Z` — **Theo Martin**: test: Add leave approval workflow tests
 - `2023-10-25T16:26:17Z` — **Theo Martin**: test: Expand CRM customer search unit tests for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 12033 / 37897
 - `2023-10-26T20:30:44Z` — **Diego Alvarez**: security: Enforce tenant isolation on CRM list endpoints
 - `2023-10-26T20:54:33Z` — **Diego Alvarez**: feat: Add exam and question bank models behind feature flag
 - `2023-10-26T22:28:14Z` — **Leo Petrov**: Document LMS certificate generation rules with better error codes
+- `2023-10-26T23:37:53Z` — **Priya Nair**: fix: Fix soft-deleted customers appearing in search
