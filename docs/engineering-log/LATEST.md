@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12031
-- when: 2023-10-26T20:30:44Z
+- commit_index: 12032
+- when: 2023-10-26T20:54:33Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: security
-- message: security: Enforce tenant isolation on CRM list endpoints
-- checksum: 1799e47d375ca3f719adf622e532e7c8fce3ee07dc8c3e8b3ad87bc55d740288
+- kind: feat
+- message: feat: Add exam and question bank models behind feature flag
+- checksum: 59c5637a36e8e747e20461208ba4c1ba444f698f861cb18a66914fd3abd24641
