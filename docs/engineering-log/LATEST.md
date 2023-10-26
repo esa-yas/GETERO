@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12014
-- when: 2023-10-26T06:09:58Z
+- commit_index: 12015
+- when: 2023-10-26T07:33:37Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix attendance timezone boundary
-- checksum: 414581d4d7b9c1507e1e6873fe07d581345d6666be8a18f5814a1fc941e78ea0
+- kind: feat
+- message: Add deal tracking activity timeline across packages
+- checksum: 4fd342999ffa295edd1315be19b362286c13a810355da3020b1b35f60e72fdbd
