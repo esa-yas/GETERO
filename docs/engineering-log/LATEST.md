@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12028
-- when: 2023-10-26T17:50:15Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 12029
+- when: 2023-10-26T19:21:43Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add task comments and mentions
-- checksum: 134b787ada0f780e2768a1ceb02b2d0777d83d239f2d43b6364031857badcd82
+- kind: fix
+- message: fix: Fix WebSocket reconnect storm on mobile networks
+- checksum: 46d599d2af7e4dba07e11274fbb963cb1896ea64cddb8d2e6286eee148743028
