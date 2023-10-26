@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12018
-- when: 2023-10-26T10:36:21Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 12019
+- when: 2023-10-26T10:46:31Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: feat
-- message: Add customer communication history notes in API gateway
-- checksum: 1aa2d9cbe4924997e9e7e05f1aad368ccefca1ff57b6495f067aab5665005ebd
+- kind: chore
+- message: Update React Query defaults for stale times across packages
+- checksum: 7cdd5fe97f4c65a940bd9eea9426d8be9e0131e4da9edebbcd757292ac3b5fab
