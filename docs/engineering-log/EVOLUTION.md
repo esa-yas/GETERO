@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12030 / 37897
+Progress: 12031 / 37897
 
-- `2023-10-25T14:08:03Z` — **Noah Okonkwo**: Update API docs for project time entries
 - `2023-10-25T14:36:38Z` — **Marcus Webb**: Expand roadmap for education module epics for multi-tenant path
 - `2023-10-25T14:55:35Z` — **Priya Nair**: feat: Add learning path composition (#3993)
 - `2023-10-25T15:47:20Z` — **Hannah Lind**: fix: Fix task assignee unique constraint clash
@@ -44,3 +43,4 @@ Progress: 12030 / 37897
 - `2023-10-26T17:50:15Z` — **Ava Chen**: feat: Add task comments and mentions
 - `2023-10-26T19:21:43Z` — **Jonah Blake**: fix: Fix WebSocket reconnect storm on mobile networks
 - `2023-10-26T20:23:10Z` — **Jonah Blake**: test: Expand CRM customer search unit tests
+- `2023-10-26T20:30:44Z` — **Diego Alvarez**: security: Enforce tenant isolation on CRM list endpoints

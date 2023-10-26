@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12030
-- when: 2023-10-26T20:23:10Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 12031
+- when: 2023-10-26T20:30:44Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: test
-- message: test: Expand CRM customer search unit tests
-- checksum: 3ab41b913998eb28d050720046a10969e1230a7cf54cc6ab82aeb8297e492801
+- kind: security
+- message: security: Enforce tenant isolation on CRM list endpoints
+- checksum: 1799e47d375ca3f719adf622e532e7c8fce3ee07dc8c3e8b3ad87bc55d740288
