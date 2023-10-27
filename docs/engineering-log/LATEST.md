@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12057
-- when: 2023-10-27T17:29:35Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 12058
+- when: 2023-10-27T17:47:14Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: refactor
-- message: Extract project permission checks shared helper
-- checksum: 11ce2392af4456c686a1d7150fd4649ab315697a7819c9226af8fa3ac67c1e04
+- kind: feat
+- message: feat: Add sprint planning entities (#4058)
+- checksum: db9d3571c6462d8efdbc15643b64e6bdad7fc660e2a8ee7c70a75da0c40d68cc
