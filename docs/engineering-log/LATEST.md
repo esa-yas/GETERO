@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12051
-- when: 2023-10-27T14:00:35Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 12052
+- when: 2023-10-27T14:49:45Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix CRM search pagination total count after incident review
-- checksum: 98c307500da99a0b3297a9c889097f10efa8139f62c4ea6fdf00bad525c6e3af
+- kind: docs
+- message: Expand roadmap for education module epics
+- checksum: 57e986d6c8d269947e7f66b3819846d5afab6597ffe1b8ba165c50acffc78f99
