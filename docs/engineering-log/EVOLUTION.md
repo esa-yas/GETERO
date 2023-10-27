@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12049 / 37897
+Progress: 12050 / 37897
 
-- `2023-10-26T04:43:24Z` — **Ava Chen**: docs: Document CRM pipeline stage contracts (#4010)
 - `2023-10-26T05:25:04Z` — **Grace Osei**: Split HR module into attendance and leave services across packages
 - `2023-10-26T05:58:56Z` — **Jonah Blake**: refactor: Simplify LMS progress calculation pipeline behind feature flag
 - `2023-10-26T06:04:59Z` — **Kai Nakamura**: fix: Fix soft-deleted customers appearing in search for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 12049 / 37897
 - `2023-10-27T11:36:31Z` — **Jonah Blake**: docs: Add HR leave policy configuration guide behind feature flag
 - `2023-10-27T12:39:07Z` — **Marcus Webb**: Document CRM pipeline stage contracts
 - `2023-10-27T13:05:38Z` — **Theo Martin**: feat: Add lead capture and qualification workflow
+- `2023-10-27T13:51:36Z` — **Theo Martin**: Fix exam attempt score rounding across packages
