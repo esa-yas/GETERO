@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12055
-- when: 2023-10-27T15:53:39Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 12056
+- when: 2023-10-27T17:02:58Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: chore
-- message: Refresh seed data for demo organization
-- checksum: 4188fec4320d9d09638a675933de89fbfb160ba670de1a2acb8394b9082f613b
+- kind: feat
+- message: feat: Add employee goals and check-ins across packages
+- checksum: 140e18602be2401c8602343e98d0b410d1e214df65dbb08e8c5f611c86507481
