@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12048
-- when: 2023-10-27T12:39:07Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 12049
+- when: 2023-10-27T13:05:38Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: docs
-- message: Document CRM pipeline stage contracts
-- checksum: a7a867125e46dbffd6b78eab4a9b3ac4762260e05c9664c47597d979a48fd964
+- kind: feat
+- message: feat: Add lead capture and qualification workflow
+- checksum: a6c92cb96ad8ff1382554c4b5f96f1d3dedaa0be706da3bf040e15c32c1faef1
