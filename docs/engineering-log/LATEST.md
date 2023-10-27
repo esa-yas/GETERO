@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12043
-- when: 2023-10-27T08:56:17Z
+- commit_index: 12044
+- when: 2023-10-27T09:03:01Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix course enrollment capacity race for multi-tenant path
-- checksum: e0c4469ca7b091a901397d12921ce9e69b084adfccc788a38397b2b10464a247
+- kind: perf
+- message: Optimize customer search query performance with better error codes
+- checksum: 2fd10d0f0ec865d60e26e6e90ff0f60689755ebaab83dd63371b3b5bf48c2339
