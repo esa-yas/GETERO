@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12036 / 37897
+Progress: 12037 / 37897
 
-- `2023-10-25T16:26:17Z` — **Theo Martin**: test: Expand CRM customer search unit tests for multi-tenant path
 - `2023-10-25T16:28:23Z` — **Noah Okonkwo**: perf: Optimize customer search query performance
 - `2023-10-25T17:07:58Z` — **Kai Nakamura**: Optimize customer search query performance
 - `2023-10-25T17:10:07Z` — **Amira Hassan**: refactor: Simplify LMS progress calculation pipeline for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 12036 / 37897
 - `2023-10-26T23:37:53Z` — **Priya Nair**: fix: Fix soft-deleted customers appearing in search
 - `2023-10-27T04:24:44Z` — **Priya Nair**: feat: Add skills taxonomy and employee skills
 - `2023-10-27T05:48:42Z` — **Priya Nair**: Fix file upload MIME allowlist bypass
+- `2023-10-27T06:57:27Z` — **Priya Nair**: docs: Add HR leave policy configuration guide across packages
