@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12039
-- when: 2023-10-27T07:36:10Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 12040
+- when: 2023-10-27T07:50:35Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: security
-- message: security: Enforce tenant isolation on CRM list endpoints with better error codes
-- checksum: 2dc284dd0aff7126f80449e34929e52e483f1ba9ed7447259b6faa551527b9f1
+- kind: test
+- message: test: Expand CRM customer search unit tests for multi-tenant path
+- checksum: 54d6dd96607497b4e761d5d930b9323642d0d8e7cb282f38e37f5a13d0132fb4
