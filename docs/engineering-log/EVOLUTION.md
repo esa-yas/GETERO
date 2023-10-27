@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12040 / 37897
+Progress: 12041 / 37897
 
-- `2023-10-25T17:38:45Z` — **Jonah Blake**: Refresh seed data for demo organization across packages
 - `2023-10-25T18:42:33Z` — **Kai Nakamura**: test: Add leave approval workflow tests in API gateway
 - `2023-10-25T19:07:12Z` — **Priya Nair**: refactor: Split HR module into attendance and leave services with better error codes
 - `2023-10-25T19:50:51Z` — **Hannah Lind**: Optimize customer search query performance
@@ -44,3 +43,4 @@ Progress: 12040 / 37897
 - `2023-10-27T07:13:39Z` — **Sofia Park**: feat: Add attendance clock-in/out endpoints
 - `2023-10-27T07:36:10Z` — **Leo Petrov**: security: Enforce tenant isolation on CRM list endpoints with better error codes
 - `2023-10-27T07:50:35Z` — **Amira Hassan**: test: Expand CRM customer search unit tests for multi-tenant path
+- `2023-10-27T07:58:16Z` — **Leo Petrov**: test: Expand CRM customer search unit tests with better error codes
