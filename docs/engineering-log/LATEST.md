@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12070
-- when: 2023-10-28T07:50:02Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 12071
+- when: 2023-10-28T08:26:11Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: feat
-- message: Add leave request approval workflow for multi-tenant path
-- checksum: 8e3737a02d0e57f937a9124ebc8fe8a71516fa8a535005da1e6d006891f5da2c
+- kind: docs
+- message: docs: Document CRM pipeline stage contracts
+- checksum: 0491544f60c31d09886ba1408f6636bac88e2e0c9fc282d0e23a75ae0229ce74
