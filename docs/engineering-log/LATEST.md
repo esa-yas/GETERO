@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12076
-- when: 2023-10-28T18:12:36Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 12077
+- when: 2023-10-28T20:47:00Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Add HR leave policy configuration guide in API gateway
-- checksum: 1c5ce4a3207039f89a7995a86685e209ec61fe835cbc172727612061b2be4bd1
+- kind: security
+- message: security: Validate webhook secret length requirements (#4077)
+- checksum: 1e3f58cba1398336aba1dd9158499db361d0c87e150f06dc24c933e586b829ea
