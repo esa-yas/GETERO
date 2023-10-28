@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12077
-- when: 2023-10-28T20:47:00Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 12078
+- when: 2023-10-28T22:18:58Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: security
-- message: security: Validate webhook secret length requirements (#4077)
-- checksum: 1e3f58cba1398336aba1dd9158499db361d0c87e150f06dc24c933e586b829ea
+- kind: feat
+- message: feat: Add certificate issuance records after incident review
+- checksum: bc97f58b55c3ca7eee2102cffc7ad1fcbcb60fcaece2a423f4c6bfdb6471e196
