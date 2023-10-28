@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12069
-- when: 2023-10-28T04:41:54Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 12070
+- when: 2023-10-28T07:50:02Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix leave balance double-decrement (#4069)
-- checksum: c2e1eea5af97a8d7e7e094d89b2ed7e8614a7fc7169e6e675422e48cc9c9107f
+- kind: feat
+- message: Add leave request approval workflow for multi-tenant path
+- checksum: 8e3737a02d0e57f937a9124ebc8fe8a71516fa8a535005da1e6d006891f5da2c

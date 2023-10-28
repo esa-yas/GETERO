@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12069 / 37897
+Progress: 12070 / 37897
 
-- `2023-10-26T20:23:10Z` — **Jonah Blake**: test: Expand CRM customer search unit tests
 - `2023-10-26T20:30:44Z` — **Diego Alvarez**: security: Enforce tenant isolation on CRM list endpoints
 - `2023-10-26T20:54:33Z` — **Diego Alvarez**: feat: Add exam and question bank models behind feature flag
 - `2023-10-26T22:28:14Z` — **Leo Petrov**: Document LMS certificate generation rules with better error codes
@@ -44,3 +43,4 @@ Progress: 12069 / 37897
 - `2023-10-27T20:53:59Z` — **Hannah Lind**: Add course enrollment integration coverage behind feature flag
 - `2023-10-27T21:58:31Z` — **Amira Hassan**: Update API docs for project time entries in API gateway
 - `2023-10-28T04:41:54Z` — **Noah Okonkwo**: Fix leave balance double-decrement (#4069)
+- `2023-10-28T07:50:02Z` — **Marcus Webb**: Add leave request approval workflow for multi-tenant path
