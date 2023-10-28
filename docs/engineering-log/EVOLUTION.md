@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12072 / 37897
+Progress: 12073 / 37897
 
-- `2023-10-26T22:28:14Z` — **Leo Petrov**: Document LMS certificate generation rules with better error codes
 - `2023-10-26T23:37:53Z` — **Priya Nair**: fix: Fix soft-deleted customers appearing in search
 - `2023-10-27T04:24:44Z` — **Priya Nair**: feat: Add skills taxonomy and employee skills
 - `2023-10-27T05:48:42Z` — **Priya Nair**: Fix file upload MIME allowlist bypass
@@ -44,3 +43,4 @@ Progress: 12072 / 37897
 - `2023-10-28T07:50:02Z` — **Marcus Webb**: Add leave request approval workflow for multi-tenant path
 - `2023-10-28T08:26:11Z` — **Noah Okonkwo**: docs: Document CRM pipeline stage contracts
 - `2023-10-28T10:32:57Z` — **Leo Petrov**: Fix task assignee unique constraint clash (#4072)
+- `2023-10-28T11:40:28Z` — **Sofia Park**: refactor: Simplify LMS progress calculation pipeline with better error codes
