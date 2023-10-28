@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12073 / 37897
+Progress: 12074 / 37897
 
-- `2023-10-26T23:37:53Z` — **Priya Nair**: fix: Fix soft-deleted customers appearing in search
 - `2023-10-27T04:24:44Z` — **Priya Nair**: feat: Add skills taxonomy and employee skills
 - `2023-10-27T05:48:42Z` — **Priya Nair**: Fix file upload MIME allowlist bypass
 - `2023-10-27T06:57:27Z` — **Priya Nair**: docs: Add HR leave policy configuration guide across packages
@@ -44,3 +43,4 @@ Progress: 12073 / 37897
 - `2023-10-28T08:26:11Z` — **Noah Okonkwo**: docs: Document CRM pipeline stage contracts
 - `2023-10-28T10:32:57Z` — **Leo Petrov**: Fix task assignee unique constraint clash (#4072)
 - `2023-10-28T11:40:28Z` — **Sofia Park**: refactor: Simplify LMS progress calculation pipeline with better error codes
+- `2023-10-28T15:20:28Z` — **Elena Rossi**: Validate webhook secret length requirements in API gateway
