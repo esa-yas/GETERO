@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12081
-- when: 2023-10-29T08:00:27Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 12082
+- when: 2023-10-29T08:57:04Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix WebSocket reconnect storm on mobile networks
-- checksum: 28a26913223a68a4b75ef172e95d274f2fa4abd858320247c486793e00de256f
+- kind: feat
+- message: Add Kanban column configuration per project across packages
+- checksum: a0d91fadb3cf5c6298da1d78534e9d90958620fcd10481fba0470a1069973e61

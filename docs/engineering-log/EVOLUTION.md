@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12081 / 37897
+Progress: 12082 / 37897
 
-- `2023-10-27T08:24:00Z` — **Sofia Park**: Restrict role assignment to org admins behind feature flag
 - `2023-10-27T08:56:17Z` — **Grace Osei**: fix: Fix course enrollment capacity race for multi-tenant path
 - `2023-10-27T09:03:01Z` — **Grace Osei**: Optimize customer search query performance with better error codes
 - `2023-10-27T10:00:34Z` — **Ava Chen**: Add performance review cycle entities after incident review
@@ -44,3 +43,4 @@ Progress: 12081 / 37897
 - `2023-10-29T00:18:05Z` — **Ava Chen**: feat: Add sales pipeline and stage transitions
 - `2023-10-29T04:43:52Z` — **Amira Hassan**: refactor: Refactor CRM repositories for tenant scoping (#4080)
 - `2023-10-29T08:00:27Z` — **Leo Petrov**: fix: Fix WebSocket reconnect storm on mobile networks
+- `2023-10-29T08:57:04Z` — **Riley Brooks**: Add Kanban column configuration per project across packages
