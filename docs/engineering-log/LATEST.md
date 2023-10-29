@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12087
-- when: 2023-10-29T12:18:18Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 12088
+- when: 2023-10-29T17:35:46Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Normalize list DTO mappers across modules
-- checksum: 6413cedf6e884c63e40097c885553d1f23ea2ebbc5b16448d611147cd93c7cb4
+- kind: fix
+- message: Fix race condition in notification queue
+- checksum: c5111a2b1f775ec3bda3d9f69734f94c07b236c7aaa750e5244240dc6c66367e
