@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12085
-- when: 2023-10-29T11:38:45Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 12086
+- when: 2023-10-29T12:02:36Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix task assignee unique constraint clash
-- checksum: b0efcd904ba3c23a1f035459d699440cb08f9e4643cd6ecffabcc5851bc463ff
+- kind: chore
+- message: Upgrade Prisma and regenerate client for multi-tenant path
+- checksum: 1624d4e115c599bd85cb31337c0ee981cc5b50dfc3b93ae67b547245aa9c42cc

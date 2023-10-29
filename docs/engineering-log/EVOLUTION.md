@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12085 / 37897
+Progress: 12086 / 37897
 
-- `2023-10-27T10:58:47Z` — **Sofia Park**: Add leave approval workflow tests
 - `2023-10-27T11:36:31Z` — **Jonah Blake**: docs: Add HR leave policy configuration guide behind feature flag
 - `2023-10-27T12:39:07Z` — **Marcus Webb**: Document CRM pipeline stage contracts
 - `2023-10-27T13:05:38Z` — **Theo Martin**: feat: Add lead capture and qualification workflow
@@ -44,3 +43,4 @@ Progress: 12085 / 37897
 - `2023-10-29T09:45:26Z` — **Leo Petrov**: Enforce tenant isolation on CRM list endpoints behind feature flag
 - `2023-10-29T10:41:09Z` — **Priya Nair**: Fix soft-deleted customers appearing in search
 - `2023-10-29T11:38:45Z` — **Theo Martin**: Fix task assignee unique constraint clash
+- `2023-10-29T12:02:36Z` — **Grace Osei**: Upgrade Prisma and regenerate client for multi-tenant path
