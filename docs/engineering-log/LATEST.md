@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12082
-- when: 2023-10-29T08:57:04Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 12083
+- when: 2023-10-29T09:45:26Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: feat
-- message: Add Kanban column configuration per project across packages
-- checksum: a0d91fadb3cf5c6298da1d78534e9d90958620fcd10481fba0470a1069973e61
+- kind: security
+- message: Enforce tenant isolation on CRM list endpoints behind feature flag
+- checksum: cb4e7bac051aac566632374e2262365eb3e700ad3630af44a257895f73a6f2fb
