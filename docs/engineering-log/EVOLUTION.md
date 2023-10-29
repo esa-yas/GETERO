@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12079 / 37897
+Progress: 12080 / 37897
 
-- `2023-10-27T07:50:35Z` — **Amira Hassan**: test: Expand CRM customer search unit tests for multi-tenant path
 - `2023-10-27T07:58:16Z` — **Leo Petrov**: test: Expand CRM customer search unit tests with better error codes
 - `2023-10-27T08:24:00Z` — **Sofia Park**: Restrict role assignment to org admins behind feature flag
 - `2023-10-27T08:56:17Z` — **Grace Osei**: fix: Fix course enrollment capacity race for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 12079 / 37897
 - `2023-10-28T20:47:00Z` — **Priya Nair**: security: Validate webhook secret length requirements (#4077)
 - `2023-10-28T22:18:58Z` — **Noah Okonkwo**: feat: Add certificate issuance records after incident review
 - `2023-10-29T00:18:05Z` — **Ava Chen**: feat: Add sales pipeline and stage transitions
+- `2023-10-29T04:43:52Z` — **Amira Hassan**: refactor: Refactor CRM repositories for tenant scoping (#4080)
