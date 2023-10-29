@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12086
-- when: 2023-10-29T12:02:36Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 12087
+- when: 2023-10-29T12:18:18Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: chore
-- message: Upgrade Prisma and regenerate client for multi-tenant path
-- checksum: 1624d4e115c599bd85cb31337c0ee981cc5b50dfc3b93ae67b547245aa9c42cc
+- kind: refactor
+- message: refactor: Normalize list DTO mappers across modules
+- checksum: 6413cedf6e884c63e40097c885553d1f23ea2ebbc5b16448d611147cd93c7cb4
