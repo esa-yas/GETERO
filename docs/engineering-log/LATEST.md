@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12084
-- when: 2023-10-29T10:41:09Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 12085
+- when: 2023-10-29T11:38:45Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
 - kind: fix
-- message: Fix soft-deleted customers appearing in search
-- checksum: 257cd0394037b66644ac5cf770937cf0e0e50dca6a0cc7d84da9604191b0ac2c
+- message: Fix task assignee unique constraint clash
+- checksum: b0efcd904ba3c23a1f035459d699440cb08f9e4643cd6ecffabcc5851bc463ff
