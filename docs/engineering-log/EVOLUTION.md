@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12088 / 37897
+Progress: 12089 / 37897
 
-- `2023-10-27T13:05:38Z` — **Theo Martin**: feat: Add lead capture and qualification workflow
 - `2023-10-27T13:51:36Z` — **Theo Martin**: Fix exam attempt score rounding across packages
 - `2023-10-27T14:00:35Z` — **Noah Okonkwo**: fix: Fix CRM search pagination total count after incident review
 - `2023-10-27T14:49:45Z` — **Theo Martin**: Expand roadmap for education module epics
@@ -44,3 +43,4 @@ Progress: 12088 / 37897
 - `2023-10-29T12:02:36Z` — **Grace Osei**: Upgrade Prisma and regenerate client for multi-tenant path
 - `2023-10-29T12:18:18Z` — **Hannah Lind**: refactor: Normalize list DTO mappers across modules
 - `2023-10-29T17:35:46Z` — **Diego Alvarez**: Fix race condition in notification queue
+- `2023-10-29T18:07:15Z` — **Kai Nakamura**: feat: Add employee goals and check-ins in API gateway

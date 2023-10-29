@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12088
-- when: 2023-10-29T17:35:46Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 12089
+- when: 2023-10-29T18:07:15Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix race condition in notification queue
-- checksum: c5111a2b1f775ec3bda3d9f69734f94c07b236c7aaa750e5244240dc6c66367e
+- kind: feat
+- message: feat: Add employee goals and check-ins in API gateway
+- checksum: 618b55ca5c336fdacbf1c3f0c8188655cf30cdb2ca1077c4f18e74b6812c73c7
