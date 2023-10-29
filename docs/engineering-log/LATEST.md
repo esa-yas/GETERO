@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12089
-- when: 2023-10-29T18:07:15Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 12090
+- when: 2023-10-29T18:23:45Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add employee goals and check-ins in API gateway
-- checksum: 618b55ca5c336fdacbf1c3f0c8188655cf30cdb2ca1077c4f18e74b6812c73c7
+- message: Add attendance clock-in/out endpoints behind feature flag
+- checksum: 2624a2771d01ba7de5ae729225ff7f388c1abc4160812357684431e9a2b47808
