@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12090 / 37897
+Progress: 12091 / 37897
 
-- `2023-10-27T14:00:35Z` — **Noah Okonkwo**: fix: Fix CRM search pagination total count after incident review
 - `2023-10-27T14:49:45Z` — **Theo Martin**: Expand roadmap for education module epics
 - `2023-10-27T15:24:27Z` — **Riley Brooks**: Add sprint planning entities
 - `2023-10-27T15:25:31Z` — **Elena Rossi**: fix: Fix course enrollment capacity race (#4054)
@@ -44,3 +43,4 @@ Progress: 12090 / 37897
 - `2023-10-29T17:35:46Z` — **Diego Alvarez**: Fix race condition in notification queue
 - `2023-10-29T18:07:15Z` — **Kai Nakamura**: feat: Add employee goals and check-ins in API gateway
 - `2023-10-29T18:23:45Z` — **Noah Okonkwo**: Add attendance clock-in/out endpoints behind feature flag
+- `2023-10-29T20:27:28Z` — **Priya Nair**: feat: Add opportunity amount forecasting fields

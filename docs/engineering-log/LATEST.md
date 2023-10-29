@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12090
-- when: 2023-10-29T18:23:45Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 12091
+- when: 2023-10-29T20:27:28Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
 - kind: feat
-- message: Add attendance clock-in/out endpoints behind feature flag
-- checksum: 2624a2771d01ba7de5ae729225ff7f388c1abc4160812357684431e9a2b47808
+- message: feat: Add opportunity amount forecasting fields
+- checksum: 10e7d370a76591b5abe4c1ad8c9228c267f304dbe453f6fb7b92929595f06e20
