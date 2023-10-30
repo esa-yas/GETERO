@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12104
-- when: 2023-10-30T09:24:07Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 12105
+- when: 2023-10-30T09:25:15Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: feat
-- message: Add leave request approval workflow
-- checksum: 0cfc59244bb9f0ce9e342bc59834a3ad2c563866db72e8befa35edbbb314d15d
+- kind: perf
+- message: Optimize customer search query performance after incident review
+- checksum: 46b7eac45fab40f5a00e925a7d9957836f5c5f4658ce070475de0f1471c60866
