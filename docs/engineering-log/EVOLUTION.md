@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12126 / 37897
+Progress: 12127 / 37897
 
-- `2023-10-29T12:18:18Z` — **Hannah Lind**: refactor: Normalize list DTO mappers across modules
 - `2023-10-29T17:35:46Z` — **Diego Alvarez**: Fix race condition in notification queue
 - `2023-10-29T18:07:15Z` — **Kai Nakamura**: feat: Add employee goals and check-ins in API gateway
 - `2023-10-29T18:23:45Z` — **Noah Okonkwo**: Add attendance clock-in/out endpoints behind feature flag
@@ -44,3 +43,4 @@ Progress: 12126 / 37897
 - `2023-10-30T17:20:13Z` — **Noah Okonkwo**: fix: Fix file upload MIME allowlist bypass in API gateway
 - `2023-10-30T17:25:44Z` — **Theo Martin**: chore: Bump Fastify and security-related plugins
 - `2023-10-30T17:29:08Z` — **Jonah Blake**: Fix file upload MIME allowlist bypass with better error codes
+- `2023-10-30T18:07:38Z` — **Jonah Blake**: feat: Add LMS course and lesson schema
