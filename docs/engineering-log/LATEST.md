@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12093
-- when: 2023-10-30T00:01:53Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 12094
+- when: 2023-10-30T00:24:40Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix CRM search pagination total count across packages
-- checksum: e25c155608b5e57da665c8bff35b434fe6a69d94322973a507cc07212f221134
+- kind: feat
+- message: feat: Add skills taxonomy and employee skills after incident review
+- checksum: 25ffe682a6a53e8c1a6b262ed52ce7ac504284c7df7b3a335621371afbbdcbc9

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12093 / 37897
+Progress: 12094 / 37897
 
-- `2023-10-27T15:25:31Z` — **Elena Rossi**: fix: Fix course enrollment capacity race (#4054)
 - `2023-10-27T15:53:39Z` — **Theo Martin**: Refresh seed data for demo organization
 - `2023-10-27T17:02:58Z` — **Jonah Blake**: feat: Add employee goals and check-ins across packages
 - `2023-10-27T17:29:35Z` — **Theo Martin**: Extract project permission checks shared helper
@@ -44,3 +43,4 @@ Progress: 12093 / 37897
 - `2023-10-29T20:27:28Z` — **Priya Nair**: feat: Add opportunity amount forecasting fields
 - `2023-10-29T21:46:46Z` — **Amira Hassan**: security: Audit log permission grant/revoke events
 - `2023-10-30T00:01:53Z` — **Hannah Lind**: Fix CRM search pagination total count across packages
+- `2023-10-30T00:24:40Z` — **Amira Hassan**: feat: Add skills taxonomy and employee skills after incident review
