@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12129
-- when: 2023-10-30T18:36:23Z
+- commit_index: 12130
+- when: 2023-10-30T18:44:45Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: perf
-- message: Optimize customer search query performance (#4129)
-- checksum: 5b3ff99d4154b241dff672ed5a291753a4e2c1046cd7369620e8b5f90516dd41
+- kind: fix
+- message: fix: Fix task assignee unique constraint clash
+- checksum: 2a004fd9a7e1d65ba1b566b2d9e83a1a09f2d6c88ada59e0e12874be9a0d62d9
