@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12096 / 37897
+Progress: 12097 / 37897
 
-- `2023-10-27T17:29:35Z` — **Theo Martin**: Extract project permission checks shared helper
 - `2023-10-27T17:47:14Z` — **Kai Nakamura**: feat: Add sprint planning entities (#4058)
 - `2023-10-27T18:20:49Z` — **Ava Chen**: Bump Fastify and security-related plugins
 - `2023-10-27T18:28:31Z` — **Leo Petrov**: feat: Add skills taxonomy and employee skills after incident review
@@ -44,3 +43,4 @@ Progress: 12096 / 37897
 - `2023-10-30T00:24:40Z` — **Amira Hassan**: feat: Add skills taxonomy and employee skills after incident review
 - `2023-10-30T04:09:55Z` — **Riley Brooks**: chore: Update React Query defaults for stale times behind feature flag
 - `2023-10-30T04:55:04Z` — **Leo Petrov**: Add leave request approval workflow behind feature flag
+- `2023-10-30T05:50:55Z` — **Leo Petrov**: docs: Document LMS certificate generation rules in API gateway
