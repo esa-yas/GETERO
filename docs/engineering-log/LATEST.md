@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12119
-- when: 2023-10-30T15:01:08Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 12120
+- when: 2023-10-30T16:04:18Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: test
-- message: Expand CRM customer search unit tests with better error codes
-- checksum: fd38a0b166d1f81f35a6c62898c5b30548a846061ba781c981d24eb308329ae7
+- kind: feat
+- message: Add opportunity amount forecasting fields
+- checksum: a8d10467fc27f9fc25510de5517653c2e95cd90e22308e705e6ca411b4f559bc

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12119 / 37897
+Progress: 12120 / 37897
 
-- `2023-10-29T04:43:52Z` — **Amira Hassan**: refactor: Refactor CRM repositories for tenant scoping (#4080)
 - `2023-10-29T08:00:27Z` — **Leo Petrov**: fix: Fix WebSocket reconnect storm on mobile networks
 - `2023-10-29T08:57:04Z` — **Riley Brooks**: Add Kanban column configuration per project across packages
 - `2023-10-29T09:45:26Z` — **Leo Petrov**: Enforce tenant isolation on CRM list endpoints behind feature flag
@@ -44,3 +43,4 @@ Progress: 12119 / 37897
 - `2023-10-30T14:59:33Z` — **Theo Martin**: feat: Add deal tracking activity timeline after incident review
 - `2023-10-30T15:00:53Z` — **Theo Martin**: perf: Optimize customer search query performance with better error codes
 - `2023-10-30T15:01:08Z` — **Leo Petrov**: Expand CRM customer search unit tests with better error codes
+- `2023-10-30T16:04:18Z` — **Sofia Park**: Add opportunity amount forecasting fields
