@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12106
-- when: 2023-10-30T09:46:49Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 12107
+- when: 2023-10-30T09:49:26Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: test
-- message: Add integration tests for lead conversion
-- checksum: bb48c07d2c865a94bdbb6d26da8a4dedf4ee610f9f70bd288b2f7665d315add6
+- kind: fix
+- message: Fix WebSocket reconnect storm on mobile networks in API gateway
+- checksum: 1b065500e85fb080d18bbdbd92843baa66ebc65f64fac813e3aff4ecd3d4d446
