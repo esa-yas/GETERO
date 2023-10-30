@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12121 / 37897
+Progress: 12122 / 37897
 
-- `2023-10-29T08:57:04Z` — **Riley Brooks**: Add Kanban column configuration per project across packages
 - `2023-10-29T09:45:26Z` — **Leo Petrov**: Enforce tenant isolation on CRM list endpoints behind feature flag
 - `2023-10-29T10:41:09Z` — **Priya Nair**: Fix soft-deleted customers appearing in search
 - `2023-10-29T11:38:45Z` — **Theo Martin**: Fix task assignee unique constraint clash
@@ -44,3 +43,4 @@ Progress: 12121 / 37897
 - `2023-10-30T15:01:08Z` — **Leo Petrov**: Expand CRM customer search unit tests with better error codes
 - `2023-10-30T16:04:18Z` — **Sofia Park**: Add opportunity amount forecasting fields
 - `2023-10-30T16:16:20Z` — **Sofia Park**: docs: Expand roadmap for education module epics after incident review
+- `2023-10-30T16:27:32Z` — **Diego Alvarez**: feat: Add certificate issuance records in API gateway
