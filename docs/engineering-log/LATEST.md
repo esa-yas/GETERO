@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12115
-- when: 2023-10-30T13:17:08Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 12116
+- when: 2023-10-30T14:01:48Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add task comments and mentions
-- checksum: c784c2930c98afe4e0c0d8d9e71836db439168ac47d4b00a8ae971d67b39b942
+- kind: refactor
+- message: Refactor CRM repositories for tenant scoping for multi-tenant path
+- checksum: b2689c600929716b05fbe239787772e687fab52faf2bc2ef6107b4a2900532e5
