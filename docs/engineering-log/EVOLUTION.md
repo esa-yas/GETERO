@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12099 / 37897
+Progress: 12100 / 37897
 
-- `2023-10-27T18:28:31Z` — **Leo Petrov**: feat: Add skills taxonomy and employee skills after incident review
 - `2023-10-27T18:35:01Z` — **Hannah Lind**: Add lead capture and qualification workflow
 - `2023-10-27T19:23:26Z` — **Jonah Blake**: Add Kanban column configuration per project after incident review
 - `2023-10-27T19:48:37Z` — **Marcus Webb**: Add milestone tracking for projects
@@ -44,3 +43,4 @@ Progress: 12099 / 37897
 - `2023-10-30T05:50:55Z` — **Leo Petrov**: docs: Document LMS certificate generation rules in API gateway
 - `2023-10-30T07:17:36Z` — **Theo Martin**: Add performance review cycle entities with better error codes
 - `2023-10-30T07:18:19Z` — **Sofia Park**: feat: Add leave request approval workflow
+- `2023-10-30T07:21:44Z` — **Leo Petrov**: fix: Fix sprint date validation when overlapping
