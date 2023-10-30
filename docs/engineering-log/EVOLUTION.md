@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12122 / 37897
+Progress: 12123 / 37897
 
-- `2023-10-29T09:45:26Z` — **Leo Petrov**: Enforce tenant isolation on CRM list endpoints behind feature flag
 - `2023-10-29T10:41:09Z` — **Priya Nair**: Fix soft-deleted customers appearing in search
 - `2023-10-29T11:38:45Z` — **Theo Martin**: Fix task assignee unique constraint clash
 - `2023-10-29T12:02:36Z` — **Grace Osei**: Upgrade Prisma and regenerate client for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 12122 / 37897
 - `2023-10-30T16:04:18Z` — **Sofia Park**: Add opportunity amount forecasting fields
 - `2023-10-30T16:16:20Z` — **Sofia Park**: docs: Expand roadmap for education module epics after incident review
 - `2023-10-30T16:27:32Z` — **Diego Alvarez**: feat: Add certificate issuance records in API gateway
+- `2023-10-30T17:11:14Z` — **Jonah Blake**: test: Expand CRM customer search unit tests across packages
