@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12114 / 37897
+Progress: 12115 / 37897
 
-- `2023-10-28T16:00:41Z` — **Diego Alvarez**: chore: Refresh seed data for demo organization
 - `2023-10-28T18:12:36Z` — **Noah Okonkwo**: docs: Add HR leave policy configuration guide in API gateway
 - `2023-10-28T20:47:00Z` — **Priya Nair**: security: Validate webhook secret length requirements (#4077)
 - `2023-10-28T22:18:58Z` — **Noah Okonkwo**: feat: Add certificate issuance records after incident review
@@ -44,3 +43,4 @@ Progress: 12114 / 37897
 - `2023-10-30T11:42:14Z` — **Theo Martin**: Document CRM pipeline stage contracts
 - `2023-10-30T12:18:01Z` — **Theo Martin**: feat: Add attendance clock-in/out endpoints across packages
 - `2023-10-30T12:53:26Z` — **Riley Brooks**: Expand roadmap for education module epics behind feature flag
+- `2023-10-30T13:17:08Z` — **Priya Nair**: feat: Add task comments and mentions
