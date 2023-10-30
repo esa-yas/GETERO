@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12136
-- when: 2023-10-30T21:03:00Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 12137
+- when: 2023-10-30T22:39:36Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix soft-deleted customers appearing in search with better error codes
-- checksum: be1f07184103253bd223a4add8475e8709084cd94d8015b8d46f4b3b9cb83aae
+- kind: perf
+- message: Add covering indexes for task board queries (#4137)
+- checksum: 3315c5d412b4b82579152f0000ab5835e82d5c20bd24a88a88e9f745fcaf3f19

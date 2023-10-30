@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12136 / 37897
+Progress: 12137 / 37897
 
-- `2023-10-30T05:50:55Z` — **Leo Petrov**: docs: Document LMS certificate generation rules in API gateway
 - `2023-10-30T07:17:36Z` — **Theo Martin**: Add performance review cycle entities with better error codes
 - `2023-10-30T07:18:19Z` — **Sofia Park**: feat: Add leave request approval workflow
 - `2023-10-30T07:21:44Z` — **Leo Petrov**: fix: Fix sprint date validation when overlapping
@@ -44,3 +43,4 @@ Progress: 12136 / 37897
 - `2023-10-30T20:28:02Z` — **Grace Osei**: security: Enforce tenant isolation on CRM list endpoints for multi-tenant path
 - `2023-10-30T20:51:49Z` — **Grace Osei**: test: Expand CRM customer search unit tests
 - `2023-10-30T21:03:00Z` — **Noah Okonkwo**: Fix soft-deleted customers appearing in search with better error codes
+- `2023-10-30T22:39:36Z` — **Elena Rossi**: Add covering indexes for task board queries (#4137)
