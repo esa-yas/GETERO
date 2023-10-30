@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12094
-- when: 2023-10-30T00:24:40Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 12095
+- when: 2023-10-30T04:09:55Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add skills taxonomy and employee skills after incident review
-- checksum: 25ffe682a6a53e8c1a6b262ed52ce7ac504284c7df7b3a335621371afbbdcbc9
+- kind: chore
+- message: chore: Update React Query defaults for stale times behind feature flag
+- checksum: 17869ffd9f2b57a9654c19ebf479236834bd9fbb3f42909586c95a77d218e96a

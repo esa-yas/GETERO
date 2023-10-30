@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12094 / 37897
+Progress: 12095 / 37897
 
-- `2023-10-27T15:53:39Z` — **Theo Martin**: Refresh seed data for demo organization
 - `2023-10-27T17:02:58Z` — **Jonah Blake**: feat: Add employee goals and check-ins across packages
 - `2023-10-27T17:29:35Z` — **Theo Martin**: Extract project permission checks shared helper
 - `2023-10-27T17:47:14Z` — **Kai Nakamura**: feat: Add sprint planning entities (#4058)
@@ -44,3 +43,4 @@ Progress: 12094 / 37897
 - `2023-10-29T21:46:46Z` — **Amira Hassan**: security: Audit log permission grant/revoke events
 - `2023-10-30T00:01:53Z` — **Hannah Lind**: Fix CRM search pagination total count across packages
 - `2023-10-30T00:24:40Z` — **Amira Hassan**: feat: Add skills taxonomy and employee skills after incident review
+- `2023-10-30T04:09:55Z` — **Riley Brooks**: chore: Update React Query defaults for stale times behind feature flag
