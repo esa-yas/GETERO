@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12127
-- when: 2023-10-30T18:07:38Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 12128
+- when: 2023-10-30T18:08:28Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add LMS course and lesson schema
-- checksum: b1adbfaa59e5ba757a5ca6316f7d2841618b955c767d0b40bb3170d4a2200519
+- kind: perf
+- message: perf: Optimize customer search query performance (#4128)
+- checksum: 7a9978d1812ef1ded8694c53d24fba17a90412e80696d711b8d0e0afb75953c8
