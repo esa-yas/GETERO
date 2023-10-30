@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12111
-- when: 2023-10-30T10:55:19Z
+- commit_index: 12112
+- when: 2023-10-30T11:42:14Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add leave approval workflow tests for multi-tenant path
-- checksum: 2825d71fb1b007105de1bcd875c267d711b46d78f96eff7c4c737ecbe769e92a
+- kind: docs
+- message: Document CRM pipeline stage contracts
+- checksum: ae8800e18eee48943d2f043a8e612b6a2b7237cdd41a9f18dd065b002c41b345
