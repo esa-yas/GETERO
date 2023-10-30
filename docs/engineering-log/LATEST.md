@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12105
-- when: 2023-10-30T09:25:15Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 12106
+- when: 2023-10-30T09:46:49Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: perf
-- message: Optimize customer search query performance after incident review
-- checksum: 46b7eac45fab40f5a00e925a7d9957836f5c5f4658ce070475de0f1471c60866
+- kind: test
+- message: Add integration tests for lead conversion
+- checksum: bb48c07d2c865a94bdbb6d26da8a4dedf4ee610f9f70bd288b2f7665d315add6
