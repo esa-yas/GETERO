@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12112 / 37897
+Progress: 12113 / 37897
 
-- `2023-10-28T11:40:28Z` — **Sofia Park**: refactor: Simplify LMS progress calculation pipeline with better error codes
 - `2023-10-28T15:20:28Z` — **Elena Rossi**: Validate webhook secret length requirements in API gateway
 - `2023-10-28T16:00:41Z` — **Diego Alvarez**: chore: Refresh seed data for demo organization
 - `2023-10-28T18:12:36Z` — **Noah Okonkwo**: docs: Add HR leave policy configuration guide in API gateway
@@ -44,3 +43,4 @@ Progress: 12112 / 37897
 - `2023-10-30T10:05:34Z` — **Hannah Lind**: Update API docs for project time entries
 - `2023-10-30T10:55:19Z` — **Theo Martin**: test: Add leave approval workflow tests for multi-tenant path
 - `2023-10-30T11:42:14Z` — **Theo Martin**: Document CRM pipeline stage contracts
+- `2023-10-30T12:18:01Z` — **Theo Martin**: feat: Add attendance clock-in/out endpoints across packages
