@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12113
-- when: 2023-10-30T12:18:01Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 12114
+- when: 2023-10-30T12:53:26Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add attendance clock-in/out endpoints across packages
-- checksum: 750685a7331ec41cd70b845a5036623d6619ec2db24df440005db988fe35ace4
+- kind: docs
+- message: Expand roadmap for education module epics behind feature flag
+- checksum: 4b1410ff23f67148e22575629efd8818aba1430c796fc154d0489e9ef52364b0
