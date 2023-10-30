@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12125
-- when: 2023-10-30T17:25:44Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 12126
+- when: 2023-10-30T17:29:08Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Bump Fastify and security-related plugins
-- checksum: fd12de030188a9b01c8ffd4a7df6f3f8b85f436966b285b1e2029b225975983d
+- kind: fix
+- message: Fix file upload MIME allowlist bypass with better error codes
+- checksum: d46191482ebfdd5db0c94b3f1cccac58f8a1d614d8a12c00228cb727a6fbd681
