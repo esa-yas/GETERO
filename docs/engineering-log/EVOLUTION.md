@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12120 / 37897
+Progress: 12121 / 37897
 
-- `2023-10-29T08:00:27Z` — **Leo Petrov**: fix: Fix WebSocket reconnect storm on mobile networks
 - `2023-10-29T08:57:04Z` — **Riley Brooks**: Add Kanban column configuration per project across packages
 - `2023-10-29T09:45:26Z` — **Leo Petrov**: Enforce tenant isolation on CRM list endpoints behind feature flag
 - `2023-10-29T10:41:09Z` — **Priya Nair**: Fix soft-deleted customers appearing in search
@@ -44,3 +43,4 @@ Progress: 12120 / 37897
 - `2023-10-30T15:00:53Z` — **Theo Martin**: perf: Optimize customer search query performance with better error codes
 - `2023-10-30T15:01:08Z` — **Leo Petrov**: Expand CRM customer search unit tests with better error codes
 - `2023-10-30T16:04:18Z` — **Sofia Park**: Add opportunity amount forecasting fields
+- `2023-10-30T16:16:20Z` — **Sofia Park**: docs: Expand roadmap for education module epics after incident review
