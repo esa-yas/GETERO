@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12123
-- when: 2023-10-30T17:11:14Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 12124
+- when: 2023-10-30T17:20:13Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: test
-- message: test: Expand CRM customer search unit tests across packages
-- checksum: 391876941948facc582696cf382799a8d3d6f9845ae234a23661fb5bfb622a56
+- kind: fix
+- message: fix: Fix file upload MIME allowlist bypass in API gateway
+- checksum: 6a86b559e106444ccda80b1e7392f7fc73fac27cd801fa0f6ec283c7952ff1f4
