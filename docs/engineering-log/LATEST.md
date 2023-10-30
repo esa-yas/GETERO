@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12097
-- when: 2023-10-30T05:50:55Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 12098
+- when: 2023-10-30T07:17:36Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Document LMS certificate generation rules in API gateway
-- checksum: 02b682f36c1d8e93ba8d9d501131685d69cfd01882da3d0c9db2d709df520e78
+- kind: feat
+- message: Add performance review cycle entities with better error codes
+- checksum: 6cf70ba15c019568b0d03fba40b1229f834b607372e72a0836b3e5ea019d5af1
