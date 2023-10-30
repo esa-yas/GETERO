@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12101
-- when: 2023-10-30T08:09:30Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 12102
+- when: 2023-10-30T08:38:28Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Document CRM pipeline stage contracts after incident review
-- checksum: f4a07249fac34c6fb162b3b3163b530e81a5bcac5692b3cbf63033bb8ec90916
+- kind: feat
+- message: Add sales pipeline and stage transitions with better error codes
+- checksum: ef46b4eb4df20b9dccdbbe16595861d3635b040e061f173a9cc57a3c3c6cf8fd
