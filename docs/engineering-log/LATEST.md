@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12135
-- when: 2023-10-30T20:51:49Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 12136
+- when: 2023-10-30T21:03:00Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: test
-- message: test: Expand CRM customer search unit tests
-- checksum: d0b3166a37caaa58c50a25024d59fe121fdde64b469dc1622bf3481a529acfc3
+- kind: fix
+- message: Fix soft-deleted customers appearing in search with better error codes
+- checksum: be1f07184103253bd223a4add8475e8709084cd94d8015b8d46f4b3b9cb83aae
