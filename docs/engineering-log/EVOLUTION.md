@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12103 / 37897
+Progress: 12104 / 37897
 
-- `2023-10-27T20:04:44Z` — **Ava Chen**: Upgrade Prisma and regenerate client across packages
 - `2023-10-27T20:21:19Z` — **Sofia Park**: Add course enrollment integration coverage behind feature flag
 - `2023-10-27T20:22:43Z` — **Theo Martin**: Audit log permission grant/revoke events
 - `2023-10-27T20:53:59Z` — **Hannah Lind**: Add course enrollment integration coverage behind feature flag
@@ -44,3 +43,4 @@ Progress: 12103 / 37897
 - `2023-10-30T08:09:30Z` — **Priya Nair**: docs: Document CRM pipeline stage contracts after incident review
 - `2023-10-30T08:38:28Z` — **Hannah Lind**: Add sales pipeline and stage transitions with better error codes
 - `2023-10-30T09:19:47Z` — **Sofia Park**: Document LMS certificate generation rules behind feature flag
+- `2023-10-30T09:24:07Z` — **Priya Nair**: Add leave request approval workflow
