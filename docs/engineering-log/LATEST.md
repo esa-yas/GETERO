@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12164
-- when: 2023-10-31T20:03:28Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 12165
+- when: 2023-10-31T20:38:45Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: test
-- message: Add contract validation schema tests after incident review
-- checksum: 657c30e8a999009ac6cd02f75f8d30e86d1a137af531bd266358286d969f2684
+- kind: fix
+- message: Fix file upload MIME allowlist bypass
+- checksum: 695079bbbf0cd5d60cb13a4ae0f90064de1afa3cead66ab0140f209374e54ea7
