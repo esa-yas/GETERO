@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12142 / 37897
+Progress: 12143 / 37897
 
-- `2023-10-30T09:19:47Z` — **Sofia Park**: Document LMS certificate generation rules behind feature flag
 - `2023-10-30T09:24:07Z` — **Priya Nair**: Add leave request approval workflow
 - `2023-10-30T09:25:15Z` — **Riley Brooks**: Optimize customer search query performance after incident review
 - `2023-10-30T09:46:49Z` — **Grace Osei**: Add integration tests for lead conversion
@@ -44,3 +43,4 @@ Progress: 12142 / 37897
 - `2023-10-31T05:06:00Z` — **Jonah Blake**: refactor: Extract project permission checks shared helper
 - `2023-10-31T09:44:04Z` — **Noah Okonkwo**: feat: Add notification center scaffolding with better error codes
 - `2023-10-31T10:35:03Z` — **Priya Nair**: Bump Fastify and security-related plugins in API gateway
+- `2023-10-31T11:11:22Z` — **Amira Hassan**: Simplify LMS progress calculation pipeline
