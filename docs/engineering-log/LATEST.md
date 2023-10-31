@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12139
-- when: 2023-10-31T04:02:47Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 12140
+- when: 2023-10-31T05:06:00Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add webhook endpoint registration in API gateway
-- checksum: e2233a8bfe2c070f8653970cf41e180ac15d7e67ef2f5369609844227b7da7ab
+- kind: refactor
+- message: refactor: Extract project permission checks shared helper
+- checksum: 94a65adf6a87946b6c80fcee21e3090dc90ead8d55090c6a5f5a37f95012ac79

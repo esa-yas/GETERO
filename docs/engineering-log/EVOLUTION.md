@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12139 / 37897
+Progress: 12140 / 37897
 
-- `2023-10-30T07:21:44Z` — **Leo Petrov**: fix: Fix sprint date validation when overlapping
 - `2023-10-30T08:09:30Z` — **Priya Nair**: docs: Document CRM pipeline stage contracts after incident review
 - `2023-10-30T08:38:28Z` — **Hannah Lind**: Add sales pipeline and stage transitions with better error codes
 - `2023-10-30T09:19:47Z` — **Sofia Park**: Document LMS certificate generation rules behind feature flag
@@ -44,3 +43,4 @@ Progress: 12139 / 37897
 - `2023-10-30T22:39:36Z` — **Elena Rossi**: Add covering indexes for task board queries (#4137)
 - `2023-10-31T03:16:32Z` — **Leo Petrov**: fix: Fix attendance timezone boundary after incident review
 - `2023-10-31T04:02:47Z` — **Leo Petrov**: feat: Add webhook endpoint registration in API gateway
+- `2023-10-31T05:06:00Z` — **Jonah Blake**: refactor: Extract project permission checks shared helper
