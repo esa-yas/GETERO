@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12147
-- when: 2023-10-31T13:28:55Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 12148
+- when: 2023-10-31T13:36:02Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: refactor
-- message: Simplify LMS progress calculation pipeline (#4147)
-- checksum: e4a8e282dab44aabd7ab8429c0d299dc8de7ed77d4d48a16174d451f951fe41c
+- kind: chore
+- message: chore: Align ESLint rules across packages for multi-tenant path
+- checksum: 6397ad260f1b209c18211210afa0c0a42f829c590aec96deef2465b359c3eded
