@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12138 / 37897
+Progress: 12139 / 37897
 
-- `2023-10-30T07:18:19Z` — **Sofia Park**: feat: Add leave request approval workflow
 - `2023-10-30T07:21:44Z` — **Leo Petrov**: fix: Fix sprint date validation when overlapping
 - `2023-10-30T08:09:30Z` — **Priya Nair**: docs: Document CRM pipeline stage contracts after incident review
 - `2023-10-30T08:38:28Z` — **Hannah Lind**: Add sales pipeline and stage transitions with better error codes
@@ -44,3 +43,4 @@ Progress: 12138 / 37897
 - `2023-10-30T21:03:00Z` — **Noah Okonkwo**: Fix soft-deleted customers appearing in search with better error codes
 - `2023-10-30T22:39:36Z` — **Elena Rossi**: Add covering indexes for task board queries (#4137)
 - `2023-10-31T03:16:32Z` — **Leo Petrov**: fix: Fix attendance timezone boundary after incident review
+- `2023-10-31T04:02:47Z` — **Leo Petrov**: feat: Add webhook endpoint registration in API gateway
