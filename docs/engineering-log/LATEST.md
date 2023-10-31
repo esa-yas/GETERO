@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12144
-- when: 2023-10-31T11:59:20Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 12145
+- when: 2023-10-31T12:49:25Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add customer communication history notes after incident review
-- checksum: b1958a5b5e77db12f06d9f30dff349a8c482447f58eb15dcefa93b210623b855
+- kind: refactor
+- message: Normalize list DTO mappers across modules (#4145)
+- checksum: e0960bcc5edbc29dee528b142ec7809e8030d1acacfb912eb41b0761ca72da0a
