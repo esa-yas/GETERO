@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12151 / 37897
+Progress: 12152 / 37897
 
-- `2023-10-30T11:42:14Z` — **Theo Martin**: Document CRM pipeline stage contracts
 - `2023-10-30T12:18:01Z` — **Theo Martin**: feat: Add attendance clock-in/out endpoints across packages
 - `2023-10-30T12:53:26Z` — **Riley Brooks**: Expand roadmap for education module epics behind feature flag
 - `2023-10-30T13:17:08Z` — **Priya Nair**: feat: Add task comments and mentions
@@ -44,3 +43,4 @@ Progress: 12151 / 37897
 - `2023-10-31T13:40:30Z` — **Grace Osei**: Add project kanban move regression tests (#4149)
 - `2023-10-31T13:56:13Z` — **Elena Rossi**: docs: Update API docs for project time entries
 - `2023-10-31T14:20:28Z` — **Hannah Lind**: Add LMS course and lesson schema
+- `2023-10-31T14:27:03Z` — **Marcus Webb**: chore: Update React Query defaults for stale times
