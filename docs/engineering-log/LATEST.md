@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12141
-- when: 2023-10-31T09:44:04Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 12142
+- when: 2023-10-31T10:35:03Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add notification center scaffolding with better error codes
-- checksum: 99b114eb89ae9189d1fc211e80c90023610f2fcd71a984cc63d9a10d068d3595
+- kind: chore
+- message: Bump Fastify and security-related plugins in API gateway
+- checksum: 4fe4179a5c8f2a6c52d3edddb3e1549f2648c293219e610318030edbf970bac8
