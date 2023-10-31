@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12159
-- when: 2023-10-31T18:38:35Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 12160
+- when: 2023-10-31T18:51:46Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: chore
-- message: Bump Fastify and security-related plugins across packages
-- checksum: ede9413fe1846a4c558fbc6ae0dc9c40369d11244d8b5d50ba0ae4f01b352f8a
+- kind: perf
+- message: perf: Improve database indexing strategy for CRM for multi-tenant path
+- checksum: 50b68d8fafc54c280ed188a73939644a1bc7bd3eb5b6309c35227011392e993b
