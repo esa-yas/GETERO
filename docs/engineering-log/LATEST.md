@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12160
-- when: 2023-10-31T18:51:46Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 12161
+- when: 2023-10-31T18:53:35Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Improve database indexing strategy for CRM for multi-tenant path
-- checksum: 50b68d8fafc54c280ed188a73939644a1bc7bd3eb5b6309c35227011392e993b
+- kind: security
+- message: Restrict role assignment to org admins across packages
+- checksum: b0be4befac070f1479df0bea94bcadb8af2fecc48b7e77e657e13c60ba7aa7ec
