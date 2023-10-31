@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12153 / 37897
+Progress: 12154 / 37897
 
-- `2023-10-30T12:53:26Z` — **Riley Brooks**: Expand roadmap for education module epics behind feature flag
 - `2023-10-30T13:17:08Z` — **Priya Nair**: feat: Add task comments and mentions
 - `2023-10-30T14:01:48Z` — **Jonah Blake**: Refactor CRM repositories for tenant scoping for multi-tenant path
 - `2023-10-30T14:59:33Z` — **Theo Martin**: feat: Add deal tracking activity timeline after incident review
@@ -44,3 +43,4 @@ Progress: 12153 / 37897
 - `2023-10-31T14:20:28Z` — **Hannah Lind**: Add LMS course and lesson schema
 - `2023-10-31T14:27:03Z` — **Marcus Webb**: chore: Update React Query defaults for stale times
 - `2023-10-31T16:14:46Z` — **Jonah Blake**: chore: Align ESLint rules across packages for multi-tenant path
+- `2023-10-31T16:28:26Z` — **Elena Rossi**: test: Add leave approval workflow tests after incident review

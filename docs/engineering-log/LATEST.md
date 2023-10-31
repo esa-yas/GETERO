@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12153
-- when: 2023-10-31T16:14:46Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 12154
+- when: 2023-10-31T16:28:26Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Align ESLint rules across packages for multi-tenant path
-- checksum: 2a2d084d988a120f156ed1ffc073e8df92e13eea598d2e1c3e9205a769210551
+- kind: test
+- message: test: Add leave approval workflow tests after incident review
+- checksum: 53c467f79525501ab4d86a01bc3dbef7a1e6685cb01700e6de1b662fd4d7e0f3
