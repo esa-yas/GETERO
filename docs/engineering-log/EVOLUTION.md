@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12162 / 37897
+Progress: 12163 / 37897
 
-- `2023-10-30T17:11:14Z` — **Jonah Blake**: test: Expand CRM customer search unit tests across packages
 - `2023-10-30T17:20:13Z` — **Noah Okonkwo**: fix: Fix file upload MIME allowlist bypass in API gateway
 - `2023-10-30T17:25:44Z` — **Theo Martin**: chore: Bump Fastify and security-related plugins
 - `2023-10-30T17:29:08Z` — **Jonah Blake**: Fix file upload MIME allowlist bypass with better error codes
@@ -44,3 +43,4 @@ Progress: 12162 / 37897
 - `2023-10-31T18:51:46Z` — **Hannah Lind**: perf: Improve database indexing strategy for CRM for multi-tenant path
 - `2023-10-31T18:53:35Z` — **Marcus Webb**: Restrict role assignment to org admins across packages
 - `2023-10-31T19:05:19Z` — **Kai Nakamura**: chore: Upgrade Prisma and regenerate client behind feature flag
+- `2023-10-31T19:15:17Z` — **Hannah Lind**: feat: Add exam and question bank models behind feature flag
