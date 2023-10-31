@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12146
-- when: 2023-10-31T13:23:32Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 12147
+- when: 2023-10-31T13:28:55Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Document CRM pipeline stage contracts
-- checksum: f86e6240c73fd44abcb21f687baf0e02c44991d599266131659babf1b230fec2
+- kind: refactor
+- message: Simplify LMS progress calculation pipeline (#4147)
+- checksum: e4a8e282dab44aabd7ab8429c0d299dc8de7ed77d4d48a16174d451f951fe41c
