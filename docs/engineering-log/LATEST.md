@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12137
-- when: 2023-10-30T22:39:36Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 12138
+- when: 2023-10-31T03:16:32Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: perf
-- message: Add covering indexes for task board queries (#4137)
-- checksum: 3315c5d412b4b82579152f0000ab5835e82d5c20bd24a88a88e9f745fcaf3f19
+- kind: fix
+- message: fix: Fix attendance timezone boundary after incident review
+- checksum: a07601c28a8b1a46f5517e09960c4fd6f9bd7720c3e3e506b92aea182177315d
