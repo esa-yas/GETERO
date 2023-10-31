@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12145
-- when: 2023-10-31T12:49:25Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 12146
+- when: 2023-10-31T13:23:32Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: refactor
-- message: Normalize list DTO mappers across modules (#4145)
-- checksum: e0960bcc5edbc29dee528b142ec7809e8030d1acacfb912eb41b0761ca72da0a
+- kind: docs
+- message: docs: Document CRM pipeline stage contracts
+- checksum: f86e6240c73fd44abcb21f687baf0e02c44991d599266131659babf1b230fec2
