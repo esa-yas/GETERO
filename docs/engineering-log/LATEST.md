@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12196
-- when: 2023-11-01T20:20:50Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 12197
+- when: 2023-11-01T20:30:33Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add lesson progress tracking in API gateway
-- checksum: d85a01c8bb132227ccfceeb933d219b4a6455a1659cad57131f8edacec757a97
+- kind: perf
+- message: perf: Improve database indexing strategy for CRM after incident review
+- checksum: 41ce14edbe74bacf9fd22d4420c47f55be1190a4f7151a6eb5f479a0df3d244e
