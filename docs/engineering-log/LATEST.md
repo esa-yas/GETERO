@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12198
-- when: 2023-11-01T20:32:21Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 12199
+- when: 2023-11-01T20:43:33Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Bump Fastify and security-related plugins (#4198)
-- checksum: 331e936ba37c8f8096de1ffc4b2bd4ca512879593c1a162ae46f2d5667a75b83
+- kind: perf
+- message: perf: Add covering indexes for task board queries
+- checksum: 7674415446451e6d2f1b07bc894732c8b86c4be78d44e3a35acf1a09e9b64444
