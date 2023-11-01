@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12188 / 37897
+Progress: 12189 / 37897
 
-- `2023-10-31T13:40:30Z` — **Grace Osei**: Add project kanban move regression tests (#4149)
 - `2023-10-31T13:56:13Z` — **Elena Rossi**: docs: Update API docs for project time entries
 - `2023-10-31T14:20:28Z` — **Hannah Lind**: Add LMS course and lesson schema
 - `2023-10-31T14:27:03Z` — **Marcus Webb**: chore: Update React Query defaults for stale times
@@ -44,3 +43,4 @@ Progress: 12188 / 37897
 - `2023-11-01T15:18:40Z` — **Hannah Lind**: test: Add leave approval workflow tests across packages
 - `2023-11-01T15:25:18Z` — **Theo Martin**: feat: Add certificate issuance records
 - `2023-11-01T17:24:54Z` — **Noah Okonkwo**: security: Enforce tenant isolation on CRM list endpoints (#4188)
+- `2023-11-01T17:33:47Z` — **Jonah Blake**: perf: Cache dashboard KPI partial aggregates
