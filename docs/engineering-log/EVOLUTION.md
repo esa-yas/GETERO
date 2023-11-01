@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12182 / 37897
+Progress: 12183 / 37897
 
-- `2023-10-31T11:11:22Z` — **Amira Hassan**: Simplify LMS progress calculation pipeline
 - `2023-10-31T11:59:20Z` — **Amira Hassan**: feat: Add customer communication history notes after incident review
 - `2023-10-31T12:49:25Z` — **Priya Nair**: Normalize list DTO mappers across modules (#4145)
 - `2023-10-31T13:23:32Z` — **Jonah Blake**: docs: Document CRM pipeline stage contracts
@@ -44,3 +43,4 @@ Progress: 12182 / 37897
 - `2023-11-01T12:36:16Z` — **Marcus Webb**: Fix exam attempt score rounding after incident review
 - `2023-11-01T13:09:51Z` — **Marcus Webb**: feat: Add learning path composition
 - `2023-11-01T13:26:37Z` — **Ava Chen**: Reorganize Fastify plugin registration order after incident review
+- `2023-11-01T13:57:31Z` — **Amira Hassan**: security: Enforce tenant isolation on CRM list endpoints for multi-tenant path
