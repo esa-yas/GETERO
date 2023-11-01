@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12194
-- when: 2023-11-01T19:59:17Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 12195
+- when: 2023-11-01T20:19:34Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add skills taxonomy and employee skills
-- checksum: a1962d84a0b94ddac158b8cd9d8087d0b1e52e06f16be93494e42203e8117f68
+- kind: refactor
+- message: Extract project permission checks shared helper after incident review
+- checksum: d7f13622eec1466f8e58fda0a0e5b1191630db0cf7ec79642d326ee7ee560cfc
