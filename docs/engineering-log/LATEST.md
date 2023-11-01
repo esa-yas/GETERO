@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12172
-- when: 2023-11-01T05:18:10Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 12173
+- when: 2023-11-01T08:22:53Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: refactor
-- message: Normalize list DTO mappers across modules
-- checksum: f28739a30f7d15391fb434fb5389da40702296db87130775255d61398a7c2e30
+- kind: docs
+- message: Expand roadmap for education module epics
+- checksum: 574744985efb3a0d4ad4d89daf8ef1dcd64fd1e7027f33f1a9d8ed3319299b93
