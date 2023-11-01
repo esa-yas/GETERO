@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12171 / 37897
+Progress: 12172 / 37897
 
-- `2023-10-30T19:58:37Z` — **Ava Chen**: feat: Add LMS course and lesson schema across packages
 - `2023-10-30T20:03:24Z` — **Grace Osei**: feat: Add customer communication history notes (#4133)
 - `2023-10-30T20:28:02Z` — **Grace Osei**: security: Enforce tenant isolation on CRM list endpoints for multi-tenant path
 - `2023-10-30T20:51:49Z` — **Grace Osei**: test: Expand CRM customer search unit tests
@@ -44,3 +43,4 @@ Progress: 12171 / 37897
 - `2023-11-01T02:51:51Z` — **Ava Chen**: fix: Fix course enrollment capacity race
 - `2023-11-01T03:27:03Z` — **Theo Martin**: chore: Refresh seed data for demo organization
 - `2023-11-01T04:38:42Z` — **Elena Rossi**: refactor: Extract project permission checks shared helper
+- `2023-11-01T05:18:10Z` — **Leo Petrov**: Normalize list DTO mappers across modules
