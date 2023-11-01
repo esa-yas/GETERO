@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12186 / 37897
+Progress: 12187 / 37897
 
-- `2023-10-31T13:28:55Z` — **Kai Nakamura**: Simplify LMS progress calculation pipeline (#4147)
 - `2023-10-31T13:36:02Z` — **Noah Okonkwo**: chore: Align ESLint rules across packages for multi-tenant path
 - `2023-10-31T13:40:30Z` — **Grace Osei**: Add project kanban move regression tests (#4149)
 - `2023-10-31T13:56:13Z` — **Elena Rossi**: docs: Update API docs for project time entries
@@ -44,3 +43,4 @@ Progress: 12186 / 37897
 - `2023-11-01T14:34:12Z` — **Elena Rossi**: security: Validate webhook secret length requirements
 - `2023-11-01T14:51:00Z` — **Hannah Lind**: feat: Add attendance clock-in/out endpoints across packages
 - `2023-11-01T15:18:40Z` — **Hannah Lind**: test: Add leave approval workflow tests across packages
+- `2023-11-01T15:25:18Z` — **Theo Martin**: feat: Add certificate issuance records
