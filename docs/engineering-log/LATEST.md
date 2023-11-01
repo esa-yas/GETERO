@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12174
-- when: 2023-11-01T08:43:19Z
+- commit_index: 12175
+- when: 2023-11-01T08:52:28Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Reorganize Fastify plugin registration order across packages
-- checksum: 8d4af7911d6b2950bfed3781ae249640ea72759c116f88a9956c497447be7907
+- kind: docs
+- message: docs: Expand roadmap for education module epics (#4175)
+- checksum: ff2f29c115fde5dc5731f57269ea719897247f1f26156d9a0d45be3120b070c4
