@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12169
-- when: 2023-11-01T02:51:51Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 12170
+- when: 2023-11-01T03:27:03Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix course enrollment capacity race
-- checksum: a7ac1ce45ef430b06344daab6be4abad9be7dc915f9f08111979c52c6f884e63
+- kind: chore
+- message: chore: Refresh seed data for demo organization
+- checksum: 365079e029da3da57110248a7a93139a63a8fa0c35fd05c01e5101f497655e31
