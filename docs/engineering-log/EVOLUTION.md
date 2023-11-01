@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12200 / 37897
+Progress: 12201 / 37897
 
-- `2023-10-31T18:53:35Z` — **Marcus Webb**: Restrict role assignment to org admins across packages
 - `2023-10-31T19:05:19Z` — **Kai Nakamura**: chore: Upgrade Prisma and regenerate client behind feature flag
 - `2023-10-31T19:15:17Z` — **Hannah Lind**: feat: Add exam and question bank models behind feature flag
 - `2023-10-31T20:03:28Z` — **Marcus Webb**: Add contract validation schema tests after incident review
@@ -44,3 +43,4 @@ Progress: 12200 / 37897
 - `2023-11-01T20:32:21Z` — **Diego Alvarez**: chore: Bump Fastify and security-related plugins (#4198)
 - `2023-11-01T20:43:33Z` — **Sofia Park**: perf: Add covering indexes for task board queries
 - `2023-11-01T20:43:37Z` — **Leo Petrov**: Align ESLint rules across packages behind feature flag
+- `2023-11-01T20:47:05Z` — **Hannah Lind**: Document CRM pipeline stage contracts (#4201)
