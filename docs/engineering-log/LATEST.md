@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12197
-- when: 2023-11-01T20:30:33Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 12198
+- when: 2023-11-01T20:32:21Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Improve database indexing strategy for CRM after incident review
-- checksum: 41ce14edbe74bacf9fd22d4420c47f55be1190a4f7151a6eb5f479a0df3d244e
+- kind: chore
+- message: chore: Bump Fastify and security-related plugins (#4198)
+- checksum: 331e936ba37c8f8096de1ffc4b2bd4ca512879593c1a162ae46f2d5667a75b83
