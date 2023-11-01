@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12193
-- when: 2023-11-01T18:22:42Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 12194
+- when: 2023-11-01T19:59:17Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Extract project permission checks shared helper
-- checksum: 171ec9561d9e465ceac9a01878f35071a9d62d238da95446343a4e577d15a481
+- kind: feat
+- message: feat: Add skills taxonomy and employee skills
+- checksum: a1962d84a0b94ddac158b8cd9d8087d0b1e52e06f16be93494e42203e8117f68
