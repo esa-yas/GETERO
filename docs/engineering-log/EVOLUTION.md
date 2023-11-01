@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12204 / 37897
+Progress: 12205 / 37897
 
-- `2023-10-31T20:38:45Z` — **Sofia Park**: Fix file upload MIME allowlist bypass
 - `2023-10-31T20:56:39Z` — **Grace Osei**: Fix pipeline stage reorder off-by-one with better error codes
 - `2023-10-31T21:00:58Z` — **Ava Chen**: fix: Fix attendance timezone boundary
 - `2023-11-01T00:28:30Z` — **Elena Rossi**: feat: Add instructor dashboard aggregate queries
@@ -44,3 +43,4 @@ Progress: 12204 / 37897
 - `2023-11-01T20:50:30Z` — **Kai Nakamura**: Expand roadmap for education module epics (#4202)
 - `2023-11-01T21:59:33Z` — **Marcus Webb**: test: Expand CRM customer search unit tests
 - `2023-11-01T23:05:24Z` — **Marcus Webb**: feat: Add customer communication history notes in API gateway
+- `2023-11-01T23:46:11Z` — **Theo Martin**: Add sprint planning entities
