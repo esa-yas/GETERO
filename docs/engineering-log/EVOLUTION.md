@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12173 / 37897
+Progress: 12174 / 37897
 
-- `2023-10-30T20:28:02Z` — **Grace Osei**: security: Enforce tenant isolation on CRM list endpoints for multi-tenant path
 - `2023-10-30T20:51:49Z` — **Grace Osei**: test: Expand CRM customer search unit tests
 - `2023-10-30T21:03:00Z` — **Noah Okonkwo**: Fix soft-deleted customers appearing in search with better error codes
 - `2023-10-30T22:39:36Z` — **Elena Rossi**: Add covering indexes for task board queries (#4137)
@@ -44,3 +43,4 @@ Progress: 12173 / 37897
 - `2023-11-01T04:38:42Z` — **Elena Rossi**: refactor: Extract project permission checks shared helper
 - `2023-11-01T05:18:10Z` — **Leo Petrov**: Normalize list DTO mappers across modules
 - `2023-11-01T08:22:53Z` — **Sofia Park**: Expand roadmap for education module epics
+- `2023-11-01T08:43:19Z` — **Theo Martin**: refactor: Reorganize Fastify plugin registration order across packages
