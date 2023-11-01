@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12176
-- when: 2023-11-01T09:56:36Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 12177
+- when: 2023-11-01T10:37:42Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix file upload MIME allowlist bypass with better error codes
-- checksum: 9666b69357d9ec18d6ad7abb5a526a2d88cb03618b01e991695368dd72ac5058
+- kind: refactor
+- message: Normalize list DTO mappers across modules (#4177)
+- checksum: 6e7ccbbb79604a4a8e3e9a8eff243f0c168a25898d8a38ed946b7238299cbb6b
