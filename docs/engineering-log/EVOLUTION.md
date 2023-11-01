@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12199 / 37897
+Progress: 12200 / 37897
 
-- `2023-10-31T18:51:46Z` — **Hannah Lind**: perf: Improve database indexing strategy for CRM for multi-tenant path
 - `2023-10-31T18:53:35Z` — **Marcus Webb**: Restrict role assignment to org admins across packages
 - `2023-10-31T19:05:19Z` — **Kai Nakamura**: chore: Upgrade Prisma and regenerate client behind feature flag
 - `2023-10-31T19:15:17Z` — **Hannah Lind**: feat: Add exam and question bank models behind feature flag
@@ -44,3 +43,4 @@ Progress: 12199 / 37897
 - `2023-11-01T20:30:33Z` — **Leo Petrov**: perf: Improve database indexing strategy for CRM after incident review
 - `2023-11-01T20:32:21Z` — **Diego Alvarez**: chore: Bump Fastify and security-related plugins (#4198)
 - `2023-11-01T20:43:33Z` — **Sofia Park**: perf: Add covering indexes for task board queries
+- `2023-11-01T20:43:37Z` — **Leo Petrov**: Align ESLint rules across packages behind feature flag

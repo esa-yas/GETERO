@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12199
-- when: 2023-11-01T20:43:33Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 12200
+- when: 2023-11-01T20:43:37Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Add covering indexes for task board queries
-- checksum: 7674415446451e6d2f1b07bc894732c8b86c4be78d44e3a35acf1a09e9b64444
+- kind: chore
+- message: Align ESLint rules across packages behind feature flag
+- checksum: d645052bbcb735758c7b3714d388d9181c543800b077c5c2d6267228a59cfa05
