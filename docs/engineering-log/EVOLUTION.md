@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12195 / 37897
+Progress: 12196 / 37897
 
-- `2023-10-31T17:36:19Z` — **Grace Osei**: security: Audit log permission grant/revoke events behind feature flag
 - `2023-10-31T17:52:35Z` — **Grace Osei**: Add task comments and mentions (#4157)
 - `2023-10-31T17:56:07Z` — **Grace Osei**: Refresh seed data for demo organization across packages
 - `2023-10-31T18:38:35Z` — **Riley Brooks**: Bump Fastify and security-related plugins across packages
@@ -44,3 +43,4 @@ Progress: 12195 / 37897
 - `2023-11-01T18:22:42Z` — **Elena Rossi**: refactor: Extract project permission checks shared helper
 - `2023-11-01T19:59:17Z` — **Amira Hassan**: feat: Add skills taxonomy and employee skills
 - `2023-11-01T20:19:34Z` — **Theo Martin**: Extract project permission checks shared helper after incident review
+- `2023-11-01T20:20:50Z` — **Kai Nakamura**: feat: Add lesson progress tracking in API gateway

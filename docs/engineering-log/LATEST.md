@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12195
-- when: 2023-11-01T20:19:34Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 12196
+- when: 2023-11-01T20:20:50Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: refactor
-- message: Extract project permission checks shared helper after incident review
-- checksum: d7f13622eec1466f8e58fda0a0e5b1191630db0cf7ec79642d326ee7ee560cfc
+- kind: feat
+- message: feat: Add lesson progress tracking in API gateway
+- checksum: d85a01c8bb132227ccfceeb933d219b4a6455a1659cad57131f8edacec757a97
