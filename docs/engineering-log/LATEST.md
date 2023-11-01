@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12168
-- when: 2023-11-01T00:28:30Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 12169
+- when: 2023-11-01T02:51:51Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add instructor dashboard aggregate queries
-- checksum: 8cadba273e6aee8459b1a5c9a0ce33090d9861c469812fc843601ee7901503bb
+- kind: fix
+- message: fix: Fix course enrollment capacity race
+- checksum: a7ac1ce45ef430b06344daab6be4abad9be7dc915f9f08111979c52c6f884e63

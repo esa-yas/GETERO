@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12168 / 37897
+Progress: 12169 / 37897
 
-- `2023-10-30T18:36:23Z` — **Riley Brooks**: Optimize customer search query performance (#4129)
 - `2023-10-30T18:44:45Z` — **Riley Brooks**: fix: Fix task assignee unique constraint clash
 - `2023-10-30T19:24:33Z` — **Leo Petrov**: Upgrade Prisma and regenerate client after incident review
 - `2023-10-30T19:58:37Z` — **Ava Chen**: feat: Add LMS course and lesson schema across packages
@@ -44,3 +43,4 @@ Progress: 12168 / 37897
 - `2023-10-31T20:56:39Z` — **Grace Osei**: Fix pipeline stage reorder off-by-one with better error codes
 - `2023-10-31T21:00:58Z` — **Ava Chen**: fix: Fix attendance timezone boundary
 - `2023-11-01T00:28:30Z` — **Elena Rossi**: feat: Add instructor dashboard aggregate queries
+- `2023-11-01T02:51:51Z` — **Ava Chen**: fix: Fix course enrollment capacity race
