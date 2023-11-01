@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12189
-- when: 2023-11-01T17:33:47Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 12190
+- when: 2023-11-01T17:57:12Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Cache dashboard KPI partial aggregates
-- checksum: 8928f26ea9edf0187c9660c0c3398d18fc30827a74b6744e10cd78f8842554ef
+- kind: feat
+- message: feat: Add Kanban column configuration per project across packages
+- checksum: 68d14b1853b46f6ff611f0bbd203e16bd2ad130d39b0578cd8dcf12bb7016d37
