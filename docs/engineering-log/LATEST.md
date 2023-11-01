@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12177
-- when: 2023-11-01T10:37:42Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 12178
+- when: 2023-11-01T10:41:31Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: refactor
-- message: Normalize list DTO mappers across modules (#4177)
-- checksum: 6e7ccbbb79604a4a8e3e9a8eff243f0c168a25898d8a38ed946b7238299cbb6b
+- kind: feat
+- message: feat: Add project and task domain models across packages
+- checksum: c5b8523a1ab9e627151b54e73e4ca14ede7adc37de2c243c3e48ca09ac4b1862
