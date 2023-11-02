@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12228
-- when: 2023-11-02T13:17:43Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 12229
+- when: 2023-11-02T13:26:27Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
 - kind: feat
-- message: Add leave request approval workflow
-- checksum: 7003402f3ed7cc102dafbd8f942fdc7e99920ef4f8184632133aab5218ec8a6e
+- message: feat: Add leave request approval workflow in API gateway
+- checksum: db51e14cff8efc6730a70f8d29d5033d2ca66e1885afd037096e4f8277b6fad1
