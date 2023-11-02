@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12209
-- when: 2023-11-02T04:24:34Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 12210
+- when: 2023-11-02T04:52:25Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix file upload MIME allowlist bypass
-- checksum: cb50ff8df0a58f7cf27098930a6b7c765cea1f555de8718bd403c722531c338b
+- kind: feat
+- message: Add learning path composition
+- checksum: 9a84f7b46bd7dce2026b7f12fcb6b3db6d0c58e66d9307b15a512a8c1cd522a6
