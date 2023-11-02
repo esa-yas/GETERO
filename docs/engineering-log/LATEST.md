@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12215
-- when: 2023-11-02T08:17:16Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 12216
+- when: 2023-11-02T08:34:25Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Optimize customer search query performance (#4215)
-- checksum: e67142550d35c1d91daf09efea3d1453334f4eb452bfdcd96c3b41bf95abf93f
+- kind: docs
+- message: docs: Expand roadmap for education module epics behind feature flag
+- checksum: 7e65174c2970b4ab2d09058f9a6e31be869cd0e0ca270ad6ea9da7f3fd069af2
