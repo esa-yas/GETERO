@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12210 / 37897
+Progress: 12211 / 37897
 
-- `2023-11-01T04:38:42Z` — **Elena Rossi**: refactor: Extract project permission checks shared helper
 - `2023-11-01T05:18:10Z` — **Leo Petrov**: Normalize list DTO mappers across modules
 - `2023-11-01T08:22:53Z` — **Sofia Park**: Expand roadmap for education module epics
 - `2023-11-01T08:43:19Z` — **Theo Martin**: refactor: Reorganize Fastify plugin registration order across packages
@@ -44,3 +43,4 @@ Progress: 12210 / 37897
 - `2023-11-02T03:55:39Z` — **Hannah Lind**: security: Enforce tenant isolation on CRM list endpoints (#4208)
 - `2023-11-02T04:24:34Z` — **Sofia Park**: Fix file upload MIME allowlist bypass
 - `2023-11-02T04:52:25Z` — **Theo Martin**: Add learning path composition
+- `2023-11-02T07:19:37Z` — **Elena Rossi**: chore: Refresh seed data for demo organization after incident review
