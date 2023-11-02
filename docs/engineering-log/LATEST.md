@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12206
-- when: 2023-11-02T00:15:28Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 12207
+- when: 2023-11-02T00:31:36Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Document LMS certificate generation rules across packages
-- checksum: 8582b9edb076a2d07ebd958cc1f6a0581ed6f7b6b648cddec31a361258db104e
+- kind: test
+- message: test: Add project kanban move regression tests
+- checksum: 22aa5b5a6e0409dc6365778ec80a548b3b0b111b3bb89673795238c415c1bb85
