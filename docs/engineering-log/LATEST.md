@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12214
-- when: 2023-11-02T08:13:00Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 12215
+- when: 2023-11-02T08:17:16Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix WebSocket reconnect storm on mobile networks
-- checksum: 820a02b90878b8f1be13fe0f51e4de65092ee4461143f4b1d1bd6f294997b52a
+- kind: perf
+- message: perf: Optimize customer search query performance (#4215)
+- checksum: e67142550d35c1d91daf09efea3d1453334f4eb452bfdcd96c3b41bf95abf93f

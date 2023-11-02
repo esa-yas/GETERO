@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12214 / 37897
+Progress: 12215 / 37897
 
-- `2023-11-01T08:52:28Z` — **Theo Martin**: docs: Expand roadmap for education module epics (#4175)
 - `2023-11-01T09:56:36Z` — **Leo Petrov**: fix: Fix file upload MIME allowlist bypass with better error codes
 - `2023-11-01T10:37:42Z` — **Jonah Blake**: Normalize list DTO mappers across modules (#4177)
 - `2023-11-01T10:41:31Z` — **Amira Hassan**: feat: Add project and task domain models across packages
@@ -44,3 +43,4 @@ Progress: 12214 / 37897
 - `2023-11-02T07:37:42Z` — **Amira Hassan**: Add course enrollment integration coverage behind feature flag
 - `2023-11-02T07:49:56Z` — **Leo Petrov**: Update React Query defaults for stale times in API gateway
 - `2023-11-02T08:13:00Z` — **Jonah Blake**: fix: Fix WebSocket reconnect storm on mobile networks
+- `2023-11-02T08:17:16Z` — **Hannah Lind**: perf: Optimize customer search query performance (#4215)
