@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12229
-- when: 2023-11-02T13:26:27Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 12230
+- when: 2023-11-02T13:57:25Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add leave request approval workflow in API gateway
-- checksum: db51e14cff8efc6730a70f8d29d5033d2ca66e1885afd037096e4f8277b6fad1
+- kind: fix
+- message: Fix CRM search pagination total count across packages
+- checksum: 45f1b8047d5b809d2ac9bc22081a0c0d1c61d086bb924ebe2c86c240ab4ff33a
