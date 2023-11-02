@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12220
-- when: 2023-11-02T10:11:15Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 12221
+- when: 2023-11-02T10:30:02Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add skills taxonomy and employee skills in API gateway
-- checksum: c1c483a15caf9401d8ac8257ce78f8fe94efbc953579e0765327e4d7ade3ff12
+- kind: perf
+- message: perf: Improve database indexing strategy for CRM across packages
+- checksum: 88aee638bb47ddd5f835889c8eb0c0cccca981fe6694c24295a8238d02a4b030
