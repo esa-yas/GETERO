@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12205
-- when: 2023-11-01T23:46:11Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 12206
+- when: 2023-11-02T00:15:28Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: feat
-- message: Add sprint planning entities
-- checksum: 6d631b580e5103ce2dfb2b478487dbb8a1d44f9351350fa93d63d91e83639204
+- kind: docs
+- message: docs: Document LMS certificate generation rules across packages
+- checksum: 8582b9edb076a2d07ebd958cc1f6a0581ed6f7b6b648cddec31a361258db104e
