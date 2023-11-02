@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12233
-- when: 2023-11-02T15:22:54Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 12234
+- when: 2023-11-02T15:36:56Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: feat
-- message: Add skills taxonomy and employee skills
-- checksum: 01ccbfea932b87a065dadef62e417b61fd809ce60a11eee75c951fc9c38bbc63
+- kind: fix
+- message: fix: Fix pipeline stage reorder off-by-one
+- checksum: 0b26d038b50b7b9f79051b95835826441347debc949f773f27dda6fbc2c4f8d8
