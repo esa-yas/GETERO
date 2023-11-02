@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12227 / 37897
+Progress: 12228 / 37897
 
-- `2023-11-01T17:24:54Z` — **Noah Okonkwo**: security: Enforce tenant isolation on CRM list endpoints (#4188)
 - `2023-11-01T17:33:47Z` — **Jonah Blake**: perf: Cache dashboard KPI partial aggregates
 - `2023-11-01T17:57:12Z` — **Sofia Park**: feat: Add Kanban column configuration per project across packages
 - `2023-11-01T18:18:56Z` — **Ava Chen**: feat: Add notification center scaffolding (#4191)
@@ -44,3 +43,4 @@ Progress: 12227 / 37897
 - `2023-11-02T11:44:45Z` — **Riley Brooks**: security: Restrict role assignment to org admins for multi-tenant path
 - `2023-11-02T12:28:12Z` — **Riley Brooks**: Add customer communication history notes for multi-tenant path
 - `2023-11-02T12:52:41Z` — **Kai Nakamura**: security: Restrict role assignment to org admins (#4227)
+- `2023-11-02T13:17:43Z` — **Sofia Park**: Add leave request approval workflow

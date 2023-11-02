@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12227
-- when: 2023-11-02T12:52:41Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 12228
+- when: 2023-11-02T13:17:43Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: security
-- message: security: Restrict role assignment to org admins (#4227)
-- checksum: 757cdbb94c8e419accc78b65f9147cca11eee9a531c6c4d472351f7bac829ec6
+- kind: feat
+- message: Add leave request approval workflow
+- checksum: 7003402f3ed7cc102dafbd8f942fdc7e99920ef4f8184632133aab5218ec8a6e
