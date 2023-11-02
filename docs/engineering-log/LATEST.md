@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12211
-- when: 2023-11-02T07:19:37Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 12212
+- when: 2023-11-02T07:37:42Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Refresh seed data for demo organization after incident review
-- checksum: e23032b457f4578b40711a5947660db20508fd7fabeff958ee93e18697d8edb5
+- kind: test
+- message: Add course enrollment integration coverage behind feature flag
+- checksum: b4a137c221d239530bd29c4ab407b786a48a27dacb405d5af191ee94978cbf0f

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12211 / 37897
+Progress: 12212 / 37897
 
-- `2023-11-01T05:18:10Z` — **Leo Petrov**: Normalize list DTO mappers across modules
 - `2023-11-01T08:22:53Z` — **Sofia Park**: Expand roadmap for education module epics
 - `2023-11-01T08:43:19Z` — **Theo Martin**: refactor: Reorganize Fastify plugin registration order across packages
 - `2023-11-01T08:52:28Z` — **Theo Martin**: docs: Expand roadmap for education module epics (#4175)
@@ -44,3 +43,4 @@ Progress: 12211 / 37897
 - `2023-11-02T04:24:34Z` — **Sofia Park**: Fix file upload MIME allowlist bypass
 - `2023-11-02T04:52:25Z` — **Theo Martin**: Add learning path composition
 - `2023-11-02T07:19:37Z` — **Elena Rossi**: chore: Refresh seed data for demo organization after incident review
+- `2023-11-02T07:37:42Z` — **Amira Hassan**: Add course enrollment integration coverage behind feature flag
