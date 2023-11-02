@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12221
-- when: 2023-11-02T10:30:02Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 12222
+- when: 2023-11-02T10:37:45Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Improve database indexing strategy for CRM across packages
-- checksum: 88aee638bb47ddd5f835889c8eb0c0cccca981fe6694c24295a8238d02a4b030
+- kind: refactor
+- message: refactor: Simplify LMS progress calculation pipeline
+- checksum: ca0858e5327e89a5233b440c0c12b1f63d86f027856294231b87d3dae0666f0e
