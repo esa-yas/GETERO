@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12216
-- when: 2023-11-02T08:34:25Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 12217
+- when: 2023-11-02T09:55:46Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Expand roadmap for education module epics behind feature flag
-- checksum: 7e65174c2970b4ab2d09058f9a6e31be869cd0e0ca270ad6ea9da7f3fd069af2
+- kind: refactor
+- message: Reorganize Fastify plugin registration order across packages
+- checksum: 357d85c7dad7918cea0c8201388607af8b05b53ff9ee2a8d5ba49508b1236235
