@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12219
-- when: 2023-11-02T10:06:09Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 12220
+- when: 2023-11-02T10:11:15Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: docs
-- message: Document LMS certificate generation rules across packages
-- checksum: 7bba8ad1d73d0bce8338f031b5ef935aa32c13cb8832828a36e40280d67dc96c
+- kind: feat
+- message: feat: Add skills taxonomy and employee skills in API gateway
+- checksum: c1c483a15caf9401d8ac8257ce78f8fe94efbc953579e0765327e4d7ade3ff12
