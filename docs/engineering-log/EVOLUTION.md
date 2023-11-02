@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12224 / 37897
+Progress: 12225 / 37897
 
-- `2023-11-01T14:51:00Z` — **Hannah Lind**: feat: Add attendance clock-in/out endpoints across packages
 - `2023-11-01T15:18:40Z` — **Hannah Lind**: test: Add leave approval workflow tests across packages
 - `2023-11-01T15:25:18Z` — **Theo Martin**: feat: Add certificate issuance records
 - `2023-11-01T17:24:54Z` — **Noah Okonkwo**: security: Enforce tenant isolation on CRM list endpoints (#4188)
@@ -44,3 +43,4 @@ Progress: 12224 / 37897
 - `2023-11-02T10:37:45Z` — **Noah Okonkwo**: refactor: Simplify LMS progress calculation pipeline
 - `2023-11-02T10:42:58Z` — **Riley Brooks**: docs: Add HR leave policy configuration guide
 - `2023-11-02T10:47:30Z` — **Hannah Lind**: Normalize list DTO mappers across modules
+- `2023-11-02T11:44:45Z` — **Riley Brooks**: security: Restrict role assignment to org admins for multi-tenant path
