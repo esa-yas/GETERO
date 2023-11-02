@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12207 / 37897
+Progress: 12208 / 37897
 
-- `2023-11-01T00:28:30Z` — **Elena Rossi**: feat: Add instructor dashboard aggregate queries
 - `2023-11-01T02:51:51Z` — **Ava Chen**: fix: Fix course enrollment capacity race
 - `2023-11-01T03:27:03Z` — **Theo Martin**: chore: Refresh seed data for demo organization
 - `2023-11-01T04:38:42Z` — **Elena Rossi**: refactor: Extract project permission checks shared helper
@@ -44,3 +43,4 @@ Progress: 12207 / 37897
 - `2023-11-01T23:46:11Z` — **Theo Martin**: Add sprint planning entities
 - `2023-11-02T00:15:28Z` — **Ava Chen**: docs: Document LMS certificate generation rules across packages
 - `2023-11-02T00:31:36Z` — **Sofia Park**: test: Add project kanban move regression tests
+- `2023-11-02T03:55:39Z` — **Hannah Lind**: security: Enforce tenant isolation on CRM list endpoints (#4208)
