@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12238 / 37897
+Progress: 12239 / 37897
 
-- `2023-11-01T20:43:33Z` — **Sofia Park**: perf: Add covering indexes for task board queries
 - `2023-11-01T20:43:37Z` — **Leo Petrov**: Align ESLint rules across packages behind feature flag
 - `2023-11-01T20:47:05Z` — **Hannah Lind**: Document CRM pipeline stage contracts (#4201)
 - `2023-11-01T20:50:30Z` — **Kai Nakamura**: Expand roadmap for education module epics (#4202)
@@ -44,3 +43,4 @@ Progress: 12238 / 37897
 - `2023-11-02T18:51:39Z` — **Marcus Webb**: Add sprint planning entities
 - `2023-11-02T19:21:02Z` — **Kai Nakamura**: test: Add contract validation schema tests behind feature flag
 - `2023-11-02T19:32:50Z` — **Grace Osei**: docs: Expand roadmap for education module epics
+- `2023-11-02T19:39:59Z` — **Grace Osei**: Fix exam attempt score rounding after incident review
