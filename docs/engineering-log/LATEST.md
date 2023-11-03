@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12252
-- when: 2023-11-03T10:44:46Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 12253
+- when: 2023-11-03T11:16:35Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: security
-- message: security: Restrict role assignment to org admins
-- checksum: 8ec1b32d3b46e725f2f1425a431a3c9b182bacb1e5c7adebf780efb52209d1f0
+- kind: refactor
+- message: refactor: Split HR module into attendance and leave services
+- checksum: 17d557f54b18ac0b7342ea72fb5ad35591a95a77fc86bd120ad02f0f70af73fb
