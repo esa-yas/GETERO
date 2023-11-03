@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12274 / 37897
+Progress: 12275 / 37897
 
-- `2023-11-02T15:41:29Z` — **Ava Chen**: security: Restrict role assignment to org admins behind feature flag
 - `2023-11-02T18:51:39Z` — **Marcus Webb**: Add sprint planning entities
 - `2023-11-02T19:21:02Z` — **Kai Nakamura**: test: Add contract validation schema tests behind feature flag
 - `2023-11-02T19:32:50Z` — **Grace Osei**: docs: Expand roadmap for education module epics
@@ -44,3 +43,4 @@ Progress: 12274 / 37897
 - `2023-11-03T20:14:33Z` — **Riley Brooks**: fix: Fix attendance timezone boundary
 - `2023-11-03T20:29:12Z` — **Sofia Park**: feat: Add CRM customer profile model with better error codes
 - `2023-11-03T20:42:01Z` — **Grace Osei**: fix: Fix attendance timezone boundary after incident review
+- `2023-11-03T20:42:25Z` — **Grace Osei**: security: Enforce tenant isolation on CRM list endpoints after incident review
