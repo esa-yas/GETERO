@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12267
-- when: 2023-11-03T18:02:59Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 12268
+- when: 2023-11-03T18:33:17Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix pipeline stage reorder off-by-one
-- checksum: 0af9163c110a62e96319d2afa230defcd62f38ff5f4a58cfbdd1000284b48442
+- kind: test
+- message: Add project kanban move regression tests behind feature flag
+- checksum: 70605d1927db8a1708a4a3624597366e1bab57a9ea6af1978d913e6e5046bca5
