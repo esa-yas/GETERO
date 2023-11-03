@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12272 / 37897
+Progress: 12273 / 37897
 
-- `2023-11-02T15:22:54Z` — **Marcus Webb**: Add skills taxonomy and employee skills
 - `2023-11-02T15:36:56Z` — **Ava Chen**: fix: Fix pipeline stage reorder off-by-one
 - `2023-11-02T15:41:29Z` — **Ava Chen**: security: Restrict role assignment to org admins behind feature flag
 - `2023-11-02T18:51:39Z` — **Marcus Webb**: Add sprint planning entities
@@ -44,3 +43,4 @@ Progress: 12272 / 37897
 - `2023-11-03T19:30:59Z` — **Ava Chen**: feat: Add attendance clock-in/out endpoints in API gateway
 - `2023-11-03T20:05:17Z` — **Elena Rossi**: fix: Fix pipeline stage reorder off-by-one for multi-tenant path
 - `2023-11-03T20:14:33Z` — **Riley Brooks**: fix: Fix attendance timezone boundary
+- `2023-11-03T20:29:12Z` — **Sofia Park**: feat: Add CRM customer profile model with better error codes
