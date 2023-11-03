@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12264
-- when: 2023-11-03T16:02:47Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 12265
+- when: 2023-11-03T17:11:03Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix soft-deleted customers appearing in search across packages
-- checksum: dc2402b8449fa6effe06aa21e1e5987518622c5bb05c7f7240b689cbf3c34b7d
+- kind: test
+- message: Add contract validation schema tests (#4265)
+- checksum: d7a20bf8215e1ddcbc5c6f8072ce9f80b5fa0d6ae849fa38f45fe10ef174a73b
