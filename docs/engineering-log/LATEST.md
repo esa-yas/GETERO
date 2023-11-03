@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12260
-- when: 2023-11-03T14:27:10Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 12261
+- when: 2023-11-03T14:30:43Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix pipeline stage reorder off-by-one
-- checksum: d489366cd51009129ccb08c4ce2b273abd416161cd8d063f8af916405367b04e
+- kind: refactor
+- message: refactor: Split HR module into attendance and leave services behind feature flag
+- checksum: 54fb5599d91055f0dd87447f76101831e76f00bbc12a2db3ca277c4529baf603

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12260 / 37897
+Progress: 12261 / 37897
 
-- `2023-11-02T10:30:02Z` — **Grace Osei**: perf: Improve database indexing strategy for CRM across packages
 - `2023-11-02T10:37:45Z` — **Noah Okonkwo**: refactor: Simplify LMS progress calculation pipeline
 - `2023-11-02T10:42:58Z` — **Riley Brooks**: docs: Add HR leave policy configuration guide
 - `2023-11-02T10:47:30Z` — **Hannah Lind**: Normalize list DTO mappers across modules
@@ -44,3 +43,4 @@ Progress: 12260 / 37897
 - `2023-11-03T13:55:41Z` — **Amira Hassan**: Add learning path composition in API gateway
 - `2023-11-03T14:04:25Z` — **Elena Rossi**: fix: Fix course enrollment capacity race across packages
 - `2023-11-03T14:27:10Z` — **Amira Hassan**: fix: Fix pipeline stage reorder off-by-one
+- `2023-11-03T14:30:43Z` — **Marcus Webb**: refactor: Split HR module into attendance and leave services behind feature flag
