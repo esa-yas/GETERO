@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12246
-- when: 2023-11-03T02:56:26Z
+- commit_index: 12247
+- when: 2023-11-03T07:29:06Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add performance review cycle entities for multi-tenant path
-- checksum: 1445f51537601bc405f16f04a12748b0a3841547afb2bb84f9b3028b64546f8e
+- kind: test
+- message: Add project kanban move regression tests
+- checksum: 263cfcb51c1000feed785b247bf01c7d335587d3d30796124d31e9bd9be435c8
