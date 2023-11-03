@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12251
-- when: 2023-11-03T10:37:01Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 12252
+- when: 2023-11-03T10:44:46Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: feat
-- message: Add file attachment metadata model for multi-tenant path
-- checksum: e5d0cb839ceb6010fcbb132d03f7f7fdc0643ee9f3d280cb34ee71c05ccf27e2
+- kind: security
+- message: security: Restrict role assignment to org admins
+- checksum: 8ec1b32d3b46e725f2f1425a431a3c9b182bacb1e5c7adebf780efb52209d1f0
