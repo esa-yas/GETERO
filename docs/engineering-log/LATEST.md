@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12253
-- when: 2023-11-03T11:16:35Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 12254
+- when: 2023-11-03T11:45:28Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
 - kind: refactor
-- message: refactor: Split HR module into attendance and leave services
-- checksum: 17d557f54b18ac0b7342ea72fb5ad35591a95a77fc86bd120ad02f0f70af73fb
+- message: Split HR module into attendance and leave services
+- checksum: b15cbfe9a6ad73f37bfb86f22fe135337ce7dba00e240ce1274fba19ed662422
