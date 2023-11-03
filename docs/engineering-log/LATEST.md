@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12268
-- when: 2023-11-03T18:33:17Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 12269
+- when: 2023-11-03T19:06:47Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: test
-- message: Add project kanban move regression tests behind feature flag
-- checksum: 70605d1927db8a1708a4a3624597366e1bab57a9ea6af1978d913e6e5046bca5
+- kind: feat
+- message: feat: Add CRM customer profile model
+- checksum: 1fb6f9df98d24c447f932e0db2f759b6bf009fcfa550fac75c665eca99874a69
