@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12258 / 37897
+Progress: 12259 / 37897
 
-- `2023-11-02T10:06:09Z` — **Theo Martin**: Document LMS certificate generation rules across packages
 - `2023-11-02T10:11:15Z` — **Amira Hassan**: feat: Add skills taxonomy and employee skills in API gateway
 - `2023-11-02T10:30:02Z` — **Grace Osei**: perf: Improve database indexing strategy for CRM across packages
 - `2023-11-02T10:37:45Z` — **Noah Okonkwo**: refactor: Simplify LMS progress calculation pipeline
@@ -44,3 +43,4 @@ Progress: 12258 / 37897
 - `2023-11-03T12:08:33Z` — **Grace Osei**: Add LMS course and lesson schema
 - `2023-11-03T13:08:49Z` — **Amira Hassan**: feat: Add attendance clock-in/out endpoints
 - `2023-11-03T13:55:41Z` — **Amira Hassan**: Add learning path composition in API gateway
+- `2023-11-03T14:04:25Z` — **Elena Rossi**: fix: Fix course enrollment capacity race across packages

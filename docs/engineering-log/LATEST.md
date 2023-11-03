@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12258
-- when: 2023-11-03T13:55:41Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 12259
+- when: 2023-11-03T14:04:25Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: feat
-- message: Add learning path composition in API gateway
-- checksum: 8871487b99bc57b1906e2d9175a4c2ddccec3be8b0a36a68eb56ec38a380587e
+- kind: fix
+- message: fix: Fix course enrollment capacity race across packages
+- checksum: cddff974f91d19e61526c3cbcdc58b797999c53c9307a264dabd1b26cc9fc303
