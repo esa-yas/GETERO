@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12255 / 37897
+Progress: 12256 / 37897
 
-- `2023-11-02T08:34:25Z` — **Kai Nakamura**: docs: Expand roadmap for education module epics behind feature flag
 - `2023-11-02T09:55:46Z` — **Amira Hassan**: Reorganize Fastify plugin registration order across packages
 - `2023-11-02T10:04:05Z` — **Hannah Lind**: Document CRM pipeline stage contracts for multi-tenant path
 - `2023-11-02T10:06:09Z` — **Theo Martin**: Document LMS certificate generation rules across packages
@@ -44,3 +43,4 @@ Progress: 12255 / 37897
 - `2023-11-03T11:16:35Z` — **Diego Alvarez**: refactor: Split HR module into attendance and leave services
 - `2023-11-03T11:45:28Z` — **Noah Okonkwo**: Split HR module into attendance and leave services
 - `2023-11-03T11:55:33Z` — **Diego Alvarez**: Audit log permission grant/revoke events
+- `2023-11-03T12:08:33Z` — **Grace Osei**: Add LMS course and lesson schema
