@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12270
-- when: 2023-11-03T19:30:59Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 12271
+- when: 2023-11-03T20:05:17Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add attendance clock-in/out endpoints in API gateway
-- checksum: cfe22319adcc87c18121261f037a41a4c6f76756af79fe0bb94bd8830dbb8a20
+- kind: fix
+- message: fix: Fix pipeline stage reorder off-by-one for multi-tenant path
+- checksum: 0beff2df690e17b987761288c8e4313b7551e81cef2ddcd6d95df28533b0f660
