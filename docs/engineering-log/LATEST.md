@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12247
-- when: 2023-11-03T07:29:06Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 12248
+- when: 2023-11-03T08:24:31Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: test
-- message: Add project kanban move regression tests
-- checksum: 263cfcb51c1000feed785b247bf01c7d335587d3d30796124d31e9bd9be435c8
+- kind: chore
+- message: Refresh seed data for demo organization
+- checksum: 54fe3ede8d93b71f7d61d26284da613d79e6007ed0616e4ef96976bf962578cb

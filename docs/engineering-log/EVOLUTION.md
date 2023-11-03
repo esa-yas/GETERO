@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12247 / 37897
+Progress: 12248 / 37897
 
-- `2023-11-02T03:55:39Z` — **Hannah Lind**: security: Enforce tenant isolation on CRM list endpoints (#4208)
 - `2023-11-02T04:24:34Z` — **Sofia Park**: Fix file upload MIME allowlist bypass
 - `2023-11-02T04:52:25Z` — **Theo Martin**: Add learning path composition
 - `2023-11-02T07:19:37Z` — **Elena Rossi**: chore: Refresh seed data for demo organization after incident review
@@ -44,3 +43,4 @@ Progress: 12247 / 37897
 - `2023-11-03T02:09:17Z` — **Theo Martin**: Fix pipeline stage reorder off-by-one after incident review
 - `2023-11-03T02:56:26Z` — **Ava Chen**: feat: Add performance review cycle entities for multi-tenant path
 - `2023-11-03T07:29:06Z` — **Ava Chen**: Add project kanban move regression tests
+- `2023-11-03T08:24:31Z` — **Hannah Lind**: Refresh seed data for demo organization
