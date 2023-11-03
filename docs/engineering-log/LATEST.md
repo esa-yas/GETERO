@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12259
-- when: 2023-11-03T14:04:25Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 12260
+- when: 2023-11-03T14:27:10Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
 - kind: fix
-- message: fix: Fix course enrollment capacity race across packages
-- checksum: cddff974f91d19e61526c3cbcdc58b797999c53c9307a264dabd1b26cc9fc303
+- message: fix: Fix pipeline stage reorder off-by-one
+- checksum: d489366cd51009129ccb08c4ce2b273abd416161cd8d063f8af916405367b04e
