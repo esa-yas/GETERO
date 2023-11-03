@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12263 / 37897
+Progress: 12264 / 37897
 
-- `2023-11-02T10:47:30Z` — **Hannah Lind**: Normalize list DTO mappers across modules
 - `2023-11-02T11:44:45Z` — **Riley Brooks**: security: Restrict role assignment to org admins for multi-tenant path
 - `2023-11-02T12:28:12Z` — **Riley Brooks**: Add customer communication history notes for multi-tenant path
 - `2023-11-02T12:52:41Z` — **Kai Nakamura**: security: Restrict role assignment to org admins (#4227)
@@ -44,3 +43,4 @@ Progress: 12263 / 37897
 - `2023-11-03T14:30:43Z` — **Marcus Webb**: refactor: Split HR module into attendance and leave services behind feature flag
 - `2023-11-03T14:50:19Z` — **Hannah Lind**: feat: Add employment contract storage model (#4262)
 - `2023-11-03T15:35:10Z` — **Riley Brooks**: Add course enrollment integration coverage across packages
+- `2023-11-03T16:02:47Z` — **Noah Okonkwo**: fix: Fix soft-deleted customers appearing in search across packages

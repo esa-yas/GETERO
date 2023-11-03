@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12263
-- when: 2023-11-03T15:35:10Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 12264
+- when: 2023-11-03T16:02:47Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: test
-- message: Add course enrollment integration coverage across packages
-- checksum: 3f131bf14b7da04201751a8d6cc18549896ed79c1c4a1ef7a64454035c7519a9
+- kind: fix
+- message: fix: Fix soft-deleted customers appearing in search across packages
+- checksum: dc2402b8449fa6effe06aa21e1e5987518622c5bb05c7f7240b689cbf3c34b7d
