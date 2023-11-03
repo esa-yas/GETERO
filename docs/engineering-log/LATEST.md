@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12275
-- when: 2023-11-03T20:42:25Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 12276
+- when: 2023-11-03T22:52:10Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: security
-- message: security: Enforce tenant isolation on CRM list endpoints after incident review
-- checksum: 67af557ded19768d5d14b2f35cc513d81bb78eba6f599711b890a63d97674932
+- kind: fix
+- message: Fix file upload MIME allowlist bypass for multi-tenant path
+- checksum: 551f7668b5f02cb254c2d15713652c2ef8edf42d5e68ac6e6faa4f5c93791ce5
