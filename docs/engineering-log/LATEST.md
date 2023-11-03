@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12273
-- when: 2023-11-03T20:29:12Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 12274
+- when: 2023-11-03T20:42:01Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add CRM customer profile model with better error codes
-- checksum: cf8c5e36a3e1e59ac8c9d41aaae0876f7e07ea37c0b1888c285487120c9182d9
+- kind: fix
+- message: fix: Fix attendance timezone boundary after incident review
+- checksum: 8b6050cbe89699a72c14d6081b649614b6d553f49b56984a1f411b828e98f233
