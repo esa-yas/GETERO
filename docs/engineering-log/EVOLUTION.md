@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12287 / 37897
+Progress: 12288 / 37897
 
-- `2023-11-03T08:24:31Z` — **Hannah Lind**: Refresh seed data for demo organization
 - `2023-11-03T08:26:37Z` — **Theo Martin**: feat: Add notification center scaffolding (#4249)
 - `2023-11-03T08:46:58Z` — **Amira Hassan**: docs: Document LMS certificate generation rules
 - `2023-11-03T10:37:01Z` — **Theo Martin**: Add file attachment metadata model for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 12287 / 37897
 - `2023-11-04T12:20:41Z` — **Elena Rossi**: Refactor CRM repositories for tenant scoping across packages
 - `2023-11-04T15:07:14Z` — **Noah Okonkwo**: security: Enforce tenant isolation on CRM list endpoints
 - `2023-11-04T17:55:58Z` — **Jonah Blake**: feat: Add attendance clock-in/out endpoints across packages
+- `2023-11-04T18:46:33Z` — **Theo Martin**: test: Add leave approval workflow tests with better error codes

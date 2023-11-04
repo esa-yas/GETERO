@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12287
-- when: 2023-11-04T17:55:58Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 12288
+- when: 2023-11-04T18:46:33Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add attendance clock-in/out endpoints across packages
-- checksum: 42f1428dacf29b2436ec9d3c1c35eec8029b7657a510224a8da37fb129912cf2
+- kind: test
+- message: test: Add leave approval workflow tests with better error codes
+- checksum: 4b0957603aa74e077d8f7f572ba430d6004e30b4060a1780279bebef363a2c59
