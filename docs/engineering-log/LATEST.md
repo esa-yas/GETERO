@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12280
-- when: 2023-11-04T08:05:57Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 12281
+- when: 2023-11-04T09:42:10Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: test
-- message: test: Expand CRM customer search unit tests
-- checksum: a5fc5026d6fb670a5f357eda2652712f3dbba47ea12656d0114ee72aaf5d2b20
+- kind: refactor
+- message: Simplify LMS progress calculation pipeline in API gateway
+- checksum: 3f473f0bfaeb737a7c0b9d6a7a8460ebdb3fac46937a0a6524db9a80a346bdb3

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12280 / 37897
+Progress: 12281 / 37897
 
-- `2023-11-02T20:57:14Z` — **Hannah Lind**: Add performance review cycle entities
 - `2023-11-03T00:07:09Z` — **Riley Brooks**: security: Enforce tenant isolation on CRM list endpoints behind feature flag
 - `2023-11-03T00:12:02Z` — **Riley Brooks**: fix: Fix file upload MIME allowlist bypass
 - `2023-11-03T01:26:14Z` — **Theo Martin**: Validate webhook secret length requirements across packages
@@ -44,3 +43,4 @@ Progress: 12280 / 37897
 - `2023-11-04T02:35:50Z` — **Theo Martin**: fix: Fix task assignee unique constraint clash across packages
 - `2023-11-04T05:56:38Z` — **Priya Nair**: test: Add contract validation schema tests
 - `2023-11-04T08:05:57Z` — **Marcus Webb**: test: Expand CRM customer search unit tests
+- `2023-11-04T09:42:10Z` — **Hannah Lind**: Simplify LMS progress calculation pipeline in API gateway
