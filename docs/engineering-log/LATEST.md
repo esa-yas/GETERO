@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12277
-- when: 2023-11-04T00:54:20Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 12278
+- when: 2023-11-04T02:35:50Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: security
-- message: security: Add signed URL pattern for file downloads
-- checksum: 54a350b59cc90daff47111d1a4996f8808d0b2b9b49f6751971feee7e10b0ba9
+- kind: fix
+- message: fix: Fix task assignee unique constraint clash across packages
+- checksum: 65d23e77d40da430ee9efb2668a3ea7eb3c221a71cce2bb338f03cc508865bf6

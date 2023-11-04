@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12277 / 37897
+Progress: 12278 / 37897
 
-- `2023-11-02T19:32:50Z` — **Grace Osei**: docs: Expand roadmap for education module epics
 - `2023-11-02T19:39:59Z` — **Grace Osei**: Fix exam attempt score rounding after incident review
 - `2023-11-02T20:47:49Z` — **Hannah Lind**: test: Add contract validation schema tests
 - `2023-11-02T20:57:14Z` — **Hannah Lind**: Add performance review cycle entities
@@ -44,3 +43,4 @@ Progress: 12277 / 37897
 - `2023-11-03T20:42:25Z` — **Grace Osei**: security: Enforce tenant isolation on CRM list endpoints after incident review
 - `2023-11-03T22:52:10Z` — **Theo Martin**: Fix file upload MIME allowlist bypass for multi-tenant path
 - `2023-11-04T00:54:20Z` — **Ava Chen**: security: Add signed URL pattern for file downloads
+- `2023-11-04T02:35:50Z` — **Theo Martin**: fix: Fix task assignee unique constraint clash across packages
