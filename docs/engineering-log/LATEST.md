@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12288
-- when: 2023-11-04T18:46:33Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 12289
+- when: 2023-11-04T23:45:11Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add leave approval workflow tests with better error codes
-- checksum: 4b0957603aa74e077d8f7f572ba430d6004e30b4060a1780279bebef363a2c59
+- kind: fix
+- message: fix: Fix task assignee unique constraint clash for multi-tenant path
+- checksum: 0a38de0f0bdeca50221cce4b9f0893b389905face017894692d1a2c4585d6d2a
