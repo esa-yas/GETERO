@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12283
-- when: 2023-11-04T11:03:59Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 12284
+- when: 2023-11-04T11:29:09Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix WebSocket reconnect storm on mobile networks after incident review
-- checksum: 2bd24467973642513abb9aeb8450a98c7ccd21d846b30ba082db5fbab9d87bdb
+- kind: chore
+- message: chore: Align ESLint rules across packages behind feature flag
+- checksum: 0ae3a3e0f8fa60414810c047dcf6708c2becd9e90e1034ae885386ee368a3815
