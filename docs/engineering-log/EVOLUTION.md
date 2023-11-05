@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12291 / 37897
+Progress: 12292 / 37897
 
-- `2023-11-03T10:44:46Z` — **Sofia Park**: security: Restrict role assignment to org admins
 - `2023-11-03T11:16:35Z` — **Diego Alvarez**: refactor: Split HR module into attendance and leave services
 - `2023-11-03T11:45:28Z` — **Noah Okonkwo**: Split HR module into attendance and leave services
 - `2023-11-03T11:55:33Z` — **Diego Alvarez**: Audit log permission grant/revoke events
@@ -44,3 +43,4 @@ Progress: 12291 / 37897
 - `2023-11-04T23:45:11Z` — **Ava Chen**: fix: Fix task assignee unique constraint clash for multi-tenant path
 - `2023-11-05T07:50:08Z` — **Sofia Park**: Add signed URL pattern for file downloads for multi-tenant path
 - `2023-11-05T08:35:04Z` — **Grace Osei**: chore: Align ESLint rules across packages in API gateway
+- `2023-11-05T08:46:59Z` — **Priya Nair**: refactor: Simplify LMS progress calculation pipeline with better error codes
