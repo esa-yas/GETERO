@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12289 / 37897
+Progress: 12290 / 37897
 
-- `2023-11-03T08:46:58Z` — **Amira Hassan**: docs: Document LMS certificate generation rules
 - `2023-11-03T10:37:01Z` — **Theo Martin**: Add file attachment metadata model for multi-tenant path
 - `2023-11-03T10:44:46Z` — **Sofia Park**: security: Restrict role assignment to org admins
 - `2023-11-03T11:16:35Z` — **Diego Alvarez**: refactor: Split HR module into attendance and leave services
@@ -44,3 +43,4 @@ Progress: 12289 / 37897
 - `2023-11-04T17:55:58Z` — **Jonah Blake**: feat: Add attendance clock-in/out endpoints across packages
 - `2023-11-04T18:46:33Z` — **Theo Martin**: test: Add leave approval workflow tests with better error codes
 - `2023-11-04T23:45:11Z` — **Ava Chen**: fix: Fix task assignee unique constraint clash for multi-tenant path
+- `2023-11-05T07:50:08Z` — **Sofia Park**: Add signed URL pattern for file downloads for multi-tenant path
