@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12295
-- when: 2023-11-05T15:15:57Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 12296
+- when: 2023-11-06T01:39:47Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add lead capture and qualification workflow behind feature flag
-- checksum: 33555862b35eeb563576c60a2b78c2361afda51af6b826cc675468ab968a55ff
+- kind: fix
+- message: fix: Fix race condition in notification queue behind feature flag
+- checksum: 0c1c4c82c65a31d1e2f8754e1caedf79750315dec27441e2118b66f5487bcdb3
