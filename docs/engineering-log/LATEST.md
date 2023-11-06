@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12306
-- when: 2023-11-06T11:21:22Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 12307
+- when: 2023-11-06T12:23:43Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
 - kind: refactor
-- message: Refactor CRM repositories for tenant scoping (#4306)
-- checksum: 7427c7836496db1c8458e36c9e75c7f2b1baf9f7559d516a2acdf57571969750
+- message: refactor: Extract project permission checks shared helper
+- checksum: 7c1d1fc52f4bf0c58dae501d715f3cadb7951a22fa9629b84d726d674acc1714
