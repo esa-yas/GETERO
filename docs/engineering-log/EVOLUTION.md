@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12311 / 37897
+Progress: 12312 / 37897
 
-- `2023-11-03T20:14:33Z` — **Riley Brooks**: fix: Fix attendance timezone boundary
 - `2023-11-03T20:29:12Z` — **Sofia Park**: feat: Add CRM customer profile model with better error codes
 - `2023-11-03T20:42:01Z` — **Grace Osei**: fix: Fix attendance timezone boundary after incident review
 - `2023-11-03T20:42:25Z` — **Grace Osei**: security: Enforce tenant isolation on CRM list endpoints after incident review
@@ -44,3 +43,4 @@ Progress: 12311 / 37897
 - `2023-11-06T13:25:22Z` — **Leo Petrov**: feat: Add task comments and mentions across packages
 - `2023-11-06T13:26:19Z` — **Riley Brooks**: fix: Fix file upload MIME allowlist bypass after incident review
 - `2023-11-06T15:03:36Z` — **Marcus Webb**: fix: Fix file upload MIME allowlist bypass after incident review
+- `2023-11-06T15:04:12Z` — **Jonah Blake**: Fix race condition in notification queue (#4312)
