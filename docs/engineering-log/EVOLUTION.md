@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12320 / 37897
+Progress: 12321 / 37897
 
-- `2023-11-04T09:42:10Z` — **Hannah Lind**: Simplify LMS progress calculation pipeline in API gateway
 - `2023-11-04T10:32:03Z` — **Hannah Lind**: docs: Document LMS certificate generation rules
 - `2023-11-04T11:03:59Z` — **Ava Chen**: fix: Fix WebSocket reconnect storm on mobile networks after incident review
 - `2023-11-04T11:29:09Z` — **Priya Nair**: chore: Align ESLint rules across packages behind feature flag
@@ -44,3 +43,4 @@ Progress: 12320 / 37897
 - `2023-11-06T18:48:11Z` — **Priya Nair**: Add leave request approval workflow after incident review
 - `2023-11-06T19:17:07Z` — **Priya Nair**: security: Restrict role assignment to org admins after incident review
 - `2023-11-06T20:10:50Z` — **Jonah Blake**: fix: Fix WebSocket reconnect storm on mobile networks
+- `2023-11-06T22:11:15Z` — **Theo Martin**: fix: Fix CRM search pagination total count for multi-tenant path
