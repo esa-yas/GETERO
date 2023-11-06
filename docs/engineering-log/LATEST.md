@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12297
-- when: 2023-11-06T04:12:13Z
+- commit_index: 12298
+- when: 2023-11-06T07:21:33Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 1
 - kind: test
-- message: test: Add course enrollment integration coverage across packages
-- checksum: febac18627cb1589ca187c01359b05fb70f91d194b94f751a81fbe2a5bb42558
+- message: Add integration tests for lead conversion after incident review
+- checksum: 515ddb11ba1369b056656ed4af0661fdc0a11bec046f2e87f0ba76d7ec057517
