@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12307 / 37897
+Progress: 12308 / 37897
 
-- `2023-11-03T18:33:17Z` — **Diego Alvarez**: Add project kanban move regression tests behind feature flag
 - `2023-11-03T19:06:47Z` — **Grace Osei**: feat: Add CRM customer profile model
 - `2023-11-03T19:30:59Z` — **Ava Chen**: feat: Add attendance clock-in/out endpoints in API gateway
 - `2023-11-03T20:05:17Z` — **Elena Rossi**: fix: Fix pipeline stage reorder off-by-one for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 12307 / 37897
 - `2023-11-06T11:19:23Z` — **Leo Petrov**: Add webhook endpoint registration
 - `2023-11-06T11:21:22Z` — **Elena Rossi**: Refactor CRM repositories for tenant scoping (#4306)
 - `2023-11-06T12:23:43Z` — **Noah Okonkwo**: refactor: Extract project permission checks shared helper
+- `2023-11-06T12:28:19Z` — **Ava Chen**: feat: Add file attachment metadata model
