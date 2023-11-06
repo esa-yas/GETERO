@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12304
-- when: 2023-11-06T10:53:22Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 12305
+- when: 2023-11-06T11:19:23Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: docs
-- message: Document CRM pipeline stage contracts
-- checksum: e1b12382e9474d38edc10f6348cba047b0e3ad4fe74d2371e1e739546cf16468
+- kind: feat
+- message: Add webhook endpoint registration
+- checksum: d4418db633e6e3ed3b241ac52bde67c5984a4ba00dd408646cc095d5a7e12030
