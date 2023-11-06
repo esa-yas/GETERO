@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12296
-- when: 2023-11-06T01:39:47Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 12297
+- when: 2023-11-06T04:12:13Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix race condition in notification queue behind feature flag
-- checksum: 0c1c4c82c65a31d1e2f8754e1caedf79750315dec27441e2118b66f5487bcdb3
+- kind: test
+- message: test: Add course enrollment integration coverage across packages
+- checksum: febac18627cb1589ca187c01359b05fb70f91d194b94f751a81fbe2a5bb42558

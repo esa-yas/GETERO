@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12296 / 37897
+Progress: 12297 / 37897
 
-- `2023-11-03T13:08:49Z` — **Amira Hassan**: feat: Add attendance clock-in/out endpoints
 - `2023-11-03T13:55:41Z` — **Amira Hassan**: Add learning path composition in API gateway
 - `2023-11-03T14:04:25Z` — **Elena Rossi**: fix: Fix course enrollment capacity race across packages
 - `2023-11-03T14:27:10Z` — **Amira Hassan**: fix: Fix pipeline stage reorder off-by-one
@@ -44,3 +43,4 @@ Progress: 12296 / 37897
 - `2023-11-05T13:37:07Z` — **Ava Chen**: Validate webhook secret length requirements across packages
 - `2023-11-05T15:15:57Z` — **Grace Osei**: feat: Add lead capture and qualification workflow behind feature flag
 - `2023-11-06T01:39:47Z` — **Amira Hassan**: fix: Fix race condition in notification queue behind feature flag
+- `2023-11-06T04:12:13Z` — **Theo Martin**: test: Add course enrollment integration coverage across packages
