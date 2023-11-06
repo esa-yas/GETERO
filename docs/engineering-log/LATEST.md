@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12300
-- when: 2023-11-06T07:32:49Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 12301
+- when: 2023-11-06T07:43:58Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
 - kind: fix
-- message: fix: Fix WebSocket reconnect storm on mobile networks after incident review
-- checksum: aeb948058eafbea9c44eb13d1c09c26dade520cb82567da214a436b9731ae0c6
+- message: fix: Fix exam attempt score rounding for multi-tenant path
+- checksum: 0c9cd1be1b03575fc69448619b18dc32f704052ce7f23919e09041f284cbfab0

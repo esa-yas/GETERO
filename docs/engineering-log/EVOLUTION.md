@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12300 / 37897
+Progress: 12301 / 37897
 
-- `2023-11-03T14:30:43Z` — **Marcus Webb**: refactor: Split HR module into attendance and leave services behind feature flag
 - `2023-11-03T14:50:19Z` — **Hannah Lind**: feat: Add employment contract storage model (#4262)
 - `2023-11-03T15:35:10Z` — **Riley Brooks**: Add course enrollment integration coverage across packages
 - `2023-11-03T16:02:47Z` — **Noah Okonkwo**: fix: Fix soft-deleted customers appearing in search across packages
@@ -44,3 +43,4 @@ Progress: 12300 / 37897
 - `2023-11-06T07:21:33Z` — **Theo Martin**: Add integration tests for lead conversion after incident review
 - `2023-11-06T07:21:47Z` — **Theo Martin**: refactor: Normalize list DTO mappers across modules across packages
 - `2023-11-06T07:32:49Z` — **Amira Hassan**: fix: Fix WebSocket reconnect storm on mobile networks after incident review
+- `2023-11-06T07:43:58Z` — **Kai Nakamura**: fix: Fix exam attempt score rounding for multi-tenant path
