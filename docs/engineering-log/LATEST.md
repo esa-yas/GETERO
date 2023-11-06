@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12309
-- when: 2023-11-06T13:25:22Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 12310
+- when: 2023-11-06T13:26:19Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add task comments and mentions across packages
-- checksum: 6b039908f112b0280f24cf49348f93fb56387502e79da279b557338fda5b04cb
+- kind: fix
+- message: fix: Fix file upload MIME allowlist bypass after incident review
+- checksum: 82363179e195a588645f1a5b045c4041106685b61d6c7f0ff3eeda7c0418b9f4

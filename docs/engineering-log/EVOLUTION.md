@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12309 / 37897
+Progress: 12310 / 37897
 
-- `2023-11-03T19:30:59Z` — **Ava Chen**: feat: Add attendance clock-in/out endpoints in API gateway
 - `2023-11-03T20:05:17Z` — **Elena Rossi**: fix: Fix pipeline stage reorder off-by-one for multi-tenant path
 - `2023-11-03T20:14:33Z` — **Riley Brooks**: fix: Fix attendance timezone boundary
 - `2023-11-03T20:29:12Z` — **Sofia Park**: feat: Add CRM customer profile model with better error codes
@@ -44,3 +43,4 @@ Progress: 12309 / 37897
 - `2023-11-06T12:23:43Z` — **Noah Okonkwo**: refactor: Extract project permission checks shared helper
 - `2023-11-06T12:28:19Z` — **Ava Chen**: feat: Add file attachment metadata model
 - `2023-11-06T13:25:22Z` — **Leo Petrov**: feat: Add task comments and mentions across packages
+- `2023-11-06T13:26:19Z` — **Riley Brooks**: fix: Fix file upload MIME allowlist bypass after incident review
