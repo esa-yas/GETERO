@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12302
-- when: 2023-11-06T08:29:18Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 12303
+- when: 2023-11-06T08:42:33Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: security
-- message: Audit log permission grant/revoke events (#4302)
-- checksum: ffe9412e4158f7a00a348db5541994c350a75a0bb44f6b00a840a2e47726a8ea
+- kind: perf
+- message: Batch notification inserts for burst events behind feature flag
+- checksum: 8f28a639159b4486df954377dee5352e60f49349c7ab0d6051af4f5baa2b5d49

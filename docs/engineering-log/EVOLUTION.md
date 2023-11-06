@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12302 / 37897
+Progress: 12303 / 37897
 
-- `2023-11-03T15:35:10Z` — **Riley Brooks**: Add course enrollment integration coverage across packages
 - `2023-11-03T16:02:47Z` — **Noah Okonkwo**: fix: Fix soft-deleted customers appearing in search across packages
 - `2023-11-03T17:11:03Z` — **Priya Nair**: Add contract validation schema tests (#4265)
 - `2023-11-03T18:00:30Z` — **Sofia Park**: Add time entry logging API in API gateway
@@ -44,3 +43,4 @@ Progress: 12302 / 37897
 - `2023-11-06T07:32:49Z` — **Amira Hassan**: fix: Fix WebSocket reconnect storm on mobile networks after incident review
 - `2023-11-06T07:43:58Z` — **Kai Nakamura**: fix: Fix exam attempt score rounding for multi-tenant path
 - `2023-11-06T08:29:18Z` — **Noah Okonkwo**: Audit log permission grant/revoke events (#4302)
+- `2023-11-06T08:42:33Z` — **Elena Rossi**: Batch notification inserts for burst events behind feature flag
