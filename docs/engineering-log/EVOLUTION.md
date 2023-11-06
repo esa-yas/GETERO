@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12308 / 37897
+Progress: 12309 / 37897
 
-- `2023-11-03T19:06:47Z` — **Grace Osei**: feat: Add CRM customer profile model
 - `2023-11-03T19:30:59Z` — **Ava Chen**: feat: Add attendance clock-in/out endpoints in API gateway
 - `2023-11-03T20:05:17Z` — **Elena Rossi**: fix: Fix pipeline stage reorder off-by-one for multi-tenant path
 - `2023-11-03T20:14:33Z` — **Riley Brooks**: fix: Fix attendance timezone boundary
@@ -44,3 +43,4 @@ Progress: 12308 / 37897
 - `2023-11-06T11:21:22Z` — **Elena Rossi**: Refactor CRM repositories for tenant scoping (#4306)
 - `2023-11-06T12:23:43Z` — **Noah Okonkwo**: refactor: Extract project permission checks shared helper
 - `2023-11-06T12:28:19Z` — **Ava Chen**: feat: Add file attachment metadata model
+- `2023-11-06T13:25:22Z` — **Leo Petrov**: feat: Add task comments and mentions across packages

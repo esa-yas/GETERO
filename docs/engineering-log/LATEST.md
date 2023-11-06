@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12308
-- when: 2023-11-06T12:28:19Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 12309
+- when: 2023-11-06T13:25:22Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add file attachment metadata model
-- checksum: e03ffbbde7cda48a8a1e069548af2d668544efd9f718096be1ae87b9eed76997
+- message: feat: Add task comments and mentions across packages
+- checksum: 6b039908f112b0280f24cf49348f93fb56387502e79da279b557338fda5b04cb
