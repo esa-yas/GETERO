@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12318
-- when: 2023-11-06T18:48:11Z
+- commit_index: 12319
+- when: 2023-11-06T19:17:07Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: feat
-- message: Add leave request approval workflow after incident review
-- checksum: 81a535af8277fe4ff7166961eb754fb1becd935518ee28e00ad28656a3afe78a
+- kind: security
+- message: security: Restrict role assignment to org admins after incident review
+- checksum: de2c2ca4b6efc9476c161be51a798381909250601bfd5104d7501d8ed13b4b69
