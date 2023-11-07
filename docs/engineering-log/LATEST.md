@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12324
-- when: 2023-11-07T06:43:44Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 12325
+- when: 2023-11-07T07:04:51Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix task assignee unique constraint clash (#4324)
-- checksum: cc28944fd700b516efc1bce4cd6bdbcb21879b9e54b5e375930aefe9e66dc4e3
+- kind: test
+- message: test: Add course enrollment integration coverage
+- checksum: 7957a231271e8542253663e3904186175b4058b450150bcbe5e83a3241db2583
