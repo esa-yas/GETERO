@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12359
-- when: 2023-11-07T21:45:49Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 12360
+- when: 2023-11-07T22:01:06Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: test
-- message: Add leave approval workflow tests
-- checksum: fdd6e0783090260ca651ca369a17dd269c0f72d1b3d4bf65f2838bca491bdb20
+- kind: feat
+- message: Add deal tracking activity timeline after incident review
+- checksum: 102d0a7fde6cd68c084725548e761c82c82f9dfb73937140b99adb0a953a2749
