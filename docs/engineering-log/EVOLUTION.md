@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12323 / 37897
+Progress: 12324 / 37897
 
-- `2023-11-04T11:29:09Z` — **Priya Nair**: chore: Align ESLint rules across packages behind feature flag
 - `2023-11-04T12:20:41Z` — **Elena Rossi**: Refactor CRM repositories for tenant scoping across packages
 - `2023-11-04T15:07:14Z` — **Noah Okonkwo**: security: Enforce tenant isolation on CRM list endpoints
 - `2023-11-04T17:55:58Z` — **Jonah Blake**: feat: Add attendance clock-in/out endpoints across packages
@@ -44,3 +43,4 @@ Progress: 12323 / 37897
 - `2023-11-06T22:11:15Z` — **Theo Martin**: fix: Fix CRM search pagination total count for multi-tenant path
 - `2023-11-07T02:55:35Z` — **Priya Nair**: security: Enforce tenant isolation on CRM list endpoints behind feature flag
 - `2023-11-07T05:10:37Z` — **Priya Nair**: Add leave request approval workflow
+- `2023-11-07T06:43:44Z` — **Jonah Blake**: Fix task assignee unique constraint clash (#4324)
