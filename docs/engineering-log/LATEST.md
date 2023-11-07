@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12326
-- when: 2023-11-07T07:27:24Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 12327
+- when: 2023-11-07T08:14:21Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Add HR leave policy configuration guide (#4326)
-- checksum: ab3a1ab23c4a0ad1f8b4b45c423fad73371cd93af3ebcdb45a8b546e678a2742
+- kind: test
+- message: Add integration tests for lead conversion with better error codes
+- checksum: 4242dbed263aae2ae154e561e9a755b70abb9eb1d4b7243c119df7ece9b7e1d9
