@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12325 / 37897
+Progress: 12326 / 37897
 
-- `2023-11-04T15:07:14Z` — **Noah Okonkwo**: security: Enforce tenant isolation on CRM list endpoints
 - `2023-11-04T17:55:58Z` — **Jonah Blake**: feat: Add attendance clock-in/out endpoints across packages
 - `2023-11-04T18:46:33Z` — **Theo Martin**: test: Add leave approval workflow tests with better error codes
 - `2023-11-04T23:45:11Z` — **Ava Chen**: fix: Fix task assignee unique constraint clash for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 12325 / 37897
 - `2023-11-07T05:10:37Z` — **Priya Nair**: Add leave request approval workflow
 - `2023-11-07T06:43:44Z` — **Jonah Blake**: Fix task assignee unique constraint clash (#4324)
 - `2023-11-07T07:04:51Z` — **Sofia Park**: test: Add course enrollment integration coverage
+- `2023-11-07T07:27:24Z` — **Noah Okonkwo**: docs: Add HR leave policy configuration guide (#4326)
