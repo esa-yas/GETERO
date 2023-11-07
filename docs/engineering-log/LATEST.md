@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12355
-- when: 2023-11-07T19:22:08Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 12356
+- when: 2023-11-07T19:45:40Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: chore
-- message: Bump Fastify and security-related plugins with better error codes
-- checksum: 8e4bcb6c67e179daf7d250c2c199be36190d30f464345f39c955d631c8e628a5
+- kind: docs
+- message: Document LMS certificate generation rules across packages
+- checksum: 5896df163d9a3a9992ad22343cbcf181d0de78fe75e9a41650ad50da634103cb

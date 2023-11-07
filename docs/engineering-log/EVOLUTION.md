@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12355 / 37897
+Progress: 12356 / 37897
 
-- `2023-11-06T16:22:38Z` — **Grace Osei**: feat: Add opportunity amount forecasting fields
 - `2023-11-06T18:45:33Z` — **Sofia Park**: security: Add signed URL pattern for file downloads
 - `2023-11-06T18:48:11Z` — **Priya Nair**: Add leave request approval workflow after incident review
 - `2023-11-06T19:17:07Z` — **Priya Nair**: security: Restrict role assignment to org admins after incident review
@@ -44,3 +43,4 @@ Progress: 12355 / 37897
 - `2023-11-07T17:55:01Z` — **Riley Brooks**: Add task comments and mentions
 - `2023-11-07T18:15:33Z` — **Sofia Park**: Add file attachment metadata model in API gateway
 - `2023-11-07T19:22:08Z` — **Sofia Park**: Bump Fastify and security-related plugins with better error codes
+- `2023-11-07T19:45:40Z` — **Priya Nair**: Document LMS certificate generation rules across packages
