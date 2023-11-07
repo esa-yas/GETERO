@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12351 / 37897
+Progress: 12352 / 37897
 
-- `2023-11-06T15:04:12Z` — **Jonah Blake**: Fix race condition in notification queue (#4312)
 - `2023-11-06T15:18:37Z` — **Grace Osei**: Optimize customer search query performance
 - `2023-11-06T15:32:40Z` — **Marcus Webb**: Add project kanban move regression tests across packages
 - `2023-11-06T15:36:19Z` — **Marcus Webb**: Expand roadmap for education module epics
@@ -44,3 +43,4 @@ Progress: 12351 / 37897
 - `2023-11-07T15:42:24Z` — **Riley Brooks**: feat: Add opportunity amount forecasting fields after incident review
 - `2023-11-07T15:48:35Z` — **Grace Osei**: Add sales pipeline and stage transitions in API gateway
 - `2023-11-07T16:19:37Z` — **Jonah Blake**: test: Add course enrollment integration coverage across packages
+- `2023-11-07T17:37:23Z` — **Riley Brooks**: Fix WebSocket reconnect storm on mobile networks in API gateway
