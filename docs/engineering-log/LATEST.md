@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12344
-- when: 2023-11-07T15:02:14Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 12345
+- when: 2023-11-07T15:03:04Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix soft-deleted customers appearing in search (#4344)
-- checksum: 2869972105d10ebebce398e5e849172801437e31c40dca57c83a2968e66c5f2f
+- kind: test
+- message: Add project kanban move regression tests after incident review
+- checksum: 8f7ddf8d1f5cac59128018f317e0fcfa7df9f78cf2021332ca46bfe5744ce606
