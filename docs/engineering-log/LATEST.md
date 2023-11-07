@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12357
-- when: 2023-11-07T19:53:00Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 12358
+- when: 2023-11-07T20:29:00Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add instructor dashboard aggregate queries with better error codes
-- checksum: 3a42d59b7e458d98e289150c85a3eac5bc512d259b8c3fcdd1f4d782e49d94b4
+- kind: fix
+- message: Fix task assignee unique constraint clash in API gateway
+- checksum: 9bb9542d8ac72b907488abae005b662efe6a498649fd5dc9ff66cf6a78de41e1

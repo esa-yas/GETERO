@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12357 / 37897
+Progress: 12358 / 37897
 
-- `2023-11-06T18:48:11Z` — **Priya Nair**: Add leave request approval workflow after incident review
 - `2023-11-06T19:17:07Z` — **Priya Nair**: security: Restrict role assignment to org admins after incident review
 - `2023-11-06T20:10:50Z` — **Jonah Blake**: fix: Fix WebSocket reconnect storm on mobile networks
 - `2023-11-06T22:11:15Z` — **Theo Martin**: fix: Fix CRM search pagination total count for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 12357 / 37897
 - `2023-11-07T19:22:08Z` — **Sofia Park**: Bump Fastify and security-related plugins with better error codes
 - `2023-11-07T19:45:40Z` — **Priya Nair**: Document LMS certificate generation rules across packages
 - `2023-11-07T19:53:00Z` — **Noah Okonkwo**: feat: Add instructor dashboard aggregate queries with better error codes
+- `2023-11-07T20:29:00Z` — **Priya Nair**: Fix task assignee unique constraint clash in API gateway
