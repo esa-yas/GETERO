@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12353
-- when: 2023-11-07T17:55:01Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 12354
+- when: 2023-11-07T18:15:33Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
 - kind: feat
-- message: Add task comments and mentions
-- checksum: 87a86717f98a7117765d25c004228c6adfca15c5bb5d46fee21cbbf98204af22
+- message: Add file attachment metadata model in API gateway
+- checksum: 3c3be1925dce548b44c58b93811f5197ce37aab6e8bbf5f43a37dc3f2aa0a9d5

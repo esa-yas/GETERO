@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12353 / 37897
+Progress: 12354 / 37897
 
-- `2023-11-06T15:32:40Z` — **Marcus Webb**: Add project kanban move regression tests across packages
 - `2023-11-06T15:36:19Z` — **Marcus Webb**: Expand roadmap for education module epics
 - `2023-11-06T16:22:38Z` — **Grace Osei**: feat: Add opportunity amount forecasting fields
 - `2023-11-06T18:45:33Z` — **Sofia Park**: security: Add signed URL pattern for file downloads
@@ -44,3 +43,4 @@ Progress: 12353 / 37897
 - `2023-11-07T16:19:37Z` — **Jonah Blake**: test: Add course enrollment integration coverage across packages
 - `2023-11-07T17:37:23Z` — **Riley Brooks**: Fix WebSocket reconnect storm on mobile networks in API gateway
 - `2023-11-07T17:55:01Z` — **Riley Brooks**: Add task comments and mentions
+- `2023-11-07T18:15:33Z` — **Sofia Park**: Add file attachment metadata model in API gateway
