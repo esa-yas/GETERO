@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12321 / 37897
+Progress: 12322 / 37897
 
-- `2023-11-04T10:32:03Z` — **Hannah Lind**: docs: Document LMS certificate generation rules
 - `2023-11-04T11:03:59Z` — **Ava Chen**: fix: Fix WebSocket reconnect storm on mobile networks after incident review
 - `2023-11-04T11:29:09Z` — **Priya Nair**: chore: Align ESLint rules across packages behind feature flag
 - `2023-11-04T12:20:41Z` — **Elena Rossi**: Refactor CRM repositories for tenant scoping across packages
@@ -44,3 +43,4 @@ Progress: 12321 / 37897
 - `2023-11-06T19:17:07Z` — **Priya Nair**: security: Restrict role assignment to org admins after incident review
 - `2023-11-06T20:10:50Z` — **Jonah Blake**: fix: Fix WebSocket reconnect storm on mobile networks
 - `2023-11-06T22:11:15Z` — **Theo Martin**: fix: Fix CRM search pagination total count for multi-tenant path
+- `2023-11-07T02:55:35Z` — **Priya Nair**: security: Enforce tenant isolation on CRM list endpoints behind feature flag

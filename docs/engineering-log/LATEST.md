@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12321
-- when: 2023-11-06T22:11:15Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 12322
+- when: 2023-11-07T02:55:35Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix CRM search pagination total count for multi-tenant path
-- checksum: 962145ec5326c31423c38ba5dbb950b14f2b00de1fe1b6a7dfad907b5bcdc072
+- kind: security
+- message: security: Enforce tenant isolation on CRM list endpoints behind feature flag
+- checksum: 6e3792d9a4fd341959252e0f72d0cbc2dfbf7d731388cccb9f5a2d5e84e26e08
