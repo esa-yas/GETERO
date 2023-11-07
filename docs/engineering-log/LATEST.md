@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12348
-- when: 2023-11-07T15:38:27Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 12349
+- when: 2023-11-07T15:42:24Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: security
-- message: Restrict role assignment to org admins for multi-tenant path
-- checksum: 254a963f06dc3524d9bbef985fa09c49b92f19df01ac9e50d14dd25e15787efd
+- kind: feat
+- message: feat: Add opportunity amount forecasting fields after incident review
+- checksum: 638d97844d4f6a99e8691368d8163c1866c3db755b046e5e8fa093c07b09ea09

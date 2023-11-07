@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12348 / 37897
+Progress: 12349 / 37897
 
-- `2023-11-06T13:25:22Z` — **Leo Petrov**: feat: Add task comments and mentions across packages
 - `2023-11-06T13:26:19Z` — **Riley Brooks**: fix: Fix file upload MIME allowlist bypass after incident review
 - `2023-11-06T15:03:36Z` — **Marcus Webb**: fix: Fix file upload MIME allowlist bypass after incident review
 - `2023-11-06T15:04:12Z` — **Jonah Blake**: Fix race condition in notification queue (#4312)
@@ -44,3 +43,4 @@ Progress: 12348 / 37897
 - `2023-11-07T15:25:21Z` — **Marcus Webb**: test: Expand CRM customer search unit tests for multi-tenant path
 - `2023-11-07T15:32:22Z` — **Ava Chen**: Add attendance clock-in/out endpoints across packages
 - `2023-11-07T15:38:27Z` — **Hannah Lind**: Restrict role assignment to org admins for multi-tenant path
+- `2023-11-07T15:42:24Z` — **Riley Brooks**: feat: Add opportunity amount forecasting fields after incident review
