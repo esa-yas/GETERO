@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12358
-- when: 2023-11-07T20:29:00Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 12359
+- when: 2023-11-07T21:45:49Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix task assignee unique constraint clash in API gateway
-- checksum: 9bb9542d8ac72b907488abae005b662efe6a498649fd5dc9ff66cf6a78de41e1
+- kind: test
+- message: Add leave approval workflow tests
+- checksum: fdd6e0783090260ca651ca369a17dd269c0f72d1b3d4bf65f2838bca491bdb20

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12358 / 37897
+Progress: 12359 / 37897
 
-- `2023-11-06T19:17:07Z` — **Priya Nair**: security: Restrict role assignment to org admins after incident review
 - `2023-11-06T20:10:50Z` — **Jonah Blake**: fix: Fix WebSocket reconnect storm on mobile networks
 - `2023-11-06T22:11:15Z` — **Theo Martin**: fix: Fix CRM search pagination total count for multi-tenant path
 - `2023-11-07T02:55:35Z` — **Priya Nair**: security: Enforce tenant isolation on CRM list endpoints behind feature flag
@@ -44,3 +43,4 @@ Progress: 12358 / 37897
 - `2023-11-07T19:45:40Z` — **Priya Nair**: Document LMS certificate generation rules across packages
 - `2023-11-07T19:53:00Z` — **Noah Okonkwo**: feat: Add instructor dashboard aggregate queries with better error codes
 - `2023-11-07T20:29:00Z` — **Priya Nair**: Fix task assignee unique constraint clash in API gateway
+- `2023-11-07T21:45:49Z` — **Ava Chen**: Add leave approval workflow tests
