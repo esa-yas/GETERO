@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12329
-- when: 2023-11-07T08:28:05Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 12330
+- when: 2023-11-07T08:39:45Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: feat
-- message: Add exam and question bank models across packages
-- checksum: 6ba98ea88c7ac9f92e422b1d24fa882ca9b31cb203b58113eaa74063d7b9d7ea
+- kind: fix
+- message: Fix WebSocket reconnect storm on mobile networks
+- checksum: d69cc45552d2a1c79cce50eb63b406b2fb1b9aa1222e98a7d3c4a13fe16ec0c4
