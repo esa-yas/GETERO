@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12336 / 37897
+Progress: 12337 / 37897
 
-- `2023-11-06T04:12:13Z` — **Theo Martin**: test: Add course enrollment integration coverage across packages
 - `2023-11-06T07:21:33Z` — **Theo Martin**: Add integration tests for lead conversion after incident review
 - `2023-11-06T07:21:47Z` — **Theo Martin**: refactor: Normalize list DTO mappers across modules across packages
 - `2023-11-06T07:32:49Z` — **Amira Hassan**: fix: Fix WebSocket reconnect storm on mobile networks after incident review
@@ -44,3 +43,4 @@ Progress: 12336 / 37897
 - `2023-11-07T10:44:20Z` — **Jonah Blake**: Batch notification inserts for burst events
 - `2023-11-07T11:35:58Z` — **Sofia Park**: Cache dashboard KPI partial aggregates across packages
 - `2023-11-07T11:42:15Z` — **Leo Petrov**: fix: Fix file upload MIME allowlist bypass
+- `2023-11-07T12:31:56Z` — **Elena Rossi**: security: Enforce tenant isolation on CRM list endpoints in API gateway
