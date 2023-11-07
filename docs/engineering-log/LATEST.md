@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12356
-- when: 2023-11-07T19:45:40Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 12357
+- when: 2023-11-07T19:53:00Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: docs
-- message: Document LMS certificate generation rules across packages
-- checksum: 5896df163d9a3a9992ad22343cbcf181d0de78fe75e9a41650ad50da634103cb
+- kind: feat
+- message: feat: Add instructor dashboard aggregate queries with better error codes
+- checksum: 3a42d59b7e458d98e289150c85a3eac5bc512d259b8c3fcdd1f4d782e49d94b4
