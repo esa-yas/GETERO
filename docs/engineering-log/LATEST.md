@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12331
-- when: 2023-11-07T08:45:41Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 12332
+- when: 2023-11-07T09:48:45Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: feat
-- message: Add project and task domain models after incident review
-- checksum: 14ccc17add0c264bf7f63882d004e98b6bf331d60f8df6d587c27ae82e494973
+- kind: fix
+- message: fix: Fix soft-deleted customers appearing in search across packages
+- checksum: 69c5174b5eaf73d28996fd10504589e95ecc9483b33ca493ae3831b951b6d8ba
