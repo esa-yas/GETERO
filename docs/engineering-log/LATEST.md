@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12338
-- when: 2023-11-07T13:13:16Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 12339
+- when: 2023-11-07T13:18:17Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: feat
-- message: Add task comments and mentions
-- checksum: 0a7399be9f72921d86a6b8b8fa9f64b982b05c10f4617e07b9b1f577a785a8e4
+- kind: fix
+- message: Fix task assignee unique constraint clash
+- checksum: 985234b1e6029ff7b6266cf399064bfa189823e78cb8614ac14bb2aa399cd348
