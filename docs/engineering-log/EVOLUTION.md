@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12343 / 37897
+Progress: 12344 / 37897
 
-- `2023-11-06T10:53:22Z` — **Kai Nakamura**: Document CRM pipeline stage contracts
 - `2023-11-06T11:19:23Z` — **Leo Petrov**: Add webhook endpoint registration
 - `2023-11-06T11:21:22Z` — **Elena Rossi**: Refactor CRM repositories for tenant scoping (#4306)
 - `2023-11-06T12:23:43Z` — **Noah Okonkwo**: refactor: Extract project permission checks shared helper
@@ -44,3 +43,4 @@ Progress: 12343 / 37897
 - `2023-11-07T14:31:13Z` — **Sofia Park**: Update React Query defaults for stale times after incident review
 - `2023-11-07T14:31:44Z` — **Noah Okonkwo**: Normalize list DTO mappers across modules (#4342)
 - `2023-11-07T14:38:15Z` — **Diego Alvarez**: Add leave approval workflow tests across packages
+- `2023-11-07T15:02:14Z` — **Leo Petrov**: Fix soft-deleted customers appearing in search (#4344)

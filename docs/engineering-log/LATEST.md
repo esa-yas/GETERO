@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12343
-- when: 2023-11-07T14:38:15Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 12344
+- when: 2023-11-07T15:02:14Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: test
-- message: Add leave approval workflow tests across packages
-- checksum: a5db31f414f3bfc4885b2710199dc60465ec3f534a951a722cfdaa58e5cc577b
+- kind: fix
+- message: Fix soft-deleted customers appearing in search (#4344)
+- checksum: 2869972105d10ebebce398e5e849172801437e31c40dca57c83a2968e66c5f2f
