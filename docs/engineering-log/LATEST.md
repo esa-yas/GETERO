@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12354
-- when: 2023-11-07T18:15:33Z
+- commit_index: 12355
+- when: 2023-11-07T19:22:08Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: feat
-- message: Add file attachment metadata model in API gateway
-- checksum: 3c3be1925dce548b44c58b93811f5197ce37aab6e8bbf5f43a37dc3f2aa0a9d5
+- kind: chore
+- message: Bump Fastify and security-related plugins with better error codes
+- checksum: 8e4bcb6c67e179daf7d250c2c199be36190d30f464345f39c955d631c8e628a5
