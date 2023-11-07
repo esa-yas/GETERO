@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12335
-- when: 2023-11-07T11:35:58Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 12336
+- when: 2023-11-07T11:42:15Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: perf
-- message: Cache dashboard KPI partial aggregates across packages
-- checksum: 9c7ed118c2833950d470f5711a73b9972c9ba1e6dc262032c184d3e7fb4fe016
+- kind: fix
+- message: fix: Fix file upload MIME allowlist bypass
+- checksum: f3f7ac5a736b04067e79ec9997b54e8f5faebd64c6050fd2a03b4530c747e91e
