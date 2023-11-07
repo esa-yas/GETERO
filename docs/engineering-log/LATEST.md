@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12328
-- when: 2023-11-07T08:19:43Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 12329
+- when: 2023-11-07T08:28:05Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add assignment submission flow for multi-tenant path
-- checksum: 038464795e3ab43b13da9360516b7516fdacdf7e34de07637f006634ed7bcbc9
+- message: Add exam and question bank models across packages
+- checksum: 6ba98ea88c7ac9f92e422b1d24fa882ca9b31cb203b58113eaa74063d7b9d7ea
