@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12340
-- when: 2023-11-07T13:36:51Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 12341
+- when: 2023-11-07T14:31:13Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add exam and question bank models
-- checksum: 8f2e615a2ce667e83697124e102b2f5038fa14172bac6c96b17992d0d90f0fd7
+- kind: chore
+- message: Update React Query defaults for stale times after incident review
+- checksum: a48af6914cd9a87a743c58e63d9aebb0958ccff423cb4dddc1b39c258b655659
