@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12339 / 37897
+Progress: 12340 / 37897
 
-- `2023-11-06T07:32:49Z` — **Amira Hassan**: fix: Fix WebSocket reconnect storm on mobile networks after incident review
 - `2023-11-06T07:43:58Z` — **Kai Nakamura**: fix: Fix exam attempt score rounding for multi-tenant path
 - `2023-11-06T08:29:18Z` — **Noah Okonkwo**: Audit log permission grant/revoke events (#4302)
 - `2023-11-06T08:42:33Z` — **Elena Rossi**: Batch notification inserts for burst events behind feature flag
@@ -44,3 +43,4 @@ Progress: 12339 / 37897
 - `2023-11-07T12:31:56Z` — **Elena Rossi**: security: Enforce tenant isolation on CRM list endpoints in API gateway
 - `2023-11-07T13:13:16Z` — **Grace Osei**: Add task comments and mentions
 - `2023-11-07T13:18:17Z` — **Noah Okonkwo**: Fix task assignee unique constraint clash
+- `2023-11-07T13:36:51Z` — **Leo Petrov**: feat: Add exam and question bank models
