@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12378 / 37897
+Progress: 12379 / 37897
 
-- `2023-11-07T13:18:17Z` — **Noah Okonkwo**: Fix task assignee unique constraint clash
 - `2023-11-07T13:36:51Z` — **Leo Petrov**: feat: Add exam and question bank models
 - `2023-11-07T14:31:13Z` — **Sofia Park**: Update React Query defaults for stale times after incident review
 - `2023-11-07T14:31:44Z` — **Noah Okonkwo**: Normalize list DTO mappers across modules (#4342)
@@ -44,3 +43,4 @@ Progress: 12378 / 37897
 - `2023-11-08T12:36:53Z` — **Amira Hassan**: docs: Document CRM pipeline stage contracts across packages
 - `2023-11-08T12:48:22Z` — **Priya Nair**: Normalize list DTO mappers across modules with better error codes
 - `2023-11-08T14:12:42Z` — **Diego Alvarez**: feat: Add task comments and mentions (#4378)
+- `2023-11-08T14:25:26Z` — **Sofia Park**: feat: Add leave request approval workflow
