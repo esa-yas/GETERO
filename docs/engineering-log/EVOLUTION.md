@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12372 / 37897
+Progress: 12373 / 37897
 
-- `2023-11-07T10:05:49Z` — **Riley Brooks**: Add signed URL pattern for file downloads with better error codes
 - `2023-11-07T10:44:20Z` — **Jonah Blake**: Batch notification inserts for burst events
 - `2023-11-07T11:35:58Z` — **Sofia Park**: Cache dashboard KPI partial aggregates across packages
 - `2023-11-07T11:42:15Z` — **Leo Petrov**: fix: Fix file upload MIME allowlist bypass
@@ -44,3 +43,4 @@ Progress: 12372 / 37897
 - `2023-11-08T09:36:44Z` — **Theo Martin**: Fix file upload MIME allowlist bypass with better error codes
 - `2023-11-08T09:49:13Z` — **Theo Martin**: refactor: Extract project permission checks shared helper (#4371)
 - `2023-11-08T10:46:43Z` — **Riley Brooks**: fix: Fix CRM search pagination total count behind feature flag
+- `2023-11-08T11:02:31Z` — **Jonah Blake**: Refactor CRM repositories for tenant scoping
