@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12386 / 37897
+Progress: 12387 / 37897
 
-- `2023-11-07T15:32:22Z` — **Ava Chen**: Add attendance clock-in/out endpoints across packages
 - `2023-11-07T15:38:27Z` — **Hannah Lind**: Restrict role assignment to org admins for multi-tenant path
 - `2023-11-07T15:42:24Z` — **Riley Brooks**: feat: Add opportunity amount forecasting fields after incident review
 - `2023-11-07T15:48:35Z` — **Grace Osei**: Add sales pipeline and stage transitions in API gateway
@@ -44,3 +43,4 @@ Progress: 12386 / 37897
 - `2023-11-08T18:48:58Z` — **Riley Brooks**: Document LMS certificate generation rules for multi-tenant path
 - `2023-11-08T20:18:08Z` — **Grace Osei**: chore: Upgrade Prisma and regenerate client for multi-tenant path
 - `2023-11-08T20:36:44Z` — **Noah Okonkwo**: Add file attachment metadata model
+- `2023-11-08T21:24:35Z` — **Kai Nakamura**: test: Add leave approval workflow tests for multi-tenant path
