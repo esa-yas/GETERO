@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12376 / 37897
+Progress: 12377 / 37897
 
-- `2023-11-07T12:31:56Z` — **Elena Rossi**: security: Enforce tenant isolation on CRM list endpoints in API gateway
 - `2023-11-07T13:13:16Z` — **Grace Osei**: Add task comments and mentions
 - `2023-11-07T13:18:17Z` — **Noah Okonkwo**: Fix task assignee unique constraint clash
 - `2023-11-07T13:36:51Z` — **Leo Petrov**: feat: Add exam and question bank models
@@ -44,3 +43,4 @@ Progress: 12376 / 37897
 - `2023-11-08T11:12:18Z` — **Jonah Blake**: refactor: Refactor CRM repositories for tenant scoping after incident review
 - `2023-11-08T11:25:27Z` — **Noah Okonkwo**: Add signed URL pattern for file downloads
 - `2023-11-08T12:36:53Z` — **Amira Hassan**: docs: Document CRM pipeline stage contracts across packages
+- `2023-11-08T12:48:22Z` — **Priya Nair**: Normalize list DTO mappers across modules with better error codes

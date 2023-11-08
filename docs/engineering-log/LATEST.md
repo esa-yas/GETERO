@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12376
-- when: 2023-11-08T12:36:53Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 12377
+- when: 2023-11-08T12:48:22Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Document CRM pipeline stage contracts across packages
-- checksum: 28d550262f62213012debdc50f2baeb0cb94e33150d2c813924667b2e9ab1497
+- kind: refactor
+- message: Normalize list DTO mappers across modules with better error codes
+- checksum: 23c1c05b4370514f043973faedcd1f5e9525e0f5ac00706f5726fc84265adc1b
