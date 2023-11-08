@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12382
-- when: 2023-11-08T18:23:52Z
+- commit_index: 12383
+- when: 2023-11-08T18:36:30Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Expand roadmap for education module epics (#4382)
-- checksum: 69c69349aab77a5c7909b5752dbbf195b9ce9c569f30b03cb4beb45344aa3743
+- kind: security
+- message: security: Enforce tenant isolation on CRM list endpoints (#4383)
+- checksum: 17c45e995e3d5a72fd49029fde7dc550cd5a34aa415e57166d2e56406c95ba6f
