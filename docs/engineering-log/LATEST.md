@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12366
-- when: 2023-11-08T08:17:41Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 12367
+- when: 2023-11-08T08:22:55Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: security
-- message: security: Add signed URL pattern for file downloads behind feature flag
-- checksum: 343cf5d119d967c3671dd84e719546d79587bc585efd006954c3eff51747ae81
+- kind: refactor
+- message: refactor: Split HR module into attendance and leave services across packages
+- checksum: b3478728911d0a7303ade3024e50ebc7d5c1642cf1bc0c3e435f5766e52a6852

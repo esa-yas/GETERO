@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12366 / 37897
+Progress: 12367 / 37897
 
-- `2023-11-07T08:14:21Z` — **Ava Chen**: Add integration tests for lead conversion with better error codes
 - `2023-11-07T08:19:43Z` — **Ava Chen**: feat: Add assignment submission flow for multi-tenant path
 - `2023-11-07T08:28:05Z` — **Elena Rossi**: Add exam and question bank models across packages
 - `2023-11-07T08:39:45Z` — **Kai Nakamura**: Fix WebSocket reconnect storm on mobile networks
@@ -44,3 +43,4 @@ Progress: 12366 / 37897
 - `2023-11-08T02:28:37Z` — **Priya Nair**: Reorganize Fastify plugin registration order
 - `2023-11-08T07:35:35Z` — **Jonah Blake**: Update React Query defaults for stale times in API gateway
 - `2023-11-08T08:17:41Z` — **Kai Nakamura**: security: Add signed URL pattern for file downloads behind feature flag
+- `2023-11-08T08:22:55Z` — **Amira Hassan**: refactor: Split HR module into attendance and leave services across packages
