@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12377
-- when: 2023-11-08T12:48:22Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 12378
+- when: 2023-11-08T14:12:42Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: refactor
-- message: Normalize list DTO mappers across modules with better error codes
-- checksum: 23c1c05b4370514f043973faedcd1f5e9525e0f5ac00706f5726fc84265adc1b
+- kind: feat
+- message: feat: Add task comments and mentions (#4378)
+- checksum: ebba67c93248305ade1957061437d3951122ccd3d4bf3fab6ef1754f67902c34
