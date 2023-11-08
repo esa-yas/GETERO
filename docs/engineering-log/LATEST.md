@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12364
-- when: 2023-11-08T02:28:37Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 12365
+- when: 2023-11-08T07:35:35Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: refactor
-- message: Reorganize Fastify plugin registration order
-- checksum: 3f75216e39e2dc406e7dbd64d15d99d76b8e116fb01064aa1d4507a29f033ebc
+- kind: chore
+- message: Update React Query defaults for stale times in API gateway
+- checksum: d75441236b4d23c67f19f098fbd3d6d08d641cad4a125a98f46380fc2a35d15e
