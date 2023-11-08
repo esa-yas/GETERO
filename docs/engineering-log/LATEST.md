@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12365
-- when: 2023-11-08T07:35:35Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 12366
+- when: 2023-11-08T08:17:41Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: chore
-- message: Update React Query defaults for stale times in API gateway
-- checksum: d75441236b4d23c67f19f098fbd3d6d08d641cad4a125a98f46380fc2a35d15e
+- kind: security
+- message: security: Add signed URL pattern for file downloads behind feature flag
+- checksum: 343cf5d119d967c3671dd84e719546d79587bc585efd006954c3eff51747ae81
