@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12369
-- when: 2023-11-08T08:41:46Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 12370
+- when: 2023-11-08T09:36:44Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add project and task domain models
-- checksum: 9fa2e6ed058adf4ba43d2f233b596a0997e05581da2d6246d4225017b9aac768
+- kind: fix
+- message: Fix file upload MIME allowlist bypass with better error codes
+- checksum: f209670ee626fa856586adf37ef4cd6151bacfb62a9e896a51168a40b8ced4f8
