@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12367
-- when: 2023-11-08T08:22:55Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 12368
+- when: 2023-11-08T08:28:25Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Split HR module into attendance and leave services across packages
-- checksum: b3478728911d0a7303ade3024e50ebc7d5c1642cf1bc0c3e435f5766e52a6852
+- kind: security
+- message: security: Enforce tenant isolation on CRM list endpoints
+- checksum: 1d2a7d3affa5a37699ef3cfbd1714a62918a8119e6bb3c9f8e621fd99e95cad0
