@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12381
-- when: 2023-11-08T17:35:35Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 12382
+- when: 2023-11-08T18:23:52Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: security
-- message: Add signed URL pattern for file downloads for multi-tenant path
-- checksum: 981b5ab0d0d84b5768d7d606bf775998d7c6b3f6cd099917afb1a4cc1cff6f8d
+- kind: docs
+- message: docs: Expand roadmap for education module epics (#4382)
+- checksum: 69c69349aab77a5c7909b5752dbbf195b9ce9c569f30b03cb4beb45344aa3743
