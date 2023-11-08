@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12380 / 37897
+Progress: 12381 / 37897
 
-- `2023-11-07T14:31:13Z` — **Sofia Park**: Update React Query defaults for stale times after incident review
 - `2023-11-07T14:31:44Z` — **Noah Okonkwo**: Normalize list DTO mappers across modules (#4342)
 - `2023-11-07T14:38:15Z` — **Diego Alvarez**: Add leave approval workflow tests across packages
 - `2023-11-07T15:02:14Z` — **Leo Petrov**: Fix soft-deleted customers appearing in search (#4344)
@@ -44,3 +43,4 @@ Progress: 12380 / 37897
 - `2023-11-08T14:12:42Z` — **Diego Alvarez**: feat: Add task comments and mentions (#4378)
 - `2023-11-08T14:25:26Z` — **Sofia Park**: feat: Add leave request approval workflow
 - `2023-11-08T15:41:21Z` — **Kai Nakamura**: Add employee profile linked to users for multi-tenant path
+- `2023-11-08T17:35:35Z` — **Marcus Webb**: Add signed URL pattern for file downloads for multi-tenant path

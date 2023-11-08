@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12380
-- when: 2023-11-08T15:41:21Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 12381
+- when: 2023-11-08T17:35:35Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: feat
-- message: Add employee profile linked to users for multi-tenant path
-- checksum: 64ca6958cb9d3e56532b1db59eb4bbdfb2f10a94e69b9115db417af6b29cae9e
+- kind: security
+- message: Add signed URL pattern for file downloads for multi-tenant path
+- checksum: 981b5ab0d0d84b5768d7d606bf775998d7c6b3f6cd099917afb1a4cc1cff6f8d
