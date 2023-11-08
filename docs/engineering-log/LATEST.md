@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12384
-- when: 2023-11-08T18:48:58Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 12385
+- when: 2023-11-08T20:18:08Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: docs
-- message: Document LMS certificate generation rules for multi-tenant path
-- checksum: a9438df8e02b8a4ab99c31411f8e0b99cde868f972ae4f6b3036f1e59f6f1849
+- kind: chore
+- message: chore: Upgrade Prisma and regenerate client for multi-tenant path
+- checksum: 2f480209ca8f6bd961c2e7a9a948037fbc1f1273f9703191629b5ff00317578c
