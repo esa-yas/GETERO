@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12370 / 37897
+Progress: 12371 / 37897
 
-- `2023-11-07T08:45:41Z` — **Amira Hassan**: Add project and task domain models after incident review
 - `2023-11-07T09:48:45Z` — **Grace Osei**: fix: Fix soft-deleted customers appearing in search across packages
 - `2023-11-07T10:05:49Z` — **Riley Brooks**: Add signed URL pattern for file downloads with better error codes
 - `2023-11-07T10:44:20Z` — **Jonah Blake**: Batch notification inserts for burst events
@@ -44,3 +43,4 @@ Progress: 12370 / 37897
 - `2023-11-08T08:28:25Z` — **Riley Brooks**: security: Enforce tenant isolation on CRM list endpoints
 - `2023-11-08T08:41:46Z` — **Riley Brooks**: feat: Add project and task domain models
 - `2023-11-08T09:36:44Z` — **Theo Martin**: Fix file upload MIME allowlist bypass with better error codes
+- `2023-11-08T09:49:13Z` — **Theo Martin**: refactor: Extract project permission checks shared helper (#4371)

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12370
-- when: 2023-11-08T09:36:44Z
+- commit_index: 12371
+- when: 2023-11-08T09:49:13Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix file upload MIME allowlist bypass with better error codes
-- checksum: f209670ee626fa856586adf37ef4cd6151bacfb62a9e896a51168a40b8ced4f8
+- kind: refactor
+- message: refactor: Extract project permission checks shared helper (#4371)
+- checksum: 65866933d89459e2699573647f10c687d39002870b6119c332f5e291401bbce8
