@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12383 / 37897
+Progress: 12384 / 37897
 
-- `2023-11-07T15:02:14Z` — **Leo Petrov**: Fix soft-deleted customers appearing in search (#4344)
 - `2023-11-07T15:03:04Z` — **Jonah Blake**: Add project kanban move regression tests after incident review
 - `2023-11-07T15:25:21Z` — **Marcus Webb**: test: Expand CRM customer search unit tests for multi-tenant path
 - `2023-11-07T15:32:22Z` — **Ava Chen**: Add attendance clock-in/out endpoints across packages
@@ -44,3 +43,4 @@ Progress: 12383 / 37897
 - `2023-11-08T17:35:35Z` — **Marcus Webb**: Add signed URL pattern for file downloads for multi-tenant path
 - `2023-11-08T18:23:52Z` — **Noah Okonkwo**: docs: Expand roadmap for education module epics (#4382)
 - `2023-11-08T18:36:30Z` — **Noah Okonkwo**: security: Enforce tenant isolation on CRM list endpoints (#4383)
+- `2023-11-08T18:48:58Z` — **Riley Brooks**: Document LMS certificate generation rules for multi-tenant path
