@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12385
-- when: 2023-11-08T20:18:08Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 12386
+- when: 2023-11-08T20:36:44Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Upgrade Prisma and regenerate client for multi-tenant path
-- checksum: 2f480209ca8f6bd961c2e7a9a948037fbc1f1273f9703191629b5ff00317578c
+- kind: feat
+- message: Add file attachment metadata model
+- checksum: 6f41adeec50585a4d824def21c2093f9736294b163859749cc65722ed0269b70
