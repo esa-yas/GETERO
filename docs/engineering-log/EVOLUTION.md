@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12368 / 37897
+Progress: 12369 / 37897
 
-- `2023-11-07T08:28:05Z` — **Elena Rossi**: Add exam and question bank models across packages
 - `2023-11-07T08:39:45Z` — **Kai Nakamura**: Fix WebSocket reconnect storm on mobile networks
 - `2023-11-07T08:45:41Z` — **Amira Hassan**: Add project and task domain models after incident review
 - `2023-11-07T09:48:45Z` — **Grace Osei**: fix: Fix soft-deleted customers appearing in search across packages
@@ -44,3 +43,4 @@ Progress: 12368 / 37897
 - `2023-11-08T08:17:41Z` — **Kai Nakamura**: security: Add signed URL pattern for file downloads behind feature flag
 - `2023-11-08T08:22:55Z` — **Amira Hassan**: refactor: Split HR module into attendance and leave services across packages
 - `2023-11-08T08:28:25Z` — **Riley Brooks**: security: Enforce tenant isolation on CRM list endpoints
+- `2023-11-08T08:41:46Z` — **Riley Brooks**: feat: Add project and task domain models

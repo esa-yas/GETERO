@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12368
-- when: 2023-11-08T08:28:25Z
+- commit_index: 12369
+- when: 2023-11-08T08:41:46Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: security
-- message: security: Enforce tenant isolation on CRM list endpoints
-- checksum: 1d2a7d3affa5a37699ef3cfbd1714a62918a8119e6bb3c9f8e621fd99e95cad0
+- kind: feat
+- message: feat: Add project and task domain models
+- checksum: 9fa2e6ed058adf4ba43d2f233b596a0997e05581da2d6246d4225017b9aac768
