@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12374
-- when: 2023-11-08T11:12:18Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 12375
+- when: 2023-11-08T11:25:27Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Refactor CRM repositories for tenant scoping after incident review
-- checksum: 2bd529e9b83d70bf4dcd2dfcb79c4284f77716dc0751562b7a440d3c85488d3b
+- kind: security
+- message: Add signed URL pattern for file downloads
+- checksum: 7d8702cf7de9aaa88684a8536b97775c42c813eb6761e5df973dfc34be597d17
