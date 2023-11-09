@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12405 / 37897
+Progress: 12406 / 37897
 
-- `2023-11-08T08:17:41Z` — **Kai Nakamura**: security: Add signed URL pattern for file downloads behind feature flag
 - `2023-11-08T08:22:55Z` — **Amira Hassan**: refactor: Split HR module into attendance and leave services across packages
 - `2023-11-08T08:28:25Z` — **Riley Brooks**: security: Enforce tenant isolation on CRM list endpoints
 - `2023-11-08T08:41:46Z` — **Riley Brooks**: feat: Add project and task domain models
@@ -44,3 +43,4 @@ Progress: 12405 / 37897
 - `2023-11-09T15:01:18Z` — **Ava Chen**: fix: Fix leave balance double-decrement behind feature flag
 - `2023-11-09T15:39:40Z` — **Marcus Webb**: Expand CRM customer search unit tests for multi-tenant path
 - `2023-11-09T16:18:04Z` — **Noah Okonkwo**: Fix exam attempt score rounding behind feature flag
+- `2023-11-09T17:03:27Z` — **Sofia Park**: Add CRM customer profile model (#4406)

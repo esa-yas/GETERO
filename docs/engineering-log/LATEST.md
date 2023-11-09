@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12405
-- when: 2023-11-09T16:18:04Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 12406
+- when: 2023-11-09T17:03:27Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix exam attempt score rounding behind feature flag
-- checksum: 4ef82c28bfb8eb17a721293a4c9a5db2c99516380daa868ec62e450e5f85d1ac
+- kind: feat
+- message: Add CRM customer profile model (#4406)
+- checksum: 233e28e33391e9864d1b55c018f5976fb325179e21779d58582408c809bcf776
