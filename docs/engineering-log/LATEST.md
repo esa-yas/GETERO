@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12396
-- when: 2023-11-09T13:05:00Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 12397
+- when: 2023-11-09T13:06:11Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add project kanban move regression tests after incident review
-- checksum: da36ba7b7054113e61883c85a4d70f944aacfee20d16d4b0c1add38b6f6ab7ba
+- kind: feat
+- message: feat: Add API key management for integrations for multi-tenant path
+- checksum: 7ca8f88ca4297c0dcb678004d8ffe11baecd6f56303df27b6cd20516d67c606b
