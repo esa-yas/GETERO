@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12419
-- when: 2023-11-09T21:54:17Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 12420
+- when: 2023-11-09T23:04:21Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Update API docs for project time entries
-- checksum: 77a95f1d15e2d8e781805c4ee57abf97c08861c7275db2d5b3ae4ff591e63dd5
+- kind: perf
+- message: perf: Optimize customer search query performance in API gateway
+- checksum: 9e14233383bdb457c2dbcb16184cd196c0190f931ca80001972f51532cb1b0e3
