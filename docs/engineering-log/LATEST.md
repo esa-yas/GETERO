@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12392
-- when: 2023-11-09T09:01:28Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 12393
+- when: 2023-11-09T09:40:57Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: feat
-- message: Add instructor dashboard aggregate queries with better error codes
-- checksum: a236831909b3a11efe67826fac9c36888581869efe69c90eab1ff7d4c8aedfbf
+- kind: refactor
+- message: Extract project permission checks shared helper in API gateway
+- checksum: 46793efca043979e19bfe73caf8e6bbf2a068ea3c7b5e3bee85a3c4b58701d94
