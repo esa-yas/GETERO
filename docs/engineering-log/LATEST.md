@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12408
-- when: 2023-11-09T17:29:06Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 12409
+- when: 2023-11-09T17:32:05Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: refactor
-- message: Split HR module into attendance and leave services with better error codes
-- checksum: 8d1e9c2a8fe4b3f92b61d6acac46b666e5152878472c91bc30d8dda0be770003
+- kind: fix
+- message: fix: Fix soft-deleted customers appearing in search
+- checksum: 8d2511d46e11895d4ba7f63772f80d51a0995b68ca3ef4d9664941d1187f0e9d
