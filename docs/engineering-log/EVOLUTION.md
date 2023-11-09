@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12395 / 37897
+Progress: 12396 / 37897
 
-- `2023-11-07T19:45:40Z` — **Priya Nair**: Document LMS certificate generation rules across packages
 - `2023-11-07T19:53:00Z` — **Noah Okonkwo**: feat: Add instructor dashboard aggregate queries with better error codes
 - `2023-11-07T20:29:00Z` — **Priya Nair**: Fix task assignee unique constraint clash in API gateway
 - `2023-11-07T21:45:49Z` — **Ava Chen**: Add leave approval workflow tests
@@ -44,3 +43,4 @@ Progress: 12395 / 37897
 - `2023-11-09T09:40:57Z` — **Noah Okonkwo**: Extract project permission checks shared helper in API gateway
 - `2023-11-09T12:02:23Z` — **Leo Petrov**: feat: Add skills taxonomy and employee skills for multi-tenant path
 - `2023-11-09T12:44:10Z` — **Jonah Blake**: feat: Add skills taxonomy and employee skills
+- `2023-11-09T13:05:00Z` — **Theo Martin**: test: Add project kanban move regression tests after incident review
