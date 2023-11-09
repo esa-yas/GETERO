@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12415
-- when: 2023-11-09T20:25:28Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 12416
+- when: 2023-11-09T20:31:44Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add project and task domain models across packages
-- checksum: a57ec5d7de6710d6bfa07cde48a9bd809af037d41d45e35a4dd2dc86ef944162
+- kind: chore
+- message: Refresh seed data for demo organization
+- checksum: 6aff4a21c7dbb47c3781f79e1911d4ec20f44a742135fafc6dc2af367d4b1b24
