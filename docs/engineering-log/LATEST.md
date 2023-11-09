@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12413
-- when: 2023-11-09T19:00:03Z
+- commit_index: 12414
+- when: 2023-11-09T20:24:09Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: feat
-- message: Add opportunity amount forecasting fields
-- checksum: a2eb8517bc4231e4f124354e3b62440f2dca9fd6405c2693f5647bc98c4b3c66
+- kind: chore
+- message: Update React Query defaults for stale times behind feature flag
+- checksum: 438f21be95227444db0ff7d457ec9722c42482f0e078109e1bfdeede3241dcb3
