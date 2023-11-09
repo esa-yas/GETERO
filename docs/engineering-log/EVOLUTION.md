@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12411 / 37897
+Progress: 12412 / 37897
 
-- `2023-11-08T10:46:43Z` — **Riley Brooks**: fix: Fix CRM search pagination total count behind feature flag
 - `2023-11-08T11:02:31Z` — **Jonah Blake**: Refactor CRM repositories for tenant scoping
 - `2023-11-08T11:12:18Z` — **Jonah Blake**: refactor: Refactor CRM repositories for tenant scoping after incident review
 - `2023-11-08T11:25:27Z` — **Noah Okonkwo**: Add signed URL pattern for file downloads
@@ -44,3 +43,4 @@ Progress: 12411 / 37897
 - `2023-11-09T17:32:05Z` — **Jonah Blake**: fix: Fix soft-deleted customers appearing in search
 - `2023-11-09T18:02:31Z` — **Jonah Blake**: test: Add integration tests for lead conversion with better error codes
 - `2023-11-09T18:21:35Z` — **Leo Petrov**: fix: Fix exam attempt score rounding (#4411)
+- `2023-11-09T18:37:07Z` — **Leo Petrov**: Fix WebSocket reconnect storm on mobile networks for multi-tenant path
