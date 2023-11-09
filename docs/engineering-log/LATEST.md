@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12410
-- when: 2023-11-09T18:02:31Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 12411
+- when: 2023-11-09T18:21:35Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add integration tests for lead conversion with better error codes
-- checksum: 4e41cfaafe50d853525419c889ff55ae969320511ed5c5dfb44940f2ee87d5d0
+- kind: fix
+- message: fix: Fix exam attempt score rounding (#4411)
+- checksum: d978534fa89993d75bc64eadc12b368cd026f5a9c5c7210e00d93ce4dce2f9cd
