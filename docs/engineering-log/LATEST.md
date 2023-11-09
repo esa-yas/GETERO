@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12409
-- when: 2023-11-09T17:32:05Z
+- commit_index: 12410
+- when: 2023-11-09T18:02:31Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix soft-deleted customers appearing in search
-- checksum: 8d2511d46e11895d4ba7f63772f80d51a0995b68ca3ef4d9664941d1187f0e9d
+- kind: test
+- message: test: Add integration tests for lead conversion with better error codes
+- checksum: 4e41cfaafe50d853525419c889ff55ae969320511ed5c5dfb44940f2ee87d5d0
