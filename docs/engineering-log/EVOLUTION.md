@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12416 / 37897
+Progress: 12417 / 37897
 
-- `2023-11-08T12:48:22Z` — **Priya Nair**: Normalize list DTO mappers across modules with better error codes
 - `2023-11-08T14:12:42Z` — **Diego Alvarez**: feat: Add task comments and mentions (#4378)
 - `2023-11-08T14:25:26Z` — **Sofia Park**: feat: Add leave request approval workflow
 - `2023-11-08T15:41:21Z` — **Kai Nakamura**: Add employee profile linked to users for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 12416 / 37897
 - `2023-11-09T20:24:09Z` — **Amira Hassan**: Update React Query defaults for stale times behind feature flag
 - `2023-11-09T20:25:28Z` — **Sofia Park**: feat: Add project and task domain models across packages
 - `2023-11-09T20:31:44Z` — **Jonah Blake**: Refresh seed data for demo organization
+- `2023-11-09T20:34:39Z` — **Elena Rossi**: test: Add leave approval workflow tests

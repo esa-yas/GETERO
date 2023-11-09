@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12416
-- when: 2023-11-09T20:31:44Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 12417
+- when: 2023-11-09T20:34:39Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: chore
-- message: Refresh seed data for demo organization
-- checksum: 6aff4a21c7dbb47c3781f79e1911d4ec20f44a742135fafc6dc2af367d4b1b24
+- kind: test
+- message: test: Add leave approval workflow tests
+- checksum: f966a2a12b4925c9cf9762b56266e762e1827511f62259258a8512d7cdca2e28
