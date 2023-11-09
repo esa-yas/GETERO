@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12414
-- when: 2023-11-09T20:24:09Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 12415
+- when: 2023-11-09T20:25:28Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: chore
-- message: Update React Query defaults for stale times behind feature flag
-- checksum: 438f21be95227444db0ff7d457ec9722c42482f0e078109e1bfdeede3241dcb3
+- kind: feat
+- message: feat: Add project and task domain models across packages
+- checksum: a57ec5d7de6710d6bfa07cde48a9bd809af037d41d45e35a4dd2dc86ef944162
