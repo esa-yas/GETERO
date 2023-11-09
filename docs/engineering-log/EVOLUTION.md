@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12407 / 37897
+Progress: 12408 / 37897
 
-- `2023-11-08T08:28:25Z` — **Riley Brooks**: security: Enforce tenant isolation on CRM list endpoints
 - `2023-11-08T08:41:46Z` — **Riley Brooks**: feat: Add project and task domain models
 - `2023-11-08T09:36:44Z` — **Theo Martin**: Fix file upload MIME allowlist bypass with better error codes
 - `2023-11-08T09:49:13Z` — **Theo Martin**: refactor: Extract project permission checks shared helper (#4371)
@@ -44,3 +43,4 @@ Progress: 12407 / 37897
 - `2023-11-09T16:18:04Z` — **Noah Okonkwo**: Fix exam attempt score rounding behind feature flag
 - `2023-11-09T17:03:27Z` — **Sofia Park**: Add CRM customer profile model (#4406)
 - `2023-11-09T17:20:32Z` — **Kai Nakamura**: fix: Fix soft-deleted customers appearing in search (#4407)
+- `2023-11-09T17:29:06Z` — **Elena Rossi**: Split HR module into attendance and leave services with better error codes
