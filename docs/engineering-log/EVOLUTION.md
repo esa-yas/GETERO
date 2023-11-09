@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12420 / 37897
+Progress: 12421 / 37897
 
-- `2023-11-08T17:35:35Z` — **Marcus Webb**: Add signed URL pattern for file downloads for multi-tenant path
 - `2023-11-08T18:23:52Z` — **Noah Okonkwo**: docs: Expand roadmap for education module epics (#4382)
 - `2023-11-08T18:36:30Z` — **Noah Okonkwo**: security: Enforce tenant isolation on CRM list endpoints (#4383)
 - `2023-11-08T18:48:58Z` — **Riley Brooks**: Document LMS certificate generation rules for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 12420 / 37897
 - `2023-11-09T20:38:30Z` — **Priya Nair**: Add lesson progress tracking in API gateway
 - `2023-11-09T21:54:17Z` — **Marcus Webb**: docs: Update API docs for project time entries
 - `2023-11-09T23:04:21Z` — **Priya Nair**: perf: Optimize customer search query performance in API gateway
+- `2023-11-09T23:18:26Z` — **Amira Hassan**: Add LMS course and lesson schema (#4421)
