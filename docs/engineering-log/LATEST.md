@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12390
-- when: 2023-11-09T04:37:54Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 12391
+- when: 2023-11-09T06:11:31Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: perf
-- message: Optimize customer search query performance
-- checksum: a518d1a5e48989a39969b42de1f96549beca1b180bc0624e89a249b45a9eab0d
+- kind: test
+- message: Add project kanban move regression tests across packages
+- checksum: c211b1a5068e82d2cb703a60f8bec547078b1e4bee1f8822d54368d1cd5d2055
