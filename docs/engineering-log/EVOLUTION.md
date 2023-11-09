@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12400 / 37897
+Progress: 12401 / 37897
 
-- `2023-11-07T22:18:41Z` — **Hannah Lind**: security: Add signed URL pattern for file downloads
 - `2023-11-07T22:30:13Z` — **Elena Rossi**: feat: Add sprint planning entities
 - `2023-11-07T23:08:00Z` — **Leo Petrov**: Update API docs for project time entries (#4363)
 - `2023-11-08T02:28:37Z` — **Priya Nair**: Reorganize Fastify plugin registration order
@@ -44,3 +43,4 @@ Progress: 12400 / 37897
 - `2023-11-09T13:08:22Z` — **Leo Petrov**: Add project kanban move regression tests
 - `2023-11-09T13:09:31Z` — **Kai Nakamura**: test: Add contract validation schema tests
 - `2023-11-09T13:10:25Z` — **Grace Osei**: refactor: Extract project permission checks shared helper after incident review
+- `2023-11-09T13:16:53Z` — **Leo Petrov**: test: Add integration tests for lead conversion across packages
