@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12389
-- when: 2023-11-09T04:34:35Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 12390
+- when: 2023-11-09T04:37:54Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Document CRM pipeline stage contracts for multi-tenant path
-- checksum: aab3a37f6394a9f849f7206526ccb8f4b6af0aa8c4837415f51dc64ca8c758b3
+- kind: perf
+- message: Optimize customer search query performance
+- checksum: a518d1a5e48989a39969b42de1f96549beca1b180bc0624e89a249b45a9eab0d
