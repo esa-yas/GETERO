@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12444
-- when: 2023-11-10T13:16:51Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 12445
+- when: 2023-11-10T13:29:55Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add skills taxonomy and employee skills after incident review
-- checksum: fd83853cb9d1e3d2bfc58498687e7765c7d3e64c909b44d0c936faa0211293cb
+- kind: test
+- message: Add leave approval workflow tests for multi-tenant path
+- checksum: b6d371d79a601c59a08bfec5cc9290f8fa5bdaa56ea1f976640e7be9d25291a0
