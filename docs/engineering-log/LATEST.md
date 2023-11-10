@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12429
-- when: 2023-11-10T07:29:29Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 12430
+- when: 2023-11-10T08:12:21Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: feat
-- message: Add assignment submission flow
-- checksum: c25b99534d01dccffbc93c45331110b08a86cfe5bb003d2b67948a9ac3ac62a3
+- kind: fix
+- message: Fix course enrollment capacity race after incident review
+- checksum: 4ca4f15b8cd4091eb0ee9b41b516ed8ef0869ba4b755da167843ef7c9a323902
