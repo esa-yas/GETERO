@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12448 / 37897
+Progress: 12449 / 37897
 
-- `2023-11-09T17:32:05Z` — **Jonah Blake**: fix: Fix soft-deleted customers appearing in search
 - `2023-11-09T18:02:31Z` — **Jonah Blake**: test: Add integration tests for lead conversion with better error codes
 - `2023-11-09T18:21:35Z` — **Leo Petrov**: fix: Fix exam attempt score rounding (#4411)
 - `2023-11-09T18:37:07Z` — **Leo Petrov**: Fix WebSocket reconnect storm on mobile networks for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 12448 / 37897
 - `2023-11-10T13:54:22Z` — **Ava Chen**: Enforce tenant isolation on CRM list endpoints after incident review
 - `2023-11-10T14:52:43Z` — **Amira Hassan**: feat: Add notification center scaffolding across packages
 - `2023-11-10T15:46:31Z` — **Elena Rossi**: Add instructor dashboard aggregate queries
+- `2023-11-10T16:31:39Z` — **Theo Martin**: Optimize customer search query performance across packages

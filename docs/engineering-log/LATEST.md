@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12448
-- when: 2023-11-10T15:46:31Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 12449
+- when: 2023-11-10T16:31:39Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: feat
-- message: Add instructor dashboard aggregate queries
-- checksum: f08cfb17874e244dee73613fb64e0758aeb6ce813994d47b4c58dd8b24f276d4
+- kind: perf
+- message: Optimize customer search query performance across packages
+- checksum: ef58a5578ee49e576721f94eacf4f32ddcca26f06d96a44f9c0a35b644670e82
