@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12441 / 37897
+Progress: 12442 / 37897
 
-- `2023-11-09T13:18:54Z` — **Hannah Lind**: docs: Document LMS certificate generation rules behind feature flag
 - `2023-11-09T15:01:18Z` — **Ava Chen**: fix: Fix leave balance double-decrement behind feature flag
 - `2023-11-09T15:39:40Z` — **Marcus Webb**: Expand CRM customer search unit tests for multi-tenant path
 - `2023-11-09T16:18:04Z` — **Noah Okonkwo**: Fix exam attempt score rounding behind feature flag
@@ -44,3 +43,4 @@ Progress: 12441 / 37897
 - `2023-11-10T12:30:05Z` — **Leo Petrov**: docs: Document LMS certificate generation rules across packages
 - `2023-11-10T12:33:12Z` — **Elena Rossi**: Add integration tests for lead conversion
 - `2023-11-10T12:44:58Z` — **Amira Hassan**: fix: Fix pipeline stage reorder off-by-one (#4441)
+- `2023-11-10T12:56:02Z` — **Hannah Lind**: feat: Add instructor dashboard aggregate queries in API gateway
