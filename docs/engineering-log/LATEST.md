@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12424
-- when: 2023-11-10T03:57:08Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 12425
+- when: 2023-11-10T05:13:00Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: perf
-- message: Batch notification inserts for burst events in API gateway
-- checksum: b80eaf32647a8fc08fd49edc53e041c6b34135e39dfc76ea25766cd0a276b8c6
+- kind: fix
+- message: Fix soft-deleted customers appearing in search across packages
+- checksum: 2a71370d3b609090b6669b79dee1983b690bb85553da93550158ecd785c98291
