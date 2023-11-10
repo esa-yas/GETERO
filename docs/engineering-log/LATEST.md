@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12449
-- when: 2023-11-10T16:31:39Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 12450
+- when: 2023-11-10T16:36:00Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: perf
-- message: Optimize customer search query performance across packages
-- checksum: ef58a5578ee49e576721f94eacf4f32ddcca26f06d96a44f9c0a35b644670e82
+- kind: docs
+- message: docs: Document CRM pipeline stage contracts behind feature flag
+- checksum: 6dabe1b8dc5ab6b2d11007c5e117f7cee23a69aeaef22e1810e35f38607b875a
