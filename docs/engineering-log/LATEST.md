@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12457
-- when: 2023-11-10T19:23:56Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 12458
+- when: 2023-11-10T19:57:18Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add deal tracking activity timeline
-- checksum: 01d36c27e19aa4e94df251f5550934b5ba649fc443e156b2b1d7b86cb847ace0
+- kind: test
+- message: test: Add integration tests for lead conversion with better error codes
+- checksum: 4b04fb6d44b879d6fd67aca1c6e269f8aa307cdfaa321b1b055a66bac683c44d
