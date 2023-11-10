@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12443
-- when: 2023-11-10T13:09:34Z
+- commit_index: 12444
+- when: 2023-11-10T13:16:51Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
 - kind: feat
-- message: Add sprint planning entities behind feature flag
-- checksum: c9b90c9acd2bb459e3a8dd1321a323fe8f5586bbce4dfbfa9187c394c9e2e722
+- message: feat: Add skills taxonomy and employee skills after incident review
+- checksum: fd83853cb9d1e3d2bfc58498687e7765c7d3e64c909b44d0c936faa0211293cb
