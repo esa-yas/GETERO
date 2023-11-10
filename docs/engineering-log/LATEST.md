@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12427
-- when: 2023-11-10T06:54:55Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 12428
+- when: 2023-11-10T07:26:10Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: refactor
-- message: Extract project permission checks shared helper (#4427)
-- checksum: fdbebdfe700d3168f591e62f436ec2d599a36f06a361bac21acf851355072be7
+- kind: feat
+- message: feat: Add milestone tracking for projects for multi-tenant path
+- checksum: c5c1ebeb617b8cb23599aa46256a13353adad1c4f3610ed48d07e492faba0196
