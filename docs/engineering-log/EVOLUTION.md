@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12442 / 37897
+Progress: 12443 / 37897
 
-- `2023-11-09T15:01:18Z` — **Ava Chen**: fix: Fix leave balance double-decrement behind feature flag
 - `2023-11-09T15:39:40Z` — **Marcus Webb**: Expand CRM customer search unit tests for multi-tenant path
 - `2023-11-09T16:18:04Z` — **Noah Okonkwo**: Fix exam attempt score rounding behind feature flag
 - `2023-11-09T17:03:27Z` — **Sofia Park**: Add CRM customer profile model (#4406)
@@ -44,3 +43,4 @@ Progress: 12442 / 37897
 - `2023-11-10T12:33:12Z` — **Elena Rossi**: Add integration tests for lead conversion
 - `2023-11-10T12:44:58Z` — **Amira Hassan**: fix: Fix pipeline stage reorder off-by-one (#4441)
 - `2023-11-10T12:56:02Z` — **Hannah Lind**: feat: Add instructor dashboard aggregate queries in API gateway
+- `2023-11-10T13:09:34Z` — **Hannah Lind**: Add sprint planning entities behind feature flag
