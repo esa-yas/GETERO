@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12431 / 37897
+Progress: 12432 / 37897
 
-- `2023-11-09T09:01:28Z` — **Sofia Park**: Add instructor dashboard aggregate queries with better error codes
 - `2023-11-09T09:40:57Z` — **Noah Okonkwo**: Extract project permission checks shared helper in API gateway
 - `2023-11-09T12:02:23Z` — **Leo Petrov**: feat: Add skills taxonomy and employee skills for multi-tenant path
 - `2023-11-09T12:44:10Z` — **Jonah Blake**: feat: Add skills taxonomy and employee skills
@@ -44,3 +43,4 @@ Progress: 12431 / 37897
 - `2023-11-10T07:29:29Z` — **Jonah Blake**: Add assignment submission flow
 - `2023-11-10T08:12:21Z` — **Hannah Lind**: Fix course enrollment capacity race after incident review
 - `2023-11-10T08:28:55Z` — **Marcus Webb**: fix: Fix race condition in notification queue across packages
+- `2023-11-10T10:10:22Z` — **Marcus Webb**: Add exam and question bank models in API gateway
