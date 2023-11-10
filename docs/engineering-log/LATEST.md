@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12434
-- when: 2023-11-10T10:19:12Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 12435
+- when: 2023-11-10T10:19:28Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add lesson progress tracking with better error codes
-- checksum: 082c268f9d961a1e616b4c714f495e4d61ffc54950bb69d27ae64ea317f8b625
+- kind: refactor
+- message: Split HR module into attendance and leave services after incident review
+- checksum: 4bd19656655c7375c4218d2c22256db62b9ed18f65a9123619a558f18f331872
