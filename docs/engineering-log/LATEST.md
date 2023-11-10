@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12455
-- when: 2023-11-10T19:08:57Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 12456
+- when: 2023-11-10T19:10:47Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: chore
-- message: Upgrade Prisma and regenerate client after incident review
-- checksum: bf1c3faaf715bccaf2f46677b39feac63e81af206da19ac405756aff0dd0c141
+- kind: perf
+- message: Batch notification inserts for burst events after incident review
+- checksum: 1aa19f26914eebe42eddfa5fb450706e933258d4927f52bf45221e4d7b6ba279
