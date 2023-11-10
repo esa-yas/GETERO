@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12445 / 37897
+Progress: 12446 / 37897
 
-- `2023-11-09T17:03:27Z` — **Sofia Park**: Add CRM customer profile model (#4406)
 - `2023-11-09T17:20:32Z` — **Kai Nakamura**: fix: Fix soft-deleted customers appearing in search (#4407)
 - `2023-11-09T17:29:06Z` — **Elena Rossi**: Split HR module into attendance and leave services with better error codes
 - `2023-11-09T17:32:05Z` — **Jonah Blake**: fix: Fix soft-deleted customers appearing in search
@@ -44,3 +43,4 @@ Progress: 12445 / 37897
 - `2023-11-10T13:09:34Z` — **Hannah Lind**: Add sprint planning entities behind feature flag
 - `2023-11-10T13:16:51Z` — **Hannah Lind**: feat: Add skills taxonomy and employee skills after incident review
 - `2023-11-10T13:29:55Z` — **Riley Brooks**: Add leave approval workflow tests for multi-tenant path
+- `2023-11-10T13:54:22Z` — **Ava Chen**: Enforce tenant isolation on CRM list endpoints after incident review
