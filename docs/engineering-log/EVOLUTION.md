@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12453 / 37897
+Progress: 12454 / 37897
 
-- `2023-11-09T20:24:09Z` — **Amira Hassan**: Update React Query defaults for stale times behind feature flag
 - `2023-11-09T20:25:28Z` — **Sofia Park**: feat: Add project and task domain models across packages
 - `2023-11-09T20:31:44Z` — **Jonah Blake**: Refresh seed data for demo organization
 - `2023-11-09T20:34:39Z` — **Elena Rossi**: test: Add leave approval workflow tests
@@ -44,3 +43,4 @@ Progress: 12453 / 37897
 - `2023-11-10T16:51:53Z` — **Ava Chen**: fix: Fix attendance timezone boundary
 - `2023-11-10T16:53:21Z` — **Ava Chen**: refactor: Extract project permission checks shared helper
 - `2023-11-10T17:18:35Z` — **Hannah Lind**: feat: Add exam and question bank models
+- `2023-11-10T17:40:10Z` — **Grace Osei**: Add course enrollment integration coverage across packages
