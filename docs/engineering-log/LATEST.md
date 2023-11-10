@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12426
-- when: 2023-11-10T05:20:45Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 12427
+- when: 2023-11-10T06:54:55Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add project and task domain models behind feature flag
-- checksum: 947d151db4ec8b93158d8573588441decc28dca195aed4a46576672a824d97bc
+- kind: refactor
+- message: Extract project permission checks shared helper (#4427)
+- checksum: fdbebdfe700d3168f591e62f436ec2d599a36f06a361bac21acf851355072be7
