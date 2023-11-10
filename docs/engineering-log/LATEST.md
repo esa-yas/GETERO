@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12447
-- when: 2023-11-10T14:52:43Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 12448
+- when: 2023-11-10T15:46:31Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add notification center scaffolding across packages
-- checksum: 87088e8a5b3a250366cea9761a275a2adbbc49f601ed49d2be3df3364e9d747c
+- message: Add instructor dashboard aggregate queries
+- checksum: f08cfb17874e244dee73613fb64e0758aeb6ce813994d47b4c58dd8b24f276d4
