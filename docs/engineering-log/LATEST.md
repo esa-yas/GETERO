@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12454
-- when: 2023-11-10T17:40:10Z
+- commit_index: 12455
+- when: 2023-11-10T19:08:57Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: test
-- message: Add course enrollment integration coverage across packages
-- checksum: 527b9ce13e75c02e24a547868da2b10ddea3eb5c8dfb2807ebb3bc836c629e06
+- kind: chore
+- message: Upgrade Prisma and regenerate client after incident review
+- checksum: bf1c3faaf715bccaf2f46677b39feac63e81af206da19ac405756aff0dd0c141
