@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12456
-- when: 2023-11-10T19:10:47Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 12457
+- when: 2023-11-10T19:23:56Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: perf
-- message: Batch notification inserts for burst events after incident review
-- checksum: 1aa19f26914eebe42eddfa5fb450706e933258d4927f52bf45221e4d7b6ba279
+- kind: feat
+- message: feat: Add deal tracking activity timeline
+- checksum: 01d36c27e19aa4e94df251f5550934b5ba649fc443e156b2b1d7b86cb847ace0
