@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12461 / 37897
+Progress: 12462 / 37897
 
-- `2023-11-10T03:22:01Z` — **Sofia Park**: Enforce tenant isolation on CRM list endpoints (#4422)
 - `2023-11-10T03:37:17Z` — **Amira Hassan**: feat: Add customer communication history notes
 - `2023-11-10T03:57:08Z` — **Amira Hassan**: Batch notification inserts for burst events in API gateway
 - `2023-11-10T05:13:00Z` — **Ava Chen**: Fix soft-deleted customers appearing in search across packages
@@ -44,3 +43,4 @@ Progress: 12461 / 37897
 - `2023-11-11T00:36:50Z` — **Riley Brooks**: fix: Fix leave balance double-decrement
 - `2023-11-11T04:31:21Z` — **Kai Nakamura**: refactor: Simplify LMS progress calculation pipeline
 - `2023-11-11T06:21:56Z` — **Leo Petrov**: feat: Add customer communication history notes in API gateway
+- `2023-11-11T06:37:58Z` — **Theo Martin**: Add integration tests for lead conversion after incident review
