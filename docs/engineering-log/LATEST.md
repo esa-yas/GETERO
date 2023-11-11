@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12467
-- when: 2023-11-11T19:01:33Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 12468
+- when: 2023-11-11T19:09:23Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: refactor
-- message: Reorganize Fastify plugin registration order
-- checksum: f7e52bf4b8fc3c20b6648cafc33bf04d209c385db2370ad6a6af6a1a492a4e6f
+- kind: chore
+- message: chore: Bump Fastify and security-related plugins
+- checksum: 9722cbb90f6ac3eddb3e6c02ddc699af47a9d9d4ffd5e5ea9952b94586c8dcd2
