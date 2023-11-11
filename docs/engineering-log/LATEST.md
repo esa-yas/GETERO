@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12465
-- when: 2023-11-11T16:58:54Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 12466
+- when: 2023-11-11T18:34:24Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Batch notification inserts for burst events after incident review
-- checksum: 657ac97f7e17f11c282e0ca7c1d6a7e0e80d54e9413f4474313baea648581487
+- kind: chore
+- message: Refresh seed data for demo organization
+- checksum: c749ac4d746e7680290cd1eb6b993c0e25a2958cf7fd365f00a912f25a7439d4
