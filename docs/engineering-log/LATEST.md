@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12466
-- when: 2023-11-11T18:34:24Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 12467
+- when: 2023-11-11T19:01:33Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: chore
-- message: Refresh seed data for demo organization
-- checksum: c749ac4d746e7680290cd1eb6b993c0e25a2958cf7fd365f00a912f25a7439d4
+- kind: refactor
+- message: Reorganize Fastify plugin registration order
+- checksum: f7e52bf4b8fc3c20b6648cafc33bf04d209c385db2370ad6a6af6a1a492a4e6f
