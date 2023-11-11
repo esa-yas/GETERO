@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12462
-- when: 2023-11-11T06:37:58Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 12463
+- when: 2023-11-11T13:55:07Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
 - kind: test
-- message: Add integration tests for lead conversion after incident review
-- checksum: 25da5012fa519ae746448979b00acb28217f4f736458ab3c10ffd380aca742f9
+- message: test: Add course enrollment integration coverage behind feature flag
+- checksum: 3da985933125edf91cf24612095b63c661dd87e644445d254b7405bf9e8707ab
