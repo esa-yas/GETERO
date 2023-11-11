@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12458 / 37897
+Progress: 12459 / 37897
 
-- `2023-11-09T21:54:17Z` — **Marcus Webb**: docs: Update API docs for project time entries
 - `2023-11-09T23:04:21Z` — **Priya Nair**: perf: Optimize customer search query performance in API gateway
 - `2023-11-09T23:18:26Z` — **Amira Hassan**: Add LMS course and lesson schema (#4421)
 - `2023-11-10T03:22:01Z` — **Sofia Park**: Enforce tenant isolation on CRM list endpoints (#4422)
@@ -44,3 +43,4 @@ Progress: 12458 / 37897
 - `2023-11-10T19:10:47Z` — **Priya Nair**: Batch notification inserts for burst events after incident review
 - `2023-11-10T19:23:56Z` — **Marcus Webb**: feat: Add deal tracking activity timeline
 - `2023-11-10T19:57:18Z` — **Grace Osei**: test: Add integration tests for lead conversion with better error codes
+- `2023-11-11T00:36:50Z` — **Riley Brooks**: fix: Fix leave balance double-decrement

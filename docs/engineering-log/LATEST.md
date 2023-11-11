@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12458
-- when: 2023-11-10T19:57:18Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 12459
+- when: 2023-11-11T00:36:50Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add integration tests for lead conversion with better error codes
-- checksum: 4b04fb6d44b879d6fd67aca1c6e269f8aa307cdfaa321b1b055a66bac683c44d
+- kind: fix
+- message: fix: Fix leave balance double-decrement
+- checksum: af7367aeab5f8dd8815f53a9d1711be25ae90f66b3aba190f9ad325cbacac879
