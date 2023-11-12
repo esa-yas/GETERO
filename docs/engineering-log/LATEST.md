@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12468
-- when: 2023-11-11T19:09:23Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 12469
+- when: 2023-11-12T07:54:42Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Bump Fastify and security-related plugins
-- checksum: 9722cbb90f6ac3eddb3e6c02ddc699af47a9d9d4ffd5e5ea9952b94586c8dcd2
+- kind: fix
+- message: Fix CRM search pagination total count
+- checksum: d9c29fedf2297beb291aef1f37e42ceecc62a17f9d28f4f4285ba5fe37334787
