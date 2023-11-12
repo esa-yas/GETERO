@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12474 / 37897
+Progress: 12475 / 37897
 
-- `2023-11-10T10:19:28Z` — **Marcus Webb**: Split HR module into attendance and leave services after incident review
 - `2023-11-10T12:01:28Z` — **Marcus Webb**: feat: Add lead capture and qualification workflow after incident review
 - `2023-11-10T12:05:07Z` — **Priya Nair**: feat: Add API key management for integrations after incident review
 - `2023-11-10T12:06:35Z` — **Leo Petrov**: Add signed URL pattern for file downloads across packages
@@ -44,3 +43,4 @@ Progress: 12474 / 37897
 - `2023-11-12T10:40:42Z` — **Theo Martin**: test: Add contract validation schema tests in API gateway
 - `2023-11-12T17:02:30Z` — **Diego Alvarez**: Add file attachment metadata model
 - `2023-11-12T17:50:28Z` — **Sofia Park**: Add course enrollment integration coverage with better error codes
+- `2023-11-12T19:15:24Z` — **Sofia Park**: test: Add project kanban move regression tests
