@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12470 / 37897
+Progress: 12471 / 37897
 
-- `2023-11-10T08:28:55Z` — **Marcus Webb**: fix: Fix race condition in notification queue across packages
 - `2023-11-10T10:10:22Z` — **Marcus Webb**: Add exam and question bank models in API gateway
 - `2023-11-10T10:19:04Z` — **Noah Okonkwo**: security: Restrict role assignment to org admins for multi-tenant path
 - `2023-11-10T10:19:12Z` — **Grace Osei**: feat: Add lesson progress tracking with better error codes
@@ -44,3 +43,4 @@ Progress: 12470 / 37897
 - `2023-11-11T19:09:23Z` — **Riley Brooks**: chore: Bump Fastify and security-related plugins
 - `2023-11-12T07:54:42Z` — **Leo Petrov**: Fix CRM search pagination total count
 - `2023-11-12T09:07:10Z` — **Theo Martin**: fix: Fix pipeline stage reorder off-by-one after incident review
+- `2023-11-12T09:49:51Z` — **Kai Nakamura**: fix: Fix course enrollment capacity race

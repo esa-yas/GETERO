@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12470
-- when: 2023-11-12T09:07:10Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 12471
+- when: 2023-11-12T09:49:51Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
 - kind: fix
-- message: fix: Fix pipeline stage reorder off-by-one after incident review
-- checksum: 1c28bb51586c5771d966eeeab82fa622c463cdbaf76dc42082cb9b4a2cb5703c
+- message: fix: Fix course enrollment capacity race
+- checksum: 1a6504ff007578b235a485b17c611eefacb7ed54a745f6e078d14a4109465aa6
