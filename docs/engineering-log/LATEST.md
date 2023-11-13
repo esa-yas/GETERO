@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12505
-- when: 2023-11-13T17:30:03Z
+- commit_index: 12506
+- when: 2023-11-13T18:23:25Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: chore
-- message: Bump Fastify and security-related plugins in API gateway
-- checksum: 57ca879dfbc853081d7857b8df3bafeb7ceba0432f025b21d1eb8d47308c2ea9
+- kind: refactor
+- message: Reorganize Fastify plugin registration order
+- checksum: d552367bcdc6a3b53eb694c85799f161516953a5a1b0f4b28302a0a1df2b0495
