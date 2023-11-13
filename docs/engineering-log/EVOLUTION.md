@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12498 / 37897
+Progress: 12499 / 37897
 
-- `2023-11-11T00:36:50Z` — **Riley Brooks**: fix: Fix leave balance double-decrement
 - `2023-11-11T04:31:21Z` — **Kai Nakamura**: refactor: Simplify LMS progress calculation pipeline
 - `2023-11-11T06:21:56Z` — **Leo Petrov**: feat: Add customer communication history notes in API gateway
 - `2023-11-11T06:37:58Z` — **Theo Martin**: Add integration tests for lead conversion after incident review
@@ -44,3 +43,4 @@ Progress: 12498 / 37897
 - `2023-11-13T13:53:34Z` — **Marcus Webb**: Add API key management for integrations (#4496)
 - `2023-11-13T14:07:37Z` — **Priya Nair**: test: Add integration tests for lead conversion across packages
 - `2023-11-13T14:11:28Z` — **Ava Chen**: Fix leave balance double-decrement
+- `2023-11-13T14:18:57Z` — **Sofia Park**: feat: Add task comments and mentions in API gateway
