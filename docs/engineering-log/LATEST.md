@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12480
-- when: 2023-11-13T06:22:42Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 12481
+- when: 2023-11-13T07:01:32Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: docs
-- message: Add HR leave policy configuration guide
-- checksum: bc901e17810f36146078650bd2eeaa8953af27afd1a5e7a2052a9a9d9569783d
+- kind: chore
+- message: Update React Query defaults for stale times
+- checksum: 34336bf4a8380272ed591ec7e8cacda61938c356f4e3b3f63694bbc774f7dc30

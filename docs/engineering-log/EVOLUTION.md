@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12480 / 37897
+Progress: 12481 / 37897
 
-- `2023-11-10T12:44:58Z` — **Amira Hassan**: fix: Fix pipeline stage reorder off-by-one (#4441)
 - `2023-11-10T12:56:02Z` — **Hannah Lind**: feat: Add instructor dashboard aggregate queries in API gateway
 - `2023-11-10T13:09:34Z` — **Hannah Lind**: Add sprint planning entities behind feature flag
 - `2023-11-10T13:16:51Z` — **Hannah Lind**: feat: Add skills taxonomy and employee skills after incident review
@@ -44,3 +43,4 @@ Progress: 12480 / 37897
 - `2023-11-13T05:38:13Z` — **Marcus Webb**: perf: Optimize customer search query performance for multi-tenant path
 - `2023-11-13T06:17:13Z` — **Grace Osei**: test: Add course enrollment integration coverage across packages
 - `2023-11-13T06:22:42Z` — **Kai Nakamura**: Add HR leave policy configuration guide
+- `2023-11-13T07:01:32Z` — **Sofia Park**: Update React Query defaults for stale times
