@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12488
-- when: 2023-11-13T09:56:56Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 12489
+- when: 2023-11-13T10:47:22Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix pipeline stage reorder off-by-one
-- checksum: 4a4115674ceab389c4564c6dcbcbc20a591443e032dc75ba08b6bb402b01994f
+- kind: perf
+- message: perf: Improve database indexing strategy for CRM (#4489)
+- checksum: df37ca0f4236bc4acade33ca90778ef2dd99313fc0ec3b3d24b960beeae6c5dd
