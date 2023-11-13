@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12483 / 37897
+Progress: 12484 / 37897
 
-- `2023-11-10T13:16:51Z` — **Hannah Lind**: feat: Add skills taxonomy and employee skills after incident review
 - `2023-11-10T13:29:55Z` — **Riley Brooks**: Add leave approval workflow tests for multi-tenant path
 - `2023-11-10T13:54:22Z` — **Ava Chen**: Enforce tenant isolation on CRM list endpoints after incident review
 - `2023-11-10T14:52:43Z` — **Amira Hassan**: feat: Add notification center scaffolding across packages
@@ -44,3 +43,4 @@ Progress: 12483 / 37897
 - `2023-11-13T07:01:32Z` — **Sofia Park**: Update React Query defaults for stale times
 - `2023-11-13T08:22:07Z` — **Sofia Park**: perf: Batch notification inserts for burst events
 - `2023-11-13T08:56:28Z` — **Theo Martin**: feat: Add certificate issuance records behind feature flag
+- `2023-11-13T09:00:31Z` — **Ava Chen**: Improve database indexing strategy for CRM
