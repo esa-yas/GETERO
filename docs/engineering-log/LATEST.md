@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12490
-- when: 2023-11-13T10:56:30Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 12491
+- when: 2023-11-13T11:07:49Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Batch notification inserts for burst events (#4490)
-- checksum: 6d2f3a943d261b190ead92681e3e91f83b36c34340f78e64d6d684a76188f37a
+- kind: fix
+- message: Fix task assignee unique constraint clash
+- checksum: ee6e8a7b889f78ba2c9c3ffbd7a7db01e7600fcf652b1ccbe65bd551d3d44f9d
