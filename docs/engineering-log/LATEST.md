@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12500
-- when: 2023-11-13T14:26:25Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 12501
+- when: 2023-11-13T14:44:10Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix leave balance double-decrement
-- checksum: 145de08e167d3874d496567456cf7321460a3b67e38b9e2ce9b0e45251b23abe
+- kind: security
+- message: Add signed URL pattern for file downloads
+- checksum: 927eed350c8789afd027334018f910656337e275e7b51a91d0aad985799c8c8f
