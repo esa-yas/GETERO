@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12496 / 37897
+Progress: 12497 / 37897
 
-- `2023-11-10T19:23:56Z` — **Marcus Webb**: feat: Add deal tracking activity timeline
 - `2023-11-10T19:57:18Z` — **Grace Osei**: test: Add integration tests for lead conversion with better error codes
 - `2023-11-11T00:36:50Z` — **Riley Brooks**: fix: Fix leave balance double-decrement
 - `2023-11-11T04:31:21Z` — **Kai Nakamura**: refactor: Simplify LMS progress calculation pipeline
@@ -44,3 +43,4 @@ Progress: 12496 / 37897
 - `2023-11-13T12:54:29Z` — **Priya Nair**: security: Restrict role assignment to org admins in API gateway
 - `2023-11-13T13:30:54Z` — **Amira Hassan**: Add Kanban column configuration per project (#4495)
 - `2023-11-13T13:53:34Z` — **Marcus Webb**: Add API key management for integrations (#4496)
+- `2023-11-13T14:07:37Z` — **Priya Nair**: test: Add integration tests for lead conversion across packages
