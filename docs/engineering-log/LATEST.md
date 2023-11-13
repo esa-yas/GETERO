@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12486
-- when: 2023-11-13T09:28:29Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 12487
+- when: 2023-11-13T09:29:20Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add notification center scaffolding (#4486)
-- checksum: c491ed118aa54f948f78ac44a6b4a116b9bc237fc9e915d760561dae4a9f5bce
+- kind: test
+- message: test: Expand CRM customer search unit tests across packages
+- checksum: d2d48bf20d801371d327610db2d30a4f15f5a6be2121708b8aed54c432a5bdd8
