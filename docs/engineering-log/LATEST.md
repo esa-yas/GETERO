@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12504
-- when: 2023-11-13T16:01:38Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 12505
+- when: 2023-11-13T17:30:03Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix attendance timezone boundary in API gateway
-- checksum: 59ffa3896ca7bb10eff5f993cf815c9216a16f3093dc4e82313096d7c4c1354c
+- kind: chore
+- message: Bump Fastify and security-related plugins in API gateway
+- checksum: 57ca879dfbc853081d7857b8df3bafeb7ceba0432f025b21d1eb8d47308c2ea9
