@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12476
-- when: 2023-11-13T02:01:56Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 12477
+- when: 2023-11-13T02:07:21Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: test
-- message: Add leave approval workflow tests
-- checksum: 2a86e614badc2a2096466d16044e8a5507fdde0383edd1ef84393a17f4a4aff7
+- kind: perf
+- message: Batch notification inserts for burst events
+- checksum: fb14f07dd837f12b1026077eed7e00f534ee5647b6ae324987a60aa081bddd16
