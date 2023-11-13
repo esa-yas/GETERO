@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12497
-- when: 2023-11-13T14:07:37Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 12498
+- when: 2023-11-13T14:11:28Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add integration tests for lead conversion across packages
-- checksum: 223176c276b19b6aab833e99e7434b3ac591008a0c503ee646a746f4cbc17918
+- kind: fix
+- message: Fix leave balance double-decrement
+- checksum: b970808fb4304baee9eb5ca8cebaf86cd04aeef3c37f2d4ff40f63ed4ae000a8
