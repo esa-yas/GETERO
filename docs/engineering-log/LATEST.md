@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12485
-- when: 2023-11-13T09:17:44Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 12486
+- when: 2023-11-13T09:28:29Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add integration tests for lead conversion behind feature flag
-- checksum: 3d38ef81a088e3967797d244cb2756e6085fb3b147ce034aaab581804289aaa7
+- kind: feat
+- message: feat: Add notification center scaffolding (#4486)
+- checksum: c491ed118aa54f948f78ac44a6b4a116b9bc237fc9e915d760561dae4a9f5bce
