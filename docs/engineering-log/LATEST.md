@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12507
-- when: 2023-11-13T18:39:24Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 12508
+- when: 2023-11-13T19:42:10Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: feat
-- message: Add lesson progress tracking with better error codes
-- checksum: eb84cda3677653c551d4dfdbc81a9f4d3956795a355e48e71766938d36cf12d9
+- kind: chore
+- message: chore: Update React Query defaults for stale times
+- checksum: b1dd4040b2d9d81388ed78e59815f87fc8a3ad97770bbd7bedd94b6733a633cb
