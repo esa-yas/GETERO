@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12489
-- when: 2023-11-13T10:47:22Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 12490
+- when: 2023-11-13T10:56:30Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
 - kind: perf
-- message: perf: Improve database indexing strategy for CRM (#4489)
-- checksum: df37ca0f4236bc4acade33ca90778ef2dd99313fc0ec3b3d24b960beeae6c5dd
+- message: perf: Batch notification inserts for burst events (#4490)
+- checksum: 6d2f3a943d261b190ead92681e3e91f83b36c34340f78e64d6d684a76188f37a

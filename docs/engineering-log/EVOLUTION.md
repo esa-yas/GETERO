@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12489 / 37897
+Progress: 12490 / 37897
 
-- `2023-11-10T16:36:00Z` — **Ava Chen**: docs: Document CRM pipeline stage contracts behind feature flag
 - `2023-11-10T16:51:53Z` — **Ava Chen**: fix: Fix attendance timezone boundary
 - `2023-11-10T16:53:21Z` — **Ava Chen**: refactor: Extract project permission checks shared helper
 - `2023-11-10T17:18:35Z` — **Hannah Lind**: feat: Add exam and question bank models
@@ -44,3 +43,4 @@ Progress: 12489 / 37897
 - `2023-11-13T09:29:20Z` — **Leo Petrov**: test: Expand CRM customer search unit tests across packages
 - `2023-11-13T09:56:56Z` — **Theo Martin**: Fix pipeline stage reorder off-by-one
 - `2023-11-13T10:47:22Z` — **Marcus Webb**: perf: Improve database indexing strategy for CRM (#4489)
+- `2023-11-13T10:56:30Z` — **Noah Okonkwo**: perf: Batch notification inserts for burst events (#4490)
