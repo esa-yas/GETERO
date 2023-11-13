@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12491 / 37897
+Progress: 12492 / 37897
 
-- `2023-11-10T16:53:21Z` — **Ava Chen**: refactor: Extract project permission checks shared helper
 - `2023-11-10T17:18:35Z` — **Hannah Lind**: feat: Add exam and question bank models
 - `2023-11-10T17:40:10Z` — **Grace Osei**: Add course enrollment integration coverage across packages
 - `2023-11-10T19:08:57Z` — **Grace Osei**: Upgrade Prisma and regenerate client after incident review
@@ -44,3 +43,4 @@ Progress: 12491 / 37897
 - `2023-11-13T10:47:22Z` — **Marcus Webb**: perf: Improve database indexing strategy for CRM (#4489)
 - `2023-11-13T10:56:30Z` — **Noah Okonkwo**: perf: Batch notification inserts for burst events (#4490)
 - `2023-11-13T11:07:49Z` — **Leo Petrov**: Fix task assignee unique constraint clash
+- `2023-11-13T11:21:58Z` — **Diego Alvarez**: feat: Add attendance clock-in/out endpoints
