@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12503 / 37897
+Progress: 12504 / 37897
 
-- `2023-11-11T16:19:54Z` — **Ava Chen**: Document LMS certificate generation rules across packages
 - `2023-11-11T16:58:54Z` — **Riley Brooks**: perf: Batch notification inserts for burst events after incident review
 - `2023-11-11T18:34:24Z` — **Marcus Webb**: Refresh seed data for demo organization
 - `2023-11-11T19:01:33Z` — **Jonah Blake**: Reorganize Fastify plugin registration order
@@ -44,3 +43,4 @@ Progress: 12503 / 37897
 - `2023-11-13T14:44:10Z` — **Hannah Lind**: Add signed URL pattern for file downloads
 - `2023-11-13T15:26:17Z` — **Hannah Lind**: Align ESLint rules across packages for multi-tenant path
 - `2023-11-13T15:59:44Z` — **Marcus Webb**: docs: Document CRM pipeline stage contracts after incident review
+- `2023-11-13T16:01:38Z` — **Hannah Lind**: Fix attendance timezone boundary in API gateway

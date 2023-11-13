@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12503
-- when: 2023-11-13T15:59:44Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 12504
+- when: 2023-11-13T16:01:38Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Document CRM pipeline stage contracts after incident review
-- checksum: 83969ffa1a17e501344793c0bc1784eef84d1d85e0715dd7ff149898fb1e96a8
+- kind: fix
+- message: Fix attendance timezone boundary in API gateway
+- checksum: 59ffa3896ca7bb10eff5f993cf815c9216a16f3093dc4e82313096d7c4c1354c
