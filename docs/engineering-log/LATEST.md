@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12511
-- when: 2023-11-13T20:32:20Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 12512
+- when: 2023-11-13T22:46:07Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: chore
-- message: Align ESLint rules across packages (#4511)
-- checksum: 1baacd6aef67147b7ec6521cef8008fcf5d45291b448262f9df6d7d8118b47c2
+- kind: fix
+- message: fix: Fix race condition in notification queue (#4512)
+- checksum: 6ce2ada1b30c1ed424f10eed4dbedcec4660ce11f8fc07ef0412351692d19afd
