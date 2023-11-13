@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12479
-- when: 2023-11-13T06:17:13Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 12480
+- when: 2023-11-13T06:22:42Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add course enrollment integration coverage across packages
-- checksum: a28507828a53c6edc9ad682d478ec525d21a44f7ad3c0d380ab52df8241c4ad1
+- kind: docs
+- message: Add HR leave policy configuration guide
+- checksum: bc901e17810f36146078650bd2eeaa8953af27afd1a5e7a2052a9a9d9569783d
