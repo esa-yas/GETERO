@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12509
-- when: 2023-11-13T19:44:15Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 12510
+- when: 2023-11-13T20:15:29Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Update React Query defaults for stale times
-- checksum: d1d6be458ea2636e4ef02d30ac0fedefe1d5e3c96fb1b29f22db5b4ed40f1d5c
+- kind: perf
+- message: perf: Batch notification inserts for burst events behind feature flag
+- checksum: ae16033f4542d648ac12d1aa68b92757df4033d4ed30450ca24f79a4d16d6cb0

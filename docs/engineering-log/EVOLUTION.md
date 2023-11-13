@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12509 / 37897
+Progress: 12510 / 37897
 
-- `2023-11-12T09:07:10Z` — **Theo Martin**: fix: Fix pipeline stage reorder off-by-one after incident review
 - `2023-11-12T09:49:51Z` — **Kai Nakamura**: fix: Fix course enrollment capacity race
 - `2023-11-12T10:40:42Z` — **Theo Martin**: test: Add contract validation schema tests in API gateway
 - `2023-11-12T17:02:30Z` — **Diego Alvarez**: Add file attachment metadata model
@@ -44,3 +43,4 @@ Progress: 12509 / 37897
 - `2023-11-13T18:39:24Z` — **Noah Okonkwo**: Add lesson progress tracking with better error codes
 - `2023-11-13T19:42:10Z` — **Hannah Lind**: chore: Update React Query defaults for stale times
 - `2023-11-13T19:44:15Z` — **Amira Hassan**: chore: Update React Query defaults for stale times
+- `2023-11-13T20:15:29Z` — **Grace Osei**: perf: Batch notification inserts for burst events behind feature flag
