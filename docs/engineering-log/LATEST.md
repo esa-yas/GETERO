@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12492
-- when: 2023-11-13T11:21:58Z
+- commit_index: 12493
+- when: 2023-11-13T11:48:14Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add attendance clock-in/out endpoints
-- checksum: 1084651893b84fd3a9604a145e62532030c575e77a447342602f44e84a55ebf2
+- message: Add learning path composition
+- checksum: 1ab3de895c3d279456077320f78016914064afcd3c0054e1c73eff50039309d8
