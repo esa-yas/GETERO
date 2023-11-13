@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12501 / 37897
+Progress: 12502 / 37897
 
-- `2023-11-11T06:37:58Z` — **Theo Martin**: Add integration tests for lead conversion after incident review
 - `2023-11-11T13:55:07Z` — **Ava Chen**: test: Add course enrollment integration coverage behind feature flag
 - `2023-11-11T16:19:54Z` — **Ava Chen**: Document LMS certificate generation rules across packages
 - `2023-11-11T16:58:54Z` — **Riley Brooks**: perf: Batch notification inserts for burst events after incident review
@@ -44,3 +43,4 @@ Progress: 12501 / 37897
 - `2023-11-13T14:18:57Z` — **Sofia Park**: feat: Add task comments and mentions in API gateway
 - `2023-11-13T14:26:25Z` — **Sofia Park**: fix: Fix leave balance double-decrement
 - `2023-11-13T14:44:10Z` — **Hannah Lind**: Add signed URL pattern for file downloads
+- `2023-11-13T15:26:17Z` — **Hannah Lind**: Align ESLint rules across packages for multi-tenant path
