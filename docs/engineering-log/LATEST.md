@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12512
-- when: 2023-11-13T22:46:07Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 12513
+- when: 2023-11-14T01:06:16Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
 - kind: fix
-- message: fix: Fix race condition in notification queue (#4512)
-- checksum: 6ce2ada1b30c1ed424f10eed4dbedcec4660ce11f8fc07ef0412351692d19afd
+- message: Fix race condition in notification queue
+- checksum: 12e261e64da2e915dbe068f2bc369d3553fc2af39650f4469ea4fa3e551b3e5e

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12512 / 37897
+Progress: 12513 / 37897
 
-- `2023-11-12T17:02:30Z` — **Diego Alvarez**: Add file attachment metadata model
 - `2023-11-12T17:50:28Z` — **Sofia Park**: Add course enrollment integration coverage with better error codes
 - `2023-11-12T19:15:24Z` — **Sofia Park**: test: Add project kanban move regression tests
 - `2023-11-13T02:01:56Z` — **Grace Osei**: Add leave approval workflow tests
@@ -44,3 +43,4 @@ Progress: 12512 / 37897
 - `2023-11-13T20:15:29Z` — **Grace Osei**: perf: Batch notification inserts for burst events behind feature flag
 - `2023-11-13T20:32:20Z` — **Hannah Lind**: Align ESLint rules across packages (#4511)
 - `2023-11-13T22:46:07Z` — **Ava Chen**: fix: Fix race condition in notification queue (#4512)
+- `2023-11-14T01:06:16Z` — **Sofia Park**: Fix race condition in notification queue
