@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12532 / 37897
+Progress: 12533 / 37897
 
-- `2023-11-13T11:48:14Z` — **Diego Alvarez**: Add learning path composition
 - `2023-11-13T12:54:29Z` — **Priya Nair**: security: Restrict role assignment to org admins in API gateway
 - `2023-11-13T13:30:54Z` — **Amira Hassan**: Add Kanban column configuration per project (#4495)
 - `2023-11-13T13:53:34Z` — **Marcus Webb**: Add API key management for integrations (#4496)
@@ -44,3 +43,4 @@ Progress: 12532 / 37897
 - `2023-11-14T15:03:02Z` — **Riley Brooks**: perf: Add covering indexes for task board queries
 - `2023-11-14T15:17:55Z` — **Riley Brooks**: Fix soft-deleted customers appearing in search across packages
 - `2023-11-14T16:04:22Z` — **Jonah Blake**: Add skills taxonomy and employee skills in API gateway
+- `2023-11-14T16:16:26Z` — **Sofia Park**: Add exam and question bank models in API gateway
