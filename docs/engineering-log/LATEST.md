@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12542
-- when: 2023-11-14T20:42:03Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 12543
+- when: 2023-11-14T21:51:13Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
 - kind: fix
-- message: Fix leave balance double-decrement behind feature flag
-- checksum: da68ccf21603abf86247e6e4efb8531c82d44353df0e1f002a6823247142d6b7
+- message: Fix course enrollment capacity race after incident review
+- checksum: 50ea82356286b490c10ef208c4a70cfcf564829d722229637f50ce193fc93bcd
