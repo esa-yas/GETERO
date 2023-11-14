@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12513
-- when: 2023-11-14T01:06:16Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 12514
+- when: 2023-11-14T02:44:57Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix race condition in notification queue
-- checksum: 12e261e64da2e915dbe068f2bc369d3553fc2af39650f4469ea4fa3e551b3e5e
+- kind: security
+- message: security: Restrict role assignment to org admins for multi-tenant path
+- checksum: 9940474505ae1f103da25863102b4722a2d0834bcbbcde0b81f71c939ea0df53
