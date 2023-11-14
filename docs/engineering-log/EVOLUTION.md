@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12516 / 37897
+Progress: 12517 / 37897
 
-- `2023-11-13T02:07:21Z` — **Marcus Webb**: Batch notification inserts for burst events
 - `2023-11-13T05:38:13Z` — **Marcus Webb**: perf: Optimize customer search query performance for multi-tenant path
 - `2023-11-13T06:17:13Z` — **Grace Osei**: test: Add course enrollment integration coverage across packages
 - `2023-11-13T06:22:42Z` — **Kai Nakamura**: Add HR leave policy configuration guide
@@ -44,3 +43,4 @@ Progress: 12516 / 37897
 - `2023-11-14T02:44:57Z` — **Leo Petrov**: security: Restrict role assignment to org admins for multi-tenant path
 - `2023-11-14T03:44:30Z` — **Jonah Blake**: fix: Fix course enrollment capacity race with better error codes
 - `2023-11-14T04:12:52Z` — **Riley Brooks**: Fix WebSocket reconnect storm on mobile networks with better error codes
+- `2023-11-14T06:40:55Z` — **Jonah Blake**: Add leave approval workflow tests

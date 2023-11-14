@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12516
-- when: 2023-11-14T04:12:52Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 12517
+- when: 2023-11-14T06:40:55Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix WebSocket reconnect storm on mobile networks with better error codes
-- checksum: cb40e03276c61ef3598f521fabd3b44b370eeaad6055569c316185968d496c6d
+- kind: test
+- message: Add leave approval workflow tests
+- checksum: b88a04ed313beb68c717133bef38c2d676d2935434291e15a895456ab5c96827
