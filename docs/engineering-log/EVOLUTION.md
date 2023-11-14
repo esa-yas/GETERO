@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12530 / 37897
+Progress: 12531 / 37897
 
-- `2023-11-13T11:07:49Z` — **Leo Petrov**: Fix task assignee unique constraint clash
 - `2023-11-13T11:21:58Z` — **Diego Alvarez**: feat: Add attendance clock-in/out endpoints
 - `2023-11-13T11:48:14Z` — **Diego Alvarez**: Add learning path composition
 - `2023-11-13T12:54:29Z` — **Priya Nair**: security: Restrict role assignment to org admins in API gateway
@@ -44,3 +43,4 @@ Progress: 12530 / 37897
 - `2023-11-14T13:33:20Z` — **Hannah Lind**: test: Add integration tests for lead conversion behind feature flag
 - `2023-11-14T14:18:56Z` — **Diego Alvarez**: Fix exam attempt score rounding
 - `2023-11-14T15:03:02Z` — **Riley Brooks**: perf: Add covering indexes for task board queries
+- `2023-11-14T15:17:55Z` — **Riley Brooks**: Fix soft-deleted customers appearing in search across packages
