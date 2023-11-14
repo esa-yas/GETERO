@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12534 / 37897
+Progress: 12535 / 37897
 
-- `2023-11-13T13:30:54Z` — **Amira Hassan**: Add Kanban column configuration per project (#4495)
 - `2023-11-13T13:53:34Z` — **Marcus Webb**: Add API key management for integrations (#4496)
 - `2023-11-13T14:07:37Z` — **Priya Nair**: test: Add integration tests for lead conversion across packages
 - `2023-11-13T14:11:28Z` — **Ava Chen**: Fix leave balance double-decrement
@@ -44,3 +43,4 @@ Progress: 12534 / 37897
 - `2023-11-14T16:04:22Z` — **Jonah Blake**: Add skills taxonomy and employee skills in API gateway
 - `2023-11-14T16:16:26Z` — **Sofia Park**: Add exam and question bank models in API gateway
 - `2023-11-14T16:33:45Z` — **Marcus Webb**: test: Add project kanban move regression tests in API gateway
+- `2023-11-14T16:41:40Z` — **Marcus Webb**: fix: Fix sprint date validation when overlapping with better error codes
