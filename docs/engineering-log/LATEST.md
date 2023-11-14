@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12528
-- when: 2023-11-14T13:33:20Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 12529
+- when: 2023-11-14T14:18:56Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add integration tests for lead conversion behind feature flag
-- checksum: 3c342912dc23a2457db89fe13011bc10546009f22e0afd80e5be576ef706a6ac
+- kind: fix
+- message: Fix exam attempt score rounding
+- checksum: b16cd7ebfaf6c7dd32fe5d2c93b38a93871ecba9a72f70c01a2d34db56c0f880

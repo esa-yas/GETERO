@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12528 / 37897
+Progress: 12529 / 37897
 
-- `2023-11-13T10:47:22Z` — **Marcus Webb**: perf: Improve database indexing strategy for CRM (#4489)
 - `2023-11-13T10:56:30Z` — **Noah Okonkwo**: perf: Batch notification inserts for burst events (#4490)
 - `2023-11-13T11:07:49Z` — **Leo Petrov**: Fix task assignee unique constraint clash
 - `2023-11-13T11:21:58Z` — **Diego Alvarez**: feat: Add attendance clock-in/out endpoints
@@ -44,3 +43,4 @@ Progress: 12528 / 37897
 - `2023-11-14T12:50:57Z` — **Grace Osei**: refactor: Normalize list DTO mappers across modules across packages
 - `2023-11-14T13:26:40Z` — **Riley Brooks**: test: Add course enrollment integration coverage
 - `2023-11-14T13:33:20Z` — **Hannah Lind**: test: Add integration tests for lead conversion behind feature flag
+- `2023-11-14T14:18:56Z` — **Diego Alvarez**: Fix exam attempt score rounding
