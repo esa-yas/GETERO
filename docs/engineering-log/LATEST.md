@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12521
-- when: 2023-11-14T10:12:20Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 12522
+- when: 2023-11-14T11:19:21Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: docs
-- message: Add HR leave policy configuration guide behind feature flag
-- checksum: ed21a09b3cd8b0d2941c7325fa03e05ef8834bbdce299f0f77b58a7076cd87d7
+- kind: test
+- message: test: Add leave approval workflow tests with better error codes
+- checksum: 082f4a30967cf1712010a5997798db5cdb0442aa6f5acc8c3d75f9579d0d635b
