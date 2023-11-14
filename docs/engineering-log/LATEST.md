@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12540
-- when: 2023-11-14T19:45:11Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 12541
+- when: 2023-11-14T20:07:08Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
 - kind: chore
-- message: chore: Upgrade Prisma and regenerate client (#4540)
-- checksum: 39d71f011c1db938eb44e76831be72b352c7a9834394632d24de2fe11a0ddf84
+- message: chore: Update React Query defaults for stale times (#4541)
+- checksum: 41b4dc68a964db1afe87332ddf96e873d95bc20afccd7489454547bc26f50757
