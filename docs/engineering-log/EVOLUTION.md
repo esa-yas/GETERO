@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12537 / 37897
+Progress: 12538 / 37897
 
-- `2023-11-13T14:11:28Z` — **Ava Chen**: Fix leave balance double-decrement
 - `2023-11-13T14:18:57Z` — **Sofia Park**: feat: Add task comments and mentions in API gateway
 - `2023-11-13T14:26:25Z` — **Sofia Park**: fix: Fix leave balance double-decrement
 - `2023-11-13T14:44:10Z` — **Hannah Lind**: Add signed URL pattern for file downloads
@@ -44,3 +43,4 @@ Progress: 12537 / 37897
 - `2023-11-14T16:41:40Z` — **Marcus Webb**: fix: Fix sprint date validation when overlapping with better error codes
 - `2023-11-14T17:51:15Z` — **Jonah Blake**: feat: Add sales pipeline and stage transitions behind feature flag
 - `2023-11-14T18:07:04Z` — **Marcus Webb**: docs: Add HR leave policy configuration guide for multi-tenant path
+- `2023-11-14T18:58:30Z` — **Marcus Webb**: docs: Expand roadmap for education module epics
