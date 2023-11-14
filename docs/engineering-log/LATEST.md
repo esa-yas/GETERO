@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12538
-- when: 2023-11-14T18:58:30Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 12539
+- when: 2023-11-14T19:25:40Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Expand roadmap for education module epics
-- checksum: 3c0519c1818303c07c8b52000790a5c6dc31a096b576ede766d702dcfaa3caef
+- kind: test
+- message: Add integration tests for lead conversion with better error codes
+- checksum: c2cb2d7b74baebf9af0981bacc689e3ef9fc5bb2009390f8d9d9cfd82c645c69
