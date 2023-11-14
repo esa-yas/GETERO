@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12526
-- when: 2023-11-14T12:50:57Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 12527
+- when: 2023-11-14T13:26:40Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Normalize list DTO mappers across modules across packages
-- checksum: 94cce35c6a52baab32d2fc6bc5d7d504b3916e130a20fe0890c1824fe57072ba
+- kind: test
+- message: test: Add course enrollment integration coverage
+- checksum: 69585e0990c9dcdc1fd5f07d4cac1f232383ce90482de8fd0536d0ab190a7e1e
