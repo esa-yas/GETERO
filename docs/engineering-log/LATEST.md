@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12536
-- when: 2023-11-14T17:51:15Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 12537
+- when: 2023-11-14T18:07:04Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add sales pipeline and stage transitions behind feature flag
-- checksum: 60e1db6179ff846050abe6e3f6e350066bbd8b18b78e6588386eefe1e78696a9
+- kind: docs
+- message: docs: Add HR leave policy configuration guide for multi-tenant path
+- checksum: 7667219765200097e34283f35cf2f7060422dfc7f9ac757a93c970b301236056
