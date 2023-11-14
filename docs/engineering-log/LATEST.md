@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12520
-- when: 2023-11-14T09:48:08Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 12521
+- when: 2023-11-14T10:12:20Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add employment contract storage model
-- checksum: 2211633cec3297d9b1ece0e21986244004ff402762718353ee7ad910d3fd4d5c
+- kind: docs
+- message: Add HR leave policy configuration guide behind feature flag
+- checksum: ed21a09b3cd8b0d2941c7325fa03e05ef8834bbdce299f0f77b58a7076cd87d7
