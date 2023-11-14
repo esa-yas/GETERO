@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12533
-- when: 2023-11-14T16:16:26Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 12534
+- when: 2023-11-14T16:33:45Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: feat
-- message: Add exam and question bank models in API gateway
-- checksum: c31a2c291b444ee9b9ed3c4ae2dc416c043eea9bd5c932549db01023869d0d2d
+- kind: test
+- message: test: Add project kanban move regression tests in API gateway
+- checksum: 5b002c77c7b106179fa6f461e82e7bfdbae9139921fe56738fdf522ae3810144
