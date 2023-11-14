@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12519 / 37897
+Progress: 12520 / 37897
 
-- `2023-11-13T06:22:42Z` — **Kai Nakamura**: Add HR leave policy configuration guide
 - `2023-11-13T07:01:32Z` — **Sofia Park**: Update React Query defaults for stale times
 - `2023-11-13T08:22:07Z` — **Sofia Park**: perf: Batch notification inserts for burst events
 - `2023-11-13T08:56:28Z` — **Theo Martin**: feat: Add certificate issuance records behind feature flag
@@ -44,3 +43,4 @@ Progress: 12519 / 37897
 - `2023-11-14T06:40:55Z` — **Jonah Blake**: Add leave approval workflow tests
 - `2023-11-14T07:08:10Z` — **Priya Nair**: feat: Add certificate issuance records with better error codes
 - `2023-11-14T08:19:25Z` — **Kai Nakamura**: refactor: Extract project permission checks shared helper
+- `2023-11-14T09:48:08Z` — **Priya Nair**: feat: Add employment contract storage model

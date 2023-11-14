@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12519
-- when: 2023-11-14T08:19:25Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 12520
+- when: 2023-11-14T09:48:08Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Extract project permission checks shared helper
-- checksum: 436874788711518b644f500dd93fcf3641ecee4e72860f61ef5057ab52da7be5
+- kind: feat
+- message: feat: Add employment contract storage model
+- checksum: 2211633cec3297d9b1ece0e21986244004ff402762718353ee7ad910d3fd4d5c
