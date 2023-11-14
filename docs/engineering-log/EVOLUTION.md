@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12541 / 37897
+Progress: 12542 / 37897
 
-- `2023-11-13T15:26:17Z` — **Hannah Lind**: Align ESLint rules across packages for multi-tenant path
 - `2023-11-13T15:59:44Z` — **Marcus Webb**: docs: Document CRM pipeline stage contracts after incident review
 - `2023-11-13T16:01:38Z` — **Hannah Lind**: Fix attendance timezone boundary in API gateway
 - `2023-11-13T17:30:03Z` — **Theo Martin**: Bump Fastify and security-related plugins in API gateway
@@ -44,3 +43,4 @@ Progress: 12541 / 37897
 - `2023-11-14T19:25:40Z` — **Grace Osei**: Add integration tests for lead conversion with better error codes
 - `2023-11-14T19:45:11Z` — **Hannah Lind**: chore: Upgrade Prisma and regenerate client (#4540)
 - `2023-11-14T20:07:08Z` — **Theo Martin**: chore: Update React Query defaults for stale times (#4541)
+- `2023-11-14T20:42:03Z` — **Sofia Park**: Fix leave balance double-decrement behind feature flag
