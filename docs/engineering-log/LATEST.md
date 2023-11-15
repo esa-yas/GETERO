@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12555
-- when: 2023-11-15T08:59:58Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 12556
+- when: 2023-11-15T09:51:23Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix race condition in notification queue with better error codes
-- checksum: fa4a975829335ba651d46f6f53bc6cad1ba65317dd906e9599719f6bdba510d2
+- kind: refactor
+- message: refactor: Simplify LMS progress calculation pipeline
+- checksum: fe0d568cc54751387498e43290277d171276a3d8d7cecf2f3c06c0720998c5aa
