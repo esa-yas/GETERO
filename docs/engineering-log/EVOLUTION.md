@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12547 / 37897
+Progress: 12548 / 37897
 
-- `2023-11-13T19:42:10Z` — **Hannah Lind**: chore: Update React Query defaults for stale times
 - `2023-11-13T19:44:15Z` — **Amira Hassan**: chore: Update React Query defaults for stale times
 - `2023-11-13T20:15:29Z` — **Grace Osei**: perf: Batch notification inserts for burst events behind feature flag
 - `2023-11-13T20:32:20Z` — **Hannah Lind**: Align ESLint rules across packages (#4511)
@@ -44,3 +43,4 @@ Progress: 12547 / 37897
 - `2023-11-15T02:52:35Z` — **Riley Brooks**: Add course enrollment integration coverage
 - `2023-11-15T05:08:46Z` — **Leo Petrov**: Fix course enrollment capacity race
 - `2023-11-15T05:36:25Z` — **Riley Brooks**: feat: Add sprint planning entities for multi-tenant path
+- `2023-11-15T07:08:33Z` — **Kai Nakamura**: feat: Add file attachment metadata model after incident review
