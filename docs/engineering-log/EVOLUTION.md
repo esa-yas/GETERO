@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12571 / 37897
+Progress: 12572 / 37897
 
-- `2023-11-14T16:04:22Z` — **Jonah Blake**: Add skills taxonomy and employee skills in API gateway
 - `2023-11-14T16:16:26Z` — **Sofia Park**: Add exam and question bank models in API gateway
 - `2023-11-14T16:33:45Z` — **Marcus Webb**: test: Add project kanban move regression tests in API gateway
 - `2023-11-14T16:41:40Z` — **Marcus Webb**: fix: Fix sprint date validation when overlapping with better error codes
@@ -44,3 +43,4 @@ Progress: 12571 / 37897
 - `2023-11-15T16:29:51Z` — **Marcus Webb**: fix: Fix CRM search pagination total count with better error codes
 - `2023-11-15T16:51:02Z` — **Marcus Webb**: feat: Add lesson progress tracking
 - `2023-11-15T17:26:43Z` — **Jonah Blake**: Add employment contract storage model with better error codes
+- `2023-11-15T19:10:11Z` — **Sofia Park**: chore: Refresh seed data for demo organization after incident review
