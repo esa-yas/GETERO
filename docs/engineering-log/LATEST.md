@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12560
-- when: 2023-11-15T11:26:55Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 12561
+- when: 2023-11-15T12:00:32Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Add HR leave policy configuration guide across packages
-- checksum: a9d4bfc92df8b98aa9acf74335efe3aacb17e53ab3cc575da1a7decebcbf95de
+- kind: feat
+- message: Add time entry logging API with better error codes
+- checksum: c1d4c56bfb6172d2f77bd8e49aaec5932ac4bfa8c30cfe856802ec1e83909ac1
