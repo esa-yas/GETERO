@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12569 / 37897
+Progress: 12570 / 37897
 
-- `2023-11-14T15:03:02Z` — **Riley Brooks**: perf: Add covering indexes for task board queries
 - `2023-11-14T15:17:55Z` — **Riley Brooks**: Fix soft-deleted customers appearing in search across packages
 - `2023-11-14T16:04:22Z` — **Jonah Blake**: Add skills taxonomy and employee skills in API gateway
 - `2023-11-14T16:16:26Z` — **Sofia Park**: Add exam and question bank models in API gateway
@@ -44,3 +43,4 @@ Progress: 12569 / 37897
 - `2023-11-15T14:34:15Z` — **Hannah Lind**: Add employee goals and check-ins
 - `2023-11-15T16:15:57Z` — **Marcus Webb**: Simplify LMS progress calculation pipeline
 - `2023-11-15T16:29:51Z` — **Marcus Webb**: fix: Fix CRM search pagination total count with better error codes
+- `2023-11-15T16:51:02Z` — **Marcus Webb**: feat: Add lesson progress tracking
