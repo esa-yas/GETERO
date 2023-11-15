@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12550 / 37897
+Progress: 12551 / 37897
 
-- `2023-11-13T20:32:20Z` — **Hannah Lind**: Align ESLint rules across packages (#4511)
 - `2023-11-13T22:46:07Z` — **Ava Chen**: fix: Fix race condition in notification queue (#4512)
 - `2023-11-14T01:06:16Z` — **Sofia Park**: Fix race condition in notification queue
 - `2023-11-14T02:44:57Z` — **Leo Petrov**: security: Restrict role assignment to org admins for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 12550 / 37897
 - `2023-11-15T07:08:33Z` — **Kai Nakamura**: feat: Add file attachment metadata model after incident review
 - `2023-11-15T07:47:11Z` — **Noah Okonkwo**: Upgrade Prisma and regenerate client in API gateway
 - `2023-11-15T07:51:57Z` — **Amira Hassan**: feat: Add employee profile linked to users
+- `2023-11-15T08:07:13Z` — **Amira Hassan**: fix: Fix file upload MIME allowlist bypass
