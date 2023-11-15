@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12554
-- when: 2023-11-15T08:27:28Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 12555
+- when: 2023-11-15T08:59:58Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: security
-- message: security: Enforce tenant isolation on CRM list endpoints
-- checksum: 59846c9cebfa3e5d6246eda31eb8c75ff56c35fbe7e467c33d34b4d61cb6e76e
+- kind: fix
+- message: fix: Fix race condition in notification queue with better error codes
+- checksum: fa4a975829335ba651d46f6f53bc6cad1ba65317dd906e9599719f6bdba510d2

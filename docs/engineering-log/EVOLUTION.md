@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12554 / 37897
+Progress: 12555 / 37897
 
-- `2023-11-14T03:44:30Z` — **Jonah Blake**: fix: Fix course enrollment capacity race with better error codes
 - `2023-11-14T04:12:52Z` — **Riley Brooks**: Fix WebSocket reconnect storm on mobile networks with better error codes
 - `2023-11-14T06:40:55Z` — **Jonah Blake**: Add leave approval workflow tests
 - `2023-11-14T07:08:10Z` — **Priya Nair**: feat: Add certificate issuance records with better error codes
@@ -44,3 +43,4 @@ Progress: 12554 / 37897
 - `2023-11-15T08:22:03Z` — **Ava Chen**: Update React Query defaults for stale times
 - `2023-11-15T08:22:06Z` — **Riley Brooks**: feat: Add deal tracking activity timeline
 - `2023-11-15T08:27:28Z` — **Elena Rossi**: security: Enforce tenant isolation on CRM list endpoints
+- `2023-11-15T08:59:58Z` — **Kai Nakamura**: fix: Fix race condition in notification queue with better error codes
