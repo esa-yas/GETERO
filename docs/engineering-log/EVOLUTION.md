@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12572 / 37897
+Progress: 12573 / 37897
 
-- `2023-11-14T16:16:26Z` — **Sofia Park**: Add exam and question bank models in API gateway
 - `2023-11-14T16:33:45Z` — **Marcus Webb**: test: Add project kanban move regression tests in API gateway
 - `2023-11-14T16:41:40Z` — **Marcus Webb**: fix: Fix sprint date validation when overlapping with better error codes
 - `2023-11-14T17:51:15Z` — **Jonah Blake**: feat: Add sales pipeline and stage transitions behind feature flag
@@ -44,3 +43,4 @@ Progress: 12572 / 37897
 - `2023-11-15T16:51:02Z` — **Marcus Webb**: feat: Add lesson progress tracking
 - `2023-11-15T17:26:43Z` — **Jonah Blake**: Add employment contract storage model with better error codes
 - `2023-11-15T19:10:11Z` — **Sofia Park**: chore: Refresh seed data for demo organization after incident review
+- `2023-11-15T19:14:40Z` — **Ava Chen**: Add project kanban move regression tests behind feature flag
