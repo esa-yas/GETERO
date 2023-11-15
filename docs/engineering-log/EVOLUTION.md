@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12545 / 37897
+Progress: 12546 / 37897
 
-- `2023-11-13T18:23:25Z` — **Theo Martin**: Reorganize Fastify plugin registration order
 - `2023-11-13T18:39:24Z` — **Noah Okonkwo**: Add lesson progress tracking with better error codes
 - `2023-11-13T19:42:10Z` — **Hannah Lind**: chore: Update React Query defaults for stale times
 - `2023-11-13T19:44:15Z` — **Amira Hassan**: chore: Update React Query defaults for stale times
@@ -44,3 +43,4 @@ Progress: 12545 / 37897
 - `2023-11-14T21:51:13Z` — **Grace Osei**: Fix course enrollment capacity race after incident review
 - `2023-11-15T00:25:48Z` — **Diego Alvarez**: feat: Add webhook endpoint registration across packages
 - `2023-11-15T02:52:35Z` — **Riley Brooks**: Add course enrollment integration coverage
+- `2023-11-15T05:08:46Z` — **Leo Petrov**: Fix course enrollment capacity race

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12545
-- when: 2023-11-15T02:52:35Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 12546
+- when: 2023-11-15T05:08:46Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: test
-- message: Add course enrollment integration coverage
-- checksum: b05d478d39949386f0299a8076a8a33308ab8caef35ea6c61b0a1814318ef75b
+- kind: fix
+- message: Fix course enrollment capacity race
+- checksum: 04766dc7d07c49a183fcf81afaae66a54df681a7bfbc83b7f6de423798494e9f
