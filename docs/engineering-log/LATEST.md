@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12576
-- when: 2023-11-15T20:46:46Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 12577
+- when: 2023-11-15T21:05:27Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: perf
-- message: Add covering indexes for task board queries (#4576)
-- checksum: 8fd8b8f1aa04378df5f90e3c85ca67286825dff4cdebb7ceefa3e34390c7c811
+- kind: feat
+- message: feat: Add API key management for integrations for multi-tenant path
+- checksum: dcdf43d7c27384c864c706e413db970f79dee5c510316f3d30349d9c4eb69d29
