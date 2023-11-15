@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12543
-- when: 2023-11-14T21:51:13Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 12544
+- when: 2023-11-15T00:25:48Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix course enrollment capacity race after incident review
-- checksum: 50ea82356286b490c10ef208c4a70cfcf564829d722229637f50ce193fc93bcd
+- kind: feat
+- message: feat: Add webhook endpoint registration across packages
+- checksum: 05a8eb37acb7815753a4824e92f06868b64f6c3ef7b4e5f2d88516480cbf7315
