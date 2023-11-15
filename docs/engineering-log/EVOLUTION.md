@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12556 / 37897
+Progress: 12557 / 37897
 
-- `2023-11-14T06:40:55Z` — **Jonah Blake**: Add leave approval workflow tests
 - `2023-11-14T07:08:10Z` — **Priya Nair**: feat: Add certificate issuance records with better error codes
 - `2023-11-14T08:19:25Z` — **Kai Nakamura**: refactor: Extract project permission checks shared helper
 - `2023-11-14T09:48:08Z` — **Priya Nair**: feat: Add employment contract storage model
@@ -44,3 +43,4 @@ Progress: 12556 / 37897
 - `2023-11-15T08:27:28Z` — **Elena Rossi**: security: Enforce tenant isolation on CRM list endpoints
 - `2023-11-15T08:59:58Z` — **Kai Nakamura**: fix: Fix race condition in notification queue with better error codes
 - `2023-11-15T09:51:23Z` — **Sofia Park**: refactor: Simplify LMS progress calculation pipeline
+- `2023-11-15T10:15:43Z` — **Elena Rossi**: docs: Document CRM pipeline stage contracts for multi-tenant path
