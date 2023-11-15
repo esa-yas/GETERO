@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12559
-- when: 2023-11-15T11:18:36Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 12560
+- when: 2023-11-15T11:26:55Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix soft-deleted customers appearing in search across packages
-- checksum: 2126c3061e081f87112c4349282066c63db906c854956e7a1d67b6f255c2d627
+- kind: docs
+- message: docs: Add HR leave policy configuration guide across packages
+- checksum: a9d4bfc92df8b98aa9acf74335efe3aacb17e53ab3cc575da1a7decebcbf95de
