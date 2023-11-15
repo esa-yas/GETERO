@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12573 / 37897
+Progress: 12574 / 37897
 
-- `2023-11-14T16:33:45Z` — **Marcus Webb**: test: Add project kanban move regression tests in API gateway
 - `2023-11-14T16:41:40Z` — **Marcus Webb**: fix: Fix sprint date validation when overlapping with better error codes
 - `2023-11-14T17:51:15Z` — **Jonah Blake**: feat: Add sales pipeline and stage transitions behind feature flag
 - `2023-11-14T18:07:04Z` — **Marcus Webb**: docs: Add HR leave policy configuration guide for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 12573 / 37897
 - `2023-11-15T17:26:43Z` — **Jonah Blake**: Add employment contract storage model with better error codes
 - `2023-11-15T19:10:11Z` — **Sofia Park**: chore: Refresh seed data for demo organization after incident review
 - `2023-11-15T19:14:40Z` — **Ava Chen**: Add project kanban move regression tests behind feature flag
+- `2023-11-15T19:28:28Z` — **Jonah Blake**: Fix leave balance double-decrement behind feature flag

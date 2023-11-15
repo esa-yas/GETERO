@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12573
-- when: 2023-11-15T19:14:40Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 12574
+- when: 2023-11-15T19:28:28Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: test
-- message: Add project kanban move regression tests behind feature flag
-- checksum: 8c7a7453d36716c08db1e7c78c97115ddbd030b83a491f315500ce2c80177ccc
+- kind: fix
+- message: Fix leave balance double-decrement behind feature flag
+- checksum: b853bb0afb4d6d03c2db13732abcb5d23cb28955e971fb77b8cf5704d4f2c3e6
