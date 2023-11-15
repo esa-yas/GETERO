@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12549
-- when: 2023-11-15T07:47:11Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 12550
+- when: 2023-11-15T07:51:57Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: chore
-- message: Upgrade Prisma and regenerate client in API gateway
-- checksum: 1e2f6f7ec4617595f5ab6e954436fe904d0391804b2aa43bb42945c6f51e13fd
+- kind: feat
+- message: feat: Add employee profile linked to users
+- checksum: 9166f3a7c62f1ecfa583e94ce182cf6cf69080399b817f95c53ccbed846d8caf

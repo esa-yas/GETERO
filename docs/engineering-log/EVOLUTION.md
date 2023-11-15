@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12549 / 37897
+Progress: 12550 / 37897
 
-- `2023-11-13T20:15:29Z` — **Grace Osei**: perf: Batch notification inserts for burst events behind feature flag
 - `2023-11-13T20:32:20Z` — **Hannah Lind**: Align ESLint rules across packages (#4511)
 - `2023-11-13T22:46:07Z` — **Ava Chen**: fix: Fix race condition in notification queue (#4512)
 - `2023-11-14T01:06:16Z` — **Sofia Park**: Fix race condition in notification queue
@@ -44,3 +43,4 @@ Progress: 12549 / 37897
 - `2023-11-15T05:36:25Z` — **Riley Brooks**: feat: Add sprint planning entities for multi-tenant path
 - `2023-11-15T07:08:33Z` — **Kai Nakamura**: feat: Add file attachment metadata model after incident review
 - `2023-11-15T07:47:11Z` — **Noah Okonkwo**: Upgrade Prisma and regenerate client in API gateway
+- `2023-11-15T07:51:57Z` — **Amira Hassan**: feat: Add employee profile linked to users
