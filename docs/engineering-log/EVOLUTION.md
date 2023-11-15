@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12558 / 37897
+Progress: 12559 / 37897
 
-- `2023-11-14T08:19:25Z` — **Kai Nakamura**: refactor: Extract project permission checks shared helper
 - `2023-11-14T09:48:08Z` — **Priya Nair**: feat: Add employment contract storage model
 - `2023-11-14T10:12:20Z` — **Ava Chen**: Add HR leave policy configuration guide behind feature flag
 - `2023-11-14T11:19:21Z` — **Riley Brooks**: test: Add leave approval workflow tests with better error codes
@@ -44,3 +43,4 @@ Progress: 12558 / 37897
 - `2023-11-15T09:51:23Z` — **Sofia Park**: refactor: Simplify LMS progress calculation pipeline
 - `2023-11-15T10:15:43Z` — **Elena Rossi**: docs: Document CRM pipeline stage contracts for multi-tenant path
 - `2023-11-15T11:07:12Z` — **Elena Rossi**: Add lead capture and qualification workflow
+- `2023-11-15T11:18:36Z` — **Priya Nair**: Fix soft-deleted customers appearing in search across packages

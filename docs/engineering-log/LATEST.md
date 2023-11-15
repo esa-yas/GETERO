@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12558
-- when: 2023-11-15T11:07:12Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 12559
+- when: 2023-11-15T11:18:36Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: feat
-- message: Add lead capture and qualification workflow
-- checksum: 6bea9732dfce661ff19bfab4d6140dedfc068bacccbc6ebabfaabf575421887a
+- kind: fix
+- message: Fix soft-deleted customers appearing in search across packages
+- checksum: 2126c3061e081f87112c4349282066c63db906c854956e7a1d67b6f255c2d627
