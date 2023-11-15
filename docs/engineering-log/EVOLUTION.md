@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12562 / 37897
+Progress: 12563 / 37897
 
-- `2023-11-14T11:25:38Z` — **Theo Martin**: docs: Update API docs for project time entries (#4523)
 - `2023-11-14T12:04:30Z` — **Grace Osei**: chore: Upgrade Prisma and regenerate client with better error codes
 - `2023-11-14T12:25:09Z` — **Grace Osei**: feat: Add Kanban column configuration per project
 - `2023-11-14T12:50:57Z` — **Grace Osei**: refactor: Normalize list DTO mappers across modules across packages
@@ -44,3 +43,4 @@ Progress: 12562 / 37897
 - `2023-11-15T11:26:55Z` — **Leo Petrov**: docs: Add HR leave policy configuration guide across packages
 - `2023-11-15T12:00:32Z` — **Diego Alvarez**: Add time entry logging API with better error codes
 - `2023-11-15T12:20:37Z` — **Diego Alvarez**: Add deal tracking activity timeline in API gateway
+- `2023-11-15T12:32:37Z` — **Diego Alvarez**: Audit log permission grant/revoke events
