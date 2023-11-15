@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12567 / 37897
+Progress: 12568 / 37897
 
-- `2023-11-14T13:33:20Z` — **Hannah Lind**: test: Add integration tests for lead conversion behind feature flag
 - `2023-11-14T14:18:56Z` — **Diego Alvarez**: Fix exam attempt score rounding
 - `2023-11-14T15:03:02Z` — **Riley Brooks**: perf: Add covering indexes for task board queries
 - `2023-11-14T15:17:55Z` — **Riley Brooks**: Fix soft-deleted customers appearing in search across packages
@@ -44,3 +43,4 @@ Progress: 12567 / 37897
 - `2023-11-15T14:18:17Z` — **Riley Brooks**: Update React Query defaults for stale times for multi-tenant path
 - `2023-11-15T14:25:28Z` — **Kai Nakamura**: Add notification center scaffolding
 - `2023-11-15T14:34:15Z` — **Hannah Lind**: Add employee goals and check-ins
+- `2023-11-15T16:15:57Z` — **Marcus Webb**: Simplify LMS progress calculation pipeline

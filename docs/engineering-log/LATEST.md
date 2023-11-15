@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12567
-- when: 2023-11-15T14:34:15Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 12568
+- when: 2023-11-15T16:15:57Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: feat
-- message: Add employee goals and check-ins
-- checksum: ba07e53c2b8611281b9a80a1b4a9477e0f0f7d491067601e8200c0cdbc3606ee
+- kind: refactor
+- message: Simplify LMS progress calculation pipeline
+- checksum: 09764df23d9480af9a1cec56ac2649b245ae35b76d6de4e1da1e4c031f64da72
