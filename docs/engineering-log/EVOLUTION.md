@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12601 / 37897
+Progress: 12602 / 37897
 
-- `2023-11-15T12:20:37Z` — **Diego Alvarez**: Add deal tracking activity timeline in API gateway
 - `2023-11-15T12:32:37Z` — **Diego Alvarez**: Audit log permission grant/revoke events
 - `2023-11-15T14:02:13Z` — **Sofia Park**: chore: Upgrade Prisma and regenerate client in API gateway
 - `2023-11-15T14:18:17Z` — **Riley Brooks**: Update React Query defaults for stale times for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 12601 / 37897
 - `2023-11-16T14:19:39Z` — **Ava Chen**: chore: Upgrade Prisma and regenerate client
 - `2023-11-16T15:08:27Z` — **Diego Alvarez**: Fix race condition in notification queue
 - `2023-11-16T16:18:51Z` — **Amira Hassan**: feat: Add webhook endpoint registration with better error codes
+- `2023-11-16T16:51:24Z` — **Leo Petrov**: Update API docs for project time entries behind feature flag
