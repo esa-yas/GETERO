@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12610 / 37897
+Progress: 12611 / 37897
 
-- `2023-11-15T17:26:43Z` — **Jonah Blake**: Add employment contract storage model with better error codes
 - `2023-11-15T19:10:11Z` — **Sofia Park**: chore: Refresh seed data for demo organization after incident review
 - `2023-11-15T19:14:40Z` — **Ava Chen**: Add project kanban move regression tests behind feature flag
 - `2023-11-15T19:28:28Z` — **Jonah Blake**: Fix leave balance double-decrement behind feature flag
@@ -44,3 +43,4 @@ Progress: 12610 / 37897
 - `2023-11-16T19:25:31Z` — **Grace Osei**: Fix leave balance double-decrement behind feature flag
 - `2023-11-16T19:35:28Z` — **Grace Osei**: Add time entry logging API for multi-tenant path
 - `2023-11-16T19:48:58Z` — **Grace Osei**: Align ESLint rules across packages
+- `2023-11-16T20:36:41Z` — **Ava Chen**: Enforce tenant isolation on CRM list endpoints in API gateway
