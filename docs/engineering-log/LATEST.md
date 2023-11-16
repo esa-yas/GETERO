@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12597
-- when: 2023-11-16T13:37:41Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 12598
+- when: 2023-11-16T13:49:47Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: perf
-- message: Cache dashboard KPI partial aggregates for multi-tenant path
-- checksum: d928314739b37c56ad0fc5dbfeaf49ee6995d95a8565ba3a073cab8488002d2b
+- kind: fix
+- message: fix: Fix exam attempt score rounding after incident review
+- checksum: f7c2158bc9f25e1e7fa5b4e0cb5704d213d02189dc66e470a65a1d5798a26bdd
