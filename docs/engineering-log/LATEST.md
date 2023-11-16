@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12581
-- when: 2023-11-16T02:00:39Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 12582
+- when: 2023-11-16T06:39:18Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: chore
-- message: Refresh seed data for demo organization for multi-tenant path
-- checksum: fb39f8780738bd8a476115f24945f926c8a6f3f6c8851d7441389682fe2e7ae0
+- kind: feat
+- message: Add deal tracking activity timeline in API gateway
+- checksum: 96fc875271cf2805a2245ff131fb25425ec484e8fbc120257ab5bbef14701829
