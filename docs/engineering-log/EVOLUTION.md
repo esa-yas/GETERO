@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12587 / 37897
+Progress: 12588 / 37897
 
-- `2023-11-15T07:08:33Z` — **Kai Nakamura**: feat: Add file attachment metadata model after incident review
 - `2023-11-15T07:47:11Z` — **Noah Okonkwo**: Upgrade Prisma and regenerate client in API gateway
 - `2023-11-15T07:51:57Z` — **Amira Hassan**: feat: Add employee profile linked to users
 - `2023-11-15T08:07:13Z` — **Amira Hassan**: fix: Fix file upload MIME allowlist bypass
@@ -44,3 +43,4 @@ Progress: 12587 / 37897
 - `2023-11-16T09:13:17Z` — **Amira Hassan**: test: Add contract validation schema tests in API gateway
 - `2023-11-16T09:37:39Z` — **Ava Chen**: fix: Fix sprint date validation when overlapping across packages
 - `2023-11-16T09:43:37Z` — **Marcus Webb**: Fix leave balance double-decrement after incident review
+- `2023-11-16T10:14:15Z` — **Marcus Webb**: security: Restrict role assignment to org admins
