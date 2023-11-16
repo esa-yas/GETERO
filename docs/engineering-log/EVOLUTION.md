@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12590 / 37897
+Progress: 12591 / 37897
 
-- `2023-11-15T08:07:13Z` — **Amira Hassan**: fix: Fix file upload MIME allowlist bypass
 - `2023-11-15T08:22:03Z` — **Ava Chen**: Update React Query defaults for stale times
 - `2023-11-15T08:22:06Z` — **Riley Brooks**: feat: Add deal tracking activity timeline
 - `2023-11-15T08:27:28Z` — **Elena Rossi**: security: Enforce tenant isolation on CRM list endpoints
@@ -44,3 +43,4 @@ Progress: 12590 / 37897
 - `2023-11-16T10:14:15Z` — **Marcus Webb**: security: Restrict role assignment to org admins
 - `2023-11-16T11:10:51Z` — **Marcus Webb**: feat: Add performance review cycle entities after incident review
 - `2023-11-16T11:14:15Z` — **Marcus Webb**: test: Expand CRM customer search unit tests in API gateway
+- `2023-11-16T11:17:14Z` — **Marcus Webb**: test: Add project kanban move regression tests for multi-tenant path
