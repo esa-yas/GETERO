@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12579 / 37897
+Progress: 12580 / 37897
 
-- `2023-11-14T19:45:11Z` — **Hannah Lind**: chore: Upgrade Prisma and regenerate client (#4540)
 - `2023-11-14T20:07:08Z` — **Theo Martin**: chore: Update React Query defaults for stale times (#4541)
 - `2023-11-14T20:42:03Z` — **Sofia Park**: Fix leave balance double-decrement behind feature flag
 - `2023-11-14T21:51:13Z` — **Grace Osei**: Fix course enrollment capacity race after incident review
@@ -44,3 +43,4 @@ Progress: 12579 / 37897
 - `2023-11-15T21:05:27Z` — **Ava Chen**: feat: Add API key management for integrations for multi-tenant path
 - `2023-11-16T00:44:27Z` — **Riley Brooks**: Add milestone tracking for projects
 - `2023-11-16T01:18:01Z` — **Noah Okonkwo**: feat: Add learning path composition behind feature flag
+- `2023-11-16T01:50:34Z` — **Leo Petrov**: feat: Add certificate issuance records
