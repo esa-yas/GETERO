@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12582
-- when: 2023-11-16T06:39:18Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 12583
+- when: 2023-11-16T08:17:26Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: feat
-- message: Add deal tracking activity timeline in API gateway
-- checksum: 96fc875271cf2805a2245ff131fb25425ec484e8fbc120257ab5bbef14701829
+- kind: test
+- message: Add project kanban move regression tests across packages
+- checksum: 7ba55b89640ad4ba8920f18294cf3d354b60b903ddb18faa64acf866834eec69
