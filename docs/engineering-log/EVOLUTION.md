@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12580 / 37897
+Progress: 12581 / 37897
 
-- `2023-11-14T20:07:08Z` — **Theo Martin**: chore: Update React Query defaults for stale times (#4541)
 - `2023-11-14T20:42:03Z` — **Sofia Park**: Fix leave balance double-decrement behind feature flag
 - `2023-11-14T21:51:13Z` — **Grace Osei**: Fix course enrollment capacity race after incident review
 - `2023-11-15T00:25:48Z` — **Diego Alvarez**: feat: Add webhook endpoint registration across packages
@@ -44,3 +43,4 @@ Progress: 12580 / 37897
 - `2023-11-16T00:44:27Z` — **Riley Brooks**: Add milestone tracking for projects
 - `2023-11-16T01:18:01Z` — **Noah Okonkwo**: feat: Add learning path composition behind feature flag
 - `2023-11-16T01:50:34Z` — **Leo Petrov**: feat: Add certificate issuance records
+- `2023-11-16T02:00:39Z` — **Kai Nakamura**: Refresh seed data for demo organization for multi-tenant path

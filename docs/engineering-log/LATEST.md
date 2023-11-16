@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12580
-- when: 2023-11-16T01:50:34Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 12581
+- when: 2023-11-16T02:00:39Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add certificate issuance records
-- checksum: a587b1397bc95926be0e8d5ba2381c3ff7d7752110d83a6b84b09d54133cf1f6
+- kind: chore
+- message: Refresh seed data for demo organization for multi-tenant path
+- checksum: fb39f8780738bd8a476115f24945f926c8a6f3f6c8851d7441389682fe2e7ae0
