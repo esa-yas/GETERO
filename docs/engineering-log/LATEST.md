@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12593
-- when: 2023-11-16T11:37:50Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 12594
+- when: 2023-11-16T12:58:32Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add leave approval workflow tests after incident review
-- checksum: 62785db7bf88548261cdb0be8d6143469eb0f4fe4c0dd020e2472b2babefff19
+- kind: docs
+- message: docs: Document LMS certificate generation rules
+- checksum: 227f438ed142ab30c7594cffd1ef3327e62b7735b5aee137fdcfd7fe54ab485b
