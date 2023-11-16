@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12577 / 37897
+Progress: 12578 / 37897
 
-- `2023-11-14T18:58:30Z` — **Marcus Webb**: docs: Expand roadmap for education module epics
 - `2023-11-14T19:25:40Z` — **Grace Osei**: Add integration tests for lead conversion with better error codes
 - `2023-11-14T19:45:11Z` — **Hannah Lind**: chore: Upgrade Prisma and regenerate client (#4540)
 - `2023-11-14T20:07:08Z` — **Theo Martin**: chore: Update React Query defaults for stale times (#4541)
@@ -44,3 +43,4 @@ Progress: 12577 / 37897
 - `2023-11-15T20:40:25Z` — **Grace Osei**: fix: Fix CRM search pagination total count after incident review
 - `2023-11-15T20:46:46Z` — **Leo Petrov**: Add covering indexes for task board queries (#4576)
 - `2023-11-15T21:05:27Z` — **Ava Chen**: feat: Add API key management for integrations for multi-tenant path
+- `2023-11-16T00:44:27Z` — **Riley Brooks**: Add milestone tracking for projects
