@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12586
-- when: 2023-11-16T09:37:39Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 12587
+- when: 2023-11-16T09:43:37Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
 - kind: fix
-- message: fix: Fix sprint date validation when overlapping across packages
-- checksum: 49fe8f399f802978b07f887d6988470a3f3509086a0568cd75a6a132545a7bf1
+- message: Fix leave balance double-decrement after incident review
+- checksum: 997fe33636557a4a798007fe57345b65ee8f1d5ae507703228a31fd76acd9f4a
