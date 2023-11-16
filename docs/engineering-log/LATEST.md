@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12583
-- when: 2023-11-16T08:17:26Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 12584
+- when: 2023-11-16T09:10:34Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: test
-- message: Add project kanban move regression tests across packages
-- checksum: 7ba55b89640ad4ba8920f18294cf3d354b60b903ddb18faa64acf866834eec69
+- kind: fix
+- message: Fix sprint date validation when overlapping behind feature flag
+- checksum: 4636e688238099bb11984592e5cca4a352cfeadb6bd1575639b0c16f0bf44647
