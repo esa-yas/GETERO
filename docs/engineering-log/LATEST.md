@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12585
-- when: 2023-11-16T09:13:17Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 12586
+- when: 2023-11-16T09:37:39Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add contract validation schema tests in API gateway
-- checksum: 03119eb137a86701fabd2fe7ad97194a41c55be473ce97bf71153cede04d5472
+- kind: fix
+- message: fix: Fix sprint date validation when overlapping across packages
+- checksum: 49fe8f399f802978b07f887d6988470a3f3509086a0568cd75a6a132545a7bf1
