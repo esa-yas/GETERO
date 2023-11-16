@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12604 / 37897
+Progress: 12605 / 37897
 
-- `2023-11-15T14:18:17Z` — **Riley Brooks**: Update React Query defaults for stale times for multi-tenant path
 - `2023-11-15T14:25:28Z` — **Kai Nakamura**: Add notification center scaffolding
 - `2023-11-15T14:34:15Z` — **Hannah Lind**: Add employee goals and check-ins
 - `2023-11-15T16:15:57Z` — **Marcus Webb**: Simplify LMS progress calculation pipeline
@@ -44,3 +43,4 @@ Progress: 12604 / 37897
 - `2023-11-16T16:51:24Z` — **Leo Petrov**: Update API docs for project time entries behind feature flag
 - `2023-11-16T17:48:19Z` — **Hannah Lind**: Expand roadmap for education module epics
 - `2023-11-16T18:20:09Z` — **Noah Okonkwo**: Add certificate issuance records across packages
+- `2023-11-16T18:23:01Z` — **Marcus Webb**: test: Expand CRM customer search unit tests across packages

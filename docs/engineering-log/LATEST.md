@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12604
-- when: 2023-11-16T18:20:09Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 12605
+- when: 2023-11-16T18:23:01Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: feat
-- message: Add certificate issuance records across packages
-- checksum: 21ce3e8ac03661206399e4ad5c8ea2fcda0e795582dd809062a5c722e6ca7932
+- kind: test
+- message: test: Expand CRM customer search unit tests across packages
+- checksum: e9b1601ac8a7d4e1fdfe359d721ed70b69fe3d34e988d8a16103633f077d6cca
