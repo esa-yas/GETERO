@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12592 / 37897
+Progress: 12593 / 37897
 
-- `2023-11-15T08:22:06Z` — **Riley Brooks**: feat: Add deal tracking activity timeline
 - `2023-11-15T08:27:28Z` — **Elena Rossi**: security: Enforce tenant isolation on CRM list endpoints
 - `2023-11-15T08:59:58Z` — **Kai Nakamura**: fix: Fix race condition in notification queue with better error codes
 - `2023-11-15T09:51:23Z` — **Sofia Park**: refactor: Simplify LMS progress calculation pipeline
@@ -44,3 +43,4 @@ Progress: 12592 / 37897
 - `2023-11-16T11:14:15Z` — **Marcus Webb**: test: Expand CRM customer search unit tests in API gateway
 - `2023-11-16T11:17:14Z` — **Marcus Webb**: test: Add project kanban move regression tests for multi-tenant path
 - `2023-11-16T11:33:05Z` — **Elena Rossi**: Add Kanban column configuration per project across packages
+- `2023-11-16T11:37:50Z` — **Theo Martin**: test: Add leave approval workflow tests after incident review

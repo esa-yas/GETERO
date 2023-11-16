@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12592
-- when: 2023-11-16T11:33:05Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 12593
+- when: 2023-11-16T11:37:50Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: feat
-- message: Add Kanban column configuration per project across packages
-- checksum: 3a617e5b4737dc38dbfac456428ebfdf258dd043a17fb5c11ad54ec613b248e5
+- kind: test
+- message: test: Add leave approval workflow tests after incident review
+- checksum: 62785db7bf88548261cdb0be8d6143469eb0f4fe4c0dd020e2472b2babefff19
