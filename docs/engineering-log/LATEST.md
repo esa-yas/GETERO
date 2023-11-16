@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12607
-- when: 2023-11-16T18:57:17Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 12608
+- when: 2023-11-16T19:25:31Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Refactor CRM repositories for tenant scoping after incident review
-- checksum: 8141eb070184eb229fa559de1e54c897ff27c3928c22ffc4462c51a6c7f7b10f
+- kind: fix
+- message: Fix leave balance double-decrement behind feature flag
+- checksum: eed1dea810a9bef936985d4f39f9246b4780311f4546f3672288fca74a9e402a
