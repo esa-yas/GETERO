@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12594 / 37897
+Progress: 12595 / 37897
 
-- `2023-11-15T08:59:58Z` — **Kai Nakamura**: fix: Fix race condition in notification queue with better error codes
 - `2023-11-15T09:51:23Z` — **Sofia Park**: refactor: Simplify LMS progress calculation pipeline
 - `2023-11-15T10:15:43Z` — **Elena Rossi**: docs: Document CRM pipeline stage contracts for multi-tenant path
 - `2023-11-15T11:07:12Z` — **Elena Rossi**: Add lead capture and qualification workflow
@@ -44,3 +43,4 @@ Progress: 12594 / 37897
 - `2023-11-16T11:33:05Z` — **Elena Rossi**: Add Kanban column configuration per project across packages
 - `2023-11-16T11:37:50Z` — **Theo Martin**: test: Add leave approval workflow tests after incident review
 - `2023-11-16T12:58:32Z` — **Marcus Webb**: docs: Document LMS certificate generation rules
+- `2023-11-16T13:18:21Z` — **Ava Chen**: Fix exam attempt score rounding across packages
