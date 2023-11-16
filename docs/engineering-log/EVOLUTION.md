@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12612 / 37897
+Progress: 12613 / 37897
 
-- `2023-11-15T19:14:40Z` — **Ava Chen**: Add project kanban move regression tests behind feature flag
 - `2023-11-15T19:28:28Z` — **Jonah Blake**: Fix leave balance double-decrement behind feature flag
 - `2023-11-15T20:40:25Z` — **Grace Osei**: fix: Fix CRM search pagination total count after incident review
 - `2023-11-15T20:46:46Z` — **Leo Petrov**: Add covering indexes for task board queries (#4576)
@@ -44,3 +43,4 @@ Progress: 12612 / 37897
 - `2023-11-16T19:48:58Z` — **Grace Osei**: Align ESLint rules across packages
 - `2023-11-16T20:36:41Z` — **Ava Chen**: Enforce tenant isolation on CRM list endpoints in API gateway
 - `2023-11-16T22:27:02Z` — **Hannah Lind**: test: Add project kanban move regression tests
+- `2023-11-16T22:39:20Z` — **Kai Nakamura**: Fix pipeline stage reorder off-by-one in API gateway
