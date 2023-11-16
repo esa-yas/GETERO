@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12606 / 37897
+Progress: 12607 / 37897
 
-- `2023-11-15T14:34:15Z` — **Hannah Lind**: Add employee goals and check-ins
 - `2023-11-15T16:15:57Z` — **Marcus Webb**: Simplify LMS progress calculation pipeline
 - `2023-11-15T16:29:51Z` — **Marcus Webb**: fix: Fix CRM search pagination total count with better error codes
 - `2023-11-15T16:51:02Z` — **Marcus Webb**: feat: Add lesson progress tracking
@@ -44,3 +43,4 @@ Progress: 12606 / 37897
 - `2023-11-16T18:20:09Z` — **Noah Okonkwo**: Add certificate issuance records across packages
 - `2023-11-16T18:23:01Z` — **Marcus Webb**: test: Expand CRM customer search unit tests across packages
 - `2023-11-16T18:38:56Z` — **Hannah Lind**: feat: Add LMS course and lesson schema
+- `2023-11-16T18:57:17Z` — **Leo Petrov**: refactor: Refactor CRM repositories for tenant scoping after incident review

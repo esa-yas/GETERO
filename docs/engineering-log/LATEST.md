@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12606
-- when: 2023-11-16T18:38:56Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 12607
+- when: 2023-11-16T18:57:17Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add LMS course and lesson schema
-- checksum: 98e7987e5cab23d20a4190f523f3654bdfda837c1dfcfc4f9975a6c5d9535073
+- kind: refactor
+- message: refactor: Refactor CRM repositories for tenant scoping after incident review
+- checksum: 8141eb070184eb229fa559de1e54c897ff27c3928c22ffc4462c51a6c7f7b10f
