@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12644 / 37897
+Progress: 12645 / 37897
 
-- `2023-11-16T18:23:01Z` — **Marcus Webb**: test: Expand CRM customer search unit tests across packages
 - `2023-11-16T18:38:56Z` — **Hannah Lind**: feat: Add LMS course and lesson schema
 - `2023-11-16T18:57:17Z` — **Leo Petrov**: refactor: Refactor CRM repositories for tenant scoping after incident review
 - `2023-11-16T19:25:31Z` — **Grace Osei**: Fix leave balance double-decrement behind feature flag
@@ -44,3 +43,4 @@ Progress: 12644 / 37897
 - `2023-11-17T18:54:49Z` — **Noah Okonkwo**: Add assignment submission flow with better error codes
 - `2023-11-17T20:24:05Z` — **Amira Hassan**: Add leave approval workflow tests across packages
 - `2023-11-17T20:26:13Z` — **Jonah Blake**: Add contract validation schema tests (#4644)
+- `2023-11-17T20:54:16Z` — **Sofia Park**: feat: Add API key management for integrations in API gateway

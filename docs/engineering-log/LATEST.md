@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12644
-- when: 2023-11-17T20:26:13Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 12645
+- when: 2023-11-17T20:54:16Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: test
-- message: Add contract validation schema tests (#4644)
-- checksum: 801ec5e6f775602a8213d504a1c5d9801ee43e51c9724c8d430d30e2d8f93e0a
+- kind: feat
+- message: feat: Add API key management for integrations in API gateway
+- checksum: fe3fc1c50ec5aae31295d4f5b0786764d08494b8a157855a13fde3b3f29aed8c
