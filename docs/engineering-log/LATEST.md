@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12641
-- when: 2023-11-17T17:19:52Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 12642
+- when: 2023-11-17T18:54:49Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix attendance timezone boundary
-- checksum: 2ca50bf0f54f9f1e839c2b715a48a9c8e881ad20129eb753cef95ca1ac9992bb
+- kind: feat
+- message: Add assignment submission flow with better error codes
+- checksum: ccf43fce02eeef260b4a18f77221ca245cf77205bcd2b2e1beeed9db4e9626d4

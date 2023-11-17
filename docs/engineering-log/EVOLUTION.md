@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12641 / 37897
+Progress: 12642 / 37897
 
-- `2023-11-16T16:51:24Z` — **Leo Petrov**: Update API docs for project time entries behind feature flag
 - `2023-11-16T17:48:19Z` — **Hannah Lind**: Expand roadmap for education module epics
 - `2023-11-16T18:20:09Z` — **Noah Okonkwo**: Add certificate issuance records across packages
 - `2023-11-16T18:23:01Z` — **Marcus Webb**: test: Expand CRM customer search unit tests across packages
@@ -44,3 +43,4 @@ Progress: 12641 / 37897
 - `2023-11-17T15:24:08Z` — **Leo Petrov**: security: Enforce tenant isolation on CRM list endpoints (#4639)
 - `2023-11-17T16:20:04Z` — **Elena Rossi**: feat: Add task comments and mentions across packages
 - `2023-11-17T17:19:52Z` — **Leo Petrov**: Fix attendance timezone boundary
+- `2023-11-17T18:54:49Z` — **Noah Okonkwo**: Add assignment submission flow with better error codes
