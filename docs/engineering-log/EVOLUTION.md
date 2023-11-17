@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12631 / 37897
+Progress: 12632 / 37897
 
-- `2023-11-16T11:33:05Z` — **Elena Rossi**: Add Kanban column configuration per project across packages
 - `2023-11-16T11:37:50Z` — **Theo Martin**: test: Add leave approval workflow tests after incident review
 - `2023-11-16T12:58:32Z` — **Marcus Webb**: docs: Document LMS certificate generation rules
 - `2023-11-16T13:18:21Z` — **Ava Chen**: Fix exam attempt score rounding across packages
@@ -44,3 +43,4 @@ Progress: 12631 / 37897
 - `2023-11-17T11:55:02Z` — **Marcus Webb**: fix: Fix WebSocket reconnect storm on mobile networks
 - `2023-11-17T11:59:53Z` — **Riley Brooks**: security: Validate webhook secret length requirements
 - `2023-11-17T12:00:32Z` — **Leo Petrov**: Add file attachment metadata model
+- `2023-11-17T12:15:28Z` — **Leo Petrov**: Fix leave balance double-decrement after incident review
