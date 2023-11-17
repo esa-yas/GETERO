@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12624
-- when: 2023-11-17T08:25:06Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 12625
+- when: 2023-11-17T09:18:06Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: chore
-- message: Align ESLint rules across packages
-- checksum: f29c5fe4a4eeffde72874aa28dca14ff1c7f3d1cd1ad32a1e3dc64da06937811
+- kind: security
+- message: security: Enforce tenant isolation on CRM list endpoints for multi-tenant path
+- checksum: 945f98b1e1758bfb723cefac64d82dcb0f4ebc462fc8378ae737e0fb262c361c
