@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12640
-- when: 2023-11-17T16:20:04Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 12641
+- when: 2023-11-17T17:19:52Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add task comments and mentions across packages
-- checksum: bc0653b3ca7c320d57969cdd0c68a62f23117120e4a3b4e21b5dfb87a51463a3
+- kind: fix
+- message: Fix attendance timezone boundary
+- checksum: 2ca50bf0f54f9f1e839c2b715a48a9c8e881ad20129eb753cef95ca1ac9992bb
