@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12620
-- when: 2023-11-17T07:09:02Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 12621
+- when: 2023-11-17T07:42:49Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix soft-deleted customers appearing in search
-- checksum: 43ee87569c71fc25e2f9d7e47fff7dece3c42f5a1663411fce731c677a2dbf3d
+- kind: test
+- message: test: Add project kanban move regression tests across packages
+- checksum: c6ab0f2f65e5f4f5577c5ca65cfeade79bbe144afd858ebc0d290f9dcc4326ce
