@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12639
-- when: 2023-11-17T15:24:08Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 12640
+- when: 2023-11-17T16:20:04Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: security
-- message: security: Enforce tenant isolation on CRM list endpoints (#4639)
-- checksum: 53e0ce2c53f428049158065723d18fb917a031377c9104779bfe4d73aaabafb7
+- kind: feat
+- message: feat: Add task comments and mentions across packages
+- checksum: bc0653b3ca7c320d57969cdd0c68a62f23117120e4a3b4e21b5dfb87a51463a3
