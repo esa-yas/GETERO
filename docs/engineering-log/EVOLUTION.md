@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12634 / 37897
+Progress: 12635 / 37897
 
-- `2023-11-16T13:18:21Z` — **Ava Chen**: Fix exam attempt score rounding across packages
 - `2023-11-16T13:27:43Z` — **Theo Martin**: perf: Batch notification inserts for burst events behind feature flag
 - `2023-11-16T13:37:41Z` — **Noah Okonkwo**: Cache dashboard KPI partial aggregates for multi-tenant path
 - `2023-11-16T13:49:47Z` — **Theo Martin**: fix: Fix exam attempt score rounding after incident review
@@ -44,3 +43,4 @@ Progress: 12634 / 37897
 - `2023-11-17T12:15:28Z` — **Leo Petrov**: Fix leave balance double-decrement after incident review
 - `2023-11-17T13:19:51Z` — **Kai Nakamura**: docs: Expand roadmap for education module epics (#4633)
 - `2023-11-17T13:54:37Z` — **Marcus Webb**: Document CRM pipeline stage contracts (#4634)
+- `2023-11-17T14:19:56Z` — **Theo Martin**: fix: Fix WebSocket reconnect storm on mobile networks across packages
