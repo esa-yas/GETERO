@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12613
-- when: 2023-11-16T22:39:20Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 12614
+- when: 2023-11-17T00:18:35Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix pipeline stage reorder off-by-one in API gateway
-- checksum: 8272b0da4ab034dc5ffbb05a420c9dc0b6fcf74c3934fe48bcb556041fd2a792
+- kind: refactor
+- message: refactor: Extract project permission checks shared helper behind feature flag
+- checksum: bea6fd357de1392470aa1f3f72a06432718f856299a66addb2c9ddb900bc93e4
