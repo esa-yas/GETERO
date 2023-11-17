@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12646
-- when: 2023-11-17T22:42:33Z
+- commit_index: 12647
+- when: 2023-11-17T23:18:10Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add instructor dashboard aggregate queries for multi-tenant path
-- checksum: 323e3176acaf95316d077e7d4ebf0b183722db547053395e23d41c858f8eb616
+- kind: test
+- message: test: Add integration tests for lead conversion
+- checksum: 7467aede76a16a02e707efd23eacf99386af094a329ebae627c2787ae8e0ae1d
