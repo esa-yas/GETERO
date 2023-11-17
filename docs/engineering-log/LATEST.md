@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12614
-- when: 2023-11-17T00:18:35Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 12615
+- when: 2023-11-17T02:43:57Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Extract project permission checks shared helper behind feature flag
-- checksum: bea6fd357de1392470aa1f3f72a06432718f856299a66addb2c9ddb900bc93e4
+- kind: chore
+- message: chore: Upgrade Prisma and regenerate client
+- checksum: 7a5a200fe079e753196165c46fa9c73844d167665940a3e0c9cc4a7d5a819fd7
