@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12626
-- when: 2023-11-17T09:38:06Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 12627
+- when: 2023-11-17T10:29:40Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
 - kind: feat
-- message: Add leave request approval workflow for multi-tenant path
-- checksum: ff369b3c08d69e1fdea4b84d76cfa2ff48c41fd7d1c1c138039ba2cb81e6ee99
+- message: Add employee profile linked to users
+- checksum: a334f798d4b98493370cd4b7f4850216604736f2f80a8aa569e9ecfcb6c3deed
