@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12642
-- when: 2023-11-17T18:54:49Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 12643
+- when: 2023-11-17T20:24:05Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: feat
-- message: Add assignment submission flow with better error codes
-- checksum: ccf43fce02eeef260b4a18f77221ca245cf77205bcd2b2e1beeed9db4e9626d4
+- kind: test
+- message: Add leave approval workflow tests across packages
+- checksum: 2629b02b18126c20b863a205769f1a541d342ea06b13fa262eee7a4783ff4985
