@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12621
-- when: 2023-11-17T07:42:49Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 12622
+- when: 2023-11-17T07:46:36Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add project kanban move regression tests across packages
-- checksum: c6ab0f2f65e5f4f5577c5ca65cfeade79bbe144afd858ebc0d290f9dcc4326ce
+- kind: feat
+- message: feat: Add webhook endpoint registration with better error codes
+- checksum: a279ed25da79d1ba145601a885d4055a92edd349482e514658aaf020be2f55af
