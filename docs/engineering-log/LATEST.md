@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12632
-- when: 2023-11-17T12:15:28Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 12633
+- when: 2023-11-17T13:19:51Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix leave balance double-decrement after incident review
-- checksum: c3d44c7ccff1db47dec068b50b0b2744886b1847937c3fa30c4bda823812ab81
+- kind: docs
+- message: docs: Expand roadmap for education module epics (#4633)
+- checksum: 668df4230a6a23b0f0323940fa671705b597d74231cd69f143075c653ebff21a
