@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12627 / 37897
+Progress: 12628 / 37897
 
-- `2023-11-16T10:14:15Z` — **Marcus Webb**: security: Restrict role assignment to org admins
 - `2023-11-16T11:10:51Z` — **Marcus Webb**: feat: Add performance review cycle entities after incident review
 - `2023-11-16T11:14:15Z` — **Marcus Webb**: test: Expand CRM customer search unit tests in API gateway
 - `2023-11-16T11:17:14Z` — **Marcus Webb**: test: Add project kanban move regression tests for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 12627 / 37897
 - `2023-11-17T09:18:06Z` — **Noah Okonkwo**: security: Enforce tenant isolation on CRM list endpoints for multi-tenant path
 - `2023-11-17T09:38:06Z` — **Noah Okonkwo**: Add leave request approval workflow for multi-tenant path
 - `2023-11-17T10:29:40Z` — **Leo Petrov**: Add employee profile linked to users
+- `2023-11-17T11:13:48Z` — **Ava Chen**: fix: Fix leave balance double-decrement in API gateway
