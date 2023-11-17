@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12617 / 37897
+Progress: 12618 / 37897
 
-- `2023-11-16T00:44:27Z` — **Riley Brooks**: Add milestone tracking for projects
 - `2023-11-16T01:18:01Z` — **Noah Okonkwo**: feat: Add learning path composition behind feature flag
 - `2023-11-16T01:50:34Z` — **Leo Petrov**: feat: Add certificate issuance records
 - `2023-11-16T02:00:39Z` — **Kai Nakamura**: Refresh seed data for demo organization for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 12617 / 37897
 - `2023-11-17T02:43:57Z` — **Diego Alvarez**: chore: Upgrade Prisma and regenerate client
 - `2023-11-17T02:44:28Z` — **Hannah Lind**: test: Add leave approval workflow tests (#4616)
 - `2023-11-17T03:16:44Z` — **Jonah Blake**: Add lead capture and qualification workflow with better error codes
+- `2023-11-17T06:05:15Z` — **Jonah Blake**: docs: Document CRM pipeline stage contracts behind feature flag

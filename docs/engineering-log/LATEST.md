@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12617
-- when: 2023-11-17T03:16:44Z
+- commit_index: 12618
+- when: 2023-11-17T06:05:15Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: feat
-- message: Add lead capture and qualification workflow with better error codes
-- checksum: a101556017ad017242c914e29953a9cc982858e366ecccdb9f6facb407264679
+- kind: docs
+- message: docs: Document CRM pipeline stage contracts behind feature flag
+- checksum: ae382a876f57a91eff80ec81b138ccdbf375a86f6a45fb3d7ddde42b1aa15e0d
