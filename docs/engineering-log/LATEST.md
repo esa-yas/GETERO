@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12635
-- when: 2023-11-17T14:19:56Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 12636
+- when: 2023-11-17T14:20:04Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix WebSocket reconnect storm on mobile networks across packages
-- checksum: 0ebd69c9f5e7545d4d987e39fab30ae65769fad384a294eb24e3de2ffbb05760
+- kind: perf
+- message: Optimize customer search query performance behind feature flag
+- checksum: 5dffaf86b3a7eaa13f93ee0b3bdeb9e358cd999a6aca49d228c12b3518ff12b7
