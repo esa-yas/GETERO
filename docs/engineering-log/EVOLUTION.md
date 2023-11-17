@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12633 / 37897
+Progress: 12634 / 37897
 
-- `2023-11-16T12:58:32Z` — **Marcus Webb**: docs: Document LMS certificate generation rules
 - `2023-11-16T13:18:21Z` — **Ava Chen**: Fix exam attempt score rounding across packages
 - `2023-11-16T13:27:43Z` — **Theo Martin**: perf: Batch notification inserts for burst events behind feature flag
 - `2023-11-16T13:37:41Z` — **Noah Okonkwo**: Cache dashboard KPI partial aggregates for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 12633 / 37897
 - `2023-11-17T12:00:32Z` — **Leo Petrov**: Add file attachment metadata model
 - `2023-11-17T12:15:28Z` — **Leo Petrov**: Fix leave balance double-decrement after incident review
 - `2023-11-17T13:19:51Z` — **Kai Nakamura**: docs: Expand roadmap for education module epics (#4633)
+- `2023-11-17T13:54:37Z` — **Marcus Webb**: Document CRM pipeline stage contracts (#4634)
