@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12645
-- when: 2023-11-17T20:54:16Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 12646
+- when: 2023-11-17T22:42:33Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add API key management for integrations in API gateway
-- checksum: fe3fc1c50ec5aae31295d4f5b0786764d08494b8a157855a13fde3b3f29aed8c
+- message: feat: Add instructor dashboard aggregate queries for multi-tenant path
+- checksum: 323e3176acaf95316d077e7d4ebf0b183722db547053395e23d41c858f8eb616
