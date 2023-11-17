@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12625 / 37897
+Progress: 12626 / 37897
 
-- `2023-11-16T09:37:39Z` — **Ava Chen**: fix: Fix sprint date validation when overlapping across packages
 - `2023-11-16T09:43:37Z` — **Marcus Webb**: Fix leave balance double-decrement after incident review
 - `2023-11-16T10:14:15Z` — **Marcus Webb**: security: Restrict role assignment to org admins
 - `2023-11-16T11:10:51Z` — **Marcus Webb**: feat: Add performance review cycle entities after incident review
@@ -44,3 +43,4 @@ Progress: 12625 / 37897
 - `2023-11-17T08:15:29Z` — **Leo Petrov**: Add opportunity amount forecasting fields (#4623)
 - `2023-11-17T08:25:06Z` — **Marcus Webb**: Align ESLint rules across packages
 - `2023-11-17T09:18:06Z` — **Noah Okonkwo**: security: Enforce tenant isolation on CRM list endpoints for multi-tenant path
+- `2023-11-17T09:38:06Z` — **Noah Okonkwo**: Add leave request approval workflow for multi-tenant path
