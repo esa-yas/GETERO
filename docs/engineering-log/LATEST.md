@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12619
-- when: 2023-11-17T07:07:02Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 12620
+- when: 2023-11-17T07:09:02Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add contract validation schema tests
-- checksum: 2837020a42c4ac83a2b437b38c3b85323597b59a174cb323f232b673ab36e9fa
+- kind: fix
+- message: Fix soft-deleted customers appearing in search
+- checksum: 43ee87569c71fc25e2f9d7e47fff7dece3c42f5a1663411fce731c677a2dbf3d
