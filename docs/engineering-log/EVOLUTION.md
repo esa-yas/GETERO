@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12653 / 37897
+Progress: 12654 / 37897
 
-- `2023-11-17T00:18:35Z` — **Jonah Blake**: refactor: Extract project permission checks shared helper behind feature flag
 - `2023-11-17T02:43:57Z` — **Diego Alvarez**: chore: Upgrade Prisma and regenerate client
 - `2023-11-17T02:44:28Z` — **Hannah Lind**: test: Add leave approval workflow tests (#4616)
 - `2023-11-17T03:16:44Z` — **Jonah Blake**: Add lead capture and qualification workflow with better error codes
@@ -44,3 +43,4 @@ Progress: 12653 / 37897
 - `2023-11-18T10:01:45Z` — **Jonah Blake**: refactor: Simplify LMS progress calculation pipeline in API gateway
 - `2023-11-18T10:07:10Z` — **Hannah Lind**: Fix file upload MIME allowlist bypass
 - `2023-11-18T12:51:31Z` — **Riley Brooks**: Add customer communication history notes
+- `2023-11-18T14:51:34Z` — **Jonah Blake**: Fix file upload MIME allowlist bypass with better error codes
