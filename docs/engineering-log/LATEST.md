@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12652
-- when: 2023-11-18T10:07:10Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 12653
+- when: 2023-11-18T12:51:31Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix file upload MIME allowlist bypass
-- checksum: dfb8daeda8333237481bc6d6102c69da53d057e7b6426f444dd40dd50de49ab6
+- kind: feat
+- message: Add customer communication history notes
+- checksum: 2882d56bc533a18819671cf0af157fa5f0a2a435689f9e9e05d0e2fb16f69be5
