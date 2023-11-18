@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12655
-- when: 2023-11-18T15:43:23Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 12656
+- when: 2023-11-18T15:47:23Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Extract project permission checks shared helper for multi-tenant path
-- checksum: 962034e7c46ebcfe03f02fadbc8f0aff7b16f71cc9ad70c0efc694eeb44d74d6
+- kind: docs
+- message: docs: Expand roadmap for education module epics
+- checksum: d36f11a093fd2f2dde22398d6d9e3dd38d157129f5553879bdebb3780d8c447b

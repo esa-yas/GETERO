@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12655 / 37897
+Progress: 12656 / 37897
 
-- `2023-11-17T02:44:28Z` — **Hannah Lind**: test: Add leave approval workflow tests (#4616)
 - `2023-11-17T03:16:44Z` — **Jonah Blake**: Add lead capture and qualification workflow with better error codes
 - `2023-11-17T06:05:15Z` — **Jonah Blake**: docs: Document CRM pipeline stage contracts behind feature flag
 - `2023-11-17T07:07:02Z` — **Riley Brooks**: test: Add contract validation schema tests
@@ -44,3 +43,4 @@ Progress: 12655 / 37897
 - `2023-11-18T12:51:31Z` — **Riley Brooks**: Add customer communication history notes
 - `2023-11-18T14:51:34Z` — **Jonah Blake**: Fix file upload MIME allowlist bypass with better error codes
 - `2023-11-18T15:43:23Z` — **Amira Hassan**: refactor: Extract project permission checks shared helper for multi-tenant path
+- `2023-11-18T15:47:23Z` — **Diego Alvarez**: docs: Expand roadmap for education module epics
