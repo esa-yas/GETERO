@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12649
-- when: 2023-11-18T06:01:30Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 12650
+- when: 2023-11-18T07:37:09Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix attendance timezone boundary (#4649)
-- checksum: b0d9d7229ec8c402397e62ee7493c4673b3c88b1ddff91727ce4c861bd7a2583
+- kind: test
+- message: test: Add integration tests for lead conversion across packages
+- checksum: 11c4bbf6286d29784f61682fcadfac072d58cb8627f88540dcae9e7309983f6d
