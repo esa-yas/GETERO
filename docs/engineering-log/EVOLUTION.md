@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12647 / 37897
+Progress: 12648 / 37897
 
-- `2023-11-16T19:25:31Z` — **Grace Osei**: Fix leave balance double-decrement behind feature flag
 - `2023-11-16T19:35:28Z` — **Grace Osei**: Add time entry logging API for multi-tenant path
 - `2023-11-16T19:48:58Z` — **Grace Osei**: Align ESLint rules across packages
 - `2023-11-16T20:36:41Z` — **Ava Chen**: Enforce tenant isolation on CRM list endpoints in API gateway
@@ -44,3 +43,4 @@ Progress: 12647 / 37897
 - `2023-11-17T20:54:16Z` — **Sofia Park**: feat: Add API key management for integrations in API gateway
 - `2023-11-17T22:42:33Z` — **Amira Hassan**: feat: Add instructor dashboard aggregate queries for multi-tenant path
 - `2023-11-17T23:18:10Z` — **Amira Hassan**: test: Add integration tests for lead conversion
+- `2023-11-18T05:22:21Z` — **Amira Hassan**: security: Audit log permission grant/revoke events behind feature flag

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12647
-- when: 2023-11-17T23:18:10Z
+- commit_index: 12648
+- when: 2023-11-18T05:22:21Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add integration tests for lead conversion
-- checksum: 7467aede76a16a02e707efd23eacf99386af094a329ebae627c2787ae8e0ae1d
+- kind: security
+- message: security: Audit log permission grant/revoke events behind feature flag
+- checksum: d2b1c07191739d82a4e615573ba8c9ddac55c91bea960279abca329d0147ed9c
