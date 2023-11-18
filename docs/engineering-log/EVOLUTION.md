@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12651 / 37897
+Progress: 12652 / 37897
 
-- `2023-11-16T22:27:02Z` — **Hannah Lind**: test: Add project kanban move regression tests
 - `2023-11-16T22:39:20Z` — **Kai Nakamura**: Fix pipeline stage reorder off-by-one in API gateway
 - `2023-11-17T00:18:35Z` — **Jonah Blake**: refactor: Extract project permission checks shared helper behind feature flag
 - `2023-11-17T02:43:57Z` — **Diego Alvarez**: chore: Upgrade Prisma and regenerate client
@@ -44,3 +43,4 @@ Progress: 12651 / 37897
 - `2023-11-18T06:01:30Z` — **Priya Nair**: fix: Fix attendance timezone boundary (#4649)
 - `2023-11-18T07:37:09Z` — **Noah Okonkwo**: test: Add integration tests for lead conversion across packages
 - `2023-11-18T10:01:45Z` — **Jonah Blake**: refactor: Simplify LMS progress calculation pipeline in API gateway
+- `2023-11-18T10:07:10Z` — **Hannah Lind**: Fix file upload MIME allowlist bypass
