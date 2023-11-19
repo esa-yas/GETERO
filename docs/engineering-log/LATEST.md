@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12660
-- when: 2023-11-19T11:57:33Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 12661
+- when: 2023-11-19T14:37:52Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Document LMS certificate generation rules for multi-tenant path
-- checksum: afb6d63c9cd63b2e4d3f22f808965d5243ced56f39346fc508f272871f114e72
+- kind: fix
+- message: Fix course enrollment capacity race
+- checksum: 6d2407e800903a541b4b0a244e3cce6af9e09c35b06d3018e904108af7a51394
