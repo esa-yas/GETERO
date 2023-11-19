@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12656
-- when: 2023-11-18T15:47:23Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 12657
+- when: 2023-11-19T08:33:07Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Expand roadmap for education module epics
-- checksum: d36f11a093fd2f2dde22398d6d9e3dd38d157129f5553879bdebb3780d8c447b
+- kind: test
+- message: Add project kanban move regression tests across packages
+- checksum: 38f2476153f345b14b1f63c9f3ce98e21b13ffdb65e8584e321976c26251e878
