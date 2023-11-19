@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12659 / 37897
+Progress: 12660 / 37897
 
-- `2023-11-17T07:09:02Z` — **Sofia Park**: Fix soft-deleted customers appearing in search
 - `2023-11-17T07:42:49Z` — **Leo Petrov**: test: Add project kanban move regression tests across packages
 - `2023-11-17T07:46:36Z` — **Sofia Park**: feat: Add webhook endpoint registration with better error codes
 - `2023-11-17T08:15:29Z` — **Leo Petrov**: Add opportunity amount forecasting fields (#4623)
@@ -44,3 +43,4 @@ Progress: 12659 / 37897
 - `2023-11-19T08:33:07Z` — **Sofia Park**: Add project kanban move regression tests across packages
 - `2023-11-19T10:24:24Z` — **Priya Nair**: Batch notification inserts for burst events
 - `2023-11-19T10:26:33Z` — **Diego Alvarez**: Add leave request approval workflow
+- `2023-11-19T11:57:33Z` — **Grace Osei**: docs: Document LMS certificate generation rules for multi-tenant path

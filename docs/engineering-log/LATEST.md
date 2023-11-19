@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12659
-- when: 2023-11-19T10:26:33Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 12660
+- when: 2023-11-19T11:57:33Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: feat
-- message: Add leave request approval workflow
-- checksum: 1a581a920384f1a69f36da8e224f7b3e5f45dd5f52c9e32f56cbbe816146515b
+- kind: docs
+- message: docs: Document LMS certificate generation rules for multi-tenant path
+- checksum: afb6d63c9cd63b2e4d3f22f808965d5243ced56f39346fc508f272871f114e72
