@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12682
-- when: 2023-11-20T12:20:17Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 12683
+- when: 2023-11-20T12:29:39Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Document LMS certificate generation rules (#4682)
-- checksum: 389bdde6212d893bfbb262ecad55472f0006e948ea2ef2067d89972a20e005ff
+- kind: feat
+- message: feat: Add exam and question bank models (#4683)
+- checksum: 1bdc4fa5fd4f0911e6f42d6730270d72ca9a651c75493ae351da9bad4f4292bb

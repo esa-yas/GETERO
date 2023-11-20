@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12682 / 37897
+Progress: 12683 / 37897
 
-- `2023-11-17T20:24:05Z` — **Amira Hassan**: Add leave approval workflow tests across packages
 - `2023-11-17T20:26:13Z` — **Jonah Blake**: Add contract validation schema tests (#4644)
 - `2023-11-17T20:54:16Z` — **Sofia Park**: feat: Add API key management for integrations in API gateway
 - `2023-11-17T22:42:33Z` — **Amira Hassan**: feat: Add instructor dashboard aggregate queries for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 12682 / 37897
 - `2023-11-20T11:38:08Z` — **Diego Alvarez**: docs: Document LMS certificate generation rules
 - `2023-11-20T11:38:27Z` — **Amira Hassan**: feat: Add opportunity amount forecasting fields with better error codes
 - `2023-11-20T12:20:17Z` — **Amira Hassan**: docs: Document LMS certificate generation rules (#4682)
+- `2023-11-20T12:29:39Z` — **Grace Osei**: feat: Add exam and question bank models (#4683)
