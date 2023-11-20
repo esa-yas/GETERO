@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12699 / 37897
+Progress: 12700 / 37897
 
-- `2023-11-19T11:57:33Z` — **Grace Osei**: docs: Document LMS certificate generation rules for multi-tenant path
 - `2023-11-19T14:37:52Z` — **Theo Martin**: Fix course enrollment capacity race
 - `2023-11-19T20:19:46Z` — **Theo Martin**: feat: Add API key management for integrations across packages
 - `2023-11-20T00:08:24Z` — **Theo Martin**: Optimize customer search query performance
@@ -44,3 +43,4 @@ Progress: 12699 / 37897
 - `2023-11-20T17:09:17Z` — **Elena Rossi**: Align ESLint rules across packages for multi-tenant path
 - `2023-11-20T17:31:23Z` — **Hannah Lind**: Audit log permission grant/revoke events in API gateway
 - `2023-11-20T17:48:31Z` — **Ava Chen**: Fix soft-deleted customers appearing in search in API gateway
+- `2023-11-20T17:59:53Z` — **Leo Petrov**: fix: Fix leave balance double-decrement across packages
