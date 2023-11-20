@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12669 / 37897
+Progress: 12670 / 37897
 
-- `2023-11-17T11:59:53Z` — **Riley Brooks**: security: Validate webhook secret length requirements
 - `2023-11-17T12:00:32Z` — **Leo Petrov**: Add file attachment metadata model
 - `2023-11-17T12:15:28Z` — **Leo Petrov**: Fix leave balance double-decrement after incident review
 - `2023-11-17T13:19:51Z` — **Kai Nakamura**: docs: Expand roadmap for education module epics (#4633)
@@ -44,3 +43,4 @@ Progress: 12669 / 37897
 - `2023-11-20T08:34:58Z` — **Sofia Park**: chore: Refresh seed data for demo organization
 - `2023-11-20T08:49:02Z` — **Priya Nair**: Document LMS certificate generation rules after incident review
 - `2023-11-20T09:04:54Z` — **Theo Martin**: security: Restrict role assignment to org admins
+- `2023-11-20T09:10:59Z` — **Theo Martin**: Update React Query defaults for stale times (#4670)
