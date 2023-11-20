@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12670
-- when: 2023-11-20T09:10:59Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 12671
+- when: 2023-11-20T09:26:09Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: chore
-- message: Update React Query defaults for stale times (#4670)
-- checksum: 497047afb1e0833a820c1e3e37d5ba61252e2d4575169f9837ded103ff9d4da9
+- kind: security
+- message: Audit log permission grant/revoke events
+- checksum: 49324ef6eb370409ef59e77b74b2c38f67f6743462d4cd5782bf5cdbb863c8db
