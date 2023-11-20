@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12671 / 37897
+Progress: 12672 / 37897
 
-- `2023-11-17T12:15:28Z` — **Leo Petrov**: Fix leave balance double-decrement after incident review
 - `2023-11-17T13:19:51Z` — **Kai Nakamura**: docs: Expand roadmap for education module epics (#4633)
 - `2023-11-17T13:54:37Z` — **Marcus Webb**: Document CRM pipeline stage contracts (#4634)
 - `2023-11-17T14:19:56Z` — **Theo Martin**: fix: Fix WebSocket reconnect storm on mobile networks across packages
@@ -44,3 +43,4 @@ Progress: 12671 / 37897
 - `2023-11-20T09:04:54Z` — **Theo Martin**: security: Restrict role assignment to org admins
 - `2023-11-20T09:10:59Z` — **Theo Martin**: Update React Query defaults for stale times (#4670)
 - `2023-11-20T09:26:09Z` — **Leo Petrov**: Audit log permission grant/revoke events
+- `2023-11-20T09:35:52Z` — **Leo Petrov**: Fix exam attempt score rounding for multi-tenant path

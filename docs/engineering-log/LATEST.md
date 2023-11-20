@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12671
-- when: 2023-11-20T09:26:09Z
+- commit_index: 12672
+- when: 2023-11-20T09:35:52Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: security
-- message: Audit log permission grant/revoke events
-- checksum: 49324ef6eb370409ef59e77b74b2c38f67f6743462d4cd5782bf5cdbb863c8db
+- kind: fix
+- message: Fix exam attempt score rounding for multi-tenant path
+- checksum: d8434eab59b42cafdb6f1e4b574e8577c2164b868d7a9ac1240b3aaf95696059
