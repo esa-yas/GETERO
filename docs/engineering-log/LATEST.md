@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12687
-- when: 2023-11-20T14:15:02Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 12688
+- when: 2023-11-20T14:57:15Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: test
-- message: Add integration tests for lead conversion
-- checksum: d326c2d22d5524d191912aea202ae31667050fa93790dc679429db15f03e7ac8
+- kind: chore
+- message: chore: Refresh seed data for demo organization across packages
+- checksum: dbd81f3a005fc3e0a78f93f75c85f9dbe8ef309af0f2a7635d0cbfadd30945fa
