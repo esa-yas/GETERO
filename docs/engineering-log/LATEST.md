@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12702
-- when: 2023-11-20T21:40:02Z
+- commit_index: 12703
+- when: 2023-11-20T23:40:49Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix WebSocket reconnect storm on mobile networks across packages
-- checksum: bc89039eecb4efdb2d149c330b86daad7e6ac9c19d1d138bbdb880389facea3c
+- kind: test
+- message: test: Add project kanban move regression tests
+- checksum: 682022873f786dcb957f28a1fc19be2dac936b2d199de3c544e991d1c6cab8ce
