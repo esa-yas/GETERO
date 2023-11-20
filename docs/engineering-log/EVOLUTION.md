@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12690 / 37897
+Progress: 12691 / 37897
 
-- `2023-11-18T10:01:45Z` — **Jonah Blake**: refactor: Simplify LMS progress calculation pipeline in API gateway
 - `2023-11-18T10:07:10Z` — **Hannah Lind**: Fix file upload MIME allowlist bypass
 - `2023-11-18T12:51:31Z` — **Riley Brooks**: Add customer communication history notes
 - `2023-11-18T14:51:34Z` — **Jonah Blake**: Fix file upload MIME allowlist bypass with better error codes
@@ -44,3 +43,4 @@ Progress: 12690 / 37897
 - `2023-11-20T14:57:15Z` — **Marcus Webb**: chore: Refresh seed data for demo organization across packages
 - `2023-11-20T15:09:40Z` — **Noah Okonkwo**: feat: Add opportunity amount forecasting fields behind feature flag
 - `2023-11-20T15:11:17Z` — **Theo Martin**: Enforce tenant isolation on CRM list endpoints
+- `2023-11-20T15:30:51Z` — **Ava Chen**: test: Add course enrollment integration coverage behind feature flag

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12690
-- when: 2023-11-20T15:11:17Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 12691
+- when: 2023-11-20T15:30:51Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: security
-- message: Enforce tenant isolation on CRM list endpoints
-- checksum: 37bc5345e72da891c309dbc956af1307d5d8d69e8702b5812a679c7907ea512c
+- kind: test
+- message: test: Add course enrollment integration coverage behind feature flag
+- checksum: c9ff8e891d322773e0953a714313087221da93114f053219ad7d74e807059a16
