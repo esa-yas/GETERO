@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12662
-- when: 2023-11-19T20:19:46Z
+- commit_index: 12663
+- when: 2023-11-20T00:08:24Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add API key management for integrations across packages
-- checksum: 489a65727e20c50a7435a654cb28eb71953e9521c30c784a34eeb27205d476e7
+- kind: perf
+- message: Optimize customer search query performance
+- checksum: abdb448a97e52b2ab16ef58a2555517ee89abeba8e9273d595fb5b9bd5cd0ac0

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12662 / 37897
+Progress: 12663 / 37897
 
-- `2023-11-17T08:15:29Z` — **Leo Petrov**: Add opportunity amount forecasting fields (#4623)
 - `2023-11-17T08:25:06Z` — **Marcus Webb**: Align ESLint rules across packages
 - `2023-11-17T09:18:06Z` — **Noah Okonkwo**: security: Enforce tenant isolation on CRM list endpoints for multi-tenant path
 - `2023-11-17T09:38:06Z` — **Noah Okonkwo**: Add leave request approval workflow for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 12662 / 37897
 - `2023-11-19T11:57:33Z` — **Grace Osei**: docs: Document LMS certificate generation rules for multi-tenant path
 - `2023-11-19T14:37:52Z` — **Theo Martin**: Fix course enrollment capacity race
 - `2023-11-19T20:19:46Z` — **Theo Martin**: feat: Add API key management for integrations across packages
+- `2023-11-20T00:08:24Z` — **Theo Martin**: Optimize customer search query performance
