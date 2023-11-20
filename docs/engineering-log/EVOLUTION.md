@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12673 / 37897
+Progress: 12674 / 37897
 
-- `2023-11-17T13:54:37Z` — **Marcus Webb**: Document CRM pipeline stage contracts (#4634)
 - `2023-11-17T14:19:56Z` — **Theo Martin**: fix: Fix WebSocket reconnect storm on mobile networks across packages
 - `2023-11-17T14:20:04Z` — **Diego Alvarez**: Optimize customer search query performance behind feature flag
 - `2023-11-17T15:04:26Z` — **Sofia Park**: Add integration tests for lead conversion
@@ -44,3 +43,4 @@ Progress: 12673 / 37897
 - `2023-11-20T09:26:09Z` — **Leo Petrov**: Audit log permission grant/revoke events
 - `2023-11-20T09:35:52Z` — **Leo Petrov**: Fix exam attempt score rounding for multi-tenant path
 - `2023-11-20T10:16:09Z` — **Kai Nakamura**: refactor: Normalize list DTO mappers across modules behind feature flag
+- `2023-11-20T10:26:26Z` — **Kai Nakamura**: docs: Add HR leave policy configuration guide behind feature flag
