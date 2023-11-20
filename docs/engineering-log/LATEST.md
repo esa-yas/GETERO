@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12684
-- when: 2023-11-20T13:27:54Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 12685
+- when: 2023-11-20T13:29:37Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix file upload MIME allowlist bypass
-- checksum: 60a8c8fa397d1272612ce638942def77e3556d206088c441a5c0cc59e3ce8aba
+- kind: perf
+- message: Batch notification inserts for burst events across packages
+- checksum: c4b20acbd989033858762c6e2161358e1711b072c035d7a63ae3cd1f984da094

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12684 / 37897
+Progress: 12685 / 37897
 
-- `2023-11-17T20:54:16Z` — **Sofia Park**: feat: Add API key management for integrations in API gateway
 - `2023-11-17T22:42:33Z` — **Amira Hassan**: feat: Add instructor dashboard aggregate queries for multi-tenant path
 - `2023-11-17T23:18:10Z` — **Amira Hassan**: test: Add integration tests for lead conversion
 - `2023-11-18T05:22:21Z` — **Amira Hassan**: security: Audit log permission grant/revoke events behind feature flag
@@ -44,3 +43,4 @@ Progress: 12684 / 37897
 - `2023-11-20T12:20:17Z` — **Amira Hassan**: docs: Document LMS certificate generation rules (#4682)
 - `2023-11-20T12:29:39Z` — **Grace Osei**: feat: Add exam and question bank models (#4683)
 - `2023-11-20T13:27:54Z` — **Leo Petrov**: Fix file upload MIME allowlist bypass
+- `2023-11-20T13:29:37Z` — **Grace Osei**: Batch notification inserts for burst events across packages
