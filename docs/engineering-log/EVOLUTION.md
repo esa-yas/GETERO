@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12696 / 37897
+Progress: 12697 / 37897
 
-- `2023-11-19T08:33:07Z` — **Sofia Park**: Add project kanban move regression tests across packages
 - `2023-11-19T10:24:24Z` — **Priya Nair**: Batch notification inserts for burst events
 - `2023-11-19T10:26:33Z` — **Diego Alvarez**: Add leave request approval workflow
 - `2023-11-19T11:57:33Z` — **Grace Osei**: docs: Document LMS certificate generation rules for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 12696 / 37897
 - `2023-11-20T16:29:10Z` — **Jonah Blake**: Simplify LMS progress calculation pipeline with better error codes
 - `2023-11-20T16:33:39Z` — **Theo Martin**: chore: Align ESLint rules across packages in API gateway
 - `2023-11-20T17:04:31Z` — **Elena Rossi**: security: Enforce tenant isolation on CRM list endpoints
+- `2023-11-20T17:09:17Z` — **Elena Rossi**: Align ESLint rules across packages for multi-tenant path
