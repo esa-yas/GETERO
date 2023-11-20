@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12679
-- when: 2023-11-20T11:33:41Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 12680
+- when: 2023-11-20T11:38:08Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix WebSocket reconnect storm on mobile networks across packages
-- checksum: 5a89da535b78030640c6c968155b4ec3a57c80a85ff5d7dff603e3efe61a80e4
+- kind: docs
+- message: docs: Document LMS certificate generation rules
+- checksum: 7fc901a90d2054db51f2a5687edd380023784f5f78647d58e4158a17908352b2
