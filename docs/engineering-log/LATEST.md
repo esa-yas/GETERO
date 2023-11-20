@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12693
-- when: 2023-11-20T15:49:49Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 12694
+- when: 2023-11-20T16:29:10Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix soft-deleted customers appearing in search across packages
-- checksum: 0b3c229b04fc08f24ded9ae2182b07c2869e7cf850b5e435fa3715fcec1a9bb9
+- kind: refactor
+- message: Simplify LMS progress calculation pipeline with better error codes
+- checksum: ecb558560ea7923402e11225b8eb77d4d5f569063693117dfca2f12345e2c640
