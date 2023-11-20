@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12691
-- when: 2023-11-20T15:30:51Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 12692
+- when: 2023-11-20T15:45:03Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add course enrollment integration coverage behind feature flag
-- checksum: c9ff8e891d322773e0953a714313087221da93114f053219ad7d74e807059a16
+- kind: chore
+- message: chore: Bump Fastify and security-related plugins
+- checksum: b524396e3487020580dd64e100956e9a2553230124487cf2a7719d751fb6a423
