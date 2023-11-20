@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12692 / 37897
+Progress: 12693 / 37897
 
-- `2023-11-18T12:51:31Z` — **Riley Brooks**: Add customer communication history notes
 - `2023-11-18T14:51:34Z` — **Jonah Blake**: Fix file upload MIME allowlist bypass with better error codes
 - `2023-11-18T15:43:23Z` — **Amira Hassan**: refactor: Extract project permission checks shared helper for multi-tenant path
 - `2023-11-18T15:47:23Z` — **Diego Alvarez**: docs: Expand roadmap for education module epics
@@ -44,3 +43,4 @@ Progress: 12692 / 37897
 - `2023-11-20T15:11:17Z` — **Theo Martin**: Enforce tenant isolation on CRM list endpoints
 - `2023-11-20T15:30:51Z` — **Ava Chen**: test: Add course enrollment integration coverage behind feature flag
 - `2023-11-20T15:45:03Z` — **Grace Osei**: chore: Bump Fastify and security-related plugins
+- `2023-11-20T15:49:49Z` — **Hannah Lind**: fix: Fix soft-deleted customers appearing in search across packages
