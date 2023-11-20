@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12688
-- when: 2023-11-20T14:57:15Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 12689
+- when: 2023-11-20T15:09:40Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Refresh seed data for demo organization across packages
-- checksum: dbd81f3a005fc3e0a78f93f75c85f9dbe8ef309af0f2a7635d0cbfadd30945fa
+- kind: feat
+- message: feat: Add opportunity amount forecasting fields behind feature flag
+- checksum: 7648db7725ab2858fb46c3822aeb716cb9ed3189ac5e4dbe11f6dc2748fb87ab

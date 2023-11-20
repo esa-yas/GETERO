@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12688 / 37897
+Progress: 12689 / 37897
 
-- `2023-11-18T06:01:30Z` — **Priya Nair**: fix: Fix attendance timezone boundary (#4649)
 - `2023-11-18T07:37:09Z` — **Noah Okonkwo**: test: Add integration tests for lead conversion across packages
 - `2023-11-18T10:01:45Z` — **Jonah Blake**: refactor: Simplify LMS progress calculation pipeline in API gateway
 - `2023-11-18T10:07:10Z` — **Hannah Lind**: Fix file upload MIME allowlist bypass
@@ -44,3 +43,4 @@ Progress: 12688 / 37897
 - `2023-11-20T13:31:16Z` — **Elena Rossi**: feat: Add attendance clock-in/out endpoints in API gateway
 - `2023-11-20T14:15:02Z` — **Kai Nakamura**: Add integration tests for lead conversion
 - `2023-11-20T14:57:15Z` — **Marcus Webb**: chore: Refresh seed data for demo organization across packages
+- `2023-11-20T15:09:40Z` — **Noah Okonkwo**: feat: Add opportunity amount forecasting fields behind feature flag
