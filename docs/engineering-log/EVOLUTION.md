@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12664 / 37897
+Progress: 12665 / 37897
 
-- `2023-11-17T09:18:06Z` — **Noah Okonkwo**: security: Enforce tenant isolation on CRM list endpoints for multi-tenant path
 - `2023-11-17T09:38:06Z` — **Noah Okonkwo**: Add leave request approval workflow for multi-tenant path
 - `2023-11-17T10:29:40Z` — **Leo Petrov**: Add employee profile linked to users
 - `2023-11-17T11:13:48Z` — **Ava Chen**: fix: Fix leave balance double-decrement in API gateway
@@ -44,3 +43,4 @@ Progress: 12664 / 37897
 - `2023-11-19T20:19:46Z` — **Theo Martin**: feat: Add API key management for integrations across packages
 - `2023-11-20T00:08:24Z` — **Theo Martin**: Optimize customer search query performance
 - `2023-11-20T03:01:23Z` — **Sofia Park**: Optimize customer search query performance
+- `2023-11-20T07:09:21Z` — **Sofia Park**: fix: Fix race condition in notification queue behind feature flag
