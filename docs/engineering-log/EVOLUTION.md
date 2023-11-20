@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12685 / 37897
+Progress: 12686 / 37897
 
-- `2023-11-17T22:42:33Z` — **Amira Hassan**: feat: Add instructor dashboard aggregate queries for multi-tenant path
 - `2023-11-17T23:18:10Z` — **Amira Hassan**: test: Add integration tests for lead conversion
 - `2023-11-18T05:22:21Z` — **Amira Hassan**: security: Audit log permission grant/revoke events behind feature flag
 - `2023-11-18T06:01:30Z` — **Priya Nair**: fix: Fix attendance timezone boundary (#4649)
@@ -44,3 +43,4 @@ Progress: 12685 / 37897
 - `2023-11-20T12:29:39Z` — **Grace Osei**: feat: Add exam and question bank models (#4683)
 - `2023-11-20T13:27:54Z` — **Leo Petrov**: Fix file upload MIME allowlist bypass
 - `2023-11-20T13:29:37Z` — **Grace Osei**: Batch notification inserts for burst events across packages
+- `2023-11-20T13:31:16Z` — **Elena Rossi**: feat: Add attendance clock-in/out endpoints in API gateway
