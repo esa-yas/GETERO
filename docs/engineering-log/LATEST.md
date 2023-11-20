@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12697
-- when: 2023-11-20T17:09:17Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 12698
+- when: 2023-11-20T17:31:23Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: chore
-- message: Align ESLint rules across packages for multi-tenant path
-- checksum: 59034d179b48ed234e245cbc1938e2163176cc8429b7ccb3a482f926c52a279f
+- kind: security
+- message: Audit log permission grant/revoke events in API gateway
+- checksum: fd7682c7444707e3e471750996d0bc1db711f9b4865840401fe565b0bb262d49
