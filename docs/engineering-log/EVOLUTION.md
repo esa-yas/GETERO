@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12667 / 37897
+Progress: 12668 / 37897
 
-- `2023-11-17T11:13:48Z` — **Ava Chen**: fix: Fix leave balance double-decrement in API gateway
 - `2023-11-17T11:55:02Z` — **Marcus Webb**: fix: Fix WebSocket reconnect storm on mobile networks
 - `2023-11-17T11:59:53Z` — **Riley Brooks**: security: Validate webhook secret length requirements
 - `2023-11-17T12:00:32Z` — **Leo Petrov**: Add file attachment metadata model
@@ -44,3 +43,4 @@ Progress: 12667 / 37897
 - `2023-11-20T07:09:21Z` — **Sofia Park**: fix: Fix race condition in notification queue behind feature flag
 - `2023-11-20T07:53:40Z` — **Sofia Park**: Fix soft-deleted customers appearing in search
 - `2023-11-20T08:34:58Z` — **Sofia Park**: chore: Refresh seed data for demo organization
+- `2023-11-20T08:49:02Z` — **Priya Nair**: Document LMS certificate generation rules after incident review
