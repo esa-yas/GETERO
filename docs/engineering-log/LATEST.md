@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12701
-- when: 2023-11-20T19:18:11Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 12702
+- when: 2023-11-20T21:40:02Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add instructor dashboard aggregate queries (#4701)
-- checksum: 3deca09c30c0459103f617f618834347f7807977a88759dd11ffb62250b81a07
+- kind: fix
+- message: fix: Fix WebSocket reconnect storm on mobile networks across packages
+- checksum: bc89039eecb4efdb2d149c330b86daad7e6ac9c19d1d138bbdb880389facea3c
