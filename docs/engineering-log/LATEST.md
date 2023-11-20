@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12677
-- when: 2023-11-20T10:46:31Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 12678
+- when: 2023-11-20T11:08:05Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: feat
-- message: Add sales pipeline and stage transitions in API gateway
-- checksum: 03118551701914ee18a7dc7f94d65337728b71bb83d0db072dbca3b12314b272
+- kind: fix
+- message: fix: Fix race condition in notification queue
+- checksum: 2a3fc6852fc49dafb6509a4c0daee2aafea3e21ae14a145d413468cc7066fe0a
