@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12668
-- when: 2023-11-20T08:49:02Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 12669
+- when: 2023-11-20T09:04:54Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: docs
-- message: Document LMS certificate generation rules after incident review
-- checksum: 3f68343067978e331596903ec29c45d57218b08100902b8005806aa6fd417dc6
+- kind: security
+- message: security: Restrict role assignment to org admins
+- checksum: e35d557f953b952f16c4017e026a833dfb9c1a7925fb1e41ea2f27c9c5b2d80a
