@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12726 / 37897
+Progress: 12727 / 37897
 
-- `2023-11-20T14:15:02Z` — **Kai Nakamura**: Add integration tests for lead conversion
 - `2023-11-20T14:57:15Z` — **Marcus Webb**: chore: Refresh seed data for demo organization across packages
 - `2023-11-20T15:09:40Z` — **Noah Okonkwo**: feat: Add opportunity amount forecasting fields behind feature flag
 - `2023-11-20T15:11:17Z` — **Theo Martin**: Enforce tenant isolation on CRM list endpoints
@@ -44,3 +43,4 @@ Progress: 12726 / 37897
 - `2023-11-21T12:48:34Z` — **Hannah Lind**: feat: Add learning path composition after incident review
 - `2023-11-21T13:47:54Z` — **Diego Alvarez**: refactor: Refactor CRM repositories for tenant scoping across packages
 - `2023-11-21T14:47:03Z` — **Jonah Blake**: Add course enrollment integration coverage across packages
+- `2023-11-21T16:59:05Z` — **Elena Rossi**: Split HR module into attendance and leave services in API gateway
