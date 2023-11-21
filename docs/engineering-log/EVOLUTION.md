@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12711 / 37897
+Progress: 12712 / 37897
 
-- `2023-11-20T09:35:52Z` — **Leo Petrov**: Fix exam attempt score rounding for multi-tenant path
 - `2023-11-20T10:16:09Z` — **Kai Nakamura**: refactor: Normalize list DTO mappers across modules behind feature flag
 - `2023-11-20T10:26:26Z` — **Kai Nakamura**: docs: Add HR leave policy configuration guide behind feature flag
 - `2023-11-20T10:28:39Z` — **Priya Nair**: chore: Bump Fastify and security-related plugins for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 12711 / 37897
 - `2023-11-21T08:35:40Z` — **Diego Alvarez**: Document CRM pipeline stage contracts with better error codes
 - `2023-11-21T08:38:57Z` — **Ava Chen**: fix: Fix leave balance double-decrement
 - `2023-11-21T09:24:11Z` — **Priya Nair**: feat: Add CRM customer profile model after incident review
+- `2023-11-21T09:52:56Z` — **Priya Nair**: fix: Fix course enrollment capacity race across packages

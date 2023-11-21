@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12711
-- when: 2023-11-21T09:24:11Z
+- commit_index: 12712
+- when: 2023-11-21T09:52:56Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add CRM customer profile model after incident review
-- checksum: 62c21f67addb118cc27ef78ccaea2b9c7438b66adc8c61fde7dfe76ef955624a
+- kind: fix
+- message: fix: Fix course enrollment capacity race across packages
+- checksum: a684df6c9ebeb33473b945502fd3baf17bcd0defefd1c2b88fd44d35a750162a
