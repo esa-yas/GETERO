@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12706
-- when: 2023-11-21T06:52:55Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 12707
+- when: 2023-11-21T07:55:48Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Refresh seed data for demo organization with better error codes
-- checksum: 5d95b816cac322c48af3fd1fd63b5762d1e5c87f74d1f87368046e22c40930b0
+- kind: fix
+- message: fix: Fix soft-deleted customers appearing in search in API gateway
+- checksum: b3155fb0510164c8ac999771fa61b932ff91be3f4016ba1799e09f7708f2a9fb

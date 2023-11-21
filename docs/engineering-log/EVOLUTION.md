@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12706 / 37897
+Progress: 12707 / 37897
 
-- `2023-11-20T08:34:58Z` — **Sofia Park**: chore: Refresh seed data for demo organization
 - `2023-11-20T08:49:02Z` — **Priya Nair**: Document LMS certificate generation rules after incident review
 - `2023-11-20T09:04:54Z` — **Theo Martin**: security: Restrict role assignment to org admins
 - `2023-11-20T09:10:59Z` — **Theo Martin**: Update React Query defaults for stale times (#4670)
@@ -44,3 +43,4 @@ Progress: 12706 / 37897
 - `2023-11-21T01:23:37Z` — **Diego Alvarez**: Update React Query defaults for stale times
 - `2023-11-21T05:09:14Z` — **Marcus Webb**: perf: Optimize customer search query performance
 - `2023-11-21T06:52:55Z` — **Jonah Blake**: chore: Refresh seed data for demo organization with better error codes
+- `2023-11-21T07:55:48Z` — **Noah Okonkwo**: fix: Fix soft-deleted customers appearing in search in API gateway
