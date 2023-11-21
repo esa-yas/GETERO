@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12721 / 37897
+Progress: 12722 / 37897
 
-- `2023-11-20T12:20:17Z` — **Amira Hassan**: docs: Document LMS certificate generation rules (#4682)
 - `2023-11-20T12:29:39Z` — **Grace Osei**: feat: Add exam and question bank models (#4683)
 - `2023-11-20T13:27:54Z` — **Leo Petrov**: Fix file upload MIME allowlist bypass
 - `2023-11-20T13:29:37Z` — **Grace Osei**: Batch notification inserts for burst events across packages
@@ -44,3 +43,4 @@ Progress: 12721 / 37897
 - `2023-11-21T11:43:26Z` — **Amira Hassan**: chore: Update React Query defaults for stale times
 - `2023-11-21T11:45:31Z` — **Diego Alvarez**: test: Add course enrollment integration coverage for multi-tenant path
 - `2023-11-21T12:20:01Z` — **Riley Brooks**: Add project and task domain models with better error codes
+- `2023-11-21T12:24:27Z` — **Noah Okonkwo**: test: Add leave approval workflow tests
