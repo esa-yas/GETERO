@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12710
-- when: 2023-11-21T08:38:57Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 12711
+- when: 2023-11-21T09:24:11Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix leave balance double-decrement
-- checksum: bf652d50880b7d19821f60f33b7d8233a2a9fdeb81d7d9a7c09410d353e30c00
+- kind: feat
+- message: feat: Add CRM customer profile model after incident review
+- checksum: 62c21f67addb118cc27ef78ccaea2b9c7438b66adc8c61fde7dfe76ef955624a
