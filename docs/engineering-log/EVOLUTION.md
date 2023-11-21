@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12719 / 37897
+Progress: 12720 / 37897
 
-- `2023-11-20T11:38:08Z` — **Diego Alvarez**: docs: Document LMS certificate generation rules
 - `2023-11-20T11:38:27Z` — **Amira Hassan**: feat: Add opportunity amount forecasting fields with better error codes
 - `2023-11-20T12:20:17Z` — **Amira Hassan**: docs: Document LMS certificate generation rules (#4682)
 - `2023-11-20T12:29:39Z` — **Grace Osei**: feat: Add exam and question bank models (#4683)
@@ -44,3 +43,4 @@ Progress: 12719 / 37897
 - `2023-11-21T11:17:47Z` — **Riley Brooks**: docs: Update API docs for project time entries
 - `2023-11-21T11:37:00Z` — **Grace Osei**: refactor: Reorganize Fastify plugin registration order for multi-tenant path
 - `2023-11-21T11:43:26Z` — **Amira Hassan**: chore: Update React Query defaults for stale times
+- `2023-11-21T11:45:31Z` — **Diego Alvarez**: test: Add course enrollment integration coverage for multi-tenant path
