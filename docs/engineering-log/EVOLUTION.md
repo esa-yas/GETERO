@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12704 / 37897
+Progress: 12705 / 37897
 
-- `2023-11-20T07:09:21Z` — **Sofia Park**: fix: Fix race condition in notification queue behind feature flag
 - `2023-11-20T07:53:40Z` — **Sofia Park**: Fix soft-deleted customers appearing in search
 - `2023-11-20T08:34:58Z` — **Sofia Park**: chore: Refresh seed data for demo organization
 - `2023-11-20T08:49:02Z` — **Priya Nair**: Document LMS certificate generation rules after incident review
@@ -44,3 +43,4 @@ Progress: 12704 / 37897
 - `2023-11-20T21:40:02Z` — **Noah Okonkwo**: fix: Fix WebSocket reconnect storm on mobile networks across packages
 - `2023-11-20T23:40:49Z` — **Noah Okonkwo**: test: Add project kanban move regression tests
 - `2023-11-21T01:23:37Z` — **Diego Alvarez**: Update React Query defaults for stale times
+- `2023-11-21T05:09:14Z` — **Marcus Webb**: perf: Optimize customer search query performance

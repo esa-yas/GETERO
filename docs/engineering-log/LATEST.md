@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12704
-- when: 2023-11-21T01:23:37Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 12705
+- when: 2023-11-21T05:09:14Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: chore
-- message: Update React Query defaults for stale times
-- checksum: 7b9ae709e0dccc348701dea3146495e328c12e3d6a3a21d0c05467fd4258d543
+- kind: perf
+- message: perf: Optimize customer search query performance
+- checksum: b21bc5b980c74f82dc921586b3d825acea00cb482f05a1f91cdbf283619af6a8
