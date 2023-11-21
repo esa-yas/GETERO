@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12723
-- when: 2023-11-21T12:41:37Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 12724
+- when: 2023-11-21T12:48:34Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: chore
-- message: Update React Query defaults for stale times behind feature flag
-- checksum: 949daa7f115a48c0a79821c0f0d33c8f90e33a967624ddff3486b7d1716a5031
+- kind: feat
+- message: feat: Add learning path composition after incident review
+- checksum: 71f12c24dffc52c8feeda7dc0fe6e5d2ff385c0c699b5f59970dab06e3846aba
