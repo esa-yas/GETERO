@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12728
-- when: 2023-11-21T17:54:53Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 12729
+- when: 2023-11-21T17:59:16Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix race condition in notification queue in API gateway
-- checksum: b00e886c76ef07b6b9128dccada8bd4d32a78e6a00f1867205ec8150d3042dbf
+- kind: refactor
+- message: refactor: Normalize list DTO mappers across modules in API gateway
+- checksum: 9e427802df173990a59fe909e09264429d4fcd45156b602beb1e2efc7ef92bce

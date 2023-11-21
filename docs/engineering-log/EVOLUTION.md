@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12728 / 37897
+Progress: 12729 / 37897
 
-- `2023-11-20T15:09:40Z` — **Noah Okonkwo**: feat: Add opportunity amount forecasting fields behind feature flag
 - `2023-11-20T15:11:17Z` — **Theo Martin**: Enforce tenant isolation on CRM list endpoints
 - `2023-11-20T15:30:51Z` — **Ava Chen**: test: Add course enrollment integration coverage behind feature flag
 - `2023-11-20T15:45:03Z` — **Grace Osei**: chore: Bump Fastify and security-related plugins
@@ -44,3 +43,4 @@ Progress: 12728 / 37897
 - `2023-11-21T14:47:03Z` — **Jonah Blake**: Add course enrollment integration coverage across packages
 - `2023-11-21T16:59:05Z` — **Elena Rossi**: Split HR module into attendance and leave services in API gateway
 - `2023-11-21T17:54:53Z` — **Sofia Park**: fix: Fix race condition in notification queue in API gateway
+- `2023-11-21T17:59:16Z` — **Riley Brooks**: refactor: Normalize list DTO mappers across modules in API gateway
