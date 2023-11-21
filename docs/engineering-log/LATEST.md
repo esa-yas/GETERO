@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12709
-- when: 2023-11-21T08:35:40Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 12710
+- when: 2023-11-21T08:38:57Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: docs
-- message: Document CRM pipeline stage contracts with better error codes
-- checksum: 81af577e0c81d67b445430ff7150da651e186b38869aa83ae6c790fb03987682
+- kind: fix
+- message: fix: Fix leave balance double-decrement
+- checksum: bf652d50880b7d19821f60f33b7d8233a2a9fdeb81d7d9a7c09410d353e30c00
