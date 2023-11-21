@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12720
-- when: 2023-11-21T11:45:31Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 12721
+- when: 2023-11-21T12:20:01Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add course enrollment integration coverage for multi-tenant path
-- checksum: 26ab0a28fd8a06d24405876c63132cbdffbaa6a056a747afaca5456d83d097af
+- kind: feat
+- message: Add project and task domain models with better error codes
+- checksum: 500fe50424ccb4c1b33dde782f27ab53789390c35bb85dae996fe29ec0fa7268
