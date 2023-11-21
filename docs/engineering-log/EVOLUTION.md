@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12729 / 37897
+Progress: 12730 / 37897
 
-- `2023-11-20T15:11:17Z` — **Theo Martin**: Enforce tenant isolation on CRM list endpoints
 - `2023-11-20T15:30:51Z` — **Ava Chen**: test: Add course enrollment integration coverage behind feature flag
 - `2023-11-20T15:45:03Z` — **Grace Osei**: chore: Bump Fastify and security-related plugins
 - `2023-11-20T15:49:49Z` — **Hannah Lind**: fix: Fix soft-deleted customers appearing in search across packages
@@ -44,3 +43,4 @@ Progress: 12729 / 37897
 - `2023-11-21T16:59:05Z` — **Elena Rossi**: Split HR module into attendance and leave services in API gateway
 - `2023-11-21T17:54:53Z` — **Sofia Park**: fix: Fix race condition in notification queue in API gateway
 - `2023-11-21T17:59:16Z` — **Riley Brooks**: refactor: Normalize list DTO mappers across modules in API gateway
+- `2023-11-21T19:37:03Z` — **Leo Petrov**: Align ESLint rules across packages

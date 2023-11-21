@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12729
-- when: 2023-11-21T17:59:16Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 12730
+- when: 2023-11-21T19:37:03Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Normalize list DTO mappers across modules in API gateway
-- checksum: 9e427802df173990a59fe909e09264429d4fcd45156b602beb1e2efc7ef92bce
+- kind: chore
+- message: Align ESLint rules across packages
+- checksum: adef0e1c7b578566e344ba0096c30e3ae8d8df03fc826c6278bc7e4c4ccde645
