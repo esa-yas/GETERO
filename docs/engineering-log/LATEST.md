@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12716
-- when: 2023-11-21T11:09:24Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 12717
+- when: 2023-11-21T11:17:47Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix course enrollment capacity race across packages
-- checksum: d3f1e4a22490d812c3b20488b70b7b2a5f96bf17f45114a5a096dfcfa5e1264c
+- kind: docs
+- message: docs: Update API docs for project time entries
+- checksum: ffd839d054a05acbf15deb887f8ae9406a41e0c28c92fced1c797f36527bbcb5
