@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12715
-- when: 2023-11-21T10:25:18Z
+- commit_index: 12716
+- when: 2023-11-21T11:09:24Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
 - kind: fix
-- message: Fix soft-deleted customers appearing in search after incident review
-- checksum: 15d9c9bad386e7a70979af27fb231b07ebaa83f823077611a6042e31380bf82e
+- message: fix: Fix course enrollment capacity race across packages
+- checksum: d3f1e4a22490d812c3b20488b70b7b2a5f96bf17f45114a5a096dfcfa5e1264c
