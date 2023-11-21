@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12722
-- when: 2023-11-21T12:24:27Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 12723
+- when: 2023-11-21T12:41:37Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add leave approval workflow tests
-- checksum: b837c637da67c677c4c604418f51eda781a94b31645d141970f0bcd5cb6e4c2b
+- kind: chore
+- message: Update React Query defaults for stale times behind feature flag
+- checksum: 949daa7f115a48c0a79821c0f0d33c8f90e33a967624ddff3486b7d1716a5031
