@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12703
-- when: 2023-11-20T23:40:49Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 12704
+- when: 2023-11-21T01:23:37Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add project kanban move regression tests
-- checksum: 682022873f786dcb957f28a1fc19be2dac936b2d199de3c544e991d1c6cab8ce
+- kind: chore
+- message: Update React Query defaults for stale times
+- checksum: 7b9ae709e0dccc348701dea3146495e328c12e3d6a3a21d0c05467fd4258d543
