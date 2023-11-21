@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12714 / 37897
+Progress: 12715 / 37897
 
-- `2023-11-20T10:28:39Z` — **Priya Nair**: chore: Bump Fastify and security-related plugins for multi-tenant path
 - `2023-11-20T10:41:06Z` — **Riley Brooks**: Add contract validation schema tests across packages
 - `2023-11-20T10:46:31Z` — **Leo Petrov**: Add sales pipeline and stage transitions in API gateway
 - `2023-11-20T11:08:05Z` — **Ava Chen**: fix: Fix race condition in notification queue
@@ -44,3 +43,4 @@ Progress: 12714 / 37897
 - `2023-11-21T09:52:56Z` — **Priya Nair**: fix: Fix course enrollment capacity race across packages
 - `2023-11-21T09:59:18Z` — **Diego Alvarez**: feat: Add opportunity amount forecasting fields
 - `2023-11-21T10:16:17Z` — **Priya Nair**: Simplify LMS progress calculation pipeline
+- `2023-11-21T10:25:18Z` — **Amira Hassan**: Fix soft-deleted customers appearing in search after incident review
