@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12730 / 37897
+Progress: 12731 / 37897
 
-- `2023-11-20T15:30:51Z` — **Ava Chen**: test: Add course enrollment integration coverage behind feature flag
 - `2023-11-20T15:45:03Z` — **Grace Osei**: chore: Bump Fastify and security-related plugins
 - `2023-11-20T15:49:49Z` — **Hannah Lind**: fix: Fix soft-deleted customers appearing in search across packages
 - `2023-11-20T16:29:10Z` — **Jonah Blake**: Simplify LMS progress calculation pipeline with better error codes
@@ -44,3 +43,4 @@ Progress: 12730 / 37897
 - `2023-11-21T17:54:53Z` — **Sofia Park**: fix: Fix race condition in notification queue in API gateway
 - `2023-11-21T17:59:16Z` — **Riley Brooks**: refactor: Normalize list DTO mappers across modules in API gateway
 - `2023-11-21T19:37:03Z` — **Leo Petrov**: Align ESLint rules across packages
+- `2023-11-21T21:54:48Z` — **Leo Petrov**: feat: Add milestone tracking for projects with better error codes

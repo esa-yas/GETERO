@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12730
-- when: 2023-11-21T19:37:03Z
+- commit_index: 12731
+- when: 2023-11-21T21:54:48Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: chore
-- message: Align ESLint rules across packages
-- checksum: adef0e1c7b578566e344ba0096c30e3ae8d8df03fc826c6278bc7e4c4ccde645
+- kind: feat
+- message: feat: Add milestone tracking for projects with better error codes
+- checksum: 9341140cba3bb53f5b4695015bc0a17ee72784c6b9ff6e2a190cd5ae0134152b
