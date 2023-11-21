@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12705
-- when: 2023-11-21T05:09:14Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 12706
+- when: 2023-11-21T06:52:55Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Optimize customer search query performance
-- checksum: b21bc5b980c74f82dc921586b3d825acea00cb482f05a1f91cdbf283619af6a8
+- kind: chore
+- message: chore: Refresh seed data for demo organization with better error codes
+- checksum: 5d95b816cac322c48af3fd1fd63b5762d1e5c87f74d1f87368046e22c40930b0
