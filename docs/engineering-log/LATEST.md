@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12727
-- when: 2023-11-21T16:59:05Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 12728
+- when: 2023-11-21T17:54:53Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: refactor
-- message: Split HR module into attendance and leave services in API gateway
-- checksum: 104489b8053dfed11ace6ca05305511d037ee559a3b17d95d4aca21c527c70fa
+- kind: fix
+- message: fix: Fix race condition in notification queue in API gateway
+- checksum: b00e886c76ef07b6b9128dccada8bd4d32a78e6a00f1867205ec8150d3042dbf
