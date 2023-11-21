@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12725 / 37897
+Progress: 12726 / 37897
 
-- `2023-11-20T13:31:16Z` — **Elena Rossi**: feat: Add attendance clock-in/out endpoints in API gateway
 - `2023-11-20T14:15:02Z` — **Kai Nakamura**: Add integration tests for lead conversion
 - `2023-11-20T14:57:15Z` — **Marcus Webb**: chore: Refresh seed data for demo organization across packages
 - `2023-11-20T15:09:40Z` — **Noah Okonkwo**: feat: Add opportunity amount forecasting fields behind feature flag
@@ -44,3 +43,4 @@ Progress: 12725 / 37897
 - `2023-11-21T12:41:37Z` — **Diego Alvarez**: Update React Query defaults for stale times behind feature flag
 - `2023-11-21T12:48:34Z` — **Hannah Lind**: feat: Add learning path composition after incident review
 - `2023-11-21T13:47:54Z` — **Diego Alvarez**: refactor: Refactor CRM repositories for tenant scoping across packages
+- `2023-11-21T14:47:03Z` — **Jonah Blake**: Add course enrollment integration coverage across packages
