@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12708
-- when: 2023-11-21T08:34:32Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 12709
+- when: 2023-11-21T08:35:40Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix file upload MIME allowlist bypass across packages
-- checksum: 70c61f2e22880a0cde59a33b605462b00b66ad023edacec2bcec9a707a51cdf2
+- kind: docs
+- message: Document CRM pipeline stage contracts with better error codes
+- checksum: 81af577e0c81d67b445430ff7150da651e186b38869aa83ae6c790fb03987682

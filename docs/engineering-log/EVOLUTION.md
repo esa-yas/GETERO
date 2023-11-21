@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12708 / 37897
+Progress: 12709 / 37897
 
-- `2023-11-20T09:04:54Z` — **Theo Martin**: security: Restrict role assignment to org admins
 - `2023-11-20T09:10:59Z` — **Theo Martin**: Update React Query defaults for stale times (#4670)
 - `2023-11-20T09:26:09Z` — **Leo Petrov**: Audit log permission grant/revoke events
 - `2023-11-20T09:35:52Z` — **Leo Petrov**: Fix exam attempt score rounding for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 12708 / 37897
 - `2023-11-21T06:52:55Z` — **Jonah Blake**: chore: Refresh seed data for demo organization with better error codes
 - `2023-11-21T07:55:48Z` — **Noah Okonkwo**: fix: Fix soft-deleted customers appearing in search in API gateway
 - `2023-11-21T08:34:32Z` — **Riley Brooks**: fix: Fix file upload MIME allowlist bypass across packages
+- `2023-11-21T08:35:40Z` — **Diego Alvarez**: Document CRM pipeline stage contracts with better error codes
