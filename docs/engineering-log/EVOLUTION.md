@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12746 / 37897
+Progress: 12747 / 37897
 
-- `2023-11-21T07:55:48Z` — **Noah Okonkwo**: fix: Fix soft-deleted customers appearing in search in API gateway
 - `2023-11-21T08:34:32Z` — **Riley Brooks**: fix: Fix file upload MIME allowlist bypass across packages
 - `2023-11-21T08:35:40Z` — **Diego Alvarez**: Document CRM pipeline stage contracts with better error codes
 - `2023-11-21T08:38:57Z` — **Ava Chen**: fix: Fix leave balance double-decrement
@@ -44,3 +43,4 @@ Progress: 12746 / 37897
 - `2023-11-22T15:22:33Z` — **Noah Okonkwo**: Fix soft-deleted customers appearing in search after incident review
 - `2023-11-22T16:14:12Z` — **Grace Osei**: refactor: Split HR module into attendance and leave services for multi-tenant path
 - `2023-11-22T16:38:44Z` — **Riley Brooks**: refactor: Split HR module into attendance and leave services with better error codes
+- `2023-11-22T17:08:28Z` — **Sofia Park**: feat: Add milestone tracking for projects
