@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12743
-- when: 2023-11-22T13:26:33Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 12744
+- when: 2023-11-22T15:22:33Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Document CRM pipeline stage contracts after incident review
-- checksum: 3a24be4d854c1187937ced38f07eb5fed26cb61672421841d44a07081e3ca318
+- kind: fix
+- message: Fix soft-deleted customers appearing in search after incident review
+- checksum: ba014a941115a0921dc1995a140bcc66eb5b90f2c3d8ee85babdd27a133e4311
