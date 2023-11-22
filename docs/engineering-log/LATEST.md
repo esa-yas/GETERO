@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12741
-- when: 2023-11-22T12:39:04Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 12742
+- when: 2023-11-22T12:51:46Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add task comments and mentions in API gateway
-- checksum: eef39f3d7c2546bca50fd62afd0e056f50b8ad31a60826de2d6d64077e4cdb1a
+- kind: refactor
+- message: refactor: Split HR module into attendance and leave services
+- checksum: 2d82d6e6369d7013dcde2584f377cba4cdc935c725593ea4a4deea6c37ce4a7b
