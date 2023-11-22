@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12739
-- when: 2023-11-22T10:59:02Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 12740
+- when: 2023-11-22T11:25:18Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add exam and question bank models
-- checksum: c45acdb0577c81f7214d5235961c63583aac480188fce6bc02f2c49ff90ddf44
+- message: feat: Add sprint planning entities after incident review
+- checksum: cbe7ae70dcbd601751f84cac6e21195ddf0de124a8da2fd69fe1b0b19b87d4e7
