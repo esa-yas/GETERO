@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12747
-- when: 2023-11-22T17:08:28Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 12748
+- when: 2023-11-22T17:32:31Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add milestone tracking for projects
-- checksum: a7dbe99d6b743183e78b5150dc88bb5bf925785c9b24fee61215870decce1c28
+- kind: refactor
+- message: refactor: Split HR module into attendance and leave services behind feature flag
+- checksum: 1f6c9074e1c5de6524298b116862df6e96b3fe388a6e23a5abc9f0e6c43c2330
