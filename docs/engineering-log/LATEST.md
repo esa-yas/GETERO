@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12738
-- when: 2023-11-22T10:54:47Z
+- commit_index: 12739
+- when: 2023-11-22T10:59:02Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
 - kind: feat
-- message: Add employment contract storage model for multi-tenant path
-- checksum: 71248d1af02d5e9b4dc84cd50038ac745732fca8d51ec8a1cb4e66a62c1e9a6c
+- message: feat: Add exam and question bank models
+- checksum: c45acdb0577c81f7214d5235961c63583aac480188fce6bc02f2c49ff90ddf44
