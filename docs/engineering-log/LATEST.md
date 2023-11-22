@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12748
-- when: 2023-11-22T17:32:31Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 12749
+- when: 2023-11-22T18:45:23Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Split HR module into attendance and leave services behind feature flag
-- checksum: 1f6c9074e1c5de6524298b116862df6e96b3fe388a6e23a5abc9f0e6c43c2330
+- kind: feat
+- message: Add employment contract storage model in API gateway
+- checksum: d9578163c2441670866208f5c3719abcf965f235885bf15100b973063a91d0e7
