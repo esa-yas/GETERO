@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12750
-- when: 2023-11-22T18:51:16Z
+- commit_index: 12751
+- when: 2023-11-22T19:07:58Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Simplify LMS progress calculation pipeline
-- checksum: 4cfa69419120224cacf31848b4374b000a3c0ff045007e155e7d50be8fb13db4
+- kind: chore
+- message: chore: Bump Fastify and security-related plugins
+- checksum: b12abae568e8fea0557ef0cbae4010b408fb47a2c06da9c20273f81b19dcd7cf
