@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12752 / 37897
+Progress: 12753 / 37897
 
-- `2023-11-21T09:59:18Z` — **Diego Alvarez**: feat: Add opportunity amount forecasting fields
 - `2023-11-21T10:16:17Z` — **Priya Nair**: Simplify LMS progress calculation pipeline
 - `2023-11-21T10:25:18Z` — **Amira Hassan**: Fix soft-deleted customers appearing in search after incident review
 - `2023-11-21T11:09:24Z` — **Amira Hassan**: fix: Fix course enrollment capacity race across packages
@@ -44,3 +43,4 @@ Progress: 12752 / 37897
 - `2023-11-22T18:51:16Z` — **Riley Brooks**: refactor: Simplify LMS progress calculation pipeline
 - `2023-11-22T19:07:58Z` — **Riley Brooks**: chore: Bump Fastify and security-related plugins
 - `2023-11-22T20:40:29Z` — **Marcus Webb**: Add deal tracking activity timeline across packages
+- `2023-11-22T21:03:04Z` — **Sofia Park**: fix: Fix exam attempt score rounding in API gateway
