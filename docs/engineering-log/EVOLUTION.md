@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12754 / 37897
+Progress: 12755 / 37897
 
-- `2023-11-21T10:25:18Z` — **Amira Hassan**: Fix soft-deleted customers appearing in search after incident review
 - `2023-11-21T11:09:24Z` — **Amira Hassan**: fix: Fix course enrollment capacity race across packages
 - `2023-11-21T11:17:47Z` — **Riley Brooks**: docs: Update API docs for project time entries
 - `2023-11-21T11:37:00Z` — **Grace Osei**: refactor: Reorganize Fastify plugin registration order for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 12754 / 37897
 - `2023-11-22T20:40:29Z` — **Marcus Webb**: Add deal tracking activity timeline across packages
 - `2023-11-22T21:03:04Z` — **Sofia Park**: fix: Fix exam attempt score rounding in API gateway
 - `2023-11-22T23:11:55Z` — **Hannah Lind**: Restrict role assignment to org admins across packages
+- `2023-11-22T23:39:46Z` — **Sofia Park**: Add HR leave policy configuration guide behind feature flag

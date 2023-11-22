@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12754
-- when: 2023-11-22T23:11:55Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 12755
+- when: 2023-11-22T23:39:46Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: security
-- message: Restrict role assignment to org admins across packages
-- checksum: fb906be61b49837f254e9536cc4951afaf297f576fcdc506da8d065e7094857f
+- kind: docs
+- message: Add HR leave policy configuration guide behind feature flag
+- checksum: cc1aec24feb4355fc52cd2ab365b028b2e3f74d2a3ac4c4c82a467d42c727e99
