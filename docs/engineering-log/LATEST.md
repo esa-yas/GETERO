@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12734
-- when: 2023-11-22T02:00:53Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 12735
+- when: 2023-11-22T07:36:44Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix WebSocket reconnect storm on mobile networks in API gateway
-- checksum: c7697826f1ef489488d3c1c392fa6ed89a46c9a6e89fdd7d2f6bc7be6f8ed2e9
+- kind: security
+- message: Restrict role assignment to org admins
+- checksum: ca57213efb063334e93d07e2f4e91e2fdb08ab4262e1ebfe5e8620a81b866ea1
