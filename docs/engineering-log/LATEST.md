@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12749
-- when: 2023-11-22T18:45:23Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 12750
+- when: 2023-11-22T18:51:16Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: feat
-- message: Add employment contract storage model in API gateway
-- checksum: d9578163c2441670866208f5c3719abcf965f235885bf15100b973063a91d0e7
+- kind: refactor
+- message: refactor: Simplify LMS progress calculation pipeline
+- checksum: 4cfa69419120224cacf31848b4374b000a3c0ff045007e155e7d50be8fb13db4
