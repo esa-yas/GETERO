@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12735 / 37897
+Progress: 12736 / 37897
 
-- `2023-11-20T17:04:31Z` — **Elena Rossi**: security: Enforce tenant isolation on CRM list endpoints
 - `2023-11-20T17:09:17Z` — **Elena Rossi**: Align ESLint rules across packages for multi-tenant path
 - `2023-11-20T17:31:23Z` — **Hannah Lind**: Audit log permission grant/revoke events in API gateway
 - `2023-11-20T17:48:31Z` — **Ava Chen**: Fix soft-deleted customers appearing in search in API gateway
@@ -44,3 +43,4 @@ Progress: 12735 / 37897
 - `2023-11-22T00:17:48Z` — **Sofia Park**: test: Add course enrollment integration coverage after incident review
 - `2023-11-22T02:00:53Z` — **Diego Alvarez**: fix: Fix WebSocket reconnect storm on mobile networks in API gateway
 - `2023-11-22T07:36:44Z` — **Kai Nakamura**: Restrict role assignment to org admins
+- `2023-11-22T09:45:53Z` — **Priya Nair**: Add assignment submission flow
