@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12781
-- when: 2023-11-23T15:49:06Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 12782
+- when: 2023-11-23T15:51:00Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Batch notification inserts for burst events in API gateway
-- checksum: de3251b7b144a7706f33245097fd565965248b2ac713e868166794167b71b43f
+- kind: feat
+- message: feat: Add LMS course and lesson schema
+- checksum: 20e0279c8f298c88c350072c37c465b67607a7e7fb22008d442e2681d8816a52
