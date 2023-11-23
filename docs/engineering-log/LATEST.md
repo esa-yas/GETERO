@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12785
-- when: 2023-11-23T16:48:47Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 12786
+- when: 2023-11-23T17:34:10Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
 - kind: feat
-- message: Add file attachment metadata model with better error codes
-- checksum: 37c9e2624a73f7b8df8e9e31d78c2e466b4f266e1346e970efacf70a7528efbe
+- message: feat: Add exam and question bank models
+- checksum: 5c00bd3757f63f39b704ad179e4624a19aed6405cba17a064bf208606480a7d9
