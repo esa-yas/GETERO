@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12759
-- when: 2023-11-23T05:55:16Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 12760
+- when: 2023-11-23T07:21:53Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: refactor
-- message: Extract project permission checks shared helper
-- checksum: 9b6bd6d9fd8375e653b49d2bca2d34131319e549e0b06c804a568d8140c49f93
+- kind: chore
+- message: chore: Update React Query defaults for stale times
+- checksum: 4e0e0794aedba3a1294afb2d8d85150f6650be59069d92a5ba0f399b72574d53
