@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12792
-- when: 2023-11-23T20:23:38Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 12793
+- when: 2023-11-23T22:28:58Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: security
-- message: Restrict role assignment to org admins for multi-tenant path
-- checksum: 083fac123043f4c80f736fae636d4e1b12062e26ccd41b296de0edc46c133c73
+- kind: docs
+- message: Expand roadmap for education module epics
+- checksum: e3a139bae97944156f5b0b518e6bd76eb130c51804c5bb72639850e72e452c40

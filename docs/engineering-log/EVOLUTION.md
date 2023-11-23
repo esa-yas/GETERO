@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12792 / 37897
+Progress: 12793 / 37897
 
-- `2023-11-22T21:03:04Z` — **Sofia Park**: fix: Fix exam attempt score rounding in API gateway
 - `2023-11-22T23:11:55Z` — **Hannah Lind**: Restrict role assignment to org admins across packages
 - `2023-11-22T23:39:46Z` — **Sofia Park**: Add HR leave policy configuration guide behind feature flag
 - `2023-11-23T00:21:53Z` — **Sofia Park**: fix: Fix sprint date validation when overlapping behind feature flag
@@ -44,3 +43,4 @@ Progress: 12792 / 37897
 - `2023-11-23T19:33:43Z` — **Elena Rossi**: Add deal tracking activity timeline with better error codes
 - `2023-11-23T20:20:57Z` — **Elena Rossi**: Add integration tests for lead conversion with better error codes
 - `2023-11-23T20:23:38Z` — **Kai Nakamura**: Restrict role assignment to org admins for multi-tenant path
+- `2023-11-23T22:28:58Z` — **Noah Okonkwo**: Expand roadmap for education module epics
