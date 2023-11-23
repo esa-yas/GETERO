@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12782 / 37897
+Progress: 12783 / 37897
 
-- `2023-11-22T13:26:33Z` — **Jonah Blake**: docs: Document CRM pipeline stage contracts after incident review
 - `2023-11-22T15:22:33Z` — **Noah Okonkwo**: Fix soft-deleted customers appearing in search after incident review
 - `2023-11-22T16:14:12Z` — **Grace Osei**: refactor: Split HR module into attendance and leave services for multi-tenant path
 - `2023-11-22T16:38:44Z` — **Riley Brooks**: refactor: Split HR module into attendance and leave services with better error codes
@@ -44,3 +43,4 @@ Progress: 12782 / 37897
 - `2023-11-23T15:14:08Z` — **Riley Brooks**: fix: Fix race condition in notification queue
 - `2023-11-23T15:49:06Z` — **Ava Chen**: perf: Batch notification inserts for burst events in API gateway
 - `2023-11-23T15:51:00Z` — **Leo Petrov**: feat: Add LMS course and lesson schema
+- `2023-11-23T16:44:02Z` — **Ava Chen**: fix: Fix sprint date validation when overlapping

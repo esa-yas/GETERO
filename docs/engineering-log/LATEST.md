@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12782
-- when: 2023-11-23T15:51:00Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 12783
+- when: 2023-11-23T16:44:02Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add LMS course and lesson schema
-- checksum: 20e0279c8f298c88c350072c37c465b67607a7e7fb22008d442e2681d8816a52
+- kind: fix
+- message: fix: Fix sprint date validation when overlapping
+- checksum: b067b2ef65c9d0bb59aac2c55f31de6db3cf91ccf6aa3832fb22ece9f524d0cb
