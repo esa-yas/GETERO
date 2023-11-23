@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12771
-- when: 2023-11-23T12:00:08Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 12772
+- when: 2023-11-23T12:38:47Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add employee goals and check-ins
-- checksum: 4e09ceda1063feb22ac0a80139151ae4aa81dff05bdfbc3d14ee1520caed2d88
+- kind: test
+- message: Add course enrollment integration coverage with better error codes
+- checksum: 83d3252b5656ce63c2211f3a3bbf3cf050fdbacc64b378a481d8e0d2631d24e9
