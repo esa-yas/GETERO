@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12755
-- when: 2023-11-22T23:39:46Z
+- commit_index: 12756
+- when: 2023-11-23T00:21:53Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: docs
-- message: Add HR leave policy configuration guide behind feature flag
-- checksum: cc1aec24feb4355fc52cd2ab365b028b2e3f74d2a3ac4c4c82a467d42c727e99
+- kind: fix
+- message: fix: Fix sprint date validation when overlapping behind feature flag
+- checksum: 1e1ea8ee90b5a64329f10f4a3739c7f1fc7970d77854965f73c5672931fe18f8
