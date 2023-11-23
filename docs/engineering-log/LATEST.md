@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12763
-- when: 2023-11-23T08:03:00Z
+- commit_index: 12764
+- when: 2023-11-23T08:39:33Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix CRM search pagination total count
-- checksum: 0ebe9204197e7357e4bcda60cb18f01493ad7a6b089845ff4e598b6f3768c639
+- kind: feat
+- message: feat: Add API key management for integrations after incident review
+- checksum: 7021d48db9f40e35415951d3456ef7d419ace50d9bc678553bc1fa1aecd020ff
