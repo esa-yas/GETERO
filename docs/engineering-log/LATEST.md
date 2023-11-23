@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12760
-- when: 2023-11-23T07:21:53Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 12761
+- when: 2023-11-23T07:27:38Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Update React Query defaults for stale times
-- checksum: 4e0e0794aedba3a1294afb2d8d85150f6650be59069d92a5ba0f399b72574d53
+- kind: test
+- message: test: Add leave approval workflow tests (#4761)
+- checksum: 1ebfaf576cd539f7d2c8bcd019bebff0da61da037b3256f34bf2b1e69a8bb1b9
