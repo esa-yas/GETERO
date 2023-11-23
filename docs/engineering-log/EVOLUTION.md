@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12764 / 37897
+Progress: 12765 / 37897
 
-- `2023-11-21T13:47:54Z` — **Diego Alvarez**: refactor: Refactor CRM repositories for tenant scoping across packages
 - `2023-11-21T14:47:03Z` — **Jonah Blake**: Add course enrollment integration coverage across packages
 - `2023-11-21T16:59:05Z` — **Elena Rossi**: Split HR module into attendance and leave services in API gateway
 - `2023-11-21T17:54:53Z` — **Sofia Park**: fix: Fix race condition in notification queue in API gateway
@@ -44,3 +43,4 @@ Progress: 12764 / 37897
 - `2023-11-23T07:55:58Z` — **Hannah Lind**: test: Add contract validation schema tests in API gateway
 - `2023-11-23T08:03:00Z` — **Hannah Lind**: fix: Fix CRM search pagination total count
 - `2023-11-23T08:39:33Z` — **Hannah Lind**: feat: Add API key management for integrations after incident review
+- `2023-11-23T09:31:47Z` — **Noah Okonkwo**: Add CRM customer profile model in API gateway
