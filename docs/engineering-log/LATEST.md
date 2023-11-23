@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12791
-- when: 2023-11-23T20:20:57Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 12792
+- when: 2023-11-23T20:23:38Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: test
-- message: Add integration tests for lead conversion with better error codes
-- checksum: 9cf4365fc376c8ec3abacc9d69bc1dcaa44da628db9513648818577360d21ab5
+- kind: security
+- message: Restrict role assignment to org admins for multi-tenant path
+- checksum: 083fac123043f4c80f736fae636d4e1b12062e26ccd41b296de0edc46c133c73
