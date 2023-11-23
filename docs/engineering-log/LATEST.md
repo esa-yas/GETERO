@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12772
-- when: 2023-11-23T12:38:47Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 12773
+- when: 2023-11-23T12:52:04Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: test
-- message: Add course enrollment integration coverage with better error codes
-- checksum: 83d3252b5656ce63c2211f3a3bbf3cf050fdbacc64b378a481d8e0d2631d24e9
+- kind: perf
+- message: Optimize customer search query performance
+- checksum: 88e6df4b3be9236b3a04b8778b081648dc9675b317386ed97798669902fc0372
