@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12775
-- when: 2023-11-23T13:20:49Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 12776
+- when: 2023-11-23T13:21:45Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
 - kind: fix
-- message: fix: Fix attendance timezone boundary
-- checksum: 6f6353facd4e6a7013e0c4e1f670571f952311576c514ab7b675cc2147175018
+- message: Fix sprint date validation when overlapping
+- checksum: dc5967a4190cf4fc68acd95c05a27085bd9284ff76a3a540ab21eb4c8786af30
