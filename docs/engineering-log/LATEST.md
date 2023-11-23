@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12770
-- when: 2023-11-23T11:46:15Z
+- commit_index: 12771
+- when: 2023-11-23T12:00:08Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add lesson progress tracking
-- checksum: 92f4e07d5f35ffedbd4fe16b49667ce6b7ca27e4f76c7c399aadc1aa89408cd0
+- message: feat: Add employee goals and check-ins
+- checksum: 4e09ceda1063feb22ac0a80139151ae4aa81dff05bdfbc3d14ee1520caed2d88
