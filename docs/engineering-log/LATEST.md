@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12758
-- when: 2023-11-23T03:33:06Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 12759
+- when: 2023-11-23T05:55:16Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: feat
-- message: Add employee goals and check-ins with better error codes
-- checksum: 8950ef54902342c0eb9b737c90fb6d4adb35f8d482dd651924e93ae1b8db7f20
+- kind: refactor
+- message: Extract project permission checks shared helper
+- checksum: 9b6bd6d9fd8375e653b49d2bca2d34131319e549e0b06c804a568d8140c49f93
