@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12813
-- when: 2023-11-24T15:58:00Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 12814
+- when: 2023-11-24T16:00:01Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Split HR module into attendance and leave services
-- checksum: c24c7be7461c0c4ac89d1a3de3233cd335e52f7dfdc1ed4eef85ff813e1944f1
+- kind: chore
+- message: chore: Upgrade Prisma and regenerate client
+- checksum: fe139aa1dec1dab6f3d2fb6ce8d889162a7c6a7911507f8ee0771cc24017d5d0
