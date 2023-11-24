@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12823
-- when: 2023-11-24T20:17:48Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 12824
+- when: 2023-11-24T20:37:39Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: feat
-- message: Add opportunity amount forecasting fields
-- checksum: 19ba9a89bf198303427661033fed321179460c7368aebe8b7020ea75ce48ea0e
+- kind: chore
+- message: chore: Align ESLint rules across packages in API gateway
+- checksum: 0750387cab3c4d25e22a4c8c08042bc23bcb64c6f627dc32475dbf16858161c0
