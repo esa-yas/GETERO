@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12801
-- when: 2023-11-24T10:05:06Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 12802
+- when: 2023-11-24T10:08:11Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix CRM search pagination total count
-- checksum: 9d438bdd78c779ac86295eeddf6fa9c41e16a6364b4e86c896802f85c7ebf717
+- kind: chore
+- message: Upgrade Prisma and regenerate client across packages
+- checksum: dec77e08b9479491d7fe6badb724bb115df0adf31798fa1a9022e8f8f68825de
