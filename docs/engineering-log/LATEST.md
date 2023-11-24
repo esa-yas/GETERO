@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12805
-- when: 2023-11-24T11:42:14Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 12806
+- when: 2023-11-24T12:26:34Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add course enrollment integration coverage
-- checksum: 4db3a1e5a4f72f83a8b4a334f118ef8bc4b00b3c15175a9da53b5dc59c726230
+- kind: security
+- message: Add signed URL pattern for file downloads behind feature flag
+- checksum: 4d41a2bdfd9f2eb54fb275042a6403041aeac6edfcf1bce7fa045d0f6c2889ec
