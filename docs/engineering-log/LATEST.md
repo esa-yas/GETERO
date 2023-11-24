@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12812
-- when: 2023-11-24T15:13:57Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 12813
+- when: 2023-11-24T15:58:00Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add task comments and mentions for multi-tenant path
-- checksum: 31abe12cdaa560864aa40790217543946bea7b4e049d140df2e2101474fddb64
+- kind: refactor
+- message: refactor: Split HR module into attendance and leave services
+- checksum: c24c7be7461c0c4ac89d1a3de3233cd335e52f7dfdc1ed4eef85ff813e1944f1
