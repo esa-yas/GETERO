@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12808
-- when: 2023-11-24T12:58:36Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 12809
+- when: 2023-11-24T13:25:41Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add sales pipeline and stage transitions behind feature flag
-- checksum: b7c6cc384c004cf9359a9f88b8ef3fd4e2e4bbe2ced795d8df629758914b1d0c
+- message: feat: Add exam and question bank models
+- checksum: d975eca49020eae140bba814d36974bef42de27c2aae97a7ef9cd4649f3413c7
