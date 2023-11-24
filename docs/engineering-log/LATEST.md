@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12817
-- when: 2023-11-24T17:52:04Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 12818
+- when: 2023-11-24T18:50:02Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: refactor
-- message: Reorganize Fastify plugin registration order
-- checksum: 105549221cd93fde8e3fe3c48b670d3efad84032b5b0f55f5a224ec6a4092cb6
+- kind: chore
+- message: chore: Upgrade Prisma and regenerate client after incident review
+- checksum: 035a0e41cccb906094a2e9d28de0f9bb898f99e106503d05bb2abf40b5a06573
