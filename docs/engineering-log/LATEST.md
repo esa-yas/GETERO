@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12797
-- when: 2023-11-24T07:09:35Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 12798
+- when: 2023-11-24T07:58:58Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: docs
-- message: Update API docs for project time entries behind feature flag
-- checksum: b83d0983a181a7c88f3c6e46b9aaefb17ddd16bcba7f8824b9208ff9800b7e66
+- kind: refactor
+- message: Normalize list DTO mappers across modules across packages
+- checksum: a2f187beb2b4eaa77ca5ebc4c5135025108f840a59a36b1cb63f24228cb8d144
