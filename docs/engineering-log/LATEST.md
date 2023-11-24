@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12802
-- when: 2023-11-24T10:08:11Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 12803
+- when: 2023-11-24T11:29:00Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: chore
-- message: Upgrade Prisma and regenerate client across packages
-- checksum: dec77e08b9479491d7fe6badb724bb115df0adf31798fa1a9022e8f8f68825de
+- kind: feat
+- message: feat: Add lead capture and qualification workflow (#4803)
+- checksum: 54934e5c9bd46983804907545d33c93ebac1f1569ce0e2a04cdb986e3cfcefc2
