@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12796 / 37897
+Progress: 12797 / 37897
 
-- `2023-11-23T00:24:21Z` — **Jonah Blake**: Normalize list DTO mappers across modules (#4757)
 - `2023-11-23T03:33:06Z` — **Priya Nair**: Add employee goals and check-ins with better error codes
 - `2023-11-23T05:55:16Z` — **Jonah Blake**: Extract project permission checks shared helper
 - `2023-11-23T07:21:53Z` — **Amira Hassan**: chore: Update React Query defaults for stale times
@@ -44,3 +43,4 @@ Progress: 12796 / 37897
 - `2023-11-24T03:50:01Z` — **Jonah Blake**: feat: Add file attachment metadata model behind feature flag
 - `2023-11-24T05:38:51Z` — **Riley Brooks**: fix: Fix leave balance double-decrement after incident review
 - `2023-11-24T07:03:06Z` — **Kai Nakamura**: refactor: Simplify LMS progress calculation pipeline
+- `2023-11-24T07:09:35Z` — **Grace Osei**: Update API docs for project time entries behind feature flag
