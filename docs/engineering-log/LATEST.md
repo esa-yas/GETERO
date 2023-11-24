@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12819
-- when: 2023-11-24T19:19:48Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 12820
+- when: 2023-11-24T19:36:42Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add performance review cycle entities across packages
-- checksum: d770a22c5da2afcbb4fdd668ff07a82eca3aa7ed72dc37ae16521bd998a04a3a
+- kind: fix
+- message: Fix WebSocket reconnect storm on mobile networks after incident review
+- checksum: 8941788dc4e771f83b4ae6be525f731cd24d99a8b842de3d0796c9c77d8a4b4c
