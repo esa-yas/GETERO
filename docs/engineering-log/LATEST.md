@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12800
-- when: 2023-11-24T09:10:48Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 12801
+- when: 2023-11-24T10:05:06Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: feat
-- message: Add sprint planning entities behind feature flag
-- checksum: e69a5a6c3ac2bf9994f883b856ca17ddc70aff00c03f14afda3db11708067821
+- kind: fix
+- message: Fix CRM search pagination total count
+- checksum: 9d438bdd78c779ac86295eeddf6fa9c41e16a6364b4e86c896802f85c7ebf717
