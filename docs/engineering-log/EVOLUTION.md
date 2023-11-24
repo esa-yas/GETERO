@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12821 / 37897
+Progress: 12822 / 37897
 
-- `2023-11-23T15:51:00Z` — **Leo Petrov**: feat: Add LMS course and lesson schema
 - `2023-11-23T16:44:02Z` — **Ava Chen**: fix: Fix sprint date validation when overlapping
 - `2023-11-23T16:46:34Z` — **Jonah Blake**: test: Expand CRM customer search unit tests
 - `2023-11-23T16:48:47Z` — **Jonah Blake**: Add file attachment metadata model with better error codes
@@ -44,3 +43,4 @@ Progress: 12821 / 37897
 - `2023-11-24T19:19:48Z` — **Diego Alvarez**: feat: Add performance review cycle entities across packages
 - `2023-11-24T19:36:42Z` — **Noah Okonkwo**: Fix WebSocket reconnect storm on mobile networks after incident review
 - `2023-11-24T19:39:23Z` — **Grace Osei**: Add milestone tracking for projects behind feature flag
+- `2023-11-24T19:44:29Z` — **Grace Osei**: Split HR module into attendance and leave services
