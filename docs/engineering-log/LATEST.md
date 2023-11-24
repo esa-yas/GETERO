@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12794
-- when: 2023-11-24T03:50:01Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 12795
+- when: 2023-11-24T05:38:51Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add file attachment metadata model behind feature flag
-- checksum: e1b274114ee4b632ce4869f6c44ca9bac955002b18e02b02815215df7247029b
+- kind: fix
+- message: fix: Fix leave balance double-decrement after incident review
+- checksum: 9986c43adb7e99922b9eab3b7d02024f73046b1f9db7f582722a2be8ea7b90e4
