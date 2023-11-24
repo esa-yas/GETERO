@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12793
-- when: 2023-11-23T22:28:58Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 12794
+- when: 2023-11-24T03:50:01Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: docs
-- message: Expand roadmap for education module epics
-- checksum: e3a139bae97944156f5b0b518e6bd76eb130c51804c5bb72639850e72e452c40
+- kind: feat
+- message: feat: Add file attachment metadata model behind feature flag
+- checksum: e1b274114ee4b632ce4869f6c44ca9bac955002b18e02b02815215df7247029b
