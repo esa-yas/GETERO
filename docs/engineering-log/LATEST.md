@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12833
-- when: 2023-11-25T13:45:56Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 12834
+- when: 2023-11-25T20:20:06Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add employee goals and check-ins with better error codes
-- checksum: 17de9c55b9a2d5ee91bc309da13782b8c9976c320668939f5f1de7fd21325d9e
+- kind: fix
+- message: Fix task assignee unique constraint clash
+- checksum: 80a4f2c3b1be8af0fd524dc8fe641a1e9830b53f75e716c94764f01cf0f6dbdb
