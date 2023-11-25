@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12837
-- when: 2023-11-25T22:57:01Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 12838
+- when: 2023-11-25T23:06:13Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: docs
-- message: Document CRM pipeline stage contracts in API gateway
-- checksum: 82e57e139bac5469deb9ea84ba1d0b6598d0518530b88da4b95bdc665d7a7f02
+- kind: fix
+- message: fix: Fix attendance timezone boundary
+- checksum: 9682ca8e0fb25e0cdd622388881e985ec4e3ab581f197d743f1846bd53f011c7
