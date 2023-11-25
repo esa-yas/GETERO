@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12834 / 37897
+Progress: 12835 / 37897
 
-- `2023-11-24T05:38:51Z` — **Riley Brooks**: fix: Fix leave balance double-decrement after incident review
 - `2023-11-24T07:03:06Z` — **Kai Nakamura**: refactor: Simplify LMS progress calculation pipeline
 - `2023-11-24T07:09:35Z` — **Grace Osei**: Update API docs for project time entries behind feature flag
 - `2023-11-24T07:58:58Z` — **Diego Alvarez**: Normalize list DTO mappers across modules across packages
@@ -44,3 +43,4 @@ Progress: 12834 / 37897
 - `2023-11-25T11:29:04Z` — **Amira Hassan**: fix: Fix race condition in notification queue behind feature flag
 - `2023-11-25T13:45:56Z` — **Grace Osei**: feat: Add employee goals and check-ins with better error codes
 - `2023-11-25T20:20:06Z` — **Sofia Park**: Fix task assignee unique constraint clash
+- `2023-11-25T21:35:03Z` — **Kai Nakamura**: feat: Add skills taxonomy and employee skills (#4835)
