@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12828 / 37897
+Progress: 12829 / 37897
 
-- `2023-11-23T18:55:33Z` — **Noah Okonkwo**: Add leave approval workflow tests in API gateway
 - `2023-11-23T19:33:43Z` — **Elena Rossi**: Add deal tracking activity timeline with better error codes
 - `2023-11-23T20:20:57Z` — **Elena Rossi**: Add integration tests for lead conversion with better error codes
 - `2023-11-23T20:23:38Z` — **Kai Nakamura**: Restrict role assignment to org admins for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 12828 / 37897
 - `2023-11-24T21:55:07Z` — **Jonah Blake**: Fix attendance timezone boundary
 - `2023-11-25T05:23:08Z` — **Kai Nakamura**: Align ESLint rules across packages with better error codes
 - `2023-11-25T07:22:55Z` — **Jonah Blake**: refactor: Normalize list DTO mappers across modules for multi-tenant path
+- `2023-11-25T07:30:44Z` — **Theo Martin**: Split HR module into attendance and leave services
