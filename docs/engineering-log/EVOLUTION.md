@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12831 / 37897
+Progress: 12832 / 37897
 
-- `2023-11-23T20:23:38Z` — **Kai Nakamura**: Restrict role assignment to org admins for multi-tenant path
 - `2023-11-23T22:28:58Z` — **Noah Okonkwo**: Expand roadmap for education module epics
 - `2023-11-24T03:50:01Z` — **Jonah Blake**: feat: Add file attachment metadata model behind feature flag
 - `2023-11-24T05:38:51Z` — **Riley Brooks**: fix: Fix leave balance double-decrement after incident review
@@ -44,3 +43,4 @@ Progress: 12831 / 37897
 - `2023-11-25T07:30:44Z` — **Theo Martin**: Split HR module into attendance and leave services
 - `2023-11-25T10:31:06Z` — **Theo Martin**: chore: Bump Fastify and security-related plugins in API gateway
 - `2023-11-25T10:42:55Z` — **Amira Hassan**: refactor: Extract project permission checks shared helper across packages
+- `2023-11-25T11:29:04Z` — **Amira Hassan**: fix: Fix race condition in notification queue behind feature flag
