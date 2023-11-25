@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12826
-- when: 2023-11-24T21:55:07Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 12827
+- when: 2023-11-25T05:23:08Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix attendance timezone boundary
-- checksum: 3193af12b6773b81ae578d3a7af065def1aad382a979ae7032db4831c49ff664
+- kind: chore
+- message: Align ESLint rules across packages with better error codes
+- checksum: 8c363636e7c537fd2b625d484904f9f493d15fdca772b4af84f48d36cee8b899
