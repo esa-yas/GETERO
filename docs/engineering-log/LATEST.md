@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12827
-- when: 2023-11-25T05:23:08Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 12828
+- when: 2023-11-25T07:22:55Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: chore
-- message: Align ESLint rules across packages with better error codes
-- checksum: 8c363636e7c537fd2b625d484904f9f493d15fdca772b4af84f48d36cee8b899
+- kind: refactor
+- message: refactor: Normalize list DTO mappers across modules for multi-tenant path
+- checksum: 35139e35246917f9d0bd7d6e1fd2b0176818bdab15c4e1738738e35386b83ca8
