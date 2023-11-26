@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12847 / 37897
+Progress: 12848 / 37897
 
-- `2023-11-24T12:58:36Z` — **Diego Alvarez**: feat: Add sales pipeline and stage transitions behind feature flag
 - `2023-11-24T13:25:41Z` — **Noah Okonkwo**: feat: Add exam and question bank models
 - `2023-11-24T13:54:50Z` — **Amira Hassan**: docs: Expand roadmap for education module epics behind feature flag
 - `2023-11-24T14:08:42Z` — **Sofia Park**: Upgrade Prisma and regenerate client for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 12847 / 37897
 - `2023-11-26T18:56:09Z` — **Sofia Park**: test: Add integration tests for lead conversion
 - `2023-11-26T20:53:10Z` — **Hannah Lind**: chore: Refresh seed data for demo organization for multi-tenant path
 - `2023-11-26T22:05:56Z` — **Leo Petrov**: Fix pipeline stage reorder off-by-one
+- `2023-11-26T22:42:57Z` — **Hannah Lind**: fix: Fix attendance timezone boundary after incident review

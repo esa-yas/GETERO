@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12847
-- when: 2023-11-26T22:05:56Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 12848
+- when: 2023-11-26T22:42:57Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
 - kind: fix
-- message: Fix pipeline stage reorder off-by-one
-- checksum: ca30de287ca2b7c9c72ce7c7be98f6cb85ac12a2c0e7b8d789f89cf64d6dd3b1
+- message: fix: Fix attendance timezone boundary after incident review
+- checksum: 31e990f6c0e4519109672e716bb56371d1c4c73aa7bed18482f2b33fcb4786be
