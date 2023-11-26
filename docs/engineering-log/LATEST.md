@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12838
-- when: 2023-11-25T23:06:13Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 12839
+- when: 2023-11-26T08:28:13Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix attendance timezone boundary
-- checksum: 9682ca8e0fb25e0cdd622388881e985ec4e3ab581f197d743f1846bd53f011c7
+- kind: chore
+- message: chore: Update React Query defaults for stale times after incident review
+- checksum: ecf90b2eee166ef80d9ea81bdb8a2c908cde456a0ff91333ca23af178d8e0a9e

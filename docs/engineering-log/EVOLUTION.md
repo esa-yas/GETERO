@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12838 / 37897
+Progress: 12839 / 37897
 
-- `2023-11-24T08:26:31Z` — **Noah Okonkwo**: Fix race condition in notification queue after incident review
 - `2023-11-24T09:10:48Z` — **Jonah Blake**: Add sprint planning entities behind feature flag
 - `2023-11-24T10:05:06Z` — **Sofia Park**: Fix CRM search pagination total count
 - `2023-11-24T10:08:11Z` — **Marcus Webb**: Upgrade Prisma and regenerate client across packages
@@ -44,3 +43,4 @@ Progress: 12838 / 37897
 - `2023-11-25T21:47:05Z` — **Jonah Blake**: Add contract validation schema tests
 - `2023-11-25T22:57:01Z` — **Riley Brooks**: Document CRM pipeline stage contracts in API gateway
 - `2023-11-25T23:06:13Z` — **Amira Hassan**: fix: Fix attendance timezone boundary
+- `2023-11-26T08:28:13Z` — **Leo Petrov**: chore: Update React Query defaults for stale times after incident review
