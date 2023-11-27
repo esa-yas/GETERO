@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12852
-- when: 2023-11-27T07:20:04Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 12853
+- when: 2023-11-27T07:34:59Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
 - kind: fix
-- message: Fix race condition in notification queue in API gateway
-- checksum: 63f2b2dac1ec6e1d573221f3f0c557c7fb1fe05e57b6e4c2ecde0c9f3cd41275
+- message: fix: Fix pipeline stage reorder off-by-one for multi-tenant path
+- checksum: d5c0d4b32e6dad68544106389c71f049fd4e53a5da5f39e3f01f23b2f3bad2bf
