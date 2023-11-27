@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12868 / 37897
+Progress: 12869 / 37897
 
-- `2023-11-25T07:30:44Z` — **Theo Martin**: Split HR module into attendance and leave services
 - `2023-11-25T10:31:06Z` — **Theo Martin**: chore: Bump Fastify and security-related plugins in API gateway
 - `2023-11-25T10:42:55Z` — **Amira Hassan**: refactor: Extract project permission checks shared helper across packages
 - `2023-11-25T11:29:04Z` — **Amira Hassan**: fix: Fix race condition in notification queue behind feature flag
@@ -44,3 +43,4 @@ Progress: 12868 / 37897
 - `2023-11-27T16:42:59Z` — **Noah Okonkwo**: Refactor CRM repositories for tenant scoping
 - `2023-11-27T17:09:19Z` — **Elena Rossi**: fix: Fix file upload MIME allowlist bypass behind feature flag
 - `2023-11-27T17:09:40Z` — **Elena Rossi**: Add project and task domain models for multi-tenant path
+- `2023-11-27T17:21:25Z` — **Elena Rossi**: Batch notification inserts for burst events

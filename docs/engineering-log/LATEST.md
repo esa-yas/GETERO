@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12868
-- when: 2023-11-27T17:09:40Z
+- commit_index: 12869
+- when: 2023-11-27T17:21:25Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: feat
-- message: Add project and task domain models for multi-tenant path
-- checksum: c375363cd11d6f0f26552b0afebd07b50fa7a127150bc6e5e39decdfca6d22af
+- kind: perf
+- message: Batch notification inserts for burst events
+- checksum: 1161efd9a6ba25659e6eda234829c0f47477acdd3b93421003f66bff3e2be653
