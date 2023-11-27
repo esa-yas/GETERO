@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12850
-- when: 2023-11-27T02:53:44Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 12851
+- when: 2023-11-27T05:49:32Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Document LMS certificate generation rules
-- checksum: 36e9a2a0312ea1f90f152d104019decceb57be2d7f94e0f5f350726fc260a35d
+- kind: fix
+- message: Fix attendance timezone boundary
+- checksum: 5cf55cf5e5cd26e34f3872b70274999fb324eba71eff22ea2e8a97415427e86f
