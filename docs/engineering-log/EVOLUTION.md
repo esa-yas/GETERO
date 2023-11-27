@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12874 / 37897
+Progress: 12875 / 37897
 
-- `2023-11-25T21:35:03Z` — **Kai Nakamura**: feat: Add skills taxonomy and employee skills (#4835)
 - `2023-11-25T21:47:05Z` — **Jonah Blake**: Add contract validation schema tests
 - `2023-11-25T22:57:01Z` — **Riley Brooks**: Document CRM pipeline stage contracts in API gateway
 - `2023-11-25T23:06:13Z` — **Amira Hassan**: fix: Fix attendance timezone boundary
@@ -44,3 +43,4 @@ Progress: 12874 / 37897
 - `2023-11-27T17:51:02Z` — **Priya Nair**: feat: Add assignment submission flow for multi-tenant path
 - `2023-11-27T17:56:34Z` — **Kai Nakamura**: Add CRM customer profile model with better error codes
 - `2023-11-27T18:21:37Z` — **Marcus Webb**: Fix WebSocket reconnect storm on mobile networks for multi-tenant path
+- `2023-11-27T18:44:55Z` — **Marcus Webb**: Optimize customer search query performance behind feature flag
