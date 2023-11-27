@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12861
-- when: 2023-11-27T14:49:41Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 12862
+- when: 2023-11-27T15:54:54Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: docs
-- message: Add HR leave policy configuration guide after incident review
-- checksum: 395d6aca391185ed918092925a18bbd14b3f30f421b1ac7393c98104b702ab0a
+- kind: fix
+- message: fix: Fix leave balance double-decrement in API gateway
+- checksum: d1fb8b2ad099d6e674c872a3b5c26674eacb2b88cd7b004004bcbc7be6a21389
