@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12881 / 37897
+Progress: 12882 / 37897
 
-- `2023-11-26T10:07:59Z` — **Marcus Webb**: test: Add integration tests for lead conversion after incident review
 - `2023-11-26T13:08:46Z` — **Elena Rossi**: feat: Add sales pipeline and stage transitions
 - `2023-11-26T14:36:51Z` — **Ava Chen**: Validate webhook secret length requirements in API gateway
 - `2023-11-26T18:56:09Z` — **Sofia Park**: test: Add integration tests for lead conversion
@@ -44,3 +43,4 @@ Progress: 12881 / 37897
 - `2023-11-27T20:26:09Z` — **Theo Martin**: refactor: Refactor CRM repositories for tenant scoping behind feature flag
 - `2023-11-27T21:34:15Z` — **Diego Alvarez**: fix: Fix pipeline stage reorder off-by-one across packages
 - `2023-11-27T21:48:04Z` — **Jonah Blake**: feat: Add lesson progress tracking
+- `2023-11-27T22:54:08Z` — **Sofia Park**: chore: Align ESLint rules across packages in API gateway
