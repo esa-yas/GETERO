@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12879 / 37897
+Progress: 12880 / 37897
 
-- `2023-11-26T08:36:56Z` — **Sofia Park**: fix: Fix CRM search pagination total count
 - `2023-11-26T09:16:36Z` — **Noah Okonkwo**: feat: Add employee goals and check-ins
 - `2023-11-26T10:07:59Z` — **Marcus Webb**: test: Add integration tests for lead conversion after incident review
 - `2023-11-26T13:08:46Z` — **Elena Rossi**: feat: Add sales pipeline and stage transitions
@@ -44,3 +43,4 @@ Progress: 12879 / 37897
 - `2023-11-27T19:00:50Z` — **Amira Hassan**: test: Add project kanban move regression tests behind feature flag
 - `2023-11-27T20:25:12Z` — **Grace Osei**: refactor: Normalize list DTO mappers across modules with better error codes
 - `2023-11-27T20:26:09Z` — **Theo Martin**: refactor: Refactor CRM repositories for tenant scoping behind feature flag
+- `2023-11-27T21:34:15Z` — **Diego Alvarez**: fix: Fix pipeline stage reorder off-by-one across packages

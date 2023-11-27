@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12879
-- when: 2023-11-27T20:26:09Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 12880
+- when: 2023-11-27T21:34:15Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Refactor CRM repositories for tenant scoping behind feature flag
-- checksum: 33434f42f294e151fdb215b2b2621fdb795a53f7c38a92866cee1f34831075c2
+- kind: fix
+- message: fix: Fix pipeline stage reorder off-by-one across packages
+- checksum: d657f55c0a63b0f0fe3715c16dbac17b8c586c0a58cc1959e580bab3b3df91fa
