@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12867 / 37897
+Progress: 12868 / 37897
 
-- `2023-11-25T07:22:55Z` — **Jonah Blake**: refactor: Normalize list DTO mappers across modules for multi-tenant path
 - `2023-11-25T07:30:44Z` — **Theo Martin**: Split HR module into attendance and leave services
 - `2023-11-25T10:31:06Z` — **Theo Martin**: chore: Bump Fastify and security-related plugins in API gateway
 - `2023-11-25T10:42:55Z` — **Amira Hassan**: refactor: Extract project permission checks shared helper across packages
@@ -44,3 +43,4 @@ Progress: 12867 / 37897
 - `2023-11-27T16:14:49Z` — **Jonah Blake**: Fix attendance timezone boundary across packages
 - `2023-11-27T16:42:59Z` — **Noah Okonkwo**: Refactor CRM repositories for tenant scoping
 - `2023-11-27T17:09:19Z` — **Elena Rossi**: fix: Fix file upload MIME allowlist bypass behind feature flag
+- `2023-11-27T17:09:40Z` — **Elena Rossi**: Add project and task domain models for multi-tenant path
