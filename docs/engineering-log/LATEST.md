@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12872
-- when: 2023-11-27T17:51:02Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 12873
+- when: 2023-11-27T17:56:34Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add assignment submission flow for multi-tenant path
-- checksum: f569ca5c9f63b805e49f912986d9d6157d553e705ac48ce1e0d0f3f4e8c2676b
+- message: Add CRM customer profile model with better error codes
+- checksum: 99b052431df958a5d68929e494f3bc780950077582e360f44cabea6fe5ebe90e
