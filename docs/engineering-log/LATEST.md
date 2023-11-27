@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12857
-- when: 2023-11-27T12:39:17Z
+- commit_index: 12858
+- when: 2023-11-27T13:48:42Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: test
-- message: test: Expand CRM customer search unit tests
-- checksum: 69c03ad3490e64a7aecf6a1abf5c3cd8142db04f912340c0c1670256a1486e0f
+- kind: feat
+- message: feat: Add lead capture and qualification workflow for multi-tenant path
+- checksum: f6951a7646d4229246c9461de309ae185ba476125c7acb928044403e74a61c54
