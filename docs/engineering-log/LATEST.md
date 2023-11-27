@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12851
-- when: 2023-11-27T05:49:32Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 12852
+- when: 2023-11-27T07:20:04Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
 - kind: fix
-- message: Fix attendance timezone boundary
-- checksum: 5cf55cf5e5cd26e34f3872b70274999fb324eba71eff22ea2e8a97415427e86f
+- message: Fix race condition in notification queue in API gateway
+- checksum: 63f2b2dac1ec6e1d573221f3f0c557c7fb1fe05e57b6e4c2ecde0c9f3cd41275

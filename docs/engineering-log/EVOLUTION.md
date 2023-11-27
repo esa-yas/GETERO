@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12851 / 37897
+Progress: 12852 / 37897
 
-- `2023-11-24T15:13:57Z` — **Sofia Park**: feat: Add task comments and mentions for multi-tenant path
 - `2023-11-24T15:58:00Z` — **Elena Rossi**: refactor: Split HR module into attendance and leave services
 - `2023-11-24T16:00:01Z` — **Noah Okonkwo**: chore: Upgrade Prisma and regenerate client
 - `2023-11-24T17:04:32Z` — **Grace Osei**: test: Add course enrollment integration coverage
@@ -44,3 +43,4 @@ Progress: 12851 / 37897
 - `2023-11-27T00:40:28Z` — **Amira Hassan**: Fix soft-deleted customers appearing in search
 - `2023-11-27T02:53:44Z` — **Amira Hassan**: docs: Document LMS certificate generation rules
 - `2023-11-27T05:49:32Z` — **Jonah Blake**: Fix attendance timezone boundary
+- `2023-11-27T07:20:04Z` — **Sofia Park**: Fix race condition in notification queue in API gateway
