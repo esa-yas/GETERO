@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12862 / 37897
+Progress: 12863 / 37897
 
-- `2023-11-24T20:17:48Z` — **Jonah Blake**: Add opportunity amount forecasting fields
 - `2023-11-24T20:37:39Z` — **Diego Alvarez**: chore: Align ESLint rules across packages in API gateway
 - `2023-11-24T20:57:53Z` — **Riley Brooks**: perf: Batch notification inserts for burst events (#4825)
 - `2023-11-24T21:55:07Z` — **Jonah Blake**: Fix attendance timezone boundary
@@ -44,3 +43,4 @@ Progress: 12862 / 37897
 - `2023-11-27T14:42:51Z` — **Sofia Park**: security: Restrict role assignment to org admins for multi-tenant path
 - `2023-11-27T14:49:41Z` — **Sofia Park**: Add HR leave policy configuration guide after incident review
 - `2023-11-27T15:54:54Z` — **Elena Rossi**: fix: Fix leave balance double-decrement in API gateway
+- `2023-11-27T16:05:09Z` — **Marcus Webb**: Document CRM pipeline stage contracts
