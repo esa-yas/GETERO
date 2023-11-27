@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12858 / 37897
+Progress: 12859 / 37897
 
-- `2023-11-24T19:19:48Z` — **Diego Alvarez**: feat: Add performance review cycle entities across packages
 - `2023-11-24T19:36:42Z` — **Noah Okonkwo**: Fix WebSocket reconnect storm on mobile networks after incident review
 - `2023-11-24T19:39:23Z` — **Grace Osei**: Add milestone tracking for projects behind feature flag
 - `2023-11-24T19:44:29Z` — **Grace Osei**: Split HR module into attendance and leave services
@@ -44,3 +43,4 @@ Progress: 12858 / 37897
 - `2023-11-27T10:49:43Z` — **Noah Okonkwo**: Add lead capture and qualification workflow
 - `2023-11-27T12:39:17Z` — **Jonah Blake**: test: Expand CRM customer search unit tests
 - `2023-11-27T13:48:42Z` — **Jonah Blake**: feat: Add lead capture and qualification workflow for multi-tenant path
+- `2023-11-27T14:01:50Z` — **Jonah Blake**: feat: Add instructor dashboard aggregate queries
