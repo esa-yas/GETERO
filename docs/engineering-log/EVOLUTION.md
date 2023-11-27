@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12876 / 37897
+Progress: 12877 / 37897
 
-- `2023-11-25T22:57:01Z` — **Riley Brooks**: Document CRM pipeline stage contracts in API gateway
 - `2023-11-25T23:06:13Z` — **Amira Hassan**: fix: Fix attendance timezone boundary
 - `2023-11-26T08:28:13Z` — **Leo Petrov**: chore: Update React Query defaults for stale times after incident review
 - `2023-11-26T08:36:56Z` — **Sofia Park**: fix: Fix CRM search pagination total count
@@ -44,3 +43,4 @@ Progress: 12876 / 37897
 - `2023-11-27T18:21:37Z` — **Marcus Webb**: Fix WebSocket reconnect storm on mobile networks for multi-tenant path
 - `2023-11-27T18:44:55Z` — **Marcus Webb**: Optimize customer search query performance behind feature flag
 - `2023-11-27T18:51:43Z` — **Diego Alvarez**: security: Audit log permission grant/revoke events (#4876)
+- `2023-11-27T19:00:50Z` — **Amira Hassan**: test: Add project kanban move regression tests behind feature flag

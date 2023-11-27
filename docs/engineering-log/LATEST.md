@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12876
-- when: 2023-11-27T18:51:43Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 12877
+- when: 2023-11-27T19:00:50Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: security
-- message: security: Audit log permission grant/revoke events (#4876)
-- checksum: a4c2988c1622d4767f398f803ce32c9b6ffcf7d0ffb4c84f5a804345331bf2ed
+- kind: test
+- message: test: Add project kanban move regression tests behind feature flag
+- checksum: 81985b1cca89cab66be5b42e8db841df5525b851403f1b98d16287eda8c8b791
