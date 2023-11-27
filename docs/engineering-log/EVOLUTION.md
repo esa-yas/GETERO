@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12865 / 37897
+Progress: 12866 / 37897
 
-- `2023-11-24T21:55:07Z` — **Jonah Blake**: Fix attendance timezone boundary
 - `2023-11-25T05:23:08Z` — **Kai Nakamura**: Align ESLint rules across packages with better error codes
 - `2023-11-25T07:22:55Z` — **Jonah Blake**: refactor: Normalize list DTO mappers across modules for multi-tenant path
 - `2023-11-25T07:30:44Z` — **Theo Martin**: Split HR module into attendance and leave services
@@ -44,3 +43,4 @@ Progress: 12865 / 37897
 - `2023-11-27T16:05:09Z` — **Marcus Webb**: Document CRM pipeline stage contracts
 - `2023-11-27T16:12:06Z` — **Ava Chen**: Improve database indexing strategy for CRM behind feature flag
 - `2023-11-27T16:14:49Z` — **Jonah Blake**: Fix attendance timezone boundary across packages
+- `2023-11-27T16:42:59Z` — **Noah Okonkwo**: Refactor CRM repositories for tenant scoping
