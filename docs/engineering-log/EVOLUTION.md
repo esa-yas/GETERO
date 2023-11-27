@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12849 / 37897
+Progress: 12850 / 37897
 
-- `2023-11-24T13:54:50Z` — **Amira Hassan**: docs: Expand roadmap for education module epics behind feature flag
 - `2023-11-24T14:08:42Z` — **Sofia Park**: Upgrade Prisma and regenerate client for multi-tenant path
 - `2023-11-24T15:13:57Z` — **Sofia Park**: feat: Add task comments and mentions for multi-tenant path
 - `2023-11-24T15:58:00Z` — **Elena Rossi**: refactor: Split HR module into attendance and leave services
@@ -44,3 +43,4 @@ Progress: 12849 / 37897
 - `2023-11-26T22:05:56Z` — **Leo Petrov**: Fix pipeline stage reorder off-by-one
 - `2023-11-26T22:42:57Z` — **Hannah Lind**: fix: Fix attendance timezone boundary after incident review
 - `2023-11-27T00:40:28Z` — **Amira Hassan**: Fix soft-deleted customers appearing in search
+- `2023-11-27T02:53:44Z` — **Amira Hassan**: docs: Document LMS certificate generation rules
