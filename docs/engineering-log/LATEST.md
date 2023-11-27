@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12871
-- when: 2023-11-27T17:38:58Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 12872
+- when: 2023-11-27T17:51:02Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix attendance timezone boundary after incident review
-- checksum: 8b34eacf4ef2765efd6293da9eaab5e7f2cd90eaaadbc56440a8a386c6df3e08
+- kind: feat
+- message: feat: Add assignment submission flow for multi-tenant path
+- checksum: f569ca5c9f63b805e49f912986d9d6157d553e705ac48ce1e0d0f3f4e8c2676b
