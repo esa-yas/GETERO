@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12848
-- when: 2023-11-26T22:42:57Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 12849
+- when: 2023-11-27T00:40:28Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
 - kind: fix
-- message: fix: Fix attendance timezone boundary after incident review
-- checksum: 31e990f6c0e4519109672e716bb56371d1c4c73aa7bed18482f2b33fcb4786be
+- message: Fix soft-deleted customers appearing in search
+- checksum: 3275cf32eccdbdf017652b307a7ef437fee9a29e98a67267b330c6158619f439
