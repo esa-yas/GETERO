@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12902
-- when: 2023-11-28T11:57:45Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 12903
+- when: 2023-11-28T12:52:24Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Upgrade Prisma and regenerate client for multi-tenant path
-- checksum: 92742eed28ad905ac8622807a5a4b1accf032f7308e121aa8cd48d0fec698780
+- kind: fix
+- message: Fix CRM search pagination total count with better error codes
+- checksum: 72f88d6eccc3ae74eff8c931e5711a859643aecd677e2bb2b7cc7f51155b320f
