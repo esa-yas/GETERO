@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12901 / 37897
+Progress: 12902 / 37897
 
-- `2023-11-27T15:54:54Z` — **Elena Rossi**: fix: Fix leave balance double-decrement in API gateway
 - `2023-11-27T16:05:09Z` — **Marcus Webb**: Document CRM pipeline stage contracts
 - `2023-11-27T16:12:06Z` — **Ava Chen**: Improve database indexing strategy for CRM behind feature flag
 - `2023-11-27T16:14:49Z` — **Jonah Blake**: Fix attendance timezone boundary across packages
@@ -44,3 +43,4 @@ Progress: 12901 / 37897
 - `2023-11-28T09:38:05Z` — **Sofia Park**: Add signed URL pattern for file downloads
 - `2023-11-28T10:05:18Z` — **Diego Alvarez**: Reorganize Fastify plugin registration order
 - `2023-11-28T11:33:18Z` — **Hannah Lind**: feat: Add opportunity amount forecasting fields
+- `2023-11-28T11:57:45Z` — **Amira Hassan**: chore: Upgrade Prisma and regenerate client for multi-tenant path

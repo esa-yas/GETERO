@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12901
-- when: 2023-11-28T11:33:18Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 12902
+- when: 2023-11-28T11:57:45Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add opportunity amount forecasting fields
-- checksum: 77ac5ac359133e408af9decf0ffca313e74ef02d5df7daa58ba1cffb6f510c20
+- kind: chore
+- message: chore: Upgrade Prisma and regenerate client for multi-tenant path
+- checksum: 92742eed28ad905ac8622807a5a4b1accf032f7308e121aa8cd48d0fec698780
