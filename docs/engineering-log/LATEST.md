@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12889
-- when: 2023-11-28T05:48:52Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 12890
+- when: 2023-11-28T06:12:57Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Document CRM pipeline stage contracts for multi-tenant path
-- checksum: 56d01a39c6c14120d5c8f6b374d3f6b24f5920e899a1512c9e743cf80c0d1dca
+- kind: feat
+- message: feat: Add notification center scaffolding with better error codes
+- checksum: f46e5786411324c4f7d45ed0f6e6a9c6d63927119f252f7038898a1e55d85bc8
