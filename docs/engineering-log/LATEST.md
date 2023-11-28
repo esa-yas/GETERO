@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12906
-- when: 2023-11-28T13:25:48Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 12907
+- when: 2023-11-28T14:14:35Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Add covering indexes for task board queries behind feature flag
-- checksum: cd8bc65456b1014d79d4751aac68a471b1c00b20fff4043b68d3ebcad495e54e
+- kind: fix
+- message: Fix sprint date validation when overlapping in API gateway
+- checksum: 1266a896bdf82b02f81ecb4844eb1c523d9a1e07eff1eb2bb9082668d25e7501
