@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12895
-- when: 2023-11-28T08:36:36Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 12896
+- when: 2023-11-28T08:49:08Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add Kanban column configuration per project behind feature flag
-- checksum: 60074b931fdc4cb37008993001cba1b2755d6fc92287e306c421c05aff924b8c
+- kind: security
+- message: security: Add signed URL pattern for file downloads after incident review
+- checksum: b49c36f56bc3fb604a84cf05302484fa788976bfb33bf1be564857a82977ec52
