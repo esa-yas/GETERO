@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12913 / 37897
+Progress: 12914 / 37897
 
-- `2023-11-27T18:21:37Z` — **Marcus Webb**: Fix WebSocket reconnect storm on mobile networks for multi-tenant path
 - `2023-11-27T18:44:55Z` — **Marcus Webb**: Optimize customer search query performance behind feature flag
 - `2023-11-27T18:51:43Z` — **Diego Alvarez**: security: Audit log permission grant/revoke events (#4876)
 - `2023-11-27T19:00:50Z` — **Amira Hassan**: test: Add project kanban move regression tests behind feature flag
@@ -44,3 +43,4 @@ Progress: 12913 / 37897
 - `2023-11-28T18:16:59Z` — **Diego Alvarez**: Fix soft-deleted customers appearing in search in API gateway
 - `2023-11-28T18:35:08Z` — **Ava Chen**: test: Add project kanban move regression tests (#4912)
 - `2023-11-28T18:53:37Z` — **Hannah Lind**: Add leave request approval workflow
+- `2023-11-28T19:14:36Z` — **Amira Hassan**: Fix task assignee unique constraint clash behind feature flag

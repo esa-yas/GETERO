@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12913
-- when: 2023-11-28T18:53:37Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 12914
+- when: 2023-11-28T19:14:36Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: feat
-- message: Add leave request approval workflow
-- checksum: 6222fc77591f6e518bac8053d12505f7dac0f7d1437ee59dd2560f03edc0ccc0
+- kind: fix
+- message: Fix task assignee unique constraint clash behind feature flag
+- checksum: 269619ec1f62ac5139ab247e4d271e14509e45b864937333c08b5f7c3778d6cf
