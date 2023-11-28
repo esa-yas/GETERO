@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12910 / 37897
+Progress: 12911 / 37897
 
-- `2023-11-27T17:38:58Z` — **Ava Chen**: fix: Fix attendance timezone boundary after incident review
 - `2023-11-27T17:51:02Z` — **Priya Nair**: feat: Add assignment submission flow for multi-tenant path
 - `2023-11-27T17:56:34Z` — **Kai Nakamura**: Add CRM customer profile model with better error codes
 - `2023-11-27T18:21:37Z` — **Marcus Webb**: Fix WebSocket reconnect storm on mobile networks for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 12910 / 37897
 - `2023-11-28T14:54:28Z` — **Amira Hassan**: feat: Add API key management for integrations after incident review
 - `2023-11-28T17:24:51Z` — **Marcus Webb**: Cache dashboard KPI partial aggregates behind feature flag
 - `2023-11-28T17:28:38Z` — **Riley Brooks**: refactor: Reorganize Fastify plugin registration order
+- `2023-11-28T18:16:59Z` — **Diego Alvarez**: Fix soft-deleted customers appearing in search in API gateway

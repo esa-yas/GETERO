@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12910
-- when: 2023-11-28T17:28:38Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 12911
+- when: 2023-11-28T18:16:59Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Reorganize Fastify plugin registration order
-- checksum: b88bcb8e40a6ea25fe6a8b5407948165e3ea1117a6143f9d0b48028cc6360437
+- kind: fix
+- message: Fix soft-deleted customers appearing in search in API gateway
+- checksum: de6bb92353c8123fb63815e2d8dc96a7bca683c668e776cd8d476fa6bf6530aa
