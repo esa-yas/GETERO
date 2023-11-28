@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12885 / 37897
+Progress: 12886 / 37897
 
-- `2023-11-26T20:53:10Z` — **Hannah Lind**: chore: Refresh seed data for demo organization for multi-tenant path
 - `2023-11-26T22:05:56Z` — **Leo Petrov**: Fix pipeline stage reorder off-by-one
 - `2023-11-26T22:42:57Z` — **Hannah Lind**: fix: Fix attendance timezone boundary after incident review
 - `2023-11-27T00:40:28Z` — **Amira Hassan**: Fix soft-deleted customers appearing in search
@@ -44,3 +43,4 @@ Progress: 12885 / 37897
 - `2023-11-27T23:39:21Z` — **Diego Alvarez**: chore: Bump Fastify and security-related plugins for multi-tenant path
 - `2023-11-27T23:44:05Z` — **Leo Petrov**: refactor: Simplify LMS progress calculation pipeline
 - `2023-11-28T01:00:15Z` — **Leo Petrov**: feat: Add sprint planning entities
+- `2023-11-28T01:13:00Z` — **Ava Chen**: Fix pipeline stage reorder off-by-one for multi-tenant path
