@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12890
-- when: 2023-11-28T06:12:57Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 12891
+- when: 2023-11-28T07:02:15Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add notification center scaffolding with better error codes
-- checksum: f46e5786411324c4f7d45ed0f6e6a9c6d63927119f252f7038898a1e55d85bc8
+- kind: perf
+- message: perf: Add covering indexes for task board queries behind feature flag
+- checksum: b47bdb8b5149f6d8c7987618d97a7529c0be5ff65362df880d151f5f6499347b
