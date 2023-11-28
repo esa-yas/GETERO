@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12907
-- when: 2023-11-28T14:14:35Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 12908
+- when: 2023-11-28T14:54:28Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix sprint date validation when overlapping in API gateway
-- checksum: 1266a896bdf82b02f81ecb4844eb1c523d9a1e07eff1eb2bb9082668d25e7501
+- kind: feat
+- message: feat: Add API key management for integrations after incident review
+- checksum: 82105948d6a999ce6a6251abfc1d9c5698110f4cd31d77e24f317195ded61166
