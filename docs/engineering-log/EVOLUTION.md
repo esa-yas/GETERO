@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12898 / 37897
+Progress: 12899 / 37897
 
-- `2023-11-27T14:01:50Z` — **Jonah Blake**: feat: Add instructor dashboard aggregate queries
 - `2023-11-27T14:42:51Z` — **Sofia Park**: security: Restrict role assignment to org admins for multi-tenant path
 - `2023-11-27T14:49:41Z` — **Sofia Park**: Add HR leave policy configuration guide after incident review
 - `2023-11-27T15:54:54Z` — **Elena Rossi**: fix: Fix leave balance double-decrement in API gateway
@@ -44,3 +43,4 @@ Progress: 12898 / 37897
 - `2023-11-28T08:49:08Z` — **Ava Chen**: security: Add signed URL pattern for file downloads after incident review
 - `2023-11-28T08:59:15Z` — **Amira Hassan**: Normalize list DTO mappers across modules
 - `2023-11-28T09:26:21Z` — **Sofia Park**: feat: Add sales pipeline and stage transitions across packages
+- `2023-11-28T09:38:05Z` — **Sofia Park**: Add signed URL pattern for file downloads

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12898
-- when: 2023-11-28T09:26:21Z
+- commit_index: 12899
+- when: 2023-11-28T09:38:05Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add sales pipeline and stage transitions across packages
-- checksum: 33d9236a2d9afba6f735773403e9e0254d547f755e99319fe9cd1f6cce9f3856
+- kind: security
+- message: Add signed URL pattern for file downloads
+- checksum: 6dd694c3db17226c8b04a140ee480b1d5e0ba3b46887ce00559d0e01f338b5d7
