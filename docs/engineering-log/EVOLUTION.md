@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12903 / 37897
+Progress: 12904 / 37897
 
-- `2023-11-27T16:12:06Z` — **Ava Chen**: Improve database indexing strategy for CRM behind feature flag
 - `2023-11-27T16:14:49Z` — **Jonah Blake**: Fix attendance timezone boundary across packages
 - `2023-11-27T16:42:59Z` — **Noah Okonkwo**: Refactor CRM repositories for tenant scoping
 - `2023-11-27T17:09:19Z` — **Elena Rossi**: fix: Fix file upload MIME allowlist bypass behind feature flag
@@ -44,3 +43,4 @@ Progress: 12903 / 37897
 - `2023-11-28T11:33:18Z` — **Hannah Lind**: feat: Add opportunity amount forecasting fields
 - `2023-11-28T11:57:45Z` — **Amira Hassan**: chore: Upgrade Prisma and regenerate client for multi-tenant path
 - `2023-11-28T12:52:24Z` — **Kai Nakamura**: Fix CRM search pagination total count with better error codes
+- `2023-11-28T12:53:15Z` — **Hannah Lind**: docs: Add HR leave policy configuration guide (#4904)
