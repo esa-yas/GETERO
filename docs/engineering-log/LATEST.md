@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12905
-- when: 2023-11-28T13:12:20Z
+- commit_index: 12906
+- when: 2023-11-28T13:25:48Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Refactor CRM repositories for tenant scoping behind feature flag
-- checksum: d90efee5018723c46e9d5765c4ed2690eb1ce85e777f400a03547f27603049bb
+- kind: perf
+- message: perf: Add covering indexes for task board queries behind feature flag
+- checksum: cd8bc65456b1014d79d4751aac68a471b1c00b20fff4043b68d3ebcad495e54e
