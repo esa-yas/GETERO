@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12908
-- when: 2023-11-28T14:54:28Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 12909
+- when: 2023-11-28T17:24:51Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add API key management for integrations after incident review
-- checksum: 82105948d6a999ce6a6251abfc1d9c5698110f4cd31d77e24f317195ded61166
+- kind: perf
+- message: Cache dashboard KPI partial aggregates behind feature flag
+- checksum: 7265aaa2807f0837c6b8c12f21014540af764e2605bf8f04aad53a80f5e7677b
