@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12918 / 37897
+Progress: 12919 / 37897
 
-- `2023-11-27T20:26:09Z` — **Theo Martin**: refactor: Refactor CRM repositories for tenant scoping behind feature flag
 - `2023-11-27T21:34:15Z` — **Diego Alvarez**: fix: Fix pipeline stage reorder off-by-one across packages
 - `2023-11-27T21:48:04Z` — **Jonah Blake**: feat: Add lesson progress tracking
 - `2023-11-27T22:54:08Z` — **Sofia Park**: chore: Align ESLint rules across packages in API gateway
@@ -44,3 +43,4 @@ Progress: 12918 / 37897
 - `2023-11-28T20:22:45Z` — **Priya Nair**: Reorganize Fastify plugin registration order for multi-tenant path
 - `2023-11-28T20:49:04Z` — **Diego Alvarez**: fix: Fix leave balance double-decrement
 - `2023-11-28T21:06:19Z` — **Diego Alvarez**: Upgrade Prisma and regenerate client with better error codes
+- `2023-11-28T21:26:39Z` — **Marcus Webb**: Document CRM pipeline stage contracts
