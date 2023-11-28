@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12891
-- when: 2023-11-28T07:02:15Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 12892
+- when: 2023-11-28T07:22:45Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Add covering indexes for task board queries behind feature flag
-- checksum: b47bdb8b5149f6d8c7987618d97a7529c0be5ff65362df880d151f5f6499347b
+- kind: fix
+- message: fix: Fix WebSocket reconnect storm on mobile networks for multi-tenant path
+- checksum: 68e69efc1ae3924e9a1c210a029f6cef92e62239bb77e1e3a00257d5ed604980
