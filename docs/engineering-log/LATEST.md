@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12914
-- when: 2023-11-28T19:14:36Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 12915
+- when: 2023-11-28T20:08:41Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix task assignee unique constraint clash behind feature flag
-- checksum: 269619ec1f62ac5139ab247e4d271e14509e45b864937333c08b5f7c3778d6cf
+- kind: feat
+- message: feat: Add sales pipeline and stage transitions
+- checksum: 3a3f87d23a9dbce589d3e1551ef8cf3ae3c60ec9e83f2d02a7a042c03f8603f4

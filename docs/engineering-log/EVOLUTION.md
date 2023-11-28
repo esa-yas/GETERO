@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12914 / 37897
+Progress: 12915 / 37897
 
-- `2023-11-27T18:44:55Z` — **Marcus Webb**: Optimize customer search query performance behind feature flag
 - `2023-11-27T18:51:43Z` — **Diego Alvarez**: security: Audit log permission grant/revoke events (#4876)
 - `2023-11-27T19:00:50Z` — **Amira Hassan**: test: Add project kanban move regression tests behind feature flag
 - `2023-11-27T20:25:12Z` — **Grace Osei**: refactor: Normalize list DTO mappers across modules with better error codes
@@ -44,3 +43,4 @@ Progress: 12914 / 37897
 - `2023-11-28T18:35:08Z` — **Ava Chen**: test: Add project kanban move regression tests (#4912)
 - `2023-11-28T18:53:37Z` — **Hannah Lind**: Add leave request approval workflow
 - `2023-11-28T19:14:36Z` — **Amira Hassan**: Fix task assignee unique constraint clash behind feature flag
+- `2023-11-28T20:08:41Z` — **Hannah Lind**: feat: Add sales pipeline and stage transitions
