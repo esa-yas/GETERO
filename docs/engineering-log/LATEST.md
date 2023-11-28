@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12900
-- when: 2023-11-28T10:05:18Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 12901
+- when: 2023-11-28T11:33:18Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: refactor
-- message: Reorganize Fastify plugin registration order
-- checksum: 1e7d966b05b373543a76d42332e8d9eb00f3dfcf341619051aaaf25b4ff875c1
+- kind: feat
+- message: feat: Add opportunity amount forecasting fields
+- checksum: 77ac5ac359133e408af9decf0ffca313e74ef02d5df7daa58ba1cffb6f510c20
