@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12920
-- when: 2023-11-28T22:03:45Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 12921
+- when: 2023-11-28T22:58:05Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix exam attempt score rounding after incident review
-- checksum: bb950954e594d121db7d6779317e5e64b2e4f587f18c50fd597b6df218e2df1a
+- kind: refactor
+- message: Reorganize Fastify plugin registration order
+- checksum: a6bc2cbd04a84f4ecbe015488e369b315dbddc69cebb83cbfc817ba1bf9b80c9

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12920 / 37897
+Progress: 12921 / 37897
 
-- `2023-11-27T21:48:04Z` — **Jonah Blake**: feat: Add lesson progress tracking
 - `2023-11-27T22:54:08Z` — **Sofia Park**: chore: Align ESLint rules across packages in API gateway
 - `2023-11-27T23:39:21Z` — **Diego Alvarez**: chore: Bump Fastify and security-related plugins for multi-tenant path
 - `2023-11-27T23:44:05Z` — **Leo Petrov**: refactor: Simplify LMS progress calculation pipeline
@@ -44,3 +43,4 @@ Progress: 12920 / 37897
 - `2023-11-28T21:06:19Z` — **Diego Alvarez**: Upgrade Prisma and regenerate client with better error codes
 - `2023-11-28T21:26:39Z` — **Marcus Webb**: Document CRM pipeline stage contracts
 - `2023-11-28T22:03:45Z` — **Jonah Blake**: Fix exam attempt score rounding after incident review
+- `2023-11-28T22:58:05Z` — **Leo Petrov**: Reorganize Fastify plugin registration order
