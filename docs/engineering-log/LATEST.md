@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12896
-- when: 2023-11-28T08:49:08Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 12897
+- when: 2023-11-28T08:59:15Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: security
-- message: security: Add signed URL pattern for file downloads after incident review
-- checksum: b49c36f56bc3fb604a84cf05302484fa788976bfb33bf1be564857a82977ec52
+- kind: refactor
+- message: Normalize list DTO mappers across modules
+- checksum: ed681db664f39826acdf5a8d7c6d5eea06f9a491aa04b70230a1f0131db5b999
