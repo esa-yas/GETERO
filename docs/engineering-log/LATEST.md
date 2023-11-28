@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12892
-- when: 2023-11-28T07:22:45Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 12893
+- when: 2023-11-28T08:00:11Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix WebSocket reconnect storm on mobile networks for multi-tenant path
-- checksum: 68e69efc1ae3924e9a1c210a029f6cef92e62239bb77e1e3a00257d5ed604980
+- kind: security
+- message: Add signed URL pattern for file downloads
+- checksum: a69108ec7654a1d6fe959f1c82447a7244f2fc84e6cd24b4a1433e3d8842eef8
