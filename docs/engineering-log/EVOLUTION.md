@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12884 / 37897
+Progress: 12885 / 37897
 
-- `2023-11-26T18:56:09Z` — **Sofia Park**: test: Add integration tests for lead conversion
 - `2023-11-26T20:53:10Z` — **Hannah Lind**: chore: Refresh seed data for demo organization for multi-tenant path
 - `2023-11-26T22:05:56Z` — **Leo Petrov**: Fix pipeline stage reorder off-by-one
 - `2023-11-26T22:42:57Z` — **Hannah Lind**: fix: Fix attendance timezone boundary after incident review
@@ -44,3 +43,4 @@ Progress: 12884 / 37897
 - `2023-11-27T22:54:08Z` — **Sofia Park**: chore: Align ESLint rules across packages in API gateway
 - `2023-11-27T23:39:21Z` — **Diego Alvarez**: chore: Bump Fastify and security-related plugins for multi-tenant path
 - `2023-11-27T23:44:05Z` — **Leo Petrov**: refactor: Simplify LMS progress calculation pipeline
+- `2023-11-28T01:00:15Z` — **Leo Petrov**: feat: Add sprint planning entities
