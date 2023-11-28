@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12911
-- when: 2023-11-28T18:16:59Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 12912
+- when: 2023-11-28T18:35:08Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix soft-deleted customers appearing in search in API gateway
-- checksum: de6bb92353c8123fb63815e2d8dc96a7bca683c668e776cd8d476fa6bf6530aa
+- kind: test
+- message: test: Add project kanban move regression tests (#4912)
+- checksum: 21fa99c4d148fa597f5bd5516d69506fff1803b6ac01fbce3c236085ac47ab3e
