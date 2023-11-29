@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12938
-- when: 2023-11-29T15:45:34Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 12939
+- when: 2023-11-29T16:46:13Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: test
-- message: Add integration tests for lead conversion across packages
-- checksum: 2065cf119757a241f630f0f311b94139c67b58c8a0980f8324d3f6f8708fa405
+- kind: refactor
+- message: Simplify LMS progress calculation pipeline after incident review
+- checksum: 8ea4514b6dd5747d171ee3440f7facafc1f3194162b76e8b3a2a422e716010ae

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12938 / 37897
+Progress: 12939 / 37897
 
-- `2023-11-28T09:38:05Z` — **Sofia Park**: Add signed URL pattern for file downloads
 - `2023-11-28T10:05:18Z` — **Diego Alvarez**: Reorganize Fastify plugin registration order
 - `2023-11-28T11:33:18Z` — **Hannah Lind**: feat: Add opportunity amount forecasting fields
 - `2023-11-28T11:57:45Z` — **Amira Hassan**: chore: Upgrade Prisma and regenerate client for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 12938 / 37897
 - `2023-11-29T12:49:48Z` — **Grace Osei**: Fix WebSocket reconnect storm on mobile networks with better error codes
 - `2023-11-29T14:59:10Z` — **Sofia Park**: Add leave request approval workflow (#4937)
 - `2023-11-29T15:45:34Z` — **Kai Nakamura**: Add integration tests for lead conversion across packages
+- `2023-11-29T16:46:13Z` — **Priya Nair**: Simplify LMS progress calculation pipeline after incident review
