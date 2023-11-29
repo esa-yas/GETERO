@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12941
-- when: 2023-11-29T17:41:42Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 12942
+- when: 2023-11-29T18:24:51Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: docs
-- message: Document CRM pipeline stage contracts behind feature flag
-- checksum: 1a9b3af270ed91f8c20b56741a543d77b8d55a284f72f870dbbfb38b59200cc8
+- kind: fix
+- message: Fix task assignee unique constraint clash
+- checksum: 6c7d3a11ee459af69b68085cd5ba56ffc2216aad39af16abf5b1ad26fb033a1c
