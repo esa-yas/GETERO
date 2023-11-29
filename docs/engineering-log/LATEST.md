@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12930
-- when: 2023-11-29T09:17:25Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 12931
+- when: 2023-11-29T09:39:05Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add assignment submission flow across packages
-- checksum: 112ba0e5a96f63d4114a2eff9267b14189896655eec26066de475477fb989ff5
+- message: feat: Add skills taxonomy and employee skills behind feature flag
+- checksum: 165b7672a9df85e54f62fdb821c0f9cc929d60df2a3453bd2171e8353b5d00cc
