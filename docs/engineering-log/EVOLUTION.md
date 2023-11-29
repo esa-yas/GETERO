@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12931 / 37897
+Progress: 12932 / 37897
 
-- `2023-11-28T07:22:45Z` — **Ava Chen**: fix: Fix WebSocket reconnect storm on mobile networks for multi-tenant path
 - `2023-11-28T08:00:11Z` — **Theo Martin**: Add signed URL pattern for file downloads
 - `2023-11-28T08:35:09Z` — **Theo Martin**: feat: Add time entry logging API with better error codes
 - `2023-11-28T08:36:36Z` — **Theo Martin**: feat: Add Kanban column configuration per project behind feature flag
@@ -44,3 +43,4 @@ Progress: 12931 / 37897
 - `2023-11-29T08:45:09Z` — **Theo Martin**: feat: Add project and task domain models
 - `2023-11-29T09:17:25Z` — **Elena Rossi**: feat: Add assignment submission flow across packages
 - `2023-11-29T09:39:05Z` — **Marcus Webb**: feat: Add skills taxonomy and employee skills behind feature flag
+- `2023-11-29T09:56:15Z` — **Jonah Blake**: feat: Add file attachment metadata model in API gateway
