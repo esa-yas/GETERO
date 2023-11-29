@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12928 / 37897
+Progress: 12929 / 37897
 
-- `2023-11-28T05:48:52Z` — **Noah Okonkwo**: docs: Document CRM pipeline stage contracts for multi-tenant path
 - `2023-11-28T06:12:57Z` — **Sofia Park**: feat: Add notification center scaffolding with better error codes
 - `2023-11-28T07:02:15Z` — **Riley Brooks**: perf: Add covering indexes for task board queries behind feature flag
 - `2023-11-28T07:22:45Z` — **Ava Chen**: fix: Fix WebSocket reconnect storm on mobile networks for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 12928 / 37897
 - `2023-11-29T07:09:44Z` — **Ava Chen**: perf: Cache dashboard KPI partial aggregates behind feature flag
 - `2023-11-29T07:09:51Z` — **Sofia Park**: test: Add project kanban move regression tests across packages
 - `2023-11-29T08:00:30Z` — **Sofia Park**: Add exam and question bank models in API gateway
+- `2023-11-29T08:45:09Z` — **Theo Martin**: feat: Add project and task domain models

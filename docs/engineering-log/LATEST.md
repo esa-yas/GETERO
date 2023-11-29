@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12928
-- when: 2023-11-29T08:00:30Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 12929
+- when: 2023-11-29T08:45:09Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
 - kind: feat
-- message: Add exam and question bank models in API gateway
-- checksum: e6dd1bd462b0219abcf4c3607cff073ffbf382f8e66be1913e79cdbc7751991d
+- message: feat: Add project and task domain models
+- checksum: 94e861218a845e4c59467141535da6b360346022f690de73e73e9ed326f73c60
