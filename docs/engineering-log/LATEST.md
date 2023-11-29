@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12923
-- when: 2023-11-29T04:44:28Z
+- commit_index: 12924
+- when: 2023-11-29T05:05:02Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
 - kind: chore
-- message: chore: Upgrade Prisma and regenerate client behind feature flag
-- checksum: 62f3dbd68e5c33cfe1e82529da3ed05e58054054ff27bf92346beb8b8bacde52
+- message: chore: Update React Query defaults for stale times
+- checksum: 1624aa0ed6e2d7082b7133d218f28a76d6c0cc764a8008a427ff8d4110f0b2c5
