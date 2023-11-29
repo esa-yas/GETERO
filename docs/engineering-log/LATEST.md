@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12932
-- when: 2023-11-29T09:56:15Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 12933
+- when: 2023-11-29T09:59:58Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add file attachment metadata model in API gateway
-- checksum: 2c1634ee5ac5f33871c2892d391d7228c054e432fa7558b09eb3e9167d439a69
+- message: Add milestone tracking for projects for multi-tenant path
+- checksum: 394e2d81b2d137d5ba1aeed7494c2ba7b8554405004364a7ecbcdb2a9515be3c
