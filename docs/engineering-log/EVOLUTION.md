@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12937 / 37897
+Progress: 12938 / 37897
 
-- `2023-11-28T09:26:21Z` — **Sofia Park**: feat: Add sales pipeline and stage transitions across packages
 - `2023-11-28T09:38:05Z` — **Sofia Park**: Add signed URL pattern for file downloads
 - `2023-11-28T10:05:18Z` — **Diego Alvarez**: Reorganize Fastify plugin registration order
 - `2023-11-28T11:33:18Z` — **Hannah Lind**: feat: Add opportunity amount forecasting fields
@@ -44,3 +43,4 @@ Progress: 12937 / 37897
 - `2023-11-29T12:09:48Z` — **Theo Martin**: Add opportunity amount forecasting fields
 - `2023-11-29T12:49:48Z` — **Grace Osei**: Fix WebSocket reconnect storm on mobile networks with better error codes
 - `2023-11-29T14:59:10Z` — **Sofia Park**: Add leave request approval workflow (#4937)
+- `2023-11-29T15:45:34Z` — **Kai Nakamura**: Add integration tests for lead conversion across packages
