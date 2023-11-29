@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12939
-- when: 2023-11-29T16:46:13Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 12940
+- when: 2023-11-29T16:58:24Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: refactor
-- message: Simplify LMS progress calculation pipeline after incident review
-- checksum: 8ea4514b6dd5747d171ee3440f7facafc1f3194162b76e8b3a2a422e716010ae
+- kind: fix
+- message: fix: Fix WebSocket reconnect storm on mobile networks in API gateway
+- checksum: 4bf416668ea4ba5321561fe8593c68ef3d7fad4e833d1e88bceb34c21301df9a
