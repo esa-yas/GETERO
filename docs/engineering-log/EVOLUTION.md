@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12943 / 37897
+Progress: 12944 / 37897
 
-- `2023-11-28T12:53:15Z` — **Hannah Lind**: docs: Add HR leave policy configuration guide (#4904)
 - `2023-11-28T13:12:20Z` — **Hannah Lind**: refactor: Refactor CRM repositories for tenant scoping behind feature flag
 - `2023-11-28T13:25:48Z` — **Hannah Lind**: perf: Add covering indexes for task board queries behind feature flag
 - `2023-11-28T14:14:35Z` — **Sofia Park**: Fix sprint date validation when overlapping in API gateway
@@ -44,3 +43,4 @@ Progress: 12943 / 37897
 - `2023-11-29T17:41:42Z` — **Ava Chen**: Document CRM pipeline stage contracts behind feature flag
 - `2023-11-29T18:24:51Z` — **Grace Osei**: Fix task assignee unique constraint clash
 - `2023-11-29T19:41:42Z` — **Grace Osei**: refactor: Extract project permission checks shared helper in API gateway
+- `2023-11-29T19:44:31Z` — **Leo Petrov**: refactor: Reorganize Fastify plugin registration order for multi-tenant path
