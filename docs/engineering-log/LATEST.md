@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12929
-- when: 2023-11-29T08:45:09Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 12930
+- when: 2023-11-29T09:17:25Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add project and task domain models
-- checksum: 94e861218a845e4c59467141535da6b360346022f690de73e73e9ed326f73c60
+- message: feat: Add assignment submission flow across packages
+- checksum: 112ba0e5a96f63d4114a2eff9267b14189896655eec26066de475477fb989ff5
