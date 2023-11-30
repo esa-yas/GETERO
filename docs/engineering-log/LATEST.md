@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12947
-- when: 2023-11-30T06:38:17Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 12948
+- when: 2023-11-30T07:51:24Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix course enrollment capacity race with better error codes
-- checksum: 99b5259f5bfaac1d3a1c6c05b57f2c5902b19319a834389b228f0d3e3fc77870
+- kind: test
+- message: test: Add leave approval workflow tests across packages
+- checksum: ec25a8e4dc642499abada860f02b3218cd3178ee0308fa01d6af83f3cf215f39
