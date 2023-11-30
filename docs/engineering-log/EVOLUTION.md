@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12960 / 37897
+Progress: 12961 / 37897
 
-- `2023-11-28T22:58:05Z` — **Leo Petrov**: Reorganize Fastify plugin registration order
 - `2023-11-28T23:11:59Z` — **Grace Osei**: Fix task assignee unique constraint clash
 - `2023-11-29T04:44:28Z` — **Amira Hassan**: chore: Upgrade Prisma and regenerate client behind feature flag
 - `2023-11-29T05:05:02Z` — **Amira Hassan**: chore: Update React Query defaults for stale times
@@ -44,3 +43,4 @@ Progress: 12960 / 37897
 - `2023-11-30T14:12:43Z` — **Ava Chen**: feat: Add customer communication history notes with better error codes
 - `2023-11-30T14:46:40Z` — **Amira Hassan**: Fix leave balance double-decrement
 - `2023-11-30T14:49:36Z` — **Grace Osei**: test: Add integration tests for lead conversion in API gateway
+- `2023-11-30T15:19:14Z` — **Hannah Lind**: test: Add integration tests for lead conversion with better error codes
