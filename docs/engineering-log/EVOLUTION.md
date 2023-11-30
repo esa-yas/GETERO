@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12948 / 37897
+Progress: 12949 / 37897
 
-- `2023-11-28T17:24:51Z` — **Marcus Webb**: Cache dashboard KPI partial aggregates behind feature flag
 - `2023-11-28T17:28:38Z` — **Riley Brooks**: refactor: Reorganize Fastify plugin registration order
 - `2023-11-28T18:16:59Z` — **Diego Alvarez**: Fix soft-deleted customers appearing in search in API gateway
 - `2023-11-28T18:35:08Z` — **Ava Chen**: test: Add project kanban move regression tests (#4912)
@@ -44,3 +43,4 @@ Progress: 12948 / 37897
 - `2023-11-30T06:20:27Z` — **Noah Okonkwo**: fix: Fix soft-deleted customers appearing in search
 - `2023-11-30T06:38:17Z` — **Grace Osei**: fix: Fix course enrollment capacity race with better error codes
 - `2023-11-30T07:51:24Z` — **Elena Rossi**: test: Add leave approval workflow tests across packages
+- `2023-11-30T07:56:36Z` — **Jonah Blake**: perf: Optimize customer search query performance after incident review
