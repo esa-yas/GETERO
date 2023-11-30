@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12958 / 37897
+Progress: 12959 / 37897
 
-- `2023-11-28T21:26:39Z` — **Marcus Webb**: Document CRM pipeline stage contracts
 - `2023-11-28T22:03:45Z` — **Jonah Blake**: Fix exam attempt score rounding after incident review
 - `2023-11-28T22:58:05Z` — **Leo Petrov**: Reorganize Fastify plugin registration order
 - `2023-11-28T23:11:59Z` — **Grace Osei**: Fix task assignee unique constraint clash
@@ -44,3 +43,4 @@ Progress: 12958 / 37897
 - `2023-11-30T12:19:20Z` — **Sofia Park**: feat: Add certificate issuance records after incident review
 - `2023-11-30T13:24:22Z` — **Jonah Blake**: Enforce tenant isolation on CRM list endpoints
 - `2023-11-30T14:12:43Z` — **Ava Chen**: feat: Add customer communication history notes with better error codes
+- `2023-11-30T14:46:40Z` — **Amira Hassan**: Fix leave balance double-decrement
