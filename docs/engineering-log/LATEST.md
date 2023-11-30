@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12952
-- when: 2023-11-30T11:14:43Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 12953
+- when: 2023-11-30T11:28:28Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix soft-deleted customers appearing in search in API gateway
-- checksum: 08f3c64c270d0d586c3a7502fdb8bf85ecbd0b32954648ddadb6ebb2aabfcc8a
+- kind: feat
+- message: feat: Add webhook endpoint registration
+- checksum: 24f52ef961aeab80e52ed78d93d9a205492dbe8948c69d6a42ed0ff6cff3ab56
