@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12962 / 37897
+Progress: 12963 / 37897
 
-- `2023-11-29T04:44:28Z` — **Amira Hassan**: chore: Upgrade Prisma and regenerate client behind feature flag
 - `2023-11-29T05:05:02Z` — **Amira Hassan**: chore: Update React Query defaults for stale times
 - `2023-11-29T05:11:47Z` — **Ava Chen**: feat: Add learning path composition behind feature flag
 - `2023-11-29T07:09:44Z` — **Ava Chen**: perf: Cache dashboard KPI partial aggregates behind feature flag
@@ -44,3 +43,4 @@ Progress: 12962 / 37897
 - `2023-11-30T14:49:36Z` — **Grace Osei**: test: Add integration tests for lead conversion in API gateway
 - `2023-11-30T15:19:14Z` — **Hannah Lind**: test: Add integration tests for lead conversion with better error codes
 - `2023-11-30T15:24:38Z` — **Priya Nair**: fix: Fix attendance timezone boundary
+- `2023-11-30T15:51:46Z` — **Ava Chen**: fix: Fix task assignee unique constraint clash (#4963)
