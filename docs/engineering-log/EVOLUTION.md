@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12953 / 37897
+Progress: 12954 / 37897
 
-- `2023-11-28T19:14:36Z` — **Amira Hassan**: Fix task assignee unique constraint clash behind feature flag
 - `2023-11-28T20:08:41Z` — **Hannah Lind**: feat: Add sales pipeline and stage transitions
 - `2023-11-28T20:22:45Z` — **Priya Nair**: Reorganize Fastify plugin registration order for multi-tenant path
 - `2023-11-28T20:49:04Z` — **Diego Alvarez**: fix: Fix leave balance double-decrement
@@ -44,3 +43,4 @@ Progress: 12953 / 37897
 - `2023-11-30T09:27:58Z` — **Riley Brooks**: Align ESLint rules across packages
 - `2023-11-30T11:14:43Z` — **Kai Nakamura**: Fix soft-deleted customers appearing in search in API gateway
 - `2023-11-30T11:28:28Z` — **Sofia Park**: feat: Add webhook endpoint registration
+- `2023-11-30T11:58:38Z` — **Amira Hassan**: test: Expand CRM customer search unit tests
