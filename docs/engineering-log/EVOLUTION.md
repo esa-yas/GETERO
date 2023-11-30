@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12946 / 37897
+Progress: 12947 / 37897
 
-- `2023-11-28T14:14:35Z` — **Sofia Park**: Fix sprint date validation when overlapping in API gateway
 - `2023-11-28T14:54:28Z` — **Amira Hassan**: feat: Add API key management for integrations after incident review
 - `2023-11-28T17:24:51Z` — **Marcus Webb**: Cache dashboard KPI partial aggregates behind feature flag
 - `2023-11-28T17:28:38Z` — **Riley Brooks**: refactor: Reorganize Fastify plugin registration order
@@ -44,3 +43,4 @@ Progress: 12946 / 37897
 - `2023-11-29T19:44:31Z` — **Leo Petrov**: refactor: Reorganize Fastify plugin registration order for multi-tenant path
 - `2023-11-30T00:30:43Z` — **Kai Nakamura**: docs: Update API docs for project time entries with better error codes
 - `2023-11-30T06:20:27Z` — **Noah Okonkwo**: fix: Fix soft-deleted customers appearing in search
+- `2023-11-30T06:38:17Z` — **Grace Osei**: fix: Fix course enrollment capacity race with better error codes

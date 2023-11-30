@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12946
-- when: 2023-11-30T06:20:27Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 12947
+- when: 2023-11-30T06:38:17Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
 - kind: fix
-- message: fix: Fix soft-deleted customers appearing in search
-- checksum: f48cfead45bdcdf86e6d8d76ad4c3fc572b462f74231c8e68bf9237c620d5e36
+- message: fix: Fix course enrollment capacity race with better error codes
+- checksum: 99b5259f5bfaac1d3a1c6c05b57f2c5902b19319a834389b228f0d3e3fc77870
