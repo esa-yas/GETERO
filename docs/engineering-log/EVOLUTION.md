@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12966 / 37897
+Progress: 12967 / 37897
 
-- `2023-11-29T07:09:51Z` — **Sofia Park**: test: Add project kanban move regression tests across packages
 - `2023-11-29T08:00:30Z` — **Sofia Park**: Add exam and question bank models in API gateway
 - `2023-11-29T08:45:09Z` — **Theo Martin**: feat: Add project and task domain models
 - `2023-11-29T09:17:25Z` — **Elena Rossi**: feat: Add assignment submission flow across packages
@@ -44,3 +43,4 @@ Progress: 12966 / 37897
 - `2023-11-30T16:56:15Z` — **Ava Chen**: security: Audit log permission grant/revoke events across packages
 - `2023-11-30T17:14:58Z` — **Priya Nair**: Add skills taxonomy and employee skills
 - `2023-11-30T17:15:06Z` — **Elena Rossi**: Document CRM pipeline stage contracts for multi-tenant path
+- `2023-11-30T17:30:01Z` — **Priya Nair**: chore: Refresh seed data for demo organization for multi-tenant path
