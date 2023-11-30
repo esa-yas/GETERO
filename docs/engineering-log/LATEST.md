@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12954
-- when: 2023-11-30T11:58:38Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 12955
+- when: 2023-11-30T12:03:44Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: test
-- message: test: Expand CRM customer search unit tests
-- checksum: 15c18e4ff38889176183a81d47eccf286d073533e24a847e5c981122145304c1
+- kind: feat
+- message: feat: Add customer communication history notes in API gateway
+- checksum: e1a705d610c7e173781ea8db3079651c2d199b99eec210bcb3b278e629210d72
