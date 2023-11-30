@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12951
-- when: 2023-11-30T09:27:58Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 12952
+- when: 2023-11-30T11:14:43Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: chore
-- message: Align ESLint rules across packages
-- checksum: 8a670eaba7c40e93e91b0ad6a02e5e63d3c661d3f02480ff1c323e6d020dbcfa
+- kind: fix
+- message: Fix soft-deleted customers appearing in search in API gateway
+- checksum: 08f3c64c270d0d586c3a7502fdb8bf85ecbd0b32954648ddadb6ebb2aabfcc8a

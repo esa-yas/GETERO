@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12951 / 37897
+Progress: 12952 / 37897
 
-- `2023-11-28T18:35:08Z` — **Ava Chen**: test: Add project kanban move regression tests (#4912)
 - `2023-11-28T18:53:37Z` — **Hannah Lind**: Add leave request approval workflow
 - `2023-11-28T19:14:36Z` — **Amira Hassan**: Fix task assignee unique constraint clash behind feature flag
 - `2023-11-28T20:08:41Z` — **Hannah Lind**: feat: Add sales pipeline and stage transitions
@@ -44,3 +43,4 @@ Progress: 12951 / 37897
 - `2023-11-30T07:56:36Z` — **Jonah Blake**: perf: Optimize customer search query performance after incident review
 - `2023-11-30T08:15:58Z` — **Sofia Park**: test: Add project kanban move regression tests across packages
 - `2023-11-30T09:27:58Z` — **Riley Brooks**: Align ESLint rules across packages
+- `2023-11-30T11:14:43Z` — **Kai Nakamura**: Fix soft-deleted customers appearing in search in API gateway
