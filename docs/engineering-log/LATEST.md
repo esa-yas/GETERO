@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12969
-- when: 2023-11-30T17:37:04Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 12970
+- when: 2023-11-30T18:07:34Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix exam attempt score rounding
-- checksum: 7485e26e3c836c023e25c7e74262527d8db34ea4932f7ff08367637d55a5c489
+- kind: refactor
+- message: refactor: Reorganize Fastify plugin registration order (#4970)
+- checksum: 3caab2aace8cbbf2597c3291fe704769bdb9d7691c06cc90db941c71f734cc22
