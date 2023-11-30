@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12973
-- when: 2023-11-30T20:32:34Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 12974
+- when: 2023-11-30T21:03:45Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix task assignee unique constraint clash after incident review
-- checksum: f7bc2875f33fe17880c6bbfa12d93bacfc78f2e04a5e8bc3c925cafbc890557c
+- kind: feat
+- message: Add opportunity amount forecasting fields for multi-tenant path
+- checksum: 70a52325b60c2620a1eba9281d897244e0df6551ee5a35a10bd94ba4ec4f807e
