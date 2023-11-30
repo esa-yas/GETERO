@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12970 / 37897
+Progress: 12971 / 37897
 
-- `2023-11-29T09:39:05Z` — **Marcus Webb**: feat: Add skills taxonomy and employee skills behind feature flag
 - `2023-11-29T09:56:15Z` — **Jonah Blake**: feat: Add file attachment metadata model in API gateway
 - `2023-11-29T09:59:58Z` — **Ava Chen**: Add milestone tracking for projects for multi-tenant path
 - `2023-11-29T10:48:07Z` — **Elena Rossi**: Add notification center scaffolding
@@ -44,3 +43,4 @@ Progress: 12970 / 37897
 - `2023-11-30T17:35:36Z` — **Priya Nair**: Add skills taxonomy and employee skills
 - `2023-11-30T17:37:04Z` — **Diego Alvarez**: fix: Fix exam attempt score rounding
 - `2023-11-30T18:07:34Z` — **Priya Nair**: refactor: Reorganize Fastify plugin registration order (#4970)
+- `2023-11-30T18:08:17Z` — **Diego Alvarez**: Add employee profile linked to users in API gateway
