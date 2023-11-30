@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12950
-- when: 2023-11-30T08:15:58Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 12951
+- when: 2023-11-30T09:27:58Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add project kanban move regression tests across packages
-- checksum: 33c69f94ab82d2e21b05b1358aef605bc0e83f9cdf857e5aaa005cf71ed4f49f
+- kind: chore
+- message: Align ESLint rules across packages
+- checksum: 8a670eaba7c40e93e91b0ad6a02e5e63d3c661d3f02480ff1c323e6d020dbcfa
