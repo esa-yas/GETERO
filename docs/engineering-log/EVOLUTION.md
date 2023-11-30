@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12972 / 37897
+Progress: 12973 / 37897
 
-- `2023-11-29T09:59:58Z` — **Ava Chen**: Add milestone tracking for projects for multi-tenant path
 - `2023-11-29T10:48:07Z` — **Elena Rossi**: Add notification center scaffolding
 - `2023-11-29T12:09:48Z` — **Theo Martin**: Add opportunity amount forecasting fields
 - `2023-11-29T12:49:48Z` — **Grace Osei**: Fix WebSocket reconnect storm on mobile networks with better error codes
@@ -44,3 +43,4 @@ Progress: 12972 / 37897
 - `2023-11-30T18:07:34Z` — **Priya Nair**: refactor: Reorganize Fastify plugin registration order (#4970)
 - `2023-11-30T18:08:17Z` — **Diego Alvarez**: Add employee profile linked to users in API gateway
 - `2023-11-30T19:47:48Z` — **Grace Osei**: fix: Fix pipeline stage reorder off-by-one for multi-tenant path
+- `2023-11-30T20:32:34Z` — **Amira Hassan**: fix: Fix task assignee unique constraint clash after incident review
