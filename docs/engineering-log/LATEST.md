@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12965
-- when: 2023-11-30T17:14:58Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 12966
+- when: 2023-11-30T17:15:06Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: feat
-- message: Add skills taxonomy and employee skills
-- checksum: 64d96c8e854ff9fa87888703e1b80ed9a184720cd879960f6e5c9a0191e4429c
+- kind: docs
+- message: Document CRM pipeline stage contracts for multi-tenant path
+- checksum: dac0cce44924abc38c079c4c10a2405ab2d7547aeee38e319110b9bf146a9b20

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12965 / 37897
+Progress: 12966 / 37897
 
-- `2023-11-29T07:09:44Z` — **Ava Chen**: perf: Cache dashboard KPI partial aggregates behind feature flag
 - `2023-11-29T07:09:51Z` — **Sofia Park**: test: Add project kanban move regression tests across packages
 - `2023-11-29T08:00:30Z` — **Sofia Park**: Add exam and question bank models in API gateway
 - `2023-11-29T08:45:09Z` — **Theo Martin**: feat: Add project and task domain models
@@ -44,3 +43,4 @@ Progress: 12965 / 37897
 - `2023-11-30T15:51:46Z` — **Ava Chen**: fix: Fix task assignee unique constraint clash (#4963)
 - `2023-11-30T16:56:15Z` — **Ava Chen**: security: Audit log permission grant/revoke events across packages
 - `2023-11-30T17:14:58Z` — **Priya Nair**: Add skills taxonomy and employee skills
+- `2023-11-30T17:15:06Z` — **Elena Rossi**: Document CRM pipeline stage contracts for multi-tenant path
