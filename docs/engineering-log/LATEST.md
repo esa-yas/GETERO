@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12964
-- when: 2023-11-30T16:56:15Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 12965
+- when: 2023-11-30T17:14:58Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: security
-- message: security: Audit log permission grant/revoke events across packages
-- checksum: c500fe969031f19df6658877ca9b477576b2f5d26324e6f6db2e4d02bf80e137
+- kind: feat
+- message: Add skills taxonomy and employee skills
+- checksum: 64d96c8e854ff9fa87888703e1b80ed9a184720cd879960f6e5c9a0191e4429c
