@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12955 / 37897
+Progress: 12956 / 37897
 
-- `2023-11-28T20:22:45Z` — **Priya Nair**: Reorganize Fastify plugin registration order for multi-tenant path
 - `2023-11-28T20:49:04Z` — **Diego Alvarez**: fix: Fix leave balance double-decrement
 - `2023-11-28T21:06:19Z` — **Diego Alvarez**: Upgrade Prisma and regenerate client with better error codes
 - `2023-11-28T21:26:39Z` — **Marcus Webb**: Document CRM pipeline stage contracts
@@ -44,3 +43,4 @@ Progress: 12955 / 37897
 - `2023-11-30T11:28:28Z` — **Sofia Park**: feat: Add webhook endpoint registration
 - `2023-11-30T11:58:38Z` — **Amira Hassan**: test: Expand CRM customer search unit tests
 - `2023-11-30T12:03:44Z` — **Marcus Webb**: feat: Add customer communication history notes in API gateway
+- `2023-11-30T12:19:20Z` — **Sofia Park**: feat: Add certificate issuance records after incident review
