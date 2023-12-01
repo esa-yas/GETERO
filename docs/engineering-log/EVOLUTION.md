@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12979 / 37897
+Progress: 12980 / 37897
 
-- `2023-11-29T16:58:24Z` — **Ava Chen**: fix: Fix WebSocket reconnect storm on mobile networks in API gateway
 - `2023-11-29T17:41:42Z` — **Ava Chen**: Document CRM pipeline stage contracts behind feature flag
 - `2023-11-29T18:24:51Z` — **Grace Osei**: Fix task assignee unique constraint clash
 - `2023-11-29T19:41:42Z` — **Grace Osei**: refactor: Extract project permission checks shared helper in API gateway
@@ -44,3 +43,4 @@ Progress: 12979 / 37897
 - `2023-12-01T06:32:14Z` — **Amira Hassan**: Optimize customer search query performance (#4977)
 - `2023-12-01T07:16:39Z` — **Diego Alvarez**: feat: Add milestone tracking for projects with better error codes
 - `2023-12-01T10:31:32Z` — **Grace Osei**: feat: Add lead capture and qualification workflow
+- `2023-12-01T10:57:29Z` — **Marcus Webb**: docs: Expand roadmap for education module epics
