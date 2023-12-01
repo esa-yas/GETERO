@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12983
-- when: 2023-12-01T11:51:48Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 12984
+- when: 2023-12-01T13:06:55Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: test
-- message: Expand CRM customer search unit tests across packages
-- checksum: 4355654833a7f78c327535c348670537e31d800846d384cf0ab5392623fede3b
+- kind: fix
+- message: Fix sprint date validation when overlapping after incident review
+- checksum: e92569710398f27828d1780ca7bb1ac73c59387a67705f3a3673452f2616f874
