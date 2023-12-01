@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12985
-- when: 2023-12-01T13:42:01Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 12986
+- when: 2023-12-01T13:53:45Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: feat
-- message: Add Kanban column configuration per project
-- checksum: c2e5e44fe11a3e3b3cf895a664011e96221dfa6c9db32578ac0f33c3327a6048
+- kind: fix
+- message: Fix race condition in notification queue after incident review
+- checksum: 9fe39265e1daa6f933d07b1868dcb5c209a88efb4f29cdc85f9dde761739755f

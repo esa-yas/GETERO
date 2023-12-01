@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12985 / 37897
+Progress: 12986 / 37897
 
-- `2023-11-30T06:20:27Z` — **Noah Okonkwo**: fix: Fix soft-deleted customers appearing in search
 - `2023-11-30T06:38:17Z` — **Grace Osei**: fix: Fix course enrollment capacity race with better error codes
 - `2023-11-30T07:51:24Z` — **Elena Rossi**: test: Add leave approval workflow tests across packages
 - `2023-11-30T07:56:36Z` — **Jonah Blake**: perf: Optimize customer search query performance after incident review
@@ -44,3 +43,4 @@ Progress: 12985 / 37897
 - `2023-12-01T11:51:48Z` — **Ava Chen**: Expand CRM customer search unit tests across packages
 - `2023-12-01T13:06:55Z` — **Grace Osei**: Fix sprint date validation when overlapping after incident review
 - `2023-12-01T13:42:01Z` — **Jonah Blake**: Add Kanban column configuration per project
+- `2023-12-01T13:53:45Z` — **Grace Osei**: Fix race condition in notification queue after incident review
