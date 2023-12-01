@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12976
-- when: 2023-11-30T23:50:39Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 12977
+- when: 2023-12-01T06:32:14Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add integration tests for lead conversion after incident review
-- checksum: 34df5439be899dbdab94fc0bfd166cf4eae21eb552bd30d9751fa99cab9926f7
+- kind: perf
+- message: Optimize customer search query performance (#4977)
+- checksum: 0a257e6b3f42c04c0ea085c278a388810b247b1640908a3524f31101525e8449
