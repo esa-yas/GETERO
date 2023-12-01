@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12984 / 37897
+Progress: 12985 / 37897
 
-- `2023-11-30T00:30:43Z` — **Kai Nakamura**: docs: Update API docs for project time entries with better error codes
 - `2023-11-30T06:20:27Z` — **Noah Okonkwo**: fix: Fix soft-deleted customers appearing in search
 - `2023-11-30T06:38:17Z` — **Grace Osei**: fix: Fix course enrollment capacity race with better error codes
 - `2023-11-30T07:51:24Z` — **Elena Rossi**: test: Add leave approval workflow tests across packages
@@ -44,3 +43,4 @@ Progress: 12984 / 37897
 - `2023-12-01T11:45:53Z` — **Diego Alvarez**: Add sales pipeline and stage transitions across packages
 - `2023-12-01T11:51:48Z` — **Ava Chen**: Expand CRM customer search unit tests across packages
 - `2023-12-01T13:06:55Z` — **Grace Osei**: Fix sprint date validation when overlapping after incident review
+- `2023-12-01T13:42:01Z` — **Jonah Blake**: Add Kanban column configuration per project
