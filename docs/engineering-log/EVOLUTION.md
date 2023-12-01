@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12982 / 37897
+Progress: 12983 / 37897
 
-- `2023-11-29T19:41:42Z` — **Grace Osei**: refactor: Extract project permission checks shared helper in API gateway
 - `2023-11-29T19:44:31Z` — **Leo Petrov**: refactor: Reorganize Fastify plugin registration order for multi-tenant path
 - `2023-11-30T00:30:43Z` — **Kai Nakamura**: docs: Update API docs for project time entries with better error codes
 - `2023-11-30T06:20:27Z` — **Noah Okonkwo**: fix: Fix soft-deleted customers appearing in search
@@ -44,3 +43,4 @@ Progress: 12982 / 37897
 - `2023-12-01T10:57:29Z` — **Marcus Webb**: docs: Expand roadmap for education module epics
 - `2023-12-01T11:28:24Z` — **Theo Martin**: fix: Fix file upload MIME allowlist bypass across packages
 - `2023-12-01T11:45:53Z` — **Diego Alvarez**: Add sales pipeline and stage transitions across packages
+- `2023-12-01T11:51:48Z` — **Ava Chen**: Expand CRM customer search unit tests across packages
