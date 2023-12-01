@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12990 / 37897
+Progress: 12991 / 37897
 
-- `2023-11-30T09:27:58Z` — **Riley Brooks**: Align ESLint rules across packages
 - `2023-11-30T11:14:43Z` — **Kai Nakamura**: Fix soft-deleted customers appearing in search in API gateway
 - `2023-11-30T11:28:28Z` — **Sofia Park**: feat: Add webhook endpoint registration
 - `2023-11-30T11:58:38Z` — **Amira Hassan**: test: Expand CRM customer search unit tests
@@ -44,3 +43,4 @@ Progress: 12990 / 37897
 - `2023-12-01T17:15:09Z` — **Elena Rossi**: refactor: Refactor CRM repositories for tenant scoping for multi-tenant path
 - `2023-12-01T18:37:25Z` — **Elena Rossi**: feat: Add leave request approval workflow in API gateway
 - `2023-12-01T19:30:41Z` — **Sofia Park**: Update React Query defaults for stale times
+- `2023-12-01T20:20:02Z` — **Sofia Park**: feat: Add exam and question bank models across packages
