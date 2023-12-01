@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12988 / 37897
+Progress: 12989 / 37897
 
-- `2023-11-30T07:56:36Z` — **Jonah Blake**: perf: Optimize customer search query performance after incident review
 - `2023-11-30T08:15:58Z` — **Sofia Park**: test: Add project kanban move regression tests across packages
 - `2023-11-30T09:27:58Z` — **Riley Brooks**: Align ESLint rules across packages
 - `2023-11-30T11:14:43Z` — **Kai Nakamura**: Fix soft-deleted customers appearing in search in API gateway
@@ -44,3 +43,4 @@ Progress: 12988 / 37897
 - `2023-12-01T13:53:45Z` — **Grace Osei**: Fix race condition in notification queue after incident review
 - `2023-12-01T17:08:18Z` — **Noah Okonkwo**: Fix course enrollment capacity race in API gateway
 - `2023-12-01T17:15:09Z` — **Elena Rossi**: refactor: Refactor CRM repositories for tenant scoping for multi-tenant path
+- `2023-12-01T18:37:25Z` — **Elena Rossi**: feat: Add leave request approval workflow in API gateway
