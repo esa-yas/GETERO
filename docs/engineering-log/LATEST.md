@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12986
-- when: 2023-12-01T13:53:45Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 12987
+- when: 2023-12-01T17:08:18Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
 - kind: fix
-- message: Fix race condition in notification queue after incident review
-- checksum: 9fe39265e1daa6f933d07b1868dcb5c209a88efb4f29cdc85f9dde761739755f
+- message: Fix course enrollment capacity race in API gateway
+- checksum: 4028a0dcec9776ff293286c51445b945f9b8165734fcb337d658ecbc4ab186f1
