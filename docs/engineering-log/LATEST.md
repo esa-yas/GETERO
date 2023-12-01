@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12977
-- when: 2023-12-01T06:32:14Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 12978
+- when: 2023-12-01T07:16:39Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: perf
-- message: Optimize customer search query performance (#4977)
-- checksum: 0a257e6b3f42c04c0ea085c278a388810b247b1640908a3524f31101525e8449
+- kind: feat
+- message: feat: Add milestone tracking for projects with better error codes
+- checksum: 70b1873245f56e6163c93157cb3beabf53994d752a94ea624c464e204e0b9a8e
