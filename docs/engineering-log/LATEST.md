@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12987
-- when: 2023-12-01T17:08:18Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 12988
+- when: 2023-12-01T17:15:09Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix course enrollment capacity race in API gateway
-- checksum: 4028a0dcec9776ff293286c51445b945f9b8165734fcb337d658ecbc4ab186f1
+- kind: refactor
+- message: refactor: Refactor CRM repositories for tenant scoping for multi-tenant path
+- checksum: 0a7a1a324730e19e252e4f93b450075e5cf7ba694cbab73482f5dc31e90111ee
