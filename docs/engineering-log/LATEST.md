@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13000
-- when: 2023-12-02T15:51:10Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 13001
+- when: 2023-12-02T16:02:54Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: test
-- message: Add leave approval workflow tests with better error codes
-- checksum: 8a0bca945490e9b91191beafb79cc0f2eb2a0ed5a571ee11d9709a5b54577ee5
+- kind: security
+- message: security: Add signed URL pattern for file downloads
+- checksum: bf21dd307070c82f22aebe76040ecc83b5e7dc5d68a44a926a67ba841a179f9e
