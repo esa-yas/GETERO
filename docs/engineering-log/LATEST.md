@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12995
-- when: 2023-12-02T01:56:43Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 12996
+- when: 2023-12-02T07:20:29Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix race condition in notification queue
-- checksum: 3cd8e875c09f3fc458d0f4ec1f43125c00cf14897f4bbe6abe1667964be4124c
+- kind: security
+- message: security: Add signed URL pattern for file downloads behind feature flag
+- checksum: cb644b977a8d31c1366f59a5625427b0554fd343a47cdd28dcfeacbf19461763
