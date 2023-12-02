@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13001 / 37897
+Progress: 13002 / 37897
 
-- `2023-11-30T15:24:38Z` — **Priya Nair**: fix: Fix attendance timezone boundary
 - `2023-11-30T15:51:46Z` — **Ava Chen**: fix: Fix task assignee unique constraint clash (#4963)
 - `2023-11-30T16:56:15Z` — **Ava Chen**: security: Audit log permission grant/revoke events across packages
 - `2023-11-30T17:14:58Z` — **Priya Nair**: Add skills taxonomy and employee skills
@@ -44,3 +43,4 @@ Progress: 13001 / 37897
 - `2023-12-02T13:02:09Z` — **Amira Hassan**: docs: Update API docs for project time entries in API gateway
 - `2023-12-02T15:51:10Z` — **Priya Nair**: Add leave approval workflow tests with better error codes
 - `2023-12-02T16:02:54Z` — **Amira Hassan**: security: Add signed URL pattern for file downloads
+- `2023-12-02T16:22:29Z` — **Priya Nair**: refactor: Simplify LMS progress calculation pipeline in API gateway
