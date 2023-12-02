@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13002
-- when: 2023-12-02T16:22:29Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 13003
+- when: 2023-12-02T18:12:56Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Simplify LMS progress calculation pipeline in API gateway
-- checksum: 4966a928f12974475b567165f32106e951fa0706467083cc116550a5bb90e669
+- kind: feat
+- message: feat: Add instructor dashboard aggregate queries
+- checksum: af149fcee5c926ba284f223b8e9063881e36f6228629996a40352bcaaae1afd7
