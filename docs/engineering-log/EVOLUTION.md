@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12999 / 37897
+Progress: 13000 / 37897
 
-- `2023-11-30T14:49:36Z` — **Grace Osei**: test: Add integration tests for lead conversion in API gateway
 - `2023-11-30T15:19:14Z` — **Hannah Lind**: test: Add integration tests for lead conversion with better error codes
 - `2023-11-30T15:24:38Z` — **Priya Nair**: fix: Fix attendance timezone boundary
 - `2023-11-30T15:51:46Z` — **Ava Chen**: fix: Fix task assignee unique constraint clash (#4963)
@@ -44,3 +43,4 @@ Progress: 12999 / 37897
 - `2023-12-02T09:11:25Z` — **Ava Chen**: Align ESLint rules across packages
 - `2023-12-02T11:52:07Z` — **Ava Chen**: Align ESLint rules across packages with better error codes
 - `2023-12-02T13:02:09Z` — **Amira Hassan**: docs: Update API docs for project time entries in API gateway
+- `2023-12-02T15:51:10Z` — **Priya Nair**: Add leave approval workflow tests with better error codes
