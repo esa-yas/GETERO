@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12993 / 37897
+Progress: 12994 / 37897
 
-- `2023-11-30T11:58:38Z` — **Amira Hassan**: test: Expand CRM customer search unit tests
 - `2023-11-30T12:03:44Z` — **Marcus Webb**: feat: Add customer communication history notes in API gateway
 - `2023-11-30T12:19:20Z` — **Sofia Park**: feat: Add certificate issuance records after incident review
 - `2023-11-30T13:24:22Z` — **Jonah Blake**: Enforce tenant isolation on CRM list endpoints
@@ -44,3 +43,4 @@ Progress: 12993 / 37897
 - `2023-12-01T20:20:02Z` — **Sofia Park**: feat: Add exam and question bank models across packages
 - `2023-12-01T20:52:07Z` — **Amira Hassan**: docs: Add HR leave policy configuration guide for multi-tenant path
 - `2023-12-01T22:42:47Z` — **Sofia Park**: Normalize list DTO mappers across modules
+- `2023-12-02T00:04:39Z` — **Ava Chen**: fix: Fix pipeline stage reorder off-by-one after incident review

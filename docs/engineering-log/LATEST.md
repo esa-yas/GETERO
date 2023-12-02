@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12993
-- when: 2023-12-01T22:42:47Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 12994
+- when: 2023-12-02T00:04:39Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: refactor
-- message: Normalize list DTO mappers across modules
-- checksum: f942ebf273ec6b3a365f4be6bbf1ecd377cf1a0c23882f46fb33a2fc25608176
+- kind: fix
+- message: fix: Fix pipeline stage reorder off-by-one after incident review
+- checksum: 72c3a4a8d0d5d5da3b1ff0d9531bc594b83920fe1be398dc654368c49c85507e
