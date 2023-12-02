@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 12996 / 37897
+Progress: 12997 / 37897
 
-- `2023-11-30T13:24:22Z` — **Jonah Blake**: Enforce tenant isolation on CRM list endpoints
 - `2023-11-30T14:12:43Z` — **Ava Chen**: feat: Add customer communication history notes with better error codes
 - `2023-11-30T14:46:40Z` — **Amira Hassan**: Fix leave balance double-decrement
 - `2023-11-30T14:49:36Z` — **Grace Osei**: test: Add integration tests for lead conversion in API gateway
@@ -44,3 +43,4 @@ Progress: 12996 / 37897
 - `2023-12-02T00:04:39Z` — **Ava Chen**: fix: Fix pipeline stage reorder off-by-one after incident review
 - `2023-12-02T01:56:43Z` — **Jonah Blake**: Fix race condition in notification queue
 - `2023-12-02T07:20:29Z` — **Leo Petrov**: security: Add signed URL pattern for file downloads behind feature flag
+- `2023-12-02T09:11:25Z` — **Ava Chen**: Align ESLint rules across packages
