@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 12998
-- when: 2023-12-02T11:52:07Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 12999
+- when: 2023-12-02T13:02:09Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: chore
-- message: Align ESLint rules across packages with better error codes
-- checksum: 5f9268583558c3fb640252b11c43c045d0f7274e5743ac344b7f292c9e4cf914
+- kind: docs
+- message: docs: Update API docs for project time entries in API gateway
+- checksum: a514062ddc7595f3728d68b298d6cb7b1d47b1a868b21eeadf5992757459dab1
