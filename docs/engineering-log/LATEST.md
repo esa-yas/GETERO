@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13016
-- when: 2023-12-03T19:42:32Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 13017
+- when: 2023-12-03T19:54:51Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Add covering indexes for task board queries in API gateway
-- checksum: 476273426cae133194411d8338ad2b7e82213ef02a5355e8b9a003f4579d8724
+- kind: docs
+- message: docs: Add HR leave policy configuration guide for multi-tenant path
+- checksum: 610c87192f1cdbf8789afc8cf140b72c7532b8e5c36ff51311615adbf9aecb45
