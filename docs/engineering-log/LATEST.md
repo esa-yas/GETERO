@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13012
-- when: 2023-12-03T16:49:13Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 13013
+- when: 2023-12-03T17:35:54Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix pipeline stage reorder off-by-one
-- checksum: 7f2e70e9e36277b0faacafb4cd98f43be3cac89cbaab0119d3028cb14f575ce7
+- kind: test
+- message: Add integration tests for lead conversion across packages
+- checksum: 53bf414c1fe7b9f8a8133c40b757251e3496aac227d9861259e886cd473ef715
