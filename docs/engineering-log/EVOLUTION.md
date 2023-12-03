@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13007 / 37897
+Progress: 13008 / 37897
 
-- `2023-11-30T17:35:36Z` — **Priya Nair**: Add skills taxonomy and employee skills
 - `2023-11-30T17:37:04Z` — **Diego Alvarez**: fix: Fix exam attempt score rounding
 - `2023-11-30T18:07:34Z` — **Priya Nair**: refactor: Reorganize Fastify plugin registration order (#4970)
 - `2023-11-30T18:08:17Z` — **Diego Alvarez**: Add employee profile linked to users in API gateway
@@ -44,3 +43,4 @@ Progress: 13007 / 37897
 - `2023-12-03T08:24:40Z` — **Grace Osei**: feat: Add skills taxonomy and employee skills
 - `2023-12-03T09:20:33Z` — **Jonah Blake**: fix: Fix task assignee unique constraint clash
 - `2023-12-03T11:55:16Z` — **Ava Chen**: Fix sprint date validation when overlapping
+- `2023-12-03T12:28:59Z` — **Noah Okonkwo**: security: Audit log permission grant/revoke events

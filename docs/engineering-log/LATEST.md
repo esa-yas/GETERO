@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13007
-- when: 2023-12-03T11:55:16Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 13008
+- when: 2023-12-03T12:28:59Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix sprint date validation when overlapping
-- checksum: d970fc351a36dea9ed316e417778689946bde71bffe0e1cf57079cc307a1d347
+- kind: security
+- message: security: Audit log permission grant/revoke events
+- checksum: 82adc8ad500a88862e0986dc076136c5edb20cea458a15d47deb269be7913ad5
