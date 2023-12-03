@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13008
-- when: 2023-12-03T12:28:59Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 13009
+- when: 2023-12-03T14:54:20Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
 - kind: security
-- message: security: Audit log permission grant/revoke events
-- checksum: 82adc8ad500a88862e0986dc076136c5edb20cea458a15d47deb269be7913ad5
+- message: security: Restrict role assignment to org admins for multi-tenant path
+- checksum: 61e78adeafeb0684a35cf2e3ccf7ad90310f5306d1042d93a2cd39324cdac71e

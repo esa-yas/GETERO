@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13008 / 37897
+Progress: 13009 / 37897
 
-- `2023-11-30T17:37:04Z` — **Diego Alvarez**: fix: Fix exam attempt score rounding
 - `2023-11-30T18:07:34Z` — **Priya Nair**: refactor: Reorganize Fastify plugin registration order (#4970)
 - `2023-11-30T18:08:17Z` — **Diego Alvarez**: Add employee profile linked to users in API gateway
 - `2023-11-30T19:47:48Z` — **Grace Osei**: fix: Fix pipeline stage reorder off-by-one for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 13008 / 37897
 - `2023-12-03T09:20:33Z` — **Jonah Blake**: fix: Fix task assignee unique constraint clash
 - `2023-12-03T11:55:16Z` — **Ava Chen**: Fix sprint date validation when overlapping
 - `2023-12-03T12:28:59Z` — **Noah Okonkwo**: security: Audit log permission grant/revoke events
+- `2023-12-03T14:54:20Z` — **Grace Osei**: security: Restrict role assignment to org admins for multi-tenant path
