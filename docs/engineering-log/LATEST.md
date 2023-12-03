@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13015
-- when: 2023-12-03T18:32:09Z
+- commit_index: 13016
+- when: 2023-12-03T19:42:32Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: chore
-- message: Refresh seed data for demo organization for multi-tenant path
-- checksum: 0ae026fe23fcbfcc6b558bca6e270f7606c6e4bc76438bb350465a1a1a2d3d45
+- kind: perf
+- message: perf: Add covering indexes for task board queries in API gateway
+- checksum: 476273426cae133194411d8338ad2b7e82213ef02a5355e8b9a003f4579d8724
