@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13009
-- when: 2023-12-03T14:54:20Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 13010
+- when: 2023-12-03T15:43:14Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: security
-- message: security: Restrict role assignment to org admins for multi-tenant path
-- checksum: 61e78adeafeb0684a35cf2e3ccf7ad90310f5306d1042d93a2cd39324cdac71e
+- kind: perf
+- message: perf: Add covering indexes for task board queries
+- checksum: 27f9e450f3e33ecc7e8b767bd27050684401dc5bf649fef27d1cbf94519ef14b
