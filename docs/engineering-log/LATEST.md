@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13003
-- when: 2023-12-02T18:12:56Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 13004
+- when: 2023-12-03T05:21:19Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add instructor dashboard aggregate queries
-- checksum: af149fcee5c926ba284f223b8e9063881e36f6228629996a40352bcaaae1afd7
+- kind: fix
+- message: fix: Fix course enrollment capacity race
+- checksum: ee3be30fc6883b61f189450c0b5b0065ad403938c7891786e28adef1d296262c
