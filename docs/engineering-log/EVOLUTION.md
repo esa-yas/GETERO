@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13005 / 37897
+Progress: 13006 / 37897
 
-- `2023-11-30T17:15:06Z` — **Elena Rossi**: Document CRM pipeline stage contracts for multi-tenant path
 - `2023-11-30T17:30:01Z` — **Priya Nair**: chore: Refresh seed data for demo organization for multi-tenant path
 - `2023-11-30T17:35:36Z` — **Priya Nair**: Add skills taxonomy and employee skills
 - `2023-11-30T17:37:04Z` — **Diego Alvarez**: fix: Fix exam attempt score rounding
@@ -44,3 +43,4 @@ Progress: 13005 / 37897
 - `2023-12-02T18:12:56Z` — **Kai Nakamura**: feat: Add instructor dashboard aggregate queries
 - `2023-12-03T05:21:19Z` — **Grace Osei**: fix: Fix course enrollment capacity race
 - `2023-12-03T08:24:40Z` — **Grace Osei**: feat: Add skills taxonomy and employee skills
+- `2023-12-03T09:20:33Z` — **Jonah Blake**: fix: Fix task assignee unique constraint clash

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13005
-- when: 2023-12-03T08:24:40Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 13006
+- when: 2023-12-03T09:20:33Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add skills taxonomy and employee skills
-- checksum: 85681f2fd68eec08270b679196b600e8680f29a7316a75a01caf0392395fecf4
+- kind: fix
+- message: fix: Fix task assignee unique constraint clash
+- checksum: 1f1b52bfb2f778ace57fe32f460ebc158e97a2dd18f1a48057581acbd23047fa
