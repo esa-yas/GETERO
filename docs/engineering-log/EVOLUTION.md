@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13017 / 37897
+Progress: 13018 / 37897
 
-- `2023-12-01T07:16:39Z` — **Diego Alvarez**: feat: Add milestone tracking for projects with better error codes
 - `2023-12-01T10:31:32Z` — **Grace Osei**: feat: Add lead capture and qualification workflow
 - `2023-12-01T10:57:29Z` — **Marcus Webb**: docs: Expand roadmap for education module epics
 - `2023-12-01T11:28:24Z` — **Theo Martin**: fix: Fix file upload MIME allowlist bypass across packages
@@ -44,3 +43,4 @@ Progress: 13017 / 37897
 - `2023-12-03T18:32:09Z` — **Theo Martin**: Refresh seed data for demo organization for multi-tenant path
 - `2023-12-03T19:42:32Z` — **Theo Martin**: perf: Add covering indexes for task board queries in API gateway
 - `2023-12-03T19:54:51Z` — **Ava Chen**: docs: Add HR leave policy configuration guide for multi-tenant path
+- `2023-12-03T20:07:16Z` — **Amira Hassan**: feat: Add instructor dashboard aggregate queries with better error codes
