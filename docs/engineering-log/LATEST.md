@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13030
-- when: 2023-12-04T12:03:51Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 13031
+- when: 2023-12-04T12:37:57Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Upgrade Prisma and regenerate client with better error codes
-- checksum: e01873148e9be24f1a4c6d765f555587f68b99c7a7c8b78c04bf601e5bb26f5e
+- kind: security
+- message: Restrict role assignment to org admins in API gateway
+- checksum: 35bbf0112ddc7170d9376f0312d9a3a95ebc213c570664be5678c44dc213b38b
