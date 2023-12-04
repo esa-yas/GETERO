@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13042 / 37897
+Progress: 13043 / 37897
 
-- `2023-12-02T18:12:56Z` — **Kai Nakamura**: feat: Add instructor dashboard aggregate queries
 - `2023-12-03T05:21:19Z` — **Grace Osei**: fix: Fix course enrollment capacity race
 - `2023-12-03T08:24:40Z` — **Grace Osei**: feat: Add skills taxonomy and employee skills
 - `2023-12-03T09:20:33Z` — **Jonah Blake**: fix: Fix task assignee unique constraint clash
@@ -44,3 +43,4 @@ Progress: 13042 / 37897
 - `2023-12-04T15:59:58Z` — **Ava Chen**: Align ESLint rules across packages in API gateway
 - `2023-12-04T16:33:23Z` — **Hannah Lind**: Add covering indexes for task board queries across packages
 - `2023-12-04T16:58:17Z` — **Elena Rossi**: feat: Add instructor dashboard aggregate queries across packages
+- `2023-12-04T16:59:30Z` — **Elena Rossi**: Add lead capture and qualification workflow (#5043)

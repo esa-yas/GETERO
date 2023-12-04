@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13042
-- when: 2023-12-04T16:58:17Z
+- commit_index: 13043
+- when: 2023-12-04T16:59:30Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add instructor dashboard aggregate queries across packages
-- checksum: 18c7f3c83cab15761a910fb9fea508c13f0691e74ff2671fa72a3e06bf3f8fd5
+- message: Add lead capture and qualification workflow (#5043)
+- checksum: 5164976eb03a7399a65ccc604274cc9d79c4035f2e8a61103c5ceca5fbf560d4
