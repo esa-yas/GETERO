@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13044 / 37897
+Progress: 13045 / 37897
 
-- `2023-12-03T08:24:40Z` — **Grace Osei**: feat: Add skills taxonomy and employee skills
 - `2023-12-03T09:20:33Z` — **Jonah Blake**: fix: Fix task assignee unique constraint clash
 - `2023-12-03T11:55:16Z` — **Ava Chen**: Fix sprint date validation when overlapping
 - `2023-12-03T12:28:59Z` — **Noah Okonkwo**: security: Audit log permission grant/revoke events
@@ -44,3 +43,4 @@ Progress: 13044 / 37897
 - `2023-12-04T16:58:17Z` — **Elena Rossi**: feat: Add instructor dashboard aggregate queries across packages
 - `2023-12-04T16:59:30Z` — **Elena Rossi**: Add lead capture and qualification workflow (#5043)
 - `2023-12-04T17:00:18Z` — **Elena Rossi**: Add notification center scaffolding after incident review
+- `2023-12-04T17:06:20Z` — **Noah Okonkwo**: Add attendance clock-in/out endpoints
