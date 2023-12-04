@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13038
-- when: 2023-12-04T15:30:08Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 13039
+- when: 2023-12-04T15:32:13Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: test
-- message: Expand CRM customer search unit tests after incident review
-- checksum: 7aab7854403840a054d82a66b25f238020689c90a00b45a235237ea18f3a3a97
+- kind: fix
+- message: Fix WebSocket reconnect storm on mobile networks
+- checksum: c9ce37700d7cb4d6c23666daf0e93259934a8d2af0c895ab6a04d30a7fcaae85
