@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13054
-- when: 2023-12-04T20:12:54Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 13055
+- when: 2023-12-04T20:44:52Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Align ESLint rules across packages with better error codes
-- checksum: befa9e77b7f5b1955f8d83cb0ffc29cbff3dd3de5017a7d92d7333124c6845c5
+- kind: fix
+- message: Fix CRM search pagination total count behind feature flag
+- checksum: f4f130910657a2d32792c839e807083f946b3ca8a7b2752150aa610af6c97958
