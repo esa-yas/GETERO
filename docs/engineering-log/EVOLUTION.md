@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13029 / 37897
+Progress: 13030 / 37897
 
-- `2023-12-01T19:30:41Z` — **Sofia Park**: Update React Query defaults for stale times
 - `2023-12-01T20:20:02Z` — **Sofia Park**: feat: Add exam and question bank models across packages
 - `2023-12-01T20:52:07Z` — **Amira Hassan**: docs: Add HR leave policy configuration guide for multi-tenant path
 - `2023-12-01T22:42:47Z` — **Sofia Park**: Normalize list DTO mappers across modules
@@ -44,3 +43,4 @@ Progress: 13029 / 37897
 - `2023-12-04T10:08:19Z` — **Sofia Park**: Add API key management for integrations across packages
 - `2023-12-04T10:18:24Z` — **Jonah Blake**: test: Expand CRM customer search unit tests behind feature flag
 - `2023-12-04T10:47:57Z` — **Theo Martin**: Expand roadmap for education module epics
+- `2023-12-04T12:03:51Z` — **Leo Petrov**: chore: Upgrade Prisma and regenerate client with better error codes
