@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13050
-- when: 2023-12-04T19:59:07Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 13051
+- when: 2023-12-04T20:02:09Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: feat
-- message: Add project and task domain models in API gateway
-- checksum: cf5a86d2b1528ff62774b228cf55c61520495d6689b307fdd6a2040c1d46b077
+- kind: refactor
+- message: refactor: Refactor CRM repositories for tenant scoping with better error codes
+- checksum: ba1c8491b908f043282ab4753b8d1211320e4fb24a9f84df451e71029270bd86

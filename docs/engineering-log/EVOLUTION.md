@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13050 / 37897
+Progress: 13051 / 37897
 
-- `2023-12-03T15:43:55Z` — **Theo Martin**: docs: Add HR leave policy configuration guide after incident review
 - `2023-12-03T16:49:13Z` — **Elena Rossi**: fix: Fix pipeline stage reorder off-by-one
 - `2023-12-03T17:35:54Z` — **Diego Alvarez**: Add integration tests for lead conversion across packages
 - `2023-12-03T17:54:13Z` — **Amira Hassan**: Add employment contract storage model
@@ -44,3 +43,4 @@ Progress: 13050 / 37897
 - `2023-12-04T18:01:02Z` — **Jonah Blake**: chore: Align ESLint rules across packages for multi-tenant path
 - `2023-12-04T18:29:51Z` — **Jonah Blake**: chore: Refresh seed data for demo organization behind feature flag
 - `2023-12-04T19:59:07Z` — **Hannah Lind**: Add project and task domain models in API gateway
+- `2023-12-04T20:02:09Z` — **Kai Nakamura**: refactor: Refactor CRM repositories for tenant scoping with better error codes
