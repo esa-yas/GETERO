@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13027 / 37897
+Progress: 13028 / 37897
 
-- `2023-12-01T17:15:09Z` — **Elena Rossi**: refactor: Refactor CRM repositories for tenant scoping for multi-tenant path
 - `2023-12-01T18:37:25Z` — **Elena Rossi**: feat: Add leave request approval workflow in API gateway
 - `2023-12-01T19:30:41Z` — **Sofia Park**: Update React Query defaults for stale times
 - `2023-12-01T20:20:02Z` — **Sofia Park**: feat: Add exam and question bank models across packages
@@ -44,3 +43,4 @@ Progress: 13027 / 37897
 - `2023-12-04T08:59:44Z` — **Priya Nair**: feat: Add employee profile linked to users
 - `2023-12-04T09:55:33Z` — **Priya Nair**: Fix attendance timezone boundary
 - `2023-12-04T10:08:19Z` — **Sofia Park**: Add API key management for integrations across packages
+- `2023-12-04T10:18:24Z` — **Jonah Blake**: test: Expand CRM customer search unit tests behind feature flag
