@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13048
-- when: 2023-12-04T18:01:02Z
+- commit_index: 13049
+- when: 2023-12-04T18:29:51Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
 - kind: chore
-- message: chore: Align ESLint rules across packages for multi-tenant path
-- checksum: 24b16133acd92d36db9c78fffc9113d491a0ffdc5b79ae835423ac78e7f7a63d
+- message: chore: Refresh seed data for demo organization behind feature flag
+- checksum: 5d7fed69e91747c0ee3e9ae724effda4e39ce85573f335f824aae10890aa041d
