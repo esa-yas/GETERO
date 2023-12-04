@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13026
-- when: 2023-12-04T09:55:33Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 13027
+- when: 2023-12-04T10:08:19Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix attendance timezone boundary
-- checksum: 6bb178fba6faaaf2c7855366348a1a2a7c4ab432469c73b40232939462879ef5
+- kind: feat
+- message: Add API key management for integrations across packages
+- checksum: 0b75575c387575c5c07d6d3fa8a0eed7fe8edc63b1d8c7a3e831ed106516540a
