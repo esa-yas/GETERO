@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13031 / 37897
+Progress: 13032 / 37897
 
-- `2023-12-01T20:52:07Z` — **Amira Hassan**: docs: Add HR leave policy configuration guide for multi-tenant path
 - `2023-12-01T22:42:47Z` — **Sofia Park**: Normalize list DTO mappers across modules
 - `2023-12-02T00:04:39Z` — **Ava Chen**: fix: Fix pipeline stage reorder off-by-one after incident review
 - `2023-12-02T01:56:43Z` — **Jonah Blake**: Fix race condition in notification queue
@@ -44,3 +43,4 @@ Progress: 13031 / 37897
 - `2023-12-04T10:47:57Z` — **Theo Martin**: Expand roadmap for education module epics
 - `2023-12-04T12:03:51Z` — **Leo Petrov**: chore: Upgrade Prisma and regenerate client with better error codes
 - `2023-12-04T12:37:57Z` — **Ava Chen**: Restrict role assignment to org admins in API gateway
+- `2023-12-04T13:03:20Z` — **Ava Chen**: Add attendance clock-in/out endpoints for multi-tenant path
