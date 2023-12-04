@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13024
-- when: 2023-12-04T08:55:26Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 13025
+- when: 2023-12-04T08:59:44Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: refactor
-- message: Simplify LMS progress calculation pipeline
-- checksum: e89ee133c46c585bed49b7e878157d9600c6897a3fb53ccdf9fd695a0f05b9f3
+- kind: feat
+- message: feat: Add employee profile linked to users
+- checksum: de3312ad518e007597ec79636549f0738736bd811c2437388ebbc78c56a7a34d
