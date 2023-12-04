@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13053
-- when: 2023-12-04T20:05:40Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 13054
+- when: 2023-12-04T20:12:54Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix file upload MIME allowlist bypass with better error codes
-- checksum: 4e715a8bdee1ad810fb84b1bab50a0c40c9ac3523b8d9777f9b6b3da926696c6
+- kind: chore
+- message: chore: Align ESLint rules across packages with better error codes
+- checksum: befa9e77b7f5b1955f8d83cb0ffc29cbff3dd3de5017a7d92d7333124c6845c5
