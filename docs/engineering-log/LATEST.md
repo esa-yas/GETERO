@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13041
-- when: 2023-12-04T16:33:23Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 13042
+- when: 2023-12-04T16:58:17Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: perf
-- message: Add covering indexes for task board queries across packages
-- checksum: f3822b7f425b25751b3d9356faefa489d0636f042fc7d383909b49f9e57953e9
+- kind: feat
+- message: feat: Add instructor dashboard aggregate queries across packages
+- checksum: 18c7f3c83cab15761a910fb9fea508c13f0691e74ff2671fa72a3e06bf3f8fd5
