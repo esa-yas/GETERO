@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13039
-- when: 2023-12-04T15:32:13Z
+- commit_index: 13040
+- when: 2023-12-04T15:59:58Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix WebSocket reconnect storm on mobile networks
-- checksum: c9ce37700d7cb4d6c23666daf0e93259934a8d2af0c895ab6a04d30a7fcaae85
+- kind: chore
+- message: Align ESLint rules across packages in API gateway
+- checksum: 65e4462536b876dc7a6f2363282bfe51d3565088c9d4b6052588d4bfde8a26d4
