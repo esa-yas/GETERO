@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13032
-- when: 2023-12-04T13:03:20Z
+- commit_index: 13033
+- when: 2023-12-04T13:10:59Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: feat
-- message: Add attendance clock-in/out endpoints for multi-tenant path
-- checksum: 7204c037cd0c168a21d9ce595ce95ff3dad7fc1e3b4d311dcd9fabb9602b433b
+- kind: docs
+- message: Document LMS certificate generation rules behind feature flag
+- checksum: 111e68ac90515846520cb46a5a4c68bfe6df18a12d7df2021a1045fc5ef1e5d9
