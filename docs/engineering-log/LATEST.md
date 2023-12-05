@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13084
-- when: 2023-12-05T19:59:31Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 13085
+- when: 2023-12-05T20:07:02Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Document LMS certificate generation rules for multi-tenant path
-- checksum: 6f70e5597cf21b6b9d0849cc4b8257bf07d848c7c78c83c1e0815042bf49510b
+- kind: feat
+- message: feat: Add milestone tracking for projects (#5085)
+- checksum: b9844096808b5440bccbf8088d6986d149199e89de26e422127bdf31fc495b45

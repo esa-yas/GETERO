@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13084 / 37897
+Progress: 13085 / 37897
 
-- `2023-12-04T17:06:20Z` — **Noah Okonkwo**: Add attendance clock-in/out endpoints
 - `2023-12-04T17:17:54Z` — **Noah Okonkwo**: Add LMS course and lesson schema after incident review
 - `2023-12-04T17:21:15Z` — **Jonah Blake**: Add time entry logging API across packages
 - `2023-12-04T18:01:02Z` — **Jonah Blake**: chore: Align ESLint rules across packages for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 13084 / 37897
 - `2023-12-05T16:30:22Z` — **Priya Nair**: docs: Update API docs for project time entries (#5082)
 - `2023-12-05T17:13:11Z` — **Priya Nair**: perf: Batch notification inserts for burst events (#5083)
 - `2023-12-05T19:59:31Z` — **Amira Hassan**: docs: Document LMS certificate generation rules for multi-tenant path
+- `2023-12-05T20:07:02Z` — **Leo Petrov**: feat: Add milestone tracking for projects (#5085)
