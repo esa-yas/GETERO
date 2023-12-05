@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13074 / 37897
+Progress: 13075 / 37897
 
-- `2023-12-04T13:52:03Z` — **Riley Brooks**: feat: Add learning path composition in API gateway
 - `2023-12-04T14:10:45Z` — **Hannah Lind**: chore: Upgrade Prisma and regenerate client after incident review
 - `2023-12-04T14:53:08Z` — **Grace Osei**: feat: Add lesson progress tracking for multi-tenant path
 - `2023-12-04T15:30:08Z` — **Grace Osei**: Expand CRM customer search unit tests after incident review
@@ -44,3 +43,4 @@ Progress: 13074 / 37897
 - `2023-12-05T11:29:54Z` — **Elena Rossi**: security: Add signed URL pattern for file downloads in API gateway
 - `2023-12-05T11:49:19Z` — **Sofia Park**: Add employee profile linked to users in API gateway
 - `2023-12-05T11:51:20Z` — **Sofia Park**: feat: Add lesson progress tracking
+- `2023-12-05T11:54:08Z` — **Elena Rossi**: docs: Add HR leave policy configuration guide behind feature flag
