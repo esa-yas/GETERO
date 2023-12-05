@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13067 / 37897
+Progress: 13068 / 37897
 
-- `2023-12-04T10:18:24Z` — **Jonah Blake**: test: Expand CRM customer search unit tests behind feature flag
 - `2023-12-04T10:47:57Z` — **Theo Martin**: Expand roadmap for education module epics
 - `2023-12-04T12:03:51Z` — **Leo Petrov**: chore: Upgrade Prisma and regenerate client with better error codes
 - `2023-12-04T12:37:57Z` — **Ava Chen**: Restrict role assignment to org admins in API gateway
@@ -44,3 +43,4 @@ Progress: 13067 / 37897
 - `2023-12-05T07:32:02Z` — **Sofia Park**: feat: Add learning path composition
 - `2023-12-05T08:19:03Z` — **Sofia Park**: feat: Add certificate issuance records behind feature flag
 - `2023-12-05T08:54:40Z` — **Sofia Park**: Normalize list DTO mappers across modules with better error codes
+- `2023-12-05T09:12:16Z` — **Diego Alvarez**: Add course enrollment integration coverage
