@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13072 / 37897
+Progress: 13073 / 37897
 
-- `2023-12-04T13:10:59Z` — **Ava Chen**: Document LMS certificate generation rules behind feature flag
 - `2023-12-04T13:51:32Z` — **Kai Nakamura**: fix: Fix WebSocket reconnect storm on mobile networks
 - `2023-12-04T13:52:03Z` — **Riley Brooks**: feat: Add learning path composition in API gateway
 - `2023-12-04T14:10:45Z` — **Hannah Lind**: chore: Upgrade Prisma and regenerate client after incident review
@@ -44,3 +43,4 @@ Progress: 13072 / 37897
 - `2023-12-05T11:15:50Z` — **Amira Hassan**: feat: Add file attachment metadata model
 - `2023-12-05T11:23:28Z` — **Leo Petrov**: feat: Add customer communication history notes (#5071)
 - `2023-12-05T11:29:54Z` — **Elena Rossi**: security: Add signed URL pattern for file downloads in API gateway
+- `2023-12-05T11:49:19Z` — **Sofia Park**: Add employee profile linked to users in API gateway
