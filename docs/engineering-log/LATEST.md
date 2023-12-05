@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13083
-- when: 2023-12-05T17:13:11Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 13084
+- when: 2023-12-05T19:59:31Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Batch notification inserts for burst events (#5083)
-- checksum: 5399a8bb12d28ef106e583a3bbd49f06cdc4853cba2720b789e0374d85cce3a7
+- kind: docs
+- message: docs: Document LMS certificate generation rules for multi-tenant path
+- checksum: 6f70e5597cf21b6b9d0849cc4b8257bf07d848c7c78c83c1e0815042bf49510b
