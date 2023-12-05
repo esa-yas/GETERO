@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13060
-- when: 2023-12-05T01:47:12Z
+- commit_index: 13061
+- when: 2023-12-05T03:25:54Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add LMS course and lesson schema behind feature flag
-- checksum: 692721d450cc946b7971aa848eee4e1f5f3ac733f63e206910072d8cbd94e42b
+- kind: fix
+- message: Fix sprint date validation when overlapping
+- checksum: d47e07e494d728928d1c7ee46f000829f4faeab294f78d3336ac641b491c2116
