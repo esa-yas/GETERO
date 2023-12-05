@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13077
-- when: 2023-12-05T12:25:31Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 13078
+- when: 2023-12-05T13:18:09Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Cache dashboard KPI partial aggregates after incident review
-- checksum: 1247fc4cf41f3c3df8592d545e70e73c22d99bc6d9f5254ca2974fb75d8adfc3
+- kind: feat
+- message: Add sprint planning entities
+- checksum: 659136ea32531bb9b92ae30bd039384d5d2af4ef51da220a84c91d833062e7dc
