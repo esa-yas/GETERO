@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13068 / 37897
+Progress: 13069 / 37897
 
-- `2023-12-04T10:47:57Z` — **Theo Martin**: Expand roadmap for education module epics
 - `2023-12-04T12:03:51Z` — **Leo Petrov**: chore: Upgrade Prisma and regenerate client with better error codes
 - `2023-12-04T12:37:57Z` — **Ava Chen**: Restrict role assignment to org admins in API gateway
 - `2023-12-04T13:03:20Z` — **Ava Chen**: Add attendance clock-in/out endpoints for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 13068 / 37897
 - `2023-12-05T08:19:03Z` — **Sofia Park**: feat: Add certificate issuance records behind feature flag
 - `2023-12-05T08:54:40Z` — **Sofia Park**: Normalize list DTO mappers across modules with better error codes
 - `2023-12-05T09:12:16Z` — **Diego Alvarez**: Add course enrollment integration coverage
+- `2023-12-05T09:24:48Z` — **Amira Hassan**: Batch notification inserts for burst events
