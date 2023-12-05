@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13058
-- when: 2023-12-04T22:57:32Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 13059
+- when: 2023-12-05T00:41:57Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix pipeline stage reorder off-by-one
-- checksum: ef70fc20186db42263b6c0245bf768160b023b1d214f6730f3700722f817e5ba
+- kind: chore
+- message: Align ESLint rules across packages with better error codes
+- checksum: 1d3facce61c74d619e0924e8cddc632e57cd663efa649090ddc774cccfd6b8a6
