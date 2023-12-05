@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13087 / 37897
+Progress: 13088 / 37897
 
-- `2023-12-04T18:01:02Z` — **Jonah Blake**: chore: Align ESLint rules across packages for multi-tenant path
 - `2023-12-04T18:29:51Z` — **Jonah Blake**: chore: Refresh seed data for demo organization behind feature flag
 - `2023-12-04T19:59:07Z` — **Hannah Lind**: Add project and task domain models in API gateway
 - `2023-12-04T20:02:09Z` — **Kai Nakamura**: refactor: Refactor CRM repositories for tenant scoping with better error codes
@@ -44,3 +43,4 @@ Progress: 13087 / 37897
 - `2023-12-05T20:07:02Z` — **Leo Petrov**: feat: Add milestone tracking for projects (#5085)
 - `2023-12-05T22:02:23Z` — **Noah Okonkwo**: test: Expand CRM customer search unit tests with better error codes
 - `2023-12-05T22:21:49Z` — **Jonah Blake**: Fix task assignee unique constraint clash with better error codes
+- `2023-12-05T23:42:30Z` — **Theo Martin**: Add sprint planning entities behind feature flag

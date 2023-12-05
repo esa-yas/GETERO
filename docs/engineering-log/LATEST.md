@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13087
-- when: 2023-12-05T22:21:49Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 13088
+- when: 2023-12-05T23:42:30Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix task assignee unique constraint clash with better error codes
-- checksum: 707a38c752c309b162da7e739b7766a22b45d38d4b92fddb69cef8310679da20
+- kind: feat
+- message: Add sprint planning entities behind feature flag
+- checksum: 983f65a3647aa23aad1814280e543533227fb41d5e6c66cfa5c7500646290bfd
