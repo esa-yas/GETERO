@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13059
-- when: 2023-12-05T00:41:57Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 13060
+- when: 2023-12-05T01:47:12Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: chore
-- message: Align ESLint rules across packages with better error codes
-- checksum: 1d3facce61c74d619e0924e8cddc632e57cd663efa649090ddc774cccfd6b8a6
+- kind: feat
+- message: feat: Add LMS course and lesson schema behind feature flag
+- checksum: 692721d450cc946b7971aa848eee4e1f5f3ac733f63e206910072d8cbd94e42b
