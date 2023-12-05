@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13082 / 37897
+Progress: 13083 / 37897
 
-- `2023-12-04T16:59:30Z` — **Elena Rossi**: Add lead capture and qualification workflow (#5043)
 - `2023-12-04T17:00:18Z` — **Elena Rossi**: Add notification center scaffolding after incident review
 - `2023-12-04T17:06:20Z` — **Noah Okonkwo**: Add attendance clock-in/out endpoints
 - `2023-12-04T17:17:54Z` — **Noah Okonkwo**: Add LMS course and lesson schema after incident review
@@ -44,3 +43,4 @@ Progress: 13082 / 37897
 - `2023-12-05T15:41:04Z` — **Marcus Webb**: fix: Fix CRM search pagination total count
 - `2023-12-05T16:19:09Z` — **Theo Martin**: chore: Bump Fastify and security-related plugins (#5081)
 - `2023-12-05T16:30:22Z` — **Priya Nair**: docs: Update API docs for project time entries (#5082)
+- `2023-12-05T17:13:11Z` — **Priya Nair**: perf: Batch notification inserts for burst events (#5083)

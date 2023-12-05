@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13082
-- when: 2023-12-05T16:30:22Z
+- commit_index: 13083
+- when: 2023-12-05T17:13:11Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Update API docs for project time entries (#5082)
-- checksum: a8db0e85d6e255c92f15b7a6e2fed83b6ead06fff5393863c90a3d41e1763ecc
+- kind: perf
+- message: perf: Batch notification inserts for burst events (#5083)
+- checksum: 5399a8bb12d28ef106e583a3bbd49f06cdc4853cba2720b789e0374d85cce3a7
