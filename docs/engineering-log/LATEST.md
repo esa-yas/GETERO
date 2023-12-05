@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13071
-- when: 2023-12-05T11:23:28Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 13072
+- when: 2023-12-05T11:29:54Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add customer communication history notes (#5071)
-- checksum: 7b851c654b972e6efa08e9f4a9ff0332d6f83de08c63ca3db1f2a4a6fd9cd586
+- kind: security
+- message: security: Add signed URL pattern for file downloads in API gateway
+- checksum: 6391cc70288c2a027c810edaf9435515b9c439a27735804b9125e1f8c6c5b19d

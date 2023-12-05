@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13071 / 37897
+Progress: 13072 / 37897
 
-- `2023-12-04T13:03:20Z` — **Ava Chen**: Add attendance clock-in/out endpoints for multi-tenant path
 - `2023-12-04T13:10:59Z` — **Ava Chen**: Document LMS certificate generation rules behind feature flag
 - `2023-12-04T13:51:32Z` — **Kai Nakamura**: fix: Fix WebSocket reconnect storm on mobile networks
 - `2023-12-04T13:52:03Z` — **Riley Brooks**: feat: Add learning path composition in API gateway
@@ -44,3 +43,4 @@ Progress: 13071 / 37897
 - `2023-12-05T09:24:48Z` — **Amira Hassan**: Batch notification inserts for burst events
 - `2023-12-05T11:15:50Z` — **Amira Hassan**: feat: Add file attachment metadata model
 - `2023-12-05T11:23:28Z` — **Leo Petrov**: feat: Add customer communication history notes (#5071)
+- `2023-12-05T11:29:54Z` — **Elena Rossi**: security: Add signed URL pattern for file downloads in API gateway
