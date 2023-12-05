@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13062 / 37897
+Progress: 13063 / 37897
 
-- `2023-12-04T08:53:03Z` — **Leo Petrov**: Add performance review cycle entities
 - `2023-12-04T08:55:26Z` — **Ava Chen**: Simplify LMS progress calculation pipeline
 - `2023-12-04T08:59:44Z` — **Priya Nair**: feat: Add employee profile linked to users
 - `2023-12-04T09:55:33Z` — **Priya Nair**: Fix attendance timezone boundary
@@ -44,3 +43,4 @@ Progress: 13062 / 37897
 - `2023-12-05T01:47:12Z` — **Priya Nair**: feat: Add LMS course and lesson schema behind feature flag
 - `2023-12-05T03:25:54Z` — **Priya Nair**: Fix sprint date validation when overlapping
 - `2023-12-05T05:14:14Z` — **Marcus Webb**: perf: Optimize customer search query performance for multi-tenant path
+- `2023-12-05T05:49:18Z` — **Kai Nakamura**: docs: Expand roadmap for education module epics
