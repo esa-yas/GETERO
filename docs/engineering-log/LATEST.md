@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13085
-- when: 2023-12-05T20:07:02Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 13086
+- when: 2023-12-05T22:02:23Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add milestone tracking for projects (#5085)
-- checksum: b9844096808b5440bccbf8088d6986d149199e89de26e422127bdf31fc495b45
+- kind: test
+- message: test: Expand CRM customer search unit tests with better error codes
+- checksum: d090a7d689dbf75b39a018d56cba475b141a5ac32f1a7d779e4a00054a582ed3
