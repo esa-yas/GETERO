@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13090
-- when: 2023-12-06T00:38:52Z
+- commit_index: 13091
+- when: 2023-12-06T03:54:37Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: refactor
-- message: Reorganize Fastify plugin registration order behind feature flag
-- checksum: 4458011ad3ec3e39b0bd3a388acdd6d8028c04c72a887d6b1a49ea9fb798cdc0
+- kind: feat
+- message: Add task comments and mentions with better error codes
+- checksum: b13c26fc1d60bb0d5cfb29dede5db034d20f83c97b5ff33b459a2732890fe9c6
