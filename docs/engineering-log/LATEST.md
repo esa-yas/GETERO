@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13105
-- when: 2023-12-06T15:22:00Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 13106
+- when: 2023-12-06T15:26:31Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add contract validation schema tests for multi-tenant path
-- checksum: 116f24aca578a13df3f796a94f58a4f5fb64049ff15d4cee0b1b23f1551c2d62
+- kind: refactor
+- message: refactor: Refactor CRM repositories for tenant scoping in API gateway
+- checksum: 76d302171383c291bb3207e141685937afcfc83188aea333ad2ee499a5b01473
