@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13111 / 37897
+Progress: 13112 / 37897
 
-- `2023-12-05T11:29:54Z` — **Elena Rossi**: security: Add signed URL pattern for file downloads in API gateway
 - `2023-12-05T11:49:19Z` — **Sofia Park**: Add employee profile linked to users in API gateway
 - `2023-12-05T11:51:20Z` — **Sofia Park**: feat: Add lesson progress tracking
 - `2023-12-05T11:54:08Z` — **Elena Rossi**: docs: Add HR leave policy configuration guide behind feature flag
@@ -44,3 +43,4 @@ Progress: 13111 / 37897
 - `2023-12-06T17:03:23Z` — **Hannah Lind**: Add task comments and mentions for multi-tenant path
 - `2023-12-06T17:27:11Z` — **Riley Brooks**: fix: Fix WebSocket reconnect storm on mobile networks across packages
 - `2023-12-06T18:09:01Z` — **Leo Petrov**: Extract project permission checks shared helper for multi-tenant path
+- `2023-12-06T20:07:31Z` — **Jonah Blake**: feat: Add CRM customer profile model
