@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13113 / 37897
+Progress: 13114 / 37897
 
-- `2023-12-05T11:51:20Z` — **Sofia Park**: feat: Add lesson progress tracking
 - `2023-12-05T11:54:08Z` — **Elena Rossi**: docs: Add HR leave policy configuration guide behind feature flag
 - `2023-12-05T11:58:48Z` — **Hannah Lind**: Expand roadmap for education module epics across packages
 - `2023-12-05T12:25:31Z` — **Hannah Lind**: perf: Cache dashboard KPI partial aggregates after incident review
@@ -44,3 +43,4 @@ Progress: 13113 / 37897
 - `2023-12-06T18:09:01Z` — **Leo Petrov**: Extract project permission checks shared helper for multi-tenant path
 - `2023-12-06T20:07:31Z` — **Jonah Blake**: feat: Add CRM customer profile model
 - `2023-12-06T20:22:04Z` — **Ava Chen**: feat: Add webhook endpoint registration for multi-tenant path
+- `2023-12-06T23:54:39Z` — **Hannah Lind**: Expand roadmap for education module epics in API gateway
