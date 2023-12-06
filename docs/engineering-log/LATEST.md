@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13110
-- when: 2023-12-06T17:27:11Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 13111
+- when: 2023-12-06T18:09:01Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix WebSocket reconnect storm on mobile networks across packages
-- checksum: dc7665f2a892b2e766bf839d80ea8345f33f8eb4f66fa724512c70dad6bb12ad
+- kind: refactor
+- message: Extract project permission checks shared helper for multi-tenant path
+- checksum: 0e5defef8a69fca3ceefde4930920471061cdb44ed0f6f2118999de5c92eb439
