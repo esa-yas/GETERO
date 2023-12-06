@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13094
-- when: 2023-12-06T07:13:39Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 13095
+- when: 2023-12-06T08:33:43Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: security
-- message: security: Validate webhook secret length requirements in API gateway
-- checksum: 43a54b0cf50cfb62dee8b740683100395f385c754ec8e4b1c487ed34f6c90098
+- kind: chore
+- message: Bump Fastify and security-related plugins (#5095)
+- checksum: 0a6d6ba23b079a469270816f49e375a0ccb252ad8a3c52cb911423b609ee4786
