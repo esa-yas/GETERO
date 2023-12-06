@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13092
-- when: 2023-12-06T04:15:45Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 13093
+- when: 2023-12-06T07:10:03Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
 - kind: perf
-- message: Optimize customer search query performance across packages
-- checksum: 22f6d246547d3b4f0b322c0d8c837e1b8a20422fa9f2919bd03f2136f9e2596c
+- message: perf: Cache dashboard KPI partial aggregates
+- checksum: 2ab1de9bcbf8737ccc029eab0aee714b5c2f61fd589f7b3c686ea2def13997f5
