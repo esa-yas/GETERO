@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13099
-- when: 2023-12-06T13:21:21Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 13100
+- when: 2023-12-06T13:31:43Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
 - kind: chore
-- message: Upgrade Prisma and regenerate client with better error codes
-- checksum: be77ca881a6276bdb168bb1e7c2bbe4add3b9164486f1ca6b3b701499eac3ad0
+- message: chore: Bump Fastify and security-related plugins across packages
+- checksum: c9f005835cab9a58d71006d195aeebc0d332be3dd81e5d996432c0cffaaed4e8
