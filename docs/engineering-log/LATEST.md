@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13100
-- when: 2023-12-06T13:31:43Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 13101
+- when: 2023-12-06T14:18:15Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Bump Fastify and security-related plugins across packages
-- checksum: c9f005835cab9a58d71006d195aeebc0d332be3dd81e5d996432c0cffaaed4e8
+- kind: feat
+- message: Add attendance clock-in/out endpoints behind feature flag
+- checksum: 44f1f644c84e48b3b0b40d55a141b2f7b089f8c3f14c79654b15b55e5f07bd92
