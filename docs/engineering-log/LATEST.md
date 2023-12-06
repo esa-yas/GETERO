@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13091
-- when: 2023-12-06T03:54:37Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 13092
+- when: 2023-12-06T04:15:45Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: feat
-- message: Add task comments and mentions with better error codes
-- checksum: b13c26fc1d60bb0d5cfb29dede5db034d20f83c97b5ff33b459a2732890fe9c6
+- kind: perf
+- message: Optimize customer search query performance across packages
+- checksum: 22f6d246547d3b4f0b322c0d8c837e1b8a20422fa9f2919bd03f2136f9e2596c
