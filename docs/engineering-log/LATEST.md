@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13107
-- when: 2023-12-06T16:23:06Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 13108
+- when: 2023-12-06T16:31:22Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: feat
-- message: Add learning path composition
-- checksum: 0bfb63cd08e6fd973349e97000ee5caa03ec1cf7d04830390cd149fd2217658c
+- kind: chore
+- message: Align ESLint rules across packages
+- checksum: ba5a44522a2fe4a3a65a8751f0c40546c99753b469a12ce101b5e8606b8b1196
