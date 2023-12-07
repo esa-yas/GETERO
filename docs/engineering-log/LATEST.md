@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13117
-- when: 2023-12-07T06:48:57Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 13118
+- when: 2023-12-07T08:00:22Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add opportunity amount forecasting fields
-- checksum: eca199c76c833c7cfd6901ed81bfd7784bd14b9ac6c833293acca4f16c477ef1
+- message: Add employee goals and check-ins (#5118)
+- checksum: 9462ecac71656efd11f82d50658ef21e38e35c18ff3d4616d814f7a8c1b8f3ed
