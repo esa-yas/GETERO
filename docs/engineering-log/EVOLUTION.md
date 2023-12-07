@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13120 / 37897
+Progress: 13121 / 37897
 
-- `2023-12-05T16:19:09Z` — **Theo Martin**: chore: Bump Fastify and security-related plugins (#5081)
 - `2023-12-05T16:30:22Z` — **Priya Nair**: docs: Update API docs for project time entries (#5082)
 - `2023-12-05T17:13:11Z` — **Priya Nair**: perf: Batch notification inserts for burst events (#5083)
 - `2023-12-05T19:59:31Z` — **Amira Hassan**: docs: Document LMS certificate generation rules for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 13120 / 37897
 - `2023-12-07T08:00:22Z` — **Kai Nakamura**: Add employee goals and check-ins (#5118)
 - `2023-12-07T08:03:10Z` — **Hannah Lind**: feat: Add employee goals and check-ins after incident review
 - `2023-12-07T08:56:37Z` — **Riley Brooks**: fix: Fix file upload MIME allowlist bypass in API gateway
+- `2023-12-07T09:07:43Z` — **Riley Brooks**: feat: Add milestone tracking for projects for multi-tenant path
