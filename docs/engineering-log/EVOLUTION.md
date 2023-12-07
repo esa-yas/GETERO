@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13147 / 37897
+Progress: 13148 / 37897
 
-- `2023-12-06T16:31:22Z` — **Amira Hassan**: Align ESLint rules across packages
 - `2023-12-06T17:03:23Z` — **Hannah Lind**: Add task comments and mentions for multi-tenant path
 - `2023-12-06T17:27:11Z` — **Riley Brooks**: fix: Fix WebSocket reconnect storm on mobile networks across packages
 - `2023-12-06T18:09:01Z` — **Leo Petrov**: Extract project permission checks shared helper for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 13147 / 37897
 - `2023-12-07T19:52:06Z` — **Diego Alvarez**: fix: Fix CRM search pagination total count after incident review
 - `2023-12-07T20:01:46Z` — **Priya Nair**: Add task comments and mentions across packages
 - `2023-12-07T20:54:03Z` — **Priya Nair**: test: Add project kanban move regression tests
+- `2023-12-07T20:57:52Z` — **Ava Chen**: fix: Fix leave balance double-decrement across packages

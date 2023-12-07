@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13147
-- when: 2023-12-07T20:54:03Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 13148
+- when: 2023-12-07T20:57:52Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add project kanban move regression tests
-- checksum: 97a23ab81608e59b2ff9d096dc39838c1eed2b85ccee92a742c7ba896e39184f
+- kind: fix
+- message: fix: Fix leave balance double-decrement across packages
+- checksum: 65afcd4825ebd2e4edacb2138d3a2205107f25ef9bdddea016d262803f03178f
