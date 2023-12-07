@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13129
-- when: 2023-12-07T12:53:18Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 13130
+- when: 2023-12-07T13:32:26Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Simplify LMS progress calculation pipeline behind feature flag
-- checksum: 9b238d03b9a512d30d94477bd5e9bab494ef65b272dbef25a3a1b75b5d2706c9
+- kind: test
+- message: test: Add leave approval workflow tests
+- checksum: 0eb6009da08ace0826a3c7923a8cb389e304588808f52766011bf07b9a079060
