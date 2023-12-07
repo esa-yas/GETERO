@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13146
-- when: 2023-12-07T20:01:46Z
+- commit_index: 13147
+- when: 2023-12-07T20:54:03Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: feat
-- message: Add task comments and mentions across packages
-- checksum: 6bf9640679eb41b2161792043deb37156a74c8ad937c62585fa953cd9ecbb66f
+- kind: test
+- message: test: Add project kanban move regression tests
+- checksum: 97a23ab81608e59b2ff9d096dc39838c1eed2b85ccee92a742c7ba896e39184f

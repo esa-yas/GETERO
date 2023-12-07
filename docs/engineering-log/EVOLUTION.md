@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13146 / 37897
+Progress: 13147 / 37897
 
-- `2023-12-06T16:23:06Z` — **Noah Okonkwo**: Add learning path composition
 - `2023-12-06T16:31:22Z` — **Amira Hassan**: Align ESLint rules across packages
 - `2023-12-06T17:03:23Z` — **Hannah Lind**: Add task comments and mentions for multi-tenant path
 - `2023-12-06T17:27:11Z` — **Riley Brooks**: fix: Fix WebSocket reconnect storm on mobile networks across packages
@@ -44,3 +43,4 @@ Progress: 13146 / 37897
 - `2023-12-07T19:19:36Z` — **Marcus Webb**: Fix race condition in notification queue in API gateway
 - `2023-12-07T19:52:06Z` — **Diego Alvarez**: fix: Fix CRM search pagination total count after incident review
 - `2023-12-07T20:01:46Z` — **Priya Nair**: Add task comments and mentions across packages
+- `2023-12-07T20:54:03Z` — **Priya Nair**: test: Add project kanban move regression tests
