@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13116
-- when: 2023-12-07T05:59:07Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 13117
+- when: 2023-12-07T06:48:57Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix task assignee unique constraint clash for multi-tenant path
-- checksum: de72395ebcdc277a87143c1cdabf37ca10a0918606fcd4f38469b9dadc1a5729
+- kind: feat
+- message: feat: Add opportunity amount forecasting fields
+- checksum: eca199c76c833c7cfd6901ed81bfd7784bd14b9ac6c833293acca4f16c477ef1

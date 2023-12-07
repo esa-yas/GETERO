@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13116 / 37897
+Progress: 13117 / 37897
 
-- `2023-12-05T12:25:31Z` — **Hannah Lind**: perf: Cache dashboard KPI partial aggregates after incident review
 - `2023-12-05T13:18:09Z` — **Sofia Park**: Add sprint planning entities
 - `2023-12-05T13:26:02Z` — **Hannah Lind**: test: Add contract validation schema tests after incident review
 - `2023-12-05T15:41:04Z` — **Marcus Webb**: fix: Fix CRM search pagination total count
@@ -44,3 +43,4 @@ Progress: 13116 / 37897
 - `2023-12-06T23:54:39Z` — **Hannah Lind**: Expand roadmap for education module epics in API gateway
 - `2023-12-07T05:28:01Z` — **Noah Okonkwo**: Fix soft-deleted customers appearing in search
 - `2023-12-07T05:59:07Z` — **Jonah Blake**: Fix task assignee unique constraint clash for multi-tenant path
+- `2023-12-07T06:48:57Z` — **Leo Petrov**: feat: Add opportunity amount forecasting fields
