@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13136
-- when: 2023-12-07T16:27:43Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 13137
+- when: 2023-12-07T17:08:24Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix pipeline stage reorder off-by-one across packages
-- checksum: 1848b5146b9fa3ce92d093a7ccf08a935ef87fcb3973f10d9530b6b086c20619
+- kind: test
+- message: Add course enrollment integration coverage in API gateway
+- checksum: d9826d608c956844524bbaa3f31c181672dd3e14ed74e166112be5e116f6cfbb
