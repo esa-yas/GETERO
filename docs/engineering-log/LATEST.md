@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13128
-- when: 2023-12-07T12:45:08Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 13129
+- when: 2023-12-07T12:53:18Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add performance review cycle entities
-- checksum: 9d5d1979a6778adf37ec40507cb035626741896457772e8e43257a47e4d78175
+- kind: refactor
+- message: refactor: Simplify LMS progress calculation pipeline behind feature flag
+- checksum: 9b238d03b9a512d30d94477bd5e9bab494ef65b272dbef25a3a1b75b5d2706c9
