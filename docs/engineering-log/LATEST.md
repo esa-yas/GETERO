@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13114
-- when: 2023-12-06T23:54:39Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 13115
+- when: 2023-12-07T05:28:01Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: docs
-- message: Expand roadmap for education module epics in API gateway
-- checksum: 60e7163b14e79b31a07bf72c5666e39bfeb9de977611bea4edd0f075a91bcb1e
+- kind: fix
+- message: Fix soft-deleted customers appearing in search
+- checksum: 7e8271a916d3b56f375ab1c550158617bcf34fbb918836d4364cfa2e518966ca
