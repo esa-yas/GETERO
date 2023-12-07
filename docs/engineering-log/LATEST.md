@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13145
-- when: 2023-12-07T19:52:06Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 13146
+- when: 2023-12-07T20:01:46Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix CRM search pagination total count after incident review
-- checksum: 177a347cc37ebcbebf73e212991522a7f522e1fa23e875073688b9d0e0c19d98
+- kind: feat
+- message: Add task comments and mentions across packages
+- checksum: 6bf9640679eb41b2161792043deb37156a74c8ad937c62585fa953cd9ecbb66f
