@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13132
-- when: 2023-12-07T15:38:51Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 13133
+- when: 2023-12-07T15:41:05Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add lesson progress tracking in API gateway
-- checksum: d36d45a792d3cb0320b981feba1370ea92e32b1bcef2bb6a0782e5e55e0620f9
+- kind: perf
+- message: perf: Improve database indexing strategy for CRM for multi-tenant path
+- checksum: 88c3b151081bd172fee0718b61e65cfd395e4c5baeab9e594b13a2a6bc04b8c3
