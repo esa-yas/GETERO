@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13142
-- when: 2023-12-07T18:50:54Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 13143
+- when: 2023-12-07T18:53:00Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: refactor
-- message: Simplify LMS progress calculation pipeline for multi-tenant path
-- checksum: 2d31a6e09b077b988422fb92a562bdc6b34a8582c27eaeb98785611c6dc6a901
+- kind: feat
+- message: feat: Add employee profile linked to users
+- checksum: ba9b79877963fa9f2109b415e71e80fdc20cb176e1a6967b2c07d216b4d4be9b
