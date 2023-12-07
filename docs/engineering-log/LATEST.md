@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13118
-- when: 2023-12-07T08:00:22Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 13119
+- when: 2023-12-07T08:03:10Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
 - kind: feat
-- message: Add employee goals and check-ins (#5118)
-- checksum: 9462ecac71656efd11f82d50658ef21e38e35c18ff3d4616d814f7a8c1b8f3ed
+- message: feat: Add employee goals and check-ins after incident review
+- checksum: 79e073d89d6b98daa897ec3c92e2d6da43a5e32e2d907de639abc102206d14d6
