@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13124 / 37897
+Progress: 13125 / 37897
 
-- `2023-12-05T20:07:02Z` — **Leo Petrov**: feat: Add milestone tracking for projects (#5085)
 - `2023-12-05T22:02:23Z` — **Noah Okonkwo**: test: Expand CRM customer search unit tests with better error codes
 - `2023-12-05T22:21:49Z` — **Jonah Blake**: Fix task assignee unique constraint clash with better error codes
 - `2023-12-05T23:42:30Z` — **Theo Martin**: Add sprint planning entities behind feature flag
@@ -44,3 +43,4 @@ Progress: 13124 / 37897
 - `2023-12-07T09:31:09Z` — **Jonah Blake**: Document CRM pipeline stage contracts after incident review
 - `2023-12-07T09:59:20Z` — **Riley Brooks**: test: Add course enrollment integration coverage across packages
 - `2023-12-07T10:25:54Z` — **Grace Osei**: fix: Fix course enrollment capacity race
+- `2023-12-07T11:49:09Z` — **Grace Osei**: refactor: Refactor CRM repositories for tenant scoping after incident review
