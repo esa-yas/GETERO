@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13141
-- when: 2023-12-07T18:47:06Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 13142
+- when: 2023-12-07T18:50:54Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: feat
-- message: Add exam and question bank models for multi-tenant path
-- checksum: 22ebfe260de756eec9c6e2c1b99a9127abf4c313c427a904f9c5f5f858b5bdd4
+- kind: refactor
+- message: Simplify LMS progress calculation pipeline for multi-tenant path
+- checksum: 2d31a6e09b077b988422fb92a562bdc6b34a8582c27eaeb98785611c6dc6a901
