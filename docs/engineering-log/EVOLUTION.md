@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13163 / 37897
+Progress: 13164 / 37897
 
-- `2023-12-07T10:25:54Z` — **Grace Osei**: fix: Fix course enrollment capacity race
 - `2023-12-07T11:49:09Z` — **Grace Osei**: refactor: Refactor CRM repositories for tenant scoping after incident review
 - `2023-12-07T12:03:14Z` — **Leo Petrov**: feat: Add sprint planning entities for multi-tenant path
 - `2023-12-07T12:21:57Z` — **Diego Alvarez**: feat: Add deal tracking activity timeline for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 13163 / 37897
 - `2023-12-08T11:57:30Z` — **Grace Osei**: refactor: Normalize list DTO mappers across modules across packages
 - `2023-12-08T11:59:57Z` — **Leo Petrov**: Fix WebSocket reconnect storm on mobile networks behind feature flag
 - `2023-12-08T12:12:32Z` — **Elena Rossi**: feat: Add attendance clock-in/out endpoints
+- `2023-12-08T12:16:32Z` — **Elena Rossi**: feat: Add CRM customer profile model with better error codes
