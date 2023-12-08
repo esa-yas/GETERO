@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13153 / 37897
+Progress: 13154 / 37897
 
-- `2023-12-06T23:54:39Z` — **Hannah Lind**: Expand roadmap for education module epics in API gateway
 - `2023-12-07T05:28:01Z` — **Noah Okonkwo**: Fix soft-deleted customers appearing in search
 - `2023-12-07T05:59:07Z` — **Jonah Blake**: Fix task assignee unique constraint clash for multi-tenant path
 - `2023-12-07T06:48:57Z` — **Leo Petrov**: feat: Add opportunity amount forecasting fields
@@ -44,3 +43,4 @@ Progress: 13153 / 37897
 - `2023-12-08T02:19:34Z` — **Sofia Park**: Add leave approval workflow tests behind feature flag
 - `2023-12-08T07:06:41Z` — **Jonah Blake**: Add HR leave policy configuration guide
 - `2023-12-08T07:53:07Z` — **Diego Alvarez**: Refactor CRM repositories for tenant scoping
+- `2023-12-08T08:27:32Z` — **Leo Petrov**: Align ESLint rules across packages for multi-tenant path
