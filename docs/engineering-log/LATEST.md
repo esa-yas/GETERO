@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13177
-- when: 2023-12-08T19:08:56Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 13178
+- when: 2023-12-08T19:47:31Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Split HR module into attendance and leave services behind feature flag
-- checksum: e641d1addae11e51e1149824b1724915894714f62b17871221b16bae09ba1b34
+- kind: feat
+- message: Add lesson progress tracking
+- checksum: 54702c370f4101eabf0cf2118c4344271822e19545412225ba9e950f70ee3843
