@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13160
-- when: 2023-12-08T11:33:49Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 13161
+- when: 2023-12-08T11:57:30Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Improve database indexing strategy for CRM behind feature flag
-- checksum: f37c3e7e3c834c501ef2d10b157523e58caa63c7c17a106a618a3f1a68dacf03
+- kind: refactor
+- message: refactor: Normalize list DTO mappers across modules across packages
+- checksum: d6a3de38c5f373f7615c81683b1a1ca911ba12dcec10e9aad212eb6dc49e542f
