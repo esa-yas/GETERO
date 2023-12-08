@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13170
-- when: 2023-12-08T15:47:48Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 13171
+- when: 2023-12-08T16:15:08Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: perf
-- message: Add covering indexes for task board queries for multi-tenant path
-- checksum: ef99d67b1df819f04bad1a0a2145e2978dfc48588b72e6a19a3a520f085a7163
+- kind: feat
+- message: Add employee goals and check-ins
+- checksum: d1a16a8d17646c71915f89e2f7ac04b6d92e19e4076cc007fee5a5e2e490f78c
