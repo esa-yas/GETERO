@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13148
-- when: 2023-12-07T20:57:52Z
+- commit_index: 13149
+- when: 2023-12-08T00:03:13Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix leave balance double-decrement across packages
-- checksum: 65afcd4825ebd2e4edacb2138d3a2205107f25ef9bdddea016d262803f03178f
+- kind: feat
+- message: Add notification center scaffolding after incident review
+- checksum: 51f195dc0547ce7514c02b2c04c84a219dee8d9ddd8be5ffe432941d020402cc
