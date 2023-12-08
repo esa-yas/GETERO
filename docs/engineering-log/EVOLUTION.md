@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13171 / 37897
+Progress: 13172 / 37897
 
-- `2023-12-07T15:38:51Z` — **Theo Martin**: feat: Add lesson progress tracking in API gateway
 - `2023-12-07T15:41:05Z` — **Riley Brooks**: perf: Improve database indexing strategy for CRM for multi-tenant path
 - `2023-12-07T15:44:35Z` — **Jonah Blake**: Reorganize Fastify plugin registration order for multi-tenant path
 - `2023-12-07T15:50:13Z` — **Leo Petrov**: security: Validate webhook secret length requirements
@@ -44,3 +43,4 @@ Progress: 13171 / 37897
 - `2023-12-08T15:44:16Z` — **Amira Hassan**: docs: Expand roadmap for education module epics in API gateway
 - `2023-12-08T15:47:48Z` — **Priya Nair**: Add covering indexes for task board queries for multi-tenant path
 - `2023-12-08T16:15:08Z` — **Grace Osei**: Add employee goals and check-ins
+- `2023-12-08T16:37:59Z` — **Hannah Lind**: fix: Fix exam attempt score rounding

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13171
-- when: 2023-12-08T16:15:08Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 13172
+- when: 2023-12-08T16:37:59Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: feat
-- message: Add employee goals and check-ins
-- checksum: d1a16a8d17646c71915f89e2f7ac04b6d92e19e4076cc007fee5a5e2e490f78c
+- kind: fix
+- message: fix: Fix exam attempt score rounding
+- checksum: 651fc1cc7b4cb48cecbc88292ee40fd8c588256746b6c7842b5a01deb56d45e1
