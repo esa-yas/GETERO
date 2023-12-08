@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13178
-- when: 2023-12-08T19:47:31Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 13179
+- when: 2023-12-08T20:04:36Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: feat
-- message: Add lesson progress tracking
-- checksum: 54702c370f4101eabf0cf2118c4344271822e19545412225ba9e950f70ee3843
+- kind: fix
+- message: Fix leave balance double-decrement with better error codes
+- checksum: 61a4b08fefd0acf8c2b0f3113cc60325ac5e192480a78beec52581046d4bb0f2

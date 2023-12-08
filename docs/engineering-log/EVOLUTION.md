@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13178 / 37897
+Progress: 13179 / 37897
 
-- `2023-12-07T18:08:17Z` — **Diego Alvarez**: Validate webhook secret length requirements after incident review
 - `2023-12-07T18:20:29Z` — **Ava Chen**: Fix exam attempt score rounding after incident review
 - `2023-12-07T18:47:06Z` — **Noah Okonkwo**: Add exam and question bank models for multi-tenant path
 - `2023-12-07T18:50:54Z` — **Priya Nair**: Simplify LMS progress calculation pipeline for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 13178 / 37897
 - `2023-12-08T18:45:56Z` — **Elena Rossi**: Fix CRM search pagination total count
 - `2023-12-08T19:08:56Z` — **Priya Nair**: refactor: Split HR module into attendance and leave services behind feature flag
 - `2023-12-08T19:47:31Z` — **Leo Petrov**: Add lesson progress tracking
+- `2023-12-08T20:04:36Z` — **Priya Nair**: Fix leave balance double-decrement with better error codes
