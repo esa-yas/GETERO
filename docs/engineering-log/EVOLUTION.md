@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13176 / 37897
+Progress: 13177 / 37897
 
-- `2023-12-07T17:08:24Z` — **Riley Brooks**: Add course enrollment integration coverage in API gateway
 - `2023-12-07T17:34:59Z` — **Elena Rossi**: refactor: Split HR module into attendance and leave services
 - `2023-12-07T18:08:17Z` — **Diego Alvarez**: Validate webhook secret length requirements after incident review
 - `2023-12-07T18:20:29Z` — **Ava Chen**: Fix exam attempt score rounding after incident review
@@ -44,3 +43,4 @@ Progress: 13176 / 37897
 - `2023-12-08T17:42:43Z` — **Amira Hassan**: Add project and task domain models after incident review
 - `2023-12-08T18:14:33Z` — **Jonah Blake**: Bump Fastify and security-related plugins for multi-tenant path
 - `2023-12-08T18:45:56Z` — **Elena Rossi**: Fix CRM search pagination total count
+- `2023-12-08T19:08:56Z` — **Priya Nair**: refactor: Split HR module into attendance and leave services behind feature flag
