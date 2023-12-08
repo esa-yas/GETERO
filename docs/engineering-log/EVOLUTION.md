@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13180 / 37897
+Progress: 13181 / 37897
 
-- `2023-12-07T18:47:06Z` — **Noah Okonkwo**: Add exam and question bank models for multi-tenant path
 - `2023-12-07T18:50:54Z` — **Priya Nair**: Simplify LMS progress calculation pipeline for multi-tenant path
 - `2023-12-07T18:53:00Z` — **Sofia Park**: feat: Add employee profile linked to users
 - `2023-12-07T19:19:36Z` — **Marcus Webb**: Fix race condition in notification queue in API gateway
@@ -44,3 +43,4 @@ Progress: 13180 / 37897
 - `2023-12-08T19:47:31Z` — **Leo Petrov**: Add lesson progress tracking
 - `2023-12-08T20:04:36Z` — **Priya Nair**: Fix leave balance double-decrement with better error codes
 - `2023-12-08T20:37:49Z` — **Leo Petrov**: refactor: Extract project permission checks shared helper behind feature flag
+- `2023-12-08T20:38:48Z` — **Hannah Lind**: feat: Add employee goals and check-ins
