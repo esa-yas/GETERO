@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13168
-- when: 2023-12-08T15:42:42Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 13169
+- when: 2023-12-08T15:44:16Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix file upload MIME allowlist bypass
-- checksum: 0b8e92d5b2be161df33b687063f1489cd97f816569b961bfc97d85cdafa63f41
+- kind: docs
+- message: docs: Expand roadmap for education module epics in API gateway
+- checksum: ce5ba87bd6d5a979a5cdfd61318bcb01e0202aebb7a9a7bdaaddc57b0777d90f

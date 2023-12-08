@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13168 / 37897
+Progress: 13169 / 37897
 
-- `2023-12-07T12:53:18Z` — **Grace Osei**: refactor: Simplify LMS progress calculation pipeline behind feature flag
 - `2023-12-07T13:32:26Z` — **Riley Brooks**: test: Add leave approval workflow tests
 - `2023-12-07T13:44:35Z` — **Theo Martin**: Fix CRM search pagination total count for multi-tenant path
 - `2023-12-07T15:38:51Z` — **Theo Martin**: feat: Add lesson progress tracking in API gateway
@@ -44,3 +43,4 @@ Progress: 13168 / 37897
 - `2023-12-08T15:04:05Z` — **Grace Osei**: feat: Add performance review cycle entities across packages
 - `2023-12-08T15:26:22Z` — **Priya Nair**: test: Expand CRM customer search unit tests after incident review
 - `2023-12-08T15:42:42Z` — **Grace Osei**: fix: Fix file upload MIME allowlist bypass
+- `2023-12-08T15:44:16Z` — **Amira Hassan**: docs: Expand roadmap for education module epics in API gateway
