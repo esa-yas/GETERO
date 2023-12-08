@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13150
-- when: 2023-12-08T01:55:37Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 13151
+- when: 2023-12-08T02:19:34Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: perf
-- message: Cache dashboard KPI partial aggregates
-- checksum: 2c78f2bd502719ad88c66ddde59a0151198a42667e9ab96a2e965393deb7883f
+- kind: test
+- message: Add leave approval workflow tests behind feature flag
+- checksum: fefe3cfecae0f8afc2f3707af5362cae66e10f4ae05156728bfc99d0fda83ff2
