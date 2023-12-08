@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13159
-- when: 2023-12-08T11:17:25Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 13160
+- when: 2023-12-08T11:33:49Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: chore
-- message: Align ESLint rules across packages (#5159)
-- checksum: 99fff83e7582f92877881af0247d49d711ece806041d3e13da9040111f68f56c
+- kind: perf
+- message: perf: Improve database indexing strategy for CRM behind feature flag
+- checksum: f37c3e7e3c834c501ef2d10b157523e58caa63c7c17a106a618a3f1a68dacf03

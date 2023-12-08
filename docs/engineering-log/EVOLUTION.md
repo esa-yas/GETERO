@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13159 / 37897
+Progress: 13160 / 37897
 
-- `2023-12-07T08:56:37Z` — **Riley Brooks**: fix: Fix file upload MIME allowlist bypass in API gateway
 - `2023-12-07T09:07:43Z` — **Riley Brooks**: feat: Add milestone tracking for projects for multi-tenant path
 - `2023-12-07T09:31:09Z` — **Jonah Blake**: Document CRM pipeline stage contracts after incident review
 - `2023-12-07T09:59:20Z` — **Riley Brooks**: test: Add course enrollment integration coverage across packages
@@ -44,3 +43,4 @@ Progress: 13159 / 37897
 - `2023-12-08T10:49:15Z` — **Amira Hassan**: Fix WebSocket reconnect storm on mobile networks across packages
 - `2023-12-08T11:05:47Z` — **Amira Hassan**: feat: Add webhook endpoint registration
 - `2023-12-08T11:17:25Z` — **Noah Okonkwo**: Align ESLint rules across packages (#5159)
+- `2023-12-08T11:33:49Z` — **Theo Martin**: perf: Improve database indexing strategy for CRM behind feature flag
