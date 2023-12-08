@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13154 / 37897
+Progress: 13155 / 37897
 
-- `2023-12-07T05:28:01Z` — **Noah Okonkwo**: Fix soft-deleted customers appearing in search
 - `2023-12-07T05:59:07Z` — **Jonah Blake**: Fix task assignee unique constraint clash for multi-tenant path
 - `2023-12-07T06:48:57Z` — **Leo Petrov**: feat: Add opportunity amount forecasting fields
 - `2023-12-07T08:00:22Z` — **Kai Nakamura**: Add employee goals and check-ins (#5118)
@@ -44,3 +43,4 @@ Progress: 13154 / 37897
 - `2023-12-08T07:06:41Z` — **Jonah Blake**: Add HR leave policy configuration guide
 - `2023-12-08T07:53:07Z` — **Diego Alvarez**: Refactor CRM repositories for tenant scoping
 - `2023-12-08T08:27:32Z` — **Leo Petrov**: Align ESLint rules across packages for multi-tenant path
+- `2023-12-08T08:52:09Z` — **Amira Hassan**: Bump Fastify and security-related plugins

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13154
-- when: 2023-12-08T08:27:32Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 13155
+- when: 2023-12-08T08:52:09Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
 - kind: chore
-- message: Align ESLint rules across packages for multi-tenant path
-- checksum: 06046023bf0a3f1a027bcf91ccee7c96336f9632753996dfc6fdfaceaaa1fdf6
+- message: Bump Fastify and security-related plugins
+- checksum: 95fa7327ccaf4242faebcd913a7732a4938dbea646ffe2828a04823e94a61947
