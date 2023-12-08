@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13167
-- when: 2023-12-08T15:26:22Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 13168
+- when: 2023-12-08T15:42:42Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: test
-- message: test: Expand CRM customer search unit tests after incident review
-- checksum: 1007645804245ec5e740791c9c6370c0c4e949ff9686291e25ffd14ef02ffd12
+- kind: fix
+- message: fix: Fix file upload MIME allowlist bypass
+- checksum: 0b8e92d5b2be161df33b687063f1489cd97f816569b961bfc97d85cdafa63f41
