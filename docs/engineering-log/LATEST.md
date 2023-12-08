@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13162
-- when: 2023-12-08T11:59:57Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 13163
+- when: 2023-12-08T12:12:32Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix WebSocket reconnect storm on mobile networks behind feature flag
-- checksum: 7a7fb9db562218823e17a84551daed6e889f85edcbbf90de6bb3067d6fbf53ab
+- kind: feat
+- message: feat: Add attendance clock-in/out endpoints
+- checksum: 5d9a7f5223a98ea36b86c48e64bfd4a313f61f350e414060b65b9f0310fd51b6
