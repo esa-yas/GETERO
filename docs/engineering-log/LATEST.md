@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13181
-- when: 2023-12-08T20:38:48Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 13182
+- when: 2023-12-08T22:06:09Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add employee goals and check-ins
-- checksum: def1811ca8a70b951c3df809d42be1c128cf2f1abfef64b55aa3cb44692742f4
+- kind: perf
+- message: perf: Improve database indexing strategy for CRM with better error codes
+- checksum: ea9827a496ce7ef1c671ab1238efddc2dda465632c2c4e0584aa6e0306a06d31
