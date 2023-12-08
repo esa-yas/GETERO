@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13175
-- when: 2023-12-08T18:14:33Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 13176
+- when: 2023-12-08T18:45:56Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: chore
-- message: Bump Fastify and security-related plugins for multi-tenant path
-- checksum: 56ed814f402a9648c402f5242ff19aa6b5b49c8a6e079a0b76930cd9f1fe3468
+- kind: fix
+- message: Fix CRM search pagination total count
+- checksum: c8acfae7d28f1eb9ebffcfaa18ba36637d4458fb4f0ab9e4d4de6dfe18f8f90b
