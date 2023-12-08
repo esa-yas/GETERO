@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13149
-- when: 2023-12-08T00:03:13Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 13150
+- when: 2023-12-08T01:55:37Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: feat
-- message: Add notification center scaffolding after incident review
-- checksum: 51f195dc0547ce7514c02b2c04c84a219dee8d9ddd8be5ffe432941d020402cc
+- kind: perf
+- message: Cache dashboard KPI partial aggregates
+- checksum: 2c78f2bd502719ad88c66ddde59a0151198a42667e9ab96a2e965393deb7883f
