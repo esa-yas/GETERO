@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13188
-- when: 2023-12-09T10:07:48Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 13189
+- when: 2023-12-09T10:58:58Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Add covering indexes for task board queries for multi-tenant path
-- checksum: 3d947319a718ed42d807329f8c8ee19e1e4f8d1ecff0d2cc6eda134980ddee77
+- kind: fix
+- message: Fix exam attempt score rounding in API gateway
+- checksum: f2b29fd03545e3cb7ddab1c3cdbf158c3ce75e32924b7755a2fb7d756ced4716
