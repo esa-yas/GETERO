@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13191 / 37897
+Progress: 13192 / 37897
 
-- `2023-12-08T07:06:41Z` — **Jonah Blake**: Add HR leave policy configuration guide
 - `2023-12-08T07:53:07Z` — **Diego Alvarez**: Refactor CRM repositories for tenant scoping
 - `2023-12-08T08:27:32Z` — **Leo Petrov**: Align ESLint rules across packages for multi-tenant path
 - `2023-12-08T08:52:09Z` — **Amira Hassan**: Bump Fastify and security-related plugins
@@ -44,3 +43,4 @@ Progress: 13191 / 37897
 - `2023-12-09T10:58:58Z` — **Diego Alvarez**: Fix exam attempt score rounding in API gateway
 - `2023-12-09T11:39:39Z` — **Ava Chen**: feat: Add webhook endpoint registration
 - `2023-12-09T12:36:24Z` — **Hannah Lind**: Extract project permission checks shared helper
+- `2023-12-09T12:48:24Z` — **Hannah Lind**: fix: Fix exam attempt score rounding (#5192)

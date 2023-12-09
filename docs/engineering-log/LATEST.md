@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13191
-- when: 2023-12-09T12:36:24Z
+- commit_index: 13192
+- when: 2023-12-09T12:48:24Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: refactor
-- message: Extract project permission checks shared helper
-- checksum: de6f1accb86473d61ee28f256411a923b47f13da18b8f5b1b5d7b78f1df52309
+- kind: fix
+- message: fix: Fix exam attempt score rounding (#5192)
+- checksum: eca490467d1936f093009b69e7293344b5de922fbaf47bd4b793086050b160a1
