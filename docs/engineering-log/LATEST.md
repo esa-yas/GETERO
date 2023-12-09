@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13192
-- when: 2023-12-09T12:48:24Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 13193
+- when: 2023-12-09T14:04:20Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix exam attempt score rounding (#5192)
-- checksum: eca490467d1936f093009b69e7293344b5de922fbaf47bd4b793086050b160a1
+- kind: feat
+- message: Add employee profile linked to users in API gateway
+- checksum: 0a9377d2913a56cc7ead2e21cbcacf857fc94d806784bfcbc90c9576b3c6574b

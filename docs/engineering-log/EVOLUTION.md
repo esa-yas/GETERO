@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13192 / 37897
+Progress: 13193 / 37897
 
-- `2023-12-08T07:53:07Z` — **Diego Alvarez**: Refactor CRM repositories for tenant scoping
 - `2023-12-08T08:27:32Z` — **Leo Petrov**: Align ESLint rules across packages for multi-tenant path
 - `2023-12-08T08:52:09Z` — **Amira Hassan**: Bump Fastify and security-related plugins
 - `2023-12-08T10:35:28Z` — **Hannah Lind**: Update React Query defaults for stale times behind feature flag
@@ -44,3 +43,4 @@ Progress: 13192 / 37897
 - `2023-12-09T11:39:39Z` — **Ava Chen**: feat: Add webhook endpoint registration
 - `2023-12-09T12:36:24Z` — **Hannah Lind**: Extract project permission checks shared helper
 - `2023-12-09T12:48:24Z` — **Hannah Lind**: fix: Fix exam attempt score rounding (#5192)
+- `2023-12-09T14:04:20Z` — **Kai Nakamura**: Add employee profile linked to users in API gateway
