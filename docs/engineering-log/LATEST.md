@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13190
-- when: 2023-12-09T11:39:39Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 13191
+- when: 2023-12-09T12:36:24Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add webhook endpoint registration
-- checksum: 56d09ed8acaf586f448cabc82121b61a828654ebbe5fd8e23bd8ac9c6f8647ab
+- kind: refactor
+- message: Extract project permission checks shared helper
+- checksum: de6f1accb86473d61ee28f256411a923b47f13da18b8f5b1b5d7b78f1df52309
