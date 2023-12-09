@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13199
-- when: 2023-12-09T16:53:15Z
+- commit_index: 13200
+- when: 2023-12-09T23:15:28Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: chore
-- message: Align ESLint rules across packages with better error codes
-- checksum: c55eb05edfce6728da5a3474f04fda0c572b95de73b104bbfee986af4753a531
+- kind: docs
+- message: docs: Add HR leave policy configuration guide across packages
+- checksum: 82b1256ad9ffcdf0bd29ae6506e53bf0f39a2d5fdafb1eb0f787bfbded0f8128

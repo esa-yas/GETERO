@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13199 / 37897
+Progress: 13200 / 37897
 
-- `2023-12-08T11:33:49Z` — **Theo Martin**: perf: Improve database indexing strategy for CRM behind feature flag
 - `2023-12-08T11:57:30Z` — **Grace Osei**: refactor: Normalize list DTO mappers across modules across packages
 - `2023-12-08T11:59:57Z` — **Leo Petrov**: Fix WebSocket reconnect storm on mobile networks behind feature flag
 - `2023-12-08T12:12:32Z` — **Elena Rossi**: feat: Add attendance clock-in/out endpoints
@@ -44,3 +43,4 @@ Progress: 13199 / 37897
 - `2023-12-09T15:45:17Z` — **Leo Petrov**: feat: Add attendance clock-in/out endpoints
 - `2023-12-09T16:31:54Z` — **Noah Okonkwo**: feat: Add notification center scaffolding with better error codes
 - `2023-12-09T16:53:15Z` — **Hannah Lind**: Align ESLint rules across packages with better error codes
+- `2023-12-09T23:15:28Z` — **Hannah Lind**: docs: Add HR leave policy configuration guide across packages
