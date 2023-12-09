@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13187
-- when: 2023-12-09T07:09:43Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 13188
+- when: 2023-12-09T10:07:48Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add course enrollment integration coverage
-- checksum: fb5a908e4a35177d3fc0a8ff0470fc657786d4b62bf9518d9f609308ce04c7f9
+- kind: perf
+- message: perf: Add covering indexes for task board queries for multi-tenant path
+- checksum: 3d947319a718ed42d807329f8c8ee19e1e4f8d1ecff0d2cc6eda134980ddee77
