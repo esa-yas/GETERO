@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13184
-- when: 2023-12-09T00:47:57Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 13185
+- when: 2023-12-09T02:23:08Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add course enrollment integration coverage after incident review
-- checksum: 0042b48c573b7983c57e4fa1034db36a30378c87c2ffb069e564d48e782de41c
+- kind: docs
+- message: docs: Document LMS certificate generation rules
+- checksum: f30550573158c113fc17f6ff734244899953bfebb8ed9063043ff5475a343f16
