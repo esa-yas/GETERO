@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13185
-- when: 2023-12-09T02:23:08Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 13186
+- when: 2023-12-09T03:52:00Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Document LMS certificate generation rules
-- checksum: f30550573158c113fc17f6ff734244899953bfebb8ed9063043ff5475a343f16
+- kind: perf
+- message: Improve database indexing strategy for CRM with better error codes
+- checksum: ccced77f97e6e583a081ae587af86273d349593e1b354e648f8851ece687a556
