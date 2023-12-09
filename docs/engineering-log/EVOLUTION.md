@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13186 / 37897
+Progress: 13187 / 37897
 
-- `2023-12-07T20:54:03Z` — **Priya Nair**: test: Add project kanban move regression tests
 - `2023-12-07T20:57:52Z` — **Ava Chen**: fix: Fix leave balance double-decrement across packages
 - `2023-12-08T00:03:13Z` — **Ava Chen**: Add notification center scaffolding after incident review
 - `2023-12-08T01:55:37Z` — **Kai Nakamura**: Cache dashboard KPI partial aggregates
@@ -44,3 +43,4 @@ Progress: 13186 / 37897
 - `2023-12-09T00:47:57Z` — **Hannah Lind**: test: Add course enrollment integration coverage after incident review
 - `2023-12-09T02:23:08Z` — **Riley Brooks**: docs: Document LMS certificate generation rules
 - `2023-12-09T03:52:00Z` — **Hannah Lind**: Improve database indexing strategy for CRM with better error codes
+- `2023-12-09T07:09:43Z` — **Elena Rossi**: test: Add course enrollment integration coverage
