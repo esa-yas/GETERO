@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13195
-- when: 2023-12-09T14:22:00Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 13196
+- when: 2023-12-09T15:25:02Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: feat
-- message: Add task comments and mentions after incident review
-- checksum: 701918485d64890cbd511e46a2a6f5c786a632065f0848d90a0593e7aa272821
+- kind: fix
+- message: fix: Fix file upload MIME allowlist bypass (#5196)
+- checksum: 5211a2f0ee738f9f3ce55131cba2c44581826b4d077b108e06802f013b2d0558
