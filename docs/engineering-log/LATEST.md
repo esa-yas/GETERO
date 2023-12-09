@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13189
-- when: 2023-12-09T10:58:58Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 13190
+- when: 2023-12-09T11:39:39Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix exam attempt score rounding in API gateway
-- checksum: f2b29fd03545e3cb7ddab1c3cdbf158c3ce75e32924b7755a2fb7d756ced4716
+- kind: feat
+- message: feat: Add webhook endpoint registration
+- checksum: 56d09ed8acaf586f448cabc82121b61a828654ebbe5fd8e23bd8ac9c6f8647ab
