@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13198
-- when: 2023-12-09T16:31:54Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 13199
+- when: 2023-12-09T16:53:15Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add notification center scaffolding with better error codes
-- checksum: 7f8f4d021b256adf369494d4344e00912aba3640ad0890f63e815dfc582ae6c5
+- kind: chore
+- message: Align ESLint rules across packages with better error codes
+- checksum: c55eb05edfce6728da5a3474f04fda0c572b95de73b104bbfee986af4753a531
