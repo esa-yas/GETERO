@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13212 / 37897
+Progress: 13213 / 37897
 
-- `2023-12-08T17:18:56Z` — **Kai Nakamura**: Add certificate issuance records after incident review
 - `2023-12-08T17:42:43Z` — **Amira Hassan**: Add project and task domain models after incident review
 - `2023-12-08T18:14:33Z` — **Jonah Blake**: Bump Fastify and security-related plugins for multi-tenant path
 - `2023-12-08T18:45:56Z` — **Elena Rossi**: Fix CRM search pagination total count
@@ -44,3 +43,4 @@ Progress: 13212 / 37897
 - `2023-12-10T15:06:31Z` — **Marcus Webb**: Align ESLint rules across packages
 - `2023-12-10T18:16:44Z` — **Hannah Lind**: Fix course enrollment capacity race after incident review
 - `2023-12-10T22:07:26Z` — **Sofia Park**: test: Add integration tests for lead conversion across packages
+- `2023-12-10T22:28:10Z` — **Sofia Park**: Fix file upload MIME allowlist bypass in API gateway
