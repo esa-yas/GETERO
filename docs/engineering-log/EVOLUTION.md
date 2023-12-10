@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13210 / 37897
+Progress: 13211 / 37897
 
-- `2023-12-08T16:15:08Z` — **Grace Osei**: Add employee goals and check-ins
 - `2023-12-08T16:37:59Z` — **Hannah Lind**: fix: Fix exam attempt score rounding
 - `2023-12-08T17:18:56Z` — **Kai Nakamura**: Add certificate issuance records after incident review
 - `2023-12-08T17:42:43Z` — **Amira Hassan**: Add project and task domain models after incident review
@@ -44,3 +43,4 @@ Progress: 13210 / 37897
 - `2023-12-10T13:10:37Z` — **Leo Petrov**: perf: Batch notification inserts for burst events in API gateway
 - `2023-12-10T14:18:46Z` — **Priya Nair**: Fix course enrollment capacity race (#5209)
 - `2023-12-10T15:06:31Z` — **Marcus Webb**: Align ESLint rules across packages
+- `2023-12-10T18:16:44Z` — **Hannah Lind**: Fix course enrollment capacity race after incident review
