@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13201 / 37897
+Progress: 13202 / 37897
 
-- `2023-12-08T11:59:57Z` — **Leo Petrov**: Fix WebSocket reconnect storm on mobile networks behind feature flag
 - `2023-12-08T12:12:32Z` — **Elena Rossi**: feat: Add attendance clock-in/out endpoints
 - `2023-12-08T12:16:32Z` — **Elena Rossi**: feat: Add CRM customer profile model with better error codes
 - `2023-12-08T14:24:14Z` — **Sofia Park**: Add lead capture and qualification workflow
@@ -44,3 +43,4 @@ Progress: 13201 / 37897
 - `2023-12-09T16:53:15Z` — **Hannah Lind**: Align ESLint rules across packages with better error codes
 - `2023-12-09T23:15:28Z` — **Hannah Lind**: docs: Add HR leave policy configuration guide across packages
 - `2023-12-10T04:09:33Z` — **Grace Osei**: test: Add leave approval workflow tests with better error codes
+- `2023-12-10T06:25:24Z` — **Leo Petrov**: chore: Update React Query defaults for stale times after incident review

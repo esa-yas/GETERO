@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13201
-- when: 2023-12-10T04:09:33Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 13202
+- when: 2023-12-10T06:25:24Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add leave approval workflow tests with better error codes
-- checksum: aef8dd9ffcfd71ddd51b9a3b894be7ca6a0abfb01f6d24a0685a064f1424702b
+- kind: chore
+- message: chore: Update React Query defaults for stale times after incident review
+- checksum: 993a077c9b024c18238eb4a4b1de840bbadd34c7da746afa0f7c0d9a6ee9cf0b
