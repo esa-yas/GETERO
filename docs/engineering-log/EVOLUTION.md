@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13206 / 37897
+Progress: 13207 / 37897
 
-- `2023-12-08T15:26:22Z` — **Priya Nair**: test: Expand CRM customer search unit tests after incident review
 - `2023-12-08T15:42:42Z` — **Grace Osei**: fix: Fix file upload MIME allowlist bypass
 - `2023-12-08T15:44:16Z` — **Amira Hassan**: docs: Expand roadmap for education module epics in API gateway
 - `2023-12-08T15:47:48Z` — **Priya Nair**: Add covering indexes for task board queries for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 13206 / 37897
 - `2023-12-10T07:40:11Z` — **Noah Okonkwo**: Add time entry logging API
 - `2023-12-10T07:57:35Z` — **Marcus Webb**: fix: Fix attendance timezone boundary for multi-tenant path
 - `2023-12-10T11:41:50Z` — **Sofia Park**: Upgrade Prisma and regenerate client with better error codes
+- `2023-12-10T12:31:05Z` — **Sofia Park**: test: Add project kanban move regression tests across packages
