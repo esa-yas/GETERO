@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13208
-- when: 2023-12-10T13:10:37Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 13209
+- when: 2023-12-10T14:18:46Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Batch notification inserts for burst events in API gateway
-- checksum: 7dc77ed77956cc3d42b3be0e677d3f30608624e4bbb994689e64318af44ecf38
+- kind: fix
+- message: Fix course enrollment capacity race (#5209)
+- checksum: 54fc6cc89c99d52cb76c4015275d3860895ecc29d49ee1c35106f31a27c46070

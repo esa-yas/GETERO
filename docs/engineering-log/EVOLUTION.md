@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13208 / 37897
+Progress: 13209 / 37897
 
-- `2023-12-08T15:44:16Z` — **Amira Hassan**: docs: Expand roadmap for education module epics in API gateway
 - `2023-12-08T15:47:48Z` — **Priya Nair**: Add covering indexes for task board queries for multi-tenant path
 - `2023-12-08T16:15:08Z` — **Grace Osei**: Add employee goals and check-ins
 - `2023-12-08T16:37:59Z` — **Hannah Lind**: fix: Fix exam attempt score rounding
@@ -44,3 +43,4 @@ Progress: 13208 / 37897
 - `2023-12-10T11:41:50Z` — **Sofia Park**: Upgrade Prisma and regenerate client with better error codes
 - `2023-12-10T12:31:05Z` — **Sofia Park**: test: Add project kanban move regression tests across packages
 - `2023-12-10T13:10:37Z` — **Leo Petrov**: perf: Batch notification inserts for burst events in API gateway
+- `2023-12-10T14:18:46Z` — **Priya Nair**: Fix course enrollment capacity race (#5209)
