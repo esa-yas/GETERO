@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13205
-- when: 2023-12-10T07:57:35Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 13206
+- when: 2023-12-10T11:41:50Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix attendance timezone boundary for multi-tenant path
-- checksum: 20ca3e5c17cad9c726798e4cdd7ecb1618bc330b6b00af339f5a55eef1887386
+- kind: chore
+- message: Upgrade Prisma and regenerate client with better error codes
+- checksum: 3166744054df57b6221c7b9c1e1466a31800072f5064d60a15081c4a47ebca1e
