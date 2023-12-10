@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13207
-- when: 2023-12-10T12:31:05Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 13208
+- when: 2023-12-10T13:10:37Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add project kanban move regression tests across packages
-- checksum: 60ef35bc1417390bcfbdbb6c9abe81c7b0d6a7a08186124f2bfce51ba2f5a3b0
+- kind: perf
+- message: perf: Batch notification inserts for burst events in API gateway
+- checksum: 7dc77ed77956cc3d42b3be0e677d3f30608624e4bbb994689e64318af44ecf38
