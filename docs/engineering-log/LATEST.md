@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13239
-- when: 2023-12-11T18:39:19Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 13240
+- when: 2023-12-11T19:18:32Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: feat
-- message: Add API key management for integrations with better error codes
-- checksum: 5d577e672745a2e34b93d23ec75990d9ab0ffb5200fb9b6e16e9d27149a0ce48
+- kind: chore
+- message: chore: Bump Fastify and security-related plugins (#5240)
+- checksum: 2bdd1257d82c60bea55239777f26429d33168b4ae0889999f40f00127b62770e
