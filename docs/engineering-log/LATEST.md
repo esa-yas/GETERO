@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13242
-- when: 2023-12-11T20:40:21Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 13243
+- when: 2023-12-11T20:49:10Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix race condition in notification queue for multi-tenant path
-- checksum: 1944fa4d4410dedc7fdacecca3bc644a54849d7f23a40c35f88d2b21fc4b61d2
+- kind: chore
+- message: chore: Refresh seed data for demo organization in API gateway
+- checksum: 1076918a97ad5d59bc180221a0e64f34ce61c8dad83cb276f4ff644c27e963dd

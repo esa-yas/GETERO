@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13242 / 37897
+Progress: 13243 / 37897
 
-- `2023-12-10T07:19:44Z` — **Marcus Webb**: Fix course enrollment capacity race after incident review
 - `2023-12-10T07:40:11Z` — **Noah Okonkwo**: Add time entry logging API
 - `2023-12-10T07:57:35Z` — **Marcus Webb**: fix: Fix attendance timezone boundary for multi-tenant path
 - `2023-12-10T11:41:50Z` — **Sofia Park**: Upgrade Prisma and regenerate client with better error codes
@@ -44,3 +43,4 @@ Progress: 13242 / 37897
 - `2023-12-11T19:18:32Z` — **Marcus Webb**: chore: Bump Fastify and security-related plugins (#5240)
 - `2023-12-11T19:46:05Z` — **Leo Petrov**: feat: Add LMS course and lesson schema in API gateway
 - `2023-12-11T20:40:21Z` — **Priya Nair**: Fix race condition in notification queue for multi-tenant path
+- `2023-12-11T20:49:10Z` — **Ava Chen**: chore: Refresh seed data for demo organization in API gateway
