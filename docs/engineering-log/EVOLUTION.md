@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13232 / 37897
+Progress: 13233 / 37897
 
-- `2023-12-09T14:04:20Z` — **Kai Nakamura**: Add employee profile linked to users in API gateway
 - `2023-12-09T14:18:32Z` — **Sofia Park**: Add employee goals and check-ins
 - `2023-12-09T14:22:00Z` — **Grace Osei**: Add task comments and mentions after incident review
 - `2023-12-09T15:25:02Z` — **Sofia Park**: fix: Fix file upload MIME allowlist bypass (#5196)
@@ -44,3 +43,4 @@ Progress: 13232 / 37897
 - `2023-12-11T11:37:54Z` — **Leo Petrov**: fix: Fix leave balance double-decrement
 - `2023-12-11T12:06:27Z` — **Elena Rossi**: Add leave approval workflow tests behind feature flag
 - `2023-12-11T12:08:03Z` — **Hannah Lind**: security: Add signed URL pattern for file downloads after incident review
+- `2023-12-11T14:17:08Z` — **Sofia Park**: fix: Fix leave balance double-decrement for multi-tenant path

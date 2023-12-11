@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13232
-- when: 2023-12-11T12:08:03Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 13233
+- when: 2023-12-11T14:17:08Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: security
-- message: security: Add signed URL pattern for file downloads after incident review
-- checksum: 6171df1408748a2fe32cc9b7bab1ce6d83dda388f5e22fb10f301538c02d6177
+- kind: fix
+- message: fix: Fix leave balance double-decrement for multi-tenant path
+- checksum: bebffe49cf7984ed04c017bf52c22d9317fa0318157023c6941678b97ee6c077
