@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13219
-- when: 2023-12-11T07:07:07Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 13220
+- when: 2023-12-11T08:06:01Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Expand roadmap for education module epics
-- checksum: 86109065b9ab783d1c7b83935a77b166e911060b3b6ae34b18e0e603757f3074
+- kind: chore
+- message: Bump Fastify and security-related plugins behind feature flag
+- checksum: cd40642915ae2874adeeecf08e68515ff135dbfe79721972bb33465e1502b360
