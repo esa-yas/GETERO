@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13227 / 37897
+Progress: 13228 / 37897
 
-- `2023-12-09T10:07:48Z` — **Marcus Webb**: perf: Add covering indexes for task board queries for multi-tenant path
 - `2023-12-09T10:58:58Z` — **Diego Alvarez**: Fix exam attempt score rounding in API gateway
 - `2023-12-09T11:39:39Z` — **Ava Chen**: feat: Add webhook endpoint registration
 - `2023-12-09T12:36:24Z` — **Hannah Lind**: Extract project permission checks shared helper
@@ -44,3 +43,4 @@ Progress: 13227 / 37897
 - `2023-12-11T10:15:33Z` — **Priya Nair**: Add covering indexes for task board queries behind feature flag
 - `2023-12-11T11:01:42Z` — **Elena Rossi**: feat: Add webhook endpoint registration for multi-tenant path
 - `2023-12-11T11:04:39Z` — **Theo Martin**: feat: Add Kanban column configuration per project with better error codes
+- `2023-12-11T11:08:50Z` — **Ava Chen**: test: Expand CRM customer search unit tests behind feature flag
