@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13243 / 37897
+Progress: 13244 / 37897
 
-- `2023-12-10T07:40:11Z` — **Noah Okonkwo**: Add time entry logging API
 - `2023-12-10T07:57:35Z` — **Marcus Webb**: fix: Fix attendance timezone boundary for multi-tenant path
 - `2023-12-10T11:41:50Z` — **Sofia Park**: Upgrade Prisma and regenerate client with better error codes
 - `2023-12-10T12:31:05Z` — **Sofia Park**: test: Add project kanban move regression tests across packages
@@ -44,3 +43,4 @@ Progress: 13243 / 37897
 - `2023-12-11T19:46:05Z` — **Leo Petrov**: feat: Add LMS course and lesson schema in API gateway
 - `2023-12-11T20:40:21Z` — **Priya Nair**: Fix race condition in notification queue for multi-tenant path
 - `2023-12-11T20:49:10Z` — **Ava Chen**: chore: Refresh seed data for demo organization in API gateway
+- `2023-12-11T21:54:56Z` — **Marcus Webb**: refactor: Refactor CRM repositories for tenant scoping behind feature flag

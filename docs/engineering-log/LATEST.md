@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13243
-- when: 2023-12-11T20:49:10Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 13244
+- when: 2023-12-11T21:54:56Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Refresh seed data for demo organization in API gateway
-- checksum: 1076918a97ad5d59bc180221a0e64f34ce61c8dad83cb276f4ff644c27e963dd
+- kind: refactor
+- message: refactor: Refactor CRM repositories for tenant scoping behind feature flag
+- checksum: 88a8e6219fd86f74c7559b2fe14f21b717b7514f4b85787a7c560d93d312869b
