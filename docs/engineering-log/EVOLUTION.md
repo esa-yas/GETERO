@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13234 / 37897
+Progress: 13235 / 37897
 
-- `2023-12-09T14:22:00Z` — **Grace Osei**: Add task comments and mentions after incident review
 - `2023-12-09T15:25:02Z` — **Sofia Park**: fix: Fix file upload MIME allowlist bypass (#5196)
 - `2023-12-09T15:45:17Z` — **Leo Petrov**: feat: Add attendance clock-in/out endpoints
 - `2023-12-09T16:31:54Z` — **Noah Okonkwo**: feat: Add notification center scaffolding with better error codes
@@ -44,3 +43,4 @@ Progress: 13234 / 37897
 - `2023-12-11T12:08:03Z` — **Hannah Lind**: security: Add signed URL pattern for file downloads after incident review
 - `2023-12-11T14:17:08Z` — **Sofia Park**: fix: Fix leave balance double-decrement for multi-tenant path
 - `2023-12-11T14:33:39Z` — **Sofia Park**: feat: Add CRM customer profile model
+- `2023-12-11T15:47:13Z` — **Amira Hassan**: fix: Fix exam attempt score rounding

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13234
-- when: 2023-12-11T14:33:39Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 13235
+- when: 2023-12-11T15:47:13Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add CRM customer profile model
-- checksum: a20f4b2faa9aa90dd7c9d460a240cd01cadb6dcb4039df92e7193a96c09b157a
+- kind: fix
+- message: fix: Fix exam attempt score rounding
+- checksum: 6ff0119356c26a2076ef181b8f00db10419a85f780995b55bcb8e247d491fa1b
