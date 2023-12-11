@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13215 / 37897
+Progress: 13216 / 37897
 
-- `2023-12-08T18:45:56Z` — **Elena Rossi**: Fix CRM search pagination total count
 - `2023-12-08T19:08:56Z` — **Priya Nair**: refactor: Split HR module into attendance and leave services behind feature flag
 - `2023-12-08T19:47:31Z` — **Leo Petrov**: Add lesson progress tracking
 - `2023-12-08T20:04:36Z` — **Priya Nair**: Fix leave balance double-decrement with better error codes
@@ -44,3 +43,4 @@ Progress: 13215 / 37897
 - `2023-12-10T22:28:10Z` — **Sofia Park**: Fix file upload MIME allowlist bypass in API gateway
 - `2023-12-10T23:16:34Z` — **Jonah Blake**: Refresh seed data for demo organization
 - `2023-12-11T00:50:04Z` — **Jonah Blake**: Upgrade Prisma and regenerate client
+- `2023-12-11T02:06:55Z` — **Theo Martin**: Refactor CRM repositories for tenant scoping across packages

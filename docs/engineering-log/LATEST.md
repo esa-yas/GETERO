@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13215
-- when: 2023-12-11T00:50:04Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 13216
+- when: 2023-12-11T02:06:55Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: chore
-- message: Upgrade Prisma and regenerate client
-- checksum: 67b800be9f945ee9201b8c968d59b363d7d73d85069d71eff533cd3da7ddcc96
+- kind: refactor
+- message: Refactor CRM repositories for tenant scoping across packages
+- checksum: 120c99e5cbc7f95a1291b02950e5f3d6682e78518a2121f9983008b643b922bf
