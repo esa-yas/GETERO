@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13237 / 37897
+Progress: 13238 / 37897
 
-- `2023-12-09T16:31:54Z` — **Noah Okonkwo**: feat: Add notification center scaffolding with better error codes
 - `2023-12-09T16:53:15Z` — **Hannah Lind**: Align ESLint rules across packages with better error codes
 - `2023-12-09T23:15:28Z` — **Hannah Lind**: docs: Add HR leave policy configuration guide across packages
 - `2023-12-10T04:09:33Z` — **Grace Osei**: test: Add leave approval workflow tests with better error codes
@@ -44,3 +43,4 @@ Progress: 13237 / 37897
 - `2023-12-11T15:47:13Z` — **Amira Hassan**: fix: Fix exam attempt score rounding
 - `2023-12-11T16:19:43Z` — **Amira Hassan**: security: Validate webhook secret length requirements
 - `2023-12-11T17:12:19Z` — **Kai Nakamura**: Enforce tenant isolation on CRM list endpoints
+- `2023-12-11T17:22:42Z` — **Leo Petrov**: Add lesson progress tracking

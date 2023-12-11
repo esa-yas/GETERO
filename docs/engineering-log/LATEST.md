@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13237
-- when: 2023-12-11T17:12:19Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 13238
+- when: 2023-12-11T17:22:42Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: security
-- message: Enforce tenant isolation on CRM list endpoints
-- checksum: 9ddf3900253b60da9304ada99760ab05f8c94f08945e509736d3e95001585a03
+- kind: feat
+- message: Add lesson progress tracking
+- checksum: 0fd8ec1c5cddd873da8fa223d63b9974a35c42e436a7c240a5290145dbbc5ce1
