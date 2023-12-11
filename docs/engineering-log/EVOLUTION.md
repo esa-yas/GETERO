@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13236 / 37897
+Progress: 13237 / 37897
 
-- `2023-12-09T15:45:17Z` — **Leo Petrov**: feat: Add attendance clock-in/out endpoints
 - `2023-12-09T16:31:54Z` — **Noah Okonkwo**: feat: Add notification center scaffolding with better error codes
 - `2023-12-09T16:53:15Z` — **Hannah Lind**: Align ESLint rules across packages with better error codes
 - `2023-12-09T23:15:28Z` — **Hannah Lind**: docs: Add HR leave policy configuration guide across packages
@@ -44,3 +43,4 @@ Progress: 13236 / 37897
 - `2023-12-11T14:33:39Z` — **Sofia Park**: feat: Add CRM customer profile model
 - `2023-12-11T15:47:13Z` — **Amira Hassan**: fix: Fix exam attempt score rounding
 - `2023-12-11T16:19:43Z` — **Amira Hassan**: security: Validate webhook secret length requirements
+- `2023-12-11T17:12:19Z` — **Kai Nakamura**: Enforce tenant isolation on CRM list endpoints
