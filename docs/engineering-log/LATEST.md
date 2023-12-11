@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13220
-- when: 2023-12-11T08:06:01Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 13221
+- when: 2023-12-11T08:33:33Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: chore
-- message: Bump Fastify and security-related plugins behind feature flag
-- checksum: cd40642915ae2874adeeecf08e68515ff135dbfe79721972bb33465e1502b360
+- kind: feat
+- message: Add project and task domain models after incident review
+- checksum: 8b999ebcabde3a2cdd68499c12bcdd852f5014e3ba124a8693d3e99ae2485848
