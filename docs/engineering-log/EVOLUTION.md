@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13240 / 37897
+Progress: 13241 / 37897
 
-- `2023-12-10T04:09:33Z` — **Grace Osei**: test: Add leave approval workflow tests with better error codes
 - `2023-12-10T06:25:24Z` — **Leo Petrov**: chore: Update React Query defaults for stale times after incident review
 - `2023-12-10T07:19:44Z` — **Marcus Webb**: Fix course enrollment capacity race after incident review
 - `2023-12-10T07:40:11Z` — **Noah Okonkwo**: Add time entry logging API
@@ -44,3 +43,4 @@ Progress: 13240 / 37897
 - `2023-12-11T17:22:42Z` — **Leo Petrov**: Add lesson progress tracking
 - `2023-12-11T18:39:19Z` — **Hannah Lind**: Add API key management for integrations with better error codes
 - `2023-12-11T19:18:32Z` — **Marcus Webb**: chore: Bump Fastify and security-related plugins (#5240)
+- `2023-12-11T19:46:05Z` — **Leo Petrov**: feat: Add LMS course and lesson schema in API gateway
