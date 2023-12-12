@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13252 / 37897
+Progress: 13253 / 37897
 
-- `2023-12-10T22:28:10Z` — **Sofia Park**: Fix file upload MIME allowlist bypass in API gateway
 - `2023-12-10T23:16:34Z` — **Jonah Blake**: Refresh seed data for demo organization
 - `2023-12-11T00:50:04Z` — **Jonah Blake**: Upgrade Prisma and regenerate client
 - `2023-12-11T02:06:55Z` — **Theo Martin**: Refactor CRM repositories for tenant scoping across packages
@@ -44,3 +43,4 @@ Progress: 13252 / 37897
 - `2023-12-12T06:55:26Z` — **Leo Petrov**: refactor: Reorganize Fastify plugin registration order
 - `2023-12-12T07:24:21Z` — **Diego Alvarez**: Extract project permission checks shared helper across packages
 - `2023-12-12T08:37:13Z` — **Diego Alvarez**: refactor: Normalize list DTO mappers across modules
+- `2023-12-12T08:58:32Z` — **Amira Hassan**: test: Add project kanban move regression tests
