@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13258
-- when: 2023-12-12T10:51:29Z
+- commit_index: 13259
+- when: 2023-12-12T11:30:57Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add leave request approval workflow
-- checksum: 414cdbe3745523db7f7d4808fcb01bd4706f79b4c123d7ac38f0e36a9e4378d0
+- kind: fix
+- message: fix: Fix task assignee unique constraint clash with better error codes
+- checksum: 2963706a39f190dd70f936efeed060fa6e1495705748b3d3160dc214a55291dc
