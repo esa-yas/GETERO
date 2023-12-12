@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13244
-- when: 2023-12-11T21:54:56Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 13245
+- when: 2023-12-12T01:46:34Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Refactor CRM repositories for tenant scoping behind feature flag
-- checksum: 88a8e6219fd86f74c7559b2fe14f21b717b7514f4b85787a7c560d93d312869b
+- kind: fix
+- message: fix: Fix course enrollment capacity race across packages
+- checksum: 68589599912829e3724ab72f44f1d6afb625cf75f64d437aa1e6e78e87226a57
