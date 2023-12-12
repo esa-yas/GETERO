@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13273
-- when: 2023-12-12T20:07:45Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 13274
+- when: 2023-12-12T20:20:12Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Reorganize Fastify plugin registration order for multi-tenant path
-- checksum: 7d6552c754efc3653bab46852fd0909a77664fde62bafec0a65852034b279d28
+- kind: feat
+- message: Add opportunity amount forecasting fields (#5274)
+- checksum: 601f371b4780fe5e8292e89da6e20cb5a95ffee18c3a8486f1d09cf0373fbdc1

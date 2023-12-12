@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13273 / 37897
+Progress: 13274 / 37897
 
-- `2023-12-11T14:33:39Z` — **Sofia Park**: feat: Add CRM customer profile model
 - `2023-12-11T15:47:13Z` — **Amira Hassan**: fix: Fix exam attempt score rounding
 - `2023-12-11T16:19:43Z` — **Amira Hassan**: security: Validate webhook secret length requirements
 - `2023-12-11T17:12:19Z` — **Kai Nakamura**: Enforce tenant isolation on CRM list endpoints
@@ -44,3 +43,4 @@ Progress: 13273 / 37897
 - `2023-12-12T19:21:48Z` — **Ava Chen**: feat: Add task comments and mentions in API gateway
 - `2023-12-12T19:59:02Z` — **Theo Martin**: Add lesson progress tracking for multi-tenant path
 - `2023-12-12T20:07:45Z` — **Noah Okonkwo**: refactor: Reorganize Fastify plugin registration order for multi-tenant path
+- `2023-12-12T20:20:12Z` — **Priya Nair**: Add opportunity amount forecasting fields (#5274)
