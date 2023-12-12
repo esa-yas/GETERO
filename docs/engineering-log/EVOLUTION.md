@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13257 / 37897
+Progress: 13258 / 37897
 
-- `2023-12-11T03:29:26Z` — **Grace Osei**: fix: Fix attendance timezone boundary
 - `2023-12-11T07:07:07Z` — **Hannah Lind**: docs: Expand roadmap for education module epics
 - `2023-12-11T08:06:01Z` — **Kai Nakamura**: Bump Fastify and security-related plugins behind feature flag
 - `2023-12-11T08:33:33Z` — **Leo Petrov**: Add project and task domain models after incident review
@@ -44,3 +43,4 @@ Progress: 13257 / 37897
 - `2023-12-12T09:36:08Z` — **Diego Alvarez**: security: Enforce tenant isolation on CRM list endpoints with better error codes
 - `2023-12-12T09:41:42Z` — **Noah Okonkwo**: feat: Add instructor dashboard aggregate queries across packages
 - `2023-12-12T10:33:47Z` — **Elena Rossi**: chore: Upgrade Prisma and regenerate client behind feature flag
+- `2023-12-12T10:51:29Z` — **Priya Nair**: feat: Add leave request approval workflow
