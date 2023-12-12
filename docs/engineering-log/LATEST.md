@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13250
-- when: 2023-12-12T06:55:26Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 13251
+- when: 2023-12-12T07:24:21Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
 - kind: refactor
-- message: refactor: Reorganize Fastify plugin registration order
-- checksum: 9a38907a2dd5a28144ab84375354c80a740c75814b3325b06c531501d91c43be
+- message: Extract project permission checks shared helper across packages
+- checksum: ab08e086af85a1e72a10c7880d7fab57b6f014b96a307384b5e4a1bf28e76008
