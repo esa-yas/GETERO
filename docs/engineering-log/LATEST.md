@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13276
-- when: 2023-12-12T20:53:09Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 13277
+- when: 2023-12-12T23:16:28Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
 - kind: test
-- message: test: Add project kanban move regression tests
-- checksum: 294634a4cb1ea846e260d834f2d82b41ac049646b69dee64d2f66f83fcaafda2
+- message: test: Add project kanban move regression tests in API gateway
+- checksum: 1815a039358f5647fb71fbf613de9d9b69b3d431a74a9d561fae8c14507f05f7
