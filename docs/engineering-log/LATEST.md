@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13262
-- when: 2023-12-12T12:59:27Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 13263
+- when: 2023-12-12T13:01:26Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add notification center scaffolding
-- checksum: 424ee40fc95113a07b4a9b46395dafa04b0ee791d5a183230602c2aa3e9e34f0
+- kind: test
+- message: Add integration tests for lead conversion after incident review
+- checksum: f29a841eaa789e6f6b8a11bb0584d65d12f424458aebf21f4e9c7b580d12605d
