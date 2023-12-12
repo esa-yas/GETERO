@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13253
-- when: 2023-12-12T08:58:32Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 13254
+- when: 2023-12-12T09:23:20Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add project kanban move regression tests
-- checksum: 73e8c92e2dceb50dd929b8a4a5dbc136914f0fda159308bd6db0845d02a50689
+- kind: docs
+- message: Document CRM pipeline stage contracts behind feature flag
+- checksum: b85f796e0ee9596df144894b65607fcd802efd6ca43d0c06afc8d48afe3585a9
