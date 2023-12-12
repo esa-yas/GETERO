@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13248
-- when: 2023-12-12T04:40:22Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 13249
+- when: 2023-12-12T06:20:32Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add API key management for integrations for multi-tenant path
-- checksum: 017b813b88887613c971925fd2b99231b297f7dfcbc78786e47fbda3a4fd38d6
+- kind: test
+- message: Add course enrollment integration coverage (#5249)
+- checksum: 91d269ca5670397419fd10886f69e6f32b4d86f2b5ace07439b0b122d15d3479

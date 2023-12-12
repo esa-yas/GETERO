@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13248 / 37897
+Progress: 13249 / 37897
 
-- `2023-12-10T14:18:46Z` — **Priya Nair**: Fix course enrollment capacity race (#5209)
 - `2023-12-10T15:06:31Z` — **Marcus Webb**: Align ESLint rules across packages
 - `2023-12-10T18:16:44Z` — **Hannah Lind**: Fix course enrollment capacity race after incident review
 - `2023-12-10T22:07:26Z` — **Sofia Park**: test: Add integration tests for lead conversion across packages
@@ -44,3 +43,4 @@ Progress: 13248 / 37897
 - `2023-12-12T01:54:16Z` — **Sofia Park**: feat: Add deal tracking activity timeline
 - `2023-12-12T03:41:52Z` — **Grace Osei**: Add file attachment metadata model
 - `2023-12-12T04:40:22Z` — **Grace Osei**: feat: Add API key management for integrations for multi-tenant path
+- `2023-12-12T06:20:32Z` — **Amira Hassan**: Add course enrollment integration coverage (#5249)
