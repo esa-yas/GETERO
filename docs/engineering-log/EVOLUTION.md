@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13266 / 37897
+Progress: 13267 / 37897
 
-- `2023-12-11T11:04:39Z` — **Theo Martin**: feat: Add Kanban column configuration per project with better error codes
 - `2023-12-11T11:08:50Z` — **Ava Chen**: test: Expand CRM customer search unit tests behind feature flag
 - `2023-12-11T11:36:29Z` — **Jonah Blake**: security: Restrict role assignment to org admins behind feature flag
 - `2023-12-11T11:37:54Z` — **Leo Petrov**: fix: Fix leave balance double-decrement
@@ -44,3 +43,4 @@ Progress: 13266 / 37897
 - `2023-12-12T14:16:02Z` — **Leo Petrov**: fix: Fix CRM search pagination total count
 - `2023-12-12T14:56:46Z` — **Hannah Lind**: docs: Update API docs for project time entries after incident review
 - `2023-12-12T15:09:46Z` — **Theo Martin**: feat: Add performance review cycle entities
+- `2023-12-12T15:44:56Z` — **Theo Martin**: Bump Fastify and security-related plugins
