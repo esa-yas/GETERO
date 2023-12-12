@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13269
-- when: 2023-12-12T17:43:49Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 13270
+- when: 2023-12-12T18:03:25Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Improve database indexing strategy for CRM
-- checksum: 7ef8f8914b7156aa3bc41fdd7094eee38ce4a39d045f6ad80616a6e1d1628c4b
+- kind: fix
+- message: Fix course enrollment capacity race after incident review
+- checksum: 448b0f7d6e8e04543081389a224a53914981600acb7d94d5a0b7431cb2ef786c
