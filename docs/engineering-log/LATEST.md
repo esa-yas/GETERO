@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13251
-- when: 2023-12-12T07:24:21Z
+- commit_index: 13252
+- when: 2023-12-12T08:37:13Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
 - kind: refactor
-- message: Extract project permission checks shared helper across packages
-- checksum: ab08e086af85a1e72a10c7880d7fab57b6f014b96a307384b5e4a1bf28e76008
+- message: refactor: Normalize list DTO mappers across modules
+- checksum: 96babc10770adca01574925a63a58a8b04b38de0098bf9a1c18f31670299c15b
