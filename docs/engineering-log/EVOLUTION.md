@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13268 / 37897
+Progress: 13269 / 37897
 
-- `2023-12-11T11:36:29Z` — **Jonah Blake**: security: Restrict role assignment to org admins behind feature flag
 - `2023-12-11T11:37:54Z` — **Leo Petrov**: fix: Fix leave balance double-decrement
 - `2023-12-11T12:06:27Z` — **Elena Rossi**: Add leave approval workflow tests behind feature flag
 - `2023-12-11T12:08:03Z` — **Hannah Lind**: security: Add signed URL pattern for file downloads after incident review
@@ -44,3 +43,4 @@ Progress: 13268 / 37897
 - `2023-12-12T15:09:46Z` — **Theo Martin**: feat: Add performance review cycle entities
 - `2023-12-12T15:44:56Z` — **Theo Martin**: Bump Fastify and security-related plugins
 - `2023-12-12T17:07:56Z` — **Diego Alvarez**: Document CRM pipeline stage contracts in API gateway
+- `2023-12-12T17:43:49Z` — **Diego Alvarez**: perf: Improve database indexing strategy for CRM
