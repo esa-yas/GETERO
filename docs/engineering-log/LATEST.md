@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13255
-- when: 2023-12-12T09:36:08Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 13256
+- when: 2023-12-12T09:41:42Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: security
-- message: security: Enforce tenant isolation on CRM list endpoints with better error codes
-- checksum: 49a7898a74554ddb5ba3cb06864f05e898e41a4586d20a4b2fecc55d8121d4ac
+- kind: feat
+- message: feat: Add instructor dashboard aggregate queries across packages
+- checksum: 8900ab339ff0d605f00ea0a1acc4e89684dbdf87de11261890fc53e90a2d1856
