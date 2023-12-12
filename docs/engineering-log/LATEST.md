@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13267
-- when: 2023-12-12T15:44:56Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 13268
+- when: 2023-12-12T17:07:56Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: chore
-- message: Bump Fastify and security-related plugins
-- checksum: 15b88a642219aa8437171625f3796ba279a46c8856324f3a87976feb2680648f
+- kind: docs
+- message: Document CRM pipeline stage contracts in API gateway
+- checksum: 5ae59b00fa472037c65aa480081e19b53ed65451f6d065dd2a29a3b2c61d649a
