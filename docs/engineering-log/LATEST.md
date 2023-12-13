@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13300
-- when: 2023-12-13T14:34:38Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 13301
+- when: 2023-12-13T14:36:34Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Refresh seed data for demo organization in API gateway
-- checksum: b559fb64793f81f9877af3ea21eb482e49f9b506ed72b115986393f32a94da05
+- kind: feat
+- message: feat: Add notification center scaffolding in API gateway
+- checksum: def5e9a9a2608a5dab02cadb7ee9add92e7eeddd42bcfd52ee14cbd4bc5fc7d4
