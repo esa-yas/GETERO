@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13286
-- when: 2023-12-13T08:31:49Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 13287
+- when: 2023-12-13T09:07:29Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: security
-- message: Restrict role assignment to org admins
-- checksum: b2355e427816b372f8b038610433254563b706ac8ad24f85788210a4a95d1f26
+- kind: refactor
+- message: refactor: Refactor CRM repositories for tenant scoping with better error codes
+- checksum: f6ea9297141603e1c15794bec9b59e6cdbebf0603b635d3ea80a62fcd2d1aef3
