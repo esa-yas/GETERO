@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13284
-- when: 2023-12-13T07:49:25Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 13285
+- when: 2023-12-13T08:04:05Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add employment contract storage model
-- checksum: cce915f2332d51b1f301cee7e32da1d9976b933f6bfa44f615715dc6196b6433
+- kind: fix
+- message: fix: Fix course enrollment capacity race
+- checksum: d5262aacd3bf3ba6e98f7eb17445e12c882c58a404ae99b58af6f0369693a7cc
