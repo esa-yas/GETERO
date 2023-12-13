@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13303
-- when: 2023-12-13T15:24:07Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 13304
+- when: 2023-12-13T16:11:30Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
 - kind: security
-- message: security: Enforce tenant isolation on CRM list endpoints after incident review
-- checksum: 0daf7c94a0cc4e9df979a970eedf34b61452bcef361dfd6e606eb613d51f9a0d
+- message: security: Add signed URL pattern for file downloads
+- checksum: 029b3a5062570b91564e14dbe508d0c2d16fe562277ed29f480c05ccd6f94f92

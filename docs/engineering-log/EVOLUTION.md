@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13303 / 37897
+Progress: 13304 / 37897
 
-- `2023-12-12T14:16:02Z` — **Leo Petrov**: fix: Fix CRM search pagination total count
 - `2023-12-12T14:56:46Z` — **Hannah Lind**: docs: Update API docs for project time entries after incident review
 - `2023-12-12T15:09:46Z` — **Theo Martin**: feat: Add performance review cycle entities
 - `2023-12-12T15:44:56Z` — **Theo Martin**: Bump Fastify and security-related plugins
@@ -44,3 +43,4 @@ Progress: 13303 / 37897
 - `2023-12-13T14:36:34Z` — **Theo Martin**: feat: Add notification center scaffolding in API gateway
 - `2023-12-13T14:49:59Z` — **Leo Petrov**: Add webhook endpoint registration in API gateway
 - `2023-12-13T15:24:07Z` — **Riley Brooks**: security: Enforce tenant isolation on CRM list endpoints after incident review
+- `2023-12-13T16:11:30Z` — **Marcus Webb**: security: Add signed URL pattern for file downloads
