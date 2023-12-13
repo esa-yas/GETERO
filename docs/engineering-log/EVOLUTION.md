@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13297 / 37897
+Progress: 13298 / 37897
 
-- `2023-12-12T10:51:29Z` — **Priya Nair**: feat: Add leave request approval workflow
 - `2023-12-12T11:30:57Z` — **Priya Nair**: fix: Fix task assignee unique constraint clash with better error codes
 - `2023-12-12T11:53:53Z` — **Theo Martin**: Add signed URL pattern for file downloads
 - `2023-12-12T12:46:12Z` — **Kai Nakamura**: feat: Add time entry logging API (#5261)
@@ -44,3 +43,4 @@ Progress: 13297 / 37897
 - `2023-12-13T12:24:50Z` — **Riley Brooks**: perf: Batch notification inserts for burst events (#5295)
 - `2023-12-13T13:17:51Z` — **Grace Osei**: Add assignment submission flow
 - `2023-12-13T13:42:53Z` — **Amira Hassan**: Add exam and question bank models
+- `2023-12-13T14:07:28Z` — **Kai Nakamura**: fix: Fix CRM search pagination total count

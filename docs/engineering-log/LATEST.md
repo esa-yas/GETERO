@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13297
-- when: 2023-12-13T13:42:53Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 13298
+- when: 2023-12-13T14:07:28Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: feat
-- message: Add exam and question bank models
-- checksum: d1b1a78019f63b21f8b37024c3ce1fa6dd744cfdf9e4356c7f5b4ef9b317d354
+- kind: fix
+- message: fix: Fix CRM search pagination total count
+- checksum: 64c5cecbf27fc543829f8d3706bd1651b0dcfe001ad69f74cc140f60aa4ac753
