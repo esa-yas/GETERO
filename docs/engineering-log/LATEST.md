@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13287
-- when: 2023-12-13T09:07:29Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 13288
+- when: 2023-12-13T10:18:35Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
 - kind: refactor
-- message: refactor: Refactor CRM repositories for tenant scoping with better error codes
-- checksum: f6ea9297141603e1c15794bec9b59e6cdbebf0603b635d3ea80a62fcd2d1aef3
+- message: Normalize list DTO mappers across modules (#5288)
+- checksum: 623698642996354d78d39e445742c261f66615aea703c9fa00573b753ad415f2
