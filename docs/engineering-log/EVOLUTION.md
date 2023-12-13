@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13292 / 37897
+Progress: 13293 / 37897
 
-- `2023-12-12T08:58:32Z` — **Amira Hassan**: test: Add project kanban move regression tests
 - `2023-12-12T09:23:20Z` — **Diego Alvarez**: Document CRM pipeline stage contracts behind feature flag
 - `2023-12-12T09:36:08Z` — **Diego Alvarez**: security: Enforce tenant isolation on CRM list endpoints with better error codes
 - `2023-12-12T09:41:42Z` — **Noah Okonkwo**: feat: Add instructor dashboard aggregate queries across packages
@@ -44,3 +43,4 @@ Progress: 13292 / 37897
 - `2023-12-13T11:24:04Z` — **Jonah Blake**: perf: Optimize customer search query performance after incident review
 - `2023-12-13T11:30:34Z` — **Sofia Park**: Batch notification inserts for burst events
 - `2023-12-13T11:34:00Z` — **Elena Rossi**: feat: Add customer communication history notes
+- `2023-12-13T11:45:22Z` — **Priya Nair**: feat: Add performance review cycle entities behind feature flag
