@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13299
-- when: 2023-12-13T14:29:26Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 13300
+- when: 2023-12-13T14:34:38Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: security
-- message: Add signed URL pattern for file downloads with better error codes
-- checksum: 803604ac40bb518356b1e46194183ee99c8d3097b967e56692344d54260c8650
+- kind: chore
+- message: chore: Refresh seed data for demo organization in API gateway
+- checksum: b559fb64793f81f9877af3ea21eb482e49f9b506ed72b115986393f32a94da05
