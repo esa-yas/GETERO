@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13294
-- when: 2023-12-13T12:11:07Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 13295
+- when: 2023-12-13T12:24:50Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: refactor
-- message: Split HR module into attendance and leave services in API gateway
-- checksum: 74e8dc14b6ad6d63e30609c45bd5ba598e657fdedef2c501eeb81cd2437ff5d8
+- kind: perf
+- message: perf: Batch notification inserts for burst events (#5295)
+- checksum: 5c85d54214ad12d8ede4942fd60ae582eb4e80672ae0e24613270058d87a9b2c

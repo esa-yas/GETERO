@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13294 / 37897
+Progress: 13295 / 37897
 
-- `2023-12-12T09:36:08Z` — **Diego Alvarez**: security: Enforce tenant isolation on CRM list endpoints with better error codes
 - `2023-12-12T09:41:42Z` — **Noah Okonkwo**: feat: Add instructor dashboard aggregate queries across packages
 - `2023-12-12T10:33:47Z` — **Elena Rossi**: chore: Upgrade Prisma and regenerate client behind feature flag
 - `2023-12-12T10:51:29Z` — **Priya Nair**: feat: Add leave request approval workflow
@@ -44,3 +43,4 @@ Progress: 13294 / 37897
 - `2023-12-13T11:34:00Z` — **Elena Rossi**: feat: Add customer communication history notes
 - `2023-12-13T11:45:22Z` — **Priya Nair**: feat: Add performance review cycle entities behind feature flag
 - `2023-12-13T12:11:07Z` — **Kai Nakamura**: Split HR module into attendance and leave services in API gateway
+- `2023-12-13T12:24:50Z` — **Riley Brooks**: perf: Batch notification inserts for burst events (#5295)
