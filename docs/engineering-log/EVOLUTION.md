@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13302 / 37897
+Progress: 13303 / 37897
 
-- `2023-12-12T13:01:26Z` — **Hannah Lind**: Add integration tests for lead conversion after incident review
 - `2023-12-12T14:16:02Z` — **Leo Petrov**: fix: Fix CRM search pagination total count
 - `2023-12-12T14:56:46Z` — **Hannah Lind**: docs: Update API docs for project time entries after incident review
 - `2023-12-12T15:09:46Z` — **Theo Martin**: feat: Add performance review cycle entities
@@ -44,3 +43,4 @@ Progress: 13302 / 37897
 - `2023-12-13T14:34:38Z` — **Hannah Lind**: chore: Refresh seed data for demo organization in API gateway
 - `2023-12-13T14:36:34Z` — **Theo Martin**: feat: Add notification center scaffolding in API gateway
 - `2023-12-13T14:49:59Z` — **Leo Petrov**: Add webhook endpoint registration in API gateway
+- `2023-12-13T15:24:07Z` — **Riley Brooks**: security: Enforce tenant isolation on CRM list endpoints after incident review
