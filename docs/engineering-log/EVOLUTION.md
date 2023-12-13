@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13290 / 37897
+Progress: 13291 / 37897
 
-- `2023-12-12T07:24:21Z` — **Diego Alvarez**: Extract project permission checks shared helper across packages
 - `2023-12-12T08:37:13Z` — **Diego Alvarez**: refactor: Normalize list DTO mappers across modules
 - `2023-12-12T08:58:32Z` — **Amira Hassan**: test: Add project kanban move regression tests
 - `2023-12-12T09:23:20Z` — **Diego Alvarez**: Document CRM pipeline stage contracts behind feature flag
@@ -44,3 +43,4 @@ Progress: 13290 / 37897
 - `2023-12-13T10:18:35Z` — **Theo Martin**: Normalize list DTO mappers across modules (#5288)
 - `2023-12-13T10:18:37Z` — **Leo Petrov**: Fix exam attempt score rounding
 - `2023-12-13T11:24:04Z` — **Jonah Blake**: perf: Optimize customer search query performance after incident review
+- `2023-12-13T11:30:34Z` — **Sofia Park**: Batch notification inserts for burst events

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13290
-- when: 2023-12-13T11:24:04Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 13291
+- when: 2023-12-13T11:30:34Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
 - kind: perf
-- message: perf: Optimize customer search query performance after incident review
-- checksum: c71feed9a3939f7b11ed7f1e2fb279a2c57fd2cf0a19f2b1c0348eb3f44b5c12
+- message: Batch notification inserts for burst events
+- checksum: 294f920382fe91d88aaf9df467411e04df2efa835f4db193a9ec6c0a8986b000
