@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13288 / 37897
+Progress: 13289 / 37897
 
-- `2023-12-12T06:20:32Z` — **Amira Hassan**: Add course enrollment integration coverage (#5249)
 - `2023-12-12T06:55:26Z` — **Leo Petrov**: refactor: Reorganize Fastify plugin registration order
 - `2023-12-12T07:24:21Z` — **Diego Alvarez**: Extract project permission checks shared helper across packages
 - `2023-12-12T08:37:13Z` — **Diego Alvarez**: refactor: Normalize list DTO mappers across modules
@@ -44,3 +43,4 @@ Progress: 13288 / 37897
 - `2023-12-13T08:31:49Z` — **Diego Alvarez**: Restrict role assignment to org admins
 - `2023-12-13T09:07:29Z` — **Hannah Lind**: refactor: Refactor CRM repositories for tenant scoping with better error codes
 - `2023-12-13T10:18:35Z` — **Theo Martin**: Normalize list DTO mappers across modules (#5288)
+- `2023-12-13T10:18:37Z` — **Leo Petrov**: Fix exam attempt score rounding
