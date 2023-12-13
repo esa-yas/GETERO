@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13293
-- when: 2023-12-13T11:45:22Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 13294
+- when: 2023-12-13T12:11:07Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add performance review cycle entities behind feature flag
-- checksum: fb393dc60c80fd17dc946cb612baad4f5528b29a90ac874228be66072b0daccb
+- kind: refactor
+- message: Split HR module into attendance and leave services in API gateway
+- checksum: 74e8dc14b6ad6d63e30609c45bd5ba598e657fdedef2c501eeb81cd2437ff5d8
