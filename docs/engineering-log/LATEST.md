@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13279
-- when: 2023-12-13T00:26:27Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 13280
+- when: 2023-12-13T04:49:12Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: security
-- message: Restrict role assignment to org admins behind feature flag
-- checksum: 6e7edcafdd0a0a6e96c387b4b4f097a1d8974a8b6c35c8a91fc3f6bc26483bf0
+- kind: refactor
+- message: Split HR module into attendance and leave services for multi-tenant path
+- checksum: f6e75ffa2dd64440b2349fbfd70cf575ce74e6ff9053f01c704a50bd592ebed1
