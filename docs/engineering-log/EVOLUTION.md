@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13313 / 37897
+Progress: 13314 / 37897
 
-- `2023-12-12T20:20:12Z` — **Priya Nair**: Add opportunity amount forecasting fields (#5274)
 - `2023-12-12T20:32:20Z` — **Sofia Park**: chore: Upgrade Prisma and regenerate client in API gateway
 - `2023-12-12T20:53:09Z` — **Elena Rossi**: test: Add project kanban move regression tests
 - `2023-12-12T23:16:28Z` — **Diego Alvarez**: test: Add project kanban move regression tests in API gateway
@@ -44,3 +43,4 @@ Progress: 13313 / 37897
 - `2023-12-13T19:35:13Z` — **Theo Martin**: feat: Add assignment submission flow with better error codes
 - `2023-12-13T19:42:09Z` — **Noah Okonkwo**: feat: Add learning path composition
 - `2023-12-13T20:10:40Z` — **Sofia Park**: Add course enrollment integration coverage in API gateway
+- `2023-12-13T20:42:31Z` — **Noah Okonkwo**: Audit log permission grant/revoke events behind feature flag

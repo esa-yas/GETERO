@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13313
-- when: 2023-12-13T20:10:40Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 13314
+- when: 2023-12-13T20:42:31Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: test
-- message: Add course enrollment integration coverage in API gateway
-- checksum: d5d2b12727e759be2a8f175c9149821285a6d7ed6c160080e766273da649317e
+- kind: security
+- message: Audit log permission grant/revoke events behind feature flag
+- checksum: a3a28e9fd98fc19ca147f006923d7e94af405c1b6adf5d4f87c9da7cc11c5bd2
