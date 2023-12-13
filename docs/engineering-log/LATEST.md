@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13289
-- when: 2023-12-13T10:18:37Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 13290
+- when: 2023-12-13T11:24:04Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix exam attempt score rounding
-- checksum: 083157f90cc72b80606b7e9fc0037471d46d4a39a16824c84ea6730df301a084
+- kind: perf
+- message: perf: Optimize customer search query performance after incident review
+- checksum: c71feed9a3939f7b11ed7f1e2fb279a2c57fd2cf0a19f2b1c0348eb3f44b5c12
