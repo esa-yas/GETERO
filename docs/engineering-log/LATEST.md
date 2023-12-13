@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13285
-- when: 2023-12-13T08:04:05Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 13286
+- when: 2023-12-13T08:31:49Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix course enrollment capacity race
-- checksum: d5262aacd3bf3ba6e98f7eb17445e12c882c58a404ae99b58af6f0369693a7cc
+- kind: security
+- message: Restrict role assignment to org admins
+- checksum: b2355e427816b372f8b038610433254563b706ac8ad24f85788210a4a95d1f26
