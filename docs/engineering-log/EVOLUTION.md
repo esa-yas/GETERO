@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13280 / 37897
+Progress: 13281 / 37897
 
-- `2023-12-11T19:46:05Z` — **Leo Petrov**: feat: Add LMS course and lesson schema in API gateway
 - `2023-12-11T20:40:21Z` — **Priya Nair**: Fix race condition in notification queue for multi-tenant path
 - `2023-12-11T20:49:10Z` — **Ava Chen**: chore: Refresh seed data for demo organization in API gateway
 - `2023-12-11T21:54:56Z` — **Marcus Webb**: refactor: Refactor CRM repositories for tenant scoping behind feature flag
@@ -44,3 +43,4 @@ Progress: 13280 / 37897
 - `2023-12-12T23:55:13Z` — **Kai Nakamura**: refactor: Split HR module into attendance and leave services after incident review
 - `2023-12-13T00:26:27Z` — **Kai Nakamura**: Restrict role assignment to org admins behind feature flag
 - `2023-12-13T04:49:12Z` — **Leo Petrov**: Split HR module into attendance and leave services for multi-tenant path
+- `2023-12-13T05:36:32Z` — **Leo Petrov**: Add signed URL pattern for file downloads (#5281)
