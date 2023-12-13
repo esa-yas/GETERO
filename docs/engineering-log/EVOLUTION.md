@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13278 / 37897
+Progress: 13279 / 37897
 
-- `2023-12-11T18:39:19Z` — **Hannah Lind**: Add API key management for integrations with better error codes
 - `2023-12-11T19:18:32Z` — **Marcus Webb**: chore: Bump Fastify and security-related plugins (#5240)
 - `2023-12-11T19:46:05Z` — **Leo Petrov**: feat: Add LMS course and lesson schema in API gateway
 - `2023-12-11T20:40:21Z` — **Priya Nair**: Fix race condition in notification queue for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 13278 / 37897
 - `2023-12-12T20:53:09Z` — **Elena Rossi**: test: Add project kanban move regression tests
 - `2023-12-12T23:16:28Z` — **Diego Alvarez**: test: Add project kanban move regression tests in API gateway
 - `2023-12-12T23:55:13Z` — **Kai Nakamura**: refactor: Split HR module into attendance and leave services after incident review
+- `2023-12-13T00:26:27Z` — **Kai Nakamura**: Restrict role assignment to org admins behind feature flag

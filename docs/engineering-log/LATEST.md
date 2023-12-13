@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13278
-- when: 2023-12-12T23:55:13Z
+- commit_index: 13279
+- when: 2023-12-13T00:26:27Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Split HR module into attendance and leave services after incident review
-- checksum: f872f0a04b8f1947c033aeeee208f45c84213c3ae24dcd1697d3f142a66ff1a8
+- kind: security
+- message: Restrict role assignment to org admins behind feature flag
+- checksum: 6e7edcafdd0a0a6e96c387b4b4f097a1d8974a8b6c35c8a91fc3f6bc26483bf0
