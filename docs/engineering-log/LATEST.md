@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13305
-- when: 2023-12-13T16:13:14Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 13306
+- when: 2023-12-13T16:36:53Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix soft-deleted customers appearing in search after incident review
-- checksum: a2a88ff62ece728bf7e41f9ae16be307599f5e7ad6e903b02a5e0db19b3605d1
+- kind: feat
+- message: Add deal tracking activity timeline
+- checksum: 39073c74d4586d2f8fe995cfd72d11db94249479ccb066a679d31571c4514b9a
