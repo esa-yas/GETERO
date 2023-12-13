@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13314
-- when: 2023-12-13T20:42:31Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 13315
+- when: 2023-12-13T23:31:05Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: security
-- message: Audit log permission grant/revoke events behind feature flag
-- checksum: a3a28e9fd98fc19ca147f006923d7e94af405c1b6adf5d4f87c9da7cc11c5bd2
+- kind: feat
+- message: feat: Add task comments and mentions
+- checksum: a6458bab5f4b6eb7d0dc02e30553fa60a22fd2227500e4ab9e1411a3e7cca4cb
