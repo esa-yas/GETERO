@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13321 / 37897
+Progress: 13322 / 37897
 
-- `2023-12-13T06:58:09Z` — **Leo Petrov**: test: Add contract validation schema tests
 - `2023-12-13T07:39:48Z` — **Theo Martin**: security: Audit log permission grant/revoke events
 - `2023-12-13T07:49:25Z` — **Riley Brooks**: feat: Add employment contract storage model
 - `2023-12-13T08:04:05Z` — **Leo Petrov**: fix: Fix course enrollment capacity race
@@ -44,3 +43,4 @@ Progress: 13321 / 37897
 - `2023-12-14T07:18:29Z` — **Kai Nakamura**: fix: Fix CRM search pagination total count
 - `2023-12-14T08:26:00Z` — **Sofia Park**: Add employee profile linked to users for multi-tenant path
 - `2023-12-14T08:28:00Z` — **Elena Rossi**: feat: Add Kanban column configuration per project
+- `2023-12-14T09:02:11Z` — **Elena Rossi**: fix: Fix leave balance double-decrement with better error codes
