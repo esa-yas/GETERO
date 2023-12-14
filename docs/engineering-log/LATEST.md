@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13339
-- when: 2023-12-14T17:26:09Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 13340
+- when: 2023-12-14T17:41:13Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: docs
-- message: Document CRM pipeline stage contracts for multi-tenant path
-- checksum: 40b0bf0cfe3bb99e9809d8f697ba7ae8d3a35d267e681c8bacca771ff8e12a7f
+- kind: chore
+- message: chore: Align ESLint rules across packages behind feature flag
+- checksum: 19704d14d6b4c245a09c7f3d7b1ebae3c352ada361f855100644000a8baf999e
