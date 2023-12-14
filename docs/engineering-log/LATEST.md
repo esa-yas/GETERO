@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13320
-- when: 2023-12-14T08:26:00Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 13321
+- when: 2023-12-14T08:28:00Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
 - kind: feat
-- message: Add employee profile linked to users for multi-tenant path
-- checksum: 231c61d9f7881cf612936614a248a94a64564054491ae36e644813303302fa7c
+- message: feat: Add Kanban column configuration per project
+- checksum: 5e7428ce74529f0b557d39e528fe6dcb73c0387d423301e9c34584aa8d4fed9e
