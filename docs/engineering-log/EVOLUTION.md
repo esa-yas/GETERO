@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13323 / 37897
+Progress: 13324 / 37897
 
-- `2023-12-13T07:49:25Z` — **Riley Brooks**: feat: Add employment contract storage model
 - `2023-12-13T08:04:05Z` — **Leo Petrov**: fix: Fix course enrollment capacity race
 - `2023-12-13T08:31:49Z` — **Diego Alvarez**: Restrict role assignment to org admins
 - `2023-12-13T09:07:29Z` — **Hannah Lind**: refactor: Refactor CRM repositories for tenant scoping with better error codes
@@ -44,3 +43,4 @@ Progress: 13323 / 37897
 - `2023-12-14T08:28:00Z` — **Elena Rossi**: feat: Add Kanban column configuration per project
 - `2023-12-14T09:02:11Z` — **Elena Rossi**: fix: Fix leave balance double-decrement with better error codes
 - `2023-12-14T09:50:30Z` — **Elena Rossi**: Add signed URL pattern for file downloads
+- `2023-12-14T10:42:36Z` — **Noah Okonkwo**: perf: Add covering indexes for task board queries with better error codes

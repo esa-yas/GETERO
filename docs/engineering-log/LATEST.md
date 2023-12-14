@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13323
-- when: 2023-12-14T09:50:30Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 13324
+- when: 2023-12-14T10:42:36Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: security
-- message: Add signed URL pattern for file downloads
-- checksum: a932ca7b15e261d6333a1bcefde74051a314aee5b8bcc6275a32f4678aa4fd96
+- kind: perf
+- message: perf: Add covering indexes for task board queries with better error codes
+- checksum: 61b6b5ea2af2534a143a400b5c2bce4cb926a32e4f011eaa8ffd68bd6f3dec79
