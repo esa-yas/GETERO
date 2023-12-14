@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13334
-- when: 2023-12-14T15:47:59Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 13335
+- when: 2023-12-14T16:31:18Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add project and task domain models in API gateway
-- checksum: 8f0854fd44257a63ff7140dc72abd8783151fba8487fdaddcc421fff0af76699
+- kind: fix
+- message: Fix leave balance double-decrement
+- checksum: 6910f9b7915204c0013f5c32ca3010e6057c6938c99516eb145b31a6f20ba9eb
