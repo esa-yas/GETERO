@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13327 / 37897
+Progress: 13328 / 37897
 
-- `2023-12-13T10:18:35Z` — **Theo Martin**: Normalize list DTO mappers across modules (#5288)
 - `2023-12-13T10:18:37Z` — **Leo Petrov**: Fix exam attempt score rounding
 - `2023-12-13T11:24:04Z` — **Jonah Blake**: perf: Optimize customer search query performance after incident review
 - `2023-12-13T11:30:34Z` — **Sofia Park**: Batch notification inserts for burst events
@@ -44,3 +43,4 @@ Progress: 13327 / 37897
 - `2023-12-14T10:59:18Z` — **Riley Brooks**: Refresh seed data for demo organization for multi-tenant path
 - `2023-12-14T11:22:25Z` — **Leo Petrov**: feat: Add lesson progress tracking
 - `2023-12-14T12:05:44Z` — **Noah Okonkwo**: feat: Add LMS course and lesson schema
+- `2023-12-14T14:02:10Z` — **Kai Nakamura**: refactor: Refactor CRM repositories for tenant scoping

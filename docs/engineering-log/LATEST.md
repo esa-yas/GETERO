@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13327
-- when: 2023-12-14T12:05:44Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 13328
+- when: 2023-12-14T14:02:10Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add LMS course and lesson schema
-- checksum: 8e588497de732c7fb2d365c9938fe76c6624cc57024ecfdd91e2631be649b0ce
+- kind: refactor
+- message: refactor: Refactor CRM repositories for tenant scoping
+- checksum: 0e08a85404e4268ece15c06ac0512a7f900f3f5ec17927d27a743ba8a7b7e5f8
