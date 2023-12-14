@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13315
-- when: 2023-12-13T23:31:05Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 13316
+- when: 2023-12-14T00:49:00Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add task comments and mentions
-- checksum: a6458bab5f4b6eb7d0dc02e30553fa60a22fd2227500e4ab9e1411a3e7cca4cb
+- message: Add notification center scaffolding behind feature flag
+- checksum: 3ca722ca3096b78914a789a0afa9293a08a3a97e1b0aa040760aa233ff88bd9b
