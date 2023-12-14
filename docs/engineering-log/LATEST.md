@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13341
-- when: 2023-12-14T17:42:29Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 13342
+- when: 2023-12-14T17:58:28Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: security
-- message: security: Enforce tenant isolation on CRM list endpoints for multi-tenant path
-- checksum: 977f9ff713ce2b920ec0281e928aee79d2088bf6e249a62e331daf9b9442fc94
+- kind: fix
+- message: Fix CRM search pagination total count for multi-tenant path
+- checksum: 9f20b915e7771f147cae69c15a6418b33fbdb3cc0df156193a5899df49b0296a
