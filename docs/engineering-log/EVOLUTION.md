@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13324 / 37897
+Progress: 13325 / 37897
 
-- `2023-12-13T08:04:05Z` — **Leo Petrov**: fix: Fix course enrollment capacity race
 - `2023-12-13T08:31:49Z` — **Diego Alvarez**: Restrict role assignment to org admins
 - `2023-12-13T09:07:29Z` — **Hannah Lind**: refactor: Refactor CRM repositories for tenant scoping with better error codes
 - `2023-12-13T10:18:35Z` — **Theo Martin**: Normalize list DTO mappers across modules (#5288)
@@ -44,3 +43,4 @@ Progress: 13324 / 37897
 - `2023-12-14T09:02:11Z` — **Elena Rossi**: fix: Fix leave balance double-decrement with better error codes
 - `2023-12-14T09:50:30Z` — **Elena Rossi**: Add signed URL pattern for file downloads
 - `2023-12-14T10:42:36Z` — **Noah Okonkwo**: perf: Add covering indexes for task board queries with better error codes
+- `2023-12-14T10:59:18Z` — **Riley Brooks**: Refresh seed data for demo organization for multi-tenant path
