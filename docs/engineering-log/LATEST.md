@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13325
-- when: 2023-12-14T10:59:18Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 13326
+- when: 2023-12-14T11:22:25Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: chore
-- message: Refresh seed data for demo organization for multi-tenant path
-- checksum: 2796ccaf5562451d4108705b163584747efd4969f3f1731d30e115cedf7cfa1f
+- kind: feat
+- message: feat: Add lesson progress tracking
+- checksum: 343be3d1af94fff0c1919e166ad27b751d973b39d98cbc9e7862727a3f039b59
