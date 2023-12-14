@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13335
-- when: 2023-12-14T16:31:18Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 13336
+- when: 2023-12-14T16:34:05Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix leave balance double-decrement
-- checksum: 6910f9b7915204c0013f5c32ca3010e6057c6938c99516eb145b31a6f20ba9eb
+- kind: test
+- message: Add contract validation schema tests
+- checksum: 55e0d3c7fd9e443ee53edc287e6912409c725116f7718824f34485c32f891739
