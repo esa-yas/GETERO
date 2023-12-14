@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13343
-- when: 2023-12-14T19:55:32Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 13344
+- when: 2023-12-14T20:32:40Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Optimize customer search query performance after incident review
-- checksum: b101387a7385930845fb85af5feceed20e46b8eb1422ebcdada15150784cb6b1
+- kind: feat
+- message: feat: Add instructor dashboard aggregate queries in API gateway
+- checksum: 0a2a78f9496925a54070a39bdf349dff0b4776445d8a7dc90fd414c90a7e9641

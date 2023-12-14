@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13343 / 37897
+Progress: 13344 / 37897
 
-- `2023-12-13T16:11:30Z` — **Marcus Webb**: security: Add signed URL pattern for file downloads
 - `2023-12-13T16:13:14Z` — **Elena Rossi**: fix: Fix soft-deleted customers appearing in search after incident review
 - `2023-12-13T16:36:53Z` — **Ava Chen**: Add deal tracking activity timeline
 - `2023-12-13T17:25:29Z` — **Marcus Webb**: feat: Add customer communication history notes with better error codes
@@ -44,3 +43,4 @@ Progress: 13343 / 37897
 - `2023-12-14T17:42:29Z` — **Elena Rossi**: security: Enforce tenant isolation on CRM list endpoints for multi-tenant path
 - `2023-12-14T17:58:28Z` — **Ava Chen**: Fix CRM search pagination total count for multi-tenant path
 - `2023-12-14T19:55:32Z` — **Priya Nair**: perf: Optimize customer search query performance after incident review
+- `2023-12-14T20:32:40Z` — **Theo Martin**: feat: Add instructor dashboard aggregate queries in API gateway
