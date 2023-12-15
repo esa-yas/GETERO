@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13362
-- when: 2023-12-15T15:46:41Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 13363
+- when: 2023-12-15T16:56:09Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix WebSocket reconnect storm on mobile networks for multi-tenant path
-- checksum: 23f6e8a99da84e0511b88017e3b9453609388b88338f629ad5cc6563e9581cbc
+- kind: feat
+- message: feat: Add task comments and mentions behind feature flag
+- checksum: 0113d9c99aff3005992f669fb2b302f64d69e8372ea78aa70abff5f6ae220ca2
