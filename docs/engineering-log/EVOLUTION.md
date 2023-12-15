@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13367 / 37897
+Progress: 13368 / 37897
 
-- `2023-12-14T14:02:10Z` — **Kai Nakamura**: refactor: Refactor CRM repositories for tenant scoping
 - `2023-12-14T15:06:23Z` — **Ava Chen**: docs: Document LMS certificate generation rules in API gateway
 - `2023-12-14T15:22:43Z` — **Leo Petrov**: Add task comments and mentions for multi-tenant path
 - `2023-12-14T15:35:13Z` — **Diego Alvarez**: fix: Fix CRM search pagination total count for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 13367 / 37897
 - `2023-12-15T17:57:00Z` — **Jonah Blake**: Add Kanban column configuration per project (#5365)
 - `2023-12-15T20:33:47Z` — **Jonah Blake**: Optimize customer search query performance in API gateway
 - `2023-12-15T20:41:52Z` — **Grace Osei**: feat: Add instructor dashboard aggregate queries in API gateway
+- `2023-12-15T21:22:02Z` — **Grace Osei**: Expand roadmap for education module epics (#5368)
