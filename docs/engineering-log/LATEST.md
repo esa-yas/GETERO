@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13348
-- when: 2023-12-15T04:41:10Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 13349
+- when: 2023-12-15T06:50:15Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: docs
-- message: Document CRM pipeline stage contracts across packages
-- checksum: 307c3c3e8e3d8f2e3bfc5c222503eaee6e8e8f72a3ba79f40e59f876efb3f155
+- kind: security
+- message: Restrict role assignment to org admins
+- checksum: ebf1e8ebff7523a7080c66ce10cd26d2f92c0f5581c75469947aac757b09cc83
