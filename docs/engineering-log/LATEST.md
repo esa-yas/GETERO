@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13368
-- when: 2023-12-15T21:22:02Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 13369
+- when: 2023-12-15T21:32:33Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: docs
-- message: Expand roadmap for education module epics (#5368)
-- checksum: 6aaa3d6860086f3edc960ce88c66eea6eb16af4496a343db01f22b83b7186ce1
+- kind: security
+- message: Audit log permission grant/revoke events with better error codes
+- checksum: 8df895607b7633f7b3fa274858584d9a97e2f699fd88d1aeeffb58f5559738b0
