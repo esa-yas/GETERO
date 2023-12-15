@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13349
-- when: 2023-12-15T06:50:15Z
+- commit_index: 13350
+- when: 2023-12-15T07:24:38Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: security
-- message: Restrict role assignment to org admins
-- checksum: ebf1e8ebff7523a7080c66ce10cd26d2f92c0f5581c75469947aac757b09cc83
+- kind: feat
+- message: feat: Add lesson progress tracking
+- checksum: c99c89eb9d232668a898c8a04dd9542abb01201c8d238d0291919c6862297f51

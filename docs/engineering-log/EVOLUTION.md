@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13349 / 37897
+Progress: 13350 / 37897
 
-- `2023-12-13T19:13:25Z` — **Grace Osei**: feat: Add sprint planning entities (#5310)
 - `2023-12-13T19:35:13Z` — **Theo Martin**: feat: Add assignment submission flow with better error codes
 - `2023-12-13T19:42:09Z` — **Noah Okonkwo**: feat: Add learning path composition
 - `2023-12-13T20:10:40Z` — **Sofia Park**: Add course enrollment integration coverage in API gateway
@@ -44,3 +43,4 @@ Progress: 13349 / 37897
 - `2023-12-15T04:07:07Z` — **Theo Martin**: fix: Fix file upload MIME allowlist bypass in API gateway
 - `2023-12-15T04:41:10Z` — **Ava Chen**: Document CRM pipeline stage contracts across packages
 - `2023-12-15T06:50:15Z` — **Hannah Lind**: Restrict role assignment to org admins
+- `2023-12-15T07:24:38Z` — **Hannah Lind**: feat: Add lesson progress tracking
