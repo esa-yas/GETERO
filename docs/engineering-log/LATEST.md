@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13365
-- when: 2023-12-15T17:57:00Z
+- commit_index: 13366
+- when: 2023-12-15T20:33:47Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: feat
-- message: Add Kanban column configuration per project (#5365)
-- checksum: 82384e5b0a8fa4d8d0ba4944441c7f63f79b01b4660bc4d8f1d957a3bdf81f35
+- kind: perf
+- message: Optimize customer search query performance in API gateway
+- checksum: be6c782d314f83ae36846c05ab491a5086d3defc5be8ad41e14dfb20658ce233
