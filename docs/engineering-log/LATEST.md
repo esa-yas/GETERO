@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13363
-- when: 2023-12-15T16:56:09Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 13364
+- when: 2023-12-15T16:58:41Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add task comments and mentions behind feature flag
-- checksum: 0113d9c99aff3005992f669fb2b302f64d69e8372ea78aa70abff5f6ae220ca2
+- kind: fix
+- message: Fix file upload MIME allowlist bypass
+- checksum: 77a64c9bbdd33d73765343330427bc61ad924bbc4b5558a2c66ab6e74e296de9
