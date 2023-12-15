@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13351 / 37897
+Progress: 13352 / 37897
 
-- `2023-12-13T19:42:09Z` — **Noah Okonkwo**: feat: Add learning path composition
 - `2023-12-13T20:10:40Z` — **Sofia Park**: Add course enrollment integration coverage in API gateway
 - `2023-12-13T20:42:31Z` — **Noah Okonkwo**: Audit log permission grant/revoke events behind feature flag
 - `2023-12-13T23:31:05Z` — **Marcus Webb**: feat: Add task comments and mentions
@@ -44,3 +43,4 @@ Progress: 13351 / 37897
 - `2023-12-15T06:50:15Z` — **Hannah Lind**: Restrict role assignment to org admins
 - `2023-12-15T07:24:38Z` — **Hannah Lind**: feat: Add lesson progress tracking
 - `2023-12-15T08:40:17Z` — **Riley Brooks**: refactor: Extract project permission checks shared helper across packages
+- `2023-12-15T09:01:36Z` — **Hannah Lind**: fix: Fix CRM search pagination total count

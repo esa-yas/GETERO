@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13351
-- when: 2023-12-15T08:40:17Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 13352
+- when: 2023-12-15T09:01:36Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Extract project permission checks shared helper across packages
-- checksum: 278edc045887f863b2f98d36286cd42e92d2eb1a1bce09664569f8cb512bf1ce
+- kind: fix
+- message: fix: Fix CRM search pagination total count
+- checksum: defeff1d49b612d5da5ab133409e33a5452644e0304e1b9a834aceec36855fd9
