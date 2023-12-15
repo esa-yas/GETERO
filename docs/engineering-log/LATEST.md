@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13364
-- when: 2023-12-15T16:58:41Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 13365
+- when: 2023-12-15T17:57:00Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix file upload MIME allowlist bypass
-- checksum: 77a64c9bbdd33d73765343330427bc61ad924bbc4b5558a2c66ab6e74e296de9
+- kind: feat
+- message: Add Kanban column configuration per project (#5365)
+- checksum: 82384e5b0a8fa4d8d0ba4944441c7f63f79b01b4660bc4d8f1d957a3bdf81f35

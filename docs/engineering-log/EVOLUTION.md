@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13364 / 37897
+Progress: 13365 / 37897
 
-- `2023-12-14T10:59:18Z` — **Riley Brooks**: Refresh seed data for demo organization for multi-tenant path
 - `2023-12-14T11:22:25Z` — **Leo Petrov**: feat: Add lesson progress tracking
 - `2023-12-14T12:05:44Z` — **Noah Okonkwo**: feat: Add LMS course and lesson schema
 - `2023-12-14T14:02:10Z` — **Kai Nakamura**: refactor: Refactor CRM repositories for tenant scoping
@@ -44,3 +43,4 @@ Progress: 13364 / 37897
 - `2023-12-15T15:46:41Z` — **Amira Hassan**: Fix WebSocket reconnect storm on mobile networks for multi-tenant path
 - `2023-12-15T16:56:09Z` — **Hannah Lind**: feat: Add task comments and mentions behind feature flag
 - `2023-12-15T16:58:41Z` — **Priya Nair**: Fix file upload MIME allowlist bypass
+- `2023-12-15T17:57:00Z` — **Jonah Blake**: Add Kanban column configuration per project (#5365)
