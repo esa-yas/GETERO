@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13347
-- when: 2023-12-15T04:07:07Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 13348
+- when: 2023-12-15T04:41:10Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix file upload MIME allowlist bypass in API gateway
-- checksum: 853869a8373b4e97cc1c92356b249deed8dcbf16b710a7b946d130e1a9f2ed82
+- kind: docs
+- message: Document CRM pipeline stage contracts across packages
+- checksum: 307c3c3e8e3d8f2e3bfc5c222503eaee6e8e8f72a3ba79f40e59f876efb3f155
