@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13344 / 37897
+Progress: 13345 / 37897
 
-- `2023-12-13T16:13:14Z` — **Elena Rossi**: fix: Fix soft-deleted customers appearing in search after incident review
 - `2023-12-13T16:36:53Z` — **Ava Chen**: Add deal tracking activity timeline
 - `2023-12-13T17:25:29Z` — **Marcus Webb**: feat: Add customer communication history notes with better error codes
 - `2023-12-13T18:43:19Z` — **Kai Nakamura**: Update React Query defaults for stale times with better error codes
@@ -44,3 +43,4 @@ Progress: 13344 / 37897
 - `2023-12-14T17:58:28Z` — **Ava Chen**: Fix CRM search pagination total count for multi-tenant path
 - `2023-12-14T19:55:32Z` — **Priya Nair**: perf: Optimize customer search query performance after incident review
 - `2023-12-14T20:32:40Z` — **Theo Martin**: feat: Add instructor dashboard aggregate queries in API gateway
+- `2023-12-15T02:16:41Z` — **Theo Martin**: Update React Query defaults for stale times
