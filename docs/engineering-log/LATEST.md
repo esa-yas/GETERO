@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13350
-- when: 2023-12-15T07:24:38Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 13351
+- when: 2023-12-15T08:40:17Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add lesson progress tracking
-- checksum: c99c89eb9d232668a898c8a04dd9542abb01201c8d238d0291919c6862297f51
+- kind: refactor
+- message: refactor: Extract project permission checks shared helper across packages
+- checksum: 278edc045887f863b2f98d36286cd42e92d2eb1a1bce09664569f8cb512bf1ce
