@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13352
-- when: 2023-12-15T09:01:36Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 13353
+- when: 2023-12-15T10:00:36Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix CRM search pagination total count
-- checksum: defeff1d49b612d5da5ab133409e33a5452644e0304e1b9a834aceec36855fd9
+- kind: feat
+- message: feat: Add assignment submission flow
+- checksum: 6d4da9021055f8b89b1acd87ffd83e40500f0301cc639809385befe09f2f2c55
