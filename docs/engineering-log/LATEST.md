@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13354
-- when: 2023-12-15T11:18:05Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 13355
+- when: 2023-12-15T11:49:05Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add time entry logging API after incident review
-- checksum: 6e5fe0e7c3985f17b1e8d551692988b083bf6a9c4fc76111cc8c0642b66f29f7
+- kind: docs
+- message: docs: Document LMS certificate generation rules in API gateway
+- checksum: bbdb2736cfa2f6fd811512a86d83a5536172d44fb4c204ab7240aba7c7121352
