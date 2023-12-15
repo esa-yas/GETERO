@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13360
-- when: 2023-12-15T15:03:11Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 13361
+- when: 2023-12-15T15:16:19Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: feat
-- message: Add learning path composition (#5360)
-- checksum: c688c4175a012cdc25d96f9ff92401c8a92858b521d9a2bc2a15512f6de747e0
+- kind: chore
+- message: Align ESLint rules across packages with better error codes
+- checksum: 389bbdc41e2f2c40b999c68d659e533d363a0c1c1905806c67964994d7b91ebd

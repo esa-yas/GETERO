@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13360 / 37897
+Progress: 13361 / 37897
 
-- `2023-12-14T08:28:00Z` — **Elena Rossi**: feat: Add Kanban column configuration per project
 - `2023-12-14T09:02:11Z` — **Elena Rossi**: fix: Fix leave balance double-decrement with better error codes
 - `2023-12-14T09:50:30Z` — **Elena Rossi**: Add signed URL pattern for file downloads
 - `2023-12-14T10:42:36Z` — **Noah Okonkwo**: perf: Add covering indexes for task board queries with better error codes
@@ -44,3 +43,4 @@ Progress: 13360 / 37897
 - `2023-12-15T13:48:00Z` — **Amira Hassan**: Refresh seed data for demo organization
 - `2023-12-15T14:36:41Z` — **Hannah Lind**: chore: Bump Fastify and security-related plugins in API gateway
 - `2023-12-15T15:03:11Z` — **Jonah Blake**: Add learning path composition (#5360)
+- `2023-12-15T15:16:19Z` — **Marcus Webb**: Align ESLint rules across packages with better error codes
