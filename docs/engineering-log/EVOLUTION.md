@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13376 / 37897
+Progress: 13377 / 37897
 
-- `2023-12-14T16:41:32Z` — **Theo Martin**: refactor: Split HR module into attendance and leave services behind feature flag
 - `2023-12-14T16:58:28Z` — **Diego Alvarez**: feat: Add performance review cycle entities with better error codes
 - `2023-12-14T17:26:09Z` — **Jonah Blake**: Document CRM pipeline stage contracts for multi-tenant path
 - `2023-12-14T17:41:13Z` — **Elena Rossi**: chore: Align ESLint rules across packages behind feature flag
@@ -44,3 +43,4 @@ Progress: 13376 / 37897
 - `2023-12-16T15:56:45Z` — **Ava Chen**: fix: Fix attendance timezone boundary
 - `2023-12-16T17:27:59Z` — **Marcus Webb**: test: Expand CRM customer search unit tests (#5375)
 - `2023-12-16T20:02:20Z` — **Theo Martin**: Add performance review cycle entities behind feature flag
+- `2023-12-16T20:37:06Z` — **Marcus Webb**: feat: Add leave request approval workflow (#5377)
