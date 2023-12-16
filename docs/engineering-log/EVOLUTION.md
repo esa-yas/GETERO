@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13371 / 37897
+Progress: 13372 / 37897
 
-- `2023-12-14T15:35:45Z` — **Diego Alvarez**: refactor: Split HR module into attendance and leave services
 - `2023-12-14T15:43:36Z` — **Jonah Blake**: Refresh seed data for demo organization with better error codes
 - `2023-12-14T15:47:59Z` — **Jonah Blake**: feat: Add project and task domain models in API gateway
 - `2023-12-14T16:31:18Z` — **Elena Rossi**: Fix leave balance double-decrement
@@ -44,3 +43,4 @@ Progress: 13371 / 37897
 - `2023-12-15T21:32:33Z` — **Kai Nakamura**: Audit log permission grant/revoke events with better error codes
 - `2023-12-16T07:15:56Z` — **Hannah Lind**: test: Add integration tests for lead conversion after incident review
 - `2023-12-16T10:44:02Z` — **Jonah Blake**: Refactor CRM repositories for tenant scoping after incident review
+- `2023-12-16T14:59:08Z` — **Leo Petrov**: feat: Add customer communication history notes
