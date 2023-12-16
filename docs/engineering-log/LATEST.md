@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13369
-- when: 2023-12-15T21:32:33Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 13370
+- when: 2023-12-16T07:15:56Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: security
-- message: Audit log permission grant/revoke events with better error codes
-- checksum: 8df895607b7633f7b3fa274858584d9a97e2f699fd88d1aeeffb58f5559738b0
+- kind: test
+- message: test: Add integration tests for lead conversion after incident review
+- checksum: 10354570ed59b5bce09019f12a0718e8c4c28fb3a0b70fdb233548114e5ab392
