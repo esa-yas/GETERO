@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13370 / 37897
+Progress: 13371 / 37897
 
-- `2023-12-14T15:35:13Z` — **Diego Alvarez**: fix: Fix CRM search pagination total count for multi-tenant path
 - `2023-12-14T15:35:45Z` — **Diego Alvarez**: refactor: Split HR module into attendance and leave services
 - `2023-12-14T15:43:36Z` — **Jonah Blake**: Refresh seed data for demo organization with better error codes
 - `2023-12-14T15:47:59Z` — **Jonah Blake**: feat: Add project and task domain models in API gateway
@@ -44,3 +43,4 @@ Progress: 13370 / 37897
 - `2023-12-15T21:22:02Z` — **Grace Osei**: Expand roadmap for education module epics (#5368)
 - `2023-12-15T21:32:33Z` — **Kai Nakamura**: Audit log permission grant/revoke events with better error codes
 - `2023-12-16T07:15:56Z` — **Hannah Lind**: test: Add integration tests for lead conversion after incident review
+- `2023-12-16T10:44:02Z` — **Jonah Blake**: Refactor CRM repositories for tenant scoping after incident review
