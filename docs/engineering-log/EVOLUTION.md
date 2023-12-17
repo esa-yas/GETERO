@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13387 / 37897
+Progress: 13388 / 37897
 
-- `2023-12-15T04:41:10Z` — **Ava Chen**: Document CRM pipeline stage contracts across packages
 - `2023-12-15T06:50:15Z` — **Hannah Lind**: Restrict role assignment to org admins
 - `2023-12-15T07:24:38Z` — **Hannah Lind**: feat: Add lesson progress tracking
 - `2023-12-15T08:40:17Z` — **Riley Brooks**: refactor: Extract project permission checks shared helper across packages
@@ -44,3 +43,4 @@ Progress: 13387 / 37897
 - `2023-12-17T11:55:37Z` — **Priya Nair**: fix: Fix sprint date validation when overlapping with better error codes
 - `2023-12-17T12:37:04Z` — **Priya Nair**: fix: Fix task assignee unique constraint clash after incident review
 - `2023-12-17T14:44:37Z` — **Sofia Park**: Fix course enrollment capacity race for multi-tenant path
+- `2023-12-17T15:41:23Z` — **Sofia Park**: feat: Add sprint planning entities
