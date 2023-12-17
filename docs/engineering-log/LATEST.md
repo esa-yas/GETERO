@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13382
-- when: 2023-12-17T08:31:34Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 13383
+- when: 2023-12-17T08:49:29Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Reorganize Fastify plugin registration order with better error codes
-- checksum: 7ea215394c92c448acc728d35a2a48f5b6612a04567834cc16e18bb0fbd11df4
+- kind: feat
+- message: feat: Add webhook endpoint registration after incident review
+- checksum: c06dd1154944f240e060893417cbf244edc7b3eb27bdffd8ac0df8d07afa850c
