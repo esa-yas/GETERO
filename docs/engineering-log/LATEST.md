@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13386
-- when: 2023-12-17T12:37:04Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 13387
+- when: 2023-12-17T14:44:37Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
 - kind: fix
-- message: fix: Fix task assignee unique constraint clash after incident review
-- checksum: 282793c315107829f29bd1e1dc56dad3fb1acd337e2b700d7401bce8862620d5
+- message: Fix course enrollment capacity race for multi-tenant path
+- checksum: 4c9cf52fd7b4de58d82ea9d0cff3be2c183fb4b26db0f2a55d6324bd811d2892
