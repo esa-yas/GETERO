@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13392
-- when: 2023-12-17T18:22:37Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 13393
+- when: 2023-12-17T18:36:31Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add task comments and mentions
-- checksum: c898e7cfa86c28df2d81b6141474c534c0d8e94757eab17575ee164c2b1e85d0
+- kind: chore
+- message: chore: Upgrade Prisma and regenerate client
+- checksum: 61a70682d2a5baa972d2d3a04bfa53c921b58dd553cc9a8dbc168fb118aa0758
