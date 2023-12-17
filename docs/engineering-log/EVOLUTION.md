@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13383 / 37897
+Progress: 13384 / 37897
 
-- `2023-12-14T20:32:40Z` — **Theo Martin**: feat: Add instructor dashboard aggregate queries in API gateway
 - `2023-12-15T02:16:41Z` — **Theo Martin**: Update React Query defaults for stale times
 - `2023-12-15T03:08:48Z` — **Theo Martin**: Add integration tests for lead conversion after incident review
 - `2023-12-15T04:07:07Z` — **Theo Martin**: fix: Fix file upload MIME allowlist bypass in API gateway
@@ -44,3 +43,4 @@ Progress: 13383 / 37897
 - `2023-12-17T03:00:54Z` — **Noah Okonkwo**: feat: Add customer communication history notes
 - `2023-12-17T08:31:34Z` — **Ava Chen**: refactor: Reorganize Fastify plugin registration order with better error codes
 - `2023-12-17T08:49:29Z` — **Jonah Blake**: feat: Add webhook endpoint registration after incident review
+- `2023-12-17T09:00:26Z` — **Amira Hassan**: test: Add project kanban move regression tests for multi-tenant path
