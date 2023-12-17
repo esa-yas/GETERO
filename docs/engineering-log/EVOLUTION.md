@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13385 / 37897
+Progress: 13386 / 37897
 
-- `2023-12-15T03:08:48Z` — **Theo Martin**: Add integration tests for lead conversion after incident review
 - `2023-12-15T04:07:07Z` — **Theo Martin**: fix: Fix file upload MIME allowlist bypass in API gateway
 - `2023-12-15T04:41:10Z` — **Ava Chen**: Document CRM pipeline stage contracts across packages
 - `2023-12-15T06:50:15Z` — **Hannah Lind**: Restrict role assignment to org admins
@@ -44,3 +43,4 @@ Progress: 13385 / 37897
 - `2023-12-17T08:49:29Z` — **Jonah Blake**: feat: Add webhook endpoint registration after incident review
 - `2023-12-17T09:00:26Z` — **Amira Hassan**: test: Add project kanban move regression tests for multi-tenant path
 - `2023-12-17T11:55:37Z` — **Priya Nair**: fix: Fix sprint date validation when overlapping with better error codes
+- `2023-12-17T12:37:04Z` — **Priya Nair**: fix: Fix task assignee unique constraint clash after incident review
