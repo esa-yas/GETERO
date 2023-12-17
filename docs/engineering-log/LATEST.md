@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13391
-- when: 2023-12-17T17:25:04Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 13392
+- when: 2023-12-17T18:22:37Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add course enrollment integration coverage after incident review
-- checksum: 4a7c7cdf4b4c98ceecf35d09d873be74686173ddeea0919752ab67be2a3f6d72
+- kind: feat
+- message: feat: Add task comments and mentions
+- checksum: c898e7cfa86c28df2d81b6141474c534c0d8e94757eab17575ee164c2b1e85d0
