@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13390
-- when: 2023-12-17T17:08:21Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 13391
+- when: 2023-12-17T17:25:04Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Expand roadmap for education module epics in API gateway
-- checksum: 30d5fc8faf784d96f3af22e59225580b90e28d5ba9fe2aa2f8b9bd636ff1b1de
+- kind: test
+- message: test: Add course enrollment integration coverage after incident review
+- checksum: 4a7c7cdf4b4c98ceecf35d09d873be74686173ddeea0919752ab67be2a3f6d72

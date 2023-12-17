@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13390 / 37897
+Progress: 13391 / 37897
 
-- `2023-12-15T08:40:17Z` — **Riley Brooks**: refactor: Extract project permission checks shared helper across packages
 - `2023-12-15T09:01:36Z` — **Hannah Lind**: fix: Fix CRM search pagination total count
 - `2023-12-15T10:00:36Z` — **Marcus Webb**: feat: Add assignment submission flow
 - `2023-12-15T11:18:05Z` — **Sofia Park**: feat: Add time entry logging API after incident review
@@ -44,3 +43,4 @@ Progress: 13390 / 37897
 - `2023-12-17T15:41:23Z` — **Sofia Park**: feat: Add sprint planning entities
 - `2023-12-17T16:33:41Z` — **Riley Brooks**: Add course enrollment integration coverage after incident review
 - `2023-12-17T17:08:21Z` — **Grace Osei**: docs: Expand roadmap for education module epics in API gateway
+- `2023-12-17T17:25:04Z` — **Marcus Webb**: test: Add course enrollment integration coverage after incident review
