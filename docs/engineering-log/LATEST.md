@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13379
-- when: 2023-12-16T22:58:34Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 13380
+- when: 2023-12-17T00:27:58Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add project and task domain models across packages
-- checksum: edad5d22d0347d4731c1082f93a251251c2d9300f7492e1f19fad29e593a66c9
+- kind: fix
+- message: fix: Fix leave balance double-decrement across packages
+- checksum: c98fe55876b29b9644cf2c9abb65d033f4d69776871fa9110ee66ca709f3d473

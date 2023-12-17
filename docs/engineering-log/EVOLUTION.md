@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13379 / 37897
+Progress: 13380 / 37897
 
-- `2023-12-14T17:41:13Z` — **Elena Rossi**: chore: Align ESLint rules across packages behind feature flag
 - `2023-12-14T17:42:29Z` — **Elena Rossi**: security: Enforce tenant isolation on CRM list endpoints for multi-tenant path
 - `2023-12-14T17:58:28Z` — **Ava Chen**: Fix CRM search pagination total count for multi-tenant path
 - `2023-12-14T19:55:32Z` — **Priya Nair**: perf: Optimize customer search query performance after incident review
@@ -44,3 +43,4 @@ Progress: 13379 / 37897
 - `2023-12-16T20:37:06Z` — **Marcus Webb**: feat: Add leave request approval workflow (#5377)
 - `2023-12-16T21:03:07Z` — **Marcus Webb**: feat: Add employee goals and check-ins with better error codes
 - `2023-12-16T22:58:34Z` — **Hannah Lind**: feat: Add project and task domain models across packages
+- `2023-12-17T00:27:58Z` — **Amira Hassan**: fix: Fix leave balance double-decrement across packages
