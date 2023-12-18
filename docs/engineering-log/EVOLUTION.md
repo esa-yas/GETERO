@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13418 / 37897
+Progress: 13419 / 37897
 
-- `2023-12-16T22:58:34Z` — **Hannah Lind**: feat: Add project and task domain models across packages
 - `2023-12-17T00:27:58Z` — **Amira Hassan**: fix: Fix leave balance double-decrement across packages
 - `2023-12-17T03:00:54Z` — **Noah Okonkwo**: feat: Add customer communication history notes
 - `2023-12-17T08:31:34Z` — **Ava Chen**: refactor: Reorganize Fastify plugin registration order with better error codes
@@ -44,3 +43,4 @@ Progress: 13418 / 37897
 - `2023-12-18T13:59:16Z` — **Noah Okonkwo**: Add employee goals and check-ins with better error codes
 - `2023-12-18T14:03:04Z` — **Noah Okonkwo**: refactor: Reorganize Fastify plugin registration order with better error codes
 - `2023-12-18T15:18:25Z` — **Sofia Park**: Normalize list DTO mappers across modules across packages
+- `2023-12-18T16:05:45Z` — **Leo Petrov**: Document LMS certificate generation rules behind feature flag
