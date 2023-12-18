@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13426 / 37897
+Progress: 13427 / 37897
 
-- `2023-12-17T14:44:37Z` — **Sofia Park**: Fix course enrollment capacity race for multi-tenant path
 - `2023-12-17T15:41:23Z` — **Sofia Park**: feat: Add sprint planning entities
 - `2023-12-17T16:33:41Z` — **Riley Brooks**: Add course enrollment integration coverage after incident review
 - `2023-12-17T17:08:21Z` — **Grace Osei**: docs: Expand roadmap for education module epics in API gateway
@@ -44,3 +43,4 @@ Progress: 13426 / 37897
 - `2023-12-18T18:45:38Z` — **Noah Okonkwo**: feat: Add assignment submission flow with better error codes
 - `2023-12-18T19:29:58Z` — **Noah Okonkwo**: Fix task assignee unique constraint clash in API gateway
 - `2023-12-18T20:15:25Z` — **Noah Okonkwo**: test: Add integration tests for lead conversion (#5426)
+- `2023-12-18T20:26:53Z` — **Elena Rossi**: fix: Fix course enrollment capacity race in API gateway
