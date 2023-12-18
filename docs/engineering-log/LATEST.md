@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13408
-- when: 2023-12-18T10:40:29Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 13409
+- when: 2023-12-18T10:48:33Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add project kanban move regression tests after incident review
-- checksum: ce5bf10b8c69193486a2502f2c732ad9b6c042d6a2f2eb92021c424043bb40df
+- kind: feat
+- message: Add opportunity amount forecasting fields with better error codes
+- checksum: 0896103608d72bdf45f7caa52f72b93a09b4054b9b051cb15beaa77bf8925c57
