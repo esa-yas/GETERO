@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13415
-- when: 2023-12-18T13:53:29Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 13416
+- when: 2023-12-18T13:59:16Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Expand roadmap for education module epics
-- checksum: 5f242733bf2c23b409140bf47205564992eb9d620382ef7d5ab9e562672dd5f2
+- kind: feat
+- message: Add employee goals and check-ins with better error codes
+- checksum: 52742a0391a0d42c5cdf32b8e563367de4bd889a0e8b82194ef81be8a4acd6ab
