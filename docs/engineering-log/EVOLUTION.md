@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13398 / 37897
+Progress: 13399 / 37897
 
-- `2023-12-15T14:36:41Z` — **Hannah Lind**: chore: Bump Fastify and security-related plugins in API gateway
 - `2023-12-15T15:03:11Z` — **Jonah Blake**: Add learning path composition (#5360)
 - `2023-12-15T15:16:19Z` — **Marcus Webb**: Align ESLint rules across packages with better error codes
 - `2023-12-15T15:46:41Z` — **Amira Hassan**: Fix WebSocket reconnect storm on mobile networks for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 13398 / 37897
 - `2023-12-18T01:40:38Z` — **Amira Hassan**: Restrict role assignment to org admins with better error codes
 - `2023-12-18T02:29:46Z` — **Riley Brooks**: fix: Fix file upload MIME allowlist bypass
 - `2023-12-18T03:30:47Z` — **Riley Brooks**: chore: Bump Fastify and security-related plugins in API gateway
+- `2023-12-18T05:38:41Z` — **Priya Nair**: Add LMS course and lesson schema behind feature flag
