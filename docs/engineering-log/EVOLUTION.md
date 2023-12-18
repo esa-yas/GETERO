@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13411 / 37897
+Progress: 13412 / 37897
 
-- `2023-12-16T14:59:08Z` — **Leo Petrov**: feat: Add customer communication history notes
 - `2023-12-16T15:36:38Z` — **Leo Petrov**: Add employment contract storage model
 - `2023-12-16T15:56:45Z` — **Ava Chen**: fix: Fix attendance timezone boundary
 - `2023-12-16T17:27:59Z` — **Marcus Webb**: test: Expand CRM customer search unit tests (#5375)
@@ -44,3 +43,4 @@ Progress: 13411 / 37897
 - `2023-12-18T10:48:33Z` — **Elena Rossi**: Add opportunity amount forecasting fields with better error codes
 - `2023-12-18T11:12:10Z` — **Ava Chen**: docs: Add HR leave policy configuration guide
 - `2023-12-18T12:13:37Z` — **Theo Martin**: security: Restrict role assignment to org admins
+- `2023-12-18T12:16:54Z` — **Riley Brooks**: feat: Add task comments and mentions behind feature flag

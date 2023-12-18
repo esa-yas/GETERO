@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13411
-- when: 2023-12-18T12:13:37Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 13412
+- when: 2023-12-18T12:16:54Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: security
-- message: security: Restrict role assignment to org admins
-- checksum: ec29967e11f202184e4fbb6b150ee51c76d5d1418a265b38943024c18e15b86e
+- kind: feat
+- message: feat: Add task comments and mentions behind feature flag
+- checksum: 926bc137cba96a95e6b9c3478b11137edecbe69b69dc9cf87c64f72d2041f9e0
