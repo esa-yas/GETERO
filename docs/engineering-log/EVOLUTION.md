@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13395 / 37897
+Progress: 13396 / 37897
 
-- `2023-12-15T12:25:39Z` — **Grace Osei**: Fix sprint date validation when overlapping with better error codes
 - `2023-12-15T13:30:36Z` — **Priya Nair**: feat: Add exam and question bank models
 - `2023-12-15T13:48:00Z` — **Amira Hassan**: Refresh seed data for demo organization
 - `2023-12-15T14:36:41Z` — **Hannah Lind**: chore: Bump Fastify and security-related plugins in API gateway
@@ -44,3 +43,4 @@ Progress: 13395 / 37897
 - `2023-12-17T18:36:31Z` — **Leo Petrov**: chore: Upgrade Prisma and regenerate client
 - `2023-12-17T19:29:29Z` — **Amira Hassan**: fix: Fix race condition in notification queue across packages
 - `2023-12-17T19:50:43Z` — **Noah Okonkwo**: Batch notification inserts for burst events (#5395)
+- `2023-12-18T01:40:38Z` — **Amira Hassan**: Restrict role assignment to org admins with better error codes
