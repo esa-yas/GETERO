@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13396
-- when: 2023-12-18T01:40:38Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 13397
+- when: 2023-12-18T02:29:46Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: security
-- message: Restrict role assignment to org admins with better error codes
-- checksum: c39e54ac965df5be3eb07056b21e3475d7afdf8b10ea510bbb872fa2afc70930
+- kind: fix
+- message: fix: Fix file upload MIME allowlist bypass
+- checksum: 9f824db1c2c36a96fbb966356c3349f286f368455dc0cae457d86af7b561d24e
