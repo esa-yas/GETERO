@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13424 / 37897
+Progress: 13425 / 37897
 
-- `2023-12-17T11:55:37Z` — **Priya Nair**: fix: Fix sprint date validation when overlapping with better error codes
 - `2023-12-17T12:37:04Z` — **Priya Nair**: fix: Fix task assignee unique constraint clash after incident review
 - `2023-12-17T14:44:37Z` — **Sofia Park**: Fix course enrollment capacity race for multi-tenant path
 - `2023-12-17T15:41:23Z` — **Sofia Park**: feat: Add sprint planning entities
@@ -44,3 +43,4 @@ Progress: 13424 / 37897
 - `2023-12-18T16:58:12Z` — **Jonah Blake**: Simplify LMS progress calculation pipeline (#5422)
 - `2023-12-18T18:34:54Z` — **Hannah Lind**: Add sales pipeline and stage transitions behind feature flag
 - `2023-12-18T18:45:38Z` — **Noah Okonkwo**: feat: Add assignment submission flow with better error codes
+- `2023-12-18T19:29:58Z` — **Noah Okonkwo**: Fix task assignee unique constraint clash in API gateway
