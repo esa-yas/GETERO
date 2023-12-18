@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13420
-- when: 2023-12-18T16:06:53Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 13421
+- when: 2023-12-18T16:49:02Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: feat
-- message: Add employment contract storage model
-- checksum: 4bded067c6aee98c225fb05dd0985eca2d10e036df2180f63347ece194f97c31
+- kind: test
+- message: Add integration tests for lead conversion for multi-tenant path
+- checksum: 93c3e8d9d8205256c4aa184b4f9eac5d1fd7067814d767a2d616e5c09b374a0d
