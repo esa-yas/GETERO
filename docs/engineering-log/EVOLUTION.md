@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13421 / 37897
+Progress: 13422 / 37897
 
-- `2023-12-17T08:31:34Z` — **Ava Chen**: refactor: Reorganize Fastify plugin registration order with better error codes
 - `2023-12-17T08:49:29Z` — **Jonah Blake**: feat: Add webhook endpoint registration after incident review
 - `2023-12-17T09:00:26Z` — **Amira Hassan**: test: Add project kanban move regression tests for multi-tenant path
 - `2023-12-17T11:55:37Z` — **Priya Nair**: fix: Fix sprint date validation when overlapping with better error codes
@@ -44,3 +43,4 @@ Progress: 13421 / 37897
 - `2023-12-18T16:05:45Z` — **Leo Petrov**: Document LMS certificate generation rules behind feature flag
 - `2023-12-18T16:06:53Z` — **Marcus Webb**: Add employment contract storage model
 - `2023-12-18T16:49:02Z` — **Diego Alvarez**: Add integration tests for lead conversion for multi-tenant path
+- `2023-12-18T16:58:12Z` — **Jonah Blake**: Simplify LMS progress calculation pipeline (#5422)
