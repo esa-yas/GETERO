@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13416
-- when: 2023-12-18T13:59:16Z
+- commit_index: 13417
+- when: 2023-12-18T14:03:04Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: feat
-- message: Add employee goals and check-ins with better error codes
-- checksum: 52742a0391a0d42c5cdf32b8e563367de4bd889a0e8b82194ef81be8a4acd6ab
+- kind: refactor
+- message: refactor: Reorganize Fastify plugin registration order with better error codes
+- checksum: 588397fe2d8500f9e5a8f050f73592645399682cc43d89fdc6552e924ee55f16
