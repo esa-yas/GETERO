@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13401
-- when: 2023-12-18T07:09:08Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 13402
+- when: 2023-12-18T07:20:46Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: feat
-- message: Add milestone tracking for projects
-- checksum: 09c2a720d440431ca2cf6717cf0eed809cd36f836fd9d3ea0afb48e1ec3ab55e
+- kind: fix
+- message: Fix task assignee unique constraint clash in API gateway
+- checksum: f91d5176448be52b1a8ef362b752e8559a66412df7d0a63ff9a97d86a4151258

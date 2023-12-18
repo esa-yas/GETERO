@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13401 / 37897
+Progress: 13402 / 37897
 
-- `2023-12-15T15:46:41Z` — **Amira Hassan**: Fix WebSocket reconnect storm on mobile networks for multi-tenant path
 - `2023-12-15T16:56:09Z` — **Hannah Lind**: feat: Add task comments and mentions behind feature flag
 - `2023-12-15T16:58:41Z` — **Priya Nair**: Fix file upload MIME allowlist bypass
 - `2023-12-15T17:57:00Z` — **Jonah Blake**: Add Kanban column configuration per project (#5365)
@@ -44,3 +43,4 @@ Progress: 13401 / 37897
 - `2023-12-18T05:38:41Z` — **Priya Nair**: Add LMS course and lesson schema behind feature flag
 - `2023-12-18T07:01:29Z` — **Priya Nair**: refactor: Refactor CRM repositories for tenant scoping behind feature flag
 - `2023-12-18T07:09:08Z` — **Noah Okonkwo**: Add milestone tracking for projects
+- `2023-12-18T07:20:46Z` — **Marcus Webb**: Fix task assignee unique constraint clash in API gateway
