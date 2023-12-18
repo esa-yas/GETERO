@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13425
-- when: 2023-12-18T19:29:58Z
+- commit_index: 13426
+- when: 2023-12-18T20:15:25Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix task assignee unique constraint clash in API gateway
-- checksum: f567baa23061968ee8c82b10288743fc133f85be0e52ac6167daf0908b86f06d
+- kind: test
+- message: test: Add integration tests for lead conversion (#5426)
+- checksum: 22b18d309590d77a15c5794fb4e9035e6fd6c00145ac4de86a8cc1fd2ca0cc27
