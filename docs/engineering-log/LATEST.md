@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13409
-- when: 2023-12-18T10:48:33Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 13410
+- when: 2023-12-18T11:12:10Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: feat
-- message: Add opportunity amount forecasting fields with better error codes
-- checksum: 0896103608d72bdf45f7caa52f72b93a09b4054b9b051cb15beaa77bf8925c57
+- kind: docs
+- message: docs: Add HR leave policy configuration guide
+- checksum: 7cc03c71a2d8a41d3706d4356a6fb60cdebcb9819d50b6fed0fa3fb7cf028eaf
