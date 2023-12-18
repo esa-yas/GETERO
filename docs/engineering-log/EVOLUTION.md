@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13406 / 37897
+Progress: 13407 / 37897
 
-- `2023-12-15T20:41:52Z` — **Grace Osei**: feat: Add instructor dashboard aggregate queries in API gateway
 - `2023-12-15T21:22:02Z` — **Grace Osei**: Expand roadmap for education module epics (#5368)
 - `2023-12-15T21:32:33Z` — **Kai Nakamura**: Audit log permission grant/revoke events with better error codes
 - `2023-12-16T07:15:56Z` — **Hannah Lind**: test: Add integration tests for lead conversion after incident review
@@ -44,3 +43,4 @@ Progress: 13406 / 37897
 - `2023-12-18T07:41:55Z` — **Grace Osei**: fix: Fix CRM search pagination total count (#5404)
 - `2023-12-18T08:07:56Z` — **Marcus Webb**: feat: Add time entry logging API
 - `2023-12-18T09:08:22Z` — **Theo Martin**: Add webhook endpoint registration in API gateway
+- `2023-12-18T10:28:14Z` — **Sofia Park**: Fix course enrollment capacity race across packages

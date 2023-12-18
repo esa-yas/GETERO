@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13406
-- when: 2023-12-18T09:08:22Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 13407
+- when: 2023-12-18T10:28:14Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: feat
-- message: Add webhook endpoint registration in API gateway
-- checksum: aedc4aa9e8b30a7d376276167f19fbbce11c1f28e1e70c35f9f55b5c9f9c03f5
+- kind: fix
+- message: Fix course enrollment capacity race across packages
+- checksum: ba1d9fe5f6ed6099ad72c0f716f209015035ec024215989c4bef74c9a486d99e
