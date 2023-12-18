@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13413
-- when: 2023-12-18T12:58:16Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 13414
+- when: 2023-12-18T13:28:01Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Document LMS certificate generation rules
-- checksum: 2acd6c1c3357ad2467ab126c93665404d327e98ec5d5e5bc065084a638a1fe0d
+- kind: test
+- message: Add contract validation schema tests
+- checksum: d2d57c34ec21101310ea2d1b75d1c38bfcc80371b45366c38589e9b0e0a0dc27
