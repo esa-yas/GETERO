@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13414 / 37897
+Progress: 13415 / 37897
 
-- `2023-12-16T17:27:59Z` — **Marcus Webb**: test: Expand CRM customer search unit tests (#5375)
 - `2023-12-16T20:02:20Z` — **Theo Martin**: Add performance review cycle entities behind feature flag
 - `2023-12-16T20:37:06Z` — **Marcus Webb**: feat: Add leave request approval workflow (#5377)
 - `2023-12-16T21:03:07Z` — **Marcus Webb**: feat: Add employee goals and check-ins with better error codes
@@ -44,3 +43,4 @@ Progress: 13414 / 37897
 - `2023-12-18T12:16:54Z` — **Riley Brooks**: feat: Add task comments and mentions behind feature flag
 - `2023-12-18T12:58:16Z` — **Priya Nair**: docs: Document LMS certificate generation rules
 - `2023-12-18T13:28:01Z` — **Kai Nakamura**: Add contract validation schema tests
+- `2023-12-18T13:53:29Z` — **Elena Rossi**: docs: Expand roadmap for education module epics
