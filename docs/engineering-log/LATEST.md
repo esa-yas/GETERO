@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13417
-- when: 2023-12-18T14:03:04Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 13418
+- when: 2023-12-18T15:18:25Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
 - kind: refactor
-- message: refactor: Reorganize Fastify plugin registration order with better error codes
-- checksum: 588397fe2d8500f9e5a8f050f73592645399682cc43d89fdc6552e924ee55f16
+- message: Normalize list DTO mappers across modules across packages
+- checksum: dc41a6a22107d13c999841a804d6cab589a9ba8ba87a151a4fcce9e1c0a2b926
