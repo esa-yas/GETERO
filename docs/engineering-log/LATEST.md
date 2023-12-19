@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13438
-- when: 2023-12-19T07:31:49Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 13439
+- when: 2023-12-19T08:36:20Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix exam attempt score rounding (#5438)
-- checksum: 03992359a0c7dcbb955a37053c8497898b9e6771fde3710486199989a5d4e86a
+- kind: feat
+- message: Add API key management for integrations in API gateway
+- checksum: 9af7514d023eaad2e6bcb8fa26bf3e2d03f372ebaf309f0c4e8745bbe3fe3997
