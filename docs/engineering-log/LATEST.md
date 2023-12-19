@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13456
-- when: 2023-12-19T16:40:16Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 13457
+- when: 2023-12-19T17:50:04Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add milestone tracking for projects (#5456)
-- checksum: 0be554426ded1534af5f80fc6eec7b8e238a924645fd6da6103fc1cd83c37692
+- message: feat: Add task comments and mentions
+- checksum: e6b5479600861007c09038e3e233e9b92d8071cc1b25ae580b3849166c444aa5
