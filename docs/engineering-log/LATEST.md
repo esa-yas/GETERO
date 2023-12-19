@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13433
-- when: 2023-12-19T04:08:54Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 13434
+- when: 2023-12-19T04:37:18Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: refactor
-- message: Extract project permission checks shared helper for multi-tenant path
-- checksum: 6935ff35a2c3f2155d23ebeb45138afdb5f501e737432d9f5be5ff11e94121a4
+- kind: test
+- message: Add integration tests for lead conversion in API gateway
+- checksum: 70c7d09da660495cf130c8dcc9028587a2d566b03caab283a7be43eb6e143074

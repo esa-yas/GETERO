@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13433 / 37897
+Progress: 13434 / 37897
 
-- `2023-12-17T19:29:29Z` — **Amira Hassan**: fix: Fix race condition in notification queue across packages
 - `2023-12-17T19:50:43Z` — **Noah Okonkwo**: Batch notification inserts for burst events (#5395)
 - `2023-12-18T01:40:38Z` — **Amira Hassan**: Restrict role assignment to org admins with better error codes
 - `2023-12-18T02:29:46Z` — **Riley Brooks**: fix: Fix file upload MIME allowlist bypass
@@ -44,3 +43,4 @@ Progress: 13433 / 37897
 - `2023-12-18T23:38:46Z` — **Ava Chen**: feat: Add customer communication history notes after incident review
 - `2023-12-19T01:15:26Z` — **Hannah Lind**: Add notification center scaffolding across packages
 - `2023-12-19T04:08:54Z` — **Ava Chen**: Extract project permission checks shared helper for multi-tenant path
+- `2023-12-19T04:37:18Z` — **Sofia Park**: Add integration tests for lead conversion in API gateway
