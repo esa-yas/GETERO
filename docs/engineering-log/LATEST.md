@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13466
-- when: 2023-12-19T20:43:06Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 13467
+- when: 2023-12-19T21:23:46Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix leave balance double-decrement
-- checksum: 15d3b91102460929deb86f81502dbf5a9e6b7e6381cb28360046fa7a896ef545
+- kind: feat
+- message: Add lesson progress tracking
+- checksum: 8cf8bc5fd8a41305a0e6c07b017db18331ef4d52ebf83c1bad631058a84a6a17
