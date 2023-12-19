@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13460
-- when: 2023-12-19T18:53:53Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 13461
+- when: 2023-12-19T19:32:17Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add skills taxonomy and employee skills
-- checksum: 62b51504ecbed971679bf06979091feaae82ca416c9dc724cfb2c6d193d59793
+- kind: perf
+- message: Optimize customer search query performance for multi-tenant path
+- checksum: a1f2b998debd29e92619ad5fcfe8f91bb922c704dc77074d73333f4517499a99
