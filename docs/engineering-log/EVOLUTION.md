@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13455 / 37897
+Progress: 13456 / 37897
 
-- `2023-12-18T13:59:16Z` — **Noah Okonkwo**: Add employee goals and check-ins with better error codes
 - `2023-12-18T14:03:04Z` — **Noah Okonkwo**: refactor: Reorganize Fastify plugin registration order with better error codes
 - `2023-12-18T15:18:25Z` — **Sofia Park**: Normalize list DTO mappers across modules across packages
 - `2023-12-18T16:05:45Z` — **Leo Petrov**: Document LMS certificate generation rules behind feature flag
@@ -44,3 +43,4 @@ Progress: 13455 / 37897
 - `2023-12-19T15:27:24Z` — **Jonah Blake**: Add project and task domain models behind feature flag
 - `2023-12-19T15:59:08Z` — **Riley Brooks**: Add covering indexes for task board queries (#5454)
 - `2023-12-19T16:25:32Z` — **Marcus Webb**: Add signed URL pattern for file downloads
+- `2023-12-19T16:40:16Z` — **Sofia Park**: feat: Add milestone tracking for projects (#5456)
