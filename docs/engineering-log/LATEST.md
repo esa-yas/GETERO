@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13453
-- when: 2023-12-19T15:27:24Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 13454
+- when: 2023-12-19T15:59:08Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: feat
-- message: Add project and task domain models behind feature flag
-- checksum: 1326d6888b536a98713b23e7834b4c501cd306b2ceec43c3d15f23791b873e04
+- kind: perf
+- message: Add covering indexes for task board queries (#5454)
+- checksum: 19bfd8212686e4e66c1d9b249b084565302f5d886e09643fe2cba54a779a4dcd
