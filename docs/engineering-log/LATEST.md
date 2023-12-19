@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13448
-- when: 2023-12-19T11:55:59Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 13449
+- when: 2023-12-19T12:01:27Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add course enrollment integration coverage
-- checksum: 893a5bb1c554c0f03e0d2d629d059da78c9f6ac55e08fdbc84660617e0c03269
+- kind: feat
+- message: feat: Add CRM customer profile model
+- checksum: ebf9fadb26a6c17e33b2a91f86a138dcd823f6271d0c464a94758c25a1c695c5
