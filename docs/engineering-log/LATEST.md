@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13463
-- when: 2023-12-19T20:01:46Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 13464
+- when: 2023-12-19T20:19:48Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: perf
-- message: Add covering indexes for task board queries after incident review
-- checksum: f324051b9259fcb8fb26f4b536379e260dd1edd7350be1e52c370d2dcbb0c079
+- kind: refactor
+- message: Reorganize Fastify plugin registration order
+- checksum: 3938ca9da9705c4af312c3fad1df5d53b6502972c879d8ebf8a29aef97ea90bb
