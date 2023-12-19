@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13468
-- when: 2023-12-19T21:29:55Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 13469
+- when: 2023-12-19T21:48:56Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: chore
-- message: Update React Query defaults for stale times
-- checksum: 2bb86e1a0de33aa9bdc6e4b22d3c9482ee0667a9204f2435cbd037b986bde9c5
+- kind: feat
+- message: feat: Add API key management for integrations
+- checksum: 13bb526efd7390bc80e85de826d11cb1432de80de0dd17f2d427e345d96f5045
