@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13449
-- when: 2023-12-19T12:01:27Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 13450
+- when: 2023-12-19T12:12:02Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add CRM customer profile model
-- checksum: ebf9fadb26a6c17e33b2a91f86a138dcd823f6271d0c464a94758c25a1c695c5
+- kind: docs
+- message: docs: Expand roadmap for education module epics after incident review
+- checksum: 7910209d9cd9babf6370f1a8877ff2adeb5b2a9da55d29e73b942e31b70437e0
