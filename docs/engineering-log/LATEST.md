@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13446
-- when: 2023-12-19T11:10:58Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 13447
+- when: 2023-12-19T11:22:20Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Update API docs for project time entries
-- checksum: 2336ec8caef46013390e2f2cffb9454d807334cb98a91cf2574935b2b8b47436
+- kind: feat
+- message: Add deal tracking activity timeline after incident review
+- checksum: e6550a3601dd055f968e4dee858149855a18d4c65d8c1e8b5aed29c902d2aec3
