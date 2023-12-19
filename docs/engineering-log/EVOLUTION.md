@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13440 / 37897
+Progress: 13441 / 37897
 
-- `2023-12-18T07:09:08Z` — **Noah Okonkwo**: Add milestone tracking for projects
 - `2023-12-18T07:20:46Z` — **Marcus Webb**: Fix task assignee unique constraint clash in API gateway
 - `2023-12-18T07:27:03Z` — **Grace Osei**: fix: Fix race condition in notification queue
 - `2023-12-18T07:41:55Z` — **Grace Osei**: fix: Fix CRM search pagination total count (#5404)
@@ -44,3 +43,4 @@ Progress: 13440 / 37897
 - `2023-12-19T07:31:49Z` — **Riley Brooks**: Fix exam attempt score rounding (#5438)
 - `2023-12-19T08:36:20Z` — **Hannah Lind**: Add API key management for integrations in API gateway
 - `2023-12-19T09:21:37Z` — **Marcus Webb**: Fix soft-deleted customers appearing in search
+- `2023-12-19T09:28:18Z` — **Riley Brooks**: feat: Add leave request approval workflow in API gateway

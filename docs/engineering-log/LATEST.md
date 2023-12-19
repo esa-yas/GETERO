@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13440
-- when: 2023-12-19T09:21:37Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 13441
+- when: 2023-12-19T09:28:18Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix soft-deleted customers appearing in search
-- checksum: 6686201a47e5bac3da830805893c2b84f7e5e15d97376733941f60ecc5216c73
+- kind: feat
+- message: feat: Add leave request approval workflow in API gateway
+- checksum: 7afe8b1e9ddc90fd3f28ac812c9c124d81d58270adaee0c883732385b8057b6c
