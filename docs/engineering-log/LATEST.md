@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13439
-- when: 2023-12-19T08:36:20Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 13440
+- when: 2023-12-19T09:21:37Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: feat
-- message: Add API key management for integrations in API gateway
-- checksum: 9af7514d023eaad2e6bcb8fa26bf3e2d03f372ebaf309f0c4e8745bbe3fe3997
+- kind: fix
+- message: Fix soft-deleted customers appearing in search
+- checksum: 6686201a47e5bac3da830805893c2b84f7e5e15d97376733941f60ecc5216c73
