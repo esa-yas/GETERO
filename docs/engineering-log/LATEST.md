@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13452
-- when: 2023-12-19T14:28:43Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 13453
+- when: 2023-12-19T15:27:24Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add assignment submission flow for multi-tenant path
-- checksum: 56c3ce7e311ebd04c43ffbeba90df1ef46ba196d6cfb699e95e49aa1104390ad
+- message: Add project and task domain models behind feature flag
+- checksum: 1326d6888b536a98713b23e7834b4c501cd306b2ceec43c3d15f23791b873e04
