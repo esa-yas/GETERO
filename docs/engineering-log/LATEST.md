@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13442
-- when: 2023-12-19T09:37:58Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 13443
+- when: 2023-12-19T10:17:00Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix WebSocket reconnect storm on mobile networks
-- checksum: a63e251e9cb93aff2695008a6db0ba2db019b575c6089ee920251841d41d2ce8
+- kind: refactor
+- message: refactor: Reorganize Fastify plugin registration order behind feature flag
+- checksum: 8f13d5f0c5c7aa98a121ed2d204ad2bf9d0890bddce4f5a54d34ec257da8fcd4
