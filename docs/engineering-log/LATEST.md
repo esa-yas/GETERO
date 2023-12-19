@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13454
-- when: 2023-12-19T15:59:08Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 13455
+- when: 2023-12-19T16:25:32Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: perf
-- message: Add covering indexes for task board queries (#5454)
-- checksum: 19bfd8212686e4e66c1d9b249b084565302f5d886e09643fe2cba54a779a4dcd
+- kind: security
+- message: Add signed URL pattern for file downloads
+- checksum: 79926ea9b674b73cb79f230736cae02c28ee5389222f93e708257084cea4740a
