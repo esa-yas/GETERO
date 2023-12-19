@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13432
-- when: 2023-12-19T01:15:26Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 13433
+- when: 2023-12-19T04:08:54Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: feat
-- message: Add notification center scaffolding across packages
-- checksum: 270f8418f29fa1d494616094be63287cb6581de79ae4b66dc7942aad0e9e2924
+- kind: refactor
+- message: Extract project permission checks shared helper for multi-tenant path
+- checksum: 6935ff35a2c3f2155d23ebeb45138afdb5f501e737432d9f5be5ff11e94121a4
