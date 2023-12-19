@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13451
-- when: 2023-12-19T14:00:23Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 13452
+- when: 2023-12-19T14:28:43Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: security
-- message: security: Audit log permission grant/revoke events
-- checksum: 0af857cf4dc9f5fd5ea59c413c2d85a83609b35425c3f2494944406c3e8e0917
+- kind: feat
+- message: feat: Add assignment submission flow for multi-tenant path
+- checksum: 56c3ce7e311ebd04c43ffbeba90df1ef46ba196d6cfb699e95e49aa1104390ad
