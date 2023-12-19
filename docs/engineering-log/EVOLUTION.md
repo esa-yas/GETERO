@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13459 / 37897
+Progress: 13460 / 37897
 
-- `2023-12-18T16:06:53Z` — **Marcus Webb**: Add employment contract storage model
 - `2023-12-18T16:49:02Z` — **Diego Alvarez**: Add integration tests for lead conversion for multi-tenant path
 - `2023-12-18T16:58:12Z` — **Jonah Blake**: Simplify LMS progress calculation pipeline (#5422)
 - `2023-12-18T18:34:54Z` — **Hannah Lind**: Add sales pipeline and stage transitions behind feature flag
@@ -44,3 +43,4 @@ Progress: 13459 / 37897
 - `2023-12-19T17:50:04Z` — **Marcus Webb**: feat: Add task comments and mentions
 - `2023-12-19T18:01:35Z` — **Leo Petrov**: fix: Fix attendance timezone boundary
 - `2023-12-19T18:02:59Z` — **Kai Nakamura**: chore: Update React Query defaults for stale times behind feature flag
+- `2023-12-19T18:53:53Z` — **Leo Petrov**: feat: Add skills taxonomy and employee skills
