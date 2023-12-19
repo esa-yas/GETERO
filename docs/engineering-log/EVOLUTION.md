@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13450 / 37897
+Progress: 13451 / 37897
 
-- `2023-12-18T12:13:37Z` — **Theo Martin**: security: Restrict role assignment to org admins
 - `2023-12-18T12:16:54Z` — **Riley Brooks**: feat: Add task comments and mentions behind feature flag
 - `2023-12-18T12:58:16Z` — **Priya Nair**: docs: Document LMS certificate generation rules
 - `2023-12-18T13:28:01Z` — **Kai Nakamura**: Add contract validation schema tests
@@ -44,3 +43,4 @@ Progress: 13450 / 37897
 - `2023-12-19T11:55:59Z` — **Theo Martin**: test: Add course enrollment integration coverage
 - `2023-12-19T12:01:27Z` — **Sofia Park**: feat: Add CRM customer profile model
 - `2023-12-19T12:12:02Z` — **Hannah Lind**: docs: Expand roadmap for education module epics after incident review
+- `2023-12-19T14:00:23Z` — **Hannah Lind**: security: Audit log permission grant/revoke events
