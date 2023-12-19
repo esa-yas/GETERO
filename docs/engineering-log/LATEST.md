@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13436
-- when: 2023-12-19T07:06:01Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 13437
+- when: 2023-12-19T07:16:42Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Upgrade Prisma and regenerate client behind feature flag
-- checksum: 9f0842c07455217a261453a6b914dbad97db81e9b65ba643f6d282f9ebaf1c02
+- kind: fix
+- message: fix: Fix CRM search pagination total count in API gateway
+- checksum: 80da59c9f1ffddd81b0b50939728fb9388b2a2c0fc9d565d2042f87a7977220e
