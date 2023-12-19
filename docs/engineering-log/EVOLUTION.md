@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13437 / 37897
+Progress: 13438 / 37897
 
-- `2023-12-18T03:30:47Z` — **Riley Brooks**: chore: Bump Fastify and security-related plugins in API gateway
 - `2023-12-18T05:38:41Z` — **Priya Nair**: Add LMS course and lesson schema behind feature flag
 - `2023-12-18T07:01:29Z` — **Priya Nair**: refactor: Refactor CRM repositories for tenant scoping behind feature flag
 - `2023-12-18T07:09:08Z` — **Noah Okonkwo**: Add milestone tracking for projects
@@ -44,3 +43,4 @@ Progress: 13437 / 37897
 - `2023-12-19T05:34:53Z` — **Hannah Lind**: test: Add leave approval workflow tests
 - `2023-12-19T07:06:01Z` — **Sofia Park**: chore: Upgrade Prisma and regenerate client behind feature flag
 - `2023-12-19T07:16:42Z` — **Riley Brooks**: fix: Fix CRM search pagination total count in API gateway
+- `2023-12-19T07:31:49Z` — **Riley Brooks**: Fix exam attempt score rounding (#5438)

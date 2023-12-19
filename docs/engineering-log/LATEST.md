@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13437
-- when: 2023-12-19T07:16:42Z
+- commit_index: 13438
+- when: 2023-12-19T07:31:49Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
 - kind: fix
-- message: fix: Fix CRM search pagination total count in API gateway
-- checksum: 80da59c9f1ffddd81b0b50939728fb9388b2a2c0fc9d565d2042f87a7977220e
+- message: Fix exam attempt score rounding (#5438)
+- checksum: 03992359a0c7dcbb955a37053c8497898b9e6771fde3710486199989a5d4e86a
