@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13483
-- when: 2023-12-20T10:44:19Z
+- commit_index: 13484
+- when: 2023-12-20T12:11:42Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add learning path composition after incident review
-- checksum: 36b4d1815f41e04dca839af95c2542bec3d0a48cd459146ee3f6605f7b3adc01
+- kind: fix
+- message: fix: Fix pipeline stage reorder off-by-one
+- checksum: fe5143d0286e912f69bbf3fe8dc3bdbdf22cf4225a586e799350cc108674b8a1
