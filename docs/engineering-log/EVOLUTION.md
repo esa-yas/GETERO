@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13475 / 37897
+Progress: 13476 / 37897
 
-- `2023-12-19T07:06:01Z` — **Sofia Park**: chore: Upgrade Prisma and regenerate client behind feature flag
 - `2023-12-19T07:16:42Z` — **Riley Brooks**: fix: Fix CRM search pagination total count in API gateway
 - `2023-12-19T07:31:49Z` — **Riley Brooks**: Fix exam attempt score rounding (#5438)
 - `2023-12-19T08:36:20Z` — **Hannah Lind**: Add API key management for integrations in API gateway
@@ -44,3 +43,4 @@ Progress: 13475 / 37897
 - `2023-12-20T07:13:58Z` — **Noah Okonkwo**: feat: Add webhook endpoint registration
 - `2023-12-20T07:38:21Z` — **Noah Okonkwo**: refactor: Simplify LMS progress calculation pipeline
 - `2023-12-20T07:52:55Z` — **Noah Okonkwo**: Fix attendance timezone boundary
+- `2023-12-20T08:03:55Z` — **Riley Brooks**: fix: Fix CRM search pagination total count
