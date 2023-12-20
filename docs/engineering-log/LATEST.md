@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13499
-- when: 2023-12-20T18:54:03Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 13500
+- when: 2023-12-20T20:17:38Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add learning path composition
-- checksum: 1da7550cfc5898190404b2cc6aa7ed043676ba18046a133391bb37ed384cb958
+- kind: fix
+- message: fix: Fix CRM search pagination total count (#5500)
+- checksum: a697bce1468890efbf2b91acfa875a2868ec20ff2284f581cfdfac581cb22d14
