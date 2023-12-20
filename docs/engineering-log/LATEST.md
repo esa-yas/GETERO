@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13486
-- when: 2023-12-20T13:11:33Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 13487
+- when: 2023-12-20T13:17:05Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add time entry logging API across packages
-- checksum: 2d1ffbb69d4606db00d3f65d716134a0a732ba2c649f054f6bf77069455b3225
+- message: Add employee profile linked to users
+- checksum: d10b332eb48613d92c664f19e30e2324cfe59584752f21c3fba442af7b228035

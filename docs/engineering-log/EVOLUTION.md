@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13486 / 37897
+Progress: 13487 / 37897
 
-- `2023-12-19T11:22:20Z` — **Theo Martin**: Add deal tracking activity timeline after incident review
 - `2023-12-19T11:55:59Z` — **Theo Martin**: test: Add course enrollment integration coverage
 - `2023-12-19T12:01:27Z` — **Sofia Park**: feat: Add CRM customer profile model
 - `2023-12-19T12:12:02Z` — **Hannah Lind**: docs: Expand roadmap for education module epics after incident review
@@ -44,3 +43,4 @@ Progress: 13486 / 37897
 - `2023-12-20T12:11:42Z` — **Sofia Park**: fix: Fix pipeline stage reorder off-by-one
 - `2023-12-20T12:47:33Z` — **Sofia Park**: Add sprint planning entities with better error codes
 - `2023-12-20T13:11:33Z` — **Priya Nair**: feat: Add time entry logging API across packages
+- `2023-12-20T13:17:05Z` — **Theo Martin**: Add employee profile linked to users
