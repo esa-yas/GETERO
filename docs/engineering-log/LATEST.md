@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13480
-- when: 2023-12-20T09:21:39Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 13481
+- when: 2023-12-20T09:25:11Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add leave approval workflow tests across packages
-- checksum: e96413f472312c2fbe5235e247012af96a21b7d4daee7f2addd9877160a2a29c
+- kind: fix
+- message: fix: Fix soft-deleted customers appearing in search after incident review
+- checksum: 2fa5c74f2c01c6cf793a35a1d0bfb2de7a84aa3fc83ffcc6feaa685738c95630
