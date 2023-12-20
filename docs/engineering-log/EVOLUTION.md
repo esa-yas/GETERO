@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13479 / 37897
+Progress: 13480 / 37897
 
-- `2023-12-19T09:21:37Z` — **Marcus Webb**: Fix soft-deleted customers appearing in search
 - `2023-12-19T09:28:18Z` — **Riley Brooks**: feat: Add leave request approval workflow in API gateway
 - `2023-12-19T09:37:58Z` — **Priya Nair**: fix: Fix WebSocket reconnect storm on mobile networks
 - `2023-12-19T10:17:00Z` — **Ava Chen**: refactor: Reorganize Fastify plugin registration order behind feature flag
@@ -44,3 +43,4 @@ Progress: 13479 / 37897
 - `2023-12-20T08:50:18Z` — **Grace Osei**: Normalize list DTO mappers across modules behind feature flag
 - `2023-12-20T08:56:21Z` — **Noah Okonkwo**: fix: Fix race condition in notification queue behind feature flag
 - `2023-12-20T09:15:06Z` — **Hannah Lind**: feat: Add Kanban column configuration per project
+- `2023-12-20T09:21:39Z` — **Elena Rossi**: test: Add leave approval workflow tests across packages
