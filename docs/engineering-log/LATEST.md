@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13478
-- when: 2023-12-20T08:56:21Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 13479
+- when: 2023-12-20T09:15:06Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix race condition in notification queue behind feature flag
-- checksum: fc376ab6af76a9e4603a64e62e0b8475176914570532ae90001b30e08862f19e
+- kind: feat
+- message: feat: Add Kanban column configuration per project
+- checksum: 9f432852566ccc1e6ca3c08be09ced3ab0a80d64cc123f188f35dcd6a122cdc5
