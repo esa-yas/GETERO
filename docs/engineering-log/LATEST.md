@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13481
-- when: 2023-12-20T09:25:11Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 13482
+- when: 2023-12-20T10:42:18Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix soft-deleted customers appearing in search after incident review
-- checksum: 2fa5c74f2c01c6cf793a35a1d0bfb2de7a84aa3fc83ffcc6feaa685738c95630
+- kind: test
+- message: test: Add leave approval workflow tests behind feature flag
+- checksum: 82a6a1b6dc408cd91cb28f993cae25f20d58d48d9b9eaa1f26848f2a641e7a94

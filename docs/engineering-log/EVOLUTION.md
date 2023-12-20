@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13481 / 37897
+Progress: 13482 / 37897
 
-- `2023-12-19T09:37:58Z` — **Priya Nair**: fix: Fix WebSocket reconnect storm on mobile networks
 - `2023-12-19T10:17:00Z` — **Ava Chen**: refactor: Reorganize Fastify plugin registration order behind feature flag
 - `2023-12-19T10:19:16Z` — **Diego Alvarez**: feat: Add lead capture and qualification workflow
 - `2023-12-19T11:10:39Z` — **Leo Petrov**: feat: Add sales pipeline and stage transitions
@@ -44,3 +43,4 @@ Progress: 13481 / 37897
 - `2023-12-20T09:15:06Z` — **Hannah Lind**: feat: Add Kanban column configuration per project
 - `2023-12-20T09:21:39Z` — **Elena Rossi**: test: Add leave approval workflow tests across packages
 - `2023-12-20T09:25:11Z` — **Grace Osei**: fix: Fix soft-deleted customers appearing in search after incident review
+- `2023-12-20T10:42:18Z` — **Theo Martin**: test: Add leave approval workflow tests behind feature flag
