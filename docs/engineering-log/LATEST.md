@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13487
-- when: 2023-12-20T13:17:05Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 13488
+- when: 2023-12-20T14:15:44Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: feat
-- message: Add employee profile linked to users
-- checksum: d10b332eb48613d92c664f19e30e2324cfe59584752f21c3fba442af7b228035
+- kind: chore
+- message: chore: Update React Query defaults for stale times
+- checksum: c85c02b00d62e6c7f6c3eeb181997b34efea4c96baf66ef967a69926e020d5a7
