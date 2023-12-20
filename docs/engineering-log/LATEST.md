@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13482
-- when: 2023-12-20T10:42:18Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 13483
+- when: 2023-12-20T10:44:19Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add leave approval workflow tests behind feature flag
-- checksum: 82a6a1b6dc408cd91cb28f993cae25f20d58d48d9b9eaa1f26848f2a641e7a94
+- kind: feat
+- message: feat: Add learning path composition after incident review
+- checksum: 36b4d1815f41e04dca839af95c2542bec3d0a48cd459146ee3f6605f7b3adc01
