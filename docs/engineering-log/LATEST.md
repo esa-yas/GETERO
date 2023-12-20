@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13495
-- when: 2023-12-20T15:56:48Z
+- commit_index: 13496
+- when: 2023-12-20T16:45:12Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Optimize customer search query performance
-- checksum: c500d01462cb8ec410c498687f08cffbd8d1d730c31b2a0a9d99f78d963127c6
+- kind: chore
+- message: chore: Refresh seed data for demo organization with better error codes
+- checksum: 1191100b4620170fece3a3a63ab047870fe436da4c81920dcbb80e2483ce119e
