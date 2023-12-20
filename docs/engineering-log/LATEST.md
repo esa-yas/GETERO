@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13477
-- when: 2023-12-20T08:50:18Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 13478
+- when: 2023-12-20T08:56:21Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: refactor
-- message: Normalize list DTO mappers across modules behind feature flag
-- checksum: e688c10c385757a6be34d2a92eb92b8298a28ca6cf8680b01598428b1c114d09
+- kind: fix
+- message: fix: Fix race condition in notification queue behind feature flag
+- checksum: fc376ab6af76a9e4603a64e62e0b8475176914570532ae90001b30e08862f19e

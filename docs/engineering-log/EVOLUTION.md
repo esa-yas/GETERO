@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13477 / 37897
+Progress: 13478 / 37897
 
-- `2023-12-19T07:31:49Z` — **Riley Brooks**: Fix exam attempt score rounding (#5438)
 - `2023-12-19T08:36:20Z` — **Hannah Lind**: Add API key management for integrations in API gateway
 - `2023-12-19T09:21:37Z` — **Marcus Webb**: Fix soft-deleted customers appearing in search
 - `2023-12-19T09:28:18Z` — **Riley Brooks**: feat: Add leave request approval workflow in API gateway
@@ -44,3 +43,4 @@ Progress: 13477 / 37897
 - `2023-12-20T07:52:55Z` — **Noah Okonkwo**: Fix attendance timezone boundary
 - `2023-12-20T08:03:55Z` — **Riley Brooks**: fix: Fix CRM search pagination total count
 - `2023-12-20T08:50:18Z` — **Grace Osei**: Normalize list DTO mappers across modules behind feature flag
+- `2023-12-20T08:56:21Z` — **Noah Okonkwo**: fix: Fix race condition in notification queue behind feature flag
