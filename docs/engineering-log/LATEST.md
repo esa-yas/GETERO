@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13497
-- when: 2023-12-20T17:33:43Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 13498
+- when: 2023-12-20T18:38:55Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Batch notification inserts for burst events
-- checksum: d72aa9a9344fe200d036e6854d282284736d208fb3164c8847b4dab95d00c2d7
+- kind: docs
+- message: docs: Add HR leave policy configuration guide
+- checksum: f8c1eb17f6a2d80eadd1faefa5aba1d77bfc334c24f13e81724a3cfb93ef37bb

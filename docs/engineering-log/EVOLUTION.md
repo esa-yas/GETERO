@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13497 / 37897
+Progress: 13498 / 37897
 
-- `2023-12-19T18:01:35Z` — **Leo Petrov**: fix: Fix attendance timezone boundary
 - `2023-12-19T18:02:59Z` — **Kai Nakamura**: chore: Update React Query defaults for stale times behind feature flag
 - `2023-12-19T18:53:53Z` — **Leo Petrov**: feat: Add skills taxonomy and employee skills
 - `2023-12-19T19:32:17Z` — **Amira Hassan**: Optimize customer search query performance for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 13497 / 37897
 - `2023-12-20T15:56:48Z` — **Theo Martin**: perf: Optimize customer search query performance
 - `2023-12-20T16:45:12Z` — **Theo Martin**: chore: Refresh seed data for demo organization with better error codes
 - `2023-12-20T17:33:43Z` — **Priya Nair**: perf: Batch notification inserts for burst events
+- `2023-12-20T18:38:55Z` — **Sofia Park**: docs: Add HR leave policy configuration guide
