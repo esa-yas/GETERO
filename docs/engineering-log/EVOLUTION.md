@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13489 / 37897
+Progress: 13490 / 37897
 
-- `2023-12-19T12:12:02Z` — **Hannah Lind**: docs: Expand roadmap for education module epics after incident review
 - `2023-12-19T14:00:23Z` — **Hannah Lind**: security: Audit log permission grant/revoke events
 - `2023-12-19T14:28:43Z` — **Diego Alvarez**: feat: Add assignment submission flow for multi-tenant path
 - `2023-12-19T15:27:24Z` — **Jonah Blake**: Add project and task domain models behind feature flag
@@ -44,3 +43,4 @@ Progress: 13489 / 37897
 - `2023-12-20T13:17:05Z` — **Theo Martin**: Add employee profile linked to users
 - `2023-12-20T14:15:44Z` — **Elena Rossi**: chore: Update React Query defaults for stale times
 - `2023-12-20T14:29:20Z` — **Priya Nair**: refactor: Simplify LMS progress calculation pipeline across packages
+- `2023-12-20T14:53:35Z` — **Diego Alvarez**: feat: Add exam and question bank models
