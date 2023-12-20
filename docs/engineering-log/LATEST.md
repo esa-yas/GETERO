@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13471
-- when: 2023-12-19T23:13:00Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 13472
+- when: 2023-12-20T03:51:44Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add integration tests for lead conversion with better error codes
-- checksum: 4b684fef6a8a6f75e8b038d71f45485c40061b2082654e52e448804221d08202
+- kind: perf
+- message: Batch notification inserts for burst events with better error codes
+- checksum: ed2bf2387d2a9b1420aea63f0cb98490263dcae1b24dedf020d389ea544496b8
