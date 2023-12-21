@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13539 / 37897
+Progress: 13540 / 37897
 
-- `2023-12-20T20:17:38Z` — **Diego Alvarez**: fix: Fix CRM search pagination total count (#5500)
 - `2023-12-21T01:14:47Z` — **Sofia Park**: feat: Add LMS course and lesson schema with better error codes
 - `2023-12-21T01:52:31Z` — **Sofia Park**: feat: Add sprint planning entities
 - `2023-12-21T02:02:30Z` — **Hannah Lind**: Restrict role assignment to org admins for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 13539 / 37897
 - `2023-12-21T20:28:38Z` — **Kai Nakamura**: Reorganize Fastify plugin registration order in API gateway
 - `2023-12-21T20:49:20Z` — **Ava Chen**: feat: Add LMS course and lesson schema across packages
 - `2023-12-21T20:55:08Z` — **Jonah Blake**: feat: Add LMS course and lesson schema with better error codes
+- `2023-12-21T22:41:51Z` — **Jonah Blake**: Split HR module into attendance and leave services
