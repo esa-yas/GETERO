@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13538
-- when: 2023-12-21T20:49:20Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 13539
+- when: 2023-12-21T20:55:08Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add LMS course and lesson schema across packages
-- checksum: ef642867fd41b93bc5907b4122aff23bec288d4563b00e29aa38fd232c59f831
+- message: feat: Add LMS course and lesson schema with better error codes
+- checksum: 6e12dfc293f4b10162c599a7ccfb6d4e0b758dd11e83e847a418dab4b40e685a
