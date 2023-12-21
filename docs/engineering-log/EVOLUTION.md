@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13503 / 37897
+Progress: 13504 / 37897
 
-- `2023-12-19T20:19:48Z` — **Noah Okonkwo**: Reorganize Fastify plugin registration order
 - `2023-12-19T20:36:29Z` — **Priya Nair**: Simplify LMS progress calculation pipeline in API gateway
 - `2023-12-19T20:43:06Z` — **Sofia Park**: fix: Fix leave balance double-decrement
 - `2023-12-19T21:23:46Z` — **Amira Hassan**: Add lesson progress tracking
@@ -44,3 +43,4 @@ Progress: 13503 / 37897
 - `2023-12-21T01:14:47Z` — **Sofia Park**: feat: Add LMS course and lesson schema with better error codes
 - `2023-12-21T01:52:31Z` — **Sofia Park**: feat: Add sprint planning entities
 - `2023-12-21T02:02:30Z` — **Hannah Lind**: Restrict role assignment to org admins for multi-tenant path
+- `2023-12-21T04:40:50Z` — **Leo Petrov**: chore: Update React Query defaults for stale times across packages

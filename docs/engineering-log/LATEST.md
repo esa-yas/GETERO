@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13503
-- when: 2023-12-21T02:02:30Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 13504
+- when: 2023-12-21T04:40:50Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: security
-- message: Restrict role assignment to org admins for multi-tenant path
-- checksum: f158733ff8ec709022b3132e3d85c53040d12a47154ee6e1e750ac6958690f20
+- kind: chore
+- message: chore: Update React Query defaults for stale times across packages
+- checksum: 27a8f6f40b7972d017a1575066c9425e72a8e828f4e0a34779180bb0a55ea68e
