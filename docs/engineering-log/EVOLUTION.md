@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13536 / 37897
+Progress: 13537 / 37897
 
-- `2023-12-20T17:33:43Z` — **Priya Nair**: perf: Batch notification inserts for burst events
 - `2023-12-20T18:38:55Z` — **Sofia Park**: docs: Add HR leave policy configuration guide
 - `2023-12-20T18:54:03Z` — **Elena Rossi**: feat: Add learning path composition
 - `2023-12-20T20:17:38Z` — **Diego Alvarez**: fix: Fix CRM search pagination total count (#5500)
@@ -44,3 +43,4 @@ Progress: 13536 / 37897
 - `2023-12-21T18:49:29Z` — **Priya Nair**: docs: Document LMS certificate generation rules
 - `2023-12-21T18:50:36Z` — **Noah Okonkwo**: chore: Align ESLint rules across packages behind feature flag
 - `2023-12-21T19:38:52Z` — **Kai Nakamura**: security: Audit log permission grant/revoke events
+- `2023-12-21T20:28:38Z` — **Kai Nakamura**: Reorganize Fastify plugin registration order in API gateway
