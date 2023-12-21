@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13504
-- when: 2023-12-21T04:40:50Z
+- commit_index: 13505
+- when: 2023-12-21T05:24:52Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Update React Query defaults for stale times across packages
-- checksum: 27a8f6f40b7972d017a1575066c9425e72a8e828f4e0a34779180bb0a55ea68e
+- kind: security
+- message: Audit log permission grant/revoke events across packages
+- checksum: 6fd5eff6cf96bf657fcecfa1d2022aa49ca3fbd11ab99575c700aa44a8646d83
