@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13524
-- when: 2023-12-21T14:56:56Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 13525
+- when: 2023-12-21T15:00:12Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Simplify LMS progress calculation pipeline
-- checksum: 7d899d7638b8b5550391644ebc57784213eb4cef0f49d30631c73cb5c11cd35b
+- kind: feat
+- message: feat: Add notification center scaffolding
+- checksum: b908571759456ff94659dc2008d1f363d1b997d978ef5362124553910b828ebf
