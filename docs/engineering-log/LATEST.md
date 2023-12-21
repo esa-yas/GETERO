@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13534
-- when: 2023-12-21T18:49:29Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 13535
+- when: 2023-12-21T18:50:36Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Document LMS certificate generation rules
-- checksum: 0f43fa1fa225094409f0e4992d257866370b5169ca0b937a0172482391ad0bce
+- kind: chore
+- message: chore: Align ESLint rules across packages behind feature flag
+- checksum: c29c59efb9a8a39c7dfa0f453af5a18f2fa309e2a1e5f1d62791d725d49a8bbc
