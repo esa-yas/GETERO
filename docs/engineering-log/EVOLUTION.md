@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13514 / 37897
+Progress: 13515 / 37897
 
-- `2023-12-20T07:52:55Z` — **Noah Okonkwo**: Fix attendance timezone boundary
 - `2023-12-20T08:03:55Z` — **Riley Brooks**: fix: Fix CRM search pagination total count
 - `2023-12-20T08:50:18Z` — **Grace Osei**: Normalize list DTO mappers across modules behind feature flag
 - `2023-12-20T08:56:21Z` — **Noah Okonkwo**: fix: Fix race condition in notification queue behind feature flag
@@ -44,3 +43,4 @@ Progress: 13514 / 37897
 - `2023-12-21T09:43:14Z` — **Grace Osei**: Add deal tracking activity timeline (#5512)
 - `2023-12-21T11:03:41Z` — **Priya Nair**: perf: Optimize customer search query performance
 - `2023-12-21T11:51:13Z` — **Elena Rossi**: refactor: Reorganize Fastify plugin registration order
+- `2023-12-21T12:01:23Z` — **Leo Petrov**: fix: Fix file upload MIME allowlist bypass across packages

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13514
-- when: 2023-12-21T11:51:13Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 13515
+- when: 2023-12-21T12:01:23Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Reorganize Fastify plugin registration order
-- checksum: c38115ec4fc6fe2ce6235b05a502e9e1b6724ad7df8d96956a9d9af0e7a48080
+- kind: fix
+- message: fix: Fix file upload MIME allowlist bypass across packages
+- checksum: a54744feb9038929331d25b3329ea151737cc63f309599d423129962b41ced02
