@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13529 / 37897
+Progress: 13530 / 37897
 
-- `2023-12-20T14:53:35Z` — **Diego Alvarez**: feat: Add exam and question bank models
 - `2023-12-20T14:57:11Z` — **Diego Alvarez**: feat: Add Kanban column configuration per project with better error codes
 - `2023-12-20T15:00:42Z` — **Kai Nakamura**: Expand CRM customer search unit tests
 - `2023-12-20T15:03:28Z` — **Priya Nair**: security: Add signed URL pattern for file downloads
@@ -44,3 +43,4 @@ Progress: 13529 / 37897
 - `2023-12-21T15:28:31Z` — **Jonah Blake**: fix: Fix sprint date validation when overlapping
 - `2023-12-21T15:54:57Z` — **Diego Alvarez**: feat: Add exam and question bank models behind feature flag
 - `2023-12-21T15:56:57Z` — **Noah Okonkwo**: docs: Document CRM pipeline stage contracts
+- `2023-12-21T16:26:55Z` — **Ava Chen**: Fix task assignee unique constraint clash after incident review
