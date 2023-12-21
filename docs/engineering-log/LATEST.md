@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13535
-- when: 2023-12-21T18:50:36Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 13536
+- when: 2023-12-21T19:38:52Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Align ESLint rules across packages behind feature flag
-- checksum: c29c59efb9a8a39c7dfa0f453af5a18f2fa309e2a1e5f1d62791d725d49a8bbc
+- kind: security
+- message: security: Audit log permission grant/revoke events
+- checksum: e6069d36d75476c8594e0324ac209f912e149512637fbfb9de4e9768dd8ddfbb
