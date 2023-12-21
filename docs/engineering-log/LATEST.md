@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13520
-- when: 2023-12-21T13:17:23Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 13521
+- when: 2023-12-21T13:33:11Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
 - kind: fix
-- message: fix: Fix race condition in notification queue behind feature flag
-- checksum: b246f738a9d885538a5cea93e379dd0965a415e477b1cbc820ac3aa42ea9bd47
+- message: Fix CRM search pagination total count
+- checksum: 112f911d915aa4341197336310dc726c5b9d76bcabb1c10046871b06cf2a840c
