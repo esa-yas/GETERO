@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13527 / 37897
+Progress: 13528 / 37897
 
-- `2023-12-20T14:15:44Z` — **Elena Rossi**: chore: Update React Query defaults for stale times
 - `2023-12-20T14:29:20Z` — **Priya Nair**: refactor: Simplify LMS progress calculation pipeline across packages
 - `2023-12-20T14:53:35Z` — **Diego Alvarez**: feat: Add exam and question bank models
 - `2023-12-20T14:57:11Z` — **Diego Alvarez**: feat: Add Kanban column configuration per project with better error codes
@@ -44,3 +43,4 @@ Progress: 13527 / 37897
 - `2023-12-21T15:00:12Z` — **Jonah Blake**: feat: Add notification center scaffolding
 - `2023-12-21T15:22:36Z` — **Marcus Webb**: Add LMS course and lesson schema with better error codes
 - `2023-12-21T15:28:31Z` — **Jonah Blake**: fix: Fix sprint date validation when overlapping
+- `2023-12-21T15:54:57Z` — **Diego Alvarez**: feat: Add exam and question bank models behind feature flag

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13527
-- when: 2023-12-21T15:28:31Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 13528
+- when: 2023-12-21T15:54:57Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix sprint date validation when overlapping
-- checksum: b43210eb21e8a951d5b89241d9fb738eacf35a4f7967d3af60dfd7680fbaa3cc
+- kind: feat
+- message: feat: Add exam and question bank models behind feature flag
+- checksum: e5bc40fdad29b76eebdfa324191002ae4a2c2653729a460228e501ff8e98c225
