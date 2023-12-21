@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13519 / 37897
+Progress: 13520 / 37897
 
-- `2023-12-20T09:21:39Z` — **Elena Rossi**: test: Add leave approval workflow tests across packages
 - `2023-12-20T09:25:11Z` — **Grace Osei**: fix: Fix soft-deleted customers appearing in search after incident review
 - `2023-12-20T10:42:18Z` — **Theo Martin**: test: Add leave approval workflow tests behind feature flag
 - `2023-12-20T10:44:19Z` — **Sofia Park**: feat: Add learning path composition after incident review
@@ -44,3 +43,4 @@ Progress: 13519 / 37897
 - `2023-12-21T12:32:33Z` — **Hannah Lind**: feat: Add API key management for integrations across packages
 - `2023-12-21T12:32:35Z` — **Noah Okonkwo**: fix: Fix pipeline stage reorder off-by-one behind feature flag
 - `2023-12-21T12:35:19Z` — **Grace Osei**: refactor: Refactor CRM repositories for tenant scoping in API gateway
+- `2023-12-21T13:17:23Z` — **Grace Osei**: fix: Fix race condition in notification queue behind feature flag
