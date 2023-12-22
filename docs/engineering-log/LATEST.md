@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13560
-- when: 2023-12-22T19:00:24Z
+- commit_index: 13561
+- when: 2023-12-22T19:17:25Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Document LMS certificate generation rules with better error codes
-- checksum: 36baa8e584d6f58358dc583c51c4ed63c7c371d931d1ed129cf93fb3c42bc689
+- kind: fix
+- message: Fix race condition in notification queue
+- checksum: 140318cb039f79c59f7f736a6bcf0361a05bf485eedf3bca721fff7fef78c0bb
