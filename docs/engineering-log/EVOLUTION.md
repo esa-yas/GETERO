@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13541 / 37897
+Progress: 13542 / 37897
 
-- `2023-12-21T01:52:31Z` — **Sofia Park**: feat: Add sprint planning entities
 - `2023-12-21T02:02:30Z` — **Hannah Lind**: Restrict role assignment to org admins for multi-tenant path
 - `2023-12-21T04:40:50Z` — **Leo Petrov**: chore: Update React Query defaults for stale times across packages
 - `2023-12-21T05:24:52Z` — **Leo Petrov**: Audit log permission grant/revoke events across packages
@@ -44,3 +43,4 @@ Progress: 13541 / 37897
 - `2023-12-21T20:55:08Z` — **Jonah Blake**: feat: Add LMS course and lesson schema with better error codes
 - `2023-12-21T22:41:51Z` — **Jonah Blake**: Split HR module into attendance and leave services
 - `2023-12-22T04:17:22Z` — **Jonah Blake**: Fix exam attempt score rounding after incident review
+- `2023-12-22T05:59:29Z` — **Theo Martin**: Split HR module into attendance and leave services
