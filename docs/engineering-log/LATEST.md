@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13563
-- when: 2023-12-22T19:28:16Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 13564
+- when: 2023-12-22T19:38:48Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
 - kind: fix
-- message: Fix pipeline stage reorder off-by-one behind feature flag
-- checksum: 1419a87e7a5801d71edde189564f33f7774007ada844ad64c9f658e476b3f0f8
+- message: fix: Fix soft-deleted customers appearing in search
+- checksum: 19e5e02d34fe79bb759cea7b81f0c29812a90ab13557067eafa7cdc6ed3848a8
