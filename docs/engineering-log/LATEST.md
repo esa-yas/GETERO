@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13547
-- when: 2023-12-22T08:13:22Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 13548
+- when: 2023-12-22T10:52:21Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: chore
-- message: Align ESLint rules across packages
-- checksum: dab0dac7b0cc9b08e0c21887a3b84fe26eef4d2597db5b302e20396639d44980
+- kind: feat
+- message: Add LMS course and lesson schema
+- checksum: 866bf25d9b5fe943df5456fcd340dc77a5f29b0b4dd45fe69805bf9f7c06cc7c
