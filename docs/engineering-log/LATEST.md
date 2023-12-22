@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13548
-- when: 2023-12-22T10:52:21Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 13549
+- when: 2023-12-22T10:55:32Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: feat
-- message: Add LMS course and lesson schema
-- checksum: 866bf25d9b5fe943df5456fcd340dc77a5f29b0b4dd45fe69805bf9f7c06cc7c
+- kind: fix
+- message: Fix attendance timezone boundary (#5549)
+- checksum: 41af745661b35947fe831ce8ca1742861b3da9656a80325cb5c0f7efcbae97f7
