@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13559 / 37897
+Progress: 13560 / 37897
 
-- `2023-12-21T13:17:23Z` — **Grace Osei**: fix: Fix race condition in notification queue behind feature flag
 - `2023-12-21T13:33:11Z` — **Jonah Blake**: Fix CRM search pagination total count
 - `2023-12-21T14:31:25Z` — **Marcus Webb**: Batch notification inserts for burst events
 - `2023-12-21T14:39:19Z` — **Grace Osei**: test: Add leave approval workflow tests after incident review
@@ -44,3 +43,4 @@ Progress: 13559 / 37897
 - `2023-12-22T16:06:12Z` — **Amira Hassan**: Expand CRM customer search unit tests in API gateway
 - `2023-12-22T16:28:10Z` — **Diego Alvarez**: test: Add course enrollment integration coverage behind feature flag
 - `2023-12-22T16:39:03Z` — **Priya Nair**: security: Audit log permission grant/revoke events
+- `2023-12-22T19:00:24Z` — **Theo Martin**: docs: Document LMS certificate generation rules with better error codes
