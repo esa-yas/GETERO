@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13566
-- when: 2023-12-22T20:34:51Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 13567
+- when: 2023-12-22T23:35:55Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix exam attempt score rounding (#5566)
-- checksum: 721a494d8a31a743a5440836ee8d763a5a50a94660afefa4db232e6c56598122
+- kind: security
+- message: Audit log permission grant/revoke events behind feature flag
+- checksum: 127d1a00e4de906f8d2b4a69ffcfeec41a5b831a80d00824ee1a5e2dc6e8b832
