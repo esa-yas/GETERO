@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13554
-- when: 2023-12-22T14:58:51Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 13555
+- when: 2023-12-22T15:04:14Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: feat
-- message: Add Kanban column configuration per project behind feature flag
-- checksum: 5165f383215fb84b5b98a1cc5e232295f2576c191da173f64cfb6afa588976d3
+- kind: chore
+- message: Refresh seed data for demo organization
+- checksum: 7c676c17455ff80090e1e23583fd86b3a0fec82b2db404fda95d119877c6fddf

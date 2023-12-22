@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13554 / 37897
+Progress: 13555 / 37897
 
-- `2023-12-21T12:01:23Z` — **Leo Petrov**: fix: Fix file upload MIME allowlist bypass across packages
 - `2023-12-21T12:23:35Z` — **Amira Hassan**: Cache dashboard KPI partial aggregates for multi-tenant path
 - `2023-12-21T12:32:33Z` — **Hannah Lind**: feat: Add API key management for integrations across packages
 - `2023-12-21T12:32:35Z` — **Noah Okonkwo**: fix: Fix pipeline stage reorder off-by-one behind feature flag
@@ -44,3 +43,4 @@ Progress: 13554 / 37897
 - `2023-12-22T12:12:09Z` — **Noah Okonkwo**: security: Audit log permission grant/revoke events across packages
 - `2023-12-22T13:57:16Z` — **Riley Brooks**: docs: Update API docs for project time entries (#5553)
 - `2023-12-22T14:58:51Z` — **Diego Alvarez**: Add Kanban column configuration per project behind feature flag
+- `2023-12-22T15:04:14Z` — **Amira Hassan**: Refresh seed data for demo organization
