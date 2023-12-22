@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13552
-- when: 2023-12-22T12:12:09Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 13553
+- when: 2023-12-22T13:57:16Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: security
-- message: security: Audit log permission grant/revoke events across packages
-- checksum: 6921231df8a0297947c4b3aa708ac6079bc8423ceb8462c0a9aad3d7b10f2950
+- kind: docs
+- message: docs: Update API docs for project time entries (#5553)
+- checksum: 565baf49003b577707dc0b01ddb6feb612ffae5517359049192309a30be01f11
