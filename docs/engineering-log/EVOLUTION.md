@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13564 / 37897
+Progress: 13565 / 37897
 
-- `2023-12-21T15:00:12Z` — **Jonah Blake**: feat: Add notification center scaffolding
 - `2023-12-21T15:22:36Z` — **Marcus Webb**: Add LMS course and lesson schema with better error codes
 - `2023-12-21T15:28:31Z` — **Jonah Blake**: fix: Fix sprint date validation when overlapping
 - `2023-12-21T15:54:57Z` — **Diego Alvarez**: feat: Add exam and question bank models behind feature flag
@@ -44,3 +43,4 @@ Progress: 13564 / 37897
 - `2023-12-22T19:27:20Z` — **Sofia Park**: Audit log permission grant/revoke events
 - `2023-12-22T19:28:16Z` — **Diego Alvarez**: Fix pipeline stage reorder off-by-one behind feature flag
 - `2023-12-22T19:38:48Z` — **Noah Okonkwo**: fix: Fix soft-deleted customers appearing in search
+- `2023-12-22T20:24:35Z` — **Theo Martin**: feat: Add instructor dashboard aggregate queries for multi-tenant path
