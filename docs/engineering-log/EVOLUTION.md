@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13562 / 37897
+Progress: 13563 / 37897
 
-- `2023-12-21T14:39:19Z` — **Grace Osei**: test: Add leave approval workflow tests after incident review
 - `2023-12-21T14:56:56Z` — **Priya Nair**: refactor: Simplify LMS progress calculation pipeline
 - `2023-12-21T15:00:12Z` — **Jonah Blake**: feat: Add notification center scaffolding
 - `2023-12-21T15:22:36Z` — **Marcus Webb**: Add LMS course and lesson schema with better error codes
@@ -44,3 +43,4 @@ Progress: 13562 / 37897
 - `2023-12-22T19:00:24Z` — **Theo Martin**: docs: Document LMS certificate generation rules with better error codes
 - `2023-12-22T19:17:25Z` — **Theo Martin**: Fix race condition in notification queue
 - `2023-12-22T19:27:20Z` — **Sofia Park**: Audit log permission grant/revoke events
+- `2023-12-22T19:28:16Z` — **Diego Alvarez**: Fix pipeline stage reorder off-by-one behind feature flag
