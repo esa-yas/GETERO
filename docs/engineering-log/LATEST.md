@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13557
-- when: 2023-12-22T16:06:12Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 13558
+- when: 2023-12-22T16:28:10Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
 - kind: test
-- message: Expand CRM customer search unit tests in API gateway
-- checksum: 301a9df353cf9da2f9f52dc1aa326a9911ad08fd64e50b22d11207d54cc144fe
+- message: test: Add course enrollment integration coverage behind feature flag
+- checksum: a61f64e4fa535457203079f40fb1a31551021d3b17d42ed23b8e258c3e2c7ef6
