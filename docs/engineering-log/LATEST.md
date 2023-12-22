@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13546
-- when: 2023-12-22T08:03:29Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 13547
+- when: 2023-12-22T08:13:22Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add assignment submission flow behind feature flag
-- checksum: 4a982b7020cd72fbfaaf015bfb44ce334f5ed8dbcc7cf7337b1dab55896a7885
+- kind: chore
+- message: Align ESLint rules across packages
+- checksum: dab0dac7b0cc9b08e0c21887a3b84fe26eef4d2597db5b302e20396639d44980
