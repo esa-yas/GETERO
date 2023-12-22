@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13550
-- when: 2023-12-22T11:54:01Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 13551
+- when: 2023-12-22T12:10:00Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add integration tests for lead conversion after incident review
-- checksum: 9e840e212a1c6dc42c34b64fa21eab3a1b61a03ad30fbaf5cb36480d7e6b128f
+- kind: fix
+- message: Fix course enrollment capacity race with better error codes
+- checksum: 738ae9ecc6f774a3c806855d773bc0cc56787191d2441de26e3ff91ddb71e677
