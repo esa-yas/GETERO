@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13544
-- when: 2023-12-22T07:26:34Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 13545
+- when: 2023-12-22T07:42:58Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: security
-- message: Add signed URL pattern for file downloads
-- checksum: 5cb8ac8d8d78007a1a2d2f2dba31ba4e713927fdb6d385f0fdcb8a96f438c530
+- kind: feat
+- message: feat: Add performance review cycle entities with better error codes
+- checksum: 78ef25e1d182496e880a5a0080ddd12b85969e120bcb64b26026043ce225fb7b
