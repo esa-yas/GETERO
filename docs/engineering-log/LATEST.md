@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13568
-- when: 2023-12-23T01:42:10Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 13569
+- when: 2023-12-23T02:46:28Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix pipeline stage reorder off-by-one
-- checksum: 8bd092a914281d764a608c5b9ac2705a5ced2e7224b70c2fc1c38d7ff5778503
+- kind: feat
+- message: Add API key management for integrations (#5569)
+- checksum: 21cc3fdb25de8e25ebcde87953860d1db834acb40e25abf6275d522639871d2b
