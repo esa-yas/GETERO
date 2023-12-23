@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13575
-- when: 2023-12-23T15:55:07Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 13576
+- when: 2023-12-23T19:05:10Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add project and task domain models
-- checksum: 3e0e19b1293dd77fb4c7521c233f48ddc003293826901967a83fc2798cf8ee00
+- kind: refactor
+- message: Refactor CRM repositories for tenant scoping behind feature flag
+- checksum: 2eaf16c38fa46500a848f8350838283a71b2f51543fd11f13f5a58b23c43d3ea
