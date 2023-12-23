@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13574
-- when: 2023-12-23T15:43:49Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 13575
+- when: 2023-12-23T15:55:07Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Expand roadmap for education module epics
-- checksum: 108b7fc46511bd0ba6a39fde2181a120f319346c6147758c2f380cabfba04054
+- kind: feat
+- message: feat: Add project and task domain models
+- checksum: 3e0e19b1293dd77fb4c7521c233f48ddc003293826901967a83fc2798cf8ee00
