@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13576 / 37897
+Progress: 13577 / 37897
 
-- `2023-12-21T20:28:38Z` — **Kai Nakamura**: Reorganize Fastify plugin registration order in API gateway
 - `2023-12-21T20:49:20Z` — **Ava Chen**: feat: Add LMS course and lesson schema across packages
 - `2023-12-21T20:55:08Z` — **Jonah Blake**: feat: Add LMS course and lesson schema with better error codes
 - `2023-12-21T22:41:51Z` — **Jonah Blake**: Split HR module into attendance and leave services
@@ -44,3 +43,4 @@ Progress: 13576 / 37897
 - `2023-12-23T15:43:49Z` — **Jonah Blake**: docs: Expand roadmap for education module epics
 - `2023-12-23T15:55:07Z` — **Theo Martin**: feat: Add project and task domain models
 - `2023-12-23T19:05:10Z` — **Riley Brooks**: Refactor CRM repositories for tenant scoping behind feature flag
+- `2023-12-23T19:42:24Z` — **Ava Chen**: Add HR leave policy configuration guide (#5577)
