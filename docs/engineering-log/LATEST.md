@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13567
-- when: 2023-12-22T23:35:55Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 13568
+- when: 2023-12-23T01:42:10Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: security
-- message: Audit log permission grant/revoke events behind feature flag
-- checksum: 127d1a00e4de906f8d2b4a69ffcfeec41a5b831a80d00824ee1a5e2dc6e8b832
+- kind: fix
+- message: Fix pipeline stage reorder off-by-one
+- checksum: 8bd092a914281d764a608c5b9ac2705a5ced2e7224b70c2fc1c38d7ff5778503
