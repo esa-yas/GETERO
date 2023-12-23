@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13570
-- when: 2023-12-23T07:50:14Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 13571
+- when: 2023-12-23T07:54:07Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix WebSocket reconnect storm on mobile networks
-- checksum: e3b8aee5ea28fbc7cdebfd7935a2a8f82587e5cd4054473aa894f153dd919592
+- kind: security
+- message: security: Audit log permission grant/revoke events after incident review
+- checksum: 49ff063c5c74b543b80a52c460b4509e9277144a2f69fb5a36e54dec4b911380
