@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13572
-- when: 2023-12-23T08:48:36Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 13573
+- when: 2023-12-23T11:21:10Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix sprint date validation when overlapping behind feature flag
-- checksum: a99136db22eb7261b44a442fb00a104e350c33893bdc19d36b0d3f0e793a668d
+- kind: refactor
+- message: refactor: Split HR module into attendance and leave services for multi-tenant path
+- checksum: 1f9d588a27278ed4ca431be8c058953b6ff90f2af80e46dab26ebd35a5ac257f
