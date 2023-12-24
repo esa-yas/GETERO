@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13577
-- when: 2023-12-23T19:42:24Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 13578
+- when: 2023-12-24T05:31:08Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: docs
-- message: Add HR leave policy configuration guide (#5577)
-- checksum: d966c6769764db5ebdf4254e68b61216a789aa285f6e921154a441c22259b08d
+- kind: feat
+- message: Add CRM customer profile model
+- checksum: 76e9a537f6f7560d3824062a24d57338968020c10eba8990a9ab3ddbcb18c7fd
