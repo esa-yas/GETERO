@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13582
-- when: 2023-12-24T11:01:54Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 13583
+- when: 2023-12-24T13:23:26Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: feat
-- message: Add project and task domain models across packages
-- checksum: caca853f313452e8328afada27a5349d5c3c9bf8fc46bebf7ff444d40f33141d
+- kind: perf
+- message: perf: Improve database indexing strategy for CRM
+- checksum: c9c9a32c166c371c93837f9930579a9f22358f351e9335652431f7810a116d27
