@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13579 / 37897
+Progress: 13580 / 37897
 
-- `2023-12-21T22:41:51Z` — **Jonah Blake**: Split HR module into attendance and leave services
 - `2023-12-22T04:17:22Z` — **Jonah Blake**: Fix exam attempt score rounding after incident review
 - `2023-12-22T05:59:29Z` — **Theo Martin**: Split HR module into attendance and leave services
 - `2023-12-22T07:21:58Z` — **Riley Brooks**: feat: Add time entry logging API with better error codes
@@ -44,3 +43,4 @@ Progress: 13579 / 37897
 - `2023-12-23T19:42:24Z` — **Ava Chen**: Add HR leave policy configuration guide (#5577)
 - `2023-12-24T05:31:08Z` — **Jonah Blake**: Add CRM customer profile model
 - `2023-12-24T07:48:41Z` — **Hannah Lind**: feat: Add time entry logging API (#5579)
+- `2023-12-24T08:31:06Z` — **Sofia Park**: Add leave request approval workflow

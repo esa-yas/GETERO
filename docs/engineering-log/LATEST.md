@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13579
-- when: 2023-12-24T07:48:41Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 13580
+- when: 2023-12-24T08:31:06Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add time entry logging API (#5579)
-- checksum: e5aafac249656063a693779aa456916b5554113a498c17912d9738ac0230336e
+- message: Add leave request approval workflow
+- checksum: eaf57af33abf63fe724b12e17e672b44651f8fff38771b02e1964fb85aef6c51
