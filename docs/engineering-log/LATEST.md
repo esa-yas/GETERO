@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13585
-- when: 2023-12-24T20:49:22Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 13586
+- when: 2023-12-24T23:48:22Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: chore
-- message: Bump Fastify and security-related plugins for multi-tenant path
-- checksum: d6fde77a4a306c7788bcf96d168275f616bb98fd11436b87d5e5bce9689b804e
+- kind: refactor
+- message: refactor: Reorganize Fastify plugin registration order after incident review
+- checksum: 8dcb13c51709a7db2a8a2050cd52e11c386f5042594f169c4e019b05fe0a1336
