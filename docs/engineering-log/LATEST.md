@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13599
-- when: 2023-12-25T10:56:42Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 13600
+- when: 2023-12-25T11:51:52Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add deal tracking activity timeline
-- checksum: e6f782aefc2aaec1ed1cea82a5b0abcc3a38c2ed2e0c85f9156d584a5ddb7bfa
+- kind: chore
+- message: chore: Refresh seed data for demo organization for multi-tenant path
+- checksum: 62ea805da72f09de524fa2606a9e84c0af4621caaa687eac331848032a1a2d64
