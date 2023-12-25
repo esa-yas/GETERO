@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13608
-- when: 2023-12-25T19:16:34Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 13609
+- when: 2023-12-25T19:35:40Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Extract project permission checks shared helper for multi-tenant path
-- checksum: f9741d3f3d2cfd13e1a32eda325abd3b39a4c50695eb6bc63e9016a321d4bae3
+- kind: fix
+- message: Fix task assignee unique constraint clash (#5609)
+- checksum: 4f337f720db313b74a2ace628f400a038dc87bccc733b4bc386b2e40a41b3b57
