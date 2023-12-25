@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13586 / 37897
+Progress: 13587 / 37897
 
-- `2023-12-22T08:13:22Z` — **Noah Okonkwo**: Align ESLint rules across packages
 - `2023-12-22T10:52:21Z` — **Marcus Webb**: Add LMS course and lesson schema
 - `2023-12-22T10:55:32Z` — **Noah Okonkwo**: Fix attendance timezone boundary (#5549)
 - `2023-12-22T11:54:01Z` — **Elena Rossi**: test: Add integration tests for lead conversion after incident review
@@ -44,3 +43,4 @@ Progress: 13586 / 37897
 - `2023-12-24T18:41:04Z` — **Leo Petrov**: Enforce tenant isolation on CRM list endpoints behind feature flag
 - `2023-12-24T20:49:22Z` — **Amira Hassan**: Bump Fastify and security-related plugins for multi-tenant path
 - `2023-12-24T23:48:22Z` — **Sofia Park**: refactor: Reorganize Fastify plugin registration order after incident review
+- `2023-12-25T00:18:04Z` — **Ava Chen**: Expand roadmap for education module epics across packages
