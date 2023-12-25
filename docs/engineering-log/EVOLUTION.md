@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13588 / 37897
+Progress: 13589 / 37897
 
-- `2023-12-22T10:55:32Z` — **Noah Okonkwo**: Fix attendance timezone boundary (#5549)
 - `2023-12-22T11:54:01Z` — **Elena Rossi**: test: Add integration tests for lead conversion after incident review
 - `2023-12-22T12:10:00Z` — **Theo Martin**: Fix course enrollment capacity race with better error codes
 - `2023-12-22T12:12:09Z` — **Noah Okonkwo**: security: Audit log permission grant/revoke events across packages
@@ -44,3 +43,4 @@ Progress: 13588 / 37897
 - `2023-12-24T23:48:22Z` — **Sofia Park**: refactor: Reorganize Fastify plugin registration order after incident review
 - `2023-12-25T00:18:04Z` — **Ava Chen**: Expand roadmap for education module epics across packages
 - `2023-12-25T01:13:49Z` — **Amira Hassan**: test: Expand CRM customer search unit tests
+- `2023-12-25T01:24:37Z` — **Leo Petrov**: Fix sprint date validation when overlapping after incident review
