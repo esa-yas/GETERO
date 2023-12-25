@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13591
-- when: 2023-12-25T03:55:34Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 13592
+- when: 2023-12-25T07:05:36Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: feat
-- message: Add sprint planning entities with better error codes
-- checksum: 95fe159911f11008e34a157b0be7881f136efc1961137e64bface2aefd5c19bd
+- kind: fix
+- message: fix: Fix soft-deleted customers appearing in search
+- checksum: 067d74b8056493886e04aef1cd56e116662220dc23cbb436259b3fba5dc9cbe8
