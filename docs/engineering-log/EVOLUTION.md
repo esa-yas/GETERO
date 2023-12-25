@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13606 / 37897
+Progress: 13607 / 37897
 
-- `2023-12-22T23:35:55Z` — **Elena Rossi**: Audit log permission grant/revoke events behind feature flag
 - `2023-12-23T01:42:10Z` — **Amira Hassan**: Fix pipeline stage reorder off-by-one
 - `2023-12-23T02:46:28Z` — **Kai Nakamura**: Add API key management for integrations (#5569)
 - `2023-12-23T07:50:14Z` — **Sofia Park**: Fix WebSocket reconnect storm on mobile networks
@@ -44,3 +43,4 @@ Progress: 13606 / 37897
 - `2023-12-25T16:57:37Z` — **Priya Nair**: feat: Add employment contract storage model with better error codes
 - `2023-12-25T17:25:34Z` — **Leo Petrov**: Expand CRM customer search unit tests (#5605)
 - `2023-12-25T17:50:56Z` — **Marcus Webb**: Improve database indexing strategy for CRM
+- `2023-12-25T18:41:11Z` — **Marcus Webb**: Fix course enrollment capacity race behind feature flag
