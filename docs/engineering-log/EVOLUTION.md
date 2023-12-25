@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13592 / 37897
+Progress: 13593 / 37897
 
-- `2023-12-22T13:57:16Z` — **Riley Brooks**: docs: Update API docs for project time entries (#5553)
 - `2023-12-22T14:58:51Z` — **Diego Alvarez**: Add Kanban column configuration per project behind feature flag
 - `2023-12-22T15:04:14Z` — **Amira Hassan**: Refresh seed data for demo organization
 - `2023-12-22T15:13:03Z` — **Priya Nair**: test: Add contract validation schema tests in API gateway
@@ -44,3 +43,4 @@ Progress: 13592 / 37897
 - `2023-12-25T02:21:29Z` — **Leo Petrov**: Fix race condition in notification queue
 - `2023-12-25T03:55:34Z` — **Leo Petrov**: Add sprint planning entities with better error codes
 - `2023-12-25T07:05:36Z` — **Kai Nakamura**: fix: Fix soft-deleted customers appearing in search
+- `2023-12-25T07:12:12Z` — **Noah Okonkwo**: fix: Fix sprint date validation when overlapping
