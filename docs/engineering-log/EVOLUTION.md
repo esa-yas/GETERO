@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13602 / 37897
+Progress: 13603 / 37897
 
-- `2023-12-22T19:28:16Z` — **Diego Alvarez**: Fix pipeline stage reorder off-by-one behind feature flag
 - `2023-12-22T19:38:48Z` — **Noah Okonkwo**: fix: Fix soft-deleted customers appearing in search
 - `2023-12-22T20:24:35Z` — **Theo Martin**: feat: Add instructor dashboard aggregate queries for multi-tenant path
 - `2023-12-22T20:34:51Z` — **Marcus Webb**: fix: Fix exam attempt score rounding (#5566)
@@ -44,3 +43,4 @@ Progress: 13602 / 37897
 - `2023-12-25T11:51:52Z` — **Elena Rossi**: chore: Refresh seed data for demo organization for multi-tenant path
 - `2023-12-25T12:33:57Z` — **Marcus Webb**: security: Validate webhook secret length requirements
 - `2023-12-25T13:43:04Z` — **Diego Alvarez**: Document LMS certificate generation rules
+- `2023-12-25T14:32:46Z` — **Sofia Park**: Fix soft-deleted customers appearing in search
