@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13590 / 37897
+Progress: 13591 / 37897
 
-- `2023-12-22T12:10:00Z` — **Theo Martin**: Fix course enrollment capacity race with better error codes
 - `2023-12-22T12:12:09Z` — **Noah Okonkwo**: security: Audit log permission grant/revoke events across packages
 - `2023-12-22T13:57:16Z` — **Riley Brooks**: docs: Update API docs for project time entries (#5553)
 - `2023-12-22T14:58:51Z` — **Diego Alvarez**: Add Kanban column configuration per project behind feature flag
@@ -44,3 +43,4 @@ Progress: 13590 / 37897
 - `2023-12-25T01:13:49Z` — **Amira Hassan**: test: Expand CRM customer search unit tests
 - `2023-12-25T01:24:37Z` — **Leo Petrov**: Fix sprint date validation when overlapping after incident review
 - `2023-12-25T02:21:29Z` — **Leo Petrov**: Fix race condition in notification queue
+- `2023-12-25T03:55:34Z` — **Leo Petrov**: Add sprint planning entities with better error codes
