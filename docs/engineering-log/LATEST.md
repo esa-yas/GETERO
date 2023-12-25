@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13597
-- when: 2023-12-25T08:13:03Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 13598
+- when: 2023-12-25T09:41:52Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: chore
-- message: Upgrade Prisma and regenerate client
-- checksum: d54bc6c484253de78631cc19c9c61cabd307d7aac5e6006e3811ec32fd768af5
+- kind: security
+- message: security: Audit log permission grant/revoke events for multi-tenant path
+- checksum: 6bd86432b35ffdb5b8309cbc5c63e0e290195c7f7630c663d0e0fd3ca234c1ec
