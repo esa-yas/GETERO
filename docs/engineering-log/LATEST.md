@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13616
-- when: 2023-12-26T07:37:36Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 13617
+- when: 2023-12-26T08:26:20Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Optimize customer search query performance (#5616)
-- checksum: 6b111bc4dc974705f0497280278e9265f9221b0cc9e5ddaa0a43cd9be6475a4c
+- kind: fix
+- message: fix: Fix pipeline stage reorder off-by-one
+- checksum: 702307c374c03cbc67a5c11197d1b7831acd0adb617597a72d74971fc884e63c

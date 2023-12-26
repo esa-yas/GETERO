@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13616 / 37897
+Progress: 13617 / 37897
 
-- `2023-12-23T19:42:24Z` — **Ava Chen**: Add HR leave policy configuration guide (#5577)
 - `2023-12-24T05:31:08Z` — **Jonah Blake**: Add CRM customer profile model
 - `2023-12-24T07:48:41Z` — **Hannah Lind**: feat: Add time entry logging API (#5579)
 - `2023-12-24T08:31:06Z` — **Sofia Park**: Add leave request approval workflow
@@ -44,3 +43,4 @@ Progress: 13616 / 37897
 - `2023-12-26T06:11:49Z` — **Diego Alvarez**: refactor: Split HR module into attendance and leave services
 - `2023-12-26T07:07:53Z` — **Kai Nakamura**: Add integration tests for lead conversion (#5615)
 - `2023-12-26T07:37:36Z` — **Grace Osei**: perf: Optimize customer search query performance (#5616)
+- `2023-12-26T08:26:20Z` — **Marcus Webb**: fix: Fix pipeline stage reorder off-by-one
