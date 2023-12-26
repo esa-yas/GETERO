@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13626
-- when: 2023-12-26T13:28:54Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 13627
+- when: 2023-12-26T15:52:56Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: docs
-- message: Update API docs for project time entries
-- checksum: ca4a0d4e628098aa02c670660c74a8a284b591e45d78c0282e82b5e2a70c0c5e
+- kind: chore
+- message: chore: Update React Query defaults for stale times
+- checksum: fbeecd8bff574a2fa0fcec288ddeb813b29727385cb5cd8d738026acb7c3bd50
