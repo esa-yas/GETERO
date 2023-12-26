@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13619
-- when: 2023-12-26T09:21:09Z
+- commit_index: 13620
+- when: 2023-12-26T10:14:10Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: security
-- message: Restrict role assignment to org admins
-- checksum: 84e27c09cf3586ed1fcefa8dbf94e9c8a08861cb2ef45a9f456501b5bebd8240
+- kind: feat
+- message: feat: Add exam and question bank models
+- checksum: a2ae12d9ac864a18582f73102fde78546080b84d2f551b702c0f9b61be42cfe7
