@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13632
-- when: 2023-12-26T19:04:52Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 13633
+- when: 2023-12-26T19:43:09Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
 - kind: refactor
-- message: Refactor CRM repositories for tenant scoping
-- checksum: 84a40d55fd46d40aa9dc635a11d862835a1caf0d3c4df703c6c3cd551c12cdc7
+- message: refactor: Split HR module into attendance and leave services across packages
+- checksum: c3411265f1e32b23733f99092039c9a86195ed59181cda43275386cb89fa2463

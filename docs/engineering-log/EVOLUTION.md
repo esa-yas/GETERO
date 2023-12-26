@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13632 / 37897
+Progress: 13633 / 37897
 
-- `2023-12-25T07:12:12Z` — **Noah Okonkwo**: fix: Fix sprint date validation when overlapping
 - `2023-12-25T07:25:13Z` — **Priya Nair**: refactor: Split HR module into attendance and leave services for multi-tenant path
 - `2023-12-25T08:02:11Z` — **Noah Okonkwo**: Reorganize Fastify plugin registration order behind feature flag
 - `2023-12-25T08:11:30Z` — **Priya Nair**: security: Audit log permission grant/revoke events across packages
@@ -44,3 +43,4 @@ Progress: 13632 / 37897
 - `2023-12-26T17:58:04Z` — **Grace Osei**: perf: Optimize customer search query performance with better error codes
 - `2023-12-26T18:09:57Z` — **Noah Okonkwo**: Add CRM customer profile model behind feature flag
 - `2023-12-26T19:04:52Z` — **Kai Nakamura**: Refactor CRM repositories for tenant scoping
+- `2023-12-26T19:43:09Z` — **Ava Chen**: refactor: Split HR module into attendance and leave services across packages
