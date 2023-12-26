@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13630
-- when: 2023-12-26T17:58:04Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 13631
+- when: 2023-12-26T18:09:57Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Optimize customer search query performance with better error codes
-- checksum: a00b5e9601f9e10d64b1bd6278e89214b289ab0cab369b81cc4ad8f5d2ef693b
+- kind: feat
+- message: Add CRM customer profile model behind feature flag
+- checksum: 6b8b9bf127e3c8f2e4abffb3bc645a6606f00b661e0679251d12816d27556b3c
