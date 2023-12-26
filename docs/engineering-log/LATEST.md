@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13620
-- when: 2023-12-26T10:14:10Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 13621
+- when: 2023-12-26T10:16:36Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add exam and question bank models
-- checksum: a2ae12d9ac864a18582f73102fde78546080b84d2f551b702c0f9b61be42cfe7
+- kind: test
+- message: Add integration tests for lead conversion in API gateway
+- checksum: ab55b59dd85a7ed9a859584987a44488f17d7c69529dbbc0d12e2a59109a46f7

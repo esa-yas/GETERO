@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13620 / 37897
+Progress: 13621 / 37897
 
-- `2023-12-24T08:56:13Z` — **Sofia Park**: Add instructor dashboard aggregate queries
 - `2023-12-24T11:01:54Z` — **Sofia Park**: Add project and task domain models across packages
 - `2023-12-24T13:23:26Z` — **Ava Chen**: perf: Improve database indexing strategy for CRM
 - `2023-12-24T18:41:04Z` — **Leo Petrov**: Enforce tenant isolation on CRM list endpoints behind feature flag
@@ -44,3 +43,4 @@ Progress: 13620 / 37897
 - `2023-12-26T08:27:11Z` — **Noah Okonkwo**: Fix race condition in notification queue (#5618)
 - `2023-12-26T09:21:09Z` — **Grace Osei**: Restrict role assignment to org admins
 - `2023-12-26T10:14:10Z` — **Grace Osei**: feat: Add exam and question bank models
+- `2023-12-26T10:16:36Z` — **Priya Nair**: Add integration tests for lead conversion in API gateway
