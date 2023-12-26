@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13627 / 37897
+Progress: 13628 / 37897
 
-- `2023-12-25T01:13:49Z` — **Amira Hassan**: test: Expand CRM customer search unit tests
 - `2023-12-25T01:24:37Z` — **Leo Petrov**: Fix sprint date validation when overlapping after incident review
 - `2023-12-25T02:21:29Z` — **Leo Petrov**: Fix race condition in notification queue
 - `2023-12-25T03:55:34Z` — **Leo Petrov**: Add sprint planning entities with better error codes
@@ -44,3 +43,4 @@ Progress: 13627 / 37897
 - `2023-12-26T13:20:40Z` — **Amira Hassan**: fix: Fix course enrollment capacity race
 - `2023-12-26T13:28:54Z` — **Theo Martin**: Update API docs for project time entries
 - `2023-12-26T15:52:56Z` — **Riley Brooks**: chore: Update React Query defaults for stale times
+- `2023-12-26T16:11:14Z` — **Jonah Blake**: Fix sprint date validation when overlapping across packages

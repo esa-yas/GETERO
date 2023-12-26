@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13627
-- when: 2023-12-26T15:52:56Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 13628
+- when: 2023-12-26T16:11:14Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Update React Query defaults for stale times
-- checksum: fbeecd8bff574a2fa0fcec288ddeb813b29727385cb5cd8d738026acb7c3bd50
+- kind: fix
+- message: Fix sprint date validation when overlapping across packages
+- checksum: 8a6e348e292f4f6f8a186903eaf9e98ba92373166e119ce160b1fce0d6312a3b
