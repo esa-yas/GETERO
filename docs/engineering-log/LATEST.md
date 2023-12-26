@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13635
-- when: 2023-12-26T20:00:13Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 13636
+- when: 2023-12-26T20:13:03Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add customer communication history notes for multi-tenant path
-- checksum: 9a283bb4d5f854c66e5bb47083776e5b1ec6aca3b6f643524ec0f5c5f246ba33
+- kind: security
+- message: security: Audit log permission grant/revoke events behind feature flag
+- checksum: 8e8fa9e702c7bb734ca0bb20e7436ba64b368c755809ab47ba280df829a5acf8
