@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13640
-- when: 2023-12-26T23:15:17Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 13641
+- when: 2023-12-26T23:53:37Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: docs
-- message: Document CRM pipeline stage contracts (#5640)
-- checksum: 6e4cc8b6a4497fbb58e4562a36df794ff0598fbec639fff8b2edc3fd4800c119
+- kind: fix
+- message: fix: Fix WebSocket reconnect storm on mobile networks
+- checksum: 76beb7783976f71b5f20d8b3ca15c6c091ffb4ab03ae91ee38c3566aa21d6f62
