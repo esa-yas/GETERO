@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13631
-- when: 2023-12-26T18:09:57Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 13632
+- when: 2023-12-26T19:04:52Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: feat
-- message: Add CRM customer profile model behind feature flag
-- checksum: 6b8b9bf127e3c8f2e4abffb3bc645a6606f00b661e0679251d12816d27556b3c
+- kind: refactor
+- message: Refactor CRM repositories for tenant scoping
+- checksum: 84a40d55fd46d40aa9dc635a11d862835a1caf0d3c4df703c6c3cd551c12cdc7
