@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13624 / 37897
+Progress: 13625 / 37897
 
-- `2023-12-24T20:49:22Z` — **Amira Hassan**: Bump Fastify and security-related plugins for multi-tenant path
 - `2023-12-24T23:48:22Z` — **Sofia Park**: refactor: Reorganize Fastify plugin registration order after incident review
 - `2023-12-25T00:18:04Z` — **Ava Chen**: Expand roadmap for education module epics across packages
 - `2023-12-25T01:13:49Z` — **Amira Hassan**: test: Expand CRM customer search unit tests
@@ -44,3 +43,4 @@ Progress: 13624 / 37897
 - `2023-12-26T10:19:45Z` — **Noah Okonkwo**: Add HR leave policy configuration guide
 - `2023-12-26T11:00:12Z` — **Marcus Webb**: feat: Add notification center scaffolding
 - `2023-12-26T13:10:11Z` — **Grace Osei**: Add notification center scaffolding behind feature flag
+- `2023-12-26T13:20:40Z` — **Amira Hassan**: fix: Fix course enrollment capacity race
