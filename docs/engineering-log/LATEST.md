@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13614
-- when: 2023-12-26T06:11:49Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 13615
+- when: 2023-12-26T07:07:53Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Split HR module into attendance and leave services
-- checksum: 3b308e388366bf28283c5fd50cb28dc1011ee8eb640730b9e6040dd3dad68520
+- kind: test
+- message: Add integration tests for lead conversion (#5615)
+- checksum: ae53516064b5128f6fa6ae2afbd1ec197e169b355b6ae362328caebe668c6a88
