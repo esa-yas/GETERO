@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13613
-- when: 2023-12-26T05:09:02Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 13614
+- when: 2023-12-26T06:11:49Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix course enrollment capacity race after incident review
-- checksum: 5bac0bde1efca09b1f8a9ad161e67a031abd5bbcdb35c9aab874701fd1429120
+- kind: refactor
+- message: refactor: Split HR module into attendance and leave services
+- checksum: 3b308e388366bf28283c5fd50cb28dc1011ee8eb640730b9e6040dd3dad68520

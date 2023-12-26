@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13613 / 37897
+Progress: 13614 / 37897
 
-- `2023-12-23T15:43:49Z` — **Jonah Blake**: docs: Expand roadmap for education module epics
 - `2023-12-23T15:55:07Z` — **Theo Martin**: feat: Add project and task domain models
 - `2023-12-23T19:05:10Z` — **Riley Brooks**: Refactor CRM repositories for tenant scoping behind feature flag
 - `2023-12-23T19:42:24Z` — **Ava Chen**: Add HR leave policy configuration guide (#5577)
@@ -44,3 +43,4 @@ Progress: 13613 / 37897
 - `2023-12-25T20:15:30Z` — **Hannah Lind**: Simplify LMS progress calculation pipeline (#5611)
 - `2023-12-26T03:20:01Z` — **Diego Alvarez**: feat: Add certificate issuance records
 - `2023-12-26T05:09:02Z` — **Priya Nair**: Fix course enrollment capacity race after incident review
+- `2023-12-26T06:11:49Z` — **Diego Alvarez**: refactor: Split HR module into attendance and leave services
