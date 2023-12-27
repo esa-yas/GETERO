@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13663
-- when: 2023-12-27T16:21:58Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 13664
+- when: 2023-12-27T16:25:44Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Document LMS certificate generation rules with better error codes
-- checksum: 85ce7626eea7c86be036a374e743794d79a2596f9a3394983137e481414b7297
+- kind: feat
+- message: feat: Add lead capture and qualification workflow for multi-tenant path
+- checksum: 9cc23c85eb1a5a2c08db9ab3044501e3ee317f56e5f90e619469e5e65089d831
