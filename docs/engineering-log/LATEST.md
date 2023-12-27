@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13648
-- when: 2023-12-27T07:56:40Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 13649
+- when: 2023-12-27T07:59:58Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: perf
-- message: Add covering indexes for task board queries
-- checksum: 8fa1c16b9f88bb98b2807b5dd6e10e3a9a18bb69dc20782c3a1ea781db82e0af
+- kind: test
+- message: test: Expand CRM customer search unit tests in API gateway
+- checksum: f63c0825dd63171795057e0afcdbd91dbca959693c91eb0084fa8d6850791653
