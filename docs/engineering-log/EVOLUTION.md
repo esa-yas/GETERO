@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13662 / 37897
+Progress: 13663 / 37897
 
-- `2023-12-26T11:00:12Z` — **Marcus Webb**: feat: Add notification center scaffolding
 - `2023-12-26T13:10:11Z` — **Grace Osei**: Add notification center scaffolding behind feature flag
 - `2023-12-26T13:20:40Z` — **Amira Hassan**: fix: Fix course enrollment capacity race
 - `2023-12-26T13:28:54Z` — **Theo Martin**: Update API docs for project time entries
@@ -44,3 +43,4 @@ Progress: 13662 / 37897
 - `2023-12-27T15:20:37Z` — **Noah Okonkwo**: Fix task assignee unique constraint clash for multi-tenant path
 - `2023-12-27T15:26:42Z` — **Amira Hassan**: feat: Add employee goals and check-ins for multi-tenant path
 - `2023-12-27T15:54:14Z` — **Elena Rossi**: feat: Add webhook endpoint registration
+- `2023-12-27T16:21:58Z` — **Jonah Blake**: docs: Document LMS certificate generation rules with better error codes

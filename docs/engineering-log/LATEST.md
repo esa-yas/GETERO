@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13662
-- when: 2023-12-27T15:54:14Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 13663
+- when: 2023-12-27T16:21:58Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add webhook endpoint registration
-- checksum: c6f9a29d000eac8fa5a005674c02de2f1585983ae708fd3e43f232d5f47b513c
+- kind: docs
+- message: docs: Document LMS certificate generation rules with better error codes
+- checksum: 85ce7626eea7c86be036a374e743794d79a2596f9a3394983137e481414b7297
