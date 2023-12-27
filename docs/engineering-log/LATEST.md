@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13654
-- when: 2023-12-27T10:47:54Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 13655
+- when: 2023-12-27T13:52:50Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: feat
-- message: Add webhook endpoint registration (#5654)
-- checksum: dcfbaf59ddd696a2c4ae2b06341f29069e6cbcc5209fa6e01f132ae92223f705
+- kind: refactor
+- message: Split HR module into attendance and leave services
+- checksum: 869ed6ae1713514c43f2909006a23a6a43a5f77b0007210a5202219212690c73
