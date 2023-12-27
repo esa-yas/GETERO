@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13652
-- when: 2023-12-27T09:48:31Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 13653
+- when: 2023-12-27T10:34:29Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Reorganize Fastify plugin registration order
-- checksum: 24ab1c0aca2313168a79fe1b37738cac2e4204c42e2053cbfc6f446344f667f1
+- kind: chore
+- message: Align ESLint rules across packages
+- checksum: fe18d7dc9b5bfdb99bb949b6a201d1446b9a5ee592e3cc13739814a0ead73346
