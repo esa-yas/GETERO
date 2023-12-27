@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13651 / 37897
+Progress: 13652 / 37897
 
-- `2023-12-26T03:20:01Z` — **Diego Alvarez**: feat: Add certificate issuance records
 - `2023-12-26T05:09:02Z` — **Priya Nair**: Fix course enrollment capacity race after incident review
 - `2023-12-26T06:11:49Z` — **Diego Alvarez**: refactor: Split HR module into attendance and leave services
 - `2023-12-26T07:07:53Z` — **Kai Nakamura**: Add integration tests for lead conversion (#5615)
@@ -44,3 +43,4 @@ Progress: 13651 / 37897
 - `2023-12-27T07:59:58Z` — **Riley Brooks**: test: Expand CRM customer search unit tests in API gateway
 - `2023-12-27T08:51:34Z` — **Riley Brooks**: Fix file upload MIME allowlist bypass with better error codes
 - `2023-12-27T09:37:22Z` — **Riley Brooks**: docs: Document LMS certificate generation rules (#5651)
+- `2023-12-27T09:48:31Z` — **Jonah Blake**: refactor: Reorganize Fastify plugin registration order
