@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13644
-- when: 2023-12-27T01:40:40Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 13645
+- when: 2023-12-27T05:30:25Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: chore
-- message: Update React Query defaults for stale times in API gateway
-- checksum: e36764d0de1fa8f5e65254e770ee0348c053601a7bcdf261819f80ffc2aa78fa
+- kind: feat
+- message: Add file attachment metadata model for multi-tenant path
+- checksum: 1ae4f4a8c0d99051623000e54572b56135654580f19c6991a2a9ff5885a2948a
