@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13657
-- when: 2023-12-27T14:58:34Z
+- commit_index: 13658
+- when: 2023-12-27T15:01:31Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
 - kind: refactor
-- message: refactor: Extract project permission checks shared helper (#5657)
-- checksum: b83b7d8db6a7681ec8ccc56838a6d8418a8592b2cb54010567627c4dfa4fe967
+- message: Refactor CRM repositories for tenant scoping
+- checksum: 4b08664bcbf9d1222634f2b69881671920dc7d8a30eb03830ec99b7f09068df5
