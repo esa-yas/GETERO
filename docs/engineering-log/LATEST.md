@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13656
-- when: 2023-12-27T13:57:10Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 13657
+- when: 2023-12-27T14:58:34Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Upgrade Prisma and regenerate client
-- checksum: c115eb7a4a5d3d88bff71dbf88fa06febcf89febf07372b847f17c937dac2150
+- kind: refactor
+- message: refactor: Extract project permission checks shared helper (#5657)
+- checksum: b83b7d8db6a7681ec8ccc56838a6d8418a8592b2cb54010567627c4dfa4fe967
