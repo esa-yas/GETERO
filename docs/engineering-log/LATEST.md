@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13660
-- when: 2023-12-27T15:20:37Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 13661
+- when: 2023-12-27T15:26:42Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix task assignee unique constraint clash for multi-tenant path
-- checksum: 30d2a1b8de1ca526626cc543d8bd7b10ed391b1336e72ceb183cf0254537322e
+- kind: feat
+- message: feat: Add employee goals and check-ins for multi-tenant path
+- checksum: c83390052cc0977aed56cb1c29aad7487c23f0faeb247f23ffb3dbdd050ffe89
