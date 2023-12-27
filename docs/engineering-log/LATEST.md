@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13647
-- when: 2023-12-27T07:53:16Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 13648
+- when: 2023-12-27T07:56:40Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: feat
-- message: Add task comments and mentions
-- checksum: 010fdc3960848dd6c907f7e63d709fdb5faa74aa71a439bd90e68802dc65aec8
+- kind: perf
+- message: Add covering indexes for task board queries
+- checksum: 8fa1c16b9f88bb98b2807b5dd6e10e3a9a18bb69dc20782c3a1ea781db82e0af
