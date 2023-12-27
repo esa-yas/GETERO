@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13667
-- when: 2023-12-27T19:16:46Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 13668
+- when: 2023-12-27T19:55:00Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Update API docs for project time entries after incident review
-- checksum: d96a96d8a69a9a601ba10de4b987ab4323660b15922af23bb80f847d1ebf9aef
+- kind: feat
+- message: Add Kanban column configuration per project for multi-tenant path
+- checksum: 48fbb5a5795f7580e1cb87359fa18a1b656dc73f29afd74a56ffab60fc0cc333
