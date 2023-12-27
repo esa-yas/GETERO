@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13664
-- when: 2023-12-27T16:25:44Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 13665
+- when: 2023-12-27T17:32:07Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add lead capture and qualification workflow for multi-tenant path
-- checksum: 9cc23c85eb1a5a2c08db9ab3044501e3ee317f56e5f90e619469e5e65089d831
+- kind: refactor
+- message: refactor: Simplify LMS progress calculation pipeline for multi-tenant path
+- checksum: 7114506c97d55de03c79380451ac067881bd612a91e4d6333a4477424831d5a2

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13664 / 37897
+Progress: 13665 / 37897
 
-- `2023-12-26T13:20:40Z` — **Amira Hassan**: fix: Fix course enrollment capacity race
 - `2023-12-26T13:28:54Z` — **Theo Martin**: Update API docs for project time entries
 - `2023-12-26T15:52:56Z` — **Riley Brooks**: chore: Update React Query defaults for stale times
 - `2023-12-26T16:11:14Z` — **Jonah Blake**: Fix sprint date validation when overlapping across packages
@@ -44,3 +43,4 @@ Progress: 13664 / 37897
 - `2023-12-27T15:54:14Z` — **Elena Rossi**: feat: Add webhook endpoint registration
 - `2023-12-27T16:21:58Z` — **Jonah Blake**: docs: Document LMS certificate generation rules with better error codes
 - `2023-12-27T16:25:44Z` — **Elena Rossi**: feat: Add lead capture and qualification workflow for multi-tenant path
+- `2023-12-27T17:32:07Z` — **Hannah Lind**: refactor: Simplify LMS progress calculation pipeline for multi-tenant path
