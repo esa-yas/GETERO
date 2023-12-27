@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13669
-- when: 2023-12-27T21:02:34Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 13670
+- when: 2023-12-27T21:09:09Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add integration tests for lead conversion across packages
-- checksum: 4a91faf2afd9e7831ddaf5f42b95bec0fcb2db03e1ce460b87c3308148643413
+- kind: feat
+- message: Add Kanban column configuration per project
+- checksum: 925af92da51a5fc37501a801457866f08f68ad51c740dd4d5e6cf7f0f8fc24a8
