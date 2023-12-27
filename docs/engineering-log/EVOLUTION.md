@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13668 / 37897
+Progress: 13669 / 37897
 
-- `2023-12-26T17:07:14Z` — **Riley Brooks**: test: Add project kanban move regression tests after incident review
 - `2023-12-26T17:58:04Z` — **Grace Osei**: perf: Optimize customer search query performance with better error codes
 - `2023-12-26T18:09:57Z` — **Noah Okonkwo**: Add CRM customer profile model behind feature flag
 - `2023-12-26T19:04:52Z` — **Kai Nakamura**: Refactor CRM repositories for tenant scoping
@@ -44,3 +43,4 @@ Progress: 13668 / 37897
 - `2023-12-27T18:58:56Z` — **Ava Chen**: test: Add leave approval workflow tests
 - `2023-12-27T19:16:46Z` — **Amira Hassan**: docs: Update API docs for project time entries after incident review
 - `2023-12-27T19:55:00Z` — **Hannah Lind**: Add Kanban column configuration per project for multi-tenant path
+- `2023-12-27T21:02:34Z` — **Priya Nair**: test: Add integration tests for lead conversion across packages
