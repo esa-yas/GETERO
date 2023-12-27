@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13645
-- when: 2023-12-27T05:30:25Z
+- commit_index: 13646
+- when: 2023-12-27T07:30:31Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: feat
-- message: Add file attachment metadata model for multi-tenant path
-- checksum: 1ae4f4a8c0d99051623000e54572b56135654580f19c6991a2a9ff5885a2948a
+- kind: fix
+- message: fix: Fix course enrollment capacity race
+- checksum: 447f5b675887ccde70cf39b14f50448b4967895716b116916be1accb9452f1ca
