@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13643
-- when: 2023-12-27T01:40:14Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 13644
+- when: 2023-12-27T01:40:40Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix leave balance double-decrement
-- checksum: 3abca8b5e1b5e9f45c37938327d1a190244c471a69ed6cf020a3b508fae582f6
+- kind: chore
+- message: Update React Query defaults for stale times in API gateway
+- checksum: e36764d0de1fa8f5e65254e770ee0348c053601a7bcdf261819f80ffc2aa78fa
