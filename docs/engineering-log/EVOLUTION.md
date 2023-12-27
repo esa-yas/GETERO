@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13646 / 37897
+Progress: 13647 / 37897
 
-- `2023-12-25T18:41:11Z` — **Marcus Webb**: Fix course enrollment capacity race behind feature flag
 - `2023-12-25T19:16:34Z` — **Marcus Webb**: refactor: Extract project permission checks shared helper for multi-tenant path
 - `2023-12-25T19:35:40Z` — **Grace Osei**: Fix task assignee unique constraint clash (#5609)
 - `2023-12-25T19:52:48Z` — **Sofia Park**: Add deal tracking activity timeline
@@ -44,3 +43,4 @@ Progress: 13646 / 37897
 - `2023-12-27T01:40:40Z` — **Marcus Webb**: Update React Query defaults for stale times in API gateway
 - `2023-12-27T05:30:25Z` — **Ava Chen**: Add file attachment metadata model for multi-tenant path
 - `2023-12-27T07:30:31Z` — **Ava Chen**: fix: Fix course enrollment capacity race
+- `2023-12-27T07:53:16Z` — **Amira Hassan**: Add task comments and mentions
