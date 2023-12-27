@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13658 / 37897
+Progress: 13659 / 37897
 
-- `2023-12-26T09:21:09Z` — **Grace Osei**: Restrict role assignment to org admins
 - `2023-12-26T10:14:10Z` — **Grace Osei**: feat: Add exam and question bank models
 - `2023-12-26T10:16:36Z` — **Priya Nair**: Add integration tests for lead conversion in API gateway
 - `2023-12-26T10:19:45Z` — **Noah Okonkwo**: Add HR leave policy configuration guide
@@ -44,3 +43,4 @@ Progress: 13658 / 37897
 - `2023-12-27T13:57:10Z` — **Hannah Lind**: chore: Upgrade Prisma and regenerate client
 - `2023-12-27T14:58:34Z` — **Riley Brooks**: refactor: Extract project permission checks shared helper (#5657)
 - `2023-12-27T15:01:31Z` — **Riley Brooks**: Refactor CRM repositories for tenant scoping
+- `2023-12-27T15:19:09Z` — **Kai Nakamura**: Fix file upload MIME allowlist bypass behind feature flag
