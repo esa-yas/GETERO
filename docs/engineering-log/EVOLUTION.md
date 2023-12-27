@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13642 / 37897
+Progress: 13643 / 37897
 
-- `2023-12-25T14:32:46Z` — **Sofia Park**: Fix soft-deleted customers appearing in search
 - `2023-12-25T16:57:37Z` — **Priya Nair**: feat: Add employment contract storage model with better error codes
 - `2023-12-25T17:25:34Z` — **Leo Petrov**: Expand CRM customer search unit tests (#5605)
 - `2023-12-25T17:50:56Z` — **Marcus Webb**: Improve database indexing strategy for CRM
@@ -44,3 +43,4 @@ Progress: 13642 / 37897
 - `2023-12-26T23:15:17Z` — **Leo Petrov**: Document CRM pipeline stage contracts (#5640)
 - `2023-12-26T23:53:37Z` — **Sofia Park**: fix: Fix WebSocket reconnect storm on mobile networks
 - `2023-12-27T01:00:01Z` — **Amira Hassan**: fix: Fix soft-deleted customers appearing in search (#5642)
+- `2023-12-27T01:40:14Z` — **Riley Brooks**: fix: Fix leave balance double-decrement

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13642
-- when: 2023-12-27T01:00:01Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 13643
+- when: 2023-12-27T01:40:14Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
 - kind: fix
-- message: fix: Fix soft-deleted customers appearing in search (#5642)
-- checksum: 3a695be3e015c37ac6c310541f79d11a1f94a638fc6d960927cdd1de7f276b68
+- message: fix: Fix leave balance double-decrement
+- checksum: 3abca8b5e1b5e9f45c37938327d1a190244c471a69ed6cf020a3b508fae582f6
