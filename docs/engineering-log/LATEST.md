@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13677
-- when: 2023-12-28T07:25:14Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 13678
+- when: 2023-12-28T07:35:09Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add course enrollment integration coverage across packages
-- checksum: 424d91237bbcae75eb712681f344cc2c41054545178204e5d4519d9d0c2d381e
+- kind: feat
+- message: feat: Add task comments and mentions (#5678)
+- checksum: 85a8075c44c3c159dbd2187f2b5ce1ece26dc777cb11308eff63d5df71725d97

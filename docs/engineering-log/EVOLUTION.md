@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13677 / 37897
+Progress: 13678 / 37897
 
-- `2023-12-26T20:51:30Z` — **Amira Hassan**: Add skills taxonomy and employee skills
 - `2023-12-26T21:49:32Z` — **Ava Chen**: test: Add course enrollment integration coverage after incident review
 - `2023-12-26T23:15:17Z` — **Leo Petrov**: Document CRM pipeline stage contracts (#5640)
 - `2023-12-26T23:53:37Z` — **Sofia Park**: fix: Fix WebSocket reconnect storm on mobile networks
@@ -44,3 +43,4 @@ Progress: 13677 / 37897
 - `2023-12-28T03:02:25Z` — **Diego Alvarez**: fix: Fix WebSocket reconnect storm on mobile networks after incident review
 - `2023-12-28T03:02:29Z` — **Sofia Park**: feat: Add Kanban column configuration per project behind feature flag
 - `2023-12-28T07:25:14Z` — **Leo Petrov**: test: Add course enrollment integration coverage across packages
+- `2023-12-28T07:35:09Z` — **Jonah Blake**: feat: Add task comments and mentions (#5678)
