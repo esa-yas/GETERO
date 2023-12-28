@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13690 / 37897
+Progress: 13691 / 37897
 
-- `2023-12-27T09:37:22Z` — **Riley Brooks**: docs: Document LMS certificate generation rules (#5651)
 - `2023-12-27T09:48:31Z` — **Jonah Blake**: refactor: Reorganize Fastify plugin registration order
 - `2023-12-27T10:34:29Z` — **Sofia Park**: Align ESLint rules across packages
 - `2023-12-27T10:47:54Z` — **Amira Hassan**: Add webhook endpoint registration (#5654)
@@ -44,3 +43,4 @@ Progress: 13690 / 37897
 - `2023-12-28T11:32:21Z` — **Riley Brooks**: Restrict role assignment to org admins with better error codes
 - `2023-12-28T11:39:57Z` — **Riley Brooks**: Expand roadmap for education module epics with better error codes
 - `2023-12-28T12:51:54Z` — **Jonah Blake**: Add webhook endpoint registration (#5690)
+- `2023-12-28T13:16:38Z` — **Ava Chen**: Add CRM customer profile model (#5691)
