@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13691
-- when: 2023-12-28T13:16:38Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 13692
+- when: 2023-12-28T13:37:41Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: feat
-- message: Add CRM customer profile model (#5691)
-- checksum: 6fe42f1ba707ea5ecda253753b5e24982ca00f8e069408afb716b90cb5fd0ace
+- kind: perf
+- message: perf: Cache dashboard KPI partial aggregates in API gateway
+- checksum: d91545738ab294a4650540d680a27619407cfe573c07216bc0138c64cd6535de
