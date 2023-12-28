@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13706
-- when: 2023-12-28T20:44:31Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 13707
+- when: 2023-12-28T20:58:20Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Expand roadmap for education module epics
-- checksum: ff6133ca0847d88b697bf75179d4d594f6a0a38cace30e299363fdc9c9cf0cb3
+- kind: test
+- message: Add integration tests for lead conversion behind feature flag
+- checksum: 6c4b46877ca1067f470c534121ff565c1dd180a2a152eb268d7409d44d797d8a
