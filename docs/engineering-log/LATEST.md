@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13682
-- when: 2023-12-28T08:57:14Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 13683
+- when: 2023-12-28T09:06:25Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add task comments and mentions across packages
-- checksum: c5ebb7f56371f87649c9a9d943f21be63eee8d911a39d08f46230c2f14c3e53d
+- kind: refactor
+- message: refactor: Simplify LMS progress calculation pipeline
+- checksum: 5b824ca499f1fe87db24757d0a087d4c8a3c3a2abc714f083f4142fd65a50d1f

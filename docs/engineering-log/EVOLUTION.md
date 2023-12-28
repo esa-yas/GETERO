@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13682 / 37897
+Progress: 13683 / 37897
 
-- `2023-12-27T01:40:14Z` — **Riley Brooks**: fix: Fix leave balance double-decrement
 - `2023-12-27T01:40:40Z` — **Marcus Webb**: Update React Query defaults for stale times in API gateway
 - `2023-12-27T05:30:25Z` — **Ava Chen**: Add file attachment metadata model for multi-tenant path
 - `2023-12-27T07:30:31Z` — **Ava Chen**: fix: Fix course enrollment capacity race
@@ -44,3 +43,4 @@ Progress: 13682 / 37897
 - `2023-12-28T08:21:55Z` — **Marcus Webb**: feat: Add instructor dashboard aggregate queries
 - `2023-12-28T08:49:05Z` — **Grace Osei**: refactor: Refactor CRM repositories for tenant scoping behind feature flag
 - `2023-12-28T08:57:14Z` — **Jonah Blake**: feat: Add task comments and mentions across packages
+- `2023-12-28T09:06:25Z` — **Marcus Webb**: refactor: Simplify LMS progress calculation pipeline
