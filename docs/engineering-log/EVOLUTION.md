@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13681 / 37897
+Progress: 13682 / 37897
 
-- `2023-12-27T01:00:01Z` — **Amira Hassan**: fix: Fix soft-deleted customers appearing in search (#5642)
 - `2023-12-27T01:40:14Z` — **Riley Brooks**: fix: Fix leave balance double-decrement
 - `2023-12-27T01:40:40Z` — **Marcus Webb**: Update React Query defaults for stale times in API gateway
 - `2023-12-27T05:30:25Z` — **Ava Chen**: Add file attachment metadata model for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 13681 / 37897
 - `2023-12-28T08:14:53Z` — **Priya Nair**: Expand roadmap for education module epics for multi-tenant path
 - `2023-12-28T08:21:55Z` — **Marcus Webb**: feat: Add instructor dashboard aggregate queries
 - `2023-12-28T08:49:05Z` — **Grace Osei**: refactor: Refactor CRM repositories for tenant scoping behind feature flag
+- `2023-12-28T08:57:14Z` — **Jonah Blake**: feat: Add task comments and mentions across packages
