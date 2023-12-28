@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13701
-- when: 2023-12-28T16:55:31Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 13702
+- when: 2023-12-28T17:54:44Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix attendance timezone boundary for multi-tenant path
-- checksum: 99c421d794cecf4a74681a6598743659cf05053d0626057263f415bbb2777ba9
+- kind: perf
+- message: Improve database indexing strategy for CRM
+- checksum: d8208e386b777aed4b7b724b640b7eccb63ee36a4d68cab2f7cae66a30019216
