@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13699 / 37897
+Progress: 13700 / 37897
 
-- `2023-12-27T15:20:37Z` — **Noah Okonkwo**: Fix task assignee unique constraint clash for multi-tenant path
 - `2023-12-27T15:26:42Z` — **Amira Hassan**: feat: Add employee goals and check-ins for multi-tenant path
 - `2023-12-27T15:54:14Z` — **Elena Rossi**: feat: Add webhook endpoint registration
 - `2023-12-27T16:21:58Z` — **Jonah Blake**: docs: Document LMS certificate generation rules with better error codes
@@ -44,3 +43,4 @@ Progress: 13699 / 37897
 - `2023-12-28T15:07:18Z` — **Leo Petrov**: Add contract validation schema tests after incident review
 - `2023-12-28T15:57:44Z` — **Hannah Lind**: Expand CRM customer search unit tests with better error codes
 - `2023-12-28T15:59:26Z` — **Hannah Lind**: Optimize customer search query performance
+- `2023-12-28T16:05:07Z` — **Hannah Lind**: fix: Fix leave balance double-decrement behind feature flag
