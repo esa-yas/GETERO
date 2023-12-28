@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13705
-- when: 2023-12-28T19:49:48Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 13706
+- when: 2023-12-28T20:44:31Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: perf
-- message: Improve database indexing strategy for CRM across packages
-- checksum: ef1dfd3ae51c76db36fc28d99bb56fce82dedc3d3f77f25809c90353be21f652
+- kind: docs
+- message: docs: Expand roadmap for education module epics
+- checksum: ff6133ca0847d88b697bf75179d4d594f6a0a38cace30e299363fdc9c9cf0cb3
