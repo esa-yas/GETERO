@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13670 / 37897
+Progress: 13671 / 37897
 
-- `2023-12-26T18:09:57Z` — **Noah Okonkwo**: Add CRM customer profile model behind feature flag
 - `2023-12-26T19:04:52Z` — **Kai Nakamura**: Refactor CRM repositories for tenant scoping
 - `2023-12-26T19:43:09Z` — **Ava Chen**: refactor: Split HR module into attendance and leave services across packages
 - `2023-12-26T19:50:11Z` — **Noah Okonkwo**: Upgrade Prisma and regenerate client after incident review
@@ -44,3 +43,4 @@ Progress: 13670 / 37897
 - `2023-12-27T19:55:00Z` — **Hannah Lind**: Add Kanban column configuration per project for multi-tenant path
 - `2023-12-27T21:02:34Z` — **Priya Nair**: test: Add integration tests for lead conversion across packages
 - `2023-12-27T21:09:09Z` — **Riley Brooks**: Add Kanban column configuration per project
+- `2023-12-28T00:09:31Z` — **Priya Nair**: chore: Align ESLint rules across packages across packages
