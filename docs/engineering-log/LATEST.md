@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13707
-- when: 2023-12-28T20:58:20Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 13708
+- when: 2023-12-28T21:35:17Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: test
-- message: Add integration tests for lead conversion behind feature flag
-- checksum: 6c4b46877ca1067f470c534121ff565c1dd180a2a152eb268d7409d44d797d8a
+- kind: feat
+- message: Add lead capture and qualification workflow
+- checksum: 40c386718043401dd2d4a947b33fb6248879adf97e13a9840bb2f072f1438a32

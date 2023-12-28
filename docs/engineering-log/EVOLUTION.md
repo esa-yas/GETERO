@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13707 / 37897
+Progress: 13708 / 37897
 
-- `2023-12-27T19:55:00Z` — **Hannah Lind**: Add Kanban column configuration per project for multi-tenant path
 - `2023-12-27T21:02:34Z` — **Priya Nair**: test: Add integration tests for lead conversion across packages
 - `2023-12-27T21:09:09Z` — **Riley Brooks**: Add Kanban column configuration per project
 - `2023-12-28T00:09:31Z` — **Priya Nair**: chore: Align ESLint rules across packages across packages
@@ -44,3 +43,4 @@ Progress: 13707 / 37897
 - `2023-12-28T19:49:48Z` — **Kai Nakamura**: Improve database indexing strategy for CRM across packages
 - `2023-12-28T20:44:31Z` — **Theo Martin**: docs: Expand roadmap for education module epics
 - `2023-12-28T20:58:20Z` — **Diego Alvarez**: Add integration tests for lead conversion behind feature flag
+- `2023-12-28T21:35:17Z` — **Noah Okonkwo**: Add lead capture and qualification workflow
