@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13680
-- when: 2023-12-28T08:21:55Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 13681
+- when: 2023-12-28T08:49:05Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add instructor dashboard aggregate queries
-- checksum: a485ccf2ea9f5553b7fddec6e6e2f2095b58816aaa0cca9f72eae169ec32b11c
+- kind: refactor
+- message: refactor: Refactor CRM repositories for tenant scoping behind feature flag
+- checksum: 9a3ffa5ba032f2dd83386f28543e0fe3a693def26f8a244cec23f4ae564718f8
