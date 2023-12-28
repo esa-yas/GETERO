@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13698
-- when: 2023-12-28T15:57:44Z
+- commit_index: 13699
+- when: 2023-12-28T15:59:26Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: test
-- message: Expand CRM customer search unit tests with better error codes
-- checksum: 81e571115661abaa9df724b0c9dfec5cb9edf23fa8c217e4dd81945ce58d6018
+- kind: perf
+- message: Optimize customer search query performance
+- checksum: b98793c650deca59081536a91f0fe01dd7ac7ad66a427a64ef35b8cb2ea27957
