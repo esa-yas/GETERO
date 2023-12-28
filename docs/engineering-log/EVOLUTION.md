@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13688 / 37897
+Progress: 13689 / 37897
 
-- `2023-12-27T07:59:58Z` — **Riley Brooks**: test: Expand CRM customer search unit tests in API gateway
 - `2023-12-27T08:51:34Z` — **Riley Brooks**: Fix file upload MIME allowlist bypass with better error codes
 - `2023-12-27T09:37:22Z` — **Riley Brooks**: docs: Document LMS certificate generation rules (#5651)
 - `2023-12-27T09:48:31Z` — **Jonah Blake**: refactor: Reorganize Fastify plugin registration order
@@ -44,3 +43,4 @@ Progress: 13688 / 37897
 - `2023-12-28T10:42:38Z` — **Marcus Webb**: Add learning path composition
 - `2023-12-28T11:00:12Z` — **Diego Alvarez**: docs: Document CRM pipeline stage contracts
 - `2023-12-28T11:32:21Z` — **Riley Brooks**: Restrict role assignment to org admins with better error codes
+- `2023-12-28T11:39:57Z` — **Riley Brooks**: Expand roadmap for education module epics with better error codes
