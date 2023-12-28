@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13703
-- when: 2023-12-28T18:18:27Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 13704
+- when: 2023-12-28T19:15:35Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Normalize list DTO mappers across modules (#5703)
-- checksum: 9ffbee034174b744fdf5e437918636a413beeace24c53ab468861c069e91192e
+- kind: test
+- message: test: Add course enrollment integration coverage behind feature flag
+- checksum: 3ff5da5b44d0986dc4ca43f2accc1e060051f8023d59396760e77b419ca027a2
