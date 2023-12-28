@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13708 / 37897
+Progress: 13709 / 37897
 
-- `2023-12-27T21:02:34Z` — **Priya Nair**: test: Add integration tests for lead conversion across packages
 - `2023-12-27T21:09:09Z` — **Riley Brooks**: Add Kanban column configuration per project
 - `2023-12-28T00:09:31Z` — **Priya Nair**: chore: Align ESLint rules across packages across packages
 - `2023-12-28T00:44:58Z` — **Riley Brooks**: test: Add leave approval workflow tests
@@ -44,3 +43,4 @@ Progress: 13708 / 37897
 - `2023-12-28T20:44:31Z` — **Theo Martin**: docs: Expand roadmap for education module epics
 - `2023-12-28T20:58:20Z` — **Diego Alvarez**: Add integration tests for lead conversion behind feature flag
 - `2023-12-28T21:35:17Z` — **Noah Okonkwo**: Add lead capture and qualification workflow
+- `2023-12-28T21:52:08Z` — **Theo Martin**: Add task comments and mentions in API gateway
