@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13709
-- when: 2023-12-28T21:52:08Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 13710
+- when: 2023-12-28T22:54:42Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: feat
-- message: Add task comments and mentions in API gateway
-- checksum: fe88f2b2812bbf1f33bc6c877fade417faa1782d12fb1fa124b0baff33dc4e09
+- kind: perf
+- message: perf: Batch notification inserts for burst events with better error codes
+- checksum: 57a00fbb8afeedbe70cdc8767e0006d547ca97848400dfd20a711dd71acc3bf3
