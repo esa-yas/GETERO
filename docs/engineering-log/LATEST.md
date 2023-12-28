@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13700
-- when: 2023-12-28T16:05:07Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 13701
+- when: 2023-12-28T16:55:31Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
 - kind: fix
-- message: fix: Fix leave balance double-decrement behind feature flag
-- checksum: 49315a8b1807c41e88acee8b816e806305b1b916d80d90c4558c15ba2b708f1d
+- message: Fix attendance timezone boundary for multi-tenant path
+- checksum: 99c421d794cecf4a74681a6598743659cf05053d0626057263f415bbb2777ba9
