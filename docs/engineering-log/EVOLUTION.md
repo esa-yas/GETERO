@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13676 / 37897
+Progress: 13677 / 37897
 
-- `2023-12-26T20:38:22Z` — **Ava Chen**: fix: Fix file upload MIME allowlist bypass for multi-tenant path
 - `2023-12-26T20:51:30Z` — **Amira Hassan**: Add skills taxonomy and employee skills
 - `2023-12-26T21:49:32Z` — **Ava Chen**: test: Add course enrollment integration coverage after incident review
 - `2023-12-26T23:15:17Z` — **Leo Petrov**: Document CRM pipeline stage contracts (#5640)
@@ -44,3 +43,4 @@ Progress: 13676 / 37897
 - `2023-12-28T01:33:22Z` — **Ava Chen**: Add lead capture and qualification workflow
 - `2023-12-28T03:02:25Z` — **Diego Alvarez**: fix: Fix WebSocket reconnect storm on mobile networks after incident review
 - `2023-12-28T03:02:29Z` — **Sofia Park**: feat: Add Kanban column configuration per project behind feature flag
+- `2023-12-28T07:25:14Z` — **Leo Petrov**: test: Add course enrollment integration coverage across packages
