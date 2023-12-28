@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13702 / 37897
+Progress: 13703 / 37897
 
-- `2023-12-27T16:21:58Z` — **Jonah Blake**: docs: Document LMS certificate generation rules with better error codes
 - `2023-12-27T16:25:44Z` — **Elena Rossi**: feat: Add lead capture and qualification workflow for multi-tenant path
 - `2023-12-27T17:32:07Z` — **Hannah Lind**: refactor: Simplify LMS progress calculation pipeline for multi-tenant path
 - `2023-12-27T18:58:56Z` — **Ava Chen**: test: Add leave approval workflow tests
@@ -44,3 +43,4 @@ Progress: 13702 / 37897
 - `2023-12-28T16:05:07Z` — **Hannah Lind**: fix: Fix leave balance double-decrement behind feature flag
 - `2023-12-28T16:55:31Z` — **Diego Alvarez**: Fix attendance timezone boundary for multi-tenant path
 - `2023-12-28T17:54:44Z` — **Hannah Lind**: Improve database indexing strategy for CRM
+- `2023-12-28T18:18:27Z` — **Hannah Lind**: refactor: Normalize list DTO mappers across modules (#5703)
