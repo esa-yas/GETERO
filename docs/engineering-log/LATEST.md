@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13710
-- when: 2023-12-28T22:54:42Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 13711
+- when: 2023-12-29T00:44:38Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Batch notification inserts for burst events with better error codes
-- checksum: 57a00fbb8afeedbe70cdc8767e0006d547ca97848400dfd20a711dd71acc3bf3
+- kind: feat
+- message: feat: Add performance review cycle entities (#5711)
+- checksum: 4de8e3e13b605e1a094b35772ce9c7b2c07ff5d457acb628c4560b3a4177fc33
