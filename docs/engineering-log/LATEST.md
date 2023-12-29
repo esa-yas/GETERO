@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13726
-- when: 2023-12-29T13:21:33Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 13727
+- when: 2023-12-29T14:00:55Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: feat
-- message: Add attendance clock-in/out endpoints after incident review
-- checksum: 0f360183791063f2f83eadff2b0fd808bdb805a7f55a65b5fbd2aa4b3b8bff7d
+- kind: docs
+- message: docs: Document LMS certificate generation rules
+- checksum: db075fcda585988ff5e474790c147c474f55244c55a3249cba17af99f76bdbd6

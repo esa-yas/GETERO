@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13726 / 37897
+Progress: 13727 / 37897
 
-- `2023-12-28T11:00:12Z` — **Diego Alvarez**: docs: Document CRM pipeline stage contracts
 - `2023-12-28T11:32:21Z` — **Riley Brooks**: Restrict role assignment to org admins with better error codes
 - `2023-12-28T11:39:57Z` — **Riley Brooks**: Expand roadmap for education module epics with better error codes
 - `2023-12-28T12:51:54Z` — **Jonah Blake**: Add webhook endpoint registration (#5690)
@@ -44,3 +43,4 @@ Progress: 13726 / 37897
 - `2023-12-29T12:18:41Z` — **Amira Hassan**: chore: Bump Fastify and security-related plugins (#5724)
 - `2023-12-29T12:27:40Z` — **Priya Nair**: Add signed URL pattern for file downloads for multi-tenant path
 - `2023-12-29T13:21:33Z` — **Priya Nair**: Add attendance clock-in/out endpoints after incident review
+- `2023-12-29T14:00:55Z` — **Elena Rossi**: docs: Document LMS certificate generation rules
