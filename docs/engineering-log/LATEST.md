@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13728
-- when: 2023-12-29T14:19:04Z
+- commit_index: 13729
+- when: 2023-12-29T14:31:35Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Expand roadmap for education module epics
-- checksum: d0e1fd4a5c520d157c6379a86389244a219ee5fe89485be96a59150385070a12
+- kind: chore
+- message: chore: Upgrade Prisma and regenerate client for multi-tenant path
+- checksum: 93b7d6d8ef2a9d4b6f09ed237cb42cc9baf2a723a5a3e8e2e60a9674512ddbc8
