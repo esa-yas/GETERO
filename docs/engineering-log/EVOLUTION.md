@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13721 / 37897
+Progress: 13722 / 37897
 
-- `2023-12-28T08:57:14Z` — **Jonah Blake**: feat: Add task comments and mentions across packages
 - `2023-12-28T09:06:25Z` — **Marcus Webb**: refactor: Simplify LMS progress calculation pipeline
 - `2023-12-28T10:16:37Z` — **Kai Nakamura**: Normalize list DTO mappers across modules
 - `2023-12-28T10:26:37Z` — **Kai Nakamura**: refactor: Extract project permission checks shared helper across packages
@@ -44,3 +43,4 @@ Progress: 13721 / 37897
 - `2023-12-29T09:30:04Z` — **Priya Nair**: feat: Add certificate issuance records
 - `2023-12-29T09:53:07Z` — **Grace Osei**: Add performance review cycle entities for multi-tenant path
 - `2023-12-29T09:56:31Z` — **Jonah Blake**: feat: Add notification center scaffolding
+- `2023-12-29T10:24:49Z` — **Riley Brooks**: refactor: Simplify LMS progress calculation pipeline
