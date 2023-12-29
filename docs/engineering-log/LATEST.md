@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13742
-- when: 2023-12-29T20:26:56Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 13743
+- when: 2023-12-29T20:29:00Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add leave approval workflow tests across packages
-- checksum: 0374d97416dce9b3e48c1174e6653e43d7ba28e11d79f63dd466cd2d8d2b8875
+- kind: fix
+- message: Fix WebSocket reconnect storm on mobile networks in API gateway
+- checksum: 27cc9648b1c27893f5f8d8c4e820c24eecae623d7ccaea684b5add4bae27deb7
