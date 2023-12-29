@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13723
-- when: 2023-12-29T10:57:00Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 13724
+- when: 2023-12-29T12:18:41Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
 - kind: chore
-- message: Update React Query defaults for stale times
-- checksum: 7c7016d34552eb501358013d35031280fca7bbbea2eb458fde5a6fc4edb47045
+- message: chore: Bump Fastify and security-related plugins (#5724)
+- checksum: 4e929f249fa438f8d378088e193f12557d4780964505e1fbd9374d799694f18d
