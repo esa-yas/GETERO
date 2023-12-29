@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13731
-- when: 2023-12-29T15:01:08Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 13732
+- when: 2023-12-29T15:16:38Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix WebSocket reconnect storm on mobile networks after incident review
-- checksum: 4ad48b1e0db785b99811f0c34e74351ece0cdb73a16892686ab55786ebe79630
+- kind: feat
+- message: feat: Add CRM customer profile model (#5732)
+- checksum: fe06d7d3d83da3963a4465cff57188ab047dea4c20a0c4da4f769bb9e0502116
