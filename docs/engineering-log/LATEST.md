@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13718
-- when: 2023-12-29T09:18:41Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 13719
+- when: 2023-12-29T09:30:04Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: chore
-- message: Upgrade Prisma and regenerate client
-- checksum: 286adc3f439cb9e351b52d6a302f4470aa9d39a4073a056430e2afcb970b48ad
+- kind: feat
+- message: feat: Add certificate issuance records
+- checksum: 097eb80b18756dc8eb54da14a98a907f18d02a208434792b77fcdc767189095e
