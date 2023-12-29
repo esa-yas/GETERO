@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13725
-- when: 2023-12-29T12:27:40Z
+- commit_index: 13726
+- when: 2023-12-29T13:21:33Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: security
-- message: Add signed URL pattern for file downloads for multi-tenant path
-- checksum: dbd88aa65b5a50b69931d34db1e025b8f8462f1f88242735ad93de426be36071
+- kind: feat
+- message: Add attendance clock-in/out endpoints after incident review
+- checksum: 0f360183791063f2f83eadff2b0fd808bdb805a7f55a65b5fbd2aa4b3b8bff7d
