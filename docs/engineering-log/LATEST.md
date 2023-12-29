@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13739
-- when: 2023-12-29T18:54:46Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 13740
+- when: 2023-12-29T19:20:50Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Bump Fastify and security-related plugins
-- checksum: 223afbd811598015d20cceb29a8cfda2153ed0b5f3ef1e6fdf04bcb5ccb793b6
+- kind: test
+- message: test: Add integration tests for lead conversion for multi-tenant path
+- checksum: 67d09d58be4bfbe5cfb28aa0c75af0adbd1261fe407ab9c848264f542d2d009b

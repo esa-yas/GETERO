@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13739 / 37897
+Progress: 13740 / 37897
 
-- `2023-12-28T16:05:07Z` — **Hannah Lind**: fix: Fix leave balance double-decrement behind feature flag
 - `2023-12-28T16:55:31Z` — **Diego Alvarez**: Fix attendance timezone boundary for multi-tenant path
 - `2023-12-28T17:54:44Z` — **Hannah Lind**: Improve database indexing strategy for CRM
 - `2023-12-28T18:18:27Z` — **Hannah Lind**: refactor: Normalize list DTO mappers across modules (#5703)
@@ -44,3 +43,4 @@ Progress: 13739 / 37897
 - `2023-12-29T18:14:23Z` — **Diego Alvarez**: fix: Fix task assignee unique constraint clash (#5737)
 - `2023-12-29T18:36:27Z` — **Hannah Lind**: test: Add project kanban move regression tests (#5738)
 - `2023-12-29T18:54:46Z` — **Diego Alvarez**: chore: Bump Fastify and security-related plugins
+- `2023-12-29T19:20:50Z` — **Ava Chen**: test: Add integration tests for lead conversion for multi-tenant path
