@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13713
-- when: 2023-12-29T04:06:09Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 13714
+- when: 2023-12-29T06:02:40Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: test
-- message: Add leave approval workflow tests behind feature flag
-- checksum: 00785ec3d031f05a6a820b7521edaed1a35960496320165507231643a14d7635
+- kind: feat
+- message: feat: Add instructor dashboard aggregate queries after incident review
+- checksum: d15a7ebe789d3f881a72ac1b6eb42d4eb4528456cd178461a78a47fc652fd814
