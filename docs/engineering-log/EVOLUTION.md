@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13715 / 37897
+Progress: 13716 / 37897
 
-- `2023-12-28T03:02:29Z` — **Sofia Park**: feat: Add Kanban column configuration per project behind feature flag
 - `2023-12-28T07:25:14Z` — **Leo Petrov**: test: Add course enrollment integration coverage across packages
 - `2023-12-28T07:35:09Z` — **Jonah Blake**: feat: Add task comments and mentions (#5678)
 - `2023-12-28T08:14:53Z` — **Priya Nair**: Expand roadmap for education module epics for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 13715 / 37897
 - `2023-12-29T04:06:09Z` — **Riley Brooks**: Add leave approval workflow tests behind feature flag
 - `2023-12-29T06:02:40Z` — **Jonah Blake**: feat: Add instructor dashboard aggregate queries after incident review
 - `2023-12-29T07:31:20Z` — **Grace Osei**: feat: Add milestone tracking for projects
+- `2023-12-29T09:00:25Z` — **Kai Nakamura**: Fix leave balance double-decrement across packages
