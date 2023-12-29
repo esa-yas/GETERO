@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13712
-- when: 2023-12-29T00:46:49Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 13713
+- when: 2023-12-29T04:06:09Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add learning path composition
-- checksum: 9c0a48b405923e135194627888aed678286e2455e1cb76a56c744b7305bd5b2b
+- kind: test
+- message: Add leave approval workflow tests behind feature flag
+- checksum: 00785ec3d031f05a6a820b7521edaed1a35960496320165507231643a14d7635
