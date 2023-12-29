@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13727
-- when: 2023-12-29T14:00:55Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 13728
+- when: 2023-12-29T14:19:04Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
 - kind: docs
-- message: docs: Document LMS certificate generation rules
-- checksum: db075fcda585988ff5e474790c147c474f55244c55a3249cba17af99f76bdbd6
+- message: docs: Expand roadmap for education module epics
+- checksum: d0e1fd4a5c520d157c6379a86389244a219ee5fe89485be96a59150385070a12
