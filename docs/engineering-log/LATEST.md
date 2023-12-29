@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13720
-- when: 2023-12-29T09:53:07Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 13721
+- when: 2023-12-29T09:56:31Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
 - kind: feat
-- message: Add performance review cycle entities for multi-tenant path
-- checksum: 78483ac9a728e33c203e5b60101a5a2911c461208269288cfb4fb2923ae919de
+- message: feat: Add notification center scaffolding
+- checksum: ebb2181108fd589be8fa5b8cbe8882115393398975d75e99ca16cc3d1e2371da

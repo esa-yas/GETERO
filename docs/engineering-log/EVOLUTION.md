@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13720 / 37897
+Progress: 13721 / 37897
 
-- `2023-12-28T08:49:05Z` — **Grace Osei**: refactor: Refactor CRM repositories for tenant scoping behind feature flag
 - `2023-12-28T08:57:14Z` — **Jonah Blake**: feat: Add task comments and mentions across packages
 - `2023-12-28T09:06:25Z` — **Marcus Webb**: refactor: Simplify LMS progress calculation pipeline
 - `2023-12-28T10:16:37Z` — **Kai Nakamura**: Normalize list DTO mappers across modules
@@ -44,3 +43,4 @@ Progress: 13720 / 37897
 - `2023-12-29T09:18:41Z` — **Hannah Lind**: Upgrade Prisma and regenerate client
 - `2023-12-29T09:30:04Z` — **Priya Nair**: feat: Add certificate issuance records
 - `2023-12-29T09:53:07Z` — **Grace Osei**: Add performance review cycle entities for multi-tenant path
+- `2023-12-29T09:56:31Z` — **Jonah Blake**: feat: Add notification center scaffolding
