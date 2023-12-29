@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13724
-- when: 2023-12-29T12:18:41Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 13725
+- when: 2023-12-29T12:27:40Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Bump Fastify and security-related plugins (#5724)
-- checksum: 4e929f249fa438f8d378088e193f12557d4780964505e1fbd9374d799694f18d
+- kind: security
+- message: Add signed URL pattern for file downloads for multi-tenant path
+- checksum: dbd88aa65b5a50b69931d34db1e025b8f8462f1f88242735ad93de426be36071
