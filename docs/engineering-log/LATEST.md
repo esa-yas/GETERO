@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13711
-- when: 2023-12-29T00:44:38Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 13712
+- when: 2023-12-29T00:46:49Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add performance review cycle entities (#5711)
-- checksum: 4de8e3e13b605e1a094b35772ce9c7b2c07ff5d457acb628c4560b3a4177fc33
+- message: feat: Add learning path composition
+- checksum: 9c0a48b405923e135194627888aed678286e2455e1cb76a56c744b7305bd5b2b
