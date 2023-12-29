@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13716 / 37897
+Progress: 13717 / 37897
 
-- `2023-12-28T07:25:14Z` — **Leo Petrov**: test: Add course enrollment integration coverage across packages
 - `2023-12-28T07:35:09Z` — **Jonah Blake**: feat: Add task comments and mentions (#5678)
 - `2023-12-28T08:14:53Z` — **Priya Nair**: Expand roadmap for education module epics for multi-tenant path
 - `2023-12-28T08:21:55Z` — **Marcus Webb**: feat: Add instructor dashboard aggregate queries
@@ -44,3 +43,4 @@ Progress: 13716 / 37897
 - `2023-12-29T06:02:40Z` — **Jonah Blake**: feat: Add instructor dashboard aggregate queries after incident review
 - `2023-12-29T07:31:20Z` — **Grace Osei**: feat: Add milestone tracking for projects
 - `2023-12-29T09:00:25Z` — **Kai Nakamura**: Fix leave balance double-decrement across packages
+- `2023-12-29T09:09:53Z` — **Hannah Lind**: feat: Add attendance clock-in/out endpoints (#5717)
