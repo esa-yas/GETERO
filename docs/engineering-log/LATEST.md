@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13744
-- when: 2023-12-30T10:12:03Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 13745
+- when: 2023-12-30T11:48:12Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add Kanban column configuration per project for multi-tenant path
-- checksum: 792adc323eab3a4a4cffd5dd449ce67b6dd518228811e41635aa4243c3348471
+- kind: security
+- message: Add signed URL pattern for file downloads in API gateway
+- checksum: b017aa9183c5949e5e3ad450e57aa43385dc39b2fdd89683eb2f1933bd810dd2
