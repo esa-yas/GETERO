@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13746
-- when: 2023-12-30T13:03:59Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 13747
+- when: 2023-12-30T15:33:46Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Document LMS certificate generation rules
-- checksum: f6652d15f6c36f35acd6aa8932aa5e42a8c8e3e398283ff86931c84a5372c2ab
+- kind: feat
+- message: feat: Add milestone tracking for projects
+- checksum: dd6e6cbf489917ecdb1cd5f3ce829817e7126f55dc54c5f98361ca476a1d4736
