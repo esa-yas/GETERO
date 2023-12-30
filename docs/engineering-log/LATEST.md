@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13745
-- when: 2023-12-30T11:48:12Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 13746
+- when: 2023-12-30T13:03:59Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: security
-- message: Add signed URL pattern for file downloads in API gateway
-- checksum: b017aa9183c5949e5e3ad450e57aa43385dc39b2fdd89683eb2f1933bd810dd2
+- kind: docs
+- message: docs: Document LMS certificate generation rules
+- checksum: f6652d15f6c36f35acd6aa8932aa5e42a8c8e3e398283ff86931c84a5372c2ab

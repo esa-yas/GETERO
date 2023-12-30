@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13745 / 37897
+Progress: 13746 / 37897
 
-- `2023-12-28T20:44:31Z` — **Theo Martin**: docs: Expand roadmap for education module epics
 - `2023-12-28T20:58:20Z` — **Diego Alvarez**: Add integration tests for lead conversion behind feature flag
 - `2023-12-28T21:35:17Z` — **Noah Okonkwo**: Add lead capture and qualification workflow
 - `2023-12-28T21:52:08Z` — **Theo Martin**: Add task comments and mentions in API gateway
@@ -44,3 +43,4 @@ Progress: 13745 / 37897
 - `2023-12-29T20:29:00Z` — **Leo Petrov**: Fix WebSocket reconnect storm on mobile networks in API gateway
 - `2023-12-30T10:12:03Z` — **Kai Nakamura**: feat: Add Kanban column configuration per project for multi-tenant path
 - `2023-12-30T11:48:12Z` — **Sofia Park**: Add signed URL pattern for file downloads in API gateway
+- `2023-12-30T13:03:59Z` — **Hannah Lind**: docs: Document LMS certificate generation rules
