@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13749
-- when: 2023-12-30T18:38:44Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 13750
+- when: 2023-12-30T20:30:56Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add integration tests for lead conversion in API gateway
-- checksum: c06e9c9105a3da9ef400faec485c3c12cc2ca42875d467f7b4ebc185e522d632
+- kind: refactor
+- message: refactor: Split HR module into attendance and leave services with better error codes
+- checksum: 0f6ffe2e3b9b361295a002521fb70dea34dccccf28f9293866699d9c2c699651

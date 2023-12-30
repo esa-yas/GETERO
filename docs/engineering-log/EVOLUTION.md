@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13749 / 37897
+Progress: 13750 / 37897
 
-- `2023-12-28T22:54:42Z` — **Noah Okonkwo**: perf: Batch notification inserts for burst events with better error codes
 - `2023-12-29T00:44:38Z` — **Diego Alvarez**: feat: Add performance review cycle entities (#5711)
 - `2023-12-29T00:46:49Z` — **Jonah Blake**: feat: Add learning path composition
 - `2023-12-29T04:06:09Z` — **Riley Brooks**: Add leave approval workflow tests behind feature flag
@@ -44,3 +43,4 @@ Progress: 13749 / 37897
 - `2023-12-30T15:33:46Z` — **Kai Nakamura**: feat: Add milestone tracking for projects
 - `2023-12-30T17:47:27Z` — **Amira Hassan**: Batch notification inserts for burst events with better error codes
 - `2023-12-30T18:38:44Z` — **Kai Nakamura**: test: Add integration tests for lead conversion in API gateway
+- `2023-12-30T20:30:56Z` — **Amira Hassan**: refactor: Split HR module into attendance and leave services with better error codes
