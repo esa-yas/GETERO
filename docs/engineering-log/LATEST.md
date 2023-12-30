@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13748
-- when: 2023-12-30T17:47:27Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 13749
+- when: 2023-12-30T18:38:44Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: perf
-- message: Batch notification inserts for burst events with better error codes
-- checksum: 033db17e02e5b7f5d846476bf6263376208a3b05b41f2bb39b3be5eb85b06c08
+- kind: test
+- message: test: Add integration tests for lead conversion in API gateway
+- checksum: c06e9c9105a3da9ef400faec485c3c12cc2ca42875d467f7b4ebc185e522d632
