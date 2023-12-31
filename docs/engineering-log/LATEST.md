@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13755
-- when: 2023-12-31T12:31:34Z
+- commit_index: 13756
+- when: 2023-12-31T13:39:20Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix file upload MIME allowlist bypass in API gateway
-- checksum: 1ee0335d78b82c99a3026992a3bc13654a874230a79c93de897befb01d27d45e
+- kind: docs
+- message: docs: Expand roadmap for education module epics across packages
+- checksum: 362d52e293d4847d35f3c9480aa29ef6e195474a5c6975bb11ef2c4fb8193233

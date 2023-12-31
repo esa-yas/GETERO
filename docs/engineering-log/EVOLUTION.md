@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13755 / 37897
+Progress: 13756 / 37897
 
-- `2023-12-29T09:00:25Z` — **Kai Nakamura**: Fix leave balance double-decrement across packages
 - `2023-12-29T09:09:53Z` — **Hannah Lind**: feat: Add attendance clock-in/out endpoints (#5717)
 - `2023-12-29T09:18:41Z` — **Hannah Lind**: Upgrade Prisma and regenerate client
 - `2023-12-29T09:30:04Z` — **Priya Nair**: feat: Add certificate issuance records
@@ -44,3 +43,4 @@ Progress: 13755 / 37897
 - `2023-12-31T10:33:20Z` — **Kai Nakamura**: Update React Query defaults for stale times
 - `2023-12-31T10:36:49Z` — **Grace Osei**: fix: Fix CRM search pagination total count
 - `2023-12-31T12:31:34Z` — **Priya Nair**: Fix file upload MIME allowlist bypass in API gateway
+- `2023-12-31T13:39:20Z` — **Priya Nair**: docs: Expand roadmap for education module epics across packages
