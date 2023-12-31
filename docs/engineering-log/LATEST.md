@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13754
-- when: 2023-12-31T10:36:49Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 13755
+- when: 2023-12-31T12:31:34Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
 - kind: fix
-- message: fix: Fix CRM search pagination total count
-- checksum: d95c29169834149c4fee42d596f50274061ad1b66c692f4824a6acd5f1e55168
+- message: Fix file upload MIME allowlist bypass in API gateway
+- checksum: 1ee0335d78b82c99a3026992a3bc13654a874230a79c93de897befb01d27d45e
