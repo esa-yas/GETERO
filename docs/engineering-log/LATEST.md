@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13758
-- when: 2023-12-31T20:29:35Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 13759
+- when: 2023-12-31T21:21:54Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
 - kind: refactor
-- message: refactor: Simplify LMS progress calculation pipeline
-- checksum: 12702cda5d29d4617b457ef0856a21903f83e715672fa39a1c27d4a06925939c
+- message: Refactor CRM repositories for tenant scoping
+- checksum: 0bbfeda2ceb728fd3008139577e985d1ecb90d5c2412add9b5ae282b82db7d19

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13758 / 37897
+Progress: 13759 / 37897
 
-- `2023-12-29T09:30:04Z` — **Priya Nair**: feat: Add certificate issuance records
 - `2023-12-29T09:53:07Z` — **Grace Osei**: Add performance review cycle entities for multi-tenant path
 - `2023-12-29T09:56:31Z` — **Jonah Blake**: feat: Add notification center scaffolding
 - `2023-12-29T10:24:49Z` — **Riley Brooks**: refactor: Simplify LMS progress calculation pipeline
@@ -44,3 +43,4 @@ Progress: 13758 / 37897
 - `2023-12-31T13:39:20Z` — **Priya Nair**: docs: Expand roadmap for education module epics across packages
 - `2023-12-31T18:50:19Z` — **Diego Alvarez**: refactor: Normalize list DTO mappers across modules
 - `2023-12-31T20:29:35Z` — **Amira Hassan**: refactor: Simplify LMS progress calculation pipeline
+- `2023-12-31T21:21:54Z` — **Elena Rossi**: Refactor CRM repositories for tenant scoping
