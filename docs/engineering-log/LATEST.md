@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13757
-- when: 2023-12-31T18:50:19Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 13758
+- when: 2023-12-31T20:29:35Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
 - kind: refactor
-- message: refactor: Normalize list DTO mappers across modules
-- checksum: ff39f1b1c6679caa8cedbd4a0e8ce1cd573fc4b55732af4235700628e9faf678
+- message: refactor: Simplify LMS progress calculation pipeline
+- checksum: 12702cda5d29d4617b457ef0856a21903f83e715672fa39a1c27d4a06925939c

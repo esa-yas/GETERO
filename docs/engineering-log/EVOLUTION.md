@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13757 / 37897
+Progress: 13758 / 37897
 
-- `2023-12-29T09:18:41Z` — **Hannah Lind**: Upgrade Prisma and regenerate client
 - `2023-12-29T09:30:04Z` — **Priya Nair**: feat: Add certificate issuance records
 - `2023-12-29T09:53:07Z` — **Grace Osei**: Add performance review cycle entities for multi-tenant path
 - `2023-12-29T09:56:31Z` — **Jonah Blake**: feat: Add notification center scaffolding
@@ -44,3 +43,4 @@ Progress: 13757 / 37897
 - `2023-12-31T12:31:34Z` — **Priya Nair**: Fix file upload MIME allowlist bypass in API gateway
 - `2023-12-31T13:39:20Z` — **Priya Nair**: docs: Expand roadmap for education module epics across packages
 - `2023-12-31T18:50:19Z` — **Diego Alvarez**: refactor: Normalize list DTO mappers across modules
+- `2023-12-31T20:29:35Z` — **Amira Hassan**: refactor: Simplify LMS progress calculation pipeline
