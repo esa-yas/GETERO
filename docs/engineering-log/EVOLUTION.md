@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13752 / 37897
+Progress: 13753 / 37897
 
-- `2023-12-29T04:06:09Z` — **Riley Brooks**: Add leave approval workflow tests behind feature flag
 - `2023-12-29T06:02:40Z` — **Jonah Blake**: feat: Add instructor dashboard aggregate queries after incident review
 - `2023-12-29T07:31:20Z` — **Grace Osei**: feat: Add milestone tracking for projects
 - `2023-12-29T09:00:25Z` — **Kai Nakamura**: Fix leave balance double-decrement across packages
@@ -44,3 +43,4 @@ Progress: 13752 / 37897
 - `2023-12-30T20:30:56Z` — **Amira Hassan**: refactor: Split HR module into attendance and leave services with better error codes
 - `2023-12-30T20:46:43Z` — **Diego Alvarez**: feat: Add task comments and mentions for multi-tenant path
 - `2023-12-31T08:07:08Z` — **Noah Okonkwo**: Add leave approval workflow tests
+- `2023-12-31T10:33:20Z` — **Kai Nakamura**: Update React Query defaults for stale times

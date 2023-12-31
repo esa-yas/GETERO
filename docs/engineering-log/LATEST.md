@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13752
-- when: 2023-12-31T08:07:08Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 13753
+- when: 2023-12-31T10:33:20Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: test
-- message: Add leave approval workflow tests
-- checksum: a5d6489ee1c83653ddbfcc09c9e50d6849ba958533ff08de170fb0bcdb14e991
+- kind: chore
+- message: Update React Query defaults for stale times
+- checksum: 07063aa0b07f1febab7db8a24bf3103028085a865fe5997bb9377039532307bc
