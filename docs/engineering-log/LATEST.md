@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13780
-- when: 2024-01-01T15:32:43Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 13781
+- when: 2024-01-01T15:44:08Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
 - kind: test
-- message: test: Expand CRM customer search unit tests behind feature flag
-- checksum: 65e523d704d4327e1c818320da781c051da7032f286526552e39936006b0ef00
+- message: Add leave approval workflow tests
+- checksum: c4eaf202e4eab1270a3e4908ea8afc92c07db9b814157c2a77f7885ddaeb526c
