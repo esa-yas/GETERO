@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13776 / 37897
+Progress: 13777 / 37897
 
-- `2023-12-29T18:14:23Z` — **Diego Alvarez**: fix: Fix task assignee unique constraint clash (#5737)
 - `2023-12-29T18:36:27Z` — **Hannah Lind**: test: Add project kanban move regression tests (#5738)
 - `2023-12-29T18:54:46Z` — **Diego Alvarez**: chore: Bump Fastify and security-related plugins
 - `2023-12-29T19:20:50Z` — **Ava Chen**: test: Add integration tests for lead conversion for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 13776 / 37897
 - `2024-01-01T13:29:05Z` — **Noah Okonkwo**: feat: Add webhook endpoint registration (#5774)
 - `2024-01-01T13:41:04Z` — **Noah Okonkwo**: Normalize list DTO mappers across modules (#5775)
 - `2024-01-01T14:18:55Z` — **Noah Okonkwo**: Add leave approval workflow tests
+- `2024-01-01T14:38:00Z` — **Elena Rossi**: Split HR module into attendance and leave services

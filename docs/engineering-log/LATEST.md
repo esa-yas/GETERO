@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13776
-- when: 2024-01-01T14:18:55Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 13777
+- when: 2024-01-01T14:38:00Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: test
-- message: Add leave approval workflow tests
-- checksum: 5e2c078c9d03c1e6d7978b2a62041685d92e45b4268079e653571fa24bc4576b
+- kind: refactor
+- message: Split HR module into attendance and leave services
+- checksum: 6374ce142c33bf4b5160843da5a3c2b58b3a3c68023842527373155711d33056
