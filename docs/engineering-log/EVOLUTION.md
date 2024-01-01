@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13775 / 37897
+Progress: 13776 / 37897
 
-- `2023-12-29T18:07:21Z` — **Riley Brooks**: refactor: Extract project permission checks shared helper
 - `2023-12-29T18:14:23Z` — **Diego Alvarez**: fix: Fix task assignee unique constraint clash (#5737)
 - `2023-12-29T18:36:27Z` — **Hannah Lind**: test: Add project kanban move regression tests (#5738)
 - `2023-12-29T18:54:46Z` — **Diego Alvarez**: chore: Bump Fastify and security-related plugins
@@ -44,3 +43,4 @@ Progress: 13775 / 37897
 - `2024-01-01T13:16:13Z` — **Priya Nair**: Add contract validation schema tests
 - `2024-01-01T13:29:05Z` — **Noah Okonkwo**: feat: Add webhook endpoint registration (#5774)
 - `2024-01-01T13:41:04Z` — **Noah Okonkwo**: Normalize list DTO mappers across modules (#5775)
+- `2024-01-01T14:18:55Z` — **Noah Okonkwo**: Add leave approval workflow tests
