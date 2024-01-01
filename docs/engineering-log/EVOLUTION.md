@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13761 / 37897
+Progress: 13762 / 37897
 
-- `2023-12-29T10:24:49Z` — **Riley Brooks**: refactor: Simplify LMS progress calculation pipeline
 - `2023-12-29T10:57:00Z` — **Hannah Lind**: Update React Query defaults for stale times
 - `2023-12-29T12:18:41Z` — **Amira Hassan**: chore: Bump Fastify and security-related plugins (#5724)
 - `2023-12-29T12:27:40Z` — **Priya Nair**: Add signed URL pattern for file downloads for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 13761 / 37897
 - `2023-12-31T21:21:54Z` — **Elena Rossi**: Refactor CRM repositories for tenant scoping
 - `2024-01-01T03:26:43Z` — **Riley Brooks**: test: Add leave approval workflow tests
 - `2024-01-01T06:38:10Z` — **Elena Rossi**: Optimize customer search query performance
+- `2024-01-01T07:22:45Z` — **Riley Brooks**: Refactor CRM repositories for tenant scoping

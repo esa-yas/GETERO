@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13761
-- when: 2024-01-01T06:38:10Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 13762
+- when: 2024-01-01T07:22:45Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: perf
-- message: Optimize customer search query performance
-- checksum: bb597f8809afd94ecf52daffaf7840ecea6a2cc853608e86d0d2ed31969e4cbc
+- kind: refactor
+- message: Refactor CRM repositories for tenant scoping
+- checksum: 6875ff7d9a0cfdcb2d31ea0e83ae409deeb7dbc2b8b48484e94e498e7f3e9191
