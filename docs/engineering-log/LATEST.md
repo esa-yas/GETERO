@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13782
-- when: 2024-01-01T16:39:17Z
+- commit_index: 13783
+- when: 2024-01-01T18:57:43Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: feat
-- message: Add customer communication history notes across packages
-- checksum: 30ede5b611ce6053621fc9cb024e7ae7eaa2e0cac7f59595d7c30dc6899d4897
+- kind: perf
+- message: Add covering indexes for task board queries (#5783)
+- checksum: 5fb46a169dc5c4726942655ca604f02818a72024ed0f5ddbd611bb1c91c5f031
