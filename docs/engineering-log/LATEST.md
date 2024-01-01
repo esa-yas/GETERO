@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13759
-- when: 2023-12-31T21:21:54Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 13760
+- when: 2024-01-01T03:26:43Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: refactor
-- message: Refactor CRM repositories for tenant scoping
-- checksum: 0bbfeda2ceb728fd3008139577e985d1ecb90d5c2412add9b5ae282b82db7d19
+- kind: test
+- message: test: Add leave approval workflow tests
+- checksum: 40dedf699f02e16668592f25fec778a97a3ddc7cf098da88dc51b50e1d37f870
