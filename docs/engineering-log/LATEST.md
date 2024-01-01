@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13770
-- when: 2024-01-01T10:22:51Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 13771
+- when: 2024-01-01T12:13:31Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Expand roadmap for education module epics (#5770)
-- checksum: 7ce303a22ae15f2eaa3518074497b064b013a3b7942df110d05f69eff90e4dfe
+- kind: feat
+- message: feat: Add lead capture and qualification workflow
+- checksum: 3ea783424b94f8a8f0a16a67b0ec6db4d6711a9d9d0f72266f002a2fbd0d0556
