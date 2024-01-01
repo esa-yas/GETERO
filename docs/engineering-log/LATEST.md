@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13785
-- when: 2024-01-01T19:51:33Z
+- commit_index: 13786
+- when: 2024-01-01T20:34:19Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: test
-- message: Add contract validation schema tests
-- checksum: 99f51e942a09bda76b30578cc238b79dbf4ef94f77c4a167dd9a6e6e3018c9ba
+- kind: chore
+- message: Upgrade Prisma and regenerate client
+- checksum: abbdca7030a025ec40e91db7162a6699d760d085831a720f37683b969a54133a
