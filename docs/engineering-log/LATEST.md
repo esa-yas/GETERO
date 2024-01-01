@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13769
-- when: 2024-01-01T10:17:00Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 13770
+- when: 2024-01-01T10:22:51Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: test
-- message: Expand CRM customer search unit tests
-- checksum: 65707e56718c2147310d3766f193aecf0fc2eed12b2ff514cccdb7441aae40d1
+- kind: docs
+- message: docs: Expand roadmap for education module epics (#5770)
+- checksum: 7ce303a22ae15f2eaa3518074497b064b013a3b7942df110d05f69eff90e4dfe
