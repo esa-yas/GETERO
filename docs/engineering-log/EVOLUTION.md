@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13766 / 37897
+Progress: 13767 / 37897
 
-- `2023-12-29T14:00:55Z` — **Elena Rossi**: docs: Document LMS certificate generation rules
 - `2023-12-29T14:19:04Z` — **Marcus Webb**: docs: Expand roadmap for education module epics
 - `2023-12-29T14:31:35Z` — **Marcus Webb**: chore: Upgrade Prisma and regenerate client for multi-tenant path
 - `2023-12-29T14:47:03Z` — **Diego Alvarez**: feat: Add lesson progress tracking
@@ -44,3 +43,4 @@ Progress: 13766 / 37897
 - `2024-01-01T08:10:44Z` — **Grace Osei**: Restrict role assignment to org admins
 - `2024-01-01T09:29:24Z` — **Elena Rossi**: Add contract validation schema tests
 - `2024-01-01T09:50:10Z` — **Leo Petrov**: test: Add integration tests for lead conversion after incident review
+- `2024-01-01T09:50:22Z` — **Priya Nair**: refactor: Split HR module into attendance and leave services for multi-tenant path
