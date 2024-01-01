@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13783
-- when: 2024-01-01T18:57:43Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 13784
+- when: 2024-01-01T19:44:29Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: perf
-- message: Add covering indexes for task board queries (#5783)
-- checksum: 5fb46a169dc5c4726942655ca604f02818a72024ed0f5ddbd611bb1c91c5f031
+- kind: security
+- message: security: Restrict role assignment to org admins after incident review
+- checksum: 7e54106fb391775236986a30af39af2f09ce0df61418bd64378c53bd50516e6e

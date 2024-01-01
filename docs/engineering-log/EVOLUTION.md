@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13783 / 37897
+Progress: 13784 / 37897
 
-- `2023-12-30T10:12:03Z` — **Kai Nakamura**: feat: Add Kanban column configuration per project for multi-tenant path
 - `2023-12-30T11:48:12Z` — **Sofia Park**: Add signed URL pattern for file downloads in API gateway
 - `2023-12-30T13:03:59Z` — **Hannah Lind**: docs: Document LMS certificate generation rules
 - `2023-12-30T15:33:46Z` — **Kai Nakamura**: feat: Add milestone tracking for projects
@@ -44,3 +43,4 @@ Progress: 13783 / 37897
 - `2024-01-01T15:44:08Z` — **Elena Rossi**: Add leave approval workflow tests
 - `2024-01-01T16:39:17Z` — **Ava Chen**: Add customer communication history notes across packages
 - `2024-01-01T18:57:43Z` — **Ava Chen**: Add covering indexes for task board queries (#5783)
+- `2024-01-01T19:44:29Z` — **Theo Martin**: security: Restrict role assignment to org admins after incident review
