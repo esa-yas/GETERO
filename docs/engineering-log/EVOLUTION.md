@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13816 / 37897
+Progress: 13817 / 37897
 
-- `2024-01-01T14:38:00Z` — **Elena Rossi**: Split HR module into attendance and leave services
 - `2024-01-01T14:58:59Z` — **Hannah Lind**: fix: Fix pipeline stage reorder off-by-one
 - `2024-01-01T15:14:09Z` — **Marcus Webb**: Expand CRM customer search unit tests
 - `2024-01-01T15:32:43Z` — **Marcus Webb**: test: Expand CRM customer search unit tests behind feature flag
@@ -44,3 +43,4 @@ Progress: 13816 / 37897
 - `2024-01-02T18:05:43Z` — **Sofia Park**: chore: Upgrade Prisma and regenerate client in API gateway
 - `2024-01-02T18:42:54Z` — **Riley Brooks**: Add LMS course and lesson schema across packages
 - `2024-01-02T19:37:58Z` — **Sofia Park**: refactor: Reorganize Fastify plugin registration order in API gateway
+- `2024-01-02T19:48:59Z` — **Riley Brooks**: Add project kanban move regression tests behind feature flag
