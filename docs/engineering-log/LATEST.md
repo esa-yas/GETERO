@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13803
-- when: 2024-01-02T14:22:37Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 13804
+- when: 2024-01-02T14:23:59Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Align ESLint rules across packages in API gateway
-- checksum: efa7e710c8f1a1e6ad1a60f39398403e061f137ba9581978455a7cac12c78376
+- kind: fix
+- message: Fix course enrollment capacity race behind feature flag
+- checksum: 629277fcfad030a310d192d8bd67bfb20ca647f4e3d11e3144d2472b40a3e109
