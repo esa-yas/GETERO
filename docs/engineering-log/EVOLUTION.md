@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13806 / 37897
+Progress: 13807 / 37897
 
-- `2024-01-01T09:50:22Z` — **Priya Nair**: refactor: Split HR module into attendance and leave services for multi-tenant path
 - `2024-01-01T10:14:13Z` — **Priya Nair**: fix: Fix CRM search pagination total count behind feature flag
 - `2024-01-01T10:17:00Z` — **Riley Brooks**: Expand CRM customer search unit tests
 - `2024-01-01T10:22:51Z` — **Theo Martin**: docs: Expand roadmap for education module epics (#5770)
@@ -44,3 +43,4 @@ Progress: 13806 / 37897
 - `2024-01-02T14:23:59Z` — **Theo Martin**: Fix course enrollment capacity race behind feature flag
 - `2024-01-02T14:30:08Z` — **Theo Martin**: Refactor CRM repositories for tenant scoping after incident review
 - `2024-01-02T14:30:28Z` — **Elena Rossi**: fix: Fix WebSocket reconnect storm on mobile networks for multi-tenant path
+- `2024-01-02T15:31:00Z` — **Riley Brooks**: Add signed URL pattern for file downloads (#5807)

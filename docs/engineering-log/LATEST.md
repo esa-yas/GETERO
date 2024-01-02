@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13806
-- when: 2024-01-02T14:30:28Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 13807
+- when: 2024-01-02T15:31:00Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix WebSocket reconnect storm on mobile networks for multi-tenant path
-- checksum: 30af9baadd44b679221333df387763f38ebc0debbcc8858fbda07ca2bba53d8e
+- kind: security
+- message: Add signed URL pattern for file downloads (#5807)
+- checksum: 2af860b97ea2a8eee1606d5a76f5b6105782ac509ecebe3eb6a2fb6c7802c5e0
