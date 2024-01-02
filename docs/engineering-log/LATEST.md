@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13788
-- when: 2024-01-01T21:30:14Z
+- commit_index: 13789
+- when: 2024-01-02T00:29:02Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix file upload MIME allowlist bypass
-- checksum: 734adb46cfa4e97e05c0053831d7e19dd7c82955210568ce7b63a5a98b2cf9ff
+- kind: security
+- message: Audit log permission grant/revoke events
+- checksum: 13218834a1c116377c521840fd0c98db0fc6e431b18573eea646a2a45e6bfdef
