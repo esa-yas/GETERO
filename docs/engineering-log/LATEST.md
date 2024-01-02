@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13795
-- when: 2024-01-02T10:31:09Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 13796
+- when: 2024-01-02T10:34:13Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix soft-deleted customers appearing in search for multi-tenant path
-- checksum: 48902d946ca1d25aa9b6714a75c734b027fc00ec3c519a298939a92c3bf7b5fd
+- kind: refactor
+- message: Extract project permission checks shared helper behind feature flag
+- checksum: b64e5a974b939b13707583471e779da4778dc3e97e4106eb44a4570b316b4bcd

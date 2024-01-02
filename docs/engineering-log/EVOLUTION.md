@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13795 / 37897
+Progress: 13796 / 37897
 
-- `2023-12-31T13:39:20Z` — **Priya Nair**: docs: Expand roadmap for education module epics across packages
 - `2023-12-31T18:50:19Z` — **Diego Alvarez**: refactor: Normalize list DTO mappers across modules
 - `2023-12-31T20:29:35Z` — **Amira Hassan**: refactor: Simplify LMS progress calculation pipeline
 - `2023-12-31T21:21:54Z` — **Elena Rossi**: Refactor CRM repositories for tenant scoping
@@ -44,3 +43,4 @@ Progress: 13795 / 37897
 - `2024-01-02T08:47:11Z` — **Riley Brooks**: feat: Add CRM customer profile model with better error codes
 - `2024-01-02T09:05:41Z` — **Kai Nakamura**: Fix WebSocket reconnect storm on mobile networks
 - `2024-01-02T10:31:09Z` — **Kai Nakamura**: Fix soft-deleted customers appearing in search for multi-tenant path
+- `2024-01-02T10:34:13Z` — **Noah Okonkwo**: Extract project permission checks shared helper behind feature flag
