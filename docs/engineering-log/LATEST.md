@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13808
-- when: 2024-01-02T16:07:16Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 13809
+- when: 2024-01-02T16:40:51Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: feat
-- message: Add learning path composition after incident review
-- checksum: f70149d7b45b4808027ea11e15ebfbce552b02d64249697a047c82b40f85b962
+- kind: test
+- message: Add project kanban move regression tests across packages
+- checksum: 0b3f9c18e4ede7f3ffda2d9ebb71866d53f2d030c9b913c38765fbd400dce606
