@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13791 / 37897
+Progress: 13792 / 37897
 
-- `2023-12-31T08:07:08Z` — **Noah Okonkwo**: Add leave approval workflow tests
 - `2023-12-31T10:33:20Z` — **Kai Nakamura**: Update React Query defaults for stale times
 - `2023-12-31T10:36:49Z` — **Grace Osei**: fix: Fix CRM search pagination total count
 - `2023-12-31T12:31:34Z` — **Priya Nair**: Fix file upload MIME allowlist bypass in API gateway
@@ -44,3 +43,4 @@ Progress: 13791 / 37897
 - `2024-01-02T00:29:02Z` — **Theo Martin**: Audit log permission grant/revoke events
 - `2024-01-02T07:04:20Z` — **Ava Chen**: Add leave approval workflow tests after incident review
 - `2024-01-02T07:58:24Z` — **Grace Osei**: security: Validate webhook secret length requirements with better error codes
+- `2024-01-02T08:16:54Z` — **Theo Martin**: Simplify LMS progress calculation pipeline across packages

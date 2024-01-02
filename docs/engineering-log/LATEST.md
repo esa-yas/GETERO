@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13791
-- when: 2024-01-02T07:58:24Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 13792
+- when: 2024-01-02T08:16:54Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: security
-- message: security: Validate webhook secret length requirements with better error codes
-- checksum: 0e81244b6ae064dc45a827f11eec65d93ba83e2807e0cf3b1efeff1f0f305e4e
+- kind: refactor
+- message: Simplify LMS progress calculation pipeline across packages
+- checksum: d41dc94481b27d21df8c5555bc0b28682319e4f595e4980abcf8ea06d7b4c665
