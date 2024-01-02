@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13801
-- when: 2024-01-02T13:17:22Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 13802
+- when: 2024-01-02T13:54:56Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
 - kind: security
-- message: Validate webhook secret length requirements
-- checksum: a0a5e24be3961396e70a66cc81483f0ea6249e7e8b706ad40da0f10a88ef254b
+- message: Restrict role assignment to org admins
+- checksum: d20065a34088cd46f94b321eef5b7cd8e2c8ebb027c8ca3aeb3f8fabe0a3cebf
