@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13812
-- when: 2024-01-02T17:21:51Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 13813
+- when: 2024-01-02T17:28:20Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: perf
-- message: Improve database indexing strategy for CRM with better error codes
-- checksum: 310a578db9adb0766cade2d46b718b792cc7248ec52ba2ec23862f24f78f2991
+- kind: feat
+- message: feat: Add customer communication history notes (#5813)
+- checksum: f19928761db95a39db900aa06563e9c3359cb6e4b290c7613d4ad31e2ab47923
