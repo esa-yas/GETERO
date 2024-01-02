@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13814 / 37897
+Progress: 13815 / 37897
 
-- `2024-01-01T13:41:04Z` — **Noah Okonkwo**: Normalize list DTO mappers across modules (#5775)
 - `2024-01-01T14:18:55Z` — **Noah Okonkwo**: Add leave approval workflow tests
 - `2024-01-01T14:38:00Z` — **Elena Rossi**: Split HR module into attendance and leave services
 - `2024-01-01T14:58:59Z` — **Hannah Lind**: fix: Fix pipeline stage reorder off-by-one
@@ -44,3 +43,4 @@ Progress: 13814 / 37897
 - `2024-01-02T17:21:51Z` — **Noah Okonkwo**: Improve database indexing strategy for CRM with better error codes
 - `2024-01-02T17:28:20Z` — **Hannah Lind**: feat: Add customer communication history notes (#5813)
 - `2024-01-02T18:05:43Z` — **Sofia Park**: chore: Upgrade Prisma and regenerate client in API gateway
+- `2024-01-02T18:42:54Z` — **Riley Brooks**: Add LMS course and lesson schema across packages
