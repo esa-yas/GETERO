@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13818
-- when: 2024-01-02T21:27:57Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 13819
+- when: 2024-01-02T21:29:55Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add notification center scaffolding
-- checksum: 1900c1963feb92ad8f003473ad4b76ed0ce90dbf308d388205ef4d9037f32d50
+- message: feat: Add opportunity amount forecasting fields for multi-tenant path
+- checksum: 603b7ab76fb89fd10b0a71cce0e1f93ee78c5f59eae164055b3b91717df33ebd
