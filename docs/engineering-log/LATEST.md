@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13793
-- when: 2024-01-02T08:47:11Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 13794
+- when: 2024-01-02T09:05:41Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add CRM customer profile model with better error codes
-- checksum: 20dc741964d4980bbecd95c74ee1dc60959c95bf071b76458f7fb801ba21a4fb
+- kind: fix
+- message: Fix WebSocket reconnect storm on mobile networks
+- checksum: 1e3c5213a2a210433d2edf741cf4326708990e6746f1279d0d41baec065540a7
