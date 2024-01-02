@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13800
-- when: 2024-01-02T13:12:44Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 13801
+- when: 2024-01-02T13:17:22Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add leave approval workflow tests after incident review
-- checksum: 7fc2006c5fe55feeea850b8c1b4fa48718ea8b4b876c3420e826a46c46b1c626
+- kind: security
+- message: Validate webhook secret length requirements
+- checksum: a0a5e24be3961396e70a66cc81483f0ea6249e7e8b706ad40da0f10a88ef254b
