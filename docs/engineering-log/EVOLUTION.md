@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13810 / 37897
+Progress: 13811 / 37897
 
-- `2024-01-01T12:13:31Z` — **Priya Nair**: feat: Add lead capture and qualification workflow
 - `2024-01-01T12:44:32Z` — **Noah Okonkwo**: feat: Add skills taxonomy and employee skills (#5772)
 - `2024-01-01T13:16:13Z` — **Priya Nair**: Add contract validation schema tests
 - `2024-01-01T13:29:05Z` — **Noah Okonkwo**: feat: Add webhook endpoint registration (#5774)
@@ -44,3 +43,4 @@ Progress: 13810 / 37897
 - `2024-01-02T16:07:16Z` — **Ava Chen**: Add learning path composition after incident review
 - `2024-01-02T16:40:51Z` — **Jonah Blake**: Add project kanban move regression tests across packages
 - `2024-01-02T16:45:37Z` — **Amira Hassan**: Fix soft-deleted customers appearing in search behind feature flag
+- `2024-01-02T17:01:15Z` — **Riley Brooks**: test: Add leave approval workflow tests behind feature flag
