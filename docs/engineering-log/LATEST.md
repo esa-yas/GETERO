@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13804
-- when: 2024-01-02T14:23:59Z
+- commit_index: 13805
+- when: 2024-01-02T14:30:08Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix course enrollment capacity race behind feature flag
-- checksum: 629277fcfad030a310d192d8bd67bfb20ca647f4e3d11e3144d2472b40a3e109
+- kind: refactor
+- message: Refactor CRM repositories for tenant scoping after incident review
+- checksum: c1c96f819ad0bed719b24ef227010c6bbba541fbb38367c5550ee832e4f66305
