@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13805
-- when: 2024-01-02T14:30:08Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 13806
+- when: 2024-01-02T14:30:28Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: refactor
-- message: Refactor CRM repositories for tenant scoping after incident review
-- checksum: c1c96f819ad0bed719b24ef227010c6bbba541fbb38367c5550ee832e4f66305
+- kind: fix
+- message: fix: Fix WebSocket reconnect storm on mobile networks for multi-tenant path
+- checksum: 30af9baadd44b679221333df387763f38ebc0debbcc8858fbda07ca2bba53d8e
