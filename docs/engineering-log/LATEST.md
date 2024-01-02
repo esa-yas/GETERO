@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13792
-- when: 2024-01-02T08:16:54Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 13793
+- when: 2024-01-02T08:47:11Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: refactor
-- message: Simplify LMS progress calculation pipeline across packages
-- checksum: d41dc94481b27d21df8c5555bc0b28682319e4f595e4980abcf8ea06d7b4c665
+- kind: feat
+- message: feat: Add CRM customer profile model with better error codes
+- checksum: 20dc741964d4980bbecd95c74ee1dc60959c95bf071b76458f7fb801ba21a4fb
