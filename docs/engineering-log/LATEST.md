@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13811
-- when: 2024-01-02T17:01:15Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 13812
+- when: 2024-01-02T17:21:51Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add leave approval workflow tests behind feature flag
-- checksum: 809b3614c7f11dbda56b797d310f3db6f08b5cba537e6995593a37ebb0cb812c
+- kind: perf
+- message: Improve database indexing strategy for CRM with better error codes
+- checksum: 310a578db9adb0766cade2d46b718b792cc7248ec52ba2ec23862f24f78f2991
