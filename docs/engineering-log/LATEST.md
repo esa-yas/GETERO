@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13817
-- when: 2024-01-02T19:48:59Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 13818
+- when: 2024-01-02T21:27:57Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: test
-- message: Add project kanban move regression tests behind feature flag
-- checksum: d5fce843831dbbe04adb1d135f2ff3eb7d386b4194edd3d52dd603fb0a8302a3
+- kind: feat
+- message: feat: Add notification center scaffolding
+- checksum: 1900c1963feb92ad8f003473ad4b76ed0ce90dbf308d388205ef4d9037f32d50
