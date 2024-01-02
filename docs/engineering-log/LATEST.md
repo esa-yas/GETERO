@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13799
-- when: 2024-01-02T12:08:35Z
+- commit_index: 13800
+- when: 2024-01-02T13:12:44Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add API key management for integrations
-- checksum: 047de85c99ddd8336a9ff8c775fb6d3cc4db475c3b6480e4ad164c481038cf32
+- kind: test
+- message: test: Add leave approval workflow tests after incident review
+- checksum: 7fc2006c5fe55feeea850b8c1b4fa48718ea8b4b876c3420e826a46c46b1c626
