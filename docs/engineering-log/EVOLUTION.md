@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13831 / 37897
+Progress: 13832 / 37897
 
-- `2024-01-02T08:16:54Z` — **Theo Martin**: Simplify LMS progress calculation pipeline across packages
 - `2024-01-02T08:47:11Z` — **Riley Brooks**: feat: Add CRM customer profile model with better error codes
 - `2024-01-02T09:05:41Z` — **Kai Nakamura**: Fix WebSocket reconnect storm on mobile networks
 - `2024-01-02T10:31:09Z` — **Kai Nakamura**: Fix soft-deleted customers appearing in search for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 13831 / 37897
 - `2024-01-03T13:16:24Z` — **Riley Brooks**: fix: Fix WebSocket reconnect storm on mobile networks
 - `2024-01-03T13:42:12Z` — **Priya Nair**: Bump Fastify and security-related plugins with better error codes
 - `2024-01-03T13:51:01Z` — **Noah Okonkwo**: feat: Add webhook endpoint registration
+- `2024-01-03T14:00:26Z` — **Kai Nakamura**: feat: Add CRM customer profile model behind feature flag

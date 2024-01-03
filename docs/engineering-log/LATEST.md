@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13831
-- when: 2024-01-03T13:51:01Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 13832
+- when: 2024-01-03T14:00:26Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add webhook endpoint registration
-- checksum: 00234907543216f633e3503d8b252fa1cd967016e4f32ff841aeebe67f26b3ee
+- message: feat: Add CRM customer profile model behind feature flag
+- checksum: a2325ea555498bcee92c7e8da7faf34c3369d6519a35e0549ee6dfa9630d06cc
