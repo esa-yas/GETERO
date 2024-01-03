@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13832
-- when: 2024-01-03T14:00:26Z
+- commit_index: 13833
+- when: 2024-01-03T14:03:54Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add CRM customer profile model behind feature flag
-- checksum: a2325ea555498bcee92c7e8da7faf34c3369d6519a35e0549ee6dfa9630d06cc
+- kind: fix
+- message: fix: Fix sprint date validation when overlapping across packages
+- checksum: b199f771e971deb51ba1db59ef169bbdf7222e446b7fdd7812f817cc9d01702f
