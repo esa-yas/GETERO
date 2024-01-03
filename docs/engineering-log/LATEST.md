@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13839
-- when: 2024-01-03T16:53:48Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 13840
+- when: 2024-01-03T17:04:56Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
 - kind: fix
-- message: Fix sprint date validation when overlapping after incident review
-- checksum: 891c32d456313f0491e7d0a9af868c49f0677efe6d4678b2e18742309e82c78a
+- message: fix: Fix task assignee unique constraint clash behind feature flag
+- checksum: 6c682c13d2641a30be10bb905dff4e6b8548ef70a125a9160d69a1990ff4b69b

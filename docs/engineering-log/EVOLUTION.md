@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13839 / 37897
+Progress: 13840 / 37897
 
-- `2024-01-02T13:12:44Z` — **Leo Petrov**: test: Add leave approval workflow tests after incident review
 - `2024-01-02T13:17:22Z` — **Marcus Webb**: Validate webhook secret length requirements
 - `2024-01-02T13:54:56Z` — **Jonah Blake**: Restrict role assignment to org admins
 - `2024-01-02T14:22:37Z` — **Elena Rossi**: chore: Align ESLint rules across packages in API gateway
@@ -44,3 +43,4 @@ Progress: 13839 / 37897
 - `2024-01-03T15:22:42Z` — **Noah Okonkwo**: Add signed URL pattern for file downloads
 - `2024-01-03T15:35:20Z` — **Noah Okonkwo**: security: Enforce tenant isolation on CRM list endpoints in API gateway
 - `2024-01-03T16:53:48Z` — **Elena Rossi**: Fix sprint date validation when overlapping after incident review
+- `2024-01-03T17:04:56Z` — **Leo Petrov**: fix: Fix task assignee unique constraint clash behind feature flag
