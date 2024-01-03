@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13835
-- when: 2024-01-03T14:40:25Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 13836
+- when: 2024-01-03T14:40:52Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: security
-- message: security: Audit log permission grant/revoke events after incident review
-- checksum: 53e11abeb394036a26eb5ba136c70ba3bbead9c52599331be6c32fe072138a6a
+- kind: fix
+- message: Fix attendance timezone boundary
+- checksum: 58c31e7280f8c606194f47226826cface50a9f714f8d3596f18ca9dd80aaa4dd
