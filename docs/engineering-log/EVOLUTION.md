@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13833 / 37897
+Progress: 13834 / 37897
 
-- `2024-01-02T09:05:41Z` — **Kai Nakamura**: Fix WebSocket reconnect storm on mobile networks
 - `2024-01-02T10:31:09Z` — **Kai Nakamura**: Fix soft-deleted customers appearing in search for multi-tenant path
 - `2024-01-02T10:34:13Z` — **Noah Okonkwo**: Extract project permission checks shared helper behind feature flag
 - `2024-01-02T10:40:02Z` — **Diego Alvarez**: Add assignment submission flow
@@ -44,3 +43,4 @@ Progress: 13833 / 37897
 - `2024-01-03T13:51:01Z` — **Noah Okonkwo**: feat: Add webhook endpoint registration
 - `2024-01-03T14:00:26Z` — **Kai Nakamura**: feat: Add CRM customer profile model behind feature flag
 - `2024-01-03T14:03:54Z` — **Kai Nakamura**: fix: Fix sprint date validation when overlapping across packages
+- `2024-01-03T14:39:54Z` — **Jonah Blake**: refactor: Refactor CRM repositories for tenant scoping across packages
