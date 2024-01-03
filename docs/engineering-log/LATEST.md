@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13824
-- when: 2024-01-03T08:12:04Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 13825
+- when: 2024-01-03T08:33:50Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add skills taxonomy and employee skills for multi-tenant path
-- checksum: 8a1af86129b4a86c509beacd1261897e9ae154491f3a2c01a426f1010d82c619
+- kind: test
+- message: Add leave approval workflow tests behind feature flag
+- checksum: 900496ac68b29c22f9879e16c93b353a0c1a053ed5ea964f021becdd7b9b7eab

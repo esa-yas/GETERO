@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13824 / 37897
+Progress: 13825 / 37897
 
-- `2024-01-01T19:51:33Z` — **Leo Petrov**: Add contract validation schema tests
 - `2024-01-01T20:34:19Z` — **Leo Petrov**: Upgrade Prisma and regenerate client
 - `2024-01-01T21:08:30Z` — **Priya Nair**: Update React Query defaults for stale times
 - `2024-01-01T21:30:14Z` — **Theo Martin**: Fix file upload MIME allowlist bypass
@@ -44,3 +43,4 @@ Progress: 13824 / 37897
 - `2024-01-03T07:11:49Z` — **Amira Hassan**: docs: Add HR leave policy configuration guide (#5822)
 - `2024-01-03T07:17:04Z` — **Grace Osei**: Optimize customer search query performance across packages
 - `2024-01-03T08:12:04Z` — **Jonah Blake**: feat: Add skills taxonomy and employee skills for multi-tenant path
+- `2024-01-03T08:33:50Z` — **Theo Martin**: Add leave approval workflow tests behind feature flag
