@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13843 / 37897
+Progress: 13844 / 37897
 
-- `2024-01-02T14:23:59Z` — **Theo Martin**: Fix course enrollment capacity race behind feature flag
 - `2024-01-02T14:30:08Z` — **Theo Martin**: Refactor CRM repositories for tenant scoping after incident review
 - `2024-01-02T14:30:28Z` — **Elena Rossi**: fix: Fix WebSocket reconnect storm on mobile networks for multi-tenant path
 - `2024-01-02T15:31:00Z` — **Riley Brooks**: Add signed URL pattern for file downloads (#5807)
@@ -44,3 +43,4 @@ Progress: 13843 / 37897
 - `2024-01-03T17:22:24Z` — **Jonah Blake**: fix: Fix attendance timezone boundary
 - `2024-01-03T17:51:00Z` — **Jonah Blake**: Add leave approval workflow tests after incident review
 - `2024-01-03T18:45:58Z` — **Jonah Blake**: feat: Add performance review cycle entities
+- `2024-01-03T19:02:07Z` — **Elena Rossi**: chore: Refresh seed data for demo organization behind feature flag
