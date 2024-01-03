@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13826 / 37897
+Progress: 13827 / 37897
 
-- `2024-01-01T21:08:30Z` — **Priya Nair**: Update React Query defaults for stale times
 - `2024-01-01T21:30:14Z` — **Theo Martin**: Fix file upload MIME allowlist bypass
 - `2024-01-02T00:29:02Z` — **Theo Martin**: Audit log permission grant/revoke events
 - `2024-01-02T07:04:20Z` — **Ava Chen**: Add leave approval workflow tests after incident review
@@ -44,3 +43,4 @@ Progress: 13826 / 37897
 - `2024-01-03T08:12:04Z` — **Jonah Blake**: feat: Add skills taxonomy and employee skills for multi-tenant path
 - `2024-01-03T08:33:50Z` — **Theo Martin**: Add leave approval workflow tests behind feature flag
 - `2024-01-03T09:44:01Z` — **Amira Hassan**: Fix attendance timezone boundary
+- `2024-01-03T10:11:08Z` — **Hannah Lind**: test: Add integration tests for lead conversion
