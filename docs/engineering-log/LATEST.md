@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13844
-- when: 2024-01-03T19:02:07Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 13845
+- when: 2024-01-03T20:06:39Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Refresh seed data for demo organization behind feature flag
-- checksum: 94e1805bd351e53f2322c092139126dc8d88a8044462fac7c39bdd16b9cc13e3
+- kind: feat
+- message: Add certificate issuance records with better error codes
+- checksum: aca1ad1933fe989037619e41cee6766a463afb689ea0355e155abe7268bd1dca
