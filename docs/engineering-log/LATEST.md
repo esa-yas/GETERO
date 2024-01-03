@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13827
-- when: 2024-01-03T10:11:08Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 13828
+- when: 2024-01-03T10:45:47Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add integration tests for lead conversion
-- checksum: 84de17fd00f3f7f9ec7523d55c7fe4285c303e16654652f39a1da6b22f8f7d7b
+- kind: perf
+- message: perf: Optimize customer search query performance (#5828)
+- checksum: d0e3ddc7b9c487f30840074a0b70c3b8b277a0f21344c9427113b43e9488e820

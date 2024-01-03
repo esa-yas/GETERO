@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13827 / 37897
+Progress: 13828 / 37897
 
-- `2024-01-01T21:30:14Z` — **Theo Martin**: Fix file upload MIME allowlist bypass
 - `2024-01-02T00:29:02Z` — **Theo Martin**: Audit log permission grant/revoke events
 - `2024-01-02T07:04:20Z` — **Ava Chen**: Add leave approval workflow tests after incident review
 - `2024-01-02T07:58:24Z` — **Grace Osei**: security: Validate webhook secret length requirements with better error codes
@@ -44,3 +43,4 @@ Progress: 13827 / 37897
 - `2024-01-03T08:33:50Z` — **Theo Martin**: Add leave approval workflow tests behind feature flag
 - `2024-01-03T09:44:01Z` — **Amira Hassan**: Fix attendance timezone boundary
 - `2024-01-03T10:11:08Z` — **Hannah Lind**: test: Add integration tests for lead conversion
+- `2024-01-03T10:45:47Z` — **Sofia Park**: perf: Optimize customer search query performance (#5828)
