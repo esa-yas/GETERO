@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13840
-- when: 2024-01-03T17:04:56Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 13841
+- when: 2024-01-03T17:22:24Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
 - kind: fix
-- message: fix: Fix task assignee unique constraint clash behind feature flag
-- checksum: 6c682c13d2641a30be10bb905dff4e6b8548ef70a125a9160d69a1990ff4b69b
+- message: fix: Fix attendance timezone boundary
+- checksum: 25a328d3e8f7944bd997d7f8ecca5360a2a2aa4aa2fa9de5fdfcd76b0d4ef63f
