@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13841 / 37897
+Progress: 13842 / 37897
 
-- `2024-01-02T13:54:56Z` — **Jonah Blake**: Restrict role assignment to org admins
 - `2024-01-02T14:22:37Z` — **Elena Rossi**: chore: Align ESLint rules across packages in API gateway
 - `2024-01-02T14:23:59Z` — **Theo Martin**: Fix course enrollment capacity race behind feature flag
 - `2024-01-02T14:30:08Z` — **Theo Martin**: Refactor CRM repositories for tenant scoping after incident review
@@ -44,3 +43,4 @@ Progress: 13841 / 37897
 - `2024-01-03T16:53:48Z` — **Elena Rossi**: Fix sprint date validation when overlapping after incident review
 - `2024-01-03T17:04:56Z` — **Leo Petrov**: fix: Fix task assignee unique constraint clash behind feature flag
 - `2024-01-03T17:22:24Z` — **Jonah Blake**: fix: Fix attendance timezone boundary
+- `2024-01-03T17:51:00Z` — **Jonah Blake**: Add leave approval workflow tests after incident review
