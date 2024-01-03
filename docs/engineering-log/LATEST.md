@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13837
-- when: 2024-01-03T15:22:42Z
+- commit_index: 13838
+- when: 2024-01-03T15:35:20Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
 - kind: security
-- message: Add signed URL pattern for file downloads
-- checksum: 20456de620d38ecc2fa482beefbec6f8447eb6e86ac6c3b4904a1d5dd72d18f2
+- message: security: Enforce tenant isolation on CRM list endpoints in API gateway
+- checksum: 9c882caa6dc2ae2c472bd5376d3752ac1899e79d416a6fbbc1e59717cbbf4d09
