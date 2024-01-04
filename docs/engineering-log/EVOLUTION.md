@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13856 / 37897
+Progress: 13857 / 37897
 
-- `2024-01-02T19:48:59Z` — **Riley Brooks**: Add project kanban move regression tests behind feature flag
 - `2024-01-02T21:27:57Z` — **Noah Okonkwo**: feat: Add notification center scaffolding
 - `2024-01-02T21:29:55Z` — **Diego Alvarez**: feat: Add opportunity amount forecasting fields for multi-tenant path
 - `2024-01-03T05:14:49Z` — **Marcus Webb**: refactor: Split HR module into attendance and leave services
@@ -44,3 +43,4 @@ Progress: 13856 / 37897
 - `2024-01-04T09:25:49Z` — **Kai Nakamura**: refactor: Extract project permission checks shared helper
 - `2024-01-04T09:38:08Z` — **Priya Nair**: test: Expand CRM customer search unit tests
 - `2024-01-04T09:49:39Z` — **Priya Nair**: feat: Add leave request approval workflow for multi-tenant path
+- `2024-01-04T10:06:03Z` — **Diego Alvarez**: docs: Expand roadmap for education module epics in API gateway
