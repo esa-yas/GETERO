@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13863 / 37897
+Progress: 13864 / 37897
 
-- `2024-01-03T08:12:04Z` — **Jonah Blake**: feat: Add skills taxonomy and employee skills for multi-tenant path
 - `2024-01-03T08:33:50Z` — **Theo Martin**: Add leave approval workflow tests behind feature flag
 - `2024-01-03T09:44:01Z` — **Amira Hassan**: Fix attendance timezone boundary
 - `2024-01-03T10:11:08Z` — **Hannah Lind**: test: Add integration tests for lead conversion
@@ -44,3 +43,4 @@ Progress: 13863 / 37897
 - `2024-01-04T14:54:34Z` — **Kai Nakamura**: Add course enrollment integration coverage
 - `2024-01-04T14:58:28Z` — **Priya Nair**: chore: Update React Query defaults for stale times for multi-tenant path
 - `2024-01-04T15:01:20Z` — **Grace Osei**: feat: Add milestone tracking for projects
+- `2024-01-04T15:11:11Z` — **Ava Chen**: fix: Fix soft-deleted customers appearing in search
