@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13870
-- when: 2024-01-04T21:41:02Z
+- commit_index: 13871
+- when: 2024-01-04T22:39:24Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Add HR leave policy configuration guide for multi-tenant path
-- checksum: 17436391059a78ec8e1a936bf251721b34ef3185dfc5f1bd5dd8a301fe34d2cc
+- kind: fix
+- message: fix: Fix course enrollment capacity race behind feature flag
+- checksum: c9f68af3e62ff6dbc71f4463d0875d1f63a1e1ad8ff9f0262e18e7fdf683dfde
