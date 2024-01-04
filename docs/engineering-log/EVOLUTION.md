@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13855 / 37897
+Progress: 13856 / 37897
 
-- `2024-01-02T19:37:58Z` — **Sofia Park**: refactor: Reorganize Fastify plugin registration order in API gateway
 - `2024-01-02T19:48:59Z` — **Riley Brooks**: Add project kanban move regression tests behind feature flag
 - `2024-01-02T21:27:57Z` — **Noah Okonkwo**: feat: Add notification center scaffolding
 - `2024-01-02T21:29:55Z` — **Diego Alvarez**: feat: Add opportunity amount forecasting fields for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 13855 / 37897
 - `2024-01-04T08:28:30Z` — **Grace Osei**: docs: Document CRM pipeline stage contracts
 - `2024-01-04T09:25:49Z` — **Kai Nakamura**: refactor: Extract project permission checks shared helper
 - `2024-01-04T09:38:08Z` — **Priya Nair**: test: Expand CRM customer search unit tests
+- `2024-01-04T09:49:39Z` — **Priya Nair**: feat: Add leave request approval workflow for multi-tenant path
