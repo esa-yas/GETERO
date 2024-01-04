@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13857
-- when: 2024-01-04T10:06:03Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 13858
+- when: 2024-01-04T10:35:51Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Expand roadmap for education module epics in API gateway
-- checksum: 86fc70f28bc489b67d6c9dfb1e5e252241aa00d30dab29e7df7e3271ef3df396
+- kind: fix
+- message: fix: Fix race condition in notification queue
+- checksum: 5dab2d64268769936f6649bc711bc5f772d9858c01b037d644eec2b6aa7b9e70
