@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13847 / 37897
+Progress: 13848 / 37897
 
-- `2024-01-02T16:07:16Z` — **Ava Chen**: Add learning path composition after incident review
 - `2024-01-02T16:40:51Z` — **Jonah Blake**: Add project kanban move regression tests across packages
 - `2024-01-02T16:45:37Z` — **Amira Hassan**: Fix soft-deleted customers appearing in search behind feature flag
 - `2024-01-02T17:01:15Z` — **Riley Brooks**: test: Add leave approval workflow tests behind feature flag
@@ -44,3 +43,4 @@ Progress: 13847 / 37897
 - `2024-01-03T20:06:39Z` — **Ava Chen**: Add certificate issuance records with better error codes
 - `2024-01-03T20:11:20Z` — **Riley Brooks**: Fix WebSocket reconnect storm on mobile networks for multi-tenant path
 - `2024-01-03T23:11:01Z` — **Hannah Lind**: Add leave approval workflow tests in API gateway
+- `2024-01-04T00:50:05Z` — **Leo Petrov**: refactor: Normalize list DTO mappers across modules

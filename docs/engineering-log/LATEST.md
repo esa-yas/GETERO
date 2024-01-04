@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13847
-- when: 2024-01-03T23:11:01Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 13848
+- when: 2024-01-04T00:50:05Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: test
-- message: Add leave approval workflow tests in API gateway
-- checksum: ee875f0cc1b44f9ccf5634c369fe96854c38c2c7179c3543751373f80e8e928e
+- kind: refactor
+- message: refactor: Normalize list DTO mappers across modules
+- checksum: 3e91c343a964ad154e72a7646cb6b7b75d222df1b91fc51dc0ae970798637695
