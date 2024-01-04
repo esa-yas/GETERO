@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13858 / 37897
+Progress: 13859 / 37897
 
-- `2024-01-02T21:29:55Z` — **Diego Alvarez**: feat: Add opportunity amount forecasting fields for multi-tenant path
 - `2024-01-03T05:14:49Z` — **Marcus Webb**: refactor: Split HR module into attendance and leave services
 - `2024-01-03T07:04:35Z` — **Amira Hassan**: feat: Add skills taxonomy and employee skills
 - `2024-01-03T07:11:49Z` — **Amira Hassan**: docs: Add HR leave policy configuration guide (#5822)
@@ -44,3 +43,4 @@ Progress: 13858 / 37897
 - `2024-01-04T09:49:39Z` — **Priya Nair**: feat: Add leave request approval workflow for multi-tenant path
 - `2024-01-04T10:06:03Z` — **Diego Alvarez**: docs: Expand roadmap for education module epics in API gateway
 - `2024-01-04T10:35:51Z` — **Riley Brooks**: fix: Fix race condition in notification queue
+- `2024-01-04T12:29:29Z` — **Riley Brooks**: refactor: Reorganize Fastify plugin registration order
