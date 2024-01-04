@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13848
-- when: 2024-01-04T00:50:05Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 13849
+- when: 2024-01-04T01:08:51Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Normalize list DTO mappers across modules
-- checksum: 3e91c343a964ad154e72a7646cb6b7b75d222df1b91fc51dc0ae970798637695
+- kind: chore
+- message: Bump Fastify and security-related plugins across packages
+- checksum: aa3ac9ad32c5f49b47dd4ac4972a5b4e3d31e39753a53a71bf349d01c8534ec3
