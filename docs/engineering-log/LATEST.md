@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13862
-- when: 2024-01-04T14:58:28Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 13863
+- when: 2024-01-04T15:01:20Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Update React Query defaults for stale times for multi-tenant path
-- checksum: be691c76e8398f018092fc0fd7efd7038a7d76aaa9887cf80c964678b53d5a62
+- kind: feat
+- message: feat: Add milestone tracking for projects
+- checksum: 4d9433b10fcbc6675d9d47402d8978cc7ad922ba7617ae6fbdf0809731e0728a
