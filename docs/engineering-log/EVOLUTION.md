@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13866 / 37897
+Progress: 13867 / 37897
 
-- `2024-01-03T10:11:08Z` — **Hannah Lind**: test: Add integration tests for lead conversion
 - `2024-01-03T10:45:47Z` — **Sofia Park**: perf: Optimize customer search query performance (#5828)
 - `2024-01-03T13:16:24Z` — **Riley Brooks**: fix: Fix WebSocket reconnect storm on mobile networks
 - `2024-01-03T13:42:12Z` — **Priya Nair**: Bump Fastify and security-related plugins with better error codes
@@ -44,3 +43,4 @@ Progress: 13866 / 37897
 - `2024-01-04T15:11:11Z` — **Ava Chen**: fix: Fix soft-deleted customers appearing in search
 - `2024-01-04T16:51:23Z` — **Ava Chen**: perf: Optimize customer search query performance for multi-tenant path
 - `2024-01-04T17:08:12Z` — **Ava Chen**: feat: Add learning path composition behind feature flag
+- `2024-01-04T19:25:07Z` — **Kai Nakamura**: docs: Document LMS certificate generation rules in API gateway
