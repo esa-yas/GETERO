@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13868
-- when: 2024-01-04T19:32:45Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 13869
+- when: 2024-01-04T20:54:19Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: security
-- message: security: Validate webhook secret length requirements across packages
-- checksum: f3391412da23d9b10ce4c5979f0e97c226ecb12eef60ba8acb002611bd2e9f64
+- kind: feat
+- message: feat: Add opportunity amount forecasting fields
+- checksum: c45bccf58077963b1368ac7dcd87d712e6f7ca0fd7868afd9b74cb3270ee26c2
