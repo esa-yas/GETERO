@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13852
-- when: 2024-01-04T07:45:37Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 13853
+- when: 2024-01-04T08:28:30Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: chore
-- message: Bump Fastify and security-related plugins across packages
-- checksum: 13ba54a31b5a6eeb93c9e6d17468d645861f577edd4d815d4b5245aa21de9972
+- kind: docs
+- message: docs: Document CRM pipeline stage contracts
+- checksum: 19343b5a91a1e93ac3bd76706f940385286d83e04792ae6ade10c4dd4eb30552
