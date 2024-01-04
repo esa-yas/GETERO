@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13853 / 37897
+Progress: 13854 / 37897
 
-- `2024-01-02T18:05:43Z` — **Sofia Park**: chore: Upgrade Prisma and regenerate client in API gateway
 - `2024-01-02T18:42:54Z` — **Riley Brooks**: Add LMS course and lesson schema across packages
 - `2024-01-02T19:37:58Z` — **Sofia Park**: refactor: Reorganize Fastify plugin registration order in API gateway
 - `2024-01-02T19:48:59Z` — **Riley Brooks**: Add project kanban move regression tests behind feature flag
@@ -44,3 +43,4 @@ Progress: 13853 / 37897
 - `2024-01-04T07:27:38Z` — **Marcus Webb**: Add signed URL pattern for file downloads after incident review
 - `2024-01-04T07:45:37Z` — **Marcus Webb**: Bump Fastify and security-related plugins across packages
 - `2024-01-04T08:28:30Z` — **Grace Osei**: docs: Document CRM pipeline stage contracts
+- `2024-01-04T09:25:49Z` — **Kai Nakamura**: refactor: Extract project permission checks shared helper

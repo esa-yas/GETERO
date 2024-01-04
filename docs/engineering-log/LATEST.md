@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13853
-- when: 2024-01-04T08:28:30Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 13854
+- when: 2024-01-04T09:25:49Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Document CRM pipeline stage contracts
-- checksum: 19343b5a91a1e93ac3bd76706f940385286d83e04792ae6ade10c4dd4eb30552
+- kind: refactor
+- message: refactor: Extract project permission checks shared helper
+- checksum: bcee6a372275b36d7b2cbc6dbe6a092811ff9687908ccb5c4077ffe033853b8b
