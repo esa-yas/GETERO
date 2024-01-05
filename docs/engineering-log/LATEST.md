@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13876
-- when: 2024-01-05T07:08:41Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 13877
+- when: 2024-01-05T07:32:38Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: security
-- message: security: Audit log permission grant/revoke events (#5876)
-- checksum: 1a581a72a054303a7223938d773787193a7e7a9862a4a4e2e3ecbf55ed18461a
+- kind: fix
+- message: fix: Fix sprint date validation when overlapping in API gateway
+- checksum: f63bdd05728fa113907aa1b6ed22ea643213b2d383645514f64d2bda80ea5de3
