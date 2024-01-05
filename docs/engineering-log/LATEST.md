@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13900
-- when: 2024-01-05T20:39:31Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 13901
+- when: 2024-01-05T20:51:45Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: perf
-- message: Batch notification inserts for burst events for multi-tenant path
-- checksum: f024a542ffc4dfa5349f8d5c4cb92de9ae52a496bfe4ea6d5f5d1554b9342f13
+- kind: docs
+- message: docs: Document LMS certificate generation rules
+- checksum: e777ea5082485cef01991e9bbb55a05ddc3fc55f23c3119ac063c79a60d62358
