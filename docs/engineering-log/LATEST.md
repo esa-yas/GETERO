@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13886
-- when: 2024-01-05T12:27:38Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 13887
+- when: 2024-01-05T14:41:05Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix CRM search pagination total count behind feature flag
-- checksum: f810a2f8935ad2aef026b3f1ae140eeb4827473e04abcd79edfe2d97436832fd
+- kind: refactor
+- message: refactor: Normalize list DTO mappers across modules (#5887)
+- checksum: 18241d82a30e7542471ed48ac39551583ec4b14b206bee0653947b5bdc971db7
