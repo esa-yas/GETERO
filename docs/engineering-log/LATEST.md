@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13881
-- when: 2024-01-05T10:07:03Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 13882
+- when: 2024-01-05T10:30:10Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Normalize list DTO mappers across modules with better error codes
-- checksum: c6d0151eedcba24e79ec88f5129b8076c9b3c432cacc4a899622eb73c4cc99de
+- kind: fix
+- message: Fix leave balance double-decrement for multi-tenant path
+- checksum: a61249478b591bdd7187ac0c74910fa43946a6bf8ef34b273f6bd216dde2d1bb
