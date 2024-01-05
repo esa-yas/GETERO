@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13878
-- when: 2024-01-05T09:22:55Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 13879
+- when: 2024-01-05T09:49:24Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: test
-- message: Add contract validation schema tests after incident review
-- checksum: dd7f74a717626ee0ba8886bfc2c12398684ca802c149d6f85395b44967cb59bc
+- kind: fix
+- message: Fix sprint date validation when overlapping (#5879)
+- checksum: 0f3bc9cccfe10507db5ff2ad22f75f4ccdd77b97e4056655c5ee6de579dfdb35
