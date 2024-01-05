@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13897 / 37897
+Progress: 13898 / 37897
 
-- `2024-01-04T10:35:51Z` — **Riley Brooks**: fix: Fix race condition in notification queue
 - `2024-01-04T12:29:29Z` — **Riley Brooks**: refactor: Reorganize Fastify plugin registration order
 - `2024-01-04T14:49:34Z` — **Priya Nair**: perf: Batch notification inserts for burst events after incident review
 - `2024-01-04T14:54:34Z` — **Kai Nakamura**: Add course enrollment integration coverage
@@ -44,3 +43,4 @@ Progress: 13897 / 37897
 - `2024-01-05T18:26:32Z` — **Jonah Blake**: security: Add signed URL pattern for file downloads with better error codes
 - `2024-01-05T18:42:22Z` — **Jonah Blake**: docs: Document CRM pipeline stage contracts for multi-tenant path
 - `2024-01-05T19:33:55Z` — **Diego Alvarez**: feat: Add learning path composition
+- `2024-01-05T19:42:20Z` — **Noah Okonkwo**: Fix soft-deleted customers appearing in search

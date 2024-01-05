@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13897
-- when: 2024-01-05T19:33:55Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 13898
+- when: 2024-01-05T19:42:20Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add learning path composition
-- checksum: 9459c9e5fe36d751b51845b6f02ce151a0b58ceb497b262162543c81a5c55364
+- kind: fix
+- message: Fix soft-deleted customers appearing in search
+- checksum: 259b137497be1cd87547167da5568b4d9dc6beeb3f2cb1e51f5799f0eee89b5c
