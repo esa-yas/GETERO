@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13883 / 37897
+Progress: 13884 / 37897
 
-- `2024-01-03T19:02:07Z` — **Elena Rossi**: chore: Refresh seed data for demo organization behind feature flag
 - `2024-01-03T20:06:39Z` — **Ava Chen**: Add certificate issuance records with better error codes
 - `2024-01-03T20:11:20Z` — **Riley Brooks**: Fix WebSocket reconnect storm on mobile networks for multi-tenant path
 - `2024-01-03T23:11:01Z` — **Hannah Lind**: Add leave approval workflow tests in API gateway
@@ -44,3 +43,4 @@ Progress: 13883 / 37897
 - `2024-01-05T10:07:03Z` — **Diego Alvarez**: refactor: Normalize list DTO mappers across modules with better error codes
 - `2024-01-05T10:30:10Z` — **Priya Nair**: Fix leave balance double-decrement for multi-tenant path
 - `2024-01-05T10:58:00Z` — **Riley Brooks**: Audit log permission grant/revoke events
+- `2024-01-05T12:09:52Z` — **Elena Rossi**: Fix WebSocket reconnect storm on mobile networks
