@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13879 / 37897
+Progress: 13880 / 37897
 
-- `2024-01-03T17:04:56Z` — **Leo Petrov**: fix: Fix task assignee unique constraint clash behind feature flag
 - `2024-01-03T17:22:24Z` — **Jonah Blake**: fix: Fix attendance timezone boundary
 - `2024-01-03T17:51:00Z` — **Jonah Blake**: Add leave approval workflow tests after incident review
 - `2024-01-03T18:45:58Z` — **Jonah Blake**: feat: Add performance review cycle entities
@@ -44,3 +43,4 @@ Progress: 13879 / 37897
 - `2024-01-05T07:32:38Z` — **Hannah Lind**: fix: Fix sprint date validation when overlapping in API gateway
 - `2024-01-05T09:22:55Z` — **Priya Nair**: Add contract validation schema tests after incident review
 - `2024-01-05T09:49:24Z` — **Grace Osei**: Fix sprint date validation when overlapping (#5879)
+- `2024-01-05T09:57:57Z` — **Riley Brooks**: feat: Add Kanban column configuration per project with better error codes
