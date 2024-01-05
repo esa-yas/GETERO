@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13890
-- when: 2024-01-05T15:22:05Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 13891
+- when: 2024-01-05T16:42:09Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Document CRM pipeline stage contracts (#5890)
-- checksum: b58a0db0aafadc80ab4b4e88776a06276a97e1c1d284b7af5f40e9c9ac19cecc
+- kind: feat
+- message: feat: Add project and task domain models across packages
+- checksum: 1ff4343ee5e7a3420e590ef7723159d8872e5e31611b56ce534f5d17dd704b25
