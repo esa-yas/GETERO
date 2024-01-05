@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13885
-- when: 2024-01-05T12:18:06Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 13886
+- when: 2024-01-05T12:27:38Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Split HR module into attendance and leave services (#5885)
-- checksum: 215457e61ada48570d399b5e59e9f4e68cda7833d8afb6e2f9c5796361099e32
+- kind: fix
+- message: fix: Fix CRM search pagination total count behind feature flag
+- checksum: f810a2f8935ad2aef026b3f1ae140eeb4827473e04abcd79edfe2d97436832fd
