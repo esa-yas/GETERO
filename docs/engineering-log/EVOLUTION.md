@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13898 / 37897
+Progress: 13899 / 37897
 
-- `2024-01-04T12:29:29Z` — **Riley Brooks**: refactor: Reorganize Fastify plugin registration order
 - `2024-01-04T14:49:34Z` — **Priya Nair**: perf: Batch notification inserts for burst events after incident review
 - `2024-01-04T14:54:34Z` — **Kai Nakamura**: Add course enrollment integration coverage
 - `2024-01-04T14:58:28Z` — **Priya Nair**: chore: Update React Query defaults for stale times for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 13898 / 37897
 - `2024-01-05T18:42:22Z` — **Jonah Blake**: docs: Document CRM pipeline stage contracts for multi-tenant path
 - `2024-01-05T19:33:55Z` — **Diego Alvarez**: feat: Add learning path composition
 - `2024-01-05T19:42:20Z` — **Noah Okonkwo**: Fix soft-deleted customers appearing in search
+- `2024-01-05T20:03:07Z` — **Kai Nakamura**: chore: Refresh seed data for demo organization across packages
