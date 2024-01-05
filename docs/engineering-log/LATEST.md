@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13882
-- when: 2024-01-05T10:30:10Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 13883
+- when: 2024-01-05T10:58:00Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix leave balance double-decrement for multi-tenant path
-- checksum: a61249478b591bdd7187ac0c74910fa43946a6bf8ef34b273f6bd216dde2d1bb
+- kind: security
+- message: Audit log permission grant/revoke events
+- checksum: 8433d706471bb129b06562d999cc8d9e1328392ab5acf2f1f2b76590d85ecda4
