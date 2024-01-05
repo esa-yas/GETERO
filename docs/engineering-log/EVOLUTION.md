@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13872 / 37897
+Progress: 13873 / 37897
 
-- `2024-01-03T14:03:54Z` — **Kai Nakamura**: fix: Fix sprint date validation when overlapping across packages
 - `2024-01-03T14:39:54Z` — **Jonah Blake**: refactor: Refactor CRM repositories for tenant scoping across packages
 - `2024-01-03T14:40:25Z` — **Elena Rossi**: security: Audit log permission grant/revoke events after incident review
 - `2024-01-03T14:40:52Z` — **Noah Okonkwo**: Fix attendance timezone boundary
@@ -44,3 +43,4 @@ Progress: 13872 / 37897
 - `2024-01-04T21:41:02Z` — **Noah Okonkwo**: docs: Add HR leave policy configuration guide for multi-tenant path
 - `2024-01-04T22:39:24Z` — **Noah Okonkwo**: fix: Fix course enrollment capacity race behind feature flag
 - `2024-01-05T00:25:51Z` — **Noah Okonkwo**: refactor: Refactor CRM repositories for tenant scoping behind feature flag
+- `2024-01-05T02:22:37Z` — **Amira Hassan**: refactor: Extract project permission checks shared helper (#5873)

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13872
-- when: 2024-01-05T00:25:51Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 13873
+- when: 2024-01-05T02:22:37Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
 - kind: refactor
-- message: refactor: Refactor CRM repositories for tenant scoping behind feature flag
-- checksum: 2d270453082246be7e770bc324c92871e05b6cde0e4162781082fa345a7a4970
+- message: refactor: Extract project permission checks shared helper (#5873)
+- checksum: 29e360c832af248c3840385239c1555b0dbd7463b5186f9b85b886aaa3e2eba0
