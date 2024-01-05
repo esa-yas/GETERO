@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13903 / 37897
+Progress: 13904 / 37897
 
-- `2024-01-04T15:11:11Z` — **Ava Chen**: fix: Fix soft-deleted customers appearing in search
 - `2024-01-04T16:51:23Z` — **Ava Chen**: perf: Optimize customer search query performance for multi-tenant path
 - `2024-01-04T17:08:12Z` — **Ava Chen**: feat: Add learning path composition behind feature flag
 - `2024-01-04T19:25:07Z` — **Kai Nakamura**: docs: Document LMS certificate generation rules in API gateway
@@ -44,3 +43,4 @@ Progress: 13903 / 37897
 - `2024-01-05T20:51:45Z` — **Priya Nair**: docs: Document LMS certificate generation rules
 - `2024-01-05T21:28:54Z` — **Elena Rossi**: fix: Fix file upload MIME allowlist bypass
 - `2024-01-05T22:35:02Z` — **Priya Nair**: docs: Update API docs for project time entries across packages
+- `2024-01-05T23:27:23Z` — **Diego Alvarez**: Update API docs for project time entries across packages
