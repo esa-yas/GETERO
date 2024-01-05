@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13901
-- when: 2024-01-05T20:51:45Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 13902
+- when: 2024-01-05T21:28:54Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Document LMS certificate generation rules
-- checksum: e777ea5082485cef01991e9bbb55a05ddc3fc55f23c3119ac063c79a60d62358
+- kind: fix
+- message: fix: Fix file upload MIME allowlist bypass
+- checksum: 3c54c345e9996f214f9f1913d3c8651ad83b8e3ede8152f751c8d159f366acac

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13901 / 37897
+Progress: 13902 / 37897
 
-- `2024-01-04T14:58:28Z` — **Priya Nair**: chore: Update React Query defaults for stale times for multi-tenant path
 - `2024-01-04T15:01:20Z` — **Grace Osei**: feat: Add milestone tracking for projects
 - `2024-01-04T15:11:11Z` — **Ava Chen**: fix: Fix soft-deleted customers appearing in search
 - `2024-01-04T16:51:23Z` — **Ava Chen**: perf: Optimize customer search query performance for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 13901 / 37897
 - `2024-01-05T20:03:07Z` — **Kai Nakamura**: chore: Refresh seed data for demo organization across packages
 - `2024-01-05T20:39:31Z` — **Leo Petrov**: Batch notification inserts for burst events for multi-tenant path
 - `2024-01-05T20:51:45Z` — **Priya Nair**: docs: Document LMS certificate generation rules
+- `2024-01-05T21:28:54Z` — **Elena Rossi**: fix: Fix file upload MIME allowlist bypass
