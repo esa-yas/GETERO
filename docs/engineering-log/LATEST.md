@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13892
-- when: 2024-01-05T16:58:30Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 13893
+- when: 2024-01-05T17:40:53Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: security
-- message: security: Audit log permission grant/revoke events (#5892)
-- checksum: 919e8f51b5c70433f193e01aade68f72bbb71b45420a297cfc4185d641a72a0c
+- kind: feat
+- message: Add sprint planning entities across packages
+- checksum: ea40ea253345384b9a3bf96325e574261bf44af3a1dbcdf742f442324dc2d819
