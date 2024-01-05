@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13893
-- when: 2024-01-05T17:40:53Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 13894
+- when: 2024-01-05T18:06:12Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
 - kind: feat
-- message: Add sprint planning entities across packages
-- checksum: ea40ea253345384b9a3bf96325e574261bf44af3a1dbcdf742f442324dc2d819
+- message: feat: Add employee profile linked to users
+- checksum: 9841d2d21107e372cc0f66c4e579a31ea2f3c19782c5b278153d7a25415f3f6a
