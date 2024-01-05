@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13899
-- when: 2024-01-05T20:03:07Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 13900
+- when: 2024-01-05T20:39:31Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Refresh seed data for demo organization across packages
-- checksum: 0f7454fb883c35814419ed5f1cc93ce319d444b2ffe10f5dc9635374802784d6
+- kind: perf
+- message: Batch notification inserts for burst events for multi-tenant path
+- checksum: f024a542ffc4dfa5349f8d5c4cb92de9ae52a496bfe4ea6d5f5d1554b9342f13
