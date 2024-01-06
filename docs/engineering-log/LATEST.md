@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13904
-- when: 2024-01-05T23:27:23Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 13905
+- when: 2024-01-06T02:20:58Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: docs
-- message: Update API docs for project time entries across packages
-- checksum: 92058b9f292aa9762e4cd17a00f958b40a58d13e04c7e16fd6b523ba2deb20cb
+- kind: fix
+- message: fix: Fix pipeline stage reorder off-by-one after incident review
+- checksum: 77e9b265da238f32dd694a104b306d170f0c5bd1352ff08e100d9ebdabe72627
