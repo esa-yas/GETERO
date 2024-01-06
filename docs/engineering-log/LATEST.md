@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13913
-- when: 2024-01-06T14:24:53Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 13914
+- when: 2024-01-06T14:44:11Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add employment contract storage model in API gateway
-- checksum: 70a6cf22e19bca3c96d78cf4eaa8d01278beefc2e8e32c66dc1aeef8adf2a63c
+- kind: chore
+- message: chore: Update React Query defaults for stale times
+- checksum: bacd199169f328901df93fb26345fc67d141ec07c90020f8e84d49c05284d075
