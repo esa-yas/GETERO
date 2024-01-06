@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13907
-- when: 2024-01-06T09:33:14Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 13908
+- when: 2024-01-06T09:57:50Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
 - kind: fix
-- message: Fix race condition in notification queue
-- checksum: 9d5d50784cc01ddf64b9bfedadf423e836f483efbfb7faad369d3bc6565ee70d
+- message: fix: Fix sprint date validation when overlapping across packages
+- checksum: 09b17c35a15ecaaf99e85d3f2b28c3ce10f3bf8baf8406995deda002be0de54c
