@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13909
-- when: 2024-01-06T10:38:52Z
+- commit_index: 13910
+- when: 2024-01-06T11:45:20Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: test
-- message: test: Expand CRM customer search unit tests
-- checksum: 7ded372d6badaf502872683436f0980e491747387dd0e6e9d4a14f939a1e5958
+- kind: feat
+- message: Add API key management for integrations behind feature flag
+- checksum: 79e51037197758dc31ab994a81de792edba090911b2d5f94e0c798842b18e55a
