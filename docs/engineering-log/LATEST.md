@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13912
-- when: 2024-01-06T13:36:08Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 13913
+- when: 2024-01-06T14:24:53Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: test
-- message: Add project kanban move regression tests
-- checksum: ab01b747f8538ac042ca84d2954ec1c096c9724677f1e27c9083f02cc8ee0df9
+- kind: feat
+- message: feat: Add employment contract storage model in API gateway
+- checksum: 70a6cf22e19bca3c96d78cf4eaa8d01278beefc2e8e32c66dc1aeef8adf2a63c
