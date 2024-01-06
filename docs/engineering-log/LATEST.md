@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13915
-- when: 2024-01-06T14:54:52Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 13916
+- when: 2024-01-06T15:01:29Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add project kanban move regression tests after incident review
-- checksum: 2ade337997e6abc8d0efc594b929a92ad5c6ab4cbd65bb2a5540ea6ffdd5fe1c
+- kind: feat
+- message: Add file attachment metadata model
+- checksum: 0d92841b5d4a1ea1e235e3318f57ea9d0ef072429a98ed67b8d8adffbc80bbf3
