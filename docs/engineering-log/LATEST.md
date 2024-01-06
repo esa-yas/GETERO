@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13914
-- when: 2024-01-06T14:44:11Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 13915
+- when: 2024-01-06T14:54:52Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Update React Query defaults for stale times
-- checksum: bacd199169f328901df93fb26345fc67d141ec07c90020f8e84d49c05284d075
+- kind: test
+- message: test: Add project kanban move regression tests after incident review
+- checksum: 2ade337997e6abc8d0efc594b929a92ad5c6ab4cbd65bb2a5540ea6ffdd5fe1c
