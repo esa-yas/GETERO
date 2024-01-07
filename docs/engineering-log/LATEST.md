@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13919
-- when: 2024-01-07T07:56:51Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 13920
+- when: 2024-01-07T08:36:01Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
 - kind: fix
-- message: Fix task assignee unique constraint clash
-- checksum: efb641c8b3da177c1631b31f6fc8edf44a79e90d0cff6869bbb2e000e7ab7c0c
+- message: fix: Fix CRM search pagination total count across packages
+- checksum: 1dbdf073745c7e233c5d0d29012ce7f610d3ea96305469a2e923660673cc25e3
