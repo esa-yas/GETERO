@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13925
-- when: 2024-01-07T20:00:53Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 13926
+- when: 2024-01-07T20:32:11Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: docs
-- message: Document CRM pipeline stage contracts
-- checksum: 523c28a72b5914b873db9891d4f7eae75ac0c55c8e3691dac330bcfabd93067e
+- kind: chore
+- message: chore: Align ESLint rules across packages
+- checksum: ce5cfe7cc8587567d662ffa5cefebf9924f1fa221b0e34f004bd43e43de325f2
