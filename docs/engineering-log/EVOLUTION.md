@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13920 / 37897
+Progress: 13921 / 37897
 
-- `2024-01-05T10:07:03Z` — **Diego Alvarez**: refactor: Normalize list DTO mappers across modules with better error codes
 - `2024-01-05T10:30:10Z` — **Priya Nair**: Fix leave balance double-decrement for multi-tenant path
 - `2024-01-05T10:58:00Z` — **Riley Brooks**: Audit log permission grant/revoke events
 - `2024-01-05T12:09:52Z` — **Elena Rossi**: Fix WebSocket reconnect storm on mobile networks
@@ -44,3 +43,4 @@ Progress: 13920 / 37897
 - `2024-01-07T00:09:46Z` — **Priya Nair**: Add HR leave policy configuration guide after incident review
 - `2024-01-07T07:56:51Z` — **Hannah Lind**: Fix task assignee unique constraint clash
 - `2024-01-07T08:36:01Z` — **Kai Nakamura**: fix: Fix CRM search pagination total count across packages
+- `2024-01-07T10:14:12Z` — **Hannah Lind**: Add CRM customer profile model (#5921)
