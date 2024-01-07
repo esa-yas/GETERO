@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13924
-- when: 2024-01-07T17:50:23Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 13925
+- when: 2024-01-07T20:00:53Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: test
-- message: Add integration tests for lead conversion
-- checksum: edb416668d1a65e4e60b35ec335669ef4c54654fd8d6a57a3a1ce0256202493f
+- kind: docs
+- message: Document CRM pipeline stage contracts
+- checksum: 523c28a72b5914b873db9891d4f7eae75ac0c55c8e3691dac330bcfabd93067e

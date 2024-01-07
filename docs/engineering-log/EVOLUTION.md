@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13924 / 37897
+Progress: 13925 / 37897
 
-- `2024-01-05T12:18:06Z` — **Hannah Lind**: refactor: Split HR module into attendance and leave services (#5885)
 - `2024-01-05T12:27:38Z` — **Grace Osei**: fix: Fix CRM search pagination total count behind feature flag
 - `2024-01-05T14:41:05Z` — **Priya Nair**: refactor: Normalize list DTO mappers across modules (#5887)
 - `2024-01-05T15:00:16Z` — **Kai Nakamura**: Expand roadmap for education module epics
@@ -44,3 +43,4 @@ Progress: 13924 / 37897
 - `2024-01-07T15:20:54Z` — **Leo Petrov**: fix: Fix task assignee unique constraint clash
 - `2024-01-07T17:05:32Z` — **Diego Alvarez**: Add integration tests for lead conversion in API gateway
 - `2024-01-07T17:50:23Z` — **Hannah Lind**: Add integration tests for lead conversion
+- `2024-01-07T20:00:53Z` — **Priya Nair**: Document CRM pipeline stage contracts
