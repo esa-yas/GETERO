@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13918 / 37897
+Progress: 13919 / 37897
 
-- `2024-01-05T09:49:24Z` — **Grace Osei**: Fix sprint date validation when overlapping (#5879)
 - `2024-01-05T09:57:57Z` — **Riley Brooks**: feat: Add Kanban column configuration per project with better error codes
 - `2024-01-05T10:07:03Z` — **Diego Alvarez**: refactor: Normalize list DTO mappers across modules with better error codes
 - `2024-01-05T10:30:10Z` — **Priya Nair**: Fix leave balance double-decrement for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 13918 / 37897
 - `2024-01-06T15:01:29Z` — **Kai Nakamura**: Add file attachment metadata model
 - `2024-01-06T19:28:04Z` — **Kai Nakamura**: feat: Add employment contract storage model behind feature flag
 - `2024-01-07T00:09:46Z` — **Priya Nair**: Add HR leave policy configuration guide after incident review
+- `2024-01-07T07:56:51Z` — **Hannah Lind**: Fix task assignee unique constraint clash

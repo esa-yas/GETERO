@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13918
-- when: 2024-01-07T00:09:46Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 13919
+- when: 2024-01-07T07:56:51Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: docs
-- message: Add HR leave policy configuration guide after incident review
-- checksum: e20365df0ac1ee13e0362739ddf78e028148c6c1aad8029cdd18d81130146703
+- kind: fix
+- message: Fix task assignee unique constraint clash
+- checksum: efb641c8b3da177c1631b31f6fc8edf44a79e90d0cff6869bbb2e000e7ab7c0c
