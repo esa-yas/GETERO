@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13922 / 37897
+Progress: 13923 / 37897
 
-- `2024-01-05T10:58:00Z` — **Riley Brooks**: Audit log permission grant/revoke events
 - `2024-01-05T12:09:52Z` — **Elena Rossi**: Fix WebSocket reconnect storm on mobile networks
 - `2024-01-05T12:18:06Z` — **Hannah Lind**: refactor: Split HR module into attendance and leave services (#5885)
 - `2024-01-05T12:27:38Z` — **Grace Osei**: fix: Fix CRM search pagination total count behind feature flag
@@ -44,3 +43,4 @@ Progress: 13922 / 37897
 - `2024-01-07T08:36:01Z` — **Kai Nakamura**: fix: Fix CRM search pagination total count across packages
 - `2024-01-07T10:14:12Z` — **Hannah Lind**: Add CRM customer profile model (#5921)
 - `2024-01-07T15:20:54Z` — **Leo Petrov**: fix: Fix task assignee unique constraint clash
+- `2024-01-07T17:05:32Z` — **Diego Alvarez**: Add integration tests for lead conversion in API gateway
