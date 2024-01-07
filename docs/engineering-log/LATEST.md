@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13923
-- when: 2024-01-07T17:05:32Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 13924
+- when: 2024-01-07T17:50:23Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
 - kind: test
-- message: Add integration tests for lead conversion in API gateway
-- checksum: 89071a24f9d03397abb80059d6e42bb679f51be0f8d3b600204f3a97d1bf58e4
+- message: Add integration tests for lead conversion
+- checksum: edb416668d1a65e4e60b35ec335669ef4c54654fd8d6a57a3a1ce0256202493f
