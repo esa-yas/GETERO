@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13955 / 37897
+Progress: 13956 / 37897
 
-- `2024-01-06T15:01:29Z` — **Kai Nakamura**: Add file attachment metadata model
 - `2024-01-06T19:28:04Z` — **Kai Nakamura**: feat: Add employment contract storage model behind feature flag
 - `2024-01-07T00:09:46Z` — **Priya Nair**: Add HR leave policy configuration guide after incident review
 - `2024-01-07T07:56:51Z` — **Hannah Lind**: Fix task assignee unique constraint clash
@@ -44,3 +43,4 @@ Progress: 13955 / 37897
 - `2024-01-08T17:06:05Z` — **Leo Petrov**: Add lead capture and qualification workflow across packages
 - `2024-01-08T19:05:35Z` — **Diego Alvarez**: Refresh seed data for demo organization
 - `2024-01-08T19:53:35Z` — **Hannah Lind**: Fix attendance timezone boundary
+- `2024-01-08T20:02:35Z` — **Priya Nair**: test: Expand CRM customer search unit tests
