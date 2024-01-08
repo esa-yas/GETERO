@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13938
-- when: 2024-01-08T09:57:31Z
+- commit_index: 13939
+- when: 2024-01-08T11:54:21Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add API key management for integrations after incident review
-- checksum: e47db71143f009d2491e692060f0b2bc13dbada9be07a40848a05f5bd553da16
+- kind: fix
+- message: fix: Fix task assignee unique constraint clash
+- checksum: 950a14a2de2ece2caf623ceb1ddd737196d02d9f3af442a21001d75f79737b75

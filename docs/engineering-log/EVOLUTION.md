@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13938 / 37897
+Progress: 13939 / 37897
 
-- `2024-01-05T20:03:07Z` — **Kai Nakamura**: chore: Refresh seed data for demo organization across packages
 - `2024-01-05T20:39:31Z` — **Leo Petrov**: Batch notification inserts for burst events for multi-tenant path
 - `2024-01-05T20:51:45Z` — **Priya Nair**: docs: Document LMS certificate generation rules
 - `2024-01-05T21:28:54Z` — **Elena Rossi**: fix: Fix file upload MIME allowlist bypass
@@ -44,3 +43,4 @@ Progress: 13938 / 37897
 - `2024-01-08T09:32:15Z` — **Diego Alvarez**: Add project kanban move regression tests behind feature flag
 - `2024-01-08T09:53:56Z` — **Diego Alvarez**: fix: Fix CRM search pagination total count across packages
 - `2024-01-08T09:57:31Z` — **Diego Alvarez**: feat: Add API key management for integrations after incident review
+- `2024-01-08T11:54:21Z` — **Diego Alvarez**: fix: Fix task assignee unique constraint clash
