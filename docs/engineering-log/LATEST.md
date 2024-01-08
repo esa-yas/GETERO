@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13941
-- when: 2024-01-08T13:05:17Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 13942
+- when: 2024-01-08T13:14:08Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix leave balance double-decrement across packages
-- checksum: 9def2e36474da812a92c56ab0ff541cddb8cbe644cc4a077ae5f301e237a51e3
+- kind: chore
+- message: Align ESLint rules across packages with better error codes
+- checksum: 18f7585bc36fd2fcaf5025644d047e329c6abd0c722dc3672ab70b4f748f6e2e
