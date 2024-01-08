@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13943
-- when: 2024-01-08T13:29:22Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 13944
+- when: 2024-01-08T14:13:54Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix pipeline stage reorder off-by-one (#5943)
-- checksum: 2eeb9da545b469b79b679c51e1136cc3dd90ee99cbaaa73a16bb3cd22d0a8f85
+- kind: test
+- message: Add course enrollment integration coverage after incident review
+- checksum: b42ba773770a0461f6eacf712dac2db5b0710ada1ef367b0516bdbd6eb8c73a1
