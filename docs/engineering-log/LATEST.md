@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13956
-- when: 2024-01-08T20:02:35Z
+- commit_index: 13957
+- when: 2024-01-08T20:30:16Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: test
-- message: test: Expand CRM customer search unit tests
-- checksum: 0cc3fe526147618036a23a66fb085ac68ac69be1f0a3f3574ef0571b935e8380
+- kind: feat
+- message: feat: Add attendance clock-in/out endpoints with better error codes
+- checksum: 3fddcf1dfd5f845f061ee22cd956b535afe9d1f45f73012df947a4b79485e6ab
