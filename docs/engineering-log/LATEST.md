@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13940
-- when: 2024-01-08T12:09:36Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 13941
+- when: 2024-01-08T13:05:17Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Reorganize Fastify plugin registration order behind feature flag
-- checksum: af812674eda1d85b67431dc88422658b89fc87b249c9f923a547f53b2712007b
+- kind: fix
+- message: fix: Fix leave balance double-decrement across packages
+- checksum: 9def2e36474da812a92c56ab0ff541cddb8cbe644cc4a077ae5f301e237a51e3

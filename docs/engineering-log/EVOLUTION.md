@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13940 / 37897
+Progress: 13941 / 37897
 
-- `2024-01-05T20:51:45Z` — **Priya Nair**: docs: Document LMS certificate generation rules
 - `2024-01-05T21:28:54Z` — **Elena Rossi**: fix: Fix file upload MIME allowlist bypass
 - `2024-01-05T22:35:02Z` — **Priya Nair**: docs: Update API docs for project time entries across packages
 - `2024-01-05T23:27:23Z` — **Diego Alvarez**: Update API docs for project time entries across packages
@@ -44,3 +43,4 @@ Progress: 13940 / 37897
 - `2024-01-08T09:57:31Z` — **Diego Alvarez**: feat: Add API key management for integrations after incident review
 - `2024-01-08T11:54:21Z` — **Diego Alvarez**: fix: Fix task assignee unique constraint clash
 - `2024-01-08T12:09:36Z` — **Priya Nair**: refactor: Reorganize Fastify plugin registration order behind feature flag
+- `2024-01-08T13:05:17Z` — **Marcus Webb**: fix: Fix leave balance double-decrement across packages
