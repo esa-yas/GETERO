@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13936
-- when: 2024-01-08T09:32:15Z
+- commit_index: 13937
+- when: 2024-01-08T09:53:56Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: test
-- message: Add project kanban move regression tests behind feature flag
-- checksum: a3eb46f913ca0bd48740f0a033e0b1b6de181e5a9d2749f607bf35c349b2627d
+- kind: fix
+- message: fix: Fix CRM search pagination total count across packages
+- checksum: 15d83f63c437569f9f38cd82de87e40f0c66bd93f842f705cd52214c6f4bed5e

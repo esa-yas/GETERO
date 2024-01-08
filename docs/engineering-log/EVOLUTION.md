@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13936 / 37897
+Progress: 13937 / 37897
 
-- `2024-01-05T19:33:55Z` — **Diego Alvarez**: feat: Add learning path composition
 - `2024-01-05T19:42:20Z` — **Noah Okonkwo**: Fix soft-deleted customers appearing in search
 - `2024-01-05T20:03:07Z` — **Kai Nakamura**: chore: Refresh seed data for demo organization across packages
 - `2024-01-05T20:39:31Z` — **Leo Petrov**: Batch notification inserts for burst events for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 13936 / 37897
 - `2024-01-08T08:40:43Z` — **Theo Martin**: Fix leave balance double-decrement (#5934)
 - `2024-01-08T09:28:20Z` — **Amira Hassan**: Fix leave balance double-decrement in API gateway
 - `2024-01-08T09:32:15Z` — **Diego Alvarez**: Add project kanban move regression tests behind feature flag
+- `2024-01-08T09:53:56Z` — **Diego Alvarez**: fix: Fix CRM search pagination total count across packages
