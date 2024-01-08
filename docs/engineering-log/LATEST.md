@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13957
-- when: 2024-01-08T20:30:16Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 13958
+- when: 2024-01-08T20:53:01Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add attendance clock-in/out endpoints with better error codes
-- checksum: 3fddcf1dfd5f845f061ee22cd956b535afe9d1f45f73012df947a4b79485e6ab
+- message: feat: Add exam and question bank models
+- checksum: 51dc717520b287542284a255285114d98f15c03497688a9c5bab19796903fb57

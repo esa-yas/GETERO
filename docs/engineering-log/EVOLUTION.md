@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13957 / 37897
+Progress: 13958 / 37897
 
-- `2024-01-07T00:09:46Z` — **Priya Nair**: Add HR leave policy configuration guide after incident review
 - `2024-01-07T07:56:51Z` — **Hannah Lind**: Fix task assignee unique constraint clash
 - `2024-01-07T08:36:01Z` — **Kai Nakamura**: fix: Fix CRM search pagination total count across packages
 - `2024-01-07T10:14:12Z` — **Hannah Lind**: Add CRM customer profile model (#5921)
@@ -44,3 +43,4 @@ Progress: 13957 / 37897
 - `2024-01-08T19:53:35Z` — **Hannah Lind**: Fix attendance timezone boundary
 - `2024-01-08T20:02:35Z` — **Priya Nair**: test: Expand CRM customer search unit tests
 - `2024-01-08T20:30:16Z` — **Priya Nair**: feat: Add attendance clock-in/out endpoints with better error codes
+- `2024-01-08T20:53:01Z` — **Leo Petrov**: feat: Add exam and question bank models
