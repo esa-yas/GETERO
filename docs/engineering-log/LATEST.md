@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13958
-- when: 2024-01-08T20:53:01Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 13959
+- when: 2024-01-08T23:01:54Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add exam and question bank models
-- checksum: 51dc717520b287542284a255285114d98f15c03497688a9c5bab19796903fb57
+- kind: security
+- message: security: Validate webhook secret length requirements behind feature flag
+- checksum: c61f4bd46905f52a0f2f92e92348f2b824dcbc180d972a8852925c0cf6fe3067
