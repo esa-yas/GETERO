@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13946 / 37897
+Progress: 13947 / 37897
 
-- `2024-01-06T09:33:14Z` — **Riley Brooks**: Fix race condition in notification queue
 - `2024-01-06T09:57:50Z` — **Kai Nakamura**: fix: Fix sprint date validation when overlapping across packages
 - `2024-01-06T10:38:52Z` — **Priya Nair**: test: Expand CRM customer search unit tests
 - `2024-01-06T11:45:20Z` — **Priya Nair**: Add API key management for integrations behind feature flag
@@ -44,3 +43,4 @@ Progress: 13946 / 37897
 - `2024-01-08T14:13:54Z` — **Theo Martin**: Add course enrollment integration coverage after incident review
 - `2024-01-08T14:21:22Z` — **Jonah Blake**: test: Add integration tests for lead conversion with better error codes
 - `2024-01-08T14:40:53Z` — **Elena Rossi**: Refresh seed data for demo organization across packages
+- `2024-01-08T14:57:30Z` — **Elena Rossi**: feat: Add customer communication history notes behind feature flag
