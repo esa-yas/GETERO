@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13934
-- when: 2024-01-08T08:40:43Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 13935
+- when: 2024-01-08T09:28:20Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
 - kind: fix
-- message: Fix leave balance double-decrement (#5934)
-- checksum: 4be71b3a2285e2016d60fee0b337d754b421fb78a1a54c56af208269b88d44ae
+- message: Fix leave balance double-decrement in API gateway
+- checksum: a6163a04aef776250d2c955c0dd7c0b1277cbd8cbb08b506cce7508df60f1091
