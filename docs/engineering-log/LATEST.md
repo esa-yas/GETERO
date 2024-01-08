@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13951
-- when: 2024-01-08T16:42:22Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 13952
+- when: 2024-01-08T16:50:57Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix WebSocket reconnect storm on mobile networks
-- checksum: e025fe4c6de857163c54fa7e715614b0a492e88f70f1ce5cdb8bec5beeaf7d5b
+- kind: feat
+- message: feat: Add API key management for integrations across packages
+- checksum: a9815e9216849c2fda6d5619b63f5c459382277445372d554b378df8fe356860
