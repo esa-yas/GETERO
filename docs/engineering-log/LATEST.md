@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13949
-- when: 2024-01-08T15:57:17Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 13950
+- when: 2024-01-08T16:08:16Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add assignment submission flow
-- checksum: 902d4345b5adf4f1373b1dd1ae563acc9fcf72ecfe15675bfbe090357778cdab
+- kind: chore
+- message: chore: Upgrade Prisma and regenerate client after incident review
+- checksum: 6380d359844e18224dd98d5baed76108545a648b2fe2a4a33318ff3f5d8429d6
