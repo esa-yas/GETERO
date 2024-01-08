@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13948
-- when: 2024-01-08T15:38:33Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 13949
+- when: 2024-01-08T15:57:17Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
 - kind: feat
-- message: Add learning path composition
-- checksum: 9f34c733a7198f611f099d606fb089ca16b25205f7fd7f7416d03a543e651d81
+- message: feat: Add assignment submission flow
+- checksum: 902d4345b5adf4f1373b1dd1ae563acc9fcf72ecfe15675bfbe090357778cdab
