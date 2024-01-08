@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13945
-- when: 2024-01-08T14:21:22Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 13946
+- when: 2024-01-08T14:40:53Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add integration tests for lead conversion with better error codes
-- checksum: 7e18c90403654b55e7437ff5545e68306a0d020ce08a96e973c394cee4b854f3
+- kind: chore
+- message: Refresh seed data for demo organization across packages
+- checksum: 1553e0498c8d1592729fce77758ec53b0ddfaa557d1d9067b46682721bad6b7b

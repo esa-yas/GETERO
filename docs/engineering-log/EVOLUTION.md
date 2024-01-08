@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13945 / 37897
+Progress: 13946 / 37897
 
-- `2024-01-06T05:17:23Z` — **Noah Okonkwo**: Add HR leave policy configuration guide for multi-tenant path
 - `2024-01-06T09:33:14Z` — **Riley Brooks**: Fix race condition in notification queue
 - `2024-01-06T09:57:50Z` — **Kai Nakamura**: fix: Fix sprint date validation when overlapping across packages
 - `2024-01-06T10:38:52Z` — **Priya Nair**: test: Expand CRM customer search unit tests
@@ -44,3 +43,4 @@ Progress: 13945 / 37897
 - `2024-01-08T13:29:22Z` — **Sofia Park**: fix: Fix pipeline stage reorder off-by-one (#5943)
 - `2024-01-08T14:13:54Z` — **Theo Martin**: Add course enrollment integration coverage after incident review
 - `2024-01-08T14:21:22Z` — **Jonah Blake**: test: Add integration tests for lead conversion with better error codes
+- `2024-01-08T14:40:53Z` — **Elena Rossi**: Refresh seed data for demo organization across packages
