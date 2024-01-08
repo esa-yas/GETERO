@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13953
-- when: 2024-01-08T17:06:05Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 13954
+- when: 2024-01-08T19:05:35Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: feat
-- message: Add lead capture and qualification workflow across packages
-- checksum: 7fd8989f431eb88a8bb4b4ce826a31e903af9973cb5a4aedb31a49d2b88e18c9
+- kind: chore
+- message: Refresh seed data for demo organization
+- checksum: 63a7c6aec0e18ffabd3a2f010f49f7f5174e750ac739c366623b57af315fd86e
