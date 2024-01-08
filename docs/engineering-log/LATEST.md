@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13952
-- when: 2024-01-08T16:50:57Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 13953
+- when: 2024-01-08T17:06:05Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add API key management for integrations across packages
-- checksum: a9815e9216849c2fda6d5619b63f5c459382277445372d554b378df8fe356860
+- message: Add lead capture and qualification workflow across packages
+- checksum: 7fd8989f431eb88a8bb4b4ce826a31e903af9973cb5a4aedb31a49d2b88e18c9
