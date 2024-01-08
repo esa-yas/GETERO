@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13942 / 37897
+Progress: 13943 / 37897
 
-- `2024-01-05T22:35:02Z` — **Priya Nair**: docs: Update API docs for project time entries across packages
 - `2024-01-05T23:27:23Z` — **Diego Alvarez**: Update API docs for project time entries across packages
 - `2024-01-06T02:20:58Z` — **Amira Hassan**: fix: Fix pipeline stage reorder off-by-one after incident review
 - `2024-01-06T05:17:23Z` — **Noah Okonkwo**: Add HR leave policy configuration guide for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 13942 / 37897
 - `2024-01-08T12:09:36Z` — **Priya Nair**: refactor: Reorganize Fastify plugin registration order behind feature flag
 - `2024-01-08T13:05:17Z` — **Marcus Webb**: fix: Fix leave balance double-decrement across packages
 - `2024-01-08T13:14:08Z` — **Sofia Park**: Align ESLint rules across packages with better error codes
+- `2024-01-08T13:29:22Z` — **Sofia Park**: fix: Fix pipeline stage reorder off-by-one (#5943)
