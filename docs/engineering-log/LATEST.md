@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13979
-- when: 2024-01-09T11:21:58Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 13980
+- when: 2024-01-09T11:25:33Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Upgrade Prisma and regenerate client (#5979)
-- checksum: a146e468177240196245a7811da7d2be28eac3dacbeae27b6da7841ae5c7a8ef
+- kind: fix
+- message: Fix CRM search pagination total count (#5980)
+- checksum: bfefe0bb47dbc1fe1a26d22fbba478684a1a8ae952c47825fb87a0e41427e6c8
