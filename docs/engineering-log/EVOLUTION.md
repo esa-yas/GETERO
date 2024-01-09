@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13997 / 37897
+Progress: 13998 / 37897
 
-- `2024-01-08T20:53:01Z` — **Leo Petrov**: feat: Add exam and question bank models
 - `2024-01-08T23:01:54Z` — **Theo Martin**: security: Validate webhook secret length requirements behind feature flag
 - `2024-01-09T00:43:26Z` — **Leo Petrov**: Fix CRM search pagination total count behind feature flag
 - `2024-01-09T02:30:48Z` — **Leo Petrov**: test: Add project kanban move regression tests (#5961)
@@ -44,3 +43,4 @@ Progress: 13997 / 37897
 - `2024-01-09T20:19:19Z` — **Amira Hassan**: Fix course enrollment capacity race across packages
 - `2024-01-09T20:27:26Z` — **Marcus Webb**: security: Audit log permission grant/revoke events
 - `2024-01-09T20:50:00Z` — **Priya Nair**: Fix CRM search pagination total count
+- `2024-01-09T22:23:40Z` — **Noah Okonkwo**: feat: Add lesson progress tracking
