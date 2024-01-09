@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13974
-- when: 2024-01-09T08:38:37Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 13975
+- when: 2024-01-09T08:41:37Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add attendance clock-in/out endpoints
-- checksum: 36e4472a58897f731e9c4ff8419d3ce161450ec2ea84df1fef05931bd95c434f
+- message: Add Kanban column configuration per project with better error codes
+- checksum: ac28531232f8d09f07119a865c158123d34883c5f83e238233e4a71245dab4d1
