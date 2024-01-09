@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13964 / 37897
+Progress: 13965 / 37897
 
-- `2024-01-07T20:00:53Z` — **Priya Nair**: Document CRM pipeline stage contracts
 - `2024-01-07T20:32:11Z` — **Marcus Webb**: chore: Align ESLint rules across packages
 - `2024-01-08T02:14:25Z` — **Elena Rossi**: feat: Add lead capture and qualification workflow
 - `2024-01-08T03:02:50Z` — **Marcus Webb**: Add signed URL pattern for file downloads
@@ -44,3 +43,4 @@ Progress: 13964 / 37897
 - `2024-01-09T03:52:38Z` — **Ava Chen**: feat: Add task comments and mentions
 - `2024-01-09T05:06:19Z` — **Noah Okonkwo**: Add employee profile linked to users across packages
 - `2024-01-09T05:31:34Z` — **Noah Okonkwo**: chore: Refresh seed data for demo organization across packages
+- `2024-01-09T06:57:28Z` — **Grace Osei**: test: Add project kanban move regression tests (#5965)
