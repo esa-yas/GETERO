@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13975 / 37897
+Progress: 13976 / 37897
 
-- `2024-01-08T09:32:15Z` — **Diego Alvarez**: Add project kanban move regression tests behind feature flag
 - `2024-01-08T09:53:56Z` — **Diego Alvarez**: fix: Fix CRM search pagination total count across packages
 - `2024-01-08T09:57:31Z` — **Diego Alvarez**: feat: Add API key management for integrations after incident review
 - `2024-01-08T11:54:21Z` — **Diego Alvarez**: fix: Fix task assignee unique constraint clash
@@ -44,3 +43,4 @@ Progress: 13975 / 37897
 - `2024-01-09T08:37:57Z` — **Elena Rossi**: Add opportunity amount forecasting fields across packages
 - `2024-01-09T08:38:37Z` — **Grace Osei**: feat: Add attendance clock-in/out endpoints
 - `2024-01-09T08:41:37Z` — **Amira Hassan**: Add Kanban column configuration per project with better error codes
+- `2024-01-09T09:58:04Z` — **Amira Hassan**: feat: Add notification center scaffolding after incident review
