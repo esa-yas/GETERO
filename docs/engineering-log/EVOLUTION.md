@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13973 / 37897
+Progress: 13974 / 37897
 
-- `2024-01-08T08:40:43Z` — **Theo Martin**: Fix leave balance double-decrement (#5934)
 - `2024-01-08T09:28:20Z` — **Amira Hassan**: Fix leave balance double-decrement in API gateway
 - `2024-01-08T09:32:15Z` — **Diego Alvarez**: Add project kanban move regression tests behind feature flag
 - `2024-01-08T09:53:56Z` — **Diego Alvarez**: fix: Fix CRM search pagination total count across packages
@@ -44,3 +43,4 @@ Progress: 13973 / 37897
 - `2024-01-09T07:54:07Z` — **Riley Brooks**: feat: Add attendance clock-in/out endpoints
 - `2024-01-09T08:06:50Z` — **Kai Nakamura**: chore: Upgrade Prisma and regenerate client
 - `2024-01-09T08:37:57Z` — **Elena Rossi**: Add opportunity amount forecasting fields across packages
+- `2024-01-09T08:38:37Z` — **Grace Osei**: feat: Add attendance clock-in/out endpoints

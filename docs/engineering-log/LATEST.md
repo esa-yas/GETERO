@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13973
-- when: 2024-01-09T08:37:57Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 13974
+- when: 2024-01-09T08:38:37Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
 - kind: feat
-- message: Add opportunity amount forecasting fields across packages
-- checksum: 408fef7fe27f107d5e32c08dd04bdead619ee432e99b580e4fccbc2880d7d205
+- message: feat: Add attendance clock-in/out endpoints
+- checksum: 36e4472a58897f731e9c4ff8419d3ce161450ec2ea84df1fef05931bd95c434f
