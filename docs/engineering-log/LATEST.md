@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13971
-- when: 2024-01-09T07:54:07Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 13972
+- when: 2024-01-09T08:06:50Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add attendance clock-in/out endpoints
-- checksum: f304632fa9e0721018bf6953236ded01f36bb67739360fa0a871f2569fd80019
+- kind: chore
+- message: chore: Upgrade Prisma and regenerate client
+- checksum: 8b64ed6afdc252614688f2a171a07c9a78d2ab7a90e4a332d112b3f7b483b291
