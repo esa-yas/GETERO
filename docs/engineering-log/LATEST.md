@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13986
-- when: 2024-01-09T15:06:36Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 13987
+- when: 2024-01-09T15:20:51Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Refactor CRM repositories for tenant scoping with better error codes
-- checksum: b02f64baab60abd64006e34443f65b4121f8fc1a88d22e081c23ca76a106e6cd
+- kind: feat
+- message: Add project and task domain models after incident review
+- checksum: c47f779c5bc36fe1a64f6b9840f8aee9fb856924991fdcb7aea1e61b647f3b59

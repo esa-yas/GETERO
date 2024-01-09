@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13986 / 37897
+Progress: 13987 / 37897
 
-- `2024-01-08T14:57:30Z` — **Elena Rossi**: feat: Add customer communication history notes behind feature flag
 - `2024-01-08T15:38:33Z` — **Kai Nakamura**: Add learning path composition
 - `2024-01-08T15:57:17Z` — **Hannah Lind**: feat: Add assignment submission flow
 - `2024-01-08T16:08:16Z` — **Amira Hassan**: chore: Upgrade Prisma and regenerate client after incident review
@@ -44,3 +43,4 @@ Progress: 13986 / 37897
 - `2024-01-09T14:11:24Z` — **Ava Chen**: Extract project permission checks shared helper
 - `2024-01-09T14:51:59Z` — **Priya Nair**: security: Add signed URL pattern for file downloads (#5985)
 - `2024-01-09T15:06:36Z` — **Grace Osei**: refactor: Refactor CRM repositories for tenant scoping with better error codes
+- `2024-01-09T15:20:51Z` — **Marcus Webb**: Add project and task domain models after incident review
