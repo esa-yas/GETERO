@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13972
-- when: 2024-01-09T08:06:50Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 13973
+- when: 2024-01-09T08:37:57Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Upgrade Prisma and regenerate client
-- checksum: 8b64ed6afdc252614688f2a171a07c9a78d2ab7a90e4a332d112b3f7b483b291
+- kind: feat
+- message: Add opportunity amount forecasting fields across packages
+- checksum: 408fef7fe27f107d5e32c08dd04bdead619ee432e99b580e4fccbc2880d7d205
