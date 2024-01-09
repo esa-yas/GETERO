@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13965
-- when: 2024-01-09T06:57:28Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 13966
+- when: 2024-01-09T07:09:02Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add project kanban move regression tests (#5965)
-- checksum: a020e7308ba99689bc6a3fe3efb448e2a3d471dd5c9164eecf168031c8ce8e48
+- kind: refactor
+- message: refactor: Simplify LMS progress calculation pipeline behind feature flag
+- checksum: 7ba101b3f627592908fb7074e874b7b66aa23bb86687323e5ebb3d02d53c5415
