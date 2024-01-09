@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13994 / 37897
+Progress: 13995 / 37897
 
-- `2024-01-08T19:53:35Z` — **Hannah Lind**: Fix attendance timezone boundary
 - `2024-01-08T20:02:35Z` — **Priya Nair**: test: Expand CRM customer search unit tests
 - `2024-01-08T20:30:16Z` — **Priya Nair**: feat: Add attendance clock-in/out endpoints with better error codes
 - `2024-01-08T20:53:01Z` — **Leo Petrov**: feat: Add exam and question bank models
@@ -44,3 +43,4 @@ Progress: 13994 / 37897
 - `2024-01-09T17:58:59Z` — **Leo Petrov**: Expand CRM customer search unit tests
 - `2024-01-09T18:04:14Z` — **Leo Petrov**: feat: Add learning path composition with better error codes
 - `2024-01-09T18:47:20Z` — **Sofia Park**: Add Kanban column configuration per project
+- `2024-01-09T20:19:19Z` — **Amira Hassan**: Fix course enrollment capacity race across packages

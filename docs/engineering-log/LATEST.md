@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13994
-- when: 2024-01-09T18:47:20Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 13995
+- when: 2024-01-09T20:19:19Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: feat
-- message: Add Kanban column configuration per project
-- checksum: 945186c3715e684e6ba17a46385dffc1bcbc9989d16a9636e2265390de66be31
+- kind: fix
+- message: Fix course enrollment capacity race across packages
+- checksum: 4ce15dd7a5536e0881eeebddf12fa99d0ea504d18ba45724c15dc2adfd7ca124
