@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13960
-- when: 2024-01-09T00:43:26Z
+- commit_index: 13961
+- when: 2024-01-09T02:30:48Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix CRM search pagination total count behind feature flag
-- checksum: 2686445735d3926e826cf26b143b6cdc9f80defd755fe20373dbda7f079330cc
+- kind: test
+- message: test: Add project kanban move regression tests (#5961)
+- checksum: 09a549714c31c21f2fb08494f3316338e082fe82dc0ef86239caefeaf67efa13

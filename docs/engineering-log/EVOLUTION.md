@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13960 / 37897
+Progress: 13961 / 37897
 
-- `2024-01-07T10:14:12Z` — **Hannah Lind**: Add CRM customer profile model (#5921)
 - `2024-01-07T15:20:54Z` — **Leo Petrov**: fix: Fix task assignee unique constraint clash
 - `2024-01-07T17:05:32Z` — **Diego Alvarez**: Add integration tests for lead conversion in API gateway
 - `2024-01-07T17:50:23Z` — **Hannah Lind**: Add integration tests for lead conversion
@@ -44,3 +43,4 @@ Progress: 13960 / 37897
 - `2024-01-08T20:53:01Z` — **Leo Petrov**: feat: Add exam and question bank models
 - `2024-01-08T23:01:54Z` — **Theo Martin**: security: Validate webhook secret length requirements behind feature flag
 - `2024-01-09T00:43:26Z` — **Leo Petrov**: Fix CRM search pagination total count behind feature flag
+- `2024-01-09T02:30:48Z` — **Leo Petrov**: test: Add project kanban move regression tests (#5961)
