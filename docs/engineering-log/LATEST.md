@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13967
-- when: 2024-01-09T07:09:16Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 13968
+- when: 2024-01-09T07:14:54Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: feat
-- message: Add exam and question bank models
-- checksum: 778fc34c4eda5cdfabec86bcb0d46af3dc37024f920aa305984b20d55d4e1192
+- kind: fix
+- message: Fix exam attempt score rounding with better error codes
+- checksum: 15a6b8584a4c053723079e6819ceb64e8baa7f2e09d99ddb4505a84320e76157
