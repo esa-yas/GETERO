@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13983 / 37897
+Progress: 13984 / 37897
 
-- `2024-01-08T14:13:54Z` — **Theo Martin**: Add course enrollment integration coverage after incident review
 - `2024-01-08T14:21:22Z` — **Jonah Blake**: test: Add integration tests for lead conversion with better error codes
 - `2024-01-08T14:40:53Z` — **Elena Rossi**: Refresh seed data for demo organization across packages
 - `2024-01-08T14:57:30Z` — **Elena Rossi**: feat: Add customer communication history notes behind feature flag
@@ -44,3 +43,4 @@ Progress: 13983 / 37897
 - `2024-01-09T11:37:37Z` — **Riley Brooks**: Restrict role assignment to org admins in API gateway
 - `2024-01-09T13:37:49Z` — **Riley Brooks**: fix: Fix leave balance double-decrement for multi-tenant path
 - `2024-01-09T13:38:37Z` — **Kai Nakamura**: test: Add course enrollment integration coverage
+- `2024-01-09T14:11:24Z` — **Ava Chen**: Extract project permission checks shared helper
