@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13980 / 37897
+Progress: 13981 / 37897
 
-- `2024-01-08T13:05:17Z` — **Marcus Webb**: fix: Fix leave balance double-decrement across packages
 - `2024-01-08T13:14:08Z` — **Sofia Park**: Align ESLint rules across packages with better error codes
 - `2024-01-08T13:29:22Z` — **Sofia Park**: fix: Fix pipeline stage reorder off-by-one (#5943)
 - `2024-01-08T14:13:54Z` — **Theo Martin**: Add course enrollment integration coverage after incident review
@@ -44,3 +43,4 @@ Progress: 13980 / 37897
 - `2024-01-09T11:21:00Z` — **Riley Brooks**: Fix race condition in notification queue behind feature flag
 - `2024-01-09T11:21:58Z` — **Kai Nakamura**: chore: Upgrade Prisma and regenerate client (#5979)
 - `2024-01-09T11:25:33Z` — **Diego Alvarez**: Fix CRM search pagination total count (#5980)
+- `2024-01-09T11:37:37Z` — **Riley Brooks**: Restrict role assignment to org admins in API gateway
