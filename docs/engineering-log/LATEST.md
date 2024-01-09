@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13966
-- when: 2024-01-09T07:09:02Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 13967
+- when: 2024-01-09T07:09:16Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Simplify LMS progress calculation pipeline behind feature flag
-- checksum: 7ba101b3f627592908fb7074e874b7b66aa23bb86687323e5ebb3d02d53c5415
+- kind: feat
+- message: Add exam and question bank models
+- checksum: 778fc34c4eda5cdfabec86bcb0d46af3dc37024f920aa305984b20d55d4e1192
