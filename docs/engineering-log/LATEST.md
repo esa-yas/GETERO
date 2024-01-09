@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13969
-- when: 2024-01-09T07:30:21Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 13970
+- when: 2024-01-09T07:40:51Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix sprint date validation when overlapping
-- checksum: 90249648e0c4efa5cb4175ffd912cfdc838315247844f6f78b6730fd4821930f
+- kind: test
+- message: test: Add course enrollment integration coverage after incident review
+- checksum: b96e53b024515d0c246794bedbb6f19655f7d9674e417d358920f5b65feea3cf

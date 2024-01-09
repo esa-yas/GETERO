@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13969 / 37897
+Progress: 13970 / 37897
 
-- `2024-01-08T06:22:43Z` — **Elena Rossi**: Add leave approval workflow tests
 - `2024-01-08T07:15:41Z` — **Priya Nair**: test: Add course enrollment integration coverage
 - `2024-01-08T07:20:08Z` — **Elena Rossi**: Fix leave balance double-decrement for multi-tenant path
 - `2024-01-08T07:29:23Z` — **Theo Martin**: Update API docs for project time entries
@@ -44,3 +43,4 @@ Progress: 13969 / 37897
 - `2024-01-09T07:09:16Z` — **Marcus Webb**: Add exam and question bank models
 - `2024-01-09T07:14:54Z` — **Amira Hassan**: Fix exam attempt score rounding with better error codes
 - `2024-01-09T07:30:21Z` — **Hannah Lind**: Fix sprint date validation when overlapping
+- `2024-01-09T07:40:51Z` — **Amira Hassan**: test: Add course enrollment integration coverage after incident review
