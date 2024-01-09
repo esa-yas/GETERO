@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13988
-- when: 2024-01-09T15:47:56Z
+- commit_index: 13989
+- when: 2024-01-09T16:02:12Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: security
-- message: security: Restrict role assignment to org admins
-- checksum: fdda5260db155fb545f4ef446bf4ba6a2dcdf2fc9552006afd5fedbc321eeded
+- kind: feat
+- message: Add performance review cycle entities after incident review
+- checksum: c25ec3a1ffb239cc20aba7fa136d067c3a55d4c0648cb62f90af46abedafd61d
