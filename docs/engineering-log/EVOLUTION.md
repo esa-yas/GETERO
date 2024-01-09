@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13984 / 37897
+Progress: 13985 / 37897
 
-- `2024-01-08T14:21:22Z` — **Jonah Blake**: test: Add integration tests for lead conversion with better error codes
 - `2024-01-08T14:40:53Z` — **Elena Rossi**: Refresh seed data for demo organization across packages
 - `2024-01-08T14:57:30Z` — **Elena Rossi**: feat: Add customer communication history notes behind feature flag
 - `2024-01-08T15:38:33Z` — **Kai Nakamura**: Add learning path composition
@@ -44,3 +43,4 @@ Progress: 13984 / 37897
 - `2024-01-09T13:37:49Z` — **Riley Brooks**: fix: Fix leave balance double-decrement for multi-tenant path
 - `2024-01-09T13:38:37Z` — **Kai Nakamura**: test: Add course enrollment integration coverage
 - `2024-01-09T14:11:24Z` — **Ava Chen**: Extract project permission checks shared helper
+- `2024-01-09T14:51:59Z` — **Priya Nair**: security: Add signed URL pattern for file downloads (#5985)
