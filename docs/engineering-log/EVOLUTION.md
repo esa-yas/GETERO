@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 13977 / 37897
+Progress: 13978 / 37897
 
-- `2024-01-08T09:57:31Z` — **Diego Alvarez**: feat: Add API key management for integrations after incident review
 - `2024-01-08T11:54:21Z` — **Diego Alvarez**: fix: Fix task assignee unique constraint clash
 - `2024-01-08T12:09:36Z` — **Priya Nair**: refactor: Reorganize Fastify plugin registration order behind feature flag
 - `2024-01-08T13:05:17Z` — **Marcus Webb**: fix: Fix leave balance double-decrement across packages
@@ -44,3 +43,4 @@ Progress: 13977 / 37897
 - `2024-01-09T08:41:37Z` — **Amira Hassan**: Add Kanban column configuration per project with better error codes
 - `2024-01-09T09:58:04Z` — **Amira Hassan**: feat: Add notification center scaffolding after incident review
 - `2024-01-09T09:59:15Z` — **Sofia Park**: Add HR leave policy configuration guide (#5977)
+- `2024-01-09T11:21:00Z` — **Riley Brooks**: Fix race condition in notification queue behind feature flag
