@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13970
-- when: 2024-01-09T07:40:51Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 13971
+- when: 2024-01-09T07:54:07Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add course enrollment integration coverage after incident review
-- checksum: b96e53b024515d0c246794bedbb6f19655f7d9674e417d358920f5b65feea3cf
+- kind: feat
+- message: feat: Add attendance clock-in/out endpoints
+- checksum: f304632fa9e0721018bf6953236ded01f36bb67739360fa0a871f2569fd80019
