@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13962
-- when: 2024-01-09T03:52:38Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 13963
+- when: 2024-01-09T05:06:19Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add task comments and mentions
-- checksum: 92f65213afb136788c26dca0426b73b0e44c62c768d8ed88b41ab2f715e7352b
+- message: Add employee profile linked to users across packages
+- checksum: ac8c628e90c1814861970f95bed17f3e21e95f882cad31cd630dbe1906060900
