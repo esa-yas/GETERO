@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13981
-- when: 2024-01-09T11:37:37Z
+- commit_index: 13982
+- when: 2024-01-09T13:37:49Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: security
-- message: Restrict role assignment to org admins in API gateway
-- checksum: e25c2933ffc4a61e6094ac492188813b3ceb195660ee12a95bbfb4a7ecd835a9
+- kind: fix
+- message: fix: Fix leave balance double-decrement for multi-tenant path
+- checksum: bf175bb41a2d069226914cd1574af3fa8a300812909933ff8d7e798e7aafd448
