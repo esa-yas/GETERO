@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13976
-- when: 2024-01-09T09:58:04Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 13977
+- when: 2024-01-09T09:59:15Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add notification center scaffolding after incident review
-- checksum: eae9f06070585a9669744bf33a1f54df0e7b70118ab4b1c2870b2dd28c791065
+- kind: docs
+- message: Add HR leave policy configuration guide (#5977)
+- checksum: 3bdb40e2883dd56832dd290d2dcf8d533b1ebef0b13c749eb115139f1c02bc71
