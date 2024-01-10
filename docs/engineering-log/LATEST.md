@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14009
-- when: 2024-01-10T11:50:53Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 14010
+- when: 2024-01-10T12:00:18Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: security
-- message: security: Add signed URL pattern for file downloads with better error codes
-- checksum: 5443137d628f3db1c8ddb9a073e913dda8a746c718638a72480c2319364ab9a9
+- kind: fix
+- message: fix: Fix task assignee unique constraint clash
+- checksum: 8419751a381469c46595d8a05d98dc10e6a6789bcd86acd16c383b6a8a43dcac
