@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14014
-- when: 2024-01-10T13:56:40Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 14015
+- when: 2024-01-10T14:19:38Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: refactor
-- message: Normalize list DTO mappers across modules with better error codes
-- checksum: 4a133454c94d84fdbb9427f0b1c4175e03401ac57acd06e471762bb63c879d6b
+- kind: chore
+- message: chore: Upgrade Prisma and regenerate client
+- checksum: e9637b81adb2f2bfd682374af1b33ee9535dee2670a2f9434f3650a99bef5d56
