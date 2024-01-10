@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14018
-- when: 2024-01-10T16:34:54Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 14019
+- when: 2024-01-10T17:10:32Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add integration tests for lead conversion with better error codes
-- checksum: 74256ea3e77e1ba03fd169d503f586f54557d0731ba20248ba4663f7dee2c623
+- kind: feat
+- message: Add performance review cycle entities
+- checksum: 77c0b5fb68287bf51fe70b0ddd14614a05f15435dc4d3d9f647e491f114309b3
