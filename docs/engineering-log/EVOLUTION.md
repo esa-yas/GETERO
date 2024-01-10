@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14027 / 37897
+Progress: 14028 / 37897
 
-- `2024-01-09T15:47:56Z` — **Diego Alvarez**: security: Restrict role assignment to org admins
 - `2024-01-09T16:02:12Z` — **Diego Alvarez**: Add performance review cycle entities after incident review
 - `2024-01-09T16:23:09Z` — **Ava Chen**: test: Add course enrollment integration coverage
 - `2024-01-09T16:46:52Z` — **Hannah Lind**: security: Audit log permission grant/revoke events after incident review
@@ -44,3 +43,4 @@ Progress: 14027 / 37897
 - `2024-01-10T19:26:33Z` — **Jonah Blake**: test: Add course enrollment integration coverage across packages
 - `2024-01-10T19:31:27Z` — **Elena Rossi**: perf: Batch notification inserts for burst events (#6026)
 - `2024-01-10T19:32:21Z` — **Grace Osei**: Fix sprint date validation when overlapping behind feature flag
+- `2024-01-10T20:01:32Z` — **Marcus Webb**: fix: Fix sprint date validation when overlapping after incident review
