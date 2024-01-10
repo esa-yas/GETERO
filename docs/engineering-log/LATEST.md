@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14001
-- when: 2024-01-10T01:03:28Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 14002
+- when: 2024-01-10T02:17:23Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: docs
-- message: Document CRM pipeline stage contracts for multi-tenant path
-- checksum: ab32354ede10eb95da181ad0f2f4ae92bb4ddee50967000d2bf962a588c3dfc0
+- kind: chore
+- message: chore: Bump Fastify and security-related plugins after incident review
+- checksum: 51eaf7c79eabd2ff3777d0b124c846b0a6e3a7807977332df94897f687e8bbf8
