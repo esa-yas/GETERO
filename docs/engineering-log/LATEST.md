@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14029
-- when: 2024-01-10T20:17:56Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 14030
+- when: 2024-01-10T20:47:34Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix task assignee unique constraint clash after incident review
-- checksum: 39161a8b26ba06e3c68a8379d0bf40e5e2046673ee91cea04be05b29e5d7b21b
+- kind: feat
+- message: Add milestone tracking for projects
+- checksum: bcf95a78f15b3b93a19557a476f3a55450d9e3c622f0666490a7540813a16f3a
