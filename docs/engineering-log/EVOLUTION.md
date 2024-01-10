@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14024 / 37897
+Progress: 14025 / 37897
 
-- `2024-01-09T14:51:59Z` — **Priya Nair**: security: Add signed URL pattern for file downloads (#5985)
 - `2024-01-09T15:06:36Z` — **Grace Osei**: refactor: Refactor CRM repositories for tenant scoping with better error codes
 - `2024-01-09T15:20:51Z` — **Marcus Webb**: Add project and task domain models after incident review
 - `2024-01-09T15:47:56Z` — **Diego Alvarez**: security: Restrict role assignment to org admins
@@ -44,3 +43,4 @@ Progress: 14024 / 37897
 - `2024-01-10T18:21:54Z` — **Jonah Blake**: Document CRM pipeline stage contracts
 - `2024-01-10T18:35:52Z` — **Jonah Blake**: Add leave approval workflow tests
 - `2024-01-10T18:57:25Z` — **Jonah Blake**: Expand CRM customer search unit tests in API gateway
+- `2024-01-10T19:26:33Z` — **Jonah Blake**: test: Add course enrollment integration coverage across packages
