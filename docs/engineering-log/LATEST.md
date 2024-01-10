@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14026
-- when: 2024-01-10T19:31:27Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 14027
+- when: 2024-01-10T19:32:21Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Batch notification inserts for burst events (#6026)
-- checksum: a4ab4ff390014d892ecc459541e23e2d1ce3cecbc12b39ddb611423b6b69b78a
+- kind: fix
+- message: Fix sprint date validation when overlapping behind feature flag
+- checksum: fe26486813b96422e52e8db0f54989cf1f61b97b7138b5d968aa2a6663d1c98f
