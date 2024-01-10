@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14010
-- when: 2024-01-10T12:00:18Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 14011
+- when: 2024-01-10T13:03:42Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix task assignee unique constraint clash
-- checksum: 8419751a381469c46595d8a05d98dc10e6a6789bcd86acd16c383b6a8a43dcac
+- kind: feat
+- message: feat: Add employee goals and check-ins (#6011)
+- checksum: 0e671a58d5e0d7adecff0c4ef3bab8e1d472492e948fe22ee2885fa4ba178e2f
