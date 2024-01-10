@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14020 / 37897
+Progress: 14021 / 37897
 
-- `2024-01-09T11:37:37Z` — **Riley Brooks**: Restrict role assignment to org admins in API gateway
 - `2024-01-09T13:37:49Z` — **Riley Brooks**: fix: Fix leave balance double-decrement for multi-tenant path
 - `2024-01-09T13:38:37Z` — **Kai Nakamura**: test: Add course enrollment integration coverage
 - `2024-01-09T14:11:24Z` — **Ava Chen**: Extract project permission checks shared helper
@@ -44,3 +43,4 @@ Progress: 14020 / 37897
 - `2024-01-10T16:34:54Z` — **Ava Chen**: test: Add integration tests for lead conversion with better error codes
 - `2024-01-10T17:10:32Z` — **Marcus Webb**: Add performance review cycle entities
 - `2024-01-10T17:15:59Z` — **Leo Petrov**: Align ESLint rules across packages
+- `2024-01-10T18:16:43Z` — **Theo Martin**: chore: Refresh seed data for demo organization
