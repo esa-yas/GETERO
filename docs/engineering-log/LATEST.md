@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14011
-- when: 2024-01-10T13:03:42Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 14012
+- when: 2024-01-10T13:33:11Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add employee goals and check-ins (#6011)
-- checksum: 0e671a58d5e0d7adecff0c4ef3bab8e1d472492e948fe22ee2885fa4ba178e2f
+- message: Add sales pipeline and stage transitions behind feature flag
+- checksum: 24e74d8c89e4ed7f77095a625acc698dae7e02b65f02f65ffdd35f493a970a8c
