@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14015
-- when: 2024-01-10T14:19:38Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 14016
+- when: 2024-01-10T14:31:18Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Upgrade Prisma and regenerate client
-- checksum: e9637b81adb2f2bfd682374af1b33ee9535dee2670a2f9434f3650a99bef5d56
+- kind: refactor
+- message: Simplify LMS progress calculation pipeline (#6016)
+- checksum: 335eb140c394c23926b7fbf20cb20e7e125a19951a54016406acb3f223f47300
