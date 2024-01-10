@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14021
-- when: 2024-01-10T18:16:43Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 14022
+- when: 2024-01-10T18:21:54Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Refresh seed data for demo organization
-- checksum: d7d0e76223e6c8f8b86c1cad135d16bc32113a2723cf4927851a3ff2269ee0b9
+- kind: docs
+- message: Document CRM pipeline stage contracts
+- checksum: 796773d5968ecc595098f4220500992018a43307001d4c6671ef42aa9f8dfc7e

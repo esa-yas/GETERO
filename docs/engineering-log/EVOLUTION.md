@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14021 / 37897
+Progress: 14022 / 37897
 
-- `2024-01-09T13:37:49Z` — **Riley Brooks**: fix: Fix leave balance double-decrement for multi-tenant path
 - `2024-01-09T13:38:37Z` — **Kai Nakamura**: test: Add course enrollment integration coverage
 - `2024-01-09T14:11:24Z` — **Ava Chen**: Extract project permission checks shared helper
 - `2024-01-09T14:51:59Z` — **Priya Nair**: security: Add signed URL pattern for file downloads (#5985)
@@ -44,3 +43,4 @@ Progress: 14021 / 37897
 - `2024-01-10T17:10:32Z` — **Marcus Webb**: Add performance review cycle entities
 - `2024-01-10T17:15:59Z` — **Leo Petrov**: Align ESLint rules across packages
 - `2024-01-10T18:16:43Z` — **Theo Martin**: chore: Refresh seed data for demo organization
+- `2024-01-10T18:21:54Z` — **Jonah Blake**: Document CRM pipeline stage contracts
