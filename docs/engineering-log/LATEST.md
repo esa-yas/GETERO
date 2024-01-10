@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14025
-- when: 2024-01-10T19:26:33Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 14026
+- when: 2024-01-10T19:31:27Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add course enrollment integration coverage across packages
-- checksum: 0d301d0b0de8451458dc36492255a615ff3a2d9df67e4748e6159280f46c348b
+- kind: perf
+- message: perf: Batch notification inserts for burst events (#6026)
+- checksum: a4ab4ff390014d892ecc459541e23e2d1ce3cecbc12b39ddb611423b6b69b78a
