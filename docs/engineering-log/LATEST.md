@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13999
-- when: 2024-01-10T00:32:29Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 14000
+- when: 2024-01-10T00:54:20Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: feat
-- message: Add skills taxonomy and employee skills
-- checksum: 941d40dee8053fabdaeba410e9f87be82e017de950d376dd8ba40ef3b5c37220
+- kind: fix
+- message: Fix file upload MIME allowlist bypass behind feature flag
+- checksum: fe5d2454aa216cf8810f20787e941bfc1068262ca128fa1f74bbad8e10d59379
