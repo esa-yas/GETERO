@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14028
-- when: 2024-01-10T20:01:32Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 14029
+- when: 2024-01-10T20:17:56Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
 - kind: fix
-- message: fix: Fix sprint date validation when overlapping after incident review
-- checksum: 05ac8ed0d8980bd0d95bc6291d9af337bd7c260a9ed6f23f2fe42b8bad405b8b
+- message: fix: Fix task assignee unique constraint clash after incident review
+- checksum: 39161a8b26ba06e3c68a8379d0bf40e5e2046673ee91cea04be05b29e5d7b21b
