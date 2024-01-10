@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 13998
-- when: 2024-01-09T22:23:40Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 13999
+- when: 2024-01-10T00:32:29Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add lesson progress tracking
-- checksum: bec9dfc2378c685bb3b5c10bce3995f3de90e51c0c7dd8acd2cb6f07dbcb1f89
+- message: Add skills taxonomy and employee skills
+- checksum: 941d40dee8053fabdaeba410e9f87be82e017de950d376dd8ba40ef3b5c37220
