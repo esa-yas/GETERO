@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14019
-- when: 2024-01-10T17:10:32Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 14020
+- when: 2024-01-10T17:15:59Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: feat
-- message: Add performance review cycle entities
-- checksum: 77c0b5fb68287bf51fe70b0ddd14614a05f15435dc4d3d9f647e491f114309b3
+- kind: chore
+- message: Align ESLint rules across packages
+- checksum: 06c727125667dbf4c8a0bd6c5eed0734897c5b12eb69533b164da5e09c1cd8bb
