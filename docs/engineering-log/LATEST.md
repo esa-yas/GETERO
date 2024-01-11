@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14045
-- when: 2024-01-11T11:40:08Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 14046
+- when: 2024-01-11T11:51:05Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add Kanban column configuration per project behind feature flag
-- checksum: 38af6464b082a9eecdec41feeac7942e5d7fc045aa6d0f20b8097c91a9898c8d
+- message: feat: Add lead capture and qualification workflow behind feature flag
+- checksum: 2b4a9c001660d139c34f9b1219e153adaf403379dbf914b0c4fe9f8ee5fafdc4
