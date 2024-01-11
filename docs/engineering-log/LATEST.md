@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14032
-- when: 2024-01-10T22:59:32Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 14033
+- when: 2024-01-11T00:32:54Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: feat
-- message: Add opportunity amount forecasting fields behind feature flag
-- checksum: d56dd90ead9d876bf6f7d9c01208d47e71dfc752743538de9cf210a5def2ab92
+- kind: security
+- message: security: Validate webhook secret length requirements for multi-tenant path
+- checksum: 8f2c0430223710e0c789dc1005da5a77e2fda3401f8950c7007010395c64d5a2
