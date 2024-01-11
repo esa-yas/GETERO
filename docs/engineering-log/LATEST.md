@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14033
-- when: 2024-01-11T00:32:54Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 14034
+- when: 2024-01-11T02:07:27Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: security
-- message: security: Validate webhook secret length requirements for multi-tenant path
-- checksum: 8f2c0430223710e0c789dc1005da5a77e2fda3401f8950c7007010395c64d5a2
+- kind: perf
+- message: perf: Optimize customer search query performance behind feature flag
+- checksum: 49336f5417dca7f95dc58786131f2570608f0f63405a167499659d3a221dd33d
