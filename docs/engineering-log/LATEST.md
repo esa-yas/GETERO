@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14036
-- when: 2024-01-11T05:48:09Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 14037
+- when: 2024-01-11T07:35:53Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Extract project permission checks shared helper behind feature flag
-- checksum: 320806c0a27af7233dde2eb354ebef095514b5b11f2ca7be29b1a345102bc4e8
+- kind: chore
+- message: Bump Fastify and security-related plugins behind feature flag
+- checksum: 20985aa4936301a2f1e901496c9228462758b23b9a5584f270dace2a7ca69c97
