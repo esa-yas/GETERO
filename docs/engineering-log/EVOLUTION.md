@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14034 / 37897
+Progress: 14035 / 37897
 
-- `2024-01-09T20:19:19Z` — **Amira Hassan**: Fix course enrollment capacity race across packages
 - `2024-01-09T20:27:26Z` — **Marcus Webb**: security: Audit log permission grant/revoke events
 - `2024-01-09T20:50:00Z` — **Priya Nair**: Fix CRM search pagination total count
 - `2024-01-09T22:23:40Z` — **Noah Okonkwo**: feat: Add lesson progress tracking
@@ -44,3 +43,4 @@ Progress: 14034 / 37897
 - `2024-01-10T22:59:32Z` — **Leo Petrov**: Add opportunity amount forecasting fields behind feature flag
 - `2024-01-11T00:32:54Z` — **Hannah Lind**: security: Validate webhook secret length requirements for multi-tenant path
 - `2024-01-11T02:07:27Z` — **Theo Martin**: perf: Optimize customer search query performance behind feature flag
+- `2024-01-11T05:10:05Z` — **Amira Hassan**: refactor: Refactor CRM repositories for tenant scoping behind feature flag
