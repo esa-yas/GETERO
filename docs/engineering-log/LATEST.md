@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14051
-- when: 2024-01-11T16:09:53Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 14052
+- when: 2024-01-11T16:39:43Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add integration tests for lead conversion for multi-tenant path
-- checksum: f9eda87d8d3c6a1c8ccfdb45b87d70773ebeec66f0d73f8a4ab5e2bf03997ce4
+- kind: feat
+- message: feat: Add skills taxonomy and employee skills
+- checksum: d3cc4fb6719814dc4db56eb3a13defaa1c60c41a8b3a794993d6e08544c2f871
