@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14037 / 37897
+Progress: 14038 / 37897
 
-- `2024-01-09T22:23:40Z` — **Noah Okonkwo**: feat: Add lesson progress tracking
 - `2024-01-10T00:32:29Z` — **Leo Petrov**: Add skills taxonomy and employee skills
 - `2024-01-10T00:54:20Z` — **Priya Nair**: Fix file upload MIME allowlist bypass behind feature flag
 - `2024-01-10T01:03:28Z` — **Jonah Blake**: Document CRM pipeline stage contracts for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 14037 / 37897
 - `2024-01-11T05:10:05Z` — **Amira Hassan**: refactor: Refactor CRM repositories for tenant scoping behind feature flag
 - `2024-01-11T05:48:09Z` — **Amira Hassan**: refactor: Extract project permission checks shared helper behind feature flag
 - `2024-01-11T07:35:53Z` — **Hannah Lind**: Bump Fastify and security-related plugins behind feature flag
+- `2024-01-11T07:39:39Z` — **Jonah Blake**: Fix attendance timezone boundary in API gateway
