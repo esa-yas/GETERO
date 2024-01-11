@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14048 / 37897
+Progress: 14049 / 37897
 
-- `2024-01-10T11:50:53Z` — **Ava Chen**: security: Add signed URL pattern for file downloads with better error codes
 - `2024-01-10T12:00:18Z` — **Diego Alvarez**: fix: Fix task assignee unique constraint clash
 - `2024-01-10T13:03:42Z` — **Jonah Blake**: feat: Add employee goals and check-ins (#6011)
 - `2024-01-10T13:33:11Z` — **Diego Alvarez**: Add sales pipeline and stage transitions behind feature flag
@@ -44,3 +43,4 @@ Progress: 14048 / 37897
 - `2024-01-11T11:51:05Z` — **Riley Brooks**: feat: Add lead capture and qualification workflow behind feature flag
 - `2024-01-11T12:02:35Z` — **Priya Nair**: test: Expand CRM customer search unit tests with better error codes
 - `2024-01-11T12:32:26Z` — **Leo Petrov**: fix: Fix soft-deleted customers appearing in search
+- `2024-01-11T13:29:21Z` — **Ava Chen**: Add exam and question bank models across packages
