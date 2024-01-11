@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14040
-- when: 2024-01-11T08:56:19Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 14041
+- when: 2024-01-11T08:58:06Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add leave request approval workflow
-- checksum: 15511c06e942ea69cdf62529ac386857f8b4d18918c62f6a86f44991b67867b7
+- message: feat: Add project and task domain models with better error codes
+- checksum: 95ad321634436492a23a40a931b9f76c3ed010c2e5cbdcdc48a35c37f0f0145a
