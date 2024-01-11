@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14058
-- when: 2024-01-11T20:12:22Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 14059
+- when: 2024-01-11T23:57:05Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: chore
-- message: Bump Fastify and security-related plugins behind feature flag
-- checksum: 6d0c45a753206d81e1ff6707b6efdb38d0881ab089f97a39fbc991a022a8d310
+- kind: fix
+- message: fix: Fix file upload MIME allowlist bypass
+- checksum: b395e8b8af9866d37accfbeb3ebe676f9785db1175034e3b8fbd7226d6362467

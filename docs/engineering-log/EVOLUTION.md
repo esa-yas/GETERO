@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14058 / 37897
+Progress: 14059 / 37897
 
-- `2024-01-10T17:10:32Z` — **Marcus Webb**: Add performance review cycle entities
 - `2024-01-10T17:15:59Z` — **Leo Petrov**: Align ESLint rules across packages
 - `2024-01-10T18:16:43Z` — **Theo Martin**: chore: Refresh seed data for demo organization
 - `2024-01-10T18:21:54Z` — **Jonah Blake**: Document CRM pipeline stage contracts
@@ -44,3 +43,4 @@ Progress: 14058 / 37897
 - `2024-01-11T18:52:57Z` — **Leo Petrov**: Fix sprint date validation when overlapping
 - `2024-01-11T19:10:42Z` — **Marcus Webb**: Expand CRM customer search unit tests
 - `2024-01-11T20:12:22Z` — **Grace Osei**: Bump Fastify and security-related plugins behind feature flag
+- `2024-01-11T23:57:05Z` — **Jonah Blake**: fix: Fix file upload MIME allowlist bypass
