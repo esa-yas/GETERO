@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14042
-- when: 2024-01-11T09:32:43Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 14043
+- when: 2024-01-11T10:55:05Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Refresh seed data for demo organization (#6042)
-- checksum: 9d423f8492d7c85c7133562a8543e54422032ac70e82d7c62150e69e4602127a
+- kind: perf
+- message: perf: Cache dashboard KPI partial aggregates across packages
+- checksum: 5fed3c33064bcb2d624f4467dadbf8b8eb13a650abb2f14bcd0e7cdf3afb5236
