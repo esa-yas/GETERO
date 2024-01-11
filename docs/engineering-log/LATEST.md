@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14049
-- when: 2024-01-11T13:29:21Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 14050
+- when: 2024-01-11T15:31:32Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
 - kind: feat
-- message: Add exam and question bank models across packages
-- checksum: 3f1420f12bafdbbf1a251f89d1c94a5c8accd99f2db4d85a447ba8cbf6b785d7
+- message: feat: Add skills taxonomy and employee skills
+- checksum: 2dff1d57fa76cdf9008a59949e38f0d9bbb6ab471f8ce79b79a63f26056f4caa
