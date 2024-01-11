@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14050 / 37897
+Progress: 14051 / 37897
 
-- `2024-01-10T13:03:42Z` — **Jonah Blake**: feat: Add employee goals and check-ins (#6011)
 - `2024-01-10T13:33:11Z` — **Diego Alvarez**: Add sales pipeline and stage transitions behind feature flag
 - `2024-01-10T13:37:13Z` — **Diego Alvarez**: feat: Add notification center scaffolding with better error codes
 - `2024-01-10T13:56:40Z` — **Hannah Lind**: Normalize list DTO mappers across modules with better error codes
@@ -44,3 +43,4 @@ Progress: 14050 / 37897
 - `2024-01-11T12:32:26Z` — **Leo Petrov**: fix: Fix soft-deleted customers appearing in search
 - `2024-01-11T13:29:21Z` — **Ava Chen**: Add exam and question bank models across packages
 - `2024-01-11T15:31:32Z` — **Priya Nair**: feat: Add skills taxonomy and employee skills
+- `2024-01-11T16:09:53Z` — **Leo Petrov**: test: Add integration tests for lead conversion for multi-tenant path
