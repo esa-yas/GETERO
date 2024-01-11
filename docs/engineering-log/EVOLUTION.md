@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14039 / 37897
+Progress: 14040 / 37897
 
-- `2024-01-10T00:54:20Z` — **Priya Nair**: Fix file upload MIME allowlist bypass behind feature flag
 - `2024-01-10T01:03:28Z` — **Jonah Blake**: Document CRM pipeline stage contracts for multi-tenant path
 - `2024-01-10T02:17:23Z` — **Hannah Lind**: chore: Bump Fastify and security-related plugins after incident review
 - `2024-01-10T08:30:43Z` — **Sofia Park**: feat: Add webhook endpoint registration
@@ -44,3 +43,4 @@ Progress: 14039 / 37897
 - `2024-01-11T07:35:53Z` — **Hannah Lind**: Bump Fastify and security-related plugins behind feature flag
 - `2024-01-11T07:39:39Z` — **Jonah Blake**: Fix attendance timezone boundary in API gateway
 - `2024-01-11T07:57:57Z` — **Noah Okonkwo**: security: Validate webhook secret length requirements
+- `2024-01-11T08:56:19Z` — **Noah Okonkwo**: feat: Add leave request approval workflow
