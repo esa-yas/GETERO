@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14043
-- when: 2024-01-11T10:55:05Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 14044
+- when: 2024-01-11T11:20:57Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
 - kind: perf
-- message: perf: Cache dashboard KPI partial aggregates across packages
-- checksum: 5fed3c33064bcb2d624f4467dadbf8b8eb13a650abb2f14bcd0e7cdf3afb5236
+- message: perf: Add covering indexes for task board queries for multi-tenant path
+- checksum: af9218b7176c13bd8beeb2313e9abce26488074c6b27fe98deaca3a4460155df
