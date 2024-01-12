@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14080 / 37897
+Progress: 14081 / 37897
 
-- `2024-01-11T08:58:06Z` — **Diego Alvarez**: feat: Add project and task domain models with better error codes
 - `2024-01-11T09:32:43Z` — **Ava Chen**: chore: Refresh seed data for demo organization (#6042)
 - `2024-01-11T10:55:05Z` — **Sofia Park**: perf: Cache dashboard KPI partial aggregates across packages
 - `2024-01-11T11:20:57Z` — **Priya Nair**: perf: Add covering indexes for task board queries for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 14080 / 37897
 - `2024-01-12T13:24:21Z` — **Kai Nakamura**: Align ESLint rules across packages
 - `2024-01-12T14:43:58Z` — **Ava Chen**: feat: Add project and task domain models (#6079)
 - `2024-01-12T14:46:12Z` — **Marcus Webb**: security: Validate webhook secret length requirements with better error codes
+- `2024-01-12T15:00:12Z` — **Riley Brooks**: feat: Add task comments and mentions (#6081)

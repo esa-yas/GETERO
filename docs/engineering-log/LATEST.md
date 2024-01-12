@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14080
-- when: 2024-01-12T14:46:12Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 14081
+- when: 2024-01-12T15:00:12Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: security
-- message: security: Validate webhook secret length requirements with better error codes
-- checksum: 526c9bb763e8cd35cfa9a0e6a81808580db3cb11c90f8227a617aacaddf9b512
+- kind: feat
+- message: feat: Add task comments and mentions (#6081)
+- checksum: ba350d9f78dfe93d9a0811f8eca807f86d4deced8c9ab901b7632f00fab98370
