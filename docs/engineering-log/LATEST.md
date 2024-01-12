@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14068
-- when: 2024-01-12T08:25:06Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 14069
+- when: 2024-01-12T09:39:08Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add time entry logging API after incident review
-- checksum: f4f502c43e4ba8b696e3f8d807fc02ec91cda14e6dab00dac505f7cf94be5a41
+- message: feat: Add LMS course and lesson schema
+- checksum: b5704e6aba7da900f91ec5ede98555bf8ec39b4128501308565890c15430f251
