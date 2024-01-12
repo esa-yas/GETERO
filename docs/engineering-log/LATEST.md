@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14063
-- when: 2024-01-12T05:55:12Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 14064
+- when: 2024-01-12T06:18:15Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Upgrade Prisma and regenerate client across packages
-- checksum: 8d5099591bdce6a328660f46bb351a1c9ed2b8153e3ba92acc17810acf41ffa1
+- kind: feat
+- message: Add learning path composition after incident review
+- checksum: a3c7faac9315a2cc1b00cdadaf483212d248a10347cce51061b60f72bf9c8963
