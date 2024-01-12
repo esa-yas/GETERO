@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14073 / 37897
+Progress: 14074 / 37897
 
-- `2024-01-11T02:07:27Z` — **Theo Martin**: perf: Optimize customer search query performance behind feature flag
 - `2024-01-11T05:10:05Z` — **Amira Hassan**: refactor: Refactor CRM repositories for tenant scoping behind feature flag
 - `2024-01-11T05:48:09Z` — **Amira Hassan**: refactor: Extract project permission checks shared helper behind feature flag
 - `2024-01-11T07:35:53Z` — **Hannah Lind**: Bump Fastify and security-related plugins behind feature flag
@@ -44,3 +43,4 @@ Progress: 14073 / 37897
 - `2024-01-12T10:34:54Z` — **Hannah Lind**: fix: Fix file upload MIME allowlist bypass after incident review
 - `2024-01-12T10:35:10Z` — **Marcus Webb**: refactor: Split HR module into attendance and leave services across packages
 - `2024-01-12T11:04:30Z` — **Marcus Webb**: feat: Add employment contract storage model after incident review
+- `2024-01-12T11:45:47Z` — **Marcus Webb**: fix: Fix task assignee unique constraint clash (#6074)
