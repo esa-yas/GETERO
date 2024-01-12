@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14079
-- when: 2024-01-12T14:43:58Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 14080
+- when: 2024-01-12T14:46:12Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add project and task domain models (#6079)
-- checksum: a86ed423beca393a17dc450f975115b5055aaa6b9c67de63d2061a0a38e9debb
+- kind: security
+- message: security: Validate webhook secret length requirements with better error codes
+- checksum: 526c9bb763e8cd35cfa9a0e6a81808580db3cb11c90f8227a617aacaddf9b512
