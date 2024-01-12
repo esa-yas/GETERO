@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14071
-- when: 2024-01-12T10:34:54Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 14072
+- when: 2024-01-12T10:35:10Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix file upload MIME allowlist bypass after incident review
-- checksum: e658348538d77ea2177fd7c59b20e656d913c75552374d7f0323f4d2e9ff7a16
+- kind: refactor
+- message: refactor: Split HR module into attendance and leave services across packages
+- checksum: d8079af30f63c909ab48e22274020fb8473124adf23a1dca7c1b6a260ecbe642
