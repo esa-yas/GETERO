@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14085 / 37897
+Progress: 14086 / 37897
 
-- `2024-01-11T11:51:05Z` — **Riley Brooks**: feat: Add lead capture and qualification workflow behind feature flag
 - `2024-01-11T12:02:35Z` — **Priya Nair**: test: Expand CRM customer search unit tests with better error codes
 - `2024-01-11T12:32:26Z` — **Leo Petrov**: fix: Fix soft-deleted customers appearing in search
 - `2024-01-11T13:29:21Z` — **Ava Chen**: Add exam and question bank models across packages
@@ -44,3 +43,4 @@ Progress: 14085 / 37897
 - `2024-01-12T15:22:47Z` — **Elena Rossi**: Add Kanban column configuration per project
 - `2024-01-12T15:48:43Z` — **Hannah Lind**: Add task comments and mentions
 - `2024-01-12T17:29:15Z` — **Hannah Lind**: chore: Align ESLint rules across packages after incident review
+- `2024-01-12T17:29:40Z` — **Leo Petrov**: docs: Document LMS certificate generation rules behind feature flag
