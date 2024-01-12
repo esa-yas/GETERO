@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14086
-- when: 2024-01-12T17:29:40Z
+- commit_index: 14087
+- when: 2024-01-12T17:57:02Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Document LMS certificate generation rules behind feature flag
-- checksum: 1465cefb0d9faaabc3318f76dcc5319599b4df92b730b5ca38452b0f671af09e
+- kind: perf
+- message: perf: Batch notification inserts for burst events
+- checksum: 7b794ec742b45d6230f4a596877ed646e6700dc3bf8d5b019acc6ec502080d60
