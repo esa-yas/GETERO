@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14089
-- when: 2024-01-12T18:23:40Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 14090
+- when: 2024-01-12T18:44:03Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Optimize customer search query performance for multi-tenant path
-- checksum: 33aebdb7bf9bd4a276d092c0177ecd44a88f6fc4400b0aacd32728ade79df8c6
+- kind: fix
+- message: Fix WebSocket reconnect storm on mobile networks
+- checksum: 32e24f2f3ab60deb15f3e4a17ae6dac9c5c6330a4cce0e66af908ea0193e113f
