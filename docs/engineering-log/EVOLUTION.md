@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14082 / 37897
+Progress: 14083 / 37897
 
-- `2024-01-11T10:55:05Z` — **Sofia Park**: perf: Cache dashboard KPI partial aggregates across packages
 - `2024-01-11T11:20:57Z` — **Priya Nair**: perf: Add covering indexes for task board queries for multi-tenant path
 - `2024-01-11T11:40:08Z` — **Kai Nakamura**: feat: Add Kanban column configuration per project behind feature flag
 - `2024-01-11T11:51:05Z` — **Riley Brooks**: feat: Add lead capture and qualification workflow behind feature flag
@@ -44,3 +43,4 @@ Progress: 14082 / 37897
 - `2024-01-12T14:46:12Z` — **Marcus Webb**: security: Validate webhook secret length requirements with better error codes
 - `2024-01-12T15:00:12Z` — **Riley Brooks**: feat: Add task comments and mentions (#6081)
 - `2024-01-12T15:07:38Z` — **Elena Rossi**: Refresh seed data for demo organization with better error codes
+- `2024-01-12T15:22:47Z` — **Elena Rossi**: Add Kanban column configuration per project
