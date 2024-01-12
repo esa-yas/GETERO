@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14091
-- when: 2024-01-12T18:58:40Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 14092
+- when: 2024-01-12T19:10:08Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: security
-- message: security: Enforce tenant isolation on CRM list endpoints after incident review
-- checksum: bc904a0125bf34946bdec174d1300fab6de5e358a57f709501142d3ea74b4468
+- kind: perf
+- message: perf: Add covering indexes for task board queries
+- checksum: 945a18554bde16ff7b242983f04449e72d72cfa8de17ecd73e907100278bd73a
