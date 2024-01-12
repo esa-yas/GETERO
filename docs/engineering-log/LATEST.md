@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14062
-- when: 2024-01-12T04:41:19Z
+- commit_index: 14063
+- when: 2024-01-12T05:55:12Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: test
-- message: Expand CRM customer search unit tests
-- checksum: e20f0a1d2ce123c445b88f1341846ea19daa817e673f21baf090ea09d30f0578
+- kind: chore
+- message: chore: Upgrade Prisma and regenerate client across packages
+- checksum: 8d5099591bdce6a328660f46bb351a1c9ed2b8153e3ba92acc17810acf41ffa1
