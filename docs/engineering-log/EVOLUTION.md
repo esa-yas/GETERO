@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14084 / 37897
+Progress: 14085 / 37897
 
-- `2024-01-11T11:40:08Z` — **Kai Nakamura**: feat: Add Kanban column configuration per project behind feature flag
 - `2024-01-11T11:51:05Z` — **Riley Brooks**: feat: Add lead capture and qualification workflow behind feature flag
 - `2024-01-11T12:02:35Z` — **Priya Nair**: test: Expand CRM customer search unit tests with better error codes
 - `2024-01-11T12:32:26Z` — **Leo Petrov**: fix: Fix soft-deleted customers appearing in search
@@ -44,3 +43,4 @@ Progress: 14084 / 37897
 - `2024-01-12T15:07:38Z` — **Elena Rossi**: Refresh seed data for demo organization with better error codes
 - `2024-01-12T15:22:47Z` — **Elena Rossi**: Add Kanban column configuration per project
 - `2024-01-12T15:48:43Z` — **Hannah Lind**: Add task comments and mentions
+- `2024-01-12T17:29:15Z` — **Hannah Lind**: chore: Align ESLint rules across packages after incident review
