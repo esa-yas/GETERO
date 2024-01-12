@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14096
-- when: 2024-01-12T20:42:15Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 14097
+- when: 2024-01-12T20:45:53Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: docs
-- message: Document CRM pipeline stage contracts in API gateway
-- checksum: 574caca6010e9175c6cdef752738f782673fa15df84e8413f7fb4ee86798eefd
+- kind: security
+- message: security: Validate webhook secret length requirements (#6097)
+- checksum: 13b3a4e0e3fd29ecdf81d17fbd7fc57e94544d29a16b8f6ab1d90d6a32340721
