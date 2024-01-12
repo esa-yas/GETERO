@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14066 / 37897
+Progress: 14067 / 37897
 
-- `2024-01-10T19:32:21Z` — **Grace Osei**: Fix sprint date validation when overlapping behind feature flag
 - `2024-01-10T20:01:32Z` — **Marcus Webb**: fix: Fix sprint date validation when overlapping after incident review
 - `2024-01-10T20:17:56Z` — **Leo Petrov**: fix: Fix task assignee unique constraint clash after incident review
 - `2024-01-10T20:47:34Z` — **Grace Osei**: Add milestone tracking for projects
@@ -44,3 +43,4 @@ Progress: 14066 / 37897
 - `2024-01-12T06:18:15Z` — **Ava Chen**: Add learning path composition after incident review
 - `2024-01-12T07:18:32Z` — **Riley Brooks**: perf: Add covering indexes for task board queries after incident review
 - `2024-01-12T07:23:52Z` — **Hannah Lind**: feat: Add file attachment metadata model across packages
+- `2024-01-12T08:21:55Z` — **Leo Petrov**: perf: Add covering indexes for task board queries for multi-tenant path

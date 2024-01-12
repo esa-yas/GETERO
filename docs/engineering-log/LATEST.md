@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14066
-- when: 2024-01-12T07:23:52Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 14067
+- when: 2024-01-12T08:21:55Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add file attachment metadata model across packages
-- checksum: 3c01acccea47577da48d0681d7396de8914b1efa4b8d8f603e402a57dc8dc817
+- kind: perf
+- message: perf: Add covering indexes for task board queries for multi-tenant path
+- checksum: b30e768ae30bce17f761349ce3d68a2d1bec3744e093c69966690a98bf7eea6e
