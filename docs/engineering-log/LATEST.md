@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14098
-- when: 2024-01-13T01:06:04Z
+- commit_index: 14099
+- when: 2024-01-13T05:05:48Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
 - kind: docs
-- message: docs: Add HR leave policy configuration guide
-- checksum: df42b446ea63a9fbc6d78f372148fca27a47fb28b1720981a39b3948e6e2bc88
+- message: Update API docs for project time entries (#6099)
+- checksum: 0a696cac95f3cb4e32f747085219ee78a67a76038dc80b35ec02e0b1c7f95efe
