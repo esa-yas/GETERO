@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14102 / 37897
+Progress: 14103 / 37897
 
-- `2024-01-12T05:55:12Z` — **Leo Petrov**: chore: Upgrade Prisma and regenerate client across packages
 - `2024-01-12T06:18:15Z` — **Ava Chen**: Add learning path composition after incident review
 - `2024-01-12T07:18:32Z` — **Riley Brooks**: perf: Add covering indexes for task board queries after incident review
 - `2024-01-12T07:23:52Z` — **Hannah Lind**: feat: Add file attachment metadata model across packages
@@ -44,3 +43,4 @@ Progress: 14102 / 37897
 - `2024-01-13T07:39:39Z` — **Elena Rossi**: Split HR module into attendance and leave services (#6100)
 - `2024-01-13T09:35:43Z` — **Kai Nakamura**: Add leave approval workflow tests across packages
 - `2024-01-13T10:47:36Z` — **Riley Brooks**: Add sprint planning entities
+- `2024-01-13T13:45:23Z` — **Leo Petrov**: Fix leave balance double-decrement (#6103)

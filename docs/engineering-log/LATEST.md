@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14102
-- when: 2024-01-13T10:47:36Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 14103
+- when: 2024-01-13T13:45:23Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: feat
-- message: Add sprint planning entities
-- checksum: 06377180e6b839cc6dbcc06cda3bfe856fdf2ea287865c55bf10f3e94fbda212
+- kind: fix
+- message: Fix leave balance double-decrement (#6103)
+- checksum: a287868006ef68ad2e80b8e9c4ac594f47508a21833ea4367438eb24385e11f6
