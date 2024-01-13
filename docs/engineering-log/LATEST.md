@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14097
-- when: 2024-01-12T20:45:53Z
+- commit_index: 14098
+- when: 2024-01-13T01:06:04Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: security
-- message: security: Validate webhook secret length requirements (#6097)
-- checksum: 13b3a4e0e3fd29ecdf81d17fbd7fc57e94544d29a16b8f6ab1d90d6a32340721
+- kind: docs
+- message: docs: Add HR leave policy configuration guide
+- checksum: df42b446ea63a9fbc6d78f372148fca27a47fb28b1720981a39b3948e6e2bc88

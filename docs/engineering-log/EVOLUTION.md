@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14097 / 37897
+Progress: 14098 / 37897
 
-- `2024-01-11T20:12:22Z` — **Grace Osei**: Bump Fastify and security-related plugins behind feature flag
 - `2024-01-11T23:57:05Z` — **Jonah Blake**: fix: Fix file upload MIME allowlist bypass
 - `2024-01-12T01:49:53Z` — **Leo Petrov**: perf: Add covering indexes for task board queries for multi-tenant path
 - `2024-01-12T04:07:44Z` — **Amira Hassan**: Validate webhook secret length requirements
@@ -44,3 +43,4 @@ Progress: 14097 / 37897
 - `2024-01-12T20:31:59Z` — **Hannah Lind**: Split HR module into attendance and leave services
 - `2024-01-12T20:42:15Z` — **Amira Hassan**: Document CRM pipeline stage contracts in API gateway
 - `2024-01-12T20:45:53Z` — **Riley Brooks**: security: Validate webhook secret length requirements (#6097)
+- `2024-01-13T01:06:04Z` — **Riley Brooks**: docs: Add HR leave policy configuration guide
