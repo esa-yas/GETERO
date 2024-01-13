@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14107
-- when: 2024-01-13T17:47:04Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 14108
+- when: 2024-01-13T20:06:08Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Update API docs for project time entries after incident review
-- checksum: 9ff63edbfbe065fc6c960821f992884ff00d6fd84e67c1998d57199901cd889e
+- kind: fix
+- message: Fix sprint date validation when overlapping across packages
+- checksum: 84ed4b40fc5cf754977dc8fcfaf746ca6ee3a2dc6c8ec3aa257a734aa2687163
