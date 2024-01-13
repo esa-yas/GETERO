@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14103
-- when: 2024-01-13T13:45:23Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 14104
+- when: 2024-01-13T14:44:55Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix leave balance double-decrement (#6103)
-- checksum: a287868006ef68ad2e80b8e9c4ac594f47508a21833ea4367438eb24385e11f6
+- kind: security
+- message: Audit log permission grant/revoke events
+- checksum: 7457ae4fa59e94067aaacfa869ab2a9c62722f8d61900a740eca3ae2eb935c21
