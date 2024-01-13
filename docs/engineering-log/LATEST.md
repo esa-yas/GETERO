@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14106
-- when: 2024-01-13T15:36:39Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 14107
+- when: 2024-01-13T17:47:04Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: perf
-- message: Batch notification inserts for burst events across packages
-- checksum: 24ff6d272c6c060215dbb846eab14b77209a907c1def51b363f0d6df227a5c73
+- kind: docs
+- message: docs: Update API docs for project time entries after incident review
+- checksum: 9ff63edbfbe065fc6c960821f992884ff00d6fd84e67c1998d57199901cd889e
