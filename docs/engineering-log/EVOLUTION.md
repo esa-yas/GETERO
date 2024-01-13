@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14104 / 37897
+Progress: 14105 / 37897
 
-- `2024-01-12T07:18:32Z` — **Riley Brooks**: perf: Add covering indexes for task board queries after incident review
 - `2024-01-12T07:23:52Z` — **Hannah Lind**: feat: Add file attachment metadata model across packages
 - `2024-01-12T08:21:55Z` — **Leo Petrov**: perf: Add covering indexes for task board queries for multi-tenant path
 - `2024-01-12T08:25:06Z` — **Diego Alvarez**: feat: Add time entry logging API after incident review
@@ -44,3 +43,4 @@ Progress: 14104 / 37897
 - `2024-01-13T10:47:36Z` — **Riley Brooks**: Add sprint planning entities
 - `2024-01-13T13:45:23Z` — **Leo Petrov**: Fix leave balance double-decrement (#6103)
 - `2024-01-13T14:44:55Z` — **Sofia Park**: Audit log permission grant/revoke events
+- `2024-01-13T15:17:10Z` — **Noah Okonkwo**: fix: Fix race condition in notification queue

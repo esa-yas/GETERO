@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14104
-- when: 2024-01-13T14:44:55Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 14105
+- when: 2024-01-13T15:17:10Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: security
-- message: Audit log permission grant/revoke events
-- checksum: 7457ae4fa59e94067aaacfa869ab2a9c62722f8d61900a740eca3ae2eb935c21
+- kind: fix
+- message: fix: Fix race condition in notification queue
+- checksum: fea4ea16edb7c75ef87dee8d7aa4e13c0a06dcd7216bbbe459e084b3d56a7c3f
