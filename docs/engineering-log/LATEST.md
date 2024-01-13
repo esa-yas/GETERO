@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14101
-- when: 2024-01-13T09:35:43Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 14102
+- when: 2024-01-13T10:47:36Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: test
-- message: Add leave approval workflow tests across packages
-- checksum: 59050147ca9fddd68bfdeece0586ea35cbc54c2af50bfb1a0e5216545aae54df
+- kind: feat
+- message: Add sprint planning entities
+- checksum: 06377180e6b839cc6dbcc06cda3bfe856fdf2ea287865c55bf10f3e94fbda212
