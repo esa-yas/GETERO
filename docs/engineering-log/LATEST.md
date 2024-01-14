@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14112
-- when: 2024-01-14T10:18:04Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 14113
+- when: 2024-01-14T11:46:16Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix course enrollment capacity race
-- checksum: 7d46000749cffff8245ede052c7d7803dadaa0d5f5f3b64170faca6d75d5b7d6
+- kind: feat
+- message: feat: Add sprint planning entities behind feature flag
+- checksum: 1a0bfc6dacdb8a9af634bc5be6c10b37c9d37ea554a0116ff4b825e0a2855387
