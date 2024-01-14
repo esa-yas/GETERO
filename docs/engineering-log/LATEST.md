@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14117
-- when: 2024-01-14T14:38:14Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 14118
+- when: 2024-01-14T15:19:50Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
 - kind: test
-- message: Add contract validation schema tests
-- checksum: 00285b8de486481f88054c28c115287d10c9d0705de701b47361518f580d145e
+- message: Add leave approval workflow tests
+- checksum: e421f076289876b3f6b602c5e3e31028d2ee936976ef9dda71eadb7f7a39b632
