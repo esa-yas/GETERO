@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14110
-- when: 2024-01-14T08:35:21Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 14111
+- when: 2024-01-14T09:21:37Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: perf
-- message: Improve database indexing strategy for CRM for multi-tenant path
-- checksum: db3d86e8f5e1e0142def9bd2a5b2bce0c60ad52d8160996c163dd0c73de25611
+- kind: fix
+- message: Fix pipeline stage reorder off-by-one in API gateway
+- checksum: 63ab25e83beb26bc865b9573b09620842feafbd56cfd130d9e99e23f60720dd0
