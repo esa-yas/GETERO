@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14113 / 37897
+Progress: 14114 / 37897
 
-- `2024-01-12T11:45:47Z` — **Marcus Webb**: fix: Fix task assignee unique constraint clash (#6074)
 - `2024-01-12T12:52:12Z` — **Marcus Webb**: feat: Add performance review cycle entities after incident review
 - `2024-01-12T13:05:32Z` — **Kai Nakamura**: Simplify LMS progress calculation pipeline
 - `2024-01-12T13:14:37Z` — **Leo Petrov**: Fix sprint date validation when overlapping with better error codes
@@ -44,3 +43,4 @@ Progress: 14113 / 37897
 - `2024-01-14T09:21:37Z` — **Kai Nakamura**: Fix pipeline stage reorder off-by-one in API gateway
 - `2024-01-14T10:18:04Z` — **Priya Nair**: fix: Fix course enrollment capacity race
 - `2024-01-14T11:46:16Z` — **Noah Okonkwo**: feat: Add sprint planning entities behind feature flag
+- `2024-01-14T11:59:00Z` — **Noah Okonkwo**: Fix CRM search pagination total count in API gateway
