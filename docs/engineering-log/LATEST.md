@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14115
-- when: 2024-01-14T13:07:14Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 14116
+- when: 2024-01-14T13:38:27Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: feat
-- message: Add opportunity amount forecasting fields after incident review
-- checksum: fb182c776799c8513e97b5e1d7113afff6a5dbe97406a59b042fa5df87a6e257
+- kind: security
+- message: Add signed URL pattern for file downloads for multi-tenant path
+- checksum: 83033575c6c5f8c43cee01446b2a74503b73d653b410592558f286d5e7f4ad55
