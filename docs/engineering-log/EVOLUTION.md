@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14111 / 37897
+Progress: 14112 / 37897
 
-- `2024-01-12T10:35:10Z` — **Marcus Webb**: refactor: Split HR module into attendance and leave services across packages
 - `2024-01-12T11:04:30Z` — **Marcus Webb**: feat: Add employment contract storage model after incident review
 - `2024-01-12T11:45:47Z` — **Marcus Webb**: fix: Fix task assignee unique constraint clash (#6074)
 - `2024-01-12T12:52:12Z` — **Marcus Webb**: feat: Add performance review cycle entities after incident review
@@ -44,3 +43,4 @@ Progress: 14111 / 37897
 - `2024-01-14T07:54:52Z` — **Sofia Park**: test: Add integration tests for lead conversion behind feature flag
 - `2024-01-14T08:35:21Z` — **Leo Petrov**: Improve database indexing strategy for CRM for multi-tenant path
 - `2024-01-14T09:21:37Z` — **Kai Nakamura**: Fix pipeline stage reorder off-by-one in API gateway
+- `2024-01-14T10:18:04Z` — **Priya Nair**: fix: Fix course enrollment capacity race

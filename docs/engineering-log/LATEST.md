@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14111
-- when: 2024-01-14T09:21:37Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 14112
+- when: 2024-01-14T10:18:04Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
 - kind: fix
-- message: Fix pipeline stage reorder off-by-one in API gateway
-- checksum: 63ab25e83beb26bc865b9573b09620842feafbd56cfd130d9e99e23f60720dd0
+- message: fix: Fix course enrollment capacity race
+- checksum: 7d46000749cffff8245ede052c7d7803dadaa0d5f5f3b64170faca6d75d5b7d6
