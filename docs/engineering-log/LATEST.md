@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14118
-- when: 2024-01-14T15:19:50Z
+- commit_index: 14119
+- when: 2024-01-14T16:08:16Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: test
-- message: Add leave approval workflow tests
-- checksum: e421f076289876b3f6b602c5e3e31028d2ee936976ef9dda71eadb7f7a39b632
+- kind: chore
+- message: chore: Upgrade Prisma and regenerate client behind feature flag
+- checksum: 254e198d85b3ce2ae62d4827c9e7a46e7f3839f70f0b02f682e6c00fd244d831
