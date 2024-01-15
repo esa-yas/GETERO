@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14137
-- when: 2024-01-15T12:31:57Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 14138
+- when: 2024-01-15T12:44:12Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix WebSocket reconnect storm on mobile networks after incident review
-- checksum: 9d343389464fb8588970057349123887a818c2e3de53c664f322999be45949c5
+- kind: feat
+- message: feat: Add attendance clock-in/out endpoints with better error codes
+- checksum: 97af7fd738c6a631cdab210482a81ca650f9d62562334ca9bfebac37d9c0c8ef
