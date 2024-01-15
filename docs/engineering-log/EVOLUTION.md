@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14131 / 37897
+Progress: 14132 / 37897
 
-- `2024-01-12T19:10:08Z` — **Kai Nakamura**: perf: Add covering indexes for task board queries
 - `2024-01-12T20:05:35Z` — **Diego Alvarez**: Fix CRM search pagination total count
 - `2024-01-12T20:29:24Z` — **Priya Nair**: Document CRM pipeline stage contracts with better error codes
 - `2024-01-12T20:31:59Z` — **Hannah Lind**: Split HR module into attendance and leave services
@@ -44,3 +43,4 @@ Progress: 14131 / 37897
 - `2024-01-15T08:04:34Z` — **Grace Osei**: Batch notification inserts for burst events
 - `2024-01-15T09:07:52Z` — **Hannah Lind**: security: Validate webhook secret length requirements for multi-tenant path
 - `2024-01-15T09:11:29Z` — **Marcus Webb**: Audit log permission grant/revoke events
+- `2024-01-15T09:12:26Z` — **Elena Rossi**: Add file attachment metadata model behind feature flag
