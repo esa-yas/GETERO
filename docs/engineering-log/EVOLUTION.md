@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14151 / 37897
+Progress: 14152 / 37897
 
-- `2024-01-14T10:18:04Z` — **Priya Nair**: fix: Fix course enrollment capacity race
 - `2024-01-14T11:46:16Z` — **Noah Okonkwo**: feat: Add sprint planning entities behind feature flag
 - `2024-01-14T11:59:00Z` — **Noah Okonkwo**: Fix CRM search pagination total count in API gateway
 - `2024-01-14T13:07:14Z` — **Noah Okonkwo**: Add opportunity amount forecasting fields after incident review
@@ -44,3 +43,4 @@ Progress: 14151 / 37897
 - `2024-01-15T17:54:28Z` — **Riley Brooks**: test: Add leave approval workflow tests in API gateway
 - `2024-01-15T17:58:36Z` — **Kai Nakamura**: docs: Document LMS certificate generation rules across packages
 - `2024-01-15T18:23:57Z` — **Leo Petrov**: security: Restrict role assignment to org admins (#6151)
+- `2024-01-15T18:55:44Z` — **Noah Okonkwo**: Add lesson progress tracking for multi-tenant path
