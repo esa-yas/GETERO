@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14143
-- when: 2024-01-15T13:46:56Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 14144
+- when: 2024-01-15T14:15:14Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
 - kind: feat
-- message: Add assignment submission flow with better error codes
-- checksum: 6caa98d67f965ac00ead8cc3d7cdc8842c892a60948fd08099c2011456902833
+- message: Add milestone tracking for projects
+- checksum: 9c15c20209f075b059da6fb5b29bc7072a85390b9007d6f31965b6578271d021
