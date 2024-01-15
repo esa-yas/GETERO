@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14149 / 37897
+Progress: 14150 / 37897
 
-- `2024-01-14T08:35:21Z` — **Leo Petrov**: Improve database indexing strategy for CRM for multi-tenant path
 - `2024-01-14T09:21:37Z` — **Kai Nakamura**: Fix pipeline stage reorder off-by-one in API gateway
 - `2024-01-14T10:18:04Z` — **Priya Nair**: fix: Fix course enrollment capacity race
 - `2024-01-14T11:46:16Z` — **Noah Okonkwo**: feat: Add sprint planning entities behind feature flag
@@ -44,3 +43,4 @@ Progress: 14149 / 37897
 - `2024-01-15T14:52:55Z` — **Jonah Blake**: Refresh seed data for demo organization behind feature flag
 - `2024-01-15T16:39:09Z` — **Kai Nakamura**: Bump Fastify and security-related plugins after incident review
 - `2024-01-15T17:54:28Z` — **Riley Brooks**: test: Add leave approval workflow tests in API gateway
+- `2024-01-15T17:58:36Z` — **Kai Nakamura**: docs: Document LMS certificate generation rules across packages
