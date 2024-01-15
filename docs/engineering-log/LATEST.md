@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14144
-- when: 2024-01-15T14:15:14Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 14145
+- when: 2024-01-15T14:28:16Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: feat
-- message: Add milestone tracking for projects
-- checksum: 9c15c20209f075b059da6fb5b29bc7072a85390b9007d6f31965b6578271d021
+- kind: refactor
+- message: Refactor CRM repositories for tenant scoping
+- checksum: f73a46ca6bb443e79e0c2d058d47b427ae1e97ccc536c6400aa856ca8598f9c9
