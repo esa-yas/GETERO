@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14150
-- when: 2024-01-15T17:58:36Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 14151
+- when: 2024-01-15T18:23:57Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Document LMS certificate generation rules across packages
-- checksum: 4a1ecb1b609cf517ceaa87334946949dd680dfee0651cadca4aa80c265522ed2
+- kind: security
+- message: security: Restrict role assignment to org admins (#6151)
+- checksum: b1505cb8be3c1eeafd4b06ad16a688c0dd8601a51d8fbf74cec054789aa03f81
