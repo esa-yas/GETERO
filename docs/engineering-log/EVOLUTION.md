@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14121 / 37897
+Progress: 14122 / 37897
 
-- `2024-01-12T15:07:38Z` — **Elena Rossi**: Refresh seed data for demo organization with better error codes
 - `2024-01-12T15:22:47Z` — **Elena Rossi**: Add Kanban column configuration per project
 - `2024-01-12T15:48:43Z` — **Hannah Lind**: Add task comments and mentions
 - `2024-01-12T17:29:15Z` — **Hannah Lind**: chore: Align ESLint rules across packages after incident review
@@ -44,3 +43,4 @@ Progress: 14121 / 37897
 - `2024-01-14T16:08:16Z` — **Priya Nair**: chore: Upgrade Prisma and regenerate client behind feature flag
 - `2024-01-14T17:58:29Z` — **Noah Okonkwo**: security: Validate webhook secret length requirements
 - `2024-01-14T19:27:29Z` — **Amira Hassan**: Add milestone tracking for projects behind feature flag
+- `2024-01-15T00:01:08Z` — **Sofia Park**: Fix task assignee unique constraint clash
