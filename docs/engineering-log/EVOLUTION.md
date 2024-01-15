@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14152 / 37897
+Progress: 14153 / 37897
 
-- `2024-01-14T11:46:16Z` — **Noah Okonkwo**: feat: Add sprint planning entities behind feature flag
 - `2024-01-14T11:59:00Z` — **Noah Okonkwo**: Fix CRM search pagination total count in API gateway
 - `2024-01-14T13:07:14Z` — **Noah Okonkwo**: Add opportunity amount forecasting fields after incident review
 - `2024-01-14T13:38:27Z` — **Sofia Park**: Add signed URL pattern for file downloads for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 14152 / 37897
 - `2024-01-15T17:58:36Z` — **Kai Nakamura**: docs: Document LMS certificate generation rules across packages
 - `2024-01-15T18:23:57Z` — **Leo Petrov**: security: Restrict role assignment to org admins (#6151)
 - `2024-01-15T18:55:44Z` — **Noah Okonkwo**: Add lesson progress tracking for multi-tenant path
+- `2024-01-15T19:25:04Z` — **Elena Rossi**: refactor: Normalize list DTO mappers across modules

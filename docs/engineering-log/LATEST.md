@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14152
-- when: 2024-01-15T18:55:44Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 14153
+- when: 2024-01-15T19:25:04Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: feat
-- message: Add lesson progress tracking for multi-tenant path
-- checksum: 91a1b8d3ac9769c7dba8da8f4eee57209bb1e0efb8b16627d7da5c12041b0696
+- kind: refactor
+- message: refactor: Normalize list DTO mappers across modules
+- checksum: 481eed60074bd4964bd69cc78e79eaa08e6a3a117409a70d235f47bac6d45439
