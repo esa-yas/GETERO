@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14128
-- when: 2024-01-15T06:08:53Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 14129
+- when: 2024-01-15T08:04:34Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: feat
-- message: Add assignment submission flow
-- checksum: 4836b2939c1d899e8ee4a146ed26e2e30982e12923985792d41b792fabe6596b
+- kind: perf
+- message: Batch notification inserts for burst events
+- checksum: 5ad1ba57c954b067b5751543e3685184039b53afb83472b977e301010aa2636e
