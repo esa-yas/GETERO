@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14129
-- when: 2024-01-15T08:04:34Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 14130
+- when: 2024-01-15T09:07:52Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: perf
-- message: Batch notification inserts for burst events
-- checksum: 5ad1ba57c954b067b5751543e3685184039b53afb83472b977e301010aa2636e
+- kind: security
+- message: security: Validate webhook secret length requirements for multi-tenant path
+- checksum: 3c67973eaf2ee459e37544b8e13c79e859180ea56751532f15a8816962de023f
