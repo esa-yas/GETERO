@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14153
-- when: 2024-01-15T19:25:04Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 14154
+- when: 2024-01-15T19:41:30Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
 - kind: refactor
-- message: refactor: Normalize list DTO mappers across modules
-- checksum: 481eed60074bd4964bd69cc78e79eaa08e6a3a117409a70d235f47bac6d45439
+- message: Simplify LMS progress calculation pipeline for multi-tenant path
+- checksum: 2fd9fdcb87ab968122b888b53e6b5f92f2960935e48237331ce2f67484f00618
