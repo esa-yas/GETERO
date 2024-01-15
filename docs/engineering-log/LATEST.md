@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14123
-- when: 2024-01-15T01:46:17Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 14124
+- when: 2024-01-15T02:01:26Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
 - kind: refactor
-- message: refactor: Split HR module into attendance and leave services (#6123)
-- checksum: d490aeb02fa319f00a916e35c613777451c726a9f7fa39da1025384af2ed39b0
+- message: refactor: Reorganize Fastify plugin registration order in API gateway
+- checksum: 274f6a825c07859096d7b208e38d3c23d9b7f1dd944f813e6fb402169eb6d27c
