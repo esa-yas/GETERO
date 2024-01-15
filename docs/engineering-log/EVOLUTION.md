@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14125 / 37897
+Progress: 14126 / 37897
 
-- `2024-01-12T17:29:40Z` — **Leo Petrov**: docs: Document LMS certificate generation rules behind feature flag
 - `2024-01-12T17:57:02Z` — **Leo Petrov**: perf: Batch notification inserts for burst events
 - `2024-01-12T18:11:10Z` — **Noah Okonkwo**: Expand CRM customer search unit tests after incident review
 - `2024-01-12T18:23:40Z` — **Noah Okonkwo**: perf: Optimize customer search query performance for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 14125 / 37897
 - `2024-01-15T01:46:17Z` — **Leo Petrov**: refactor: Split HR module into attendance and leave services (#6123)
 - `2024-01-15T02:01:26Z` — **Grace Osei**: refactor: Reorganize Fastify plugin registration order in API gateway
 - `2024-01-15T04:18:29Z` — **Diego Alvarez**: feat: Add opportunity amount forecasting fields
+- `2024-01-15T04:35:01Z` — **Priya Nair**: Restrict role assignment to org admins
