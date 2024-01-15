@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14140
-- when: 2024-01-15T13:06:30Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 14141
+- when: 2024-01-15T13:08:08Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix CRM search pagination total count after incident review
-- checksum: f42207fa84e776e3fa71915d89b5aceeb0e5de36279e910224ccdba4c4d8d5b8
+- kind: docs
+- message: Update API docs for project time entries in API gateway
+- checksum: df8e0953cf50da1f36dbe1a5de072516f1c32bc1b61b616cb744cd80e5603f7f
