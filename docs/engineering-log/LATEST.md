@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14141
-- when: 2024-01-15T13:08:08Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 14142
+- when: 2024-01-15T13:20:26Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: docs
-- message: Update API docs for project time entries in API gateway
-- checksum: df8e0953cf50da1f36dbe1a5de072516f1c32bc1b61b616cb744cd80e5603f7f
+- kind: fix
+- message: Fix file upload MIME allowlist bypass
+- checksum: 489866289a49d88261523c998073a2c40e75258dc562ed57a6860de2a34b5148
