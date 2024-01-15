@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14147
-- when: 2024-01-15T14:52:55Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 14148
+- when: 2024-01-15T16:39:09Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
 - kind: chore
-- message: Refresh seed data for demo organization behind feature flag
-- checksum: e8fe66664579b3f5832b0de210d85d7eb0b731ae7f3c312cb0500dc855761514
+- message: Bump Fastify and security-related plugins after incident review
+- checksum: 394664265373e2596516eeafa6618fd7df01d8e9840da6d5eb4a1d7ab4300ef6
