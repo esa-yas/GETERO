@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14148 / 37897
+Progress: 14149 / 37897
 
-- `2024-01-14T07:54:52Z` — **Sofia Park**: test: Add integration tests for lead conversion behind feature flag
 - `2024-01-14T08:35:21Z` — **Leo Petrov**: Improve database indexing strategy for CRM for multi-tenant path
 - `2024-01-14T09:21:37Z` — **Kai Nakamura**: Fix pipeline stage reorder off-by-one in API gateway
 - `2024-01-14T10:18:04Z` — **Priya Nair**: fix: Fix course enrollment capacity race
@@ -44,3 +43,4 @@ Progress: 14148 / 37897
 - `2024-01-15T14:29:37Z` — **Sofia Park**: chore: Bump Fastify and security-related plugins
 - `2024-01-15T14:52:55Z` — **Jonah Blake**: Refresh seed data for demo organization behind feature flag
 - `2024-01-15T16:39:09Z` — **Kai Nakamura**: Bump Fastify and security-related plugins after incident review
+- `2024-01-15T17:54:28Z` — **Riley Brooks**: test: Add leave approval workflow tests in API gateway
