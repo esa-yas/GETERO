@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14146
-- when: 2024-01-15T14:29:37Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 14147
+- when: 2024-01-15T14:52:55Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
 - kind: chore
-- message: chore: Bump Fastify and security-related plugins
-- checksum: b6c55940c6f1ae0961b03dffebb9ca840a209d5bb9042158e40b01e783bd2ca1
+- message: Refresh seed data for demo organization behind feature flag
+- checksum: e8fe66664579b3f5832b0de210d85d7eb0b731ae7f3c312cb0500dc855761514
