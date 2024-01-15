@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14132
-- when: 2024-01-15T09:12:26Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 14133
+- when: 2024-01-15T09:19:38Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: feat
-- message: Add file attachment metadata model behind feature flag
-- checksum: ebfc44029769f72a01545f8025014b770082dcbcb47cd672e706127968e82e60
+- kind: refactor
+- message: refactor: Reorganize Fastify plugin registration order
+- checksum: 0b1a8bd8a41c55bc1525de1a14c154609c11559a742ff512fa77b81e7c4db6b1
