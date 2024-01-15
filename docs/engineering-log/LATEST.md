@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14154
-- when: 2024-01-15T19:41:30Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 14155
+- when: 2024-01-15T19:46:34Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: refactor
-- message: Simplify LMS progress calculation pipeline for multi-tenant path
-- checksum: 2fd9fdcb87ab968122b888b53e6b5f92f2960935e48237331ce2f67484f00618
+- kind: feat
+- message: feat: Add sprint planning entities after incident review
+- checksum: 554744c6d2f2e522639db2e260a4572c954751505894ed9d5bc73ac44ee26d45
