@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14136
-- when: 2024-01-15T12:04:52Z
+- commit_index: 14137
+- when: 2024-01-15T12:31:57Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add performance review cycle entities
-- checksum: bf638b4003fee0ba12b6765f00daa770fe4a1990a41b4c46e296ab5cd56296a8
+- kind: fix
+- message: Fix WebSocket reconnect storm on mobile networks after incident review
+- checksum: 9d343389464fb8588970057349123887a818c2e3de53c664f322999be45949c5
