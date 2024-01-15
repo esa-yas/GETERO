@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14127
-- when: 2024-01-15T05:49:21Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 14128
+- when: 2024-01-15T06:08:53Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Update API docs for project time entries in API gateway
-- checksum: 19f6d40ef8e0eaeed3914c37cb3a73bbca497b5c93f07456812517b95b042142
+- kind: feat
+- message: Add assignment submission flow
+- checksum: 4836b2939c1d899e8ee4a146ed26e2e30982e12923985792d41b792fabe6596b
