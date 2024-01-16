@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14162
-- when: 2024-01-16T05:08:24Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 14163
+- when: 2024-01-16T06:00:29Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: perf
-- message: Optimize customer search query performance in API gateway
-- checksum: 933628c10e9421f5020cd31341d4da54775bf2a3206ba07da5e8c324c410feb6
+- kind: feat
+- message: Add API key management for integrations
+- checksum: 61f5ab7873aca71d58bb53b98c7acd13b0bb068a10ccbf8d190c4ef3ed869cdc
