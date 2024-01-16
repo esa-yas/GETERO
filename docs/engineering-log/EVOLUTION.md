@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14181 / 37897
+Progress: 14182 / 37897
 
-- `2024-01-15T13:20:26Z` — **Hannah Lind**: Fix file upload MIME allowlist bypass
 - `2024-01-15T13:46:56Z` — **Jonah Blake**: Add assignment submission flow with better error codes
 - `2024-01-15T14:15:14Z` — **Noah Okonkwo**: Add milestone tracking for projects
 - `2024-01-15T14:28:16Z` — **Elena Rossi**: Refactor CRM repositories for tenant scoping
@@ -44,3 +43,4 @@ Progress: 14181 / 37897
 - `2024-01-16T16:02:52Z` — **Jonah Blake**: Add project and task domain models with better error codes
 - `2024-01-16T17:54:53Z` — **Noah Okonkwo**: fix: Fix course enrollment capacity race with better error codes
 - `2024-01-16T17:59:40Z` — **Sofia Park**: feat: Add time entry logging API after incident review
+- `2024-01-16T18:27:10Z` — **Sofia Park**: chore: Update React Query defaults for stale times after incident review
