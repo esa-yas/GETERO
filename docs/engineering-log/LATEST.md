@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14175
-- when: 2024-01-16T12:10:43Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 14176
+- when: 2024-01-16T14:12:12Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Align ESLint rules across packages with better error codes
-- checksum: 4dd2126cb4fd28dc43ece7579df6b954223d66571d1e662d9f411ed85386dca6
+- kind: fix
+- message: fix: Fix WebSocket reconnect storm on mobile networks with better error codes
+- checksum: d610202b1b54f0d7758b3c32183a92a7fb12abe41d88a81f34adbd4756190136
