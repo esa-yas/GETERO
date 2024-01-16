@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14187
-- when: 2024-01-16T22:05:30Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 14188
+- when: 2024-01-16T22:19:55Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix soft-deleted customers appearing in search
-- checksum: 7430a8585a0171387535440d9e61d2f8cb30be17b8d2cea218bf9f139b25327d
+- kind: docs
+- message: docs: Add HR leave policy configuration guide
+- checksum: b465403da155a453d245d539703bdf4074dad0127c7e71f394ede200192ba574
