@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14182
-- when: 2024-01-16T18:27:10Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 14183
+- when: 2024-01-16T19:05:16Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Update React Query defaults for stale times after incident review
-- checksum: f5ddfb51eb8587434d0b8a015321d34f9a7bfc4338ca7183a155f80591dc341f
+- kind: docs
+- message: Expand roadmap for education module epics in API gateway
+- checksum: ec04ffc7f5d658251388d358d03ab3b97d9e628f4e8e21ad25f8999c15f4ae45
