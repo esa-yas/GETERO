@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14183
-- when: 2024-01-16T19:05:16Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 14184
+- when: 2024-01-16T19:20:07Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: docs
-- message: Expand roadmap for education module epics in API gateway
-- checksum: ec04ffc7f5d658251388d358d03ab3b97d9e628f4e8e21ad25f8999c15f4ae45
+- kind: feat
+- message: Add LMS course and lesson schema
+- checksum: 2932e50796f2574d517c80b044b2f682c6af1375aed2e78808aefce291234457
