@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14167
-- when: 2024-01-16T09:05:55Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 14168
+- when: 2024-01-16T09:10:32Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
 - kind: chore
-- message: Upgrade Prisma and regenerate client in API gateway
-- checksum: ce8bf3f28124917ed1745ae241c9f43973524b8e13d6dbb1ff68f036ce864839
+- message: chore: Upgrade Prisma and regenerate client for multi-tenant path
+- checksum: 86f90a29f1d3083824e6a52845232e84eb78793644e47690d0cbc1aa2d70ddd3
