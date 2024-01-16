@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14184 / 37897
+Progress: 14185 / 37897
 
-- `2024-01-15T14:28:16Z` — **Elena Rossi**: Refactor CRM repositories for tenant scoping
 - `2024-01-15T14:29:37Z` — **Sofia Park**: chore: Bump Fastify and security-related plugins
 - `2024-01-15T14:52:55Z` — **Jonah Blake**: Refresh seed data for demo organization behind feature flag
 - `2024-01-15T16:39:09Z` — **Kai Nakamura**: Bump Fastify and security-related plugins after incident review
@@ -44,3 +43,4 @@ Progress: 14184 / 37897
 - `2024-01-16T18:27:10Z` — **Sofia Park**: chore: Update React Query defaults for stale times after incident review
 - `2024-01-16T19:05:16Z` — **Priya Nair**: Expand roadmap for education module epics in API gateway
 - `2024-01-16T19:20:07Z` — **Grace Osei**: Add LMS course and lesson schema
+- `2024-01-16T20:03:07Z` — **Leo Petrov**: fix: Fix attendance timezone boundary (#6185)
