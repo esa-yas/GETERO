@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14186 / 37897
+Progress: 14187 / 37897
 
-- `2024-01-15T14:52:55Z` — **Jonah Blake**: Refresh seed data for demo organization behind feature flag
 - `2024-01-15T16:39:09Z` — **Kai Nakamura**: Bump Fastify and security-related plugins after incident review
 - `2024-01-15T17:54:28Z` — **Riley Brooks**: test: Add leave approval workflow tests in API gateway
 - `2024-01-15T17:58:36Z` — **Kai Nakamura**: docs: Document LMS certificate generation rules across packages
@@ -44,3 +43,4 @@ Progress: 14186 / 37897
 - `2024-01-16T19:20:07Z` — **Grace Osei**: Add LMS course and lesson schema
 - `2024-01-16T20:03:07Z` — **Leo Petrov**: fix: Fix attendance timezone boundary (#6185)
 - `2024-01-16T20:08:46Z` — **Leo Petrov**: Update React Query defaults for stale times
+- `2024-01-16T22:05:30Z` — **Leo Petrov**: fix: Fix soft-deleted customers appearing in search

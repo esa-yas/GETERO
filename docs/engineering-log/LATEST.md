@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14186
-- when: 2024-01-16T20:08:46Z
+- commit_index: 14187
+- when: 2024-01-16T22:05:30Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: chore
-- message: Update React Query defaults for stale times
-- checksum: f6e5351fdbe2007376bdf762ec989b1aabc5055800a0d531f667f3fdbbfe82c6
+- kind: fix
+- message: fix: Fix soft-deleted customers appearing in search
+- checksum: 7430a8585a0171387535440d9e61d2f8cb30be17b8d2cea218bf9f139b25327d
