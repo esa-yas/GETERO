@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14166
-- when: 2024-01-16T08:55:43Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 14167
+- when: 2024-01-16T09:05:55Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add deal tracking activity timeline
-- checksum: b3c79d73e6c99c7bd66b3506a1b674f4f7e0154c6e1b6c11c4666147def74933
+- kind: chore
+- message: Upgrade Prisma and regenerate client in API gateway
+- checksum: ce8bf3f28124917ed1745ae241c9f43973524b8e13d6dbb1ff68f036ce864839
