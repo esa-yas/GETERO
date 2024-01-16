@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14165 / 37897
+Progress: 14166 / 37897
 
-- `2024-01-15T04:35:01Z` — **Priya Nair**: Restrict role assignment to org admins
 - `2024-01-15T05:49:21Z` — **Leo Petrov**: docs: Update API docs for project time entries in API gateway
 - `2024-01-15T06:08:53Z` — **Riley Brooks**: Add assignment submission flow
 - `2024-01-15T08:04:34Z` — **Grace Osei**: Batch notification inserts for burst events
@@ -44,3 +43,4 @@ Progress: 14165 / 37897
 - `2024-01-16T06:00:29Z` — **Grace Osei**: Add API key management for integrations
 - `2024-01-16T06:36:09Z` — **Noah Okonkwo**: feat: Add API key management for integrations behind feature flag
 - `2024-01-16T07:27:14Z` — **Noah Okonkwo**: test: Add project kanban move regression tests in API gateway
+- `2024-01-16T08:55:43Z` — **Sofia Park**: feat: Add deal tracking activity timeline
