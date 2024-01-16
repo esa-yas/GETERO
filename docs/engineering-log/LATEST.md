@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14178
-- when: 2024-01-16T15:40:47Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 14179
+- when: 2024-01-16T16:02:52Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: test
-- message: Add course enrollment integration coverage across packages
-- checksum: 5df43beb7e94587bb33a181fd4ce9e192eb07c7693039586a2d3306f4c9e5d19
+- kind: feat
+- message: Add project and task domain models with better error codes
+- checksum: 8b82d0663fc28a9c322366ec7c7ab077af6747db4176b90fb0fc4dc4427d44a8
