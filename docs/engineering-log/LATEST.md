@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14176
-- when: 2024-01-16T14:12:12Z
+- commit_index: 14177
+- when: 2024-01-16T15:03:07Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix WebSocket reconnect storm on mobile networks with better error codes
-- checksum: d610202b1b54f0d7758b3c32183a92a7fb12abe41d88a81f34adbd4756190136
+- kind: feat
+- message: feat: Add learning path composition after incident review
+- checksum: 2669e16ef87429521bee4c9318425a5c971be99d08fd3bd72833b57e020e14d1
