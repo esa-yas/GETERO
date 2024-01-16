@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14163
-- when: 2024-01-16T06:00:29Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 14164
+- when: 2024-01-16T06:36:09Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
 - kind: feat
-- message: Add API key management for integrations
-- checksum: 61f5ab7873aca71d58bb53b98c7acd13b0bb068a10ccbf8d190c4ef3ed869cdc
+- message: feat: Add API key management for integrations behind feature flag
+- checksum: fa1846be302d63517265e1522befa573f58fb1e6e796993a5cab621aa0d12611
