@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14189
-- when: 2024-01-17T00:08:05Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 14190
+- when: 2024-01-17T01:33:59Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Extract project permission checks shared helper with better error codes
-- checksum: 494fc5b2a47dc17e81e5c2e985015dfff2a52f9cf64c464d1e2109088aad5b3a
+- kind: chore
+- message: Upgrade Prisma and regenerate client
+- checksum: 24e92242ace7fa516acb399f446037df6856a54e89e56d765353c0d9118e6122
