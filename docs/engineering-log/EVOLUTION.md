@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14188 / 37897
+Progress: 14189 / 37897
 
-- `2024-01-15T17:54:28Z` — **Riley Brooks**: test: Add leave approval workflow tests in API gateway
 - `2024-01-15T17:58:36Z` — **Kai Nakamura**: docs: Document LMS certificate generation rules across packages
 - `2024-01-15T18:23:57Z` — **Leo Petrov**: security: Restrict role assignment to org admins (#6151)
 - `2024-01-15T18:55:44Z` — **Noah Okonkwo**: Add lesson progress tracking for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 14188 / 37897
 - `2024-01-16T20:08:46Z` — **Leo Petrov**: Update React Query defaults for stale times
 - `2024-01-16T22:05:30Z` — **Leo Petrov**: fix: Fix soft-deleted customers appearing in search
 - `2024-01-16T22:19:55Z` — **Kai Nakamura**: docs: Add HR leave policy configuration guide
+- `2024-01-17T00:08:05Z` — **Marcus Webb**: refactor: Extract project permission checks shared helper with better error codes
