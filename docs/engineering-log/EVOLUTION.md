@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14197 / 37897
+Progress: 14198 / 37897
 
-- `2024-01-15T20:48:46Z` — **Grace Osei**: refactor: Normalize list DTO mappers across modules with better error codes
 - `2024-01-15T22:42:07Z` — **Noah Okonkwo**: Add sales pipeline and stage transitions
 - `2024-01-15T23:51:57Z` — **Marcus Webb**: Fix leave balance double-decrement after incident review
 - `2024-01-16T04:40:50Z` — **Diego Alvarez**: fix: Fix task assignee unique constraint clash after incident review
@@ -44,3 +43,4 @@ Progress: 14197 / 37897
 - `2024-01-17T08:06:12Z` — **Sofia Park**: chore: Refresh seed data for demo organization
 - `2024-01-17T08:44:18Z` — **Sofia Park**: Split HR module into attendance and leave services for multi-tenant path
 - `2024-01-17T08:45:44Z` — **Amira Hassan**: feat: Add sprint planning entities in API gateway
+- `2024-01-17T09:41:23Z` — **Diego Alvarez**: feat: Add LMS course and lesson schema with better error codes
