@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14216
-- when: 2024-01-17T18:10:14Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 14217
+- when: 2024-01-17T18:17:36Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: perf
-- message: Optimize customer search query performance
-- checksum: 6a5d4f69b8c3b2a8885250e884e33fb4a42c3a8ee13c9ea073d4b0cd6341a0f3
+- kind: feat
+- message: Add API key management for integrations after incident review
+- checksum: 56c5a64273f2b1f9fc4559d88406462db9e5a4d1f53a525c777e7cad5f214bda
