@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14219
-- when: 2024-01-17T19:21:23Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 14220
+- when: 2024-01-17T20:40:55Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Simplify LMS progress calculation pipeline
-- checksum: db0df29d64ff3395ed431bdbb31e9e6157b6cbc8542429cd97093efe6214233e
+- kind: docs
+- message: Update API docs for project time entries
+- checksum: 3f9b85969e961db36069baf3054790e7d79d19132ec3b3b2e61e0a1aba4b0ed0

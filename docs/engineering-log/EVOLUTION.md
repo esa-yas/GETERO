@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14219 / 37897
+Progress: 14220 / 37897
 
-- `2024-01-16T17:54:53Z` — **Noah Okonkwo**: fix: Fix course enrollment capacity race with better error codes
 - `2024-01-16T17:59:40Z` — **Sofia Park**: feat: Add time entry logging API after incident review
 - `2024-01-16T18:27:10Z` — **Sofia Park**: chore: Update React Query defaults for stale times after incident review
 - `2024-01-16T19:05:16Z` — **Priya Nair**: Expand roadmap for education module epics in API gateway
@@ -44,3 +43,4 @@ Progress: 14219 / 37897
 - `2024-01-17T18:17:36Z` — **Jonah Blake**: Add API key management for integrations after incident review
 - `2024-01-17T18:20:37Z` — **Jonah Blake**: Upgrade Prisma and regenerate client across packages
 - `2024-01-17T19:21:23Z` — **Grace Osei**: refactor: Simplify LMS progress calculation pipeline
+- `2024-01-17T20:40:55Z` — **Theo Martin**: Update API docs for project time entries
