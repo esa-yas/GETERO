@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14218
-- when: 2024-01-17T18:20:37Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 14219
+- when: 2024-01-17T19:21:23Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: chore
-- message: Upgrade Prisma and regenerate client across packages
-- checksum: 2abffc9f19024056ff19423e56c6a32abf7a1f7a8b1bc78386129e468ecb1338
+- kind: refactor
+- message: refactor: Simplify LMS progress calculation pipeline
+- checksum: db0df29d64ff3395ed431bdbb31e9e6157b6cbc8542429cd97093efe6214233e
