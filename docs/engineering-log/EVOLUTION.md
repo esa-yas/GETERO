@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14207 / 37897
+Progress: 14208 / 37897
 
-- `2024-01-16T09:10:32Z` — **Noah Okonkwo**: chore: Upgrade Prisma and regenerate client for multi-tenant path
 - `2024-01-16T09:32:12Z` — **Leo Petrov**: Update React Query defaults for stale times
 - `2024-01-16T09:47:30Z` — **Priya Nair**: Reorganize Fastify plugin registration order
 - `2024-01-16T10:29:17Z` — **Grace Osei**: Add performance review cycle entities across packages
@@ -44,3 +43,4 @@ Progress: 14207 / 37897
 - `2024-01-17T12:55:18Z` — **Riley Brooks**: Update API docs for project time entries
 - `2024-01-17T13:54:20Z` — **Noah Okonkwo**: security: Enforce tenant isolation on CRM list endpoints
 - `2024-01-17T14:21:17Z` — **Jonah Blake**: perf: Improve database indexing strategy for CRM after incident review
+- `2024-01-17T14:30:48Z` — **Noah Okonkwo**: Fix sprint date validation when overlapping behind feature flag
