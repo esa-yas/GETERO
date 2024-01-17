@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14208
-- when: 2024-01-17T14:30:48Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 14209
+- when: 2024-01-17T14:44:47Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix sprint date validation when overlapping behind feature flag
-- checksum: 63ae15befda8fc488e7183b44639266d12fd78d842dc1c92b1eb6c21e20c7b53
+- kind: feat
+- message: feat: Add certificate issuance records
+- checksum: 009a46bd075232e2f58f1995454c854c338459e38a1b8002bf7c4c306a062f95
