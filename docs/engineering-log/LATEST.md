@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14212
-- when: 2024-01-17T16:18:04Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 14213
+- when: 2024-01-17T17:01:08Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: security
-- message: Audit log permission grant/revoke events behind feature flag
-- checksum: 8cdb0b98c66c22f94e1ff2c5fede599f56f99ffcf41441d4a5c0df6de553f1fb
+- kind: perf
+- message: perf: Add covering indexes for task board queries across packages
+- checksum: 0118d0d604000213b2abf19663dc430957e74c4eb0b640d7bc2f1921c298a285
