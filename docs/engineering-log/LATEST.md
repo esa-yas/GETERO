@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14202
-- when: 2024-01-17T11:32:34Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 14203
+- when: 2024-01-17T11:51:05Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
 - kind: feat
-- message: Add exam and question bank models in API gateway
-- checksum: 3d4b37c7ece065bfc27cc99248202bd7ecb945d5dae5cba6ab60f1f93961ca69
+- message: feat: Add API key management for integrations with better error codes
+- checksum: 0da3a5285263aa96c1c643ae9699bf664fed0965cea7d5fb1b7b34ab2e26914e
