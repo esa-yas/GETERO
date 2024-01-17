@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14205
-- when: 2024-01-17T12:55:18Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 14206
+- when: 2024-01-17T13:54:20Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: docs
-- message: Update API docs for project time entries
-- checksum: 851ba9987af5cb1366cd637784f85940e33a1be250836448f979c1f22c1f1bd4
+- kind: security
+- message: security: Enforce tenant isolation on CRM list endpoints
+- checksum: 38079030ff24d6baa57b5547b1dad690aae48d3003ef638a62d27d350b714a3a

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14205 / 37897
+Progress: 14206 / 37897
 
-- `2024-01-16T08:55:43Z` — **Sofia Park**: feat: Add deal tracking activity timeline
 - `2024-01-16T09:05:55Z` — **Diego Alvarez**: Upgrade Prisma and regenerate client in API gateway
 - `2024-01-16T09:10:32Z` — **Noah Okonkwo**: chore: Upgrade Prisma and regenerate client for multi-tenant path
 - `2024-01-16T09:32:12Z` — **Leo Petrov**: Update React Query defaults for stale times
@@ -44,3 +43,4 @@ Progress: 14205 / 37897
 - `2024-01-17T11:51:05Z` — **Ava Chen**: feat: Add API key management for integrations with better error codes
 - `2024-01-17T12:22:59Z` — **Priya Nair**: feat: Add customer communication history notes
 - `2024-01-17T12:55:18Z` — **Riley Brooks**: Update API docs for project time entries
+- `2024-01-17T13:54:20Z` — **Noah Okonkwo**: security: Enforce tenant isolation on CRM list endpoints
