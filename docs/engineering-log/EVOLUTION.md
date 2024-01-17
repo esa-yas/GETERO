@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14199 / 37897
+Progress: 14200 / 37897
 
-- `2024-01-15T23:51:57Z` — **Marcus Webb**: Fix leave balance double-decrement after incident review
 - `2024-01-16T04:40:50Z` — **Diego Alvarez**: fix: Fix task assignee unique constraint clash after incident review
 - `2024-01-16T05:08:24Z` — **Noah Okonkwo**: Optimize customer search query performance in API gateway
 - `2024-01-16T06:00:29Z` — **Grace Osei**: Add API key management for integrations
@@ -44,3 +43,4 @@ Progress: 14199 / 37897
 - `2024-01-17T08:45:44Z` — **Amira Hassan**: feat: Add sprint planning entities in API gateway
 - `2024-01-17T09:41:23Z` — **Diego Alvarez**: feat: Add LMS course and lesson schema with better error codes
 - `2024-01-17T09:47:41Z` — **Elena Rossi**: fix: Fix CRM search pagination total count (#6199)
+- `2024-01-17T11:02:18Z` — **Elena Rossi**: refactor: Simplify LMS progress calculation pipeline (#6200)
