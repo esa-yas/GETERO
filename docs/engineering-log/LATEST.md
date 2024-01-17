@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14191
-- when: 2024-01-17T04:07:24Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 14192
+- when: 2024-01-17T05:00:29Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add leave approval workflow tests in API gateway
-- checksum: 51ba363551187d0b9a5a975ecf17a1a472a3b56c02bde4b182d8f17789f008ee
+- kind: fix
+- message: Fix attendance timezone boundary with better error codes
+- checksum: cca349dcc906d29ec965447b25cd79cbe2170a7ef9de11dc4a5f7cd4be32a36b
