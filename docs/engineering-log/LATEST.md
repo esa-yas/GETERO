@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14190
-- when: 2024-01-17T01:33:59Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 14191
+- when: 2024-01-17T04:07:24Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: chore
-- message: Upgrade Prisma and regenerate client
-- checksum: 24e92242ace7fa516acb399f446037df6856a54e89e56d765353c0d9118e6122
+- kind: test
+- message: test: Add leave approval workflow tests in API gateway
+- checksum: 51ba363551187d0b9a5a975ecf17a1a472a3b56c02bde4b182d8f17789f008ee
