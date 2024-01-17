@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14211
-- when: 2024-01-17T15:24:41Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 14212
+- when: 2024-01-17T16:18:04Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: test
-- message: test: Expand CRM customer search unit tests
-- checksum: fe1c1180716c079d92837b3626926d1be2a6ed98972ae7077f34b5671c931cd6
+- kind: security
+- message: Audit log permission grant/revoke events behind feature flag
+- checksum: 8cdb0b98c66c22f94e1ff2c5fede599f56f99ffcf41441d4a5c0df6de553f1fb
