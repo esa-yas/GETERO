@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14231 / 37897
+Progress: 14232 / 37897
 
-- `2024-01-17T05:00:29Z` — **Leo Petrov**: Fix attendance timezone boundary with better error codes
 - `2024-01-17T07:07:07Z` — **Leo Petrov**: Refactor CRM repositories for tenant scoping
 - `2024-01-17T07:58:56Z` — **Grace Osei**: Fix leave balance double-decrement across packages
 - `2024-01-17T08:06:12Z` — **Sofia Park**: chore: Refresh seed data for demo organization
@@ -44,3 +43,4 @@ Progress: 14231 / 37897
 - `2024-01-18T10:01:24Z` — **Hannah Lind**: feat: Add performance review cycle entities (#6229)
 - `2024-01-18T11:47:33Z` — **Jonah Blake**: Fix task assignee unique constraint clash across packages
 - `2024-01-18T12:45:31Z` — **Jonah Blake**: Add integration tests for lead conversion after incident review
+- `2024-01-18T13:42:36Z` — **Elena Rossi**: security: Restrict role assignment to org admins
