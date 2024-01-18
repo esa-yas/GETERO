@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14226
-- when: 2024-01-18T09:15:03Z
+- commit_index: 14227
+- when: 2024-01-18T09:35:16Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add file attachment metadata model behind feature flag
-- checksum: 44b75c4f7048a06d22b8d0c089cb0139593cdd83137a23f502133ddcd1315180
+- kind: fix
+- message: fix: Fix leave balance double-decrement with better error codes
+- checksum: bc19f2321960a7bd15df1fed47ce4009d0bd0dc5211303eaa9783a7564c0cfd4

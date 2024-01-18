@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14226 / 37897
+Progress: 14227 / 37897
 
-- `2024-01-16T22:05:30Z` — **Leo Petrov**: fix: Fix soft-deleted customers appearing in search
 - `2024-01-16T22:19:55Z` — **Kai Nakamura**: docs: Add HR leave policy configuration guide
 - `2024-01-17T00:08:05Z` — **Marcus Webb**: refactor: Extract project permission checks shared helper with better error codes
 - `2024-01-17T01:33:59Z` — **Sofia Park**: Upgrade Prisma and regenerate client
@@ -44,3 +43,4 @@ Progress: 14226 / 37897
 - `2024-01-18T07:34:48Z` — **Theo Martin**: Align ESLint rules across packages
 - `2024-01-18T08:23:08Z` — **Theo Martin**: docs: Document LMS certificate generation rules behind feature flag
 - `2024-01-18T09:15:03Z` — **Theo Martin**: feat: Add file attachment metadata model behind feature flag
+- `2024-01-18T09:35:16Z` — **Theo Martin**: fix: Fix leave balance double-decrement with better error codes
