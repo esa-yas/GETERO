@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14229 / 37897
+Progress: 14230 / 37897
 
-- `2024-01-17T01:33:59Z` — **Sofia Park**: Upgrade Prisma and regenerate client
 - `2024-01-17T04:07:24Z` — **Hannah Lind**: test: Add leave approval workflow tests in API gateway
 - `2024-01-17T05:00:29Z` — **Leo Petrov**: Fix attendance timezone boundary with better error codes
 - `2024-01-17T07:07:07Z` — **Leo Petrov**: Refactor CRM repositories for tenant scoping
@@ -44,3 +43,4 @@ Progress: 14229 / 37897
 - `2024-01-18T09:35:16Z` — **Theo Martin**: fix: Fix leave balance double-decrement with better error codes
 - `2024-01-18T09:56:43Z` — **Amira Hassan**: chore: Align ESLint rules across packages
 - `2024-01-18T10:01:24Z` — **Hannah Lind**: feat: Add performance review cycle entities (#6229)
+- `2024-01-18T11:47:33Z` — **Jonah Blake**: Fix task assignee unique constraint clash across packages
