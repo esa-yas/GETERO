@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14242 / 37897
+Progress: 14243 / 37897
 
-- `2024-01-17T11:51:05Z` — **Ava Chen**: feat: Add API key management for integrations with better error codes
 - `2024-01-17T12:22:59Z` — **Priya Nair**: feat: Add customer communication history notes
 - `2024-01-17T12:55:18Z` — **Riley Brooks**: Update API docs for project time entries
 - `2024-01-17T13:54:20Z` — **Noah Okonkwo**: security: Enforce tenant isolation on CRM list endpoints
@@ -44,3 +43,4 @@ Progress: 14242 / 37897
 - `2024-01-18T16:55:32Z` — **Elena Rossi**: test: Expand CRM customer search unit tests for multi-tenant path
 - `2024-01-18T17:36:57Z` — **Kai Nakamura**: Document LMS certificate generation rules with better error codes
 - `2024-01-18T18:10:00Z` — **Elena Rossi**: Add notification center scaffolding in API gateway
+- `2024-01-18T19:09:51Z` — **Kai Nakamura**: Refactor CRM repositories for tenant scoping for multi-tenant path
