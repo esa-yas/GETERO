@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14241
-- when: 2024-01-18T17:36:57Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 14242
+- when: 2024-01-18T18:10:00Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: docs
-- message: Document LMS certificate generation rules with better error codes
-- checksum: a02de9c54310e4a4a29492401f511cc94144ffdc5fd395bacd75e30b08677bba
+- kind: feat
+- message: Add notification center scaffolding in API gateway
+- checksum: f3a5affc873091a428339d38db852ccd6fc70be78f669001fc50e2ed96ac0974
