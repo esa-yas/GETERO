@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14228 / 37897
+Progress: 14229 / 37897
 
-- `2024-01-17T00:08:05Z` — **Marcus Webb**: refactor: Extract project permission checks shared helper with better error codes
 - `2024-01-17T01:33:59Z` — **Sofia Park**: Upgrade Prisma and regenerate client
 - `2024-01-17T04:07:24Z` — **Hannah Lind**: test: Add leave approval workflow tests in API gateway
 - `2024-01-17T05:00:29Z` — **Leo Petrov**: Fix attendance timezone boundary with better error codes
@@ -44,3 +43,4 @@ Progress: 14228 / 37897
 - `2024-01-18T09:15:03Z` — **Theo Martin**: feat: Add file attachment metadata model behind feature flag
 - `2024-01-18T09:35:16Z` — **Theo Martin**: fix: Fix leave balance double-decrement with better error codes
 - `2024-01-18T09:56:43Z` — **Amira Hassan**: chore: Align ESLint rules across packages
+- `2024-01-18T10:01:24Z` — **Hannah Lind**: feat: Add performance review cycle entities (#6229)
