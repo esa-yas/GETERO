@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14234 / 37897
+Progress: 14235 / 37897
 
-- `2024-01-17T08:06:12Z` — **Sofia Park**: chore: Refresh seed data for demo organization
 - `2024-01-17T08:44:18Z` — **Sofia Park**: Split HR module into attendance and leave services for multi-tenant path
 - `2024-01-17T08:45:44Z` — **Amira Hassan**: feat: Add sprint planning entities in API gateway
 - `2024-01-17T09:41:23Z` — **Diego Alvarez**: feat: Add LMS course and lesson schema with better error codes
@@ -44,3 +43,4 @@ Progress: 14234 / 37897
 - `2024-01-18T13:42:36Z` — **Elena Rossi**: security: Restrict role assignment to org admins
 - `2024-01-18T13:59:45Z` — **Amira Hassan**: feat: Add deal tracking activity timeline
 - `2024-01-18T14:16:47Z` — **Leo Petrov**: perf: Add covering indexes for task board queries with better error codes
+- `2024-01-18T14:31:24Z` — **Diego Alvarez**: feat: Add exam and question bank models
