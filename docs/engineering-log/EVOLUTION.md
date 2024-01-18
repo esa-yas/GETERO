@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14221 / 37897
+Progress: 14222 / 37897
 
-- `2024-01-16T18:27:10Z` — **Sofia Park**: chore: Update React Query defaults for stale times after incident review
 - `2024-01-16T19:05:16Z` — **Priya Nair**: Expand roadmap for education module epics in API gateway
 - `2024-01-16T19:20:07Z` — **Grace Osei**: Add LMS course and lesson schema
 - `2024-01-16T20:03:07Z` — **Leo Petrov**: fix: Fix attendance timezone boundary (#6185)
@@ -44,3 +43,4 @@ Progress: 14221 / 37897
 - `2024-01-17T19:21:23Z` — **Grace Osei**: refactor: Simplify LMS progress calculation pipeline
 - `2024-01-17T20:40:55Z` — **Theo Martin**: Update API docs for project time entries
 - `2024-01-17T21:44:38Z` — **Hannah Lind**: fix: Fix WebSocket reconnect storm on mobile networks
+- `2024-01-18T02:16:30Z` — **Hannah Lind**: Expand roadmap for education module epics across packages
