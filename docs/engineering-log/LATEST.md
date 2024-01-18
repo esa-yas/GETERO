@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14225
-- when: 2024-01-18T08:23:08Z
+- commit_index: 14226
+- when: 2024-01-18T09:15:03Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Document LMS certificate generation rules behind feature flag
-- checksum: 9ff8c1377590e5697ef82d939966e7c979fd7dcf34570829b1e2ac6ac4cabfe3
+- kind: feat
+- message: feat: Add file attachment metadata model behind feature flag
+- checksum: 44b75c4f7048a06d22b8d0c089cb0139593cdd83137a23f502133ddcd1315180
