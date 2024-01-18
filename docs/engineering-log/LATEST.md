@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14223
-- when: 2024-01-18T07:13:17Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 14224
+- when: 2024-01-18T07:34:48Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add opportunity amount forecasting fields with better error codes
-- checksum: de96e3b5cd764c24b9d35e7145361d90f9a4fc00f686b5514069de787b9e0ab5
+- kind: chore
+- message: Align ESLint rules across packages
+- checksum: c8799c517c365724e5ac60a7cc0a629d0f3eb7fa348f6a38ae0d279ed8bceff8

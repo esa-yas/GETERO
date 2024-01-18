@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14223 / 37897
+Progress: 14224 / 37897
 
-- `2024-01-16T19:20:07Z` — **Grace Osei**: Add LMS course and lesson schema
 - `2024-01-16T20:03:07Z` — **Leo Petrov**: fix: Fix attendance timezone boundary (#6185)
 - `2024-01-16T20:08:46Z` — **Leo Petrov**: Update React Query defaults for stale times
 - `2024-01-16T22:05:30Z` — **Leo Petrov**: fix: Fix soft-deleted customers appearing in search
@@ -44,3 +43,4 @@ Progress: 14223 / 37897
 - `2024-01-17T21:44:38Z` — **Hannah Lind**: fix: Fix WebSocket reconnect storm on mobile networks
 - `2024-01-18T02:16:30Z` — **Hannah Lind**: Expand roadmap for education module epics across packages
 - `2024-01-18T07:13:17Z` — **Diego Alvarez**: feat: Add opportunity amount forecasting fields with better error codes
+- `2024-01-18T07:34:48Z` — **Theo Martin**: Align ESLint rules across packages
