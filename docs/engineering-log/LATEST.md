@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14238
-- when: 2024-01-18T16:07:06Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 14239
+- when: 2024-01-18T16:29:28Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: security
-- message: security: Enforce tenant isolation on CRM list endpoints
-- checksum: a2dd3a2541f841a992442772b266c7d28b4e0f53db0c0ea3899bc9bf79f13835
+- kind: perf
+- message: Cache dashboard KPI partial aggregates
+- checksum: 245d62c866c55a42af8390241453df3557bb506a38c7f5cf4bfca5c67d168fb0
