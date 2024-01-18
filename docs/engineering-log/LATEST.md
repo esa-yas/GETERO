@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14235
-- when: 2024-01-18T14:31:24Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 14236
+- when: 2024-01-18T15:10:39Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add exam and question bank models
-- checksum: 5d09e6f48c2700fca73b5e78e8628cee32442a462467de1655fa6605b87a2744
+- message: feat: Add assignment submission flow for multi-tenant path
+- checksum: 42dca6b5c45592f010daf74f896afa908c7d42b70ec4bce70af643ca3efeb792
