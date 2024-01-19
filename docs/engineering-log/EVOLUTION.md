@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14261 / 37897
+Progress: 14262 / 37897
 
-- `2024-01-18T02:16:30Z` — **Hannah Lind**: Expand roadmap for education module epics across packages
 - `2024-01-18T07:13:17Z` — **Diego Alvarez**: feat: Add opportunity amount forecasting fields with better error codes
 - `2024-01-18T07:34:48Z` — **Theo Martin**: Align ESLint rules across packages
 - `2024-01-18T08:23:08Z` — **Theo Martin**: docs: Document LMS certificate generation rules behind feature flag
@@ -44,3 +43,4 @@ Progress: 14261 / 37897
 - `2024-01-19T13:17:18Z` — **Theo Martin**: docs: Expand roadmap for education module epics
 - `2024-01-19T13:47:01Z` — **Elena Rossi**: chore: Update React Query defaults for stale times
 - `2024-01-19T15:30:22Z` — **Grace Osei**: Add integration tests for lead conversion
+- `2024-01-19T15:42:42Z` — **Jonah Blake**: Add course enrollment integration coverage
