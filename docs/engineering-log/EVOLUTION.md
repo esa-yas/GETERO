@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14259 / 37897
+Progress: 14260 / 37897
 
-- `2024-01-17T20:40:55Z` — **Theo Martin**: Update API docs for project time entries
 - `2024-01-17T21:44:38Z` — **Hannah Lind**: fix: Fix WebSocket reconnect storm on mobile networks
 - `2024-01-18T02:16:30Z` — **Hannah Lind**: Expand roadmap for education module epics across packages
 - `2024-01-18T07:13:17Z` — **Diego Alvarez**: feat: Add opportunity amount forecasting fields with better error codes
@@ -44,3 +43,4 @@ Progress: 14259 / 37897
 - `2024-01-19T11:30:54Z` — **Kai Nakamura**: Enforce tenant isolation on CRM list endpoints in API gateway
 - `2024-01-19T12:18:41Z` — **Theo Martin**: Fix task assignee unique constraint clash
 - `2024-01-19T13:17:18Z` — **Theo Martin**: docs: Expand roadmap for education module epics
+- `2024-01-19T13:47:01Z` — **Elena Rossi**: chore: Update React Query defaults for stale times
