@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14254
-- when: 2024-01-19T09:41:31Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 14255
+- when: 2024-01-19T10:02:51Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: test
-- message: test: Expand CRM customer search unit tests in API gateway
-- checksum: 31180846f600ee9ad78a17a0c153fce5343285f1e956ae0ca091dbdab3765905
+- kind: fix
+- message: Fix task assignee unique constraint clash (#6255)
+- checksum: 9fe420322c87ed323571d1085eba3cd4bddd6b341460c6490c6363d98601df3b
