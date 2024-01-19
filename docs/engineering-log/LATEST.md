@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14264
-- when: 2024-01-19T16:28:18Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 14265
+- when: 2024-01-19T17:12:50Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: security
-- message: Validate webhook secret length requirements behind feature flag
-- checksum: 025da6282eefb018d211fc48cd1836e900ad9ed5f8e2c73d0c50d48efcf61f38
+- kind: feat
+- message: Add LMS course and lesson schema
+- checksum: 7a2bcd450b72f00592d0f41c104cced0f1c574baf4fdbf5867d01340bcdfef02

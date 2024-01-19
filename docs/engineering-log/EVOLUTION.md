@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14264 / 37897
+Progress: 14265 / 37897
 
-- `2024-01-18T08:23:08Z` — **Theo Martin**: docs: Document LMS certificate generation rules behind feature flag
 - `2024-01-18T09:15:03Z` — **Theo Martin**: feat: Add file attachment metadata model behind feature flag
 - `2024-01-18T09:35:16Z` — **Theo Martin**: fix: Fix leave balance double-decrement with better error codes
 - `2024-01-18T09:56:43Z` — **Amira Hassan**: chore: Align ESLint rules across packages
@@ -44,3 +43,4 @@ Progress: 14264 / 37897
 - `2024-01-19T15:42:42Z` — **Jonah Blake**: Add course enrollment integration coverage
 - `2024-01-19T15:44:44Z` — **Priya Nair**: Improve database indexing strategy for CRM
 - `2024-01-19T16:28:18Z` — **Grace Osei**: Validate webhook secret length requirements behind feature flag
+- `2024-01-19T17:12:50Z` — **Leo Petrov**: Add LMS course and lesson schema
