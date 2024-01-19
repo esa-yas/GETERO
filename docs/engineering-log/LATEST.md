@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14255
-- when: 2024-01-19T10:02:51Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 14256
+- when: 2024-01-19T10:15:15Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix task assignee unique constraint clash (#6255)
-- checksum: 9fe420322c87ed323571d1085eba3cd4bddd6b341460c6490c6363d98601df3b
+- kind: chore
+- message: chore: Refresh seed data for demo organization across packages
+- checksum: 00bfb6e3665eacc83e1485e9886405887f61ae4fddfffa6acf47a236932917f9
