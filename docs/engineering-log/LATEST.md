@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14249
-- when: 2024-01-19T07:43:45Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 14250
+- when: 2024-01-19T08:48:15Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Normalize list DTO mappers across modules
-- checksum: d8ada833f1de09e783044e71936eb754fdd500c40ece86eec4103b8b0527fdea
+- kind: feat
+- message: feat: Add milestone tracking for projects behind feature flag
+- checksum: 72288f19dd45bd959e682680ef69335438257e03f6151a76ab2f54ae66c60429
