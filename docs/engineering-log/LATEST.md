@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14267
-- when: 2024-01-19T19:58:51Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 14268
+- when: 2024-01-19T20:09:21Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
 - kind: security
-- message: security: Add signed URL pattern for file downloads after incident review
-- checksum: 1c11e46a4ce9507245c563c6cd56604aa621b4f63d18809a47c18b97985875e7
+- message: security: Audit log permission grant/revoke events
+- checksum: 5a9c1d51fe50e98abddc4812444be25840038b28e985cbd69dff890f2b06c5cd
