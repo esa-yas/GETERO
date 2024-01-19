@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14256
-- when: 2024-01-19T10:15:15Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 14257
+- when: 2024-01-19T11:30:54Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Refresh seed data for demo organization across packages
-- checksum: 00bfb6e3665eacc83e1485e9886405887f61ae4fddfffa6acf47a236932917f9
+- kind: security
+- message: Enforce tenant isolation on CRM list endpoints in API gateway
+- checksum: 085d5a5b35fc81fb7deb5e9f76bcd450b8f321a1eab8290c39caf90505958b66

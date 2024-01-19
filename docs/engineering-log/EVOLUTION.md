@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14256 / 37897
+Progress: 14257 / 37897
 
-- `2024-01-17T18:17:36Z` — **Jonah Blake**: Add API key management for integrations after incident review
 - `2024-01-17T18:20:37Z` — **Jonah Blake**: Upgrade Prisma and regenerate client across packages
 - `2024-01-17T19:21:23Z` — **Grace Osei**: refactor: Simplify LMS progress calculation pipeline
 - `2024-01-17T20:40:55Z` — **Theo Martin**: Update API docs for project time entries
@@ -44,3 +43,4 @@ Progress: 14256 / 37897
 - `2024-01-19T09:41:31Z` — **Grace Osei**: test: Expand CRM customer search unit tests in API gateway
 - `2024-01-19T10:02:51Z` — **Leo Petrov**: Fix task assignee unique constraint clash (#6255)
 - `2024-01-19T10:15:15Z` — **Noah Okonkwo**: chore: Refresh seed data for demo organization across packages
+- `2024-01-19T11:30:54Z` — **Kai Nakamura**: Enforce tenant isolation on CRM list endpoints in API gateway
