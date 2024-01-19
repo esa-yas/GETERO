@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14266 / 37897
+Progress: 14267 / 37897
 
-- `2024-01-18T09:35:16Z` — **Theo Martin**: fix: Fix leave balance double-decrement with better error codes
 - `2024-01-18T09:56:43Z` — **Amira Hassan**: chore: Align ESLint rules across packages
 - `2024-01-18T10:01:24Z` — **Hannah Lind**: feat: Add performance review cycle entities (#6229)
 - `2024-01-18T11:47:33Z` — **Jonah Blake**: Fix task assignee unique constraint clash across packages
@@ -44,3 +43,4 @@ Progress: 14266 / 37897
 - `2024-01-19T16:28:18Z` — **Grace Osei**: Validate webhook secret length requirements behind feature flag
 - `2024-01-19T17:12:50Z` — **Leo Petrov**: Add LMS course and lesson schema
 - `2024-01-19T17:42:50Z` — **Riley Brooks**: feat: Add sales pipeline and stage transitions
+- `2024-01-19T19:58:51Z` — **Marcus Webb**: security: Add signed URL pattern for file downloads after incident review

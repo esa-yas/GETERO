@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14266
-- when: 2024-01-19T17:42:50Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 14267
+- when: 2024-01-19T19:58:51Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add sales pipeline and stage transitions
-- checksum: 2429aac2d350b0e91763264c979f3a023d9497998e195c1e604e403bf5ab234f
+- kind: security
+- message: security: Add signed URL pattern for file downloads after incident review
+- checksum: 1c11e46a4ce9507245c563c6cd56604aa621b4f63d18809a47c18b97985875e7
