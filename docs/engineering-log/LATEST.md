@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14269
-- when: 2024-01-19T20:17:18Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 14270
+- when: 2024-01-19T20:28:31Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: feat
-- message: Add leave request approval workflow
-- checksum: ad6b39b40b621570ac7869812f3100d986e6e7f645ddd45a05dda3de23df8b78
+- kind: fix
+- message: Fix task assignee unique constraint clash after incident review
+- checksum: 84cafab86de87f429a65c46bc67c77b1d63cefed31b7221a264a29d053fae842
