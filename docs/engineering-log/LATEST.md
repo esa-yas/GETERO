@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14268
-- when: 2024-01-19T20:09:21Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 14269
+- when: 2024-01-19T20:17:18Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: security
-- message: security: Audit log permission grant/revoke events
-- checksum: 5a9c1d51fe50e98abddc4812444be25840038b28e985cbd69dff890f2b06c5cd
+- kind: feat
+- message: Add leave request approval workflow
+- checksum: ad6b39b40b621570ac7869812f3100d986e6e7f645ddd45a05dda3de23df8b78
