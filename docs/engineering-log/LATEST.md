@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14278
-- when: 2024-01-20T17:54:16Z
+- commit_index: 14279
+- when: 2024-01-20T18:32:11Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: refactor
-- message: Refactor CRM repositories for tenant scoping with better error codes
-- checksum: e53da7c09c826525f0bf802529aa0a1a6e021258caaca305acef87a7159a4257
+- kind: feat
+- message: Add learning path composition
+- checksum: 28e52f40bc3e330e44ff4e5ad0885a3bbbcba795be09f1cbb819bffe7efa2382
