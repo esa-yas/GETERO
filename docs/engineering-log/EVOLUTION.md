@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14275 / 37897
+Progress: 14276 / 37897
 
-- `2024-01-18T15:10:39Z` — **Priya Nair**: feat: Add assignment submission flow for multi-tenant path
 - `2024-01-18T15:47:01Z` — **Priya Nair**: perf: Cache dashboard KPI partial aggregates
 - `2024-01-18T16:07:06Z` — **Ava Chen**: security: Enforce tenant isolation on CRM list endpoints
 - `2024-01-18T16:29:28Z` — **Grace Osei**: Cache dashboard KPI partial aggregates
@@ -44,3 +43,4 @@ Progress: 14275 / 37897
 - `2024-01-20T10:32:05Z` — **Kai Nakamura**: security: Restrict role assignment to org admins with better error codes
 - `2024-01-20T11:43:14Z` — **Leo Petrov**: feat: Add sales pipeline and stage transitions for multi-tenant path
 - `2024-01-20T13:26:11Z` — **Noah Okonkwo**: Add deal tracking activity timeline after incident review
+- `2024-01-20T15:10:58Z` — **Leo Petrov**: feat: Add milestone tracking for projects across packages
