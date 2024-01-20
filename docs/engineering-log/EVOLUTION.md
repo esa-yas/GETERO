@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14272 / 37897
+Progress: 14273 / 37897
 
-- `2024-01-18T13:59:45Z` — **Amira Hassan**: feat: Add deal tracking activity timeline
 - `2024-01-18T14:16:47Z` — **Leo Petrov**: perf: Add covering indexes for task board queries with better error codes
 - `2024-01-18T14:31:24Z` — **Diego Alvarez**: feat: Add exam and question bank models
 - `2024-01-18T15:10:39Z` — **Priya Nair**: feat: Add assignment submission flow for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 14272 / 37897
 - `2024-01-19T20:28:31Z` — **Sofia Park**: Fix task assignee unique constraint clash after incident review
 - `2024-01-19T21:37:27Z` — **Diego Alvarez**: Add CRM customer profile model
 - `2024-01-19T21:43:56Z` — **Kai Nakamura**: refactor: Extract project permission checks shared helper for multi-tenant path
+- `2024-01-20T10:32:05Z` — **Kai Nakamura**: security: Restrict role assignment to org admins with better error codes
