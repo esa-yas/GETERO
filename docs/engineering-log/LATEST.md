@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14277
-- when: 2024-01-20T17:51:40Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 14278
+- when: 2024-01-20T17:54:16Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
 - kind: refactor
-- message: refactor: Reorganize Fastify plugin registration order for multi-tenant path
-- checksum: d4b201d7680b5d64e31bbb5522ff5d9f048f546d167306e415d7bfa561ac06b5
+- message: Refactor CRM repositories for tenant scoping with better error codes
+- checksum: e53da7c09c826525f0bf802529aa0a1a6e021258caaca305acef87a7159a4257
