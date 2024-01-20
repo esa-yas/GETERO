@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14273
-- when: 2024-01-20T10:32:05Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 14274
+- when: 2024-01-20T11:43:14Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: security
-- message: security: Restrict role assignment to org admins with better error codes
-- checksum: bf3941b49923e1d3320ad3845f10a1170e88132e25ae448ad04c2d58330bd648
+- kind: feat
+- message: feat: Add sales pipeline and stage transitions for multi-tenant path
+- checksum: 5c1cf5dc91ba0526a3354cd3ae334b009d367d1eda89790366c3be445bf00182
