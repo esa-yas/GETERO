@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14284
-- when: 2024-01-21T14:42:25Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 14285
+- when: 2024-01-21T16:09:39Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: security
-- message: security: Restrict role assignment to org admins for multi-tenant path
-- checksum: ad26807f0dfd9ab728732f3024cf0e1f5999ac2365e390746b25aaad3b0d0373
+- kind: fix
+- message: fix: Fix attendance timezone boundary (#6285)
+- checksum: 0610bf310096b7641f4578e506f6cf52a1742fd7aaf3dd0f03da7685bdc0d28d
