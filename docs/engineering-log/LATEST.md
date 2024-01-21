@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14285
-- when: 2024-01-21T16:09:39Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 14286
+- when: 2024-01-21T16:30:42Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix attendance timezone boundary (#6285)
-- checksum: 0610bf310096b7641f4578e506f6cf52a1742fd7aaf3dd0f03da7685bdc0d28d
+- kind: security
+- message: Enforce tenant isolation on CRM list endpoints
+- checksum: 1d2eef149710ecfd3a4fe72b587ef8a69cbffb92248ad1eeb42acb4cf9b80caf
