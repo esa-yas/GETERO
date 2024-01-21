@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14288
-- when: 2024-01-21T16:41:33Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 14289
+- when: 2024-01-21T20:30:10Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
 - kind: fix
-- message: Fix attendance timezone boundary
-- checksum: b38a41d6f78c1645f592408180fd920256a6849860ea33f6a651dd11127d60a6
+- message: Fix CRM search pagination total count
+- checksum: 5c02f2baed2be37c958098134915435f67864a0dbf6cea7355c21ed4327597de
