@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14290
-- when: 2024-01-21T20:35:41Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 14291
+- when: 2024-01-21T20:49:52Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix CRM search pagination total count across packages
-- checksum: d226b7be5a88a9967bc714983f460a6caf79d50afba0fa2ab71a915669b0460f
+- kind: feat
+- message: feat: Add file attachment metadata model for multi-tenant path
+- checksum: c77352a277a2e9e170dd33535828e67c7f093d1c91340a3072f67e1a9203e497
