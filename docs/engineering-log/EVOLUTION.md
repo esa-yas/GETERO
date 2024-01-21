@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14282 / 37897
+Progress: 14283 / 37897
 
-- `2024-01-18T19:09:51Z` — **Kai Nakamura**: Refactor CRM repositories for tenant scoping for multi-tenant path
 - `2024-01-18T19:21:27Z` — **Theo Martin**: refactor: Reorganize Fastify plugin registration order in API gateway
 - `2024-01-18T20:12:02Z` — **Amira Hassan**: Validate webhook secret length requirements
 - `2024-01-19T04:57:33Z` — **Amira Hassan**: chore: Upgrade Prisma and regenerate client
@@ -44,3 +43,4 @@ Progress: 14282 / 37897
 - `2024-01-20T18:41:11Z` — **Sofia Park**: Fix leave balance double-decrement
 - `2024-01-21T00:35:22Z` — **Grace Osei**: chore: Align ESLint rules across packages
 - `2024-01-21T06:23:32Z` — **Theo Martin**: Add leave approval workflow tests for multi-tenant path
+- `2024-01-21T09:39:52Z` — **Hannah Lind**: Document LMS certificate generation rules

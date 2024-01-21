@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14282
-- when: 2024-01-21T06:23:32Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 14283
+- when: 2024-01-21T09:39:52Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: test
-- message: Add leave approval workflow tests for multi-tenant path
-- checksum: 3bfa07373bba37939aaf8dc1a626b996bf7fcef74636c7ce6b62d61b6561904d
+- kind: docs
+- message: Document LMS certificate generation rules
+- checksum: 5ea5422b586eb68c448bd7cf99224b1ffe55e33795f6bbe0f33d75444709a640
