@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14289
-- when: 2024-01-21T20:30:10Z
+- commit_index: 14290
+- when: 2024-01-21T20:35:41Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
 - kind: fix
-- message: Fix CRM search pagination total count
-- checksum: 5c02f2baed2be37c958098134915435f67864a0dbf6cea7355c21ed4327597de
+- message: fix: Fix CRM search pagination total count across packages
+- checksum: d226b7be5a88a9967bc714983f460a6caf79d50afba0fa2ab71a915669b0460f
