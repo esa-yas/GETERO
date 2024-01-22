@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14310
-- when: 2024-01-22T15:25:43Z
+- commit_index: 14311
+- when: 2024-01-22T15:25:47Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix WebSocket reconnect storm on mobile networks for multi-tenant path
-- checksum: db12c504e458b3007f5531bc87ec05ec17ec8d3e431a5cc8b95a00783aabf40e
+- kind: feat
+- message: Add API key management for integrations (#6311)
+- checksum: a05eef77442bb690a90fa07d231d267e5ba04a2a5801b18ceced954598bf8042

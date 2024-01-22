@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14310 / 37897
+Progress: 14311 / 37897
 
-- `2024-01-19T21:37:27Z` — **Diego Alvarez**: Add CRM customer profile model
 - `2024-01-19T21:43:56Z` — **Kai Nakamura**: refactor: Extract project permission checks shared helper for multi-tenant path
 - `2024-01-20T10:32:05Z` — **Kai Nakamura**: security: Restrict role assignment to org admins with better error codes
 - `2024-01-20T11:43:14Z` — **Leo Petrov**: feat: Add sales pipeline and stage transitions for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 14310 / 37897
 - `2024-01-22T13:53:24Z` — **Riley Brooks**: Fix leave balance double-decrement across packages
 - `2024-01-22T14:22:58Z` — **Riley Brooks**: refactor: Extract project permission checks shared helper behind feature flag
 - `2024-01-22T15:25:43Z` — **Riley Brooks**: Fix WebSocket reconnect storm on mobile networks for multi-tenant path
+- `2024-01-22T15:25:47Z` — **Riley Brooks**: Add API key management for integrations (#6311)
