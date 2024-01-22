@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14291
-- when: 2024-01-21T20:49:52Z
+- commit_index: 14292
+- when: 2024-01-22T01:53:08Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add file attachment metadata model for multi-tenant path
-- checksum: c77352a277a2e9e170dd33535828e67c7f093d1c91340a3072f67e1a9203e497
+- kind: fix
+- message: fix: Fix race condition in notification queue in API gateway
+- checksum: 39679e7d391ec33c4b20a7e95eabb206c98752299b5c723ff18c2c74a9df0721
