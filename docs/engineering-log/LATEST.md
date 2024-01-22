@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14309
-- when: 2024-01-22T14:22:58Z
+- commit_index: 14310
+- when: 2024-01-22T15:25:43Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Extract project permission checks shared helper behind feature flag
-- checksum: e62df6a03f26a763900680e8f607aeb88736ba0f8db45097c1e8681193c53611
+- kind: fix
+- message: Fix WebSocket reconnect storm on mobile networks for multi-tenant path
+- checksum: db12c504e458b3007f5531bc87ec05ec17ec8d3e431a5cc8b95a00783aabf40e
