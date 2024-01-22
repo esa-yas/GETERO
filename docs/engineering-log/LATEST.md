@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14303
-- when: 2024-01-22T12:18:08Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 14304
+- when: 2024-01-22T12:43:40Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: feat
-- message: Add employee profile linked to users
-- checksum: 83ab914796410c9f9074be01827dd7146fa15df94a8d5565702be550687cbd15
+- kind: fix
+- message: fix: Fix pipeline stage reorder off-by-one with better error codes
+- checksum: 98c9d35f172e4ed4ac8706d2b548d6ec7c31df97e30e5d81bd05f66c19096b7a
