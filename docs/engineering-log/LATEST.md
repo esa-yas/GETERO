@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14295
-- when: 2024-01-22T07:07:26Z
+- commit_index: 14296
+- when: 2024-01-22T07:27:21Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add integration tests for lead conversion in API gateway
-- checksum: 84d034b3345182403bc2d19109e1b3daab24eaef002b3bf4fc767f2a5e24eb5e
+- kind: feat
+- message: feat: Add performance review cycle entities across packages
+- checksum: ffed7dc8cf42bddc65de7315c8aa3d5be7a20916c2e9b2eee9bfda95c8dca0e8
