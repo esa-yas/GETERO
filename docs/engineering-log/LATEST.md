@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14317
-- when: 2024-01-22T18:44:22Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 14318
+- when: 2024-01-22T18:48:21Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix task assignee unique constraint clash
-- checksum: 3a24ff621208d098fddb4b8e2c1d9ff494d3f6683c2b30f971830e0b6bbfb0c8
+- kind: refactor
+- message: refactor: Reorganize Fastify plugin registration order
+- checksum: 57494e20c3a76990d9a8560b8b66b89ebf52bcfcfadeff8a2197c6cd33761b93
