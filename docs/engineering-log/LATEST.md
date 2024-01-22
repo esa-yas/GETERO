@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14318
-- when: 2024-01-22T18:48:21Z
+- commit_index: 14319
+- when: 2024-01-22T21:13:06Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Reorganize Fastify plugin registration order
-- checksum: 57494e20c3a76990d9a8560b8b66b89ebf52bcfcfadeff8a2197c6cd33761b93
+- kind: fix
+- message: Fix CRM search pagination total count across packages
+- checksum: 4c41882b2b2d11a8f1b56e026283270042b7e0491f5684de50e41c68b47d4389
