@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14313
-- when: 2024-01-22T16:54:26Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 14314
+- when: 2024-01-22T17:30:43Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: security
-- message: security: Validate webhook secret length requirements
-- checksum: cec5811689192c1065304c822969c7f4dd42448dd90bb3880b5c90792b0a2cd7
+- kind: refactor
+- message: Reorganize Fastify plugin registration order for multi-tenant path
+- checksum: 9e46e44ac28a7d775ae86824779491e6568da98063998e14e37a1c1f0f9481ca
