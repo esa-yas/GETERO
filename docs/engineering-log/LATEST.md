@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14304
-- when: 2024-01-22T12:43:40Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 14305
+- when: 2024-01-22T13:23:04Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
 - kind: fix
-- message: fix: Fix pipeline stage reorder off-by-one with better error codes
-- checksum: 98c9d35f172e4ed4ac8706d2b548d6ec7c31df97e30e5d81bd05f66c19096b7a
+- message: fix: Fix sprint date validation when overlapping
+- checksum: 267fded200071e988b0fbab01b66c9b9495174257c3d27973ccbccb1baa07b32

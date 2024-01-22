@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14304 / 37897
+Progress: 14305 / 37897
 
-- `2024-01-19T17:12:50Z` — **Leo Petrov**: Add LMS course and lesson schema
 - `2024-01-19T17:42:50Z` — **Riley Brooks**: feat: Add sales pipeline and stage transitions
 - `2024-01-19T19:58:51Z` — **Marcus Webb**: security: Add signed URL pattern for file downloads after incident review
 - `2024-01-19T20:09:21Z` — **Riley Brooks**: security: Audit log permission grant/revoke events
@@ -44,3 +43,4 @@ Progress: 14304 / 37897
 - `2024-01-22T11:30:58Z` — **Riley Brooks**: Add signed URL pattern for file downloads
 - `2024-01-22T12:18:08Z` — **Riley Brooks**: Add employee profile linked to users
 - `2024-01-22T12:43:40Z` — **Noah Okonkwo**: fix: Fix pipeline stage reorder off-by-one with better error codes
+- `2024-01-22T13:23:04Z` — **Hannah Lind**: fix: Fix sprint date validation when overlapping
