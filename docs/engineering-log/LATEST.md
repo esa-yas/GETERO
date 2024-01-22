@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14299
-- when: 2024-01-22T08:27:00Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 14300
+- when: 2024-01-22T10:18:13Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Reorganize Fastify plugin registration order with better error codes
-- checksum: 6cdd087a9cac46a217ad389022e7a53ce7ca644d93a4353aa0faa2150b24c0a4
+- kind: feat
+- message: Add attendance clock-in/out endpoints behind feature flag
+- checksum: 1508d3b6350eb0b1f6420b773acbfba62f4b702f58524a2dcd1ffe294cb9fb72
