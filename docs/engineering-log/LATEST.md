@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14292
-- when: 2024-01-22T01:53:08Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 14293
+- when: 2024-01-22T05:44:35Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix race condition in notification queue in API gateway
-- checksum: 39679e7d391ec33c4b20a7e95eabb206c98752299b5c723ff18c2c74a9df0721
+- kind: chore
+- message: chore: Align ESLint rules across packages (#6293)
+- checksum: 276a599f75c1f3c9a5a4f7995bd9a3de13df28e91eee670b3921559149e0bbaf
