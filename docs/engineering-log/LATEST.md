@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14305
-- when: 2024-01-22T13:23:04Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 14306
+- when: 2024-01-22T13:32:17Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix sprint date validation when overlapping
-- checksum: 267fded200071e988b0fbab01b66c9b9495174257c3d27973ccbccb1baa07b32
+- kind: feat
+- message: Add project and task domain models for multi-tenant path
+- checksum: 6385d01b18a9668f9d181244f8c4f87d154246c03b3641c795d44a34f9c18d6a
