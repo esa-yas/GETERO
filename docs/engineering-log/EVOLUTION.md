@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14316 / 37897
+Progress: 14317 / 37897
 
-- `2024-01-20T17:51:40Z` — **Leo Petrov**: refactor: Reorganize Fastify plugin registration order for multi-tenant path
 - `2024-01-20T17:54:16Z` — **Grace Osei**: Refactor CRM repositories for tenant scoping with better error codes
 - `2024-01-20T18:32:11Z` — **Grace Osei**: Add learning path composition
 - `2024-01-20T18:41:11Z` — **Sofia Park**: Fix leave balance double-decrement
@@ -44,3 +43,4 @@ Progress: 14316 / 37897
 - `2024-01-22T17:30:43Z` — **Priya Nair**: Reorganize Fastify plugin registration order for multi-tenant path
 - `2024-01-22T17:31:27Z` — **Jonah Blake**: Add milestone tracking for projects in API gateway
 - `2024-01-22T17:50:33Z` — **Jonah Blake**: Expand CRM customer search unit tests after incident review
+- `2024-01-22T18:44:22Z` — **Amira Hassan**: fix: Fix task assignee unique constraint clash
