@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14307
-- when: 2024-01-22T13:43:31Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 14308
+- when: 2024-01-22T13:53:24Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add LMS course and lesson schema
-- checksum: 3e149dc4e1cebd05b731cf3367fb1872cd9d7e633678a880d18b461a3f86bbca
+- kind: fix
+- message: Fix leave balance double-decrement across packages
+- checksum: ebf14f56007451870d7030438396af296fc0a8057416cc9d5e3cd8cd08a17602
