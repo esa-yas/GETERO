@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14296 / 37897
+Progress: 14297 / 37897
 
-- `2024-01-19T11:30:54Z` — **Kai Nakamura**: Enforce tenant isolation on CRM list endpoints in API gateway
 - `2024-01-19T12:18:41Z` — **Theo Martin**: Fix task assignee unique constraint clash
 - `2024-01-19T13:17:18Z` — **Theo Martin**: docs: Expand roadmap for education module epics
 - `2024-01-19T13:47:01Z` — **Elena Rossi**: chore: Update React Query defaults for stale times
@@ -44,3 +43,4 @@ Progress: 14296 / 37897
 - `2024-01-22T07:04:58Z` — **Jonah Blake**: Add sales pipeline and stage transitions (#6294)
 - `2024-01-22T07:07:26Z` — **Diego Alvarez**: test: Add integration tests for lead conversion in API gateway
 - `2024-01-22T07:27:21Z` — **Diego Alvarez**: feat: Add performance review cycle entities across packages
+- `2024-01-22T08:06:38Z` — **Grace Osei**: feat: Add attendance clock-in/out endpoints
