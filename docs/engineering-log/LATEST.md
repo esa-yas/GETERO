@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14308
-- when: 2024-01-22T13:53:24Z
+- commit_index: 14309
+- when: 2024-01-22T14:22:58Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix leave balance double-decrement across packages
-- checksum: ebf14f56007451870d7030438396af296fc0a8057416cc9d5e3cd8cd08a17602
+- kind: refactor
+- message: refactor: Extract project permission checks shared helper behind feature flag
+- checksum: e62df6a03f26a763900680e8f607aeb88736ba0f8db45097c1e8681193c53611
