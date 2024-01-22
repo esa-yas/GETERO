@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14306 / 37897
+Progress: 14307 / 37897
 
-- `2024-01-19T19:58:51Z` — **Marcus Webb**: security: Add signed URL pattern for file downloads after incident review
 - `2024-01-19T20:09:21Z` — **Riley Brooks**: security: Audit log permission grant/revoke events
 - `2024-01-19T20:17:18Z` — **Marcus Webb**: Add leave request approval workflow
 - `2024-01-19T20:28:31Z` — **Sofia Park**: Fix task assignee unique constraint clash after incident review
@@ -44,3 +43,4 @@ Progress: 14306 / 37897
 - `2024-01-22T12:43:40Z` — **Noah Okonkwo**: fix: Fix pipeline stage reorder off-by-one with better error codes
 - `2024-01-22T13:23:04Z` — **Hannah Lind**: fix: Fix sprint date validation when overlapping
 - `2024-01-22T13:32:17Z` — **Sofia Park**: Add project and task domain models for multi-tenant path
+- `2024-01-22T13:43:31Z` — **Jonah Blake**: feat: Add LMS course and lesson schema
