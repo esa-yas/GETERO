@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14294
-- when: 2024-01-22T07:04:58Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 14295
+- when: 2024-01-22T07:07:26Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: feat
-- message: Add sales pipeline and stage transitions (#6294)
-- checksum: 8c2a603d2e998e69924cc9dcc2f107d3adfdea60f4908ac567747b94d12a6f86
+- kind: test
+- message: test: Add integration tests for lead conversion in API gateway
+- checksum: 84d034b3345182403bc2d19109e1b3daab24eaef002b3bf4fc767f2a5e24eb5e
