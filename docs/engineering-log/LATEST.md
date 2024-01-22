@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14319
-- when: 2024-01-22T21:13:06Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 14320
+- when: 2024-01-22T21:38:58Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix CRM search pagination total count across packages
-- checksum: 4c41882b2b2d11a8f1b56e026283270042b7e0491f5684de50e41c68b47d4389
+- kind: feat
+- message: feat: Add customer communication history notes for multi-tenant path
+- checksum: 84818828bf80ec52e37b329191fca2133f8f3009d9d4148cd0446231c58adca8
