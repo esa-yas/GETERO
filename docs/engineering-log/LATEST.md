@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14328
-- when: 2024-01-23T09:38:24Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 14329
+- when: 2024-01-23T10:20:10Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add webhook endpoint registration in API gateway
-- checksum: 0462a8a92402426637415d102a0dab9a208d155e811c651451578ce0d7ed8b72
+- message: feat: Add LMS course and lesson schema
+- checksum: 43412cc7828fe6e1bb73aa710bb75e5f8cc690f6c9b29a7dd8a26a74a492416e
