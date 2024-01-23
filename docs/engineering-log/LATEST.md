@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14349
-- when: 2024-01-23T21:54:17Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 14350
+- when: 2024-01-23T22:58:15Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add deal tracking activity timeline across packages
-- checksum: 0cfee8d7c4759d20725c8802534dea39771ffb7de740e06d52e15bbfe63f982e
+- kind: fix
+- message: Fix WebSocket reconnect storm on mobile networks
+- checksum: 55672d9b616b983f4120b1f793cb75a6c2e5ac99bd0a7cd0ff1dd675582c4087
