@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14343
-- when: 2024-01-23T18:23:12Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 14344
+- when: 2024-01-23T18:57:54Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix task assignee unique constraint clash
-- checksum: c1e30dc50f477e901d4094d3196b429f92fdebb1b82bf317164890caf233c4a3
+- kind: perf
+- message: perf: Optimize customer search query performance behind feature flag
+- checksum: a72176272733c01d5863df4e8510b72590618d513776cff8769e532d45c4979b
