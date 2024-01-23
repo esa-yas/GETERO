@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14330
-- when: 2024-01-23T11:39:25Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 14331
+- when: 2024-01-23T13:55:01Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
 - kind: feat
-- message: Add time entry logging API across packages
-- checksum: eb7c30af2ef9554b59ceb88a3de285599ae138caaf28b35be2fc7a623d462372
+- message: feat: Add instructor dashboard aggregate queries in API gateway
+- checksum: 8417b8b5af2a79e1f0599a5df4684aaec7ce2d76fe32aa0027f70626e71488ac

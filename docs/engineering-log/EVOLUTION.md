@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14330 / 37897
+Progress: 14331 / 37897
 
-- `2024-01-21T20:49:52Z` — **Hannah Lind**: feat: Add file attachment metadata model for multi-tenant path
 - `2024-01-22T01:53:08Z` — **Hannah Lind**: fix: Fix race condition in notification queue in API gateway
 - `2024-01-22T05:44:35Z` — **Ava Chen**: chore: Align ESLint rules across packages (#6293)
 - `2024-01-22T07:04:58Z` — **Jonah Blake**: Add sales pipeline and stage transitions (#6294)
@@ -44,3 +43,4 @@ Progress: 14330 / 37897
 - `2024-01-23T09:38:24Z` — **Leo Petrov**: feat: Add webhook endpoint registration in API gateway
 - `2024-01-23T10:20:10Z` — **Priya Nair**: feat: Add LMS course and lesson schema
 - `2024-01-23T11:39:25Z` — **Hannah Lind**: Add time entry logging API across packages
+- `2024-01-23T13:55:01Z` — **Leo Petrov**: feat: Add instructor dashboard aggregate queries in API gateway
