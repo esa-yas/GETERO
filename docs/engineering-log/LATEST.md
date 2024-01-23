@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14344
-- when: 2024-01-23T18:57:54Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 14345
+- when: 2024-01-23T19:18:13Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Optimize customer search query performance behind feature flag
-- checksum: a72176272733c01d5863df4e8510b72590618d513776cff8769e532d45c4979b
+- kind: security
+- message: security: Restrict role assignment to org admins behind feature flag
+- checksum: e7d235e5c0eab8c322853d765a07dfd0bc634f517373a1af6773bf2986260752
