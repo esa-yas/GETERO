@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14342 / 37897
+Progress: 14343 / 37897
 
-- `2024-01-22T12:18:08Z` — **Riley Brooks**: Add employee profile linked to users
 - `2024-01-22T12:43:40Z` — **Noah Okonkwo**: fix: Fix pipeline stage reorder off-by-one with better error codes
 - `2024-01-22T13:23:04Z` — **Hannah Lind**: fix: Fix sprint date validation when overlapping
 - `2024-01-22T13:32:17Z` — **Sofia Park**: Add project and task domain models for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 14342 / 37897
 - `2024-01-23T17:58:28Z` — **Amira Hassan**: refactor: Extract project permission checks shared helper
 - `2024-01-23T18:05:03Z` — **Ava Chen**: Batch notification inserts for burst events after incident review
 - `2024-01-23T18:16:09Z` — **Kai Nakamura**: Add employee goals and check-ins
+- `2024-01-23T18:23:12Z` — **Jonah Blake**: Fix task assignee unique constraint clash
