@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14326
-- when: 2024-01-23T09:06:06Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 14327
+- when: 2024-01-23T09:19:45Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix race condition in notification queue with better error codes
-- checksum: 3cccf91e882d75f7eac130c15a3ce156f64393409e1bcbd9582b37a2d58a48cc
+- kind: feat
+- message: feat: Add milestone tracking for projects after incident review
+- checksum: df26a1b7fd3f0fd0c8314755250fd0b582d0fe0a343aae18ad5ad042b97e8458
