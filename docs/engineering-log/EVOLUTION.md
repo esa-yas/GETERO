@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14346 / 37897
+Progress: 14347 / 37897
 
-- `2024-01-22T13:43:31Z` — **Jonah Blake**: feat: Add LMS course and lesson schema
 - `2024-01-22T13:53:24Z` — **Riley Brooks**: Fix leave balance double-decrement across packages
 - `2024-01-22T14:22:58Z` — **Riley Brooks**: refactor: Extract project permission checks shared helper behind feature flag
 - `2024-01-22T15:25:43Z` — **Riley Brooks**: Fix WebSocket reconnect storm on mobile networks for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 14346 / 37897
 - `2024-01-23T18:57:54Z` — **Leo Petrov**: perf: Optimize customer search query performance behind feature flag
 - `2024-01-23T19:18:13Z` — **Priya Nair**: security: Restrict role assignment to org admins behind feature flag
 - `2024-01-23T20:11:48Z` — **Riley Brooks**: Add project kanban move regression tests with better error codes
+- `2024-01-23T20:20:15Z` — **Marcus Webb**: test: Expand CRM customer search unit tests (#6347)
