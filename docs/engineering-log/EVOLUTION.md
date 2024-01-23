@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14325 / 37897
+Progress: 14326 / 37897
 
-- `2024-01-21T16:30:42Z` — **Jonah Blake**: Enforce tenant isolation on CRM list endpoints
 - `2024-01-21T16:38:09Z` — **Noah Okonkwo**: Add time entry logging API
 - `2024-01-21T16:41:33Z` — **Kai Nakamura**: Fix attendance timezone boundary
 - `2024-01-21T20:30:10Z` — **Amira Hassan**: Fix CRM search pagination total count
@@ -44,3 +43,4 @@ Progress: 14325 / 37897
 - `2024-01-23T06:09:34Z` — **Priya Nair**: fix: Fix task assignee unique constraint clash
 - `2024-01-23T07:17:28Z` — **Sofia Park**: test: Add project kanban move regression tests with better error codes
 - `2024-01-23T08:53:49Z` — **Ava Chen**: fix: Fix leave balance double-decrement with better error codes
+- `2024-01-23T09:06:06Z` — **Theo Martin**: Fix race condition in notification queue with better error codes

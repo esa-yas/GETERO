@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14325
-- when: 2024-01-23T08:53:49Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 14326
+- when: 2024-01-23T09:06:06Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
 - kind: fix
-- message: fix: Fix leave balance double-decrement with better error codes
-- checksum: 8f2595730f3429e344051a2127c5486e0a290bab9883cd9e9ebbb1b7911a637e
+- message: Fix race condition in notification queue with better error codes
+- checksum: 3cccf91e882d75f7eac130c15a3ce156f64393409e1bcbd9582b37a2d58a48cc
