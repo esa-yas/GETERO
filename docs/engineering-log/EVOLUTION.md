@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14322 / 37897
+Progress: 14323 / 37897
 
-- `2024-01-21T09:39:52Z` — **Hannah Lind**: Document LMS certificate generation rules
 - `2024-01-21T14:42:25Z` — **Riley Brooks**: security: Restrict role assignment to org admins for multi-tenant path
 - `2024-01-21T16:09:39Z` — **Grace Osei**: fix: Fix attendance timezone boundary (#6285)
 - `2024-01-21T16:30:42Z` — **Jonah Blake**: Enforce tenant isolation on CRM list endpoints
@@ -44,3 +43,4 @@ Progress: 14322 / 37897
 - `2024-01-22T21:38:58Z` — **Hannah Lind**: feat: Add customer communication history notes for multi-tenant path
 - `2024-01-23T01:07:38Z` — **Jonah Blake**: chore: Bump Fastify and security-related plugins after incident review
 - `2024-01-23T02:01:58Z` — **Noah Okonkwo**: docs: Document CRM pipeline stage contracts in API gateway
+- `2024-01-23T06:09:34Z` — **Priya Nair**: fix: Fix task assignee unique constraint clash
