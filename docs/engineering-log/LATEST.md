@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14331
-- when: 2024-01-23T13:55:01Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 14332
+- when: 2024-01-23T15:05:32Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add instructor dashboard aggregate queries in API gateway
-- checksum: 8417b8b5af2a79e1f0599a5df4684aaec7ce2d76fe32aa0027f70626e71488ac
+- message: feat: Add LMS course and lesson schema with better error codes
+- checksum: 882d153816bbfb2d63b1951958af79f35c2dba1ebe787e4a80ffb1b998345a0c
