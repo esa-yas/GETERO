@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14332
-- when: 2024-01-23T15:05:32Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 14333
+- when: 2024-01-23T15:39:26Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add LMS course and lesson schema with better error codes
-- checksum: 882d153816bbfb2d63b1951958af79f35c2dba1ebe787e4a80ffb1b998345a0c
+- kind: chore
+- message: chore: Refresh seed data for demo organization with better error codes
+- checksum: fca62ae88e1adad714287deafb881cb7bcd5547d32402ad15cbee417ce65cfe6
