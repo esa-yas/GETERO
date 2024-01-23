@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14323
-- when: 2024-01-23T06:09:34Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 14324
+- when: 2024-01-23T07:17:28Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix task assignee unique constraint clash
-- checksum: 9ab8f5ac41cab7c2438bb773167782c4a5916c1a020b9bd7a4b4c21650e89dbe
+- kind: test
+- message: test: Add project kanban move regression tests with better error codes
+- checksum: 34041dc0576f2f67cb0c4b54377262ea0c76722e73c3b7ca20587508152a36f4
