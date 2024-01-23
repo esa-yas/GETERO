@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14333 / 37897
+Progress: 14334 / 37897
 
-- `2024-01-22T07:04:58Z` — **Jonah Blake**: Add sales pipeline and stage transitions (#6294)
 - `2024-01-22T07:07:26Z` — **Diego Alvarez**: test: Add integration tests for lead conversion in API gateway
 - `2024-01-22T07:27:21Z` — **Diego Alvarez**: feat: Add performance review cycle entities across packages
 - `2024-01-22T08:06:38Z` — **Grace Osei**: feat: Add attendance clock-in/out endpoints
@@ -44,3 +43,4 @@ Progress: 14333 / 37897
 - `2024-01-23T13:55:01Z` — **Leo Petrov**: feat: Add instructor dashboard aggregate queries in API gateway
 - `2024-01-23T15:05:32Z` — **Diego Alvarez**: feat: Add LMS course and lesson schema with better error codes
 - `2024-01-23T15:39:26Z` — **Leo Petrov**: chore: Refresh seed data for demo organization with better error codes
+- `2024-01-23T15:44:45Z` — **Leo Petrov**: docs: Add HR leave policy configuration guide
