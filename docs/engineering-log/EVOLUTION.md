@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14324 / 37897
+Progress: 14325 / 37897
 
-- `2024-01-21T16:09:39Z` — **Grace Osei**: fix: Fix attendance timezone boundary (#6285)
 - `2024-01-21T16:30:42Z` — **Jonah Blake**: Enforce tenant isolation on CRM list endpoints
 - `2024-01-21T16:38:09Z` — **Noah Okonkwo**: Add time entry logging API
 - `2024-01-21T16:41:33Z` — **Kai Nakamura**: Fix attendance timezone boundary
@@ -44,3 +43,4 @@ Progress: 14324 / 37897
 - `2024-01-23T02:01:58Z` — **Noah Okonkwo**: docs: Document CRM pipeline stage contracts in API gateway
 - `2024-01-23T06:09:34Z` — **Priya Nair**: fix: Fix task assignee unique constraint clash
 - `2024-01-23T07:17:28Z` — **Sofia Park**: test: Add project kanban move regression tests with better error codes
+- `2024-01-23T08:53:49Z` — **Ava Chen**: fix: Fix leave balance double-decrement with better error codes
