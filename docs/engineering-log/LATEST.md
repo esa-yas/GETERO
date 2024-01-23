@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14327
-- when: 2024-01-23T09:19:45Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 14328
+- when: 2024-01-23T09:38:24Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add milestone tracking for projects after incident review
-- checksum: df26a1b7fd3f0fd0c8314755250fd0b582d0fe0a343aae18ad5ad042b97e8458
+- message: feat: Add webhook endpoint registration in API gateway
+- checksum: 0462a8a92402426637415d102a0dab9a208d155e811c651451578ce0d7ed8b72
