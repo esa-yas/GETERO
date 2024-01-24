@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14383 / 37897
+Progress: 14384 / 37897
 
-- `2024-01-23T18:57:54Z` — **Leo Petrov**: perf: Optimize customer search query performance behind feature flag
 - `2024-01-23T19:18:13Z` — **Priya Nair**: security: Restrict role assignment to org admins behind feature flag
 - `2024-01-23T20:11:48Z` — **Riley Brooks**: Add project kanban move regression tests with better error codes
 - `2024-01-23T20:20:15Z` — **Marcus Webb**: test: Expand CRM customer search unit tests (#6347)
@@ -44,3 +43,4 @@ Progress: 14383 / 37897
 - `2024-01-24T17:33:30Z` — **Diego Alvarez**: feat: Add notification center scaffolding for multi-tenant path
 - `2024-01-24T17:45:37Z` — **Riley Brooks**: feat: Add task comments and mentions in API gateway
 - `2024-01-24T18:17:40Z` — **Grace Osei**: Add lesson progress tracking for multi-tenant path
+- `2024-01-24T18:31:01Z` — **Priya Nair**: fix: Fix course enrollment capacity race across packages

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14383
-- when: 2024-01-24T18:17:40Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 14384
+- when: 2024-01-24T18:31:01Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: feat
-- message: Add lesson progress tracking for multi-tenant path
-- checksum: 5a7d9245618f18a0d0f839dea3e5d35bdfcd7ccdc6bf61085862dceadbf8772d
+- kind: fix
+- message: fix: Fix course enrollment capacity race across packages
+- checksum: 315921ecc28b767b22ce14e609db8061253b5e722381d29d3d74c3447df0a72c
