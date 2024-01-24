@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14364
-- when: 2024-01-24T11:30:39Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 14365
+- when: 2024-01-24T11:34:31Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: chore
-- message: Refresh seed data for demo organization
-- checksum: f7d67dfb6409568bf84bd73740dc8b933dd7b967bea50686a7f9f428da9b6a02
+- kind: refactor
+- message: Normalize list DTO mappers across modules for multi-tenant path
+- checksum: 030f9489b2b26f118ae3795d12b72b819598fbfdb8c523d5812c06695b0c16cd
