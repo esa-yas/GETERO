@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14350
-- when: 2024-01-23T22:58:15Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 14351
+- when: 2024-01-24T04:47:33Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix WebSocket reconnect storm on mobile networks
-- checksum: 55672d9b616b983f4120b1f793cb75a6c2e5ac99bd0a7cd0ff1dd675582c4087
+- kind: test
+- message: test: Expand CRM customer search unit tests behind feature flag
+- checksum: e1ac38b5911bd372907000f65d4ef7c95a532c186df5376980075e4d54ff6761
