@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14357
-- when: 2024-01-24T10:18:56Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 14358
+- when: 2024-01-24T10:35:43Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
 - kind: fix
-- message: Fix task assignee unique constraint clash behind feature flag
-- checksum: 360bd5bfb6eb0bbdb2a34615281685f3e00db6dcf46be5dc4d944c52e3619634
+- message: Fix race condition in notification queue across packages
+- checksum: c161be8b3e3e73900b94b99c7070b29f5be907a37fb7bcbf9a0e7664cfb320de
