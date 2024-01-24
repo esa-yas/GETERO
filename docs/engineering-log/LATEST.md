@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14365
-- when: 2024-01-24T11:34:31Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 14366
+- when: 2024-01-24T11:38:41Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: refactor
-- message: Normalize list DTO mappers across modules for multi-tenant path
-- checksum: 030f9489b2b26f118ae3795d12b72b819598fbfdb8c523d5812c06695b0c16cd
+- kind: feat
+- message: Add webhook endpoint registration
+- checksum: 3b40517274cfdf37cd1a4c9ed1b602b219b90ef37b391cab7cbf2f0040db455c
