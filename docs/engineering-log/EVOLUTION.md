@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14371 / 37897
+Progress: 14372 / 37897
 
-- `2024-01-23T15:05:32Z` — **Diego Alvarez**: feat: Add LMS course and lesson schema with better error codes
 - `2024-01-23T15:39:26Z` — **Leo Petrov**: chore: Refresh seed data for demo organization with better error codes
 - `2024-01-23T15:44:45Z` — **Leo Petrov**: docs: Add HR leave policy configuration guide
 - `2024-01-23T15:54:15Z` — **Leo Petrov**: chore: Align ESLint rules across packages
@@ -44,3 +43,4 @@ Progress: 14371 / 37897
 - `2024-01-24T12:40:59Z` — **Grace Osei**: test: Add integration tests for lead conversion
 - `2024-01-24T13:22:05Z` — **Theo Martin**: Add lead capture and qualification workflow behind feature flag
 - `2024-01-24T13:35:01Z` — **Marcus Webb**: Validate webhook secret length requirements in API gateway
+- `2024-01-24T13:36:01Z` — **Jonah Blake**: fix: Fix exam attempt score rounding with better error codes

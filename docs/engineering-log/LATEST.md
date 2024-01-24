@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14371
-- when: 2024-01-24T13:35:01Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 14372
+- when: 2024-01-24T13:36:01Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: security
-- message: Validate webhook secret length requirements in API gateway
-- checksum: a134c2eb3de6dcc8cf147cecad85adde4b8014ea1b08e4abc83e3b84f07bf112
+- kind: fix
+- message: fix: Fix exam attempt score rounding with better error codes
+- checksum: 5afcd1e9596104e13d16def1f2b0fdb55078da5e6bcb76fd4b2d295e29a70fdc
