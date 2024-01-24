@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14368 / 37897
+Progress: 14369 / 37897
 
-- `2024-01-23T10:20:10Z` — **Priya Nair**: feat: Add LMS course and lesson schema
 - `2024-01-23T11:39:25Z` — **Hannah Lind**: Add time entry logging API across packages
 - `2024-01-23T13:55:01Z` — **Leo Petrov**: feat: Add instructor dashboard aggregate queries in API gateway
 - `2024-01-23T15:05:32Z` — **Diego Alvarez**: feat: Add LMS course and lesson schema with better error codes
@@ -44,3 +43,4 @@ Progress: 14368 / 37897
 - `2024-01-24T11:38:41Z` — **Kai Nakamura**: Add webhook endpoint registration
 - `2024-01-24T11:40:22Z` — **Marcus Webb**: Add webhook endpoint registration across packages
 - `2024-01-24T12:05:40Z` — **Grace Osei**: chore: Refresh seed data for demo organization
+- `2024-01-24T12:40:59Z` — **Grace Osei**: test: Add integration tests for lead conversion
