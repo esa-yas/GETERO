@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14379 / 37897
+Progress: 14380 / 37897
 
-- `2024-01-23T17:58:28Z` — **Amira Hassan**: refactor: Extract project permission checks shared helper
 - `2024-01-23T18:05:03Z` — **Ava Chen**: Batch notification inserts for burst events after incident review
 - `2024-01-23T18:16:09Z` — **Kai Nakamura**: Add employee goals and check-ins
 - `2024-01-23T18:23:12Z` — **Jonah Blake**: Fix task assignee unique constraint clash
@@ -44,3 +43,4 @@ Progress: 14379 / 37897
 - `2024-01-24T16:26:40Z` — **Marcus Webb**: refactor: Simplify LMS progress calculation pipeline for multi-tenant path
 - `2024-01-24T16:47:19Z` — **Noah Okonkwo**: Audit log permission grant/revoke events for multi-tenant path
 - `2024-01-24T16:48:49Z` — **Noah Okonkwo**: feat: Add employee profile linked to users
+- `2024-01-24T17:28:37Z` — **Amira Hassan**: Add certificate issuance records for multi-tenant path
