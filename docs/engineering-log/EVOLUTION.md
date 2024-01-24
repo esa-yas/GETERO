@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14381 / 37897
+Progress: 14382 / 37897
 
-- `2024-01-23T18:16:09Z` — **Kai Nakamura**: Add employee goals and check-ins
 - `2024-01-23T18:23:12Z` — **Jonah Blake**: Fix task assignee unique constraint clash
 - `2024-01-23T18:57:54Z` — **Leo Petrov**: perf: Optimize customer search query performance behind feature flag
 - `2024-01-23T19:18:13Z` — **Priya Nair**: security: Restrict role assignment to org admins behind feature flag
@@ -44,3 +43,4 @@ Progress: 14381 / 37897
 - `2024-01-24T16:48:49Z` — **Noah Okonkwo**: feat: Add employee profile linked to users
 - `2024-01-24T17:28:37Z` — **Amira Hassan**: Add certificate issuance records for multi-tenant path
 - `2024-01-24T17:33:30Z` — **Diego Alvarez**: feat: Add notification center scaffolding for multi-tenant path
+- `2024-01-24T17:45:37Z` — **Riley Brooks**: feat: Add task comments and mentions in API gateway
