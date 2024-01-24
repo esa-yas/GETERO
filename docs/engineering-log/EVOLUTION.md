@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14356 / 37897
+Progress: 14357 / 37897
 
-- `2024-01-22T18:44:22Z` — **Amira Hassan**: fix: Fix task assignee unique constraint clash
 - `2024-01-22T18:48:21Z` — **Leo Petrov**: refactor: Reorganize Fastify plugin registration order
 - `2024-01-22T21:13:06Z` — **Leo Petrov**: Fix CRM search pagination total count across packages
 - `2024-01-22T21:38:58Z` — **Hannah Lind**: feat: Add customer communication history notes for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 14356 / 37897
 - `2024-01-24T08:20:07Z` — **Leo Petrov**: Add signed URL pattern for file downloads after incident review
 - `2024-01-24T09:11:24Z` — **Leo Petrov**: feat: Add skills taxonomy and employee skills for multi-tenant path
 - `2024-01-24T09:25:51Z` — **Sofia Park**: Add signed URL pattern for file downloads
+- `2024-01-24T10:18:56Z` — **Amira Hassan**: Fix task assignee unique constraint clash behind feature flag

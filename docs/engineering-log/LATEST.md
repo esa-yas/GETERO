@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14356
-- when: 2024-01-24T09:25:51Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 14357
+- when: 2024-01-24T10:18:56Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: security
-- message: Add signed URL pattern for file downloads
-- checksum: 8e1e338d60b22841fcc4f130491e0bf31b312d88ce99907c444f0abef19ce61b
+- kind: fix
+- message: Fix task assignee unique constraint clash behind feature flag
+- checksum: 360bd5bfb6eb0bbdb2a34615281685f3e00db6dcf46be5dc4d944c52e3619634
