@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14380
-- when: 2024-01-24T17:28:37Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 14381
+- when: 2024-01-24T17:33:30Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
 - kind: feat
-- message: Add certificate issuance records for multi-tenant path
-- checksum: 5237d026c65fdd1bb43a653810b6ff8ac75d07f6107da39487f342e6e0ee44fc
+- message: feat: Add notification center scaffolding for multi-tenant path
+- checksum: 51ca001885741b7e03255a9c71a320f1803ceec1352c235ddc9dec66174217be
