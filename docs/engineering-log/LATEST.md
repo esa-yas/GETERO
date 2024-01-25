@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14395
-- when: 2024-01-25T09:11:51Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 14396
+- when: 2024-01-25T10:17:52Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix file upload MIME allowlist bypass
-- checksum: 6af5068e87fcd387dfb6e4c955c6dc713751266b5b9d4e308d5eb371a2f26023
+- kind: feat
+- message: feat: Add deal tracking activity timeline with better error codes
+- checksum: 3e778fed0d69d05d2b45083970d4b5f7c14a8e695da3c5d99a384e02f8e9b82f
