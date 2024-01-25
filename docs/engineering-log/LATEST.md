@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14390
-- when: 2024-01-25T04:16:58Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 14391
+- when: 2024-01-25T06:14:21Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix CRM search pagination total count (#6390)
-- checksum: e18a121ec9681178d186e34d66a8a92ee671856452a1d886dda39e131bc940dd
+- kind: feat
+- message: feat: Add employee profile linked to users
+- checksum: 552e168568aa98a34e07220ee951a9b9cd06588af4a94bb04768919407378096
