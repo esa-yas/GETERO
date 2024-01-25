@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14408
-- when: 2024-01-25T16:43:45Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 14409
+- when: 2024-01-25T17:10:43Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix race condition in notification queue with better error codes
-- checksum: 74948f23b795de83e08a18b0e9cf33aa3bba87e9010daaf30e4fa19b9c0c3a00
+- kind: perf
+- message: perf: Batch notification inserts for burst events
+- checksum: 46c50efac3714442451a8bdc8d07423832ec98c6ae1ba034d3ce898e63752cc0
