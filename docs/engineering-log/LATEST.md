@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14391
-- when: 2024-01-25T06:14:21Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 14392
+- when: 2024-01-25T07:12:22Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add employee profile linked to users
-- checksum: 552e168568aa98a34e07220ee951a9b9cd06588af4a94bb04768919407378096
+- kind: docs
+- message: docs: Document LMS certificate generation rules for multi-tenant path
+- checksum: f16df20be2a3d58faf25a3c8faaffddf72620b6d4f497d783c117c3351d57395
