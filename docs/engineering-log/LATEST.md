@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14397
-- when: 2024-01-25T10:26:04Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 14398
+- when: 2024-01-25T10:39:33Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add lead capture and qualification workflow in API gateway
-- checksum: 8557dda053587ec47f78b502bff1666610e6c179a9a7c58cee9bd94e9729e03b
+- kind: chore
+- message: Upgrade Prisma and regenerate client across packages
+- checksum: 29dea54f60578b3fff289850992b7a28b553d8688930ddec92c61243d6580b44
