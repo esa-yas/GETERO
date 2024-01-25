@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14418
-- when: 2024-01-25T19:52:40Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 14419
+- when: 2024-01-25T20:14:49Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
 - kind: security
-- message: security: Audit log permission grant/revoke events with better error codes
-- checksum: 0fe762003d644f4d420c10d2bb6046f5059e85cca23f4cf6ad169af30f930412
+- message: security: Add signed URL pattern for file downloads
+- checksum: 9eb3237e1b1b8e4878f08f58af1152f2217ddd0a1654430be80596c4b7144bd3
