@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14400 / 37897
+Progress: 14401 / 37897
 
-- `2024-01-24T11:05:53Z` — **Diego Alvarez**: Add leave request approval workflow
 - `2024-01-24T11:18:32Z` — **Diego Alvarez**: refactor: Reorganize Fastify plugin registration order (#6362)
 - `2024-01-24T11:20:58Z` — **Kai Nakamura**: test: Add integration tests for lead conversion after incident review
 - `2024-01-24T11:30:39Z` — **Kai Nakamura**: Refresh seed data for demo organization
@@ -44,3 +43,4 @@ Progress: 14400 / 37897
 - `2024-01-25T10:39:33Z` — **Diego Alvarez**: Upgrade Prisma and regenerate client across packages
 - `2024-01-25T10:56:55Z` — **Kai Nakamura**: feat: Add skills taxonomy and employee skills (#6399)
 - `2024-01-25T10:57:05Z` — **Kai Nakamura**: Expand roadmap for education module epics after incident review
+- `2024-01-25T11:17:56Z` — **Priya Nair**: security: Enforce tenant isolation on CRM list endpoints with better error codes
