@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14409
-- when: 2024-01-25T17:10:43Z
+- commit_index: 14410
+- when: 2024-01-25T17:15:49Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Batch notification inserts for burst events
-- checksum: 46c50efac3714442451a8bdc8d07423832ec98c6ae1ba034d3ce898e63752cc0
+- kind: chore
+- message: chore: Upgrade Prisma and regenerate client
+- checksum: 1c177efe4a7455a0fb34265f76d3678ada9cb8bb052100de5b7590989b65f7c8
