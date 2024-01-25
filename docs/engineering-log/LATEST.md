@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14385
-- when: 2024-01-24T18:39:51Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 14386
+- when: 2024-01-25T01:59:09Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: feat
-- message: Add project and task domain models
-- checksum: 326b8d8d0c69998db954b54dbed7d719c60610e2f79fe78542a35cb4449e66aa
+- kind: fix
+- message: fix: Fix CRM search pagination total count
+- checksum: 1b6b60617216580fd04515c8591345211b4dc176b5becd0d222d65abc297b5b3
