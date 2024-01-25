@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14402
-- when: 2024-01-25T11:25:36Z
+- commit_index: 14403
+- when: 2024-01-25T11:51:03Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix leave balance double-decrement (#6402)
-- checksum: 4de06caae54f8a6b47eefed6d1d7066b58a2ae5f9f779568dc95552a6add31ca
+- kind: test
+- message: Expand CRM customer search unit tests in API gateway
+- checksum: 73bdd25410542d27ecfe1ac1c747cc30d40e7d78954ac3e086c0dd3c06320a5e

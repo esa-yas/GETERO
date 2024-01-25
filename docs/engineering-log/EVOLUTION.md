@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14402 / 37897
+Progress: 14403 / 37897
 
-- `2024-01-24T11:20:58Z` — **Kai Nakamura**: test: Add integration tests for lead conversion after incident review
 - `2024-01-24T11:30:39Z` — **Kai Nakamura**: Refresh seed data for demo organization
 - `2024-01-24T11:34:31Z` — **Jonah Blake**: Normalize list DTO mappers across modules for multi-tenant path
 - `2024-01-24T11:38:41Z` — **Kai Nakamura**: Add webhook endpoint registration
@@ -44,3 +43,4 @@ Progress: 14402 / 37897
 - `2024-01-25T10:57:05Z` — **Kai Nakamura**: Expand roadmap for education module epics after incident review
 - `2024-01-25T11:17:56Z` — **Priya Nair**: security: Enforce tenant isolation on CRM list endpoints with better error codes
 - `2024-01-25T11:25:36Z` — **Grace Osei**: fix: Fix leave balance double-decrement (#6402)
+- `2024-01-25T11:51:03Z` — **Grace Osei**: Expand CRM customer search unit tests in API gateway
