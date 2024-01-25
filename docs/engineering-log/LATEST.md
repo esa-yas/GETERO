@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14407
-- when: 2024-01-25T15:52:31Z
+- commit_index: 14408
+- when: 2024-01-25T16:43:45Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: test
-- message: Add project kanban move regression tests with better error codes
-- checksum: cb345a9e04e73aa4de21bce294953f47f850c19b4db3b29366998d8e6f2e2d82
+- kind: fix
+- message: fix: Fix race condition in notification queue with better error codes
+- checksum: 74948f23b795de83e08a18b0e9cf33aa3bba87e9010daaf30e4fa19b9c0c3a00
