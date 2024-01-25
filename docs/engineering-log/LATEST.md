@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14406
-- when: 2024-01-25T14:37:59Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 14407
+- when: 2024-01-25T15:52:31Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Upgrade Prisma and regenerate client (#6406)
-- checksum: cfc89a28943b6dbac808a6a7714253d22907d13aebfc26dad03ee58867d9dd99
+- kind: test
+- message: Add project kanban move regression tests with better error codes
+- checksum: cb345a9e04e73aa4de21bce294953f47f850c19b4db3b29366998d8e6f2e2d82

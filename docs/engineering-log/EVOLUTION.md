@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14406 / 37897
+Progress: 14407 / 37897
 
-- `2024-01-24T11:40:22Z` — **Marcus Webb**: Add webhook endpoint registration across packages
 - `2024-01-24T12:05:40Z` — **Grace Osei**: chore: Refresh seed data for demo organization
 - `2024-01-24T12:40:59Z` — **Grace Osei**: test: Add integration tests for lead conversion
 - `2024-01-24T13:22:05Z` — **Theo Martin**: Add lead capture and qualification workflow behind feature flag
@@ -44,3 +43,4 @@ Progress: 14406 / 37897
 - `2024-01-25T12:13:12Z` — **Grace Osei**: feat: Add exam and question bank models
 - `2024-01-25T12:55:26Z` — **Marcus Webb**: Reorganize Fastify plugin registration order in API gateway
 - `2024-01-25T14:37:59Z` — **Marcus Webb**: chore: Upgrade Prisma and regenerate client (#6406)
+- `2024-01-25T15:52:31Z` — **Hannah Lind**: Add project kanban move regression tests with better error codes
