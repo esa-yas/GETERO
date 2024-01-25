@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14389
-- when: 2024-01-25T02:39:29Z
+- commit_index: 14390
+- when: 2024-01-25T04:16:58Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 1
 - kind: fix
-- message: fix: Fix soft-deleted customers appearing in search behind feature flag
-- checksum: 9cafb7b7ae63ff122425636ac6a1725c826ed6a3486642f505a0a3ddca2ae870
+- message: Fix CRM search pagination total count (#6390)
+- checksum: e18a121ec9681178d186e34d66a8a92ee671856452a1d886dda39e131bc940dd
