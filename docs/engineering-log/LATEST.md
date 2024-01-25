@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14415
-- when: 2024-01-25T19:43:41Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 14416
+- when: 2024-01-25T19:45:06Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
 - kind: docs
-- message: Expand roadmap for education module epics behind feature flag
-- checksum: 19bc5b64d5b813f58e7af050f30a443490193f8c918fa70d8a556ffc33d04392
+- message: Expand roadmap for education module epics after incident review
+- checksum: 74bb33633060b006861468ade5b6e83bae58a28d9b3fefd00d2b6183b03b8f37
