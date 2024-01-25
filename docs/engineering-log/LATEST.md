@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14387
-- when: 2024-01-25T02:13:21Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 14388
+- when: 2024-01-25T02:15:00Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add course enrollment integration coverage
-- checksum: 5b7b7b86d763b9a1241b1e4fcc81677567e9e41aa59268d8eb678633d996df5b
+- kind: feat
+- message: feat: Add skills taxonomy and employee skills behind feature flag
+- checksum: 12dce44a50790243755be816a7ef88a3b08ed2a98c994dfc83d9fb775a7e9dfb
