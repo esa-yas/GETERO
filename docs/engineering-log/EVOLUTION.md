@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14388 / 37897
+Progress: 14389 / 37897
 
-- `2024-01-23T21:54:17Z` — **Marcus Webb**: feat: Add deal tracking activity timeline across packages
 - `2024-01-23T22:58:15Z` — **Diego Alvarez**: Fix WebSocket reconnect storm on mobile networks
 - `2024-01-24T04:47:33Z` — **Marcus Webb**: test: Expand CRM customer search unit tests behind feature flag
 - `2024-01-24T07:13:06Z` — **Diego Alvarez**: refactor: Reorganize Fastify plugin registration order
@@ -44,3 +43,4 @@ Progress: 14388 / 37897
 - `2024-01-25T01:59:09Z` — **Marcus Webb**: fix: Fix CRM search pagination total count
 - `2024-01-25T02:13:21Z` — **Leo Petrov**: test: Add course enrollment integration coverage
 - `2024-01-25T02:15:00Z` — **Noah Okonkwo**: feat: Add skills taxonomy and employee skills behind feature flag
+- `2024-01-25T02:39:29Z` — **Priya Nair**: fix: Fix soft-deleted customers appearing in search behind feature flag
