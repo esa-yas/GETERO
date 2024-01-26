@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14423 / 37897
+Progress: 14424 / 37897
 
-- `2024-01-24T18:31:01Z` — **Priya Nair**: fix: Fix course enrollment capacity race across packages
 - `2024-01-24T18:39:51Z` — **Diego Alvarez**: Add project and task domain models
 - `2024-01-25T01:59:09Z` — **Marcus Webb**: fix: Fix CRM search pagination total count
 - `2024-01-25T02:13:21Z` — **Leo Petrov**: test: Add course enrollment integration coverage
@@ -44,3 +43,4 @@ Progress: 14423 / 37897
 - `2024-01-25T23:25:39Z` — **Theo Martin**: Reorganize Fastify plugin registration order
 - `2024-01-26T02:07:56Z` — **Diego Alvarez**: Add employee goals and check-ins after incident review
 - `2024-01-26T02:46:19Z` — **Diego Alvarez**: test: Add integration tests for lead conversion across packages
+- `2024-01-26T06:23:55Z` — **Diego Alvarez**: Fix soft-deleted customers appearing in search (#6424)
