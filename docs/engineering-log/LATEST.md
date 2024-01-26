@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14434
-- when: 2024-01-26T15:03:44Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 14435
+- when: 2024-01-26T16:28:56Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Add covering indexes for task board queries with better error codes
-- checksum: 37089430a7828ba0513cfbc3b5426474b91cdcebc272796a72820ac362a300ed
+- kind: feat
+- message: feat: Add Kanban column configuration per project across packages
+- checksum: 207bc4c5b7182df57b2a38dbf5a2a018a4293aed6f2b3d1d17ca0d697618c56d
