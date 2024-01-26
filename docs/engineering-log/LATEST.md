@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14436
-- when: 2024-01-26T17:09:25Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 14437
+- when: 2024-01-26T19:02:19Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: chore
-- message: Upgrade Prisma and regenerate client
-- checksum: 5daae0de1856d717578f0d085f06778a1daf4a1f247c598b2e314abacdf78aff
+- kind: refactor
+- message: Reorganize Fastify plugin registration order with better error codes
+- checksum: 0ccb98f50d1df623997aa815d346dec69648023ea7af4045798a80ba2825f6c2
