@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14421
-- when: 2024-01-25T23:25:39Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 14422
+- when: 2024-01-26T02:07:56Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: refactor
-- message: Reorganize Fastify plugin registration order
-- checksum: 8039a79b29ecba61457cca2d29e6ca035f6496055724fbc605436698f5f5c111
+- kind: feat
+- message: Add employee goals and check-ins after incident review
+- checksum: 380eb4f3b0cb1d5afad5384598e2bb42380b354e655ea0ed531ab305a3bdb7f4
