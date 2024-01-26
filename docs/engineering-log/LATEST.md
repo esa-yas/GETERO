@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14424
-- when: 2024-01-26T06:23:55Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 14425
+- when: 2024-01-26T07:43:15Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix soft-deleted customers appearing in search (#6424)
-- checksum: e8468f17750257043c490428cb5f01090f98a16455d78d4b49f00bd93e023562
+- kind: feat
+- message: Add employment contract storage model for multi-tenant path
+- checksum: 28c199bdc01f76bdb238a51cb09b03d35eec446063b303f27162b9b53b384882
