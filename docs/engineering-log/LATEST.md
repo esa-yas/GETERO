@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14439
-- when: 2024-01-26T20:07:08Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 14440
+- when: 2024-01-26T20:10:12Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: security
-- message: Restrict role assignment to org admins behind feature flag
-- checksum: d59564d532402dfe83b8540260f1267dc351f6113a65089d8b994418a4e1348d
+- kind: feat
+- message: Add leave request approval workflow with better error codes
+- checksum: 831f04bb70bd000e9708a6463a839c3a80bd145d6a0fcb1428e4e16fc34a0bf7
