@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14441
-- when: 2024-01-26T22:45:21Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 14442
+- when: 2024-01-26T23:26:09Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: refactor
-- message: Split HR module into attendance and leave services (#6441)
-- checksum: d4a9254642ae025fc195bd1e30d93adb2cf7df8a776f8632c73e6cc0dfa4a9f8
+- kind: chore
+- message: chore: Update React Query defaults for stale times
+- checksum: 424110a50713480beb2f6ea2d6545d3323d84d3f06e69c7878379b041435e6e2

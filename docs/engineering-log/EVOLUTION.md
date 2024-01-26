@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14441 / 37897
+Progress: 14442 / 37897
 
-- `2024-01-25T11:25:36Z` — **Grace Osei**: fix: Fix leave balance double-decrement (#6402)
 - `2024-01-25T11:51:03Z` — **Grace Osei**: Expand CRM customer search unit tests in API gateway
 - `2024-01-25T12:13:12Z` — **Grace Osei**: feat: Add exam and question bank models
 - `2024-01-25T12:55:26Z` — **Marcus Webb**: Reorganize Fastify plugin registration order in API gateway
@@ -44,3 +43,4 @@ Progress: 14441 / 37897
 - `2024-01-26T20:07:08Z` — **Hannah Lind**: Restrict role assignment to org admins behind feature flag
 - `2024-01-26T20:10:12Z` — **Grace Osei**: Add leave request approval workflow with better error codes
 - `2024-01-26T22:45:21Z` — **Leo Petrov**: Split HR module into attendance and leave services (#6441)
+- `2024-01-26T23:26:09Z` — **Noah Okonkwo**: chore: Update React Query defaults for stale times
