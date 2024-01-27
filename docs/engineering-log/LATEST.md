@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14447
-- when: 2024-01-27T13:40:46Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 14448
+- when: 2024-01-27T19:10:19Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: feat
-- message: Add certificate issuance records behind feature flag
-- checksum: 70e413b57a8bbdb1e55a427f8a7c90a98aadf47450b06ec43604212ea34d72d8
+- kind: fix
+- message: fix: Fix soft-deleted customers appearing in search for multi-tenant path
+- checksum: 5ebc55a1f2af82d47f61d7853e8fed713481f74b5480300a7407cc6c1c94eb1f

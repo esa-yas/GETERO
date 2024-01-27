@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14447 / 37897
+Progress: 14448 / 37897
 
-- `2024-01-25T16:43:45Z` — **Hannah Lind**: fix: Fix race condition in notification queue with better error codes
 - `2024-01-25T17:10:43Z` — **Riley Brooks**: perf: Batch notification inserts for burst events
 - `2024-01-25T17:15:49Z` — **Riley Brooks**: chore: Upgrade Prisma and regenerate client
 - `2024-01-25T17:31:06Z` — **Kai Nakamura**: Fix task assignee unique constraint clash
@@ -44,3 +43,4 @@ Progress: 14447 / 37897
 - `2024-01-27T10:19:51Z` — **Riley Brooks**: Document CRM pipeline stage contracts
 - `2024-01-27T10:56:47Z` — **Amira Hassan**: test: Add contract validation schema tests
 - `2024-01-27T13:40:46Z` — **Noah Okonkwo**: Add certificate issuance records behind feature flag
+- `2024-01-27T19:10:19Z` — **Elena Rossi**: fix: Fix soft-deleted customers appearing in search for multi-tenant path
