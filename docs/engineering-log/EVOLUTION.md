@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14451 / 37897
+Progress: 14452 / 37897
 
-- `2024-01-25T17:47:32Z` — **Elena Rossi**: Document CRM pipeline stage contracts with better error codes
 - `2024-01-25T18:22:52Z` — **Diego Alvarez**: Normalize list DTO mappers across modules across packages
 - `2024-01-25T19:23:32Z` — **Sofia Park**: Add project and task domain models
 - `2024-01-25T19:43:41Z` — **Leo Petrov**: Expand roadmap for education module epics behind feature flag
@@ -44,3 +43,4 @@ Progress: 14451 / 37897
 - `2024-01-27T19:14:38Z` — **Elena Rossi**: Batch notification inserts for burst events across packages
 - `2024-01-27T19:26:59Z` — **Elena Rossi**: security: Add signed URL pattern for file downloads
 - `2024-01-27T19:29:23Z` — **Elena Rossi**: Fix race condition in notification queue
+- `2024-01-27T22:46:31Z` — **Priya Nair**: docs: Add HR leave policy configuration guide
