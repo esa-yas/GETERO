@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14442
-- when: 2024-01-26T23:26:09Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 14443
+- when: 2024-01-27T01:28:42Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Update React Query defaults for stale times
-- checksum: 424110a50713480beb2f6ea2d6545d3323d84d3f06e69c7878379b041435e6e2
+- kind: feat
+- message: Add CRM customer profile model (#6443)
+- checksum: fac98b59ab8e28162212b3e77e53fa5fe7fff897bd06cae1e86f0218a492a586
