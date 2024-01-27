@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14443
-- when: 2024-01-27T01:28:42Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 14444
+- when: 2024-01-27T08:43:03Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
 - kind: feat
-- message: Add CRM customer profile model (#6443)
-- checksum: fac98b59ab8e28162212b3e77e53fa5fe7fff897bd06cae1e86f0218a492a586
+- message: Add leave request approval workflow for multi-tenant path
+- checksum: 906578b6c06d93e92c956d62c0b86b55a5a7ff3955bb24d8e2a6b891135f9d16
