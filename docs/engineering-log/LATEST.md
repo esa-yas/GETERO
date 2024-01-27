@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14446
-- when: 2024-01-27T10:56:47Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 14447
+- when: 2024-01-27T13:40:46Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add contract validation schema tests
-- checksum: 6613ac1123e08203281962036971b9486797ee83c8edb8e25066fef7507b3498
+- kind: feat
+- message: Add certificate issuance records behind feature flag
+- checksum: 70e413b57a8bbdb1e55a427f8a7c90a98aadf47450b06ec43604212ea34d72d8
