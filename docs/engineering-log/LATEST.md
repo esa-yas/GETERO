@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14459
-- when: 2024-01-28T11:13:45Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 14460
+- when: 2024-01-28T11:51:15Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: feat
-- message: Add Kanban column configuration per project in API gateway
-- checksum: 60e5f3bbae5536b5a8fe25d2a689a48780a50bfbc914874dfa1a69947a331302
+- kind: fix
+- message: Fix course enrollment capacity race for multi-tenant path
+- checksum: 149aa27c3dee389b594d683c087993c9a8179d2a6579c5acda01f8867c9af71e
