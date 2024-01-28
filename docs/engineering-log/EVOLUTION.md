@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14458 / 37897
+Progress: 14459 / 37897
 
-- `2024-01-25T20:14:49Z` — **Sofia Park**: security: Add signed URL pattern for file downloads
 - `2024-01-25T23:15:39Z` — **Theo Martin**: chore: Upgrade Prisma and regenerate client behind feature flag
 - `2024-01-25T23:25:39Z` — **Theo Martin**: Reorganize Fastify plugin registration order
 - `2024-01-26T02:07:56Z` — **Diego Alvarez**: Add employee goals and check-ins after incident review
@@ -44,3 +43,4 @@ Progress: 14458 / 37897
 - `2024-01-28T08:28:17Z` — **Kai Nakamura**: test: Add leave approval workflow tests with better error codes
 - `2024-01-28T10:18:58Z` — **Kai Nakamura**: Add time entry logging API with better error codes
 - `2024-01-28T10:22:28Z` — **Sofia Park**: fix: Fix sprint date validation when overlapping after incident review
+- `2024-01-28T11:13:45Z` — **Jonah Blake**: Add Kanban column configuration per project in API gateway
