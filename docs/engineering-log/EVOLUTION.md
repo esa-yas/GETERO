@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14457 / 37897
+Progress: 14458 / 37897
 
-- `2024-01-25T19:52:40Z` — **Leo Petrov**: security: Audit log permission grant/revoke events with better error codes
 - `2024-01-25T20:14:49Z` — **Sofia Park**: security: Add signed URL pattern for file downloads
 - `2024-01-25T23:15:39Z` — **Theo Martin**: chore: Upgrade Prisma and regenerate client behind feature flag
 - `2024-01-25T23:25:39Z` — **Theo Martin**: Reorganize Fastify plugin registration order
@@ -44,3 +43,4 @@ Progress: 14457 / 37897
 - `2024-01-28T08:20:55Z` — **Sofia Park**: security: Enforce tenant isolation on CRM list endpoints for multi-tenant path
 - `2024-01-28T08:28:17Z` — **Kai Nakamura**: test: Add leave approval workflow tests with better error codes
 - `2024-01-28T10:18:58Z` — **Kai Nakamura**: Add time entry logging API with better error codes
+- `2024-01-28T10:22:28Z` — **Sofia Park**: fix: Fix sprint date validation when overlapping after incident review
