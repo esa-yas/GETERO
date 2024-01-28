@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14460
-- when: 2024-01-28T11:51:15Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 14461
+- when: 2024-01-28T14:40:46Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix course enrollment capacity race for multi-tenant path
-- checksum: 149aa27c3dee389b594d683c087993c9a8179d2a6579c5acda01f8867c9af71e
+- kind: docs
+- message: docs: Add HR leave policy configuration guide in API gateway
+- checksum: f275d6e350e440b6b52926511d327ca2a434ffc3c94f2d3d0937b3e7bfbb1322
