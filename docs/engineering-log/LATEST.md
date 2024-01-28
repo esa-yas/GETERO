@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14461
-- when: 2024-01-28T14:40:46Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 14462
+- when: 2024-01-28T17:00:07Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
 - kind: docs
-- message: docs: Add HR leave policy configuration guide in API gateway
-- checksum: f275d6e350e440b6b52926511d327ca2a434ffc3c94f2d3d0937b3e7bfbb1322
+- message: docs: Update API docs for project time entries
+- checksum: c2c7d4122623fc44e6f6de112dd6b77f740d5554881a302a81b21a0a696b7041
