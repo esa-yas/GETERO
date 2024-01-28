@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14452
-- when: 2024-01-27T22:46:31Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 14453
+- when: 2024-01-28T03:17:07Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Add HR leave policy configuration guide
-- checksum: a8dd613e4f0a80001d747c15cc0bb28479bc64a2cb91922bca227b1c892533cf
+- kind: test
+- message: Add integration tests for lead conversion behind feature flag
+- checksum: 022eda83be78644d8d1e2eb052d462476d646d4931100901c70ca67577244f91
