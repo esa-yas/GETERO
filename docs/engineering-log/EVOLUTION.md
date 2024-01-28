@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14463 / 37897
+Progress: 14464 / 37897
 
-- `2024-01-26T06:23:55Z` — **Diego Alvarez**: Fix soft-deleted customers appearing in search (#6424)
 - `2024-01-26T07:43:15Z` — **Elena Rossi**: Add employment contract storage model for multi-tenant path
 - `2024-01-26T09:07:54Z` — **Riley Brooks**: Add integration tests for lead conversion in API gateway
 - `2024-01-26T09:30:39Z` — **Noah Okonkwo**: fix: Fix WebSocket reconnect storm on mobile networks across packages
@@ -44,3 +43,4 @@ Progress: 14463 / 37897
 - `2024-01-28T14:40:46Z` — **Diego Alvarez**: docs: Add HR leave policy configuration guide in API gateway
 - `2024-01-28T17:00:07Z` — **Leo Petrov**: docs: Update API docs for project time entries
 - `2024-01-28T20:38:33Z` — **Hannah Lind**: Fix race condition in notification queue
+- `2024-01-28T22:07:48Z` — **Hannah Lind**: Add course enrollment integration coverage (#6464)
