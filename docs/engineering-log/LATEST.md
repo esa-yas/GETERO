@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14472
-- when: 2024-01-29T12:45:33Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 14473
+- when: 2024-01-29T13:13:21Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: feat
-- message: Add skills taxonomy and employee skills for multi-tenant path
-- checksum: fe7bf9277f70600311504df2ffd650334f49293c60191093206398d2bdafcdb4
+- kind: docs
+- message: Document CRM pipeline stage contracts behind feature flag
+- checksum: f30e51d735f5f097c59b07d57e103e25f10f3ff32b70c24c6f9f5479c09f689b
