@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14477
-- when: 2024-01-29T16:33:50Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 14478
+- when: 2024-01-29T16:49:20Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: test
-- message: Add project kanban move regression tests for multi-tenant path
-- checksum: a1ed5b316d15a42561c4d425891170c20e4399bbf5c1c707e72bee5607fe988b
+- kind: chore
+- message: Upgrade Prisma and regenerate client behind feature flag
+- checksum: 35f0fa465c918ee376865bd63274f6c247dc078563d8dd72c7d713215033d9de
