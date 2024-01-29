@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14482
-- when: 2024-01-29T18:48:14Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 14483
+- when: 2024-01-29T18:55:32Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: perf
-- message: Add covering indexes for task board queries with better error codes
-- checksum: e3e79980ad68d9013b2cea02bc85feffadabfd310c1301b4e53e360d6f404570
+- kind: feat
+- message: feat: Add exam and question bank models
+- checksum: 4ae298e8422931089ac61e76b54227a529bb54608b5bac881a910c68ed02e83f
