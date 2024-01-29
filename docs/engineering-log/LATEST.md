@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14480
-- when: 2024-01-29T17:17:08Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 14481
+- when: 2024-01-29T17:35:45Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix attendance timezone boundary with better error codes
-- checksum: 20a6a10e91ffea2a07bbb587de8fa0daa19dc874693b02001875552d4e9d00b0
+- kind: perf
+- message: perf: Cache dashboard KPI partial aggregates after incident review
+- checksum: 07da326e459c53a38e9cfdccc672b4911218ceea78d29c6ef8211cec3542bcc3
