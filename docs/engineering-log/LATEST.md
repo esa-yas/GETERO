@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14473
-- when: 2024-01-29T13:13:21Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 14474
+- when: 2024-01-29T13:40:34Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: docs
-- message: Document CRM pipeline stage contracts behind feature flag
-- checksum: f30e51d735f5f097c59b07d57e103e25f10f3ff32b70c24c6f9f5479c09f689b
+- kind: chore
+- message: chore: Upgrade Prisma and regenerate client
+- checksum: 6476cd845d037f44206e63591bd49b67ed96c3d97b9b6a4d01a4d9a96da487ac
