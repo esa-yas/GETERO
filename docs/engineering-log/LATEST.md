@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14479
-- when: 2024-01-29T16:54:25Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 14480
+- when: 2024-01-29T17:17:08Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Refactor CRM repositories for tenant scoping for multi-tenant path
-- checksum: 5a53ff0bd0c4d49c6b014d29aea03afbd3e60b3118da5cdd8be93fb1b11bff73
+- kind: fix
+- message: fix: Fix attendance timezone boundary with better error codes
+- checksum: 20a6a10e91ffea2a07bbb587de8fa0daa19dc874693b02001875552d4e9d00b0

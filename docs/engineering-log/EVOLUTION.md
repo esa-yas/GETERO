@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14479 / 37897
+Progress: 14480 / 37897
 
-- `2024-01-26T20:10:12Z` — **Grace Osei**: Add leave request approval workflow with better error codes
 - `2024-01-26T22:45:21Z` — **Leo Petrov**: Split HR module into attendance and leave services (#6441)
 - `2024-01-26T23:26:09Z` — **Noah Okonkwo**: chore: Update React Query defaults for stale times
 - `2024-01-27T01:28:42Z` — **Leo Petrov**: Add CRM customer profile model (#6443)
@@ -44,3 +43,4 @@ Progress: 14479 / 37897
 - `2024-01-29T16:33:50Z` — **Theo Martin**: Add project kanban move regression tests for multi-tenant path
 - `2024-01-29T16:49:20Z` — **Noah Okonkwo**: Upgrade Prisma and regenerate client behind feature flag
 - `2024-01-29T16:54:25Z` — **Leo Petrov**: refactor: Refactor CRM repositories for tenant scoping for multi-tenant path
+- `2024-01-29T17:17:08Z` — **Priya Nair**: fix: Fix attendance timezone boundary with better error codes
