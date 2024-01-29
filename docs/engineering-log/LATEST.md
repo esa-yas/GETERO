@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14478
-- when: 2024-01-29T16:49:20Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 14479
+- when: 2024-01-29T16:54:25Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: chore
-- message: Upgrade Prisma and regenerate client behind feature flag
-- checksum: 35f0fa465c918ee376865bd63274f6c247dc078563d8dd72c7d713215033d9de
+- kind: refactor
+- message: refactor: Refactor CRM repositories for tenant scoping for multi-tenant path
+- checksum: 5a53ff0bd0c4d49c6b014d29aea03afbd3e60b3118da5cdd8be93fb1b11bff73
