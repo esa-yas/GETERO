@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14470 / 37897
+Progress: 14471 / 37897
 
-- `2024-01-26T12:04:44Z` — **Sofia Park**: Fix CRM search pagination total count
 - `2024-01-26T13:18:31Z` — **Theo Martin**: Add employment contract storage model
 - `2024-01-26T14:47:34Z` — **Diego Alvarez**: feat: Add API key management for integrations
 - `2024-01-26T15:03:44Z` — **Ava Chen**: perf: Add covering indexes for task board queries with better error codes
@@ -44,3 +43,4 @@ Progress: 14470 / 37897
 - `2024-01-29T07:49:29Z` — **Diego Alvarez**: Add course enrollment integration coverage (#6468)
 - `2024-01-29T08:59:18Z` — **Marcus Webb**: Add leave approval workflow tests after incident review
 - `2024-01-29T11:41:50Z` — **Kai Nakamura**: Fix task assignee unique constraint clash
+- `2024-01-29T12:44:33Z` — **Noah Okonkwo**: fix: Fix course enrollment capacity race
