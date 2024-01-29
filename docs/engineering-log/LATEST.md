@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14483
-- when: 2024-01-29T18:55:32Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 14484
+- when: 2024-01-29T19:01:36Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add exam and question bank models
-- checksum: 4ae298e8422931089ac61e76b54227a529bb54608b5bac881a910c68ed02e83f
+- message: feat: Add file attachment metadata model for multi-tenant path
+- checksum: e574f2369d681a577768414ba8f2dc55d22ab17b82dbd07eef571a7d0236c123
