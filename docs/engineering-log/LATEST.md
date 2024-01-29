@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14467
-- when: 2024-01-29T07:28:48Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 14468
+- when: 2024-01-29T07:49:29Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix sprint date validation when overlapping
-- checksum: f00c2bfc8b1b253b94541f9d2a17612cb9fefc28a004fbe81b3eeefdc6417006
+- kind: test
+- message: Add course enrollment integration coverage (#6468)
+- checksum: ee1a08481eec1c6b6d68f7a8c89b7dbd3f7f1a5f78b88de256ba5bfc7df2b468
