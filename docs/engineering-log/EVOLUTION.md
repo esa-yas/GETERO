@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14474 / 37897
+Progress: 14475 / 37897
 
-- `2024-01-26T16:28:56Z` — **Theo Martin**: feat: Add Kanban column configuration per project across packages
 - `2024-01-26T17:09:25Z` — **Leo Petrov**: Upgrade Prisma and regenerate client
 - `2024-01-26T19:02:19Z` — **Kai Nakamura**: Reorganize Fastify plugin registration order with better error codes
 - `2024-01-26T19:08:09Z` — **Hannah Lind**: Add contract validation schema tests
@@ -44,3 +43,4 @@ Progress: 14474 / 37897
 - `2024-01-29T12:45:33Z` — **Elena Rossi**: Add skills taxonomy and employee skills for multi-tenant path
 - `2024-01-29T13:13:21Z` — **Diego Alvarez**: Document CRM pipeline stage contracts behind feature flag
 - `2024-01-29T13:40:34Z` — **Riley Brooks**: chore: Upgrade Prisma and regenerate client
+- `2024-01-29T13:56:07Z` — **Kai Nakamura**: fix: Fix race condition in notification queue
