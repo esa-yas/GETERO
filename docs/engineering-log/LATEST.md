@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14469
-- when: 2024-01-29T08:59:18Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 14470
+- when: 2024-01-29T11:41:50Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: test
-- message: Add leave approval workflow tests after incident review
-- checksum: fa00b9bfbfe3266038159a5e2089150767fc9bc2184a69e4f839045d699602e7
+- kind: fix
+- message: Fix task assignee unique constraint clash
+- checksum: 27fedfe3412d269f5a3e8214121d7fe75c95ea48329c420703e6ee5a059a64aa
