@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14486 / 37897
+Progress: 14487 / 37897
 
-- `2024-01-27T13:40:46Z` — **Noah Okonkwo**: Add certificate issuance records behind feature flag
 - `2024-01-27T19:10:19Z` — **Elena Rossi**: fix: Fix soft-deleted customers appearing in search for multi-tenant path
 - `2024-01-27T19:14:38Z` — **Elena Rossi**: Batch notification inserts for burst events across packages
 - `2024-01-27T19:26:59Z` — **Elena Rossi**: security: Add signed URL pattern for file downloads
@@ -44,3 +43,4 @@ Progress: 14486 / 37897
 - `2024-01-29T19:01:36Z` — **Priya Nair**: feat: Add file attachment metadata model for multi-tenant path
 - `2024-01-29T19:48:20Z` — **Riley Brooks**: fix: Fix race condition in notification queue with better error codes
 - `2024-01-29T20:20:50Z` — **Kai Nakamura**: Add webhook endpoint registration with better error codes
+- `2024-01-29T21:18:47Z` — **Elena Rossi**: feat: Add instructor dashboard aggregate queries across packages

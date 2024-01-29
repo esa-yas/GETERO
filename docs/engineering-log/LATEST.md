@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14486
-- when: 2024-01-29T20:20:50Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 14487
+- when: 2024-01-29T21:18:47Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
 - kind: feat
-- message: Add webhook endpoint registration with better error codes
-- checksum: adc921f2c80d3be64ec421fa9481a63df8be34243c6eea9ac0dc96294e27008a
+- message: feat: Add instructor dashboard aggregate queries across packages
+- checksum: 0d9b1ccd60bb35227d19e42dcf62b3a1a31790b61f4c3aadb48f7e6f7dc1e941
