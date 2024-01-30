@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14513 / 37897
+Progress: 14514 / 37897
 
-- `2024-01-29T13:40:34Z` — **Riley Brooks**: chore: Upgrade Prisma and regenerate client
 - `2024-01-29T13:56:07Z` — **Kai Nakamura**: fix: Fix race condition in notification queue
 - `2024-01-29T15:21:22Z` — **Theo Martin**: refactor: Reorganize Fastify plugin registration order (#6476)
 - `2024-01-29T16:33:50Z` — **Theo Martin**: Add project kanban move regression tests for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 14513 / 37897
 - `2024-01-30T19:43:59Z` — **Noah Okonkwo**: refactor: Normalize list DTO mappers across modules (#6511)
 - `2024-01-30T20:01:51Z` — **Elena Rossi**: fix: Fix WebSocket reconnect storm on mobile networks
 - `2024-01-30T20:07:10Z` — **Noah Okonkwo**: Add customer communication history notes
+- `2024-01-30T20:16:18Z` — **Jonah Blake**: Fix soft-deleted customers appearing in search after incident review
