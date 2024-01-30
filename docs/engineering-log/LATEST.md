@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14496
-- when: 2024-01-30T12:45:01Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 14497
+- when: 2024-01-30T13:14:05Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: security
-- message: security: Add signed URL pattern for file downloads
-- checksum: 9a2e1a47388dd7749e9764176f39953f5af86c33e4c1f5f08dc1637cb3db485b
+- kind: refactor
+- message: refactor: Refactor CRM repositories for tenant scoping
+- checksum: baf44659eead60efb8e182520ea18aa21719e68a00a447085d9c46d6580f51f3
