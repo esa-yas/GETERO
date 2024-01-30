@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14494
-- when: 2024-01-30T11:48:20Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 14495
+- when: 2024-01-30T12:23:17Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: docs
-- message: Add HR leave policy configuration guide across packages
-- checksum: cdb007bc19afa161bd110b18a57dd7358a8a84d0c292e6a6b44945c51702ccd6
+- kind: feat
+- message: feat: Add customer communication history notes (#6495)
+- checksum: 22c8ac6f5d28c7defa444fbd4706a232bfb3f16bdf04a3df0ad287c8161f8cc9
