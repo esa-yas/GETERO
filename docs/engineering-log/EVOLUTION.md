@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14507 / 37897
+Progress: 14508 / 37897
 
-- `2024-01-29T07:49:29Z` — **Diego Alvarez**: Add course enrollment integration coverage (#6468)
 - `2024-01-29T08:59:18Z` — **Marcus Webb**: Add leave approval workflow tests after incident review
 - `2024-01-29T11:41:50Z` — **Kai Nakamura**: Fix task assignee unique constraint clash
 - `2024-01-29T12:44:33Z` — **Noah Okonkwo**: fix: Fix course enrollment capacity race
@@ -44,3 +43,4 @@ Progress: 14507 / 37897
 - `2024-01-30T16:39:02Z` — **Noah Okonkwo**: Refactor CRM repositories for tenant scoping after incident review
 - `2024-01-30T17:29:14Z` — **Sofia Park**: chore: Update React Query defaults for stale times for multi-tenant path
 - `2024-01-30T17:36:44Z` — **Sofia Park**: Add customer communication history notes
+- `2024-01-30T18:27:16Z` — **Hannah Lind**: Enforce tenant isolation on CRM list endpoints after incident review
