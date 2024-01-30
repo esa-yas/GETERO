@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14491
-- when: 2024-01-30T08:48:23Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 14492
+- when: 2024-01-30T09:47:47Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: perf
-- message: Cache dashboard KPI partial aggregates
-- checksum: 2505ddbdb020a0c49d49fff312c42e8a2e8d0c271ed01c540ce55eae54ad062d
+- kind: docs
+- message: docs: Document CRM pipeline stage contracts behind feature flag
+- checksum: 21fca2005f03ac9327f7d6ef196d0c18e53711cc39ab1ffd4b86dcd3b73a289d
