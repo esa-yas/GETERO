@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14487
-- when: 2024-01-29T21:18:47Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 14488
+- when: 2024-01-30T03:47:52Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add instructor dashboard aggregate queries across packages
-- checksum: 0d9b1ccd60bb35227d19e42dcf62b3a1a31790b61f4c3aadb48f7e6f7dc1e941
+- kind: refactor
+- message: Split HR module into attendance and leave services across packages
+- checksum: d5e3e7acfe1592c070808380deb4956bd4afc34068dbe7df489b798d1c6e7767
