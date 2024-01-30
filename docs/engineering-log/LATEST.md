@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14488
-- when: 2024-01-30T03:47:52Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 14489
+- when: 2024-01-30T05:46:52Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: refactor
-- message: Split HR module into attendance and leave services across packages
-- checksum: d5e3e7acfe1592c070808380deb4956bd4afc34068dbe7df489b798d1c6e7767
+- kind: feat
+- message: feat: Add CRM customer profile model with better error codes
+- checksum: 36649e2872f68123f1108d6aa4e6e179ad94f7f8ebb3b031ce6a73853c9bde49
