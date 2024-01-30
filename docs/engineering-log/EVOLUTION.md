@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14498 / 37897
+Progress: 14499 / 37897
 
-- `2024-01-28T11:13:45Z` — **Jonah Blake**: Add Kanban column configuration per project in API gateway
 - `2024-01-28T11:51:15Z` — **Noah Okonkwo**: Fix course enrollment capacity race for multi-tenant path
 - `2024-01-28T14:40:46Z` — **Diego Alvarez**: docs: Add HR leave policy configuration guide in API gateway
 - `2024-01-28T17:00:07Z` — **Leo Petrov**: docs: Update API docs for project time entries
@@ -44,3 +43,4 @@ Progress: 14498 / 37897
 - `2024-01-30T12:45:01Z` — **Leo Petrov**: security: Add signed URL pattern for file downloads
 - `2024-01-30T13:14:05Z` — **Theo Martin**: refactor: Refactor CRM repositories for tenant scoping
 - `2024-01-30T13:19:05Z` — **Theo Martin**: refactor: Extract project permission checks shared helper behind feature flag
+- `2024-01-30T13:32:41Z` — **Riley Brooks**: fix: Fix pipeline stage reorder off-by-one in API gateway

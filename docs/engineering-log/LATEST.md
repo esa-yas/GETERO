@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14498
-- when: 2024-01-30T13:19:05Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 14499
+- when: 2024-01-30T13:32:41Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Extract project permission checks shared helper behind feature flag
-- checksum: a4b560afcc52176f18feb0233d0fee1c1c8861706acedf01a2932495d18ffdbd
+- kind: fix
+- message: fix: Fix pipeline stage reorder off-by-one in API gateway
+- checksum: dae9f1d3a77210ccabca1c6b19551a5042b6146c789de238aab9d9e74fdbf3e4
