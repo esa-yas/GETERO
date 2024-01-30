@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14493 / 37897
+Progress: 14494 / 37897
 
-- `2024-01-28T04:20:07Z` — **Sofia Park**: feat: Add learning path composition for multi-tenant path
 - `2024-01-28T08:20:55Z` — **Sofia Park**: security: Enforce tenant isolation on CRM list endpoints for multi-tenant path
 - `2024-01-28T08:28:17Z` — **Kai Nakamura**: test: Add leave approval workflow tests with better error codes
 - `2024-01-28T10:18:58Z` — **Kai Nakamura**: Add time entry logging API with better error codes
@@ -44,3 +43,4 @@ Progress: 14493 / 37897
 - `2024-01-30T08:48:23Z` — **Priya Nair**: Cache dashboard KPI partial aggregates
 - `2024-01-30T09:47:47Z` — **Kai Nakamura**: docs: Document CRM pipeline stage contracts behind feature flag
 - `2024-01-30T11:29:12Z` — **Jonah Blake**: Fix WebSocket reconnect storm on mobile networks
+- `2024-01-30T11:48:20Z` — **Jonah Blake**: Add HR leave policy configuration guide across packages
