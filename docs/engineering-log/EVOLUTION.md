@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14509 / 37897
+Progress: 14510 / 37897
 
-- `2024-01-29T11:41:50Z` — **Kai Nakamura**: Fix task assignee unique constraint clash
 - `2024-01-29T12:44:33Z` — **Noah Okonkwo**: fix: Fix course enrollment capacity race
 - `2024-01-29T12:45:33Z` — **Elena Rossi**: Add skills taxonomy and employee skills for multi-tenant path
 - `2024-01-29T13:13:21Z` — **Diego Alvarez**: Document CRM pipeline stage contracts behind feature flag
@@ -44,3 +43,4 @@ Progress: 14509 / 37897
 - `2024-01-30T17:36:44Z` — **Sofia Park**: Add customer communication history notes
 - `2024-01-30T18:27:16Z` — **Hannah Lind**: Enforce tenant isolation on CRM list endpoints after incident review
 - `2024-01-30T18:29:08Z` — **Leo Petrov**: Add employee profile linked to users with better error codes
+- `2024-01-30T19:39:44Z` — **Riley Brooks**: Fix task assignee unique constraint clash (#6510)

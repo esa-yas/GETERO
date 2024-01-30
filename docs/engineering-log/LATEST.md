@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14509
-- when: 2024-01-30T18:29:08Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 14510
+- when: 2024-01-30T19:39:44Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: feat
-- message: Add employee profile linked to users with better error codes
-- checksum: 2a82e98526ea459b238969e6b3f90f3fe8e7dcbb9f333a656aad630f6fd9ac0e
+- kind: fix
+- message: Fix task assignee unique constraint clash (#6510)
+- checksum: 59b5c415e4190e3b697f1585c969ffdd5dbe307987b2f1d076f55cbb712785f2
