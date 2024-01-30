@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14508
-- when: 2024-01-30T18:27:16Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 14509
+- when: 2024-01-30T18:29:08Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: security
-- message: Enforce tenant isolation on CRM list endpoints after incident review
-- checksum: f419d597ab4fc5b6ea29d472ea658683bb5411ff55346b2a5166a85969b9415b
+- kind: feat
+- message: Add employee profile linked to users with better error codes
+- checksum: 2a82e98526ea459b238969e6b3f90f3fe8e7dcbb9f333a656aad630f6fd9ac0e
