@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14489 / 37897
+Progress: 14490 / 37897
 
-- `2024-01-27T19:26:59Z` — **Elena Rossi**: security: Add signed URL pattern for file downloads
 - `2024-01-27T19:29:23Z` — **Elena Rossi**: Fix race condition in notification queue
 - `2024-01-27T22:46:31Z` — **Priya Nair**: docs: Add HR leave policy configuration guide
 - `2024-01-28T03:17:07Z` — **Theo Martin**: Add integration tests for lead conversion behind feature flag
@@ -44,3 +43,4 @@ Progress: 14489 / 37897
 - `2024-01-29T21:18:47Z` — **Elena Rossi**: feat: Add instructor dashboard aggregate queries across packages
 - `2024-01-30T03:47:52Z` — **Priya Nair**: Split HR module into attendance and leave services across packages
 - `2024-01-30T05:46:52Z` — **Amira Hassan**: feat: Add CRM customer profile model with better error codes
+- `2024-01-30T05:58:26Z` — **Elena Rossi**: fix: Fix course enrollment capacity race
