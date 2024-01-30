@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14499 / 37897
+Progress: 14500 / 37897
 
-- `2024-01-28T11:51:15Z` — **Noah Okonkwo**: Fix course enrollment capacity race for multi-tenant path
 - `2024-01-28T14:40:46Z` — **Diego Alvarez**: docs: Add HR leave policy configuration guide in API gateway
 - `2024-01-28T17:00:07Z` — **Leo Petrov**: docs: Update API docs for project time entries
 - `2024-01-28T20:38:33Z` — **Hannah Lind**: Fix race condition in notification queue
@@ -44,3 +43,4 @@ Progress: 14499 / 37897
 - `2024-01-30T13:14:05Z` — **Theo Martin**: refactor: Refactor CRM repositories for tenant scoping
 - `2024-01-30T13:19:05Z` — **Theo Martin**: refactor: Extract project permission checks shared helper behind feature flag
 - `2024-01-30T13:32:41Z` — **Riley Brooks**: fix: Fix pipeline stage reorder off-by-one in API gateway
+- `2024-01-30T14:03:04Z` — **Noah Okonkwo**: feat: Add task comments and mentions after incident review

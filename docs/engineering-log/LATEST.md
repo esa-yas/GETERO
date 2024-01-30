@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14499
-- when: 2024-01-30T13:32:41Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 14500
+- when: 2024-01-30T14:03:04Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix pipeline stage reorder off-by-one in API gateway
-- checksum: dae9f1d3a77210ccabca1c6b19551a5042b6146c789de238aab9d9e74fdbf3e4
+- kind: feat
+- message: feat: Add task comments and mentions after incident review
+- checksum: de2c65e1028fa25ff87224a5472c5632a0d315503b0206c2fb519ae782fa3917
