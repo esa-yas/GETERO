@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14541 / 37897
+Progress: 14542 / 37897
 
-- `2024-01-30T14:38:48Z` — **Ava Chen**: chore: Refresh seed data for demo organization with better error codes
 - `2024-01-30T15:43:50Z` — **Theo Martin**: Fix sprint date validation when overlapping across packages
 - `2024-01-30T15:54:12Z` — **Amira Hassan**: Fix course enrollment capacity race with better error codes
 - `2024-01-30T16:39:02Z` — **Noah Okonkwo**: Refactor CRM repositories for tenant scoping after incident review
@@ -44,3 +43,4 @@ Progress: 14541 / 37897
 - `2024-01-31T13:50:13Z` — **Jonah Blake**: Add employee profile linked to users
 - `2024-01-31T14:32:14Z` — **Jonah Blake**: fix: Fix WebSocket reconnect storm on mobile networks in API gateway
 - `2024-01-31T15:18:31Z` — **Jonah Blake**: Fix soft-deleted customers appearing in search
+- `2024-01-31T15:57:50Z` — **Riley Brooks**: feat: Add certificate issuance records behind feature flag
