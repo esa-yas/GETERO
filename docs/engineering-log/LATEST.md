@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14544
-- when: 2024-01-31T16:13:37Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 14545
+- when: 2024-01-31T16:49:56Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Add covering indexes for task board queries with better error codes
-- checksum: 296155f8acb9ce5e06b26555353ad4bbd42ed5f7e80a85385ab54ef23276f8ca
+- kind: refactor
+- message: refactor: Normalize list DTO mappers across modules
+- checksum: 01bdd58c64b0c28fc450f7effcc3c69c0f32b3926ddc032aa8f099b881cf5b8f
