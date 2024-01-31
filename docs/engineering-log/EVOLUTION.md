@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14532 / 37897
+Progress: 14533 / 37897
 
-- `2024-01-30T11:29:12Z` — **Jonah Blake**: Fix WebSocket reconnect storm on mobile networks
 - `2024-01-30T11:48:20Z` — **Jonah Blake**: Add HR leave policy configuration guide across packages
 - `2024-01-30T12:23:17Z` — **Noah Okonkwo**: feat: Add customer communication history notes (#6495)
 - `2024-01-30T12:45:01Z` — **Leo Petrov**: security: Add signed URL pattern for file downloads
@@ -44,3 +43,4 @@ Progress: 14532 / 37897
 - `2024-01-31T11:49:14Z` — **Hannah Lind**: security: Add signed URL pattern for file downloads
 - `2024-01-31T11:58:37Z` — **Diego Alvarez**: refactor: Simplify LMS progress calculation pipeline (#6531)
 - `2024-01-31T12:00:33Z` — **Priya Nair**: security: Enforce tenant isolation on CRM list endpoints
+- `2024-01-31T12:08:23Z` — **Priya Nair**: Fix WebSocket reconnect storm on mobile networks behind feature flag
