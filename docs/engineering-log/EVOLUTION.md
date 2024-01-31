@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14547 / 37897
+Progress: 14548 / 37897
 
-- `2024-01-30T18:27:16Z` — **Hannah Lind**: Enforce tenant isolation on CRM list endpoints after incident review
 - `2024-01-30T18:29:08Z` — **Leo Petrov**: Add employee profile linked to users with better error codes
 - `2024-01-30T19:39:44Z` — **Riley Brooks**: Fix task assignee unique constraint clash (#6510)
 - `2024-01-30T19:43:59Z` — **Noah Okonkwo**: refactor: Normalize list DTO mappers across modules (#6511)
@@ -44,3 +43,4 @@ Progress: 14547 / 37897
 - `2024-01-31T16:49:56Z` — **Theo Martin**: refactor: Normalize list DTO mappers across modules
 - `2024-01-31T17:03:34Z` — **Leo Petrov**: Improve database indexing strategy for CRM
 - `2024-01-31T17:04:06Z` — **Hannah Lind**: Refresh seed data for demo organization (#6547)
+- `2024-01-31T17:43:41Z` — **Grace Osei**: fix: Fix soft-deleted customers appearing in search
