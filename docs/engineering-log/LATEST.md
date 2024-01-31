@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14530
-- when: 2024-01-31T11:49:14Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 14531
+- when: 2024-01-31T11:58:37Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: security
-- message: security: Add signed URL pattern for file downloads
-- checksum: e72218955e1e40af6856083220e0f20532e5711594245211dc586cec596a286a
+- kind: refactor
+- message: refactor: Simplify LMS progress calculation pipeline (#6531)
+- checksum: 4bf0f8008862d21f0bd6a80fdd0004de6f26786894c65776b177e8c4b5dd5da8

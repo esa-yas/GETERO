@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14530 / 37897
+Progress: 14531 / 37897
 
-- `2024-01-30T08:48:23Z` — **Priya Nair**: Cache dashboard KPI partial aggregates
 - `2024-01-30T09:47:47Z` — **Kai Nakamura**: docs: Document CRM pipeline stage contracts behind feature flag
 - `2024-01-30T11:29:12Z` — **Jonah Blake**: Fix WebSocket reconnect storm on mobile networks
 - `2024-01-30T11:48:20Z` — **Jonah Blake**: Add HR leave policy configuration guide across packages
@@ -44,3 +43,4 @@ Progress: 14530 / 37897
 - `2024-01-31T09:39:14Z` — **Diego Alvarez**: perf: Batch notification inserts for burst events
 - `2024-01-31T10:04:36Z` — **Grace Osei**: feat: Add milestone tracking for projects (#6529)
 - `2024-01-31T11:49:14Z` — **Hannah Lind**: security: Add signed URL pattern for file downloads
+- `2024-01-31T11:58:37Z` — **Diego Alvarez**: refactor: Simplify LMS progress calculation pipeline (#6531)
