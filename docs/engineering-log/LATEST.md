@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14524
-- when: 2024-01-31T07:35:06Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 14525
+- when: 2024-01-31T07:56:14Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Extract project permission checks shared helper (#6524)
-- checksum: a433767fd13fd8a72becb69a893bc32767f14f51862c33f6d477a7e26889a7ba
+- kind: security
+- message: Restrict role assignment to org admins across packages
+- checksum: 129ebc855c89a69e8b106411cdb7b066088e7155af2cbff8bdb6e78288540edd

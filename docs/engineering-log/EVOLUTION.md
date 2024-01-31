@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14524 / 37897
+Progress: 14525 / 37897
 
-- `2024-01-29T19:48:20Z` — **Riley Brooks**: fix: Fix race condition in notification queue with better error codes
 - `2024-01-29T20:20:50Z` — **Kai Nakamura**: Add webhook endpoint registration with better error codes
 - `2024-01-29T21:18:47Z` — **Elena Rossi**: feat: Add instructor dashboard aggregate queries across packages
 - `2024-01-30T03:47:52Z` — **Priya Nair**: Split HR module into attendance and leave services across packages
@@ -44,3 +43,4 @@ Progress: 14524 / 37897
 - `2024-01-31T05:22:34Z` — **Sofia Park**: Fix exam attempt score rounding (#6522)
 - `2024-01-31T06:35:52Z` — **Riley Brooks**: feat: Add Kanban column configuration per project across packages
 - `2024-01-31T07:35:06Z` — **Elena Rossi**: refactor: Extract project permission checks shared helper (#6524)
+- `2024-01-31T07:56:14Z` — **Jonah Blake**: Restrict role assignment to org admins across packages
