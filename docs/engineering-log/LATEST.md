@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14556
-- when: 2024-01-31T20:13:40Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 14557
+- when: 2024-01-31T21:58:40Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Normalize list DTO mappers across modules with better error codes
-- checksum: 50bcc288e85442d9b995ffa09b7e57a7cc1fbe640130a4aea7e3e2c582a43ea7
+- kind: security
+- message: security: Restrict role assignment to org admins (#6557)
+- checksum: 22a2584c1c03a7b5d03798f105f2b62f855eb5f087c7a64d62457f0aea2a4ea2
