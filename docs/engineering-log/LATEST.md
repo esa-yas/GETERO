@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14521
-- when: 2024-01-31T02:43:28Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 14522
+- when: 2024-01-31T05:22:34Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Update API docs for project time entries in API gateway
-- checksum: b650093a63ae53ee83e89038b9c6e4511800e9e584866bc9d8c1756f3882cb2e
+- kind: fix
+- message: Fix exam attempt score rounding (#6522)
+- checksum: a5156a46c1aafb0ba300bb254f23ec7605c6a183e05a84ab16bcd27c8fe4b192
