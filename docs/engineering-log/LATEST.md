@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14540
-- when: 2024-01-31T14:32:14Z
+- commit_index: 14541
+- when: 2024-01-31T15:18:31Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
 - kind: fix
-- message: fix: Fix WebSocket reconnect storm on mobile networks in API gateway
-- checksum: bc052543882009496560dab806970aee079c498a0a0c6d84b06829b7736af471
+- message: Fix soft-deleted customers appearing in search
+- checksum: dadce5acedc71fde08ac65a7bc92adf22ad149955e19fb66834241b9844cc700

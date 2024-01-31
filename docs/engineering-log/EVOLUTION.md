@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14540 / 37897
+Progress: 14541 / 37897
 
-- `2024-01-30T14:11:42Z` — **Sofia Park**: Expand CRM customer search unit tests after incident review
 - `2024-01-30T14:38:48Z` — **Ava Chen**: chore: Refresh seed data for demo organization with better error codes
 - `2024-01-30T15:43:50Z` — **Theo Martin**: Fix sprint date validation when overlapping across packages
 - `2024-01-30T15:54:12Z` — **Amira Hassan**: Fix course enrollment capacity race with better error codes
@@ -44,3 +43,4 @@ Progress: 14540 / 37897
 - `2024-01-31T13:45:43Z` — **Diego Alvarez**: docs: Update API docs for project time entries across packages
 - `2024-01-31T13:50:13Z` — **Jonah Blake**: Add employee profile linked to users
 - `2024-01-31T14:32:14Z` — **Jonah Blake**: fix: Fix WebSocket reconnect storm on mobile networks in API gateway
+- `2024-01-31T15:18:31Z` — **Jonah Blake**: Fix soft-deleted customers appearing in search
