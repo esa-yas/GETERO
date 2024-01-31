@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14538
-- when: 2024-01-31T13:45:43Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 14539
+- when: 2024-01-31T13:50:13Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Update API docs for project time entries across packages
-- checksum: da9757967078f45ad0cbb7510c7b13efc86fc24cbace560fa6781dc3d727df65
+- kind: feat
+- message: Add employee profile linked to users
+- checksum: cdb5a3d26eb9ffafacdb7c8eb6a16e29444a61da6cdb99d6d11fc2543958ea99
