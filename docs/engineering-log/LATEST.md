@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14542
-- when: 2024-01-31T15:57:50Z
+- commit_index: 14543
+- when: 2024-01-31T16:13:14Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add certificate issuance records behind feature flag
-- checksum: 723646eb049fc00595a27ee04fd74cb56b327485887d797d33aa51874ffeba36
+- kind: fix
+- message: Fix leave balance double-decrement behind feature flag
+- checksum: a5aeb2b7ed4ae96f6599371b4b38a60c799f7c4c6127a564c05052627285be75
