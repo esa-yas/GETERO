@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14548
-- when: 2024-01-31T17:43:41Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 14549
+- when: 2024-01-31T18:06:38Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix soft-deleted customers appearing in search
-- checksum: b8ebd99bdd515a96f9594e7071e82614dc0c58bbc3e00907080ecb5afd7de527
+- kind: test
+- message: Add course enrollment integration coverage
+- checksum: e0be4521aa32c61b6e6dcffa52406683657be9028e0cc49522f3ed4156c9c69e
