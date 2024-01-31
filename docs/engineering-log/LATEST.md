@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14518
-- when: 2024-01-31T02:14:13Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 14519
+- when: 2024-01-31T02:20:07Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: security
-- message: security: Validate webhook secret length requirements
-- checksum: 3763e281635d7c2f41733ca284f7728c3d7f4f8546ff2ace35bf2144e9075f61
+- kind: feat
+- message: Add skills taxonomy and employee skills across packages
+- checksum: c6d2503936c727675633189ee2e96620c99271309292ce8b5cad0b856f2885c1
