@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14528 / 37897
+Progress: 14529 / 37897
 
-- `2024-01-30T05:46:52Z` — **Amira Hassan**: feat: Add CRM customer profile model with better error codes
 - `2024-01-30T05:58:26Z` — **Elena Rossi**: fix: Fix course enrollment capacity race
 - `2024-01-30T08:48:23Z` — **Priya Nair**: Cache dashboard KPI partial aggregates
 - `2024-01-30T09:47:47Z` — **Kai Nakamura**: docs: Document CRM pipeline stage contracts behind feature flag
@@ -44,3 +43,4 @@ Progress: 14528 / 37897
 - `2024-01-31T08:46:18Z` — **Marcus Webb**: chore: Refresh seed data for demo organization for multi-tenant path
 - `2024-01-31T09:00:18Z` — **Leo Petrov**: test: Add course enrollment integration coverage
 - `2024-01-31T09:39:14Z` — **Diego Alvarez**: perf: Batch notification inserts for burst events
+- `2024-01-31T10:04:36Z` — **Grace Osei**: feat: Add milestone tracking for projects (#6529)

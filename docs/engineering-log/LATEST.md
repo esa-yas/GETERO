@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14528
-- when: 2024-01-31T09:39:14Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 14529
+- when: 2024-01-31T10:04:36Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Batch notification inserts for burst events
-- checksum: caa4104a52c441b00943ea74080f4852e2adc70c4d6ebc594a5f62cb0c6de27f
+- kind: feat
+- message: feat: Add milestone tracking for projects (#6529)
+- checksum: 951399f5cd1804fe1bf1ea3c81053e8ca2e4474b3bc4e1a2db02c1cddd5830e0
