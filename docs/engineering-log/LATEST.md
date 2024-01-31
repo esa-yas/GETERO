@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14525
-- when: 2024-01-31T07:56:14Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 14526
+- when: 2024-01-31T08:46:18Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: security
-- message: Restrict role assignment to org admins across packages
-- checksum: 129ebc855c89a69e8b106411cdb7b066088e7155af2cbff8bdb6e78288540edd
+- kind: chore
+- message: chore: Refresh seed data for demo organization for multi-tenant path
+- checksum: 7145104bf9d05b604fab94197f221626e5516e99f9dd494f6e6747750e734631
