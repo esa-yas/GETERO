@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14534
-- when: 2024-01-31T12:17:31Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 14535
+- when: 2024-01-31T12:31:43Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: test
-- message: test: Expand CRM customer search unit tests
-- checksum: fb3520d74e543e845516bff7f7079e72b67af135039fb941619499cab63c65d5
+- kind: feat
+- message: feat: Add skills taxonomy and employee skills
+- checksum: 2f6669d0d958ba64b60bde928dceb60d7cbfb8995dc38df26374361430a19f74
