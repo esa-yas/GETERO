@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14533
-- when: 2024-01-31T12:08:23Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 14534
+- when: 2024-01-31T12:17:31Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix WebSocket reconnect storm on mobile networks behind feature flag
-- checksum: 33525add04246ea23938246e397ace813800a73831ebd36c8c8d2e065c5f15a9
+- kind: test
+- message: test: Expand CRM customer search unit tests
+- checksum: fb3520d74e543e845516bff7f7079e72b67af135039fb941619499cab63c65d5
