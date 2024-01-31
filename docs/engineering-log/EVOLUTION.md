@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14543 / 37897
+Progress: 14544 / 37897
 
-- `2024-01-30T15:54:12Z` — **Amira Hassan**: Fix course enrollment capacity race with better error codes
 - `2024-01-30T16:39:02Z` — **Noah Okonkwo**: Refactor CRM repositories for tenant scoping after incident review
 - `2024-01-30T17:29:14Z` — **Sofia Park**: chore: Update React Query defaults for stale times for multi-tenant path
 - `2024-01-30T17:36:44Z` — **Sofia Park**: Add customer communication history notes
@@ -44,3 +43,4 @@ Progress: 14543 / 37897
 - `2024-01-31T15:18:31Z` — **Jonah Blake**: Fix soft-deleted customers appearing in search
 - `2024-01-31T15:57:50Z` — **Riley Brooks**: feat: Add certificate issuance records behind feature flag
 - `2024-01-31T16:13:14Z` — **Riley Brooks**: Fix leave balance double-decrement behind feature flag
+- `2024-01-31T16:13:37Z` — **Riley Brooks**: perf: Add covering indexes for task board queries with better error codes

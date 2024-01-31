@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14543
-- when: 2024-01-31T16:13:14Z
+- commit_index: 14544
+- when: 2024-01-31T16:13:37Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix leave balance double-decrement behind feature flag
-- checksum: a5aeb2b7ed4ae96f6599371b4b38a60c799f7c4c6127a564c05052627285be75
+- kind: perf
+- message: perf: Add covering indexes for task board queries with better error codes
+- checksum: 296155f8acb9ce5e06b26555353ad4bbd42ed5f7e80a85385ab54ef23276f8ca
