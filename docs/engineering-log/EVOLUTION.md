@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14551 / 37897
+Progress: 14552 / 37897
 
-- `2024-01-30T20:01:51Z` — **Elena Rossi**: fix: Fix WebSocket reconnect storm on mobile networks
 - `2024-01-30T20:07:10Z` — **Noah Okonkwo**: Add customer communication history notes
 - `2024-01-30T20:16:18Z` — **Jonah Blake**: Fix soft-deleted customers appearing in search after incident review
 - `2024-01-30T20:38:02Z` — **Sofia Park**: feat: Add time entry logging API
@@ -44,3 +43,4 @@ Progress: 14551 / 37897
 - `2024-01-31T18:06:38Z` — **Ava Chen**: Add course enrollment integration coverage
 - `2024-01-31T18:32:23Z` — **Ava Chen**: feat: Add deal tracking activity timeline
 - `2024-01-31T19:17:47Z` — **Diego Alvarez**: Enforce tenant isolation on CRM list endpoints with better error codes
+- `2024-01-31T19:28:34Z` — **Leo Petrov**: refactor: Normalize list DTO mappers across modules
