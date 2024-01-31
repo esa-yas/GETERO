@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14554
-- when: 2024-01-31T19:38:22Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 14555
+- when: 2024-01-31T19:54:04Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix WebSocket reconnect storm on mobile networks
-- checksum: 06248963befab9d0cc7567fc203b95fa00b55377130ba75f3c20ef31ca6881df
+- kind: docs
+- message: docs: Expand roadmap for education module epics behind feature flag
+- checksum: 25302816b2e0fc6ce38a4394c512fbac43ca6406cbe6ec2643920b19398dc74c
