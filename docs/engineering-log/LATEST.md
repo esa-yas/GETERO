@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14529
-- when: 2024-01-31T10:04:36Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 14530
+- when: 2024-01-31T11:49:14Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add milestone tracking for projects (#6529)
-- checksum: 951399f5cd1804fe1bf1ea3c81053e8ca2e4474b3bc4e1a2db02c1cddd5830e0
+- kind: security
+- message: security: Add signed URL pattern for file downloads
+- checksum: e72218955e1e40af6856083220e0f20532e5711594245211dc586cec596a286a
