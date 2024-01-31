@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14553 / 37897
+Progress: 14554 / 37897
 
-- `2024-01-30T20:16:18Z` — **Jonah Blake**: Fix soft-deleted customers appearing in search after incident review
 - `2024-01-30T20:38:02Z` — **Sofia Park**: feat: Add time entry logging API
 - `2024-01-30T20:46:45Z` — **Priya Nair**: security: Restrict role assignment to org admins
 - `2024-01-31T00:55:11Z` — **Theo Martin**: Add task comments and mentions (#6517)
@@ -44,3 +43,4 @@ Progress: 14553 / 37897
 - `2024-01-31T19:17:47Z` — **Diego Alvarez**: Enforce tenant isolation on CRM list endpoints with better error codes
 - `2024-01-31T19:28:34Z` — **Leo Petrov**: refactor: Normalize list DTO mappers across modules
 - `2024-01-31T19:30:47Z` — **Marcus Webb**: fix: Fix WebSocket reconnect storm on mobile networks (#6553)
+- `2024-01-31T19:38:22Z` — **Diego Alvarez**: fix: Fix WebSocket reconnect storm on mobile networks
