@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14516 / 37897
+Progress: 14517 / 37897
 
-- `2024-01-29T16:33:50Z` — **Theo Martin**: Add project kanban move regression tests for multi-tenant path
 - `2024-01-29T16:49:20Z` — **Noah Okonkwo**: Upgrade Prisma and regenerate client behind feature flag
 - `2024-01-29T16:54:25Z` — **Leo Petrov**: refactor: Refactor CRM repositories for tenant scoping for multi-tenant path
 - `2024-01-29T17:17:08Z` — **Priya Nair**: fix: Fix attendance timezone boundary with better error codes
@@ -44,3 +43,4 @@ Progress: 14516 / 37897
 - `2024-01-30T20:16:18Z` — **Jonah Blake**: Fix soft-deleted customers appearing in search after incident review
 - `2024-01-30T20:38:02Z` — **Sofia Park**: feat: Add time entry logging API
 - `2024-01-30T20:46:45Z` — **Priya Nair**: security: Restrict role assignment to org admins
+- `2024-01-31T00:55:11Z` — **Theo Martin**: Add task comments and mentions (#6517)

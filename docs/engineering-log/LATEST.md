@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14516
-- when: 2024-01-30T20:46:45Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 14517
+- when: 2024-01-31T00:55:11Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: security
-- message: security: Restrict role assignment to org admins
-- checksum: 3b8e1f5cf2a9b1a09ee9374b04b5cc8c8950c0af4f03e90a654787f260420b98
+- kind: feat
+- message: Add task comments and mentions (#6517)
+- checksum: 70c7b5633e4f35bcbb32e99dfebdb7049bc0d416bda810212cbab3f41d0a5dc9
