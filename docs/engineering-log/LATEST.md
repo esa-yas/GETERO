@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14522
-- when: 2024-01-31T05:22:34Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 14523
+- when: 2024-01-31T06:35:52Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix exam attempt score rounding (#6522)
-- checksum: a5156a46c1aafb0ba300bb254f23ec7605c6a183e05a84ab16bcd27c8fe4b192
+- kind: feat
+- message: feat: Add Kanban column configuration per project across packages
+- checksum: 2176c26df39f55359bc4417fb4475e824f5bb25f5c2747e7d5c83d2ef2f0b8a4

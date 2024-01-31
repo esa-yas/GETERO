@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14522 / 37897
+Progress: 14523 / 37897
 
-- `2024-01-29T18:55:32Z` — **Leo Petrov**: feat: Add exam and question bank models
 - `2024-01-29T19:01:36Z` — **Priya Nair**: feat: Add file attachment metadata model for multi-tenant path
 - `2024-01-29T19:48:20Z` — **Riley Brooks**: fix: Fix race condition in notification queue with better error codes
 - `2024-01-29T20:20:50Z` — **Kai Nakamura**: Add webhook endpoint registration with better error codes
@@ -44,3 +43,4 @@ Progress: 14522 / 37897
 - `2024-01-31T02:39:12Z` — **Kai Nakamura**: Fix pipeline stage reorder off-by-one in API gateway
 - `2024-01-31T02:43:28Z` — **Amira Hassan**: docs: Update API docs for project time entries in API gateway
 - `2024-01-31T05:22:34Z` — **Sofia Park**: Fix exam attempt score rounding (#6522)
+- `2024-01-31T06:35:52Z` — **Riley Brooks**: feat: Add Kanban column configuration per project across packages
