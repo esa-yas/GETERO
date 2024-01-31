@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14535 / 37897
+Progress: 14536 / 37897
 
-- `2024-01-30T12:45:01Z` — **Leo Petrov**: security: Add signed URL pattern for file downloads
 - `2024-01-30T13:14:05Z` — **Theo Martin**: refactor: Refactor CRM repositories for tenant scoping
 - `2024-01-30T13:19:05Z` — **Theo Martin**: refactor: Extract project permission checks shared helper behind feature flag
 - `2024-01-30T13:32:41Z` — **Riley Brooks**: fix: Fix pipeline stage reorder off-by-one in API gateway
@@ -44,3 +43,4 @@ Progress: 14535 / 37897
 - `2024-01-31T12:08:23Z` — **Priya Nair**: Fix WebSocket reconnect storm on mobile networks behind feature flag
 - `2024-01-31T12:17:31Z` — **Amira Hassan**: test: Expand CRM customer search unit tests
 - `2024-01-31T12:31:43Z` — **Elena Rossi**: feat: Add skills taxonomy and employee skills
+- `2024-01-31T12:32:56Z` — **Elena Rossi**: security: Restrict role assignment to org admins after incident review
