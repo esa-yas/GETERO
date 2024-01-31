@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14520
-- when: 2024-01-31T02:39:12Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 14521
+- when: 2024-01-31T02:43:28Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix pipeline stage reorder off-by-one in API gateway
-- checksum: aba37a325fa550b16ef6ab2ba6fc1c59bf748dca1b90b42671667596c58dd284
+- kind: docs
+- message: docs: Update API docs for project time entries in API gateway
+- checksum: b650093a63ae53ee83e89038b9c6e4511800e9e584866bc9d8c1756f3882cb2e
