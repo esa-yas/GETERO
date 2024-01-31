@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14527
-- when: 2024-01-31T09:00:18Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 14528
+- when: 2024-01-31T09:39:14Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add course enrollment integration coverage
-- checksum: b0108be056abc585298c0e69cbb3ccae562ce8120e965d3d2a5164d776f0a2d7
+- kind: perf
+- message: perf: Batch notification inserts for burst events
+- checksum: caa4104a52c441b00943ea74080f4852e2adc70c4d6ebc594a5f62cb0c6de27f
