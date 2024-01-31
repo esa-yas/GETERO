@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14552
-- when: 2024-01-31T19:28:34Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 14553
+- when: 2024-01-31T19:30:47Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Normalize list DTO mappers across modules
-- checksum: 343a8272ade62e993de9dd3249ef0e9cb433c24d65080f7d02be1c37bfbee8b8
+- kind: fix
+- message: fix: Fix WebSocket reconnect storm on mobile networks (#6553)
+- checksum: 4dedc5af589f6bed1c6f1ad4a9683601a71b7349c0180a62cd53fe4e930fb105
