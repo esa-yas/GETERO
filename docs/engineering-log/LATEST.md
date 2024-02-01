@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14580
-- when: 2024-02-01T15:39:31Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 14581
+- when: 2024-02-01T15:47:28Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: docs
-- message: Expand roadmap for education module epics for multi-tenant path
-- checksum: 03450ef6b08d931d62a615af7cdf8ba25aa430a35da1ffc4f0d639fbaabdfa2e
+- kind: perf
+- message: perf: Improve database indexing strategy for CRM after incident review
+- checksum: 459f35335f401262700ab65e25b178efbf209c2c417a2cc9b34c05a25f8903a8
