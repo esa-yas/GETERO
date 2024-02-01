@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14573 / 37897
+Progress: 14574 / 37897
 
-- `2024-01-31T12:17:31Z` — **Amira Hassan**: test: Expand CRM customer search unit tests
 - `2024-01-31T12:31:43Z` — **Elena Rossi**: feat: Add skills taxonomy and employee skills
 - `2024-01-31T12:32:56Z` — **Elena Rossi**: security: Restrict role assignment to org admins after incident review
 - `2024-01-31T13:01:58Z` — **Leo Petrov**: Add attendance clock-in/out endpoints after incident review
@@ -44,3 +43,4 @@ Progress: 14573 / 37897
 - `2024-02-01T13:33:00Z` — **Leo Petrov**: Add opportunity amount forecasting fields
 - `2024-02-01T14:09:52Z` — **Leo Petrov**: Add course enrollment integration coverage after incident review
 - `2024-02-01T14:34:17Z` — **Hannah Lind**: Document LMS certificate generation rules
+- `2024-02-01T14:37:12Z` — **Elena Rossi**: perf: Add covering indexes for task board queries
