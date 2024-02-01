@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14559
-- when: 2024-02-01T01:17:24Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 14560
+- when: 2024-02-01T01:29:00Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Update API docs for project time entries
-- checksum: 58c1d73f59a486e5936a28e4c817772a5427deb39dff019d06d17f612d051dde
+- kind: feat
+- message: feat: Add leave request approval workflow
+- checksum: a81ea3f467d08f7f704d9704e664fb8ce183b11bb3fb5df9342c20d33c472eba
