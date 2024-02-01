@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14563
-- when: 2024-02-01T08:35:18Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 14564
+- when: 2024-02-01T08:55:53Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix race condition in notification queue
-- checksum: 10b69f598eed4364d9803ee51f8eee1e2870e8ffd530383061973aaaadec5082
+- kind: perf
+- message: Optimize customer search query performance
+- checksum: 2d17f71309c84207f90214124afee9163d46ac7dba9ceb6effe30334d0544d74
