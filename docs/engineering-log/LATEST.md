@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14576
-- when: 2024-02-01T14:51:18Z
+- commit_index: 14577
+- when: 2024-02-01T15:00:10Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: docs
-- message: Add HR leave policy configuration guide in API gateway
-- checksum: 64b04b2c28552954dce4d0cc2cffc1fd5104e09c479ecbbb31adbb85134610c4
+- kind: fix
+- message: fix: Fix course enrollment capacity race in API gateway
+- checksum: 350e410b05a7286f58b46dfcbecc0c2109400762a2d0b180399c435865a0fb71
