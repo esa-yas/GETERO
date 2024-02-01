@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14589 / 37897
+Progress: 14590 / 37897
 
-- `2024-01-31T18:32:23Z` — **Ava Chen**: feat: Add deal tracking activity timeline
 - `2024-01-31T19:17:47Z` — **Diego Alvarez**: Enforce tenant isolation on CRM list endpoints with better error codes
 - `2024-01-31T19:28:34Z` — **Leo Petrov**: refactor: Normalize list DTO mappers across modules
 - `2024-01-31T19:30:47Z` — **Marcus Webb**: fix: Fix WebSocket reconnect storm on mobile networks (#6553)
@@ -44,3 +43,4 @@ Progress: 14589 / 37897
 - `2024-02-01T18:41:47Z` — **Marcus Webb**: Add course enrollment integration coverage behind feature flag
 - `2024-02-01T18:45:39Z` — **Leo Petrov**: fix: Fix pipeline stage reorder off-by-one across packages
 - `2024-02-01T18:50:22Z` — **Riley Brooks**: fix: Fix race condition in notification queue across packages
+- `2024-02-01T18:56:21Z` — **Hannah Lind**: perf: Batch notification inserts for burst events in API gateway
