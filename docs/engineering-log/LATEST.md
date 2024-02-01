@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14565
-- when: 2024-02-01T09:00:34Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 14566
+- when: 2024-02-01T09:17:25Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: security
-- message: Enforce tenant isolation on CRM list endpoints
-- checksum: 3e99ce80448b80030d174a7b888ef6f681f3c0bc7d112f8cd5cd75e5afcc82f9
+- kind: fix
+- message: fix: Fix race condition in notification queue
+- checksum: 58e5e617dc0c1d8528d33b811e899cfad89b80a3fae9475e57b1ab332b4199aa

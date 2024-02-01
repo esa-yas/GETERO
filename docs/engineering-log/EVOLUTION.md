@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14565 / 37897
+Progress: 14566 / 37897
 
-- `2024-01-31T08:46:18Z` — **Marcus Webb**: chore: Refresh seed data for demo organization for multi-tenant path
 - `2024-01-31T09:00:18Z` — **Leo Petrov**: test: Add course enrollment integration coverage
 - `2024-01-31T09:39:14Z` — **Diego Alvarez**: perf: Batch notification inserts for burst events
 - `2024-01-31T10:04:36Z` — **Grace Osei**: feat: Add milestone tracking for projects (#6529)
@@ -44,3 +43,4 @@ Progress: 14565 / 37897
 - `2024-02-01T08:35:18Z` — **Ava Chen**: Fix race condition in notification queue
 - `2024-02-01T08:55:53Z` — **Riley Brooks**: Optimize customer search query performance
 - `2024-02-01T09:00:34Z` — **Jonah Blake**: Enforce tenant isolation on CRM list endpoints
+- `2024-02-01T09:17:25Z` — **Leo Petrov**: fix: Fix race condition in notification queue
