@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14568
-- when: 2024-02-01T09:51:59Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 14569
+- when: 2024-02-01T13:16:01Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: security
-- message: security: Restrict role assignment to org admins across packages
-- checksum: dd36fe2396ad8246379320f4748f37dcf57fc754e76d7efa70f0725b991c160d
+- kind: test
+- message: Add course enrollment integration coverage
+- checksum: 87a0edc75b35f49519ad21a82963eb5618336b4be5ecbb8ee2b722609029d18b
