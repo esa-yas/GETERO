@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14585 / 37897
+Progress: 14586 / 37897
 
-- `2024-01-31T17:03:34Z` — **Leo Petrov**: Improve database indexing strategy for CRM
 - `2024-01-31T17:04:06Z` — **Hannah Lind**: Refresh seed data for demo organization (#6547)
 - `2024-01-31T17:43:41Z` — **Grace Osei**: fix: Fix soft-deleted customers appearing in search
 - `2024-01-31T18:06:38Z` — **Ava Chen**: Add course enrollment integration coverage
@@ -44,3 +43,4 @@ Progress: 14585 / 37897
 - `2024-02-01T17:45:46Z` — **Ava Chen**: Fix soft-deleted customers appearing in search (#6583)
 - `2024-02-01T18:11:43Z` — **Hannah Lind**: Fix exam attempt score rounding with better error codes
 - `2024-02-01T18:28:03Z` — **Sofia Park**: Add project and task domain models
+- `2024-02-01T18:39:16Z` — **Grace Osei**: Fix exam attempt score rounding behind feature flag

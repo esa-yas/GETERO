@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14585
-- when: 2024-02-01T18:28:03Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 14586
+- when: 2024-02-01T18:39:16Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: feat
-- message: Add project and task domain models
-- checksum: dc263bf89992823f84f91ce0567f50071d0f03bd93b70c5ae97b905cef6018df
+- kind: fix
+- message: Fix exam attempt score rounding behind feature flag
+- checksum: edf3b042a01736f4554b239626ebe2ada02f8b6d8953a161f6e734030237eb32
