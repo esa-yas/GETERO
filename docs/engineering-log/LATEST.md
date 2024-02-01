@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14561
-- when: 2024-02-01T04:13:44Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 14562
+- when: 2024-02-01T04:22:07Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
 - kind: feat
-- message: Add leave request approval workflow after incident review
-- checksum: 8710c0f483a4a8e868efae7c1359792f6efdef166a0dcf95511a4923f44ecc71
+- message: feat: Add sales pipeline and stage transitions for multi-tenant path
+- checksum: 228fb817f390f55b46485b92b048f282d0a8c14a8fd3d1cfb0c41a10575720b0

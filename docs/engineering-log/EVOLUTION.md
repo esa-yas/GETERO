@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14561 / 37897
+Progress: 14562 / 37897
 
-- `2024-01-31T05:22:34Z` — **Sofia Park**: Fix exam attempt score rounding (#6522)
 - `2024-01-31T06:35:52Z` — **Riley Brooks**: feat: Add Kanban column configuration per project across packages
 - `2024-01-31T07:35:06Z` — **Elena Rossi**: refactor: Extract project permission checks shared helper (#6524)
 - `2024-01-31T07:56:14Z` — **Jonah Blake**: Restrict role assignment to org admins across packages
@@ -44,3 +43,4 @@ Progress: 14561 / 37897
 - `2024-02-01T01:17:24Z` — **Noah Okonkwo**: docs: Update API docs for project time entries
 - `2024-02-01T01:29:00Z` — **Amira Hassan**: feat: Add leave request approval workflow
 - `2024-02-01T04:13:44Z` — **Riley Brooks**: Add leave request approval workflow after incident review
+- `2024-02-01T04:22:07Z` — **Theo Martin**: feat: Add sales pipeline and stage transitions for multi-tenant path
