@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14560
-- when: 2024-02-01T01:29:00Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 14561
+- when: 2024-02-01T04:13:44Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add leave request approval workflow
-- checksum: a81ea3f467d08f7f704d9704e664fb8ce183b11bb3fb5df9342c20d33c472eba
+- message: Add leave request approval workflow after incident review
+- checksum: 8710c0f483a4a8e868efae7c1359792f6efdef166a0dcf95511a4923f44ecc71
