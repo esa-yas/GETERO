@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14569 / 37897
+Progress: 14570 / 37897
 
-- `2024-01-31T11:49:14Z` — **Hannah Lind**: security: Add signed URL pattern for file downloads
 - `2024-01-31T11:58:37Z` — **Diego Alvarez**: refactor: Simplify LMS progress calculation pipeline (#6531)
 - `2024-01-31T12:00:33Z` — **Priya Nair**: security: Enforce tenant isolation on CRM list endpoints
 - `2024-01-31T12:08:23Z` — **Priya Nair**: Fix WebSocket reconnect storm on mobile networks behind feature flag
@@ -44,3 +43,4 @@ Progress: 14569 / 37897
 - `2024-02-01T09:47:31Z` — **Leo Petrov**: perf: Optimize customer search query performance after incident review
 - `2024-02-01T09:51:59Z` — **Kai Nakamura**: security: Restrict role assignment to org admins across packages
 - `2024-02-01T13:16:01Z` — **Jonah Blake**: Add course enrollment integration coverage
+- `2024-02-01T13:30:53Z` — **Leo Petrov**: Fix soft-deleted customers appearing in search in API gateway
