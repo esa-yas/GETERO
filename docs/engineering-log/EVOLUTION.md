@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14575 / 37897
+Progress: 14576 / 37897
 
-- `2024-01-31T12:32:56Z` — **Elena Rossi**: security: Restrict role assignment to org admins after incident review
 - `2024-01-31T13:01:58Z` — **Leo Petrov**: Add attendance clock-in/out endpoints after incident review
 - `2024-01-31T13:45:43Z` — **Diego Alvarez**: docs: Update API docs for project time entries across packages
 - `2024-01-31T13:50:13Z` — **Jonah Blake**: Add employee profile linked to users
@@ -44,3 +43,4 @@ Progress: 14575 / 37897
 - `2024-02-01T14:34:17Z` — **Hannah Lind**: Document LMS certificate generation rules
 - `2024-02-01T14:37:12Z` — **Elena Rossi**: perf: Add covering indexes for task board queries
 - `2024-02-01T14:39:44Z` — **Diego Alvarez**: feat: Add sprint planning entities across packages
+- `2024-02-01T14:51:18Z` — **Elena Rossi**: Add HR leave policy configuration guide in API gateway
