@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14584
-- when: 2024-02-01T18:11:43Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 14585
+- when: 2024-02-01T18:28:03Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix exam attempt score rounding with better error codes
-- checksum: 595557e25d6578c238aaae2dda139fbe209164b5deb2425cd46cfb7f5ebe7659
+- kind: feat
+- message: Add project and task domain models
+- checksum: dc263bf89992823f84f91ce0567f50071d0f03bd93b70c5ae97b905cef6018df

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14584 / 37897
+Progress: 14585 / 37897
 
-- `2024-01-31T16:49:56Z` — **Theo Martin**: refactor: Normalize list DTO mappers across modules
 - `2024-01-31T17:03:34Z` — **Leo Petrov**: Improve database indexing strategy for CRM
 - `2024-01-31T17:04:06Z` — **Hannah Lind**: Refresh seed data for demo organization (#6547)
 - `2024-01-31T17:43:41Z` — **Grace Osei**: fix: Fix soft-deleted customers appearing in search
@@ -44,3 +43,4 @@ Progress: 14584 / 37897
 - `2024-02-01T16:37:27Z` — **Riley Brooks**: feat: Add sprint planning entities after incident review
 - `2024-02-01T17:45:46Z` — **Ava Chen**: Fix soft-deleted customers appearing in search (#6583)
 - `2024-02-01T18:11:43Z` — **Hannah Lind**: Fix exam attempt score rounding with better error codes
+- `2024-02-01T18:28:03Z` — **Sofia Park**: Add project and task domain models
