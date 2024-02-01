@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14586
-- when: 2024-02-01T18:39:16Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 14587
+- when: 2024-02-01T18:41:47Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix exam attempt score rounding behind feature flag
-- checksum: edf3b042a01736f4554b239626ebe2ada02f8b6d8953a161f6e734030237eb32
+- kind: test
+- message: Add course enrollment integration coverage behind feature flag
+- checksum: a8167214b544a8bfc7b5c71ca4fd391d2697aad27f5e51459b82974586e6a1e2
