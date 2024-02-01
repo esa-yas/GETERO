@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14567
-- when: 2024-02-01T09:47:31Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 14568
+- when: 2024-02-01T09:51:59Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Optimize customer search query performance after incident review
-- checksum: 70bb7bf7b9d2eef8ef818131376312b98fee1f296056ccee1f296779fd59faab
+- kind: security
+- message: security: Restrict role assignment to org admins across packages
+- checksum: dd36fe2396ad8246379320f4748f37dcf57fc754e76d7efa70f0725b991c160d
