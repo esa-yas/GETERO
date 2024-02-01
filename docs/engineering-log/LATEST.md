@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14562
-- when: 2024-02-01T04:22:07Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 14563
+- when: 2024-02-01T08:35:18Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add sales pipeline and stage transitions for multi-tenant path
-- checksum: 228fb817f390f55b46485b92b048f282d0a8c14a8fd3d1cfb0c41a10575720b0
+- kind: fix
+- message: Fix race condition in notification queue
+- checksum: 10b69f598eed4364d9803ee51f8eee1e2870e8ffd530383061973aaaadec5082
