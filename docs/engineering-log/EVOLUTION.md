@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14581 / 37897
+Progress: 14582 / 37897
 
-- `2024-01-31T15:57:50Z` — **Riley Brooks**: feat: Add certificate issuance records behind feature flag
 - `2024-01-31T16:13:14Z` — **Riley Brooks**: Fix leave balance double-decrement behind feature flag
 - `2024-01-31T16:13:37Z` — **Riley Brooks**: perf: Add covering indexes for task board queries with better error codes
 - `2024-01-31T16:49:56Z` — **Theo Martin**: refactor: Normalize list DTO mappers across modules
@@ -44,3 +43,4 @@ Progress: 14581 / 37897
 - `2024-02-01T15:14:07Z` — **Amira Hassan**: Add leave request approval workflow (#6579)
 - `2024-02-01T15:39:31Z` — **Elena Rossi**: Expand roadmap for education module epics for multi-tenant path
 - `2024-02-01T15:47:28Z` — **Kai Nakamura**: perf: Improve database indexing strategy for CRM after incident review
+- `2024-02-01T16:37:27Z` — **Riley Brooks**: feat: Add sprint planning entities after incident review
