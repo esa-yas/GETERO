@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14578
-- when: 2024-02-01T15:02:55Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 14579
+- when: 2024-02-01T15:14:07Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix pipeline stage reorder off-by-one
-- checksum: 288469bfdedbfe7b232ea8adbf2c4e02838623724e34ece09ad2174549f34882
+- kind: feat
+- message: Add leave request approval workflow (#6579)
+- checksum: 8b663bb9dc03cebfebc12ea79bdf062a3bde4d2d3564246e82d1a171df47e910
