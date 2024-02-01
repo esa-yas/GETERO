@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14591
-- when: 2024-02-01T20:52:46Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 14592
+- when: 2024-02-01T21:18:54Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add milestone tracking for projects
-- checksum: 373ad73c841a482f7cea3ad491c2b122904417b4db2a37a4c05384b40816fc7f
+- kind: test
+- message: Add project kanban move regression tests
+- checksum: 54fbd1125871c49732a6f10d1f88b10707e098c32c2c03ee603c0d5aba8184a0
