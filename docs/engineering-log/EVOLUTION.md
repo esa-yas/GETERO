@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14590 / 37897
+Progress: 14591 / 37897
 
-- `2024-01-31T19:17:47Z` — **Diego Alvarez**: Enforce tenant isolation on CRM list endpoints with better error codes
 - `2024-01-31T19:28:34Z` — **Leo Petrov**: refactor: Normalize list DTO mappers across modules
 - `2024-01-31T19:30:47Z` — **Marcus Webb**: fix: Fix WebSocket reconnect storm on mobile networks (#6553)
 - `2024-01-31T19:38:22Z` — **Diego Alvarez**: fix: Fix WebSocket reconnect storm on mobile networks
@@ -44,3 +43,4 @@ Progress: 14590 / 37897
 - `2024-02-01T18:45:39Z` — **Leo Petrov**: fix: Fix pipeline stage reorder off-by-one across packages
 - `2024-02-01T18:50:22Z` — **Riley Brooks**: fix: Fix race condition in notification queue across packages
 - `2024-02-01T18:56:21Z` — **Hannah Lind**: perf: Batch notification inserts for burst events in API gateway
+- `2024-02-01T20:52:46Z` — **Elena Rossi**: feat: Add milestone tracking for projects
