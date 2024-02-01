@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14588 / 37897
+Progress: 14589 / 37897
 
-- `2024-01-31T18:06:38Z` — **Ava Chen**: Add course enrollment integration coverage
 - `2024-01-31T18:32:23Z` — **Ava Chen**: feat: Add deal tracking activity timeline
 - `2024-01-31T19:17:47Z` — **Diego Alvarez**: Enforce tenant isolation on CRM list endpoints with better error codes
 - `2024-01-31T19:28:34Z` — **Leo Petrov**: refactor: Normalize list DTO mappers across modules
@@ -44,3 +43,4 @@ Progress: 14588 / 37897
 - `2024-02-01T18:39:16Z` — **Grace Osei**: Fix exam attempt score rounding behind feature flag
 - `2024-02-01T18:41:47Z` — **Marcus Webb**: Add course enrollment integration coverage behind feature flag
 - `2024-02-01T18:45:39Z` — **Leo Petrov**: fix: Fix pipeline stage reorder off-by-one across packages
+- `2024-02-01T18:50:22Z` — **Riley Brooks**: fix: Fix race condition in notification queue across packages
