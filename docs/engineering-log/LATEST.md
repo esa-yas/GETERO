@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14606
-- when: 2024-02-02T09:33:30Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 14607
+- when: 2024-02-02T09:47:16Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix pipeline stage reorder off-by-one
-- checksum: 7474ad2d65f6f04a07c68eb216bccf3584029e978ea849d3eb34f95468f1ea5d
+- kind: feat
+- message: feat: Add webhook endpoint registration across packages
+- checksum: b8a1f22f1e510b694d5799b5df837448e0cb10abb4e0601e0c8b0eac566b09e2
