@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14625 / 37897
+Progress: 14626 / 37897
 
-- `2024-02-01T18:39:16Z` — **Grace Osei**: Fix exam attempt score rounding behind feature flag
 - `2024-02-01T18:41:47Z` — **Marcus Webb**: Add course enrollment integration coverage behind feature flag
 - `2024-02-01T18:45:39Z` — **Leo Petrov**: fix: Fix pipeline stage reorder off-by-one across packages
 - `2024-02-01T18:50:22Z` — **Riley Brooks**: fix: Fix race condition in notification queue across packages
@@ -44,3 +43,4 @@ Progress: 14625 / 37897
 - `2024-02-02T15:54:22Z` — **Riley Brooks**: perf: Batch notification inserts for burst events
 - `2024-02-02T16:02:50Z` — **Hannah Lind**: test: Add contract validation schema tests (#6624)
 - `2024-02-02T16:17:15Z` — **Hannah Lind**: Document CRM pipeline stage contracts (#6625)
+- `2024-02-02T16:31:43Z` — **Noah Okonkwo**: fix: Fix soft-deleted customers appearing in search in API gateway
