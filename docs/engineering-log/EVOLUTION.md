@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14600 / 37897
+Progress: 14601 / 37897
 
-- `2024-02-01T04:13:44Z` — **Riley Brooks**: Add leave request approval workflow after incident review
 - `2024-02-01T04:22:07Z` — **Theo Martin**: feat: Add sales pipeline and stage transitions for multi-tenant path
 - `2024-02-01T08:35:18Z` — **Ava Chen**: Fix race condition in notification queue
 - `2024-02-01T08:55:53Z` — **Riley Brooks**: Optimize customer search query performance
@@ -44,3 +43,4 @@ Progress: 14600 / 37897
 - `2024-02-02T03:16:43Z` — **Noah Okonkwo**: feat: Add employment contract storage model
 - `2024-02-02T04:29:45Z` — **Riley Brooks**: feat: Add project and task domain models behind feature flag
 - `2024-02-02T04:50:18Z` — **Riley Brooks**: Upgrade Prisma and regenerate client (#6600)
+- `2024-02-02T05:28:28Z` — **Riley Brooks**: security: Enforce tenant isolation on CRM list endpoints
