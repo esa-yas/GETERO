@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14615
-- when: 2024-02-02T11:33:31Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 14616
+- when: 2024-02-02T13:04:47Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: chore
-- message: Refresh seed data for demo organization
-- checksum: 086993f001a265ce3a76c092300cbd50f69a2de9f32165ad18c3d9e4361d3bc8
+- kind: feat
+- message: feat: Add Kanban column configuration per project (#6616)
+- checksum: b6b05a219467481b7a6ad353f5cef129bf36e64efc7e6355c39dd69fbbd7cf1c
