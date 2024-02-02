@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14610
-- when: 2024-02-02T10:13:53Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 14611
+- when: 2024-02-02T10:43:17Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add project and task domain models behind feature flag
-- checksum: 7cf86a99efa8f78e9606551f1a9645190142c9b1ad555097c0ca860a0feb59ab
+- kind: refactor
+- message: refactor: Refactor CRM repositories for tenant scoping
+- checksum: b2782dfe6672b555f57174cd1bf1c755df63d7650940de1f631f935f20d8a924
