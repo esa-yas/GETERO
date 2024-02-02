@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14621
-- when: 2024-02-02T15:40:31Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 14622
+- when: 2024-02-02T15:45:20Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add project and task domain models in API gateway
-- checksum: a7d21ea5eada28140a54f9890c31dfc45ad91393fb5d32af052da1662a811f52
+- kind: fix
+- message: fix: Fix sprint date validation when overlapping
+- checksum: 53d10b3d80a9e67cbb0b2f296da6b6cfae751dcc82ecde31af0b46465acca7ee
