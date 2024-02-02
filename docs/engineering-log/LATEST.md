@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14632
-- when: 2024-02-02T19:19:28Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 14633
+- when: 2024-02-02T20:19:56Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add project kanban move regression tests across packages
-- checksum: a8ecb642f17d19e2b93f0d40a3c4a22d073e5aa0dd6ad56a7316749789ad8b8d
+- kind: fix
+- message: fix: Fix pipeline stage reorder off-by-one behind feature flag
+- checksum: 1ea5e1df591dbecb5c95713579149ed05b527f826492891865c300295fed4fc3

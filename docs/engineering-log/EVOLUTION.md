@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14632 / 37897
+Progress: 14633 / 37897
 
-- `2024-02-01T21:39:15Z` — **Priya Nair**: fix: Fix pipeline stage reorder off-by-one in API gateway
 - `2024-02-02T00:10:08Z` — **Kai Nakamura**: Fix pipeline stage reorder off-by-one
 - `2024-02-02T01:45:01Z` — **Jonah Blake**: security: Validate webhook secret length requirements
 - `2024-02-02T02:16:05Z` — **Riley Brooks**: docs: Expand roadmap for education module epics across packages
@@ -44,3 +43,4 @@ Progress: 14632 / 37897
 - `2024-02-02T18:42:45Z` — **Riley Brooks**: chore: Bump Fastify and security-related plugins for multi-tenant path
 - `2024-02-02T18:55:43Z` — **Riley Brooks**: Add CRM customer profile model (#6631)
 - `2024-02-02T19:19:28Z` — **Theo Martin**: test: Add project kanban move regression tests across packages
+- `2024-02-02T20:19:56Z` — **Noah Okonkwo**: fix: Fix pipeline stage reorder off-by-one behind feature flag
