@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14616
-- when: 2024-02-02T13:04:47Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 14617
+- when: 2024-02-02T14:30:05Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add Kanban column configuration per project (#6616)
-- checksum: b6b05a219467481b7a6ad353f5cef129bf36e64efc7e6355c39dd69fbbd7cf1c
+- kind: refactor
+- message: refactor: Normalize list DTO mappers across modules with better error codes
+- checksum: 2f2198218e02c360fc8fa2df9023dcbd0f56a5972aaf14ee3279d210f50d44c4

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14616 / 37897
+Progress: 14617 / 37897
 
-- `2024-02-01T15:00:10Z` — **Elena Rossi**: fix: Fix course enrollment capacity race in API gateway
 - `2024-02-01T15:02:55Z` — **Kai Nakamura**: fix: Fix pipeline stage reorder off-by-one
 - `2024-02-01T15:14:07Z` — **Amira Hassan**: Add leave request approval workflow (#6579)
 - `2024-02-01T15:39:31Z` — **Elena Rossi**: Expand roadmap for education module epics for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 14616 / 37897
 - `2024-02-02T11:14:29Z` — **Diego Alvarez**: refactor: Reorganize Fastify plugin registration order
 - `2024-02-02T11:33:31Z` — **Leo Petrov**: Refresh seed data for demo organization
 - `2024-02-02T13:04:47Z` — **Noah Okonkwo**: feat: Add Kanban column configuration per project (#6616)
+- `2024-02-02T14:30:05Z` — **Jonah Blake**: refactor: Normalize list DTO mappers across modules with better error codes
