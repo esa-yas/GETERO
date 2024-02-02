@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14635 / 37897
+Progress: 14636 / 37897
 
-- `2024-02-02T02:16:05Z` — **Riley Brooks**: docs: Expand roadmap for education module epics across packages
 - `2024-02-02T02:21:15Z` — **Jonah Blake**: Fix pipeline stage reorder off-by-one after incident review
 - `2024-02-02T03:16:43Z` — **Noah Okonkwo**: feat: Add employment contract storage model
 - `2024-02-02T04:29:45Z` — **Riley Brooks**: feat: Add project and task domain models behind feature flag
@@ -44,3 +43,4 @@ Progress: 14635 / 37897
 - `2024-02-02T20:19:56Z` — **Noah Okonkwo**: fix: Fix pipeline stage reorder off-by-one behind feature flag
 - `2024-02-02T20:28:03Z` — **Hannah Lind**: Fix CRM search pagination total count with better error codes
 - `2024-02-02T20:32:48Z` — **Theo Martin**: feat: Add Kanban column configuration per project
+- `2024-02-02T21:17:26Z` — **Sofia Park**: Split HR module into attendance and leave services
