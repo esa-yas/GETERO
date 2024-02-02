@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14601 / 37897
+Progress: 14602 / 37897
 
-- `2024-02-01T04:22:07Z` — **Theo Martin**: feat: Add sales pipeline and stage transitions for multi-tenant path
 - `2024-02-01T08:35:18Z` — **Ava Chen**: Fix race condition in notification queue
 - `2024-02-01T08:55:53Z` — **Riley Brooks**: Optimize customer search query performance
 - `2024-02-01T09:00:34Z` — **Jonah Blake**: Enforce tenant isolation on CRM list endpoints
@@ -44,3 +43,4 @@ Progress: 14601 / 37897
 - `2024-02-02T04:29:45Z` — **Riley Brooks**: feat: Add project and task domain models behind feature flag
 - `2024-02-02T04:50:18Z` — **Riley Brooks**: Upgrade Prisma and regenerate client (#6600)
 - `2024-02-02T05:28:28Z` — **Riley Brooks**: security: Enforce tenant isolation on CRM list endpoints
+- `2024-02-02T07:18:49Z` — **Hannah Lind**: Add LMS course and lesson schema
