@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14595 / 37897
+Progress: 14596 / 37897
 
-- `2024-01-31T20:13:40Z` — **Noah Okonkwo**: refactor: Normalize list DTO mappers across modules with better error codes
 - `2024-01-31T21:58:40Z` — **Kai Nakamura**: security: Restrict role assignment to org admins (#6557)
 - `2024-02-01T01:05:23Z` — **Marcus Webb**: fix: Fix race condition in notification queue in API gateway
 - `2024-02-01T01:17:24Z` — **Noah Okonkwo**: docs: Update API docs for project time entries
@@ -44,3 +43,4 @@ Progress: 14595 / 37897
 - `2024-02-01T21:39:15Z` — **Priya Nair**: fix: Fix pipeline stage reorder off-by-one in API gateway
 - `2024-02-02T00:10:08Z` — **Kai Nakamura**: Fix pipeline stage reorder off-by-one
 - `2024-02-02T01:45:01Z` — **Jonah Blake**: security: Validate webhook secret length requirements
+- `2024-02-02T02:16:05Z` — **Riley Brooks**: docs: Expand roadmap for education module epics across packages
