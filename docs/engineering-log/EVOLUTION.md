@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14593 / 37897
+Progress: 14594 / 37897
 
-- `2024-01-31T19:38:22Z` — **Diego Alvarez**: fix: Fix WebSocket reconnect storm on mobile networks
 - `2024-01-31T19:54:04Z` — **Theo Martin**: docs: Expand roadmap for education module epics behind feature flag
 - `2024-01-31T20:13:40Z` — **Noah Okonkwo**: refactor: Normalize list DTO mappers across modules with better error codes
 - `2024-01-31T21:58:40Z` — **Kai Nakamura**: security: Restrict role assignment to org admins (#6557)
@@ -44,3 +43,4 @@ Progress: 14593 / 37897
 - `2024-02-01T20:52:46Z` — **Elena Rossi**: feat: Add milestone tracking for projects
 - `2024-02-01T21:18:54Z` — **Ava Chen**: Add project kanban move regression tests
 - `2024-02-01T21:39:15Z` — **Priya Nair**: fix: Fix pipeline stage reorder off-by-one in API gateway
+- `2024-02-02T00:10:08Z` — **Kai Nakamura**: Fix pipeline stage reorder off-by-one
