@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14613
-- when: 2024-02-02T10:57:13Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 14614
+- when: 2024-02-02T11:14:29Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: security
-- message: security: Audit log permission grant/revoke events with better error codes
-- checksum: 18d28ea1e28cc04f03f6558c749e327147132207421e6a8495e6b1180915a2b6
+- kind: refactor
+- message: refactor: Reorganize Fastify plugin registration order
+- checksum: f563a82a09b4c7a2e69a487f2dde46d242d712f7de858ac53e62b05731d8a218
