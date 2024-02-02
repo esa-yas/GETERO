@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14609
-- when: 2024-02-02T09:59:53Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 14610
+- when: 2024-02-02T10:13:53Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Improve database indexing strategy for CRM in API gateway
-- checksum: 38634cad15c4e5403894deab89e8110d3f23e8c2839d19074c6fe62d0def7750
+- kind: feat
+- message: feat: Add project and task domain models behind feature flag
+- checksum: 7cf86a99efa8f78e9606551f1a9645190142c9b1ad555097c0ca860a0feb59ab
