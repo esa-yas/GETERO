@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14612 / 37897
+Progress: 14613 / 37897
 
-- `2024-02-01T14:34:17Z` — **Hannah Lind**: Document LMS certificate generation rules
 - `2024-02-01T14:37:12Z` — **Elena Rossi**: perf: Add covering indexes for task board queries
 - `2024-02-01T14:39:44Z` — **Diego Alvarez**: feat: Add sprint planning entities across packages
 - `2024-02-01T14:51:18Z` — **Elena Rossi**: Add HR leave policy configuration guide in API gateway
@@ -44,3 +43,4 @@ Progress: 14612 / 37897
 - `2024-02-02T10:13:53Z` — **Priya Nair**: feat: Add project and task domain models behind feature flag
 - `2024-02-02T10:43:17Z` — **Jonah Blake**: refactor: Refactor CRM repositories for tenant scoping
 - `2024-02-02T10:53:15Z` — **Kai Nakamura**: chore: Align ESLint rules across packages for multi-tenant path
+- `2024-02-02T10:57:13Z` — **Elena Rossi**: security: Audit log permission grant/revoke events with better error codes
