@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14603
-- when: 2024-02-02T08:04:01Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 14604
+- when: 2024-02-02T08:22:14Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Normalize list DTO mappers across modules
-- checksum: 9255c6453ef55dcda2d51cfcb6660ea33c4adb8961e4944ebfdc557789eb9e9c
+- kind: security
+- message: Add signed URL pattern for file downloads in API gateway
+- checksum: 95ac1d42a5c4478382a7ee96bed6ee6956b6d36bb3bcf39a19b2fbd361ce5780
