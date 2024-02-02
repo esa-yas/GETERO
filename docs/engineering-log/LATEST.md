@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14624
-- when: 2024-02-02T16:02:50Z
+- commit_index: 14625
+- when: 2024-02-02T16:17:15Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add contract validation schema tests (#6624)
-- checksum: a9b3e17f3a260e0d656de9bc317356436ae3478b1510abba256a3f898ebc5e35
+- kind: docs
+- message: Document CRM pipeline stage contracts (#6625)
+- checksum: 045d21ee592964e3f68e799b289200c42c6243d31b380d1ab54313e40fc52e62
