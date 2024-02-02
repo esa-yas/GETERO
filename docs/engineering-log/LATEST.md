@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14622
-- when: 2024-02-02T15:45:20Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 14623
+- when: 2024-02-02T15:54:22Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix sprint date validation when overlapping
-- checksum: 53d10b3d80a9e67cbb0b2f296da6b6cfae751dcc82ecde31af0b46465acca7ee
+- kind: perf
+- message: perf: Batch notification inserts for burst events
+- checksum: 01f4f021b79982cbbd4c1ead4c5698c9f2925308c15b10af0078f3c47df622e9
