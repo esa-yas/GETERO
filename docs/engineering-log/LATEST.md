@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14604
-- when: 2024-02-02T08:22:14Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 14605
+- when: 2024-02-02T09:13:18Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: security
-- message: Add signed URL pattern for file downloads in API gateway
-- checksum: 95ac1d42a5c4478382a7ee96bed6ee6956b6d36bb3bcf39a19b2fbd361ce5780
+- kind: fix
+- message: fix: Fix leave balance double-decrement
+- checksum: 68d6c885ab1f595cc4e7ffb758963774bf7cd8b8da74843701c43661ec56b9e1
