@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14629
-- when: 2024-02-02T18:20:51Z
+- commit_index: 14630
+- when: 2024-02-02T18:42:45Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add sales pipeline and stage transitions behind feature flag
-- checksum: c4da9dd45eb62d7cc1c5256c54f439254216aeeb2a8835c6550e5ea38ce43da9
+- kind: chore
+- message: chore: Bump Fastify and security-related plugins for multi-tenant path
+- checksum: ba5bea172d17d491ba2eb60ec74b2ec310ce34a94f0c64ca8835f8a1db20d6d0
