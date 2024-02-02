@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14596 / 37897
+Progress: 14597 / 37897
 
-- `2024-01-31T21:58:40Z` — **Kai Nakamura**: security: Restrict role assignment to org admins (#6557)
 - `2024-02-01T01:05:23Z` — **Marcus Webb**: fix: Fix race condition in notification queue in API gateway
 - `2024-02-01T01:17:24Z` — **Noah Okonkwo**: docs: Update API docs for project time entries
 - `2024-02-01T01:29:00Z` — **Amira Hassan**: feat: Add leave request approval workflow
@@ -44,3 +43,4 @@ Progress: 14596 / 37897
 - `2024-02-02T00:10:08Z` — **Kai Nakamura**: Fix pipeline stage reorder off-by-one
 - `2024-02-02T01:45:01Z` — **Jonah Blake**: security: Validate webhook secret length requirements
 - `2024-02-02T02:16:05Z` — **Riley Brooks**: docs: Expand roadmap for education module epics across packages
+- `2024-02-02T02:21:15Z` — **Jonah Blake**: Fix pipeline stage reorder off-by-one after incident review
