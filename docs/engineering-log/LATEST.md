@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14627
-- when: 2024-02-02T17:10:00Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 14628
+- when: 2024-02-02T18:20:45Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix pipeline stage reorder off-by-one
-- checksum: 44025b619f18f36105d6e828836d39b2c0b4884c32eea178425f2be183789ac0
+- kind: refactor
+- message: Reorganize Fastify plugin registration order
+- checksum: f29dc306bdd7d72a2e4f85fda02957a3b2c155a115e69dfbb1c909d3ff7707b9
