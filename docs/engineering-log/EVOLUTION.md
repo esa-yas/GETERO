@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14628 / 37897
+Progress: 14629 / 37897
 
-- `2024-02-01T18:50:22Z` — **Riley Brooks**: fix: Fix race condition in notification queue across packages
 - `2024-02-01T18:56:21Z` — **Hannah Lind**: perf: Batch notification inserts for burst events in API gateway
 - `2024-02-01T20:52:46Z` — **Elena Rossi**: feat: Add milestone tracking for projects
 - `2024-02-01T21:18:54Z` — **Ava Chen**: Add project kanban move regression tests
@@ -44,3 +43,4 @@ Progress: 14628 / 37897
 - `2024-02-02T16:31:43Z` — **Noah Okonkwo**: fix: Fix soft-deleted customers appearing in search in API gateway
 - `2024-02-02T17:10:00Z` — **Ava Chen**: fix: Fix pipeline stage reorder off-by-one
 - `2024-02-02T18:20:45Z` — **Amira Hassan**: Reorganize Fastify plugin registration order
+- `2024-02-02T18:20:51Z` — **Riley Brooks**: feat: Add sales pipeline and stage transitions behind feature flag
