@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14620
-- when: 2024-02-02T15:36:32Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 14621
+- when: 2024-02-02T15:40:31Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix file upload MIME allowlist bypass with better error codes
-- checksum: 0fa0197a79640af24aa1f54a5f557bd30e74fcfc6563bfa36fb2683966b997b8
+- kind: feat
+- message: feat: Add project and task domain models in API gateway
+- checksum: a7d21ea5eada28140a54f9890c31dfc45ad91393fb5d32af052da1662a811f52
