@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14602
-- when: 2024-02-02T07:18:49Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 14603
+- when: 2024-02-02T08:04:01Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: feat
-- message: Add LMS course and lesson schema
-- checksum: a1456bb3569af45d4df541302a5219714658db3eab5b019aee945ec3f89a67fd
+- kind: refactor
+- message: refactor: Normalize list DTO mappers across modules
+- checksum: 9255c6453ef55dcda2d51cfcb6660ea33c4adb8961e4944ebfdc557789eb9e9c
