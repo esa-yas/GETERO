@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14638 / 37897
+Progress: 14639 / 37897
 
-- `2024-02-02T04:29:45Z` — **Riley Brooks**: feat: Add project and task domain models behind feature flag
 - `2024-02-02T04:50:18Z` — **Riley Brooks**: Upgrade Prisma and regenerate client (#6600)
 - `2024-02-02T05:28:28Z` — **Riley Brooks**: security: Enforce tenant isolation on CRM list endpoints
 - `2024-02-02T07:18:49Z` — **Hannah Lind**: Add LMS course and lesson schema
@@ -44,3 +43,4 @@ Progress: 14638 / 37897
 - `2024-02-02T21:17:26Z` — **Sofia Park**: Split HR module into attendance and leave services
 - `2024-02-02T21:21:46Z` — **Theo Martin**: Reorganize Fastify plugin registration order behind feature flag
 - `2024-02-02T22:13:40Z` — **Marcus Webb**: feat: Add performance review cycle entities across packages
+- `2024-02-02T23:40:19Z` — **Theo Martin**: Fix race condition in notification queue

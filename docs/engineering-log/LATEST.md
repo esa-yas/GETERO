@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14638
-- when: 2024-02-02T22:13:40Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 14639
+- when: 2024-02-02T23:40:19Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add performance review cycle entities across packages
-- checksum: 3a41d5b19a8e9d16c890fe26f55af5e6746fc7216f17e5d2433b62a2e0f17cf7
+- kind: fix
+- message: Fix race condition in notification queue
+- checksum: 743c7ea288b8497d2d1bad41dc6e74459c57df8e09364ad8d16d6d548931c079
