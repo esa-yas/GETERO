@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14642
-- when: 2024-02-03T07:46:26Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 14643
+- when: 2024-02-03T11:23:08Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix soft-deleted customers appearing in search in API gateway
-- checksum: 542593859d47930397e777d9302c9b11d943c0f82b9df3332015a9e14c3fa823
+- kind: perf
+- message: Add covering indexes for task board queries
+- checksum: e0ce10d20b86fc80e4fcfe22c904fe1f5a31aed53ce96eb7e6b6788d6bcc1721
