@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14647
-- when: 2024-02-03T14:40:28Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 14648
+- when: 2024-02-03T15:44:40Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: test
-- message: Add leave approval workflow tests for multi-tenant path
-- checksum: aabd7166bd0dca23b5947b2ee96c521568fcad876e19cebf6b50d5cbe881df40
+- kind: feat
+- message: feat: Add notification center scaffolding with better error codes
+- checksum: 82ebe9a6f5634874c9bd30cf2dbfa508590ba3f08519a89cdc72d8d6f82d3932
