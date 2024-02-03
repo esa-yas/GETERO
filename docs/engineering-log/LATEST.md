@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14640
-- when: 2024-02-03T03:44:09Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 14641
+- when: 2024-02-03T06:56:51Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix race condition in notification queue
-- checksum: eea9fc0bb76b12d19c0d0f44366e5b90a1fc9cea005aa287b5ee511b1d41ed88
+- kind: test
+- message: Add integration tests for lead conversion in API gateway
+- checksum: 5ce12d3078f6017c69bde31797ff507bf70c8a00c05db60514ecc874f9084322

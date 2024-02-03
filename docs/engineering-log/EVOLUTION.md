@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14640 / 37897
+Progress: 14641 / 37897
 
-- `2024-02-02T05:28:28Z` — **Riley Brooks**: security: Enforce tenant isolation on CRM list endpoints
 - `2024-02-02T07:18:49Z` — **Hannah Lind**: Add LMS course and lesson schema
 - `2024-02-02T08:04:01Z` — **Kai Nakamura**: refactor: Normalize list DTO mappers across modules
 - `2024-02-02T08:22:14Z` — **Leo Petrov**: Add signed URL pattern for file downloads in API gateway
@@ -44,3 +43,4 @@ Progress: 14640 / 37897
 - `2024-02-02T22:13:40Z` — **Marcus Webb**: feat: Add performance review cycle entities across packages
 - `2024-02-02T23:40:19Z` — **Theo Martin**: Fix race condition in notification queue
 - `2024-02-03T03:44:09Z` — **Amira Hassan**: Fix race condition in notification queue
+- `2024-02-03T06:56:51Z` — **Jonah Blake**: Add integration tests for lead conversion in API gateway
