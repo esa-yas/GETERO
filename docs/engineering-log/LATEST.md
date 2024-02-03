@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14641
-- when: 2024-02-03T06:56:51Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 14642
+- when: 2024-02-03T07:46:26Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: test
-- message: Add integration tests for lead conversion in API gateway
-- checksum: 5ce12d3078f6017c69bde31797ff507bf70c8a00c05db60514ecc874f9084322
+- kind: fix
+- message: fix: Fix soft-deleted customers appearing in search in API gateway
+- checksum: 542593859d47930397e777d9302c9b11d943c0f82b9df3332015a9e14c3fa823
