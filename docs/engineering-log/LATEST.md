@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14644
-- when: 2024-02-03T11:54:36Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 14645
+- when: 2024-02-03T12:18:29Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
 - kind: feat
-- message: Add customer communication history notes with better error codes
-- checksum: eb7ec9bb8ce4800e9ac708e87ae689878bf32f2d624d552fd7670fe7c1f4fa53
+- message: Add opportunity amount forecasting fields behind feature flag
+- checksum: 2bd4a48eaf5b7b27769068be7d78dadc55e1b1998fc2a703640f438cd9e0afe3

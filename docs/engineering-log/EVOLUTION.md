@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14644 / 37897
+Progress: 14645 / 37897
 
-- `2024-02-02T09:13:18Z` — **Marcus Webb**: fix: Fix leave balance double-decrement
 - `2024-02-02T09:33:30Z` — **Noah Okonkwo**: fix: Fix pipeline stage reorder off-by-one
 - `2024-02-02T09:47:16Z` — **Leo Petrov**: feat: Add webhook endpoint registration across packages
 - `2024-02-02T09:58:27Z` — **Amira Hassan**: feat: Add LMS course and lesson schema
@@ -44,3 +43,4 @@ Progress: 14644 / 37897
 - `2024-02-03T07:46:26Z` — **Kai Nakamura**: fix: Fix soft-deleted customers appearing in search in API gateway
 - `2024-02-03T11:23:08Z` — **Ava Chen**: Add covering indexes for task board queries
 - `2024-02-03T11:54:36Z` — **Riley Brooks**: Add customer communication history notes with better error codes
+- `2024-02-03T12:18:29Z` — **Jonah Blake**: Add opportunity amount forecasting fields behind feature flag
