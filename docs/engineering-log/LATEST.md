@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14645
-- when: 2024-02-03T12:18:29Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 14646
+- when: 2024-02-03T14:40:05Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
 - kind: feat
-- message: Add opportunity amount forecasting fields behind feature flag
-- checksum: 2bd4a48eaf5b7b27769068be7d78dadc55e1b1998fc2a703640f438cd9e0afe3
+- message: Add lead capture and qualification workflow
+- checksum: f9a59266cc970eeb5f657e39f7240d3a67bbbcff70501e77358629aba6d55d84
