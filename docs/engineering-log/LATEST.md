@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14654
-- when: 2024-02-04T02:00:28Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 14655
+- when: 2024-02-04T07:09:49Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add API key management for integrations with better error codes
-- checksum: 996ab0a558c84b67ea6d297c4b60d9a1a4440d7ae0436d286e74ecefb74a2b79
+- kind: fix
+- message: fix: Fix leave balance double-decrement for multi-tenant path
+- checksum: 62ef758b1ad472dc87e88bd21c5e4b7bb119c50fc9e3bd3953166664c3b698a7
