@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14659
-- when: 2024-02-04T10:46:52Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 14660
+- when: 2024-02-04T13:16:28Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add lead capture and qualification workflow with better error codes
-- checksum: 68ea2fae37345afe7d9c560fa621a66a664d647e4f26746daad505e8d1b84194
+- kind: fix
+- message: fix: Fix exam attempt score rounding after incident review
+- checksum: a24f9ad0abfa1ed8da258343db87fb54c242e4cac4092ef98dccaf5ed0e7e139
