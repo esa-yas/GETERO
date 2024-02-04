@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14660
-- when: 2024-02-04T13:16:28Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 14661
+- when: 2024-02-04T13:37:32Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix exam attempt score rounding after incident review
-- checksum: a24f9ad0abfa1ed8da258343db87fb54c242e4cac4092ef98dccaf5ed0e7e139
+- kind: feat
+- message: feat: Add sprint planning entities across packages
+- checksum: 8e1abb2971ce6dd9b15f88bd6350301234c48b4775d749b452c75383f864e304
