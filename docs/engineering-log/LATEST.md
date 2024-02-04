@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14666
-- when: 2024-02-04T19:00:12Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 14667
+- when: 2024-02-04T21:32:44Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add assignment submission flow
-- checksum: cf245f053cafe13df3e29570f95e2872e945e49217c94d2272a96b7b4c6a9ee3
+- kind: refactor
+- message: refactor: Refactor CRM repositories for tenant scoping after incident review
+- checksum: ade288fbbd19be354d5150cd2d83f593c790a207f1e2427e946b5be24474b1d7
