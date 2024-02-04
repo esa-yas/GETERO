@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14661 / 37897
+Progress: 14662 / 37897
 
-- `2024-02-02T15:45:20Z` — **Leo Petrov**: fix: Fix sprint date validation when overlapping
 - `2024-02-02T15:54:22Z` — **Riley Brooks**: perf: Batch notification inserts for burst events
 - `2024-02-02T16:02:50Z` — **Hannah Lind**: test: Add contract validation schema tests (#6624)
 - `2024-02-02T16:17:15Z` — **Hannah Lind**: Document CRM pipeline stage contracts (#6625)
@@ -44,3 +43,4 @@ Progress: 14661 / 37897
 - `2024-02-04T10:46:52Z` — **Diego Alvarez**: feat: Add lead capture and qualification workflow with better error codes
 - `2024-02-04T13:16:28Z` — **Amira Hassan**: fix: Fix exam attempt score rounding after incident review
 - `2024-02-04T13:37:32Z` — **Ava Chen**: feat: Add sprint planning entities across packages
+- `2024-02-04T15:54:44Z` — **Leo Petrov**: fix: Fix exam attempt score rounding
