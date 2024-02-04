@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14652
-- when: 2024-02-03T23:23:43Z
+- commit_index: 14653
+- when: 2024-02-04T01:22:49Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix task assignee unique constraint clash
-- checksum: 9d3611698a353b64d5b1211ad65e9b9ca39b14648f4db3105b02e5d63512e9a2
+- kind: perf
+- message: Add covering indexes for task board queries with better error codes
+- checksum: 90718e285cf680dd7386ab829e38834b19caa14a5ea42ac3581b24473d8a803b
