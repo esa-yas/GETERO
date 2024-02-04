@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14665 / 37897
+Progress: 14666 / 37897
 
-- `2024-02-02T16:31:43Z` — **Noah Okonkwo**: fix: Fix soft-deleted customers appearing in search in API gateway
 - `2024-02-02T17:10:00Z` — **Ava Chen**: fix: Fix pipeline stage reorder off-by-one
 - `2024-02-02T18:20:45Z` — **Amira Hassan**: Reorganize Fastify plugin registration order
 - `2024-02-02T18:20:51Z` — **Riley Brooks**: feat: Add sales pipeline and stage transitions behind feature flag
@@ -44,3 +43,4 @@ Progress: 14665 / 37897
 - `2024-02-04T16:54:36Z` — **Hannah Lind**: fix: Fix file upload MIME allowlist bypass
 - `2024-02-04T17:28:39Z` — **Grace Osei**: feat: Add learning path composition
 - `2024-02-04T18:12:21Z` — **Elena Rossi**: feat: Add lead capture and qualification workflow (#6665)
+- `2024-02-04T19:00:12Z` — **Ava Chen**: feat: Add assignment submission flow
