@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14664
-- when: 2024-02-04T17:28:39Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 14665
+- when: 2024-02-04T18:12:21Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add learning path composition
-- checksum: f669cc7e89661086a54a2250ca6cb982304bfe183a4e6357fe1627ab84426de4
+- message: feat: Add lead capture and qualification workflow (#6665)
+- checksum: 2ba98a6655a8760e7d44ce399064758c09ba0427b3416aadb536036562edecc8
