@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14655
-- when: 2024-02-04T07:09:49Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 14656
+- when: 2024-02-04T07:54:40Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix leave balance double-decrement for multi-tenant path
-- checksum: 62ef758b1ad472dc87e88bd21c5e4b7bb119c50fc9e3bd3953166664c3b698a7
+- kind: chore
+- message: Align ESLint rules across packages
+- checksum: 15daf8725fd6b0d19286db85b2e23b0d9d4c159edac8cd777a302fe499f428c1
