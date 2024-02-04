@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14663
-- when: 2024-02-04T16:54:36Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 14664
+- when: 2024-02-04T17:28:39Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix file upload MIME allowlist bypass
-- checksum: ed8f29b6227197433eae860daaa1c1142590551a12140483bbf9a6c9db8dec80
+- kind: feat
+- message: feat: Add learning path composition
+- checksum: f669cc7e89661086a54a2250ca6cb982304bfe183a4e6357fe1627ab84426de4
