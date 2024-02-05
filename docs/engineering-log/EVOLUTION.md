@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14685 / 37897
+Progress: 14686 / 37897
 
-- `2024-02-03T14:40:05Z` — **Elena Rossi**: Add lead capture and qualification workflow
 - `2024-02-03T14:40:28Z` — **Elena Rossi**: Add leave approval workflow tests for multi-tenant path
 - `2024-02-03T15:44:40Z` — **Noah Okonkwo**: feat: Add notification center scaffolding with better error codes
 - `2024-02-03T16:59:59Z` — **Noah Okonkwo**: test: Add contract validation schema tests
@@ -44,3 +43,4 @@ Progress: 14685 / 37897
 - `2024-02-05T11:11:59Z` — **Elena Rossi**: Expand CRM customer search unit tests (#6683)
 - `2024-02-05T11:33:53Z` — **Priya Nair**: refactor: Split HR module into attendance and leave services
 - `2024-02-05T11:41:37Z` — **Priya Nair**: Add project kanban move regression tests with better error codes
+- `2024-02-05T12:22:58Z` — **Theo Martin**: test: Add course enrollment integration coverage behind feature flag
