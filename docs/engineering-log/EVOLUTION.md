@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14681 / 37897
+Progress: 14682 / 37897
 
-- `2024-02-03T07:46:26Z` — **Kai Nakamura**: fix: Fix soft-deleted customers appearing in search in API gateway
 - `2024-02-03T11:23:08Z` — **Ava Chen**: Add covering indexes for task board queries
 - `2024-02-03T11:54:36Z` — **Riley Brooks**: Add customer communication history notes with better error codes
 - `2024-02-03T12:18:29Z` — **Jonah Blake**: Add opportunity amount forecasting fields behind feature flag
@@ -44,3 +43,4 @@ Progress: 14681 / 37897
 - `2024-02-05T08:48:36Z` — **Noah Okonkwo**: refactor: Split HR module into attendance and leave services (#6679)
 - `2024-02-05T10:45:42Z` — **Kai Nakamura**: security: Add signed URL pattern for file downloads with better error codes
 - `2024-02-05T10:59:11Z` — **Ava Chen**: Add course enrollment integration coverage with better error codes
+- `2024-02-05T11:03:08Z` — **Ava Chen**: Optimize customer search query performance in API gateway
