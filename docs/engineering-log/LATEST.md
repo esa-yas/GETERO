@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14679
-- when: 2024-02-05T08:48:36Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 14680
+- when: 2024-02-05T10:45:42Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Split HR module into attendance and leave services (#6679)
-- checksum: cbf178d92e53a58ea97bb1ce2a7b79f4ecbd2d296dbb59bc06f3ae55282c72de
+- kind: security
+- message: security: Add signed URL pattern for file downloads with better error codes
+- checksum: b510e063c734bff0427f372026f41f9f43ba35d65ea0c76940ef9a58bb958e16
