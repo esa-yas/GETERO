@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14678
-- when: 2024-02-05T08:22:01Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 14679
+- when: 2024-02-05T08:48:36Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: test
-- message: test: Expand CRM customer search unit tests
-- checksum: 9a6b492aadd2649c9d8718f399b180f4c2688a625dc966c98944a1063df90f19
+- kind: refactor
+- message: refactor: Split HR module into attendance and leave services (#6679)
+- checksum: cbf178d92e53a58ea97bb1ce2a7b79f4ecbd2d296dbb59bc06f3ae55282c72de
