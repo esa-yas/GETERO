@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14697
-- when: 2024-02-05T17:18:32Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 14698
+- when: 2024-02-05T18:24:09Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: perf
-- message: Improve database indexing strategy for CRM
-- checksum: 0a843118a0efbf5858b4028d84f4f03bd6adcec167e0daf560d33b5dd250ad44
+- kind: security
+- message: security: Add signed URL pattern for file downloads after incident review
+- checksum: 70905b8daa9f2d327b70bafe2b23bf8b14d881f268b6dfda5f8b38737b24225e
