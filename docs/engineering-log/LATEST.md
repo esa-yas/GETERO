@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14673
-- when: 2024-02-05T05:36:08Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 14674
+- when: 2024-02-05T07:02:56Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix CRM search pagination total count
-- checksum: 91ccf28712ed5a460e7e2048fe07419d853598d162a11d7a3adf1c5fcb511f73
+- kind: chore
+- message: chore: Update React Query defaults for stale times
+- checksum: 0b413a75b55fd7440fb1daf780aabd86370e1f5ed8ac8a67d493f5fe69971249
