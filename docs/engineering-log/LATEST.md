@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14667
-- when: 2024-02-04T21:32:44Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 14668
+- when: 2024-02-05T00:06:36Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Refactor CRM repositories for tenant scoping after incident review
-- checksum: ade288fbbd19be354d5150cd2d83f593c790a207f1e2427e946b5be24474b1d7
+- kind: feat
+- message: feat: Add assignment submission flow
+- checksum: c56b6c947831bfb0b75cfde27d3aeefc236e0ebd7d1e0bda254440c949bd8b28
