@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14669
-- when: 2024-02-05T01:00:23Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 14670
+- when: 2024-02-05T01:08:29Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: chore
-- message: Refresh seed data for demo organization in API gateway
-- checksum: 419680448a553fd6096a3096256b7e7d50520144a0ebbe7c87940bc63628a9d5
+- kind: feat
+- message: feat: Add CRM customer profile model for multi-tenant path
+- checksum: 01dc2af7f466fa3a271812b580eedec2b83e8f4a9b167ada92f5ac6a57b720f5
