@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14687 / 37897
+Progress: 14688 / 37897
 
-- `2024-02-03T15:44:40Z` — **Noah Okonkwo**: feat: Add notification center scaffolding with better error codes
 - `2024-02-03T16:59:59Z` — **Noah Okonkwo**: test: Add contract validation schema tests
 - `2024-02-03T18:05:59Z` — **Diego Alvarez**: chore: Refresh seed data for demo organization behind feature flag
 - `2024-02-03T20:34:50Z` — **Marcus Webb**: perf: Cache dashboard KPI partial aggregates
@@ -44,3 +43,4 @@ Progress: 14687 / 37897
 - `2024-02-05T11:41:37Z` — **Priya Nair**: Add project kanban move regression tests with better error codes
 - `2024-02-05T12:22:58Z` — **Theo Martin**: test: Add course enrollment integration coverage behind feature flag
 - `2024-02-05T13:19:18Z` — **Theo Martin**: Add covering indexes for task board queries
+- `2024-02-05T13:47:44Z` — **Marcus Webb**: Align ESLint rules across packages
