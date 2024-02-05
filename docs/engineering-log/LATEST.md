@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14694
-- when: 2024-02-05T16:25:13Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 14695
+- when: 2024-02-05T17:10:56Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add contract validation schema tests behind feature flag
-- checksum: 04c6dfe8fd8760aa1fc07acf6f63da7ea6c02d6589b15206d801b7e89cbb1bd9
+- kind: feat
+- message: feat: Add sales pipeline and stage transitions across packages
+- checksum: f3e79d86b2202e54284c1396a17f61d40549ac6f77c19f716f86842e8b6cd8e5

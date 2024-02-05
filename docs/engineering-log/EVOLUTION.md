@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14694 / 37897
+Progress: 14695 / 37897
 
-- `2024-02-04T07:09:49Z` — **Grace Osei**: fix: Fix leave balance double-decrement for multi-tenant path
 - `2024-02-04T07:54:40Z` — **Sofia Park**: Align ESLint rules across packages
 - `2024-02-04T08:14:47Z` — **Grace Osei**: test: Expand CRM customer search unit tests
 - `2024-02-04T10:06:25Z` — **Leo Petrov**: feat: Add attendance clock-in/out endpoints across packages
@@ -44,3 +43,4 @@ Progress: 14694 / 37897
 - `2024-02-05T14:46:40Z` — **Jonah Blake**: Fix pipeline stage reorder off-by-one
 - `2024-02-05T16:00:58Z` — **Jonah Blake**: Add task comments and mentions after incident review
 - `2024-02-05T16:25:13Z` — **Ava Chen**: test: Add contract validation schema tests behind feature flag
+- `2024-02-05T17:10:56Z` — **Jonah Blake**: feat: Add sales pipeline and stage transitions across packages
