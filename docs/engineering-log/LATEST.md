@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14701
-- when: 2024-02-05T20:40:48Z
+- commit_index: 14702
+- when: 2024-02-05T20:53:02Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Refresh seed data for demo organization across packages
-- checksum: 7a8555d6b96be84a005e68075cd8834cf7dae57c1d0ace5a6cc85d18ddf4ec3e
+- kind: refactor
+- message: Split HR module into attendance and leave services
+- checksum: f5624e6e0300af80420dd92093f232ff00518d8f00ce50da210b8ba83c3b59ce
