@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14670 / 37897
+Progress: 14671 / 37897
 
-- `2024-02-02T18:55:43Z` — **Riley Brooks**: Add CRM customer profile model (#6631)
 - `2024-02-02T19:19:28Z` — **Theo Martin**: test: Add project kanban move regression tests across packages
 - `2024-02-02T20:19:56Z` — **Noah Okonkwo**: fix: Fix pipeline stage reorder off-by-one behind feature flag
 - `2024-02-02T20:28:03Z` — **Hannah Lind**: Fix CRM search pagination total count with better error codes
@@ -44,3 +43,4 @@ Progress: 14670 / 37897
 - `2024-02-05T00:06:36Z` — **Riley Brooks**: feat: Add assignment submission flow
 - `2024-02-05T01:00:23Z` — **Grace Osei**: Refresh seed data for demo organization in API gateway
 - `2024-02-05T01:08:29Z` — **Kai Nakamura**: feat: Add CRM customer profile model for multi-tenant path
+- `2024-02-05T02:28:40Z` — **Marcus Webb**: fix: Fix task assignee unique constraint clash
