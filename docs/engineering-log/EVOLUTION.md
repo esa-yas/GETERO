@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14676 / 37897
+Progress: 14677 / 37897
 
-- `2024-02-02T21:21:46Z` — **Theo Martin**: Reorganize Fastify plugin registration order behind feature flag
 - `2024-02-02T22:13:40Z` — **Marcus Webb**: feat: Add performance review cycle entities across packages
 - `2024-02-02T23:40:19Z` — **Theo Martin**: Fix race condition in notification queue
 - `2024-02-03T03:44:09Z` — **Amira Hassan**: Fix race condition in notification queue
@@ -44,3 +43,4 @@ Progress: 14676 / 37897
 - `2024-02-05T07:02:56Z` — **Hannah Lind**: chore: Update React Query defaults for stale times
 - `2024-02-05T07:04:01Z` — **Grace Osei**: Upgrade Prisma and regenerate client
 - `2024-02-05T07:25:35Z` — **Elena Rossi**: fix: Fix soft-deleted customers appearing in search
+- `2024-02-05T08:04:49Z` — **Sofia Park**: fix: Fix file upload MIME allowlist bypass behind feature flag
