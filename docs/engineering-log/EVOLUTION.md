@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14704 / 37897
+Progress: 14705 / 37897
 
-- `2024-02-04T18:12:21Z` — **Elena Rossi**: feat: Add lead capture and qualification workflow (#6665)
 - `2024-02-04T19:00:12Z` — **Ava Chen**: feat: Add assignment submission flow
 - `2024-02-04T21:32:44Z` — **Kai Nakamura**: refactor: Refactor CRM repositories for tenant scoping after incident review
 - `2024-02-05T00:06:36Z` — **Riley Brooks**: feat: Add assignment submission flow
@@ -44,3 +43,4 @@ Progress: 14704 / 37897
 - `2024-02-05T20:53:02Z` — **Hannah Lind**: Split HR module into attendance and leave services
 - `2024-02-05T21:25:13Z` — **Kai Nakamura**: chore: Update React Query defaults for stale times with better error codes
 - `2024-02-05T21:31:32Z` — **Kai Nakamura**: Add leave approval workflow tests behind feature flag
+- `2024-02-05T23:21:30Z` — **Kai Nakamura**: Fix race condition in notification queue
