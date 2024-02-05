@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14700
-- when: 2024-02-05T20:12:24Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 14701
+- when: 2024-02-05T20:40:48Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix attendance timezone boundary with better error codes
-- checksum: 3b61ff3aaeb7d376eff351c38254ba492d6ef56ce833ebe5b60e3d463b27e8fe
+- kind: chore
+- message: chore: Refresh seed data for demo organization across packages
+- checksum: 7a8555d6b96be84a005e68075cd8834cf7dae57c1d0ace5a6cc85d18ddf4ec3e

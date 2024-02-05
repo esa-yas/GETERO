@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14700 / 37897
+Progress: 14701 / 37897
 
-- `2024-02-04T13:37:32Z` — **Ava Chen**: feat: Add sprint planning entities across packages
 - `2024-02-04T15:54:44Z` — **Leo Petrov**: fix: Fix exam attempt score rounding
 - `2024-02-04T16:54:36Z` — **Hannah Lind**: fix: Fix file upload MIME allowlist bypass
 - `2024-02-04T17:28:39Z` — **Grace Osei**: feat: Add learning path composition
@@ -44,3 +43,4 @@ Progress: 14700 / 37897
 - `2024-02-05T18:24:09Z` — **Riley Brooks**: security: Add signed URL pattern for file downloads after incident review
 - `2024-02-05T18:42:50Z` — **Riley Brooks**: Add instructor dashboard aggregate queries in API gateway
 - `2024-02-05T20:12:24Z` — **Jonah Blake**: fix: Fix attendance timezone boundary with better error codes
+- `2024-02-05T20:40:48Z` — **Hannah Lind**: chore: Refresh seed data for demo organization across packages
