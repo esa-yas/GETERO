@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14684
-- when: 2024-02-05T11:33:53Z
+- commit_index: 14685
+- when: 2024-02-05T11:41:37Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Split HR module into attendance and leave services
-- checksum: 7fa48618ac8a440b7d52fa1d27a13559f094f1c6c61de7adf66d1ee7d4cf6240
+- kind: test
+- message: Add project kanban move regression tests with better error codes
+- checksum: 6712e57e6cea4d08ef215bff0447e7651984d267346250e06407f3f1891ea84d
