@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14698 / 37897
+Progress: 14699 / 37897
 
-- `2024-02-04T10:46:52Z` — **Diego Alvarez**: feat: Add lead capture and qualification workflow with better error codes
 - `2024-02-04T13:16:28Z` — **Amira Hassan**: fix: Fix exam attempt score rounding after incident review
 - `2024-02-04T13:37:32Z` — **Ava Chen**: feat: Add sprint planning entities across packages
 - `2024-02-04T15:54:44Z` — **Leo Petrov**: fix: Fix exam attempt score rounding
@@ -44,3 +43,4 @@ Progress: 14698 / 37897
 - `2024-02-05T17:17:42Z` — **Jonah Blake**: Restrict role assignment to org admins with better error codes
 - `2024-02-05T17:18:32Z` — **Grace Osei**: Improve database indexing strategy for CRM
 - `2024-02-05T18:24:09Z` — **Riley Brooks**: security: Add signed URL pattern for file downloads after incident review
+- `2024-02-05T18:42:50Z` — **Riley Brooks**: Add instructor dashboard aggregate queries in API gateway
