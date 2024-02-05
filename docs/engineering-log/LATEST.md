@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14674
-- when: 2024-02-05T07:02:56Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 14675
+- when: 2024-02-05T07:04:01Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
 - kind: chore
-- message: chore: Update React Query defaults for stale times
-- checksum: 0b413a75b55fd7440fb1daf780aabd86370e1f5ed8ac8a67d493f5fe69971249
+- message: Upgrade Prisma and regenerate client
+- checksum: 1d06d3304ee10b0c0233627d68b68360c17e50e962cb6cbeddba6e6e40a16641
