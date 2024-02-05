@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14689 / 37897
+Progress: 14690 / 37897
 
-- `2024-02-03T18:05:59Z` — **Diego Alvarez**: chore: Refresh seed data for demo organization behind feature flag
 - `2024-02-03T20:34:50Z` — **Marcus Webb**: perf: Cache dashboard KPI partial aggregates
 - `2024-02-03T23:23:43Z` — **Noah Okonkwo**: Fix task assignee unique constraint clash
 - `2024-02-04T01:22:49Z` — **Noah Okonkwo**: Add covering indexes for task board queries with better error codes
@@ -44,3 +43,4 @@ Progress: 14689 / 37897
 - `2024-02-05T13:19:18Z` — **Theo Martin**: Add covering indexes for task board queries
 - `2024-02-05T13:47:44Z` — **Marcus Webb**: Align ESLint rules across packages
 - `2024-02-05T14:04:57Z` — **Theo Martin**: perf: Cache dashboard KPI partial aggregates
+- `2024-02-05T14:19:31Z` — **Noah Okonkwo**: feat: Add task comments and mentions (#6690)
