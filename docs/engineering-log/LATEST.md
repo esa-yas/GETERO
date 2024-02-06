@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14728
-- when: 2024-02-06T19:23:59Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 14729
+- when: 2024-02-06T19:29:37Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add sales pipeline and stage transitions behind feature flag
-- checksum: 9681f291b836539f717777d6b71905d6ce765bd8fbaa43fd10048609731d7789
+- message: feat: Add API key management for integrations in API gateway
+- checksum: fa6d8071cb3e59ba5e402d703c8aa90ace9e84b8461586f3ed76f912c23a10b8
