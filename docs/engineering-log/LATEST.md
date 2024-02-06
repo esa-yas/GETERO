@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14727
-- when: 2024-02-06T18:33:25Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 14728
+- when: 2024-02-06T19:23:59Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
 - kind: feat
-- message: Add API key management for integrations across packages
-- checksum: da0766ebe6b7e90c23174785802c97e4d906f8fdd7a243389832e2eb5c3c83ca
+- message: feat: Add sales pipeline and stage transitions behind feature flag
+- checksum: 9681f291b836539f717777d6b71905d6ce765bd8fbaa43fd10048609731d7789
