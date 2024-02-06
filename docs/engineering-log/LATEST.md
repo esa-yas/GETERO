@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14724
-- when: 2024-02-06T15:23:52Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 14725
+- when: 2024-02-06T15:37:06Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Upgrade Prisma and regenerate client across packages
-- checksum: 041acc11268a7da9a3cb3ec3b2dc1510ecd59cea860649acd8bdfc1b61d964b0
+- kind: feat
+- message: feat: Add sprint planning entities after incident review
+- checksum: 307afaccb3b82e95f824124aeae03e49b9d67b0fab595d567cc66d0fa5b1df87

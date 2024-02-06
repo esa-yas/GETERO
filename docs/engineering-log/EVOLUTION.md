@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14724 / 37897
+Progress: 14725 / 37897
 
-- `2024-02-05T11:41:37Z` — **Priya Nair**: Add project kanban move regression tests with better error codes
 - `2024-02-05T12:22:58Z` — **Theo Martin**: test: Add course enrollment integration coverage behind feature flag
 - `2024-02-05T13:19:18Z` — **Theo Martin**: Add covering indexes for task board queries
 - `2024-02-05T13:47:44Z` — **Marcus Webb**: Align ESLint rules across packages
@@ -44,3 +43,4 @@ Progress: 14724 / 37897
 - `2024-02-06T14:39:11Z` — **Grace Osei**: docs: Expand roadmap for education module epics with better error codes
 - `2024-02-06T14:57:56Z` — **Kai Nakamura**: test: Add contract validation schema tests for multi-tenant path
 - `2024-02-06T15:23:52Z` — **Grace Osei**: chore: Upgrade Prisma and regenerate client across packages
+- `2024-02-06T15:37:06Z` — **Priya Nair**: feat: Add sprint planning entities after incident review
