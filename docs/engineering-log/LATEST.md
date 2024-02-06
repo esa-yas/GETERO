@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14731
-- when: 2024-02-06T20:40:25Z
+- commit_index: 14732
+- when: 2024-02-06T23:01:00Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add project kanban move regression tests
-- checksum: 7143130390078b09a6b47a04985e7ce44d798f54b97b0020d56470b7425c7ebb
+- kind: perf
+- message: perf: Improve database indexing strategy for CRM
+- checksum: 795f4c56596c838f6ea7b851f3cbae5b4f146ffb854a59fcb6928dcbc766be7e
