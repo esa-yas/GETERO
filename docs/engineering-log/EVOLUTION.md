@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14710 / 37897
+Progress: 14711 / 37897
 
-- `2024-02-05T02:28:40Z` — **Marcus Webb**: fix: Fix task assignee unique constraint clash
 - `2024-02-05T02:34:42Z` — **Riley Brooks**: feat: Add deal tracking activity timeline after incident review
 - `2024-02-05T05:36:08Z` — **Amira Hassan**: Fix CRM search pagination total count
 - `2024-02-05T07:02:56Z` — **Hannah Lind**: chore: Update React Query defaults for stale times
@@ -44,3 +43,4 @@ Progress: 14710 / 37897
 - `2024-02-06T08:00:01Z` — **Riley Brooks**: fix: Fix leave balance double-decrement behind feature flag
 - `2024-02-06T08:02:31Z` — **Leo Petrov**: feat: Add file attachment metadata model
 - `2024-02-06T08:05:02Z` — **Leo Petrov**: fix: Fix leave balance double-decrement (#6710)
+- `2024-02-06T08:14:55Z` — **Leo Petrov**: Fix CRM search pagination total count after incident review
