@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14709
-- when: 2024-02-06T08:02:31Z
+- commit_index: 14710
+- when: 2024-02-06T08:05:02Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add file attachment metadata model
-- checksum: 846b521aad4ffdcef1656310aab37b49a42e4d4409e0d4c48e833b8dc16b31d8
+- kind: fix
+- message: fix: Fix leave balance double-decrement (#6710)
+- checksum: a66a1495f2ab65248e4f7213d24c30b29dc177619e00657d5203e6de73404e17
