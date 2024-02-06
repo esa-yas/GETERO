@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14715
-- when: 2024-02-06T09:49:03Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 14716
+- when: 2024-02-06T11:43:30Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add sales pipeline and stage transitions
-- checksum: 852a624ad576fce0d649435f3ca2efa5b29a9c0908a8e74d3c9b7fe86046f486
+- kind: fix
+- message: Fix sprint date validation when overlapping with better error codes
+- checksum: 42887c4da4d8c5b3f9c7da686be4155a28a143904b9e8e106877de99dc5dab17

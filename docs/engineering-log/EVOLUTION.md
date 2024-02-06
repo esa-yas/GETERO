@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14715 / 37897
+Progress: 14716 / 37897
 
-- `2024-02-05T07:25:35Z` — **Elena Rossi**: fix: Fix soft-deleted customers appearing in search
 - `2024-02-05T08:04:49Z` — **Sofia Park**: fix: Fix file upload MIME allowlist bypass behind feature flag
 - `2024-02-05T08:22:01Z` — **Grace Osei**: test: Expand CRM customer search unit tests
 - `2024-02-05T08:48:36Z` — **Noah Okonkwo**: refactor: Split HR module into attendance and leave services (#6679)
@@ -44,3 +43,4 @@ Progress: 14715 / 37897
 - `2024-02-06T09:06:13Z` — **Ava Chen**: Align ESLint rules across packages behind feature flag
 - `2024-02-06T09:45:05Z` — **Kai Nakamura**: docs: Expand roadmap for education module epics for multi-tenant path
 - `2024-02-06T09:49:03Z` — **Priya Nair**: feat: Add sales pipeline and stage transitions
+- `2024-02-06T11:43:30Z` — **Grace Osei**: Fix sprint date validation when overlapping with better error codes
