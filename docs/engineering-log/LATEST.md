@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14725
-- when: 2024-02-06T15:37:06Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 14726
+- when: 2024-02-06T17:30:55Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add sprint planning entities after incident review
-- checksum: 307afaccb3b82e95f824124aeae03e49b9d67b0fab595d567cc66d0fa5b1df87
+- kind: chore
+- message: Bump Fastify and security-related plugins with better error codes
+- checksum: f0488fc36af1ee96bb94877bed4aca5ce8fe231d4529dd8d22cf46d94b6184b9
