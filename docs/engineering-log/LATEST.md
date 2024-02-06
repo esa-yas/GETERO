@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14717
-- when: 2024-02-06T11:59:41Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 14718
+- when: 2024-02-06T13:51:04Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add task comments and mentions behind feature flag
-- checksum: cd53291ce7faae8931fa0fac0f074d62dbab1795f2c51667468b76c114e69eba
+- kind: security
+- message: Add signed URL pattern for file downloads
+- checksum: 8a60cd83c42fe58a9a7a58a952284ba79a039d402ebe1ff9537110acf93d216e
