@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14713 / 37897
+Progress: 14714 / 37897
 
-- `2024-02-05T07:02:56Z` — **Hannah Lind**: chore: Update React Query defaults for stale times
 - `2024-02-05T07:04:01Z` — **Grace Osei**: Upgrade Prisma and regenerate client
 - `2024-02-05T07:25:35Z` — **Elena Rossi**: fix: Fix soft-deleted customers appearing in search
 - `2024-02-05T08:04:49Z` — **Sofia Park**: fix: Fix file upload MIME allowlist bypass behind feature flag
@@ -44,3 +43,4 @@ Progress: 14713 / 37897
 - `2024-02-06T08:14:55Z` — **Leo Petrov**: Fix CRM search pagination total count after incident review
 - `2024-02-06T08:23:11Z` — **Marcus Webb**: Add contract validation schema tests (#6712)
 - `2024-02-06T09:06:13Z` — **Ava Chen**: Align ESLint rules across packages behind feature flag
+- `2024-02-06T09:45:05Z` — **Kai Nakamura**: docs: Expand roadmap for education module epics for multi-tenant path
