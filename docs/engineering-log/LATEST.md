@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14708
-- when: 2024-02-06T08:00:01Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 14709
+- when: 2024-02-06T08:02:31Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix leave balance double-decrement behind feature flag
-- checksum: bbce74cf3fa1a8a50ce8e9d9338f7dfb7085ceeb4aea774dcd4e7ab6eefd5d3c
+- kind: feat
+- message: feat: Add file attachment metadata model
+- checksum: 846b521aad4ffdcef1656310aab37b49a42e4d4409e0d4c48e833b8dc16b31d8
