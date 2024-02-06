@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14716
-- when: 2024-02-06T11:43:30Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 14717
+- when: 2024-02-06T11:59:41Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix sprint date validation when overlapping with better error codes
-- checksum: 42887c4da4d8c5b3f9c7da686be4155a28a143904b9e8e106877de99dc5dab17
+- kind: feat
+- message: feat: Add task comments and mentions behind feature flag
+- checksum: cd53291ce7faae8931fa0fac0f074d62dbab1795f2c51667468b76c114e69eba
