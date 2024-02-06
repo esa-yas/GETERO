@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14719
-- when: 2024-02-06T14:22:03Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 14720
+- when: 2024-02-06T14:27:21Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Refactor CRM repositories for tenant scoping (#6719)
-- checksum: b0b83fe3c72b091c0d20545314c520dca9065e3f024f5bca3cefa96164723ef3
+- kind: fix
+- message: Fix course enrollment capacity race for multi-tenant path
+- checksum: 0e3e0ddd96abf0f5a6c15a1bb0b15c759009adf1ac08b8142cbee22f2a8b374b
