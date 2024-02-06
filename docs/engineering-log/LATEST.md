@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14706
-- when: 2024-02-06T02:27:13Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 14707
+- when: 2024-02-06T07:25:18Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add learning path composition in API gateway
-- checksum: 8a16531a32487e1fe25c47ace91c6f2be5350bb9ca05d55c612d8f42c3616c5a
+- kind: fix
+- message: fix: Fix soft-deleted customers appearing in search behind feature flag
+- checksum: 3a47bd72298364ec3a3e82391e281afcc0e5ac812cd57bc76a91df785c4d1467
