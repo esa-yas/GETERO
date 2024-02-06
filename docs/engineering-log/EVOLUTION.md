@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14726 / 37897
+Progress: 14727 / 37897
 
-- `2024-02-05T13:19:18Z` — **Theo Martin**: Add covering indexes for task board queries
 - `2024-02-05T13:47:44Z` — **Marcus Webb**: Align ESLint rules across packages
 - `2024-02-05T14:04:57Z` — **Theo Martin**: perf: Cache dashboard KPI partial aggregates
 - `2024-02-05T14:19:31Z` — **Noah Okonkwo**: feat: Add task comments and mentions (#6690)
@@ -44,3 +43,4 @@ Progress: 14726 / 37897
 - `2024-02-06T15:23:52Z` — **Grace Osei**: chore: Upgrade Prisma and regenerate client across packages
 - `2024-02-06T15:37:06Z` — **Priya Nair**: feat: Add sprint planning entities after incident review
 - `2024-02-06T17:30:55Z` — **Noah Okonkwo**: Bump Fastify and security-related plugins with better error codes
+- `2024-02-06T18:33:25Z` — **Jonah Blake**: Add API key management for integrations across packages
