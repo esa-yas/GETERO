@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14707 / 37897
+Progress: 14708 / 37897
 
-- `2024-02-05T00:06:36Z` — **Riley Brooks**: feat: Add assignment submission flow
 - `2024-02-05T01:00:23Z` — **Grace Osei**: Refresh seed data for demo organization in API gateway
 - `2024-02-05T01:08:29Z` — **Kai Nakamura**: feat: Add CRM customer profile model for multi-tenant path
 - `2024-02-05T02:28:40Z` — **Marcus Webb**: fix: Fix task assignee unique constraint clash
@@ -44,3 +43,4 @@ Progress: 14707 / 37897
 - `2024-02-05T23:21:30Z` — **Kai Nakamura**: Fix race condition in notification queue
 - `2024-02-06T02:27:13Z` — **Noah Okonkwo**: feat: Add learning path composition in API gateway
 - `2024-02-06T07:25:18Z` — **Hannah Lind**: fix: Fix soft-deleted customers appearing in search behind feature flag
+- `2024-02-06T08:00:01Z` — **Riley Brooks**: fix: Fix leave balance double-decrement behind feature flag

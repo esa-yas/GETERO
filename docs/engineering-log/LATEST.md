@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14707
-- when: 2024-02-06T07:25:18Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 14708
+- when: 2024-02-06T08:00:01Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
 - kind: fix
-- message: fix: Fix soft-deleted customers appearing in search behind feature flag
-- checksum: 3a47bd72298364ec3a3e82391e281afcc0e5ac812cd57bc76a91df785c4d1467
+- message: fix: Fix leave balance double-decrement behind feature flag
+- checksum: bbce74cf3fa1a8a50ce8e9d9338f7dfb7085ceeb4aea774dcd4e7ab6eefd5d3c
