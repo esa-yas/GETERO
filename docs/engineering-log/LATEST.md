@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14761
-- when: 2024-02-07T20:13:30Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 14762
+- when: 2024-02-07T20:55:54Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Add HR leave policy configuration guide
-- checksum: cb3b74a91134894942487e8c2dd5d922bd99bc3999b4a37027437d1a6a80b4e3
+- kind: feat
+- message: feat: Add CRM customer profile model
+- checksum: 9604f18a6f24e948697882cef79149ed53eac338218e368434d38166c9a09ccf
