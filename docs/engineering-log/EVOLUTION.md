@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14738 / 37897
+Progress: 14739 / 37897
 
-- `2024-02-05T18:42:50Z` — **Riley Brooks**: Add instructor dashboard aggregate queries in API gateway
 - `2024-02-05T20:12:24Z` — **Jonah Blake**: fix: Fix attendance timezone boundary with better error codes
 - `2024-02-05T20:40:48Z` — **Hannah Lind**: chore: Refresh seed data for demo organization across packages
 - `2024-02-05T20:53:02Z` — **Hannah Lind**: Split HR module into attendance and leave services
@@ -44,3 +43,4 @@ Progress: 14738 / 37897
 - `2024-02-07T07:19:07Z` — **Priya Nair**: Add CRM customer profile model in API gateway
 - `2024-02-07T08:03:21Z` — **Hannah Lind**: fix: Fix WebSocket reconnect storm on mobile networks
 - `2024-02-07T08:32:42Z` — **Ava Chen**: security: Audit log permission grant/revoke events
+- `2024-02-07T08:33:28Z` — **Ava Chen**: Add sprint planning entities

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14738
-- when: 2024-02-07T08:32:42Z
+- commit_index: 14739
+- when: 2024-02-07T08:33:28Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: security
-- message: security: Audit log permission grant/revoke events
-- checksum: 7b62026c537aede8ef11bbcccaa7be818bb682f11c6b85615e9fc666ccd30392
+- kind: feat
+- message: Add sprint planning entities
+- checksum: c113342649850029b68059dfbf77d02593197a539168ec4ed7aef2df9f0def1e
