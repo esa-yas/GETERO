@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14734
-- when: 2024-02-07T03:41:46Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 14735
+- when: 2024-02-07T07:02:23Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix task assignee unique constraint clash with better error codes
-- checksum: 96cffea58abf8d7a5c291a3728050ff24a186ee38fcca8431757dcf97f5d0767
+- kind: perf
+- message: Add covering indexes for task board queries
+- checksum: 83b1324015128a6626b0bd008853878352a10c969e38d31cd4ef4e5412cf5224
