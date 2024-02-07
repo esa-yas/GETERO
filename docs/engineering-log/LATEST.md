@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14762
-- when: 2024-02-07T20:55:54Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 14763
+- when: 2024-02-07T22:31:32Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add CRM customer profile model
-- checksum: 9604f18a6f24e948697882cef79149ed53eac338218e368434d38166c9a09ccf
+- kind: refactor
+- message: refactor: Normalize list DTO mappers across modules (#6763)
+- checksum: 9469abbdf24a70ed4ec92eaf79448dd277131c399b86167ae369f73fd0d6045f
