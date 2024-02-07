@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14752 / 37897
+Progress: 14753 / 37897
 
-- `2024-02-06T09:06:13Z` — **Ava Chen**: Align ESLint rules across packages behind feature flag
 - `2024-02-06T09:45:05Z` — **Kai Nakamura**: docs: Expand roadmap for education module epics for multi-tenant path
 - `2024-02-06T09:49:03Z` — **Priya Nair**: feat: Add sales pipeline and stage transitions
 - `2024-02-06T11:43:30Z` — **Grace Osei**: Fix sprint date validation when overlapping with better error codes
@@ -44,3 +43,4 @@ Progress: 14752 / 37897
 - `2024-02-07T13:47:12Z` — **Hannah Lind**: fix: Fix pipeline stage reorder off-by-one
 - `2024-02-07T14:43:21Z` — **Theo Martin**: fix: Fix leave balance double-decrement for multi-tenant path
 - `2024-02-07T15:45:37Z` — **Theo Martin**: feat: Add instructor dashboard aggregate queries across packages
+- `2024-02-07T15:55:13Z` — **Ava Chen**: docs: Expand roadmap for education module epics in API gateway
