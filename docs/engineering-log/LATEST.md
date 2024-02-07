@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14758
-- when: 2024-02-07T17:55:34Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 14759
+- when: 2024-02-07T18:32:31Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
 - kind: test
-- message: test: Add project kanban move regression tests after incident review
-- checksum: 29c479d34501c92e0660e167b97e39c8105bebf9ba8aad1d00423271f6ed5910
+- message: test: Add project kanban move regression tests across packages
+- checksum: c3cb0ce93d52f1189ae19eff04ed502f5cdb2d237bed80f25e42a3bc4b50a234
