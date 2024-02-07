@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14740
-- when: 2024-02-07T08:39:54Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 14741
+- when: 2024-02-07T08:47:56Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix race condition in notification queue
-- checksum: 1e99ae36bf41e3e7cd4efea30bcd28983dd98f8a02e8a2338f0b0f3fb5aa6b56
+- kind: chore
+- message: Refresh seed data for demo organization for multi-tenant path
+- checksum: cbe0390956b00da6060725a7aaaef671789bacd7813812e0a9634303ba3e84d1
