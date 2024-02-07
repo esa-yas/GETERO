@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14735
-- when: 2024-02-07T07:02:23Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 14736
+- when: 2024-02-07T07:19:07Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: perf
-- message: Add covering indexes for task board queries
-- checksum: 83b1324015128a6626b0bd008853878352a10c969e38d31cd4ef4e5412cf5224
+- kind: feat
+- message: Add CRM customer profile model in API gateway
+- checksum: 5fde7b76962dd25c1cc18910ee9cef4394cfe204d1f7117338dcdaa8a5d5e2c6
