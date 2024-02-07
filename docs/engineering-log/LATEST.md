@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14750
-- when: 2024-02-07T13:47:12Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 14751
+- when: 2024-02-07T14:43:21Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
 - kind: fix
-- message: fix: Fix pipeline stage reorder off-by-one
-- checksum: a1ac6cddd6793c7e788cf7cb36f71f526ada2838e73ca924f0ed50e5f549c574
+- message: fix: Fix leave balance double-decrement for multi-tenant path
+- checksum: 5aed7a9535b8a46b0013773d489a5c356e7db2e29b5780ed358549a2dc9d7306

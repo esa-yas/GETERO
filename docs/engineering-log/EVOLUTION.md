@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14750 / 37897
+Progress: 14751 / 37897
 
-- `2024-02-06T08:14:55Z` — **Leo Petrov**: Fix CRM search pagination total count after incident review
 - `2024-02-06T08:23:11Z` — **Marcus Webb**: Add contract validation schema tests (#6712)
 - `2024-02-06T09:06:13Z` — **Ava Chen**: Align ESLint rules across packages behind feature flag
 - `2024-02-06T09:45:05Z` — **Kai Nakamura**: docs: Expand roadmap for education module epics for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 14750 / 37897
 - `2024-02-07T12:31:32Z` — **Theo Martin**: Add project and task domain models after incident review
 - `2024-02-07T12:39:45Z` — **Amira Hassan**: refactor: Split HR module into attendance and leave services after incident review
 - `2024-02-07T13:47:12Z` — **Hannah Lind**: fix: Fix pipeline stage reorder off-by-one
+- `2024-02-07T14:43:21Z` — **Theo Martin**: fix: Fix leave balance double-decrement for multi-tenant path
