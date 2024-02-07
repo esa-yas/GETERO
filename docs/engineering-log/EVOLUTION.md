@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14739 / 37897
+Progress: 14740 / 37897
 
-- `2024-02-05T20:12:24Z` — **Jonah Blake**: fix: Fix attendance timezone boundary with better error codes
 - `2024-02-05T20:40:48Z` — **Hannah Lind**: chore: Refresh seed data for demo organization across packages
 - `2024-02-05T20:53:02Z` — **Hannah Lind**: Split HR module into attendance and leave services
 - `2024-02-05T21:25:13Z` — **Kai Nakamura**: chore: Update React Query defaults for stale times with better error codes
@@ -44,3 +43,4 @@ Progress: 14739 / 37897
 - `2024-02-07T08:03:21Z` — **Hannah Lind**: fix: Fix WebSocket reconnect storm on mobile networks
 - `2024-02-07T08:32:42Z` — **Ava Chen**: security: Audit log permission grant/revoke events
 - `2024-02-07T08:33:28Z` — **Ava Chen**: Add sprint planning entities
+- `2024-02-07T08:39:54Z` — **Amira Hassan**: Fix race condition in notification queue
