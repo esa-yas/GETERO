@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14747 / 37897
+Progress: 14748 / 37897
 
-- `2024-02-06T08:00:01Z` — **Riley Brooks**: fix: Fix leave balance double-decrement behind feature flag
 - `2024-02-06T08:02:31Z` — **Leo Petrov**: feat: Add file attachment metadata model
 - `2024-02-06T08:05:02Z` — **Leo Petrov**: fix: Fix leave balance double-decrement (#6710)
 - `2024-02-06T08:14:55Z` — **Leo Petrov**: Fix CRM search pagination total count after incident review
@@ -44,3 +43,4 @@ Progress: 14747 / 37897
 - `2024-02-07T11:12:39Z` — **Diego Alvarez**: Add lesson progress tracking behind feature flag
 - `2024-02-07T11:30:38Z` — **Kai Nakamura**: docs: Expand roadmap for education module epics (#6746)
 - `2024-02-07T11:59:37Z` — **Theo Martin**: fix: Fix race condition in notification queue in API gateway
+- `2024-02-07T12:31:32Z` — **Theo Martin**: Add project and task domain models after incident review
