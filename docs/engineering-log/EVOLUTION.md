@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14760 / 37897
+Progress: 14761 / 37897
 
-- `2024-02-06T14:37:08Z` — **Marcus Webb**: Add exam and question bank models
 - `2024-02-06T14:39:11Z` — **Grace Osei**: docs: Expand roadmap for education module epics with better error codes
 - `2024-02-06T14:57:56Z` — **Kai Nakamura**: test: Add contract validation schema tests for multi-tenant path
 - `2024-02-06T15:23:52Z` — **Grace Osei**: chore: Upgrade Prisma and regenerate client across packages
@@ -44,3 +43,4 @@ Progress: 14760 / 37897
 - `2024-02-07T17:55:34Z` — **Hannah Lind**: test: Add project kanban move regression tests after incident review
 - `2024-02-07T18:32:31Z` — **Diego Alvarez**: test: Add project kanban move regression tests across packages
 - `2024-02-07T18:35:59Z` — **Ava Chen**: Upgrade Prisma and regenerate client behind feature flag
+- `2024-02-07T20:13:30Z` — **Marcus Webb**: docs: Add HR leave policy configuration guide
