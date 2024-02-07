@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14733
-- when: 2024-02-07T00:28:17Z
+- commit_index: 14734
+- when: 2024-02-07T03:41:46Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: test
-- message: Add leave approval workflow tests in API gateway
-- checksum: fd6239dbbcd533c2edba7f0a10bd9b6bff5814df25588aa8495990d4f3e71069
+- kind: fix
+- message: fix: Fix task assignee unique constraint clash with better error codes
+- checksum: 96cffea58abf8d7a5c291a3728050ff24a186ee38fcca8431757dcf97f5d0767
