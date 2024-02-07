@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14759
-- when: 2024-02-07T18:32:31Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 14760
+- when: 2024-02-07T18:35:59Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add project kanban move regression tests across packages
-- checksum: c3cb0ce93d52f1189ae19eff04ed502f5cdb2d237bed80f25e42a3bc4b50a234
+- kind: chore
+- message: Upgrade Prisma and regenerate client behind feature flag
+- checksum: 0eedb8a8ce84030125b96ded92bace75e44e17b58806904db0fa933892c6bdd2
