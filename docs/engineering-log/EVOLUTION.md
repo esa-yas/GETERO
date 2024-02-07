@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14746 / 37897
+Progress: 14747 / 37897
 
-- `2024-02-06T07:25:18Z` — **Hannah Lind**: fix: Fix soft-deleted customers appearing in search behind feature flag
 - `2024-02-06T08:00:01Z` — **Riley Brooks**: fix: Fix leave balance double-decrement behind feature flag
 - `2024-02-06T08:02:31Z` — **Leo Petrov**: feat: Add file attachment metadata model
 - `2024-02-06T08:05:02Z` — **Leo Petrov**: fix: Fix leave balance double-decrement (#6710)
@@ -44,3 +43,4 @@ Progress: 14746 / 37897
 - `2024-02-07T11:03:31Z` — **Ava Chen**: feat: Add lead capture and qualification workflow
 - `2024-02-07T11:12:39Z` — **Diego Alvarez**: Add lesson progress tracking behind feature flag
 - `2024-02-07T11:30:38Z` — **Kai Nakamura**: docs: Expand roadmap for education module epics (#6746)
+- `2024-02-07T11:59:37Z` — **Theo Martin**: fix: Fix race condition in notification queue in API gateway

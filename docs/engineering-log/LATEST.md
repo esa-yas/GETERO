@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14746
-- when: 2024-02-07T11:30:38Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 14747
+- when: 2024-02-07T11:59:37Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Expand roadmap for education module epics (#6746)
-- checksum: 99f1a13d769efba4c152802c73432f162b336bb9dda40f4df9d73e1bc0c00fbb
+- kind: fix
+- message: fix: Fix race condition in notification queue in API gateway
+- checksum: 3e736d3685b180f8b2d4fe64860429bb279b2c0912b041abe486ed25101e94dd
