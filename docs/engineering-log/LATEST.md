@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14751
-- when: 2024-02-07T14:43:21Z
+- commit_index: 14752
+- when: 2024-02-07T15:45:37Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix leave balance double-decrement for multi-tenant path
-- checksum: 5aed7a9535b8a46b0013773d489a5c356e7db2e29b5780ed358549a2dc9d7306
+- kind: feat
+- message: feat: Add instructor dashboard aggregate queries across packages
+- checksum: 99295496a0187023c9bd35b823e4165529391b52fbfb06aaef4158fa3789ffee
