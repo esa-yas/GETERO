@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14749
-- when: 2024-02-07T12:39:45Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 14750
+- when: 2024-02-07T13:47:12Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Split HR module into attendance and leave services after incident review
-- checksum: d21ceb1fb010f40b0c8c0df3c62bca8a6744aee301d285f63a5c025c9b05327b
+- kind: fix
+- message: fix: Fix pipeline stage reorder off-by-one
+- checksum: a1ac6cddd6793c7e788cf7cb36f71f526ada2838e73ca924f0ed50e5f549c574
