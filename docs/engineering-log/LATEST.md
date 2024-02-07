@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14756
-- when: 2024-02-07T17:41:29Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 14757
+- when: 2024-02-07T17:51:00Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Align ESLint rules across packages
-- checksum: cc674ccd8dd2ec9bf3d6a538fcf4943539e1266428b0adf4be45be8079d59baa
+- kind: feat
+- message: feat: Add LMS course and lesson schema
+- checksum: 2e6441014614bcbaf8cf479a52d9119d4082fe84fa146b097124ee8f7edc3d46

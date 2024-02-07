@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14756 / 37897
+Progress: 14757 / 37897
 
-- `2024-02-06T11:59:41Z` — **Ava Chen**: feat: Add task comments and mentions behind feature flag
 - `2024-02-06T13:51:04Z` — **Theo Martin**: Add signed URL pattern for file downloads
 - `2024-02-06T14:22:03Z` — **Priya Nair**: refactor: Refactor CRM repositories for tenant scoping (#6719)
 - `2024-02-06T14:27:21Z` — **Ava Chen**: Fix course enrollment capacity race for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 14756 / 37897
 - `2024-02-07T16:02:46Z` — **Kai Nakamura**: Refresh seed data for demo organization (#6754)
 - `2024-02-07T16:28:54Z` — **Kai Nakamura**: perf: Add covering indexes for task board queries (#6755)
 - `2024-02-07T17:41:29Z` — **Priya Nair**: chore: Align ESLint rules across packages
+- `2024-02-07T17:51:00Z` — **Amira Hassan**: feat: Add LMS course and lesson schema
