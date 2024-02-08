@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14771
-- when: 2024-02-08T10:39:35Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 14772
+- when: 2024-02-08T10:46:31Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Add covering indexes for task board queries behind feature flag
-- checksum: b036c9f02fb55d933685c10370118b0d82681ea060264d4222d576841d11473b
+- kind: test
+- message: test: Add course enrollment integration coverage with better error codes
+- checksum: 35a8d4951e48e21ebac50173b4f2c9784fcfb2e3b7562ce006f877ec6ec0f05a
