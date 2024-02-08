@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14773
-- when: 2024-02-08T11:41:38Z
+- commit_index: 14774
+- when: 2024-02-08T12:22:18Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add certificate issuance records after incident review
-- checksum: 2e1b97b55dd52403e8a64c415c10aa9d10a5ae190523eec2806cb89d7e527b1b
+- kind: chore
+- message: chore: Bump Fastify and security-related plugins in API gateway
+- checksum: aeabf4664502cd337fc100941876e3b0814e1e288b16e9771ef156c7e37837ae
