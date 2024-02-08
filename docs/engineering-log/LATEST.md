@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14763
-- when: 2024-02-07T22:31:32Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 14764
+- when: 2024-02-08T01:26:45Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Normalize list DTO mappers across modules (#6763)
-- checksum: 9469abbdf24a70ed4ec92eaf79448dd277131c399b86167ae369f73fd0d6045f
+- kind: feat
+- message: Add project and task domain models behind feature flag
+- checksum: 512ef53b93f93eb9f92d11006b40d57a2bac6ceb201b2ff380a9719919bfb6b5
