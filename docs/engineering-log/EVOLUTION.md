@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14779 / 37897
+Progress: 14780 / 37897
 
-- `2024-02-07T08:39:54Z` — **Amira Hassan**: Fix race condition in notification queue
 - `2024-02-07T08:47:56Z` — **Leo Petrov**: Refresh seed data for demo organization for multi-tenant path
 - `2024-02-07T08:54:35Z` — **Marcus Webb**: chore: Bump Fastify and security-related plugins (#6742)
 - `2024-02-07T08:56:26Z` — **Elena Rossi**: Add exam and question bank models
@@ -44,3 +43,4 @@ Progress: 14779 / 37897
 - `2024-02-08T14:16:05Z` — **Jonah Blake**: feat: Add skills taxonomy and employee skills after incident review
 - `2024-02-08T15:31:24Z` — **Jonah Blake**: Fix sprint date validation when overlapping for multi-tenant path
 - `2024-02-08T15:35:26Z` — **Priya Nair**: Fix race condition in notification queue (#6779)
+- `2024-02-08T15:52:28Z` — **Hannah Lind**: feat: Add exam and question bank models (#6780)
