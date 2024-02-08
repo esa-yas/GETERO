@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14769
-- when: 2024-02-08T07:58:02Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 14770
+- when: 2024-02-08T09:30:03Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: feat
-- message: Add employee profile linked to users behind feature flag
-- checksum: 32602b786bc4435bf4b90b068bb55512ecca2d16f5dac57b8c0191a90c0b0335
+- kind: test
+- message: test: Add contract validation schema tests behind feature flag
+- checksum: 9bdfaa0869ff437303ff619495a9dcc6d49d2bda32b6d4679ffd08b027599960
