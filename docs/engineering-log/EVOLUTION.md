@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14783 / 37897
+Progress: 14784 / 37897
 
-- `2024-02-07T11:03:31Z` — **Ava Chen**: feat: Add lead capture and qualification workflow
 - `2024-02-07T11:12:39Z` — **Diego Alvarez**: Add lesson progress tracking behind feature flag
 - `2024-02-07T11:30:38Z` — **Kai Nakamura**: docs: Expand roadmap for education module epics (#6746)
 - `2024-02-07T11:59:37Z` — **Theo Martin**: fix: Fix race condition in notification queue in API gateway
@@ -44,3 +43,4 @@ Progress: 14783 / 37897
 - `2024-02-08T16:27:15Z` — **Hannah Lind**: docs: Update API docs for project time entries (#6781)
 - `2024-02-08T17:13:46Z` — **Elena Rossi**: Cache dashboard KPI partial aggregates (#6782)
 - `2024-02-08T17:47:11Z` — **Sofia Park**: Add employee profile linked to users (#6783)
+- `2024-02-08T18:51:35Z` — **Marcus Webb**: fix: Fix CRM search pagination total count in API gateway
