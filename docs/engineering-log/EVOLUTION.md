@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14790 / 37897
+Progress: 14791 / 37897
 
-- `2024-02-07T14:43:21Z` — **Theo Martin**: fix: Fix leave balance double-decrement for multi-tenant path
 - `2024-02-07T15:45:37Z` — **Theo Martin**: feat: Add instructor dashboard aggregate queries across packages
 - `2024-02-07T15:55:13Z` — **Ava Chen**: docs: Expand roadmap for education module epics in API gateway
 - `2024-02-07T16:02:46Z` — **Kai Nakamura**: Refresh seed data for demo organization (#6754)
@@ -44,3 +43,4 @@ Progress: 14790 / 37897
 - `2024-02-08T20:34:18Z` — **Elena Rossi**: fix: Fix soft-deleted customers appearing in search
 - `2024-02-08T20:52:27Z` — **Hannah Lind**: docs: Document CRM pipeline stage contracts
 - `2024-02-08T20:55:56Z` — **Theo Martin**: chore: Update React Query defaults for stale times in API gateway
+- `2024-02-08T22:53:55Z` — **Priya Nair**: Add LMS course and lesson schema
