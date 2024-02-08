@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14787 / 37897
+Progress: 14788 / 37897
 
-- `2024-02-07T12:31:32Z` — **Theo Martin**: Add project and task domain models after incident review
 - `2024-02-07T12:39:45Z` — **Amira Hassan**: refactor: Split HR module into attendance and leave services after incident review
 - `2024-02-07T13:47:12Z` — **Hannah Lind**: fix: Fix pipeline stage reorder off-by-one
 - `2024-02-07T14:43:21Z` — **Theo Martin**: fix: Fix leave balance double-decrement for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 14787 / 37897
 - `2024-02-08T19:05:08Z` — **Riley Brooks**: perf: Optimize customer search query performance for multi-tenant path
 - `2024-02-08T19:23:13Z` — **Hannah Lind**: Add course enrollment integration coverage for multi-tenant path
 - `2024-02-08T19:30:20Z` — **Diego Alvarez**: Add opportunity amount forecasting fields behind feature flag
+- `2024-02-08T20:34:18Z` — **Elena Rossi**: fix: Fix soft-deleted customers appearing in search
