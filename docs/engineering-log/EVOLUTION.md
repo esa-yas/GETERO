@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14810 / 37897
+Progress: 14811 / 37897
 
-- `2024-02-08T10:39:35Z` — **Theo Martin**: perf: Add covering indexes for task board queries behind feature flag
 - `2024-02-08T10:46:31Z` — **Elena Rossi**: test: Add course enrollment integration coverage with better error codes
 - `2024-02-08T11:41:38Z` — **Elena Rossi**: feat: Add certificate issuance records after incident review
 - `2024-02-08T12:22:18Z` — **Elena Rossi**: chore: Bump Fastify and security-related plugins in API gateway
@@ -44,3 +43,4 @@ Progress: 14810 / 37897
 - `2024-02-09T16:21:28Z` — **Noah Okonkwo**: feat: Add project and task domain models after incident review
 - `2024-02-09T16:34:12Z` — **Noah Okonkwo**: test: Add leave approval workflow tests (#6809)
 - `2024-02-09T18:29:33Z` — **Kai Nakamura**: docs: Document CRM pipeline stage contracts
+- `2024-02-09T20:19:09Z` — **Priya Nair**: feat: Add instructor dashboard aggregate queries
