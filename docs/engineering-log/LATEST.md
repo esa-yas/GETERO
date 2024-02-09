@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14802
-- when: 2024-02-09T11:46:41Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 14803
+- when: 2024-02-09T11:56:37Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Add HR leave policy configuration guide behind feature flag
-- checksum: 9887070366ca2a53eb5c3554229af6b2f53c08a287cd68546a63c632bc2b2a4e
+- kind: refactor
+- message: Split HR module into attendance and leave services (#6803)
+- checksum: 125592a3bdd52459d0ee21fc2a0ef933019b790ebc3aa4aa4bc9f3dd5baf1e37
