@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14801 / 37897
+Progress: 14802 / 37897
 
-- `2024-02-07T20:55:54Z` — **Diego Alvarez**: feat: Add CRM customer profile model
 - `2024-02-07T22:31:32Z` — **Hannah Lind**: refactor: Normalize list DTO mappers across modules (#6763)
 - `2024-02-08T01:26:45Z` — **Amira Hassan**: Add project and task domain models behind feature flag
 - `2024-02-08T01:57:51Z` — **Diego Alvarez**: Cache dashboard KPI partial aggregates
@@ -44,3 +43,4 @@ Progress: 14801 / 37897
 - `2024-02-09T08:52:04Z` — **Diego Alvarez**: Bump Fastify and security-related plugins
 - `2024-02-09T09:03:28Z` — **Diego Alvarez**: Add employee profile linked to users behind feature flag
 - `2024-02-09T09:45:24Z` — **Jonah Blake**: Add integration tests for lead conversion
+- `2024-02-09T11:46:41Z` — **Leo Petrov**: docs: Add HR leave policy configuration guide behind feature flag
