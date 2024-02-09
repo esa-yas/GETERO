@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14806 / 37897
+Progress: 14807 / 37897
 
-- `2024-02-08T07:11:54Z` — **Priya Nair**: Add customer communication history notes for multi-tenant path
 - `2024-02-08T07:56:47Z` — **Theo Martin**: Expand roadmap for education module epics
 - `2024-02-08T07:58:02Z` — **Sofia Park**: Add employee profile linked to users behind feature flag
 - `2024-02-08T09:30:03Z` — **Theo Martin**: test: Add contract validation schema tests behind feature flag
@@ -44,3 +43,4 @@ Progress: 14806 / 37897
 - `2024-02-09T12:22:57Z` — **Jonah Blake**: feat: Add LMS course and lesson schema behind feature flag
 - `2024-02-09T12:34:01Z` — **Sofia Park**: Cache dashboard KPI partial aggregates
 - `2024-02-09T15:13:59Z` — **Elena Rossi**: feat: Add sprint planning entities in API gateway
+- `2024-02-09T15:34:22Z` — **Noah Okonkwo**: test: Add project kanban move regression tests behind feature flag

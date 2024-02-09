@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14806
-- when: 2024-02-09T15:13:59Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 14807
+- when: 2024-02-09T15:34:22Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add sprint planning entities in API gateway
-- checksum: 6d34524a4c4ab6007efe0c6749f08af2b4af151fb5d9fcd54ed00536260bfb00
+- kind: test
+- message: test: Add project kanban move regression tests behind feature flag
+- checksum: 8255b71487b46688e2b9047f4a6b9f1fcb71428503966a851ba6a4343f24b03f
