@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14812
-- when: 2024-02-09T22:13:22Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 14813
+- when: 2024-02-09T23:55:03Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: perf
-- message: Add covering indexes for task board queries in API gateway
-- checksum: ed901ab9c8610d4eca916a31dd7ba73a46bbe2cf4df2f45be3676daf4afc0fd1
+- kind: refactor
+- message: Simplify LMS progress calculation pipeline after incident review
+- checksum: b382c677684055cc0adb418b3beb50990a41919cdf6a579acd482a77578f492e
