@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14800
-- when: 2024-02-09T09:03:28Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 14801
+- when: 2024-02-09T09:45:24Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: feat
-- message: Add employee profile linked to users behind feature flag
-- checksum: 05b0bafe47e0c066fca7d335dfde7d1d22a238589b539e393bdff1f74c99c3cb
+- kind: test
+- message: Add integration tests for lead conversion
+- checksum: f756ac97d517b458a693dffed1f6341346af6d8496ac56d572d42ef3228e8c97
