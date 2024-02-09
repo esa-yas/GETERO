@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14811
-- when: 2024-02-09T20:19:09Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 14812
+- when: 2024-02-09T22:13:22Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add instructor dashboard aggregate queries
-- checksum: 41164a3f960560078be60c08b3c845495084aeac6c8612388c81ac2b362f4849
+- kind: perf
+- message: Add covering indexes for task board queries in API gateway
+- checksum: ed901ab9c8610d4eca916a31dd7ba73a46bbe2cf4df2f45be3676daf4afc0fd1
