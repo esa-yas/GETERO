@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14794
-- when: 2024-02-09T07:24:32Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 14795
+- when: 2024-02-09T07:29:26Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add certificate issuance records for multi-tenant path
-- checksum: e832455227b9f21e199a3f2c8be2cf4d627552a6befaed4c76e68f039851e311
+- kind: chore
+- message: chore: Update React Query defaults for stale times for multi-tenant path
+- checksum: 149bfa5c31c2abec95e180b03857fa71e91ce999fc51879d7f52b8e3e5ef2c88
