@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14791 / 37897
+Progress: 14792 / 37897
 
-- `2024-02-07T15:45:37Z` — **Theo Martin**: feat: Add instructor dashboard aggregate queries across packages
 - `2024-02-07T15:55:13Z` — **Ava Chen**: docs: Expand roadmap for education module epics in API gateway
 - `2024-02-07T16:02:46Z` — **Kai Nakamura**: Refresh seed data for demo organization (#6754)
 - `2024-02-07T16:28:54Z` — **Kai Nakamura**: perf: Add covering indexes for task board queries (#6755)
@@ -44,3 +43,4 @@ Progress: 14791 / 37897
 - `2024-02-08T20:52:27Z` — **Hannah Lind**: docs: Document CRM pipeline stage contracts
 - `2024-02-08T20:55:56Z` — **Theo Martin**: chore: Update React Query defaults for stale times in API gateway
 - `2024-02-08T22:53:55Z` — **Priya Nair**: Add LMS course and lesson schema
+- `2024-02-09T01:35:12Z` — **Priya Nair**: test: Add project kanban move regression tests (#6792)
