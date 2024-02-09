@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14805
-- when: 2024-02-09T12:34:01Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 14806
+- when: 2024-02-09T15:13:59Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: perf
-- message: Cache dashboard KPI partial aggregates
-- checksum: bd4a265b0cfe5b2026e742a7a15dc162c0373b2112e780638dbc823c09efb845
+- kind: feat
+- message: feat: Add sprint planning entities in API gateway
+- checksum: 6d34524a4c4ab6007efe0c6749f08af2b4af151fb5d9fcd54ed00536260bfb00
