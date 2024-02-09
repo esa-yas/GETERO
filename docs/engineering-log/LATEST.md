@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14809
-- when: 2024-02-09T16:34:12Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 14810
+- when: 2024-02-09T18:29:33Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add leave approval workflow tests (#6809)
-- checksum: 161c5b556d10ee6ad1fd9c30d32b2c657291e75057d20859aa4dfbcc5aca1002
+- kind: docs
+- message: docs: Document CRM pipeline stage contracts
+- checksum: 4c8bfb24ba2c7e8551eb5edeecd376e45f846bf839e96d55a6f95c0d9f248dd8
