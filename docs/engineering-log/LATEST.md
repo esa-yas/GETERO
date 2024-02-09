@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14808
-- when: 2024-02-09T16:21:28Z
+- commit_index: 14809
+- when: 2024-02-09T16:34:12Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add project and task domain models after incident review
-- checksum: a9efa5da0587f7e6401f388fec022e9345126d6bb2114d7d1620b43748aa259f
+- kind: test
+- message: test: Add leave approval workflow tests (#6809)
+- checksum: 161c5b556d10ee6ad1fd9c30d32b2c657291e75057d20859aa4dfbcc5aca1002
