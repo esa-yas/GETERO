@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14796
-- when: 2024-02-09T07:50:24Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 14797
+- when: 2024-02-09T08:23:41Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: feat
-- message: Add deal tracking activity timeline behind feature flag
-- checksum: 1ea1ab357c3ab825a7b47250aa9d3f7bd70b1a3bca77a30033c07caaaeb3c743
+- kind: refactor
+- message: refactor: Simplify LMS progress calculation pipeline behind feature flag
+- checksum: 3e46494c567559ad005ea9b0ec4a9f59ae7831b5faede82dc2bae0992f94746c
