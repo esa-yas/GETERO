@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14803 / 37897
+Progress: 14804 / 37897
 
-- `2024-02-08T01:26:45Z` — **Amira Hassan**: Add project and task domain models behind feature flag
 - `2024-02-08T01:57:51Z` — **Diego Alvarez**: Cache dashboard KPI partial aggregates
 - `2024-02-08T05:31:49Z` — **Kai Nakamura**: test: Add contract validation schema tests across packages
 - `2024-02-08T07:11:54Z` — **Priya Nair**: Add customer communication history notes for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 14803 / 37897
 - `2024-02-09T09:45:24Z` — **Jonah Blake**: Add integration tests for lead conversion
 - `2024-02-09T11:46:41Z` — **Leo Petrov**: docs: Add HR leave policy configuration guide behind feature flag
 - `2024-02-09T11:56:37Z` — **Ava Chen**: Split HR module into attendance and leave services (#6803)
+- `2024-02-09T12:22:57Z` — **Jonah Blake**: feat: Add LMS course and lesson schema behind feature flag
