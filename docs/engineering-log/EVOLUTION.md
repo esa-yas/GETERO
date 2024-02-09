@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14797 / 37897
+Progress: 14798 / 37897
 
-- `2024-02-07T17:55:34Z` — **Hannah Lind**: test: Add project kanban move regression tests after incident review
 - `2024-02-07T18:32:31Z` — **Diego Alvarez**: test: Add project kanban move regression tests across packages
 - `2024-02-07T18:35:59Z` — **Ava Chen**: Upgrade Prisma and regenerate client behind feature flag
 - `2024-02-07T20:13:30Z` — **Marcus Webb**: docs: Add HR leave policy configuration guide
@@ -44,3 +43,4 @@ Progress: 14797 / 37897
 - `2024-02-09T07:29:26Z` — **Noah Okonkwo**: chore: Update React Query defaults for stale times for multi-tenant path
 - `2024-02-09T07:50:24Z` — **Noah Okonkwo**: Add deal tracking activity timeline behind feature flag
 - `2024-02-09T08:23:41Z` — **Theo Martin**: refactor: Simplify LMS progress calculation pipeline behind feature flag
+- `2024-02-09T08:36:00Z` — **Theo Martin**: Add attendance clock-in/out endpoints (#6798)
