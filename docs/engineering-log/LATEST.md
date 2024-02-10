@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14818
-- when: 2024-02-10T13:42:06Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 14819
+- when: 2024-02-10T14:02:50Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: docs
-- message: Add HR leave policy configuration guide in API gateway
-- checksum: 095827bd460e39e68eebc167499a68aa33650c499e52057c2ee26cc406ec741b
+- kind: chore
+- message: chore: Refresh seed data for demo organization across packages
+- checksum: 54ec011a8d48863d4bc0329cf4303cade1c2193a267f8004e74b995e69ed5a0c
