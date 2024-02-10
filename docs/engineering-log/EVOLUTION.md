@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14819 / 37897
+Progress: 14820 / 37897
 
-- `2024-02-08T15:52:28Z` — **Hannah Lind**: feat: Add exam and question bank models (#6780)
 - `2024-02-08T16:27:15Z` — **Hannah Lind**: docs: Update API docs for project time entries (#6781)
 - `2024-02-08T17:13:46Z` — **Elena Rossi**: Cache dashboard KPI partial aggregates (#6782)
 - `2024-02-08T17:47:11Z` — **Sofia Park**: Add employee profile linked to users (#6783)
@@ -44,3 +43,4 @@ Progress: 14819 / 37897
 - `2024-02-10T11:51:02Z` — **Jonah Blake**: refactor: Simplify LMS progress calculation pipeline across packages
 - `2024-02-10T13:42:06Z` — **Sofia Park**: Add HR leave policy configuration guide in API gateway
 - `2024-02-10T14:02:50Z` — **Jonah Blake**: chore: Refresh seed data for demo organization across packages
+- `2024-02-10T15:21:28Z` — **Ava Chen**: chore: Update React Query defaults for stale times after incident review
