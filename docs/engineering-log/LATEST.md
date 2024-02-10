@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14816
-- when: 2024-02-10T11:08:30Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 14817
+- when: 2024-02-10T11:51:02Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add file attachment metadata model behind feature flag
-- checksum: 9ea24c125d241935236f373781713a496c5aaec40a545ce1d5295f3330027f5e
+- kind: refactor
+- message: refactor: Simplify LMS progress calculation pipeline across packages
+- checksum: 7f9be2125013bc2ae513a979f20c758fb7695b1821518ce093d1dcbc726a6755
