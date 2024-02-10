@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14817 / 37897
+Progress: 14818 / 37897
 
-- `2024-02-08T15:31:24Z` — **Jonah Blake**: Fix sprint date validation when overlapping for multi-tenant path
 - `2024-02-08T15:35:26Z` — **Priya Nair**: Fix race condition in notification queue (#6779)
 - `2024-02-08T15:52:28Z` — **Hannah Lind**: feat: Add exam and question bank models (#6780)
 - `2024-02-08T16:27:15Z` — **Hannah Lind**: docs: Update API docs for project time entries (#6781)
@@ -44,3 +43,4 @@ Progress: 14817 / 37897
 - `2024-02-10T09:26:24Z` — **Grace Osei**: Cache dashboard KPI partial aggregates in API gateway
 - `2024-02-10T11:08:30Z` — **Hannah Lind**: feat: Add file attachment metadata model behind feature flag
 - `2024-02-10T11:51:02Z` — **Jonah Blake**: refactor: Simplify LMS progress calculation pipeline across packages
+- `2024-02-10T13:42:06Z` — **Sofia Park**: Add HR leave policy configuration guide in API gateway

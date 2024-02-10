@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14817
-- when: 2024-02-10T11:51:02Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 14818
+- when: 2024-02-10T13:42:06Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Simplify LMS progress calculation pipeline across packages
-- checksum: 7f9be2125013bc2ae513a979f20c758fb7695b1821518ce093d1dcbc726a6755
+- kind: docs
+- message: Add HR leave policy configuration guide in API gateway
+- checksum: 095827bd460e39e68eebc167499a68aa33650c499e52057c2ee26cc406ec741b
