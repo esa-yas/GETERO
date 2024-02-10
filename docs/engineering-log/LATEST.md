@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14813
-- when: 2024-02-09T23:55:03Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 14814
+- when: 2024-02-10T06:17:29Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
 - kind: refactor
-- message: Simplify LMS progress calculation pipeline after incident review
-- checksum: b382c677684055cc0adb418b3beb50990a41919cdf6a579acd482a77578f492e
+- message: Reorganize Fastify plugin registration order across packages
+- checksum: 568598f4f68d8754bacad41a77f6c3fb2569a5e016a077c463999dec3b8344f7
