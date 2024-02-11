@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14825
-- when: 2024-02-11T08:38:17Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 14826
+- when: 2024-02-11T08:50:34Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix exam attempt score rounding across packages
-- checksum: 006ec65e280f9a126c4c92fbea1b3dc6fd3aa63fc734d34ea80a2ad15a14d8b9
+- kind: feat
+- message: feat: Add opportunity amount forecasting fields
+- checksum: b960fe6d2a5fbc78d18527e6b9f1a61f147075fae61f90f008db1fb8fcf6fab2

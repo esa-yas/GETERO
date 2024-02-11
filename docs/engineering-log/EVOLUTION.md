@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14825 / 37897
+Progress: 14826 / 37897
 
-- `2024-02-08T19:23:13Z` — **Hannah Lind**: Add course enrollment integration coverage for multi-tenant path
 - `2024-02-08T19:30:20Z` — **Diego Alvarez**: Add opportunity amount forecasting fields behind feature flag
 - `2024-02-08T20:34:18Z` — **Elena Rossi**: fix: Fix soft-deleted customers appearing in search
 - `2024-02-08T20:52:27Z` — **Hannah Lind**: docs: Document CRM pipeline stage contracts
@@ -44,3 +43,4 @@ Progress: 14825 / 37897
 - `2024-02-11T03:13:03Z` — **Marcus Webb**: Fix file upload MIME allowlist bypass
 - `2024-02-11T04:05:51Z` — **Sofia Park**: Add employment contract storage model in API gateway
 - `2024-02-11T08:38:17Z` — **Ava Chen**: fix: Fix exam attempt score rounding across packages
+- `2024-02-11T08:50:34Z` — **Leo Petrov**: feat: Add opportunity amount forecasting fields
