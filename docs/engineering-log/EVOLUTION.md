@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14822 / 37897
+Progress: 14823 / 37897
 
-- `2024-02-08T17:47:11Z` — **Sofia Park**: Add employee profile linked to users (#6783)
 - `2024-02-08T18:51:35Z` — **Marcus Webb**: fix: Fix CRM search pagination total count in API gateway
 - `2024-02-08T19:05:08Z` — **Riley Brooks**: perf: Optimize customer search query performance for multi-tenant path
 - `2024-02-08T19:23:13Z` — **Hannah Lind**: Add course enrollment integration coverage for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 14822 / 37897
 - `2024-02-10T15:21:28Z` — **Ava Chen**: chore: Update React Query defaults for stale times after incident review
 - `2024-02-10T19:29:26Z` — **Ava Chen**: Bump Fastify and security-related plugins after incident review
 - `2024-02-11T02:48:05Z` — **Marcus Webb**: perf: Add covering indexes for task board queries
+- `2024-02-11T03:13:03Z` — **Marcus Webb**: Fix file upload MIME allowlist bypass
