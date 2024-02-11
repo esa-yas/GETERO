@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14826 / 37897
+Progress: 14827 / 37897
 
-- `2024-02-08T19:30:20Z` — **Diego Alvarez**: Add opportunity amount forecasting fields behind feature flag
 - `2024-02-08T20:34:18Z` — **Elena Rossi**: fix: Fix soft-deleted customers appearing in search
 - `2024-02-08T20:52:27Z` — **Hannah Lind**: docs: Document CRM pipeline stage contracts
 - `2024-02-08T20:55:56Z` — **Theo Martin**: chore: Update React Query defaults for stale times in API gateway
@@ -44,3 +43,4 @@ Progress: 14826 / 37897
 - `2024-02-11T04:05:51Z` — **Sofia Park**: Add employment contract storage model in API gateway
 - `2024-02-11T08:38:17Z` — **Ava Chen**: fix: Fix exam attempt score rounding across packages
 - `2024-02-11T08:50:34Z` — **Leo Petrov**: feat: Add opportunity amount forecasting fields
+- `2024-02-11T13:37:21Z` — **Marcus Webb**: Optimize customer search query performance with better error codes

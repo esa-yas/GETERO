@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14826
-- when: 2024-02-11T08:50:34Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 14827
+- when: 2024-02-11T13:37:21Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add opportunity amount forecasting fields
-- checksum: b960fe6d2a5fbc78d18527e6b9f1a61f147075fae61f90f008db1fb8fcf6fab2
+- kind: perf
+- message: Optimize customer search query performance with better error codes
+- checksum: 2e203790e45c29659648dedf46fc366fe90d10cb2978c4e1274128a4fd475332
