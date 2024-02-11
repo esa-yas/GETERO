@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14824
-- when: 2024-02-11T04:05:51Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 14825
+- when: 2024-02-11T08:38:17Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: feat
-- message: Add employment contract storage model in API gateway
-- checksum: 4977d4691d75a97c2976a4bed1d86e198684f28c605a0461535d5597390c1369
+- kind: fix
+- message: fix: Fix exam attempt score rounding across packages
+- checksum: 006ec65e280f9a126c4c92fbea1b3dc6fd3aa63fc734d34ea80a2ad15a14d8b9
