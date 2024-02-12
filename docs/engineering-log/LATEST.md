@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14834
-- when: 2024-02-12T06:08:54Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 14835
+- when: 2024-02-12T06:32:26Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
 - kind: fix
-- message: Fix pipeline stage reorder off-by-one after incident review
-- checksum: 831e5a735728912b54cab9f088e787f81374d849c9924831eafe241ef0c7d3b5
+- message: fix: Fix task assignee unique constraint clash in API gateway
+- checksum: 0bc64a3376dcd775748d3c42dfd018cbc787c7fd7d7301097f04fc5b1424b1c2
