@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14841 / 37897
+Progress: 14842 / 37897
 
-- `2024-02-09T11:46:41Z` — **Leo Petrov**: docs: Add HR leave policy configuration guide behind feature flag
 - `2024-02-09T11:56:37Z` — **Ava Chen**: Split HR module into attendance and leave services (#6803)
 - `2024-02-09T12:22:57Z` — **Jonah Blake**: feat: Add LMS course and lesson schema behind feature flag
 - `2024-02-09T12:34:01Z` — **Sofia Park**: Cache dashboard KPI partial aggregates
@@ -44,3 +43,4 @@ Progress: 14841 / 37897
 - `2024-02-12T11:30:01Z` — **Sofia Park**: Fix attendance timezone boundary across packages
 - `2024-02-12T11:40:07Z` — **Noah Okonkwo**: Upgrade Prisma and regenerate client for multi-tenant path
 - `2024-02-12T13:23:55Z` — **Amira Hassan**: feat: Add learning path composition
+- `2024-02-12T13:48:24Z` — **Hannah Lind**: security: Enforce tenant isolation on CRM list endpoints (#6842)
