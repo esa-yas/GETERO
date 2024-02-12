@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14855
-- when: 2024-02-12T20:17:47Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 14856
+- when: 2024-02-12T20:28:34Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add lesson progress tracking
-- checksum: f6697ec0b99f4406e1fd9c5efda788197c575711aabc4373a86135c074eb0674
+- message: feat: Add file attachment metadata model
+- checksum: 8dd2ecec41c7162d83e9e9192e810eace3e627e251794e4a763330e4020793f5

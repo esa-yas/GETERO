@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14855 / 37897
+Progress: 14856 / 37897
 
-- `2024-02-10T11:08:30Z` — **Hannah Lind**: feat: Add file attachment metadata model behind feature flag
 - `2024-02-10T11:51:02Z` — **Jonah Blake**: refactor: Simplify LMS progress calculation pipeline across packages
 - `2024-02-10T13:42:06Z` — **Sofia Park**: Add HR leave policy configuration guide in API gateway
 - `2024-02-10T14:02:50Z` — **Jonah Blake**: chore: Refresh seed data for demo organization across packages
@@ -44,3 +43,4 @@ Progress: 14855 / 37897
 - `2024-02-12T19:11:59Z` — **Amira Hassan**: feat: Add project and task domain models across packages
 - `2024-02-12T19:27:11Z` — **Sofia Park**: Expand CRM customer search unit tests
 - `2024-02-12T20:17:47Z` — **Marcus Webb**: feat: Add lesson progress tracking
+- `2024-02-12T20:28:34Z` — **Sofia Park**: feat: Add file attachment metadata model
