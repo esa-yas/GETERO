@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14842
-- when: 2024-02-12T13:48:24Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 14843
+- when: 2024-02-12T14:28:57Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: security
-- message: security: Enforce tenant isolation on CRM list endpoints (#6842)
-- checksum: b9a7e16a377de93954f47f3e46e3fe6e6e36a0bdd160044d885c6c36b8c0676f
+- kind: chore
+- message: chore: Align ESLint rules across packages
+- checksum: 8bbf1f780c352583127e41e15a02966eb3731b25df4eec60251cd2df95a1a691
