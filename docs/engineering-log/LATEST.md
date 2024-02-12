@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14852
-- when: 2024-02-12T19:11:30Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 14853
+- when: 2024-02-12T19:11:59Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add leave request approval workflow for multi-tenant path
-- checksum: 4a9c62c56b9eac88836c366dd07f584e61fed833fe4842f0ee3c515cce7b6c74
+- message: feat: Add project and task domain models across packages
+- checksum: 5a2b1d1d68f93a21fd33a3161bc7a1ccfa9d63372c144f052fd5f68f9e3ab047
