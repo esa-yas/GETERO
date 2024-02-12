@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14840
-- when: 2024-02-12T11:40:07Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 14841
+- when: 2024-02-12T13:23:55Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: chore
-- message: Upgrade Prisma and regenerate client for multi-tenant path
-- checksum: 985f0063965727db3cec0a9a5c17ece5eb73a957cc451b1f79a6028f8b7b52d9
+- kind: feat
+- message: feat: Add learning path composition
+- checksum: 2d5eaf10ca68f222d3ffd42d6e92dccb508ba131965cc26d15923920bfe7b673
