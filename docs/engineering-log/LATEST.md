@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14829
-- when: 2024-02-11T20:59:34Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 14830
+- when: 2024-02-12T00:58:14Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix WebSocket reconnect storm on mobile networks
-- checksum: e10cd16dbacbfbf8234bf17cecac4e5cf72dc3d49f69f16d66b14256d3ffc502
+- kind: feat
+- message: Add leave request approval workflow across packages
+- checksum: 33c2f8f8d6d7640c3c9b1e4364ded8e61f47112ac7f71de2520f6897ff2d929a
