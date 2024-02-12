@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14831
-- when: 2024-02-12T03:54:44Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 14832
+- when: 2024-02-12T04:30:28Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix race condition in notification queue (#6831)
-- checksum: d06a4980ed9f7d96d6823770c9ebf584b7daaf332881d2820656a74071b35279
+- kind: feat
+- message: Add leave request approval workflow
+- checksum: b4313f8bcbb0073d17b6f5ab5699fa9f96348cf129cfafceeacae7c869de0268
