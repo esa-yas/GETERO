@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14830
-- when: 2024-02-12T00:58:14Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 14831
+- when: 2024-02-12T03:54:44Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: feat
-- message: Add leave request approval workflow across packages
-- checksum: 33c2f8f8d6d7640c3c9b1e4364ded8e61f47112ac7f71de2520f6897ff2d929a
+- kind: fix
+- message: fix: Fix race condition in notification queue (#6831)
+- checksum: d06a4980ed9f7d96d6823770c9ebf584b7daaf332881d2820656a74071b35279
