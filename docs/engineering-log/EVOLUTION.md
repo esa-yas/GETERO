@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14836 / 37897
+Progress: 14837 / 37897
 
-- `2024-02-09T08:23:41Z` — **Theo Martin**: refactor: Simplify LMS progress calculation pipeline behind feature flag
 - `2024-02-09T08:36:00Z` — **Theo Martin**: Add attendance clock-in/out endpoints (#6798)
 - `2024-02-09T08:52:04Z` — **Diego Alvarez**: Bump Fastify and security-related plugins
 - `2024-02-09T09:03:28Z` — **Diego Alvarez**: Add employee profile linked to users behind feature flag
@@ -44,3 +43,4 @@ Progress: 14836 / 37897
 - `2024-02-12T06:08:54Z` — **Diego Alvarez**: Fix pipeline stage reorder off-by-one after incident review
 - `2024-02-12T06:32:26Z` — **Riley Brooks**: fix: Fix task assignee unique constraint clash in API gateway
 - `2024-02-12T07:49:23Z` — **Diego Alvarez**: Improve database indexing strategy for CRM
+- `2024-02-12T08:03:14Z` — **Sofia Park**: Fix CRM search pagination total count
