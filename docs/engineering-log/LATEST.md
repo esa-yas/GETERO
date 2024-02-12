@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14851
-- when: 2024-02-12T18:05:18Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 14852
+- when: 2024-02-12T19:11:30Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix race condition in notification queue behind feature flag
-- checksum: ea0564272f1e895d80b455eeaa268d59ea0f3e51a354d9de517d7100507bffaf
+- kind: feat
+- message: feat: Add leave request approval workflow for multi-tenant path
+- checksum: 4a9c62c56b9eac88836c366dd07f584e61fed833fe4842f0ee3c515cce7b6c74
