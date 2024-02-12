@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14833 / 37897
+Progress: 14834 / 37897
 
-- `2024-02-09T07:24:32Z` — **Theo Martin**: feat: Add certificate issuance records for multi-tenant path
 - `2024-02-09T07:29:26Z` — **Noah Okonkwo**: chore: Update React Query defaults for stale times for multi-tenant path
 - `2024-02-09T07:50:24Z` — **Noah Okonkwo**: Add deal tracking activity timeline behind feature flag
 - `2024-02-09T08:23:41Z` — **Theo Martin**: refactor: Simplify LMS progress calculation pipeline behind feature flag
@@ -44,3 +43,4 @@ Progress: 14833 / 37897
 - `2024-02-12T03:54:44Z` — **Amira Hassan**: fix: Fix race condition in notification queue (#6831)
 - `2024-02-12T04:30:28Z` — **Leo Petrov**: Add leave request approval workflow
 - `2024-02-12T04:51:56Z` — **Diego Alvarez**: Add opportunity amount forecasting fields across packages
+- `2024-02-12T06:08:54Z` — **Diego Alvarez**: Fix pipeline stage reorder off-by-one after incident review
