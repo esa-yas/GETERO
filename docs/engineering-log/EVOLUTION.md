@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14850 / 37897
+Progress: 14851 / 37897
 
-- `2024-02-09T20:19:09Z` — **Priya Nair**: feat: Add instructor dashboard aggregate queries
 - `2024-02-09T22:13:22Z` — **Theo Martin**: Add covering indexes for task board queries in API gateway
 - `2024-02-09T23:55:03Z` — **Ava Chen**: Simplify LMS progress calculation pipeline after incident review
 - `2024-02-10T06:17:29Z` — **Sofia Park**: Reorganize Fastify plugin registration order across packages
@@ -44,3 +43,4 @@ Progress: 14850 / 37897
 - `2024-02-12T17:22:59Z` — **Hannah Lind**: feat: Add deal tracking activity timeline
 - `2024-02-12T17:38:40Z` — **Sofia Park**: Fix CRM search pagination total count
 - `2024-02-12T17:59:17Z` — **Amira Hassan**: Normalize list DTO mappers across modules
+- `2024-02-12T18:05:18Z` — **Amira Hassan**: Fix race condition in notification queue behind feature flag

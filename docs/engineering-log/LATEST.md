@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14850
-- when: 2024-02-12T17:59:17Z
+- commit_index: 14851
+- when: 2024-02-12T18:05:18Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: refactor
-- message: Normalize list DTO mappers across modules
-- checksum: ef2210f22d4264c25dac0f5643d0a1b6a7367fe974a1a961f080807df6f8ea77
+- kind: fix
+- message: Fix race condition in notification queue behind feature flag
+- checksum: ea0564272f1e895d80b455eeaa268d59ea0f3e51a354d9de517d7100507bffaf
