@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14835
-- when: 2024-02-12T06:32:26Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 14836
+- when: 2024-02-12T07:49:23Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix task assignee unique constraint clash in API gateway
-- checksum: 0bc64a3376dcd775748d3c42dfd018cbc787c7fd7d7301097f04fc5b1424b1c2
+- kind: perf
+- message: Improve database indexing strategy for CRM
+- checksum: 09375d93cb676948657b9d47297aa3fb61345c484ee75044be1712eaf854c481
