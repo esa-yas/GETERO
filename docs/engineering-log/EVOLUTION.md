@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14843 / 37897
+Progress: 14844 / 37897
 
-- `2024-02-09T12:22:57Z` — **Jonah Blake**: feat: Add LMS course and lesson schema behind feature flag
 - `2024-02-09T12:34:01Z` — **Sofia Park**: Cache dashboard KPI partial aggregates
 - `2024-02-09T15:13:59Z` — **Elena Rossi**: feat: Add sprint planning entities in API gateway
 - `2024-02-09T15:34:22Z` — **Noah Okonkwo**: test: Add project kanban move regression tests behind feature flag
@@ -44,3 +43,4 @@ Progress: 14843 / 37897
 - `2024-02-12T13:23:55Z` — **Amira Hassan**: feat: Add learning path composition
 - `2024-02-12T13:48:24Z` — **Hannah Lind**: security: Enforce tenant isolation on CRM list endpoints (#6842)
 - `2024-02-12T14:28:57Z` — **Marcus Webb**: chore: Align ESLint rules across packages
+- `2024-02-12T15:13:20Z` — **Elena Rossi**: Extract project permission checks shared helper for multi-tenant path

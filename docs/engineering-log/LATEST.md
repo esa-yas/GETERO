@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14843
-- when: 2024-02-12T14:28:57Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 14844
+- when: 2024-02-12T15:13:20Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Align ESLint rules across packages
-- checksum: 8bbf1f780c352583127e41e15a02966eb3731b25df4eec60251cd2df95a1a691
+- kind: refactor
+- message: Extract project permission checks shared helper for multi-tenant path
+- checksum: 50014de9707ff884a4831d0fe1418c6596630905bab92735437f931a274b5943
