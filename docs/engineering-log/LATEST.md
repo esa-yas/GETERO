@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14837
-- when: 2024-02-12T08:03:14Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 14838
+- when: 2024-02-12T08:31:43Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix CRM search pagination total count
-- checksum: 5ab1dd056847161761d3abb6a18b2e7c9db2ca52eca41a41d89ddd0e0bfe1204
+- kind: feat
+- message: Add LMS course and lesson schema
+- checksum: fa91d603ae5789db05a2f0543b5bf6d4e3f0272bd542c6e9e07a458bd286c0e1
