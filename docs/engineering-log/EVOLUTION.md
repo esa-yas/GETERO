@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14846 / 37897
+Progress: 14847 / 37897
 
-- `2024-02-09T15:34:22Z` — **Noah Okonkwo**: test: Add project kanban move regression tests behind feature flag
 - `2024-02-09T16:21:28Z` — **Noah Okonkwo**: feat: Add project and task domain models after incident review
 - `2024-02-09T16:34:12Z` — **Noah Okonkwo**: test: Add leave approval workflow tests (#6809)
 - `2024-02-09T18:29:33Z` — **Kai Nakamura**: docs: Document CRM pipeline stage contracts
@@ -44,3 +43,4 @@ Progress: 14846 / 37897
 - `2024-02-12T15:13:20Z` — **Elena Rossi**: Extract project permission checks shared helper for multi-tenant path
 - `2024-02-12T16:05:52Z` — **Elena Rossi**: feat: Add opportunity amount forecasting fields
 - `2024-02-12T16:20:58Z` — **Ava Chen**: Validate webhook secret length requirements for multi-tenant path
+- `2024-02-12T16:39:34Z` — **Noah Okonkwo**: feat: Add Kanban column configuration per project
