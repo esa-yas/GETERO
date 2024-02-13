@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14876 / 37897
+Progress: 14877 / 37897
 
-- `2024-02-12T08:03:14Z` — **Sofia Park**: Fix CRM search pagination total count
 - `2024-02-12T08:31:43Z` — **Grace Osei**: Add LMS course and lesson schema
 - `2024-02-12T11:30:01Z` — **Sofia Park**: Fix attendance timezone boundary across packages
 - `2024-02-12T11:40:07Z` — **Noah Okonkwo**: Upgrade Prisma and regenerate client for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 14876 / 37897
 - `2024-02-13T14:51:16Z` — **Marcus Webb**: Add API key management for integrations
 - `2024-02-13T15:22:13Z` — **Grace Osei**: fix: Fix attendance timezone boundary with better error codes
 - `2024-02-13T16:55:21Z` — **Jonah Blake**: feat: Add employee goals and check-ins across packages
+- `2024-02-13T17:24:37Z` — **Jonah Blake**: feat: Add opportunity amount forecasting fields with better error codes
