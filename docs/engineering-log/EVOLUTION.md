@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14869 / 37897
+Progress: 14870 / 37897
 
-- `2024-02-12T00:58:14Z` — **Elena Rossi**: Add leave request approval workflow across packages
 - `2024-02-12T03:54:44Z` — **Amira Hassan**: fix: Fix race condition in notification queue (#6831)
 - `2024-02-12T04:30:28Z` — **Leo Petrov**: Add leave request approval workflow
 - `2024-02-12T04:51:56Z` — **Diego Alvarez**: Add opportunity amount forecasting fields across packages
@@ -44,3 +43,4 @@ Progress: 14869 / 37897
 - `2024-02-13T08:44:59Z` — **Priya Nair**: perf: Add covering indexes for task board queries
 - `2024-02-13T11:44:55Z` — **Marcus Webb**: Update React Query defaults for stale times behind feature flag
 - `2024-02-13T11:57:19Z` — **Ava Chen**: perf: Improve database indexing strategy for CRM
+- `2024-02-13T12:33:18Z` — **Kai Nakamura**: docs: Add HR leave policy configuration guide with better error codes

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14869
-- when: 2024-02-13T11:57:19Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 14870
+- when: 2024-02-13T12:33:18Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Improve database indexing strategy for CRM
-- checksum: b8b9687f4e487b0afe1e73e5441d173a7a4b19d356824f0b13aa05d48f2e52a2
+- kind: docs
+- message: docs: Add HR leave policy configuration guide with better error codes
+- checksum: 8686a9f2d7922bf0202cb6b6d4ed0197c40137d8477d665803510089368129a9
