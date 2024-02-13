@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14858
-- when: 2024-02-13T02:10:57Z
+- commit_index: 14859
+- when: 2024-02-13T03:02:15Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add attendance clock-in/out endpoints
-- checksum: f3518f43ae80343cdd18706b7d59ffdbcb27aa7949e07dc147e5d0d1bd812a6c
+- message: feat: Add exam and question bank models after incident review
+- checksum: fe1cfb0f7e2cbd03b753f3f8014f84abef057f175b17d7c943ab2a62bfc61fb1
