@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14875
-- when: 2024-02-13T15:22:13Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 14876
+- when: 2024-02-13T16:55:21Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix attendance timezone boundary with better error codes
-- checksum: 73fcce2220292c5b89e952a6213c831da1eb357831cebec7e6fae436618f414e
+- kind: feat
+- message: feat: Add employee goals and check-ins across packages
+- checksum: 3c6b0a2ab283d9ba176499c1bea6e40400483a4a3578b08221292eed1825fdf2
