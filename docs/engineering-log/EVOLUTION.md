@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14878 / 37897
+Progress: 14879 / 37897
 
-- `2024-02-12T11:30:01Z` — **Sofia Park**: Fix attendance timezone boundary across packages
 - `2024-02-12T11:40:07Z` — **Noah Okonkwo**: Upgrade Prisma and regenerate client for multi-tenant path
 - `2024-02-12T13:23:55Z` — **Amira Hassan**: feat: Add learning path composition
 - `2024-02-12T13:48:24Z` — **Hannah Lind**: security: Enforce tenant isolation on CRM list endpoints (#6842)
@@ -44,3 +43,4 @@ Progress: 14878 / 37897
 - `2024-02-13T16:55:21Z` — **Jonah Blake**: feat: Add employee goals and check-ins across packages
 - `2024-02-13T17:24:37Z` — **Jonah Blake**: feat: Add opportunity amount forecasting fields with better error codes
 - `2024-02-13T17:58:42Z` — **Jonah Blake**: fix: Fix WebSocket reconnect storm on mobile networks
+- `2024-02-13T18:05:31Z` — **Riley Brooks**: Batch notification inserts for burst events in API gateway
