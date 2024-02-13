@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14866
-- when: 2024-02-13T08:42:25Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 14867
+- when: 2024-02-13T08:44:59Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Reorganize Fastify plugin registration order with better error codes
-- checksum: 004ff3cf09656c3ecec25308b9f600b8d341506bbff3915c3267f15abdf270d5
+- kind: perf
+- message: perf: Add covering indexes for task board queries
+- checksum: 5c95faaa01b35789ab5473f3d13cc13c69cd82a5398dea5cd5d1b51c559b97e9
