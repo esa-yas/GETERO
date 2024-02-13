@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14872
-- when: 2024-02-13T14:27:52Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 14873
+- when: 2024-02-13T14:42:28Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: test
-- message: test: Expand CRM customer search unit tests
-- checksum: e748b21eedbdec5b2718720c70a04c0ebfd823ea2e0f891803c45600107b4e5b
+- kind: perf
+- message: Optimize customer search query performance for multi-tenant path
+- checksum: ba0ef56bfcbad526d6552740e1d4e5b0974ce9fe347a41f2f824ae966d3d5331
