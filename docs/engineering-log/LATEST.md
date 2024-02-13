@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14879
-- when: 2024-02-13T18:05:31Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 14880
+- when: 2024-02-13T18:20:49Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: perf
-- message: Batch notification inserts for burst events in API gateway
-- checksum: 12ccd03b2f73e931541b2864cb53b14eb79eae917fdbc0b2b7a6e7415643f158
+- kind: chore
+- message: chore: Bump Fastify and security-related plugins after incident review
+- checksum: 5cc6b8b17ecae4a75e7855b0f2e4af15174f90e22bdc50b29b501fbdf0b70029
