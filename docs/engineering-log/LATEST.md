@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14873
-- when: 2024-02-13T14:42:28Z
+- commit_index: 14874
+- when: 2024-02-13T14:51:16Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: perf
-- message: Optimize customer search query performance for multi-tenant path
-- checksum: ba0ef56bfcbad526d6552740e1d4e5b0974ce9fe347a41f2f824ae966d3d5331
+- kind: feat
+- message: Add API key management for integrations
+- checksum: 5441bb61e596bce5171443b6069af5a6e064a108dc3fee8e626c32e1a57ce00b
