@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14867
-- when: 2024-02-13T08:44:59Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 14868
+- when: 2024-02-13T11:44:55Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Add covering indexes for task board queries
-- checksum: 5c95faaa01b35789ab5473f3d13cc13c69cd82a5398dea5cd5d1b51c559b97e9
+- kind: chore
+- message: Update React Query defaults for stale times behind feature flag
+- checksum: 3ce4b595bcf239bcfd27c5bd934e8f0cc5c80846d8fe25823a22fb22d2abd08e
