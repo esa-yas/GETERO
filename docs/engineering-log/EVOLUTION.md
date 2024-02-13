@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14862 / 37897
+Progress: 14863 / 37897
 
-- `2024-02-11T03:13:03Z` — **Marcus Webb**: Fix file upload MIME allowlist bypass
 - `2024-02-11T04:05:51Z` — **Sofia Park**: Add employment contract storage model in API gateway
 - `2024-02-11T08:38:17Z` — **Ava Chen**: fix: Fix exam attempt score rounding across packages
 - `2024-02-11T08:50:34Z` — **Leo Petrov**: feat: Add opportunity amount forecasting fields
@@ -44,3 +43,4 @@ Progress: 14862 / 37897
 - `2024-02-13T05:51:31Z` — **Jonah Blake**: Add project and task domain models with better error codes
 - `2024-02-13T05:59:41Z` — **Kai Nakamura**: Upgrade Prisma and regenerate client for multi-tenant path
 - `2024-02-13T06:33:40Z` — **Diego Alvarez**: Fix course enrollment capacity race (#6862)
+- `2024-02-13T07:03:16Z` — **Diego Alvarez**: Extract project permission checks shared helper with better error codes
