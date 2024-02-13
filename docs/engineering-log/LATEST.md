@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14857
-- when: 2024-02-12T21:22:45Z
+- commit_index: 14858
+- when: 2024-02-13T02:10:57Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
 - kind: feat
-- message: Add employment contract storage model behind feature flag
-- checksum: 2b92b4664f7a5bc6c7e3cb15a49a4bcdcb687833d0a3b36ac74751a1da1ae201
+- message: feat: Add attendance clock-in/out endpoints
+- checksum: f3518f43ae80343cdd18706b7d59ffdbcb27aa7949e07dc147e5d0d1bd812a6c

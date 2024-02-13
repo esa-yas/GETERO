@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14857 / 37897
+Progress: 14858 / 37897
 
-- `2024-02-10T13:42:06Z` — **Sofia Park**: Add HR leave policy configuration guide in API gateway
 - `2024-02-10T14:02:50Z` — **Jonah Blake**: chore: Refresh seed data for demo organization across packages
 - `2024-02-10T15:21:28Z` — **Ava Chen**: chore: Update React Query defaults for stale times after incident review
 - `2024-02-10T19:29:26Z` — **Ava Chen**: Bump Fastify and security-related plugins after incident review
@@ -44,3 +43,4 @@ Progress: 14857 / 37897
 - `2024-02-12T20:17:47Z` — **Marcus Webb**: feat: Add lesson progress tracking
 - `2024-02-12T20:28:34Z` — **Sofia Park**: feat: Add file attachment metadata model
 - `2024-02-12T21:22:45Z` — **Jonah Blake**: Add employment contract storage model behind feature flag
+- `2024-02-13T02:10:57Z` — **Jonah Blake**: feat: Add attendance clock-in/out endpoints
