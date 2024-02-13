@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14880
-- when: 2024-02-13T18:20:49Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 14881
+- when: 2024-02-13T18:54:18Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Bump Fastify and security-related plugins after incident review
-- checksum: 5cc6b8b17ecae4a75e7855b0f2e4af15174f90e22bdc50b29b501fbdf0b70029
+- kind: fix
+- message: Fix course enrollment capacity race
+- checksum: dbc0e30f43ae4ec0b64f6eec2000412e4e6120039a73344a746c64b8f99f71b5

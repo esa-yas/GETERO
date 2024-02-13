@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14880 / 37897
+Progress: 14881 / 37897
 
-- `2024-02-12T13:23:55Z` — **Amira Hassan**: feat: Add learning path composition
 - `2024-02-12T13:48:24Z` — **Hannah Lind**: security: Enforce tenant isolation on CRM list endpoints (#6842)
 - `2024-02-12T14:28:57Z` — **Marcus Webb**: chore: Align ESLint rules across packages
 - `2024-02-12T15:13:20Z` — **Elena Rossi**: Extract project permission checks shared helper for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 14880 / 37897
 - `2024-02-13T17:58:42Z` — **Jonah Blake**: fix: Fix WebSocket reconnect storm on mobile networks
 - `2024-02-13T18:05:31Z` — **Riley Brooks**: Batch notification inserts for burst events in API gateway
 - `2024-02-13T18:20:49Z` — **Noah Okonkwo**: chore: Bump Fastify and security-related plugins after incident review
+- `2024-02-13T18:54:18Z` — **Jonah Blake**: Fix course enrollment capacity race
