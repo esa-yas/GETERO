@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14860
-- when: 2024-02-13T05:51:31Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 14861
+- when: 2024-02-13T05:59:41Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: feat
-- message: Add project and task domain models with better error codes
-- checksum: 1fc24a1668483efc04bb5018129d8efaec712dc4933b009d1ae20ba18ff7d75a
+- kind: chore
+- message: Upgrade Prisma and regenerate client for multi-tenant path
+- checksum: d3fd3d60555ec48dd656e9d0942bf387951c14785594f655bb86aa267a32885d
