@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14868
-- when: 2024-02-13T11:44:55Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 14869
+- when: 2024-02-13T11:57:19Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: chore
-- message: Update React Query defaults for stale times behind feature flag
-- checksum: 3ce4b595bcf239bcfd27c5bd934e8f0cc5c80846d8fe25823a22fb22d2abd08e
+- kind: perf
+- message: perf: Improve database indexing strategy for CRM
+- checksum: b8b9687f4e487b0afe1e73e5441d173a7a4b19d356824f0b13aa05d48f2e52a2
