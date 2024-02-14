@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14893
-- when: 2024-02-14T10:26:29Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 14894
+- when: 2024-02-14T11:11:10Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add certificate issuance records with better error codes
-- checksum: 40fc9a79748f80d72bc1d54e84b53cd3012945632fcb9adb5e99cb412a91ad55
+- kind: security
+- message: security: Add signed URL pattern for file downloads
+- checksum: 0eb1a4afcab99526d17defac526be858c819e1b62cba019d46ff973135c442f2
