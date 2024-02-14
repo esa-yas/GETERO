@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14890
-- when: 2024-02-14T09:19:44Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 14891
+- when: 2024-02-14T10:09:52Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix sprint date validation when overlapping (#6890)
-- checksum: a1ad2ef20ffa5d92ca7b07ac1ecd504c9bd9cdddca8232302b71ce348a895ef3
+- kind: feat
+- message: Add API key management for integrations
+- checksum: 14991d2ea0863d4724eb5e0b7ebd825846e5961bc85a5fd01353fa5577c85954

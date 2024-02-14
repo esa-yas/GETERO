@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14890 / 37897
+Progress: 14891 / 37897
 
-- `2024-02-12T18:05:18Z` — **Amira Hassan**: Fix race condition in notification queue behind feature flag
 - `2024-02-12T19:11:30Z` — **Marcus Webb**: feat: Add leave request approval workflow for multi-tenant path
 - `2024-02-12T19:11:59Z` — **Amira Hassan**: feat: Add project and task domain models across packages
 - `2024-02-12T19:27:11Z` — **Sofia Park**: Expand CRM customer search unit tests
@@ -44,3 +43,4 @@ Progress: 14890 / 37897
 - `2024-02-14T07:26:10Z` — **Hannah Lind**: Add integration tests for lead conversion in API gateway
 - `2024-02-14T08:31:47Z` — **Hannah Lind**: Update React Query defaults for stale times
 - `2024-02-14T09:19:44Z` — **Riley Brooks**: fix: Fix sprint date validation when overlapping (#6890)
+- `2024-02-14T10:09:52Z` — **Theo Martin**: Add API key management for integrations
