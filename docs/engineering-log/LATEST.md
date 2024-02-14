@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14911
-- when: 2024-02-14T17:13:46Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 14912
+- when: 2024-02-14T17:21:31Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
 - kind: fix
-- message: Fix exam attempt score rounding
-- checksum: 09d477564f64f95456af37a6ea668ef545219284f3000bf15d41ac16b62559bb
+- message: fix: Fix exam attempt score rounding behind feature flag
+- checksum: 10dedd4b2761b86fc8f26c4fc828ef6e5b19e1b44407f5390ba857c2fc49f32a

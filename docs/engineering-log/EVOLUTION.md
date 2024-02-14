@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14911 / 37897
+Progress: 14912 / 37897
 
-- `2024-02-13T14:27:52Z` — **Leo Petrov**: test: Expand CRM customer search unit tests
 - `2024-02-13T14:42:28Z` — **Marcus Webb**: Optimize customer search query performance for multi-tenant path
 - `2024-02-13T14:51:16Z` — **Marcus Webb**: Add API key management for integrations
 - `2024-02-13T15:22:13Z` — **Grace Osei**: fix: Fix attendance timezone boundary with better error codes
@@ -44,3 +43,4 @@ Progress: 14911 / 37897
 - `2024-02-14T16:02:01Z` — **Riley Brooks**: feat: Add webhook endpoint registration in API gateway
 - `2024-02-14T16:32:22Z` — **Sofia Park**: fix: Fix leave balance double-decrement in API gateway
 - `2024-02-14T17:13:46Z` — **Kai Nakamura**: Fix exam attempt score rounding
+- `2024-02-14T17:21:31Z` — **Jonah Blake**: fix: Fix exam attempt score rounding behind feature flag
