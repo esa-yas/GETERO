@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14908
-- when: 2024-02-14T15:28:34Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 14909
+- when: 2024-02-14T16:02:01Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: refactor
-- message: Extract project permission checks shared helper after incident review
-- checksum: a6010a050a57359d9a425f9faa11eaedd3369facc25dab15bf4b8ce84420c519
+- kind: feat
+- message: feat: Add webhook endpoint registration in API gateway
+- checksum: dee9559bc13f3fabb2dbbb795725394351839222ddcdf9679ec75edc9ee17a80
