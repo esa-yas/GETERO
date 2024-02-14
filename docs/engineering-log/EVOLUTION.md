@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14909 / 37897
+Progress: 14910 / 37897
 
-- `2024-02-13T12:33:18Z` — **Kai Nakamura**: docs: Add HR leave policy configuration guide with better error codes
 - `2024-02-13T14:16:40Z` — **Elena Rossi**: Add Kanban column configuration per project with better error codes
 - `2024-02-13T14:27:52Z` — **Leo Petrov**: test: Expand CRM customer search unit tests
 - `2024-02-13T14:42:28Z` — **Marcus Webb**: Optimize customer search query performance for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 14909 / 37897
 - `2024-02-14T15:01:43Z` — **Priya Nair**: Reorganize Fastify plugin registration order in API gateway
 - `2024-02-14T15:28:34Z` — **Sofia Park**: Extract project permission checks shared helper after incident review
 - `2024-02-14T16:02:01Z` — **Riley Brooks**: feat: Add webhook endpoint registration in API gateway
+- `2024-02-14T16:32:22Z` — **Sofia Park**: fix: Fix leave balance double-decrement in API gateway
