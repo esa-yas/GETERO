@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14914
-- when: 2024-02-14T17:51:29Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 14915
+- when: 2024-02-14T18:15:20Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
 - kind: security
-- message: security: Add signed URL pattern for file downloads
-- checksum: 011544a3c150de193c6763840318720e247564aa92773741f972e91c7148c02d
+- message: security: Audit log permission grant/revoke events
+- checksum: 0ff7eba6ff58b63d469496255f0a35e86d252722060121d16ba082c4309bd4c8
