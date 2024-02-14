@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14902
-- when: 2024-02-14T13:50:02Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 14903
+- when: 2024-02-14T13:57:22Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: perf
-- message: Batch notification inserts for burst events
-- checksum: 595e855b63689cbeb678dbc6a55d711b3b822ecf1924fe142bd4b77d0a2dc726
+- kind: feat
+- message: Add leave request approval workflow across packages
+- checksum: 308ac2e70a35b5b3d1166505ddb36718fe8fcbf1d626db7920c395e8eeafa1fb
