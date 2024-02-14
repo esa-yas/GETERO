@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14896
-- when: 2024-02-14T11:56:39Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 14897
+- when: 2024-02-14T12:27:42Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: feat
-- message: Add CRM customer profile model for multi-tenant path
-- checksum: 636e6effa5fbb557f3a10e22b75db547831096f52eb402c6989e22883acfa5cd
+- kind: test
+- message: test: Add project kanban move regression tests behind feature flag
+- checksum: e2820a26a615488df49b5d9305ee3bba2f958c6b86441c58d935c1b73181f535

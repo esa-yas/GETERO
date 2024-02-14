@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14896 / 37897
+Progress: 14897 / 37897
 
-- `2024-02-12T21:22:45Z` — **Jonah Blake**: Add employment contract storage model behind feature flag
 - `2024-02-13T02:10:57Z` — **Jonah Blake**: feat: Add attendance clock-in/out endpoints
 - `2024-02-13T03:02:15Z` — **Jonah Blake**: feat: Add exam and question bank models after incident review
 - `2024-02-13T05:51:31Z` — **Jonah Blake**: Add project and task domain models with better error codes
@@ -44,3 +43,4 @@ Progress: 14896 / 37897
 - `2024-02-14T11:11:10Z` — **Ava Chen**: security: Add signed URL pattern for file downloads
 - `2024-02-14T11:50:29Z` — **Ava Chen**: Audit log permission grant/revoke events with better error codes
 - `2024-02-14T11:56:39Z` — **Ava Chen**: Add CRM customer profile model for multi-tenant path
+- `2024-02-14T12:27:42Z` — **Priya Nair**: test: Add project kanban move regression tests behind feature flag
