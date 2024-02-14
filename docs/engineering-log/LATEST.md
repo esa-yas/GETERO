@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14895
-- when: 2024-02-14T11:50:29Z
+- commit_index: 14896
+- when: 2024-02-14T11:56:39Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: security
-- message: Audit log permission grant/revoke events with better error codes
-- checksum: cf471dedcb7007baa3b487528f320b5f539da115ea042f263ecb72089b9fee5e
+- kind: feat
+- message: Add CRM customer profile model for multi-tenant path
+- checksum: 636e6effa5fbb557f3a10e22b75db547831096f52eb402c6989e22883acfa5cd
