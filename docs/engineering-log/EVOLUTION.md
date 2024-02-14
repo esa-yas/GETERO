@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14919 / 37897
+Progress: 14920 / 37897
 
-- `2024-02-13T18:20:49Z` — **Noah Okonkwo**: chore: Bump Fastify and security-related plugins after incident review
 - `2024-02-13T18:54:18Z` — **Jonah Blake**: Fix course enrollment capacity race
 - `2024-02-13T19:50:44Z` — **Noah Okonkwo**: fix: Fix CRM search pagination total count
 - `2024-02-13T20:04:42Z` — **Diego Alvarez**: Document LMS certificate generation rules
@@ -44,3 +43,4 @@ Progress: 14919 / 37897
 - `2024-02-14T18:59:56Z` — **Kai Nakamura**: Refactor CRM repositories for tenant scoping
 - `2024-02-14T20:56:01Z` — **Sofia Park**: security: Validate webhook secret length requirements
 - `2024-02-14T21:29:30Z` — **Priya Nair**: fix: Fix exam attempt score rounding (#6919)
+- `2024-02-14T21:49:32Z` — **Priya Nair**: feat: Add employee profile linked to users
