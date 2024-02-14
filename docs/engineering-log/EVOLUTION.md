@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14916 / 37897
+Progress: 14917 / 37897
 
-- `2024-02-13T17:24:37Z` — **Jonah Blake**: feat: Add opportunity amount forecasting fields with better error codes
 - `2024-02-13T17:58:42Z` — **Jonah Blake**: fix: Fix WebSocket reconnect storm on mobile networks
 - `2024-02-13T18:05:31Z` — **Riley Brooks**: Batch notification inserts for burst events in API gateway
 - `2024-02-13T18:20:49Z` — **Noah Okonkwo**: chore: Bump Fastify and security-related plugins after incident review
@@ -44,3 +43,4 @@ Progress: 14916 / 37897
 - `2024-02-14T17:51:29Z` — **Leo Petrov**: security: Add signed URL pattern for file downloads
 - `2024-02-14T18:15:20Z` — **Elena Rossi**: security: Audit log permission grant/revoke events
 - `2024-02-14T18:25:07Z` — **Grace Osei**: Batch notification inserts for burst events in API gateway
+- `2024-02-14T18:59:56Z` — **Kai Nakamura**: Refactor CRM repositories for tenant scoping
