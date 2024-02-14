@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14915
-- when: 2024-02-14T18:15:20Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 14916
+- when: 2024-02-14T18:25:07Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: security
-- message: security: Audit log permission grant/revoke events
-- checksum: 0ff7eba6ff58b63d469496255f0a35e86d252722060121d16ba082c4309bd4c8
+- kind: perf
+- message: Batch notification inserts for burst events in API gateway
+- checksum: a300e550bf487a321dcaf63cd3be906e2ab023a81929c11b2a333f330848f2d6
