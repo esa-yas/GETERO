@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14892
-- when: 2024-02-14T10:16:45Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 14893
+- when: 2024-02-14T10:26:29Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix sprint date validation when overlapping (#6892)
-- checksum: 2473050b8abb9f3ad3f1b3c3a4d0c5573173af01fa4f6f989195c9661fce865a
+- kind: feat
+- message: feat: Add certificate issuance records with better error codes
+- checksum: 40fc9a79748f80d72bc1d54e84b53cd3012945632fcb9adb5e99cb412a91ad55
