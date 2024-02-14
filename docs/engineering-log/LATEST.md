@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14887
-- when: 2024-02-14T06:45:29Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 14888
+- when: 2024-02-14T07:26:10Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: docs
-- message: Add HR leave policy configuration guide for multi-tenant path
-- checksum: 1c060d26bee0e406f905d690ecee7a334797239cb35b229998ebc805906ba35c
+- kind: test
+- message: Add integration tests for lead conversion in API gateway
+- checksum: 700fc7ead6d1685689c92b941e14eb4f922794b67643058c4e9982b819229092
