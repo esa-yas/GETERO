@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14898
-- when: 2024-02-14T13:05:01Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 14899
+- when: 2024-02-14T13:11:47Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add course enrollment integration coverage
-- checksum: 3691ebb9bbf5a148095f4d19f314db6f3454f1e0708b5ad7650b4afbc7443e70
+- kind: refactor
+- message: refactor: Normalize list DTO mappers across modules
+- checksum: 23bd4a0aa8cc263111bffe206183f7f8de304f8195e0efad3165c85e2f8ba8fb
