@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14905
-- when: 2024-02-14T14:33:04Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 14906
+- when: 2024-02-14T14:42:58Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Extract project permission checks shared helper
-- checksum: d6962d2807f54ae979c2a803115ccb66c79e913bf2392f6736e6fbe5377003c7
+- kind: perf
+- message: Add covering indexes for task board queries after incident review
+- checksum: 0771bc7799b627d2fc1ba7aed2d95bfe2e6327ea7ce92c1dd5c9ac2c0c82c060
