@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14912
-- when: 2024-02-14T17:21:31Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 14913
+- when: 2024-02-14T17:39:07Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
 - kind: fix
-- message: fix: Fix exam attempt score rounding behind feature flag
-- checksum: 10dedd4b2761b86fc8f26c4fc828ef6e5b19e1b44407f5390ba857c2fc49f32a
+- message: fix: Fix WebSocket reconnect storm on mobile networks in API gateway
+- checksum: 6c7ac9087735ed9d0bf22daf7088b1655bd3290d7bb084669984120c86199f61
