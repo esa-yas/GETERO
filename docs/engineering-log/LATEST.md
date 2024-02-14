@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14889
-- when: 2024-02-14T08:31:47Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 14890
+- when: 2024-02-14T09:19:44Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: chore
-- message: Update React Query defaults for stale times
-- checksum: b45f8f9b4c591b23bf4cab0311bf95c5c2e794c9a5827a48c8c7b769241fbefa
+- kind: fix
+- message: fix: Fix sprint date validation when overlapping (#6890)
+- checksum: a1ad2ef20ffa5d92ca7b07ac1ecd504c9bd9cdddca8232302b71ce348a895ef3
