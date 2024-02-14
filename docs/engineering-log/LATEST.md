@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14913
-- when: 2024-02-14T17:39:07Z
+- commit_index: 14914
+- when: 2024-02-14T17:51:29Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix WebSocket reconnect storm on mobile networks in API gateway
-- checksum: 6c7ac9087735ed9d0bf22daf7088b1655bd3290d7bb084669984120c86199f61
+- kind: security
+- message: security: Add signed URL pattern for file downloads
+- checksum: 011544a3c150de193c6763840318720e247564aa92773741f972e91c7148c02d
