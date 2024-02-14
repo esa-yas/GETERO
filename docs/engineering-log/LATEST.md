@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14888
-- when: 2024-02-14T07:26:10Z
+- commit_index: 14889
+- when: 2024-02-14T08:31:47Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: test
-- message: Add integration tests for lead conversion in API gateway
-- checksum: 700fc7ead6d1685689c92b941e14eb4f922794b67643058c4e9982b819229092
+- kind: chore
+- message: Update React Query defaults for stale times
+- checksum: b45f8f9b4c591b23bf4cab0311bf95c5c2e794c9a5827a48c8c7b769241fbefa

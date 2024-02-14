@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14888 / 37897
+Progress: 14889 / 37897
 
-- `2024-02-12T17:38:40Z` — **Sofia Park**: Fix CRM search pagination total count
 - `2024-02-12T17:59:17Z` — **Amira Hassan**: Normalize list DTO mappers across modules
 - `2024-02-12T18:05:18Z` — **Amira Hassan**: Fix race condition in notification queue behind feature flag
 - `2024-02-12T19:11:30Z` — **Marcus Webb**: feat: Add leave request approval workflow for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 14888 / 37897
 - `2024-02-14T04:39:30Z` — **Theo Martin**: Upgrade Prisma and regenerate client in API gateway
 - `2024-02-14T06:45:29Z` — **Noah Okonkwo**: Add HR leave policy configuration guide for multi-tenant path
 - `2024-02-14T07:26:10Z` — **Hannah Lind**: Add integration tests for lead conversion in API gateway
+- `2024-02-14T08:31:47Z` — **Hannah Lind**: Update React Query defaults for stale times
