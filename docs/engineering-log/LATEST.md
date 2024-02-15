@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14921
-- when: 2024-02-15T02:29:17Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 14922
+- when: 2024-02-15T02:41:29Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
 - kind: chore
-- message: chore: Bump Fastify and security-related plugins
-- checksum: 68911bf5899c4ed59dc34b4b5a11580b3b121513e4a02a75101fe45c42a29b92
+- message: Update React Query defaults for stale times behind feature flag
+- checksum: e6ecf8e346798c641765fb5f964ca565b1422ac2e102c88ca3619f6ebffa5bfe
