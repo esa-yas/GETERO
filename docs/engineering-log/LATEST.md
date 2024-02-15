@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14943
-- when: 2024-02-15T15:19:11Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 14944
+- when: 2024-02-15T16:57:52Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix CRM search pagination total count after incident review
-- checksum: 144d3eff82a3ffc48d0305c34ad9b256cb20097322e9d8f0ee2b8acc7fedae43
+- kind: security
+- message: security: Enforce tenant isolation on CRM list endpoints
+- checksum: 8512d49f67dc19ba5f8ce6c42c225e9ac00e64d2dd4d8ccd1da494dc75b1e88a
