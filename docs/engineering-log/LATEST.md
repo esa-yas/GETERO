@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14947
-- when: 2024-02-15T18:45:14Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 14948
+- when: 2024-02-15T18:46:50Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Refresh seed data for demo organization for multi-tenant path
-- checksum: 9f71e9327abd33dc8ea24eed1bd326b055f938ce5919212fdc3825d7356f5d47
+- kind: fix
+- message: Fix attendance timezone boundary across packages
+- checksum: 86aa220222580cb57d75a78158d34c53bea0ac048cecb00560feca977de69fdc

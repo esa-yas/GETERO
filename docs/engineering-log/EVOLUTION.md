@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14947 / 37897
+Progress: 14948 / 37897
 
-- `2024-02-14T15:28:34Z` — **Sofia Park**: Extract project permission checks shared helper after incident review
 - `2024-02-14T16:02:01Z` — **Riley Brooks**: feat: Add webhook endpoint registration in API gateway
 - `2024-02-14T16:32:22Z` — **Sofia Park**: fix: Fix leave balance double-decrement in API gateway
 - `2024-02-14T17:13:46Z` — **Kai Nakamura**: Fix exam attempt score rounding
@@ -44,3 +43,4 @@ Progress: 14947 / 37897
 - `2024-02-15T18:11:42Z` — **Diego Alvarez**: refactor: Normalize list DTO mappers across modules (#6945)
 - `2024-02-15T18:42:27Z` — **Riley Brooks**: Add integration tests for lead conversion after incident review
 - `2024-02-15T18:45:14Z` — **Jonah Blake**: chore: Refresh seed data for demo organization for multi-tenant path
+- `2024-02-15T18:46:50Z` — **Ava Chen**: Fix attendance timezone boundary across packages
