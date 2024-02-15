@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14941 / 37897
+Progress: 14942 / 37897
 
-- `2024-02-14T13:50:02Z` — **Hannah Lind**: Batch notification inserts for burst events
 - `2024-02-14T13:57:22Z` — **Marcus Webb**: Add leave request approval workflow across packages
 - `2024-02-14T14:15:27Z` — **Noah Okonkwo**: Add leave approval workflow tests behind feature flag
 - `2024-02-14T14:33:04Z` — **Amira Hassan**: refactor: Extract project permission checks shared helper
@@ -44,3 +43,4 @@ Progress: 14941 / 37897
 - `2024-02-15T11:44:49Z` — **Jonah Blake**: Add signed URL pattern for file downloads
 - `2024-02-15T12:19:49Z` — **Theo Martin**: feat: Add attendance clock-in/out endpoints
 - `2024-02-15T12:54:50Z` — **Kai Nakamura**: chore: Bump Fastify and security-related plugins
+- `2024-02-15T15:06:58Z` — **Noah Okonkwo**: Restrict role assignment to org admins
