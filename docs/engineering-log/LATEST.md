@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14948
-- when: 2024-02-15T18:46:50Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 14949
+- when: 2024-02-15T19:34:13Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix attendance timezone boundary across packages
-- checksum: 86aa220222580cb57d75a78158d34c53bea0ac048cecb00560feca977de69fdc
+- kind: docs
+- message: Expand roadmap for education module epics
+- checksum: ca98e36a7c06716121c433994ccb1bc7fa68964b49fff06ef30cde6214d731a8
