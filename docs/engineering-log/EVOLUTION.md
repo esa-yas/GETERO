@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14933 / 37897
+Progress: 14934 / 37897
 
-- `2024-02-14T11:11:10Z` — **Ava Chen**: security: Add signed URL pattern for file downloads
 - `2024-02-14T11:50:29Z` — **Ava Chen**: Audit log permission grant/revoke events with better error codes
 - `2024-02-14T11:56:39Z` — **Ava Chen**: Add CRM customer profile model for multi-tenant path
 - `2024-02-14T12:27:42Z` — **Priya Nair**: test: Add project kanban move regression tests behind feature flag
@@ -44,3 +43,4 @@ Progress: 14933 / 37897
 - `2024-02-15T10:08:17Z` — **Priya Nair**: test: Add course enrollment integration coverage (#6931)
 - `2024-02-15T10:12:53Z` — **Kai Nakamura**: security: Validate webhook secret length requirements for multi-tenant path
 - `2024-02-15T10:12:54Z` — **Kai Nakamura**: feat: Add Kanban column configuration per project
+- `2024-02-15T10:22:10Z` — **Marcus Webb**: Add opportunity amount forecasting fields

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14933
-- when: 2024-02-15T10:12:54Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 14934
+- when: 2024-02-15T10:22:10Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add Kanban column configuration per project
-- checksum: c70d77e5c2e45c0aabdd2fd1d9219479ab78394ea1700a7baf556fc7ab54e5b5
+- message: Add opportunity amount forecasting fields
+- checksum: 06e8d3e74fbef58765950b60a267cfaf339039e78bd6db27c7464ca3ed4867fd
