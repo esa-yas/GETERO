@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14924
-- when: 2024-02-15T04:54:23Z
+- commit_index: 14925
+- when: 2024-02-15T05:05:38Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix file upload MIME allowlist bypass in API gateway
-- checksum: 073fb1b88da418b3f5af84caa434c12738690307384da3549ebc2ead1c531119
+- kind: test
+- message: test: Add leave approval workflow tests in API gateway
+- checksum: b76f04eefd6f99e182b58fa284440154fe43f0394067dacf779cf2d6f6afb417
