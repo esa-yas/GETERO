@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14940
-- when: 2024-02-15T12:19:49Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 14941
+- when: 2024-02-15T12:54:50Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add attendance clock-in/out endpoints
-- checksum: d4641cfc702d242df25bd431f10c6a1fbe8b36378853d9658ecf5aa5855042f9
+- kind: chore
+- message: chore: Bump Fastify and security-related plugins
+- checksum: 4847e7d53bec2d88a7c333051d3a5ea3a62649ba0cd645f819dbb59a8b2a47a7
