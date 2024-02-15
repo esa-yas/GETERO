@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14929 / 37897
+Progress: 14930 / 37897
 
-- `2024-02-14T09:19:44Z` — **Riley Brooks**: fix: Fix sprint date validation when overlapping (#6890)
 - `2024-02-14T10:09:52Z` — **Theo Martin**: Add API key management for integrations
 - `2024-02-14T10:16:45Z` — **Theo Martin**: fix: Fix sprint date validation when overlapping (#6892)
 - `2024-02-14T10:26:29Z` — **Riley Brooks**: feat: Add certificate issuance records with better error codes
@@ -44,3 +43,4 @@ Progress: 14929 / 37897
 - `2024-02-15T08:20:21Z` — **Hannah Lind**: security: Restrict role assignment to org admins for multi-tenant path
 - `2024-02-15T09:07:28Z` — **Diego Alvarez**: Expand CRM customer search unit tests
 - `2024-02-15T09:10:18Z` — **Priya Nair**: feat: Add time entry logging API after incident review
+- `2024-02-15T09:44:45Z` — **Priya Nair**: Document LMS certificate generation rules

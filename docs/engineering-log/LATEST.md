@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14929
-- when: 2024-02-15T09:10:18Z
+- commit_index: 14930
+- when: 2024-02-15T09:44:45Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add time entry logging API after incident review
-- checksum: 48cd53b0c2873d9bb6acfbaea4a6f44edbcd393829d14e3e88e6154bc4bb847c
+- kind: docs
+- message: Document LMS certificate generation rules
+- checksum: 0a3aeed867f0c8a5c7a6b29b88846a5ad5f539434f037181fbb9ca24cf3e4222
