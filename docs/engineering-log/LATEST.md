@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14939
-- when: 2024-02-15T11:44:49Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 14940
+- when: 2024-02-15T12:19:49Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: security
-- message: Add signed URL pattern for file downloads
-- checksum: 56e227da3f6c615629266bd0eeffd3be0284267657eb69dd3290ad3fff30f4b0
+- kind: feat
+- message: feat: Add attendance clock-in/out endpoints
+- checksum: d4641cfc702d242df25bd431f10c6a1fbe8b36378853d9658ecf5aa5855042f9
