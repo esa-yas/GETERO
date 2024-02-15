@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14925 / 37897
+Progress: 14926 / 37897
 
-- `2024-02-14T04:39:30Z` — **Theo Martin**: Upgrade Prisma and regenerate client in API gateway
 - `2024-02-14T06:45:29Z` — **Noah Okonkwo**: Add HR leave policy configuration guide for multi-tenant path
 - `2024-02-14T07:26:10Z` — **Hannah Lind**: Add integration tests for lead conversion in API gateway
 - `2024-02-14T08:31:47Z` — **Hannah Lind**: Update React Query defaults for stale times
@@ -44,3 +43,4 @@ Progress: 14925 / 37897
 - `2024-02-15T04:38:19Z` — **Riley Brooks**: perf: Add covering indexes for task board queries
 - `2024-02-15T04:54:23Z` — **Diego Alvarez**: Fix file upload MIME allowlist bypass in API gateway
 - `2024-02-15T05:05:38Z` — **Diego Alvarez**: test: Add leave approval workflow tests in API gateway
+- `2024-02-15T06:48:13Z` — **Sofia Park**: security: Enforce tenant isolation on CRM list endpoints with better error codes
