@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14938
-- when: 2024-02-15T11:42:13Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 14939
+- when: 2024-02-15T11:44:49Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: test
-- message: Add leave approval workflow tests
-- checksum: dc7f608510f7fccf92ee60de622cbba6ef34324592ad6fbfba4937ec8841b3bc
+- kind: security
+- message: Add signed URL pattern for file downloads
+- checksum: 56e227da3f6c615629266bd0eeffd3be0284267657eb69dd3290ad3fff30f4b0
