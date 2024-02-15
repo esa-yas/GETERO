@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14934
-- when: 2024-02-15T10:22:10Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 14935
+- when: 2024-02-15T10:30:54Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: feat
-- message: Add opportunity amount forecasting fields
-- checksum: 06e8d3e74fbef58765950b60a267cfaf339039e78bd6db27c7464ca3ed4867fd
+- kind: test
+- message: test: Add project kanban move regression tests after incident review
+- checksum: 926e4a3d7493bd7aa00158424789e29aa0800e1cbb955a2fa1ad5f8c2252499e
