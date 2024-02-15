@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14926
-- when: 2024-02-15T06:48:13Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 14927
+- when: 2024-02-15T08:20:21Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
 - kind: security
-- message: security: Enforce tenant isolation on CRM list endpoints with better error codes
-- checksum: 8ceeb0a629a3012898edffa9c33df1b5a21cfc009faa1aa9773117d60c76405b
+- message: security: Restrict role assignment to org admins for multi-tenant path
+- checksum: 94e6ee61205745c3613f3250b307661c7fc3eb5c2d411974eb773c2e7094fdc1
