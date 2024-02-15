@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14922
-- when: 2024-02-15T02:41:29Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 14923
+- when: 2024-02-15T04:38:19Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: chore
-- message: Update React Query defaults for stale times behind feature flag
-- checksum: e6ecf8e346798c641765fb5f964ca565b1422ac2e102c88ca3619f6ebffa5bfe
+- kind: perf
+- message: perf: Add covering indexes for task board queries
+- checksum: 2e61d255aea648a059cb5d9843f7e594c1f830f3f0dcb53095737ff0c2a479bd
