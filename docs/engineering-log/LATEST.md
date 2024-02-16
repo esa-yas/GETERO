@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14959
-- when: 2024-02-16T09:52:06Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 14960
+- when: 2024-02-16T10:01:04Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: feat
-- message: Add learning path composition
-- checksum: ca040f7230760cdd0d0226e5cebf23d339f012ae28020a29a59e9740fbead5ef
+- kind: chore
+- message: Update React Query defaults for stale times
+- checksum: 5cbebd5d327e5d5c4594cab1cd62592cf0876647703b143ed4575dbab5733707
