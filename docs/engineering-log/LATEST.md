@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14969
-- when: 2024-02-16T12:52:49Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 14970
+- when: 2024-02-16T13:00:30Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
 - kind: fix
-- message: Fix WebSocket reconnect storm on mobile networks
-- checksum: e38f37755a90f37ce260ccfea51122cb040588961b6b0259b843ffd7ced8d7bd
+- message: fix: Fix attendance timezone boundary after incident review
+- checksum: 6762ed33c21f3e7a59db5a824af6e34310856d11d3cb5ac0442a5e5c12335a68
