@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14971
-- when: 2024-02-16T13:37:21Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 14972
+- when: 2024-02-16T13:38:31Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Upgrade Prisma and regenerate client
-- checksum: 90345c012cac6b36df55bd0af0a91486af76fa6792e0b56c5320311f27824679
+- kind: refactor
+- message: Normalize list DTO mappers across modules for multi-tenant path
+- checksum: ed1d4e8c5d968ff51d3bd5bb07431f19155f2b4e886aab4e0758176c04219c17
