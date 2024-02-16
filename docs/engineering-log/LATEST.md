@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14973
-- when: 2024-02-16T13:58:31Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 14974
+- when: 2024-02-16T14:05:57Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: feat
-- message: Add lead capture and qualification workflow
-- checksum: 5adbe40ba068b52074b3efbd0a480a8eb7de843242029b7a9883bba26f640d5d
+- kind: test
+- message: test: Add project kanban move regression tests with better error codes
+- checksum: a5b487029ebcf619a5754c0f89ca6acea99ef0f5f6a8077a21bcb3c697d9b4fa
