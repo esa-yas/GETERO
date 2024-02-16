@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14954
-- when: 2024-02-16T03:58:47Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 14955
+- when: 2024-02-16T04:42:17Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: security
-- message: security: Audit log permission grant/revoke events across packages
-- checksum: dc43f18693f71287a33da4f05dfb51a41ee5ca96c646b7e5fe22cb43e131d8ea
+- kind: chore
+- message: Update React Query defaults for stale times
+- checksum: 3ac93faf12cc055d5fae3c16ef1fa441e9cb3a3d2fe14429895fad49203bcf9e
