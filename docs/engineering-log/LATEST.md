@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14980
-- when: 2024-02-16T17:12:07Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 14981
+- when: 2024-02-16T18:16:09Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: chore
-- message: Align ESLint rules across packages
-- checksum: 42c1d2174d1f9f541967e2608d2f0a004b086712e35be53a8ac38e5656893021
+- kind: security
+- message: Audit log permission grant/revoke events
+- checksum: 67ff9f325c6118e0047d30a5d3650364e39417424846ce09883dff97f343abcb
