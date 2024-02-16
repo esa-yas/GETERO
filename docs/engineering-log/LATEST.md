@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14952
-- when: 2024-02-15T20:44:43Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 14953
+- when: 2024-02-16T01:08:03Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Add covering indexes for task board queries across packages
-- checksum: 94111822b97ad79000ea0fa2c499a1ab26ed3ce6353cb18fe1c5d3d5bc35d9fb
+- kind: security
+- message: security: Add signed URL pattern for file downloads
+- checksum: db266cb8162fde2570a71b3b2ef95d17243c4f2eda7e2f0e98a8d62cb94e8d40
