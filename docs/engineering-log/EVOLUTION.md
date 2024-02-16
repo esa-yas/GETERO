@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14958 / 37897
+Progress: 14959 / 37897
 
-- `2024-02-14T21:29:30Z` — **Priya Nair**: fix: Fix exam attempt score rounding (#6919)
 - `2024-02-14T21:49:32Z` — **Priya Nair**: feat: Add employee profile linked to users
 - `2024-02-15T02:29:17Z` — **Elena Rossi**: chore: Bump Fastify and security-related plugins
 - `2024-02-15T02:41:29Z` — **Theo Martin**: Update React Query defaults for stale times behind feature flag
@@ -44,3 +43,4 @@ Progress: 14958 / 37897
 - `2024-02-16T07:19:34Z` — **Riley Brooks**: Fix course enrollment capacity race
 - `2024-02-16T08:08:10Z` — **Priya Nair**: test: Add course enrollment integration coverage (#6957)
 - `2024-02-16T08:47:49Z` — **Leo Petrov**: docs: Document LMS certificate generation rules (#6958)
+- `2024-02-16T09:52:06Z` — **Sofia Park**: Add learning path composition

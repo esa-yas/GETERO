@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14958
-- when: 2024-02-16T08:47:49Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 14959
+- when: 2024-02-16T09:52:06Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Document LMS certificate generation rules (#6958)
-- checksum: fe0b488f676bc38ff2e5378f770b471e2401fb52386d9b0b1fa58ae9fe228dc6
+- kind: feat
+- message: Add learning path composition
+- checksum: ca040f7230760cdd0d0226e5cebf23d339f012ae28020a29a59e9740fbead5ef
