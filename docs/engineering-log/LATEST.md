@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14968
-- when: 2024-02-16T12:47:28Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 14969
+- when: 2024-02-16T12:52:49Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
 - kind: fix
-- message: Fix sprint date validation when overlapping
-- checksum: 2934ca00350b203f666c0b58ed35581d39c6d529aca82ca2bb44c7d0eb132e94
+- message: Fix WebSocket reconnect storm on mobile networks
+- checksum: e38f37755a90f37ce260ccfea51122cb040588961b6b0259b843ffd7ced8d7bd
