@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14953
-- when: 2024-02-16T01:08:03Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 14954
+- when: 2024-02-16T03:58:47Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
 - kind: security
-- message: security: Add signed URL pattern for file downloads
-- checksum: db266cb8162fde2570a71b3b2ef95d17243c4f2eda7e2f0e98a8d62cb94e8d40
+- message: security: Audit log permission grant/revoke events across packages
+- checksum: dc43f18693f71287a33da4f05dfb51a41ee5ca96c646b7e5fe22cb43e131d8ea
