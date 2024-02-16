@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14978
-- when: 2024-02-16T17:06:39Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 14979
+- when: 2024-02-16T17:08:35Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix attendance timezone boundary
-- checksum: 7eb0dc88db08395960ed813c4e1064d24a6445f3723b06286d9a92deae89c882
+- kind: feat
+- message: Add learning path composition after incident review
+- checksum: 0629fae54cc9c2f56847b4336c0150ef34cc75106db7024125bd0aee3ac126c5
