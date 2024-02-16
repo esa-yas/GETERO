@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14972 / 37897
+Progress: 14973 / 37897
 
-- `2024-02-15T10:12:54Z` — **Kai Nakamura**: feat: Add Kanban column configuration per project
 - `2024-02-15T10:22:10Z` — **Marcus Webb**: Add opportunity amount forecasting fields
 - `2024-02-15T10:30:54Z` — **Priya Nair**: test: Add project kanban move regression tests after incident review
 - `2024-02-15T10:33:30Z` — **Theo Martin**: test: Add integration tests for lead conversion in API gateway
@@ -44,3 +43,4 @@ Progress: 14972 / 37897
 - `2024-02-16T13:00:30Z` — **Kai Nakamura**: fix: Fix attendance timezone boundary after incident review
 - `2024-02-16T13:37:21Z` — **Priya Nair**: chore: Upgrade Prisma and regenerate client
 - `2024-02-16T13:38:31Z` — **Leo Petrov**: Normalize list DTO mappers across modules for multi-tenant path
+- `2024-02-16T13:58:31Z` — **Leo Petrov**: Add lead capture and qualification workflow
