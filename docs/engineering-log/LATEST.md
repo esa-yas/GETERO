@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14955
-- when: 2024-02-16T04:42:17Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 14956
+- when: 2024-02-16T07:19:34Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: chore
-- message: Update React Query defaults for stale times
-- checksum: 3ac93faf12cc055d5fae3c16ef1fa441e9cb3a3d2fe14429895fad49203bcf9e
+- kind: fix
+- message: Fix course enrollment capacity race
+- checksum: 57abd841c536c57c9638fb5778071275553af9a7df98c15e2221b1550f79c9b0

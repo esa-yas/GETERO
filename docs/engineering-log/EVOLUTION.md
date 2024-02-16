@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14955 / 37897
+Progress: 14956 / 37897
 
-- `2024-02-14T18:25:07Z` — **Grace Osei**: Batch notification inserts for burst events in API gateway
 - `2024-02-14T18:59:56Z` — **Kai Nakamura**: Refactor CRM repositories for tenant scoping
 - `2024-02-14T20:56:01Z` — **Sofia Park**: security: Validate webhook secret length requirements
 - `2024-02-14T21:29:30Z` — **Priya Nair**: fix: Fix exam attempt score rounding (#6919)
@@ -44,3 +43,4 @@ Progress: 14955 / 37897
 - `2024-02-16T01:08:03Z` — **Jonah Blake**: security: Add signed URL pattern for file downloads
 - `2024-02-16T03:58:47Z` — **Amira Hassan**: security: Audit log permission grant/revoke events across packages
 - `2024-02-16T04:42:17Z` — **Elena Rossi**: Update React Query defaults for stale times
+- `2024-02-16T07:19:34Z` — **Riley Brooks**: Fix course enrollment capacity race
