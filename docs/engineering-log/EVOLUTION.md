@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14963 / 37897
+Progress: 14964 / 37897
 
-- `2024-02-15T04:54:23Z` — **Diego Alvarez**: Fix file upload MIME allowlist bypass in API gateway
 - `2024-02-15T05:05:38Z` — **Diego Alvarez**: test: Add leave approval workflow tests in API gateway
 - `2024-02-15T06:48:13Z` — **Sofia Park**: security: Enforce tenant isolation on CRM list endpoints with better error codes
 - `2024-02-15T08:20:21Z` — **Hannah Lind**: security: Restrict role assignment to org admins for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 14963 / 37897
 - `2024-02-16T10:05:38Z` — **Grace Osei**: Add performance review cycle entities in API gateway
 - `2024-02-16T10:37:37Z` — **Ava Chen**: perf: Optimize customer search query performance
 - `2024-02-16T10:44:15Z` — **Amira Hassan**: Update React Query defaults for stale times (#6963)
+- `2024-02-16T10:56:36Z` — **Amira Hassan**: Add API key management for integrations
