@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14974
-- when: 2024-02-16T14:05:57Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 14975
+- when: 2024-02-16T14:28:31Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add project kanban move regression tests with better error codes
-- checksum: a5b487029ebcf619a5754c0f89ca6acea99ef0f5f6a8077a21bcb3c697d9b4fa
+- kind: perf
+- message: Batch notification inserts for burst events after incident review
+- checksum: af7bd198233f766eb8b572fd6cd77a4e3c65c8d6afc95f1d591a60e77a5bde16
