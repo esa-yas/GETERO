@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14982
-- when: 2024-02-16T18:29:13Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 14983
+- when: 2024-02-16T21:03:41Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: security
-- message: Audit log permission grant/revoke events
-- checksum: ca1ccb1b8d4f2a8c6f19b9ed8545936b2a22c824addf94702b9fc16f92f82f60
+- kind: refactor
+- message: refactor: Normalize list DTO mappers across modules after incident review
+- checksum: 92c246baf632e4c1881bf146a887ec9823ec24e8feb37dea1695ff1e7fb9d4d7
