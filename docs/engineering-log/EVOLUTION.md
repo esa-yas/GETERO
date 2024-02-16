@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14956 / 37897
+Progress: 14957 / 37897
 
-- `2024-02-14T18:59:56Z` — **Kai Nakamura**: Refactor CRM repositories for tenant scoping
 - `2024-02-14T20:56:01Z` — **Sofia Park**: security: Validate webhook secret length requirements
 - `2024-02-14T21:29:30Z` — **Priya Nair**: fix: Fix exam attempt score rounding (#6919)
 - `2024-02-14T21:49:32Z` — **Priya Nair**: feat: Add employee profile linked to users
@@ -44,3 +43,4 @@ Progress: 14956 / 37897
 - `2024-02-16T03:58:47Z` — **Amira Hassan**: security: Audit log permission grant/revoke events across packages
 - `2024-02-16T04:42:17Z` — **Elena Rossi**: Update React Query defaults for stale times
 - `2024-02-16T07:19:34Z` — **Riley Brooks**: Fix course enrollment capacity race
+- `2024-02-16T08:08:10Z` — **Priya Nair**: test: Add course enrollment integration coverage (#6957)

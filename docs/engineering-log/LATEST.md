@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14956
-- when: 2024-02-16T07:19:34Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 14957
+- when: 2024-02-16T08:08:10Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix course enrollment capacity race
-- checksum: 57abd841c536c57c9638fb5778071275553af9a7df98c15e2221b1550f79c9b0
+- kind: test
+- message: test: Add course enrollment integration coverage (#6957)
+- checksum: 9c7af16175ff0eb56b18c99b4bfcfb7eb250dfcaeb4d80a0c8d2077d4583dc37
