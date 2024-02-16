@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14975
-- when: 2024-02-16T14:28:31Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 14976
+- when: 2024-02-16T15:49:37Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: perf
-- message: Batch notification inserts for burst events after incident review
-- checksum: af7bd198233f766eb8b572fd6cd77a4e3c65c8d6afc95f1d591a60e77a5bde16
+- kind: feat
+- message: Add project and task domain models for multi-tenant path
+- checksum: 5672c7bb228545f950aa05aebdb715c85717321b563573fda64565c32edfb352
