@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14986
-- when: 2024-02-17T11:00:46Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 14987
+- when: 2024-02-17T14:09:36Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: security
-- message: Add signed URL pattern for file downloads across packages
-- checksum: a014aa66fd8ce31ec4da9b0493ebeccff9940dcfb0fefa97db79636ed7f63fad
+- kind: fix
+- message: fix: Fix leave balance double-decrement after incident review
+- checksum: 0d17476106ab18395c1623321041a6d67c36f8e6c814cb9011452736d492a2d0
