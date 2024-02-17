@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14991
-- when: 2024-02-17T19:07:20Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 14992
+- when: 2024-02-17T23:05:31Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
 - kind: security
-- message: security: Add signed URL pattern for file downloads after incident review
-- checksum: 4ce6d41a80fe70f844c21bd6ce99bcc546090e9bd6f90689d1754a40f83b2bd1
+- message: Add signed URL pattern for file downloads behind feature flag
+- checksum: 98c546851814eada5ccec193cced166af8fd82e966a5c39ef8d0da2142ad6e32
