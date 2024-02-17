@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14989 / 37897
+Progress: 14990 / 37897
 
-- `2024-02-15T20:06:06Z` — **Elena Rossi**: test: Add contract validation schema tests
 - `2024-02-15T20:32:18Z` — **Kai Nakamura**: docs: Update API docs for project time entries after incident review
 - `2024-02-15T20:44:43Z` — **Theo Martin**: perf: Add covering indexes for task board queries across packages
 - `2024-02-16T01:08:03Z` — **Jonah Blake**: security: Add signed URL pattern for file downloads
@@ -44,3 +43,4 @@ Progress: 14989 / 37897
 - `2024-02-17T14:09:36Z` — **Diego Alvarez**: fix: Fix leave balance double-decrement after incident review
 - `2024-02-17T16:29:26Z` — **Elena Rossi**: Add Kanban column configuration per project
 - `2024-02-17T17:01:15Z` — **Theo Martin**: refactor: Refactor CRM repositories for tenant scoping behind feature flag
+- `2024-02-17T19:06:31Z` — **Leo Petrov**: Fix task assignee unique constraint clash with better error codes
