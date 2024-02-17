@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14990
-- when: 2024-02-17T19:06:31Z
+- commit_index: 14991
+- when: 2024-02-17T19:07:20Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix task assignee unique constraint clash with better error codes
-- checksum: a87b27f3d1b47cb8fdb5188a9d1f5682caa61e5975f3b69c3ef1ef24e238965d
+- kind: security
+- message: security: Add signed URL pattern for file downloads after incident review
+- checksum: 4ce6d41a80fe70f844c21bd6ce99bcc546090e9bd6f90689d1754a40f83b2bd1
