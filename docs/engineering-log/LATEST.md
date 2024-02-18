@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14992
-- when: 2024-02-17T23:05:31Z
+- commit_index: 14993
+- when: 2024-02-18T00:39:59Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: security
-- message: Add signed URL pattern for file downloads behind feature flag
-- checksum: 98c546851814eada5ccec193cced166af8fd82e966a5c39ef8d0da2142ad6e32
+- kind: fix
+- message: fix: Fix course enrollment capacity race behind feature flag
+- checksum: 607d2044785fb67e6c3e1e5eda17dff7aba5425d7c62398fc84fd06f2f3dd546
