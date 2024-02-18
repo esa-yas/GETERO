@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14994
-- when: 2024-02-18T01:22:12Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 14995
+- when: 2024-02-18T03:40:42Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Split HR module into attendance and leave services behind feature flag
-- checksum: 9ab88cbed780bc5ffc2294f873ce56c473c86ac0f2a5858532c2d41d4aa8b08a
+- kind: test
+- message: Expand CRM customer search unit tests
+- checksum: 8a0b7e43f589f4c0a93d3096a56ba7f79347ac90de094b3d9b239da12d298a73
