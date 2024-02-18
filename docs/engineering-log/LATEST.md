@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14997
-- when: 2024-02-18T07:58:46Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 14998
+- when: 2024-02-18T08:42:41Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: test
-- message: Add course enrollment integration coverage for multi-tenant path
-- checksum: b2072ccb101544e2d4937cd3a64cc28322d93bd91bcde8c1a979e80ac30fafeb
+- kind: fix
+- message: fix: Fix attendance timezone boundary
+- checksum: fd9841ddaf87d0606ab260d180f549b18aeb946e0e50120d3b9cf293b46b188e

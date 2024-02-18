@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14997 / 37897
+Progress: 14998 / 37897
 
-- `2024-02-16T08:47:49Z` — **Leo Petrov**: docs: Document LMS certificate generation rules (#6958)
 - `2024-02-16T09:52:06Z` — **Sofia Park**: Add learning path composition
 - `2024-02-16T10:01:04Z` — **Leo Petrov**: Update React Query defaults for stale times
 - `2024-02-16T10:05:38Z` — **Grace Osei**: Add performance review cycle entities in API gateway
@@ -44,3 +43,4 @@ Progress: 14997 / 37897
 - `2024-02-18T03:40:42Z` — **Marcus Webb**: Expand CRM customer search unit tests
 - `2024-02-18T05:20:02Z` — **Kai Nakamura**: security: Restrict role assignment to org admins after incident review
 - `2024-02-18T07:58:46Z` — **Hannah Lind**: Add course enrollment integration coverage for multi-tenant path
+- `2024-02-18T08:42:41Z` — **Riley Brooks**: fix: Fix attendance timezone boundary
