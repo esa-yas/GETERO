@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15002
-- when: 2024-02-18T14:45:48Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 15003
+- when: 2024-02-18T15:36:48Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix soft-deleted customers appearing in search across packages
-- checksum: 0ae33069d90c1621594613e29394b08d268476418c313e6443a94d88cd64fb75
+- kind: feat
+- message: Add file attachment metadata model
+- checksum: 1db0a8f219270347f9ba1c603a41bd105026808adc6f7bf2e6eee74b286b728c
