@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 14995 / 37897
+Progress: 14996 / 37897
 
-- `2024-02-16T07:19:34Z` — **Riley Brooks**: Fix course enrollment capacity race
 - `2024-02-16T08:08:10Z` — **Priya Nair**: test: Add course enrollment integration coverage (#6957)
 - `2024-02-16T08:47:49Z` — **Leo Petrov**: docs: Document LMS certificate generation rules (#6958)
 - `2024-02-16T09:52:06Z` — **Sofia Park**: Add learning path composition
@@ -44,3 +43,4 @@ Progress: 14995 / 37897
 - `2024-02-18T00:39:59Z` — **Marcus Webb**: fix: Fix course enrollment capacity race behind feature flag
 - `2024-02-18T01:22:12Z` — **Kai Nakamura**: refactor: Split HR module into attendance and leave services behind feature flag
 - `2024-02-18T03:40:42Z` — **Marcus Webb**: Expand CRM customer search unit tests
+- `2024-02-18T05:20:02Z` — **Kai Nakamura**: security: Restrict role assignment to org admins after incident review
