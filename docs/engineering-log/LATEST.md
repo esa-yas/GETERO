@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 14993
-- when: 2024-02-18T00:39:59Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 14994
+- when: 2024-02-18T01:22:12Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix course enrollment capacity race behind feature flag
-- checksum: 607d2044785fb67e6c3e1e5eda17dff7aba5425d7c62398fc84fd06f2f3dd546
+- kind: refactor
+- message: refactor: Split HR module into attendance and leave services behind feature flag
+- checksum: 9ab88cbed780bc5ffc2294f873ce56c473c86ac0f2a5858532c2d41d4aa8b08a
