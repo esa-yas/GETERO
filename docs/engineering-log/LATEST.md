@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15001
-- when: 2024-02-18T12:57:36Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 15002
+- when: 2024-02-18T14:45:48Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: refactor
-- message: Extract project permission checks shared helper across packages
-- checksum: 3d07688bf4407125c1bdd31dfbaaede5fc6baed7060d49fde4516d0144ef127a
+- kind: fix
+- message: Fix soft-deleted customers appearing in search across packages
+- checksum: 0ae33069d90c1621594613e29394b08d268476418c313e6443a94d88cd64fb75
