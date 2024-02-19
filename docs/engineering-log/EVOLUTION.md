@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15013 / 37897
+Progress: 15014 / 37897
 
-- `2024-02-16T14:05:57Z` — **Kai Nakamura**: test: Add project kanban move regression tests with better error codes
 - `2024-02-16T14:28:31Z` — **Grace Osei**: Batch notification inserts for burst events after incident review
 - `2024-02-16T15:49:37Z` — **Theo Martin**: Add project and task domain models for multi-tenant path
 - `2024-02-16T16:02:32Z` — **Hannah Lind**: Add leave approval workflow tests across packages
@@ -44,3 +43,4 @@ Progress: 15013 / 37897
 - `2024-02-19T05:44:23Z` — **Leo Petrov**: Add course enrollment integration coverage
 - `2024-02-19T07:14:35Z` — **Hannah Lind**: fix: Fix CRM search pagination total count (#7012)
 - `2024-02-19T07:34:50Z` — **Marcus Webb**: Reorganize Fastify plugin registration order behind feature flag
+- `2024-02-19T07:43:35Z` — **Leo Petrov**: fix: Fix exam attempt score rounding after incident review
