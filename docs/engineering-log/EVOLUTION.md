@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15028 / 37897
+Progress: 15029 / 37897
 
-- `2024-02-17T17:01:15Z` — **Theo Martin**: refactor: Refactor CRM repositories for tenant scoping behind feature flag
 - `2024-02-17T19:06:31Z` — **Leo Petrov**: Fix task assignee unique constraint clash with better error codes
 - `2024-02-17T19:07:20Z` — **Leo Petrov**: security: Add signed URL pattern for file downloads after incident review
 - `2024-02-17T23:05:31Z` — **Marcus Webb**: Add signed URL pattern for file downloads behind feature flag
@@ -44,3 +43,4 @@ Progress: 15028 / 37897
 - `2024-02-19T17:53:12Z` — **Marcus Webb**: Add instructor dashboard aggregate queries across packages
 - `2024-02-19T18:10:49Z` — **Priya Nair**: Add time entry logging API across packages
 - `2024-02-19T18:48:07Z` — **Amira Hassan**: feat: Add exam and question bank models
+- `2024-02-19T19:05:24Z` — **Riley Brooks**: docs: Update API docs for project time entries
