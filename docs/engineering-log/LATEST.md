@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15032
-- when: 2024-02-19T19:43:29Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 15033
+- when: 2024-02-19T19:51:28Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add skills taxonomy and employee skills after incident review
-- checksum: 2141b4aa9a427197178592a9faa7557397f449c75071d367a822f74040b1a870
+- kind: fix
+- message: fix: Fix task assignee unique constraint clash in API gateway
+- checksum: 452b04a95188a910598f338c29f89c31f93ee349389981a32df6fa095040323b
