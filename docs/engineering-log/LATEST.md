@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15031
-- when: 2024-02-19T19:35:16Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 15032
+- when: 2024-02-19T19:43:29Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: chore
-- message: Align ESLint rules across packages
-- checksum: d2a0eb3c229387c7f6e366655afacdec9e1182564d72809ec286807bcc37c76d
+- kind: feat
+- message: feat: Add skills taxonomy and employee skills after incident review
+- checksum: 2141b4aa9a427197178592a9faa7557397f449c75071d367a822f74040b1a870
