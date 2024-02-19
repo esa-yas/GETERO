@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15020
-- when: 2024-02-19T12:55:02Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 15021
+- when: 2024-02-19T13:44:52Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: refactor
-- message: Simplify LMS progress calculation pipeline for multi-tenant path
-- checksum: 958ced374ea4132a397c48a6bca76e529c62a51ed8ef30b5b7e127101baf5afb
+- kind: fix
+- message: Fix pipeline stage reorder off-by-one with better error codes
+- checksum: 62397247da1b6733da7090548155067eefa91ab7b137ab2a28b4edf411a069fe
