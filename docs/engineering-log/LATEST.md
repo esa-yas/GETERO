@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15018
-- when: 2024-02-19T11:37:30Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 15019
+- when: 2024-02-19T12:47:44Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: feat
-- message: Add lead capture and qualification workflow
-- checksum: d0ae47dfce819fd14d6fa7d3cd63358d62a338e4b0dcd67e162cf60324d30a12
+- kind: refactor
+- message: Normalize list DTO mappers across modules
+- checksum: fc8301dd4cd5bbd77a113479452be9402074d22980e11e9e43a4137238abb3d2
