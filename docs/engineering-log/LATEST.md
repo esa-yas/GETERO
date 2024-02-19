@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15027
-- when: 2024-02-19T18:10:49Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 15028
+- when: 2024-02-19T18:48:07Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
 - kind: feat
-- message: Add time entry logging API across packages
-- checksum: 538d4cfebe47a7f6b6d2609bc9a1817b2ed2c75ec79b9acf8c19d8cebf3fa79a
+- message: feat: Add exam and question bank models
+- checksum: c5bb26817327d46cb8de4d358a1cc278eb9ec98dd27ff6fabcdd94b9ad377edd
