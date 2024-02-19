@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15034
-- when: 2024-02-19T19:51:52Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 15035
+- when: 2024-02-19T20:15:54Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix attendance timezone boundary
-- checksum: 92a4ed364c496f050c71f6e9b1463e95b10c5f94a541e9bb0dc2bd598e564c26
+- kind: security
+- message: security: Enforce tenant isolation on CRM list endpoints
+- checksum: bb007e1565a6777ef2d6f691e213b70f8f82f30f60acbf5471d17d268af3c888

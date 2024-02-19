@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15034 / 37897
+Progress: 15035 / 37897
 
-- `2024-02-18T03:40:42Z` — **Marcus Webb**: Expand CRM customer search unit tests
 - `2024-02-18T05:20:02Z` — **Kai Nakamura**: security: Restrict role assignment to org admins after incident review
 - `2024-02-18T07:58:46Z` — **Hannah Lind**: Add course enrollment integration coverage for multi-tenant path
 - `2024-02-18T08:42:41Z` — **Riley Brooks**: fix: Fix attendance timezone boundary
@@ -44,3 +43,4 @@ Progress: 15034 / 37897
 - `2024-02-19T19:43:29Z` — **Diego Alvarez**: feat: Add skills taxonomy and employee skills after incident review
 - `2024-02-19T19:51:28Z` — **Ava Chen**: fix: Fix task assignee unique constraint clash in API gateway
 - `2024-02-19T19:51:52Z` — **Ava Chen**: Fix attendance timezone boundary
+- `2024-02-19T20:15:54Z` — **Hannah Lind**: security: Enforce tenant isolation on CRM list endpoints
