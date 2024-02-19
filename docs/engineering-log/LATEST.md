@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15023
-- when: 2024-02-19T15:02:21Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 15024
+- when: 2024-02-19T17:11:08Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: test
-- message: Add contract validation schema tests (#7023)
-- checksum: f85e586914372fa5ef62eafd60bef3623607a21c01ede25c078cff77e60c0464
+- kind: feat
+- message: Add LMS course and lesson schema (#7024)
+- checksum: dceacd160937ee2158d8f4f48477d1bad0b5fbdca2b8e88c407c502e85e73023
