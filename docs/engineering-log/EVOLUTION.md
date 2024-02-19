@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15011 / 37897
+Progress: 15012 / 37897
 
-- `2024-02-16T13:38:31Z` — **Leo Petrov**: Normalize list DTO mappers across modules for multi-tenant path
 - `2024-02-16T13:58:31Z` — **Leo Petrov**: Add lead capture and qualification workflow
 - `2024-02-16T14:05:57Z` — **Kai Nakamura**: test: Add project kanban move regression tests with better error codes
 - `2024-02-16T14:28:31Z` — **Grace Osei**: Batch notification inserts for burst events after incident review
@@ -44,3 +43,4 @@ Progress: 15011 / 37897
 - `2024-02-19T00:45:07Z` — **Leo Petrov**: chore: Refresh seed data for demo organization (#7009)
 - `2024-02-19T02:40:49Z` — **Leo Petrov**: Add exam and question bank models
 - `2024-02-19T05:44:23Z` — **Leo Petrov**: Add course enrollment integration coverage
+- `2024-02-19T07:14:35Z` — **Hannah Lind**: fix: Fix CRM search pagination total count (#7012)
