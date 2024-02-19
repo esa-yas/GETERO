@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15015 / 37897
+Progress: 15016 / 37897
 
-- `2024-02-16T15:49:37Z` — **Theo Martin**: Add project and task domain models for multi-tenant path
 - `2024-02-16T16:02:32Z` — **Hannah Lind**: Add leave approval workflow tests across packages
 - `2024-02-16T17:06:39Z` — **Riley Brooks**: fix: Fix attendance timezone boundary
 - `2024-02-16T17:08:35Z` — **Amira Hassan**: Add learning path composition after incident review
@@ -44,3 +43,4 @@ Progress: 15015 / 37897
 - `2024-02-19T07:34:50Z` — **Marcus Webb**: Reorganize Fastify plugin registration order behind feature flag
 - `2024-02-19T07:43:35Z` — **Leo Petrov**: fix: Fix exam attempt score rounding after incident review
 - `2024-02-19T08:46:44Z` — **Priya Nair**: chore: Align ESLint rules across packages for multi-tenant path
+- `2024-02-19T09:19:24Z` — **Sofia Park**: Document LMS certificate generation rules behind feature flag
