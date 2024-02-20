@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15049 / 37897
+Progress: 15050 / 37897
 
-- `2024-02-19T02:40:49Z` — **Leo Petrov**: Add exam and question bank models
 - `2024-02-19T05:44:23Z` — **Leo Petrov**: Add course enrollment integration coverage
 - `2024-02-19T07:14:35Z` — **Hannah Lind**: fix: Fix CRM search pagination total count (#7012)
 - `2024-02-19T07:34:50Z` — **Marcus Webb**: Reorganize Fastify plugin registration order behind feature flag
@@ -44,3 +43,4 @@ Progress: 15049 / 37897
 - `2024-02-20T07:54:18Z` — **Noah Okonkwo**: refactor: Reorganize Fastify plugin registration order
 - `2024-02-20T08:10:22Z` — **Priya Nair**: feat: Add certificate issuance records across packages
 - `2024-02-20T08:11:17Z` — **Noah Okonkwo**: Align ESLint rules across packages for multi-tenant path
+- `2024-02-20T08:14:59Z` — **Noah Okonkwo**: Add lead capture and qualification workflow
