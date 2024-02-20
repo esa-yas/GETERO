@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15036
-- when: 2024-02-20T00:36:42Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 15037
+- when: 2024-02-20T01:42:29Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: chore
-- message: Bump Fastify and security-related plugins
-- checksum: 162feed81a2a01b476adb3642386edd62a2c55b6712af3c3683c0ced4620f6e6
+- kind: feat
+- message: Add employee goals and check-ins after incident review
+- checksum: e17f746648c89475904356c750989f6961681caf35d6bc747a5b387cb16547f0
