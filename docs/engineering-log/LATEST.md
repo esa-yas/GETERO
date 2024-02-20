@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15054
-- when: 2024-02-20T09:22:50Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 15055
+- when: 2024-02-20T09:39:02Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix file upload MIME allowlist bypass with better error codes
-- checksum: b362e7a125b1afa4e2b9ff3c99ee213e109eab0d1f5785d25e7e85bcbf45e555
+- kind: feat
+- message: Add exam and question bank models
+- checksum: 20c15cf74e5962643877067eba45070f2026070bba24b62d291f931875a641bf
