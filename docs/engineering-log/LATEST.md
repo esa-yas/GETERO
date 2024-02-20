@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15042
-- when: 2024-02-20T06:57:57Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 15043
+- when: 2024-02-20T07:06:35Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: chore
-- message: Align ESLint rules across packages for multi-tenant path
-- checksum: 515eaba239feebd0db00ac1f00b4544eb755766e83dc0fa2182378a42074408f
+- kind: refactor
+- message: refactor: Simplify LMS progress calculation pipeline for multi-tenant path
+- checksum: 8dff2706e1feee261cfa5d13cbe5eb9f6a11deb9fafec73e5b2a3cb1c279ec19
