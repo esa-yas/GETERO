@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15053
-- when: 2024-02-20T08:53:15Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 15054
+- when: 2024-02-20T09:22:50Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
 - kind: fix
-- message: Fix CRM search pagination total count with better error codes
-- checksum: 9ee4d75055d086e45374a2588110c1286acf961732b3bed98186756c30d3b54b
+- message: fix: Fix file upload MIME allowlist bypass with better error codes
+- checksum: b362e7a125b1afa4e2b9ff3c99ee213e109eab0d1f5785d25e7e85bcbf45e555
