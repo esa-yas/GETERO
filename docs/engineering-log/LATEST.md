@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15056
-- when: 2024-02-20T09:45:20Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 15057
+- when: 2024-02-20T09:51:04Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
 - kind: fix
-- message: fix: Fix course enrollment capacity race behind feature flag
-- checksum: 914b2c82bf2bc6934a83f669e769c6f88c34f81852a3387b6706b5146d3ce778
+- message: Fix pipeline stage reorder off-by-one for multi-tenant path
+- checksum: 4bb7c589be5918f6f31de7e85fba6d3282d88492dc73ca6186c73d8f6a31b3b2
