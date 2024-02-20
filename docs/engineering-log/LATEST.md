@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15063
-- when: 2024-02-20T14:14:00Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 15064
+- when: 2024-02-20T14:18:22Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix task assignee unique constraint clash
-- checksum: 65c3f3f5d931b3d5c759babbeae8b9cfa640e87a7beca67f4a4146951d14d399
+- kind: feat
+- message: Add employee goals and check-ins
+- checksum: bd29947830fe801fbde552c97542baefb10228ed820bdcfd5536b928b6cbc556
