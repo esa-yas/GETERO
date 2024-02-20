@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15043
-- when: 2024-02-20T07:06:35Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 15044
+- when: 2024-02-20T07:39:09Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Simplify LMS progress calculation pipeline for multi-tenant path
-- checksum: 8dff2706e1feee261cfa5d13cbe5eb9f6a11deb9fafec73e5b2a3cb1c279ec19
+- kind: feat
+- message: Add assignment submission flow across packages
+- checksum: 3665c9c1119f90654c605427c968cb8de3736345398880065309791266f583c3
