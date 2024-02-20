@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15061
-- when: 2024-02-20T12:29:08Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 15062
+- when: 2024-02-20T13:26:14Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add project and task domain models
-- checksum: 5b58744f8a9e54cddf9d4980b4fee23c33b0c421e98b35b1b4b8c4d13116de2b
+- kind: chore
+- message: chore: Upgrade Prisma and regenerate client
+- checksum: e37c6f8cd508540727c9a127c17030d0d56be2b1be14032b70d9ab9d03419942
