@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15067
-- when: 2024-02-20T17:48:47Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 15068
+- when: 2024-02-20T18:38:55Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: refactor
-- message: Split HR module into attendance and leave services across packages
-- checksum: 892cec2a0d5de6b2d042f839890c944177bf535db91e2783a7387692fa8b34de
+- kind: perf
+- message: Improve database indexing strategy for CRM
+- checksum: 8a8c3afa1e94b1be3fb4e0bf88af4090e1600de9b7a4ed518e6f2236985c9ac7
