@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15060 / 37897
+Progress: 15061 / 37897
 
-- `2024-02-19T13:44:52Z` — **Priya Nair**: Fix pipeline stage reorder off-by-one with better error codes
 - `2024-02-19T14:17:32Z` — **Grace Osei**: Extract project permission checks shared helper
 - `2024-02-19T15:02:21Z` — **Marcus Webb**: Add contract validation schema tests (#7023)
 - `2024-02-19T17:11:08Z` — **Hannah Lind**: Add LMS course and lesson schema (#7024)
@@ -44,3 +43,4 @@ Progress: 15060 / 37897
 - `2024-02-20T10:58:16Z` — **Kai Nakamura**: chore: Bump Fastify and security-related plugins (#7058)
 - `2024-02-20T11:19:55Z` — **Jonah Blake**: security: Validate webhook secret length requirements
 - `2024-02-20T12:09:49Z` — **Theo Martin**: Refresh seed data for demo organization (#7060)
+- `2024-02-20T12:29:08Z` — **Theo Martin**: feat: Add project and task domain models
