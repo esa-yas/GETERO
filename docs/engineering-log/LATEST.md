@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15064
-- when: 2024-02-20T14:18:22Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 15065
+- when: 2024-02-20T16:26:14Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: feat
-- message: Add employee goals and check-ins
-- checksum: bd29947830fe801fbde552c97542baefb10228ed820bdcfd5536b928b6cbc556
+- kind: test
+- message: Add leave approval workflow tests across packages
+- checksum: 381ab3d738bd2d78a5474800eab4d9ee3c278f9972cdbad3f0ed364bbe41b195
