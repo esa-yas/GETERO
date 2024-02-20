@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15037
-- when: 2024-02-20T01:42:29Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 15038
+- when: 2024-02-20T02:15:33Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: feat
-- message: Add employee goals and check-ins after incident review
-- checksum: e17f746648c89475904356c750989f6961681caf35d6bc747a5b387cb16547f0
+- kind: perf
+- message: Add covering indexes for task board queries with better error codes
+- checksum: e1fc2473e9eb28958dba34a2bba073d1f73aa9bf2c3f6a96ddf35d841ed0e0da

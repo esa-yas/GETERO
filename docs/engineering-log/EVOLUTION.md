@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15037 / 37897
+Progress: 15038 / 37897
 
-- `2024-02-18T08:42:41Z` — **Riley Brooks**: fix: Fix attendance timezone boundary
 - `2024-02-18T09:13:43Z` — **Jonah Blake**: Align ESLint rules across packages
 - `2024-02-18T10:06:49Z` — **Jonah Blake**: feat: Add customer communication history notes
 - `2024-02-18T12:57:36Z` — **Jonah Blake**: Extract project permission checks shared helper across packages
@@ -44,3 +43,4 @@ Progress: 15037 / 37897
 - `2024-02-19T20:15:54Z` — **Hannah Lind**: security: Enforce tenant isolation on CRM list endpoints
 - `2024-02-20T00:36:42Z` — **Theo Martin**: Bump Fastify and security-related plugins
 - `2024-02-20T01:42:29Z` — **Leo Petrov**: Add employee goals and check-ins after incident review
+- `2024-02-20T02:15:33Z` — **Riley Brooks**: Add covering indexes for task board queries with better error codes
