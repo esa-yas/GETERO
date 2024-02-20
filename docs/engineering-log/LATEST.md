@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15057
-- when: 2024-02-20T09:51:04Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 15058
+- when: 2024-02-20T10:58:16Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix pipeline stage reorder off-by-one for multi-tenant path
-- checksum: 4bb7c589be5918f6f31de7e85fba6d3282d88492dc73ca6186c73d8f6a31b3b2
+- kind: chore
+- message: chore: Bump Fastify and security-related plugins (#7058)
+- checksum: 95778dc176f6b73a85f1c381b0b26053594deac75a48a7757d81f340581eb6c2
