@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15048
-- when: 2024-02-20T08:10:22Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 15049
+- when: 2024-02-20T08:11:17Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add certificate issuance records across packages
-- checksum: 30c2969e11f7dc9048f98ed620780dab5b31cd6fc27229b02aa88b7759483a80
+- kind: chore
+- message: Align ESLint rules across packages for multi-tenant path
+- checksum: d5d4279ac7bc8841ad4462e291e6450379b5ab7cc2e7e27b2bf84d42eab7b3d4
