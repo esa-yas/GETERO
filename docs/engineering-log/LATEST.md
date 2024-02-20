@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15068
-- when: 2024-02-20T18:38:55Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 15069
+- when: 2024-02-20T18:41:49Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: perf
-- message: Improve database indexing strategy for CRM
-- checksum: 8a8c3afa1e94b1be3fb4e0bf88af4090e1600de9b7a4ed518e6f2236985c9ac7
+- kind: refactor
+- message: Extract project permission checks shared helper
+- checksum: d25ab28b7eab7c7517fb6d83fa98a15e3c3df0277508f3dfff27f761d897f223
