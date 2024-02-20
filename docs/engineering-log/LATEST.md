@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15062
-- when: 2024-02-20T13:26:14Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 15063
+- when: 2024-02-20T14:14:00Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Upgrade Prisma and regenerate client
-- checksum: e37c6f8cd508540727c9a127c17030d0d56be2b1be14032b70d9ab9d03419942
+- kind: fix
+- message: Fix task assignee unique constraint clash
+- checksum: 65c3f3f5d931b3d5c759babbeae8b9cfa640e87a7beca67f4a4146951d14d399
