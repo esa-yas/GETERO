@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15055 / 37897
+Progress: 15056 / 37897
 
-- `2024-02-19T09:19:24Z` — **Sofia Park**: Document LMS certificate generation rules behind feature flag
 - `2024-02-19T10:55:33Z` — **Sofia Park**: Bump Fastify and security-related plugins
 - `2024-02-19T11:37:30Z` — **Marcus Webb**: Add lead capture and qualification workflow
 - `2024-02-19T12:47:44Z` — **Diego Alvarez**: Normalize list DTO mappers across modules
@@ -44,3 +43,4 @@ Progress: 15055 / 37897
 - `2024-02-20T08:53:15Z` — **Leo Petrov**: Fix CRM search pagination total count with better error codes
 - `2024-02-20T09:22:50Z` — **Priya Nair**: fix: Fix file upload MIME allowlist bypass with better error codes
 - `2024-02-20T09:39:02Z` — **Theo Martin**: Add exam and question bank models
+- `2024-02-20T09:45:20Z` — **Noah Okonkwo**: fix: Fix course enrollment capacity race behind feature flag

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15055
-- when: 2024-02-20T09:39:02Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 15056
+- when: 2024-02-20T09:45:20Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: feat
-- message: Add exam and question bank models
-- checksum: 20c15cf74e5962643877067eba45070f2026070bba24b62d291f931875a641bf
+- kind: fix
+- message: fix: Fix course enrollment capacity race behind feature flag
+- checksum: 914b2c82bf2bc6934a83f669e769c6f88c34f81852a3387b6706b5146d3ce778
