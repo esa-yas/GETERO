@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15038
-- when: 2024-02-20T02:15:33Z
+- commit_index: 15039
+- when: 2024-02-20T03:42:18Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: perf
-- message: Add covering indexes for task board queries with better error codes
-- checksum: e1fc2473e9eb28958dba34a2bba073d1f73aa9bf2c3f6a96ddf35d841ed0e0da
+- kind: fix
+- message: Fix soft-deleted customers appearing in search in API gateway
+- checksum: 81cbb9bb1e0da3641442415250e2c3d2ca6207a1d9a0628a85501eae9d123203
