@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15089
-- when: 2024-02-21T12:40:46Z
+- commit_index: 15090
+- when: 2024-02-21T13:01:28Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: security
-- message: security: Restrict role assignment to org admins
-- checksum: b9cd83247869a066694abf1ba05430c9ccbabf66d4882b057ec624d844c63417
+- kind: feat
+- message: feat: Add skills taxonomy and employee skills (#7090)
+- checksum: d0a9dc9ad96ed03cc919f9ed2e40b76aca2e8e81ab3f037c4454fdcb7bb9851e
