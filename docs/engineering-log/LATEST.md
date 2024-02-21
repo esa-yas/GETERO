@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15083
-- when: 2024-02-21T09:18:01Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 15084
+- when: 2024-02-21T10:39:59Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: feat
-- message: Add exam and question bank models behind feature flag
-- checksum: 979548be29e512e465a1fbe9f0a96b3e87544b8676cdc9bfb0ad9d622f336e51
+- kind: security
+- message: Add signed URL pattern for file downloads across packages
+- checksum: bd07c9b78d446c970ecae931ac68e26c5365682aee3d11850e72190d0b9b02dd
