@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15103
-- when: 2024-02-21T18:49:43Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 15104
+- when: 2024-02-21T19:26:29Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: perf
-- message: Optimize customer search query performance
-- checksum: 50ffb68d4f8a2c89904a6177a9dcac8745a68227a7dd40dc11fb196dd87c9372
+- kind: fix
+- message: Fix sprint date validation when overlapping
+- checksum: a4fcf1806d04f635bc0550c2ad0cbbd699f81b29ac58c07110178aadfb598397
