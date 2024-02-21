@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15101
-- when: 2024-02-21T18:14:33Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 15102
+- when: 2024-02-21T18:23:11Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: refactor
-- message: Simplify LMS progress calculation pipeline
-- checksum: 5d83640a8f4a007fc662dad225343e9bcd82accb2598f74d19499058230b0dd5
+- kind: chore
+- message: Align ESLint rules across packages
+- checksum: 66788440e27e4ce0fa8a36d9cb1818547a477c5d51043436b97263f65245762d
