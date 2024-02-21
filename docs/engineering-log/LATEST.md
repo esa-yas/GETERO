@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15075
-- when: 2024-02-21T04:19:50Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 15076
+- when: 2024-02-21T05:17:53Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Align ESLint rules across packages with better error codes
-- checksum: 27844d273711321f3fd41cfe23ca2028cde627e3560825540e836b09f417575f
+- kind: feat
+- message: Add assignment submission flow
+- checksum: 84b215c94372fb6b7635482db5b556312c1f8b2fb51704a8dea328d0ccca528f
