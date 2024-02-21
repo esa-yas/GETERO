@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15091 / 37897
+Progress: 15092 / 37897
 
-- `2024-02-20T08:31:20Z` — **Riley Brooks**: Add performance review cycle entities
 - `2024-02-20T08:53:15Z` — **Leo Petrov**: Fix CRM search pagination total count with better error codes
 - `2024-02-20T09:22:50Z` — **Priya Nair**: fix: Fix file upload MIME allowlist bypass with better error codes
 - `2024-02-20T09:39:02Z` — **Theo Martin**: Add exam and question bank models
@@ -44,3 +43,4 @@ Progress: 15091 / 37897
 - `2024-02-21T12:40:46Z` — **Grace Osei**: security: Restrict role assignment to org admins
 - `2024-02-21T13:01:28Z` — **Grace Osei**: feat: Add skills taxonomy and employee skills (#7090)
 - `2024-02-21T13:51:46Z` — **Kai Nakamura**: fix: Fix attendance timezone boundary
+- `2024-02-21T14:20:26Z` — **Leo Petrov**: Add task comments and mentions

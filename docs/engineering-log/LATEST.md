@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15091
-- when: 2024-02-21T13:51:46Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 15092
+- when: 2024-02-21T14:20:26Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix attendance timezone boundary
-- checksum: 39127a8441c8cd9368d97348b2d14499896eb33b7525eff88f39af7acdcd117c
+- kind: feat
+- message: Add task comments and mentions
+- checksum: 4db872b16d4105ec8b488db71953169901777ccd9325e63e24d6b196f297972e
