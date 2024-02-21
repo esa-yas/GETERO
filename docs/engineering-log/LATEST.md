@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15086
-- when: 2024-02-21T11:25:49Z
+- commit_index: 15087
+- when: 2024-02-21T11:34:27Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add CRM customer profile model with better error codes
-- checksum: 5156201d39ec8000c60c3f3162b7b9a3315d0d1529ce765321b6902908010ad2
+- kind: fix
+- message: fix: Fix sprint date validation when overlapping with better error codes
+- checksum: 6d53af8d02ea7a439fbcfdbd247ffcc4a36fb10303d94089be322c7aff61ee51
