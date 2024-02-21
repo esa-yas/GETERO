@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15094 / 37897
+Progress: 15095 / 37897
 
-- `2024-02-20T09:39:02Z` — **Theo Martin**: Add exam and question bank models
 - `2024-02-20T09:45:20Z` — **Noah Okonkwo**: fix: Fix course enrollment capacity race behind feature flag
 - `2024-02-20T09:51:04Z` — **Elena Rossi**: Fix pipeline stage reorder off-by-one for multi-tenant path
 - `2024-02-20T10:58:16Z` — **Kai Nakamura**: chore: Bump Fastify and security-related plugins (#7058)
@@ -44,3 +43,4 @@ Progress: 15094 / 37897
 - `2024-02-21T14:20:26Z` — **Leo Petrov**: Add task comments and mentions
 - `2024-02-21T14:47:23Z` — **Theo Martin**: Update API docs for project time entries
 - `2024-02-21T14:50:29Z` — **Amira Hassan**: Cache dashboard KPI partial aggregates (#7094)
+- `2024-02-21T14:59:00Z` — **Amira Hassan**: Restrict role assignment to org admins after incident review
