@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15087
-- when: 2024-02-21T11:34:27Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 15088
+- when: 2024-02-21T12:20:10Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
 - kind: fix
-- message: fix: Fix sprint date validation when overlapping with better error codes
-- checksum: 6d53af8d02ea7a439fbcfdbd247ffcc4a36fb10303d94089be322c7aff61ee51
+- message: fix: Fix race condition in notification queue behind feature flag
+- checksum: eff98c9c240e532366db807258aec0086a00ab8bd6c0931a745547d5397ecf24

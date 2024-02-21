@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15087 / 37897
+Progress: 15088 / 37897
 
-- `2024-02-20T08:10:22Z` — **Priya Nair**: feat: Add certificate issuance records across packages
 - `2024-02-20T08:11:17Z` — **Noah Okonkwo**: Align ESLint rules across packages for multi-tenant path
 - `2024-02-20T08:14:59Z` — **Noah Okonkwo**: Add lead capture and qualification workflow
 - `2024-02-20T08:30:28Z` — **Noah Okonkwo**: feat: Add lead capture and qualification workflow in API gateway
@@ -44,3 +43,4 @@ Progress: 15087 / 37897
 - `2024-02-21T10:41:39Z` — **Diego Alvarez**: fix: Fix CRM search pagination total count
 - `2024-02-21T11:25:49Z` — **Diego Alvarez**: feat: Add CRM customer profile model with better error codes
 - `2024-02-21T11:34:27Z` — **Diego Alvarez**: fix: Fix sprint date validation when overlapping with better error codes
+- `2024-02-21T12:20:10Z` — **Noah Okonkwo**: fix: Fix race condition in notification queue behind feature flag
