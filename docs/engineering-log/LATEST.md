@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15090
-- when: 2024-02-21T13:01:28Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 15091
+- when: 2024-02-21T13:51:46Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add skills taxonomy and employee skills (#7090)
-- checksum: d0a9dc9ad96ed03cc919f9ed2e40b76aca2e8e81ab3f037c4454fdcb7bb9851e
+- kind: fix
+- message: fix: Fix attendance timezone boundary
+- checksum: 39127a8441c8cd9368d97348b2d14499896eb33b7525eff88f39af7acdcd117c
