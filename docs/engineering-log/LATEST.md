@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15085
-- when: 2024-02-21T10:41:39Z
+- commit_index: 15086
+- when: 2024-02-21T11:25:49Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix CRM search pagination total count
-- checksum: f9e5676be2e2384e71c2618a1b1abc53ed2128b89531e02ee67fb4b885ac7418
+- kind: feat
+- message: feat: Add CRM customer profile model with better error codes
+- checksum: 5156201d39ec8000c60c3f3162b7b9a3315d0d1529ce765321b6902908010ad2
