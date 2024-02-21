@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15104
-- when: 2024-02-21T19:26:29Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 15105
+- when: 2024-02-21T20:02:31Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix sprint date validation when overlapping
-- checksum: a4fcf1806d04f635bc0550c2ad0cbbd699f81b29ac58c07110178aadfb598397
+- kind: refactor
+- message: refactor: Split HR module into attendance and leave services
+- checksum: c2398439421973c3b0146622ecb2af1b642921d4ab228c43e5399a65e082bcbc
