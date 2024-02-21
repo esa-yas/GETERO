@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15074 / 37897
+Progress: 15075 / 37897
 
-- `2024-02-19T20:15:54Z` — **Hannah Lind**: security: Enforce tenant isolation on CRM list endpoints
 - `2024-02-20T00:36:42Z` — **Theo Martin**: Bump Fastify and security-related plugins
 - `2024-02-20T01:42:29Z` — **Leo Petrov**: Add employee goals and check-ins after incident review
 - `2024-02-20T02:15:33Z` — **Riley Brooks**: Add covering indexes for task board queries with better error codes
@@ -44,3 +43,4 @@ Progress: 15074 / 37897
 - `2024-02-20T19:29:20Z` — **Riley Brooks**: Add lesson progress tracking behind feature flag
 - `2024-02-20T19:40:49Z` — **Jonah Blake**: feat: Add assignment submission flow after incident review
 - `2024-02-20T20:48:34Z` — **Diego Alvarez**: Add integration tests for lead conversion
+- `2024-02-21T04:19:50Z` — **Marcus Webb**: chore: Align ESLint rules across packages with better error codes

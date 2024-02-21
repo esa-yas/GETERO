@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15074
-- when: 2024-02-20T20:48:34Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 15075
+- when: 2024-02-21T04:19:50Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: test
-- message: Add integration tests for lead conversion
-- checksum: ef7e8ac9ddf2476dc0aa8a1d18b107f3e1624ad0d35e3f8184991516e57f42a3
+- kind: chore
+- message: chore: Align ESLint rules across packages with better error codes
+- checksum: 27844d273711321f3fd41cfe23ca2028cde627e3560825540e836b09f417575f
