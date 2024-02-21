@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15097
-- when: 2024-02-21T15:08:35Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 15098
+- when: 2024-02-21T17:25:28Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
 - kind: test
-- message: test: Add contract validation schema tests behind feature flag
-- checksum: 034579632f960ebcfd9fa68b4ab0e23e9dcf9b05b91c7d831f3347c4a3ff133c
+- message: Add contract validation schema tests
+- checksum: c0fcf73f98b9f59d19c963564e8342237c2b469a854bda8b920f1c70281cab24
