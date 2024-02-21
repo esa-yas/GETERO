@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15102
-- when: 2024-02-21T18:23:11Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 15103
+- when: 2024-02-21T18:49:43Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: chore
-- message: Align ESLint rules across packages
-- checksum: 66788440e27e4ce0fa8a36d9cb1818547a477c5d51043436b97263f65245762d
+- kind: perf
+- message: Optimize customer search query performance
+- checksum: 50ffb68d4f8a2c89904a6177a9dcac8745a68227a7dd40dc11fb196dd87c9372
