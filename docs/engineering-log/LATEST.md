@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15084
-- when: 2024-02-21T10:39:59Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 15085
+- when: 2024-02-21T10:41:39Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: security
-- message: Add signed URL pattern for file downloads across packages
-- checksum: bd07c9b78d446c970ecae931ac68e26c5365682aee3d11850e72190d0b9b02dd
+- kind: fix
+- message: fix: Fix CRM search pagination total count
+- checksum: f9e5676be2e2384e71c2618a1b1abc53ed2128b89531e02ee67fb4b885ac7418
