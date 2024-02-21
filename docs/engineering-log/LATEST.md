@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15099
-- when: 2024-02-21T17:52:02Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 15100
+- when: 2024-02-21T17:52:20Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: docs
-- message: Document CRM pipeline stage contracts across packages
-- checksum: 4d1ab32bea8b048705ba6977fb268f82c30a448e704ec0f979fd87495fcf397b
+- kind: feat
+- message: feat: Add webhook endpoint registration
+- checksum: 058752d233d9eddfaa85683eaf9ca4b3ec404a7601f5a60cfd2eba6992884bf6
