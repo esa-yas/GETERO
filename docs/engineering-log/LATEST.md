@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15092
-- when: 2024-02-21T14:20:26Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 15093
+- when: 2024-02-21T14:47:23Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: feat
-- message: Add task comments and mentions
-- checksum: 4db872b16d4105ec8b488db71953169901777ccd9325e63e24d6b196f297972e
+- kind: docs
+- message: Update API docs for project time entries
+- checksum: a1504c6b4097220a507deddbe2a70860cdc1b9f9c86c9098c9a0468f36f9a774

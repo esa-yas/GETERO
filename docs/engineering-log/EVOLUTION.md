@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15092 / 37897
+Progress: 15093 / 37897
 
-- `2024-02-20T08:53:15Z` — **Leo Petrov**: Fix CRM search pagination total count with better error codes
 - `2024-02-20T09:22:50Z` — **Priya Nair**: fix: Fix file upload MIME allowlist bypass with better error codes
 - `2024-02-20T09:39:02Z` — **Theo Martin**: Add exam and question bank models
 - `2024-02-20T09:45:20Z` — **Noah Okonkwo**: fix: Fix course enrollment capacity race behind feature flag
@@ -44,3 +43,4 @@ Progress: 15092 / 37897
 - `2024-02-21T13:01:28Z` — **Grace Osei**: feat: Add skills taxonomy and employee skills (#7090)
 - `2024-02-21T13:51:46Z` — **Kai Nakamura**: fix: Fix attendance timezone boundary
 - `2024-02-21T14:20:26Z` — **Leo Petrov**: Add task comments and mentions
+- `2024-02-21T14:47:23Z` — **Theo Martin**: Update API docs for project time entries
