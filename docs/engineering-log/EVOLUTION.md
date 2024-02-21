@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15105 / 37897
+Progress: 15106 / 37897
 
-- `2024-02-20T16:51:41Z` — **Elena Rossi**: fix: Fix exam attempt score rounding (#7066)
 - `2024-02-20T17:48:47Z` — **Amira Hassan**: Split HR module into attendance and leave services across packages
 - `2024-02-20T18:38:55Z` — **Leo Petrov**: Improve database indexing strategy for CRM
 - `2024-02-20T18:41:49Z` — **Diego Alvarez**: Extract project permission checks shared helper
@@ -44,3 +43,4 @@ Progress: 15105 / 37897
 - `2024-02-21T18:49:43Z` — **Kai Nakamura**: Optimize customer search query performance
 - `2024-02-21T19:26:29Z` — **Theo Martin**: Fix sprint date validation when overlapping
 - `2024-02-21T20:02:31Z` — **Elena Rossi**: refactor: Split HR module into attendance and leave services
+- `2024-02-21T20:38:27Z` — **Marcus Webb**: docs: Document LMS certificate generation rules in API gateway

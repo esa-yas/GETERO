@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15105
-- when: 2024-02-21T20:02:31Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 15106
+- when: 2024-02-21T20:38:27Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Split HR module into attendance and leave services
-- checksum: c2398439421973c3b0146622ecb2af1b642921d4ab228c43e5399a65e082bcbc
+- kind: docs
+- message: docs: Document LMS certificate generation rules in API gateway
+- checksum: 92785ed5607d2f1afb28dc97f5f43b355bff2bae720d713839545991c25a6e04
