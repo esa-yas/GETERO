@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15106
-- when: 2024-02-21T20:38:27Z
+- commit_index: 15107
+- when: 2024-02-21T20:46:23Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Document LMS certificate generation rules in API gateway
-- checksum: 92785ed5607d2f1afb28dc97f5f43b355bff2bae720d713839545991c25a6e04
+- kind: feat
+- message: Add sales pipeline and stage transitions
+- checksum: 8881589c46a38f4c42d246b653f79319a54e64e14d18ee15967a270fcfca5707
