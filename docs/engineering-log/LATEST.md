@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15078
-- when: 2024-02-21T08:01:58Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 15079
+- when: 2024-02-21T08:57:07Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: security
-- message: Restrict role assignment to org admins in API gateway
-- checksum: 34ee3c74afe78f8d4861acb86e47565bfe64f084eb1006ec04becc29d339c686
+- kind: perf
+- message: Optimize customer search query performance
+- checksum: ef5e429638a1a459a226ddfc36fdb0ef64280cef61225f63b80c84e2cc951c37

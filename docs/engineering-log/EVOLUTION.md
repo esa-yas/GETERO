@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15078 / 37897
+Progress: 15079 / 37897
 
-- `2024-02-20T03:42:18Z` — **Riley Brooks**: Fix soft-deleted customers appearing in search in API gateway
 - `2024-02-20T05:20:09Z` — **Priya Nair**: perf: Batch notification inserts for burst events
 - `2024-02-20T06:10:27Z` — **Diego Alvarez**: feat: Add deal tracking activity timeline
 - `2024-02-20T06:57:57Z` — **Ava Chen**: Align ESLint rules across packages for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 15078 / 37897
 - `2024-02-21T05:17:53Z` — **Grace Osei**: Add assignment submission flow
 - `2024-02-21T05:34:47Z` — **Grace Osei**: Expand CRM customer search unit tests across packages
 - `2024-02-21T08:01:58Z` — **Leo Petrov**: Restrict role assignment to org admins in API gateway
+- `2024-02-21T08:57:07Z` — **Marcus Webb**: Optimize customer search query performance
