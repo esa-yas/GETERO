@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15079
-- when: 2024-02-21T08:57:07Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 15080
+- when: 2024-02-21T09:11:11Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: perf
-- message: Optimize customer search query performance
-- checksum: ef5e429638a1a459a226ddfc36fdb0ef64280cef61225f63b80c84e2cc951c37
+- kind: fix
+- message: Fix WebSocket reconnect storm on mobile networks
+- checksum: 271fa7e731136232259bc7b9f7f93bd940ed1da3ae8066a092c15bdfc1c9238c
