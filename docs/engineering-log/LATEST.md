@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15111
-- when: 2024-02-22T07:28:37Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 15112
+- when: 2024-02-22T07:29:52Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
 - kind: feat
-- message: Add certificate issuance records with better error codes
-- checksum: 75983f4c8ef55f33d7a4a32a46c0dbd10f27c6a7c38fcc0dd248d9c893abeb0e
+- message: Add lead capture and qualification workflow
+- checksum: 0302db171506470f1c182c1fc13d15b0d9bdb83333e30e61d7813de44f126c45
