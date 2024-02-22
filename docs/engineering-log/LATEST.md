@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15121
-- when: 2024-02-22T13:54:43Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 15122
+- when: 2024-02-22T14:44:35Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add project kanban move regression tests
-- checksum: 83db7e04cbeae2e5fe087b1b97652eef21dfab6f34277939aaaa22e6d8cd2a50
+- kind: docs
+- message: Expand roadmap for education module epics
+- checksum: 3fefbceb71c1f1827b5a38ed0e6019cf4c66ea5d895bad9d17acae583aa1af71
