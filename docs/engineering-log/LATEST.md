@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15133
-- when: 2024-02-22T20:44:26Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 15134
+- when: 2024-02-22T21:43:28Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add project kanban move regression tests (#7133)
-- checksum: 1adc35ebf454705589a756cdff485195005a64b36da63c0af4fa6b2c3a54f6f2
+- kind: chore
+- message: chore: Refresh seed data for demo organization for multi-tenant path
+- checksum: dd09756b3270a6333533af22ec8bf41abbcb9c5c1a1b7c346c32897828bd2288
