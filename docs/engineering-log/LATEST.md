@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15120
-- when: 2024-02-22T11:59:54Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 15121
+- when: 2024-02-22T13:54:43Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
 - kind: test
-- message: Add course enrollment integration coverage
-- checksum: 5bbe5e8038ad8b668e2c73fa77436424f331c338a3ab16c8fb2e6e2690bf8847
+- message: test: Add project kanban move regression tests
+- checksum: 83db7e04cbeae2e5fe087b1b97652eef21dfab6f34277939aaaa22e6d8cd2a50

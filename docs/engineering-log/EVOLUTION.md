@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15120 / 37897
+Progress: 15121 / 37897
 
-- `2024-02-21T09:13:19Z` — **Kai Nakamura**: perf: Batch notification inserts for burst events across packages
 - `2024-02-21T09:17:21Z` — **Riley Brooks**: fix: Fix leave balance double-decrement (#7082)
 - `2024-02-21T09:18:01Z` — **Diego Alvarez**: Add exam and question bank models behind feature flag
 - `2024-02-21T10:39:59Z` — **Kai Nakamura**: Add signed URL pattern for file downloads across packages
@@ -44,3 +43,4 @@ Progress: 15120 / 37897
 - `2024-02-22T10:07:26Z` — **Priya Nair**: feat: Add LMS course and lesson schema across packages
 - `2024-02-22T11:03:03Z` — **Kai Nakamura**: Fix race condition in notification queue across packages
 - `2024-02-22T11:59:54Z` — **Priya Nair**: Add course enrollment integration coverage
+- `2024-02-22T13:54:43Z` — **Theo Martin**: test: Add project kanban move regression tests
