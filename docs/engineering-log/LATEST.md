@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15125
-- when: 2024-02-22T16:19:52Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 15126
+- when: 2024-02-22T16:25:00Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Improve database indexing strategy for CRM with better error codes
-- checksum: 4e93d5af92589121c8aa6f878ca41b5e305c052afd97406fa571c66885b09a5b
+- kind: refactor
+- message: Simplify LMS progress calculation pipeline
+- checksum: c01525b6b5eb3787cb4f798702ff03c590c64ed1d81c0eaa8a2931d73e6b4689

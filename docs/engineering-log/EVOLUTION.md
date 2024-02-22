@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15125 / 37897
+Progress: 15126 / 37897
 
-- `2024-02-21T11:25:49Z` — **Diego Alvarez**: feat: Add CRM customer profile model with better error codes
 - `2024-02-21T11:34:27Z` — **Diego Alvarez**: fix: Fix sprint date validation when overlapping with better error codes
 - `2024-02-21T12:20:10Z` — **Noah Okonkwo**: fix: Fix race condition in notification queue behind feature flag
 - `2024-02-21T12:40:46Z` — **Grace Osei**: security: Restrict role assignment to org admins
@@ -44,3 +43,4 @@ Progress: 15125 / 37897
 - `2024-02-22T15:08:30Z` — **Elena Rossi**: Add webhook endpoint registration after incident review
 - `2024-02-22T16:13:21Z` — **Diego Alvarez**: chore: Upgrade Prisma and regenerate client
 - `2024-02-22T16:19:52Z` — **Kai Nakamura**: perf: Improve database indexing strategy for CRM with better error codes
+- `2024-02-22T16:25:00Z` — **Leo Petrov**: Simplify LMS progress calculation pipeline
