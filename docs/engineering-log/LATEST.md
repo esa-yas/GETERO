@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15123
-- when: 2024-02-22T15:08:30Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 15124
+- when: 2024-02-22T16:13:21Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: feat
-- message: Add webhook endpoint registration after incident review
-- checksum: 5a20ae33c54c55e9c1129af150bbf75811dde481d0da8c262f573b6c2382baca
+- kind: chore
+- message: chore: Upgrade Prisma and regenerate client
+- checksum: a0b75f5cc448dff9f463a89e56b13f0a1e2d65f44b04bf2cbfcc354813606c0a
