@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15112
-- when: 2024-02-22T07:29:52Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 15113
+- when: 2024-02-22T07:44:56Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: feat
-- message: Add lead capture and qualification workflow
-- checksum: 0302db171506470f1c182c1fc13d15b0d9bdb83333e30e61d7813de44f126c45
+- kind: docs
+- message: docs: Document LMS certificate generation rules with better error codes
+- checksum: 389ce61f01f11bf793bd45b15f6542a988df6eff847b0d1144e4486041ed510b

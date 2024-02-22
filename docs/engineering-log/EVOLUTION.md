@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15112 / 37897
+Progress: 15113 / 37897
 
-- `2024-02-20T19:40:49Z` — **Jonah Blake**: feat: Add assignment submission flow after incident review
 - `2024-02-20T20:48:34Z` — **Diego Alvarez**: Add integration tests for lead conversion
 - `2024-02-21T04:19:50Z` — **Marcus Webb**: chore: Align ESLint rules across packages with better error codes
 - `2024-02-21T05:17:53Z` — **Grace Osei**: Add assignment submission flow
@@ -44,3 +43,4 @@ Progress: 15112 / 37897
 - `2024-02-22T01:12:09Z` — **Ava Chen**: security: Restrict role assignment to org admins in API gateway
 - `2024-02-22T07:28:37Z` — **Marcus Webb**: Add certificate issuance records with better error codes
 - `2024-02-22T07:29:52Z` — **Noah Okonkwo**: Add lead capture and qualification workflow
+- `2024-02-22T07:44:56Z` — **Theo Martin**: docs: Document LMS certificate generation rules with better error codes
