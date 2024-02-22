@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15117 / 37897
+Progress: 15118 / 37897
 
-- `2024-02-21T08:01:58Z` — **Leo Petrov**: Restrict role assignment to org admins in API gateway
 - `2024-02-21T08:57:07Z` — **Marcus Webb**: Optimize customer search query performance
 - `2024-02-21T09:11:11Z` — **Kai Nakamura**: Fix WebSocket reconnect storm on mobile networks
 - `2024-02-21T09:13:19Z` — **Kai Nakamura**: perf: Batch notification inserts for burst events across packages
@@ -44,3 +43,4 @@ Progress: 15117 / 37897
 - `2024-02-22T08:04:16Z` — **Noah Okonkwo**: chore: Refresh seed data for demo organization in API gateway
 - `2024-02-22T08:40:35Z` — **Kai Nakamura**: refactor: Refactor CRM repositories for tenant scoping
 - `2024-02-22T08:52:57Z` — **Grace Osei**: Bump Fastify and security-related plugins
+- `2024-02-22T10:07:26Z` — **Priya Nair**: feat: Add LMS course and lesson schema across packages
