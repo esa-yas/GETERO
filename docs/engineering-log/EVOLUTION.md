@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15108 / 37897
+Progress: 15109 / 37897
 
-- `2024-02-20T18:41:49Z` — **Diego Alvarez**: Extract project permission checks shared helper
 - `2024-02-20T18:48:54Z` — **Amira Hassan**: Normalize list DTO mappers across modules after incident review
 - `2024-02-20T18:53:51Z` — **Amira Hassan**: Simplify LMS progress calculation pipeline (#7071)
 - `2024-02-20T19:29:20Z` — **Riley Brooks**: Add lesson progress tracking behind feature flag
@@ -44,3 +43,4 @@ Progress: 15108 / 37897
 - `2024-02-21T20:38:27Z` — **Marcus Webb**: docs: Document LMS certificate generation rules in API gateway
 - `2024-02-21T20:46:23Z` — **Marcus Webb**: Add sales pipeline and stage transitions
 - `2024-02-21T21:45:15Z` — **Ava Chen**: test: Add contract validation schema tests behind feature flag
+- `2024-02-22T00:10:55Z` — **Riley Brooks**: Add project kanban move regression tests in API gateway
