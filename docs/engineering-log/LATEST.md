@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15132
-- when: 2024-02-22T20:34:46Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 15133
+- when: 2024-02-22T20:44:26Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: feat
-- message: Add learning path composition with better error codes
-- checksum: e01b5fcd6954852a9823c10493f0c137e8b8f216f4ed1e745f63e3c718452372
+- kind: test
+- message: test: Add project kanban move regression tests (#7133)
+- checksum: 1adc35ebf454705589a756cdff485195005a64b36da63c0af4fa6b2c3a54f6f2

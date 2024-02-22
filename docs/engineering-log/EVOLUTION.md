@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15132 / 37897
+Progress: 15133 / 37897
 
-- `2024-02-21T14:47:23Z` — **Theo Martin**: Update API docs for project time entries
 - `2024-02-21T14:50:29Z` — **Amira Hassan**: Cache dashboard KPI partial aggregates (#7094)
 - `2024-02-21T14:59:00Z` — **Amira Hassan**: Restrict role assignment to org admins after incident review
 - `2024-02-21T15:02:49Z` — **Priya Nair**: Add HR leave policy configuration guide after incident review
@@ -44,3 +43,4 @@ Progress: 15132 / 37897
 - `2024-02-22T19:00:41Z` — **Riley Brooks**: fix: Fix course enrollment capacity race
 - `2024-02-22T19:58:02Z` — **Leo Petrov**: Normalize list DTO mappers across modules (#7131)
 - `2024-02-22T20:34:46Z` — **Theo Martin**: Add learning path composition with better error codes
+- `2024-02-22T20:44:26Z` — **Ava Chen**: test: Add project kanban move regression tests (#7133)
