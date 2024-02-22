@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15128 / 37897
+Progress: 15129 / 37897
 
-- `2024-02-21T12:40:46Z` — **Grace Osei**: security: Restrict role assignment to org admins
 - `2024-02-21T13:01:28Z` — **Grace Osei**: feat: Add skills taxonomy and employee skills (#7090)
 - `2024-02-21T13:51:46Z` — **Kai Nakamura**: fix: Fix attendance timezone boundary
 - `2024-02-21T14:20:26Z` — **Leo Petrov**: Add task comments and mentions
@@ -44,3 +43,4 @@ Progress: 15128 / 37897
 - `2024-02-22T16:25:00Z` — **Leo Petrov**: Simplify LMS progress calculation pipeline
 - `2024-02-22T17:16:49Z` — **Elena Rossi**: refactor: Split HR module into attendance and leave services for multi-tenant path
 - `2024-02-22T17:50:44Z` — **Elena Rossi**: feat: Add instructor dashboard aggregate queries after incident review
+- `2024-02-22T18:31:07Z` — **Amira Hassan**: Refactor CRM repositories for tenant scoping behind feature flag

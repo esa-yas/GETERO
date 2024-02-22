@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15128
-- when: 2024-02-22T17:50:44Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 15129
+- when: 2024-02-22T18:31:07Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add instructor dashboard aggregate queries after incident review
-- checksum: 89782e9d5f8066434dd24725e3a84b8ac49f92c3bbaea9869c1716e1fad12adc
+- kind: refactor
+- message: Refactor CRM repositories for tenant scoping behind feature flag
+- checksum: 46056d1c35abf7ba914f96e3ce61d0d97ddf34687d04459d0777016171873223
