@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15110
-- when: 2024-02-22T01:12:09Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 15111
+- when: 2024-02-22T07:28:37Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: security
-- message: security: Restrict role assignment to org admins in API gateway
-- checksum: 60a211a3753a0db0d553c63ee2fe5e7ae4a1bf00ef9b1657be7b10a2c580a2e4
+- kind: feat
+- message: Add certificate issuance records with better error codes
+- checksum: 75983f4c8ef55f33d7a4a32a46c0dbd10f27c6a7c38fcc0dd248d9c893abeb0e
