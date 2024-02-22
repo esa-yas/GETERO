@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15118
-- when: 2024-02-22T10:07:26Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 15119
+- when: 2024-02-22T11:03:03Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add LMS course and lesson schema across packages
-- checksum: b979fc6f13e5d4b2453c578b6069789295b501486bd9fd6ffb61f61e91330e0d
+- kind: fix
+- message: Fix race condition in notification queue across packages
+- checksum: 69f15d1102df1f19ead9aa3ab8457a9c25aa37a7bcad7a26ccd8fab0b89111ed
