@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15114
-- when: 2024-02-22T07:59:59Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 15115
+- when: 2024-02-22T08:04:16Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: perf
-- message: Optimize customer search query performance (#7114)
-- checksum: 8ad98402252a80a863f78d7858a1d557d91d62704bf185e02ce4cd048f2d64da
+- kind: chore
+- message: chore: Refresh seed data for demo organization in API gateway
+- checksum: 45c07c502d0143b61e21e5891a7be3e963c3fae5652dab974c86a301890d95da
