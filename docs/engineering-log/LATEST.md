@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15160
-- when: 2024-02-23T16:13:27Z
+- commit_index: 15161
+- when: 2024-02-23T16:32:31Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Add covering indexes for task board queries
-- checksum: 05cf160c01b9faed2ea45279174b515c5fecf1a3c1c041c2cbc33031d7285369
+- kind: chore
+- message: Upgrade Prisma and regenerate client for multi-tenant path
+- checksum: 90afae50e9220ec061a2aa316b15e223370c294a914c420626dd30a947d4d6e9
