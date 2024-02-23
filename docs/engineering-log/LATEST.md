@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15167
-- when: 2024-02-23T19:48:01Z
+- commit_index: 15168
+- when: 2024-02-23T20:06:50Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: security
-- message: security: Audit log permission grant/revoke events after incident review
-- checksum: e596ce7c2307010b13f20e9737ceb3b79ba53d8ac0942a4e8e0c15e11d948c9b
+- kind: docs
+- message: docs: Document CRM pipeline stage contracts behind feature flag
+- checksum: bfed20f1537a95dbace26da7ca6d21b69f251d3a57e139e647d7d4d612cafeed

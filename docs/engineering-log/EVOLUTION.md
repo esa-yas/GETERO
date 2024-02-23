@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15167 / 37897
+Progress: 15168 / 37897
 
-- `2024-02-22T17:50:44Z` — **Elena Rossi**: feat: Add instructor dashboard aggregate queries after incident review
 - `2024-02-22T18:31:07Z` — **Amira Hassan**: Refactor CRM repositories for tenant scoping behind feature flag
 - `2024-02-22T19:00:41Z` — **Riley Brooks**: fix: Fix course enrollment capacity race
 - `2024-02-22T19:58:02Z` — **Leo Petrov**: Normalize list DTO mappers across modules (#7131)
@@ -44,3 +43,4 @@ Progress: 15167 / 37897
 - `2024-02-23T19:04:16Z` — **Hannah Lind**: security: Restrict role assignment to org admins
 - `2024-02-23T19:06:38Z` — **Diego Alvarez**: security: Restrict role assignment to org admins in API gateway
 - `2024-02-23T19:48:01Z` — **Noah Okonkwo**: security: Audit log permission grant/revoke events after incident review
+- `2024-02-23T20:06:50Z` — **Noah Okonkwo**: docs: Document CRM pipeline stage contracts behind feature flag
