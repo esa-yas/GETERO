@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15138
-- when: 2024-02-23T05:33:39Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 15139
+- when: 2024-02-23T05:43:16Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add employee goals and check-ins (#7138)
-- checksum: 1ee7909f4ff7c2395d514cc459141df6f9cbe12e395760867c93c1240caf02d7
+- kind: security
+- message: security: Restrict role assignment to org admins across packages
+- checksum: ee95a4efa1806d03428be03502f6c7ee5169f3f15d7797a599174417b5b536ba
