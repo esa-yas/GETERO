@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15166
-- when: 2024-02-23T19:06:38Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 15167
+- when: 2024-02-23T19:48:01Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
 - kind: security
-- message: security: Restrict role assignment to org admins in API gateway
-- checksum: 9bfd87ff8cc4eddef5c45c47d4d3f21e3fd38510c9022fac0d3e5b046e21d963
+- message: security: Audit log permission grant/revoke events after incident review
+- checksum: e596ce7c2307010b13f20e9737ceb3b79ba53d8ac0942a4e8e0c15e11d948c9b
