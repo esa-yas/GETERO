@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15137
-- when: 2024-02-23T03:57:24Z
+- commit_index: 15138
+- when: 2024-02-23T05:33:39Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: security
-- message: security: Add signed URL pattern for file downloads
-- checksum: a8169bfb94ef5401e1867ea205de43e52be74d9dcfd86b1779608fa1bbb8cac3
+- kind: feat
+- message: feat: Add employee goals and check-ins (#7138)
+- checksum: 1ee7909f4ff7c2395d514cc459141df6f9cbe12e395760867c93c1240caf02d7
