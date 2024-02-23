@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15136
-- when: 2024-02-23T01:32:04Z
+- commit_index: 15137
+- when: 2024-02-23T03:57:24Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix file upload MIME allowlist bypass for multi-tenant path
-- checksum: 9a19b5a3589357b21f2711a270e16eeb9ca0f14bdb70bde6f1af2c70af516ec6
+- kind: security
+- message: security: Add signed URL pattern for file downloads
+- checksum: a8169bfb94ef5401e1867ea205de43e52be74d9dcfd86b1779608fa1bbb8cac3

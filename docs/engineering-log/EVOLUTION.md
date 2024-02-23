@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15136 / 37897
+Progress: 15137 / 37897
 
-- `2024-02-21T15:08:35Z` — **Priya Nair**: test: Add contract validation schema tests behind feature flag
 - `2024-02-21T17:25:28Z` — **Hannah Lind**: Add contract validation schema tests
 - `2024-02-21T17:52:02Z` — **Sofia Park**: Document CRM pipeline stage contracts across packages
 - `2024-02-21T17:52:20Z` — **Elena Rossi**: feat: Add webhook endpoint registration
@@ -44,3 +43,4 @@ Progress: 15136 / 37897
 - `2024-02-22T21:43:28Z` — **Noah Okonkwo**: chore: Refresh seed data for demo organization for multi-tenant path
 - `2024-02-22T23:49:17Z` — **Jonah Blake**: fix: Fix soft-deleted customers appearing in search
 - `2024-02-23T01:32:04Z` — **Leo Petrov**: fix: Fix file upload MIME allowlist bypass for multi-tenant path
+- `2024-02-23T03:57:24Z` — **Leo Petrov**: security: Add signed URL pattern for file downloads
