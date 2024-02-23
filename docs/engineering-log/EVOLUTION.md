@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15155 / 37897
+Progress: 15156 / 37897
 
-- `2024-02-22T08:40:35Z` — **Kai Nakamura**: refactor: Refactor CRM repositories for tenant scoping
 - `2024-02-22T08:52:57Z` — **Grace Osei**: Bump Fastify and security-related plugins
 - `2024-02-22T10:07:26Z` — **Priya Nair**: feat: Add LMS course and lesson schema across packages
 - `2024-02-22T11:03:03Z` — **Kai Nakamura**: Fix race condition in notification queue across packages
@@ -44,3 +43,4 @@ Progress: 15155 / 37897
 - `2024-02-23T11:55:39Z` — **Hannah Lind**: Restrict role assignment to org admins
 - `2024-02-23T12:05:48Z` — **Hannah Lind**: Expand roadmap for education module epics in API gateway
 - `2024-02-23T13:00:06Z` — **Diego Alvarez**: perf: Optimize customer search query performance
+- `2024-02-23T13:31:17Z` — **Diego Alvarez**: perf: Add covering indexes for task board queries (#7156)
