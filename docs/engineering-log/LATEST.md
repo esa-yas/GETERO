@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15146
-- when: 2024-02-23T09:06:58Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 15147
+- when: 2024-02-23T09:22:12Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add course enrollment integration coverage after incident review
-- checksum: 4f7213780b1e971dd8cc1c156cf487ec70fda0fe1558fa62492185d5539ab05a
+- kind: refactor
+- message: Simplify LMS progress calculation pipeline
+- checksum: e42165a1ffd0ec5b94e832af513bce8f41ad86c24e61f236ee13eb1bb602ffbb
