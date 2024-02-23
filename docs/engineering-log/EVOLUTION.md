@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15165 / 37897
+Progress: 15166 / 37897
 
-- `2024-02-22T16:25:00Z` — **Leo Petrov**: Simplify LMS progress calculation pipeline
 - `2024-02-22T17:16:49Z` — **Elena Rossi**: refactor: Split HR module into attendance and leave services for multi-tenant path
 - `2024-02-22T17:50:44Z` — **Elena Rossi**: feat: Add instructor dashboard aggregate queries after incident review
 - `2024-02-22T18:31:07Z` — **Amira Hassan**: Refactor CRM repositories for tenant scoping behind feature flag
@@ -44,3 +43,4 @@ Progress: 15165 / 37897
 - `2024-02-23T18:01:44Z` — **Elena Rossi**: Upgrade Prisma and regenerate client in API gateway
 - `2024-02-23T18:40:29Z` — **Theo Martin**: Simplify LMS progress calculation pipeline (#7164)
 - `2024-02-23T19:04:16Z` — **Hannah Lind**: security: Restrict role assignment to org admins
+- `2024-02-23T19:06:38Z` — **Diego Alvarez**: security: Restrict role assignment to org admins in API gateway
