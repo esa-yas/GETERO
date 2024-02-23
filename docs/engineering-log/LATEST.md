@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15144
-- when: 2024-02-23T07:53:03Z
+- commit_index: 15145
+- when: 2024-02-23T08:03:34Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix CRM search pagination total count
-- checksum: f7bb09f2f500c324b816ac3f62fe596dbd18ffe4a435feae83bd0ce51beb67b4
+- kind: feat
+- message: feat: Add milestone tracking for projects with better error codes
+- checksum: f8fb9950e699b2b36103f29bdf263eceeecc3e627c9560507068a39c55ab15c3
