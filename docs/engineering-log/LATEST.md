@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15139
-- when: 2024-02-23T05:43:16Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 15140
+- when: 2024-02-23T05:46:48Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: security
-- message: security: Restrict role assignment to org admins across packages
-- checksum: ee95a4efa1806d03428be03502f6c7ee5169f3f15d7797a599174417b5b536ba
+- kind: chore
+- message: chore: Update React Query defaults for stale times
+- checksum: 1a36397f0089dd180213d27107dc4574de889257e2c7f1e38c241f6de19d5627
