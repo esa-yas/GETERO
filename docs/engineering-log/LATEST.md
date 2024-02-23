@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15164
-- when: 2024-02-23T18:40:29Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 15165
+- when: 2024-02-23T19:04:16Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: refactor
-- message: Simplify LMS progress calculation pipeline (#7164)
-- checksum: ade63685fe5258566c73e48e93995da306f0d0a199f30cea61078b917cdfa242
+- kind: security
+- message: security: Restrict role assignment to org admins
+- checksum: 52ae40cfad5eb9a3cc3b324a56e1e8337d9c9f9e16427ba175d3637177d35e97
