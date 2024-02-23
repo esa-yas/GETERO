@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15150
-- when: 2024-02-23T10:59:32Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 15151
+- when: 2024-02-23T11:39:14Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: security
-- message: security: Add signed URL pattern for file downloads across packages
-- checksum: 50b5a473c6be5d038855da82a6cfb1906551f97f75523910d435716ffb1f7395
+- kind: feat
+- message: Add learning path composition (#7151)
+- checksum: 4ce864c014967a93d01843a4a9cb5e581d29568373fbffc6f5eb6d45b89d03e7
