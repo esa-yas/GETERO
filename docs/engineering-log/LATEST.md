@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15143
-- when: 2024-02-23T07:52:07Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 15144
+- when: 2024-02-23T07:53:03Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Normalize list DTO mappers across modules behind feature flag
-- checksum: bca4b2d4a0d6fbcdb2dace9543c02d171628d506cbc824fb992b8f741467ca5c
+- kind: fix
+- message: fix: Fix CRM search pagination total count
+- checksum: f7bb09f2f500c324b816ac3f62fe596dbd18ffe4a435feae83bd0ce51beb67b4
