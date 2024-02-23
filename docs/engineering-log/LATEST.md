@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15169
-- when: 2024-02-23T20:25:38Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 15170
+- when: 2024-02-23T21:14:33Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: feat
-- message: Add LMS course and lesson schema
-- checksum: 647806b1c299202030b1290595803ac5a29a8eaa537d822a1db52dc33ef0d977
+- kind: refactor
+- message: Refactor CRM repositories for tenant scoping
+- checksum: 02c22539d58e8d61b97162bffebf6a6055d765f12fa577bee269b743305ff7bb

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15169 / 37897
+Progress: 15170 / 37897
 
-- `2024-02-22T19:00:41Z` — **Riley Brooks**: fix: Fix course enrollment capacity race
 - `2024-02-22T19:58:02Z` — **Leo Petrov**: Normalize list DTO mappers across modules (#7131)
 - `2024-02-22T20:34:46Z` — **Theo Martin**: Add learning path composition with better error codes
 - `2024-02-22T20:44:26Z` — **Ava Chen**: test: Add project kanban move regression tests (#7133)
@@ -44,3 +43,4 @@ Progress: 15169 / 37897
 - `2024-02-23T19:48:01Z` — **Noah Okonkwo**: security: Audit log permission grant/revoke events after incident review
 - `2024-02-23T20:06:50Z` — **Noah Okonkwo**: docs: Document CRM pipeline stage contracts behind feature flag
 - `2024-02-23T20:25:38Z` — **Diego Alvarez**: Add LMS course and lesson schema
+- `2024-02-23T21:14:33Z` — **Sofia Park**: Refactor CRM repositories for tenant scoping
