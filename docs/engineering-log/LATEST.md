@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15162
-- when: 2024-02-23T16:33:47Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 15163
+- when: 2024-02-23T18:01:44Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
 - kind: chore
-- message: chore: Update React Query defaults for stale times
-- checksum: 908d8be4869eca2e09d5ca193967aa185d27dd42af9449bbdbf1e74cee8afd4d
+- message: Upgrade Prisma and regenerate client in API gateway
+- checksum: 8fab0284c862df0d1bbeeb0b72f2b73945e8e80f3df1ef6d0b08b69b3d8fc58d
