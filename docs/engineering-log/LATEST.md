@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15140
-- when: 2024-02-23T05:46:48Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 15141
+- when: 2024-02-23T06:02:12Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
 - kind: chore
-- message: chore: Update React Query defaults for stale times
-- checksum: 1a36397f0089dd180213d27107dc4574de889257e2c7f1e38c241f6de19d5627
+- message: chore: Bump Fastify and security-related plugins after incident review
+- checksum: b91a1be029ccc14bb60a3e00ecbdf2bb983dbf79aa03bbbfa47f3e84f7f70549
