@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15153
-- when: 2024-02-23T11:55:39Z
+- commit_index: 15154
+- when: 2024-02-23T12:05:48Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: security
-- message: Restrict role assignment to org admins
-- checksum: 150770168b2939c42b697e6ae820f02904916d0e5561def97ac47398fc6fe297
+- kind: docs
+- message: Expand roadmap for education module epics in API gateway
+- checksum: eda5df3ec0e1c9d6483b6e473c7998391ca7b5e09046fcedf4bacd74cf5bc2ab
