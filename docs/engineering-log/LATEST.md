@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15172
-- when: 2024-02-24T01:27:24Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 15173
+- when: 2024-02-24T07:22:16Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Improve database indexing strategy for CRM behind feature flag
-- checksum: f1d91f520d6f987e13f31c104d2c62c847fd6c0df23f39f99182b2ec986fefea
+- kind: test
+- message: test: Expand CRM customer search unit tests
+- checksum: bb1988d4a8fb5f05f0379b8ef126e2d6cda26e03d2519af30d6f952099948e5d
