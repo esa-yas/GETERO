@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15177 / 37897
+Progress: 15178 / 37897
 
-- `2024-02-23T05:33:39Z` — **Leo Petrov**: feat: Add employee goals and check-ins (#7138)
 - `2024-02-23T05:43:16Z` — **Ava Chen**: security: Restrict role assignment to org admins across packages
 - `2024-02-23T05:46:48Z` — **Riley Brooks**: chore: Update React Query defaults for stale times
 - `2024-02-23T06:02:12Z` — **Marcus Webb**: chore: Bump Fastify and security-related plugins after incident review
@@ -44,3 +43,4 @@ Progress: 15177 / 37897
 - `2024-02-24T08:15:16Z` — **Riley Brooks**: feat: Add attendance clock-in/out endpoints
 - `2024-02-24T11:15:43Z` — **Noah Okonkwo**: chore: Bump Fastify and security-related plugins
 - `2024-02-24T12:17:36Z` — **Sofia Park**: Align ESLint rules across packages for multi-tenant path
+- `2024-02-24T14:19:27Z` — **Elena Rossi**: feat: Add certificate issuance records behind feature flag

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15177
-- when: 2024-02-24T12:17:36Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 15178
+- when: 2024-02-24T14:19:27Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: chore
-- message: Align ESLint rules across packages for multi-tenant path
-- checksum: 9c5532467cbb6252ac1eb99589d78e0e34d9120c2211033c19c9237efbf3df5f
+- kind: feat
+- message: feat: Add certificate issuance records behind feature flag
+- checksum: 13f43e4bc712212d6054c6835c45f93e69f83f32369a45412803b6046b1d8375
