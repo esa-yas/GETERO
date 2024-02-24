@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15171 / 37897
+Progress: 15172 / 37897
 
-- `2024-02-22T20:34:46Z` — **Theo Martin**: Add learning path composition with better error codes
 - `2024-02-22T20:44:26Z` — **Ava Chen**: test: Add project kanban move regression tests (#7133)
 - `2024-02-22T21:43:28Z` — **Noah Okonkwo**: chore: Refresh seed data for demo organization for multi-tenant path
 - `2024-02-22T23:49:17Z` — **Jonah Blake**: fix: Fix soft-deleted customers appearing in search
@@ -44,3 +43,4 @@ Progress: 15171 / 37897
 - `2024-02-23T20:25:38Z` — **Diego Alvarez**: Add LMS course and lesson schema
 - `2024-02-23T21:14:33Z` — **Sofia Park**: Refactor CRM repositories for tenant scoping
 - `2024-02-23T23:03:07Z` — **Marcus Webb**: Add milestone tracking for projects
+- `2024-02-24T01:27:24Z` — **Marcus Webb**: perf: Improve database indexing strategy for CRM behind feature flag
