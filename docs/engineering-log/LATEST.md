@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15176
-- when: 2024-02-24T11:15:43Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 15177
+- when: 2024-02-24T12:17:36Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
 - kind: chore
-- message: chore: Bump Fastify and security-related plugins
-- checksum: e75f21e75eb449c83e1898855a9878dfeedf46de142f29da34e614e90beb78e3
+- message: Align ESLint rules across packages for multi-tenant path
+- checksum: 9c5532467cbb6252ac1eb99589d78e0e34d9120c2211033c19c9237efbf3df5f
