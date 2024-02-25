@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15192
-- when: 2024-02-25T18:46:42Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 15193
+- when: 2024-02-25T19:39:35Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
 - kind: test
-- message: test: Add contract validation schema tests with better error codes
-- checksum: a709270b79d659c024b64ecb59b130862bc25a978bdeebcde29be965b20787ba
+- message: Expand CRM customer search unit tests behind feature flag
+- checksum: 0150ef63b2209374cd5358c35a17b780401f7069f57eec90c254267afce8b85e

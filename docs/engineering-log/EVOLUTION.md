@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15192 / 37897
+Progress: 15193 / 37897
 
-- `2024-02-23T11:55:39Z` — **Hannah Lind**: Restrict role assignment to org admins
 - `2024-02-23T12:05:48Z` — **Hannah Lind**: Expand roadmap for education module epics in API gateway
 - `2024-02-23T13:00:06Z` — **Diego Alvarez**: perf: Optimize customer search query performance
 - `2024-02-23T13:31:17Z` — **Diego Alvarez**: perf: Add covering indexes for task board queries (#7156)
@@ -44,3 +43,4 @@ Progress: 15192 / 37897
 - `2024-02-25T16:18:38Z` — **Amira Hassan**: Add course enrollment integration coverage
 - `2024-02-25T17:48:43Z` — **Elena Rossi**: Add integration tests for lead conversion
 - `2024-02-25T18:46:42Z` — **Noah Okonkwo**: test: Add contract validation schema tests with better error codes
+- `2024-02-25T19:39:35Z` — **Marcus Webb**: Expand CRM customer search unit tests behind feature flag
