@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15187
-- when: 2024-02-25T10:29:47Z
+- commit_index: 15188
+- when: 2024-02-25T11:53:09Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add project kanban move regression tests
-- checksum: b65e3ed3ee5ab775a71c5a60c1dcd7e209491b846f90b879bc9c8a3add648278
+- kind: refactor
+- message: refactor: Normalize list DTO mappers across modules in API gateway
+- checksum: c244dfe5e363338fa0b2ccd59e39a8352d7b9e27c742fff6a4ecf6a5df4033df
