@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15190 / 37897
+Progress: 15191 / 37897
 
-- `2024-02-23T11:39:14Z` — **Noah Okonkwo**: Add learning path composition (#7151)
 - `2024-02-23T11:55:22Z` — **Noah Okonkwo**: chore: Update React Query defaults for stale times for multi-tenant path
 - `2024-02-23T11:55:39Z` — **Hannah Lind**: Restrict role assignment to org admins
 - `2024-02-23T12:05:48Z` — **Hannah Lind**: Expand roadmap for education module epics in API gateway
@@ -44,3 +43,4 @@ Progress: 15190 / 37897
 - `2024-02-25T11:53:09Z` — **Hannah Lind**: refactor: Normalize list DTO mappers across modules in API gateway
 - `2024-02-25T12:03:12Z` — **Riley Brooks**: docs: Add HR leave policy configuration guide for multi-tenant path
 - `2024-02-25T16:18:38Z` — **Amira Hassan**: Add course enrollment integration coverage
+- `2024-02-25T17:48:43Z` — **Elena Rossi**: Add integration tests for lead conversion
