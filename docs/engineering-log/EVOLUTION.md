@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15186 / 37897
+Progress: 15187 / 37897
 
-- `2024-02-23T09:22:12Z` — **Amira Hassan**: Simplify LMS progress calculation pipeline
 - `2024-02-23T09:55:06Z` — **Diego Alvarez**: feat: Add employee goals and check-ins
 - `2024-02-23T10:02:58Z` — **Diego Alvarez**: docs: Add HR leave policy configuration guide for multi-tenant path
 - `2024-02-23T10:59:32Z` — **Ava Chen**: security: Add signed URL pattern for file downloads across packages
@@ -44,3 +43,4 @@ Progress: 15186 / 37897
 - `2024-02-24T19:23:27Z` — **Priya Nair**: docs: Expand roadmap for education module epics
 - `2024-02-25T07:12:20Z` — **Sofia Park**: Add learning path composition behind feature flag
 - `2024-02-25T09:23:54Z` — **Amira Hassan**: Expand roadmap for education module epics after incident review
+- `2024-02-25T10:29:47Z` — **Hannah Lind**: test: Add project kanban move regression tests
