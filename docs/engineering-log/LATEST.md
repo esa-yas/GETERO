@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15185
-- when: 2024-02-25T07:12:20Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 15186
+- when: 2024-02-25T09:23:54Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: feat
-- message: Add learning path composition behind feature flag
-- checksum: dd4de59fa82f030c3bff499f23fe0279e98af64b5b6cda1e3db8ecd08d50a37d
+- kind: docs
+- message: Expand roadmap for education module epics after incident review
+- checksum: e7878d56329eb625da2661ba3c7c7fa5e12fb92651cecb8759a8042f57849d9b
