@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15204
-- when: 2024-02-26T09:03:41Z
+- commit_index: 15205
+- when: 2024-02-26T09:04:19Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Add covering indexes for task board queries
-- checksum: 533b7d3bf48f918d083f3cc10b7b26ff931695ae33de749f87044659d64c7fd2
+- kind: fix
+- message: fix: Fix race condition in notification queue
+- checksum: b5d9eb6a4e2c230ed25cb6bdbd92a4cc47973fba0cca3f175498f025c6f8f28b
