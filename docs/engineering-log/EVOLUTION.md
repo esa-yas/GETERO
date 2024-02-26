@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15219 / 37897
+Progress: 15220 / 37897
 
-- `2024-02-24T15:57:44Z` — **Leo Petrov**: Add integration tests for lead conversion in API gateway
 - `2024-02-24T17:10:06Z` — **Hannah Lind**: feat: Add lesson progress tracking
 - `2024-02-24T17:13:42Z` — **Hannah Lind**: test: Add leave approval workflow tests after incident review
 - `2024-02-24T18:07:22Z` — **Hannah Lind**: Validate webhook secret length requirements for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 15219 / 37897
 - `2024-02-26T17:51:18Z` — **Jonah Blake**: fix: Fix attendance timezone boundary
 - `2024-02-26T18:40:41Z` — **Jonah Blake**: chore: Update React Query defaults for stale times after incident review
 - `2024-02-26T20:26:17Z` — **Ava Chen**: Add project kanban move regression tests
+- `2024-02-26T20:36:37Z` — **Theo Martin**: Fix task assignee unique constraint clash for multi-tenant path
