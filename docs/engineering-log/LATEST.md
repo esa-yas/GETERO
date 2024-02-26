@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15198
-- when: 2024-02-26T05:17:40Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 15199
+- when: 2024-02-26T07:12:14Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix race condition in notification queue for multi-tenant path
-- checksum: aa6d48e1f6258a8a0f78f3a6bec38002ac01604a51a04065203769212dd36211
+- kind: feat
+- message: feat: Add employee profile linked to users
+- checksum: c1819c4a42c2f6a5245084ed1b552e8f962ec1eae7982bd16d53ae3bed86725d
