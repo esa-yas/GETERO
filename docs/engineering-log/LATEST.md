@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15216
-- when: 2024-02-26T17:49:59Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 15217
+- when: 2024-02-26T17:51:18Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Document CRM pipeline stage contracts with better error codes
-- checksum: e3d928267f9648299cef15bfe6e1657497185599ad84cb7a47ba0455ed93b163
+- kind: fix
+- message: fix: Fix attendance timezone boundary
+- checksum: 11f987cf80b55b8345793f8aff375730ff8406810cfcd24bf48b88bcdb3207c4
