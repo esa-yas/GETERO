@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15214 / 37897
+Progress: 15215 / 37897
 
-- `2024-02-24T08:15:16Z` — **Riley Brooks**: feat: Add attendance clock-in/out endpoints
 - `2024-02-24T11:15:43Z` — **Noah Okonkwo**: chore: Bump Fastify and security-related plugins
 - `2024-02-24T12:17:36Z` — **Sofia Park**: Align ESLint rules across packages for multi-tenant path
 - `2024-02-24T14:19:27Z` — **Elena Rossi**: feat: Add certificate issuance records behind feature flag
@@ -44,3 +43,4 @@ Progress: 15214 / 37897
 - `2024-02-26T14:41:15Z` — **Amira Hassan**: fix: Fix soft-deleted customers appearing in search
 - `2024-02-26T15:13:45Z` — **Riley Brooks**: security: Add signed URL pattern for file downloads after incident review
 - `2024-02-26T15:17:50Z` — **Diego Alvarez**: Fix exam attempt score rounding in API gateway
+- `2024-02-26T17:16:33Z` — **Elena Rossi**: Document LMS certificate generation rules behind feature flag
