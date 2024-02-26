@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15208 / 37897
+Progress: 15209 / 37897
 
-- `2024-02-23T20:25:38Z` — **Diego Alvarez**: Add LMS course and lesson schema
 - `2024-02-23T21:14:33Z` — **Sofia Park**: Refactor CRM repositories for tenant scoping
 - `2024-02-23T23:03:07Z` — **Marcus Webb**: Add milestone tracking for projects
 - `2024-02-24T01:27:24Z` — **Marcus Webb**: perf: Improve database indexing strategy for CRM behind feature flag
@@ -44,3 +43,4 @@ Progress: 15208 / 37897
 - `2024-02-26T10:27:00Z` — **Priya Nair**: chore: Update React Query defaults for stale times across packages
 - `2024-02-26T10:44:50Z` — **Priya Nair**: fix: Fix attendance timezone boundary (#7207)
 - `2024-02-26T11:28:46Z` — **Hannah Lind**: Add opportunity amount forecasting fields across packages
+- `2024-02-26T11:39:04Z` — **Hannah Lind**: refactor: Reorganize Fastify plugin registration order with better error codes
