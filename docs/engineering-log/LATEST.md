@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15195
-- when: 2024-02-25T21:15:44Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 15196
+- when: 2024-02-26T00:13:53Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
 - kind: refactor
-- message: Refactor CRM repositories for tenant scoping after incident review
-- checksum: 2f47f10e22b762a868321a85a70526ac07dd59087e518dd1d5917f79d62e1bec
+- message: Reorganize Fastify plugin registration order (#7196)
+- checksum: 055cbbab048d34edf4c516c372c4e1e3e289d9f5c5113a5e6e92c0213084673c
