@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15197 / 37897
+Progress: 15198 / 37897
 
-- `2024-02-23T15:01:01Z` — **Priya Nair**: feat: Add CRM customer profile model
 - `2024-02-23T15:05:09Z` — **Noah Okonkwo**: fix: Fix task assignee unique constraint clash behind feature flag
 - `2024-02-23T16:13:27Z` — **Elena Rossi**: perf: Add covering indexes for task board queries
 - `2024-02-23T16:32:31Z` — **Elena Rossi**: Upgrade Prisma and regenerate client for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 15197 / 37897
 - `2024-02-25T21:15:44Z` — **Hannah Lind**: Refactor CRM repositories for tenant scoping after incident review
 - `2024-02-26T00:13:53Z` — **Elena Rossi**: Reorganize Fastify plugin registration order (#7196)
 - `2024-02-26T04:00:32Z` — **Leo Petrov**: feat: Add employee goals and check-ins
+- `2024-02-26T05:17:40Z` — **Hannah Lind**: Fix race condition in notification queue for multi-tenant path
