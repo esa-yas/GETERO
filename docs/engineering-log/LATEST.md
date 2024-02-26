@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15207
-- when: 2024-02-26T10:44:50Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 15208
+- when: 2024-02-26T11:28:46Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix attendance timezone boundary (#7207)
-- checksum: a11f68a6d8c72db91493a25fdf357325d9990252b3aa5cfbbd3ed19d102af451
+- kind: feat
+- message: Add opportunity amount forecasting fields across packages
+- checksum: b3f53e4fa255463c196f52f6423feba4a7f5cae2c71b08ebec0b3174865186a2
