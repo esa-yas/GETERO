@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15222
-- when: 2024-02-26T21:08:06Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 15223
+- when: 2024-02-26T21:11:53Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: test
-- message: Add leave approval workflow tests
-- checksum: 0522d0db085398a389564c1e6d44661023cee112d4c41949c9464f6b642a2a99
+- kind: feat
+- message: Add API key management for integrations
+- checksum: 1552e7ee481ca1571dcbdd5cb19967e9f98132edc97a22cd42bd8759814417c7
