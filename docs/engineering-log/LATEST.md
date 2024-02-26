@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15205
-- when: 2024-02-26T09:04:19Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 15206
+- when: 2024-02-26T10:27:00Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix race condition in notification queue
-- checksum: b5d9eb6a4e2c230ed25cb6bdbd92a4cc47973fba0cca3f175498f025c6f8f28b
+- kind: chore
+- message: chore: Update React Query defaults for stale times across packages
+- checksum: e368f8c87ed0e70e7334d0eb7fefcd0dd99e2cf93ef765021a76dd8c2fe76bae
