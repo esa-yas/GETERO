@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15200
-- when: 2024-02-26T07:36:44Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 15201
+- when: 2024-02-26T08:34:44Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: refactor
-- message: Reorganize Fastify plugin registration order
-- checksum: 26a72a96d8be27bee23c3ee4db5e7b046c56527c2980440c228056c8998d404f
+- kind: chore
+- message: chore: Upgrade Prisma and regenerate client
+- checksum: 85dca77840ab7f07de08f164db71ea420b053ecf01bd452c0ab3255e4e004c2e
