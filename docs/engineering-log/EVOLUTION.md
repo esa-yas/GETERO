@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15211 / 37897
+Progress: 15212 / 37897
 
-- `2024-02-24T01:27:24Z` — **Marcus Webb**: perf: Improve database indexing strategy for CRM behind feature flag
 - `2024-02-24T07:22:16Z` — **Ava Chen**: test: Expand CRM customer search unit tests
 - `2024-02-24T07:52:54Z` — **Kai Nakamura**: Add sales pipeline and stage transitions
 - `2024-02-24T08:15:16Z` — **Riley Brooks**: feat: Add attendance clock-in/out endpoints
@@ -44,3 +43,4 @@ Progress: 15211 / 37897
 - `2024-02-26T11:39:04Z` — **Hannah Lind**: refactor: Reorganize Fastify plugin registration order with better error codes
 - `2024-02-26T12:19:42Z` — **Leo Petrov**: Optimize customer search query performance for multi-tenant path
 - `2024-02-26T13:05:09Z` — **Leo Petrov**: feat: Add learning path composition
+- `2024-02-26T14:41:15Z` — **Amira Hassan**: fix: Fix soft-deleted customers appearing in search
