@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15237
-- when: 2024-02-27T14:28:04Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 15238
+- when: 2024-02-27T14:29:07Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: security
-- message: Add signed URL pattern for file downloads for multi-tenant path
-- checksum: 72b8e0ba96153641de0d37c95a0774624feaedf1b41cf29491b664e93899e975
+- kind: refactor
+- message: Extract project permission checks shared helper in API gateway
+- checksum: 835d69182893c483b0e0caad75645fd0038cb82a22f476201493f074a4f501be
