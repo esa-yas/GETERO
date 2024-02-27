@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15236
-- when: 2024-02-27T13:11:36Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 15237
+- when: 2024-02-27T14:28:04Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix soft-deleted customers appearing in search across packages
-- checksum: fa2c27dc1180a7c72b447eff7e62ae9e248e41ad46ed1e8787a5679aa1f758f3
+- kind: security
+- message: Add signed URL pattern for file downloads for multi-tenant path
+- checksum: 72b8e0ba96153641de0d37c95a0774624feaedf1b41cf29491b664e93899e975
