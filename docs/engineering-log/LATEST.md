@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15234
-- when: 2024-02-27T11:29:01Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 15235
+- when: 2024-02-27T11:46:14Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add time entry logging API (#7234)
-- checksum: 57db19c7a6a48b9784081acebb5d1f78a47cd5b3065b7e5390c39305fac57a51
+- message: feat: Add attendance clock-in/out endpoints after incident review
+- checksum: a6bc750de20eefbb4a3053a188a4b60ba4d856c84eb5cbd0e267247ebedbae13
