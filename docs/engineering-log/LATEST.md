@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15240
-- when: 2024-02-27T15:39:06Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 15241
+- when: 2024-02-27T17:51:57Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Split HR module into attendance and leave services behind feature flag
-- checksum: 049dd044d319d9032390e9df80b73563d61e0be78cbe9428a30a71f062e8b437
+- kind: chore
+- message: Align ESLint rules across packages after incident review
+- checksum: 37e3a6bbd85f54b2c14d3283cd17786fb94aaad706d0716ca835a5c2108c36ee
