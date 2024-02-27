@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15224 / 37897
+Progress: 15225 / 37897
 
-- `2024-02-25T07:12:20Z` — **Sofia Park**: Add learning path composition behind feature flag
 - `2024-02-25T09:23:54Z` — **Amira Hassan**: Expand roadmap for education module epics after incident review
 - `2024-02-25T10:29:47Z` — **Hannah Lind**: test: Add project kanban move regression tests
 - `2024-02-25T11:53:09Z` — **Hannah Lind**: refactor: Normalize list DTO mappers across modules in API gateway
@@ -44,3 +43,4 @@ Progress: 15224 / 37897
 - `2024-02-26T21:08:06Z` — **Marcus Webb**: Add leave approval workflow tests
 - `2024-02-26T21:11:53Z` — **Diego Alvarez**: Add API key management for integrations
 - `2024-02-27T02:31:25Z` — **Priya Nair**: Fix CRM search pagination total count
+- `2024-02-27T04:09:21Z` — **Diego Alvarez**: Split HR module into attendance and leave services across packages

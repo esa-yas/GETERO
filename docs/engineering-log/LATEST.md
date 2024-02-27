@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15224
-- when: 2024-02-27T02:31:25Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 15225
+- when: 2024-02-27T04:09:21Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix CRM search pagination total count
-- checksum: 401a31eedb58159a5238d425197730e816bb6afb5d0445a35d20c62db08ccba4
+- kind: refactor
+- message: Split HR module into attendance and leave services across packages
+- checksum: 762d3a40ca30120260ca518e23a05e809434aca1ec7e3a3e2ba790910dfe938a
