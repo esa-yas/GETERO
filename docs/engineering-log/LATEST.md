@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15223
-- when: 2024-02-26T21:11:53Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 15224
+- when: 2024-02-27T02:31:25Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: feat
-- message: Add API key management for integrations
-- checksum: 1552e7ee481ca1571dcbdd5cb19967e9f98132edc97a22cd42bd8759814417c7
+- kind: fix
+- message: Fix CRM search pagination total count
+- checksum: 401a31eedb58159a5238d425197730e816bb6afb5d0445a35d20c62db08ccba4
