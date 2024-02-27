@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15245
-- when: 2024-02-27T19:15:51Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 15246
+- when: 2024-02-27T19:33:56Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Reorganize Fastify plugin registration order for multi-tenant path
-- checksum: 73fe0b24dac79772ecea3dc6854e73f7e914f1111decce62fd4fd5b8e3994da9
+- kind: fix
+- message: fix: Fix course enrollment capacity race for multi-tenant path
+- checksum: 1475bed3d9c1a6d52ebc6a060a948fb94ae0dcee1dabf8eaccdccb4f22ce1c95
