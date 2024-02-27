@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15235
-- when: 2024-02-27T11:46:14Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 15236
+- when: 2024-02-27T13:11:36Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add attendance clock-in/out endpoints after incident review
-- checksum: a6bc750de20eefbb4a3053a188a4b60ba4d856c84eb5cbd0e267247ebedbae13
+- kind: fix
+- message: fix: Fix soft-deleted customers appearing in search across packages
+- checksum: fa2c27dc1180a7c72b447eff7e62ae9e248e41ad46ed1e8787a5679aa1f758f3

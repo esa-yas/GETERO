@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15235 / 37897
+Progress: 15236 / 37897
 
-- `2024-02-26T00:13:53Z` — **Elena Rossi**: Reorganize Fastify plugin registration order (#7196)
 - `2024-02-26T04:00:32Z` — **Leo Petrov**: feat: Add employee goals and check-ins
 - `2024-02-26T05:17:40Z` — **Hannah Lind**: Fix race condition in notification queue for multi-tenant path
 - `2024-02-26T07:12:14Z` — **Sofia Park**: feat: Add employee profile linked to users
@@ -44,3 +43,4 @@ Progress: 15235 / 37897
 - `2024-02-27T11:08:07Z` — **Riley Brooks**: feat: Add project and task domain models behind feature flag
 - `2024-02-27T11:29:01Z` — **Marcus Webb**: feat: Add time entry logging API (#7234)
 - `2024-02-27T11:46:14Z` — **Sofia Park**: feat: Add attendance clock-in/out endpoints after incident review
+- `2024-02-27T13:11:36Z` — **Elena Rossi**: fix: Fix soft-deleted customers appearing in search across packages
