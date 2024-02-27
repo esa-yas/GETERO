@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15248
-- when: 2024-02-27T20:56:36Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 15249
+- when: 2024-02-27T21:11:28Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
 - kind: test
-- message: Expand CRM customer search unit tests
-- checksum: 9cdc0c99ea3ba09c689b471cd245126210b70e4d99f5117f57d3e6870f735a2f
+- message: test: Add leave approval workflow tests for multi-tenant path
+- checksum: ea15ea81d566f0e217363ab510276cdf4ba321bc79fb42e8582ced4cdc29c837
