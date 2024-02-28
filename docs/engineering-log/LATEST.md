@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15257
-- when: 2024-02-28T09:27:47Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 15258
+- when: 2024-02-28T09:59:34Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
 - kind: fix
-- message: Fix course enrollment capacity race behind feature flag
-- checksum: 258e62b19389660fcca9f4ec1bd8350e11d245735941ba33f3e6cadfc591c3a9
+- message: Fix soft-deleted customers appearing in search
+- checksum: 4b6b21a6d636a0d4f578697a02ee7db373c4490686761b42dc1012282bc20428

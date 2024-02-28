@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15257 / 37897
+Progress: 15258 / 37897
 
-- `2024-02-26T18:40:41Z` — **Jonah Blake**: chore: Update React Query defaults for stale times after incident review
 - `2024-02-26T20:26:17Z` — **Ava Chen**: Add project kanban move regression tests
 - `2024-02-26T20:36:37Z` — **Theo Martin**: Fix task assignee unique constraint clash for multi-tenant path
 - `2024-02-26T20:44:59Z` — **Noah Okonkwo**: docs: Update API docs for project time entries
@@ -44,3 +43,4 @@ Progress: 15257 / 37897
 - `2024-02-28T07:52:47Z` — **Diego Alvarez**: test: Add project kanban move regression tests (#7255)
 - `2024-02-28T09:14:01Z` — **Sofia Park**: chore: Update React Query defaults for stale times after incident review
 - `2024-02-28T09:27:47Z` — **Marcus Webb**: Fix course enrollment capacity race behind feature flag
+- `2024-02-28T09:59:34Z` — **Grace Osei**: Fix soft-deleted customers appearing in search
