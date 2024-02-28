@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15262 / 37897
+Progress: 15263 / 37897
 
-- `2024-02-26T21:11:53Z` — **Diego Alvarez**: Add API key management for integrations
 - `2024-02-27T02:31:25Z` — **Priya Nair**: Fix CRM search pagination total count
 - `2024-02-27T04:09:21Z` — **Diego Alvarez**: Split HR module into attendance and leave services across packages
 - `2024-02-27T07:28:00Z` — **Priya Nair**: Add certificate issuance records in API gateway
@@ -44,3 +43,4 @@ Progress: 15262 / 37897
 - `2024-02-28T11:22:20Z` — **Kai Nakamura**: Add signed URL pattern for file downloads behind feature flag
 - `2024-02-28T13:05:04Z` — **Sofia Park**: Bump Fastify and security-related plugins across packages
 - `2024-02-28T13:06:07Z` — **Sofia Park**: Add time entry logging API
+- `2024-02-28T13:50:37Z` — **Elena Rossi**: feat: Add exam and question bank models

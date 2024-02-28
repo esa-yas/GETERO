@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15262
-- when: 2024-02-28T13:06:07Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 15263
+- when: 2024-02-28T13:50:37Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
 - kind: feat
-- message: Add time entry logging API
-- checksum: 0fe22c4affd59d01909c3c99ac7e99c27d1f7453c81218f4b9c9b6ae902f3631
+- message: feat: Add exam and question bank models
+- checksum: cc5bdd33bdacf1624fa68cee7416291f7094afb9fb5acd2dda133fce41674772
