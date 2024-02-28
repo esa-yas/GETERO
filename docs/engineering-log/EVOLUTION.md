@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15253 / 37897
+Progress: 15254 / 37897
 
-- `2024-02-26T15:17:50Z` — **Diego Alvarez**: Fix exam attempt score rounding in API gateway
 - `2024-02-26T17:16:33Z` — **Elena Rossi**: Document LMS certificate generation rules behind feature flag
 - `2024-02-26T17:49:59Z` — **Grace Osei**: docs: Document CRM pipeline stage contracts with better error codes
 - `2024-02-26T17:51:18Z` — **Jonah Blake**: fix: Fix attendance timezone boundary
@@ -44,3 +43,4 @@ Progress: 15253 / 37897
 - `2024-02-28T05:26:37Z` — **Riley Brooks**: test: Add project kanban move regression tests behind feature flag
 - `2024-02-28T06:52:05Z` — **Kai Nakamura**: feat: Add notification center scaffolding
 - `2024-02-28T06:54:27Z` — **Sofia Park**: Fix pipeline stage reorder off-by-one
+- `2024-02-28T07:20:48Z` — **Sofia Park**: fix: Fix file upload MIME allowlist bypass behind feature flag
