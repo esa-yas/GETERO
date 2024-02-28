@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15266
-- when: 2024-02-28T14:31:46Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 15267
+- when: 2024-02-28T15:23:57Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
 - kind: fix
-- message: Fix file upload MIME allowlist bypass across packages
-- checksum: 0f3f4f736c84a1dbc98bcae58f04f610e4f4effab0394bbf81722af6069344e1
+- message: Fix attendance timezone boundary for multi-tenant path
+- checksum: 461803d749d1df1b31af6e1593e06e7d5d48817908e7b7535b7b2864f7217af8
