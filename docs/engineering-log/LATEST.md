@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15259
-- when: 2024-02-28T11:11:02Z
+- commit_index: 15260
+- when: 2024-02-28T11:22:20Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix file upload MIME allowlist bypass with better error codes
-- checksum: 96aa9aa81f18d15c3322fd137d98c40032dbb2c33aa9c4df5553a32fcc4889ab
+- kind: security
+- message: Add signed URL pattern for file downloads behind feature flag
+- checksum: 0ca80c06a5a9f266c5396e6941291859bb780711d50c6c0e8e2dab8dd29028c0
