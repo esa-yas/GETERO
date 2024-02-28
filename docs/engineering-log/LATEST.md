@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15250
-- when: 2024-02-28T03:15:11Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 15251
+- when: 2024-02-28T05:26:37Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
 - kind: test
-- message: Add course enrollment integration coverage after incident review
-- checksum: f66144700a62bb852b22d8fdbf0e5b54953ad14fb7c6930dea97a97523949357
+- message: test: Add project kanban move regression tests behind feature flag
+- checksum: 67208d02e4e13bae36d35375790e9550dffe1712b9be5bc58758cede5146bd44

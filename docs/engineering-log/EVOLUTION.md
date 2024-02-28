@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15250 / 37897
+Progress: 15251 / 37897
 
-- `2024-02-26T13:05:09Z` — **Leo Petrov**: feat: Add learning path composition
 - `2024-02-26T14:41:15Z` — **Amira Hassan**: fix: Fix soft-deleted customers appearing in search
 - `2024-02-26T15:13:45Z` — **Riley Brooks**: security: Add signed URL pattern for file downloads after incident review
 - `2024-02-26T15:17:50Z` — **Diego Alvarez**: Fix exam attempt score rounding in API gateway
@@ -44,3 +43,4 @@ Progress: 15250 / 37897
 - `2024-02-27T20:56:36Z` — **Noah Okonkwo**: Expand CRM customer search unit tests
 - `2024-02-27T21:11:28Z` — **Amira Hassan**: test: Add leave approval workflow tests for multi-tenant path
 - `2024-02-28T03:15:11Z` — **Sofia Park**: Add course enrollment integration coverage after incident review
+- `2024-02-28T05:26:37Z` — **Riley Brooks**: test: Add project kanban move regression tests behind feature flag
