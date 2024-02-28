@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15254
-- when: 2024-02-28T07:20:48Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 15255
+- when: 2024-02-28T07:52:47Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix file upload MIME allowlist bypass behind feature flag
-- checksum: 181226ffec6cab256a10ac2200a34e61b01529278a2c3293d5af6b24dea3ce5c
+- kind: test
+- message: test: Add project kanban move regression tests (#7255)
+- checksum: b1376185035f36723f2357e406a8dca578819c0343fb34a22c79ac15b3cffe96
