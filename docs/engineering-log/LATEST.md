@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15271
-- when: 2024-02-28T17:17:43Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 15272
+- when: 2024-02-28T17:28:26Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix CRM search pagination total count
-- checksum: de6f3e68d03905268614a4f0c8011eff6fb2b903992918c4cf6c7accd2e5196b
+- kind: feat
+- message: feat: Add webhook endpoint registration in API gateway
+- checksum: 01fd2bf565d9aa3c334e4b8a21f37bb1b91ca9799a0b19120285836ace6d22a1
