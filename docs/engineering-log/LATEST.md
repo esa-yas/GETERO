@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15263
-- when: 2024-02-28T13:50:37Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 15264
+- when: 2024-02-28T14:01:02Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add exam and question bank models
-- checksum: cc5bdd33bdacf1624fa68cee7416291f7094afb9fb5acd2dda133fce41674772
+- kind: fix
+- message: Fix soft-deleted customers appearing in search for multi-tenant path
+- checksum: bb5df4726d8bc68eeee9cd091dc750e6dd05e254e3df39469852983fdf30ef29
