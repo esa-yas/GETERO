@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15265
-- when: 2024-02-28T14:31:23Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 15266
+- when: 2024-02-28T14:31:46Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: chore
-- message: Refresh seed data for demo organization across packages
-- checksum: 7b28152962c077454d7fe7b4f893d693d8a1463bf1443a606a2e8fb9c9ec32f9
+- kind: fix
+- message: Fix file upload MIME allowlist bypass across packages
+- checksum: 0f3f4f736c84a1dbc98bcae58f04f610e4f4effab0394bbf81722af6069344e1
