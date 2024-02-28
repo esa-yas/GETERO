@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15255 / 37897
+Progress: 15256 / 37897
 
-- `2024-02-26T17:49:59Z` — **Grace Osei**: docs: Document CRM pipeline stage contracts with better error codes
 - `2024-02-26T17:51:18Z` — **Jonah Blake**: fix: Fix attendance timezone boundary
 - `2024-02-26T18:40:41Z` — **Jonah Blake**: chore: Update React Query defaults for stale times after incident review
 - `2024-02-26T20:26:17Z` — **Ava Chen**: Add project kanban move regression tests
@@ -44,3 +43,4 @@ Progress: 15255 / 37897
 - `2024-02-28T06:54:27Z` — **Sofia Park**: Fix pipeline stage reorder off-by-one
 - `2024-02-28T07:20:48Z` — **Sofia Park**: fix: Fix file upload MIME allowlist bypass behind feature flag
 - `2024-02-28T07:52:47Z` — **Diego Alvarez**: test: Add project kanban move regression tests (#7255)
+- `2024-02-28T09:14:01Z` — **Sofia Park**: chore: Update React Query defaults for stale times after incident review

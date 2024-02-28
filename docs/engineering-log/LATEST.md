@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15255
-- when: 2024-02-28T07:52:47Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 15256
+- when: 2024-02-28T09:14:01Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add project kanban move regression tests (#7255)
-- checksum: b1376185035f36723f2357e406a8dca578819c0343fb34a22c79ac15b3cffe96
+- kind: chore
+- message: chore: Update React Query defaults for stale times after incident review
+- checksum: 17ddbfc58c1b7ddf076a462c9161625d0c0a28ff265dc722ea347ceae46b91c6
