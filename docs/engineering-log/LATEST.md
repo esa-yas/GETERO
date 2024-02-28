@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15258
-- when: 2024-02-28T09:59:34Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 15259
+- when: 2024-02-28T11:11:02Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
 - kind: fix
-- message: Fix soft-deleted customers appearing in search
-- checksum: 4b6b21a6d636a0d4f578697a02ee7db373c4490686761b42dc1012282bc20428
+- message: fix: Fix file upload MIME allowlist bypass with better error codes
+- checksum: 96aa9aa81f18d15c3322fd137d98c40032dbb2c33aa9c4df5553a32fcc4889ab

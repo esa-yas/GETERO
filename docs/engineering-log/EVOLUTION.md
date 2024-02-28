@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15258 / 37897
+Progress: 15259 / 37897
 
-- `2024-02-26T20:26:17Z` — **Ava Chen**: Add project kanban move regression tests
 - `2024-02-26T20:36:37Z` — **Theo Martin**: Fix task assignee unique constraint clash for multi-tenant path
 - `2024-02-26T20:44:59Z` — **Noah Okonkwo**: docs: Update API docs for project time entries
 - `2024-02-26T21:08:06Z` — **Marcus Webb**: Add leave approval workflow tests
@@ -44,3 +43,4 @@ Progress: 15258 / 37897
 - `2024-02-28T09:14:01Z` — **Sofia Park**: chore: Update React Query defaults for stale times after incident review
 - `2024-02-28T09:27:47Z` — **Marcus Webb**: Fix course enrollment capacity race behind feature flag
 - `2024-02-28T09:59:34Z` — **Grace Osei**: Fix soft-deleted customers appearing in search
+- `2024-02-28T11:11:02Z` — **Kai Nakamura**: fix: Fix file upload MIME allowlist bypass with better error codes
