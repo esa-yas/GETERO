@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15268
-- when: 2024-02-28T15:59:24Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 15269
+- when: 2024-02-28T16:07:39Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: refactor
-- message: Normalize list DTO mappers across modules (#7268)
-- checksum: edd09f5475ac4390c4cc4ce0c0874a261a5b4cfe8e3ebe550612c8aa7e7fa7b8
+- kind: feat
+- message: Add employee profile linked to users
+- checksum: 78d84a0c70ce6296bd386025a32b2df8db336e83eec97bba5d51c1743ddda309
