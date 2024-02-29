@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15277 / 37897
+Progress: 15278 / 37897
 
-- `2024-02-27T14:29:07Z` — **Leo Petrov**: Extract project permission checks shared helper in API gateway
 - `2024-02-27T14:42:48Z` — **Marcus Webb**: Add API key management for integrations in API gateway
 - `2024-02-27T15:39:06Z` — **Diego Alvarez**: refactor: Split HR module into attendance and leave services behind feature flag
 - `2024-02-27T17:51:57Z` — **Amira Hassan**: Align ESLint rules across packages after incident review
@@ -44,3 +43,4 @@ Progress: 15277 / 37897
 - `2024-02-28T19:21:29Z` — **Sofia Park**: chore: Update React Query defaults for stale times
 - `2024-02-29T01:43:56Z` — **Ava Chen**: security: Audit log permission grant/revoke events
 - `2024-02-29T07:47:39Z` — **Diego Alvarez**: docs: Document LMS certificate generation rules across packages
+- `2024-02-29T07:51:31Z` — **Hannah Lind**: test: Add leave approval workflow tests with better error codes
