@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15280
-- when: 2024-02-29T08:55:31Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 15281
+- when: 2024-02-29T09:12:18Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: docs
-- message: Expand roadmap for education module epics
-- checksum: 36079be8335f404683430b8c4a3f1335a53c87a99589ef80507ab611150dc9d9
+- kind: fix
+- message: Fix leave balance double-decrement across packages
+- checksum: 3316bece66600ac449020689952825aaa1a6e9772b19000a8de0041558bb3102
