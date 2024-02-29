@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15279 / 37897
+Progress: 15280 / 37897
 
-- `2024-02-27T15:39:06Z` — **Diego Alvarez**: refactor: Split HR module into attendance and leave services behind feature flag
 - `2024-02-27T17:51:57Z` — **Amira Hassan**: Align ESLint rules across packages after incident review
 - `2024-02-27T17:54:08Z` — **Noah Okonkwo**: Normalize list DTO mappers across modules
 - `2024-02-27T18:01:46Z` — **Priya Nair**: test: Add course enrollment integration coverage
@@ -44,3 +43,4 @@ Progress: 15279 / 37897
 - `2024-02-29T07:47:39Z` — **Diego Alvarez**: docs: Document LMS certificate generation rules across packages
 - `2024-02-29T07:51:31Z` — **Hannah Lind**: test: Add leave approval workflow tests with better error codes
 - `2024-02-29T08:30:42Z` — **Leo Petrov**: Fix attendance timezone boundary
+- `2024-02-29T08:55:31Z` — **Marcus Webb**: Expand roadmap for education module epics
