@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15275
-- when: 2024-02-28T19:21:29Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 15276
+- when: 2024-02-29T01:43:56Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Update React Query defaults for stale times
-- checksum: 7f9e868b3b0e30aadf095152776d619340661ae95e896425c8d1b9f6654cd6bd
+- kind: security
+- message: security: Audit log permission grant/revoke events
+- checksum: 09516656e4a367592c020754f7f9731b8583dc951955e0395eec5f6ace709ba0
