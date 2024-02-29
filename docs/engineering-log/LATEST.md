@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15287
-- when: 2024-02-29T12:00:17Z
+- commit_index: 15288
+- when: 2024-02-29T13:00:36Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Align ESLint rules across packages behind feature flag
-- checksum: ca995c01bd00da53831ea9f45da9f50ddb3c4ae462d5873445204ab77a2672cf
+- kind: test
+- message: Add contract validation schema tests with better error codes
+- checksum: 0e7b77c2b8cca68bb6dba5578b05d839d009e616f9bb042c93d2938335b269b2
