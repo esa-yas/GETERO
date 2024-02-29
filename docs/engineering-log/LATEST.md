@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15289
-- when: 2024-02-29T13:30:59Z
+- commit_index: 15290
+- when: 2024-02-29T17:23:08Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add leave approval workflow tests after incident review
-- checksum: 78312b3f038579345efa7cb4575fb55accca697cf6b54db173707bd750c55c65
+- kind: feat
+- message: feat: Add deal tracking activity timeline
+- checksum: e0e0b699fdc7c7b1f0ca5d008ffd887520e029f6e0ede78e706436915b7f072f
