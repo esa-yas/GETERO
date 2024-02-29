@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15295
-- when: 2024-02-29T22:00:19Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 15296
+- when: 2024-02-29T22:20:25Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: refactor
-- message: Split HR module into attendance and leave services across packages
-- checksum: aa857c693ac17bc4cfa4459d7d39e31b6b223087063a266cd7bde6b7cc7693e7
+- kind: chore
+- message: chore: Upgrade Prisma and regenerate client
+- checksum: cddfcf2a802a6716261c85dcf883799a5a3901470a18f214cd769402a8e31a1f

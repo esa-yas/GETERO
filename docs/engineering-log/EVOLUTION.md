@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15295 / 37897
+Progress: 15296 / 37897
 
-- `2024-02-28T09:14:01Z` — **Sofia Park**: chore: Update React Query defaults for stale times after incident review
 - `2024-02-28T09:27:47Z` — **Marcus Webb**: Fix course enrollment capacity race behind feature flag
 - `2024-02-28T09:59:34Z` — **Grace Osei**: Fix soft-deleted customers appearing in search
 - `2024-02-28T11:11:02Z` — **Kai Nakamura**: fix: Fix file upload MIME allowlist bypass with better error codes
@@ -44,3 +43,4 @@ Progress: 15295 / 37897
 - `2024-02-29T19:08:45Z` — **Ava Chen**: perf: Cache dashboard KPI partial aggregates
 - `2024-02-29T20:32:45Z` — **Riley Brooks**: Fix leave balance double-decrement
 - `2024-02-29T22:00:19Z` — **Riley Brooks**: Split HR module into attendance and leave services across packages
+- `2024-02-29T22:20:25Z` — **Priya Nair**: chore: Upgrade Prisma and regenerate client
