@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15294
-- when: 2024-02-29T20:32:45Z
+- commit_index: 15295
+- when: 2024-02-29T22:00:19Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix leave balance double-decrement
-- checksum: 9156f34b6830350fb4f55ef58d8a170bb4d8afa5f400a47059ad236f644658db
+- kind: refactor
+- message: Split HR module into attendance and leave services across packages
+- checksum: aa857c693ac17bc4cfa4459d7d39e31b6b223087063a266cd7bde6b7cc7693e7

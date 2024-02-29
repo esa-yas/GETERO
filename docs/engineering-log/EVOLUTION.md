@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15294 / 37897
+Progress: 15295 / 37897
 
-- `2024-02-28T07:52:47Z` — **Diego Alvarez**: test: Add project kanban move regression tests (#7255)
 - `2024-02-28T09:14:01Z` — **Sofia Park**: chore: Update React Query defaults for stale times after incident review
 - `2024-02-28T09:27:47Z` — **Marcus Webb**: Fix course enrollment capacity race behind feature flag
 - `2024-02-28T09:59:34Z` — **Grace Osei**: Fix soft-deleted customers appearing in search
@@ -44,3 +43,4 @@ Progress: 15294 / 37897
 - `2024-02-29T18:45:09Z` — **Leo Petrov**: Refresh seed data for demo organization with better error codes
 - `2024-02-29T19:08:45Z` — **Ava Chen**: perf: Cache dashboard KPI partial aggregates
 - `2024-02-29T20:32:45Z` — **Riley Brooks**: Fix leave balance double-decrement
+- `2024-02-29T22:00:19Z` — **Riley Brooks**: Split HR module into attendance and leave services across packages
