@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15291
-- when: 2024-02-29T18:00:45Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 15292
+- when: 2024-02-29T18:45:09Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
 - kind: chore
-- message: chore: Bump Fastify and security-related plugins (#7291)
-- checksum: 7754663fcbb80edb96ac918d22ed61ee2e60d8785bf0cafa82caaf0e7c6292c2
+- message: Refresh seed data for demo organization with better error codes
+- checksum: 6e207d542a86e445af0de72375fe84f348a038b9d9435b57186672814958e86f
