@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15292
-- when: 2024-02-29T18:45:09Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 15293
+- when: 2024-02-29T19:08:45Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: chore
-- message: Refresh seed data for demo organization with better error codes
-- checksum: 6e207d542a86e445af0de72375fe84f348a038b9d9435b57186672814958e86f
+- kind: perf
+- message: perf: Cache dashboard KPI partial aggregates
+- checksum: 80d7e30ab84a8fcc8d3ac0e5be640e49cf4e1ca2d7aed37b29da756d642b3fe3
