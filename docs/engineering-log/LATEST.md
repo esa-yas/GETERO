@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15283
-- when: 2024-02-29T09:32:16Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 15284
+- when: 2024-02-29T10:14:43Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: perf
-- message: Add covering indexes for task board queries
-- checksum: 85ec2ed394878eb7a01e26082164fa420034f22c6dbc8bce13bb555e481bfbcc
+- kind: feat
+- message: Add LMS course and lesson schema after incident review
+- checksum: 57f4002870f2ebcacd9a142fff836db685883d019250be62d5b6c9711e935658
