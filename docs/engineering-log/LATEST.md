@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15307
-- when: 2024-03-01T10:23:50Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 15308
+- when: 2024-03-01T10:29:12Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Update React Query defaults for stale times behind feature flag
-- checksum: 7b77043f9d12f2d3780e93027b4451d861f8c3803cc60af424ae17f97c3830a4
+- kind: fix
+- message: Fix soft-deleted customers appearing in search behind feature flag
+- checksum: 3392815a976d2af2ea2e60af15180f101defb28cb4fb1c38cc74cec4654cd1d3
