@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15321 / 37897
+Progress: 15322 / 37897
 
-- `2024-02-29T09:29:22Z` — **Noah Okonkwo**: Document CRM pipeline stage contracts behind feature flag
 - `2024-02-29T09:32:16Z` — **Grace Osei**: Add covering indexes for task board queries
 - `2024-02-29T10:14:43Z` — **Jonah Blake**: Add LMS course and lesson schema after incident review
 - `2024-02-29T11:10:14Z` — **Ava Chen**: Add lesson progress tracking behind feature flag
@@ -44,3 +43,4 @@ Progress: 15321 / 37897
 - `2024-03-01T17:19:19Z` — **Amira Hassan**: test: Add integration tests for lead conversion
 - `2024-03-01T17:34:20Z` — **Riley Brooks**: chore: Refresh seed data for demo organization after incident review
 - `2024-03-01T18:24:35Z` — **Diego Alvarez**: Align ESLint rules across packages
+- `2024-03-01T19:24:24Z` — **Marcus Webb**: Fix exam attempt score rounding
