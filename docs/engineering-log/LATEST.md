@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15299
-- when: 2024-03-01T07:04:08Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 15300
+- when: 2024-03-01T09:09:36Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add employee profile linked to users
-- checksum: 9be05914a23bc62ec8b42e9479496f5abf3b49ccff612c551bd25ab69bf55356
+- kind: fix
+- message: fix: Fix CRM search pagination total count after incident review
+- checksum: 47b69ab6581bef89b22e4638e78c1ab20e2c9e84113cbd9aab9eacd4302cc4ce
