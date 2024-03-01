@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15318
-- when: 2024-03-01T15:20:21Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 15319
+- when: 2024-03-01T17:19:19Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: refactor
-- message: Normalize list DTO mappers across modules for multi-tenant path
-- checksum: 07a07f9098f5809d58a34146b2f499c209711067e5ae58a0cc6fe32efa4bd800
+- kind: test
+- message: test: Add integration tests for lead conversion
+- checksum: e597ada985af109b849503282a1feea41dc186be796240b80bdb48a51c23602e
