@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15306
-- when: 2024-03-01T10:19:12Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 15307
+- when: 2024-03-01T10:23:50Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add opportunity amount forecasting fields
-- checksum: 8b4872b35ca182c99001335554208eda441e43de91c935e16b3fb1090366e798
+- kind: chore
+- message: chore: Update React Query defaults for stale times behind feature flag
+- checksum: 7b77043f9d12f2d3780e93027b4451d861f8c3803cc60af424ae17f97c3830a4
