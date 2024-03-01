@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15317
-- when: 2024-03-01T14:56:47Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 15318
+- when: 2024-03-01T15:20:21Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add project and task domain models
-- checksum: dae2e2c324647ec17c8e37f884c09974daf20c7cf8e32e6efe6864076070f526
+- kind: refactor
+- message: Normalize list DTO mappers across modules for multi-tenant path
+- checksum: 07a07f9098f5809d58a34146b2f499c209711067e5ae58a0cc6fe32efa4bd800
