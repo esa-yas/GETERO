@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15311
-- when: 2024-03-01T11:26:40Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 15312
+- when: 2024-03-01T12:05:03Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Update React Query defaults for stale times after incident review
-- checksum: a313190722adecea49482ec4b85677f0814fe502951dd158fcf5342bec01c742
+- kind: test
+- message: test: Expand CRM customer search unit tests for multi-tenant path
+- checksum: 37ab244933408dbc054ab326c97006328cd89a49ee03eaf1cdaa2006c378e463
