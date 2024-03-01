@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15320
-- when: 2024-03-01T17:34:20Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 15321
+- when: 2024-03-01T18:24:35Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
 - kind: chore
-- message: chore: Refresh seed data for demo organization after incident review
-- checksum: c636289be253ddeb278f24070cc611c027aca89427ccec32ceea169711ae1afb
+- message: Align ESLint rules across packages
+- checksum: 837fb7b8669458f66c9e17715d5e67c8074f5a772b1c5997350ad6c39e22bb56
