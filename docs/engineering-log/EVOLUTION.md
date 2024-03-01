@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15296 / 37897
+Progress: 15297 / 37897
 
-- `2024-02-28T09:27:47Z` — **Marcus Webb**: Fix course enrollment capacity race behind feature flag
 - `2024-02-28T09:59:34Z` — **Grace Osei**: Fix soft-deleted customers appearing in search
 - `2024-02-28T11:11:02Z` — **Kai Nakamura**: fix: Fix file upload MIME allowlist bypass with better error codes
 - `2024-02-28T11:22:20Z` — **Kai Nakamura**: Add signed URL pattern for file downloads behind feature flag
@@ -44,3 +43,4 @@ Progress: 15296 / 37897
 - `2024-02-29T20:32:45Z` — **Riley Brooks**: Fix leave balance double-decrement
 - `2024-02-29T22:00:19Z` — **Riley Brooks**: Split HR module into attendance and leave services across packages
 - `2024-02-29T22:20:25Z` — **Priya Nair**: chore: Upgrade Prisma and regenerate client
+- `2024-03-01T04:03:23Z` — **Jonah Blake**: security: Enforce tenant isolation on CRM list endpoints
