@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15308
-- when: 2024-03-01T10:29:12Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 15309
+- when: 2024-03-01T11:00:50Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix soft-deleted customers appearing in search behind feature flag
-- checksum: 3392815a976d2af2ea2e60af15180f101defb28cb4fb1c38cc74cec4654cd1d3
+- kind: security
+- message: security: Audit log permission grant/revoke events across packages
+- checksum: 4c2e0365e8b3dd28d0c08b745211a912938165b64c0c0bdab0103fa358185f43
