@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15310
-- when: 2024-03-01T11:20:15Z
+- commit_index: 15311
+- when: 2024-03-01T11:26:40Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Normalize list DTO mappers across modules
-- checksum: ab17c310cdcf5c1dbff736d0ce4e3e7a506b6cdcbec0989ea0c34ffd309933cd
+- kind: chore
+- message: chore: Update React Query defaults for stale times after incident review
+- checksum: a313190722adecea49482ec4b85677f0814fe502951dd158fcf5342bec01c742
