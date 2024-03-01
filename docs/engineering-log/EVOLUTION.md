@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15305 / 37897
+Progress: 15306 / 37897
 
-- `2024-02-28T14:31:46Z` — **Theo Martin**: Fix file upload MIME allowlist bypass across packages
 - `2024-02-28T15:23:57Z` — **Amira Hassan**: Fix attendance timezone boundary for multi-tenant path
 - `2024-02-28T15:59:24Z` — **Amira Hassan**: Normalize list DTO mappers across modules (#7268)
 - `2024-02-28T16:07:39Z` — **Noah Okonkwo**: Add employee profile linked to users
@@ -44,3 +43,4 @@ Progress: 15305 / 37897
 - `2024-03-01T09:23:43Z` — **Elena Rossi**: Add file attachment metadata model for multi-tenant path
 - `2024-03-01T09:40:43Z` — **Elena Rossi**: docs: Document CRM pipeline stage contracts for multi-tenant path
 - `2024-03-01T10:13:36Z` — **Jonah Blake**: Update API docs for project time entries
+- `2024-03-01T10:19:12Z` — **Noah Okonkwo**: feat: Add opportunity amount forecasting fields

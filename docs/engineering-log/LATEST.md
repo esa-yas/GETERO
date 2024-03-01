@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15305
-- when: 2024-03-01T10:13:36Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 15306
+- when: 2024-03-01T10:19:12Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: docs
-- message: Update API docs for project time entries
-- checksum: 3e834d3826c09d61960b16379eece9d0c5e10ff0122e2fed4ca69a2e8e8d21a7
+- kind: feat
+- message: feat: Add opportunity amount forecasting fields
+- checksum: 8b4872b35ca182c99001335554208eda441e43de91c935e16b3fb1090366e798
