@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15314
-- when: 2024-03-01T12:08:56Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 15315
+- when: 2024-03-01T12:21:20Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix CRM search pagination total count for multi-tenant path
-- checksum: f903797be66af0000c523f217e0325b2cb3de7eae9f2adc97f9a9f2b27ff6480
+- kind: feat
+- message: feat: Add skills taxonomy and employee skills
+- checksum: 0c145072f986b392fce6064f413ce442edd66671be48ce253709a8a3113cbee7
