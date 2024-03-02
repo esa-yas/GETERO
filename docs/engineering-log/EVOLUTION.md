@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15336 / 37897
+Progress: 15337 / 37897
 
-- `2024-03-01T04:03:23Z` — **Jonah Blake**: security: Enforce tenant isolation on CRM list endpoints
 - `2024-03-01T05:45:27Z` — **Hannah Lind**: Bump Fastify and security-related plugins after incident review
 - `2024-03-01T07:04:08Z` — **Hannah Lind**: feat: Add employee profile linked to users
 - `2024-03-01T09:09:36Z` — **Grace Osei**: fix: Fix CRM search pagination total count after incident review
@@ -44,3 +43,4 @@ Progress: 15336 / 37897
 - `2024-03-02T18:44:07Z` — **Theo Martin**: refactor: Reorganize Fastify plugin registration order in API gateway
 - `2024-03-02T18:55:21Z` — **Grace Osei**: test: Add leave approval workflow tests
 - `2024-03-02T19:56:18Z` — **Noah Okonkwo**: Add lesson progress tracking
+- `2024-03-02T21:57:59Z` — **Sofia Park**: Add sales pipeline and stage transitions

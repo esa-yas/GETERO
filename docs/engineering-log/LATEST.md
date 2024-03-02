@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15336
-- when: 2024-03-02T19:56:18Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 15337
+- when: 2024-03-02T21:57:59Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
 - kind: feat
-- message: Add lesson progress tracking
-- checksum: 24cd8f428edd37cc48d2709178a1893cbf97c7424a9d52c52008f7c536634e10
+- message: Add sales pipeline and stage transitions
+- checksum: 81d6965278bdc52666ef50e79083367904a783d752c519febc9f1640581668d5
