@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15335
-- when: 2024-03-02T18:55:21Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 15336
+- when: 2024-03-02T19:56:18Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add leave approval workflow tests
-- checksum: dd3fe3374157602b6bcdd157333ae4336bd25593caa3bd10fdeac81c8fde0238
+- kind: feat
+- message: Add lesson progress tracking
+- checksum: 24cd8f428edd37cc48d2709178a1893cbf97c7424a9d52c52008f7c536634e10
