@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15331
-- when: 2024-03-02T13:56:52Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 15332
+- when: 2024-03-02T17:06:40Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: security
-- message: Restrict role assignment to org admins for multi-tenant path
-- checksum: 8d51871123104e22c90b55b721780ca3c747c749aa3fddb4bf1f052febb8a794
+- kind: feat
+- message: Add certificate issuance records after incident review
+- checksum: 2885a8f1f6aca49024b32c2ab56b638764445480111b96980bcf85a6435caaa5
