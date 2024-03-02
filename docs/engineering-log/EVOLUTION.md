@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15324 / 37897
+Progress: 15325 / 37897
 
-- `2024-02-29T11:10:14Z` — **Ava Chen**: Add lesson progress tracking behind feature flag
 - `2024-02-29T11:14:51Z` — **Noah Okonkwo**: Add attendance clock-in/out endpoints across packages
 - `2024-02-29T12:00:17Z` — **Noah Okonkwo**: chore: Align ESLint rules across packages behind feature flag
 - `2024-02-29T13:00:36Z` — **Noah Okonkwo**: Add contract validation schema tests with better error codes
@@ -44,3 +43,4 @@ Progress: 15324 / 37897
 - `2024-03-01T19:24:24Z` — **Marcus Webb**: Fix exam attempt score rounding
 - `2024-03-01T20:11:17Z` — **Riley Brooks**: Add course enrollment integration coverage
 - `2024-03-01T23:46:54Z` — **Ava Chen**: feat: Add employment contract storage model
+- `2024-03-02T00:46:40Z` — **Riley Brooks**: fix: Fix course enrollment capacity race
