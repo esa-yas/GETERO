@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15332 / 37897
+Progress: 15333 / 37897
 
-- `2024-02-29T19:08:45Z` — **Ava Chen**: perf: Cache dashboard KPI partial aggregates
 - `2024-02-29T20:32:45Z` — **Riley Brooks**: Fix leave balance double-decrement
 - `2024-02-29T22:00:19Z` — **Riley Brooks**: Split HR module into attendance and leave services across packages
 - `2024-02-29T22:20:25Z` — **Priya Nair**: chore: Upgrade Prisma and regenerate client
@@ -44,3 +43,4 @@ Progress: 15332 / 37897
 - `2024-03-02T12:32:36Z` — **Diego Alvarez**: chore: Bump Fastify and security-related plugins for multi-tenant path
 - `2024-03-02T13:56:52Z` — **Marcus Webb**: Restrict role assignment to org admins for multi-tenant path
 - `2024-03-02T17:06:40Z` — **Kai Nakamura**: Add certificate issuance records after incident review
+- `2024-03-02T17:30:53Z` — **Kai Nakamura**: Refactor CRM repositories for tenant scoping with better error codes
