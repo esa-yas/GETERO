@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15338
-- when: 2024-03-03T01:19:22Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 15339
+- when: 2024-03-03T08:55:28Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Normalize list DTO mappers across modules with better error codes
-- checksum: 575747dff6ca2913ca24f50bbf5e0dc4ce9fd0d8bb187171e3ba0a8128abc2fc
+- kind: fix
+- message: fix: Fix WebSocket reconnect storm on mobile networks
+- checksum: 1cbe54d8aad1d1df22a18eb72a654b97ef704b066541083bc8bdc97fcb4de427
