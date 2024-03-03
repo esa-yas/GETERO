@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15349
-- when: 2024-03-03T18:23:58Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 15350
+- when: 2024-03-03T18:50:34Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
 - kind: fix
-- message: fix: Fix task assignee unique constraint clash across packages
-- checksum: 2bf70cdf47760f5c6f9648012249425e9afa48e3f199dba87d522f577dde5c98
+- message: Fix exam attempt score rounding with better error codes
+- checksum: 1543e5a75a327d766bf29fbe5e35fdce178a80aa3a5c0a83185f8f5b75aa6704
