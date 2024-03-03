@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15346
-- when: 2024-03-03T15:47:15Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 15347
+- when: 2024-03-03T16:35:56Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
 - kind: test
-- message: Add leave approval workflow tests behind feature flag
-- checksum: 325269cae133d72743ee22a8bc44a034bbbfe4de51ec8b2185c48297d33f5aae
+- message: test: Add leave approval workflow tests
+- checksum: 011eee7a4c590bf64d79a4a01383ea38b67533515dde01354c02cba7fc33c204
