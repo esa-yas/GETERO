@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15343 / 37897
+Progress: 15344 / 37897
 
-- `2024-03-01T09:40:43Z` — **Elena Rossi**: docs: Document CRM pipeline stage contracts for multi-tenant path
 - `2024-03-01T10:13:36Z` — **Jonah Blake**: Update API docs for project time entries
 - `2024-03-01T10:19:12Z` — **Noah Okonkwo**: feat: Add opportunity amount forecasting fields
 - `2024-03-01T10:23:50Z` — **Marcus Webb**: chore: Update React Query defaults for stale times behind feature flag
@@ -44,3 +43,4 @@ Progress: 15343 / 37897
 - `2024-03-03T09:22:56Z` — **Jonah Blake**: Add skills taxonomy and employee skills behind feature flag
 - `2024-03-03T10:02:27Z` — **Amira Hassan**: Upgrade Prisma and regenerate client with better error codes
 - `2024-03-03T10:15:55Z` — **Grace Osei**: fix: Fix file upload MIME allowlist bypass
+- `2024-03-03T11:34:34Z` — **Jonah Blake**: test: Add project kanban move regression tests with better error codes

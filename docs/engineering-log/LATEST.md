@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15343
-- when: 2024-03-03T10:15:55Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 15344
+- when: 2024-03-03T11:34:34Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix file upload MIME allowlist bypass
-- checksum: 05ac11d85b708b042759eae8a31e937aed61ee5a34dfc651deae7001e3efe6fd
+- kind: test
+- message: test: Add project kanban move regression tests with better error codes
+- checksum: ba3d0e7538e5e0b0637aa74aaca843c24b711a795e766e0997d1e41aee2c96f8
