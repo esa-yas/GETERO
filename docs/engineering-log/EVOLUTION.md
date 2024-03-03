@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15345 / 37897
+Progress: 15346 / 37897
 
-- `2024-03-01T10:19:12Z` — **Noah Okonkwo**: feat: Add opportunity amount forecasting fields
 - `2024-03-01T10:23:50Z` — **Marcus Webb**: chore: Update React Query defaults for stale times behind feature flag
 - `2024-03-01T10:29:12Z` — **Noah Okonkwo**: Fix soft-deleted customers appearing in search behind feature flag
 - `2024-03-01T11:00:50Z` — **Kai Nakamura**: security: Audit log permission grant/revoke events across packages
@@ -44,3 +43,4 @@ Progress: 15345 / 37897
 - `2024-03-03T10:15:55Z` — **Grace Osei**: fix: Fix file upload MIME allowlist bypass
 - `2024-03-03T11:34:34Z` — **Jonah Blake**: test: Add project kanban move regression tests with better error codes
 - `2024-03-03T15:21:37Z` — **Grace Osei**: Fix CRM search pagination total count
+- `2024-03-03T15:47:15Z` — **Kai Nakamura**: Add leave approval workflow tests behind feature flag

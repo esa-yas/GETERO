@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15345
-- when: 2024-03-03T15:21:37Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 15346
+- when: 2024-03-03T15:47:15Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix CRM search pagination total count
-- checksum: 617d5ba404966d532e2731ba7696336d553c39af55821aac9db810851386738e
+- kind: test
+- message: Add leave approval workflow tests behind feature flag
+- checksum: 325269cae133d72743ee22a8bc44a034bbbfe4de51ec8b2185c48297d33f5aae
