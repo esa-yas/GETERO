@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15348 / 37897
+Progress: 15349 / 37897
 
-- `2024-03-01T11:00:50Z` — **Kai Nakamura**: security: Audit log permission grant/revoke events across packages
 - `2024-03-01T11:20:15Z` — **Hannah Lind**: refactor: Normalize list DTO mappers across modules
 - `2024-03-01T11:26:40Z` — **Hannah Lind**: chore: Update React Query defaults for stale times after incident review
 - `2024-03-01T12:05:03Z` — **Diego Alvarez**: test: Expand CRM customer search unit tests for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 15348 / 37897
 - `2024-03-03T15:47:15Z` — **Kai Nakamura**: Add leave approval workflow tests behind feature flag
 - `2024-03-03T16:35:56Z` — **Sofia Park**: test: Add leave approval workflow tests
 - `2024-03-03T18:10:57Z` — **Theo Martin**: chore: Bump Fastify and security-related plugins after incident review
+- `2024-03-03T18:23:58Z` — **Jonah Blake**: fix: Fix task assignee unique constraint clash across packages
