@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15347
-- when: 2024-03-03T16:35:56Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 15348
+- when: 2024-03-03T18:10:57Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add leave approval workflow tests
-- checksum: 011eee7a4c590bf64d79a4a01383ea38b67533515dde01354c02cba7fc33c204
+- kind: chore
+- message: chore: Bump Fastify and security-related plugins after incident review
+- checksum: 61fa8d52ba91209e0d8fdc8a4daeb5b9de1b18df824af98955e40a1836408bd4
