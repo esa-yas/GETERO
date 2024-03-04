@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15378 / 37897
+Progress: 15379 / 37897
 
-- `2024-03-03T08:55:28Z` — **Grace Osei**: fix: Fix WebSocket reconnect storm on mobile networks
 - `2024-03-03T09:18:51Z` — **Grace Osei**: refactor: Extract project permission checks shared helper (#7340)
 - `2024-03-03T09:22:56Z` — **Jonah Blake**: Add skills taxonomy and employee skills behind feature flag
 - `2024-03-03T10:02:27Z` — **Amira Hassan**: Upgrade Prisma and regenerate client with better error codes
@@ -44,3 +43,4 @@ Progress: 15378 / 37897
 - `2024-03-04T17:05:34Z` — **Leo Petrov**: feat: Add employee profile linked to users with better error codes
 - `2024-03-04T17:07:28Z` — **Sofia Park**: Expand roadmap for education module epics in API gateway
 - `2024-03-04T18:51:45Z` — **Theo Martin**: Add performance review cycle entities behind feature flag
+- `2024-03-04T23:51:51Z` — **Marcus Webb**: test: Add leave approval workflow tests with better error codes

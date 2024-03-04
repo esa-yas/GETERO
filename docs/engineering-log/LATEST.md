@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15378
-- when: 2024-03-04T18:51:45Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 15379
+- when: 2024-03-04T23:51:51Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: feat
-- message: Add performance review cycle entities behind feature flag
-- checksum: aa664ec898f8e65242d3ae3b16424a336cb7d123f5fd0f29240a0cb220df4607
+- kind: test
+- message: test: Add leave approval workflow tests with better error codes
+- checksum: 7adfd5c40f0ea17f04876b138e2868df7ca3c0ef01a4c40a011016864deff54c
