@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15350
-- when: 2024-03-03T18:50:34Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 15351
+- when: 2024-03-04T00:34:50Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix exam attempt score rounding with better error codes
-- checksum: 1543e5a75a327d766bf29fbe5e35fdce178a80aa3a5c0a83185f8f5b75aa6704
+- kind: test
+- message: Add leave approval workflow tests
+- checksum: 9b46a0d8f5b52268b1cd2333d02ea1b241279d18f88716c8e48eb8d07cd24561
