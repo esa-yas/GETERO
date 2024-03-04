@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15361
-- when: 2024-03-04T08:08:04Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 15362
+- when: 2024-03-04T08:10:09Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
 - kind: feat
-- message: Add LMS course and lesson schema in API gateway
-- checksum: 16e6e5c2f4fa9f3b07c653c6fc3a2ef058aebe1c980be5ca8668f707cff7fc5d
+- message: feat: Add file attachment metadata model
+- checksum: 638bd2778601d107ed33713f2916b8282642e7460b9b6820f4036cea7c8485e8
