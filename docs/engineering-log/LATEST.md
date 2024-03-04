@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15375
-- when: 2024-03-04T16:56:23Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 15376
+- when: 2024-03-04T17:05:34Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add lesson progress tracking behind feature flag
-- checksum: d85b1c3d2ebaf0763080f38648f9a72fb517eb273aefee85f0020e76811ef870
+- message: feat: Add employee profile linked to users with better error codes
+- checksum: f05d58f195eb071c9075c263be20c012cc883e12321da7cc6a08521190a28308

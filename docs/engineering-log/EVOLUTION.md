@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15375 / 37897
+Progress: 15376 / 37897
 
-- `2024-03-02T19:56:18Z` — **Noah Okonkwo**: Add lesson progress tracking
 - `2024-03-02T21:57:59Z` — **Sofia Park**: Add sales pipeline and stage transitions
 - `2024-03-03T01:19:22Z` — **Jonah Blake**: refactor: Normalize list DTO mappers across modules with better error codes
 - `2024-03-03T08:55:28Z` — **Grace Osei**: fix: Fix WebSocket reconnect storm on mobile networks
@@ -44,3 +43,4 @@ Progress: 15375 / 37897
 - `2024-03-04T16:06:35Z` — **Diego Alvarez**: chore: Upgrade Prisma and regenerate client behind feature flag
 - `2024-03-04T16:46:04Z` — **Diego Alvarez**: test: Add integration tests for lead conversion with better error codes
 - `2024-03-04T16:56:23Z` — **Ava Chen**: feat: Add lesson progress tracking behind feature flag
+- `2024-03-04T17:05:34Z` — **Leo Petrov**: feat: Add employee profile linked to users with better error codes
