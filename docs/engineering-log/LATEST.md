@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15374
-- when: 2024-03-04T16:46:04Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 15375
+- when: 2024-03-04T16:56:23Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add integration tests for lead conversion with better error codes
-- checksum: 1d3a54877c65720c7f581d2a7c1d784f812ee5c2a18e9d2db2cc02836aadaa0f
+- kind: feat
+- message: feat: Add lesson progress tracking behind feature flag
+- checksum: d85b1c3d2ebaf0763080f38648f9a72fb517eb273aefee85f0020e76811ef870
