@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15355
-- when: 2024-03-04T07:01:26Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 15356
+- when: 2024-03-04T07:02:11Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: feat
-- message: Add opportunity amount forecasting fields
-- checksum: 1ccbad93d5116e54f7750ae567a5b145909fbf15418b19940c102cf6b3832295
+- kind: security
+- message: security: Audit log permission grant/revoke events
+- checksum: 2e06ccd4ff92c101f35bd5c21b1cfe66121f6be17cbcafccf3a9127ee345028b
