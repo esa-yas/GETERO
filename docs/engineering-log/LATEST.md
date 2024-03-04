@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15368
-- when: 2024-03-04T11:37:07Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 15369
+- when: 2024-03-04T11:44:41Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Bump Fastify and security-related plugins
-- checksum: fdbad7c301180d07327de426b7c3542f2c3607929be949b0ec13b2851be64206
+- kind: refactor
+- message: Refactor CRM repositories for tenant scoping
+- checksum: 35187ba009df03e8b86ba1fb40e46b9beecc1ab158f85e0fff91cc2462456ceb
