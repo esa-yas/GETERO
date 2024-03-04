@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15370
-- when: 2024-03-04T11:48:37Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 15371
+- when: 2024-03-04T13:39:13Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: refactor
-- message: Split HR module into attendance and leave services after incident review
-- checksum: b3a6a6e513e7a2a83fe5c3d07ad93d6feb276f63c68ac04c172a01c602d86c05
+- kind: test
+- message: Expand CRM customer search unit tests for multi-tenant path
+- checksum: 12d0693f9018627ff8e84ecb0ba2eedef2caf52f3237ab261bc053b8127c97d5
