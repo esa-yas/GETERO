@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15364
-- when: 2024-03-04T09:30:09Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 15365
+- when: 2024-03-04T09:47:25Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix soft-deleted customers appearing in search with better error codes
-- checksum: 1ed5cc64b2464331bf7de88208d1ed849bc9b36d660af2d7a51b3fd210df9340
+- kind: security
+- message: Audit log permission grant/revoke events
+- checksum: 6e5ef01b2ae8949d523fbe9cac378727e88eb36b5e73c864a3a0e7d380f93430
