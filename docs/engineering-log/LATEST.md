@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15358
-- when: 2024-03-04T07:39:02Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 15359
+- when: 2024-03-04T07:42:50Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Refactor CRM repositories for tenant scoping with better error codes
-- checksum: 269927ca535a10dcab83b4a6dfe6c58df121dc4e073d96ff6cb5301dcf0179d1
+- kind: fix
+- message: fix: Fix soft-deleted customers appearing in search across packages
+- checksum: 9b169154bb281f22be936274130380050053397bc2ff16697f4efec83295d8d2

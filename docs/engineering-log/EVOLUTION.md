@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15358 / 37897
+Progress: 15359 / 37897
 
-- `2024-03-01T17:19:19Z` — **Amira Hassan**: test: Add integration tests for lead conversion
 - `2024-03-01T17:34:20Z` — **Riley Brooks**: chore: Refresh seed data for demo organization after incident review
 - `2024-03-01T18:24:35Z` — **Diego Alvarez**: Align ESLint rules across packages
 - `2024-03-01T19:24:24Z` — **Marcus Webb**: Fix exam attempt score rounding
@@ -44,3 +43,4 @@ Progress: 15358 / 37897
 - `2024-03-04T07:02:11Z` — **Grace Osei**: security: Audit log permission grant/revoke events
 - `2024-03-04T07:37:47Z` — **Ava Chen**: Add assignment submission flow
 - `2024-03-04T07:39:02Z` — **Diego Alvarez**: refactor: Refactor CRM repositories for tenant scoping with better error codes
+- `2024-03-04T07:42:50Z` — **Kai Nakamura**: fix: Fix soft-deleted customers appearing in search across packages
