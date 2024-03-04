@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15365
-- when: 2024-03-04T09:47:25Z
+- commit_index: 15366
+- when: 2024-03-04T10:29:26Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: security
-- message: Audit log permission grant/revoke events
-- checksum: 6e5ef01b2ae8949d523fbe9cac378727e88eb36b5e73c864a3a0e7d380f93430
+- kind: perf
+- message: perf: Cache dashboard KPI partial aggregates after incident review
+- checksum: 3c538f4ac99ac7c637c6662a5559320ae738883fa34010f7c8266a2768456d8a
