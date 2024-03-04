@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15376
-- when: 2024-03-04T17:05:34Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 15377
+- when: 2024-03-04T17:07:28Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add employee profile linked to users with better error codes
-- checksum: f05d58f195eb071c9075c263be20c012cc883e12321da7cc6a08521190a28308
+- kind: docs
+- message: Expand roadmap for education module epics in API gateway
+- checksum: 94d63a072aef8a45dd4af25d1ec3c93de8f72f7c3ba37841ecda4a9f151e788d
