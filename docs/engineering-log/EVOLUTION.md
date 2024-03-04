@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15363 / 37897
+Progress: 15364 / 37897
 
-- `2024-03-01T23:46:54Z` — **Ava Chen**: feat: Add employment contract storage model
 - `2024-03-02T00:46:40Z` — **Riley Brooks**: fix: Fix course enrollment capacity race
 - `2024-03-02T06:43:50Z` — **Noah Okonkwo**: test: Add project kanban move regression tests
 - `2024-03-02T08:06:33Z` — **Jonah Blake**: Add milestone tracking for projects (#7327)
@@ -44,3 +43,4 @@ Progress: 15363 / 37897
 - `2024-03-04T08:08:04Z` — **Priya Nair**: Add LMS course and lesson schema in API gateway
 - `2024-03-04T08:10:09Z` — **Riley Brooks**: feat: Add file attachment metadata model
 - `2024-03-04T08:34:39Z` — **Ava Chen**: Add employee profile linked to users after incident review
+- `2024-03-04T09:30:09Z` — **Riley Brooks**: Fix soft-deleted customers appearing in search with better error codes
