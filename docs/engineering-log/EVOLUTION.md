@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15369 / 37897
+Progress: 15370 / 37897
 
-- `2024-03-02T12:32:36Z` — **Diego Alvarez**: chore: Bump Fastify and security-related plugins for multi-tenant path
 - `2024-03-02T13:56:52Z` — **Marcus Webb**: Restrict role assignment to org admins for multi-tenant path
 - `2024-03-02T17:06:40Z` — **Kai Nakamura**: Add certificate issuance records after incident review
 - `2024-03-02T17:30:53Z` — **Kai Nakamura**: Refactor CRM repositories for tenant scoping with better error codes
@@ -44,3 +43,4 @@ Progress: 15369 / 37897
 - `2024-03-04T11:20:31Z` — **Kai Nakamura**: Fix sprint date validation when overlapping for multi-tenant path
 - `2024-03-04T11:37:07Z` — **Riley Brooks**: chore: Bump Fastify and security-related plugins
 - `2024-03-04T11:44:41Z` — **Leo Petrov**: Refactor CRM repositories for tenant scoping
+- `2024-03-04T11:48:37Z` — **Jonah Blake**: Split HR module into attendance and leave services after incident review
