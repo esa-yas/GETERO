@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15360
-- when: 2024-03-04T07:43:32Z
+- commit_index: 15361
+- when: 2024-03-04T08:08:04Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: security
-- message: Add signed URL pattern for file downloads in API gateway
-- checksum: bb0b099e04f71bfcf4eb8d1aedf4aaebf418408c04e2a852b12bfb61db051530
+- kind: feat
+- message: Add LMS course and lesson schema in API gateway
+- checksum: 16e6e5c2f4fa9f3b07c653c6fc3a2ef058aebe1c980be5ca8668f707cff7fc5d
