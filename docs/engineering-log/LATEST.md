@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15359
-- when: 2024-03-04T07:42:50Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 15360
+- when: 2024-03-04T07:43:32Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix soft-deleted customers appearing in search across packages
-- checksum: 9b169154bb281f22be936274130380050053397bc2ff16697f4efec83295d8d2
+- kind: security
+- message: Add signed URL pattern for file downloads in API gateway
+- checksum: bb0b099e04f71bfcf4eb8d1aedf4aaebf418408c04e2a852b12bfb61db051530

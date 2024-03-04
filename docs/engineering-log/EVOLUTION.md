@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15359 / 37897
+Progress: 15360 / 37897
 
-- `2024-03-01T17:34:20Z` — **Riley Brooks**: chore: Refresh seed data for demo organization after incident review
 - `2024-03-01T18:24:35Z` — **Diego Alvarez**: Align ESLint rules across packages
 - `2024-03-01T19:24:24Z` — **Marcus Webb**: Fix exam attempt score rounding
 - `2024-03-01T20:11:17Z` — **Riley Brooks**: Add course enrollment integration coverage
@@ -44,3 +43,4 @@ Progress: 15359 / 37897
 - `2024-03-04T07:37:47Z` — **Ava Chen**: Add assignment submission flow
 - `2024-03-04T07:39:02Z` — **Diego Alvarez**: refactor: Refactor CRM repositories for tenant scoping with better error codes
 - `2024-03-04T07:42:50Z` — **Kai Nakamura**: fix: Fix soft-deleted customers appearing in search across packages
+- `2024-03-04T07:43:32Z` — **Priya Nair**: Add signed URL pattern for file downloads in API gateway
