@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15354
-- when: 2024-03-04T06:46:27Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 15355
+- when: 2024-03-04T07:01:26Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Refresh seed data for demo organization after incident review
-- checksum: 37bb9bd2bc26c64e00a01145d10c4ce423cce2f1c195239d5b0bb3dddb3263d2
+- kind: feat
+- message: Add opportunity amount forecasting fields
+- checksum: 1ccbad93d5116e54f7750ae567a5b145909fbf15418b19940c102cf6b3832295

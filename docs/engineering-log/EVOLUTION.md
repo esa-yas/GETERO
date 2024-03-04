@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15354 / 37897
+Progress: 15355 / 37897
 
-- `2024-03-01T12:21:20Z` — **Priya Nair**: feat: Add skills taxonomy and employee skills
 - `2024-03-01T14:28:19Z` — **Theo Martin**: refactor: Split HR module into attendance and leave services with better error codes
 - `2024-03-01T14:56:47Z` — **Kai Nakamura**: feat: Add project and task domain models
 - `2024-03-01T15:20:21Z` — **Jonah Blake**: Normalize list DTO mappers across modules for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 15354 / 37897
 - `2024-03-04T02:33:06Z` — **Amira Hassan**: Add leave approval workflow tests
 - `2024-03-04T06:19:11Z` — **Ava Chen**: Document CRM pipeline stage contracts (#7353)
 - `2024-03-04T06:46:27Z` — **Ava Chen**: chore: Refresh seed data for demo organization after incident review
+- `2024-03-04T07:01:26Z` — **Kai Nakamura**: Add opportunity amount forecasting fields
