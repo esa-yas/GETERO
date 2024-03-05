@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15400 / 37897
+Progress: 15401 / 37897
 
-- `2024-03-04T08:08:04Z` — **Priya Nair**: Add LMS course and lesson schema in API gateway
 - `2024-03-04T08:10:09Z` — **Riley Brooks**: feat: Add file attachment metadata model
 - `2024-03-04T08:34:39Z` — **Ava Chen**: Add employee profile linked to users after incident review
 - `2024-03-04T09:30:09Z` — **Riley Brooks**: Fix soft-deleted customers appearing in search with better error codes
@@ -44,3 +43,4 @@ Progress: 15400 / 37897
 - `2024-03-05T14:53:55Z` — **Diego Alvarez**: fix: Fix exam attempt score rounding after incident review
 - `2024-03-05T15:08:27Z` — **Theo Martin**: feat: Add instructor dashboard aggregate queries (#7399)
 - `2024-03-05T15:32:14Z` — **Jonah Blake**: fix: Fix race condition in notification queue for multi-tenant path
+- `2024-03-05T16:31:48Z` — **Kai Nakamura**: Extract project permission checks shared helper
