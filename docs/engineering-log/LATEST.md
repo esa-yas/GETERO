@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15396
-- when: 2024-03-05T14:42:56Z
+- commit_index: 15397
+- when: 2024-03-05T14:48:16Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: feat
-- message: Add customer communication history notes behind feature flag
-- checksum: a0ff49b323787384ab78183b73467e8d94774725afe14c3e27c0d4ced172c4b1
+- kind: chore
+- message: Refresh seed data for demo organization
+- checksum: 7cc265c47537407bf86c819d4e2a2a68bf57a1590b01f89041a536663be74a76
