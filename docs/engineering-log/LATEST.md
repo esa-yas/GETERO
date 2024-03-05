@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15399
-- when: 2024-03-05T15:08:27Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 15400
+- when: 2024-03-05T15:32:14Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add instructor dashboard aggregate queries (#7399)
-- checksum: 5c741b4d2cb79e62559c679545e0d9897c5999dd7fbbd3ac25f925f02e3f01fe
+- kind: fix
+- message: fix: Fix race condition in notification queue for multi-tenant path
+- checksum: 96196912b38deec96b70fd549123a200da3d48642bd300c2075c51a4f62dc894
