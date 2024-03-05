@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15386 / 37897
+Progress: 15387 / 37897
 
-- `2024-03-03T16:35:56Z` — **Sofia Park**: test: Add leave approval workflow tests
 - `2024-03-03T18:10:57Z` — **Theo Martin**: chore: Bump Fastify and security-related plugins after incident review
 - `2024-03-03T18:23:58Z` — **Jonah Blake**: fix: Fix task assignee unique constraint clash across packages
 - `2024-03-03T18:50:34Z` — **Noah Okonkwo**: Fix exam attempt score rounding with better error codes
@@ -44,3 +43,4 @@ Progress: 15386 / 37897
 - `2024-03-05T06:09:46Z` — **Ava Chen**: test: Add course enrollment integration coverage
 - `2024-03-05T06:49:32Z` — **Diego Alvarez**: Add milestone tracking for projects in API gateway
 - `2024-03-05T07:18:17Z` — **Kai Nakamura**: test: Add leave approval workflow tests
+- `2024-03-05T07:29:08Z` — **Kai Nakamura**: Restrict role assignment to org admins for multi-tenant path

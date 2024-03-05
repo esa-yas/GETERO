@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15386
-- when: 2024-03-05T07:18:17Z
+- commit_index: 15387
+- when: 2024-03-05T07:29:08Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add leave approval workflow tests
-- checksum: 9b5845cf424d1ddbf65b3a7f4b704a7516a4d28bca6f0338eb24e3e38c67ae0f
+- kind: security
+- message: Restrict role assignment to org admins for multi-tenant path
+- checksum: 574b3c69fd36b0e12bcd651b5b95154748c0cacd3dfef890dc5e20caf7bfe38a
