@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15403
-- when: 2024-03-05T17:06:41Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 15404
+- when: 2024-03-05T17:19:54Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: docs
-- message: Expand roadmap for education module epics after incident review
-- checksum: bec79c8deccd801a7d06986c8d5049f97d87263dd2b1c8fd608366aafba4b84d
+- kind: feat
+- message: Add project and task domain models behind feature flag
+- checksum: 79d0bb9db11cd3c0adffa991258f79795327b5c73cc44be8bd0ddab3775f98a3

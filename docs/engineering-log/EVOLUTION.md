@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15403 / 37897
+Progress: 15404 / 37897
 
-- `2024-03-04T09:30:09Z` — **Riley Brooks**: Fix soft-deleted customers appearing in search with better error codes
 - `2024-03-04T09:47:25Z` — **Leo Petrov**: Audit log permission grant/revoke events
 - `2024-03-04T10:29:26Z` — **Leo Petrov**: perf: Cache dashboard KPI partial aggregates after incident review
 - `2024-03-04T11:20:31Z` — **Kai Nakamura**: Fix sprint date validation when overlapping for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 15403 / 37897
 - `2024-03-05T16:31:48Z` — **Kai Nakamura**: Extract project permission checks shared helper
 - `2024-03-05T16:58:27Z` — **Theo Martin**: chore: Upgrade Prisma and regenerate client
 - `2024-03-05T17:06:41Z` — **Diego Alvarez**: Expand roadmap for education module epics after incident review
+- `2024-03-05T17:19:54Z` — **Sofia Park**: Add project and task domain models behind feature flag
