@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15393
-- when: 2024-03-05T13:20:16Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 15394
+- when: 2024-03-05T13:55:37Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: feat
-- message: Add customer communication history notes behind feature flag
-- checksum: 30a1fda0e50eae21b7eda52b232a47ff156e9b80537a23d0678a588812e8a810
+- kind: security
+- message: security: Restrict role assignment to org admins with better error codes
+- checksum: 37dc4741493dee11288eef569a681919b085f56d85f1b856c54a8512f94ee1e2
