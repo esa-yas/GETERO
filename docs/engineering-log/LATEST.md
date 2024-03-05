@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15397
-- when: 2024-03-05T14:48:16Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 15398
+- when: 2024-03-05T14:53:55Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: chore
-- message: Refresh seed data for demo organization
-- checksum: 7cc265c47537407bf86c819d4e2a2a68bf57a1590b01f89041a536663be74a76
+- kind: fix
+- message: fix: Fix exam attempt score rounding after incident review
+- checksum: e3cab6e08288cd8374d48179ad3a929cc1d9790ae854526ca6319449d55f4d87
