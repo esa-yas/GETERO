@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15385
-- when: 2024-03-05T06:49:32Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 15386
+- when: 2024-03-05T07:18:17Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: feat
-- message: Add milestone tracking for projects in API gateway
-- checksum: 4af19e14e48a8c25b1ea90f623b2e58e396c8a3f10a23914ba65676bd4cea1b8
+- kind: test
+- message: test: Add leave approval workflow tests
+- checksum: 9b5845cf424d1ddbf65b3a7f4b704a7516a4d28bca6f0338eb24e3e38c67ae0f
