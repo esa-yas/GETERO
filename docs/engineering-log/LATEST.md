@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15405
-- when: 2024-03-05T17:20:45Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 15406
+- when: 2024-03-05T18:37:07Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
 - kind: refactor
-- message: refactor: Reorganize Fastify plugin registration order
-- checksum: 72fb9b7428083e47ba16bde74832f68a4e1c6d61b14aaa3d82f5074c86c8dab9
+- message: refactor: Normalize list DTO mappers across modules after incident review
+- checksum: 654e11a6feeee3b8d97becda501cace6465e37dc9f3ae4cf972964090dbc90c6
