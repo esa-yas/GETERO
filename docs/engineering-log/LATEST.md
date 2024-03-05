@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15398
-- when: 2024-03-05T14:53:55Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 15399
+- when: 2024-03-05T15:08:27Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix exam attempt score rounding after incident review
-- checksum: e3cab6e08288cd8374d48179ad3a929cc1d9790ae854526ca6319449d55f4d87
+- kind: feat
+- message: feat: Add instructor dashboard aggregate queries (#7399)
+- checksum: 5c741b4d2cb79e62559c679545e0d9897c5999dd7fbbd3ac25f925f02e3f01fe
