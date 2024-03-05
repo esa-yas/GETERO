@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15380 / 37897
+Progress: 15381 / 37897
 
-- `2024-03-03T09:22:56Z` — **Jonah Blake**: Add skills taxonomy and employee skills behind feature flag
 - `2024-03-03T10:02:27Z` — **Amira Hassan**: Upgrade Prisma and regenerate client with better error codes
 - `2024-03-03T10:15:55Z` — **Grace Osei**: fix: Fix file upload MIME allowlist bypass
 - `2024-03-03T11:34:34Z` — **Jonah Blake**: test: Add project kanban move regression tests with better error codes
@@ -44,3 +43,4 @@ Progress: 15380 / 37897
 - `2024-03-04T18:51:45Z` — **Theo Martin**: Add performance review cycle entities behind feature flag
 - `2024-03-04T23:51:51Z` — **Marcus Webb**: test: Add leave approval workflow tests with better error codes
 - `2024-03-05T02:06:50Z` — **Hannah Lind**: feat: Add milestone tracking for projects
+- `2024-03-05T02:08:20Z` — **Theo Martin**: feat: Add learning path composition behind feature flag

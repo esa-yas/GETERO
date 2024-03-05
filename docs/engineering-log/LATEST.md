@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15380
-- when: 2024-03-05T02:06:50Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 15381
+- when: 2024-03-05T02:08:20Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add milestone tracking for projects
-- checksum: 0cc9edc8deed7a62ac6bf6a8926c3582a6b35727c1ac8ef5688412da29d76118
+- message: feat: Add learning path composition behind feature flag
+- checksum: c03e0d36e6be4d8262b7f60c75d67a14a4664c0452fda8d83807527ff2ca59c3
