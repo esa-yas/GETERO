@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15394
-- when: 2024-03-05T13:55:37Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 15395
+- when: 2024-03-05T14:30:30Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: security
-- message: security: Restrict role assignment to org admins with better error codes
-- checksum: 37dc4741493dee11288eef569a681919b085f56d85f1b856c54a8512f94ee1e2
+- kind: fix
+- message: Fix CRM search pagination total count
+- checksum: 586e1f37eda9382d53b44cf97658f41206f5cc17c3a0efe91f34f716557bc4e3
