@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15391
-- when: 2024-03-05T11:24:14Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 15392
+- when: 2024-03-05T11:36:00Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: chore
-- message: Align ESLint rules across packages
-- checksum: f07219171a63c9d88e5eaa54565b470d7ea015fe9996fe4a3529d9d3a4616f44
+- kind: feat
+- message: Add opportunity amount forecasting fields behind feature flag
+- checksum: dd482dab7e89e6b1ba18a093defa9f693de32acbb544270761e604cad27e0167
