@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15411 / 37897
+Progress: 15412 / 37897
 
-- `2024-03-04T16:00:28Z` — **Theo Martin**: Bump Fastify and security-related plugins in API gateway
 - `2024-03-04T16:06:35Z` — **Diego Alvarez**: chore: Upgrade Prisma and regenerate client behind feature flag
 - `2024-03-04T16:46:04Z` — **Diego Alvarez**: test: Add integration tests for lead conversion with better error codes
 - `2024-03-04T16:56:23Z` — **Ava Chen**: feat: Add lesson progress tracking behind feature flag
@@ -44,3 +43,4 @@ Progress: 15411 / 37897
 - `2024-03-05T20:33:18Z` — **Ava Chen**: Expand CRM customer search unit tests
 - `2024-03-05T21:12:22Z` — **Leo Petrov**: refactor: Simplify LMS progress calculation pipeline across packages
 - `2024-03-05T23:22:28Z` — **Amira Hassan**: Add project and task domain models after incident review
+- `2024-03-05T23:22:50Z` — **Ava Chen**: docs: Document LMS certificate generation rules (#7412)
