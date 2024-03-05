@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15395
-- when: 2024-03-05T14:30:30Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 15396
+- when: 2024-03-05T14:42:56Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix CRM search pagination total count
-- checksum: 586e1f37eda9382d53b44cf97658f41206f5cc17c3a0efe91f34f716557bc4e3
+- kind: feat
+- message: Add customer communication history notes behind feature flag
+- checksum: a0ff49b323787384ab78183b73467e8d94774725afe14c3e27c0d4ced172c4b1
