@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15415
-- when: 2024-03-06T07:15:31Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 15416
+- when: 2024-03-06T07:33:12Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
 - kind: fix
-- message: Fix leave balance double-decrement across packages
-- checksum: db7e1903472e7c0c495e0f026c6d35ca30e10db0130f849bec42dc238dbbc1ee
+- message: Fix leave balance double-decrement behind feature flag
+- checksum: 69c794a1643141532133d057ffb5a58319389d15432d5c4fbc7c9793a19a868d
