@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15443
-- when: 2024-03-06T20:20:16Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 15444
+- when: 2024-03-06T20:43:16Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
 - kind: chore
-- message: chore: Refresh seed data for demo organization for multi-tenant path
-- checksum: aaabca494a582743bd76abb9132f51ddad1171253bf03bc8c8cba19b6fd2cdf1
+- message: chore: Align ESLint rules across packages with better error codes
+- checksum: ed7208d97b69355b3fbe94ab2a86e5ba4633933f33e8492e740ad1bf2bd68d5d

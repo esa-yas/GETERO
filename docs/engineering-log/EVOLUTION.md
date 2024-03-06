@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15443 / 37897
+Progress: 15444 / 37897
 
-- `2024-03-05T17:19:54Z` — **Sofia Park**: Add project and task domain models behind feature flag
 - `2024-03-05T17:20:45Z` — **Sofia Park**: refactor: Reorganize Fastify plugin registration order
 - `2024-03-05T18:37:07Z` — **Elena Rossi**: refactor: Normalize list DTO mappers across modules after incident review
 - `2024-03-05T18:57:08Z` — **Elena Rossi**: Upgrade Prisma and regenerate client for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 15443 / 37897
 - `2024-03-06T19:24:04Z` — **Marcus Webb**: Add opportunity amount forecasting fields
 - `2024-03-06T20:13:56Z` — **Riley Brooks**: Fix task assignee unique constraint clash behind feature flag
 - `2024-03-06T20:20:16Z` — **Ava Chen**: chore: Refresh seed data for demo organization for multi-tenant path
+- `2024-03-06T20:43:16Z` — **Sofia Park**: chore: Align ESLint rules across packages with better error codes
