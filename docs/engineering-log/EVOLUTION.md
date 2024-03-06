@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15414 / 37897
+Progress: 15415 / 37897
 
-- `2024-03-04T16:56:23Z` — **Ava Chen**: feat: Add lesson progress tracking behind feature flag
 - `2024-03-04T17:05:34Z` — **Leo Petrov**: feat: Add employee profile linked to users with better error codes
 - `2024-03-04T17:07:28Z` — **Sofia Park**: Expand roadmap for education module epics in API gateway
 - `2024-03-04T18:51:45Z` — **Theo Martin**: Add performance review cycle entities behind feature flag
@@ -44,3 +43,4 @@ Progress: 15414 / 37897
 - `2024-03-05T23:22:50Z` — **Ava Chen**: docs: Document LMS certificate generation rules (#7412)
 - `2024-03-06T00:43:57Z` — **Sofia Park**: Add lesson progress tracking (#7413)
 - `2024-03-06T01:17:15Z` — **Ava Chen**: refactor: Reorganize Fastify plugin registration order
+- `2024-03-06T07:15:31Z` — **Ava Chen**: Fix leave balance double-decrement across packages
