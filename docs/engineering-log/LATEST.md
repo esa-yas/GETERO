@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15439
-- when: 2024-03-06T18:26:41Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 15440
+- when: 2024-03-06T18:28:10Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: docs
-- message: Add HR leave policy configuration guide for multi-tenant path
-- checksum: 93c4857ebbcb35301e2f974eaa9ac8cade7dfe713b0dedc7f0fc4dee0215eeb0
+- kind: feat
+- message: feat: Add task comments and mentions (#7440)
+- checksum: 6a03b22c76a40ab63d831188691b97f0ae9b978bd569c46298f7d982e029eaad

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15439 / 37897
+Progress: 15440 / 37897
 
-- `2024-03-05T15:32:14Z` — **Jonah Blake**: fix: Fix race condition in notification queue for multi-tenant path
 - `2024-03-05T16:31:48Z` — **Kai Nakamura**: Extract project permission checks shared helper
 - `2024-03-05T16:58:27Z` — **Theo Martin**: chore: Upgrade Prisma and regenerate client
 - `2024-03-05T17:06:41Z` — **Diego Alvarez**: Expand roadmap for education module epics after incident review
@@ -44,3 +43,4 @@ Progress: 15439 / 37897
 - `2024-03-06T17:07:07Z` — **Sofia Park**: Refactor CRM repositories for tenant scoping after incident review
 - `2024-03-06T17:21:10Z` — **Grace Osei**: Fix soft-deleted customers appearing in search after incident review
 - `2024-03-06T18:26:41Z` — **Hannah Lind**: Add HR leave policy configuration guide for multi-tenant path
+- `2024-03-06T18:28:10Z` — **Priya Nair**: feat: Add task comments and mentions (#7440)
