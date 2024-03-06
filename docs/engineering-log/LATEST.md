@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15427
-- when: 2024-03-06T12:21:57Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 15428
+- when: 2024-03-06T12:45:19Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: test
-- message: test: Expand CRM customer search unit tests for multi-tenant path
-- checksum: ccbf692c43bae4d85d37e233a24d749102089e32e276ef34c1a30a265f94c15c
+- kind: security
+- message: security: Audit log permission grant/revoke events
+- checksum: a5735c8f86f05ebabdf6f6293e4ceff2f4bac4cc631e27e60777608e42330f06
