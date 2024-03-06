@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15421
-- when: 2024-03-06T09:53:37Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 15422
+- when: 2024-03-06T10:02:50Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
 - kind: chore
-- message: chore: Align ESLint rules across packages across packages
-- checksum: 1998467f313f43ad784911b8b046b9f6dfc73d97528742e3a4b058451b1e8bb3
+- message: chore: Update React Query defaults for stale times
+- checksum: 26772b08d8f35306799da24a47f9f5c1f167868558de37520f9c3db2433c799a
