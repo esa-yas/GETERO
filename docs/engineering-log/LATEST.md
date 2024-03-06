@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15444
-- when: 2024-03-06T20:43:16Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 15445
+- when: 2024-03-06T21:56:45Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Align ESLint rules across packages with better error codes
-- checksum: ed7208d97b69355b3fbe94ab2a86e5ba4633933f33e8492e740ad1bf2bd68d5d
+- kind: fix
+- message: Fix file upload MIME allowlist bypass behind feature flag
+- checksum: 6940af020b5bde134b0f08ba3bdfd39e138c18443711a3eb59766da9d5d98213
