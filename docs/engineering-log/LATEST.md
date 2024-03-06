@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15426
-- when: 2024-03-06T12:20:36Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 15427
+- when: 2024-03-06T12:21:57Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add certificate issuance records
-- checksum: 08ca58369d13c48bea64219007056082a6981cca3197f482ceafd16c2f7d9509
+- kind: test
+- message: test: Expand CRM customer search unit tests for multi-tenant path
+- checksum: ccbf692c43bae4d85d37e233a24d749102089e32e276ef34c1a30a265f94c15c
