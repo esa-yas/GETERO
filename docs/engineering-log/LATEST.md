@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15436
-- when: 2024-03-06T16:02:47Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 15437
+- when: 2024-03-06T17:07:07Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: security
-- message: security: Audit log permission grant/revoke events
-- checksum: a919864d8868f9a614143bfadac7f9247aabcb89fdd3e7ff694eac23119e444a
+- kind: refactor
+- message: Refactor CRM repositories for tenant scoping after incident review
+- checksum: be74b244398336bf990f12e624ac32524b7b777349fc1226f88713d04839e437
