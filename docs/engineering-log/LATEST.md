@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15423
-- when: 2024-03-06T10:22:22Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 15424
+- when: 2024-03-06T10:27:37Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: refactor
-- message: Split HR module into attendance and leave services
-- checksum: c742a4ba57c6862805c5b5fc5125021b7e831aa1528a1371c14b53811faa0975
+- kind: feat
+- message: feat: Add Kanban column configuration per project
+- checksum: aed4c4e52ff56109a13386dfc508239f2f97096e46327d4d54083daa88d43e4f
