@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15416 / 37897
+Progress: 15417 / 37897
 
-- `2024-03-04T17:07:28Z` — **Sofia Park**: Expand roadmap for education module epics in API gateway
 - `2024-03-04T18:51:45Z` — **Theo Martin**: Add performance review cycle entities behind feature flag
 - `2024-03-04T23:51:51Z` — **Marcus Webb**: test: Add leave approval workflow tests with better error codes
 - `2024-03-05T02:06:50Z` — **Hannah Lind**: feat: Add milestone tracking for projects
@@ -44,3 +43,4 @@ Progress: 15416 / 37897
 - `2024-03-06T01:17:15Z` — **Ava Chen**: refactor: Reorganize Fastify plugin registration order
 - `2024-03-06T07:15:31Z` — **Ava Chen**: Fix leave balance double-decrement across packages
 - `2024-03-06T07:33:12Z` — **Riley Brooks**: Fix leave balance double-decrement behind feature flag
+- `2024-03-06T08:01:06Z` — **Sofia Park**: Add performance review cycle entities

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15416
-- when: 2024-03-06T07:33:12Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 15417
+- when: 2024-03-06T08:01:06Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix leave balance double-decrement behind feature flag
-- checksum: 69c794a1643141532133d057ffb5a58319389d15432d5c4fbc7c9793a19a868d
+- kind: feat
+- message: Add performance review cycle entities
+- checksum: d3c58b7e3668acdb394b97d503a18014ece83f579de26bbc69dbf50e1220f5bc
