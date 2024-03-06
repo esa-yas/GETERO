@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15425 / 37897
+Progress: 15426 / 37897
 
-- `2024-03-05T07:18:17Z` — **Kai Nakamura**: test: Add leave approval workflow tests
 - `2024-03-05T07:29:08Z` — **Kai Nakamura**: Restrict role assignment to org admins for multi-tenant path
 - `2024-03-05T07:33:37Z` — **Noah Okonkwo**: Fix file upload MIME allowlist bypass
 - `2024-03-05T07:34:00Z` — **Priya Nair**: Upgrade Prisma and regenerate client across packages
@@ -44,3 +43,4 @@ Progress: 15425 / 37897
 - `2024-03-06T10:22:22Z` — **Sofia Park**: Split HR module into attendance and leave services
 - `2024-03-06T10:27:37Z` — **Kai Nakamura**: feat: Add Kanban column configuration per project
 - `2024-03-06T11:43:49Z` — **Sofia Park**: Audit log permission grant/revoke events in API gateway
+- `2024-03-06T12:20:36Z` — **Hannah Lind**: feat: Add certificate issuance records

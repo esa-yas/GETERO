@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15425
-- when: 2024-03-06T11:43:49Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 15426
+- when: 2024-03-06T12:20:36Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: security
-- message: Audit log permission grant/revoke events in API gateway
-- checksum: a1edae742f6a579367002f7538a55843a13c47f929f0042fb661faf34c6e43b4
+- kind: feat
+- message: feat: Add certificate issuance records
+- checksum: 08ca58369d13c48bea64219007056082a6981cca3197f482ceafd16c2f7d9509
