@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15422
-- when: 2024-03-06T10:02:50Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 15423
+- when: 2024-03-06T10:22:22Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Update React Query defaults for stale times
-- checksum: 26772b08d8f35306799da24a47f9f5c1f167868558de37520f9c3db2433c799a
+- kind: refactor
+- message: Split HR module into attendance and leave services
+- checksum: c742a4ba57c6862805c5b5fc5125021b7e831aa1528a1371c14b53811faa0975
