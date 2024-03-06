@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15428
-- when: 2024-03-06T12:45:19Z
+- commit_index: 15429
+- when: 2024-03-06T12:52:11Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: security
-- message: security: Audit log permission grant/revoke events
-- checksum: a5735c8f86f05ebabdf6f6293e4ceff2f4bac4cc631e27e60777608e42330f06
+- kind: fix
+- message: fix: Fix sprint date validation when overlapping for multi-tenant path
+- checksum: f84570d18b2116f2327c6a2a23be373a087d494882e7818f6ed8c3bc8db3b568
