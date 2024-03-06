@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15417 / 37897
+Progress: 15418 / 37897
 
-- `2024-03-04T18:51:45Z` — **Theo Martin**: Add performance review cycle entities behind feature flag
 - `2024-03-04T23:51:51Z` — **Marcus Webb**: test: Add leave approval workflow tests with better error codes
 - `2024-03-05T02:06:50Z` — **Hannah Lind**: feat: Add milestone tracking for projects
 - `2024-03-05T02:08:20Z` — **Theo Martin**: feat: Add learning path composition behind feature flag
@@ -44,3 +43,4 @@ Progress: 15417 / 37897
 - `2024-03-06T07:15:31Z` — **Ava Chen**: Fix leave balance double-decrement across packages
 - `2024-03-06T07:33:12Z` — **Riley Brooks**: Fix leave balance double-decrement behind feature flag
 - `2024-03-06T08:01:06Z` — **Sofia Park**: Add performance review cycle entities
+- `2024-03-06T08:21:27Z` — **Leo Petrov**: Fix soft-deleted customers appearing in search after incident review
