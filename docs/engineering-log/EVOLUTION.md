@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15437 / 37897
+Progress: 15438 / 37897
 
-- `2024-03-05T14:53:55Z` — **Diego Alvarez**: fix: Fix exam attempt score rounding after incident review
 - `2024-03-05T15:08:27Z` — **Theo Martin**: feat: Add instructor dashboard aggregate queries (#7399)
 - `2024-03-05T15:32:14Z` — **Jonah Blake**: fix: Fix race condition in notification queue for multi-tenant path
 - `2024-03-05T16:31:48Z` — **Kai Nakamura**: Extract project permission checks shared helper
@@ -44,3 +43,4 @@ Progress: 15437 / 37897
 - `2024-03-06T14:46:27Z` — **Hannah Lind**: Fix race condition in notification queue after incident review
 - `2024-03-06T16:02:47Z` — **Ava Chen**: security: Audit log permission grant/revoke events
 - `2024-03-06T17:07:07Z` — **Sofia Park**: Refactor CRM repositories for tenant scoping after incident review
+- `2024-03-06T17:21:10Z` — **Grace Osei**: Fix soft-deleted customers appearing in search after incident review

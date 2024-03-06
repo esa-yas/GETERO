@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15437
-- when: 2024-03-06T17:07:07Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 15438
+- when: 2024-03-06T17:21:10Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: refactor
-- message: Refactor CRM repositories for tenant scoping after incident review
-- checksum: be74b244398336bf990f12e624ac32524b7b777349fc1226f88713d04839e437
+- kind: fix
+- message: Fix soft-deleted customers appearing in search after incident review
+- checksum: 0a0d76249a942295b370ee687a77293133a4261337120b3b655a13474726cc32
