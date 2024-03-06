@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15441 / 37897
+Progress: 15442 / 37897
 
-- `2024-03-05T16:58:27Z` — **Theo Martin**: chore: Upgrade Prisma and regenerate client
 - `2024-03-05T17:06:41Z` — **Diego Alvarez**: Expand roadmap for education module epics after incident review
 - `2024-03-05T17:19:54Z` — **Sofia Park**: Add project and task domain models behind feature flag
 - `2024-03-05T17:20:45Z` — **Sofia Park**: refactor: Reorganize Fastify plugin registration order
@@ -44,3 +43,4 @@ Progress: 15441 / 37897
 - `2024-03-06T18:26:41Z` — **Hannah Lind**: Add HR leave policy configuration guide for multi-tenant path
 - `2024-03-06T18:28:10Z` — **Priya Nair**: feat: Add task comments and mentions (#7440)
 - `2024-03-06T19:24:04Z` — **Marcus Webb**: Add opportunity amount forecasting fields
+- `2024-03-06T20:13:56Z` — **Riley Brooks**: Fix task assignee unique constraint clash behind feature flag

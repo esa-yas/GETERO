@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15441
-- when: 2024-03-06T19:24:04Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 15442
+- when: 2024-03-06T20:13:56Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: feat
-- message: Add opportunity amount forecasting fields
-- checksum: 49f38bb20419f60e43f8b1d85c7f42bb517f15813d7bc2a5f9a85670f9429c97
+- kind: fix
+- message: Fix task assignee unique constraint clash behind feature flag
+- checksum: 257805c79f8e9e0da72862aff2c1cd9cc96c56c650eda488cdc5932c12703a3a
