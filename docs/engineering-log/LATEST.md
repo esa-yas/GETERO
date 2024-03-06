@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15430
-- when: 2024-03-06T13:12:05Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 15431
+- when: 2024-03-06T14:11:47Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix soft-deleted customers appearing in search
-- checksum: 56fccc5315dd16905d13bf0433cc7fdac9166224618f5c7eaf96f2b89f9c0cd7
+- kind: perf
+- message: perf: Improve database indexing strategy for CRM
+- checksum: 37d8acc3a82b7e09f3eb26eaafe898093b422dd4010a35c326a5267095cdd497

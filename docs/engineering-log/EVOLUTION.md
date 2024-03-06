@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15430 / 37897
+Progress: 15431 / 37897
 
-- `2024-03-05T11:24:14Z` — **Amira Hassan**: Align ESLint rules across packages
 - `2024-03-05T11:36:00Z` — **Sofia Park**: Add opportunity amount forecasting fields behind feature flag
 - `2024-03-05T13:20:16Z` — **Elena Rossi**: Add customer communication history notes behind feature flag
 - `2024-03-05T13:55:37Z` — **Theo Martin**: security: Restrict role assignment to org admins with better error codes
@@ -44,3 +43,4 @@ Progress: 15430 / 37897
 - `2024-03-06T12:45:19Z` — **Leo Petrov**: security: Audit log permission grant/revoke events
 - `2024-03-06T12:52:11Z` — **Leo Petrov**: fix: Fix sprint date validation when overlapping for multi-tenant path
 - `2024-03-06T13:12:05Z` — **Jonah Blake**: Fix soft-deleted customers appearing in search
+- `2024-03-06T14:11:47Z` — **Priya Nair**: perf: Improve database indexing strategy for CRM
