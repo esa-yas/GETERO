@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15457
-- when: 2024-03-07T11:17:42Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 15458
+- when: 2024-03-07T11:52:40Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: feat
-- message: Add learning path composition
-- checksum: 328e7b4641b5d6090ab34886180730880f386d720408b5a4c96d85b2ecb13c4f
+- kind: test
+- message: test: Add project kanban move regression tests in API gateway
+- checksum: 138fe61b0ce693e9754b1ded12dd10c4f7295078d33f9b9365c85909c3cd3459

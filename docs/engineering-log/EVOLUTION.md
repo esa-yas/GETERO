@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15457 / 37897
+Progress: 15458 / 37897
 
-- `2024-03-06T08:21:27Z` — **Leo Petrov**: Fix soft-deleted customers appearing in search after incident review
 - `2024-03-06T08:31:17Z` — **Priya Nair**: perf: Add covering indexes for task board queries
 - `2024-03-06T08:54:46Z` — **Amira Hassan**: refactor: Reorganize Fastify plugin registration order
 - `2024-03-06T09:53:37Z` — **Noah Okonkwo**: chore: Align ESLint rules across packages across packages
@@ -44,3 +43,4 @@ Progress: 15457 / 37897
 - `2024-03-07T10:37:35Z` — **Marcus Webb**: chore: Refresh seed data for demo organization
 - `2024-03-07T10:43:59Z` — **Noah Okonkwo**: perf: Improve database indexing strategy for CRM
 - `2024-03-07T11:17:42Z` — **Noah Okonkwo**: Add learning path composition
+- `2024-03-07T11:52:40Z` — **Amira Hassan**: test: Add project kanban move regression tests in API gateway
