@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15478
-- when: 2024-03-07T20:51:01Z
+- commit_index: 15479
+- when: 2024-03-07T21:10:29Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add task comments and mentions across packages
-- checksum: e37c390a4d36045cf5fd8f0eebfd4ef0fa91180929c0183e502b6977e2bd93df
+- kind: chore
+- message: Refresh seed data for demo organization across packages
+- checksum: 3bae1273a806382586767d218bb1371f3c3c275c17c79a46b90abc59a220b020
