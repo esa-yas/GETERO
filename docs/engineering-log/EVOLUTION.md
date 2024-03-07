@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15462 / 37897
+Progress: 15463 / 37897
 
-- `2024-03-06T10:22:22Z` — **Sofia Park**: Split HR module into attendance and leave services
 - `2024-03-06T10:27:37Z` — **Kai Nakamura**: feat: Add Kanban column configuration per project
 - `2024-03-06T11:43:49Z` — **Sofia Park**: Audit log permission grant/revoke events in API gateway
 - `2024-03-06T12:20:36Z` — **Hannah Lind**: feat: Add certificate issuance records
@@ -44,3 +43,4 @@ Progress: 15462 / 37897
 - `2024-03-07T13:18:51Z` — **Kai Nakamura**: feat: Add employee profile linked to users across packages
 - `2024-03-07T13:52:16Z` — **Kai Nakamura**: Align ESLint rules across packages for multi-tenant path
 - `2024-03-07T14:03:14Z` — **Riley Brooks**: feat: Add notification center scaffolding (#7462)
+- `2024-03-07T14:11:14Z` — **Riley Brooks**: Add certificate issuance records after incident review
