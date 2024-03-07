@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15455
-- when: 2024-03-07T10:37:35Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 15456
+- when: 2024-03-07T10:43:59Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Refresh seed data for demo organization
-- checksum: ae9fad9c6ec540658b84fff0b371f324452c810ec827d0ab3de9a0abfefae7cc
+- kind: perf
+- message: perf: Improve database indexing strategy for CRM
+- checksum: 7fba91b49553cec31108c7409de0d263724c4b3704cb848d31f962ff9c6f0a42
