@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15468
-- when: 2024-03-07T15:54:30Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 15469
+- when: 2024-03-07T15:59:25Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: perf
-- message: Optimize customer search query performance
-- checksum: 6179545694db7a10744e31eda6b0a674cd19fc2a9eb4a8d574bfd059a34978f3
+- kind: test
+- message: Expand CRM customer search unit tests
+- checksum: 6c865824829302f2aa1fe2642620e15e4698ca783f9cbf50df511b32193b79c7
