@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15463
-- when: 2024-03-07T14:11:14Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 15464
+- when: 2024-03-07T14:44:01Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: feat
-- message: Add certificate issuance records after incident review
-- checksum: 319da06b210e2e9e44523f48d8e68ceeb352e98ec244bec4cbc958d5bcba4a6c
+- kind: perf
+- message: Add covering indexes for task board queries
+- checksum: e5b5549340d169b989f707f8f93bb2b348c1e08cf5275177bdc01e6d5de84cf8
