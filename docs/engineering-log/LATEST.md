@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15479
-- when: 2024-03-07T21:10:29Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 15480
+- when: 2024-03-07T23:06:21Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: chore
-- message: Refresh seed data for demo organization across packages
-- checksum: 3bae1273a806382586767d218bb1371f3c3c275c17c79a46b90abc59a220b020
+- kind: security
+- message: security: Add signed URL pattern for file downloads
+- checksum: 6e9eea0c1759a2cdf42c903cce662eb3ceb4df52f5575d5c13a98f491e6c671c
