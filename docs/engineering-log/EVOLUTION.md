@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15471 / 37897
+Progress: 15472 / 37897
 
-- `2024-03-06T14:24:28Z` — **Priya Nair**: Document CRM pipeline stage contracts after incident review
 - `2024-03-06T14:27:56Z` — **Priya Nair**: feat: Add employment contract storage model in API gateway
 - `2024-03-06T14:30:19Z` — **Diego Alvarez**: Add lead capture and qualification workflow with better error codes
 - `2024-03-06T14:46:27Z` — **Hannah Lind**: Fix race condition in notification queue after incident review
@@ -44,3 +43,4 @@ Progress: 15471 / 37897
 - `2024-03-07T15:59:25Z` — **Kai Nakamura**: Expand CRM customer search unit tests
 - `2024-03-07T16:20:08Z` — **Riley Brooks**: Refresh seed data for demo organization
 - `2024-03-07T16:23:44Z` — **Noah Okonkwo**: Enforce tenant isolation on CRM list endpoints (#7471)
+- `2024-03-07T16:43:04Z` — **Marcus Webb**: fix: Fix pipeline stage reorder off-by-one
