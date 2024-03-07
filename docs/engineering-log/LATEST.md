@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15460
-- when: 2024-03-07T13:18:51Z
+- commit_index: 15461
+- when: 2024-03-07T13:52:16Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add employee profile linked to users across packages
-- checksum: 43b1adb9ca74b6185016c0ff97d5c4c5a55a903def52185c29e4e72b3108f7b6
+- kind: chore
+- message: Align ESLint rules across packages for multi-tenant path
+- checksum: ad2d3ee87501d1855a61705a3dd3e3f9b7535c61fc06f6f41e020096c3c35d20
