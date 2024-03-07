@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15447
-- when: 2024-03-07T02:31:39Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 15448
+- when: 2024-03-07T04:09:54Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Document LMS certificate generation rules across packages
-- checksum: d46f3e8ee6f788e05f60687e75c449ef647ec08a61a25428c28e93ca3dcb83d9
+- kind: chore
+- message: Refresh seed data for demo organization
+- checksum: 8df614a517a8395c525f8f6094c5dc14e1b68b8efeff4eecd17f9600646c524a
