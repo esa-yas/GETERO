@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15473 / 37897
+Progress: 15474 / 37897
 
-- `2024-03-06T14:30:19Z` — **Diego Alvarez**: Add lead capture and qualification workflow with better error codes
 - `2024-03-06T14:46:27Z` — **Hannah Lind**: Fix race condition in notification queue after incident review
 - `2024-03-06T16:02:47Z` — **Ava Chen**: security: Audit log permission grant/revoke events
 - `2024-03-06T17:07:07Z` — **Sofia Park**: Refactor CRM repositories for tenant scoping after incident review
@@ -44,3 +43,4 @@ Progress: 15473 / 37897
 - `2024-03-07T16:23:44Z` — **Noah Okonkwo**: Enforce tenant isolation on CRM list endpoints (#7471)
 - `2024-03-07T16:43:04Z` — **Marcus Webb**: fix: Fix pipeline stage reorder off-by-one
 - `2024-03-07T18:11:02Z` — **Marcus Webb**: refactor: Refactor CRM repositories for tenant scoping with better error codes
+- `2024-03-07T18:30:18Z` — **Marcus Webb**: Add exam and question bank models

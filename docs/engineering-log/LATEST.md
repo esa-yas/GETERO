@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15473
-- when: 2024-03-07T18:11:02Z
+- commit_index: 15474
+- when: 2024-03-07T18:30:18Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Refactor CRM repositories for tenant scoping with better error codes
-- checksum: 55595c6c5acf62f1d2ae42c1d71a47bf64e6d77871d36cdfda6e3d42951a4e8f
+- kind: feat
+- message: Add exam and question bank models
+- checksum: 0c57a5189f0acad4fc5254b0eb5a8e9f4dcfe6985d1094b7659f6b5c61dd67df
