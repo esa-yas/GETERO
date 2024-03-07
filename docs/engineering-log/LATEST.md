@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15445
-- when: 2024-03-06T21:56:45Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 15446
+- when: 2024-03-07T01:45:41Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix file upload MIME allowlist bypass behind feature flag
-- checksum: 6940af020b5bde134b0f08ba3bdfd39e138c18443711a3eb59766da9d5d98213
+- kind: feat
+- message: feat: Add CRM customer profile model in API gateway
+- checksum: 089619911eb0b20a3f0e34be57ad0d5a285fe5db8026870b5f5ec657124a994d
