@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15477 / 37897
+Progress: 15478 / 37897
 
-- `2024-03-06T17:21:10Z` — **Grace Osei**: Fix soft-deleted customers appearing in search after incident review
 - `2024-03-06T18:26:41Z` — **Hannah Lind**: Add HR leave policy configuration guide for multi-tenant path
 - `2024-03-06T18:28:10Z` — **Priya Nair**: feat: Add task comments and mentions (#7440)
 - `2024-03-06T19:24:04Z` — **Marcus Webb**: Add opportunity amount forecasting fields
@@ -44,3 +43,4 @@ Progress: 15477 / 37897
 - `2024-03-07T18:39:21Z` — **Marcus Webb**: docs: Expand roadmap for education module epics across packages
 - `2024-03-07T19:05:06Z` — **Marcus Webb**: refactor: Simplify LMS progress calculation pipeline
 - `2024-03-07T20:25:00Z` — **Elena Rossi**: Document CRM pipeline stage contracts after incident review
+- `2024-03-07T20:51:01Z` — **Hannah Lind**: feat: Add task comments and mentions across packages
