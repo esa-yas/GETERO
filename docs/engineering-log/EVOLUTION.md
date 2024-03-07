@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15469 / 37897
+Progress: 15470 / 37897
 
-- `2024-03-06T13:12:05Z` — **Jonah Blake**: Fix soft-deleted customers appearing in search
 - `2024-03-06T14:11:47Z` — **Priya Nair**: perf: Improve database indexing strategy for CRM
 - `2024-03-06T14:24:28Z` — **Priya Nair**: Document CRM pipeline stage contracts after incident review
 - `2024-03-06T14:27:56Z` — **Priya Nair**: feat: Add employment contract storage model in API gateway
@@ -44,3 +43,4 @@ Progress: 15469 / 37897
 - `2024-03-07T15:37:47Z` — **Hannah Lind**: Expand CRM customer search unit tests for multi-tenant path
 - `2024-03-07T15:54:30Z` — **Riley Brooks**: Optimize customer search query performance
 - `2024-03-07T15:59:25Z` — **Kai Nakamura**: Expand CRM customer search unit tests
+- `2024-03-07T16:20:08Z` — **Riley Brooks**: Refresh seed data for demo organization
