@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15475 / 37897
+Progress: 15476 / 37897
 
-- `2024-03-06T16:02:47Z` — **Ava Chen**: security: Audit log permission grant/revoke events
 - `2024-03-06T17:07:07Z` — **Sofia Park**: Refactor CRM repositories for tenant scoping after incident review
 - `2024-03-06T17:21:10Z` — **Grace Osei**: Fix soft-deleted customers appearing in search after incident review
 - `2024-03-06T18:26:41Z` — **Hannah Lind**: Add HR leave policy configuration guide for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 15475 / 37897
 - `2024-03-07T18:11:02Z` — **Marcus Webb**: refactor: Refactor CRM repositories for tenant scoping with better error codes
 - `2024-03-07T18:30:18Z` — **Marcus Webb**: Add exam and question bank models
 - `2024-03-07T18:39:21Z` — **Marcus Webb**: docs: Expand roadmap for education module epics across packages
+- `2024-03-07T19:05:06Z` — **Marcus Webb**: refactor: Simplify LMS progress calculation pipeline
