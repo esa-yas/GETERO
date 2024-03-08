@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15493
-- when: 2024-03-08T09:46:03Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 15494
+- when: 2024-03-08T10:45:36Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Refresh seed data for demo organization across packages
-- checksum: 9fecfd405cb6d12e300cbef134be00d3e259b2c5e73fe5db4dcc34ef9b7e957d
+- kind: security
+- message: Enforce tenant isolation on CRM list endpoints across packages
+- checksum: 7c83e388d94188ca07e3ca3c3c33e4f97b88eb37d8de15f72fff49e94dec8088

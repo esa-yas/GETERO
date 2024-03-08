@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15493 / 37897
+Progress: 15494 / 37897
 
-- `2024-03-07T10:24:38Z` — **Leo Petrov**: perf: Optimize customer search query performance after incident review
 - `2024-03-07T10:37:35Z` — **Marcus Webb**: chore: Refresh seed data for demo organization
 - `2024-03-07T10:43:59Z` — **Noah Okonkwo**: perf: Improve database indexing strategy for CRM
 - `2024-03-07T11:17:42Z` — **Noah Okonkwo**: Add learning path composition
@@ -44,3 +43,4 @@ Progress: 15493 / 37897
 - `2024-03-08T09:26:29Z` — **Grace Osei**: docs: Document LMS certificate generation rules
 - `2024-03-08T09:41:13Z` — **Leo Petrov**: fix: Fix soft-deleted customers appearing in search after incident review
 - `2024-03-08T09:46:03Z` — **Priya Nair**: chore: Refresh seed data for demo organization across packages
+- `2024-03-08T10:45:36Z` — **Riley Brooks**: Enforce tenant isolation on CRM list endpoints across packages
