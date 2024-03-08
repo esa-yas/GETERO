@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15505
-- when: 2024-03-08T17:57:08Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 15506
+- when: 2024-03-08T17:59:23Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: security
-- message: Validate webhook secret length requirements across packages
-- checksum: b314ed3266da48fdfa630ba33de35493fdc014e089b7c9be411026b28fd218c3
+- kind: fix
+- message: Fix pipeline stage reorder off-by-one for multi-tenant path
+- checksum: 949cff824125d4cc05b7ec427682e3157cac4b03fabc9f28b905b2d1c2fd6714
