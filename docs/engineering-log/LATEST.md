@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15502
-- when: 2024-03-08T16:21:16Z
+- commit_index: 15503
+- when: 2024-03-08T16:54:16Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix CRM search pagination total count after incident review
-- checksum: be2c0a90bcb457e3698de5aa8f334d8f343254dbe68cc6f1e59f04f832b92710
+- kind: docs
+- message: Update API docs for project time entries
+- checksum: 6ddcafd60b1ef6414d93312287d6882d340c827cd20463f064da14fbecacf40e
