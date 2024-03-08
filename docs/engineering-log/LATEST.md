@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15518
-- when: 2024-03-08T21:31:56Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 15519
+- when: 2024-03-08T21:56:00Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: test
-- message: Add project kanban move regression tests
-- checksum: 9036867e771b515cf52a1388bd2d0cc687109c3c150e616e39727a9a8d9f3c1b
+- kind: fix
+- message: fix: Fix CRM search pagination total count across packages
+- checksum: 2c80928ae4099458e42233c0016f5a67f3773e811f20294a621b06802456e3e6
