@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15490
-- when: 2024-03-08T09:14:13Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 15491
+- when: 2024-03-08T09:26:29Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add leave request approval workflow (#7490)
-- checksum: eac176dc2cecc9ba6d6323932350b0c0bee2f878b40a67cb76bdb86ac20f922a
+- kind: docs
+- message: docs: Document LMS certificate generation rules
+- checksum: 3b999ce41b4318f024ddcca38a7558ed7e8127d218c572974b4650a0ab94c48a
