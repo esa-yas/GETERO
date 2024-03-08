@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15482
-- when: 2024-03-08T04:19:42Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 15483
+- when: 2024-03-08T05:42:14Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Update API docs for project time entries
-- checksum: 14a28ba5c877bb07fce4422d8784f9a176a4f3855f109bea6614292165e16b2d
+- kind: chore
+- message: Upgrade Prisma and regenerate client (#7483)
+- checksum: c0dd8f2cac9f7fb12b035b84c69d4eaede276c2c818e27b632cd57a6215b4699
