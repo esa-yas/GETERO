@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15514
-- when: 2024-03-08T20:15:01Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 15515
+- when: 2024-03-08T20:22:42Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: refactor
-- message: Split HR module into attendance and leave services
-- checksum: bf1c8b080b3718b7bbcf0e2a1af4a05dff9ae698b7fa3a61ca5858c9d698d268
+- kind: fix
+- message: Fix CRM search pagination total count in API gateway
+- checksum: fc8769672778626d672b5b292a49ed7124c6d7563acec2367e47f1548db695f9
