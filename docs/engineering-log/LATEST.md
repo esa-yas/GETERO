@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15495
-- when: 2024-03-08T13:02:35Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 15496
+- when: 2024-03-08T13:16:56Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: chore
-- message: Bump Fastify and security-related plugins
-- checksum: d8909282cef55a9acbdf2bea95c07376fec1cfcb420af1e635d2d2f1ddd7e8b3
+- kind: feat
+- message: feat: Add employee goals and check-ins (#7496)
+- checksum: abfb18000d58c759e9f63d91548ae59f4db8eafdf31148eb9d2ae426f6118fcf
