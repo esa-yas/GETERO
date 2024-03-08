@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15517
-- when: 2024-03-08T20:58:03Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 15518
+- when: 2024-03-08T21:31:56Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: feat
-- message: Add performance review cycle entities (#7517)
-- checksum: dec7ff4ab311e2c01e8261909d9e21f66705566e5143e1d038d6ca313a828621
+- kind: test
+- message: Add project kanban move regression tests
+- checksum: 9036867e771b515cf52a1388bd2d0cc687109c3c150e616e39727a9a8d9f3c1b
