@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15513 / 37897
+Progress: 15514 / 37897
 
-- `2024-03-07T18:30:18Z` — **Marcus Webb**: Add exam and question bank models
 - `2024-03-07T18:39:21Z` — **Marcus Webb**: docs: Expand roadmap for education module epics across packages
 - `2024-03-07T19:05:06Z` — **Marcus Webb**: refactor: Simplify LMS progress calculation pipeline
 - `2024-03-07T20:25:00Z` — **Elena Rossi**: Document CRM pipeline stage contracts after incident review
@@ -44,3 +43,4 @@ Progress: 15513 / 37897
 - `2024-03-08T19:20:23Z` — **Hannah Lind**: Add project and task domain models in API gateway
 - `2024-03-08T19:31:33Z` — **Leo Petrov**: Add customer communication history notes in API gateway
 - `2024-03-08T19:59:24Z` — **Noah Okonkwo**: refactor: Normalize list DTO mappers across modules for multi-tenant path
+- `2024-03-08T20:15:01Z` — **Jonah Blake**: Split HR module into attendance and leave services
