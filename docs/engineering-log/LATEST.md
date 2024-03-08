@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15488
-- when: 2024-03-08T07:58:11Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 15489
+- when: 2024-03-08T08:17:45Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: refactor
-- message: Refactor CRM repositories for tenant scoping
-- checksum: ac8692c3db4364379f3abae7016cf824466c6f6f024e9cc40b9db01cd8bfa753
+- kind: test
+- message: test: Add project kanban move regression tests (#7489)
+- checksum: c3de6bd269da0a84250d163df1063a9dccc88166c6c0326a5ee27b3daa1a0153
