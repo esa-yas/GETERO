@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15512 / 37897
+Progress: 15513 / 37897
 
-- `2024-03-07T18:11:02Z` — **Marcus Webb**: refactor: Refactor CRM repositories for tenant scoping with better error codes
 - `2024-03-07T18:30:18Z` — **Marcus Webb**: Add exam and question bank models
 - `2024-03-07T18:39:21Z` — **Marcus Webb**: docs: Expand roadmap for education module epics across packages
 - `2024-03-07T19:05:06Z` — **Marcus Webb**: refactor: Simplify LMS progress calculation pipeline
@@ -44,3 +43,4 @@ Progress: 15512 / 37897
 - `2024-03-08T19:09:03Z` — **Amira Hassan**: Add Kanban column configuration per project
 - `2024-03-08T19:20:23Z` — **Hannah Lind**: Add project and task domain models in API gateway
 - `2024-03-08T19:31:33Z` — **Leo Petrov**: Add customer communication history notes in API gateway
+- `2024-03-08T19:59:24Z` — **Noah Okonkwo**: refactor: Normalize list DTO mappers across modules for multi-tenant path
