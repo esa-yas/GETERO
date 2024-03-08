@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15504
-- when: 2024-03-08T17:14:15Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 15505
+- when: 2024-03-08T17:57:08Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: chore
-- message: Update React Query defaults for stale times for multi-tenant path
-- checksum: 77c83fa4ee95f94323134764154fa1743eed58a27d12a6703ccec1fc51fa3135
+- kind: security
+- message: Validate webhook secret length requirements across packages
+- checksum: b314ed3266da48fdfa630ba33de35493fdc014e089b7c9be411026b28fd218c3
