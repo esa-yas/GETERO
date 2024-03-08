@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15483
-- when: 2024-03-08T05:42:14Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 15484
+- when: 2024-03-08T07:19:38Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: chore
-- message: Upgrade Prisma and regenerate client (#7483)
-- checksum: c0dd8f2cac9f7fb12b035b84c69d4eaede276c2c818e27b632cd57a6215b4699
+- kind: feat
+- message: feat: Add file attachment metadata model across packages
+- checksum: 6c4186c15aa2c54d999c2f23c9b6f91b987ccda6e170bb13366f1f11e9cbcd88
