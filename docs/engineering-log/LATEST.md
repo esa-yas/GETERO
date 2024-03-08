@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15492
-- when: 2024-03-08T09:41:13Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 15493
+- when: 2024-03-08T09:46:03Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix soft-deleted customers appearing in search after incident review
-- checksum: 2a2fedf51df382ecdf001c0d9811cb005ae30d6d836b7075f8e94118a7a2d804
+- kind: chore
+- message: chore: Refresh seed data for demo organization across packages
+- checksum: 9fecfd405cb6d12e300cbef134be00d3e259b2c5e73fe5db4dcc34ef9b7e957d
