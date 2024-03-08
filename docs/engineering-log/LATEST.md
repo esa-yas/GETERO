@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15510
-- when: 2024-03-08T19:09:03Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 15511
+- when: 2024-03-08T19:20:23Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
 - kind: feat
-- message: Add Kanban column configuration per project
-- checksum: 1d5c79dbcfd1de61524f0b34360429b0522e065dc1b9591b2d0aff695966584f
+- message: Add project and task domain models in API gateway
+- checksum: b6b441f0ed00a41fa4031ab2dc21e60ac999f862cb2c461403cbe445903106db
