@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15491 / 37897
+Progress: 15492 / 37897
 
-- `2024-03-07T09:11:08Z` — **Hannah Lind**: Fix WebSocket reconnect storm on mobile networks in API gateway
 - `2024-03-07T09:15:14Z` — **Elena Rossi**: feat: Add leave request approval workflow after incident review
 - `2024-03-07T10:24:38Z` — **Leo Petrov**: perf: Optimize customer search query performance after incident review
 - `2024-03-07T10:37:35Z` — **Marcus Webb**: chore: Refresh seed data for demo organization
@@ -44,3 +43,4 @@ Progress: 15491 / 37897
 - `2024-03-08T08:17:45Z` — **Riley Brooks**: test: Add project kanban move regression tests (#7489)
 - `2024-03-08T09:14:13Z` — **Amira Hassan**: feat: Add leave request approval workflow (#7490)
 - `2024-03-08T09:26:29Z` — **Grace Osei**: docs: Document LMS certificate generation rules
+- `2024-03-08T09:41:13Z` — **Leo Petrov**: fix: Fix soft-deleted customers appearing in search after incident review
