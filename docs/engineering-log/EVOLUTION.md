@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15487 / 37897
+Progress: 15488 / 37897
 
-- `2024-03-07T04:09:54Z` — **Priya Nair**: Refresh seed data for demo organization
 - `2024-03-07T07:20:17Z` — **Riley Brooks**: feat: Add time entry logging API behind feature flag
 - `2024-03-07T07:39:07Z` — **Marcus Webb**: test: Add integration tests for lead conversion
 - `2024-03-07T09:07:55Z` — **Leo Petrov**: fix: Fix exam attempt score rounding after incident review
@@ -44,3 +43,4 @@ Progress: 15487 / 37897
 - `2024-03-08T07:50:05Z` — **Leo Petrov**: Validate webhook secret length requirements behind feature flag
 - `2024-03-08T07:54:31Z` — **Ava Chen**: refactor: Refactor CRM repositories for tenant scoping after incident review
 - `2024-03-08T07:56:30Z` — **Theo Martin**: Fix file upload MIME allowlist bypass after incident review
+- `2024-03-08T07:58:11Z` — **Hannah Lind**: Refactor CRM repositories for tenant scoping
