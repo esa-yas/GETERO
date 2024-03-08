@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15503 / 37897
+Progress: 15504 / 37897
 
-- `2024-03-07T14:44:01Z` — **Theo Martin**: Add covering indexes for task board queries
 - `2024-03-07T15:04:45Z` — **Marcus Webb**: feat: Add skills taxonomy and employee skills behind feature flag
 - `2024-03-07T15:29:08Z` — **Theo Martin**: Reorganize Fastify plugin registration order (#7466)
 - `2024-03-07T15:37:47Z` — **Hannah Lind**: Expand CRM customer search unit tests for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 15503 / 37897
 - `2024-03-08T15:30:21Z` — **Riley Brooks**: Expand roadmap for education module epics (#7501)
 - `2024-03-08T16:21:16Z` — **Riley Brooks**: fix: Fix CRM search pagination total count after incident review
 - `2024-03-08T16:54:16Z` — **Riley Brooks**: Update API docs for project time entries
+- `2024-03-08T17:14:15Z` — **Jonah Blake**: Update React Query defaults for stale times for multi-tenant path

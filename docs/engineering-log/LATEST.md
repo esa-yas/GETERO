@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15503
-- when: 2024-03-08T16:54:16Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 15504
+- when: 2024-03-08T17:14:15Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: docs
-- message: Update API docs for project time entries
-- checksum: 6ddcafd60b1ef6414d93312287d6882d340c827cd20463f064da14fbecacf40e
+- kind: chore
+- message: Update React Query defaults for stale times for multi-tenant path
+- checksum: 77c83fa4ee95f94323134764154fa1743eed58a27d12a6703ccec1fc51fa3135
