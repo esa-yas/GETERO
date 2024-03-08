@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15506
-- when: 2024-03-08T17:59:23Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 15507
+- when: 2024-03-08T18:19:01Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix pipeline stage reorder off-by-one for multi-tenant path
-- checksum: 949cff824125d4cc05b7ec427682e3157cac4b03fabc9f28b905b2d1c2fd6714
+- kind: chore
+- message: chore: Update React Query defaults for stale times (#7507)
+- checksum: 79276f3d7558f3699861c55dc84bb2545d2cd525002cb99fb18089e3aa9c4e77
