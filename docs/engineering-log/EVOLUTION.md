@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15497 / 37897
+Progress: 15498 / 37897
 
-- `2024-03-07T11:52:40Z` — **Amira Hassan**: test: Add project kanban move regression tests in API gateway
 - `2024-03-07T13:15:57Z` — **Elena Rossi**: refactor: Extract project permission checks shared helper in API gateway
 - `2024-03-07T13:18:51Z` — **Kai Nakamura**: feat: Add employee profile linked to users across packages
 - `2024-03-07T13:52:16Z` — **Kai Nakamura**: Align ESLint rules across packages for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 15497 / 37897
 - `2024-03-08T13:02:35Z` — **Riley Brooks**: Bump Fastify and security-related plugins
 - `2024-03-08T13:16:56Z` — **Noah Okonkwo**: feat: Add employee goals and check-ins (#7496)
 - `2024-03-08T13:18:45Z` — **Noah Okonkwo**: feat: Add certificate issuance records (#7497)
+- `2024-03-08T15:04:14Z` — **Grace Osei**: Add integration tests for lead conversion for multi-tenant path

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15497
-- when: 2024-03-08T13:18:45Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 15498
+- when: 2024-03-08T15:04:14Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add certificate issuance records (#7497)
-- checksum: 11003281dabc160ed12533028a26fc1ffdabc4dd4293625e7aa24ddd5d2f96dc
+- kind: test
+- message: Add integration tests for lead conversion for multi-tenant path
+- checksum: 9f81d6b3eec93631685e0b2bcc22d9243ae20b1c8099269dd038ff6c850bc357
