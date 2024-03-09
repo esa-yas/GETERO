@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15520
-- when: 2024-03-09T02:46:49Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 15521
+- when: 2024-03-09T02:53:53Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix leave balance double-decrement
-- checksum: 4c79f77f43908604c75ed235be6d10c93126397fe5a344b7f8f92c8adc29f4b8
+- kind: refactor
+- message: refactor: Normalize list DTO mappers across modules for multi-tenant path
+- checksum: ad4f2a80fed9f8e66712cd336d37dd57a58735532b1e654c199210e0492f235f
