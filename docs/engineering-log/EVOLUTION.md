@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15519 / 37897
+Progress: 15520 / 37897
 
-- `2024-03-07T23:06:21Z` — **Elena Rossi**: security: Add signed URL pattern for file downloads
 - `2024-03-08T00:11:37Z` — **Grace Osei**: security: Validate webhook secret length requirements after incident review
 - `2024-03-08T04:19:42Z` — **Noah Okonkwo**: docs: Update API docs for project time entries
 - `2024-03-08T05:42:14Z` — **Leo Petrov**: Upgrade Prisma and regenerate client (#7483)
@@ -44,3 +43,4 @@ Progress: 15519 / 37897
 - `2024-03-08T20:58:03Z` — **Riley Brooks**: Add performance review cycle entities (#7517)
 - `2024-03-08T21:31:56Z` — **Diego Alvarez**: Add project kanban move regression tests
 - `2024-03-08T21:56:00Z` — **Riley Brooks**: fix: Fix CRM search pagination total count across packages
+- `2024-03-09T02:46:49Z` — **Riley Brooks**: fix: Fix leave balance double-decrement
