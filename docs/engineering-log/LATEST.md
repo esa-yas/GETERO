@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15523
-- when: 2024-03-09T07:00:14Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 15524
+- when: 2024-03-09T09:42:01Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: security
-- message: Add signed URL pattern for file downloads behind feature flag
-- checksum: bfe1a6a04c16d17b4fada3869099b8691652a7aeddbfe5ddfc1aabb4cb85dfda
+- kind: feat
+- message: Add employee goals and check-ins
+- checksum: d4eb6feeaeccc464f3c5128d43aa303ac969b401c1fef5e940aaf2dea33d57b8
