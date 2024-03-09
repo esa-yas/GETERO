@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15525 / 37897
+Progress: 15526 / 37897
 
-- `2024-03-08T07:54:31Z` — **Ava Chen**: refactor: Refactor CRM repositories for tenant scoping after incident review
 - `2024-03-08T07:56:30Z` — **Theo Martin**: Fix file upload MIME allowlist bypass after incident review
 - `2024-03-08T07:58:11Z` — **Hannah Lind**: Refactor CRM repositories for tenant scoping
 - `2024-03-08T08:17:45Z` — **Riley Brooks**: test: Add project kanban move regression tests (#7489)
@@ -44,3 +43,4 @@ Progress: 15525 / 37897
 - `2024-03-09T07:00:14Z` — **Elena Rossi**: Add signed URL pattern for file downloads behind feature flag
 - `2024-03-09T09:42:01Z` — **Riley Brooks**: Add employee goals and check-ins
 - `2024-03-09T11:50:23Z` — **Riley Brooks**: fix: Fix file upload MIME allowlist bypass behind feature flag
+- `2024-03-09T18:16:06Z` — **Riley Brooks**: fix: Fix leave balance double-decrement
