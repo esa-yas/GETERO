@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15526 / 37897
+Progress: 15527 / 37897
 
-- `2024-03-08T07:56:30Z` — **Theo Martin**: Fix file upload MIME allowlist bypass after incident review
 - `2024-03-08T07:58:11Z` — **Hannah Lind**: Refactor CRM repositories for tenant scoping
 - `2024-03-08T08:17:45Z` — **Riley Brooks**: test: Add project kanban move regression tests (#7489)
 - `2024-03-08T09:14:13Z` — **Amira Hassan**: feat: Add leave request approval workflow (#7490)
@@ -44,3 +43,4 @@ Progress: 15526 / 37897
 - `2024-03-09T09:42:01Z` — **Riley Brooks**: Add employee goals and check-ins
 - `2024-03-09T11:50:23Z` — **Riley Brooks**: fix: Fix file upload MIME allowlist bypass behind feature flag
 - `2024-03-09T18:16:06Z` — **Riley Brooks**: fix: Fix leave balance double-decrement
+- `2024-03-09T18:50:03Z` — **Elena Rossi**: fix: Fix attendance timezone boundary after incident review
