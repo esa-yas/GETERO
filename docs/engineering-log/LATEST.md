@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15527
-- when: 2024-03-09T18:50:03Z
+- commit_index: 15528
+- when: 2024-03-10T10:11:41Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix attendance timezone boundary after incident review
-- checksum: 8e64dc1aa322223a8dfec8d2d12f0813bfb9ed376a8f1f73fe2fdbe740716fe4
+- kind: refactor
+- message: Extract project permission checks shared helper
+- checksum: 7db2308be809f0366f2522e905be16185d1f59ce5c6196be20c6cbd6453754ca
