@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15529 / 37897
+Progress: 15530 / 37897
 
-- `2024-03-08T09:14:13Z` — **Amira Hassan**: feat: Add leave request approval workflow (#7490)
 - `2024-03-08T09:26:29Z` — **Grace Osei**: docs: Document LMS certificate generation rules
 - `2024-03-08T09:41:13Z` — **Leo Petrov**: fix: Fix soft-deleted customers appearing in search after incident review
 - `2024-03-08T09:46:03Z` — **Priya Nair**: chore: Refresh seed data for demo organization across packages
@@ -44,3 +43,4 @@ Progress: 15529 / 37897
 - `2024-03-09T18:50:03Z` — **Elena Rossi**: fix: Fix attendance timezone boundary after incident review
 - `2024-03-10T10:11:41Z` — **Elena Rossi**: Extract project permission checks shared helper
 - `2024-03-10T11:03:41Z` — **Noah Okonkwo**: Enforce tenant isolation on CRM list endpoints
+- `2024-03-10T11:26:06Z` — **Ava Chen**: test: Add course enrollment integration coverage (#7530)

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15529
-- when: 2024-03-10T11:03:41Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 15530
+- when: 2024-03-10T11:26:06Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: security
-- message: Enforce tenant isolation on CRM list endpoints
-- checksum: 19a49066c0d31126cd119e8c1c487c74d1f7109bcfa02a8a70ab7335c94e6ec7
+- kind: test
+- message: test: Add course enrollment integration coverage (#7530)
+- checksum: cf751c04f1f03d0c8ba2929710f687269adf550ad5671b35153b3ed44df48aa1
