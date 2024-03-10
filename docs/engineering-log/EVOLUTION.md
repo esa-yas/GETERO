@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15531 / 37897
+Progress: 15532 / 37897
 
-- `2024-03-08T09:41:13Z` — **Leo Petrov**: fix: Fix soft-deleted customers appearing in search after incident review
 - `2024-03-08T09:46:03Z` — **Priya Nair**: chore: Refresh seed data for demo organization across packages
 - `2024-03-08T10:45:36Z` — **Riley Brooks**: Enforce tenant isolation on CRM list endpoints across packages
 - `2024-03-08T13:02:35Z` — **Riley Brooks**: Bump Fastify and security-related plugins
@@ -44,3 +43,4 @@ Progress: 15531 / 37897
 - `2024-03-10T11:03:41Z` — **Noah Okonkwo**: Enforce tenant isolation on CRM list endpoints
 - `2024-03-10T11:26:06Z` — **Ava Chen**: test: Add course enrollment integration coverage (#7530)
 - `2024-03-10T14:07:28Z` — **Ava Chen**: perf: Batch notification inserts for burst events
+- `2024-03-10T15:25:13Z` — **Ava Chen**: Fix CRM search pagination total count

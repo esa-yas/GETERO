@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15531
-- when: 2024-03-10T14:07:28Z
+- commit_index: 15532
+- when: 2024-03-10T15:25:13Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Batch notification inserts for burst events
-- checksum: 4725b54c8d39560dda190adbdefa1d3a77b2a9c21d2d62864a7106ace11a772b
+- kind: fix
+- message: Fix CRM search pagination total count
+- checksum: 4a4f9e7a38b6500243d9c16e3b05e4ada5144df3c2094436f71504468784b90d
