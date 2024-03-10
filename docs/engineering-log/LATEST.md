@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15528
-- when: 2024-03-10T10:11:41Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 15529
+- when: 2024-03-10T11:03:41Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: refactor
-- message: Extract project permission checks shared helper
-- checksum: 7db2308be809f0366f2522e905be16185d1f59ce5c6196be20c6cbd6453754ca
+- kind: security
+- message: Enforce tenant isolation on CRM list endpoints
+- checksum: 19a49066c0d31126cd119e8c1c487c74d1f7109bcfa02a8a70ab7335c94e6ec7

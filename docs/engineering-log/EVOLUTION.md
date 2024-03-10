@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15528 / 37897
+Progress: 15529 / 37897
 
-- `2024-03-08T08:17:45Z` — **Riley Brooks**: test: Add project kanban move regression tests (#7489)
 - `2024-03-08T09:14:13Z` — **Amira Hassan**: feat: Add leave request approval workflow (#7490)
 - `2024-03-08T09:26:29Z` — **Grace Osei**: docs: Document LMS certificate generation rules
 - `2024-03-08T09:41:13Z` — **Leo Petrov**: fix: Fix soft-deleted customers appearing in search after incident review
@@ -44,3 +43,4 @@ Progress: 15528 / 37897
 - `2024-03-09T18:16:06Z` — **Riley Brooks**: fix: Fix leave balance double-decrement
 - `2024-03-09T18:50:03Z` — **Elena Rossi**: fix: Fix attendance timezone boundary after incident review
 - `2024-03-10T10:11:41Z` — **Elena Rossi**: Extract project permission checks shared helper
+- `2024-03-10T11:03:41Z` — **Noah Okonkwo**: Enforce tenant isolation on CRM list endpoints
