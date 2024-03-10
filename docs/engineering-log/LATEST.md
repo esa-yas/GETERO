@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15532
-- when: 2024-03-10T15:25:13Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 15533
+- when: 2024-03-10T19:20:42Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix CRM search pagination total count
-- checksum: 4a4f9e7a38b6500243d9c16e3b05e4ada5144df3c2094436f71504468784b90d
+- kind: feat
+- message: feat: Add sales pipeline and stage transitions
+- checksum: 7f44d20a48d9ff44d6a55074dfedf95178f7fc82d65b6de67a653cd49514eed7
