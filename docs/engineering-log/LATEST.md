@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15555
-- when: 2024-03-11T16:37:27Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 15556
+- when: 2024-03-11T16:59:44Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: security
-- message: Audit log permission grant/revoke events with better error codes
-- checksum: 7cfe27fd264362027900482a49870b60112b4bf8baadd41ec6fcdae4d2650386
+- kind: feat
+- message: Add webhook endpoint registration across packages
+- checksum: 5363b998262e490610141eebae13aeaec9fda30ec6b7363c98ddebbdb06bb1ef
