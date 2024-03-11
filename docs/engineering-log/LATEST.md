@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15535
-- when: 2024-03-10T23:41:08Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 15536
+- when: 2024-03-11T01:20:58Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: chore
-- message: Upgrade Prisma and regenerate client with better error codes
-- checksum: 753f9e35d86c6ed980460ead07c1ef6b40a793944e06fd7cf1f84c284d3d7806
+- kind: fix
+- message: fix: Fix sprint date validation when overlapping
+- checksum: f346ff6b52a27a97110af2841e7e37a6d0c303f46e1e07379ca426c5bd1cc4ca
