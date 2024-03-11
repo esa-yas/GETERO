@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15549
-- when: 2024-03-11T14:55:12Z
+- commit_index: 15550
+- when: 2024-03-11T15:17:39Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Add covering indexes for task board queries with better error codes
-- checksum: 555501e272a1928ea9057349c4ed902cd10b1983bdd6d80904e16be6e2d89771
+- kind: fix
+- message: Fix soft-deleted customers appearing in search after incident review
+- checksum: e55009065ade1aaee2ef649ea7b9d28d345b0bfed4915c92ea7c9de4014c538f
