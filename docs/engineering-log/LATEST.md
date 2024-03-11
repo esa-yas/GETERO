@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15550
-- when: 2024-03-11T15:17:39Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 15551
+- when: 2024-03-11T15:45:00Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix soft-deleted customers appearing in search after incident review
-- checksum: e55009065ade1aaee2ef649ea7b9d28d345b0bfed4915c92ea7c9de4014c538f
+- kind: feat
+- message: feat: Add attendance clock-in/out endpoints behind feature flag
+- checksum: 5a8f8adfe4314c3ec39ada0faaa22456cb72f246b68afc255de204bf6b55480e
