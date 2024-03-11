@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15554
-- when: 2024-03-11T16:02:08Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 15555
+- when: 2024-03-11T16:37:27Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add project kanban move regression tests with better error codes
-- checksum: 5b384e2a26ce0f85b0199961f3ffab091dd4bbb2c9c577b44ac4ab0343f58ba9
+- kind: security
+- message: Audit log permission grant/revoke events with better error codes
+- checksum: 7cfe27fd264362027900482a49870b60112b4bf8baadd41ec6fcdae4d2650386
