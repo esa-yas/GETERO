@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15543
-- when: 2024-03-11T09:01:43Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 15544
+- when: 2024-03-11T11:14:31Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Refactor CRM repositories for tenant scoping in API gateway
-- checksum: 476ef098572699401792a777bc0a5cd85a19d23726c52333a2c7673d3e6f6baa
+- kind: test
+- message: Add leave approval workflow tests across packages
+- checksum: 5f23a4abfbf875debd73e0a9ef7f6682dbcf70d73027a00201bfa62fd33c6b33
