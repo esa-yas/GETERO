@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15538
-- when: 2024-03-11T07:17:40Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 15539
+- when: 2024-03-11T07:54:04Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: security
-- message: Enforce tenant isolation on CRM list endpoints in API gateway
-- checksum: bd22e02bda23acdaa81bcfab290698625c86ee8af17a2cdf2a754b05b93494f7
+- kind: chore
+- message: Upgrade Prisma and regenerate client with better error codes
+- checksum: afcef5825a1539f829f6f63cb905fc4c34b9a919f595a9ca405f251d9043c745
