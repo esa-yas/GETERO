@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15546
-- when: 2024-03-11T12:57:55Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 15547
+- when: 2024-03-11T13:46:12Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add lesson progress tracking with better error codes
-- checksum: 529f81d41ba3a366dfaa78b1eca7b4046510efbff9d2b6acbd60e94411bba28b
+- message: Add webhook endpoint registration
+- checksum: ee1d69b06052885058b2b2474b1248b6549f7077127405ec93ce0468b4174a04
