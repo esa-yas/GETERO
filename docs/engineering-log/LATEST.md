@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15551
-- when: 2024-03-11T15:45:00Z
+- commit_index: 15552
+- when: 2024-03-11T15:51:54Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add attendance clock-in/out endpoints behind feature flag
-- checksum: 5a8f8adfe4314c3ec39ada0faaa22456cb72f246b68afc255de204bf6b55480e
+- kind: security
+- message: Enforce tenant isolation on CRM list endpoints across packages
+- checksum: a6ec3e7930733b619da8457ed6aa0f8dda361d69af415e5585bb2c3a5a942a71

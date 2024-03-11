@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15551 / 37897
+Progress: 15552 / 37897
 
-- `2024-03-08T19:31:33Z` — **Leo Petrov**: Add customer communication history notes in API gateway
 - `2024-03-08T19:59:24Z` — **Noah Okonkwo**: refactor: Normalize list DTO mappers across modules for multi-tenant path
 - `2024-03-08T20:15:01Z` — **Jonah Blake**: Split HR module into attendance and leave services
 - `2024-03-08T20:22:42Z` — **Grace Osei**: Fix CRM search pagination total count in API gateway
@@ -44,3 +43,4 @@ Progress: 15551 / 37897
 - `2024-03-11T14:55:12Z` — **Elena Rossi**: perf: Add covering indexes for task board queries with better error codes
 - `2024-03-11T15:17:39Z` — **Elena Rossi**: Fix soft-deleted customers appearing in search after incident review
 - `2024-03-11T15:45:00Z` — **Amira Hassan**: feat: Add attendance clock-in/out endpoints behind feature flag
+- `2024-03-11T15:51:54Z` — **Amira Hassan**: Enforce tenant isolation on CRM list endpoints across packages
