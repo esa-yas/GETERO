@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15545
-- when: 2024-03-11T11:41:30Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 15546
+- when: 2024-03-11T12:57:55Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
 - kind: feat
-- message: Add sprint planning entities
-- checksum: e51c7b048d20c0508084a5369118a6f8ab0b2b9333cc86389f288489404d2f9e
+- message: feat: Add lesson progress tracking with better error codes
+- checksum: 529f81d41ba3a366dfaa78b1eca7b4046510efbff9d2b6acbd60e94411bba28b
