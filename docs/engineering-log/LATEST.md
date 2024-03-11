@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15563
-- when: 2024-03-11T20:17:44Z
+- commit_index: 15564
+- when: 2024-03-11T20:29:55Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Expand roadmap for education module epics across packages
-- checksum: 9e685b81010ccac37011a52de16cbf58e33661ac1aae86918020be470ef70645
+- kind: feat
+- message: feat: Add webhook endpoint registration
+- checksum: d7be78888a2346f584efe63980bca1a32f41bc86a2591ad05468d50bbcf3e68f
