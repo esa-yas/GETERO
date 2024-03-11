@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15556
-- when: 2024-03-11T16:59:44Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 15557
+- when: 2024-03-11T17:11:22Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: feat
-- message: Add webhook endpoint registration across packages
-- checksum: 5363b998262e490610141eebae13aeaec9fda30ec6b7363c98ddebbdb06bb1ef
+- kind: docs
+- message: Expand roadmap for education module epics
+- checksum: a8fc060e5d3fd9dfa7a7592914308057e8e41d7c486fb3fb858e7565a4449db7

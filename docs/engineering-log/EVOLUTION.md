@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15556 / 37897
+Progress: 15557 / 37897
 
-- `2024-03-08T20:58:03Z` — **Riley Brooks**: Add performance review cycle entities (#7517)
 - `2024-03-08T21:31:56Z` — **Diego Alvarez**: Add project kanban move regression tests
 - `2024-03-08T21:56:00Z` — **Riley Brooks**: fix: Fix CRM search pagination total count across packages
 - `2024-03-09T02:46:49Z` — **Riley Brooks**: fix: Fix leave balance double-decrement
@@ -44,3 +43,4 @@ Progress: 15556 / 37897
 - `2024-03-11T16:02:08Z` — **Jonah Blake**: test: Add project kanban move regression tests with better error codes
 - `2024-03-11T16:37:27Z` — **Leo Petrov**: Audit log permission grant/revoke events with better error codes
 - `2024-03-11T16:59:44Z` — **Sofia Park**: Add webhook endpoint registration across packages
+- `2024-03-11T17:11:22Z` — **Noah Okonkwo**: Expand roadmap for education module epics
