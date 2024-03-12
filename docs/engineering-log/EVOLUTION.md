@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15579 / 37897
+Progress: 15580 / 37897
 
-- `2024-03-11T08:10:17Z` — **Amira Hassan**: feat: Add leave request approval workflow
 - `2024-03-11T08:17:03Z` — **Hannah Lind**: Add leave approval workflow tests
 - `2024-03-11T08:54:17Z` — **Ava Chen**: Expand CRM customer search unit tests across packages
 - `2024-03-11T09:01:43Z` — **Ava Chen**: refactor: Refactor CRM repositories for tenant scoping in API gateway
@@ -44,3 +43,4 @@ Progress: 15579 / 37897
 - `2024-03-12T14:15:38Z` — **Diego Alvarez**: Fix course enrollment capacity race across packages
 - `2024-03-12T14:28:19Z` — **Diego Alvarez**: Restrict role assignment to org admins
 - `2024-03-12T14:45:23Z` — **Amira Hassan**: Add customer communication history notes across packages
+- `2024-03-12T15:27:33Z` — **Priya Nair**: refactor: Refactor CRM repositories for tenant scoping (#7580)
