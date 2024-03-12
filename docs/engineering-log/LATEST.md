@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15572
-- when: 2024-03-12T12:10:21Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 15573
+- when: 2024-03-12T12:25:35Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Update API docs for project time entries
-- checksum: 1f97504865c703565392d58204d552a729e0a117efd8430df5e90b0d7b530bd3
+- kind: perf
+- message: perf: Cache dashboard KPI partial aggregates across packages
+- checksum: 1b76657005656f5130e62c635dd1e83aeaae24188402e2afbdc9623dc3b69823
