@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15588
-- when: 2024-03-12T18:50:36Z
+- commit_index: 15589
+- when: 2024-03-12T19:43:15Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix race condition in notification queue
-- checksum: b5d5f3aaf01471dd353af8b57be7a21e0bebf68f2ad1fc3cc563f8d2d01c6fae
+- kind: feat
+- message: feat: Add performance review cycle entities with better error codes
+- checksum: ba10647adcf653ca9de02e4a8ecb4fab91265227847f3b979ab242167f5b896b
