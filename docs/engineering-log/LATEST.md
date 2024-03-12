@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15589
-- when: 2024-03-12T19:43:15Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 15590
+- when: 2024-03-12T19:50:28Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add performance review cycle entities with better error codes
-- checksum: ba10647adcf653ca9de02e4a8ecb4fab91265227847f3b979ab242167f5b896b
+- kind: docs
+- message: docs: Update API docs for project time entries
+- checksum: ac6bbad8ec32462d177bd5bfa3dcf7c0de7ba6442e42bdf17704f0deb1832655
