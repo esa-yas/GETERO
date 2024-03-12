@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15577 / 37897
+Progress: 15578 / 37897
 
-- `2024-03-11T07:17:40Z` — **Marcus Webb**: Enforce tenant isolation on CRM list endpoints in API gateway
 - `2024-03-11T07:54:04Z` — **Sofia Park**: Upgrade Prisma and regenerate client with better error codes
 - `2024-03-11T08:10:17Z` — **Amira Hassan**: feat: Add leave request approval workflow
 - `2024-03-11T08:17:03Z` — **Hannah Lind**: Add leave approval workflow tests
@@ -44,3 +43,4 @@ Progress: 15577 / 37897
 - `2024-03-12T13:09:45Z` — **Grace Osei**: Upgrade Prisma and regenerate client in API gateway
 - `2024-03-12T13:14:56Z` — **Diego Alvarez**: security: Audit log permission grant/revoke events across packages
 - `2024-03-12T14:15:38Z` — **Diego Alvarez**: Fix course enrollment capacity race across packages
+- `2024-03-12T14:28:19Z` — **Diego Alvarez**: Restrict role assignment to org admins
