@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15585
-- when: 2024-03-12T17:16:37Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 15586
+- when: 2024-03-12T17:38:29Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: feat
-- message: Add milestone tracking for projects in API gateway
-- checksum: 68f12ab7b00b1ff38716ddbc09867d95de92d409b8767aa5819137ca62b69b43
+- kind: security
+- message: security: Audit log permission grant/revoke events
+- checksum: a9a96c043799ebe7bf46234fd63167e2facbbd451293990945ab271c265bb201
