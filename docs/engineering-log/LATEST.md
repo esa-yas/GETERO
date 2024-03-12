@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15581
-- when: 2024-03-12T15:41:04Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 15582
+- when: 2024-03-12T15:44:04Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
 - kind: chore
-- message: Refresh seed data for demo organization behind feature flag
-- checksum: 603af12e395411352c0f1ef5ca3d12b218186b6b1e87b8dc1bdd21958b96ffdf
+- message: chore: Update React Query defaults for stale times in API gateway
+- checksum: 17194c758f1d7b6ce49f974059b288a9717baee0ef8f973c21a7a708306e32bf
