@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15568
-- when: 2024-03-12T07:06:49Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 15569
+- when: 2024-03-12T08:42:06Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Upgrade Prisma and regenerate client (#7568)
-- checksum: 96d40ee585fece258e736488abff47dd3b3e6a34571717b10f7f7e0981eb19b5
+- kind: security
+- message: Audit log permission grant/revoke events across packages
+- checksum: 4757a4876770b7295135629cfd4d823985fd17c92e4a369c598888f1d54a00db

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15568 / 37897
+Progress: 15569 / 37897
 
-- `2024-03-10T11:03:41Z` — **Noah Okonkwo**: Enforce tenant isolation on CRM list endpoints
 - `2024-03-10T11:26:06Z` — **Ava Chen**: test: Add course enrollment integration coverage (#7530)
 - `2024-03-10T14:07:28Z` — **Ava Chen**: perf: Batch notification inserts for burst events
 - `2024-03-10T15:25:13Z` — **Ava Chen**: Fix CRM search pagination total count
@@ -44,3 +43,4 @@ Progress: 15568 / 37897
 - `2024-03-12T00:26:55Z` — **Priya Nair**: fix: Fix task assignee unique constraint clash for multi-tenant path
 - `2024-03-12T05:12:00Z` — **Hannah Lind**: Fix attendance timezone boundary after incident review
 - `2024-03-12T07:06:49Z` — **Diego Alvarez**: chore: Upgrade Prisma and regenerate client (#7568)
+- `2024-03-12T08:42:06Z` — **Sofia Park**: Audit log permission grant/revoke events across packages
