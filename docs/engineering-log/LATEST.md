@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15573
-- when: 2024-03-12T12:25:35Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 15574
+- when: 2024-03-12T12:37:12Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Cache dashboard KPI partial aggregates across packages
-- checksum: 1b76657005656f5130e62c635dd1e83aeaae24188402e2afbdc9623dc3b69823
+- kind: feat
+- message: feat: Add lesson progress tracking with better error codes
+- checksum: 75aa4bf59d2d9f6f7af356cf106383e4b6a6068dc81e3d45687036bf3c4bc0ac
