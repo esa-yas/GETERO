@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15574
-- when: 2024-03-12T12:37:12Z
+- commit_index: 15575
+- when: 2024-03-12T13:09:45Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add lesson progress tracking with better error codes
-- checksum: 75aa4bf59d2d9f6f7af356cf106383e4b6a6068dc81e3d45687036bf3c4bc0ac
+- kind: chore
+- message: Upgrade Prisma and regenerate client in API gateway
+- checksum: a2c0d1783562545ca686b2babfc20fb20df82d65ca06e83a4ba43d7f1d658218
