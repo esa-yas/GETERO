@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15565
-- when: 2024-03-12T00:12:47Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 15566
+- when: 2024-03-12T00:26:55Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: feat
-- message: Add deal tracking activity timeline
-- checksum: 7ddeabd6b746add4ddc5935ac3275042039c624c705fbd8b498e17708366d481
+- kind: fix
+- message: fix: Fix task assignee unique constraint clash for multi-tenant path
+- checksum: 6ffb1365e7538f51b60e25712b9f63c089be441966735e793e20277b1c8cfdd1
