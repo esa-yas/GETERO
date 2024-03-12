@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15569
-- when: 2024-03-12T08:42:06Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 15570
+- when: 2024-03-12T09:11:45Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: security
-- message: Audit log permission grant/revoke events across packages
-- checksum: 4757a4876770b7295135629cfd4d823985fd17c92e4a369c598888f1d54a00db
+- kind: feat
+- message: feat: Add opportunity amount forecasting fields
+- checksum: 2b5e5a44087f3fb4a78b0059d280af12b15acf85261f167164f55fb68c3a80c4
