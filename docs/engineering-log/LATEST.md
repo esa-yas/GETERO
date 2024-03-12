@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15586
-- when: 2024-03-12T17:38:29Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 15587
+- when: 2024-03-12T18:17:35Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: security
-- message: security: Audit log permission grant/revoke events
-- checksum: a9a96c043799ebe7bf46234fd63167e2facbbd451293990945ab271c265bb201
+- kind: chore
+- message: chore: Bump Fastify and security-related plugins
+- checksum: 5f7d0a0bc08dc4e089c5ce018d99088910f7f81abe71910d031e13a3776845e9
