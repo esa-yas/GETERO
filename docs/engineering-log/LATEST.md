@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15570
-- when: 2024-03-12T09:11:45Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 15571
+- when: 2024-03-12T11:49:13Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add opportunity amount forecasting fields
-- checksum: 2b5e5a44087f3fb4a78b0059d280af12b15acf85261f167164f55fb68c3a80c4
+- kind: perf
+- message: perf: Add covering indexes for task board queries after incident review
+- checksum: debc92d230f2789d9883182732ffea0c434c7a2767df26b7bed633d43fe5b708
