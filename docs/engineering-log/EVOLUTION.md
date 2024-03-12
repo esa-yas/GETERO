@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15592 / 37897
+Progress: 15593 / 37897
 
-- `2024-03-11T15:56:24Z` — **Elena Rossi**: Split HR module into attendance and leave services for multi-tenant path
 - `2024-03-11T16:02:08Z` — **Jonah Blake**: test: Add project kanban move regression tests with better error codes
 - `2024-03-11T16:37:27Z` — **Leo Petrov**: Audit log permission grant/revoke events with better error codes
 - `2024-03-11T16:59:44Z` — **Sofia Park**: Add webhook endpoint registration across packages
@@ -44,3 +43,4 @@ Progress: 15592 / 37897
 - `2024-03-12T19:50:28Z` — **Kai Nakamura**: docs: Update API docs for project time entries
 - `2024-03-12T20:09:16Z` — **Riley Brooks**: Add contract validation schema tests with better error codes
 - `2024-03-12T21:33:58Z` — **Ava Chen**: feat: Add leave request approval workflow for multi-tenant path
+- `2024-03-12T23:33:01Z` — **Riley Brooks**: security: Enforce tenant isolation on CRM list endpoints in API gateway

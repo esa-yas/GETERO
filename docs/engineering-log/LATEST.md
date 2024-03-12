@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15592
-- when: 2024-03-12T21:33:58Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 15593
+- when: 2024-03-12T23:33:01Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add leave request approval workflow for multi-tenant path
-- checksum: 3e6d7427413ba6f8bc0b43faa00d8949e3ee464f150c33ea2a49845a4032c141
+- kind: security
+- message: security: Enforce tenant isolation on CRM list endpoints in API gateway
+- checksum: 771922c86cdae8bb7f766d02befd59584bd9d6759753502202403db2ed85f730
