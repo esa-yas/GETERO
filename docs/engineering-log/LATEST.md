@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15580
-- when: 2024-03-12T15:27:33Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 15581
+- when: 2024-03-12T15:41:04Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Refactor CRM repositories for tenant scoping (#7580)
-- checksum: 1e7719e6c1c007d9e04942443d1632197467cce122b4e6516d72ee62e0cfae20
+- kind: chore
+- message: Refresh seed data for demo organization behind feature flag
+- checksum: 603af12e395411352c0f1ef5ca3d12b218186b6b1e87b8dc1bdd21958b96ffdf
