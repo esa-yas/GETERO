@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15576
-- when: 2024-03-12T13:14:56Z
+- commit_index: 15577
+- when: 2024-03-12T14:15:38Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: security
-- message: security: Audit log permission grant/revoke events across packages
-- checksum: d7f6817682f1837519a5a913d28b12b044a51064b0cedb16a3b8a42bd522abea
+- kind: fix
+- message: Fix course enrollment capacity race across packages
+- checksum: a07f19fe70d6e12b46f1d8f88b7a418e2536e1bed69d2f6a39a334b6f2ba2e78
