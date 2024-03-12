@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15593 / 37897
+Progress: 15594 / 37897
 
-- `2024-03-11T16:02:08Z` — **Jonah Blake**: test: Add project kanban move regression tests with better error codes
 - `2024-03-11T16:37:27Z` — **Leo Petrov**: Audit log permission grant/revoke events with better error codes
 - `2024-03-11T16:59:44Z` — **Sofia Park**: Add webhook endpoint registration across packages
 - `2024-03-11T17:11:22Z` — **Noah Okonkwo**: Expand roadmap for education module epics
@@ -44,3 +43,4 @@ Progress: 15593 / 37897
 - `2024-03-12T20:09:16Z` — **Riley Brooks**: Add contract validation schema tests with better error codes
 - `2024-03-12T21:33:58Z` — **Ava Chen**: feat: Add leave request approval workflow for multi-tenant path
 - `2024-03-12T23:33:01Z` — **Riley Brooks**: security: Enforce tenant isolation on CRM list endpoints in API gateway
+- `2024-03-12T23:43:20Z` — **Sofia Park**: Cache dashboard KPI partial aggregates in API gateway
