@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15584
-- when: 2024-03-12T16:51:39Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 15585
+- when: 2024-03-12T17:16:37Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: chore
-- message: Align ESLint rules across packages (#7584)
-- checksum: fde218d6df971ffcdbb752f281b81da0d538fbcbb33f0e7ebaf906528216dcfd
+- kind: feat
+- message: Add milestone tracking for projects in API gateway
+- checksum: 68f12ab7b00b1ff38716ddbc09867d95de92d409b8767aa5819137ca62b69b43
