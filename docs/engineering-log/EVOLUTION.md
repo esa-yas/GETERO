@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15615 / 37897
+Progress: 15616 / 37897
 
-- `2024-03-12T13:14:56Z` — **Diego Alvarez**: security: Audit log permission grant/revoke events across packages
 - `2024-03-12T14:15:38Z` — **Diego Alvarez**: Fix course enrollment capacity race across packages
 - `2024-03-12T14:28:19Z` — **Diego Alvarez**: Restrict role assignment to org admins
 - `2024-03-12T14:45:23Z` — **Amira Hassan**: Add customer communication history notes across packages
@@ -44,3 +43,4 @@ Progress: 15615 / 37897
 - `2024-03-13T13:51:41Z` — **Jonah Blake**: test: Add contract validation schema tests in API gateway
 - `2024-03-13T14:20:27Z` — **Theo Martin**: test: Add integration tests for lead conversion
 - `2024-03-13T14:22:24Z` — **Jonah Blake**: fix: Fix leave balance double-decrement behind feature flag
+- `2024-03-13T16:11:05Z` — **Jonah Blake**: Add course enrollment integration coverage behind feature flag
