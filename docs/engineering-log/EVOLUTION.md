@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15606 / 37897
+Progress: 15607 / 37897
 
-- `2024-03-12T05:12:00Z` — **Hannah Lind**: Fix attendance timezone boundary after incident review
 - `2024-03-12T07:06:49Z` — **Diego Alvarez**: chore: Upgrade Prisma and regenerate client (#7568)
 - `2024-03-12T08:42:06Z` — **Sofia Park**: Audit log permission grant/revoke events across packages
 - `2024-03-12T09:11:45Z` — **Theo Martin**: feat: Add opportunity amount forecasting fields
@@ -44,3 +43,4 @@ Progress: 15606 / 37897
 - `2024-03-13T11:36:31Z` — **Hannah Lind**: Fix soft-deleted customers appearing in search
 - `2024-03-13T11:54:32Z` — **Ava Chen**: test: Add course enrollment integration coverage across packages
 - `2024-03-13T12:14:19Z` — **Ava Chen**: test: Expand CRM customer search unit tests across packages
+- `2024-03-13T12:31:54Z` — **Marcus Webb**: fix: Fix task assignee unique constraint clash

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15606
-- when: 2024-03-13T12:14:19Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 15607
+- when: 2024-03-13T12:31:54Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: test
-- message: test: Expand CRM customer search unit tests across packages
-- checksum: a6c9c0322d75144a0152260bd4ade26598067d75b33e7bc975ffc65c3b8142e1
+- kind: fix
+- message: fix: Fix task assignee unique constraint clash
+- checksum: 76ebfb6e0575449e8f0abceafdb56bf1d5a88aebd5b2e60f251bdc93082a1185
