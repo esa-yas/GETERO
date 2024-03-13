@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15604 / 37897
+Progress: 15605 / 37897
 
-- `2024-03-12T00:12:47Z` — **Grace Osei**: Add deal tracking activity timeline
 - `2024-03-12T00:26:55Z` — **Priya Nair**: fix: Fix task assignee unique constraint clash for multi-tenant path
 - `2024-03-12T05:12:00Z` — **Hannah Lind**: Fix attendance timezone boundary after incident review
 - `2024-03-12T07:06:49Z` — **Diego Alvarez**: chore: Upgrade Prisma and regenerate client (#7568)
@@ -44,3 +43,4 @@ Progress: 15604 / 37897
 - `2024-03-13T10:21:06Z` — **Jonah Blake**: Enforce tenant isolation on CRM list endpoints with better error codes
 - `2024-03-13T10:53:58Z` — **Jonah Blake**: refactor: Split HR module into attendance and leave services after incident review
 - `2024-03-13T11:36:31Z` — **Hannah Lind**: Fix soft-deleted customers appearing in search
+- `2024-03-13T11:54:32Z` — **Ava Chen**: test: Add course enrollment integration coverage across packages

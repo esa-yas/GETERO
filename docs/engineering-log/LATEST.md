@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15604
-- when: 2024-03-13T11:36:31Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 15605
+- when: 2024-03-13T11:54:32Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix soft-deleted customers appearing in search
-- checksum: 0cbeb84bc857adbac5069c22599e12c5577c12a4055fbfc881ee8ceeaa281d54
+- kind: test
+- message: test: Add course enrollment integration coverage across packages
+- checksum: d3e5ee6c91ea8ab7a1b38692b492247aa6429f9917240a39ef7f054d05befcc0
