@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15607
-- when: 2024-03-13T12:31:54Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 15608
+- when: 2024-03-13T12:34:12Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix task assignee unique constraint clash
-- checksum: 76ebfb6e0575449e8f0abceafdb56bf1d5a88aebd5b2e60f251bdc93082a1185
+- kind: perf
+- message: Add covering indexes for task board queries for multi-tenant path
+- checksum: 8ffb2bc32272684faca7294b20dff3e953ebff64b77d55f2da7ec6904efa63a6
