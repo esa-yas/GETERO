@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15619
-- when: 2024-03-13T17:53:03Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 15620
+- when: 2024-03-13T18:14:35Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: security
-- message: Validate webhook secret length requirements
-- checksum: 4af12a1039ed7bc40f87c65d830e6fc301f0a6bcf8e037ab291defb6f84cb658
+- kind: chore
+- message: chore: Bump Fastify and security-related plugins
+- checksum: 67122bf537830d645db45cbeaea1ab74f33ceb355a7f62f2a10b2a71fbc5f15a
