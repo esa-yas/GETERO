@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15598
-- when: 2024-03-13T07:17:56Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 15599
+- when: 2024-03-13T07:22:02Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add learning path composition across packages
-- checksum: d5061583b17c02333d4117e37ff853a2cbb8b96ccc3fe968d5d69eeb3eb03032
+- kind: fix
+- message: Fix soft-deleted customers appearing in search
+- checksum: e74bd68befe1072324e16b539beed07f57868a96bae86ff7f656c73f6ab7616d
