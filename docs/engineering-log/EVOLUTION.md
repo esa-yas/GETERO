@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15614 / 37897
+Progress: 15615 / 37897
 
-- `2024-03-12T13:09:45Z` — **Grace Osei**: Upgrade Prisma and regenerate client in API gateway
 - `2024-03-12T13:14:56Z` — **Diego Alvarez**: security: Audit log permission grant/revoke events across packages
 - `2024-03-12T14:15:38Z` — **Diego Alvarez**: Fix course enrollment capacity race across packages
 - `2024-03-12T14:28:19Z` — **Diego Alvarez**: Restrict role assignment to org admins
@@ -44,3 +43,4 @@ Progress: 15614 / 37897
 - `2024-03-13T13:11:07Z` — **Diego Alvarez**: fix: Fix file upload MIME allowlist bypass
 - `2024-03-13T13:51:41Z` — **Jonah Blake**: test: Add contract validation schema tests in API gateway
 - `2024-03-13T14:20:27Z` — **Theo Martin**: test: Add integration tests for lead conversion
+- `2024-03-13T14:22:24Z` — **Jonah Blake**: fix: Fix leave balance double-decrement behind feature flag
