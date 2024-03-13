@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15599
-- when: 2024-03-13T07:22:02Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 15600
+- when: 2024-03-13T07:38:47Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix soft-deleted customers appearing in search
-- checksum: e74bd68befe1072324e16b539beed07f57868a96bae86ff7f656c73f6ab7616d
+- kind: security
+- message: security: Audit log permission grant/revoke events
+- checksum: 12335f0311df346c0878ed593693418f212e7c98dbeaa824862b767b21ec0796
