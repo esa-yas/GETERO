@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15617 / 37897
+Progress: 15618 / 37897
 
-- `2024-03-12T14:28:19Z` — **Diego Alvarez**: Restrict role assignment to org admins
 - `2024-03-12T14:45:23Z` — **Amira Hassan**: Add customer communication history notes across packages
 - `2024-03-12T15:27:33Z` — **Priya Nair**: refactor: Refactor CRM repositories for tenant scoping (#7580)
 - `2024-03-12T15:41:04Z` — **Theo Martin**: Refresh seed data for demo organization behind feature flag
@@ -44,3 +43,4 @@ Progress: 15617 / 37897
 - `2024-03-13T14:22:24Z` — **Jonah Blake**: fix: Fix leave balance double-decrement behind feature flag
 - `2024-03-13T16:11:05Z` — **Jonah Blake**: Add course enrollment integration coverage behind feature flag
 - `2024-03-13T16:55:36Z` — **Theo Martin**: perf: Improve database indexing strategy for CRM behind feature flag
+- `2024-03-13T17:21:51Z` — **Hannah Lind**: Add milestone tracking for projects
