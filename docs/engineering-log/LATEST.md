@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15601
-- when: 2024-03-13T09:39:51Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 15602
+- when: 2024-03-13T10:21:06Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add contract validation schema tests for multi-tenant path
-- checksum: c8b6ebcc6a899332b70dd19babfd3f8a2a6e9f73348409ae416ed792e4656ce6
+- kind: security
+- message: Enforce tenant isolation on CRM list endpoints with better error codes
+- checksum: ed980bd56d314a3c42c166ecacc74a5f31a4203f964436e0393765dab0e7d043

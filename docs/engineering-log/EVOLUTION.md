@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15601 / 37897
+Progress: 15602 / 37897
 
-- `2024-03-11T20:16:22Z` — **Theo Martin**: Add time entry logging API
 - `2024-03-11T20:17:44Z` — **Grace Osei**: docs: Expand roadmap for education module epics across packages
 - `2024-03-11T20:29:55Z` — **Grace Osei**: feat: Add webhook endpoint registration
 - `2024-03-12T00:12:47Z` — **Grace Osei**: Add deal tracking activity timeline
@@ -44,3 +43,4 @@ Progress: 15601 / 37897
 - `2024-03-13T07:22:02Z` — **Theo Martin**: Fix soft-deleted customers appearing in search
 - `2024-03-13T07:38:47Z` — **Riley Brooks**: security: Audit log permission grant/revoke events
 - `2024-03-13T09:39:51Z` — **Sofia Park**: test: Add contract validation schema tests for multi-tenant path
+- `2024-03-13T10:21:06Z` — **Jonah Blake**: Enforce tenant isolation on CRM list endpoints with better error codes
