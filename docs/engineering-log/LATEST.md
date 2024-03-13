@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15597
-- when: 2024-03-13T04:22:33Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 15598
+- when: 2024-03-13T07:17:56Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix sprint date validation when overlapping
-- checksum: 884d9f5b3102cb12a882746e1e6a97cabf5ed3093f01b2baa15fa43518e85c6e
+- kind: feat
+- message: feat: Add learning path composition across packages
+- checksum: d5061583b17c02333d4117e37ff853a2cbb8b96ccc3fe968d5d69eeb3eb03032
