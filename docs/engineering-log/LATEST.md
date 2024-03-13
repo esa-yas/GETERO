@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15595
-- when: 2024-03-13T00:09:31Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 15596
+- when: 2024-03-13T03:08:00Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add contract validation schema tests (#7595)
-- checksum: 97e0d050e5d020c76e778b1d7374545eb6723e4a7496498e8fedddd0d215305a
+- kind: refactor
+- message: refactor: Refactor CRM repositories for tenant scoping behind feature flag
+- checksum: d54950698d37285fb7596a4ff4eb3d3d182087a29887691b39d22e1760208a38
