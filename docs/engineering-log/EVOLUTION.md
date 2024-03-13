@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15611 / 37897
+Progress: 15612 / 37897
 
-- `2024-03-12T12:10:21Z` — **Kai Nakamura**: docs: Update API docs for project time entries
 - `2024-03-12T12:25:35Z` — **Amira Hassan**: perf: Cache dashboard KPI partial aggregates across packages
 - `2024-03-12T12:37:12Z` — **Grace Osei**: feat: Add lesson progress tracking with better error codes
 - `2024-03-12T13:09:45Z` — **Grace Osei**: Upgrade Prisma and regenerate client in API gateway
@@ -44,3 +43,4 @@ Progress: 15611 / 37897
 - `2024-03-13T12:48:46Z` — **Leo Petrov**: Document CRM pipeline stage contracts with better error codes
 - `2024-03-13T12:58:10Z` — **Sofia Park**: feat: Add project and task domain models
 - `2024-03-13T13:03:12Z` — **Grace Osei**: Improve database indexing strategy for CRM
+- `2024-03-13T13:11:07Z` — **Diego Alvarez**: fix: Fix file upload MIME allowlist bypass

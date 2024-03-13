@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15611
-- when: 2024-03-13T13:03:12Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 15612
+- when: 2024-03-13T13:11:07Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: perf
-- message: Improve database indexing strategy for CRM
-- checksum: 9d5fd6d3cf8ee78dbf53fc034b722ffdfb648c535fdffc6ea66ce51a375175b5
+- kind: fix
+- message: fix: Fix file upload MIME allowlist bypass
+- checksum: 4fa58df765d57c460f8c76196decc981b13ecef91a385eea10df95b29288f4c1
