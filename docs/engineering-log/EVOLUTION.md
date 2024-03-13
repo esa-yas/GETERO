@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15596 / 37897
+Progress: 15597 / 37897
 
-- `2024-03-11T17:11:22Z` — **Noah Okonkwo**: Expand roadmap for education module epics
 - `2024-03-11T17:28:59Z` — **Marcus Webb**: Update API docs for project time entries across packages
 - `2024-03-11T18:45:09Z` — **Riley Brooks**: feat: Add employment contract storage model with better error codes
 - `2024-03-11T18:48:13Z` — **Riley Brooks**: Add CRM customer profile model (#7560)
@@ -44,3 +43,4 @@ Progress: 15596 / 37897
 - `2024-03-12T23:43:20Z` — **Sofia Park**: Cache dashboard KPI partial aggregates in API gateway
 - `2024-03-13T00:09:31Z` — **Riley Brooks**: test: Add contract validation schema tests (#7595)
 - `2024-03-13T03:08:00Z` — **Hannah Lind**: refactor: Refactor CRM repositories for tenant scoping behind feature flag
+- `2024-03-13T04:22:33Z` — **Marcus Webb**: Fix sprint date validation when overlapping

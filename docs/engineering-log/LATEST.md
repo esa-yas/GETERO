@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15596
-- when: 2024-03-13T03:08:00Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 15597
+- when: 2024-03-13T04:22:33Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Refactor CRM repositories for tenant scoping behind feature flag
-- checksum: d54950698d37285fb7596a4ff4eb3d3d182087a29887691b39d22e1760208a38
+- kind: fix
+- message: Fix sprint date validation when overlapping
+- checksum: 884d9f5b3102cb12a882746e1e6a97cabf5ed3093f01b2baa15fa43518e85c6e
