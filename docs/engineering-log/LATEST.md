@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15620
-- when: 2024-03-13T18:14:35Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 15621
+- when: 2024-03-13T19:12:59Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Bump Fastify and security-related plugins
-- checksum: 67122bf537830d645db45cbeaea1ab74f33ceb355a7f62f2a10b2a71fbc5f15a
+- kind: refactor
+- message: Extract project permission checks shared helper with better error codes
+- checksum: 9a2a81439af0296528b8840a6acc0f9cc0063c9e9115e7b49ed1d622000445c5
