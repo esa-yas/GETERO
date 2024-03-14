@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15636
-- when: 2024-03-14T10:36:29Z
+- commit_index: 15637
+- when: 2024-03-14T10:39:27Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: security
-- message: Enforce tenant isolation on CRM list endpoints
-- checksum: d44035ef01fddb6dbf5ae9ce8bf528167d37ef5e5f73725db0a4ceec0f0ecb15
+- kind: fix
+- message: Fix course enrollment capacity race (#7637)
+- checksum: 97487bac0fc02ebc47087f1e21e3f3ab300b59cc4fd6902e4c69e8fe6c755019
