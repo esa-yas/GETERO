@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15651 / 37897
+Progress: 15652 / 37897
 
-- `2024-03-13T13:11:07Z` — **Diego Alvarez**: fix: Fix file upload MIME allowlist bypass
 - `2024-03-13T13:51:41Z` — **Jonah Blake**: test: Add contract validation schema tests in API gateway
 - `2024-03-13T14:20:27Z` — **Theo Martin**: test: Add integration tests for lead conversion
 - `2024-03-13T14:22:24Z` — **Jonah Blake**: fix: Fix leave balance double-decrement behind feature flag
@@ -44,3 +43,4 @@ Progress: 15651 / 37897
 - `2024-03-14T16:46:09Z` — **Jonah Blake**: fix: Fix file upload MIME allowlist bypass (#7649)
 - `2024-03-14T16:55:29Z` — **Priya Nair**: Fix race condition in notification queue
 - `2024-03-14T17:10:09Z` — **Jonah Blake**: Add covering indexes for task board queries with better error codes
+- `2024-03-14T17:37:26Z` — **Jonah Blake**: security: Enforce tenant isolation on CRM list endpoints
