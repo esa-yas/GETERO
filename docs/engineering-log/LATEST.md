@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15635
-- when: 2024-03-14T09:45:21Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 15636
+- when: 2024-03-14T10:36:29Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: test
-- message: Add integration tests for lead conversion for multi-tenant path
-- checksum: a11a629b115e7f9c94233d23a59770e476792584e9868a7708641a44912b445d
+- kind: security
+- message: Enforce tenant isolation on CRM list endpoints
+- checksum: d44035ef01fddb6dbf5ae9ce8bf528167d37ef5e5f73725db0a4ceec0f0ecb15

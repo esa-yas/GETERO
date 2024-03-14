@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15635 / 37897
+Progress: 15636 / 37897
 
-- `2024-03-13T03:08:00Z` — **Hannah Lind**: refactor: Refactor CRM repositories for tenant scoping behind feature flag
 - `2024-03-13T04:22:33Z` — **Marcus Webb**: Fix sprint date validation when overlapping
 - `2024-03-13T07:17:56Z` — **Leo Petrov**: feat: Add learning path composition across packages
 - `2024-03-13T07:22:02Z` — **Theo Martin**: Fix soft-deleted customers appearing in search
@@ -44,3 +43,4 @@ Progress: 15635 / 37897
 - `2024-03-14T09:02:05Z` — **Marcus Webb**: Refresh seed data for demo organization across packages
 - `2024-03-14T09:42:05Z` — **Hannah Lind**: feat: Add sprint planning entities (#7634)
 - `2024-03-14T09:45:21Z` — **Jonah Blake**: Add integration tests for lead conversion for multi-tenant path
+- `2024-03-14T10:36:29Z` — **Marcus Webb**: Enforce tenant isolation on CRM list endpoints
