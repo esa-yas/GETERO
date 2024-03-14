@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15653 / 37897
+Progress: 15654 / 37897
 
-- `2024-03-13T14:20:27Z` — **Theo Martin**: test: Add integration tests for lead conversion
 - `2024-03-13T14:22:24Z` — **Jonah Blake**: fix: Fix leave balance double-decrement behind feature flag
 - `2024-03-13T16:11:05Z` — **Jonah Blake**: Add course enrollment integration coverage behind feature flag
 - `2024-03-13T16:55:36Z` — **Theo Martin**: perf: Improve database indexing strategy for CRM behind feature flag
@@ -44,3 +43,4 @@ Progress: 15653 / 37897
 - `2024-03-14T17:10:09Z` — **Jonah Blake**: Add covering indexes for task board queries with better error codes
 - `2024-03-14T17:37:26Z` — **Jonah Blake**: security: Enforce tenant isolation on CRM list endpoints
 - `2024-03-14T17:37:44Z` — **Diego Alvarez**: test: Add course enrollment integration coverage across packages
+- `2024-03-14T17:40:48Z` — **Diego Alvarez**: Add attendance clock-in/out endpoints in API gateway

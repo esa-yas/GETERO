@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15653
-- when: 2024-03-14T17:37:44Z
+- commit_index: 15654
+- when: 2024-03-14T17:40:48Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add course enrollment integration coverage across packages
-- checksum: 9228fbc037299837078099f7e843ed21d707923d561ddcec762f5b08f289e9e5
+- kind: feat
+- message: Add attendance clock-in/out endpoints in API gateway
+- checksum: 152abf7adcd4ccccde5265c5e99be5a341c2002d5545c5e89dadfbeab1e66b9b
