@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15649
-- when: 2024-03-14T16:46:09Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 15650
+- when: 2024-03-14T16:55:29Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
 - kind: fix
-- message: fix: Fix file upload MIME allowlist bypass (#7649)
-- checksum: 4010caf5a0bf6fad5e1536a983e863ed543051a36c345ee77b2c915f08e3ddba
+- message: Fix race condition in notification queue
+- checksum: f803f62ab8f8fb37753f996649e7631903886c3da082d568ea9712bd71580173
