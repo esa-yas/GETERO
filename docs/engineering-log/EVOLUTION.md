@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15641 / 37897
+Progress: 15642 / 37897
 
-- `2024-03-13T10:21:06Z` — **Jonah Blake**: Enforce tenant isolation on CRM list endpoints with better error codes
 - `2024-03-13T10:53:58Z` — **Jonah Blake**: refactor: Split HR module into attendance and leave services after incident review
 - `2024-03-13T11:36:31Z` — **Hannah Lind**: Fix soft-deleted customers appearing in search
 - `2024-03-13T11:54:32Z` — **Ava Chen**: test: Add course enrollment integration coverage across packages
@@ -44,3 +43,4 @@ Progress: 15641 / 37897
 - `2024-03-14T11:09:17Z` — **Jonah Blake**: feat: Add customer communication history notes for multi-tenant path
 - `2024-03-14T11:18:04Z` — **Leo Petrov**: security: Validate webhook secret length requirements
 - `2024-03-14T12:19:17Z` — **Amira Hassan**: chore: Upgrade Prisma and regenerate client
+- `2024-03-14T12:22:39Z` — **Leo Petrov**: feat: Add deal tracking activity timeline behind feature flag
