@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15637
-- when: 2024-03-14T10:39:27Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 15638
+- when: 2024-03-14T11:05:16Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
 - kind: fix
-- message: Fix course enrollment capacity race (#7637)
-- checksum: 97487bac0fc02ebc47087f1e21e3f3ab300b59cc4fd6902e4c69e8fe6c755019
+- message: fix: Fix pipeline stage reorder off-by-one
+- checksum: 6cb92bb5a2c949bd2c23ff9ef5af6fb27e99d77ff8074cbd835675e675667aa1

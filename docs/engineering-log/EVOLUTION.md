@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15637 / 37897
+Progress: 15638 / 37897
 
-- `2024-03-13T07:17:56Z` — **Leo Petrov**: feat: Add learning path composition across packages
 - `2024-03-13T07:22:02Z` — **Theo Martin**: Fix soft-deleted customers appearing in search
 - `2024-03-13T07:38:47Z` — **Riley Brooks**: security: Audit log permission grant/revoke events
 - `2024-03-13T09:39:51Z` — **Sofia Park**: test: Add contract validation schema tests for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 15637 / 37897
 - `2024-03-14T09:45:21Z` — **Jonah Blake**: Add integration tests for lead conversion for multi-tenant path
 - `2024-03-14T10:36:29Z` — **Marcus Webb**: Enforce tenant isolation on CRM list endpoints
 - `2024-03-14T10:39:27Z` — **Marcus Webb**: Fix course enrollment capacity race (#7637)
+- `2024-03-14T11:05:16Z` — **Kai Nakamura**: fix: Fix pipeline stage reorder off-by-one
