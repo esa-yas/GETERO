@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15640
-- when: 2024-03-14T11:18:04Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 15641
+- when: 2024-03-14T12:19:17Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: security
-- message: security: Validate webhook secret length requirements
-- checksum: 5b0c33c1b90dcd50767b0f74fe258f0acbce3850073819d919de4ed3c064ac78
+- kind: chore
+- message: chore: Upgrade Prisma and regenerate client
+- checksum: 39433247b26117e226f4fc707a9cf230f5e99cc4aa2be1666470cf8fabf09272
