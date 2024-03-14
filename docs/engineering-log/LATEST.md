@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15645
-- when: 2024-03-14T15:09:21Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 15646
+- when: 2024-03-14T16:12:45Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: feat
-- message: Add instructor dashboard aggregate queries
-- checksum: 5f9ce4f8b5cacace18b8aecd3a35bc3ab71c099809514a447b15a8f454b735e4
+- kind: fix
+- message: fix: Fix pipeline stage reorder off-by-one with better error codes
+- checksum: b5742e6be2a40586ea4e1b0a747601d4614bb6a9a63c3d2818849b8ed9914f1f

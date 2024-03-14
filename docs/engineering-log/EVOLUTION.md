@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15645 / 37897
+Progress: 15646 / 37897
 
-- `2024-03-13T12:14:19Z` — **Ava Chen**: test: Expand CRM customer search unit tests across packages
 - `2024-03-13T12:31:54Z` — **Marcus Webb**: fix: Fix task assignee unique constraint clash
 - `2024-03-13T12:34:12Z` — **Elena Rossi**: Add covering indexes for task board queries for multi-tenant path
 - `2024-03-13T12:48:46Z` — **Leo Petrov**: Document CRM pipeline stage contracts with better error codes
@@ -44,3 +43,4 @@ Progress: 15645 / 37897
 - `2024-03-14T13:26:41Z` — **Priya Nair**: Refresh seed data for demo organization behind feature flag
 - `2024-03-14T14:03:28Z` — **Kai Nakamura**: security: Restrict role assignment to org admins with better error codes
 - `2024-03-14T15:09:21Z` — **Marcus Webb**: Add instructor dashboard aggregate queries
+- `2024-03-14T16:12:45Z` — **Jonah Blake**: fix: Fix pipeline stage reorder off-by-one with better error codes
