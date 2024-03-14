@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15648 / 37897
+Progress: 15649 / 37897
 
-- `2024-03-13T12:48:46Z` — **Leo Petrov**: Document CRM pipeline stage contracts with better error codes
 - `2024-03-13T12:58:10Z` — **Sofia Park**: feat: Add project and task domain models
 - `2024-03-13T13:03:12Z` — **Grace Osei**: Improve database indexing strategy for CRM
 - `2024-03-13T13:11:07Z` — **Diego Alvarez**: fix: Fix file upload MIME allowlist bypass
@@ -44,3 +43,4 @@ Progress: 15648 / 37897
 - `2024-03-14T16:12:45Z` — **Jonah Blake**: fix: Fix pipeline stage reorder off-by-one with better error codes
 - `2024-03-14T16:13:50Z` — **Leo Petrov**: Add task comments and mentions behind feature flag
 - `2024-03-14T16:28:54Z` — **Ava Chen**: feat: Add exam and question bank models
+- `2024-03-14T16:46:09Z` — **Jonah Blake**: fix: Fix file upload MIME allowlist bypass (#7649)
