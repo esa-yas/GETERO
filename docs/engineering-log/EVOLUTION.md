@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15643 / 37897
+Progress: 15644 / 37897
 
-- `2024-03-13T11:36:31Z` — **Hannah Lind**: Fix soft-deleted customers appearing in search
 - `2024-03-13T11:54:32Z` — **Ava Chen**: test: Add course enrollment integration coverage across packages
 - `2024-03-13T12:14:19Z` — **Ava Chen**: test: Expand CRM customer search unit tests across packages
 - `2024-03-13T12:31:54Z` — **Marcus Webb**: fix: Fix task assignee unique constraint clash
@@ -44,3 +43,4 @@ Progress: 15643 / 37897
 - `2024-03-14T12:19:17Z` — **Amira Hassan**: chore: Upgrade Prisma and regenerate client
 - `2024-03-14T12:22:39Z` — **Leo Petrov**: feat: Add deal tracking activity timeline behind feature flag
 - `2024-03-14T13:26:41Z` — **Priya Nair**: Refresh seed data for demo organization behind feature flag
+- `2024-03-14T14:03:28Z` — **Kai Nakamura**: security: Restrict role assignment to org admins with better error codes
