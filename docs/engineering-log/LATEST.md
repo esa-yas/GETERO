@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15626
-- when: 2024-03-14T00:43:16Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 15627
+- when: 2024-03-14T01:02:46Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: security
-- message: security: Enforce tenant isolation on CRM list endpoints (#7626)
-- checksum: f9ff77e0df8ecc31ce5f644007d8b98f424785f76acc6728ccafd213d03e44a9
+- kind: feat
+- message: feat: Add milestone tracking for projects
+- checksum: 6950a1482317105f783678586b6c15add46c62dba163c40bb9265a133ea7ef7d
