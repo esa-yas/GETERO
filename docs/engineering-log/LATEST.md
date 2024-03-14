@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15631
-- when: 2024-03-14T07:20:50Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 15632
+- when: 2024-03-14T08:14:50Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: feat
-- message: Add time entry logging API across packages
-- checksum: 32f21bb7a1a0e687dcbf93f38b45f419befc5562601ce261da9b620690d9a9e9
+- kind: docs
+- message: docs: Document LMS certificate generation rules
+- checksum: 306b4fd3dc8055cac897943b7627e054f7ec497eabaaa3796046385d3323bb1b

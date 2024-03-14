@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15631 / 37897
+Progress: 15632 / 37897
 
-- `2024-03-12T21:33:58Z` — **Ava Chen**: feat: Add leave request approval workflow for multi-tenant path
 - `2024-03-12T23:33:01Z` — **Riley Brooks**: security: Enforce tenant isolation on CRM list endpoints in API gateway
 - `2024-03-12T23:43:20Z` — **Sofia Park**: Cache dashboard KPI partial aggregates in API gateway
 - `2024-03-13T00:09:31Z` — **Riley Brooks**: test: Add contract validation schema tests (#7595)
@@ -44,3 +43,4 @@ Progress: 15631 / 37897
 - `2024-03-14T02:51:43Z` — **Leo Petrov**: chore: Align ESLint rules across packages
 - `2024-03-14T07:18:46Z` — **Elena Rossi**: Refactor CRM repositories for tenant scoping after incident review
 - `2024-03-14T07:20:50Z` — **Amira Hassan**: Add time entry logging API across packages
+- `2024-03-14T08:14:50Z` — **Theo Martin**: docs: Document LMS certificate generation rules
