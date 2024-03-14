@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15642
-- when: 2024-03-14T12:22:39Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 15643
+- when: 2024-03-14T13:26:41Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add deal tracking activity timeline behind feature flag
-- checksum: 31efe6b7b4c28e7d48f2b15cad344fe380aa58b6ed51dad76ff038efd959f695
+- kind: chore
+- message: Refresh seed data for demo organization behind feature flag
+- checksum: 32e58549df210e4171754782a3a34c0d30e116b94893cb374199c7081e3e498e
