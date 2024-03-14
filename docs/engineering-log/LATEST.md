@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15647
-- when: 2024-03-14T16:13:50Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 15648
+- when: 2024-03-14T16:28:54Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
 - kind: feat
-- message: Add task comments and mentions behind feature flag
-- checksum: 235a93308ed310227c20030be303e3f10f5aed88993f5296acbc8e4f22cb8053
+- message: feat: Add exam and question bank models
+- checksum: bca248277cf45aaa8eb96d703b32663119cf45d12cd5b4488e70b6b3cb6aa7fd
