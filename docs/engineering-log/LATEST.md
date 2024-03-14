@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15632
-- when: 2024-03-14T08:14:50Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 15633
+- when: 2024-03-14T09:02:05Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Document LMS certificate generation rules
-- checksum: 306b4fd3dc8055cac897943b7627e054f7ec497eabaaa3796046385d3323bb1b
+- kind: chore
+- message: Refresh seed data for demo organization across packages
+- checksum: cf1cd88ce0a2c41071431166b3c8fadfdb663d607e7048d73a5229b1ee033dfb
