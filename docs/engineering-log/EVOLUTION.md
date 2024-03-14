@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15656 / 37897
+Progress: 15657 / 37897
 
-- `2024-03-13T16:55:36Z` — **Theo Martin**: perf: Improve database indexing strategy for CRM behind feature flag
 - `2024-03-13T17:21:51Z` — **Hannah Lind**: Add milestone tracking for projects
 - `2024-03-13T17:53:03Z` — **Hannah Lind**: Validate webhook secret length requirements
 - `2024-03-13T18:14:35Z` — **Noah Okonkwo**: chore: Bump Fastify and security-related plugins
@@ -44,3 +43,4 @@ Progress: 15656 / 37897
 - `2024-03-14T17:40:48Z` — **Diego Alvarez**: Add attendance clock-in/out endpoints in API gateway
 - `2024-03-14T17:44:31Z` — **Hannah Lind**: feat: Add milestone tracking for projects (#7655)
 - `2024-03-14T18:55:22Z` — **Riley Brooks**: feat: Add lesson progress tracking for multi-tenant path
+- `2024-03-14T19:18:04Z` — **Kai Nakamura**: fix: Fix CRM search pagination total count behind feature flag
