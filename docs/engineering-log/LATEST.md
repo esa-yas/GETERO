@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15644
-- when: 2024-03-14T14:03:28Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 15645
+- when: 2024-03-14T15:09:21Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: security
-- message: security: Restrict role assignment to org admins with better error codes
-- checksum: 2148843b589e2be1e4f7fadb0548543156a41e9eb7e11f54f832f51a109957cf
+- kind: feat
+- message: Add instructor dashboard aggregate queries
+- checksum: 5f9ce4f8b5cacace18b8aecd3a35bc3ab71c099809514a447b15a8f454b735e4
