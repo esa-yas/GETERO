@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15634
-- when: 2024-03-14T09:42:05Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 15635
+- when: 2024-03-14T09:45:21Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add sprint planning entities (#7634)
-- checksum: c60ea0ea1e515ae62fad23e5eec0d4319d5ebb3a40d09da4daa7e21865479ada
+- kind: test
+- message: Add integration tests for lead conversion for multi-tenant path
+- checksum: a11a629b115e7f9c94233d23a59770e476792584e9868a7708641a44912b445d
