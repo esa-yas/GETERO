@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15679
-- when: 2024-03-15T09:49:24Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 15680
+- when: 2024-03-15T10:29:36Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix exam attempt score rounding
-- checksum: 98c5568e0d3b4029e410a2330764a274092cc8f5903e67173e734edca1fa7596
+- kind: test
+- message: test: Add project kanban move regression tests with better error codes
+- checksum: bcb6a0ad22536700f9cab4ca0a5e517c372ff807aeab2adb7f868868c07b8b3f
