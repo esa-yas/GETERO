@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15678
-- when: 2024-03-15T09:10:50Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 15679
+- when: 2024-03-15T09:49:24Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Update React Query defaults for stale times
-- checksum: 439b024fb7392a60cc56b04bb9d5809b2b1e8f6a0756c9b6bb7b74b0927cdc3b
+- kind: fix
+- message: fix: Fix exam attempt score rounding
+- checksum: 98c5568e0d3b4029e410a2330764a274092cc8f5903e67173e734edca1fa7596
