@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15696 / 37897
+Progress: 15697 / 37897
 
-- `2024-03-14T19:18:04Z` — **Kai Nakamura**: fix: Fix CRM search pagination total count behind feature flag
 - `2024-03-14T20:12:09Z` — **Riley Brooks**: chore: Align ESLint rules across packages for multi-tenant path
 - `2024-03-14T20:31:46Z` — **Amira Hassan**: test: Add course enrollment integration coverage after incident review
 - `2024-03-14T20:35:13Z` — **Leo Petrov**: fix: Fix task assignee unique constraint clash for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 15696 / 37897
 - `2024-03-15T18:38:09Z` — **Diego Alvarez**: Fix attendance timezone boundary with better error codes
 - `2024-03-15T19:06:55Z` — **Ava Chen**: Normalize list DTO mappers across modules behind feature flag
 - `2024-03-15T20:37:26Z` — **Amira Hassan**: Update API docs for project time entries across packages
+- `2024-03-15T22:19:04Z` — **Grace Osei**: fix: Fix file upload MIME allowlist bypass for multi-tenant path
