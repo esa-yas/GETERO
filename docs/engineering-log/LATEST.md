@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15685
-- when: 2024-03-15T13:07:59Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 15686
+- when: 2024-03-15T13:15:41Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: docs
-- message: Add HR leave policy configuration guide with better error codes
-- checksum: 9f7aa22333d12b82ee3a3e010ffe67c380736839d05e4cd9f8630b2f01d3f0c5
+- kind: feat
+- message: Add LMS course and lesson schema across packages
+- checksum: 330e13fbb0c3efb97aaa42f608d2c8d75f43ad329998438e0edfe8c4df0eaa77
