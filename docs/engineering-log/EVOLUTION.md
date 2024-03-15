@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15698 / 37897
+Progress: 15699 / 37897
 
-- `2024-03-14T20:31:46Z` — **Amira Hassan**: test: Add course enrollment integration coverage after incident review
 - `2024-03-14T20:35:13Z` — **Leo Petrov**: fix: Fix task assignee unique constraint clash for multi-tenant path
 - `2024-03-14T20:41:40Z` — **Amira Hassan**: fix: Fix leave balance double-decrement for multi-tenant path
 - `2024-03-14T21:06:00Z` — **Elena Rossi**: test: Add integration tests for lead conversion across packages
@@ -44,3 +43,4 @@ Progress: 15698 / 37897
 - `2024-03-15T20:37:26Z` — **Amira Hassan**: Update API docs for project time entries across packages
 - `2024-03-15T22:19:04Z` — **Grace Osei**: fix: Fix file upload MIME allowlist bypass for multi-tenant path
 - `2024-03-15T22:23:45Z` — **Grace Osei**: security: Restrict role assignment to org admins in API gateway
+- `2024-03-15T22:40:58Z` — **Marcus Webb**: Simplify LMS progress calculation pipeline in API gateway

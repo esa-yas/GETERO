@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15698
-- when: 2024-03-15T22:23:45Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 15699
+- when: 2024-03-15T22:40:58Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: security
-- message: security: Restrict role assignment to org admins in API gateway
-- checksum: 312672d42f4c86c903186fccc15fb4587f0ca6a9b5bf1cf571b4151a422ad1a7
+- kind: refactor
+- message: Simplify LMS progress calculation pipeline in API gateway
+- checksum: 4cca92e9ee33691edd4dddb05329570fa60b681e5be9cc73042b7ce4a7d7a79b
