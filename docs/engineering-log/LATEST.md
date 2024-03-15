@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15666
-- when: 2024-03-15T05:23:54Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 15667
+- when: 2024-03-15T05:38:10Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix sprint date validation when overlapping
-- checksum: b5057e469662498a604c116f97d87a3b0629a076d5c6b46484109c33be4b7806
+- kind: chore
+- message: chore: Align ESLint rules across packages
+- checksum: 2b552f05bf8f092eb9f1967dd85158ef05c1ce5081243a272aa7a9e6a663fe9d
