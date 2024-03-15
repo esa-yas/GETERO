@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15700 / 37897
+Progress: 15701 / 37897
 
-- `2024-03-14T20:41:40Z` — **Amira Hassan**: fix: Fix leave balance double-decrement for multi-tenant path
 - `2024-03-14T21:06:00Z` — **Elena Rossi**: test: Add integration tests for lead conversion across packages
 - `2024-03-14T21:55:09Z` — **Hannah Lind**: fix: Fix CRM search pagination total count behind feature flag
 - `2024-03-15T00:21:35Z` — **Hannah Lind**: Add contract validation schema tests
@@ -44,3 +43,4 @@ Progress: 15700 / 37897
 - `2024-03-15T22:23:45Z` — **Grace Osei**: security: Restrict role assignment to org admins in API gateway
 - `2024-03-15T22:40:58Z` — **Marcus Webb**: Simplify LMS progress calculation pipeline in API gateway
 - `2024-03-15T22:44:27Z` — **Kai Nakamura**: Fix race condition in notification queue
+- `2024-03-15T23:45:23Z` — **Grace Osei**: chore: Refresh seed data for demo organization
