@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15670
-- when: 2024-03-15T07:32:30Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 15671
+- when: 2024-03-15T07:42:13Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Refactor CRM repositories for tenant scoping
-- checksum: 7ed53f5625027feb4278e62c84fccae63da3535911f55bfeace807b2f8dfd026
+- kind: feat
+- message: Add Kanban column configuration per project (#7671)
+- checksum: 7ecd725fb3c33de69b6c318029a801749fe59548230a8659595e3e2ee3ba9d71
