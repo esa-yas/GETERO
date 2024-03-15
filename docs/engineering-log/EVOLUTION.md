@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15689 / 37897
+Progress: 15690 / 37897
 
-- `2024-03-14T16:55:29Z` — **Priya Nair**: Fix race condition in notification queue
 - `2024-03-14T17:10:09Z` — **Jonah Blake**: Add covering indexes for task board queries with better error codes
 - `2024-03-14T17:37:26Z` — **Jonah Blake**: security: Enforce tenant isolation on CRM list endpoints
 - `2024-03-14T17:37:44Z` — **Diego Alvarez**: test: Add course enrollment integration coverage across packages
@@ -44,3 +43,4 @@ Progress: 15689 / 37897
 - `2024-03-15T13:21:02Z` — **Noah Okonkwo**: refactor: Simplify LMS progress calculation pipeline across packages
 - `2024-03-15T14:30:48Z` — **Ava Chen**: feat: Add instructor dashboard aggregate queries for multi-tenant path
 - `2024-03-15T15:03:27Z` — **Grace Osei**: Align ESLint rules across packages for multi-tenant path
+- `2024-03-15T15:30:14Z` — **Leo Petrov**: Batch notification inserts for burst events across packages

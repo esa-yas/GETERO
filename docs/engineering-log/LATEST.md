@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15689
-- when: 2024-03-15T15:03:27Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 15690
+- when: 2024-03-15T15:30:14Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: chore
-- message: Align ESLint rules across packages for multi-tenant path
-- checksum: 02df0f728e361c989d1596029a04c79c317acb7a4e91fca634bb1f3f3c4128f5
+- kind: perf
+- message: Batch notification inserts for burst events across packages
+- checksum: 1578b89eebe41b7aa6aad2fe0b7f637a47554eb50ee9bbc6f0b780ac7454b284
