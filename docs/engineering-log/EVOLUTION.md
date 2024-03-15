@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15682 / 37897
+Progress: 15683 / 37897
 
-- `2024-03-14T13:26:41Z` — **Priya Nair**: Refresh seed data for demo organization behind feature flag
 - `2024-03-14T14:03:28Z` — **Kai Nakamura**: security: Restrict role assignment to org admins with better error codes
 - `2024-03-14T15:09:21Z` — **Marcus Webb**: Add instructor dashboard aggregate queries
 - `2024-03-14T16:12:45Z` — **Jonah Blake**: fix: Fix pipeline stage reorder off-by-one with better error codes
@@ -44,3 +43,4 @@ Progress: 15682 / 37897
 - `2024-03-15T10:29:36Z` — **Marcus Webb**: test: Add project kanban move regression tests with better error codes
 - `2024-03-15T10:31:51Z` — **Noah Okonkwo**: fix: Fix course enrollment capacity race behind feature flag
 - `2024-03-15T11:58:01Z` — **Noah Okonkwo**: Add project kanban move regression tests behind feature flag
+- `2024-03-15T12:25:20Z` — **Kai Nakamura**: refactor: Split HR module into attendance and leave services
