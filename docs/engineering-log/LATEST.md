@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15671
-- when: 2024-03-15T07:42:13Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 15672
+- when: 2024-03-15T08:06:12Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: feat
-- message: Add Kanban column configuration per project (#7671)
-- checksum: 7ecd725fb3c33de69b6c318029a801749fe59548230a8659595e3e2ee3ba9d71
+- kind: chore
+- message: chore: Update React Query defaults for stale times
+- checksum: 5c2100cb728f0f0929d6cfede0d5d3ebdd03058be6ce8d710bb97db2e2d3c5c2
