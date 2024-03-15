@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15687 / 37897
+Progress: 15688 / 37897
 
-- `2024-03-14T16:28:54Z` — **Ava Chen**: feat: Add exam and question bank models
 - `2024-03-14T16:46:09Z` — **Jonah Blake**: fix: Fix file upload MIME allowlist bypass (#7649)
 - `2024-03-14T16:55:29Z` — **Priya Nair**: Fix race condition in notification queue
 - `2024-03-14T17:10:09Z` — **Jonah Blake**: Add covering indexes for task board queries with better error codes
@@ -44,3 +43,4 @@ Progress: 15687 / 37897
 - `2024-03-15T13:07:59Z` — **Jonah Blake**: Add HR leave policy configuration guide with better error codes
 - `2024-03-15T13:15:41Z` — **Marcus Webb**: Add LMS course and lesson schema across packages
 - `2024-03-15T13:21:02Z` — **Noah Okonkwo**: refactor: Simplify LMS progress calculation pipeline across packages
+- `2024-03-15T14:30:48Z` — **Ava Chen**: feat: Add instructor dashboard aggregate queries for multi-tenant path
