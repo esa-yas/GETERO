@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15684
-- when: 2024-03-15T12:26:54Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 15685
+- when: 2024-03-15T13:07:59Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: chore
-- message: Bump Fastify and security-related plugins
-- checksum: 93b439282095391aeef03ccd2cc6e2b4a3e7f967318119fdb062c6a17671904a
+- kind: docs
+- message: Add HR leave policy configuration guide with better error codes
+- checksum: 9f7aa22333d12b82ee3a3e010ffe67c380736839d05e4cd9f8630b2f01d3f0c5
