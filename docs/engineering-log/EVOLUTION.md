@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15675 / 37897
+Progress: 15676 / 37897
 
-- `2024-03-14T10:36:29Z` — **Marcus Webb**: Enforce tenant isolation on CRM list endpoints
 - `2024-03-14T10:39:27Z` — **Marcus Webb**: Fix course enrollment capacity race (#7637)
 - `2024-03-14T11:05:16Z` — **Kai Nakamura**: fix: Fix pipeline stage reorder off-by-one
 - `2024-03-14T11:09:17Z` — **Jonah Blake**: feat: Add customer communication history notes for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 15675 / 37897
 - `2024-03-15T08:17:31Z` — **Theo Martin**: Add leave approval workflow tests across packages
 - `2024-03-15T08:38:12Z` — **Diego Alvarez**: fix: Fix race condition in notification queue after incident review
 - `2024-03-15T08:40:05Z` — **Diego Alvarez**: fix: Fix task assignee unique constraint clash for multi-tenant path
+- `2024-03-15T08:46:59Z` — **Theo Martin**: Update React Query defaults for stale times after incident review
