@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15667 / 37897
+Progress: 15668 / 37897
 
-- `2024-03-14T01:45:07Z` — **Theo Martin**: chore: Refresh seed data for demo organization behind feature flag
 - `2024-03-14T02:51:43Z` — **Leo Petrov**: chore: Align ESLint rules across packages
 - `2024-03-14T07:18:46Z` — **Elena Rossi**: Refactor CRM repositories for tenant scoping after incident review
 - `2024-03-14T07:20:50Z` — **Amira Hassan**: Add time entry logging API across packages
@@ -44,3 +43,4 @@ Progress: 15667 / 37897
 - `2024-03-15T03:41:17Z` — **Leo Petrov**: Improve database indexing strategy for CRM with better error codes
 - `2024-03-15T05:23:54Z` — **Leo Petrov**: fix: Fix sprint date validation when overlapping
 - `2024-03-15T05:38:10Z` — **Marcus Webb**: chore: Align ESLint rules across packages
+- `2024-03-15T06:45:51Z` — **Priya Nair**: docs: Expand roadmap for education module epics with better error codes
