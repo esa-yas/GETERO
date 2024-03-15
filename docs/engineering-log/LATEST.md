@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15676
-- when: 2024-03-15T08:46:59Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 15677
+- when: 2024-03-15T09:05:55Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: chore
-- message: Update React Query defaults for stale times after incident review
-- checksum: fecd426d35e20e3faa3198e4f560e225fe5129a388b70b5ee8748883b0d39b4f
+- kind: fix
+- message: fix: Fix WebSocket reconnect storm on mobile networks after incident review
+- checksum: f7507da1284126cfa20322d860ee1078c29a826481a1e1047ab40033eeca1f59
