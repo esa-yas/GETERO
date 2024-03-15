@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15680 / 37897
+Progress: 15681 / 37897
 
-- `2024-03-14T12:19:17Z` — **Amira Hassan**: chore: Upgrade Prisma and regenerate client
 - `2024-03-14T12:22:39Z` — **Leo Petrov**: feat: Add deal tracking activity timeline behind feature flag
 - `2024-03-14T13:26:41Z` — **Priya Nair**: Refresh seed data for demo organization behind feature flag
 - `2024-03-14T14:03:28Z` — **Kai Nakamura**: security: Restrict role assignment to org admins with better error codes
@@ -44,3 +43,4 @@ Progress: 15680 / 37897
 - `2024-03-15T09:10:50Z` — **Grace Osei**: chore: Update React Query defaults for stale times
 - `2024-03-15T09:49:24Z` — **Kai Nakamura**: fix: Fix exam attempt score rounding
 - `2024-03-15T10:29:36Z` — **Marcus Webb**: test: Add project kanban move regression tests with better error codes
+- `2024-03-15T10:31:51Z` — **Noah Okonkwo**: fix: Fix course enrollment capacity race behind feature flag
