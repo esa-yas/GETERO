@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15672 / 37897
+Progress: 15673 / 37897
 
-- `2024-03-14T09:02:05Z` — **Marcus Webb**: Refresh seed data for demo organization across packages
 - `2024-03-14T09:42:05Z` — **Hannah Lind**: feat: Add sprint planning entities (#7634)
 - `2024-03-14T09:45:21Z` — **Jonah Blake**: Add integration tests for lead conversion for multi-tenant path
 - `2024-03-14T10:36:29Z` — **Marcus Webb**: Enforce tenant isolation on CRM list endpoints
@@ -44,3 +43,4 @@ Progress: 15672 / 37897
 - `2024-03-15T07:32:30Z` — **Sofia Park**: refactor: Refactor CRM repositories for tenant scoping
 - `2024-03-15T07:42:13Z` — **Ava Chen**: Add Kanban column configuration per project (#7671)
 - `2024-03-15T08:06:12Z` — **Grace Osei**: chore: Update React Query defaults for stale times
+- `2024-03-15T08:17:31Z` — **Theo Martin**: Add leave approval workflow tests across packages
