@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15688
-- when: 2024-03-15T14:30:48Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 15689
+- when: 2024-03-15T15:03:27Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add instructor dashboard aggregate queries for multi-tenant path
-- checksum: 9ac6ed1c67dcc75ba9ad4f2c687635026d8ff4070f752ba2c299d9fde11df503
+- kind: chore
+- message: Align ESLint rules across packages for multi-tenant path
+- checksum: 02df0f728e361c989d1596029a04c79c317acb7a4e91fca634bb1f3f3c4128f5
