@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15705 / 37897
+Progress: 15706 / 37897
 
-- `2024-03-15T05:23:54Z` — **Leo Petrov**: fix: Fix sprint date validation when overlapping
 - `2024-03-15T05:38:10Z` — **Marcus Webb**: chore: Align ESLint rules across packages
 - `2024-03-15T06:45:51Z` — **Priya Nair**: docs: Expand roadmap for education module epics with better error codes
 - `2024-03-15T07:27:18Z` — **Grace Osei**: Expand CRM customer search unit tests for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 15705 / 37897
 - `2024-03-16T06:23:53Z` — **Marcus Webb**: Restrict role assignment to org admins behind feature flag
 - `2024-03-16T10:58:06Z` — **Priya Nair**: Document LMS certificate generation rules
 - `2024-03-16T12:06:44Z` — **Priya Nair**: feat: Add CRM customer profile model (#7705)
+- `2024-03-16T14:08:00Z` — **Theo Martin**: fix: Fix WebSocket reconnect storm on mobile networks
