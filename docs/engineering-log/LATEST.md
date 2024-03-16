@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15704
-- when: 2024-03-16T10:58:06Z
+- commit_index: 15705
+- when: 2024-03-16T12:06:44Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: docs
-- message: Document LMS certificate generation rules
-- checksum: 417fa6b9056acac31e09e2a769edc0b72ff3a9adb5573d3c651fe6baf536f23e
+- kind: feat
+- message: feat: Add CRM customer profile model (#7705)
+- checksum: 35b439cc95ea8dbadb1c1025c49fcd23135702008339d3fcf1d957e359a60ae5
