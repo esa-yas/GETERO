@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15707
-- when: 2024-03-16T14:12:35Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 15708
+- when: 2024-03-16T16:58:38Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add sales pipeline and stage transitions
-- checksum: 95cf6b57bc880099c091e111559c9d8c94b6da0906107d62909fc3eddd9b20fb
+- message: feat: Add lesson progress tracking for multi-tenant path
+- checksum: 0f7967874df0e1a43cd734897bcfab5685dbf46b6dbc479ff103842d9286a4e3
