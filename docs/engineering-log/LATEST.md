@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15706
-- when: 2024-03-16T14:08:00Z
+- commit_index: 15707
+- when: 2024-03-16T14:12:35Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix WebSocket reconnect storm on mobile networks
-- checksum: 4130b93ddcaacb54cdbb4fa67012d132ecea11856bade85c918b9a108c7f8331
+- kind: feat
+- message: feat: Add sales pipeline and stage transitions
+- checksum: 95cf6b57bc880099c091e111559c9d8c94b6da0906107d62909fc3eddd9b20fb

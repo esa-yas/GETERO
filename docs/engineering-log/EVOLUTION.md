@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15706 / 37897
+Progress: 15707 / 37897
 
-- `2024-03-15T05:38:10Z` — **Marcus Webb**: chore: Align ESLint rules across packages
 - `2024-03-15T06:45:51Z` — **Priya Nair**: docs: Expand roadmap for education module epics with better error codes
 - `2024-03-15T07:27:18Z` — **Grace Osei**: Expand CRM customer search unit tests for multi-tenant path
 - `2024-03-15T07:32:30Z` — **Sofia Park**: refactor: Refactor CRM repositories for tenant scoping
@@ -44,3 +43,4 @@ Progress: 15706 / 37897
 - `2024-03-16T10:58:06Z` — **Priya Nair**: Document LMS certificate generation rules
 - `2024-03-16T12:06:44Z` — **Priya Nair**: feat: Add CRM customer profile model (#7705)
 - `2024-03-16T14:08:00Z` — **Theo Martin**: fix: Fix WebSocket reconnect storm on mobile networks
+- `2024-03-16T14:12:35Z` — **Theo Martin**: feat: Add sales pipeline and stage transitions
