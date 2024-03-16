@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15708
-- when: 2024-03-16T16:58:38Z
+- commit_index: 15709
+- when: 2024-03-16T17:12:43Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add lesson progress tracking for multi-tenant path
-- checksum: 0f7967874df0e1a43cd734897bcfab5685dbf46b6dbc479ff103842d9286a4e3
+- message: feat: Add exam and question bank models (#7709)
+- checksum: d5d86f625de68755e408c0fb3e120eb19980ee367ec61366cd833d3d1b956539
