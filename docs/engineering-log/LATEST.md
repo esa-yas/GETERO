@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15719
-- when: 2024-03-17T15:15:14Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 15720
+- when: 2024-03-17T18:48:50Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Optimize customer search query performance
-- checksum: ea803b1a8d5372b823c9a5dc2e8e803d613b3cef458c9e4e1909c8db3d40ec09
+- kind: test
+- message: Add integration tests for lead conversion across packages
+- checksum: 3cfa66ae471346c4c5bece1c4bab6507830bd6d6c21e99d1ed7011e68f5c75f9
