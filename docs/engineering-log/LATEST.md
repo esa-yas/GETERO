@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15714
-- when: 2024-03-17T09:51:25Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 15715
+- when: 2024-03-17T10:30:21Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add skills taxonomy and employee skills in API gateway
-- checksum: e4c67bc320f4151fecfc66c6f95822dc29db8958d6735d604523b45831416532
+- kind: test
+- message: Add integration tests for lead conversion
+- checksum: 6da15bab0dcf5084418878fbd3467a1d8bd1c99231791b2fc1cb51d3d45d67e9
