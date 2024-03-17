@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15720 / 37897
+Progress: 15721 / 37897
 
-- `2024-03-15T10:31:51Z` — **Noah Okonkwo**: fix: Fix course enrollment capacity race behind feature flag
 - `2024-03-15T11:58:01Z` — **Noah Okonkwo**: Add project kanban move regression tests behind feature flag
 - `2024-03-15T12:25:20Z` — **Kai Nakamura**: refactor: Split HR module into attendance and leave services
 - `2024-03-15T12:26:54Z` — **Ava Chen**: Bump Fastify and security-related plugins
@@ -44,3 +43,4 @@ Progress: 15720 / 37897
 - `2024-03-17T14:54:55Z` — **Diego Alvarez**: feat: Add attendance clock-in/out endpoints across packages
 - `2024-03-17T15:15:14Z` — **Jonah Blake**: perf: Optimize customer search query performance
 - `2024-03-17T18:48:50Z` — **Elena Rossi**: Add integration tests for lead conversion across packages
+- `2024-03-17T23:20:26Z` — **Priya Nair**: refactor: Split HR module into attendance and leave services
