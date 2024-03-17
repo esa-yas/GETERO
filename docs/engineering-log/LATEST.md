@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15710
-- when: 2024-03-16T20:21:08Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 15711
+- when: 2024-03-17T01:21:49Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Update API docs for project time entries
-- checksum: b3dc82105effe74168ecc1b3e4f8d10e635958ebd3d4b07160b6327381d03398
+- kind: refactor
+- message: refactor: Split HR module into attendance and leave services
+- checksum: 716a597f9b68bfd2d700850b70c9693bd666cb0733a7773d7b33f641c941bd26
