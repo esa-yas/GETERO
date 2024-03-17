@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15716
-- when: 2024-03-17T13:20:58Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 15717
+- when: 2024-03-17T14:21:18Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add sprint planning entities
-- checksum: f3095de92ee7596cede248c2ef8f5a0e43ec62d628f9143d3b495a25372bff86
+- message: feat: Add file attachment metadata model
+- checksum: a4862cde279bdce64ad0b0c695ae4dd6e15b28a3cd2b1f7f35d9e6f30f6f1b85
