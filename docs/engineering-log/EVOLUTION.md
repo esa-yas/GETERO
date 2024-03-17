@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15718 / 37897
+Progress: 15719 / 37897
 
-- `2024-03-15T09:49:24Z` — **Kai Nakamura**: fix: Fix exam attempt score rounding
 - `2024-03-15T10:29:36Z` — **Marcus Webb**: test: Add project kanban move regression tests with better error codes
 - `2024-03-15T10:31:51Z` — **Noah Okonkwo**: fix: Fix course enrollment capacity race behind feature flag
 - `2024-03-15T11:58:01Z` — **Noah Okonkwo**: Add project kanban move regression tests behind feature flag
@@ -44,3 +43,4 @@ Progress: 15718 / 37897
 - `2024-03-17T13:20:58Z` — **Theo Martin**: feat: Add sprint planning entities
 - `2024-03-17T14:21:18Z` — **Priya Nair**: feat: Add file attachment metadata model
 - `2024-03-17T14:54:55Z` — **Diego Alvarez**: feat: Add attendance clock-in/out endpoints across packages
+- `2024-03-17T15:15:14Z` — **Jonah Blake**: perf: Optimize customer search query performance
