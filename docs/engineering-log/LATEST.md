@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15754
-- when: 2024-03-18T18:39:22Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 15755
+- when: 2024-03-18T18:43:05Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: docs
-- message: Update API docs for project time entries for multi-tenant path
-- checksum: b227fd55f4647766c6bfebb5924d5d3a2e7a11b570bdef42cc7a8581ddbeeb26
+- kind: security
+- message: Audit log permission grant/revoke events (#7755)
+- checksum: 691c5c936d0ce6b5eb9d9409e32ca5e253a481d01d4654f5c6d99421a6a9149b
