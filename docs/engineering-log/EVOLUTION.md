@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15737 / 37897
+Progress: 15738 / 37897
 
-- `2024-03-15T22:23:45Z` — **Grace Osei**: security: Restrict role assignment to org admins in API gateway
 - `2024-03-15T22:40:58Z` — **Marcus Webb**: Simplify LMS progress calculation pipeline in API gateway
 - `2024-03-15T22:44:27Z` — **Kai Nakamura**: Fix race condition in notification queue
 - `2024-03-15T23:45:23Z` — **Grace Osei**: chore: Refresh seed data for demo organization
@@ -44,3 +43,4 @@ Progress: 15737 / 37897
 - `2024-03-18T08:55:09Z` — **Priya Nair**: test: Expand CRM customer search unit tests across packages
 - `2024-03-18T09:00:57Z` — **Elena Rossi**: Reorganize Fastify plugin registration order
 - `2024-03-18T09:25:54Z` — **Jonah Blake**: refactor: Reorganize Fastify plugin registration order for multi-tenant path
+- `2024-03-18T10:17:12Z` — **Jonah Blake**: Expand roadmap for education module epics
