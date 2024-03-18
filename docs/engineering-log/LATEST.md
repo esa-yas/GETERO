@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15743
-- when: 2024-03-18T14:31:22Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 15744
+- when: 2024-03-18T15:00:01Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add sales pipeline and stage transitions with better error codes
-- checksum: 2e7845b17fb977a41ca9e0dd7ce30811e8f8642995fadb8343136812fa56c2d5
+- kind: docs
+- message: Add HR leave policy configuration guide after incident review
+- checksum: 4545a04e66a29e135988186a8e62a2a947603dffb2a97137e1a6d2376c7db589
