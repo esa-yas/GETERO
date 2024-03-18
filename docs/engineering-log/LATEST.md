@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15730
-- when: 2024-03-18T07:02:37Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 15731
+- when: 2024-03-18T07:28:11Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix exam attempt score rounding behind feature flag
-- checksum: 93ee42441ae0b6e02f3e88026322dc3a3b9cd8cf919f163bbe6dcda95614d7e2
+- kind: refactor
+- message: refactor: Simplify LMS progress calculation pipeline with better error codes
+- checksum: bd4e5c36695447be05d0c6edf53b4c74821d6299a582d0f0a6b058ec25f03dbe
