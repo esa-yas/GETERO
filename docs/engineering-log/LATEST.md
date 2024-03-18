@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15722
-- when: 2024-03-18T00:39:44Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 15723
+- when: 2024-03-18T01:20:27Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add milestone tracking for projects in API gateway
-- checksum: 31664405a2bd6f17a6eab61caf7683c511be8b5d2eaadd44a9b8ef0781e5fb60
+- kind: chore
+- message: Align ESLint rules across packages after incident review
+- checksum: 28fe159f7d11d2640c11747091d6b3315064a0a5541ea76b8227aecd5ff43c28
