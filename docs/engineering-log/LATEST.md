@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15732
-- when: 2024-03-18T07:30:15Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 15733
+- when: 2024-03-18T08:10:25Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: chore
-- message: Bump Fastify and security-related plugins
-- checksum: ab029a20fb3d3572c53e89d7a05e9164ed984d9eb00ee22bb8b105f2da3de663
+- kind: fix
+- message: fix: Fix sprint date validation when overlapping behind feature flag
+- checksum: 89042b15a04c7e119ca37e2678958973ca2a3b74285319300701cdcfa973ca1c
