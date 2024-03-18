@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15740
-- when: 2024-03-18T11:38:24Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 15741
+- when: 2024-03-18T13:51:27Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Split HR module into attendance and leave services
-- checksum: 1941e75f66aa9fc94404edd3f3114bd1eaa2cff76bb5176e81cac96ec630b9a1
+- kind: fix
+- message: fix: Fix attendance timezone boundary for multi-tenant path
+- checksum: 926b1b2ec76bd35d2ffbc0bc7beb82d0ddffe3e86ff76a0fa07246dd91ceb127
