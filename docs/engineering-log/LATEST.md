@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15755
-- when: 2024-03-18T18:43:05Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 15756
+- when: 2024-03-18T19:27:34Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: security
-- message: Audit log permission grant/revoke events (#7755)
-- checksum: 691c5c936d0ce6b5eb9d9409e32ca5e253a481d01d4654f5c6d99421a6a9149b
+- kind: feat
+- message: Add sprint planning entities after incident review
+- checksum: aabda4e681fd705121e23b9d9a95b961b4258679ad4fff7549d145465f1ae342
