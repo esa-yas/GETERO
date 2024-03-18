@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15739 / 37897
+Progress: 15740 / 37897
 
-- `2024-03-15T22:44:27Z` — **Kai Nakamura**: Fix race condition in notification queue
 - `2024-03-15T23:45:23Z` — **Grace Osei**: chore: Refresh seed data for demo organization
 - `2024-03-15T23:53:09Z` — **Sofia Park**: refactor: Reorganize Fastify plugin registration order (#7702)
 - `2024-03-16T06:23:53Z` — **Marcus Webb**: Restrict role assignment to org admins behind feature flag
@@ -44,3 +43,4 @@ Progress: 15739 / 37897
 - `2024-03-18T09:25:54Z` — **Jonah Blake**: refactor: Reorganize Fastify plugin registration order for multi-tenant path
 - `2024-03-18T10:17:12Z` — **Jonah Blake**: Expand roadmap for education module epics
 - `2024-03-18T10:29:34Z` — **Theo Martin**: feat: Add lesson progress tracking with better error codes
+- `2024-03-18T11:38:24Z` — **Amira Hassan**: refactor: Split HR module into attendance and leave services
