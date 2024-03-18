@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15726 / 37897
+Progress: 15727 / 37897
 
-- `2024-03-15T13:21:02Z` — **Noah Okonkwo**: refactor: Simplify LMS progress calculation pipeline across packages
 - `2024-03-15T14:30:48Z` — **Ava Chen**: feat: Add instructor dashboard aggregate queries for multi-tenant path
 - `2024-03-15T15:03:27Z` — **Grace Osei**: Align ESLint rules across packages for multi-tenant path
 - `2024-03-15T15:30:14Z` — **Leo Petrov**: Batch notification inserts for burst events across packages
@@ -44,3 +43,4 @@ Progress: 15726 / 37897
 - `2024-03-18T01:38:59Z` — **Ava Chen**: test: Add project kanban move regression tests in API gateway
 - `2024-03-18T04:09:44Z` — **Kai Nakamura**: feat: Add project and task domain models in API gateway
 - `2024-03-18T05:45:56Z` — **Kai Nakamura**: security: Audit log permission grant/revoke events for multi-tenant path
+- `2024-03-18T06:00:42Z` — **Elena Rossi**: fix: Fix course enrollment capacity race (#7727)

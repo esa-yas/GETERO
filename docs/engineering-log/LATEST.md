@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15726
-- when: 2024-03-18T05:45:56Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 15727
+- when: 2024-03-18T06:00:42Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: security
-- message: security: Audit log permission grant/revoke events for multi-tenant path
-- checksum: 9a6e785801d35774da47b4e2a17998b115eb4ecbd4aa4ff20ce39b51a2ddf244
+- kind: fix
+- message: fix: Fix course enrollment capacity race (#7727)
+- checksum: 71466fe0f5f2c9069a6ec04cbc25ed14e459f392cdbdf4a32b694ea6195febf4
