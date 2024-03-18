@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15738
-- when: 2024-03-18T10:17:12Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 15739
+- when: 2024-03-18T10:29:34Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: docs
-- message: Expand roadmap for education module epics
-- checksum: 9d31c6e55673fe996712e2db84816a162084c16323dd0e64c7c5fc6b3203d3b9
+- kind: feat
+- message: feat: Add lesson progress tracking with better error codes
+- checksum: 4be631f41a0db8ef8638a16958a0a5f493ca19c3f3bf4364bef1e69afa6f687c
