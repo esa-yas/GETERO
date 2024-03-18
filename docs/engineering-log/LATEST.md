@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15733
-- when: 2024-03-18T08:10:25Z
+- commit_index: 15734
+- when: 2024-03-18T08:54:22Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix sprint date validation when overlapping behind feature flag
-- checksum: 89042b15a04c7e119ca37e2678958973ca2a3b74285319300701cdcfa973ca1c
+- kind: chore
+- message: Upgrade Prisma and regenerate client
+- checksum: 9e48bb8b4c8e2fcce0444c9591c29dba9bb278c11a47f5ffede67b357cda6b2b
