@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15769
-- when: 2024-03-19T06:41:58Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 15770
+- when: 2024-03-19T07:00:19Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: perf
-- message: Batch notification inserts for burst events in API gateway
-- checksum: 26e8fd1ae0ce89d8bea46757ebca7f714acb12e891d3fac1bb581afe58ad2074
+- kind: docs
+- message: docs: Document CRM pipeline stage contracts behind feature flag
+- checksum: 8cda4cd2baa2c787f31e847066e34a19875b2d34ed966fafc0222e6cd0692439
