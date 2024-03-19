@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15764
-- when: 2024-03-19T04:06:12Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 15765
+- when: 2024-03-19T05:10:44Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix CRM search pagination total count after incident review
-- checksum: 8b57ec6f0c946b5263e1f7bc0e0b5286c29ade726c9e904490b3abd7b95fddeb
+- kind: refactor
+- message: Normalize list DTO mappers across modules
+- checksum: b6e33578067c45b15e88de237b3fc9d34781ccbbc39fc8c8fd5861e368d371b6
