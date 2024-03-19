@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15772 / 37897
+Progress: 15773 / 37897
 
-- `2024-03-18T08:10:25Z` — **Diego Alvarez**: fix: Fix sprint date validation when overlapping behind feature flag
 - `2024-03-18T08:54:22Z` — **Diego Alvarez**: Upgrade Prisma and regenerate client
 - `2024-03-18T08:55:09Z` — **Priya Nair**: test: Expand CRM customer search unit tests across packages
 - `2024-03-18T09:00:57Z` — **Elena Rossi**: Reorganize Fastify plugin registration order
@@ -44,3 +43,4 @@ Progress: 15772 / 37897
 - `2024-03-19T07:00:19Z` — **Kai Nakamura**: docs: Document CRM pipeline stage contracts behind feature flag
 - `2024-03-19T07:07:04Z` — **Ava Chen**: Add exam and question bank models behind feature flag
 - `2024-03-19T07:08:28Z` — **Riley Brooks**: Fix pipeline stage reorder off-by-one
+- `2024-03-19T07:13:34Z` — **Theo Martin**: Refresh seed data for demo organization across packages
