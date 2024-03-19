@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15773
-- when: 2024-03-19T07:13:34Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 15774
+- when: 2024-03-19T09:32:50Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: chore
-- message: Refresh seed data for demo organization across packages
-- checksum: 1440a2c1c38b2b5cee92b4293660763c7864cdc34e7f07627b7a9f5efe945395
+- kind: refactor
+- message: refactor: Normalize list DTO mappers across modules
+- checksum: 47bc6d4a9d207d146c83cd22e99443955521fe148b1fc2e5605b490643911f21
