@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15765
-- when: 2024-03-19T05:10:44Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 15766
+- when: 2024-03-19T05:32:16Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: refactor
-- message: Normalize list DTO mappers across modules
-- checksum: b6e33578067c45b15e88de237b3fc9d34781ccbbc39fc8c8fd5861e368d371b6
+- kind: perf
+- message: Optimize customer search query performance with better error codes
+- checksum: 1e829657b7c91ce2fb1ccf3038da17e2d9a2a9d886d24ad15937c5f45a3a392a
