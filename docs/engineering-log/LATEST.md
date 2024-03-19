@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15768
-- when: 2024-03-19T05:50:38Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 15769
+- when: 2024-03-19T06:41:58Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Bump Fastify and security-related plugins behind feature flag
-- checksum: 82fa531590c42ae021cbf37eac1bd437b48a5d3161de20726513f0b95cbc30dd
+- kind: perf
+- message: Batch notification inserts for burst events in API gateway
+- checksum: 26e8fd1ae0ce89d8bea46757ebca7f714acb12e891d3fac1bb581afe58ad2074
