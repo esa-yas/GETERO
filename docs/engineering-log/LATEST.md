@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15796
-- when: 2024-03-19T16:51:40Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 15797
+- when: 2024-03-19T17:50:19Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: docs
-- message: Document CRM pipeline stage contracts
-- checksum: 1ea2cef1ac066c3dad3d5c7f1d218dad73fe3bafc435e125498482499337a652
+- kind: fix
+- message: Fix course enrollment capacity race after incident review
+- checksum: 59f25d98fa29b78c1c7f85423d2e25f4816b9bece43697230dfa6195644f4654
