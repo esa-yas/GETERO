@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15774
-- when: 2024-03-19T09:32:50Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 15775
+- when: 2024-03-19T09:48:46Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Normalize list DTO mappers across modules
-- checksum: 47bc6d4a9d207d146c83cd22e99443955521fe148b1fc2e5605b490643911f21
+- kind: fix
+- message: fix: Fix exam attempt score rounding
+- checksum: e36de274b74b986d8806ba0b0372c45d9a5c0b993f20131444d0fee425db42e0
