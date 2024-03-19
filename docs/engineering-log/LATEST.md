@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15780
-- when: 2024-03-19T12:09:38Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 15781
+- when: 2024-03-19T12:20:30Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: security
-- message: security: Validate webhook secret length requirements
-- checksum: 27d3973c831545eca9cc37dc4b01ddb40d1c924d2f7e07970848ad03a15133e7
+- kind: feat
+- message: Add assignment submission flow
+- checksum: 6d4019a905ac66703de36a3151848f1748c47560f67ed26196e8e47ed9c1d191
