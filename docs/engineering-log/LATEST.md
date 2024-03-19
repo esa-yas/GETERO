@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15763
-- when: 2024-03-19T02:53:50Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 15764
+- when: 2024-03-19T04:06:12Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Bump Fastify and security-related plugins behind feature flag
-- checksum: 45eb7b7856a0f037bb5d42588c951fc2ca30c01e39dc4dff311297f0ce11ff7c
+- kind: fix
+- message: Fix CRM search pagination total count after incident review
+- checksum: 8b57ec6f0c946b5263e1f7bc0e0b5286c29ade726c9e904490b3abd7b95fddeb
