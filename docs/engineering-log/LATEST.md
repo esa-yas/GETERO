@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15801
-- when: 2024-03-19T19:44:22Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 15802
+- when: 2024-03-19T20:34:42Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: perf
-- message: Batch notification inserts for burst events after incident review
-- checksum: 2d38bf156b4ceb171b4918873b2662d3f09a37e3dee88bdc9a72ba87a94d3766
+- kind: chore
+- message: Align ESLint rules across packages
+- checksum: 02242b46f6983151dd43218f26bfee555917137e9ee73edebf40bb08d9369867
