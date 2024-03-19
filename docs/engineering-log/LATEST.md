@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15783
-- when: 2024-03-19T12:32:39Z
+- commit_index: 15784
+- when: 2024-03-19T12:57:04Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
 - kind: test
-- message: test: Add contract validation schema tests in API gateway
-- checksum: 94caca711fd250962d073248615f48f3be446b85d2bb3c2fbdc938b18655ea40
+- message: test: Add integration tests for lead conversion after incident review
+- checksum: 766380b373ed79898d843b6fd6bc973e2e0251d72b23839fc9191825e8f44b33
