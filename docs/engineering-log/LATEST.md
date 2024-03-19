@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15800
-- when: 2024-03-19T19:27:14Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 15801
+- when: 2024-03-19T19:44:22Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add course enrollment integration coverage for multi-tenant path
-- checksum: 8950bdebbbdbe1ee5df0a8c34162f89c30e3543e0d399c47f5f772a1e85c1708
+- kind: perf
+- message: Batch notification inserts for burst events after incident review
+- checksum: 2d38bf156b4ceb171b4918873b2662d3f09a37e3dee88bdc9a72ba87a94d3766
