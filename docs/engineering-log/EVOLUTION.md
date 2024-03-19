@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15778 / 37897
+Progress: 15779 / 37897
 
-- `2024-03-18T10:29:34Z` — **Theo Martin**: feat: Add lesson progress tracking with better error codes
 - `2024-03-18T11:38:24Z` — **Amira Hassan**: refactor: Split HR module into attendance and leave services
 - `2024-03-18T13:51:27Z` — **Hannah Lind**: fix: Fix attendance timezone boundary for multi-tenant path
 - `2024-03-18T14:00:01Z` — **Leo Petrov**: Update API docs for project time entries
@@ -44,3 +43,4 @@ Progress: 15778 / 37897
 - `2024-03-19T10:05:00Z` — **Kai Nakamura**: fix: Fix exam attempt score rounding behind feature flag
 - `2024-03-19T11:18:00Z` — **Grace Osei**: Fix exam attempt score rounding (#7777)
 - `2024-03-19T11:51:37Z` — **Diego Alvarez**: feat: Add assignment submission flow
+- `2024-03-19T12:00:28Z` — **Grace Osei**: feat: Add LMS course and lesson schema across packages
