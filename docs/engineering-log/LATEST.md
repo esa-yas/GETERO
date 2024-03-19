@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15793
-- when: 2024-03-19T15:18:53Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 15794
+- when: 2024-03-19T15:28:25Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: docs
-- message: Document LMS certificate generation rules
-- checksum: 7df3ee6113a6307778879993ab4ec7a8f8144161d264bbe347d0c26e6cbf9aaf
+- kind: refactor
+- message: Normalize list DTO mappers across modules in API gateway
+- checksum: 4bec93c9925fd7d63bb1b920486a79732346ca93e55e77df14cf62afc3de8d62
