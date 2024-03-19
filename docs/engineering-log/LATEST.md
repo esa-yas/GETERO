@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15784
-- when: 2024-03-19T12:57:04Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 15785
+- when: 2024-03-19T13:15:45Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add integration tests for lead conversion after incident review
-- checksum: 766380b373ed79898d843b6fd6bc973e2e0251d72b23839fc9191825e8f44b33
+- kind: chore
+- message: Upgrade Prisma and regenerate client
+- checksum: 40f2e76e311c944c96fbb9fc41398f145ec3f1c74e0766d6aef880245956c459
