@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15766 / 37897
+Progress: 15767 / 37897
 
-- `2024-03-18T06:00:42Z` — **Elena Rossi**: fix: Fix course enrollment capacity race (#7727)
 - `2024-03-18T06:05:19Z` — **Noah Okonkwo**: Add employment contract storage model
 - `2024-03-18T06:55:44Z` — **Kai Nakamura**: feat: Add API key management for integrations across packages
 - `2024-03-18T07:02:37Z` — **Sofia Park**: fix: Fix exam attempt score rounding behind feature flag
@@ -44,3 +43,4 @@ Progress: 15766 / 37897
 - `2024-03-19T04:06:12Z` — **Priya Nair**: Fix CRM search pagination total count after incident review
 - `2024-03-19T05:10:44Z` — **Elena Rossi**: Normalize list DTO mappers across modules
 - `2024-03-19T05:32:16Z` — **Jonah Blake**: Optimize customer search query performance with better error codes
+- `2024-03-19T05:36:02Z` — **Hannah Lind**: Split HR module into attendance and leave services
