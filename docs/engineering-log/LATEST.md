@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15777
-- when: 2024-03-19T11:18:00Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 15778
+- when: 2024-03-19T11:51:37Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix exam attempt score rounding (#7777)
-- checksum: 01ab0af8db4c6eaecabf3191e952c2677eb0fe6ed6e5e9bf41b4b869861e0a3b
+- kind: feat
+- message: feat: Add assignment submission flow
+- checksum: 0c1af6cd0a8352473a4287608ba4cf4b564da9a4b47d9bbf98219aa8f365a8f3
