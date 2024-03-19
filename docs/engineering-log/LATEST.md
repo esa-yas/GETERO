@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15786
-- when: 2024-03-19T13:23:03Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 15787
+- when: 2024-03-19T13:39:38Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix file upload MIME allowlist bypass
-- checksum: 67ab09e9b3c014f9b26b402b1463520ec251d08bb8bfd37d36355402ea5f4b0a
+- kind: security
+- message: security: Add signed URL pattern for file downloads
+- checksum: 135b460279cf6546a9b07db1b065ad940a06f0bab5c8936c90964c20728779c7
