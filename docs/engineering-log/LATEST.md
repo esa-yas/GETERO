@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15824
-- when: 2024-03-20T20:54:31Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 15825
+- when: 2024-03-20T23:02:36Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix file upload MIME allowlist bypass
-- checksum: 46de50f31fcd78ba5021f4bf97d6633b03273af879271565bb9753c3b5eb1e49
+- kind: security
+- message: security: Validate webhook secret length requirements with better error codes
+- checksum: dd3cf68b8f159d8e121fddadc8d72a1df9161cbe1498aff999fbd41e7cfe3d6a
