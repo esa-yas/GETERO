@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15823
-- when: 2024-03-20T20:28:53Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 15824
+- when: 2024-03-20T20:54:31Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
 - kind: fix
-- message: fix: Fix WebSocket reconnect storm on mobile networks
-- checksum: 0bbbbc53b67c1e9752ff4d0bc7ddacb111331b03ba847e32c74501c177241585
+- message: fix: Fix file upload MIME allowlist bypass
+- checksum: 46de50f31fcd78ba5021f4bf97d6633b03273af879271565bb9753c3b5eb1e49
