@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15822
-- when: 2024-03-20T20:12:15Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 15823
+- when: 2024-03-20T20:28:53Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: feat
-- message: Add notification center scaffolding in API gateway
-- checksum: 926d750f1449fbc3b84cc716e1723eef8eb63214b22f5cf8ca03b3107ad12782
+- kind: fix
+- message: fix: Fix WebSocket reconnect storm on mobile networks
+- checksum: 0bbbbc53b67c1e9752ff4d0bc7ddacb111331b03ba847e32c74501c177241585
