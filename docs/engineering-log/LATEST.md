@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15817
-- when: 2024-03-20T15:15:04Z
+- commit_index: 15818
+- when: 2024-03-20T16:35:12Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Add HR leave policy configuration guide
-- checksum: 865f59388b92f1f6ef76b8a8043c4e621e66a066b311ad076a3d174ba2777500
+- kind: security
+- message: security: Enforce tenant isolation on CRM list endpoints with better error codes
+- checksum: 2054bdbf96fdf85ca197ea3da38e5d0da1d120dc5114c790317335f30a0bdb6c
