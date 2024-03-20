@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15812
-- when: 2024-03-20T09:27:23Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 15813
+- when: 2024-03-20T11:08:10Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add time entry logging API with better error codes
-- checksum: ecfea2ef0ffc2232423e5dbebdc1641171e1710b93bc196e08273feafd720bbb
+- kind: docs
+- message: Document LMS certificate generation rules for multi-tenant path
+- checksum: 2f3673eb05da53c41e6e48b84fa117566e1ad575ba108a7a17c9c8f0f7d055d9
