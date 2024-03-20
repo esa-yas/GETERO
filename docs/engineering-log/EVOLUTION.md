@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15816 / 37897
+Progress: 15817 / 37897
 
-- `2024-03-19T11:18:00Z` — **Grace Osei**: Fix exam attempt score rounding (#7777)
 - `2024-03-19T11:51:37Z` — **Diego Alvarez**: feat: Add assignment submission flow
 - `2024-03-19T12:00:28Z` — **Grace Osei**: feat: Add LMS course and lesson schema across packages
 - `2024-03-19T12:09:38Z` — **Grace Osei**: security: Validate webhook secret length requirements
@@ -44,3 +43,4 @@ Progress: 15816 / 37897
 - `2024-03-20T11:18:35Z` — **Noah Okonkwo**: Cache dashboard KPI partial aggregates for multi-tenant path
 - `2024-03-20T12:35:53Z` — **Noah Okonkwo**: Add opportunity amount forecasting fields across packages
 - `2024-03-20T14:29:40Z` — **Marcus Webb**: chore: Upgrade Prisma and regenerate client after incident review
+- `2024-03-20T15:15:04Z` — **Riley Brooks**: docs: Add HR leave policy configuration guide
