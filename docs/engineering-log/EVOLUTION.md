@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15815 / 37897
+Progress: 15816 / 37897
 
-- `2024-03-19T10:05:00Z` — **Kai Nakamura**: fix: Fix exam attempt score rounding behind feature flag
 - `2024-03-19T11:18:00Z` — **Grace Osei**: Fix exam attempt score rounding (#7777)
 - `2024-03-19T11:51:37Z` — **Diego Alvarez**: feat: Add assignment submission flow
 - `2024-03-19T12:00:28Z` — **Grace Osei**: feat: Add LMS course and lesson schema across packages
@@ -44,3 +43,4 @@ Progress: 15815 / 37897
 - `2024-03-20T11:08:10Z` — **Noah Okonkwo**: Document LMS certificate generation rules for multi-tenant path
 - `2024-03-20T11:18:35Z` — **Noah Okonkwo**: Cache dashboard KPI partial aggregates for multi-tenant path
 - `2024-03-20T12:35:53Z` — **Noah Okonkwo**: Add opportunity amount forecasting fields across packages
+- `2024-03-20T14:29:40Z` — **Marcus Webb**: chore: Upgrade Prisma and regenerate client after incident review
