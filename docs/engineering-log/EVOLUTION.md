@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15818 / 37897
+Progress: 15819 / 37897
 
-- `2024-03-19T12:00:28Z` — **Grace Osei**: feat: Add LMS course and lesson schema across packages
 - `2024-03-19T12:09:38Z` — **Grace Osei**: security: Validate webhook secret length requirements
 - `2024-03-19T12:20:30Z` — **Hannah Lind**: Add assignment submission flow
 - `2024-03-19T12:26:30Z` — **Elena Rossi**: Add integration tests for lead conversion for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 15818 / 37897
 - `2024-03-20T14:29:40Z` — **Marcus Webb**: chore: Upgrade Prisma and regenerate client after incident review
 - `2024-03-20T15:15:04Z` — **Riley Brooks**: docs: Add HR leave policy configuration guide
 - `2024-03-20T16:35:12Z` — **Riley Brooks**: security: Enforce tenant isolation on CRM list endpoints with better error codes
+- `2024-03-20T16:48:56Z` — **Riley Brooks**: Add task comments and mentions across packages
