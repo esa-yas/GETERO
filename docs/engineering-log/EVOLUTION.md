@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15820 / 37897
+Progress: 15821 / 37897
 
-- `2024-03-19T12:20:30Z` — **Hannah Lind**: Add assignment submission flow
 - `2024-03-19T12:26:30Z` — **Elena Rossi**: Add integration tests for lead conversion for multi-tenant path
 - `2024-03-19T12:32:39Z` — **Jonah Blake**: test: Add contract validation schema tests in API gateway
 - `2024-03-19T12:57:04Z` — **Jonah Blake**: test: Add integration tests for lead conversion after incident review
@@ -44,3 +43,4 @@ Progress: 15820 / 37897
 - `2024-03-20T16:35:12Z` — **Riley Brooks**: security: Enforce tenant isolation on CRM list endpoints with better error codes
 - `2024-03-20T16:48:56Z` — **Riley Brooks**: Add task comments and mentions across packages
 - `2024-03-20T18:43:38Z` — **Kai Nakamura**: Add course enrollment integration coverage with better error codes
+- `2024-03-20T18:46:04Z` — **Ava Chen**: Fix file upload MIME allowlist bypass across packages

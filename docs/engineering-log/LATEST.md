@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15820
-- when: 2024-03-20T18:43:38Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 15821
+- when: 2024-03-20T18:46:04Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: test
-- message: Add course enrollment integration coverage with better error codes
-- checksum: 9c0c5c691f1f32b5be3031ab9490da66c77bc82a90fb98e3a6e2b93aea69fb24
+- kind: fix
+- message: Fix file upload MIME allowlist bypass across packages
+- checksum: db909f5f004b120032bfc9fb7ef05cb8aaac1c3141c1199d27ddc5866e99aafc
