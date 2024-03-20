@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15809 / 37897
+Progress: 15810 / 37897
 
-- `2024-03-19T07:00:19Z` — **Kai Nakamura**: docs: Document CRM pipeline stage contracts behind feature flag
 - `2024-03-19T07:07:04Z` — **Ava Chen**: Add exam and question bank models behind feature flag
 - `2024-03-19T07:08:28Z` — **Riley Brooks**: Fix pipeline stage reorder off-by-one
 - `2024-03-19T07:13:34Z` — **Theo Martin**: Refresh seed data for demo organization across packages
@@ -44,3 +43,4 @@ Progress: 15809 / 37897
 - `2024-03-20T07:25:43Z` — **Grace Osei**: refactor: Reorganize Fastify plugin registration order behind feature flag
 - `2024-03-20T07:59:36Z` — **Priya Nair**: feat: Add sales pipeline and stage transitions (#7808)
 - `2024-03-20T08:11:25Z` — **Riley Brooks**: feat: Add Kanban column configuration per project (#7809)
+- `2024-03-20T08:47:12Z` — **Riley Brooks**: fix: Fix race condition in notification queue for multi-tenant path
