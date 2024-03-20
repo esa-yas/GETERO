@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15802
-- when: 2024-03-19T20:34:42Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 15803
+- when: 2024-03-20T01:24:03Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: chore
-- message: Align ESLint rules across packages
-- checksum: 02242b46f6983151dd43218f26bfee555917137e9ee73edebf40bb08d9369867
+- kind: feat
+- message: feat: Add lesson progress tracking
+- checksum: ed459dddf9d6b33d5a944749f16b30ae05000eba223405ba798ebc78f25bf986
