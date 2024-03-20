@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15826
-- when: 2024-03-20T23:21:09Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 15827
+- when: 2024-03-20T23:53:10Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: security
-- message: security: Audit log permission grant/revoke events
-- checksum: 8a55b103f9f583f806c3bfad5a0dd18ac835c2f50d653b4551494088aa8a4a7e
+- kind: chore
+- message: chore: Bump Fastify and security-related plugins
+- checksum: df1b172d19bb762d575f9364c25ba41111e396f380bb17c4faad98ccbd75d14a
