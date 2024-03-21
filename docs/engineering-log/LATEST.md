@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15845
-- when: 2024-03-21T10:15:43Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 15846
+- when: 2024-03-21T11:08:34Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
 - kind: feat
-- message: Add CRM customer profile model
-- checksum: 852f8c9f9415a63b0a9502c8e45c061dd326fb817cee1d3cbb5b2aa6e9a56ce8
+- message: feat: Add leave request approval workflow behind feature flag
+- checksum: 98e74aade096251c58a88c39c8bdc1274e812695140b453f0d8165e1cd3a3185
