@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15840
-- when: 2024-03-21T09:40:04Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 15841
+- when: 2024-03-21T09:57:50Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add milestone tracking for projects (#7840)
-- checksum: 34ab0d2f3498af6946d0015142fb4ec3fbb026dc07998b6437f7ec9129d72454
+- kind: refactor
+- message: refactor: Reorganize Fastify plugin registration order across packages
+- checksum: 47aa821dbe46f17a6523a60e2924bb6c5f1294a7aa262302b9be22d626df2567
