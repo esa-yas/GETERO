@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15861
-- when: 2024-03-21T19:58:46Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 15862
+- when: 2024-03-21T20:00:26Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: feat
-- message: Add customer communication history notes
-- checksum: 781eddc8abb1036c128ad6ea10e5c6755d98ac03a92d75bda585f6f4dce64b63
+- kind: refactor
+- message: refactor: Split HR module into attendance and leave services
+- checksum: b8d14343e359dc61382052e4ebf0c0fe425c8971cf32470aeee83cb32a415bed
