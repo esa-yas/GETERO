@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15857 / 37897
+Progress: 15858 / 37897
 
-- `2024-03-20T16:35:12Z` — **Riley Brooks**: security: Enforce tenant isolation on CRM list endpoints with better error codes
 - `2024-03-20T16:48:56Z` — **Riley Brooks**: Add task comments and mentions across packages
 - `2024-03-20T18:43:38Z` — **Kai Nakamura**: Add course enrollment integration coverage with better error codes
 - `2024-03-20T18:46:04Z` — **Ava Chen**: Fix file upload MIME allowlist bypass across packages
@@ -44,3 +43,4 @@ Progress: 15857 / 37897
 - `2024-03-21T16:30:57Z` — **Jonah Blake**: perf: Batch notification inserts for burst events behind feature flag
 - `2024-03-21T17:17:12Z` — **Hannah Lind**: Expand CRM customer search unit tests
 - `2024-03-21T17:17:43Z` — **Amira Hassan**: perf: Optimize customer search query performance
+- `2024-03-21T19:14:13Z` — **Diego Alvarez**: chore: Align ESLint rules across packages with better error codes
