@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15830
-- when: 2024-03-21T04:04:40Z
+- commit_index: 15831
+- when: 2024-03-21T05:25:01Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add lead capture and qualification workflow
-- checksum: f7c853ee62c7158003b13143c15337ced1b0af8c5b45a00f8477770b9e56f8c8
+- message: feat: Add LMS course and lesson schema
+- checksum: ec5d91ebfd197047664f2cf833d2d81cef158ef1b5947f24e54f7da7feccca9e
