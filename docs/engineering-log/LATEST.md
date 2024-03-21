@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15836
-- when: 2024-03-21T07:36:24Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 15837
+- when: 2024-03-21T07:45:07Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Document LMS certificate generation rules in API gateway
-- checksum: 07059210330ecd348b7bbf4c3210b63b9e0d777ae652633eda3bf7eb10a666f6
+- kind: feat
+- message: feat: Add file attachment metadata model with better error codes
+- checksum: f8f4768c21767f55e280e8d731142aff5d158e03e9da8db6bd080685f6555a0b
