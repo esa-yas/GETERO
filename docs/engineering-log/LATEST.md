@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15858
-- when: 2024-03-21T19:14:13Z
+- commit_index: 15859
+- when: 2024-03-21T19:41:18Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
 - kind: chore
-- message: chore: Align ESLint rules across packages with better error codes
-- checksum: 4f0c8ccf8695b2aedc7673cb84631ea890fbfdb8b8caf39cb5a14bfde13f93ef
+- message: Bump Fastify and security-related plugins for multi-tenant path
+- checksum: 050de5b1ec761d53a456e3d80afffbf138d53702b0ae55b242c564ba192f6fb7
