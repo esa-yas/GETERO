@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15862
-- when: 2024-03-21T20:00:26Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 15863
+- when: 2024-03-21T20:34:46Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Split HR module into attendance and leave services
-- checksum: b8d14343e359dc61382052e4ebf0c0fe425c8971cf32470aeee83cb32a415bed
+- kind: feat
+- message: feat: Add exam and question bank models after incident review
+- checksum: 2a6be00a6cf64e4a8d5fbd29d1ddacef782409a97e0ad4c4819d4101ed621927
