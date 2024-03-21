@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15828
-- when: 2024-03-21T00:46:41Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 15829
+- when: 2024-03-21T02:57:01Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
 - kind: fix
-- message: fix: Fix task assignee unique constraint clash
-- checksum: c4262d3b135eac60fb90ff940ec62a3520e676f60272d8c525072826c87c66ef
+- message: fix: Fix pipeline stage reorder off-by-one
+- checksum: 31d3c8c7a685464195c986415fab30b5be18ab387531d390d5865500d6052cfc
