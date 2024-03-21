@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15844
-- when: 2024-03-21T10:09:30Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 15845
+- when: 2024-03-21T10:15:43Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Batch notification inserts for burst events with better error codes
-- checksum: a26064c0c6445a1dcfaecbfcd63a6334e6861ffda4b2026ffd674e9aa666c992
+- kind: feat
+- message: Add CRM customer profile model
+- checksum: 852f8c9f9415a63b0a9502c8e45c061dd326fb817cee1d3cbb5b2aa6e9a56ce8
