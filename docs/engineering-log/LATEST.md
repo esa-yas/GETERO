@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15855
-- when: 2024-03-21T16:30:57Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 15856
+- when: 2024-03-21T17:17:12Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Batch notification inserts for burst events behind feature flag
-- checksum: 33c97618051193105904cb2641c80de20c7ae890ee706a8566912cb293199d0a
+- kind: test
+- message: Expand CRM customer search unit tests
+- checksum: f9be555afca1329c22e3a4b6b741d78d7728a30118bd2f38e56ecbabad53102d
