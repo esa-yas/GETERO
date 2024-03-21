@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15831 / 37897
+Progress: 15832 / 37897
 
-- `2024-03-19T15:02:15Z` — **Sofia Park**: feat: Add skills taxonomy and employee skills (#7792)
 - `2024-03-19T15:18:53Z` — **Amira Hassan**: Document LMS certificate generation rules
 - `2024-03-19T15:28:25Z` — **Jonah Blake**: Normalize list DTO mappers across modules in API gateway
 - `2024-03-19T15:42:44Z` — **Jonah Blake**: Add certificate issuance records
@@ -44,3 +43,4 @@ Progress: 15831 / 37897
 - `2024-03-21T02:57:01Z` — **Hannah Lind**: fix: Fix pipeline stage reorder off-by-one
 - `2024-03-21T04:04:40Z` — **Elena Rossi**: feat: Add lead capture and qualification workflow
 - `2024-03-21T05:25:01Z` — **Elena Rossi**: feat: Add LMS course and lesson schema
+- `2024-03-21T06:10:28Z` — **Theo Martin**: fix: Fix race condition in notification queue in API gateway
