@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15853
-- when: 2024-03-21T14:55:55Z
+- commit_index: 15854
+- when: 2024-03-21T15:27:40Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: test
-- message: test: Expand CRM customer search unit tests across packages
-- checksum: b785f43dea2db547d7df823104748404f2e41c6377fee68ef527ea097448afab
+- kind: perf
+- message: Batch notification inserts for burst events with better error codes
+- checksum: c6342352fde3b083f2ca0bea8f691e91634fccc736fa50fca7f53d719042de27
