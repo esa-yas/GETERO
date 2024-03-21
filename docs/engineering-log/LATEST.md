@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15846
-- when: 2024-03-21T11:08:34Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 15847
+- when: 2024-03-21T11:45:23Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add leave request approval workflow behind feature flag
-- checksum: 98e74aade096251c58a88c39c8bdc1274e812695140b453f0d8165e1cd3a3185
+- kind: test
+- message: test: Add integration tests for lead conversion after incident review
+- checksum: 2ccd0a915c5fb607a31e73866b03f8bab80aa03c0287e036006d9b8943caa2f1
