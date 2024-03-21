@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15841
-- when: 2024-03-21T09:57:50Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 15842
+- when: 2024-03-21T10:00:04Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Reorganize Fastify plugin registration order across packages
-- checksum: 47aa821dbe46f17a6523a60e2924bb6c5f1294a7aa262302b9be22d626df2567
+- kind: fix
+- message: Fix WebSocket reconnect storm on mobile networks
+- checksum: 2cabca7eaadba229e5e35e88071c2a91a705fa149e32b4508dabf0b747dcb141
