@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15847
-- when: 2024-03-21T11:45:23Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 15848
+- when: 2024-03-21T12:50:05Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add integration tests for lead conversion after incident review
-- checksum: 2ccd0a915c5fb607a31e73866b03f8bab80aa03c0287e036006d9b8943caa2f1
+- kind: chore
+- message: Align ESLint rules across packages across packages
+- checksum: 0cc9c86aeac2922d9d02d9f188e70d01fc448829b3c4e12afd09ad3832499a6f
