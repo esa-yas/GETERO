@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15854 / 37897
+Progress: 15855 / 37897
 
-- `2024-03-20T12:35:53Z` — **Noah Okonkwo**: Add opportunity amount forecasting fields across packages
 - `2024-03-20T14:29:40Z` — **Marcus Webb**: chore: Upgrade Prisma and regenerate client after incident review
 - `2024-03-20T15:15:04Z` — **Riley Brooks**: docs: Add HR leave policy configuration guide
 - `2024-03-20T16:35:12Z` — **Riley Brooks**: security: Enforce tenant isolation on CRM list endpoints with better error codes
@@ -44,3 +43,4 @@ Progress: 15854 / 37897
 - `2024-03-21T14:18:06Z` — **Theo Martin**: test: Add course enrollment integration coverage
 - `2024-03-21T14:55:55Z` — **Marcus Webb**: test: Expand CRM customer search unit tests across packages
 - `2024-03-21T15:27:40Z` — **Marcus Webb**: Batch notification inserts for burst events with better error codes
+- `2024-03-21T16:30:57Z` — **Jonah Blake**: perf: Batch notification inserts for burst events behind feature flag

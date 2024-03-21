@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15854
-- when: 2024-03-21T15:27:40Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 15855
+- when: 2024-03-21T16:30:57Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
 - kind: perf
-- message: Batch notification inserts for burst events with better error codes
-- checksum: c6342352fde3b083f2ca0bea8f691e91634fccc736fa50fca7f53d719042de27
+- message: perf: Batch notification inserts for burst events behind feature flag
+- checksum: 33c97618051193105904cb2641c80de20c7ae890ee706a8566912cb293199d0a
