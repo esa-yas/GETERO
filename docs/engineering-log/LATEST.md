@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15865
-- when: 2024-03-21T21:30:15Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 15866
+- when: 2024-03-21T22:09:36Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Refactor CRM repositories for tenant scoping with better error codes
-- checksum: 86f38e5f4151f9fc3e51322efd78408b8ab01110f9436432194c85b54df5ba0e
+- kind: docs
+- message: Add HR leave policy configuration guide (#7866)
+- checksum: aad6d847433216ed24f88a5658a027b6a1f0ac227e5d3bc6fc99760b0f258692
