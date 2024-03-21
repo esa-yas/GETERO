@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15832
-- when: 2024-03-21T06:10:28Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 15833
+- when: 2024-03-21T06:58:46Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix race condition in notification queue in API gateway
-- checksum: 9a43d96aab03e3569609cc07c6078f4f605c4a722a62033a18115619c456592c
+- kind: feat
+- message: Add customer communication history notes
+- checksum: 84f91d97f51d71a5707367525c99d51e3c354b555dbecc460061dde49eef0d9f
