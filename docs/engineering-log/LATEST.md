@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15843
-- when: 2024-03-21T10:03:13Z
+- commit_index: 15844
+- when: 2024-03-21T10:09:30Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: docs
-- message: Document CRM pipeline stage contracts
-- checksum: 955a185831af1f2e03e18800e97ed656c9bfc9fab09a4fa9548c770ebcaef751
+- kind: perf
+- message: perf: Batch notification inserts for burst events with better error codes
+- checksum: a26064c0c6445a1dcfaecbfcd63a6334e6861ffda4b2026ffd674e9aa666c992
