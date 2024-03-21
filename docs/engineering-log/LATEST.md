@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15839
-- when: 2024-03-21T08:12:37Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 15840
+- when: 2024-03-21T09:40:04Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add contract validation schema tests
-- checksum: 447d2182d2a6daa490c067f181b6c21bd74c42deebe676d6e743991c7daff8a3
+- kind: feat
+- message: feat: Add milestone tracking for projects (#7840)
+- checksum: 34ab0d2f3498af6946d0015142fb4ec3fbb026dc07998b6437f7ec9129d72454
