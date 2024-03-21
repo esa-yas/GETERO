@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15827 / 37897
+Progress: 15828 / 37897
 
-- `2024-03-19T13:46:15Z` — **Marcus Webb**: Add CRM customer profile model
 - `2024-03-19T13:50:37Z` — **Priya Nair**: test: Expand CRM customer search unit tests with better error codes
 - `2024-03-19T14:00:38Z` — **Marcus Webb**: Expand CRM customer search unit tests for multi-tenant path
 - `2024-03-19T14:24:04Z` — **Diego Alvarez**: Audit log permission grant/revoke events for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 15827 / 37897
 - `2024-03-20T23:02:36Z` — **Hannah Lind**: security: Validate webhook secret length requirements with better error codes
 - `2024-03-20T23:21:09Z` — **Kai Nakamura**: security: Audit log permission grant/revoke events
 - `2024-03-20T23:53:10Z` — **Diego Alvarez**: chore: Bump Fastify and security-related plugins
+- `2024-03-21T00:46:41Z` — **Kai Nakamura**: fix: Fix task assignee unique constraint clash

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15827
-- when: 2024-03-20T23:53:10Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 15828
+- when: 2024-03-21T00:46:41Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Bump Fastify and security-related plugins
-- checksum: df1b172d19bb762d575f9364c25ba41111e396f380bb17c4faad98ccbd75d14a
+- kind: fix
+- message: fix: Fix task assignee unique constraint clash
+- checksum: c4262d3b135eac60fb90ff940ec62a3520e676f60272d8c525072826c87c66ef
