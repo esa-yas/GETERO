@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15893
-- when: 2024-03-22T19:39:09Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 15894
+- when: 2024-03-22T20:34:33Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Add covering indexes for task board queries behind feature flag
-- checksum: 1a8fad8b70e854556822a9671f8e0789cd2a2bcfef7f808f2c009f0b5b4b760e
+- kind: refactor
+- message: refactor: Split HR module into attendance and leave services
+- checksum: 2a97e0bceee489e4a3d99447808b2f77bb29bc592a4c6952d148fdb1ab3c4bdb
