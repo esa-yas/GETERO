@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15883
-- when: 2024-03-22T14:44:40Z
+- commit_index: 15884
+- when: 2024-03-22T15:37:16Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: perf
-- message: Improve database indexing strategy for CRM (#7883)
-- checksum: abab709da7d4a297fc3bcb403dfdf3f4d2ecc79dbcef37b28318200d31347275
+- kind: refactor
+- message: Refactor CRM repositories for tenant scoping
+- checksum: 8865bbf5fa385457b9132d1888adfa4c384405a39c3d50bf1e687ba34d26319f

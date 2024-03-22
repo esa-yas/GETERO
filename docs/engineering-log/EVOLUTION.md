@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15883 / 37897
+Progress: 15884 / 37897
 
-- `2024-03-21T10:09:30Z` — **Kai Nakamura**: perf: Batch notification inserts for burst events with better error codes
 - `2024-03-21T10:15:43Z` — **Grace Osei**: Add CRM customer profile model
 - `2024-03-21T11:08:34Z` — **Priya Nair**: feat: Add leave request approval workflow behind feature flag
 - `2024-03-21T11:45:23Z` — **Sofia Park**: test: Add integration tests for lead conversion after incident review
@@ -44,3 +43,4 @@ Progress: 15883 / 37897
 - `2024-03-22T13:35:00Z` — **Kai Nakamura**: fix: Fix WebSocket reconnect storm on mobile networks behind feature flag
 - `2024-03-22T14:36:49Z` — **Marcus Webb**: Add learning path composition with better error codes
 - `2024-03-22T14:44:40Z` — **Priya Nair**: Improve database indexing strategy for CRM (#7883)
+- `2024-03-22T15:37:16Z` — **Priya Nair**: Refactor CRM repositories for tenant scoping
