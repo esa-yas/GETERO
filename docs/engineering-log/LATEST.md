@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15880
-- when: 2024-03-22T13:23:06Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 15881
+- when: 2024-03-22T13:35:00Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: feat
-- message: Add leave request approval workflow
-- checksum: 9113eafcd0fbd3db87bc62f9d3712fb98f8aafc528c31358d218c744cb07fab2
+- kind: fix
+- message: fix: Fix WebSocket reconnect storm on mobile networks behind feature flag
+- checksum: 80b2b88701e0626ef8153e217260966f2f49c31bec24df590bdced4549f778f4
