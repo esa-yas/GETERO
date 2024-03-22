@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15887
-- when: 2024-03-22T17:06:43Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 15888
+- when: 2024-03-22T17:11:53Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: chore
-- message: Refresh seed data for demo organization
-- checksum: 1b0a15878406c4c7da7c5c797808aaa7cb46ad9d29fc520bcfd99998e1a678c8
+- kind: feat
+- message: feat: Add API key management for integrations
+- checksum: c48dc0b58368098508b5d056ffb8c169711b399479fa8b57e111e749d6f70dac
