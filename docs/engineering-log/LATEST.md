@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15867
-- when: 2024-03-22T02:38:58Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 15868
+- when: 2024-03-22T03:55:38Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix soft-deleted customers appearing in search in API gateway
-- checksum: 42e510b3f0fb1207205284be1f437e9ab8d8655227e2039641d89fb61a2a4fa0
+- kind: feat
+- message: feat: Add CRM customer profile model with better error codes
+- checksum: 5565b9896778aec52d1b0d9ff11e4be15e61053bcfbdcc8ae9fdc624ed214da2
