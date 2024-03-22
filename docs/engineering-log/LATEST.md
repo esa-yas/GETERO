@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15884
-- when: 2024-03-22T15:37:16Z
+- commit_index: 15885
+- when: 2024-03-22T16:25:43Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: refactor
-- message: Refactor CRM repositories for tenant scoping
-- checksum: 8865bbf5fa385457b9132d1888adfa4c384405a39c3d50bf1e687ba34d26319f
+- kind: feat
+- message: feat: Add sprint planning entities
+- checksum: 17b849ca4702ede82dba6d2210a885ad819ab0d0654ea4bff82705e1d039056f
