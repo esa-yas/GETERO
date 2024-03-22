@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15882
-- when: 2024-03-22T14:36:49Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 15883
+- when: 2024-03-22T14:44:40Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: feat
-- message: Add learning path composition with better error codes
-- checksum: 55ff64c3824a6380a1dbda072f0f2b4cdf44deed43d5568adb3d52ae5e5b198d
+- kind: perf
+- message: Improve database indexing strategy for CRM (#7883)
+- checksum: abab709da7d4a297fc3bcb403dfdf3f4d2ecc79dbcef37b28318200d31347275
