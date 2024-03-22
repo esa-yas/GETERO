@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15876
-- when: 2024-03-22T10:23:34Z
+- commit_index: 15877
+- when: 2024-03-22T11:38:46Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add employee goals and check-ins behind feature flag
-- checksum: 383b66adf2ae433778b0aaac19444a43575bbe14f49bb49dcbc411bcaa5bb717
+- message: feat: Add lead capture and qualification workflow
+- checksum: 5e59ec31534fc86a36f4ab364ab92a3d35794034b5c8ef0cbc64ad8823da5eb2
