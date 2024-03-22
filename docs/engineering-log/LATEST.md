@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15892
-- when: 2024-03-22T19:12:13Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 15893
+- when: 2024-03-22T19:39:09Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: feat
-- message: Add leave request approval workflow in API gateway
-- checksum: e3c79911c2f42c0b263c93974a76b919ae60fa62c5678dd7780bdb0df3da0029
+- kind: perf
+- message: perf: Add covering indexes for task board queries behind feature flag
+- checksum: 1a8fad8b70e854556822a9671f8e0789cd2a2bcfef7f808f2c009f0b5b4b760e
