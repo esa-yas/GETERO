@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15871
-- when: 2024-03-22T07:03:55Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 15872
+- when: 2024-03-22T07:26:32Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add performance review cycle entities with better error codes
-- checksum: 3c93e3cf20fb7a045ff37c1991c4baa86c976f334ece02605c6d1cd54686ca71
+- kind: test
+- message: test: Add integration tests for lead conversion behind feature flag
+- checksum: c202080ee6a93350c64696e85c0ee12bd62ae5170fcd4c11937f1634d6c2c174
