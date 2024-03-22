@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15886
-- when: 2024-03-22T16:35:23Z
+- commit_index: 15887
+- when: 2024-03-22T17:06:43Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add opportunity amount forecasting fields (#7886)
-- checksum: a30842387b20e6e028fdb0fbf6a1af648efcd176a330b8b3e81e69f37a839b42
+- kind: chore
+- message: Refresh seed data for demo organization
+- checksum: 1b0a15878406c4c7da7c5c797808aaa7cb46ad9d29fc520bcfd99998e1a678c8

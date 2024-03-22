@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15886 / 37897
+Progress: 15887 / 37897
 
-- `2024-03-21T11:45:23Z` — **Sofia Park**: test: Add integration tests for lead conversion after incident review
 - `2024-03-21T12:50:05Z` — **Hannah Lind**: Align ESLint rules across packages across packages
 - `2024-03-21T13:01:03Z` — **Sofia Park**: Expand roadmap for education module epics after incident review
 - `2024-03-21T13:02:40Z` — **Ava Chen**: fix: Fix pipeline stage reorder off-by-one in API gateway
@@ -44,3 +43,4 @@ Progress: 15886 / 37897
 - `2024-03-22T15:37:16Z` — **Priya Nair**: Refactor CRM repositories for tenant scoping
 - `2024-03-22T16:25:43Z` — **Priya Nair**: feat: Add sprint planning entities
 - `2024-03-22T16:35:23Z` — **Amira Hassan**: feat: Add opportunity amount forecasting fields (#7886)
+- `2024-03-22T17:06:43Z` — **Amira Hassan**: Refresh seed data for demo organization
