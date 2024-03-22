@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15866
-- when: 2024-03-21T22:09:36Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 15867
+- when: 2024-03-22T02:38:58Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: docs
-- message: Add HR leave policy configuration guide (#7866)
-- checksum: aad6d847433216ed24f88a5658a027b6a1f0ac227e5d3bc6fc99760b0f258692
+- kind: fix
+- message: fix: Fix soft-deleted customers appearing in search in API gateway
+- checksum: 42e510b3f0fb1207205284be1f437e9ab8d8655227e2039641d89fb61a2a4fa0
