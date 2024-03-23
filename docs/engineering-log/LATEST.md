@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15896
-- when: 2024-03-22T21:48:43Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 15897
+- when: 2024-03-23T00:36:33Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add contract validation schema tests
-- checksum: 846e8746bc6b4d77d40be6b884875c96a6c9bc48e1dcbfd6e195d64148e16596
+- kind: feat
+- message: Add opportunity amount forecasting fields behind feature flag
+- checksum: b5d1fb8d7a1807d76b0f58dbe725c855343de4195d55966d23b8ceb1b2188975
