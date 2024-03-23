@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15905 / 37897
+Progress: 15906 / 37897
 
-- `2024-03-21T22:09:36Z` — **Sofia Park**: Add HR leave policy configuration guide (#7866)
 - `2024-03-22T02:38:58Z` — **Jonah Blake**: fix: Fix soft-deleted customers appearing in search in API gateway
 - `2024-03-22T03:55:38Z` — **Ava Chen**: feat: Add CRM customer profile model with better error codes
 - `2024-03-22T06:05:08Z` — **Leo Petrov**: feat: Add learning path composition (#7869)
@@ -44,3 +43,4 @@ Progress: 15905 / 37897
 - `2024-03-23T14:15:55Z` — **Kai Nakamura**: Add project kanban move regression tests
 - `2024-03-23T14:47:22Z` — **Riley Brooks**: chore: Align ESLint rules across packages across packages
 - `2024-03-23T18:57:26Z` — **Hannah Lind**: Fix attendance timezone boundary (#7905)
+- `2024-03-23T21:10:05Z` — **Marcus Webb**: Add API key management for integrations

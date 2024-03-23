@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15905
-- when: 2024-03-23T18:57:26Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 15906
+- when: 2024-03-23T21:10:05Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix attendance timezone boundary (#7905)
-- checksum: a35972b517f2a828b5b37e83909e77c18897198c30650f24c842f1ff8894d0cc
+- kind: feat
+- message: Add API key management for integrations
+- checksum: a2c49a3a0d7b0fb835a56634adfca5f705c688a5e804ce5dd49cc0cafa80fa57
