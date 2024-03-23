@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15902 / 37897
+Progress: 15903 / 37897
 
-- `2024-03-21T20:34:46Z` — **Elena Rossi**: feat: Add exam and question bank models after incident review
 - `2024-03-21T20:47:49Z` — **Hannah Lind**: Upgrade Prisma and regenerate client
 - `2024-03-21T21:30:15Z` — **Theo Martin**: refactor: Refactor CRM repositories for tenant scoping with better error codes
 - `2024-03-21T22:09:36Z` — **Sofia Park**: Add HR leave policy configuration guide (#7866)
@@ -44,3 +43,4 @@ Progress: 15902 / 37897
 - `2024-03-23T11:42:58Z` — **Ava Chen**: feat: Add file attachment metadata model
 - `2024-03-23T11:43:50Z` — **Leo Petrov**: perf: Improve database indexing strategy for CRM after incident review
 - `2024-03-23T12:28:43Z` — **Theo Martin**: Align ESLint rules across packages
+- `2024-03-23T14:15:55Z` — **Kai Nakamura**: Add project kanban move regression tests
