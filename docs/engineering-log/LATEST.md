@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15901
-- when: 2024-03-23T11:43:50Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 15902
+- when: 2024-03-23T12:28:43Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Improve database indexing strategy for CRM after incident review
-- checksum: d446e2eefb76c54b48f84ac7dc6e54eb8485a6ede185dc7bcee63e5602e720aa
+- kind: chore
+- message: Align ESLint rules across packages
+- checksum: 56408a57e18d473f41dc4dc9d819b8e0b66de762d197ead4105f8be0711b1ea0
