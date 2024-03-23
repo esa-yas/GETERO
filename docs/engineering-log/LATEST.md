@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15904
-- when: 2024-03-23T14:47:22Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 15905
+- when: 2024-03-23T18:57:26Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Align ESLint rules across packages across packages
-- checksum: 11cb7371ad93284c2ca18f3e3b707e29452e98a3301a8c65a1bbc30d949a2932
+- kind: fix
+- message: Fix attendance timezone boundary (#7905)
+- checksum: a35972b517f2a828b5b37e83909e77c18897198c30650f24c842f1ff8894d0cc
