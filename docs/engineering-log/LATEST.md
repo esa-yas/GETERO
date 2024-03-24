@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15912
-- when: 2024-03-24T09:42:38Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 15913
+- when: 2024-03-24T11:10:12Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Expand roadmap for education module epics behind feature flag
-- checksum: 54d480b32915be033d23bdb8179e04ae8731390ee890fbc568d8cc53290067f6
+- kind: perf
+- message: Improve database indexing strategy for CRM behind feature flag
+- checksum: 7084d9c2f5a512086ebada40c33d09f9858198f78bf4948adb254f76545bf254
