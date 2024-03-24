@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15915
-- when: 2024-03-24T12:31:59Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 15916
+- when: 2024-03-24T14:45:10Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
 - kind: fix
-- message: fix: Fix CRM search pagination total count with better error codes
-- checksum: d978706599dc26a714fb72223c77fa6176551d0f39c095589789ccf74b85c6ff
+- message: fix: Fix exam attempt score rounding after incident review
+- checksum: 777f654b26a436c1686b5bc903d21f4b0c3b2dd356c97f9d65df6187fc2a626f
