@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15909 / 37897
+Progress: 15910 / 37897
 
-- `2024-03-22T06:24:01Z` — **Leo Petrov**: feat: Add opportunity amount forecasting fields in API gateway
 - `2024-03-22T07:03:55Z` — **Noah Okonkwo**: feat: Add performance review cycle entities with better error codes
 - `2024-03-22T07:26:32Z` — **Hannah Lind**: test: Add integration tests for lead conversion behind feature flag
 - `2024-03-22T07:34:12Z` — **Hannah Lind**: fix: Fix WebSocket reconnect storm on mobile networks after incident review
@@ -44,3 +43,4 @@ Progress: 15909 / 37897
 - `2024-03-24T02:39:03Z` — **Elena Rossi**: security: Validate webhook secret length requirements for multi-tenant path
 - `2024-03-24T03:14:47Z` — **Diego Alvarez**: test: Add project kanban move regression tests
 - `2024-03-24T09:00:19Z` — **Marcus Webb**: test: Add leave approval workflow tests behind feature flag
+- `2024-03-24T09:34:53Z` — **Ava Chen**: docs: Document LMS certificate generation rules
