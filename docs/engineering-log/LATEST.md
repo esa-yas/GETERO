@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15910
-- when: 2024-03-24T09:34:53Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 15911
+- when: 2024-03-24T09:38:27Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Document LMS certificate generation rules
-- checksum: 9c050e98e2a92d34f3db671700d08548a2f2a114b6d21c051e7b763ab445b8f3
+- kind: test
+- message: test: Add course enrollment integration coverage for multi-tenant path
+- checksum: 7d9f74abd41baf25a71be7c28ed1dc809c27ee80bb72e6e3eb0f132ca1ae5b76
