@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15906
-- when: 2024-03-23T21:10:05Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 15907
+- when: 2024-03-24T02:39:03Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: feat
-- message: Add API key management for integrations
-- checksum: a2c49a3a0d7b0fb835a56634adfca5f705c688a5e804ce5dd49cc0cafa80fa57
+- kind: security
+- message: security: Validate webhook secret length requirements for multi-tenant path
+- checksum: f81a6bd7bfa39a1129ade31b388b96b53d237fecbad6e2500ce9c51e58f21640
