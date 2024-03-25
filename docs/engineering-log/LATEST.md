@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15928
-- when: 2024-03-25T08:08:23Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 15929
+- when: 2024-03-25T09:55:00Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add learning path composition after incident review
-- checksum: 935776a2040f3216e80e3c7fd3a313cb22bb81ab9dbf08536b3bab5ba7cd4b78
+- kind: docs
+- message: Expand roadmap for education module epics with better error codes
+- checksum: 833b6d021c757addba96bf54746b6c821dd2f10bbe7bc58823c79d21591e8bb8

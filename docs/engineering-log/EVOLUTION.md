@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15928 / 37897
+Progress: 15929 / 37897
 
-- `2024-03-22T17:50:37Z` — **Noah Okonkwo**: feat: Add employee goals and check-ins
 - `2024-03-22T18:29:55Z` — **Priya Nair**: perf: Batch notification inserts for burst events
 - `2024-03-22T18:55:58Z` — **Jonah Blake**: fix: Fix CRM search pagination total count after incident review
 - `2024-03-22T19:12:13Z` — **Leo Petrov**: Add leave request approval workflow in API gateway
@@ -44,3 +43,4 @@ Progress: 15928 / 37897
 - `2024-03-25T07:52:53Z` — **Diego Alvarez**: refactor: Normalize list DTO mappers across modules after incident review
 - `2024-03-25T07:53:50Z` — **Priya Nair**: Extract project permission checks shared helper behind feature flag
 - `2024-03-25T08:08:23Z` — **Hannah Lind**: feat: Add learning path composition after incident review
+- `2024-03-25T09:55:00Z` — **Priya Nair**: Expand roadmap for education module epics with better error codes
