@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15927
-- when: 2024-03-25T07:53:50Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 15928
+- when: 2024-03-25T08:08:23Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: refactor
-- message: Extract project permission checks shared helper behind feature flag
-- checksum: 3f6931dbc516f3b0714b81f7502397e323a4e8c421fa4cf84a6d465d68e91228
+- kind: feat
+- message: feat: Add learning path composition after incident review
+- checksum: 935776a2040f3216e80e3c7fd3a313cb22bb81ab9dbf08536b3bab5ba7cd4b78
