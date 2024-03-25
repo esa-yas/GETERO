@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15930 / 37897
+Progress: 15931 / 37897
 
-- `2024-03-22T18:55:58Z` — **Jonah Blake**: fix: Fix CRM search pagination total count after incident review
 - `2024-03-22T19:12:13Z` — **Leo Petrov**: Add leave request approval workflow in API gateway
 - `2024-03-22T19:39:09Z` — **Amira Hassan**: perf: Add covering indexes for task board queries behind feature flag
 - `2024-03-22T20:34:33Z` — **Sofia Park**: refactor: Split HR module into attendance and leave services
@@ -44,3 +43,4 @@ Progress: 15930 / 37897
 - `2024-03-25T08:08:23Z` — **Hannah Lind**: feat: Add learning path composition after incident review
 - `2024-03-25T09:55:00Z` — **Priya Nair**: Expand roadmap for education module epics with better error codes
 - `2024-03-25T09:57:39Z` — **Noah Okonkwo**: test: Add course enrollment integration coverage
+- `2024-03-25T10:15:32Z` — **Theo Martin**: Fix sprint date validation when overlapping
