@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15933
-- when: 2024-03-25T10:53:43Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 15934
+- when: 2024-03-25T11:03:02Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add course enrollment integration coverage with better error codes
-- checksum: 45a4f4c1ce8d3e97aa06bf4f624a77972f8f15af3e1f13ae658efe7820290fb5
+- kind: security
+- message: security: Restrict role assignment to org admins behind feature flag
+- checksum: 9c51ab58b1916f47c84d71a26ac1bc18b0fdbea8f78a627dad623ceb02cd0f13

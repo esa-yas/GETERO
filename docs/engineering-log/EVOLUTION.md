@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15933 / 37897
+Progress: 15934 / 37897
 
-- `2024-03-22T20:34:33Z` — **Sofia Park**: refactor: Split HR module into attendance and leave services
 - `2024-03-22T20:57:04Z` — **Sofia Park**: Update React Query defaults for stale times
 - `2024-03-22T21:48:43Z` — **Leo Petrov**: test: Add contract validation schema tests
 - `2024-03-23T00:36:33Z` — **Noah Okonkwo**: Add opportunity amount forecasting fields behind feature flag
@@ -44,3 +43,4 @@ Progress: 15933 / 37897
 - `2024-03-25T10:15:32Z` — **Theo Martin**: Fix sprint date validation when overlapping
 - `2024-03-25T10:44:27Z` — **Ava Chen**: fix: Fix file upload MIME allowlist bypass behind feature flag
 - `2024-03-25T10:53:43Z` — **Kai Nakamura**: test: Add course enrollment integration coverage with better error codes
+- `2024-03-25T11:03:02Z` — **Leo Petrov**: security: Restrict role assignment to org admins behind feature flag
