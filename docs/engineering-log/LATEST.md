@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15943
-- when: 2024-03-25T17:00:11Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 15944
+- when: 2024-03-25T17:02:06Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add milestone tracking for projects with better error codes
-- checksum: 42de93f836403f80355aaf386745d2a9cbec849a768d971e2042c634652e9ebd
+- kind: fix
+- message: fix: Fix leave balance double-decrement with better error codes
+- checksum: 003171c4c50d8e190aff929306c89e9d54c50074930b9915ccd929e65b329658

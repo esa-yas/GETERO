@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15943 / 37897
+Progress: 15944 / 37897
 
-- `2024-03-23T14:47:22Z` — **Riley Brooks**: chore: Align ESLint rules across packages across packages
 - `2024-03-23T18:57:26Z` — **Hannah Lind**: Fix attendance timezone boundary (#7905)
 - `2024-03-23T21:10:05Z` — **Marcus Webb**: Add API key management for integrations
 - `2024-03-24T02:39:03Z` — **Elena Rossi**: security: Validate webhook secret length requirements for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 15943 / 37897
 - `2024-03-25T16:33:31Z` — **Sofia Park**: Add course enrollment integration coverage with better error codes
 - `2024-03-25T16:46:24Z` — **Jonah Blake**: test: Expand CRM customer search unit tests
 - `2024-03-25T17:00:11Z` — **Marcus Webb**: feat: Add milestone tracking for projects with better error codes
+- `2024-03-25T17:02:06Z` — **Jonah Blake**: fix: Fix leave balance double-decrement with better error codes
