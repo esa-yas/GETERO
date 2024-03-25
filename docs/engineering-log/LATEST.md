@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15934
-- when: 2024-03-25T11:03:02Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 15935
+- when: 2024-03-25T11:11:54Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: security
-- message: security: Restrict role assignment to org admins behind feature flag
-- checksum: 9c51ab58b1916f47c84d71a26ac1bc18b0fdbea8f78a627dad623ceb02cd0f13
+- kind: feat
+- message: feat: Add certificate issuance records
+- checksum: 9960c0e90717cc9a37c52707c902cf529275698cc2572ee503730c84d9c25281
