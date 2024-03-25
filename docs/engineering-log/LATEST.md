@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15938
-- when: 2024-03-25T14:14:47Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 15939
+- when: 2024-03-25T16:17:06Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add assignment submission flow (#7938)
-- checksum: 82887dee17b82c4511f26190767ce32ccd034552798a321fc228e2179613ab97
+- kind: refactor
+- message: refactor: Normalize list DTO mappers across modules
+- checksum: 2eacfcda0e056da438f7f15f7d4833612200d78b4ed541be05fb90b52f9a227d
