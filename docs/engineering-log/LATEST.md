@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15923
-- when: 2024-03-25T07:19:11Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 15924
+- when: 2024-03-25T07:24:26Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: feat
-- message: Add exam and question bank models
-- checksum: 7210d4eec724c3f1cca9896a00f6e6c24df74575be85e429f1045afbfb0bc30d
+- kind: refactor
+- message: refactor: Extract project permission checks shared helper (#7924)
+- checksum: a1663fd52e1df28e8cf3b1104a2abf2066cf1a424e69152636ffd1d86ffe7546

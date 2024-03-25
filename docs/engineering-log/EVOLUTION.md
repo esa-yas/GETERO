@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15923 / 37897
+Progress: 15924 / 37897
 
-- `2024-03-22T15:37:16Z` — **Priya Nair**: Refactor CRM repositories for tenant scoping
 - `2024-03-22T16:25:43Z` — **Priya Nair**: feat: Add sprint planning entities
 - `2024-03-22T16:35:23Z` — **Amira Hassan**: feat: Add opportunity amount forecasting fields (#7886)
 - `2024-03-22T17:06:43Z` — **Amira Hassan**: Refresh seed data for demo organization
@@ -44,3 +43,4 @@ Progress: 15923 / 37897
 - `2024-03-25T04:26:24Z` — **Amira Hassan**: test: Add course enrollment integration coverage across packages
 - `2024-03-25T04:46:33Z` — **Marcus Webb**: Document CRM pipeline stage contracts
 - `2024-03-25T07:19:11Z` — **Kai Nakamura**: Add exam and question bank models
+- `2024-03-25T07:24:26Z` — **Elena Rossi**: refactor: Extract project permission checks shared helper (#7924)
