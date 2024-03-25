@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15926
-- when: 2024-03-25T07:52:53Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 15927
+- when: 2024-03-25T07:53:50Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
 - kind: refactor
-- message: refactor: Normalize list DTO mappers across modules after incident review
-- checksum: a93d1174387948e5baa7f4b7e11a51e664025bda74ee5b89822e8c2324926229
+- message: Extract project permission checks shared helper behind feature flag
+- checksum: 3f6931dbc516f3b0714b81f7502397e323a4e8c421fa4cf84a6d465d68e91228
