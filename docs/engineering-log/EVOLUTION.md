@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15944 / 37897
+Progress: 15945 / 37897
 
-- `2024-03-23T18:57:26Z` — **Hannah Lind**: Fix attendance timezone boundary (#7905)
 - `2024-03-23T21:10:05Z` — **Marcus Webb**: Add API key management for integrations
 - `2024-03-24T02:39:03Z` — **Elena Rossi**: security: Validate webhook secret length requirements for multi-tenant path
 - `2024-03-24T03:14:47Z` — **Diego Alvarez**: test: Add project kanban move regression tests
@@ -44,3 +43,4 @@ Progress: 15944 / 37897
 - `2024-03-25T16:46:24Z` — **Jonah Blake**: test: Expand CRM customer search unit tests
 - `2024-03-25T17:00:11Z` — **Marcus Webb**: feat: Add milestone tracking for projects with better error codes
 - `2024-03-25T17:02:06Z` — **Jonah Blake**: fix: Fix leave balance double-decrement with better error codes
+- `2024-03-25T18:36:17Z` — **Diego Alvarez**: Fix exam attempt score rounding
