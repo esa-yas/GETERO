@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15937
-- when: 2024-03-25T13:09:39Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 15938
+- when: 2024-03-25T14:14:47Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix sprint date validation when overlapping after incident review
-- checksum: 411f4d9230d80b8d71221eb6850d88c2e9573bda3bb5ccb5ceb597b6f1167a45
+- kind: feat
+- message: feat: Add assignment submission flow (#7938)
+- checksum: 82887dee17b82c4511f26190767ce32ccd034552798a321fc228e2179613ab97
