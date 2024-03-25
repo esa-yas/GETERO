@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15935
-- when: 2024-03-25T11:11:54Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 15936
+- when: 2024-03-25T12:37:51Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add certificate issuance records
-- checksum: 9960c0e90717cc9a37c52707c902cf529275698cc2572ee503730c84d9c25281
+- kind: refactor
+- message: refactor: Extract project permission checks shared helper
+- checksum: 25a411ece4c3351baee2e7b8706584b7d1088c65db5b87442765bfa41b26deb3
