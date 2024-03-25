@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15918
-- when: 2024-03-24T20:45:39Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 15919
+- when: 2024-03-25T00:14:37Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
 - kind: fix
-- message: Fix CRM search pagination total count
-- checksum: d920f333aae82ad84a17ac1a785495b2c5cad27ac608c0cb17da02b691e0a7b8
+- message: Fix attendance timezone boundary across packages
+- checksum: 436b72ec75bce1e1965c333460b0bbc35472cc87f0253cb3cfeab3791401f754
