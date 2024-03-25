@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15946 / 37897
+Progress: 15947 / 37897
 
-- `2024-03-24T02:39:03Z` — **Elena Rossi**: security: Validate webhook secret length requirements for multi-tenant path
 - `2024-03-24T03:14:47Z` — **Diego Alvarez**: test: Add project kanban move regression tests
 - `2024-03-24T09:00:19Z` — **Marcus Webb**: test: Add leave approval workflow tests behind feature flag
 - `2024-03-24T09:34:53Z` — **Ava Chen**: docs: Document LMS certificate generation rules
@@ -44,3 +43,4 @@ Progress: 15946 / 37897
 - `2024-03-25T17:02:06Z` — **Jonah Blake**: fix: Fix leave balance double-decrement with better error codes
 - `2024-03-25T18:36:17Z` — **Diego Alvarez**: Fix exam attempt score rounding
 - `2024-03-25T18:38:34Z` — **Ava Chen**: docs: Add HR leave policy configuration guide across packages
+- `2024-03-25T19:12:18Z` — **Diego Alvarez**: fix: Fix exam attempt score rounding behind feature flag
