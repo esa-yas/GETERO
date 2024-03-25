@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15936
-- when: 2024-03-25T12:37:51Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 15937
+- when: 2024-03-25T13:09:39Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Extract project permission checks shared helper
-- checksum: 25a411ece4c3351baee2e7b8706584b7d1088c65db5b87442765bfa41b26deb3
+- kind: fix
+- message: Fix sprint date validation when overlapping after incident review
+- checksum: 411f4d9230d80b8d71221eb6850d88c2e9573bda3bb5ccb5ceb597b6f1167a45
