@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15972 / 37897
+Progress: 15973 / 37897
 
-- `2024-03-25T10:53:43Z` — **Kai Nakamura**: test: Add course enrollment integration coverage with better error codes
 - `2024-03-25T11:03:02Z` — **Leo Petrov**: security: Restrict role assignment to org admins behind feature flag
 - `2024-03-25T11:11:54Z` — **Sofia Park**: feat: Add certificate issuance records
 - `2024-03-25T12:37:51Z` — **Hannah Lind**: refactor: Extract project permission checks shared helper
@@ -44,3 +43,4 @@ Progress: 15972 / 37897
 - `2024-03-26T19:59:13Z` — **Hannah Lind**: Add milestone tracking for projects with better error codes
 - `2024-03-26T20:22:33Z` — **Ava Chen**: feat: Add certificate issuance records after incident review
 - `2024-03-26T21:27:00Z` — **Diego Alvarez**: Add signed URL pattern for file downloads
+- `2024-03-26T21:50:20Z` — **Diego Alvarez**: security: Add signed URL pattern for file downloads behind feature flag
