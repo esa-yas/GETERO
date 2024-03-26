@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15948
-- when: 2024-03-25T20:08:40Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 15949
+- when: 2024-03-26T00:00:43Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add integration tests for lead conversion across packages
-- checksum: d67e8d93c43e4b362e36e3d7cfd8f1f9f5089138fae59131fabdef3642606f44
+- kind: refactor
+- message: Simplify LMS progress calculation pipeline across packages
+- checksum: 87b25857c982e4248d4e5d1e9a957f774fa881543b574eda59cb8be9ef52e26f
