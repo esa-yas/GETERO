@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15965
-- when: 2024-03-26T12:53:57Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 15966
+- when: 2024-03-26T15:37:54Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Cache dashboard KPI partial aggregates
-- checksum: 566c74b97580222862064bb67f8d770582346f834222dd417b6a147b2e0e6999
+- kind: fix
+- message: fix: Fix attendance timezone boundary
+- checksum: 5b097da9b5394072d0476cfea9100c2ea35cad77aa203322b4d7dbd0b5456538
