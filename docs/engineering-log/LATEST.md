@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15962
-- when: 2024-03-26T10:31:28Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 15963
+- when: 2024-03-26T11:40:40Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Expand roadmap for education module epics
-- checksum: 5f20035ff3928bfb2092b034c1a6de7825f219ae99df4ad2388625bbf7d6eec8
+- kind: chore
+- message: chore: Update React Query defaults for stale times behind feature flag
+- checksum: 0b538f0c36e3e23ab12c8dc5a80468275c4d54256adeda1a61aa0a91450198d5

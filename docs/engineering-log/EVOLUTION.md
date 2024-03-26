@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15962 / 37897
+Progress: 15963 / 37897
 
-- `2024-03-25T07:19:11Z` — **Kai Nakamura**: Add exam and question bank models
 - `2024-03-25T07:24:26Z` — **Elena Rossi**: refactor: Extract project permission checks shared helper (#7924)
 - `2024-03-25T07:51:30Z` — **Diego Alvarez**: Add course enrollment integration coverage
 - `2024-03-25T07:52:53Z` — **Diego Alvarez**: refactor: Normalize list DTO mappers across modules after incident review
@@ -44,3 +43,4 @@ Progress: 15962 / 37897
 - `2024-03-26T08:35:06Z` — **Kai Nakamura**: feat: Add instructor dashboard aggregate queries (#7960)
 - `2024-03-26T08:58:19Z` — **Hannah Lind**: Fix task assignee unique constraint clash for multi-tenant path
 - `2024-03-26T10:31:28Z` — **Hannah Lind**: docs: Expand roadmap for education module epics
+- `2024-03-26T11:40:40Z` — **Marcus Webb**: chore: Update React Query defaults for stale times behind feature flag
