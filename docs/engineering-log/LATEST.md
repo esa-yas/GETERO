@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15964
-- when: 2024-03-26T12:14:19Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 15965
+- when: 2024-03-26T12:53:57Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: feat
-- message: Add notification center scaffolding (#7964)
-- checksum: b801af9791d7128beef378fe63fb4b8259751685ed3136805c99d22b05aeaece
+- kind: perf
+- message: perf: Cache dashboard KPI partial aggregates
+- checksum: 566c74b97580222862064bb67f8d770582346f834222dd417b6a147b2e0e6999
