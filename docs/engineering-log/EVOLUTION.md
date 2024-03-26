@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15974 / 37897
+Progress: 15975 / 37897
 
-- `2024-03-25T11:11:54Z` — **Sofia Park**: feat: Add certificate issuance records
 - `2024-03-25T12:37:51Z` — **Hannah Lind**: refactor: Extract project permission checks shared helper
 - `2024-03-25T13:09:39Z` — **Diego Alvarez**: Fix sprint date validation when overlapping after incident review
 - `2024-03-25T14:14:47Z` — **Kai Nakamura**: feat: Add assignment submission flow (#7938)
@@ -44,3 +43,4 @@ Progress: 15974 / 37897
 - `2024-03-26T21:27:00Z` — **Diego Alvarez**: Add signed URL pattern for file downloads
 - `2024-03-26T21:50:20Z` — **Diego Alvarez**: security: Add signed URL pattern for file downloads behind feature flag
 - `2024-03-26T23:13:48Z` — **Diego Alvarez**: security: Audit log permission grant/revoke events
+- `2024-03-26T23:56:46Z` — **Ava Chen**: Add project kanban move regression tests with better error codes
