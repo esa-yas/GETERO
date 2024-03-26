@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15963
-- when: 2024-03-26T11:40:40Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 15964
+- when: 2024-03-26T12:14:19Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Update React Query defaults for stale times behind feature flag
-- checksum: 0b538f0c36e3e23ab12c8dc5a80468275c4d54256adeda1a61aa0a91450198d5
+- kind: feat
+- message: Add notification center scaffolding (#7964)
+- checksum: b801af9791d7128beef378fe63fb4b8259751685ed3136805c99d22b05aeaece
