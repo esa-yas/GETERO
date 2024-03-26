@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15971
-- when: 2024-03-26T20:22:33Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 15972
+- when: 2024-03-26T21:27:00Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add certificate issuance records after incident review
-- checksum: 9c73331e4123f125f287a49b4c80a87a35cd2b20a976675a12ffa92de7152cd7
+- kind: security
+- message: Add signed URL pattern for file downloads
+- checksum: 0671934aa44acdd941b3633265b0db54e50e91be0f9c05b2f96fb7e6d90a0e66
