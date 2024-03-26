@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15960 / 37897
+Progress: 15961 / 37897
 
-- `2024-03-25T04:26:24Z` — **Amira Hassan**: test: Add course enrollment integration coverage across packages
 - `2024-03-25T04:46:33Z` — **Marcus Webb**: Document CRM pipeline stage contracts
 - `2024-03-25T07:19:11Z` — **Kai Nakamura**: Add exam and question bank models
 - `2024-03-25T07:24:26Z` — **Elena Rossi**: refactor: Extract project permission checks shared helper (#7924)
@@ -44,3 +43,4 @@ Progress: 15960 / 37897
 - `2024-03-26T07:48:04Z` — **Diego Alvarez**: feat: Add customer communication history notes
 - `2024-03-26T08:28:54Z` — **Diego Alvarez**: Add integration tests for lead conversion (#7959)
 - `2024-03-26T08:35:06Z` — **Kai Nakamura**: feat: Add instructor dashboard aggregate queries (#7960)
+- `2024-03-26T08:58:19Z` — **Hannah Lind**: Fix task assignee unique constraint clash for multi-tenant path

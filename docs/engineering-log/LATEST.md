@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15960
-- when: 2024-03-26T08:35:06Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 15961
+- when: 2024-03-26T08:58:19Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add instructor dashboard aggregate queries (#7960)
-- checksum: 3771cc3d91ade4af4dc04cd49752089331f3da72dfa774cea2f962ddc7c04674
+- kind: fix
+- message: Fix task assignee unique constraint clash for multi-tenant path
+- checksum: 210bc27cc9c45a011971b4311633a15c95d25d2fac4d06a8fb13546b30e47b0b
