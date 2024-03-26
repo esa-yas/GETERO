@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15968 / 37897
+Progress: 15969 / 37897
 
-- `2024-03-25T09:55:00Z` — **Priya Nair**: Expand roadmap for education module epics with better error codes
 - `2024-03-25T09:57:39Z` — **Noah Okonkwo**: test: Add course enrollment integration coverage
 - `2024-03-25T10:15:32Z` — **Theo Martin**: Fix sprint date validation when overlapping
 - `2024-03-25T10:44:27Z` — **Ava Chen**: fix: Fix file upload MIME allowlist bypass behind feature flag
@@ -44,3 +43,4 @@ Progress: 15968 / 37897
 - `2024-03-26T15:37:54Z` — **Sofia Park**: fix: Fix attendance timezone boundary
 - `2024-03-26T16:31:49Z` — **Leo Petrov**: Expand CRM customer search unit tests
 - `2024-03-26T19:13:17Z` — **Kai Nakamura**: Add instructor dashboard aggregate queries
+- `2024-03-26T19:56:22Z` — **Theo Martin**: Refactor CRM repositories for tenant scoping after incident review

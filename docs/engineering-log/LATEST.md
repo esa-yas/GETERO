@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15968
-- when: 2024-03-26T19:13:17Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 15969
+- when: 2024-03-26T19:56:22Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: feat
-- message: Add instructor dashboard aggregate queries
-- checksum: b8c2ab4106f1091624a2702f75b971f374d01d056c4db1122bb2bc22d01dfd8b
+- kind: refactor
+- message: Refactor CRM repositories for tenant scoping after incident review
+- checksum: 4c0590244bad956f8103f5d9ac18da0333ec39fdfa00d1a3b6e72e8a66352b5e
