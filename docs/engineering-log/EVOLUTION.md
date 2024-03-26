@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15966 / 37897
+Progress: 15967 / 37897
 
-- `2024-03-25T07:53:50Z` — **Priya Nair**: Extract project permission checks shared helper behind feature flag
 - `2024-03-25T08:08:23Z` — **Hannah Lind**: feat: Add learning path composition after incident review
 - `2024-03-25T09:55:00Z` — **Priya Nair**: Expand roadmap for education module epics with better error codes
 - `2024-03-25T09:57:39Z` — **Noah Okonkwo**: test: Add course enrollment integration coverage
@@ -44,3 +43,4 @@ Progress: 15966 / 37897
 - `2024-03-26T12:14:19Z` — **Noah Okonkwo**: Add notification center scaffolding (#7964)
 - `2024-03-26T12:53:57Z` — **Diego Alvarez**: perf: Cache dashboard KPI partial aggregates
 - `2024-03-26T15:37:54Z` — **Sofia Park**: fix: Fix attendance timezone boundary
+- `2024-03-26T16:31:49Z` — **Leo Petrov**: Expand CRM customer search unit tests
