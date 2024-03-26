@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15949
-- when: 2024-03-26T00:00:43Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 15950
+- when: 2024-03-26T00:13:59Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: refactor
-- message: Simplify LMS progress calculation pipeline across packages
-- checksum: 87b25857c982e4248d4e5d1e9a957f774fa881543b574eda59cb8be9ef52e26f
+- kind: test
+- message: Add integration tests for lead conversion
+- checksum: e0884b7d110f60d3c8c163800078aa9350425db869a618c54dd7e9b5a18092ab

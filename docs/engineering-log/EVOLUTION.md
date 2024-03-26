@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15949 / 37897
+Progress: 15950 / 37897
 
-- `2024-03-24T09:34:53Z` — **Ava Chen**: docs: Document LMS certificate generation rules
 - `2024-03-24T09:38:27Z` — **Riley Brooks**: test: Add course enrollment integration coverage for multi-tenant path
 - `2024-03-24T09:42:38Z` — **Grace Osei**: docs: Expand roadmap for education module epics behind feature flag
 - `2024-03-24T11:10:12Z` — **Jonah Blake**: Improve database indexing strategy for CRM behind feature flag
@@ -44,3 +43,4 @@ Progress: 15949 / 37897
 - `2024-03-25T19:12:18Z` — **Diego Alvarez**: fix: Fix exam attempt score rounding behind feature flag
 - `2024-03-25T20:08:40Z` — **Noah Okonkwo**: test: Add integration tests for lead conversion across packages
 - `2024-03-26T00:00:43Z` — **Riley Brooks**: Simplify LMS progress calculation pipeline across packages
+- `2024-03-26T00:13:59Z` — **Marcus Webb**: Add integration tests for lead conversion
