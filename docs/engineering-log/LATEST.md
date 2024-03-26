@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15969
-- when: 2024-03-26T19:56:22Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 15970
+- when: 2024-03-26T19:59:13Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: refactor
-- message: Refactor CRM repositories for tenant scoping after incident review
-- checksum: 4c0590244bad956f8103f5d9ac18da0333ec39fdfa00d1a3b6e72e8a66352b5e
+- kind: feat
+- message: Add milestone tracking for projects with better error codes
+- checksum: fc2035e1348913bf44fb3285177d28445810fa370f67d04cee8713263ecbbb22
