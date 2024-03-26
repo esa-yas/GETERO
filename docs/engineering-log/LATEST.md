@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15973
-- when: 2024-03-26T21:50:20Z
+- commit_index: 15974
+- when: 2024-03-26T23:13:48Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
 - kind: security
-- message: security: Add signed URL pattern for file downloads behind feature flag
-- checksum: cd090a956b067647e7435f52d105514302efdab631cc4023515f41eee79bbb5d
+- message: security: Audit log permission grant/revoke events
+- checksum: 414f3d00abda7007bdccc65e3a1ff548ae0bb69d9e4d0324cc72c4f14292ac6a
