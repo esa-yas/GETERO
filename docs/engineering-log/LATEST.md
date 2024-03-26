@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15953
-- when: 2024-03-26T03:26:22Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 15954
+- when: 2024-03-26T03:40:02Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix CRM search pagination total count (#7953)
-- checksum: 81fc7dd2d3c47b90b6c4ae2f429dee9cdfa82c3ef3262475ae4c13f894b1a213
+- kind: feat
+- message: Add leave request approval workflow for multi-tenant path
+- checksum: 2e1ceec8ec12b6c47e1970389783edbf39c186a9b5ba2cdd765daa6e958f39a2

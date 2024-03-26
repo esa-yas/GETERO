@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15953 / 37897
+Progress: 15954 / 37897
 
-- `2024-03-24T11:49:35Z` — **Diego Alvarez**: feat: Add sales pipeline and stage transitions
 - `2024-03-24T12:31:59Z` — **Amira Hassan**: fix: Fix CRM search pagination total count with better error codes
 - `2024-03-24T14:45:10Z` — **Noah Okonkwo**: fix: Fix exam attempt score rounding after incident review
 - `2024-03-24T18:35:13Z` — **Diego Alvarez**: Add leave approval workflow tests behind feature flag
@@ -44,3 +43,4 @@ Progress: 15953 / 37897
 - `2024-03-26T03:07:10Z` — **Diego Alvarez**: chore: Bump Fastify and security-related plugins
 - `2024-03-26T03:25:50Z` — **Priya Nair**: fix: Fix task assignee unique constraint clash behind feature flag
 - `2024-03-26T03:26:22Z` — **Grace Osei**: fix: Fix CRM search pagination total count (#7953)
+- `2024-03-26T03:40:02Z` — **Leo Petrov**: Add leave request approval workflow for multi-tenant path
