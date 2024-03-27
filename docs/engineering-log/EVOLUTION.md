@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15991 / 37897
+Progress: 15992 / 37897
 
-- `2024-03-26T03:25:50Z` — **Priya Nair**: fix: Fix task assignee unique constraint clash behind feature flag
 - `2024-03-26T03:26:22Z` — **Grace Osei**: fix: Fix CRM search pagination total count (#7953)
 - `2024-03-26T03:40:02Z` — **Leo Petrov**: Add leave request approval workflow for multi-tenant path
 - `2024-03-26T04:43:51Z` — **Theo Martin**: feat: Add project and task domain models
@@ -44,3 +43,4 @@ Progress: 15991 / 37897
 - `2024-03-27T12:53:01Z` — **Amira Hassan**: Add exam and question bank models in API gateway
 - `2024-03-27T13:23:57Z` — **Sofia Park**: Fix attendance timezone boundary for multi-tenant path
 - `2024-03-27T14:11:28Z` — **Sofia Park**: docs: Update API docs for project time entries with better error codes
+- `2024-03-27T14:20:16Z` — **Sofia Park**: security: Restrict role assignment to org admins (#7992)
