@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16003 / 37897
+Progress: 16004 / 37897
 
-- `2024-03-26T12:14:19Z` — **Noah Okonkwo**: Add notification center scaffolding (#7964)
 - `2024-03-26T12:53:57Z` — **Diego Alvarez**: perf: Cache dashboard KPI partial aggregates
 - `2024-03-26T15:37:54Z` — **Sofia Park**: fix: Fix attendance timezone boundary
 - `2024-03-26T16:31:49Z` — **Leo Petrov**: Expand CRM customer search unit tests
@@ -44,3 +43,4 @@ Progress: 16003 / 37897
 - `2024-03-27T19:05:27Z` — **Amira Hassan**: Add HR leave policy configuration guide after incident review
 - `2024-03-27T19:37:52Z` — **Hannah Lind**: fix: Fix CRM search pagination total count
 - `2024-03-27T19:55:09Z` — **Grace Osei**: fix: Fix task assignee unique constraint clash in API gateway
+- `2024-03-27T20:44:15Z` — **Jonah Blake**: fix: Fix pipeline stage reorder off-by-one
