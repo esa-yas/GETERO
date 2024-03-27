@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15990
-- when: 2024-03-27T13:23:57Z
+- commit_index: 15991
+- when: 2024-03-27T14:11:28Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix attendance timezone boundary for multi-tenant path
-- checksum: 53af2111a3497ab244377d7ae3430acd1cc8a3d204088a4c927d82973a9910da
+- kind: docs
+- message: docs: Update API docs for project time entries with better error codes
+- checksum: 31898449fd5c5deb1427a9f9874bb027de6a872bfe516cf680bb99008ea7830a
