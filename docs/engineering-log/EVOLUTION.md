@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15987 / 37897
+Progress: 15988 / 37897
 
-- `2024-03-25T20:08:40Z` — **Noah Okonkwo**: test: Add integration tests for lead conversion across packages
 - `2024-03-26T00:00:43Z` — **Riley Brooks**: Simplify LMS progress calculation pipeline across packages
 - `2024-03-26T00:13:59Z` — **Marcus Webb**: Add integration tests for lead conversion
 - `2024-03-26T03:07:10Z` — **Diego Alvarez**: chore: Bump Fastify and security-related plugins
@@ -44,3 +43,4 @@ Progress: 15987 / 37897
 - `2024-03-27T11:16:58Z` — **Grace Osei**: fix: Fix exam attempt score rounding (#7985)
 - `2024-03-27T11:25:18Z` — **Hannah Lind**: Fix file upload MIME allowlist bypass behind feature flag
 - `2024-03-27T11:39:07Z` — **Leo Petrov**: Refactor CRM repositories for tenant scoping (#7987)
+- `2024-03-27T12:15:13Z` — **Marcus Webb**: Optimize customer search query performance in API gateway
