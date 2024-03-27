@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15978
-- when: 2024-03-27T03:57:37Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 15979
+- when: 2024-03-27T07:51:03Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: test
-- message: Add leave approval workflow tests after incident review
-- checksum: e6b3be9e907e0bf101e20c519e6a5a99477f381c155e60b7ba43efb66ebd774a
+- kind: fix
+- message: fix: Fix WebSocket reconnect storm on mobile networks across packages
+- checksum: 2f06937d459adbd8cfde80e54e59eaa7f3e184f9d4a3adeeb1f6f03568f04eb1
