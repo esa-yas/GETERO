@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15997
-- when: 2024-03-27T17:05:42Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 15998
+- when: 2024-03-27T17:11:43Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: test
-- message: test: Expand CRM customer search unit tests with better error codes
-- checksum: 31893092c6bac47f686159ac47e17b077cf3e1c1879d369d4d6ebbc949cd1819
+- kind: feat
+- message: Add leave request approval workflow (#7998)
+- checksum: ad6f8b0cc44bb20d97cc5078e1c8aa8f64b729822bfc0bd22a1ab77e727dca74
