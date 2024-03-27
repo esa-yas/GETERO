@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15986
-- when: 2024-03-27T11:25:18Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 15987
+- when: 2024-03-27T11:39:07Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix file upload MIME allowlist bypass behind feature flag
-- checksum: 0bc24a3744c4c88ace4bfcf42857f3ad00df627fb0891e1f2fcfd65332decf07
+- kind: refactor
+- message: Refactor CRM repositories for tenant scoping (#7987)
+- checksum: 30cf041440d312641a2de268fbf75aab6eefa3bcc22d9507a32476d672f0f6d0
