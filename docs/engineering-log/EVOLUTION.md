@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16001 / 37897
+Progress: 16002 / 37897
 
-- `2024-03-26T10:31:28Z` — **Hannah Lind**: docs: Expand roadmap for education module epics
 - `2024-03-26T11:40:40Z` — **Marcus Webb**: chore: Update React Query defaults for stale times behind feature flag
 - `2024-03-26T12:14:19Z` — **Noah Okonkwo**: Add notification center scaffolding (#7964)
 - `2024-03-26T12:53:57Z` — **Diego Alvarez**: perf: Cache dashboard KPI partial aggregates
@@ -44,3 +43,4 @@ Progress: 16001 / 37897
 - `2024-03-27T18:20:06Z` — **Theo Martin**: Add project kanban move regression tests
 - `2024-03-27T18:43:33Z` — **Grace Osei**: chore: Refresh seed data for demo organization
 - `2024-03-27T19:05:27Z` — **Amira Hassan**: Add HR leave policy configuration guide after incident review
+- `2024-03-27T19:37:52Z` — **Hannah Lind**: fix: Fix CRM search pagination total count
