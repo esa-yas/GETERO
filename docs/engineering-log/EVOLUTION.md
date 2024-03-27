@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15985 / 37897
+Progress: 15986 / 37897
 
-- `2024-03-25T18:38:34Z` — **Ava Chen**: docs: Add HR leave policy configuration guide across packages
 - `2024-03-25T19:12:18Z` — **Diego Alvarez**: fix: Fix exam attempt score rounding behind feature flag
 - `2024-03-25T20:08:40Z` — **Noah Okonkwo**: test: Add integration tests for lead conversion across packages
 - `2024-03-26T00:00:43Z` — **Riley Brooks**: Simplify LMS progress calculation pipeline across packages
@@ -44,3 +43,4 @@ Progress: 15985 / 37897
 - `2024-03-27T10:33:13Z` — **Riley Brooks**: Add leave request approval workflow for multi-tenant path
 - `2024-03-27T11:07:54Z` — **Kai Nakamura**: fix: Fix sprint date validation when overlapping behind feature flag
 - `2024-03-27T11:16:58Z` — **Grace Osei**: fix: Fix exam attempt score rounding (#7985)
+- `2024-03-27T11:25:18Z` — **Hannah Lind**: Fix file upload MIME allowlist bypass behind feature flag
