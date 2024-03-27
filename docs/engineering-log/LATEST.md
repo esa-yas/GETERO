@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15995
-- when: 2024-03-27T15:21:30Z
+- commit_index: 15996
+- when: 2024-03-27T16:11:07Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Document LMS certificate generation rules (#7995)
-- checksum: 06c0bd94ebd25c92be7ecca174e2af950884f52c920b8617c78f24df9b5d0524
+- kind: feat
+- message: feat: Add lesson progress tracking behind feature flag
+- checksum: 85363749f8b310bb60c0d570be86219ffee8131d7e0d58cfbd864808e0b59cec
