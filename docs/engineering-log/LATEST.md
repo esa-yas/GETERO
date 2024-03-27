@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15983
-- when: 2024-03-27T10:33:13Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 15984
+- when: 2024-03-27T11:07:54Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: feat
-- message: Add leave request approval workflow for multi-tenant path
-- checksum: 72d331a1cf63609823b636db58e2a65df08ba372895034274379aea5a2401c67
+- kind: fix
+- message: fix: Fix sprint date validation when overlapping behind feature flag
+- checksum: 299f6b7bdf337d5956e6b5b636b07516086801c7f58c064970c2959c6aa77b77
