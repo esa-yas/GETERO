@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15988
-- when: 2024-03-27T12:15:13Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 15989
+- when: 2024-03-27T12:53:01Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: perf
-- message: Optimize customer search query performance in API gateway
-- checksum: 6ec992c8a66971177517c0343b3d39059a0a526d0f02e4e89df46a5bd387246c
+- kind: feat
+- message: Add exam and question bank models in API gateway
+- checksum: a47ee90a5786fe490a880f40489c7b94cbb92bc14084e191e483d7c4c9b8653d
