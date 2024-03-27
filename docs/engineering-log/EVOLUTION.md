@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15993 / 37897
+Progress: 15994 / 37897
 
-- `2024-03-26T03:40:02Z` — **Leo Petrov**: Add leave request approval workflow for multi-tenant path
 - `2024-03-26T04:43:51Z` — **Theo Martin**: feat: Add project and task domain models
 - `2024-03-26T05:50:55Z` — **Leo Petrov**: Add opportunity amount forecasting fields
 - `2024-03-26T06:33:52Z` — **Theo Martin**: test: Add contract validation schema tests
@@ -44,3 +43,4 @@ Progress: 15993 / 37897
 - `2024-03-27T14:11:28Z` — **Sofia Park**: docs: Update API docs for project time entries with better error codes
 - `2024-03-27T14:20:16Z` — **Sofia Park**: security: Restrict role assignment to org admins (#7992)
 - `2024-03-27T14:46:05Z` — **Amira Hassan**: feat: Add file attachment metadata model (#7993)
+- `2024-03-27T14:58:34Z` — **Elena Rossi**: Document LMS certificate generation rules across packages
