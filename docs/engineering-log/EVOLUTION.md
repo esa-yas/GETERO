@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15980 / 37897
+Progress: 15981 / 37897
 
-- `2024-03-25T16:33:31Z` — **Sofia Park**: Add course enrollment integration coverage with better error codes
 - `2024-03-25T16:46:24Z` — **Jonah Blake**: test: Expand CRM customer search unit tests
 - `2024-03-25T17:00:11Z` — **Marcus Webb**: feat: Add milestone tracking for projects with better error codes
 - `2024-03-25T17:02:06Z` — **Jonah Blake**: fix: Fix leave balance double-decrement with better error codes
@@ -44,3 +43,4 @@ Progress: 15980 / 37897
 - `2024-03-27T03:57:37Z` — **Hannah Lind**: Add leave approval workflow tests after incident review
 - `2024-03-27T07:51:03Z` — **Marcus Webb**: fix: Fix WebSocket reconnect storm on mobile networks across packages
 - `2024-03-27T08:01:51Z` — **Amira Hassan**: Fix course enrollment capacity race in API gateway
+- `2024-03-27T08:25:58Z` — **Theo Martin**: feat: Add sales pipeline and stage transitions

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15980
-- when: 2024-03-27T08:01:51Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 15981
+- when: 2024-03-27T08:25:58Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix course enrollment capacity race in API gateway
-- checksum: b9d7aa4d64d633b16d7e332bb2b0bdbf159f83ecc90dc25ad114628e9a386603
+- kind: feat
+- message: feat: Add sales pipeline and stage transitions
+- checksum: f2f9bcb5885601b0564b413531bba3db11cfe43efb61d89e7cd13b2be1df5add
