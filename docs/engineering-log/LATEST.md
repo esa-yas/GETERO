@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15979
-- when: 2024-03-27T07:51:03Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 15980
+- when: 2024-03-27T08:01:51Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
 - kind: fix
-- message: fix: Fix WebSocket reconnect storm on mobile networks across packages
-- checksum: 2f06937d459adbd8cfde80e54e59eaa7f3e184f9d4a3adeeb1f6f03568f04eb1
+- message: Fix course enrollment capacity race in API gateway
+- checksum: b9d7aa4d64d633b16d7e332bb2b0bdbf159f83ecc90dc25ad114628e9a386603

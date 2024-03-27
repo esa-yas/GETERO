@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15979 / 37897
+Progress: 15980 / 37897
 
-- `2024-03-25T16:27:25Z` — **Riley Brooks**: security: Enforce tenant isolation on CRM list endpoints (#7940)
 - `2024-03-25T16:33:31Z` — **Sofia Park**: Add course enrollment integration coverage with better error codes
 - `2024-03-25T16:46:24Z` — **Jonah Blake**: test: Expand CRM customer search unit tests
 - `2024-03-25T17:00:11Z` — **Marcus Webb**: feat: Add milestone tracking for projects with better error codes
@@ -44,3 +43,4 @@ Progress: 15979 / 37897
 - `2024-03-27T02:52:36Z` — **Leo Petrov**: fix: Fix race condition in notification queue (#7977)
 - `2024-03-27T03:57:37Z` — **Hannah Lind**: Add leave approval workflow tests after incident review
 - `2024-03-27T07:51:03Z` — **Marcus Webb**: fix: Fix WebSocket reconnect storm on mobile networks across packages
+- `2024-03-27T08:01:51Z` — **Amira Hassan**: Fix course enrollment capacity race in API gateway
