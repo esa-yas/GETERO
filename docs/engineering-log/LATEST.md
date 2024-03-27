@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16002
-- when: 2024-03-27T19:37:52Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 16003
+- when: 2024-03-27T19:55:09Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
 - kind: fix
-- message: fix: Fix CRM search pagination total count
-- checksum: 2da1fb9322b51bdda2042b2af3489321f9d9490000ac8a850c5fb29eb355e646
+- message: fix: Fix task assignee unique constraint clash in API gateway
+- checksum: b79e46fbe4e872f11a9efd77b78aa6cb5f4785e82b2f7adc24e8a79fc9b6b002
