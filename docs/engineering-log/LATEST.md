@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15977
-- when: 2024-03-27T02:52:36Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 15978
+- when: 2024-03-27T03:57:37Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix race condition in notification queue (#7977)
-- checksum: fb7579641a10ad44ff548e72fe9bccddee6d05c6c5fc4c5bf8df1a4e59e94b8e
+- kind: test
+- message: Add leave approval workflow tests after incident review
+- checksum: e6b3be9e907e0bf101e20c519e6a5a99477f381c155e60b7ba43efb66ebd774a
