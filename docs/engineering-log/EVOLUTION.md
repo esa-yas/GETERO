@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15982 / 37897
+Progress: 15983 / 37897
 
-- `2024-03-25T17:00:11Z` — **Marcus Webb**: feat: Add milestone tracking for projects with better error codes
 - `2024-03-25T17:02:06Z` — **Jonah Blake**: fix: Fix leave balance double-decrement with better error codes
 - `2024-03-25T18:36:17Z` — **Diego Alvarez**: Fix exam attempt score rounding
 - `2024-03-25T18:38:34Z` — **Ava Chen**: docs: Add HR leave policy configuration guide across packages
@@ -44,3 +43,4 @@ Progress: 15982 / 37897
 - `2024-03-27T08:01:51Z` — **Amira Hassan**: Fix course enrollment capacity race in API gateway
 - `2024-03-27T08:25:58Z` — **Theo Martin**: feat: Add sales pipeline and stage transitions
 - `2024-03-27T09:52:12Z` — **Elena Rossi**: Add leave approval workflow tests for multi-tenant path
+- `2024-03-27T10:33:13Z` — **Riley Brooks**: Add leave request approval workflow for multi-tenant path
