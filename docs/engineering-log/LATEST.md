@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 15984
-- when: 2024-03-27T11:07:54Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 15985
+- when: 2024-03-27T11:16:58Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
 - kind: fix
-- message: fix: Fix sprint date validation when overlapping behind feature flag
-- checksum: 299f6b7bdf337d5956e6b5b636b07516086801c7f58c064970c2959c6aa77b77
+- message: fix: Fix exam attempt score rounding (#7985)
+- checksum: 664b649b3c14036d878bb55656f98e1d08683bb7ce4f3f0d4b3e1d5619e3d769
