@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 15998 / 37897
+Progress: 15999 / 37897
 
-- `2024-03-26T08:28:54Z` — **Diego Alvarez**: Add integration tests for lead conversion (#7959)
 - `2024-03-26T08:35:06Z` — **Kai Nakamura**: feat: Add instructor dashboard aggregate queries (#7960)
 - `2024-03-26T08:58:19Z` — **Hannah Lind**: Fix task assignee unique constraint clash for multi-tenant path
 - `2024-03-26T10:31:28Z` — **Hannah Lind**: docs: Expand roadmap for education module epics
@@ -44,3 +43,4 @@ Progress: 15998 / 37897
 - `2024-03-27T16:11:07Z` — **Priya Nair**: feat: Add lesson progress tracking behind feature flag
 - `2024-03-27T17:05:42Z` — **Kai Nakamura**: test: Expand CRM customer search unit tests with better error codes
 - `2024-03-27T17:11:43Z` — **Sofia Park**: Add leave request approval workflow (#7998)
+- `2024-03-27T18:20:06Z` — **Theo Martin**: Add project kanban move regression tests
