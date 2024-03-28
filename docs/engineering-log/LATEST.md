@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16017
-- when: 2024-03-28T09:21:51Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 16018
+- when: 2024-03-28T09:50:08Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: security
-- message: security: Audit log permission grant/revoke events after incident review
-- checksum: 446cc5e2786cd461d0351dd1b091aeae45351fca79ef00a5298a82fe8698d47f
+- kind: feat
+- message: Add API key management for integrations for multi-tenant path
+- checksum: 2c4a84c3e55b3389448595c43c15fa8f8a1eeb2d61584d19ce27ee68ce0345ec
