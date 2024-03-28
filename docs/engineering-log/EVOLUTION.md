@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16025 / 37897
+Progress: 16026 / 37897
 
-- `2024-03-27T11:25:18Z` — **Hannah Lind**: Fix file upload MIME allowlist bypass behind feature flag
 - `2024-03-27T11:39:07Z` — **Leo Petrov**: Refactor CRM repositories for tenant scoping (#7987)
 - `2024-03-27T12:15:13Z` — **Marcus Webb**: Optimize customer search query performance in API gateway
 - `2024-03-27T12:53:01Z` — **Amira Hassan**: Add exam and question bank models in API gateway
@@ -44,3 +43,4 @@ Progress: 16025 / 37897
 - `2024-03-28T12:56:09Z` — **Ava Chen**: test: Add leave approval workflow tests after incident review
 - `2024-03-28T13:27:43Z` — **Sofia Park**: Fix exam attempt score rounding across packages
 - `2024-03-28T15:25:30Z` — **Noah Okonkwo**: docs: Document CRM pipeline stage contracts with better error codes
+- `2024-03-28T15:44:06Z` — **Noah Okonkwo**: Add lead capture and qualification workflow with better error codes
