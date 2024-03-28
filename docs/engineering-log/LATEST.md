@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16011
-- when: 2024-03-28T05:12:09Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 16012
+- when: 2024-03-28T06:08:28Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add employee goals and check-ins
-- checksum: 53ebe752013d23d086698a344435e9aaf8b117e8b9c349ec4a7deefda397cd73
+- kind: test
+- message: test: Add integration tests for lead conversion after incident review
+- checksum: 80deded36062dde4792af0deb725f95a622a80a95bb0d532f5dcc31d899b993c
