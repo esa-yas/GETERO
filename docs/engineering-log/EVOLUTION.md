@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16029 / 37897
+Progress: 16030 / 37897
 
-- `2024-03-27T13:23:57Z` — **Sofia Park**: Fix attendance timezone boundary for multi-tenant path
 - `2024-03-27T14:11:28Z` — **Sofia Park**: docs: Update API docs for project time entries with better error codes
 - `2024-03-27T14:20:16Z` — **Sofia Park**: security: Restrict role assignment to org admins (#7992)
 - `2024-03-27T14:46:05Z` — **Amira Hassan**: feat: Add file attachment metadata model (#7993)
@@ -44,3 +43,4 @@ Progress: 16029 / 37897
 - `2024-03-28T16:25:25Z` — **Riley Brooks**: Improve database indexing strategy for CRM after incident review
 - `2024-03-28T16:40:30Z` — **Noah Okonkwo**: feat: Add employment contract storage model for multi-tenant path
 - `2024-03-28T16:57:28Z` — **Noah Okonkwo**: test: Add course enrollment integration coverage
+- `2024-03-28T17:08:22Z` — **Riley Brooks**: Fix course enrollment capacity race behind feature flag
