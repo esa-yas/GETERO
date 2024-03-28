@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16032
-- when: 2024-03-28T18:53:14Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 16033
+- when: 2024-03-28T18:58:55Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add opportunity amount forecasting fields (#8032)
-- checksum: f2d75227360ff4a7dc6b091f9f65c47b6f5a9dc52285b31cc4e9d3cdba24b373
+- message: feat: Add sprint planning entities after incident review
+- checksum: b455d991b2140a41948cb78cf8ee83e03bf13824a0d19ecc177509d341822225
