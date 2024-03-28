@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16031
-- when: 2024-03-28T17:30:38Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 16032
+- when: 2024-03-28T18:53:14Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix pipeline stage reorder off-by-one after incident review
-- checksum: 516f425db8075fc09991feaf1ea05b97fb21b6fdce62345dde769a0ad1f6ed7c
+- kind: feat
+- message: feat: Add opportunity amount forecasting fields (#8032)
+- checksum: f2d75227360ff4a7dc6b091f9f65c47b6f5a9dc52285b31cc4e9d3cdba24b373
