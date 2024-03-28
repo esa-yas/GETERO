@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16035 / 37897
+Progress: 16036 / 37897
 
-- `2024-03-27T16:11:07Z` — **Priya Nair**: feat: Add lesson progress tracking behind feature flag
 - `2024-03-27T17:05:42Z` — **Kai Nakamura**: test: Expand CRM customer search unit tests with better error codes
 - `2024-03-27T17:11:43Z` — **Sofia Park**: Add leave request approval workflow (#7998)
 - `2024-03-27T18:20:06Z` — **Theo Martin**: Add project kanban move regression tests
@@ -44,3 +43,4 @@ Progress: 16035 / 37897
 - `2024-03-28T18:58:55Z` — **Noah Okonkwo**: feat: Add sprint planning entities after incident review
 - `2024-03-28T19:01:31Z` — **Noah Okonkwo**: Add Kanban column configuration per project
 - `2024-03-28T19:06:53Z` — **Marcus Webb**: Add performance review cycle entities
+- `2024-03-28T19:35:07Z` — **Marcus Webb**: Enforce tenant isolation on CRM list endpoints
