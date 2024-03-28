@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16024
-- when: 2024-03-28T13:27:43Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 16025
+- when: 2024-03-28T15:25:30Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix exam attempt score rounding across packages
-- checksum: 9be511154acf801930fd06fd56ddffcc418cd2163e364ba3905d91c843c6a358
+- kind: docs
+- message: docs: Document CRM pipeline stage contracts with better error codes
+- checksum: 3592b7bb642124632e5b9d559f10b52beb235c5a512fd2f23fad20df75f61dc0
