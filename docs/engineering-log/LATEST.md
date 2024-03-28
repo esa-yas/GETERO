@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16020
-- when: 2024-03-28T10:43:03Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 16021
+- when: 2024-03-28T11:04:52Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix race condition in notification queue
-- checksum: 8b71beac45a72b1649d7842d68b8755e72bf1a82e697ba7a24e0cf0b09252932
+- kind: feat
+- message: Add Kanban column configuration per project in API gateway
+- checksum: fa7c457d5392edf7d375e5d99f680287a1796baab17e60e7ddb022d32474387d
