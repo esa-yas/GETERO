@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16069
-- when: 2024-03-29T19:34:12Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 16070
+- when: 2024-03-29T19:40:19Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add exam and question bank models behind feature flag
-- checksum: aee8274a934e0ac7575e9e50848cd6096f9630e03c1f3f24108f810a0e720b32
+- kind: chore
+- message: Bump Fastify and security-related plugins with better error codes
+- checksum: d79d53e8b458795f0fc35592b38ad3df5fb0f9457ceb22c3d1a95a5a2779b80f
