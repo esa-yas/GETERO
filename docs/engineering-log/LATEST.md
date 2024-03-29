@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16057
-- when: 2024-03-29T14:26:04Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 16058
+- when: 2024-03-29T15:13:22Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add leave request approval workflow after incident review
-- checksum: ba93e2ec74ea621c5e326e031a8f564c0e0be7c941263e1be2ee7ed87f3ddee7
+- kind: refactor
+- message: refactor: Split HR module into attendance and leave services behind feature flag
+- checksum: 21a4fa52f1c5597cc0e76108aeedc1bb25b509c619a43a6ef355cdc52905b7eb
