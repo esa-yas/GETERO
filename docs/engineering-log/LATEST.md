@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16049
-- when: 2024-03-29T10:16:33Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 16050
+- when: 2024-03-29T10:40:53Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: chore
-- message: Align ESLint rules across packages in API gateway
-- checksum: 08598fb2504dd35621afad698825f36adc6ac5cac78ce28a076ed44eff7d5e03
+- kind: feat
+- message: Add LMS course and lesson schema
+- checksum: 0700de919cb17aeea8ac731fc47e61eebe504cbcc54b41c317dabbaf6a77b37a
