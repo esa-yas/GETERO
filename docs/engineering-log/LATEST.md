@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16055
-- when: 2024-03-29T13:22:58Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 16056
+- when: 2024-03-29T14:13:11Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: security
-- message: Add signed URL pattern for file downloads
-- checksum: 415b92bf6d8700b836fdf496d7127569b793731c26ae31f61867c001d8742bdd
+- kind: refactor
+- message: refactor: Normalize list DTO mappers across modules for multi-tenant path
+- checksum: 5b24f20ea4dd62b55a251e99aed0341cc4df5d1dc6d68290c85d6eb5127c8fad
