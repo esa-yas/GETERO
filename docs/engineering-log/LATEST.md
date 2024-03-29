@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16073
-- when: 2024-03-29T20:11:46Z
+- commit_index: 16074
+- when: 2024-03-29T20:53:53Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Normalize list DTO mappers across modules with better error codes
-- checksum: 8b53453cc1f14ff787450892a7bee788c27cc8ffa22db9de08de546b52b140a0
+- kind: chore
+- message: chore: Align ESLint rules across packages behind feature flag
+- checksum: 9fa16a405bf63a7c36a15b8a58c76523da8221072beec536026cbc9c07fa387e
