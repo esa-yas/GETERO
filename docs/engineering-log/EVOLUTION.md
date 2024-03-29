@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16061 / 37897
+Progress: 16062 / 37897
 
-- `2024-03-28T11:36:47Z` — **Leo Petrov**: Normalize list DTO mappers across modules
 - `2024-03-28T12:56:09Z` — **Ava Chen**: test: Add leave approval workflow tests after incident review
 - `2024-03-28T13:27:43Z` — **Sofia Park**: Fix exam attempt score rounding across packages
 - `2024-03-28T15:25:30Z` — **Noah Okonkwo**: docs: Document CRM pipeline stage contracts with better error codes
@@ -44,3 +43,4 @@ Progress: 16061 / 37897
 - `2024-03-29T15:28:36Z` — **Marcus Webb**: feat: Add file attachment metadata model behind feature flag
 - `2024-03-29T15:56:07Z` — **Diego Alvarez**: Update React Query defaults for stale times
 - `2024-03-29T16:11:09Z` — **Marcus Webb**: Refactor CRM repositories for tenant scoping for multi-tenant path
+- `2024-03-29T16:21:09Z` — **Jonah Blake**: Cache dashboard KPI partial aggregates with better error codes
