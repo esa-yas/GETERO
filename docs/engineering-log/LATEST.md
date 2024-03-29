@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16070
-- when: 2024-03-29T19:40:19Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 16071
+- when: 2024-03-29T19:43:25Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: chore
-- message: Bump Fastify and security-related plugins with better error codes
-- checksum: d79d53e8b458795f0fc35592b38ad3df5fb0f9457ceb22c3d1a95a5a2779b80f
+- kind: refactor
+- message: refactor: Reorganize Fastify plugin registration order
+- checksum: c0a3ffd77e35b7bfe3b3cfa269606331cf9eb4238b02b0c81a56d35635b569bb
