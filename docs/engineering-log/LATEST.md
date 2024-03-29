@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16059
-- when: 2024-03-29T15:28:36Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 16060
+- when: 2024-03-29T15:56:07Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add file attachment metadata model behind feature flag
-- checksum: 2c769a5c81f3e405c197541048253b72d50ffa8bfe0f6a2e2daf705ce8ed3b52
+- kind: chore
+- message: Update React Query defaults for stale times
+- checksum: 41607db973ac808b0b943722bb70451d74c6859d9b09f08fd2ff16805ebc8732
