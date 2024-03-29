@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16074
-- when: 2024-03-29T20:53:53Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 16075
+- when: 2024-03-29T21:45:00Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Align ESLint rules across packages behind feature flag
-- checksum: 9fa16a405bf63a7c36a15b8a58c76523da8221072beec536026cbc9c07fa387e
+- kind: fix
+- message: Fix race condition in notification queue after incident review
+- checksum: c001045812df4425b303789d97a29485ff0b226896643982ebdfe28d28f1295e
