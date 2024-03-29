@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16058
-- when: 2024-03-29T15:13:22Z
+- commit_index: 16059
+- when: 2024-03-29T15:28:36Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Split HR module into attendance and leave services behind feature flag
-- checksum: 21a4fa52f1c5597cc0e76108aeedc1bb25b509c619a43a6ef355cdc52905b7eb
+- kind: feat
+- message: feat: Add file attachment metadata model behind feature flag
+- checksum: 2c769a5c81f3e405c197541048253b72d50ffa8bfe0f6a2e2daf705ce8ed3b52
