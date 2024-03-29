@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16056
-- when: 2024-03-29T14:13:11Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 16057
+- when: 2024-03-29T14:26:04Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Normalize list DTO mappers across modules for multi-tenant path
-- checksum: 5b24f20ea4dd62b55a251e99aed0341cc4df5d1dc6d68290c85d6eb5127c8fad
+- kind: feat
+- message: feat: Add leave request approval workflow after incident review
+- checksum: ba93e2ec74ea621c5e326e031a8f564c0e0be7c941263e1be2ee7ed87f3ddee7
