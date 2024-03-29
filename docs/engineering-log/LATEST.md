@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16053
-- when: 2024-03-29T12:14:15Z
+- commit_index: 16054
+- when: 2024-03-29T12:38:06Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add sales pipeline and stage transitions (#8053)
-- checksum: c2641fbb517da0d83dcd48668cbf393da5cd0719496da068e67f20c5e381e2f0
+- kind: perf
+- message: perf: Improve database indexing strategy for CRM (#8054)
+- checksum: 6fc0318152a3854ed501bb4b09f0ebc199a66ea00e056fed9055e5bddbe67c7a
