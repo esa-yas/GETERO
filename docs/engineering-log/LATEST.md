@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16060
-- when: 2024-03-29T15:56:07Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 16061
+- when: 2024-03-29T16:11:09Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: chore
-- message: Update React Query defaults for stale times
-- checksum: 41607db973ac808b0b943722bb70451d74c6859d9b09f08fd2ff16805ebc8732
+- kind: refactor
+- message: Refactor CRM repositories for tenant scoping for multi-tenant path
+- checksum: 301756104b884c7bd61908922dde95a08de00941d936cc8b664ff918d67fcc62
