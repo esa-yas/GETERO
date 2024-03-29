@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16072 / 37897
+Progress: 16073 / 37897
 
-- `2024-03-28T18:58:55Z` — **Noah Okonkwo**: feat: Add sprint planning entities after incident review
 - `2024-03-28T19:01:31Z` — **Noah Okonkwo**: Add Kanban column configuration per project
 - `2024-03-28T19:06:53Z` — **Marcus Webb**: Add performance review cycle entities
 - `2024-03-28T19:35:07Z` — **Marcus Webb**: Enforce tenant isolation on CRM list endpoints
@@ -44,3 +43,4 @@ Progress: 16072 / 37897
 - `2024-03-29T19:40:19Z` — **Theo Martin**: Bump Fastify and security-related plugins with better error codes
 - `2024-03-29T19:43:25Z` — **Diego Alvarez**: refactor: Reorganize Fastify plugin registration order
 - `2024-03-29T20:08:44Z` — **Jonah Blake**: test: Add integration tests for lead conversion (#8072)
+- `2024-03-29T20:11:46Z` — **Marcus Webb**: refactor: Normalize list DTO mappers across modules with better error codes

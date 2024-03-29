@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16072
-- when: 2024-03-29T20:08:44Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 16073
+- when: 2024-03-29T20:11:46Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add integration tests for lead conversion (#8072)
-- checksum: 547d330c707456e48fda067408b6b3a5f7fe0b350ef7ef5e23232c1cfb8dd173
+- kind: refactor
+- message: refactor: Normalize list DTO mappers across modules with better error codes
+- checksum: 8b53453cc1f14ff787450892a7bee788c27cc8ffa22db9de08de546b52b140a0
