@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16039 / 37897
+Progress: 16040 / 37897
 
-- `2024-03-27T18:43:33Z` — **Grace Osei**: chore: Refresh seed data for demo organization
 - `2024-03-27T19:05:27Z` — **Amira Hassan**: Add HR leave policy configuration guide after incident review
 - `2024-03-27T19:37:52Z` — **Hannah Lind**: fix: Fix CRM search pagination total count
 - `2024-03-27T19:55:09Z` — **Grace Osei**: fix: Fix task assignee unique constraint clash in API gateway
@@ -44,3 +43,4 @@ Progress: 16039 / 37897
 - `2024-03-28T19:58:07Z` — **Hannah Lind**: feat: Add employment contract storage model
 - `2024-03-28T20:23:07Z` — **Amira Hassan**: feat: Add time entry logging API across packages
 - `2024-03-29T00:53:05Z` — **Amira Hassan**: fix: Fix CRM search pagination total count for multi-tenant path
+- `2024-03-29T02:59:39Z` — **Amira Hassan**: refactor: Split HR module into attendance and leave services behind feature flag
