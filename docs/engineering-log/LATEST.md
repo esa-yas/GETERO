@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16071
-- when: 2024-03-29T19:43:25Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 16072
+- when: 2024-03-29T20:08:44Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Reorganize Fastify plugin registration order
-- checksum: c0a3ffd77e35b7bfe3b3cfa269606331cf9eb4238b02b0c81a56d35635b569bb
+- kind: test
+- message: test: Add integration tests for lead conversion (#8072)
+- checksum: 547d330c707456e48fda067408b6b3a5f7fe0b350ef7ef5e23232c1cfb8dd173
