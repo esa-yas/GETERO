@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16077
-- when: 2024-03-30T03:06:45Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 16078
+- when: 2024-03-30T03:30:45Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
 - kind: fix
-- message: fix: Fix sprint date validation when overlapping for multi-tenant path
-- checksum: 60b00e28e9f509193786349df4889db221a2e7eee6b0c46f61b3883430a19a87
+- message: fix: Fix race condition in notification queue in API gateway
+- checksum: f5ad000748c970424ba61e21713b968a75a04752d9f19f369ffa2813b7cc413b
