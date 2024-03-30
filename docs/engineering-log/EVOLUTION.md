@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16088 / 37897
+Progress: 16089 / 37897
 
-- `2024-03-29T10:16:33Z` — **Riley Brooks**: Align ESLint rules across packages in API gateway
 - `2024-03-29T10:40:53Z` — **Noah Okonkwo**: Add LMS course and lesson schema
 - `2024-03-29T11:07:34Z` — **Diego Alvarez**: feat: Add leave request approval workflow after incident review
 - `2024-03-29T11:24:55Z` — **Diego Alvarez**: Fix CRM search pagination total count
@@ -44,3 +43,4 @@ Progress: 16088 / 37897
 - `2024-03-30T14:52:30Z` — **Diego Alvarez**: refactor: Normalize list DTO mappers across modules behind feature flag
 - `2024-03-30T15:53:29Z` — **Elena Rossi**: fix: Fix soft-deleted customers appearing in search for multi-tenant path
 - `2024-03-30T15:55:36Z` — **Leo Petrov**: Document LMS certificate generation rules
+- `2024-03-30T16:22:12Z` — **Diego Alvarez**: Refactor CRM repositories for tenant scoping for multi-tenant path

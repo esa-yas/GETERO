@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16088
-- when: 2024-03-30T15:55:36Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 16089
+- when: 2024-03-30T16:22:12Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: docs
-- message: Document LMS certificate generation rules
-- checksum: 9a8260d7f450efd5fb16f1d356e8da2d8b8b6c37d3098d3b96926afed1c77e32
+- kind: refactor
+- message: Refactor CRM repositories for tenant scoping for multi-tenant path
+- checksum: 45a44675feb297be45d80aca90fc112000a3dc3eda377185017fa4ce6f7d120d
