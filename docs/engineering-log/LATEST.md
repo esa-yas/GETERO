@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16080
-- when: 2024-03-30T07:00:28Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 16081
+- when: 2024-03-30T07:22:48Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add sales pipeline and stage transitions across packages
-- checksum: f462f0388fd5cbc3819570c3afb0c47cc8ccb700ce1a6b2cae873ba92591baf3
+- message: Add instructor dashboard aggregate queries
+- checksum: ac781bbb727e6006e2d2a8d5fa12d28d90218b1f56292df551814c7daa0caf14
