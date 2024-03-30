@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16086
-- when: 2024-03-30T14:52:30Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 16087
+- when: 2024-03-30T15:53:29Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Normalize list DTO mappers across modules behind feature flag
-- checksum: 668fc48ab249cd15c0f46e7d665d849a2874b01c7362682e22d4eb068d7a33e7
+- kind: fix
+- message: fix: Fix soft-deleted customers appearing in search for multi-tenant path
+- checksum: 494fcdbef47a8b14344bdadf295edb1b62fdcdc08996841573fa917bb5608052
