@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16092
-- when: 2024-03-30T18:44:12Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 16093
+- when: 2024-03-30T20:15:58Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix exam attempt score rounding in API gateway
-- checksum: e7566bba903524d7ce5d58ef64113a8699c997ccf1336cc4c28547046ad06ec2
+- kind: feat
+- message: feat: Add exam and question bank models behind feature flag
+- checksum: 66bfb80aa4e13e2b29da0abf3a4ede662997b9f595d7cf288ce5e72bb4dd93e0

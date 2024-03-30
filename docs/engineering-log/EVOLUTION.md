@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16092 / 37897
+Progress: 16093 / 37897
 
-- `2024-03-29T12:14:15Z` — **Riley Brooks**: feat: Add sales pipeline and stage transitions (#8053)
 - `2024-03-29T12:38:06Z` — **Riley Brooks**: perf: Improve database indexing strategy for CRM (#8054)
 - `2024-03-29T13:22:58Z` — **Riley Brooks**: Add signed URL pattern for file downloads
 - `2024-03-29T14:13:11Z` — **Diego Alvarez**: refactor: Normalize list DTO mappers across modules for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 16092 / 37897
 - `2024-03-30T17:14:14Z` — **Kai Nakamura**: test: Add project kanban move regression tests (#8090)
 - `2024-03-30T17:50:14Z` — **Kai Nakamura**: Add deal tracking activity timeline across packages
 - `2024-03-30T18:44:12Z` — **Amira Hassan**: Fix exam attempt score rounding in API gateway
+- `2024-03-30T20:15:58Z` — **Priya Nair**: feat: Add exam and question bank models behind feature flag
