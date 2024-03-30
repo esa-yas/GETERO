@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16081 / 37897
+Progress: 16082 / 37897
 
-- `2024-03-29T03:43:08Z` — **Hannah Lind**: fix: Fix file upload MIME allowlist bypass for multi-tenant path
 - `2024-03-29T04:32:06Z` — **Hannah Lind**: Reorganize Fastify plugin registration order behind feature flag
 - `2024-03-29T08:03:34Z` — **Ava Chen**: feat: Add sales pipeline and stage transitions behind feature flag
 - `2024-03-29T08:06:45Z` — **Amira Hassan**: Add webhook endpoint registration after incident review
@@ -44,3 +43,4 @@ Progress: 16081 / 37897
 - `2024-03-30T04:39:34Z` — **Sofia Park**: chore: Update React Query defaults for stale times across packages
 - `2024-03-30T07:00:28Z` — **Sofia Park**: feat: Add sales pipeline and stage transitions across packages
 - `2024-03-30T07:22:48Z` — **Noah Okonkwo**: Add instructor dashboard aggregate queries
+- `2024-03-30T08:54:00Z` — **Priya Nair**: feat: Add file attachment metadata model
