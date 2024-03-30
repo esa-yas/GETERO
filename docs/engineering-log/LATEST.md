@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16089
-- when: 2024-03-30T16:22:12Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 16090
+- when: 2024-03-30T17:14:14Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: refactor
-- message: Refactor CRM repositories for tenant scoping for multi-tenant path
-- checksum: 45a44675feb297be45d80aca90fc112000a3dc3eda377185017fa4ce6f7d120d
+- kind: test
+- message: test: Add project kanban move regression tests (#8090)
+- checksum: b850c2dfc72375e40a6f6bf9f67a6de95c4d7ba82d8b950c2bfa571709a6616b
