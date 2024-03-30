@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16078
-- when: 2024-03-30T03:30:45Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 16079
+- when: 2024-03-30T04:39:34Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix race condition in notification queue in API gateway
-- checksum: f5ad000748c970424ba61e21713b968a75a04752d9f19f369ffa2813b7cc413b
+- kind: chore
+- message: chore: Update React Query defaults for stale times across packages
+- checksum: b4381b14043dca9896613ce6929a52e6561bdb53eefd34e6ee18f684627b047c
