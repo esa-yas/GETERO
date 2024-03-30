@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16085
-- when: 2024-03-30T13:33:51Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 16086
+- when: 2024-03-30T14:52:30Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: test
-- message: Add project kanban move regression tests
-- checksum: 5fecf21110cc98ec53aeb1126fb10e03f0d4daee2d60f5886a3dc7376255064c
+- kind: refactor
+- message: refactor: Normalize list DTO mappers across modules behind feature flag
+- checksum: 668fc48ab249cd15c0f46e7d665d849a2874b01c7362682e22d4eb068d7a33e7
