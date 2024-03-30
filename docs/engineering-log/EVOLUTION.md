@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16079 / 37897
+Progress: 16080 / 37897
 
-- `2024-03-29T02:59:39Z` — **Amira Hassan**: refactor: Split HR module into attendance and leave services behind feature flag
 - `2024-03-29T03:40:16Z` — **Riley Brooks**: Audit log permission grant/revoke events
 - `2024-03-29T03:43:08Z` — **Hannah Lind**: fix: Fix file upload MIME allowlist bypass for multi-tenant path
 - `2024-03-29T04:32:06Z` — **Hannah Lind**: Reorganize Fastify plugin registration order behind feature flag
@@ -44,3 +43,4 @@ Progress: 16079 / 37897
 - `2024-03-30T03:06:45Z` — **Jonah Blake**: fix: Fix sprint date validation when overlapping for multi-tenant path
 - `2024-03-30T03:30:45Z` — **Theo Martin**: fix: Fix race condition in notification queue in API gateway
 - `2024-03-30T04:39:34Z` — **Sofia Park**: chore: Update React Query defaults for stale times across packages
+- `2024-03-30T07:00:28Z` — **Sofia Park**: feat: Add sales pipeline and stage transitions across packages
