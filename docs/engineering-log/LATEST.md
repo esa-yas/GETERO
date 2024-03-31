@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16094
-- when: 2024-03-30T23:20:58Z
+- commit_index: 16095
+- when: 2024-03-31T08:00:32Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add leave approval workflow tests in API gateway
-- checksum: 9661a27195d0d05eb133d7125dcb0063cceaec8cc5b47a40c3f6bea6dddfe0da
+- kind: chore
+- message: chore: Refresh seed data for demo organization
+- checksum: 780d1bdf866662fe31fb1db5cbe0f441871058198bd3d8e1f31a55bebb8fb893
