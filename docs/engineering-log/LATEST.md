@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16098
-- when: 2024-03-31T16:12:27Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 16099
+- when: 2024-03-31T17:32:01Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Optimize customer search query performance across packages
-- checksum: 3b7ff0b4fe0a00189d9692baf3ff6ddaff03df2059e02f1ace8afe0076ae604a
+- kind: refactor
+- message: Simplify LMS progress calculation pipeline
+- checksum: b592a31be675644cfbe0fa26614b98d7f9b0d94672659de39e20440ea0429705

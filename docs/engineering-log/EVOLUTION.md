@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16098 / 37897
+Progress: 16099 / 37897
 
-- `2024-03-29T15:28:36Z` — **Marcus Webb**: feat: Add file attachment metadata model behind feature flag
 - `2024-03-29T15:56:07Z` — **Diego Alvarez**: Update React Query defaults for stale times
 - `2024-03-29T16:11:09Z` — **Marcus Webb**: Refactor CRM repositories for tenant scoping for multi-tenant path
 - `2024-03-29T16:21:09Z` — **Jonah Blake**: Cache dashboard KPI partial aggregates with better error codes
@@ -44,3 +43,4 @@ Progress: 16098 / 37897
 - `2024-03-31T10:55:49Z` — **Amira Hassan**: Expand roadmap for education module epics
 - `2024-03-31T14:23:14Z` — **Hannah Lind**: test: Add integration tests for lead conversion
 - `2024-03-31T16:12:27Z` — **Kai Nakamura**: perf: Optimize customer search query performance across packages
+- `2024-03-31T17:32:01Z` — **Elena Rossi**: Simplify LMS progress calculation pipeline
