@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16097 / 37897
+Progress: 16098 / 37897
 
-- `2024-03-29T15:13:22Z` — **Marcus Webb**: refactor: Split HR module into attendance and leave services behind feature flag
 - `2024-03-29T15:28:36Z` — **Marcus Webb**: feat: Add file attachment metadata model behind feature flag
 - `2024-03-29T15:56:07Z` — **Diego Alvarez**: Update React Query defaults for stale times
 - `2024-03-29T16:11:09Z` — **Marcus Webb**: Refactor CRM repositories for tenant scoping for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 16097 / 37897
 - `2024-03-31T08:00:32Z` — **Grace Osei**: chore: Refresh seed data for demo organization
 - `2024-03-31T10:55:49Z` — **Amira Hassan**: Expand roadmap for education module epics
 - `2024-03-31T14:23:14Z` — **Hannah Lind**: test: Add integration tests for lead conversion
+- `2024-03-31T16:12:27Z` — **Kai Nakamura**: perf: Optimize customer search query performance across packages
