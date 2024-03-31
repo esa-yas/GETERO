@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16095
-- when: 2024-03-31T08:00:32Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 16096
+- when: 2024-03-31T10:55:49Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Refresh seed data for demo organization
-- checksum: 780d1bdf866662fe31fb1db5cbe0f441871058198bd3d8e1f31a55bebb8fb893
+- kind: docs
+- message: Expand roadmap for education module epics
+- checksum: 1efdfff0a5224e813758b6904e972d18bbfee1f4687d9eb5a6b0c5bdc24e75dd
