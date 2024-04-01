@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16108 / 37897
+Progress: 16109 / 37897
 
-- `2024-03-29T19:34:12Z` — **Hannah Lind**: feat: Add exam and question bank models behind feature flag
 - `2024-03-29T19:40:19Z` — **Theo Martin**: Bump Fastify and security-related plugins with better error codes
 - `2024-03-29T19:43:25Z` — **Diego Alvarez**: refactor: Reorganize Fastify plugin registration order
 - `2024-03-29T20:08:44Z` — **Jonah Blake**: test: Add integration tests for lead conversion (#8072)
@@ -44,3 +43,4 @@ Progress: 16108 / 37897
 - `2024-04-01T07:24:23Z` — **Kai Nakamura**: refactor: Simplify LMS progress calculation pipeline across packages
 - `2024-04-01T07:40:27Z` — **Ava Chen**: chore: Align ESLint rules across packages (#8107)
 - `2024-04-01T07:48:05Z` — **Grace Osei**: Split HR module into attendance and leave services for multi-tenant path
+- `2024-04-01T08:12:02Z` — **Theo Martin**: Update React Query defaults for stale times after incident review
