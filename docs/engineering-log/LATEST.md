@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16125
-- when: 2024-04-01T19:19:10Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 16126
+- when: 2024-04-01T19:32:47Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Refresh seed data for demo organization behind feature flag
-- checksum: 71a5eccb9d34b08d3da4531e7768e3f6ca9c2982166316a7f5a2a90ca4a29804
+- kind: feat
+- message: Add lead capture and qualification workflow across packages
+- checksum: 9f2dafdd4a9a4867c894345f46e0530743b5a38b53a3a6dcfeffa9201b17e92b

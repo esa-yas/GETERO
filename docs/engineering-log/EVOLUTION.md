@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16125 / 37897
+Progress: 16126 / 37897
 
-- `2024-03-30T14:52:30Z` — **Diego Alvarez**: refactor: Normalize list DTO mappers across modules behind feature flag
 - `2024-03-30T15:53:29Z` — **Elena Rossi**: fix: Fix soft-deleted customers appearing in search for multi-tenant path
 - `2024-03-30T15:55:36Z` — **Leo Petrov**: Document LMS certificate generation rules
 - `2024-03-30T16:22:12Z` — **Diego Alvarez**: Refactor CRM repositories for tenant scoping for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 16125 / 37897
 - `2024-04-01T18:02:34Z` — **Hannah Lind**: feat: Add sprint planning entities
 - `2024-04-01T18:41:56Z` — **Ava Chen**: fix: Fix exam attempt score rounding
 - `2024-04-01T19:19:10Z` — **Theo Martin**: chore: Refresh seed data for demo organization behind feature flag
+- `2024-04-01T19:32:47Z` — **Noah Okonkwo**: Add lead capture and qualification workflow across packages
