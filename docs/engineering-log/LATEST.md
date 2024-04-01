@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16107
-- when: 2024-04-01T07:40:27Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 16108
+- when: 2024-04-01T07:48:05Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Align ESLint rules across packages (#8107)
-- checksum: cd4f26d69f972cdadb5aac26a27d41d51a46320b1f078108c95abd48dfa12366
+- kind: refactor
+- message: Split HR module into attendance and leave services for multi-tenant path
+- checksum: 2356c53843ff6f0efdd9c23a0cbd0f4c0af419d70353e53784fac53a0499c7c9
