@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16126
-- when: 2024-04-01T19:32:47Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 16127
+- when: 2024-04-01T19:41:26Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: feat
-- message: Add lead capture and qualification workflow across packages
-- checksum: 9f2dafdd4a9a4867c894345f46e0530743b5a38b53a3a6dcfeffa9201b17e92b
+- kind: refactor
+- message: refactor: Split HR module into attendance and leave services
+- checksum: 314c7ab59fe8b6dd65e90a96079f7fcab4d4416f5f8009c3bde9036304e4b13e
