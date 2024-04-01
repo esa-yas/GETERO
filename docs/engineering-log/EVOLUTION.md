@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16123 / 37897
+Progress: 16124 / 37897
 
-- `2024-03-30T09:27:06Z` — **Leo Petrov**: Bump Fastify and security-related plugins
 - `2024-03-30T13:33:51Z` — **Hannah Lind**: Add project kanban move regression tests
 - `2024-03-30T14:52:30Z` — **Diego Alvarez**: refactor: Normalize list DTO mappers across modules behind feature flag
 - `2024-03-30T15:53:29Z` — **Elena Rossi**: fix: Fix soft-deleted customers appearing in search for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 16123 / 37897
 - `2024-04-01T16:08:42Z` — **Priya Nair**: feat: Add leave request approval workflow in API gateway
 - `2024-04-01T17:01:08Z` — **Sofia Park**: chore: Bump Fastify and security-related plugins in API gateway
 - `2024-04-01T18:02:34Z` — **Hannah Lind**: feat: Add sprint planning entities
+- `2024-04-01T18:41:56Z` — **Ava Chen**: fix: Fix exam attempt score rounding

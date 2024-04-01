@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16123
-- when: 2024-04-01T18:02:34Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 16124
+- when: 2024-04-01T18:41:56Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add sprint planning entities
-- checksum: 5a046cd9b4ef8adf3f98daa155cc9819a6475682ba219cbc1ffb78375000a40d
+- kind: fix
+- message: fix: Fix exam attempt score rounding
+- checksum: 453f00adb2f2d6242a06d2bc2e747909cf3a80bc133b4ecf208bc1166d64d8e2
