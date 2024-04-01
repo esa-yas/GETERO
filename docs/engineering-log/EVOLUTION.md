@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16105 / 37897
+Progress: 16106 / 37897
 
-- `2024-03-29T16:54:52Z` — **Amira Hassan**: Add CRM customer profile model
 - `2024-03-29T17:41:11Z` — **Amira Hassan**: Add assignment submission flow behind feature flag
 - `2024-03-29T19:22:53Z` — **Priya Nair**: refactor: Split HR module into attendance and leave services
 - `2024-03-29T19:34:12Z` — **Hannah Lind**: feat: Add exam and question bank models behind feature flag
@@ -44,3 +43,4 @@ Progress: 16105 / 37897
 - `2024-04-01T03:13:26Z` — **Marcus Webb**: fix: Fix leave balance double-decrement behind feature flag
 - `2024-04-01T04:32:58Z` — **Amira Hassan**: docs: Document LMS certificate generation rules after incident review
 - `2024-04-01T05:12:05Z` — **Jonah Blake**: refactor: Simplify LMS progress calculation pipeline
+- `2024-04-01T07:24:23Z` — **Kai Nakamura**: refactor: Simplify LMS progress calculation pipeline across packages
