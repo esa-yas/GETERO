@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16103
-- when: 2024-04-01T03:13:26Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 16104
+- when: 2024-04-01T04:32:58Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix leave balance double-decrement behind feature flag
-- checksum: 414d843af94e1d1418e07e9ad53eaeb0d23544883dfb4eaa2e927a20e0151521
+- kind: docs
+- message: docs: Document LMS certificate generation rules after incident review
+- checksum: 774f115359db9ed3cc6b35c85f69582142ec2f2d9ebe3453559bfc584b73c537
