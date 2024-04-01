@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16113
-- when: 2024-04-01T10:50:29Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 16114
+- when: 2024-04-01T11:34:41Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Add HR leave policy configuration guide for multi-tenant path
-- checksum: 3f22196badb6be9065352fb46544d24dd71493d21abe67901e2e4ebe99dfb93f
+- kind: fix
+- message: fix: Fix file upload MIME allowlist bypass
+- checksum: 8602f1072a69fc107b2d92e85078413817956e3e05d1d78bbac27421cdf4858d

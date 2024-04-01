@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16113 / 37897
+Progress: 16114 / 37897
 
-- `2024-03-29T20:53:53Z` — **Marcus Webb**: chore: Align ESLint rules across packages behind feature flag
 - `2024-03-29T21:45:00Z` — **Noah Okonkwo**: Fix race condition in notification queue after incident review
 - `2024-03-29T23:36:46Z` — **Noah Okonkwo**: Bump Fastify and security-related plugins
 - `2024-03-30T03:06:45Z` — **Jonah Blake**: fix: Fix sprint date validation when overlapping for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 16113 / 37897
 - `2024-04-01T09:58:49Z` — **Theo Martin**: security: Validate webhook secret length requirements after incident review
 - `2024-04-01T10:27:29Z` — **Amira Hassan**: fix: Fix pipeline stage reorder off-by-one (#8112)
 - `2024-04-01T10:50:29Z` — **Diego Alvarez**: docs: Add HR leave policy configuration guide for multi-tenant path
+- `2024-04-01T11:34:41Z` — **Ava Chen**: fix: Fix file upload MIME allowlist bypass
