@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16099
-- when: 2024-03-31T17:32:01Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 16100
+- when: 2024-04-01T01:19:37Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: refactor
-- message: Simplify LMS progress calculation pipeline
-- checksum: b592a31be675644cfbe0fa26614b98d7f9b0d94672659de39e20440ea0429705
+- kind: feat
+- message: feat: Add lesson progress tracking in API gateway
+- checksum: 52006a69392a9e3699311f9e9ce843374be475e9b1477753446e97cf480be502
