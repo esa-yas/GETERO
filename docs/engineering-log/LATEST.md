@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16102
-- when: 2024-04-01T02:36:29Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 16103
+- when: 2024-04-01T03:13:26Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: feat
-- message: Add sprint planning entities
-- checksum: 3e4b5e649ec6a38d4ac21b43b6d59778b72666901c1b143998f6409a8ac97024
+- kind: fix
+- message: fix: Fix leave balance double-decrement behind feature flag
+- checksum: 414d843af94e1d1418e07e9ad53eaeb0d23544883dfb4eaa2e927a20e0151521

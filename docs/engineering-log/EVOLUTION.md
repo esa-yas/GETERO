@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16102 / 37897
+Progress: 16103 / 37897
 
-- `2024-03-29T16:21:22Z` — **Elena Rossi**: fix: Fix leave balance double-decrement (#8063)
 - `2024-03-29T16:37:08Z` — **Amira Hassan**: Validate webhook secret length requirements
 - `2024-03-29T16:47:10Z` — **Theo Martin**: perf: Optimize customer search query performance across packages
 - `2024-03-29T16:54:52Z` — **Amira Hassan**: Add CRM customer profile model
@@ -44,3 +43,4 @@ Progress: 16102 / 37897
 - `2024-04-01T01:19:37Z` — **Hannah Lind**: feat: Add lesson progress tracking in API gateway
 - `2024-04-01T01:37:36Z` — **Sofia Park**: test: Expand CRM customer search unit tests with better error codes
 - `2024-04-01T02:36:29Z` — **Theo Martin**: Add sprint planning entities
+- `2024-04-01T03:13:26Z` — **Marcus Webb**: fix: Fix leave balance double-decrement behind feature flag
