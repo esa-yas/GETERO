@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16115
-- when: 2024-04-01T11:59:20Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 16116
+- when: 2024-04-01T12:11:19Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix task assignee unique constraint clash with better error codes
-- checksum: 7e8b821c687e91f183b8c70caca923deaa710c32d805ce47e710b2d34e9a43e1
+- kind: feat
+- message: feat: Add learning path composition for multi-tenant path
+- checksum: 82e97f55ed1bef1f6b87c9f6822be6aa73568b9663a69d102083a15509e5fd7b
