@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16117
-- when: 2024-04-01T12:49:05Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 16118
+- when: 2024-04-01T15:25:38Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
 - kind: perf
-- message: Add covering indexes for task board queries
-- checksum: 848ef300e9b58ddcb5b2106d6316dbe69d1838017d26fcaa12ec1e12582d45c7
+- message: perf: Batch notification inserts for burst events in API gateway
+- checksum: 881f7999c6d3b05bec77df08979f7c79d135a336a74a6bbd0741f1a22054025a
