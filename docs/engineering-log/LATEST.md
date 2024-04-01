@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16119
-- when: 2024-04-01T15:39:10Z
+- commit_index: 16120
+- when: 2024-04-01T16:02:16Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Cache dashboard KPI partial aggregates
-- checksum: debc789e2bd5f972690d291e503d7d6286bae773f11c081ae64869caea7df93c
+- kind: feat
+- message: feat: Add performance review cycle entities
+- checksum: 840b25a0266771249d9dacce2ad5c253b1d802839130157031a8ed1c91ce0ac6
