@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16151
-- when: 2024-04-02T14:12:24Z
+- commit_index: 16152
+- when: 2024-04-02T14:15:16Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Upgrade Prisma and regenerate client behind feature flag
-- checksum: 1496e6e5a5b0b15eee413e4c11bb5cd91374fab91daae664140760e1a285f3cb
+- kind: fix
+- message: fix: Fix task assignee unique constraint clash after incident review
+- checksum: d42d49ccaf2d45263f80c7b1345490b6c231b3b729e180730b7e9a619811a809
