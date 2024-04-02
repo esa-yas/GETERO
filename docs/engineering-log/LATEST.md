@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16137
-- when: 2024-04-02T07:58:44Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 16138
+- when: 2024-04-02T08:58:42Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix exam attempt score rounding
-- checksum: 5a5f1411bded5130e4d6e5caae795303f063decec914a075ceb5a43d51ab2142
+- kind: chore
+- message: Upgrade Prisma and regenerate client for multi-tenant path
+- checksum: b43e31a57d6c318619f9ebfca829dc298b4ad0bbb5c44092d3573deb1fdb92c0
