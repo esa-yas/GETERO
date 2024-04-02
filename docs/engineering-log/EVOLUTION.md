@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16153 / 37897
+Progress: 16154 / 37897
 
-- `2024-04-01T11:34:41Z` — **Ava Chen**: fix: Fix file upload MIME allowlist bypass
 - `2024-04-01T11:59:20Z` — **Ava Chen**: fix: Fix task assignee unique constraint clash with better error codes
 - `2024-04-01T12:11:19Z` — **Marcus Webb**: feat: Add learning path composition for multi-tenant path
 - `2024-04-01T12:49:05Z` — **Marcus Webb**: Add covering indexes for task board queries
@@ -44,3 +43,4 @@ Progress: 16153 / 37897
 - `2024-04-02T14:12:24Z` — **Hannah Lind**: chore: Upgrade Prisma and regenerate client behind feature flag
 - `2024-04-02T14:15:16Z` — **Hannah Lind**: fix: Fix task assignee unique constraint clash after incident review
 - `2024-04-02T14:15:45Z` — **Noah Okonkwo**: Fix course enrollment capacity race
+- `2024-04-02T14:41:27Z` — **Priya Nair**: Fix task assignee unique constraint clash (#8154)
