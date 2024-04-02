@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16159 / 37897
+Progress: 16160 / 37897
 
-- `2024-04-01T16:02:16Z` — **Priya Nair**: feat: Add performance review cycle entities
 - `2024-04-01T16:08:42Z` — **Priya Nair**: feat: Add leave request approval workflow in API gateway
 - `2024-04-01T17:01:08Z` — **Sofia Park**: chore: Bump Fastify and security-related plugins in API gateway
 - `2024-04-01T18:02:34Z` — **Hannah Lind**: feat: Add sprint planning entities
@@ -44,3 +43,4 @@ Progress: 16159 / 37897
 - `2024-04-02T16:39:05Z` — **Marcus Webb**: Refactor CRM repositories for tenant scoping for multi-tenant path
 - `2024-04-02T17:13:42Z` — **Hannah Lind**: test: Add course enrollment integration coverage in API gateway
 - `2024-04-02T18:05:57Z` — **Diego Alvarez**: feat: Add employee profile linked to users (#8159)
+- `2024-04-02T18:34:49Z` — **Leo Petrov**: Expand roadmap for education module epics (#8160)
