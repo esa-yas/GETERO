@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16147
-- when: 2024-04-02T12:30:00Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 16148
+- when: 2024-04-02T13:14:05Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: docs
-- message: Add HR leave policy configuration guide
-- checksum: ae488b21328a1f3771661cd1ad708cc5524862504b133c4f380bb1b743f53695
+- kind: fix
+- message: Fix race condition in notification queue for multi-tenant path
+- checksum: baaada78a5125ceaf8080937bf3a0ba445126c9f236490795d4e0d91f7a32207
