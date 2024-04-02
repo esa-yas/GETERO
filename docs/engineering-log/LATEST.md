@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16136
-- when: 2024-04-02T07:31:32Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 16137
+- when: 2024-04-02T07:58:44Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: test
-- message: test: Expand CRM customer search unit tests
-- checksum: 92a7908981f2d2f3477da5e8ce69ca623c39af3b40646ccd87b257283d8693fc
+- kind: fix
+- message: Fix exam attempt score rounding
+- checksum: 5a5f1411bded5130e4d6e5caae795303f063decec914a075ceb5a43d51ab2142
