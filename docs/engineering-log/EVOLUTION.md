@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16145 / 37897
+Progress: 16146 / 37897
 
-- `2024-04-01T07:24:23Z` — **Kai Nakamura**: refactor: Simplify LMS progress calculation pipeline across packages
 - `2024-04-01T07:40:27Z` — **Ava Chen**: chore: Align ESLint rules across packages (#8107)
 - `2024-04-01T07:48:05Z` — **Grace Osei**: Split HR module into attendance and leave services for multi-tenant path
 - `2024-04-01T08:12:02Z` — **Theo Martin**: Update React Query defaults for stale times after incident review
@@ -44,3 +43,4 @@ Progress: 16145 / 37897
 - `2024-04-02T11:12:46Z` — **Leo Petrov**: feat: Add deal tracking activity timeline
 - `2024-04-02T11:23:07Z` — **Leo Petrov**: feat: Add instructor dashboard aggregate queries
 - `2024-04-02T11:23:41Z` — **Priya Nair**: docs: Update API docs for project time entries
+- `2024-04-02T11:41:33Z` — **Noah Okonkwo**: docs: Expand roadmap for education module epics
