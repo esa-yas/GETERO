@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16140 / 37897
+Progress: 16141 / 37897
 
-- `2024-04-01T01:37:36Z` — **Sofia Park**: test: Expand CRM customer search unit tests with better error codes
 - `2024-04-01T02:36:29Z` — **Theo Martin**: Add sprint planning entities
 - `2024-04-01T03:13:26Z` — **Marcus Webb**: fix: Fix leave balance double-decrement behind feature flag
 - `2024-04-01T04:32:58Z` — **Amira Hassan**: docs: Document LMS certificate generation rules after incident review
@@ -44,3 +43,4 @@ Progress: 16140 / 37897
 - `2024-04-02T08:58:42Z` — **Kai Nakamura**: Upgrade Prisma and regenerate client for multi-tenant path
 - `2024-04-02T10:10:16Z` — **Jonah Blake**: refactor: Simplify LMS progress calculation pipeline (#8139)
 - `2024-04-02T10:26:06Z` — **Riley Brooks**: perf: Cache dashboard KPI partial aggregates with better error codes
+- `2024-04-02T10:38:43Z` — **Theo Martin**: Add covering indexes for task board queries
