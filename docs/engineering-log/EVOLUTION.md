@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16154 / 37897
+Progress: 16155 / 37897
 
-- `2024-04-01T11:59:20Z` — **Ava Chen**: fix: Fix task assignee unique constraint clash with better error codes
 - `2024-04-01T12:11:19Z` — **Marcus Webb**: feat: Add learning path composition for multi-tenant path
 - `2024-04-01T12:49:05Z` — **Marcus Webb**: Add covering indexes for task board queries
 - `2024-04-01T15:25:38Z` — **Theo Martin**: perf: Batch notification inserts for burst events in API gateway
@@ -44,3 +43,4 @@ Progress: 16154 / 37897
 - `2024-04-02T14:15:16Z` — **Hannah Lind**: fix: Fix task assignee unique constraint clash after incident review
 - `2024-04-02T14:15:45Z` — **Noah Okonkwo**: Fix course enrollment capacity race
 - `2024-04-02T14:41:27Z` — **Priya Nair**: Fix task assignee unique constraint clash (#8154)
+- `2024-04-02T16:35:32Z` — **Noah Okonkwo**: fix: Fix sprint date validation when overlapping for multi-tenant path
