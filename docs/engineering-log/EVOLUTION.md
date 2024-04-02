@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16142 / 37897
+Progress: 16143 / 37897
 
-- `2024-04-01T03:13:26Z` — **Marcus Webb**: fix: Fix leave balance double-decrement behind feature flag
 - `2024-04-01T04:32:58Z` — **Amira Hassan**: docs: Document LMS certificate generation rules after incident review
 - `2024-04-01T05:12:05Z` — **Jonah Blake**: refactor: Simplify LMS progress calculation pipeline
 - `2024-04-01T07:24:23Z` — **Kai Nakamura**: refactor: Simplify LMS progress calculation pipeline across packages
@@ -44,3 +43,4 @@ Progress: 16142 / 37897
 - `2024-04-02T10:26:06Z` — **Riley Brooks**: perf: Cache dashboard KPI partial aggregates with better error codes
 - `2024-04-02T10:38:43Z` — **Theo Martin**: Add covering indexes for task board queries
 - `2024-04-02T11:08:40Z` — **Elena Rossi**: docs: Document CRM pipeline stage contracts behind feature flag
+- `2024-04-02T11:12:46Z` — **Leo Petrov**: feat: Add deal tracking activity timeline
