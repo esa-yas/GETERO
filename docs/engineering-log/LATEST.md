@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16157
-- when: 2024-04-02T16:39:05Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 16158
+- when: 2024-04-02T17:13:42Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: refactor
-- message: Refactor CRM repositories for tenant scoping for multi-tenant path
-- checksum: 2e9d94b840ac018a2ed98ba77a411dcd182fc244cd91f1de15c93bd15eaf61e6
+- kind: test
+- message: test: Add course enrollment integration coverage in API gateway
+- checksum: 92e1c527091a9e950ba49d2376ac63c8edceb84b6cc80cbea4232ebf1bafe9f5
