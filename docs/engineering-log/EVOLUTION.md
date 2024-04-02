@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16141 / 37897
+Progress: 16142 / 37897
 
-- `2024-04-01T02:36:29Z` — **Theo Martin**: Add sprint planning entities
 - `2024-04-01T03:13:26Z` — **Marcus Webb**: fix: Fix leave balance double-decrement behind feature flag
 - `2024-04-01T04:32:58Z` — **Amira Hassan**: docs: Document LMS certificate generation rules after incident review
 - `2024-04-01T05:12:05Z` — **Jonah Blake**: refactor: Simplify LMS progress calculation pipeline
@@ -44,3 +43,4 @@ Progress: 16141 / 37897
 - `2024-04-02T10:10:16Z` — **Jonah Blake**: refactor: Simplify LMS progress calculation pipeline (#8139)
 - `2024-04-02T10:26:06Z` — **Riley Brooks**: perf: Cache dashboard KPI partial aggregates with better error codes
 - `2024-04-02T10:38:43Z` — **Theo Martin**: Add covering indexes for task board queries
+- `2024-04-02T11:08:40Z` — **Elena Rossi**: docs: Document CRM pipeline stage contracts behind feature flag
