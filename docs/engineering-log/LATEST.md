@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16152
-- when: 2024-04-02T14:15:16Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 16153
+- when: 2024-04-02T14:15:45Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
 - kind: fix
-- message: fix: Fix task assignee unique constraint clash after incident review
-- checksum: d42d49ccaf2d45263f80c7b1345490b6c231b3b729e180730b7e9a619811a809
+- message: Fix course enrollment capacity race
+- checksum: a354fec9a3cb865a8d2b03b34d0c4f019acd558d4264f54f79e17a13a0886b32
