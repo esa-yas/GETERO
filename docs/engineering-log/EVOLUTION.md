@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16156 / 37897
+Progress: 16157 / 37897
 
-- `2024-04-01T12:49:05Z` — **Marcus Webb**: Add covering indexes for task board queries
 - `2024-04-01T15:25:38Z` — **Theo Martin**: perf: Batch notification inserts for burst events in API gateway
 - `2024-04-01T15:39:10Z` — **Priya Nair**: perf: Cache dashboard KPI partial aggregates
 - `2024-04-01T16:02:16Z` — **Priya Nair**: feat: Add performance review cycle entities
@@ -44,3 +43,4 @@ Progress: 16156 / 37897
 - `2024-04-02T14:41:27Z` — **Priya Nair**: Fix task assignee unique constraint clash (#8154)
 - `2024-04-02T16:35:32Z` — **Noah Okonkwo**: fix: Fix sprint date validation when overlapping for multi-tenant path
 - `2024-04-02T16:37:56Z` — **Diego Alvarez**: fix: Fix leave balance double-decrement with better error codes
+- `2024-04-02T16:39:05Z` — **Marcus Webb**: Refactor CRM repositories for tenant scoping for multi-tenant path
