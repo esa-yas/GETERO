@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16148 / 37897
+Progress: 16149 / 37897
 
-- `2024-04-01T08:12:02Z` — **Theo Martin**: Update React Query defaults for stale times after incident review
 - `2024-04-01T09:27:00Z` — **Kai Nakamura**: perf: Improve database indexing strategy for CRM after incident review
 - `2024-04-01T09:58:49Z` — **Theo Martin**: security: Validate webhook secret length requirements after incident review
 - `2024-04-01T10:27:29Z` — **Amira Hassan**: fix: Fix pipeline stage reorder off-by-one (#8112)
@@ -44,3 +43,4 @@ Progress: 16148 / 37897
 - `2024-04-02T11:41:33Z` — **Noah Okonkwo**: docs: Expand roadmap for education module epics
 - `2024-04-02T12:30:00Z` — **Elena Rossi**: Add HR leave policy configuration guide
 - `2024-04-02T13:14:05Z` — **Grace Osei**: Fix race condition in notification queue for multi-tenant path
+- `2024-04-02T13:26:42Z` — **Leo Petrov**: fix: Fix leave balance double-decrement
