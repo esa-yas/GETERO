@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16138
-- when: 2024-04-02T08:58:42Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 16139
+- when: 2024-04-02T10:10:16Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: chore
-- message: Upgrade Prisma and regenerate client for multi-tenant path
-- checksum: b43e31a57d6c318619f9ebfca829dc298b4ad0bbb5c44092d3573deb1fdb92c0
+- kind: refactor
+- message: refactor: Simplify LMS progress calculation pipeline (#8139)
+- checksum: f57b081a52dc2937baaf7affe95dd1c9573dcc1d9088a596a65a0ce554089e4d
