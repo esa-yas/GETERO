@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16135 / 37897
+Progress: 16136 / 37897
 
-- `2024-03-31T10:55:49Z` — **Amira Hassan**: Expand roadmap for education module epics
 - `2024-03-31T14:23:14Z` — **Hannah Lind**: test: Add integration tests for lead conversion
 - `2024-03-31T16:12:27Z` — **Kai Nakamura**: perf: Optimize customer search query performance across packages
 - `2024-03-31T17:32:01Z` — **Elena Rossi**: Simplify LMS progress calculation pipeline
@@ -44,3 +43,4 @@ Progress: 16135 / 37897
 - `2024-04-02T01:43:52Z` — **Theo Martin**: Refresh seed data for demo organization in API gateway
 - `2024-04-02T02:30:12Z` — **Theo Martin**: Add integration tests for lead conversion in API gateway
 - `2024-04-02T02:42:32Z` — **Riley Brooks**: Fix leave balance double-decrement across packages
+- `2024-04-02T07:31:32Z` — **Leo Petrov**: test: Expand CRM customer search unit tests

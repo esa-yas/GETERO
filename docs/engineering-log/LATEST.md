@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16135
-- when: 2024-04-02T02:42:32Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 16136
+- when: 2024-04-02T07:31:32Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix leave balance double-decrement across packages
-- checksum: 00baf30594d76bbb64f83a177148d6a39c2031ea7e9242024cac172991042005
+- kind: test
+- message: test: Expand CRM customer search unit tests
+- checksum: 92a7908981f2d2f3477da5e8ce69ca623c39af3b40646ccd87b257283d8693fc
