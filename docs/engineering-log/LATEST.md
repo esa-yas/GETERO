@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16180
-- when: 2024-04-03T15:41:37Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 16181
+- when: 2024-04-03T15:58:18Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix file upload MIME allowlist bypass
-- checksum: a0c614ea63b982ef73bfddbf0eb9b48b62509f652908f3224587c053f9165e86
+- kind: feat
+- message: Add file attachment metadata model
+- checksum: d3225ac6a355028dfb1e9da6656e4d27dc56557492ebaec50c14ed2628ce306b

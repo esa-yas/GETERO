@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16180 / 37897
+Progress: 16181 / 37897
 
-- `2024-04-02T10:38:43Z` — **Theo Martin**: Add covering indexes for task board queries
 - `2024-04-02T11:08:40Z` — **Elena Rossi**: docs: Document CRM pipeline stage contracts behind feature flag
 - `2024-04-02T11:12:46Z` — **Leo Petrov**: feat: Add deal tracking activity timeline
 - `2024-04-02T11:23:07Z` — **Leo Petrov**: feat: Add instructor dashboard aggregate queries
@@ -44,3 +43,4 @@ Progress: 16180 / 37897
 - `2024-04-03T14:11:24Z` — **Jonah Blake**: security: Restrict role assignment to org admins in API gateway
 - `2024-04-03T15:32:46Z` — **Priya Nair**: test: Add course enrollment integration coverage for multi-tenant path
 - `2024-04-03T15:41:37Z` — **Sofia Park**: Fix file upload MIME allowlist bypass
+- `2024-04-03T15:58:18Z` — **Ava Chen**: Add file attachment metadata model
