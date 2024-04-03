@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16171
-- when: 2024-04-03T08:28:00Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 16172
+- when: 2024-04-03T09:11:55Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix course enrollment capacity race
-- checksum: 062812a9abc53b08ce777bc601762532c22b123ee51f7162c77456abeb864b36
+- kind: refactor
+- message: Reorganize Fastify plugin registration order for multi-tenant path
+- checksum: b78cb380faf5583c5e586dbad10bb6d55e9f32f6f3f4db73ebae12f077ce1147
