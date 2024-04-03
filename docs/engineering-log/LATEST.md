@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16172
-- when: 2024-04-03T09:11:55Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 16173
+- when: 2024-04-03T09:54:18Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: refactor
-- message: Reorganize Fastify plugin registration order for multi-tenant path
-- checksum: b78cb380faf5583c5e586dbad10bb6d55e9f32f6f3f4db73ebae12f077ce1147
+- kind: feat
+- message: Add sprint planning entities
+- checksum: ed067a7fd45b80c8b4160488eb4e4d15f7af008b74d4eb1d1b1755256170ee59
