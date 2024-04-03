@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16176 / 37897
+Progress: 16177 / 37897
 
-- `2024-04-02T07:58:44Z` — **Diego Alvarez**: Fix exam attempt score rounding
 - `2024-04-02T08:58:42Z` — **Kai Nakamura**: Upgrade Prisma and regenerate client for multi-tenant path
 - `2024-04-02T10:10:16Z` — **Jonah Blake**: refactor: Simplify LMS progress calculation pipeline (#8139)
 - `2024-04-02T10:26:06Z` — **Riley Brooks**: perf: Cache dashboard KPI partial aggregates with better error codes
@@ -44,3 +43,4 @@ Progress: 16176 / 37897
 - `2024-04-03T10:58:28Z` — **Diego Alvarez**: feat: Add deal tracking activity timeline
 - `2024-04-03T12:06:31Z` — **Grace Osei**: Optimize customer search query performance in API gateway
 - `2024-04-03T13:11:58Z` — **Riley Brooks**: chore: Refresh seed data for demo organization in API gateway
+- `2024-04-03T13:41:09Z` — **Jonah Blake**: Split HR module into attendance and leave services
