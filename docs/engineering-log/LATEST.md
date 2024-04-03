@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16181
-- when: 2024-04-03T15:58:18Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 16182
+- when: 2024-04-03T18:08:33Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: feat
-- message: Add file attachment metadata model
-- checksum: d3225ac6a355028dfb1e9da6656e4d27dc56557492ebaec50c14ed2628ce306b
+- kind: fix
+- message: Fix leave balance double-decrement
+- checksum: dc64e1b7993fec0510a8afdfc198c33b445afbeae3e80d477986e66c807ca759
