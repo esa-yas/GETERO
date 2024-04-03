@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16188
-- when: 2024-04-03T20:47:13Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 16189
+- when: 2024-04-03T21:14:20Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
 - kind: feat
-- message: Add file attachment metadata model
-- checksum: fe7f10e79140415fb1ad0262a7eb5594729c5290ef71c5da8e31a89683f53e82
+- message: feat: Add lesson progress tracking across packages
+- checksum: d4e1213f28c6257a4275609244c86d4d5e599a414cc86412c4aeff99e258a1e4
