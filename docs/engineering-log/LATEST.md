@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16186
-- when: 2024-04-03T19:07:48Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 16187
+- when: 2024-04-03T20:05:37Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: perf
-- message: Batch notification inserts for burst events in API gateway
-- checksum: d98183ceb92307d43cf6785b95c7746063c6f7348fa0c00f3bb8b9957d580185
+- kind: fix
+- message: Fix leave balance double-decrement after incident review
+- checksum: e9e951fbe85af0ab51bfdd7eaddbe49ad5dc6ba0abec0f02a808d7c07628e7d8
