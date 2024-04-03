@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16183 / 37897
+Progress: 16184 / 37897
 
-- `2024-04-02T11:23:07Z` — **Leo Petrov**: feat: Add instructor dashboard aggregate queries
 - `2024-04-02T11:23:41Z` — **Priya Nair**: docs: Update API docs for project time entries
 - `2024-04-02T11:41:33Z` — **Noah Okonkwo**: docs: Expand roadmap for education module epics
 - `2024-04-02T12:30:00Z` — **Elena Rossi**: Add HR leave policy configuration guide
@@ -44,3 +43,4 @@ Progress: 16183 / 37897
 - `2024-04-03T15:58:18Z` — **Ava Chen**: Add file attachment metadata model
 - `2024-04-03T18:08:33Z` — **Jonah Blake**: Fix leave balance double-decrement
 - `2024-04-03T18:22:44Z` — **Ava Chen**: feat: Add API key management for integrations
+- `2024-04-03T18:27:23Z` — **Ava Chen**: fix: Fix task assignee unique constraint clash (#8184)
