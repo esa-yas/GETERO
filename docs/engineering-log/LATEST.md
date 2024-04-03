@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16190
-- when: 2024-04-03T21:28:17Z
+- commit_index: 16191
+- when: 2024-04-03T23:41:13Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add lead capture and qualification workflow for multi-tenant path
-- checksum: e6055d572c6b7c4e24ebdf9620c9242d06b20619f56fd2998737ae5f9d37694e
+- kind: chore
+- message: Refresh seed data for demo organization with better error codes
+- checksum: 5f0ab4b368511ffa7087c45658b4cd457bb1a4b1e3e1a2154d1556fd13671b96
