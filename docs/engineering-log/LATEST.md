@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16187
-- when: 2024-04-03T20:05:37Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 16188
+- when: 2024-04-03T20:47:13Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix leave balance double-decrement after incident review
-- checksum: e9e951fbe85af0ab51bfdd7eaddbe49ad5dc6ba0abec0f02a808d7c07628e7d8
+- kind: feat
+- message: Add file attachment metadata model
+- checksum: fe7f10e79140415fb1ad0262a7eb5594729c5290ef71c5da8e31a89683f53e82
