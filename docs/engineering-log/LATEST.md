@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16168
-- when: 2024-04-03T07:18:02Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 16169
+- when: 2024-04-03T07:58:44Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Upgrade Prisma and regenerate client
-- checksum: fa0d013dd2c64baca475b79bdad358ec26754b0a4fa0bf90608abd543c7c57d9
+- kind: fix
+- message: fix: Fix exam attempt score rounding
+- checksum: 36acf96565af16c748e41a04d81ec6c2b996568211dcedd393f4fcd1ec04cdbc
