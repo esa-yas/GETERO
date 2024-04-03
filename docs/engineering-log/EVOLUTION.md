@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16189 / 37897
+Progress: 16190 / 37897
 
-- `2024-04-02T13:38:10Z` — **Theo Martin**: chore: Refresh seed data for demo organization (#8150)
 - `2024-04-02T14:12:24Z` — **Hannah Lind**: chore: Upgrade Prisma and regenerate client behind feature flag
 - `2024-04-02T14:15:16Z` — **Hannah Lind**: fix: Fix task assignee unique constraint clash after incident review
 - `2024-04-02T14:15:45Z` — **Noah Okonkwo**: Fix course enrollment capacity race
@@ -44,3 +43,4 @@ Progress: 16189 / 37897
 - `2024-04-03T20:05:37Z` — **Riley Brooks**: Fix leave balance double-decrement after incident review
 - `2024-04-03T20:47:13Z` — **Priya Nair**: Add file attachment metadata model
 - `2024-04-03T21:14:20Z` — **Hannah Lind**: feat: Add lesson progress tracking across packages
+- `2024-04-03T21:28:17Z` — **Amira Hassan**: feat: Add lead capture and qualification workflow for multi-tenant path
