@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16165
-- when: 2024-04-03T02:01:22Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 16166
+- when: 2024-04-03T03:44:58Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add leave approval workflow tests
-- checksum: 067aec0342d1cb536c911af00e16693e70b364ea9866aead45b77baa4dc3aaf9
+- kind: feat
+- message: feat: Add notification center scaffolding after incident review
+- checksum: ec223277e7e902456349cf7fb766e9724611afb5c8dc4e37b95178201b4af9ac
