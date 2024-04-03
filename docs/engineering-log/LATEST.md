@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16175
-- when: 2024-04-03T12:06:31Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 16176
+- when: 2024-04-03T13:11:58Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: perf
-- message: Optimize customer search query performance in API gateway
-- checksum: 41cbfdf6b9763af0854ca3d14307702cf9b2a6a15e867584a53069c7b445d674
+- kind: chore
+- message: chore: Refresh seed data for demo organization in API gateway
+- checksum: 13dfa841c3b3841d31f1ef62fe05284d8fd1b0740d5fb7fb8045b9413843dac9
