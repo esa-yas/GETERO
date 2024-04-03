@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16170
-- when: 2024-04-03T08:12:36Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 16171
+- when: 2024-04-03T08:28:00Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: docs
-- message: Update API docs for project time entries
-- checksum: 717b45894375d0299c23eadd6d2e3f0b17c92347aa7d27cb8a20e7b5150049c7
+- kind: fix
+- message: Fix course enrollment capacity race
+- checksum: 062812a9abc53b08ce777bc601762532c22b123ee51f7162c77456abeb864b36
