@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16179
-- when: 2024-04-03T15:32:46Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 16180
+- when: 2024-04-03T15:41:37Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add course enrollment integration coverage for multi-tenant path
-- checksum: a2a1739c2a6c2732cfe727250ec1fcfad190f229de1e6b1a52fdd95e1f185d73
+- kind: fix
+- message: Fix file upload MIME allowlist bypass
+- checksum: a0c614ea63b982ef73bfddbf0eb9b48b62509f652908f3224587c053f9165e86
