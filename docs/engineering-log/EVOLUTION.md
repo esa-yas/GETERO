@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16178 / 37897
+Progress: 16179 / 37897
 
-- `2024-04-02T10:10:16Z` — **Jonah Blake**: refactor: Simplify LMS progress calculation pipeline (#8139)
 - `2024-04-02T10:26:06Z` — **Riley Brooks**: perf: Cache dashboard KPI partial aggregates with better error codes
 - `2024-04-02T10:38:43Z` — **Theo Martin**: Add covering indexes for task board queries
 - `2024-04-02T11:08:40Z` — **Elena Rossi**: docs: Document CRM pipeline stage contracts behind feature flag
@@ -44,3 +43,4 @@ Progress: 16178 / 37897
 - `2024-04-03T13:11:58Z` — **Riley Brooks**: chore: Refresh seed data for demo organization in API gateway
 - `2024-04-03T13:41:09Z` — **Jonah Blake**: Split HR module into attendance and leave services
 - `2024-04-03T14:11:24Z` — **Jonah Blake**: security: Restrict role assignment to org admins in API gateway
+- `2024-04-03T15:32:46Z` — **Priya Nair**: test: Add course enrollment integration coverage for multi-tenant path
