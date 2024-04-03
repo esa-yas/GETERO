@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16185 / 37897
+Progress: 16186 / 37897
 
-- `2024-04-02T11:41:33Z` — **Noah Okonkwo**: docs: Expand roadmap for education module epics
 - `2024-04-02T12:30:00Z` — **Elena Rossi**: Add HR leave policy configuration guide
 - `2024-04-02T13:14:05Z` — **Grace Osei**: Fix race condition in notification queue for multi-tenant path
 - `2024-04-02T13:26:42Z` — **Leo Petrov**: fix: Fix leave balance double-decrement
@@ -44,3 +43,4 @@ Progress: 16185 / 37897
 - `2024-04-03T18:22:44Z` — **Ava Chen**: feat: Add API key management for integrations
 - `2024-04-03T18:27:23Z` — **Ava Chen**: fix: Fix task assignee unique constraint clash (#8184)
 - `2024-04-03T19:00:36Z` — **Kai Nakamura**: feat: Add exam and question bank models in API gateway
+- `2024-04-03T19:07:48Z` — **Kai Nakamura**: Batch notification inserts for burst events in API gateway
