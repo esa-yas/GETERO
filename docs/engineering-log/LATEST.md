@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16221
-- when: 2024-04-04T18:59:21Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 16222
+- when: 2024-04-04T19:27:18Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
 - kind: perf
-- message: Optimize customer search query performance across packages
-- checksum: b484f5e65f97f1f7be5ef7bf3a811d08d59d936e54e636fd9d492d0c8dacd548
+- message: perf: Add covering indexes for task board queries
+- checksum: 1cb133c4f5fd3e7de0680c21032235f2b315eefd8b291c5f6bf486f285d72dd1

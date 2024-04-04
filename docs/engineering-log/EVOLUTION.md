@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16221 / 37897
+Progress: 16222 / 37897
 
-- `2024-04-03T18:08:33Z` — **Jonah Blake**: Fix leave balance double-decrement
 - `2024-04-03T18:22:44Z` — **Ava Chen**: feat: Add API key management for integrations
 - `2024-04-03T18:27:23Z` — **Ava Chen**: fix: Fix task assignee unique constraint clash (#8184)
 - `2024-04-03T19:00:36Z` — **Kai Nakamura**: feat: Add exam and question bank models in API gateway
@@ -44,3 +43,4 @@ Progress: 16221 / 37897
 - `2024-04-04T18:08:39Z` — **Theo Martin**: chore: Refresh seed data for demo organization
 - `2024-04-04T18:41:53Z` — **Sofia Park**: refactor: Normalize list DTO mappers across modules
 - `2024-04-04T18:59:21Z` — **Jonah Blake**: Optimize customer search query performance across packages
+- `2024-04-04T19:27:18Z` — **Diego Alvarez**: perf: Add covering indexes for task board queries
