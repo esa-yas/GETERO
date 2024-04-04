@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16191
-- when: 2024-04-03T23:41:13Z
+- commit_index: 16192
+- when: 2024-04-04T01:43:39Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: chore
-- message: Refresh seed data for demo organization with better error codes
-- checksum: 5f0ab4b368511ffa7087c45658b4cd457bb1a4b1e3e1a2154d1556fd13671b96
+- kind: security
+- message: Restrict role assignment to org admins after incident review
+- checksum: 60832302f7f0f1da13e8d00de374f6b0641fdac2ce54c4edf62326d90f0c2d21

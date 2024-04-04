@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16191 / 37897
+Progress: 16192 / 37897
 
-- `2024-04-02T14:15:16Z` — **Hannah Lind**: fix: Fix task assignee unique constraint clash after incident review
 - `2024-04-02T14:15:45Z` — **Noah Okonkwo**: Fix course enrollment capacity race
 - `2024-04-02T14:41:27Z` — **Priya Nair**: Fix task assignee unique constraint clash (#8154)
 - `2024-04-02T16:35:32Z` — **Noah Okonkwo**: fix: Fix sprint date validation when overlapping for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 16191 / 37897
 - `2024-04-03T21:14:20Z` — **Hannah Lind**: feat: Add lesson progress tracking across packages
 - `2024-04-03T21:28:17Z` — **Amira Hassan**: feat: Add lead capture and qualification workflow for multi-tenant path
 - `2024-04-03T23:41:13Z` — **Amira Hassan**: Refresh seed data for demo organization with better error codes
+- `2024-04-04T01:43:39Z` — **Amira Hassan**: Restrict role assignment to org admins after incident review
