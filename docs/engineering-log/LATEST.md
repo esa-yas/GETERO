@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16202
-- when: 2024-04-04T09:22:39Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 16203
+- when: 2024-04-04T09:48:48Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add LMS course and lesson schema
-- checksum: 69f38567a1f7da2adb090b3576aa9338d5e6a3778d4c901f84df4c93e6b43861
+- kind: fix
+- message: fix: Fix file upload MIME allowlist bypass
+- checksum: 21719a6a38795f6fe75963af68f8aa28661be50ee087d14ffc151ff2dd98c74b
