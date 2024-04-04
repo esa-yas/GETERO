@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16208
-- when: 2024-04-04T14:25:05Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 16209
+- when: 2024-04-04T15:01:18Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add CRM customer profile model (#8208)
-- checksum: c16f12a911e8b6432812f9665c07be3350bfe0fa7bbc5e5a078525096cbb95f1
+- kind: refactor
+- message: Split HR module into attendance and leave services across packages
+- checksum: d6042c90fe6442380ad6ec15206bb8fe2b9a3c325c2606ae863e0e506bdb8111
