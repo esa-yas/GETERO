@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16212
-- when: 2024-04-04T15:48:53Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 16213
+- when: 2024-04-04T16:13:23Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: test
-- message: Add integration tests for lead conversion after incident review
-- checksum: b7a3970fc20069620b2316e479ba3f2c857d6f61d26a754bd5864380078ff511
+- kind: feat
+- message: Add milestone tracking for projects
+- checksum: c152a80fb6684b04d0afd8665b6bdd7ec7cd74a823e351655e1a4e3c30efe00a
