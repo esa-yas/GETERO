@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16217 / 37897
+Progress: 16218 / 37897
 
-- `2024-04-03T14:11:24Z` — **Jonah Blake**: security: Restrict role assignment to org admins in API gateway
 - `2024-04-03T15:32:46Z` — **Priya Nair**: test: Add course enrollment integration coverage for multi-tenant path
 - `2024-04-03T15:41:37Z` — **Sofia Park**: Fix file upload MIME allowlist bypass
 - `2024-04-03T15:58:18Z` — **Ava Chen**: Add file attachment metadata model
@@ -44,3 +43,4 @@ Progress: 16217 / 37897
 - `2024-04-04T16:58:33Z` — **Riley Brooks**: Audit log permission grant/revoke events
 - `2024-04-04T17:07:52Z` — **Riley Brooks**: fix: Fix attendance timezone boundary for multi-tenant path
 - `2024-04-04T17:55:49Z` — **Hannah Lind**: test: Add leave approval workflow tests after incident review
+- `2024-04-04T17:57:03Z` — **Ava Chen**: refactor: Extract project permission checks shared helper (#8218)
