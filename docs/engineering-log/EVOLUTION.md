@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16196 / 37897
+Progress: 16197 / 37897
 
-- `2024-04-02T16:39:05Z` — **Marcus Webb**: Refactor CRM repositories for tenant scoping for multi-tenant path
 - `2024-04-02T17:13:42Z` — **Hannah Lind**: test: Add course enrollment integration coverage in API gateway
 - `2024-04-02T18:05:57Z` — **Diego Alvarez**: feat: Add employee profile linked to users (#8159)
 - `2024-04-02T18:34:49Z` — **Leo Petrov**: Expand roadmap for education module epics (#8160)
@@ -44,3 +43,4 @@ Progress: 16196 / 37897
 - `2024-04-04T05:10:05Z` — **Jonah Blake**: Fix exam attempt score rounding in API gateway
 - `2024-04-04T05:56:08Z` — **Riley Brooks**: docs: Update API docs for project time entries across packages
 - `2024-04-04T07:27:33Z` — **Theo Martin**: test: Add integration tests for lead conversion
+- `2024-04-04T07:59:27Z` — **Kai Nakamura**: Fix pipeline stage reorder off-by-one across packages

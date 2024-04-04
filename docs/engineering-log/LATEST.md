@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16196
-- when: 2024-04-04T07:27:33Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 16197
+- when: 2024-04-04T07:59:27Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add integration tests for lead conversion
-- checksum: 7e00c7e450734f01ef4bbdd3a9341f750afa439071f4682b62c472c3705a630d
+- kind: fix
+- message: Fix pipeline stage reorder off-by-one across packages
+- checksum: 330019564f209ae036c57451ec66e4d2d41243476788698f95829373cff9cd59
