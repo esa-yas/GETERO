@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16223
-- when: 2024-04-04T20:37:34Z
+- commit_index: 16224
+- when: 2024-04-04T23:22:31Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Cache dashboard KPI partial aggregates (#8223)
-- checksum: 131094b8cc7c8502e5e7fb7f6237a848e3484de91679cd84de54ea1b88debb9d
+- kind: feat
+- message: feat: Add instructor dashboard aggregate queries after incident review
+- checksum: e091c60b2847e202643fc9fb62153ee939ea897745b96db6b210d4730e8727a8

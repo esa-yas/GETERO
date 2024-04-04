@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16223 / 37897
+Progress: 16224 / 37897
 
-- `2024-04-03T18:27:23Z` — **Ava Chen**: fix: Fix task assignee unique constraint clash (#8184)
 - `2024-04-03T19:00:36Z` — **Kai Nakamura**: feat: Add exam and question bank models in API gateway
 - `2024-04-03T19:07:48Z` — **Kai Nakamura**: Batch notification inserts for burst events in API gateway
 - `2024-04-03T20:05:37Z` — **Riley Brooks**: Fix leave balance double-decrement after incident review
@@ -44,3 +43,4 @@ Progress: 16223 / 37897
 - `2024-04-04T18:59:21Z` — **Jonah Blake**: Optimize customer search query performance across packages
 - `2024-04-04T19:27:18Z` — **Diego Alvarez**: perf: Add covering indexes for task board queries
 - `2024-04-04T20:37:34Z` — **Hannah Lind**: perf: Cache dashboard KPI partial aggregates (#8223)
+- `2024-04-04T23:22:31Z` — **Hannah Lind**: feat: Add instructor dashboard aggregate queries after incident review
