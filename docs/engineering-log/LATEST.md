@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16207
-- when: 2024-04-04T12:38:35Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 16208
+- when: 2024-04-04T14:25:05Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Extract project permission checks shared helper with better error codes
-- checksum: 1147b8e5dbbb9cb988672e3b1780ff5c40b2c3ed72a87400a5ecdfaa6f745663
+- kind: feat
+- message: feat: Add CRM customer profile model (#8208)
+- checksum: c16f12a911e8b6432812f9665c07be3350bfe0fa7bbc5e5a078525096cbb95f1
