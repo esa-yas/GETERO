@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16219
-- when: 2024-04-04T18:08:39Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 16220
+- when: 2024-04-04T18:41:53Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Refresh seed data for demo organization
-- checksum: 045c0b4f4cc3c1cec80b628021fa0e5258cbcf334b249d61e8d5b062a844917f
+- kind: refactor
+- message: refactor: Normalize list DTO mappers across modules
+- checksum: f405097809ffe9bcca9c9edc0196494088fb80750d05f9de0a52b6e1fcf6b845

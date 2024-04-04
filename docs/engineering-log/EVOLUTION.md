@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16219 / 37897
+Progress: 16220 / 37897
 
-- `2024-04-03T15:41:37Z` — **Sofia Park**: Fix file upload MIME allowlist bypass
 - `2024-04-03T15:58:18Z` — **Ava Chen**: Add file attachment metadata model
 - `2024-04-03T18:08:33Z` — **Jonah Blake**: Fix leave balance double-decrement
 - `2024-04-03T18:22:44Z` — **Ava Chen**: feat: Add API key management for integrations
@@ -44,3 +43,4 @@ Progress: 16219 / 37897
 - `2024-04-04T17:55:49Z` — **Hannah Lind**: test: Add leave approval workflow tests after incident review
 - `2024-04-04T17:57:03Z` — **Ava Chen**: refactor: Extract project permission checks shared helper (#8218)
 - `2024-04-04T18:08:39Z` — **Theo Martin**: chore: Refresh seed data for demo organization
+- `2024-04-04T18:41:53Z` — **Sofia Park**: refactor: Normalize list DTO mappers across modules
