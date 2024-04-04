@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16197 / 37897
+Progress: 16198 / 37897
 
-- `2024-04-02T17:13:42Z` — **Hannah Lind**: test: Add course enrollment integration coverage in API gateway
 - `2024-04-02T18:05:57Z` — **Diego Alvarez**: feat: Add employee profile linked to users (#8159)
 - `2024-04-02T18:34:49Z` — **Leo Petrov**: Expand roadmap for education module epics (#8160)
 - `2024-04-02T19:27:24Z` — **Kai Nakamura**: refactor: Simplify LMS progress calculation pipeline
@@ -44,3 +43,4 @@ Progress: 16197 / 37897
 - `2024-04-04T05:56:08Z` — **Riley Brooks**: docs: Update API docs for project time entries across packages
 - `2024-04-04T07:27:33Z` — **Theo Martin**: test: Add integration tests for lead conversion
 - `2024-04-04T07:59:27Z` — **Kai Nakamura**: Fix pipeline stage reorder off-by-one across packages
+- `2024-04-04T08:55:33Z` — **Leo Petrov**: refactor: Extract project permission checks shared helper in API gateway
