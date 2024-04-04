@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16220
-- when: 2024-04-04T18:41:53Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 16221
+- when: 2024-04-04T18:59:21Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Normalize list DTO mappers across modules
-- checksum: f405097809ffe9bcca9c9edc0196494088fb80750d05f9de0a52b6e1fcf6b845
+- kind: perf
+- message: Optimize customer search query performance across packages
+- checksum: b484f5e65f97f1f7be5ef7bf3a811d08d59d936e54e636fd9d492d0c8dacd548
