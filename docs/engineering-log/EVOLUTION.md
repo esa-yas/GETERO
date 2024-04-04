@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16193 / 37897
+Progress: 16194 / 37897
 
-- `2024-04-02T14:41:27Z` — **Priya Nair**: Fix task assignee unique constraint clash (#8154)
 - `2024-04-02T16:35:32Z` — **Noah Okonkwo**: fix: Fix sprint date validation when overlapping for multi-tenant path
 - `2024-04-02T16:37:56Z` — **Diego Alvarez**: fix: Fix leave balance double-decrement with better error codes
 - `2024-04-02T16:39:05Z` — **Marcus Webb**: Refactor CRM repositories for tenant scoping for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 16193 / 37897
 - `2024-04-03T23:41:13Z` — **Amira Hassan**: Refresh seed data for demo organization with better error codes
 - `2024-04-04T01:43:39Z` — **Amira Hassan**: Restrict role assignment to org admins after incident review
 - `2024-04-04T02:50:42Z` — **Amira Hassan**: perf: Improve database indexing strategy for CRM behind feature flag
+- `2024-04-04T05:10:05Z` — **Jonah Blake**: Fix exam attempt score rounding in API gateway
