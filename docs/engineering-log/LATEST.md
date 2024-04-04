@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16201
-- when: 2024-04-04T09:20:46Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 16202
+- when: 2024-04-04T09:22:39Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: test
-- message: test: Expand CRM customer search unit tests
-- checksum: fef7e716ad2bb183bc77e65b1d06a9ab49504aa06e80710331803fce8b3ecdb1
+- kind: feat
+- message: feat: Add LMS course and lesson schema
+- checksum: 69f38567a1f7da2adb090b3576aa9338d5e6a3778d4c901f84df4c93e6b43861
