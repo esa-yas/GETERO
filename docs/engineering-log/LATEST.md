@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16199
-- when: 2024-04-04T09:08:31Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 16200
+- when: 2024-04-04T09:12:30Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: security
-- message: Add signed URL pattern for file downloads
-- checksum: a672241e2d1431a8cd5bfee71e648fdf382fda11168f7ec02b3b16e37566597d
+- kind: test
+- message: test: Add integration tests for lead conversion behind feature flag
+- checksum: 0e47b7827f9fe1ba4a18eb807322e065728dee5b6a7a99d2a00448361e82d430
