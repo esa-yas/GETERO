@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16203
-- when: 2024-04-04T09:48:48Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 16204
+- when: 2024-04-04T10:30:17Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix file upload MIME allowlist bypass
-- checksum: 21719a6a38795f6fe75963af68f8aa28661be50ee087d14ffc151ff2dd98c74b
+- kind: feat
+- message: feat: Add learning path composition
+- checksum: 7c7799fffe67f50e3c9cd7d609e90feb27dd1c6d99c2d36705b5804830903913
