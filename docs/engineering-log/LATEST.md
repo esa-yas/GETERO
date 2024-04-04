@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16222
-- when: 2024-04-04T19:27:18Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 16223
+- when: 2024-04-04T20:37:34Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
 - kind: perf
-- message: perf: Add covering indexes for task board queries
-- checksum: 1cb133c4f5fd3e7de0680c21032235f2b315eefd8b291c5f6bf486f285d72dd1
+- message: perf: Cache dashboard KPI partial aggregates (#8223)
+- checksum: 131094b8cc7c8502e5e7fb7f6237a848e3484de91679cd84de54ea1b88debb9d
