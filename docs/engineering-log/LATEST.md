@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16195
-- when: 2024-04-04T05:56:08Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 16196
+- when: 2024-04-04T07:27:33Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Update API docs for project time entries across packages
-- checksum: 070919be50273b6cad04255b6b7253f804832fbc34693b2ec0a32f0decc8e0c8
+- kind: test
+- message: test: Add integration tests for lead conversion
+- checksum: 7e00c7e450734f01ef4bbdd3a9341f750afa439071f4682b62c472c3705a630d
