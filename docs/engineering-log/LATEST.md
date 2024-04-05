@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16260
-- when: 2024-04-05T16:10:49Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 16261
+- when: 2024-04-05T16:29:42Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: security
-- message: Add signed URL pattern for file downloads
-- checksum: be4034b691bd81d7efd5dea6132bfb616f4898d32ba9c7365d7e2081e2257d07
+- kind: test
+- message: test: Add course enrollment integration coverage with better error codes
+- checksum: 1cf3152b6f8a76e4d442e22b225b3549899f98c8f92ab0363d6e437d9c848b8e
