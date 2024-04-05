@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16238 / 37897
+Progress: 16239 / 37897
 
-- `2024-04-04T09:08:31Z` — **Leo Petrov**: Add signed URL pattern for file downloads
 - `2024-04-04T09:12:30Z` — **Grace Osei**: test: Add integration tests for lead conversion behind feature flag
 - `2024-04-04T09:20:46Z` — **Grace Osei**: test: Expand CRM customer search unit tests
 - `2024-04-04T09:22:39Z` — **Ava Chen**: feat: Add LMS course and lesson schema
@@ -44,3 +43,4 @@ Progress: 16238 / 37897
 - `2024-04-05T09:03:06Z` — **Riley Brooks**: feat: Add opportunity amount forecasting fields behind feature flag
 - `2024-04-05T09:14:58Z` — **Grace Osei**: Add employee goals and check-ins after incident review
 - `2024-04-05T09:21:54Z` — **Grace Osei**: feat: Add lesson progress tracking with better error codes
+- `2024-04-05T09:22:16Z` — **Leo Petrov**: test: Add course enrollment integration coverage (#8239)

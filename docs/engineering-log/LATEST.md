@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16238
-- when: 2024-04-05T09:21:54Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 16239
+- when: 2024-04-05T09:22:16Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add lesson progress tracking with better error codes
-- checksum: 0f08c2cfbd9e5babc74bb6b318c3f645ba7f7593000a6d5f50d5a84ba305a788
+- kind: test
+- message: test: Add course enrollment integration coverage (#8239)
+- checksum: e7a10978a8854db2ff733c349c130ec330c14b4d533c8629463e89aec0e02646
