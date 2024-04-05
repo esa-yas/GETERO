@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16230
-- when: 2024-04-05T06:19:43Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 16231
+- when: 2024-04-05T07:04:48Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Refresh seed data for demo organization with better error codes
-- checksum: e43b8413432cf09ddb6971731eae3c76d02a3482b4b56848c1151c4fcaed25cf
+- kind: feat
+- message: Add Kanban column configuration per project
+- checksum: 0ef202e7103e5d0741bafce88ba9c5fedaf56568ab539efd833307e740ec6e64
