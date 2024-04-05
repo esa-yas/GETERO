@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16226 / 37897
+Progress: 16227 / 37897
 
-- `2024-04-03T20:05:37Z` — **Riley Brooks**: Fix leave balance double-decrement after incident review
 - `2024-04-03T20:47:13Z` — **Priya Nair**: Add file attachment metadata model
 - `2024-04-03T21:14:20Z` — **Hannah Lind**: feat: Add lesson progress tracking across packages
 - `2024-04-03T21:28:17Z` — **Amira Hassan**: feat: Add lead capture and qualification workflow for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 16226 / 37897
 - `2024-04-04T23:22:31Z` — **Hannah Lind**: feat: Add instructor dashboard aggregate queries after incident review
 - `2024-04-05T00:43:18Z` — **Riley Brooks**: Split HR module into attendance and leave services across packages
 - `2024-04-05T03:38:00Z` — **Jonah Blake**: docs: Document CRM pipeline stage contracts behind feature flag
+- `2024-04-05T03:58:15Z` — **Hannah Lind**: feat: Add milestone tracking for projects with better error codes
