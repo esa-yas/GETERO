@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16243 / 37897
+Progress: 16244 / 37897
 
-- `2024-04-04T10:30:17Z` — **Grace Osei**: feat: Add learning path composition
 - `2024-04-04T11:58:06Z` — **Priya Nair**: fix: Fix file upload MIME allowlist bypass after incident review
 - `2024-04-04T12:21:23Z` — **Elena Rossi**: Add Kanban column configuration per project for multi-tenant path
 - `2024-04-04T12:38:35Z` — **Elena Rossi**: refactor: Extract project permission checks shared helper with better error codes
@@ -44,3 +43,4 @@ Progress: 16243 / 37897
 - `2024-04-05T09:30:18Z` — **Leo Petrov**: Add performance review cycle entities with better error codes
 - `2024-04-05T09:36:05Z` — **Ava Chen**: Fix file upload MIME allowlist bypass for multi-tenant path
 - `2024-04-05T09:46:37Z` — **Elena Rossi**: fix: Fix leave balance double-decrement
+- `2024-04-05T09:54:30Z` — **Elena Rossi**: refactor: Normalize list DTO mappers across modules for multi-tenant path
