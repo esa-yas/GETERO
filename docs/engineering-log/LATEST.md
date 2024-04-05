@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16246
-- when: 2024-04-05T09:57:49Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 16247
+- when: 2024-04-05T10:48:32Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Update API docs for project time entries after incident review
-- checksum: 48ee1266775c1afe9210cf4fe56f270fa70051b5738a12528505c09e1e533942
+- kind: test
+- message: test: Add project kanban move regression tests
+- checksum: 3f7ed8d721d9e0b7a29d8ace2788ce4271cec5daa4dfb69767c532e4ba60a59d
