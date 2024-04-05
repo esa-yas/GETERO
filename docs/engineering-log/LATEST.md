@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16241
-- when: 2024-04-05T09:30:18Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 16242
+- when: 2024-04-05T09:36:05Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: feat
-- message: Add performance review cycle entities with better error codes
-- checksum: dd9271b44885bb39bc2cfd9f6b235999779d71b9db0556e0cc59d8ab364e5f0b
+- kind: fix
+- message: Fix file upload MIME allowlist bypass for multi-tenant path
+- checksum: 27fef09908f1021f228ab61a9a76948784de319541da8998df82fc45e105d60e
