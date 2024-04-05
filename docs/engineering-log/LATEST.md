@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16239
-- when: 2024-04-05T09:22:16Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 16240
+- when: 2024-04-05T09:26:02Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add course enrollment integration coverage (#8239)
-- checksum: e7a10978a8854db2ff733c349c130ec330c14b4d533c8629463e89aec0e02646
+- kind: feat
+- message: feat: Add sprint planning entities (#8240)
+- checksum: 26bc602dfb156d3d4e481d299bbb9135cd594b9e4307f79ea7d1da6312ebc77d
