@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16254
-- when: 2024-04-05T14:31:48Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 16255
+- when: 2024-04-05T15:05:28Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: perf
-- message: Improve database indexing strategy for CRM in API gateway
-- checksum: 287e4a4efc09fdc9999626fe5a5571d332fc2755d3b12760348692afa8654ade
+- kind: fix
+- message: fix: Fix soft-deleted customers appearing in search
+- checksum: 779d24f4bfcf76840582f2c262732d89426e2f3368d0a38ad55ba99f1c1c8f3a

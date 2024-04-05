@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16254 / 37897
+Progress: 16255 / 37897
 
-- `2024-04-04T16:58:33Z` — **Riley Brooks**: Audit log permission grant/revoke events
 - `2024-04-04T17:07:52Z` — **Riley Brooks**: fix: Fix attendance timezone boundary for multi-tenant path
 - `2024-04-04T17:55:49Z` — **Hannah Lind**: test: Add leave approval workflow tests after incident review
 - `2024-04-04T17:57:03Z` — **Ava Chen**: refactor: Extract project permission checks shared helper (#8218)
@@ -44,3 +43,4 @@ Progress: 16254 / 37897
 - `2024-04-05T13:16:42Z` — **Ava Chen**: Add certificate issuance records (#8252)
 - `2024-04-05T14:28:57Z` — **Ava Chen**: fix: Fix WebSocket reconnect storm on mobile networks
 - `2024-04-05T14:31:48Z` — **Diego Alvarez**: Improve database indexing strategy for CRM in API gateway
+- `2024-04-05T15:05:28Z` — **Riley Brooks**: fix: Fix soft-deleted customers appearing in search
