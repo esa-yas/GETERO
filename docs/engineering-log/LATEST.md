@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16258
-- when: 2024-04-05T15:58:03Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 16259
+- when: 2024-04-05T15:58:37Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
 - kind: feat
-- message: Add attendance clock-in/out endpoints for multi-tenant path
-- checksum: 45f081bd783ebeb83361d255a2d187a6a3c7c650d789b38fae11cd1642796b07
+- message: Add webhook endpoint registration (#8259)
+- checksum: 9b74217f7364778d2da4f51144e4f173489f14fbcb5e5bd60193a86623979d35
