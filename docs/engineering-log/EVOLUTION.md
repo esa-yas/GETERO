@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16257 / 37897
+Progress: 16258 / 37897
 
-- `2024-04-04T17:57:03Z` — **Ava Chen**: refactor: Extract project permission checks shared helper (#8218)
 - `2024-04-04T18:08:39Z` — **Theo Martin**: chore: Refresh seed data for demo organization
 - `2024-04-04T18:41:53Z` — **Sofia Park**: refactor: Normalize list DTO mappers across modules
 - `2024-04-04T18:59:21Z` — **Jonah Blake**: Optimize customer search query performance across packages
@@ -44,3 +43,4 @@ Progress: 16257 / 37897
 - `2024-04-05T15:05:28Z` — **Riley Brooks**: fix: Fix soft-deleted customers appearing in search
 - `2024-04-05T15:17:34Z` — **Priya Nair**: refactor: Simplify LMS progress calculation pipeline in API gateway
 - `2024-04-05T15:22:45Z` — **Priya Nair**: feat: Add exam and question bank models
+- `2024-04-05T15:58:03Z` — **Marcus Webb**: Add attendance clock-in/out endpoints for multi-tenant path

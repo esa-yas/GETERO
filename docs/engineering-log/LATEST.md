@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16257
-- when: 2024-04-05T15:22:45Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 16258
+- when: 2024-04-05T15:58:03Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add exam and question bank models
-- checksum: 67cab1906aa5ae079750a45f98f883e84d165387facd4b544179403ca17bcc37
+- message: Add attendance clock-in/out endpoints for multi-tenant path
+- checksum: 45f081bd783ebeb83361d255a2d187a6a3c7c650d789b38fae11cd1642796b07
