@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16264
-- when: 2024-04-05T18:18:18Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 16265
+- when: 2024-04-05T19:47:18Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add project and task domain models for multi-tenant path
-- checksum: d29b8fe0a0b4cfc98b32cb9f96a36e37348f8753ba15801188096ea5cddab2fb
+- kind: fix
+- message: fix: Fix attendance timezone boundary
+- checksum: ff05f50792703b2c370e3550f6664d6cb8b574fc7ceb5758c70fbd2cf270ee0c
