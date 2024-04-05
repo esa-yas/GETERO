@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16248
-- when: 2024-04-05T10:55:09Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 16249
+- when: 2024-04-05T12:42:30Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix file upload MIME allowlist bypass
-- checksum: ca0b1aa98b812da209ec941ab0180de6db4c1faf8f016fdf861d73a2154ca4ea
+- kind: chore
+- message: chore: Align ESLint rules across packages with better error codes
+- checksum: 84cf5a10bacc15850c84c39dfbd1cb4d8291ad9ae647d5185b992f76b40200cd

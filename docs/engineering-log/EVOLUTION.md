@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16248 / 37897
+Progress: 16249 / 37897
 
-- `2024-04-04T15:01:18Z` — **Priya Nair**: Split HR module into attendance and leave services across packages
 - `2024-04-04T15:07:07Z` — **Kai Nakamura**: chore: Upgrade Prisma and regenerate client (#8210)
 - `2024-04-04T15:24:31Z` — **Diego Alvarez**: refactor: Refactor CRM repositories for tenant scoping
 - `2024-04-04T15:48:53Z` — **Sofia Park**: Add integration tests for lead conversion after incident review
@@ -44,3 +43,4 @@ Progress: 16248 / 37897
 - `2024-04-05T09:57:49Z` — **Marcus Webb**: docs: Update API docs for project time entries after incident review
 - `2024-04-05T10:48:32Z` — **Kai Nakamura**: test: Add project kanban move regression tests
 - `2024-04-05T10:55:09Z` — **Grace Osei**: fix: Fix file upload MIME allowlist bypass
+- `2024-04-05T12:42:30Z` — **Elena Rossi**: chore: Align ESLint rules across packages with better error codes
