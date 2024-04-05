@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16252
-- when: 2024-04-05T13:16:42Z
+- commit_index: 16253
+- when: 2024-04-05T14:28:57Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: feat
-- message: Add certificate issuance records (#8252)
-- checksum: 942f6a5cfdf0f02759d8a7fb57829e10fb5fb39c3493260e8e2c96b2992010b3
+- kind: fix
+- message: fix: Fix WebSocket reconnect storm on mobile networks
+- checksum: 0b8d56671ab498f464fd091c76ca49ed672bd4861a799ab8f43a740b7436ce82
