@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16247 / 37897
+Progress: 16248 / 37897
 
-- `2024-04-04T14:25:05Z` — **Jonah Blake**: feat: Add CRM customer profile model (#8208)
 - `2024-04-04T15:01:18Z` — **Priya Nair**: Split HR module into attendance and leave services across packages
 - `2024-04-04T15:07:07Z` — **Kai Nakamura**: chore: Upgrade Prisma and regenerate client (#8210)
 - `2024-04-04T15:24:31Z` — **Diego Alvarez**: refactor: Refactor CRM repositories for tenant scoping
@@ -44,3 +43,4 @@ Progress: 16247 / 37897
 - `2024-04-05T09:57:09Z` — **Elena Rossi**: Add task comments and mentions for multi-tenant path
 - `2024-04-05T09:57:49Z` — **Marcus Webb**: docs: Update API docs for project time entries after incident review
 - `2024-04-05T10:48:32Z` — **Kai Nakamura**: test: Add project kanban move regression tests
+- `2024-04-05T10:55:09Z` — **Grace Osei**: fix: Fix file upload MIME allowlist bypass
