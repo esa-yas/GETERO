@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16235
-- when: 2024-04-05T08:49:51Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 16236
+- when: 2024-04-05T09:03:06Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix race condition in notification queue for multi-tenant path
-- checksum: 3254b1674594b719e6a01640f93d1e69ac5f6ea517028a8bc865e8b69cc8e5fa
+- kind: feat
+- message: feat: Add opportunity amount forecasting fields behind feature flag
+- checksum: f8ca31faecf60b8eee850b7d76600f29e7485004358dcd0d3197b4bf7ebbeff8

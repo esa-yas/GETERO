@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16235 / 37897
+Progress: 16236 / 37897
 
-- `2024-04-04T07:27:33Z` — **Theo Martin**: test: Add integration tests for lead conversion
 - `2024-04-04T07:59:27Z` — **Kai Nakamura**: Fix pipeline stage reorder off-by-one across packages
 - `2024-04-04T08:55:33Z` — **Leo Petrov**: refactor: Extract project permission checks shared helper in API gateway
 - `2024-04-04T09:08:31Z` — **Leo Petrov**: Add signed URL pattern for file downloads
@@ -44,3 +43,4 @@ Progress: 16235 / 37897
 - `2024-04-05T08:42:11Z` — **Theo Martin**: security: Audit log permission grant/revoke events after incident review
 - `2024-04-05T08:47:34Z` — **Sofia Park**: refactor: Normalize list DTO mappers across modules
 - `2024-04-05T08:49:51Z` — **Elena Rossi**: fix: Fix race condition in notification queue for multi-tenant path
+- `2024-04-05T09:03:06Z` — **Riley Brooks**: feat: Add opportunity amount forecasting fields behind feature flag
