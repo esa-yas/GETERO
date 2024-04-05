@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16251
-- when: 2024-04-05T13:12:37Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 16252
+- when: 2024-04-05T13:16:42Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add contract validation schema tests
-- checksum: a94ee699432ce4f30915414cd73f0dc2581407a18808124a165c76875275fc43
+- kind: feat
+- message: Add certificate issuance records (#8252)
+- checksum: 942f6a5cfdf0f02759d8a7fb57829e10fb5fb39c3493260e8e2c96b2992010b3
