@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16249
-- when: 2024-04-05T12:42:30Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 16250
+- when: 2024-04-05T12:45:09Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Align ESLint rules across packages with better error codes
-- checksum: 84cf5a10bacc15850c84c39dfbd1cb4d8291ad9ae647d5185b992f76b40200cd
+- kind: perf
+- message: Improve database indexing strategy for CRM
+- checksum: d3b498e7de2bcf38fa6075ffdefd2e55e4750d3621819f5e8d1a67bf8b6b37e8
