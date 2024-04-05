@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16225
-- when: 2024-04-05T00:43:18Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 16226
+- when: 2024-04-05T03:38:00Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: refactor
-- message: Split HR module into attendance and leave services across packages
-- checksum: 01a0f11bf35263ff967c41036a7fbf6756882142483d2f080ae86f8c80c07b28
+- kind: docs
+- message: docs: Document CRM pipeline stage contracts behind feature flag
+- checksum: ca62989337df4b30db0edf5472cf6a9506c0b3afb33fe3b6125f1a92c897304a
