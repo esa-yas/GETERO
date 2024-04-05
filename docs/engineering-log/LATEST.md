@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16234
-- when: 2024-04-05T08:47:34Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 16235
+- when: 2024-04-05T08:49:51Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Normalize list DTO mappers across modules
-- checksum: 1bb5375735b6d9a78a8590fe37d974ad76318aea7d70834583498f22d2b4c63d
+- kind: fix
+- message: fix: Fix race condition in notification queue for multi-tenant path
+- checksum: 3254b1674594b719e6a01640f93d1e69ac5f6ea517028a8bc865e8b69cc8e5fa
