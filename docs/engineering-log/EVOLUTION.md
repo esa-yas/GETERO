@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16270 / 37897
+Progress: 16271 / 37897
 
-- `2024-04-05T07:04:48Z` — **Ava Chen**: Add Kanban column configuration per project
 - `2024-04-05T07:56:10Z` — **Diego Alvarez**: Validate webhook secret length requirements
 - `2024-04-05T08:42:11Z` — **Theo Martin**: security: Audit log permission grant/revoke events after incident review
 - `2024-04-05T08:47:34Z` — **Sofia Park**: refactor: Normalize list DTO mappers across modules
@@ -44,3 +43,4 @@ Progress: 16270 / 37897
 - `2024-04-05T20:59:11Z` — **Sofia Park**: fix: Fix task assignee unique constraint clash (#8268)
 - `2024-04-05T23:01:52Z` — **Sofia Park**: test: Expand CRM customer search unit tests behind feature flag
 - `2024-04-06T07:40:47Z` — **Elena Rossi**: Refresh seed data for demo organization
+- `2024-04-06T12:28:52Z` — **Amira Hassan**: docs: Expand roadmap for education module epics (#8271)
