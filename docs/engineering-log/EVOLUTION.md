@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16275 / 37897
+Progress: 16276 / 37897
 
-- `2024-04-05T09:03:06Z` — **Riley Brooks**: feat: Add opportunity amount forecasting fields behind feature flag
 - `2024-04-05T09:14:58Z` — **Grace Osei**: Add employee goals and check-ins after incident review
 - `2024-04-05T09:21:54Z` — **Grace Osei**: feat: Add lesson progress tracking with better error codes
 - `2024-04-05T09:22:16Z` — **Leo Petrov**: test: Add course enrollment integration coverage (#8239)
@@ -44,3 +43,4 @@ Progress: 16275 / 37897
 - `2024-04-07T03:40:48Z` — **Diego Alvarez**: Add attendance clock-in/out endpoints for multi-tenant path
 - `2024-04-07T05:22:03Z` — **Ava Chen**: test: Expand CRM customer search unit tests
 - `2024-04-07T09:36:45Z` — **Jonah Blake**: fix: Fix race condition in notification queue
+- `2024-04-07T10:20:57Z` — **Diego Alvarez**: Document LMS certificate generation rules across packages

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16275
-- when: 2024-04-07T09:36:45Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 16276
+- when: 2024-04-07T10:20:57Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix race condition in notification queue
-- checksum: d5b34ad6c8d53211275e36da0b2aabe03477a1a077d860333f4dd8a018304b28
+- kind: docs
+- message: Document LMS certificate generation rules across packages
+- checksum: 8afa8f643d5d98c8c81b72d30f040027b6b55e5a88db46ff47fe0f94f8f7818f
