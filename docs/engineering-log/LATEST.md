@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16280
-- when: 2024-04-08T07:10:23Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 16281
+- when: 2024-04-08T07:42:22Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix CRM search pagination total count for multi-tenant path
-- checksum: b1452e0151ec9a376467f6116d6dfb8eddae52ac20bf2a588050adb345bac873
+- kind: feat
+- message: feat: Add API key management for integrations for multi-tenant path
+- checksum: 19844b32d63bd60b0d4c87b1bb2a09b0083b344f7d9dd33463bfefaef861c6ce
