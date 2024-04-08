@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16296
-- when: 2024-04-08T18:38:51Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 16297
+- when: 2024-04-08T21:35:09Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: chore
-- message: Refresh seed data for demo organization behind feature flag
-- checksum: de35ed0b832aedf0e983a4cb7bc85658ff7f80fa630d96ab51b3e1dd56c33b36
+- kind: feat
+- message: feat: Add sales pipeline and stage transitions
+- checksum: d3d0d8f61a480a411a0a8cdb1aa9e7bdb0eb1676e318fedbb5b36067279fbee2

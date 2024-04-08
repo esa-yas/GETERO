@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16296 / 37897
+Progress: 16297 / 37897
 
-- `2024-04-05T15:22:45Z` — **Priya Nair**: feat: Add exam and question bank models
 - `2024-04-05T15:58:03Z` — **Marcus Webb**: Add attendance clock-in/out endpoints for multi-tenant path
 - `2024-04-05T15:58:37Z` — **Hannah Lind**: Add webhook endpoint registration (#8259)
 - `2024-04-05T16:10:49Z` — **Marcus Webb**: Add signed URL pattern for file downloads
@@ -44,3 +43,4 @@ Progress: 16296 / 37897
 - `2024-04-08T15:49:07Z` — **Riley Brooks**: fix: Fix sprint date validation when overlapping in API gateway
 - `2024-04-08T17:03:04Z` — **Theo Martin**: Fix exam attempt score rounding
 - `2024-04-08T18:38:51Z` — **Amira Hassan**: Refresh seed data for demo organization behind feature flag
+- `2024-04-08T21:35:09Z` — **Theo Martin**: feat: Add sales pipeline and stage transitions
