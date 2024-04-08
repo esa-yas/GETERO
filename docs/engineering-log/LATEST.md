@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16283
-- when: 2024-04-08T08:27:08Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 16284
+- when: 2024-04-08T09:16:03Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Simplify LMS progress calculation pipeline
-- checksum: c3b2bdf353f007812db0ea0745f7f477414f12d579c084f6e1e402c96431cb47
+- kind: test
+- message: test: Add leave approval workflow tests (#8284)
+- checksum: d2a0e067ecbae66b83cad14c9dce57303625b618a3f5da6bc66bc49ef66e9b68
