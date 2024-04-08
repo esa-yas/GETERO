@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16286 / 37897
+Progress: 16287 / 37897
 
-- `2024-04-05T10:48:32Z` — **Kai Nakamura**: test: Add project kanban move regression tests
 - `2024-04-05T10:55:09Z` — **Grace Osei**: fix: Fix file upload MIME allowlist bypass
 - `2024-04-05T12:42:30Z` — **Elena Rossi**: chore: Align ESLint rules across packages with better error codes
 - `2024-04-05T12:45:09Z` — **Priya Nair**: Improve database indexing strategy for CRM
@@ -44,3 +43,4 @@ Progress: 16286 / 37897
 - `2024-04-08T09:16:03Z` — **Kai Nakamura**: test: Add leave approval workflow tests (#8284)
 - `2024-04-08T10:12:16Z` — **Grace Osei**: security: Validate webhook secret length requirements with better error codes
 - `2024-04-08T10:22:02Z` — **Amira Hassan**: fix: Fix pipeline stage reorder off-by-one behind feature flag
+- `2024-04-08T11:09:20Z` — **Marcus Webb**: test: Expand CRM customer search unit tests behind feature flag
