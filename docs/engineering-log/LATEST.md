@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16281
-- when: 2024-04-08T07:42:22Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 16282
+- when: 2024-04-08T08:23:52Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add API key management for integrations for multi-tenant path
-- checksum: 19844b32d63bd60b0d4c87b1bb2a09b0083b344f7d9dd33463bfefaef861c6ce
+- kind: fix
+- message: Fix sprint date validation when overlapping behind feature flag
+- checksum: 85b178e935038419167e5e551ff18a3402262d5a387a54759033191e37af3bf8
