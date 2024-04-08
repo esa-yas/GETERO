@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16290
-- when: 2024-04-08T11:46:18Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 16291
+- when: 2024-04-08T12:43:45Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add Kanban column configuration per project after incident review
-- checksum: 937f530bbcacca2fa1a63d24393ee3104ca3816ba1c57cd2b0b0bed351b75696
+- kind: test
+- message: Add integration tests for lead conversion (#8291)
+- checksum: fce175f85cea36db0a25ea4890dba204bfa92d0de4bd8fa01bba530414786205
