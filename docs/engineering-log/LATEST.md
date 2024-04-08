@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16282
-- when: 2024-04-08T08:23:52Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 16283
+- when: 2024-04-08T08:27:08Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix sprint date validation when overlapping behind feature flag
-- checksum: 85b178e935038419167e5e551ff18a3402262d5a387a54759033191e37af3bf8
+- kind: refactor
+- message: refactor: Simplify LMS progress calculation pipeline
+- checksum: c3b2bdf353f007812db0ea0745f7f477414f12d579c084f6e1e402c96431cb47
