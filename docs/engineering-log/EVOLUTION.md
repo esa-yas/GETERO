@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16294 / 37897
+Progress: 16295 / 37897
 
-- `2024-04-05T15:05:28Z` — **Riley Brooks**: fix: Fix soft-deleted customers appearing in search
 - `2024-04-05T15:17:34Z` — **Priya Nair**: refactor: Simplify LMS progress calculation pipeline in API gateway
 - `2024-04-05T15:22:45Z` — **Priya Nair**: feat: Add exam and question bank models
 - `2024-04-05T15:58:03Z` — **Marcus Webb**: Add attendance clock-in/out endpoints for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 16294 / 37897
 - `2024-04-08T13:04:16Z` — **Marcus Webb**: security: Add signed URL pattern for file downloads across packages
 - `2024-04-08T14:23:33Z` — **Jonah Blake**: security: Restrict role assignment to org admins in API gateway
 - `2024-04-08T15:49:07Z` — **Riley Brooks**: fix: Fix sprint date validation when overlapping in API gateway
+- `2024-04-08T17:03:04Z` — **Theo Martin**: Fix exam attempt score rounding

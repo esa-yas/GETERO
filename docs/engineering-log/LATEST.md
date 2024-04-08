@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16294
-- when: 2024-04-08T15:49:07Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 16295
+- when: 2024-04-08T17:03:04Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
 - kind: fix
-- message: fix: Fix sprint date validation when overlapping in API gateway
-- checksum: 13a01059574b0c280379038663a16b4ef251d65f5f27f0d1ef908759bc8269ba
+- message: Fix exam attempt score rounding
+- checksum: cc3c1fa181c49d36d4e049fc880e2a693826c87fb3e3ff7beb04569e314d24c6
