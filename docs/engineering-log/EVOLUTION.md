@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16289 / 37897
+Progress: 16290 / 37897
 
-- `2024-04-05T12:45:09Z` — **Priya Nair**: Improve database indexing strategy for CRM
 - `2024-04-05T13:12:37Z` — **Riley Brooks**: test: Add contract validation schema tests
 - `2024-04-05T13:16:42Z` — **Ava Chen**: Add certificate issuance records (#8252)
 - `2024-04-05T14:28:57Z` — **Ava Chen**: fix: Fix WebSocket reconnect storm on mobile networks
@@ -44,3 +43,4 @@ Progress: 16289 / 37897
 - `2024-04-08T11:09:20Z` — **Marcus Webb**: test: Expand CRM customer search unit tests behind feature flag
 - `2024-04-08T11:12:30Z` — **Grace Osei**: feat: Add lead capture and qualification workflow with better error codes
 - `2024-04-08T11:17:24Z` — **Kai Nakamura**: Restrict role assignment to org admins for multi-tenant path
+- `2024-04-08T11:46:18Z` — **Sofia Park**: feat: Add Kanban column configuration per project after incident review
