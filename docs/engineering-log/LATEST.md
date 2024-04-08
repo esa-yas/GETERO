@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16295
-- when: 2024-04-08T17:03:04Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 16296
+- when: 2024-04-08T18:38:51Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix exam attempt score rounding
-- checksum: cc3c1fa181c49d36d4e049fc880e2a693826c87fb3e3ff7beb04569e314d24c6
+- kind: chore
+- message: Refresh seed data for demo organization behind feature flag
+- checksum: de35ed0b832aedf0e983a4cb7bc85658ff7f80fa630d96ab51b3e1dd56c33b36
