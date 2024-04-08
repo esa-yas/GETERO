@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16291
-- when: 2024-04-08T12:43:45Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 16292
+- when: 2024-04-08T13:04:16Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: test
-- message: Add integration tests for lead conversion (#8291)
-- checksum: fce175f85cea36db0a25ea4890dba204bfa92d0de4bd8fa01bba530414786205
+- kind: security
+- message: security: Add signed URL pattern for file downloads across packages
+- checksum: 5a064386ed613d9c0ae21ea4c569ca62f85d36798466a79becbf9503b9a0e0b6
