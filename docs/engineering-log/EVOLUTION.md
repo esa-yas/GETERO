@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16293 / 37897
+Progress: 16294 / 37897
 
-- `2024-04-05T14:31:48Z` — **Diego Alvarez**: Improve database indexing strategy for CRM in API gateway
 - `2024-04-05T15:05:28Z` — **Riley Brooks**: fix: Fix soft-deleted customers appearing in search
 - `2024-04-05T15:17:34Z` — **Priya Nair**: refactor: Simplify LMS progress calculation pipeline in API gateway
 - `2024-04-05T15:22:45Z` — **Priya Nair**: feat: Add exam and question bank models
@@ -44,3 +43,4 @@ Progress: 16293 / 37897
 - `2024-04-08T12:43:45Z` — **Kai Nakamura**: Add integration tests for lead conversion (#8291)
 - `2024-04-08T13:04:16Z` — **Marcus Webb**: security: Add signed URL pattern for file downloads across packages
 - `2024-04-08T14:23:33Z` — **Jonah Blake**: security: Restrict role assignment to org admins in API gateway
+- `2024-04-08T15:49:07Z` — **Riley Brooks**: fix: Fix sprint date validation when overlapping in API gateway
