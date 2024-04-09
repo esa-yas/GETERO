@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16321
-- when: 2024-04-09T16:32:06Z
+- commit_index: 16322
+- when: 2024-04-09T16:49:01Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add skills taxonomy and employee skills
-- checksum: 9623dd755b996922091b7a94e958d57fa377528df9746809f072dbae2c0a77fa
+- kind: test
+- message: Add course enrollment integration coverage across packages
+- checksum: 19326bb85f8e2d6724f8bb6a690c769c011520adc4a4df04a9eddbf2f0cd9971
