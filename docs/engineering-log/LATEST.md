@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16300
-- when: 2024-04-09T09:19:28Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 16301
+- when: 2024-04-09T09:22:29Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Refresh seed data for demo organization
-- checksum: c070e939a10749b6e11edbf95d9a631e930c57a16babb4e0d68086a3d961548a
+- kind: fix
+- message: Fix course enrollment capacity race for multi-tenant path
+- checksum: 2370972f8099dfa01589e11d999000e736445a286a5ddbf8b5f956d0da815cb1

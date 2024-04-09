@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16300 / 37897
+Progress: 16301 / 37897
 
-- `2024-04-05T16:29:42Z` — **Kai Nakamura**: test: Add course enrollment integration coverage with better error codes
 - `2024-04-05T16:36:11Z` — **Elena Rossi**: fix: Fix WebSocket reconnect storm on mobile networks (#8262)
 - `2024-04-05T16:59:41Z` — **Riley Brooks**: Add employment contract storage model (#8263)
 - `2024-04-05T18:18:18Z` — **Ava Chen**: feat: Add project and task domain models for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 16300 / 37897
 - `2024-04-09T03:37:55Z` — **Elena Rossi**: test: Add leave approval workflow tests with better error codes
 - `2024-04-09T07:07:36Z` — **Elena Rossi**: Upgrade Prisma and regenerate client (#8299)
 - `2024-04-09T09:19:28Z` — **Diego Alvarez**: chore: Refresh seed data for demo organization
+- `2024-04-09T09:22:29Z` — **Amira Hassan**: Fix course enrollment capacity race for multi-tenant path
