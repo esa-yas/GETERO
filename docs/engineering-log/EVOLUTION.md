@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16312 / 37897
+Progress: 16313 / 37897
 
-- `2024-04-07T03:40:48Z` — **Diego Alvarez**: Add attendance clock-in/out endpoints for multi-tenant path
 - `2024-04-07T05:22:03Z` — **Ava Chen**: test: Expand CRM customer search unit tests
 - `2024-04-07T09:36:45Z` — **Jonah Blake**: fix: Fix race condition in notification queue
 - `2024-04-07T10:20:57Z` — **Diego Alvarez**: Document LMS certificate generation rules across packages
@@ -44,3 +43,4 @@ Progress: 16312 / 37897
 - `2024-04-09T12:11:36Z` — **Kai Nakamura**: Split HR module into attendance and leave services across packages
 - `2024-04-09T12:14:22Z` — **Noah Okonkwo**: Normalize list DTO mappers across modules for multi-tenant path
 - `2024-04-09T12:39:37Z` — **Amira Hassan**: Add covering indexes for task board queries in API gateway
+- `2024-04-09T12:43:05Z` — **Sofia Park**: Fix soft-deleted customers appearing in search

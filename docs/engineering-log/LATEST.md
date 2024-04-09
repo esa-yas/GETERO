@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16312
-- when: 2024-04-09T12:39:37Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 16313
+- when: 2024-04-09T12:43:05Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: perf
-- message: Add covering indexes for task board queries in API gateway
-- checksum: d6ab62f6a30c33861f5489a9df91bd910c64750822c79eac75a0b6effd63aef1
+- kind: fix
+- message: Fix soft-deleted customers appearing in search
+- checksum: b28c3e9f01bd3b0941338a930a73994e2fa77a117be6fa64b18cbe10d4bd6b25
