@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16302 / 37897
+Progress: 16303 / 37897
 
-- `2024-04-05T16:59:41Z` — **Riley Brooks**: Add employment contract storage model (#8263)
 - `2024-04-05T18:18:18Z` — **Ava Chen**: feat: Add project and task domain models for multi-tenant path
 - `2024-04-05T19:47:18Z` — **Elena Rossi**: fix: Fix attendance timezone boundary
 - `2024-04-05T20:09:40Z` — **Elena Rossi**: Add employee profile linked to users behind feature flag
@@ -44,3 +43,4 @@ Progress: 16302 / 37897
 - `2024-04-09T09:19:28Z` — **Diego Alvarez**: chore: Refresh seed data for demo organization
 - `2024-04-09T09:22:29Z` — **Amira Hassan**: Fix course enrollment capacity race for multi-tenant path
 - `2024-04-09T10:22:20Z` — **Priya Nair**: feat: Add attendance clock-in/out endpoints for multi-tenant path
+- `2024-04-09T10:27:09Z` — **Kai Nakamura**: Add HR leave policy configuration guide

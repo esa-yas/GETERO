@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16302
-- when: 2024-04-09T10:22:20Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 16303
+- when: 2024-04-09T10:27:09Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add attendance clock-in/out endpoints for multi-tenant path
-- checksum: 7bbac9656f85f71d225da3084392f5f921c10e3659a656595ebee0c600537ee0
+- kind: docs
+- message: Add HR leave policy configuration guide
+- checksum: af1946c4ba10d0ed9b2d386fb287d7d365fa31a099dfd1b8357dc184896afcc1
