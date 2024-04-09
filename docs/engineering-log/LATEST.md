@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16304
-- when: 2024-04-09T10:27:35Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 16305
+- when: 2024-04-09T10:40:47Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix exam attempt score rounding after incident review
-- checksum: e856dcf47fb33b3a98b9e4cd2db90108db061f605c292cf07a91eb4c5875ca33
+- kind: feat
+- message: Add file attachment metadata model (#8305)
+- checksum: 7d7e5416d163fc744ce95ef66716d91542317e2e1ad2e2865120bc5f43d3e003
