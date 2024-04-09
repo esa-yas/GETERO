@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16297
-- when: 2024-04-08T21:35:09Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 16298
+- when: 2024-04-09T03:37:55Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add sales pipeline and stage transitions
-- checksum: d3d0d8f61a480a411a0a8cdb1aa9e7bdb0eb1676e318fedbb5b36067279fbee2
+- kind: test
+- message: test: Add leave approval workflow tests with better error codes
+- checksum: 7a1e610f2d6259ad7c69c8ebdf5fbc6a309e9025796a6e762cbaa62230fce66a
