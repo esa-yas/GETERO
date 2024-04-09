@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16325
-- when: 2024-04-09T20:15:18Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 16326
+- when: 2024-04-09T20:39:08Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
 - kind: fix
-- message: fix: Fix leave balance double-decrement across packages
-- checksum: 59035315b3f089f7bbef2a40d65845506117fb33b0f853fe493d2e141c8038b4
+- message: fix: Fix attendance timezone boundary for multi-tenant path
+- checksum: 526d1c5541f0cfb2df6d03c6be050cc200b32d92a9c0626ab60529f5bc87cdc3
