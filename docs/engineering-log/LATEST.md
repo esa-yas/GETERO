@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16303
-- when: 2024-04-09T10:27:09Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 16304
+- when: 2024-04-09T10:27:35Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: docs
-- message: Add HR leave policy configuration guide
-- checksum: af1946c4ba10d0ed9b2d386fb287d7d365fa31a099dfd1b8357dc184896afcc1
+- kind: fix
+- message: Fix exam attempt score rounding after incident review
+- checksum: e856dcf47fb33b3a98b9e4cd2db90108db061f605c292cf07a91eb4c5875ca33
