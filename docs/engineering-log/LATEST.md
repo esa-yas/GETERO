@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16301
-- when: 2024-04-09T09:22:29Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 16302
+- when: 2024-04-09T10:22:20Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix course enrollment capacity race for multi-tenant path
-- checksum: 2370972f8099dfa01589e11d999000e736445a286a5ddbf8b5f956d0da815cb1
+- kind: feat
+- message: feat: Add attendance clock-in/out endpoints for multi-tenant path
+- checksum: 7bbac9656f85f71d225da3084392f5f921c10e3659a656595ebee0c600537ee0
