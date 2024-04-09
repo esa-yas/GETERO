@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16305
-- when: 2024-04-09T10:40:47Z
+- commit_index: 16306
+- when: 2024-04-09T10:58:01Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
 - kind: feat
-- message: Add file attachment metadata model (#8305)
-- checksum: 7d7e5416d163fc744ce95ef66716d91542317e2e1ad2e2865120bc5f43d3e003
+- message: feat: Add assignment submission flow
+- checksum: 1b20b46044f56702ff447e3fd68852d2f0a62ede72fa2780a9902cf9e949f640
