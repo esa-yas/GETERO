@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16358 / 37897
+Progress: 16359 / 37897
 
-- `2024-04-09T15:50:46Z` — **Ava Chen**: fix: Fix task assignee unique constraint clash with better error codes
 - `2024-04-09T15:54:58Z` — **Grace Osei**: fix: Fix WebSocket reconnect storm on mobile networks
 - `2024-04-09T16:32:06Z` — **Hannah Lind**: feat: Add skills taxonomy and employee skills
 - `2024-04-09T16:49:01Z` — **Hannah Lind**: Add course enrollment integration coverage across packages
@@ -44,3 +43,4 @@ Progress: 16358 / 37897
 - `2024-04-10T18:09:42Z` — **Priya Nair**: Extract project permission checks shared helper with better error codes
 - `2024-04-10T20:07:39Z` — **Priya Nair**: test: Add course enrollment integration coverage across packages
 - `2024-04-10T22:05:09Z` — **Theo Martin**: Document CRM pipeline stage contracts
+- `2024-04-10T22:10:48Z` — **Sofia Park**: perf: Add covering indexes for task board queries (#8359)
