@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16356 / 37897
+Progress: 16357 / 37897
 
-- `2024-04-09T14:59:26Z` — **Grace Osei**: Add attendance clock-in/out endpoints after incident review
 - `2024-04-09T15:21:57Z` — **Ava Chen**: fix: Fix task assignee unique constraint clash
 - `2024-04-09T15:50:46Z` — **Ava Chen**: fix: Fix task assignee unique constraint clash with better error codes
 - `2024-04-09T15:54:58Z` — **Grace Osei**: fix: Fix WebSocket reconnect storm on mobile networks
@@ -44,3 +43,4 @@ Progress: 16356 / 37897
 - `2024-04-10T17:10:11Z` — **Diego Alvarez**: Add covering indexes for task board queries across packages
 - `2024-04-10T17:31:37Z` — **Priya Nair**: Fix attendance timezone boundary in API gateway
 - `2024-04-10T18:09:42Z` — **Priya Nair**: Extract project permission checks shared helper with better error codes
+- `2024-04-10T20:07:39Z` — **Priya Nair**: test: Add course enrollment integration coverage across packages
