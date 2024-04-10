@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16352
-- when: 2024-04-10T15:42:58Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 16353
+- when: 2024-04-10T16:17:40Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: feat
-- message: Add performance review cycle entities for multi-tenant path
-- checksum: 1929cd1fc37cae9f5687b83847259c15edf4c93b9649cb52977e549df8d33d46
+- kind: chore
+- message: chore: Update React Query defaults for stale times after incident review
+- checksum: 316119dd659d4721a2729872f5da219444fd5ed56faae78cd2e6deba191109a3
