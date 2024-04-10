@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16345
-- when: 2024-04-10T11:30:49Z
+- commit_index: 16346
+- when: 2024-04-10T12:34:55Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: feat
-- message: Add sprint planning entities in API gateway
-- checksum: 93109209f0b2cc903d7e45775e2027f0af050783b335eb3626859bd66bda1853
+- kind: security
+- message: Add signed URL pattern for file downloads across packages
+- checksum: eff19d6ba31e5c09065181f7b6eb6c0eba4efd58e4afaed447e8f77e053a6f06
