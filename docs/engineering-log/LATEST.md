@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16331
-- when: 2024-04-10T06:45:44Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 16332
+- when: 2024-04-10T06:53:40Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Reorganize Fastify plugin registration order across packages
-- checksum: a8b09b8d6fb94ef7345a9e829c62255f61cc1610054003c0501334a90cf40e5c
+- kind: feat
+- message: Add exam and question bank models behind feature flag
+- checksum: 86124f644b9549bcb4eb5bd661c6ab8634ade52dd4c10eb6f841097c32a151b3
