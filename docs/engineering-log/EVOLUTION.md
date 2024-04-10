@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16335 / 37897
+Progress: 16336 / 37897
 
-- `2024-04-08T18:38:51Z` — **Amira Hassan**: Refresh seed data for demo organization behind feature flag
 - `2024-04-08T21:35:09Z` — **Theo Martin**: feat: Add sales pipeline and stage transitions
 - `2024-04-09T03:37:55Z` — **Elena Rossi**: test: Add leave approval workflow tests with better error codes
 - `2024-04-09T07:07:36Z` — **Elena Rossi**: Upgrade Prisma and regenerate client (#8299)
@@ -44,3 +43,4 @@ Progress: 16335 / 37897
 - `2024-04-10T07:08:17Z` — **Riley Brooks**: feat: Add lesson progress tracking
 - `2024-04-10T07:43:53Z` — **Grace Osei**: feat: Add employee profile linked to users for multi-tenant path
 - `2024-04-10T08:42:45Z` — **Hannah Lind**: Add skills taxonomy and employee skills behind feature flag
+- `2024-04-10T09:13:02Z` — **Amira Hassan**: chore: Refresh seed data for demo organization across packages
