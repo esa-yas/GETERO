@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16343
-- when: 2024-04-10T11:06:28Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 16344
+- when: 2024-04-10T11:17:54Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add instructor dashboard aggregate queries behind feature flag
-- checksum: bbf622fd83f77231ce7a3acf4ff0d0234f5ca8194a3a33772a4af2211b49daa4
+- kind: fix
+- message: Fix leave balance double-decrement behind feature flag
+- checksum: 655afb213ecf2124adbfee5eabe53be0d203cb2cac167a4f307bfa394e4ddbac
