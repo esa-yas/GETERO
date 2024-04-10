@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16341
-- when: 2024-04-10T10:25:36Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 16342
+- when: 2024-04-10T10:31:12Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: feat
-- message: Add time entry logging API across packages
-- checksum: 6674a1e51a5b45c5e46c0c3fbd3ee57008d2812b41e9017b380444b4e5d02df4
+- kind: chore
+- message: chore: Refresh seed data for demo organization across packages
+- checksum: f30ba74a1fea623aa58320ccba798fb868018fc089b9ef02ce48416a05860582
