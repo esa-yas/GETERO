@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16342 / 37897
+Progress: 16343 / 37897
 
-- `2024-04-09T10:27:09Z` — **Kai Nakamura**: Add HR leave policy configuration guide
 - `2024-04-09T10:27:35Z` — **Riley Brooks**: Fix exam attempt score rounding after incident review
 - `2024-04-09T10:40:47Z` — **Hannah Lind**: Add file attachment metadata model (#8305)
 - `2024-04-09T10:58:01Z` — **Hannah Lind**: feat: Add assignment submission flow
@@ -44,3 +43,4 @@ Progress: 16342 / 37897
 - `2024-04-10T10:14:41Z` — **Grace Osei**: Update React Query defaults for stale times
 - `2024-04-10T10:25:36Z` — **Hannah Lind**: Add time entry logging API across packages
 - `2024-04-10T10:31:12Z` — **Priya Nair**: chore: Refresh seed data for demo organization across packages
+- `2024-04-10T11:06:28Z` — **Kai Nakamura**: feat: Add instructor dashboard aggregate queries behind feature flag
