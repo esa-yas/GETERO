@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16357
-- when: 2024-04-10T20:07:39Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 16358
+- when: 2024-04-10T22:05:09Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add course enrollment integration coverage across packages
-- checksum: 4ac12ce202ed1689ac0f46cb3effab6519a547ae714ebb96380ff6f6e38c6b0e
+- kind: docs
+- message: Document CRM pipeline stage contracts
+- checksum: 961222986dfcb92eb5590487270202ee933affe314aa580cd1b1be88aeedc153
