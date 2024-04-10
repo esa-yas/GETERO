@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16354
-- when: 2024-04-10T17:10:11Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 16355
+- when: 2024-04-10T17:31:37Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: perf
-- message: Add covering indexes for task board queries across packages
-- checksum: 14a876e190c4a16863b1d75b93d5cc7bec6378e841524fda6f19e017b1d32ab0
+- kind: fix
+- message: Fix attendance timezone boundary in API gateway
+- checksum: 67c01326f5b02b591bdd6c64ef08a60ef32cb6755b2eb000470ac0898525084e
