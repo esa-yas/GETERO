@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16344 / 37897
+Progress: 16345 / 37897
 
-- `2024-04-09T10:40:47Z` — **Hannah Lind**: Add file attachment metadata model (#8305)
 - `2024-04-09T10:58:01Z` — **Hannah Lind**: feat: Add assignment submission flow
 - `2024-04-09T11:30:10Z` — **Grace Osei**: Update React Query defaults for stale times for multi-tenant path
 - `2024-04-09T11:34:12Z` — **Kai Nakamura**: security: Audit log permission grant/revoke events
@@ -44,3 +43,4 @@ Progress: 16344 / 37897
 - `2024-04-10T10:31:12Z` — **Priya Nair**: chore: Refresh seed data for demo organization across packages
 - `2024-04-10T11:06:28Z` — **Kai Nakamura**: feat: Add instructor dashboard aggregate queries behind feature flag
 - `2024-04-10T11:17:54Z` — **Leo Petrov**: Fix leave balance double-decrement behind feature flag
+- `2024-04-10T11:30:49Z` — **Hannah Lind**: Add sprint planning entities in API gateway

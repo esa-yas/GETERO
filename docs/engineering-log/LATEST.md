@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16344
-- when: 2024-04-10T11:17:54Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 16345
+- when: 2024-04-10T11:30:49Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix leave balance double-decrement behind feature flag
-- checksum: 655afb213ecf2124adbfee5eabe53be0d203cb2cac167a4f307bfa394e4ddbac
+- kind: feat
+- message: Add sprint planning entities in API gateway
+- checksum: 93109209f0b2cc903d7e45775e2027f0af050783b335eb3626859bd66bda1853
