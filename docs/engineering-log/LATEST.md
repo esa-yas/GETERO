@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16338
-- when: 2024-04-10T09:33:35Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 16339
+- when: 2024-04-10T10:13:33Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix race condition in notification queue across packages
-- checksum: c97ec2c3a7538067777203abdc8bdf83b61f02ae3dcf1b9237cddbdc3f066160
+- kind: chore
+- message: chore: Upgrade Prisma and regenerate client with better error codes
+- checksum: a2e52c5408fd563a38f53c700f85e11a3caff3192cb5d465ea4bad6396478837
