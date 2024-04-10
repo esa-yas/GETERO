@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16359
-- when: 2024-04-10T22:10:48Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 16360
+- when: 2024-04-10T23:06:41Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Add covering indexes for task board queries (#8359)
-- checksum: eb8215f657373f34c4397a2c025570e54d21aadb4c5858c02dd4352594784e22
+- kind: refactor
+- message: Extract project permission checks shared helper
+- checksum: 70dccb9e23386b90c67460d76ac0b984e90fc718d50ea435648747590b79481e
