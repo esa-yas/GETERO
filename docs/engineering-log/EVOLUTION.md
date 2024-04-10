@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16327 / 37897
+Progress: 16328 / 37897
 
-- `2024-04-08T11:12:30Z` — **Grace Osei**: feat: Add lead capture and qualification workflow with better error codes
 - `2024-04-08T11:17:24Z` — **Kai Nakamura**: Restrict role assignment to org admins for multi-tenant path
 - `2024-04-08T11:46:18Z` — **Sofia Park**: feat: Add Kanban column configuration per project after incident review
 - `2024-04-08T12:43:45Z` — **Kai Nakamura**: Add integration tests for lead conversion (#8291)
@@ -44,3 +43,4 @@ Progress: 16327 / 37897
 - `2024-04-09T20:15:18Z` — **Priya Nair**: fix: Fix leave balance double-decrement across packages
 - `2024-04-09T20:39:08Z` — **Marcus Webb**: fix: Fix attendance timezone boundary for multi-tenant path
 - `2024-04-09T21:21:32Z` — **Marcus Webb**: security: Enforce tenant isolation on CRM list endpoints (#8327)
+- `2024-04-10T02:13:35Z` — **Marcus Webb**: Add project kanban move regression tests after incident review
