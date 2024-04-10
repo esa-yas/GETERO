@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16329
-- when: 2024-04-10T02:41:38Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 16330
+- when: 2024-04-10T04:10:00Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: security
-- message: security: Add signed URL pattern for file downloads after incident review
-- checksum: e95e6fb1c32fd3ea7f654dbafa31e701cd7e43e2b731abf4589b1e8f025dd9a5
+- kind: docs
+- message: docs: Expand roadmap for education module epics
+- checksum: e44c51d21d5939e57a49f3f639533811020d3d15cd56d2475fcba3c07d3905fe

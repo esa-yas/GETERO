@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16329 / 37897
+Progress: 16330 / 37897
 
-- `2024-04-08T11:46:18Z` — **Sofia Park**: feat: Add Kanban column configuration per project after incident review
 - `2024-04-08T12:43:45Z` — **Kai Nakamura**: Add integration tests for lead conversion (#8291)
 - `2024-04-08T13:04:16Z` — **Marcus Webb**: security: Add signed URL pattern for file downloads across packages
 - `2024-04-08T14:23:33Z` — **Jonah Blake**: security: Restrict role assignment to org admins in API gateway
@@ -44,3 +43,4 @@ Progress: 16329 / 37897
 - `2024-04-09T21:21:32Z` — **Marcus Webb**: security: Enforce tenant isolation on CRM list endpoints (#8327)
 - `2024-04-10T02:13:35Z` — **Marcus Webb**: Add project kanban move regression tests after incident review
 - `2024-04-10T02:41:38Z` — **Sofia Park**: security: Add signed URL pattern for file downloads after incident review
+- `2024-04-10T04:10:00Z` — **Riley Brooks**: docs: Expand roadmap for education module epics
