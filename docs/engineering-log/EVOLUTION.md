@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16381 / 37897
+Progress: 16382 / 37897
 
-- `2024-04-10T10:31:12Z` — **Priya Nair**: chore: Refresh seed data for demo organization across packages
 - `2024-04-10T11:06:28Z` — **Kai Nakamura**: feat: Add instructor dashboard aggregate queries behind feature flag
 - `2024-04-10T11:17:54Z` — **Leo Petrov**: Fix leave balance double-decrement behind feature flag
 - `2024-04-10T11:30:49Z` — **Hannah Lind**: Add sprint planning entities in API gateway
@@ -44,3 +43,4 @@ Progress: 16381 / 37897
 - `2024-04-11T13:06:43Z` — **Grace Osei**: Add Kanban column configuration per project after incident review
 - `2024-04-11T13:18:17Z` — **Noah Okonkwo**: docs: Add HR leave policy configuration guide in API gateway
 - `2024-04-11T13:22:31Z` — **Elena Rossi**: refactor: Reorganize Fastify plugin registration order behind feature flag
+- `2024-04-11T14:04:15Z` — **Hannah Lind**: test: Expand CRM customer search unit tests in API gateway
