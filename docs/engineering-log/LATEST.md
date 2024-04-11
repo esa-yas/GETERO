@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16363
-- when: 2024-04-11T07:17:57Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 16364
+- when: 2024-04-11T08:26:48Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix task assignee unique constraint clash
-- checksum: 1f921c2c453953507788341872a911afc2bac3c0375069dbfd27ef9973109e51
+- kind: chore
+- message: Refresh seed data for demo organization
+- checksum: 0f4381c0d5ceae8393e77fb9bbcac6a2544a774a45b1eea9d17cb5b5a48cfa85
