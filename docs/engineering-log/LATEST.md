@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16360
-- when: 2024-04-10T23:06:41Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 16361
+- when: 2024-04-11T01:04:47Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: refactor
-- message: Extract project permission checks shared helper
-- checksum: 70dccb9e23386b90c67460d76ac0b984e90fc718d50ea435648747590b79481e
+- kind: fix
+- message: Fix leave balance double-decrement in API gateway
+- checksum: 59513cdf644d99eca6492ca4f4ca49292e5156797ad52d63a47ae48cece44267
