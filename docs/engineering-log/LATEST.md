@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16368
-- when: 2024-04-11T10:04:58Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 16369
+- when: 2024-04-11T10:20:28Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: chore
-- message: Refresh seed data for demo organization with better error codes
-- checksum: eaa64967f05c7c2b594ca55ac8de188579805207d0061962c2764fe420dd98fd
+- kind: fix
+- message: fix: Fix course enrollment capacity race for multi-tenant path
+- checksum: 8db1400dac346808f34305dbda692d749596cd26a9793c77f59c6674b5ac5839
