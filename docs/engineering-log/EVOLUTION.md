@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16369 / 37897
+Progress: 16370 / 37897
 
-- `2024-04-10T04:10:00Z` — **Riley Brooks**: docs: Expand roadmap for education module epics
 - `2024-04-10T06:45:44Z` — **Sofia Park**: refactor: Reorganize Fastify plugin registration order across packages
 - `2024-04-10T06:53:40Z` — **Amira Hassan**: Add exam and question bank models behind feature flag
 - `2024-04-10T07:08:17Z` — **Riley Brooks**: feat: Add lesson progress tracking
@@ -44,3 +43,4 @@ Progress: 16369 / 37897
 - `2024-04-11T09:29:56Z` — **Grace Osei**: Add learning path composition with better error codes
 - `2024-04-11T10:04:58Z` — **Priya Nair**: Refresh seed data for demo organization with better error codes
 - `2024-04-11T10:20:28Z` — **Marcus Webb**: fix: Fix course enrollment capacity race for multi-tenant path
+- `2024-04-11T10:21:52Z` — **Marcus Webb**: perf: Optimize customer search query performance

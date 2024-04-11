@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16369
-- when: 2024-04-11T10:20:28Z
+- commit_index: 16370
+- when: 2024-04-11T10:21:52Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix course enrollment capacity race for multi-tenant path
-- checksum: 8db1400dac346808f34305dbda692d749596cd26a9793c77f59c6674b5ac5839
+- kind: perf
+- message: perf: Optimize customer search query performance
+- checksum: 4d24b501636973cf455d3fea944b8d85ff18b24ae653dcd7a727052f58f2fefc
