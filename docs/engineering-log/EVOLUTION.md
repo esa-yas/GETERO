@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16383 / 37897
+Progress: 16384 / 37897
 
-- `2024-04-10T11:17:54Z` — **Leo Petrov**: Fix leave balance double-decrement behind feature flag
 - `2024-04-10T11:30:49Z` — **Hannah Lind**: Add sprint planning entities in API gateway
 - `2024-04-10T12:34:55Z` — **Hannah Lind**: Add signed URL pattern for file downloads across packages
 - `2024-04-10T12:56:35Z` — **Priya Nair**: Add employee profile linked to users
@@ -44,3 +43,4 @@ Progress: 16383 / 37897
 - `2024-04-11T13:22:31Z` — **Elena Rossi**: refactor: Reorganize Fastify plugin registration order behind feature flag
 - `2024-04-11T14:04:15Z` — **Hannah Lind**: test: Expand CRM customer search unit tests in API gateway
 - `2024-04-11T14:08:48Z` — **Diego Alvarez**: docs: Document LMS certificate generation rules after incident review
+- `2024-04-11T14:57:51Z` — **Ava Chen**: Simplify LMS progress calculation pipeline in API gateway
