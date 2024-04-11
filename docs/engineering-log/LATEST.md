@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16388
-- when: 2024-04-11T17:00:13Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 16389
+- when: 2024-04-11T17:16:54Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: test
-- message: Add integration tests for lead conversion
-- checksum: e800bbe389a8ab0fe822689d6d671e236207f22d70f39ce68b2ca8d14c42fa6b
+- kind: fix
+- message: Fix file upload MIME allowlist bypass after incident review
+- checksum: c86337dbe7186d23101c33057cc4800de6e35024a976d9ab373611320469f84c
