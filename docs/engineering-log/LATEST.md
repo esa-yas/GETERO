@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16386
-- when: 2024-04-11T15:53:37Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 16387
+- when: 2024-04-11T16:42:02Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: feat
-- message: Add certificate issuance records with better error codes
-- checksum: 044865608bf4f989dfa28bcffed8392714556f6fc4fb63cbb979b23d61d9ebb5
+- kind: test
+- message: Add contract validation schema tests across packages
+- checksum: b577a9d1bb54e52de03cf0e838204cdc9b323f3c5788ca333a3fb61b6201a199
