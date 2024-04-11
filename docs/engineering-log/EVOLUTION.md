@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16396 / 37897
+Progress: 16397 / 37897
 
-- `2024-04-10T20:07:39Z` — **Priya Nair**: test: Add course enrollment integration coverage across packages
 - `2024-04-10T22:05:09Z` — **Theo Martin**: Document CRM pipeline stage contracts
 - `2024-04-10T22:10:48Z` — **Sofia Park**: perf: Add covering indexes for task board queries (#8359)
 - `2024-04-10T23:06:41Z` — **Diego Alvarez**: Extract project permission checks shared helper
@@ -44,3 +43,4 @@ Progress: 16396 / 37897
 - `2024-04-11T20:21:57Z` — **Leo Petrov**: Bump Fastify and security-related plugins after incident review
 - `2024-04-11T20:35:36Z` — **Sofia Park**: Add signed URL pattern for file downloads
 - `2024-04-11T21:28:04Z` — **Amira Hassan**: Add skills taxonomy and employee skills behind feature flag
+- `2024-04-11T23:31:16Z` — **Amira Hassan**: test: Add project kanban move regression tests across packages
