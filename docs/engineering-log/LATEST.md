@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16399
-- when: 2024-04-11T23:48:39Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 16400
+- when: 2024-04-11T23:58:31Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add employment contract storage model for multi-tenant path
-- checksum: 592999e11c1ee73dca86d998986cde551e0cd7db2ee308d170e5e50bf72ae3f0
+- kind: refactor
+- message: refactor: Extract project permission checks shared helper across packages
+- checksum: 3d4a6a6875edfc9fc0fa202db2835e1610b89f9fea83d29954119952b84b7190
