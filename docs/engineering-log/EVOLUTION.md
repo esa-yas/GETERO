@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16372 / 37897
+Progress: 16373 / 37897
 
-- `2024-04-10T07:08:17Z` — **Riley Brooks**: feat: Add lesson progress tracking
 - `2024-04-10T07:43:53Z` — **Grace Osei**: feat: Add employee profile linked to users for multi-tenant path
 - `2024-04-10T08:42:45Z` — **Hannah Lind**: Add skills taxonomy and employee skills behind feature flag
 - `2024-04-10T09:13:02Z` — **Amira Hassan**: chore: Refresh seed data for demo organization across packages
@@ -44,3 +43,4 @@ Progress: 16372 / 37897
 - `2024-04-11T10:21:52Z` — **Marcus Webb**: perf: Optimize customer search query performance
 - `2024-04-11T11:12:03Z` — **Amira Hassan**: Improve database indexing strategy for CRM with better error codes
 - `2024-04-11T11:14:29Z` — **Riley Brooks**: fix: Fix WebSocket reconnect storm on mobile networks (#8372)
+- `2024-04-11T11:18:22Z` — **Grace Osei**: fix: Fix pipeline stage reorder off-by-one
