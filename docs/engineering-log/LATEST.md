@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16365
-- when: 2024-04-11T09:09:34Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 16366
+- when: 2024-04-11T09:14:06Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix CRM search pagination total count with better error codes
-- checksum: 9cc9f83b45d56a5f4d7b230eb960fee8ee8b489b846c85f808f544f49cfc0b90
+- kind: test
+- message: test: Add project kanban move regression tests behind feature flag
+- checksum: 1f388f48237eb8a9e969f24cb0182a5ee345de3cbf904a456222de5f8daf7b8a
