@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16391
-- when: 2024-04-11T18:59:15Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 16392
+- when: 2024-04-11T19:25:26Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add integration tests for lead conversion across packages
-- checksum: 331d57ac433f0c6061752ff7fafc13a3bf88e04ecdf54554d884dbb1594d9da1
+- kind: fix
+- message: fix: Fix attendance timezone boundary
+- checksum: a2d82f20b7a5f4bd7cdf9a4e954033dd9f757a05b83e6fbe4df241fdf79a45bf
