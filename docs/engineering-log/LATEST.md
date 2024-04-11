@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16392
-- when: 2024-04-11T19:25:26Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 16393
+- when: 2024-04-11T19:37:51Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix attendance timezone boundary
-- checksum: a2d82f20b7a5f4bd7cdf9a4e954033dd9f757a05b83e6fbe4df241fdf79a45bf
+- kind: feat
+- message: feat: Add employment contract storage model
+- checksum: 06f2524e18397a30296995526c5cc078a30cc163474bd0455819165b41c19825
