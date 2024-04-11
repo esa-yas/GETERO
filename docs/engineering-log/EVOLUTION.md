@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16366 / 37897
+Progress: 16367 / 37897
 
-- `2024-04-09T21:21:32Z` — **Marcus Webb**: security: Enforce tenant isolation on CRM list endpoints (#8327)
 - `2024-04-10T02:13:35Z` — **Marcus Webb**: Add project kanban move regression tests after incident review
 - `2024-04-10T02:41:38Z` — **Sofia Park**: security: Add signed URL pattern for file downloads after incident review
 - `2024-04-10T04:10:00Z` — **Riley Brooks**: docs: Expand roadmap for education module epics
@@ -44,3 +43,4 @@ Progress: 16366 / 37897
 - `2024-04-11T08:26:48Z` — **Priya Nair**: Refresh seed data for demo organization
 - `2024-04-11T09:09:34Z` — **Kai Nakamura**: Fix CRM search pagination total count with better error codes
 - `2024-04-11T09:14:06Z` — **Elena Rossi**: test: Add project kanban move regression tests behind feature flag
+- `2024-04-11T09:29:56Z` — **Grace Osei**: Add learning path composition with better error codes
