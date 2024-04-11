@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16382
-- when: 2024-04-11T14:04:15Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 16383
+- when: 2024-04-11T14:08:48Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: test
-- message: test: Expand CRM customer search unit tests in API gateway
-- checksum: ed07f5d76df520ddf852a6516f8a1406a3913d15a8186d10b12cb1775946e368
+- kind: docs
+- message: docs: Document LMS certificate generation rules after incident review
+- checksum: ab564f481729648ad4b1e6ed6f876bc1ddb7172779c3a02aa5bce1466133fcbc
