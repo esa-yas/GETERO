@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16375 / 37897
+Progress: 16376 / 37897
 
-- `2024-04-10T09:13:02Z` — **Amira Hassan**: chore: Refresh seed data for demo organization across packages
 - `2024-04-10T09:29:10Z` — **Sofia Park**: security: Add signed URL pattern for file downloads behind feature flag
 - `2024-04-10T09:33:35Z` — **Diego Alvarez**: Fix race condition in notification queue across packages
 - `2024-04-10T10:13:33Z` — **Grace Osei**: chore: Upgrade Prisma and regenerate client with better error codes
@@ -44,3 +43,4 @@ Progress: 16375 / 37897
 - `2024-04-11T11:18:22Z` — **Grace Osei**: fix: Fix pipeline stage reorder off-by-one
 - `2024-04-11T11:24:26Z` — **Grace Osei**: Fix leave balance double-decrement for multi-tenant path
 - `2024-04-11T12:29:20Z` — **Priya Nair**: feat: Add sprint planning entities for multi-tenant path
+- `2024-04-11T12:35:15Z` — **Ava Chen**: test: Add integration tests for lead conversion behind feature flag

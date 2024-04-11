@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16375
-- when: 2024-04-11T12:29:20Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 16376
+- when: 2024-04-11T12:35:15Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add sprint planning entities for multi-tenant path
-- checksum: 2f969e3f2fa98b68438dcda9c8a900bb77c57566ab3fc3382f2752c6c700dcfd
+- kind: test
+- message: test: Add integration tests for lead conversion behind feature flag
+- checksum: 337102a3dc8b3a1ece2f28b62b13167bd64eb542a4dc1d399c975f5b4bbaddfb
