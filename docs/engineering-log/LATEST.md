@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16394
-- when: 2024-04-11T20:21:57Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 16395
+- when: 2024-04-11T20:35:36Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: chore
-- message: Bump Fastify and security-related plugins after incident review
-- checksum: 4b29c49a3764aa1c18a97f4bb4de2450f572d42bc714c3fc73628ee4d986bd93
+- kind: security
+- message: Add signed URL pattern for file downloads
+- checksum: 55e921c7160b03629fede84c922077b3a71f4a8d42a70bc9fa23c17e0f955ba2
