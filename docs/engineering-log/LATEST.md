@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16387
-- when: 2024-04-11T16:42:02Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 16388
+- when: 2024-04-11T17:00:13Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
 - kind: test
-- message: Add contract validation schema tests across packages
-- checksum: b577a9d1bb54e52de03cf0e838204cdc9b323f3c5788ca333a3fb61b6201a199
+- message: Add integration tests for lead conversion
+- checksum: e800bbe389a8ab0fe822689d6d671e236207f22d70f39ce68b2ca8d14c42fa6b
