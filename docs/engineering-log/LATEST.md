@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16402
-- when: 2024-04-12T00:53:12Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 16403
+- when: 2024-04-12T01:57:35Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Refresh seed data for demo organization for multi-tenant path
-- checksum: 21661e00f98fa7fd7ebb65009f602ab6da9977021fee0f35d8feafeb18c0916d
+- kind: feat
+- message: Add customer communication history notes behind feature flag
+- checksum: 67745232b2d59d070b8168dca119b798dcfafdf19c8bf6abaf2654bfd4fd1fc6
