@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16424
-- when: 2024-04-12T15:52:15Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 16425
+- when: 2024-04-12T16:40:01Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add lead capture and qualification workflow with better error codes
-- checksum: 56c177bd1d0af3db0cfcde25314dc604c94fe2ac6171855558d10416743bdf61
+- kind: docs
+- message: Document CRM pipeline stage contracts in API gateway
+- checksum: ad5f78bb1caa9d42e818764e423d98577064adf230694f7f73e02cc29281eed2
