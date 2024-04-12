@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16417
-- when: 2024-04-12T12:52:24Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 16418
+- when: 2024-04-12T12:57:52Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix task assignee unique constraint clash
-- checksum: c596b64d1fc26432af3b9e82f8a44dc530f69ab2e135e6119ec54e42cec0ac55
+- kind: docs
+- message: Document LMS certificate generation rules with better error codes
+- checksum: 57b338581ba3c0376fa8747c95d2f26ff182628bdc561d14b41e59f272e031a4
