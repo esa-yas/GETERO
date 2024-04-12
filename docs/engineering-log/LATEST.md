@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16404
-- when: 2024-04-12T02:14:55Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 16405
+- when: 2024-04-12T03:01:45Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Update API docs for project time entries across packages
-- checksum: e75b0da948278961f1a381989c5450d0c10529dc76e34e72a4d50a4736b6484a
+- kind: feat
+- message: Add Kanban column configuration per project with better error codes
+- checksum: e855927c8c1eb9fcdb78a6f4d2c683c7de6f5d5153d18ad8e989937299a43966

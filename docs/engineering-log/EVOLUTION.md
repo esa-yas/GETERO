@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16404 / 37897
+Progress: 16405 / 37897
 
-- `2024-04-11T09:09:34Z` — **Kai Nakamura**: Fix CRM search pagination total count with better error codes
 - `2024-04-11T09:14:06Z` — **Elena Rossi**: test: Add project kanban move regression tests behind feature flag
 - `2024-04-11T09:29:56Z` — **Grace Osei**: Add learning path composition with better error codes
 - `2024-04-11T10:04:58Z` — **Priya Nair**: Refresh seed data for demo organization with better error codes
@@ -44,3 +43,4 @@ Progress: 16404 / 37897
 - `2024-04-12T00:53:12Z` — **Jonah Blake**: chore: Refresh seed data for demo organization for multi-tenant path
 - `2024-04-12T01:57:35Z` — **Hannah Lind**: Add customer communication history notes behind feature flag
 - `2024-04-12T02:14:55Z` — **Priya Nair**: docs: Update API docs for project time entries across packages
+- `2024-04-12T03:01:45Z` — **Leo Petrov**: Add Kanban column configuration per project with better error codes
