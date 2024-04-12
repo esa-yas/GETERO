@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16411 / 37897
+Progress: 16412 / 37897
 
-- `2024-04-11T11:14:29Z` — **Riley Brooks**: fix: Fix WebSocket reconnect storm on mobile networks (#8372)
 - `2024-04-11T11:18:22Z` — **Grace Osei**: fix: Fix pipeline stage reorder off-by-one
 - `2024-04-11T11:24:26Z` — **Grace Osei**: Fix leave balance double-decrement for multi-tenant path
 - `2024-04-11T12:29:20Z` — **Priya Nair**: feat: Add sprint planning entities for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 16411 / 37897
 - `2024-04-12T09:05:38Z` — **Elena Rossi**: feat: Add API key management for integrations
 - `2024-04-12T09:26:02Z` — **Elena Rossi**: feat: Add API key management for integrations
 - `2024-04-12T09:35:25Z` — **Marcus Webb**: security: Audit log permission grant/revoke events (#8411)
+- `2024-04-12T09:49:30Z` — **Marcus Webb**: fix: Fix soft-deleted customers appearing in search for multi-tenant path
