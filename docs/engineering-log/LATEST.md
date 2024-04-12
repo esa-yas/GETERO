@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16426
-- when: 2024-04-12T16:54:08Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 16427
+- when: 2024-04-12T17:43:09Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add API key management for integrations across packages
-- checksum: 22f920ad956953ed38f278db9d6e1d4ea095c9c5c2222b829a04ee644ccf17e9
+- kind: refactor
+- message: Reorganize Fastify plugin registration order
+- checksum: 08a2d8330ba12c42696e9284900cda935144fd12df43eacd180eae4c8e829f06
