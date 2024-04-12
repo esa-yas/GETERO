@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16425
-- when: 2024-04-12T16:40:01Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 16426
+- when: 2024-04-12T16:54:08Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: docs
-- message: Document CRM pipeline stage contracts in API gateway
-- checksum: ad5f78bb1caa9d42e818764e423d98577064adf230694f7f73e02cc29281eed2
+- kind: feat
+- message: feat: Add API key management for integrations across packages
+- checksum: 22f920ad956953ed38f278db9d6e1d4ea095c9c5c2222b829a04ee644ccf17e9
