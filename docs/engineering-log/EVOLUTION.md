@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16413 / 37897
+Progress: 16414 / 37897
 
-- `2024-04-11T11:24:26Z` — **Grace Osei**: Fix leave balance double-decrement for multi-tenant path
 - `2024-04-11T12:29:20Z` — **Priya Nair**: feat: Add sprint planning entities for multi-tenant path
 - `2024-04-11T12:35:15Z` — **Ava Chen**: test: Add integration tests for lead conversion behind feature flag
 - `2024-04-11T12:40:09Z` — **Riley Brooks**: Add time entry logging API (#8377)
@@ -44,3 +43,4 @@ Progress: 16413 / 37897
 - `2024-04-12T09:35:25Z` — **Marcus Webb**: security: Audit log permission grant/revoke events (#8411)
 - `2024-04-12T09:49:30Z` — **Marcus Webb**: fix: Fix soft-deleted customers appearing in search for multi-tenant path
 - `2024-04-12T10:34:17Z` — **Leo Petrov**: Reorganize Fastify plugin registration order behind feature flag
+- `2024-04-12T11:03:08Z` — **Kai Nakamura**: Optimize customer search query performance behind feature flag

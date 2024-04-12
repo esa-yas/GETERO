@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16413
-- when: 2024-04-12T10:34:17Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 16414
+- when: 2024-04-12T11:03:08Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: refactor
-- message: Reorganize Fastify plugin registration order behind feature flag
-- checksum: 0dafa97f4147b58c979ae2425cbc8157e6f2e66f6ffe804732ac9406a73e3fcd
+- kind: perf
+- message: Optimize customer search query performance behind feature flag
+- checksum: e3d21371a3a503c6ec45439a3865e00217b372e51732bbf52e348f8adfe5ac0a
