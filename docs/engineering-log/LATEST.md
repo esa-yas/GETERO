@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16400
-- when: 2024-04-11T23:58:31Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 16401
+- when: 2024-04-12T00:32:51Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Extract project permission checks shared helper across packages
-- checksum: 3d4a6a6875edfc9fc0fa202db2835e1610b89f9fea83d29954119952b84b7190
+- kind: fix
+- message: fix: Fix sprint date validation when overlapping after incident review
+- checksum: e0611d9f59eb38b59014927b6bec0d116a21141669819d0672fcc4e12c95e733

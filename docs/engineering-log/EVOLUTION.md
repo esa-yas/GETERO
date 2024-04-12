@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16400 / 37897
+Progress: 16401 / 37897
 
-- `2024-04-11T01:04:47Z` — **Amira Hassan**: Fix leave balance double-decrement in API gateway
 - `2024-04-11T05:04:41Z` — **Amira Hassan**: refactor: Reorganize Fastify plugin registration order with better error codes
 - `2024-04-11T07:17:57Z` — **Theo Martin**: fix: Fix task assignee unique constraint clash
 - `2024-04-11T08:26:48Z` — **Priya Nair**: Refresh seed data for demo organization
@@ -44,3 +43,4 @@ Progress: 16400 / 37897
 - `2024-04-11T23:48:05Z` — **Grace Osei**: refactor: Reorganize Fastify plugin registration order behind feature flag
 - `2024-04-11T23:48:39Z` — **Kai Nakamura**: feat: Add employment contract storage model for multi-tenant path
 - `2024-04-11T23:58:31Z` — **Ava Chen**: refactor: Extract project permission checks shared helper across packages
+- `2024-04-12T00:32:51Z` — **Jonah Blake**: fix: Fix sprint date validation when overlapping after incident review
