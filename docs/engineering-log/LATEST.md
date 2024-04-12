@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16412
-- when: 2024-04-12T09:49:30Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 16413
+- when: 2024-04-12T10:34:17Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix soft-deleted customers appearing in search for multi-tenant path
-- checksum: 6a95643b4549c73de537cedff977eef3ef5f03c3681cc116682b5c703d4482ee
+- kind: refactor
+- message: Reorganize Fastify plugin registration order behind feature flag
+- checksum: 0dafa97f4147b58c979ae2425cbc8157e6f2e66f6ffe804732ac9406a73e3fcd
