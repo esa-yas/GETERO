@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16410
-- when: 2024-04-12T09:26:02Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 16411
+- when: 2024-04-12T09:35:25Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add API key management for integrations
-- checksum: fa2db5d285a067d3b72e92bd69e83d888cbda7c2885febd5622fd74d81bc231c
+- kind: security
+- message: security: Audit log permission grant/revoke events (#8411)
+- checksum: fff7f9bba85a6d37c697f1d7ba2f44c7e4b40185a23ef3c702ecb872c5e47612
