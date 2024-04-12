@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16421
-- when: 2024-04-12T14:46:35Z
+- commit_index: 16422
+- when: 2024-04-12T14:51:31Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix soft-deleted customers appearing in search after incident review
-- checksum: 79059e226adb7d27192f1b80107649c0cb2a6e39f772d78b0e70f9edf9967784
+- kind: feat
+- message: feat: Add task comments and mentions for multi-tenant path
+- checksum: 9ccbc35719edca7a3ef2d4dc87ea6859f108264d870bd2d1d0f0a09a559f2017
