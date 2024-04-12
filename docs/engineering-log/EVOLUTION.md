@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16428 / 37897
+Progress: 16429 / 37897
 
-- `2024-04-11T17:16:54Z` — **Marcus Webb**: Fix file upload MIME allowlist bypass after incident review
 - `2024-04-11T18:02:57Z` — **Priya Nair**: Add customer communication history notes (#8390)
 - `2024-04-11T18:59:15Z` — **Elena Rossi**: test: Add integration tests for lead conversion across packages
 - `2024-04-11T19:25:26Z` — **Sofia Park**: fix: Fix attendance timezone boundary
@@ -44,3 +43,4 @@ Progress: 16428 / 37897
 - `2024-04-12T16:54:08Z` — **Diego Alvarez**: feat: Add API key management for integrations across packages
 - `2024-04-12T17:43:09Z` — **Grace Osei**: Reorganize Fastify plugin registration order
 - `2024-04-12T18:11:42Z` — **Sofia Park**: Document LMS certificate generation rules with better error codes
+- `2024-04-12T18:37:26Z` — **Elena Rossi**: Add leave request approval workflow
