@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16420 / 37897
+Progress: 16421 / 37897
 
-- `2024-04-11T13:22:31Z` — **Elena Rossi**: refactor: Reorganize Fastify plugin registration order behind feature flag
 - `2024-04-11T14:04:15Z` — **Hannah Lind**: test: Expand CRM customer search unit tests in API gateway
 - `2024-04-11T14:08:48Z` — **Diego Alvarez**: docs: Document LMS certificate generation rules after incident review
 - `2024-04-11T14:57:51Z` — **Ava Chen**: Simplify LMS progress calculation pipeline in API gateway
@@ -44,3 +43,4 @@ Progress: 16420 / 37897
 - `2024-04-12T12:57:52Z` — **Amira Hassan**: Document LMS certificate generation rules with better error codes
 - `2024-04-12T13:11:58Z` — **Grace Osei**: Fix file upload MIME allowlist bypass
 - `2024-04-12T13:37:30Z` — **Leo Petrov**: Enforce tenant isolation on CRM list endpoints after incident review
+- `2024-04-12T14:46:35Z` — **Elena Rossi**: fix: Fix soft-deleted customers appearing in search after incident review
