@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16407
-- when: 2024-04-12T07:20:14Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 16408
+- when: 2024-04-12T08:31:16Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: security
-- message: security: Restrict role assignment to org admins with better error codes
-- checksum: 77349079cc984395d3be9a625a71856c313c427bc2629a9b0b09448b20311397
+- kind: chore
+- message: chore: Align ESLint rules across packages for multi-tenant path
+- checksum: 51be73193af0040fb555696f10ebb7b684a6a339265d2e3768ffe024bf90ac89
