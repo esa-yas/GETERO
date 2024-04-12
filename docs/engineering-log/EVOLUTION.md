@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16406 / 37897
+Progress: 16407 / 37897
 
-- `2024-04-11T09:29:56Z` — **Grace Osei**: Add learning path composition with better error codes
 - `2024-04-11T10:04:58Z` — **Priya Nair**: Refresh seed data for demo organization with better error codes
 - `2024-04-11T10:20:28Z` — **Marcus Webb**: fix: Fix course enrollment capacity race for multi-tenant path
 - `2024-04-11T10:21:52Z` — **Marcus Webb**: perf: Optimize customer search query performance
@@ -44,3 +43,4 @@ Progress: 16406 / 37897
 - `2024-04-12T02:14:55Z` — **Priya Nair**: docs: Update API docs for project time entries across packages
 - `2024-04-12T03:01:45Z` — **Leo Petrov**: Add Kanban column configuration per project with better error codes
 - `2024-04-12T06:29:43Z` — **Riley Brooks**: test: Add course enrollment integration coverage in API gateway
+- `2024-04-12T07:20:14Z` — **Amira Hassan**: security: Restrict role assignment to org admins with better error codes
