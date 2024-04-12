@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16422 / 37897
+Progress: 16423 / 37897
 
-- `2024-04-11T14:08:48Z` — **Diego Alvarez**: docs: Document LMS certificate generation rules after incident review
 - `2024-04-11T14:57:51Z` — **Ava Chen**: Simplify LMS progress calculation pipeline in API gateway
 - `2024-04-11T15:39:02Z` — **Hannah Lind**: Simplify LMS progress calculation pipeline with better error codes
 - `2024-04-11T15:53:37Z` — **Theo Martin**: Add certificate issuance records with better error codes
@@ -44,3 +43,4 @@ Progress: 16422 / 37897
 - `2024-04-12T13:37:30Z` — **Leo Petrov**: Enforce tenant isolation on CRM list endpoints after incident review
 - `2024-04-12T14:46:35Z` — **Elena Rossi**: fix: Fix soft-deleted customers appearing in search after incident review
 - `2024-04-12T14:51:31Z` — **Elena Rossi**: feat: Add task comments and mentions for multi-tenant path
+- `2024-04-12T15:13:45Z` — **Leo Petrov**: refactor: Simplify LMS progress calculation pipeline after incident review
