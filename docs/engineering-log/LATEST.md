@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16418
-- when: 2024-04-12T12:57:52Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 16419
+- when: 2024-04-12T13:11:58Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: docs
-- message: Document LMS certificate generation rules with better error codes
-- checksum: 57b338581ba3c0376fa8747c95d2f26ff182628bdc561d14b41e59f272e031a4
+- kind: fix
+- message: Fix file upload MIME allowlist bypass
+- checksum: 79af22ea6eaac78f9517476610d63771c66f04c8fcb227715e3cf2efe39a901f
