@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16429 / 37897
+Progress: 16430 / 37897
 
-- `2024-04-11T18:02:57Z` — **Priya Nair**: Add customer communication history notes (#8390)
 - `2024-04-11T18:59:15Z` — **Elena Rossi**: test: Add integration tests for lead conversion across packages
 - `2024-04-11T19:25:26Z` — **Sofia Park**: fix: Fix attendance timezone boundary
 - `2024-04-11T19:37:51Z` — **Riley Brooks**: feat: Add employment contract storage model
@@ -44,3 +43,4 @@ Progress: 16429 / 37897
 - `2024-04-12T17:43:09Z` — **Grace Osei**: Reorganize Fastify plugin registration order
 - `2024-04-12T18:11:42Z` — **Sofia Park**: Document LMS certificate generation rules with better error codes
 - `2024-04-12T18:37:26Z` — **Elena Rossi**: Add leave request approval workflow
+- `2024-04-12T18:46:25Z` — **Grace Osei**: fix: Fix task assignee unique constraint clash behind feature flag
