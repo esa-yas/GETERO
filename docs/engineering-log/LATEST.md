@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16408
-- when: 2024-04-12T08:31:16Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 16409
+- when: 2024-04-12T09:05:38Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Align ESLint rules across packages for multi-tenant path
-- checksum: 51be73193af0040fb555696f10ebb7b684a6a339265d2e3768ffe024bf90ac89
+- kind: feat
+- message: feat: Add API key management for integrations
+- checksum: 3e944b780b8cfe0d75beb6c7852686c810d7283f9523be95af681b760f13c061
