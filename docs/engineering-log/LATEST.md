@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16403
-- when: 2024-04-12T01:57:35Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 16404
+- when: 2024-04-12T02:14:55Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: feat
-- message: Add customer communication history notes behind feature flag
-- checksum: 67745232b2d59d070b8168dca119b798dcfafdf19c8bf6abaf2654bfd4fd1fc6
+- kind: docs
+- message: docs: Update API docs for project time entries across packages
+- checksum: e75b0da948278961f1a381989c5450d0c10529dc76e34e72a4d50a4736b6484a
