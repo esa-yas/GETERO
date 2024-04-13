@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16446 / 37897
+Progress: 16447 / 37897
 
-- `2024-04-12T07:20:14Z` — **Amira Hassan**: security: Restrict role assignment to org admins with better error codes
 - `2024-04-12T08:31:16Z` — **Noah Okonkwo**: chore: Align ESLint rules across packages for multi-tenant path
 - `2024-04-12T09:05:38Z` — **Elena Rossi**: feat: Add API key management for integrations
 - `2024-04-12T09:26:02Z` — **Elena Rossi**: feat: Add API key management for integrations
@@ -44,3 +43,4 @@ Progress: 16446 / 37897
 - `2024-04-13T12:20:20Z` — **Priya Nair**: fix: Fix attendance timezone boundary
 - `2024-04-13T12:38:55Z` — **Amira Hassan**: Upgrade Prisma and regenerate client for multi-tenant path
 - `2024-04-13T14:30:55Z` — **Amira Hassan**: Add skills taxonomy and employee skills
+- `2024-04-13T14:53:49Z` — **Leo Petrov**: feat: Add deal tracking activity timeline across packages
