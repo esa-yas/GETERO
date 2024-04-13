@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16441
-- when: 2024-04-13T10:41:25Z
+- commit_index: 16442
+- when: 2024-04-13T10:47:58Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: feat
-- message: Add LMS course and lesson schema in API gateway
-- checksum: 67add73f4f1a38e5c2ab4cc862d1b106789c3307f3b6f3fc9f3d15efd35d759c
+- kind: refactor
+- message: Reorganize Fastify plugin registration order
+- checksum: 4c7cf22dec132d4119302db2df8c0ba3302bf3ef033f5fe2d68245d4e03dc4ff
