@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16437
-- when: 2024-04-12T23:29:45Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 16438
+- when: 2024-04-13T08:48:21Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: perf
-- message: Cache dashboard KPI partial aggregates in API gateway
-- checksum: 8787c9709543f99a68f4892dd1fe7698c0088484048e6eb8fa74996d7ce289c6
+- kind: fix
+- message: fix: Fix CRM search pagination total count for multi-tenant path
+- checksum: 8206292913a707cb20f8018668f2e50930aeb14449daa776f83a7013e06cf42e
