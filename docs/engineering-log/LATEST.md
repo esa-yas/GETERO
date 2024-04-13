@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16445
-- when: 2024-04-13T12:38:55Z
+- commit_index: 16446
+- when: 2024-04-13T14:30:55Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: chore
-- message: Upgrade Prisma and regenerate client for multi-tenant path
-- checksum: 2a4896c870f76752838e354ad5bed2b1898319edc1d76ea121e3d320e95d1392
+- kind: feat
+- message: Add skills taxonomy and employee skills
+- checksum: b9184bbc15e83477243a8b3f02c6f43631b229b899d32ab9c3443906f8f626e8
