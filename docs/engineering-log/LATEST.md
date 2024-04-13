@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16439
-- when: 2024-04-13T10:20:14Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 16440
+- when: 2024-04-13T10:37:40Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Upgrade Prisma and regenerate client
-- checksum: eeff475a3e3f53840e644403cc56c9d33d0e0c48fd9fa899a5ab1212ac96ff68
+- kind: fix
+- message: fix: Fix course enrollment capacity race
+- checksum: 59f0eaad6813aebeee313af21afefea5cd398f85c614fe3727ae270930acf85d
