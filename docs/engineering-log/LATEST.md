@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16449
-- when: 2024-04-13T18:20:33Z
+- commit_index: 16450
+- when: 2024-04-13T18:36:29Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: feat
-- message: Add performance review cycle entities
-- checksum: 3cbb1c6087956c86ea7031a8cbb37c206a968e9f72453ed5b8ab69617dff8e24
+- kind: refactor
+- message: Split HR module into attendance and leave services
+- checksum: 21d961295e53b615ff942d4053652919839ca64f3e13cd72aa0d3a2acea88627
