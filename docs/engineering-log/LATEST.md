@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16443
-- when: 2024-04-13T11:26:26Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 16444
+- when: 2024-04-13T12:20:20Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add leave request approval workflow (#8443)
-- checksum: f2e96290dfd6e83f40ec4d80084b8ba4f1332500188a729852332cdd0e879ba0
+- kind: fix
+- message: fix: Fix attendance timezone boundary
+- checksum: dddbee41b91bff2ff5609b39d8d13cdb186e41456f1b17032b7d14da674e50df
