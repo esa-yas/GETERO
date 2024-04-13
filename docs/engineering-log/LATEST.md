@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16448
-- when: 2024-04-13T17:01:26Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 16449
+- when: 2024-04-13T18:20:33Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Optimize customer search query performance (#8448)
-- checksum: 9742d58e94b95c05352d3996a66100653b7ef127b2161f5aeeefd01905b8d100
+- kind: feat
+- message: Add performance review cycle entities
+- checksum: 3cbb1c6087956c86ea7031a8cbb37c206a968e9f72453ed5b8ab69617dff8e24
