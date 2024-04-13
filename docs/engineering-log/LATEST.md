@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16447
-- when: 2024-04-13T14:53:49Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 16448
+- when: 2024-04-13T17:01:26Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add deal tracking activity timeline across packages
-- checksum: 62034f045bdc92502bca52dd1c8a3a60c67f005a2835073ef038c39fa3481d23
+- kind: perf
+- message: perf: Optimize customer search query performance (#8448)
+- checksum: 9742d58e94b95c05352d3996a66100653b7ef127b2161f5aeeefd01905b8d100
