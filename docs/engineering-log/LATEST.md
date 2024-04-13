@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16442
-- when: 2024-04-13T10:47:58Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 16443
+- when: 2024-04-13T11:26:26Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: refactor
-- message: Reorganize Fastify plugin registration order
-- checksum: 4c7cf22dec132d4119302db2df8c0ba3302bf3ef033f5fe2d68245d4e03dc4ff
+- kind: feat
+- message: feat: Add leave request approval workflow (#8443)
+- checksum: f2e96290dfd6e83f40ec4d80084b8ba4f1332500188a729852332cdd0e879ba0
