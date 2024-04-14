@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16452
-- when: 2024-04-14T09:09:54Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 16453
+- when: 2024-04-14T10:50:24Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: feat
-- message: Add customer communication history notes
-- checksum: 4ff79dc0d12c16b29a84efbc638f7fbd49ca7dd81bcd6df60f0ec3b5a733f457
+- kind: fix
+- message: fix: Fix file upload MIME allowlist bypass
+- checksum: 7f4b51fff39dbad0a4ee31def60b5bbe5b906f36819a35ab53b450ce917fa8f6
