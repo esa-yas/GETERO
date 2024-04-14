@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16455
-- when: 2024-04-14T14:35:46Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 16456
+- when: 2024-04-14T14:41:18Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add leave approval workflow tests
-- checksum: 9b64f8b3ab68e6e90e640c81d25a37c17878b29751e3a22da84ea66d08de49bb
+- kind: perf
+- message: Add covering indexes for task board queries with better error codes
+- checksum: f3a518427a2588943a40a7ead09dac121e023b211c7833c683794a65f28003bb
