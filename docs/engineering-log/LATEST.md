@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16450
-- when: 2024-04-13T18:36:29Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 16451
+- when: 2024-04-14T04:56:03Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
 - kind: refactor
-- message: Split HR module into attendance and leave services
-- checksum: 21d961295e53b615ff942d4053652919839ca64f3e13cd72aa0d3a2acea88627
+- message: refactor: Reorganize Fastify plugin registration order in API gateway
+- checksum: ba2f68866c2a7dccee7734794657fdabcc63a562cb52b81e8f3235a5214e7830
