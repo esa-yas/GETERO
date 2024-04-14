@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16451 / 37897
+Progress: 16452 / 37897
 
-- `2024-04-12T09:49:30Z` — **Marcus Webb**: fix: Fix soft-deleted customers appearing in search for multi-tenant path
 - `2024-04-12T10:34:17Z` — **Leo Petrov**: Reorganize Fastify plugin registration order behind feature flag
 - `2024-04-12T11:03:08Z` — **Kai Nakamura**: Optimize customer search query performance behind feature flag
 - `2024-04-12T12:28:15Z` — **Grace Osei**: Add contract validation schema tests
@@ -44,3 +43,4 @@ Progress: 16451 / 37897
 - `2024-04-13T18:20:33Z` — **Jonah Blake**: Add performance review cycle entities
 - `2024-04-13T18:36:29Z` — **Jonah Blake**: Split HR module into attendance and leave services
 - `2024-04-14T04:56:03Z` — **Hannah Lind**: refactor: Reorganize Fastify plugin registration order in API gateway
+- `2024-04-14T09:09:54Z` — **Ava Chen**: Add customer communication history notes
