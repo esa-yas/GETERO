@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16460
-- when: 2024-04-14T20:18:23Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 16461
+- when: 2024-04-14T22:09:08Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: chore
-- message: Update React Query defaults for stale times in API gateway
-- checksum: d555e1c3e591d7f9d1ebeb673b8b5764242456b965d80f9ebcd2ee8c4f61fafa
+- kind: feat
+- message: feat: Add employee profile linked to users across packages
+- checksum: 53c65283dd60c2a4f5e32d111bce3b0b105aee03cab364ac5d3e73351f3d13d7

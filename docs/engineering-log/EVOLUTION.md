@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16460 / 37897
+Progress: 16461 / 37897
 
-- `2024-04-12T14:46:35Z` — **Elena Rossi**: fix: Fix soft-deleted customers appearing in search after incident review
 - `2024-04-12T14:51:31Z` — **Elena Rossi**: feat: Add task comments and mentions for multi-tenant path
 - `2024-04-12T15:13:45Z` — **Leo Petrov**: refactor: Simplify LMS progress calculation pipeline after incident review
 - `2024-04-12T15:52:15Z` — **Sofia Park**: feat: Add lead capture and qualification workflow with better error codes
@@ -44,3 +43,4 @@ Progress: 16460 / 37897
 - `2024-04-14T18:58:21Z` — **Grace Osei**: docs: Add HR leave policy configuration guide
 - `2024-04-14T19:10:47Z` — **Grace Osei**: Fix CRM search pagination total count
 - `2024-04-14T20:18:23Z` — **Elena Rossi**: Update React Query defaults for stale times in API gateway
+- `2024-04-14T22:09:08Z` — **Leo Petrov**: feat: Add employee profile linked to users across packages
