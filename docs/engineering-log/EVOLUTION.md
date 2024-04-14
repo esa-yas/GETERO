@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16457 / 37897
+Progress: 16458 / 37897
 
-- `2024-04-12T12:57:52Z` — **Amira Hassan**: Document LMS certificate generation rules with better error codes
 - `2024-04-12T13:11:58Z` — **Grace Osei**: Fix file upload MIME allowlist bypass
 - `2024-04-12T13:37:30Z` — **Leo Petrov**: Enforce tenant isolation on CRM list endpoints after incident review
 - `2024-04-12T14:46:35Z` — **Elena Rossi**: fix: Fix soft-deleted customers appearing in search after incident review
@@ -44,3 +43,4 @@ Progress: 16457 / 37897
 - `2024-04-14T14:35:46Z` — **Leo Petrov**: test: Add leave approval workflow tests
 - `2024-04-14T14:41:18Z` — **Amira Hassan**: Add covering indexes for task board queries with better error codes
 - `2024-04-14T18:22:27Z` — **Hannah Lind**: Fix attendance timezone boundary (#8457)
+- `2024-04-14T18:58:21Z` — **Grace Osei**: docs: Add HR leave policy configuration guide

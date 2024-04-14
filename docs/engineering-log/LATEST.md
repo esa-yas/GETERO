@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16457
-- when: 2024-04-14T18:22:27Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 16458
+- when: 2024-04-14T18:58:21Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix attendance timezone boundary (#8457)
-- checksum: 8d489801344ca06c2e9ebf5d5930c65dae9f992ba8547f35c8262262d04ba975
+- kind: docs
+- message: docs: Add HR leave policy configuration guide
+- checksum: a41fd57025398ceac7993be29c806031a0a98a2279cda91767f2d38d4110c9b5
