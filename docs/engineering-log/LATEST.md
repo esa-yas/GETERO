@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16487
-- when: 2024-04-15T20:19:56Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 16488
+- when: 2024-04-15T20:23:26Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add LMS course and lesson schema after incident review
-- checksum: b0d357a397d175d3e38e52973bb429f44a79ea1181390e011162888abe195e61
+- message: Add project and task domain models behind feature flag
+- checksum: e64df015b44f8798d70ec3be66688b8134a06b1474e447eff3a8aa244c9d8f1b
