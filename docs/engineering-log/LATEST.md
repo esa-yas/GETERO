@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16486
-- when: 2024-04-15T20:04:05Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 16487
+- when: 2024-04-15T20:19:56Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add notification center scaffolding across packages
-- checksum: 31b45d939823c8435e18eb7b4f8e34b442db70c965becdb46cebdefe3eec80e3
+- message: feat: Add LMS course and lesson schema after incident review
+- checksum: b0d357a397d175d3e38e52973bb429f44a79ea1181390e011162888abe195e61
