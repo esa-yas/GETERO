@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16479
-- when: 2024-04-15T15:42:05Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 16480
+- when: 2024-04-15T16:45:02Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Normalize list DTO mappers across modules with better error codes
-- checksum: 297361672954e5f475453a3e5fca3b3697a1a1df1725902c0326715e25751769
+- kind: feat
+- message: Add LMS course and lesson schema
+- checksum: 5464438cec426c77e96ed2ffb8a15be52e590da79e4e300fca7f73c359796df8

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16479 / 37897
+Progress: 16480 / 37897
 
-- `2024-04-13T10:37:40Z` — **Amira Hassan**: fix: Fix course enrollment capacity race
 - `2024-04-13T10:41:25Z` — **Riley Brooks**: Add LMS course and lesson schema in API gateway
 - `2024-04-13T10:47:58Z` — **Riley Brooks**: Reorganize Fastify plugin registration order
 - `2024-04-13T11:26:26Z` — **Kai Nakamura**: feat: Add leave request approval workflow (#8443)
@@ -44,3 +43,4 @@ Progress: 16479 / 37897
 - `2024-04-15T14:25:57Z` — **Hannah Lind**: Update React Query defaults for stale times in API gateway
 - `2024-04-15T15:06:07Z` — **Sofia Park**: Add notification center scaffolding
 - `2024-04-15T15:42:05Z` — **Kai Nakamura**: refactor: Normalize list DTO mappers across modules with better error codes
+- `2024-04-15T16:45:02Z` — **Sofia Park**: Add LMS course and lesson schema
