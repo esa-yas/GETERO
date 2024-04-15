@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16492 / 37897
+Progress: 16493 / 37897
 
-- `2024-04-14T10:50:24Z` — **Grace Osei**: fix: Fix file upload MIME allowlist bypass
 - `2024-04-14T13:44:50Z` — **Grace Osei**: test: Add course enrollment integration coverage
 - `2024-04-14T14:35:46Z` — **Leo Petrov**: test: Add leave approval workflow tests
 - `2024-04-14T14:41:18Z` — **Amira Hassan**: Add covering indexes for task board queries with better error codes
@@ -44,3 +43,4 @@ Progress: 16492 / 37897
 - `2024-04-15T20:57:29Z` — **Hannah Lind**: Bump Fastify and security-related plugins with better error codes
 - `2024-04-15T21:07:49Z` — **Jonah Blake**: test: Add project kanban move regression tests for multi-tenant path
 - `2024-04-15T21:54:38Z` — **Jonah Blake**: Align ESLint rules across packages with better error codes
+- `2024-04-15T22:15:15Z` — **Grace Osei**: docs: Document LMS certificate generation rules across packages
