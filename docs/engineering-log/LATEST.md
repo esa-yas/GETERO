@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16476
-- when: 2024-04-15T13:58:49Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 16477
+- when: 2024-04-15T14:25:57Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
 - kind: chore
-- message: Update React Query defaults for stale times for multi-tenant path
-- checksum: b115df7179e887e0101e8d1ab26375d3e6eccfea6272f8ea64bb0b9d5b0cf418
+- message: Update React Query defaults for stale times in API gateway
+- checksum: f82fb7b07a7a0b9b346f59b53fe111287ba721b972ebb3f1d725d042b4e7d60f
