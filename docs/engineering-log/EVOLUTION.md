@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16466 / 37897
+Progress: 16467 / 37897
 
-- `2024-04-12T17:43:09Z` — **Grace Osei**: Reorganize Fastify plugin registration order
 - `2024-04-12T18:11:42Z` — **Sofia Park**: Document LMS certificate generation rules with better error codes
 - `2024-04-12T18:37:26Z` — **Elena Rossi**: Add leave request approval workflow
 - `2024-04-12T18:46:25Z` — **Grace Osei**: fix: Fix task assignee unique constraint clash behind feature flag
@@ -44,3 +43,4 @@ Progress: 16466 / 37897
 - `2024-04-15T05:29:30Z` — **Grace Osei**: Fix file upload MIME allowlist bypass
 - `2024-04-15T06:00:39Z` — **Amira Hassan**: refactor: Normalize list DTO mappers across modules across packages
 - `2024-04-15T07:04:36Z` — **Noah Okonkwo**: Add LMS course and lesson schema with better error codes
+- `2024-04-15T07:43:05Z` — **Grace Osei**: Add exam and question bank models
