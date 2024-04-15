@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16470
-- when: 2024-04-15T10:39:40Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 16471
+- when: 2024-04-15T10:57:56Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
 - kind: refactor
-- message: Extract project permission checks shared helper with better error codes
-- checksum: 528ced3e3e45f01b6d6a40dda32a5a752a568f3bba1aaea46ebfe81be160c193
+- message: refactor: Extract project permission checks shared helper behind feature flag
+- checksum: 4f5ddc45c2eb78b2e502c2ce75f19bc95cbdd1a9dac252d9b2395dd98203ee1f
