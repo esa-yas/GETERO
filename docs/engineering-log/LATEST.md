@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16469
-- when: 2024-04-15T10:24:26Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 16470
+- when: 2024-04-15T10:39:40Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: feat
-- message: Add certificate issuance records across packages
-- checksum: 6bed047960c2e41a86c1786be10042d2e3cfe8af6d838b27f6b5d85aab332518
+- kind: refactor
+- message: Extract project permission checks shared helper with better error codes
+- checksum: 528ced3e3e45f01b6d6a40dda32a5a752a568f3bba1aaea46ebfe81be160c193
