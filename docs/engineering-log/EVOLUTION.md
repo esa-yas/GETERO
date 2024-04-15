@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16472 / 37897
+Progress: 16473 / 37897
 
-- `2024-04-12T20:32:29Z` — **Riley Brooks**: perf: Cache dashboard KPI partial aggregates
 - `2024-04-12T20:36:08Z` — **Riley Brooks**: test: Expand CRM customer search unit tests
 - `2024-04-12T21:08:21Z` — **Riley Brooks**: refactor: Normalize list DTO mappers across modules
 - `2024-04-12T22:52:18Z` — **Leo Petrov**: Add employment contract storage model for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 16472 / 37897
 - `2024-04-15T10:39:40Z` — **Elena Rossi**: Extract project permission checks shared helper with better error codes
 - `2024-04-15T10:57:56Z` — **Sofia Park**: refactor: Extract project permission checks shared helper behind feature flag
 - `2024-04-15T12:06:54Z` — **Theo Martin**: security: Restrict role assignment to org admins (#8472)
+- `2024-04-15T12:53:07Z` — **Theo Martin**: fix: Fix CRM search pagination total count across packages
