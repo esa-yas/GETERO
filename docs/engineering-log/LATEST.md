@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16477
-- when: 2024-04-15T14:25:57Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 16478
+- when: 2024-04-15T15:06:07Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: chore
-- message: Update React Query defaults for stale times in API gateway
-- checksum: f82fb7b07a7a0b9b346f59b53fe111287ba721b972ebb3f1d725d042b4e7d60f
+- kind: feat
+- message: Add notification center scaffolding
+- checksum: 0b8a73c31fc572c467f0fecf43281d7c566c05ec1e6b33b77908868ba87f3623
