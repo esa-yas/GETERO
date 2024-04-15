@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16475
-- when: 2024-04-15T13:49:49Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 16476
+- when: 2024-04-15T13:58:49Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix attendance timezone boundary with better error codes
-- checksum: efda14e67716ac95a631179c7739b2ffdb9d3601ae5c58017b330ab15894f5ed
+- kind: chore
+- message: Update React Query defaults for stale times for multi-tenant path
+- checksum: b115df7179e887e0101e8d1ab26375d3e6eccfea6272f8ea64bb0b9d5b0cf418
