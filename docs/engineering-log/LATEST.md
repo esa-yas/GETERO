@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16474
-- when: 2024-04-15T13:44:56Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 16475
+- when: 2024-04-15T13:49:49Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
 - kind: fix
-- message: Fix CRM search pagination total count
-- checksum: 83900a8628bcf3e2aad65fc62bf9bf7479f462e7db8dcbd4b6bf781935abcbf0
+- message: Fix attendance timezone boundary with better error codes
+- checksum: efda14e67716ac95a631179c7739b2ffdb9d3601ae5c58017b330ab15894f5ed
