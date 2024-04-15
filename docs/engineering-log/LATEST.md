@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16461
-- when: 2024-04-14T22:09:08Z
+- commit_index: 16462
+- when: 2024-04-15T03:27:59Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add employee profile linked to users across packages
-- checksum: 53c65283dd60c2a4f5e32d111bce3b0b105aee03cab364ac5d3e73351f3d13d7
+- kind: security
+- message: security: Audit log permission grant/revoke events after incident review
+- checksum: 12fa93c606e37fdf48a0835cf85f53e4c7838728c60fb3c0acccab4f80c3cc6f
