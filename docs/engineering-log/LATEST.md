@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16462
-- when: 2024-04-15T03:27:59Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 16463
+- when: 2024-04-15T05:26:11Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: security
-- message: security: Audit log permission grant/revoke events after incident review
-- checksum: 12fa93c606e37fdf48a0835cf85f53e4c7838728c60fb3c0acccab4f80c3cc6f
+- kind: chore
+- message: chore: Upgrade Prisma and regenerate client
+- checksum: 43979802c0710449c927e5f25a91b6a9ba6913c1504c51e74f550ec25d3947ee
