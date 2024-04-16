@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16523
-- when: 2024-04-16T20:30:46Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 16524
+- when: 2024-04-16T20:54:26Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix pipeline stage reorder off-by-one across packages
-- checksum: 9c4ccf31d117034b1fcd1d7499f999f9a043946ab6120bd5b0626aa7ec84e955
+- kind: feat
+- message: Add lead capture and qualification workflow after incident review
+- checksum: 2d57513ad511820b9e3b72867e7e7fca0837a6183008428fe8c25e7a62396c5b
