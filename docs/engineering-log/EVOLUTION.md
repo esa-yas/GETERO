@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16493 / 37897
+Progress: 16494 / 37897
 
-- `2024-04-14T13:44:50Z` — **Grace Osei**: test: Add course enrollment integration coverage
 - `2024-04-14T14:35:46Z` — **Leo Petrov**: test: Add leave approval workflow tests
 - `2024-04-14T14:41:18Z` — **Amira Hassan**: Add covering indexes for task board queries with better error codes
 - `2024-04-14T18:22:27Z` — **Hannah Lind**: Fix attendance timezone boundary (#8457)
@@ -44,3 +43,4 @@ Progress: 16493 / 37897
 - `2024-04-15T21:07:49Z` — **Jonah Blake**: test: Add project kanban move regression tests for multi-tenant path
 - `2024-04-15T21:54:38Z` — **Jonah Blake**: Align ESLint rules across packages with better error codes
 - `2024-04-15T22:15:15Z` — **Grace Osei**: docs: Document LMS certificate generation rules across packages
+- `2024-04-16T00:43:38Z` — **Grace Osei**: Add HR leave policy configuration guide (#8494)
