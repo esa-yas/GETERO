@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16516
-- when: 2024-04-16T18:16:54Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 16517
+- when: 2024-04-16T18:59:27Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add task comments and mentions (#8516)
-- checksum: 525c744ef3f1a59382b87fd1719771e40f21f5f92dd3ee36a79ee1184730ff2c
+- kind: docs
+- message: Document LMS certificate generation rules
+- checksum: e3bbec82e529f2426d4596b76ac4a6fa3eb51b9812c2275eb797e40252b4224e
