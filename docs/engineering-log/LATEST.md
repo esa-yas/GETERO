@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16515
-- when: 2024-04-16T16:56:35Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 16516
+- when: 2024-04-16T18:16:54Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: test
-- message: test: Expand CRM customer search unit tests with better error codes
-- checksum: 5d0e6570ca261809350bd4c838b9a1743ba1f492b9406c4bdda85608e5ec23ad
+- kind: feat
+- message: feat: Add task comments and mentions (#8516)
+- checksum: 525c744ef3f1a59382b87fd1719771e40f21f5f92dd3ee36a79ee1184730ff2c

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16515 / 37897
+Progress: 16516 / 37897
 
-- `2024-04-15T13:58:49Z` — **Leo Petrov**: Update React Query defaults for stale times for multi-tenant path
 - `2024-04-15T14:25:57Z` — **Hannah Lind**: Update React Query defaults for stale times in API gateway
 - `2024-04-15T15:06:07Z` — **Sofia Park**: Add notification center scaffolding
 - `2024-04-15T15:42:05Z` — **Kai Nakamura**: refactor: Normalize list DTO mappers across modules with better error codes
@@ -44,3 +43,4 @@ Progress: 16515 / 37897
 - `2024-04-16T13:14:43Z` — **Hannah Lind**: feat: Add sprint planning entities
 - `2024-04-16T13:29:21Z` — **Noah Okonkwo**: fix: Fix file upload MIME allowlist bypass
 - `2024-04-16T16:56:35Z` — **Hannah Lind**: test: Expand CRM customer search unit tests with better error codes
+- `2024-04-16T18:16:54Z` — **Riley Brooks**: feat: Add task comments and mentions (#8516)
