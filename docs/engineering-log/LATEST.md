@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16528
-- when: 2024-04-16T23:08:57Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 16529
+- when: 2024-04-16T23:39:37Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix race condition in notification queue
-- checksum: f36af4fde6c3e327a3209d274ab83fb3cb9473df8ef04961dc37807e82aed541
+- kind: feat
+- message: Add Kanban column configuration per project
+- checksum: 8fbe3eaf7eb257afcd369059dd12eb56cd550d666039cdec357bd21af865b5ad
