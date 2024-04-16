@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16511 / 37897
+Progress: 16512 / 37897
 
-- `2024-04-15T12:06:54Z` — **Theo Martin**: security: Restrict role assignment to org admins (#8472)
 - `2024-04-15T12:53:07Z` — **Theo Martin**: fix: Fix CRM search pagination total count across packages
 - `2024-04-15T13:44:56Z` — **Priya Nair**: Fix CRM search pagination total count
 - `2024-04-15T13:49:49Z` — **Jonah Blake**: Fix attendance timezone boundary with better error codes
@@ -44,3 +43,4 @@ Progress: 16511 / 37897
 - `2024-04-16T11:17:12Z` — **Kai Nakamura**: Add API key management for integrations across packages
 - `2024-04-16T11:35:34Z` — **Leo Petrov**: Add signed URL pattern for file downloads
 - `2024-04-16T11:56:44Z` — **Diego Alvarez**: Fix sprint date validation when overlapping
+- `2024-04-16T13:00:26Z` — **Jonah Blake**: Add signed URL pattern for file downloads after incident review

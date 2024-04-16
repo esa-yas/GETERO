@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16511
-- when: 2024-04-16T11:56:44Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 16512
+- when: 2024-04-16T13:00:26Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix sprint date validation when overlapping
-- checksum: dd71c745aa1c07f810cd1bdcdf1b60f4e242f4c92272b8627ade5869d97f05a9
+- kind: security
+- message: Add signed URL pattern for file downloads after incident review
+- checksum: 0aba076a9be9e08aa1ef9c834e3b8c254d6d7bd154718c18f3870ff1af760271
