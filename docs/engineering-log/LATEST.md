@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16498
-- when: 2024-04-16T05:38:14Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 16499
+- when: 2024-04-16T06:05:46Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add contract validation schema tests
-- checksum: 799abfb2ccb583f10995482f6289f515a1842dfdaeb812eb1277216b2a4b5c2c
+- kind: security
+- message: Audit log permission grant/revoke events in API gateway
+- checksum: 32e491964f430a2a597a2cc915901b47b67317796feacc6523a01f22de309968
