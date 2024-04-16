@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16517
-- when: 2024-04-16T18:59:27Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 16518
+- when: 2024-04-16T19:29:09Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: docs
-- message: Document LMS certificate generation rules
-- checksum: e3bbec82e529f2426d4596b76ac4a6fa3eb51b9812c2275eb797e40252b4224e
+- kind: security
+- message: security: Validate webhook secret length requirements across packages
+- checksum: ace716c66bbdda7c63473b5b17b530a94ccac6c46910da0430374bd3e4da0963
