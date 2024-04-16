@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16514
-- when: 2024-04-16T13:29:21Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 16515
+- when: 2024-04-16T16:56:35Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix file upload MIME allowlist bypass
-- checksum: 6b316e5a703bc3d28cabad97ec15206f64d6bbd2cf27eb283b1757ebd12f0f04
+- kind: test
+- message: test: Expand CRM customer search unit tests with better error codes
+- checksum: 5d0e6570ca261809350bd4c838b9a1743ba1f492b9406c4bdda85608e5ec23ad
