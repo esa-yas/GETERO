@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16513
-- when: 2024-04-16T13:14:43Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 16514
+- when: 2024-04-16T13:29:21Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add sprint planning entities
-- checksum: ebeeb0d769bfada159790b0796e7b8d15ccea1ef5453b8b48f10e237ac2435fc
+- kind: fix
+- message: fix: Fix file upload MIME allowlist bypass
+- checksum: 6b316e5a703bc3d28cabad97ec15206f64d6bbd2cf27eb283b1757ebd12f0f04
