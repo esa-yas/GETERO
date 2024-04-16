@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16500 / 37897
+Progress: 16501 / 37897
 
-- `2024-04-14T22:09:08Z` — **Leo Petrov**: feat: Add employee profile linked to users across packages
 - `2024-04-15T03:27:59Z` — **Leo Petrov**: security: Audit log permission grant/revoke events after incident review
 - `2024-04-15T05:26:11Z` — **Riley Brooks**: chore: Upgrade Prisma and regenerate client
 - `2024-04-15T05:29:30Z` — **Grace Osei**: Fix file upload MIME allowlist bypass
@@ -44,3 +43,4 @@ Progress: 16500 / 37897
 - `2024-04-16T05:38:14Z` — **Grace Osei**: test: Add contract validation schema tests
 - `2024-04-16T06:05:46Z` — **Sofia Park**: Audit log permission grant/revoke events in API gateway
 - `2024-04-16T07:01:56Z` — **Ava Chen**: docs: Expand roadmap for education module epics
+- `2024-04-16T07:02:25Z` — **Ava Chen**: Add task comments and mentions behind feature flag
