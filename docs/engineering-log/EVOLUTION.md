@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16503 / 37897
+Progress: 16504 / 37897
 
-- `2024-04-15T05:29:30Z` — **Grace Osei**: Fix file upload MIME allowlist bypass
 - `2024-04-15T06:00:39Z` — **Amira Hassan**: refactor: Normalize list DTO mappers across modules across packages
 - `2024-04-15T07:04:36Z` — **Noah Okonkwo**: Add LMS course and lesson schema with better error codes
 - `2024-04-15T07:43:05Z` — **Grace Osei**: Add exam and question bank models
@@ -44,3 +43,4 @@ Progress: 16503 / 37897
 - `2024-04-16T07:02:25Z` — **Ava Chen**: Add task comments and mentions behind feature flag
 - `2024-04-16T07:57:22Z` — **Grace Osei**: Add instructor dashboard aggregate queries (#8502)
 - `2024-04-16T08:12:57Z` — **Ava Chen**: Add covering indexes for task board queries
+- `2024-04-16T08:17:09Z` — **Noah Okonkwo**: Add course enrollment integration coverage behind feature flag
