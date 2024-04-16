@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16508 / 37897
+Progress: 16509 / 37897
 
-- `2024-04-15T10:24:26Z` — **Amira Hassan**: Add certificate issuance records across packages
 - `2024-04-15T10:39:40Z` — **Elena Rossi**: Extract project permission checks shared helper with better error codes
 - `2024-04-15T10:57:56Z` — **Sofia Park**: refactor: Extract project permission checks shared helper behind feature flag
 - `2024-04-15T12:06:54Z` — **Theo Martin**: security: Restrict role assignment to org admins (#8472)
@@ -44,3 +43,4 @@ Progress: 16508 / 37897
 - `2024-04-16T09:33:28Z` — **Noah Okonkwo**: feat: Add file attachment metadata model
 - `2024-04-16T09:50:16Z` — **Noah Okonkwo**: Fix WebSocket reconnect storm on mobile networks in API gateway
 - `2024-04-16T10:57:38Z` — **Leo Petrov**: test: Add leave approval workflow tests in API gateway
+- `2024-04-16T11:17:12Z` — **Kai Nakamura**: Add API key management for integrations across packages

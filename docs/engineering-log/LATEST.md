@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16508
-- when: 2024-04-16T10:57:38Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 16509
+- when: 2024-04-16T11:17:12Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add leave approval workflow tests in API gateway
-- checksum: 4c5cddba557b605e94bb2dd985ee05b0b0416fddf7d7c48b2da3173e94ee0857
+- kind: feat
+- message: Add API key management for integrations across packages
+- checksum: 744f6a4dbb67b43432cd923610a083a388a425ba5828f9c9a4bf33a45721b962
