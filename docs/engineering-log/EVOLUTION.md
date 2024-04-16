@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16495 / 37897
+Progress: 16496 / 37897
 
-- `2024-04-14T14:41:18Z` — **Amira Hassan**: Add covering indexes for task board queries with better error codes
 - `2024-04-14T18:22:27Z` — **Hannah Lind**: Fix attendance timezone boundary (#8457)
 - `2024-04-14T18:58:21Z` — **Grace Osei**: docs: Add HR leave policy configuration guide
 - `2024-04-14T19:10:47Z` — **Grace Osei**: Fix CRM search pagination total count
@@ -44,3 +43,4 @@ Progress: 16495 / 37897
 - `2024-04-15T22:15:15Z` — **Grace Osei**: docs: Document LMS certificate generation rules across packages
 - `2024-04-16T00:43:38Z` — **Grace Osei**: Add HR leave policy configuration guide (#8494)
 - `2024-04-16T01:25:13Z` — **Leo Petrov**: Add contract validation schema tests
+- `2024-04-16T03:43:41Z` — **Marcus Webb**: perf: Improve database indexing strategy for CRM
