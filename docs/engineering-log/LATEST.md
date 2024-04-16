@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16501
-- when: 2024-04-16T07:02:25Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 16502
+- when: 2024-04-16T07:57:22Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
 - kind: feat
-- message: Add task comments and mentions behind feature flag
-- checksum: 27fce0302a74a310b700d9223166f5f68be574a1e66ff3f784e328c5297f39ca
+- message: Add instructor dashboard aggregate queries (#8502)
+- checksum: 671bf3ca223d717b7afc78cda77d88effa218fea08c956477e46fd5072a817ba
