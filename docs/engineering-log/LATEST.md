@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16527
-- when: 2024-04-16T23:08:27Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 16528
+- when: 2024-04-16T23:08:57Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: docs
-- message: Document CRM pipeline stage contracts (#8527)
-- checksum: dfa3e9e59bc277b9690473dfa1fcf0567a01abae190d993839723b86982c9b7a
+- kind: fix
+- message: Fix race condition in notification queue
+- checksum: f36af4fde6c3e327a3209d274ab83fb3cb9473df8ef04961dc37807e82aed541
