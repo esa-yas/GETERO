@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16546
-- when: 2024-04-17T13:59:47Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 16547
+- when: 2024-04-17T14:49:50Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: test
-- message: Add integration tests for lead conversion
-- checksum: 32656bdb91b03a43b1d2d0a69b902e25406bb566e82b1bfa3e0af27f47790654
+- kind: feat
+- message: feat: Add employee profile linked to users (#8547)
+- checksum: fddf9ce806a598fc002fc492bba9f039aef530e9d3798effedf76553297862b5
