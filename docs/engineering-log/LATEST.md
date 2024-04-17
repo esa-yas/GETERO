@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16536
-- when: 2024-04-17T05:38:15Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 16537
+- when: 2024-04-17T07:52:04Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: perf
-- message: Optimize customer search query performance for multi-tenant path
-- checksum: 51146f5671cef2aebfa7f54f9d8357014f4ae1a11853affcfcb7b1ca38d8e4b0
+- kind: test
+- message: test: Add integration tests for lead conversion
+- checksum: 75734f7031ed2e961ebdabc9f83c7facc2e1d99215367484a7e6918787a7d677
