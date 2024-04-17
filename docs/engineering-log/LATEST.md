@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16553
-- when: 2024-04-17T19:04:49Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 16554
+- when: 2024-04-17T19:16:27Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: docs
-- message: Document CRM pipeline stage contracts for multi-tenant path
-- checksum: 1ae2c0c25e361712f55d93270b079938bb0a81763f00bc1715a4303c7bc2f4a0
+- kind: feat
+- message: feat: Add lead capture and qualification workflow
+- checksum: 6d2a59fc29386b2469983a3c2eed1603f437075c59c4f8afbcf93b5e9ad1ce6d

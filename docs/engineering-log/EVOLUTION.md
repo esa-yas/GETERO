@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16553 / 37897
+Progress: 16554 / 37897
 
-- `2024-04-16T13:29:21Z` — **Noah Okonkwo**: fix: Fix file upload MIME allowlist bypass
 - `2024-04-16T16:56:35Z` — **Hannah Lind**: test: Expand CRM customer search unit tests with better error codes
 - `2024-04-16T18:16:54Z` — **Riley Brooks**: feat: Add task comments and mentions (#8516)
 - `2024-04-16T18:59:27Z` — **Diego Alvarez**: Document LMS certificate generation rules
@@ -44,3 +43,4 @@ Progress: 16553 / 37897
 - `2024-04-17T17:01:22Z` — **Diego Alvarez**: refactor: Extract project permission checks shared helper with better error codes
 - `2024-04-17T17:08:06Z` — **Marcus Webb**: Add webhook endpoint registration across packages
 - `2024-04-17T19:04:49Z` — **Noah Okonkwo**: Document CRM pipeline stage contracts for multi-tenant path
+- `2024-04-17T19:16:27Z` — **Jonah Blake**: feat: Add lead capture and qualification workflow
