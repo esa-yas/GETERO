@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16538
-- when: 2024-04-17T08:43:29Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 16539
+- when: 2024-04-17T09:13:35Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: chore
-- message: Upgrade Prisma and regenerate client across packages
-- checksum: 015f9d456161ca3a4032ed14396f0f924ef7b37e5713e823756488c7a5228fd5
+- kind: docs
+- message: Update API docs for project time entries with better error codes
+- checksum: de23babdf670a47508182891b866b16d63aa73789ad0ea08401c3ef62f2344ad
