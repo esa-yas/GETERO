@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16541 / 37897
+Progress: 16542 / 37897
 
-- `2024-04-16T07:57:22Z` — **Grace Osei**: Add instructor dashboard aggregate queries (#8502)
 - `2024-04-16T08:12:57Z` — **Ava Chen**: Add covering indexes for task board queries
 - `2024-04-16T08:17:09Z` — **Noah Okonkwo**: Add course enrollment integration coverage behind feature flag
 - `2024-04-16T09:25:14Z` — **Priya Nair**: Add leave request approval workflow behind feature flag
@@ -44,3 +43,4 @@ Progress: 16541 / 37897
 - `2024-04-17T09:13:35Z` — **Elena Rossi**: Update API docs for project time entries with better error codes
 - `2024-04-17T09:16:39Z` — **Leo Petrov**: Fix pipeline stage reorder off-by-one
 - `2024-04-17T10:48:02Z` — **Ava Chen**: Align ESLint rules across packages in API gateway
+- `2024-04-17T11:21:12Z` — **Priya Nair**: test: Add course enrollment integration coverage
