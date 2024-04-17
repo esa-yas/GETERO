@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16554 / 37897
+Progress: 16555 / 37897
 
-- `2024-04-16T16:56:35Z` — **Hannah Lind**: test: Expand CRM customer search unit tests with better error codes
 - `2024-04-16T18:16:54Z` — **Riley Brooks**: feat: Add task comments and mentions (#8516)
 - `2024-04-16T18:59:27Z` — **Diego Alvarez**: Document LMS certificate generation rules
 - `2024-04-16T19:29:09Z` — **Jonah Blake**: security: Validate webhook secret length requirements across packages
@@ -44,3 +43,4 @@ Progress: 16554 / 37897
 - `2024-04-17T17:08:06Z` — **Marcus Webb**: Add webhook endpoint registration across packages
 - `2024-04-17T19:04:49Z` — **Noah Okonkwo**: Document CRM pipeline stage contracts for multi-tenant path
 - `2024-04-17T19:16:27Z` — **Jonah Blake**: feat: Add lead capture and qualification workflow
+- `2024-04-17T20:28:48Z` — **Theo Martin**: fix: Fix exam attempt score rounding

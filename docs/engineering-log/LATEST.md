@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16554
-- when: 2024-04-17T19:16:27Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 16555
+- when: 2024-04-17T20:28:48Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add lead capture and qualification workflow
-- checksum: 6d2a59fc29386b2469983a3c2eed1603f437075c59c4f8afbcf93b5e9ad1ce6d
+- kind: fix
+- message: fix: Fix exam attempt score rounding
+- checksum: 98d08bd24fd60df80b6675b55f388841a98670ff5582b119a3922204cc8a0e34
