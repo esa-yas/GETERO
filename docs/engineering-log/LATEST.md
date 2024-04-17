@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16533
-- when: 2024-04-17T04:36:16Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 16534
+- when: 2024-04-17T04:45:03Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: chore
-- message: Update React Query defaults for stale times
-- checksum: 1bd1ac82531a59e18ec6316967bda8cb1669266b5eb54fd742dec411c9c1c137
+- kind: fix
+- message: Fix sprint date validation when overlapping
+- checksum: fcc98280d07309a78c3021df68da52b22756752d1d3a252dea318c8eaa9f51c3
