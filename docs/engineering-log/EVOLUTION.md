@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16550 / 37897
+Progress: 16551 / 37897
 
-- `2024-04-16T11:56:44Z` — **Diego Alvarez**: Fix sprint date validation when overlapping
 - `2024-04-16T13:00:26Z` — **Jonah Blake**: Add signed URL pattern for file downloads after incident review
 - `2024-04-16T13:14:43Z` — **Hannah Lind**: feat: Add sprint planning entities
 - `2024-04-16T13:29:21Z` — **Noah Okonkwo**: fix: Fix file upload MIME allowlist bypass
@@ -44,3 +43,4 @@ Progress: 16550 / 37897
 - `2024-04-17T15:08:52Z` — **Sofia Park**: Simplify LMS progress calculation pipeline behind feature flag
 - `2024-04-17T15:46:48Z` — **Amira Hassan**: feat: Add notification center scaffolding
 - `2024-04-17T16:55:33Z` — **Hannah Lind**: test: Add integration tests for lead conversion across packages
+- `2024-04-17T17:01:22Z` — **Diego Alvarez**: refactor: Extract project permission checks shared helper with better error codes
