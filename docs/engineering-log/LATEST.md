@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16551
-- when: 2024-04-17T17:01:22Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 16552
+- when: 2024-04-17T17:08:06Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Extract project permission checks shared helper with better error codes
-- checksum: 9da3b9c8d033da2759ed1cee9ae6c624b12d3eca681c8a29bda3d44a129cc905
+- kind: feat
+- message: Add webhook endpoint registration across packages
+- checksum: 3eed0f13bfbd001c5b67d9425e1f9960283cc22bfe76bce6991e85c4bc4a6fe9
