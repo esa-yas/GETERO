@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16545 / 37897
+Progress: 16546 / 37897
 
-- `2024-04-16T09:33:28Z` — **Noah Okonkwo**: feat: Add file attachment metadata model
 - `2024-04-16T09:50:16Z` — **Noah Okonkwo**: Fix WebSocket reconnect storm on mobile networks in API gateway
 - `2024-04-16T10:57:38Z` — **Leo Petrov**: test: Add leave approval workflow tests in API gateway
 - `2024-04-16T11:17:12Z` — **Kai Nakamura**: Add API key management for integrations across packages
@@ -44,3 +43,4 @@ Progress: 16545 / 37897
 - `2024-04-17T11:30:37Z` — **Leo Petrov**: Add skills taxonomy and employee skills across packages
 - `2024-04-17T12:39:00Z` — **Amira Hassan**: Fix sprint date validation when overlapping
 - `2024-04-17T12:52:21Z` — **Kai Nakamura**: Add opportunity amount forecasting fields behind feature flag
+- `2024-04-17T13:59:47Z` — **Elena Rossi**: Add integration tests for lead conversion
