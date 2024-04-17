@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16534
-- when: 2024-04-17T04:45:03Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 16535
+- when: 2024-04-17T05:37:59Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
 - kind: fix
-- message: Fix sprint date validation when overlapping
-- checksum: fcc98280d07309a78c3021df68da52b22756752d1d3a252dea318c8eaa9f51c3
+- message: fix: Fix attendance timezone boundary with better error codes
+- checksum: f4bc6d167a8e858ffaedc706ff30b50e2ae588f5749253c33df331f4063472c8
