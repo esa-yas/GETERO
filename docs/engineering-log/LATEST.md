@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16542
-- when: 2024-04-17T11:21:12Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 16543
+- when: 2024-04-17T11:30:37Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add course enrollment integration coverage
-- checksum: df843c784057812906959abfd948fe296bbe9029529afff770af35eb81fbb982
+- kind: feat
+- message: Add skills taxonomy and employee skills across packages
+- checksum: 87326ec4315b0f19d150b8a972cc65ab9344aca68910b8badd285d931a7c3107
