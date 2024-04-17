@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16544
-- when: 2024-04-17T12:39:00Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 16545
+- when: 2024-04-17T12:52:21Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix sprint date validation when overlapping
-- checksum: dbb51838a1ae2405425b487e76b523b36f332333ce606d10416fde2a4e2eed8f
+- kind: feat
+- message: Add opportunity amount forecasting fields behind feature flag
+- checksum: 44094b597ea048b86a5a8fca9d940c60d208ec13f8437ccf269ef40f8d2b83ba
