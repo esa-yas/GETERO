@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16543
-- when: 2024-04-17T11:30:37Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 16544
+- when: 2024-04-17T12:39:00Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: feat
-- message: Add skills taxonomy and employee skills across packages
-- checksum: 87326ec4315b0f19d150b8a972cc65ab9344aca68910b8badd285d931a7c3107
+- kind: fix
+- message: Fix sprint date validation when overlapping
+- checksum: dbb51838a1ae2405425b487e76b523b36f332333ce606d10416fde2a4e2eed8f
