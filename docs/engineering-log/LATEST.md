@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16569
-- when: 2024-04-18T09:32:23Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 16570
+- when: 2024-04-18T09:38:12Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Simplify LMS progress calculation pipeline
-- checksum: 0ae39bc6b2849cf03e373bbc71783cf9fb87c0d5668c7b389c6de98bc860e359
+- kind: feat
+- message: feat: Add attendance clock-in/out endpoints with better error codes
+- checksum: f32945e0b61c23c7c82930a49757873fbf098d219ffac699cb3cabafc61b2d28
