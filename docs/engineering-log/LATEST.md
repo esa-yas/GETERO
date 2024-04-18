@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16557
-- when: 2024-04-17T22:12:53Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 16558
+- when: 2024-04-18T00:16:53Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: feat
-- message: Add CRM customer profile model with better error codes
-- checksum: 7f9902efa5c1c9864b9c5277e3f4bb86d9e84efc44d5bddd228c78df74ba4612
+- kind: security
+- message: security: Enforce tenant isolation on CRM list endpoints after incident review
+- checksum: af384ca7503396eeb64f3df68ef036464957c47412fcecfe3b1dc1abd70dbf6a
