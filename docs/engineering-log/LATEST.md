@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16568
-- when: 2024-04-18T09:31:09Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 16569
+- when: 2024-04-18T09:32:23Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: docs
-- message: Update API docs for project time entries with better error codes
-- checksum: 7eed3184ab60e5fc082350261d3041691fd968ae4e7ea032e07284a7c9210a0e
+- kind: refactor
+- message: refactor: Simplify LMS progress calculation pipeline
+- checksum: 0ae39bc6b2849cf03e373bbc71783cf9fb87c0d5668c7b389c6de98bc860e359
