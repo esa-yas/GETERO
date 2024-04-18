@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16578
-- when: 2024-04-18T14:10:52Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 16579
+- when: 2024-04-18T14:24:25Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix pipeline stage reorder off-by-one across packages
-- checksum: 4bc36b6f4d505bf3855ae1d9cf2e7b07d162333e1768faadd1098c2ef058f312
+- kind: test
+- message: Add course enrollment integration coverage for multi-tenant path
+- checksum: 50b8ad132d0a474bd49dd53eca26835c9abe2ec714521d60fb72acb3fdbf63b3
