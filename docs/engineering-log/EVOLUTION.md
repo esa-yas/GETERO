@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16583 / 37897
+Progress: 16584 / 37897
 
-- `2024-04-17T12:39:00Z` — **Amira Hassan**: Fix sprint date validation when overlapping
 - `2024-04-17T12:52:21Z` — **Kai Nakamura**: Add opportunity amount forecasting fields behind feature flag
 - `2024-04-17T13:59:47Z` — **Elena Rossi**: Add integration tests for lead conversion
 - `2024-04-17T14:49:50Z` — **Sofia Park**: feat: Add employee profile linked to users (#8547)
@@ -44,3 +43,4 @@ Progress: 16583 / 37897
 - `2024-04-18T16:30:29Z` — **Leo Petrov**: Reorganize Fastify plugin registration order across packages
 - `2024-04-18T16:44:13Z` — **Leo Petrov**: Add notification center scaffolding across packages
 - `2024-04-18T18:20:04Z` — **Riley Brooks**: Extract project permission checks shared helper with better error codes
+- `2024-04-18T19:42:20Z` — **Riley Brooks**: Update React Query defaults for stale times in API gateway
