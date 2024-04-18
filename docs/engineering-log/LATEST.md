@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16567
-- when: 2024-04-18T08:45:52Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 16568
+- when: 2024-04-18T09:31:09Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix WebSocket reconnect storm on mobile networks (#8567)
-- checksum: 0ecc29440de2151eba53f68e9b873d0a2d67faf37940ac51d1547929c91e028f
+- kind: docs
+- message: Update API docs for project time entries with better error codes
+- checksum: 7eed3184ab60e5fc082350261d3041691fd968ae4e7ea032e07284a7c9210a0e
