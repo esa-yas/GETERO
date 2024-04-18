@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16565
-- when: 2024-04-18T07:02:15Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 16566
+- when: 2024-04-18T07:27:33Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: perf
-- message: Cache dashboard KPI partial aggregates after incident review
-- checksum: 596230c58ca45120656cf162a424fe965163aa87be7b919dc90d78efce54cb45
+- kind: feat
+- message: feat: Add milestone tracking for projects in API gateway
+- checksum: 1082dd36ea26d09fa21a44d6f5df1304b802a369da8f2e5d42c334f4d97270e8
