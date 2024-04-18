@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16560
-- when: 2024-04-18T01:33:19Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 16561
+- when: 2024-04-18T03:14:47Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add lead capture and qualification workflow
-- checksum: 93bf617ce668f0e38541ab8b411453585dfd6732a3bab190f8a724efec8f43a8
+- kind: fix
+- message: fix: Fix CRM search pagination total count with better error codes
+- checksum: ae9a2b3d5fce57820faff32a940f8e9e747a6c5575fe244f6971b9650df869e9
