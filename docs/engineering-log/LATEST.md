@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16574
-- when: 2024-04-18T11:24:57Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 16575
+- when: 2024-04-18T11:29:37Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: feat
-- message: Add sprint planning entities with better error codes
-- checksum: faeb1d77262004a374a375cbfb7462a978aee833339abab00868bf56e047b5b7
+- kind: chore
+- message: chore: Bump Fastify and security-related plugins
+- checksum: 7845fa42414eaae93fcc9d80f01648ac5d9032a876eed9ea724869b62703b7d0
