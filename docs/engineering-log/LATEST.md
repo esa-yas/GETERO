@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16570
-- when: 2024-04-18T09:38:12Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 16571
+- when: 2024-04-18T10:03:23Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add attendance clock-in/out endpoints with better error codes
-- checksum: f32945e0b61c23c7c82930a49757873fbf098d219ffac699cb3cabafc61b2d28
+- kind: chore
+- message: Refresh seed data for demo organization
+- checksum: 00b303f41a5a72a65806d82fabdf5f1e642e6c2ec06f26dfd9a1a45771edfa54
