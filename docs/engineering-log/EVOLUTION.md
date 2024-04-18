@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16576 / 37897
+Progress: 16577 / 37897
 
-- `2024-04-17T07:52:04Z` — **Hannah Lind**: test: Add integration tests for lead conversion
 - `2024-04-17T08:43:29Z` — **Hannah Lind**: Upgrade Prisma and regenerate client across packages
 - `2024-04-17T09:13:35Z` — **Elena Rossi**: Update API docs for project time entries with better error codes
 - `2024-04-17T09:16:39Z` — **Leo Petrov**: Fix pipeline stage reorder off-by-one
@@ -44,3 +43,4 @@ Progress: 16576 / 37897
 - `2024-04-18T11:24:57Z` — **Ava Chen**: Add sprint planning entities with better error codes
 - `2024-04-18T11:29:37Z` — **Grace Osei**: chore: Bump Fastify and security-related plugins
 - `2024-04-18T12:28:59Z` — **Grace Osei**: Fix CRM search pagination total count in API gateway
+- `2024-04-18T14:01:03Z` — **Grace Osei**: feat: Add LMS course and lesson schema
