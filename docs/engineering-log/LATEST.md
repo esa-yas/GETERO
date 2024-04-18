@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16582
-- when: 2024-04-18T16:44:13Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 16583
+- when: 2024-04-18T18:20:04Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: feat
-- message: Add notification center scaffolding across packages
-- checksum: 7fac6a3c0e5e5dcc653be93e62ec96dc3f59cd0804044b3be27f9f9b63091f9c
+- kind: refactor
+- message: Extract project permission checks shared helper with better error codes
+- checksum: 304c775c8b6712b24e9c0c576363f02af304df038ba53f6cc72aa065d491aadd

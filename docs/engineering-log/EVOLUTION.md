@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16582 / 37897
+Progress: 16583 / 37897
 
-- `2024-04-17T11:30:37Z` — **Leo Petrov**: Add skills taxonomy and employee skills across packages
 - `2024-04-17T12:39:00Z` — **Amira Hassan**: Fix sprint date validation when overlapping
 - `2024-04-17T12:52:21Z` — **Kai Nakamura**: Add opportunity amount forecasting fields behind feature flag
 - `2024-04-17T13:59:47Z` — **Elena Rossi**: Add integration tests for lead conversion
@@ -44,3 +43,4 @@ Progress: 16582 / 37897
 - `2024-04-18T15:48:53Z` — **Diego Alvarez**: Batch notification inserts for burst events in API gateway
 - `2024-04-18T16:30:29Z` — **Leo Petrov**: Reorganize Fastify plugin registration order across packages
 - `2024-04-18T16:44:13Z` — **Leo Petrov**: Add notification center scaffolding across packages
+- `2024-04-18T18:20:04Z` — **Riley Brooks**: Extract project permission checks shared helper with better error codes
