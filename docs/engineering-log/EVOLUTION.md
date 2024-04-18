@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16558 / 37897
+Progress: 16559 / 37897
 
-- `2024-04-16T19:38:20Z` — **Leo Petrov**: Add opportunity amount forecasting fields across packages
 - `2024-04-16T19:51:46Z` — **Noah Okonkwo**: feat: Add LMS course and lesson schema
 - `2024-04-16T20:18:21Z` — **Ava Chen**: perf: Improve database indexing strategy for CRM
 - `2024-04-16T20:29:22Z` — **Sofia Park**: Add customer communication history notes for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 16558 / 37897
 - `2024-04-17T20:41:56Z` — **Amira Hassan**: Batch notification inserts for burst events
 - `2024-04-17T22:12:53Z` — **Elena Rossi**: Add CRM customer profile model with better error codes
 - `2024-04-18T00:16:53Z` — **Marcus Webb**: security: Enforce tenant isolation on CRM list endpoints after incident review
+- `2024-04-18T01:27:12Z` — **Sofia Park**: Expand roadmap for education module epics

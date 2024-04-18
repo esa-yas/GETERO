@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16558
-- when: 2024-04-18T00:16:53Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 16559
+- when: 2024-04-18T01:27:12Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: security
-- message: security: Enforce tenant isolation on CRM list endpoints after incident review
-- checksum: af384ca7503396eeb64f3df68ef036464957c47412fcecfe3b1dc1abd70dbf6a
+- kind: docs
+- message: Expand roadmap for education module epics
+- checksum: 59865b150749e9a45f8b11719a13f5d4afb389e7260f42b4fdf4ce145c8d1014
