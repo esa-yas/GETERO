@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16604 / 37897
+Progress: 16605 / 37897
 
-- `2024-04-18T07:02:15Z` — **Diego Alvarez**: Cache dashboard KPI partial aggregates after incident review
 - `2024-04-18T07:27:33Z` — **Marcus Webb**: feat: Add milestone tracking for projects in API gateway
 - `2024-04-18T08:45:52Z` — **Kai Nakamura**: fix: Fix WebSocket reconnect storm on mobile networks (#8567)
 - `2024-04-18T09:31:09Z` — **Grace Osei**: Update API docs for project time entries with better error codes
@@ -44,3 +43,4 @@ Progress: 16604 / 37897
 - `2024-04-19T12:58:51Z` — **Jonah Blake**: Bump Fastify and security-related plugins
 - `2024-04-19T12:59:45Z` — **Sofia Park**: Fix task assignee unique constraint clash after incident review
 - `2024-04-19T13:10:38Z` — **Noah Okonkwo**: fix: Fix exam attempt score rounding across packages
+- `2024-04-19T13:22:59Z` — **Sofia Park**: perf: Add covering indexes for task board queries in API gateway

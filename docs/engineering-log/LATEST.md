@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16604
-- when: 2024-04-19T13:10:38Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 16605
+- when: 2024-04-19T13:22:59Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix exam attempt score rounding across packages
-- checksum: e5066a00f389bb9aab1c56f6b88578d09eecd5ffa2309602defc8069cf382296
+- kind: perf
+- message: perf: Add covering indexes for task board queries in API gateway
+- checksum: f6d4a09848db7c785fb76d8998f2f69f061dfe633fd898ced63d1aef6ccf12f4
