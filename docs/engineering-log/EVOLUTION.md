@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16599 / 37897
+Progress: 16600 / 37897
 
-- `2024-04-18T01:33:19Z` — **Riley Brooks**: feat: Add lead capture and qualification workflow
 - `2024-04-18T03:14:47Z` — **Amira Hassan**: fix: Fix CRM search pagination total count with better error codes
 - `2024-04-18T04:05:32Z` — **Amira Hassan**: Add deal tracking activity timeline
 - `2024-04-18T04:22:31Z` — **Riley Brooks**: fix: Fix sprint date validation when overlapping
@@ -44,3 +43,4 @@ Progress: 16599 / 37897
 - `2024-04-19T10:35:08Z` — **Sofia Park**: Update API docs for project time entries
 - `2024-04-19T11:19:55Z` — **Ava Chen**: fix: Fix race condition in notification queue across packages
 - `2024-04-19T11:22:25Z` — **Kai Nakamura**: Add signed URL pattern for file downloads across packages
+- `2024-04-19T11:38:10Z` — **Kai Nakamura**: Fix attendance timezone boundary behind feature flag
