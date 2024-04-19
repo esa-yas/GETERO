@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16598
-- when: 2024-04-19T11:19:55Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 16599
+- when: 2024-04-19T11:22:25Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix race condition in notification queue across packages
-- checksum: 95e1b147fed68f689daba8b374228c879fb5dec10160eea3d3ce692e99c427b9
+- kind: security
+- message: Add signed URL pattern for file downloads across packages
+- checksum: 66e0c70aad448f3da2b508e6f01925a94fb9ca32f9a001a3b4eeff6924e2f9ee
