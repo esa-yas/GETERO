@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16587
-- when: 2024-04-19T01:31:09Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 16588
+- when: 2024-04-19T01:54:16Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix CRM search pagination total count (#8587)
-- checksum: b06245749857a9795f804aa4ea63d52beaf27c36effad54ed5bee31ea1f2f36a
+- kind: refactor
+- message: refactor: Split HR module into attendance and leave services with better error codes
+- checksum: ef3614697524b0884fc52d032405ea4437013f23d1b770aa27511d5104044af1
