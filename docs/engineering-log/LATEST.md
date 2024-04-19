@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16588
-- when: 2024-04-19T01:54:16Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 16589
+- when: 2024-04-19T04:07:00Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Split HR module into attendance and leave services with better error codes
-- checksum: ef3614697524b0884fc52d032405ea4437013f23d1b770aa27511d5104044af1
+- kind: test
+- message: Add course enrollment integration coverage across packages
+- checksum: a725e0af33c28a722beff9c0ee65adb38494db2297a5dc3ccf215951773121f5
