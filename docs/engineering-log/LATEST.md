@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16619
-- when: 2024-04-19T19:18:13Z
+- commit_index: 16620
+- when: 2024-04-19T19:24:27Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix race condition in notification queue
-- checksum: 422ca3b332e6944ebd2becd7892ef3acae4d3b52afaeec973a8164595f6c21b4
+- kind: test
+- message: Expand CRM customer search unit tests (#8620)
+- checksum: 52b80147cb87cfa3d0f0221864b22a1ae5a0ce542ac32e7bf375e0b9aefc0cb8

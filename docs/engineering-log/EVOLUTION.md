@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16619 / 37897
+Progress: 16620 / 37897
 
-- `2024-04-18T15:48:53Z` — **Diego Alvarez**: Batch notification inserts for burst events in API gateway
 - `2024-04-18T16:30:29Z` — **Leo Petrov**: Reorganize Fastify plugin registration order across packages
 - `2024-04-18T16:44:13Z` — **Leo Petrov**: Add notification center scaffolding across packages
 - `2024-04-18T18:20:04Z` — **Riley Brooks**: Extract project permission checks shared helper with better error codes
@@ -44,3 +43,4 @@ Progress: 16619 / 37897
 - `2024-04-19T18:11:00Z` — **Amira Hassan**: docs: Expand roadmap for education module epics with better error codes
 - `2024-04-19T19:10:03Z` — **Amira Hassan**: chore: Update React Query defaults for stale times
 - `2024-04-19T19:18:13Z` — **Kai Nakamura**: Fix race condition in notification queue
+- `2024-04-19T19:24:27Z` — **Kai Nakamura**: Expand CRM customer search unit tests (#8620)
