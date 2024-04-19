@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16606
+- commit_index: 16607
 - when: 2024-04-19T13:24:53Z
-- author: Sofia Park <sofia.park@getero.dev>
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: test
-- message: Add integration tests for lead conversion across packages
-- checksum: 5aff918c66341bfa82b09fbc5717edff07b29290057985537bb53b9942b8a7ce
+- kind: feat
+- message: feat: Add skills taxonomy and employee skills
+- checksum: bb67afac327e60afe43da49289bfa9ef58628b9e3fea3c25059f84d8017e1f34

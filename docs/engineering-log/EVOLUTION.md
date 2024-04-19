@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16606 / 37897
+Progress: 16607 / 37897
 
-- `2024-04-18T08:45:52Z` — **Kai Nakamura**: fix: Fix WebSocket reconnect storm on mobile networks (#8567)
 - `2024-04-18T09:31:09Z` — **Grace Osei**: Update API docs for project time entries with better error codes
 - `2024-04-18T09:32:23Z` — **Kai Nakamura**: refactor: Simplify LMS progress calculation pipeline
 - `2024-04-18T09:38:12Z` — **Jonah Blake**: feat: Add attendance clock-in/out endpoints with better error codes
@@ -44,3 +43,4 @@ Progress: 16606 / 37897
 - `2024-04-19T13:10:38Z` — **Noah Okonkwo**: fix: Fix exam attempt score rounding across packages
 - `2024-04-19T13:22:59Z` — **Sofia Park**: perf: Add covering indexes for task board queries in API gateway
 - `2024-04-19T13:24:53Z` — **Sofia Park**: Add integration tests for lead conversion across packages
+- `2024-04-19T13:24:53Z` — **Leo Petrov**: feat: Add skills taxonomy and employee skills
