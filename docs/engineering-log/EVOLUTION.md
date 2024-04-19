@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16597 / 37897
+Progress: 16598 / 37897
 
-- `2024-04-18T00:16:53Z` — **Marcus Webb**: security: Enforce tenant isolation on CRM list endpoints after incident review
 - `2024-04-18T01:27:12Z` — **Sofia Park**: Expand roadmap for education module epics
 - `2024-04-18T01:33:19Z` — **Riley Brooks**: feat: Add lead capture and qualification workflow
 - `2024-04-18T03:14:47Z` — **Amira Hassan**: fix: Fix CRM search pagination total count with better error codes
@@ -44,3 +43,4 @@ Progress: 16597 / 37897
 - `2024-04-19T09:28:57Z` — **Grace Osei**: Fix leave balance double-decrement in API gateway
 - `2024-04-19T10:28:52Z` — **Sofia Park**: Cache dashboard KPI partial aggregates with better error codes
 - `2024-04-19T10:35:08Z` — **Sofia Park**: Update API docs for project time entries
+- `2024-04-19T11:19:55Z` — **Ava Chen**: fix: Fix race condition in notification queue across packages
