@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16590
-- when: 2024-04-19T05:20:55Z
+- commit_index: 16591
+- when: 2024-04-19T07:28:11Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix race condition in notification queue
-- checksum: 85ed4720d7c08ebbb8ffce555fbe000c5d0ad07e04f40481d1431b177b3bd7bc
+- kind: refactor
+- message: Normalize list DTO mappers across modules behind feature flag
+- checksum: a95d070b01e9bfd87b15a6e8c9fef022c708afbe21c8d0a2bba0d8ee74af2993
