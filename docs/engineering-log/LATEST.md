@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16589
-- when: 2024-04-19T04:07:00Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 16590
+- when: 2024-04-19T05:20:55Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: test
-- message: Add course enrollment integration coverage across packages
-- checksum: a725e0af33c28a722beff9c0ee65adb38494db2297a5dc3ccf215951773121f5
+- kind: fix
+- message: fix: Fix race condition in notification queue
+- checksum: 85ed4720d7c08ebbb8ffce555fbe000c5d0ad07e04f40481d1431b177b3bd7bc

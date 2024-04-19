@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16589 / 37897
+Progress: 16590 / 37897
 
-- `2024-04-17T16:55:33Z` — **Hannah Lind**: test: Add integration tests for lead conversion across packages
 - `2024-04-17T17:01:22Z` — **Diego Alvarez**: refactor: Extract project permission checks shared helper with better error codes
 - `2024-04-17T17:08:06Z` — **Marcus Webb**: Add webhook endpoint registration across packages
 - `2024-04-17T19:04:49Z` — **Noah Okonkwo**: Document CRM pipeline stage contracts for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 16589 / 37897
 - `2024-04-19T01:31:09Z` — **Riley Brooks**: Fix CRM search pagination total count (#8587)
 - `2024-04-19T01:54:16Z` — **Sofia Park**: refactor: Split HR module into attendance and leave services with better error codes
 - `2024-04-19T04:07:00Z` — **Jonah Blake**: Add course enrollment integration coverage across packages
+- `2024-04-19T05:20:55Z` — **Elena Rossi**: fix: Fix race condition in notification queue
