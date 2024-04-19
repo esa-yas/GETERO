@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16602
-- when: 2024-04-19T12:58:51Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 16603
+- when: 2024-04-19T12:59:45Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: chore
-- message: Bump Fastify and security-related plugins
-- checksum: b955d24e166bcb21f0ca41ebe5256bd85588c3b9b12f799abc966adbb7763986
+- kind: fix
+- message: Fix task assignee unique constraint clash after incident review
+- checksum: 2be76ea6ccd0e3f13041faaf4eb6d687037412b3c20ef4e18979bd1b43a8cf19
