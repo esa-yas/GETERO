@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16586 / 37897
+Progress: 16587 / 37897
 
-- `2024-04-17T14:49:50Z` — **Sofia Park**: feat: Add employee profile linked to users (#8547)
 - `2024-04-17T15:08:52Z` — **Sofia Park**: Simplify LMS progress calculation pipeline behind feature flag
 - `2024-04-17T15:46:48Z` — **Amira Hassan**: feat: Add notification center scaffolding
 - `2024-04-17T16:55:33Z` — **Hannah Lind**: test: Add integration tests for lead conversion across packages
@@ -44,3 +43,4 @@ Progress: 16586 / 37897
 - `2024-04-18T19:42:20Z` — **Riley Brooks**: Update React Query defaults for stale times in API gateway
 - `2024-04-18T19:50:48Z` — **Ava Chen**: Enforce tenant isolation on CRM list endpoints across packages
 - `2024-04-18T21:57:10Z` — **Noah Okonkwo**: security: Validate webhook secret length requirements
+- `2024-04-19T01:31:09Z` — **Riley Brooks**: Fix CRM search pagination total count (#8587)
