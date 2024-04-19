@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16610
-- when: 2024-04-19T15:19:49Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 16611
+- when: 2024-04-19T15:21:20Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add integration tests for lead conversion for multi-tenant path
-- checksum: cc5b47edfa6c443e173f514f8c7dec832c794e1fa67d3cbe034d05b65025e967
+- kind: fix
+- message: fix: Fix exam attempt score rounding in API gateway
+- checksum: 23881a789091fbf57630b6f4b655774fe2c58e1bef692c05b8d86cc8e53636fd
