@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16593 / 37897
+Progress: 16594 / 37897
 
-- `2024-04-17T19:16:27Z` — **Jonah Blake**: feat: Add lead capture and qualification workflow
 - `2024-04-17T20:28:48Z` — **Theo Martin**: fix: Fix exam attempt score rounding
 - `2024-04-17T20:41:56Z` — **Amira Hassan**: Batch notification inserts for burst events
 - `2024-04-17T22:12:53Z` — **Elena Rossi**: Add CRM customer profile model with better error codes
@@ -44,3 +43,4 @@ Progress: 16593 / 37897
 - `2024-04-19T07:28:11Z` — **Elena Rossi**: Normalize list DTO mappers across modules behind feature flag
 - `2024-04-19T07:30:23Z` — **Leo Petrov**: test: Expand CRM customer search unit tests
 - `2024-04-19T07:32:08Z` — **Priya Nair**: Add signed URL pattern for file downloads in API gateway
+- `2024-04-19T08:12:07Z` — **Amira Hassan**: Add LMS course and lesson schema (#8594)
