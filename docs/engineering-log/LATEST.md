@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16615
-- when: 2024-04-19T17:31:39Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 16616
+- when: 2024-04-19T17:46:12Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix exam attempt score rounding behind feature flag
-- checksum: 13b4a5c03193f0ab78ff283aeee126a205eca696b713776faad492284374ab33
+- kind: security
+- message: Add signed URL pattern for file downloads after incident review
+- checksum: c235172fbbf8218949340e01669a14e53dd3d8b60f4c17318b309a01968cc8d5
