@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16603
-- when: 2024-04-19T12:59:45Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 16604
+- when: 2024-04-19T13:10:38Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
 - kind: fix
-- message: Fix task assignee unique constraint clash after incident review
-- checksum: 2be76ea6ccd0e3f13041faaf4eb6d687037412b3c20ef4e18979bd1b43a8cf19
+- message: fix: Fix exam attempt score rounding across packages
+- checksum: e5066a00f389bb9aab1c56f6b88578d09eecd5ffa2309602defc8069cf382296
