@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16611
-- when: 2024-04-19T15:21:20Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 16612
+- when: 2024-04-19T16:03:53Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix exam attempt score rounding in API gateway
-- checksum: 23881a789091fbf57630b6f4b655774fe2c58e1bef692c05b8d86cc8e53636fd
+- kind: security
+- message: security: Restrict role assignment to org admins
+- checksum: 8eb411fdee1b60e2541ccd9fbbbe7f8aed070ab74461bcf29af8d9c71ff9546a
