@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16600
-- when: 2024-04-19T11:38:10Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 16601
+- when: 2024-04-19T12:29:30Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix attendance timezone boundary behind feature flag
-- checksum: fa925d8a224763c75dac878abedccc33f16136777b9300d2c94dd975c4f2b3a2
+- kind: perf
+- message: perf: Cache dashboard KPI partial aggregates across packages
+- checksum: c43d3069fc7cba7637bb98559cf7d656aa157d34d3bb11b1f3e05e03b44d5ad8
