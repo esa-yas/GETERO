@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16621
-- when: 2024-04-19T19:40:50Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 16622
+- when: 2024-04-19T20:05:23Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix course enrollment capacity race (#8621)
-- checksum: b461bddb5f179506afb17916fbb3fd7558005ad7ff7998030523b89f31bccb6b
+- kind: feat
+- message: feat: Add notification center scaffolding behind feature flag
+- checksum: 96b43a406343894b487df0e40ddedb2c5004e508be093a90ad625768cd5cf323
