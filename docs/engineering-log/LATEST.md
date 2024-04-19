@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16596
-- when: 2024-04-19T10:28:52Z
+- commit_index: 16597
+- when: 2024-04-19T10:35:08Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: perf
-- message: Cache dashboard KPI partial aggregates with better error codes
-- checksum: a695f3863999a035135fd90b5ef6ac2183c5bc082f841f15ff17e2690f098c38
+- kind: docs
+- message: Update API docs for project time entries
+- checksum: 65c9123d503fb8c4afe013729a146044db1641e157e73956f74f9d47cd660e68
