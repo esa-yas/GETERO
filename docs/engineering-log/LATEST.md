@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16608
-- when: 2024-04-19T13:34:08Z
+- commit_index: 16609
+- when: 2024-04-19T15:02:50Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add lead capture and qualification workflow
-- checksum: 65ca8bfc6136aaf15808b8a8388740f3fac9ff5021056e6a89e220d3a0dde825
+- message: Add LMS course and lesson schema
+- checksum: 33112773d6dcfa7791692cc1fd3a0fca7128293e90c8b3a622d1015ebd858f3a

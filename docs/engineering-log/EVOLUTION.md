@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16608 / 37897
+Progress: 16609 / 37897
 
-- `2024-04-18T09:32:23Z` — **Kai Nakamura**: refactor: Simplify LMS progress calculation pipeline
 - `2024-04-18T09:38:12Z` — **Jonah Blake**: feat: Add attendance clock-in/out endpoints with better error codes
 - `2024-04-18T10:03:23Z` — **Riley Brooks**: Refresh seed data for demo organization
 - `2024-04-18T10:04:00Z` — **Kai Nakamura**: Add notification center scaffolding
@@ -44,3 +43,4 @@ Progress: 16608 / 37897
 - `2024-04-19T13:24:53Z` — **Sofia Park**: Add integration tests for lead conversion across packages
 - `2024-04-19T13:24:53Z` — **Leo Petrov**: feat: Add skills taxonomy and employee skills
 - `2024-04-19T13:34:08Z` — **Hannah Lind**: feat: Add lead capture and qualification workflow
+- `2024-04-19T15:02:50Z` — **Hannah Lind**: Add LMS course and lesson schema
