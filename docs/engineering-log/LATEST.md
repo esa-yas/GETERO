@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16616
-- when: 2024-04-19T17:46:12Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 16617
+- when: 2024-04-19T18:11:00Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: security
-- message: Add signed URL pattern for file downloads after incident review
-- checksum: c235172fbbf8218949340e01669a14e53dd3d8b60f4c17318b309a01968cc8d5
+- kind: docs
+- message: docs: Expand roadmap for education module epics with better error codes
+- checksum: b4a68655e8b8e1a963468bc5c13a0ba01044190bbfa256f67ba5413a75586b57

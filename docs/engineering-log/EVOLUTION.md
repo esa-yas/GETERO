@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16616 / 37897
+Progress: 16617 / 37897
 
-- `2024-04-18T14:01:03Z` — **Grace Osei**: feat: Add LMS course and lesson schema
 - `2024-04-18T14:10:52Z` — **Diego Alvarez**: Fix pipeline stage reorder off-by-one across packages
 - `2024-04-18T14:24:25Z` — **Leo Petrov**: Add course enrollment integration coverage for multi-tenant path
 - `2024-04-18T15:48:53Z` — **Diego Alvarez**: Batch notification inserts for burst events in API gateway
@@ -44,3 +43,4 @@ Progress: 16616 / 37897
 - `2024-04-19T17:26:18Z` — **Diego Alvarez**: Add sales pipeline and stage transitions across packages
 - `2024-04-19T17:31:39Z` — **Theo Martin**: Fix exam attempt score rounding behind feature flag
 - `2024-04-19T17:46:12Z` — **Kai Nakamura**: Add signed URL pattern for file downloads after incident review
+- `2024-04-19T18:11:00Z` — **Amira Hassan**: docs: Expand roadmap for education module epics with better error codes
