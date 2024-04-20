@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16625 / 37897
+Progress: 16626 / 37897
 
-- `2024-04-18T21:57:10Z` — **Noah Okonkwo**: security: Validate webhook secret length requirements
 - `2024-04-19T01:31:09Z` — **Riley Brooks**: Fix CRM search pagination total count (#8587)
 - `2024-04-19T01:54:16Z` — **Sofia Park**: refactor: Split HR module into attendance and leave services with better error codes
 - `2024-04-19T04:07:00Z` — **Jonah Blake**: Add course enrollment integration coverage across packages
@@ -44,3 +43,4 @@ Progress: 16625 / 37897
 - `2024-04-19T21:58:01Z` — **Diego Alvarez**: docs: Document LMS certificate generation rules across packages
 - `2024-04-20T10:18:49Z` — **Hannah Lind**: security: Audit log permission grant/revoke events
 - `2024-04-20T10:51:55Z` — **Jonah Blake**: feat: Add attendance clock-in/out endpoints across packages
+- `2024-04-20T11:53:03Z` — **Hannah Lind**: Fix file upload MIME allowlist bypass
