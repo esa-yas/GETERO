@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16627 / 37897
+Progress: 16628 / 37897
 
-- `2024-04-19T01:54:16Z` — **Sofia Park**: refactor: Split HR module into attendance and leave services with better error codes
 - `2024-04-19T04:07:00Z` — **Jonah Blake**: Add course enrollment integration coverage across packages
 - `2024-04-19T05:20:55Z` — **Elena Rossi**: fix: Fix race condition in notification queue
 - `2024-04-19T07:28:11Z` — **Elena Rossi**: Normalize list DTO mappers across modules behind feature flag
@@ -44,3 +43,4 @@ Progress: 16627 / 37897
 - `2024-04-20T10:51:55Z` — **Jonah Blake**: feat: Add attendance clock-in/out endpoints across packages
 - `2024-04-20T11:53:03Z` — **Hannah Lind**: Fix file upload MIME allowlist bypass
 - `2024-04-20T14:13:03Z` — **Jonah Blake**: Validate webhook secret length requirements
+- `2024-04-20T19:56:03Z` — **Jonah Blake**: Add sales pipeline and stage transitions behind feature flag
