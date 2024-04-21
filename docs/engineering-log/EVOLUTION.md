@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16630 / 37897
+Progress: 16631 / 37897
 
-- `2024-04-19T07:28:11Z` — **Elena Rossi**: Normalize list DTO mappers across modules behind feature flag
 - `2024-04-19T07:30:23Z` — **Leo Petrov**: test: Expand CRM customer search unit tests
 - `2024-04-19T07:32:08Z` — **Priya Nair**: Add signed URL pattern for file downloads in API gateway
 - `2024-04-19T08:12:07Z` — **Amira Hassan**: Add LMS course and lesson schema (#8594)
@@ -44,3 +43,4 @@ Progress: 16630 / 37897
 - `2024-04-20T19:56:03Z` — **Jonah Blake**: Add sales pipeline and stage transitions behind feature flag
 - `2024-04-21T04:18:28Z` — **Diego Alvarez**: Add milestone tracking for projects with better error codes
 - `2024-04-21T07:22:36Z` — **Hannah Lind**: Add instructor dashboard aggregate queries
+- `2024-04-21T08:23:45Z` — **Ava Chen**: fix: Fix race condition in notification queue with better error codes

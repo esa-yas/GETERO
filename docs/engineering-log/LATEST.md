@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16630
-- when: 2024-04-21T07:22:36Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 16631
+- when: 2024-04-21T08:23:45Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: feat
-- message: Add instructor dashboard aggregate queries
-- checksum: f0f6bbdb7e983ff33dd3bb578685b29722e75f7a740bc6a62c598160c08fced1
+- kind: fix
+- message: fix: Fix race condition in notification queue with better error codes
+- checksum: c61e92925190c06ebaadae6f2b7780d82286310223f3594eac96a0a361758d0b
