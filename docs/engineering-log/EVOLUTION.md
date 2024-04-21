@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16634 / 37897
+Progress: 16635 / 37897
 
-- `2024-04-19T09:28:57Z` — **Grace Osei**: Fix leave balance double-decrement in API gateway
 - `2024-04-19T10:28:52Z` — **Sofia Park**: Cache dashboard KPI partial aggregates with better error codes
 - `2024-04-19T10:35:08Z` — **Sofia Park**: Update API docs for project time entries
 - `2024-04-19T11:19:55Z` — **Ava Chen**: fix: Fix race condition in notification queue across packages
@@ -44,3 +43,4 @@ Progress: 16634 / 37897
 - `2024-04-21T08:47:40Z` — **Leo Petrov**: Optimize customer search query performance (#8632)
 - `2024-04-21T10:57:08Z` — **Noah Okonkwo**: feat: Add instructor dashboard aggregate queries
 - `2024-04-21T10:59:15Z` — **Amira Hassan**: feat: Add Kanban column configuration per project in API gateway
+- `2024-04-21T11:39:54Z` — **Hannah Lind**: Fix task assignee unique constraint clash

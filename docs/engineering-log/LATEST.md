@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16634
-- when: 2024-04-21T10:59:15Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 16635
+- when: 2024-04-21T11:39:54Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add Kanban column configuration per project in API gateway
-- checksum: 6592d6bddbf21c3dd352b9e0dc6320ed926346d9697d5c9cd2e38fb85fa3b145
+- kind: fix
+- message: Fix task assignee unique constraint clash
+- checksum: 54838fc1f180d8c00f94f6c7088cfbcb81149d21b718f327ff96c6f23121ffa8
