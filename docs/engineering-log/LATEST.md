@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16628
-- when: 2024-04-20T19:56:03Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 16629
+- when: 2024-04-21T04:18:28Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
 - kind: feat
-- message: Add sales pipeline and stage transitions behind feature flag
-- checksum: f60b4d07566b108d84b0d7e924c941d6c2eaacc2b4ff2dfecdc5929a8d90b631
+- message: Add milestone tracking for projects with better error codes
+- checksum: 242e41459ed7e8972f4c8f012d2eb642f8969983d02baea71867af27a0f26979
