@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16632
-- when: 2024-04-21T08:47:40Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 16633
+- when: 2024-04-21T10:57:08Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: perf
-- message: Optimize customer search query performance (#8632)
-- checksum: 0af1b83dbca4f78d61d632f3b6245f5aa8fcf067f20fe18653945509d66fd33a
+- kind: feat
+- message: feat: Add instructor dashboard aggregate queries
+- checksum: 44b6a8a7ca69a96e710ee503bf46258856642cd7d901e87cda2b5d7a712e0d0d

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16632 / 37897
+Progress: 16633 / 37897
 
-- `2024-04-19T07:32:08Z` — **Priya Nair**: Add signed URL pattern for file downloads in API gateway
 - `2024-04-19T08:12:07Z` — **Amira Hassan**: Add LMS course and lesson schema (#8594)
 - `2024-04-19T09:28:57Z` — **Grace Osei**: Fix leave balance double-decrement in API gateway
 - `2024-04-19T10:28:52Z` — **Sofia Park**: Cache dashboard KPI partial aggregates with better error codes
@@ -44,3 +43,4 @@ Progress: 16632 / 37897
 - `2024-04-21T07:22:36Z` — **Hannah Lind**: Add instructor dashboard aggregate queries
 - `2024-04-21T08:23:45Z` — **Ava Chen**: fix: Fix race condition in notification queue with better error codes
 - `2024-04-21T08:47:40Z` — **Leo Petrov**: Optimize customer search query performance (#8632)
+- `2024-04-21T10:57:08Z` — **Noah Okonkwo**: feat: Add instructor dashboard aggregate queries
