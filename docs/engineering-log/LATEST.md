@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16673
-- when: 2024-04-22T20:31:56Z
+- commit_index: 16674
+- when: 2024-04-22T22:36:05Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add skills taxonomy and employee skills with better error codes
-- checksum: eea25edaea6502ca1287e227b714ef61ddd54d6ce6721fa81ee6edc29ae2ade3
+- kind: fix
+- message: Fix CRM search pagination total count (#8674)
+- checksum: ce370ad9adaf514581b587019bff7f6083fbdba153c980b7e1c26e1851eabe58
