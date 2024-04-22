@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16671
-- when: 2024-04-22T19:19:12Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 16672
+- when: 2024-04-22T19:34:46Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: refactor
-- message: Refactor CRM repositories for tenant scoping
-- checksum: 2181fd035fad1a0b6640db25558665df05aa56659ae64e26fdd713fe88175864
+- kind: fix
+- message: fix: Fix leave balance double-decrement behind feature flag
+- checksum: 5c9e7a4fe90b2a78df25e3f144258e0f74640e25da4ffa3c607e71af403b282f

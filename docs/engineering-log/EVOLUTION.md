@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16671 / 37897
+Progress: 16672 / 37897
 
-- `2024-04-21T08:47:40Z` — **Leo Petrov**: Optimize customer search query performance (#8632)
 - `2024-04-21T10:57:08Z` — **Noah Okonkwo**: feat: Add instructor dashboard aggregate queries
 - `2024-04-21T10:59:15Z` — **Amira Hassan**: feat: Add Kanban column configuration per project in API gateway
 - `2024-04-21T11:39:54Z` — **Hannah Lind**: Fix task assignee unique constraint clash
@@ -44,3 +43,4 @@ Progress: 16671 / 37897
 - `2024-04-22T18:02:26Z` — **Marcus Webb**: Document LMS certificate generation rules (#8669)
 - `2024-04-22T19:02:43Z` — **Marcus Webb**: Add file attachment metadata model across packages
 - `2024-04-22T19:19:12Z` — **Jonah Blake**: Refactor CRM repositories for tenant scoping
+- `2024-04-22T19:34:46Z` — **Amira Hassan**: fix: Fix leave balance double-decrement behind feature flag
