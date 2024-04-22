@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16652
-- when: 2024-04-22T09:55:19Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 16653
+- when: 2024-04-22T11:07:52Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Simplify LMS progress calculation pipeline after incident review
-- checksum: dac30e1c293200311cb4e7fbc67df3eba37dd12db74ddc6bb67019100f7e6f75
+- kind: docs
+- message: Update API docs for project time entries
+- checksum: 8911fdf24a3da67f1908a15d88ac2b6da3ba2b5e5c40c6337497bcd195fa2d97
