@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16668 / 37897
+Progress: 16669 / 37897
 
-- `2024-04-21T04:18:28Z` — **Diego Alvarez**: Add milestone tracking for projects with better error codes
 - `2024-04-21T07:22:36Z` — **Hannah Lind**: Add instructor dashboard aggregate queries
 - `2024-04-21T08:23:45Z` — **Ava Chen**: fix: Fix race condition in notification queue with better error codes
 - `2024-04-21T08:47:40Z` — **Leo Petrov**: Optimize customer search query performance (#8632)
@@ -44,3 +43,4 @@ Progress: 16668 / 37897
 - `2024-04-22T16:49:29Z` — **Priya Nair**: Add signed URL pattern for file downloads behind feature flag
 - `2024-04-22T17:35:03Z` — **Hannah Lind**: security: Audit log permission grant/revoke events
 - `2024-04-22T18:01:20Z` — **Marcus Webb**: refactor: Simplify LMS progress calculation pipeline
+- `2024-04-22T18:02:26Z` — **Marcus Webb**: Document LMS certificate generation rules (#8669)
