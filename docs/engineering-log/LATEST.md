@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16669
-- when: 2024-04-22T18:02:26Z
+- commit_index: 16670
+- when: 2024-04-22T19:02:43Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: docs
-- message: Document LMS certificate generation rules (#8669)
-- checksum: d72452d1f36317fd985cdeef9e20c5eadc11a26fc014a556c7424cd70a1f10cb
+- kind: feat
+- message: Add file attachment metadata model across packages
+- checksum: 33ec151f4e7c15d8576e9f0c2dfa1eb982378efe820bddf22b48ac95c08d9646
