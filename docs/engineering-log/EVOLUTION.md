@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16648 / 37897
+Progress: 16649 / 37897
 
-- `2024-04-19T15:02:50Z` — **Hannah Lind**: Add LMS course and lesson schema
 - `2024-04-19T15:19:49Z` — **Ava Chen**: test: Add integration tests for lead conversion for multi-tenant path
 - `2024-04-19T15:21:20Z` — **Marcus Webb**: fix: Fix exam attempt score rounding in API gateway
 - `2024-04-19T16:03:53Z` — **Hannah Lind**: security: Restrict role assignment to org admins
@@ -44,3 +43,4 @@ Progress: 16648 / 37897
 - `2024-04-22T08:13:16Z` — **Marcus Webb**: chore: Refresh seed data for demo organization in API gateway
 - `2024-04-22T08:16:14Z` — **Ava Chen**: Update API docs for project time entries
 - `2024-04-22T09:02:44Z` — **Ava Chen**: chore: Align ESLint rules across packages for multi-tenant path
+- `2024-04-22T09:07:43Z` — **Leo Petrov**: security: Enforce tenant isolation on CRM list endpoints
