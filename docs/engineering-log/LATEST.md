@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16659
-- when: 2024-04-22T13:42:13Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 16660
+- when: 2024-04-22T13:57:19Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix attendance timezone boundary in API gateway
-- checksum: 37da1e5b6fbeec32be225f867714b7e1a90fa44f16fb60b85afb783258a710cc
+- kind: chore
+- message: Upgrade Prisma and regenerate client
+- checksum: 7989dccc570b188aae4e712da5fe64092b15484b96dbaf116e5d41254cb34ec6
