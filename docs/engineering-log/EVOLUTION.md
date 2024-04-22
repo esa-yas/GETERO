@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16665 / 37897
+Progress: 16666 / 37897
 
-- `2024-04-20T11:53:03Z` — **Hannah Lind**: Fix file upload MIME allowlist bypass
 - `2024-04-20T14:13:03Z` — **Jonah Blake**: Validate webhook secret length requirements
 - `2024-04-20T19:56:03Z` — **Jonah Blake**: Add sales pipeline and stage transitions behind feature flag
 - `2024-04-21T04:18:28Z` — **Diego Alvarez**: Add milestone tracking for projects with better error codes
@@ -44,3 +43,4 @@ Progress: 16665 / 37897
 - `2024-04-22T16:15:27Z` — **Riley Brooks**: Add learning path composition
 - `2024-04-22T16:37:08Z` — **Diego Alvarez**: feat: Add file attachment metadata model in API gateway
 - `2024-04-22T16:42:20Z` — **Diego Alvarez**: Add employee profile linked to users
+- `2024-04-22T16:49:29Z` — **Priya Nair**: Add signed URL pattern for file downloads behind feature flag
