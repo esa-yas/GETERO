@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16653
-- when: 2024-04-22T11:07:52Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 16654
+- when: 2024-04-22T11:52:58Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: docs
-- message: Update API docs for project time entries
-- checksum: 8911fdf24a3da67f1908a15d88ac2b6da3ba2b5e5c40c6337497bcd195fa2d97
+- kind: fix
+- message: fix: Fix exam attempt score rounding for multi-tenant path
+- checksum: 5800397be42b1025b8c162a4195e62d9119401a1f15b7fdda2823fd8f5147ff3

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16653 / 37897
+Progress: 16654 / 37897
 
-- `2024-04-19T17:26:18Z` — **Diego Alvarez**: Add sales pipeline and stage transitions across packages
 - `2024-04-19T17:31:39Z` — **Theo Martin**: Fix exam attempt score rounding behind feature flag
 - `2024-04-19T17:46:12Z` — **Kai Nakamura**: Add signed URL pattern for file downloads after incident review
 - `2024-04-19T18:11:00Z` — **Amira Hassan**: docs: Expand roadmap for education module epics with better error codes
@@ -44,3 +43,4 @@ Progress: 16653 / 37897
 - `2024-04-22T09:50:24Z` — **Amira Hassan**: chore: Upgrade Prisma and regenerate client in API gateway
 - `2024-04-22T09:55:19Z` — **Sofia Park**: refactor: Simplify LMS progress calculation pipeline after incident review
 - `2024-04-22T11:07:52Z` — **Jonah Blake**: Update API docs for project time entries
+- `2024-04-22T11:52:58Z` — **Diego Alvarez**: fix: Fix exam attempt score rounding for multi-tenant path
