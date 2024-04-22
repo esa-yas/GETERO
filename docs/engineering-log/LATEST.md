@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16667
-- when: 2024-04-22T17:35:03Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 16668
+- when: 2024-04-22T18:01:20Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: security
-- message: security: Audit log permission grant/revoke events
-- checksum: b4781ad6217db9dd4fa0dedebb89c5fa52096481f484440e0bc8f70dd4d6eef3
+- kind: refactor
+- message: refactor: Simplify LMS progress calculation pipeline
+- checksum: c7a7bf6bcadbb865d719f76576c646430ad9fd0e2ae3cbdc8533be3a4a44aef5
