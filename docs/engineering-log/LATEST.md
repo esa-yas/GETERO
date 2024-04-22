@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16675
-- when: 2024-04-22T23:07:54Z
+- commit_index: 16676
+- when: 2024-04-22T23:27:21Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 1
 - kind: fix
-- message: fix: Fix race condition in notification queue
-- checksum: ef869357f370acf71af8bd5c55aba8d81839a5e69c12477cdde73008ab74d926
+- message: fix: Fix CRM search pagination total count with better error codes
+- checksum: 390342e37ffef6c7ff52007b91c1b2461716cb1205e59be40785f833a07d3a11

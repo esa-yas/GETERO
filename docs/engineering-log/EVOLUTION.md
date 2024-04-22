@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16675 / 37897
+Progress: 16676 / 37897
 
-- `2024-04-21T11:55:03Z` — **Sofia Park**: feat: Add deal tracking activity timeline
 - `2024-04-21T14:24:19Z` — **Sofia Park**: Enforce tenant isolation on CRM list endpoints (#8637)
 - `2024-04-21T14:31:49Z` — **Noah Okonkwo**: fix: Fix CRM search pagination total count
 - `2024-04-21T19:12:37Z` — **Marcus Webb**: Add course enrollment integration coverage
@@ -44,3 +43,4 @@ Progress: 16675 / 37897
 - `2024-04-22T20:31:56Z` — **Amira Hassan**: feat: Add skills taxonomy and employee skills with better error codes
 - `2024-04-22T22:36:05Z` — **Amira Hassan**: Fix CRM search pagination total count (#8674)
 - `2024-04-22T23:07:54Z` — **Priya Nair**: fix: Fix race condition in notification queue
+- `2024-04-22T23:27:21Z` — **Priya Nair**: fix: Fix CRM search pagination total count with better error codes
