@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16641
-- when: 2024-04-22T05:37:52Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 16642
+- when: 2024-04-22T06:34:14Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Reorganize Fastify plugin registration order
-- checksum: 592fb5637f31ed510993ce3b5faea3647e9d78fce78963d593f749f7b6fd657b
+- kind: chore
+- message: chore: Align ESLint rules across packages with better error codes
+- checksum: fd523371480f0a392e00a58fcfef4ecc9dc112062879fb42b5d5c353d4a32bab
