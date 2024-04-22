@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16662 / 37897
+Progress: 16663 / 37897
 
-- `2024-04-19T21:58:01Z` — **Diego Alvarez**: docs: Document LMS certificate generation rules across packages
 - `2024-04-20T10:18:49Z` — **Hannah Lind**: security: Audit log permission grant/revoke events
 - `2024-04-20T10:51:55Z` — **Jonah Blake**: feat: Add attendance clock-in/out endpoints across packages
 - `2024-04-20T11:53:03Z` — **Hannah Lind**: Fix file upload MIME allowlist bypass
@@ -44,3 +43,4 @@ Progress: 16662 / 37897
 - `2024-04-22T13:57:19Z` — **Marcus Webb**: Upgrade Prisma and regenerate client
 - `2024-04-22T13:59:20Z` — **Riley Brooks**: fix: Fix course enrollment capacity race for multi-tenant path
 - `2024-04-22T16:03:33Z` — **Riley Brooks**: Fix course enrollment capacity race behind feature flag
+- `2024-04-22T16:15:27Z` — **Riley Brooks**: Add learning path composition

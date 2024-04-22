@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16662
-- when: 2024-04-22T16:03:33Z
+- commit_index: 16663
+- when: 2024-04-22T16:15:27Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix course enrollment capacity race behind feature flag
-- checksum: 9d54832c62af578ed83a08d5b3ecdc812bbee735999ccbe64d7d9fd7aeb4a227
+- kind: feat
+- message: Add learning path composition
+- checksum: 795b1a51ffb0473bcab4eb11c3d9b1ba76ef6456817db87249905338f28997b8
