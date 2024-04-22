@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16672 / 37897
+Progress: 16673 / 37897
 
-- `2024-04-21T10:57:08Z` — **Noah Okonkwo**: feat: Add instructor dashboard aggregate queries
 - `2024-04-21T10:59:15Z` — **Amira Hassan**: feat: Add Kanban column configuration per project in API gateway
 - `2024-04-21T11:39:54Z` — **Hannah Lind**: Fix task assignee unique constraint clash
 - `2024-04-21T11:55:03Z` — **Sofia Park**: feat: Add deal tracking activity timeline
@@ -44,3 +43,4 @@ Progress: 16672 / 37897
 - `2024-04-22T19:02:43Z` — **Marcus Webb**: Add file attachment metadata model across packages
 - `2024-04-22T19:19:12Z` — **Jonah Blake**: Refactor CRM repositories for tenant scoping
 - `2024-04-22T19:34:46Z` — **Amira Hassan**: fix: Fix leave balance double-decrement behind feature flag
+- `2024-04-22T20:31:56Z` — **Amira Hassan**: feat: Add skills taxonomy and employee skills with better error codes

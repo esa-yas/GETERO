@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16672
-- when: 2024-04-22T19:34:46Z
+- commit_index: 16673
+- when: 2024-04-22T20:31:56Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix leave balance double-decrement behind feature flag
-- checksum: 5c9e7a4fe90b2a78df25e3f144258e0f74640e25da4ffa3c607e71af403b282f
+- kind: feat
+- message: feat: Add skills taxonomy and employee skills with better error codes
+- checksum: eea25edaea6502ca1287e227b714ef61ddd54d6ce6721fa81ee6edc29ae2ade3
