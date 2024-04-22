@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16660 / 37897
+Progress: 16661 / 37897
 
-- `2024-04-19T19:40:50Z` — **Hannah Lind**: fix: Fix course enrollment capacity race (#8621)
 - `2024-04-19T20:05:23Z` — **Kai Nakamura**: feat: Add notification center scaffolding behind feature flag
 - `2024-04-19T21:58:01Z` — **Diego Alvarez**: docs: Document LMS certificate generation rules across packages
 - `2024-04-20T10:18:49Z` — **Hannah Lind**: security: Audit log permission grant/revoke events
@@ -44,3 +43,4 @@ Progress: 16660 / 37897
 - `2024-04-22T13:31:36Z` — **Leo Petrov**: test: Expand CRM customer search unit tests
 - `2024-04-22T13:42:13Z` — **Elena Rossi**: Fix attendance timezone boundary in API gateway
 - `2024-04-22T13:57:19Z` — **Marcus Webb**: Upgrade Prisma and regenerate client
+- `2024-04-22T13:59:20Z` — **Riley Brooks**: fix: Fix course enrollment capacity race for multi-tenant path
