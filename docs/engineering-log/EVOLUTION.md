@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16651 / 37897
+Progress: 16652 / 37897
 
-- `2024-04-19T16:03:53Z` — **Hannah Lind**: security: Restrict role assignment to org admins
 - `2024-04-19T17:04:49Z` — **Riley Brooks**: test: Add leave approval workflow tests behind feature flag
 - `2024-04-19T17:26:18Z` — **Diego Alvarez**: Add sales pipeline and stage transitions across packages
 - `2024-04-19T17:31:39Z` — **Theo Martin**: Fix exam attempt score rounding behind feature flag
@@ -44,3 +43,4 @@ Progress: 16651 / 37897
 - `2024-04-22T09:07:43Z` — **Leo Petrov**: security: Enforce tenant isolation on CRM list endpoints
 - `2024-04-22T09:41:27Z` — **Noah Okonkwo**: security: Validate webhook secret length requirements behind feature flag
 - `2024-04-22T09:50:24Z` — **Amira Hassan**: chore: Upgrade Prisma and regenerate client in API gateway
+- `2024-04-22T09:55:19Z` — **Sofia Park**: refactor: Simplify LMS progress calculation pipeline after incident review

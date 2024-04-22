@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16651
-- when: 2024-04-22T09:50:24Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 16652
+- when: 2024-04-22T09:55:19Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Upgrade Prisma and regenerate client in API gateway
-- checksum: 238170aff9d09737fb508e4f86288a74e12f67b47e3153d9415a49b119c041ba
+- kind: refactor
+- message: refactor: Simplify LMS progress calculation pipeline after incident review
+- checksum: dac30e1c293200311cb4e7fbc67df3eba37dd12db74ddc6bb67019100f7e6f75
