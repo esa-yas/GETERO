@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16670
-- when: 2024-04-22T19:02:43Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 16671
+- when: 2024-04-22T19:19:12Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: feat
-- message: Add file attachment metadata model across packages
-- checksum: 33ec151f4e7c15d8576e9f0c2dfa1eb982378efe820bddf22b48ac95c08d9646
+- kind: refactor
+- message: Refactor CRM repositories for tenant scoping
+- checksum: 2181fd035fad1a0b6640db25558665df05aa56659ae64e26fdd713fe88175864
