@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16646
-- when: 2024-04-22T08:13:16Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 16647
+- when: 2024-04-22T08:16:14Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Refresh seed data for demo organization in API gateway
-- checksum: c06e2d2c6c998a923257b660f9b9342c672159b1881c5bebb83e1eb24efce8aa
+- kind: docs
+- message: Update API docs for project time entries
+- checksum: 8063693d319ae08ec5da32b7bb4f055408795b1408e015f0ae763e86a6c14378
