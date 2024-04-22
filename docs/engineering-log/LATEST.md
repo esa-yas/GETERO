@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16658
-- when: 2024-04-22T13:31:36Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 16659
+- when: 2024-04-22T13:42:13Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: test
-- message: test: Expand CRM customer search unit tests
-- checksum: 58bf35a324f6bca52da246d3f978aaa38240c59ca1c56156a80a6064464797eb
+- kind: fix
+- message: Fix attendance timezone boundary in API gateway
+- checksum: 37da1e5b6fbeec32be225f867714b7e1a90fa44f16fb60b85afb783258a710cc
