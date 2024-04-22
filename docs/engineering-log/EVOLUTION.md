@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16656 / 37897
+Progress: 16657 / 37897
 
-- `2024-04-19T18:11:00Z` — **Amira Hassan**: docs: Expand roadmap for education module epics with better error codes
 - `2024-04-19T19:10:03Z` — **Amira Hassan**: chore: Update React Query defaults for stale times
 - `2024-04-19T19:18:13Z` — **Kai Nakamura**: Fix race condition in notification queue
 - `2024-04-19T19:24:27Z` — **Kai Nakamura**: Expand CRM customer search unit tests (#8620)
@@ -44,3 +43,4 @@ Progress: 16656 / 37897
 - `2024-04-22T11:52:58Z` — **Diego Alvarez**: fix: Fix exam attempt score rounding for multi-tenant path
 - `2024-04-22T11:58:08Z` — **Diego Alvarez**: docs: Document CRM pipeline stage contracts after incident review
 - `2024-04-22T11:59:24Z` — **Ava Chen**: refactor: Extract project permission checks shared helper for multi-tenant path
+- `2024-04-22T13:26:41Z` — **Leo Petrov**: test: Add course enrollment integration coverage
