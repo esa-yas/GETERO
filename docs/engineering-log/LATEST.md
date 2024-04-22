@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16643
-- when: 2024-04-22T07:39:16Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 16644
+- when: 2024-04-22T08:05:41Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix attendance timezone boundary across packages
-- checksum: 77a5dbcb0c26cb82af7ad96b52c0f61374bef31830b765ff60e27d03a40e7ccb
+- kind: feat
+- message: Add milestone tracking for projects behind feature flag
+- checksum: bde6813671770065473e356c9d9a16d0ce16d1edf93fa517f4e88abb7dfb2ed4
