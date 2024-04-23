@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16676 / 37897
+Progress: 16677 / 37897
 
-- `2024-04-21T14:24:19Z` — **Sofia Park**: Enforce tenant isolation on CRM list endpoints (#8637)
 - `2024-04-21T14:31:49Z` — **Noah Okonkwo**: fix: Fix CRM search pagination total count
 - `2024-04-21T19:12:37Z` — **Marcus Webb**: Add course enrollment integration coverage
 - `2024-04-21T20:51:55Z` — **Marcus Webb**: fix: Fix course enrollment capacity race
@@ -44,3 +43,4 @@ Progress: 16676 / 37897
 - `2024-04-22T22:36:05Z` — **Amira Hassan**: Fix CRM search pagination total count (#8674)
 - `2024-04-22T23:07:54Z` — **Priya Nair**: fix: Fix race condition in notification queue
 - `2024-04-22T23:27:21Z` — **Priya Nair**: fix: Fix CRM search pagination total count with better error codes
+- `2024-04-23T00:25:11Z` — **Amira Hassan**: test: Add course enrollment integration coverage

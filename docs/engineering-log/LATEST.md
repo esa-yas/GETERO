@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16676
-- when: 2024-04-22T23:27:21Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 16677
+- when: 2024-04-23T00:25:11Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix CRM search pagination total count with better error codes
-- checksum: 390342e37ffef6c7ff52007b91c1b2461716cb1205e59be40785f833a07d3a11
+- kind: test
+- message: test: Add course enrollment integration coverage
+- checksum: 9918be2bb0936ddfde3b33ad76c40eafa6cd6d6c8463ad58ecf619ab2a386fb1
