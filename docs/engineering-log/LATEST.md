@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16697
-- when: 2024-04-23T20:24:04Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 16698
+- when: 2024-04-23T20:39:14Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add project kanban move regression tests
-- checksum: d7f714ca1bce893252745481ae0dc2868b7b6f2b0b18f187feea0194b7ef6f86
+- kind: perf
+- message: Batch notification inserts for burst events
+- checksum: acfeb3aa1923a93544b0feed36c9f8c7812572a97163f7af11d14bd9238e9c95

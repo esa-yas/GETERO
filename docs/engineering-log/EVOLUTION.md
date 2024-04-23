@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16697 / 37897
+Progress: 16698 / 37897
 
-- `2024-04-22T13:31:36Z` — **Leo Petrov**: test: Expand CRM customer search unit tests
 - `2024-04-22T13:42:13Z` — **Elena Rossi**: Fix attendance timezone boundary in API gateway
 - `2024-04-22T13:57:19Z` — **Marcus Webb**: Upgrade Prisma and regenerate client
 - `2024-04-22T13:59:20Z` — **Riley Brooks**: fix: Fix course enrollment capacity race for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 16697 / 37897
 - `2024-04-23T17:13:18Z` — **Grace Osei**: docs: Add HR leave policy configuration guide (#8695)
 - `2024-04-23T19:05:24Z` — **Amira Hassan**: Add leave approval workflow tests with better error codes
 - `2024-04-23T20:24:04Z` — **Diego Alvarez**: test: Add project kanban move regression tests
+- `2024-04-23T20:39:14Z` — **Jonah Blake**: Batch notification inserts for burst events
