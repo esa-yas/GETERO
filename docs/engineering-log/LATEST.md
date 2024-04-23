@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16687
-- when: 2024-04-23T12:47:53Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 16688
+- when: 2024-04-23T13:55:16Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: test
-- message: Add contract validation schema tests in API gateway
-- checksum: c0e60fe21ad07dec6871bc43aafc363d08129392727e0937e7c1a70fa928ab53
+- kind: security
+- message: security: Restrict role assignment to org admins across packages
+- checksum: 3ed8e25cdc25508c2212e216d8cb5434b6bb1934e0ea6740601eccfe0f3375a7
