@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16689 / 37897
+Progress: 16690 / 37897
 
-- `2024-04-22T09:41:27Z` — **Noah Okonkwo**: security: Validate webhook secret length requirements behind feature flag
 - `2024-04-22T09:50:24Z` — **Amira Hassan**: chore: Upgrade Prisma and regenerate client in API gateway
 - `2024-04-22T09:55:19Z` — **Sofia Park**: refactor: Simplify LMS progress calculation pipeline after incident review
 - `2024-04-22T11:07:52Z` — **Jonah Blake**: Update API docs for project time entries
@@ -44,3 +43,4 @@ Progress: 16689 / 37897
 - `2024-04-23T12:47:53Z` — **Kai Nakamura**: Add contract validation schema tests in API gateway
 - `2024-04-23T13:55:16Z` — **Leo Petrov**: security: Restrict role assignment to org admins across packages
 - `2024-04-23T14:09:28Z` — **Amira Hassan**: refactor: Refactor CRM repositories for tenant scoping behind feature flag
+- `2024-04-23T14:43:25Z` — **Grace Osei**: Fix leave balance double-decrement behind feature flag
