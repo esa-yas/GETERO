@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16684
-- when: 2024-04-23T08:49:30Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 16685
+- when: 2024-04-23T10:42:11Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: perf
-- message: Optimize customer search query performance
-- checksum: 33c5a01c486f876b139f9c3c5d8964b3712643a8ccac14b849d29f254128f5a2
+- kind: fix
+- message: fix: Fix WebSocket reconnect storm on mobile networks in API gateway
+- checksum: 7e41720bbaec117d3a7472c47d5a5ca3a61c97a5c0ddf55674d16f6f4116a64a
