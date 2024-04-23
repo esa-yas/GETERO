@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16690
-- when: 2024-04-23T14:43:25Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 16691
+- when: 2024-04-23T15:11:56Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix leave balance double-decrement behind feature flag
-- checksum: a0a7360620bda8cf80c68ab9cea9e948c5bf08fc2417962f2249993ecff40597
+- kind: feat
+- message: feat: Add sales pipeline and stage transitions after incident review
+- checksum: 7576f555df1da0f95ba5d155050cf786aff71b13de25734299da3d97b55c7c3d
