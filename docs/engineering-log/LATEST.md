@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16694
-- when: 2024-04-23T16:41:15Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 16695
+- when: 2024-04-23T17:13:18Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: security
-- message: security: Add signed URL pattern for file downloads with better error codes
-- checksum: 2621fe7a160016bbbcf0f018345b12fe65abc4fcf55781fdf2fb2e2d407fba0f
+- kind: docs
+- message: docs: Add HR leave policy configuration guide (#8695)
+- checksum: a505eb821875ddfc844c1941cec8a6d23ad78c80d96c5a04fff2b86112f2d12a

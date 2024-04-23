@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16694 / 37897
+Progress: 16695 / 37897
 
-- `2024-04-22T11:58:08Z` — **Diego Alvarez**: docs: Document CRM pipeline stage contracts after incident review
 - `2024-04-22T11:59:24Z` — **Ava Chen**: refactor: Extract project permission checks shared helper for multi-tenant path
 - `2024-04-22T13:26:41Z` — **Leo Petrov**: test: Add course enrollment integration coverage
 - `2024-04-22T13:31:36Z` — **Leo Petrov**: test: Expand CRM customer search unit tests
@@ -44,3 +43,4 @@ Progress: 16694 / 37897
 - `2024-04-23T15:45:14Z` — **Noah Okonkwo**: Add signed URL pattern for file downloads across packages
 - `2024-04-23T16:38:36Z` — **Riley Brooks**: Cache dashboard KPI partial aggregates
 - `2024-04-23T16:41:15Z` — **Noah Okonkwo**: security: Add signed URL pattern for file downloads with better error codes
+- `2024-04-23T17:13:18Z` — **Grace Osei**: docs: Add HR leave policy configuration guide (#8695)
