@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16688
-- when: 2024-04-23T13:55:16Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 16689
+- when: 2024-04-23T14:09:28Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: security
-- message: security: Restrict role assignment to org admins across packages
-- checksum: 3ed8e25cdc25508c2212e216d8cb5434b6bb1934e0ea6740601eccfe0f3375a7
+- kind: refactor
+- message: refactor: Refactor CRM repositories for tenant scoping behind feature flag
+- checksum: 376e20b5776408e522dabe8e60349739071e29151e848ca731d645b1fc6b14c4
