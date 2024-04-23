@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16696
-- when: 2024-04-23T19:05:24Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 16697
+- when: 2024-04-23T20:24:04Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
 - kind: test
-- message: Add leave approval workflow tests with better error codes
-- checksum: 25bae38708018471cf162efa59a618e5b0187535a4af3994b007677197903c2e
+- message: test: Add project kanban move regression tests
+- checksum: d7f714ca1bce893252745481ae0dc2868b7b6f2b0b18f187feea0194b7ef6f86
