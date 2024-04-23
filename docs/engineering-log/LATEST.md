@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16695
-- when: 2024-04-23T17:13:18Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 16696
+- when: 2024-04-23T19:05:24Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Add HR leave policy configuration guide (#8695)
-- checksum: a505eb821875ddfc844c1941cec8a6d23ad78c80d96c5a04fff2b86112f2d12a
+- kind: test
+- message: Add leave approval workflow tests with better error codes
+- checksum: 25bae38708018471cf162efa59a618e5b0187535a4af3994b007677197903c2e
