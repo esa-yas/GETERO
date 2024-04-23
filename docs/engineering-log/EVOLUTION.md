@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16677 / 37897
+Progress: 16678 / 37897
 
-- `2024-04-21T14:31:49Z` — **Noah Okonkwo**: fix: Fix CRM search pagination total count
 - `2024-04-21T19:12:37Z` — **Marcus Webb**: Add course enrollment integration coverage
 - `2024-04-21T20:51:55Z` — **Marcus Webb**: fix: Fix course enrollment capacity race
 - `2024-04-22T05:37:52Z` — **Noah Okonkwo**: refactor: Reorganize Fastify plugin registration order
@@ -44,3 +43,4 @@ Progress: 16677 / 37897
 - `2024-04-22T23:07:54Z` — **Priya Nair**: fix: Fix race condition in notification queue
 - `2024-04-22T23:27:21Z` — **Priya Nair**: fix: Fix CRM search pagination total count with better error codes
 - `2024-04-23T00:25:11Z` — **Amira Hassan**: test: Add course enrollment integration coverage
+- `2024-04-23T01:41:27Z` — **Marcus Webb**: Fix soft-deleted customers appearing in search across packages

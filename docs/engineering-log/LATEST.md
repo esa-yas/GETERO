@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16677
-- when: 2024-04-23T00:25:11Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 16678
+- when: 2024-04-23T01:41:27Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add course enrollment integration coverage
-- checksum: 9918be2bb0936ddfde3b33ad76c40eafa6cd6d6c8463ad58ecf619ab2a386fb1
+- kind: fix
+- message: Fix soft-deleted customers appearing in search across packages
+- checksum: 8d897d95930b485a8f205bf397d50d87e6c165fb05411777b0ff58dbc64954bc
