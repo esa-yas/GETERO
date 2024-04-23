@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16682
-- when: 2024-04-23T07:13:28Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 16683
+- when: 2024-04-23T08:31:55Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: feat
-- message: Add employee profile linked to users behind feature flag
-- checksum: 73735bc38db9c29bd9e93da3c1b1fbc0a23f9d8a260b04a536f3be186c66849d
+- kind: test
+- message: Add integration tests for lead conversion
+- checksum: e6b0456d1de3d483cb6e0a839e4ce17c7398d626653edc83cd7a833b7e04adbf
