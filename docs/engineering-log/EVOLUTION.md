@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16707 / 37897
+Progress: 16708 / 37897
 
-- `2024-04-22T18:01:20Z` — **Marcus Webb**: refactor: Simplify LMS progress calculation pipeline
 - `2024-04-22T18:02:26Z` — **Marcus Webb**: Document LMS certificate generation rules (#8669)
 - `2024-04-22T19:02:43Z` — **Marcus Webb**: Add file attachment metadata model across packages
 - `2024-04-22T19:19:12Z` — **Jonah Blake**: Refactor CRM repositories for tenant scoping
@@ -44,3 +43,4 @@ Progress: 16707 / 37897
 - `2024-04-24T08:19:05Z` — **Grace Osei**: Add signed URL pattern for file downloads for multi-tenant path
 - `2024-04-24T08:39:42Z` — **Grace Osei**: Restrict role assignment to org admins (#8706)
 - `2024-04-24T09:10:07Z` — **Jonah Blake**: feat: Add performance review cycle entities (#8707)
+- `2024-04-24T09:15:16Z` — **Jonah Blake**: Expand roadmap for education module epics
