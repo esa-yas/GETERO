@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16728 / 37897
+Progress: 16729 / 37897
 
-- `2024-04-23T14:09:28Z` — **Amira Hassan**: refactor: Refactor CRM repositories for tenant scoping behind feature flag
 - `2024-04-23T14:43:25Z` — **Grace Osei**: Fix leave balance double-decrement behind feature flag
 - `2024-04-23T15:11:56Z` — **Riley Brooks**: feat: Add sales pipeline and stage transitions after incident review
 - `2024-04-23T15:45:14Z` — **Noah Okonkwo**: Add signed URL pattern for file downloads across packages
@@ -44,3 +43,4 @@ Progress: 16728 / 37897
 - `2024-04-24T19:06:06Z` — **Noah Okonkwo**: Update React Query defaults for stale times across packages
 - `2024-04-24T19:55:25Z` — **Sofia Park**: docs: Add HR leave policy configuration guide
 - `2024-04-24T20:05:30Z` — **Priya Nair**: Upgrade Prisma and regenerate client across packages
+- `2024-04-24T20:07:20Z` — **Jonah Blake**: fix: Fix race condition in notification queue
