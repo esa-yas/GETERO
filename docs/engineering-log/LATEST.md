@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16712
-- when: 2024-04-24T12:16:56Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 16713
+- when: 2024-04-24T12:30:57Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: refactor
-- message: Simplify LMS progress calculation pipeline across packages
-- checksum: f4f22680095caf7e5561b6f65d4e4e6d163f9191cd44967efc53a2fafd6e02a6
+- kind: security
+- message: Audit log permission grant/revoke events behind feature flag
+- checksum: 3d77a9b5658c625b06f78e22cb1535d1724823194846cc669ebc04cde3918917

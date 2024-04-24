@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16712 / 37897
+Progress: 16713 / 37897
 
-- `2024-04-22T20:31:56Z` — **Amira Hassan**: feat: Add skills taxonomy and employee skills with better error codes
 - `2024-04-22T22:36:05Z` — **Amira Hassan**: Fix CRM search pagination total count (#8674)
 - `2024-04-22T23:07:54Z` — **Priya Nair**: fix: Fix race condition in notification queue
 - `2024-04-22T23:27:21Z` — **Priya Nair**: fix: Fix CRM search pagination total count with better error codes
@@ -44,3 +43,4 @@ Progress: 16712 / 37897
 - `2024-04-24T09:29:26Z` — **Sofia Park**: Fix WebSocket reconnect storm on mobile networks with better error codes
 - `2024-04-24T11:36:07Z` — **Marcus Webb**: chore: Refresh seed data for demo organization across packages
 - `2024-04-24T12:16:56Z` — **Theo Martin**: Simplify LMS progress calculation pipeline across packages
+- `2024-04-24T12:30:57Z` — **Ava Chen**: Audit log permission grant/revoke events behind feature flag
