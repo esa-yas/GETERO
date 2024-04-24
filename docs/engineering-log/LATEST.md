@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16730
-- when: 2024-04-24T20:11:44Z
+- commit_index: 16731
+- when: 2024-04-24T20:26:55Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix leave balance double-decrement
-- checksum: 647b0004adf3b390d5b499b0227b8350564d860c2303b164f1a98797813afee8
+- kind: feat
+- message: Add webhook endpoint registration
+- checksum: 88c37929f21a239eeafc2e8b2200cf4ce408672c3b97b79980c497a6cee1a768
