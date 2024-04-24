@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16723
-- when: 2024-04-24T17:44:26Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 16724
+- when: 2024-04-24T17:55:59Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix sprint date validation when overlapping in API gateway
-- checksum: c001517bba84cbaf57be12d8662dff16e3cbe9b16247d3687e9f673fcf5e93f3
+- kind: feat
+- message: Add skills taxonomy and employee skills
+- checksum: 2703bdcd56507e7023e64d04bddc40155452739a023bddc043691317f36ca5f4
