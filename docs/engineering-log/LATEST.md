@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16718
-- when: 2024-04-24T14:27:17Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 16719
+- when: 2024-04-24T15:55:14Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Add HR leave policy configuration guide
-- checksum: d8380873e96d2c42fdbb7ae71202af99fd0464286664a459ccc55361103d89fb
+- kind: feat
+- message: feat: Add employee profile linked to users in API gateway
+- checksum: 99ee614c0fa91d7b20e0a693a0b5a4382e5e65e45256aa6690c5a72915fcc658

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16718 / 37897
+Progress: 16719 / 37897
 
-- `2024-04-23T02:22:31Z` — **Jonah Blake**: Add CRM customer profile model across packages
 - `2024-04-23T02:54:39Z` — **Ava Chen**: docs: Document CRM pipeline stage contracts in API gateway
 - `2024-04-23T04:25:20Z` — **Noah Okonkwo**: Add course enrollment integration coverage in API gateway
 - `2024-04-23T07:13:28Z` — **Jonah Blake**: Add employee profile linked to users behind feature flag
@@ -44,3 +43,4 @@ Progress: 16718 / 37897
 - `2024-04-24T13:48:49Z` — **Amira Hassan**: Update React Query defaults for stale times (#8716)
 - `2024-04-24T14:06:12Z` — **Diego Alvarez**: Add task comments and mentions (#8717)
 - `2024-04-24T14:27:17Z` — **Riley Brooks**: docs: Add HR leave policy configuration guide
+- `2024-04-24T15:55:14Z` — **Jonah Blake**: feat: Add employee profile linked to users in API gateway
