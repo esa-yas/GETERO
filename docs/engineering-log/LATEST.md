@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16725
-- when: 2024-04-24T18:15:38Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 16726
+- when: 2024-04-24T19:06:06Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: test
-- message: Add contract validation schema tests in API gateway
-- checksum: 4b152b89ae6d6189875723c0e78d6870cba5abcfe952ff645fbb0ffd67a59372
+- kind: chore
+- message: Update React Query defaults for stale times across packages
+- checksum: 10b351a91639d1de7b9528a4be1818dc4f4aa5484e053b73a11d12c68e9db426
