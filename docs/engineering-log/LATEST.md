@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16727
-- when: 2024-04-24T19:55:25Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 16728
+- when: 2024-04-24T20:05:30Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Add HR leave policy configuration guide
-- checksum: 54471f35ab97de5850de940855c334afe578044dae0062fd8dab308742a432fa
+- kind: chore
+- message: Upgrade Prisma and regenerate client across packages
+- checksum: 2e7ffb96f4549f694af671c7911c95ab1b4b5b5493cd040c3018a05ef156b2c6
