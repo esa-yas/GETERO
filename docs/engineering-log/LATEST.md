@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16721
-- when: 2024-04-24T17:15:15Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 16722
+- when: 2024-04-24T17:44:23Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix attendance timezone boundary
-- checksum: e28898e4141567d78c900a06e1e11a0d6f69304108daca359f9de950e4b1ee8d
+- kind: test
+- message: Add integration tests for lead conversion in API gateway
+- checksum: 32b8ba5d6986074842441b7120dfa260cbd3cc98c5a79572fd708f9756adbdac
