@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16711
-- when: 2024-04-24T11:36:07Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 16712
+- when: 2024-04-24T12:16:56Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Refresh seed data for demo organization across packages
-- checksum: 7a7530bab1d09ef60ab3a113db6b82ca2b297b8fb69505a6f3f55e80b43fba44
+- kind: refactor
+- message: Simplify LMS progress calculation pipeline across packages
+- checksum: f4f22680095caf7e5561b6f65d4e4e6d163f9191cd44967efc53a2fafd6e02a6
