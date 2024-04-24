@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16710
-- when: 2024-04-24T09:29:26Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 16711
+- when: 2024-04-24T11:36:07Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix WebSocket reconnect storm on mobile networks with better error codes
-- checksum: 37b7e0f34dcb8c48bbb1054b8e27d2fab6dbcaed4a908046d2b8ba86ff9a48e9
+- kind: chore
+- message: chore: Refresh seed data for demo organization across packages
+- checksum: 7a7530bab1d09ef60ab3a113db6b82ca2b297b8fb69505a6f3f55e80b43fba44
