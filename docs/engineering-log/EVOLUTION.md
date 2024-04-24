@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16709 / 37897
+Progress: 16710 / 37897
 
-- `2024-04-22T19:02:43Z` — **Marcus Webb**: Add file attachment metadata model across packages
 - `2024-04-22T19:19:12Z` — **Jonah Blake**: Refactor CRM repositories for tenant scoping
 - `2024-04-22T19:34:46Z` — **Amira Hassan**: fix: Fix leave balance double-decrement behind feature flag
 - `2024-04-22T20:31:56Z` — **Amira Hassan**: feat: Add skills taxonomy and employee skills with better error codes
@@ -44,3 +43,4 @@ Progress: 16709 / 37897
 - `2024-04-24T09:10:07Z` — **Jonah Blake**: feat: Add performance review cycle entities (#8707)
 - `2024-04-24T09:15:16Z` — **Jonah Blake**: Expand roadmap for education module epics
 - `2024-04-24T09:26:14Z` — **Diego Alvarez**: feat: Add time entry logging API with better error codes
+- `2024-04-24T09:29:26Z` — **Sofia Park**: Fix WebSocket reconnect storm on mobile networks with better error codes

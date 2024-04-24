@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16709
-- when: 2024-04-24T09:26:14Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 16710
+- when: 2024-04-24T09:29:26Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add time entry logging API with better error codes
-- checksum: ffa20e1fa4fcd78582c41dcd3ccde47205d7ce09ff3c21b5616430c75679a8e6
+- kind: fix
+- message: Fix WebSocket reconnect storm on mobile networks with better error codes
+- checksum: 37b7e0f34dcb8c48bbb1054b8e27d2fab6dbcaed4a908046d2b8ba86ff9a48e9
