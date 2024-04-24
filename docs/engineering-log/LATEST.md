@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16716
-- when: 2024-04-24T13:48:49Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 16717
+- when: 2024-04-24T14:06:12Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: chore
-- message: Update React Query defaults for stale times (#8716)
-- checksum: b3a4609de56a83e40edb107418bf5c69478ecd31f781fca7b52240717637b2cd
+- kind: feat
+- message: Add task comments and mentions (#8717)
+- checksum: 4b2e2e1c7e892e751c51856d3368fa9df4fbb5e776d6fe77c52abe00991213be

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16716 / 37897
+Progress: 16717 / 37897
 
-- `2024-04-23T00:25:11Z` — **Amira Hassan**: test: Add course enrollment integration coverage
 - `2024-04-23T01:41:27Z` — **Marcus Webb**: Fix soft-deleted customers appearing in search across packages
 - `2024-04-23T02:22:31Z` — **Jonah Blake**: Add CRM customer profile model across packages
 - `2024-04-23T02:54:39Z` — **Ava Chen**: docs: Document CRM pipeline stage contracts in API gateway
@@ -44,3 +43,4 @@ Progress: 16716 / 37897
 - `2024-04-24T12:53:31Z` — **Noah Okonkwo**: Document LMS certificate generation rules
 - `2024-04-24T13:12:33Z` — **Amira Hassan**: Add milestone tracking for projects
 - `2024-04-24T13:48:49Z` — **Amira Hassan**: Update React Query defaults for stale times (#8716)
+- `2024-04-24T14:06:12Z` — **Diego Alvarez**: Add task comments and mentions (#8717)
