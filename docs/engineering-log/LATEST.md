@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16734
-- when: 2024-04-25T00:06:13Z
+- commit_index: 16735
+- when: 2024-04-25T04:16:46Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
 - kind: feat
-- message: Add learning path composition
-- checksum: 8a0a97806ee2fea197cbc4ad2f1b4378b87108f53e98f2984078f0fefa0ceaa5
+- message: feat: Add lead capture and qualification workflow
+- checksum: 3d5d3b4a512cef81d846cb27eebcf95bef0160a876891af06f7c9f3d093cc7fa
