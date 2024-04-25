@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16743
-- when: 2024-04-25T09:25:56Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 16744
+- when: 2024-04-25T10:30:00Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Reorganize Fastify plugin registration order
-- checksum: 79c3a396ea46180afa4bd3e2a50c02278fdea2f5629243f5b4984b30df99f4e3
+- kind: security
+- message: security: Restrict role assignment to org admins for multi-tenant path
+- checksum: 52833221c19f95488803e47cecad0a679103322e06daa6d765db95edfcdc1865
