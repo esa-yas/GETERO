@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16746 / 37897
+Progress: 16747 / 37897
 
-- `2024-04-24T09:10:07Z` — **Jonah Blake**: feat: Add performance review cycle entities (#8707)
 - `2024-04-24T09:15:16Z` — **Jonah Blake**: Expand roadmap for education module epics
 - `2024-04-24T09:26:14Z` — **Diego Alvarez**: feat: Add time entry logging API with better error codes
 - `2024-04-24T09:29:26Z` — **Sofia Park**: Fix WebSocket reconnect storm on mobile networks with better error codes
@@ -44,3 +43,4 @@ Progress: 16746 / 37897
 - `2024-04-25T10:30:00Z` — **Sofia Park**: security: Restrict role assignment to org admins for multi-tenant path
 - `2024-04-25T10:31:54Z` — **Theo Martin**: Update React Query defaults for stale times after incident review
 - `2024-04-25T11:41:46Z` — **Theo Martin**: test: Add leave approval workflow tests behind feature flag
+- `2024-04-25T11:43:38Z` — **Elena Rossi**: Document CRM pipeline stage contracts for multi-tenant path
