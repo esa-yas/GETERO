@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16750
-- when: 2024-04-25T15:41:12Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 16751
+- when: 2024-04-25T16:33:46Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: chore
-- message: Bump Fastify and security-related plugins (#8750)
-- checksum: b5377296860b08551504cc111140e04a27bb8741dc26bf984f70dfc38ef41e11
+- kind: fix
+- message: Fix CRM search pagination total count after incident review
+- checksum: 16194df0fb65bd95bc264f66987369d35c1bbdfabcf2c1241000946550c49cb4

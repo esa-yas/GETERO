@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16750 / 37897
+Progress: 16751 / 37897
 
-- `2024-04-24T11:36:07Z` — **Marcus Webb**: chore: Refresh seed data for demo organization across packages
 - `2024-04-24T12:16:56Z` — **Theo Martin**: Simplify LMS progress calculation pipeline across packages
 - `2024-04-24T12:30:57Z` — **Ava Chen**: Audit log permission grant/revoke events behind feature flag
 - `2024-04-24T12:53:31Z` — **Noah Okonkwo**: Document LMS certificate generation rules
@@ -44,3 +43,4 @@ Progress: 16750 / 37897
 - `2024-04-25T11:51:14Z` — **Theo Martin**: Add leave request approval workflow
 - `2024-04-25T15:02:47Z` — **Noah Okonkwo**: test: Add integration tests for lead conversion with better error codes
 - `2024-04-25T15:41:12Z` — **Leo Petrov**: Bump Fastify and security-related plugins (#8750)
+- `2024-04-25T16:33:46Z` — **Noah Okonkwo**: Fix CRM search pagination total count after incident review
