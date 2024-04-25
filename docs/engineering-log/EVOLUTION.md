@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16739 / 37897
+Progress: 16740 / 37897
 
-- `2024-04-23T22:20:47Z` — **Ava Chen**: feat: Add lesson progress tracking across packages
 - `2024-04-24T03:26:24Z` — **Hannah Lind**: Update API docs for project time entries with better error codes
 - `2024-04-24T04:45:09Z` — **Jonah Blake**: docs: Add HR leave policy configuration guide across packages
 - `2024-04-24T05:36:58Z` — **Jonah Blake**: feat: Add learning path composition
@@ -44,3 +43,4 @@ Progress: 16739 / 37897
 - `2024-04-25T05:57:24Z` — **Kai Nakamura**: Add covering indexes for task board queries behind feature flag
 - `2024-04-25T06:50:14Z` — **Amira Hassan**: feat: Add assignment submission flow
 - `2024-04-25T07:17:11Z` — **Hannah Lind**: Upgrade Prisma and regenerate client in API gateway
+- `2024-04-25T07:34:07Z` — **Theo Martin**: perf: Batch notification inserts for burst events
