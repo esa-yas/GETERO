@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16751
-- when: 2024-04-25T16:33:46Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 16752
+- when: 2024-04-25T17:43:38Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix CRM search pagination total count after incident review
-- checksum: 16194df0fb65bd95bc264f66987369d35c1bbdfabcf2c1241000946550c49cb4
+- kind: refactor
+- message: refactor: Reorganize Fastify plugin registration order
+- checksum: 0917854e5aa0a9c1efb3773a424c6d3904f4378d00f3a15dab93c7f7c41c1c75
