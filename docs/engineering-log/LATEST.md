@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16737
-- when: 2024-04-25T05:57:24Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 16738
+- when: 2024-04-25T06:50:14Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: perf
-- message: Add covering indexes for task board queries behind feature flag
-- checksum: bcb05cc61e8a0737d6c4116b91e9aa538b7bf42ef89716d0bd4b195395b2dbdd
+- kind: feat
+- message: feat: Add assignment submission flow
+- checksum: ba621d87d30de17a52a4dd80988c7400a00d616ae533a5015ef84c9f0f3063c8
