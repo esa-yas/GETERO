@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16754 / 37897
+Progress: 16755 / 37897
 
-- `2024-04-24T13:12:33Z` — **Amira Hassan**: Add milestone tracking for projects
 - `2024-04-24T13:48:49Z` — **Amira Hassan**: Update React Query defaults for stale times (#8716)
 - `2024-04-24T14:06:12Z` — **Diego Alvarez**: Add task comments and mentions (#8717)
 - `2024-04-24T14:27:17Z` — **Riley Brooks**: docs: Add HR leave policy configuration guide
@@ -44,3 +43,4 @@ Progress: 16754 / 37897
 - `2024-04-25T17:43:38Z` — **Hannah Lind**: refactor: Reorganize Fastify plugin registration order
 - `2024-04-25T17:49:02Z` — **Ava Chen**: Enforce tenant isolation on CRM list endpoints
 - `2024-04-25T18:43:41Z` — **Noah Okonkwo**: test: Expand CRM customer search unit tests for multi-tenant path
+- `2024-04-25T20:29:57Z` — **Marcus Webb**: perf: Add covering indexes for task board queries with better error codes
