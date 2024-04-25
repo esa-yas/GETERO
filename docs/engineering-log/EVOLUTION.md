@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16752 / 37897
+Progress: 16753 / 37897
 
-- `2024-04-24T12:30:57Z` — **Ava Chen**: Audit log permission grant/revoke events behind feature flag
 - `2024-04-24T12:53:31Z` — **Noah Okonkwo**: Document LMS certificate generation rules
 - `2024-04-24T13:12:33Z` — **Amira Hassan**: Add milestone tracking for projects
 - `2024-04-24T13:48:49Z` — **Amira Hassan**: Update React Query defaults for stale times (#8716)
@@ -44,3 +43,4 @@ Progress: 16752 / 37897
 - `2024-04-25T15:41:12Z` — **Leo Petrov**: Bump Fastify and security-related plugins (#8750)
 - `2024-04-25T16:33:46Z` — **Noah Okonkwo**: Fix CRM search pagination total count after incident review
 - `2024-04-25T17:43:38Z` — **Hannah Lind**: refactor: Reorganize Fastify plugin registration order
+- `2024-04-25T17:49:02Z` — **Ava Chen**: Enforce tenant isolation on CRM list endpoints
