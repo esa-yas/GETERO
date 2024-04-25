@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16744 / 37897
+Progress: 16745 / 37897
 
-- `2024-04-24T08:19:05Z` — **Grace Osei**: Add signed URL pattern for file downloads for multi-tenant path
 - `2024-04-24T08:39:42Z` — **Grace Osei**: Restrict role assignment to org admins (#8706)
 - `2024-04-24T09:10:07Z` — **Jonah Blake**: feat: Add performance review cycle entities (#8707)
 - `2024-04-24T09:15:16Z` — **Jonah Blake**: Expand roadmap for education module epics
@@ -44,3 +43,4 @@ Progress: 16744 / 37897
 - `2024-04-25T08:14:54Z` — **Diego Alvarez**: security: Validate webhook secret length requirements
 - `2024-04-25T09:25:56Z` — **Kai Nakamura**: refactor: Reorganize Fastify plugin registration order
 - `2024-04-25T10:30:00Z` — **Sofia Park**: security: Restrict role assignment to org admins for multi-tenant path
+- `2024-04-25T10:31:54Z` — **Theo Martin**: Update React Query defaults for stale times after incident review
