@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16735
-- when: 2024-04-25T04:16:46Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 16736
+- when: 2024-04-25T05:39:32Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add lead capture and qualification workflow
-- checksum: 3d5d3b4a512cef81d846cb27eebcf95bef0160a876891af06f7c9f3d093cc7fa
+- kind: refactor
+- message: refactor: Simplify LMS progress calculation pipeline
+- checksum: 4058bd8f5ac9a679daf02a19ff850cb81aef863712586002898918ae35965d4e
