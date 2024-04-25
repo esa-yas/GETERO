@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16745
-- when: 2024-04-25T10:31:54Z
+- commit_index: 16746
+- when: 2024-04-25T11:41:46Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: chore
-- message: Update React Query defaults for stale times after incident review
-- checksum: af2b46f7f08a3cedbc22ae263482af95d77e9f5b6fc7e73c98fa0c780b2f1c00
+- kind: test
+- message: test: Add leave approval workflow tests behind feature flag
+- checksum: ecb46eac12cd78d7b560ebc2d683bff1895402e006c27fb0bb3614331be3cc1f
