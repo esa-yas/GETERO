@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16755
-- when: 2024-04-25T20:29:57Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 16756
+- when: 2024-04-25T21:39:01Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Add covering indexes for task board queries with better error codes
-- checksum: a789a7e13f4082b21b4207382608e568200575b1987dbd61c5ed1ac473053349
+- kind: fix
+- message: fix: Fix attendance timezone boundary across packages
+- checksum: bf7ea572256979e9532fb7afe3937936d02fa9bbe972851ae16132491ded40d2
