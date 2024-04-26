@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16780
-- when: 2024-04-26T15:04:30Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 16781
+- when: 2024-04-26T15:33:59Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: chore
-- message: Bump Fastify and security-related plugins across packages
-- checksum: 14e024c6c47d2502e98a2099333822c216acb7f8447b788828e5e4a92686696e
+- kind: feat
+- message: feat: Add CRM customer profile model with better error codes
+- checksum: abfee3ed8fd52e0adb97b33fa8785c7a396191509ad0ab9b9634161aa004b391
