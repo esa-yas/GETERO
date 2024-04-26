@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16769 / 37897
+Progress: 16770 / 37897
 
-- `2024-04-24T20:11:44Z` — **Noah Okonkwo**: fix: Fix leave balance double-decrement
 - `2024-04-24T20:26:55Z` — **Noah Okonkwo**: Add webhook endpoint registration
 - `2024-04-24T22:57:26Z` — **Grace Osei**: Fix WebSocket reconnect storm on mobile networks in API gateway
 - `2024-04-24T23:24:32Z` — **Diego Alvarez**: test: Expand CRM customer search unit tests
@@ -44,3 +43,4 @@ Progress: 16769 / 37897
 - `2024-04-26T09:47:13Z` — **Priya Nair**: feat: Add project and task domain models
 - `2024-04-26T09:53:05Z` — **Priya Nair**: Add employee profile linked to users (#8768)
 - `2024-04-26T10:16:37Z` — **Priya Nair**: Update API docs for project time entries after incident review
+- `2024-04-26T10:25:11Z` — **Priya Nair**: test: Expand CRM customer search unit tests behind feature flag
