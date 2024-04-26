@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16784 / 37897
+Progress: 16785 / 37897
 
-- `2024-04-25T10:31:54Z` — **Theo Martin**: Update React Query defaults for stale times after incident review
 - `2024-04-25T11:41:46Z` — **Theo Martin**: test: Add leave approval workflow tests behind feature flag
 - `2024-04-25T11:43:38Z` — **Elena Rossi**: Document CRM pipeline stage contracts for multi-tenant path
 - `2024-04-25T11:51:14Z` — **Theo Martin**: Add leave request approval workflow
@@ -44,3 +43,4 @@ Progress: 16784 / 37897
 - `2024-04-26T15:45:12Z` — **Elena Rossi**: fix: Fix task assignee unique constraint clash (#8782)
 - `2024-04-26T16:02:35Z` — **Elena Rossi**: Fix WebSocket reconnect storm on mobile networks behind feature flag
 - `2024-04-26T16:16:26Z` — **Marcus Webb**: feat: Add milestone tracking for projects
+- `2024-04-26T17:04:51Z` — **Ava Chen**: Expand roadmap for education module epics with better error codes
