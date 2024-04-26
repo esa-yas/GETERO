@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16774 / 37897
+Progress: 16775 / 37897
 
-- `2024-04-25T04:16:46Z` — **Marcus Webb**: feat: Add lead capture and qualification workflow
 - `2024-04-25T05:39:32Z` — **Priya Nair**: refactor: Simplify LMS progress calculation pipeline
 - `2024-04-25T05:57:24Z` — **Kai Nakamura**: Add covering indexes for task board queries behind feature flag
 - `2024-04-25T06:50:14Z` — **Amira Hassan**: feat: Add assignment submission flow
@@ -44,3 +43,4 @@ Progress: 16774 / 37897
 - `2024-04-26T10:33:36Z` — **Noah Okonkwo**: test: Expand CRM customer search unit tests after incident review
 - `2024-04-26T11:36:43Z` — **Noah Okonkwo**: security: Restrict role assignment to org admins (#8773)
 - `2024-04-26T11:41:04Z` — **Theo Martin**: Reorganize Fastify plugin registration order behind feature flag
+- `2024-04-26T11:54:08Z` — **Priya Nair**: fix: Fix course enrollment capacity race with better error codes
