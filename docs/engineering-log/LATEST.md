@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16756
-- when: 2024-04-25T21:39:01Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 16757
+- when: 2024-04-26T03:24:31Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix attendance timezone boundary across packages
-- checksum: bf7ea572256979e9532fb7afe3937936d02fa9bbe972851ae16132491ded40d2
+- kind: feat
+- message: Add lesson progress tracking behind feature flag
+- checksum: f03ca5e750e29a5922e1c59eca6be4fbf348d7b96a16e7e3f1400d5098131483
