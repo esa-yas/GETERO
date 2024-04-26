@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16764
-- when: 2024-04-26T09:04:01Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 16765
+- when: 2024-04-26T09:29:34Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: feat
-- message: Add opportunity amount forecasting fields across packages
-- checksum: 19af01fa08e546d52a05abb3b8bfd07622a991d0a49c547c3d26705301df5966
+- kind: chore
+- message: Update React Query defaults for stale times with better error codes
+- checksum: 18113eb13c97e986ae3863b43a1897b38b032ca5c9da347ff3e1654bc48b2259
