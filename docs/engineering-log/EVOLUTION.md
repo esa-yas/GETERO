@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16766 / 37897
+Progress: 16767 / 37897
 
-- `2024-04-24T19:55:25Z` — **Sofia Park**: docs: Add HR leave policy configuration guide
 - `2024-04-24T20:05:30Z` — **Priya Nair**: Upgrade Prisma and regenerate client across packages
 - `2024-04-24T20:07:20Z` — **Jonah Blake**: fix: Fix race condition in notification queue
 - `2024-04-24T20:11:44Z` — **Noah Okonkwo**: fix: Fix leave balance double-decrement
@@ -44,3 +43,4 @@ Progress: 16766 / 37897
 - `2024-04-26T09:04:01Z` — **Grace Osei**: Add opportunity amount forecasting fields across packages
 - `2024-04-26T09:29:34Z` — **Amira Hassan**: Update React Query defaults for stale times with better error codes
 - `2024-04-26T09:37:15Z` — **Ava Chen**: Bump Fastify and security-related plugins
+- `2024-04-26T09:47:13Z` — **Priya Nair**: feat: Add project and task domain models
