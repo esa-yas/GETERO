@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16788
-- when: 2024-04-26T18:56:58Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 16789
+- when: 2024-04-26T19:03:35Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix course enrollment capacity race in API gateway
-- checksum: b6de73840c7c46dc534a7924c913deaea8ebe292c4026a5ea9de414104d6474f
+- kind: feat
+- message: feat: Add attendance clock-in/out endpoints (#8789)
+- checksum: 63b3fcafdfdc95d5c01f70f35d3a824acfbeccb430483278f0ea1fabfcfffcec
