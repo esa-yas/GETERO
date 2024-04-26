@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16781
-- when: 2024-04-26T15:33:59Z
+- commit_index: 16782
+- when: 2024-04-26T15:45:12Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add CRM customer profile model with better error codes
-- checksum: abfee3ed8fd52e0adb97b33fa8785c7a396191509ad0ab9b9634161aa004b391
+- kind: fix
+- message: fix: Fix task assignee unique constraint clash (#8782)
+- checksum: 97caf7dab255448de49fc036090cd6db6492bbb68dff797c5b744739493ac2a1
