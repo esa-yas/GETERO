@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16787
-- when: 2024-04-26T18:26:49Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 16788
+- when: 2024-04-26T18:56:58Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add assignment submission flow for multi-tenant path
-- checksum: d2c322b72e13735d37ff3cdb0250360a58e7edb6043d04d80d7f02596e8190bc
+- kind: fix
+- message: Fix course enrollment capacity race in API gateway
+- checksum: b6de73840c7c46dc534a7924c913deaea8ebe292c4026a5ea9de414104d6474f

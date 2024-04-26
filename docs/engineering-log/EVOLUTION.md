@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16787 / 37897
+Progress: 16788 / 37897
 
-- `2024-04-25T11:51:14Z` — **Theo Martin**: Add leave request approval workflow
 - `2024-04-25T15:02:47Z` — **Noah Okonkwo**: test: Add integration tests for lead conversion with better error codes
 - `2024-04-25T15:41:12Z` — **Leo Petrov**: Bump Fastify and security-related plugins (#8750)
 - `2024-04-25T16:33:46Z` — **Noah Okonkwo**: Fix CRM search pagination total count after incident review
@@ -44,3 +43,4 @@ Progress: 16787 / 37897
 - `2024-04-26T17:04:51Z` — **Ava Chen**: Expand roadmap for education module epics with better error codes
 - `2024-04-26T17:37:26Z` — **Sofia Park**: Batch notification inserts for burst events
 - `2024-04-26T18:26:49Z` — **Elena Rossi**: feat: Add assignment submission flow for multi-tenant path
+- `2024-04-26T18:56:58Z` — **Hannah Lind**: Fix course enrollment capacity race in API gateway
