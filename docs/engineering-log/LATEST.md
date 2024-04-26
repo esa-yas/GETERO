@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16778
-- when: 2024-04-26T12:55:08Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 16779
+- when: 2024-04-26T14:18:36Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix race condition in notification queue (#8778)
-- checksum: a7471690d9daaaafcdc00e340520ccfbdb69629716ec9b6a1d551bee52f69d38
+- kind: feat
+- message: feat: Add Kanban column configuration per project in API gateway
+- checksum: 3604862c94d658869d6303f44fccdb3b4c60361e0cb50606052a696f698c30e6
