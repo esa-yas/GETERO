@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16775
-- when: 2024-04-26T11:54:08Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 16776
+- when: 2024-04-26T12:13:34Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix course enrollment capacity race with better error codes
-- checksum: 6241d2fb1879427eb4ccf18f752a1498de4065d2cb1508a6d6707c0935942e48
+- kind: perf
+- message: Optimize customer search query performance behind feature flag
+- checksum: 5982f7d338c5d41d5d5f2b4cb893b20b944c2379549d5dda6730e3a0422a23cb
