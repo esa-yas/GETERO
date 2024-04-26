@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16785 / 37897
+Progress: 16786 / 37897
 
-- `2024-04-25T11:41:46Z` — **Theo Martin**: test: Add leave approval workflow tests behind feature flag
 - `2024-04-25T11:43:38Z` — **Elena Rossi**: Document CRM pipeline stage contracts for multi-tenant path
 - `2024-04-25T11:51:14Z` — **Theo Martin**: Add leave request approval workflow
 - `2024-04-25T15:02:47Z` — **Noah Okonkwo**: test: Add integration tests for lead conversion with better error codes
@@ -44,3 +43,4 @@ Progress: 16785 / 37897
 - `2024-04-26T16:02:35Z` — **Elena Rossi**: Fix WebSocket reconnect storm on mobile networks behind feature flag
 - `2024-04-26T16:16:26Z` — **Marcus Webb**: feat: Add milestone tracking for projects
 - `2024-04-26T17:04:51Z` — **Ava Chen**: Expand roadmap for education module epics with better error codes
+- `2024-04-26T17:37:26Z` — **Sofia Park**: Batch notification inserts for burst events
