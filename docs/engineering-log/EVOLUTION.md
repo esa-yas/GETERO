@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16758 / 37897
+Progress: 16759 / 37897
 
-- `2024-04-24T15:55:14Z` — **Jonah Blake**: feat: Add employee profile linked to users in API gateway
 - `2024-04-24T16:29:48Z` — **Kai Nakamura**: Add instructor dashboard aggregate queries
 - `2024-04-24T17:15:15Z` — **Ava Chen**: fix: Fix attendance timezone boundary
 - `2024-04-24T17:44:23Z` — **Riley Brooks**: Add integration tests for lead conversion in API gateway
@@ -44,3 +43,4 @@ Progress: 16758 / 37897
 - `2024-04-25T21:39:01Z` — **Jonah Blake**: fix: Fix attendance timezone boundary across packages
 - `2024-04-26T03:24:31Z` — **Priya Nair**: Add lesson progress tracking behind feature flag
 - `2024-04-26T06:18:32Z` — **Amira Hassan**: chore: Refresh seed data for demo organization after incident review
+- `2024-04-26T06:27:20Z` — **Amira Hassan**: refactor: Simplify LMS progress calculation pipeline for multi-tenant path

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16758
-- when: 2024-04-26T06:18:32Z
+- commit_index: 16759
+- when: 2024-04-26T06:27:20Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Refresh seed data for demo organization after incident review
-- checksum: 7c43f70acc645655fd2502fe58e09a79fc3f649d08af4f48171ddf8afa71b55a
+- kind: refactor
+- message: refactor: Simplify LMS progress calculation pipeline for multi-tenant path
+- checksum: 0112bc2d99170c083bc40fe89847db12ef2e3968320fe4c8b7680fe9b8757292
