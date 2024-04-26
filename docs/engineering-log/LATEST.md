@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16786
-- when: 2024-04-26T17:37:26Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 16787
+- when: 2024-04-26T18:26:49Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: perf
-- message: Batch notification inserts for burst events
-- checksum: 2a0d06ff6eb31efcb0e60e1fc1833dabf2598a485e9e18e2cf1accc7c3b6deb7
+- kind: feat
+- message: feat: Add assignment submission flow for multi-tenant path
+- checksum: d2c322b72e13735d37ff3cdb0250360a58e7edb6043d04d80d7f02596e8190bc
