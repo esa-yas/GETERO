@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16782 / 37897
+Progress: 16783 / 37897
 
-- `2024-04-25T09:25:56Z` — **Kai Nakamura**: refactor: Reorganize Fastify plugin registration order
 - `2024-04-25T10:30:00Z` — **Sofia Park**: security: Restrict role assignment to org admins for multi-tenant path
 - `2024-04-25T10:31:54Z` — **Theo Martin**: Update React Query defaults for stale times after incident review
 - `2024-04-25T11:41:46Z` — **Theo Martin**: test: Add leave approval workflow tests behind feature flag
@@ -44,3 +43,4 @@ Progress: 16782 / 37897
 - `2024-04-26T15:04:30Z` — **Jonah Blake**: Bump Fastify and security-related plugins across packages
 - `2024-04-26T15:33:59Z` — **Elena Rossi**: feat: Add CRM customer profile model with better error codes
 - `2024-04-26T15:45:12Z` — **Elena Rossi**: fix: Fix task assignee unique constraint clash (#8782)
+- `2024-04-26T16:02:35Z` — **Elena Rossi**: Fix WebSocket reconnect storm on mobile networks behind feature flag
