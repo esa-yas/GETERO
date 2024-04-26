@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16763 / 37897
+Progress: 16764 / 37897
 
-- `2024-04-24T17:55:59Z` — **Priya Nair**: Add skills taxonomy and employee skills
 - `2024-04-24T18:15:38Z` — **Theo Martin**: Add contract validation schema tests in API gateway
 - `2024-04-24T19:06:06Z` — **Noah Okonkwo**: Update React Query defaults for stale times across packages
 - `2024-04-24T19:55:25Z` — **Sofia Park**: docs: Add HR leave policy configuration guide
@@ -44,3 +43,4 @@ Progress: 16763 / 37897
 - `2024-04-26T08:06:45Z` — **Kai Nakamura**: Expand CRM customer search unit tests (#8761)
 - `2024-04-26T08:18:30Z` — **Elena Rossi**: Validate webhook secret length requirements behind feature flag
 - `2024-04-26T08:39:34Z` — **Sofia Park**: fix: Fix exam attempt score rounding
+- `2024-04-26T09:04:01Z` — **Grace Osei**: Add opportunity amount forecasting fields across packages
