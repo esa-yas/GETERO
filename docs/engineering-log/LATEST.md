@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16783
-- when: 2024-04-26T16:02:35Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 16784
+- when: 2024-04-26T16:16:26Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix WebSocket reconnect storm on mobile networks behind feature flag
-- checksum: a9d9740ca8a6fbc5ec3e43ea9636869a27a464dd62bdbea6bf332a8668e89767
+- kind: feat
+- message: feat: Add milestone tracking for projects
+- checksum: 57a2f4b51cbbc28bf9035c5a1b561cade271376973f90660deb818b3c7394983
