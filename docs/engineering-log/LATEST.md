@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16793
-- when: 2024-04-26T21:18:31Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 16794
+- when: 2024-04-26T22:32:44Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
 - kind: feat
-- message: Add employee goals and check-ins
-- checksum: c675d7c4c53a7301412ed4f1408d475583f8ffd18fcc414a6e44abb807fb8545
+- message: Add attendance clock-in/out endpoints for multi-tenant path
+- checksum: f80de13dd4b8d6c5a3fbadd639e28b772a27ac624c56aa0f8b6e10844e1ab0c6
