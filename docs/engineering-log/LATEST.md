@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16760
-- when: 2024-04-26T07:47:03Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 16761
+- when: 2024-04-26T08:06:45Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add sprint planning entities
-- checksum: 2820deb22ca83fca44b8055d76d418b03b49019ff61225f107405f9bf240f717
+- kind: test
+- message: Expand CRM customer search unit tests (#8761)
+- checksum: 3b4d6fc9e4700aed6219e25ad955be9bd5518ac37c6a4fff6783887daf0820e0
