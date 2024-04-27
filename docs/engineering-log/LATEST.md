@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16795
-- when: 2024-04-27T01:45:15Z
+- commit_index: 16796
+- when: 2024-04-27T05:18:17Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix pipeline stage reorder off-by-one
-- checksum: 405d4ccf2f489ad3cedf6c3c63d9b6ff64c399462a79816e07e4a71162653dbd
+- kind: security
+- message: Restrict role assignment to org admins after incident review
+- checksum: 978f3c50f2e850bafd878cd83d2a66ba9a9f2c1fc7a230252770ce8feeafd0ce
