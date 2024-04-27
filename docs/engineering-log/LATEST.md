@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16803
-- when: 2024-04-27T20:29:50Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 16804
+- when: 2024-04-27T21:45:45Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix course enrollment capacity race in API gateway
-- checksum: f57581a00a32ff350b919132a930474930d794164ba577591618da68b4c9090f
+- kind: security
+- message: Audit log permission grant/revoke events (#8804)
+- checksum: a4ab12703fa9f76f68dc80a81b5f753c1b3daea9ea637c31668f3b538dfa3265
