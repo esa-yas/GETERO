@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16796
-- when: 2024-04-27T05:18:17Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 16797
+- when: 2024-04-27T08:14:28Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
 - kind: security
-- message: Restrict role assignment to org admins after incident review
-- checksum: 978f3c50f2e850bafd878cd83d2a66ba9a9f2c1fc7a230252770ce8feeafd0ce
+- message: Audit log permission grant/revoke events in API gateway
+- checksum: 44f752b768fdf7a073ec77d4a0f4b8275423a322cd38cb8b9a53ead3767fbf7a

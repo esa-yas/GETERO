@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16796 / 37897
+Progress: 16797 / 37897
 
-- `2024-04-26T03:24:31Z` — **Priya Nair**: Add lesson progress tracking behind feature flag
 - `2024-04-26T06:18:32Z` — **Amira Hassan**: chore: Refresh seed data for demo organization after incident review
 - `2024-04-26T06:27:20Z` — **Amira Hassan**: refactor: Simplify LMS progress calculation pipeline for multi-tenant path
 - `2024-04-26T07:47:03Z` — **Grace Osei**: feat: Add sprint planning entities
@@ -44,3 +43,4 @@ Progress: 16796 / 37897
 - `2024-04-26T22:32:44Z` — **Leo Petrov**: Add attendance clock-in/out endpoints for multi-tenant path
 - `2024-04-27T01:45:15Z` — **Leo Petrov**: fix: Fix pipeline stage reorder off-by-one
 - `2024-04-27T05:18:17Z` — **Leo Petrov**: Restrict role assignment to org admins after incident review
+- `2024-04-27T08:14:28Z` — **Ava Chen**: Audit log permission grant/revoke events in API gateway
