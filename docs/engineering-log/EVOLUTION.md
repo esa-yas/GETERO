@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16802 / 37897
+Progress: 16803 / 37897
 
-- `2024-04-26T08:39:34Z` — **Sofia Park**: fix: Fix exam attempt score rounding
 - `2024-04-26T09:04:01Z` — **Grace Osei**: Add opportunity amount forecasting fields across packages
 - `2024-04-26T09:29:34Z` — **Amira Hassan**: Update React Query defaults for stale times with better error codes
 - `2024-04-26T09:37:15Z` — **Ava Chen**: Bump Fastify and security-related plugins
@@ -44,3 +43,4 @@ Progress: 16802 / 37897
 - `2024-04-27T13:21:43Z` — **Hannah Lind**: perf: Add covering indexes for task board queries
 - `2024-04-27T14:56:44Z` — **Sofia Park**: Add attendance clock-in/out endpoints across packages
 - `2024-04-27T19:27:43Z` — **Jonah Blake**: docs: Document LMS certificate generation rules for multi-tenant path
+- `2024-04-27T20:29:50Z` — **Amira Hassan**: fix: Fix course enrollment capacity race in API gateway
