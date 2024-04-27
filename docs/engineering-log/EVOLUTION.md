@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16794 / 37897
+Progress: 16795 / 37897
 
-- `2024-04-25T20:29:57Z` — **Marcus Webb**: perf: Add covering indexes for task board queries with better error codes
 - `2024-04-25T21:39:01Z` — **Jonah Blake**: fix: Fix attendance timezone boundary across packages
 - `2024-04-26T03:24:31Z` — **Priya Nair**: Add lesson progress tracking behind feature flag
 - `2024-04-26T06:18:32Z` — **Amira Hassan**: chore: Refresh seed data for demo organization after incident review
@@ -44,3 +43,4 @@ Progress: 16794 / 37897
 - `2024-04-26T20:44:33Z` — **Amira Hassan**: test: Add course enrollment integration coverage with better error codes
 - `2024-04-26T21:18:31Z` — **Noah Okonkwo**: Add employee goals and check-ins
 - `2024-04-26T22:32:44Z` — **Leo Petrov**: Add attendance clock-in/out endpoints for multi-tenant path
+- `2024-04-27T01:45:15Z` — **Leo Petrov**: fix: Fix pipeline stage reorder off-by-one

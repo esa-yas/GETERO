@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16794
-- when: 2024-04-26T22:32:44Z
+- commit_index: 16795
+- when: 2024-04-27T01:45:15Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: feat
-- message: Add attendance clock-in/out endpoints for multi-tenant path
-- checksum: f80de13dd4b8d6c5a3fbadd639e28b772a27ac624c56aa0f8b6e10844e1ab0c6
+- kind: fix
+- message: fix: Fix pipeline stage reorder off-by-one
+- checksum: 405d4ccf2f489ad3cedf6c3c63d9b6ff64c399462a79816e07e4a71162653dbd
