@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16809 / 37897
+Progress: 16810 / 37897
 
-- `2024-04-26T10:25:11Z` — **Priya Nair**: test: Expand CRM customer search unit tests behind feature flag
 - `2024-04-26T10:33:26Z` — **Kai Nakamura**: feat: Add lesson progress tracking
 - `2024-04-26T10:33:36Z` — **Noah Okonkwo**: test: Expand CRM customer search unit tests after incident review
 - `2024-04-26T11:36:43Z` — **Noah Okonkwo**: security: Restrict role assignment to org admins (#8773)
@@ -44,3 +43,4 @@ Progress: 16809 / 37897
 - `2024-04-28T05:29:38Z` — **Grace Osei**: chore: Align ESLint rules across packages (#8807)
 - `2024-04-28T08:12:41Z` — **Grace Osei**: refactor: Normalize list DTO mappers across modules after incident review
 - `2024-04-28T09:33:58Z` — **Kai Nakamura**: feat: Add webhook endpoint registration in API gateway
+- `2024-04-28T09:50:59Z` — **Kai Nakamura**: Batch notification inserts for burst events for multi-tenant path
