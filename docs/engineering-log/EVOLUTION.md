@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16813 / 37897
+Progress: 16814 / 37897
 
-- `2024-04-26T11:41:04Z` — **Theo Martin**: Reorganize Fastify plugin registration order behind feature flag
 - `2024-04-26T11:54:08Z` — **Priya Nair**: fix: Fix course enrollment capacity race with better error codes
 - `2024-04-26T12:13:34Z` — **Jonah Blake**: Optimize customer search query performance behind feature flag
 - `2024-04-26T12:43:54Z` — **Grace Osei**: refactor: Split HR module into attendance and leave services after incident review
@@ -44,3 +43,4 @@ Progress: 16813 / 37897
 - `2024-04-28T10:27:17Z` — **Hannah Lind**: chore: Update React Query defaults for stale times
 - `2024-04-28T11:30:53Z` — **Marcus Webb**: Optimize customer search query performance
 - `2024-04-28T12:07:29Z` — **Kai Nakamura**: Extract project permission checks shared helper in API gateway
+- `2024-04-28T12:42:55Z` — **Amira Hassan**: Add leave approval workflow tests for multi-tenant path
