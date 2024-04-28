@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16812 / 37897
+Progress: 16813 / 37897
 
-- `2024-04-26T11:36:43Z` — **Noah Okonkwo**: security: Restrict role assignment to org admins (#8773)
 - `2024-04-26T11:41:04Z` — **Theo Martin**: Reorganize Fastify plugin registration order behind feature flag
 - `2024-04-26T11:54:08Z` — **Priya Nair**: fix: Fix course enrollment capacity race with better error codes
 - `2024-04-26T12:13:34Z` — **Jonah Blake**: Optimize customer search query performance behind feature flag
@@ -44,3 +43,4 @@ Progress: 16812 / 37897
 - `2024-04-28T09:50:59Z` — **Kai Nakamura**: Batch notification inserts for burst events for multi-tenant path
 - `2024-04-28T10:27:17Z` — **Hannah Lind**: chore: Update React Query defaults for stale times
 - `2024-04-28T11:30:53Z` — **Marcus Webb**: Optimize customer search query performance
+- `2024-04-28T12:07:29Z` — **Kai Nakamura**: Extract project permission checks shared helper in API gateway
