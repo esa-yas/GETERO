@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16807 / 37897
+Progress: 16808 / 37897
 
-- `2024-04-26T09:53:05Z` — **Priya Nair**: Add employee profile linked to users (#8768)
 - `2024-04-26T10:16:37Z` — **Priya Nair**: Update API docs for project time entries after incident review
 - `2024-04-26T10:25:11Z` — **Priya Nair**: test: Expand CRM customer search unit tests behind feature flag
 - `2024-04-26T10:33:26Z` — **Kai Nakamura**: feat: Add lesson progress tracking
@@ -44,3 +43,4 @@ Progress: 16807 / 37897
 - `2024-04-27T21:49:24Z` — **Grace Osei**: feat: Add employment contract storage model with better error codes
 - `2024-04-28T04:02:45Z` — **Hannah Lind**: test: Add integration tests for lead conversion
 - `2024-04-28T05:29:38Z` — **Grace Osei**: chore: Align ESLint rules across packages (#8807)
+- `2024-04-28T08:12:41Z` — **Grace Osei**: refactor: Normalize list DTO mappers across modules after incident review

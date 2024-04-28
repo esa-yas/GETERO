@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16807
-- when: 2024-04-28T05:29:38Z
+- commit_index: 16808
+- when: 2024-04-28T08:12:41Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Align ESLint rules across packages (#8807)
-- checksum: 66b502d9c04fc9f65b6a1ff9b5d91cf1055ef690a7c7079ee905591f05b14915
+- kind: refactor
+- message: refactor: Normalize list DTO mappers across modules after incident review
+- checksum: 01f1fa90b5d2b8c787c4615f727d35e6b52826534a2c0cc6527927bae3d2da50
