@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16806
-- when: 2024-04-28T04:02:45Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 16807
+- when: 2024-04-28T05:29:38Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add integration tests for lead conversion
-- checksum: 5bcd64829f239529cc15a3f6fb396370b5bbbfac592176376037cf366af1ef04
+- kind: chore
+- message: chore: Align ESLint rules across packages (#8807)
+- checksum: 66b502d9c04fc9f65b6a1ff9b5d91cf1055ef690a7c7079ee905591f05b14915
