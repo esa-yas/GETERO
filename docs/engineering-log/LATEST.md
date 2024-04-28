@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16814
-- when: 2024-04-28T12:42:55Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 16815
+- when: 2024-04-28T17:06:11Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: test
-- message: Add leave approval workflow tests for multi-tenant path
-- checksum: b75ebde6ede5cc43e5aba8a09b5394967f895247f000b0c5edc3bd5342df7a7a
+- kind: fix
+- message: Fix race condition in notification queue across packages
+- checksum: 02d0ee6639e33cd32d9034f7e91594edaec8a42729b6059128f493b5ce6e90b7
