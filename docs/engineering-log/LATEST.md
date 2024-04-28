@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16808
-- when: 2024-04-28T08:12:41Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 16809
+- when: 2024-04-28T09:33:58Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Normalize list DTO mappers across modules after incident review
-- checksum: 01f1fa90b5d2b8c787c4615f727d35e6b52826534a2c0cc6527927bae3d2da50
+- kind: feat
+- message: feat: Add webhook endpoint registration in API gateway
+- checksum: e5910f031286990df2ffd8223102955158011ab5d8fa4978a5e03579f44af521
