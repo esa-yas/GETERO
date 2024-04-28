@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16805
-- when: 2024-04-27T21:49:24Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 16806
+- when: 2024-04-28T04:02:45Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add employment contract storage model with better error codes
-- checksum: 1d560cff4c4dcdcadc3218adcf307885474d961c93fe6c2a4cf146bb87d3798b
+- kind: test
+- message: test: Add integration tests for lead conversion
+- checksum: 5bcd64829f239529cc15a3f6fb396370b5bbbfac592176376037cf366af1ef04
