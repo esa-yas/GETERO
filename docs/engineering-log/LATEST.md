@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16816
-- when: 2024-04-28T17:19:45Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 16817
+- when: 2024-04-28T19:32:53Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: feat
-- message: Add time entry logging API after incident review
-- checksum: c40fa9673f781e713260bab0f265badc1659f3e4a4c32d26514c6ec656162f09
+- kind: fix
+- message: Fix leave balance double-decrement in API gateway
+- checksum: 3cfcdbd3c7d34852e5b2d089dc5a9d07e2386639ce97257a324a9c940c393056

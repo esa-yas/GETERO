@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16816 / 37897
+Progress: 16817 / 37897
 
-- `2024-04-26T12:43:54Z` — **Grace Osei**: refactor: Split HR module into attendance and leave services after incident review
 - `2024-04-26T12:55:08Z` — **Elena Rossi**: Fix race condition in notification queue (#8778)
 - `2024-04-26T14:18:36Z` — **Kai Nakamura**: feat: Add Kanban column configuration per project in API gateway
 - `2024-04-26T15:04:30Z` — **Jonah Blake**: Bump Fastify and security-related plugins across packages
@@ -44,3 +43,4 @@ Progress: 16816 / 37897
 - `2024-04-28T12:42:55Z` — **Amira Hassan**: Add leave approval workflow tests for multi-tenant path
 - `2024-04-28T17:06:11Z` — **Kai Nakamura**: Fix race condition in notification queue across packages
 - `2024-04-28T17:19:45Z` — **Amira Hassan**: Add time entry logging API after incident review
+- `2024-04-28T19:32:53Z` — **Marcus Webb**: Fix leave balance double-decrement in API gateway
