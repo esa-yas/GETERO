@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16822
-- when: 2024-04-29T08:58:51Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 16823
+- when: 2024-04-29T09:08:49Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: test
-- message: Add integration tests for lead conversion behind feature flag
-- checksum: 59ef08726d4035884bfdc4ab3d1af60bdc159bd172cf104c73270039e6da1b40
+- kind: security
+- message: security: Validate webhook secret length requirements in API gateway
+- checksum: e1f27d818571f96c197ae89053e3b67f16772e53cd59e228e27c5c57f64bd32a

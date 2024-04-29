@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16822 / 37897
+Progress: 16823 / 37897
 
-- `2024-04-26T16:02:35Z` — **Elena Rossi**: Fix WebSocket reconnect storm on mobile networks behind feature flag
 - `2024-04-26T16:16:26Z` — **Marcus Webb**: feat: Add milestone tracking for projects
 - `2024-04-26T17:04:51Z` — **Ava Chen**: Expand roadmap for education module epics with better error codes
 - `2024-04-26T17:37:26Z` — **Sofia Park**: Batch notification inserts for burst events
@@ -44,3 +43,4 @@ Progress: 16822 / 37897
 - `2024-04-29T03:56:11Z` — **Marcus Webb**: Expand roadmap for education module epics in API gateway
 - `2024-04-29T08:17:35Z` — **Riley Brooks**: Batch notification inserts for burst events across packages
 - `2024-04-29T08:58:51Z` — **Ava Chen**: Add integration tests for lead conversion behind feature flag
+- `2024-04-29T09:08:49Z` — **Theo Martin**: security: Validate webhook secret length requirements in API gateway
