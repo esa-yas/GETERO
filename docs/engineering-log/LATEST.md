@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16834
-- when: 2024-04-29T13:16:44Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 16835
+- when: 2024-04-29T14:15:07Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: security
-- message: Enforce tenant isolation on CRM list endpoints for multi-tenant path
-- checksum: 9e94dc530c34b43eff0c6b4b7299c8f523401f23d84c7083e41c928d6c8ad0c0
+- kind: fix
+- message: Fix exam attempt score rounding with better error codes
+- checksum: 44cfe0673905e63570b23533e511db48f742c7f8a939c3e08579ae7999665309

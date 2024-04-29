@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16834 / 37897
+Progress: 16835 / 37897
 
-- `2024-04-27T01:45:15Z` — **Leo Petrov**: fix: Fix pipeline stage reorder off-by-one
 - `2024-04-27T05:18:17Z` — **Leo Petrov**: Restrict role assignment to org admins after incident review
 - `2024-04-27T08:14:28Z` — **Ava Chen**: Audit log permission grant/revoke events in API gateway
 - `2024-04-27T08:30:45Z` — **Hannah Lind**: feat: Add milestone tracking for projects
@@ -44,3 +43,4 @@ Progress: 16834 / 37897
 - `2024-04-29T12:55:45Z` — **Jonah Blake**: test: Add integration tests for lead conversion
 - `2024-04-29T12:57:29Z` — **Jonah Blake**: Fix CRM search pagination total count behind feature flag
 - `2024-04-29T13:16:44Z` — **Grace Osei**: Enforce tenant isolation on CRM list endpoints for multi-tenant path
+- `2024-04-29T14:15:07Z` — **Kai Nakamura**: Fix exam attempt score rounding with better error codes
