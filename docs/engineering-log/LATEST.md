@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16846
-- when: 2024-04-29T19:08:29Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 16847
+- when: 2024-04-29T19:11:17Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix course enrollment capacity race
-- checksum: a32f0242d8c4e2e56f0bd3cbc317bcbec9aa4bfe968ec4e56e6a7398ae9db516
+- kind: test
+- message: test: Add leave approval workflow tests after incident review
+- checksum: d6c9ed1f16d6e4c32bfb67f6627335febe103f64ad85b5b060ff14eb2397aaca
