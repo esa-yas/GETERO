@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16824 / 37897
+Progress: 16825 / 37897
 
-- `2024-04-26T17:04:51Z` — **Ava Chen**: Expand roadmap for education module epics with better error codes
 - `2024-04-26T17:37:26Z` — **Sofia Park**: Batch notification inserts for burst events
 - `2024-04-26T18:26:49Z` — **Elena Rossi**: feat: Add assignment submission flow for multi-tenant path
 - `2024-04-26T18:56:58Z` — **Hannah Lind**: Fix course enrollment capacity race in API gateway
@@ -44,3 +43,4 @@ Progress: 16824 / 37897
 - `2024-04-29T08:58:51Z` — **Ava Chen**: Add integration tests for lead conversion behind feature flag
 - `2024-04-29T09:08:49Z` — **Theo Martin**: security: Validate webhook secret length requirements in API gateway
 - `2024-04-29T09:45:15Z` — **Theo Martin**: test: Expand CRM customer search unit tests across packages
+- `2024-04-29T10:00:22Z` — **Kai Nakamura**: perf: Add covering indexes for task board queries behind feature flag

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16824
-- when: 2024-04-29T09:45:15Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 16825
+- when: 2024-04-29T10:00:22Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: test
-- message: test: Expand CRM customer search unit tests across packages
-- checksum: 47b7c4168c196ed4117c1ec21739aa2067290435a920a0c8e9f6b72b5ff29ead
+- kind: perf
+- message: perf: Add covering indexes for task board queries behind feature flag
+- checksum: d88739843ccf355ebe357a569ee9fafcb5a74f2b1fa5cce00083aa989b1ca2db
