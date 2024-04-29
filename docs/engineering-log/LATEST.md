@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16818
-- when: 2024-04-29T02:30:12Z
+- commit_index: 16819
+- when: 2024-04-29T03:15:37Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
 - kind: fix
-- message: fix: Fix exam attempt score rounding
-- checksum: 5ceac9bb95ef3cfbe83078d19667acbf9031ab02609dfe8827026a3242cb6641
+- message: Fix race condition in notification queue behind feature flag
+- checksum: 5d4fe346d7fa1a6b22816741989b4a2d09d605b5619d3829af6cce249eb518b8
