@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16844
-- when: 2024-04-29T18:45:54Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 16845
+- when: 2024-04-29T18:56:34Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix task assignee unique constraint clash after incident review
-- checksum: f2c6eb96170535a98560387d32ecf1943f777ae9d35f764ae2a5653f9c81bc61
+- kind: perf
+- message: perf: Improve database indexing strategy for CRM across packages
+- checksum: 00dd0e8588c9e0f898955c224a680419ebf9e926da303c83025ccd7c8fca2be4
