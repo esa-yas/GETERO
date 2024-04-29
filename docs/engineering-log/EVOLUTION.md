@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16843 / 37897
+Progress: 16844 / 37897
 
-- `2024-04-27T21:45:45Z` — **Sofia Park**: Audit log permission grant/revoke events (#8804)
 - `2024-04-27T21:49:24Z` — **Grace Osei**: feat: Add employment contract storage model with better error codes
 - `2024-04-28T04:02:45Z` — **Hannah Lind**: test: Add integration tests for lead conversion
 - `2024-04-28T05:29:38Z` — **Grace Osei**: chore: Align ESLint rules across packages (#8807)
@@ -44,3 +43,4 @@ Progress: 16843 / 37897
 - `2024-04-29T17:27:45Z` — **Jonah Blake**: perf: Add covering indexes for task board queries across packages
 - `2024-04-29T18:30:02Z` — **Diego Alvarez**: Bump Fastify and security-related plugins with better error codes
 - `2024-04-29T18:33:12Z` — **Priya Nair**: fix: Fix sprint date validation when overlapping
+- `2024-04-29T18:45:54Z` — **Jonah Blake**: fix: Fix task assignee unique constraint clash after incident review

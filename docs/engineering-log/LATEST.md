@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16843
-- when: 2024-04-29T18:33:12Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 16844
+- when: 2024-04-29T18:45:54Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
 - kind: fix
-- message: fix: Fix sprint date validation when overlapping
-- checksum: 83e099ba27468af5aec56990d16fa950476c96155fa36eedeb2562a649566fd1
+- message: fix: Fix task assignee unique constraint clash after incident review
+- checksum: f2c6eb96170535a98560387d32ecf1943f777ae9d35f764ae2a5653f9c81bc61
