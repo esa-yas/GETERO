@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16817 / 37897
+Progress: 16818 / 37897
 
-- `2024-04-26T12:55:08Z` — **Elena Rossi**: Fix race condition in notification queue (#8778)
 - `2024-04-26T14:18:36Z` — **Kai Nakamura**: feat: Add Kanban column configuration per project in API gateway
 - `2024-04-26T15:04:30Z` — **Jonah Blake**: Bump Fastify and security-related plugins across packages
 - `2024-04-26T15:33:59Z` — **Elena Rossi**: feat: Add CRM customer profile model with better error codes
@@ -44,3 +43,4 @@ Progress: 16817 / 37897
 - `2024-04-28T17:06:11Z` — **Kai Nakamura**: Fix race condition in notification queue across packages
 - `2024-04-28T17:19:45Z` — **Amira Hassan**: Add time entry logging API after incident review
 - `2024-04-28T19:32:53Z` — **Marcus Webb**: Fix leave balance double-decrement in API gateway
+- `2024-04-29T02:30:12Z` — **Marcus Webb**: fix: Fix exam attempt score rounding
