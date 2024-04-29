@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16840
-- when: 2024-04-29T16:09:50Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 16841
+- when: 2024-04-29T17:27:45Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add file attachment metadata model after incident review
-- checksum: 744e3ba2a99d65e1d564d8476877de4215c0e5796f0169c6667d2e0a66ff94eb
+- kind: perf
+- message: perf: Add covering indexes for task board queries across packages
+- checksum: 12db12ccb7af6f9e58f117ae66edb6f29b7961dec4b15b81ca73ca429760173a

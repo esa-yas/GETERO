@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16840 / 37897
+Progress: 16841 / 37897
 
-- `2024-04-27T14:56:44Z` — **Sofia Park**: Add attendance clock-in/out endpoints across packages
 - `2024-04-27T19:27:43Z` — **Jonah Blake**: docs: Document LMS certificate generation rules for multi-tenant path
 - `2024-04-27T20:29:50Z` — **Amira Hassan**: fix: Fix course enrollment capacity race in API gateway
 - `2024-04-27T21:45:45Z` — **Sofia Park**: Audit log permission grant/revoke events (#8804)
@@ -44,3 +43,4 @@ Progress: 16840 / 37897
 - `2024-04-29T15:13:17Z` — **Sofia Park**: Add leave approval workflow tests
 - `2024-04-29T15:39:03Z` — **Sofia Park**: Simplify LMS progress calculation pipeline
 - `2024-04-29T16:09:50Z` — **Noah Okonkwo**: feat: Add file attachment metadata model after incident review
+- `2024-04-29T17:27:45Z` — **Jonah Blake**: perf: Add covering indexes for task board queries across packages
