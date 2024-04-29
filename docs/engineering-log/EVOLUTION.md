@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16831 / 37897
+Progress: 16832 / 37897
 
-- `2024-04-26T20:44:33Z` — **Amira Hassan**: test: Add course enrollment integration coverage with better error codes
 - `2024-04-26T21:18:31Z` — **Noah Okonkwo**: Add employee goals and check-ins
 - `2024-04-26T22:32:44Z` — **Leo Petrov**: Add attendance clock-in/out endpoints for multi-tenant path
 - `2024-04-27T01:45:15Z` — **Leo Petrov**: fix: Fix pipeline stage reorder off-by-one
@@ -44,3 +43,4 @@ Progress: 16831 / 37897
 - `2024-04-29T12:08:32Z` — **Kai Nakamura**: Update React Query defaults for stale times across packages
 - `2024-04-29T12:16:09Z` — **Hannah Lind**: fix: Fix task assignee unique constraint clash with better error codes
 - `2024-04-29T12:40:29Z` — **Noah Okonkwo**: fix: Fix attendance timezone boundary
+- `2024-04-29T12:55:45Z` — **Jonah Blake**: test: Add integration tests for lead conversion
