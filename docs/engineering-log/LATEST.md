@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16833
-- when: 2024-04-29T12:57:29Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 16834
+- when: 2024-04-29T13:16:44Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix CRM search pagination total count behind feature flag
-- checksum: c2c514eff82fce3873a5a5ec4bb10428457baa4bed3b33e7ea93a3833c3e1cb4
+- kind: security
+- message: Enforce tenant isolation on CRM list endpoints for multi-tenant path
+- checksum: 9e94dc530c34b43eff0c6b4b7299c8f523401f23d84c7083e41c928d6c8ad0c0
