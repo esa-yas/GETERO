@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16820
-- when: 2024-04-29T03:56:11Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 16821
+- when: 2024-04-29T08:17:35Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: docs
-- message: Expand roadmap for education module epics in API gateway
-- checksum: 2a7a5402e855e9a4b25e1c1df83cb8a015f82ee0fa82a1d11cdadb1ea757b477
+- kind: perf
+- message: Batch notification inserts for burst events across packages
+- checksum: 1096858770966cdca86f9d74f893c1c73d3a592cd63ea3b633372c95815c5089

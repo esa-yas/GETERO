@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16820 / 37897
+Progress: 16821 / 37897
 
-- `2024-04-26T15:33:59Z` — **Elena Rossi**: feat: Add CRM customer profile model with better error codes
 - `2024-04-26T15:45:12Z` — **Elena Rossi**: fix: Fix task assignee unique constraint clash (#8782)
 - `2024-04-26T16:02:35Z` — **Elena Rossi**: Fix WebSocket reconnect storm on mobile networks behind feature flag
 - `2024-04-26T16:16:26Z` — **Marcus Webb**: feat: Add milestone tracking for projects
@@ -44,3 +43,4 @@ Progress: 16820 / 37897
 - `2024-04-29T02:30:12Z` — **Marcus Webb**: fix: Fix exam attempt score rounding
 - `2024-04-29T03:15:37Z` — **Marcus Webb**: Fix race condition in notification queue behind feature flag
 - `2024-04-29T03:56:11Z` — **Marcus Webb**: Expand roadmap for education module epics in API gateway
+- `2024-04-29T08:17:35Z` — **Riley Brooks**: Batch notification inserts for burst events across packages
