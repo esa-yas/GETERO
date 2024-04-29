@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16836 / 37897
+Progress: 16837 / 37897
 
-- `2024-04-27T08:14:28Z` — **Ava Chen**: Audit log permission grant/revoke events in API gateway
 - `2024-04-27T08:30:45Z` — **Hannah Lind**: feat: Add milestone tracking for projects
 - `2024-04-27T12:09:40Z` — **Theo Martin**: feat: Add CRM customer profile model for multi-tenant path
 - `2024-04-27T13:21:43Z` — **Hannah Lind**: perf: Add covering indexes for task board queries
@@ -44,3 +43,4 @@ Progress: 16836 / 37897
 - `2024-04-29T13:16:44Z` — **Grace Osei**: Enforce tenant isolation on CRM list endpoints for multi-tenant path
 - `2024-04-29T14:15:07Z` — **Kai Nakamura**: Fix exam attempt score rounding with better error codes
 - `2024-04-29T14:45:30Z` — **Kai Nakamura**: chore: Align ESLint rules across packages after incident review
+- `2024-04-29T15:10:19Z` — **Hannah Lind**: Add HR leave policy configuration guide
