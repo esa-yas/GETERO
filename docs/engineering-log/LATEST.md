@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16838
-- when: 2024-04-29T15:13:17Z
+- commit_index: 16839
+- when: 2024-04-29T15:39:03Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: test
-- message: Add leave approval workflow tests
-- checksum: f331c729bcea95104d31f200e0f1631b3cc84c8c3656a644b3e905aaabcc95c4
+- kind: refactor
+- message: Simplify LMS progress calculation pipeline
+- checksum: b44cdd7b97944672106655f4dc09fbc24a49c00b214ca90de53ecfcc5ed693f5

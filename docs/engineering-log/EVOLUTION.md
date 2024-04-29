@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16838 / 37897
+Progress: 16839 / 37897
 
-- `2024-04-27T12:09:40Z` — **Theo Martin**: feat: Add CRM customer profile model for multi-tenant path
 - `2024-04-27T13:21:43Z` — **Hannah Lind**: perf: Add covering indexes for task board queries
 - `2024-04-27T14:56:44Z` — **Sofia Park**: Add attendance clock-in/out endpoints across packages
 - `2024-04-27T19:27:43Z` — **Jonah Blake**: docs: Document LMS certificate generation rules for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 16838 / 37897
 - `2024-04-29T14:45:30Z` — **Kai Nakamura**: chore: Align ESLint rules across packages after incident review
 - `2024-04-29T15:10:19Z` — **Hannah Lind**: Add HR leave policy configuration guide
 - `2024-04-29T15:13:17Z` — **Sofia Park**: Add leave approval workflow tests
+- `2024-04-29T15:39:03Z` — **Sofia Park**: Simplify LMS progress calculation pipeline
