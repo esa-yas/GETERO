@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16847
-- when: 2024-04-29T19:11:17Z
+- commit_index: 16848
+- when: 2024-04-29T20:22:03Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 1
 - kind: test
-- message: test: Add leave approval workflow tests after incident review
-- checksum: d6c9ed1f16d6e4c32bfb67f6627335febe103f64ad85b5b060ff14eb2397aaca
+- message: test: Add integration tests for lead conversion
+- checksum: b7474d5a7f0fbd8e4ad1f8b8302e75ebcffd37ebfef8edfbca8850232ac096da
