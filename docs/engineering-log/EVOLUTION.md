@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16821 / 37897
+Progress: 16822 / 37897
 
-- `2024-04-26T15:45:12Z` — **Elena Rossi**: fix: Fix task assignee unique constraint clash (#8782)
 - `2024-04-26T16:02:35Z` — **Elena Rossi**: Fix WebSocket reconnect storm on mobile networks behind feature flag
 - `2024-04-26T16:16:26Z` — **Marcus Webb**: feat: Add milestone tracking for projects
 - `2024-04-26T17:04:51Z` — **Ava Chen**: Expand roadmap for education module epics with better error codes
@@ -44,3 +43,4 @@ Progress: 16821 / 37897
 - `2024-04-29T03:15:37Z` — **Marcus Webb**: Fix race condition in notification queue behind feature flag
 - `2024-04-29T03:56:11Z` — **Marcus Webb**: Expand roadmap for education module epics in API gateway
 - `2024-04-29T08:17:35Z` — **Riley Brooks**: Batch notification inserts for burst events across packages
+- `2024-04-29T08:58:51Z` — **Ava Chen**: Add integration tests for lead conversion behind feature flag

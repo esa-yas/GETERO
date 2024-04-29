@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16821
-- when: 2024-04-29T08:17:35Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 16822
+- when: 2024-04-29T08:58:51Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: perf
-- message: Batch notification inserts for burst events across packages
-- checksum: 1096858770966cdca86f9d74f893c1c73d3a592cd63ea3b633372c95815c5089
+- kind: test
+- message: Add integration tests for lead conversion behind feature flag
+- checksum: 59ef08726d4035884bfdc4ab3d1af60bdc159bd172cf104c73270039e6da1b40
