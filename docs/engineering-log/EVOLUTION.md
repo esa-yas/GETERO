@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16827 / 37897
+Progress: 16828 / 37897
 
-- `2024-04-26T18:56:58Z` — **Hannah Lind**: Fix course enrollment capacity race in API gateway
 - `2024-04-26T19:03:35Z` — **Amira Hassan**: feat: Add attendance clock-in/out endpoints (#8789)
 - `2024-04-26T19:12:33Z` — **Hannah Lind**: fix: Fix sprint date validation when overlapping with better error codes
 - `2024-04-26T19:30:25Z` — **Amira Hassan**: security: Validate webhook secret length requirements
@@ -44,3 +43,4 @@ Progress: 16827 / 37897
 - `2024-04-29T10:00:22Z` — **Kai Nakamura**: perf: Add covering indexes for task board queries behind feature flag
 - `2024-04-29T10:37:48Z` — **Riley Brooks**: feat: Add sales pipeline and stage transitions in API gateway
 - `2024-04-29T11:14:44Z` — **Ava Chen**: Add contract validation schema tests (#8827)
+- `2024-04-29T11:19:41Z` — **Diego Alvarez**: Fix course enrollment capacity race
