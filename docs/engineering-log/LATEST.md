@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16862
-- when: 2024-04-30T08:48:08Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 16863
+- when: 2024-04-30T09:28:25Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: feat
-- message: Add CRM customer profile model
-- checksum: 389b83cc2173a423b41ca9c5696f86c328499d5298e830261526f6e101097d20
+- kind: fix
+- message: Fix leave balance double-decrement
+- checksum: bd74742bd518447a0b4613c4d4b9419ee2adb10d16b5787fc9453dd8ef7ee8bb
