@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16877
-- when: 2024-04-30T18:22:17Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 16878
+- when: 2024-04-30T18:23:48Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: perf
-- message: Batch notification inserts for burst events after incident review
-- checksum: d84ef80ecb51bc44d1f8758dc01996b4bd46cc8290b292edda472d131c31599c
+- kind: fix
+- message: Fix attendance timezone boundary across packages
+- checksum: 5e9835d967c7b5b5fbffc3eb098d5253cd130454cf0d1eda869ec14d9050e2c8
