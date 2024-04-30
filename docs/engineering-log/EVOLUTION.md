@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16866 / 37897
+Progress: 16867 / 37897
 
-- `2024-04-29T11:14:44Z` — **Ava Chen**: Add contract validation schema tests (#8827)
 - `2024-04-29T11:19:41Z` — **Diego Alvarez**: Fix course enrollment capacity race
 - `2024-04-29T12:08:32Z` — **Kai Nakamura**: Update React Query defaults for stale times across packages
 - `2024-04-29T12:16:09Z` — **Hannah Lind**: fix: Fix task assignee unique constraint clash with better error codes
@@ -44,3 +43,4 @@ Progress: 16866 / 37897
 - `2024-04-30T09:43:23Z` — **Theo Martin**: Add performance review cycle entities (#8864)
 - `2024-04-30T10:01:13Z` — **Riley Brooks**: feat: Add instructor dashboard aggregate queries (#8865)
 - `2024-04-30T11:02:53Z` — **Noah Okonkwo**: chore: Update React Query defaults for stale times
+- `2024-04-30T12:01:15Z` — **Marcus Webb**: fix: Fix task assignee unique constraint clash for multi-tenant path

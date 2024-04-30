@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16866
-- when: 2024-04-30T11:02:53Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 16867
+- when: 2024-04-30T12:01:15Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Update React Query defaults for stale times
-- checksum: c3fb4372a1036e218fdd38ff887f7faa35c2e951c3e5c767f4c755c4989f531d
+- kind: fix
+- message: fix: Fix task assignee unique constraint clash for multi-tenant path
+- checksum: e4b1314e5ff2392166af1db7468505489ba7cb13c0c80090b38858e91cb80b7f
