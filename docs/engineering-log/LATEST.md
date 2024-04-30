@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16858
-- when: 2024-04-30T07:22:33Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 16859
+- when: 2024-04-30T07:24:02Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: feat
-- message: Add sales pipeline and stage transitions
-- checksum: 8158107c8f8655164a24c5e14914d6df6ceda40cf37a419bd7182ae1af13dd0b
+- kind: refactor
+- message: refactor: Simplify LMS progress calculation pipeline with better error codes
+- checksum: afc847a32a6e8042df85fe5043af4f9afd07596643bc5c1aa1bda1b7f00d8f0c
