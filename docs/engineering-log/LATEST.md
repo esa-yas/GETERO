@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16882
-- when: 2024-04-30T20:28:25Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 16883
+- when: 2024-04-30T20:45:16Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: feat
-- message: Add CRM customer profile model (#8882)
-- checksum: ab62d189846ecdacd254b5e94e8b84d663594cdafc2dbaffa873e28b6129fcb8
+- kind: test
+- message: test: Add integration tests for lead conversion
+- checksum: f85b2ac8422004e16389508e46035a66d99390e3678d12cc0b68a1f1225a1e6e
