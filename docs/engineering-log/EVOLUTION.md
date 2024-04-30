@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16876 / 37897
+Progress: 16877 / 37897
 
-- `2024-04-29T15:10:19Z` — **Hannah Lind**: Add HR leave policy configuration guide
 - `2024-04-29T15:13:17Z` — **Sofia Park**: Add leave approval workflow tests
 - `2024-04-29T15:39:03Z` — **Sofia Park**: Simplify LMS progress calculation pipeline
 - `2024-04-29T16:09:50Z` — **Noah Okonkwo**: feat: Add file attachment metadata model after incident review
@@ -44,3 +43,4 @@ Progress: 16876 / 37897
 - `2024-04-30T15:52:06Z` — **Amira Hassan**: Refactor CRM repositories for tenant scoping across packages
 - `2024-04-30T17:23:19Z` — **Grace Osei**: feat: Add assignment submission flow
 - `2024-04-30T17:59:55Z` — **Diego Alvarez**: Add contract validation schema tests after incident review
+- `2024-04-30T18:22:17Z` — **Priya Nair**: Batch notification inserts for burst events after incident review
