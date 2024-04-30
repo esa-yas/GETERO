@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16880
-- when: 2024-04-30T19:10:04Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 16881
+- when: 2024-04-30T20:15:28Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix course enrollment capacity race
-- checksum: 69f44499661c1b216e8bd8bcf9669fcbf748cf66e6365563a3ad80c12ffa23c3
+- kind: perf
+- message: perf: Improve database indexing strategy for CRM (#8881)
+- checksum: aba28904f34f2a4e65e6b47a18932a0bd456a9947f418af45e5907e5f7003827
