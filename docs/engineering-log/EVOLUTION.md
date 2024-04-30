@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16864 / 37897
+Progress: 16865 / 37897
 
-- `2024-04-29T10:00:22Z` — **Kai Nakamura**: perf: Add covering indexes for task board queries behind feature flag
 - `2024-04-29T10:37:48Z` — **Riley Brooks**: feat: Add sales pipeline and stage transitions in API gateway
 - `2024-04-29T11:14:44Z` — **Ava Chen**: Add contract validation schema tests (#8827)
 - `2024-04-29T11:19:41Z` — **Diego Alvarez**: Fix course enrollment capacity race
@@ -44,3 +43,4 @@ Progress: 16864 / 37897
 - `2024-04-30T08:48:08Z` — **Sofia Park**: Add CRM customer profile model
 - `2024-04-30T09:28:25Z` — **Kai Nakamura**: Fix leave balance double-decrement
 - `2024-04-30T09:43:23Z` — **Theo Martin**: Add performance review cycle entities (#8864)
+- `2024-04-30T10:01:13Z` — **Riley Brooks**: feat: Add instructor dashboard aggregate queries (#8865)
