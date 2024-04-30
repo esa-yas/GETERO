@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16867 / 37897
+Progress: 16868 / 37897
 
-- `2024-04-29T11:19:41Z` — **Diego Alvarez**: Fix course enrollment capacity race
 - `2024-04-29T12:08:32Z` — **Kai Nakamura**: Update React Query defaults for stale times across packages
 - `2024-04-29T12:16:09Z` — **Hannah Lind**: fix: Fix task assignee unique constraint clash with better error codes
 - `2024-04-29T12:40:29Z` — **Noah Okonkwo**: fix: Fix attendance timezone boundary
@@ -44,3 +43,4 @@ Progress: 16867 / 37897
 - `2024-04-30T10:01:13Z` — **Riley Brooks**: feat: Add instructor dashboard aggregate queries (#8865)
 - `2024-04-30T11:02:53Z` — **Noah Okonkwo**: chore: Update React Query defaults for stale times
 - `2024-04-30T12:01:15Z` — **Marcus Webb**: fix: Fix task assignee unique constraint clash for multi-tenant path
+- `2024-04-30T12:39:36Z` — **Ava Chen**: fix: Fix pipeline stage reorder off-by-one
