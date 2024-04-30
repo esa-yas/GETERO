@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16868 / 37897
+Progress: 16869 / 37897
 
-- `2024-04-29T12:08:32Z` — **Kai Nakamura**: Update React Query defaults for stale times across packages
 - `2024-04-29T12:16:09Z` — **Hannah Lind**: fix: Fix task assignee unique constraint clash with better error codes
 - `2024-04-29T12:40:29Z` — **Noah Okonkwo**: fix: Fix attendance timezone boundary
 - `2024-04-29T12:55:45Z` — **Jonah Blake**: test: Add integration tests for lead conversion
@@ -44,3 +43,4 @@ Progress: 16868 / 37897
 - `2024-04-30T11:02:53Z` — **Noah Okonkwo**: chore: Update React Query defaults for stale times
 - `2024-04-30T12:01:15Z` — **Marcus Webb**: fix: Fix task assignee unique constraint clash for multi-tenant path
 - `2024-04-30T12:39:36Z` — **Ava Chen**: fix: Fix pipeline stage reorder off-by-one
+- `2024-04-30T12:40:49Z` — **Riley Brooks**: feat: Add exam and question bank models across packages
