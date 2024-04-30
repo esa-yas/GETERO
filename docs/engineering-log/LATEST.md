@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16869
-- when: 2024-04-30T12:40:49Z
+- commit_index: 16870
+- when: 2024-04-30T12:47:59Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add exam and question bank models across packages
-- checksum: 9620d775ab49d0ec9449436cfe2c246240da68da386f48200f2f148b84f14c2a
+- message: feat: Add instructor dashboard aggregate queries with better error codes
+- checksum: a390b38d7489e28988a7cb20c018205cbd71af50cda35001a5492fb4dae1cb9c

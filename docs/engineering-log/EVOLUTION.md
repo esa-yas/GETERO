@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16869 / 37897
+Progress: 16870 / 37897
 
-- `2024-04-29T12:16:09Z` — **Hannah Lind**: fix: Fix task assignee unique constraint clash with better error codes
 - `2024-04-29T12:40:29Z` — **Noah Okonkwo**: fix: Fix attendance timezone boundary
 - `2024-04-29T12:55:45Z` — **Jonah Blake**: test: Add integration tests for lead conversion
 - `2024-04-29T12:57:29Z` — **Jonah Blake**: Fix CRM search pagination total count behind feature flag
@@ -44,3 +43,4 @@ Progress: 16869 / 37897
 - `2024-04-30T12:01:15Z` — **Marcus Webb**: fix: Fix task assignee unique constraint clash for multi-tenant path
 - `2024-04-30T12:39:36Z` — **Ava Chen**: fix: Fix pipeline stage reorder off-by-one
 - `2024-04-30T12:40:49Z` — **Riley Brooks**: feat: Add exam and question bank models across packages
+- `2024-04-30T12:47:59Z` — **Riley Brooks**: feat: Add instructor dashboard aggregate queries with better error codes
