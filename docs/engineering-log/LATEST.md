@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16863
-- when: 2024-04-30T09:28:25Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 16864
+- when: 2024-04-30T09:43:23Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix leave balance double-decrement
-- checksum: bd74742bd518447a0b4613c4d4b9419ee2adb10d16b5787fc9453dd8ef7ee8bb
+- kind: feat
+- message: Add performance review cycle entities (#8864)
+- checksum: 3b77a152864355a4d03d0a86e3af8bd73faacd0a6cce03b28af30730b7fd3b99
