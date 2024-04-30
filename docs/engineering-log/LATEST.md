@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16854
-- when: 2024-04-30T03:05:55Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 16855
+- when: 2024-04-30T03:17:31Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: refactor
-- message: Simplify LMS progress calculation pipeline
-- checksum: d895ea7b73f5a5f569c5a7788f99960b2db6b626e3f5b90ecded00926458df70
+- kind: fix
+- message: fix: Fix task assignee unique constraint clash for multi-tenant path
+- checksum: 3ce1a3fdb363c37a8afc51e2c603ae719175d34020318e15e78ebf286bfb07f3

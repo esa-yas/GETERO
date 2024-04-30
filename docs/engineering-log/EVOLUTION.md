@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16854 / 37897
+Progress: 16855 / 37897
 
-- `2024-04-28T17:06:11Z` — **Kai Nakamura**: Fix race condition in notification queue across packages
 - `2024-04-28T17:19:45Z` — **Amira Hassan**: Add time entry logging API after incident review
 - `2024-04-28T19:32:53Z` — **Marcus Webb**: Fix leave balance double-decrement in API gateway
 - `2024-04-29T02:30:12Z` — **Marcus Webb**: fix: Fix exam attempt score rounding
@@ -44,3 +43,4 @@ Progress: 16854 / 37897
 - `2024-04-30T02:28:56Z` — **Riley Brooks**: feat: Add CRM customer profile model in API gateway
 - `2024-04-30T02:56:02Z` — **Grace Osei**: Add LMS course and lesson schema after incident review
 - `2024-04-30T03:05:55Z` — **Jonah Blake**: Simplify LMS progress calculation pipeline
+- `2024-04-30T03:17:31Z` — **Kai Nakamura**: fix: Fix task assignee unique constraint clash for multi-tenant path
