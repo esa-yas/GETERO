@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16879
-- when: 2024-04-30T18:39:11Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 16880
+- when: 2024-04-30T19:10:04Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Update React Query defaults for stale times (#8879)
-- checksum: e7a9ff7d30329fe89614377f719d0370e3eabe7bcc85ea6da21c2e57512d3802
+- kind: fix
+- message: Fix course enrollment capacity race
+- checksum: 69f44499661c1b216e8bd8bcf9669fcbf748cf66e6365563a3ad80c12ffa23c3
