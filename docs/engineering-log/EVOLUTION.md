@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16873 / 37897
+Progress: 16874 / 37897
 
-- `2024-04-29T13:16:44Z` — **Grace Osei**: Enforce tenant isolation on CRM list endpoints for multi-tenant path
 - `2024-04-29T14:15:07Z` — **Kai Nakamura**: Fix exam attempt score rounding with better error codes
 - `2024-04-29T14:45:30Z` — **Kai Nakamura**: chore: Align ESLint rules across packages after incident review
 - `2024-04-29T15:10:19Z` — **Hannah Lind**: Add HR leave policy configuration guide
@@ -44,3 +43,4 @@ Progress: 16873 / 37897
 - `2024-04-30T13:13:12Z` — **Grace Osei**: feat: Add LMS course and lesson schema behind feature flag
 - `2024-04-30T14:06:04Z` — **Hannah Lind**: refactor: Reorganize Fastify plugin registration order across packages
 - `2024-04-30T15:32:37Z` — **Noah Okonkwo**: Add project kanban move regression tests in API gateway
+- `2024-04-30T15:52:06Z` — **Amira Hassan**: Refactor CRM repositories for tenant scoping across packages
