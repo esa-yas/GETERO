@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16859 / 37897
+Progress: 16860 / 37897
 
-- `2024-04-29T03:56:11Z` — **Marcus Webb**: Expand roadmap for education module epics in API gateway
 - `2024-04-29T08:17:35Z` — **Riley Brooks**: Batch notification inserts for burst events across packages
 - `2024-04-29T08:58:51Z` — **Ava Chen**: Add integration tests for lead conversion behind feature flag
 - `2024-04-29T09:08:49Z` — **Theo Martin**: security: Validate webhook secret length requirements in API gateway
@@ -44,3 +43,4 @@ Progress: 16859 / 37897
 - `2024-04-30T07:15:33Z` — **Riley Brooks**: docs: Add HR leave policy configuration guide
 - `2024-04-30T07:22:33Z` — **Ava Chen**: Add sales pipeline and stage transitions
 - `2024-04-30T07:24:02Z` — **Amira Hassan**: refactor: Simplify LMS progress calculation pipeline with better error codes
+- `2024-04-30T08:03:16Z` — **Amira Hassan**: Add course enrollment integration coverage
