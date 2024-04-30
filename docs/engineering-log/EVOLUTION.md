@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16856 / 37897
+Progress: 16857 / 37897
 
-- `2024-04-28T19:32:53Z` — **Marcus Webb**: Fix leave balance double-decrement in API gateway
 - `2024-04-29T02:30:12Z` — **Marcus Webb**: fix: Fix exam attempt score rounding
 - `2024-04-29T03:15:37Z` — **Marcus Webb**: Fix race condition in notification queue behind feature flag
 - `2024-04-29T03:56:11Z` — **Marcus Webb**: Expand roadmap for education module epics in API gateway
@@ -44,3 +43,4 @@ Progress: 16856 / 37897
 - `2024-04-30T03:05:55Z` — **Jonah Blake**: Simplify LMS progress calculation pipeline
 - `2024-04-30T03:17:31Z` — **Kai Nakamura**: fix: Fix task assignee unique constraint clash for multi-tenant path
 - `2024-04-30T04:51:30Z` — **Kai Nakamura**: feat: Add deal tracking activity timeline for multi-tenant path
+- `2024-04-30T07:15:33Z` — **Riley Brooks**: docs: Add HR leave policy configuration guide
