@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16874
-- when: 2024-04-30T15:52:06Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 16875
+- when: 2024-04-30T17:23:19Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: refactor
-- message: Refactor CRM repositories for tenant scoping across packages
-- checksum: ed5357369f47f9932041cfe5b75b384a98f8e3ac6c1f7243896c1d4a931f090d
+- kind: feat
+- message: feat: Add assignment submission flow
+- checksum: 2d2dc5844dc548df87a835ae3655e63c5e27993cf1d1b848c64015737ba9e654
