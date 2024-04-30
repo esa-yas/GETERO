@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16853
-- when: 2024-04-30T02:56:02Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 16854
+- when: 2024-04-30T03:05:55Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: feat
-- message: Add LMS course and lesson schema after incident review
-- checksum: 768dfc95619234c3da64a799c9cd7a9f980c05200214060963853915bab56711
+- kind: refactor
+- message: Simplify LMS progress calculation pipeline
+- checksum: d895ea7b73f5a5f569c5a7788f99960b2db6b626e3f5b90ecded00926458df70
