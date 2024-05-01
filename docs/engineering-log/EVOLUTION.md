@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16917 / 37897
+Progress: 16918 / 37897
 
-- `2024-04-30T18:23:48Z` — **Leo Petrov**: Fix attendance timezone boundary across packages
 - `2024-04-30T18:39:11Z` — **Leo Petrov**: chore: Update React Query defaults for stale times (#8879)
 - `2024-04-30T19:10:04Z` — **Jonah Blake**: Fix course enrollment capacity race
 - `2024-04-30T20:15:28Z` — **Grace Osei**: perf: Improve database indexing strategy for CRM (#8881)
@@ -44,3 +43,4 @@ Progress: 16917 / 37897
 - `2024-05-01T20:09:03Z` — **Noah Okonkwo**: security: Add signed URL pattern for file downloads with better error codes
 - `2024-05-01T20:11:03Z` — **Leo Petrov**: Add leave approval workflow tests
 - `2024-05-01T20:11:55Z` — **Diego Alvarez**: Add leave approval workflow tests in API gateway
+- `2024-05-01T20:13:10Z` — **Sofia Park**: refactor: Refactor CRM repositories for tenant scoping

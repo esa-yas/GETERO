@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16917
-- when: 2024-05-01T20:11:55Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 16918
+- when: 2024-05-01T20:13:10Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: test
-- message: Add leave approval workflow tests in API gateway
-- checksum: 584bccca4a076dc279b47192bea9e6e6366f7ab96353cf2037c197bd0d9304c8
+- kind: refactor
+- message: refactor: Refactor CRM repositories for tenant scoping
+- checksum: b5594cc070d455557b42873f47ba183a76b05706bb58aff8c6d023b37f1927cd
