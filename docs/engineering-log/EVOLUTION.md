@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16906 / 37897
+Progress: 16907 / 37897
 
-- `2024-04-30T12:01:15Z` — **Marcus Webb**: fix: Fix task assignee unique constraint clash for multi-tenant path
 - `2024-04-30T12:39:36Z` — **Ava Chen**: fix: Fix pipeline stage reorder off-by-one
 - `2024-04-30T12:40:49Z` — **Riley Brooks**: feat: Add exam and question bank models across packages
 - `2024-04-30T12:47:59Z` — **Riley Brooks**: feat: Add instructor dashboard aggregate queries with better error codes
@@ -44,3 +43,4 @@ Progress: 16906 / 37897
 - `2024-05-01T14:29:31Z` — **Jonah Blake**: test: Add leave approval workflow tests in API gateway
 - `2024-05-01T15:22:46Z` — **Diego Alvarez**: fix: Fix task assignee unique constraint clash behind feature flag
 - `2024-05-01T15:30:47Z` — **Kai Nakamura**: Fix file upload MIME allowlist bypass
+- `2024-05-01T15:42:52Z` — **Marcus Webb**: Split HR module into attendance and leave services
