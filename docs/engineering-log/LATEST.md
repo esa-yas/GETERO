@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16884
-- when: 2024-05-01T00:11:20Z
+- commit_index: 16885
+- when: 2024-05-01T00:13:20Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix attendance timezone boundary
-- checksum: 4a98d81e5fc98093066f682d856a6d5204c3b3075f91a1f175e10a821cdc2883
+- kind: docs
+- message: docs: Expand roadmap for education module epics (#8885)
+- checksum: 1e8da994793f9966abcbba3d1ef71b4295bb4016bf950ba31ac6c3ea6facc70b
