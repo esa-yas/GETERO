@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16895 / 37897
+Progress: 16896 / 37897
 
-- `2024-04-30T04:51:30Z` — **Kai Nakamura**: feat: Add deal tracking activity timeline for multi-tenant path
 - `2024-04-30T07:15:33Z` — **Riley Brooks**: docs: Add HR leave policy configuration guide
 - `2024-04-30T07:22:33Z` — **Ava Chen**: Add sales pipeline and stage transitions
 - `2024-04-30T07:24:02Z` — **Amira Hassan**: refactor: Simplify LMS progress calculation pipeline with better error codes
@@ -44,3 +43,4 @@ Progress: 16895 / 37897
 - `2024-05-01T09:37:56Z` — **Noah Okonkwo**: refactor: Reorganize Fastify plugin registration order across packages
 - `2024-05-01T09:55:35Z` — **Ava Chen**: feat: Add leave request approval workflow across packages
 - `2024-05-01T09:55:42Z` — **Hannah Lind**: Fix WebSocket reconnect storm on mobile networks
+- `2024-05-01T10:50:47Z` — **Hannah Lind**: fix: Fix soft-deleted customers appearing in search (#8896)
