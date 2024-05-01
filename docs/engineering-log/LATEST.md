@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16910
-- when: 2024-05-01T17:07:33Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 16911
+- when: 2024-05-01T17:35:17Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix attendance timezone boundary in API gateway
-- checksum: af9244af12ba800e3d5cca3228f644b42d2e4104c06a28d33dfb808ad5e90143
+- kind: chore
+- message: chore: Refresh seed data for demo organization for multi-tenant path
+- checksum: d3f2828d08c3a6308a9646172209824323664103052153c4bf5894ccb3a50a57
