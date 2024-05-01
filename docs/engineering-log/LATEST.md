@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16902
-- when: 2024-05-01T13:18:24Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 16903
+- when: 2024-05-01T13:40:57Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
 - kind: fix
-- message: Fix CRM search pagination total count
-- checksum: c88ad537d4a74ca0f63a8f8b5a6b3dbb6e8fc359dc71604d174e1d3611032f73
+- message: fix: Fix pipeline stage reorder off-by-one
+- checksum: 2160081cff9052f99a18b5eea0e63ff09485ac81f207d8854ce328f8d22648a5

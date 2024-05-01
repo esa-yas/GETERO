@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16902 / 37897
+Progress: 16903 / 37897
 
-- `2024-04-30T09:28:25Z` — **Kai Nakamura**: Fix leave balance double-decrement
 - `2024-04-30T09:43:23Z` — **Theo Martin**: Add performance review cycle entities (#8864)
 - `2024-04-30T10:01:13Z` — **Riley Brooks**: feat: Add instructor dashboard aggregate queries (#8865)
 - `2024-04-30T11:02:53Z` — **Noah Okonkwo**: chore: Update React Query defaults for stale times
@@ -44,3 +43,4 @@ Progress: 16902 / 37897
 - `2024-05-01T12:36:37Z` — **Kai Nakamura**: Fix pipeline stage reorder off-by-one (#8900)
 - `2024-05-01T12:50:30Z` — **Sofia Park**: Normalize list DTO mappers across modules
 - `2024-05-01T13:18:24Z` — **Hannah Lind**: Fix CRM search pagination total count
+- `2024-05-01T13:40:57Z` — **Jonah Blake**: fix: Fix pipeline stage reorder off-by-one
