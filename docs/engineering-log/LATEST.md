@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16891
-- when: 2024-05-01T07:22:25Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 16892
+- when: 2024-05-01T08:50:29Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add LMS course and lesson schema with better error codes
-- checksum: 9b54e91c50e4ad0559bdaf8fb0a869094c50d9cd11514b90420ad022ca54ce11
+- message: feat: Add project and task domain models for multi-tenant path
+- checksum: 559f1bef7fed4603b7c34e6f711ded563d4ef6353cce50a8f5be23a44a84e3a0
