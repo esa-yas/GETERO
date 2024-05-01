@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16892
-- when: 2024-05-01T08:50:29Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 16893
+- when: 2024-05-01T09:37:56Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add project and task domain models for multi-tenant path
-- checksum: 559f1bef7fed4603b7c34e6f711ded563d4ef6353cce50a8f5be23a44a84e3a0
+- kind: refactor
+- message: refactor: Reorganize Fastify plugin registration order across packages
+- checksum: 9cf879189f27ea45a20b1c0321b5ec4005f218503c3834822a5582ebb0756399
