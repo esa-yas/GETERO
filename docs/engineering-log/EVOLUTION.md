@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16890 / 37897
+Progress: 16891 / 37897
 
-- `2024-04-30T01:13:09Z` — **Riley Brooks**: Add Kanban column configuration per project across packages
 - `2024-04-30T02:28:56Z` — **Riley Brooks**: feat: Add CRM customer profile model in API gateway
 - `2024-04-30T02:56:02Z` — **Grace Osei**: Add LMS course and lesson schema after incident review
 - `2024-04-30T03:05:55Z` — **Jonah Blake**: Simplify LMS progress calculation pipeline
@@ -44,3 +43,4 @@ Progress: 16890 / 37897
 - `2024-05-01T01:29:35Z` — **Theo Martin**: refactor: Normalize list DTO mappers across modules behind feature flag
 - `2024-05-01T04:02:21Z` — **Amira Hassan**: Add task comments and mentions
 - `2024-05-01T04:17:48Z` — **Jonah Blake**: Add contract validation schema tests with better error codes
+- `2024-05-01T07:22:25Z` — **Leo Petrov**: feat: Add LMS course and lesson schema with better error codes
