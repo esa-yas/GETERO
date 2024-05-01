@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16919 / 37897
+Progress: 16920 / 37897
 
-- `2024-04-30T19:10:04Z` — **Jonah Blake**: Fix course enrollment capacity race
 - `2024-04-30T20:15:28Z` — **Grace Osei**: perf: Improve database indexing strategy for CRM (#8881)
 - `2024-04-30T20:28:25Z` — **Kai Nakamura**: Add CRM customer profile model (#8882)
 - `2024-04-30T20:45:16Z` — **Riley Brooks**: test: Add integration tests for lead conversion
@@ -44,3 +43,4 @@ Progress: 16919 / 37897
 - `2024-05-01T20:11:55Z` — **Diego Alvarez**: Add leave approval workflow tests in API gateway
 - `2024-05-01T20:13:10Z` — **Sofia Park**: refactor: Refactor CRM repositories for tenant scoping
 - `2024-05-01T20:48:45Z` — **Hannah Lind**: Fix WebSocket reconnect storm on mobile networks for multi-tenant path
+- `2024-05-01T21:01:51Z` — **Hannah Lind**: Add file attachment metadata model for multi-tenant path
