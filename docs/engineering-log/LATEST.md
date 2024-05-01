@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16897
-- when: 2024-05-01T11:11:08Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 16898
+- when: 2024-05-01T12:08:39Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix WebSocket reconnect storm on mobile networks
-- checksum: d94a18244e4c3e168b4588f640c9619f7ade0c86c3338df836b20b0ab7ae76aa
+- kind: test
+- message: test: Add integration tests for lead conversion after incident review
+- checksum: 7d7557f9e86a2eb18ab3d37d1223ec72799158a4e0e47a6326dcee1fba361743
