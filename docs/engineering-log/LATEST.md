@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16898
-- when: 2024-05-01T12:08:39Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 16899
+- when: 2024-05-01T12:13:02Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add integration tests for lead conversion after incident review
-- checksum: 7d7557f9e86a2eb18ab3d37d1223ec72799158a4e0e47a6326dcee1fba361743
+- kind: feat
+- message: feat: Add performance review cycle entities behind feature flag
+- checksum: 8f2efce69e45b84bf3909e0bff254ac4736d339107b76c945611cac3e0d3f061
