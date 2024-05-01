@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16913
-- when: 2024-05-01T18:55:22Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 16914
+- when: 2024-05-01T19:48:08Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix course enrollment capacity race (#8913)
-- checksum: 648355a8e0e23d81e9ff6eb351cbca72c1d9af37fa91040c59675f3f81f43ffd
+- kind: test
+- message: test: Add integration tests for lead conversion
+- checksum: d3b297c4d0c222f1e6cadac0f0c34e6c5636ea0b272d89c73bf3c6b0f235be88
