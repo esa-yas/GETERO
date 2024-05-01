@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16894
-- when: 2024-05-01T09:55:35Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 16895
+- when: 2024-05-01T09:55:42Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add leave request approval workflow across packages
-- checksum: 5b52b453220ea181bbb047b510b2a1c5a9c658a22559751a6265d1c3b8bd9e62
+- kind: fix
+- message: Fix WebSocket reconnect storm on mobile networks
+- checksum: fe3accae7bce610a93cdcaee58f93b7eda0888fc95f40f9df9191fd017b300f3
