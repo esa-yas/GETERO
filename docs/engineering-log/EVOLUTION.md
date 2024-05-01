@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16905 / 37897
+Progress: 16906 / 37897
 
-- `2024-04-30T11:02:53Z` — **Noah Okonkwo**: chore: Update React Query defaults for stale times
 - `2024-04-30T12:01:15Z` — **Marcus Webb**: fix: Fix task assignee unique constraint clash for multi-tenant path
 - `2024-04-30T12:39:36Z` — **Ava Chen**: fix: Fix pipeline stage reorder off-by-one
 - `2024-04-30T12:40:49Z` — **Riley Brooks**: feat: Add exam and question bank models across packages
@@ -44,3 +43,4 @@ Progress: 16905 / 37897
 - `2024-05-01T13:40:57Z` — **Jonah Blake**: fix: Fix pipeline stage reorder off-by-one
 - `2024-05-01T14:29:31Z` — **Jonah Blake**: test: Add leave approval workflow tests in API gateway
 - `2024-05-01T15:22:46Z` — **Diego Alvarez**: fix: Fix task assignee unique constraint clash behind feature flag
+- `2024-05-01T15:30:47Z` — **Kai Nakamura**: Fix file upload MIME allowlist bypass
