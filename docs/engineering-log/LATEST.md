@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16907
-- when: 2024-05-01T15:42:52Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 16908
+- when: 2024-05-01T15:53:56Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: refactor
-- message: Split HR module into attendance and leave services
-- checksum: 286147cbcc5bf08d80e305b2b87ee3848b0e498c693b196b5f7f91796f0706f0
+- kind: feat
+- message: Add employment contract storage model with better error codes
+- checksum: c97adc67316755b82eebeec6280045e2c9101b5d37ddc8e2fce27db1799fbf48
