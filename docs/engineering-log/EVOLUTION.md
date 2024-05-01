@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16893 / 37897
+Progress: 16894 / 37897
 
-- `2024-04-30T03:05:55Z` — **Jonah Blake**: Simplify LMS progress calculation pipeline
 - `2024-04-30T03:17:31Z` — **Kai Nakamura**: fix: Fix task assignee unique constraint clash for multi-tenant path
 - `2024-04-30T04:51:30Z` — **Kai Nakamura**: feat: Add deal tracking activity timeline for multi-tenant path
 - `2024-04-30T07:15:33Z` — **Riley Brooks**: docs: Add HR leave policy configuration guide
@@ -44,3 +43,4 @@ Progress: 16893 / 37897
 - `2024-05-01T07:22:25Z` — **Leo Petrov**: feat: Add LMS course and lesson schema with better error codes
 - `2024-05-01T08:50:29Z` — **Diego Alvarez**: feat: Add project and task domain models for multi-tenant path
 - `2024-05-01T09:37:56Z` — **Noah Okonkwo**: refactor: Reorganize Fastify plugin registration order across packages
+- `2024-05-01T09:55:35Z` — **Ava Chen**: feat: Add leave request approval workflow across packages
