@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16908 / 37897
+Progress: 16909 / 37897
 
-- `2024-04-30T12:40:49Z` — **Riley Brooks**: feat: Add exam and question bank models across packages
 - `2024-04-30T12:47:59Z` — **Riley Brooks**: feat: Add instructor dashboard aggregate queries with better error codes
 - `2024-04-30T13:13:12Z` — **Grace Osei**: feat: Add LMS course and lesson schema behind feature flag
 - `2024-04-30T14:06:04Z` — **Hannah Lind**: refactor: Reorganize Fastify plugin registration order across packages
@@ -44,3 +43,4 @@ Progress: 16908 / 37897
 - `2024-05-01T15:30:47Z` — **Kai Nakamura**: Fix file upload MIME allowlist bypass
 - `2024-05-01T15:42:52Z` — **Marcus Webb**: Split HR module into attendance and leave services
 - `2024-05-01T15:53:56Z` — **Diego Alvarez**: Add employment contract storage model with better error codes
+- `2024-05-01T15:54:30Z` — **Noah Okonkwo**: fix: Fix CRM search pagination total count
