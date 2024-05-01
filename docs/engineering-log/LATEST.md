@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16885
-- when: 2024-05-01T00:13:20Z
+- commit_index: 16886
+- when: 2024-05-01T00:41:48Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Expand roadmap for education module epics (#8885)
-- checksum: 1e8da994793f9966abcbba3d1ef71b4295bb4016bf950ba31ac6c3ea6facc70b
+- kind: test
+- message: test: Add project kanban move regression tests
+- checksum: 7818b7b5ac8a919867929caf81c5c9d2a2cbdca61a3ec04d63057efe4ac12a83

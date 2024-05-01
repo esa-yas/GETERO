@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16885 / 37897
+Progress: 16886 / 37897
 
-- `2024-04-29T19:08:29Z` — **Hannah Lind**: Fix course enrollment capacity race
 - `2024-04-29T19:11:17Z` — **Ava Chen**: test: Add leave approval workflow tests after incident review
 - `2024-04-29T20:22:03Z` — **Ava Chen**: test: Add integration tests for lead conversion
 - `2024-04-29T20:27:37Z` — **Amira Hassan**: Add contract validation schema tests
@@ -44,3 +43,4 @@ Progress: 16885 / 37897
 - `2024-04-30T20:45:16Z` — **Riley Brooks**: test: Add integration tests for lead conversion
 - `2024-05-01T00:11:20Z` — **Theo Martin**: fix: Fix attendance timezone boundary
 - `2024-05-01T00:13:20Z` — **Theo Martin**: docs: Expand roadmap for education module epics (#8885)
+- `2024-05-01T00:41:48Z` — **Theo Martin**: test: Add project kanban move regression tests
