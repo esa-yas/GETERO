@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16887 / 37897
+Progress: 16888 / 37897
 
-- `2024-04-29T20:22:03Z` — **Ava Chen**: test: Add integration tests for lead conversion
 - `2024-04-29T20:27:37Z` — **Amira Hassan**: Add contract validation schema tests
 - `2024-04-29T23:13:19Z` — **Leo Petrov**: security: Validate webhook secret length requirements
 - `2024-04-30T01:13:09Z` — **Riley Brooks**: Add Kanban column configuration per project across packages
@@ -44,3 +43,4 @@ Progress: 16887 / 37897
 - `2024-05-01T00:13:20Z` — **Theo Martin**: docs: Expand roadmap for education module epics (#8885)
 - `2024-05-01T00:41:48Z` — **Theo Martin**: test: Add project kanban move regression tests
 - `2024-05-01T01:28:06Z` — **Sofia Park**: Fix WebSocket reconnect storm on mobile networks across packages
+- `2024-05-01T01:29:35Z` — **Theo Martin**: refactor: Normalize list DTO mappers across modules behind feature flag
