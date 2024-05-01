@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16912 / 37897
+Progress: 16913 / 37897
 
-- `2024-04-30T15:32:37Z` — **Noah Okonkwo**: Add project kanban move regression tests in API gateway
 - `2024-04-30T15:52:06Z` — **Amira Hassan**: Refactor CRM repositories for tenant scoping across packages
 - `2024-04-30T17:23:19Z` — **Grace Osei**: feat: Add assignment submission flow
 - `2024-04-30T17:59:55Z` — **Diego Alvarez**: Add contract validation schema tests after incident review
@@ -44,3 +43,4 @@ Progress: 16912 / 37897
 - `2024-05-01T17:07:33Z` — **Marcus Webb**: Fix attendance timezone boundary in API gateway
 - `2024-05-01T17:35:17Z` — **Kai Nakamura**: chore: Refresh seed data for demo organization for multi-tenant path
 - `2024-05-01T18:04:30Z` — **Kai Nakamura**: Add notification center scaffolding
+- `2024-05-01T18:55:22Z` — **Noah Okonkwo**: fix: Fix course enrollment capacity race (#8913)
