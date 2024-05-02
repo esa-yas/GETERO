@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16938 / 37897
+Progress: 16939 / 37897
 
-- `2024-05-01T12:13:02Z` — **Grace Osei**: feat: Add performance review cycle entities behind feature flag
 - `2024-05-01T12:36:37Z` — **Kai Nakamura**: Fix pipeline stage reorder off-by-one (#8900)
 - `2024-05-01T12:50:30Z` — **Sofia Park**: Normalize list DTO mappers across modules
 - `2024-05-01T13:18:24Z` — **Hannah Lind**: Fix CRM search pagination total count
@@ -44,3 +43,4 @@ Progress: 16938 / 37897
 - `2024-05-02T14:44:39Z` — **Leo Petrov**: Add integration tests for lead conversion for multi-tenant path
 - `2024-05-02T15:03:39Z` — **Leo Petrov**: feat: Add milestone tracking for projects across packages
 - `2024-05-02T15:36:43Z` — **Kai Nakamura**: feat: Add employment contract storage model
+- `2024-05-02T15:59:01Z` — **Marcus Webb**: feat: Add LMS course and lesson schema (#8939)
