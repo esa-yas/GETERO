@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16922 / 37897
+Progress: 16923 / 37897
 
-- `2024-04-30T20:45:16Z` — **Riley Brooks**: test: Add integration tests for lead conversion
 - `2024-05-01T00:11:20Z` — **Theo Martin**: fix: Fix attendance timezone boundary
 - `2024-05-01T00:13:20Z` — **Theo Martin**: docs: Expand roadmap for education module epics (#8885)
 - `2024-05-01T00:41:48Z` — **Theo Martin**: test: Add project kanban move regression tests
@@ -44,3 +43,4 @@ Progress: 16922 / 37897
 - `2024-05-01T21:01:51Z` — **Hannah Lind**: Add file attachment metadata model for multi-tenant path
 - `2024-05-01T21:05:37Z` — **Elena Rossi**: Simplify LMS progress calculation pipeline in API gateway
 - `2024-05-01T21:05:44Z` — **Marcus Webb**: fix: Fix pipeline stage reorder off-by-one with better error codes
+- `2024-05-02T03:25:53Z` — **Hannah Lind**: perf: Cache dashboard KPI partial aggregates with better error codes
