@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16923
-- when: 2024-05-02T03:25:53Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 16924
+- when: 2024-05-02T04:40:51Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Cache dashboard KPI partial aggregates with better error codes
-- checksum: 0b1b7cabf5bfe241571fe3e5946f5564ec09f66b5e41dd65219f554a31368db7
+- kind: refactor
+- message: refactor: Reorganize Fastify plugin registration order across packages
+- checksum: d4bbf1d750ad3cbd387aa93416b393ba1da34ab03bfc2ac3ea433530600f79d1
