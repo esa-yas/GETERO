@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16936 / 37897
+Progress: 16937 / 37897
 
-- `2024-05-01T11:11:08Z` — **Hannah Lind**: fix: Fix WebSocket reconnect storm on mobile networks
 - `2024-05-01T12:08:39Z` — **Marcus Webb**: test: Add integration tests for lead conversion after incident review
 - `2024-05-01T12:13:02Z` — **Grace Osei**: feat: Add performance review cycle entities behind feature flag
 - `2024-05-01T12:36:37Z` — **Kai Nakamura**: Fix pipeline stage reorder off-by-one (#8900)
@@ -44,3 +43,4 @@ Progress: 16936 / 37897
 - `2024-05-02T13:11:14Z` — **Ava Chen**: fix: Fix attendance timezone boundary after incident review
 - `2024-05-02T14:35:32Z` — **Leo Petrov**: test: Add integration tests for lead conversion behind feature flag
 - `2024-05-02T14:44:39Z` — **Leo Petrov**: Add integration tests for lead conversion for multi-tenant path
+- `2024-05-02T15:03:39Z` — **Leo Petrov**: feat: Add milestone tracking for projects across packages
