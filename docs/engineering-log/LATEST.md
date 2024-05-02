@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16946
-- when: 2024-05-02T20:26:13Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 16947
+- when: 2024-05-02T20:44:27Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: security
-- message: Validate webhook secret length requirements
-- checksum: 6da72ba163e1b24f2d0760383ff863cbbbf480d0bfe1e23f45e6a35a7fb3ff80
+- kind: refactor
+- message: Normalize list DTO mappers across modules (#8947)
+- checksum: fcdf803f8bca4d4bdbc81cb1d0f7fbe97f0652ec07585ccbf45b389e18ddced5
