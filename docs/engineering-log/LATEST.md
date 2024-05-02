@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16941
-- when: 2024-05-02T16:47:37Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 16942
+- when: 2024-05-02T17:25:01Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add integration tests for lead conversion after incident review
-- checksum: ec85f7ea0917c10d327655dd82cea40433f9d658530d72584f191f1168fe21a9
+- kind: refactor
+- message: Split HR module into attendance and leave services behind feature flag
+- checksum: f4cb3b907cffe1c9d64785457be69f74fb4278601506e763e73af22a6058d5b5

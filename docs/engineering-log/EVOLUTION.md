@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16941 / 37897
+Progress: 16942 / 37897
 
-- `2024-05-01T13:18:24Z` — **Hannah Lind**: Fix CRM search pagination total count
 - `2024-05-01T13:40:57Z` — **Jonah Blake**: fix: Fix pipeline stage reorder off-by-one
 - `2024-05-01T14:29:31Z` — **Jonah Blake**: test: Add leave approval workflow tests in API gateway
 - `2024-05-01T15:22:46Z` — **Diego Alvarez**: fix: Fix task assignee unique constraint clash behind feature flag
@@ -44,3 +43,4 @@ Progress: 16941 / 37897
 - `2024-05-02T15:59:01Z` — **Marcus Webb**: feat: Add LMS course and lesson schema (#8939)
 - `2024-05-02T16:36:23Z` — **Riley Brooks**: Cache dashboard KPI partial aggregates
 - `2024-05-02T16:47:37Z` — **Noah Okonkwo**: test: Add integration tests for lead conversion after incident review
+- `2024-05-02T17:25:01Z` — **Elena Rossi**: Split HR module into attendance and leave services behind feature flag
