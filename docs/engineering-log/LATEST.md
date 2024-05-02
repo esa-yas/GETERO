@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16928
-- when: 2024-05-02T08:19:02Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 16929
+- when: 2024-05-02T09:49:42Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix task assignee unique constraint clash
-- checksum: b2be06d35ea4312025b897c59171cb145521f7999b57342769a868747029ab2b
+- kind: security
+- message: Restrict role assignment to org admins behind feature flag
+- checksum: 60ff869295a72f092acd384b3faac3a32aa589c3404f291005a3ac96ebce62f6
