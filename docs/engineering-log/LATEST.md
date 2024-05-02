@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16932
-- when: 2024-05-02T11:53:00Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 16933
+- when: 2024-05-02T12:25:30Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add assignment submission flow
-- checksum: 4b8463c1fbad2e4fd87b3ecdde2d615f7422b3bd3c1d83b33129ecd3a1b73e70
+- kind: test
+- message: Add project kanban move regression tests behind feature flag
+- checksum: 866c94edf9b57f56cd854c9272354684d2f4fff410201ea3009429f360d7d38f
