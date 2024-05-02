@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16942
-- when: 2024-05-02T17:25:01Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 16943
+- when: 2024-05-02T17:34:20Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: refactor
-- message: Split HR module into attendance and leave services behind feature flag
-- checksum: f4cb3b907cffe1c9d64785457be69f74fb4278601506e763e73af22a6058d5b5
+- kind: chore
+- message: chore: Bump Fastify and security-related plugins behind feature flag
+- checksum: 96874f465a233e520612ebc67af130fb09b7f9d45e728281725c1992803fcf41
