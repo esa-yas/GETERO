@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16937
-- when: 2024-05-02T15:03:39Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 16938
+- when: 2024-05-02T15:36:43Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add milestone tracking for projects across packages
-- checksum: 33206e5e684c88b7b43a95ed5eb2629dc24f1b9e984e5dd4385d91383d23688e
+- message: feat: Add employment contract storage model
+- checksum: 8f55d6624b457df2a6b18946d3d644c3aad626f660a9d474685396f082872e9b
