@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16926 / 37897
+Progress: 16927 / 37897
 
-- `2024-05-01T01:28:06Z` — **Sofia Park**: Fix WebSocket reconnect storm on mobile networks across packages
 - `2024-05-01T01:29:35Z` — **Theo Martin**: refactor: Normalize list DTO mappers across modules behind feature flag
 - `2024-05-01T04:02:21Z` — **Amira Hassan**: Add task comments and mentions
 - `2024-05-01T04:17:48Z` — **Jonah Blake**: Add contract validation schema tests with better error codes
@@ -44,3 +43,4 @@ Progress: 16926 / 37897
 - `2024-05-02T04:40:51Z` — **Amira Hassan**: refactor: Reorganize Fastify plugin registration order across packages
 - `2024-05-02T05:32:34Z` — **Sofia Park**: Add instructor dashboard aggregate queries for multi-tenant path
 - `2024-05-02T08:06:33Z` — **Leo Petrov**: feat: Add notification center scaffolding after incident review
+- `2024-05-02T08:11:53Z` — **Noah Okonkwo**: Add course enrollment integration coverage for multi-tenant path
