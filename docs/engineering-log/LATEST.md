@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16943
-- when: 2024-05-02T17:34:20Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 16944
+- when: 2024-05-02T20:07:37Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Bump Fastify and security-related plugins behind feature flag
-- checksum: 96874f465a233e520612ebc67af130fb09b7f9d45e728281725c1992803fcf41
+- kind: test
+- message: Expand CRM customer search unit tests (#8944)
+- checksum: fbb977ea28d971f5d56840f70bd366f7d5fd2dbb6453caec935545c3875454b8
