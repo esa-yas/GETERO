@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16948
-- when: 2024-05-02T22:27:41Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 16949
+- when: 2024-05-02T22:53:44Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add contract validation schema tests across packages
-- checksum: 97385b4c0d1f9d48f8e2eaf7c5e2fdcae04a318465cc7910341014607744aef0
+- kind: fix
+- message: Fix attendance timezone boundary with better error codes
+- checksum: 280dfd91b08d004731b1925191b270319009882c3bf5a013100ea9dc6ae3743d
