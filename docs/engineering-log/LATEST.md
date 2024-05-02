@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16931
-- when: 2024-05-02T11:05:32Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 16932
+- when: 2024-05-02T11:53:00Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
 - kind: feat
-- message: Add learning path composition across packages
-- checksum: 2d052451bf9b1aab545792e94cf8f2e1cbc8f70cc11ce3b5a5ed3da3df224619
+- message: feat: Add assignment submission flow
+- checksum: 4b8463c1fbad2e4fd87b3ecdde2d615f7422b3bd3c1d83b33129ecd3a1b73e70
