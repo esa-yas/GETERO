@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16944 / 37897
+Progress: 16945 / 37897
 
-- `2024-05-01T15:22:46Z` — **Diego Alvarez**: fix: Fix task assignee unique constraint clash behind feature flag
 - `2024-05-01T15:30:47Z` — **Kai Nakamura**: Fix file upload MIME allowlist bypass
 - `2024-05-01T15:42:52Z` — **Marcus Webb**: Split HR module into attendance and leave services
 - `2024-05-01T15:53:56Z` — **Diego Alvarez**: Add employment contract storage model with better error codes
@@ -44,3 +43,4 @@ Progress: 16944 / 37897
 - `2024-05-02T17:25:01Z` — **Elena Rossi**: Split HR module into attendance and leave services behind feature flag
 - `2024-05-02T17:34:20Z` — **Theo Martin**: chore: Bump Fastify and security-related plugins behind feature flag
 - `2024-05-02T20:07:37Z` — **Sofia Park**: Expand CRM customer search unit tests (#8944)
+- `2024-05-02T20:23:49Z` — **Grace Osei**: Expand roadmap for education module epics in API gateway
