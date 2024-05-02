@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16924 / 37897
+Progress: 16925 / 37897
 
-- `2024-05-01T00:13:20Z` — **Theo Martin**: docs: Expand roadmap for education module epics (#8885)
 - `2024-05-01T00:41:48Z` — **Theo Martin**: test: Add project kanban move regression tests
 - `2024-05-01T01:28:06Z` — **Sofia Park**: Fix WebSocket reconnect storm on mobile networks across packages
 - `2024-05-01T01:29:35Z` — **Theo Martin**: refactor: Normalize list DTO mappers across modules behind feature flag
@@ -44,3 +43,4 @@ Progress: 16924 / 37897
 - `2024-05-01T21:05:44Z` — **Marcus Webb**: fix: Fix pipeline stage reorder off-by-one with better error codes
 - `2024-05-02T03:25:53Z` — **Hannah Lind**: perf: Cache dashboard KPI partial aggregates with better error codes
 - `2024-05-02T04:40:51Z` — **Amira Hassan**: refactor: Reorganize Fastify plugin registration order across packages
+- `2024-05-02T05:32:34Z` — **Sofia Park**: Add instructor dashboard aggregate queries for multi-tenant path

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16924
-- when: 2024-05-02T04:40:51Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 16925
+- when: 2024-05-02T05:32:34Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Reorganize Fastify plugin registration order across packages
-- checksum: d4bbf1d750ad3cbd387aa93416b393ba1da34ab03bfc2ac3ea433530600f79d1
+- kind: feat
+- message: Add instructor dashboard aggregate queries for multi-tenant path
+- checksum: 51afd1a20b6c5c49715c85727c02418c3f2cc805b1cf5eeab7ff41a08c78d6da
