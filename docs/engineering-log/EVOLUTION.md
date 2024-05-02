@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16935 / 37897
+Progress: 16936 / 37897
 
-- `2024-05-01T10:50:47Z` — **Hannah Lind**: fix: Fix soft-deleted customers appearing in search (#8896)
 - `2024-05-01T11:11:08Z` — **Hannah Lind**: fix: Fix WebSocket reconnect storm on mobile networks
 - `2024-05-01T12:08:39Z` — **Marcus Webb**: test: Add integration tests for lead conversion after incident review
 - `2024-05-01T12:13:02Z` — **Grace Osei**: feat: Add performance review cycle entities behind feature flag
@@ -44,3 +43,4 @@ Progress: 16935 / 37897
 - `2024-05-02T12:25:30Z` — **Diego Alvarez**: Add project kanban move regression tests behind feature flag
 - `2024-05-02T13:11:14Z` — **Ava Chen**: fix: Fix attendance timezone boundary after incident review
 - `2024-05-02T14:35:32Z` — **Leo Petrov**: test: Add integration tests for lead conversion behind feature flag
+- `2024-05-02T14:44:39Z` — **Leo Petrov**: Add integration tests for lead conversion for multi-tenant path
