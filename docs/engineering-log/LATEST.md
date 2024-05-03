@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16951
-- when: 2024-05-03T03:46:23Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 16952
+- when: 2024-05-03T04:26:44Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
 - kind: chore
-- message: chore: Update React Query defaults for stale times
-- checksum: 429152b21097682553fcd900679248a6e2ba1ff2ffa7652c24e26d761831a979
+- message: Upgrade Prisma and regenerate client for multi-tenant path
+- checksum: ff8c3f271d514605fe284e001781a41b95c4cb8d03faee286e2e3b84f156ad9e
