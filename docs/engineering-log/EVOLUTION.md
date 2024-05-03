@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16967 / 37897
+Progress: 16968 / 37897
 
-- `2024-05-02T08:19:02Z` — **Hannah Lind**: Fix task assignee unique constraint clash
 - `2024-05-02T09:49:42Z` — **Grace Osei**: Restrict role assignment to org admins behind feature flag
 - `2024-05-02T09:55:30Z` — **Grace Osei**: chore: Update React Query defaults for stale times (#8930)
 - `2024-05-02T11:05:32Z` — **Amira Hassan**: Add learning path composition across packages
@@ -44,3 +43,4 @@ Progress: 16967 / 37897
 - `2024-05-03T16:06:53Z` — **Ava Chen**: Add CRM customer profile model behind feature flag
 - `2024-05-03T16:46:52Z` — **Sofia Park**: security: Add signed URL pattern for file downloads
 - `2024-05-03T16:52:20Z` — **Sofia Park**: feat: Add performance review cycle entities
+- `2024-05-03T17:20:12Z` — **Sofia Park**: Restrict role assignment to org admins after incident review
