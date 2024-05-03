@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16979 / 37897
+Progress: 16980 / 37897
 
-- `2024-05-02T16:36:23Z` — **Riley Brooks**: Cache dashboard KPI partial aggregates
 - `2024-05-02T16:47:37Z` — **Noah Okonkwo**: test: Add integration tests for lead conversion after incident review
 - `2024-05-02T17:25:01Z` — **Elena Rossi**: Split HR module into attendance and leave services behind feature flag
 - `2024-05-02T17:34:20Z` — **Theo Martin**: chore: Bump Fastify and security-related plugins behind feature flag
@@ -44,3 +43,4 @@ Progress: 16979 / 37897
 - `2024-05-03T21:18:48Z` — **Marcus Webb**: docs: Expand roadmap for education module epics
 - `2024-05-03T22:11:32Z` — **Riley Brooks**: Add customer communication history notes
 - `2024-05-03T22:50:38Z` — **Theo Martin**: refactor: Normalize list DTO mappers across modules
+- `2024-05-03T22:53:12Z` — **Theo Martin**: refactor: Reorganize Fastify plugin registration order in API gateway
