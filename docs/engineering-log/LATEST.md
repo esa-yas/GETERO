@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16970
-- when: 2024-05-03T19:02:57Z
+- commit_index: 16971
+- when: 2024-05-03T19:21:24Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add customer communication history notes
-- checksum: 481222abf8470da5bc154c36b76b782feedfe0f64e5f23ddb7b496c7c1c79f0d
+- kind: perf
+- message: perf: Add covering indexes for task board queries
+- checksum: a7bf2c16d77ddac9f27df1603349966f82ccf60f86f0d1d2972f8ff16e3425f8
