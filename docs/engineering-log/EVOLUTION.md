@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16976 / 37897
+Progress: 16977 / 37897
 
-- `2024-05-02T15:03:39Z` — **Leo Petrov**: feat: Add milestone tracking for projects across packages
 - `2024-05-02T15:36:43Z` — **Kai Nakamura**: feat: Add employment contract storage model
 - `2024-05-02T15:59:01Z` — **Marcus Webb**: feat: Add LMS course and lesson schema (#8939)
 - `2024-05-02T16:36:23Z` — **Riley Brooks**: Cache dashboard KPI partial aggregates
@@ -44,3 +43,4 @@ Progress: 16976 / 37897
 - `2024-05-03T20:15:45Z` — **Marcus Webb**: feat: Add lead capture and qualification workflow
 - `2024-05-03T20:26:25Z` — **Grace Osei**: security: Validate webhook secret length requirements
 - `2024-05-03T20:47:16Z` — **Marcus Webb**: perf: Add covering indexes for task board queries
+- `2024-05-03T21:18:48Z` — **Marcus Webb**: docs: Expand roadmap for education module epics

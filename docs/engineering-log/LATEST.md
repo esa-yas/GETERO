@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16976
-- when: 2024-05-03T20:47:16Z
+- commit_index: 16977
+- when: 2024-05-03T21:18:48Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Add covering indexes for task board queries
-- checksum: f9475024606109a04366e17613188b975d0be63a6475d2d3555c8cda5e779b4d
+- kind: docs
+- message: docs: Expand roadmap for education module epics
+- checksum: bf1c849d3494b629200c8a32927ce9cbe9cabe2a8441c19c223dc2ec3e4e4ff2
