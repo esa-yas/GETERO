@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16949
-- when: 2024-05-02T22:53:44Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 16950
+- when: 2024-05-03T01:40:00Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix attendance timezone boundary with better error codes
-- checksum: 280dfd91b08d004731b1925191b270319009882c3bf5a013100ea9dc6ae3743d
+- kind: refactor
+- message: Extract project permission checks shared helper behind feature flag
+- checksum: 8e62aa3c650e2b122d84fd3e3b2dd9041e5742e9286f779e1f20c9ca14573c38
