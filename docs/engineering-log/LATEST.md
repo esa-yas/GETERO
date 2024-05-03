@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16952
-- when: 2024-05-03T04:26:44Z
+- commit_index: 16953
+- when: 2024-05-03T05:23:36Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: chore
-- message: Upgrade Prisma and regenerate client for multi-tenant path
-- checksum: ff8c3f271d514605fe284e001781a41b95c4cb8d03faee286e2e3b84f156ad9e
+- kind: fix
+- message: fix: Fix task assignee unique constraint clash across packages
+- checksum: ee18ee7b5969784c8d208bc7d7e1681557611fed0e6cce7324323af5ba03df85

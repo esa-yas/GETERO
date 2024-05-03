@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16952 / 37897
+Progress: 16953 / 37897
 
-- `2024-05-01T18:55:22Z` — **Noah Okonkwo**: fix: Fix course enrollment capacity race (#8913)
 - `2024-05-01T19:48:08Z` — **Hannah Lind**: test: Add integration tests for lead conversion
 - `2024-05-01T20:09:03Z` — **Noah Okonkwo**: security: Add signed URL pattern for file downloads with better error codes
 - `2024-05-01T20:11:03Z` — **Leo Petrov**: Add leave approval workflow tests
@@ -44,3 +43,4 @@ Progress: 16952 / 37897
 - `2024-05-03T01:40:00Z` — **Marcus Webb**: Extract project permission checks shared helper behind feature flag
 - `2024-05-03T03:46:23Z` — **Jonah Blake**: chore: Update React Query defaults for stale times
 - `2024-05-03T04:26:44Z` — **Leo Petrov**: Upgrade Prisma and regenerate client for multi-tenant path
+- `2024-05-03T05:23:36Z` — **Leo Petrov**: fix: Fix task assignee unique constraint clash across packages
