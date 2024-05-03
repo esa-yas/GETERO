@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16954
-- when: 2024-05-03T05:35:51Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 16955
+- when: 2024-05-03T07:22:57Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix WebSocket reconnect storm on mobile networks in API gateway
-- checksum: 462595819ad0cd4bd29878421a7feb8662b9dcec51baba6bd7249190334fb75d
+- kind: refactor
+- message: refactor: Split HR module into attendance and leave services
+- checksum: 3b1b101f97551e72cd0593323d3df7bb2787e7bcf3d8e4e9f8f79dab1d683518
