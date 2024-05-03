@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16975
-- when: 2024-05-03T20:26:25Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 16976
+- when: 2024-05-03T20:47:16Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: security
-- message: security: Validate webhook secret length requirements
-- checksum: f1be2b0d3dda497d4c5bd9b90e8ba8e507ecb7604c6ca002f55cda717b383d5b
+- kind: perf
+- message: perf: Add covering indexes for task board queries
+- checksum: f9475024606109a04366e17613188b975d0be63a6475d2d3555c8cda5e779b4d
