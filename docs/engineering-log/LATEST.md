@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16989
-- when: 2024-05-04T16:53:02Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 16990
+- when: 2024-05-04T17:29:49Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add performance review cycle entities with better error codes
-- checksum: 15e3bc301a4a5d814d2b2d3a518188857333e2a948e70b2c6b1a2d5887c2cc06
+- kind: docs
+- message: docs: Document LMS certificate generation rules
+- checksum: 50e70bc2bf60b81f19605e7c8c59103b1ad38b7fd4c6bddedb13cb1bb66741e4

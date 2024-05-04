@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16989 / 37897
+Progress: 16990 / 37897
 
-- `2024-05-03T01:40:00Z` — **Marcus Webb**: Extract project permission checks shared helper behind feature flag
 - `2024-05-03T03:46:23Z` — **Jonah Blake**: chore: Update React Query defaults for stale times
 - `2024-05-03T04:26:44Z` — **Leo Petrov**: Upgrade Prisma and regenerate client for multi-tenant path
 - `2024-05-03T05:23:36Z` — **Leo Petrov**: fix: Fix task assignee unique constraint clash across packages
@@ -44,3 +43,4 @@ Progress: 16989 / 37897
 - `2024-05-04T13:34:27Z` — **Jonah Blake**: chore: Update React Query defaults for stale times with better error codes
 - `2024-05-04T13:52:50Z` — **Kai Nakamura**: Add notification center scaffolding across packages
 - `2024-05-04T16:53:02Z` — **Noah Okonkwo**: feat: Add performance review cycle entities with better error codes
+- `2024-05-04T17:29:49Z` — **Diego Alvarez**: docs: Document LMS certificate generation rules
