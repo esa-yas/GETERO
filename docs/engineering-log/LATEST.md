@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16988
-- when: 2024-05-04T13:52:50Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 16989
+- when: 2024-05-04T16:53:02Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
 - kind: feat
-- message: Add notification center scaffolding across packages
-- checksum: 5d78ad26d345d175b3c270e6044e083c16b500fbaf1d544cdb2f92cf26a0937b
+- message: feat: Add performance review cycle entities with better error codes
+- checksum: 15e3bc301a4a5d814d2b2d3a518188857333e2a948e70b2c6b1a2d5887c2cc06
