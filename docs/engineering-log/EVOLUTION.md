@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16983 / 37897
+Progress: 16984 / 37897
 
-- `2024-05-02T20:07:37Z` — **Sofia Park**: Expand CRM customer search unit tests (#8944)
 - `2024-05-02T20:23:49Z` — **Grace Osei**: Expand roadmap for education module epics in API gateway
 - `2024-05-02T20:26:13Z` — **Sofia Park**: Validate webhook secret length requirements
 - `2024-05-02T20:44:27Z` — **Priya Nair**: Normalize list DTO mappers across modules (#8947)
@@ -44,3 +43,4 @@ Progress: 16983 / 37897
 - `2024-05-04T07:08:35Z` — **Theo Martin**: test: Add contract validation schema tests for multi-tenant path
 - `2024-05-04T08:03:48Z` — **Jonah Blake**: Add customer communication history notes for multi-tenant path
 - `2024-05-04T09:01:10Z` — **Jonah Blake**: fix: Fix course enrollment capacity race across packages
+- `2024-05-04T09:14:54Z` — **Jonah Blake**: Add project kanban move regression tests
