@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16984
-- when: 2024-05-04T09:14:54Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 16985
+- when: 2024-05-04T10:12:14Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: test
-- message: Add project kanban move regression tests
-- checksum: 0c54894db1e50dc470eddeebfb0a23f2fa569fb438e9b793ed5a7a229996bc29
+- kind: feat
+- message: feat: Add LMS course and lesson schema after incident review
+- checksum: 474a09852e69c2d9745f3985d44a3d6e45d3373c2076d899399f1af8fd7f2346
