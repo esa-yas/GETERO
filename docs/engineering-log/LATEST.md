@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16985
-- when: 2024-05-04T10:12:14Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 16986
+- when: 2024-05-04T11:37:39Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add LMS course and lesson schema after incident review
-- checksum: 474a09852e69c2d9745f3985d44a3d6e45d3373c2076d899399f1af8fd7f2346
+- kind: fix
+- message: Fix pipeline stage reorder off-by-one in API gateway
+- checksum: 16ee98fd236062d95696e8a4c2441499949f08cd64ad00f8623ff171d6b66861
