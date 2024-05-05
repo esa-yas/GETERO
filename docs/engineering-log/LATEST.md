@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16994
-- when: 2024-05-05T08:16:59Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 16995
+- when: 2024-05-05T08:43:36Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Add HR leave policy configuration guide (#8994)
-- checksum: 34e3bea65f4205b0cfb7e06baa19f55c35dee9043f7e963aabf4092422f9d56e
+- kind: chore
+- message: chore: Update React Query defaults for stale times with better error codes
+- checksum: fd0bd12905a2af90452fc9244cd0b780f727d85a728549863ea749b68d33a69f
