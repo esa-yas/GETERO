@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16997
-- when: 2024-05-05T09:46:27Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 16998
+- when: 2024-05-05T13:15:01Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: security
-- message: Validate webhook secret length requirements
-- checksum: 0c5dbaeb8b96cda399718a49afe50d798752bd3b6b92fc474ff8832a28c4200b
+- kind: refactor
+- message: Extract project permission checks shared helper (#8998)
+- checksum: e45b2a275627bd4fc7824405ef015e33baf28d70344cd0fb9f7c4e58a2e33a07

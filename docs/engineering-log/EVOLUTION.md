@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16997 / 37897
+Progress: 16998 / 37897
 
-- `2024-05-03T09:45:09Z` — **Leo Petrov**: Optimize customer search query performance
 - `2024-05-03T12:17:48Z` — **Marcus Webb**: refactor: Normalize list DTO mappers across modules across packages
 - `2024-05-03T13:14:12Z` — **Leo Petrov**: test: Add leave approval workflow tests after incident review
 - `2024-05-03T13:40:28Z` — **Leo Petrov**: Fix task assignee unique constraint clash
@@ -44,3 +43,4 @@ Progress: 16997 / 37897
 - `2024-05-05T08:43:36Z` — **Amira Hassan**: chore: Update React Query defaults for stale times with better error codes
 - `2024-05-05T09:06:00Z` — **Theo Martin**: Add employee goals and check-ins behind feature flag
 - `2024-05-05T09:46:27Z` — **Riley Brooks**: Validate webhook secret length requirements
+- `2024-05-05T13:15:01Z` — **Ava Chen**: Extract project permission checks shared helper (#8998)
