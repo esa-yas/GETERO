@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 16992
-- when: 2024-05-04T19:36:43Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 16993
+- when: 2024-05-05T06:07:35Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
 - kind: test
-- message: Add course enrollment integration coverage behind feature flag
-- checksum: 67de145109b7f6621e0cfe64c8f2f321e5d5257d8b460db6ce9f77179a2a4eae
+- message: test: Add leave approval workflow tests
+- checksum: 97093f3bb8f9dae76ca7f4aa862d42d2196552bb99db7e70efeb97af6788a1c6

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16992 / 37897
+Progress: 16993 / 37897
 
-- `2024-05-03T05:23:36Z` — **Leo Petrov**: fix: Fix task assignee unique constraint clash across packages
 - `2024-05-03T05:35:51Z` — **Ava Chen**: Fix WebSocket reconnect storm on mobile networks in API gateway
 - `2024-05-03T07:22:57Z` — **Amira Hassan**: refactor: Split HR module into attendance and leave services
 - `2024-05-03T07:35:15Z` — **Noah Okonkwo**: test: Add contract validation schema tests with better error codes
@@ -44,3 +43,4 @@ Progress: 16992 / 37897
 - `2024-05-04T17:29:49Z` — **Diego Alvarez**: docs: Document LMS certificate generation rules
 - `2024-05-04T18:11:43Z` — **Diego Alvarez**: feat: Add employment contract storage model
 - `2024-05-04T19:36:43Z` — **Kai Nakamura**: Add course enrollment integration coverage behind feature flag
+- `2024-05-05T06:07:35Z` — **Jonah Blake**: test: Add leave approval workflow tests
