@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16993 / 37897
+Progress: 16994 / 37897
 
-- `2024-05-03T05:35:51Z` — **Ava Chen**: Fix WebSocket reconnect storm on mobile networks in API gateway
 - `2024-05-03T07:22:57Z` — **Amira Hassan**: refactor: Split HR module into attendance and leave services
 - `2024-05-03T07:35:15Z` — **Noah Okonkwo**: test: Add contract validation schema tests with better error codes
 - `2024-05-03T07:44:14Z` — **Jonah Blake**: test: Add course enrollment integration coverage (#8957)
@@ -44,3 +43,4 @@ Progress: 16993 / 37897
 - `2024-05-04T18:11:43Z` — **Diego Alvarez**: feat: Add employment contract storage model
 - `2024-05-04T19:36:43Z` — **Kai Nakamura**: Add course enrollment integration coverage behind feature flag
 - `2024-05-05T06:07:35Z` — **Jonah Blake**: test: Add leave approval workflow tests
+- `2024-05-05T08:16:59Z` — **Riley Brooks**: docs: Add HR leave policy configuration guide (#8994)
