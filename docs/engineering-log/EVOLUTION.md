@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 16998 / 37897
+Progress: 16999 / 37897
 
-- `2024-05-03T12:17:48Z` — **Marcus Webb**: refactor: Normalize list DTO mappers across modules across packages
 - `2024-05-03T13:14:12Z` — **Leo Petrov**: test: Add leave approval workflow tests after incident review
 - `2024-05-03T13:40:28Z` — **Leo Petrov**: Fix task assignee unique constraint clash
 - `2024-05-03T14:37:22Z` — **Leo Petrov**: fix: Fix soft-deleted customers appearing in search in API gateway
@@ -44,3 +43,4 @@ Progress: 16998 / 37897
 - `2024-05-05T09:06:00Z` — **Theo Martin**: Add employee goals and check-ins behind feature flag
 - `2024-05-05T09:46:27Z` — **Riley Brooks**: Validate webhook secret length requirements
 - `2024-05-05T13:15:01Z` — **Ava Chen**: Extract project permission checks shared helper (#8998)
+- `2024-05-05T14:27:16Z` — **Amira Hassan**: Add course enrollment integration coverage for multi-tenant path
