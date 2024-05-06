@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17009
-- when: 2024-05-06T12:50:38Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 17010
+- when: 2024-05-06T13:07:00Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Improve database indexing strategy for CRM
-- checksum: 7ae3aef9fad6c13e9d5e98ddd0ec4c200d5ee035fbbdff08921890df22a4ad3f
+- kind: fix
+- message: Fix WebSocket reconnect storm on mobile networks with better error codes
+- checksum: 128b5204ca989cc7d37af185acbcf98ea3e41540724b78a5368008431480142b
