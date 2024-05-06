@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17000 / 37897
+Progress: 17001 / 37897
 
-- `2024-05-03T13:40:28Z` — **Leo Petrov**: Fix task assignee unique constraint clash
 - `2024-05-03T14:37:22Z` — **Leo Petrov**: fix: Fix soft-deleted customers appearing in search in API gateway
 - `2024-05-03T14:54:06Z` — **Diego Alvarez**: feat: Add employment contract storage model with better error codes
 - `2024-05-03T15:53:21Z` — **Amira Hassan**: Update React Query defaults for stale times in API gateway
@@ -44,3 +43,4 @@ Progress: 17000 / 37897
 - `2024-05-05T13:15:01Z` — **Ava Chen**: Extract project permission checks shared helper (#8998)
 - `2024-05-05T14:27:16Z` — **Amira Hassan**: Add course enrollment integration coverage for multi-tenant path
 - `2024-05-05T20:59:51Z` — **Riley Brooks**: refactor: Split HR module into attendance and leave services in API gateway
+- `2024-05-06T05:55:54Z` — **Leo Petrov**: chore: Align ESLint rules across packages across packages

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17000
-- when: 2024-05-05T20:59:51Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 17001
+- when: 2024-05-06T05:55:54Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Split HR module into attendance and leave services in API gateway
-- checksum: 146cd6b12edbb7eb8fb47e195076d6e78d4bac46585872b26261a3fd46a68cf1
+- kind: chore
+- message: chore: Align ESLint rules across packages across packages
+- checksum: 11e69ebce041b835cd5bc72423cf5155cd24f86338fa998f68476dd62e229734
