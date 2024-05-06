@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17002
-- when: 2024-05-06T05:59:21Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 17003
+- when: 2024-05-06T07:16:01Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add contract validation schema tests (#9002)
-- checksum: 0afabfe0b8b5d7d3d50a70d7d633ed569b20d01f8166213fefc805d139b377b2
+- kind: chore
+- message: Upgrade Prisma and regenerate client behind feature flag
+- checksum: 37d27799c821476f22f3038fcf4034c9f3faf18f7b2c091d394e5b59688adec7
