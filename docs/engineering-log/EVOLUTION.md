@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17001 / 37897
+Progress: 17002 / 37897
 
-- `2024-05-03T14:37:22Z` — **Leo Petrov**: fix: Fix soft-deleted customers appearing in search in API gateway
 - `2024-05-03T14:54:06Z` — **Diego Alvarez**: feat: Add employment contract storage model with better error codes
 - `2024-05-03T15:53:21Z` — **Amira Hassan**: Update React Query defaults for stale times in API gateway
 - `2024-05-03T16:06:53Z` — **Ava Chen**: Add CRM customer profile model behind feature flag
@@ -44,3 +43,4 @@ Progress: 17001 / 37897
 - `2024-05-05T14:27:16Z` — **Amira Hassan**: Add course enrollment integration coverage for multi-tenant path
 - `2024-05-05T20:59:51Z` — **Riley Brooks**: refactor: Split HR module into attendance and leave services in API gateway
 - `2024-05-06T05:55:54Z` — **Leo Petrov**: chore: Align ESLint rules across packages across packages
+- `2024-05-06T05:59:21Z` — **Priya Nair**: test: Add contract validation schema tests (#9002)
