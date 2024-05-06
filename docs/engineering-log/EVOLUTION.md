@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17014 / 37897
+Progress: 17015 / 37897
 
-- `2024-05-03T20:26:25Z` — **Grace Osei**: security: Validate webhook secret length requirements
 - `2024-05-03T20:47:16Z` — **Marcus Webb**: perf: Add covering indexes for task board queries
 - `2024-05-03T21:18:48Z` — **Marcus Webb**: docs: Expand roadmap for education module epics
 - `2024-05-03T22:11:32Z` — **Riley Brooks**: Add customer communication history notes
@@ -44,3 +43,4 @@ Progress: 17014 / 37897
 - `2024-05-06T14:09:09Z` — **Theo Martin**: Extract project permission checks shared helper across packages
 - `2024-05-06T14:42:29Z` — **Noah Okonkwo**: Fix leave balance double-decrement (#9013)
 - `2024-05-06T14:51:32Z` — **Hannah Lind**: fix: Fix sprint date validation when overlapping across packages
+- `2024-05-06T15:03:44Z` — **Hannah Lind**: chore: Refresh seed data for demo organization (#9015)
