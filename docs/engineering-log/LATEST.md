@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17006
-- when: 2024-05-06T12:12:37Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 17007
+- when: 2024-05-06T12:29:00Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Split HR module into attendance and leave services with better error codes
-- checksum: 74d59c4bd6430328bfd83c5899f37ef54468c340dd51fb9c10a2fbd165b494e8
+- kind: docs
+- message: Update API docs for project time entries after incident review
+- checksum: 1b376b36fde9f631da8f52103705e75c4f3aec73ae9323f0040024a43ceacb12
