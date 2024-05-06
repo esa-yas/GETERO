@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17004 / 37897
+Progress: 17005 / 37897
 
-- `2024-05-03T16:06:53Z` — **Ava Chen**: Add CRM customer profile model behind feature flag
 - `2024-05-03T16:46:52Z` — **Sofia Park**: security: Add signed URL pattern for file downloads
 - `2024-05-03T16:52:20Z` — **Sofia Park**: feat: Add performance review cycle entities
 - `2024-05-03T17:20:12Z` — **Sofia Park**: Restrict role assignment to org admins after incident review
@@ -44,3 +43,4 @@ Progress: 17004 / 37897
 - `2024-05-06T05:59:21Z` — **Priya Nair**: test: Add contract validation schema tests (#9002)
 - `2024-05-06T07:16:01Z` — **Noah Okonkwo**: Upgrade Prisma and regenerate client behind feature flag
 - `2024-05-06T07:28:28Z` — **Kai Nakamura**: Update React Query defaults for stale times
+- `2024-05-06T08:05:55Z` — **Priya Nair**: refactor: Extract project permission checks shared helper

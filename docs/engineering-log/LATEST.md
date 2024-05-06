@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17004
-- when: 2024-05-06T07:28:28Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 17005
+- when: 2024-05-06T08:05:55Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: chore
-- message: Update React Query defaults for stale times
-- checksum: 5d04abfdb071765c03d467f363cb5f52626580e045a302d1efb290c5fea8c4ba
+- kind: refactor
+- message: refactor: Extract project permission checks shared helper
+- checksum: 87f28decb908fbd54e210ff9d55a508eb9bdbdc184f598b8d7821cc0e3812f59
