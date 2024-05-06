@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17011
-- when: 2024-05-06T14:06:27Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 17012
+- when: 2024-05-06T14:09:09Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add notification center scaffolding across packages
-- checksum: 965951a9e70a4d98af1af5ada56e803619d67ec9bd52f6c41c3eb194f93ed8ca
+- kind: refactor
+- message: Extract project permission checks shared helper across packages
+- checksum: 070c60588b05a30722d0c9eda9ba75f7e5f9de0f24c83a2bcc583011ff8d139f
