@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17012
-- when: 2024-05-06T14:09:09Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 17013
+- when: 2024-05-06T14:42:29Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: refactor
-- message: Extract project permission checks shared helper across packages
-- checksum: 070c60588b05a30722d0c9eda9ba75f7e5f9de0f24c83a2bcc583011ff8d139f
+- kind: fix
+- message: Fix leave balance double-decrement (#9013)
+- checksum: 0824a7ac78fb0d6f43df92d2352318756059a60b48c375dc98855eb895cce1d7
