@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17018
-- when: 2024-05-06T20:21:12Z
+- commit_index: 17019
+- when: 2024-05-06T23:33:47Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add employee goals and check-ins (#9018)
-- checksum: 93d6d8b94d7906bd4fcfb4fab03cda47898b6a87cb5cb8c724cd2c531d554375
+- kind: refactor
+- message: Reorganize Fastify plugin registration order (#9019)
+- checksum: 6c05dc50ad914c3628484df8489a2b9756b1118450a790c22b3a8f88e5fe8fdf
