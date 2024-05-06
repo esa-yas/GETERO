@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17016 / 37897
+Progress: 17017 / 37897
 
-- `2024-05-03T21:18:48Z` — **Marcus Webb**: docs: Expand roadmap for education module epics
 - `2024-05-03T22:11:32Z` — **Riley Brooks**: Add customer communication history notes
 - `2024-05-03T22:50:38Z` — **Theo Martin**: refactor: Normalize list DTO mappers across modules
 - `2024-05-03T22:53:12Z` — **Theo Martin**: refactor: Reorganize Fastify plugin registration order in API gateway
@@ -44,3 +43,4 @@ Progress: 17016 / 37897
 - `2024-05-06T14:51:32Z` — **Hannah Lind**: fix: Fix sprint date validation when overlapping across packages
 - `2024-05-06T15:03:44Z` — **Hannah Lind**: chore: Refresh seed data for demo organization (#9015)
 - `2024-05-06T17:01:11Z` — **Diego Alvarez**: Fix file upload MIME allowlist bypass
+- `2024-05-06T18:18:05Z` — **Diego Alvarez**: Add lesson progress tracking for multi-tenant path

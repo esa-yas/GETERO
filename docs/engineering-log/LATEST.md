@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17016
-- when: 2024-05-06T17:01:11Z
+- commit_index: 17017
+- when: 2024-05-06T18:18:05Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix file upload MIME allowlist bypass
-- checksum: c4f06632bfd0829ec5745eec4704f4e2841bd0a512dffb44035a0ef5e1e0288c
+- kind: feat
+- message: Add lesson progress tracking for multi-tenant path
+- checksum: 04da9a97aa7d679a9e090d4895d6d39b7c253516b2ddee6a59eb340837c7cc29
