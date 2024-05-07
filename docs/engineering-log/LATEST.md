@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17045
-- when: 2024-05-07T17:41:43Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 17046
+- when: 2024-05-07T18:12:57Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: test
-- message: Add contract validation schema tests in API gateway
-- checksum: cea03bb1cdc5b2059c655d0f064297a48303c2c2c4e8a69091b85ff34dd76948
+- kind: fix
+- message: fix: Fix sprint date validation when overlapping across packages
+- checksum: 153fb9fa74066f30401dceabda5cf08c3b4afc48c9eec117b49e242e049e1424
