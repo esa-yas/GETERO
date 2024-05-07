@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17046 / 37897
+Progress: 17047 / 37897
 
-- `2024-05-06T12:29:00Z` — **Leo Petrov**: Update API docs for project time entries after incident review
 - `2024-05-06T12:46:26Z` — **Ava Chen**: fix: Fix sprint date validation when overlapping
 - `2024-05-06T12:50:38Z` — **Priya Nair**: perf: Improve database indexing strategy for CRM
 - `2024-05-06T13:07:00Z` — **Marcus Webb**: Fix WebSocket reconnect storm on mobile networks with better error codes
@@ -44,3 +43,4 @@ Progress: 17046 / 37897
 - `2024-05-07T17:40:34Z` — **Leo Petrov**: Fix WebSocket reconnect storm on mobile networks
 - `2024-05-07T17:41:43Z` — **Elena Rossi**: Add contract validation schema tests in API gateway
 - `2024-05-07T18:12:57Z` — **Priya Nair**: fix: Fix sprint date validation when overlapping across packages
+- `2024-05-07T18:22:52Z` — **Noah Okonkwo**: Fix soft-deleted customers appearing in search

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17046
-- when: 2024-05-07T18:12:57Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 17047
+- when: 2024-05-07T18:22:52Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
 - kind: fix
-- message: fix: Fix sprint date validation when overlapping across packages
-- checksum: 153fb9fa74066f30401dceabda5cf08c3b4afc48c9eec117b49e242e049e1424
+- message: Fix soft-deleted customers appearing in search
+- checksum: cdb06e84da8e4234530a97a406e841e42b537008284d4008686982f70c76a785
