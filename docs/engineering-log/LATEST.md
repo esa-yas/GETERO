@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17024
-- when: 2024-05-07T06:40:39Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 17025
+- when: 2024-05-07T07:02:46Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
 - kind: fix
-- message: Fix WebSocket reconnect storm on mobile networks across packages
-- checksum: f3557a5aceaddd6d8f4ff010674a3e9299c643fad497ed981f9b2505de1e1f62
+- message: Fix race condition in notification queue behind feature flag
+- checksum: 3163f3fd6cdee3492349f24372766d6d34149e143d66a2af20020c32b351f66a
