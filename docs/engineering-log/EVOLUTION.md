@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17050 / 37897
+Progress: 17051 / 37897
 
-- `2024-05-06T14:06:27Z` — **Kai Nakamura**: feat: Add notification center scaffolding across packages
 - `2024-05-06T14:09:09Z` — **Theo Martin**: Extract project permission checks shared helper across packages
 - `2024-05-06T14:42:29Z` — **Noah Okonkwo**: Fix leave balance double-decrement (#9013)
 - `2024-05-06T14:51:32Z` — **Hannah Lind**: fix: Fix sprint date validation when overlapping across packages
@@ -44,3 +43,4 @@ Progress: 17050 / 37897
 - `2024-05-07T19:07:58Z` — **Diego Alvarez**: Refactor CRM repositories for tenant scoping across packages
 - `2024-05-07T19:49:29Z` — **Marcus Webb**: chore: Align ESLint rules across packages
 - `2024-05-07T20:42:24Z` — **Elena Rossi**: Fix course enrollment capacity race for multi-tenant path
+- `2024-05-07T20:56:59Z` — **Grace Osei**: Batch notification inserts for burst events
