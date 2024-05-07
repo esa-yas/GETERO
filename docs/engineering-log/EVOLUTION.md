@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17048 / 37897
+Progress: 17049 / 37897
 
-- `2024-05-06T12:50:38Z` — **Priya Nair**: perf: Improve database indexing strategy for CRM
 - `2024-05-06T13:07:00Z` — **Marcus Webb**: Fix WebSocket reconnect storm on mobile networks with better error codes
 - `2024-05-06T14:06:27Z` — **Kai Nakamura**: feat: Add notification center scaffolding across packages
 - `2024-05-06T14:09:09Z` — **Theo Martin**: Extract project permission checks shared helper across packages
@@ -44,3 +43,4 @@ Progress: 17048 / 37897
 - `2024-05-07T18:12:57Z` — **Priya Nair**: fix: Fix sprint date validation when overlapping across packages
 - `2024-05-07T18:22:52Z` — **Noah Okonkwo**: Fix soft-deleted customers appearing in search
 - `2024-05-07T19:07:58Z` — **Diego Alvarez**: Refactor CRM repositories for tenant scoping across packages
+- `2024-05-07T19:49:29Z` — **Marcus Webb**: chore: Align ESLint rules across packages
