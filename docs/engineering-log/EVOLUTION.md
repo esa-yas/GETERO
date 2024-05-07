@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17035 / 37897
+Progress: 17036 / 37897
 
-- `2024-05-05T09:06:00Z` — **Theo Martin**: Add employee goals and check-ins behind feature flag
 - `2024-05-05T09:46:27Z` — **Riley Brooks**: Validate webhook secret length requirements
 - `2024-05-05T13:15:01Z` — **Ava Chen**: Extract project permission checks shared helper (#8998)
 - `2024-05-05T14:27:16Z` — **Amira Hassan**: Add course enrollment integration coverage for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 17035 / 37897
 - `2024-05-07T09:58:18Z` — **Amira Hassan**: feat: Add time entry logging API
 - `2024-05-07T10:04:07Z` — **Amira Hassan**: docs: Document CRM pipeline stage contracts after incident review
 - `2024-05-07T10:44:49Z` — **Jonah Blake**: feat: Add lesson progress tracking with better error codes
+- `2024-05-07T11:01:44Z` — **Leo Petrov**: Document LMS certificate generation rules with better error codes
