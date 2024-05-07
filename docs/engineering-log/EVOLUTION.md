@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17022 / 37897
+Progress: 17023 / 37897
 
-- `2024-05-04T09:01:10Z` — **Jonah Blake**: fix: Fix course enrollment capacity race across packages
 - `2024-05-04T09:14:54Z` — **Jonah Blake**: Add project kanban move regression tests
 - `2024-05-04T10:12:14Z` — **Riley Brooks**: feat: Add LMS course and lesson schema after incident review
 - `2024-05-04T11:37:39Z` — **Diego Alvarez**: Fix pipeline stage reorder off-by-one in API gateway
@@ -44,3 +43,4 @@ Progress: 17022 / 37897
 - `2024-05-07T01:45:28Z` — **Noah Okonkwo**: Add leave request approval workflow across packages
 - `2024-05-07T05:02:33Z` — **Hannah Lind**: perf: Improve database indexing strategy for CRM
 - `2024-05-07T05:05:59Z` — **Hannah Lind**: refactor: Normalize list DTO mappers across modules (#9022)
+- `2024-05-07T05:48:12Z` — **Hannah Lind**: Add exam and question bank models behind feature flag
