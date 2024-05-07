@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17031 / 37897
+Progress: 17032 / 37897
 
-- `2024-05-04T19:36:43Z` — **Kai Nakamura**: Add course enrollment integration coverage behind feature flag
 - `2024-05-05T06:07:35Z` — **Jonah Blake**: test: Add leave approval workflow tests
 - `2024-05-05T08:16:59Z` — **Riley Brooks**: docs: Add HR leave policy configuration guide (#8994)
 - `2024-05-05T08:43:36Z` — **Amira Hassan**: chore: Update React Query defaults for stale times with better error codes
@@ -44,3 +43,4 @@ Progress: 17031 / 37897
 - `2024-05-07T09:12:18Z` — **Priya Nair**: Fix CRM search pagination total count across packages
 - `2024-05-07T09:14:26Z` — **Diego Alvarez**: Add task comments and mentions in API gateway
 - `2024-05-07T09:21:29Z` — **Diego Alvarez**: Audit log permission grant/revoke events for multi-tenant path
+- `2024-05-07T09:49:38Z` — **Diego Alvarez**: security: Enforce tenant isolation on CRM list endpoints for multi-tenant path

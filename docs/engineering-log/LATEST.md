@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17031
-- when: 2024-05-07T09:21:29Z
+- commit_index: 17032
+- when: 2024-05-07T09:49:38Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
 - kind: security
-- message: Audit log permission grant/revoke events for multi-tenant path
-- checksum: d881b51ff6d9a67b681bb04cc0b9ca21aaaf038b75040ab0f74665b361922493
+- message: security: Enforce tenant isolation on CRM list endpoints for multi-tenant path
+- checksum: 81a317fa2290eb9f19e1bd55f9bacd2c79ad205500f96bdee1d9609d6fba0f06
