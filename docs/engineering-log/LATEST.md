@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17038
-- when: 2024-05-07T11:58:48Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 17039
+- when: 2024-05-07T12:34:29Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add certificate issuance records
-- checksum: e404c1af3504fe4c39fcf861f541f278931739c01998fb690c8db091f6141213
+- message: Add employment contract storage model in API gateway
+- checksum: 76e9fa8e5f97e13141ee2ec6a96406c77119014a09e2f632eab515b46ec0433e
