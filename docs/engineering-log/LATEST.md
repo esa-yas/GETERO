@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17021
-- when: 2024-05-07T05:02:33Z
+- commit_index: 17022
+- when: 2024-05-07T05:05:59Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Improve database indexing strategy for CRM
-- checksum: bdffba3e4aaaf895b793bf883de82adcef46a3b3f116bf8e117fed1ab4989b3a
+- kind: refactor
+- message: refactor: Normalize list DTO mappers across modules (#9022)
+- checksum: b0f042cf6aebce33a3a506331eeecd668d0462aaa75b43d9a43495ba1b3fc6f3

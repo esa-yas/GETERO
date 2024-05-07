@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17021 / 37897
+Progress: 17022 / 37897
 
-- `2024-05-04T08:03:48Z` — **Jonah Blake**: Add customer communication history notes for multi-tenant path
 - `2024-05-04T09:01:10Z` — **Jonah Blake**: fix: Fix course enrollment capacity race across packages
 - `2024-05-04T09:14:54Z` — **Jonah Blake**: Add project kanban move regression tests
 - `2024-05-04T10:12:14Z` — **Riley Brooks**: feat: Add LMS course and lesson schema after incident review
@@ -44,3 +43,4 @@ Progress: 17021 / 37897
 - `2024-05-06T23:33:47Z` — **Theo Martin**: Reorganize Fastify plugin registration order (#9019)
 - `2024-05-07T01:45:28Z` — **Noah Okonkwo**: Add leave request approval workflow across packages
 - `2024-05-07T05:02:33Z` — **Hannah Lind**: perf: Improve database indexing strategy for CRM
+- `2024-05-07T05:05:59Z` — **Hannah Lind**: refactor: Normalize list DTO mappers across modules (#9022)
