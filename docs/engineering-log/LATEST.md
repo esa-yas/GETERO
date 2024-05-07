@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17027
-- when: 2024-05-07T07:31:56Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 17028
+- when: 2024-05-07T08:08:06Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add project and task domain models
-- checksum: 3ed17da7c4a35d30100c3d3f9b328eb38409da05af71ac5a449020cbfc61e840
+- kind: refactor
+- message: Normalize list DTO mappers across modules across packages
+- checksum: c5e3398eed8c0174477bf03e136510522eb1c006d8bcd54ba5eb6ca01314c736
