@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17040
-- when: 2024-05-07T13:10:17Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 17041
+- when: 2024-05-07T13:30:55Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: refactor
-- message: Reorganize Fastify plugin registration order across packages
-- checksum: 4907c998f6f585e2e82447bc96eb4ebf88cea628122a873122e1acde7d6ccebc
+- kind: perf
+- message: perf: Batch notification inserts for burst events across packages
+- checksum: eae3894538ba23c2b6b2f7812c5854d5d6731a7f8c58f282c1f6531709f7af3c
