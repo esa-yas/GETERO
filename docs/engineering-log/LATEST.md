@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17052
-- when: 2024-05-07T22:21:31Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 17053
+- when: 2024-05-07T22:36:49Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix attendance timezone boundary for multi-tenant path
-- checksum: 33d0aefc901702f6c5e4151faffb05b797dc27b13328850fed7624b8e4cfc1b1
+- kind: feat
+- message: feat: Add customer communication history notes
+- checksum: 1f70cb9fe182f5742538e8d788da06565fe79113718642e63ad52c241723dca8
