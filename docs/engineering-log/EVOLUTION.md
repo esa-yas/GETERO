@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17033 / 37897
+Progress: 17034 / 37897
 
-- `2024-05-05T08:16:59Z` — **Riley Brooks**: docs: Add HR leave policy configuration guide (#8994)
 - `2024-05-05T08:43:36Z` — **Amira Hassan**: chore: Update React Query defaults for stale times with better error codes
 - `2024-05-05T09:06:00Z` — **Theo Martin**: Add employee goals and check-ins behind feature flag
 - `2024-05-05T09:46:27Z` — **Riley Brooks**: Validate webhook secret length requirements
@@ -44,3 +43,4 @@ Progress: 17033 / 37897
 - `2024-05-07T09:21:29Z` — **Diego Alvarez**: Audit log permission grant/revoke events for multi-tenant path
 - `2024-05-07T09:49:38Z` — **Diego Alvarez**: security: Enforce tenant isolation on CRM list endpoints for multi-tenant path
 - `2024-05-07T09:58:18Z` — **Amira Hassan**: feat: Add time entry logging API
+- `2024-05-07T10:04:07Z` — **Amira Hassan**: docs: Document CRM pipeline stage contracts after incident review
