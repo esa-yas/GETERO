@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17039
-- when: 2024-05-07T12:34:29Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 17040
+- when: 2024-05-07T13:10:17Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: feat
-- message: Add employment contract storage model in API gateway
-- checksum: 76e9fa8e5f97e13141ee2ec6a96406c77119014a09e2f632eab515b46ec0433e
+- kind: refactor
+- message: Reorganize Fastify plugin registration order across packages
+- checksum: 4907c998f6f585e2e82447bc96eb4ebf88cea628122a873122e1acde7d6ccebc
