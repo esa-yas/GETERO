@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17042
-- when: 2024-05-07T13:33:56Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 17043
+- when: 2024-05-07T16:37:37Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add integration tests for lead conversion
-- checksum: 2cb55b4aaa57e0380d796a7e39f50dd4aecee154297e75f531561bfe1ff0324c
+- kind: security
+- message: Audit log permission grant/revoke events
+- checksum: 74c64f28b1cfe2895f3576b9606ba275223eec09c38c0471e4bec47833d4f632
