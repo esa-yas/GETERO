@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17051
-- when: 2024-05-07T20:56:59Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 17052
+- when: 2024-05-07T22:21:31Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: perf
-- message: Batch notification inserts for burst events
-- checksum: 3770f80b71c99e02b507844b949e1c2e9b432ac56e8c5cd0e55f47ac10779439
+- kind: fix
+- message: fix: Fix attendance timezone boundary for multi-tenant path
+- checksum: 33d0aefc901702f6c5e4151faffb05b797dc27b13328850fed7624b8e4cfc1b1
