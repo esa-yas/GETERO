@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17025
-- when: 2024-05-07T07:02:46Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 17026
+- when: 2024-05-07T07:08:28Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
 - kind: fix
-- message: Fix race condition in notification queue behind feature flag
-- checksum: 3163f3fd6cdee3492349f24372766d6d34149e143d66a2af20020c32b351f66a
+- message: fix: Fix race condition in notification queue
+- checksum: 41c9913d96e66ba8d33b50395b2bd5b9aa8f69b78b94ed78ff2778b9bc15cd54

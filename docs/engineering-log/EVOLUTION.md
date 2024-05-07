@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17025 / 37897
+Progress: 17026 / 37897
 
-- `2024-05-04T11:37:39Z` — **Diego Alvarez**: Fix pipeline stage reorder off-by-one in API gateway
 - `2024-05-04T13:34:27Z` — **Jonah Blake**: chore: Update React Query defaults for stale times with better error codes
 - `2024-05-04T13:52:50Z` — **Kai Nakamura**: Add notification center scaffolding across packages
 - `2024-05-04T16:53:02Z` — **Noah Okonkwo**: feat: Add performance review cycle entities with better error codes
@@ -44,3 +43,4 @@ Progress: 17025 / 37897
 - `2024-05-07T05:48:12Z` — **Hannah Lind**: Add exam and question bank models behind feature flag
 - `2024-05-07T06:40:39Z` — **Riley Brooks**: Fix WebSocket reconnect storm on mobile networks across packages
 - `2024-05-07T07:02:46Z` — **Ava Chen**: Fix race condition in notification queue behind feature flag
+- `2024-05-07T07:08:28Z` — **Kai Nakamura**: fix: Fix race condition in notification queue
