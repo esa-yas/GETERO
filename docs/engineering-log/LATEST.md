@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17026
-- when: 2024-05-07T07:08:28Z
+- commit_index: 17027
+- when: 2024-05-07T07:31:56Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix race condition in notification queue
-- checksum: 41c9913d96e66ba8d33b50395b2bd5b9aa8f69b78b94ed78ff2778b9bc15cd54
+- kind: feat
+- message: feat: Add project and task domain models
+- checksum: 3ed17da7c4a35d30100c3d3f9b328eb38409da05af71ac5a449020cbfc61e840
