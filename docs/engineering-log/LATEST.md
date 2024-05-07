@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17020
-- when: 2024-05-07T01:45:28Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 17021
+- when: 2024-05-07T05:02:33Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: feat
-- message: Add leave request approval workflow across packages
-- checksum: 27a49a457dddf39e8b51fb3d27eb54cd399c279e3cbeda4a08cda8404def44e8
+- kind: perf
+- message: perf: Improve database indexing strategy for CRM
+- checksum: bdffba3e4aaaf895b793bf883de82adcef46a3b3f116bf8e117fed1ab4989b3a
