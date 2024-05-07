@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17043
-- when: 2024-05-07T16:37:37Z
+- commit_index: 17044
+- when: 2024-05-07T17:40:34Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: security
-- message: Audit log permission grant/revoke events
-- checksum: 74c64f28b1cfe2895f3576b9606ba275223eec09c38c0471e4bec47833d4f632
+- kind: fix
+- message: Fix WebSocket reconnect storm on mobile networks
+- checksum: 4bdcf459992f0001ba59410cde3bdf1b390dddeacadca92af4cbc727f293a363
