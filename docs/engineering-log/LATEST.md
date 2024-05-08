@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17079
-- when: 2024-05-08T17:34:55Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 17080
+- when: 2024-05-08T18:07:49Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix WebSocket reconnect storm on mobile networks
-- checksum: c9fd288685b468a8f7437ed2528d134cad6d08a050b61d444b68d728004b7454
+- kind: feat
+- message: Add learning path composition behind feature flag
+- checksum: 1b425f2575cbf2ef6101c875ed90657bf29a7a96b91278aad871fc26cc9f040f
