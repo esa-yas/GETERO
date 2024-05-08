@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17074
-- when: 2024-05-08T16:38:40Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 17075
+- when: 2024-05-08T16:40:04Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix course enrollment capacity race across packages
-- checksum: 65083b5f149a5d4d9469e758920128aa575fe7492e817e87dc37e7a046f5e0f5
+- kind: feat
+- message: Add notification center scaffolding behind feature flag
+- checksum: 3f6f8c86316e8384d5ee6168dbc401306772dabae7647f3fd7fc13660dd16478
