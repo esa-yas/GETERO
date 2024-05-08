@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17064
-- when: 2024-05-08T08:51:25Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 17065
+- when: 2024-05-08T08:54:47Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
 - kind: security
-- message: security: Add signed URL pattern for file downloads behind feature flag
-- checksum: d9bb3ad6e2bbbf755e3f7cea3de254acbb89164476715efca3885427624fd3a3
+- message: Enforce tenant isolation on CRM list endpoints
+- checksum: 0262356c30b420bb9a7a5e95ab6de141118b259477c607650913fe5d406df4d5
