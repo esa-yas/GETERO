@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17056
-- when: 2024-05-08T06:10:38Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 17057
+- when: 2024-05-08T06:52:37Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: docs
-- message: Update API docs for project time entries
-- checksum: 8c5a72e86aca0c5d342fab229c323ea64d9eebf916b5a6b4498699b63ac1998d
+- kind: security
+- message: Enforce tenant isolation on CRM list endpoints in API gateway
+- checksum: a1d50191da48c915aca88dc959df2169c04bd29e540068c4cde97ed249b187a2
