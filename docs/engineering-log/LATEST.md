@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17060
-- when: 2024-05-08T07:22:34Z
+- commit_index: 17061
+- when: 2024-05-08T08:10:18Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Batch notification inserts for burst events (#9060)
-- checksum: 8b45b8fb865ba3c38a3bf29bff99b72e6e55a7e084c8cf9b09a29aabd88bf261
+- kind: feat
+- message: Add attendance clock-in/out endpoints after incident review
+- checksum: d9178c081b8183778b0001e0469edaf2f4304ce7b72e5b69fd83a1e0636155a2
