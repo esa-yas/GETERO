@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17063
-- when: 2024-05-08T08:33:00Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 17064
+- when: 2024-05-08T08:51:25Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add leave approval workflow tests with better error codes
-- checksum: 32a502c403df13a5eccc72c25acdd9048c99434121c434b56fe305be87b8191c
+- kind: security
+- message: security: Add signed URL pattern for file downloads behind feature flag
+- checksum: d9bb3ad6e2bbbf755e3f7cea3de254acbb89164476715efca3885427624fd3a3

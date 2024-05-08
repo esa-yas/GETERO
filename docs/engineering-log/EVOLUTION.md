@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17063 / 37897
+Progress: 17064 / 37897
 
-- `2024-05-07T06:40:39Z` — **Riley Brooks**: Fix WebSocket reconnect storm on mobile networks across packages
 - `2024-05-07T07:02:46Z` — **Ava Chen**: Fix race condition in notification queue behind feature flag
 - `2024-05-07T07:08:28Z` — **Kai Nakamura**: fix: Fix race condition in notification queue
 - `2024-05-07T07:31:56Z` — **Kai Nakamura**: feat: Add project and task domain models
@@ -44,3 +43,4 @@ Progress: 17063 / 37897
 - `2024-05-08T08:10:18Z` — **Ava Chen**: Add attendance clock-in/out endpoints after incident review
 - `2024-05-08T08:12:11Z` — **Elena Rossi**: test: Add leave approval workflow tests
 - `2024-05-08T08:33:00Z` — **Noah Okonkwo**: test: Add leave approval workflow tests with better error codes
+- `2024-05-08T08:51:25Z` — **Marcus Webb**: security: Add signed URL pattern for file downloads behind feature flag
