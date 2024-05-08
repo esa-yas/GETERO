@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17068
-- when: 2024-05-08T10:23:48Z
+- commit_index: 17069
+- when: 2024-05-08T12:55:14Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix task assignee unique constraint clash behind feature flag
-- checksum: e7d2d55b1877a945e2990a7d3c0195cb83dd0a2a8df473d7c62e03ac86114ab9
+- kind: feat
+- message: Add notification center scaffolding across packages
+- checksum: bbaaae41260a4aa7e6ac99227e734678fd1721a3e4028be4ecdb838b9ff16ef9
