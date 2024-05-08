@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17067 / 37897
+Progress: 17068 / 37897
 
-- `2024-05-07T08:08:06Z` — **Priya Nair**: Normalize list DTO mappers across modules across packages
 - `2024-05-07T09:12:18Z` — **Priya Nair**: Fix CRM search pagination total count across packages
 - `2024-05-07T09:14:26Z` — **Diego Alvarez**: Add task comments and mentions in API gateway
 - `2024-05-07T09:21:29Z` — **Diego Alvarez**: Audit log permission grant/revoke events for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 17067 / 37897
 - `2024-05-08T08:54:47Z` — **Grace Osei**: Enforce tenant isolation on CRM list endpoints
 - `2024-05-08T09:50:09Z` — **Riley Brooks**: Batch notification inserts for burst events with better error codes
 - `2024-05-08T10:06:53Z` — **Hannah Lind**: Fix task assignee unique constraint clash for multi-tenant path
+- `2024-05-08T10:23:48Z` — **Diego Alvarez**: Fix task assignee unique constraint clash behind feature flag
