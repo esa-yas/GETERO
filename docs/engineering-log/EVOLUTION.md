@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17061 / 37897
+Progress: 17062 / 37897
 
-- `2024-05-07T05:05:59Z` — **Hannah Lind**: refactor: Normalize list DTO mappers across modules (#9022)
 - `2024-05-07T05:48:12Z` — **Hannah Lind**: Add exam and question bank models behind feature flag
 - `2024-05-07T06:40:39Z` — **Riley Brooks**: Fix WebSocket reconnect storm on mobile networks across packages
 - `2024-05-07T07:02:46Z` — **Ava Chen**: Fix race condition in notification queue behind feature flag
@@ -44,3 +43,4 @@ Progress: 17061 / 37897
 - `2024-05-08T07:05:18Z` — **Diego Alvarez**: security: Validate webhook secret length requirements after incident review
 - `2024-05-08T07:22:34Z` — **Ava Chen**: perf: Batch notification inserts for burst events (#9060)
 - `2024-05-08T08:10:18Z` — **Ava Chen**: Add attendance clock-in/out endpoints after incident review
+- `2024-05-08T08:12:11Z` — **Elena Rossi**: test: Add leave approval workflow tests

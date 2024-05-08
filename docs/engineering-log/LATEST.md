@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17061
-- when: 2024-05-08T08:10:18Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 17062
+- when: 2024-05-08T08:12:11Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: feat
-- message: Add attendance clock-in/out endpoints after incident review
-- checksum: d9178c081b8183778b0001e0469edaf2f4304ce7b72e5b69fd83a1e0636155a2
+- kind: test
+- message: test: Add leave approval workflow tests
+- checksum: 4739833e0f3b719c6c1393887fbc07ed9293cd5fed574818c459f8983339ebe6
