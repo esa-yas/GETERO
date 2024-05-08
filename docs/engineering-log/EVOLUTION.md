@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17057 / 37897
+Progress: 17058 / 37897
 
-- `2024-05-06T20:21:12Z` — **Theo Martin**: feat: Add employee goals and check-ins (#9018)
 - `2024-05-06T23:33:47Z` — **Theo Martin**: Reorganize Fastify plugin registration order (#9019)
 - `2024-05-07T01:45:28Z` — **Noah Okonkwo**: Add leave request approval workflow across packages
 - `2024-05-07T05:02:33Z` — **Hannah Lind**: perf: Improve database indexing strategy for CRM
@@ -44,3 +43,4 @@ Progress: 17057 / 37897
 - `2024-05-08T05:34:53Z` — **Elena Rossi**: feat: Add CRM customer profile model
 - `2024-05-08T06:10:38Z` — **Marcus Webb**: Update API docs for project time entries
 - `2024-05-08T06:52:37Z` — **Theo Martin**: Enforce tenant isolation on CRM list endpoints in API gateway
+- `2024-05-08T06:58:51Z` — **Theo Martin**: perf: Cache dashboard KPI partial aggregates across packages
