@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17059 / 37897
+Progress: 17060 / 37897
 
-- `2024-05-07T01:45:28Z` — **Noah Okonkwo**: Add leave request approval workflow across packages
 - `2024-05-07T05:02:33Z` — **Hannah Lind**: perf: Improve database indexing strategy for CRM
 - `2024-05-07T05:05:59Z` — **Hannah Lind**: refactor: Normalize list DTO mappers across modules (#9022)
 - `2024-05-07T05:48:12Z` — **Hannah Lind**: Add exam and question bank models behind feature flag
@@ -44,3 +43,4 @@ Progress: 17059 / 37897
 - `2024-05-08T06:52:37Z` — **Theo Martin**: Enforce tenant isolation on CRM list endpoints in API gateway
 - `2024-05-08T06:58:51Z` — **Theo Martin**: perf: Cache dashboard KPI partial aggregates across packages
 - `2024-05-08T07:05:18Z` — **Diego Alvarez**: security: Validate webhook secret length requirements after incident review
+- `2024-05-08T07:22:34Z` — **Ava Chen**: perf: Batch notification inserts for burst events (#9060)
