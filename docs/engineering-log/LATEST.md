@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17055
-- when: 2024-05-08T05:34:53Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 17056
+- when: 2024-05-08T06:10:38Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add CRM customer profile model
-- checksum: 72ba0c52896efa566a94cfe3e56313c49577550f1073ac0f52e90ebc841e5643
+- kind: docs
+- message: Update API docs for project time entries
+- checksum: 8c5a72e86aca0c5d342fab229c323ea64d9eebf916b5a6b4498699b63ac1998d
