@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17076
-- when: 2024-05-08T17:15:42Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 17077
+- when: 2024-05-08T17:29:24Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
 - kind: feat
-- message: Add notification center scaffolding behind feature flag
-- checksum: 85b3678f492f0d2b89af12adfc07c649c6da340b2904ef16c7054d09a64c4acb
+- message: feat: Add certificate issuance records after incident review
+- checksum: 3b67e84f08cbc073e4f3bafac137ace36efd8542167b7d3ae25b20840b251a11
