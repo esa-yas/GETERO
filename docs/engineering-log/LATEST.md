@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17078
-- when: 2024-05-08T17:34:26Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 17079
+- when: 2024-05-08T17:34:55Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: perf
-- message: Improve database indexing strategy for CRM across packages
-- checksum: cae5016780ef74e99f96330e0fe65aa915a604d34cbbe0182823702a376a3087
+- kind: fix
+- message: fix: Fix WebSocket reconnect storm on mobile networks
+- checksum: c9fd288685b468a8f7437ed2528d134cad6d08a050b61d444b68d728004b7454
