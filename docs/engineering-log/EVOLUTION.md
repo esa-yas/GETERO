@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17073 / 37897
+Progress: 17074 / 37897
 
-- `2024-05-07T10:04:07Z` — **Amira Hassan**: docs: Document CRM pipeline stage contracts after incident review
 - `2024-05-07T10:44:49Z` — **Jonah Blake**: feat: Add lesson progress tracking with better error codes
 - `2024-05-07T11:01:44Z` — **Leo Petrov**: Document LMS certificate generation rules with better error codes
 - `2024-05-07T11:50:13Z` — **Jonah Blake**: Bump Fastify and security-related plugins after incident review
@@ -44,3 +43,4 @@ Progress: 17073 / 37897
 - `2024-05-08T15:46:05Z` — **Priya Nair**: feat: Add learning path composition
 - `2024-05-08T15:55:30Z` — **Ava Chen**: Add employment contract storage model with better error codes
 - `2024-05-08T16:36:51Z` — **Ava Chen**: Add opportunity amount forecasting fields with better error codes
+- `2024-05-08T16:38:40Z` — **Jonah Blake**: Fix course enrollment capacity race across packages
