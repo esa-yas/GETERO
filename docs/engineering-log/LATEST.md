@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17097
-- when: 2024-05-09T14:14:15Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 17098
+- when: 2024-05-09T14:42:32Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Optimize customer search query performance with better error codes
-- checksum: b432125e38bedcdff8ed5d63e866271ef7b6c4cc7ae2a7ae04b860184ab95f6c
+- kind: fix
+- message: Fix exam attempt score rounding for multi-tenant path
+- checksum: 30636254c717c10b99fb4cc0b61a2dd50ed3165b9e972d332a11912dd2e9c3f1
