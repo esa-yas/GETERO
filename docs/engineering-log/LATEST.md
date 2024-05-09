@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17106
-- when: 2024-05-09T17:54:13Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 17107
+- when: 2024-05-09T18:04:34Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Batch notification inserts for burst events
-- checksum: 39600b8615dada5806095344c0c9a39f579ecf769fdd18cdce14eb8640511dd6
+- kind: feat
+- message: Add lead capture and qualification workflow
+- checksum: 1e05baa7e7883b30b537fe59f417b6bf1f05e3f7b9b1774ba6208fe352256587
