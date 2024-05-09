@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17102
-- when: 2024-05-09T16:14:42Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 17103
+- when: 2024-05-09T16:18:23Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: refactor
-- message: Normalize list DTO mappers across modules
-- checksum: cf12158c96a79e4eeee6c83b64418c0338fc3a613ff4225d11ac3ae140540423
+- kind: fix
+- message: Fix task assignee unique constraint clash behind feature flag
+- checksum: 30996bbadb744390be6beae03a421c54bb0d70586062f7699a4c82ae827428f0
