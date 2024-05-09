@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17095
-- when: 2024-05-09T13:39:29Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 17096
+- when: 2024-05-09T14:10:47Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add certificate issuance records behind feature flag
-- checksum: e6fdf7db9cf1883a15fda488656db13a5fbb6bd1118e3e19e5628d0aa71ca7ea
+- kind: chore
+- message: chore: Upgrade Prisma and regenerate client
+- checksum: 559b956818f8ed595294bed9154861778c801ed97bd6b9e0fad188da478bf1d9
