@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17087
-- when: 2024-05-09T08:49:40Z
+- commit_index: 17088
+- when: 2024-05-09T09:23:12Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add Kanban column configuration per project across packages
-- checksum: eabd11c73104d2c5390d178b4dea7f7a160f1146e3e77670e00b35661eefa3bc
+- kind: security
+- message: security: Add signed URL pattern for file downloads (#9088)
+- checksum: fd2fbb69263252948fb173da6f56a47ed6d41908d9bb1f5584e2e53f6fb61f49
