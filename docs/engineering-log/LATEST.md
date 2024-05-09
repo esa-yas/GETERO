@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17109
-- when: 2024-05-09T19:22:25Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 17110
+- when: 2024-05-09T19:27:47Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: perf
-- message: Improve database indexing strategy for CRM (#9109)
-- checksum: 0047b29d9b4a754bd76c498324cdb56a2af8a2e7043848ea63127d008cc9f74b
+- kind: fix
+- message: Fix task assignee unique constraint clash behind feature flag
+- checksum: be9d37220af4c4484b25104c85033c5920b2d6c41cbf896e8839f0be63256cc5
