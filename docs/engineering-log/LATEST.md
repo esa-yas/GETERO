@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17082
-- when: 2024-05-08T19:54:36Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 17083
+- when: 2024-05-09T01:26:39Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Optimize customer search query performance after incident review
-- checksum: e6efe213b81b8c6a59afaaabf6e6212bd42cf1d6876af77db88e0384c38ab725
+- kind: feat
+- message: feat: Add learning path composition (#9083)
+- checksum: 8e1ece630c26269869888fbe8cd60b911f563dd2015248ba2bd712cf850031f5
