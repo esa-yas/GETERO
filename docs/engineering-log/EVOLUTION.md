@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17111 / 37897
+Progress: 17112 / 37897
 
-- `2024-05-08T15:55:30Z` — **Ava Chen**: Add employment contract storage model with better error codes
 - `2024-05-08T16:36:51Z` — **Ava Chen**: Add opportunity amount forecasting fields with better error codes
 - `2024-05-08T16:38:40Z` — **Jonah Blake**: Fix course enrollment capacity race across packages
 - `2024-05-08T16:40:04Z` — **Ava Chen**: Add notification center scaffolding behind feature flag
@@ -44,3 +43,4 @@ Progress: 17111 / 37897
 - `2024-05-09T19:22:25Z` — **Kai Nakamura**: Improve database indexing strategy for CRM (#9109)
 - `2024-05-09T19:27:47Z` — **Leo Petrov**: Fix task assignee unique constraint clash behind feature flag
 - `2024-05-09T20:06:52Z` — **Leo Petrov**: Update React Query defaults for stale times for multi-tenant path
+- `2024-05-09T20:26:30Z` — **Jonah Blake**: test: Add integration tests for lead conversion across packages
