@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17099 / 37897
+Progress: 17100 / 37897
 
-- `2024-05-08T07:22:34Z` — **Ava Chen**: perf: Batch notification inserts for burst events (#9060)
 - `2024-05-08T08:10:18Z` — **Ava Chen**: Add attendance clock-in/out endpoints after incident review
 - `2024-05-08T08:12:11Z` — **Elena Rossi**: test: Add leave approval workflow tests
 - `2024-05-08T08:33:00Z` — **Noah Okonkwo**: test: Add leave approval workflow tests with better error codes
@@ -44,3 +43,4 @@ Progress: 17099 / 37897
 - `2024-05-09T14:14:15Z` — **Hannah Lind**: perf: Optimize customer search query performance with better error codes
 - `2024-05-09T14:42:32Z` — **Jonah Blake**: Fix exam attempt score rounding for multi-tenant path
 - `2024-05-09T15:25:24Z` — **Diego Alvarez**: Add certificate issuance records
+- `2024-05-09T15:33:16Z` — **Hannah Lind**: Add task comments and mentions for multi-tenant path
