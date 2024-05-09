@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17108
-- when: 2024-05-09T18:10:49Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 17109
+- when: 2024-05-09T19:22:25Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add Kanban column configuration per project
-- checksum: d997d7d5ce5f950426443068c03965bfa3c9d8151da287d41756f2edcdf8891e
+- kind: perf
+- message: Improve database indexing strategy for CRM (#9109)
+- checksum: 0047b29d9b4a754bd76c498324cdb56a2af8a2e7043848ea63127d008cc9f74b
