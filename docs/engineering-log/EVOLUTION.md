@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17088 / 37897
+Progress: 17089 / 37897
 
-- `2024-05-07T19:49:29Z` — **Marcus Webb**: chore: Align ESLint rules across packages
 - `2024-05-07T20:42:24Z` — **Elena Rossi**: Fix course enrollment capacity race for multi-tenant path
 - `2024-05-07T20:56:59Z` — **Grace Osei**: Batch notification inserts for burst events
 - `2024-05-07T22:21:31Z` — **Elena Rossi**: fix: Fix attendance timezone boundary for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 17088 / 37897
 - `2024-05-09T08:31:49Z` — **Marcus Webb**: Add instructor dashboard aggregate queries with better error codes
 - `2024-05-09T08:49:40Z` — **Noah Okonkwo**: feat: Add Kanban column configuration per project across packages
 - `2024-05-09T09:23:12Z` — **Noah Okonkwo**: security: Add signed URL pattern for file downloads (#9088)
+- `2024-05-09T09:54:24Z` — **Ava Chen**: Add learning path composition
