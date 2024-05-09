@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17094
-- when: 2024-05-09T12:41:25Z
+- commit_index: 17095
+- when: 2024-05-09T13:39:29Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
 - kind: feat
-- message: Add opportunity amount forecasting fields across packages
-- checksum: e811c318422910425553f37e77b9b5cdb6afa416473e729add4dd46007379c6b
+- message: feat: Add certificate issuance records behind feature flag
+- checksum: e6fdf7db9cf1883a15fda488656db13a5fbb6bd1118e3e19e5628d0aa71ca7ea
