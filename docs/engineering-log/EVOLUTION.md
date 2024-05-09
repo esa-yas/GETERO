@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17113 / 37897
+Progress: 17114 / 37897
 
-- `2024-05-08T16:38:40Z` — **Jonah Blake**: Fix course enrollment capacity race across packages
 - `2024-05-08T16:40:04Z` — **Ava Chen**: Add notification center scaffolding behind feature flag
 - `2024-05-08T17:15:42Z` — **Ava Chen**: Add notification center scaffolding behind feature flag
 - `2024-05-08T17:29:24Z` — **Diego Alvarez**: feat: Add certificate issuance records after incident review
@@ -44,3 +43,4 @@ Progress: 17113 / 37897
 - `2024-05-09T20:06:52Z` — **Leo Petrov**: Update React Query defaults for stale times for multi-tenant path
 - `2024-05-09T20:26:30Z` — **Jonah Blake**: test: Add integration tests for lead conversion across packages
 - `2024-05-09T20:55:59Z` — **Theo Martin**: Add milestone tracking for projects after incident review
+- `2024-05-09T21:00:39Z` — **Amira Hassan**: security: Restrict role assignment to org admins with better error codes
