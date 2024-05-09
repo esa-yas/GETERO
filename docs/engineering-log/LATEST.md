@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17116
-- when: 2024-05-09T23:03:10Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 17117
+- when: 2024-05-09T23:27:01Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: test
-- message: Add leave approval workflow tests
-- checksum: d01dfcccb4fe2a25289ff7d374e98c5c70f5a089477cbdd9b8a1e117ff19858a
+- kind: feat
+- message: Add lesson progress tracking for multi-tenant path
+- checksum: b854b242d6b5765663d92e4721929840839754d0f0aca721c8fbfb3023c4b114
