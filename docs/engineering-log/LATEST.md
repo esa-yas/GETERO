@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17085
-- when: 2024-05-09T07:04:36Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 17086
+- when: 2024-05-09T08:31:49Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
 - kind: feat
-- message: Add exam and question bank models in API gateway
-- checksum: 25673360ab0745f67c82915a889df6e83ffa1b75ced1756dc854ce004b12a8e7
+- message: Add instructor dashboard aggregate queries with better error codes
+- checksum: 87b54f8dd7173753275f4b837bd1315bfaec4ff0691c6853d73a82721248f661
