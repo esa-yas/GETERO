@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17100
-- when: 2024-05-09T15:33:16Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 17101
+- when: 2024-05-09T16:01:42Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: feat
-- message: Add task comments and mentions for multi-tenant path
-- checksum: d9493fbcabab8cfe070e79913e9092e8a878fa621824fa1728ee38ebadf9dea7
+- kind: chore
+- message: chore: Align ESLint rules across packages after incident review
+- checksum: adcaa0c2e57efacb6cde004cd85eabb7a06bf0abbcc5dd8077364455d0c162e1
