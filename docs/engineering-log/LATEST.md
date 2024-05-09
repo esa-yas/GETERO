@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17115
-- when: 2024-05-09T22:59:37Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 17116
+- when: 2024-05-09T23:03:10Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Document CRM pipeline stage contracts
-- checksum: 26fe1187ae6133569505c66af6e74c419c882d0d634fadde2b1eed5dda7cea30
+- kind: test
+- message: Add leave approval workflow tests
+- checksum: d01dfcccb4fe2a25289ff7d374e98c5c70f5a089477cbdd9b8a1e117ff19858a
