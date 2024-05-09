@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17101
-- when: 2024-05-09T16:01:42Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 17102
+- when: 2024-05-09T16:14:42Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Align ESLint rules across packages after incident review
-- checksum: adcaa0c2e57efacb6cde004cd85eabb7a06bf0abbcc5dd8077364455d0c162e1
+- kind: refactor
+- message: Normalize list DTO mappers across modules
+- checksum: cf12158c96a79e4eeee6c83b64418c0338fc3a613ff4225d11ac3ae140540423
