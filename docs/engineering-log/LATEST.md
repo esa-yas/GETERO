@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17114
-- when: 2024-05-09T21:00:39Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 17115
+- when: 2024-05-09T22:59:37Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: security
-- message: security: Restrict role assignment to org admins with better error codes
-- checksum: a8542230068d936c95f3a3320553d28fcb146f542e6ace26550de64c1456c3b8
+- kind: docs
+- message: docs: Document CRM pipeline stage contracts
+- checksum: 26fe1187ae6133569505c66af6e74c419c882d0d634fadde2b1eed5dda7cea30
