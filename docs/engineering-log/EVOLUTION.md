@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17084 / 37897
+Progress: 17085 / 37897
 
-- `2024-05-07T17:41:43Z` — **Elena Rossi**: Add contract validation schema tests in API gateway
 - `2024-05-07T18:12:57Z` — **Priya Nair**: fix: Fix sprint date validation when overlapping across packages
 - `2024-05-07T18:22:52Z` — **Noah Okonkwo**: Fix soft-deleted customers appearing in search
 - `2024-05-07T19:07:58Z` — **Diego Alvarez**: Refactor CRM repositories for tenant scoping across packages
@@ -44,3 +43,4 @@ Progress: 17084 / 37897
 - `2024-05-08T19:54:36Z` — **Leo Petrov**: perf: Optimize customer search query performance after incident review
 - `2024-05-09T01:26:39Z` — **Kai Nakamura**: feat: Add learning path composition (#9083)
 - `2024-05-09T07:01:11Z` — **Leo Petrov**: Document CRM pipeline stage contracts
+- `2024-05-09T07:04:36Z` — **Kai Nakamura**: Add exam and question bank models in API gateway
