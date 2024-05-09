@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17086
-- when: 2024-05-09T08:31:49Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 17087
+- when: 2024-05-09T08:49:40Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
 - kind: feat
-- message: Add instructor dashboard aggregate queries with better error codes
-- checksum: 87b54f8dd7173753275f4b837bd1315bfaec4ff0691c6853d73a82721248f661
+- message: feat: Add Kanban column configuration per project across packages
+- checksum: eabd11c73104d2c5390d178b4dea7f7a160f1146e3e77670e00b35661eefa3bc
