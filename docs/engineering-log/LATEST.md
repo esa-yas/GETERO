@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17105
-- when: 2024-05-09T17:08:58Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 17106
+- when: 2024-05-09T17:54:13Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix WebSocket reconnect storm on mobile networks for multi-tenant path
-- checksum: daf48803448de4d486b45aec4e75e4b6ad89f1ae1c2d4f2b2d7cc06816b76fbb
+- kind: perf
+- message: perf: Batch notification inserts for burst events
+- checksum: 39600b8615dada5806095344c0c9a39f579ecf769fdd18cdce14eb8640511dd6

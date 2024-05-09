@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17105 / 37897
+Progress: 17106 / 37897
 
-- `2024-05-08T09:50:09Z` — **Riley Brooks**: Batch notification inserts for burst events with better error codes
 - `2024-05-08T10:06:53Z` — **Hannah Lind**: Fix task assignee unique constraint clash for multi-tenant path
 - `2024-05-08T10:23:48Z` — **Diego Alvarez**: Fix task assignee unique constraint clash behind feature flag
 - `2024-05-08T12:55:14Z` — **Diego Alvarez**: Add notification center scaffolding across packages
@@ -44,3 +43,4 @@ Progress: 17105 / 37897
 - `2024-05-09T16:18:23Z` — **Amira Hassan**: Fix task assignee unique constraint clash behind feature flag
 - `2024-05-09T16:56:28Z` — **Jonah Blake**: test: Add course enrollment integration coverage
 - `2024-05-09T17:08:58Z` — **Theo Martin**: Fix WebSocket reconnect storm on mobile networks for multi-tenant path
+- `2024-05-09T17:54:13Z` — **Sofia Park**: perf: Batch notification inserts for burst events
