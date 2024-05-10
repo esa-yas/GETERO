@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17133
-- when: 2024-05-10T12:47:00Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 17134
+- when: 2024-05-10T13:34:31Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add notification center scaffolding behind feature flag
-- checksum: 30a3c09e8658507d3039ffd75a5dc28ff91e5ac95b21427c3ca0fbaecc38f10c
+- message: Add learning path composition
+- checksum: f36e7573e89b068321e99321db17d46f6b139b25af906f5c3a4da5eb602f030b
