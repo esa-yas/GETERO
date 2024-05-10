@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17151 / 37897
+Progress: 17152 / 37897
 
-- `2024-05-09T20:26:30Z` — **Jonah Blake**: test: Add integration tests for lead conversion across packages
 - `2024-05-09T20:55:59Z` — **Theo Martin**: Add milestone tracking for projects after incident review
 - `2024-05-09T21:00:39Z` — **Amira Hassan**: security: Restrict role assignment to org admins with better error codes
 - `2024-05-09T22:59:37Z` — **Hannah Lind**: docs: Document CRM pipeline stage contracts
@@ -44,3 +43,4 @@ Progress: 17151 / 37897
 - `2024-05-10T17:30:29Z` — **Ava Chen**: test: Add project kanban move regression tests (#9149)
 - `2024-05-10T18:35:13Z` — **Amira Hassan**: Update API docs for project time entries after incident review
 - `2024-05-10T18:58:18Z` — **Priya Nair**: Split HR module into attendance and leave services with better error codes
+- `2024-05-10T18:58:52Z` — **Kai Nakamura**: Document LMS certificate generation rules (#9152)
