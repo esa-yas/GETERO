@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17123 / 37897
+Progress: 17124 / 37897
 
-- `2024-05-09T07:01:11Z` — **Leo Petrov**: Document CRM pipeline stage contracts
 - `2024-05-09T07:04:36Z` — **Kai Nakamura**: Add exam and question bank models in API gateway
 - `2024-05-09T08:31:49Z` — **Marcus Webb**: Add instructor dashboard aggregate queries with better error codes
 - `2024-05-09T08:49:40Z` — **Noah Okonkwo**: feat: Add Kanban column configuration per project across packages
@@ -44,3 +43,4 @@ Progress: 17123 / 37897
 - `2024-05-10T02:14:06Z` — **Jonah Blake**: Optimize customer search query performance for multi-tenant path
 - `2024-05-10T04:16:30Z` — **Theo Martin**: Add milestone tracking for projects
 - `2024-05-10T04:58:52Z` — **Theo Martin**: fix: Fix file upload MIME allowlist bypass (#9123)
+- `2024-05-10T06:45:11Z` — **Riley Brooks**: perf: Improve database indexing strategy for CRM behind feature flag
