@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17125
-- when: 2024-05-10T07:34:47Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 17126
+- when: 2024-05-10T07:59:07Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Simplify LMS progress calculation pipeline with better error codes
-- checksum: 758d0f4d027896ef745a891674cffb904cb0bc6b7e22df3f91467fb6959ad694
+- kind: fix
+- message: Fix CRM search pagination total count for multi-tenant path
+- checksum: 4dd4ab0b4742e0609ebeb0b214ae5c830dfcbf6e031ef5ce76af0556333f22f3
