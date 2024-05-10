@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17156
-- when: 2024-05-10T20:36:58Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 17157
+- when: 2024-05-10T20:52:00Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix task assignee unique constraint clash
-- checksum: c567c0c2d4a8426cf62315d1ea4555da0e4c56793bd4a4f892796b9c83dc5b5a
+- kind: feat
+- message: feat: Add employee profile linked to users
+- checksum: 90d6f9c2a18ea759e120ea5565f36945a71b8ffc4848697080722c0c35c435c4
