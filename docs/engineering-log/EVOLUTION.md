@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17148 / 37897
+Progress: 17149 / 37897
 
-- `2024-05-09T19:22:25Z` — **Kai Nakamura**: Improve database indexing strategy for CRM (#9109)
 - `2024-05-09T19:27:47Z` — **Leo Petrov**: Fix task assignee unique constraint clash behind feature flag
 - `2024-05-09T20:06:52Z` — **Leo Petrov**: Update React Query defaults for stale times for multi-tenant path
 - `2024-05-09T20:26:30Z` — **Jonah Blake**: test: Add integration tests for lead conversion across packages
@@ -44,3 +43,4 @@ Progress: 17148 / 37897
 - `2024-05-10T16:51:47Z` — **Leo Petrov**: feat: Add customer communication history notes
 - `2024-05-10T16:58:57Z` — **Marcus Webb**: security: Enforce tenant isolation on CRM list endpoints
 - `2024-05-10T17:04:40Z` — **Ava Chen**: Improve database indexing strategy for CRM in API gateway
+- `2024-05-10T17:30:29Z` — **Ava Chen**: test: Add project kanban move regression tests (#9149)
