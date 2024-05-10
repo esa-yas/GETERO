@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17153 / 37897
+Progress: 17154 / 37897
 
-- `2024-05-09T21:00:39Z` — **Amira Hassan**: security: Restrict role assignment to org admins with better error codes
 - `2024-05-09T22:59:37Z` — **Hannah Lind**: docs: Document CRM pipeline stage contracts
 - `2024-05-09T23:03:10Z` — **Noah Okonkwo**: Add leave approval workflow tests
 - `2024-05-09T23:27:01Z` — **Ava Chen**: Add lesson progress tracking for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 17153 / 37897
 - `2024-05-10T18:58:18Z` — **Priya Nair**: Split HR module into attendance and leave services with better error codes
 - `2024-05-10T18:58:52Z` — **Kai Nakamura**: Document LMS certificate generation rules (#9152)
 - `2024-05-10T19:03:04Z` — **Marcus Webb**: Add integration tests for lead conversion in API gateway
+- `2024-05-10T19:51:06Z` — **Riley Brooks**: Add opportunity amount forecasting fields after incident review
