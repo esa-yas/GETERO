@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17144
-- when: 2024-05-10T16:42:25Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 17145
+- when: 2024-05-10T16:47:37Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: security
-- message: Validate webhook secret length requirements
-- checksum: aabaee2e4a8602a90d7b11474a1dac7a2de6b8f9f6fa0c28ab8d0217bda34e60
+- kind: feat
+- message: feat: Add notification center scaffolding
+- checksum: 8e0533e6a482e52c40f16828fa2bac2ead27edcab82922e81410f6e5a8c73507
