@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17137 / 37897
+Progress: 17138 / 37897
 
-- `2024-05-09T14:42:32Z` — **Jonah Blake**: Fix exam attempt score rounding for multi-tenant path
 - `2024-05-09T15:25:24Z` — **Diego Alvarez**: Add certificate issuance records
 - `2024-05-09T15:33:16Z` — **Hannah Lind**: Add task comments and mentions for multi-tenant path
 - `2024-05-09T16:01:42Z` — **Noah Okonkwo**: chore: Align ESLint rules across packages after incident review
@@ -44,3 +43,4 @@ Progress: 17137 / 37897
 - `2024-05-10T14:16:47Z` — **Ava Chen**: fix: Fix pipeline stage reorder off-by-one with better error codes
 - `2024-05-10T14:48:19Z` — **Ava Chen**: Add contract validation schema tests after incident review
 - `2024-05-10T15:15:03Z` — **Jonah Blake**: Add leave request approval workflow in API gateway
+- `2024-05-10T15:25:34Z` — **Amira Hassan**: fix: Fix leave balance double-decrement
