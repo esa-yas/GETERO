@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17124 / 37897
+Progress: 17125 / 37897
 
-- `2024-05-09T07:04:36Z` — **Kai Nakamura**: Add exam and question bank models in API gateway
 - `2024-05-09T08:31:49Z` — **Marcus Webb**: Add instructor dashboard aggregate queries with better error codes
 - `2024-05-09T08:49:40Z` — **Noah Okonkwo**: feat: Add Kanban column configuration per project across packages
 - `2024-05-09T09:23:12Z` — **Noah Okonkwo**: security: Add signed URL pattern for file downloads (#9088)
@@ -44,3 +43,4 @@ Progress: 17124 / 37897
 - `2024-05-10T04:16:30Z` — **Theo Martin**: Add milestone tracking for projects
 - `2024-05-10T04:58:52Z` — **Theo Martin**: fix: Fix file upload MIME allowlist bypass (#9123)
 - `2024-05-10T06:45:11Z` — **Riley Brooks**: perf: Improve database indexing strategy for CRM behind feature flag
+- `2024-05-10T07:34:47Z` — **Jonah Blake**: refactor: Simplify LMS progress calculation pipeline with better error codes

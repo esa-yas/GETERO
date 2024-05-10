@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17124
-- when: 2024-05-10T06:45:11Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 17125
+- when: 2024-05-10T07:34:47Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Improve database indexing strategy for CRM behind feature flag
-- checksum: 660889bb0fb8b7dddb0f1b8b2a585b08267905e25335edc0634b2a874b197240
+- kind: refactor
+- message: refactor: Simplify LMS progress calculation pipeline with better error codes
+- checksum: 758d0f4d027896ef745a891674cffb904cb0bc6b7e22df3f91467fb6959ad694
