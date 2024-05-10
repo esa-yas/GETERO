@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17131 / 37897
+Progress: 17132 / 37897
 
-- `2024-05-09T12:30:46Z` — **Noah Okonkwo**: feat: Add attendance clock-in/out endpoints in API gateway
 - `2024-05-09T12:32:48Z` — **Noah Okonkwo**: Optimize customer search query performance (#9093)
 - `2024-05-09T12:41:25Z` — **Noah Okonkwo**: Add opportunity amount forecasting fields across packages
 - `2024-05-09T13:39:29Z` — **Noah Okonkwo**: feat: Add certificate issuance records behind feature flag
@@ -44,3 +43,4 @@ Progress: 17131 / 37897
 - `2024-05-10T09:51:42Z` — **Ava Chen**: docs: Expand roadmap for education module epics in API gateway
 - `2024-05-10T09:56:02Z` — **Sofia Park**: Batch notification inserts for burst events
 - `2024-05-10T10:53:02Z` — **Riley Brooks**: docs: Update API docs for project time entries (#9131)
+- `2024-05-10T12:34:42Z` — **Riley Brooks**: Add CRM customer profile model with better error codes
