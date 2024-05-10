@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17141 / 37897
+Progress: 17142 / 37897
 
-- `2024-05-09T16:14:42Z` — **Ava Chen**: Normalize list DTO mappers across modules
 - `2024-05-09T16:18:23Z` — **Amira Hassan**: Fix task assignee unique constraint clash behind feature flag
 - `2024-05-09T16:56:28Z` — **Jonah Blake**: test: Add course enrollment integration coverage
 - `2024-05-09T17:08:58Z` — **Theo Martin**: Fix WebSocket reconnect storm on mobile networks for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 17141 / 37897
 - `2024-05-10T15:29:13Z` — **Jonah Blake**: feat: Add employee goals and check-ins (#9139)
 - `2024-05-10T15:44:27Z` — **Marcus Webb**: feat: Add attendance clock-in/out endpoints in API gateway
 - `2024-05-10T15:48:40Z` — **Hannah Lind**: feat: Add sprint planning entities behind feature flag
+- `2024-05-10T16:22:16Z` — **Leo Petrov**: feat: Add instructor dashboard aggregate queries
