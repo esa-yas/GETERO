@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17152
-- when: 2024-05-10T18:58:52Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 17153
+- when: 2024-05-10T19:03:04Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: docs
-- message: Document LMS certificate generation rules (#9152)
-- checksum: da83cfd538582ef6240f04eda7020cca67cd0670f9f9b361ff1970de6ec49c33
+- kind: test
+- message: Add integration tests for lead conversion in API gateway
+- checksum: 7b38464d2b0a78b48530a394d8741119a6ac820720a78c39ddcea44a0f70503a
