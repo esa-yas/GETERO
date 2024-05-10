@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17155
-- when: 2024-05-10T20:32:45Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 17156
+- when: 2024-05-10T20:36:58Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
 - kind: fix
-- message: fix: Fix WebSocket reconnect storm on mobile networks behind feature flag
-- checksum: b283ebd55f9a5acae5ba9ed3bf81e17cf97dc32ee20a8109123c2d0c1b0e75e2
+- message: Fix task assignee unique constraint clash
+- checksum: c567c0c2d4a8426cf62315d1ea4555da0e4c56793bd4a4f892796b9c83dc5b5a
