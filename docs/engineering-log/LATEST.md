@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17139
-- when: 2024-05-10T15:29:13Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 17140
+- when: 2024-05-10T15:44:27Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add employee goals and check-ins (#9139)
-- checksum: 6246661ea914c77d960b6e46803987bad8a5a1d413bcace83011c3a659f95fd6
+- message: feat: Add attendance clock-in/out endpoints in API gateway
+- checksum: 83e446e64085983482b9e9b2258c3d85ad76998559dbd0f2e23c7f7040626a52
