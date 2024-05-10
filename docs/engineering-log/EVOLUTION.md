@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17126 / 37897
+Progress: 17127 / 37897
 
-- `2024-05-09T08:49:40Z` — **Noah Okonkwo**: feat: Add Kanban column configuration per project across packages
 - `2024-05-09T09:23:12Z` — **Noah Okonkwo**: security: Add signed URL pattern for file downloads (#9088)
 - `2024-05-09T09:54:24Z` — **Ava Chen**: Add learning path composition
 - `2024-05-09T11:39:17Z` — **Ava Chen**: docs: Document CRM pipeline stage contracts
@@ -44,3 +43,4 @@ Progress: 17126 / 37897
 - `2024-05-10T06:45:11Z` — **Riley Brooks**: perf: Improve database indexing strategy for CRM behind feature flag
 - `2024-05-10T07:34:47Z` — **Jonah Blake**: refactor: Simplify LMS progress calculation pipeline with better error codes
 - `2024-05-10T07:59:07Z` — **Sofia Park**: Fix CRM search pagination total count for multi-tenant path
+- `2024-05-10T08:00:57Z` — **Marcus Webb**: Add project kanban move regression tests (#9127)

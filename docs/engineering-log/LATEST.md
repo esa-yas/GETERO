@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17126
-- when: 2024-05-10T07:59:07Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 17127
+- when: 2024-05-10T08:00:57Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix CRM search pagination total count for multi-tenant path
-- checksum: 4dd4ab0b4742e0609ebeb0b214ae5c830dfcbf6e031ef5ce76af0556333f22f3
+- kind: test
+- message: Add project kanban move regression tests (#9127)
+- checksum: 09d0f4f4e963c1ea5aa7a855c3d270fb5e2fecaac577a5da02dbe0e5f4321566
