@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17128 / 37897
+Progress: 17129 / 37897
 
-- `2024-05-09T09:54:24Z` — **Ava Chen**: Add learning path composition
 - `2024-05-09T11:39:17Z` — **Ava Chen**: docs: Document CRM pipeline stage contracts
 - `2024-05-09T11:52:21Z` — **Noah Okonkwo**: Add integration tests for lead conversion
 - `2024-05-09T12:30:46Z` — **Noah Okonkwo**: feat: Add attendance clock-in/out endpoints in API gateway
@@ -44,3 +43,4 @@ Progress: 17128 / 37897
 - `2024-05-10T07:59:07Z` — **Sofia Park**: Fix CRM search pagination total count for multi-tenant path
 - `2024-05-10T08:00:57Z` — **Marcus Webb**: Add project kanban move regression tests (#9127)
 - `2024-05-10T09:14:41Z` — **Marcus Webb**: perf: Cache dashboard KPI partial aggregates
+- `2024-05-10T09:51:42Z` — **Ava Chen**: docs: Expand roadmap for education module epics in API gateway
