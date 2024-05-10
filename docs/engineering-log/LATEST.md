@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17157
-- when: 2024-05-10T20:52:00Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 17158
+- when: 2024-05-10T21:25:16Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add employee profile linked to users
-- checksum: 90d6f9c2a18ea759e120ea5565f36945a71b8ffc4848697080722c0c35c435c4
+- kind: chore
+- message: Align ESLint rules across packages
+- checksum: 30b4a9e6ddf511180b0db17463f6f5dcabb74e097193c5771231b88f78a2d771
