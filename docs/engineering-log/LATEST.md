@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17127
-- when: 2024-05-10T08:00:57Z
+- commit_index: 17128
+- when: 2024-05-10T09:14:41Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: test
-- message: Add project kanban move regression tests (#9127)
-- checksum: 09d0f4f4e963c1ea5aa7a855c3d270fb5e2fecaac577a5da02dbe0e5f4321566
+- kind: perf
+- message: perf: Cache dashboard KPI partial aggregates
+- checksum: 98798d929861ca89990127a3ba91d3b213a18c0035c1c7fad77cbd68486a4718
