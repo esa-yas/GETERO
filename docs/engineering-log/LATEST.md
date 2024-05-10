@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17130
-- when: 2024-05-10T09:56:02Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 17131
+- when: 2024-05-10T10:53:02Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: perf
-- message: Batch notification inserts for burst events
-- checksum: 6177246dc54a569bb154648170ab7051852a3c289a4fc3b90ba55e9620d451e9
+- kind: docs
+- message: docs: Update API docs for project time entries (#9131)
+- checksum: dfaed424956d9333cf747626746fb89af6257bcbd33e972174cca18109fece4b
