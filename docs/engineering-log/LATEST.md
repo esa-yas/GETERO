@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17154
-- when: 2024-05-10T19:51:06Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 17155
+- when: 2024-05-10T20:32:45Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: feat
-- message: Add opportunity amount forecasting fields after incident review
-- checksum: 164adf73d4da0cd7b5ab7a8dac9abc08595e261eb0c50334a8d0ed8c27c6af4b
+- kind: fix
+- message: fix: Fix WebSocket reconnect storm on mobile networks behind feature flag
+- checksum: b283ebd55f9a5acae5ba9ed3bf81e17cf97dc32ee20a8109123c2d0c1b0e75e2
