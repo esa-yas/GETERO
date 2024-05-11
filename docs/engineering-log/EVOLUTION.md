@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17162 / 37897
+Progress: 17163 / 37897
 
-- `2024-05-10T04:58:52Z` — **Theo Martin**: fix: Fix file upload MIME allowlist bypass (#9123)
 - `2024-05-10T06:45:11Z` — **Riley Brooks**: perf: Improve database indexing strategy for CRM behind feature flag
 - `2024-05-10T07:34:47Z` — **Jonah Blake**: refactor: Simplify LMS progress calculation pipeline with better error codes
 - `2024-05-10T07:59:07Z` — **Sofia Park**: Fix CRM search pagination total count for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 17162 / 37897
 - `2024-05-11T05:26:49Z` — **Diego Alvarez**: Add learning path composition
 - `2024-05-11T10:08:21Z` — **Theo Martin**: Update React Query defaults for stale times
 - `2024-05-11T10:26:55Z` — **Marcus Webb**: Refresh seed data for demo organization
+- `2024-05-11T10:39:23Z` — **Sofia Park**: fix: Fix soft-deleted customers appearing in search

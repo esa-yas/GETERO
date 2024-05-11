@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17162
-- when: 2024-05-11T10:26:55Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 17163
+- when: 2024-05-11T10:39:23Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: chore
-- message: Refresh seed data for demo organization
-- checksum: b8c85d461f64b47b9a4846d49abeb9675dc37bb7f9792ac3b4cdfe459fea2a4e
+- kind: fix
+- message: fix: Fix soft-deleted customers appearing in search
+- checksum: 4e9bf685324a60a9a63263f9fa18ac4026f588d9526ada9612c1e8e8ab8242c3
