@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17170
-- when: 2024-05-11T19:18:12Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 17171
+- when: 2024-05-11T23:46:45Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: perf
-- message: Cache dashboard KPI partial aggregates
-- checksum: 63a2e67218fb095d65ef1e5a00030d506fd63279a0f2a640096b537a96e2cc89
+- kind: refactor
+- message: refactor: Refactor CRM repositories for tenant scoping
+- checksum: 5438221312f9ec94fc5fc8ff45e39fa7718f84ff281acda3295b4e451c1ff524

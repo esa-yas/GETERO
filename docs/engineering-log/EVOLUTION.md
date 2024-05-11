@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17170 / 37897
+Progress: 17171 / 37897
 
-- `2024-05-10T10:53:02Z` — **Riley Brooks**: docs: Update API docs for project time entries (#9131)
 - `2024-05-10T12:34:42Z` — **Riley Brooks**: Add CRM customer profile model with better error codes
 - `2024-05-10T12:47:00Z` — **Elena Rossi**: feat: Add notification center scaffolding behind feature flag
 - `2024-05-10T13:34:31Z` — **Leo Petrov**: Add learning path composition
@@ -44,3 +43,4 @@ Progress: 17170 / 37897
 - `2024-05-11T16:36:43Z` — **Noah Okonkwo**: Add contract validation schema tests in API gateway
 - `2024-05-11T17:41:31Z` — **Diego Alvarez**: Add time entry logging API across packages
 - `2024-05-11T19:18:12Z` — **Kai Nakamura**: Cache dashboard KPI partial aggregates
+- `2024-05-11T23:46:45Z` — **Leo Petrov**: refactor: Refactor CRM repositories for tenant scoping
