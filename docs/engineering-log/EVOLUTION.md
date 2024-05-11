@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17164 / 37897
+Progress: 17165 / 37897
 
-- `2024-05-10T07:34:47Z` — **Jonah Blake**: refactor: Simplify LMS progress calculation pipeline with better error codes
 - `2024-05-10T07:59:07Z` — **Sofia Park**: Fix CRM search pagination total count for multi-tenant path
 - `2024-05-10T08:00:57Z` — **Marcus Webb**: Add project kanban move regression tests (#9127)
 - `2024-05-10T09:14:41Z` — **Marcus Webb**: perf: Cache dashboard KPI partial aggregates
@@ -44,3 +43,4 @@ Progress: 17164 / 37897
 - `2024-05-11T10:26:55Z` — **Marcus Webb**: Refresh seed data for demo organization
 - `2024-05-11T10:39:23Z` — **Sofia Park**: fix: Fix soft-deleted customers appearing in search
 - `2024-05-11T14:18:30Z` — **Hannah Lind**: feat: Add attendance clock-in/out endpoints for multi-tenant path
+- `2024-05-11T14:28:24Z` — **Hannah Lind**: Fix pipeline stage reorder off-by-one

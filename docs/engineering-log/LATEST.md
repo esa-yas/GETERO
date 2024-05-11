@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17164
-- when: 2024-05-11T14:18:30Z
+- commit_index: 17165
+- when: 2024-05-11T14:28:24Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add attendance clock-in/out endpoints for multi-tenant path
-- checksum: 55142449bba75e89649dbd01da02e562875dd8b9b82a8c7384205761e7cebbb0
+- kind: fix
+- message: Fix pipeline stage reorder off-by-one
+- checksum: 6811bbc412942233ed0ab550924b017fdacbb8dafb98abb8aca7ede274287c47
