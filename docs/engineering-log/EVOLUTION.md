@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17160 / 37897
+Progress: 17161 / 37897
 
-- `2024-05-10T02:14:06Z` — **Jonah Blake**: Optimize customer search query performance for multi-tenant path
 - `2024-05-10T04:16:30Z` — **Theo Martin**: Add milestone tracking for projects
 - `2024-05-10T04:58:52Z` — **Theo Martin**: fix: Fix file upload MIME allowlist bypass (#9123)
 - `2024-05-10T06:45:11Z` — **Riley Brooks**: perf: Improve database indexing strategy for CRM behind feature flag
@@ -44,3 +43,4 @@ Progress: 17160 / 37897
 - `2024-05-10T21:25:16Z` — **Elena Rossi**: Align ESLint rules across packages
 - `2024-05-11T05:12:04Z` — **Riley Brooks**: Add skills taxonomy and employee skills across packages
 - `2024-05-11T05:26:49Z` — **Diego Alvarez**: Add learning path composition
+- `2024-05-11T10:08:21Z` — **Theo Martin**: Update React Query defaults for stale times

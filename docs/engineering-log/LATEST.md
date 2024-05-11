@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17160
-- when: 2024-05-11T05:26:49Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 17161
+- when: 2024-05-11T10:08:21Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: feat
-- message: Add learning path composition
-- checksum: 67dbe53c032c1c76c5daded02f6e2602dcb61971ddbdc245f1e50ace1b94f1b7
+- kind: chore
+- message: Update React Query defaults for stale times
+- checksum: 1d92f6f2bf94444acc1ad6b7fb41b61cc7ca143d26bf96e859f7ab24d9765b6a
