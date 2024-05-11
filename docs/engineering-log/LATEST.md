@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17163
-- when: 2024-05-11T10:39:23Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 17164
+- when: 2024-05-11T14:18:30Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix soft-deleted customers appearing in search
-- checksum: 4e9bf685324a60a9a63263f9fa18ac4026f588d9526ada9612c1e8e8ab8242c3
+- kind: feat
+- message: feat: Add attendance clock-in/out endpoints for multi-tenant path
+- checksum: 55142449bba75e89649dbd01da02e562875dd8b9b82a8c7384205761e7cebbb0
