@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17169
-- when: 2024-05-11T17:41:31Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 17170
+- when: 2024-05-11T19:18:12Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: feat
-- message: Add time entry logging API across packages
-- checksum: 4b562ee8aba51f2ca58c89b3dc2a1c575cd9c75930f632866beabecbd9638c06
+- kind: perf
+- message: Cache dashboard KPI partial aggregates
+- checksum: 63a2e67218fb095d65ef1e5a00030d506fd63279a0f2a640096b537a96e2cc89
