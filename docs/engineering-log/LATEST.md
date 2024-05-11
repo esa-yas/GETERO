@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17166
-- when: 2024-05-11T16:06:06Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 17167
+- when: 2024-05-11T16:19:38Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
 - kind: fix
-- message: fix: Fix CRM search pagination total count
-- checksum: d324a5ecea2fb0621233595dcdde0974c1359ce36539e4827de4957ecf4d8946
+- message: Fix exam attempt score rounding behind feature flag
+- checksum: fcc98ad1c1956f30daf1c8037e93c0a2245496cb936214072d0936c1c8c93839
