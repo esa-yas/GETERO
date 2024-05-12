@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17178
-- when: 2024-05-12T20:05:34Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 17179
+- when: 2024-05-12T22:34:14Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: test
-- message: Expand CRM customer search unit tests
-- checksum: 1e12a1c5f6834bfb7e8ac309d4981fabba3a4af29d30d582040c641080a8cc4c
+- kind: security
+- message: Enforce tenant isolation on CRM list endpoints
+- checksum: 543350cb12255035cda56e20b6559e3d441d374c553a4e71d3cfcadbb3162442

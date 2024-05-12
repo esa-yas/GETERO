@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17178 / 37897
+Progress: 17179 / 37897
 
-- `2024-05-10T15:29:13Z` — **Jonah Blake**: feat: Add employee goals and check-ins (#9139)
 - `2024-05-10T15:44:27Z` — **Marcus Webb**: feat: Add attendance clock-in/out endpoints in API gateway
 - `2024-05-10T15:48:40Z` — **Hannah Lind**: feat: Add sprint planning entities behind feature flag
 - `2024-05-10T16:22:16Z` — **Leo Petrov**: feat: Add instructor dashboard aggregate queries
@@ -44,3 +43,4 @@ Progress: 17178 / 37897
 - `2024-05-12T17:23:35Z` — **Noah Okonkwo**: Fix attendance timezone boundary in API gateway
 - `2024-05-12T18:00:16Z` — **Grace Osei**: security: Validate webhook secret length requirements in API gateway
 - `2024-05-12T20:05:34Z` — **Noah Okonkwo**: Expand CRM customer search unit tests
+- `2024-05-12T22:34:14Z` — **Elena Rossi**: Enforce tenant isolation on CRM list endpoints
