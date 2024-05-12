@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17173
-- when: 2024-05-12T12:17:29Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 17174
+- when: 2024-05-12T14:59:54Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add notification center scaffolding
-- checksum: cbf3717ee35322c245b25eef7c71bed1acd2cc2feeb0ca55d9a15b32f5609246
+- kind: fix
+- message: fix: Fix file upload MIME allowlist bypass after incident review
+- checksum: 8190fbb3e6353f58fd0d068397d837f144063e207377e9ae84273fc5b328ee3b

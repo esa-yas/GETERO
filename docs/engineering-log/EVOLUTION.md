@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17173 / 37897
+Progress: 17174 / 37897
 
-- `2024-05-10T13:34:31Z` — **Leo Petrov**: Add learning path composition
 - `2024-05-10T14:16:47Z` — **Ava Chen**: fix: Fix pipeline stage reorder off-by-one with better error codes
 - `2024-05-10T14:48:19Z` — **Ava Chen**: Add contract validation schema tests after incident review
 - `2024-05-10T15:15:03Z` — **Jonah Blake**: Add leave request approval workflow in API gateway
@@ -44,3 +43,4 @@ Progress: 17173 / 37897
 - `2024-05-11T23:46:45Z` — **Leo Petrov**: refactor: Refactor CRM repositories for tenant scoping
 - `2024-05-12T05:06:40Z` — **Kai Nakamura**: Extract project permission checks shared helper
 - `2024-05-12T12:17:29Z` — **Kai Nakamura**: feat: Add notification center scaffolding
+- `2024-05-12T14:59:54Z` — **Priya Nair**: fix: Fix file upload MIME allowlist bypass after incident review
