@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17172
-- when: 2024-05-12T05:06:40Z
+- commit_index: 17173
+- when: 2024-05-12T12:17:29Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: refactor
-- message: Extract project permission checks shared helper
-- checksum: a8b2a19e97b816ea65cfc4f4e326056946ff795163eb6b9676835e80d12d079f
+- kind: feat
+- message: feat: Add notification center scaffolding
+- checksum: cbf3717ee35322c245b25eef7c71bed1acd2cc2feeb0ca55d9a15b32f5609246
