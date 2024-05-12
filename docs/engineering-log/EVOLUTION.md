@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17174 / 37897
+Progress: 17175 / 37897
 
-- `2024-05-10T14:16:47Z` — **Ava Chen**: fix: Fix pipeline stage reorder off-by-one with better error codes
 - `2024-05-10T14:48:19Z` — **Ava Chen**: Add contract validation schema tests after incident review
 - `2024-05-10T15:15:03Z` — **Jonah Blake**: Add leave request approval workflow in API gateway
 - `2024-05-10T15:25:34Z` — **Amira Hassan**: fix: Fix leave balance double-decrement
@@ -44,3 +43,4 @@ Progress: 17174 / 37897
 - `2024-05-12T05:06:40Z` — **Kai Nakamura**: Extract project permission checks shared helper
 - `2024-05-12T12:17:29Z` — **Kai Nakamura**: feat: Add notification center scaffolding
 - `2024-05-12T14:59:54Z` — **Priya Nair**: fix: Fix file upload MIME allowlist bypass after incident review
+- `2024-05-12T15:21:48Z` — **Priya Nair**: Add course enrollment integration coverage
