@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17195
-- when: 2024-05-13T12:11:48Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 17196
+- when: 2024-05-13T12:51:11Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: chore
-- message: Upgrade Prisma and regenerate client behind feature flag
-- checksum: 3f0ed48d825794493091355c9404139137d27cf986669c4a297451c334a5605d
+- kind: docs
+- message: docs: Expand roadmap for education module epics
+- checksum: 489057752957a6a45038bad859ed577de6a22e7d3bbf44be248c98cdec589758
