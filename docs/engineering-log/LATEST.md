@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17188
-- when: 2024-05-13T07:07:19Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 17189
+- when: 2024-05-13T08:43:41Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Add covering indexes for task board queries across packages
-- checksum: 6b2592e6c2cc2fc4b706c44e5281a1f568c1b2e1ed3b76a230f44ef81d42ab9e
+- kind: refactor
+- message: refactor: Reorganize Fastify plugin registration order across packages
+- checksum: 764689e9d66d03341644e73d80c49bbf5c746e813396f071ca5fd98be42c8fe5
