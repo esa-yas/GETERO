@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17204
-- when: 2024-05-13T15:54:34Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 17205
+- when: 2024-05-13T16:04:15Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add assignment submission flow in API gateway
-- checksum: 898793054e143557a0b2ce2de79adc4d2682e31350fc493dd49eae425ee339fb
+- kind: docs
+- message: docs: Add HR leave policy configuration guide
+- checksum: a42b2b393589f456fa15da18ac5b16c87ca7daf826ced01101860d1784ad2539

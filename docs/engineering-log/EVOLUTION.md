@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17204 / 37897
+Progress: 17205 / 37897
 
-- `2024-05-11T14:28:24Z` — **Hannah Lind**: Fix pipeline stage reorder off-by-one
 - `2024-05-11T16:06:06Z` — **Elena Rossi**: fix: Fix CRM search pagination total count
 - `2024-05-11T16:19:38Z` — **Noah Okonkwo**: Fix exam attempt score rounding behind feature flag
 - `2024-05-11T16:36:43Z` — **Noah Okonkwo**: Add contract validation schema tests in API gateway
@@ -44,3 +43,4 @@ Progress: 17204 / 37897
 - `2024-05-13T15:39:16Z` — **Diego Alvarez**: Add webhook endpoint registration across packages
 - `2024-05-13T15:47:23Z` — **Diego Alvarez**: Add leave approval workflow tests
 - `2024-05-13T15:54:34Z` — **Marcus Webb**: feat: Add assignment submission flow in API gateway
+- `2024-05-13T16:04:15Z` — **Leo Petrov**: docs: Add HR leave policy configuration guide
