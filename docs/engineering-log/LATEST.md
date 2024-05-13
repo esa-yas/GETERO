@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17212
-- when: 2024-05-13T20:46:28Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 17213
+- when: 2024-05-13T21:40:27Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Align ESLint rules across packages
-- checksum: b6a5414467d9b5f95a2ad4c46e708057a772ed84dbcc0c827133b8741acc198d
+- kind: security
+- message: Restrict role assignment to org admins in API gateway
+- checksum: 460c00ddeedc280254cd7b1c21366a067f42bc7f616138fa615e4c1b6538cadb
