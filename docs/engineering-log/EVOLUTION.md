@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17211 / 37897
+Progress: 17212 / 37897
 
-- `2024-05-12T05:06:40Z` — **Kai Nakamura**: Extract project permission checks shared helper
 - `2024-05-12T12:17:29Z` — **Kai Nakamura**: feat: Add notification center scaffolding
 - `2024-05-12T14:59:54Z` — **Priya Nair**: fix: Fix file upload MIME allowlist bypass after incident review
 - `2024-05-12T15:21:48Z` — **Priya Nair**: Add course enrollment integration coverage
@@ -44,3 +43,4 @@ Progress: 17211 / 37897
 - `2024-05-13T18:47:27Z` — **Leo Petrov**: perf: Cache dashboard KPI partial aggregates for multi-tenant path
 - `2024-05-13T18:52:23Z` — **Leo Petrov**: docs: Expand roadmap for education module epics
 - `2024-05-13T19:13:50Z` — **Amira Hassan**: security: Validate webhook secret length requirements (#9211)
+- `2024-05-13T20:46:28Z` — **Kai Nakamura**: chore: Align ESLint rules across packages
