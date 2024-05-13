@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17190 / 37897
+Progress: 17191 / 37897
 
-- `2024-05-10T18:58:18Z` — **Priya Nair**: Split HR module into attendance and leave services with better error codes
 - `2024-05-10T18:58:52Z` — **Kai Nakamura**: Document LMS certificate generation rules (#9152)
 - `2024-05-10T19:03:04Z` — **Marcus Webb**: Add integration tests for lead conversion in API gateway
 - `2024-05-10T19:51:06Z` — **Riley Brooks**: Add opportunity amount forecasting fields after incident review
@@ -44,3 +43,4 @@ Progress: 17190 / 37897
 - `2024-05-13T07:07:19Z` — **Theo Martin**: perf: Add covering indexes for task board queries across packages
 - `2024-05-13T08:43:41Z` — **Ava Chen**: refactor: Reorganize Fastify plugin registration order across packages
 - `2024-05-13T09:05:17Z` — **Leo Petrov**: perf: Batch notification inserts for burst events
+- `2024-05-13T09:40:53Z` — **Sofia Park**: Fix pipeline stage reorder off-by-one across packages
