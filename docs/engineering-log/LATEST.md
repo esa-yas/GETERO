@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17201
-- when: 2024-05-13T15:20:40Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 17202
+- when: 2024-05-13T15:39:16Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add task comments and mentions with better error codes
-- checksum: 6687d8490f321b02287556b918902255b5b4e983202fef141be282b100a92e39
+- message: Add webhook endpoint registration across packages
+- checksum: 00db34aa6ddc1684b8bde564a91731fd7eec20b9bfb94e7a30d69d78b51d222a
