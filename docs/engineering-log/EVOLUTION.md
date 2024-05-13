@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17202 / 37897
+Progress: 17203 / 37897
 
-- `2024-05-11T10:39:23Z` — **Sofia Park**: fix: Fix soft-deleted customers appearing in search
 - `2024-05-11T14:18:30Z` — **Hannah Lind**: feat: Add attendance clock-in/out endpoints for multi-tenant path
 - `2024-05-11T14:28:24Z` — **Hannah Lind**: Fix pipeline stage reorder off-by-one
 - `2024-05-11T16:06:06Z` — **Elena Rossi**: fix: Fix CRM search pagination total count
@@ -44,3 +43,4 @@ Progress: 17202 / 37897
 - `2024-05-13T14:34:25Z` — **Noah Okonkwo**: Update React Query defaults for stale times
 - `2024-05-13T15:20:40Z` — **Hannah Lind**: feat: Add task comments and mentions with better error codes
 - `2024-05-13T15:39:16Z` — **Diego Alvarez**: Add webhook endpoint registration across packages
+- `2024-05-13T15:47:23Z` — **Diego Alvarez**: Add leave approval workflow tests

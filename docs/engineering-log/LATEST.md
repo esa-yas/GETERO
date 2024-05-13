@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17202
-- when: 2024-05-13T15:39:16Z
+- commit_index: 17203
+- when: 2024-05-13T15:47:23Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: feat
-- message: Add webhook endpoint registration across packages
-- checksum: 00db34aa6ddc1684b8bde564a91731fd7eec20b9bfb94e7a30d69d78b51d222a
+- kind: test
+- message: Add leave approval workflow tests
+- checksum: efffcfaf4207cbd4fdf70aaa6bd26894ef3a3efe3bd122c4f9c54520478d383e
