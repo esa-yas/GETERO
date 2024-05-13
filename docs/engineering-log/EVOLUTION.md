@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17184 / 37897
+Progress: 17185 / 37897
 
-- `2024-05-10T16:47:37Z` — **Jonah Blake**: feat: Add notification center scaffolding
 - `2024-05-10T16:51:47Z` — **Leo Petrov**: feat: Add customer communication history notes
 - `2024-05-10T16:58:57Z` — **Marcus Webb**: security: Enforce tenant isolation on CRM list endpoints
 - `2024-05-10T17:04:40Z` — **Ava Chen**: Improve database indexing strategy for CRM in API gateway
@@ -44,3 +43,4 @@ Progress: 17184 / 37897
 - `2024-05-13T00:43:13Z` — **Kai Nakamura**: Fix file upload MIME allowlist bypass with better error codes
 - `2024-05-13T01:09:52Z` — **Marcus Webb**: Fix attendance timezone boundary
 - `2024-05-13T02:40:01Z` — **Marcus Webb**: test: Add contract validation schema tests
+- `2024-05-13T04:06:23Z` — **Kai Nakamura**: refactor: Split HR module into attendance and leave services (#9185)

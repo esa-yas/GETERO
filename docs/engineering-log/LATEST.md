@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17184
-- when: 2024-05-13T02:40:01Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 17185
+- when: 2024-05-13T04:06:23Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add contract validation schema tests
-- checksum: 165a7ad5dc106124b7e0474f82372802bd8aa64b1244c045f3f4aa2a2c5b4650
+- kind: refactor
+- message: refactor: Split HR module into attendance and leave services (#9185)
+- checksum: 86e3a75ddbc52ad25b5fbd48151951514b9ec5749fba78137e01b0b28844a644
