@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17182
-- when: 2024-05-13T00:43:13Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 17183
+- when: 2024-05-13T01:09:52Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
 - kind: fix
-- message: Fix file upload MIME allowlist bypass with better error codes
-- checksum: 69b76406fcaba5339355155bcc0e31ee2c8209b79239d0d60bcac1b8c3bd7d4d
+- message: Fix attendance timezone boundary
+- checksum: d5effe0ecf2e9ce50c85049244b67d8b985fd40390e96d7f2d6490ccf7dcb7c7
