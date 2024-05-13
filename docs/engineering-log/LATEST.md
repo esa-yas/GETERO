@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17205
-- when: 2024-05-13T16:04:15Z
+- commit_index: 17206
+- when: 2024-05-13T16:14:40Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Add HR leave policy configuration guide
-- checksum: a42b2b393589f456fa15da18ac5b16c87ca7daf826ced01101860d1784ad2539
+- kind: fix
+- message: fix: Fix file upload MIME allowlist bypass in API gateway
+- checksum: 8f80a0fd9d208a097f8f50be2d0fa0931a2ea58172b717ccfe679b3b4eaa830f
