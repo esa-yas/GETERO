@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17209
-- when: 2024-05-13T18:47:27Z
+- commit_index: 17210
+- when: 2024-05-13T18:52:23Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Cache dashboard KPI partial aggregates for multi-tenant path
-- checksum: b0237c7be0aec4f3046f29d71123b51c51ce75f5a664662b5b3c296cb33e5723
+- kind: docs
+- message: docs: Expand roadmap for education module epics
+- checksum: c0c14eddb487de4c56a483dbecd40e1d89e664516e2f62efd93b21746e723f09
