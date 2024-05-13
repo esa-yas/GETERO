@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17181 / 37897
+Progress: 17182 / 37897
 
-- `2024-05-10T16:22:16Z` — **Leo Petrov**: feat: Add instructor dashboard aggregate queries
 - `2024-05-10T16:26:22Z` — **Leo Petrov**: fix: Fix leave balance double-decrement after incident review
 - `2024-05-10T16:42:25Z` — **Diego Alvarez**: Validate webhook secret length requirements
 - `2024-05-10T16:47:37Z` — **Jonah Blake**: feat: Add notification center scaffolding
@@ -44,3 +43,4 @@ Progress: 17181 / 37897
 - `2024-05-12T22:34:14Z` — **Elena Rossi**: Enforce tenant isolation on CRM list endpoints
 - `2024-05-12T22:56:01Z` — **Leo Petrov**: Extract project permission checks shared helper
 - `2024-05-12T23:00:40Z` — **Noah Okonkwo**: Fix course enrollment capacity race in API gateway
+- `2024-05-13T00:43:13Z` — **Kai Nakamura**: Fix file upload MIME allowlist bypass with better error codes
