@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17203
-- when: 2024-05-13T15:47:23Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 17204
+- when: 2024-05-13T15:54:34Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: test
-- message: Add leave approval workflow tests
-- checksum: efffcfaf4207cbd4fdf70aaa6bd26894ef3a3efe3bd122c4f9c54520478d383e
+- kind: feat
+- message: feat: Add assignment submission flow in API gateway
+- checksum: 898793054e143557a0b2ce2de79adc4d2682e31350fc493dd49eae425ee339fb
