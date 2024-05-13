@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17197
-- when: 2024-05-13T13:02:50Z
+- commit_index: 17198
+- when: 2024-05-13T13:21:06Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add performance review cycle entities after incident review
-- checksum: c5969131f735f5e98cb4474c272cafb87225e4716313a73cfd218db6b21b74e4
+- kind: refactor
+- message: refactor: Simplify LMS progress calculation pipeline
+- checksum: 39d2ba56aa98fa89edc186b3edc0a8ecbafc9989ac4e94b3ec5f48d10599ec9f
