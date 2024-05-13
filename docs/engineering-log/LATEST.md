@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17187
-- when: 2024-05-13T06:26:11Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 17188
+- when: 2024-05-13T07:07:19Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: docs
-- message: Document LMS certificate generation rules for multi-tenant path
-- checksum: 0fe41a410af6260f106be4906ea0daba1350b46ac401760bfe462456102d75a8
+- kind: perf
+- message: perf: Add covering indexes for task board queries across packages
+- checksum: 6b2592e6c2cc2fc4b706c44e5281a1f568c1b2e1ed3b76a230f44ef81d42ab9e
