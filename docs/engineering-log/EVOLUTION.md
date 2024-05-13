@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17206 / 37897
+Progress: 17207 / 37897
 
-- `2024-05-11T16:19:38Z` — **Noah Okonkwo**: Fix exam attempt score rounding behind feature flag
 - `2024-05-11T16:36:43Z` — **Noah Okonkwo**: Add contract validation schema tests in API gateway
 - `2024-05-11T17:41:31Z` — **Diego Alvarez**: Add time entry logging API across packages
 - `2024-05-11T19:18:12Z` — **Kai Nakamura**: Cache dashboard KPI partial aggregates
@@ -44,3 +43,4 @@ Progress: 17206 / 37897
 - `2024-05-13T15:54:34Z` — **Marcus Webb**: feat: Add assignment submission flow in API gateway
 - `2024-05-13T16:04:15Z` — **Leo Petrov**: docs: Add HR leave policy configuration guide
 - `2024-05-13T16:14:40Z` — **Leo Petrov**: fix: Fix file upload MIME allowlist bypass in API gateway
+- `2024-05-13T16:22:14Z` — **Leo Petrov**: Fix WebSocket reconnect storm on mobile networks behind feature flag
