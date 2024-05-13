@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17198 / 37897
+Progress: 17199 / 37897
 
-- `2024-05-11T05:12:04Z` — **Riley Brooks**: Add skills taxonomy and employee skills across packages
 - `2024-05-11T05:26:49Z` — **Diego Alvarez**: Add learning path composition
 - `2024-05-11T10:08:21Z` — **Theo Martin**: Update React Query defaults for stale times
 - `2024-05-11T10:26:55Z` — **Marcus Webb**: Refresh seed data for demo organization
@@ -44,3 +43,4 @@ Progress: 17198 / 37897
 - `2024-05-13T12:51:11Z` — **Ava Chen**: docs: Expand roadmap for education module epics
 - `2024-05-13T13:02:50Z` — **Diego Alvarez**: feat: Add performance review cycle entities after incident review
 - `2024-05-13T13:21:06Z` — **Diego Alvarez**: refactor: Simplify LMS progress calculation pipeline
+- `2024-05-13T14:31:28Z` — **Diego Alvarez**: chore: Update React Query defaults for stale times in API gateway
