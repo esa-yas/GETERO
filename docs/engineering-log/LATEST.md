@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17191
-- when: 2024-05-13T09:40:53Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 17192
+- when: 2024-05-13T10:10:28Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
 - kind: fix
-- message: Fix pipeline stage reorder off-by-one across packages
-- checksum: 79564225c549293aeb1a87359800bd9f48fcb1b465cd2d6e13ce2167aa8d13ea
+- message: Fix WebSocket reconnect storm on mobile networks after incident review
+- checksum: 1f7f01275d75f8316dda65a218243f85c35f70cacd73830b27d9af747fac8945
