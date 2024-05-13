@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17192
-- when: 2024-05-13T10:10:28Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 17193
+- when: 2024-05-13T10:15:37Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix WebSocket reconnect storm on mobile networks after incident review
-- checksum: 1f7f01275d75f8316dda65a218243f85c35f70cacd73830b27d9af747fac8945
+- kind: test
+- message: Expand CRM customer search unit tests
+- checksum: d1baff6e68923589122610feeb9c67ffe65b2b09ce59a6bd7f582bb652904d39
