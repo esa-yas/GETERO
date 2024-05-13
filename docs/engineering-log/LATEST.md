@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17200
-- when: 2024-05-13T14:34:25Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 17201
+- when: 2024-05-13T15:20:40Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: chore
-- message: Update React Query defaults for stale times
-- checksum: 84b2bcbb14e650fc1bafbbade5e3a5195920ab8a4488dd532f9fba2b8ec19c62
+- kind: feat
+- message: feat: Add task comments and mentions with better error codes
+- checksum: 6687d8490f321b02287556b918902255b5b4e983202fef141be282b100a92e39
