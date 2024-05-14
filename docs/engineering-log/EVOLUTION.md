@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17215 / 37897
+Progress: 17216 / 37897
 
-- `2024-05-12T17:23:35Z` — **Noah Okonkwo**: Fix attendance timezone boundary in API gateway
 - `2024-05-12T18:00:16Z` — **Grace Osei**: security: Validate webhook secret length requirements in API gateway
 - `2024-05-12T20:05:34Z` — **Noah Okonkwo**: Expand CRM customer search unit tests
 - `2024-05-12T22:34:14Z` — **Elena Rossi**: Enforce tenant isolation on CRM list endpoints
@@ -44,3 +43,4 @@ Progress: 17215 / 37897
 - `2024-05-13T21:40:27Z` — **Ava Chen**: Restrict role assignment to org admins in API gateway
 - `2024-05-14T02:13:44Z` — **Ava Chen**: docs: Add HR leave policy configuration guide with better error codes
 - `2024-05-14T06:10:36Z` — **Marcus Webb**: Add project kanban move regression tests with better error codes
+- `2024-05-14T07:12:37Z` — **Theo Martin**: feat: Add opportunity amount forecasting fields
