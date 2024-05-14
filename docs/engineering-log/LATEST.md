@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17226
-- when: 2024-05-14T12:19:00Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 17227
+- when: 2024-05-14T13:41:44Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: security
-- message: Restrict role assignment to org admins
-- checksum: 8d55ffb1c6db742bf80e396fb7e312445070deed7d457f999faf9e84c9dea12f
+- kind: feat
+- message: Add employee profile linked to users in API gateway
+- checksum: a49dc28f0a945c1bc4b56fa2fa06c2827cd6a579f6c5dfa18b22c70f4697dfc9

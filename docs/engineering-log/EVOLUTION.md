@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17226 / 37897
+Progress: 17227 / 37897
 
-- `2024-05-13T06:26:11Z` — **Diego Alvarez**: Document LMS certificate generation rules for multi-tenant path
 - `2024-05-13T07:07:19Z` — **Theo Martin**: perf: Add covering indexes for task board queries across packages
 - `2024-05-13T08:43:41Z` — **Ava Chen**: refactor: Reorganize Fastify plugin registration order across packages
 - `2024-05-13T09:05:17Z` — **Leo Petrov**: perf: Batch notification inserts for burst events
@@ -44,3 +43,4 @@ Progress: 17226 / 37897
 - `2024-05-14T11:13:15Z` — **Jonah Blake**: Add deal tracking activity timeline
 - `2024-05-14T11:31:01Z` — **Ava Chen**: docs: Add HR leave policy configuration guide
 - `2024-05-14T12:19:00Z` — **Sofia Park**: Restrict role assignment to org admins
+- `2024-05-14T13:41:44Z` — **Riley Brooks**: Add employee profile linked to users in API gateway
