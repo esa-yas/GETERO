@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17213 / 37897
+Progress: 17214 / 37897
 
-- `2024-05-12T14:59:54Z` — **Priya Nair**: fix: Fix file upload MIME allowlist bypass after incident review
 - `2024-05-12T15:21:48Z` — **Priya Nair**: Add course enrollment integration coverage
 - `2024-05-12T17:23:35Z` — **Noah Okonkwo**: Fix attendance timezone boundary in API gateway
 - `2024-05-12T18:00:16Z` — **Grace Osei**: security: Validate webhook secret length requirements in API gateway
@@ -44,3 +43,4 @@ Progress: 17213 / 37897
 - `2024-05-13T19:13:50Z` — **Amira Hassan**: security: Validate webhook secret length requirements (#9211)
 - `2024-05-13T20:46:28Z` — **Kai Nakamura**: chore: Align ESLint rules across packages
 - `2024-05-13T21:40:27Z` — **Ava Chen**: Restrict role assignment to org admins in API gateway
+- `2024-05-14T02:13:44Z` — **Ava Chen**: docs: Add HR leave policy configuration guide with better error codes
