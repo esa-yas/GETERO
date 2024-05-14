@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17238
-- when: 2024-05-14T19:25:58Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 17239
+- when: 2024-05-14T20:02:37Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: refactor
-- message: Split HR module into attendance and leave services
-- checksum: 932ea1efb7d502994860c375db6d2a2e90eed78d16f86fae08726451a568fc20
+- kind: feat
+- message: feat: Add CRM customer profile model
+- checksum: 87fa2be1f68629f431665d4f483859e4e9636e04ee493f5cc316dc2029875687
