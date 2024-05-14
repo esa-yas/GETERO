@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17236
-- when: 2024-05-14T18:08:32Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 17237
+- when: 2024-05-14T19:10:43Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
 - kind: fix
-- message: Fix leave balance double-decrement behind feature flag
-- checksum: 67cedb071773e6a0dfeece9046c4c6195fb84056795a55d0dcbc046ca09a6452
+- message: fix: Fix CRM search pagination total count
+- checksum: e3e119f375e44c1e40ac87e9e503ac4ed01ef19cfa5ba248485dfb069e65a011
