@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17234
-- when: 2024-05-14T17:06:03Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 17235
+- when: 2024-05-14T17:53:13Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix task assignee unique constraint clash
-- checksum: 076e9958d95d20cfe4d6efa4d9f856ade11319b252db65074fcf501e4993bafa
+- kind: feat
+- message: Add task comments and mentions
+- checksum: 48096d322b47b273419c25a40508548c793cc059c8d7a4bc7042cb316608779b
