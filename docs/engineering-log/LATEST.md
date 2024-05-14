@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17214
-- when: 2024-05-14T02:13:44Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 17215
+- when: 2024-05-14T06:10:36Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Add HR leave policy configuration guide with better error codes
-- checksum: d5e177cbe5a75a59647351b6656684315f212d57e0d6c94c7787b7bb88e7e360
+- kind: test
+- message: Add project kanban move regression tests with better error codes
+- checksum: a2cb55261df5ca9ba7083200f99932e3760f42dc67c4bc282674ef1be3ff066d
