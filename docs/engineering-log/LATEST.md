@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17222
-- when: 2024-05-14T09:51:13Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 17223
+- when: 2024-05-14T10:53:38Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add customer communication history notes behind feature flag
-- checksum: a5d5c3a446b16ba9d6bff93b5f87cc9e62aaae3c795b433352a079deb5eb0f81
+- kind: test
+- message: test: Add integration tests for lead conversion (#9223)
+- checksum: 51ddae50df6edce444e6fc37b7668e494bbca3299d636cf35c45fd12a5e0cbd5
