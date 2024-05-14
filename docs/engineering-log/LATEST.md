@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17220
-- when: 2024-05-14T09:32:28Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 17221
+- when: 2024-05-14T09:43:05Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
 - kind: feat
-- message: Add CRM customer profile model behind feature flag
-- checksum: fdf8feb0953ff49323791ea280be04698fabc0689485d0a33bdbcc6afa1a489e
+- message: Add opportunity amount forecasting fields (#9221)
+- checksum: e675bec72e1f15ebdda12a9215b4eb3c059b886b7cd2850d4fec6f81711f5540

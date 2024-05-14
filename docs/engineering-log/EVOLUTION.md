@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17220 / 37897
+Progress: 17221 / 37897
 
-- `2024-05-12T23:00:40Z` — **Noah Okonkwo**: Fix course enrollment capacity race in API gateway
 - `2024-05-13T00:43:13Z` — **Kai Nakamura**: Fix file upload MIME allowlist bypass with better error codes
 - `2024-05-13T01:09:52Z` — **Marcus Webb**: Fix attendance timezone boundary
 - `2024-05-13T02:40:01Z` — **Marcus Webb**: test: Add contract validation schema tests
@@ -44,3 +43,4 @@ Progress: 17220 / 37897
 - `2024-05-14T08:06:09Z` — **Kai Nakamura**: Add Kanban column configuration per project (#9218)
 - `2024-05-14T08:54:54Z` — **Elena Rossi**: Fix soft-deleted customers appearing in search
 - `2024-05-14T09:32:28Z` — **Elena Rossi**: Add CRM customer profile model behind feature flag
+- `2024-05-14T09:43:05Z` — **Kai Nakamura**: Add opportunity amount forecasting fields (#9221)
