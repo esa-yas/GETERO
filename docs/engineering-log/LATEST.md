@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17219
-- when: 2024-05-14T08:54:54Z
+- commit_index: 17220
+- when: 2024-05-14T09:32:28Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix soft-deleted customers appearing in search
-- checksum: a4dc7671b7b3be74f22336c0ccb789da5949a681a45ae0f378027db40aac4eab
+- kind: feat
+- message: Add CRM customer profile model behind feature flag
+- checksum: fdf8feb0953ff49323791ea280be04698fabc0689485d0a33bdbcc6afa1a489e
