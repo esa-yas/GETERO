@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17241
-- when: 2024-05-14T20:14:07Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 17242
+- when: 2024-05-14T20:35:01Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix WebSocket reconnect storm on mobile networks after incident review
-- checksum: bdf4fdcf64fbb9fe0f15486b3951f8b183eb032853c87de242874eecfa3b5a78
+- kind: chore
+- message: Update React Query defaults for stale times
+- checksum: 64ae0d5a86deac63477c0c0daab8fcaa2c3eef9346f8b5fcc8a5b0d995e678cf
