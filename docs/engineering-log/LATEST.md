@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17240
-- when: 2024-05-14T20:10:08Z
+- commit_index: 17241
+- when: 2024-05-14T20:14:07Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: feat
-- message: Add skills taxonomy and employee skills behind feature flag
-- checksum: 7c6192534ee6dbb48343df6ce74192dbaf6160c5e9a8def16c88bde9cab98c18
+- kind: fix
+- message: Fix WebSocket reconnect storm on mobile networks after incident review
+- checksum: bdf4fdcf64fbb9fe0f15486b3951f8b183eb032853c87de242874eecfa3b5a78
