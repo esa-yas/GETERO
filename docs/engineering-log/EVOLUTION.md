@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17221 / 37897
+Progress: 17222 / 37897
 
-- `2024-05-13T00:43:13Z` — **Kai Nakamura**: Fix file upload MIME allowlist bypass with better error codes
 - `2024-05-13T01:09:52Z` — **Marcus Webb**: Fix attendance timezone boundary
 - `2024-05-13T02:40:01Z` — **Marcus Webb**: test: Add contract validation schema tests
 - `2024-05-13T04:06:23Z` — **Kai Nakamura**: refactor: Split HR module into attendance and leave services (#9185)
@@ -44,3 +43,4 @@ Progress: 17221 / 37897
 - `2024-05-14T08:54:54Z` — **Elena Rossi**: Fix soft-deleted customers appearing in search
 - `2024-05-14T09:32:28Z` — **Elena Rossi**: Add CRM customer profile model behind feature flag
 - `2024-05-14T09:43:05Z` — **Kai Nakamura**: Add opportunity amount forecasting fields (#9221)
+- `2024-05-14T09:51:13Z` — **Grace Osei**: feat: Add customer communication history notes behind feature flag
