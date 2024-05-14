@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17242 / 37897
+Progress: 17243 / 37897
 
-- `2024-05-13T15:47:23Z` — **Diego Alvarez**: Add leave approval workflow tests
 - `2024-05-13T15:54:34Z` — **Marcus Webb**: feat: Add assignment submission flow in API gateway
 - `2024-05-13T16:04:15Z` — **Leo Petrov**: docs: Add HR leave policy configuration guide
 - `2024-05-13T16:14:40Z` — **Leo Petrov**: fix: Fix file upload MIME allowlist bypass in API gateway
@@ -44,3 +43,4 @@ Progress: 17242 / 37897
 - `2024-05-14T20:10:08Z` — **Diego Alvarez**: Add skills taxonomy and employee skills behind feature flag
 - `2024-05-14T20:14:07Z` — **Diego Alvarez**: Fix WebSocket reconnect storm on mobile networks after incident review
 - `2024-05-14T20:35:01Z` — **Noah Okonkwo**: Update React Query defaults for stale times
+- `2024-05-14T21:14:19Z` — **Hannah Lind**: feat: Add milestone tracking for projects in API gateway
