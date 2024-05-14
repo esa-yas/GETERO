@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17225
-- when: 2024-05-14T11:31:01Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 17226
+- when: 2024-05-14T12:19:00Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Add HR leave policy configuration guide
-- checksum: d60efa1d9715e45f7a6485272913b07b0a25a9233df4009222c13db577ae6ddb
+- kind: security
+- message: Restrict role assignment to org admins
+- checksum: 8d55ffb1c6db742bf80e396fb7e312445070deed7d457f999faf9e84c9dea12f
