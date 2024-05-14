@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17218
-- when: 2024-05-14T08:06:09Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 17219
+- when: 2024-05-14T08:54:54Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: feat
-- message: Add Kanban column configuration per project (#9218)
-- checksum: e8c80d226c03f739010031d6b3a85443888281b44897e30840b99cfe05e91670
+- kind: fix
+- message: Fix soft-deleted customers appearing in search
+- checksum: a4dc7671b7b3be74f22336c0ccb789da5949a681a45ae0f378027db40aac4eab

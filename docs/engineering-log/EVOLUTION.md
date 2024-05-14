@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17218 / 37897
+Progress: 17219 / 37897
 
-- `2024-05-12T22:34:14Z` — **Elena Rossi**: Enforce tenant isolation on CRM list endpoints
 - `2024-05-12T22:56:01Z` — **Leo Petrov**: Extract project permission checks shared helper
 - `2024-05-12T23:00:40Z` — **Noah Okonkwo**: Fix course enrollment capacity race in API gateway
 - `2024-05-13T00:43:13Z` — **Kai Nakamura**: Fix file upload MIME allowlist bypass with better error codes
@@ -44,3 +43,4 @@ Progress: 17218 / 37897
 - `2024-05-14T07:12:37Z` — **Theo Martin**: feat: Add opportunity amount forecasting fields
 - `2024-05-14T08:03:33Z` — **Kai Nakamura**: Add employment contract storage model
 - `2024-05-14T08:06:09Z` — **Kai Nakamura**: Add Kanban column configuration per project (#9218)
+- `2024-05-14T08:54:54Z` — **Elena Rossi**: Fix soft-deleted customers appearing in search
