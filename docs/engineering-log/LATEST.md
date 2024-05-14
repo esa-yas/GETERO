@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17217
-- when: 2024-05-14T08:03:33Z
+- commit_index: 17218
+- when: 2024-05-14T08:06:09Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
 - kind: feat
-- message: Add employment contract storage model
-- checksum: ce6aee7a5cf15a13d66b68c232159bfdb829cfc3a12e40bf8497a2235a006f49
+- message: Add Kanban column configuration per project (#9218)
+- checksum: e8c80d226c03f739010031d6b3a85443888281b44897e30840b99cfe05e91670
