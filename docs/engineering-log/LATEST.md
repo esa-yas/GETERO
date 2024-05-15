@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17267
-- when: 2024-05-15T17:03:46Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 17268
+- when: 2024-05-15T17:13:04Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
 - kind: feat
-- message: Add opportunity amount forecasting fields across packages
-- checksum: 12594274a1ef078eae6ec1d6039bc6048ff860f17615a6ed697622c7fa676cd2
+- message: feat: Add opportunity amount forecasting fields across packages
+- checksum: a17ece26f33f5e246a3cc8ab3ea203188ea2d257f80504e5945d93ad203fd298
