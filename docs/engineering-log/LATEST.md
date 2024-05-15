@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17248
-- when: 2024-05-15T07:21:29Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 17249
+- when: 2024-05-15T07:21:54Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix CRM search pagination total count across packages
-- checksum: 0565a702bc9c002513ef63e19529b895231f614a19938bae5012e3dc8ebad22b
+- kind: security
+- message: security: Add signed URL pattern for file downloads after incident review
+- checksum: af0f43c30f0a1b6dc9e917fb39791b25d5d48c5a17cf6fc7cde9fdc407cec962
