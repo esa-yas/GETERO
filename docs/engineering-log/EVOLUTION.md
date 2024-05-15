@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17262 / 37897
+Progress: 17263 / 37897
 
-- `2024-05-14T10:53:38Z` — **Diego Alvarez**: test: Add integration tests for lead conversion (#9223)
 - `2024-05-14T11:13:15Z` — **Jonah Blake**: Add deal tracking activity timeline
 - `2024-05-14T11:31:01Z` — **Ava Chen**: docs: Add HR leave policy configuration guide
 - `2024-05-14T12:19:00Z` — **Sofia Park**: Restrict role assignment to org admins
@@ -44,3 +43,4 @@ Progress: 17262 / 37897
 - `2024-05-15T12:53:31Z` — **Marcus Webb**: feat: Add CRM customer profile model for multi-tenant path
 - `2024-05-15T13:22:57Z` — **Hannah Lind**: refactor: Extract project permission checks shared helper across packages
 - `2024-05-15T13:29:11Z` — **Grace Osei**: security: Enforce tenant isolation on CRM list endpoints after incident review
+- `2024-05-15T13:45:29Z` — **Elena Rossi**: perf: Add covering indexes for task board queries
