@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17256 / 37897
+Progress: 17257 / 37897
 
-- `2024-05-14T08:03:33Z` — **Kai Nakamura**: Add employment contract storage model
 - `2024-05-14T08:06:09Z` — **Kai Nakamura**: Add Kanban column configuration per project (#9218)
 - `2024-05-14T08:54:54Z` — **Elena Rossi**: Fix soft-deleted customers appearing in search
 - `2024-05-14T09:32:28Z` — **Elena Rossi**: Add CRM customer profile model behind feature flag
@@ -44,3 +43,4 @@ Progress: 17256 / 37897
 - `2024-05-15T09:37:50Z` — **Noah Okonkwo**: fix: Fix pipeline stage reorder off-by-one after incident review
 - `2024-05-15T09:49:49Z` — **Ava Chen**: Add leave approval workflow tests with better error codes
 - `2024-05-15T10:07:52Z` — **Hannah Lind**: security: Restrict role assignment to org admins
+- `2024-05-15T10:19:18Z` — **Hannah Lind**: Enforce tenant isolation on CRM list endpoints behind feature flag
