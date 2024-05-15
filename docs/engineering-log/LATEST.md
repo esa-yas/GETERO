@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17264
-- when: 2024-05-15T14:41:42Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 17265
+- when: 2024-05-15T15:07:32Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: feat
-- message: Add learning path composition
-- checksum: b45a574522fd4e05b3c1005e2047b356ef72866747cdb8fea53df72bd4ae60f1
+- kind: refactor
+- message: Split HR module into attendance and leave services
+- checksum: 5621dfdc989948b70623743d49a918bb48b508f096b5230faa70f8136685fa3f

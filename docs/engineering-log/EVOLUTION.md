@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17264 / 37897
+Progress: 17265 / 37897
 
-- `2024-05-14T11:31:01Z` — **Ava Chen**: docs: Add HR leave policy configuration guide
 - `2024-05-14T12:19:00Z` — **Sofia Park**: Restrict role assignment to org admins
 - `2024-05-14T13:41:44Z` — **Riley Brooks**: Add employee profile linked to users in API gateway
 - `2024-05-14T13:50:08Z` — **Riley Brooks**: Bump Fastify and security-related plugins
@@ -44,3 +43,4 @@ Progress: 17264 / 37897
 - `2024-05-15T13:29:11Z` — **Grace Osei**: security: Enforce tenant isolation on CRM list endpoints after incident review
 - `2024-05-15T13:45:29Z` — **Elena Rossi**: perf: Add covering indexes for task board queries
 - `2024-05-15T14:41:42Z` — **Elena Rossi**: Add learning path composition
+- `2024-05-15T15:07:32Z` — **Hannah Lind**: Split HR module into attendance and leave services
