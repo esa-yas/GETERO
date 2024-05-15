@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17255 / 37897
+Progress: 17256 / 37897
 
-- `2024-05-14T07:12:37Z` — **Theo Martin**: feat: Add opportunity amount forecasting fields
 - `2024-05-14T08:03:33Z` — **Kai Nakamura**: Add employment contract storage model
 - `2024-05-14T08:06:09Z` — **Kai Nakamura**: Add Kanban column configuration per project (#9218)
 - `2024-05-14T08:54:54Z` — **Elena Rossi**: Fix soft-deleted customers appearing in search
@@ -44,3 +43,4 @@ Progress: 17255 / 37897
 - `2024-05-15T09:11:17Z` — **Diego Alvarez**: Batch notification inserts for burst events
 - `2024-05-15T09:37:50Z` — **Noah Okonkwo**: fix: Fix pipeline stage reorder off-by-one after incident review
 - `2024-05-15T09:49:49Z` — **Ava Chen**: Add leave approval workflow tests with better error codes
+- `2024-05-15T10:07:52Z` — **Hannah Lind**: security: Restrict role assignment to org admins
