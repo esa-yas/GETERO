@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17265 / 37897
+Progress: 17266 / 37897
 
-- `2024-05-14T12:19:00Z` — **Sofia Park**: Restrict role assignment to org admins
 - `2024-05-14T13:41:44Z` — **Riley Brooks**: Add employee profile linked to users in API gateway
 - `2024-05-14T13:50:08Z` — **Riley Brooks**: Bump Fastify and security-related plugins
 - `2024-05-14T14:43:51Z` — **Jonah Blake**: feat: Add certificate issuance records
@@ -44,3 +43,4 @@ Progress: 17265 / 37897
 - `2024-05-15T13:45:29Z` — **Elena Rossi**: perf: Add covering indexes for task board queries
 - `2024-05-15T14:41:42Z` — **Elena Rossi**: Add learning path composition
 - `2024-05-15T15:07:32Z` — **Hannah Lind**: Split HR module into attendance and leave services
+- `2024-05-15T16:25:21Z` — **Diego Alvarez**: feat: Add instructor dashboard aggregate queries for multi-tenant path

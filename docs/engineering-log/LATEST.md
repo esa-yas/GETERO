@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17265
-- when: 2024-05-15T15:07:32Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 17266
+- when: 2024-05-15T16:25:21Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: refactor
-- message: Split HR module into attendance and leave services
-- checksum: 5621dfdc989948b70623743d49a918bb48b508f096b5230faa70f8136685fa3f
+- kind: feat
+- message: feat: Add instructor dashboard aggregate queries for multi-tenant path
+- checksum: 5c42e4f32b56090b033dd9d75e00c3a0da0480420f242921589c60e4add4e5e1
