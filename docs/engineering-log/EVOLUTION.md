@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17272 / 37897
+Progress: 17273 / 37897
 
-- `2024-05-14T16:45:00Z` — **Elena Rossi**: feat: Add task comments and mentions
 - `2024-05-14T17:06:03Z` — **Marcus Webb**: fix: Fix task assignee unique constraint clash
 - `2024-05-14T17:53:13Z` — **Grace Osei**: Add task comments and mentions
 - `2024-05-14T18:08:32Z` — **Elena Rossi**: Fix leave balance double-decrement behind feature flag
@@ -44,3 +43,4 @@ Progress: 17272 / 37897
 - `2024-05-15T18:21:10Z` — **Priya Nair**: Add signed URL pattern for file downloads
 - `2024-05-15T18:47:31Z` — **Hannah Lind**: chore: Refresh seed data for demo organization behind feature flag
 - `2024-05-15T18:48:53Z` — **Hannah Lind**: Add skills taxonomy and employee skills in API gateway
+- `2024-05-15T18:58:53Z` — **Ava Chen**: fix: Fix file upload MIME allowlist bypass across packages
