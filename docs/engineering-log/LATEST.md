@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17252
-- when: 2024-05-15T08:50:30Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 17253
+- when: 2024-05-15T09:11:17Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix pipeline stage reorder off-by-one
-- checksum: 0f601f1bd5140cc39dcc0741eb0ca8e4734ddb7cfe9ac98cd8c152d748a22bdd
+- kind: perf
+- message: Batch notification inserts for burst events
+- checksum: 5a8127f5014910d2222c6bd3cfbab3c3b99ed4240f76f3fc05159eb00b03f149

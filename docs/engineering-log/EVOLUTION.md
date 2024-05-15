@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17252 / 37897
+Progress: 17253 / 37897
 
-- `2024-05-13T21:40:27Z` — **Ava Chen**: Restrict role assignment to org admins in API gateway
 - `2024-05-14T02:13:44Z` — **Ava Chen**: docs: Add HR leave policy configuration guide with better error codes
 - `2024-05-14T06:10:36Z` — **Marcus Webb**: Add project kanban move regression tests with better error codes
 - `2024-05-14T07:12:37Z` — **Theo Martin**: feat: Add opportunity amount forecasting fields
@@ -44,3 +43,4 @@ Progress: 17252 / 37897
 - `2024-05-15T08:13:21Z` — **Grace Osei**: Fix CRM search pagination total count in API gateway
 - `2024-05-15T08:42:08Z` — **Marcus Webb**: Fix pipeline stage reorder off-by-one
 - `2024-05-15T08:50:30Z` — **Hannah Lind**: Fix pipeline stage reorder off-by-one
+- `2024-05-15T09:11:17Z` — **Diego Alvarez**: Batch notification inserts for burst events
