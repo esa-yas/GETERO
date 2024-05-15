@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17246
-- when: 2024-05-15T01:07:23Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 17247
+- when: 2024-05-15T06:50:00Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: security
-- message: security: Restrict role assignment to org admins
-- checksum: 2dc3d753592b712ad469fa172b641c78e05af9a0ff468b01235359d608c20a1a
+- kind: feat
+- message: Add CRM customer profile model in API gateway
+- checksum: 53da6494a957ecdfb512e5925d192a24613a33064adf5b93d706d5c3e4e5fa9c

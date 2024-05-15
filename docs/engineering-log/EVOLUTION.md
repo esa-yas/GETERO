@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17246 / 37897
+Progress: 17247 / 37897
 
-- `2024-05-13T16:22:14Z` — **Leo Petrov**: Fix WebSocket reconnect storm on mobile networks behind feature flag
 - `2024-05-13T18:37:05Z` — **Leo Petrov**: chore: Refresh seed data for demo organization (#9208)
 - `2024-05-13T18:47:27Z` — **Leo Petrov**: perf: Cache dashboard KPI partial aggregates for multi-tenant path
 - `2024-05-13T18:52:23Z` — **Leo Petrov**: docs: Expand roadmap for education module epics
@@ -44,3 +43,4 @@ Progress: 17246 / 37897
 - `2024-05-14T21:42:03Z` — **Hannah Lind**: feat: Add employment contract storage model after incident review
 - `2024-05-14T22:23:14Z` — **Priya Nair**: Normalize list DTO mappers across modules
 - `2024-05-15T01:07:23Z` — **Grace Osei**: security: Restrict role assignment to org admins
+- `2024-05-15T06:50:00Z` — **Theo Martin**: Add CRM customer profile model in API gateway
