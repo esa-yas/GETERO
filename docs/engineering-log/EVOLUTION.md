@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17245 / 37897
+Progress: 17246 / 37897
 
-- `2024-05-13T16:14:40Z` — **Leo Petrov**: fix: Fix file upload MIME allowlist bypass in API gateway
 - `2024-05-13T16:22:14Z` — **Leo Petrov**: Fix WebSocket reconnect storm on mobile networks behind feature flag
 - `2024-05-13T18:37:05Z` — **Leo Petrov**: chore: Refresh seed data for demo organization (#9208)
 - `2024-05-13T18:47:27Z` — **Leo Petrov**: perf: Cache dashboard KPI partial aggregates for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 17245 / 37897
 - `2024-05-14T21:14:19Z` — **Hannah Lind**: feat: Add milestone tracking for projects in API gateway
 - `2024-05-14T21:42:03Z` — **Hannah Lind**: feat: Add employment contract storage model after incident review
 - `2024-05-14T22:23:14Z` — **Priya Nair**: Normalize list DTO mappers across modules
+- `2024-05-15T01:07:23Z` — **Grace Osei**: security: Restrict role assignment to org admins
