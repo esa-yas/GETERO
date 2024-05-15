@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17254
-- when: 2024-05-15T09:37:50Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 17255
+- when: 2024-05-15T09:49:49Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix pipeline stage reorder off-by-one after incident review
-- checksum: 465afec7298e695419cc2e00d99418f06d2a4b02d0bda06dc07cb509b77af64c
+- kind: test
+- message: Add leave approval workflow tests with better error codes
+- checksum: e8309bdc4e7e02a46589ca705e9fb55f7b88b7c3ef7f954f1f587170b5c4f4c0
