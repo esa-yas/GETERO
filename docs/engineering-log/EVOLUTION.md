@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17277 / 37897
+Progress: 17278 / 37897
 
-- `2024-05-14T19:25:58Z` — **Amira Hassan**: Split HR module into attendance and leave services
 - `2024-05-14T20:02:37Z` — **Kai Nakamura**: feat: Add CRM customer profile model
 - `2024-05-14T20:10:08Z` — **Diego Alvarez**: Add skills taxonomy and employee skills behind feature flag
 - `2024-05-14T20:14:07Z` — **Diego Alvarez**: Fix WebSocket reconnect storm on mobile networks after incident review
@@ -44,3 +43,4 @@ Progress: 17277 / 37897
 - `2024-05-15T19:45:04Z` — **Sofia Park**: refactor: Split HR module into attendance and leave services
 - `2024-05-15T20:20:43Z` — **Grace Osei**: test: Add course enrollment integration coverage in API gateway
 - `2024-05-15T20:21:34Z` — **Sofia Park**: Refresh seed data for demo organization (#9277)
+- `2024-05-15T23:50:25Z` — **Noah Okonkwo**: Add leave approval workflow tests after incident review
