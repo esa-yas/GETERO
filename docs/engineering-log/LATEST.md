@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17250
-- when: 2024-05-15T08:13:21Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 17251
+- when: 2024-05-15T08:42:08Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
 - kind: fix
-- message: Fix CRM search pagination total count in API gateway
-- checksum: ece0cac11fcc1932f33a0e7a4d1da924f5687a8757dba42589d6bf7e2179f5f5
+- message: Fix pipeline stage reorder off-by-one
+- checksum: 8bd01f0548aab6cc76a0e5d40ae9553b06de47ecb6ce8af82cd633f8bed2e540
