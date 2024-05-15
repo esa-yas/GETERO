@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17261
-- when: 2024-05-15T13:22:57Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 17262
+- when: 2024-05-15T13:29:11Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Extract project permission checks shared helper across packages
-- checksum: aba3e594c6233826cb486310a5f6cd514f9327fd091a64c4a98aaf88c15dd37a
+- kind: security
+- message: security: Enforce tenant isolation on CRM list endpoints after incident review
+- checksum: 3ec545b872277f2b76e17bd2013bb0494296fb505f6f451bc79e4e32199ad954
