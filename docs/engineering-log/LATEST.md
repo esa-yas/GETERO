@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17276
-- when: 2024-05-15T20:20:43Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 17277
+- when: 2024-05-15T20:21:34Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add course enrollment integration coverage in API gateway
-- checksum: 68e901acbfbbdf4d499ccb99a858539a4744ecd1cd9a0e763fd76c9174b6a69f
+- kind: chore
+- message: Refresh seed data for demo organization (#9277)
+- checksum: defcdd6cf3b230c15dd0d85868bec9e87f7703362b28e0ea6a73a9d2e1819df6
