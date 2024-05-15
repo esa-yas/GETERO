@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17258
-- when: 2024-05-15T10:35:39Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 17259
+- when: 2024-05-15T12:53:30Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Bump Fastify and security-related plugins
-- checksum: 53872c1a9cbbfb3f83a94446e6fc309845c4bf9687c2a7cab24c989197c54d5b
+- kind: perf
+- message: Improve database indexing strategy for CRM behind feature flag
+- checksum: 856f743fdef997499e3b58f7a8ea10898532517fb8187d0b586ffc3b2ad5e539

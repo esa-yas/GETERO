@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17258 / 37897
+Progress: 17259 / 37897
 
-- `2024-05-14T08:54:54Z` — **Elena Rossi**: Fix soft-deleted customers appearing in search
 - `2024-05-14T09:32:28Z` — **Elena Rossi**: Add CRM customer profile model behind feature flag
 - `2024-05-14T09:43:05Z` — **Kai Nakamura**: Add opportunity amount forecasting fields (#9221)
 - `2024-05-14T09:51:13Z` — **Grace Osei**: feat: Add customer communication history notes behind feature flag
@@ -44,3 +43,4 @@ Progress: 17258 / 37897
 - `2024-05-15T10:07:52Z` — **Hannah Lind**: security: Restrict role assignment to org admins
 - `2024-05-15T10:19:18Z` — **Hannah Lind**: Enforce tenant isolation on CRM list endpoints behind feature flag
 - `2024-05-15T10:35:39Z` — **Leo Petrov**: chore: Bump Fastify and security-related plugins
+- `2024-05-15T12:53:30Z` — **Sofia Park**: Improve database indexing strategy for CRM behind feature flag
