@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17274 / 37897
+Progress: 17275 / 37897
 
-- `2024-05-14T17:53:13Z` — **Grace Osei**: Add task comments and mentions
 - `2024-05-14T18:08:32Z` — **Elena Rossi**: Fix leave balance double-decrement behind feature flag
 - `2024-05-14T19:10:43Z` — **Noah Okonkwo**: fix: Fix CRM search pagination total count
 - `2024-05-14T19:25:58Z` — **Amira Hassan**: Split HR module into attendance and leave services
@@ -44,3 +43,4 @@ Progress: 17274 / 37897
 - `2024-05-15T18:48:53Z` — **Hannah Lind**: Add skills taxonomy and employee skills in API gateway
 - `2024-05-15T18:58:53Z` — **Ava Chen**: fix: Fix file upload MIME allowlist bypass across packages
 - `2024-05-15T19:43:29Z` — **Marcus Webb**: security: Add signed URL pattern for file downloads
+- `2024-05-15T19:45:04Z` — **Sofia Park**: refactor: Split HR module into attendance and leave services
