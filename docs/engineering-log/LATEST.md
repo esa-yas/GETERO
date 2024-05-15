@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17257
-- when: 2024-05-15T10:19:18Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 17258
+- when: 2024-05-15T10:35:39Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: security
-- message: Enforce tenant isolation on CRM list endpoints behind feature flag
-- checksum: 02c1775b87c6292228be237c499be5787904b87c5b947279a51530376b6d88ae
+- kind: chore
+- message: chore: Bump Fastify and security-related plugins
+- checksum: 53872c1a9cbbfb3f83a94446e6fc309845c4bf9687c2a7cab24c989197c54d5b
