@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17289
-- when: 2024-05-16T12:23:39Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 17290
+- when: 2024-05-16T12:35:03Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix attendance timezone boundary
-- checksum: 519c1b6a2bdad0baa6e4d1a7dc2d450b969363da5225611dbc9f4b6afbfeee1d
+- kind: chore
+- message: chore: Refresh seed data for demo organization
+- checksum: 94081146ef609745899ae69da53bdcd6f0102fd8db047209483f9b754e971169
