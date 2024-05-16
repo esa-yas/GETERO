@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17296
-- when: 2024-05-16T15:58:10Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 17297
+- when: 2024-05-16T16:29:27Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Document LMS certificate generation rules across packages
-- checksum: 17312507b885621d0854e879326884e73c1100d965976d48e6c1c71e40f678b1
+- kind: feat
+- message: Add leave request approval workflow in API gateway
+- checksum: bc08bdf16ac925e6396a8a5ddb388702722c76ffb626f18f5c773576419eae42
