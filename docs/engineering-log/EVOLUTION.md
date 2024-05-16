@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17292 / 37897
+Progress: 17293 / 37897
 
-- `2024-05-15T09:11:17Z` — **Diego Alvarez**: Batch notification inserts for burst events
 - `2024-05-15T09:37:50Z` — **Noah Okonkwo**: fix: Fix pipeline stage reorder off-by-one after incident review
 - `2024-05-15T09:49:49Z` — **Ava Chen**: Add leave approval workflow tests with better error codes
 - `2024-05-15T10:07:52Z` — **Hannah Lind**: security: Restrict role assignment to org admins
@@ -44,3 +43,4 @@ Progress: 17292 / 37897
 - `2024-05-16T12:35:03Z` — **Priya Nair**: chore: Refresh seed data for demo organization
 - `2024-05-16T12:44:42Z` — **Priya Nair**: feat: Add task comments and mentions after incident review
 - `2024-05-16T13:04:38Z` — **Amira Hassan**: Simplify LMS progress calculation pipeline for multi-tenant path
+- `2024-05-16T14:31:38Z` — **Amira Hassan**: fix: Fix sprint date validation when overlapping (#9293)
