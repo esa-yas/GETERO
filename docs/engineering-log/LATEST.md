@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17284
-- when: 2024-05-16T11:05:07Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 17285
+- when: 2024-05-16T11:09:57Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: feat
-- message: Add attendance clock-in/out endpoints
-- checksum: 57abc252c8ec7f76fccb0b763ab5cd3d74e0db3a9e4b95276097036b5f045efd
+- kind: chore
+- message: chore: Refresh seed data for demo organization
+- checksum: 598946a3b8002a4dd59d6c7cead9f1eb5debb4fc89caf4fd9d9abf74b60425c5
