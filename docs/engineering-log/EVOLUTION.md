@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17279 / 37897
+Progress: 17280 / 37897
 
-- `2024-05-14T20:10:08Z` — **Diego Alvarez**: Add skills taxonomy and employee skills behind feature flag
 - `2024-05-14T20:14:07Z` — **Diego Alvarez**: Fix WebSocket reconnect storm on mobile networks after incident review
 - `2024-05-14T20:35:01Z` — **Noah Okonkwo**: Update React Query defaults for stale times
 - `2024-05-14T21:14:19Z` — **Hannah Lind**: feat: Add milestone tracking for projects in API gateway
@@ -44,3 +43,4 @@ Progress: 17279 / 37897
 - `2024-05-15T20:21:34Z` — **Sofia Park**: Refresh seed data for demo organization (#9277)
 - `2024-05-15T23:50:25Z` — **Noah Okonkwo**: Add leave approval workflow tests after incident review
 - `2024-05-16T02:46:00Z` — **Marcus Webb**: Add performance review cycle entities
+- `2024-05-16T07:16:43Z` — **Priya Nair**: Add covering indexes for task board queries
