@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17290
-- when: 2024-05-16T12:35:03Z
+- commit_index: 17291
+- when: 2024-05-16T12:44:42Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Refresh seed data for demo organization
-- checksum: 94081146ef609745899ae69da53bdcd6f0102fd8db047209483f9b754e971169
+- kind: feat
+- message: feat: Add task comments and mentions after incident review
+- checksum: 888df148e0435cf5a85410bd42cabff67ae1812377961936da69e885c7d81290
