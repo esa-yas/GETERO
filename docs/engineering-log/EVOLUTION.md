@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17299 / 37897
+Progress: 17300 / 37897
 
-- `2024-05-15T12:53:31Z` — **Marcus Webb**: feat: Add CRM customer profile model for multi-tenant path
 - `2024-05-15T13:22:57Z` — **Hannah Lind**: refactor: Extract project permission checks shared helper across packages
 - `2024-05-15T13:29:11Z` — **Grace Osei**: security: Enforce tenant isolation on CRM list endpoints after incident review
 - `2024-05-15T13:45:29Z` — **Elena Rossi**: perf: Add covering indexes for task board queries
@@ -44,3 +43,4 @@ Progress: 17299 / 37897
 - `2024-05-16T16:29:27Z` — **Priya Nair**: Add leave request approval workflow in API gateway
 - `2024-05-16T16:48:54Z` — **Sofia Park**: refactor: Split HR module into attendance and leave services
 - `2024-05-16T16:58:42Z` — **Sofia Park**: Validate webhook secret length requirements in API gateway
+- `2024-05-16T17:52:04Z` — **Sofia Park**: docs: Document CRM pipeline stage contracts across packages
