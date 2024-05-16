@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17302
-- when: 2024-05-16T18:19:31Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 17303
+- when: 2024-05-16T18:21:27Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add contract validation schema tests
-- checksum: 6160500276338c6261da0004e8df4ee4439ddfc690260851a5517fb47c064418
+- kind: security
+- message: Restrict role assignment to org admins after incident review
+- checksum: bd7714ee3ddad28a71333087c2186b592cf3bb3f58d2f70d86559ea1fd8c5bb5
