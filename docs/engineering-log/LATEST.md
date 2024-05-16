@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17307
-- when: 2024-05-16T19:35:26Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 17308
+- when: 2024-05-16T19:51:17Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: feat
-- message: Add exam and question bank models
-- checksum: c26db0d054a38ce7af91c9a29efccd437882567cacbec6fdfcce05961d28d718
+- kind: perf
+- message: perf: Improve database indexing strategy for CRM
+- checksum: 20dff7e2ed5a01837edc7165cecb9db95f55b54afaa510e5d3ab39da34d38cc0
