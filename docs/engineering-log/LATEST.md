@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17297
-- when: 2024-05-16T16:29:27Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 17298
+- when: 2024-05-16T16:48:54Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: feat
-- message: Add leave request approval workflow in API gateway
-- checksum: bc08bdf16ac925e6396a8a5ddb388702722c76ffb626f18f5c773576419eae42
+- kind: refactor
+- message: refactor: Split HR module into attendance and leave services
+- checksum: 63844fef2731f8c967b4027f297438f88f083ca7b7a78c7aed08084816ff2900
