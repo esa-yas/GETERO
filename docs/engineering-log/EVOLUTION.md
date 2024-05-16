@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17303 / 37897
+Progress: 17304 / 37897
 
-- `2024-05-15T14:41:42Z` — **Elena Rossi**: Add learning path composition
 - `2024-05-15T15:07:32Z` — **Hannah Lind**: Split HR module into attendance and leave services
 - `2024-05-15T16:25:21Z` — **Diego Alvarez**: feat: Add instructor dashboard aggregate queries for multi-tenant path
 - `2024-05-15T17:03:46Z` — **Diego Alvarez**: Add opportunity amount forecasting fields across packages
@@ -44,3 +43,4 @@ Progress: 17303 / 37897
 - `2024-05-16T18:07:33Z` — **Sofia Park**: Enforce tenant isolation on CRM list endpoints in API gateway
 - `2024-05-16T18:19:31Z` — **Jonah Blake**: test: Add contract validation schema tests
 - `2024-05-16T18:21:27Z` — **Amira Hassan**: Restrict role assignment to org admins after incident review
+- `2024-05-16T18:29:57Z` — **Noah Okonkwo**: feat: Add sprint planning entities

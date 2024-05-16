@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17303
-- when: 2024-05-16T18:21:27Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 17304
+- when: 2024-05-16T18:29:57Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: security
-- message: Restrict role assignment to org admins after incident review
-- checksum: bd7714ee3ddad28a71333087c2186b592cf3bb3f58d2f70d86559ea1fd8c5bb5
+- kind: feat
+- message: feat: Add sprint planning entities
+- checksum: 3e96d88edbb63da2e1f6bde49b8b8f1505a958d54bdfa73dcde8727a69aa41ec
