@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17294
-- when: 2024-05-16T15:23:52Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 17295
+- when: 2024-05-16T15:51:12Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: docs
-- message: Document LMS certificate generation rules
-- checksum: 37131427811510562587e6d336ff4e848bdd10f3c255ff1ba6ccdddf35ac4fea
+- kind: feat
+- message: feat: Add assignment submission flow
+- checksum: 3e1a3afe66e2e9fe9505061458bf8e34d33fa66c2f70c6b868d054dc99fcdcab
