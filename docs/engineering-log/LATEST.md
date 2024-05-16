@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17309
-- when: 2024-05-16T20:11:32Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 17310
+- when: 2024-05-16T21:31:50Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix CRM search pagination total count (#9309)
-- checksum: f96636ff932c34d1163270e5a17638a1bd28528fedc792d024ff5d6e5738f4d3
+- kind: feat
+- message: Add milestone tracking for projects
+- checksum: f03b43282d9b306ef2c8cf611cac2493d1f4401b7fb07e52120315a9b6bdf615
