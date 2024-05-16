@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17306 / 37897
+Progress: 17307 / 37897
 
-- `2024-05-15T17:03:46Z` — **Diego Alvarez**: Add opportunity amount forecasting fields across packages
 - `2024-05-15T17:13:04Z` — **Elena Rossi**: feat: Add opportunity amount forecasting fields across packages
 - `2024-05-15T17:51:47Z` — **Marcus Webb**: feat: Add notification center scaffolding after incident review
 - `2024-05-15T18:21:10Z` — **Priya Nair**: Add signed URL pattern for file downloads
@@ -44,3 +43,4 @@ Progress: 17306 / 37897
 - `2024-05-16T18:29:57Z` — **Noah Okonkwo**: feat: Add sprint planning entities
 - `2024-05-16T18:49:00Z` — **Kai Nakamura**: Reorganize Fastify plugin registration order for multi-tenant path
 - `2024-05-16T19:08:10Z` — **Kai Nakamura**: Reorganize Fastify plugin registration order with better error codes
+- `2024-05-16T19:35:26Z` — **Diego Alvarez**: Add exam and question bank models
