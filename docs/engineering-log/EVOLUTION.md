@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17298 / 37897
+Progress: 17299 / 37897
 
-- `2024-05-15T12:53:30Z` — **Sofia Park**: Improve database indexing strategy for CRM behind feature flag
 - `2024-05-15T12:53:31Z` — **Marcus Webb**: feat: Add CRM customer profile model for multi-tenant path
 - `2024-05-15T13:22:57Z` — **Hannah Lind**: refactor: Extract project permission checks shared helper across packages
 - `2024-05-15T13:29:11Z` — **Grace Osei**: security: Enforce tenant isolation on CRM list endpoints after incident review
@@ -44,3 +43,4 @@ Progress: 17298 / 37897
 - `2024-05-16T15:58:10Z` — **Kai Nakamura**: docs: Document LMS certificate generation rules across packages
 - `2024-05-16T16:29:27Z` — **Priya Nair**: Add leave request approval workflow in API gateway
 - `2024-05-16T16:48:54Z` — **Sofia Park**: refactor: Split HR module into attendance and leave services
+- `2024-05-16T16:58:42Z` — **Sofia Park**: Validate webhook secret length requirements in API gateway
