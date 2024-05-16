@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17300
-- when: 2024-05-16T17:52:04Z
+- commit_index: 17301
+- when: 2024-05-16T18:07:33Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Document CRM pipeline stage contracts across packages
-- checksum: 60338a058ad4b00c0b1b2c2a4b5f1e8b231d58f653fee5e1a7605aa5805fb182
+- kind: security
+- message: Enforce tenant isolation on CRM list endpoints in API gateway
+- checksum: 4cd0716aa26d5df4a0adcc788441ff79feb489d391dc5a6ede264257f580f4ad
