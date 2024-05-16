@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17295 / 37897
+Progress: 17296 / 37897
 
-- `2024-05-15T10:07:52Z` — **Hannah Lind**: security: Restrict role assignment to org admins
 - `2024-05-15T10:19:18Z` — **Hannah Lind**: Enforce tenant isolation on CRM list endpoints behind feature flag
 - `2024-05-15T10:35:39Z` — **Leo Petrov**: chore: Bump Fastify and security-related plugins
 - `2024-05-15T12:53:30Z` — **Sofia Park**: Improve database indexing strategy for CRM behind feature flag
@@ -44,3 +43,4 @@ Progress: 17295 / 37897
 - `2024-05-16T14:31:38Z` — **Amira Hassan**: fix: Fix sprint date validation when overlapping (#9293)
 - `2024-05-16T15:23:52Z` — **Diego Alvarez**: Document LMS certificate generation rules
 - `2024-05-16T15:51:12Z` — **Elena Rossi**: feat: Add assignment submission flow
+- `2024-05-16T15:58:10Z` — **Kai Nakamura**: docs: Document LMS certificate generation rules across packages
