@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17304
-- when: 2024-05-16T18:29:57Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 17305
+- when: 2024-05-16T18:49:00Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add sprint planning entities
-- checksum: 3e96d88edbb63da2e1f6bde49b8b8f1505a958d54bdfa73dcde8727a69aa41ec
+- kind: refactor
+- message: Reorganize Fastify plugin registration order for multi-tenant path
+- checksum: e20cf9570c709f166bf20298193b0c477b71dec42e8c9bf6967b58487c223bb9
