@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17350
-- when: 2024-05-17T20:56:06Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 17351
+- when: 2024-05-17T21:48:22Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix soft-deleted customers appearing in search
-- checksum: 8aefb9d0d171fdd207c70368e2171f6d9b0890c3a45d53326627a60dd32950e5
+- kind: test
+- message: test: Add leave approval workflow tests behind feature flag
+- checksum: 21c8d50fcffdd158583a396757a96527fef6db0199ddf0a26dff4a980ab28bbc
