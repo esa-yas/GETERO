@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17317
-- when: 2024-05-17T07:05:56Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 17318
+- when: 2024-05-17T07:39:58Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix task assignee unique constraint clash across packages
-- checksum: 63cda9e81de956ffc49e13adabea0b8a772f106c25a9383e0f69ec62342e7206
+- kind: feat
+- message: feat: Add attendance clock-in/out endpoints after incident review
+- checksum: 515f8eff23338f8a1a9778fc1c9f2e80ec0d8e042e7e42de8fe74ba492308b22
