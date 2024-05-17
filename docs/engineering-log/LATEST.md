@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17346
-- when: 2024-05-17T19:04:08Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 17347
+- when: 2024-05-17T19:42:54Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add file attachment metadata model across packages
-- checksum: a57f7032f5d1294abf7573697bf62c221c33068b5ee77289ad5ec04428dcaeee
+- kind: test
+- message: test: Add course enrollment integration coverage
+- checksum: 924b9dccc520bddfe39e8d5ffabf28db932708be572d09de6e5f679a84642a27
