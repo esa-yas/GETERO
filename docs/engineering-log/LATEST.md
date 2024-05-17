@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17334
-- when: 2024-05-17T17:10:04Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 17335
+- when: 2024-05-17T17:19:57Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: security
-- message: security: Audit log permission grant/revoke events
-- checksum: c24a3eed779bbe5c9f491add443497c49d5c59f7867dfdeda545f5621e84d3af
+- kind: docs
+- message: docs: Document CRM pipeline stage contracts
+- checksum: 1b94fb44c3adcc63e5b84b1096efdb99900bd3d7abaab9cec3813b9618793e0b
