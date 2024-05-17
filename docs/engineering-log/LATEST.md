@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17331
-- when: 2024-05-17T13:46:13Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 17332
+- when: 2024-05-17T16:56:10Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Add HR leave policy configuration guide in API gateway
-- checksum: 8fdac45d76fe4f6eb2d2d32927be7f5c2625efe590badb36c46ce859bcb1a805
+- kind: feat
+- message: feat: Add project and task domain models across packages
+- checksum: e4e2c11176d0ffa6e73f937c2d93dbc005dc74eea4ec306e6bdee7f22a41b7bd

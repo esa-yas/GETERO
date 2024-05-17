@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17331 / 37897
+Progress: 17332 / 37897
 
-- `2024-05-16T13:04:38Z` — **Amira Hassan**: Simplify LMS progress calculation pipeline for multi-tenant path
 - `2024-05-16T14:31:38Z` — **Amira Hassan**: fix: Fix sprint date validation when overlapping (#9293)
 - `2024-05-16T15:23:52Z` — **Diego Alvarez**: Document LMS certificate generation rules
 - `2024-05-16T15:51:12Z` — **Elena Rossi**: feat: Add assignment submission flow
@@ -44,3 +43,4 @@ Progress: 17331 / 37897
 - `2024-05-17T12:11:52Z` — **Kai Nakamura**: Simplify LMS progress calculation pipeline
 - `2024-05-17T12:57:49Z` — **Theo Martin**: fix: Fix course enrollment capacity race
 - `2024-05-17T13:46:13Z` — **Leo Petrov**: docs: Add HR leave policy configuration guide in API gateway
+- `2024-05-17T16:56:10Z` — **Jonah Blake**: feat: Add project and task domain models across packages
