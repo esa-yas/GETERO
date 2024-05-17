@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17338
-- when: 2024-05-17T17:41:37Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 17339
+- when: 2024-05-17T17:43:53Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add milestone tracking for projects with better error codes
-- checksum: 95d48e0111adfc741b588393f563314096687f03088320a33bfe10b0e80094d3
+- kind: perf
+- message: perf: Batch notification inserts for burst events in API gateway
+- checksum: b0e3a31614d3a22e13eb2fab4b6d2623746e1a674a566647e8982ca0d8b2abd0
