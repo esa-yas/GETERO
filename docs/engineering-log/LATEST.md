@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17332
-- when: 2024-05-17T16:56:10Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 17333
+- when: 2024-05-17T17:09:13Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add project and task domain models across packages
-- checksum: e4e2c11176d0ffa6e73f937c2d93dbc005dc74eea4ec306e6bdee7f22a41b7bd
+- kind: security
+- message: security: Add signed URL pattern for file downloads after incident review
+- checksum: c79a3be64a127fdfe8bc3b0a1702826a8894df20284dd9c876dcf08934261ebc
