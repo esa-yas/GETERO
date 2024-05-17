@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17316
-- when: 2024-05-17T06:24:25Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 17317
+- when: 2024-05-17T07:05:56Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Normalize list DTO mappers across modules with better error codes
-- checksum: 4f644f4b810bc9f58d190d4a8a708e6f210fc09ca9dd0be2033b3fa26f640925
+- kind: fix
+- message: Fix task assignee unique constraint clash across packages
+- checksum: 63cda9e81de956ffc49e13adabea0b8a772f106c25a9383e0f69ec62342e7206
