@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17320
-- when: 2024-05-17T07:51:02Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 17321
+- when: 2024-05-17T08:52:56Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
 - kind: fix
-- message: Fix soft-deleted customers appearing in search for multi-tenant path
-- checksum: e16ea39b0aa9120e5a8e717d5c8f9742b301a6352a91df4a7a3ab869e9fb12b8
+- message: fix: Fix exam attempt score rounding
+- checksum: 3f6fda719f895e64beae9af5bd80f0a4fe81bb7618648ebbbe2984dcb443574a
