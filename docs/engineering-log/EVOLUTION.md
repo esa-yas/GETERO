@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17311 / 37897
+Progress: 17312 / 37897
 
-- `2024-05-15T18:48:53Z` — **Hannah Lind**: Add skills taxonomy and employee skills in API gateway
 - `2024-05-15T18:58:53Z` — **Ava Chen**: fix: Fix file upload MIME allowlist bypass across packages
 - `2024-05-15T19:43:29Z` — **Marcus Webb**: security: Add signed URL pattern for file downloads
 - `2024-05-15T19:45:04Z` — **Sofia Park**: refactor: Split HR module into attendance and leave services
@@ -44,3 +43,4 @@ Progress: 17311 / 37897
 - `2024-05-16T20:11:32Z` — **Grace Osei**: Fix CRM search pagination total count (#9309)
 - `2024-05-16T21:31:50Z` — **Diego Alvarez**: Add milestone tracking for projects
 - `2024-05-17T01:11:10Z` — **Diego Alvarez**: Fix WebSocket reconnect storm on mobile networks
+- `2024-05-17T02:36:34Z` — **Noah Okonkwo**: refactor: Refactor CRM repositories for tenant scoping
