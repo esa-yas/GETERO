@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17319
-- when: 2024-05-17T07:45:11Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 17320
+- when: 2024-05-17T07:51:02Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: test
-- message: Add course enrollment integration coverage
-- checksum: 0f67e1e12a9c43084f5313854eb280ba6bccf010e58deb75251c5d5d2d5b683f
+- kind: fix
+- message: Fix soft-deleted customers appearing in search for multi-tenant path
+- checksum: e16ea39b0aa9120e5a8e717d5c8f9742b301a6352a91df4a7a3ab869e9fb12b8
