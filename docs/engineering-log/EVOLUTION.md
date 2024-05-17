@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17328 / 37897
+Progress: 17329 / 37897
 
-- `2024-05-16T12:23:39Z` — **Elena Rossi**: fix: Fix attendance timezone boundary
 - `2024-05-16T12:35:03Z` — **Priya Nair**: chore: Refresh seed data for demo organization
 - `2024-05-16T12:44:42Z` — **Priya Nair**: feat: Add task comments and mentions after incident review
 - `2024-05-16T13:04:38Z` — **Amira Hassan**: Simplify LMS progress calculation pipeline for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 17328 / 37897
 - `2024-05-17T11:35:59Z` — **Theo Martin**: Cache dashboard KPI partial aggregates
 - `2024-05-17T11:51:04Z` — **Kai Nakamura**: fix: Fix CRM search pagination total count in API gateway
 - `2024-05-17T12:09:42Z` — **Marcus Webb**: Update React Query defaults for stale times behind feature flag
+- `2024-05-17T12:11:52Z` — **Kai Nakamura**: Simplify LMS progress calculation pipeline

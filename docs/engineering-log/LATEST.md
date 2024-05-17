@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17328
-- when: 2024-05-17T12:09:42Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 17329
+- when: 2024-05-17T12:11:52Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: chore
-- message: Update React Query defaults for stale times behind feature flag
-- checksum: 5e1998654687c771088ddefe83f7d1cf9a5e5a0dfdca8a39fbd7a730a8ccba1b
+- kind: refactor
+- message: Simplify LMS progress calculation pipeline
+- checksum: 3aa1d287b9c09975a9ed72a2d79c2702bfd7142458145e4921c50ca80ec0c959
