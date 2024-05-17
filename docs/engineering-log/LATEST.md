@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17327
-- when: 2024-05-17T11:51:04Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 17328
+- when: 2024-05-17T12:09:42Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix CRM search pagination total count in API gateway
-- checksum: 56aaa35522173921a689107763d3ecb09c99cb02aae4ff25835be10ba873456d
+- kind: chore
+- message: Update React Query defaults for stale times behind feature flag
+- checksum: 5e1998654687c771088ddefe83f7d1cf9a5e5a0dfdca8a39fbd7a730a8ccba1b
