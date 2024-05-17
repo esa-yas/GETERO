@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17315 / 37897
+Progress: 17316 / 37897
 
-- `2024-05-15T20:20:43Z` — **Grace Osei**: test: Add course enrollment integration coverage in API gateway
 - `2024-05-15T20:21:34Z` — **Sofia Park**: Refresh seed data for demo organization (#9277)
 - `2024-05-15T23:50:25Z` — **Noah Okonkwo**: Add leave approval workflow tests after incident review
 - `2024-05-16T02:46:00Z` — **Marcus Webb**: Add performance review cycle entities
@@ -44,3 +43,4 @@ Progress: 17315 / 37897
 - `2024-05-17T03:16:06Z` — **Jonah Blake**: security: Restrict role assignment to org admins
 - `2024-05-17T05:23:28Z` — **Jonah Blake**: Add contract validation schema tests after incident review
 - `2024-05-17T06:23:55Z` — **Priya Nair**: feat: Add customer communication history notes (#9315)
+- `2024-05-17T06:24:25Z` — **Marcus Webb**: refactor: Normalize list DTO mappers across modules with better error codes
