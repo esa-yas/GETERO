@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17323 / 37897
+Progress: 17324 / 37897
 
-- `2024-05-16T11:05:07Z` — **Amira Hassan**: Add attendance clock-in/out endpoints
 - `2024-05-16T11:09:57Z` — **Noah Okonkwo**: chore: Refresh seed data for demo organization
 - `2024-05-16T11:44:03Z` — **Marcus Webb**: Add milestone tracking for projects
 - `2024-05-16T11:53:29Z` — **Grace Osei**: feat: Add API key management for integrations with better error codes
@@ -44,3 +43,4 @@ Progress: 17323 / 37897
 - `2024-05-17T08:52:56Z` — **Ava Chen**: fix: Fix exam attempt score rounding
 - `2024-05-17T09:27:39Z` — **Riley Brooks**: fix: Fix soft-deleted customers appearing in search for multi-tenant path
 - `2024-05-17T09:34:55Z` — **Marcus Webb**: chore: Update React Query defaults for stale times in API gateway
+- `2024-05-17T10:55:37Z` — **Elena Rossi**: Add exam and question bank models (#9324)

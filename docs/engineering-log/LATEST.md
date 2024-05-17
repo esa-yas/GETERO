@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17323
-- when: 2024-05-17T09:34:55Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 17324
+- when: 2024-05-17T10:55:37Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Update React Query defaults for stale times in API gateway
-- checksum: 26780fe995a4b8d2283adceeda6eea981e0912478fec77946e9bd26b58655866
+- kind: feat
+- message: Add exam and question bank models (#9324)
+- checksum: 68f2f17cc7bc769fcbc1ec008b9b0fefa235fb2540c252e8084a77c853f3f285
