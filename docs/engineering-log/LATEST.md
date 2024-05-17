@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17341
-- when: 2024-05-17T18:01:35Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 17342
+- when: 2024-05-17T18:02:29Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Upgrade Prisma and regenerate client with better error codes
-- checksum: 7ed04ceebbdde9d029b430f84b076df443135f0b7c292e5b73a37932c771b1ee
+- kind: fix
+- message: Fix exam attempt score rounding across packages
+- checksum: e9c55afbfd316308e642efd8c6c8477dbd8607c8694672e7db9ca692cc2ea4d2
