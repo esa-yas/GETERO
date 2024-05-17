@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17337 / 37897
+Progress: 17338 / 37897
 
-- `2024-05-16T16:48:54Z` — **Sofia Park**: refactor: Split HR module into attendance and leave services
 - `2024-05-16T16:58:42Z` — **Sofia Park**: Validate webhook secret length requirements in API gateway
 - `2024-05-16T17:52:04Z` — **Sofia Park**: docs: Document CRM pipeline stage contracts across packages
 - `2024-05-16T18:07:33Z` — **Sofia Park**: Enforce tenant isolation on CRM list endpoints in API gateway
@@ -44,3 +43,4 @@ Progress: 17337 / 37897
 - `2024-05-17T17:19:57Z` — **Marcus Webb**: docs: Document CRM pipeline stage contracts
 - `2024-05-17T17:30:33Z` — **Priya Nair**: Add project kanban move regression tests in API gateway
 - `2024-05-17T17:41:21Z` — **Leo Petrov**: test: Add integration tests for lead conversion
+- `2024-05-17T17:41:37Z` — **Leo Petrov**: feat: Add milestone tracking for projects with better error codes
