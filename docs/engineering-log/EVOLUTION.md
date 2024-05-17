@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17335 / 37897
+Progress: 17336 / 37897
 
-- `2024-05-16T15:58:10Z` — **Kai Nakamura**: docs: Document LMS certificate generation rules across packages
 - `2024-05-16T16:29:27Z` — **Priya Nair**: Add leave request approval workflow in API gateway
 - `2024-05-16T16:48:54Z` — **Sofia Park**: refactor: Split HR module into attendance and leave services
 - `2024-05-16T16:58:42Z` — **Sofia Park**: Validate webhook secret length requirements in API gateway
@@ -44,3 +43,4 @@ Progress: 17335 / 37897
 - `2024-05-17T17:09:13Z` — **Kai Nakamura**: security: Add signed URL pattern for file downloads after incident review
 - `2024-05-17T17:10:04Z` — **Theo Martin**: security: Audit log permission grant/revoke events
 - `2024-05-17T17:19:57Z` — **Marcus Webb**: docs: Document CRM pipeline stage contracts
+- `2024-05-17T17:30:33Z` — **Priya Nair**: Add project kanban move regression tests in API gateway
