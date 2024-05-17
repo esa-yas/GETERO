@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17312 / 37897
+Progress: 17313 / 37897
 
-- `2024-05-15T18:58:53Z` — **Ava Chen**: fix: Fix file upload MIME allowlist bypass across packages
 - `2024-05-15T19:43:29Z` — **Marcus Webb**: security: Add signed URL pattern for file downloads
 - `2024-05-15T19:45:04Z` — **Sofia Park**: refactor: Split HR module into attendance and leave services
 - `2024-05-15T20:20:43Z` — **Grace Osei**: test: Add course enrollment integration coverage in API gateway
@@ -44,3 +43,4 @@ Progress: 17312 / 37897
 - `2024-05-16T21:31:50Z` — **Diego Alvarez**: Add milestone tracking for projects
 - `2024-05-17T01:11:10Z` — **Diego Alvarez**: Fix WebSocket reconnect storm on mobile networks
 - `2024-05-17T02:36:34Z` — **Noah Okonkwo**: refactor: Refactor CRM repositories for tenant scoping
+- `2024-05-17T03:16:06Z` — **Jonah Blake**: security: Restrict role assignment to org admins

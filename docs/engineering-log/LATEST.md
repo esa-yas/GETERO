@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17312
-- when: 2024-05-17T02:36:34Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 17313
+- when: 2024-05-17T03:16:06Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Refactor CRM repositories for tenant scoping
-- checksum: 82a151439fc83c2fad0a66a93d7b9adafcc52d40d181e53811d4d0b040d3d86d
+- kind: security
+- message: security: Restrict role assignment to org admins
+- checksum: e48cfdda6d78fc06957d9f660b4546f8507312cfb86147cbf0ca1d79527f63ca
