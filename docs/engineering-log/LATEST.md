@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17348
-- when: 2024-05-17T19:57:27Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 17349
+- when: 2024-05-17T20:10:04Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: chore
-- message: Update React Query defaults for stale times
-- checksum: 82d56d1d27393e5417ff9a235a7f3102a1dcb417aaccb17b6c1d8979e63599e0
+- kind: refactor
+- message: refactor: Normalize list DTO mappers across modules in API gateway
+- checksum: cc677c5955425ae5fc6245d9e7e0b857fc5705579b9ac8c83a449d1bfd37f559

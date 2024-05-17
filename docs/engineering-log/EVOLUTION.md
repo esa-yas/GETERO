@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17348 / 37897
+Progress: 17349 / 37897
 
-- `2024-05-16T20:11:32Z` — **Grace Osei**: Fix CRM search pagination total count (#9309)
 - `2024-05-16T21:31:50Z` — **Diego Alvarez**: Add milestone tracking for projects
 - `2024-05-17T01:11:10Z` — **Diego Alvarez**: Fix WebSocket reconnect storm on mobile networks
 - `2024-05-17T02:36:34Z` — **Noah Okonkwo**: refactor: Refactor CRM repositories for tenant scoping
@@ -44,3 +43,4 @@ Progress: 17348 / 37897
 - `2024-05-17T19:04:08Z` — **Riley Brooks**: feat: Add file attachment metadata model across packages
 - `2024-05-17T19:42:54Z` — **Theo Martin**: test: Add course enrollment integration coverage
 - `2024-05-17T19:57:27Z` — **Leo Petrov**: Update React Query defaults for stale times
+- `2024-05-17T20:10:04Z` — **Priya Nair**: refactor: Normalize list DTO mappers across modules in API gateway
