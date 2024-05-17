@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17326 / 37897
+Progress: 17327 / 37897
 
-- `2024-05-16T11:53:29Z` — **Grace Osei**: feat: Add API key management for integrations with better error codes
 - `2024-05-16T12:16:13Z` — **Priya Nair**: feat: Add deal tracking activity timeline
 - `2024-05-16T12:23:39Z` — **Elena Rossi**: fix: Fix attendance timezone boundary
 - `2024-05-16T12:35:03Z` — **Priya Nair**: chore: Refresh seed data for demo organization
@@ -44,3 +43,4 @@ Progress: 17326 / 37897
 - `2024-05-17T10:55:37Z` — **Elena Rossi**: Add exam and question bank models (#9324)
 - `2024-05-17T11:12:05Z` — **Leo Petrov**: Refactor CRM repositories for tenant scoping
 - `2024-05-17T11:35:59Z` — **Theo Martin**: Cache dashboard KPI partial aggregates
+- `2024-05-17T11:51:04Z` — **Kai Nakamura**: fix: Fix CRM search pagination total count in API gateway
