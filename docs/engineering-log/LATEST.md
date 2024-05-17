@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17342
-- when: 2024-05-17T18:02:29Z
+- commit_index: 17343
+- when: 2024-05-17T18:18:38Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix exam attempt score rounding across packages
-- checksum: e9c55afbfd316308e642efd8c6c8477dbd8607c8694672e7db9ca692cc2ea4d2
+- kind: feat
+- message: Add skills taxonomy and employee skills across packages
+- checksum: 45422170f9191df2ec385a708b99dfc6a04040064dec6a481bb0913f5fba4ae9

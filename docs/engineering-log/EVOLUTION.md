@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17342 / 37897
+Progress: 17343 / 37897
 
-- `2024-05-16T18:21:27Z` — **Amira Hassan**: Restrict role assignment to org admins after incident review
 - `2024-05-16T18:29:57Z` — **Noah Okonkwo**: feat: Add sprint planning entities
 - `2024-05-16T18:49:00Z` — **Kai Nakamura**: Reorganize Fastify plugin registration order for multi-tenant path
 - `2024-05-16T19:08:10Z` — **Kai Nakamura**: Reorganize Fastify plugin registration order with better error codes
@@ -44,3 +43,4 @@ Progress: 17342 / 37897
 - `2024-05-17T17:58:29Z` — **Amira Hassan**: chore: Refresh seed data for demo organization
 - `2024-05-17T18:01:35Z` — **Diego Alvarez**: chore: Upgrade Prisma and regenerate client with better error codes
 - `2024-05-17T18:02:29Z` — **Noah Okonkwo**: Fix exam attempt score rounding across packages
+- `2024-05-17T18:18:38Z` — **Noah Okonkwo**: Add skills taxonomy and employee skills across packages
