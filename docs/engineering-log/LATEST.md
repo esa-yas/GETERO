@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17329
-- when: 2024-05-17T12:11:52Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 17330
+- when: 2024-05-17T12:57:49Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: refactor
-- message: Simplify LMS progress calculation pipeline
-- checksum: 3aa1d287b9c09975a9ed72a2d79c2702bfd7142458145e4921c50ca80ec0c959
+- kind: fix
+- message: fix: Fix course enrollment capacity race
+- checksum: 7d7b5134f70ae70ce1639286ed0c1ede31b639a425de6078704807323ba6ee91
