@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17355
-- when: 2024-05-18T07:52:10Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 17356
+- when: 2024-05-18T11:11:40Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add leave approval workflow tests in API gateway
-- checksum: 82942b6f4a8fbaf7464ffbdd5a61fd8952248f6fa06c30fbd4483bdb574567c0
+- kind: chore
+- message: Align ESLint rules across packages after incident review
+- checksum: c3be23eb75f943ee8dea184015cff04625f88db7004ae847c626c8e4efbe7d0c
