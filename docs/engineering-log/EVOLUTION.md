@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17360 / 37897
+Progress: 17361 / 37897
 
-- `2024-05-17T08:52:56Z` — **Ava Chen**: fix: Fix exam attempt score rounding
 - `2024-05-17T09:27:39Z` — **Riley Brooks**: fix: Fix soft-deleted customers appearing in search for multi-tenant path
 - `2024-05-17T09:34:55Z` — **Marcus Webb**: chore: Update React Query defaults for stale times in API gateway
 - `2024-05-17T10:55:37Z` — **Elena Rossi**: Add exam and question bank models (#9324)
@@ -44,3 +43,4 @@ Progress: 17360 / 37897
 - `2024-05-18T13:03:29Z` — **Sofia Park**: test: Add project kanban move regression tests with better error codes
 - `2024-05-18T20:14:01Z` — **Riley Brooks**: Add lesson progress tracking behind feature flag
 - `2024-05-18T22:39:26Z` — **Riley Brooks**: fix: Fix course enrollment capacity race
+- `2024-05-18T23:03:20Z` — **Riley Brooks**: test: Add course enrollment integration coverage
