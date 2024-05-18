@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17356
-- when: 2024-05-18T11:11:40Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 17357
+- when: 2024-05-18T11:57:03Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
 - kind: chore
-- message: Align ESLint rules across packages after incident review
-- checksum: c3be23eb75f943ee8dea184015cff04625f88db7004ae847c626c8e4efbe7d0c
+- message: Update React Query defaults for stale times
+- checksum: 0c50ee8ec8b033f46b43eaca5e36ceb1d193eb14b16fe00203b691fa4d6aefea
