@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17357
-- when: 2024-05-18T11:57:03Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 17358
+- when: 2024-05-18T13:03:29Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: chore
-- message: Update React Query defaults for stale times
-- checksum: 0c50ee8ec8b033f46b43eaca5e36ceb1d193eb14b16fe00203b691fa4d6aefea
+- kind: test
+- message: test: Add project kanban move regression tests with better error codes
+- checksum: 29bdede2dc5b4845d3c30b8694389aaf0330bdda91a5b5716ced01ff48cc243b
