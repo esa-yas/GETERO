@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17358
-- when: 2024-05-18T13:03:29Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 17359
+- when: 2024-05-18T20:14:01Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add project kanban move regression tests with better error codes
-- checksum: 29bdede2dc5b4845d3c30b8694389aaf0330bdda91a5b5716ced01ff48cc243b
+- kind: feat
+- message: Add lesson progress tracking behind feature flag
+- checksum: 6a54eff2c0ec239f82af88c10a6e79155e6f64563cd835074f1516a698608d25
