@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17354
-- when: 2024-05-18T07:14:08Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 17355
+- when: 2024-05-18T07:52:10Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Refresh seed data for demo organization
-- checksum: ecdd455ffcd9f7d6f278846c0145477da1920b1f93fb89fb9ba87d5c7fbc6d1d
+- kind: test
+- message: test: Add leave approval workflow tests in API gateway
+- checksum: 82942b6f4a8fbaf7464ffbdd5a61fd8952248f6fa06c30fbd4483bdb574567c0
