@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17370
-- when: 2024-05-19T14:55:15Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 17371
+- when: 2024-05-19T17:46:01Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Improve database indexing strategy for CRM behind feature flag
-- checksum: be9802ef251e65898ea68cec3135f7bffd8e2e81ad6851d2c33701ea2628f983
+- kind: security
+- message: Enforce tenant isolation on CRM list endpoints (#9371)
+- checksum: 8741b60311e08f535c2b3878f63522b6c2fbac29ab90da3bf6b293a7f342e822

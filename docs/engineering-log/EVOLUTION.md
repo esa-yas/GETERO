@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17370 / 37897
+Progress: 17371 / 37897
 
-- `2024-05-17T13:46:13Z` — **Leo Petrov**: docs: Add HR leave policy configuration guide in API gateway
 - `2024-05-17T16:56:10Z` — **Jonah Blake**: feat: Add project and task domain models across packages
 - `2024-05-17T17:09:13Z` — **Kai Nakamura**: security: Add signed URL pattern for file downloads after incident review
 - `2024-05-17T17:10:04Z` — **Theo Martin**: security: Audit log permission grant/revoke events
@@ -44,3 +43,4 @@ Progress: 17370 / 37897
 - `2024-05-19T13:15:16Z` — **Amira Hassan**: Fix exam attempt score rounding (#9368)
 - `2024-05-19T14:37:25Z` — **Amira Hassan**: chore: Upgrade Prisma and regenerate client across packages
 - `2024-05-19T14:55:15Z` — **Elena Rossi**: perf: Improve database indexing strategy for CRM behind feature flag
+- `2024-05-19T17:46:01Z` — **Kai Nakamura**: Enforce tenant isolation on CRM list endpoints (#9371)
