@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17375 / 37897
+Progress: 17376 / 37897
 
-- `2024-05-17T17:30:33Z` — **Priya Nair**: Add project kanban move regression tests in API gateway
 - `2024-05-17T17:41:21Z` — **Leo Petrov**: test: Add integration tests for lead conversion
 - `2024-05-17T17:41:37Z` — **Leo Petrov**: feat: Add milestone tracking for projects with better error codes
 - `2024-05-17T17:43:53Z` — **Ava Chen**: perf: Batch notification inserts for burst events in API gateway
@@ -44,3 +43,4 @@ Progress: 17375 / 37897
 - `2024-05-19T20:14:23Z` — **Noah Okonkwo**: Validate webhook secret length requirements across packages
 - `2024-05-19T20:44:59Z` — **Noah Okonkwo**: Fix course enrollment capacity race
 - `2024-05-19T22:23:04Z` — **Noah Okonkwo**: Fix race condition in notification queue
+- `2024-05-19T23:38:36Z` — **Kai Nakamura**: feat: Add lead capture and qualification workflow

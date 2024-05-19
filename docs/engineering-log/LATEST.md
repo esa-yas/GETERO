@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17375
-- when: 2024-05-19T22:23:04Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 17376
+- when: 2024-05-19T23:38:36Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix race condition in notification queue
-- checksum: 34560462cefcdbaf0426dd608d45f257b9c84c3b409f680e54b19e90aca9c895
+- kind: feat
+- message: feat: Add lead capture and qualification workflow
+- checksum: 5d32cddb0fb48046bcb6fe604ef400299b4e876f5c30946a5a61b7ad9299d186
