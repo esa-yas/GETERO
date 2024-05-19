@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17372
-- when: 2024-05-19T19:31:32Z
+- commit_index: 17373
+- when: 2024-05-19T20:14:23Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: perf
-- message: Batch notification inserts for burst events behind feature flag
-- checksum: b77f05728666c65dca741ddceb987736f38cbfeece2fde529453269b94450b8e
+- kind: security
+- message: Validate webhook secret length requirements across packages
+- checksum: 786f7dd8fc0bd3a868ebf92614b889ae66dfde6fed60cf341f9d74899fa64e46
