@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17364 / 37897
+Progress: 17365 / 37897
 
-- `2024-05-17T11:12:05Z` — **Leo Petrov**: Refactor CRM repositories for tenant scoping
 - `2024-05-17T11:35:59Z` — **Theo Martin**: Cache dashboard KPI partial aggregates
 - `2024-05-17T11:51:04Z` — **Kai Nakamura**: fix: Fix CRM search pagination total count in API gateway
 - `2024-05-17T12:09:42Z` — **Marcus Webb**: Update React Query defaults for stale times behind feature flag
@@ -44,3 +43,4 @@ Progress: 17364 / 37897
 - `2024-05-19T03:42:04Z` — **Riley Brooks**: perf: Cache dashboard KPI partial aggregates in API gateway
 - `2024-05-19T05:17:14Z` — **Ava Chen**: feat: Add lesson progress tracking across packages
 - `2024-05-19T05:47:58Z` — **Amira Hassan**: Split HR module into attendance and leave services
+- `2024-05-19T10:20:46Z` — **Sofia Park**: feat: Add attendance clock-in/out endpoints for multi-tenant path
