@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17362
-- when: 2024-05-19T03:42:04Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 17363
+- when: 2024-05-19T05:17:14Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Cache dashboard KPI partial aggregates in API gateway
-- checksum: 28e582c0b1fc049bcafd2b3d0bd89b5c4136f4363f35cbcf44da821c6ed2cfe4
+- kind: feat
+- message: feat: Add lesson progress tracking across packages
+- checksum: 37ed6eb5bde9a6e942d51bf411d2128e1ae0c32a7e90a734cf7625957a6fd698
