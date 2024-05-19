@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17369
-- when: 2024-05-19T14:37:25Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 17370
+- when: 2024-05-19T14:55:15Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Upgrade Prisma and regenerate client across packages
-- checksum: 0142f1c2fa28a31b5b2d5bbb447431165e715aa99c0d3c284aeee62168def805
+- kind: perf
+- message: perf: Improve database indexing strategy for CRM behind feature flag
+- checksum: be9802ef251e65898ea68cec3135f7bffd8e2e81ad6851d2c33701ea2628f983
