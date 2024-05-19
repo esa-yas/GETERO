@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17361
-- when: 2024-05-18T23:03:20Z
+- commit_index: 17362
+- when: 2024-05-19T03:42:04Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add course enrollment integration coverage
-- checksum: 13e894a8aadeebe334312a7775ab99b74087b7d295794bb6c83a2da8b1b07ba6
+- kind: perf
+- message: perf: Cache dashboard KPI partial aggregates in API gateway
+- checksum: 28e582c0b1fc049bcafd2b3d0bd89b5c4136f4363f35cbcf44da821c6ed2cfe4
