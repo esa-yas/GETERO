@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17373
-- when: 2024-05-19T20:14:23Z
+- commit_index: 17374
+- when: 2024-05-19T20:44:59Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: security
-- message: Validate webhook secret length requirements across packages
-- checksum: 786f7dd8fc0bd3a868ebf92614b889ae66dfde6fed60cf341f9d74899fa64e46
+- kind: fix
+- message: Fix course enrollment capacity race
+- checksum: 1e1b2eb3d166abe7da4bc7e477936c9f97a142b4d51a500bd54f5b13be6d116e
