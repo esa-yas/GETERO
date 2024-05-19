@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17363 / 37897
+Progress: 17364 / 37897
 
-- `2024-05-17T10:55:37Z` — **Elena Rossi**: Add exam and question bank models (#9324)
 - `2024-05-17T11:12:05Z` — **Leo Petrov**: Refactor CRM repositories for tenant scoping
 - `2024-05-17T11:35:59Z` — **Theo Martin**: Cache dashboard KPI partial aggregates
 - `2024-05-17T11:51:04Z` — **Kai Nakamura**: fix: Fix CRM search pagination total count in API gateway
@@ -44,3 +43,4 @@ Progress: 17363 / 37897
 - `2024-05-18T23:03:20Z` — **Riley Brooks**: test: Add course enrollment integration coverage
 - `2024-05-19T03:42:04Z` — **Riley Brooks**: perf: Cache dashboard KPI partial aggregates in API gateway
 - `2024-05-19T05:17:14Z` — **Ava Chen**: feat: Add lesson progress tracking across packages
+- `2024-05-19T05:47:58Z` — **Amira Hassan**: Split HR module into attendance and leave services
