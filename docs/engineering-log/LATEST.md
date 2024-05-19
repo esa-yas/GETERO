@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17366
-- when: 2024-05-19T11:20:31Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 17367
+- when: 2024-05-19T12:10:43Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: chore
-- message: Upgrade Prisma and regenerate client behind feature flag
-- checksum: 9a69448a79b2a1e0e6a2f182670ed629282446ebaf604d5d75d629783ce9d8d6
+- kind: feat
+- message: Add customer communication history notes after incident review
+- checksum: 200d17a77d75a6b6411a6e20ae665d38d178c20403f5b2ec40f6106529e8dd09
