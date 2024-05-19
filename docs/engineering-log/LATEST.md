@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17365
-- when: 2024-05-19T10:20:46Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 17366
+- when: 2024-05-19T11:20:31Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add attendance clock-in/out endpoints for multi-tenant path
-- checksum: 691f256542957f216454561faff901dd2df6bcb6e265a82d5970f9da3127410b
+- kind: chore
+- message: Upgrade Prisma and regenerate client behind feature flag
+- checksum: 9a69448a79b2a1e0e6a2f182670ed629282446ebaf604d5d75d629783ce9d8d6
