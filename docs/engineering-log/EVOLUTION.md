@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17382 / 37897
+Progress: 17383 / 37897
 
-- `2024-05-17T18:18:38Z` — **Noah Okonkwo**: Add skills taxonomy and employee skills across packages
 - `2024-05-17T18:20:10Z` — **Jonah Blake**: Upgrade Prisma and regenerate client (#9344)
 - `2024-05-17T18:56:38Z` — **Hannah Lind**: feat: Add milestone tracking for projects
 - `2024-05-17T19:04:08Z` — **Riley Brooks**: feat: Add file attachment metadata model across packages
@@ -44,3 +43,4 @@ Progress: 17382 / 37897
 - `2024-05-20T07:20:49Z` — **Grace Osei**: feat: Add attendance clock-in/out endpoints
 - `2024-05-20T07:40:07Z` — **Sofia Park**: test: Add leave approval workflow tests
 - `2024-05-20T08:51:54Z` — **Leo Petrov**: Add employee goals and check-ins
+- `2024-05-20T08:52:45Z` — **Theo Martin**: feat: Add CRM customer profile model
