@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17394 / 37897
+Progress: 17395 / 37897
 
-- `2024-05-18T07:52:10Z` — **Noah Okonkwo**: test: Add leave approval workflow tests in API gateway
 - `2024-05-18T11:11:40Z` — **Diego Alvarez**: Align ESLint rules across packages after incident review
 - `2024-05-18T11:57:03Z` — **Jonah Blake**: Update React Query defaults for stale times
 - `2024-05-18T13:03:29Z` — **Sofia Park**: test: Add project kanban move regression tests with better error codes
@@ -44,3 +43,4 @@ Progress: 17394 / 37897
 - `2024-05-20T14:06:10Z` — **Elena Rossi**: Fix attendance timezone boundary
 - `2024-05-20T15:18:49Z` — **Ava Chen**: refactor: Split HR module into attendance and leave services behind feature flag
 - `2024-05-20T15:52:46Z` — **Ava Chen**: Update React Query defaults for stale times
+- `2024-05-20T16:20:18Z` — **Theo Martin**: fix: Fix leave balance double-decrement for multi-tenant path
