@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17385 / 37897
+Progress: 17386 / 37897
 
-- `2024-05-17T19:04:08Z` — **Riley Brooks**: feat: Add file attachment metadata model across packages
 - `2024-05-17T19:42:54Z` — **Theo Martin**: test: Add course enrollment integration coverage
 - `2024-05-17T19:57:27Z` — **Leo Petrov**: Update React Query defaults for stale times
 - `2024-05-17T20:10:04Z` — **Priya Nair**: refactor: Normalize list DTO mappers across modules in API gateway
@@ -44,3 +43,4 @@ Progress: 17385 / 37897
 - `2024-05-20T08:52:45Z` — **Theo Martin**: feat: Add CRM customer profile model
 - `2024-05-20T10:00:20Z` — **Hannah Lind**: Refresh seed data for demo organization
 - `2024-05-20T11:00:32Z` — **Marcus Webb**: feat: Add employee goals and check-ins (#9385)
+- `2024-05-20T11:53:23Z` — **Marcus Webb**: fix: Fix soft-deleted customers appearing in search for multi-tenant path
