@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17396 / 37897
+Progress: 17397 / 37897
 
-- `2024-05-18T11:57:03Z` — **Jonah Blake**: Update React Query defaults for stale times
 - `2024-05-18T13:03:29Z` — **Sofia Park**: test: Add project kanban move regression tests with better error codes
 - `2024-05-18T20:14:01Z` — **Riley Brooks**: Add lesson progress tracking behind feature flag
 - `2024-05-18T22:39:26Z` — **Riley Brooks**: fix: Fix course enrollment capacity race
@@ -44,3 +43,4 @@ Progress: 17396 / 37897
 - `2024-05-20T15:52:46Z` — **Ava Chen**: Update React Query defaults for stale times
 - `2024-05-20T16:20:18Z` — **Theo Martin**: fix: Fix leave balance double-decrement for multi-tenant path
 - `2024-05-20T17:14:33Z` — **Leo Petrov**: fix: Fix race condition in notification queue across packages
+- `2024-05-20T17:19:15Z` — **Riley Brooks**: Add opportunity amount forecasting fields with better error codes
