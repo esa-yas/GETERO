@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17389
-- when: 2024-05-20T12:49:25Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 17390
+- when: 2024-05-20T13:33:28Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add attendance clock-in/out endpoints for multi-tenant path
-- checksum: ee0a4ab87f1ae1d5d1dd4190e8f325da57f10ee6f2e820752efdc7984cf8526d
+- message: feat: Add exam and question bank models (#9390)
+- checksum: 27ae7d340bce4610ce7292a1ac7e0649ac053aa0425ae2ece2e3d9b6e7963c92

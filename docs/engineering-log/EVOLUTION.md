@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17389 / 37897
+Progress: 17390 / 37897
 
-- `2024-05-17T20:56:06Z` — **Amira Hassan**: fix: Fix soft-deleted customers appearing in search
 - `2024-05-17T21:48:22Z` — **Noah Okonkwo**: test: Add leave approval workflow tests behind feature flag
 - `2024-05-17T21:52:36Z` — **Amira Hassan**: Add time entry logging API across packages
 - `2024-05-17T23:20:26Z` — **Priya Nair**: feat: Add deal tracking activity timeline after incident review
@@ -44,3 +43,4 @@ Progress: 17389 / 37897
 - `2024-05-20T12:00:52Z` — **Marcus Webb**: chore: Update React Query defaults for stale times
 - `2024-05-20T12:18:20Z` — **Kai Nakamura**: Restrict role assignment to org admins
 - `2024-05-20T12:49:25Z` — **Kai Nakamura**: feat: Add attendance clock-in/out endpoints for multi-tenant path
+- `2024-05-20T13:33:28Z` — **Amira Hassan**: feat: Add exam and question bank models (#9390)
