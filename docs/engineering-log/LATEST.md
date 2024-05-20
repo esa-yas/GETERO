@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17384
-- when: 2024-05-20T10:00:20Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 17385
+- when: 2024-05-20T11:00:32Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: chore
-- message: Refresh seed data for demo organization
-- checksum: 9423f3f44a99d45bfb937d418125044a3a335b5654ab3361b7e6c99e6c22c60e
+- kind: feat
+- message: feat: Add employee goals and check-ins (#9385)
+- checksum: d623f375878bcb33a652a2f7121e514d72d35605902bdb78dbb04eadb52d0cff
