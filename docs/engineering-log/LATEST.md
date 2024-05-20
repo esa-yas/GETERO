@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17388
-- when: 2024-05-20T12:18:20Z
+- commit_index: 17389
+- when: 2024-05-20T12:49:25Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: security
-- message: Restrict role assignment to org admins
-- checksum: 59838d57a4366bc1db03276e352a6ba37a21048f2a3fa4c3eb62113870ac3ce4
+- kind: feat
+- message: feat: Add attendance clock-in/out endpoints for multi-tenant path
+- checksum: ee0a4ab87f1ae1d5d1dd4190e8f325da57f10ee6f2e820752efdc7984cf8526d
