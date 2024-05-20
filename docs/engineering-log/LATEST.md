@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17399
-- when: 2024-05-20T18:31:56Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 17400
+- when: 2024-05-20T19:20:07Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add integration tests for lead conversion after incident review
-- checksum: a1bfb5cdece2fd4cc86846a183f885fd370583134284e28a7092f067be691b7d
+- kind: fix
+- message: Fix leave balance double-decrement for multi-tenant path
+- checksum: 355f08ddd21eb9fe9953fa8f8b20b4c554cf5c8f04082fb37920ba1b55eb0c5a
