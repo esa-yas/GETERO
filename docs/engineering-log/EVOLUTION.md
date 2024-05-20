@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17403 / 37897
+Progress: 17404 / 37897
 
-- `2024-05-19T05:47:58Z` — **Amira Hassan**: Split HR module into attendance and leave services
 - `2024-05-19T10:20:46Z` — **Sofia Park**: feat: Add attendance clock-in/out endpoints for multi-tenant path
 - `2024-05-19T11:20:31Z` — **Amira Hassan**: Upgrade Prisma and regenerate client behind feature flag
 - `2024-05-19T12:10:43Z` — **Diego Alvarez**: Add customer communication history notes after incident review
@@ -44,3 +43,4 @@ Progress: 17403 / 37897
 - `2024-05-20T20:35:25Z` — **Kai Nakamura**: chore: Refresh seed data for demo organization (#9401)
 - `2024-05-20T20:50:37Z` — **Jonah Blake**: Fix leave balance double-decrement in API gateway
 - `2024-05-20T21:13:14Z` — **Diego Alvarez**: test: Add contract validation schema tests with better error codes
+- `2024-05-20T22:12:45Z` — **Sofia Park**: Add course enrollment integration coverage
