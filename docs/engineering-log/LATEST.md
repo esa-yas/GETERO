@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17387
-- when: 2024-05-20T12:00:52Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 17388
+- when: 2024-05-20T12:18:20Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Update React Query defaults for stale times
-- checksum: 814d02e7c2cb2833d2d3fac2d80e9359217e122697e254b334d05d5cd7951f1a
+- kind: security
+- message: Restrict role assignment to org admins
+- checksum: 59838d57a4366bc1db03276e352a6ba37a21048f2a3fa4c3eb62113870ac3ce4
