@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17386
-- when: 2024-05-20T11:53:23Z
+- commit_index: 17387
+- when: 2024-05-20T12:00:52Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix soft-deleted customers appearing in search for multi-tenant path
-- checksum: 58f9f9fd42d90cf35b1970b095579cc70ccb2e31fe713b41e3c6cf6392b738a0
+- kind: chore
+- message: chore: Update React Query defaults for stale times
+- checksum: 814d02e7c2cb2833d2d3fac2d80e9359217e122697e254b334d05d5cd7951f1a
