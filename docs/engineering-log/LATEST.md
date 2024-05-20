@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17381
-- when: 2024-05-20T07:40:07Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 17382
+- when: 2024-05-20T08:51:54Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add leave approval workflow tests
-- checksum: 3fe5db3923453ded09eacb611f16e092ec8d9ea2b93ea1a7da95e9464aed4722
+- kind: feat
+- message: Add employee goals and check-ins
+- checksum: 12a9126b0b8ed259c1f0895a9e90de5e2fad11c0e2a4e5ac1082b934a15ce7b6
