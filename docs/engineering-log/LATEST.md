@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17395
-- when: 2024-05-20T16:20:18Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 17396
+- when: 2024-05-20T17:14:33Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
 - kind: fix
-- message: fix: Fix leave balance double-decrement for multi-tenant path
-- checksum: 103669e1cf44c0e7b70859166605894b6744c74f0ac520e0a7d3e4b592364997
+- message: fix: Fix race condition in notification queue across packages
+- checksum: 4910dfa731cb7816941247183836e2fe7f0ab8ca73fe5f00cc14e14cff9cf164
