@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17401 / 37897
+Progress: 17402 / 37897
 
-- `2024-05-19T03:42:04Z` — **Riley Brooks**: perf: Cache dashboard KPI partial aggregates in API gateway
 - `2024-05-19T05:17:14Z` — **Ava Chen**: feat: Add lesson progress tracking across packages
 - `2024-05-19T05:47:58Z` — **Amira Hassan**: Split HR module into attendance and leave services
 - `2024-05-19T10:20:46Z` — **Sofia Park**: feat: Add attendance clock-in/out endpoints for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 17401 / 37897
 - `2024-05-20T18:31:56Z` — **Amira Hassan**: test: Add integration tests for lead conversion after incident review
 - `2024-05-20T19:20:07Z` — **Marcus Webb**: Fix leave balance double-decrement for multi-tenant path
 - `2024-05-20T20:35:25Z` — **Kai Nakamura**: chore: Refresh seed data for demo organization (#9401)
+- `2024-05-20T20:50:37Z` — **Jonah Blake**: Fix leave balance double-decrement in API gateway
