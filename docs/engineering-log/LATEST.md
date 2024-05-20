@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17400
-- when: 2024-05-20T19:20:07Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 17401
+- when: 2024-05-20T20:35:25Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix leave balance double-decrement for multi-tenant path
-- checksum: 355f08ddd21eb9fe9953fa8f8b20b4c554cf5c8f04082fb37920ba1b55eb0c5a
+- kind: chore
+- message: chore: Refresh seed data for demo organization (#9401)
+- checksum: 0e1cb771d5c7a6458e781cc79d45322283f8afc288393948ed2fcca004a716c5

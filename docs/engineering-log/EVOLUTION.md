@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17400 / 37897
+Progress: 17401 / 37897
 
-- `2024-05-18T23:03:20Z` — **Riley Brooks**: test: Add course enrollment integration coverage
 - `2024-05-19T03:42:04Z` — **Riley Brooks**: perf: Cache dashboard KPI partial aggregates in API gateway
 - `2024-05-19T05:17:14Z` — **Ava Chen**: feat: Add lesson progress tracking across packages
 - `2024-05-19T05:47:58Z` — **Amira Hassan**: Split HR module into attendance and leave services
@@ -44,3 +43,4 @@ Progress: 17400 / 37897
 - `2024-05-20T18:29:41Z` — **Elena Rossi**: chore: Bump Fastify and security-related plugins after incident review
 - `2024-05-20T18:31:56Z` — **Amira Hassan**: test: Add integration tests for lead conversion after incident review
 - `2024-05-20T19:20:07Z` — **Marcus Webb**: Fix leave balance double-decrement for multi-tenant path
+- `2024-05-20T20:35:25Z` — **Kai Nakamura**: chore: Refresh seed data for demo organization (#9401)
