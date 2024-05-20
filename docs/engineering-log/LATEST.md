@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17376
-- when: 2024-05-19T23:38:36Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 17377
+- when: 2024-05-20T03:09:03Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add lead capture and qualification workflow
-- checksum: 5d32cddb0fb48046bcb6fe604ef400299b4e876f5c30946a5a61b7ad9299d186
+- kind: docs
+- message: Document CRM pipeline stage contracts after incident review
+- checksum: f02494e4f7c17e29355339724a19e41d07d315802118fe6de0e1a05d0fc18935
