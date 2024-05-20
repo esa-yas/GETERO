@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17398
-- when: 2024-05-20T18:29:41Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 17399
+- when: 2024-05-20T18:31:56Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Bump Fastify and security-related plugins after incident review
-- checksum: 31d21d8287a5b01acb7f18d18678f935a3955acef42f0e9c4c8d35d1b1eddaa0
+- kind: test
+- message: test: Add integration tests for lead conversion after incident review
+- checksum: a1bfb5cdece2fd4cc86846a183f885fd370583134284e28a7092f067be691b7d

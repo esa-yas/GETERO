@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17398 / 37897
+Progress: 17399 / 37897
 
-- `2024-05-18T20:14:01Z` — **Riley Brooks**: Add lesson progress tracking behind feature flag
 - `2024-05-18T22:39:26Z` — **Riley Brooks**: fix: Fix course enrollment capacity race
 - `2024-05-18T23:03:20Z` — **Riley Brooks**: test: Add course enrollment integration coverage
 - `2024-05-19T03:42:04Z` — **Riley Brooks**: perf: Cache dashboard KPI partial aggregates in API gateway
@@ -44,3 +43,4 @@ Progress: 17398 / 37897
 - `2024-05-20T17:14:33Z` — **Leo Petrov**: fix: Fix race condition in notification queue across packages
 - `2024-05-20T17:19:15Z` — **Riley Brooks**: Add opportunity amount forecasting fields with better error codes
 - `2024-05-20T18:29:41Z` — **Elena Rossi**: chore: Bump Fastify and security-related plugins after incident review
+- `2024-05-20T18:31:56Z` — **Amira Hassan**: test: Add integration tests for lead conversion after incident review
