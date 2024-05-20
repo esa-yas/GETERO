@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17380
-- when: 2024-05-20T07:20:49Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 17381
+- when: 2024-05-20T07:40:07Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add attendance clock-in/out endpoints
-- checksum: f75664f8d2d52a8976371648d5711cbb90ebd758d1aca5c2331854d592082de2
+- kind: test
+- message: test: Add leave approval workflow tests
+- checksum: 3fe5db3923453ded09eacb611f16e092ec8d9ea2b93ea1a7da95e9464aed4722
