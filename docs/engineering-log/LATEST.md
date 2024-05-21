@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17421
-- when: 2024-05-21T17:14:31Z
+- commit_index: 17422
+- when: 2024-05-21T17:23:08Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: security
-- message: Restrict role assignment to org admins behind feature flag
-- checksum: 4dea95403c52951fcf53824bdbfc1640dce125348176e3a588f0b66895d48821
+- kind: perf
+- message: Add covering indexes for task board queries
+- checksum: 30f09b8373b9b3de44182ff680cd5512993735839035fe0945131e69d8dea2dc
