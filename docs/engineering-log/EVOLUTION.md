@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17422 / 37897
+Progress: 17423 / 37897
 
-- `2024-05-20T08:52:45Z` — **Theo Martin**: feat: Add CRM customer profile model
 - `2024-05-20T10:00:20Z` — **Hannah Lind**: Refresh seed data for demo organization
 - `2024-05-20T11:00:32Z` — **Marcus Webb**: feat: Add employee goals and check-ins (#9385)
 - `2024-05-20T11:53:23Z` — **Marcus Webb**: fix: Fix soft-deleted customers appearing in search for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 17422 / 37897
 - `2024-05-21T16:49:20Z` — **Leo Petrov**: test: Expand CRM customer search unit tests after incident review
 - `2024-05-21T17:14:31Z` — **Leo Petrov**: Restrict role assignment to org admins behind feature flag
 - `2024-05-21T17:23:08Z` — **Leo Petrov**: Add covering indexes for task board queries
+- `2024-05-21T17:57:32Z` — **Jonah Blake**: Fix pipeline stage reorder off-by-one

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17422
-- when: 2024-05-21T17:23:08Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 17423
+- when: 2024-05-21T17:57:32Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: perf
-- message: Add covering indexes for task board queries
-- checksum: 30f09b8373b9b3de44182ff680cd5512993735839035fe0945131e69d8dea2dc
+- kind: fix
+- message: Fix pipeline stage reorder off-by-one
+- checksum: ec166e30a7c7c0b862f054ceb73c95afd55f794021b0cfa1300e31a021c3472c
