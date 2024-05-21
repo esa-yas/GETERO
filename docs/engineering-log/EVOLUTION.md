@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17415 / 37897
+Progress: 17416 / 37897
 
-- `2024-05-19T23:38:36Z` — **Kai Nakamura**: feat: Add lead capture and qualification workflow
 - `2024-05-20T03:09:03Z` — **Sofia Park**: Document CRM pipeline stage contracts after incident review
 - `2024-05-20T04:19:46Z` — **Kai Nakamura**: fix: Fix attendance timezone boundary
 - `2024-05-20T07:07:16Z` — **Diego Alvarez**: test: Add contract validation schema tests
@@ -44,3 +43,4 @@ Progress: 17415 / 37897
 - `2024-05-21T10:25:17Z` — **Marcus Webb**: chore: Bump Fastify and security-related plugins after incident review
 - `2024-05-21T10:49:28Z` — **Hannah Lind**: Add LMS course and lesson schema
 - `2024-05-21T11:53:36Z` — **Theo Martin**: Add contract validation schema tests
+- `2024-05-21T12:41:54Z` — **Kai Nakamura**: Add employee profile linked to users behind feature flag
