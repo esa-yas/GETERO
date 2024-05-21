@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17406
-- when: 2024-05-21T02:40:57Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 17407
+- when: 2024-05-21T06:11:51Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add employee goals and check-ins
-- checksum: 9e079668b5b90981820606dd1e3539bc0985c3e68d63d0daf0bca0b5616471fb
+- kind: chore
+- message: Refresh seed data for demo organization with better error codes
+- checksum: 2deb971a237c89c684975c842749200621723cb000cdb8150f55bf83db7307d1
