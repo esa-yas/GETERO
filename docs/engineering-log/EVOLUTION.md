@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17431 / 37897
+Progress: 17432 / 37897
 
-- `2024-05-20T14:06:10Z` — **Elena Rossi**: Fix attendance timezone boundary
 - `2024-05-20T15:18:49Z` — **Ava Chen**: refactor: Split HR module into attendance and leave services behind feature flag
 - `2024-05-20T15:52:46Z` — **Ava Chen**: Update React Query defaults for stale times
 - `2024-05-20T16:20:18Z` — **Theo Martin**: fix: Fix leave balance double-decrement for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 17431 / 37897
 - `2024-05-21T19:56:41Z` — **Marcus Webb**: Add project kanban move regression tests (#9429)
 - `2024-05-21T20:16:08Z` — **Elena Rossi**: perf: Optimize customer search query performance (#9430)
 - `2024-05-21T20:17:55Z` — **Marcus Webb**: Fix leave balance double-decrement (#9431)
+- `2024-05-21T20:29:53Z` — **Theo Martin**: feat: Add sales pipeline and stage transitions
