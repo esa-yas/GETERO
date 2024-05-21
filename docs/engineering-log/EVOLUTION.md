@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17427 / 37897
+Progress: 17428 / 37897
 
-- `2024-05-20T12:18:20Z` — **Kai Nakamura**: Restrict role assignment to org admins
 - `2024-05-20T12:49:25Z` — **Kai Nakamura**: feat: Add attendance clock-in/out endpoints for multi-tenant path
 - `2024-05-20T13:33:28Z` — **Amira Hassan**: feat: Add exam and question bank models (#9390)
 - `2024-05-20T13:36:15Z` — **Kai Nakamura**: chore: Bump Fastify and security-related plugins across packages
@@ -44,3 +43,4 @@ Progress: 17427 / 37897
 - `2024-05-21T18:55:22Z` — **Kai Nakamura**: Add notification center scaffolding across packages
 - `2024-05-21T18:58:48Z` — **Hannah Lind**: Add leave approval workflow tests after incident review
 - `2024-05-21T19:08:08Z` — **Jonah Blake**: security: Validate webhook secret length requirements
+- `2024-05-21T19:20:59Z` — **Riley Brooks**: Add leave approval workflow tests
