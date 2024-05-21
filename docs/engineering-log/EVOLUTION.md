@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17428 / 37897
+Progress: 17429 / 37897
 
-- `2024-05-20T12:49:25Z` — **Kai Nakamura**: feat: Add attendance clock-in/out endpoints for multi-tenant path
 - `2024-05-20T13:33:28Z` — **Amira Hassan**: feat: Add exam and question bank models (#9390)
 - `2024-05-20T13:36:15Z` — **Kai Nakamura**: chore: Bump Fastify and security-related plugins across packages
 - `2024-05-20T14:06:10Z` — **Elena Rossi**: Fix attendance timezone boundary
@@ -44,3 +43,4 @@ Progress: 17428 / 37897
 - `2024-05-21T18:58:48Z` — **Hannah Lind**: Add leave approval workflow tests after incident review
 - `2024-05-21T19:08:08Z` — **Jonah Blake**: security: Validate webhook secret length requirements
 - `2024-05-21T19:20:59Z` — **Riley Brooks**: Add leave approval workflow tests
+- `2024-05-21T19:56:41Z` — **Marcus Webb**: Add project kanban move regression tests (#9429)

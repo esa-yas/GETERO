@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17428
-- when: 2024-05-21T19:20:59Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 17429
+- when: 2024-05-21T19:56:41Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
 - kind: test
-- message: Add leave approval workflow tests
-- checksum: 098b3e9d707451662607417786201b56860f9e24963e5aa193620beae11784a6
+- message: Add project kanban move regression tests (#9429)
+- checksum: 0afef1e3577a2c8cb2b195f592c9a202c496ffc9c009d5c0102420bcd2926fde
