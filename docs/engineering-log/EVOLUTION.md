@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17411 / 37897
+Progress: 17412 / 37897
 
-- `2024-05-19T19:31:32Z` — **Noah Okonkwo**: Batch notification inserts for burst events behind feature flag
 - `2024-05-19T20:14:23Z` — **Noah Okonkwo**: Validate webhook secret length requirements across packages
 - `2024-05-19T20:44:59Z` — **Noah Okonkwo**: Fix course enrollment capacity race
 - `2024-05-19T22:23:04Z` — **Noah Okonkwo**: Fix race condition in notification queue
@@ -44,3 +43,4 @@ Progress: 17411 / 37897
 - `2024-05-21T08:04:02Z` — **Hannah Lind**: security: Audit log permission grant/revoke events with better error codes
 - `2024-05-21T08:31:29Z` — **Elena Rossi**: docs: Add HR leave policy configuration guide
 - `2024-05-21T09:09:42Z` — **Riley Brooks**: test: Add contract validation schema tests
+- `2024-05-21T10:00:30Z` — **Kai Nakamura**: test: Add project kanban move regression tests in API gateway
