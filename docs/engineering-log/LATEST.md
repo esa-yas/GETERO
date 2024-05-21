@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17426
-- when: 2024-05-21T18:58:48Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 17427
+- when: 2024-05-21T19:08:08Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: test
-- message: Add leave approval workflow tests after incident review
-- checksum: a817b73f3c5fed90dda1e0dd3c651e8c0be04b18867a0e2aa8352cdfac5f55a8
+- kind: security
+- message: security: Validate webhook secret length requirements
+- checksum: 4ff47dca38ed15370b207b5ab1908704451d1247c37eb3342be0e7ee4c5b9654
