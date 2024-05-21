@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17430
-- when: 2024-05-21T20:16:08Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 17431
+- when: 2024-05-21T20:17:55Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Optimize customer search query performance (#9430)
-- checksum: f9217565c6381267380c71f44ab44523be8221525ffe48c6cc99fa0c0566188d
+- kind: fix
+- message: Fix leave balance double-decrement (#9431)
+- checksum: d211565f186bb4ff109ba5657976ea173635023fa976c734abf1ebfc82061a11
