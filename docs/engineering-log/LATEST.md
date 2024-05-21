@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17416
-- when: 2024-05-21T12:41:54Z
+- commit_index: 17417
+- when: 2024-05-21T13:46:02Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
 - kind: feat
-- message: Add employee profile linked to users behind feature flag
-- checksum: 4a79b2e280c4935bdbf39837e5a3fdaa0b615e9e6980240163f99ac6922027f6
+- message: feat: Add API key management for integrations for multi-tenant path
+- checksum: a42e0e6ff57c7aea5034cb25b54dcca84fe5bec5606e2c007c49a6613d7222cf
