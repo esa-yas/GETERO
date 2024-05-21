@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17434 / 37897
+Progress: 17435 / 37897
 
-- `2024-05-20T16:20:18Z` — **Theo Martin**: fix: Fix leave balance double-decrement for multi-tenant path
 - `2024-05-20T17:14:33Z` — **Leo Petrov**: fix: Fix race condition in notification queue across packages
 - `2024-05-20T17:19:15Z` — **Riley Brooks**: Add opportunity amount forecasting fields with better error codes
 - `2024-05-20T18:29:41Z` — **Elena Rossi**: chore: Bump Fastify and security-related plugins after incident review
@@ -44,3 +43,4 @@ Progress: 17434 / 37897
 - `2024-05-21T20:29:53Z` — **Theo Martin**: feat: Add sales pipeline and stage transitions
 - `2024-05-21T20:54:18Z` — **Marcus Webb**: chore: Refresh seed data for demo organization across packages
 - `2024-05-21T21:19:40Z` — **Sofia Park**: security: Validate webhook secret length requirements in API gateway
+- `2024-05-21T23:02:25Z` — **Hannah Lind**: Fix task assignee unique constraint clash (#9435)
