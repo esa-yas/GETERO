@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17433
-- when: 2024-05-21T20:54:18Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 17434
+- when: 2024-05-21T21:19:40Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Refresh seed data for demo organization across packages
-- checksum: 5644ef78b3ec62f5551cc99de77bbd621221400683acf50d9609ce18ea33f2b6
+- kind: security
+- message: security: Validate webhook secret length requirements in API gateway
+- checksum: c70134dc24131a69ad85ced2be43e6800fe884bff26985f2720829ef279d47c0
