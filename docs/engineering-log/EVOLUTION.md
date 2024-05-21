@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17413 / 37897
+Progress: 17414 / 37897
 
-- `2024-05-19T20:44:59Z` — **Noah Okonkwo**: Fix course enrollment capacity race
 - `2024-05-19T22:23:04Z` — **Noah Okonkwo**: Fix race condition in notification queue
 - `2024-05-19T23:38:36Z` — **Kai Nakamura**: feat: Add lead capture and qualification workflow
 - `2024-05-20T03:09:03Z` — **Sofia Park**: Document CRM pipeline stage contracts after incident review
@@ -44,3 +43,4 @@ Progress: 17413 / 37897
 - `2024-05-21T09:09:42Z` — **Riley Brooks**: test: Add contract validation schema tests
 - `2024-05-21T10:00:30Z` — **Kai Nakamura**: test: Add project kanban move regression tests in API gateway
 - `2024-05-21T10:25:17Z` — **Marcus Webb**: chore: Bump Fastify and security-related plugins after incident review
+- `2024-05-21T10:49:28Z` — **Hannah Lind**: Add LMS course and lesson schema
