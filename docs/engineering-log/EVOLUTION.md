@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17409 / 37897
+Progress: 17410 / 37897
 
-- `2024-05-19T14:55:15Z` — **Elena Rossi**: perf: Improve database indexing strategy for CRM behind feature flag
 - `2024-05-19T17:46:01Z` — **Kai Nakamura**: Enforce tenant isolation on CRM list endpoints (#9371)
 - `2024-05-19T19:31:32Z` — **Noah Okonkwo**: Batch notification inserts for burst events behind feature flag
 - `2024-05-19T20:14:23Z` — **Noah Okonkwo**: Validate webhook secret length requirements across packages
@@ -44,3 +43,4 @@ Progress: 17409 / 37897
 - `2024-05-21T06:11:51Z` — **Hannah Lind**: Refresh seed data for demo organization with better error codes
 - `2024-05-21T07:50:21Z` — **Hannah Lind**: feat: Add time entry logging API across packages
 - `2024-05-21T08:04:02Z` — **Hannah Lind**: security: Audit log permission grant/revoke events with better error codes
+- `2024-05-21T08:31:29Z` — **Elena Rossi**: docs: Add HR leave policy configuration guide

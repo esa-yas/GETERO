@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17409
-- when: 2024-05-21T08:04:02Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 17410
+- when: 2024-05-21T08:31:29Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: security
-- message: security: Audit log permission grant/revoke events with better error codes
-- checksum: 9e8cb8d0dae84c739b618e78c50782936287ed9465754f37f1a2e1d7e4f265ba
+- kind: docs
+- message: docs: Add HR leave policy configuration guide
+- checksum: df79e1af22a853b5225a037ae8a9fe845cf57058d84ff2bf23d1fe4876884bd7
