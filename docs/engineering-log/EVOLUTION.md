@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17420 / 37897
+Progress: 17421 / 37897
 
-- `2024-05-20T07:40:07Z` — **Sofia Park**: test: Add leave approval workflow tests
 - `2024-05-20T08:51:54Z` — **Leo Petrov**: Add employee goals and check-ins
 - `2024-05-20T08:52:45Z` — **Theo Martin**: feat: Add CRM customer profile model
 - `2024-05-20T10:00:20Z` — **Hannah Lind**: Refresh seed data for demo organization
@@ -44,3 +43,4 @@ Progress: 17420 / 37897
 - `2024-05-21T14:25:47Z` — **Leo Petrov**: refactor: Normalize list DTO mappers across modules
 - `2024-05-21T15:20:29Z` — **Leo Petrov**: test: Add contract validation schema tests after incident review
 - `2024-05-21T16:49:20Z` — **Leo Petrov**: test: Expand CRM customer search unit tests after incident review
+- `2024-05-21T17:14:31Z` — **Leo Petrov**: Restrict role assignment to org admins behind feature flag
