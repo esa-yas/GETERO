@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17417
-- when: 2024-05-21T13:46:02Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 17418
+- when: 2024-05-21T14:25:47Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add API key management for integrations for multi-tenant path
-- checksum: a42e0e6ff57c7aea5034cb25b54dcca84fe5bec5606e2c007c49a6613d7222cf
+- kind: refactor
+- message: refactor: Normalize list DTO mappers across modules
+- checksum: 5833aafcf40a3a521afbc1296413a69062fc9f5f81458220ea9347e6e3c24871
