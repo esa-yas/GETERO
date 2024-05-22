@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17459
-- when: 2024-05-22T18:10:16Z
+- commit_index: 17460
+- when: 2024-05-22T18:20:53Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: security
-- message: security: Enforce tenant isolation on CRM list endpoints in API gateway
-- checksum: 3f9d4f7f609b45f72f24f33051db2d355cbfc871768bd0a8715873d71d86a01c
+- kind: fix
+- message: fix: Fix exam attempt score rounding
+- checksum: 408a22c965b4638b06e073a3c42b9dc261b43e79200dc50489ca7286b53c470b

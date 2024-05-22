@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17459 / 37897
+Progress: 17460 / 37897
 
-- `2024-05-21T16:49:20Z` — **Leo Petrov**: test: Expand CRM customer search unit tests after incident review
 - `2024-05-21T17:14:31Z` — **Leo Petrov**: Restrict role assignment to org admins behind feature flag
 - `2024-05-21T17:23:08Z` — **Leo Petrov**: Add covering indexes for task board queries
 - `2024-05-21T17:57:32Z` — **Jonah Blake**: Fix pipeline stage reorder off-by-one
@@ -44,3 +43,4 @@ Progress: 17459 / 37897
 - `2024-05-22T17:56:03Z` — **Hannah Lind**: Bump Fastify and security-related plugins for multi-tenant path
 - `2024-05-22T18:09:57Z` — **Sofia Park**: test: Add project kanban move regression tests (#9458)
 - `2024-05-22T18:10:16Z` — **Priya Nair**: security: Enforce tenant isolation on CRM list endpoints in API gateway
+- `2024-05-22T18:20:53Z` — **Priya Nair**: fix: Fix exam attempt score rounding
