@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17444
-- when: 2024-05-22T11:59:06Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 17445
+- when: 2024-05-22T12:29:52Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: feat
-- message: Add opportunity amount forecasting fields after incident review
-- checksum: ab8b989e51c12ada41aceb62da32eb63b7c33dae1081b17f342d961f33bed65a
+- kind: security
+- message: security: Add signed URL pattern for file downloads
+- checksum: be0b6b8be695b6b12aacf1ccaecbc04d898f8c019c4d13f22d8e1ca5ccdb6b3b
