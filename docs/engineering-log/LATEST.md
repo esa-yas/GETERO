@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17450
-- when: 2024-05-22T13:12:18Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 17451
+- when: 2024-05-22T13:14:13Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: security
-- message: security: Audit log permission grant/revoke events
-- checksum: 081ae4fc25d4d5423d71b5dbbd3e44eb4cb24eaa8e0b13362e2aa61c0f43d0ba
+- kind: feat
+- message: feat: Add learning path composition in API gateway
+- checksum: aaa23e1d5fbb3f431ed6aff0bf7bc0a3546c3744fb49a4da29d0bb88ad36f7ec
