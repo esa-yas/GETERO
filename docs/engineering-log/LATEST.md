@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17448
-- when: 2024-05-22T12:54:34Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 17449
+- when: 2024-05-22T13:10:46Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Expand roadmap for education module epics
-- checksum: 0f6bfb79666f388a11c69be8510be7bccc298bf5d40c3cf529c14e9391997ab2
+- kind: test
+- message: Add integration tests for lead conversion for multi-tenant path
+- checksum: f09713e4d8222f65e0ff3e6103ff9c500dedd1b965edf14201b5fa4f1c007f7b
