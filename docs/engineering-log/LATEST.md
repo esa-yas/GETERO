@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17436
-- when: 2024-05-22T03:39:24Z
+- commit_index: 17437
+- when: 2024-05-22T06:27:50Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add API key management for integrations
-- checksum: 8bb6fc1110e82f395342d7d950fee788ba47b8632072041f94f2e2b411b7dc4f
+- kind: refactor
+- message: refactor: Normalize list DTO mappers across modules
+- checksum: 184d862887d70d4b9b26da531e4f656b10bd6ae0d3c869042b373d91320be4ea
