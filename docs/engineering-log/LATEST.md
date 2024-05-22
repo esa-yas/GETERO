@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17458
-- when: 2024-05-22T18:09:57Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 17459
+- when: 2024-05-22T18:10:16Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add project kanban move regression tests (#9458)
-- checksum: 2fdb8f536996389b8655ce241cd3da988ed1d97081b0cafe6a1a677bf78ab94f
+- kind: security
+- message: security: Enforce tenant isolation on CRM list endpoints in API gateway
+- checksum: 3f9d4f7f609b45f72f24f33051db2d355cbfc871768bd0a8715873d71d86a01c
