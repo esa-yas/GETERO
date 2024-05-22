@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17446 / 37897
+Progress: 17447 / 37897
 
-- `2024-05-21T06:11:51Z` — **Hannah Lind**: Refresh seed data for demo organization with better error codes
 - `2024-05-21T07:50:21Z` — **Hannah Lind**: feat: Add time entry logging API across packages
 - `2024-05-21T08:04:02Z` — **Hannah Lind**: security: Audit log permission grant/revoke events with better error codes
 - `2024-05-21T08:31:29Z` — **Elena Rossi**: docs: Add HR leave policy configuration guide
@@ -44,3 +43,4 @@ Progress: 17446 / 37897
 - `2024-05-22T11:59:06Z` — **Kai Nakamura**: Add opportunity amount forecasting fields after incident review
 - `2024-05-22T12:29:52Z` — **Noah Okonkwo**: security: Add signed URL pattern for file downloads
 - `2024-05-22T12:42:05Z` — **Elena Rossi**: test: Expand CRM customer search unit tests after incident review
+- `2024-05-22T12:48:13Z` — **Noah Okonkwo**: fix: Fix leave balance double-decrement
