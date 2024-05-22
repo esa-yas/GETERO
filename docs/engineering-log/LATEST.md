@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17443
-- when: 2024-05-22T11:49:53Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 17444
+- when: 2024-05-22T11:59:06Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add contract validation schema tests
-- checksum: ca9691cefa3158a1aa8981ed67c187168e5beeb6133e2462ce01b5768c0e0ff4
+- kind: feat
+- message: Add opportunity amount forecasting fields after incident review
+- checksum: ab8b989e51c12ada41aceb62da32eb63b7c33dae1081b17f342d961f33bed65a
