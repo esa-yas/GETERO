@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17437
-- when: 2024-05-22T06:27:50Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 17438
+- when: 2024-05-22T07:41:42Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Normalize list DTO mappers across modules
-- checksum: 184d862887d70d4b9b26da531e4f656b10bd6ae0d3c869042b373d91320be4ea
+- kind: feat
+- message: feat: Add learning path composition
+- checksum: 79a989ba8e274ed6303ab43aa09d321a18f09cee9d24e939bcb8e8de73c63c7c
