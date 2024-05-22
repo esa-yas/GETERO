@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17453
-- when: 2024-05-22T15:35:34Z
+- commit_index: 17454
+- when: 2024-05-22T15:44:38Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix race condition in notification queue
-- checksum: 84ba959c66f245f3ef1d354dbde8d2651df006bdcd8c9f236b84ac9b93faee6a
+- kind: feat
+- message: Add Kanban column configuration per project after incident review
+- checksum: 9e5dcf4481d0f0bc865d01e4a9e7d87cdfdbe2de2fa7b82ef62d9030bff6e4a0
