@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17452
-- when: 2024-05-22T14:58:30Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 17453
+- when: 2024-05-22T15:35:34Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: feat
-- message: Add skills taxonomy and employee skills for multi-tenant path
-- checksum: ef2ba61af59815d8913b416a08742982f822b4f8555784bdabf7b73acae1472f
+- kind: fix
+- message: Fix race condition in notification queue
+- checksum: 84ba959c66f245f3ef1d354dbde8d2651df006bdcd8c9f236b84ac9b93faee6a
