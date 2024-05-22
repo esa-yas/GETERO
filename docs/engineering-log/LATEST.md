@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17440
-- when: 2024-05-22T08:26:13Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 17441
+- when: 2024-05-22T08:31:36Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Reorganize Fastify plugin registration order
-- checksum: 376836629c7232bf6625201698d022b95cd10d93c0eac852a644bc288141a4d6
+- kind: test
+- message: test: Add integration tests for lead conversion across packages
+- checksum: 9a62405053d9ff4b2decd15f86f4abd106e92634f80a5fc6a815218c5bb4b0ba

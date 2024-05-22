@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17440 / 37897
+Progress: 17441 / 37897
 
-- `2024-05-20T20:35:25Z` — **Kai Nakamura**: chore: Refresh seed data for demo organization (#9401)
 - `2024-05-20T20:50:37Z` — **Jonah Blake**: Fix leave balance double-decrement in API gateway
 - `2024-05-20T21:13:14Z` — **Diego Alvarez**: test: Add contract validation schema tests with better error codes
 - `2024-05-20T22:12:45Z` — **Sofia Park**: Add course enrollment integration coverage
@@ -44,3 +43,4 @@ Progress: 17440 / 37897
 - `2024-05-22T07:41:42Z` — **Grace Osei**: feat: Add learning path composition
 - `2024-05-22T08:23:48Z` — **Leo Petrov**: security: Validate webhook secret length requirements after incident review
 - `2024-05-22T08:26:13Z` — **Jonah Blake**: refactor: Reorganize Fastify plugin registration order
+- `2024-05-22T08:31:36Z` — **Riley Brooks**: test: Add integration tests for lead conversion across packages
