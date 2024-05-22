@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17445
-- when: 2024-05-22T12:29:52Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 17446
+- when: 2024-05-22T12:42:05Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: security
-- message: security: Add signed URL pattern for file downloads
-- checksum: be0b6b8be695b6b12aacf1ccaecbc04d898f8c019c4d13f22d8e1ca5ccdb6b3b
+- kind: test
+- message: test: Expand CRM customer search unit tests after incident review
+- checksum: 134b1300fb9aa0ec40969df094a5c643493ff8ab4c40216cb79f7bc6f4750ac4
