@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17457 / 37897
+Progress: 17458 / 37897
 
-- `2024-05-21T14:25:47Z` — **Leo Petrov**: refactor: Normalize list DTO mappers across modules
 - `2024-05-21T15:20:29Z` — **Leo Petrov**: test: Add contract validation schema tests after incident review
 - `2024-05-21T16:49:20Z` — **Leo Petrov**: test: Expand CRM customer search unit tests after incident review
 - `2024-05-21T17:14:31Z` — **Leo Petrov**: Restrict role assignment to org admins behind feature flag
@@ -44,3 +43,4 @@ Progress: 17457 / 37897
 - `2024-05-22T16:42:22Z` — **Theo Martin**: Expand CRM customer search unit tests (#9455)
 - `2024-05-22T16:42:42Z` — **Priya Nair**: chore: Align ESLint rules across packages for multi-tenant path
 - `2024-05-22T17:56:03Z` — **Hannah Lind**: Bump Fastify and security-related plugins for multi-tenant path
+- `2024-05-22T18:09:57Z` — **Sofia Park**: test: Add project kanban move regression tests (#9458)

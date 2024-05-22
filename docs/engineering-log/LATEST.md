@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17457
-- when: 2024-05-22T17:56:03Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 17458
+- when: 2024-05-22T18:09:57Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: chore
-- message: Bump Fastify and security-related plugins for multi-tenant path
-- checksum: b473f79aef9269c55434b46f03b3c5a12c150842366652f3d9fa01a88eaa26e1
+- kind: test
+- message: test: Add project kanban move regression tests (#9458)
+- checksum: 2fdb8f536996389b8655ce241cd3da988ed1d97081b0cafe6a1a677bf78ab94f
