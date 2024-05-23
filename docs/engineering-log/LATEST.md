@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17473
-- when: 2024-05-23T09:12:42Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 17474
+- when: 2024-05-23T10:18:04Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: feat
-- message: Add customer communication history notes
-- checksum: b73cd1420635dcba9e3a45943e65d16253c568aea1bb01a70e963221d9b705dd
+- kind: docs
+- message: Add HR leave policy configuration guide (#9474)
+- checksum: 19e7e39e89de029c04cb2de89a8fc1bca802affd90948d560555c5c131ef6d6d
