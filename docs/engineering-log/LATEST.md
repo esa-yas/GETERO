@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17481
-- when: 2024-05-23T13:46:00Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 17482
+- when: 2024-05-23T14:01:02Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Add covering indexes for task board queries (#9481)
-- checksum: 22b1d18998dbb070203fd77ccb26034a52662f51bc9fbcb2ea89b161eb7d1c40
+- kind: feat
+- message: Add customer communication history notes in API gateway
+- checksum: b415ab00410cf78e4fa8a9f04b77a0cdc8c40ab5398b7fce128c6351dce38ec7
