@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17493 / 37897
+Progress: 17494 / 37897
 
-- `2024-05-22T15:44:38Z` — **Kai Nakamura**: Add Kanban column configuration per project after incident review
 - `2024-05-22T16:42:22Z` — **Theo Martin**: Expand CRM customer search unit tests (#9455)
 - `2024-05-22T16:42:42Z` — **Priya Nair**: chore: Align ESLint rules across packages for multi-tenant path
 - `2024-05-22T17:56:03Z` — **Hannah Lind**: Bump Fastify and security-related plugins for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 17493 / 37897
 - `2024-05-23T17:26:32Z` — **Sofia Park**: feat: Add lead capture and qualification workflow across packages
 - `2024-05-23T17:33:43Z` — **Leo Petrov**: docs: Document CRM pipeline stage contracts behind feature flag
 - `2024-05-23T18:03:12Z` — **Hannah Lind**: Fix file upload MIME allowlist bypass for multi-tenant path
+- `2024-05-23T18:17:00Z` — **Hannah Lind**: Fix leave balance double-decrement

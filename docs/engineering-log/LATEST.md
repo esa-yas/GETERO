@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17493
-- when: 2024-05-23T18:03:12Z
+- commit_index: 17494
+- when: 2024-05-23T18:17:00Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
 - kind: fix
-- message: Fix file upload MIME allowlist bypass for multi-tenant path
-- checksum: bf047f13564c335059a9775bbd32e28818f6c7e1c8cd9c76a433646e8c54b6e4
+- message: Fix leave balance double-decrement
+- checksum: f46e3900d446cbc409b1e5f2a17e45b51b9f9c533f6ac71e62e344b60a4ee3eb
