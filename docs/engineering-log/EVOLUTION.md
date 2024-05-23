@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17496 / 37897
+Progress: 17497 / 37897
 
-- `2024-05-22T17:56:03Z` — **Hannah Lind**: Bump Fastify and security-related plugins for multi-tenant path
 - `2024-05-22T18:09:57Z` — **Sofia Park**: test: Add project kanban move regression tests (#9458)
 - `2024-05-22T18:10:16Z` — **Priya Nair**: security: Enforce tenant isolation on CRM list endpoints in API gateway
 - `2024-05-22T18:20:53Z` — **Priya Nair**: fix: Fix exam attempt score rounding
@@ -44,3 +43,4 @@ Progress: 17496 / 37897
 - `2024-05-23T18:17:00Z` — **Hannah Lind**: Fix leave balance double-decrement
 - `2024-05-23T18:19:34Z` — **Hannah Lind**: Fix task assignee unique constraint clash (#9495)
 - `2024-05-23T19:35:13Z` — **Grace Osei**: test: Add project kanban move regression tests across packages
+- `2024-05-23T19:38:21Z` — **Theo Martin**: security: Audit log permission grant/revoke events for multi-tenant path
