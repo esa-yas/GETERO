@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17466
-- when: 2024-05-23T07:12:07Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 17467
+- when: 2024-05-23T07:19:37Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: perf
-- message: Cache dashboard KPI partial aggregates
-- checksum: f39ef7ed246be2cb9a066556c79a40fca0897d8a8ad261016c7820362034fcab
+- kind: fix
+- message: fix: Fix exam attempt score rounding (#9467)
+- checksum: 0d480db11781a5db6f80477a425570f6fc2b0d1ac7cbf198a9cf1a9aa5b25f3c
