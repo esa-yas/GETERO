@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17470
-- when: 2024-05-23T08:32:55Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 17471
+- when: 2024-05-23T08:43:29Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix leave balance double-decrement (#9470)
-- checksum: e2d0f86c707018b30b859f47dd0864b7bf5b6ab7837bbd1c531af47797f86183
+- kind: test
+- message: Add contract validation schema tests
+- checksum: fad9db284e4ef93cd5e0a217ddbdfdb34583d8c9a8432ef05e7760d8a6eb841f
