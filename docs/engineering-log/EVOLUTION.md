@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17476 / 37897
+Progress: 17477 / 37897
 
-- `2024-05-22T06:27:50Z` — **Diego Alvarez**: refactor: Normalize list DTO mappers across modules
 - `2024-05-22T07:41:42Z` — **Grace Osei**: feat: Add learning path composition
 - `2024-05-22T08:23:48Z` — **Leo Petrov**: security: Validate webhook secret length requirements after incident review
 - `2024-05-22T08:26:13Z` — **Jonah Blake**: refactor: Reorganize Fastify plugin registration order
@@ -44,3 +43,4 @@ Progress: 17476 / 37897
 - `2024-05-23T10:18:04Z` — **Elena Rossi**: Add HR leave policy configuration guide (#9474)
 - `2024-05-23T10:42:20Z` — **Elena Rossi**: test: Add course enrollment integration coverage
 - `2024-05-23T11:22:37Z` — **Grace Osei**: refactor: Simplify LMS progress calculation pipeline after incident review
+- `2024-05-23T11:23:21Z` — **Diego Alvarez**: Fix sprint date validation when overlapping in API gateway
