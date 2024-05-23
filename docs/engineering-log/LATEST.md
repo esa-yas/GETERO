@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17482
-- when: 2024-05-23T14:01:02Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 17483
+- when: 2024-05-23T14:40:00Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: feat
-- message: Add customer communication history notes in API gateway
-- checksum: b415ab00410cf78e4fa8a9f04b77a0cdc8c40ab5398b7fce128c6351dce38ec7
+- kind: refactor
+- message: refactor: Simplify LMS progress calculation pipeline
+- checksum: 560574a301125d2e86142c91d49587f1e304ecc8fe4b0822ec38e3aca4896728
