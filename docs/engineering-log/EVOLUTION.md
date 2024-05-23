@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17467 / 37897
+Progress: 17468 / 37897
 
-- `2024-05-21T19:20:59Z` — **Riley Brooks**: Add leave approval workflow tests
 - `2024-05-21T19:56:41Z` — **Marcus Webb**: Add project kanban move regression tests (#9429)
 - `2024-05-21T20:16:08Z` — **Elena Rossi**: perf: Optimize customer search query performance (#9430)
 - `2024-05-21T20:17:55Z` — **Marcus Webb**: Fix leave balance double-decrement (#9431)
@@ -44,3 +43,4 @@ Progress: 17467 / 37897
 - `2024-05-23T07:03:10Z` — **Ava Chen**: feat: Add certificate issuance records
 - `2024-05-23T07:12:07Z` — **Noah Okonkwo**: Cache dashboard KPI partial aggregates
 - `2024-05-23T07:19:37Z` — **Leo Petrov**: fix: Fix exam attempt score rounding (#9467)
+- `2024-05-23T07:22:28Z` — **Theo Martin**: Fix soft-deleted customers appearing in search (#9468)
