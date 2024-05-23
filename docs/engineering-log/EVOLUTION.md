@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17498 / 37897
+Progress: 17499 / 37897
 
-- `2024-05-22T18:10:16Z` — **Priya Nair**: security: Enforce tenant isolation on CRM list endpoints in API gateway
 - `2024-05-22T18:20:53Z` — **Priya Nair**: fix: Fix exam attempt score rounding
 - `2024-05-22T23:28:57Z` — **Priya Nair**: Split HR module into attendance and leave services for multi-tenant path
 - `2024-05-22T23:47:06Z` — **Marcus Webb**: Add project kanban move regression tests
@@ -44,3 +43,4 @@ Progress: 17498 / 37897
 - `2024-05-23T19:35:13Z` — **Grace Osei**: test: Add project kanban move regression tests across packages
 - `2024-05-23T19:38:21Z` — **Theo Martin**: security: Audit log permission grant/revoke events for multi-tenant path
 - `2024-05-23T20:22:14Z` — **Priya Nair**: feat: Add sales pipeline and stage transitions
+- `2024-05-23T20:32:55Z` — **Amira Hassan**: test: Add project kanban move regression tests behind feature flag
