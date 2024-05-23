@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17491 / 37897
+Progress: 17492 / 37897
 
-- `2024-05-22T14:58:30Z` — **Leo Petrov**: Add skills taxonomy and employee skills for multi-tenant path
 - `2024-05-22T15:35:34Z` — **Kai Nakamura**: Fix race condition in notification queue
 - `2024-05-22T15:44:38Z` — **Kai Nakamura**: Add Kanban column configuration per project after incident review
 - `2024-05-22T16:42:22Z` — **Theo Martin**: Expand CRM customer search unit tests (#9455)
@@ -44,3 +43,4 @@ Progress: 17491 / 37897
 - `2024-05-23T16:44:13Z` — **Jonah Blake**: refactor: Extract project permission checks shared helper
 - `2024-05-23T17:01:28Z` — **Jonah Blake**: Validate webhook secret length requirements in API gateway
 - `2024-05-23T17:26:32Z` — **Sofia Park**: feat: Add lead capture and qualification workflow across packages
+- `2024-05-23T17:33:43Z` — **Leo Petrov**: docs: Document CRM pipeline stage contracts behind feature flag
