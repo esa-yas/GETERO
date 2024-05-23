@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17495 / 37897
+Progress: 17496 / 37897
 
-- `2024-05-22T16:42:42Z` — **Priya Nair**: chore: Align ESLint rules across packages for multi-tenant path
 - `2024-05-22T17:56:03Z` — **Hannah Lind**: Bump Fastify and security-related plugins for multi-tenant path
 - `2024-05-22T18:09:57Z` — **Sofia Park**: test: Add project kanban move regression tests (#9458)
 - `2024-05-22T18:10:16Z` — **Priya Nair**: security: Enforce tenant isolation on CRM list endpoints in API gateway
@@ -44,3 +43,4 @@ Progress: 17495 / 37897
 - `2024-05-23T18:03:12Z` — **Hannah Lind**: Fix file upload MIME allowlist bypass for multi-tenant path
 - `2024-05-23T18:17:00Z` — **Hannah Lind**: Fix leave balance double-decrement
 - `2024-05-23T18:19:34Z` — **Hannah Lind**: Fix task assignee unique constraint clash (#9495)
+- `2024-05-23T19:35:13Z` — **Grace Osei**: test: Add project kanban move regression tests across packages
