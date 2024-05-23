@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17475
-- when: 2024-05-23T10:42:20Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 17476
+- when: 2024-05-23T11:22:37Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add course enrollment integration coverage
-- checksum: 36a43aea99f3829e85f5deeb575d04e8fc72d919199e4fec1775a1c542a53016
+- kind: refactor
+- message: refactor: Simplify LMS progress calculation pipeline after incident review
+- checksum: f4686bba0a850659c6318d38c440b8f379558556d32eff231b1a935f5c31d3cf
