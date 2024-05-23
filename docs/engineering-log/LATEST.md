@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17483
-- when: 2024-05-23T14:40:00Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 17484
+- when: 2024-05-23T14:57:32Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Simplify LMS progress calculation pipeline
-- checksum: 560574a301125d2e86142c91d49587f1e304ecc8fe4b0822ec38e3aca4896728
+- kind: feat
+- message: feat: Add milestone tracking for projects
+- checksum: 48723abe5cb477ab7351723ffd8d65920efca59a0a2f1a5cfa1a12d3ed745c66
