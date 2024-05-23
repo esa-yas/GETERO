@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17480
-- when: 2024-05-23T12:18:03Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 17481
+- when: 2024-05-23T13:46:00Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: chore
-- message: Align ESLint rules across packages with better error codes
-- checksum: e06dd8947e18d3d093cdec4ce648a8789e4b14f98041a43e33cbd2226d231483
+- kind: perf
+- message: perf: Add covering indexes for task board queries (#9481)
+- checksum: 22b1d18998dbb070203fd77ccb26034a52662f51bc9fbcb2ea89b161eb7d1c40
