@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17472
-- when: 2024-05-23T08:52:14Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 17473
+- when: 2024-05-23T09:12:42Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: refactor
-- message: Normalize list DTO mappers across modules
-- checksum: dafe69a83596687bba7824d076a389d4cfab441f8ae5b7f86ccaf40a2af7ea6c
+- kind: feat
+- message: Add customer communication history notes
+- checksum: b73cd1420635dcba9e3a45943e65d16253c568aea1bb01a70e963221d9b705dd
