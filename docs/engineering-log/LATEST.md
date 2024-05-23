@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17479
-- when: 2024-05-23T12:00:12Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 17480
+- when: 2024-05-23T12:18:03Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Extract project permission checks shared helper (#9479)
-- checksum: 51db64471d27d57cf8501792583deaab91003b0bc6844d23547c306740222fa3
+- kind: chore
+- message: Align ESLint rules across packages with better error codes
+- checksum: e06dd8947e18d3d093cdec4ce648a8789e4b14f98041a43e33cbd2226d231483
