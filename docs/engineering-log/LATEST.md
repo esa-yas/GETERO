@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17468
-- when: 2024-05-23T07:22:28Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 17469
+- when: 2024-05-23T08:10:24Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix soft-deleted customers appearing in search (#9468)
-- checksum: 48c785ab06bb92d754c113ea941f443d43ebcf735f8e08860baf8ffc8a3836b8
+- kind: docs
+- message: docs: Expand roadmap for education module epics behind feature flag
+- checksum: 81e750de5284ca6f4cc7c0f20406679e4026c1771c113e71efc774b7e88561f8
