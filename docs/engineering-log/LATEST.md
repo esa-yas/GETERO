@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17471
-- when: 2024-05-23T08:43:29Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 17472
+- when: 2024-05-23T08:52:14Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: test
-- message: Add contract validation schema tests
-- checksum: fad9db284e4ef93cd5e0a217ddbdfdb34583d8c9a8432ef05e7760d8a6eb841f
+- kind: refactor
+- message: Normalize list DTO mappers across modules
+- checksum: dafe69a83596687bba7824d076a389d4cfab441f8ae5b7f86ccaf40a2af7ea6c
