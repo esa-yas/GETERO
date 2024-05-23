@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17465
-- when: 2024-05-23T07:03:10Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 17466
+- when: 2024-05-23T07:12:07Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add certificate issuance records
-- checksum: a8c9dfe69c161d8789075ea4c47013c442a676975af819d6b3a5127734f8e5d9
+- kind: perf
+- message: Cache dashboard KPI partial aggregates
+- checksum: f39ef7ed246be2cb9a066556c79a40fca0897d8a8ad261016c7820362034fcab
