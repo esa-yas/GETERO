@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17486 / 37897
+Progress: 17487 / 37897
 
-- `2024-05-22T12:48:13Z` — **Noah Okonkwo**: fix: Fix leave balance double-decrement
 - `2024-05-22T12:54:34Z` — **Leo Petrov**: docs: Expand roadmap for education module epics
 - `2024-05-22T13:10:46Z` — **Priya Nair**: Add integration tests for lead conversion for multi-tenant path
 - `2024-05-22T13:12:18Z` — **Priya Nair**: security: Audit log permission grant/revoke events
@@ -44,3 +43,4 @@ Progress: 17486 / 37897
 - `2024-05-23T14:57:32Z` — **Elena Rossi**: feat: Add milestone tracking for projects
 - `2024-05-23T15:21:38Z` — **Riley Brooks**: perf: Add covering indexes for task board queries (#9485)
 - `2024-05-23T15:52:33Z` — **Leo Petrov**: feat: Add sprint planning entities (#9486)
+- `2024-05-23T16:01:24Z` — **Kai Nakamura**: Add LMS course and lesson schema

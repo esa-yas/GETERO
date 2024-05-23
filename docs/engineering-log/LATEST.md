@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17486
-- when: 2024-05-23T15:52:33Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 17487
+- when: 2024-05-23T16:01:24Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add sprint planning entities (#9486)
-- checksum: 7b3ebb8b0afadbbb30ecb4c783e53d3c301b00e7679aa155bd03474e671d5983
+- message: Add LMS course and lesson schema
+- checksum: cc57aa2f6acae6e434f2c4c72c03c6d74e20bf782e8d417dd1ebb8198a88c23f
