@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17494
-- when: 2024-05-23T18:17:00Z
+- commit_index: 17495
+- when: 2024-05-23T18:19:34Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
 - kind: fix
-- message: Fix leave balance double-decrement
-- checksum: f46e3900d446cbc409b1e5f2a17e45b51b9f9c533f6ac71e62e344b60a4ee3eb
+- message: Fix task assignee unique constraint clash (#9495)
+- checksum: cb69f0bab3b3206a115bdab9a9e66acb0e31ed2452054d39e232a9182b954c3c
