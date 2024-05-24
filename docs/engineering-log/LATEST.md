@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17515
-- when: 2024-05-24T13:01:10Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 17516
+- when: 2024-05-24T13:10:07Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Align ESLint rules across packages with better error codes
-- checksum: e431ea1a7fda998a1a729b36916ca7a287323b10cbbfb66c22af4d6b4f1deffa
+- kind: test
+- message: Add course enrollment integration coverage
+- checksum: 25b74eabfc5df27166fa5b7599001e53cedb7b2db3343e7f3347615ad88a679e
