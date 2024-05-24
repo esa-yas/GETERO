@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17520
-- when: 2024-05-24T16:40:24Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 17521
+- when: 2024-05-24T17:06:36Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add exam and question bank models for multi-tenant path
-- checksum: 7a6bdb2301e3fae12b8664b9bdfa13bb9aeafb01ee3dac4334826b65b39cb416
+- message: feat: Add lead capture and qualification workflow
+- checksum: 78db23d15c97af51ed31b2c5ae4c9f06201a3fc43a8f4ae69bbf49621b0cad76
