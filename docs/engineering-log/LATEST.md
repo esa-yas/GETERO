@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17510
-- when: 2024-05-24T09:45:37Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 17511
+- when: 2024-05-24T09:59:23Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: feat
-- message: Add assignment submission flow
-- checksum: 1f78e6daed5e2bdc08568b573a289850bb4a986d6a5c3ebc687cbd470e2515bb
+- kind: docs
+- message: Document LMS certificate generation rules after incident review
+- checksum: a437d0ae812254b7536643e3fcaf38b5ec8475b8beec3105fe23503efe270ccc
