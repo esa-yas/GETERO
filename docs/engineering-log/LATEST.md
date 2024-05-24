@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17527
-- when: 2024-05-24T20:09:44Z
+- commit_index: 17528
+- when: 2024-05-24T20:34:06Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix soft-deleted customers appearing in search behind feature flag
-- checksum: 1304d52480e29825572f50fa16f9a04052fd2f1b22343be3845c2ba9b4c2bbef
+- kind: security
+- message: security: Audit log permission grant/revoke events
+- checksum: 6f597467a5542df8c7ad9758026b9b5e64625651eb0624d8f90bbf7a81d0eb25

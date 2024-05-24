@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17527 / 37897
+Progress: 17528 / 37897
 
-- `2024-05-23T16:40:14Z` — **Kai Nakamura**: Add sales pipeline and stage transitions
 - `2024-05-23T16:44:13Z` — **Jonah Blake**: refactor: Extract project permission checks shared helper
 - `2024-05-23T17:01:28Z` — **Jonah Blake**: Validate webhook secret length requirements in API gateway
 - `2024-05-23T17:26:32Z` — **Sofia Park**: feat: Add lead capture and qualification workflow across packages
@@ -44,3 +43,4 @@ Progress: 17527 / 37897
 - `2024-05-24T18:32:33Z` — **Theo Martin**: security: Add signed URL pattern for file downloads (#9525)
 - `2024-05-24T19:02:42Z` — **Theo Martin**: Add project and task domain models (#9526)
 - `2024-05-24T20:09:44Z` — **Diego Alvarez**: Fix soft-deleted customers appearing in search behind feature flag
+- `2024-05-24T20:34:06Z` — **Diego Alvarez**: security: Audit log permission grant/revoke events
