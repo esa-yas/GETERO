@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17506 / 37897
+Progress: 17507 / 37897
 
-- `2024-05-23T07:19:37Z` — **Leo Petrov**: fix: Fix exam attempt score rounding (#9467)
 - `2024-05-23T07:22:28Z` — **Theo Martin**: Fix soft-deleted customers appearing in search (#9468)
 - `2024-05-23T08:10:24Z` — **Amira Hassan**: docs: Expand roadmap for education module epics behind feature flag
 - `2024-05-23T08:32:55Z` — **Leo Petrov**: fix: Fix leave balance double-decrement (#9470)
@@ -44,3 +43,4 @@ Progress: 17506 / 37897
 - `2024-05-24T02:34:02Z` — **Sofia Park**: Upgrade Prisma and regenerate client
 - `2024-05-24T03:10:19Z` — **Priya Nair**: Fix attendance timezone boundary behind feature flag
 - `2024-05-24T07:05:10Z` — **Riley Brooks**: perf: Batch notification inserts for burst events across packages
+- `2024-05-24T07:18:23Z` — **Ava Chen**: feat: Add sprint planning entities with better error codes

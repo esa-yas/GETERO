@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17506
-- when: 2024-05-24T07:05:10Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 17507
+- when: 2024-05-24T07:18:23Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Batch notification inserts for burst events across packages
-- checksum: f18fc85b32cb5a731a6e1e286b76981ad6e7d6c386a0f5a362fbe1faad366014
+- kind: feat
+- message: feat: Add sprint planning entities with better error codes
+- checksum: a47e26a27590c4e18ac4a909d7d733e74b95bdea557202e7d83eec4bbeb706b6
