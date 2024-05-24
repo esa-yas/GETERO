@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17504 / 37897
+Progress: 17505 / 37897
 
-- `2024-05-23T07:03:10Z` — **Ava Chen**: feat: Add certificate issuance records
 - `2024-05-23T07:12:07Z` — **Noah Okonkwo**: Cache dashboard KPI partial aggregates
 - `2024-05-23T07:19:37Z` — **Leo Petrov**: fix: Fix exam attempt score rounding (#9467)
 - `2024-05-23T07:22:28Z` — **Theo Martin**: Fix soft-deleted customers appearing in search (#9468)
@@ -44,3 +43,4 @@ Progress: 17504 / 37897
 - `2024-05-24T01:43:30Z` — **Ava Chen**: test: Add project kanban move regression tests behind feature flag
 - `2024-05-24T02:13:02Z` — **Leo Petrov**: docs: Expand roadmap for education module epics
 - `2024-05-24T02:34:02Z` — **Sofia Park**: Upgrade Prisma and regenerate client
+- `2024-05-24T03:10:19Z` — **Priya Nair**: Fix attendance timezone boundary behind feature flag

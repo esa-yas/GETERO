@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17504
-- when: 2024-05-24T02:34:02Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 17505
+- when: 2024-05-24T03:10:19Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: chore
-- message: Upgrade Prisma and regenerate client
-- checksum: 84cd5cceae767c49458fac2863c7259f35575f3c4c298ddebc68c00e7e38e1ca
+- kind: fix
+- message: Fix attendance timezone boundary behind feature flag
+- checksum: 20131e18bf9a308ad77db8cd31add350e39765a4206389f8c31ee0c3b528f575
