@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17526 / 37897
+Progress: 17527 / 37897
 
-- `2024-05-23T16:01:24Z` — **Kai Nakamura**: Add LMS course and lesson schema
 - `2024-05-23T16:40:14Z` — **Kai Nakamura**: Add sales pipeline and stage transitions
 - `2024-05-23T16:44:13Z` — **Jonah Blake**: refactor: Extract project permission checks shared helper
 - `2024-05-23T17:01:28Z` — **Jonah Blake**: Validate webhook secret length requirements in API gateway
@@ -44,3 +43,4 @@ Progress: 17526 / 37897
 - `2024-05-24T18:16:32Z` — **Kai Nakamura**: chore: Align ESLint rules across packages
 - `2024-05-24T18:32:33Z` — **Theo Martin**: security: Add signed URL pattern for file downloads (#9525)
 - `2024-05-24T19:02:42Z` — **Theo Martin**: Add project and task domain models (#9526)
+- `2024-05-24T20:09:44Z` — **Diego Alvarez**: Fix soft-deleted customers appearing in search behind feature flag
