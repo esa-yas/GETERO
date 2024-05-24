@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17529
-- when: 2024-05-24T20:49:52Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 17530
+- when: 2024-05-24T22:27:46Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Expand roadmap for education module epics
-- checksum: deacb99624e4bb1c6381e250f37a074ec12b182c5f30b6e41af22d97c5a02cb6
+- kind: fix
+- message: fix: Fix leave balance double-decrement behind feature flag
+- checksum: b4d9f7f51f2ca1f85c05cbf36b8b52be29598cca5f241438fc8900a9525ba61c
