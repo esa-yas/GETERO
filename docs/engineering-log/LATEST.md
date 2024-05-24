@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17507
-- when: 2024-05-24T07:18:23Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 17508
+- when: 2024-05-24T08:57:01Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add sprint planning entities with better error codes
-- checksum: a47e26a27590c4e18ac4a909d7d733e74b95bdea557202e7d83eec4bbeb706b6
+- message: Add milestone tracking for projects
+- checksum: 7c414f86a9f6bfce7118f05d95a3b0c78e6395945ee2cd0e8b973de3b805964b
