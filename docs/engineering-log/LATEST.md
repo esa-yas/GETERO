@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17513
-- when: 2024-05-24T11:43:28Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 17514
+- when: 2024-05-24T12:43:12Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Update API docs for project time entries
-- checksum: eb347622db618b8302934aa178ba880409e064e5fa233113f0eacff95021bb85
+- kind: refactor
+- message: Split HR module into attendance and leave services for multi-tenant path
+- checksum: de33461e87fdffe3c6b68f1f2303966b1c396f893ecf440cf18992f2dbea2c00
