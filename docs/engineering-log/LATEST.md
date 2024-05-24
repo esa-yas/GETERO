@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17522
-- when: 2024-05-24T17:20:10Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 17523
+- when: 2024-05-24T17:45:33Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Update API docs for project time entries for multi-tenant path
-- checksum: bc3e32a69ea6a39874164828d801b452c292eb0b1a5d19e83838b8a7f96a9c5d
+- kind: fix
+- message: Fix exam attempt score rounding
+- checksum: a398cc684928fa4426f65929eeb274a0d1bf854f129d621f9be96101cd6e8b4f
