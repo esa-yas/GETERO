@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17528
-- when: 2024-05-24T20:34:06Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 17529
+- when: 2024-05-24T20:49:52Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: security
-- message: security: Audit log permission grant/revoke events
-- checksum: 6f597467a5542df8c7ad9758026b9b5e64625651eb0624d8f90bbf7a81d0eb25
+- kind: docs
+- message: docs: Expand roadmap for education module epics
+- checksum: deacb99624e4bb1c6381e250f37a074ec12b182c5f30b6e41af22d97c5a02cb6

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17528 / 37897
+Progress: 17529 / 37897
 
-- `2024-05-23T16:44:13Z` — **Jonah Blake**: refactor: Extract project permission checks shared helper
 - `2024-05-23T17:01:28Z` — **Jonah Blake**: Validate webhook secret length requirements in API gateway
 - `2024-05-23T17:26:32Z` — **Sofia Park**: feat: Add lead capture and qualification workflow across packages
 - `2024-05-23T17:33:43Z` — **Leo Petrov**: docs: Document CRM pipeline stage contracts behind feature flag
@@ -44,3 +43,4 @@ Progress: 17528 / 37897
 - `2024-05-24T19:02:42Z` — **Theo Martin**: Add project and task domain models (#9526)
 - `2024-05-24T20:09:44Z` — **Diego Alvarez**: Fix soft-deleted customers appearing in search behind feature flag
 - `2024-05-24T20:34:06Z` — **Diego Alvarez**: security: Audit log permission grant/revoke events
+- `2024-05-24T20:49:52Z` — **Noah Okonkwo**: docs: Expand roadmap for education module epics
