@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17517 / 37897
+Progress: 17518 / 37897
 
-- `2024-05-23T11:43:46Z` — **Diego Alvarez**: Add lead capture and qualification workflow in API gateway
 - `2024-05-23T12:00:12Z` — **Priya Nair**: refactor: Extract project permission checks shared helper (#9479)
 - `2024-05-23T12:18:03Z` — **Grace Osei**: Align ESLint rules across packages with better error codes
 - `2024-05-23T13:46:00Z` — **Riley Brooks**: perf: Add covering indexes for task board queries (#9481)
@@ -44,3 +43,4 @@ Progress: 17517 / 37897
 - `2024-05-24T13:01:10Z` — **Noah Okonkwo**: chore: Align ESLint rules across packages with better error codes
 - `2024-05-24T13:10:07Z` — **Jonah Blake**: Add course enrollment integration coverage
 - `2024-05-24T15:04:46Z` — **Noah Okonkwo**: perf: Batch notification inserts for burst events
+- `2024-05-24T15:42:44Z` — **Kai Nakamura**: docs: Expand roadmap for education module epics behind feature flag

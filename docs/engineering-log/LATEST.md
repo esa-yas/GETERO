@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17517
-- when: 2024-05-24T15:04:46Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 17518
+- when: 2024-05-24T15:42:44Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Batch notification inserts for burst events
-- checksum: 90aaaad9751cc1735c18e3b414f961e68b7b9d185f8ae17857f3bc162be9a425
+- kind: docs
+- message: docs: Expand roadmap for education module epics behind feature flag
+- checksum: e38aa24a2e2d4de7608624e860c192d1979f8b255e84f138b26e74df54dda8ae
