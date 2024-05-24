@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17514
-- when: 2024-05-24T12:43:12Z
+- commit_index: 17515
+- when: 2024-05-24T13:01:10Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: refactor
-- message: Split HR module into attendance and leave services for multi-tenant path
-- checksum: de33461e87fdffe3c6b68f1f2303966b1c396f893ecf440cf18992f2dbea2c00
+- kind: chore
+- message: chore: Align ESLint rules across packages with better error codes
+- checksum: e431ea1a7fda998a1a729b36916ca7a287323b10cbbfb66c22af4d6b4f1deffa
