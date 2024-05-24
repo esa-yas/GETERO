@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17516 / 37897
+Progress: 17517 / 37897
 
-- `2024-05-23T11:23:21Z` — **Diego Alvarez**: Fix sprint date validation when overlapping in API gateway
 - `2024-05-23T11:43:46Z` — **Diego Alvarez**: Add lead capture and qualification workflow in API gateway
 - `2024-05-23T12:00:12Z` — **Priya Nair**: refactor: Extract project permission checks shared helper (#9479)
 - `2024-05-23T12:18:03Z` — **Grace Osei**: Align ESLint rules across packages with better error codes
@@ -44,3 +43,4 @@ Progress: 17516 / 37897
 - `2024-05-24T12:43:12Z` — **Noah Okonkwo**: Split HR module into attendance and leave services for multi-tenant path
 - `2024-05-24T13:01:10Z` — **Noah Okonkwo**: chore: Align ESLint rules across packages with better error codes
 - `2024-05-24T13:10:07Z` — **Jonah Blake**: Add course enrollment integration coverage
+- `2024-05-24T15:04:46Z` — **Noah Okonkwo**: perf: Batch notification inserts for burst events

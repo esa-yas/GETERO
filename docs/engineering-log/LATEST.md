@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17516
-- when: 2024-05-24T13:10:07Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 17517
+- when: 2024-05-24T15:04:46Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: test
-- message: Add course enrollment integration coverage
-- checksum: 25b74eabfc5df27166fa5b7599001e53cedb7b2db3343e7f3347615ad88a679e
+- kind: perf
+- message: perf: Batch notification inserts for burst events
+- checksum: 90aaaad9751cc1735c18e3b414f961e68b7b9d185f8ae17857f3bc162be9a425
