@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17524
-- when: 2024-05-24T18:16:32Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 17525
+- when: 2024-05-24T18:32:33Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Align ESLint rules across packages
-- checksum: e89379bcbea2ac65186cb4a65eeac2e626f88ddc40e46c7a36968c0502669821
+- kind: security
+- message: security: Add signed URL pattern for file downloads (#9525)
+- checksum: 3eaa19c2ea036aad28f406ffd01de3201b7c50c01563f76727fc903f1b6859b9

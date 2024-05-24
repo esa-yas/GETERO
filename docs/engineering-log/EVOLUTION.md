@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17524 / 37897
+Progress: 17525 / 37897
 
-- `2024-05-23T15:21:38Z` — **Riley Brooks**: perf: Add covering indexes for task board queries (#9485)
 - `2024-05-23T15:52:33Z` — **Leo Petrov**: feat: Add sprint planning entities (#9486)
 - `2024-05-23T16:01:24Z` — **Kai Nakamura**: Add LMS course and lesson schema
 - `2024-05-23T16:40:14Z` — **Kai Nakamura**: Add sales pipeline and stage transitions
@@ -44,3 +43,4 @@ Progress: 17524 / 37897
 - `2024-05-24T17:20:10Z` — **Hannah Lind**: docs: Update API docs for project time entries for multi-tenant path
 - `2024-05-24T17:45:33Z` — **Kai Nakamura**: Fix exam attempt score rounding
 - `2024-05-24T18:16:32Z` — **Kai Nakamura**: chore: Align ESLint rules across packages
+- `2024-05-24T18:32:33Z` — **Theo Martin**: security: Add signed URL pattern for file downloads (#9525)
