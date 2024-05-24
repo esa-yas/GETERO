@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17519
-- when: 2024-05-24T16:17:17Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 17520
+- when: 2024-05-24T16:40:24Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Extract project permission checks shared helper
-- checksum: c9729da781845be1534e3736cded9c8b1d428e918bc67951ca390df2b02df3a0
+- kind: feat
+- message: feat: Add exam and question bank models for multi-tenant path
+- checksum: 7a6bdb2301e3fae12b8664b9bdfa13bb9aeafb01ee3dac4334826b65b39cb416
