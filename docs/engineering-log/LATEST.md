@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17505
-- when: 2024-05-24T03:10:19Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 17506
+- when: 2024-05-24T07:05:10Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix attendance timezone boundary behind feature flag
-- checksum: 20131e18bf9a308ad77db8cd31add350e39765a4206389f8c31ee0c3b528f575
+- kind: perf
+- message: perf: Batch notification inserts for burst events across packages
+- checksum: f18fc85b32cb5a731a6e1e286b76981ad6e7d6c386a0f5a362fbe1faad366014
