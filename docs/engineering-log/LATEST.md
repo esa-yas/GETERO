@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17534
-- when: 2024-05-25T15:00:00Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 17535
+- when: 2024-05-25T16:26:38Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Add covering indexes for task board queries in API gateway
-- checksum: 24f3e84484992e95afc991706bcef5cf272c56febcd914713eb86d750a5f291c
+- kind: security
+- message: security: Restrict role assignment to org admins behind feature flag
+- checksum: 4bde67eaad73ee8d40bcc4be984e69855e099939b34360ffc77262d336ec5db9
