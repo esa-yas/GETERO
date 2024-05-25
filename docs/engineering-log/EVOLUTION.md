@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17532 / 37897
+Progress: 17533 / 37897
 
-- `2024-05-23T18:03:12Z` — **Hannah Lind**: Fix file upload MIME allowlist bypass for multi-tenant path
 - `2024-05-23T18:17:00Z` — **Hannah Lind**: Fix leave balance double-decrement
 - `2024-05-23T18:19:34Z` — **Hannah Lind**: Fix task assignee unique constraint clash (#9495)
 - `2024-05-23T19:35:13Z` — **Grace Osei**: test: Add project kanban move regression tests across packages
@@ -44,3 +43,4 @@ Progress: 17532 / 37897
 - `2024-05-24T22:27:46Z` — **Riley Brooks**: fix: Fix leave balance double-decrement behind feature flag
 - `2024-05-25T04:48:23Z` — **Elena Rossi**: perf: Cache dashboard KPI partial aggregates (#9531)
 - `2024-05-25T11:49:23Z` — **Diego Alvarez**: Split HR module into attendance and leave services behind feature flag
+- `2024-05-25T14:20:16Z` — **Riley Brooks**: Fix exam attempt score rounding with better error codes

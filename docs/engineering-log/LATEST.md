@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17532
-- when: 2024-05-25T11:49:23Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 17533
+- when: 2024-05-25T14:20:16Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: refactor
-- message: Split HR module into attendance and leave services behind feature flag
-- checksum: 01dfc34d96b4f5b691242284af94c101d706c85934becb527a5693f7e1e14926
+- kind: fix
+- message: Fix exam attempt score rounding with better error codes
+- checksum: 24cf0d3ce873720dca6254c528460d1e4dbc54f06bc843bcb030d11a41074db1
