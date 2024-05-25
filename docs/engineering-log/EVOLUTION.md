@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17535 / 37897
+Progress: 17536 / 37897
 
-- `2024-05-23T19:35:13Z` — **Grace Osei**: test: Add project kanban move regression tests across packages
 - `2024-05-23T19:38:21Z` — **Theo Martin**: security: Audit log permission grant/revoke events for multi-tenant path
 - `2024-05-23T20:22:14Z` — **Priya Nair**: feat: Add sales pipeline and stage transitions
 - `2024-05-23T20:32:55Z` — **Amira Hassan**: test: Add project kanban move regression tests behind feature flag
@@ -44,3 +43,4 @@ Progress: 17535 / 37897
 - `2024-05-25T14:20:16Z` — **Riley Brooks**: Fix exam attempt score rounding with better error codes
 - `2024-05-25T15:00:00Z` — **Marcus Webb**: perf: Add covering indexes for task board queries in API gateway
 - `2024-05-25T16:26:38Z` — **Ava Chen**: security: Restrict role assignment to org admins behind feature flag
+- `2024-05-25T21:34:59Z` — **Noah Okonkwo**: Add integration tests for lead conversion
