@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17530 / 37897
+Progress: 17531 / 37897
 
-- `2024-05-23T17:26:32Z` — **Sofia Park**: feat: Add lead capture and qualification workflow across packages
 - `2024-05-23T17:33:43Z` — **Leo Petrov**: docs: Document CRM pipeline stage contracts behind feature flag
 - `2024-05-23T18:03:12Z` — **Hannah Lind**: Fix file upload MIME allowlist bypass for multi-tenant path
 - `2024-05-23T18:17:00Z` — **Hannah Lind**: Fix leave balance double-decrement
@@ -44,3 +43,4 @@ Progress: 17530 / 37897
 - `2024-05-24T20:34:06Z` — **Diego Alvarez**: security: Audit log permission grant/revoke events
 - `2024-05-24T20:49:52Z` — **Noah Okonkwo**: docs: Expand roadmap for education module epics
 - `2024-05-24T22:27:46Z` — **Riley Brooks**: fix: Fix leave balance double-decrement behind feature flag
+- `2024-05-25T04:48:23Z` — **Elena Rossi**: perf: Cache dashboard KPI partial aggregates (#9531)

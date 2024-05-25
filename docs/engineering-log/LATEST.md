@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17530
-- when: 2024-05-24T22:27:46Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 17531
+- when: 2024-05-25T04:48:23Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix leave balance double-decrement behind feature flag
-- checksum: b4d9f7f51f2ca1f85c05cbf36b8b52be29598cca5f241438fc8900a9525ba61c
+- kind: perf
+- message: perf: Cache dashboard KPI partial aggregates (#9531)
+- checksum: 925094daa39505f2137940113416114d16e6107bcd92f87bd67044eb32bee84e
