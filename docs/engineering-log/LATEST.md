@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17538
-- when: 2024-05-26T11:18:23Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 17539
+- when: 2024-05-26T12:22:47Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Batch notification inserts for burst events (#9538)
-- checksum: 6a770d711e2f53b6e69f7bd96b8096c3a5390ea4451a8ba45a025e8c92f0cd31
+- kind: test
+- message: test: Add integration tests for lead conversion (#9539)
+- checksum: fc1a975af87be6cf9cb71d59c7ac764c870c680eaea16dc00c96ad550b33bdd5
