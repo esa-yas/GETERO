@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17541
-- when: 2024-05-26T15:45:37Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 17542
+- when: 2024-05-26T16:07:17Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: docs
-- message: Document CRM pipeline stage contracts for multi-tenant path
-- checksum: b4f100ff328755780815e3dd511331089c625bb92dacf7a76b79ef28bd9f54a1
+- kind: refactor
+- message: refactor: Simplify LMS progress calculation pipeline for multi-tenant path
+- checksum: 94c7ac5ea8a77cb08d219c13b669e479d0a7ca5e4581328cc34fdc96dc0a7af0
