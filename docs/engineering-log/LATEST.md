@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17546
-- when: 2024-05-26T19:50:59Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 17547
+- when: 2024-05-26T20:08:10Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add contract validation schema tests
-- checksum: c8c94ead05755746b23a63be6d46b2ffa788f877909c756257c6b4d16af1be3e
+- kind: fix
+- message: Fix sprint date validation when overlapping
+- checksum: 47c6464e00dd735299997b4ac4efb6ee2876a977bfd9a9b8aa421e4c5253434d
