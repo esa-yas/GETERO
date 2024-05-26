@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17544 / 37897
+Progress: 17545 / 37897
 
-- `2024-05-24T03:10:19Z` — **Priya Nair**: Fix attendance timezone boundary behind feature flag
 - `2024-05-24T07:05:10Z` — **Riley Brooks**: perf: Batch notification inserts for burst events across packages
 - `2024-05-24T07:18:23Z` — **Ava Chen**: feat: Add sprint planning entities with better error codes
 - `2024-05-24T08:57:01Z` — **Riley Brooks**: Add milestone tracking for projects
@@ -44,3 +43,4 @@ Progress: 17544 / 37897
 - `2024-05-26T16:07:17Z` — **Jonah Blake**: refactor: Simplify LMS progress calculation pipeline for multi-tenant path
 - `2024-05-26T16:48:53Z` — **Hannah Lind**: refactor: Split HR module into attendance and leave services
 - `2024-05-26T18:49:05Z` — **Theo Martin**: feat: Add API key management for integrations across packages
+- `2024-05-26T19:15:15Z` — **Jonah Blake**: security: Restrict role assignment to org admins for multi-tenant path
