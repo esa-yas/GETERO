@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17542 / 37897
+Progress: 17543 / 37897
 
-- `2024-05-24T02:13:02Z` — **Leo Petrov**: docs: Expand roadmap for education module epics
 - `2024-05-24T02:34:02Z` — **Sofia Park**: Upgrade Prisma and regenerate client
 - `2024-05-24T03:10:19Z` — **Priya Nair**: Fix attendance timezone boundary behind feature flag
 - `2024-05-24T07:05:10Z` — **Riley Brooks**: perf: Batch notification inserts for burst events across packages
@@ -44,3 +43,4 @@ Progress: 17542 / 37897
 - `2024-05-26T13:42:53Z` — **Theo Martin**: feat: Add leave request approval workflow
 - `2024-05-26T15:45:37Z` — **Sofia Park**: Document CRM pipeline stage contracts for multi-tenant path
 - `2024-05-26T16:07:17Z` — **Jonah Blake**: refactor: Simplify LMS progress calculation pipeline for multi-tenant path
+- `2024-05-26T16:48:53Z` — **Hannah Lind**: refactor: Split HR module into attendance and leave services
