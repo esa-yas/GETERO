@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17537
-- when: 2024-05-25T23:14:45Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 17538
+- when: 2024-05-26T11:18:23Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: feat
-- message: Add skills taxonomy and employee skills after incident review
-- checksum: fc31769d06d5eeae3e2fd1c6047d244a699bf4e543d39235b69bccaed1886e11
+- kind: perf
+- message: perf: Batch notification inserts for burst events (#9538)
+- checksum: 6a770d711e2f53b6e69f7bd96b8096c3a5390ea4451a8ba45a025e8c92f0cd31
