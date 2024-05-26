@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17549 / 37897
+Progress: 17550 / 37897
 
-- `2024-05-24T09:45:37Z` — **Amira Hassan**: Add assignment submission flow
 - `2024-05-24T09:59:23Z` — **Noah Okonkwo**: Document LMS certificate generation rules after incident review
 - `2024-05-24T10:24:42Z` — **Noah Okonkwo**: Add contract validation schema tests
 - `2024-05-24T11:43:28Z` — **Kai Nakamura**: docs: Update API docs for project time entries
@@ -44,3 +43,4 @@ Progress: 17549 / 37897
 - `2024-05-26T20:08:10Z` — **Jonah Blake**: Fix sprint date validation when overlapping
 - `2024-05-26T20:20:50Z` — **Elena Rossi**: Add leave approval workflow tests with better error codes
 - `2024-05-26T20:28:11Z` — **Elena Rossi**: feat: Add lead capture and qualification workflow
+- `2024-05-26T21:17:22Z` — **Theo Martin**: test: Add integration tests for lead conversion in API gateway

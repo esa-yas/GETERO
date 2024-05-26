@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17549
-- when: 2024-05-26T20:28:11Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 17550
+- when: 2024-05-26T21:17:22Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add lead capture and qualification workflow
-- checksum: 3fa4af1bbb02a6648c022205ba92f88c62b746133d33287af6e9888ff7d946d8
+- kind: test
+- message: test: Add integration tests for lead conversion in API gateway
+- checksum: ed769900971dedef0f98a9a9523cb8e47d42ab72d4a2575001428b36ba091d15
