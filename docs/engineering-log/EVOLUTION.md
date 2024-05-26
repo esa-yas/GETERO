@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17547 / 37897
+Progress: 17548 / 37897
 
-- `2024-05-24T08:57:01Z` — **Riley Brooks**: Add milestone tracking for projects
 - `2024-05-24T09:20:11Z` — **Grace Osei**: Add file attachment metadata model
 - `2024-05-24T09:45:37Z` — **Amira Hassan**: Add assignment submission flow
 - `2024-05-24T09:59:23Z` — **Noah Okonkwo**: Document LMS certificate generation rules after incident review
@@ -44,3 +43,4 @@ Progress: 17547 / 37897
 - `2024-05-26T19:15:15Z` — **Jonah Blake**: security: Restrict role assignment to org admins for multi-tenant path
 - `2024-05-26T19:50:59Z` — **Kai Nakamura**: test: Add contract validation schema tests
 - `2024-05-26T20:08:10Z` — **Jonah Blake**: Fix sprint date validation when overlapping
+- `2024-05-26T20:20:50Z` — **Elena Rossi**: Add leave approval workflow tests with better error codes
