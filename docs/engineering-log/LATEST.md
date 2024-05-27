@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17570
-- when: 2024-05-27T17:40:42Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 17571
+- when: 2024-05-27T17:54:52Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add integration tests for lead conversion after incident review
-- checksum: d23a0714e2713f5b2825e567e7d2354120e64402f7f16e6f8f26e4da3dc5fb7a
+- kind: feat
+- message: feat: Add task comments and mentions
+- checksum: bf0381feebb15da0684f653662b61c1c5b20a7481e3031433135b5b841073361
