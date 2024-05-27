@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17555
-- when: 2024-05-27T07:24:19Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 17556
+- when: 2024-05-27T07:31:42Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Refactor CRM repositories for tenant scoping across packages
-- checksum: 055ba2502ab543a0114d523bd4d0497160ee8d6e4a6804c96ebe5f5041b11963
+- kind: test
+- message: test: Add leave approval workflow tests behind feature flag
+- checksum: 83702351e38db099875274aa17160620898a77f79b2d1e878937785530724702
