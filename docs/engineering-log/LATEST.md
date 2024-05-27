@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17565
-- when: 2024-05-27T14:22:38Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 17566
+- when: 2024-05-27T15:26:23Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add employee profile linked to users across packages
-- checksum: 6e6cb53eb9cdf995998e968711aa6d926e71ce0b3dec3e840e3febb3bc34a7c4
+- kind: refactor
+- message: Refactor CRM repositories for tenant scoping
+- checksum: 4a49ccacf6b212cc7d905f1bb17f27f7ba9ad67c1c35a1560af0e4d82b934d64

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17565 / 37897
+Progress: 17566 / 37897
 
-- `2024-05-24T19:02:42Z` — **Theo Martin**: Add project and task domain models (#9526)
 - `2024-05-24T20:09:44Z` — **Diego Alvarez**: Fix soft-deleted customers appearing in search behind feature flag
 - `2024-05-24T20:34:06Z` — **Diego Alvarez**: security: Audit log permission grant/revoke events
 - `2024-05-24T20:49:52Z` — **Noah Okonkwo**: docs: Expand roadmap for education module epics
@@ -44,3 +43,4 @@ Progress: 17565 / 37897
 - `2024-05-27T13:27:12Z` — **Noah Okonkwo**: fix: Fix attendance timezone boundary
 - `2024-05-27T14:03:29Z` — **Noah Okonkwo**: test: Add project kanban move regression tests
 - `2024-05-27T14:22:38Z` — **Marcus Webb**: feat: Add employee profile linked to users across packages
+- `2024-05-27T15:26:23Z` — **Leo Petrov**: Refactor CRM repositories for tenant scoping
