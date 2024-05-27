@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17574 / 37897
+Progress: 17575 / 37897
 
-- `2024-05-25T16:26:38Z` — **Ava Chen**: security: Restrict role assignment to org admins behind feature flag
 - `2024-05-25T21:34:59Z` — **Noah Okonkwo**: Add integration tests for lead conversion
 - `2024-05-25T23:14:45Z` — **Kai Nakamura**: Add skills taxonomy and employee skills after incident review
 - `2024-05-26T11:18:23Z` — **Hannah Lind**: perf: Batch notification inserts for burst events (#9538)
@@ -44,3 +43,4 @@ Progress: 17574 / 37897
 - `2024-05-27T18:24:29Z` — **Noah Okonkwo**: fix: Fix sprint date validation when overlapping in API gateway
 - `2024-05-27T19:31:15Z` — **Noah Okonkwo**: feat: Add Kanban column configuration per project (#9573)
 - `2024-05-27T22:45:42Z` — **Noah Okonkwo**: Add project and task domain models with better error codes
+- `2024-05-27T23:45:24Z` — **Jonah Blake**: feat: Add employee profile linked to users for multi-tenant path

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17574
-- when: 2024-05-27T22:45:42Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 17575
+- when: 2024-05-27T23:45:24Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
 - kind: feat
-- message: Add project and task domain models with better error codes
-- checksum: e452c454c92707810aed0a03a97c2dc07d502d2c29f866d5e27ceb43a39cdd7b
+- message: feat: Add employee profile linked to users for multi-tenant path
+- checksum: 4a79fa9609201907ca8d2947d5d8a25e7a4eb93c29913fabc7fe33a090e194fb
