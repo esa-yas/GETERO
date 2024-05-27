@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17566
-- when: 2024-05-27T15:26:23Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 17567
+- when: 2024-05-27T16:19:09Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: refactor
-- message: Refactor CRM repositories for tenant scoping
-- checksum: 4a49ccacf6b212cc7d905f1bb17f27f7ba9ad67c1c35a1560af0e4d82b934d64
+- kind: test
+- message: test: Add integration tests for lead conversion after incident review
+- checksum: d2245d258c2e1c06ebbb619141ee0887bc9287631bd8ed2e85ee9c1342529547
