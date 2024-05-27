@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17551
-- when: 2024-05-27T02:25:43Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 17552
+- when: 2024-05-27T04:29:58Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: refactor
-- message: Simplify LMS progress calculation pipeline behind feature flag
-- checksum: ab5767e12a67b245b54fe7bc428de15754bd6da99cd74099dc5835e6ac95ad49
+- kind: feat
+- message: feat: Add lead capture and qualification workflow across packages
+- checksum: 5e3e626e5694816ca9896bc298ac77e02708f521ebe936493821858bf4ba24af
