@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17552 / 37897
+Progress: 17553 / 37897
 
-- `2024-05-24T11:43:28Z` — **Kai Nakamura**: docs: Update API docs for project time entries
 - `2024-05-24T12:43:12Z` — **Noah Okonkwo**: Split HR module into attendance and leave services for multi-tenant path
 - `2024-05-24T13:01:10Z` — **Noah Okonkwo**: chore: Align ESLint rules across packages with better error codes
 - `2024-05-24T13:10:07Z` — **Jonah Blake**: Add course enrollment integration coverage
@@ -44,3 +43,4 @@ Progress: 17552 / 37897
 - `2024-05-26T21:17:22Z` — **Theo Martin**: test: Add integration tests for lead conversion in API gateway
 - `2024-05-27T02:25:43Z` — **Ava Chen**: Simplify LMS progress calculation pipeline behind feature flag
 - `2024-05-27T04:29:58Z` — **Jonah Blake**: feat: Add lead capture and qualification workflow across packages
+- `2024-05-27T04:31:29Z` — **Jonah Blake**: Fix file upload MIME allowlist bypass across packages
