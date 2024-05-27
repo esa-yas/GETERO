@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17573
-- when: 2024-05-27T19:31:15Z
+- commit_index: 17574
+- when: 2024-05-27T22:45:42Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add Kanban column configuration per project (#9573)
-- checksum: 8b5d1ffe6c388a74e45cbf0df0db6110b988b19c35ecbb17f2031003f62afd3f
+- message: Add project and task domain models with better error codes
+- checksum: e452c454c92707810aed0a03a97c2dc07d502d2c29f866d5e27ceb43a39cdd7b
