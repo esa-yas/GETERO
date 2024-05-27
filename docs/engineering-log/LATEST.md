@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17571
-- when: 2024-05-27T17:54:52Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 17572
+- when: 2024-05-27T18:24:29Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add task comments and mentions
-- checksum: bf0381feebb15da0684f653662b61c1c5b20a7481e3031433135b5b841073361
+- kind: fix
+- message: fix: Fix sprint date validation when overlapping in API gateway
+- checksum: 7dbc823555b86b245a48a5c3f3c494f6ba54d5930320b672739f37fb4f19101d
