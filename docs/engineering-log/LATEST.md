@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17554
-- when: 2024-05-27T06:58:45Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 17555
+- when: 2024-05-27T07:24:19Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: test
-- message: Add leave approval workflow tests across packages
-- checksum: 44501012dd9dea95f64e4cd8460d332f11664c7c4f7145bd4d05aa4f23e7a6cf
+- kind: refactor
+- message: refactor: Refactor CRM repositories for tenant scoping across packages
+- checksum: 055ba2502ab543a0114d523bd4d0497160ee8d6e4a6804c96ebe5f5041b11963
