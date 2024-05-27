@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17556
-- when: 2024-05-27T07:31:42Z
+- commit_index: 17557
+- when: 2024-05-27T07:45:13Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
 - kind: test
-- message: test: Add leave approval workflow tests behind feature flag
-- checksum: 83702351e38db099875274aa17160620898a77f79b2d1e878937785530724702
+- message: test: Add integration tests for lead conversion
+- checksum: 85ac88909751699c5933f88d7e3997806c3f81688baf60cde5c793734a0ebb2c
