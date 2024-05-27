@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17559 / 37897
+Progress: 17560 / 37897
 
-- `2024-05-24T16:40:24Z` — **Diego Alvarez**: feat: Add exam and question bank models for multi-tenant path
 - `2024-05-24T17:06:36Z` — **Amira Hassan**: feat: Add lead capture and qualification workflow
 - `2024-05-24T17:20:10Z` — **Hannah Lind**: docs: Update API docs for project time entries for multi-tenant path
 - `2024-05-24T17:45:33Z` — **Kai Nakamura**: Fix exam attempt score rounding
@@ -44,3 +43,4 @@ Progress: 17559 / 37897
 - `2024-05-27T07:45:13Z` — **Diego Alvarez**: test: Add integration tests for lead conversion
 - `2024-05-27T08:26:01Z` — **Diego Alvarez**: refactor: Normalize list DTO mappers across modules behind feature flag
 - `2024-05-27T10:08:53Z` — **Priya Nair**: chore: Align ESLint rules across packages
+- `2024-05-27T10:37:00Z` — **Elena Rossi**: Normalize list DTO mappers across modules for multi-tenant path
