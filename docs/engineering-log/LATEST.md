@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17572
-- when: 2024-05-27T18:24:29Z
+- commit_index: 17573
+- when: 2024-05-27T19:31:15Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix sprint date validation when overlapping in API gateway
-- checksum: 7dbc823555b86b245a48a5c3f3c494f6ba54d5930320b672739f37fb4f19101d
+- kind: feat
+- message: feat: Add Kanban column configuration per project (#9573)
+- checksum: 8b5d1ffe6c388a74e45cbf0df0db6110b988b19c35ecbb17f2031003f62afd3f

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17572 / 37897
+Progress: 17573 / 37897
 
-- `2024-05-25T14:20:16Z` — **Riley Brooks**: Fix exam attempt score rounding with better error codes
 - `2024-05-25T15:00:00Z` — **Marcus Webb**: perf: Add covering indexes for task board queries in API gateway
 - `2024-05-25T16:26:38Z` — **Ava Chen**: security: Restrict role assignment to org admins behind feature flag
 - `2024-05-25T21:34:59Z` — **Noah Okonkwo**: Add integration tests for lead conversion
@@ -44,3 +43,4 @@ Progress: 17572 / 37897
 - `2024-05-27T17:40:42Z` — **Priya Nair**: test: Add integration tests for lead conversion after incident review
 - `2024-05-27T17:54:52Z` — **Hannah Lind**: feat: Add task comments and mentions
 - `2024-05-27T18:24:29Z` — **Noah Okonkwo**: fix: Fix sprint date validation when overlapping in API gateway
+- `2024-05-27T19:31:15Z` — **Noah Okonkwo**: feat: Add Kanban column configuration per project (#9573)
