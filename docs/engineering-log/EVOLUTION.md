@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17569 / 37897
+Progress: 17570 / 37897
 
-- `2024-05-24T22:27:46Z` — **Riley Brooks**: fix: Fix leave balance double-decrement behind feature flag
 - `2024-05-25T04:48:23Z` — **Elena Rossi**: perf: Cache dashboard KPI partial aggregates (#9531)
 - `2024-05-25T11:49:23Z` — **Diego Alvarez**: Split HR module into attendance and leave services behind feature flag
 - `2024-05-25T14:20:16Z` — **Riley Brooks**: Fix exam attempt score rounding with better error codes
@@ -44,3 +43,4 @@ Progress: 17569 / 37897
 - `2024-05-27T16:19:09Z` — **Jonah Blake**: test: Add integration tests for lead conversion after incident review
 - `2024-05-27T16:42:49Z` — **Priya Nair**: fix: Fix pipeline stage reorder off-by-one behind feature flag
 - `2024-05-27T16:46:16Z` — **Elena Rossi**: Split HR module into attendance and leave services for multi-tenant path
+- `2024-05-27T17:40:42Z` — **Priya Nair**: test: Add integration tests for lead conversion after incident review

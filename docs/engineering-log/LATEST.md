@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17569
-- when: 2024-05-27T16:46:16Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 17570
+- when: 2024-05-27T17:40:42Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: refactor
-- message: Split HR module into attendance and leave services for multi-tenant path
-- checksum: ba998dcda9af3eaaea349b1ab5c9d24db35e9126dff1849a1a4826d8d72bc52b
+- kind: test
+- message: test: Add integration tests for lead conversion after incident review
+- checksum: d23a0714e2713f5b2825e567e7d2354120e64402f7f16e6f8f26e4da3dc5fb7a
