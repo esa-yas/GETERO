@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17557 / 37897
+Progress: 17558 / 37897
 
-- `2024-05-24T15:42:44Z` — **Kai Nakamura**: docs: Expand roadmap for education module epics behind feature flag
 - `2024-05-24T16:17:17Z` — **Noah Okonkwo**: refactor: Extract project permission checks shared helper
 - `2024-05-24T16:40:24Z` — **Diego Alvarez**: feat: Add exam and question bank models for multi-tenant path
 - `2024-05-24T17:06:36Z` — **Amira Hassan**: feat: Add lead capture and qualification workflow
@@ -44,3 +43,4 @@ Progress: 17557 / 37897
 - `2024-05-27T07:24:19Z` — **Theo Martin**: refactor: Refactor CRM repositories for tenant scoping across packages
 - `2024-05-27T07:31:42Z` — **Diego Alvarez**: test: Add leave approval workflow tests behind feature flag
 - `2024-05-27T07:45:13Z` — **Diego Alvarez**: test: Add integration tests for lead conversion
+- `2024-05-27T08:26:01Z` — **Diego Alvarez**: refactor: Normalize list DTO mappers across modules behind feature flag
