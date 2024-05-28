@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17592
-- when: 2024-05-28T12:25:45Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 17593
+- when: 2024-05-28T12:50:53Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix exam attempt score rounding for multi-tenant path
-- checksum: d66ce991dabb195892cee4164e42cbd8e4327e9aee650b54f7485bfbfc329088
+- kind: feat
+- message: feat: Add assignment submission flow with better error codes
+- checksum: e00bbcd3f8d87917da17b0bb1357a67797421aa9b642a4281e48a8ce705183ad

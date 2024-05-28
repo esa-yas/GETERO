@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17592 / 37897
+Progress: 17593 / 37897
 
-- `2024-05-27T04:31:29Z` — **Jonah Blake**: Fix file upload MIME allowlist bypass across packages
 - `2024-05-27T06:58:45Z` — **Jonah Blake**: Add leave approval workflow tests across packages
 - `2024-05-27T07:24:19Z` — **Theo Martin**: refactor: Refactor CRM repositories for tenant scoping across packages
 - `2024-05-27T07:31:42Z` — **Diego Alvarez**: test: Add leave approval workflow tests behind feature flag
@@ -44,3 +43,4 @@ Progress: 17592 / 37897
 - `2024-05-28T11:38:40Z` — **Riley Brooks**: perf: Add covering indexes for task board queries
 - `2024-05-28T12:04:30Z` — **Riley Brooks**: Add deal tracking activity timeline
 - `2024-05-28T12:25:45Z` — **Marcus Webb**: fix: Fix exam attempt score rounding for multi-tenant path
+- `2024-05-28T12:50:53Z` — **Ava Chen**: feat: Add assignment submission flow with better error codes
