@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17590 / 37897
+Progress: 17591 / 37897
 
-- `2024-05-27T02:25:43Z` — **Ava Chen**: Simplify LMS progress calculation pipeline behind feature flag
 - `2024-05-27T04:29:58Z` — **Jonah Blake**: feat: Add lead capture and qualification workflow across packages
 - `2024-05-27T04:31:29Z` — **Jonah Blake**: Fix file upload MIME allowlist bypass across packages
 - `2024-05-27T06:58:45Z` — **Jonah Blake**: Add leave approval workflow tests across packages
@@ -44,3 +43,4 @@ Progress: 17590 / 37897
 - `2024-05-28T10:30:26Z` — **Riley Brooks**: Update API docs for project time entries
 - `2024-05-28T11:26:45Z` — **Priya Nair**: Add Kanban column configuration per project for multi-tenant path
 - `2024-05-28T11:38:40Z` — **Riley Brooks**: perf: Add covering indexes for task board queries
+- `2024-05-28T12:04:30Z` — **Riley Brooks**: Add deal tracking activity timeline

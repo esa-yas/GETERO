@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17590
-- when: 2024-05-28T11:38:40Z
+- commit_index: 17591
+- when: 2024-05-28T12:04:30Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Add covering indexes for task board queries
-- checksum: 17d4ef46c72000feb67c96a513fa0806fc4295fa8b096ea7deb2fa9ad5c98279
+- kind: feat
+- message: Add deal tracking activity timeline
+- checksum: a3e0ebacda1934b5e53409881175bf1c8a3bc50b43ec8cc95d97a00170dd057b
