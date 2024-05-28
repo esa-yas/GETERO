@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17576
-- when: 2024-05-28T00:06:53Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 17577
+- when: 2024-05-28T01:14:24Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Normalize list DTO mappers across modules behind feature flag
-- checksum: fd69d9d1c12e4ceeebaeb99dfac61966476fd32878bfc7088c72631a059713d1
+- kind: chore
+- message: Align ESLint rules across packages after incident review
+- checksum: a40b8908034b52734667d19f5870ac15af0a970da1d7814882ace333b8d0035c
