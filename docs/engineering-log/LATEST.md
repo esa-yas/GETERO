@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17588
-- when: 2024-05-28T10:30:26Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 17589
+- when: 2024-05-28T11:26:45Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: docs
-- message: Update API docs for project time entries
-- checksum: 7cdcdafe0167586873554a7cd66d691dfc5f6d128760301e6e49f76f2021dff7
+- kind: feat
+- message: Add Kanban column configuration per project for multi-tenant path
+- checksum: 62546b4d0a362e7f27df404506f02b24aa3911db703ba6f0264ca9dd991b4243

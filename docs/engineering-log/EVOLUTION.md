@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17588 / 37897
+Progress: 17589 / 37897
 
-- `2024-05-26T20:28:11Z` — **Elena Rossi**: feat: Add lead capture and qualification workflow
 - `2024-05-26T21:17:22Z` — **Theo Martin**: test: Add integration tests for lead conversion in API gateway
 - `2024-05-27T02:25:43Z` — **Ava Chen**: Simplify LMS progress calculation pipeline behind feature flag
 - `2024-05-27T04:29:58Z` — **Jonah Blake**: feat: Add lead capture and qualification workflow across packages
@@ -44,3 +43,4 @@ Progress: 17588 / 37897
 - `2024-05-28T10:16:56Z` — **Marcus Webb**: Batch notification inserts for burst events after incident review
 - `2024-05-28T10:28:18Z` — **Hannah Lind**: Fix leave balance double-decrement behind feature flag
 - `2024-05-28T10:30:26Z` — **Riley Brooks**: Update API docs for project time entries
+- `2024-05-28T11:26:45Z` — **Priya Nair**: Add Kanban column configuration per project for multi-tenant path
