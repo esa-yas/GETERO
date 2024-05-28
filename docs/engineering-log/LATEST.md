@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17591
-- when: 2024-05-28T12:04:30Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 17592
+- when: 2024-05-28T12:25:45Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: feat
-- message: Add deal tracking activity timeline
-- checksum: a3e0ebacda1934b5e53409881175bf1c8a3bc50b43ec8cc95d97a00170dd057b
+- kind: fix
+- message: fix: Fix exam attempt score rounding for multi-tenant path
+- checksum: d66ce991dabb195892cee4164e42cbd8e4327e9aee650b54f7485bfbfc329088

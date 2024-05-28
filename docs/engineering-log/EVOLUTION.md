@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17591 / 37897
+Progress: 17592 / 37897
 
-- `2024-05-27T04:29:58Z` — **Jonah Blake**: feat: Add lead capture and qualification workflow across packages
 - `2024-05-27T04:31:29Z` — **Jonah Blake**: Fix file upload MIME allowlist bypass across packages
 - `2024-05-27T06:58:45Z` — **Jonah Blake**: Add leave approval workflow tests across packages
 - `2024-05-27T07:24:19Z` — **Theo Martin**: refactor: Refactor CRM repositories for tenant scoping across packages
@@ -44,3 +43,4 @@ Progress: 17591 / 37897
 - `2024-05-28T11:26:45Z` — **Priya Nair**: Add Kanban column configuration per project for multi-tenant path
 - `2024-05-28T11:38:40Z` — **Riley Brooks**: perf: Add covering indexes for task board queries
 - `2024-05-28T12:04:30Z` — **Riley Brooks**: Add deal tracking activity timeline
+- `2024-05-28T12:25:45Z` — **Marcus Webb**: fix: Fix exam attempt score rounding for multi-tenant path
