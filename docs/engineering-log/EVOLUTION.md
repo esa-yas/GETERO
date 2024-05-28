@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17577 / 37897
+Progress: 17578 / 37897
 
-- `2024-05-26T11:18:23Z` — **Hannah Lind**: perf: Batch notification inserts for burst events (#9538)
 - `2024-05-26T12:22:47Z` — **Amira Hassan**: test: Add integration tests for lead conversion (#9539)
 - `2024-05-26T13:42:53Z` — **Theo Martin**: feat: Add leave request approval workflow
 - `2024-05-26T15:45:37Z` — **Sofia Park**: Document CRM pipeline stage contracts for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 17577 / 37897
 - `2024-05-27T23:45:24Z` — **Jonah Blake**: feat: Add employee profile linked to users for multi-tenant path
 - `2024-05-28T00:06:53Z` — **Riley Brooks**: refactor: Normalize list DTO mappers across modules behind feature flag
 - `2024-05-28T01:14:24Z` — **Elena Rossi**: Align ESLint rules across packages after incident review
+- `2024-05-28T03:14:40Z` — **Hannah Lind**: feat: Add attendance clock-in/out endpoints
