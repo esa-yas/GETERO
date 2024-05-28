@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17587
-- when: 2024-05-28T10:28:18Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 17588
+- when: 2024-05-28T10:30:26Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix leave balance double-decrement behind feature flag
-- checksum: 9ae71a9d4568100045f8d429dfd904583ef48b9ee082da55df2eb12639c2980b
+- kind: docs
+- message: Update API docs for project time entries
+- checksum: 7cdcdafe0167586873554a7cd66d691dfc5f6d128760301e6e49f76f2021dff7
