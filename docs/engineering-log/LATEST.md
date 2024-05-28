@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17586
-- when: 2024-05-28T10:16:56Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 17587
+- when: 2024-05-28T10:28:18Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: perf
-- message: Batch notification inserts for burst events after incident review
-- checksum: 46903c5fa5322ba0dd9e2d3f9789b22c21f1aff18ea44f682bf41b689e53307b
+- kind: fix
+- message: Fix leave balance double-decrement behind feature flag
+- checksum: 9ae71a9d4568100045f8d429dfd904583ef48b9ee082da55df2eb12639c2980b

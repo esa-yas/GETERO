@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17586 / 37897
+Progress: 17587 / 37897
 
-- `2024-05-26T20:08:10Z` — **Jonah Blake**: Fix sprint date validation when overlapping
 - `2024-05-26T20:20:50Z` — **Elena Rossi**: Add leave approval workflow tests with better error codes
 - `2024-05-26T20:28:11Z` — **Elena Rossi**: feat: Add lead capture and qualification workflow
 - `2024-05-26T21:17:22Z` — **Theo Martin**: test: Add integration tests for lead conversion in API gateway
@@ -44,3 +43,4 @@ Progress: 17586 / 37897
 - `2024-05-28T09:08:23Z` — **Amira Hassan**: Add task comments and mentions
 - `2024-05-28T09:54:38Z` — **Marcus Webb**: feat: Add LMS course and lesson schema for multi-tenant path
 - `2024-05-28T10:16:56Z` — **Marcus Webb**: Batch notification inserts for burst events after incident review
+- `2024-05-28T10:28:18Z` — **Hannah Lind**: Fix leave balance double-decrement behind feature flag
