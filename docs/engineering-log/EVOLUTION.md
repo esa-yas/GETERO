@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17594 / 37897
+Progress: 17595 / 37897
 
-- `2024-05-27T07:24:19Z` — **Theo Martin**: refactor: Refactor CRM repositories for tenant scoping across packages
 - `2024-05-27T07:31:42Z` — **Diego Alvarez**: test: Add leave approval workflow tests behind feature flag
 - `2024-05-27T07:45:13Z` — **Diego Alvarez**: test: Add integration tests for lead conversion
 - `2024-05-27T08:26:01Z` — **Diego Alvarez**: refactor: Normalize list DTO mappers across modules behind feature flag
@@ -44,3 +43,4 @@ Progress: 17594 / 37897
 - `2024-05-28T12:25:45Z` — **Marcus Webb**: fix: Fix exam attempt score rounding for multi-tenant path
 - `2024-05-28T12:50:53Z` — **Ava Chen**: feat: Add assignment submission flow with better error codes
 - `2024-05-28T13:04:38Z` — **Elena Rossi**: fix: Fix WebSocket reconnect storm on mobile networks with better error codes
+- `2024-05-28T13:37:07Z` — **Grace Osei**: Normalize list DTO mappers across modules
