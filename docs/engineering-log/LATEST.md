@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17596
-- when: 2024-05-28T13:51:08Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 17597
+- when: 2024-05-28T15:01:19Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: feat
-- message: Add lead capture and qualification workflow for multi-tenant path
-- checksum: e1f75fd3109e91c18e781592eaddd3a06f8822b943f3c308016dd401ddef4c83
+- kind: fix
+- message: Fix CRM search pagination total count
+- checksum: 5c45d62accbe2cd2b611ae644958075fcb43545b7e62bb4eef556f0cfd7f2801
