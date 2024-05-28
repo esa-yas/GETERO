@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17582
-- when: 2024-05-28T08:00:37Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 17583
+- when: 2024-05-28T08:17:34Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
 - kind: feat
-- message: Add notification center scaffolding across packages
-- checksum: 218c08303e01646a11dc9d1268fe8b1d71132e87eff05a92589178a862fb5559
+- message: feat: Add lesson progress tracking for multi-tenant path
+- checksum: b7589f77ddf39737f9d91fa835fc6895279044aa1a18a55294181fa294da9542
