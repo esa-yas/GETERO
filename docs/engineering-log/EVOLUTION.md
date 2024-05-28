@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17581 / 37897
+Progress: 17582 / 37897
 
-- `2024-05-26T16:07:17Z` — **Jonah Blake**: refactor: Simplify LMS progress calculation pipeline for multi-tenant path
 - `2024-05-26T16:48:53Z` — **Hannah Lind**: refactor: Split HR module into attendance and leave services
 - `2024-05-26T18:49:05Z` — **Theo Martin**: feat: Add API key management for integrations across packages
 - `2024-05-26T19:15:15Z` — **Jonah Blake**: security: Restrict role assignment to org admins for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 17581 / 37897
 - `2024-05-28T05:04:55Z` — **Ava Chen**: docs: Document CRM pipeline stage contracts
 - `2024-05-28T07:00:37Z` — **Leo Petrov**: test: Add leave approval workflow tests with better error codes
 - `2024-05-28T07:48:25Z` — **Priya Nair**: Add sprint planning entities
+- `2024-05-28T08:00:37Z` — **Sofia Park**: Add notification center scaffolding across packages

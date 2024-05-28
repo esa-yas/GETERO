@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17581
-- when: 2024-05-28T07:48:25Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 17582
+- when: 2024-05-28T08:00:37Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
 - kind: feat
-- message: Add sprint planning entities
-- checksum: cfad284755179645708203db4f7be0bba8a506d0e93cf17a3451aca6378ad8af
+- message: Add notification center scaffolding across packages
+- checksum: 218c08303e01646a11dc9d1268fe8b1d71132e87eff05a92589178a862fb5559
