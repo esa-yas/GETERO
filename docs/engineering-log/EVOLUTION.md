@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17603 / 37897
+Progress: 17604 / 37897
 
-- `2024-05-27T14:03:29Z` — **Noah Okonkwo**: test: Add project kanban move regression tests
 - `2024-05-27T14:22:38Z` — **Marcus Webb**: feat: Add employee profile linked to users across packages
 - `2024-05-27T15:26:23Z` — **Leo Petrov**: Refactor CRM repositories for tenant scoping
 - `2024-05-27T16:19:09Z` — **Jonah Blake**: test: Add integration tests for lead conversion after incident review
@@ -44,3 +43,4 @@ Progress: 17603 / 37897
 - `2024-05-28T17:38:07Z` — **Diego Alvarez**: Align ESLint rules across packages
 - `2024-05-28T18:13:54Z` — **Amira Hassan**: feat: Add file attachment metadata model with better error codes
 - `2024-05-28T18:14:33Z` — **Priya Nair**: feat: Add exam and question bank models in API gateway
+- `2024-05-28T20:08:17Z` — **Amira Hassan**: Add HR leave policy configuration guide
