@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17578 / 37897
+Progress: 17579 / 37897
 
-- `2024-05-26T12:22:47Z` — **Amira Hassan**: test: Add integration tests for lead conversion (#9539)
 - `2024-05-26T13:42:53Z` — **Theo Martin**: feat: Add leave request approval workflow
 - `2024-05-26T15:45:37Z` — **Sofia Park**: Document CRM pipeline stage contracts for multi-tenant path
 - `2024-05-26T16:07:17Z` — **Jonah Blake**: refactor: Simplify LMS progress calculation pipeline for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 17578 / 37897
 - `2024-05-28T00:06:53Z` — **Riley Brooks**: refactor: Normalize list DTO mappers across modules behind feature flag
 - `2024-05-28T01:14:24Z` — **Elena Rossi**: Align ESLint rules across packages after incident review
 - `2024-05-28T03:14:40Z` — **Hannah Lind**: feat: Add attendance clock-in/out endpoints
+- `2024-05-28T05:04:55Z` — **Ava Chen**: docs: Document CRM pipeline stage contracts
