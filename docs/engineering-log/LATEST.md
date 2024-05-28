@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17600
-- when: 2024-05-28T16:43:31Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 17601
+- when: 2024-05-28T17:38:07Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Improve database indexing strategy for CRM with better error codes
-- checksum: 8649dd76a3ed66de184d511d0f00e89239f5fdc7c2431ea0c6d7a7514c1881d6
+- kind: chore
+- message: Align ESLint rules across packages
+- checksum: 6be31e5a3585745753a8302e836a5840c27af5023211150dca5f0819d5c17ef3
