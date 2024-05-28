@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17602
-- when: 2024-05-28T18:13:54Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 17603
+- when: 2024-05-28T18:14:33Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add file attachment metadata model with better error codes
-- checksum: fcc7f2de997bd580edca6d713650b41a5fa398ef5b3f79e6a5b080b9a2fab8c2
+- message: feat: Add exam and question bank models in API gateway
+- checksum: de29d7c90a23463fa8f22ad6167be0eb628e59aa27778b744c4abfa811b63443

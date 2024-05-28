@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17602 / 37897
+Progress: 17603 / 37897
 
-- `2024-05-27T13:27:12Z` — **Noah Okonkwo**: fix: Fix attendance timezone boundary
 - `2024-05-27T14:03:29Z` — **Noah Okonkwo**: test: Add project kanban move regression tests
 - `2024-05-27T14:22:38Z` — **Marcus Webb**: feat: Add employee profile linked to users across packages
 - `2024-05-27T15:26:23Z` — **Leo Petrov**: Refactor CRM repositories for tenant scoping
@@ -44,3 +43,4 @@ Progress: 17602 / 37897
 - `2024-05-28T16:43:31Z` — **Elena Rossi**: perf: Improve database indexing strategy for CRM with better error codes
 - `2024-05-28T17:38:07Z` — **Diego Alvarez**: Align ESLint rules across packages
 - `2024-05-28T18:13:54Z` — **Amira Hassan**: feat: Add file attachment metadata model with better error codes
+- `2024-05-28T18:14:33Z` — **Priya Nair**: feat: Add exam and question bank models in API gateway
