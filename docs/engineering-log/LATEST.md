@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17580
-- when: 2024-05-28T07:00:37Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 17581
+- when: 2024-05-28T07:48:25Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add leave approval workflow tests with better error codes
-- checksum: 2334a1f9695506f360ba34a31b93bdbfa5e838adacf192cc587e456ab3d53701
+- kind: feat
+- message: Add sprint planning entities
+- checksum: cfad284755179645708203db4f7be0bba8a506d0e93cf17a3451aca6378ad8af
