@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17595 / 37897
+Progress: 17596 / 37897
 
-- `2024-05-27T07:31:42Z` — **Diego Alvarez**: test: Add leave approval workflow tests behind feature flag
 - `2024-05-27T07:45:13Z` — **Diego Alvarez**: test: Add integration tests for lead conversion
 - `2024-05-27T08:26:01Z` — **Diego Alvarez**: refactor: Normalize list DTO mappers across modules behind feature flag
 - `2024-05-27T10:08:53Z` — **Priya Nair**: chore: Align ESLint rules across packages
@@ -44,3 +43,4 @@ Progress: 17595 / 37897
 - `2024-05-28T12:50:53Z` — **Ava Chen**: feat: Add assignment submission flow with better error codes
 - `2024-05-28T13:04:38Z` — **Elena Rossi**: fix: Fix WebSocket reconnect storm on mobile networks with better error codes
 - `2024-05-28T13:37:07Z` — **Grace Osei**: Normalize list DTO mappers across modules
+- `2024-05-28T13:51:08Z` — **Grace Osei**: Add lead capture and qualification workflow for multi-tenant path
