@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17598 / 37897
+Progress: 17599 / 37897
 
-- `2024-05-27T10:08:53Z` — **Priya Nair**: chore: Align ESLint rules across packages
 - `2024-05-27T10:37:00Z` — **Elena Rossi**: Normalize list DTO mappers across modules for multi-tenant path
 - `2024-05-27T12:06:43Z` — **Grace Osei**: test: Expand CRM customer search unit tests after incident review
 - `2024-05-27T12:35:25Z` — **Riley Brooks**: feat: Add lesson progress tracking
@@ -44,3 +43,4 @@ Progress: 17598 / 37897
 - `2024-05-28T13:51:08Z` — **Grace Osei**: Add lead capture and qualification workflow for multi-tenant path
 - `2024-05-28T15:01:19Z` — **Amira Hassan**: Fix CRM search pagination total count
 - `2024-05-28T15:12:48Z` — **Grace Osei**: Refactor CRM repositories for tenant scoping
+- `2024-05-28T15:22:45Z` — **Marcus Webb**: Validate webhook secret length requirements across packages
