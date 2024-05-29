@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17620
-- when: 2024-05-29T11:35:51Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 17621
+- when: 2024-05-29T11:40:56Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: feat
-- message: Add learning path composition
-- checksum: 97f62067c4a91fdf6cee55864f1dfbfa978bfb137f3566a608542e239619cfc5
+- kind: fix
+- message: fix: Fix leave balance double-decrement
+- checksum: 65a096fb9f9c0d56dc85e964e45fc2044b83484c58a14eb106d8da03b8ffacf0
