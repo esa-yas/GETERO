@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17614
-- when: 2024-05-29T08:26:01Z
+- commit_index: 17615
+- when: 2024-05-29T09:01:05Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Improve database indexing strategy for CRM (#9614)
-- checksum: 6bcb2ab4686af046f01596973f027847fcd7dc971b9215d2337ebbd0b74bcf80
+- kind: security
+- message: security: Audit log permission grant/revoke events across packages
+- checksum: c02facb0273572252d78c405911697f1e43ff5d72c0053feb2eca155724f45ed
