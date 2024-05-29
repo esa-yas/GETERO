@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17611
-- when: 2024-05-29T07:04:40Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 17612
+- when: 2024-05-29T07:37:55Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add lead capture and qualification workflow
-- checksum: 22383e434711ba60a5593b1d7aeb789236ac9ae92ad9c215e9781ca2bef5b2d6
+- kind: test
+- message: Add leave approval workflow tests
+- checksum: f925e46f23cf855d565c9f7306402af8dbede11256ab435096ce768a7e3b4741
