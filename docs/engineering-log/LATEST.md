@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17625
-- when: 2024-05-29T13:25:15Z
+- commit_index: 17626
+- when: 2024-05-29T14:19:44Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
 - kind: fix
-- message: Fix leave balance double-decrement in API gateway
-- checksum: e4f3bc70871e3b81bbcee14004bf16f344fa1bf405a3522c994944421c428ec5
+- message: Fix pipeline stage reorder off-by-one
+- checksum: 2e2ceee4e02af99e8ede1145ca08bd328aa23d525ee05c3fb43b2ea7d86a5342
