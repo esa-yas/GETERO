@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17610
-- when: 2024-05-29T04:09:19Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 17611
+- when: 2024-05-29T07:04:40Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: test
-- message: Add course enrollment integration coverage
-- checksum: d8a828f0001e6c4b6b5ab67ba692ed597b8f29211aa301f5670566524acc9448
+- kind: feat
+- message: feat: Add lead capture and qualification workflow
+- checksum: 22383e434711ba60a5593b1d7aeb789236ac9ae92ad9c215e9781ca2bef5b2d6
