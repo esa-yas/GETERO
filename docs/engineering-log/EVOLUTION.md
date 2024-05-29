@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17624 / 37897
+Progress: 17625 / 37897
 
-- `2024-05-28T09:54:38Z` — **Marcus Webb**: feat: Add LMS course and lesson schema for multi-tenant path
 - `2024-05-28T10:16:56Z` — **Marcus Webb**: Batch notification inserts for burst events after incident review
 - `2024-05-28T10:28:18Z` — **Hannah Lind**: Fix leave balance double-decrement behind feature flag
 - `2024-05-28T10:30:26Z` — **Riley Brooks**: Update API docs for project time entries
@@ -44,3 +43,4 @@ Progress: 17624 / 37897
 - `2024-05-29T11:42:30Z` — **Priya Nair**: Add assignment submission flow behind feature flag
 - `2024-05-29T11:54:42Z` — **Sofia Park**: chore: Update React Query defaults for stale times
 - `2024-05-29T12:52:01Z` — **Ava Chen**: test: Expand CRM customer search unit tests for multi-tenant path
+- `2024-05-29T13:25:15Z` — **Elena Rossi**: Fix leave balance double-decrement in API gateway
