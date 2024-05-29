@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17607 / 37897
+Progress: 17608 / 37897
 
-- `2024-05-27T16:42:49Z` — **Priya Nair**: fix: Fix pipeline stage reorder off-by-one behind feature flag
 - `2024-05-27T16:46:16Z` — **Elena Rossi**: Split HR module into attendance and leave services for multi-tenant path
 - `2024-05-27T17:40:42Z` — **Priya Nair**: test: Add integration tests for lead conversion after incident review
 - `2024-05-27T17:54:52Z` — **Hannah Lind**: feat: Add task comments and mentions
@@ -44,3 +43,4 @@ Progress: 17607 / 37897
 - `2024-05-28T20:30:23Z` — **Jonah Blake**: docs: Add HR leave policy configuration guide
 - `2024-05-29T01:36:11Z` — **Theo Martin**: fix: Fix leave balance double-decrement (#9606)
 - `2024-05-29T02:45:13Z` — **Sofia Park**: Expand roadmap for education module epics across packages
+- `2024-05-29T03:54:42Z` — **Priya Nair**: Fix course enrollment capacity race

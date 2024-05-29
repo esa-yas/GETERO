@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17607
-- when: 2024-05-29T02:45:13Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 17608
+- when: 2024-05-29T03:54:42Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: docs
-- message: Expand roadmap for education module epics across packages
-- checksum: bcd5c0b85fed49775808caf2e79673c4d3788ef7868d78a6541bc9573c8127a0
+- kind: fix
+- message: Fix course enrollment capacity race
+- checksum: 7d7c546f09bb89d1d0780ed694755f5db8a91b64d0ecb906cdac99689c003261
