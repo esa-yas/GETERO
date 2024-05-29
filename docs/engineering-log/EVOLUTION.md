@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17609 / 37897
+Progress: 17610 / 37897
 
-- `2024-05-27T17:40:42Z` — **Priya Nair**: test: Add integration tests for lead conversion after incident review
 - `2024-05-27T17:54:52Z` — **Hannah Lind**: feat: Add task comments and mentions
 - `2024-05-27T18:24:29Z` — **Noah Okonkwo**: fix: Fix sprint date validation when overlapping in API gateway
 - `2024-05-27T19:31:15Z` — **Noah Okonkwo**: feat: Add Kanban column configuration per project (#9573)
@@ -44,3 +43,4 @@ Progress: 17609 / 37897
 - `2024-05-29T02:45:13Z` — **Sofia Park**: Expand roadmap for education module epics across packages
 - `2024-05-29T03:54:42Z` — **Priya Nair**: Fix course enrollment capacity race
 - `2024-05-29T03:56:13Z` — **Jonah Blake**: refactor: Normalize list DTO mappers across modules with better error codes
+- `2024-05-29T04:09:19Z` — **Ava Chen**: Add course enrollment integration coverage
