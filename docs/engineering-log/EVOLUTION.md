@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17621 / 37897
+Progress: 17622 / 37897
 
-- `2024-05-28T08:00:37Z` — **Sofia Park**: Add notification center scaffolding across packages
 - `2024-05-28T08:17:34Z` — **Ava Chen**: feat: Add lesson progress tracking for multi-tenant path
 - `2024-05-28T09:08:23Z` — **Amira Hassan**: Add task comments and mentions
 - `2024-05-28T09:54:38Z` — **Marcus Webb**: feat: Add LMS course and lesson schema for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 17621 / 37897
 - `2024-05-29T11:35:15Z` — **Noah Okonkwo**: Fix leave balance double-decrement with better error codes
 - `2024-05-29T11:35:51Z` — **Noah Okonkwo**: Add learning path composition
 - `2024-05-29T11:40:56Z` — **Diego Alvarez**: fix: Fix leave balance double-decrement
+- `2024-05-29T11:42:30Z` — **Priya Nair**: Add assignment submission flow behind feature flag

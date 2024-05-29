@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17621
-- when: 2024-05-29T11:40:56Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 17622
+- when: 2024-05-29T11:42:30Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix leave balance double-decrement
-- checksum: 65a096fb9f9c0d56dc85e964e45fc2044b83484c58a14eb106d8da03b8ffacf0
+- kind: feat
+- message: Add assignment submission flow behind feature flag
+- checksum: 7f7096417fd25b6f01f35c22449ea5b84066f7db13af288d7f0a0f6c5321faf1
