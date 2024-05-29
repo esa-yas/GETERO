@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17612
-- when: 2024-05-29T07:37:55Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 17613
+- when: 2024-05-29T07:44:34Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: test
-- message: Add leave approval workflow tests
-- checksum: f925e46f23cf855d565c9f7306402af8dbede11256ab435096ce768a7e3b4741
+- kind: refactor
+- message: Simplify LMS progress calculation pipeline after incident review
+- checksum: f5c2162b7f526d0ab1d92c21fa6cf0a1f30806d531530662083e24c4728ff694
