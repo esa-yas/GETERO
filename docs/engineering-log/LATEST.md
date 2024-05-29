@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17634
-- when: 2024-05-29T19:55:14Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 17635
+- when: 2024-05-29T20:34:09Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: test
-- message: Add integration tests for lead conversion
-- checksum: 6680f80ac04b25efbb511ee9b40d069b843e0e5aa159a8c5ac44ab24e67ed860
+- kind: perf
+- message: Cache dashboard KPI partial aggregates (#9635)
+- checksum: 3fd5e79f0e4083d60ed1809033b91e1f1c222ba86c4e3c528bacae7f0f2d70e5
