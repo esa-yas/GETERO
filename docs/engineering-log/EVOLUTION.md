@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17619 / 37897
+Progress: 17620 / 37897
 
-- `2024-05-28T07:00:37Z` — **Leo Petrov**: test: Add leave approval workflow tests with better error codes
 - `2024-05-28T07:48:25Z` — **Priya Nair**: Add sprint planning entities
 - `2024-05-28T08:00:37Z` — **Sofia Park**: Add notification center scaffolding across packages
 - `2024-05-28T08:17:34Z` — **Ava Chen**: feat: Add lesson progress tracking for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 17619 / 37897
 - `2024-05-29T11:04:55Z` — **Diego Alvarez**: Refresh seed data for demo organization
 - `2024-05-29T11:16:56Z` — **Hannah Lind**: Add lesson progress tracking after incident review
 - `2024-05-29T11:35:15Z` — **Noah Okonkwo**: Fix leave balance double-decrement with better error codes
+- `2024-05-29T11:35:51Z` — **Noah Okonkwo**: Add learning path composition
