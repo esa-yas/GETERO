@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17626 / 37897
+Progress: 17627 / 37897
 
-- `2024-05-28T10:28:18Z` — **Hannah Lind**: Fix leave balance double-decrement behind feature flag
 - `2024-05-28T10:30:26Z` — **Riley Brooks**: Update API docs for project time entries
 - `2024-05-28T11:26:45Z` — **Priya Nair**: Add Kanban column configuration per project for multi-tenant path
 - `2024-05-28T11:38:40Z` — **Riley Brooks**: perf: Add covering indexes for task board queries
@@ -44,3 +43,4 @@ Progress: 17626 / 37897
 - `2024-05-29T12:52:01Z` — **Ava Chen**: test: Expand CRM customer search unit tests for multi-tenant path
 - `2024-05-29T13:25:15Z` — **Elena Rossi**: Fix leave balance double-decrement in API gateway
 - `2024-05-29T14:19:44Z` — **Elena Rossi**: Fix pipeline stage reorder off-by-one
+- `2024-05-29T15:54:44Z` — **Sofia Park**: refactor: Reorganize Fastify plugin registration order with better error codes
