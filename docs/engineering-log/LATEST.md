@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17622
-- when: 2024-05-29T11:42:30Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 17623
+- when: 2024-05-29T11:54:42Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: feat
-- message: Add assignment submission flow behind feature flag
-- checksum: 7f7096417fd25b6f01f35c22449ea5b84066f7db13af288d7f0a0f6c5321faf1
+- kind: chore
+- message: chore: Update React Query defaults for stale times
+- checksum: b3e8fb414a1e2fcee16624a38c7db027e9096b7427333febcdab6b74385f5197
