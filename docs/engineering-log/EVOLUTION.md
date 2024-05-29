@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17637 / 37897
+Progress: 17638 / 37897
 
-- `2024-05-28T15:12:48Z` — **Grace Osei**: Refactor CRM repositories for tenant scoping
 - `2024-05-28T15:22:45Z` — **Marcus Webb**: Validate webhook secret length requirements across packages
 - `2024-05-28T16:43:31Z` — **Elena Rossi**: perf: Improve database indexing strategy for CRM with better error codes
 - `2024-05-28T17:38:07Z` — **Diego Alvarez**: Align ESLint rules across packages
@@ -44,3 +43,4 @@ Progress: 17637 / 37897
 - `2024-05-29T20:34:09Z` — **Hannah Lind**: Cache dashboard KPI partial aggregates (#9635)
 - `2024-05-29T20:43:52Z` — **Theo Martin**: Cache dashboard KPI partial aggregates
 - `2024-05-29T21:01:59Z` — **Sofia Park**: chore: Upgrade Prisma and regenerate client
+- `2024-05-29T21:54:19Z` — **Hannah Lind**: Normalize list DTO mappers across modules
