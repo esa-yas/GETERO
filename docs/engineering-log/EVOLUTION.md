@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17605 / 37897
+Progress: 17606 / 37897
 
-- `2024-05-27T15:26:23Z` — **Leo Petrov**: Refactor CRM repositories for tenant scoping
 - `2024-05-27T16:19:09Z` — **Jonah Blake**: test: Add integration tests for lead conversion after incident review
 - `2024-05-27T16:42:49Z` — **Priya Nair**: fix: Fix pipeline stage reorder off-by-one behind feature flag
 - `2024-05-27T16:46:16Z` — **Elena Rossi**: Split HR module into attendance and leave services for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 17605 / 37897
 - `2024-05-28T18:14:33Z` — **Priya Nair**: feat: Add exam and question bank models in API gateway
 - `2024-05-28T20:08:17Z` — **Amira Hassan**: Add HR leave policy configuration guide
 - `2024-05-28T20:30:23Z` — **Jonah Blake**: docs: Add HR leave policy configuration guide
+- `2024-05-29T01:36:11Z` — **Theo Martin**: fix: Fix leave balance double-decrement (#9606)
