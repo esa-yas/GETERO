@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17636
-- when: 2024-05-29T20:43:52Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 17637
+- when: 2024-05-29T21:01:59Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: perf
-- message: Cache dashboard KPI partial aggregates
-- checksum: 47be9d5aa30c81e46b0d195303074368e64af6bf35c35709b130eed636f5a00f
+- kind: chore
+- message: chore: Upgrade Prisma and regenerate client
+- checksum: 1d845603793785451a4b8e955153127d6e6996255d964a41c44946c524db6bb4
