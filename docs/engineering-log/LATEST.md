@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17628
-- when: 2024-05-29T16:16:45Z
+- commit_index: 17629
+- when: 2024-05-29T16:58:48Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Bump Fastify and security-related plugins for multi-tenant path
-- checksum: b4c0fc303efe6fe8eddf18c61c78f7255fc94c82c0a485b57a89c32797bbdbc9
+- kind: fix
+- message: Fix CRM search pagination total count
+- checksum: 4352dbfe1bc167d416f6bef1ba7bfc22f9c295fa028a031cdd687f48097fa977
