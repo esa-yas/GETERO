@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17633
-- when: 2024-05-29T19:30:54Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 17634
+- when: 2024-05-29T19:55:14Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix attendance timezone boundary across packages
-- checksum: 4a685213e2d3435f169ca0b64a29a16b52f7d71a1219a35f81c6e28a974a7742
+- kind: test
+- message: Add integration tests for lead conversion
+- checksum: 6680f80ac04b25efbb511ee9b40d069b843e0e5aa159a8c5ac44ab24e67ed860

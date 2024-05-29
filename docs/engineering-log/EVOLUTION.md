@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17633 / 37897
+Progress: 17634 / 37897
 
-- `2024-05-28T13:04:38Z` — **Elena Rossi**: fix: Fix WebSocket reconnect storm on mobile networks with better error codes
 - `2024-05-28T13:37:07Z` — **Grace Osei**: Normalize list DTO mappers across modules
 - `2024-05-28T13:51:08Z` — **Grace Osei**: Add lead capture and qualification workflow for multi-tenant path
 - `2024-05-28T15:01:19Z` — **Amira Hassan**: Fix CRM search pagination total count
@@ -44,3 +43,4 @@ Progress: 17633 / 37897
 - `2024-05-29T18:13:25Z` — **Hannah Lind**: Fix task assignee unique constraint clash
 - `2024-05-29T19:02:41Z` — **Elena Rossi**: fix: Fix task assignee unique constraint clash behind feature flag
 - `2024-05-29T19:30:54Z` — **Kai Nakamura**: Fix attendance timezone boundary across packages
+- `2024-05-29T19:55:14Z` — **Marcus Webb**: Add integration tests for lead conversion
