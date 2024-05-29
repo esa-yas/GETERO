@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17631
-- when: 2024-05-29T18:13:25Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 17632
+- when: 2024-05-29T19:02:41Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
 - kind: fix
-- message: Fix task assignee unique constraint clash
-- checksum: 8662aa07846a1c382aef41d76d5f566ee648bd4f4ac3b39f14e630c9372397b8
+- message: fix: Fix task assignee unique constraint clash behind feature flag
+- checksum: 1f640f2616c67d1ccaa01fa0285ae37653c1f3a3fd163a5ad7e8e8e0519777a2
