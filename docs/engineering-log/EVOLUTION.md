@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17630 / 37897
+Progress: 17631 / 37897
 
-- `2024-05-28T12:04:30Z` — **Riley Brooks**: Add deal tracking activity timeline
 - `2024-05-28T12:25:45Z` — **Marcus Webb**: fix: Fix exam attempt score rounding for multi-tenant path
 - `2024-05-28T12:50:53Z` — **Ava Chen**: feat: Add assignment submission flow with better error codes
 - `2024-05-28T13:04:38Z` — **Elena Rossi**: fix: Fix WebSocket reconnect storm on mobile networks with better error codes
@@ -44,3 +43,4 @@ Progress: 17630 / 37897
 - `2024-05-29T16:16:45Z` — **Priya Nair**: chore: Bump Fastify and security-related plugins for multi-tenant path
 - `2024-05-29T16:58:48Z` — **Priya Nair**: Fix CRM search pagination total count
 - `2024-05-29T17:08:50Z` — **Amira Hassan**: Add learning path composition
+- `2024-05-29T18:13:25Z` — **Hannah Lind**: Fix task assignee unique constraint clash

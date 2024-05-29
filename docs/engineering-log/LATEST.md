@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17630
-- when: 2024-05-29T17:08:50Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 17631
+- when: 2024-05-29T18:13:25Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: feat
-- message: Add learning path composition
-- checksum: b2caff7735e5167b0416f96dbfc6af4dd404054ff2c499d536ba6afb9e9b5a7c
+- kind: fix
+- message: Fix task assignee unique constraint clash
+- checksum: 8662aa07846a1c382aef41d76d5f566ee648bd4f4ac3b39f14e630c9372397b8
