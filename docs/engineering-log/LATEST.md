@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17635
-- when: 2024-05-29T20:34:09Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 17636
+- when: 2024-05-29T20:43:52Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
 - kind: perf
-- message: Cache dashboard KPI partial aggregates (#9635)
-- checksum: 3fd5e79f0e4083d60ed1809033b91e1f1c222ba86c4e3c528bacae7f0f2d70e5
+- message: Cache dashboard KPI partial aggregates
+- checksum: 47be9d5aa30c81e46b0d195303074368e64af6bf35c35709b130eed636f5a00f
