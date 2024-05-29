@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17623
-- when: 2024-05-29T11:54:42Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 17624
+- when: 2024-05-29T12:52:01Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Update React Query defaults for stale times
-- checksum: b3e8fb414a1e2fcee16624a38c7db027e9096b7427333febcdab6b74385f5197
+- kind: test
+- message: test: Expand CRM customer search unit tests for multi-tenant path
+- checksum: ff5fe934114edbaa17049295e3f17826aa0b7ac94c84522cd669f440019481cb
