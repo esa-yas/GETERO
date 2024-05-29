@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17618 / 37897
+Progress: 17619 / 37897
 
-- `2024-05-28T05:04:55Z` — **Ava Chen**: docs: Document CRM pipeline stage contracts
 - `2024-05-28T07:00:37Z` — **Leo Petrov**: test: Add leave approval workflow tests with better error codes
 - `2024-05-28T07:48:25Z` — **Priya Nair**: Add sprint planning entities
 - `2024-05-28T08:00:37Z` — **Sofia Park**: Add notification center scaffolding across packages
@@ -44,3 +43,4 @@ Progress: 17618 / 37897
 - `2024-05-29T10:50:52Z` — **Diego Alvarez**: Add contract validation schema tests after incident review
 - `2024-05-29T11:04:55Z` — **Diego Alvarez**: Refresh seed data for demo organization
 - `2024-05-29T11:16:56Z` — **Hannah Lind**: Add lesson progress tracking after incident review
+- `2024-05-29T11:35:15Z` — **Noah Okonkwo**: Fix leave balance double-decrement with better error codes
