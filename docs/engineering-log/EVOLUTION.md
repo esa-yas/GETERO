@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17669 / 37897
+Progress: 17670 / 37897
 
-- `2024-05-29T17:08:50Z` — **Amira Hassan**: Add learning path composition
 - `2024-05-29T18:13:25Z` — **Hannah Lind**: Fix task assignee unique constraint clash
 - `2024-05-29T19:02:41Z` — **Elena Rossi**: fix: Fix task assignee unique constraint clash behind feature flag
 - `2024-05-29T19:30:54Z` — **Kai Nakamura**: Fix attendance timezone boundary across packages
@@ -44,3 +43,4 @@ Progress: 17669 / 37897
 - `2024-05-30T14:22:03Z` — **Diego Alvarez**: Expand roadmap for education module epics with better error codes
 - `2024-05-30T14:55:59Z` — **Priya Nair**: Fix exam attempt score rounding with better error codes
 - `2024-05-30T16:42:04Z` — **Hannah Lind**: Fix WebSocket reconnect storm on mobile networks
+- `2024-05-30T16:48:42Z` — **Hannah Lind**: refactor: Split HR module into attendance and leave services behind feature flag
