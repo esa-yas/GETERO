@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17647
-- when: 2024-05-30T07:58:47Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 17648
+- when: 2024-05-30T08:12:35Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Simplify LMS progress calculation pipeline
-- checksum: b595d1043cbcf4fbb8ba3d0069b73b2bcc9c196977c8b08abd1b131c3db7a455
+- kind: fix
+- message: Fix exam attempt score rounding with better error codes
+- checksum: 7d4533b859e5240372f80c644d50882bd7e4cc5e8bba356c91f74fc29483bad9
