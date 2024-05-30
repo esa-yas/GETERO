@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17660
-- when: 2024-05-30T12:15:43Z
+- commit_index: 17661
+- when: 2024-05-30T13:12:23Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: feat
-- message: Add employment contract storage model with better error codes
-- checksum: 90b330b4d24dd7133dff5f4362f7b6c21f340fa7c742a8975ffdbecaa89e3f58
+- kind: fix
+- message: fix: Fix course enrollment capacity race
+- checksum: 087d2fd461c6e51fe81e3052151dd36f11c8bd88e11b0bd1e9c34e3e827ddbc1
