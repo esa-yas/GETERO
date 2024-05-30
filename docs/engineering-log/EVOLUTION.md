@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17655 / 37897
+Progress: 17656 / 37897
 
-- `2024-05-29T10:50:52Z` — **Diego Alvarez**: Add contract validation schema tests after incident review
 - `2024-05-29T11:04:55Z` — **Diego Alvarez**: Refresh seed data for demo organization
 - `2024-05-29T11:16:56Z` — **Hannah Lind**: Add lesson progress tracking after incident review
 - `2024-05-29T11:35:15Z` — **Noah Okonkwo**: Fix leave balance double-decrement with better error codes
@@ -44,3 +43,4 @@ Progress: 17655 / 37897
 - `2024-05-30T10:34:25Z` — **Diego Alvarez**: Add course enrollment integration coverage for multi-tenant path
 - `2024-05-30T10:34:45Z` — **Priya Nair**: Batch notification inserts for burst events
 - `2024-05-30T10:46:52Z` — **Priya Nair**: Split HR module into attendance and leave services for multi-tenant path
+- `2024-05-30T10:46:57Z` — **Priya Nair**: Add Kanban column configuration per project
