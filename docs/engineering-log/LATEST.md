@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17639
-- when: 2024-05-30T00:06:03Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 17640
+- when: 2024-05-30T00:33:07Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Cache dashboard KPI partial aggregates
-- checksum: daf61a366a8efefed299fd9b2d8f1b5c5f2c396ddfacc60c2b3923856e834ec1
+- kind: feat
+- message: feat: Add notification center scaffolding with better error codes
+- checksum: e89e61ae4c6532935c5a804a17930cd8d789ff50aa2379b28b198b08ac975837
