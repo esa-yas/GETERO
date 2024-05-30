@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17650 / 37897
+Progress: 17651 / 37897
 
-- `2024-05-29T07:04:40Z` — **Marcus Webb**: feat: Add lead capture and qualification workflow
 - `2024-05-29T07:37:55Z` — **Priya Nair**: Add leave approval workflow tests
 - `2024-05-29T07:44:34Z` — **Grace Osei**: Simplify LMS progress calculation pipeline after incident review
 - `2024-05-29T08:26:01Z` — **Kai Nakamura**: perf: Improve database indexing strategy for CRM (#9614)
@@ -44,3 +43,4 @@ Progress: 17650 / 37897
 - `2024-05-30T08:12:35Z` — **Sofia Park**: Fix exam attempt score rounding with better error codes
 - `2024-05-30T09:14:07Z` — **Grace Osei**: test: Add integration tests for lead conversion
 - `2024-05-30T09:25:28Z` — **Amira Hassan**: Add opportunity amount forecasting fields for multi-tenant path
+- `2024-05-30T09:42:50Z` — **Elena Rossi**: fix: Fix task assignee unique constraint clash
