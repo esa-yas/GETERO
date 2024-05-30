@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17646 / 37897
+Progress: 17647 / 37897
 
-- `2024-05-29T02:45:13Z` — **Sofia Park**: Expand roadmap for education module epics across packages
 - `2024-05-29T03:54:42Z` — **Priya Nair**: Fix course enrollment capacity race
 - `2024-05-29T03:56:13Z` — **Jonah Blake**: refactor: Normalize list DTO mappers across modules with better error codes
 - `2024-05-29T04:09:19Z` — **Ava Chen**: Add course enrollment integration coverage
@@ -44,3 +43,4 @@ Progress: 17646 / 37897
 - `2024-05-30T06:05:17Z` — **Theo Martin**: Fix race condition in notification queue
 - `2024-05-30T07:07:43Z` — **Theo Martin**: docs: Add HR leave policy configuration guide
 - `2024-05-30T07:42:52Z` — **Kai Nakamura**: feat: Add leave request approval workflow
+- `2024-05-30T07:58:47Z` — **Amira Hassan**: refactor: Simplify LMS progress calculation pipeline
