@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17672
-- when: 2024-05-30T17:28:11Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 17673
+- when: 2024-05-30T17:41:12Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: feat
-- message: Add assignment submission flow
-- checksum: d574f90bff6ea9f60b7dde9dc1e6163bcd37c9e7e6a70769a5c53710d35e923e
+- kind: chore
+- message: Update React Query defaults for stale times behind feature flag
+- checksum: 271796f3be623304f77326ff69e5217474e56375ce36bd37749735715f75f8b5
