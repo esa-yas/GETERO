@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17642
-- when: 2024-05-30T01:18:14Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 17643
+- when: 2024-05-30T04:16:57Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add API key management for integrations behind feature flag
-- checksum: daa5ad1c73609fc1d2a096d23cf1416bb12293e5df602a37591dbb5d33dcc308
+- kind: docs
+- message: docs: Update API docs for project time entries with better error codes
+- checksum: b517d3bd4254ef1a4dce493e061ae5124e6cc2f823ac964f2c6423478a44d121
