@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17671 / 37897
+Progress: 17672 / 37897
 
-- `2024-05-29T19:02:41Z` — **Elena Rossi**: fix: Fix task assignee unique constraint clash behind feature flag
 - `2024-05-29T19:30:54Z` — **Kai Nakamura**: Fix attendance timezone boundary across packages
 - `2024-05-29T19:55:14Z` — **Marcus Webb**: Add integration tests for lead conversion
 - `2024-05-29T20:34:09Z` — **Hannah Lind**: Cache dashboard KPI partial aggregates (#9635)
@@ -44,3 +43,4 @@ Progress: 17671 / 37897
 - `2024-05-30T16:42:04Z` — **Hannah Lind**: Fix WebSocket reconnect storm on mobile networks
 - `2024-05-30T16:48:42Z` — **Hannah Lind**: refactor: Split HR module into attendance and leave services behind feature flag
 - `2024-05-30T17:09:49Z` — **Hannah Lind**: test: Add project kanban move regression tests for multi-tenant path
+- `2024-05-30T17:28:11Z` — **Hannah Lind**: Add assignment submission flow

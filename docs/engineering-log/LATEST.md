@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17671
-- when: 2024-05-30T17:09:49Z
+- commit_index: 17672
+- when: 2024-05-30T17:28:11Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add project kanban move regression tests for multi-tenant path
-- checksum: 0dd6122311a89da72b7bb97d98bdfb72cbea3f229d9b6d2a86704d0ac7335f59
+- kind: feat
+- message: Add assignment submission flow
+- checksum: d574f90bff6ea9f60b7dde9dc1e6163bcd37c9e7e6a70769a5c53710d35e923e
