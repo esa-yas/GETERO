@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17648 / 37897
+Progress: 17649 / 37897
 
-- `2024-05-29T03:56:13Z` — **Jonah Blake**: refactor: Normalize list DTO mappers across modules with better error codes
 - `2024-05-29T04:09:19Z` — **Ava Chen**: Add course enrollment integration coverage
 - `2024-05-29T07:04:40Z` — **Marcus Webb**: feat: Add lead capture and qualification workflow
 - `2024-05-29T07:37:55Z` — **Priya Nair**: Add leave approval workflow tests
@@ -44,3 +43,4 @@ Progress: 17648 / 37897
 - `2024-05-30T07:42:52Z` — **Kai Nakamura**: feat: Add leave request approval workflow
 - `2024-05-30T07:58:47Z` — **Amira Hassan**: refactor: Simplify LMS progress calculation pipeline
 - `2024-05-30T08:12:35Z` — **Sofia Park**: Fix exam attempt score rounding with better error codes
+- `2024-05-30T09:14:07Z` — **Grace Osei**: test: Add integration tests for lead conversion
