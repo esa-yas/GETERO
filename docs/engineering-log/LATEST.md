@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17641
-- when: 2024-05-30T00:47:30Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 17642
+- when: 2024-05-30T01:18:14Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: security
-- message: Validate webhook secret length requirements
-- checksum: e746307ecf1cdd2b432c73b18d08cab4d5a830c9a80906a207cf41826b54da8a
+- kind: feat
+- message: feat: Add API key management for integrations behind feature flag
+- checksum: daa5ad1c73609fc1d2a096d23cf1416bb12293e5df602a37591dbb5d33dcc308
