@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17675
-- when: 2024-05-30T20:36:42Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 17676
+- when: 2024-05-30T20:41:27Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: refactor
-- message: Extract project permission checks shared helper
-- checksum: d4ec200b4a083a59a7a974c76bf6229629565e198e7a7adee41c3514086a1928
+- kind: perf
+- message: Optimize customer search query performance across packages
+- checksum: c9728014993b7aef95d9acb502c4318f3b7edba2a14be7b3f40190fbaa42a99c
