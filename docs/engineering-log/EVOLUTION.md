@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17667 / 37897
+Progress: 17668 / 37897
 
-- `2024-05-29T16:16:45Z` — **Priya Nair**: chore: Bump Fastify and security-related plugins for multi-tenant path
 - `2024-05-29T16:58:48Z` — **Priya Nair**: Fix CRM search pagination total count
 - `2024-05-29T17:08:50Z` — **Amira Hassan**: Add learning path composition
 - `2024-05-29T18:13:25Z` — **Hannah Lind**: Fix task assignee unique constraint clash
@@ -44,3 +43,4 @@ Progress: 17667 / 37897
 - `2024-05-30T14:17:02Z` — **Marcus Webb**: docs: Add HR leave policy configuration guide
 - `2024-05-30T14:17:24Z` — **Kai Nakamura**: security: Restrict role assignment to org admins across packages
 - `2024-05-30T14:22:03Z` — **Diego Alvarez**: Expand roadmap for education module epics with better error codes
+- `2024-05-30T14:55:59Z` — **Priya Nair**: Fix exam attempt score rounding with better error codes
