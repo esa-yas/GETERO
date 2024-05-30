@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17674
-- when: 2024-05-30T20:17:42Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 17675
+- when: 2024-05-30T20:36:42Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: docs
-- message: Document LMS certificate generation rules
-- checksum: 875332d2f27e54cc6cf6562c78a49b0df704fdf62fb3ff93394afe6f56f3ea9c
+- kind: refactor
+- message: Extract project permission checks shared helper
+- checksum: d4ec200b4a083a59a7a974c76bf6229629565e198e7a7adee41c3514086a1928

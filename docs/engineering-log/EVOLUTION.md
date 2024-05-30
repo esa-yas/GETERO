@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17674 / 37897
+Progress: 17675 / 37897
 
-- `2024-05-29T20:34:09Z` — **Hannah Lind**: Cache dashboard KPI partial aggregates (#9635)
 - `2024-05-29T20:43:52Z` — **Theo Martin**: Cache dashboard KPI partial aggregates
 - `2024-05-29T21:01:59Z` — **Sofia Park**: chore: Upgrade Prisma and regenerate client
 - `2024-05-29T21:54:19Z` — **Hannah Lind**: Normalize list DTO mappers across modules
@@ -44,3 +43,4 @@ Progress: 17674 / 37897
 - `2024-05-30T17:28:11Z` — **Hannah Lind**: Add assignment submission flow
 - `2024-05-30T17:41:12Z` — **Priya Nair**: Update React Query defaults for stale times behind feature flag
 - `2024-05-30T20:17:42Z` — **Ava Chen**: Document LMS certificate generation rules
+- `2024-05-30T20:36:42Z` — **Marcus Webb**: Extract project permission checks shared helper
