@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17644 / 37897
+Progress: 17645 / 37897
 
-- `2024-05-28T20:30:23Z` — **Jonah Blake**: docs: Add HR leave policy configuration guide
 - `2024-05-29T01:36:11Z` — **Theo Martin**: fix: Fix leave balance double-decrement (#9606)
 - `2024-05-29T02:45:13Z` — **Sofia Park**: Expand roadmap for education module epics across packages
 - `2024-05-29T03:54:42Z` — **Priya Nair**: Fix course enrollment capacity race
@@ -44,3 +43,4 @@ Progress: 17644 / 37897
 - `2024-05-30T01:18:14Z` — **Sofia Park**: feat: Add API key management for integrations behind feature flag
 - `2024-05-30T04:16:57Z` — **Theo Martin**: docs: Update API docs for project time entries with better error codes
 - `2024-05-30T06:05:17Z` — **Theo Martin**: Fix race condition in notification queue
+- `2024-05-30T07:07:43Z` — **Theo Martin**: docs: Add HR leave policy configuration guide
