@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17659
-- when: 2024-05-30T11:47:59Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 17660
+- when: 2024-05-30T12:15:43Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Upgrade Prisma and regenerate client after incident review
-- checksum: 58c0f1784fc1353f730cf53f347292453e17ec4a34f972795b3bcb231ef7e4b8
+- kind: feat
+- message: Add employment contract storage model with better error codes
+- checksum: 90b330b4d24dd7133dff5f4362f7b6c21f340fa7c742a8975ffdbecaa89e3f58
