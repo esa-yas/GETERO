@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17653
-- when: 2024-05-30T10:34:25Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 17654
+- when: 2024-05-30T10:34:45Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: test
-- message: Add course enrollment integration coverage for multi-tenant path
-- checksum: 6486eea611cd35b0ce8e61a25bc6bdebdb86be7452456bfba66e66a05472940e
+- kind: perf
+- message: Batch notification inserts for burst events
+- checksum: 93d34737641c4e0ff624640699102aa7fde329d5ea2f7a074bcb0d5bea56f37c
