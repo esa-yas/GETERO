@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17666
-- when: 2024-05-30T14:17:24Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 17667
+- when: 2024-05-30T14:22:03Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: security
-- message: security: Restrict role assignment to org admins across packages
-- checksum: 97f6e08d1fd8b10af28a4f02d28f37b345ec30c24533471e181af77f2ac4c78d
+- kind: docs
+- message: Expand roadmap for education module epics with better error codes
+- checksum: b25f8fe91ebaba1649ac3ac18c1dce043b5469793a30c063a8dcd6d4f12b1fa4
