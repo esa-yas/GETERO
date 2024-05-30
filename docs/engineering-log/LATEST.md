@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17665
-- when: 2024-05-30T14:17:02Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 17666
+- when: 2024-05-30T14:17:24Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Add HR leave policy configuration guide
-- checksum: fa7d16bf58e0ff0a0ad54981a14c9566a78b282c175067ec42363e95cf1d2bd0
+- kind: security
+- message: security: Restrict role assignment to org admins across packages
+- checksum: 97f6e08d1fd8b10af28a4f02d28f37b345ec30c24533471e181af77f2ac4c78d
