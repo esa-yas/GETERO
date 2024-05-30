@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17668
-- when: 2024-05-30T14:55:59Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 17669
+- when: 2024-05-30T16:42:04Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
 - kind: fix
-- message: Fix exam attempt score rounding with better error codes
-- checksum: 87c3e7282e93b67b04453b472af474f79f8a356f139dfe214c8fee28245cfb4d
+- message: Fix WebSocket reconnect storm on mobile networks
+- checksum: af2706f6946b32c6d4aa301ea78485282958efe7b8ddb7ca21f2eca3fe2315cd
