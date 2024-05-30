@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17651
-- when: 2024-05-30T09:42:50Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 17652
+- when: 2024-05-30T10:11:53Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix task assignee unique constraint clash
-- checksum: ff75f037c9cca3ac7f045ac41890dcdc27a206c8960dd26c28cf7256a0537180
+- kind: feat
+- message: Add lead capture and qualification workflow in API gateway
+- checksum: 2b1e322c99ab01ea9973943b082a6fa7fdc19402798f73d154c38f555d7f6cad
