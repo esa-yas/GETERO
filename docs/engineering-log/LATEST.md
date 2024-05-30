@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17658
-- when: 2024-05-30T11:29:49Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 17659
+- when: 2024-05-30T11:47:59Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: perf
-- message: Batch notification inserts for burst events across packages
-- checksum: 4e30aface92a2b14fd6cf07cc638cc76cfe3f74a6d7c180c1dd2bb2ca4c637de
+- kind: chore
+- message: chore: Upgrade Prisma and regenerate client after incident review
+- checksum: 58c0f1784fc1353f730cf53f347292453e17ec4a34f972795b3bcb231ef7e4b8
