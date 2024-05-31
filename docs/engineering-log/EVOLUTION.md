@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17700 / 37897
+Progress: 17701 / 37897
 
-- `2024-05-30T13:12:23Z` — **Leo Petrov**: fix: Fix course enrollment capacity race
 - `2024-05-30T13:28:55Z` — **Noah Okonkwo**: test: Expand CRM customer search unit tests
 - `2024-05-30T13:45:44Z` — **Ava Chen**: refactor: Reorganize Fastify plugin registration order after incident review
 - `2024-05-30T13:50:19Z` — **Sofia Park**: Bump Fastify and security-related plugins across packages
@@ -44,3 +43,4 @@ Progress: 17700 / 37897
 - `2024-05-31T11:43:05Z` — **Sofia Park**: Add Kanban column configuration per project with better error codes
 - `2024-05-31T12:09:22Z` — **Priya Nair**: Add employee profile linked to users
 - `2024-05-31T12:29:13Z` — **Sofia Park**: Add contract validation schema tests
+- `2024-05-31T12:29:57Z` — **Noah Okonkwo**: perf: Batch notification inserts for burst events for multi-tenant path
