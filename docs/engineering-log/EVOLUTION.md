@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17685 / 37897
+Progress: 17686 / 37897
 
-- `2024-05-30T07:42:52Z` — **Kai Nakamura**: feat: Add leave request approval workflow
 - `2024-05-30T07:58:47Z` — **Amira Hassan**: refactor: Simplify LMS progress calculation pipeline
 - `2024-05-30T08:12:35Z` — **Sofia Park**: Fix exam attempt score rounding with better error codes
 - `2024-05-30T09:14:07Z` — **Grace Osei**: test: Add integration tests for lead conversion
@@ -44,3 +43,4 @@ Progress: 17685 / 37897
 - `2024-05-31T07:08:20Z` — **Jonah Blake**: test: Add integration tests for lead conversion for multi-tenant path
 - `2024-05-31T07:20:51Z` — **Amira Hassan**: refactor: Simplify LMS progress calculation pipeline behind feature flag
 - `2024-05-31T07:50:27Z` — **Riley Brooks**: feat: Add LMS course and lesson schema in API gateway
+- `2024-05-31T08:05:22Z` — **Kai Nakamura**: Add project kanban move regression tests after incident review
