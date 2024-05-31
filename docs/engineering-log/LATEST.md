@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17680
-- when: 2024-05-31T03:54:55Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 17681
+- when: 2024-05-31T05:05:22Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add project kanban move regression tests across packages
-- checksum: a8c63b506904a772ff04184274fe9b51fac7902ec3ae43885f1701cb7eea54d9
+- kind: chore
+- message: Refresh seed data for demo organization
+- checksum: c1f2a357830ffd5a06f70e5c9a8c312e3a5e1af1346cdf7fd4a0b150122c744a
