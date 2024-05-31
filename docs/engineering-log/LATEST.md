@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17695
-- when: 2024-05-31T11:03:19Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 17696
+- when: 2024-05-31T11:23:15Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix course enrollment capacity race across packages
-- checksum: aac5e5467bc53f20a63e48c2ee57bd69f982e7362ff610add6f4fd1a932d68f3
+- kind: chore
+- message: Bump Fastify and security-related plugins across packages
+- checksum: da8608d05667c7257ebca00e4d1ba1babb6b64f44d374bb995505ecac2e11b26
