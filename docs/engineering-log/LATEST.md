@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17710
-- when: 2024-05-31T17:34:42Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 17711
+- when: 2024-05-31T18:22:14Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Refactor CRM repositories for tenant scoping
-- checksum: 1a46f0767d5d76e8fec595ba19c5b848fea82ac22a8827a475cc6951a1b0c529
+- kind: feat
+- message: Add lead capture and qualification workflow
+- checksum: 659361ad51126148a646f20fc83041413bb4921b796e5710356753f6a4fbb02b
