@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17687 / 37897
+Progress: 17688 / 37897
 
-- `2024-05-30T08:12:35Z` — **Sofia Park**: Fix exam attempt score rounding with better error codes
 - `2024-05-30T09:14:07Z` — **Grace Osei**: test: Add integration tests for lead conversion
 - `2024-05-30T09:25:28Z` — **Amira Hassan**: Add opportunity amount forecasting fields for multi-tenant path
 - `2024-05-30T09:42:50Z` — **Elena Rossi**: fix: Fix task assignee unique constraint clash
@@ -44,3 +43,4 @@ Progress: 17687 / 37897
 - `2024-05-31T07:50:27Z` — **Riley Brooks**: feat: Add LMS course and lesson schema in API gateway
 - `2024-05-31T08:05:22Z` — **Kai Nakamura**: Add project kanban move regression tests after incident review
 - `2024-05-31T08:09:43Z` — **Priya Nair**: Document CRM pipeline stage contracts across packages
+- `2024-05-31T08:25:14Z` — **Jonah Blake**: refactor: Simplify LMS progress calculation pipeline
