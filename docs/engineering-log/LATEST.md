@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17701
-- when: 2024-05-31T12:29:57Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 17702
+- when: 2024-05-31T12:51:55Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Batch notification inserts for burst events for multi-tenant path
-- checksum: c46940462ee224c03e6d4216650b9a1e7d16502404c955b431e069eea18dd7f7
+- kind: chore
+- message: chore: Align ESLint rules across packages in API gateway
+- checksum: fe7cb53726e4f8eaef45e13812618635804c8505a22248e023b2698941d1d7bf
