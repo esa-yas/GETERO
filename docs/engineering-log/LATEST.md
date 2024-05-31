@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17704
-- when: 2024-05-31T13:21:19Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 17705
+- when: 2024-05-31T13:42:56Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Refresh seed data for demo organization with better error codes
-- checksum: aeae10e0f176c699890b7d126e1ade2bacc5ebe57f9ff77481a7b26fa058fc8a
+- kind: feat
+- message: Add CRM customer profile model across packages
+- checksum: 17b2cb757cee0bfb8390e8ef6b84e726d2f02f2105a2fe73f4c8efc89734b11e

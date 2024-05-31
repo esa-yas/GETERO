@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17704 / 37897
+Progress: 17705 / 37897
 
-- `2024-05-30T14:17:02Z` — **Marcus Webb**: docs: Add HR leave policy configuration guide
 - `2024-05-30T14:17:24Z` — **Kai Nakamura**: security: Restrict role assignment to org admins across packages
 - `2024-05-30T14:22:03Z` — **Diego Alvarez**: Expand roadmap for education module epics with better error codes
 - `2024-05-30T14:55:59Z` — **Priya Nair**: Fix exam attempt score rounding with better error codes
@@ -44,3 +43,4 @@ Progress: 17704 / 37897
 - `2024-05-31T12:51:55Z` — **Amira Hassan**: chore: Align ESLint rules across packages in API gateway
 - `2024-05-31T13:07:00Z` — **Amira Hassan**: fix: Fix soft-deleted customers appearing in search with better error codes
 - `2024-05-31T13:21:19Z` — **Priya Nair**: chore: Refresh seed data for demo organization with better error codes
+- `2024-05-31T13:42:56Z` — **Kai Nakamura**: Add CRM customer profile model across packages
