@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17679 / 37897
+Progress: 17680 / 37897
 
-- `2024-05-30T00:33:07Z` — **Grace Osei**: feat: Add notification center scaffolding with better error codes
 - `2024-05-30T00:47:30Z` — **Leo Petrov**: Validate webhook secret length requirements
 - `2024-05-30T01:18:14Z` — **Sofia Park**: feat: Add API key management for integrations behind feature flag
 - `2024-05-30T04:16:57Z` — **Theo Martin**: docs: Update API docs for project time entries with better error codes
@@ -44,3 +43,4 @@ Progress: 17679 / 37897
 - `2024-05-31T00:24:45Z` — **Noah Okonkwo**: feat: Add milestone tracking for projects in API gateway
 - `2024-05-31T03:00:38Z` — **Kai Nakamura**: Align ESLint rules across packages behind feature flag
 - `2024-05-31T03:46:37Z` — **Ava Chen**: Fix WebSocket reconnect storm on mobile networks (#9679)
+- `2024-05-31T03:54:55Z` — **Elena Rossi**: test: Add project kanban move regression tests across packages
