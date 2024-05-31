@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17711 / 37897
+Progress: 17712 / 37897
 
-- `2024-05-30T17:28:11Z` — **Hannah Lind**: Add assignment submission flow
 - `2024-05-30T17:41:12Z` — **Priya Nair**: Update React Query defaults for stale times behind feature flag
 - `2024-05-30T20:17:42Z` — **Ava Chen**: Document LMS certificate generation rules
 - `2024-05-30T20:36:42Z` — **Marcus Webb**: Extract project permission checks shared helper
@@ -44,3 +43,4 @@ Progress: 17711 / 37897
 - `2024-05-31T16:26:47Z` — **Hannah Lind**: Add exam and question bank models in API gateway
 - `2024-05-31T17:34:42Z` — **Jonah Blake**: refactor: Refactor CRM repositories for tenant scoping
 - `2024-05-31T18:22:14Z` — **Ava Chen**: Add lead capture and qualification workflow
+- `2024-05-31T18:26:50Z` — **Elena Rossi**: fix: Fix course enrollment capacity race after incident review

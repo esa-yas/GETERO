@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17711
-- when: 2024-05-31T18:22:14Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 17712
+- when: 2024-05-31T18:26:50Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: feat
-- message: Add lead capture and qualification workflow
-- checksum: 659361ad51126148a646f20fc83041413bb4921b796e5710356753f6a4fbb02b
+- kind: fix
+- message: fix: Fix course enrollment capacity race after incident review
+- checksum: 0d8dd2ae1e044ce8266b569b1684a7d45e8756bdf27deac7281232b697fe577a
