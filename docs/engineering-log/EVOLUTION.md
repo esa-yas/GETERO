@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17709 / 37897
+Progress: 17710 / 37897
 
-- `2024-05-30T16:48:42Z` — **Hannah Lind**: refactor: Split HR module into attendance and leave services behind feature flag
 - `2024-05-30T17:09:49Z` — **Hannah Lind**: test: Add project kanban move regression tests for multi-tenant path
 - `2024-05-30T17:28:11Z` — **Hannah Lind**: Add assignment submission flow
 - `2024-05-30T17:41:12Z` — **Priya Nair**: Update React Query defaults for stale times behind feature flag
@@ -44,3 +43,4 @@ Progress: 17709 / 37897
 - `2024-05-31T15:01:16Z` — **Sofia Park**: Add task comments and mentions
 - `2024-05-31T15:05:31Z` — **Noah Okonkwo**: Bump Fastify and security-related plugins after incident review
 - `2024-05-31T16:26:47Z` — **Hannah Lind**: Add exam and question bank models in API gateway
+- `2024-05-31T17:34:42Z` — **Jonah Blake**: refactor: Refactor CRM repositories for tenant scoping
