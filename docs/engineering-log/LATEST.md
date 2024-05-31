@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17712
-- when: 2024-05-31T18:26:50Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 17713
+- when: 2024-05-31T19:03:10Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix course enrollment capacity race after incident review
-- checksum: 0d8dd2ae1e044ce8266b569b1684a7d45e8756bdf27deac7281232b697fe577a
+- kind: chore
+- message: chore: Bump Fastify and security-related plugins for multi-tenant path
+- checksum: 80aa3478fdd0302039bef9f46c6d3e97ad43b54b0643259cabd64ae2b105cd76
