@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17689
-- when: 2024-05-31T08:31:06Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 17690
+- when: 2024-05-31T09:22:03Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix CRM search pagination total count across packages
-- checksum: 9c26bef1957b41fec6c107c505ec7e420d3eb3637d894b0b1e3b65b3deb665f3
+- kind: chore
+- message: chore: Update React Query defaults for stale times for multi-tenant path
+- checksum: f77aac4354c453ca7f590cb2770160bf21d05af95ad64f5d35e27d7ace0b6db1
