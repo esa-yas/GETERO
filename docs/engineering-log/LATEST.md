@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17677
-- when: 2024-05-31T00:24:45Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 17678
+- when: 2024-05-31T03:00:38Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add milestone tracking for projects in API gateway
-- checksum: cfc4ed2b265e15f81e13a32d8254b3e88bc781ce3fb18ccb17dff9fc581126e3
+- kind: chore
+- message: Align ESLint rules across packages behind feature flag
+- checksum: 2b3e993a26d5a103c051f8d1d3c558979463927a5312b7d85c765043411aabbc
