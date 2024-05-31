@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17681
-- when: 2024-05-31T05:05:22Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 17682
+- when: 2024-05-31T07:03:36Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: chore
-- message: Refresh seed data for demo organization
-- checksum: c1f2a357830ffd5a06f70e5c9a8c312e3a5e1af1346cdf7fd4a0b150122c744a
+- kind: fix
+- message: fix: Fix task assignee unique constraint clash
+- checksum: 5a1afb4a8f8b29b07556fc780f44c4fae4913258ccdd8833e68a30ed731d935e
