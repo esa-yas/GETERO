@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17690
-- when: 2024-05-31T09:22:03Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 17691
+- when: 2024-05-31T09:25:45Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Update React Query defaults for stale times for multi-tenant path
-- checksum: f77aac4354c453ca7f590cb2770160bf21d05af95ad64f5d35e27d7ace0b6db1
+- kind: feat
+- message: feat: Add skills taxonomy and employee skills (#9691)
+- checksum: 6882c2d1f7d4965b5d41ec110ee9c7472293e8d9a85cbc1344f7c9741647e8f2
