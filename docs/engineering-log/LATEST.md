@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17684
-- when: 2024-05-31T07:20:51Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 17685
+- when: 2024-05-31T07:50:27Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Simplify LMS progress calculation pipeline behind feature flag
-- checksum: c27db50b06f8ddc8ac04cade261475ee47e142063665ae4dabbbfe2b46399ea0
+- kind: feat
+- message: feat: Add LMS course and lesson schema in API gateway
+- checksum: 4f20a9aa05737c8abf57ca9336b04dc714a7cd25ea463dc22ed862028f700db2
