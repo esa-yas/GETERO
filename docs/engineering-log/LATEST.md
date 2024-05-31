@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17682
-- when: 2024-05-31T07:03:36Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 17683
+- when: 2024-05-31T07:08:20Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix task assignee unique constraint clash
-- checksum: 5a1afb4a8f8b29b07556fc780f44c4fae4913258ccdd8833e68a30ed731d935e
+- kind: test
+- message: test: Add integration tests for lead conversion for multi-tenant path
+- checksum: 923b1ea73c1145d2bc799c79314882b341e36c52dee26776cbe467634fe16c82
