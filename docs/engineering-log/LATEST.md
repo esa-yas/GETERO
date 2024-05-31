@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17683
-- when: 2024-05-31T07:08:20Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 17684
+- when: 2024-05-31T07:20:51Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add integration tests for lead conversion for multi-tenant path
-- checksum: 923b1ea73c1145d2bc799c79314882b341e36c52dee26776cbe467634fe16c82
+- kind: refactor
+- message: refactor: Simplify LMS progress calculation pipeline behind feature flag
+- checksum: c27db50b06f8ddc8ac04cade261475ee47e142063665ae4dabbbfe2b46399ea0
