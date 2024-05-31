@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17717 / 37897
+Progress: 17718 / 37897
 
-- `2024-05-31T03:00:38Z` — **Kai Nakamura**: Align ESLint rules across packages behind feature flag
 - `2024-05-31T03:46:37Z` — **Ava Chen**: Fix WebSocket reconnect storm on mobile networks (#9679)
 - `2024-05-31T03:54:55Z` — **Elena Rossi**: test: Add project kanban move regression tests across packages
 - `2024-05-31T05:05:22Z` — **Diego Alvarez**: Refresh seed data for demo organization
@@ -44,3 +43,4 @@ Progress: 17717 / 37897
 - `2024-05-31T19:28:35Z` — **Priya Nair**: Fix race condition in notification queue after incident review
 - `2024-05-31T20:08:40Z` — **Riley Brooks**: feat: Add opportunity amount forecasting fields
 - `2024-05-31T20:25:49Z` — **Kai Nakamura**: Update API docs for project time entries with better error codes
+- `2024-05-31T20:48:56Z` — **Kai Nakamura**: Batch notification inserts for burst events (#9718)
