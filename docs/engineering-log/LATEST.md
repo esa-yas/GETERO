@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17688
-- when: 2024-05-31T08:25:14Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 17689
+- when: 2024-05-31T08:31:06Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Simplify LMS progress calculation pipeline
-- checksum: c659effdf964099388e47595fb37549c38c43b337381398001f7aff0175e5878
+- kind: fix
+- message: fix: Fix CRM search pagination total count across packages
+- checksum: 9c26bef1957b41fec6c107c505ec7e420d3eb3637d894b0b1e3b65b3deb665f3
