@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17719 / 37897
+Progress: 17720 / 37897
 
-- `2024-05-31T03:54:55Z` — **Elena Rossi**: test: Add project kanban move regression tests across packages
 - `2024-05-31T05:05:22Z` — **Diego Alvarez**: Refresh seed data for demo organization
 - `2024-05-31T07:03:36Z` — **Riley Brooks**: fix: Fix task assignee unique constraint clash
 - `2024-05-31T07:08:20Z` — **Jonah Blake**: test: Add integration tests for lead conversion for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 17719 / 37897
 - `2024-05-31T20:25:49Z` — **Kai Nakamura**: Update API docs for project time entries with better error codes
 - `2024-05-31T20:48:56Z` — **Kai Nakamura**: Batch notification inserts for burst events (#9718)
 - `2024-05-31T20:54:21Z` — **Kai Nakamura**: feat: Add task comments and mentions
+- `2024-05-31T22:33:56Z` — **Riley Brooks**: Simplify LMS progress calculation pipeline (#9720)
