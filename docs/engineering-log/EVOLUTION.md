@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17707 / 37897
+Progress: 17708 / 37897
 
-- `2024-05-30T14:55:59Z` — **Priya Nair**: Fix exam attempt score rounding with better error codes
 - `2024-05-30T16:42:04Z` — **Hannah Lind**: Fix WebSocket reconnect storm on mobile networks
 - `2024-05-30T16:48:42Z` — **Hannah Lind**: refactor: Split HR module into attendance and leave services behind feature flag
 - `2024-05-30T17:09:49Z` — **Hannah Lind**: test: Add project kanban move regression tests for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 17707 / 37897
 - `2024-05-31T13:42:56Z` — **Kai Nakamura**: Add CRM customer profile model across packages
 - `2024-05-31T14:37:30Z` — **Kai Nakamura**: Refactor CRM repositories for tenant scoping behind feature flag
 - `2024-05-31T15:01:16Z` — **Sofia Park**: Add task comments and mentions
+- `2024-05-31T15:05:31Z` — **Noah Okonkwo**: Bump Fastify and security-related plugins after incident review

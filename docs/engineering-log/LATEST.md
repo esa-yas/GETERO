@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17707
-- when: 2024-05-31T15:01:16Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 17708
+- when: 2024-05-31T15:05:31Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: feat
-- message: Add task comments and mentions
-- checksum: 58d055a7aff142d1eadffc8608f189d2e8041de7822d424dd3cadcfee522a420
+- kind: chore
+- message: Bump Fastify and security-related plugins after incident review
+- checksum: f88eae002327c6d9ddf82ca88be0d440cca81cf240d55b966e641226f76ad0d8
