@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17698
-- when: 2024-05-31T11:43:05Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 17699
+- when: 2024-05-31T12:09:22Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
 - kind: feat
-- message: Add Kanban column configuration per project with better error codes
-- checksum: a333f53c5eb8820c6e65897121fa786b665808d184ea8c0fd051f060f0665093
+- message: Add employee profile linked to users
+- checksum: e021f58c1debfd03d3d6d40615c771ec7d25d74c31722c4e4a854eb9ad65e636
