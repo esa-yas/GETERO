@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17694 / 37897
+Progress: 17695 / 37897
 
-- `2024-05-30T10:46:52Z` — **Priya Nair**: Split HR module into attendance and leave services for multi-tenant path
 - `2024-05-30T10:46:57Z` — **Priya Nair**: Add Kanban column configuration per project
 - `2024-05-30T11:08:40Z` — **Amira Hassan**: test: Add contract validation schema tests (#9657)
 - `2024-05-30T11:29:49Z` — **Leo Petrov**: Batch notification inserts for burst events across packages
@@ -44,3 +43,4 @@ Progress: 17694 / 37897
 - `2024-05-31T09:42:46Z` — **Theo Martin**: docs: Add HR leave policy configuration guide
 - `2024-05-31T10:14:48Z` — **Theo Martin**: feat: Add performance review cycle entities across packages
 - `2024-05-31T10:46:40Z` — **Theo Martin**: fix: Fix soft-deleted customers appearing in search
+- `2024-05-31T11:03:19Z` — **Amira Hassan**: fix: Fix course enrollment capacity race across packages
