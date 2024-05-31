@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17678
-- when: 2024-05-31T03:00:38Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 17679
+- when: 2024-05-31T03:46:37Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: chore
-- message: Align ESLint rules across packages behind feature flag
-- checksum: 2b3e993a26d5a103c051f8d1d3c558979463927a5312b7d85c765043411aabbc
+- kind: fix
+- message: Fix WebSocket reconnect storm on mobile networks (#9679)
+- checksum: c0a701075be462365e46fbf9f74971594d2a86fdd195ce08dbd33209dca5075f
