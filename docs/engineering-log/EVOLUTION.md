@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17676 / 37897
+Progress: 17677 / 37897
 
-- `2024-05-29T21:01:59Z` — **Sofia Park**: chore: Upgrade Prisma and regenerate client
 - `2024-05-29T21:54:19Z` — **Hannah Lind**: Normalize list DTO mappers across modules
 - `2024-05-30T00:06:03Z` — **Hannah Lind**: perf: Cache dashboard KPI partial aggregates
 - `2024-05-30T00:33:07Z` — **Grace Osei**: feat: Add notification center scaffolding with better error codes
@@ -44,3 +43,4 @@ Progress: 17676 / 37897
 - `2024-05-30T20:17:42Z` — **Ava Chen**: Document LMS certificate generation rules
 - `2024-05-30T20:36:42Z` — **Marcus Webb**: Extract project permission checks shared helper
 - `2024-05-30T20:41:27Z` — **Theo Martin**: Optimize customer search query performance across packages
+- `2024-05-31T00:24:45Z` — **Noah Okonkwo**: feat: Add milestone tracking for projects in API gateway
