@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17718
-- when: 2024-05-31T20:48:56Z
+- commit_index: 17719
+- when: 2024-05-31T20:54:21Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: perf
-- message: Batch notification inserts for burst events (#9718)
-- checksum: 63ce57c6df2c8e89dd582465a198788ce93b3584156eb53e8169336fb56a5ca3
+- kind: feat
+- message: feat: Add task comments and mentions
+- checksum: 176eca6e0ccce1f2249991cd63350ba4ee79514ac93490d79607ca5e25cb4f34
