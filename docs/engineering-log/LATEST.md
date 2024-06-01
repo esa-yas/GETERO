@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17729
-- when: 2024-06-01T15:39:04Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 17730
+- when: 2024-06-01T17:18:18Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Extract project permission checks shared helper across packages
-- checksum: b2b0f6bde816df0c8e60b0629393e24c3bda760a2aecd24a33091b2e3d2e0df6
+- kind: docs
+- message: docs: Expand roadmap for education module epics behind feature flag
+- checksum: 0681fad44237341072209a4dbc3fa7e2facb677ec8808e98a25c36a5d9a1b40a

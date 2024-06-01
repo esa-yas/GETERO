@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17729 / 37897
+Progress: 17730 / 37897
 
-- `2024-05-31T09:22:03Z` — **Amira Hassan**: chore: Update React Query defaults for stale times for multi-tenant path
 - `2024-05-31T09:25:45Z` — **Grace Osei**: feat: Add skills taxonomy and employee skills (#9691)
 - `2024-05-31T09:42:46Z` — **Theo Martin**: docs: Add HR leave policy configuration guide
 - `2024-05-31T10:14:48Z` — **Theo Martin**: feat: Add performance review cycle entities across packages
@@ -44,3 +43,4 @@ Progress: 17729 / 37897
 - `2024-06-01T14:42:26Z` — **Hannah Lind**: test: Add course enrollment integration coverage
 - `2024-06-01T15:07:34Z` — **Riley Brooks**: Fix course enrollment capacity race (#9728)
 - `2024-06-01T15:39:04Z` — **Noah Okonkwo**: refactor: Extract project permission checks shared helper across packages
+- `2024-06-01T17:18:18Z` — **Theo Martin**: docs: Expand roadmap for education module epics behind feature flag
