@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17731
-- when: 2024-06-01T18:31:14Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 17732
+- when: 2024-06-01T18:37:32Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
 - kind: fix
-- message: fix: Fix soft-deleted customers appearing in search with better error codes
-- checksum: 430dad4639215e4bdc179d6c9c5fc69b2489d41338e8a1170c8c4c4d9935dc1f
+- message: Fix race condition in notification queue
+- checksum: 2d70b0fb946da1756c26ce56bb29e3e3ece0d13f8699ba04286e70631ff07a86
