@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17733
-- when: 2024-06-01T18:51:33Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 17734
+- when: 2024-06-01T18:55:51Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add task comments and mentions for multi-tenant path
-- checksum: 000a72ea7efb442807f749d5751720f92372e4d05e3decc893cb3df3d4f9f365
+- kind: fix
+- message: fix: Fix exam attempt score rounding (#9734)
+- checksum: 4f47df74e878a559fa061a8ca4993fbe801f75dda5d2b1de49f3a72382828374
