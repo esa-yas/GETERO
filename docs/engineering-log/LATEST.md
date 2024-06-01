@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17726
-- when: 2024-06-01T13:42:02Z
+- commit_index: 17727
+- when: 2024-06-01T14:42:26Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: feat
-- message: Add project and task domain models
-- checksum: a1811b164302b0861439f54b21f9fb3555382be62f08b82d81f275b4084400b2
+- kind: test
+- message: test: Add course enrollment integration coverage
+- checksum: bdb48d746979e429f4c2ccdab4f5b9094a3488348c7c7ac6596d97c53042425f
