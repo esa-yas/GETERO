@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17728 / 37897
+Progress: 17729 / 37897
 
-- `2024-05-31T08:31:06Z` — **Diego Alvarez**: fix: Fix CRM search pagination total count across packages
 - `2024-05-31T09:22:03Z` — **Amira Hassan**: chore: Update React Query defaults for stale times for multi-tenant path
 - `2024-05-31T09:25:45Z` — **Grace Osei**: feat: Add skills taxonomy and employee skills (#9691)
 - `2024-05-31T09:42:46Z` — **Theo Martin**: docs: Add HR leave policy configuration guide
@@ -44,3 +43,4 @@ Progress: 17728 / 37897
 - `2024-06-01T13:42:02Z` — **Hannah Lind**: Add project and task domain models
 - `2024-06-01T14:42:26Z` — **Hannah Lind**: test: Add course enrollment integration coverage
 - `2024-06-01T15:07:34Z` — **Riley Brooks**: Fix course enrollment capacity race (#9728)
+- `2024-06-01T15:39:04Z` — **Noah Okonkwo**: refactor: Extract project permission checks shared helper across packages
