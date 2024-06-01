@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17734
-- when: 2024-06-01T18:55:51Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 17735
+- when: 2024-06-01T19:31:28Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix exam attempt score rounding (#9734)
-- checksum: 4f47df74e878a559fa061a8ca4993fbe801f75dda5d2b1de49f3a72382828374
+- kind: refactor
+- message: Simplify LMS progress calculation pipeline for multi-tenant path
+- checksum: ba3bd3fb1697d4b458dd3070032ddb9f9735c46be967ba888502fafba0a5dcba

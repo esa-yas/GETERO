@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17734 / 37897
+Progress: 17735 / 37897
 
-- `2024-05-31T11:03:19Z` — **Amira Hassan**: fix: Fix course enrollment capacity race across packages
 - `2024-05-31T11:23:15Z` — **Grace Osei**: Bump Fastify and security-related plugins across packages
 - `2024-05-31T11:28:48Z` — **Sofia Park**: Expand CRM customer search unit tests in API gateway
 - `2024-05-31T11:43:05Z` — **Sofia Park**: Add Kanban column configuration per project with better error codes
@@ -44,3 +43,4 @@ Progress: 17734 / 37897
 - `2024-06-01T18:37:32Z` — **Ava Chen**: Fix race condition in notification queue
 - `2024-06-01T18:51:33Z` — **Ava Chen**: feat: Add task comments and mentions for multi-tenant path
 - `2024-06-01T18:55:51Z` — **Theo Martin**: fix: Fix exam attempt score rounding (#9734)
+- `2024-06-01T19:31:28Z` — **Marcus Webb**: Simplify LMS progress calculation pipeline for multi-tenant path
