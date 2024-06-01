@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17723 / 37897
+Progress: 17724 / 37897
 
-- `2024-05-31T07:20:51Z` — **Amira Hassan**: refactor: Simplify LMS progress calculation pipeline behind feature flag
 - `2024-05-31T07:50:27Z` — **Riley Brooks**: feat: Add LMS course and lesson schema in API gateway
 - `2024-05-31T08:05:22Z` — **Kai Nakamura**: Add project kanban move regression tests after incident review
 - `2024-05-31T08:09:43Z` — **Priya Nair**: Document CRM pipeline stage contracts across packages
@@ -44,3 +43,4 @@ Progress: 17723 / 37897
 - `2024-05-31T22:52:22Z` — **Theo Martin**: Add employment contract storage model
 - `2024-06-01T01:32:07Z` — **Theo Martin**: Add course enrollment integration coverage in API gateway
 - `2024-06-01T04:34:38Z` — **Theo Martin**: perf: Optimize customer search query performance
+- `2024-06-01T10:35:27Z` — **Diego Alvarez**: fix: Fix exam attempt score rounding behind feature flag
