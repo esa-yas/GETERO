@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17730
-- when: 2024-06-01T17:18:18Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 17731
+- when: 2024-06-01T18:31:14Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Expand roadmap for education module epics behind feature flag
-- checksum: 0681fad44237341072209a4dbc3fa7e2facb677ec8808e98a25c36a5d9a1b40a
+- kind: fix
+- message: fix: Fix soft-deleted customers appearing in search with better error codes
+- checksum: 430dad4639215e4bdc179d6c9c5fc69b2489d41338e8a1170c8c4c4d9935dc1f
