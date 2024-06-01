@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17725 / 37897
+Progress: 17726 / 37897
 
-- `2024-05-31T08:05:22Z` — **Kai Nakamura**: Add project kanban move regression tests after incident review
 - `2024-05-31T08:09:43Z` — **Priya Nair**: Document CRM pipeline stage contracts across packages
 - `2024-05-31T08:25:14Z` — **Jonah Blake**: refactor: Simplify LMS progress calculation pipeline
 - `2024-05-31T08:31:06Z` — **Diego Alvarez**: fix: Fix CRM search pagination total count across packages
@@ -44,3 +43,4 @@ Progress: 17725 / 37897
 - `2024-06-01T04:34:38Z` — **Theo Martin**: perf: Optimize customer search query performance
 - `2024-06-01T10:35:27Z` — **Diego Alvarez**: fix: Fix exam attempt score rounding behind feature flag
 - `2024-06-01T13:25:19Z` — **Amira Hassan**: Add API key management for integrations with better error codes
+- `2024-06-01T13:42:02Z` — **Hannah Lind**: Add project and task domain models
