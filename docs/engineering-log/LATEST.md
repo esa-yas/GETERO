@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17735
-- when: 2024-06-01T19:31:28Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 17736
+- when: 2024-06-02T02:27:55Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: refactor
-- message: Simplify LMS progress calculation pipeline for multi-tenant path
-- checksum: ba3bd3fb1697d4b458dd3070032ddb9f9735c46be967ba888502fafba0a5dcba
+- kind: docs
+- message: docs: Expand roadmap for education module epics (#9736)
+- checksum: 6cdfa9e06a0584702616d67f73b47a270157015110dde817713b26201c44feb3
