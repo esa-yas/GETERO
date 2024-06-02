@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17741 / 37897
+Progress: 17742 / 37897
 
-- `2024-05-31T12:51:55Z` — **Amira Hassan**: chore: Align ESLint rules across packages in API gateway
 - `2024-05-31T13:07:00Z` — **Amira Hassan**: fix: Fix soft-deleted customers appearing in search with better error codes
 - `2024-05-31T13:21:19Z` — **Priya Nair**: chore: Refresh seed data for demo organization with better error codes
 - `2024-05-31T13:42:56Z` — **Kai Nakamura**: Add CRM customer profile model across packages
@@ -44,3 +43,4 @@ Progress: 17741 / 37897
 - `2024-06-02T09:37:47Z` — **Priya Nair**: Add project kanban move regression tests after incident review
 - `2024-06-02T10:32:14Z` — **Priya Nair**: Fix exam attempt score rounding
 - `2024-06-02T15:22:22Z` — **Priya Nair**: Add instructor dashboard aggregate queries for multi-tenant path
+- `2024-06-02T15:33:12Z` — **Leo Petrov**: Fix file upload MIME allowlist bypass (#9742)
