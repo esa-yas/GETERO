@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17743
-- when: 2024-06-02T17:10:32Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 17744
+- when: 2024-06-02T18:33:11Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: feat
-- message: Add employment contract storage model behind feature flag
-- checksum: 538fc56245a38990b94a9dba9c761a7e232a905fb99310f6102613415c7be906
+- kind: perf
+- message: Batch notification inserts for burst events
+- checksum: 4a729563cfa9e525609b316295c430296a9829cb538b207fbbf2b1ea57e7f7c7

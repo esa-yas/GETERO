@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17743 / 37897
+Progress: 17744 / 37897
 
-- `2024-05-31T13:21:19Z` — **Priya Nair**: chore: Refresh seed data for demo organization with better error codes
 - `2024-05-31T13:42:56Z` — **Kai Nakamura**: Add CRM customer profile model across packages
 - `2024-05-31T14:37:30Z` — **Kai Nakamura**: Refactor CRM repositories for tenant scoping behind feature flag
 - `2024-05-31T15:01:16Z` — **Sofia Park**: Add task comments and mentions
@@ -44,3 +43,4 @@ Progress: 17743 / 37897
 - `2024-06-02T15:22:22Z` — **Priya Nair**: Add instructor dashboard aggregate queries for multi-tenant path
 - `2024-06-02T15:33:12Z` — **Leo Petrov**: Fix file upload MIME allowlist bypass (#9742)
 - `2024-06-02T17:10:32Z` — **Diego Alvarez**: Add employment contract storage model behind feature flag
+- `2024-06-02T18:33:11Z` — **Kai Nakamura**: Batch notification inserts for burst events
