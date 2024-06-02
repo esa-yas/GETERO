@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17746
-- when: 2024-06-02T19:08:38Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 17747
+- when: 2024-06-02T20:02:42Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix race condition in notification queue
-- checksum: 3578082f0c27d4a8f31f8daaca61f29ef62b7e178b378369d6618b0c1edca61d
+- kind: chore
+- message: chore: Update React Query defaults for stale times
+- checksum: dfcc83f0dcfda1c2dde9f849f27c6441050a53b370275dca4832ee46ae4d012d
