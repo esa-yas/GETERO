@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17744
-- when: 2024-06-02T18:33:11Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 17745
+- when: 2024-06-02T19:04:54Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: perf
-- message: Batch notification inserts for burst events
-- checksum: 4a729563cfa9e525609b316295c430296a9829cb538b207fbbf2b1ea57e7f7c7
+- kind: feat
+- message: feat: Add skills taxonomy and employee skills behind feature flag
+- checksum: 358e6f465c12b9af582696f382db556214b14ce8afcb7e02b23a1b2d3ff0a18a
