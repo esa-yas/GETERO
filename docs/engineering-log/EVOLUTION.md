@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17745 / 37897
+Progress: 17746 / 37897
 
-- `2024-05-31T14:37:30Z` — **Kai Nakamura**: Refactor CRM repositories for tenant scoping behind feature flag
 - `2024-05-31T15:01:16Z` — **Sofia Park**: Add task comments and mentions
 - `2024-05-31T15:05:31Z` — **Noah Okonkwo**: Bump Fastify and security-related plugins after incident review
 - `2024-05-31T16:26:47Z` — **Hannah Lind**: Add exam and question bank models in API gateway
@@ -44,3 +43,4 @@ Progress: 17745 / 37897
 - `2024-06-02T17:10:32Z` — **Diego Alvarez**: Add employment contract storage model behind feature flag
 - `2024-06-02T18:33:11Z` — **Kai Nakamura**: Batch notification inserts for burst events
 - `2024-06-02T19:04:54Z` — **Leo Petrov**: feat: Add skills taxonomy and employee skills behind feature flag
+- `2024-06-02T19:08:38Z` — **Sofia Park**: fix: Fix race condition in notification queue
