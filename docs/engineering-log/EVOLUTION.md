@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17748 / 37897
+Progress: 17749 / 37897
 
-- `2024-05-31T16:26:47Z` — **Hannah Lind**: Add exam and question bank models in API gateway
 - `2024-05-31T17:34:42Z` — **Jonah Blake**: refactor: Refactor CRM repositories for tenant scoping
 - `2024-05-31T18:22:14Z` — **Ava Chen**: Add lead capture and qualification workflow
 - `2024-05-31T18:26:50Z` — **Elena Rossi**: fix: Fix course enrollment capacity race after incident review
@@ -44,3 +43,4 @@ Progress: 17748 / 37897
 - `2024-06-02T19:08:38Z` — **Sofia Park**: fix: Fix race condition in notification queue
 - `2024-06-02T20:02:42Z` — **Elena Rossi**: chore: Update React Query defaults for stale times
 - `2024-06-02T20:25:44Z` — **Elena Rossi**: test: Add leave approval workflow tests in API gateway
+- `2024-06-03T00:38:52Z` — **Leo Petrov**: Align ESLint rules across packages across packages

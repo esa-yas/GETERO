@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17748
-- when: 2024-06-02T20:25:44Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 17749
+- when: 2024-06-03T00:38:52Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add leave approval workflow tests in API gateway
-- checksum: 7fbe07607b896aa9e288ce5bea03622021c667c6578a331ecdcf71b614630eb0
+- kind: chore
+- message: Align ESLint rules across packages across packages
+- checksum: 11c21de3039ca82753abcb8de5a82c408e4668f385fa98ee989dacbb1fcc4922
