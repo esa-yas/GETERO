@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17763
-- when: 2024-06-03T10:47:11Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 17764
+- when: 2024-06-03T11:16:17Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add performance review cycle entities behind feature flag
-- checksum: af58b7932799235a50ac402f2eab95235c1fd4e4ecdfc996392a6234cf288a2a
+- message: feat: Add performance review cycle entities across packages
+- checksum: 6210a98615b190b57250def17cd8c2f7a2ecea8a78d89f0ff092896f55cad722
