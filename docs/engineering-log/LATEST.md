@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17751
-- when: 2024-06-03T02:55:20Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 17752
+- when: 2024-06-03T03:55:40Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
 - kind: feat
-- message: Add employee profile linked to users for multi-tenant path
-- checksum: ebe75ddc3cb4443e9be22c67beb46cce84be97e2ed07417495b2041fc0f272f7
+- message: feat: Add file attachment metadata model
+- checksum: 2ebd4ac02eaba6a7ef1c207730e8e0fbdc91dbaab321829cc5279a237334d93e
