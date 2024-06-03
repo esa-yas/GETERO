@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17766
-- when: 2024-06-03T12:45:56Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 17767
+- when: 2024-06-03T13:12:10Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Upgrade Prisma and regenerate client
-- checksum: 164c05c2047589f27649eabd377c41e0f5943dc94df0843fb2be13f5e433cbcc
+- kind: security
+- message: security: Add signed URL pattern for file downloads after incident review
+- checksum: c0185ff3fdb2f7d04e8bd6d9f0f7e6d600a03146af75daa8a0bd94e83c2d0e63
