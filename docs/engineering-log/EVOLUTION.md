@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17767 / 37897
+Progress: 17768 / 37897
 
-- `2024-06-01T15:07:34Z` — **Riley Brooks**: Fix course enrollment capacity race (#9728)
 - `2024-06-01T15:39:04Z` — **Noah Okonkwo**: refactor: Extract project permission checks shared helper across packages
 - `2024-06-01T17:18:18Z` — **Theo Martin**: docs: Expand roadmap for education module epics behind feature flag
 - `2024-06-01T18:31:14Z` — **Elena Rossi**: fix: Fix soft-deleted customers appearing in search with better error codes
@@ -44,3 +43,4 @@ Progress: 17767 / 37897
 - `2024-06-03T11:37:10Z` — **Ava Chen**: chore: Update React Query defaults for stale times behind feature flag
 - `2024-06-03T12:45:56Z` — **Elena Rossi**: chore: Upgrade Prisma and regenerate client
 - `2024-06-03T13:12:10Z` — **Theo Martin**: security: Add signed URL pattern for file downloads after incident review
+- `2024-06-03T14:38:06Z` — **Riley Brooks**: fix: Fix WebSocket reconnect storm on mobile networks with better error codes
