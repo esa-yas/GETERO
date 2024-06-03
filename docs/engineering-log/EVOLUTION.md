@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17769 / 37897
+Progress: 17770 / 37897
 
-- `2024-06-01T17:18:18Z` — **Theo Martin**: docs: Expand roadmap for education module epics behind feature flag
 - `2024-06-01T18:31:14Z` — **Elena Rossi**: fix: Fix soft-deleted customers appearing in search with better error codes
 - `2024-06-01T18:37:32Z` — **Ava Chen**: Fix race condition in notification queue
 - `2024-06-01T18:51:33Z` — **Ava Chen**: feat: Add task comments and mentions for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 17769 / 37897
 - `2024-06-03T13:12:10Z` — **Theo Martin**: security: Add signed URL pattern for file downloads after incident review
 - `2024-06-03T14:38:06Z` — **Riley Brooks**: fix: Fix WebSocket reconnect storm on mobile networks with better error codes
 - `2024-06-03T14:46:06Z` — **Priya Nair**: test: Add course enrollment integration coverage across packages
+- `2024-06-03T15:50:35Z` — **Marcus Webb**: Add course enrollment integration coverage

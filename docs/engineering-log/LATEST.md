@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17769
-- when: 2024-06-03T14:46:06Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 17770
+- when: 2024-06-03T15:50:35Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
 - kind: test
-- message: test: Add course enrollment integration coverage across packages
-- checksum: 2baa10d6c35c7405786fb7b009e4e58058f54d81b6c8c84a4b94458ba113a436
+- message: Add course enrollment integration coverage
+- checksum: efbd7d827989ef4d3fea6dd3a4dc0073d53001ce8f9eb643eba95cffa600f781
