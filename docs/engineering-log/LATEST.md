@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17774
-- when: 2024-06-03T17:16:38Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 17775
+- when: 2024-06-03T18:05:06Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: feat
-- message: Add project and task domain models with better error codes
-- checksum: 24352bce3f7d096dfff5f03c2a8cc99b25895b3eb8ff0137ba894ffa494c7e1c
+- kind: security
+- message: Add signed URL pattern for file downloads (#9775)
+- checksum: 452a38a70f4216a51565837cc22f9a664ebc6c460a3de67c1996bf7e74c9bf4b
