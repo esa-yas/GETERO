@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17759
-- when: 2024-06-03T09:11:57Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 17760
+- when: 2024-06-03T09:42:14Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
 - kind: fix
-- message: fix: Fix task assignee unique constraint clash
-- checksum: 0ab6c3895b261112b1d002651f4305c15af7e4513ae042f0536cff29aacc97a2
+- message: Fix pipeline stage reorder off-by-one (#9760)
+- checksum: ebf35a39b4585c6ba47b20d9380efc8fddaea5c95020a99c691c6ff580aa9749
