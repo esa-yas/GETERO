@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17750
-- when: 2024-06-03T02:43:06Z
+- commit_index: 17751
+- when: 2024-06-03T02:55:20Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix file upload MIME allowlist bypass with better error codes
-- checksum: e7b9ce9d425398641674b97c0923d85a79a0f7fff28c00403868772e1f18eee9
+- kind: feat
+- message: Add employee profile linked to users for multi-tenant path
+- checksum: ebe75ddc3cb4443e9be22c67beb46cce84be97e2ed07417495b2041fc0f272f7

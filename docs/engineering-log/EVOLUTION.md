@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17750 / 37897
+Progress: 17751 / 37897
 
-- `2024-05-31T18:22:14Z` — **Ava Chen**: Add lead capture and qualification workflow
 - `2024-05-31T18:26:50Z` — **Elena Rossi**: fix: Fix course enrollment capacity race after incident review
 - `2024-05-31T19:03:10Z` — **Grace Osei**: chore: Bump Fastify and security-related plugins for multi-tenant path
 - `2024-05-31T19:07:55Z` — **Grace Osei**: fix: Fix task assignee unique constraint clash for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 17750 / 37897
 - `2024-06-02T20:25:44Z` — **Elena Rossi**: test: Add leave approval workflow tests in API gateway
 - `2024-06-03T00:38:52Z` — **Leo Petrov**: Align ESLint rules across packages across packages
 - `2024-06-03T02:43:06Z` — **Grace Osei**: fix: Fix file upload MIME allowlist bypass with better error codes
+- `2024-06-03T02:55:20Z` — **Grace Osei**: Add employee profile linked to users for multi-tenant path
