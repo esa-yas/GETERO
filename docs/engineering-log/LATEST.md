@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17779
-- when: 2024-06-03T20:49:03Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 17780
+- when: 2024-06-03T22:07:24Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Refresh seed data for demo organization
-- checksum: 6503115b0c5a89a024f3f55eba08612521c09f8f76e5c620fda00cf8d7e90a6b
+- kind: feat
+- message: feat: Add file attachment metadata model behind feature flag
+- checksum: 49aeb5c9ba4d40202836f4ddf8f3d5a7745f916548155ad66dc555db937100f9
