@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17761 / 37897
+Progress: 17762 / 37897
 
-- `2024-06-01T01:32:07Z` — **Theo Martin**: Add course enrollment integration coverage in API gateway
 - `2024-06-01T04:34:38Z` — **Theo Martin**: perf: Optimize customer search query performance
 - `2024-06-01T10:35:27Z` — **Diego Alvarez**: fix: Fix exam attempt score rounding behind feature flag
 - `2024-06-01T13:25:19Z` — **Amira Hassan**: Add API key management for integrations with better error codes
@@ -44,3 +43,4 @@ Progress: 17761 / 37897
 - `2024-06-03T09:11:57Z` — **Theo Martin**: fix: Fix task assignee unique constraint clash
 - `2024-06-03T09:42:14Z` — **Elena Rossi**: Fix pipeline stage reorder off-by-one (#9760)
 - `2024-06-03T09:44:14Z` — **Diego Alvarez**: feat: Add CRM customer profile model for multi-tenant path
+- `2024-06-03T10:41:15Z` — **Marcus Webb**: Fix leave balance double-decrement after incident review
