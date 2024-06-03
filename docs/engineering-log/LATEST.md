@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17768
-- when: 2024-06-03T14:38:06Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 17769
+- when: 2024-06-03T14:46:06Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix WebSocket reconnect storm on mobile networks with better error codes
-- checksum: c762fa03592d3104e11d536629e8c434e0693db15fe601187ab5172cd2f53dcd
+- kind: test
+- message: test: Add course enrollment integration coverage across packages
+- checksum: 2baa10d6c35c7405786fb7b009e4e58058f54d81b6c8c84a4b94458ba113a436
