@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17778 / 37897
+Progress: 17779 / 37897
 
-- `2024-06-02T09:37:47Z` — **Priya Nair**: Add project kanban move regression tests after incident review
 - `2024-06-02T10:32:14Z` — **Priya Nair**: Fix exam attempt score rounding
 - `2024-06-02T15:22:22Z` — **Priya Nair**: Add instructor dashboard aggregate queries for multi-tenant path
 - `2024-06-02T15:33:12Z` — **Leo Petrov**: Fix file upload MIME allowlist bypass (#9742)
@@ -44,3 +43,4 @@ Progress: 17778 / 37897
 - `2024-06-03T18:07:53Z` — **Marcus Webb**: Add lead capture and qualification workflow in API gateway
 - `2024-06-03T18:37:17Z` — **Marcus Webb**: test: Expand CRM customer search unit tests with better error codes
 - `2024-06-03T19:41:40Z` — **Leo Petrov**: Add performance review cycle entities after incident review
+- `2024-06-03T20:49:03Z` — **Jonah Blake**: chore: Refresh seed data for demo organization
