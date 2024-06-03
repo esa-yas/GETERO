@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17762
-- when: 2024-06-03T10:41:15Z
+- commit_index: 17763
+- when: 2024-06-03T10:47:11Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix leave balance double-decrement after incident review
-- checksum: f66b4b13a95e28b4c88852d575c5ed26f3fe6da887db2899ad6533f6b5b11647
+- kind: feat
+- message: feat: Add performance review cycle entities behind feature flag
+- checksum: af58b7932799235a50ac402f2eab95235c1fd4e4ecdfc996392a6234cf288a2a

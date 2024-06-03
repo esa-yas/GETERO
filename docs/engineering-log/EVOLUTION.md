@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17762 / 37897
+Progress: 17763 / 37897
 
-- `2024-06-01T04:34:38Z` — **Theo Martin**: perf: Optimize customer search query performance
 - `2024-06-01T10:35:27Z` — **Diego Alvarez**: fix: Fix exam attempt score rounding behind feature flag
 - `2024-06-01T13:25:19Z` — **Amira Hassan**: Add API key management for integrations with better error codes
 - `2024-06-01T13:42:02Z` — **Hannah Lind**: Add project and task domain models
@@ -44,3 +43,4 @@ Progress: 17762 / 37897
 - `2024-06-03T09:42:14Z` — **Elena Rossi**: Fix pipeline stage reorder off-by-one (#9760)
 - `2024-06-03T09:44:14Z` — **Diego Alvarez**: feat: Add CRM customer profile model for multi-tenant path
 - `2024-06-03T10:41:15Z` — **Marcus Webb**: Fix leave balance double-decrement after incident review
+- `2024-06-03T10:47:11Z` — **Marcus Webb**: feat: Add performance review cycle entities behind feature flag
