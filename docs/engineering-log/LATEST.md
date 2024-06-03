@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17780
-- when: 2024-06-03T22:07:24Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 17781
+- when: 2024-06-03T23:22:15Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add file attachment metadata model behind feature flag
-- checksum: 49aeb5c9ba4d40202836f4ddf8f3d5a7745f916548155ad66dc555db937100f9
+- message: Add CRM customer profile model
+- checksum: d9d38f0dca26f7aa0f8fa89a57d5c352875989c49c2bbf8d37371f51bed22f01
