@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17777
-- when: 2024-06-03T18:37:17Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 17778
+- when: 2024-06-03T19:41:40Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: test
-- message: test: Expand CRM customer search unit tests with better error codes
-- checksum: 9435ac00294cfef8d1a12d33e02cbeaf5cd663a17c695b4028ff45a8797f9b3d
+- kind: feat
+- message: Add performance review cycle entities after incident review
+- checksum: 4b7f1724151a3e5bf5aad88758a7f3bd65ea1f33fdeb12dba53915ef6248fc68
