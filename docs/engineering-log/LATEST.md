@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17756
-- when: 2024-06-03T08:27:30Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 17757
+- when: 2024-06-03T08:52:35Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Add HR leave policy configuration guide for multi-tenant path
-- checksum: c7dc8d3d2bab6dbaf088dea2a54ed6af3faa6c9c7aefbd10d6aa68201a20ce62
+- kind: perf
+- message: Batch notification inserts for burst events after incident review
+- checksum: a45de686acff33b49470b23e048a495e46054e9034e86d249c06ab4e6e29668f
