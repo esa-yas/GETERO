@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17755
-- when: 2024-06-03T07:58:10Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 17756
+- when: 2024-06-03T08:27:30Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: chore
-- message: Refresh seed data for demo organization for multi-tenant path
-- checksum: 72c077e6e20be70081a818e512166664178af44c3f4f1a3eaccb0778e1fb529e
+- kind: docs
+- message: docs: Add HR leave policy configuration guide for multi-tenant path
+- checksum: c7dc8d3d2bab6dbaf088dea2a54ed6af3faa6c9c7aefbd10d6aa68201a20ce62
