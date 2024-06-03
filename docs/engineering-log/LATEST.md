@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17773
-- when: 2024-06-03T17:08:21Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 17774
+- when: 2024-06-03T17:16:38Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Reorganize Fastify plugin registration order behind feature flag
-- checksum: 64c81004f59c03d4da7ab2cce7d72bc1a1258edea0a2503f8a2403c8e910cba0
+- kind: feat
+- message: Add project and task domain models with better error codes
+- checksum: 24352bce3f7d096dfff5f03c2a8cc99b25895b3eb8ff0137ba894ffa494c7e1c
