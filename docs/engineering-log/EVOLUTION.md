@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17752 / 37897
+Progress: 17753 / 37897
 
-- `2024-05-31T19:03:10Z` — **Grace Osei**: chore: Bump Fastify and security-related plugins for multi-tenant path
 - `2024-05-31T19:07:55Z` — **Grace Osei**: fix: Fix task assignee unique constraint clash for multi-tenant path
 - `2024-05-31T19:28:35Z` — **Priya Nair**: Fix race condition in notification queue after incident review
 - `2024-05-31T20:08:40Z` — **Riley Brooks**: feat: Add opportunity amount forecasting fields
@@ -44,3 +43,4 @@ Progress: 17752 / 37897
 - `2024-06-03T02:43:06Z` — **Grace Osei**: fix: Fix file upload MIME allowlist bypass with better error codes
 - `2024-06-03T02:55:20Z` — **Grace Osei**: Add employee profile linked to users for multi-tenant path
 - `2024-06-03T03:55:40Z` — **Jonah Blake**: feat: Add file attachment metadata model
+- `2024-06-03T06:56:50Z` — **Grace Osei**: Add project kanban move regression tests for multi-tenant path
