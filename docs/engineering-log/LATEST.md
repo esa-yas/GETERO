@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17781
-- when: 2024-06-03T23:22:15Z
+- commit_index: 17782
+- when: 2024-06-04T00:44:00Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: feat
-- message: Add CRM customer profile model
-- checksum: d9d38f0dca26f7aa0f8fa89a57d5c352875989c49c2bbf8d37371f51bed22f01
+- kind: test
+- message: Add integration tests for lead conversion for multi-tenant path
+- checksum: b519ed4b3e9bbeb7fa07bc047b70156f63a15b19e80b07bc18c8e7a53ee91b65
