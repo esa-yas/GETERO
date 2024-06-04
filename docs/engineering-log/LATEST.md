@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17793
-- when: 2024-06-04T12:41:25Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 17794
+- when: 2024-06-04T12:42:36Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix file upload MIME allowlist bypass across packages
-- checksum: 322c0ebd16761fdd7a6850263a41546d0b74be039551e814f2ed751690fea501
+- kind: test
+- message: Add leave approval workflow tests with better error codes
+- checksum: f74ccc45a4c00fc0040dd44d94c0b6823cbbcad896be43602557b7b8fbbef4ad

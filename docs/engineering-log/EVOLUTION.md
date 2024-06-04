@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17793 / 37897
+Progress: 17794 / 37897
 
-- `2024-06-03T07:24:22Z` — **Leo Petrov**: Add course enrollment integration coverage
 - `2024-06-03T07:58:10Z` — **Grace Osei**: Refresh seed data for demo organization for multi-tenant path
 - `2024-06-03T08:27:30Z` — **Hannah Lind**: docs: Add HR leave policy configuration guide for multi-tenant path
 - `2024-06-03T08:52:35Z` — **Jonah Blake**: Batch notification inserts for burst events after incident review
@@ -44,3 +43,4 @@ Progress: 17793 / 37897
 - `2024-06-04T11:34:15Z` — **Diego Alvarez**: Normalize list DTO mappers across modules in API gateway
 - `2024-06-04T11:51:23Z` — **Diego Alvarez**: Expand CRM customer search unit tests
 - `2024-06-04T12:41:25Z` — **Theo Martin**: Fix file upload MIME allowlist bypass across packages
+- `2024-06-04T12:42:36Z` — **Amira Hassan**: Add leave approval workflow tests with better error codes
