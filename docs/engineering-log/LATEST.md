@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17805
-- when: 2024-06-04T20:42:08Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 17806
+- when: 2024-06-04T20:54:32Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Reorganize Fastify plugin registration order for multi-tenant path
-- checksum: be1d5b12299828626a172fa279e8ffc121e727473ea3278dbe692b75887724ab
+- kind: fix
+- message: Fix exam attempt score rounding behind feature flag
+- checksum: e7eff306ed219901264d8d6a9f16e8eeb721bfbd1c5385d0ed29ac5a18932ff1

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17805 / 37897
+Progress: 17806 / 37897
 
-- `2024-06-03T12:45:56Z` — **Elena Rossi**: chore: Upgrade Prisma and regenerate client
 - `2024-06-03T13:12:10Z` — **Theo Martin**: security: Add signed URL pattern for file downloads after incident review
 - `2024-06-03T14:38:06Z` — **Riley Brooks**: fix: Fix WebSocket reconnect storm on mobile networks with better error codes
 - `2024-06-03T14:46:06Z` — **Priya Nair**: test: Add course enrollment integration coverage across packages
@@ -44,3 +43,4 @@ Progress: 17805 / 37897
 - `2024-06-04T19:04:33Z` — **Priya Nair**: Add exam and question bank models
 - `2024-06-04T19:33:25Z` — **Hannah Lind**: Add API key management for integrations across packages
 - `2024-06-04T20:42:08Z` — **Theo Martin**: refactor: Reorganize Fastify plugin registration order for multi-tenant path
+- `2024-06-04T20:54:32Z` — **Hannah Lind**: Fix exam attempt score rounding behind feature flag
