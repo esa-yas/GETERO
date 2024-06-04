@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17789 / 37897
+Progress: 17790 / 37897
 
-- `2024-06-03T02:43:06Z` — **Grace Osei**: fix: Fix file upload MIME allowlist bypass with better error codes
 - `2024-06-03T02:55:20Z` — **Grace Osei**: Add employee profile linked to users for multi-tenant path
 - `2024-06-03T03:55:40Z` — **Jonah Blake**: feat: Add file attachment metadata model
 - `2024-06-03T06:56:50Z` — **Grace Osei**: Add project kanban move regression tests for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 17789 / 37897
 - `2024-06-04T08:57:25Z` — **Diego Alvarez**: perf: Batch notification inserts for burst events
 - `2024-06-04T09:30:02Z` — **Noah Okonkwo**: security: Restrict role assignment to org admins (#9788)
 - `2024-06-04T10:20:01Z` — **Marcus Webb**: Add performance review cycle entities
+- `2024-06-04T11:28:25Z` — **Hannah Lind**: Update React Query defaults for stale times
