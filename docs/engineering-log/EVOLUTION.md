@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17790 / 37897
+Progress: 17791 / 37897
 
-- `2024-06-03T02:55:20Z` — **Grace Osei**: Add employee profile linked to users for multi-tenant path
 - `2024-06-03T03:55:40Z` — **Jonah Blake**: feat: Add file attachment metadata model
 - `2024-06-03T06:56:50Z` — **Grace Osei**: Add project kanban move regression tests for multi-tenant path
 - `2024-06-03T07:24:22Z` — **Leo Petrov**: Add course enrollment integration coverage
@@ -44,3 +43,4 @@ Progress: 17790 / 37897
 - `2024-06-04T09:30:02Z` — **Noah Okonkwo**: security: Restrict role assignment to org admins (#9788)
 - `2024-06-04T10:20:01Z` — **Marcus Webb**: Add performance review cycle entities
 - `2024-06-04T11:28:25Z` — **Hannah Lind**: Update React Query defaults for stale times
+- `2024-06-04T11:34:15Z` — **Diego Alvarez**: Normalize list DTO mappers across modules in API gateway
