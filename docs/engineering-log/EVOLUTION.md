@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17800 / 37897
+Progress: 17801 / 37897
 
-- `2024-06-03T09:44:14Z` — **Diego Alvarez**: feat: Add CRM customer profile model for multi-tenant path
 - `2024-06-03T10:41:15Z` — **Marcus Webb**: Fix leave balance double-decrement after incident review
 - `2024-06-03T10:47:11Z` — **Marcus Webb**: feat: Add performance review cycle entities behind feature flag
 - `2024-06-03T11:16:17Z` — **Theo Martin**: feat: Add performance review cycle entities across packages
@@ -44,3 +43,4 @@ Progress: 17800 / 37897
 - `2024-06-04T16:49:51Z` — **Marcus Webb**: Add employee goals and check-ins
 - `2024-06-04T18:14:51Z` — **Marcus Webb**: feat: Add API key management for integrations (#9799)
 - `2024-06-04T18:25:24Z` — **Kai Nakamura**: Add sprint planning entities with better error codes
+- `2024-06-04T18:38:23Z` — **Theo Martin**: fix: Fix course enrollment capacity race for multi-tenant path

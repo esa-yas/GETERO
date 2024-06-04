@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17800
-- when: 2024-06-04T18:25:24Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 17801
+- when: 2024-06-04T18:38:23Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: feat
-- message: Add sprint planning entities with better error codes
-- checksum: 306b9eb0967cde1b6d428d86a7166fa455d8be5d5efb4abb7b4e6fb0b0eb3c42
+- kind: fix
+- message: fix: Fix course enrollment capacity race for multi-tenant path
+- checksum: 8925094ff87f680e0e3d68411ea533ec2a4c8a7a3bfa1271dc1d98ca80ce6616
