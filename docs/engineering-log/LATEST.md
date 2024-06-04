@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17784
-- when: 2024-06-04T07:36:04Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 17785
+- when: 2024-06-04T08:30:25Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: chore
-- message: Upgrade Prisma and regenerate client across packages
-- checksum: 3e08277f94357fa7f1882adc496d5e4893fc9933a72ab134af41486761b76534
+- kind: fix
+- message: fix: Fix race condition in notification queue
+- checksum: 3255008aea87f1382e5e2d4dd35407d1f1853e65930654a7f9b923cb3bcdf3e0
