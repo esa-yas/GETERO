@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17795 / 37897
+Progress: 17796 / 37897
 
-- `2024-06-03T08:27:30Z` — **Hannah Lind**: docs: Add HR leave policy configuration guide for multi-tenant path
 - `2024-06-03T08:52:35Z` — **Jonah Blake**: Batch notification inserts for burst events after incident review
 - `2024-06-03T09:00:40Z` — **Amira Hassan**: Add customer communication history notes
 - `2024-06-03T09:11:57Z` — **Theo Martin**: fix: Fix task assignee unique constraint clash
@@ -44,3 +43,4 @@ Progress: 17795 / 37897
 - `2024-06-04T12:41:25Z` — **Theo Martin**: Fix file upload MIME allowlist bypass across packages
 - `2024-06-04T12:42:36Z` — **Amira Hassan**: Add leave approval workflow tests with better error codes
 - `2024-06-04T13:11:41Z` — **Marcus Webb**: fix: Fix exam attempt score rounding behind feature flag
+- `2024-06-04T15:03:16Z` — **Diego Alvarez**: feat: Add sales pipeline and stage transitions
