@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17806
-- when: 2024-06-04T20:54:32Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 17807
+- when: 2024-06-04T20:59:24Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix exam attempt score rounding behind feature flag
-- checksum: e7eff306ed219901264d8d6a9f16e8eeb721bfbd1c5385d0ed29ac5a18932ff1
+- kind: feat
+- message: feat: Add opportunity amount forecasting fields after incident review
+- checksum: 97e7a1c080a3211392703525dbde5fb4dfa1d578fb721867b67bfc2033e1aadf
