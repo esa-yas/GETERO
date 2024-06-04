@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17785
-- when: 2024-06-04T08:30:25Z
+- commit_index: 17786
+- when: 2024-06-04T08:36:55Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
 - kind: fix
-- message: fix: Fix race condition in notification queue
-- checksum: 3255008aea87f1382e5e2d4dd35407d1f1853e65930654a7f9b923cb3bcdf3e0
+- message: fix: Fix WebSocket reconnect storm on mobile networks (#9786)
+- checksum: 5c0fe5446f961ff780765095f9f8bbd80cdd413a08449df9fbf76f1be5dc6e88
