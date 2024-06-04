@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17801
-- when: 2024-06-04T18:38:23Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 17802
+- when: 2024-06-04T19:03:31Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix course enrollment capacity race for multi-tenant path
-- checksum: 8925094ff87f680e0e3d68411ea533ec2a4c8a7a3bfa1271dc1d98ca80ce6616
+- kind: feat
+- message: Add attendance clock-in/out endpoints
+- checksum: 1752738f0f717682d3979b328bd07b7e432301fba9f7f6e6a945e591a9fe326e
