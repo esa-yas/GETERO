@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17783
-- when: 2024-06-04T01:11:55Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 17784
+- when: 2024-06-04T07:36:04Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: test
-- message: Add integration tests for lead conversion (#9783)
-- checksum: d5f1fd1b300389eccbee89917c5f00cd25fd0d6897c73f97c0dd7e4b3d23c54d
+- kind: chore
+- message: Upgrade Prisma and regenerate client across packages
+- checksum: 3e08277f94357fa7f1882adc496d5e4893fc9933a72ab134af41486761b76534
