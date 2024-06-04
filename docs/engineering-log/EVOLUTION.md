@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17798 / 37897
+Progress: 17799 / 37897
 
-- `2024-06-03T09:11:57Z` — **Theo Martin**: fix: Fix task assignee unique constraint clash
 - `2024-06-03T09:42:14Z` — **Elena Rossi**: Fix pipeline stage reorder off-by-one (#9760)
 - `2024-06-03T09:44:14Z` — **Diego Alvarez**: feat: Add CRM customer profile model for multi-tenant path
 - `2024-06-03T10:41:15Z` — **Marcus Webb**: Fix leave balance double-decrement after incident review
@@ -44,3 +43,4 @@ Progress: 17798 / 37897
 - `2024-06-04T15:03:16Z` — **Diego Alvarez**: feat: Add sales pipeline and stage transitions
 - `2024-06-04T16:15:06Z` — **Theo Martin**: Fix race condition in notification queue (#9797)
 - `2024-06-04T16:49:51Z` — **Marcus Webb**: Add employee goals and check-ins
+- `2024-06-04T18:14:51Z` — **Marcus Webb**: feat: Add API key management for integrations (#9799)
