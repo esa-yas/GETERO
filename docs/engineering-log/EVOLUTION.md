@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17782 / 37897
+Progress: 17783 / 37897
 
-- `2024-06-02T17:10:32Z` — **Diego Alvarez**: Add employment contract storage model behind feature flag
 - `2024-06-02T18:33:11Z` — **Kai Nakamura**: Batch notification inserts for burst events
 - `2024-06-02T19:04:54Z` — **Leo Petrov**: feat: Add skills taxonomy and employee skills behind feature flag
 - `2024-06-02T19:08:38Z` — **Sofia Park**: fix: Fix race condition in notification queue
@@ -44,3 +43,4 @@ Progress: 17782 / 37897
 - `2024-06-03T22:07:24Z` — **Elena Rossi**: feat: Add file attachment metadata model behind feature flag
 - `2024-06-03T23:22:15Z` — **Jonah Blake**: Add CRM customer profile model
 - `2024-06-04T00:44:00Z` — **Jonah Blake**: Add integration tests for lead conversion for multi-tenant path
+- `2024-06-04T01:11:55Z` — **Diego Alvarez**: Add integration tests for lead conversion (#9783)
