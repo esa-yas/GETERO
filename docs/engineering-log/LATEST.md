@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17787
-- when: 2024-06-04T08:57:25Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 17788
+- when: 2024-06-04T09:30:02Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Batch notification inserts for burst events
-- checksum: 31340813ae4c4f7ddf9063a3f21894d3f130ed015ecb14af956d8b475c2aa062
+- kind: security
+- message: security: Restrict role assignment to org admins (#9788)
+- checksum: 091068dd9dff9590847cd1e097c7e392dee32408af96d34bf32b9a535148bfc5
