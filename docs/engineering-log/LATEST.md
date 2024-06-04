@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17794
-- when: 2024-06-04T12:42:36Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 17795
+- when: 2024-06-04T13:11:41Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: test
-- message: Add leave approval workflow tests with better error codes
-- checksum: f74ccc45a4c00fc0040dd44d94c0b6823cbbcad896be43602557b7b8fbbef4ad
+- kind: fix
+- message: fix: Fix exam attempt score rounding behind feature flag
+- checksum: 3eb0844d0c9c982b33fc7c0ea2d1d7702ea108c4146df2df753a76233b13e81a
