@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17792
-- when: 2024-06-04T11:51:23Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 17793
+- when: 2024-06-04T12:41:25Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: test
-- message: Expand CRM customer search unit tests
-- checksum: 53b0ba3f33e084699fc61557daa695d2d758818c0aa1f2467ec07edc8d87d00f
+- kind: fix
+- message: Fix file upload MIME allowlist bypass across packages
+- checksum: 322c0ebd16761fdd7a6850263a41546d0b74be039551e814f2ed751690fea501

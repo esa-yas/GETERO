@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17792 / 37897
+Progress: 17793 / 37897
 
-- `2024-06-03T06:56:50Z` — **Grace Osei**: Add project kanban move regression tests for multi-tenant path
 - `2024-06-03T07:24:22Z` — **Leo Petrov**: Add course enrollment integration coverage
 - `2024-06-03T07:58:10Z` — **Grace Osei**: Refresh seed data for demo organization for multi-tenant path
 - `2024-06-03T08:27:30Z` — **Hannah Lind**: docs: Add HR leave policy configuration guide for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 17792 / 37897
 - `2024-06-04T11:28:25Z` — **Hannah Lind**: Update React Query defaults for stale times
 - `2024-06-04T11:34:15Z` — **Diego Alvarez**: Normalize list DTO mappers across modules in API gateway
 - `2024-06-04T11:51:23Z` — **Diego Alvarez**: Expand CRM customer search unit tests
+- `2024-06-04T12:41:25Z` — **Theo Martin**: Fix file upload MIME allowlist bypass across packages
