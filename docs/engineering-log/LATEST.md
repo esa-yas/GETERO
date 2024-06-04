@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17804
-- when: 2024-06-04T19:33:25Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 17805
+- when: 2024-06-04T20:42:08Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: feat
-- message: Add API key management for integrations across packages
-- checksum: fd568941f4647f06474c6f9f4c8288604cd1747357863afe85ed963f0cfaece4
+- kind: refactor
+- message: refactor: Reorganize Fastify plugin registration order for multi-tenant path
+- checksum: be1d5b12299828626a172fa279e8ffc121e727473ea3278dbe692b75887724ab

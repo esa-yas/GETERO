@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17804 / 37897
+Progress: 17805 / 37897
 
-- `2024-06-03T11:37:10Z` — **Ava Chen**: chore: Update React Query defaults for stale times behind feature flag
 - `2024-06-03T12:45:56Z` — **Elena Rossi**: chore: Upgrade Prisma and regenerate client
 - `2024-06-03T13:12:10Z` — **Theo Martin**: security: Add signed URL pattern for file downloads after incident review
 - `2024-06-03T14:38:06Z` — **Riley Brooks**: fix: Fix WebSocket reconnect storm on mobile networks with better error codes
@@ -44,3 +43,4 @@ Progress: 17804 / 37897
 - `2024-06-04T19:03:31Z` — **Jonah Blake**: Add attendance clock-in/out endpoints
 - `2024-06-04T19:04:33Z` — **Priya Nair**: Add exam and question bank models
 - `2024-06-04T19:33:25Z` — **Hannah Lind**: Add API key management for integrations across packages
+- `2024-06-04T20:42:08Z` — **Theo Martin**: refactor: Reorganize Fastify plugin registration order for multi-tenant path
