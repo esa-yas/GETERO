@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17786 / 37897
+Progress: 17787 / 37897
 
-- `2024-06-02T20:02:42Z` — **Elena Rossi**: chore: Update React Query defaults for stale times
 - `2024-06-02T20:25:44Z` — **Elena Rossi**: test: Add leave approval workflow tests in API gateway
 - `2024-06-03T00:38:52Z` — **Leo Petrov**: Align ESLint rules across packages across packages
 - `2024-06-03T02:43:06Z` — **Grace Osei**: fix: Fix file upload MIME allowlist bypass with better error codes
@@ -44,3 +43,4 @@ Progress: 17786 / 37897
 - `2024-06-04T07:36:04Z` — **Sofia Park**: Upgrade Prisma and regenerate client across packages
 - `2024-06-04T08:30:25Z` — **Diego Alvarez**: fix: Fix race condition in notification queue
 - `2024-06-04T08:36:55Z` — **Diego Alvarez**: fix: Fix WebSocket reconnect storm on mobile networks (#9786)
+- `2024-06-04T08:57:25Z` — **Diego Alvarez**: perf: Batch notification inserts for burst events
