@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17802 / 37897
+Progress: 17803 / 37897
 
-- `2024-06-03T10:47:11Z` — **Marcus Webb**: feat: Add performance review cycle entities behind feature flag
 - `2024-06-03T11:16:17Z` — **Theo Martin**: feat: Add performance review cycle entities across packages
 - `2024-06-03T11:37:10Z` — **Ava Chen**: chore: Update React Query defaults for stale times behind feature flag
 - `2024-06-03T12:45:56Z` — **Elena Rossi**: chore: Upgrade Prisma and regenerate client
@@ -44,3 +43,4 @@ Progress: 17802 / 37897
 - `2024-06-04T18:25:24Z` — **Kai Nakamura**: Add sprint planning entities with better error codes
 - `2024-06-04T18:38:23Z` — **Theo Martin**: fix: Fix course enrollment capacity race for multi-tenant path
 - `2024-06-04T19:03:31Z` — **Jonah Blake**: Add attendance clock-in/out endpoints
+- `2024-06-04T19:04:33Z` — **Priya Nair**: Add exam and question bank models
