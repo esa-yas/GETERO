@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17796 / 37897
+Progress: 17797 / 37897
 
-- `2024-06-03T08:52:35Z` — **Jonah Blake**: Batch notification inserts for burst events after incident review
 - `2024-06-03T09:00:40Z` — **Amira Hassan**: Add customer communication history notes
 - `2024-06-03T09:11:57Z` — **Theo Martin**: fix: Fix task assignee unique constraint clash
 - `2024-06-03T09:42:14Z` — **Elena Rossi**: Fix pipeline stage reorder off-by-one (#9760)
@@ -44,3 +43,4 @@ Progress: 17796 / 37897
 - `2024-06-04T12:42:36Z` — **Amira Hassan**: Add leave approval workflow tests with better error codes
 - `2024-06-04T13:11:41Z` — **Marcus Webb**: fix: Fix exam attempt score rounding behind feature flag
 - `2024-06-04T15:03:16Z` — **Diego Alvarez**: feat: Add sales pipeline and stage transitions
+- `2024-06-04T16:15:06Z` — **Theo Martin**: Fix race condition in notification queue (#9797)
