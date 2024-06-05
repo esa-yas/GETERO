@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17821
-- when: 2024-06-05T10:46:55Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 17822
+- when: 2024-06-05T11:10:37Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: chore
-- message: Bump Fastify and security-related plugins across packages
-- checksum: c0efcd557208a5e2305359e054db51c7d3b0959da289fbd026f68532be544edb
+- kind: feat
+- message: feat: Add webhook endpoint registration after incident review
+- checksum: 18b71c0288ab76419a11b68215ab86812216e75935efc4b171868f2e90b848f1
