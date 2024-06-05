@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17832 / 37897
+Progress: 17833 / 37897
 
-- `2024-06-04T12:41:25Z` — **Theo Martin**: Fix file upload MIME allowlist bypass across packages
 - `2024-06-04T12:42:36Z` — **Amira Hassan**: Add leave approval workflow tests with better error codes
 - `2024-06-04T13:11:41Z` — **Marcus Webb**: fix: Fix exam attempt score rounding behind feature flag
 - `2024-06-04T15:03:16Z` — **Diego Alvarez**: feat: Add sales pipeline and stage transitions
@@ -44,3 +43,4 @@ Progress: 17832 / 37897
 - `2024-06-05T14:07:06Z` — **Elena Rossi**: chore: Refresh seed data for demo organization in API gateway
 - `2024-06-05T14:11:28Z` — **Leo Petrov**: feat: Add lead capture and qualification workflow
 - `2024-06-05T14:41:08Z` — **Kai Nakamura**: feat: Add notification center scaffolding behind feature flag
+- `2024-06-05T15:26:29Z` — **Kai Nakamura**: Add skills taxonomy and employee skills

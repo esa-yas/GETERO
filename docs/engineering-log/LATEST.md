@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17832
-- when: 2024-06-05T14:41:08Z
+- commit_index: 17833
+- when: 2024-06-05T15:26:29Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add notification center scaffolding behind feature flag
-- checksum: 058537c38e5fa90b4686f9106617d020f3bdb4784ba446d13fd263508f88476b
+- message: Add skills taxonomy and employee skills
+- checksum: d21058bd3221b10ee62faacf6322f93c72ad2ffee35ce80026a897c1ec29baba
