@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17823
-- when: 2024-06-05T11:42:23Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 17824
+- when: 2024-06-05T11:56:46Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add deal tracking activity timeline
-- checksum: 4d74900267f94a6b682a0d0951a13de007fcca593334a023e743bf5c23b81205
+- message: feat: Add employee profile linked to users across packages
+- checksum: 1e909cf401b6daa45f740d9c480fc3d04c78e5be8971afc94209bab916e4d116
