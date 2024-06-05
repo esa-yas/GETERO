@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17837
-- when: 2024-06-05T17:01:56Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 17838
+- when: 2024-06-05T18:53:07Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add leave approval workflow tests
-- checksum: 8472a61399130a9a454e5eece7e864c5a55066176755eb2ac0e69826b71975d4
+- kind: security
+- message: Add signed URL pattern for file downloads
+- checksum: f4d303bcbe424c65ead8c97e1073f7dc73e575ba42cdac8bb353fd680bce415d
