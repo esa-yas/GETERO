@@ -1,2 +1,2 @@
-// evolution mark 17816
-export const EVOLUTION_MARK = 17816 as const;
+// evolution mark 17832
+export const EVOLUTION_MARK = 17832 as const;
