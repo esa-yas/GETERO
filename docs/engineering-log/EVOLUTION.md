@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17827 / 37897
+Progress: 17828 / 37897
 
-- `2024-06-04T09:30:02Z` — **Noah Okonkwo**: security: Restrict role assignment to org admins (#9788)
 - `2024-06-04T10:20:01Z` — **Marcus Webb**: Add performance review cycle entities
 - `2024-06-04T11:28:25Z` — **Hannah Lind**: Update React Query defaults for stale times
 - `2024-06-04T11:34:15Z` — **Diego Alvarez**: Normalize list DTO mappers across modules in API gateway
@@ -44,3 +43,4 @@ Progress: 17827 / 37897
 - `2024-06-05T12:23:04Z` — **Marcus Webb**: docs: Document LMS certificate generation rules in API gateway
 - `2024-06-05T12:29:46Z` — **Marcus Webb**: test: Add integration tests for lead conversion in API gateway
 - `2024-06-05T12:55:38Z` — **Elena Rossi**: Add notification center scaffolding with better error codes
+- `2024-06-05T13:55:44Z` — **Noah Okonkwo**: Add course enrollment integration coverage across packages
