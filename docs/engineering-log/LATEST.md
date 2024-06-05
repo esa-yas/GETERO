@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17815
-- when: 2024-06-05T07:28:22Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 17816
+- when: 2024-06-05T09:21:39Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Add covering indexes for task board queries in API gateway
-- checksum: fadc6ff278d87b5e101540229b034aeda1fe8f04742448faec6eea2b09c20d61
+- kind: feat
+- message: Add LMS course and lesson schema for multi-tenant path
+- checksum: 4763502b0a3c1a6895a5a71ad23b0d51fbc4c8da71df6d34289da9d5ce7a6376
