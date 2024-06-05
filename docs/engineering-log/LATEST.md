@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17838
-- when: 2024-06-05T18:53:07Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 17839
+- when: 2024-06-05T19:01:41Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: security
-- message: Add signed URL pattern for file downloads
-- checksum: f4d303bcbe424c65ead8c97e1073f7dc73e575ba42cdac8bb353fd680bce415d
+- kind: refactor
+- message: Reorganize Fastify plugin registration order for multi-tenant path
+- checksum: cc9fa9a8b6fa1546f8a412d56d7fa3e7f49760b12ca9ca25bfdc016566678b9b
