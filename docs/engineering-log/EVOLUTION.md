@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17840 / 37897
+Progress: 17841 / 37897
 
-- `2024-06-04T18:38:23Z` — **Theo Martin**: fix: Fix course enrollment capacity race for multi-tenant path
 - `2024-06-04T19:03:31Z` — **Jonah Blake**: Add attendance clock-in/out endpoints
 - `2024-06-04T19:04:33Z` — **Priya Nair**: Add exam and question bank models
 - `2024-06-04T19:33:25Z` — **Hannah Lind**: Add API key management for integrations across packages
@@ -44,3 +43,4 @@ Progress: 17840 / 37897
 - `2024-06-05T18:53:07Z` — **Priya Nair**: Add signed URL pattern for file downloads
 - `2024-06-05T19:01:41Z` — **Jonah Blake**: Reorganize Fastify plugin registration order for multi-tenant path
 - `2024-06-05T20:19:33Z` — **Priya Nair**: test: Add integration tests for lead conversion for multi-tenant path
+- `2024-06-05T20:29:11Z` — **Diego Alvarez**: Add CRM customer profile model
