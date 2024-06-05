@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17811 / 37897
+Progress: 17812 / 37897
 
-- `2024-06-03T17:00:05Z` — **Theo Martin**: Refactor CRM repositories for tenant scoping across packages
 - `2024-06-03T17:08:21Z` — **Leo Petrov**: refactor: Reorganize Fastify plugin registration order behind feature flag
 - `2024-06-03T17:16:38Z` — **Diego Alvarez**: Add project and task domain models with better error codes
 - `2024-06-03T18:05:06Z` — **Marcus Webb**: Add signed URL pattern for file downloads (#9775)
@@ -44,3 +43,4 @@ Progress: 17811 / 37897
 - `2024-06-05T02:25:32Z` — **Jonah Blake**: Add sales pipeline and stage transitions
 - `2024-06-05T03:35:26Z` — **Hannah Lind**: feat: Add sprint planning entities (#9810)
 - `2024-06-05T03:43:04Z` — **Kai Nakamura**: feat: Add LMS course and lesson schema
+- `2024-06-05T05:15:58Z` — **Amira Hassan**: Add covering indexes for task board queries
