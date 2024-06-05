@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17835
-- when: 2024-06-05T15:47:04Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 17836
+- when: 2024-06-05T15:55:58Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Extract project permission checks shared helper
-- checksum: 3c3c9bfa09347fdf06e461f0ef66c204803c1b7da17ab1bd06cf96ab088d4b35
+- kind: fix
+- message: fix: Fix exam attempt score rounding (#9836)
+- checksum: ff5882ea092d03d5b2944db297cc12b1849e1ef3152d38c6ff3247f6fd9d9161
