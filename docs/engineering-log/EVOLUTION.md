@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17810 / 37897
+Progress: 17811 / 37897
 
-- `2024-06-03T15:53:04Z` — **Grace Osei**: Align ESLint rules across packages
 - `2024-06-03T17:00:05Z` — **Theo Martin**: Refactor CRM repositories for tenant scoping across packages
 - `2024-06-03T17:08:21Z` — **Leo Petrov**: refactor: Reorganize Fastify plugin registration order behind feature flag
 - `2024-06-03T17:16:38Z` — **Diego Alvarez**: Add project and task domain models with better error codes
@@ -44,3 +43,4 @@ Progress: 17810 / 37897
 - `2024-06-04T22:08:56Z` — **Priya Nair**: docs: Document LMS certificate generation rules for multi-tenant path
 - `2024-06-05T02:25:32Z` — **Jonah Blake**: Add sales pipeline and stage transitions
 - `2024-06-05T03:35:26Z` — **Hannah Lind**: feat: Add sprint planning entities (#9810)
+- `2024-06-05T03:43:04Z` — **Kai Nakamura**: feat: Add LMS course and lesson schema
