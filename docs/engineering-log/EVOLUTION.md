@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17833 / 37897
+Progress: 17834 / 37897
 
-- `2024-06-04T12:42:36Z` — **Amira Hassan**: Add leave approval workflow tests with better error codes
 - `2024-06-04T13:11:41Z` — **Marcus Webb**: fix: Fix exam attempt score rounding behind feature flag
 - `2024-06-04T15:03:16Z` — **Diego Alvarez**: feat: Add sales pipeline and stage transitions
 - `2024-06-04T16:15:06Z` — **Theo Martin**: Fix race condition in notification queue (#9797)
@@ -44,3 +43,4 @@ Progress: 17833 / 37897
 - `2024-06-05T14:11:28Z` — **Leo Petrov**: feat: Add lead capture and qualification workflow
 - `2024-06-05T14:41:08Z` — **Kai Nakamura**: feat: Add notification center scaffolding behind feature flag
 - `2024-06-05T15:26:29Z` — **Kai Nakamura**: Add skills taxonomy and employee skills
+- `2024-06-05T15:32:21Z` — **Kai Nakamura**: refactor: Reorganize Fastify plugin registration order
