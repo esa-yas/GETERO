@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17830 / 37897
+Progress: 17831 / 37897
 
-- `2024-06-04T11:34:15Z` — **Diego Alvarez**: Normalize list DTO mappers across modules in API gateway
 - `2024-06-04T11:51:23Z` — **Diego Alvarez**: Expand CRM customer search unit tests
 - `2024-06-04T12:41:25Z` — **Theo Martin**: Fix file upload MIME allowlist bypass across packages
 - `2024-06-04T12:42:36Z` — **Amira Hassan**: Add leave approval workflow tests with better error codes
@@ -44,3 +43,4 @@ Progress: 17830 / 37897
 - `2024-06-05T13:55:44Z` — **Noah Okonkwo**: Add course enrollment integration coverage across packages
 - `2024-06-05T14:04:35Z` — **Amira Hassan**: docs: Document LMS certificate generation rules after incident review
 - `2024-06-05T14:07:06Z` — **Elena Rossi**: chore: Refresh seed data for demo organization in API gateway
+- `2024-06-05T14:11:28Z` — **Leo Petrov**: feat: Add lead capture and qualification workflow

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17830
-- when: 2024-06-05T14:07:06Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 17831
+- when: 2024-06-05T14:11:28Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Refresh seed data for demo organization in API gateway
-- checksum: ae112157b6ac288c31e0069d2b573377e33c5b2ac96b2b27e1156654460b466e
+- kind: feat
+- message: feat: Add lead capture and qualification workflow
+- checksum: 694dbc88bdcee4d84fff01a2cbee2db1d8d66b542891940d223a61ab8206582f
