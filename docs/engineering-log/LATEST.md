@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17824
-- when: 2024-06-05T11:56:46Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 17825
+- when: 2024-06-05T12:23:04Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add employee profile linked to users across packages
-- checksum: 1e909cf401b6daa45f740d9c480fc3d04c78e5be8971afc94209bab916e4d116
+- kind: docs
+- message: docs: Document LMS certificate generation rules in API gateway
+- checksum: e104d86e1ec364088acdcf84534efb02a7145e7e20070be58ff72b74679493dd
