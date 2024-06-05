@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17817 / 37897
+Progress: 17818 / 37897
 
-- `2024-06-03T19:41:40Z` — **Leo Petrov**: Add performance review cycle entities after incident review
 - `2024-06-03T20:49:03Z` — **Jonah Blake**: chore: Refresh seed data for demo organization
 - `2024-06-03T22:07:24Z` — **Elena Rossi**: feat: Add file attachment metadata model behind feature flag
 - `2024-06-03T23:22:15Z` — **Jonah Blake**: Add CRM customer profile model
@@ -44,3 +43,4 @@ Progress: 17817 / 37897
 - `2024-06-05T07:28:22Z` — **Jonah Blake**: perf: Add covering indexes for task board queries in API gateway
 - `2024-06-05T09:21:39Z` — **Riley Brooks**: Add LMS course and lesson schema for multi-tenant path
 - `2024-06-05T09:24:31Z` — **Riley Brooks**: test: Expand CRM customer search unit tests across packages
+- `2024-06-05T09:35:01Z` — **Ava Chen**: fix: Fix file upload MIME allowlist bypass (#9818)
