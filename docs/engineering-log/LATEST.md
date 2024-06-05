@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17818
-- when: 2024-06-05T09:35:01Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 17819
+- when: 2024-06-05T10:10:26Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix file upload MIME allowlist bypass (#9818)
-- checksum: 47787d6c420430dc03b86e87005fffcbc07512880f02cf39dd862f7ff02560bc
+- kind: perf
+- message: Optimize customer search query performance after incident review
+- checksum: 99d0ac4a62766a75b46febd2f80f98ab4aa6d51b3c9485cb761e875139b81990
