@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17864
-- when: 2024-06-06T19:29:29Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 17865
+- when: 2024-06-06T19:46:06Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Update API docs for project time entries for multi-tenant path
-- checksum: 20464daef1cb477fd1fd297fcb8842909cef2839828f4645d3144331af5b3862
+- kind: perf
+- message: perf: Batch notification inserts for burst events
+- checksum: a0e1c295959e7e38341d34f86fa5d71e1c37e2276a70f3cbd7e6c09cc7766677
