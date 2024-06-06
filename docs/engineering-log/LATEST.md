@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17861
-- when: 2024-06-06T18:05:32Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 17862
+- when: 2024-06-06T18:15:36Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: security
-- message: Audit log permission grant/revoke events in API gateway
-- checksum: 0600336b2d6fe0cedb00bbd4d7daf1e6a1efef6c268584aab8cece7d7fcd2ebb
+- kind: feat
+- message: feat: Add performance review cycle entities
+- checksum: 6a654142d801df873f4ed60a42751a3fab1ce4664b53a638dcf029ea2cb59f25
