@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17860
-- when: 2024-06-06T17:02:49Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 17861
+- when: 2024-06-06T18:05:32Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix soft-deleted customers appearing in search behind feature flag
-- checksum: 80b593daf12132545b5d8c8707c3bd7ca04f4f1244cfba7f8b75e5411e7fcca2
+- kind: security
+- message: Audit log permission grant/revoke events in API gateway
+- checksum: 0600336b2d6fe0cedb00bbd4d7daf1e6a1efef6c268584aab8cece7d7fcd2ebb
