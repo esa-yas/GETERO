@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17859
-- when: 2024-06-06T16:58:10Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 17860
+- when: 2024-06-06T17:02:49Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: refactor
-- message: Extract project permission checks shared helper across packages
-- checksum: 5ee1646653646646816a846b018fd40813485f4dbd4d9e2815bd483eb0bed1b3
+- kind: fix
+- message: fix: Fix soft-deleted customers appearing in search behind feature flag
+- checksum: 80b593daf12132545b5d8c8707c3bd7ca04f4f1244cfba7f8b75e5411e7fcca2
