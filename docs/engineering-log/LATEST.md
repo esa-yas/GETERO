@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17850
-- when: 2024-06-06T11:18:03Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 17851
+- when: 2024-06-06T11:30:57Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: perf
-- message: Add covering indexes for task board queries in API gateway
-- checksum: 90868ae40f26b2595307c96fc4f88d4b12f630b426e0ebf2f71bf3246d3eafdd
+- kind: feat
+- message: Add Kanban column configuration per project
+- checksum: 32637d36f8e4f31333f1b5c6fa470272c2e6e3689c4eb7294ea2463abc1a17ec
