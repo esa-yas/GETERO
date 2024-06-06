@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17869 / 37897
+Progress: 17870 / 37897
 
-- `2024-06-05T14:07:06Z` — **Elena Rossi**: chore: Refresh seed data for demo organization in API gateway
 - `2024-06-05T14:11:28Z` — **Leo Petrov**: feat: Add lead capture and qualification workflow
 - `2024-06-05T14:41:08Z` — **Kai Nakamura**: feat: Add notification center scaffolding behind feature flag
 - `2024-06-05T15:26:29Z` — **Kai Nakamura**: Add skills taxonomy and employee skills
@@ -44,3 +43,4 @@ Progress: 17869 / 37897
 - `2024-06-06T20:04:09Z` — **Leo Petrov**: Expand CRM customer search unit tests behind feature flag
 - `2024-06-06T20:34:22Z` — **Leo Petrov**: feat: Add attendance clock-in/out endpoints after incident review
 - `2024-06-06T20:44:41Z` — **Hannah Lind**: Optimize customer search query performance with better error codes
+- `2024-06-06T21:06:42Z` — **Elena Rossi**: chore: Update React Query defaults for stale times
