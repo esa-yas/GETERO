@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17843
-- when: 2024-06-06T07:28:24Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 17844
+- when: 2024-06-06T08:23:31Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add webhook endpoint registration behind feature flag
-- checksum: c829e40c73ddddb4974650e1ec54499a4e55959bab8cbe86da9c55201d26749c
+- kind: fix
+- message: fix: Fix race condition in notification queue
+- checksum: 155a58e46203d8679c321c1c9b65aeb48b3d25c7259a4289c698dd91d42cfd8e
