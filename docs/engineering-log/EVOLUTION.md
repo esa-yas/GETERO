@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17866 / 37897
+Progress: 17867 / 37897
 
-- `2024-06-05T12:55:38Z` — **Elena Rossi**: Add notification center scaffolding with better error codes
 - `2024-06-05T13:55:44Z` — **Noah Okonkwo**: Add course enrollment integration coverage across packages
 - `2024-06-05T14:04:35Z` — **Amira Hassan**: docs: Document LMS certificate generation rules after incident review
 - `2024-06-05T14:07:06Z` — **Elena Rossi**: chore: Refresh seed data for demo organization in API gateway
@@ -44,3 +43,4 @@ Progress: 17866 / 37897
 - `2024-06-06T19:29:29Z` — **Marcus Webb**: docs: Update API docs for project time entries for multi-tenant path
 - `2024-06-06T19:46:06Z` — **Riley Brooks**: perf: Batch notification inserts for burst events
 - `2024-06-06T20:01:40Z` — **Riley Brooks**: Fix soft-deleted customers appearing in search
+- `2024-06-06T20:04:09Z` — **Leo Petrov**: Expand CRM customer search unit tests behind feature flag
