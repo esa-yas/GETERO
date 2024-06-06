@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17844
-- when: 2024-06-06T08:23:31Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 17845
+- when: 2024-06-06T08:36:51Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix race condition in notification queue
-- checksum: 155a58e46203d8679c321c1c9b65aeb48b3d25c7259a4289c698dd91d42cfd8e
+- kind: feat
+- message: feat: Add learning path composition in API gateway
+- checksum: 0a3677ec6f9c255c218fc074a752eeaa0752e021db0c4e613f9bc1ef19e2b2f3
