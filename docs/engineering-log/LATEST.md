@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17867
-- when: 2024-06-06T20:04:09Z
+- commit_index: 17868
+- when: 2024-06-06T20:34:22Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: test
-- message: Expand CRM customer search unit tests behind feature flag
-- checksum: 978c04f96b4cd6610e9ee64ec6632648a4278325d62c246643bc12182d36a8bc
+- kind: feat
+- message: feat: Add attendance clock-in/out endpoints after incident review
+- checksum: 7c0471312e754643e2f84fee3acc0948e08402ab1380779dd3b866139b3b2fda
