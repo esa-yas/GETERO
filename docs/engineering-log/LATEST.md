@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17847
-- when: 2024-06-06T09:05:27Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 17848
+- when: 2024-06-06T09:23:57Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Upgrade Prisma and regenerate client (#9847)
-- checksum: 98c48b9e13cac559b055dbf9bca77ec0e94841fdbae0c1291e3ab58a0b10fbdb
+- kind: docs
+- message: docs: Expand roadmap for education module epics across packages
+- checksum: eb97c5e61130a95a6171d78be0a1e86dcf3276d9c6243760e37867dd5774e7b6
