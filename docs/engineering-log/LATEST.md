@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17846
-- when: 2024-06-06T09:02:43Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 17847
+- when: 2024-06-06T09:05:27Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Document CRM pipeline stage contracts in API gateway
-- checksum: 065368a289b100cab976bdb8ad3bd62a6258ff4180f02afa37784654d2d3fdca
+- kind: chore
+- message: chore: Upgrade Prisma and regenerate client (#9847)
+- checksum: 98c48b9e13cac559b055dbf9bca77ec0e94841fdbae0c1291e3ab58a0b10fbdb
