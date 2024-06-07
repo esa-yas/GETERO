@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17906 / 37897
+Progress: 17907 / 37897
 
-- `2024-06-06T20:04:09Z` — **Leo Petrov**: Expand CRM customer search unit tests behind feature flag
 - `2024-06-06T20:34:22Z` — **Leo Petrov**: feat: Add attendance clock-in/out endpoints after incident review
 - `2024-06-06T20:44:41Z` — **Hannah Lind**: Optimize customer search query performance with better error codes
 - `2024-06-06T21:06:42Z` — **Elena Rossi**: chore: Update React Query defaults for stale times
@@ -44,3 +43,4 @@ Progress: 17906 / 37897
 - `2024-06-07T20:31:23Z` — **Ava Chen**: security: Restrict role assignment to org admins behind feature flag
 - `2024-06-07T20:48:25Z` — **Riley Brooks**: refactor: Reorganize Fastify plugin registration order with better error codes
 - `2024-06-07T20:51:04Z` — **Marcus Webb**: Fix WebSocket reconnect storm on mobile networks after incident review
+- `2024-06-07T20:55:41Z` — **Leo Petrov**: feat: Add lesson progress tracking
