@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17896
-- when: 2024-06-07T15:22:01Z
+- commit_index: 17897
+- when: 2024-06-07T16:43:25Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Upgrade Prisma and regenerate client
-- checksum: faa9c72238cfd7e5632ca6e04f12e59bea441e2324cc1e683ab12eb84fd4bc92
+- kind: fix
+- message: Fix exam attempt score rounding in API gateway
+- checksum: 1cef6b50b4727f6b83e809f852987f4d89f9547efcccb09f51f20f2bb7598db4
