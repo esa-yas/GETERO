@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17904 / 37897
+Progress: 17905 / 37897
 
-- `2024-06-06T19:46:06Z` — **Riley Brooks**: perf: Batch notification inserts for burst events
 - `2024-06-06T20:01:40Z` — **Riley Brooks**: Fix soft-deleted customers appearing in search
 - `2024-06-06T20:04:09Z` — **Leo Petrov**: Expand CRM customer search unit tests behind feature flag
 - `2024-06-06T20:34:22Z` — **Leo Petrov**: feat: Add attendance clock-in/out endpoints after incident review
@@ -44,3 +43,4 @@ Progress: 17904 / 37897
 - `2024-06-07T20:08:14Z` — **Hannah Lind**: Add time entry logging API behind feature flag
 - `2024-06-07T20:14:26Z` — **Jonah Blake**: feat: Add CRM customer profile model behind feature flag
 - `2024-06-07T20:31:23Z` — **Ava Chen**: security: Restrict role assignment to org admins behind feature flag
+- `2024-06-07T20:48:25Z` — **Riley Brooks**: refactor: Reorganize Fastify plugin registration order with better error codes

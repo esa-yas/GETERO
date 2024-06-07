@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17904
-- when: 2024-06-07T20:31:23Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 17905
+- when: 2024-06-07T20:48:25Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: security
-- message: security: Restrict role assignment to org admins behind feature flag
-- checksum: 387124f1870bd2b2ec241cc1388b0a5d4b8335e9fb8a6eac6f994fb79476c62e
+- kind: refactor
+- message: refactor: Reorganize Fastify plugin registration order with better error codes
+- checksum: 72863f7ae0fbbf11e5d3f2620eb0de4cd3053d93514ad653dde665c02f51381b
