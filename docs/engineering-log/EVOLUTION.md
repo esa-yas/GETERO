@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17892 / 37897
+Progress: 17893 / 37897
 
-- `2024-06-06T13:00:35Z` — **Kai Nakamura**: chore: Update React Query defaults for stale times with better error codes
 - `2024-06-06T13:16:45Z` — **Riley Brooks**: refactor: Normalize list DTO mappers across modules (#9854)
 - `2024-06-06T14:03:54Z` — **Riley Brooks**: feat: Add employee goals and check-ins in API gateway
 - `2024-06-06T15:31:04Z` — **Noah Okonkwo**: Add performance review cycle entities in API gateway
@@ -44,3 +43,4 @@ Progress: 17892 / 37897
 - `2024-06-07T12:45:43Z` — **Noah Okonkwo**: chore: Update React Query defaults for stale times across packages
 - `2024-06-07T13:07:18Z` — **Theo Martin**: Add sales pipeline and stage transitions
 - `2024-06-07T13:14:11Z` — **Theo Martin**: Bump Fastify and security-related plugins behind feature flag
+- `2024-06-07T14:35:11Z` — **Riley Brooks**: perf: Optimize customer search query performance for multi-tenant path

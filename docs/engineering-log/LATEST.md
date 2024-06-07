@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17892
-- when: 2024-06-07T13:14:11Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 17893
+- when: 2024-06-07T14:35:11Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: chore
-- message: Bump Fastify and security-related plugins behind feature flag
-- checksum: aeb63bb1775420a838307ce73f809bf7512fbd845d8aad8088842eadf8845f29
+- kind: perf
+- message: perf: Optimize customer search query performance for multi-tenant path
+- checksum: d2898bcf5ffccd6f6e60b70129410bae8de76cfded3e5be63ca3e7b178b2fecc
