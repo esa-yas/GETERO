@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17884
-- when: 2024-06-07T10:16:42Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 17885
+- when: 2024-06-07T10:20:37Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: docs
-- message: Expand roadmap for education module epics
-- checksum: 8a4cefec61b9dd5fdfa1d5fadc4a13eca870e51004c341024b9fa335ac19445a
+- kind: refactor
+- message: refactor: Extract project permission checks shared helper
+- checksum: 05d0fc480a3864c98e4f388a1b3257aacede2f94aee85cdb8840009f673e5397
