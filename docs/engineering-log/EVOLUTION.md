@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17888 / 37897
+Progress: 17889 / 37897
 
-- `2024-06-06T10:38:35Z` — **Hannah Lind**: Add project kanban move regression tests with better error codes
 - `2024-06-06T11:18:03Z` — **Hannah Lind**: Add covering indexes for task board queries in API gateway
 - `2024-06-06T11:30:57Z` — **Kai Nakamura**: Add Kanban column configuration per project
 - `2024-06-06T12:22:23Z` — **Kai Nakamura**: fix: Fix WebSocket reconnect storm on mobile networks (#9852)
@@ -44,3 +43,4 @@ Progress: 17888 / 37897
 - `2024-06-07T10:41:39Z` — **Kai Nakamura**: security: Enforce tenant isolation on CRM list endpoints
 - `2024-06-07T10:48:30Z` — **Noah Okonkwo**: fix: Fix soft-deleted customers appearing in search
 - `2024-06-07T11:12:40Z` — **Ava Chen**: Fix file upload MIME allowlist bypass
+- `2024-06-07T11:30:45Z` — **Ava Chen**: Add file attachment metadata model in API gateway
