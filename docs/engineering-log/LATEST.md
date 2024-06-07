@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17872
-- when: 2024-06-07T00:02:21Z
+- commit_index: 17873
+- when: 2024-06-07T03:51:04Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add integration tests for lead conversion
-- checksum: 4cb309720df758b3b7510f2c66ca82d1c51a4031dc36ad5e19b1daaf9ba9539f
+- kind: perf
+- message: Improve database indexing strategy for CRM
+- checksum: b250d9970a0e0a4ccbec5826dfd2ea11c44a9a6b0634c415fecd3f86be0971f3

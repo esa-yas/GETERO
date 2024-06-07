@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17872 / 37897
+Progress: 17873 / 37897
 
-- `2024-06-05T15:26:29Z` — **Kai Nakamura**: Add skills taxonomy and employee skills
 - `2024-06-05T15:32:21Z` — **Kai Nakamura**: refactor: Reorganize Fastify plugin registration order
 - `2024-06-05T15:47:04Z` — **Elena Rossi**: refactor: Extract project permission checks shared helper
 - `2024-06-05T15:55:58Z` — **Theo Martin**: fix: Fix exam attempt score rounding (#9836)
@@ -44,3 +43,4 @@ Progress: 17872 / 37897
 - `2024-06-06T21:06:42Z` — **Elena Rossi**: chore: Update React Query defaults for stale times
 - `2024-06-06T21:42:43Z` — **Elena Rossi**: Add integration tests for lead conversion with better error codes
 - `2024-06-07T00:02:21Z` — **Elena Rossi**: test: Add integration tests for lead conversion
+- `2024-06-07T03:51:04Z` — **Elena Rossi**: Improve database indexing strategy for CRM
