@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17902 / 37897
+Progress: 17903 / 37897
 
-- `2024-06-06T18:31:21Z` — **Noah Okonkwo**: security: Enforce tenant isolation on CRM list endpoints with better error codes
 - `2024-06-06T19:29:29Z` — **Marcus Webb**: docs: Update API docs for project time entries for multi-tenant path
 - `2024-06-06T19:46:06Z` — **Riley Brooks**: perf: Batch notification inserts for burst events
 - `2024-06-06T20:01:40Z` — **Riley Brooks**: Fix soft-deleted customers appearing in search
@@ -44,3 +43,4 @@ Progress: 17902 / 37897
 - `2024-06-07T19:37:33Z` — **Priya Nair**: Add CRM customer profile model after incident review
 - `2024-06-07T20:05:12Z` — **Hannah Lind**: docs: Expand roadmap for education module epics with better error codes
 - `2024-06-07T20:08:14Z` — **Hannah Lind**: Add time entry logging API behind feature flag
+- `2024-06-07T20:14:26Z` — **Jonah Blake**: feat: Add CRM customer profile model behind feature flag
