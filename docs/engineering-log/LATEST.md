@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17893
-- when: 2024-06-07T14:35:11Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 17894
+- when: 2024-06-07T14:48:26Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Optimize customer search query performance for multi-tenant path
-- checksum: d2898bcf5ffccd6f6e60b70129410bae8de76cfded3e5be63ca3e7b178b2fecc
+- kind: feat
+- message: feat: Add file attachment metadata model with better error codes
+- checksum: 86ce0a917d50a7ad3b311952c5de5a3de64209e026b6cacad01ed32aa71914b9
