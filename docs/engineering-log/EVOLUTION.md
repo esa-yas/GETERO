@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17897 / 37897
+Progress: 17898 / 37897
 
-- `2024-06-06T16:29:32Z` — **Elena Rossi**: Expand roadmap for education module epics after incident review
 - `2024-06-06T16:58:10Z` — **Sofia Park**: Extract project permission checks shared helper across packages
 - `2024-06-06T17:02:49Z` — **Elena Rossi**: fix: Fix soft-deleted customers appearing in search behind feature flag
 - `2024-06-06T18:05:32Z` — **Marcus Webb**: Audit log permission grant/revoke events in API gateway
@@ -44,3 +43,4 @@ Progress: 17897 / 37897
 - `2024-06-07T15:09:27Z` — **Diego Alvarez**: Add covering indexes for task board queries
 - `2024-06-07T15:22:01Z` — **Sofia Park**: chore: Upgrade Prisma and regenerate client
 - `2024-06-07T16:43:25Z` — **Sofia Park**: Fix exam attempt score rounding in API gateway
+- `2024-06-07T16:43:53Z` — **Priya Nair**: fix: Fix exam attempt score rounding (#9898)
