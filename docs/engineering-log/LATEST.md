@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17875
-- when: 2024-06-07T06:22:26Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 17876
+- when: 2024-06-07T07:13:33Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: docs
-- message: Update API docs for project time entries for multi-tenant path
-- checksum: bd9d59db6bd708bcabc417be4afa1e536ba95c7743792cdb901557f0054ff152
+- kind: test
+- message: Add leave approval workflow tests after incident review
+- checksum: 81db50236052736054b1c9d8cecfd28d10a371707394f4d1374973011e61979e
