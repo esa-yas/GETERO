@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17899
-- when: 2024-06-07T18:53:21Z
+- commit_index: 17900
+- when: 2024-06-07T19:37:33Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: docs
-- message: Expand roadmap for education module epics (#9899)
-- checksum: 319d061dbe408a46fe0e2f12884953ac7955c28174a5620c2fa41e851f463978
+- kind: feat
+- message: Add CRM customer profile model after incident review
+- checksum: e5872a0a867242fb80bad4153de8eeadb52a350428c121dca05d4b723788c285

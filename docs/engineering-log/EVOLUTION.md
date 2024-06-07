@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17899 / 37897
+Progress: 17900 / 37897
 
-- `2024-06-06T17:02:49Z` — **Elena Rossi**: fix: Fix soft-deleted customers appearing in search behind feature flag
 - `2024-06-06T18:05:32Z` — **Marcus Webb**: Audit log permission grant/revoke events in API gateway
 - `2024-06-06T18:15:36Z` — **Hannah Lind**: feat: Add performance review cycle entities
 - `2024-06-06T18:31:21Z` — **Noah Okonkwo**: security: Enforce tenant isolation on CRM list endpoints with better error codes
@@ -44,3 +43,4 @@ Progress: 17899 / 37897
 - `2024-06-07T16:43:25Z` — **Sofia Park**: Fix exam attempt score rounding in API gateway
 - `2024-06-07T16:43:53Z` — **Priya Nair**: fix: Fix exam attempt score rounding (#9898)
 - `2024-06-07T18:53:21Z` — **Priya Nair**: Expand roadmap for education module epics (#9899)
+- `2024-06-07T19:37:33Z` — **Priya Nair**: Add CRM customer profile model after incident review
