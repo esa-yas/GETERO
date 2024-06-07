@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17885
-- when: 2024-06-07T10:20:37Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 17886
+- when: 2024-06-07T10:41:39Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Extract project permission checks shared helper
-- checksum: 05d0fc480a3864c98e4f388a1b3257aacede2f94aee85cdb8840009f673e5397
+- kind: security
+- message: security: Enforce tenant isolation on CRM list endpoints
+- checksum: 10d658798847f3c7f54444f6fea4b70cb57845c44f9bf41db20e74d441d7c92a
