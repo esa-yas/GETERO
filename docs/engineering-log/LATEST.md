@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17898
-- when: 2024-06-07T16:43:53Z
+- commit_index: 17899
+- when: 2024-06-07T18:53:21Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix exam attempt score rounding (#9898)
-- checksum: dd92783a2060c4d2dd5855f9591cd2e0940c3ced204bb914071578448218e4d5
+- kind: docs
+- message: Expand roadmap for education module epics (#9899)
+- checksum: 319d061dbe408a46fe0e2f12884953ac7955c28174a5620c2fa41e851f463978
