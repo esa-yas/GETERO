@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17886 / 37897
+Progress: 17887 / 37897
 
-- `2024-06-06T09:05:27Z` — **Hannah Lind**: chore: Upgrade Prisma and regenerate client (#9847)
 - `2024-06-06T09:23:57Z` — **Noah Okonkwo**: docs: Expand roadmap for education module epics across packages
 - `2024-06-06T10:38:35Z` — **Hannah Lind**: Add project kanban move regression tests with better error codes
 - `2024-06-06T11:18:03Z` — **Hannah Lind**: Add covering indexes for task board queries in API gateway
@@ -44,3 +43,4 @@ Progress: 17886 / 37897
 - `2024-06-07T10:16:42Z` — **Kai Nakamura**: Expand roadmap for education module epics
 - `2024-06-07T10:20:37Z` — **Noah Okonkwo**: refactor: Extract project permission checks shared helper
 - `2024-06-07T10:41:39Z` — **Kai Nakamura**: security: Enforce tenant isolation on CRM list endpoints
+- `2024-06-07T10:48:30Z` — **Noah Okonkwo**: fix: Fix soft-deleted customers appearing in search

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17886
-- when: 2024-06-07T10:41:39Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 17887
+- when: 2024-06-07T10:48:30Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: security
-- message: security: Enforce tenant isolation on CRM list endpoints
-- checksum: 10d658798847f3c7f54444f6fea4b70cb57845c44f9bf41db20e74d441d7c92a
+- kind: fix
+- message: fix: Fix soft-deleted customers appearing in search
+- checksum: dffeb75a80aa58e5038fb4f5b855ce5f436c6a493a481b1b16832826c36d52bc
