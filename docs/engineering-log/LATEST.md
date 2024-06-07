@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17907
-- when: 2024-06-07T20:55:41Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 17908
+- when: 2024-06-07T21:29:38Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add lesson progress tracking
-- checksum: 02f7b3e454b80e512b2a53e47d94384f4fd88c1ec65d7a76d39c89316afa07c5
+- kind: chore
+- message: chore: Align ESLint rules across packages after incident review
+- checksum: ed44eb448c4a471618d0691f77823d507f34b263d26663020f008aadbc346824
