@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17877
-- when: 2024-06-07T07:24:00Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 17878
+- when: 2024-06-07T08:02:13Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: security
-- message: Enforce tenant isolation on CRM list endpoints
-- checksum: 9aca7c08329ab1ecf85cd3ec0b5e22ed7dadb8fff24c6b6feb451dc53034f1a6
+- kind: test
+- message: Add course enrollment integration coverage for multi-tenant path
+- checksum: ea1230ecde9a9819f847cdc2ffd61877c5b79d83f601fc81cd27d4543a35f8ee
