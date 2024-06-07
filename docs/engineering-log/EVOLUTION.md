@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17887 / 37897
+Progress: 17888 / 37897
 
-- `2024-06-06T09:23:57Z` — **Noah Okonkwo**: docs: Expand roadmap for education module epics across packages
 - `2024-06-06T10:38:35Z` — **Hannah Lind**: Add project kanban move regression tests with better error codes
 - `2024-06-06T11:18:03Z` — **Hannah Lind**: Add covering indexes for task board queries in API gateway
 - `2024-06-06T11:30:57Z` — **Kai Nakamura**: Add Kanban column configuration per project
@@ -44,3 +43,4 @@ Progress: 17887 / 37897
 - `2024-06-07T10:20:37Z` — **Noah Okonkwo**: refactor: Extract project permission checks shared helper
 - `2024-06-07T10:41:39Z` — **Kai Nakamura**: security: Enforce tenant isolation on CRM list endpoints
 - `2024-06-07T10:48:30Z` — **Noah Okonkwo**: fix: Fix soft-deleted customers appearing in search
+- `2024-06-07T11:12:40Z` — **Ava Chen**: Fix file upload MIME allowlist bypass
