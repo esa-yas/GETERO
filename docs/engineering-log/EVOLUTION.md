@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17883 / 37897
+Progress: 17884 / 37897
 
-- `2024-06-06T08:23:31Z` — **Hannah Lind**: fix: Fix race condition in notification queue
 - `2024-06-06T08:36:51Z` — **Diego Alvarez**: feat: Add learning path composition in API gateway
 - `2024-06-06T09:02:43Z` — **Jonah Blake**: docs: Document CRM pipeline stage contracts in API gateway
 - `2024-06-06T09:05:27Z` — **Hannah Lind**: chore: Upgrade Prisma and regenerate client (#9847)
@@ -44,3 +43,4 @@ Progress: 17883 / 37897
 - `2024-06-07T09:04:30Z` — **Jonah Blake**: fix: Fix course enrollment capacity race for multi-tenant path
 - `2024-06-07T09:15:09Z` — **Grace Osei**: Add opportunity amount forecasting fields (#9882)
 - `2024-06-07T09:53:03Z` — **Grace Osei**: Add covering indexes for task board queries (#9883)
+- `2024-06-07T10:16:42Z` — **Kai Nakamura**: Expand roadmap for education module epics
