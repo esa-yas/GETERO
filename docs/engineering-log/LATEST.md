@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17905
-- when: 2024-06-07T20:48:25Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 17906
+- when: 2024-06-07T20:51:04Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Reorganize Fastify plugin registration order with better error codes
-- checksum: 72863f7ae0fbbf11e5d3f2620eb0de4cd3053d93514ad653dde665c02f51381b
+- kind: fix
+- message: Fix WebSocket reconnect storm on mobile networks after incident review
+- checksum: cbc780a0d0cb5a9218d317ecd36c3b7822320a2e26a570941d05effce13a837a
