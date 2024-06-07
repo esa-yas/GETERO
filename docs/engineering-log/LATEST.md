@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17881
-- when: 2024-06-07T09:04:30Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 17882
+- when: 2024-06-07T09:15:09Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix course enrollment capacity race for multi-tenant path
-- checksum: 84192205877ec643887df950ec9c83295732d5993e9bb83830d5b5f901758505
+- kind: feat
+- message: Add opportunity amount forecasting fields (#9882)
+- checksum: acf61bf0b4bddddfe7127e9911e74e333c3d2aad08b1b3f6382def0410ab86cc
