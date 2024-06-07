@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17891
-- when: 2024-06-07T13:07:18Z
+- commit_index: 17892
+- when: 2024-06-07T13:14:11Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: feat
-- message: Add sales pipeline and stage transitions
-- checksum: ac6597026b3dc422ed5910d9fde558185ca0a5ef1e9259416e6474044bd23148
+- kind: chore
+- message: Bump Fastify and security-related plugins behind feature flag
+- checksum: aeb63bb1775420a838307ce73f809bf7512fbd845d8aad8088842eadf8845f29
