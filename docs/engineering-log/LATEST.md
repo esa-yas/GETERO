@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17912
-- when: 2024-06-08T07:59:55Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 17913
+- when: 2024-06-08T08:19:10Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add employment contract storage model in API gateway
-- checksum: 2b1f6e0220dc96df0ec9be0086ca6643a039fa2ced2bf01443dcbfd2951bf335
+- kind: fix
+- message: Fix sprint date validation when overlapping (#9913)
+- checksum: aa090cda53f43da72e7f04dfe0eb9a03db6e070bc84b5cc6be46f8cc32918c44
