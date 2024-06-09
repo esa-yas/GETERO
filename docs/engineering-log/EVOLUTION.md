@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17920 / 37897
+Progress: 17921 / 37897
 
-- `2024-06-07T09:04:30Z` — **Jonah Blake**: fix: Fix course enrollment capacity race for multi-tenant path
 - `2024-06-07T09:15:09Z` — **Grace Osei**: Add opportunity amount forecasting fields (#9882)
 - `2024-06-07T09:53:03Z` — **Grace Osei**: Add covering indexes for task board queries (#9883)
 - `2024-06-07T10:16:42Z` — **Kai Nakamura**: Expand roadmap for education module epics
@@ -44,3 +43,4 @@ Progress: 17920 / 37897
 - `2024-06-09T10:16:52Z` — **Theo Martin**: fix: Fix task assignee unique constraint clash
 - `2024-06-09T14:58:14Z` — **Sofia Park**: fix: Fix race condition in notification queue after incident review
 - `2024-06-09T15:12:15Z` — **Jonah Blake**: docs: Document LMS certificate generation rules
+- `2024-06-09T16:03:49Z` — **Elena Rossi**: docs: Add HR leave policy configuration guide after incident review
