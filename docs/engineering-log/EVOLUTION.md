@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17919 / 37897
+Progress: 17920 / 37897
 
-- `2024-06-07T09:02:43Z` — **Riley Brooks**: feat: Add deal tracking activity timeline (#9880)
 - `2024-06-07T09:04:30Z` — **Jonah Blake**: fix: Fix course enrollment capacity race for multi-tenant path
 - `2024-06-07T09:15:09Z` — **Grace Osei**: Add opportunity amount forecasting fields (#9882)
 - `2024-06-07T09:53:03Z` — **Grace Osei**: Add covering indexes for task board queries (#9883)
@@ -44,3 +43,4 @@ Progress: 17919 / 37897
 - `2024-06-09T09:32:04Z` — **Leo Petrov**: perf: Batch notification inserts for burst events for multi-tenant path
 - `2024-06-09T10:16:52Z` — **Theo Martin**: fix: Fix task assignee unique constraint clash
 - `2024-06-09T14:58:14Z` — **Sofia Park**: fix: Fix race condition in notification queue after incident review
+- `2024-06-09T15:12:15Z` — **Jonah Blake**: docs: Document LMS certificate generation rules
