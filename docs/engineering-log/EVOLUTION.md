@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17923 / 37897
+Progress: 17924 / 37897
 
-- `2024-06-07T10:16:42Z` — **Kai Nakamura**: Expand roadmap for education module epics
 - `2024-06-07T10:20:37Z` — **Noah Okonkwo**: refactor: Extract project permission checks shared helper
 - `2024-06-07T10:41:39Z` — **Kai Nakamura**: security: Enforce tenant isolation on CRM list endpoints
 - `2024-06-07T10:48:30Z` — **Noah Okonkwo**: fix: Fix soft-deleted customers appearing in search
@@ -44,3 +43,4 @@ Progress: 17923 / 37897
 - `2024-06-09T16:03:49Z` — **Elena Rossi**: docs: Add HR leave policy configuration guide after incident review
 - `2024-06-09T16:28:34Z` — **Elena Rossi**: test: Add project kanban move regression tests (#9922)
 - `2024-06-09T17:09:13Z` — **Ava Chen**: Fix attendance timezone boundary
+- `2024-06-09T17:31:53Z` — **Ava Chen**: Fix task assignee unique constraint clash (#9924)

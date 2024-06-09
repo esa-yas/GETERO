@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17923
-- when: 2024-06-09T17:09:13Z
+- commit_index: 17924
+- when: 2024-06-09T17:31:53Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 1
 - kind: fix
-- message: Fix attendance timezone boundary
-- checksum: 1e0dfa57e0b2a92822252c154b4280117e8a3352a70f7766c8a8f074d73efb12
+- message: Fix task assignee unique constraint clash (#9924)
+- checksum: 094d0bcc696cb533c7f35fb81805e33a60668d867fe18255278070a980802675
