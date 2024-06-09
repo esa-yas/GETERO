@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17925 / 37897
+Progress: 17926 / 37897
 
-- `2024-06-07T10:41:39Z` — **Kai Nakamura**: security: Enforce tenant isolation on CRM list endpoints
 - `2024-06-07T10:48:30Z` — **Noah Okonkwo**: fix: Fix soft-deleted customers appearing in search
 - `2024-06-07T11:12:40Z` — **Ava Chen**: Fix file upload MIME allowlist bypass
 - `2024-06-07T11:30:45Z` — **Ava Chen**: Add file attachment metadata model in API gateway
@@ -44,3 +43,4 @@ Progress: 17925 / 37897
 - `2024-06-09T17:09:13Z` — **Ava Chen**: Fix attendance timezone boundary
 - `2024-06-09T17:31:53Z` — **Ava Chen**: Fix task assignee unique constraint clash (#9924)
 - `2024-06-09T19:32:09Z` — **Kai Nakamura**: test: Expand CRM customer search unit tests after incident review
+- `2024-06-09T20:47:09Z` — **Hannah Lind**: fix: Fix sprint date validation when overlapping across packages
