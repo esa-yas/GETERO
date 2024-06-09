@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17916
-- when: 2024-06-09T08:29:53Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 17917
+- when: 2024-06-09T09:32:04Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: feat
-- message: Add performance review cycle entities behind feature flag
-- checksum: 956c426a31777e753ad80b283fada63f870ec16d6dc1d3c6f7b2060364e39b89
+- kind: perf
+- message: perf: Batch notification inserts for burst events for multi-tenant path
+- checksum: 341512d52d9746a1efbc9f353e09bbe396bec697bf71e3f9228e8b45b7ba1dc3

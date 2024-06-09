@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17916 / 37897
+Progress: 17917 / 37897
 
-- `2024-06-07T07:24:00Z` — **Hannah Lind**: Enforce tenant isolation on CRM list endpoints
 - `2024-06-07T08:02:13Z` — **Priya Nair**: Add course enrollment integration coverage for multi-tenant path
 - `2024-06-07T08:26:35Z` — **Elena Rossi**: test: Add contract validation schema tests for multi-tenant path
 - `2024-06-07T09:02:43Z` — **Riley Brooks**: feat: Add deal tracking activity timeline (#9880)
@@ -44,3 +43,4 @@ Progress: 17916 / 37897
 - `2024-06-08T17:48:23Z` — **Marcus Webb**: Improve database indexing strategy for CRM behind feature flag
 - `2024-06-08T19:17:58Z` — **Amira Hassan**: Add performance review cycle entities across packages
 - `2024-06-09T08:29:53Z` — **Riley Brooks**: Add performance review cycle entities behind feature flag
+- `2024-06-09T09:32:04Z` — **Leo Petrov**: perf: Batch notification inserts for burst events for multi-tenant path
