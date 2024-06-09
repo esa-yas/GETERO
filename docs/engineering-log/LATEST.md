@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17924
-- when: 2024-06-09T17:31:53Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 17925
+- when: 2024-06-09T19:32:09Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix task assignee unique constraint clash (#9924)
-- checksum: 094d0bcc696cb533c7f35fb81805e33a60668d867fe18255278070a980802675
+- kind: test
+- message: test: Expand CRM customer search unit tests after incident review
+- checksum: 89cb36e27d216394dec67c9b4261a45da38258b7b149ed03c3f1e9f64280aa10
