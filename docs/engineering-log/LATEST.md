@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17922
-- when: 2024-06-09T16:28:34Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 17923
+- when: 2024-06-09T17:09:13Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add project kanban move regression tests (#9922)
-- checksum: 0a296d5b06d34300f96efadc0a2a828bcfe4689715d185df91ec6398db5b7ee5
+- kind: fix
+- message: Fix attendance timezone boundary
+- checksum: 1e0dfa57e0b2a92822252c154b4280117e8a3352a70f7766c8a8f074d73efb12
