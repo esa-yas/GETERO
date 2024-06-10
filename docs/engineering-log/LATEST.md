@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17936
-- when: 2024-06-10T08:19:21Z
+- commit_index: 17937
+- when: 2024-06-10T09:55:38Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Document LMS certificate generation rules after incident review
-- checksum: 518a65d531fe806030afc63fc10df4331543222fa1da2e0a2ad3b3e40cd9bedf
+- kind: feat
+- message: feat: Add notification center scaffolding
+- checksum: 44e182a647f2565ca735ea726591389cecd26b35ce317f2c69ddd72a3817f5f8
