@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17946
-- when: 2024-06-10T14:56:38Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 17947
+- when: 2024-06-10T15:28:22Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Add covering indexes for task board queries with better error codes
-- checksum: f9721364c188eeb679c5d2b12d61176c4970b4ee0ab33bb2d63d8b309c9e3409
+- kind: docs
+- message: docs: Update API docs for project time entries after incident review
+- checksum: 32288ee5d346704c9ef0c3e1583c562acab2766d69c942392b7407afc6a92ca7
