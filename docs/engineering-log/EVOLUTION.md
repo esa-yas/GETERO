@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17957 / 37897
+Progress: 17958 / 37897
 
-- `2024-06-09T10:16:52Z` — **Theo Martin**: fix: Fix task assignee unique constraint clash
 - `2024-06-09T14:58:14Z` — **Sofia Park**: fix: Fix race condition in notification queue after incident review
 - `2024-06-09T15:12:15Z` — **Jonah Blake**: docs: Document LMS certificate generation rules
 - `2024-06-09T16:03:49Z` — **Elena Rossi**: docs: Add HR leave policy configuration guide after incident review
@@ -44,3 +43,4 @@ Progress: 17957 / 37897
 - `2024-06-10T18:23:36Z` — **Noah Okonkwo**: Fix pipeline stage reorder off-by-one with better error codes
 - `2024-06-10T18:59:05Z` — **Theo Martin**: Add Kanban column configuration per project across packages
 - `2024-06-10T19:29:51Z` — **Ava Chen**: fix: Fix attendance timezone boundary
+- `2024-06-10T19:53:26Z` — **Theo Martin**: refactor: Refactor CRM repositories for tenant scoping after incident review

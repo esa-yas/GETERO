@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17957
-- when: 2024-06-10T19:29:51Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 17958
+- when: 2024-06-10T19:53:26Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix attendance timezone boundary
-- checksum: de61b79a4c739362876e21f723577c5019daac640f16bcd2e36c8801360c9d9b
+- kind: refactor
+- message: refactor: Refactor CRM repositories for tenant scoping after incident review
+- checksum: 46c21154886b18a3512d3eb3d393ca13d2fb4c8117b80a56441f6f7732fc4763
