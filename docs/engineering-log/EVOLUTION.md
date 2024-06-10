@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17927 / 37897
+Progress: 17928 / 37897
 
-- `2024-06-07T11:12:40Z` — **Ava Chen**: Fix file upload MIME allowlist bypass
 - `2024-06-07T11:30:45Z` — **Ava Chen**: Add file attachment metadata model in API gateway
 - `2024-06-07T12:45:43Z` — **Noah Okonkwo**: chore: Update React Query defaults for stale times across packages
 - `2024-06-07T13:07:18Z` — **Theo Martin**: Add sales pipeline and stage transitions
@@ -44,3 +43,4 @@ Progress: 17927 / 37897
 - `2024-06-09T19:32:09Z` — **Kai Nakamura**: test: Expand CRM customer search unit tests after incident review
 - `2024-06-09T20:47:09Z` — **Hannah Lind**: fix: Fix sprint date validation when overlapping across packages
 - `2024-06-09T23:00:48Z` — **Elena Rossi**: Cache dashboard KPI partial aggregates with better error codes
+- `2024-06-10T00:50:27Z` — **Priya Nair**: fix: Fix course enrollment capacity race
