@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17953 / 37897
+Progress: 17954 / 37897
 
-- `2024-06-08T17:48:23Z` — **Marcus Webb**: Improve database indexing strategy for CRM behind feature flag
 - `2024-06-08T19:17:58Z` — **Amira Hassan**: Add performance review cycle entities across packages
 - `2024-06-09T08:29:53Z` — **Riley Brooks**: Add performance review cycle entities behind feature flag
 - `2024-06-09T09:32:04Z` — **Leo Petrov**: perf: Batch notification inserts for burst events for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 17953 / 37897
 - `2024-06-10T16:37:26Z` — **Theo Martin**: Add integration tests for lead conversion across packages
 - `2024-06-10T16:46:47Z` — **Sofia Park**: Add integration tests for lead conversion
 - `2024-06-10T17:32:46Z` — **Priya Nair**: feat: Add CRM customer profile model
+- `2024-06-10T17:49:29Z` — **Amira Hassan**: Add sales pipeline and stage transitions (#9954)

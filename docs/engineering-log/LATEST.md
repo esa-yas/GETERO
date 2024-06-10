@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17953
-- when: 2024-06-10T17:32:46Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 17954
+- when: 2024-06-10T17:49:29Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add CRM customer profile model
-- checksum: b43289ed02056b0ae8740a28fcd2562465e46cde520cec8a71d44bd208d562d0
+- message: Add sales pipeline and stage transitions (#9954)
+- checksum: 489dd49d36e9d1aeabff3fc7939c58d55b45bb5a8b759c0f5304181dbf348f21
