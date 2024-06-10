@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17935 / 37897
+Progress: 17936 / 37897
 
-- `2024-06-07T15:22:01Z` — **Sofia Park**: chore: Upgrade Prisma and regenerate client
 - `2024-06-07T16:43:25Z` — **Sofia Park**: Fix exam attempt score rounding in API gateway
 - `2024-06-07T16:43:53Z` — **Priya Nair**: fix: Fix exam attempt score rounding (#9898)
 - `2024-06-07T18:53:21Z` — **Priya Nair**: Expand roadmap for education module epics (#9899)
@@ -44,3 +43,4 @@ Progress: 17935 / 37897
 - `2024-06-10T05:14:01Z` — **Sofia Park**: Add opportunity amount forecasting fields with better error codes
 - `2024-06-10T07:34:44Z` — **Kai Nakamura**: Add contract validation schema tests
 - `2024-06-10T08:06:41Z` — **Ava Chen**: Fix exam attempt score rounding after incident review
+- `2024-06-10T08:19:21Z` — **Riley Brooks**: docs: Document LMS certificate generation rules after incident review

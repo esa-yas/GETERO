@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17935
-- when: 2024-06-10T08:06:41Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 17936
+- when: 2024-06-10T08:19:21Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix exam attempt score rounding after incident review
-- checksum: 652445395af2d63cbb0b827236974058bd167ca1e7c3d1269d9b3140724ed152
+- kind: docs
+- message: docs: Document LMS certificate generation rules after incident review
+- checksum: 518a65d531fe806030afc63fc10df4331543222fa1da2e0a2ad3b3e40cd9bedf
