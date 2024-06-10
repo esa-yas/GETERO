@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17939
-- when: 2024-06-10T11:17:18Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 17940
+- when: 2024-06-10T11:23:45Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: refactor
-- message: Normalize list DTO mappers across modules after incident review
-- checksum: 9a36760fd643693c14ea410bcd0085d858539577ca84c06d42af8ce25af1fd7a
+- kind: fix
+- message: fix: Fix task assignee unique constraint clash for multi-tenant path
+- checksum: b534b92bc6e00ccd1fab36080eac2eadecf0dca8021f712fc0eb9af6396d7524
