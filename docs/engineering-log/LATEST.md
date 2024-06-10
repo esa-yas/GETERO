@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17934
-- when: 2024-06-10T07:34:44Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 17935
+- when: 2024-06-10T08:06:41Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: test
-- message: Add contract validation schema tests
-- checksum: c8ed41b0533548130e4a0b6a35bc505f5f5bb2501be52a068821021c9372b9ab
+- kind: fix
+- message: Fix exam attempt score rounding after incident review
+- checksum: 652445395af2d63cbb0b827236974058bd167ca1e7c3d1269d9b3140724ed152
