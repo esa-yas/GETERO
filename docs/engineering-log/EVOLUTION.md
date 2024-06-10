@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17958 / 37897
+Progress: 17959 / 37897
 
-- `2024-06-09T14:58:14Z` — **Sofia Park**: fix: Fix race condition in notification queue after incident review
 - `2024-06-09T15:12:15Z` — **Jonah Blake**: docs: Document LMS certificate generation rules
 - `2024-06-09T16:03:49Z` — **Elena Rossi**: docs: Add HR leave policy configuration guide after incident review
 - `2024-06-09T16:28:34Z` — **Elena Rossi**: test: Add project kanban move regression tests (#9922)
@@ -44,3 +43,4 @@ Progress: 17958 / 37897
 - `2024-06-10T18:59:05Z` — **Theo Martin**: Add Kanban column configuration per project across packages
 - `2024-06-10T19:29:51Z` — **Ava Chen**: fix: Fix attendance timezone boundary
 - `2024-06-10T19:53:26Z` — **Theo Martin**: refactor: Refactor CRM repositories for tenant scoping after incident review
+- `2024-06-10T20:08:47Z` — **Amira Hassan**: Add leave approval workflow tests
