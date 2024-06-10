@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17955 / 37897
+Progress: 17956 / 37897
 
-- `2024-06-09T08:29:53Z` — **Riley Brooks**: Add performance review cycle entities behind feature flag
 - `2024-06-09T09:32:04Z` — **Leo Petrov**: perf: Batch notification inserts for burst events for multi-tenant path
 - `2024-06-09T10:16:52Z` — **Theo Martin**: fix: Fix task assignee unique constraint clash
 - `2024-06-09T14:58:14Z` — **Sofia Park**: fix: Fix race condition in notification queue after incident review
@@ -44,3 +43,4 @@ Progress: 17955 / 37897
 - `2024-06-10T17:32:46Z` — **Priya Nair**: feat: Add CRM customer profile model
 - `2024-06-10T17:49:29Z` — **Amira Hassan**: Add sales pipeline and stage transitions (#9954)
 - `2024-06-10T18:23:36Z` — **Noah Okonkwo**: Fix pipeline stage reorder off-by-one with better error codes
+- `2024-06-10T18:59:05Z` — **Theo Martin**: Add Kanban column configuration per project across packages
