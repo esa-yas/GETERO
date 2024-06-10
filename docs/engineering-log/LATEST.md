@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17952
-- when: 2024-06-10T16:46:47Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 17953
+- when: 2024-06-10T17:32:46Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: test
-- message: Add integration tests for lead conversion
-- checksum: 4691bd9ef38734f3e45e5dc5483629e6d4c556814bb5f17dbebfba8c23ffe37b
+- kind: feat
+- message: feat: Add CRM customer profile model
+- checksum: b43289ed02056b0ae8740a28fcd2562465e46cde520cec8a71d44bd208d562d0
