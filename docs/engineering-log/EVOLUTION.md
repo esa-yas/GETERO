@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17938 / 37897
+Progress: 17939 / 37897
 
-- `2024-06-07T18:53:21Z` — **Priya Nair**: Expand roadmap for education module epics (#9899)
 - `2024-06-07T19:37:33Z` — **Priya Nair**: Add CRM customer profile model after incident review
 - `2024-06-07T20:05:12Z` — **Hannah Lind**: docs: Expand roadmap for education module epics with better error codes
 - `2024-06-07T20:08:14Z` — **Hannah Lind**: Add time entry logging API behind feature flag
@@ -44,3 +43,4 @@ Progress: 17938 / 37897
 - `2024-06-10T08:19:21Z` — **Riley Brooks**: docs: Document LMS certificate generation rules after incident review
 - `2024-06-10T09:55:38Z` — **Riley Brooks**: feat: Add notification center scaffolding
 - `2024-06-10T11:14:25Z` — **Grace Osei**: fix: Fix attendance timezone boundary
+- `2024-06-10T11:17:18Z` — **Marcus Webb**: Normalize list DTO mappers across modules after incident review

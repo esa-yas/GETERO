@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17938
-- when: 2024-06-10T11:14:25Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 17939
+- when: 2024-06-10T11:17:18Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix attendance timezone boundary
-- checksum: d34ab85dfa45f4dad23255f538ebbe782c833fbd0ade329d5b891e61f92a0f15
+- kind: refactor
+- message: Normalize list DTO mappers across modules after incident review
+- checksum: 9a36760fd643693c14ea410bcd0085d858539577ca84c06d42af8ce25af1fd7a
