@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17960 / 37897
+Progress: 17961 / 37897
 
-- `2024-06-09T16:03:49Z` — **Elena Rossi**: docs: Add HR leave policy configuration guide after incident review
 - `2024-06-09T16:28:34Z` — **Elena Rossi**: test: Add project kanban move regression tests (#9922)
 - `2024-06-09T17:09:13Z` — **Ava Chen**: Fix attendance timezone boundary
 - `2024-06-09T17:31:53Z` — **Ava Chen**: Fix task assignee unique constraint clash (#9924)
@@ -44,3 +43,4 @@ Progress: 17960 / 37897
 - `2024-06-10T19:53:26Z` — **Theo Martin**: refactor: Refactor CRM repositories for tenant scoping after incident review
 - `2024-06-10T20:08:47Z` — **Amira Hassan**: Add leave approval workflow tests
 - `2024-06-10T20:48:55Z` — **Elena Rossi**: Improve database indexing strategy for CRM with better error codes
+- `2024-06-10T21:08:38Z` — **Elena Rossi**: feat: Add skills taxonomy and employee skills
