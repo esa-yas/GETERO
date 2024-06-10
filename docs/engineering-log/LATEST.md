@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17928
-- when: 2024-06-10T00:50:27Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 17929
+- when: 2024-06-10T00:59:42Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix course enrollment capacity race
-- checksum: 6767c84eb004c37f7d0f09c4e93df4c8c1806718af9b10c1f154ec0e6ab9f485
+- kind: refactor
+- message: refactor: Split HR module into attendance and leave services for multi-tenant path
+- checksum: c3500cf87b0ceba8390a87e73561ee7b99b3cd0a71dad0048ecdcc81ad385174
