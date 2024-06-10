@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17954
-- when: 2024-06-10T17:49:29Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 17955
+- when: 2024-06-10T18:23:36Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: feat
-- message: Add sales pipeline and stage transitions (#9954)
-- checksum: 489dd49d36e9d1aeabff3fc7939c58d55b45bb5a8b759c0f5304181dbf348f21
+- kind: fix
+- message: Fix pipeline stage reorder off-by-one with better error codes
+- checksum: 79348ee61b65e5445efbe431e2f96cac3c00a06a35f4c8187967bb3762d6ffb4
