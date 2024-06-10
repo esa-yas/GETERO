@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17932 / 37897
+Progress: 17933 / 37897
 
-- `2024-06-07T14:35:11Z` — **Riley Brooks**: perf: Optimize customer search query performance for multi-tenant path
 - `2024-06-07T14:48:26Z` — **Grace Osei**: feat: Add file attachment metadata model with better error codes
 - `2024-06-07T15:09:27Z` — **Diego Alvarez**: Add covering indexes for task board queries
 - `2024-06-07T15:22:01Z` — **Sofia Park**: chore: Upgrade Prisma and regenerate client
@@ -44,3 +43,4 @@ Progress: 17932 / 37897
 - `2024-06-10T01:28:32Z` — **Kai Nakamura**: fix: Fix sprint date validation when overlapping
 - `2024-06-10T01:49:25Z` — **Riley Brooks**: Refresh seed data for demo organization
 - `2024-06-10T04:14:00Z` — **Elena Rossi**: Split HR module into attendance and leave services
+- `2024-06-10T05:14:01Z` — **Sofia Park**: Add opportunity amount forecasting fields with better error codes

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17932
-- when: 2024-06-10T04:14:00Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 17933
+- when: 2024-06-10T05:14:01Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: refactor
-- message: Split HR module into attendance and leave services
-- checksum: 12990e64cc8c56bd5bfb3794195f60514257aaa97b7a723effce1f8e29394bc2
+- kind: feat
+- message: Add opportunity amount forecasting fields with better error codes
+- checksum: c0c7826d617d0014b463b68f649c63a4970b72111d48e05fd3bba0971bbf55f3
