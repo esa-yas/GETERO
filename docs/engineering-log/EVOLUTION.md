@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17942 / 37897
+Progress: 17943 / 37897
 
-- `2024-06-07T20:14:26Z` — **Jonah Blake**: feat: Add CRM customer profile model behind feature flag
 - `2024-06-07T20:31:23Z` — **Ava Chen**: security: Restrict role assignment to org admins behind feature flag
 - `2024-06-07T20:48:25Z` — **Riley Brooks**: refactor: Reorganize Fastify plugin registration order with better error codes
 - `2024-06-07T20:51:04Z` — **Marcus Webb**: Fix WebSocket reconnect storm on mobile networks after incident review
@@ -44,3 +43,4 @@ Progress: 17942 / 37897
 - `2024-06-10T11:23:45Z` — **Jonah Blake**: fix: Fix task assignee unique constraint clash for multi-tenant path
 - `2024-06-10T12:31:34Z` — **Jonah Blake**: feat: Add LMS course and lesson schema for multi-tenant path
 - `2024-06-10T13:02:40Z` — **Elena Rossi**: Expand CRM customer search unit tests after incident review
+- `2024-06-10T13:21:08Z` — **Marcus Webb**: security: Add signed URL pattern for file downloads after incident review

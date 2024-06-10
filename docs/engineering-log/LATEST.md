@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17942
-- when: 2024-06-10T13:02:40Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 17943
+- when: 2024-06-10T13:21:08Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: test
-- message: Expand CRM customer search unit tests after incident review
-- checksum: bba35c283da4d8f0b09d6ec2d98e70923d0c82470a55d2f20f993b2e12e379fd
+- kind: security
+- message: security: Add signed URL pattern for file downloads after incident review
+- checksum: ee6d054fe6e6405df295eb864ab1059a1498acc5187e5f97cd9d14d23577b9af
