@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17940 / 37897
+Progress: 17941 / 37897
 
-- `2024-06-07T20:05:12Z` — **Hannah Lind**: docs: Expand roadmap for education module epics with better error codes
 - `2024-06-07T20:08:14Z` — **Hannah Lind**: Add time entry logging API behind feature flag
 - `2024-06-07T20:14:26Z` — **Jonah Blake**: feat: Add CRM customer profile model behind feature flag
 - `2024-06-07T20:31:23Z` — **Ava Chen**: security: Restrict role assignment to org admins behind feature flag
@@ -44,3 +43,4 @@ Progress: 17940 / 37897
 - `2024-06-10T11:14:25Z` — **Grace Osei**: fix: Fix attendance timezone boundary
 - `2024-06-10T11:17:18Z` — **Marcus Webb**: Normalize list DTO mappers across modules after incident review
 - `2024-06-10T11:23:45Z` — **Jonah Blake**: fix: Fix task assignee unique constraint clash for multi-tenant path
+- `2024-06-10T12:31:34Z` — **Jonah Blake**: feat: Add LMS course and lesson schema for multi-tenant path
