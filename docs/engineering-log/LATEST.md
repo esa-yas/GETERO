@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17937
-- when: 2024-06-10T09:55:38Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 17938
+- when: 2024-06-10T11:14:25Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add notification center scaffolding
-- checksum: 44e182a647f2565ca735ea726591389cecd26b35ce317f2c69ddd72a3817f5f8
+- kind: fix
+- message: fix: Fix attendance timezone boundary
+- checksum: d34ab85dfa45f4dad23255f538ebbe782c833fbd0ade329d5b891e61f92a0f15
