@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17944
-- when: 2024-06-10T13:38:53Z
+- commit_index: 17945
+- when: 2024-06-10T14:20:35Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Simplify LMS progress calculation pipeline
-- checksum: 0d4374a84a9972e68e3f2de5e363644fb603643ff8a5ddcf11afe7f618a82f8b
+- kind: perf
+- message: perf: Cache dashboard KPI partial aggregates
+- checksum: 710867400b45407e21b0d1da18953d38a99db4c3b8b995a340dc0c8e0ea86ace
