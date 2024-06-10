@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17947
-- when: 2024-06-10T15:28:22Z
+- commit_index: 17948
+- when: 2024-06-10T15:59:05Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Update API docs for project time entries after incident review
-- checksum: 32288ee5d346704c9ef0c3e1583c562acab2766d69c942392b7407afc6a92ca7
+- kind: test
+- message: Add integration tests for lead conversion
+- checksum: 1e8c9a9137fc61443796d7d2e872467919732c4bf21150fc49bccf8bada8db7b
