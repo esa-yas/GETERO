@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17930 / 37897
+Progress: 17931 / 37897
 
-- `2024-06-07T13:07:18Z` — **Theo Martin**: Add sales pipeline and stage transitions
 - `2024-06-07T13:14:11Z` — **Theo Martin**: Bump Fastify and security-related plugins behind feature flag
 - `2024-06-07T14:35:11Z` — **Riley Brooks**: perf: Optimize customer search query performance for multi-tenant path
 - `2024-06-07T14:48:26Z` — **Grace Osei**: feat: Add file attachment metadata model with better error codes
@@ -44,3 +43,4 @@ Progress: 17930 / 37897
 - `2024-06-10T00:50:27Z` — **Priya Nair**: fix: Fix course enrollment capacity race
 - `2024-06-10T00:59:42Z` — **Elena Rossi**: refactor: Split HR module into attendance and leave services for multi-tenant path
 - `2024-06-10T01:28:32Z` — **Kai Nakamura**: fix: Fix sprint date validation when overlapping
+- `2024-06-10T01:49:25Z` — **Riley Brooks**: Refresh seed data for demo organization
