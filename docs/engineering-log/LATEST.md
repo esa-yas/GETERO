@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17963
-- when: 2024-06-11T01:11:48Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 17964
+- when: 2024-06-11T02:31:33Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: test
-- message: Expand CRM customer search unit tests for multi-tenant path
-- checksum: c4e8d931ca0b9f0a0be1a5a00ea1fc62b7ead543c81b91736aee528473eee7cd
+- kind: fix
+- message: Fix attendance timezone boundary after incident review
+- checksum: 76588d19b61b553139ce37d737ba1e6a44c522a640d78bf2e9a4b25553a720c5
