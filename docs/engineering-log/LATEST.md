@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17962
-- when: 2024-06-10T22:52:04Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 17963
+- when: 2024-06-11T01:11:48Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add milestone tracking for projects
-- checksum: 8281c6182e44b9561a843821eba6b1ad34188e6db33cca16abe886d538a7c720
+- kind: test
+- message: Expand CRM customer search unit tests for multi-tenant path
+- checksum: c4e8d931ca0b9f0a0be1a5a00ea1fc62b7ead543c81b91736aee528473eee7cd
