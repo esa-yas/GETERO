@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17970
-- when: 2024-06-11T09:15:54Z
+- commit_index: 17971
+- when: 2024-06-11T09:17:56Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add performance review cycle entities
-- checksum: acebf200d2f3f227ff962a20e518b558fba27289f07d0716cf22659262e0827d
+- kind: security
+- message: Validate webhook secret length requirements across packages
+- checksum: ffd666e0b2fb8a76deecabf9f17bce84816dcb31f542ca37146d7a483304d38f
