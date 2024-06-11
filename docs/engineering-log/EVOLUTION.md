@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17992 / 37897
+Progress: 17993 / 37897
 
-- `2024-06-10T17:32:46Z` — **Priya Nair**: feat: Add CRM customer profile model
 - `2024-06-10T17:49:29Z` — **Amira Hassan**: Add sales pipeline and stage transitions (#9954)
 - `2024-06-10T18:23:36Z` — **Noah Okonkwo**: Fix pipeline stage reorder off-by-one with better error codes
 - `2024-06-10T18:59:05Z` — **Theo Martin**: Add Kanban column configuration per project across packages
@@ -44,3 +43,4 @@ Progress: 17992 / 37897
 - `2024-06-11T16:52:42Z` — **Jonah Blake**: Refresh seed data for demo organization
 - `2024-06-11T16:59:53Z` — **Kai Nakamura**: refactor: Extract project permission checks shared helper
 - `2024-06-11T17:02:51Z` — **Marcus Webb**: chore: Refresh seed data for demo organization with better error codes
+- `2024-06-11T17:25:24Z` — **Priya Nair**: docs: Expand roadmap for education module epics (#9993)
