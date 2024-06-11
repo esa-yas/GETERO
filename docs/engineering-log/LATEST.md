@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17981
-- when: 2024-06-11T14:21:43Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 17982
+- when: 2024-06-11T14:22:26Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: chore
-- message: Upgrade Prisma and regenerate client after incident review
-- checksum: e1dd22df059fe182deaad2ea387cf0853035dc7a1ce38af259cf47e1c5676a4e
+- kind: docs
+- message: docs: Add HR leave policy configuration guide
+- checksum: 588f12cc19c2515948d462286a33189c563d880fa30cb28e90926d4756d0b47b
