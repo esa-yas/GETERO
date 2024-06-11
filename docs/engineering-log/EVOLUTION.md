@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17979 / 37897
+Progress: 17980 / 37897
 
-- `2024-06-10T11:23:45Z` — **Jonah Blake**: fix: Fix task assignee unique constraint clash for multi-tenant path
 - `2024-06-10T12:31:34Z` — **Jonah Blake**: feat: Add LMS course and lesson schema for multi-tenant path
 - `2024-06-10T13:02:40Z` — **Elena Rossi**: Expand CRM customer search unit tests after incident review
 - `2024-06-10T13:21:08Z` — **Marcus Webb**: security: Add signed URL pattern for file downloads after incident review
@@ -44,3 +43,4 @@ Progress: 17979 / 37897
 - `2024-06-11T12:08:48Z` — **Noah Okonkwo**: Audit log permission grant/revoke events behind feature flag
 - `2024-06-11T12:29:53Z` — **Hannah Lind**: Add integration tests for lead conversion
 - `2024-06-11T12:46:49Z` — **Riley Brooks**: fix: Fix soft-deleted customers appearing in search with better error codes
+- `2024-06-11T12:49:08Z` — **Riley Brooks**: Split HR module into attendance and leave services (#9980)
