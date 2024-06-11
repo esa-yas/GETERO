@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17986
-- when: 2024-06-11T15:51:18Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 17987
+- when: 2024-06-11T15:58:45Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Cache dashboard KPI partial aggregates
-- checksum: 0f9b128671a7c29d998138a1d61e9ef8072a34f42f70d029c920d6a8423f3aea
+- kind: chore
+- message: chore: Update React Query defaults for stale times for multi-tenant path
+- checksum: 014b77a0fc5f77972a6f7f3ce13c45e90822317080be2eadee8cfe54a270e1d7
