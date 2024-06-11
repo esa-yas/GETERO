@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17991
-- when: 2024-06-11T16:59:53Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 17992
+- when: 2024-06-11T17:02:51Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Extract project permission checks shared helper
-- checksum: 5097b206a0de196d97f3831dfae650169463b72dc6451b4ca0d70e95385d4bf7
+- kind: chore
+- message: chore: Refresh seed data for demo organization with better error codes
+- checksum: 3a1e323ebea76e52ad189f27d2236ed683d92e722387f121ef911f56f0edd19d
