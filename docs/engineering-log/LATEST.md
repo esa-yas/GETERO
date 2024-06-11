@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17972
-- when: 2024-06-11T09:41:24Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 17973
+- when: 2024-06-11T09:43:24Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add project kanban move regression tests in API gateway
-- checksum: 2d65fcc90622599555db6f0e814f31ea5ae9b7e24f0c297f9f95c0f8f5b2092a
+- kind: docs
+- message: docs: Add HR leave policy configuration guide for multi-tenant path
+- checksum: dd0b5c2df9e878bcf87c6658eb1554cf8fe3699e8004a242819bb81fe1782efa

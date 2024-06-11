@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17972 / 37897
+Progress: 17973 / 37897
 
-- `2024-06-10T05:14:01Z` — **Sofia Park**: Add opportunity amount forecasting fields with better error codes
 - `2024-06-10T07:34:44Z` — **Kai Nakamura**: Add contract validation schema tests
 - `2024-06-10T08:06:41Z` — **Ava Chen**: Fix exam attempt score rounding after incident review
 - `2024-06-10T08:19:21Z` — **Riley Brooks**: docs: Document LMS certificate generation rules after incident review
@@ -44,3 +43,4 @@ Progress: 17972 / 37897
 - `2024-06-11T09:15:54Z` — **Amira Hassan**: feat: Add performance review cycle entities
 - `2024-06-11T09:17:56Z` — **Amira Hassan**: Validate webhook secret length requirements across packages
 - `2024-06-11T09:41:24Z` — **Noah Okonkwo**: test: Add project kanban move regression tests in API gateway
+- `2024-06-11T09:43:24Z` — **Riley Brooks**: docs: Add HR leave policy configuration guide for multi-tenant path
