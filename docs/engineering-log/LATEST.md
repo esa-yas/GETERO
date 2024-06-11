@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17965
-- when: 2024-06-11T03:03:33Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 17966
+- when: 2024-06-11T06:10:21Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix file upload MIME allowlist bypass behind feature flag
-- checksum: adee7e64f290de1dc92a6023225441b01016002cc931e490e1ed65edfd50b9ec
+- kind: docs
+- message: Document LMS certificate generation rules after incident review
+- checksum: 9b6b428912755fa28434e492a4aed921499610fd6d5c32d7d66dfbdbd504e69d
