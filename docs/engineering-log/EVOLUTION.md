@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17997 / 37897
+Progress: 17998 / 37897
 
-- `2024-06-10T19:53:26Z` — **Theo Martin**: refactor: Refactor CRM repositories for tenant scoping after incident review
 - `2024-06-10T20:08:47Z` — **Amira Hassan**: Add leave approval workflow tests
 - `2024-06-10T20:48:55Z` — **Elena Rossi**: Improve database indexing strategy for CRM with better error codes
 - `2024-06-10T21:08:38Z` — **Elena Rossi**: feat: Add skills taxonomy and employee skills
@@ -44,3 +43,4 @@ Progress: 17997 / 37897
 - `2024-06-11T19:28:49Z` — **Amira Hassan**: fix: Fix soft-deleted customers appearing in search with better error codes
 - `2024-06-11T19:50:05Z` — **Elena Rossi**: Expand CRM customer search unit tests
 - `2024-06-11T20:17:17Z` — **Noah Okonkwo**: perf: Add covering indexes for task board queries
+- `2024-06-11T23:00:15Z` — **Diego Alvarez**: test: Add leave approval workflow tests for multi-tenant path
