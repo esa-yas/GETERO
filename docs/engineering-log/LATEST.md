@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17967
-- when: 2024-06-11T08:13:16Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 17968
+- when: 2024-06-11T08:52:07Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
 - kind: perf
-- message: Add covering indexes for task board queries across packages
-- checksum: e8337bb40cb6670fdb773810cacbe84adc2dc464cd727e89ed5653a8e40a1365
+- message: Batch notification inserts for burst events across packages
+- checksum: e3addf793ccb3ee6a9e040922833dfed4cb6302920fe199347a3d9b616c1a9a1
