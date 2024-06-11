@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17995
-- when: 2024-06-11T19:28:49Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 17996
+- when: 2024-06-11T19:50:05Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix soft-deleted customers appearing in search with better error codes
-- checksum: dfc06d6d8f600984478d8c8c8c18bbbe2de8337680e7185ecd6ad6efe7e3066c
+- kind: test
+- message: Expand CRM customer search unit tests
+- checksum: e42f8907fafa3998e96bb8e6cc4eb0a9aa9460f918430695d32390d42ffb3227

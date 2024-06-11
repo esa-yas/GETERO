@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17995 / 37897
+Progress: 17996 / 37897
 
-- `2024-06-10T18:59:05Z` — **Theo Martin**: Add Kanban column configuration per project across packages
 - `2024-06-10T19:29:51Z` — **Ava Chen**: fix: Fix attendance timezone boundary
 - `2024-06-10T19:53:26Z` — **Theo Martin**: refactor: Refactor CRM repositories for tenant scoping after incident review
 - `2024-06-10T20:08:47Z` — **Amira Hassan**: Add leave approval workflow tests
@@ -44,3 +43,4 @@ Progress: 17995 / 37897
 - `2024-06-11T17:25:24Z` — **Priya Nair**: docs: Expand roadmap for education module epics (#9993)
 - `2024-06-11T18:20:29Z` — **Amira Hassan**: fix: Fix leave balance double-decrement in API gateway
 - `2024-06-11T19:28:49Z` — **Amira Hassan**: fix: Fix soft-deleted customers appearing in search with better error codes
+- `2024-06-11T19:50:05Z` — **Elena Rossi**: Expand CRM customer search unit tests
