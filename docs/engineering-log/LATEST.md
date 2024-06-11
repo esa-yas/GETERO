@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17976
-- when: 2024-06-11T12:03:43Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 17977
+- when: 2024-06-11T12:08:48Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: feat
-- message: Add sales pipeline and stage transitions in API gateway
-- checksum: 0bc1be81248249b650e9cd51a24cb84853e1dadee028299468346e637712ef66
+- kind: security
+- message: Audit log permission grant/revoke events behind feature flag
+- checksum: 6ccec082ebbf26e90dcd5719129929ef5b89f5d446b84c0ddc92e29ff9c5d267
