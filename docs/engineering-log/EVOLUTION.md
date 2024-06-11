@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17968 / 37897
+Progress: 17969 / 37897
 
-- `2024-06-10T00:59:42Z` — **Elena Rossi**: refactor: Split HR module into attendance and leave services for multi-tenant path
 - `2024-06-10T01:28:32Z` — **Kai Nakamura**: fix: Fix sprint date validation when overlapping
 - `2024-06-10T01:49:25Z` — **Riley Brooks**: Refresh seed data for demo organization
 - `2024-06-10T04:14:00Z` — **Elena Rossi**: Split HR module into attendance and leave services
@@ -44,3 +43,4 @@ Progress: 17968 / 37897
 - `2024-06-11T06:10:21Z` — **Riley Brooks**: Document LMS certificate generation rules after incident review
 - `2024-06-11T08:13:16Z` — **Jonah Blake**: Add covering indexes for task board queries across packages
 - `2024-06-11T08:52:07Z` — **Grace Osei**: Batch notification inserts for burst events across packages
+- `2024-06-11T09:12:13Z` — **Priya Nair**: feat: Add attendance clock-in/out endpoints with better error codes
