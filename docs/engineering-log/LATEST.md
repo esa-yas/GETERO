@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17969
-- when: 2024-06-11T09:12:13Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 17970
+- when: 2024-06-11T09:15:54Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add attendance clock-in/out endpoints with better error codes
-- checksum: 7bec240c186bdf829a6e3bc18a8c4cd999399dac74985776e1eec415805478dd
+- message: feat: Add performance review cycle entities
+- checksum: acebf200d2f3f227ff962a20e518b558fba27289f07d0716cf22659262e0827d
