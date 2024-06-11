@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17988
-- when: 2024-06-11T16:41:06Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 17989
+- when: 2024-06-11T16:44:09Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: perf
-- message: Batch notification inserts for burst events
-- checksum: c2e984c494c734eb0805509bfd5d3872b55526f62211a91578509225869ada9f
+- kind: chore
+- message: Update React Query defaults for stale times
+- checksum: af0ac69bd9c07fe2654150d712e5fc2aa2ab1dd72257fb48067b3caa047de828
