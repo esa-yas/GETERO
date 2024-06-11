@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 17975 / 37897
+Progress: 17976 / 37897
 
-- `2024-06-10T08:19:21Z` — **Riley Brooks**: docs: Document LMS certificate generation rules after incident review
 - `2024-06-10T09:55:38Z` — **Riley Brooks**: feat: Add notification center scaffolding
 - `2024-06-10T11:14:25Z` — **Grace Osei**: fix: Fix attendance timezone boundary
 - `2024-06-10T11:17:18Z` — **Marcus Webb**: Normalize list DTO mappers across modules after incident review
@@ -44,3 +43,4 @@ Progress: 17975 / 37897
 - `2024-06-11T09:43:24Z` — **Riley Brooks**: docs: Add HR leave policy configuration guide for multi-tenant path
 - `2024-06-11T09:50:54Z` — **Riley Brooks**: feat: Add performance review cycle entities
 - `2024-06-11T11:16:22Z` — **Leo Petrov**: feat: Add lead capture and qualification workflow
+- `2024-06-11T12:03:43Z` — **Sofia Park**: Add sales pipeline and stage transitions in API gateway

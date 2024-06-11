@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17975
-- when: 2024-06-11T11:16:22Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 17976
+- when: 2024-06-11T12:03:43Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add lead capture and qualification workflow
-- checksum: e3c4c8f32c58a6519a6c02c2131053394c4ed0ee3673e166add677359eb8c091
+- message: Add sales pipeline and stage transitions in API gateway
+- checksum: 0bc1be81248249b650e9cd51a24cb84853e1dadee028299468346e637712ef66
