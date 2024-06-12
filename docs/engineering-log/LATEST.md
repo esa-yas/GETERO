@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18019
-- when: 2024-06-12T17:47:48Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 18020
+- when: 2024-06-12T17:58:21Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: feat
-- message: Add instructor dashboard aggregate queries across packages
-- checksum: aabad2f841e77fe3141697b8ce2ecd81a8d634ef77bb53d32e7bf7cec7a0f8ec
+- kind: security
+- message: security: Validate webhook secret length requirements
+- checksum: 846202a68379c7c648898600edf69eaf0ca651b78219070b1539fd0048e4de34
