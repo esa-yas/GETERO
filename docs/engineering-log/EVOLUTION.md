@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18006 / 37897
+Progress: 18007 / 37897
 
-- `2024-06-11T08:13:16Z` — **Jonah Blake**: Add covering indexes for task board queries across packages
 - `2024-06-11T08:52:07Z` — **Grace Osei**: Batch notification inserts for burst events across packages
 - `2024-06-11T09:12:13Z` — **Priya Nair**: feat: Add attendance clock-in/out endpoints with better error codes
 - `2024-06-11T09:15:54Z` — **Amira Hassan**: feat: Add performance review cycle entities
@@ -44,3 +43,4 @@ Progress: 18006 / 37897
 - `2024-06-12T08:33:35Z` — **Riley Brooks**: Document LMS certificate generation rules after incident review
 - `2024-06-12T08:46:30Z` — **Riley Brooks**: Extract project permission checks shared helper
 - `2024-06-12T09:31:42Z` — **Riley Brooks**: perf: Improve database indexing strategy for CRM
+- `2024-06-12T10:09:42Z` — **Kai Nakamura**: Simplify LMS progress calculation pipeline across packages

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18006
-- when: 2024-06-12T09:31:42Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 18007
+- when: 2024-06-12T10:09:42Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Improve database indexing strategy for CRM
-- checksum: 74d775d9ff4871a672399f9e0b962c829d915e62629da86a0d24572a27546197
+- kind: refactor
+- message: Simplify LMS progress calculation pipeline across packages
+- checksum: c09cffb582545df7cb670272b43c56e88d7d5c191e16466e9c75e5cddc5dfaf2
