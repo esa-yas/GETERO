@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 17999
-- when: 2024-06-12T01:19:14Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 18000
+- when: 2024-06-12T01:24:33Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Update API docs for project time entries with better error codes
-- checksum: df4ab69de556c1b1831d32a6f69ce73e3b86bc64316c4e11087900f1fc9fd4d6
+- kind: chore
+- message: chore: Refresh seed data for demo organization with better error codes
+- checksum: a8867fad91a91ac358e7b8ddf5806f069c5a729d645157986988f1d678f4763c
