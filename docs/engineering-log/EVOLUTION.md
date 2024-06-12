@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18002 / 37897
+Progress: 18003 / 37897
 
-- `2024-06-11T01:11:48Z` — **Riley Brooks**: Expand CRM customer search unit tests for multi-tenant path
 - `2024-06-11T02:31:33Z` — **Elena Rossi**: Fix attendance timezone boundary after incident review
 - `2024-06-11T03:03:33Z` — **Diego Alvarez**: Fix file upload MIME allowlist bypass behind feature flag
 - `2024-06-11T06:10:21Z` — **Riley Brooks**: Document LMS certificate generation rules after incident review
@@ -44,3 +43,4 @@ Progress: 18002 / 37897
 - `2024-06-12T01:24:33Z` — **Riley Brooks**: chore: Refresh seed data for demo organization with better error codes
 - `2024-06-12T02:18:43Z` — **Sofia Park**: feat: Add leave request approval workflow across packages
 - `2024-06-12T05:32:45Z` — **Elena Rossi**: Fix attendance timezone boundary
+- `2024-06-12T08:18:11Z` — **Jonah Blake**: fix: Fix pipeline stage reorder off-by-one behind feature flag

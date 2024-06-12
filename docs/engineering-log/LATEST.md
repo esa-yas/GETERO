@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18002
-- when: 2024-06-12T05:32:45Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 18003
+- when: 2024-06-12T08:18:11Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
 - kind: fix
-- message: Fix attendance timezone boundary
-- checksum: 6f4345a5c3a68b3522e5e1e670cb7c1bf358dbbc9dc82333c71a46017e5f5bcb
+- message: fix: Fix pipeline stage reorder off-by-one behind feature flag
+- checksum: d33c4c3a5ce9f820cc85d19c09e121ea3791569cc0d03ee2bc40033fb225d23d
