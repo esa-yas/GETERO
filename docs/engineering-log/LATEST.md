@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18017
-- when: 2024-06-12T17:04:26Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 18018
+- when: 2024-06-12T17:08:11Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: test
-- message: Add contract validation schema tests after incident review
-- checksum: 924a5fc10ec6626132dbe735243a6dbc99e67c0c759957df72823f9919a5e5c4
+- kind: feat
+- message: Add webhook endpoint registration with better error codes
+- checksum: f91aa322114cf7d248af46c7869015e8dfd9a8ed4e4ec13b0ce30bf1e5c0e0e0
