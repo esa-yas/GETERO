@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18027 / 37897
+Progress: 18028 / 37897
 
-- `2024-06-11T16:41:06Z` — **Riley Brooks**: Batch notification inserts for burst events
 - `2024-06-11T16:44:09Z` — **Diego Alvarez**: Update React Query defaults for stale times
 - `2024-06-11T16:52:42Z` — **Jonah Blake**: Refresh seed data for demo organization
 - `2024-06-11T16:59:53Z` — **Kai Nakamura**: refactor: Extract project permission checks shared helper
@@ -44,3 +43,4 @@ Progress: 18027 / 37897
 - `2024-06-12T20:43:18Z` — **Ava Chen**: Fix attendance timezone boundary across packages
 - `2024-06-12T20:57:54Z` — **Ava Chen**: feat: Add opportunity amount forecasting fields for multi-tenant path
 - `2024-06-12T22:31:33Z` — **Elena Rossi**: feat: Add certificate issuance records
+- `2024-06-12T23:04:53Z` — **Ava Chen**: perf: Cache dashboard KPI partial aggregates for multi-tenant path

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18027
-- when: 2024-06-12T22:31:33Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 18028
+- when: 2024-06-12T23:04:53Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add certificate issuance records
-- checksum: 2399e7051fff1bf374bb43d712641c363ac4763920c7067a49cc94d4476a9776
+- kind: perf
+- message: perf: Cache dashboard KPI partial aggregates for multi-tenant path
+- checksum: 126e0297933cf65a20ef86aedc8d1d3599740410934164e931f08cbcb3256c2f
