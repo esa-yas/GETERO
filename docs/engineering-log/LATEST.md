@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18013
-- when: 2024-06-12T15:00:41Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 18014
+- when: 2024-06-12T15:07:17Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix CRM search pagination total count for multi-tenant path
-- checksum: 0fdf561a00d19328f443679fc01db67d54db58201b7b94e5c60d7c264436cd3b
+- kind: test
+- message: Add project kanban move regression tests across packages
+- checksum: c2fc7aab1f1c0efb5dd87756bc1705e1be7d475d46a5eaff720c81ec44516402
