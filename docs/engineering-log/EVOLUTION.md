@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18003 / 37897
+Progress: 18004 / 37897
 
-- `2024-06-11T02:31:33Z` — **Elena Rossi**: Fix attendance timezone boundary after incident review
 - `2024-06-11T03:03:33Z` — **Diego Alvarez**: Fix file upload MIME allowlist bypass behind feature flag
 - `2024-06-11T06:10:21Z` — **Riley Brooks**: Document LMS certificate generation rules after incident review
 - `2024-06-11T08:13:16Z` — **Jonah Blake**: Add covering indexes for task board queries across packages
@@ -44,3 +43,4 @@ Progress: 18003 / 37897
 - `2024-06-12T02:18:43Z` — **Sofia Park**: feat: Add leave request approval workflow across packages
 - `2024-06-12T05:32:45Z` — **Elena Rossi**: Fix attendance timezone boundary
 - `2024-06-12T08:18:11Z` — **Jonah Blake**: fix: Fix pipeline stage reorder off-by-one behind feature flag
+- `2024-06-12T08:33:35Z` — **Riley Brooks**: Document LMS certificate generation rules after incident review
