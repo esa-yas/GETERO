@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18024 / 37897
+Progress: 18025 / 37897
 
-- `2024-06-11T15:32:07Z` — **Kai Nakamura**: Normalize list DTO mappers across modules
 - `2024-06-11T15:51:18Z` — **Diego Alvarez**: perf: Cache dashboard KPI partial aggregates
 - `2024-06-11T15:58:45Z` — **Priya Nair**: chore: Update React Query defaults for stale times for multi-tenant path
 - `2024-06-11T16:41:06Z` — **Riley Brooks**: Batch notification inserts for burst events
@@ -44,3 +43,4 @@ Progress: 18024 / 37897
 - `2024-06-12T19:24:10Z` — **Theo Martin**: fix: Fix pipeline stage reorder off-by-one in API gateway
 - `2024-06-12T20:01:29Z` — **Ava Chen**: Batch notification inserts for burst events
 - `2024-06-12T20:09:48Z` — **Kai Nakamura**: feat: Add task comments and mentions (#1024)
+- `2024-06-12T20:43:18Z` — **Ava Chen**: Fix attendance timezone boundary across packages
