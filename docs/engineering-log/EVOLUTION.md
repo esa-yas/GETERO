@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18015 / 37897
+Progress: 18016 / 37897
 
-- `2024-06-11T12:03:43Z` — **Sofia Park**: Add sales pipeline and stage transitions in API gateway
 - `2024-06-11T12:08:48Z` — **Noah Okonkwo**: Audit log permission grant/revoke events behind feature flag
 - `2024-06-11T12:29:53Z` — **Hannah Lind**: Add integration tests for lead conversion
 - `2024-06-11T12:46:49Z` — **Riley Brooks**: fix: Fix soft-deleted customers appearing in search with better error codes
@@ -44,3 +43,4 @@ Progress: 18015 / 37897
 - `2024-06-12T15:00:41Z` — **Grace Osei**: fix: Fix CRM search pagination total count for multi-tenant path
 - `2024-06-12T15:07:17Z` — **Priya Nair**: Add project kanban move regression tests across packages
 - `2024-06-12T15:22:47Z` — **Priya Nair**: Fix soft-deleted customers appearing in search with better error codes
+- `2024-06-12T15:49:01Z` — **Amira Hassan**: test: Add integration tests for lead conversion behind feature flag
