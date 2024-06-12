@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18018 / 37897
+Progress: 18019 / 37897
 
-- `2024-06-11T12:46:49Z` — **Riley Brooks**: fix: Fix soft-deleted customers appearing in search with better error codes
 - `2024-06-11T12:49:08Z` — **Riley Brooks**: Split HR module into attendance and leave services (#9980)
 - `2024-06-11T14:21:43Z` — **Noah Okonkwo**: Upgrade Prisma and regenerate client after incident review
 - `2024-06-11T14:22:26Z` — **Theo Martin**: docs: Add HR leave policy configuration guide
@@ -44,3 +43,4 @@ Progress: 18018 / 37897
 - `2024-06-12T15:49:01Z` — **Amira Hassan**: test: Add integration tests for lead conversion behind feature flag
 - `2024-06-12T17:04:26Z` — **Amira Hassan**: Add contract validation schema tests after incident review
 - `2024-06-12T17:08:11Z` — **Theo Martin**: Add webhook endpoint registration with better error codes
+- `2024-06-12T17:47:48Z` — **Jonah Blake**: Add instructor dashboard aggregate queries across packages
