@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18030
-- when: 2024-06-12T23:14:40Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 18031
+- when: 2024-06-12T23:33:44Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix course enrollment capacity race for multi-tenant path
-- checksum: fba9bca2d605992afc0db6a72e247dda6f54fe7b4bc8856f27604dc76f82a7fa
+- kind: test
+- message: test: Add leave approval workflow tests
+- checksum: d9e0562d9876eb97327e8b02b9e0db1fa2a1b4f064eb3b9106330eb94cc25acb

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18030 / 37897
+Progress: 18031 / 37897
 
-- `2024-06-11T16:59:53Z` — **Kai Nakamura**: refactor: Extract project permission checks shared helper
 - `2024-06-11T17:02:51Z` — **Marcus Webb**: chore: Refresh seed data for demo organization with better error codes
 - `2024-06-11T17:25:24Z` — **Priya Nair**: docs: Expand roadmap for education module epics (#9993)
 - `2024-06-11T18:20:29Z` — **Amira Hassan**: fix: Fix leave balance double-decrement in API gateway
@@ -44,3 +43,4 @@ Progress: 18030 / 37897
 - `2024-06-12T23:04:53Z` — **Ava Chen**: perf: Cache dashboard KPI partial aggregates for multi-tenant path
 - `2024-06-12T23:11:29Z` — **Ava Chen**: Add skills taxonomy and employee skills
 - `2024-06-12T23:14:40Z` — **Ava Chen**: Fix course enrollment capacity race for multi-tenant path
+- `2024-06-12T23:33:44Z` — **Elena Rossi**: test: Add leave approval workflow tests
