@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18009
-- when: 2024-06-12T14:12:22Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 18010
+- when: 2024-06-12T14:18:52Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: security
-- message: security: Restrict role assignment to org admins
-- checksum: 952312651d754133793b28a4aefa7633470d2f3f37f7266a0eabd302a9749697
+- kind: feat
+- message: feat: Add learning path composition
+- checksum: 9c1883eee32ad74a77e3d180b8be35bbc1465e169f9616eee4916d60885f394b
