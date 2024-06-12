@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18021 / 37897
+Progress: 18022 / 37897
 
-- `2024-06-11T14:22:26Z` — **Theo Martin**: docs: Add HR leave policy configuration guide
 - `2024-06-11T14:24:18Z` — **Diego Alvarez**: perf: Improve database indexing strategy for CRM
 - `2024-06-11T15:07:11Z` — **Diego Alvarez**: Add employee profile linked to users
 - `2024-06-11T15:32:07Z` — **Kai Nakamura**: Normalize list DTO mappers across modules
@@ -44,3 +43,4 @@ Progress: 18021 / 37897
 - `2024-06-12T17:47:48Z` — **Jonah Blake**: Add instructor dashboard aggregate queries across packages
 - `2024-06-12T17:58:21Z` — **Sofia Park**: security: Validate webhook secret length requirements
 - `2024-06-12T18:46:32Z` — **Ava Chen**: Fix file upload MIME allowlist bypass in API gateway
+- `2024-06-12T19:24:10Z` — **Theo Martin**: fix: Fix pipeline stage reorder off-by-one in API gateway
