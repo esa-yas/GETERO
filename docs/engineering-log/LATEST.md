@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18031
-- when: 2024-06-12T23:33:44Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 18032
+- when: 2024-06-12T23:45:37Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add leave approval workflow tests
-- checksum: d9e0562d9876eb97327e8b02b9e0db1fa2a1b4f064eb3b9106330eb94cc25acb
+- kind: security
+- message: security: Add signed URL pattern for file downloads
+- checksum: af8b5be1d50737d51aa7798275b0eec8574646643c043e442f9b6cabafc8cd44
