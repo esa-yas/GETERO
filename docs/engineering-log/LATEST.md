@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18008
-- when: 2024-06-12T12:27:40Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 18009
+- when: 2024-06-12T14:12:22Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Optimize customer search query performance (#1008)
-- checksum: 45903c318bc05d968981f8c799e340692aa0ee8839c5d9e9122b6a026434f51d
+- kind: security
+- message: security: Restrict role assignment to org admins
+- checksum: 952312651d754133793b28a4aefa7633470d2f3f37f7266a0eabd302a9749697
