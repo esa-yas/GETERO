@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18001
-- when: 2024-06-12T02:18:43Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 18002
+- when: 2024-06-12T05:32:45Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add leave request approval workflow across packages
-- checksum: 3138477de30975333186dbe0a0feda2028596206a25144817eabd39eee6b3e64
+- kind: fix
+- message: Fix attendance timezone boundary
+- checksum: 6f4345a5c3a68b3522e5e1e670cb7c1bf358dbbc9dc82333c71a46017e5f5bcb
