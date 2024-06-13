@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18050
-- when: 2024-06-13T15:33:20Z
+- commit_index: 18051
+- when: 2024-06-13T16:07:34Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 1
 - kind: feat
-- message: Add milestone tracking for projects after incident review
-- checksum: b076e1c54dfd0db5a5eabaa61ded503dce3b2be6aa52c2faac27c3237f39b981
+- message: Add leave request approval workflow in API gateway
+- checksum: 249167a73e4ff0688118c9ac0002178a7ee1fe449e6b5d673df5816a16b38ce6
