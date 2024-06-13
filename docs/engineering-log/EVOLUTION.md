@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18040 / 37897
+Progress: 18041 / 37897
 
-- `2024-06-12T02:18:43Z` — **Sofia Park**: feat: Add leave request approval workflow across packages
 - `2024-06-12T05:32:45Z` — **Elena Rossi**: Fix attendance timezone boundary
 - `2024-06-12T08:18:11Z` — **Jonah Blake**: fix: Fix pipeline stage reorder off-by-one behind feature flag
 - `2024-06-12T08:33:35Z` — **Riley Brooks**: Document LMS certificate generation rules after incident review
@@ -44,3 +43,4 @@ Progress: 18040 / 37897
 - `2024-06-13T09:40:01Z` — **Theo Martin**: fix: Fix CRM search pagination total count (#1038)
 - `2024-06-13T10:17:09Z` — **Diego Alvarez**: refactor: Normalize list DTO mappers across modules
 - `2024-06-13T10:50:40Z` — **Kai Nakamura**: feat: Add notification center scaffolding
+- `2024-06-13T11:43:48Z` — **Marcus Webb**: fix: Fix course enrollment capacity race for multi-tenant path
