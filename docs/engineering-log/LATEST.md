@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18042
-- when: 2024-06-13T11:46:32Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 18043
+- when: 2024-06-13T12:37:28Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add skills taxonomy and employee skills for multi-tenant path
-- checksum: 24b71e809073ba27853095923aa812a568559351928adf2aa8fbd8e086791c33
+- kind: test
+- message: test: Expand CRM customer search unit tests
+- checksum: 874df30121fd46711343334294c496f2cfdbaa2808829b5371c9d4813c38c7f3
