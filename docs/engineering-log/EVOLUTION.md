@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18051 / 37897
+Progress: 18052 / 37897
 
-- `2024-06-12T14:50:22Z` — **Sofia Park**: feat: Add performance review cycle entities
 - `2024-06-12T15:00:41Z` — **Grace Osei**: fix: Fix CRM search pagination total count for multi-tenant path
 - `2024-06-12T15:07:17Z` — **Priya Nair**: Add project kanban move regression tests across packages
 - `2024-06-12T15:22:47Z` — **Priya Nair**: Fix soft-deleted customers appearing in search with better error codes
@@ -44,3 +43,4 @@ Progress: 18051 / 37897
 - `2024-06-13T15:26:50Z` — **Theo Martin**: fix: Fix pipeline stage reorder off-by-one after incident review
 - `2024-06-13T15:33:20Z` — **Grace Osei**: Add milestone tracking for projects after incident review
 - `2024-06-13T16:07:34Z` — **Grace Osei**: Add leave request approval workflow in API gateway
+- `2024-06-13T17:10:27Z` — **Grace Osei**: feat: Add sales pipeline and stage transitions in API gateway
