@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18053 / 37897
+Progress: 18054 / 37897
 
-- `2024-06-12T15:07:17Z` — **Priya Nair**: Add project kanban move regression tests across packages
 - `2024-06-12T15:22:47Z` — **Priya Nair**: Fix soft-deleted customers appearing in search with better error codes
 - `2024-06-12T15:49:01Z` — **Amira Hassan**: test: Add integration tests for lead conversion behind feature flag
 - `2024-06-12T17:04:26Z` — **Amira Hassan**: Add contract validation schema tests after incident review
@@ -44,3 +43,4 @@ Progress: 18053 / 37897
 - `2024-06-13T16:07:34Z` — **Grace Osei**: Add leave request approval workflow in API gateway
 - `2024-06-13T17:10:27Z` — **Grace Osei**: feat: Add sales pipeline and stage transitions in API gateway
 - `2024-06-13T17:33:10Z` — **Kai Nakamura**: Align ESLint rules across packages after incident review
+- `2024-06-13T17:58:00Z` — **Grace Osei**: Fix soft-deleted customers appearing in search for multi-tenant path

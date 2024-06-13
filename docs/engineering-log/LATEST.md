@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18053
-- when: 2024-06-13T17:33:10Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 18054
+- when: 2024-06-13T17:58:00Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: chore
-- message: Align ESLint rules across packages after incident review
-- checksum: 6b8c79878b8eb9c69d3fabd87713a851cd5ebe0836de585b5a6abc0f0efb510c
+- kind: fix
+- message: Fix soft-deleted customers appearing in search for multi-tenant path
+- checksum: ba36fbd9779b6fcc029819636d84a1507d7a6816d697b8c2f703cb148dc8a11d
