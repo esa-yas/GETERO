@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18034 / 37897
+Progress: 18035 / 37897
 
-- `2024-06-11T19:28:49Z` — **Amira Hassan**: fix: Fix soft-deleted customers appearing in search with better error codes
 - `2024-06-11T19:50:05Z` — **Elena Rossi**: Expand CRM customer search unit tests
 - `2024-06-11T20:17:17Z` — **Noah Okonkwo**: perf: Add covering indexes for task board queries
 - `2024-06-11T23:00:15Z` — **Diego Alvarez**: test: Add leave approval workflow tests for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 18034 / 37897
 - `2024-06-12T23:45:37Z` — **Leo Petrov**: security: Add signed URL pattern for file downloads
 - `2024-06-13T03:12:43Z` — **Jonah Blake**: feat: Add exam and question bank models
 - `2024-06-13T08:07:29Z` — **Theo Martin**: Document CRM pipeline stage contracts
+- `2024-06-13T08:14:07Z` — **Jonah Blake**: Fix WebSocket reconnect storm on mobile networks
