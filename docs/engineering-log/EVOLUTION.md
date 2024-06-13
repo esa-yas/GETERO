@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18032 / 37897
+Progress: 18033 / 37897
 
-- `2024-06-11T17:25:24Z` — **Priya Nair**: docs: Expand roadmap for education module epics (#9993)
 - `2024-06-11T18:20:29Z` — **Amira Hassan**: fix: Fix leave balance double-decrement in API gateway
 - `2024-06-11T19:28:49Z` — **Amira Hassan**: fix: Fix soft-deleted customers appearing in search with better error codes
 - `2024-06-11T19:50:05Z` — **Elena Rossi**: Expand CRM customer search unit tests
@@ -44,3 +43,4 @@ Progress: 18032 / 37897
 - `2024-06-12T23:14:40Z` — **Ava Chen**: Fix course enrollment capacity race for multi-tenant path
 - `2024-06-12T23:33:44Z` — **Elena Rossi**: test: Add leave approval workflow tests
 - `2024-06-12T23:45:37Z` — **Leo Petrov**: security: Add signed URL pattern for file downloads
+- `2024-06-13T03:12:43Z` — **Jonah Blake**: feat: Add exam and question bank models

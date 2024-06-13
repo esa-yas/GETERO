@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18032
-- when: 2024-06-12T23:45:37Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 18033
+- when: 2024-06-13T03:12:43Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: security
-- message: security: Add signed URL pattern for file downloads
-- checksum: af8b5be1d50737d51aa7798275b0eec8574646643c043e442f9b6cabafc8cd44
+- kind: feat
+- message: feat: Add exam and question bank models
+- checksum: fa1aab41eeff21e89e47ead8b2ed6805f440f494d83c90550c4a76765af640b5
