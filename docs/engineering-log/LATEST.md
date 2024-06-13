@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18054
-- when: 2024-06-13T17:58:00Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 18055
+- when: 2024-06-13T19:28:53Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix soft-deleted customers appearing in search for multi-tenant path
-- checksum: ba36fbd9779b6fcc029819636d84a1507d7a6816d697b8c2f703cb148dc8a11d
+- kind: refactor
+- message: Extract project permission checks shared helper
+- checksum: 17d9fb45664e72fd32066cbeb22ef123dfe8e3126a4076ee61d565405a5faaea
