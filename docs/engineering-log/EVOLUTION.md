@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18048 / 37897
+Progress: 18049 / 37897
 
-- `2024-06-12T14:12:22Z` — **Kai Nakamura**: security: Restrict role assignment to org admins
 - `2024-06-12T14:18:52Z` — **Theo Martin**: feat: Add learning path composition
 - `2024-06-12T14:37:15Z` — **Theo Martin**: chore: Update React Query defaults for stale times
 - `2024-06-12T14:50:22Z` — **Sofia Park**: feat: Add performance review cycle entities
@@ -44,3 +43,4 @@ Progress: 18048 / 37897
 - `2024-06-13T14:26:59Z` — **Amira Hassan**: feat: Add employment contract storage model after incident review
 - `2024-06-13T14:51:14Z` — **Elena Rossi**: Add leave approval workflow tests
 - `2024-06-13T15:20:48Z` — **Elena Rossi**: Expand roadmap for education module epics (#1048)
+- `2024-06-13T15:26:50Z` — **Theo Martin**: fix: Fix pipeline stage reorder off-by-one after incident review

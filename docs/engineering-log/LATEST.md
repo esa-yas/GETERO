@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18048
-- when: 2024-06-13T15:20:48Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 18049
+- when: 2024-06-13T15:26:50Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: docs
-- message: Expand roadmap for education module epics (#1048)
-- checksum: ce321a5501419c6c9ca9e441711c782bf66dc2ced6bb6a4f978e89322b511821
+- kind: fix
+- message: fix: Fix pipeline stage reorder off-by-one after incident review
+- checksum: c3558d972a47de5279f8460f2462f8fc2da95747cd8deda3708bd680400d2cab
