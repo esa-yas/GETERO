@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18045
-- when: 2024-06-13T14:23:12Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 18046
+- when: 2024-06-13T14:26:59Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix CRM search pagination total count
-- checksum: 7c6a9d7d1a6bf056b6a0ada2653e60ce7bd88cb3ef70d7c80c4ca1314562d20e
+- kind: feat
+- message: feat: Add employment contract storage model after incident review
+- checksum: 4d7a666d05c485b9ca60c54981890646b600b6b2db9c404180ea8a1382cb52f0
