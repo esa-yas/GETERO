@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18038
-- when: 2024-06-13T09:40:01Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 18039
+- when: 2024-06-13T10:17:09Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix CRM search pagination total count (#1038)
-- checksum: 71bef88feb4271ed0381b881fa216ca4bacf406fff38dd93086f827be3e1f482
+- kind: refactor
+- message: refactor: Normalize list DTO mappers across modules
+- checksum: a2c14d43a6a7081b04b9058e183a447454e0e03e82f8fad675a70657a45af51c
