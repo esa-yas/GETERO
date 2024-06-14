@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18058 / 37897
+Progress: 18059 / 37897
 
-- `2024-06-12T17:47:48Z` — **Jonah Blake**: Add instructor dashboard aggregate queries across packages
 - `2024-06-12T17:58:21Z` — **Sofia Park**: security: Validate webhook secret length requirements
 - `2024-06-12T18:46:32Z` — **Ava Chen**: Fix file upload MIME allowlist bypass in API gateway
 - `2024-06-12T19:24:10Z` — **Theo Martin**: fix: Fix pipeline stage reorder off-by-one in API gateway
@@ -44,3 +43,4 @@ Progress: 18058 / 37897
 - `2024-06-13T21:39:33Z` — **Elena Rossi**: docs: Expand roadmap for education module epics
 - `2024-06-13T21:47:38Z` — **Elena Rossi**: Add course enrollment integration coverage for multi-tenant path
 - `2024-06-13T21:49:20Z` — **Sofia Park**: test: Add course enrollment integration coverage
+- `2024-06-14T02:01:13Z` — **Theo Martin**: Add HR leave policy configuration guide with better error codes

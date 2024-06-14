@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18058
-- when: 2024-06-13T21:49:20Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 18059
+- when: 2024-06-14T02:01:13Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add course enrollment integration coverage
-- checksum: f51709a148f6e570180ba352a66e9c4d22b873f6997c6a699f2954bdeb702fee
+- kind: docs
+- message: Add HR leave policy configuration guide with better error codes
+- checksum: 8e7de3492918f6ac35a239434902ed167389b8bdba651d4442f701cbb40d58dc
