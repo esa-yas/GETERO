@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18068 / 37897
+Progress: 18069 / 37897
 
-- `2024-06-12T23:11:29Z` — **Ava Chen**: Add skills taxonomy and employee skills
 - `2024-06-12T23:14:40Z` — **Ava Chen**: Fix course enrollment capacity race for multi-tenant path
 - `2024-06-12T23:33:44Z` — **Elena Rossi**: test: Add leave approval workflow tests
 - `2024-06-12T23:45:37Z` — **Leo Petrov**: security: Add signed URL pattern for file downloads
@@ -44,3 +43,4 @@ Progress: 18068 / 37897
 - `2024-06-14T08:43:18Z` — **Marcus Webb**: security: Restrict role assignment to org admins
 - `2024-06-14T09:31:55Z` — **Riley Brooks**: refactor: Extract project permission checks shared helper with better error codes
 - `2024-06-14T09:54:26Z` — **Kai Nakamura**: chore: Bump Fastify and security-related plugins
+- `2024-06-14T10:03:30Z` — **Leo Petrov**: feat: Add sales pipeline and stage transitions
