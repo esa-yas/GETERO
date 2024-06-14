@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18067
-- when: 2024-06-14T09:31:55Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 18068
+- when: 2024-06-14T09:54:26Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Extract project permission checks shared helper with better error codes
-- checksum: f4809a900c24a63d96bc38ddf74df0fb2b27f4c36dcb86391f4f3a577dde0670
+- kind: chore
+- message: chore: Bump Fastify and security-related plugins
+- checksum: e616de16d0f58ed866aa9548b017c5f34b0ec24cc1ffc3e4f8dfa4b2420ad03a
