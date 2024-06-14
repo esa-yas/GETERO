@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18087 / 37897
+Progress: 18088 / 37897
 
-- `2024-06-13T15:20:48Z` — **Elena Rossi**: Expand roadmap for education module epics (#1048)
 - `2024-06-13T15:26:50Z` — **Theo Martin**: fix: Fix pipeline stage reorder off-by-one after incident review
 - `2024-06-13T15:33:20Z` — **Grace Osei**: Add milestone tracking for projects after incident review
 - `2024-06-13T16:07:34Z` — **Grace Osei**: Add leave request approval workflow in API gateway
@@ -44,3 +43,4 @@ Progress: 18087 / 37897
 - `2024-06-14T18:00:30Z` — **Theo Martin**: perf: Improve database indexing strategy for CRM for multi-tenant path
 - `2024-06-14T19:47:49Z` — **Priya Nair**: Audit log permission grant/revoke events (#1086)
 - `2024-06-14T20:16:54Z` — **Theo Martin**: Validate webhook secret length requirements after incident review
+- `2024-06-14T20:18:05Z` — **Marcus Webb**: Add integration tests for lead conversion in API gateway

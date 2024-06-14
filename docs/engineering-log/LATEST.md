@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18087
-- when: 2024-06-14T20:16:54Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 18088
+- when: 2024-06-14T20:18:05Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: security
-- message: Validate webhook secret length requirements after incident review
-- checksum: 84c8abea477db35eb5b5273390ad1c4e10bf7dbc2649909e1a245e38050614c5
+- kind: test
+- message: Add integration tests for lead conversion in API gateway
+- checksum: 8158901830e988848350e9d6b9415029b43d0e98d0ac6be637bd7b2861b84130
