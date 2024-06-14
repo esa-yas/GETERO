@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18080 / 37897
+Progress: 18081 / 37897
 
-- `2024-06-13T11:43:48Z` — **Marcus Webb**: fix: Fix course enrollment capacity race for multi-tenant path
 - `2024-06-13T11:46:32Z` — **Kai Nakamura**: feat: Add skills taxonomy and employee skills for multi-tenant path
 - `2024-06-13T12:37:28Z` — **Sofia Park**: test: Expand CRM customer search unit tests
 - `2024-06-13T13:04:38Z` — **Noah Okonkwo**: Fix attendance timezone boundary
@@ -44,3 +43,4 @@ Progress: 18080 / 37897
 - `2024-06-14T15:07:23Z` — **Grace Osei**: test: Add contract validation schema tests across packages
 - `2024-06-14T15:16:55Z` — **Priya Nair**: Add attendance clock-in/out endpoints for multi-tenant path
 - `2024-06-14T15:45:29Z` — **Priya Nair**: perf: Improve database indexing strategy for CRM after incident review
+- `2024-06-14T15:50:31Z` — **Elena Rossi**: feat: Add task comments and mentions with better error codes
