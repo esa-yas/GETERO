@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18064
-- when: 2024-06-14T07:21:19Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 18065
+- when: 2024-06-14T08:26:06Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix file upload MIME allowlist bypass
-- checksum: 72a4d3ffb1e410917b045f2a8edbd143d6caddd81862ddce9418dc23743f7ff8
+- kind: security
+- message: Restrict role assignment to org admins
+- checksum: 3ae1d2da73b78617bf280d41964ceac851bff267121ce007f94814f182f76297
