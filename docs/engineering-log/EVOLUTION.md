@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18063 / 37897
+Progress: 18064 / 37897
 
-- `2024-06-12T20:09:48Z` — **Kai Nakamura**: feat: Add task comments and mentions (#1024)
 - `2024-06-12T20:43:18Z` — **Ava Chen**: Fix attendance timezone boundary across packages
 - `2024-06-12T20:57:54Z` — **Ava Chen**: feat: Add opportunity amount forecasting fields for multi-tenant path
 - `2024-06-12T22:31:33Z` — **Elena Rossi**: feat: Add certificate issuance records
@@ -44,3 +43,4 @@ Progress: 18063 / 37897
 - `2024-06-14T03:14:24Z` — **Hannah Lind**: perf: Improve database indexing strategy for CRM (#1061)
 - `2024-06-14T03:29:15Z` — **Ava Chen**: fix: Fix attendance timezone boundary (#1062)
 - `2024-06-14T05:39:20Z` — **Theo Martin**: feat: Add exam and question bank models in API gateway
+- `2024-06-14T07:21:19Z` — **Sofia Park**: Fix file upload MIME allowlist bypass
