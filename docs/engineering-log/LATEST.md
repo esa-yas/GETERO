@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18081
-- when: 2024-06-14T15:50:31Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 18082
+- when: 2024-06-14T15:58:01Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add task comments and mentions with better error codes
-- checksum: 4c941911e976c7a9102689553d51e0f19ddcc30b7bc44b5b4bb03a735778cd8a
+- kind: refactor
+- message: Refactor CRM repositories for tenant scoping (#1082)
+- checksum: 977dd37e69a82e33983e8fe69f25219cbe7957c40205045806893d7e32b46ac3
