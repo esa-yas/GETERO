@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18071
-- when: 2024-06-14T10:48:00Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 18072
+- when: 2024-06-14T11:25:51Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: chore
-- message: Update React Query defaults for stale times for multi-tenant path
-- checksum: a3ba0ca40ca4d246962fd4264e40940a0b6ee20e8b0c3870997e53f11668c3bd
+- kind: security
+- message: security: Add signed URL pattern for file downloads
+- checksum: 43197e59b1b9e4d7486434f3a6f34d84c4d45d7fb59f83fb666fdc5aff8136c2
