@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18082
-- when: 2024-06-14T15:58:01Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 18083
+- when: 2024-06-14T16:56:10Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: refactor
-- message: Refactor CRM repositories for tenant scoping (#1082)
-- checksum: 977dd37e69a82e33983e8fe69f25219cbe7957c40205045806893d7e32b46ac3
+- kind: chore
+- message: Upgrade Prisma and regenerate client (#1083)
+- checksum: 2c76b4f86108c2caaa060568f9b4127e837b384734444d558725d9ddb417aefb
