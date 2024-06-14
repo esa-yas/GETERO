@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18059
-- when: 2024-06-14T02:01:13Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 18060
+- when: 2024-06-14T02:06:22Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: docs
-- message: Add HR leave policy configuration guide with better error codes
-- checksum: 8e7de3492918f6ac35a239434902ed167389b8bdba651d4442f701cbb40d58dc
+- kind: feat
+- message: Add sprint planning entities
+- checksum: 4e6edd25f3a40f28efee14b9165023dabb3b1ca69163f142e37d62a059de0c5a
