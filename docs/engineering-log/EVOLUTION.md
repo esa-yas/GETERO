@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18074 / 37897
+Progress: 18075 / 37897
 
-- `2024-06-13T08:14:07Z` — **Jonah Blake**: Fix WebSocket reconnect storm on mobile networks
 - `2024-06-13T08:29:21Z` — **Riley Brooks**: Add time entry logging API
 - `2024-06-13T08:30:47Z` — **Noah Okonkwo**: feat: Add API key management for integrations
 - `2024-06-13T09:40:01Z` — **Theo Martin**: fix: Fix CRM search pagination total count (#1038)
@@ -44,3 +43,4 @@ Progress: 18074 / 37897
 - `2024-06-14T11:25:51Z` — **Riley Brooks**: security: Add signed URL pattern for file downloads
 - `2024-06-14T11:58:40Z` — **Theo Martin**: feat: Add Kanban column configuration per project
 - `2024-06-14T12:03:25Z` — **Priya Nair**: Add sales pipeline and stage transitions after incident review
+- `2024-06-14T12:10:52Z` — **Priya Nair**: Add project kanban move regression tests in API gateway
