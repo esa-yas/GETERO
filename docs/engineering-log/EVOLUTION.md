@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18092 / 37897
+Progress: 18093 / 37897
 
-- `2024-06-13T17:33:10Z` — **Kai Nakamura**: Align ESLint rules across packages after incident review
 - `2024-06-13T17:58:00Z` — **Grace Osei**: Fix soft-deleted customers appearing in search for multi-tenant path
 - `2024-06-13T19:28:53Z` — **Elena Rossi**: Extract project permission checks shared helper
 - `2024-06-13T21:39:33Z` — **Elena Rossi**: docs: Expand roadmap for education module epics
@@ -44,3 +43,4 @@ Progress: 18092 / 37897
 - `2024-06-14T22:01:02Z` — **Ava Chen**: Expand CRM customer search unit tests
 - `2024-06-15T07:05:51Z` — **Jonah Blake**: fix: Fix pipeline stage reorder off-by-one in API gateway
 - `2024-06-15T07:06:12Z` — **Theo Martin**: Simplify LMS progress calculation pipeline across packages
+- `2024-06-15T07:41:01Z` — **Ava Chen**: feat: Add file attachment metadata model across packages

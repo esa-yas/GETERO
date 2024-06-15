@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18092
-- when: 2024-06-15T07:06:12Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 18093
+- when: 2024-06-15T07:41:01Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: refactor
-- message: Simplify LMS progress calculation pipeline across packages
-- checksum: a7ee5b9b47a098bccc93623a88f2152b9538fc932f4565bee1c6fbdd2c6f6964
+- kind: feat
+- message: feat: Add file attachment metadata model across packages
+- checksum: 3e505b8e761c45fd3ea8bb4f60f6839657c0a677b2484c5211e2ea596f2b490b
