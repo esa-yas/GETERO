@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18091
-- when: 2024-06-15T07:05:51Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 18092
+- when: 2024-06-15T07:06:12Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix pipeline stage reorder off-by-one in API gateway
-- checksum: dc47b0c0f181b86323137408327c7c4eea76b58e16dab85ff1ce422597c79041
+- kind: refactor
+- message: Simplify LMS progress calculation pipeline across packages
+- checksum: a7ee5b9b47a098bccc93623a88f2152b9538fc932f4565bee1c6fbdd2c6f6964
