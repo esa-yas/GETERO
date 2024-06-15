@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18099 / 37897
+Progress: 18100 / 37897
 
-- `2024-06-14T02:06:22Z` — **Kai Nakamura**: Add sprint planning entities
 - `2024-06-14T03:14:24Z` — **Hannah Lind**: perf: Improve database indexing strategy for CRM (#1061)
 - `2024-06-14T03:29:15Z` — **Ava Chen**: fix: Fix attendance timezone boundary (#1062)
 - `2024-06-14T05:39:20Z` — **Theo Martin**: feat: Add exam and question bank models in API gateway
@@ -44,3 +43,4 @@ Progress: 18099 / 37897
 - `2024-06-15T11:10:26Z` — **Riley Brooks**: fix: Fix pipeline stage reorder off-by-one in API gateway
 - `2024-06-15T12:38:02Z` — **Ava Chen**: perf: Batch notification inserts for burst events behind feature flag
 - `2024-06-15T13:45:40Z` — **Priya Nair**: Optimize customer search query performance in API gateway
+- `2024-06-15T19:11:54Z` — **Kai Nakamura**: fix: Fix soft-deleted customers appearing in search across packages
