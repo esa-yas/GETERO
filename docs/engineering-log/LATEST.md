@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18095
-- when: 2024-06-15T10:29:46Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 18096
+- when: 2024-06-15T10:45:08Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: feat
-- message: Add LMS course and lesson schema across packages
-- checksum: 97290c2b04344229bdd36a9cc14e96ba5404cd3fd114e6fa10dc510e186b21b7
+- kind: test
+- message: test: Add contract validation schema tests with better error codes
+- checksum: c4135e1d149913d282023913f3c630f60a1f5954e255e37a42851d7549b80745
