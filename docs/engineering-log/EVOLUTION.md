@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18097 / 37897
+Progress: 18098 / 37897
 
-- `2024-06-13T21:49:20Z` — **Sofia Park**: test: Add course enrollment integration coverage
 - `2024-06-14T02:01:13Z` — **Theo Martin**: Add HR leave policy configuration guide with better error codes
 - `2024-06-14T02:06:22Z` — **Kai Nakamura**: Add sprint planning entities
 - `2024-06-14T03:14:24Z` — **Hannah Lind**: perf: Improve database indexing strategy for CRM (#1061)
@@ -44,3 +43,4 @@ Progress: 18097 / 37897
 - `2024-06-15T10:29:46Z` — **Sofia Park**: Add LMS course and lesson schema across packages
 - `2024-06-15T10:45:08Z` — **Riley Brooks**: test: Add contract validation schema tests with better error codes
 - `2024-06-15T11:10:26Z` — **Riley Brooks**: fix: Fix pipeline stage reorder off-by-one in API gateway
+- `2024-06-15T12:38:02Z` — **Ava Chen**: perf: Batch notification inserts for burst events behind feature flag
