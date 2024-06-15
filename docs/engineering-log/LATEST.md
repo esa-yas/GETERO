@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18098
-- when: 2024-06-15T12:38:02Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 18099
+- when: 2024-06-15T13:45:40Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
 - kind: perf
-- message: perf: Batch notification inserts for burst events behind feature flag
-- checksum: 164dd381f0950d0d13526f0b0d7c59d2aae62b582bccbb6d8d461650dcfac8cb
+- message: Optimize customer search query performance in API gateway
+- checksum: 2628dc5633be15d6c26872936378089cabd9cf80e6ff2a4511d39ce32c24dd07
