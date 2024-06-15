@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18093 / 37897
+Progress: 18094 / 37897
 
-- `2024-06-13T17:58:00Z` — **Grace Osei**: Fix soft-deleted customers appearing in search for multi-tenant path
 - `2024-06-13T19:28:53Z` — **Elena Rossi**: Extract project permission checks shared helper
 - `2024-06-13T21:39:33Z` — **Elena Rossi**: docs: Expand roadmap for education module epics
 - `2024-06-13T21:47:38Z` — **Elena Rossi**: Add course enrollment integration coverage for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 18093 / 37897
 - `2024-06-15T07:05:51Z` — **Jonah Blake**: fix: Fix pipeline stage reorder off-by-one in API gateway
 - `2024-06-15T07:06:12Z` — **Theo Martin**: Simplify LMS progress calculation pipeline across packages
 - `2024-06-15T07:41:01Z` — **Ava Chen**: feat: Add file attachment metadata model across packages
+- `2024-06-15T10:10:25Z` — **Hannah Lind**: Add covering indexes for task board queries in API gateway
