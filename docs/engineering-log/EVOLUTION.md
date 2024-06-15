@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18090 / 37897
+Progress: 18091 / 37897
 
-- `2024-06-13T16:07:34Z` — **Grace Osei**: Add leave request approval workflow in API gateway
 - `2024-06-13T17:10:27Z` — **Grace Osei**: feat: Add sales pipeline and stage transitions in API gateway
 - `2024-06-13T17:33:10Z` — **Kai Nakamura**: Align ESLint rules across packages after incident review
 - `2024-06-13T17:58:00Z` — **Grace Osei**: Fix soft-deleted customers appearing in search for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 18090 / 37897
 - `2024-06-14T20:18:05Z` — **Marcus Webb**: Add integration tests for lead conversion in API gateway
 - `2024-06-14T20:27:48Z` — **Marcus Webb**: refactor: Normalize list DTO mappers across modules with better error codes
 - `2024-06-14T22:01:02Z` — **Ava Chen**: Expand CRM customer search unit tests
+- `2024-06-15T07:05:51Z` — **Jonah Blake**: fix: Fix pipeline stage reorder off-by-one in API gateway
