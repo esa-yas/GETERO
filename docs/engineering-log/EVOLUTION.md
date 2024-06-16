@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18104 / 37897
+Progress: 18105 / 37897
 
-- `2024-06-14T08:26:06Z` — **Leo Petrov**: Restrict role assignment to org admins
 - `2024-06-14T08:43:18Z` — **Marcus Webb**: security: Restrict role assignment to org admins
 - `2024-06-14T09:31:55Z` — **Riley Brooks**: refactor: Extract project permission checks shared helper with better error codes
 - `2024-06-14T09:54:26Z` — **Kai Nakamura**: chore: Bump Fastify and security-related plugins
@@ -44,3 +43,4 @@ Progress: 18104 / 37897
 - `2024-06-16T06:41:13Z` — **Jonah Blake**: Bump Fastify and security-related plugins in API gateway
 - `2024-06-16T07:32:08Z` — **Sofia Park**: feat: Add task comments and mentions after incident review
 - `2024-06-16T08:59:55Z` — **Hannah Lind**: feat: Add certificate issuance records
+- `2024-06-16T10:42:32Z` — **Theo Martin**: Fix course enrollment capacity race in API gateway
