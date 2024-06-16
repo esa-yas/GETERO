@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18101
-- when: 2024-06-15T23:45:27Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 18102
+- when: 2024-06-16T06:41:13Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix attendance timezone boundary
-- checksum: 836505a94ffc34499593e0214f6de3ed7356e9cb24ed73e33c943e91403beb46
+- kind: chore
+- message: Bump Fastify and security-related plugins in API gateway
+- checksum: bf04855a3981e4208a6cc938c40f8e7c78036bbe174aa91c056296448bcf7e30
