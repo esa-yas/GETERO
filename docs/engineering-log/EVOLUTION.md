@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18108 / 37897
+Progress: 18109 / 37897
 
-- `2024-06-14T10:03:30Z` — **Leo Petrov**: feat: Add sales pipeline and stage transitions
 - `2024-06-14T10:24:18Z` — **Riley Brooks**: Add learning path composition with better error codes
 - `2024-06-14T10:48:00Z` — **Sofia Park**: Update React Query defaults for stale times for multi-tenant path
 - `2024-06-14T11:25:51Z` — **Riley Brooks**: security: Add signed URL pattern for file downloads
@@ -44,3 +43,4 @@ Progress: 18108 / 37897
 - `2024-06-16T11:27:22Z` — **Hannah Lind**: feat: Add employment contract storage model
 - `2024-06-16T13:32:32Z` — **Theo Martin**: Add leave approval workflow tests
 - `2024-06-16T20:21:25Z` — **Elena Rossi**: Expand roadmap for education module epics with better error codes
+- `2024-06-16T20:26:33Z` — **Marcus Webb**: chore: Refresh seed data for demo organization with better error codes
