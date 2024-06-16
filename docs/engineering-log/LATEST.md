@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18106
-- when: 2024-06-16T11:27:22Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 18107
+- when: 2024-06-16T13:32:32Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add employment contract storage model
-- checksum: 3d7dddf7d8a72dce25467cd5e6c651946903be543bc86acfcf13d1e0ab402650
+- kind: test
+- message: Add leave approval workflow tests
+- checksum: a5062694bfd2e9727006a8df733334ef1a6288fed24fe65118da4dbdc776354f

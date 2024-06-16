@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18106 / 37897
+Progress: 18107 / 37897
 
-- `2024-06-14T09:31:55Z` — **Riley Brooks**: refactor: Extract project permission checks shared helper with better error codes
 - `2024-06-14T09:54:26Z` — **Kai Nakamura**: chore: Bump Fastify and security-related plugins
 - `2024-06-14T10:03:30Z` — **Leo Petrov**: feat: Add sales pipeline and stage transitions
 - `2024-06-14T10:24:18Z` — **Riley Brooks**: Add learning path composition with better error codes
@@ -44,3 +43,4 @@ Progress: 18106 / 37897
 - `2024-06-16T08:59:55Z` — **Hannah Lind**: feat: Add certificate issuance records
 - `2024-06-16T10:42:32Z` — **Theo Martin**: Fix course enrollment capacity race in API gateway
 - `2024-06-16T11:27:22Z` — **Hannah Lind**: feat: Add employment contract storage model
+- `2024-06-16T13:32:32Z` — **Theo Martin**: Add leave approval workflow tests
