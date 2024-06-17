@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18114 / 37897
+Progress: 18115 / 37897
 
-- `2024-06-14T12:10:52Z` — **Priya Nair**: Add project kanban move regression tests in API gateway
 - `2024-06-14T12:57:54Z` — **Riley Brooks**: feat: Add customer communication history notes
 - `2024-06-14T14:54:15Z` — **Ava Chen**: Fix race condition in notification queue with better error codes
 - `2024-06-14T15:07:23Z` — **Grace Osei**: test: Add contract validation schema tests across packages
@@ -44,3 +43,4 @@ Progress: 18114 / 37897
 - `2024-06-17T07:30:17Z` — **Theo Martin**: Add exam and question bank models
 - `2024-06-17T09:16:57Z` — **Riley Brooks**: Refactor CRM repositories for tenant scoping (#1113)
 - `2024-06-17T10:29:49Z` — **Marcus Webb**: security: Audit log permission grant/revoke events behind feature flag
+- `2024-06-17T10:30:53Z` — **Marcus Webb**: feat: Add attendance clock-in/out endpoints in API gateway
