@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18130
-- when: 2024-06-17T19:25:51Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 18131
+- when: 2024-06-17T19:28:03Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Upgrade Prisma and regenerate client for multi-tenant path
-- checksum: cf22e41cdd4d1bbf7b687d9e8223a47f0089014827c7e3bbe5653199a5ca2f1c
+- kind: docs
+- message: Update API docs for project time entries
+- checksum: 048bfab7be44ce9eb271e07cb7eed464aef3eaa7cf5f1a5c9d961f1eaa01fc2c
