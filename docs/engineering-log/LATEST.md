@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18131
-- when: 2024-06-17T19:28:03Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 18132
+- when: 2024-06-17T20:15:50Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: docs
-- message: Update API docs for project time entries
-- checksum: 048bfab7be44ce9eb271e07cb7eed464aef3eaa7cf5f1a5c9d961f1eaa01fc2c
+- kind: chore
+- message: Bump Fastify and security-related plugins in API gateway
+- checksum: ce0e1b9be63542842a48e1fe49baf84b33bbe2f4794cd018672d60e48f1773ba
