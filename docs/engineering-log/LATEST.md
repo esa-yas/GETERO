@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18117
-- when: 2024-06-17T10:45:13Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 18118
+- when: 2024-06-17T10:54:53Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add sprint planning entities behind feature flag
-- checksum: 738be8bcb3bc6192460dc8c759a5385cc00d1fb5459e98c598bc2168fb0cc230
+- message: feat: Add lead capture and qualification workflow (#1118)
+- checksum: bc770669ac1bf0faf5e8b1583ef422bed2a5d3922927abbe0e2d26e13a18dbaa
