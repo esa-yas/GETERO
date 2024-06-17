@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18121 / 37897
+Progress: 18122 / 37897
 
-- `2024-06-14T15:58:01Z` — **Leo Petrov**: Refactor CRM repositories for tenant scoping (#1082)
 - `2024-06-14T16:56:10Z` — **Diego Alvarez**: Upgrade Prisma and regenerate client (#1083)
 - `2024-06-14T17:00:55Z` — **Theo Martin**: chore: Bump Fastify and security-related plugins for multi-tenant path
 - `2024-06-14T18:00:30Z` — **Theo Martin**: perf: Improve database indexing strategy for CRM for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 18121 / 37897
 - `2024-06-17T11:16:34Z` — **Ava Chen**: feat: Add milestone tracking for projects for multi-tenant path
 - `2024-06-17T12:05:40Z` — **Amira Hassan**: feat: Add employee profile linked to users
 - `2024-06-17T14:11:42Z` — **Amira Hassan**: feat: Add employment contract storage model across packages
+- `2024-06-17T14:23:43Z` — **Amira Hassan**: chore: Update React Query defaults for stale times
