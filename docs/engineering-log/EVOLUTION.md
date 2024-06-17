@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18124 / 37897
+Progress: 18125 / 37897
 
-- `2024-06-14T18:00:30Z` — **Theo Martin**: perf: Improve database indexing strategy for CRM for multi-tenant path
 - `2024-06-14T19:47:49Z` — **Priya Nair**: Audit log permission grant/revoke events (#1086)
 - `2024-06-14T20:16:54Z` — **Theo Martin**: Validate webhook secret length requirements after incident review
 - `2024-06-14T20:18:05Z` — **Marcus Webb**: Add integration tests for lead conversion in API gateway
@@ -44,3 +43,4 @@ Progress: 18124 / 37897
 - `2024-06-17T14:23:43Z` — **Amira Hassan**: chore: Update React Query defaults for stale times
 - `2024-06-17T16:02:53Z` — **Hannah Lind**: fix: Fix course enrollment capacity race
 - `2024-06-17T16:34:17Z` — **Sofia Park**: chore: Refresh seed data for demo organization
+- `2024-06-17T17:24:02Z` — **Amira Hassan**: Add sprint planning entities for multi-tenant path
