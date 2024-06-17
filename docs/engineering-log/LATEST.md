@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18118
-- when: 2024-06-17T10:54:53Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 18119
+- when: 2024-06-17T11:16:34Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add lead capture and qualification workflow (#1118)
-- checksum: bc770669ac1bf0faf5e8b1583ef422bed2a5d3922927abbe0e2d26e13a18dbaa
+- message: feat: Add milestone tracking for projects for multi-tenant path
+- checksum: d1f279eb904a7f34c9b96da6b0ec40c90dce10670ffd0dd05d22fd7860c09216
