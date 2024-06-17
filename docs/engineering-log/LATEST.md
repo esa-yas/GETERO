@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18127
-- when: 2024-06-17T18:42:59Z
+- commit_index: 18128
+- when: 2024-06-17T19:00:14Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: feat
-- message: Add LMS course and lesson schema
-- checksum: 7c35ce78c8a09258a5937caa69cd70b7e81a56d38bbc4fe1b3f547a2e29173db
+- kind: security
+- message: security: Enforce tenant isolation on CRM list endpoints in API gateway
+- checksum: 4a7092fbaf1e51b77e517e21a1ab90ca4f43222a114524c67a43276aeb6b86ad
