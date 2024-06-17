@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18112 / 37897
+Progress: 18113 / 37897
 
-- `2024-06-14T11:58:40Z` — **Theo Martin**: feat: Add Kanban column configuration per project
 - `2024-06-14T12:03:25Z` — **Priya Nair**: Add sales pipeline and stage transitions after incident review
 - `2024-06-14T12:10:52Z` — **Priya Nair**: Add project kanban move regression tests in API gateway
 - `2024-06-14T12:57:54Z` — **Riley Brooks**: feat: Add customer communication history notes
@@ -44,3 +43,4 @@ Progress: 18112 / 37897
 - `2024-06-16T20:28:59Z` — **Marcus Webb**: Reorganize Fastify plugin registration order (#1110)
 - `2024-06-17T05:22:19Z` — **Theo Martin**: feat: Add milestone tracking for projects
 - `2024-06-17T07:30:17Z` — **Theo Martin**: Add exam and question bank models
+- `2024-06-17T09:16:57Z` — **Riley Brooks**: Refactor CRM repositories for tenant scoping (#1113)
