@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18120
-- when: 2024-06-17T12:05:40Z
+- commit_index: 18121
+- when: 2024-06-17T14:11:42Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add employee profile linked to users
-- checksum: 0be92a8b073c9ec0013add8d50ad86f668c9a9a5ec40f1f4faa03f12fcefbe25
+- message: feat: Add employment contract storage model across packages
+- checksum: 21375f94562d9eefb454df9394539762ff9c64567f2692e03ee422e137e34181
