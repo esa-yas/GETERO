@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18125 / 37897
+Progress: 18126 / 37897
 
-- `2024-06-14T19:47:49Z` — **Priya Nair**: Audit log permission grant/revoke events (#1086)
 - `2024-06-14T20:16:54Z` — **Theo Martin**: Validate webhook secret length requirements after incident review
 - `2024-06-14T20:18:05Z` — **Marcus Webb**: Add integration tests for lead conversion in API gateway
 - `2024-06-14T20:27:48Z` — **Marcus Webb**: refactor: Normalize list DTO mappers across modules with better error codes
@@ -44,3 +43,4 @@ Progress: 18125 / 37897
 - `2024-06-17T16:02:53Z` — **Hannah Lind**: fix: Fix course enrollment capacity race
 - `2024-06-17T16:34:17Z` — **Sofia Park**: chore: Refresh seed data for demo organization
 - `2024-06-17T17:24:02Z` — **Amira Hassan**: Add sprint planning entities for multi-tenant path
+- `2024-06-17T17:34:24Z` — **Theo Martin**: fix: Fix pipeline stage reorder off-by-one for multi-tenant path
