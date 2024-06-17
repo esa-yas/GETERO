@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18113
-- when: 2024-06-17T09:16:57Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 18114
+- when: 2024-06-17T10:29:49Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: refactor
-- message: Refactor CRM repositories for tenant scoping (#1113)
-- checksum: ec75d596d8ba4abaf142a0fb61f3ad668ca43b414201123e8db1c39a2ea97871
+- kind: security
+- message: security: Audit log permission grant/revoke events behind feature flag
+- checksum: f7aa583d28c09497ec9bac3c69feea761f96b61b03f320c830f2be1850106d21
