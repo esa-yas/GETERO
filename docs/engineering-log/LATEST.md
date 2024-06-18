@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18135
-- when: 2024-06-18T01:13:34Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 18136
+- when: 2024-06-18T02:06:10Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Simplify LMS progress calculation pipeline (#1135)
-- checksum: a00bac930388d0fe172013388510b810eb814f0c7f01982c87a21a6d903e2aec
+- kind: test
+- message: test: Add leave approval workflow tests after incident review
+- checksum: d48270055bc3dbf859cdf2fcda45972dcd56f18c02d54efe6e1a7e21bc1f79b5
