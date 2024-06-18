@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18138
-- when: 2024-06-18T04:54:47Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 18139
+- when: 2024-06-18T05:02:13Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Document LMS certificate generation rules
-- checksum: 6bcbfb07dd4f99b0dfec6a2d84c049983adc966c0bd5c2bb3bee8d6886b2fa50
+- kind: feat
+- message: feat: Add CRM customer profile model across packages
+- checksum: 615a8b37a8671ca62b6dadb922c3a7003a0f80c1de17f35a77a15a39ad98112e
