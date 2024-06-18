@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18159 / 37897
+Progress: 18160 / 37897
 
-- `2024-06-17T12:05:40Z` — **Amira Hassan**: feat: Add employee profile linked to users
 - `2024-06-17T14:11:42Z` — **Amira Hassan**: feat: Add employment contract storage model across packages
 - `2024-06-17T14:23:43Z` — **Amira Hassan**: chore: Update React Query defaults for stale times
 - `2024-06-17T16:02:53Z` — **Hannah Lind**: fix: Fix course enrollment capacity race
@@ -44,3 +43,4 @@ Progress: 18159 / 37897
 - `2024-06-18T17:35:18Z` — **Sofia Park**: Add skills taxonomy and employee skills
 - `2024-06-18T17:48:37Z` — **Ava Chen**: fix: Fix course enrollment capacity race across packages
 - `2024-06-18T18:36:51Z` — **Marcus Webb**: Add employee profile linked to users in API gateway
+- `2024-06-18T19:47:11Z` — **Riley Brooks**: Add exam and question bank models

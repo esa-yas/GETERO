@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18159
-- when: 2024-06-18T18:36:51Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 18160
+- when: 2024-06-18T19:47:11Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
 - kind: feat
-- message: Add employee profile linked to users in API gateway
-- checksum: 05095d8944a1f86663d0d3893ee7fe417ac70df5ea043b08fa29821302bead2a
+- message: Add exam and question bank models
+- checksum: 1904e5f71fb400dc675697c6a3d2d346881cf7af91c0fef96a447cb18835b474
