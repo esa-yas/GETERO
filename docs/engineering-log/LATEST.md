@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18153
-- when: 2024-06-18T16:16:15Z
+- commit_index: 18154
+- when: 2024-06-18T16:42:43Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: test
-- message: Add contract validation schema tests for multi-tenant path
-- checksum: 0bbbfb79014cdab2209f1dd6be30e7f71da74f6fc444c4fb670752e8d77b1a7b
+- kind: security
+- message: security: Enforce tenant isolation on CRM list endpoints across packages
+- checksum: f1e9b9a23d9a4d45c49b37a5da03aee281dd2c4d067e36f28003ad9530a377e5
