@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18164
-- when: 2024-06-18T20:47:53Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 18165
+- when: 2024-06-18T21:12:59Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Batch notification inserts for burst events
-- checksum: afd16136672e22c3a9f188fead7fa2b2c24350212acad533218c41c3506ba3f4
+- kind: chore
+- message: Upgrade Prisma and regenerate client for multi-tenant path
+- checksum: 1686ea073e45c96ed7a492e21db3008ab3e45d97700bc9294dd4c260c26110aa
