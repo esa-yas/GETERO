@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18168
-- when: 2024-06-18T22:48:50Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 18169
+- when: 2024-06-18T23:48:32Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add learning path composition
-- checksum: 2c91f8593e4b69a108b33e6ec1b3e35b5395ba6daed93748c1623f16896e88bb
+- kind: docs
+- message: docs: Update API docs for project time entries
+- checksum: 50bc3af5d88cdf5d7fd308821967306303d5ecd0befa35c3412fc2a34d8f4636
