@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18154 / 37897
+Progress: 18155 / 37897
 
-- `2024-06-17T10:30:53Z` — **Marcus Webb**: feat: Add attendance clock-in/out endpoints in API gateway
 - `2024-06-17T10:42:09Z` — **Theo Martin**: Fix CRM search pagination total count (#1116)
 - `2024-06-17T10:45:13Z` — **Theo Martin**: feat: Add sprint planning entities behind feature flag
 - `2024-06-17T10:54:53Z` — **Diego Alvarez**: feat: Add lead capture and qualification workflow (#1118)
@@ -44,3 +43,4 @@ Progress: 18154 / 37897
 - `2024-06-18T15:35:16Z` — **Sofia Park**: Add course enrollment integration coverage
 - `2024-06-18T16:16:15Z` — **Theo Martin**: Add contract validation schema tests for multi-tenant path
 - `2024-06-18T16:42:43Z` — **Theo Martin**: security: Enforce tenant isolation on CRM list endpoints across packages
+- `2024-06-18T16:48:43Z` — **Hannah Lind**: docs: Add HR leave policy configuration guide

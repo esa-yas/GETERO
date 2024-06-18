@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18154
-- when: 2024-06-18T16:42:43Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 18155
+- when: 2024-06-18T16:48:43Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: security
-- message: security: Enforce tenant isolation on CRM list endpoints across packages
-- checksum: f1e9b9a23d9a4d45c49b37a5da03aee281dd2c4d067e36f28003ad9530a377e5
+- kind: docs
+- message: docs: Add HR leave policy configuration guide
+- checksum: f603da7af21b0f23cc1596ad74907949690e5d69c950b2c8a3e4f7daf0be4c4e
