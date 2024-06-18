@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18139 / 37897
+Progress: 18140 / 37897
 
-- `2024-06-15T19:11:54Z` — **Kai Nakamura**: fix: Fix soft-deleted customers appearing in search across packages
 - `2024-06-15T23:45:27Z` — **Kai Nakamura**: fix: Fix attendance timezone boundary
 - `2024-06-16T06:41:13Z` — **Jonah Blake**: Bump Fastify and security-related plugins in API gateway
 - `2024-06-16T07:32:08Z` — **Sofia Park**: feat: Add task comments and mentions after incident review
@@ -44,3 +43,4 @@ Progress: 18139 / 37897
 - `2024-06-18T02:34:54Z` — **Elena Rossi**: Add certificate issuance records
 - `2024-06-18T04:54:47Z` — **Amira Hassan**: docs: Document LMS certificate generation rules
 - `2024-06-18T05:02:13Z` — **Ava Chen**: feat: Add CRM customer profile model across packages
+- `2024-06-18T05:11:48Z` — **Grace Osei**: test: Expand CRM customer search unit tests after incident review
