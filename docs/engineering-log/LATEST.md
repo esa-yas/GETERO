@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18133
-- when: 2024-06-17T23:35:15Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 18134
+- when: 2024-06-18T00:50:03Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: perf
-- message: Optimize customer search query performance across packages
-- checksum: 1e433510ea7808479ec5be0d75b17cc39fd8e7de3256a1e088355b792fa6a3c2
+- kind: fix
+- message: Fix soft-deleted customers appearing in search across packages
+- checksum: d9d6e14417fc0961183edeae9c3f52dce5b8b56cd89e8aa6615885d9cb3a9745

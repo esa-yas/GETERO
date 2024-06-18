@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18133 / 37897
+Progress: 18134 / 37897
 
-- `2024-06-15T10:10:25Z` — **Hannah Lind**: Add covering indexes for task board queries in API gateway
 - `2024-06-15T10:29:46Z` — **Sofia Park**: Add LMS course and lesson schema across packages
 - `2024-06-15T10:45:08Z` — **Riley Brooks**: test: Add contract validation schema tests with better error codes
 - `2024-06-15T11:10:26Z` — **Riley Brooks**: fix: Fix pipeline stage reorder off-by-one in API gateway
@@ -44,3 +43,4 @@ Progress: 18133 / 37897
 - `2024-06-17T19:28:03Z` — **Diego Alvarez**: Update API docs for project time entries
 - `2024-06-17T20:15:50Z` — **Amira Hassan**: Bump Fastify and security-related plugins in API gateway
 - `2024-06-17T23:35:15Z` — **Theo Martin**: Optimize customer search query performance across packages
+- `2024-06-18T00:50:03Z` — **Diego Alvarez**: Fix soft-deleted customers appearing in search across packages
