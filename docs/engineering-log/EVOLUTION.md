@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18151 / 37897
+Progress: 18152 / 37897
 
-- `2024-06-17T07:30:17Z` — **Theo Martin**: Add exam and question bank models
 - `2024-06-17T09:16:57Z` — **Riley Brooks**: Refactor CRM repositories for tenant scoping (#1113)
 - `2024-06-17T10:29:49Z` — **Marcus Webb**: security: Audit log permission grant/revoke events behind feature flag
 - `2024-06-17T10:30:53Z` — **Marcus Webb**: feat: Add attendance clock-in/out endpoints in API gateway
@@ -44,3 +43,4 @@ Progress: 18151 / 37897
 - `2024-06-18T12:15:14Z` — **Riley Brooks**: Add employee profile linked to users
 - `2024-06-18T12:54:11Z` — **Theo Martin**: Add signed URL pattern for file downloads
 - `2024-06-18T14:11:55Z` — **Grace Osei**: Document CRM pipeline stage contracts behind feature flag
+- `2024-06-18T15:35:16Z` — **Sofia Park**: Add course enrollment integration coverage
