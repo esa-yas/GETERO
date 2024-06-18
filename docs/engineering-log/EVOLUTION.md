@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18156 / 37897
+Progress: 18157 / 37897
 
-- `2024-06-17T10:45:13Z` — **Theo Martin**: feat: Add sprint planning entities behind feature flag
 - `2024-06-17T10:54:53Z` — **Diego Alvarez**: feat: Add lead capture and qualification workflow (#1118)
 - `2024-06-17T11:16:34Z` — **Ava Chen**: feat: Add milestone tracking for projects for multi-tenant path
 - `2024-06-17T12:05:40Z` — **Amira Hassan**: feat: Add employee profile linked to users
@@ -44,3 +43,4 @@ Progress: 18156 / 37897
 - `2024-06-18T16:42:43Z` — **Theo Martin**: security: Enforce tenant isolation on CRM list endpoints across packages
 - `2024-06-18T16:48:43Z` — **Hannah Lind**: docs: Add HR leave policy configuration guide
 - `2024-06-18T17:13:30Z` — **Marcus Webb**: fix: Fix WebSocket reconnect storm on mobile networks in API gateway
+- `2024-06-18T17:35:18Z` — **Sofia Park**: Add skills taxonomy and employee skills
