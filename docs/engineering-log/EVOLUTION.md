@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18137 / 37897
+Progress: 18138 / 37897
 
-- `2024-06-15T12:38:02Z` — **Ava Chen**: perf: Batch notification inserts for burst events behind feature flag
 - `2024-06-15T13:45:40Z` — **Priya Nair**: Optimize customer search query performance in API gateway
 - `2024-06-15T19:11:54Z` — **Kai Nakamura**: fix: Fix soft-deleted customers appearing in search across packages
 - `2024-06-15T23:45:27Z` — **Kai Nakamura**: fix: Fix attendance timezone boundary
@@ -44,3 +43,4 @@ Progress: 18137 / 37897
 - `2024-06-18T01:13:34Z` — **Hannah Lind**: refactor: Simplify LMS progress calculation pipeline (#1135)
 - `2024-06-18T02:06:10Z` — **Priya Nair**: test: Add leave approval workflow tests after incident review
 - `2024-06-18T02:34:54Z` — **Elena Rossi**: Add certificate issuance records
+- `2024-06-18T04:54:47Z` — **Amira Hassan**: docs: Document LMS certificate generation rules
