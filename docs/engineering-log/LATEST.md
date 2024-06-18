@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18161
-- when: 2024-06-18T19:53:43Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 18162
+- when: 2024-06-18T20:15:16Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
 - kind: fix
-- message: fix: Fix leave balance double-decrement
-- checksum: 50ab4f5f67615ca05c9dc936b24110a371c3b3d188ed82bc6ee978417f3afa43
+- message: Fix exam attempt score rounding
+- checksum: e9a98222016e07eed527a29ab81b9ca0e96bf730842eb9faa307ac7452580e05
