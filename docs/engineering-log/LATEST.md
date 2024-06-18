@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18163
-- when: 2024-06-18T20:36:03Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 18164
+- when: 2024-06-18T20:47:53Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: test
-- message: Add contract validation schema tests across packages
-- checksum: e5feec5eed003f93d72c59310a7a986cfac8f0694f47fad05fad34ae880fd945
+- kind: perf
+- message: perf: Batch notification inserts for burst events
+- checksum: afd16136672e22c3a9f188fead7fa2b2c24350212acad533218c41c3506ba3f4
