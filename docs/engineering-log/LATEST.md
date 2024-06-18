@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18155
-- when: 2024-06-18T16:48:43Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 18156
+- when: 2024-06-18T17:13:30Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Add HR leave policy configuration guide
-- checksum: f603da7af21b0f23cc1596ad74907949690e5d69c950b2c8a3e4f7daf0be4c4e
+- kind: fix
+- message: fix: Fix WebSocket reconnect storm on mobile networks in API gateway
+- checksum: 2b42382a700f7292b813d47308de6142dcf95192f03cf56b58ac904c506a0170
