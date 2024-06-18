@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18167
-- when: 2024-06-18T22:22:45Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 18168
+- when: 2024-06-18T22:48:50Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Update React Query defaults for stale times for multi-tenant path
-- checksum: 0843dbaa268a3ad0946239d2f4a14b6a53c48a8f751e9ffb47fb71154752f212
+- kind: feat
+- message: feat: Add learning path composition
+- checksum: 2c91f8593e4b69a108b33e6ec1b3e35b5395ba6daed93748c1623f16896e88bb
