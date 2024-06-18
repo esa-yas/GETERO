@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18166
-- when: 2024-06-18T21:44:02Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 18167
+- when: 2024-06-18T22:22:45Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add skills taxonomy and employee skills after incident review
-- checksum: 4ecd5dffdc42011c5286350174fefb0b1c57209e458f6b9172290a9ede510d8f
+- kind: chore
+- message: chore: Update React Query defaults for stale times for multi-tenant path
+- checksum: 0843dbaa268a3ad0946239d2f4a14b6a53c48a8f751e9ffb47fb71154752f212
