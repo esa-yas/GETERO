@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18146
-- when: 2024-06-18T11:09:06Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 18147
+- when: 2024-06-18T11:11:43Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: test
-- message: test: Expand CRM customer search unit tests with better error codes
-- checksum: 0148e42c7e019f073805a3f4d281c8dce51e6760dbfd62ab3c1eae32fcc39ff2
+- kind: chore
+- message: chore: Update React Query defaults for stale times
+- checksum: 54b292736ce13d39dfc1831e24d15c6a5a1566f89aea89c8402467538511b40d
