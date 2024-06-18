@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18160
-- when: 2024-06-18T19:47:11Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 18161
+- when: 2024-06-18T19:53:43Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: feat
-- message: Add exam and question bank models
-- checksum: 1904e5f71fb400dc675697c6a3d2d346881cf7af91c0fef96a447cb18835b474
+- kind: fix
+- message: fix: Fix leave balance double-decrement
+- checksum: 50ab4f5f67615ca05c9dc936b24110a371c3b3d188ed82bc6ee978417f3afa43
