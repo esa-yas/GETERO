@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18186
-- when: 2024-06-19T14:03:01Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 18187
+- when: 2024-06-19T14:08:59Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Update React Query defaults for stale times
-- checksum: 117c1d3bd072164cd67d9c25203a78cb691166a63baaca666098144bfb989649
+- kind: test
+- message: test: Add project kanban move regression tests across packages
+- checksum: fd93c59d9a098fd991ce749b1511a4cbcc7c961bd8727cee68923ad97de92f89
