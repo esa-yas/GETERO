@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18178
-- when: 2024-06-19T09:23:41Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 18179
+- when: 2024-06-19T09:31:07Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: test
-- message: Add leave approval workflow tests with better error codes
-- checksum: e73082e396431bbfa922513472379732e38f04d8633504a5892b9493e15aa74a
+- kind: docs
+- message: docs: Expand roadmap for education module epics
+- checksum: 1e8e149ac2a55f5d2c2e188b00d3950d6bb76336e7197b3763a0da5ec4e85e63
