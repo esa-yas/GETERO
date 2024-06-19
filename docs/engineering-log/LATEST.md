@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18195
-- when: 2024-06-19T19:08:28Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 18196
+- when: 2024-06-19T19:17:25Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: test
-- message: Add leave approval workflow tests in API gateway
-- checksum: 59913606bf0afd0d134fa9845d64d251a800317eb7b3e4eeb6dba07616aa08bf
+- kind: refactor
+- message: Reorganize Fastify plugin registration order across packages
+- checksum: 2626dbf44a97daa110a64a69e4bf7107772a9eebd0225c62b65326a626020d12
