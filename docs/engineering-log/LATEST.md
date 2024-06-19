@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18187
-- when: 2024-06-19T14:08:59Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 18188
+- when: 2024-06-19T14:48:10Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add project kanban move regression tests across packages
-- checksum: fd93c59d9a098fd991ce749b1511a4cbcc7c961bd8727cee68923ad97de92f89
+- kind: feat
+- message: feat: Add Kanban column configuration per project
+- checksum: 88c8bf51a6d9570a0cf38304d8e7846fb183b6ead0eb45b5d7218a628a9a87f6
