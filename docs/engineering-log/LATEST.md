@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18199
-- when: 2024-06-19T20:27:38Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 18200
+- when: 2024-06-19T22:54:13Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix task assignee unique constraint clash in API gateway
-- checksum: 5808aead8c1b377f262edd49427a7ab7f0a6f6525f3599f7f0bdf5afff10db93
+- kind: docs
+- message: Document LMS certificate generation rules behind feature flag
+- checksum: f0291b4dda9d98c0b75b3e4702e191d2bac95a3bb7a813f574f81d38258e8e64
