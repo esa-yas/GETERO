@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18174
-- when: 2024-06-19T08:54:57Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 18175
+- when: 2024-06-19T09:02:49Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Align ESLint rules across packages (#1174)
-- checksum: 3fbf446e7c14fd576383a32c49bc153b3797bed8712d4465335fef0dc2e80eb3
+- kind: refactor
+- message: refactor: Simplify LMS progress calculation pipeline
+- checksum: 4d0fea2de58a76bb86874da8be4c7be237f159dec99dfd43b8bc22e3c1cf833c
