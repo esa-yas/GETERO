@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18176 / 37897
+Progress: 18177 / 37897
 
-- `2024-06-18T02:34:54Z` — **Elena Rossi**: Add certificate issuance records
 - `2024-06-18T04:54:47Z` — **Amira Hassan**: docs: Document LMS certificate generation rules
 - `2024-06-18T05:02:13Z` — **Ava Chen**: feat: Add CRM customer profile model across packages
 - `2024-06-18T05:11:48Z` — **Grace Osei**: test: Expand CRM customer search unit tests after incident review
@@ -44,3 +43,4 @@ Progress: 18176 / 37897
 - `2024-06-19T08:54:57Z` — **Elena Rossi**: chore: Align ESLint rules across packages (#1174)
 - `2024-06-19T09:02:49Z` — **Leo Petrov**: refactor: Simplify LMS progress calculation pipeline
 - `2024-06-19T09:10:29Z` — **Grace Osei**: Add lead capture and qualification workflow after incident review
+- `2024-06-19T09:12:30Z` — **Grace Osei**: Fix soft-deleted customers appearing in search
