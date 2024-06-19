@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18188 / 37897
+Progress: 18189 / 37897
 
-- `2024-06-18T12:15:14Z` — **Riley Brooks**: Add employee profile linked to users
 - `2024-06-18T12:54:11Z` — **Theo Martin**: Add signed URL pattern for file downloads
 - `2024-06-18T14:11:55Z` — **Grace Osei**: Document CRM pipeline stage contracts behind feature flag
 - `2024-06-18T15:35:16Z` — **Sofia Park**: Add course enrollment integration coverage
@@ -44,3 +43,4 @@ Progress: 18188 / 37897
 - `2024-06-19T14:03:01Z` — **Theo Martin**: chore: Update React Query defaults for stale times
 - `2024-06-19T14:08:59Z` — **Noah Okonkwo**: test: Add project kanban move regression tests across packages
 - `2024-06-19T14:48:10Z` — **Kai Nakamura**: feat: Add Kanban column configuration per project
+- `2024-06-19T15:07:30Z` — **Kai Nakamura**: chore: Update React Query defaults for stale times after incident review
