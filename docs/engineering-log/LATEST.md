@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18179
-- when: 2024-06-19T09:31:07Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 18180
+- when: 2024-06-19T10:18:12Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Expand roadmap for education module epics
-- checksum: 1e8e149ac2a55f5d2c2e188b00d3950d6bb76336e7197b3763a0da5ec4e85e63
+- kind: perf
+- message: Improve database indexing strategy for CRM in API gateway
+- checksum: 6f2b43dca6ed2a64b9fcb14d53f91b45747901f1f305f1ea75cbe4d073422fc2
