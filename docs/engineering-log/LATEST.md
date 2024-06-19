@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18189
-- when: 2024-06-19T15:07:30Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 18190
+- when: 2024-06-19T16:09:48Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Update React Query defaults for stale times after incident review
-- checksum: 0ecf8d66be54773d5ad4a42848a20f6ad7a4271e8e9230a48fdb734bffa8c231
+- kind: test
+- message: test: Expand CRM customer search unit tests in API gateway
+- checksum: cfa0d7018a993284831316df60ecbd52467a3c20acae2849745386f08747643b
