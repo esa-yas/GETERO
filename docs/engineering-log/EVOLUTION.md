@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18190 / 37897
+Progress: 18191 / 37897
 
-- `2024-06-18T14:11:55Z` — **Grace Osei**: Document CRM pipeline stage contracts behind feature flag
 - `2024-06-18T15:35:16Z` — **Sofia Park**: Add course enrollment integration coverage
 - `2024-06-18T16:16:15Z` — **Theo Martin**: Add contract validation schema tests for multi-tenant path
 - `2024-06-18T16:42:43Z` — **Theo Martin**: security: Enforce tenant isolation on CRM list endpoints across packages
@@ -44,3 +43,4 @@ Progress: 18190 / 37897
 - `2024-06-19T14:48:10Z` — **Kai Nakamura**: feat: Add Kanban column configuration per project
 - `2024-06-19T15:07:30Z` — **Kai Nakamura**: chore: Update React Query defaults for stale times after incident review
 - `2024-06-19T16:09:48Z` — **Riley Brooks**: test: Expand CRM customer search unit tests in API gateway
+- `2024-06-19T16:51:47Z` — **Leo Petrov**: Fix sprint date validation when overlapping with better error codes
