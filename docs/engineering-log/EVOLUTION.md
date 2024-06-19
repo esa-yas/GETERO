@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18193 / 37897
+Progress: 18194 / 37897
 
-- `2024-06-18T16:42:43Z` — **Theo Martin**: security: Enforce tenant isolation on CRM list endpoints across packages
 - `2024-06-18T16:48:43Z` — **Hannah Lind**: docs: Add HR leave policy configuration guide
 - `2024-06-18T17:13:30Z` — **Marcus Webb**: fix: Fix WebSocket reconnect storm on mobile networks in API gateway
 - `2024-06-18T17:35:18Z` — **Sofia Park**: Add skills taxonomy and employee skills
@@ -44,3 +43,4 @@ Progress: 18193 / 37897
 - `2024-06-19T16:51:47Z` — **Leo Petrov**: Fix sprint date validation when overlapping with better error codes
 - `2024-06-19T17:19:02Z` — **Riley Brooks**: refactor: Split HR module into attendance and leave services
 - `2024-06-19T17:37:33Z` — **Sofia Park**: Upgrade Prisma and regenerate client in API gateway
+- `2024-06-19T17:41:59Z` — **Grace Osei**: Add course enrollment integration coverage with better error codes
