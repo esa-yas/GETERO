@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18175
-- when: 2024-06-19T09:02:49Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 18176
+- when: 2024-06-19T09:10:29Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Simplify LMS progress calculation pipeline
-- checksum: 4d0fea2de58a76bb86874da8be4c7be237f159dec99dfd43b8bc22e3c1cf833c
+- kind: feat
+- message: Add lead capture and qualification workflow after incident review
+- checksum: 382a867568e1889fddc373fe31cd0a2075d3e8b622b8ec84a0ed48570c6891fa
