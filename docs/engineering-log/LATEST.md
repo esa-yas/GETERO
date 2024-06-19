@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18182
-- when: 2024-06-19T11:22:35Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 18183
+- when: 2024-06-19T11:31:16Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix task assignee unique constraint clash in API gateway
-- checksum: 0412dd30ebd2959d369802a975513ad2c1d34d2034f57bbe72ca7858bfaaa0c9
+- kind: chore
+- message: chore: Update React Query defaults for stale times with better error codes
+- checksum: 89fdcfbac9c2695322e8ad0386974a10bbee4b4234dc186af575261dcd821283
