@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18170
-- when: 2024-06-19T04:05:25Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 18171
+- when: 2024-06-19T05:06:39Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix pipeline stage reorder off-by-one
-- checksum: 156005744b4a2fcc157e84144bee47f516110aae9a47b6bb66266c7e7af9c69a
+- kind: feat
+- message: feat: Add employee profile linked to users
+- checksum: 4b29c832391d915bec2b70e5cb3a8ca15fbd098bfd47571927055dd98a0d8121
