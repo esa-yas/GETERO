@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18185
-- when: 2024-06-19T14:02:12Z
+- commit_index: 18186
+- when: 2024-06-19T14:03:01Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: test
-- message: Add course enrollment integration coverage across packages
-- checksum: 9c1412e4c59504dd350c284bf45989c5708e41584888b4d3dd6c11c596713fe7
+- kind: chore
+- message: chore: Update React Query defaults for stale times
+- checksum: 117c1d3bd072164cd67d9c25203a78cb691166a63baaca666098144bfb989649
