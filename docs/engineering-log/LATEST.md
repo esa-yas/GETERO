@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18194
-- when: 2024-06-19T17:41:59Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 18195
+- when: 2024-06-19T19:08:28Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
 - kind: test
-- message: Add course enrollment integration coverage with better error codes
-- checksum: 9d5b995c60acad45c0702980c0adc83b000d847c8d984d83156fb9ce36d6ffb2
+- message: Add leave approval workflow tests in API gateway
+- checksum: 59913606bf0afd0d134fa9845d64d251a800317eb7b3e4eeb6dba07616aa08bf
