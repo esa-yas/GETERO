@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18177 / 37897
+Progress: 18178 / 37897
 
-- `2024-06-18T04:54:47Z` — **Amira Hassan**: docs: Document LMS certificate generation rules
 - `2024-06-18T05:02:13Z` — **Ava Chen**: feat: Add CRM customer profile model across packages
 - `2024-06-18T05:11:48Z` — **Grace Osei**: test: Expand CRM customer search unit tests after incident review
 - `2024-06-18T06:47:06Z` — **Kai Nakamura**: test: Expand CRM customer search unit tests across packages
@@ -44,3 +43,4 @@ Progress: 18177 / 37897
 - `2024-06-19T09:02:49Z` — **Leo Petrov**: refactor: Simplify LMS progress calculation pipeline
 - `2024-06-19T09:10:29Z` — **Grace Osei**: Add lead capture and qualification workflow after incident review
 - `2024-06-19T09:12:30Z` — **Grace Osei**: Fix soft-deleted customers appearing in search
+- `2024-06-19T09:23:41Z` — **Theo Martin**: Add leave approval workflow tests with better error codes
