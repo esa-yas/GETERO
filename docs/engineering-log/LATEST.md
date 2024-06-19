@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18191
-- when: 2024-06-19T16:51:47Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 18192
+- when: 2024-06-19T17:19:02Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix sprint date validation when overlapping with better error codes
-- checksum: a70df0993d7468630e7e8c1c059990bf2716b1976000e06bf7ef1392632e228a
+- kind: refactor
+- message: refactor: Split HR module into attendance and leave services
+- checksum: e182c8abf5686067e41376b7d0dae488440a92084b93edfbd3d6d6f691ad60b9
