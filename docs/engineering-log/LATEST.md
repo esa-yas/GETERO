@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18192
-- when: 2024-06-19T17:19:02Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 18193
+- when: 2024-06-19T17:37:33Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Split HR module into attendance and leave services
-- checksum: e182c8abf5686067e41376b7d0dae488440a92084b93edfbd3d6d6f691ad60b9
+- kind: chore
+- message: Upgrade Prisma and regenerate client in API gateway
+- checksum: 205cf86e622e4e1e688c2341a20bc9ba8c57d3068ce0253a9ed9f0260213f79b
