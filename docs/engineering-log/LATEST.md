@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18171
-- when: 2024-06-19T05:06:39Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 18172
+- when: 2024-06-19T06:47:35Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add employee profile linked to users
-- checksum: 4b29c832391d915bec2b70e5cb3a8ca15fbd098bfd47571927055dd98a0d8121
+- kind: security
+- message: security: Validate webhook secret length requirements with better error codes
+- checksum: 0e3241bfb8c3c99b31d79abb629e36d12dc3571010b63df988cea941ce793181
