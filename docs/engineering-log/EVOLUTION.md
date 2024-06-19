@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18197 / 37897
+Progress: 18198 / 37897
 
-- `2024-06-18T17:48:37Z` — **Ava Chen**: fix: Fix course enrollment capacity race across packages
 - `2024-06-18T18:36:51Z` — **Marcus Webb**: Add employee profile linked to users in API gateway
 - `2024-06-18T19:47:11Z` — **Riley Brooks**: Add exam and question bank models
 - `2024-06-18T19:53:43Z` — **Sofia Park**: fix: Fix leave balance double-decrement
@@ -44,3 +43,4 @@ Progress: 18197 / 37897
 - `2024-06-19T19:08:28Z` — **Sofia Park**: Add leave approval workflow tests in API gateway
 - `2024-06-19T19:17:25Z` — **Leo Petrov**: Reorganize Fastify plugin registration order across packages
 - `2024-06-19T19:57:48Z` — **Leo Petrov**: refactor: Simplify LMS progress calculation pipeline after incident review
+- `2024-06-19T20:16:18Z` — **Riley Brooks**: test: Add leave approval workflow tests
