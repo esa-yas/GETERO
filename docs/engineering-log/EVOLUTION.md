@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18200 / 37897
+Progress: 18201 / 37897
 
-- `2024-06-18T19:53:43Z` — **Sofia Park**: fix: Fix leave balance double-decrement
 - `2024-06-18T20:15:16Z` — **Hannah Lind**: Fix exam attempt score rounding
 - `2024-06-18T20:36:03Z` — **Ava Chen**: Add contract validation schema tests across packages
 - `2024-06-18T20:47:53Z` — **Leo Petrov**: perf: Batch notification inserts for burst events
@@ -44,3 +43,4 @@ Progress: 18200 / 37897
 - `2024-06-19T20:16:18Z` — **Riley Brooks**: test: Add leave approval workflow tests
 - `2024-06-19T20:27:38Z` — **Sofia Park**: fix: Fix task assignee unique constraint clash in API gateway
 - `2024-06-19T22:54:13Z` — **Noah Okonkwo**: Document LMS certificate generation rules behind feature flag
+- `2024-06-19T23:39:06Z` — **Noah Okonkwo**: feat: Add lead capture and qualification workflow across packages
