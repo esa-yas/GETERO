@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18210
-- when: 2024-06-20T09:52:57Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 18211
+- when: 2024-06-20T10:32:39Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: refactor
-- message: refactor: Refactor CRM repositories for tenant scoping
-- checksum: a89cb6ce887a4b5df5df5975996a98708f27a783eb13f728ab5ac440de69710d
+- kind: test
+- message: test: Add leave approval workflow tests with better error codes
+- checksum: 2f6c2357340b7bc8d42bf97815a844f60ad0bfdfc7573dd7da595ae0e762a5f0
