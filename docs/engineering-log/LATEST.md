@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18211
-- when: 2024-06-20T10:32:39Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 18212
+- when: 2024-06-20T11:52:59Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add leave approval workflow tests with better error codes
-- checksum: 2f6c2357340b7bc8d42bf97815a844f60ad0bfdfc7573dd7da595ae0e762a5f0
+- kind: fix
+- message: fix: Fix pipeline stage reorder off-by-one (#1212)
+- checksum: 5a9c03e5a3492d8f79cac4008681a32caf77bf9aeb4402c8ffcb3a68c5ff90ce
