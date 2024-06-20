@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18225 / 37897
+Progress: 18226 / 37897
 
-- `2024-06-19T14:03:01Z` — **Theo Martin**: chore: Update React Query defaults for stale times
 - `2024-06-19T14:08:59Z` — **Noah Okonkwo**: test: Add project kanban move regression tests across packages
 - `2024-06-19T14:48:10Z` — **Kai Nakamura**: feat: Add Kanban column configuration per project
 - `2024-06-19T15:07:30Z` — **Kai Nakamura**: chore: Update React Query defaults for stale times after incident review
@@ -44,3 +43,4 @@ Progress: 18225 / 37897
 - `2024-06-20T18:02:21Z` — **Riley Brooks**: chore: Update React Query defaults for stale times with better error codes
 - `2024-06-20T18:15:47Z` — **Amira Hassan**: Normalize list DTO mappers across modules (#1224)
 - `2024-06-20T19:38:47Z` — **Leo Petrov**: Batch notification inserts for burst events
+- `2024-06-20T20:31:11Z` — **Hannah Lind**: fix: Fix soft-deleted customers appearing in search
