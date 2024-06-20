@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18224
-- when: 2024-06-20T18:15:47Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 18225
+- when: 2024-06-20T19:38:47Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: refactor
-- message: Normalize list DTO mappers across modules (#1224)
-- checksum: 86763cca8e06d9d3e2291420ee16e5bd226b8fc70e1bfe3ead50cbd497e5ef2c
+- kind: perf
+- message: Batch notification inserts for burst events
+- checksum: e193370eb572b0e6935452feb510540483987b8d9c955eceec02c501b4ae3013
