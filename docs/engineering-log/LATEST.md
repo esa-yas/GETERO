@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18209
-- when: 2024-06-20T09:24:31Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 18210
+- when: 2024-06-20T09:52:57Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: feat
-- message: Add task comments and mentions in API gateway
-- checksum: aa718a95c9f600109e6ba358df4976a0af6c461d7356d97e945598a2985663b9
+- kind: refactor
+- message: refactor: Refactor CRM repositories for tenant scoping
+- checksum: a89cb6ce887a4b5df5df5975996a98708f27a783eb13f728ab5ac440de69710d
