@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18221 / 37897
+Progress: 18222 / 37897
 
-- `2024-06-19T11:22:35Z` — **Amira Hassan**: fix: Fix task assignee unique constraint clash in API gateway
 - `2024-06-19T11:31:16Z` — **Kai Nakamura**: chore: Update React Query defaults for stale times with better error codes
 - `2024-06-19T12:27:38Z` — **Priya Nair**: Fix sprint date validation when overlapping with better error codes
 - `2024-06-19T14:02:12Z` — **Theo Martin**: Add course enrollment integration coverage across packages
@@ -44,3 +43,4 @@ Progress: 18221 / 37897
 - `2024-06-20T16:19:58Z` — **Leo Petrov**: refactor: Reorganize Fastify plugin registration order for multi-tenant path
 - `2024-06-20T16:20:39Z` — **Marcus Webb**: chore: Update React Query defaults for stale times across packages
 - `2024-06-20T17:48:44Z` — **Marcus Webb**: feat: Add time entry logging API for multi-tenant path
+- `2024-06-20T18:00:56Z` — **Elena Rossi**: fix: Fix task assignee unique constraint clash
