@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18208
-- when: 2024-06-20T08:01:10Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 18209
+- when: 2024-06-20T09:24:31Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
 - kind: feat
-- message: Add certificate issuance records
-- checksum: b0bcb31f317c71b234594d0f221d619febbf1f39fa0ee11e6241e07cb50fa095
+- message: Add task comments and mentions in API gateway
+- checksum: aa718a95c9f600109e6ba358df4976a0af6c461d7356d97e945598a2985663b9
