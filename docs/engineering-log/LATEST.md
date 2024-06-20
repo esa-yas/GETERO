@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18213
-- when: 2024-06-20T12:04:49Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 18214
+- when: 2024-06-20T12:56:10Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: test
-- message: test: Expand CRM customer search unit tests for multi-tenant path
-- checksum: 5ad5fbc7730587743222f8f41b35b598d26856faba6f7aa01775b33fdc9484c7
+- kind: docs
+- message: docs: Add HR leave policy configuration guide
+- checksum: cd2b9b19dd7feef423f28f6b05b73aa18a9979015398d3a738c0ca9d06eeba50
