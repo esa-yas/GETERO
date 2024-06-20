@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18214
-- when: 2024-06-20T12:56:10Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 18215
+- when: 2024-06-20T13:47:18Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Add HR leave policy configuration guide
-- checksum: cd2b9b19dd7feef423f28f6b05b73aa18a9979015398d3a738c0ca9d06eeba50
+- kind: fix
+- message: fix: Fix pipeline stage reorder off-by-one (#1215)
+- checksum: 48339fd5978b0fa27b505b5f19399cee7b5615f1dd83dfd50666e22c505616b7
