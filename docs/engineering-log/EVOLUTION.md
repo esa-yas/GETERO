@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18227 / 37897
+Progress: 18228 / 37897
 
-- `2024-06-19T14:48:10Z` — **Kai Nakamura**: feat: Add Kanban column configuration per project
 - `2024-06-19T15:07:30Z` — **Kai Nakamura**: chore: Update React Query defaults for stale times after incident review
 - `2024-06-19T16:09:48Z` — **Riley Brooks**: test: Expand CRM customer search unit tests in API gateway
 - `2024-06-19T16:51:47Z` — **Leo Petrov**: Fix sprint date validation when overlapping with better error codes
@@ -44,3 +43,4 @@ Progress: 18227 / 37897
 - `2024-06-20T19:38:47Z` — **Leo Petrov**: Batch notification inserts for burst events
 - `2024-06-20T20:31:11Z` — **Hannah Lind**: fix: Fix soft-deleted customers appearing in search
 - `2024-06-20T22:16:44Z` — **Noah Okonkwo**: Restrict role assignment to org admins with better error codes
+- `2024-06-20T23:34:15Z` — **Noah Okonkwo**: Refresh seed data for demo organization in API gateway
