@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18216 / 37897
+Progress: 18217 / 37897
 
-- `2024-06-19T09:12:30Z` — **Grace Osei**: Fix soft-deleted customers appearing in search
 - `2024-06-19T09:23:41Z` — **Theo Martin**: Add leave approval workflow tests with better error codes
 - `2024-06-19T09:31:07Z` — **Leo Petrov**: docs: Expand roadmap for education module epics
 - `2024-06-19T10:18:12Z` — **Amira Hassan**: Improve database indexing strategy for CRM in API gateway
@@ -44,3 +43,4 @@ Progress: 18216 / 37897
 - `2024-06-20T12:56:10Z` — **Noah Okonkwo**: docs: Add HR leave policy configuration guide
 - `2024-06-20T13:47:18Z` — **Leo Petrov**: fix: Fix pipeline stage reorder off-by-one (#1215)
 - `2024-06-20T14:09:53Z` — **Diego Alvarez**: Document CRM pipeline stage contracts with better error codes
+- `2024-06-20T14:13:34Z` — **Elena Rossi**: Add deal tracking activity timeline
