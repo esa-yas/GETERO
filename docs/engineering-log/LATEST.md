@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18234
-- when: 2024-06-21T04:44:01Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 18235
+- when: 2024-06-21T05:47:21Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: docs
-- message: Document LMS certificate generation rules
-- checksum: 227ce232408b9edb827b73760e8f67f48d4b45ddb62da24c1ee05fb86af4d295
+- kind: fix
+- message: fix: Fix soft-deleted customers appearing in search behind feature flag
+- checksum: 2eb795bb234ceeb124339af8a70475f5cd3f238b3d1d259c08397ddbf0c00c44
