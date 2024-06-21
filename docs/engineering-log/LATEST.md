@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18251
-- when: 2024-06-21T16:46:01Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 18252
+- when: 2024-06-21T17:01:35Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: chore
-- message: Align ESLint rules across packages
-- checksum: 63d29d152aed77f87aba7993bff942e8bd742017cb34dc1d9153e2b88d5afd4f
+- kind: feat
+- message: Add certificate issuance records
+- checksum: ccfa960521e1a2ff9cf96c5a3ddf474f65f5a927c9bd9b511e8e0657eb91a74b
