@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18260
-- when: 2024-06-21T19:52:28Z
+- commit_index: 18261
+- when: 2024-06-21T19:53:34Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: test
-- message: Add leave approval workflow tests (#1260)
-- checksum: 01852329119198b26c81b114bc9a57bc550e99dcb1cba368ebd2f766a1347948
+- kind: docs
+- message: docs: Expand roadmap for education module epics
+- checksum: f1ecdc0c996b57d9812ccb7d005f76448f6af2ee85c8185f478331872783fc09
