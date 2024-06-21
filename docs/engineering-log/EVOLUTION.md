@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18229 / 37897
+Progress: 18230 / 37897
 
-- `2024-06-19T16:09:48Z` — **Riley Brooks**: test: Expand CRM customer search unit tests in API gateway
 - `2024-06-19T16:51:47Z` — **Leo Petrov**: Fix sprint date validation when overlapping with better error codes
 - `2024-06-19T17:19:02Z` — **Riley Brooks**: refactor: Split HR module into attendance and leave services
 - `2024-06-19T17:37:33Z` — **Sofia Park**: Upgrade Prisma and regenerate client in API gateway
@@ -44,3 +43,4 @@ Progress: 18229 / 37897
 - `2024-06-20T22:16:44Z` — **Noah Okonkwo**: Restrict role assignment to org admins with better error codes
 - `2024-06-20T23:34:15Z` — **Noah Okonkwo**: Refresh seed data for demo organization in API gateway
 - `2024-06-21T01:05:40Z` — **Noah Okonkwo**: Add learning path composition
+- `2024-06-21T01:11:52Z` — **Marcus Webb**: feat: Add attendance clock-in/out endpoints
