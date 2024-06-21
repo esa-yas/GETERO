@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18233 / 37897
+Progress: 18234 / 37897
 
-- `2024-06-19T17:41:59Z` — **Grace Osei**: Add course enrollment integration coverage with better error codes
 - `2024-06-19T19:08:28Z` — **Sofia Park**: Add leave approval workflow tests in API gateway
 - `2024-06-19T19:17:25Z` — **Leo Petrov**: Reorganize Fastify plugin registration order across packages
 - `2024-06-19T19:57:48Z` — **Leo Petrov**: refactor: Simplify LMS progress calculation pipeline after incident review
@@ -44,3 +43,4 @@ Progress: 18233 / 37897
 - `2024-06-21T03:35:45Z` — **Priya Nair**: feat: Add LMS course and lesson schema
 - `2024-06-21T03:58:39Z` — **Ava Chen**: perf: Improve database indexing strategy for CRM
 - `2024-06-21T04:09:52Z` — **Leo Petrov**: test: Add integration tests for lead conversion for multi-tenant path
+- `2024-06-21T04:44:01Z` — **Ava Chen**: Document LMS certificate generation rules
