@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18237 / 37897
+Progress: 18238 / 37897
 
-- `2024-06-19T20:16:18Z` — **Riley Brooks**: test: Add leave approval workflow tests
 - `2024-06-19T20:27:38Z` — **Sofia Park**: fix: Fix task assignee unique constraint clash in API gateway
 - `2024-06-19T22:54:13Z` — **Noah Okonkwo**: Document LMS certificate generation rules behind feature flag
 - `2024-06-19T23:39:06Z` — **Noah Okonkwo**: feat: Add lead capture and qualification workflow across packages
@@ -44,3 +43,4 @@ Progress: 18237 / 37897
 - `2024-06-21T05:47:21Z` — **Grace Osei**: fix: Fix soft-deleted customers appearing in search behind feature flag
 - `2024-06-21T07:17:14Z` — **Noah Okonkwo**: feat: Add CRM customer profile model
 - `2024-06-21T08:37:00Z` — **Leo Petrov**: Add LMS course and lesson schema with better error codes
+- `2024-06-21T09:05:38Z` — **Riley Brooks**: Fix file upload MIME allowlist bypass after incident review

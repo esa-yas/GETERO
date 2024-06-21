@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18237
-- when: 2024-06-21T08:37:00Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 18238
+- when: 2024-06-21T09:05:38Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: feat
-- message: Add LMS course and lesson schema with better error codes
-- checksum: 370c9b21cc0878584eb4ead60519467be36a3e1b76c742a24be5a9b46b8ea91a
+- kind: fix
+- message: Fix file upload MIME allowlist bypass after incident review
+- checksum: 8c67bf09db5081dfc0afddfb8369ac1cebb60751c5ec357e344143cff77961cc
