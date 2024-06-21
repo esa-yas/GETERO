@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18258
-- when: 2024-06-21T19:07:25Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 18259
+- when: 2024-06-21T19:37:43Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: test
-- message: Add leave approval workflow tests
-- checksum: 07884d35cf2ab7438684e6917951d699fb14d8abdd9a04e505a6991bc1f74993
+- kind: refactor
+- message: refactor: Reorganize Fastify plugin registration order for multi-tenant path
+- checksum: a09e55a5d2bb539c80481d8c76cbd399dd32dac42d1747b50c84689d12f3bab3
