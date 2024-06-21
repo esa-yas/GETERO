@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18252
-- when: 2024-06-21T17:01:35Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 18253
+- when: 2024-06-21T17:26:58Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: feat
-- message: Add certificate issuance records
-- checksum: ccfa960521e1a2ff9cf96c5a3ddf474f65f5a927c9bd9b511e8e0657eb91a74b
+- kind: chore
+- message: Bump Fastify and security-related plugins
+- checksum: 0d9719c66f467e52f7129a5ebcc0a784e6977bbd5f35cf8aac9edab6f71659ba
