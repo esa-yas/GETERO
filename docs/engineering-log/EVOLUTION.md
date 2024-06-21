@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18239 / 37897
+Progress: 18240 / 37897
 
-- `2024-06-19T22:54:13Z` — **Noah Okonkwo**: Document LMS certificate generation rules behind feature flag
 - `2024-06-19T23:39:06Z` — **Noah Okonkwo**: feat: Add lead capture and qualification workflow across packages
 - `2024-06-20T00:50:29Z` — **Elena Rossi**: feat: Add project and task domain models
 - `2024-06-20T01:39:09Z` — **Ava Chen**: feat: Add instructor dashboard aggregate queries (#1203)
@@ -44,3 +43,4 @@ Progress: 18239 / 37897
 - `2024-06-21T08:37:00Z` — **Leo Petrov**: Add LMS course and lesson schema with better error codes
 - `2024-06-21T09:05:38Z` — **Riley Brooks**: Fix file upload MIME allowlist bypass after incident review
 - `2024-06-21T09:35:39Z` — **Marcus Webb**: feat: Add CRM customer profile model
+- `2024-06-21T10:41:22Z` — **Marcus Webb**: Add attendance clock-in/out endpoints
