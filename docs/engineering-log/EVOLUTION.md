@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18253 / 37897
+Progress: 18254 / 37897
 
-- `2024-06-20T12:56:10Z` — **Noah Okonkwo**: docs: Add HR leave policy configuration guide
 - `2024-06-20T13:47:18Z` — **Leo Petrov**: fix: Fix pipeline stage reorder off-by-one (#1215)
 - `2024-06-20T14:09:53Z` — **Diego Alvarez**: Document CRM pipeline stage contracts with better error codes
 - `2024-06-20T14:13:34Z` — **Elena Rossi**: Add deal tracking activity timeline
@@ -44,3 +43,4 @@ Progress: 18253 / 37897
 - `2024-06-21T16:46:01Z` — **Kai Nakamura**: Align ESLint rules across packages
 - `2024-06-21T17:01:35Z` — **Grace Osei**: Add certificate issuance records
 - `2024-06-21T17:26:58Z` — **Marcus Webb**: Bump Fastify and security-related plugins
+- `2024-06-21T17:32:47Z` — **Sofia Park**: test: Add course enrollment integration coverage (#1254)
