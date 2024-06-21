@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18254 / 37897
+Progress: 18255 / 37897
 
-- `2024-06-20T13:47:18Z` — **Leo Petrov**: fix: Fix pipeline stage reorder off-by-one (#1215)
 - `2024-06-20T14:09:53Z` — **Diego Alvarez**: Document CRM pipeline stage contracts with better error codes
 - `2024-06-20T14:13:34Z` — **Elena Rossi**: Add deal tracking activity timeline
 - `2024-06-20T15:44:43Z` — **Grace Osei**: refactor: Normalize list DTO mappers across modules for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 18254 / 37897
 - `2024-06-21T17:01:35Z` — **Grace Osei**: Add certificate issuance records
 - `2024-06-21T17:26:58Z` — **Marcus Webb**: Bump Fastify and security-related plugins
 - `2024-06-21T17:32:47Z` — **Sofia Park**: test: Add course enrollment integration coverage (#1254)
+- `2024-06-21T17:36:09Z` — **Kai Nakamura**: Audit log permission grant/revoke events (#1255)

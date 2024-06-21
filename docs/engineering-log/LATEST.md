@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18254
-- when: 2024-06-21T17:32:47Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 18255
+- when: 2024-06-21T17:36:09Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add course enrollment integration coverage (#1254)
-- checksum: 94a9e24f410c235e070c6004e287ff2fe2f89d5359a5a1d2e8944137921bd07b
+- kind: security
+- message: Audit log permission grant/revoke events (#1255)
+- checksum: d0b5539a0df64fd8e7945a4808f5e39be04921f10a69dfc485eeffafa6dfae6a
