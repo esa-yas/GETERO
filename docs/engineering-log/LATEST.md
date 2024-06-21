@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18246
-- when: 2024-06-21T12:06:32Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 18247
+- when: 2024-06-21T12:20:30Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: refactor
-- message: Extract project permission checks shared helper for multi-tenant path
-- checksum: 936436f5f9c019a8fb11db7b950402f96d1b23110039c70bc45770a000586054
+- kind: test
+- message: Add project kanban move regression tests
+- checksum: a62b29c28151e2aa2cc102f9ff28689f745b2c0eea08057aa7a48916d3660118
