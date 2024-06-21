@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18243
-- when: 2024-06-21T11:43:35Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 18244
+- when: 2024-06-21T11:47:04Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: feat
-- message: Add attendance clock-in/out endpoints
-- checksum: fbaea22e5abe4cd2188340e7b370c4dff6077e4ec9b5d3f4f1762b9bbece475d
+- kind: docs
+- message: docs: Expand roadmap for education module epics (#1244)
+- checksum: a1cae634e0e6ec3d8e3a03a5f6b85807272b2b6dd05f099f1147659e9c4ea8cd
