@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18228
-- when: 2024-06-20T23:34:15Z
+- commit_index: 18229
+- when: 2024-06-21T01:05:40Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: chore
-- message: Refresh seed data for demo organization in API gateway
-- checksum: 98c70529becc7db5efaa7988d3c27eeb0c08a1ede69f728baed4dd07b60a2fd5
+- kind: feat
+- message: Add learning path composition
+- checksum: 8db4a824e0577e9c70daff908f4dfc4cf0fd322b0e92527f1d4e70bede69ff84
