@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18255
-- when: 2024-06-21T17:36:09Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 18256
+- when: 2024-06-21T18:16:28Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: security
-- message: Audit log permission grant/revoke events (#1255)
-- checksum: d0b5539a0df64fd8e7945a4808f5e39be04921f10a69dfc485eeffafa6dfae6a
+- kind: test
+- message: Add leave approval workflow tests after incident review
+- checksum: cf2cec968c4d2e30c460b37a838b3295219c3287455a9e465e14eb1042d09f3f
