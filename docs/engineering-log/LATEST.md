@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18257
-- when: 2024-06-21T18:45:41Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 18258
+- when: 2024-06-21T19:07:25Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Update React Query defaults for stale times after incident review
-- checksum: 8d8821f3aabc59ae3d4f87cff73a661aa4fda9ca85502c7b39db65f76426281f
+- kind: test
+- message: Add leave approval workflow tests
+- checksum: 07884d35cf2ab7438684e6917951d699fb14d8abdd9a04e505a6991bc1f74993
