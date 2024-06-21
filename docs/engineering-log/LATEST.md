@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18250
-- when: 2024-06-21T15:58:41Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 18251
+- when: 2024-06-21T16:46:01Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: test
-- message: Add project kanban move regression tests across packages
-- checksum: 3ff9ce81f11d405664ea6c1e450b56b2db403f02a39a249a97408da67635abcb
+- kind: chore
+- message: Align ESLint rules across packages
+- checksum: 63d29d152aed77f87aba7993bff942e8bd742017cb34dc1d9153e2b88d5afd4f
