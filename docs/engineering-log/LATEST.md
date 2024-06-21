@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18261
-- when: 2024-06-21T19:53:34Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 18262
+- when: 2024-06-21T20:20:44Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Expand roadmap for education module epics
-- checksum: f1ecdc0c996b57d9812ccb7d005f76448f6af2ee85c8185f478331872783fc09
+- kind: fix
+- message: fix: Fix exam attempt score rounding
+- checksum: 064da9146be62c03e8c41fb8d70aa9d8ebc8d8863481205ead2d73384c1544bc
