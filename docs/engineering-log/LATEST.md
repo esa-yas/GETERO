@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18241
-- when: 2024-06-21T11:03:22Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 18242
+- when: 2024-06-21T11:12:40Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
 - kind: feat
-- message: Add exam and question bank models for multi-tenant path
-- checksum: 132577aa1a9786c45c2cf2d9f6de570f66b9d6ff081c6b7e3cc6a174c5d96268
+- message: feat: Add LMS course and lesson schema
+- checksum: 1816e765792a15397718b9c1df959981905c6c2232cc2bb762ad474ebaa12fc1
