@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18247 / 37897
+Progress: 18248 / 37897
 
-- `2024-06-20T08:01:10Z` — **Priya Nair**: Add certificate issuance records
 - `2024-06-20T09:24:31Z` — **Elena Rossi**: Add task comments and mentions in API gateway
 - `2024-06-20T09:52:57Z` — **Sofia Park**: refactor: Refactor CRM repositories for tenant scoping
 - `2024-06-20T10:32:39Z` — **Priya Nair**: test: Add leave approval workflow tests with better error codes
@@ -44,3 +43,4 @@ Progress: 18247 / 37897
 - `2024-06-21T11:56:00Z` — **Amira Hassan**: Fix exam attempt score rounding (#1245)
 - `2024-06-21T12:06:32Z` — **Noah Okonkwo**: Extract project permission checks shared helper for multi-tenant path
 - `2024-06-21T12:20:30Z` — **Sofia Park**: Add project kanban move regression tests
+- `2024-06-21T12:55:06Z` — **Sofia Park**: refactor: Reorganize Fastify plugin registration order
