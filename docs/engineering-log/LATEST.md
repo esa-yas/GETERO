@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18235
-- when: 2024-06-21T05:47:21Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 18236
+- when: 2024-06-21T07:17:14Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix soft-deleted customers appearing in search behind feature flag
-- checksum: 2eb795bb234ceeb124339af8a70475f5cd3f238b3d1d259c08397ddbf0c00c44
+- kind: feat
+- message: feat: Add CRM customer profile model
+- checksum: 34f2498f74da6e8d9fe8e1cabc7f41d6a95ec95b90ccbc9b5aaa0238b8453c6a
