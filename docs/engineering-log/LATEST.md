@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18265
-- when: 2024-06-22T12:06:31Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 18266
+- when: 2024-06-22T14:17:12Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix pipeline stage reorder off-by-one after incident review
-- checksum: 3d79bc9773c0e475fd67bc07a6dedae138b5b1b872a1e3527475e75fcef45917
+- kind: chore
+- message: Upgrade Prisma and regenerate client
+- checksum: 02d37b7876f1d363263cbabbc18420b1b4e826ffb9ac3a7095139ff900b3733d
