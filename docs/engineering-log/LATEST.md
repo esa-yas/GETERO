@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18269
-- when: 2024-06-22T19:04:50Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 18270
+- when: 2024-06-22T19:06:15Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: feat
-- message: Add Kanban column configuration per project
-- checksum: 1ece088ac061415373e7795e4445884ac6095c5ebb6bb113b77c4bc4b2df354f
+- kind: fix
+- message: fix: Fix attendance timezone boundary after incident review
+- checksum: 1d3c53cf7fe00fbe169ed6abd9851cd142c617730326a7371078e1bc9c01a6a4
