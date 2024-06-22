@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18263 / 37897
+Progress: 18264 / 37897
 
-- `2024-06-20T18:15:47Z` — **Amira Hassan**: Normalize list DTO mappers across modules (#1224)
 - `2024-06-20T19:38:47Z` — **Leo Petrov**: Batch notification inserts for burst events
 - `2024-06-20T20:31:11Z` — **Hannah Lind**: fix: Fix soft-deleted customers appearing in search
 - `2024-06-20T22:16:44Z` — **Noah Okonkwo**: Restrict role assignment to org admins with better error codes
@@ -44,3 +43,4 @@ Progress: 18263 / 37897
 - `2024-06-21T19:53:34Z` — **Amira Hassan**: docs: Expand roadmap for education module epics
 - `2024-06-21T20:20:44Z` — **Noah Okonkwo**: fix: Fix exam attempt score rounding
 - `2024-06-21T20:28:55Z` — **Riley Brooks**: Add milestone tracking for projects after incident review
+- `2024-06-22T10:11:11Z` — **Amira Hassan**: Bump Fastify and security-related plugins (#1264)
