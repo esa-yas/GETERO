@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18266
-- when: 2024-06-22T14:17:12Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 18267
+- when: 2024-06-22T14:31:54Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
 - kind: chore
-- message: Upgrade Prisma and regenerate client
-- checksum: 02d37b7876f1d363263cbabbc18420b1b4e826ffb9ac3a7095139ff900b3733d
+- message: Align ESLint rules across packages behind feature flag
+- checksum: d42346fef4cc2bc6f037a0aa5c1dfa203899b47529518311e42e11fae3853b88

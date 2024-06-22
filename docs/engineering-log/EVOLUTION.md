@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18266 / 37897
+Progress: 18267 / 37897
 
-- `2024-06-20T22:16:44Z` — **Noah Okonkwo**: Restrict role assignment to org admins with better error codes
 - `2024-06-20T23:34:15Z` — **Noah Okonkwo**: Refresh seed data for demo organization in API gateway
 - `2024-06-21T01:05:40Z` — **Noah Okonkwo**: Add learning path composition
 - `2024-06-21T01:11:52Z` — **Marcus Webb**: feat: Add attendance clock-in/out endpoints
@@ -44,3 +43,4 @@ Progress: 18266 / 37897
 - `2024-06-22T10:11:11Z` — **Amira Hassan**: Bump Fastify and security-related plugins (#1264)
 - `2024-06-22T12:06:31Z` — **Sofia Park**: fix: Fix pipeline stage reorder off-by-one after incident review
 - `2024-06-22T14:17:12Z` — **Priya Nair**: Upgrade Prisma and regenerate client
+- `2024-06-22T14:31:54Z` — **Diego Alvarez**: Align ESLint rules across packages behind feature flag
