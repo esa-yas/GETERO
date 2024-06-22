@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18267
-- when: 2024-06-22T14:31:54Z
+- commit_index: 18268
+- when: 2024-06-22T15:16:56Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
 - kind: chore
-- message: Align ESLint rules across packages behind feature flag
-- checksum: d42346fef4cc2bc6f037a0aa5c1dfa203899b47529518311e42e11fae3853b88
+- message: chore: Refresh seed data for demo organization across packages
+- checksum: 088257d53d187e271ac24ed589bc7c3546a2b30ab6d76556c7d99d8d382e00fb
