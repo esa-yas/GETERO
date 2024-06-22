@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18264
-- when: 2024-06-22T10:11:11Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 18265
+- when: 2024-06-22T12:06:31Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: chore
-- message: Bump Fastify and security-related plugins (#1264)
-- checksum: d754ebd5eac5bb548593cea6be2dccd834799052f5ac886ac43984fd78e924c8
+- kind: fix
+- message: fix: Fix pipeline stage reorder off-by-one after incident review
+- checksum: 3d79bc9773c0e475fd67bc07a6dedae138b5b1b872a1e3527475e75fcef45917
