@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18273 / 37897
+Progress: 18274 / 37897
 
-- `2024-06-21T04:44:01Z` — **Ava Chen**: Document LMS certificate generation rules
 - `2024-06-21T05:47:21Z` — **Grace Osei**: fix: Fix soft-deleted customers appearing in search behind feature flag
 - `2024-06-21T07:17:14Z` — **Noah Okonkwo**: feat: Add CRM customer profile model
 - `2024-06-21T08:37:00Z` — **Leo Petrov**: Add LMS course and lesson schema with better error codes
@@ -44,3 +43,4 @@ Progress: 18273 / 37897
 - `2024-06-22T20:34:47Z` — **Theo Martin**: Add covering indexes for task board queries with better error codes
 - `2024-06-23T06:10:35Z` — **Sofia Park**: perf: Cache dashboard KPI partial aggregates across packages
 - `2024-06-23T07:28:42Z` — **Grace Osei**: Add customer communication history notes after incident review
+- `2024-06-23T12:34:00Z` — **Grace Osei**: docs: Expand roadmap for education module epics behind feature flag

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18273
-- when: 2024-06-23T07:28:42Z
+- commit_index: 18274
+- when: 2024-06-23T12:34:00Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: feat
-- message: Add customer communication history notes after incident review
-- checksum: 93c6e35df15a4f558b578eda6a697137cdce7d6792b1c34d1410fc90bcda88ca
+- kind: docs
+- message: docs: Expand roadmap for education module epics behind feature flag
+- checksum: 2e18e1873c39fe3e741d2e31125e119562c6d35606532da03c52edd95127d473
