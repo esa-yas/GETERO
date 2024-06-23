@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18275
-- when: 2024-06-23T16:39:13Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 18276
+- when: 2024-06-23T21:57:53Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix CRM search pagination total count
-- checksum: 3a3ffe7e9f47601b7edc1b453e79e3811f8d6504c38de41b1a5212f73bd9dee1
+- kind: perf
+- message: perf: Optimize customer search query performance
+- checksum: 3479e89e765a01b7d13f5d68673705f5e6d1cc89a232002708b18b45623c338f
