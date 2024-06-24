@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18303
-- when: 2024-06-24T16:52:53Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 18304
+- when: 2024-06-24T17:16:06Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix course enrollment capacity race
-- checksum: 89b75253ab5697867a737ff6b8f0a129f6a589ad21ccdb1111f607548aef58d1
+- kind: feat
+- message: feat: Add certificate issuance records in API gateway
+- checksum: 72e7f00646222a5252478debbd540ae7ee2fd754756e40a45d96929f45ef3085
