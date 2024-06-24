@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18286
-- when: 2024-06-24T09:42:31Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 18287
+- when: 2024-06-24T10:14:41Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: security
-- message: security: Add signed URL pattern for file downloads after incident review
-- checksum: 817271a17d69cbcc7baa0a178ea95e8a585749b1ff4e5a8961df02735a698ecf
+- kind: test
+- message: test: Add integration tests for lead conversion
+- checksum: 483f0e900dd166d986fa94fea80a5e5094eba4d3d789acf7053928ad09702acd
