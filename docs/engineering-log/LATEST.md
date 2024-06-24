@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18282
-- when: 2024-06-24T08:10:28Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 18283
+- when: 2024-06-24T08:33:06Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix exam attempt score rounding (#1282)
-- checksum: c1c7c8030964e02dd84ac178681c77a5bfb1758654464ee9ff578920c2481d66
+- kind: perf
+- message: Optimize customer search query performance behind feature flag
+- checksum: 46f10077b27efee13bdd33dd633a930fb114846dce30c0cfdf21b3804bd38309
