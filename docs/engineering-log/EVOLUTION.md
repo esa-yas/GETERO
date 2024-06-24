@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18302 / 37897
+Progress: 18303 / 37897
 
-- `2024-06-21T20:28:55Z` — **Riley Brooks**: Add milestone tracking for projects after incident review
 - `2024-06-22T10:11:11Z` — **Amira Hassan**: Bump Fastify and security-related plugins (#1264)
 - `2024-06-22T12:06:31Z` — **Sofia Park**: fix: Fix pipeline stage reorder off-by-one after incident review
 - `2024-06-22T14:17:12Z` — **Priya Nair**: Upgrade Prisma and regenerate client
@@ -44,3 +43,4 @@ Progress: 18302 / 37897
 - `2024-06-24T15:58:19Z` — **Noah Okonkwo**: fix: Fix attendance timezone boundary behind feature flag
 - `2024-06-24T16:10:43Z` — **Noah Okonkwo**: Add assignment submission flow across packages
 - `2024-06-24T16:26:24Z` — **Priya Nair**: Cache dashboard KPI partial aggregates after incident review
+- `2024-06-24T16:52:53Z` — **Leo Petrov**: Fix course enrollment capacity race
