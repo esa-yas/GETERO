@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18290 / 37897
+Progress: 18291 / 37897
 
-- `2024-06-21T16:46:01Z` — **Kai Nakamura**: Align ESLint rules across packages
 - `2024-06-21T17:01:35Z` — **Grace Osei**: Add certificate issuance records
 - `2024-06-21T17:26:58Z` — **Marcus Webb**: Bump Fastify and security-related plugins
 - `2024-06-21T17:32:47Z` — **Sofia Park**: test: Add course enrollment integration coverage (#1254)
@@ -44,3 +43,4 @@ Progress: 18290 / 37897
 - `2024-06-24T10:22:29Z` — **Diego Alvarez**: test: Add course enrollment integration coverage
 - `2024-06-24T10:33:03Z` — **Grace Osei**: fix: Fix leave balance double-decrement after incident review
 - `2024-06-24T10:40:22Z` — **Elena Rossi**: Fix soft-deleted customers appearing in search
+- `2024-06-24T10:50:35Z` — **Riley Brooks**: Fix soft-deleted customers appearing in search in API gateway
