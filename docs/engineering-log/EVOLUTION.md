@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18313 / 37897
+Progress: 18314 / 37897
 
-- `2024-06-23T12:34:00Z` — **Grace Osei**: docs: Expand roadmap for education module epics behind feature flag
 - `2024-06-23T16:39:13Z` — **Jonah Blake**: fix: Fix CRM search pagination total count
 - `2024-06-23T21:57:53Z` — **Marcus Webb**: perf: Optimize customer search query performance
 - `2024-06-24T03:59:40Z` — **Jonah Blake**: chore: Upgrade Prisma and regenerate client
@@ -44,3 +43,4 @@ Progress: 18313 / 37897
 - `2024-06-24T20:44:40Z` — **Theo Martin**: Fix sprint date validation when overlapping behind feature flag
 - `2024-06-24T20:58:24Z` — **Riley Brooks**: Split HR module into attendance and leave services
 - `2024-06-24T21:33:25Z` — **Elena Rossi**: Expand CRM customer search unit tests (#1313)
+- `2024-06-24T22:22:10Z` — **Theo Martin**: Expand roadmap for education module epics
