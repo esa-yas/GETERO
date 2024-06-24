@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18293 / 37897
+Progress: 18294 / 37897
 
-- `2024-06-21T17:32:47Z` — **Sofia Park**: test: Add course enrollment integration coverage (#1254)
 - `2024-06-21T17:36:09Z` — **Kai Nakamura**: Audit log permission grant/revoke events (#1255)
 - `2024-06-21T18:16:28Z` — **Amira Hassan**: Add leave approval workflow tests after incident review
 - `2024-06-21T18:45:41Z` — **Amira Hassan**: chore: Update React Query defaults for stale times after incident review
@@ -44,3 +43,4 @@ Progress: 18293 / 37897
 - `2024-06-24T10:50:35Z` — **Riley Brooks**: Fix soft-deleted customers appearing in search in API gateway
 - `2024-06-24T10:53:30Z` — **Diego Alvarez**: docs: Document CRM pipeline stage contracts with better error codes
 - `2024-06-24T11:48:57Z` — **Noah Okonkwo**: feat: Add notification center scaffolding in API gateway
+- `2024-06-24T12:52:55Z` — **Leo Petrov**: perf: Improve database indexing strategy for CRM behind feature flag

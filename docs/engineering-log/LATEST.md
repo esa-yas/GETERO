@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18293
-- when: 2024-06-24T11:48:57Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 18294
+- when: 2024-06-24T12:52:55Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add notification center scaffolding in API gateway
-- checksum: 921201e377d6ff95a4a9ef0bdae17dbed9550327924816f45680c7e1b2c815c5
+- kind: perf
+- message: perf: Improve database indexing strategy for CRM behind feature flag
+- checksum: cfd221962ac3433a3084989d565555852dba89458e292f3d7637f67284ca76ea
