@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18294 / 37897
+Progress: 18295 / 37897
 
-- `2024-06-21T17:36:09Z` — **Kai Nakamura**: Audit log permission grant/revoke events (#1255)
 - `2024-06-21T18:16:28Z` — **Amira Hassan**: Add leave approval workflow tests after incident review
 - `2024-06-21T18:45:41Z` — **Amira Hassan**: chore: Update React Query defaults for stale times after incident review
 - `2024-06-21T19:07:25Z` — **Leo Petrov**: Add leave approval workflow tests
@@ -44,3 +43,4 @@ Progress: 18294 / 37897
 - `2024-06-24T10:53:30Z` — **Diego Alvarez**: docs: Document CRM pipeline stage contracts with better error codes
 - `2024-06-24T11:48:57Z` — **Noah Okonkwo**: feat: Add notification center scaffolding in API gateway
 - `2024-06-24T12:52:55Z` — **Leo Petrov**: perf: Improve database indexing strategy for CRM behind feature flag
+- `2024-06-24T13:25:50Z` — **Marcus Webb**: security: Enforce tenant isolation on CRM list endpoints
