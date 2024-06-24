@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18297 / 37897
+Progress: 18298 / 37897
 
-- `2024-06-21T19:07:25Z` — **Leo Petrov**: Add leave approval workflow tests
 - `2024-06-21T19:37:43Z` — **Diego Alvarez**: refactor: Reorganize Fastify plugin registration order for multi-tenant path
 - `2024-06-21T19:52:28Z` — **Amira Hassan**: Add leave approval workflow tests (#1260)
 - `2024-06-21T19:53:34Z` — **Amira Hassan**: docs: Expand roadmap for education module epics
@@ -44,3 +43,4 @@ Progress: 18297 / 37897
 - `2024-06-24T13:25:50Z` — **Marcus Webb**: security: Enforce tenant isolation on CRM list endpoints
 - `2024-06-24T14:36:19Z` — **Marcus Webb**: Add Kanban column configuration per project for multi-tenant path
 - `2024-06-24T15:26:12Z` — **Priya Nair**: refactor: Refactor CRM repositories for tenant scoping
+- `2024-06-24T15:35:44Z` — **Priya Nair**: feat: Add project and task domain models
