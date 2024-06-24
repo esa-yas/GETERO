@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18305 / 37897
+Progress: 18306 / 37897
 
-- `2024-06-22T14:17:12Z` — **Priya Nair**: Upgrade Prisma and regenerate client
 - `2024-06-22T14:31:54Z` — **Diego Alvarez**: Align ESLint rules across packages behind feature flag
 - `2024-06-22T15:16:56Z` — **Diego Alvarez**: chore: Refresh seed data for demo organization across packages
 - `2024-06-22T19:04:50Z` — **Amira Hassan**: Add Kanban column configuration per project
@@ -44,3 +43,4 @@ Progress: 18305 / 37897
 - `2024-06-24T16:52:53Z` — **Leo Petrov**: Fix course enrollment capacity race
 - `2024-06-24T17:16:06Z` — **Priya Nair**: feat: Add certificate issuance records in API gateway
 - `2024-06-24T17:22:52Z` — **Hannah Lind**: Add skills taxonomy and employee skills
+- `2024-06-24T19:13:14Z` — **Diego Alvarez**: Add exam and question bank models (#1306)
