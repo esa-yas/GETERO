@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18284
-- when: 2024-06-24T09:24:19Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 18285
+- when: 2024-06-24T09:28:31Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix exam attempt score rounding with better error codes
-- checksum: 60f705b96fbcfb3f779508b0390552e59bf040b1a7540420d5a1fea64e2ca08e
+- kind: security
+- message: Add signed URL pattern for file downloads
+- checksum: 80c4bf85271f98af79e50ed991f39dd036add879c67bfdfb311e936ef3d03b63
