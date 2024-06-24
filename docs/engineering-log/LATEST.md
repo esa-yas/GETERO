@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18278
-- when: 2024-06-24T05:39:56Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 18279
+- when: 2024-06-24T07:00:47Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
 - kind: perf
-- message: perf: Optimize customer search query performance with better error codes
-- checksum: 6631ee47fdc7e8260ee01e4cc2e101079afd702535bc9b11b5cc017afd4859c6
+- message: perf: Improve database indexing strategy for CRM for multi-tenant path
+- checksum: bdd836321b6fd7829258f7e33444f717c1c7342f70733bf6d2ea1cdf64fcfb9e
