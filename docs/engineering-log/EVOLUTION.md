@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18311 / 37897
+Progress: 18312 / 37897
 
-- `2024-06-23T06:10:35Z` — **Sofia Park**: perf: Cache dashboard KPI partial aggregates across packages
 - `2024-06-23T07:28:42Z` — **Grace Osei**: Add customer communication history notes after incident review
 - `2024-06-23T12:34:00Z` — **Grace Osei**: docs: Expand roadmap for education module epics behind feature flag
 - `2024-06-23T16:39:13Z` — **Jonah Blake**: fix: Fix CRM search pagination total count
@@ -44,3 +43,4 @@ Progress: 18311 / 37897
 - `2024-06-24T20:11:47Z` — **Ava Chen**: perf: Cache dashboard KPI partial aggregates after incident review
 - `2024-06-24T20:17:33Z` — **Ava Chen**: Align ESLint rules across packages across packages
 - `2024-06-24T20:44:40Z` — **Theo Martin**: Fix sprint date validation when overlapping behind feature flag
+- `2024-06-24T20:58:24Z` — **Riley Brooks**: Split HR module into attendance and leave services
