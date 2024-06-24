@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18283
-- when: 2024-06-24T08:33:06Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 18284
+- when: 2024-06-24T09:24:19Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: perf
-- message: Optimize customer search query performance behind feature flag
-- checksum: 46f10077b27efee13bdd33dd633a930fb114846dce30c0cfdf21b3804bd38309
+- kind: fix
+- message: fix: Fix exam attempt score rounding with better error codes
+- checksum: 60f705b96fbcfb3f779508b0390552e59bf040b1a7540420d5a1fea64e2ca08e
