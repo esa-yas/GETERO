@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18287
-- when: 2024-06-24T10:14:41Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 18288
+- when: 2024-06-24T10:22:29Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
 - kind: test
-- message: test: Add integration tests for lead conversion
-- checksum: 483f0e900dd166d986fa94fea80a5e5094eba4d3d789acf7053928ad09702acd
+- message: test: Add course enrollment integration coverage
+- checksum: 9c8a2fd2f53c851e8a256c8c462bad81fc45af5bc7f306314690c6f628b79e00
