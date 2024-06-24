@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18291
-- when: 2024-06-24T10:50:35Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 18292
+- when: 2024-06-24T10:53:30Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix soft-deleted customers appearing in search in API gateway
-- checksum: 01512b363249cdca1b6d63cc4d41f1e2fb24a9438f9463be25c422f4ddba1fa5
+- kind: docs
+- message: docs: Document CRM pipeline stage contracts with better error codes
+- checksum: 286b51f7c9dbed70bb435e0ccf183be3cd921e4cd8fc0bc469bc9a64eb67f063
