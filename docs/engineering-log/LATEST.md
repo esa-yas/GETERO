@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18281
-- when: 2024-06-24T07:42:15Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 18282
+- when: 2024-06-24T08:10:28Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: test
-- message: Add contract validation schema tests
-- checksum: fbb2e35315bf301b39a96233742dfbe299b372b727c1fae0533becdb5ce6d2ad
+- kind: fix
+- message: Fix exam attempt score rounding (#1282)
+- checksum: c1c7c8030964e02dd84ac178681c77a5bfb1758654464ee9ff578920c2481d66

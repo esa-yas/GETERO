@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18281 / 37897
+Progress: 18282 / 37897
 
-- `2024-06-21T11:12:40Z` — **Kai Nakamura**: feat: Add LMS course and lesson schema
 - `2024-06-21T11:43:35Z` — **Diego Alvarez**: Add attendance clock-in/out endpoints
 - `2024-06-21T11:47:04Z` — **Marcus Webb**: docs: Expand roadmap for education module epics (#1244)
 - `2024-06-21T11:56:00Z` — **Amira Hassan**: Fix exam attempt score rounding (#1245)
@@ -44,3 +43,4 @@ Progress: 18281 / 37897
 - `2024-06-24T07:00:47Z` — **Kai Nakamura**: perf: Improve database indexing strategy for CRM for multi-tenant path
 - `2024-06-24T07:31:02Z` — **Theo Martin**: test: Expand CRM customer search unit tests behind feature flag
 - `2024-06-24T07:42:15Z` — **Theo Martin**: Add contract validation schema tests
+- `2024-06-24T08:10:28Z` — **Kai Nakamura**: Fix exam attempt score rounding (#1282)
