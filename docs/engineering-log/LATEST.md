@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18300
-- when: 2024-06-24T15:58:19Z
+- commit_index: 18301
+- when: 2024-06-24T16:10:43Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix attendance timezone boundary behind feature flag
-- checksum: b734309fcf7eda726e1cea71d6adbc0bf777fa9ab963a775f4d98d17a4614423
+- kind: feat
+- message: Add assignment submission flow across packages
+- checksum: a86325c88e9e5b014957f3b55382432c772c61d5f8a3617625be3663e77d43ab
