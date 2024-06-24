@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18289
-- when: 2024-06-24T10:33:03Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 18290
+- when: 2024-06-24T10:40:22Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
 - kind: fix
-- message: fix: Fix leave balance double-decrement after incident review
-- checksum: 56d3912e143a1e5160299be2724fdc18cbcd0fe61fbccc46b34f7fd94b58b986
+- message: Fix soft-deleted customers appearing in search
+- checksum: ccf846b063880a4c06558b29821fb754e250136ef518a287b4516fca48f2f58a
