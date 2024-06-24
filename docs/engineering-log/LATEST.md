@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18309
-- when: 2024-06-24T20:11:47Z
+- commit_index: 18310
+- when: 2024-06-24T20:17:33Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Cache dashboard KPI partial aggregates after incident review
-- checksum: f81c8ed89c8a2f1e9a86484632e8a9f21a98fcc5dab8f3e111bb73c9942bc5b4
+- kind: chore
+- message: Align ESLint rules across packages across packages
+- checksum: d8c48612947c0473832e90bec02e2355b22a72aa41a16c84641c6fad1ecb2548
