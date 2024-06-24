@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18276
-- when: 2024-06-23T21:57:53Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 18277
+- when: 2024-06-24T03:59:40Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Optimize customer search query performance
-- checksum: 3479e89e765a01b7d13f5d68673705f5e6d1cc89a232002708b18b45623c338f
+- kind: chore
+- message: chore: Upgrade Prisma and regenerate client
+- checksum: d7e09ecc9e3d8e25e057fb081ed0df55c3237719df3d81eed74f317134ff52ec
