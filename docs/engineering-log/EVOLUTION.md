@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18299 / 37897
+Progress: 18300 / 37897
 
-- `2024-06-21T19:52:28Z` — **Amira Hassan**: Add leave approval workflow tests (#1260)
 - `2024-06-21T19:53:34Z` — **Amira Hassan**: docs: Expand roadmap for education module epics
 - `2024-06-21T20:20:44Z` — **Noah Okonkwo**: fix: Fix exam attempt score rounding
 - `2024-06-21T20:28:55Z` — **Riley Brooks**: Add milestone tracking for projects after incident review
@@ -44,3 +43,4 @@ Progress: 18299 / 37897
 - `2024-06-24T15:26:12Z` — **Priya Nair**: refactor: Refactor CRM repositories for tenant scoping
 - `2024-06-24T15:35:44Z` — **Priya Nair**: feat: Add project and task domain models
 - `2024-06-24T15:49:33Z` — **Ava Chen**: feat: Add task comments and mentions
+- `2024-06-24T15:58:19Z` — **Noah Okonkwo**: fix: Fix attendance timezone boundary behind feature flag
