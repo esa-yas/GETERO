@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18331
-- when: 2024-06-25T14:45:39Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 18332
+- when: 2024-06-25T15:23:53Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix soft-deleted customers appearing in search after incident review
-- checksum: 90cc64aadd6084669b7a34d66dfec2b2fc03d71b2de3814387c881868f0b7a2d
+- kind: refactor
+- message: Normalize list DTO mappers across modules
+- checksum: 3c8e13381afac748b6d14b10af6efcca7e9b35a2a8d4451190c3d3a9d2ea5912
