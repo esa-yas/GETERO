@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18341
-- when: 2024-06-25T19:03:14Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 18342
+- when: 2024-06-25T19:35:11Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix leave balance double-decrement after incident review
-- checksum: a4c15a535e73df352028495be5326822cbf11a9c21bfab6a5bb1db4dac2f1412
+- kind: feat
+- message: Add employee profile linked to users behind feature flag
+- checksum: bfc3e8c64e3849a025592e0ac040e89b605a087d479033dcbadf33f2e65fb5fc
