@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18332
-- when: 2024-06-25T15:23:53Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 18333
+- when: 2024-06-25T16:10:34Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: refactor
-- message: Normalize list DTO mappers across modules
-- checksum: 3c8e13381afac748b6d14b10af6efcca7e9b35a2a8d4451190c3d3a9d2ea5912
+- kind: docs
+- message: docs: Update API docs for project time entries for multi-tenant path
+- checksum: 05c9217789c95e374e1c2e13f71c0c7f1d9034934dd09ed61c383cc01fccdda1
