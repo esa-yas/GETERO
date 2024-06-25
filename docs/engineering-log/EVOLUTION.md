@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18343 / 37897
+Progress: 18344 / 37897
 
-- `2024-06-24T17:16:06Z` — **Priya Nair**: feat: Add certificate issuance records in API gateway
 - `2024-06-24T17:22:52Z` — **Hannah Lind**: Add skills taxonomy and employee skills
 - `2024-06-24T19:13:14Z` — **Diego Alvarez**: Add exam and question bank models (#1306)
 - `2024-06-24T19:57:45Z` — **Sofia Park**: Add course enrollment integration coverage
@@ -44,3 +43,4 @@ Progress: 18343 / 37897
 - `2024-06-25T19:03:14Z` — **Sofia Park**: Fix leave balance double-decrement after incident review
 - `2024-06-25T19:35:11Z` — **Kai Nakamura**: Add employee profile linked to users behind feature flag
 - `2024-06-25T20:44:47Z` — **Grace Osei**: Simplify LMS progress calculation pipeline after incident review
+- `2024-06-25T22:50:52Z` — **Riley Brooks**: security: Add signed URL pattern for file downloads in API gateway
