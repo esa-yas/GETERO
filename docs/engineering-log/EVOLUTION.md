@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18340 / 37897
+Progress: 18341 / 37897
 
-- `2024-06-24T16:10:43Z` — **Noah Okonkwo**: Add assignment submission flow across packages
 - `2024-06-24T16:26:24Z` — **Priya Nair**: Cache dashboard KPI partial aggregates after incident review
 - `2024-06-24T16:52:53Z` — **Leo Petrov**: Fix course enrollment capacity race
 - `2024-06-24T17:16:06Z` — **Priya Nair**: feat: Add certificate issuance records in API gateway
@@ -44,3 +43,4 @@ Progress: 18340 / 37897
 - `2024-06-25T17:49:38Z` — **Noah Okonkwo**: Add LMS course and lesson schema in API gateway
 - `2024-06-25T18:17:45Z` — **Kai Nakamura**: feat: Add lesson progress tracking
 - `2024-06-25T19:03:06Z` — **Hannah Lind**: Optimize customer search query performance behind feature flag
+- `2024-06-25T19:03:14Z` — **Sofia Park**: Fix leave balance double-decrement after incident review
