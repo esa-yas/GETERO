@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18315
-- when: 2024-06-24T23:36:37Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 18316
+- when: 2024-06-25T06:48:56Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix exam attempt score rounding
-- checksum: 6cd412088b74af03c11f3c5479f67c48798957d5853ad51b127d373cba5522e9
+- kind: feat
+- message: Add CRM customer profile model for multi-tenant path
+- checksum: 0ee864644888a1dfc83bef6ef96ac6d560673f299dfe9f51e412c32cbc98d22c
