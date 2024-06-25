@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18326
-- when: 2024-06-25T12:18:06Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 18327
+- when: 2024-06-25T12:39:08Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: feat
-- message: Add skills taxonomy and employee skills
-- checksum: bed7be57edb87f10749accbce7529c5c608a93334ca18ffc762ff3953532395b
+- kind: perf
+- message: perf: Improve database indexing strategy for CRM
+- checksum: 6d0de5faace7460c7265ce1422ed55ae9619233f5216a4e7106a725e198264ab
