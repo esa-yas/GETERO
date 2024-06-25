@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18333
-- when: 2024-06-25T16:10:34Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 18334
+- when: 2024-06-25T16:23:02Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: docs
-- message: docs: Update API docs for project time entries for multi-tenant path
-- checksum: 05c9217789c95e374e1c2e13f71c0c7f1d9034934dd09ed61c383cc01fccdda1
+- kind: feat
+- message: Add Kanban column configuration per project behind feature flag
+- checksum: 646d97b69a03ca3908385463aba992ef209b1fe612418f6b0ee499e975132272
