@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18325
-- when: 2024-06-25T11:36:14Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 18326
+- when: 2024-06-25T12:18:06Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix file upload MIME allowlist bypass
-- checksum: a48ac9431078ba837eebcf7213851befc0f7f214bb62e74b12346074a28af5dc
+- kind: feat
+- message: Add skills taxonomy and employee skills
+- checksum: bed7be57edb87f10749accbce7529c5c608a93334ca18ffc762ff3953532395b
