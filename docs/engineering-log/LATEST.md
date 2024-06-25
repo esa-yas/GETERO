@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18337
-- when: 2024-06-25T17:24:57Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 18338
+- when: 2024-06-25T17:49:38Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix leave balance double-decrement with better error codes
-- checksum: c7cc6a7aeac06737c4c749ac0b5b89fc7db063b3b4607cc6899f63d59655319c
+- kind: feat
+- message: Add LMS course and lesson schema in API gateway
+- checksum: eac7fec2e925414ba98b5474d8b93fb1f48955664b55d556453b2d1fbf1e3d2e
