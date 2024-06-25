@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18321
-- when: 2024-06-25T09:17:02Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 18322
+- when: 2024-06-25T09:35:17Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add file attachment metadata model (#1321)
-- checksum: b19100a6cfba13aaf7ed931347d87a346167a508c39991047056f60d59f87076
+- kind: refactor
+- message: Split HR module into attendance and leave services
+- checksum: baa321104052c0edfd2c14dba39724d69efccbcccba3cfa3860ecdfc1ae8d8a3
