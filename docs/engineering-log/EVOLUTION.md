@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18327 / 37897
+Progress: 18328 / 37897
 
-- `2024-06-24T10:22:29Z` — **Diego Alvarez**: test: Add course enrollment integration coverage
 - `2024-06-24T10:33:03Z` — **Grace Osei**: fix: Fix leave balance double-decrement after incident review
 - `2024-06-24T10:40:22Z` — **Elena Rossi**: Fix soft-deleted customers appearing in search
 - `2024-06-24T10:50:35Z` — **Riley Brooks**: Fix soft-deleted customers appearing in search in API gateway
@@ -44,3 +43,4 @@ Progress: 18327 / 37897
 - `2024-06-25T11:36:14Z` — **Amira Hassan**: fix: Fix file upload MIME allowlist bypass
 - `2024-06-25T12:18:06Z` — **Marcus Webb**: Add skills taxonomy and employee skills
 - `2024-06-25T12:39:08Z` — **Noah Okonkwo**: perf: Improve database indexing strategy for CRM
+- `2024-06-25T14:01:39Z` — **Priya Nair**: chore: Refresh seed data for demo organization
