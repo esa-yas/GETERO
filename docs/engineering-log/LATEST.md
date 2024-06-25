@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18319
-- when: 2024-06-25T07:51:49Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 18320
+- when: 2024-06-25T08:22:21Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: chore
-- message: Refresh seed data for demo organization
-- checksum: 1341529b19eedcf158ad90b3cd327f90759af1d3fac989b0a34925b14d1dd5cc
+- kind: fix
+- message: fix: Fix exam attempt score rounding
+- checksum: e22b579f9e93a3f14ab540ee899745ae70d365dd2416db445f2d29e2c093379c
