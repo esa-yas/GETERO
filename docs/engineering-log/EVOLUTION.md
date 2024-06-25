@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18330 / 37897
+Progress: 18331 / 37897
 
-- `2024-06-24T10:50:35Z` — **Riley Brooks**: Fix soft-deleted customers appearing in search in API gateway
 - `2024-06-24T10:53:30Z` — **Diego Alvarez**: docs: Document CRM pipeline stage contracts with better error codes
 - `2024-06-24T11:48:57Z` — **Noah Okonkwo**: feat: Add notification center scaffolding in API gateway
 - `2024-06-24T12:52:55Z` — **Leo Petrov**: perf: Improve database indexing strategy for CRM behind feature flag
@@ -44,3 +43,4 @@ Progress: 18330 / 37897
 - `2024-06-25T14:01:39Z` — **Priya Nair**: chore: Refresh seed data for demo organization
 - `2024-06-25T14:20:44Z` — **Priya Nair**: feat: Add lead capture and qualification workflow behind feature flag
 - `2024-06-25T14:42:50Z` — **Riley Brooks**: Add attendance clock-in/out endpoints behind feature flag
+- `2024-06-25T14:45:39Z` — **Riley Brooks**: fix: Fix soft-deleted customers appearing in search after incident review
