@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18320
-- when: 2024-06-25T08:22:21Z
+- commit_index: 18321
+- when: 2024-06-25T09:17:02Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix exam attempt score rounding
-- checksum: e22b579f9e93a3f14ab540ee899745ae70d365dd2416db445f2d29e2c093379c
+- kind: feat
+- message: feat: Add file attachment metadata model (#1321)
+- checksum: b19100a6cfba13aaf7ed931347d87a346167a508c39991047056f60d59f87076
