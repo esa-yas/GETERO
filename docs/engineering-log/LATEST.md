@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18339
-- when: 2024-06-25T18:17:45Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 18340
+- when: 2024-06-25T19:03:06Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add lesson progress tracking
-- checksum: b9f9887db6bf327a94e05ae5b8884f268809f3132267e574df36ecfbd3835f89
+- kind: perf
+- message: Optimize customer search query performance behind feature flag
+- checksum: a84096567c9ad680ceac03985cd9c6d51c78a904412147c04b54115193a1041f
