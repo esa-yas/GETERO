@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18336
-- when: 2024-06-25T16:26:40Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 18337
+- when: 2024-06-25T17:24:57Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: perf
-- message: Improve database indexing strategy for CRM
-- checksum: 6d0d6ec42d072be866b6885dbe0bc3db0a497ba4ce524771224dd9dc90b008e1
+- kind: fix
+- message: fix: Fix leave balance double-decrement with better error codes
+- checksum: c7cc6a7aeac06737c4c749ac0b5b89fc7db063b3b4607cc6899f63d59655319c

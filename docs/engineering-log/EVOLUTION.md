@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18336 / 37897
+Progress: 18337 / 37897
 
-- `2024-06-24T15:26:12Z` — **Priya Nair**: refactor: Refactor CRM repositories for tenant scoping
 - `2024-06-24T15:35:44Z` — **Priya Nair**: feat: Add project and task domain models
 - `2024-06-24T15:49:33Z` — **Ava Chen**: feat: Add task comments and mentions
 - `2024-06-24T15:58:19Z` — **Noah Okonkwo**: fix: Fix attendance timezone boundary behind feature flag
@@ -44,3 +43,4 @@ Progress: 18336 / 37897
 - `2024-06-25T16:23:02Z` — **Kai Nakamura**: Add Kanban column configuration per project behind feature flag
 - `2024-06-25T16:23:43Z` — **Kai Nakamura**: feat: Add assignment submission flow after incident review
 - `2024-06-25T16:26:40Z` — **Noah Okonkwo**: Improve database indexing strategy for CRM
+- `2024-06-25T17:24:57Z` — **Priya Nair**: fix: Fix leave balance double-decrement with better error codes
