@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18342
-- when: 2024-06-25T19:35:11Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 18343
+- when: 2024-06-25T20:44:47Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: feat
-- message: Add employee profile linked to users behind feature flag
-- checksum: bfc3e8c64e3849a025592e0ac040e89b605a087d479033dcbadf33f2e65fb5fc
+- kind: refactor
+- message: Simplify LMS progress calculation pipeline after incident review
+- checksum: 2100f827d4da3a776c91068b6e83c5f88c77e73b3e6837d93a2e98a486d49ded
