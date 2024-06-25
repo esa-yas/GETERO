@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18324
-- when: 2024-06-25T10:56:42Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 18325
+- when: 2024-06-25T11:36:14Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
 - kind: fix
-- message: Fix file upload MIME allowlist bypass (#1324)
-- checksum: d8e1bd7cd0be2a5a0272df878f9679f39ad59233bbf96f5f4ee76d5d5bfc726a
+- message: fix: Fix file upload MIME allowlist bypass
+- checksum: a48ac9431078ba837eebcf7213851befc0f7f214bb62e74b12346074a28af5dc
