@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18338 / 37897
+Progress: 18339 / 37897
 
-- `2024-06-24T15:49:33Z` — **Ava Chen**: feat: Add task comments and mentions
 - `2024-06-24T15:58:19Z` — **Noah Okonkwo**: fix: Fix attendance timezone boundary behind feature flag
 - `2024-06-24T16:10:43Z` — **Noah Okonkwo**: Add assignment submission flow across packages
 - `2024-06-24T16:26:24Z` — **Priya Nair**: Cache dashboard KPI partial aggregates after incident review
@@ -44,3 +43,4 @@ Progress: 18338 / 37897
 - `2024-06-25T16:26:40Z` — **Noah Okonkwo**: Improve database indexing strategy for CRM
 - `2024-06-25T17:24:57Z` — **Priya Nair**: fix: Fix leave balance double-decrement with better error codes
 - `2024-06-25T17:49:38Z` — **Noah Okonkwo**: Add LMS course and lesson schema in API gateway
+- `2024-06-25T18:17:45Z` — **Kai Nakamura**: feat: Add lesson progress tracking
