@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18344
-- when: 2024-06-25T22:50:52Z
+- commit_index: 18345
+- when: 2024-06-25T23:44:34Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: security
-- message: security: Add signed URL pattern for file downloads in API gateway
-- checksum: 156a90bb1a353817612b8fcaeae4a4a90f210381440fc38221c73187da928049
+- kind: fix
+- message: fix: Fix race condition in notification queue in API gateway
+- checksum: 2787a11b16edce851e0c2cbd82bf21c337890c48e19a82bd2a0fd7c8904e00f6
