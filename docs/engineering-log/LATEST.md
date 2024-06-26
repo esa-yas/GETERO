@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18363
-- when: 2024-06-26T16:16:44Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 18364
+- when: 2024-06-26T16:49:29Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
 - kind: feat
-- message: Add employment contract storage model across packages
-- checksum: 7b65610caee34f88d5c23468ae6c7f65a663c60f6837289b8f686799ff0639e3
+- message: Add webhook endpoint registration
+- checksum: 457963fce136841ae266bee569f522b5d4e08ae96ff4491362340dd7a1409bc8
