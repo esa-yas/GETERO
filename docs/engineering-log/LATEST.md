@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18359
-- when: 2024-06-26T13:56:59Z
+- commit_index: 18360
+- when: 2024-06-26T14:25:58Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: perf
-- message: Optimize customer search query performance (#1359)
-- checksum: 11bbdc5c6a07e47fcd742bdd851bb00e18f1fafe22fd99b5747ab76ddc78d12f
+- kind: fix
+- message: Fix sprint date validation when overlapping (#1360)
+- checksum: efc50d97114a777fe3a17094278b74d11c57e8d948cc392479f9ebf77e880ebc
