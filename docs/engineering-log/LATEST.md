@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18347
-- when: 2024-06-26T01:32:48Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 18348
+- when: 2024-06-26T02:19:47Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Update React Query defaults for stale times
-- checksum: fd89fe28d5455b48a27f2f69eb93930588878778e2f660929e9d0df3ec782123
+- kind: fix
+- message: fix: Fix WebSocket reconnect storm on mobile networks
+- checksum: dcd8543327bbb794d20226ac7bd742da1a2472988fdc2bea39186e59592eaa8f
