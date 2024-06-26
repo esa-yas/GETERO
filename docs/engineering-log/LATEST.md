@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18358
-- when: 2024-06-26T13:45:44Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 18359
+- when: 2024-06-26T13:56:59Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add performance review cycle entities in API gateway
-- checksum: 6ce4e0d678e5881d071e040d1aef728670a097743f9b7dbeaa03352f43584edb
+- kind: perf
+- message: Optimize customer search query performance (#1359)
+- checksum: 11bbdc5c6a07e47fcd742bdd851bb00e18f1fafe22fd99b5747ab76ddc78d12f
