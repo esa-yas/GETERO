@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18349 / 37897
+Progress: 18350 / 37897
 
-- `2024-06-24T20:17:33Z` — **Ava Chen**: Align ESLint rules across packages across packages
 - `2024-06-24T20:44:40Z` — **Theo Martin**: Fix sprint date validation when overlapping behind feature flag
 - `2024-06-24T20:58:24Z` — **Riley Brooks**: Split HR module into attendance and leave services
 - `2024-06-24T21:33:25Z` — **Elena Rossi**: Expand CRM customer search unit tests (#1313)
@@ -44,3 +43,4 @@ Progress: 18349 / 37897
 - `2024-06-26T01:32:48Z` — **Noah Okonkwo**: chore: Update React Query defaults for stale times
 - `2024-06-26T02:19:47Z` — **Grace Osei**: fix: Fix WebSocket reconnect storm on mobile networks
 - `2024-06-26T07:42:25Z` — **Jonah Blake**: security: Restrict role assignment to org admins
+- `2024-06-26T08:00:48Z` — **Leo Petrov**: fix: Fix exam attempt score rounding after incident review
