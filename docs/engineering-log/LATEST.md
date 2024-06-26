@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18368
-- when: 2024-06-26T18:23:25Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 18369
+- when: 2024-06-26T18:40:20Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: security
-- message: security: Restrict role assignment to org admins behind feature flag
-- checksum: 4832711d953f5204c2cb9276eb2e5254d6270d28b3d0002f45dfd60c429d0dcf
+- kind: feat
+- message: feat: Add API key management for integrations behind feature flag
+- checksum: 7b7ca4813a341e2be8e809fa6019e98e7b3a55f8c936605ea30b7379a645400d
