@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18351 / 37897
+Progress: 18352 / 37897
 
-- `2024-06-24T20:58:24Z` — **Riley Brooks**: Split HR module into attendance and leave services
 - `2024-06-24T21:33:25Z` — **Elena Rossi**: Expand CRM customer search unit tests (#1313)
 - `2024-06-24T22:22:10Z` — **Theo Martin**: Expand roadmap for education module epics
 - `2024-06-24T23:36:37Z` — **Theo Martin**: Fix exam attempt score rounding
@@ -44,3 +43,4 @@ Progress: 18351 / 37897
 - `2024-06-26T07:42:25Z` — **Jonah Blake**: security: Restrict role assignment to org admins
 - `2024-06-26T08:00:48Z` — **Leo Petrov**: fix: Fix exam attempt score rounding after incident review
 - `2024-06-26T08:01:14Z` — **Jonah Blake**: Refresh seed data for demo organization after incident review
+- `2024-06-26T09:05:02Z` — **Priya Nair**: test: Add leave approval workflow tests
