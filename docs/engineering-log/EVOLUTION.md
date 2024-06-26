@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18370 / 37897
+Progress: 18371 / 37897
 
-- `2024-06-25T14:45:39Z` — **Riley Brooks**: fix: Fix soft-deleted customers appearing in search after incident review
 - `2024-06-25T15:23:53Z` — **Leo Petrov**: Normalize list DTO mappers across modules
 - `2024-06-25T16:10:34Z` — **Ava Chen**: docs: Update API docs for project time entries for multi-tenant path
 - `2024-06-25T16:23:02Z` — **Kai Nakamura**: Add Kanban column configuration per project behind feature flag
@@ -44,3 +43,4 @@ Progress: 18370 / 37897
 - `2024-06-26T18:23:25Z` — **Diego Alvarez**: security: Restrict role assignment to org admins behind feature flag
 - `2024-06-26T18:40:20Z` — **Sofia Park**: feat: Add API key management for integrations behind feature flag
 - `2024-06-26T18:44:32Z` — **Amira Hassan**: Add employee profile linked to users behind feature flag
+- `2024-06-26T19:39:38Z` — **Priya Nair**: Simplify LMS progress calculation pipeline in API gateway

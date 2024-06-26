@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18370
-- when: 2024-06-26T18:44:32Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 18371
+- when: 2024-06-26T19:39:38Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 1
-- kind: feat
-- message: Add employee profile linked to users behind feature flag
-- checksum: 1ab59c235d58b76071c7fbed0f29e9b3861efbf9577cf16ae7a3eb68de2c2b0d
+- kind: refactor
+- message: Simplify LMS progress calculation pipeline in API gateway
+- checksum: 0d7743e2ea0866fe18602dba3cb0ba93185fe45d6a331097c839c0d19e91711d
