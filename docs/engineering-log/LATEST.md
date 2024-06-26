@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18356
-- when: 2024-06-26T12:42:36Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 18357
+- when: 2024-06-26T13:20:15Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix sprint date validation when overlapping
-- checksum: 51ce83873383a68c3dc74a34735a7d0f90db801296779b5c5bcc40dd46f8a74b
+- kind: test
+- message: test: Add integration tests for lead conversion
+- checksum: 3ef762a9b21803f2a3367e93a279b5c1540f81bd4876f6a4df0d6ad1ce42ca9a
