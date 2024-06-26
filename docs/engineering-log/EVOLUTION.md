@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18360 / 37897
+Progress: 18361 / 37897
 
-- `2024-06-25T09:17:02Z` — **Diego Alvarez**: feat: Add file attachment metadata model (#1321)
 - `2024-06-25T09:35:17Z` — **Priya Nair**: Split HR module into attendance and leave services
 - `2024-06-25T09:45:01Z` — **Kai Nakamura**: Add project kanban move regression tests behind feature flag
 - `2024-06-25T10:56:42Z` — **Noah Okonkwo**: Fix file upload MIME allowlist bypass (#1324)
@@ -44,3 +43,4 @@ Progress: 18360 / 37897
 - `2024-06-26T13:45:44Z` — **Grace Osei**: feat: Add performance review cycle entities in API gateway
 - `2024-06-26T13:56:59Z` — **Amira Hassan**: Optimize customer search query performance (#1359)
 - `2024-06-26T14:25:58Z` — **Amira Hassan**: Fix sprint date validation when overlapping (#1360)
+- `2024-06-26T15:52:22Z` — **Theo Martin**: feat: Add assignment submission flow behind feature flag
