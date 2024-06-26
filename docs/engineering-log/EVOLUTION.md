@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18353 / 37897
+Progress: 18354 / 37897
 
-- `2024-06-24T22:22:10Z` — **Theo Martin**: Expand roadmap for education module epics
 - `2024-06-24T23:36:37Z` — **Theo Martin**: Fix exam attempt score rounding
 - `2024-06-25T06:48:56Z` — **Grace Osei**: Add CRM customer profile model for multi-tenant path
 - `2024-06-25T07:28:28Z` — **Leo Petrov**: test: Add contract validation schema tests for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 18353 / 37897
 - `2024-06-26T08:01:14Z` — **Jonah Blake**: Refresh seed data for demo organization after incident review
 - `2024-06-26T09:05:02Z` — **Priya Nair**: test: Add leave approval workflow tests
 - `2024-06-26T09:38:19Z` — **Priya Nair**: fix: Fix CRM search pagination total count
+- `2024-06-26T10:55:47Z` — **Elena Rossi**: fix: Fix sprint date validation when overlapping behind feature flag
