@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18361
-- when: 2024-06-26T15:52:22Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 18362
+- when: 2024-06-26T15:53:55Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add assignment submission flow behind feature flag
-- checksum: 577fd6a259c476c96d4bba77040556784b6faaef0ce7cf51b018573ac78f7ff4
+- message: Add CRM customer profile model
+- checksum: 424e0a7946a7b37f3b3b25579f5df780bd309141b0ae62cbd4c696b792e00657
