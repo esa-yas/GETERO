@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18365
-- when: 2024-06-26T18:02:13Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 18366
+- when: 2024-06-26T18:07:59Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: feat
-- message: Add exam and question bank models
-- checksum: ac5914c7110bb8a96604c465d3e6dfdb46ac70d09d0c8005a9eb9f552de82e63
+- kind: chore
+- message: chore: Update React Query defaults for stale times across packages
+- checksum: 18799e43e915a3e5b9cf1fa49bf2c8b164fa07a9ee230b98219381c7119626a5

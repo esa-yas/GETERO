@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18365 / 37897
+Progress: 18366 / 37897
 
-- `2024-06-25T12:18:06Z` — **Marcus Webb**: Add skills taxonomy and employee skills
 - `2024-06-25T12:39:08Z` — **Noah Okonkwo**: perf: Improve database indexing strategy for CRM
 - `2024-06-25T14:01:39Z` — **Priya Nair**: chore: Refresh seed data for demo organization
 - `2024-06-25T14:20:44Z` — **Priya Nair**: feat: Add lead capture and qualification workflow behind feature flag
@@ -44,3 +43,4 @@ Progress: 18365 / 37897
 - `2024-06-26T16:16:44Z` — **Amira Hassan**: Add employment contract storage model across packages
 - `2024-06-26T16:49:29Z` — **Kai Nakamura**: Add webhook endpoint registration
 - `2024-06-26T18:02:13Z` — **Priya Nair**: Add exam and question bank models
+- `2024-06-26T18:07:59Z` — **Kai Nakamura**: chore: Update React Query defaults for stale times across packages
