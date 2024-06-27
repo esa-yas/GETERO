@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18377
-- when: 2024-06-27T07:00:13Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 18378
+- when: 2024-06-27T08:56:56Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 1
 - kind: docs
-- message: Document LMS certificate generation rules
-- checksum: 74a1c7443e379ee5cfb8f44900c5936b8d10d68b8ad77c688db35e38df28930d
+- message: Document LMS certificate generation rules across packages
+- checksum: d4560235144f38c4aa02f8b49cf4e309adf5aba7ef8c8db5b135abf1a6837513
