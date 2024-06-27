@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18376 / 37897
+Progress: 18377 / 37897
 
-- `2024-06-25T17:24:57Z` — **Priya Nair**: fix: Fix leave balance double-decrement with better error codes
 - `2024-06-25T17:49:38Z` — **Noah Okonkwo**: Add LMS course and lesson schema in API gateway
 - `2024-06-25T18:17:45Z` — **Kai Nakamura**: feat: Add lesson progress tracking
 - `2024-06-25T19:03:06Z` — **Hannah Lind**: Optimize customer search query performance behind feature flag
@@ -44,3 +43,4 @@ Progress: 18376 / 37897
 - `2024-06-27T00:10:39Z` — **Marcus Webb**: Document CRM pipeline stage contracts (#1374)
 - `2024-06-27T00:38:31Z` — **Leo Petrov**: docs: Expand roadmap for education module epics
 - `2024-06-27T01:46:21Z` — **Grace Osei**: Add contract validation schema tests
+- `2024-06-27T07:00:13Z` — **Grace Osei**: Document LMS certificate generation rules
