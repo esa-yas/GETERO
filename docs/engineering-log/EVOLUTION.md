@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18384 / 37897
+Progress: 18385 / 37897
 
-- `2024-06-25T23:44:34Z` — **Riley Brooks**: fix: Fix race condition in notification queue in API gateway
 - `2024-06-26T00:28:01Z` — **Noah Okonkwo**: feat: Add employee profile linked to users behind feature flag
 - `2024-06-26T01:32:48Z` — **Noah Okonkwo**: chore: Update React Query defaults for stale times
 - `2024-06-26T02:19:47Z` — **Grace Osei**: fix: Fix WebSocket reconnect storm on mobile networks
@@ -44,3 +43,4 @@ Progress: 18384 / 37897
 - `2024-06-27T10:14:21Z` — **Jonah Blake**: refactor: Split HR module into attendance and leave services with better error codes
 - `2024-06-27T10:27:35Z` — **Jonah Blake**: Bump Fastify and security-related plugins
 - `2024-06-27T10:39:27Z` — **Sofia Park**: security: Enforce tenant isolation on CRM list endpoints (#1384)
+- `2024-06-27T13:09:04Z` — **Amira Hassan**: test: Add integration tests for lead conversion (#1385)

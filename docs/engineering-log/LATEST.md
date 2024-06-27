@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18384
-- when: 2024-06-27T10:39:27Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 18385
+- when: 2024-06-27T13:09:04Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 1
-- kind: security
-- message: security: Enforce tenant isolation on CRM list endpoints (#1384)
-- checksum: fb30f4721352d7ce07ce93bf6ec98f57215d60b5a266221d2912ed8ffefba595
+- kind: test
+- message: test: Add integration tests for lead conversion (#1385)
+- checksum: 283bb5fe04690b968d8cf041d77a8e3db5f26a2694824de7659fce3759e7f2ed
