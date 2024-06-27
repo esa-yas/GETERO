@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18399
-- when: 2024-06-27T20:02:49Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 18400
+- when: 2024-06-27T20:19:29Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: feat
-- message: Add webhook endpoint registration (#1399)
-- checksum: b79068c4cf1aa35701aca07c9373113002abc6e7c49b89bd3ae327a75f443c45
+- kind: fix
+- message: Fix task assignee unique constraint clash
+- checksum: 4e5462a905822429c1825f428d046526a1bed8eb36f4aaa906a605e046945d3b

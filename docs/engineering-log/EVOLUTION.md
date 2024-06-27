@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18399 / 37897
+Progress: 18400 / 37897
 
-- `2024-06-26T14:25:58Z` — **Amira Hassan**: Fix sprint date validation when overlapping (#1360)
 - `2024-06-26T15:52:22Z` — **Theo Martin**: feat: Add assignment submission flow behind feature flag
 - `2024-06-26T15:53:55Z` — **Grace Osei**: Add CRM customer profile model
 - `2024-06-26T16:16:44Z` — **Amira Hassan**: Add employment contract storage model across packages
@@ -44,3 +43,4 @@ Progress: 18399 / 37897
 - `2024-06-27T19:25:27Z` — **Theo Martin**: feat: Add employee profile linked to users behind feature flag
 - `2024-06-27T19:41:27Z` — **Leo Petrov**: feat: Add Kanban column configuration per project
 - `2024-06-27T20:02:49Z` — **Jonah Blake**: Add webhook endpoint registration (#1399)
+- `2024-06-27T20:19:29Z` — **Sofia Park**: Fix task assignee unique constraint clash
