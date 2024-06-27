@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18391 / 37897
+Progress: 18392 / 37897
 
-- `2024-06-26T09:05:02Z` — **Priya Nair**: test: Add leave approval workflow tests
 - `2024-06-26T09:38:19Z` — **Priya Nair**: fix: Fix CRM search pagination total count
 - `2024-06-26T10:55:47Z` — **Elena Rossi**: fix: Fix sprint date validation when overlapping behind feature flag
 - `2024-06-26T11:06:50Z` — **Elena Rossi**: feat: Add certificate issuance records in API gateway
@@ -44,3 +43,4 @@ Progress: 18391 / 37897
 - `2024-06-27T16:10:25Z` — **Hannah Lind**: test: Add course enrollment integration coverage (#1389)
 - `2024-06-27T16:21:21Z` — **Elena Rossi**: Fix leave balance double-decrement behind feature flag
 - `2024-06-27T16:59:03Z` — **Grace Osei**: Improve database indexing strategy for CRM
+- `2024-06-27T17:27:04Z` — **Noah Okonkwo**: test: Add course enrollment integration coverage for multi-tenant path
