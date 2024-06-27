@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18393 / 37897
+Progress: 18394 / 37897
 
-- `2024-06-26T10:55:47Z` — **Elena Rossi**: fix: Fix sprint date validation when overlapping behind feature flag
 - `2024-06-26T11:06:50Z` — **Elena Rossi**: feat: Add certificate issuance records in API gateway
 - `2024-06-26T12:42:36Z` — **Sofia Park**: fix: Fix sprint date validation when overlapping
 - `2024-06-26T13:20:15Z` — **Riley Brooks**: test: Add integration tests for lead conversion
@@ -44,3 +43,4 @@ Progress: 18393 / 37897
 - `2024-06-27T16:59:03Z` — **Grace Osei**: Improve database indexing strategy for CRM
 - `2024-06-27T17:27:04Z` — **Noah Okonkwo**: test: Add course enrollment integration coverage for multi-tenant path
 - `2024-06-27T17:29:00Z` — **Ava Chen**: Add Kanban column configuration per project across packages
+- `2024-06-27T17:38:40Z` — **Elena Rossi**: Fix leave balance double-decrement
