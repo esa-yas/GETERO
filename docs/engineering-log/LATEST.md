@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18400
-- when: 2024-06-27T20:19:29Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 18401
+- when: 2024-06-27T20:32:05Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix task assignee unique constraint clash
-- checksum: 4e5462a905822429c1825f428d046526a1bed8eb36f4aaa906a605e046945d3b
+- kind: security
+- message: Restrict role assignment to org admins with better error codes
+- checksum: 36de51e2854f842b46c62f1bfc99c503f7462f9904dbd18460ec45422b8c5bde

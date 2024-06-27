@@ -1,5 +1,5 @@
-commits=18400
+commits=18401
 era=1
 year=2024
-kind=fix
-hash=4e5462a905822429
+kind=security
+hash=36de51e2854f842b
