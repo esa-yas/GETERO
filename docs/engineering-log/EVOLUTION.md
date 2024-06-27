@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18395 / 37897
+Progress: 18396 / 37897
 
-- `2024-06-26T12:42:36Z` — **Sofia Park**: fix: Fix sprint date validation when overlapping
 - `2024-06-26T13:20:15Z` — **Riley Brooks**: test: Add integration tests for lead conversion
 - `2024-06-26T13:45:44Z` — **Grace Osei**: feat: Add performance review cycle entities in API gateway
 - `2024-06-26T13:56:59Z` — **Amira Hassan**: Optimize customer search query performance (#1359)
@@ -44,3 +43,4 @@ Progress: 18395 / 37897
 - `2024-06-27T17:29:00Z` — **Ava Chen**: Add Kanban column configuration per project across packages
 - `2024-06-27T17:38:40Z` — **Elena Rossi**: Fix leave balance double-decrement
 - `2024-06-27T18:09:01Z` — **Ava Chen**: Fix task assignee unique constraint clash
+- `2024-06-27T19:04:58Z` — **Priya Nair**: fix: Fix leave balance double-decrement (#1396)
