@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18388 / 37897
+Progress: 18389 / 37897
 
-- `2024-06-26T07:42:25Z` — **Jonah Blake**: security: Restrict role assignment to org admins
 - `2024-06-26T08:00:48Z` — **Leo Petrov**: fix: Fix exam attempt score rounding after incident review
 - `2024-06-26T08:01:14Z` — **Jonah Blake**: Refresh seed data for demo organization after incident review
 - `2024-06-26T09:05:02Z` — **Priya Nair**: test: Add leave approval workflow tests
@@ -44,3 +43,4 @@ Progress: 18388 / 37897
 - `2024-06-27T14:02:53Z` — **Elena Rossi**: Update API docs for project time entries
 - `2024-06-27T14:07:17Z` — **Jonah Blake**: test: Add leave approval workflow tests after incident review
 - `2024-06-27T16:06:34Z` — **Noah Okonkwo**: Expand CRM customer search unit tests with better error codes
+- `2024-06-27T16:10:25Z` — **Hannah Lind**: test: Add course enrollment integration coverage (#1389)
