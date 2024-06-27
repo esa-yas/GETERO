@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18387
-- when: 2024-06-27T14:07:17Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 18388
+- when: 2024-06-27T16:06:34Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
 - kind: test
-- message: test: Add leave approval workflow tests after incident review
-- checksum: 03d38fd7b1186d4cd98c31bafccc18982402e8ca3f6855c0018e01b3d8dc1534
+- message: Expand CRM customer search unit tests with better error codes
+- checksum: 39c1f59fe6174e3e11744694928a640bd69cb3d2a15485c35a78337a3fa3824e
