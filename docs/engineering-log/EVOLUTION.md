@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18381 / 37897
+Progress: 18382 / 37897
 
-- `2024-06-25T19:35:11Z` — **Kai Nakamura**: Add employee profile linked to users behind feature flag
 - `2024-06-25T20:44:47Z` — **Grace Osei**: Simplify LMS progress calculation pipeline after incident review
 - `2024-06-25T22:50:52Z` — **Riley Brooks**: security: Add signed URL pattern for file downloads in API gateway
 - `2024-06-25T23:44:34Z` — **Riley Brooks**: fix: Fix race condition in notification queue in API gateway
@@ -44,3 +43,4 @@ Progress: 18381 / 37897
 - `2024-06-27T09:06:08Z` — **Elena Rossi**: feat: Add customer communication history notes
 - `2024-06-27T09:23:16Z` — **Marcus Webb**: Audit log permission grant/revoke events with better error codes
 - `2024-06-27T09:49:14Z` — **Theo Martin**: docs: Add HR leave policy configuration guide
+- `2024-06-27T10:14:21Z` — **Jonah Blake**: refactor: Split HR module into attendance and leave services with better error codes
