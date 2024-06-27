@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18398
-- when: 2024-06-27T19:41:27Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 18399
+- when: 2024-06-27T20:02:49Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add Kanban column configuration per project
-- checksum: 192c169af35fa7281fc683a0ed481914c2318dfbda954489dae37931b4479ac3
+- message: Add webhook endpoint registration (#1399)
+- checksum: b79068c4cf1aa35701aca07c9373113002abc6e7c49b89bd3ae327a75f443c45
