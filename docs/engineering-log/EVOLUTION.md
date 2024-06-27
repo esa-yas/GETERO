@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18374 / 37897
+Progress: 18375 / 37897
 
-- `2024-06-25T16:23:43Z` — **Kai Nakamura**: feat: Add assignment submission flow after incident review
 - `2024-06-25T16:26:40Z` — **Noah Okonkwo**: Improve database indexing strategy for CRM
 - `2024-06-25T17:24:57Z` — **Priya Nair**: fix: Fix leave balance double-decrement with better error codes
 - `2024-06-25T17:49:38Z` — **Noah Okonkwo**: Add LMS course and lesson schema in API gateway
@@ -44,3 +43,4 @@ Progress: 18374 / 37897
 - `2024-06-26T19:40:26Z` — **Kai Nakamura**: Add performance review cycle entities (#1372)
 - `2024-06-26T19:48:39Z` — **Kai Nakamura**: fix: Fix pipeline stage reorder off-by-one
 - `2024-06-27T00:10:39Z` — **Marcus Webb**: Document CRM pipeline stage contracts (#1374)
+- `2024-06-27T00:38:31Z` — **Leo Petrov**: docs: Expand roadmap for education module epics
