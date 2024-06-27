@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18389
-- when: 2024-06-27T16:10:25Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 18390
+- when: 2024-06-27T16:21:21Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add course enrollment integration coverage (#1389)
-- checksum: 3b1c531b4d804af469e6a8d247e6b0126d2f97723aa461e9c7da0a4575c075db
+- kind: fix
+- message: Fix leave balance double-decrement behind feature flag
+- checksum: 1e2f659d45666c9f18df2077e1fa015967441b619d27bb84e843bd2060337fb8
