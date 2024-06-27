@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18383
-- when: 2024-06-27T10:27:35Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 18384
+- when: 2024-06-27T10:39:27Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: chore
-- message: Bump Fastify and security-related plugins
-- checksum: b2169d150ac92e046f7b2d6787a00f592015ab153afd1d52509e5276ee71c19a
+- kind: security
+- message: security: Enforce tenant isolation on CRM list endpoints (#1384)
+- checksum: fb30f4721352d7ce07ce93bf6ec98f57215d60b5a266221d2912ed8ffefba595

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18383 / 37897
+Progress: 18384 / 37897
 
-- `2024-06-25T22:50:52Z` — **Riley Brooks**: security: Add signed URL pattern for file downloads in API gateway
 - `2024-06-25T23:44:34Z` — **Riley Brooks**: fix: Fix race condition in notification queue in API gateway
 - `2024-06-26T00:28:01Z` — **Noah Okonkwo**: feat: Add employee profile linked to users behind feature flag
 - `2024-06-26T01:32:48Z` — **Noah Okonkwo**: chore: Update React Query defaults for stale times
@@ -44,3 +43,4 @@ Progress: 18383 / 37897
 - `2024-06-27T09:49:14Z` — **Theo Martin**: docs: Add HR leave policy configuration guide
 - `2024-06-27T10:14:21Z` — **Jonah Blake**: refactor: Split HR module into attendance and leave services with better error codes
 - `2024-06-27T10:27:35Z` — **Jonah Blake**: Bump Fastify and security-related plugins
+- `2024-06-27T10:39:27Z` — **Sofia Park**: security: Enforce tenant isolation on CRM list endpoints (#1384)
