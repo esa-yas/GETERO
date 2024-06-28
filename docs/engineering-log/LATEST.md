@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18407
-- when: 2024-06-28T06:28:14Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 18408
+- when: 2024-06-28T06:52:12Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
 - kind: docs
-- message: docs: Document CRM pipeline stage contracts after incident review
-- checksum: 143e3ca03fdcb1025f02d21d29fed0fc1d8955973dc2d224e3e4a8f0800ed838
+- message: Add HR leave policy configuration guide in API gateway
+- checksum: 10aa8d1de68bd52039a6d71af3549714b11a102c8c832490ea4f85730d4c6292
