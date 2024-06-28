@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18424 / 37897
+Progress: 18425 / 37897
 
-- `2024-06-27T13:09:04Z` — **Amira Hassan**: test: Add integration tests for lead conversion (#1385)
 - `2024-06-27T14:02:53Z` — **Elena Rossi**: Update API docs for project time entries
 - `2024-06-27T14:07:17Z` — **Jonah Blake**: test: Add leave approval workflow tests after incident review
 - `2024-06-27T16:06:34Z` — **Noah Okonkwo**: Expand CRM customer search unit tests with better error codes
@@ -44,3 +43,4 @@ Progress: 18424 / 37897
 - `2024-06-28T13:26:52Z` — **Elena Rossi**: Enforce tenant isolation on CRM list endpoints across packages
 - `2024-06-28T13:36:16Z` — **Riley Brooks**: Update API docs for project time entries
 - `2024-06-28T14:48:42Z` — **Theo Martin**: feat: Add assignment submission flow for multi-tenant path
+- `2024-06-28T14:51:58Z` — **Marcus Webb**: Refactor CRM repositories for tenant scoping
