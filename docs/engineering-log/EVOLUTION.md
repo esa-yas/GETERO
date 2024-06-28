@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18435 / 37897
+Progress: 18436 / 37897
 
-- `2024-06-27T19:04:58Z` — **Priya Nair**: fix: Fix leave balance double-decrement (#1396)
 - `2024-06-27T19:25:27Z` — **Theo Martin**: feat: Add employee profile linked to users behind feature flag
 - `2024-06-27T19:41:27Z` — **Leo Petrov**: feat: Add Kanban column configuration per project
 - `2024-06-27T20:02:49Z` — **Jonah Blake**: Add webhook endpoint registration (#1399)
@@ -44,3 +43,4 @@ Progress: 18435 / 37897
 - `2024-06-28T17:33:41Z` — **Sofia Park**: Simplify LMS progress calculation pipeline with better error codes
 - `2024-06-28T17:49:17Z` — **Leo Petrov**: security: Enforce tenant isolation on CRM list endpoints
 - `2024-06-28T19:24:05Z` — **Marcus Webb**: Refresh seed data for demo organization
+- `2024-06-28T19:47:09Z` — **Riley Brooks**: Add opportunity amount forecasting fields for multi-tenant path
