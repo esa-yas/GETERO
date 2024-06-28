@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18418
-- when: 2024-06-28T11:59:54Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 18419
+- when: 2024-06-28T12:12:51Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 1
 - kind: feat
-- message: feat: Add instructor dashboard aggregate queries in API gateway
-- checksum: 2c62f3b8f2d097637bbae96357d246ea7f3d634b8d520e465f3788208d658521
+- message: Add attendance clock-in/out endpoints
+- checksum: ef84d80a0d520f55ed4c2c9a89b089cd5190552b9f11a873a48fbe39a6210c1f
