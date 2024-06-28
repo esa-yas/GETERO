@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18403
-- when: 2024-06-27T23:06:32Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 18404
+- when: 2024-06-28T00:59:30Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
 - kind: test
-- message: test: Add course enrollment integration coverage with better error codes
-- checksum: d3ce6be69ac4db1ba57bea35ac9115d7b82fd07ba6e1f57f664aca4d87a8a856
+- message: test: Add course enrollment integration coverage behind feature flag
+- checksum: c86be94dc7bc35e047918cb9d6eb1dc88203ab6e5c364a135737f404a316a890
