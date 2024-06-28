@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18431
-- when: 2024-06-28T16:37:54Z
+- commit_index: 18432
+- when: 2024-06-28T16:55:47Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: security
-- message: Restrict role assignment to org admins behind feature flag
-- checksum: 0e7ef78afe8e3e5d2ba291a8baad9293e76495938d44710d398359a732d1d772
+- kind: chore
+- message: Upgrade Prisma and regenerate client
+- checksum: 38d3a320b29ba02c61c376b3544adbc26522a0b8dc08e0a58884e6104b3e6384
