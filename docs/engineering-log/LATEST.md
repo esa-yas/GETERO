@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18412
-- when: 2024-06-28T08:52:52Z
+- commit_index: 18413
+- when: 2024-06-28T09:02:39Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Align ESLint rules across packages with better error codes
-- checksum: a71b3226c352690c20a5f228232983610c75535c7196c073f26f8ed81e5db43f
+- kind: perf
+- message: perf: Improve database indexing strategy for CRM
+- checksum: c6a6de377a6d159ecfbd390c32aa6446b9ad50071ddc79b4af6ca30975bb51ba
