@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18421
-- when: 2024-06-28T13:07:32Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 18422
+- when: 2024-06-28T13:26:52Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add integration tests for lead conversion across packages
-- checksum: a10303585d3d4b2dd72088de295593ef47b4082f9806abfd2a1f0cab76cf0836
+- kind: security
+- message: Enforce tenant isolation on CRM list endpoints across packages
+- checksum: 98e4dfdee6aab608c24c9bbc308d36d6e4365420f6d0d0c52a22f5354deb7ec5

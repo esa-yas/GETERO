@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18421 / 37897
+Progress: 18422 / 37897
 
-- `2024-06-27T10:14:21Z` — **Jonah Blake**: refactor: Split HR module into attendance and leave services with better error codes
 - `2024-06-27T10:27:35Z` — **Jonah Blake**: Bump Fastify and security-related plugins
 - `2024-06-27T10:39:27Z` — **Sofia Park**: security: Enforce tenant isolation on CRM list endpoints (#1384)
 - `2024-06-27T13:09:04Z` — **Amira Hassan**: test: Add integration tests for lead conversion (#1385)
@@ -44,3 +43,4 @@ Progress: 18421 / 37897
 - `2024-06-28T12:12:51Z` — **Grace Osei**: Add attendance clock-in/out endpoints
 - `2024-06-28T12:38:40Z` — **Ava Chen**: security: Audit log permission grant/revoke events after incident review
 - `2024-06-28T13:07:32Z` — **Ava Chen**: test: Add integration tests for lead conversion across packages
+- `2024-06-28T13:26:52Z` — **Elena Rossi**: Enforce tenant isolation on CRM list endpoints across packages
