@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18434
-- when: 2024-06-28T17:49:17Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 18435
+- when: 2024-06-28T19:24:05Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 1
-- kind: security
-- message: security: Enforce tenant isolation on CRM list endpoints
-- checksum: 355847a0aadc9adfa10e4a6503ab45ad84c46424803d4782ed897c6cba7bca07
+- kind: chore
+- message: Refresh seed data for demo organization
+- checksum: 367ad188aac9e3f1501ce41c0e9f7c09706f7213bf7580012e4298500f445054
