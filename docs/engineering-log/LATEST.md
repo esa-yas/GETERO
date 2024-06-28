@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18425
-- when: 2024-06-28T14:51:58Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 18426
+- when: 2024-06-28T14:52:10Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: refactor
-- message: Refactor CRM repositories for tenant scoping
-- checksum: 400679ef2a341ba4cd4a45597967ea19a17b92d893ef8e7f46f15719ddad54f7
+- kind: perf
+- message: Improve database indexing strategy for CRM in API gateway
+- checksum: 8912ad78a88935849e7c6ed6be02952bc56f0f0ae896e60a11716209a22469a2
