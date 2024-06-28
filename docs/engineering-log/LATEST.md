@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18432
-- when: 2024-06-28T16:55:47Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 18433
+- when: 2024-06-28T17:33:41Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 1
-- kind: chore
-- message: Upgrade Prisma and regenerate client
-- checksum: 38d3a320b29ba02c61c376b3544adbc26522a0b8dc08e0a58884e6104b3e6384
+- kind: refactor
+- message: Simplify LMS progress calculation pipeline with better error codes
+- checksum: f07cc3971e965cacd2f4b6d1f90b6290cc4d67d6ac4f437fd60c14b0bb7aca7b
