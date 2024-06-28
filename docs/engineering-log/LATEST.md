@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18436
-- when: 2024-06-28T19:47:09Z
+- commit_index: 18437
+- when: 2024-06-28T20:58:29Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: feat
-- message: Add opportunity amount forecasting fields for multi-tenant path
-- checksum: b2458f6352bcbe27d9beaf6aa1035f0be7298aad287881b5e9508e244ae5881a
+- kind: perf
+- message: Improve database indexing strategy for CRM
+- checksum: 860f479a85627507270eea24802ba60dd26bc0e9add2043424c1597dfb0d6b82
