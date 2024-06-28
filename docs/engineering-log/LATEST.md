@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18437
-- when: 2024-06-28T20:58:29Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 18438
+- when: 2024-06-28T21:20:43Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 1
-- kind: perf
-- message: Improve database indexing strategy for CRM
-- checksum: 860f479a85627507270eea24802ba60dd26bc0e9add2043424c1597dfb0d6b82
+- kind: fix
+- message: fix: Fix pipeline stage reorder off-by-one after incident review
+- checksum: 381f6ded22e66dd4663f4ccb43de6f0373f44b0f5a96aa2762829fd0cc4f88b3
