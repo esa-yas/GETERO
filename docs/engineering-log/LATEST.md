@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18414
-- when: 2024-06-28T09:12:03Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 18415
+- when: 2024-06-28T10:01:11Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: test
-- message: test: Add project kanban move regression tests across packages
-- checksum: 2765ade9485d5baefb1f56493a9ad3555e8b06021842e7b49003414522c994c5
+- kind: chore
+- message: Refresh seed data for demo organization
+- checksum: 15db3e0eace19693418caac0fda9b8a8e04c5213642a63cd84d24d9d574e9d50
