@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18433
-- when: 2024-06-28T17:33:41Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 18434
+- when: 2024-06-28T17:49:17Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: refactor
-- message: Simplify LMS progress calculation pipeline with better error codes
-- checksum: f07cc3971e965cacd2f4b6d1f90b6290cc4d67d6ac4f437fd60c14b0bb7aca7b
+- kind: security
+- message: security: Enforce tenant isolation on CRM list endpoints
+- checksum: 355847a0aadc9adfa10e4a6503ab45ad84c46424803d4782ed897c6cba7bca07
