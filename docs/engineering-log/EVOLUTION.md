@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18429 / 37897
+Progress: 18430 / 37897
 
-- `2024-06-27T16:21:21Z` — **Elena Rossi**: Fix leave balance double-decrement behind feature flag
 - `2024-06-27T16:59:03Z` — **Grace Osei**: Improve database indexing strategy for CRM
 - `2024-06-27T17:27:04Z` — **Noah Okonkwo**: test: Add course enrollment integration coverage for multi-tenant path
 - `2024-06-27T17:29:00Z` — **Ava Chen**: Add Kanban column configuration per project across packages
@@ -44,3 +43,4 @@ Progress: 18429 / 37897
 - `2024-06-28T15:11:41Z` — **Marcus Webb**: feat: Add sprint planning entities behind feature flag
 - `2024-06-28T15:18:00Z` — **Hannah Lind**: docs: Update API docs for project time entries behind feature flag
 - `2024-06-28T15:46:22Z` — **Leo Petrov**: feat: Add certificate issuance records
+- `2024-06-28T16:29:58Z` — **Amira Hassan**: chore: Align ESLint rules across packages
