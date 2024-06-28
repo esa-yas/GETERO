@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18420 / 37897
+Progress: 18421 / 37897
 
-- `2024-06-27T09:49:14Z` — **Theo Martin**: docs: Add HR leave policy configuration guide
 - `2024-06-27T10:14:21Z` — **Jonah Blake**: refactor: Split HR module into attendance and leave services with better error codes
 - `2024-06-27T10:27:35Z` — **Jonah Blake**: Bump Fastify and security-related plugins
 - `2024-06-27T10:39:27Z` — **Sofia Park**: security: Enforce tenant isolation on CRM list endpoints (#1384)
@@ -44,3 +43,4 @@ Progress: 18420 / 37897
 - `2024-06-28T11:59:54Z` — **Noah Okonkwo**: feat: Add instructor dashboard aggregate queries in API gateway
 - `2024-06-28T12:12:51Z` — **Grace Osei**: Add attendance clock-in/out endpoints
 - `2024-06-28T12:38:40Z` — **Ava Chen**: security: Audit log permission grant/revoke events after incident review
+- `2024-06-28T13:07:32Z` — **Ava Chen**: test: Add integration tests for lead conversion across packages
