@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18409 / 37897
+Progress: 18410 / 37897
 
-- `2024-06-26T18:44:32Z` — **Amira Hassan**: Add employee profile linked to users behind feature flag
 - `2024-06-26T19:39:38Z` — **Priya Nair**: Simplify LMS progress calculation pipeline in API gateway
 - `2024-06-26T19:40:26Z` — **Kai Nakamura**: Add performance review cycle entities (#1372)
 - `2024-06-26T19:48:39Z` — **Kai Nakamura**: fix: Fix pipeline stage reorder off-by-one
@@ -44,3 +43,4 @@ Progress: 18409 / 37897
 - `2024-06-28T06:28:14Z` — **Theo Martin**: docs: Document CRM pipeline stage contracts after incident review
 - `2024-06-28T06:52:12Z` — **Jonah Blake**: Add HR leave policy configuration guide in API gateway
 - `2024-06-28T07:37:25Z` — **Noah Okonkwo**: chore: Bump Fastify and security-related plugins (#1409)
+- `2024-06-28T07:49:28Z` — **Diego Alvarez**: refactor: Split HR module into attendance and leave services across packages

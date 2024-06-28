@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18409
-- when: 2024-06-28T07:37:25Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 18410
+- when: 2024-06-28T07:49:28Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Bump Fastify and security-related plugins (#1409)
-- checksum: f780fe27ebcea81934a82d6e628df6caaa029b4265bad3fad127848681bf3541
+- kind: refactor
+- message: refactor: Split HR module into attendance and leave services across packages
+- checksum: 41a35148326823e5feb9e2c454fcb027d2cf93e477b923d4b653dd80c46ab732
