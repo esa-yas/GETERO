@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18413
-- when: 2024-06-28T09:02:39Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 18414
+- when: 2024-06-28T09:12:03Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Improve database indexing strategy for CRM
-- checksum: c6a6de377a6d159ecfbd390c32aa6446b9ad50071ddc79b4af6ca30975bb51ba
+- kind: test
+- message: test: Add project kanban move regression tests across packages
+- checksum: 2765ade9485d5baefb1f56493a9ad3555e8b06021842e7b49003414522c994c5

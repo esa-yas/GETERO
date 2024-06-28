@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18413 / 37897
+Progress: 18414 / 37897
 
-- `2024-06-27T00:10:39Z` — **Marcus Webb**: Document CRM pipeline stage contracts (#1374)
 - `2024-06-27T00:38:31Z` — **Leo Petrov**: docs: Expand roadmap for education module epics
 - `2024-06-27T01:46:21Z` — **Grace Osei**: Add contract validation schema tests
 - `2024-06-27T07:00:13Z` — **Grace Osei**: Document LMS certificate generation rules
@@ -44,3 +43,4 @@ Progress: 18413 / 37897
 - `2024-06-28T08:00:38Z` — **Elena Rossi**: feat: Add deal tracking activity timeline
 - `2024-06-28T08:52:52Z` — **Theo Martin**: chore: Align ESLint rules across packages with better error codes
 - `2024-06-28T09:02:39Z` — **Theo Martin**: perf: Improve database indexing strategy for CRM
+- `2024-06-28T09:12:03Z` — **Kai Nakamura**: test: Add project kanban move regression tests across packages
