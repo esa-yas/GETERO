@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18422
-- when: 2024-06-28T13:26:52Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 18423
+- when: 2024-06-28T13:36:16Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 1
-- kind: security
-- message: Enforce tenant isolation on CRM list endpoints across packages
-- checksum: 98e4dfdee6aab608c24c9bbc308d36d6e4365420f6d0d0c52a22f5354deb7ec5
+- kind: docs
+- message: Update API docs for project time entries
+- checksum: cc87c59b1eeb918fc0efc5971360df7e42ba233c49b9146dd7d882f7f12bcb54
