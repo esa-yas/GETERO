@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18427
-- when: 2024-06-28T15:11:41Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 18428
+- when: 2024-06-28T15:18:00Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 1
-- kind: feat
-- message: feat: Add sprint planning entities behind feature flag
-- checksum: 705a238047f9073a56658799f84fc6d84268383b900b9be77e00736c1f97c030
+- kind: docs
+- message: docs: Update API docs for project time entries behind feature flag
+- checksum: 819b98f5103854235d804d4f7f6f0ac0c662ae3b9274e27c967a32c4e80946e3
