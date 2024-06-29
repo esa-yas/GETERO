@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18439
-- when: 2024-06-29T00:23:17Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 18440
+- when: 2024-06-29T09:30:59Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 1
-- kind: perf
-- message: Add covering indexes for task board queries for multi-tenant path
-- checksum: b79e7a3bdafe7330f40dc678b140494918f1f26ed1990c3c9eda20d5e5f1e634
+- kind: feat
+- message: feat: Add milestone tracking for projects behind feature flag
+- checksum: 66225e972f49e9767bb4387d882c5321c83b31657bc62eeb7aa4f5bf352ff6e0
