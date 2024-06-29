@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18443
-- when: 2024-06-29T13:58:45Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 18444
+- when: 2024-06-29T14:07:22Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: security
-- message: security: Validate webhook secret length requirements with better error codes
-- checksum: 63e287d795bd288db0ccf5082b81ad8191122fb2bae5ecd12b6b4eb970a9d87f
+- kind: fix
+- message: fix: Fix sprint date validation when overlapping across packages
+- checksum: 112cca375579208889db2ebf45f6f2be6e65277c31347df209d614fc93387dd6
