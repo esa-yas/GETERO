@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18444
-- when: 2024-06-29T14:07:22Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 18445
+- when: 2024-06-29T14:47:12Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix sprint date validation when overlapping across packages
-- checksum: 112cca375579208889db2ebf45f6f2be6e65277c31347df209d614fc93387dd6
+- kind: test
+- message: test: Add course enrollment integration coverage in API gateway
+- checksum: e7f03f9ea17ec339317a00dc01485ee123b1acf16eeda1059cc96b87fd33ed05
