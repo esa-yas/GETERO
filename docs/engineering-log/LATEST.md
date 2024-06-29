@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18438
-- when: 2024-06-28T21:20:43Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 18439
+- when: 2024-06-29T00:23:17Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix pipeline stage reorder off-by-one after incident review
-- checksum: 381f6ded22e66dd4663f4ccb43de6f0373f44b0f5a96aa2762829fd0cc4f88b3
+- kind: perf
+- message: Add covering indexes for task board queries for multi-tenant path
+- checksum: b79e7a3bdafe7330f40dc678b140494918f1f26ed1990c3c9eda20d5e5f1e634
