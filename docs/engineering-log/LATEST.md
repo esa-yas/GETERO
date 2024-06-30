@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18450
-- when: 2024-06-30T09:12:55Z
+- commit_index: 18451
+- when: 2024-06-30T12:01:25Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: security
-- message: security: Add signed URL pattern for file downloads
-- checksum: a082e7ab24b82488d3db08279629741e035cdbea323fd8e96aca9ad1247dbdab
+- kind: fix
+- message: Fix race condition in notification queue
+- checksum: 1dec1976a1eb05a67669a3f8dad1fdbee65d9647b60e24fb7c5e57e552a0e97a
