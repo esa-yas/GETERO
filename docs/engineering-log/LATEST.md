@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18449
-- when: 2024-06-30T07:11:43Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 18450
+- when: 2024-06-30T09:12:55Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
 - kind: security
-- message: security: Enforce tenant isolation on CRM list endpoints
-- checksum: ddedd722811f3d51b65d145deaacfac2e56cff3c3113d8949595422b5b51f2ba
+- message: security: Add signed URL pattern for file downloads
+- checksum: a082e7ab24b82488d3db08279629741e035cdbea323fd8e96aca9ad1247dbdab
