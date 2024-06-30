@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18456
-- when: 2024-06-30T16:43:00Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 18457
+- when: 2024-06-30T17:14:29Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: chore
-- message: chore: Align ESLint rules across packages (#1456)
-- checksum: 391d996c2d40d05104b3d5d05fe84286b50c08c1d40ccd4d28ae9f601cabf13b
+- kind: feat
+- message: Add skills taxonomy and employee skills
+- checksum: e23d785bf9a98af2e80b7e82360013ff1581d519b7008ac61e2239dd3bb7a8e0
