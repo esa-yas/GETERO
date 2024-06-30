@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18453
-- when: 2024-06-30T12:51:48Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 18454
+- when: 2024-06-30T15:35:53Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 1
-- kind: fix
-- message: fix: Fix sprint date validation when overlapping in API gateway
-- checksum: 6a752665ca17065d69f83d50a7471650783ff83a2016972bbac22f3a25da5e60
+- kind: feat
+- message: feat: Add assignment submission flow
+- checksum: 3c7e58956de86e9353f71f69fb50d25441de71d310b89f4732fbf43acd5a4058
