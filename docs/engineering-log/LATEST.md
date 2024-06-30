@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18448
-- when: 2024-06-30T03:48:21Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 18449
+- when: 2024-06-30T07:11:43Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 1
-- kind: perf
-- message: perf: Improve database indexing strategy for CRM in API gateway
-- checksum: edcd08169d57c87dbadaf83af5f86891774ddce5da79e015d435078fea59df97
+- kind: security
+- message: security: Enforce tenant isolation on CRM list endpoints
+- checksum: ddedd722811f3d51b65d145deaacfac2e56cff3c3113d8949595422b5b51f2ba
