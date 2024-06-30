@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18454 / 37897
+Progress: 18455 / 37897
 
-- `2024-06-28T10:01:11Z` — **Leo Petrov**: Refresh seed data for demo organization
 - `2024-06-28T10:59:56Z` — **Leo Petrov**: Add API key management for integrations
 - `2024-06-28T11:54:49Z` — **Diego Alvarez**: fix: Fix soft-deleted customers appearing in search in API gateway
 - `2024-06-28T11:59:54Z` — **Noah Okonkwo**: feat: Add instructor dashboard aggregate queries in API gateway
@@ -44,3 +43,4 @@ Progress: 18454 / 37897
 - `2024-06-30T12:41:21Z` — **Noah Okonkwo**: feat: Add customer communication history notes
 - `2024-06-30T12:51:48Z` — **Hannah Lind**: fix: Fix sprint date validation when overlapping in API gateway
 - `2024-06-30T15:35:53Z` — **Noah Okonkwo**: feat: Add assignment submission flow
+- `2024-06-30T15:44:23Z` — **Kai Nakamura**: Fix sprint date validation when overlapping across packages
