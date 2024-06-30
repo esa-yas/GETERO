@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18455
-- when: 2024-06-30T15:44:23Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 18456
+- when: 2024-06-30T16:43:00Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 1
-- kind: fix
-- message: Fix sprint date validation when overlapping across packages
-- checksum: 5bc31d279d9360f0a73fac4cd21046d5489e07f6e9b3c610de99e9d53956622b
+- kind: chore
+- message: chore: Align ESLint rules across packages (#1456)
+- checksum: 391d996c2d40d05104b3d5d05fe84286b50c08c1d40ccd4d28ae9f601cabf13b
