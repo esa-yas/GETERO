@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18465
-- when: 2024-07-01T08:45:24Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 18466
+- when: 2024-07-01T08:55:25Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add workflow runner failure-path tests after incident review
-- checksum: 21e4be59303cd9d06699beb90a88666b4004c94941c5e9aa83b8472ada014cee
+- kind: feat
+- message: feat: Add project analytics burndown endpoints
+- checksum: 55e5d80a60399633c2ced6010f3dc51f5361a3284c3e23332bdc7551f0202769
