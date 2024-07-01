@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18480
-- when: 2024-07-01T15:44:21Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 18481
+- when: 2024-07-01T16:33:31Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
 - kind: docs
-- message: docs: Add runbook for RAG reindex operations in API gateway
-- checksum: 6241d3ae4eeb5dde4ee3e1fb2489aa60d0ffa4e0efa1aa245f5bf5110148f2cd
+- message: Add runbook for RAG reindex operations
+- checksum: c7f2dbd86fe10640fa5cf160d015a66657560ed521d76e9de4cbc18fca5515c1
