@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18461 / 37897
+Progress: 18462 / 37897
 
-- `2024-06-28T13:26:52Z` — **Elena Rossi**: Enforce tenant isolation on CRM list endpoints across packages
 - `2024-06-28T13:36:16Z` — **Riley Brooks**: Update API docs for project time entries
 - `2024-06-28T14:48:42Z` — **Theo Martin**: feat: Add assignment submission flow for multi-tenant path
 - `2024-06-28T14:51:58Z` — **Marcus Webb**: Refactor CRM repositories for tenant scoping
@@ -44,3 +43,4 @@ Progress: 18461 / 37897
 - `2024-06-30T23:45:44Z` — **Ava Chen**: feat: Add learning path composition behind feature flag
 - `2024-07-01T00:26:48Z` — **Ava Chen**: docs: Document Kubernetes capacity planning behind feature flag
 - `2024-07-01T00:46:09Z` — **Ava Chen**: Cache embedding results for duplicate chunks for multi-tenant path
+- `2024-07-01T06:38:19Z` — **Priya Nair**: Fix RAG retriever empty corpus fallback behind feature flag

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18461
-- when: 2024-07-01T00:46:09Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 18462
+- when: 2024-07-01T06:38:19Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: perf
-- message: Cache embedding results for duplicate chunks for multi-tenant path
-- checksum: f89b1c31363874d4c27a456ab57d9404acf9a17b330aa81e61be02f337a1f07e
+- kind: fix
+- message: Fix RAG retriever empty corpus fallback behind feature flag
+- checksum: d86bb014a5aa6a004b47e672957c000a5e660e040b8a968d7343fbc01da4a812
