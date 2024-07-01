@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18460
-- when: 2024-07-01T00:26:48Z
+- commit_index: 18461
+- when: 2024-07-01T00:46:09Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Document Kubernetes capacity planning behind feature flag
-- checksum: e7f964b72b6fd7ede7f5077bc18dac04a005842475815c37d6d3ff44ae3482b1
+- kind: perf
+- message: Cache embedding results for duplicate chunks for multi-tenant path
+- checksum: f89b1c31363874d4c27a456ab57d9404acf9a17b330aa81e61be02f337a1f07e
