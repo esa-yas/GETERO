@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18473 / 37897
+Progress: 18474 / 37897
 
-- `2024-06-28T17:49:17Z` — **Leo Petrov**: security: Enforce tenant isolation on CRM list endpoints
 - `2024-06-28T19:24:05Z` — **Marcus Webb**: Refresh seed data for demo organization
 - `2024-06-28T19:47:09Z` — **Riley Brooks**: Add opportunity amount forecasting fields for multi-tenant path
 - `2024-06-28T20:58:29Z` — **Riley Brooks**: Improve database indexing strategy for CRM
@@ -44,3 +43,4 @@ Progress: 18473 / 37897
 - `2024-07-01T11:04:57Z` — **Theo Martin**: Add distributed tracing hooks
 - `2024-07-01T11:15:08Z` — **Priya Nair**: refactor: Refactor authentication service architecture behind feature flag
 - `2024-07-01T11:15:28Z` — **Elena Rossi**: test: Add workflow runner failure-path tests
+- `2024-07-01T12:45:13Z` — **Marcus Webb**: fix: Fix RAG retriever empty corpus fallback (#1474)
