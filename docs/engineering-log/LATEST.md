@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18479
-- when: 2024-07-01T15:36:00Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 18480
+- when: 2024-07-01T15:44:21Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add workflow runner failure-path tests for multi-tenant path
-- checksum: 6f213b75a3b03f5b6df6369436f69cc5375a3740a8815f021dd33aee21c09722
+- kind: docs
+- message: docs: Add runbook for RAG reindex operations in API gateway
+- checksum: 6241d3ae4eeb5dde4ee3e1fb2489aa60d0ffa4e0efa1aa245f5bf5110148f2cd

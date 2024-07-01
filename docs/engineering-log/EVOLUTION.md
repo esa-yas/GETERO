@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18479 / 37897
+Progress: 18480 / 37897
 
-- `2024-06-29T09:30:59Z` — **Jonah Blake**: feat: Add milestone tracking for projects behind feature flag
 - `2024-06-29T11:54:22Z` — **Ava Chen**: fix: Fix task assignee unique constraint clash behind feature flag
 - `2024-06-29T13:03:36Z` — **Jonah Blake**: feat: Add employment contract storage model
 - `2024-06-29T13:58:45Z` — **Jonah Blake**: security: Validate webhook secret length requirements with better error codes
@@ -44,3 +43,4 @@ Progress: 18479 / 37897
 - `2024-07-01T13:29:18Z` — **Sofia Park**: fix: Fix Redis cache stampede on KPI endpoints
 - `2024-07-01T14:46:57Z` — **Ava Chen**: feat: Add Kubernetes deployment manifests across packages
 - `2024-07-01T15:36:00Z` — **Priya Nair**: test: Add workflow runner failure-path tests for multi-tenant path
+- `2024-07-01T15:44:21Z` — **Elena Rossi**: docs: Add runbook for RAG reindex operations in API gateway
