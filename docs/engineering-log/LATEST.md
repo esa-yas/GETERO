@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18483
-- when: 2024-07-01T16:39:51Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 18484
+- when: 2024-07-01T16:50:46Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Reduce AI cold-start with model warm pool notes
-- checksum: 033b154984a5c7e9ac5590ae41b60e03cc5261f210c00c363880cb0a56d1fc9c
+- kind: refactor
+- message: Modularize LangChain tool registrations
+- checksum: c9ed7e077f30e1de840f70bd20cbdb81b1da208bb83a8cde080868a9970167a0
