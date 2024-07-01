@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18482
-- when: 2024-07-01T16:34:15Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 18483
+- when: 2024-07-01T16:39:51Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: security
-- message: security: Add allowlist for outbound AI tool calls for multi-tenant path
-- checksum: e3dc955f86321765ca35d6c30e1872fd772f4e2b2a97cc50c42351cc03561294
+- kind: perf
+- message: perf: Reduce AI cold-start with model warm pool notes
+- checksum: 033b154984a5c7e9ac5590ae41b60e03cc5261f210c00c363880cb0a56d1fc9c
