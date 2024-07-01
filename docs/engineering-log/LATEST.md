@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18463
-- when: 2024-07-01T07:23:29Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 18464
+- when: 2024-07-01T08:17:44Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix Grafana dashboard JSON invalid panel
-- checksum: 0d702b2134eaeae1c4c0f7d14ed4786b95ef1414d4eb798b252287ddb4edb403
+- kind: perf
+- message: perf: Optimize vector similarity search filters by org
+- checksum: cf7aeb72baac1d676ba7115df0d05e4a732e8a9c0ae2e860fcd00d384d9dc4d2
