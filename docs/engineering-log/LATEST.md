@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18464
-- when: 2024-07-01T08:17:44Z
+- commit_index: 18465
+- when: 2024-07-01T08:45:24Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Optimize vector similarity search filters by org
-- checksum: cf7aeb72baac1d676ba7115df0d05e4a732e8a9c0ae2e860fcd00d384d9dc4d2
+- kind: test
+- message: test: Add workflow runner failure-path tests after incident review
+- checksum: 21e4be59303cd9d06699beb90a88666b4004c94941c5e9aa83b8472ada014cee
