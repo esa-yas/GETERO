@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18487
-- when: 2024-07-01T17:55:28Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 18488
+- when: 2024-07-01T19:52:44Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: feat
-- message: Add custom saved report builder after incident review
-- checksum: 34e6ea635ec6dbdbbfb973974d5d70d8f477677fa160d2b59c596c4beba5e39a
+- kind: chore
+- message: chore: Align compose healthchecks across services for multi-tenant path
+- checksum: 4ba695c29bbeb377ac5c842c241be97733cd9772808168f898c62a31fe55cd8d
