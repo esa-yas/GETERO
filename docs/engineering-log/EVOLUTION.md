@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18472 / 37897
+Progress: 18473 / 37897
 
-- `2024-06-28T17:33:41Z` — **Sofia Park**: Simplify LMS progress calculation pipeline with better error codes
 - `2024-06-28T17:49:17Z` — **Leo Petrov**: security: Enforce tenant isolation on CRM list endpoints
 - `2024-06-28T19:24:05Z` — **Marcus Webb**: Refresh seed data for demo organization
 - `2024-06-28T19:47:09Z` — **Riley Brooks**: Add opportunity amount forecasting fields for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 18472 / 37897
 - `2024-07-01T10:36:10Z` — **Priya Nair**: Fix RAG retriever empty corpus fallback in API gateway
 - `2024-07-01T11:04:57Z` — **Theo Martin**: Add distributed tracing hooks
 - `2024-07-01T11:15:08Z` — **Priya Nair**: refactor: Refactor authentication service architecture behind feature flag
+- `2024-07-01T11:15:28Z` — **Elena Rossi**: test: Add workflow runner failure-path tests
