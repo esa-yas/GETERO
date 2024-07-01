@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18481
-- when: 2024-07-01T16:33:31Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 18482
+- when: 2024-07-01T16:34:15Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: docs
-- message: Add runbook for RAG reindex operations
-- checksum: c7f2dbd86fe10640fa5cf160d015a66657560ed521d76e9de4cbc18fca5515c1
+- kind: security
+- message: security: Add allowlist for outbound AI tool calls for multi-tenant path
+- checksum: e3dc955f86321765ca35d6c30e1872fd772f4e2b2a97cc50c42351cc03561294
