@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18475 / 37897
+Progress: 18476 / 37897
 
-- `2024-06-28T19:47:09Z` — **Riley Brooks**: Add opportunity amount forecasting fields for multi-tenant path
 - `2024-06-28T20:58:29Z` — **Riley Brooks**: Improve database indexing strategy for CRM
 - `2024-06-28T21:20:43Z` — **Ava Chen**: fix: Fix pipeline stage reorder off-by-one after incident review
 - `2024-06-29T00:23:17Z` — **Leo Petrov**: Add covering indexes for task board queries for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 18475 / 37897
 - `2024-07-01T11:15:28Z` — **Elena Rossi**: test: Add workflow runner failure-path tests
 - `2024-07-01T12:45:13Z` — **Marcus Webb**: fix: Fix RAG retriever empty corpus fallback (#1474)
 - `2024-07-01T13:03:37Z` — **Noah Okonkwo**: security: Add allowlist for outbound AI tool calls for multi-tenant path
+- `2024-07-01T13:18:05Z` — **Sofia Park**: Fix workflow run stuck in running state for multi-tenant path
