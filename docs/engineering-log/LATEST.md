@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18467
-- when: 2024-07-01T09:10:08Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 18468
+- when: 2024-07-01T09:56:59Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: security
-- message: security: Redact PII from AI prompt logging
-- checksum: a1f0d14d1bf521d06567fe192213e9a4799c06ea39d1029814d7512d8cf84377
+- kind: feat
+- message: feat: Add vector store abstraction for knowledge docs in API gateway
+- checksum: 02f2c68dfd7196eecb867139b8fef075003681b72586def446788d072ecce0a0
