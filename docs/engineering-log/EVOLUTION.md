@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18470 / 37897
+Progress: 18471 / 37897
 
-- `2024-06-28T16:37:54Z` — **Jonah Blake**: Restrict role assignment to org admins behind feature flag
 - `2024-06-28T16:55:47Z` — **Jonah Blake**: Upgrade Prisma and regenerate client
 - `2024-06-28T17:33:41Z` — **Sofia Park**: Simplify LMS progress calculation pipeline with better error codes
 - `2024-06-28T17:49:17Z` — **Leo Petrov**: security: Enforce tenant isolation on CRM list endpoints
@@ -44,3 +43,4 @@ Progress: 18470 / 37897
 - `2024-07-01T09:56:59Z` — **Theo Martin**: feat: Add vector store abstraction for knowledge docs in API gateway
 - `2024-07-01T10:22:25Z` — **Elena Rossi**: fix: Fix Grafana dashboard JSON invalid panel (#1469)
 - `2024-07-01T10:36:10Z` — **Priya Nair**: Fix RAG retriever empty corpus fallback in API gateway
+- `2024-07-01T11:04:57Z` — **Theo Martin**: Add distributed tracing hooks
