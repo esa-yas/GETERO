@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18469
-- when: 2024-07-01T10:22:25Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 18470
+- when: 2024-07-01T10:36:10Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
 - kind: fix
-- message: fix: Fix Grafana dashboard JSON invalid panel (#1469)
-- checksum: 7eb8c1efaab244acaf09f5b5512e37a4a4cbc184e4829e5e9c4d48570d36db7c
+- message: Fix RAG retriever empty corpus fallback in API gateway
+- checksum: 26b060cd9f22ded26a98d56e4e623cae6ad63ec97e5a7af6b651057aa35dd653
