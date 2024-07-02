@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18500
-- when: 2024-07-02T11:32:18Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 18501
+- when: 2024-07-02T12:41:15Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: feat
-- message: Add Prometheus metrics exposition
-- checksum: 465863fd03f22c5f04507fb31d3ee13737599c033c0c3c72a7ef10aa2b4a113e
+- kind: fix
+- message: Fix k8s probe path mismatch for AI service
+- checksum: 1b277d6e282f2309320c5ad0f3db9b22b896375ed311e1b56a62071fc811e736
