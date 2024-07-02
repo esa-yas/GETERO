@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18507
-- when: 2024-07-02T13:55:55Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 18508
+- when: 2024-07-02T14:06:17Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
 - kind: feat
-- message: Add read-replica routing guidance in docs after incident review
-- checksum: 2ef665d458edf735d5eae5f0e96c8998fa604b032d9e7a44da8b71ec821923c1
+- message: feat: Add learning analytics completion funnels
+- checksum: e5934ddaf4cc2cebb3ba015ec287a898b3e4f547f111c81b1eea8c120b3fb77a
