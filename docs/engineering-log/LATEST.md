@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18506
-- when: 2024-07-02T13:55:25Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 18507
+- when: 2024-07-02T13:55:55Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add employee analytics retention metrics in API gateway
-- checksum: d582e746475d5e69e317507f38dd381292e428f05e2384747f8b984208adc9b1
+- message: Add read-replica routing guidance in docs after incident review
+- checksum: 2ef665d458edf735d5eae5f0e96c8998fa604b032d9e7a44da8b71ec821923c1

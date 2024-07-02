@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18506 / 37897
+Progress: 18507 / 37897
 
-- `2024-07-01T09:10:08Z` — **Priya Nair**: security: Redact PII from AI prompt logging
 - `2024-07-01T09:56:59Z` — **Theo Martin**: feat: Add vector store abstraction for knowledge docs in API gateway
 - `2024-07-01T10:22:25Z` — **Elena Rossi**: fix: Fix Grafana dashboard JSON invalid panel (#1469)
 - `2024-07-01T10:36:10Z` — **Priya Nair**: Fix RAG retriever empty corpus fallback in API gateway
@@ -44,3 +43,4 @@ Progress: 18506 / 37897
 - `2024-07-02T13:32:13Z` — **Sofia Park**: feat: Add natural language analytics query agent (#1504)
 - `2024-07-02T13:49:58Z` — **Sofia Park**: Add AI-generated executive report endpoint
 - `2024-07-02T13:55:25Z` — **Jonah Blake**: feat: Add employee analytics retention metrics in API gateway
+- `2024-07-02T13:55:55Z` — **Sofia Park**: Add read-replica routing guidance in docs after incident review
