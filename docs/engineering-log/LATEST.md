@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18516
-- when: 2024-07-02T18:15:06Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 18517
+- when: 2024-07-02T18:16:56Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: perf
-- message: Reduce AI cold-start with model warm pool notes across packages
-- checksum: 024e22809b747bd5ddaf696adc97ed4fabdeea73faf0a4666f6521403bd82f83
+- kind: security
+- message: security: Harden service-to-service mTLS documentation behind feature flag
+- checksum: 735089bd30a95426d0524f41d5a4eee6c2a4040fe94933a91d8b46883de0ff09
