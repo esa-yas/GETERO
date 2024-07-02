@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18491
-- when: 2024-07-02T01:15:50Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 18492
+- when: 2024-07-02T02:27:15Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: chore
-- message: Align compose healthchecks across services
-- checksum: caff811189c6dc48321168def77d48078428100a89928c2351f996d7a28ea307
+- kind: fix
+- message: fix: Fix embedding batch size overflow behind feature flag
+- checksum: b91ef04c5d9e0556a984369799036f170cff562727ec74e3051b656518525b54
