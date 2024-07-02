@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18493
-- when: 2024-07-02T05:34:07Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 18494
+- when: 2024-07-02T08:51:36Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: test
-- message: Add load test fixtures for KPI endpoints after incident review
-- checksum: 4eef69bace524d6252f49088852302cacb95e831f0ae3b247f029fff3f7131fe
+- kind: security
+- message: security: Add allowlist for outbound AI tool calls
+- checksum: e89696117908e2a216a3a2268df5a9e5971f77ad990be3c776ff42af4cdab30c
