@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18511
-- when: 2024-07-02T17:16:53Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 18512
+- when: 2024-07-02T17:19:08Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: test
-- message: Add workflow runner failure-path tests after incident review
-- checksum: 230fd603f97d0ad9244e275d372b0f2e19a7a70b0345abda6fdb4f0a4afd4141
+- kind: refactor
+- message: refactor: Simplify vector metadata schema mapping in API gateway
+- checksum: 57bab672bc3e68ba1ec1a580b5fcd0190b1a7a47d3e8d38965ee8b094bf0969f
