@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18522
-- when: 2024-07-03T02:47:31Z
+- commit_index: 18523
+- when: 2024-07-03T05:23:20Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Pin Python dependency hashes in lockfile notes
-- checksum: f3e6bc241d5e28dc829758d2a458fa75c7c18c56fa7301ececcd0f2f11c2bfa4
+- kind: test
+- message: Add load test fixtures for KPI endpoints across packages
+- checksum: 228defc45674b81c945dd67dbb86874e30cab0b9bfc07fbd4522109b31bb8279
