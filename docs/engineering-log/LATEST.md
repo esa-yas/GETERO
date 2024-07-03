@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18525
-- when: 2024-07-03T10:22:46Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 18526
+- when: 2024-07-03T10:48:12Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix Redis cache stampede on KPI endpoints behind feature flag
-- checksum: 3f81e3c8571b6a480af6ec2531e5e7a24f4c14c936967d7c6e862e3f0bfe31c1
+- kind: feat
+- message: feat: Add employee analytics retention metrics behind feature flag
+- checksum: f172a5a7b40f98ae7d75b28311bf87d50f70e9f03e72a0851d0d5631cc34b087
