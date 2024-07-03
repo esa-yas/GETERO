@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18524
-- when: 2024-07-03T07:04:10Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 18525
+- when: 2024-07-03T10:22:46Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add revenue analytics aggregation jobs behind feature flag
-- checksum: 93016d70f9ee26a89884515aa203764cbba2828b83ea4cf0573d3f9e7ad64ec0
+- kind: fix
+- message: fix: Fix Redis cache stampede on KPI endpoints behind feature flag
+- checksum: 3f81e3c8571b6a480af6ec2531e5e7a24f4c14c936967d7c6e862e3f0bfe31c1
