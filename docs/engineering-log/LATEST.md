@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18535
-- when: 2024-07-03T17:45:36Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 18536
+- when: 2024-07-03T17:56:55Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: refactor
-- message: Simplify vector metadata schema mapping (#1535)
-- checksum: 96ab67145eb123da60f057bb33574465b80107c5b850d3cb3a581bcb89cbad9d
+- kind: feat
+- message: feat: Add project analytics burndown endpoints behind feature flag
+- checksum: a771b581bb8730fbacd56e0f95e49fa071b1228415092ed41769996090a31198
