@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18528
-- when: 2024-07-03T11:40:19Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 18529
+- when: 2024-07-03T11:50:28Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix embedding batch size overflow after incident review
-- checksum: 5f0027cd81262a37b4dcb7f0d9cdfac902f9f5d19569d78301faaa38b15d2127
+- kind: test
+- message: test: Expand e2e coverage for AI assistant UI behind feature flag
+- checksum: 703a8ce774fc12b4e46741efb58963cc69a742085af3652d6e08c9a021045b37
