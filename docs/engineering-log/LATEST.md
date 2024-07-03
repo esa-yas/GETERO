@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18534
-- when: 2024-07-03T16:24:13Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 18535
+- when: 2024-07-03T17:45:36Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add RAG document ingest pipeline in API gateway
-- checksum: 972a450cb418d1f5fad07bfeca33e4067651e113b75d3aad7b8754ae3c311910
+- kind: refactor
+- message: Simplify vector metadata schema mapping (#1535)
+- checksum: 96ab67145eb123da60f057bb33574465b80107c5b850d3cb3a581bcb89cbad9d
