@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18527
-- when: 2024-07-03T11:21:56Z
+- commit_index: 18528
+- when: 2024-07-03T11:40:19Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: feat
-- message: Add distributed tracing hooks behind feature flag
-- checksum: c7b79afef7bc971dffb9855468a529eb3dd5217e06d4909cf37b5bed4f3d2ebc
+- kind: fix
+- message: Fix embedding batch size overflow after incident review
+- checksum: 5f0027cd81262a37b4dcb7f0d9cdfac902f9f5d19569d78301faaa38b15d2127
