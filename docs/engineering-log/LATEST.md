@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18519
-- when: 2024-07-02T18:32:47Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 18520
+- when: 2024-07-03T01:10:29Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix RAG retriever empty corpus fallback with better error codes
-- checksum: f1a11838219bea0ed5e5313d55632865e6a869cc95707c83cd91dd0a1a228d4e
+- kind: feat
+- message: feat: Add analytics dashboards and widgets schema behind feature flag
+- checksum: 170999670bcec75d0f3619884886b4e4aa04a58e3363172b258c6b9927d713fe
