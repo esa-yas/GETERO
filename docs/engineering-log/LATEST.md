@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18536
-- when: 2024-07-03T17:56:55Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 18537
+- when: 2024-07-03T18:29:39Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add project analytics burndown endpoints behind feature flag
-- checksum: a771b581bb8730fbacd56e0f95e49fa071b1228415092ed41769996090a31198
+- message: feat: Add Prometheus metrics exposition
+- checksum: 9948234d9c0d8eb893f29cacd595109a8d4f683fb89f1e1c77f872a15697f988
