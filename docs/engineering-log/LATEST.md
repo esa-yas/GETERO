@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18548
-- when: 2024-07-04T06:49:16Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 18549
+- when: 2024-07-04T06:49:19Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: test
-- message: Add load test fixtures for KPI endpoints after incident review
-- checksum: 27d784925d9d5475a0404f10aac6fdfb1bb7508ab6f9674d6351fccfce6f7c27
+- kind: feat
+- message: Add project analytics burndown endpoints
+- checksum: e58e19076c7c4fc7acc33fe744fb3c88db1c38b58dfe5fba0bbe78c62f2ead94
