@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18557
-- when: 2024-07-04T13:14:42Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 18558
+- when: 2024-07-04T13:29:54Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: test
-- message: Add load test fixtures for KPI endpoints in API gateway
-- checksum: 9261cea348ce9955b21c116c052cc49aa94ac483fea06c57c873a099a338c039
+- kind: fix
+- message: fix: Fix RAG retriever empty corpus fallback behind feature flag
+- checksum: 87eed538de53204be35329f9fb67c89d176c628cafbd49435eb95cf2c2df2e56
