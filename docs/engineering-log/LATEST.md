@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18564
-- when: 2024-07-04T16:12:24Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 18565
+- when: 2024-07-04T17:15:47Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
 - kind: fix
-- message: fix: Fix AI JWT forwarding tenant claim
-- checksum: fa74258ee79ce5530706646a50178e75bd9d0fefa40f787b6e1868665fd5c378
+- message: fix: Fix embedding batch size overflow after incident review
+- checksum: f337fc6b765a6df4e03f01bdb6e7c42474b4792dafa140dd3dfb84b338609a87
