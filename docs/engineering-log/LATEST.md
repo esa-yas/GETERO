@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18566
-- when: 2024-07-04T17:23:05Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 18567
+- when: 2024-07-04T18:20:30Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add read-replica routing guidance in docs with better error codes
-- checksum: d6c226d29960f3be1ec44dc65d4a12abbaeba07e4c610986cbbbf9ea0145aa7b
+- kind: fix
+- message: fix: Fix analytics timezone bucket edges
+- checksum: e759e7e52b69d339d96cbc78eb9bb1bb840d6c367a68016d54b71148d69704fd
