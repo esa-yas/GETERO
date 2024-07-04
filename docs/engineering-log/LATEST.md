@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18546
-- when: 2024-07-04T01:08:13Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 18547
+- when: 2024-07-04T02:29:21Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
 - kind: chore
-- message: chore: Upgrade LangChain and FastAPI dependencies after incident review
-- checksum: d4ae78cd33f1a70b7cf34dc04c7d2ac93cfdd0316da8ff178818096812120f17
+- message: Update CI to build AI docker image
+- checksum: 1c9f497a7d2db8d2723b22b3cbf5f884623cfaa0bf4dcccb7f1da06d42c60be7
