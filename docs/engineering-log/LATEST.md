@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18561
-- when: 2024-07-04T15:26:26Z
+- commit_index: 18562
+- when: 2024-07-04T15:28:55Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix RAG retriever empty corpus fallback after incident review
-- checksum: 3b26bc2188a61980c1d0e2808272bd9f896f071cf9184ea4eb2e4cfbb628ca0b
+- kind: security
+- message: Harden service-to-service mTLS documentation for multi-tenant path
+- checksum: d5d79f376ce396d8ddccf73fad0f6fa453577b256e77a0b054eb61357fc8ee70
