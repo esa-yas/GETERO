@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18550
-- when: 2024-07-04T09:45:50Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 18551
+- when: 2024-07-04T10:56:48Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix embedding batch size overflow
-- checksum: 8379771900b30e9e1f29dd214fbb1d1cbc9675b7c5602eb6f4175185fcd4c464
+- kind: feat
+- message: Add custom saved report builder behind feature flag
+- checksum: 39941d53e36f3f1488f50ff149d805c05daa401b93d9c7614c7872fa796bdc15
