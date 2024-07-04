@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18565 / 37897
+Progress: 18566 / 37897
 
-- `2024-07-03T10:48:12Z` — **Noah Okonkwo**: feat: Add employee analytics retention metrics behind feature flag
 - `2024-07-03T11:21:56Z` — **Riley Brooks**: Add distributed tracing hooks behind feature flag
 - `2024-07-03T11:40:19Z` — **Riley Brooks**: Fix embedding batch size overflow after incident review
 - `2024-07-03T11:50:28Z` — **Hannah Lind**: test: Expand e2e coverage for AI assistant UI behind feature flag
@@ -44,3 +43,4 @@ Progress: 18565 / 37897
 - `2024-07-04T15:32:20Z` — **Hannah Lind**: test: Add load test fixtures for KPI endpoints
 - `2024-07-04T16:12:24Z` — **Riley Brooks**: fix: Fix AI JWT forwarding tenant claim
 - `2024-07-04T17:15:47Z` — **Jonah Blake**: fix: Fix embedding batch size overflow after incident review
+- `2024-07-04T17:23:05Z` — **Noah Okonkwo**: feat: Add read-replica routing guidance in docs with better error codes
