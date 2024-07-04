@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18547
-- when: 2024-07-04T02:29:21Z
+- commit_index: 18548
+- when: 2024-07-04T06:49:16Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: chore
-- message: Update CI to build AI docker image
-- checksum: 1c9f497a7d2db8d2723b22b3cbf5f884623cfaa0bf4dcccb7f1da06d42c60be7
+- kind: test
+- message: Add load test fixtures for KPI endpoints after incident review
+- checksum: 27d784925d9d5475a0404f10aac6fdfb1bb7508ab6f9674d6351fccfce6f7c27
