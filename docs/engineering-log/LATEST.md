@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18609
-- when: 2024-07-05T22:39:55Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 18610
+- when: 2024-07-05T23:24:05Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: test
-- message: Add analytics aggregation integration tests in API gateway
-- checksum: a2396cce31f839ac980184dd5f6091fab3d9205d23f043b5d63729e33db6d0dc
+- kind: perf
+- message: perf: Tune Postgres work_mem for report queries
+- checksum: 21f49462fa2130e9cc932ab81e834e05a031b0f6e3a0aa6acff9a6563adec47e
