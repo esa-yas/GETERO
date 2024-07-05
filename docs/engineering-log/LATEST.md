@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18589
-- when: 2024-07-05T12:59:34Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 18590
+- when: 2024-07-05T13:26:53Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Optimize vector similarity search filters by org
-- checksum: 21e523db278f0eb2908948f354128c63c0884c51025a7aa58411784de2740eeb
+- kind: fix
+- message: Fix Redis cache stampede on KPI endpoints after incident review
+- checksum: f35920854cbeb96c0033671d4c30b2d89fc92da79e6b54d4220e28aef8aec365
