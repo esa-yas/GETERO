@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18605
-- when: 2024-07-05T17:51:38Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 18606
+- when: 2024-07-05T18:10:00Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Bump Next.js to patched security release
-- checksum: 130ae1d588371b1aa00328a20291ab029572d25402faa0fca29c2725dc21fcd7
+- kind: feat
+- message: feat: Add company knowledge assistant chat API (#1606)
+- checksum: 7ab3591e47238267a58666be2947f131fd906b5223dae5a15998d0313d101243
