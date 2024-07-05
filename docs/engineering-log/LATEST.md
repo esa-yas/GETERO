@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18579
-- when: 2024-07-05T08:01:49Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 18580
+- when: 2024-07-05T08:04:47Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add AI health and rag unit tests
-- checksum: 0e490086d814ff3a967dbc28e1d782012781302d4bfdda2dfadfc6fbcf026f1d
+- kind: security
+- message: Add allowlist for outbound AI tool calls
+- checksum: 32e81bd0dc03b1aa434d7a4d21379ac406deb07038476e4554718709daae9694
