@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18585
-- when: 2024-07-05T09:59:14Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 18586
+- when: 2024-07-05T10:08:32Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: perf
-- message: Optimize vector similarity search filters by org in API gateway
-- checksum: 7bbd63a2ae18b838a2f8f6afb89e78cd75ed991fe41ffbca79252ffa28ac656a
+- kind: chore
+- message: chore: Align compose healthchecks across services for multi-tenant path
+- checksum: 53c992555c3b5881cb0f340567123e80eba5f74ccd6040877b3beb49137f8472
