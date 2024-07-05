@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18574
-- when: 2024-07-05T05:30:13Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 18575
+- when: 2024-07-05T05:47:44Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Update CI to build AI docker image after incident review
-- checksum: 4993b263235468bccd730ee4b6fe5b955a41d9dde0e5a32e714488b3046a3486
+- kind: fix
+- message: Fix analytics timezone bucket edges (#1575)
+- checksum: 7b4650d0fde0d95777a3971554de9e14b43d8c2908c1a6e5bef792ea398ceac4
