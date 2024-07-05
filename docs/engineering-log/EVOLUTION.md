@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18572 / 37897
+Progress: 18573 / 37897
 
-- `2024-07-03T15:01:08Z` — **Ava Chen**: Fix Grafana dashboard JSON invalid panel
 - `2024-07-03T16:24:13Z` — **Theo Martin**: feat: Add RAG document ingest pipeline in API gateway
 - `2024-07-03T17:45:36Z` — **Sofia Park**: Simplify vector metadata schema mapping (#1535)
 - `2024-07-03T17:56:55Z` — **Theo Martin**: feat: Add project analytics burndown endpoints behind feature flag
@@ -44,3 +43,4 @@ Progress: 18572 / 37897
 - `2024-07-04T19:45:02Z` — **Theo Martin**: Add workflow runner failure-path tests
 - `2024-07-04T19:53:53Z` — **Amira Hassan**: feat: Add AI-generated executive report endpoint
 - `2024-07-05T01:44:43Z` — **Sofia Park**: Isolate vector namespaces per organization
+- `2024-07-05T04:52:15Z` — **Sofia Park**: Fix AI JWT forwarding tenant claim
