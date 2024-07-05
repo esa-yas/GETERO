@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18571
-- when: 2024-07-04T19:53:53Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 18572
+- when: 2024-07-05T01:44:43Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add AI-generated executive report endpoint
-- checksum: 95e976edbcfa9255d47073f77713b81011e2f2f0244b6d4da18baa59a9b5df97
+- kind: security
+- message: Isolate vector namespaces per organization
+- checksum: cd76398177cd5d1ff7ee810e01cd3b2aa51c7ead03d8ed638c455bd4a27acc5d
