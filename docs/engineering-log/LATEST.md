@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18573
-- when: 2024-07-05T04:52:15Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 18574
+- when: 2024-07-05T05:30:13Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix AI JWT forwarding tenant claim
-- checksum: 0eda2dcd77af772592d267a938edaa255760f101d31d5a54cad2874345a48de0
+- kind: chore
+- message: chore: Update CI to build AI docker image after incident review
+- checksum: 4993b263235468bccd730ee4b6fe5b955a41d9dde0e5a32e714488b3046a3486
