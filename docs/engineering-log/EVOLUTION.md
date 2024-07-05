@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18580 / 37897
+Progress: 18581 / 37897
 
-- `2024-07-03T19:36:24Z` — **Theo Martin**: fix: Fix embedding batch size overflow
 - `2024-07-03T22:32:55Z` — **Diego Alvarez**: test: Expand e2e coverage for AI assistant UI
 - `2024-07-03T23:15:56Z` — **Diego Alvarez**: perf: Tune Postgres work_mem for report queries with better error codes
 - `2024-07-04T00:11:03Z` — **Leo Petrov**: feat: Add Prometheus metrics exposition in API gateway
@@ -44,3 +43,4 @@ Progress: 18580 / 37897
 - `2024-07-05T07:53:07Z` — **Marcus Webb**: Add analytics aggregation integration tests in API gateway
 - `2024-07-05T08:01:49Z` — **Ava Chen**: test: Add AI health and rag unit tests
 - `2024-07-05T08:04:47Z` — **Elena Rossi**: Add allowlist for outbound AI tool calls
+- `2024-07-05T08:09:32Z` — **Sofia Park**: Fix AI JWT forwarding tenant claim in API gateway
