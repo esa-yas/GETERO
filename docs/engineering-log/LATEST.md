@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18577
-- when: 2024-07-05T07:28:09Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 18578
+- when: 2024-07-05T07:53:07Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add learning analytics completion funnels
-- checksum: 6c8059c990d97cb841914e54356bc4fb5b3b889f86e1a2338d8138db852f37f1
+- kind: test
+- message: Add analytics aggregation integration tests in API gateway
+- checksum: 33ceb40fec7e53fff89a5f54d771c1c8d3f235456d73d504f438b125ffe92b49
