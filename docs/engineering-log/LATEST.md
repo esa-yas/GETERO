@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18593
-- when: 2024-07-05T14:14:41Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 18594
+- when: 2024-07-05T15:21:25Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add chroma vector service to compose stack in API gateway
-- checksum: a01639623f0f0d33d1e40ee25545cf1f0cd16802c6a6bd26b9657f69d5c1ff37
+- kind: refactor
+- message: refactor: Extract AI client gateway from API modules in API gateway
+- checksum: 31d34283a1e98203f6acfe91fbd8fb7beeb0ac8cfc9664b4930240074cec384e
