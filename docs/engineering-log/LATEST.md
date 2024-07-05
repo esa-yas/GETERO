@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18588
-- when: 2024-07-05T11:37:10Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 18589
+- when: 2024-07-05T12:59:34Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: security
-- message: Enforce SSO session policy scaffolding across packages
-- checksum: cd4276e84154b0e116e7913b1c76f427273b76f0f5aa9f94d40374464dfed5eb
+- kind: perf
+- message: perf: Optimize vector similarity search filters by org
+- checksum: 21e523db278f0eb2908948f354128c63c0884c51025a7aa58411784de2740eeb
