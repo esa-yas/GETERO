@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18599
-- when: 2024-07-05T16:14:51Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 18600
+- when: 2024-07-05T16:38:49Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: chore
-- message: Bump Next.js to patched security release (#1599)
-- checksum: c3f7cd031a1f11003be66242b626256022cbdedd765abf16feac1e8ae5c09c19
+- kind: docs
+- message: docs: Add runbook for RAG reindex operations in API gateway
+- checksum: e1a46de91fcaeb5a58cf63b789d4f12e993bff4636fa3bd580bf382d251217ac
