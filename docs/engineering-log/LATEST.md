@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18582
-- when: 2024-07-05T08:28:59Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 18583
+- when: 2024-07-05T08:54:32Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add analytics dashboards and widgets schema for multi-tenant path
-- checksum: d375cd0e9270ddef645272dd4f131634918db82dc3d1db6747d85b0db69b87b8
+- kind: refactor
+- message: refactor: Split analytics compute from presentation APIs
+- checksum: 9fca9eaa8296fcf716875e29e37a9e7e7c54b5fb6dbe9391a737a04f451c7426
