@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18594
-- when: 2024-07-05T15:21:25Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 18595
+- when: 2024-07-05T15:24:10Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Extract AI client gateway from API modules in API gateway
-- checksum: 31d34283a1e98203f6acfe91fbd8fb7beeb0ac8cfc9664b4930240074cec384e
+- kind: docs
+- message: docs: Document AI microservice threat model in API gateway
+- checksum: 4dfff7741edab09726582e6e9aa02ffedaa55bdbe7a974ee03c06d5a6f36cec4
