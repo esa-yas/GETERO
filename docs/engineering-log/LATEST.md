@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18601
-- when: 2024-07-05T16:54:45Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 18602
+- when: 2024-07-05T17:09:31Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
 - kind: security
-- message: security: Redact PII from AI prompt logging
-- checksum: a25b2ebd6dcf1a347c6ea1db4c4bdb5cb23fcc6e217776b1282a5f9159157775
+- message: Enforce SSO session policy scaffolding with better error codes
+- checksum: 529c66b9cee5b2cff44d2483d298eae5b215c30e5b0be7d8d4d01f48173e4b02
