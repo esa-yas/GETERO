@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18576
-- when: 2024-07-05T07:24:38Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 18577
+- when: 2024-07-05T07:28:09Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Bump Next.js to patched security release
-- checksum: 07d9ae884b10a21b0457745f9afd5aee7b8ce0527df03b10915c5079e5ad6729
+- kind: feat
+- message: feat: Add learning analytics completion funnels
+- checksum: 6c8059c990d97cb841914e54356bc4fb5b3b889f86e1a2338d8138db852f37f1
