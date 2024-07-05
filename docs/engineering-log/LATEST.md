@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18583
-- when: 2024-07-05T08:54:32Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 18584
+- when: 2024-07-05T09:15:57Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Split analytics compute from presentation APIs
-- checksum: 9fca9eaa8296fcf716875e29e37a9e7e7c54b5fb6dbe9391a737a04f451c7426
+- kind: feat
+- message: feat: Add distributed tracing hooks (#1584)
+- checksum: 2620caf09df90283fc18a9de9210e7c623f2d622d1c91766eab40b7c5bf9ac10
