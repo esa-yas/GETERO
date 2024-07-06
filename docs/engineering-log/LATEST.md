@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18616
-- when: 2024-07-06T09:06:26Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 18617
+- when: 2024-07-06T09:13:03Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add natural language analytics query agent
-- checksum: a0cefe6795d5a27983302aa3843d2517a40a47d9c6003d4246921d198a3a3730
+- kind: perf
+- message: perf: Reduce AI cold-start with model warm pool notes in API gateway
+- checksum: 4a5e75593ba89dbb230b8edcab3ca4a1dadc6f74bcb4cb39d57cbdd2aef1f3be
