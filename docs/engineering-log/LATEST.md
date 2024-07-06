@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18624
-- when: 2024-07-06T20:44:40Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 18625
+- when: 2024-07-06T22:12:56Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Document AI microservice threat model behind feature flag
-- checksum: 5b5c9f832509c414ee16e1b632fd31f3431c65a8b75de7fe5c9db8614551cfc5
+- kind: feat
+- message: Add Prometheus metrics exposition
+- checksum: 8b5b92a9c92ae3c70b6e77ba456342a30a507f034a0cc6b2833978b472d4b63b
