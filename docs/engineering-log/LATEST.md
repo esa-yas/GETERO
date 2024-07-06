@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18618
-- when: 2024-07-06T09:15:51Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 18619
+- when: 2024-07-06T09:35:22Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Simplify vector metadata schema mapping behind feature flag
-- checksum: 57bbdb4ad6c1faeb7862b9ed3586081f44a3821055e7aca87bca2664cb2341a1
+- kind: test
+- message: test: Add workflow runner failure-path tests
+- checksum: 5ac4daabffe22c014a200e6cb61ab9115d006aab1481cac8dbdf8bf86e29d5b3
