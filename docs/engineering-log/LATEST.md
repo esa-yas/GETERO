@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18619
-- when: 2024-07-06T09:35:22Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 18620
+- when: 2024-07-06T09:40:09Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add workflow runner failure-path tests
-- checksum: 5ac4daabffe22c014a200e6cb61ab9115d006aab1481cac8dbdf8bf86e29d5b3
+- kind: chore
+- message: chore: Align compose healthchecks across services
+- checksum: 7667c512c82d83cf36f3dc7d12f4b9e931e14bd87faf3fc7b7cf45ff943a2437
