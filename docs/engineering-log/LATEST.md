@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18630
-- when: 2024-07-07T11:01:55Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 18631
+- when: 2024-07-07T11:17:37Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
 - kind: refactor
-- message: refactor: Simplify vector metadata schema mapping across packages
-- checksum: 151223918e195aa6dd195f96857d0c975343d2589f81efe9915fcdb114913d70
+- message: refactor: Modularize LangChain tool registrations behind feature flag
+- checksum: 630c6538e35bf740e419d2ae9b735c7f72901dbba853e8707ede7392d7e906ae
