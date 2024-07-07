@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18638
-- when: 2024-07-07T15:26:08Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 18639
+- when: 2024-07-07T16:23:30Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: refactor
-- message: Split analytics compute from presentation APIs behind feature flag
-- checksum: b6e6a6d3fce7195553a75df8925a1fbada93613c275585325859849aab7a940a
+- kind: test
+- message: Add load test fixtures for KPI endpoints after incident review
+- checksum: c449f4d3200d6373ef50ef23dceb3ced3bee82109f35a5298d2416c934e3377e
