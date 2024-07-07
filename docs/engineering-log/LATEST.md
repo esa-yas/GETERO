@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18640
-- when: 2024-07-07T17:12:56Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 18641
+- when: 2024-07-07T17:19:38Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: docs
-- message: Update ADR for vector database choice
-- checksum: 73919bcaf4c3914d43c68504a1966ce309a3ba0ee88c3e64c6e77cda18f4006a
+- kind: test
+- message: Add workflow runner failure-path tests after incident review
+- checksum: 92d9be1e2733db5ff5c707dcfd1947663c4aa5c2fd530623fd5c164ec194ff4a
