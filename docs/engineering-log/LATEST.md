@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18629
-- when: 2024-07-07T10:13:37Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 18630
+- when: 2024-07-07T11:01:55Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: docs
-- message: Publish analytics metric catalog behind feature flag
-- checksum: 13b54f88ba6ef76075311589232aa386815f4ea347c904f59d63abf2e4b8a8af
+- kind: refactor
+- message: refactor: Simplify vector metadata schema mapping across packages
+- checksum: 151223918e195aa6dd195f96857d0c975343d2589f81efe9915fcdb114913d70
