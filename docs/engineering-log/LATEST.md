@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18634
-- when: 2024-07-07T13:52:38Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 18635
+- when: 2024-07-07T14:40:12Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
 - kind: refactor
-- message: refactor: Simplify vector metadata schema mapping
-- checksum: 697bf880549837e2c7d59b770ab3bb5602522b9cc97de4ec30522110cfb93b25
+- message: Simplify vector metadata schema mapping behind feature flag
+- checksum: baa64d09e695aa0c7e9fdff86f047f5fa8e77c1634944b009050a70c06faae8f
