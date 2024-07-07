@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18633
-- when: 2024-07-07T13:03:52Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 18634
+- when: 2024-07-07T13:52:38Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Document AI microservice threat model
-- checksum: 4b3a19780ee5aef8c8b26d1e580805fb6d7340c6b4be40f57b1efaac6613f34a
+- kind: refactor
+- message: refactor: Simplify vector metadata schema mapping
+- checksum: 697bf880549837e2c7d59b770ab3bb5602522b9cc97de4ec30522110cfb93b25
