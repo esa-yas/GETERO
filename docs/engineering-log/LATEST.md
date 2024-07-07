@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18639
-- when: 2024-07-07T16:23:30Z
+- commit_index: 18640
+- when: 2024-07-07T17:12:56Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: test
-- message: Add load test fixtures for KPI endpoints after incident review
-- checksum: c449f4d3200d6373ef50ef23dceb3ced3bee82109f35a5298d2416c934e3377e
+- kind: docs
+- message: Update ADR for vector database choice
+- checksum: 73919bcaf4c3914d43c68504a1966ce309a3ba0ee88c3e64c6e77cda18f4006a
