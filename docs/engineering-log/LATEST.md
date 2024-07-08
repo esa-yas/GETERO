@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18666
-- when: 2024-07-08T16:18:43Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 18667
+- when: 2024-07-08T17:12:41Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Refactor authentication service architecture across packages
-- checksum: b4ebad6700b6c84da91dcf7f7a394180004fac3885ad04399cabad9e9fe03b65
+- kind: docs
+- message: docs: Update ADR for vector database choice in API gateway
+- checksum: 17afeb8928ad9c709b8b1665461c012cf11ab1cbf49c9dfc8ff9294b528a3925
