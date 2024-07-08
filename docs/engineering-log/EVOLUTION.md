@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18657 / 37897
+Progress: 18658 / 37897
 
-- `2024-07-06T09:15:51Z` — **Jonah Blake**: refactor: Simplify vector metadata schema mapping behind feature flag
 - `2024-07-06T09:35:22Z` — **Theo Martin**: test: Add workflow runner failure-path tests
 - `2024-07-06T09:40:09Z` — **Noah Okonkwo**: chore: Align compose healthchecks across services
 - `2024-07-06T14:50:54Z` — **Elena Rossi**: fix: Fix embedding batch size overflow across packages
@@ -44,3 +43,4 @@ Progress: 18657 / 37897
 - `2024-07-08T12:14:30Z` — **Leo Petrov**: Add custom saved report builder with better error codes
 - `2024-07-08T12:18:30Z` — **Amira Hassan**: Add runbook for RAG reindex operations with better error codes
 - `2024-07-08T12:20:30Z` — **Amira Hassan**: Add RAG document ingest pipeline across packages
+- `2024-07-08T12:50:03Z` — **Amira Hassan**: Add project analytics burndown endpoints with better error codes
