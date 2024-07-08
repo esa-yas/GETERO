@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18660 / 37897
+Progress: 18661 / 37897
 
-- `2024-07-06T14:50:54Z` — **Elena Rossi**: fix: Fix embedding batch size overflow across packages
 - `2024-07-06T15:52:06Z` — **Elena Rossi**: feat: Add analytics dashboards and widgets schema with better error codes
 - `2024-07-06T18:27:43Z` — **Diego Alvarez**: feat: Add project analytics burndown endpoints
 - `2024-07-06T20:44:40Z` — **Marcus Webb**: docs: Document AI microservice threat model behind feature flag
@@ -44,3 +43,4 @@ Progress: 18660 / 37897
 - `2024-07-08T12:50:03Z` — **Amira Hassan**: Add project analytics burndown endpoints with better error codes
 - `2024-07-08T12:53:51Z` — **Noah Okonkwo**: Add Prometheus metrics exposition across packages
 - `2024-07-08T13:22:19Z` — **Sofia Park**: fix: Fix embedding batch size overflow behind feature flag
+- `2024-07-08T14:06:09Z` — **Elena Rossi**: docs: Add runbook for RAG reindex operations with better error codes

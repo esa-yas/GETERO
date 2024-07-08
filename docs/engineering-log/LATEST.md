@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18660
-- when: 2024-07-08T13:22:19Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 18661
+- when: 2024-07-08T14:06:09Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix embedding batch size overflow behind feature flag
-- checksum: 16bf1e8d644d35b40e7881f3c63da83fc7db029803c1066baabd0694736229d9
+- kind: docs
+- message: docs: Add runbook for RAG reindex operations with better error codes
+- checksum: 788b1ff9c70b833cef36532d0bcaab8bdba3f51e246839ee166bb473f912f9d5
