@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18645
-- when: 2024-07-08T07:56:33Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 18646
+- when: 2024-07-08T09:04:39Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add distributed tracing hooks
-- checksum: 023f2cde3b0610c2069605c176814bba94a0c2fe6104362958352974132d2487
+- message: Add read-replica routing guidance in docs across packages
+- checksum: aaefd732e632490e81454301143b83ccb4f135ce1a4b03578241b2bfcdbad161
