@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18653
-- when: 2024-07-08T11:37:57Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 18654
+- when: 2024-07-08T12:02:52Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Simplify vector metadata schema mapping
-- checksum: e2d27fd11620c7e98b2a6cdb0ac622534b749250d9e956484fe6524817dbb9df
+- kind: chore
+- message: Update CI to build AI docker image behind feature flag
+- checksum: 880c29c56763ed78bf7d4c7c58dfce78f91288492b6bf3a30c39f9156953d331
