@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18663
-- when: 2024-07-08T15:05:08Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 18664
+- when: 2024-07-08T15:05:37Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add project analytics burndown endpoints (#1663)
-- checksum: 47812e356b5eb4744803b1a973928d4fbd69a35728cba96dc6cf77d6d7f07cdf
+- message: feat: Add custom saved report builder
+- checksum: b5137f8c2798724c46c6dd1a235b0397d0e558c5db9cd27390223fb7639f07b3
