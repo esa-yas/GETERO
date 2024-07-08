@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18641 / 37897
+Progress: 18642 / 37897
 
-- `2024-07-05T17:09:31Z` — **Diego Alvarez**: Enforce SSO session policy scaffolding with better error codes
 - `2024-07-05T17:24:14Z` — **Kai Nakamura**: refactor: Simplify vector metadata schema mapping
 - `2024-07-05T17:37:20Z` — **Hannah Lind**: Reduce AI cold-start with model warm pool notes for multi-tenant path
 - `2024-07-05T17:51:38Z` — **Sofia Park**: chore: Bump Next.js to patched security release
@@ -44,3 +43,4 @@ Progress: 18641 / 37897
 - `2024-07-07T16:23:30Z` — **Riley Brooks**: Add load test fixtures for KPI endpoints after incident review
 - `2024-07-07T17:12:56Z` — **Riley Brooks**: Update ADR for vector database choice
 - `2024-07-07T17:19:38Z` — **Diego Alvarez**: Add workflow runner failure-path tests after incident review
+- `2024-07-08T01:51:59Z` — **Elena Rossi**: Simplify vector metadata schema mapping behind feature flag

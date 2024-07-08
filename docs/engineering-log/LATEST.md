@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18641
-- when: 2024-07-07T17:19:38Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 18642
+- when: 2024-07-08T01:51:59Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: test
-- message: Add workflow runner failure-path tests after incident review
-- checksum: 92d9be1e2733db5ff5c707dcfd1947663c4aa5c2fd530623fd5c164ec194ff4a
+- kind: refactor
+- message: Simplify vector metadata schema mapping behind feature flag
+- checksum: 910f8c82ddc73442ca20cdf9fe4e7092e38d88112776c9d8bf30d30d98bb6e44
