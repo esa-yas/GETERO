@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18669
-- when: 2024-07-08T17:29:08Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 18670
+- when: 2024-07-08T18:46:06Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
 - kind: feat
-- message: Add AI tutoring agent for LMS lessons
-- checksum: 909c02318f9304e6e9fe0ef05dbde91e37ca7ca390b6d6e64bbf59a925139a67
+- message: feat: Add RAG document ingest pipeline in API gateway
+- checksum: c02516931c1e872d0c15ce10e0407397023812c42672ee41f9f1bde8fa2c1c95
