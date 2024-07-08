@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18670
-- when: 2024-07-08T18:46:06Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 18671
+- when: 2024-07-08T19:07:50Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add RAG document ingest pipeline in API gateway
-- checksum: c02516931c1e872d0c15ce10e0407397023812c42672ee41f9f1bde8fa2c1c95
+- kind: refactor
+- message: Extract AI client gateway from API modules
+- checksum: defae7b6b3552489e86394619f94fc571b84aee180a1003226dbe95860992e15
