@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18655
-- when: 2024-07-08T12:14:30Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 18656
+- when: 2024-07-08T12:18:30Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: feat
-- message: Add custom saved report builder with better error codes
-- checksum: 6874f40551b3a998dd14c54940e0f9bbce6ce3e562a6fb3961ac7394938f7d69
+- kind: docs
+- message: Add runbook for RAG reindex operations with better error codes
+- checksum: 5a8b925b8c574baad68f2e37280b5d07caac7836e33fafeb96be1222d91ec848
