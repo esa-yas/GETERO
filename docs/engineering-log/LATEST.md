@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18651
-- when: 2024-07-08T11:05:57Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 18652
+- when: 2024-07-08T11:10:28Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Document AI microservice threat model for multi-tenant path
-- checksum: be4c32af483ac8f738d79a7c9c08e774942db9d2025a1afa27a84bbbfa329651
+- kind: refactor
+- message: Extract AI client gateway from API modules
+- checksum: cef0d2386f97c56ed0b8a9ccda9cbde7aa0c3d19c2c0e3d66eeaa317c8d8d7e8
