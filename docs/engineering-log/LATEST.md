@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18696
-- when: 2024-07-09T15:49:45Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 18697
+- when: 2024-07-09T15:54:08Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: feat
-- message: Add employee analytics retention metrics after incident review
-- checksum: 0cdb05c0e5de13c1bf7e88a94aafa4a093a4b928d18bfdc4dd4022ba5204f08e
+- kind: docs
+- message: docs: Add runbook for RAG reindex operations after incident review
+- checksum: f05aca64dd896003cce8d8ce52e445afaee1f55bcc70f982fa9ca4c936a64b48
