@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18703
-- when: 2024-07-09T18:49:48Z
+- commit_index: 18704
+- when: 2024-07-09T19:13:45Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: chore
-- message: Update CI to build AI docker image
-- checksum: 3293a80608eaa4d6d2af8f4183bf1af4cc176e88d1b1a6eb7375a2477300b1d1
+- kind: feat
+- message: feat: Add automated workflow definition model
+- checksum: b6039b469af69939fb833da53d520db8e78dbcc85e3da18b809093433dfefad4
