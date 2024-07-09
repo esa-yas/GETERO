@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18687
-- when: 2024-07-09T13:00:22Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 18688
+- when: 2024-07-09T13:03:35Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: security
-- message: Harden service-to-service mTLS documentation
-- checksum: 200499a2e7894bf183002413bb5f6c34d4381386511e368f8ead450f9156ae71
+- kind: docs
+- message: docs: Document Kubernetes capacity planning with better error codes
+- checksum: 4894f2f105c44c5ea063407ddd9df2d61344fd173e9d4f3ec31691905b4eb3d7
