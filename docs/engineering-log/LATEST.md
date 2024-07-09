@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18678
-- when: 2024-07-09T08:28:28Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 18679
+- when: 2024-07-09T08:35:58Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add read-replica routing guidance in docs after incident review
-- checksum: 079656e561858e1f069f32cb1c4c6dc0bd2172456b50143a7564975c4feafe41
+- message: Add Prometheus metrics exposition after incident review
+- checksum: 4d69d131e19709c78f35fb7b449e13901f24cbfb9c48c56cce7deb17b472b354
