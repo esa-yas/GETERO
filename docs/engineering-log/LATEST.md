@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18697
-- when: 2024-07-09T15:54:08Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 18698
+- when: 2024-07-09T16:17:35Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Add runbook for RAG reindex operations after incident review
-- checksum: f05aca64dd896003cce8d8ce52e445afaee1f55bcc70f982fa9ca4c936a64b48
+- kind: perf
+- message: perf: Optimize vector similarity search filters by org with better error codes
+- checksum: 36c210513c46444f9807e584ee6715443251fbfc5ff87b746ff1742621cc9753
