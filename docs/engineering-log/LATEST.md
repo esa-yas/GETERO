@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18688
-- when: 2024-07-09T13:03:35Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 18689
+- when: 2024-07-09T13:51:52Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Document Kubernetes capacity planning with better error codes
-- checksum: 4894f2f105c44c5ea063407ddd9df2d61344fd173e9d4f3ec31691905b4eb3d7
+- kind: fix
+- message: fix: Fix k8s probe path mismatch for AI service with better error codes
+- checksum: 8a22ba0ff6b664350bed62ce66c16e8ab74f192dd47691e412838feb3e8d10b1
