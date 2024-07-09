@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18674
-- when: 2024-07-09T02:35:43Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 18675
+- when: 2024-07-09T03:17:31Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add read-replica routing guidance in docs in API gateway
-- checksum: 9a403d5e5e3b008a760e6ef7bfc0c51dac4d1db2c7f1e3599df31de339fd2456
+- kind: chore
+- message: chore: Align compose healthchecks across services
+- checksum: d4dab3639439e5b7e1ec7c467921e8316f60424490f34293d7e17fed008be4f9
