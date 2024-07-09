@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18673 / 37897
+Progress: 18674 / 37897
 
-- `2024-07-07T13:52:38Z` — **Hannah Lind**: refactor: Simplify vector metadata schema mapping
 - `2024-07-07T14:40:12Z` — **Kai Nakamura**: Simplify vector metadata schema mapping behind feature flag
 - `2024-07-07T14:44:45Z` — **Marcus Webb**: feat: Add AI tutoring agent for LMS lessons
 - `2024-07-07T15:17:53Z` — **Diego Alvarez**: refactor: Modularize LangChain tool registrations after incident review
@@ -44,3 +43,4 @@ Progress: 18673 / 37897
 - `2024-07-08T19:07:50Z` — **Elena Rossi**: Extract AI client gateway from API modules
 - `2024-07-08T19:43:02Z` — **Elena Rossi**: Introduce AI microservice FastAPI scaffold for multi-tenant path
 - `2024-07-08T20:32:21Z` — **Riley Brooks**: Add AI-generated executive report endpoint
+- `2024-07-09T02:35:43Z` — **Leo Petrov**: feat: Add read-replica routing guidance in docs in API gateway
