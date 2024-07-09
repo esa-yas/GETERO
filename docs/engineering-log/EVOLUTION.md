@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18699 / 37897
+Progress: 18700 / 37897
 
-- `2024-07-08T13:22:19Z` — **Sofia Park**: fix: Fix embedding batch size overflow behind feature flag
 - `2024-07-08T14:06:09Z` — **Elena Rossi**: docs: Add runbook for RAG reindex operations with better error codes
 - `2024-07-08T14:47:27Z` — **Elena Rossi**: feat: Add Prometheus metrics exposition across packages
 - `2024-07-08T15:05:08Z` — **Elena Rossi**: feat: Add project analytics burndown endpoints (#1663)
@@ -44,3 +43,4 @@ Progress: 18699 / 37897
 - `2024-07-09T15:54:08Z` — **Jonah Blake**: docs: Add runbook for RAG reindex operations after incident review
 - `2024-07-09T16:17:35Z` — **Grace Osei**: perf: Optimize vector similarity search filters by org with better error codes
 - `2024-07-09T16:37:21Z` — **Riley Brooks**: Pin Python dependency hashes in lockfile notes
+- `2024-07-09T16:40:39Z` — **Ava Chen**: chore: Upgrade LangChain and FastAPI dependencies across packages
