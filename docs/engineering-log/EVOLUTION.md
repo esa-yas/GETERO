@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18686 / 37897
+Progress: 18687 / 37897
 
-- `2024-07-08T09:13:40Z` — **Grace Osei**: fix: Fix Grafana dashboard JSON invalid panel across packages
 - `2024-07-08T09:47:22Z` — **Marcus Webb**: Add workflow runner failure-path tests after incident review
 - `2024-07-08T09:47:39Z` — **Priya Nair**: Add Prometheus metrics exposition with better error codes
 - `2024-07-08T10:41:46Z` — **Theo Martin**: fix: Fix k8s probe path mismatch for AI service for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 18686 / 37897
 - `2024-07-09T10:24:40Z` — **Marcus Webb**: Add load test fixtures for KPI endpoints across packages
 - `2024-07-09T11:28:23Z` — **Diego Alvarez**: Fix AI JWT forwarding tenant claim
 - `2024-07-09T12:18:21Z` — **Kai Nakamura**: docs: Document AI microservice threat model after incident review
+- `2024-07-09T13:00:22Z` — **Kai Nakamura**: Harden service-to-service mTLS documentation
