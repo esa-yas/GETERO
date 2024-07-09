@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18706
-- when: 2024-07-09T20:22:26Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 18707
+- when: 2024-07-09T23:18:29Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: security
-- message: Harden service-to-service mTLS documentation
-- checksum: 8c1ca1ff33a65e2ca781d36e416b8e29b3012ff3249bae4faca1c5b85b3f999c
+- kind: fix
+- message: Fix Grafana dashboard JSON invalid panel behind feature flag
+- checksum: 06eed0a9cb7b7966fb24d2e16539caf0a349c62224ad4a1dd2a68a8a98364d61
