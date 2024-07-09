@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18684
-- when: 2024-07-09T10:24:40Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 18685
+- when: 2024-07-09T11:28:23Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: test
-- message: Add load test fixtures for KPI endpoints across packages
-- checksum: aa6f54534a028c1d57c747936ffbd6f1181fbc5ac01c4154c62fd7f5796af433
+- kind: fix
+- message: Fix AI JWT forwarding tenant claim
+- checksum: a539a3ae9bb895be0cf70e84921f3c41f34ae6167ff3a182a20c3c20b0edbaed
