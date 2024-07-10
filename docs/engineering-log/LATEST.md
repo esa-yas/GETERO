@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18709
-- when: 2024-07-10T02:56:52Z
+- commit_index: 18710
+- when: 2024-07-10T03:29:06Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: test
-- message: Add analytics aggregation integration tests for multi-tenant path
-- checksum: 77906d7cc18e9745b0b68d6590131c29883ec968b169b834891ac03541ffe4b4
+- kind: chore
+- message: chore: Upgrade LangChain and FastAPI dependencies for multi-tenant path
+- checksum: 4be09a548aa6bb3bbe634d68d447b5029b4f77ddf9ca01ff35eac8b4b0c94c82
