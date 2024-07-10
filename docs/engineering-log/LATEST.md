@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18710
-- when: 2024-07-10T03:29:06Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 18711
+- when: 2024-07-10T03:58:49Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Upgrade LangChain and FastAPI dependencies for multi-tenant path
-- checksum: 4be09a548aa6bb3bbe634d68d447b5029b4f77ddf9ca01ff35eac8b4b0c94c82
+- kind: feat
+- message: Add distributed tracing hooks for multi-tenant path
+- checksum: a6f3ec5fcf0f28a7182ac2fcdbd6c3ab2fc2d7a24396bd977b59eb1efb22dd0a
