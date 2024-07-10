@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18721
-- when: 2024-07-10T09:54:55Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 18722
+- when: 2024-07-10T10:41:00Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add RAG document ingest pipeline (#1721)
-- checksum: 10e2f99bf562a8fc97353167c951ec5966c6870c987c3cf1045ccbde4ed34b70
+- kind: refactor
+- message: Split analytics compute from presentation APIs
+- checksum: aa1f94b8a05bbcb252b57abcd308e8596ebd571c3f03fcfa889f9b434c2c67ee
