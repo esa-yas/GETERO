@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18726
-- when: 2024-07-10T12:11:56Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 18727
+- when: 2024-07-10T12:35:43Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: test
-- message: Expand e2e coverage for AI assistant UI
-- checksum: 2a906ab6c36b605c9bfac3e0f4f96bb1afa8173e5238f9e02a5d7af1f7d21e67
+- kind: docs
+- message: docs: Update ADR for vector database choice
+- checksum: ff67318bcbdba8e7d5ec8369b49d49cdf91de27078d2d555fbcb65d04c24cb4e
