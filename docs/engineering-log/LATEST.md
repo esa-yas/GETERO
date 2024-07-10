@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18735
-- when: 2024-07-10T18:25:02Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 18736
+- when: 2024-07-10T18:41:55Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: feat
-- message: Add distributed tracing hooks in API gateway
-- checksum: 03d541877293913f2929221056da0408cf834628fdd086d623aadbe233a3ad53
+- kind: docs
+- message: Publish analytics metric catalog
+- checksum: 7444c62d814759753680232f8b908fa5fba8bac19ce4580fe87c69be1fea7481
