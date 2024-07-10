@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18708
-- when: 2024-07-10T00:25:37Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 18709
+- when: 2024-07-10T02:56:52Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix Grafana dashboard JSON invalid panel
-- checksum: eb27c84714f8fc0bb4dd34d7a5836721dcf358a2c99f7cf958d0cc8cacc03c08
+- kind: test
+- message: Add analytics aggregation integration tests for multi-tenant path
+- checksum: 77906d7cc18e9745b0b68d6590131c29883ec968b169b834891ac03541ffe4b4
