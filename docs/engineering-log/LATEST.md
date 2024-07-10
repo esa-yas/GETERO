@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18727
-- when: 2024-07-10T12:35:43Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 18728
+- when: 2024-07-10T13:26:40Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
 - kind: docs
-- message: docs: Update ADR for vector database choice
-- checksum: ff67318bcbdba8e7d5ec8369b49d49cdf91de27078d2d555fbcb65d04c24cb4e
+- message: Add runbook for RAG reindex operations
+- checksum: 2f96c80da920a8048094129ac66eb2d021b1e8ef84ba0d5e3cb42c353be12224

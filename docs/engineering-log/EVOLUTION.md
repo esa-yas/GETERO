@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18727 / 37897
+Progress: 18728 / 37897
 
-- `2024-07-09T13:03:35Z` — **Riley Brooks**: docs: Document Kubernetes capacity planning with better error codes
 - `2024-07-09T13:51:52Z` — **Marcus Webb**: fix: Fix k8s probe path mismatch for AI service with better error codes
 - `2024-07-09T13:59:48Z` — **Grace Osei**: Reduce AI cold-start with model warm pool notes across packages
 - `2024-07-09T14:02:32Z` — **Sofia Park**: Simplify vector metadata schema mapping for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 18727 / 37897
 - `2024-07-10T12:11:40Z` — **Marcus Webb**: Add employee analytics retention metrics across packages
 - `2024-07-10T12:11:56Z` — **Priya Nair**: Expand e2e coverage for AI assistant UI
 - `2024-07-10T12:35:43Z` — **Diego Alvarez**: docs: Update ADR for vector database choice
+- `2024-07-10T13:26:40Z` — **Hannah Lind**: Add runbook for RAG reindex operations
