@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18729
-- when: 2024-07-10T13:42:44Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 18730
+- when: 2024-07-10T13:55:06Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add AI health and rag unit tests for multi-tenant path
-- checksum: aa72780963c9015cc2bc6215ba74ac038251126b88734051c4aeebf2e3f8eea1
+- kind: security
+- message: security: Redact PII from AI prompt logging in API gateway
+- checksum: 4981e3a832bfe86369246694b8098d42f05747e139e15e78200b230a466f0767
