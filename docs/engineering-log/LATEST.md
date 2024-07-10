@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18730
-- when: 2024-07-10T13:55:06Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 18731
+- when: 2024-07-10T14:17:56Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: security
-- message: security: Redact PII from AI prompt logging in API gateway
-- checksum: 4981e3a832bfe86369246694b8098d42f05747e139e15e78200b230a466f0767
+- kind: chore
+- message: chore: Update CI to build AI docker image across packages
+- checksum: c3f92642a9280b5bf4d817604663d0420255941313f194f99f6096926a3f5abb
