@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18728
-- when: 2024-07-10T13:26:40Z
+- commit_index: 18729
+- when: 2024-07-10T13:42:44Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: docs
-- message: Add runbook for RAG reindex operations
-- checksum: 2f96c80da920a8048094129ac66eb2d021b1e8ef84ba0d5e3cb42c353be12224
+- kind: test
+- message: test: Add AI health and rag unit tests for multi-tenant path
+- checksum: aa72780963c9015cc2bc6215ba74ac038251126b88734051c4aeebf2e3f8eea1
