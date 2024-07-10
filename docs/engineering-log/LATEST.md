@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18731
-- when: 2024-07-10T14:17:56Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 18732
+- when: 2024-07-10T15:54:24Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Update CI to build AI docker image across packages
-- checksum: c3f92642a9280b5bf4d817604663d0420255941313f194f99f6096926a3f5abb
+- kind: fix
+- message: Fix workflow run stuck in running state in API gateway
+- checksum: b427c4a2e3f25c4837391b3e4c322d8c1a664ca8aba1948be3569a211cbe6e71
