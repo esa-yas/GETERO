@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18749
-- when: 2024-07-11T08:53:21Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 18750
+- when: 2024-07-11T08:59:20Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add learning analytics completion funnels (#1749)
-- checksum: 0452a91905076d008895c8f7c06cb0d6bb9149bf8bb4944b9ba26c34871c1519
+- message: feat: Add LangGraph assistant state machine
+- checksum: 4377b208458ee69a9650a1e6253db82a3df6e934895616ba064e636495919f77
