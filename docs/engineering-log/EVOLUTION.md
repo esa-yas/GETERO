@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18759 / 37897
+Progress: 18760 / 37897
 
-- `2024-07-10T08:59:15Z` — **Riley Brooks**: perf: Reduce AI cold-start with model warm pool notes across packages
 - `2024-07-10T09:54:55Z` — **Elena Rossi**: feat: Add RAG document ingest pipeline (#1721)
 - `2024-07-10T10:41:00Z` — **Jonah Blake**: Split analytics compute from presentation APIs
 - `2024-07-10T11:22:41Z` — **Elena Rossi**: feat: Add automated workflow definition model after incident review
@@ -44,3 +43,4 @@ Progress: 18759 / 37897
 - `2024-07-11T13:18:42Z` — **Noah Okonkwo**: Add Prometheus metrics exposition (#1757)
 - `2024-07-11T13:34:10Z` — **Ava Chen**: test: Add AI health and rag unit tests across packages
 - `2024-07-11T13:45:52Z` — **Priya Nair**: feat: Add learning analytics completion funnels
+- `2024-07-11T14:11:52Z` — **Marcus Webb**: Fix k8s probe path mismatch for AI service (#1760)
