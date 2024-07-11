@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18746
-- when: 2024-07-11T07:20:15Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 18747
+- when: 2024-07-11T07:38:13Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add Redis cache layer for analytics snapshots after incident review
-- checksum: 0154e3e7bcf5e68bb93c847450fcb22df0e6b0324cfc31f7d0890be46fe91e31
+- kind: fix
+- message: fix: Fix Grafana dashboard JSON invalid panel
+- checksum: 9b0eeb64d0dcf1b5ef6f0d298280f61222c78f5a7c0d2995d7735b136c90b64f
