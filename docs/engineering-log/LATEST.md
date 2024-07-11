@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18770
-- when: 2024-07-11T18:45:21Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 18771
+- when: 2024-07-11T19:29:27Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: perf
-- message: Tune Postgres work_mem for report queries
-- checksum: 19ff0ad1679db16d9d6bf3e9e04d05005ebfac636b2cc34fb623123ebbdba0cf
+- kind: feat
+- message: Add company knowledge assistant chat API for multi-tenant path
+- checksum: 87a751ee42f85554ee24d7a9b38926af4c435cb7a84a770df42f318206512518
