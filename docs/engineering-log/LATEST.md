@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18764
-- when: 2024-07-11T16:20:39Z
+- commit_index: 18765
+- when: 2024-07-11T16:23:40Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix RAG retriever empty corpus fallback
-- checksum: d2bee43972befb4d56cefdeec8f742afb60ac71da8bd645ee5d0331f39e5c679
+- kind: test
+- message: Add workflow runner failure-path tests (#1765)
+- checksum: 961a7ad7eebe9c06fba19347d18a94ede636bdabe342ee21f14bdca569b540a6
