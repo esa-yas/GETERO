@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18755
-- when: 2024-07-11T11:48:08Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 18756
+- when: 2024-07-11T13:16:06Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
 - kind: chore
-- message: Pin Python dependency hashes in lockfile notes for multi-tenant path
-- checksum: b26f35509204fe5cc7c038434d7d1be241c910b5efc7ba6ff241530aee7b4836
+- message: Upgrade LangChain and FastAPI dependencies (#1756)
+- checksum: c5efcf330fd066c4ace2b219c98d0cfc693b5ea4018b4713641edbfbe311bacc
