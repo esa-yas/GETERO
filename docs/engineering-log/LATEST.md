@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18747
-- when: 2024-07-11T07:38:13Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 18748
+- when: 2024-07-11T08:33:14Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix Grafana dashboard JSON invalid panel
-- checksum: 9b0eeb64d0dcf1b5ef6f0d298280f61222c78f5a7c0d2995d7735b136c90b64f
+- kind: security
+- message: security: Isolate vector namespaces per organization
+- checksum: dc1cc04d1b018905320a318d0ed718215248bbb59168364d443b3a9c4ac939ad
