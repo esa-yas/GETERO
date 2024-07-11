@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18751
-- when: 2024-07-11T09:14:00Z
+- commit_index: 18752
+- when: 2024-07-11T09:49:51Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix AI JWT forwarding tenant claim
-- checksum: 20bb8993831261832193c4ad87b867e7a5af601af6a091216d840609fbd91011
+- kind: test
+- message: test: Add load test fixtures for KPI endpoints
+- checksum: bdf634e3ac288ac94d6de4c3dc0a6cffc5e7b4bf70b088434a7219459af1dc85
