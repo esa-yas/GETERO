@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18743
-- when: 2024-07-11T05:32:23Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 18744
+- when: 2024-07-11T07:14:10Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add LangGraph assistant state machine across packages
-- checksum: 81752a4a101fcfbb04d922f0474d7eeb1f77a93ccb49c262c8649707349a50d3
+- message: Add Kubernetes deployment manifests
+- checksum: 809d7521b4de40751921ddf3bb3e71f89024d950da120156935a1314cec301c7
