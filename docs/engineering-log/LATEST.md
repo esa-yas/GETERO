@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18806
-- when: 2024-07-12T19:52:35Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 18807
+- when: 2024-07-12T23:26:00Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add meeting summary generation workflow with better error codes
-- checksum: 76863268e08fb80811a70ba9664680694579d5d87c4b19511b91b2b7ecf85dae
+- kind: chore
+- message: chore: Update CI to build AI docker image
+- checksum: 2de7d15166726496a5548f783652212d4bd877c5cbde43cbea872e19d6228d8d
