@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18791
-- when: 2024-07-12T10:50:10Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 18792
+- when: 2024-07-12T11:14:51Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: feat
-- message: Add chroma vector service to compose stack
-- checksum: 0ebcee88cf56d5f07a7dde6331289e4fd3727dbe48c8307ffc65b9950abb79a5
+- kind: chore
+- message: chore: Update CI to build AI docker image after incident review
+- checksum: 378c83a9b33b5e5ce488c46684ec13e902c6d8ae70fefa687c40c04ea04a9e26
