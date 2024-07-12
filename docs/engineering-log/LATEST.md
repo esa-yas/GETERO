@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18801
-- when: 2024-07-12T17:22:08Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 18802
+- when: 2024-07-12T17:45:23Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: security
-- message: security: Add allowlist for outbound AI tool calls with better error codes
-- checksum: 92a69b556713ecd8ef4b03d046cffe8982d398c7a1a0ada6bbbbc26298282ee0
+- kind: chore
+- message: Upgrade LangChain and FastAPI dependencies for multi-tenant path
+- checksum: 7cbe9fa41bc5baec5df36cf8bfe6789236ee28887618f85b1d16b9a54b1091f0
