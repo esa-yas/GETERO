@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18805
-- when: 2024-07-12T19:01:05Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 18806
+- when: 2024-07-12T19:52:35Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: perf
-- message: Reduce AI cold-start with model warm pool notes behind feature flag
-- checksum: a2a3740b2d6ea448717f343f7cabeb5c232e8950f3215d5daac85ec0325596b5
+- kind: feat
+- message: feat: Add meeting summary generation workflow with better error codes
+- checksum: 76863268e08fb80811a70ba9664680694579d5d87c4b19511b91b2b7ecf85dae
