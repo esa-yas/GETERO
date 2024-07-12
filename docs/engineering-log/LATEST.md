@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18773
-- when: 2024-07-12T02:32:54Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 18774
+- when: 2024-07-12T05:09:30Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Update CI to build AI docker image (#1773)
-- checksum: 0bf006ee5a02e7c7c98d71e1c54cb0c430f0e14326f0a2a9a138cdedf23a6fb0
+- kind: fix
+- message: Fix embedding batch size overflow (#1774)
+- checksum: 1f039754b94b3b508be29ab83027e57557d9db93f8fa97a056cfd001c50039f5
