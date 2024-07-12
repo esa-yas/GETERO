@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18807 / 37897
+Progress: 18808 / 37897
 
-- `2024-07-11T18:01:27Z` — **Noah Okonkwo**: docs: Update ADR for vector database choice (#1768)
 - `2024-07-11T18:35:31Z` — **Noah Okonkwo**: test: Add workflow runner failure-path tests for multi-tenant path
 - `2024-07-11T18:45:21Z` — **Amira Hassan**: Tune Postgres work_mem for report queries
 - `2024-07-11T19:29:27Z` — **Priya Nair**: Add company knowledge assistant chat API for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 18807 / 37897
 - `2024-07-12T19:01:05Z` — **Diego Alvarez**: Reduce AI cold-start with model warm pool notes behind feature flag
 - `2024-07-12T19:52:35Z` — **Grace Osei**: feat: Add meeting summary generation workflow with better error codes
 - `2024-07-12T23:26:00Z` — **Noah Okonkwo**: chore: Update CI to build AI docker image
+- `2024-07-12T23:28:49Z` — **Riley Brooks**: Add LangGraph assistant state machine for multi-tenant path
