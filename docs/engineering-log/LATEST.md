@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18772
-- when: 2024-07-11T19:49:41Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 18773
+- when: 2024-07-12T02:32:54Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix RAG retriever empty corpus fallback with better error codes
-- checksum: a53a6df2f6859250a0a77eafe3f72aaa302f9596647d7239794f1569e87be1ea
+- kind: chore
+- message: chore: Update CI to build AI docker image (#1773)
+- checksum: 0bf006ee5a02e7c7c98d71e1c54cb0c430f0e14326f0a2a9a138cdedf23a6fb0

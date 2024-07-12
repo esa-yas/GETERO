@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18772 / 37897
+Progress: 18773 / 37897
 
-- `2024-07-10T16:41:35Z` — **Noah Okonkwo**: fix: Fix embedding batch size overflow in API gateway
 - `2024-07-10T16:54:06Z` — **Theo Martin**: test: Add AI health and rag unit tests behind feature flag
 - `2024-07-10T18:25:02Z` — **Theo Martin**: Add distributed tracing hooks in API gateway
 - `2024-07-10T18:41:55Z` — **Priya Nair**: Publish analytics metric catalog
@@ -44,3 +43,4 @@ Progress: 18772 / 37897
 - `2024-07-11T18:45:21Z` — **Amira Hassan**: Tune Postgres work_mem for report queries
 - `2024-07-11T19:29:27Z` — **Priya Nair**: Add company knowledge assistant chat API for multi-tenant path
 - `2024-07-11T19:49:41Z` — **Priya Nair**: Fix RAG retriever empty corpus fallback with better error codes
+- `2024-07-12T02:32:54Z` — **Jonah Blake**: chore: Update CI to build AI docker image (#1773)
