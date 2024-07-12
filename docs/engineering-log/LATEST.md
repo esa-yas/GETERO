@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18780
-- when: 2024-07-12T08:12:58Z
+- commit_index: 18781
+- when: 2024-07-12T08:22:59Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 2
 - kind: fix
-- message: Fix RAG retriever empty corpus fallback in API gateway
-- checksum: e8db9367b7561d585f5bbf5d5e62a973f7532b25743f2d82067b7c6e23c2a39a
+- message: fix: Fix Redis cache stampede on KPI endpoints (#1781)
+- checksum: 7b26e1eaf407152b5dd2e193ec7be99bb2bb622f343fa4f30add75425eafdab0
