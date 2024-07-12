@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18783
-- when: 2024-07-12T08:50:04Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 18784
+- when: 2024-07-12T08:51:50Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add custom saved report builder (#1783)
-- checksum: c9ad3a88f832b78eec507e2e7c68ad2599dae0499999fd03789b4a19873735bf
+- kind: chore
+- message: Bump Next.js to patched security release behind feature flag
+- checksum: af3ef7e5709f38a64d5a248084af0686be067e71988bb289990c43b957215840
