@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18786
-- when: 2024-07-12T09:10:43Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 18787
+- when: 2024-07-12T09:24:33Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix AI JWT forwarding tenant claim for multi-tenant path
-- checksum: 17e2572a93591375de4a2f7d0063b4def5e12c7cc5da2383adde75d367955d37
+- kind: feat
+- message: feat: Add vector store abstraction for knowledge docs after incident review
+- checksum: 1c466b865d8ad380212f6073c5383c63c839d04943d577be7464c779c56f7da2
