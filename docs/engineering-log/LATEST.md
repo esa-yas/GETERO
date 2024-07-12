@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18787
-- when: 2024-07-12T09:24:33Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 18788
+- when: 2024-07-12T09:42:00Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add vector store abstraction for knowledge docs after incident review
-- checksum: 1c466b865d8ad380212f6073c5383c63c839d04943d577be7464c779c56f7da2
+- kind: refactor
+- message: Modularize LangChain tool registrations behind feature flag
+- checksum: 7b682b4b209709bda6f093cd4472bfc7b9ea9a73d886bb73783f806ae0e03c54
