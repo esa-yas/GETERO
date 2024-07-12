@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18774
-- when: 2024-07-12T05:09:30Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 18775
+- when: 2024-07-12T06:10:36Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix embedding batch size overflow (#1774)
-- checksum: 1f039754b94b3b508be29ab83027e57557d9db93f8fa97a056cfd001c50039f5
+- kind: feat
+- message: feat: Add RAG document ingest pipeline (#1775)
+- checksum: 265afbecbd3818e39e00b73cb330ad63eb4173de459aed2bc07861d61f3d0511
