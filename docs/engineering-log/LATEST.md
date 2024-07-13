@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18815
-- when: 2024-07-13T12:19:36Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 18816
+- when: 2024-07-13T16:32:37Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: refactor
-- message: Simplify vector metadata schema mapping in API gateway
-- checksum: d220fbfb2585e4e15a0db753ab41c44a6105598e3806a20cce98f44c293c311d
+- kind: test
+- message: Add workflow runner failure-path tests with better error codes
+- checksum: 8be70ee6edc8d2b3d746cb76e2c0ee9924d4726b0bc3a8e5d0a7cc12dfe26857
