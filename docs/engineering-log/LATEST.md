@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18811
-- when: 2024-07-13T07:28:16Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 18812
+- when: 2024-07-13T08:05:26Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Upgrade LangChain and FastAPI dependencies
-- checksum: 3c3ffad695f5107a2ea8dcc8ec11291c5cfca01b83d4d2640817ad4fd4e57bc9
+- kind: refactor
+- message: refactor: Modularize LangChain tool registrations behind feature flag
+- checksum: d19515181af3aa4a91a8ca3f0b51558d8343b861a38a3425a2c8c76f039d0bf0
