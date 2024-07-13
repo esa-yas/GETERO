@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18813
-- when: 2024-07-13T08:37:58Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 18814
+- when: 2024-07-13T11:02:02Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix workflow run stuck in running state in API gateway
-- checksum: 6a71dd639348eea5dc696641493a854db1175c3f83fd26bc1ece5d7f7cb28885
+- kind: chore
+- message: chore: Upgrade LangChain and FastAPI dependencies across packages
+- checksum: 198b0b2db0e4f00309086b6b2343bc9801c80172dc7cf323e56c2c01416f0584
