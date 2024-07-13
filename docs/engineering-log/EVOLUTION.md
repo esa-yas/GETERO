@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18810 / 37897
+Progress: 18811 / 37897
 
-- `2024-07-11T19:29:27Z` — **Priya Nair**: Add company knowledge assistant chat API for multi-tenant path
 - `2024-07-11T19:49:41Z` — **Priya Nair**: Fix RAG retriever empty corpus fallback with better error codes
 - `2024-07-12T02:32:54Z` — **Jonah Blake**: chore: Update CI to build AI docker image (#1773)
 - `2024-07-12T05:09:30Z` — **Kai Nakamura**: Fix embedding batch size overflow (#1774)
@@ -44,3 +43,4 @@ Progress: 18810 / 37897
 - `2024-07-12T23:28:49Z` — **Riley Brooks**: Add LangGraph assistant state machine for multi-tenant path
 - `2024-07-12T23:30:23Z` — **Kai Nakamura**: Optimize vector similarity search filters by org
 - `2024-07-12T23:52:55Z` — **Kai Nakamura**: feat: Add Prometheus metrics exposition
+- `2024-07-13T07:28:16Z` — **Jonah Blake**: chore: Upgrade LangChain and FastAPI dependencies
