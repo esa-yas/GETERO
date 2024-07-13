@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18814
-- when: 2024-07-13T11:02:02Z
+- commit_index: 18815
+- when: 2024-07-13T12:19:36Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Upgrade LangChain and FastAPI dependencies across packages
-- checksum: 198b0b2db0e4f00309086b6b2343bc9801c80172dc7cf323e56c2c01416f0584
+- kind: refactor
+- message: Simplify vector metadata schema mapping in API gateway
+- checksum: d220fbfb2585e4e15a0db753ab41c44a6105598e3806a20cce98f44c293c311d
