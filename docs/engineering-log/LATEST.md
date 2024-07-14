@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18819
-- when: 2024-07-14T08:22:59Z
+- commit_index: 18820
+- when: 2024-07-14T08:28:32Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: perf
-- message: Cache embedding results for duplicate chunks
-- checksum: 319ef789df0db68cad07354e045812404909930f647fc9745bfdea094a89ce85
+- kind: fix
+- message: fix: Fix Grafana dashboard JSON invalid panel
+- checksum: 62619b93631f7363954dc439bc52e9ef40d1e5e4c78c95427cae5e237c4de6cc
