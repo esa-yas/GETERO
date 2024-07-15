@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18835 / 37897
+Progress: 18836 / 37897
 
-- `2024-07-12T13:28:52Z` — **Priya Nair**: chore: Upgrade LangChain and FastAPI dependencies
 - `2024-07-12T13:30:09Z` — **Amira Hassan**: Expand e2e coverage for AI assistant UI across packages
 - `2024-07-12T14:02:42Z` — **Kai Nakamura**: refactor: Extract AI client gateway from API modules
 - `2024-07-12T14:10:12Z` — **Kai Nakamura**: test: Expand e2e coverage for AI assistant UI
@@ -44,3 +43,4 @@ Progress: 18835 / 37897
 - `2024-07-15T05:28:38Z` — **Leo Petrov**: Fix k8s probe path mismatch for AI service across packages
 - `2024-07-15T07:24:16Z` — **Priya Nair**: chore: Pin Python dependency hashes in lockfile notes with better error codes
 - `2024-07-15T09:54:28Z` — **Leo Petrov**: chore: Pin Python dependency hashes in lockfile notes
+- `2024-07-15T09:57:34Z` — **Jonah Blake**: security: Add allowlist for outbound AI tool calls in API gateway
