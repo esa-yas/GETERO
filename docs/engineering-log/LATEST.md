@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18853
-- when: 2024-07-15T16:46:07Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 18854
+- when: 2024-07-15T17:40:30Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: security
-- message: Add allowlist for outbound AI tool calls
-- checksum: 03726085fac3222681d1de1a0bba48101c333c7ce11333b3d0497715f498a6de
+- kind: feat
+- message: Add revenue analytics aggregation jobs for multi-tenant path
+- checksum: 66baa6f607ddbe123cbdcb0b84b376e7c9fc7fa8315c6c845dfb2bb584c74e90
