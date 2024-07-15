@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18828
-- when: 2024-07-15T00:22:35Z
+- commit_index: 18829
+- when: 2024-07-15T01:18:43Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add learning analytics completion funnels for multi-tenant path
-- checksum: 7e4c9f923cab9f2301e47b89c59241abf96c3dc52a55dd0cf258acfd82000447
+- kind: test
+- message: test: Expand e2e coverage for AI assistant UI across packages
+- checksum: 26c2db05a95dee08ceaa1c84f7fc6e065a99b860958fe4fb7b58cc803736b147
