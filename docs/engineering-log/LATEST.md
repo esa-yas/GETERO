@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18827
-- when: 2024-07-15T00:05:14Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 18828
+- when: 2024-07-15T00:22:35Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix Grafana dashboard JSON invalid panel with better error codes
-- checksum: d883bbd9801379e5d545356a2ebf43e0558cd39d8f754768775dd998b70dbe24
+- kind: feat
+- message: feat: Add learning analytics completion funnels for multi-tenant path
+- checksum: 7e4c9f923cab9f2301e47b89c59241abf96c3dc52a55dd0cf258acfd82000447
