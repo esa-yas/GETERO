@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18852
-- when: 2024-07-15T16:41:21Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 18853
+- when: 2024-07-15T16:46:07Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add custom saved report builder across packages
-- checksum: 44cd1114f5488b504c1be0d6cd77deca2b57eed92e2db5a95ce21d1cfbbc4e18
+- kind: security
+- message: Add allowlist for outbound AI tool calls
+- checksum: 03726085fac3222681d1de1a0bba48101c333c7ce11333b3d0497715f498a6de
