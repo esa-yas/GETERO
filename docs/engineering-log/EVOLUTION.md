@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18832 / 37897
+Progress: 18833 / 37897
 
-- `2024-07-12T11:31:25Z` — **Priya Nair**: refactor: Split analytics compute from presentation APIs
 - `2024-07-12T11:44:34Z` — **Jonah Blake**: Extract AI client gateway from API modules behind feature flag
 - `2024-07-12T12:19:49Z` — **Sofia Park**: Fix analytics timezone bucket edges behind feature flag
 - `2024-07-12T13:28:52Z` — **Priya Nair**: chore: Upgrade LangChain and FastAPI dependencies
@@ -44,3 +43,4 @@ Progress: 18832 / 37897
 - `2024-07-15T03:54:33Z` — **Marcus Webb**: Modularize LangChain tool registrations
 - `2024-07-15T04:02:46Z` — **Jonah Blake**: test: Add analytics aggregation integration tests with better error codes
 - `2024-07-15T04:38:50Z` — **Theo Martin**: refactor: Modularize LangChain tool registrations across packages
+- `2024-07-15T05:28:38Z` — **Leo Petrov**: Fix k8s probe path mismatch for AI service across packages
