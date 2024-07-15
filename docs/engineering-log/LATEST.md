@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18854
-- when: 2024-07-15T17:40:30Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 18855
+- when: 2024-07-15T17:43:19Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: feat
-- message: Add revenue analytics aggregation jobs for multi-tenant path
-- checksum: 66baa6f607ddbe123cbdcb0b84b376e7c9fc7fa8315c6c845dfb2bb584c74e90
+- kind: refactor
+- message: Modularize LangChain tool registrations behind feature flag
+- checksum: f8b0bc1a804e97fde6dd1401bce55030e14e3afc26822536f22709a1dbba1e0a
