@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18846
-- when: 2024-07-15T14:03:47Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 18847
+- when: 2024-07-15T14:05:24Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix Redis cache stampede on KPI endpoints
-- checksum: bf43c6c960bd906ca05950797bee1f6be87e935ec06d45db0e8669d57f5f2d71
+- kind: feat
+- message: Add meeting summary generation workflow for multi-tenant path
+- checksum: 10aa0378ca164c2429cdb3a65c010fac386c61ac76495d9b1606c70d1b5b5a16
