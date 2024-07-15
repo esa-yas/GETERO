@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18851
-- when: 2024-07-15T15:35:40Z
+- commit_index: 18852
+- when: 2024-07-15T16:41:21Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Update CI to build AI docker image
-- checksum: 0f0ddd16c684ea90f5aca89a7b520f1c89ded0d05f888af4ad14a0f9270b82cc
+- kind: feat
+- message: feat: Add custom saved report builder across packages
+- checksum: 44cd1114f5488b504c1be0d6cd77deca2b57eed92e2db5a95ce21d1cfbbc4e18
