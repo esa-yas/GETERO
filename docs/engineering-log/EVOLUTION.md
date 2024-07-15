@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18842 / 37897
+Progress: 18843 / 37897
 
-- `2024-07-12T18:40:03Z` — **Noah Okonkwo**: security: Add allowlist for outbound AI tool calls
 - `2024-07-12T18:52:03Z` — **Diego Alvarez**: Tune Postgres work_mem for report queries
 - `2024-07-12T19:01:05Z` — **Diego Alvarez**: Reduce AI cold-start with model warm pool notes behind feature flag
 - `2024-07-12T19:52:35Z` — **Grace Osei**: feat: Add meeting summary generation workflow with better error codes
@@ -44,3 +43,4 @@ Progress: 18842 / 37897
 - `2024-07-15T11:21:28Z` — **Marcus Webb**: fix: Fix workflow run stuck in running state
 - `2024-07-15T12:07:36Z` — **Amira Hassan**: feat: Add natural language analytics query agent
 - `2024-07-15T12:40:23Z` — **Marcus Webb**: Extract AI client gateway from API modules
+- `2024-07-15T12:48:50Z` — **Theo Martin**: Split analytics compute from presentation APIs
