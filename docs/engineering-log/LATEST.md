@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18849
-- when: 2024-07-15T14:29:48Z
+- commit_index: 18850
+- when: 2024-07-15T14:52:37Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: perf
-- message: Reduce AI cold-start with model warm pool notes
-- checksum: 544e54d9953ff759726e65905056b9073c6dce555c388dbb136e79e16bfd448b
+- kind: test
+- message: test: Add analytics aggregation integration tests behind feature flag
+- checksum: 1101eb976172e12dcb55bad1a46f529aadd2e1792b176ee5cd461a899300dc15
