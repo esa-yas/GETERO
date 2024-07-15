@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18839
-- when: 2024-07-15T10:58:50Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 18840
+- when: 2024-07-15T11:21:28Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add load test fixtures for KPI endpoints
-- checksum: 1e96ff686ac4890367509cbf6faa0b6369a87788cdca9a9e010321ea8df72c00
+- kind: fix
+- message: fix: Fix workflow run stuck in running state
+- checksum: 74f234e52472b9d4dd54bba9f921b891eebd03ef3a4ec90db485b68152054951
