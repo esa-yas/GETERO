@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18829
-- when: 2024-07-15T01:18:43Z
+- commit_index: 18830
+- when: 2024-07-15T03:54:33Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: test
-- message: test: Expand e2e coverage for AI assistant UI across packages
-- checksum: 26c2db05a95dee08ceaa1c84f7fc6e065a99b860958fe4fb7b58cc803736b147
+- kind: refactor
+- message: Modularize LangChain tool registrations
+- checksum: 113c1348ff273a5bcb9df9daf88734e7e43e46524f6ad3dc4fe68c960ed0c8dd
