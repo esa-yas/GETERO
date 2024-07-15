@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18850
-- when: 2024-07-15T14:52:37Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 18851
+- when: 2024-07-15T15:35:40Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add analytics aggregation integration tests behind feature flag
-- checksum: 1101eb976172e12dcb55bad1a46f529aadd2e1792b176ee5cd461a899300dc15
+- kind: chore
+- message: chore: Update CI to build AI docker image
+- checksum: 0f0ddd16c684ea90f5aca89a7b520f1c89ded0d05f888af4ad14a0f9270b82cc
