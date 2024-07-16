@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18862
-- when: 2024-07-16T00:02:44Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 18863
+- when: 2024-07-16T02:00:58Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix embedding batch size overflow
-- checksum: 083212c98a3dfc3dd3b66650cdbc78771a086a3f8ac3f821c6af3f7f4d72c3b1
+- kind: perf
+- message: Optimize vector similarity search filters by org (#1863)
+- checksum: c4f67434e848a30f9749e8492ee613f571a5cacf2988c3007f15003480f1842e
