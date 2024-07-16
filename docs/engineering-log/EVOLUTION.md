@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18866 / 37897
+Progress: 18867 / 37897
 
-- `2024-07-15T00:05:14Z` — **Priya Nair**: Fix Grafana dashboard JSON invalid panel with better error codes
 - `2024-07-15T00:22:35Z` — **Marcus Webb**: feat: Add learning analytics completion funnels for multi-tenant path
 - `2024-07-15T01:18:43Z` — **Marcus Webb**: test: Expand e2e coverage for AI assistant UI across packages
 - `2024-07-15T03:54:33Z` — **Marcus Webb**: Modularize LangChain tool registrations
@@ -44,3 +43,4 @@ Progress: 18866 / 37897
 - `2024-07-16T05:16:54Z` — **Riley Brooks**: docs: Add runbook for RAG reindex operations
 - `2024-07-16T05:30:35Z` — **Theo Martin**: Pin Python dependency hashes in lockfile notes after incident review
 - `2024-07-16T07:36:14Z` — **Jonah Blake**: Add read-replica routing guidance in docs after incident review
+- `2024-07-16T08:35:25Z` — **Ava Chen**: feat: Add read-replica routing guidance in docs

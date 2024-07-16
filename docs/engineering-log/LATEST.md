@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18866
-- when: 2024-07-16T07:36:14Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 18867
+- when: 2024-07-16T08:35:25Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
 - kind: feat
-- message: Add read-replica routing guidance in docs after incident review
-- checksum: 9c3afedc7a9f86e88c50f0f7e660b09f80d70a1ea77e18485400a88824547ffb
+- message: feat: Add read-replica routing guidance in docs
+- checksum: b046780b636f96d6d6b29f77466fc92214aa4e1341aa184dbcec94767d5f2b2a
