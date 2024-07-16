@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18870
-- when: 2024-07-16T11:44:03Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 18871
+- when: 2024-07-16T12:49:26Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: feat
-- message: Add natural language analytics query agent after incident review
-- checksum: 4e2b94f56c5153c1091e61c0742c4771a60f91b96431661f6468ec634d09a944
+- kind: docs
+- message: Add runbook for RAG reindex operations for multi-tenant path
+- checksum: 394a66c22f2fa9c62ec7c579ffbf571494f047cd7de708e2638108451da65e7d
