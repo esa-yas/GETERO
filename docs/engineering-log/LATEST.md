@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18872
-- when: 2024-07-16T13:17:16Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 18873
+- when: 2024-07-16T13:34:02Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: security
-- message: security: Harden service-to-service mTLS documentation
-- checksum: ad266ff154976880a481784af178d777796e1eda5f0cdfe633c8e61076296eea
+- kind: fix
+- message: Fix k8s probe path mismatch for AI service
+- checksum: 95172e63efa47cf1ede28071aed5f83ab2e5fea3bfa02e26a39eaf49ed862f52
