@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18887
-- when: 2024-07-16T20:56:03Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 18888
+- when: 2024-07-16T22:26:58Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: perf
-- message: Parallelize analytics snapshot workers
-- checksum: dfd2b7d05321137da640391f053ad04e2e86b4746928f04ce4108696f69db391
+- kind: fix
+- message: fix: Fix workflow run stuck in running state after incident review
+- checksum: e5c9ef23a67d319240f2bd3f604f9e68fbc5b082cc3824516631a7f4f0d98d90
