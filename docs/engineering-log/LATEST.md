@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18877
-- when: 2024-07-16T15:55:52Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 18878
+- when: 2024-07-16T16:00:42Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add RAG document ingest pipeline across packages
-- checksum: b0421d0d99446a9afd888ce2caa9f2aa48f022aa4993694ce49b66e8d2ee6c7d
+- kind: chore
+- message: Update CI to build AI docker image
+- checksum: 69bf60a8dde032e0151feb5e4fe79f68aff66c2ebea817f40a0b7f35b6b9dca4
