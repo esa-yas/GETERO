@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18883
-- when: 2024-07-16T19:52:43Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 18884
+- when: 2024-07-16T19:55:42Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: feat
-- message: Add automated workflow definition model
-- checksum: 4264a8b99073a2d518a07e38b04a5d8d9e83d3c617f116978dcbcb37b0cd23d6
+- kind: chore
+- message: chore: Upgrade LangChain and FastAPI dependencies
+- checksum: 4bb9ea131968537881dd36bd0a534d0b9bed3004e53b9f829a3660df17a99894
