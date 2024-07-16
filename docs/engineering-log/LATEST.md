@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18888
-- when: 2024-07-16T22:26:58Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 18889
+- when: 2024-07-16T23:00:30Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix workflow run stuck in running state after incident review
-- checksum: e5c9ef23a67d319240f2bd3f604f9e68fbc5b082cc3824516631a7f4f0d98d90
+- kind: test
+- message: Add AI health and rag unit tests
+- checksum: 58fa034bbc72ee9100e40bf3b5dbe00abc1f8985f1373aeaf12cdb0c992f8e7e
