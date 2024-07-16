@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18863
-- when: 2024-07-16T02:00:58Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 18864
+- when: 2024-07-16T05:16:54Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: perf
-- message: Optimize vector similarity search filters by org (#1863)
-- checksum: c4f67434e848a30f9749e8492ee613f571a5cacf2988c3007f15003480f1842e
+- kind: docs
+- message: docs: Add runbook for RAG reindex operations
+- checksum: e5b691b545df09b51bfafd0bea3331267167de1ec68de674a0bdd24894225d48
