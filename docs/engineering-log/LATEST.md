@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18908
-- when: 2024-07-17T20:15:00Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 18909
+- when: 2024-07-17T20:35:00Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix k8s probe path mismatch for AI service in API gateway
-- checksum: 8173d6c6c78d0bc5466bf329bc3fecee02f55372d1d4cebf61f95d182c70859e
+- kind: refactor
+- message: refactor: Extract AI client gateway from API modules (#1909)
+- checksum: 63ebfe0fe6e3062483e3a9ebeb86fc6e414f64d5e4e972d782353f7f8761d712
