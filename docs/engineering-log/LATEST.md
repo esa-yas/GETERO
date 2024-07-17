@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18891
-- when: 2024-07-17T01:53:52Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 18892
+- when: 2024-07-17T07:06:37Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: perf
-- message: Cache embedding results for duplicate chunks after incident review
-- checksum: 6df9b328dcc7f8b689a0fe0924b9fb80191249a9d029655d51807a6bfae80c08
+- kind: feat
+- message: Add RAG document ingest pipeline behind feature flag
+- checksum: 4824ec7d9f3d37279aa7c754dfd13c55ab4cf2b05e0c04cd6c407af5f9cdca9b
