@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18902
-- when: 2024-07-17T15:24:31Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 18903
+- when: 2024-07-17T17:22:11Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add load test fixtures for KPI endpoints
-- checksum: b59c5159b7abcbc72a87d587443df80e205a965f3bd421141e463c3916538a74
+- kind: perf
+- message: perf: Parallelize analytics snapshot workers after incident review
+- checksum: 71287933612bff94a3ee7bc660ef527d1a268af1b2fdc8c5b6a37eb9c21f960e
