@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18907
-- when: 2024-07-17T20:08:13Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 18908
+- when: 2024-07-17T20:15:00Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: refactor
-- message: Extract AI client gateway from API modules
-- checksum: a9ff5e48e5034b80cf723845fe996f39271781367ebb32b9a7bcd8c498e9700f
+- kind: fix
+- message: Fix k8s probe path mismatch for AI service in API gateway
+- checksum: 8173d6c6c78d0bc5466bf329bc3fecee02f55372d1d4cebf61f95d182c70859e
