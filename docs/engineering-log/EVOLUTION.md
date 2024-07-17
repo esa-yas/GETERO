@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18904 / 37897
+Progress: 18905 / 37897
 
-- `2024-07-16T05:30:35Z` — **Theo Martin**: Pin Python dependency hashes in lockfile notes after incident review
 - `2024-07-16T07:36:14Z` — **Jonah Blake**: Add read-replica routing guidance in docs after incident review
 - `2024-07-16T08:35:25Z` — **Ava Chen**: feat: Add read-replica routing guidance in docs
 - `2024-07-16T10:51:58Z` — **Hannah Lind**: perf: Reduce AI cold-start with model warm pool notes after incident review
@@ -44,3 +43,4 @@ Progress: 18904 / 37897
 - `2024-07-17T15:24:31Z` — **Priya Nair**: test: Add load test fixtures for KPI endpoints
 - `2024-07-17T17:22:11Z` — **Riley Brooks**: perf: Parallelize analytics snapshot workers after incident review
 - `2024-07-17T18:48:45Z` — **Jonah Blake**: Add workflow runner failure-path tests for multi-tenant path
+- `2024-07-17T18:58:25Z` — **Hannah Lind**: Document Kubernetes capacity planning with better error codes

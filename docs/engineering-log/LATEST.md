@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18904
-- when: 2024-07-17T18:48:45Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 18905
+- when: 2024-07-17T18:58:25Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: test
-- message: Add workflow runner failure-path tests for multi-tenant path
-- checksum: 5ea5b7a222e29a9c44cf00a4f16ff411cd96bfa176af122f1f5a175cae0c8df5
+- kind: docs
+- message: Document Kubernetes capacity planning with better error codes
+- checksum: 79c36669caceaad0cb43aa774957a8bbe15a64ca909af42d8527d9f025c9d6fc
