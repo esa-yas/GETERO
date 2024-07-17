@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18890
-- when: 2024-07-17T00:13:05Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 18891
+- when: 2024-07-17T01:53:52Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix analytics timezone bucket edges across packages
-- checksum: 3609412ca62e9f0fb3e1268abd660d2e4abf9ac677808896635054a4cf9f3693
+- kind: perf
+- message: Cache embedding results for duplicate chunks after incident review
+- checksum: 6df9b328dcc7f8b689a0fe0924b9fb80191249a9d029655d51807a6bfae80c08
