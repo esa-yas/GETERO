@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18913 / 37897
+Progress: 18914 / 37897
 
-- `2024-07-16T13:50:01Z` — **Hannah Lind**: feat: Add company knowledge assistant chat API
 - `2024-07-16T14:42:44Z` — **Riley Brooks**: test: Add AI health and rag unit tests
 - `2024-07-16T15:36:12Z` — **Ava Chen**: refactor: Extract AI client gateway from API modules across packages
 - `2024-07-16T15:55:52Z` — **Jonah Blake**: feat: Add RAG document ingest pipeline across packages
@@ -44,3 +43,4 @@ Progress: 18913 / 37897
 - `2024-07-17T20:51:16Z` — **Jonah Blake**: Add LangGraph assistant state machine
 - `2024-07-17T20:56:43Z` — **Priya Nair**: perf: Reduce AI cold-start with model warm pool notes
 - `2024-07-17T21:22:48Z` — **Amira Hassan**: feat: Add RAG document ingest pipeline
+- `2024-07-17T21:46:00Z` — **Elena Rossi**: fix: Fix AI JWT forwarding tenant claim
