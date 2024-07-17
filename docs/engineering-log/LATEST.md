@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18897
-- when: 2024-07-17T11:15:38Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 18898
+- when: 2024-07-17T12:33:08Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: chore
-- message: Pin Python dependency hashes in lockfile notes
-- checksum: 1f422b8f9f5c9eb5bdac30ab380550f29dc478f3f0fdc637aaebaad75fe51c08
+- kind: feat
+- message: feat: Add learning analytics completion funnels
+- checksum: cccca42748007724a50ec641ef9efa942afe528fe64fd027a17933adaff2524c
