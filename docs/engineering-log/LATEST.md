@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18893
-- when: 2024-07-17T07:23:17Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 18894
+- when: 2024-07-17T08:13:36Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
 - kind: chore
-- message: chore: Align compose healthchecks across services with better error codes
-- checksum: 1a798ba115ddf77448e5f57d0f060fd470a169ca1b2b9e947ce8b35b8148b53d
+- message: Bump Next.js to patched security release
+- checksum: b35dae9c33f91d0d7c94cfe77804d68727fbdc2f2cc2817ca4195e7e9d00eaf1
