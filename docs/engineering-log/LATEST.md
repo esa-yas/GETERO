@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18896
-- when: 2024-07-17T11:02:45Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 18897
+- when: 2024-07-17T11:15:38Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix embedding batch size overflow across packages
-- checksum: f56e74ec8e7fe56a9f63f49bb602ae23c0a0b0f15637306bff580780945aff8b
+- kind: chore
+- message: Pin Python dependency hashes in lockfile notes
+- checksum: 1f422b8f9f5c9eb5bdac30ab380550f29dc478f3f0fdc637aaebaad75fe51c08
