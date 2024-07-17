@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18905
-- when: 2024-07-17T18:58:25Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 18906
+- when: 2024-07-17T19:28:26Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: docs
-- message: Document Kubernetes capacity planning with better error codes
-- checksum: 79c36669caceaad0cb43aa774957a8bbe15a64ca909af42d8527d9f025c9d6fc
+- kind: security
+- message: security: Enforce SSO session policy scaffolding
+- checksum: 6cadbbf4e7e46551391d2e8cfbfdcd25b4720dd45bb7888c90fed443f410bb98
