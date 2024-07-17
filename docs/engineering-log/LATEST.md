@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18895
-- when: 2024-07-17T09:50:13Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 18896
+- when: 2024-07-17T11:02:45Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: feat
-- message: Add LangGraph assistant state machine in API gateway
-- checksum: 21281b432cc1e8bfc2e9705d4c1dbaa2af02f602d0d202df02969e199705aca2
+- kind: fix
+- message: fix: Fix embedding batch size overflow across packages
+- checksum: f56e74ec8e7fe56a9f63f49bb602ae23c0a0b0f15637306bff580780945aff8b
