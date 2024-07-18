@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18923
-- when: 2024-07-18T10:45:44Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 18924
+- when: 2024-07-18T11:24:42Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: feat
-- message: Add revenue analytics aggregation jobs with better error codes
-- checksum: cf7f18f3f506a6e34f0e0b8c6a47975a7003b1e664a70e8587eb7875779874ff
+- kind: perf
+- message: perf: Cache embedding results for duplicate chunks
+- checksum: 3741fc3f681a91b3e6dec5081c76f3768d1c015fa9b60897ad9f02168bdb6611
