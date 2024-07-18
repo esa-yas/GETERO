@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18925
-- when: 2024-07-18T12:10:27Z
+- commit_index: 18926
+- when: 2024-07-18T12:17:26Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
 - kind: feat
-- message: Add automated workflow definition model after incident review
-- checksum: 4d8ac85fad6c9c825ef469f262d5e94cdf93829982d8e92d160c94489f9cba4b
+- message: Add AI-generated executive report endpoint behind feature flag
+- checksum: 1d13954436f20207d856a69383e65c88173471441d15954969df1503cba44cac
