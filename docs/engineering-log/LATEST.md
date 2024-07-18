@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18939
-- when: 2024-07-18T18:48:22Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 18940
+- when: 2024-07-18T19:52:38Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add AI health and rag unit tests for multi-tenant path
-- checksum: 1d1b57f24f012b8b56892f6681e5787523363b95c858339589030985fa609a48
+- kind: feat
+- message: feat: Add Kubernetes deployment manifests after incident review
+- checksum: e2f776b52d55772e388776a7960580cb2bb4e90c015e81927944307eb6511d7e
