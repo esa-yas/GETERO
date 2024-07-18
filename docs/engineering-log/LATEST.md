@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18927
-- when: 2024-07-18T13:00:26Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 18928
+- when: 2024-07-18T13:28:26Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: perf
-- message: Tune Postgres work_mem for report queries
-- checksum: d7de48abd955e27eac16f41d3ffe3a3a657ea5ba066c770b3d2b585b7a698989
+- kind: security
+- message: security: Add allowlist for outbound AI tool calls
+- checksum: 9a641da55ad50b7bbdfcb22c713b6e16535d236fde0d1a39827e4a1949c85634
