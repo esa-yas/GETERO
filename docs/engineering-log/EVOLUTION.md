@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18935 / 37897
+Progress: 18936 / 37897
 
-- `2024-07-17T11:02:45Z` — **Noah Okonkwo**: fix: Fix embedding batch size overflow across packages
 - `2024-07-17T11:15:38Z` — **Leo Petrov**: Pin Python dependency hashes in lockfile notes
 - `2024-07-17T12:33:08Z` — **Amira Hassan**: feat: Add learning analytics completion funnels
 - `2024-07-17T13:46:55Z` — **Noah Okonkwo**: Add Prometheus metrics exposition with better error codes
@@ -44,3 +43,4 @@ Progress: 18935 / 37897
 - `2024-07-18T15:17:24Z` — **Elena Rossi**: Document Kubernetes capacity planning (#1933)
 - `2024-07-18T16:58:19Z` — **Grace Osei**: Add AI tutoring agent for LMS lessons
 - `2024-07-18T17:03:14Z` — **Riley Brooks**: Redact PII from AI prompt logging
+- `2024-07-18T17:34:53Z` — **Diego Alvarez**: feat: Add LangGraph assistant state machine behind feature flag
