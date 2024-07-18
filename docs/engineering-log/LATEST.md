@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18942
-- when: 2024-07-18T21:38:40Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 18943
+- when: 2024-07-18T22:25:03Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix embedding batch size overflow
-- checksum: 96a8cec6902ebfecacdf34f0ef4ec32a10ccf29ca8514ed0798418dea518eaa4
+- kind: feat
+- message: Add Prometheus metrics exposition (#1943)
+- checksum: 7eebe8fdd39694007e3600de766d81efccd8253e6eabab654a46a98e1aa6ab26
