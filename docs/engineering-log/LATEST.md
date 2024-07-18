@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18933
-- when: 2024-07-18T15:17:24Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 18934
+- when: 2024-07-18T16:58:19Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: docs
-- message: Document Kubernetes capacity planning (#1933)
-- checksum: a93b8dc18078653392f69ec924ed1e601b35d9247ad32eba9e7e6283ce8c2375
+- kind: feat
+- message: Add AI tutoring agent for LMS lessons
+- checksum: 82b390b3c2acf282d044c8d08496d62fc26de295f0bf7f9ba1a21427b5555e46
