@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18928
-- when: 2024-07-18T13:28:26Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 18929
+- when: 2024-07-18T13:39:00Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
 - kind: security
-- message: security: Add allowlist for outbound AI tool calls
-- checksum: 9a641da55ad50b7bbdfcb22c713b6e16535d236fde0d1a39827e4a1949c85634
+- message: security: Redact PII from AI prompt logging for multi-tenant path
+- checksum: 9f31fb026a6176ab3be8ef35435f2710639ed1ad358379d229de31ec2f0842cc
