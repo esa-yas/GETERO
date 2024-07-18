@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18920
-- when: 2024-07-18T09:11:36Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 18921
+- when: 2024-07-18T10:20:49Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Add runbook for RAG reindex operations
-- checksum: e94171a68c37f25b098ae790c6c0d6ff518166aca51e941035cfaec4579fa4c0
+- kind: feat
+- message: Add meeting summary generation workflow behind feature flag
+- checksum: 3db97a97f8de6b31843851dd5c6f2168b87b540eb7afcfa33f277f3e701bb8c6
