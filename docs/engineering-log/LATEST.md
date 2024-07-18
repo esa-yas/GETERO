@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18918
-- when: 2024-07-18T08:11:14Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 18919
+- when: 2024-07-18T08:46:57Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add project analytics burndown endpoints (#1918)
-- checksum: 33deb07934bd9a0026f6a5c1a14bebeac0121f37118ce0108a2fddef8c0565ae
+- kind: fix
+- message: fix: Fix Grafana dashboard JSON invalid panel (#1919)
+- checksum: 40304d90a5218a5faab996f7295fd8cae11494d47cf51792cc731c01e1f41204
