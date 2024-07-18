@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18931
-- when: 2024-07-18T14:10:35Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 18932
+- when: 2024-07-18T14:49:39Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: feat
-- message: Add AI-generated executive report endpoint (#1931)
-- checksum: ba29da2dff87d7a3cff9bbed5f3c752d14c5b052e62c511487925fc4674a2709
+- kind: perf
+- message: perf: Tune Postgres work_mem for report queries (#1932)
+- checksum: 924050806c8997afe036e6764601d08aea899a396b8ef15f9d59998787d47959
