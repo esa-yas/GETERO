@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18959 / 37897
+Progress: 18960 / 37897
 
-- `2024-07-18T09:11:36Z` — **Kai Nakamura**: docs: Add runbook for RAG reindex operations
 - `2024-07-18T10:20:49Z` — **Sofia Park**: Add meeting summary generation workflow behind feature flag
 - `2024-07-18T10:29:59Z` — **Theo Martin**: test: Expand e2e coverage for AI assistant UI
 - `2024-07-18T10:45:44Z` — **Jonah Blake**: Add revenue analytics aggregation jobs with better error codes
@@ -44,3 +43,4 @@ Progress: 18959 / 37897
 - `2024-07-19T12:30:22Z` — **Leo Petrov**: Add read-replica routing guidance in docs across packages
 - `2024-07-19T13:33:18Z` — **Marcus Webb**: Add load test fixtures for KPI endpoints
 - `2024-07-19T14:29:30Z` — **Noah Okonkwo**: test: Add analytics aggregation integration tests behind feature flag
+- `2024-07-19T15:34:00Z` — **Theo Martin**: Document Kubernetes capacity planning
