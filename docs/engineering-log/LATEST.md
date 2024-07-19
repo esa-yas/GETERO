@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18945
-- when: 2024-07-19T01:28:53Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 18946
+- when: 2024-07-19T02:15:03Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: docs
-- message: Update ADR for vector database choice
-- checksum: f1073468d6d10a91a464fc3ca46ddbee9bde67a1342546a023a6073aa0074359
+- kind: feat
+- message: Add vector store abstraction for knowledge docs in API gateway
+- checksum: e665599dc0ecd04aac7eaf02d899648a0fcff4b6fddcb22edb96613cde369138
