@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18966
-- when: 2024-07-19T20:56:04Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 18967
+- when: 2024-07-19T23:59:08Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: test
-- message: Add workflow runner failure-path tests across packages
-- checksum: e3db1862a395557fdf43653f50e6f5b56cda740e25509c37f54e04f03e0c223e
+- kind: chore
+- message: chore: Upgrade LangChain and FastAPI dependencies across packages
+- checksum: 59ace39f0668e73c880e6d2d197232a1f394d7826e4f0e2261752ec5f76bce1b
