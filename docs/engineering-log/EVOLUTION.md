@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18944 / 37897
+Progress: 18945 / 37897
 
-- `2024-07-17T18:58:25Z` — **Hannah Lind**: Document Kubernetes capacity planning with better error codes
 - `2024-07-17T19:28:26Z` — **Sofia Park**: security: Enforce SSO session policy scaffolding
 - `2024-07-17T20:08:13Z` — **Riley Brooks**: Extract AI client gateway from API modules
 - `2024-07-17T20:15:00Z` — **Noah Okonkwo**: Fix k8s probe path mismatch for AI service in API gateway
@@ -44,3 +43,4 @@ Progress: 18944 / 37897
 - `2024-07-18T21:38:40Z` — **Grace Osei**: Fix embedding batch size overflow
 - `2024-07-18T22:25:03Z` — **Noah Okonkwo**: Add Prometheus metrics exposition (#1943)
 - `2024-07-18T23:45:07Z` — **Ava Chen**: Add runbook for RAG reindex operations
+- `2024-07-19T01:28:53Z` — **Ava Chen**: Update ADR for vector database choice
