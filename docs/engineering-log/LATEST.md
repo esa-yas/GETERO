@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18958
-- when: 2024-07-19T13:33:18Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 18959
+- when: 2024-07-19T14:29:30Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
 - kind: test
-- message: Add load test fixtures for KPI endpoints
-- checksum: 6b62d506753a9bf9ddb0c3bfd2066304bd68ba2dda68ff4362198826d7ded50e
+- message: test: Add analytics aggregation integration tests behind feature flag
+- checksum: 8ee6d601ed9eff307820715da1fc01ac82da4ef3603d75dd91922c454ebaa7ff
