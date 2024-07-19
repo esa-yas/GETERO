@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18964
-- when: 2024-07-19T19:17:28Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 18965
+- when: 2024-07-19T20:14:45Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add load test fixtures for KPI endpoints
-- checksum: 5571531e5595b1d05766f4b15360cad650d96ff09235b945fcbc43e1ef936919
+- kind: security
+- message: security: Enforce SSO session policy scaffolding
+- checksum: 210a17f1ba0bc5f5431ecc680381b1eb18839af670cb758fef341cebe712c9b7
