@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18960
-- when: 2024-07-19T15:34:00Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 18961
+- when: 2024-07-19T15:53:40Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: docs
-- message: Document Kubernetes capacity planning
-- checksum: c1773f4f5ab8da756173e1edc0741a9c0d8f85d1ad185c545e33f1809535e594
+- kind: chore
+- message: Pin Python dependency hashes in lockfile notes in API gateway
+- checksum: 1a73025f874ae64fb2c35038c06827fe6c4916b6241cba7000ba44f9d85dccf3
