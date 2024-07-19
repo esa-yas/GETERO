@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18955
-- when: 2024-07-19T10:45:58Z
+- commit_index: 18956
+- when: 2024-07-19T11:26:09Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
 - kind: feat
-- message: Add natural language analytics query agent
-- checksum: bf6ddf05c515d6c8022c883c043c2ce7e7a72ee821b9ea1515e951d5ebe0a58c
+- message: feat: Add distributed tracing hooks for multi-tenant path
+- checksum: 520c6934b9ea48b9b0b1d36d9378ba4e29df79ab15a8bc5489e3534b809e159a
