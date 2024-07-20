@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18971
-- when: 2024-07-20T13:07:10Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 18972
+- when: 2024-07-20T13:09:31Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix k8s probe path mismatch for AI service
-- checksum: 073168fa1dcbd1acefebdbfa299d916cd2774c4ed604f966b1ff23d63339ea2c
+- kind: feat
+- message: feat: Add vector store abstraction for knowledge docs for multi-tenant path
+- checksum: 3aaa2746f99dac3c54afa5b593b1ddf7261db42f9bda0dd9db322607d30e656a
