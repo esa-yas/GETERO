@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18974 / 37897
+Progress: 18975 / 37897
 
-- `2024-07-18T17:03:14Z` — **Riley Brooks**: Redact PII from AI prompt logging
 - `2024-07-18T17:34:53Z` — **Diego Alvarez**: feat: Add LangGraph assistant state machine behind feature flag
 - `2024-07-18T18:26:12Z` — **Marcus Webb**: test: Add load test fixtures for KPI endpoints across packages
 - `2024-07-18T18:27:23Z` — **Diego Alvarez**: chore: Upgrade LangChain and FastAPI dependencies across packages
@@ -44,3 +43,4 @@ Progress: 18974 / 37897
 - `2024-07-20T13:09:31Z` — **Priya Nair**: feat: Add vector store abstraction for knowledge docs for multi-tenant path
 - `2024-07-20T14:48:02Z` — **Ava Chen**: fix: Fix Grafana dashboard JSON invalid panel
 - `2024-07-20T16:25:41Z` — **Ava Chen**: Upgrade LangChain and FastAPI dependencies
+- `2024-07-20T16:57:02Z` — **Theo Martin**: Fix Redis cache stampede on KPI endpoints for multi-tenant path

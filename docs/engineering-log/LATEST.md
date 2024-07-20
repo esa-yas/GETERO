@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18974
-- when: 2024-07-20T16:25:41Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 18975
+- when: 2024-07-20T16:57:02Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: chore
-- message: Upgrade LangChain and FastAPI dependencies
-- checksum: 9894b3d27b77fe84d431f4598b94a4604cb87c92dea73c53191cc4a0fdef8310
+- kind: fix
+- message: Fix Redis cache stampede on KPI endpoints for multi-tenant path
+- checksum: 2ebf4fde468d3efdf8af9d2700af04a873bf92ebf41c8927b8bdf1ab3a057d33
