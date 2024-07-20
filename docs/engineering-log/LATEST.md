@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18976
-- when: 2024-07-20T17:14:40Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 18977
+- when: 2024-07-20T17:28:35Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: feat
-- message: Introduce AI microservice FastAPI scaffold in API gateway
-- checksum: d7900afbd29143c6298a3c746ed61d41f0eedfa6f35db45e47fdfeaa9c27ebc9
+- kind: security
+- message: security: Redact PII from AI prompt logging (#1977)
+- checksum: 763cb94d0479a7874ea2abeaa6fb20c46bd99b033fb3f7e9cd5f765d69916d85
