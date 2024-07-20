@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18972
-- when: 2024-07-20T13:09:31Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 18973
+- when: 2024-07-20T14:48:02Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add vector store abstraction for knowledge docs for multi-tenant path
-- checksum: 3aaa2746f99dac3c54afa5b593b1ddf7261db42f9bda0dd9db322607d30e656a
+- kind: fix
+- message: fix: Fix Grafana dashboard JSON invalid panel
+- checksum: de6c3a1294b81558bdde6104068ebec7ce1d98c4ca7f0b5da8301ac17c5c9ef8
