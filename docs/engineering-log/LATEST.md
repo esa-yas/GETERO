@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18978
-- when: 2024-07-20T17:48:19Z
+- commit_index: 18979
+- when: 2024-07-20T18:12:30Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Introduce AI microservice FastAPI scaffold for multi-tenant path
-- checksum: aa23fc51950df124a1431cba4ac9265b3db0b48d9ed090499aec986096e61234
+- kind: docs
+- message: Document AI microservice threat model
+- checksum: 9b2057a65bed5afd8217bf6f4882e9f140ff45aeb4f2a39a4cbbc269641d148d
