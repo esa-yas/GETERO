@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18980
-- when: 2024-07-20T18:18:07Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 18981
+- when: 2024-07-20T18:40:47Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Bump Next.js to patched security release across packages
-- checksum: d64a53bd91692d7fb3109ab03f4dce451db92d753fb3002ff372a6bba87f3a10
+- kind: docs
+- message: docs: Update ADR for vector database choice
+- checksum: 94695caff7b02eec66a5ee0654c4221914e91ba89b4dfa17a9956f74fdfd46a3
