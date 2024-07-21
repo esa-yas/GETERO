@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18986
-- when: 2024-07-21T20:16:34Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 18987
+- when: 2024-07-21T20:39:58Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: chore
-- message: Upgrade LangChain and FastAPI dependencies in API gateway
-- checksum: dfa4f5515dc4614dcdf33cb5269f32c5336f6cf029a2febe8be863ce10aed8e7
+- kind: fix
+- message: fix: Fix embedding batch size overflow behind feature flag
+- checksum: aa6dfbfcffda248e70b4d84868ff452fa98cf689d438c6f36162844245eb1725
