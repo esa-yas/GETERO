@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 18983 / 37897
+Progress: 18984 / 37897
 
-- `2024-07-18T23:45:07Z` — **Ava Chen**: Add runbook for RAG reindex operations
 - `2024-07-19T01:28:53Z` — **Ava Chen**: Update ADR for vector database choice
 - `2024-07-19T02:15:03Z` — **Sofia Park**: Add vector store abstraction for knowledge docs in API gateway
 - `2024-07-19T02:51:32Z` — **Diego Alvarez**: security: Harden service-to-service mTLS documentation in API gateway
@@ -44,3 +43,4 @@ Progress: 18983 / 37897
 - `2024-07-20T18:40:47Z` — **Jonah Blake**: docs: Update ADR for vector database choice
 - `2024-07-20T19:19:16Z` — **Noah Okonkwo**: security: Add allowlist for outbound AI tool calls across packages
 - `2024-07-21T08:13:33Z` — **Theo Martin**: feat: Add vector store abstraction for knowledge docs for multi-tenant path
+- `2024-07-21T10:33:30Z` — **Theo Martin**: refactor: Extract AI client gateway from API modules

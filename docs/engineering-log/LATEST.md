@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18983
-- when: 2024-07-21T08:13:33Z
+- commit_index: 18984
+- when: 2024-07-21T10:33:30Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add vector store abstraction for knowledge docs for multi-tenant path
-- checksum: 6b181bd8888b909649bd718afc65de741c262580cb0e03674086ef2c593dc768
+- kind: refactor
+- message: refactor: Extract AI client gateway from API modules
+- checksum: 5de8416e32bc0794581a5676f821e658e7498ca12638ae218f35f25c61dad08b
