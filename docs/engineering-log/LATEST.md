@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18985
-- when: 2024-07-21T17:21:03Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 18986
+- when: 2024-07-21T20:16:34Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
 - kind: chore
-- message: chore: Upgrade LangChain and FastAPI dependencies for multi-tenant path
-- checksum: ad41bf23fbf027d46a2e9463d63d3ee8082ebd094b2832772c2d89b43ade0f8a
+- message: Upgrade LangChain and FastAPI dependencies in API gateway
+- checksum: dfa4f5515dc4614dcdf33cb5269f32c5336f6cf029a2febe8be863ce10aed8e7
