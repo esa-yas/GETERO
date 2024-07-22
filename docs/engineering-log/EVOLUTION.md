@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 19024 / 37897
+Progress: 19025 / 37897
 
-- `2024-07-21T17:21:03Z` — **Amira Hassan**: chore: Upgrade LangChain and FastAPI dependencies for multi-tenant path
 - `2024-07-21T20:16:34Z` — **Diego Alvarez**: Upgrade LangChain and FastAPI dependencies in API gateway
 - `2024-07-21T20:39:58Z` — **Jonah Blake**: fix: Fix embedding batch size overflow behind feature flag
 - `2024-07-21T20:51:58Z` — **Amira Hassan**: Split analytics compute from presentation APIs
@@ -44,3 +43,4 @@ Progress: 19024 / 37897
 - `2024-07-22T19:58:30Z` — **Leo Petrov**: Parallelize analytics snapshot workers across packages
 - `2024-07-22T20:00:04Z` — **Riley Brooks**: fix: Fix Grafana dashboard JSON invalid panel (#2023)
 - `2024-07-22T20:04:23Z` — **Leo Petrov**: feat: Add learning analytics completion funnels
+- `2024-07-22T20:07:51Z` — **Riley Brooks**: feat: Add project analytics burndown endpoints
