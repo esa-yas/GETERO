@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 19020 / 37897
+Progress: 19021 / 37897
 
-- `2024-07-20T18:40:47Z` — **Jonah Blake**: docs: Update ADR for vector database choice
 - `2024-07-20T19:19:16Z` — **Noah Okonkwo**: security: Add allowlist for outbound AI tool calls across packages
 - `2024-07-21T08:13:33Z` — **Theo Martin**: feat: Add vector store abstraction for knowledge docs for multi-tenant path
 - `2024-07-21T10:33:30Z` — **Theo Martin**: refactor: Extract AI client gateway from API modules
@@ -44,3 +43,4 @@ Progress: 19020 / 37897
 - `2024-07-22T17:23:38Z` — **Amira Hassan**: Harden service-to-service mTLS documentation behind feature flag
 - `2024-07-22T18:51:00Z` — **Noah Okonkwo**: Fix analytics timezone bucket edges across packages
 - `2024-07-22T18:56:29Z` — **Priya Nair**: chore: Update CI to build AI docker image across packages
+- `2024-07-22T19:47:31Z` — **Marcus Webb**: Update CI to build AI docker image for multi-tenant path
