@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19004
-- when: 2024-07-22T11:16:34Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 19005
+- when: 2024-07-22T11:34:47Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: perf
-- message: Parallelize analytics snapshot workers across packages
-- checksum: b30321318c762f2277d8d4fbe6e44584293abaef25dc30114f79ce1c8b17bbff
+- kind: fix
+- message: Fix workflow run stuck in running state after incident review
+- checksum: d521275d62e7e13c9992850bccf2ea9e88c74dced9c76a2e7b92230087df5f75
