@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19007
-- when: 2024-07-22T11:40:50Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 19008
+- when: 2024-07-22T11:56:24Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Add runbook for RAG reindex operations
-- checksum: 3aa7a3b21152d7c91b77eb712a0ea2edc6c916824b62d011b8ed20b9934a42d0
+- kind: refactor
+- message: refactor: Refactor authentication service architecture (#2008)
+- checksum: 78687b96579de3c6a23da3ba8c5554713060767fc8019793ca89c8f8d033233c
