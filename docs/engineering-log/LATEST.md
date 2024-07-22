@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19019
-- when: 2024-07-22T18:51:00Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 19020
+- when: 2024-07-22T18:56:29Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix analytics timezone bucket edges across packages
-- checksum: 6ed3b5cab63dfafdcaf59485a0b4dc56429733a639df84939d3cd87e0bf809c4
+- kind: chore
+- message: chore: Update CI to build AI docker image across packages
+- checksum: fe8161b14c9e1938b2a57a2e4468e1883d30970a18b961fd515e0384524c0ced
