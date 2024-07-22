@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18997
-- when: 2024-07-22T09:08:33Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 18998
+- when: 2024-07-22T09:09:24Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
 - kind: fix
-- message: fix: Fix workflow run stuck in running state for multi-tenant path
-- checksum: 1bce4643ae2bbb565a8fa68207a2bedc5bca1b58cce5a50ccf23e3fa1703ee2e
+- message: fix: Fix RAG retriever empty corpus fallback after incident review
+- checksum: aca4a4657ef80d3d549d4f01b6d852188ab7e5502cdce7a87345e186074ba333
