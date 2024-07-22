@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19012
-- when: 2024-07-22T12:57:36Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 19013
+- when: 2024-07-22T13:43:10Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: chore
-- message: Upgrade LangChain and FastAPI dependencies
-- checksum: a8970549026fc335e791a99b2f3b2ee56a17ed0a6ccb64f4abf03612ad1c3dc6
+- kind: fix
+- message: Fix Redis cache stampede on KPI endpoints
+- checksum: 8ef1b3fd7e2528578c7878e7a51e3b35d1b85f6cc78640b09869d8975c013f41
