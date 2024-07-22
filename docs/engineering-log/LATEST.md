@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19011
-- when: 2024-07-22T12:55:36Z
+- commit_index: 19012
+- when: 2024-07-22T12:57:36Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Cache embedding results for duplicate chunks with better error codes
-- checksum: fda1466ad71adaaf2085c684432ed1380424d14cf480c70b38c5ef2def7d3fd2
+- kind: chore
+- message: Upgrade LangChain and FastAPI dependencies
+- checksum: a8970549026fc335e791a99b2f3b2ee56a17ed0a6ccb64f4abf03612ad1c3dc6
