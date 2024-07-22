@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19001
-- when: 2024-07-22T10:30:58Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 19002
+- when: 2024-07-22T10:56:42Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: feat
-- message: Add learning analytics completion funnels after incident review
-- checksum: 849a44d5a7237f3f4d4aabf55b86672149be56eb04f20b9ebf9ef57825446862
+- kind: test
+- message: Add workflow runner failure-path tests behind feature flag
+- checksum: e2634ec07ce13610bce43505590fc97a6ce101f2a51b8abcad12eef6ed37a31c
