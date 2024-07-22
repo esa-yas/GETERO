@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19013
-- when: 2024-07-22T13:43:10Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 19014
+- when: 2024-07-22T13:45:49Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix Redis cache stampede on KPI endpoints
-- checksum: 8ef1b3fd7e2528578c7878e7a51e3b35d1b85f6cc78640b09869d8975c013f41
+- kind: feat
+- message: Add read-replica routing guidance in docs after incident review
+- checksum: ed5fad37439abfbca78db9484eb59922c4978a3dc303db818247aa222cc85527
