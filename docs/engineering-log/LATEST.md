@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18988
-- when: 2024-07-21T20:51:58Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 18989
+- when: 2024-07-22T00:28:52Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: refactor
-- message: Split analytics compute from presentation APIs
-- checksum: 25407323c1e0f9fb86eb9a8ea0941b15b97eeb490ffeb603f5f97401f083dc5a
+- kind: feat
+- message: Add meeting summary generation workflow
+- checksum: f2e288a8d06888ced20edaddc5d738fad38761ed8b20e8e990f44071b61301a2
