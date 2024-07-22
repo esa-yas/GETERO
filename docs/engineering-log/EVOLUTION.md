@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 19009 / 37897
+Progress: 19010 / 37897
 
-- `2024-07-20T11:56:34Z` — **Jonah Blake**: Document Kubernetes capacity planning
 - `2024-07-20T13:07:10Z` — **Amira Hassan**: Fix k8s probe path mismatch for AI service
 - `2024-07-20T13:09:31Z` — **Priya Nair**: feat: Add vector store abstraction for knowledge docs for multi-tenant path
 - `2024-07-20T14:48:02Z` — **Ava Chen**: fix: Fix Grafana dashboard JSON invalid panel
@@ -44,3 +43,4 @@ Progress: 19009 / 37897
 - `2024-07-22T11:40:50Z` — **Riley Brooks**: docs: Add runbook for RAG reindex operations
 - `2024-07-22T11:56:24Z` — **Jonah Blake**: refactor: Refactor authentication service architecture (#2008)
 - `2024-07-22T11:58:07Z` — **Diego Alvarez**: Add meeting summary generation workflow for multi-tenant path
+- `2024-07-22T12:28:21Z` — **Diego Alvarez**: docs: Document AI microservice threat model behind feature flag

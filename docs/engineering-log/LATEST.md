@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19009
-- when: 2024-07-22T11:58:07Z
+- commit_index: 19010
+- when: 2024-07-22T12:28:21Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: feat
-- message: Add meeting summary generation workflow for multi-tenant path
-- checksum: 4ec145871325bc1fccdc099a4981e23a59a52bf3ada7cf315fad49798d996794
+- kind: docs
+- message: docs: Document AI microservice threat model behind feature flag
+- checksum: 79c41ec128e674d4eec2b716ba0524c895b6381ee3b27451b723689b6d6b3f30
