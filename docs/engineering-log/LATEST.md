@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18990
-- when: 2024-07-22T02:23:47Z
+- commit_index: 18991
+- when: 2024-07-22T03:56:12Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add analytics dashboards and widgets schema
-- checksum: 430df81d5519c8950b88b245126eb8ab9c71d023db24723c2fdeca327c570169
+- message: feat: Add Prometheus metrics exposition across packages
+- checksum: 0fa8e136e25d57a4e6128dcb5693e9dbd3096e7942418b55a9fc6d1481f7ac29
