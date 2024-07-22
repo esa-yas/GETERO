@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 18998
-- when: 2024-07-22T09:09:24Z
+- commit_index: 18999
+- when: 2024-07-22T09:53:21Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
 - kind: fix
-- message: fix: Fix RAG retriever empty corpus fallback after incident review
-- checksum: aca4a4657ef80d3d549d4f01b6d852188ab7e5502cdce7a87345e186074ba333
+- message: fix: Fix embedding batch size overflow
+- checksum: 8514d4568f8a263a0f234c0dbbc0e832c25913b70dcd80bbbd355380781ed1ed
