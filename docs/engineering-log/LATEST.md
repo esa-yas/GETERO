@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19034
-- when: 2024-07-23T08:48:41Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 19035
+- when: 2024-07-23T09:05:23Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix Grafana dashboard JSON invalid panel behind feature flag
-- checksum: 7a6012bf286f44105e0cbd9a716bf1f877ce185c4a2339b814193150553265ed
+- kind: test
+- message: test: Add load test fixtures for KPI endpoints
+- checksum: f6f6795309b2d09d8730ea017d8017c22aaf58f328bbe391ff7a1162d5e1f31b
