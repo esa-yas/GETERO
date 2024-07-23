@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19053
-- when: 2024-07-23T20:46:52Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 19054
+- when: 2024-07-23T21:32:29Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: security
-- message: Enforce SSO session policy scaffolding after incident review
-- checksum: 2ae599e66b7d64d88736a35e6d07f879e59938d7da267e05405555c4c1a2e34d
+- kind: feat
+- message: Add RAG document ingest pipeline
+- checksum: 538aeefbe0cf95e486d5ac3093aa2de5d701a9b9e64868385cfee342b796ae8d
