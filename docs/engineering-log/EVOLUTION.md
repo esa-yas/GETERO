@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 19046 / 37897
+Progress: 19047 / 37897
 
-- `2024-07-22T11:40:50Z` — **Riley Brooks**: docs: Add runbook for RAG reindex operations
 - `2024-07-22T11:56:24Z` — **Jonah Blake**: refactor: Refactor authentication service architecture (#2008)
 - `2024-07-22T11:58:07Z` — **Diego Alvarez**: Add meeting summary generation workflow for multi-tenant path
 - `2024-07-22T12:28:21Z` — **Diego Alvarez**: docs: Document AI microservice threat model behind feature flag
@@ -44,3 +43,4 @@ Progress: 19046 / 37897
 - `2024-07-23T14:50:32Z` — **Hannah Lind**: chore: Upgrade LangChain and FastAPI dependencies
 - `2024-07-23T16:16:02Z` — **Hannah Lind**: docs: Document Kubernetes capacity planning
 - `2024-07-23T16:37:33Z` — **Priya Nair**: docs: Update ADR for vector database choice across packages
+- `2024-07-23T17:16:47Z` — **Theo Martin**: Fix workflow run stuck in running state behind feature flag
