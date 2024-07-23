@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19028
-- when: 2024-07-22T21:41:13Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 19029
+- when: 2024-07-23T02:28:35Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix embedding batch size overflow in API gateway
-- checksum: 74b833174ef802e4e10fe433a049bfe0d526e3437af0a203548fbf9145984105
+- kind: test
+- message: test: Add analytics aggregation integration tests for multi-tenant path
+- checksum: 20a040dcb0eb0f78b4bcc35f07a8c6d70e8321d0487cea8a12c40c296aa97429
