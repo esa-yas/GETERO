@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19041
-- when: 2024-07-23T13:22:14Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 19042
+- when: 2024-07-23T13:25:31Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: chore
-- message: Bump Next.js to patched security release in API gateway
-- checksum: 32a571812562dc9a3685d770ca208b255b55c11f4da76a85cb2e42242a830ad7
+- kind: fix
+- message: Fix RAG retriever empty corpus fallback after incident review
+- checksum: 21c984a844c62762e35f23cbd9cfbb6be90dabfe12115eecbc430fc5e9030586
