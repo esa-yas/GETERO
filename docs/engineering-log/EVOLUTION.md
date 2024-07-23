@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 19035 / 37897
+Progress: 19036 / 37897
 
-- `2024-07-22T08:40:51Z` — **Riley Brooks**: Redact PII from AI prompt logging behind feature flag
 - `2024-07-22T09:08:33Z` — **Noah Okonkwo**: fix: Fix workflow run stuck in running state for multi-tenant path
 - `2024-07-22T09:09:24Z` — **Hannah Lind**: fix: Fix RAG retriever empty corpus fallback after incident review
 - `2024-07-22T09:53:21Z` — **Hannah Lind**: fix: Fix embedding batch size overflow
@@ -44,3 +43,4 @@ Progress: 19035 / 37897
 - `2024-07-23T08:33:01Z` — **Amira Hassan**: feat: Add AI-generated executive report endpoint with better error codes
 - `2024-07-23T08:48:41Z` — **Amira Hassan**: Fix Grafana dashboard JSON invalid panel behind feature flag
 - `2024-07-23T09:05:23Z` — **Hannah Lind**: test: Add load test fixtures for KPI endpoints
+- `2024-07-23T09:53:41Z` — **Noah Okonkwo**: fix: Fix embedding batch size overflow with better error codes

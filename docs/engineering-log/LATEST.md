@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19035
-- when: 2024-07-23T09:05:23Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 19036
+- when: 2024-07-23T09:53:41Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add load test fixtures for KPI endpoints
-- checksum: f6f6795309b2d09d8730ea017d8017c22aaf58f328bbe391ff7a1162d5e1f31b
+- kind: fix
+- message: fix: Fix embedding batch size overflow with better error codes
+- checksum: b6a4fce436a80d219177a0e415ffeed15bcaad7d05f79761b6ab265924c53179
