@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19033
-- when: 2024-07-23T08:33:01Z
+- commit_index: 19034
+- when: 2024-07-23T08:48:41Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add AI-generated executive report endpoint with better error codes
-- checksum: e627389b7d1c7c08611c20592e3abb5ea6b614452a99a70c284fc0a306907a84
+- kind: fix
+- message: Fix Grafana dashboard JSON invalid panel behind feature flag
+- checksum: 7a6012bf286f44105e0cbd9a716bf1f877ce185c4a2339b814193150553265ed
