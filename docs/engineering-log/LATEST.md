@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19079
-- when: 2024-07-24T14:25:09Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 19080
+- when: 2024-07-24T14:48:37Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: feat
-- message: Add AI-generated executive report endpoint
-- checksum: 2c7ee464996c1436eb877fb5a60b9c15f15a74e2002da1151648d671ff62afb3
+- kind: fix
+- message: Fix AI JWT forwarding tenant claim
+- checksum: 534f47bb5e2498e5157da1279a37f6cabead751032e0e4c5c1216da4298e6eb1
