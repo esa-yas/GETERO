@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19074
-- when: 2024-07-24T13:04:44Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 19075
+- when: 2024-07-24T13:23:07Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Add runbook for RAG reindex operations
-- checksum: 6461d9268a84776a17cbc90aa42066aa538f96821582ddafdb6492af6fa43314
+- kind: refactor
+- message: Simplify vector metadata schema mapping for multi-tenant path
+- checksum: 83ca7083d850a2c66c1c062a6186425e757d13db10f0deab720820ca48d2cc7f
