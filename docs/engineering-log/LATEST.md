@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19085
-- when: 2024-07-24T16:59:42Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 19086
+- when: 2024-07-24T17:24:02Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: security
-- message: security: Enforce SSO session policy scaffolding in API gateway
-- checksum: 0133f42b0ec77358d948cb98d71fd2cbc6fc997c880f1833f18508edcf22b4fd
+- kind: perf
+- message: perf: Reduce AI cold-start with model warm pool notes across packages
+- checksum: b42c7fb041cd322ca5c0b40b278114bc922f621118d2fb38fbe40acb06743dc4
