@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19075
-- when: 2024-07-24T13:23:07Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 19076
+- when: 2024-07-24T13:36:14Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: refactor
-- message: Simplify vector metadata schema mapping for multi-tenant path
-- checksum: 83ca7083d850a2c66c1c062a6186425e757d13db10f0deab720820ca48d2cc7f
+- kind: fix
+- message: fix: Fix embedding batch size overflow
+- checksum: bd687a4637166f4474fd5c36a5a1f0c32b8ce4afd7bebfb7c7e2d9337356ce4d
