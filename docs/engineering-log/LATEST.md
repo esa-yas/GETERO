@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19092
-- when: 2024-07-24T19:13:57Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 19093
+- when: 2024-07-24T19:32:02Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: feat
-- message: Add project analytics burndown endpoints (#2092)
-- checksum: 795591047210e2250d0ec8d5a8a228bfeafbf5efe65ceba52b938f2f46e256eb
+- kind: fix
+- message: fix: Fix analytics timezone bucket edges
+- checksum: feb47d668d38b0ecd2a832c076972c01c2447c6cdade792188f5f37d5f218eb9
