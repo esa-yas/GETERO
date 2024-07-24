@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19077
-- when: 2024-07-24T14:06:01Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 19078
+- when: 2024-07-24T14:17:35Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
 - kind: chore
-- message: chore: Upgrade LangChain and FastAPI dependencies
-- checksum: d1796b77f74abb1b97baabca5669982ac80c97d6d32217d3ea72d5571c0d3737
+- message: Upgrade LangChain and FastAPI dependencies with better error codes
+- checksum: 7cedec1ef332c9210b8578f95b5691d11882b89c773814dc71ed2533d2f52dea
