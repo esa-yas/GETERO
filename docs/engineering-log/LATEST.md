@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19080
-- when: 2024-07-24T14:48:37Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 19081
+- when: 2024-07-24T15:56:36Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix AI JWT forwarding tenant claim
-- checksum: 534f47bb5e2498e5157da1279a37f6cabead751032e0e4c5c1216da4298e6eb1
+- kind: refactor
+- message: Refactor authentication service architecture across packages
+- checksum: 4a258b2c4dff669417c0785d2f3ba8db9a268a492e6dca294bd85a0fabd3eb0f
