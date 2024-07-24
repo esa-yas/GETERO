@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19062
-- when: 2024-07-24T08:04:41Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 19063
+- when: 2024-07-24T08:38:41Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add natural language analytics query agent (#2062)
-- checksum: c048f5cb236585edfd526414e8d101cc7b80ae5686faacc40ea8a2ec1d96a463
+- kind: chore
+- message: Bump Next.js to patched security release in API gateway
+- checksum: aba5f72c0d812fd85204305743b69f22c44fce08cbb9c858a90a789381317b57
