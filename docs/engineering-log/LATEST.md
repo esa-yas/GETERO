@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19071
-- when: 2024-07-24T11:45:19Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 19072
+- when: 2024-07-24T12:11:34Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
 - kind: fix
-- message: fix: Fix Grafana dashboard JSON invalid panel (#2071)
-- checksum: 1ba36fec6d54f787d754d8daaec15b7cae7b2ce0cc42219797c5766d895fb3f8
+- message: fix: Fix Redis cache stampede on KPI endpoints in API gateway
+- checksum: 2d3015c5ab9430917ce715823883ce33fdf39ff792fca754a845423dae296717
