@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19073
-- when: 2024-07-24T12:24:00Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 19074
+- when: 2024-07-24T13:04:44Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Modularize LangChain tool registrations behind feature flag
-- checksum: 1d55e503be2adeea3bbc399ee5140d49cdbef8115c257f9a980da209f86af49b
+- kind: docs
+- message: docs: Add runbook for RAG reindex operations
+- checksum: 6461d9268a84776a17cbc90aa42066aa538f96821582ddafdb6492af6fa43314
