@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19065
-- when: 2024-07-24T08:46:56Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 19066
+- when: 2024-07-24T10:06:13Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: docs
-- message: Publish analytics metric catalog behind feature flag
-- checksum: 8984a28b6efb6870bcfa67e5872680eaace56619de6d49548979ccb9ee098cc5
+- kind: fix
+- message: Fix Redis cache stampede on KPI endpoints
+- checksum: 0ba3faeadfbd3b9a881c43912966334eff5e194e3c16e03e6cdff87bcb789af9
