@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19086
-- when: 2024-07-24T17:24:02Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 19087
+- when: 2024-07-24T17:25:26Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Reduce AI cold-start with model warm pool notes across packages
-- checksum: b42c7fb041cd322ca5c0b40b278114bc922f621118d2fb38fbe40acb06743dc4
+- kind: test
+- message: test: Add workflow runner failure-path tests behind feature flag
+- checksum: ad0743bd0b8873eff10c415ba5a255e0a01184967290256b0be030d8c2df109f
