@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19101
-- when: 2024-07-25T04:51:02Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 19102
+- when: 2024-07-25T05:08:07Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: security
-- message: security: Isolate vector namespaces per organization with better error codes
-- checksum: 7849d524d7225eea61a00bda42a68f3a08105e767c20fefe1ba38f7c68cd83c2
+- kind: docs
+- message: docs: Add runbook for RAG reindex operations
+- checksum: b1e64aee1158005f82c35e166537ffb8b21343c3f71f1811142225a9c54e2d97
