@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19106
-- when: 2024-07-25T08:03:41Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 19107
+- when: 2024-07-25T08:06:11Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix embedding batch size overflow with better error codes
-- checksum: 97d421484ae743197978a474c2fe42c5f7fa1ef4c9a374844a6ed07cd67bd43f
+- kind: feat
+- message: Add RAG document ingest pipeline behind feature flag
+- checksum: 8dac0f49913440fc1020a7b95c363ba812bba66717ddfb49f61500e5b9f99bbd
