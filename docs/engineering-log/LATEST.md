@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19118
-- when: 2024-07-25T13:20:46Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 19119
+- when: 2024-07-25T13:32:30Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add workflow runner failure-path tests across packages
-- checksum: 919c93259d72f9cfbb9a476e5bf125bc055f05e0d24d485b6d24af50396157fd
+- kind: feat
+- message: Add vector store abstraction for knowledge docs
+- checksum: 998d65863629b12b711c09b2fa2979953185db15040db5d1e5a3f146014b35f5
