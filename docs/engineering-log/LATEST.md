@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19113
-- when: 2024-07-25T10:58:43Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 19114
+- when: 2024-07-25T11:39:47Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Split analytics compute from presentation APIs after incident review
-- checksum: 4c40c4360899f37d97a48a530fb884a03151639ad7d3d3032a39149c88ddd832
+- kind: security
+- message: security: Isolate vector namespaces per organization
+- checksum: 965745351273ee53f22652b283e98214152de3ef768d84be9a3cc717ac18e617
