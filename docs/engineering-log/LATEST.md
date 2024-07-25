@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19105
-- when: 2024-07-25T07:39:16Z
+- commit_index: 19106
+- when: 2024-07-25T08:03:41Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add company knowledge assistant chat API with better error codes
-- checksum: a58c466ee5b0e38fca9e99919efa5aaab67b0bd9b33a2b55a218dc807cfbd534
+- kind: fix
+- message: Fix embedding batch size overflow with better error codes
+- checksum: 97d421484ae743197978a474c2fe42c5f7fa1ef4c9a374844a6ed07cd67bd43f
