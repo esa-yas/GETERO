@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19119
-- when: 2024-07-25T13:32:30Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 19120
+- when: 2024-07-25T13:38:47Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: feat
-- message: Add vector store abstraction for knowledge docs
-- checksum: 998d65863629b12b711c09b2fa2979953185db15040db5d1e5a3f146014b35f5
+- kind: fix
+- message: fix: Fix AI JWT forwarding tenant claim across packages
+- checksum: 607ed287123646e70e49f1005eb5ab6e222d18a96766cd9f31464839d9a0df1c
