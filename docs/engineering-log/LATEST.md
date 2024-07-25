@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19115
-- when: 2024-07-25T12:33:15Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 19116
+- when: 2024-07-25T12:40:34Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Document AI microservice threat model after incident review
-- checksum: 386a59c0e39c1bc62473b5a0b1f6b575461047663be65a87d2f89b9945ddf022
+- kind: feat
+- message: feat: Add chroma vector service to compose stack
+- checksum: c71b8bebd3d07dbd530ca64d7e93f1b9410616da18fb0939dd631618056a34b6
