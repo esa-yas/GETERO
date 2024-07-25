@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19122
-- when: 2024-07-25T14:42:55Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 19123
+- when: 2024-07-25T15:52:42Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Modularize LangChain tool registrations in API gateway
-- checksum: 067494ca1e2eb3f14959ff30509bbde736d924cb9143ee5b7d3eaf7431f1abf1
+- kind: fix
+- message: fix: Fix embedding batch size overflow for multi-tenant path
+- checksum: 9b87e2c78cab3d5b07491a537e3e293476a9a73a57252c31063f128c5b84c73e
