@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19116
-- when: 2024-07-25T12:40:34Z
+- commit_index: 19117
+- when: 2024-07-25T13:06:01Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add chroma vector service to compose stack
-- checksum: c71b8bebd3d07dbd530ca64d7e93f1b9410616da18fb0939dd631618056a34b6
+- kind: refactor
+- message: Modularize LangChain tool registrations
+- checksum: 55e565cd52c39efb5e817e7e45a003f927f6a619f821d9b14349e99ba8d76fa1
