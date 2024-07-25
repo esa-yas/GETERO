@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 19112 / 37897
+Progress: 19113 / 37897
 
-- `2024-07-24T12:24:00Z` — **Priya Nair**: refactor: Modularize LangChain tool registrations behind feature flag
 - `2024-07-24T13:04:44Z` — **Riley Brooks**: docs: Add runbook for RAG reindex operations
 - `2024-07-24T13:23:07Z` — **Kai Nakamura**: Simplify vector metadata schema mapping for multi-tenant path
 - `2024-07-24T13:36:14Z` — **Leo Petrov**: fix: Fix embedding batch size overflow
@@ -44,3 +43,4 @@ Progress: 19112 / 37897
 - `2024-07-25T09:13:55Z` — **Theo Martin**: Fix embedding batch size overflow for multi-tenant path
 - `2024-07-25T09:22:05Z` — **Diego Alvarez**: Add Kubernetes deployment manifests
 - `2024-07-25T09:58:59Z` — **Hannah Lind**: docs: Add runbook for RAG reindex operations with better error codes
+- `2024-07-25T10:58:43Z` — **Kai Nakamura**: refactor: Split analytics compute from presentation APIs after incident review
