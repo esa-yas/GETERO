@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19121
-- when: 2024-07-25T14:23:26Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 19122
+- when: 2024-07-25T14:42:55Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add company knowledge assistant chat API in API gateway
-- checksum: 6a48bc3c1594149ce04de997ecbe7c474018e566a33d2ccf586b472ae64f5d90
+- kind: refactor
+- message: refactor: Modularize LangChain tool registrations in API gateway
+- checksum: 067494ca1e2eb3f14959ff30509bbde736d924cb9143ee5b7d3eaf7431f1abf1
