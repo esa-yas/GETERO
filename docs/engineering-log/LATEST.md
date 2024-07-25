@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19111
-- when: 2024-07-25T09:22:05Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 19112
+- when: 2024-07-25T09:58:59Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: feat
-- message: Add Kubernetes deployment manifests
-- checksum: dde9fdce189edce4da0834a74b3ac492503b1a28977d5f73d85f19a2f926f1c3
+- kind: docs
+- message: docs: Add runbook for RAG reindex operations with better error codes
+- checksum: dfe365c713940308196a54a5199446dcd2eb876d676ec59f748d7603d45529b5
