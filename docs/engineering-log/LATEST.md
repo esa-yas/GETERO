@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19104
-- when: 2024-07-25T07:12:19Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 19105
+- when: 2024-07-25T07:39:16Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: refactor
-- message: Extract AI client gateway from API modules behind feature flag
-- checksum: a852c04bb7e0de3dc26cee16a6caae8a93ccc5f8363e48fb299a6d683ca57932
+- kind: feat
+- message: feat: Add company knowledge assistant chat API with better error codes
+- checksum: a58c466ee5b0e38fca9e99919efa5aaab67b0bd9b33a2b55a218dc807cfbd534
