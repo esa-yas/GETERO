@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19132
-- when: 2024-07-26T03:43:28Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 19133
+- when: 2024-07-26T05:14:54Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: feat
-- message: Add learning analytics completion funnels for multi-tenant path
-- checksum: 513337eff852e7735ce45c1d5e9aacf2841e534cd5017dec62b2319b1e334704
+- kind: perf
+- message: perf: Tune Postgres work_mem for report queries (#2133)
+- checksum: 10613ebad4b8546d9723dab67fb797e419c725b9f64b6a64f247f56715656ce2
