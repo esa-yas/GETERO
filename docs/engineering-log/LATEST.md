@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19159
-- when: 2024-07-26T19:51:50Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 19160
+- when: 2024-07-26T23:26:49Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add AI health and rag unit tests
-- checksum: f52dc89ecdf4538272dcc014c0f03fbb7d3f29477a0eeb08a0d08a5305d00083
+- kind: fix
+- message: fix: Fix Redis cache stampede on KPI endpoints
+- checksum: def0a506afdf9e19901ecb1d795f4426cd1adf9dae20a6d1021402317c042650
