@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 19145 / 37897
+Progress: 19146 / 37897
 
-- `2024-07-25T08:03:41Z` — **Leo Petrov**: Fix embedding batch size overflow with better error codes
 - `2024-07-25T08:06:11Z` — **Noah Okonkwo**: Add RAG document ingest pipeline behind feature flag
 - `2024-07-25T08:33:20Z` — **Noah Okonkwo**: Add workflow runner failure-path tests in API gateway
 - `2024-07-25T08:45:16Z` — **Theo Martin**: Introduce AI microservice FastAPI scaffold for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 19145 / 37897
 - `2024-07-26T12:18:35Z` — **Grace Osei**: Fix embedding batch size overflow
 - `2024-07-26T12:30:17Z` — **Hannah Lind**: Add project analytics burndown endpoints behind feature flag
 - `2024-07-26T12:57:32Z` — **Kai Nakamura**: feat: Add company knowledge assistant chat API
+- `2024-07-26T13:00:18Z` — **Noah Okonkwo**: Add LangGraph assistant state machine in API gateway
