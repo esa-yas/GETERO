@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19137
-- when: 2024-07-26T08:13:02Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 19138
+- when: 2024-07-26T08:26:16Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
 - kind: test
-- message: Add load test fixtures for KPI endpoints after incident review
-- checksum: d35ee6f285848a02969efc8601e645c870cf64f8ef867529f0bfcc2add001b05
+- message: test: Add load test fixtures for KPI endpoints in API gateway
+- checksum: 965f8628c61f025982744d55f3eb4d3873605786f826a7cb44acc485f816b2e8
