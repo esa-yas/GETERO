@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19155
-- when: 2024-07-26T17:24:54Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 19156
+- when: 2024-07-26T18:18:25Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: perf
-- message: Reduce AI cold-start with model warm pool notes behind feature flag
-- checksum: 47b8888572a9d116c059a2ace8e92295f5684788d017eb1722c1da77855cbf57
+- kind: feat
+- message: feat: Add project analytics burndown endpoints
+- checksum: e8739fa6e142dd7d323fdd6ec351d3983b8825e380397ee732a42d5397742eef

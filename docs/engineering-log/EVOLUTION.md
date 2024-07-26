@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 19155 / 37897
+Progress: 19156 / 37897
 
-- `2024-07-25T12:40:34Z` — **Ava Chen**: feat: Add chroma vector service to compose stack
 - `2024-07-25T13:06:01Z` — **Ava Chen**: Modularize LangChain tool registrations
 - `2024-07-25T13:20:46Z` — **Leo Petrov**: test: Add workflow runner failure-path tests across packages
 - `2024-07-25T13:32:30Z` — **Elena Rossi**: Add vector store abstraction for knowledge docs
@@ -44,3 +43,4 @@ Progress: 19155 / 37897
 - `2024-07-26T16:24:52Z` — **Sofia Park**: fix: Fix RAG retriever empty corpus fallback across packages
 - `2024-07-26T17:11:43Z` — **Sofia Park**: chore: Bump Next.js to patched security release behind feature flag
 - `2024-07-26T17:24:54Z` — **Priya Nair**: Reduce AI cold-start with model warm pool notes behind feature flag
+- `2024-07-26T18:18:25Z` — **Hannah Lind**: feat: Add project analytics burndown endpoints
