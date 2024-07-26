@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19138
-- when: 2024-07-26T08:26:16Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 19139
+- when: 2024-07-26T08:45:04Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add load test fixtures for KPI endpoints in API gateway
-- checksum: 965f8628c61f025982744d55f3eb4d3873605786f826a7cb44acc485f816b2e8
+- kind: fix
+- message: fix: Fix workflow run stuck in running state with better error codes
+- checksum: 84e4e50d9bfd06d630ace5de4a29ad313983b44abf8b283775fdeb7922a47fcd
