@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19152
-- when: 2024-07-26T15:23:25Z
+- commit_index: 19153
+- when: 2024-07-26T16:24:52Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: feat
-- message: Add Redis cache layer for analytics snapshots in API gateway
-- checksum: 77814dc769d4c3d4c9304c3dd0dc73c75d6248861fdfe5660f3bd6d036948b94
+- kind: fix
+- message: fix: Fix RAG retriever empty corpus fallback across packages
+- checksum: b3e4e5146d545c3b0d199ac68139b200f276cc3f2adf2513683a63dbf8964395
