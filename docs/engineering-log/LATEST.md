@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19130
-- when: 2024-07-25T23:59:31Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 19131
+- when: 2024-07-26T01:40:30Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix embedding batch size overflow after incident review
-- checksum: d100ef623eb0859ad6578a8be88d8fa648855b4a0885ad68d4228ff3748b360d
+- kind: chore
+- message: Bump Next.js to patched security release behind feature flag
+- checksum: c214e88e8b1951c30c488f725707e15e152945a9f1911e7b8280e3e85cf9d245
