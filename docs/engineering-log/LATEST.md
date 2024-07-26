@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19154
-- when: 2024-07-26T17:11:43Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 19155
+- when: 2024-07-26T17:24:54Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Bump Next.js to patched security release behind feature flag
-- checksum: fbb1559fd1473cb110938d88e6d53dbb7b71fb1c4c8a48094ff04de4168f7a77
+- kind: perf
+- message: Reduce AI cold-start with model warm pool notes behind feature flag
+- checksum: 47b8888572a9d116c059a2ace8e92295f5684788d017eb1722c1da77855cbf57
