@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19142
-- when: 2024-07-26T10:55:47Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 19143
+- when: 2024-07-26T12:18:35Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add load test fixtures for KPI endpoints
-- checksum: 0d0cbf2892785b830297f922254fad2b85a59715fe9fdd44d92dbe392fc4880e
+- kind: fix
+- message: Fix embedding batch size overflow
+- checksum: 81520d4b03441efcc8ed3794b52d813a8f40df5feefbbdab29ad343d8188a497
