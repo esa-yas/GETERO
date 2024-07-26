@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19143
-- when: 2024-07-26T12:18:35Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 19144
+- when: 2024-07-26T12:30:17Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix embedding batch size overflow
-- checksum: 81520d4b03441efcc8ed3794b52d813a8f40df5feefbbdab29ad343d8188a497
+- kind: feat
+- message: Add project analytics burndown endpoints behind feature flag
+- checksum: ac028a870feda0c745f627e692bbdf76d1736b4a049aa62db200a614e8a1b068
