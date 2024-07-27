@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19166
-- when: 2024-07-27T14:27:07Z
+- commit_index: 19167
+- when: 2024-07-27T14:28:33Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: docs
-- message: Document AI microservice threat model across packages
-- checksum: 7173cfaecd17805575f737a9fbf5f9c331ed50a9348265b80c92581a2d918367
+- kind: feat
+- message: Add Kubernetes deployment manifests across packages
+- checksum: 37368824bfd8dba466767945aeb893ec8bc225da25331749ab04d4cda7071084
