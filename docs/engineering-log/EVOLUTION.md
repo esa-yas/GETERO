@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 19160 / 37897
+Progress: 19161 / 37897
 
-- `2024-07-25T14:23:26Z` — **Ava Chen**: feat: Add company knowledge assistant chat API in API gateway
 - `2024-07-25T14:42:55Z` — **Amira Hassan**: refactor: Modularize LangChain tool registrations in API gateway
 - `2024-07-25T15:52:42Z` — **Jonah Blake**: fix: Fix embedding batch size overflow for multi-tenant path
 - `2024-07-25T16:29:37Z` — **Riley Brooks**: Optimize vector similarity search filters by org (#2124)
@@ -44,3 +43,4 @@ Progress: 19160 / 37897
 - `2024-07-26T18:39:01Z` — **Jonah Blake**: Add chroma vector service to compose stack
 - `2024-07-26T19:51:50Z` — **Jonah Blake**: test: Add AI health and rag unit tests
 - `2024-07-26T23:26:49Z` — **Amira Hassan**: fix: Fix Redis cache stampede on KPI endpoints
+- `2024-07-27T08:15:48Z` — **Priya Nair**: docs: Document Kubernetes capacity planning in API gateway
