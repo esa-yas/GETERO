@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19161
-- when: 2024-07-27T08:15:48Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 19162
+- when: 2024-07-27T09:09:31Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Document Kubernetes capacity planning in API gateway
-- checksum: 920e6b421397320d3c7701e802bd9fd41c69295fb8d55ae57cd9026154f26ede
+- kind: fix
+- message: fix: Fix Redis cache stampede on KPI endpoints for multi-tenant path
+- checksum: 26c0ad7f62a11ad19f3d9e1bcee8c35cb6eb27c084296067600941dba08648d1
