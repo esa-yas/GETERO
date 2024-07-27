@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19163
-- when: 2024-07-27T10:43:08Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 19164
+- when: 2024-07-27T12:18:48Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add vector store abstraction for knowledge docs (#2163)
-- checksum: 3149d9b2f4c7c62b8464f066a7868560ca8ec07cf7886a598b9007702638af8d
+- kind: fix
+- message: fix: Fix Redis cache stampede on KPI endpoints for multi-tenant path
+- checksum: b9949ccee201402f34fa3524305d9dd346f11ba51439048ff57bba855196ff1c
