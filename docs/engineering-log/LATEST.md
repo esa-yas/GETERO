@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19164
-- when: 2024-07-27T12:18:48Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 19165
+- when: 2024-07-27T13:14:51Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
 - kind: fix
-- message: fix: Fix Redis cache stampede on KPI endpoints for multi-tenant path
-- checksum: b9949ccee201402f34fa3524305d9dd346f11ba51439048ff57bba855196ff1c
+- message: fix: Fix Redis cache stampede on KPI endpoints across packages
+- checksum: 4a8348e32cf923f01d36ffdc19cee9d0c5d9932e5fb08d8f595cd7f1dfff3e0d
