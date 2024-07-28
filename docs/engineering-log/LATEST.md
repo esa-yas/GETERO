@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19172
-- when: 2024-07-28T06:05:03Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 19173
+- when: 2024-07-28T07:18:22Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add LangGraph assistant state machine behind feature flag
-- checksum: e4b4451bf3a8cc1ac7ee67ae946658d48ca3320dadde8a49bb9983b899afb7a3
+- kind: test
+- message: Expand e2e coverage for AI assistant UI with better error codes
+- checksum: 19e531327d0ee9bdf1ef6570b70f6ae17dae947841427542dea45b4c90bccac1
