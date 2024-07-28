@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19171
-- when: 2024-07-27T20:47:11Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 19172
+- when: 2024-07-28T06:05:03Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add read-replica routing guidance in docs for multi-tenant path
-- checksum: b1d88d7840b16bb367bef104b6cf582a796370917c1f84b250d2d0752c78e5b7
+- message: feat: Add LangGraph assistant state machine behind feature flag
+- checksum: e4b4451bf3a8cc1ac7ee67ae946658d48ca3320dadde8a49bb9983b899afb7a3
