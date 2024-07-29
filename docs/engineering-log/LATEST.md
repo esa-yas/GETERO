@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19210
-- when: 2024-07-29T19:21:02Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 19211
+- when: 2024-07-29T20:12:57Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: test
-- message: Add AI health and rag unit tests with better error codes
-- checksum: b528d9b2a1d90d97253c67f998dcfb194e229e19a4ad21bc1d70aa3cce265753
+- kind: fix
+- message: Fix Grafana dashboard JSON invalid panel across packages
+- checksum: 4496e0e0a351d767c8d2c1ba5ac752819847a089a1b1adf021e85bf258b09266
