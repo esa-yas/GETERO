@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19195
-- when: 2024-07-29T11:42:23Z
+- commit_index: 19196
+- when: 2024-07-29T11:42:44Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Optimize vector similarity search filters by org
-- checksum: 831a1c2785a9c291916e003989da539feea090aa5198ccdfbc79345aed9cf4e9
+- kind: docs
+- message: docs: Document Kubernetes capacity planning
+- checksum: 9c996d14a48848fa2290359094f29a419bd25adfe3c7da92d0e5063a1de2b4f7
