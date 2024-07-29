@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19180
-- when: 2024-07-28T18:34:44Z
+- commit_index: 19181
+- when: 2024-07-29T00:25:40Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix Grafana dashboard JSON invalid panel
-- checksum: 384440b43d146ed7dfe1815c33b0f02c40506c89c1615553fdcc84d384ed471f
+- kind: test
+- message: Add analytics aggregation integration tests for multi-tenant path
+- checksum: b15b5a497e9045917bc515131a9e2175972bb668dd63ff68541b147081d4a206
