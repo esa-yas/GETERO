@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19212
-- when: 2024-07-29T20:22:16Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 19213
+- when: 2024-07-29T20:47:14Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: docs
-- message: Publish analytics metric catalog for multi-tenant path
-- checksum: c3ad9f702803b5b1fae61a84739e77d87578fc1e6e0b8625ad869b8dbc0584b3
+- kind: security
+- message: security: Add allowlist for outbound AI tool calls behind feature flag
+- checksum: 3f1c50761f8d9e34cc109fc37d3c1221da432349118c64dccdef2f5b59976a43
