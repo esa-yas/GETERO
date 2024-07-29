@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19201
-- when: 2024-07-29T13:19:56Z
+- commit_index: 19202
+- when: 2024-07-29T13:49:14Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: test
-- message: Add workflow runner failure-path tests across packages
-- checksum: 2d4645de54825da39c42317cbdb595215b0d5e14e602af38893c51ad8596ea4e
+- kind: refactor
+- message: refactor: Modularize LangChain tool registrations behind feature flag
+- checksum: 94d601ede93b278cdcff9606eab99075a68fe134df40e24ab6622d5fbbd9551b
