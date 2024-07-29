@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19181
-- when: 2024-07-29T00:25:40Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 19182
+- when: 2024-07-29T03:44:05Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: test
-- message: Add analytics aggregation integration tests for multi-tenant path
-- checksum: b15b5a497e9045917bc515131a9e2175972bb668dd63ff68541b147081d4a206
+- kind: chore
+- message: Update CI to build AI docker image
+- checksum: 7f9aad913106cf71535964deff9482058ed3f80a9e96804a3c537c3e44c8c42c
