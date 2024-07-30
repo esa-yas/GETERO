@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19246
-- when: 2024-07-30T15:57:12Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 19247
+- when: 2024-07-30T16:31:38Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: test
-- message: Expand e2e coverage for AI assistant UI
-- checksum: eef5a4f678510c8c2d8a8d6a4feb40d3c90b21e359e3ca9f60fe244a7cd70b09
+- kind: perf
+- message: perf: Optimize vector similarity search filters by org after incident review
+- checksum: 8b2ea96d3d7688ddbf280f66348ef8c5d20eb9150e95349a8e7896ecf14dea1c
