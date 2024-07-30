@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19234
-- when: 2024-07-30T11:22:12Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 19235
+- when: 2024-07-30T11:24:32Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: test
-- message: Add load test fixtures for KPI endpoints after incident review
-- checksum: a040c235504f7f149d648b2aaafac670f78c3ef675db68f392a831837ea4a56c
+- kind: chore
+- message: chore: Upgrade LangChain and FastAPI dependencies after incident review
+- checksum: f9da170e3be79d0e973de377055e716aa07951397f01073d543619b1071b343f
