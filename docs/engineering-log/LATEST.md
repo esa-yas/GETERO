@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19220
-- when: 2024-07-30T07:10:01Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 19221
+- when: 2024-07-30T07:17:12Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Split analytics compute from presentation APIs in API gateway
-- checksum: e6fca57c031f3ff9defd1ae0bb21530ee634c2333091ef0b2ee77955b9130ea0
+- kind: test
+- message: test: Add load test fixtures for KPI endpoints with better error codes
+- checksum: 6c39f90d1f93c6ecdbfb3419b1ebb31ea0a5a745a74945194cdafb9bacc2669d
