@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19217
-- when: 2024-07-30T04:43:46Z
+- commit_index: 19218
+- when: 2024-07-30T06:16:30Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: feat
-- message: Introduce AI microservice FastAPI scaffold in API gateway
-- checksum: 9c542c2214b033167a8990ea017a792b8b67ba9e67d26ca4946787894d55f226
+- kind: fix
+- message: Fix k8s probe path mismatch for AI service with better error codes
+- checksum: bdc1a009678627e654c279cc5a5beeab15c98ef39879ef2485e2568271ea98a1
