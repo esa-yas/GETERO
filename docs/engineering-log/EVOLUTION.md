@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 19236 / 37897
+Progress: 19237 / 37897
 
-- `2024-07-29T12:00:33Z` — **Sofia Park**: Split analytics compute from presentation APIs
 - `2024-07-29T12:03:38Z` — **Ava Chen**: docs: Document AI microservice threat model
 - `2024-07-29T12:11:52Z` — **Elena Rossi**: fix: Fix embedding batch size overflow behind feature flag
 - `2024-07-29T12:47:32Z` — **Leo Petrov**: Add chroma vector service to compose stack across packages
@@ -44,3 +43,4 @@ Progress: 19236 / 37897
 - `2024-07-30T11:22:12Z` — **Priya Nair**: Add load test fixtures for KPI endpoints after incident review
 - `2024-07-30T11:24:32Z` — **Sofia Park**: chore: Upgrade LangChain and FastAPI dependencies after incident review
 - `2024-07-30T11:39:48Z` — **Grace Osei**: feat: Add Kubernetes deployment manifests after incident review
+- `2024-07-30T12:10:59Z` — **Grace Osei**: test: Add workflow runner failure-path tests with better error codes
