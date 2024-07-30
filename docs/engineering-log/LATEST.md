@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19248
-- when: 2024-07-30T16:48:03Z
+- commit_index: 19249
+- when: 2024-07-30T18:00:46Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix embedding batch size overflow behind feature flag
-- checksum: 6c936b887f2646e265cf06820efbe1e22e548d31946c0cb2644a620683572836
+- kind: feat
+- message: Add Prometheus metrics exposition across packages
+- checksum: b19d54bffef875698b1dce16858ee4a0d65335a57fd941c2b9a68fbab3dbdbf5
