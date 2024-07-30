@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 19238 / 37897
+Progress: 19239 / 37897
 
-- `2024-07-29T12:11:52Z` — **Elena Rossi**: fix: Fix embedding batch size overflow behind feature flag
 - `2024-07-29T12:47:32Z` — **Leo Petrov**: Add chroma vector service to compose stack across packages
 - `2024-07-29T13:19:56Z` — **Noah Okonkwo**: Add workflow runner failure-path tests across packages
 - `2024-07-29T13:49:14Z` — **Noah Okonkwo**: refactor: Modularize LangChain tool registrations behind feature flag
@@ -44,3 +43,4 @@ Progress: 19238 / 37897
 - `2024-07-30T11:39:48Z` — **Grace Osei**: feat: Add Kubernetes deployment manifests after incident review
 - `2024-07-30T12:10:59Z` — **Grace Osei**: test: Add workflow runner failure-path tests with better error codes
 - `2024-07-30T12:20:12Z` — **Leo Petrov**: fix: Fix embedding batch size overflow
+- `2024-07-30T12:52:34Z` — **Noah Okonkwo**: chore: Upgrade LangChain and FastAPI dependencies
