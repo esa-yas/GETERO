@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19235
-- when: 2024-07-30T11:24:32Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 19236
+- when: 2024-07-30T11:39:48Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Upgrade LangChain and FastAPI dependencies after incident review
-- checksum: f9da170e3be79d0e973de377055e716aa07951397f01073d543619b1071b343f
+- kind: feat
+- message: feat: Add Kubernetes deployment manifests after incident review
+- checksum: 05ae3ab904ea9cae6ca9eef47824d94c11e12d375bca070f0b4975eff4807506
