@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19223
-- when: 2024-07-30T07:41:09Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 19224
+- when: 2024-07-30T08:39:46Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Align compose healthchecks across services
-- checksum: 3d320b6b556dcda676417d93c28c209d08822f3ac86c02a43651f3f1e0b01210
+- kind: feat
+- message: Add RAG document ingest pipeline
+- checksum: c5b101f9f9abdbb8a5bcf634a05c6d449250a1f3d222a194255dac9f9557707f
