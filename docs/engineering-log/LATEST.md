@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19241
-- when: 2024-07-30T13:43:56Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 19242
+- when: 2024-07-30T13:58:14Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: feat
-- message: Add custom saved report builder with better error codes
-- checksum: c902ce268ae27f3fbc0d60573db2c0b2569f6267a226788af8b3a196278e6353
+- kind: chore
+- message: chore: Bump Next.js to patched security release
+- checksum: 94b3351dc85a9529925bbcba77acd6c95e7051048d7365fc936ea2afc8d43d9f
