@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19249
-- when: 2024-07-30T18:00:46Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 19250
+- when: 2024-07-30T18:03:20Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: feat
-- message: Add Prometheus metrics exposition across packages
-- checksum: b19d54bffef875698b1dce16858ee4a0d65335a57fd941c2b9a68fbab3dbdbf5
+- kind: fix
+- message: fix: Fix Grafana dashboard JSON invalid panel
+- checksum: d92fd2fb531323c329f3a4c9b1ecf6512bfcc006f8fac36aa83b2b3b4419df31
