@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19247
-- when: 2024-07-30T16:31:38Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 19248
+- when: 2024-07-30T16:48:03Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Optimize vector similarity search filters by org after incident review
-- checksum: 8b2ea96d3d7688ddbf280f66348ef8c5d20eb9150e95349a8e7896ecf14dea1c
+- kind: fix
+- message: Fix embedding batch size overflow behind feature flag
+- checksum: 6c936b887f2646e265cf06820efbe1e22e548d31946c0cb2644a620683572836
