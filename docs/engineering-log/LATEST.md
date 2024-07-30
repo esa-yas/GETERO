@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19254
-- when: 2024-07-30T19:53:35Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 19255
+- when: 2024-07-30T20:33:37Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Extract AI client gateway from API modules for multi-tenant path
-- checksum: e2ef65d32672ab86530d6fc8018aaf030a320b8740336563cab486b3420269d7
+- kind: feat
+- message: Add chroma vector service to compose stack across packages
+- checksum: 56577b4f6665c11fc73c4cb27385d086d4c7442146eb723abf253482f10e0aa1
