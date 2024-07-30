@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 19251 / 37897
+Progress: 19252 / 37897
 
-- `2024-07-29T20:22:16Z` — **Marcus Webb**: Publish analytics metric catalog for multi-tenant path
 - `2024-07-29T20:47:14Z` — **Diego Alvarez**: security: Add allowlist for outbound AI tool calls behind feature flag
 - `2024-07-29T21:00:45Z` — **Diego Alvarez**: feat: Add analytics dashboards and widgets schema
 - `2024-07-30T02:19:44Z` — **Diego Alvarez**: feat: Add analytics dashboards and widgets schema behind feature flag
@@ -44,3 +43,4 @@ Progress: 19251 / 37897
 - `2024-07-30T18:00:46Z` — **Sofia Park**: Add Prometheus metrics exposition across packages
 - `2024-07-30T18:03:20Z` — **Amira Hassan**: fix: Fix Grafana dashboard JSON invalid panel
 - `2024-07-30T18:06:18Z` — **Amira Hassan**: Fix embedding batch size overflow
+- `2024-07-30T19:35:57Z` — **Diego Alvarez**: Update ADR for vector database choice (#2252)
