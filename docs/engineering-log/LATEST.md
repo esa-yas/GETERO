@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19237
-- when: 2024-07-30T12:10:59Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 19238
+- when: 2024-07-30T12:20:12Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add workflow runner failure-path tests with better error codes
-- checksum: b870b2c94425431e6fc61f53061b7cf410be0ddf735d2fc5d28a97a0d65ef9bc
+- kind: fix
+- message: fix: Fix embedding batch size overflow
+- checksum: a93ad7e0aa2eafcfa62f5e9e239ceb9da9c3e34ce53d8f9340c4bc14f394ff93
