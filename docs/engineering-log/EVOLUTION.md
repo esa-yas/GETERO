@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 19219 / 37897
+Progress: 19220 / 37897
 
-- `2024-07-28T18:34:44Z` — **Marcus Webb**: fix: Fix Grafana dashboard JSON invalid panel
 - `2024-07-29T00:25:40Z` — **Marcus Webb**: Add analytics aggregation integration tests for multi-tenant path
 - `2024-07-29T03:44:05Z` — **Sofia Park**: Update CI to build AI docker image
 - `2024-07-29T04:01:58Z` — **Sofia Park**: Add custom saved report builder
@@ -44,3 +43,4 @@ Progress: 19219 / 37897
 - `2024-07-30T04:43:46Z` — **Diego Alvarez**: Introduce AI microservice FastAPI scaffold in API gateway
 - `2024-07-30T06:16:30Z` — **Diego Alvarez**: Fix k8s probe path mismatch for AI service with better error codes
 - `2024-07-30T06:59:13Z` — **Theo Martin**: Add workflow runner failure-path tests for multi-tenant path
+- `2024-07-30T07:10:01Z` — **Theo Martin**: refactor: Split analytics compute from presentation APIs in API gateway
