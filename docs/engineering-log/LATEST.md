@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19257
-- when: 2024-07-30T23:34:51Z
+- commit_index: 19258
+- when: 2024-07-31T00:35:18Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add custom saved report builder
-- checksum: 446bfdbdfec1358e0bd905563f139aded3f8840f168d90f35ecae35513050b48
+- kind: fix
+- message: Fix analytics timezone bucket edges behind feature flag
+- checksum: ea52b2b10fd8e02d6a867a6267bdab21c725f83d40488d85686bca576df98045
