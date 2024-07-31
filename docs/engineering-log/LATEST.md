@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19272
-- when: 2024-07-31T16:48:57Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 19273
+- when: 2024-07-31T17:09:22Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
 - kind: fix
-- message: Fix analytics timezone bucket edges
-- checksum: 7fb777cf51e5f0083bf5c539b3604cbfbc548d94620571654bc697262dab9f73
+- message: Fix k8s probe path mismatch for AI service
+- checksum: 7da69a44b4418a58eeebf5c4cc56cc0933c101452ce8d6f2b9c30b5a838897fc
