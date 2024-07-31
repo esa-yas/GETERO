@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19282
-- when: 2024-07-31T19:47:08Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 19283
+- when: 2024-07-31T19:54:32Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Tune Postgres work_mem for report queries in API gateway
-- checksum: de702ba2b1d484778e129a44ae329ab625f67be79f7e74bbcf33b76707ae60ff
+- kind: fix
+- message: fix: Fix Redis cache stampede on KPI endpoints across packages
+- checksum: 57b0103b58a97bd1a1d9790f14b21e4cf0c2e523931a3647d97df5eb4c61e87b
