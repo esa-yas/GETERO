@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19283
-- when: 2024-07-31T19:54:32Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 19284
+- when: 2024-07-31T20:02:57Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
 - kind: fix
-- message: fix: Fix Redis cache stampede on KPI endpoints across packages
-- checksum: 57b0103b58a97bd1a1d9790f14b21e4cf0c2e523931a3647d97df5eb4c61e87b
+- message: fix: Fix Grafana dashboard JSON invalid panel in API gateway
+- checksum: 8c5ad16ef28696c23049e87363029897c4ac435abcac3c86db7eab36afaba406
