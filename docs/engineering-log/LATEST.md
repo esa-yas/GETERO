@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19277
-- when: 2024-07-31T18:15:48Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 19278
+- when: 2024-07-31T18:42:04Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: security
-- message: security: Harden service-to-service mTLS documentation for multi-tenant path
-- checksum: 92d1294773b2c192f11d1a548bae30cf2a7ba41257f432b095221c67b3430570
+- kind: fix
+- message: fix: Fix Redis cache stampede on KPI endpoints for multi-tenant path
+- checksum: 33f49e25f16082555b5371738553b3d5363957fd3486a8ffaa4d14723825f53f
