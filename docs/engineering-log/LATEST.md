@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19260
-- when: 2024-07-31T04:11:47Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 19261
+- when: 2024-07-31T06:14:38Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix k8s probe path mismatch for AI service
-- checksum: 3aa019c70216a9d62cc6c4a9655c7f5c9995a055c78d8137ca021cecc3467ebf
+- kind: refactor
+- message: Refactor authentication service architecture behind feature flag
+- checksum: 10d475fd56cef4887ff7165ab35d83d4c8d73c3935c0e1ae24ef10d7cb7a9f29
