@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19270
-- when: 2024-07-31T15:27:29Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 19271
+- when: 2024-07-31T15:41:01Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
 - kind: fix
-- message: Fix RAG retriever empty corpus fallback
-- checksum: ed73572a5f9922ed5d35042613858c77279994e2083db32371d68207b17033cc
+- message: fix: Fix RAG retriever empty corpus fallback (#2271)
+- checksum: 6e5bac33cc608b9458145c2884b6dee5859406ee32c7cdc03ee7ad849c447746
