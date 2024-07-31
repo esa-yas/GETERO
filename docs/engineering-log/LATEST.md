@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19285
-- when: 2024-07-31T20:08:36Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 19286
+- when: 2024-07-31T20:44:10Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add company knowledge assistant chat API
-- checksum: f43fa38b7e797330926961034a1b32deb6744ad860429318e5691769892dd806
+- kind: refactor
+- message: refactor: Extract AI client gateway from API modules behind feature flag
+- checksum: f7c4a1a322fa4895cdf257cd12e2e03bf7ed419e275182a0a3645154ca89e17b
