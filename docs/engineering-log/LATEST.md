@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19261
-- when: 2024-07-31T06:14:38Z
+- commit_index: 19262
+- when: 2024-07-31T08:07:43Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: refactor
-- message: Refactor authentication service architecture behind feature flag
-- checksum: 10d475fd56cef4887ff7165ab35d83d4c8d73c3935c0e1ae24ef10d7cb7a9f29
+- kind: fix
+- message: Fix embedding batch size overflow across packages
+- checksum: f6959f646798a3f1ec5037c07014559688d8c49db56956afb1f1596db607b808
