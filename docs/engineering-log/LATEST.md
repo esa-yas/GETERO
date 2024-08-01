@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19302
-- when: 2024-08-01T10:42:47Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 19303
+- when: 2024-08-01T10:45:00Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix Grafana dashboard JSON invalid panel
-- checksum: ea1f790d7e08e5df73e987c92996f06ddf470197199e7b0af59bbafac85a2b4c
+- kind: chore
+- message: chore: Bump Next.js to patched security release
+- checksum: a2d1d2a4fdb149efd49dc83502bdf12e9150ae8b57e85e618e3e82bf7cdb6978
