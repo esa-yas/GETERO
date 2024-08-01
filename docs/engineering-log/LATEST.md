@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19290
-- when: 2024-07-31T22:38:51Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 19291
+- when: 2024-08-01T00:20:58Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: test
-- message: Expand e2e coverage for AI assistant UI
-- checksum: 674179da8ba8853b7c0e345d079a23d94236ead67a6001c8a1b25d1396e50163
+- kind: feat
+- message: feat: Add RAG document ingest pipeline
+- checksum: 0277c1b39dc70391b1b2ae5e3b386937d8e0941d1e3d91813b6e75480854e8f1
