@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19291
-- when: 2024-08-01T00:20:58Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 19292
+- when: 2024-08-01T01:20:42Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add RAG document ingest pipeline
-- checksum: 0277c1b39dc70391b1b2ae5e3b386937d8e0941d1e3d91813b6e75480854e8f1
+- message: feat: Add LangGraph assistant state machine
+- checksum: 977ad4a2502eb3f84781514f9a0753db9b30a552470b6bd696c50f6b7134183d
