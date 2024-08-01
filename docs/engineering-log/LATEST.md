@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19315
-- when: 2024-08-01T16:04:49Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 19316
+- when: 2024-08-01T16:52:42Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: perf
-- message: Reduce AI cold-start with model warm pool notes (#2315)
-- checksum: c0b41b49390968f0b0bfcf20b9752dbdf39bdb25e85a75f6d1053579bf0f4a12
+- kind: chore
+- message: Bump Next.js to patched security release (#2316)
+- checksum: 9fe98d8aa42b09d1cf34217765a25f50b6daefae80ff659893ed45a874fb96f7
