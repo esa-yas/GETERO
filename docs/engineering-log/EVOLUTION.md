@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 19305 / 37897
+Progress: 19306 / 37897
 
-- `2024-07-31T10:56:25Z` — **Priya Nair**: security: Enforce SSO session policy scaffolding after incident review
 - `2024-07-31T11:04:05Z` — **Theo Martin**: Introduce AI microservice FastAPI scaffold (#2267)
 - `2024-07-31T13:54:50Z` — **Theo Martin**: Add natural language analytics query agent
 - `2024-07-31T13:58:15Z` — **Jonah Blake**: Add revenue analytics aggregation jobs behind feature flag
@@ -44,3 +43,4 @@ Progress: 19305 / 37897
 - `2024-08-01T10:45:00Z` — **Elena Rossi**: chore: Bump Next.js to patched security release
 - `2024-08-01T10:59:56Z` — **Elena Rossi**: Fix k8s probe path mismatch for AI service
 - `2024-08-01T11:13:16Z` — **Elena Rossi**: docs: Add runbook for RAG reindex operations
+- `2024-08-01T12:21:08Z` — **Elena Rossi**: Document AI microservice threat model in API gateway

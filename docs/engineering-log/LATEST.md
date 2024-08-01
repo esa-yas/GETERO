@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19305
-- when: 2024-08-01T11:13:16Z
+- commit_index: 19306
+- when: 2024-08-01T12:21:08Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
 - kind: docs
-- message: docs: Add runbook for RAG reindex operations
-- checksum: 99e4fb241116cab659334462f5eba5bc689467023f6a0e796be915a360bfb366
+- message: Document AI microservice threat model in API gateway
+- checksum: f809f42b447dd3f3ffa65d1356e4bacf9e67e873f0ee3f509643be9ecaf8fc6c
