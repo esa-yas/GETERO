@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19299
-- when: 2024-08-01T10:14:21Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 19300
+- when: 2024-08-01T10:15:39Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: test
-- message: Add workflow runner failure-path tests across packages
-- checksum: 225d01959de420366f1ec574449b1691914d811dec023b304d5aa451abddec3f
+- kind: chore
+- message: Pin Python dependency hashes in lockfile notes after incident review
+- checksum: d23988067e448016f89278767c926a31e9861a944f903dd6093c7b365e41c374
