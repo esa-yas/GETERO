@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19296
-- when: 2024-08-01T09:40:27Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 19297
+- when: 2024-08-01T09:42:42Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: feat
-- message: Add read-replica routing guidance in docs
-- checksum: 6c0bf0fd5fe5a036a87f9649c76f9a3018ac99bba43e745ae3a538489effee29
+- kind: fix
+- message: fix: Fix analytics timezone bucket edges
+- checksum: 82394b6f1806c3426efee00537db3e90884d9f9b7be8a58cce751863ea66cda0
