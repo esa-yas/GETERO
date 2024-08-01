@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19303
-- when: 2024-08-01T10:45:00Z
+- commit_index: 19304
+- when: 2024-08-01T10:59:56Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Bump Next.js to patched security release
-- checksum: a2d1d2a4fdb149efd49dc83502bdf12e9150ae8b57e85e618e3e82bf7cdb6978
+- kind: fix
+- message: Fix k8s probe path mismatch for AI service
+- checksum: 96b254acbe33a0b887818e09622805a0a724dbf569e048795e401a8697b342da
