@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19309
-- when: 2024-08-01T13:48:06Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 19310
+- when: 2024-08-01T14:06:32Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: feat
-- message: Add revenue analytics aggregation jobs for multi-tenant path
-- checksum: d35f599b8ec6fa5c476730ca3ee2204c7ebf7cfc0093390355fa85fb3a88d50c
+- kind: refactor
+- message: Split analytics compute from presentation APIs across packages
+- checksum: 07601ae0057fa66e0308ed830f05cd01be0c6eb8e3cf0ad2c5bca45d03dc37c5
