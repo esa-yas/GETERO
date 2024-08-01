@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19314
-- when: 2024-08-01T15:05:36Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 19315
+- when: 2024-08-01T16:04:49Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add project analytics burndown endpoints with better error codes
-- checksum: a09e104bc24c2765c2a3f796b05d0833af5fd82a2866d5c50cd448a33c1a9ee4
+- kind: perf
+- message: Reduce AI cold-start with model warm pool notes (#2315)
+- checksum: c0b41b49390968f0b0bfcf20b9752dbdf39bdb25e85a75f6d1053579bf0f4a12
