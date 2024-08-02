@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19331
-- when: 2024-08-02T10:37:48Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 19332
+- when: 2024-08-02T11:14:12Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add read-replica routing guidance in docs
-- checksum: bf97a54e0348252922c2359e8c059ca9b4c5feef0092881fdbe69175a2b46268
+- kind: fix
+- message: Fix Redis cache stampede on KPI endpoints with better error codes
+- checksum: f62cd943c462ac3139451a9f2735c2a5eece303fb7362ad1d1fbbe8b51b8d72f
