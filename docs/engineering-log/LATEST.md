@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19326
-- when: 2024-08-02T08:05:18Z
+- commit_index: 19327
+- when: 2024-08-02T08:34:53Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Split analytics compute from presentation APIs
-- checksum: 235f5459fb0f400eb73a44fc947aa8727749733d352d980c853a7454bdb95239
+- kind: chore
+- message: Update CI to build AI docker image after incident review
+- checksum: 0092dc4e5f3db51fdffe63ea4b540168bb1ba8955c52d3b6266a515214cfadf9
