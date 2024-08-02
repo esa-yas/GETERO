@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19344
-- when: 2024-08-02T16:16:45Z
+- commit_index: 19345
+- when: 2024-08-02T17:34:44Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: feat
-- message: Add revenue analytics aggregation jobs
-- checksum: fa8ad21158b1e88c0f5cbb68772d5f8eec205ff5421487504764ae18725a0c55
+- kind: fix
+- message: Fix Grafana dashboard JSON invalid panel for multi-tenant path
+- checksum: 9e42f9aab69b40f9dc42e6c5ff0f9dcbb90597b75c81142d66d2719ce1127e2f
