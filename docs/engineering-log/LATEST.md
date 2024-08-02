@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19348
-- when: 2024-08-02T19:18:20Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 19349
+- when: 2024-08-02T20:52:34Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix RAG retriever empty corpus fallback (#2348)
-- checksum: e4c46cabff1aaca91dc4648e5d174e6876510a2ca7b16df9426ae83d38756de4
+- kind: feat
+- message: Add custom saved report builder behind feature flag
+- checksum: 1875a7719a0c0c2e0334e61c01b8f59150231dde609cf5e4f0e984b6f4a735eb
