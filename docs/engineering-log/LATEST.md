@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19338
-- when: 2024-08-02T13:26:42Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 19339
+- when: 2024-08-02T13:52:38Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix RAG retriever empty corpus fallback
-- checksum: 4734d15984ca1d2a1c76432a7a5698c03377ac4246cd88e53b5f944638181cc4
+- kind: perf
+- message: Tune Postgres work_mem for report queries with better error codes
+- checksum: e7062133ef7822d1a572ff8cca43e459a1d93cec4ae1acaa0fd4736d5c654351
