@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19325
-- when: 2024-08-02T07:52:12Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 19326
+- when: 2024-08-02T08:05:18Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: perf
-- message: Optimize vector similarity search filters by org in API gateway
-- checksum: ce43f024acf9e0f3d9a9b3c90d12e11e75fdfb178cd5de8077e84118c5367d19
+- kind: refactor
+- message: refactor: Split analytics compute from presentation APIs
+- checksum: 235f5459fb0f400eb73a44fc947aa8727749733d352d980c853a7454bdb95239
