@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19347
-- when: 2024-08-02T19:18:10Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 19348
+- when: 2024-08-02T19:18:20Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: test
-- message: Add workflow runner failure-path tests behind feature flag
-- checksum: 5c5f707b602dbaa090123bbaa3b4b713191b2a4c0e27c3f6e70b9e12a5fc64c1
+- kind: fix
+- message: Fix RAG retriever empty corpus fallback (#2348)
+- checksum: e4c46cabff1aaca91dc4648e5d174e6876510a2ca7b16df9426ae83d38756de4
