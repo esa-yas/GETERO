@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 19335 / 37897
+Progress: 19336 / 37897
 
-- `2024-08-01T09:40:27Z` — **Noah Okonkwo**: Add read-replica routing guidance in docs
 - `2024-08-01T09:42:42Z` — **Marcus Webb**: fix: Fix analytics timezone bucket edges
 - `2024-08-01T09:50:31Z` — **Kai Nakamura**: test: Add AI health and rag unit tests with better error codes
 - `2024-08-01T10:14:21Z` — **Kai Nakamura**: Add workflow runner failure-path tests across packages
@@ -44,3 +43,4 @@ Progress: 19335 / 37897
 - `2024-08-02T11:54:44Z` — **Jonah Blake**: Simplify vector metadata schema mapping with better error codes
 - `2024-08-02T12:10:57Z` — **Sofia Park**: Fix AI JWT forwarding tenant claim behind feature flag
 - `2024-08-02T12:33:17Z` — **Ava Chen**: Add Prometheus metrics exposition in API gateway
+- `2024-08-02T12:43:46Z` — **Diego Alvarez**: Fix k8s probe path mismatch for AI service in API gateway

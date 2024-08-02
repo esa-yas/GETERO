@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19335
-- when: 2024-08-02T12:33:17Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 19336
+- when: 2024-08-02T12:43:46Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: feat
-- message: Add Prometheus metrics exposition in API gateway
-- checksum: e35f2996230bbb47426f1f9c9192d7b1e52dbbc82419c2227dd4a90c029cab4c
+- kind: fix
+- message: Fix k8s probe path mismatch for AI service in API gateway
+- checksum: 7bb38ee6673df1207d5e3fdfff5e37bb415fcf55e3b4f70bcf64bc1fe8349fdc
