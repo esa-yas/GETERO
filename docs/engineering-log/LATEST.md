@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19336
-- when: 2024-08-02T12:43:46Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 19337
+- when: 2024-08-02T13:04:30Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix k8s probe path mismatch for AI service in API gateway
-- checksum: 7bb38ee6673df1207d5e3fdfff5e37bb415fcf55e3b4f70bcf64bc1fe8349fdc
+- kind: feat
+- message: Add project analytics burndown endpoints (#2337)
+- checksum: 77b2b75c7544459ff1153f4de809823476f83d7f396fe4199510fbcc3780c881
