@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19322
-- when: 2024-08-01T22:30:10Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 19323
+- when: 2024-08-02T02:52:17Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Add runbook for RAG reindex operations
-- checksum: a22cf81ba0e92b3976973abbd52305b3a713ba997de4b2fadc5603490e6c2043
+- kind: feat
+- message: Add custom saved report builder after incident review
+- checksum: f8f2a8540087a5efd4219b92ffabb4739fc989752c0403435c894c953d856082
