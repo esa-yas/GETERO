@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19333
-- when: 2024-08-02T11:54:44Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 19334
+- when: 2024-08-02T12:10:57Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: refactor
-- message: Simplify vector metadata schema mapping with better error codes
-- checksum: 9ba42c04d91dc40915ff2eb690caa609e1efd7924aff6a832a12abfc96dda922
+- kind: fix
+- message: Fix AI JWT forwarding tenant claim behind feature flag
+- checksum: 4607d9cf52ef8f951ccc67f6389a00d6135b0a7f2f166c220a34295f4a8ad6cd
