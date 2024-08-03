@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19360
-- when: 2024-08-03T12:07:15Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 19361
+- when: 2024-08-03T13:28:58Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: refactor
-- message: Simplify vector metadata schema mapping behind feature flag
-- checksum: 8e13b8173c7481d49576a90430e84892629d015e8221b88a8fd89d9c6fc64a51
+- kind: feat
+- message: feat: Add Kubernetes deployment manifests
+- checksum: 8523340138f55f00d5ad94012936bf1f4b6b9ace813b4fa252501ae9a250dd6b
