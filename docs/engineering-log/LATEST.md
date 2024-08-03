@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19357
-- when: 2024-08-03T09:39:17Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 19358
+- when: 2024-08-03T10:16:19Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add analytics aggregation integration tests with better error codes
-- checksum: 2a035dc77885d2017c692582c227ac17b0c8fcd339c53b8a0df22f07d63c586f
+- kind: fix
+- message: Fix workflow run stuck in running state
+- checksum: b8dbd08782433ab960a79763c3781240886fc96b962deedbb50d165eebfb8a8a
