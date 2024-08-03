@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19358
-- when: 2024-08-03T10:16:19Z
+- commit_index: 19359
+- when: 2024-08-03T10:17:44Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix workflow run stuck in running state
-- checksum: b8dbd08782433ab960a79763c3781240886fc96b962deedbb50d165eebfb8a8a
+- kind: feat
+- message: Add vector store abstraction for knowledge docs
+- checksum: 295a3475c851646a897f35180cf0c57c67a8f8c3644705a31eb38220ec27b97c
