@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19354
-- when: 2024-08-03T07:25:35Z
+- commit_index: 19355
+- when: 2024-08-03T08:17:32Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Simplify vector metadata schema mapping (#2354)
-- checksum: b1d1971a5a708e6f3c73bcfaafbd457d4fc047962181db0ad5d0b4cdf7369f4f
+- kind: feat
+- message: Add analytics dashboards and widgets schema with better error codes
+- checksum: e1602fec743065251d5ea91f0e396081125dc029a571875c55af52756cc82039
