@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19363
-- when: 2024-08-03T13:59:43Z
+- commit_index: 19364
+- when: 2024-08-03T14:31:43Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: test
-- message: Add analytics aggregation integration tests
-- checksum: 2b3b07e7a9163e30a72e88f9bbc5cda185ec326a091637e32b84ce7eadb8fd90
+- kind: chore
+- message: Update CI to build AI docker image
+- checksum: 4197322187d04dab0304b7f9da9d8bfa3119db1a44f7061c263b52dcc695f8de
