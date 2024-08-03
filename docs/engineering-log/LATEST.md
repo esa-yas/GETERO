@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19365
-- when: 2024-08-03T14:35:02Z
+- commit_index: 19366
+- when: 2024-08-03T15:35:55Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Publish analytics metric catalog behind feature flag
-- checksum: e9e43a0f671179a7456612b5fef493530df39adbe0fefc0e55488dc119e6bbf1
+- kind: feat
+- message: feat: Add vector store abstraction for knowledge docs in API gateway
+- checksum: a32d2a91241979027447adb0bfc1c1bf90001be14b43446dc1f0ccd16e3f31a7
