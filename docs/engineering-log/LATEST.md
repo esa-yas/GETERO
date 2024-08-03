@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19364
-- when: 2024-08-03T14:31:43Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 19365
+- when: 2024-08-03T14:35:02Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: chore
-- message: Update CI to build AI docker image
-- checksum: 4197322187d04dab0304b7f9da9d8bfa3119db1a44f7061c263b52dcc695f8de
+- kind: docs
+- message: docs: Publish analytics metric catalog behind feature flag
+- checksum: e9e43a0f671179a7456612b5fef493530df39adbe0fefc0e55488dc119e6bbf1
