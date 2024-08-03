@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19353
-- when: 2024-08-03T07:18:46Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 19354
+- when: 2024-08-03T07:25:35Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix k8s probe path mismatch for AI service
-- checksum: 6177241dc01254275904c7413588c27012b9007235b7dcaa054dede48fd86fd0
+- kind: refactor
+- message: refactor: Simplify vector metadata schema mapping (#2354)
+- checksum: b1d1971a5a708e6f3c73bcfaafbd457d4fc047962181db0ad5d0b4cdf7369f4f
