@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19355
-- when: 2024-08-03T08:17:32Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 19356
+- when: 2024-08-03T08:40:42Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: feat
-- message: Add analytics dashboards and widgets schema with better error codes
-- checksum: e1602fec743065251d5ea91f0e396081125dc029a571875c55af52756cc82039
+- kind: fix
+- message: fix: Fix AI JWT forwarding tenant claim
+- checksum: ad154d9d4f4d50802c43369301ef5ce66815e2a8955c67ed1101cb372ad206dd
