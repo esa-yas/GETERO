@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19372
-- when: 2024-08-04T04:36:58Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 19373
+- when: 2024-08-04T08:44:32Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Document Kubernetes capacity planning for multi-tenant path
-- checksum: 152c24c61b116dd78bc024ea59fa45786d98fca48ce40f0ae4215a373e8fad99
+- kind: feat
+- message: feat: Add read-replica routing guidance in docs
+- checksum: f6b9aef268a3cd24cdbf906de9621f2eee5d9e846cc7204b233d14ad4b96673e
