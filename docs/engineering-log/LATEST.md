@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19377
-- when: 2024-08-04T16:20:25Z
+- commit_index: 19378
+- when: 2024-08-04T20:35:24Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: security
-- message: security: Harden service-to-service mTLS documentation
-- checksum: 185dc07ff0e0544887b60e047d767510200fe42335108fd60215acffd9f37c5d
+- kind: feat
+- message: feat: Add Kubernetes deployment manifests (#2378)
+- checksum: 63ff984daec2f543c26ea1b308ebe1ed75fe49f149df358abfc71d103271d21c
