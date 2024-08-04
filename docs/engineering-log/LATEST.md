@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19374
-- when: 2024-08-04T09:57:56Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 19375
+- when: 2024-08-04T14:04:52Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add employee analytics retention metrics with better error codes
-- checksum: bacfa4038829621e7daafbe6060c0795da7b049b0ad32f98aaa4f4308c5048df
+- kind: docs
+- message: Document AI microservice threat model with better error codes
+- checksum: f3ea9f32bf28cc7a562f93f56d360ef449f6e8cf8b806390af431080d50d7b4a
