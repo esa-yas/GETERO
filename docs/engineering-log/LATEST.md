@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19376
-- when: 2024-08-04T15:22:06Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 19377
+- when: 2024-08-04T16:20:25Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add analytics dashboards and widgets schema behind feature flag
-- checksum: 5072e97b76e2474c7249ce41db0fd0121ea9ffaa18e1e441b06198c4f2a29505
+- kind: security
+- message: security: Harden service-to-service mTLS documentation
+- checksum: 185dc07ff0e0544887b60e047d767510200fe42335108fd60215acffd9f37c5d
