@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19373
-- when: 2024-08-04T08:44:32Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 19374
+- when: 2024-08-04T09:57:56Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add read-replica routing guidance in docs
-- checksum: f6b9aef268a3cd24cdbf906de9621f2eee5d9e846cc7204b233d14ad4b96673e
+- message: feat: Add employee analytics retention metrics with better error codes
+- checksum: bacfa4038829621e7daafbe6060c0795da7b049b0ad32f98aaa4f4308c5048df
