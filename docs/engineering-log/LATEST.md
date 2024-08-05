@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19405
-- when: 2024-08-05T20:06:25Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 19406
+- when: 2024-08-05T20:27:56Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
 - kind: perf
-- message: Cache embedding results for duplicate chunks
-- checksum: 92c89dbf735f06d86ccbf046c6a6316070bfa53128945ef55026c9a59e9f2e2e
+- message: perf: Tune Postgres work_mem for report queries in API gateway
+- checksum: 2ec154f1bbed9bd4a9cd00271173a3f4b6468aba36bc3079b7d699bd3a34807b
