@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19387
-- when: 2024-08-05T12:11:41Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 19388
+- when: 2024-08-05T12:30:27Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: docs
-- message: Publish analytics metric catalog
-- checksum: 7aaaadc2ac279c25784f583293abfc56943a53d255a0390f802903cdbabaaa24
+- kind: fix
+- message: fix: Fix AI JWT forwarding tenant claim with better error codes
+- checksum: c7790a7f30fef5d737a4a8739bfbc8907d92279e0b6f2ecc5a010efc736239ab
