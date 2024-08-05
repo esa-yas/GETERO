@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19381
-- when: 2024-08-05T07:56:46Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 19382
+- when: 2024-08-05T08:01:12Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix Grafana dashboard JSON invalid panel for multi-tenant path
-- checksum: 696576548cfbc4dc91f450599457bc095a5c32eaa36878c1250590b9da6c5819
+- kind: refactor
+- message: Extract AI client gateway from API modules (#2382)
+- checksum: 21b5939f3726fbf25d7ab8213c78acef01f83630e3d93ce76a16db8a4c905fb1
