@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19384
-- when: 2024-08-05T09:17:10Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 19385
+- when: 2024-08-05T11:39:38Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Align compose healthchecks across services
-- checksum: b7d989bac24ef117f88a4c3dfaace14c4d91d4f1ce08f71ae2d423560c5027d6
+- kind: feat
+- message: feat: Add read-replica routing guidance in docs
+- checksum: 57ccf6b412120373b1979788a0388551bb742639f032f367e1689c97d630037e
