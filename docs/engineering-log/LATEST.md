@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19379
-- when: 2024-08-05T07:10:24Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 19380
+- when: 2024-08-05T07:53:03Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: security
-- message: security: Add allowlist for outbound AI tool calls
-- checksum: eb2171b222f13aa4a449af2738d9724f3f044b146aafa7dea5694bdf2517790e
+- kind: feat
+- message: feat: Add distributed tracing hooks
+- checksum: 2e4382d170527a05e9fcac5cb431fe92c72bbdb2e25a57ca22552e2bed739f87
