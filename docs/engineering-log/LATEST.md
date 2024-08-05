@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19404
-- when: 2024-08-05T19:43:34Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 19405
+- when: 2024-08-05T20:06:25Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix embedding batch size overflow across packages
-- checksum: a3a266f18de64f61d93819d421db8f384bfa923f0cbea27db59deb02ecf21df1
+- kind: perf
+- message: Cache embedding results for duplicate chunks
+- checksum: 92c89dbf735f06d86ccbf046c6a6316070bfa53128945ef55026c9a59e9f2e2e
