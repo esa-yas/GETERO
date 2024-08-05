@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19408
-- when: 2024-08-05T20:51:09Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 19409
+- when: 2024-08-05T20:59:19Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Split analytics compute from presentation APIs
-- checksum: 9a670d149dc415abe0e70b295f64293f789dab316e19652b8e52b70c88e934b9
+- kind: fix
+- message: Fix embedding batch size overflow across packages
+- checksum: 7bdd7ea4b20562166b781749c95a5ee5ec76957066ae8b66c38a89136f042147
