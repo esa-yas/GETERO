@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19406
-- when: 2024-08-05T20:27:56Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 19407
+- when: 2024-08-05T20:33:23Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Tune Postgres work_mem for report queries in API gateway
-- checksum: 2ec154f1bbed9bd4a9cd00271173a3f4b6468aba36bc3079b7d699bd3a34807b
+- kind: fix
+- message: fix: Fix RAG retriever empty corpus fallback in API gateway
+- checksum: 4749da2ae7001e4962c6b90c175ba9fc7873215d8a941cdf77a286da700c95b2
