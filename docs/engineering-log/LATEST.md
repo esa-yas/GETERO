@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19386
-- when: 2024-08-05T12:06:46Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 19387
+- when: 2024-08-05T12:11:41Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: security
-- message: Isolate vector namespaces per organization in API gateway
-- checksum: eacbf63c49f85bb1b36cb56e577f4365e01eb4e0374c113f7387565085081f51
+- kind: docs
+- message: Publish analytics metric catalog
+- checksum: 7aaaadc2ac279c25784f583293abfc56943a53d255a0390f802903cdbabaaa24
