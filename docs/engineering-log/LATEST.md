@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19424
-- when: 2024-08-06T12:46:11Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 19425
+- when: 2024-08-06T13:27:08Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix workflow run stuck in running state in API gateway
-- checksum: 613a651d4ae81d47c7220b28d078b98b93d83e1dfe5fd87d16b2565c97d0c736
+- kind: perf
+- message: perf: Reduce AI cold-start with model warm pool notes
+- checksum: 69564e09b56f4aefe3e683584646ed0b004c751fad13e68183b7137f1eda9eca
