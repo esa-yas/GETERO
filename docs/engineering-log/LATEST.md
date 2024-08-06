@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19436
-- when: 2024-08-06T18:15:34Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 19437
+- when: 2024-08-06T18:22:34Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Tune Postgres work_mem for report queries for multi-tenant path
-- checksum: 79769dfec20951b923b29308ee99394013d1c3ef91941be095f523ed64338fb5
+- kind: test
+- message: Add load test fixtures for KPI endpoints
+- checksum: 75cd7b036c834cda0346ba96b38aabe059867565bda26dbd48491ed46937bd08
