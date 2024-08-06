@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19432
-- when: 2024-08-06T15:22:17Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 19433
+- when: 2024-08-06T15:30:10Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: feat
-- message: Add vector store abstraction for knowledge docs in API gateway
-- checksum: 8c6847d2382d3c68848e14096ef5494af9af97510c3b7b62f0e78b79ce9bd63a
+- kind: chore
+- message: Update CI to build AI docker image
+- checksum: 60d6979f96e54dc6e3e0912eacd01e31468aa10724af3f4916bfe525e46fd7c1
