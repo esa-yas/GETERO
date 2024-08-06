@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19440
-- when: 2024-08-06T19:28:25Z
+- commit_index: 19441
+- when: 2024-08-06T20:28:52Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix workflow run stuck in running state (#2440)
-- checksum: c2735e3ff4ee1ce004ab7c6e09e4a5458a5e0313c7319db94edb1978d58404ae
+- kind: feat
+- message: feat: Add revenue analytics aggregation jobs
+- checksum: 1bd017e1c88a8ed5be88d1e2b124ab0b2db6e4d52fb080ec7b7d27bd6f1d0a7a
