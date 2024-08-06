@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19411
-- when: 2024-08-05T22:32:49Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 19412
+- when: 2024-08-06T00:30:05Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Introduce AI microservice FastAPI scaffold across packages
-- checksum: a8aab7443e2e13e123111f9cce31d7dd3c4ded8b793f76e7d6fe20675eb8d754
+- message: feat: Add meeting summary generation workflow behind feature flag
+- checksum: 65de4bb49b09399c7bd1d23629385597d460b66453a3a0917ea1f0955ae4b30c
