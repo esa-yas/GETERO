@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19426
-- when: 2024-08-06T13:51:11Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 19427
+- when: 2024-08-06T13:55:10Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Simplify vector metadata schema mapping
-- checksum: 3d93ada1b5ec2041576d5475b9449ed2104fafb1f40523350dc5f61b5e3846d3
+- kind: docs
+- message: Add runbook for RAG reindex operations across packages
+- checksum: ff1eef53121e26cd0f9a0d5a33836185315cfedec902cf555e3c58123cf59b63
