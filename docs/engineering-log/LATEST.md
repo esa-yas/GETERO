@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19418
-- when: 2024-08-06T07:39:44Z
+- commit_index: 19419
+- when: 2024-08-06T08:17:46Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Reduce AI cold-start with model warm pool notes
-- checksum: 4e6ebaec9c433406487b4331d099fb62e3b4056b75eb448fcff4fa1cfffb3b4e
+- kind: security
+- message: Harden service-to-service mTLS documentation
+- checksum: d38c0c7b73bb209c58a09113488c70fd11dbf65b09c05f49037c3ee782ce68cf
