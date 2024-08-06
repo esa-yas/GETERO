@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19430
-- when: 2024-08-06T14:23:03Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 19431
+- when: 2024-08-06T14:58:16Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
 - kind: security
-- message: Harden service-to-service mTLS documentation
-- checksum: c936c324782f37bc33d1f44c47d6fb2fd7fbe888366897c6f769b4b230c4c85f
+- message: Enforce SSO session policy scaffolding behind feature flag
+- checksum: 97f2901377cec3575256bc2d4e4141ad29cee8c15d63502c10ac01a9bc1e0eb2
