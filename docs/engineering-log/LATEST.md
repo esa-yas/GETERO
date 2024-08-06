@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19433
-- when: 2024-08-06T15:30:10Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 19434
+- when: 2024-08-06T17:49:45Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: chore
-- message: Update CI to build AI docker image
-- checksum: 60d6979f96e54dc6e3e0912eacd01e31468aa10724af3f4916bfe525e46fd7c1
+- kind: test
+- message: test: Add workflow runner failure-path tests (#2434)
+- checksum: b059f311eabeaacc8a7eb33d4db82fbbf8e60bcdcd9ba9172377d0afed12b326
