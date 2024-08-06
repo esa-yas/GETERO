@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19427
-- when: 2024-08-06T13:55:10Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 19428
+- when: 2024-08-06T14:08:07Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: docs
-- message: Add runbook for RAG reindex operations across packages
-- checksum: ff1eef53121e26cd0f9a0d5a33836185315cfedec902cf555e3c58123cf59b63
+- kind: chore
+- message: chore: Align compose healthchecks across services
+- checksum: f5550aaab3fc15d25d355fd99a2b3af82176fd2272c0e1166b11b954de372e58
