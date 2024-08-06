@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19421
-- when: 2024-08-06T10:13:58Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 19422
+- when: 2024-08-06T10:21:31Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
 - kind: feat
-- message: Add AI-generated executive report endpoint in API gateway
-- checksum: a25a69ef354435a6a9b1e9c255c28fde882542980838881d1a6943ddc7b7f080
+- message: Add AI-generated executive report endpoint behind feature flag
+- checksum: 95f1ed82ebe86a598d53f5b4f88099a4447ec5f2cbf0d7af25eaa6b6c96ef6e4
