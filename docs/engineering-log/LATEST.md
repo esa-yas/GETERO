@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19437
-- when: 2024-08-06T18:22:34Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 19438
+- when: 2024-08-06T18:27:09Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: test
-- message: Add load test fixtures for KPI endpoints
-- checksum: 75cd7b036c834cda0346ba96b38aabe059867565bda26dbd48491ed46937bd08
+- kind: perf
+- message: Tune Postgres work_mem for report queries
+- checksum: ae108633bf16faad1b8f732592bd007260dc67747fe329057f13d50735af433b
