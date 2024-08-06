@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19417
-- when: 2024-08-06T05:52:32Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 19418
+- when: 2024-08-06T07:39:44Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add natural language analytics query agent with better error codes
-- checksum: 4471968d0856bf19d521df197762186dc925aed51085d791949ee62a0c5115ef
+- kind: perf
+- message: perf: Reduce AI cold-start with model warm pool notes
+- checksum: 4e6ebaec9c433406487b4331d099fb62e3b4056b75eb448fcff4fa1cfffb3b4e
