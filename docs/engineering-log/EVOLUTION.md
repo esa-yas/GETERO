@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 19435 / 37897
+Progress: 19436 / 37897
 
-- `2024-08-05T16:31:13Z` — **Priya Nair**: Cache embedding results for duplicate chunks behind feature flag
 - `2024-08-05T16:40:43Z` — **Riley Brooks**: Document AI microservice threat model (#2397)
 - `2024-08-05T16:50:06Z` — **Kai Nakamura**: Add AI health and rag unit tests
 - `2024-08-05T17:10:37Z` — **Priya Nair**: Fix analytics timezone bucket edges
@@ -44,3 +43,4 @@ Progress: 19435 / 37897
 - `2024-08-06T15:30:10Z` — **Diego Alvarez**: Update CI to build AI docker image
 - `2024-08-06T17:49:45Z` — **Leo Petrov**: test: Add workflow runner failure-path tests (#2434)
 - `2024-08-06T18:04:42Z` — **Priya Nair**: chore: Update CI to build AI docker image
+- `2024-08-06T18:15:34Z` — **Diego Alvarez**: perf: Tune Postgres work_mem for report queries for multi-tenant path

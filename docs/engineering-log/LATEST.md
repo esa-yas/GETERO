@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19435
-- when: 2024-08-06T18:04:42Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 19436
+- when: 2024-08-06T18:15:34Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Update CI to build AI docker image
-- checksum: 471e5b2a18f47e31c1d67a0b2aaf2034306c7c00d1525b5949f25039f0e73e3e
+- kind: perf
+- message: perf: Tune Postgres work_mem for report queries for multi-tenant path
+- checksum: 79769dfec20951b923b29308ee99394013d1c3ef91941be095f523ed64338fb5
