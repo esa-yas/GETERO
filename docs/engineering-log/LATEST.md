@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19475
-- when: 2024-08-07T19:21:00Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 19476
+- when: 2024-08-07T19:51:41Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: test
-- message: test: Expand e2e coverage for AI assistant UI
-- checksum: c0520d3c101dc929c80041dc476e74d5ed738929be8d50e28fd77bdec6cfb51f
+- kind: chore
+- message: chore: Update CI to build AI docker image
+- checksum: 28c24cfa5ca72372da32531360e6dda01fb0b7f6147b9eed4784b264fad9dd60
