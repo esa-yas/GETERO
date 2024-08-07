@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19479
-- when: 2024-08-07T20:38:07Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 19480
+- when: 2024-08-07T20:39:46Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Cache embedding results for duplicate chunks
-- checksum: 956624b5cc123262dc264a104c3838a96995e8480127ff4ae14bfcdbd6aaf777
+- kind: fix
+- message: fix: Fix Grafana dashboard JSON invalid panel with better error codes
+- checksum: e9b898fe0e037c1c53ddb7e970fad654227b1332f210371952498ffbfbc09151
