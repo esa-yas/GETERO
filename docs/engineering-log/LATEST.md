@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19464
-- when: 2024-08-07T14:05:57Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 19465
+- when: 2024-08-07T14:36:31Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: feat
-- message: Add natural language analytics query agent (#2464)
-- checksum: 470c230a07b4d6b1211d539325e42c4cb65e4ee8477a8dba122030291af5bda0
+- kind: fix
+- message: fix: Fix workflow run stuck in running state behind feature flag
+- checksum: b054086cde7b1f5b158f8c02ac805d24101ce6aae227ee1c3354bc2f3ee664a5
