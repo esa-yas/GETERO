@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19477
-- when: 2024-08-07T20:12:18Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 19478
+- when: 2024-08-07T20:26:37Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: security
-- message: security: Harden service-to-service mTLS documentation
-- checksum: 52a4a25425bf8a2bc957917c790848203bb89dd1a2f99a88abe649c526d6890c
+- kind: perf
+- message: perf: Optimize vector similarity search filters by org
+- checksum: 21dff911352dafd82077ecfe847261a6d9f4355dfaf372368ea333bf8eee50b0
