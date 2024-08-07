@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19444
-- when: 2024-08-07T01:01:54Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 19445
+- when: 2024-08-07T01:42:35Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add analytics aggregation integration tests behind feature flag
-- checksum: 897bc7db6b9a512bbb2e3a5ffb941609af177a2167eab17c42365ec9aae22226
+- kind: fix
+- message: Fix Grafana dashboard JSON invalid panel
+- checksum: 5d4658724e18c544dba011af019a617f2b4a25420d2c79b3685c5883c6874bba
