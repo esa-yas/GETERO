@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19459
-- when: 2024-08-07T11:47:32Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 19460
+- when: 2024-08-07T12:08:49Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: chore
-- message: Update CI to build AI docker image
-- checksum: e25d6985ef10e9ce8b4f2f3b96c15295c5fb2f7174c3f4eccda7ec84621c1504
+- kind: test
+- message: Add analytics aggregation integration tests
+- checksum: b362c40237e7f56de2c0b8d12669272bc7d6fd18fcb5c62cf2f013aa7df2e6df
