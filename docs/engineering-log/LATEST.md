@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19467
-- when: 2024-08-07T15:47:15Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 19468
+- when: 2024-08-07T16:29:21Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add workflow runner failure-path tests in API gateway
-- checksum: a4d2533a4b7fd137a29c25ade1ec7345ae7758333e74f0285d84bb7aa820bc66
+- kind: fix
+- message: fix: Fix Redis cache stampede on KPI endpoints in API gateway
+- checksum: 16d37ab2c7b02b935425b8287bda75fe5c4479ce1f70e6d3fdc52913ef305363
