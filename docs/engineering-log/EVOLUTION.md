@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 19448 / 37897
+Progress: 19449 / 37897
 
-- `2024-08-05T20:59:19Z` — **Grace Osei**: Fix embedding batch size overflow across packages
 - `2024-08-05T21:08:08Z` — **Marcus Webb**: refactor: Split analytics compute from presentation APIs
 - `2024-08-05T22:32:49Z` — **Marcus Webb**: feat: Introduce AI microservice FastAPI scaffold across packages
 - `2024-08-06T00:30:05Z` — **Theo Martin**: feat: Add meeting summary generation workflow behind feature flag
@@ -44,3 +43,4 @@ Progress: 19448 / 37897
 - `2024-08-07T02:19:47Z` — **Amira Hassan**: test: Add analytics aggregation integration tests with better error codes
 - `2024-08-07T05:00:13Z` — **Ava Chen**: security: Harden service-to-service mTLS documentation across packages
 - `2024-08-07T05:11:07Z` — **Riley Brooks**: chore: Upgrade LangChain and FastAPI dependencies after incident review
+- `2024-08-07T05:33:55Z` — **Riley Brooks**: docs: Document Kubernetes capacity planning (#2449)
