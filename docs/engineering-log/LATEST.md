@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19468
-- when: 2024-08-07T16:29:21Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 19469
+- when: 2024-08-07T16:44:52Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix Redis cache stampede on KPI endpoints in API gateway
-- checksum: 16d37ab2c7b02b935425b8287bda75fe5c4479ce1f70e6d3fdc52913ef305363
+- kind: feat
+- message: feat: Add analytics dashboards and widgets schema in API gateway
+- checksum: cd8eab0b19756190faabc1dbfbfcd35e82f89018f8e04e72a9fa32b1ca72fe09
