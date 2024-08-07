@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19456
-- when: 2024-08-07T09:50:33Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 19457
+- when: 2024-08-07T10:43:05Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: test
-- message: Add AI health and rag unit tests across packages
-- checksum: 43415d6c31549bcce1f12004e7dbe99a683689520e0574ecb55998659d8b6ce1
+- kind: fix
+- message: Fix k8s probe path mismatch for AI service with better error codes
+- checksum: 73c556b00952facda97282f43cca6ef40e5b3517c370a8b902593ef7dbeb800c
