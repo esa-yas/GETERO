@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19478
-- when: 2024-08-07T20:26:37Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 19479
+- when: 2024-08-07T20:38:07Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
 - kind: perf
-- message: perf: Optimize vector similarity search filters by org
-- checksum: 21dff911352dafd82077ecfe847261a6d9f4355dfaf372368ea333bf8eee50b0
+- message: perf: Cache embedding results for duplicate chunks
+- checksum: 956624b5cc123262dc264a104c3838a96995e8480127ff4ae14bfcdbd6aaf777
