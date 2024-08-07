@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19451
-- when: 2024-08-07T07:38:43Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 19452
+- when: 2024-08-07T07:46:13Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Optimize vector similarity search filters by org
-- checksum: 544d2116a365eace320e2ecd74bb2b6a7062824f3e3fb97f1fe6caaf0a1c946c
+- kind: fix
+- message: fix: Fix Redis cache stampede on KPI endpoints (#2452)
+- checksum: c2a60aae155ef49e9b997d105496e72eada8a700f412c4b8d9205e6ad773b571
