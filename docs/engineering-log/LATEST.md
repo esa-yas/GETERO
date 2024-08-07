@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19473
-- when: 2024-08-07T18:40:20Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 19474
+- when: 2024-08-07T18:47:14Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Simplify vector metadata schema mapping with better error codes
-- checksum: 18c6f6e0050b56166ee3457ae82609df9a7df18614163152b878b78ee2d4cdc8
+- kind: fix
+- message: fix: Fix RAG retriever empty corpus fallback after incident review
+- checksum: b317d753a78141be61586524030ddfa3d9eaf97729bb023b7a276b20242e93ff
