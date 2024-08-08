@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19494
-- when: 2024-08-08T13:44:49Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 19495
+- when: 2024-08-08T14:06:02Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: security
-- message: security: Harden service-to-service mTLS documentation
-- checksum: eb4598ba3b5f3e20c154e01b784aae80202ed01706ec70267fca3a32d57cc63d
+- kind: feat
+- message: feat: Add read-replica routing guidance in docs
+- checksum: 2597d4702e6611e3f1bfad8196bb239c53afe99e018cd7b087ec1441b42cceac
