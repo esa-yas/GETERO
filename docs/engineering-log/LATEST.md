@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19500
-- when: 2024-08-08T15:38:27Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 19501
+- when: 2024-08-08T17:18:41Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: security
-- message: Redact PII from AI prompt logging after incident review
-- checksum: 8859fd328b4518096d43a4881461ae90a30f4291a43bba533052a55d7cb05942
+- kind: feat
+- message: feat: Add Kubernetes deployment manifests across packages
+- checksum: bb1c7ef2bdfa958fda56f0375b401d55a84ae8858f94613ffc9831992f9d6414
