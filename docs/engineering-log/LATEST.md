@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19488
-- when: 2024-08-08T10:40:10Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 19489
+- when: 2024-08-08T11:10:18Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: test
-- message: Add workflow runner failure-path tests
-- checksum: bbd7d281230bcb149977d387d97d3908c87f8ffebf903bf249d810bb3a946b0f
+- kind: feat
+- message: Add Prometheus metrics exposition after incident review
+- checksum: 42ee43311a3ff62b3088e8f13d2128f85f7e30a77c1ee8db22ced4bc98d73d6d
