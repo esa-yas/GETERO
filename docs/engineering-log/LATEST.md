@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19501
-- when: 2024-08-08T17:18:41Z
+- commit_index: 19502
+- when: 2024-08-08T18:26:03Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add Kubernetes deployment manifests across packages
-- checksum: bb1c7ef2bdfa958fda56f0375b401d55a84ae8858f94613ffc9831992f9d6414
+- message: feat: Add read-replica routing guidance in docs behind feature flag
+- checksum: 7c62f221e24bb360d63cc929fbbfbc3c5febc32d03f0a592b8e3dff21e98dd6e
