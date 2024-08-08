@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19495
-- when: 2024-08-08T14:06:02Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 19496
+- when: 2024-08-08T14:16:01Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add read-replica routing guidance in docs
-- checksum: 2597d4702e6611e3f1bfad8196bb239c53afe99e018cd7b087ec1441b42cceac
+- kind: test
+- message: test: Add workflow runner failure-path tests
+- checksum: 37bb9b118f06fe77fc26c69b27962913bf8c0f95e9aa97a8eaf74218b52571ab
