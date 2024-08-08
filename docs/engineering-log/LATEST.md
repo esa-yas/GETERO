@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19487
-- when: 2024-08-08T10:37:17Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 19488
+- when: 2024-08-08T10:40:10Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: feat
-- message: Add Kubernetes deployment manifests for multi-tenant path
-- checksum: 22cfe33e92fa9f0bd7a90e6ec051a6053bcd2011cc185e2d659553a42c020c33
+- kind: test
+- message: Add workflow runner failure-path tests
+- checksum: bbd7d281230bcb149977d387d97d3908c87f8ffebf903bf249d810bb3a946b0f
