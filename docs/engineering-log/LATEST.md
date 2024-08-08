@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19484
-- when: 2024-08-08T07:21:14Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 19485
+- when: 2024-08-08T09:17:10Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: security
-- message: security: Add allowlist for outbound AI tool calls with better error codes
-- checksum: bf7254695b34355a02babde4677a4ef3a1696d47ec24111fae9d5539d60d2948
+- kind: perf
+- message: Cache embedding results for duplicate chunks
+- checksum: fe160bc5b6aa80e532a1d47d9982b93325aa622fb507961ebae218b0125de698
