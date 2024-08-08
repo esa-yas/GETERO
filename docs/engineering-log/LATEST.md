@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19489
-- when: 2024-08-08T11:10:18Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 19490
+- when: 2024-08-08T11:36:29Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: feat
-- message: Add Prometheus metrics exposition after incident review
-- checksum: 42ee43311a3ff62b3088e8f13d2128f85f7e30a77c1ee8db22ced4bc98d73d6d
+- kind: test
+- message: test: Add workflow runner failure-path tests
+- checksum: fca863daf018e630c6a03cfbfd4186ed371ba6a091ae4c39cb4f46d0270ee15a
