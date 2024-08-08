@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19485
-- when: 2024-08-08T09:17:10Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 19486
+- when: 2024-08-08T09:20:53Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: perf
-- message: Cache embedding results for duplicate chunks
-- checksum: fe160bc5b6aa80e532a1d47d9982b93325aa622fb507961ebae218b0125de698
+- kind: feat
+- message: feat: Add Prometheus metrics exposition
+- checksum: de70727cbcc1067f780cec2866ebaf4efe2cc542cb14f983cdac5d2486fe8669
