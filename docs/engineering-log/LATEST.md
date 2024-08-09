@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19530
-- when: 2024-08-09T15:37:49Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 19531
+- when: 2024-08-09T16:00:36Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix embedding batch size overflow
-- checksum: e3c283c57bfb0a489e3f0551ad3cd839017b66bcc3874575d7a0d267a9934ae3
+- kind: refactor
+- message: Modularize LangChain tool registrations with better error codes
+- checksum: 22380115f501b9d35ad0276c39d66534c7063da23802320951daca603e97a61d
