@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19542
-- when: 2024-08-09T20:49:25Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 19543
+- when: 2024-08-09T22:33:00Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Extract AI client gateway from API modules for multi-tenant path
-- checksum: 5f10ccbd285ddd4550cb1d8b817667d7a9b803efc1336176847770c69c00cb26
+- kind: fix
+- message: fix: Fix RAG retriever empty corpus fallback (#2543)
+- checksum: 6ea00269a11efe04cdab20ad9efc91f4eca5489248d1dc8c6bff291d8345b9cf
