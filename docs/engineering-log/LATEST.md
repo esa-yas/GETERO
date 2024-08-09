@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19508
-- when: 2024-08-09T04:53:18Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 19509
+- when: 2024-08-09T05:46:54Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: perf
-- message: Tune Postgres work_mem for report queries in API gateway
-- checksum: e82efc49ad77d4bbb999c979002c12bbaab19fc7b2de72dab6be57c8c067893a
+- kind: feat
+- message: feat: Add distributed tracing hooks in API gateway
+- checksum: 3fbfdc9b18ccf674d9e4c1762cfe3d3f54ae1db6619cc88135375046f4ee7fc0
