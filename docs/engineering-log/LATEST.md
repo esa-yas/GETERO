@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19521
-- when: 2024-08-09T12:54:22Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 19522
+- when: 2024-08-09T12:58:36Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: security
-- message: security: Enforce SSO session policy scaffolding across packages
-- checksum: 9260d7ddb59065cea76c43eb2fbaafb2fb62449d8b1eb3e3971f53ddb1a11f1f
+- kind: perf
+- message: perf: Cache embedding results for duplicate chunks with better error codes
+- checksum: cb53a36a1223aa3cd5c6146a7324acf2180d434b65f1f79327cf5408e3e352ea
