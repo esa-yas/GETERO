@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19518
-- when: 2024-08-09T12:29:17Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 19519
+- when: 2024-08-09T12:31:21Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add Kubernetes deployment manifests across packages
-- checksum: b8a01904bb1db56c5f5e9b4b76cb317dd0f539446159d0be4a1432b774bf0eed
+- kind: fix
+- message: Fix AI JWT forwarding tenant claim in API gateway
+- checksum: 4e4ab89033e538817885e34813845513438082130988f2ff1d396253520a358d
