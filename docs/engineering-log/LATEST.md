@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19523
-- when: 2024-08-09T14:17:40Z
+- commit_index: 19524
+- when: 2024-08-09T14:20:42Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Refactor authentication service architecture with better error codes
-- checksum: c08bf616b2ddead8acf8fc1d6645539f4e4db63f6f6a1ee6eb88002fa245b4b2
+- kind: test
+- message: Add workflow runner failure-path tests across packages
+- checksum: 384936451f937cc8e036e0bb33a957252dbe36635f65a6d195b3d1829b47963a
