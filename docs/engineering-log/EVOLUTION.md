@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 19533 / 37897
+Progress: 19534 / 37897
 
-- `2024-08-08T13:44:49Z` — **Amira Hassan**: security: Harden service-to-service mTLS documentation
 - `2024-08-08T14:06:02Z` — **Marcus Webb**: feat: Add read-replica routing guidance in docs
 - `2024-08-08T14:16:01Z` — **Noah Okonkwo**: test: Add workflow runner failure-path tests
 - `2024-08-08T14:29:40Z` — **Jonah Blake**: Add RAG document ingest pipeline with better error codes
@@ -44,3 +43,4 @@ Progress: 19533 / 37897
 - `2024-08-09T16:00:36Z` — **Amira Hassan**: Modularize LangChain tool registrations with better error codes
 - `2024-08-09T16:01:13Z` — **Jonah Blake**: Fix embedding batch size overflow
 - `2024-08-09T16:30:20Z` — **Priya Nair**: Fix RAG retriever empty corpus fallback
+- `2024-08-09T16:57:45Z` — **Noah Okonkwo**: security: Add allowlist for outbound AI tool calls after incident review
