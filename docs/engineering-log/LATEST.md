@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19535
-- when: 2024-08-09T17:40:39Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 19536
+- when: 2024-08-09T18:05:01Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add distributed tracing hooks
-- checksum: 62482976f7fe719399cf1a00b0de13e5cfba2aadda25a8bc7e61f2d71fc5e164
+- kind: fix
+- message: fix: Fix Redis cache stampede on KPI endpoints with better error codes
+- checksum: 7247cacd4a13f8c06ca46ae2c1a3d1bdd199d6674ccc0c8b629d2c300ff5ad86
