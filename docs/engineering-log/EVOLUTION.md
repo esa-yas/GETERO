@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 19515 / 37897
+Progress: 19516 / 37897
 
-- `2024-08-07T19:51:41Z` — **Theo Martin**: chore: Update CI to build AI docker image
 - `2024-08-07T20:12:18Z` — **Sofia Park**: security: Harden service-to-service mTLS documentation
 - `2024-08-07T20:26:37Z` — **Amira Hassan**: perf: Optimize vector similarity search filters by org
 - `2024-08-07T20:38:07Z` — **Marcus Webb**: perf: Cache embedding results for duplicate chunks
@@ -44,3 +43,4 @@ Progress: 19515 / 37897
 - `2024-08-09T09:58:54Z` — **Elena Rossi**: security: Harden service-to-service mTLS documentation
 - `2024-08-09T10:25:32Z` — **Diego Alvarez**: Split analytics compute from presentation APIs
 - `2024-08-09T10:26:28Z` — **Marcus Webb**: chore: Bump Next.js to patched security release
+- `2024-08-09T10:33:46Z` — **Amira Hassan**: feat: Add project analytics burndown endpoints behind feature flag

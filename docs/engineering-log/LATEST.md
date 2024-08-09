@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19515
-- when: 2024-08-09T10:26:28Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 19516
+- when: 2024-08-09T10:33:46Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Bump Next.js to patched security release
-- checksum: 1b8711505ece054f9e89fd3465bb68377df10a1083ef4ba381a0aef65989c527
+- kind: feat
+- message: feat: Add project analytics burndown endpoints behind feature flag
+- checksum: 68d687705d5eaefc0f0bdf6b1526b1cdb2d6a37b6a6a9899123223aff5439327
