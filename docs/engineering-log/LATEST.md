@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19512
-- when: 2024-08-09T09:21:04Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 19513
+- when: 2024-08-09T09:58:54Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add automated workflow definition model in API gateway
-- checksum: 886d592e08eb4ab3b05ac7892609bd5fd5b54ece117af37022174fa16c6e947b
+- kind: security
+- message: security: Harden service-to-service mTLS documentation
+- checksum: 35968d74ef4ab621483523315c7c1572d92ad951a2388f4533a468abd61a23d5
