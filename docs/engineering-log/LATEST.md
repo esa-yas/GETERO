@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19506
-- when: 2024-08-09T02:02:48Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 19507
+- when: 2024-08-09T04:50:45Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add analytics aggregation integration tests with better error codes
-- checksum: c7e89374e8e896aab83f030d212d62a48d802f636fb845c897be011e7321158e
+- kind: chore
+- message: Update CI to build AI docker image
+- checksum: 74ef8e2907eb6a1bb23023f099dc936b7dd467cb7e1edfa96bc6c033f5c73444
