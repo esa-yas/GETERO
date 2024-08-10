@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19546
-- when: 2024-08-10T00:46:05Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 19547
+- when: 2024-08-10T07:35:52Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add load test fixtures for KPI endpoints after incident review
-- checksum: b3ee553e97d62006e6e560d96310a1f9d1b13864078a54fda0366eff90ab4c1a
+- kind: perf
+- message: Parallelize analytics snapshot workers (#2547)
+- checksum: 9fe91192bbc972d2f94fef57bd6b6c37adbb68d931109dfeb8357158c168c397
