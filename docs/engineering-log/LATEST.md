@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19547
-- when: 2024-08-10T07:35:52Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 19548
+- when: 2024-08-10T09:16:45Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: perf
-- message: Parallelize analytics snapshot workers (#2547)
-- checksum: 9fe91192bbc972d2f94fef57bd6b6c37adbb68d931109dfeb8357158c168c397
+- kind: fix
+- message: Fix workflow run stuck in running state (#2548)
+- checksum: 1fb6fa251058acd30153494f8cf6fa73287b547f221c320be9b8e444e06ead27
