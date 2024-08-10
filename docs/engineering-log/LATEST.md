@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19549
-- when: 2024-08-10T10:01:06Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 19550
+- when: 2024-08-10T14:49:30Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: security
-- message: security: Redact PII from AI prompt logging
-- checksum: da2b01cbbc6c31f2595a224cf98950ca1a1b9f3d0eeb29a21b3efb0d486c4606
+- kind: fix
+- message: fix: Fix RAG retriever empty corpus fallback
+- checksum: 02597f7b64d15b64d9f44190ec8405938371bb2032ed2bf7b41c3ffa3912d2fe
