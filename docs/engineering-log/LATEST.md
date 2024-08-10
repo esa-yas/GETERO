@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19551
-- when: 2024-08-10T16:56:21Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 19552
+- when: 2024-08-10T18:43:11Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: feat
-- message: Add custom saved report builder (#2551)
-- checksum: 9e471edca105bc199ff3402b76f60d0e9e5fbf699916b3ca1bd842f5b9849949
+- kind: chore
+- message: Bump Next.js to patched security release
+- checksum: f96b2c207ffe25fd0c85a677d298ccc11c7533accb6c0fdb6a22948b96d18388
