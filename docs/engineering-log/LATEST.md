@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19545
-- when: 2024-08-09T23:56:04Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 19546
+- when: 2024-08-10T00:46:05Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add AI-generated executive report endpoint
-- checksum: 18b49ec422aab063e00c95379f9fc49f51d4433569bf01e7c312bb941cd74124
+- kind: test
+- message: test: Add load test fixtures for KPI endpoints after incident review
+- checksum: b3ee553e97d62006e6e560d96310a1f9d1b13864078a54fda0366eff90ab4c1a
