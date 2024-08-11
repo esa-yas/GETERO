@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19562
-- when: 2024-08-11T15:49:58Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 19563
+- when: 2024-08-11T16:40:39Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix Redis cache stampede on KPI endpoints
-- checksum: c485cbcc117ad4405990381d0576eec101167e05d005cfc03b1dc7f4953e5454
+- kind: perf
+- message: perf: Reduce AI cold-start with model warm pool notes behind feature flag
+- checksum: e33ab582637aca91c8e0a68515a1097184807c2de9111c180422b72a94784bde
