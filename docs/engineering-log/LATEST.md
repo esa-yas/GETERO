@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19557
-- when: 2024-08-11T07:48:50Z
+- commit_index: 19558
+- when: 2024-08-11T09:14:06Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
 - kind: fix
-- message: Fix embedding batch size overflow
-- checksum: 9a3d0830253add2aeaf1a02762ed0c8be27a52a732722e8873746032f2d04118
+- message: fix: Fix k8s probe path mismatch for AI service for multi-tenant path
+- checksum: b1f251f5e80963af2a021cb6a7713581e8e753f072a77d9e2639989a224e46e2
