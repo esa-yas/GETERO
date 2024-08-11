@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19556
-- when: 2024-08-11T05:23:17Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 19557
+- when: 2024-08-11T07:48:50Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Optimize vector similarity search filters by org for multi-tenant path
-- checksum: 8a67783eb840ef7255dccb9ddfa125fbe8c5917ed4e85de49ab4b2dc392b2967
+- kind: fix
+- message: Fix embedding batch size overflow
+- checksum: 9a3d0830253add2aeaf1a02762ed0c8be27a52a732722e8873746032f2d04118
