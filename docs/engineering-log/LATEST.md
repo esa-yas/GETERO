@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19564
-- when: 2024-08-11T19:00:42Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 19565
+- when: 2024-08-11T19:24:24Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: refactor
-- message: Simplify vector metadata schema mapping across packages
-- checksum: bb07b32ca66f220641d7cda2c8876b586d906118bc47802be4cb9de3f57b5c4c
+- kind: feat
+- message: feat: Add meeting summary generation workflow with better error codes
+- checksum: 623d6c9c25854f035ea00f1737e17817b30c04727e90713183d15308592389bf
