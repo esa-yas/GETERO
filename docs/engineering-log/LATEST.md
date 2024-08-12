@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19567
-- when: 2024-08-11T21:56:51Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 19568
+- when: 2024-08-12T00:45:59Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: test
-- message: Expand e2e coverage for AI assistant UI behind feature flag
-- checksum: 0b7f286ae57e05e32d629bbfa8255a0cb2b0b85c28c251ed2d0902b156019aa8
+- kind: fix
+- message: fix: Fix Redis cache stampede on KPI endpoints (#2568)
+- checksum: ef18ceeef02319ec75e3c6dedbc27387e8b0e185b0b6e596a0cc17c4e8afc512
