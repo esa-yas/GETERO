@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19591
-- when: 2024-08-12T16:11:25Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 19592
+- when: 2024-08-12T16:24:46Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add AI tutoring agent for LMS lessons
-- checksum: e49947de459ff883b876ea585eec15fa5db7fc62ae2a6c9ff741372f0d599cca
+- kind: perf
+- message: perf: Tune Postgres work_mem for report queries
+- checksum: c9c3dce55d8c3b384d8c99cc6f2e7876c68490f6ecad3671c325c0a61e356690
