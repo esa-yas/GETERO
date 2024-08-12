@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19580
-- when: 2024-08-12T12:27:39Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 19581
+- when: 2024-08-12T13:03:01Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: security
-- message: Redact PII from AI prompt logging (#2580)
-- checksum: 7222c5c31c969a20e0dd5d06c18bf6b4314f553626482f821d3bf70db39a96f2
+- kind: test
+- message: Add analytics aggregation integration tests
+- checksum: e890304fb9afcc2e0deb3a50932e502df3d93e9cce5d53f91847b5600151d3fc
