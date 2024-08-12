@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19592
-- when: 2024-08-12T16:24:46Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 19593
+- when: 2024-08-12T16:33:05Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
 - kind: perf
-- message: perf: Tune Postgres work_mem for report queries
-- checksum: c9c3dce55d8c3b384d8c99cc6f2e7876c68490f6ecad3671c325c0a61e356690
+- message: perf: Parallelize analytics snapshot workers with better error codes
+- checksum: 5c08f3a9431038ad3f5e560a3a286f78fc37c21767023eba600e655e9d4c18b9
