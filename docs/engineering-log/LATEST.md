@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19568
-- when: 2024-08-12T00:45:59Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 19569
+- when: 2024-08-12T03:09:35Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix Redis cache stampede on KPI endpoints (#2568)
-- checksum: ef18ceeef02319ec75e3c6dedbc27387e8b0e185b0b6e596a0cc17c4e8afc512
+- kind: feat
+- message: Add chroma vector service to compose stack
+- checksum: 41ff4b4d7b771a708035c00d5b10298dc70159e402c76b5f73d011e8e76f58cf
