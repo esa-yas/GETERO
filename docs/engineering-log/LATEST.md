@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19584
-- when: 2024-08-12T14:05:32Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 19585
+- when: 2024-08-12T14:06:08Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add custom saved report builder across packages
-- checksum: 0501747b7bf662365ee6c264bb288ed4f6d1569779ec9b1002df0593a25b3e88
+- kind: refactor
+- message: refactor: Split analytics compute from presentation APIs with better error codes
+- checksum: 8bbc9ca219846c728b8e8e0ce7bdb7dd0977de950cc3d3c2fb34f377c48dc053
