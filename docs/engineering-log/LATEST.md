@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19590
-- when: 2024-08-12T15:49:39Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 19591
+- when: 2024-08-12T16:11:25Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
 - kind: feat
-- message: Add automated workflow definition model
-- checksum: e237a1ee87e21d2c6ad5476854762573b959259f0580e78fa25325c4c9807e23
+- message: feat: Add AI tutoring agent for LMS lessons
+- checksum: e49947de459ff883b876ea585eec15fa5db7fc62ae2a6c9ff741372f0d599cca
