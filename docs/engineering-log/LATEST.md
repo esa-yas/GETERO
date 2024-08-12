@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19600
-- when: 2024-08-12T18:38:35Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 19601
+- when: 2024-08-12T18:52:35Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: security
-- message: security: Add allowlist for outbound AI tool calls behind feature flag
-- checksum: f22480c0fba1858f689c59389efe8df0d6abbbfc0f4f9a8b59db8b20fe9348f1
+- kind: test
+- message: test: Expand e2e coverage for AI assistant UI in API gateway
+- checksum: 677386f863bd7df05d40f569b5c7c65124fa217d9536d9f42c99fba45c46fbb7
