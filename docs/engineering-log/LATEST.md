@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19588
-- when: 2024-08-12T14:51:28Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 19589
+- when: 2024-08-12T14:59:55Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Document Kubernetes capacity planning
-- checksum: 6ed6dc9ad6a2ef5838b4193025f32b9b0ed2c63ef7176d101139878923fc401f
+- kind: perf
+- message: perf: Parallelize analytics snapshot workers
+- checksum: 3ce70f7556503c79320bdf51cf0f118ae8b2fd7db9ec6451b03215ba1c59a359
