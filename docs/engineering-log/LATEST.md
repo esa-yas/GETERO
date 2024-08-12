@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19604
-- when: 2024-08-12T19:15:41Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 19605
+- when: 2024-08-12T19:46:15Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add custom saved report builder behind feature flag
-- checksum: be76a5d6f6543c324f978f92f39734638e51e804b0cb16ab7f18e389f4d66c57
+- message: feat: Add Kubernetes deployment manifests across packages
+- checksum: f9a52c55724b849b86e06d0150cc5c2cfdedd665d7c6141e15194c799054203a
