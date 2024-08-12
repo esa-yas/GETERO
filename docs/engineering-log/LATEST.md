@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19599
-- when: 2024-08-12T18:08:39Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 19600
+- when: 2024-08-12T18:38:35Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Publish analytics metric catalog with better error codes
-- checksum: 61aee3ce64b6559869770c4a290cc8799b5fd4fbf728fe3305a887c3b9d60230
+- kind: security
+- message: security: Add allowlist for outbound AI tool calls behind feature flag
+- checksum: f22480c0fba1858f689c59389efe8df0d6abbbfc0f4f9a8b59db8b20fe9348f1
