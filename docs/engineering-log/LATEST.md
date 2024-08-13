@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19615
-- when: 2024-08-13T09:46:09Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 19616
+- when: 2024-08-13T10:48:43Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix Redis cache stampede on KPI endpoints
-- checksum: 82387d0e0f6a5588e571a372be6463dcdacc86316ccedb3e4890bfa6cb347ac8
+- kind: feat
+- message: feat: Add analytics dashboards and widgets schema
+- checksum: d93b531c209f522010854b00e56c2a11b4dbcc7152008fb6120dd1a5d5ee150c
