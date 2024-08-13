@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19632
-- when: 2024-08-13T20:27:04Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 19633
+- when: 2024-08-13T20:30:31Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: test
-- message: Add load test fixtures for KPI endpoints
-- checksum: a5038a2c120ce077b9318daf480bccb6ee1b26f2ff9f3f6133fe51d132b10314
+- kind: chore
+- message: chore: Update CI to build AI docker image across packages
+- checksum: 4cc114696f6974ee24dc3cdc13dccf44abf2e01d10c287a759b541d46e70daa9
