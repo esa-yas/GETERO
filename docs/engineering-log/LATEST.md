@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19618
-- when: 2024-08-13T12:03:06Z
+- commit_index: 19619
+- when: 2024-08-13T13:39:57Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add meeting summary generation workflow across packages
-- checksum: 4ca9c89fd790416a9935650e7d5b27f9e83820ab15fbc86afdb9f7575a7a133b
+- kind: fix
+- message: Fix Redis cache stampede on KPI endpoints
+- checksum: 8a15e8d9d5e7f8564274249eef4e48cc9c9298440184941404d7a7ca872b2c24
