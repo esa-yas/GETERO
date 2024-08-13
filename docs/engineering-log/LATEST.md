@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19623
-- when: 2024-08-13T16:20:33Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 19624
+- when: 2024-08-13T16:59:53Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix analytics timezone bucket edges
-- checksum: a9229224da4d23fb943a0cf0383159bf36ea7860e8d6b1f2854d5d6b7467191c
+- kind: test
+- message: test: Add analytics aggregation integration tests (#2624)
+- checksum: 49d794a7eb6aaca40eb783ade527936ff4ca7710757f25b725fb95b013d4d7d4
