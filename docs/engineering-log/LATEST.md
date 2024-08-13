@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19607
-- when: 2024-08-13T02:40:11Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 19608
+- when: 2024-08-13T03:14:19Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
 - kind: fix
-- message: Fix workflow run stuck in running state
-- checksum: bded3fe42b94afd06f6aff6c23e5a9a2b3a3b78ddba8fc42a854e8ba69113de4
+- message: fix: Fix RAG retriever empty corpus fallback in API gateway
+- checksum: 790648b4162758d7ac423de9179116282efe5b4872d89796de2117ccda15b5ba
