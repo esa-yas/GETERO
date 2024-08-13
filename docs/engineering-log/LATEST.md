@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19620
-- when: 2024-08-13T13:44:42Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 19621
+- when: 2024-08-13T14:17:31Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: security
-- message: security: Isolate vector namespaces per organization
-- checksum: 58e8452d9f34f8268450add3d7fd5bccc0b7f8f393c46e9db76d3914cda4c015
+- kind: feat
+- message: Add chroma vector service to compose stack with better error codes
+- checksum: 5a731f4f2f3e4e4d9ed5076d2deb8fea0553df2529e232181e0b3350783c511d
