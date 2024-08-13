@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19635
-- when: 2024-08-13T20:58:25Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 19636
+- when: 2024-08-13T23:33:42Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add RAG document ingest pipeline for multi-tenant path
-- checksum: 77be88c979593f6f3360ef653279f895ece5aad644e96bd03f57476a022383c9
+- kind: refactor
+- message: Modularize LangChain tool registrations
+- checksum: 25b118be8d6e87e92e834dbf08dcb1a7710162d530714b04363a98ca7c374f11
