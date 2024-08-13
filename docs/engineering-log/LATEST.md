@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19614
-- when: 2024-08-13T09:43:58Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 19615
+- when: 2024-08-13T09:46:09Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: perf
-- message: Cache embedding results for duplicate chunks in API gateway
-- checksum: 57ab0889d67e040f97e73678e7dc323e05f295a00c741caf07cb16743707254f
+- kind: fix
+- message: Fix Redis cache stampede on KPI endpoints
+- checksum: 82387d0e0f6a5588e571a372be6463dcdacc86316ccedb3e4890bfa6cb347ac8
