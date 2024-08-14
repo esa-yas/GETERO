@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19653
-- when: 2024-08-14T12:38:30Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 19654
+- when: 2024-08-14T12:40:14Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: refactor
-- message: Refactor authentication service architecture
-- checksum: f00932f6e49854d5d2ef75ffe048bf9160f01463a703e645138f16559bf541d0
+- kind: fix
+- message: fix: Fix Redis cache stampede on KPI endpoints across packages
+- checksum: 70ea48cc7e02082ac557e196da57c6d349da2bcd84315bd9f9458e65530dee82
