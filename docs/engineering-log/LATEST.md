@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19669
-- when: 2024-08-14T19:39:57Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 19670
+- when: 2024-08-14T19:50:55Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: chore
-- message: Upgrade LangChain and FastAPI dependencies with better error codes
-- checksum: 32ca884053a7f4e55713d60325fe3e084fbfd254dd4c5dccbecca46bb6539fb8
+- kind: fix
+- message: fix: Fix Grafana dashboard JSON invalid panel
+- checksum: 79c831f2f8646365f385848132bd9332b7cc3d46564b07f8007dab756ff0bf88
