@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19662
-- when: 2024-08-14T15:33:22Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 19663
+- when: 2024-08-14T15:42:01Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: perf
-- message: Cache embedding results for duplicate chunks after incident review
-- checksum: 018eb9d79ec3828bc0ed1654ccb58decd2baa70f49996ef42b6c0283a9d35279
+- kind: security
+- message: security: Harden service-to-service mTLS documentation after incident review
+- checksum: e6e19e0e722c801d0ce9cb274bb5d62cab8c8b402d44ace8fde892314ae84147
