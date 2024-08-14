@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19641
-- when: 2024-08-14T08:03:52Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 19642
+- when: 2024-08-14T08:59:52Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix embedding batch size overflow
-- checksum: 8b7d9df3db1863588c1ff737ae2f91e8c230f8f0ab4c0d50ae64ef3ebe1996e6
+- kind: docs
+- message: docs: Document Kubernetes capacity planning (#2642)
+- checksum: 6c3d602fc75cc79a0650d7be9f21749bdda92fda64c8175bad78acc9f046c8e7
