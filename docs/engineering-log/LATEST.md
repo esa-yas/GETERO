@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19642
-- when: 2024-08-14T08:59:52Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 19643
+- when: 2024-08-14T09:06:07Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Document Kubernetes capacity planning (#2642)
-- checksum: 6c3d602fc75cc79a0650d7be9f21749bdda92fda64c8175bad78acc9f046c8e7
+- kind: test
+- message: test: Expand e2e coverage for AI assistant UI behind feature flag
+- checksum: 08c884b9d56b335382a47eef13b585a41e8c5f9cd920a46a7143d3a6945af0b5
