@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19660
-- when: 2024-08-14T14:32:36Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 19661
+- when: 2024-08-14T15:29:21Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix embedding batch size overflow after incident review
-- checksum: 8fb0babcfe5500f41be03bfd2807af2ac92c144e91a9fa5f6c8825518a2082b0
+- kind: docs
+- message: docs: Add runbook for RAG reindex operations after incident review
+- checksum: e514243e9dc8d56c9575888edeb5c5dec535eed5ca1f270e1bda6ed2699754df
