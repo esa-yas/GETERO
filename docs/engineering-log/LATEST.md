@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19639
-- when: 2024-08-14T05:06:01Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 19640
+- when: 2024-08-14T06:57:56Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: feat
-- message: Add Redis cache layer for analytics snapshots for multi-tenant path
-- checksum: 1a0b4b6195c0459794ffd1d384298be15da3e18bcb095440c315bc0275d36846
+- kind: fix
+- message: Fix Redis cache stampede on KPI endpoints for multi-tenant path
+- checksum: 04ed3c73c809341047822658b0b30fdc5ba21026c37e9acc7786c3de38193239
