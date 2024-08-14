@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19663
-- when: 2024-08-14T15:42:01Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 19664
+- when: 2024-08-14T16:11:12Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: security
-- message: security: Harden service-to-service mTLS documentation after incident review
-- checksum: e6e19e0e722c801d0ce9cb274bb5d62cab8c8b402d44ace8fde892314ae84147
+- kind: docs
+- message: docs: Add runbook for RAG reindex operations
+- checksum: cc11474592f3731290fd186320c62ddc574a81ec7641fb00c53e9fb38b525330
