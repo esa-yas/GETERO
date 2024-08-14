@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 19672 / 37897
+Progress: 19673 / 37897
 
-- `2024-08-13T20:30:31Z` — **Priya Nair**: chore: Update CI to build AI docker image across packages
 - `2024-08-13T20:44:43Z` — **Riley Brooks**: Add Prometheus metrics exposition
 - `2024-08-13T20:58:25Z` — **Priya Nair**: feat: Add RAG document ingest pipeline for multi-tenant path
 - `2024-08-13T23:33:42Z` — **Marcus Webb**: Modularize LangChain tool registrations
@@ -44,3 +43,4 @@ Progress: 19672 / 37897
 - `2024-08-14T19:50:55Z` — **Noah Okonkwo**: fix: Fix Grafana dashboard JSON invalid panel
 - `2024-08-14T20:17:12Z` — **Diego Alvarez**: docs: Update ADR for vector database choice after incident review
 - `2024-08-14T20:24:11Z` — **Amira Hassan**: feat: Add automated workflow definition model
+- `2024-08-14T20:36:28Z` — **Leo Petrov**: feat: Add chroma vector service to compose stack in API gateway
