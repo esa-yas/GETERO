@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19652
-- when: 2024-08-14T12:11:14Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 19653
+- when: 2024-08-14T12:38:30Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add workflow runner failure-path tests after incident review
-- checksum: 2f766151c816498165dfe0ae41ac70471c29da5c6547fff688f49f6b127059c2
+- kind: refactor
+- message: Refactor authentication service architecture
+- checksum: f00932f6e49854d5d2ef75ffe048bf9160f01463a703e645138f16559bf541d0
