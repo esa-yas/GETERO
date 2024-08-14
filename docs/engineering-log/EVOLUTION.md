@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 19644 / 37897
+Progress: 19645 / 37897
 
-- `2024-08-12T19:46:15Z` — **Leo Petrov**: feat: Add Kubernetes deployment manifests across packages
 - `2024-08-12T23:59:19Z` — **Jonah Blake**: Add allowlist for outbound AI tool calls in API gateway
 - `2024-08-13T02:40:11Z` — **Hannah Lind**: Fix workflow run stuck in running state
 - `2024-08-13T03:14:19Z` — **Jonah Blake**: fix: Fix RAG retriever empty corpus fallback in API gateway
@@ -44,3 +43,4 @@ Progress: 19644 / 37897
 - `2024-08-14T08:59:52Z` — **Theo Martin**: docs: Document Kubernetes capacity planning (#2642)
 - `2024-08-14T09:06:07Z` — **Amira Hassan**: test: Expand e2e coverage for AI assistant UI behind feature flag
 - `2024-08-14T09:21:54Z` — **Theo Martin**: refactor: Split analytics compute from presentation APIs with better error codes
+- `2024-08-14T10:42:52Z` — **Theo Martin**: Add company knowledge assistant chat API (#2645)

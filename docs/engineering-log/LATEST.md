@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19644
-- when: 2024-08-14T09:21:54Z
+- commit_index: 19645
+- when: 2024-08-14T10:42:52Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Split analytics compute from presentation APIs with better error codes
-- checksum: 022683efcd6805e7ad96cdb69bc6d55c57d0c5b37dde6507243d70e69cfcfe76
+- kind: feat
+- message: Add company knowledge assistant chat API (#2645)
+- checksum: a0d42d3b32733364e6bd5f2210bf59ab248a8d010da2c27965056966ef02e14c
