@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19647
-- when: 2024-08-14T11:05:15Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 19648
+- when: 2024-08-14T11:10:29Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add Kubernetes deployment manifests (#2647)
-- checksum: ebbb46c22e838bbb17d7c33afdcac518bde803528053ffb9faf1d64e9deac06c
+- kind: fix
+- message: Fix Grafana dashboard JSON invalid panel across packages
+- checksum: b43f23f6418818969fb1a16e50de4406c51122166da5ec33dddaccebc677e3a2
