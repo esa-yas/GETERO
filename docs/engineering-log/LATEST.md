@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19696
-- when: 2024-08-15T20:57:46Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 19697
+- when: 2024-08-15T23:29:08Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: refactor
-- message: Refactor authentication service architecture for multi-tenant path
-- checksum: eba801bfd159900d6acd8d273682ea52deae0d2442a27d05270979c9cbe1fb65
+- kind: docs
+- message: Add runbook for RAG reindex operations
+- checksum: 0fab28d188b58e67fc942cef63c8562192bce8ba1c180e0db7a2d5ddac529f65
