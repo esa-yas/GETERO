@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 19680 / 37897
+Progress: 19681 / 37897
 
-- `2024-08-14T08:03:52Z` — **Noah Okonkwo**: fix: Fix embedding batch size overflow
 - `2024-08-14T08:59:52Z` — **Theo Martin**: docs: Document Kubernetes capacity planning (#2642)
 - `2024-08-14T09:06:07Z` — **Amira Hassan**: test: Expand e2e coverage for AI assistant UI behind feature flag
 - `2024-08-14T09:21:54Z` — **Theo Martin**: refactor: Split analytics compute from presentation APIs with better error codes
@@ -44,3 +43,4 @@ Progress: 19680 / 37897
 - `2024-08-15T04:53:02Z` — **Jonah Blake**: security: Redact PII from AI prompt logging
 - `2024-08-15T07:24:08Z` — **Hannah Lind**: docs: Add runbook for RAG reindex operations
 - `2024-08-15T07:25:38Z` — **Theo Martin**: Cache embedding results for duplicate chunks
+- `2024-08-15T09:00:31Z` — **Theo Martin**: Split analytics compute from presentation APIs for multi-tenant path
