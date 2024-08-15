@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 19681 / 37897
+Progress: 19682 / 37897
 
-- `2024-08-14T08:59:52Z` — **Theo Martin**: docs: Document Kubernetes capacity planning (#2642)
 - `2024-08-14T09:06:07Z` — **Amira Hassan**: test: Expand e2e coverage for AI assistant UI behind feature flag
 - `2024-08-14T09:21:54Z` — **Theo Martin**: refactor: Split analytics compute from presentation APIs with better error codes
 - `2024-08-14T10:42:52Z` — **Theo Martin**: Add company knowledge assistant chat API (#2645)
@@ -44,3 +43,4 @@ Progress: 19681 / 37897
 - `2024-08-15T07:24:08Z` — **Hannah Lind**: docs: Add runbook for RAG reindex operations
 - `2024-08-15T07:25:38Z` — **Theo Martin**: Cache embedding results for duplicate chunks
 - `2024-08-15T09:00:31Z` — **Theo Martin**: Split analytics compute from presentation APIs for multi-tenant path
+- `2024-08-15T09:49:39Z` — **Priya Nair**: Tune Postgres work_mem for report queries for multi-tenant path
