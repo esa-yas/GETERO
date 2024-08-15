@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19684
-- when: 2024-08-15T10:27:52Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 19685
+- when: 2024-08-15T13:03:17Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: security
-- message: Redact PII from AI prompt logging across packages
-- checksum: 3dc497206e2ec1df52cb94563a20a7844a106403e1f82f2c4f9b8d1f5960c1ae
+- kind: test
+- message: Add workflow runner failure-path tests across packages
+- checksum: 00ba1852a9041c96a8c2a6a1e6c21e6b72f34ed9d1c4a7a4a13939af07e4dd62
