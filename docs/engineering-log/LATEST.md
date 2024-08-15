@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19689
-- when: 2024-08-15T17:00:28Z
+- commit_index: 19690
+- when: 2024-08-15T17:26:08Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add RAG document ingest pipeline behind feature flag
-- checksum: e67e818c5a267158d24ef489b456f838cd7831933d61e747abc2413ef3eb23b1
+- kind: perf
+- message: Parallelize analytics snapshot workers
+- checksum: e568fecc6096cfe09332c02728e181e83c942c1e0dc0c72ec80caccd188f8b83
