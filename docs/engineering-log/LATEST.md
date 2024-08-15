@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19693
-- when: 2024-08-15T19:03:56Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 19694
+- when: 2024-08-15T19:47:06Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: chore
-- message: Upgrade LangChain and FastAPI dependencies
-- checksum: a36bdea0037c995fb7fe0e78672ee9404542cbd390a53c02906ad2788263b15a
+- kind: perf
+- message: perf: Optimize vector similarity search filters by org across packages
+- checksum: e4da2f13279d4ca62fdb51cbef9dbc2c13dfae6e82084275bbdf97ba4e1161db
