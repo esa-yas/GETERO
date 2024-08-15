@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19682
-- when: 2024-08-15T09:49:39Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 19683
+- when: 2024-08-15T10:22:15Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: perf
-- message: Tune Postgres work_mem for report queries for multi-tenant path
-- checksum: 7ad724301c78a941e02f806ccd1ad8f131144eb57131b5b4e236f9d71d3029f7
+- kind: docs
+- message: docs: Add runbook for RAG reindex operations
+- checksum: 90fa1514a202f49ed572c69156cb421199e71909cd6830574d11b7b83f145743
