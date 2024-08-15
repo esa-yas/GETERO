@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19687
-- when: 2024-08-15T14:45:32Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 19688
+- when: 2024-08-15T15:10:44Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
 - kind: security
-- message: security: Add allowlist for outbound AI tool calls in API gateway
-- checksum: 95b77240c525a5498494f3a779d2ae53ace7b965adcc4b41d8bb2897a92b36f3
+- message: security: Redact PII from AI prompt logging across packages
+- checksum: 3a78d570bb7cce4238b968560c9770245f859f240a0ee7386ca229e68632ad4e
