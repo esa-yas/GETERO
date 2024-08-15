@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19690
-- when: 2024-08-15T17:26:08Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 19691
+- when: 2024-08-15T17:54:49Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: perf
-- message: Parallelize analytics snapshot workers
-- checksum: e568fecc6096cfe09332c02728e181e83c942c1e0dc0c72ec80caccd188f8b83
+- kind: fix
+- message: fix: Fix RAG retriever empty corpus fallback
+- checksum: 56c6a758f25c327735bc482a21a9f499ff16ab165be283087357a7f67503085f
