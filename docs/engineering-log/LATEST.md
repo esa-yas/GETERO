@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19691
-- when: 2024-08-15T17:54:49Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 19692
+- when: 2024-08-15T17:59:56Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix RAG retriever empty corpus fallback
-- checksum: 56c6a758f25c327735bc482a21a9f499ff16ab165be283087357a7f67503085f
+- kind: refactor
+- message: refactor: Split analytics compute from presentation APIs
+- checksum: adb940cb019e666db7c6e8ff84debca82da2725a1846b4ac4b4c8d2fedfa10e2

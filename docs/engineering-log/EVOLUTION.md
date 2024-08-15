@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 19691 / 37897
+Progress: 19692 / 37897
 
-- `2024-08-14T12:11:14Z` — **Amira Hassan**: test: Add workflow runner failure-path tests after incident review
 - `2024-08-14T12:38:30Z` — **Diego Alvarez**: Refactor authentication service architecture
 - `2024-08-14T12:40:14Z` — **Hannah Lind**: fix: Fix Redis cache stampede on KPI endpoints across packages
 - `2024-08-14T12:48:51Z` — **Elena Rossi**: fix: Fix k8s probe path mismatch for AI service
@@ -44,3 +43,4 @@ Progress: 19691 / 37897
 - `2024-08-15T17:00:28Z` — **Hannah Lind**: feat: Add RAG document ingest pipeline behind feature flag
 - `2024-08-15T17:26:08Z` — **Hannah Lind**: Parallelize analytics snapshot workers
 - `2024-08-15T17:54:49Z` — **Ava Chen**: fix: Fix RAG retriever empty corpus fallback
+- `2024-08-15T17:59:56Z` — **Leo Petrov**: refactor: Split analytics compute from presentation APIs
