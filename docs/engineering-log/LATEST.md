@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19695
-- when: 2024-08-15T19:48:12Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 19696
+- when: 2024-08-15T20:57:46Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: feat
-- message: Add automated workflow definition model
-- checksum: 629e34543c1033a65e47b0d0d9236cfadc4f9960a7c5735c9443629799d8d25a
+- kind: refactor
+- message: Refactor authentication service architecture for multi-tenant path
+- checksum: eba801bfd159900d6acd8d273682ea52deae0d2442a27d05270979c9cbe1fb65
