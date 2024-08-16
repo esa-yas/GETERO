@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19699
-- when: 2024-08-16T09:48:05Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 19700
+- when: 2024-08-16T10:02:02Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Refactor authentication service architecture with better error codes
-- checksum: a57b6ca25d7e2aa2448b521d722d8ff7ca193989dfe058d03662ac44ef992a6f
+- kind: security
+- message: security: Add allowlist for outbound AI tool calls behind feature flag
+- checksum: 72a698959ff35be6bb22ee4c334bd9c1a4f2da048e6a1fe3414ac0388f769a05
