@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19704
-- when: 2024-08-16T10:56:07Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 19705
+- when: 2024-08-16T10:59:40Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix embedding batch size overflow
-- checksum: 85ce8b2015f4bfa9ad17c4e60a1bb8a091028646f09394c6708d886b448633a4
+- kind: refactor
+- message: Split analytics compute from presentation APIs
+- checksum: 8b41dc1b53342b9a1c6a4cdbee1058d8a25e79acbd8672ab14557b683e310f46
