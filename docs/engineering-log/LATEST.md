@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19698
-- when: 2024-08-16T09:41:19Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 19699
+- when: 2024-08-16T09:48:05Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
 - kind: refactor
-- message: refactor: Simplify vector metadata schema mapping
-- checksum: b0932d9e3276d6a7c60264f7e564121a1e04e456c0327cbb8221c04918652ba5
+- message: refactor: Refactor authentication service architecture with better error codes
+- checksum: a57b6ca25d7e2aa2448b521d722d8ff7ca193989dfe058d03662ac44ef992a6f
