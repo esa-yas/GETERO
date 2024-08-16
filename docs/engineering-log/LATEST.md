@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19719
-- when: 2024-08-16T16:09:15Z
+- commit_index: 19720
+- when: 2024-08-16T16:16:53Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix Redis cache stampede on KPI endpoints across packages
-- checksum: 5232af720d955ba7e3df31c781d68bd846907a12e645cb6f32ee0d02fc0663ba
+- kind: chore
+- message: Upgrade LangChain and FastAPI dependencies after incident review
+- checksum: 373973f5615145b2e5008b0f2d182551114a260379bff81afd4af9e5be5e56d1

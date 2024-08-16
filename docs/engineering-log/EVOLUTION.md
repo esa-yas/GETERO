@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 19719 / 37897
+Progress: 19720 / 37897
 
-- `2024-08-15T07:25:38Z` — **Theo Martin**: Cache embedding results for duplicate chunks
 - `2024-08-15T09:00:31Z` — **Theo Martin**: Split analytics compute from presentation APIs for multi-tenant path
 - `2024-08-15T09:49:39Z` — **Priya Nair**: Tune Postgres work_mem for report queries for multi-tenant path
 - `2024-08-15T10:22:15Z` — **Hannah Lind**: docs: Add runbook for RAG reindex operations
@@ -44,3 +43,4 @@ Progress: 19719 / 37897
 - `2024-08-16T14:05:45Z` — **Hannah Lind**: test: Add workflow runner failure-path tests
 - `2024-08-16T15:12:50Z` — **Noah Okonkwo**: Add distributed tracing hooks for multi-tenant path
 - `2024-08-16T16:09:15Z` — **Kai Nakamura**: fix: Fix Redis cache stampede on KPI endpoints across packages
+- `2024-08-16T16:16:53Z` — **Kai Nakamura**: Upgrade LangChain and FastAPI dependencies after incident review
