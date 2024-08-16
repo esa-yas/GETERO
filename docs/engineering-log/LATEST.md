@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19702
-- when: 2024-08-16T10:29:27Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 19703
+- when: 2024-08-16T10:33:21Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
 - kind: chore
-- message: Update CI to build AI docker image for multi-tenant path
-- checksum: 6d9bd3cd0e4d68b3885e7e09bef42cf897f84b4a829c9793936209dd0b011520
+- message: Upgrade LangChain and FastAPI dependencies for multi-tenant path
+- checksum: 77df60799535950cbb38ff3fa12d0c176923c74398bab48d493079f5ec18e590
