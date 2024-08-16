@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19701
-- when: 2024-08-16T10:14:31Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 19702
+- when: 2024-08-16T10:29:27Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Modularize LangChain tool registrations
-- checksum: 34dcb9e308582e2fcab4054ae5e1ebb7aa1748989e3b7c0ae2fbac875c3dea51
+- kind: chore
+- message: Update CI to build AI docker image for multi-tenant path
+- checksum: 6d9bd3cd0e4d68b3885e7e09bef42cf897f84b4a829c9793936209dd0b011520
