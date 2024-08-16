@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19718
-- when: 2024-08-16T15:12:50Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 19719
+- when: 2024-08-16T16:09:15Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: feat
-- message: Add distributed tracing hooks for multi-tenant path
-- checksum: 959eda8fc022d97cf6b1641e33851423aa4bf900809eafc475479d961402bc2f
+- kind: fix
+- message: fix: Fix Redis cache stampede on KPI endpoints across packages
+- checksum: 5232af720d955ba7e3df31c781d68bd846907a12e645cb6f32ee0d02fc0663ba
