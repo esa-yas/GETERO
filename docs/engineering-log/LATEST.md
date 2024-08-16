@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19703
-- when: 2024-08-16T10:33:21Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 19704
+- when: 2024-08-16T10:56:07Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: chore
-- message: Upgrade LangChain and FastAPI dependencies for multi-tenant path
-- checksum: 77df60799535950cbb38ff3fa12d0c176923c74398bab48d493079f5ec18e590
+- kind: fix
+- message: Fix embedding batch size overflow
+- checksum: 85ce8b2015f4bfa9ad17c4e60a1bb8a091028646f09394c6708d886b448633a4
