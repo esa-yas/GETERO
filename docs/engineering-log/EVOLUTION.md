@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 19706 / 37897
+Progress: 19707 / 37897
 
-- `2024-08-14T17:29:30Z` — **Sofia Park**: Fix workflow run stuck in running state
 - `2024-08-14T18:22:51Z` — **Sofia Park**: Fix AI JWT forwarding tenant claim across packages
 - `2024-08-14T19:39:57Z` — **Riley Brooks**: Upgrade LangChain and FastAPI dependencies with better error codes
 - `2024-08-14T19:50:55Z` — **Noah Okonkwo**: fix: Fix Grafana dashboard JSON invalid panel
@@ -44,3 +43,4 @@ Progress: 19706 / 37897
 - `2024-08-16T10:56:07Z` — **Riley Brooks**: Fix embedding batch size overflow
 - `2024-08-16T10:59:40Z` — **Jonah Blake**: Split analytics compute from presentation APIs
 - `2024-08-16T11:20:01Z` — **Noah Okonkwo**: test: Expand e2e coverage for AI assistant UI after incident review
+- `2024-08-16T11:26:01Z` — **Leo Petrov**: security: Add allowlist for outbound AI tool calls across packages
