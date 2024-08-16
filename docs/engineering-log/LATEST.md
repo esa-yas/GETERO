@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19715
-- when: 2024-08-16T13:19:05Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 19716
+- when: 2024-08-16T13:49:40Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add learning analytics completion funnels
-- checksum: 4eecc6c6227951888facf73f7ff5c3067e61b746907efc96960f7c604f10d24e
+- message: Add analytics dashboards and widgets schema
+- checksum: 9b88d3098034d6f42c78fff654ae202dc4ef18e28b66699a2fefe72e617de030
