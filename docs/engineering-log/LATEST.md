@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19716
-- when: 2024-08-16T13:49:40Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 19717
+- when: 2024-08-16T14:05:45Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: feat
-- message: Add analytics dashboards and widgets schema
-- checksum: 9b88d3098034d6f42c78fff654ae202dc4ef18e28b66699a2fefe72e617de030
+- kind: test
+- message: test: Add workflow runner failure-path tests
+- checksum: b3afd141956e7b2b55c386bae14ca18530aa60c7d83969bd2ab12dfed9674627
