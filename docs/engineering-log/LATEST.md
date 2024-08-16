@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19725
-- when: 2024-08-16T19:33:36Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 19726
+- when: 2024-08-16T19:34:19Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add vector store abstraction for knowledge docs across packages
-- checksum: 482d1094e9fbf45fdabb59dcbfe09b7f7d91efc3612c3807fc3c98785d1d27be
+- kind: fix
+- message: fix: Fix k8s probe path mismatch for AI service
+- checksum: abf5f7aa6f530dc4f167ba0b3d0638a9c2eb3a5182b9c70ab2924899a901d267
