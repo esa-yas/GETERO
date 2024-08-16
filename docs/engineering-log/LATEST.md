@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19724
-- when: 2024-08-16T18:56:44Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 19725
+- when: 2024-08-16T19:33:36Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add RAG document ingest pipeline
-- checksum: 535c135a3fd49c57b47d635f9685b57b830a8e137465e1127aa24c7995de021b
+- message: feat: Add vector store abstraction for knowledge docs across packages
+- checksum: 482d1094e9fbf45fdabb59dcbfe09b7f7d91efc3612c3807fc3c98785d1d27be
