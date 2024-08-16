@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19709
-- when: 2024-08-16T11:46:19Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 19710
+- when: 2024-08-16T12:13:19Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: chore
-- message: Align compose healthchecks across services
-- checksum: f49700a9c2ac0f3e696260d99928566dba5175225244ab07874a97d2c24ac788
+- kind: security
+- message: Add allowlist for outbound AI tool calls with better error codes
+- checksum: 598d4b30370db65d54000862f219e80dab9f3926e8d80b6040639905960e49bf
