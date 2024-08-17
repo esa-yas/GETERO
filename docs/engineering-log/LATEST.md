@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19728
-- when: 2024-08-17T01:35:27Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 19729
+- when: 2024-08-17T02:04:48Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Refactor authentication service architecture
-- checksum: dbf2368adda6562489e3411f222264799ed24cc39226c6dd0222c0a4a7f08f24
+- kind: chore
+- message: Pin Python dependency hashes in lockfile notes in API gateway
+- checksum: dfb3c616fb303a3c355f14ac6f44d7ca270e8304d48bcf3c729b72e17998d7c5

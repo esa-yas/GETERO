@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 19728 / 37897
+Progress: 19729 / 37897
 
-- `2024-08-15T17:00:28Z` — **Hannah Lind**: feat: Add RAG document ingest pipeline behind feature flag
 - `2024-08-15T17:26:08Z` — **Hannah Lind**: Parallelize analytics snapshot workers
 - `2024-08-15T17:54:49Z` — **Ava Chen**: fix: Fix RAG retriever empty corpus fallback
 - `2024-08-15T17:59:56Z` — **Leo Petrov**: refactor: Split analytics compute from presentation APIs
@@ -44,3 +43,4 @@ Progress: 19728 / 37897
 - `2024-08-16T19:34:19Z` — **Diego Alvarez**: fix: Fix k8s probe path mismatch for AI service
 - `2024-08-16T21:47:51Z` — **Elena Rossi**: perf: Parallelize analytics snapshot workers for multi-tenant path
 - `2024-08-17T01:35:27Z` — **Diego Alvarez**: refactor: Refactor authentication service architecture
+- `2024-08-17T02:04:48Z` — **Hannah Lind**: Pin Python dependency hashes in lockfile notes in API gateway
