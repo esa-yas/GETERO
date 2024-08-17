@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 19730 / 37897
+Progress: 19731 / 37897
 
-- `2024-08-15T17:54:49Z` — **Ava Chen**: fix: Fix RAG retriever empty corpus fallback
 - `2024-08-15T17:59:56Z` — **Leo Petrov**: refactor: Split analytics compute from presentation APIs
 - `2024-08-15T19:03:56Z` — **Sofia Park**: Upgrade LangChain and FastAPI dependencies
 - `2024-08-15T19:47:06Z` — **Marcus Webb**: perf: Optimize vector similarity search filters by org across packages
@@ -44,3 +43,4 @@ Progress: 19730 / 37897
 - `2024-08-17T01:35:27Z` — **Diego Alvarez**: refactor: Refactor authentication service architecture
 - `2024-08-17T02:04:48Z` — **Hannah Lind**: Pin Python dependency hashes in lockfile notes in API gateway
 - `2024-08-17T07:18:21Z` — **Jonah Blake**: Fix Grafana dashboard JSON invalid panel after incident review
+- `2024-08-17T07:53:34Z` — **Leo Petrov**: Upgrade LangChain and FastAPI dependencies after incident review
