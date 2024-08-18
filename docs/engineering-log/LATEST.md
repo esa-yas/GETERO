@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19737
-- when: 2024-08-17T20:35:25Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 19738
+- when: 2024-08-18T09:32:22Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add custom saved report builder behind feature flag
-- checksum: d799ec6f8fab9df092db7821119b3454dbd6489cb502c7052905d4d74de7812f
+- message: Add revenue analytics aggregation jobs
+- checksum: 7b10cfdc8f1214bae7789585824044c210841aa5b0012667027fc0941ebb2187
