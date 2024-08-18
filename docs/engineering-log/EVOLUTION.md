@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 19740 / 37897
+Progress: 19741 / 37897
 
-- `2024-08-16T10:14:31Z` — **Noah Okonkwo**: refactor: Modularize LangChain tool registrations
 - `2024-08-16T10:29:27Z` — **Jonah Blake**: Update CI to build AI docker image for multi-tenant path
 - `2024-08-16T10:33:21Z` — **Priya Nair**: Upgrade LangChain and FastAPI dependencies for multi-tenant path
 - `2024-08-16T10:56:07Z` — **Riley Brooks**: Fix embedding batch size overflow
@@ -44,3 +43,4 @@ Progress: 19740 / 37897
 - `2024-08-18T09:32:22Z` — **Noah Okonkwo**: Add revenue analytics aggregation jobs
 - `2024-08-18T10:52:16Z` — **Elena Rossi**: Harden service-to-service mTLS documentation across packages
 - `2024-08-18T11:09:03Z` — **Amira Hassan**: Fix k8s probe path mismatch for AI service after incident review
+- `2024-08-18T12:31:07Z` — **Priya Nair**: docs: Document Kubernetes capacity planning (#2741)
