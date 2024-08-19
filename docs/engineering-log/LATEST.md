@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19753
-- when: 2024-08-19T14:05:51Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 19754
+- when: 2024-08-19T14:53:35Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add custom saved report builder after incident review
-- checksum: 92ef556b575afe669dce249d523648cf94be443fc57e761e1e78f4bc5f5183e7
+- kind: docs
+- message: Document AI microservice threat model after incident review
+- checksum: b4949414d8d709e5fe5f4ffb7ee201c9e8afd2e9c1d4cb82dcd4744ec294a327
