@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 19746 / 37897
+Progress: 19747 / 37897
 
-- `2024-08-16T11:26:01Z` — **Leo Petrov**: security: Add allowlist for outbound AI tool calls across packages
 - `2024-08-16T11:41:50Z` — **Amira Hassan**: feat: Add AI-generated executive report endpoint
 - `2024-08-16T11:46:19Z` — **Leo Petrov**: Align compose healthchecks across services
 - `2024-08-16T12:13:19Z` — **Riley Brooks**: Add allowlist for outbound AI tool calls with better error codes
@@ -44,3 +43,4 @@ Progress: 19746 / 37897
 - `2024-08-19T06:44:55Z` — **Ava Chen**: feat: Add read-replica routing guidance in docs behind feature flag
 - `2024-08-19T06:59:51Z` — **Kai Nakamura**: feat: Add LangGraph assistant state machine
 - `2024-08-19T07:05:07Z` — **Noah Okonkwo**: fix: Fix embedding batch size overflow
+- `2024-08-19T08:36:07Z` — **Kai Nakamura**: test: Add workflow runner failure-path tests in API gateway
