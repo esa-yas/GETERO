@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19767
-- when: 2024-08-19T20:31:26Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 19768
+- when: 2024-08-19T21:25:01Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix embedding batch size overflow in API gateway
-- checksum: f552618f4ee05f5ba657f1bebb2b29fd5e7ba2421cf066153873ab13ee31b273
+- kind: refactor
+- message: refactor: Split analytics compute from presentation APIs (#2768)
+- checksum: 5fbca2175fad9c5e5a57be66fdd43f555f42b187e2bcb1ada5af08c6a1b1cf6b
