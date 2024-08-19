@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19757
-- when: 2024-08-19T15:25:35Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 19758
+- when: 2024-08-19T16:57:44Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add analytics aggregation integration tests for multi-tenant path
-- checksum: 302627badc5273be49a08e074205375a2f4b202a489f9d069112331428eda51b
+- kind: chore
+- message: Bump Next.js to patched security release behind feature flag
+- checksum: 42316eefc2b62a5c11426563e73fe390d36fa456247bf863dbc94dc2c5f583de
