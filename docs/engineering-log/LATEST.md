@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19759
-- when: 2024-08-19T17:02:00Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 19760
+- when: 2024-08-19T18:21:14Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add load test fixtures for KPI endpoints
-- checksum: 8da1e3c3807b7704a5f00f6b77c53a3026a132323875c80f91a53bb63db58660
+- kind: fix
+- message: Fix k8s probe path mismatch for AI service in API gateway
+- checksum: 97f7642319ba8c8a26b253e7d4a6b1037bcc1501e38d93d3c0254d87dd99b832
