@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19764
-- when: 2024-08-19T19:04:38Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 19765
+- when: 2024-08-19T19:33:25Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
 - kind: fix
-- message: Fix analytics timezone bucket edges across packages
-- checksum: 936194276b4f472d8fe9a5460db0a9a364289da6a1615ed4f8055571914232b6
+- message: Fix k8s probe path mismatch for AI service across packages
+- checksum: f94ccd56fc1cd57b9b22fddf89107927b74f5bd2d8f79f7e5fc7b48202fb52f3
