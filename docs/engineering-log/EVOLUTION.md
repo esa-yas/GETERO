@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 19748 / 37897
+Progress: 19749 / 37897
 
-- `2024-08-16T11:46:19Z` — **Leo Petrov**: Align compose healthchecks across services
 - `2024-08-16T12:13:19Z` — **Riley Brooks**: Add allowlist for outbound AI tool calls with better error codes
 - `2024-08-16T12:21:04Z` — **Leo Petrov**: Simplify vector metadata schema mapping
 - `2024-08-16T12:28:18Z` — **Sofia Park**: Add Kubernetes deployment manifests
@@ -44,3 +43,4 @@ Progress: 19748 / 37897
 - `2024-08-19T07:05:07Z` — **Noah Okonkwo**: fix: Fix embedding batch size overflow
 - `2024-08-19T08:36:07Z` — **Kai Nakamura**: test: Add workflow runner failure-path tests in API gateway
 - `2024-08-19T10:40:24Z` — **Marcus Webb**: fix: Fix AI JWT forwarding tenant claim (#2748)
+- `2024-08-19T10:58:04Z` — **Marcus Webb**: Document AI microservice threat model
