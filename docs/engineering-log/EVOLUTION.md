@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 19750 / 37897
+Progress: 19751 / 37897
 
-- `2024-08-16T12:21:04Z` — **Leo Petrov**: Simplify vector metadata schema mapping
 - `2024-08-16T12:28:18Z` — **Sofia Park**: Add Kubernetes deployment manifests
 - `2024-08-16T12:54:18Z` — **Noah Okonkwo**: Document Kubernetes capacity planning in API gateway
 - `2024-08-16T13:05:58Z` — **Amira Hassan**: Expand e2e coverage for AI assistant UI with better error codes
@@ -44,3 +43,4 @@ Progress: 19750 / 37897
 - `2024-08-19T10:40:24Z` — **Marcus Webb**: fix: Fix AI JWT forwarding tenant claim (#2748)
 - `2024-08-19T10:58:04Z` — **Marcus Webb**: Document AI microservice threat model
 - `2024-08-19T11:44:30Z` — **Kai Nakamura**: refactor: Simplify vector metadata schema mapping in API gateway
+- `2024-08-19T12:06:19Z` — **Noah Okonkwo**: chore: Upgrade LangChain and FastAPI dependencies behind feature flag
