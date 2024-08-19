@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19754
-- when: 2024-08-19T14:53:35Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 19755
+- when: 2024-08-19T14:55:27Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: docs
-- message: Document AI microservice threat model after incident review
-- checksum: b4949414d8d709e5fe5f4ffb7ee201c9e8afd2e9c1d4cb82dcd4744ec294a327
+- kind: test
+- message: test: Add analytics aggregation integration tests (#2755)
+- checksum: 7ab27c8e49c7f8bcb6fe86382c6cfe9eca3fe105c8e5161aa5762e79b763b66e
