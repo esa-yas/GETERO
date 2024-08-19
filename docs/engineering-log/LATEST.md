@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19751
-- when: 2024-08-19T12:06:19Z
+- commit_index: 19752
+- when: 2024-08-19T13:51:17Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Upgrade LangChain and FastAPI dependencies behind feature flag
-- checksum: b26e94c24c10d28dd0d1e945f3f91e660c5c90ae5b780e20c3d9ba9c6d1b66eb
+- kind: feat
+- message: feat: Add project analytics burndown endpoints in API gateway
+- checksum: 327e4b373129913db8e446c8378ba6b7fe60c9773ba955a75cda3396fbe3de22
