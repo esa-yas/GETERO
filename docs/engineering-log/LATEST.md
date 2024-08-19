@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19743
-- when: 2024-08-19T06:04:04Z
+- commit_index: 19744
+- when: 2024-08-19T06:44:55Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix embedding batch size overflow (#2743)
-- checksum: a45c435124d511e91dab79385ce23d5de793aff28450e8fb050b0a789f407ebb
+- kind: feat
+- message: feat: Add read-replica routing guidance in docs behind feature flag
+- checksum: 5ceb569c6719db60dbdd224ae4aaabd60ac69a16ccf3ea89a3b688e46ae5c544
