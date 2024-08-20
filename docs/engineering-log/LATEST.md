@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19782
-- when: 2024-08-20T20:25:44Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 19783
+- when: 2024-08-20T20:41:29Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
 - kind: security
 - message: Isolate vector namespaces per organization
-- checksum: 8522d7a4eb7185dd9a6fe291c3938a596eda5053c0147a8056a9213c752b0f81
+- checksum: 284a7b3e29d5f1285229a09cb5a4ef230705dc37488222ff00e6c8a0c271e22e
