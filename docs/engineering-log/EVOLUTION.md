@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 19768 / 37897
+Progress: 19769 / 37897
 
-- `2024-08-17T02:04:48Z` — **Hannah Lind**: Pin Python dependency hashes in lockfile notes in API gateway
 - `2024-08-17T07:18:21Z` — **Jonah Blake**: Fix Grafana dashboard JSON invalid panel after incident review
 - `2024-08-17T07:53:34Z` — **Leo Petrov**: Upgrade LangChain and FastAPI dependencies after incident review
 - `2024-08-17T07:57:33Z` — **Diego Alvarez**: fix: Fix Grafana dashboard JSON invalid panel after incident review
@@ -44,3 +43,4 @@ Progress: 19768 / 37897
 - `2024-08-19T19:35:22Z` — **Elena Rossi**: test: Add analytics aggregation integration tests (#2766)
 - `2024-08-19T20:31:26Z` — **Elena Rossi**: fix: Fix embedding batch size overflow in API gateway
 - `2024-08-19T21:25:01Z` — **Ava Chen**: refactor: Split analytics compute from presentation APIs (#2768)
+- `2024-08-20T02:30:24Z` — **Ava Chen**: Add read-replica routing guidance in docs across packages
