@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 19779 / 37897
+Progress: 19780 / 37897
 
-- `2024-08-18T11:09:03Z` — **Amira Hassan**: Fix k8s probe path mismatch for AI service after incident review
 - `2024-08-18T12:31:07Z` — **Priya Nair**: docs: Document Kubernetes capacity planning (#2741)
 - `2024-08-18T19:44:19Z` — **Priya Nair**: fix: Fix Grafana dashboard JSON invalid panel in API gateway
 - `2024-08-19T06:04:04Z` — **Ava Chen**: fix: Fix embedding batch size overflow (#2743)
@@ -44,3 +43,4 @@ Progress: 19779 / 37897
 - `2024-08-20T16:34:03Z` — **Kai Nakamura**: perf: Optimize vector similarity search filters by org
 - `2024-08-20T16:44:09Z` — **Kai Nakamura**: Add automated workflow definition model across packages
 - `2024-08-20T18:05:51Z` — **Amira Hassan**: docs: Publish analytics metric catalog
+- `2024-08-20T19:24:37Z` — **Amira Hassan**: Add runbook for RAG reindex operations
