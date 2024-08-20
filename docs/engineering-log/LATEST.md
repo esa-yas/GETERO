@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19781
-- when: 2024-08-20T19:30:37Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 19782
+- when: 2024-08-20T20:25:44Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: test
-- message: Add load test fixtures for KPI endpoints with better error codes
-- checksum: 35966487f5be6823ad7c8d7b8a3da0c726f4eba453fa70fbcc1639550b5faabd
+- kind: security
+- message: Isolate vector namespaces per organization
+- checksum: 8522d7a4eb7185dd9a6fe291c3938a596eda5053c0147a8056a9213c752b0f81
