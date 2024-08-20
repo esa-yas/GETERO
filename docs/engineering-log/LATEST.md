@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19771
-- when: 2024-08-20T03:46:09Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 19772
+- when: 2024-08-20T09:02:04Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add load test fixtures for KPI endpoints
-- checksum: ad0cdcb7848c8cfeb1740aa47378565e6af16f064b87eeec98d68168892c1d09
+- kind: security
+- message: Redact PII from AI prompt logging
+- checksum: b90c7a602f91469d82c75e4b2613ddd1e00409fd27e78efe738b89f701437378
