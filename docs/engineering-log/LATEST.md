@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19778
-- when: 2024-08-20T16:44:09Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 19779
+- when: 2024-08-20T18:05:51Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: feat
-- message: Add automated workflow definition model across packages
-- checksum: 33ebe7b58cfe81462222f5c78e001692b73c26a3c0abf1aff3c275d8dd9612ab
+- kind: docs
+- message: docs: Publish analytics metric catalog
+- checksum: bad999ce91ad853581650d10204f817dccecbafef0653a6637d0a2d6a1ada6d9
