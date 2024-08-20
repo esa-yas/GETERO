@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19775
-- when: 2024-08-20T11:34:45Z
+- commit_index: 19776
+- when: 2024-08-20T16:19:01Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Pin Python dependency hashes in lockfile notes after incident review
-- checksum: 95094479f6124b6e7a261744767466c2ac271f9ee6f3e8d5280ef04d5187861d
+- kind: security
+- message: security: Enforce SSO session policy scaffolding behind feature flag
+- checksum: 2de5b432f90e812111ebea075b44b22fd8d36dd3cafdc6f25b6c24ee3b3aba8e
