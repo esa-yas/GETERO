@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19793
-- when: 2024-08-21T07:08:26Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 19794
+- when: 2024-08-21T07:25:56Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix workflow run stuck in running state after incident review
-- checksum: 958140b40ce6fa81665bc47969fe7f43894543a974a82f83418b440639110d44
+- kind: test
+- message: test: Add analytics aggregation integration tests with better error codes
+- checksum: b656f89adaf6f852d5eccd98cf0bf770b3bd4beea3998fee501466c127e51c01
