@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19796
-- when: 2024-08-21T07:32:56Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 19797
+- when: 2024-08-21T08:38:33Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: test
-- message: Add load test fixtures for KPI endpoints across packages
-- checksum: c9540bc8f70ff331e90f573c66037aa8b6d8c65154db29b253e80bf132a2e4e9
+- kind: feat
+- message: Add Prometheus metrics exposition behind feature flag
+- checksum: d66c2754a833cd1c76fad2643c0bf88090fc6daa9631035be88a655c8882757a
