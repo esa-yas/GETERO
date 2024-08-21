@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19820
-- when: 2024-08-21T18:42:10Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 19821
+- when: 2024-08-21T18:44:09Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Publish analytics metric catalog
-- checksum: d8bc4a2eb05f93dc4f4be33f96c62a1dfad8d3707b4dc3584206cd3377b10903
+- kind: refactor
+- message: refactor: Simplify vector metadata schema mapping
+- checksum: c1f1088c1394467a927b753888872e995211e9686b6ed7494dd81b08679b1224
