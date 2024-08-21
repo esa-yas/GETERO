@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 19799 / 37897
+Progress: 19800 / 37897
 
-- `2024-08-19T18:21:14Z` — **Grace Osei**: Fix k8s probe path mismatch for AI service in API gateway
 - `2024-08-19T18:40:16Z` — **Riley Brooks**: Add runbook for RAG reindex operations
 - `2024-08-19T18:51:21Z` — **Elena Rossi**: Parallelize analytics snapshot workers
 - `2024-08-19T18:59:20Z` — **Theo Martin**: fix: Fix embedding batch size overflow
@@ -44,3 +43,4 @@ Progress: 19799 / 37897
 - `2024-08-21T08:38:33Z` — **Kai Nakamura**: Add Prometheus metrics exposition behind feature flag
 - `2024-08-21T09:16:14Z` — **Kai Nakamura**: feat: Add learning analytics completion funnels for multi-tenant path
 - `2024-08-21T09:19:29Z` — **Leo Petrov**: docs: Update ADR for vector database choice (#2799)
+- `2024-08-21T09:41:15Z` — **Diego Alvarez**: Document AI microservice threat model with better error codes
