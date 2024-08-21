@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19791
-- when: 2024-08-21T04:26:41Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 19792
+- when: 2024-08-21T06:32:34Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add learning analytics completion funnels (#2791)
-- checksum: a636789551892062eb1f85a2d0af0e034b8b7deacf12be40d57d5c06fa300216
+- kind: chore
+- message: Upgrade LangChain and FastAPI dependencies after incident review
+- checksum: f7cb1bfb6732c383f8338c92f5284b8d384cd2f2cba72b2f3d455f5046ba2682
