@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 19787 / 37897
+Progress: 19788 / 37897
 
-- `2024-08-19T10:40:24Z` — **Marcus Webb**: fix: Fix AI JWT forwarding tenant claim (#2748)
 - `2024-08-19T10:58:04Z` — **Marcus Webb**: Document AI microservice threat model
 - `2024-08-19T11:44:30Z` — **Kai Nakamura**: refactor: Simplify vector metadata schema mapping in API gateway
 - `2024-08-19T12:06:19Z` — **Noah Okonkwo**: chore: Upgrade LangChain and FastAPI dependencies behind feature flag
@@ -44,3 +43,4 @@ Progress: 19787 / 37897
 - `2024-08-21T00:21:51Z` — **Diego Alvarez**: Add AI health and rag unit tests with better error codes
 - `2024-08-21T01:13:54Z` — **Amira Hassan**: Split analytics compute from presentation APIs with better error codes
 - `2024-08-21T01:19:55Z` — **Amira Hassan**: Bump Next.js to patched security release
+- `2024-08-21T02:17:23Z` — **Ava Chen**: Document AI microservice threat model
