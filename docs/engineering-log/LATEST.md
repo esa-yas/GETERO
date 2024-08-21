@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19798
-- when: 2024-08-21T09:16:14Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 19799
+- when: 2024-08-21T09:19:29Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add learning analytics completion funnels for multi-tenant path
-- checksum: 2bbda5ae0402f2602484159e8b20da0899f273f7a4e8d68c2d713cbba19bbfb8
+- kind: docs
+- message: docs: Update ADR for vector database choice (#2799)
+- checksum: 91a228ba2a8646f4892764b3e6ebfa8dda0f92bdd19d173fbb51310c93c80573
