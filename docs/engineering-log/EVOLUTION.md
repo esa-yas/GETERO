@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 19814 / 37897
+Progress: 19815 / 37897
 
-- `2024-08-20T11:34:45Z` — **Kai Nakamura**: chore: Pin Python dependency hashes in lockfile notes after incident review
 - `2024-08-20T16:19:01Z` — **Kai Nakamura**: security: Enforce SSO session policy scaffolding behind feature flag
 - `2024-08-20T16:34:03Z` — **Kai Nakamura**: perf: Optimize vector similarity search filters by org
 - `2024-08-20T16:44:09Z` — **Kai Nakamura**: Add automated workflow definition model across packages
@@ -44,3 +43,4 @@ Progress: 19814 / 37897
 - `2024-08-21T15:26:46Z` — **Marcus Webb**: refactor: Extract AI client gateway from API modules
 - `2024-08-21T15:27:08Z` — **Hannah Lind**: security: Redact PII from AI prompt logging in API gateway
 - `2024-08-21T16:30:28Z` — **Hannah Lind**: Fix k8s probe path mismatch for AI service with better error codes
+- `2024-08-21T16:55:27Z` — **Theo Martin**: chore: Align compose healthchecks across services behind feature flag
