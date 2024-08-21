@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19810
-- when: 2024-08-21T13:58:53Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 19811
+- when: 2024-08-21T14:55:15Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add learning analytics completion funnels behind feature flag
-- checksum: 33225e2b1f0be2d70392d3252beb2b6624afb7e0f17910d629a3352e0257886d
+- message: feat: Add analytics dashboards and widgets schema
+- checksum: a539f8fa37b3bb1a1f910363df213ff570bf21abd26a5c1f2f1d524ba3a77d4a
