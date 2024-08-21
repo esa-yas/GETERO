@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19795
-- when: 2024-08-21T07:26:32Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 19796
+- when: 2024-08-21T07:32:56Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: security
-- message: Enforce SSO session policy scaffolding behind feature flag
-- checksum: eafb4acdf2cc7ee48ee36c6d60f0519d90fe6f17432a4c722588e1cb7345c2d2
+- kind: test
+- message: Add load test fixtures for KPI endpoints across packages
+- checksum: c9540bc8f70ff331e90f573c66037aa8b6d8c65154db29b253e80bf132a2e4e9
