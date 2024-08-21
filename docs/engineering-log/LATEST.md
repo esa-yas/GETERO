@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19805
-- when: 2024-08-21T11:20:04Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 19806
+- when: 2024-08-21T11:29:00Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add distributed tracing hooks
-- checksum: 270505985e456cff4e7629687846b1f273e167cb8594feaeb5d7b98fa8c077dc
+- kind: fix
+- message: fix: Fix workflow run stuck in running state behind feature flag
+- checksum: 00de1322b475fbce94d345f22d04e27a2af7d7e876a7cb63f5c7297f8fa90b53
