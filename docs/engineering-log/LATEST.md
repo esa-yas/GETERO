@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19806
-- when: 2024-08-21T11:29:00Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 19807
+- when: 2024-08-21T11:58:29Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix workflow run stuck in running state behind feature flag
-- checksum: 00de1322b475fbce94d345f22d04e27a2af7d7e876a7cb63f5c7297f8fa90b53
+- kind: chore
+- message: Update CI to build AI docker image (#2807)
+- checksum: 3c880be9c0e9215eb2ee1651fe482d146f246462b336d9df3d27d44475f47883
