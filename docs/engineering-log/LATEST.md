@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19790
-- when: 2024-08-21T04:13:11Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 19791
+- when: 2024-08-21T04:26:41Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: perf
-- message: Cache embedding results for duplicate chunks
-- checksum: cc12d5bf0bd00ebf23832ffb41110e8bfd94c710ffc3ddcbe748dc8063490ed2
+- kind: feat
+- message: feat: Add learning analytics completion funnels (#2791)
+- checksum: a636789551892062eb1f85a2d0af0e034b8b7deacf12be40d57d5c06fa300216
