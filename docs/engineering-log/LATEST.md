@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19816
-- when: 2024-08-21T17:33:40Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 19817
+- when: 2024-08-21T17:37:13Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: security
-- message: security: Isolate vector namespaces per organization
-- checksum: 72d363dcc7fe5cd4516b4c1dd4982c4f35c048095bb28f66b1c3b58f248ffa71
+- kind: chore
+- message: chore: Pin Python dependency hashes in lockfile notes in API gateway
+- checksum: 711c73e3cef7ffa75993a1f04dc16d49c686f467cf448cc9ab12ef106c07dee3
