@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19809
-- when: 2024-08-21T13:39:14Z
+- commit_index: 19810
+- when: 2024-08-21T13:58:53Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
 - kind: feat
-- message: Add AI-generated executive report endpoint across packages
-- checksum: bafe62ba91e3236e0289760b55ebb4d4ba6e12e0872d598041afc08aad3fe462
+- message: feat: Add learning analytics completion funnels behind feature flag
+- checksum: 33225e2b1f0be2d70392d3252beb2b6624afb7e0f17910d629a3352e0257886d
