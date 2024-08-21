@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19786
-- when: 2024-08-21T01:13:54Z
+- commit_index: 19787
+- when: 2024-08-21T01:19:55Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: refactor
-- message: Split analytics compute from presentation APIs with better error codes
-- checksum: dbfaf529c70f2e7458d7b163c63f0e550d0bd8286ec596f72786c6f16edac10e
+- kind: chore
+- message: Bump Next.js to patched security release
+- checksum: d912c40176dfcea1352a6f7c7a0b564bbf737a896842bb01632daf169819535e
