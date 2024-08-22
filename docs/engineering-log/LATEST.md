@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19849
-- when: 2024-08-22T17:16:11Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 19850
+- when: 2024-08-22T17:44:22Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix Redis cache stampede on KPI endpoints (#2849)
-- checksum: 84df7c37ef2e1404a4afa584fc81bce5bb834854040426997940d88911012978
+- kind: feat
+- message: Add analytics dashboards and widgets schema
+- checksum: 0a83bbd86b4dae469bf6dd0d0920cd630fb435bb12cdd4e21f50e4cc05357822
