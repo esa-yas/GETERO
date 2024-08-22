@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19840
-- when: 2024-08-22T13:33:50Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 19841
+- when: 2024-08-22T13:59:35Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: refactor
-- message: Simplify vector metadata schema mapping across packages
-- checksum: 9ed117a0da8aba5b6e1bd55360d4fe713b0180bbdb83f32bcb9b209493b4733d
+- kind: feat
+- message: Add employee analytics retention metrics behind feature flag
+- checksum: 6bb0371fcc1e3c03a1d9f4b67f54e216bcc376a2af50ba146f864fdf5354b5dc
