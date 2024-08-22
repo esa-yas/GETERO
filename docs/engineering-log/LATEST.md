@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19855
-- when: 2024-08-22T19:43:56Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 19856
+- when: 2024-08-22T20:44:38Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add RAG document ingest pipeline in API gateway
-- checksum: c21e198e1b02fc65459eda41e0e801cff747d35e7452b3a783bb6212a7976259
+- kind: fix
+- message: Fix workflow run stuck in running state
+- checksum: 35d260766b3159d458418ce5fb1b5bc55e4ef5e67ae9cbc98034f2ae77d0cef1
