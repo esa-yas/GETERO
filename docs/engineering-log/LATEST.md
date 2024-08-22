@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19825
-- when: 2024-08-22T00:13:29Z
+- commit_index: 19826
+- when: 2024-08-22T01:02:16Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: test
-- message: Add load test fixtures for KPI endpoints (#2825)
-- checksum: 3c975dd5a03287734cac38ffd6f9078d69cb07ab321ccce76a0de7963acf84f3
+- kind: refactor
+- message: refactor: Refactor authentication service architecture after incident review
+- checksum: 74b041d387b4762673c8011b27ae245925df6e4250b08feb3494aeb76becea94
