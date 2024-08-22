@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19847
-- when: 2024-08-22T15:49:33Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 19848
+- when: 2024-08-22T17:10:39Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix RAG retriever empty corpus fallback in API gateway
-- checksum: 29620db994c51f291594862c92bce6960073ddd3476de47d9eed80d7e6887d2a
+- kind: feat
+- message: feat: Add company knowledge assistant chat API
+- checksum: ab8186d683c83ff04ae481f0129cdceb6f49c35c026048dbcbaa0a0cbb8f7777
