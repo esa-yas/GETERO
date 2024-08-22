@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19848
-- when: 2024-08-22T17:10:39Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 19849
+- when: 2024-08-22T17:16:11Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add company knowledge assistant chat API
-- checksum: ab8186d683c83ff04ae481f0129cdceb6f49c35c026048dbcbaa0a0cbb8f7777
+- kind: fix
+- message: fix: Fix Redis cache stampede on KPI endpoints (#2849)
+- checksum: 84df7c37ef2e1404a4afa584fc81bce5bb834854040426997940d88911012978
