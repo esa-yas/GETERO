@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19851
-- when: 2024-08-22T18:09:05Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 19852
+- when: 2024-08-22T18:12:14Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Publish analytics metric catalog in API gateway
-- checksum: b2767ae4c4fd7ff8dac561395ab8607f4df4636bfa2620421db757a481ca3147
+- kind: test
+- message: test: Add analytics aggregation integration tests in API gateway
+- checksum: dafe3d8052225ae99cb8fb5164f566978782eb705b85f3cbc26494d3216870a3
