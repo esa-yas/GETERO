@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19834
-- when: 2024-08-22T11:27:45Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 19835
+- when: 2024-08-22T12:08:24Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
 - kind: feat
-- message: Add Redis cache layer for analytics snapshots
-- checksum: 99e25f026af13a0ade019335bb72785dd71e9a2852f61d195047cff560d1e735
+- message: feat: Add revenue analytics aggregation jobs (#2835)
+- checksum: 5a746a5c9a9bf8c4b0c71b7df84a4fbd1aaaa40b2cf743b45df917ed70f53cb0
