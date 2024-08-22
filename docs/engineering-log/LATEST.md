@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19830
-- when: 2024-08-22T05:22:30Z
+- commit_index: 19831
+- when: 2024-08-22T05:22:31Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Introduce AI microservice FastAPI scaffold after incident review
-- checksum: 1fd7c75e2729b5050f5dd0bc9867405bcb890863fd9d7924bab2f12e5af943a1
+- kind: refactor
+- message: Split analytics compute from presentation APIs behind feature flag
+- checksum: 1a2eb615b0a350aa607a0234714f2756d108881e54fe860852db537e7541afd6
