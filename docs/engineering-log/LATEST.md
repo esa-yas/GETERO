@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19845
-- when: 2024-08-22T15:24:44Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 19846
+- when: 2024-08-22T15:33:22Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: docs
-- message: Update ADR for vector database choice across packages
-- checksum: cc43d3aa022d08a22e9704de89424a1cb040928c2eeef6a70bd5ff04d6a7d4e7
+- kind: chore
+- message: chore: Align compose healthchecks across services after incident review
+- checksum: 245b81ec6e5b9d6c6b43fc7e25de2387a5a8b93f0f611fa5411873fbaf0f7947
