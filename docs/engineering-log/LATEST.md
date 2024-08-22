@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19835
-- when: 2024-08-22T12:08:24Z
+- commit_index: 19836
+- when: 2024-08-22T12:49:48Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add revenue analytics aggregation jobs (#2835)
-- checksum: 5a746a5c9a9bf8c4b0c71b7df84a4fbd1aaaa40b2cf743b45df917ed70f53cb0
+- kind: fix
+- message: fix: Fix embedding batch size overflow (#2836)
+- checksum: 246a5a40770e9c0e6a1267976c926dcc3c87ef471ccd5a00d6f50c94133951fe
