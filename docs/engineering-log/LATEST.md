@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19839
-- when: 2024-08-22T13:23:39Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 19840
+- when: 2024-08-22T13:33:50Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: test
-- message: test: Expand e2e coverage for AI assistant UI
-- checksum: ab858b4790cadec62387a32941e4f9bdd974f9747db2d13df6e855b6c13412b9
+- kind: refactor
+- message: Simplify vector metadata schema mapping across packages
+- checksum: 9ed117a0da8aba5b6e1bd55360d4fe713b0180bbdb83f32bcb9b209493b4733d
