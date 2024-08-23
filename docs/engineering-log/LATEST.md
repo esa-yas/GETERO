@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19859
-- when: 2024-08-23T04:06:46Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 19860
+- when: 2024-08-23T07:01:17Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: security
-- message: Enforce SSO session policy scaffolding behind feature flag
-- checksum: 01a815b89ddc01649bc21523ba7b6a04a21666286bbfe53672d0bda9486ca6e1
+- kind: feat
+- message: Add vector store abstraction for knowledge docs
+- checksum: dd0d69bcad171ad6dbade3b2ef7baeb9db91d12abb0e3bc79112b42395e623b9
