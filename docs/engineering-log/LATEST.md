@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19883
-- when: 2024-08-23T19:07:01Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 19884
+- when: 2024-08-23T19:30:23Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: perf
-- message: Cache embedding results for duplicate chunks for multi-tenant path
-- checksum: bc2edc9921a5aa3b39fcab40ca14d14442a981320f604600beb0095eb0c7cb56
+- kind: refactor
+- message: refactor: Extract AI client gateway from API modules
+- checksum: d29f4c87cd22b391283650137bbbc347a8c682f5c702f3da78aa7e06ad7e8729
