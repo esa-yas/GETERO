@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19872
-- when: 2024-08-23T14:25:07Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 19873
+- when: 2024-08-23T15:13:29Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix analytics timezone bucket edges
-- checksum: f39a4199b74638cfd39712d86841c27990d122bbd1fb71df5d5270b7d39f9904
+- kind: feat
+- message: Add analytics dashboards and widgets schema in API gateway
+- checksum: 952563bf23aac5ac9c953b35760e0651adc98f50ae862dd43f6750fd4ad50956
