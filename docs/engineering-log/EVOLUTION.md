@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 19860 / 37897
+Progress: 19861 / 37897
 
-- `2024-08-21T18:44:09Z` — **Diego Alvarez**: refactor: Simplify vector metadata schema mapping
 - `2024-08-21T19:08:55Z` — **Diego Alvarez**: fix: Fix Redis cache stampede on KPI endpoints with better error codes
 - `2024-08-21T20:33:51Z` — **Grace Osei**: feat: Add LangGraph assistant state machine
 - `2024-08-21T20:55:06Z` — **Grace Osei**: test: Add workflow runner failure-path tests in API gateway
@@ -44,3 +43,4 @@ Progress: 19860 / 37897
 - `2024-08-23T00:13:31Z` — **Marcus Webb**: feat: Add RAG document ingest pipeline in API gateway
 - `2024-08-23T04:06:46Z` — **Jonah Blake**: Enforce SSO session policy scaffolding behind feature flag
 - `2024-08-23T07:01:17Z` — **Diego Alvarez**: Add vector store abstraction for knowledge docs
+- `2024-08-23T07:10:15Z` — **Diego Alvarez**: Fix embedding batch size overflow across packages
