@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19882
-- when: 2024-08-23T19:05:48Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 19883
+- when: 2024-08-23T19:07:01Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add Kubernetes deployment manifests
-- checksum: c0dc13f6fea3000a995acace72702c031fbf213773a66aa8ea8942cf12e51b99
+- kind: perf
+- message: Cache embedding results for duplicate chunks for multi-tenant path
+- checksum: bc2edc9921a5aa3b39fcab40ca14d14442a981320f604600beb0095eb0c7cb56
