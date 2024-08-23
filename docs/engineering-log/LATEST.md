@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19870
-- when: 2024-08-23T14:00:18Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 19871
+- when: 2024-08-23T14:16:32Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: docs
-- message: Publish analytics metric catalog (#2870)
-- checksum: 7270b0405f72f13649768154c56b4eb60db7f1bd8312dca6b9e63c3e33f7e7b6
+- kind: feat
+- message: feat: Add natural language analytics query agent
+- checksum: aebe165c05c571d9fba5a26d4faf289158615081e6a6eb629a98c5b2c3a2e9ae
