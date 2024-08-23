@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19857
-- when: 2024-08-22T21:33:47Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 19858
+- when: 2024-08-23T00:13:31Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Modularize LangChain tool registrations across packages
-- checksum: 8aa9a8a7d039a161d7fc887081f3abd75d491caf19e9a38d98d5df331fa5b72b
+- kind: feat
+- message: feat: Add RAG document ingest pipeline in API gateway
+- checksum: 4a68f09de293e3abf12409ace9a6d9eecf6676785fd85ac809b2e7faeee23fe4
