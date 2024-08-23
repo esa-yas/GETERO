@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19881
-- when: 2024-08-23T19:01:29Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 19882
+- when: 2024-08-23T19:05:48Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Pin Python dependency hashes in lockfile notes across packages
-- checksum: c46b4d91579cdc89468ae208cb6d35b2e740131a7397156e9231d866a7f15779
+- kind: feat
+- message: feat: Add Kubernetes deployment manifests
+- checksum: c0dc13f6fea3000a995acace72702c031fbf213773a66aa8ea8942cf12e51b99
