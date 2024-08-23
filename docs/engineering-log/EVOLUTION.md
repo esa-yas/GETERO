@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 19863 / 37897
+Progress: 19864 / 37897
 
-- `2024-08-21T20:55:06Z` — **Grace Osei**: test: Add workflow runner failure-path tests in API gateway
 - `2024-08-22T00:13:29Z` — **Diego Alvarez**: Add load test fixtures for KPI endpoints (#2825)
 - `2024-08-22T01:02:16Z` — **Diego Alvarez**: refactor: Refactor authentication service architecture after incident review
 - `2024-08-22T01:16:51Z` — **Grace Osei**: refactor: Simplify vector metadata schema mapping after incident review
@@ -44,3 +43,4 @@ Progress: 19863 / 37897
 - `2024-08-23T07:10:15Z` — **Diego Alvarez**: Fix embedding batch size overflow across packages
 - `2024-08-23T08:39:33Z` — **Grace Osei**: Fix embedding batch size overflow (#2862)
 - `2024-08-23T08:48:02Z` — **Jonah Blake**: Add AI-generated executive report endpoint for multi-tenant path
+- `2024-08-23T09:34:40Z` — **Diego Alvarez**: docs: Update ADR for vector database choice
