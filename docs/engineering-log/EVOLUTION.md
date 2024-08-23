@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 19861 / 37897
+Progress: 19862 / 37897
 
-- `2024-08-21T19:08:55Z` — **Diego Alvarez**: fix: Fix Redis cache stampede on KPI endpoints with better error codes
 - `2024-08-21T20:33:51Z` — **Grace Osei**: feat: Add LangGraph assistant state machine
 - `2024-08-21T20:55:06Z` — **Grace Osei**: test: Add workflow runner failure-path tests in API gateway
 - `2024-08-22T00:13:29Z` — **Diego Alvarez**: Add load test fixtures for KPI endpoints (#2825)
@@ -44,3 +43,4 @@ Progress: 19861 / 37897
 - `2024-08-23T04:06:46Z` — **Jonah Blake**: Enforce SSO session policy scaffolding behind feature flag
 - `2024-08-23T07:01:17Z` — **Diego Alvarez**: Add vector store abstraction for knowledge docs
 - `2024-08-23T07:10:15Z` — **Diego Alvarez**: Fix embedding batch size overflow across packages
+- `2024-08-23T08:39:33Z` — **Grace Osei**: Fix embedding batch size overflow (#2862)
