@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 19884 / 37897
+Progress: 19885 / 37897
 
-- `2024-08-22T15:24:44Z` — **Kai Nakamura**: Update ADR for vector database choice across packages
 - `2024-08-22T15:33:22Z` — **Ava Chen**: chore: Align compose healthchecks across services after incident review
 - `2024-08-22T15:49:33Z` — **Ava Chen**: Fix RAG retriever empty corpus fallback in API gateway
 - `2024-08-22T17:10:39Z` — **Amira Hassan**: feat: Add company knowledge assistant chat API
@@ -44,3 +43,4 @@ Progress: 19884 / 37897
 - `2024-08-23T19:05:48Z` — **Leo Petrov**: feat: Add Kubernetes deployment manifests
 - `2024-08-23T19:07:01Z` — **Elena Rossi**: Cache embedding results for duplicate chunks for multi-tenant path
 - `2024-08-23T19:30:23Z` — **Sofia Park**: refactor: Extract AI client gateway from API modules
+- `2024-08-23T20:09:07Z` — **Riley Brooks**: feat: Add read-replica routing guidance in docs behind feature flag

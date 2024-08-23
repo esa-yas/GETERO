@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19884
-- when: 2024-08-23T19:30:23Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 19885
+- when: 2024-08-23T20:09:07Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Extract AI client gateway from API modules
-- checksum: d29f4c87cd22b391283650137bbbc347a8c682f5c702f3da78aa7e06ad7e8729
+- kind: feat
+- message: feat: Add read-replica routing guidance in docs behind feature flag
+- checksum: f4b8ee0a7d00c201c1fcd8cbdf122844fec5c236704fed8ea754c7711aac83e8
