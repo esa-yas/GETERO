@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19873
-- when: 2024-08-23T15:13:29Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 19874
+- when: 2024-08-23T15:44:06Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: feat
-- message: Add analytics dashboards and widgets schema in API gateway
-- checksum: 952563bf23aac5ac9c953b35760e0651adc98f50ae862dd43f6750fd4ad50956
+- kind: test
+- message: test: Add analytics aggregation integration tests with better error codes
+- checksum: 890a2c518c7f14249390bf2df964d2fff47021810fc4a73efbff88bc17c53ca2
