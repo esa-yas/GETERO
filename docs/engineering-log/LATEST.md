@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19888
-- when: 2024-08-24T01:48:40Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 19889
+- when: 2024-08-24T05:32:52Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add AI health and rag unit tests behind feature flag
-- checksum: d9fa5a123986eb15a419978bf65c5a1f7ffbe9524212f11e23ad5f9095639571
+- kind: chore
+- message: chore: Bump Next.js to patched security release
+- checksum: a230eff3db45d2c994959a796596270a9ec180f1d224cc6074d2de499848a35c
