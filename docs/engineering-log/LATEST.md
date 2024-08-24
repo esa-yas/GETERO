@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19890
-- when: 2024-08-24T10:27:20Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 19891
+- when: 2024-08-24T11:44:28Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add vector store abstraction for knowledge docs with better error codes
-- checksum: e605e6164b7efd5fdbabe19c5cdd3bcab1a940bedae8532d0a1c3eca6d80d13c
+- kind: fix
+- message: fix: Fix AI JWT forwarding tenant claim
+- checksum: bb4ff34dff0ec932f72b5126965f5fa85327005992bc1835d691c46c29eea621
