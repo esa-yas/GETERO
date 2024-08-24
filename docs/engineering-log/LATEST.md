@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19892
-- when: 2024-08-24T13:28:43Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 19893
+- when: 2024-08-24T16:55:10Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add AI health and rag unit tests in API gateway
-- checksum: 5dabf29ac7d272d3a43c49464fe9b869f1949bae77f1273a068f6cb021448a94
+- kind: docs
+- message: docs: Add runbook for RAG reindex operations
+- checksum: c7ca2dca244f508c6ad4eaca3da56d742d9b24eb2d3f27d68e388ab724dc3412
