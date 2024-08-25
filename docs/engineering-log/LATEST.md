@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19897
-- when: 2024-08-24T20:48:54Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 19898
+- when: 2024-08-25T00:19:31Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: docs
-- message: Document AI microservice threat model in API gateway
-- checksum: c5f10acc19b9b06c96fb303f470518d53d1c11120b2c9746e137f41cc1624018
+- kind: chore
+- message: chore: Pin Python dependency hashes in lockfile notes
+- checksum: 57d4ba6f5980e8fd7c086a3ca6ef5f4c4fb62fab429fe0b389bfbac817b9d874
