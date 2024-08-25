@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19903
-- when: 2024-08-25T15:40:39Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 19904
+- when: 2024-08-25T16:01:20Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: docs
-- message: Publish analytics metric catalog after incident review
-- checksum: 1dddf8b2b1b1a1e6111b057ec203573f4e38a73d6ba05345fa356ff41573f98b
+- kind: security
+- message: security: Harden service-to-service mTLS documentation with better error codes
+- checksum: 4664085e35aa779ff2a8600e9a292a5b0256c430747c062ad870f939c66096a4
