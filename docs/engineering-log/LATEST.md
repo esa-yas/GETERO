@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19907
-- when: 2024-08-25T17:29:30Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 19908
+- when: 2024-08-25T20:22:42Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: docs
-- message: Add runbook for RAG reindex operations in API gateway
-- checksum: d7267ec43e243470b5f731c08412328b55020a7c71b4aa089777a779bfa88f91
+- kind: fix
+- message: Fix RAG retriever empty corpus fallback
+- checksum: 44b78e6fd0ad0e1a8218c3444840e709187746817b7ebd8556fab8bf1d45ff56
