@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19905
-- when: 2024-08-25T16:52:56Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 19906
+- when: 2024-08-25T17:11:52Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Reduce AI cold-start with model warm pool notes
-- checksum: 0e39dd5db5d1bc56187c5032b67ceb4a6b2331d47fbc7f87c45eeddf52db79f1
+- kind: fix
+- message: fix: Fix workflow run stuck in running state for multi-tenant path
+- checksum: 336cf33faa5f786bb563c4b0d068e39463592c9682c73e2494ef2191a05fdac0
