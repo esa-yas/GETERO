@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19901
-- when: 2024-08-25T11:02:51Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 19902
+- when: 2024-08-25T12:55:16Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: chore
-- message: Update CI to build AI docker image (#2901)
-- checksum: 9f331abd44ba734d6570ae647fd53e5c3b9a708bcf400a7a421df3089e0badb6
+- kind: refactor
+- message: Split analytics compute from presentation APIs
+- checksum: f2ff1f877073bfd15e045ff7f310880861177d6bab3c3c61c6fc8d82c6cadcfc
