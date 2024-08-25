@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19899
-- when: 2024-08-25T05:13:27Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 19900
+- when: 2024-08-25T05:24:02Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: test
-- message: Add analytics aggregation integration tests in API gateway
-- checksum: a2aa452965b8bf78180e407c92067bc8cf117520a8dc203f0c14b5f78150eb56
+- kind: fix
+- message: fix: Fix AI JWT forwarding tenant claim with better error codes
+- checksum: 173637807e5f327e3148ee69cf9dd40e9332a302df2a40b4870fe817d134282d
