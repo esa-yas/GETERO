@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19910
-- when: 2024-08-25T20:59:01Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 19911
+- when: 2024-08-25T23:05:59Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: refactor
-- message: Simplify vector metadata schema mapping after incident review
-- checksum: 5c15fc91be4605e93123b88019cec758473edee991b3492229f2cebab60f1748
+- kind: feat
+- message: feat: Add meeting summary generation workflow across packages
+- checksum: 508e15deec83dd21a07f344f82ca52260bbc26045f329985837d7f95b3f5d439
