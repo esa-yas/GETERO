@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 19900 / 37897
+Progress: 19901 / 37897
 
-- `2024-08-23T07:10:15Z` — **Diego Alvarez**: Fix embedding batch size overflow across packages
 - `2024-08-23T08:39:33Z` — **Grace Osei**: Fix embedding batch size overflow (#2862)
 - `2024-08-23T08:48:02Z` — **Jonah Blake**: Add AI-generated executive report endpoint for multi-tenant path
 - `2024-08-23T09:34:40Z` — **Diego Alvarez**: docs: Update ADR for vector database choice
@@ -44,3 +43,4 @@ Progress: 19900 / 37897
 - `2024-08-25T00:19:31Z` — **Ava Chen**: chore: Pin Python dependency hashes in lockfile notes
 - `2024-08-25T05:13:27Z` — **Kai Nakamura**: Add analytics aggregation integration tests in API gateway
 - `2024-08-25T05:24:02Z` — **Sofia Park**: fix: Fix AI JWT forwarding tenant claim with better error codes
+- `2024-08-25T11:02:51Z` — **Marcus Webb**: Update CI to build AI docker image (#2901)
