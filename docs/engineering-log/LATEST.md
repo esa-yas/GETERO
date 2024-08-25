@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19906
-- when: 2024-08-25T17:11:52Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 19907
+- when: 2024-08-25T17:29:30Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix workflow run stuck in running state for multi-tenant path
-- checksum: 336cf33faa5f786bb563c4b0d068e39463592c9682c73e2494ef2191a05fdac0
+- kind: docs
+- message: Add runbook for RAG reindex operations in API gateway
+- checksum: d7267ec43e243470b5f731c08412328b55020a7c71b4aa089777a779bfa88f91
