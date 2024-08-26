@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19932
-- when: 2024-08-26T12:42:02Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 19933
+- when: 2024-08-26T13:21:13Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Pin Python dependency hashes in lockfile notes with better error codes
-- checksum: c4c5e94cbd4a04979635f497188fd2ce35f28fd1880c6836574eddc07f752e24
+- kind: security
+- message: security: Add allowlist for outbound AI tool calls after incident review
+- checksum: d410f9e1aca83cf2c904eadc31161570359b388a54aca52c2192640a99fbd2b0
