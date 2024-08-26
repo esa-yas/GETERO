@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19917
-- when: 2024-08-26T08:14:17Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 19918
+- when: 2024-08-26T08:23:47Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Update ADR for vector database choice
-- checksum: 0c7fdabca4bd4f608425f80098dd95ecccc66fa18abc9712955659da5c787bd8
+- kind: chore
+- message: chore: Update CI to build AI docker image in API gateway
+- checksum: 706fe658d6899e5fd7a1b54bd0030fae5123bfb24c9810d5b618dda2e927208e
