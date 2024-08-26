@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19931
-- when: 2024-08-26T12:24:21Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 19932
+- when: 2024-08-26T12:42:02Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add company knowledge assistant chat API
-- checksum: 934e98c90e28ac8fac229b3e49850f779c74eacafca8bb70fae17526f4250d47
+- kind: chore
+- message: chore: Pin Python dependency hashes in lockfile notes with better error codes
+- checksum: c4c5e94cbd4a04979635f497188fd2ce35f28fd1880c6836574eddc07f752e24
