@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 19941 / 37897
+Progress: 19942 / 37897
 
-- `2024-08-25T12:55:16Z` — **Leo Petrov**: Split analytics compute from presentation APIs
 - `2024-08-25T15:40:39Z` — **Riley Brooks**: Publish analytics metric catalog after incident review
 - `2024-08-25T16:01:20Z` — **Noah Okonkwo**: security: Harden service-to-service mTLS documentation with better error codes
 - `2024-08-25T16:52:56Z` — **Marcus Webb**: perf: Reduce AI cold-start with model warm pool notes
@@ -44,3 +43,4 @@ Progress: 19941 / 37897
 - `2024-08-26T15:57:07Z` — **Diego Alvarez**: feat: Add chroma vector service to compose stack
 - `2024-08-26T16:17:11Z` — **Leo Petrov**: Add custom saved report builder
 - `2024-08-26T16:19:13Z` — **Leo Petrov**: Update CI to build AI docker image for multi-tenant path
+- `2024-08-26T16:25:49Z` — **Theo Martin**: refactor: Extract AI client gateway from API modules for multi-tenant path

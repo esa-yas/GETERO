@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19941
-- when: 2024-08-26T16:19:13Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 19942
+- when: 2024-08-26T16:25:49Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: chore
-- message: Update CI to build AI docker image for multi-tenant path
-- checksum: d8c0e8a9d76d6f665483605f2947ae234dd249ef1e9547601124517954a00389
+- kind: refactor
+- message: refactor: Extract AI client gateway from API modules for multi-tenant path
+- checksum: d65b952d49fef9882fa291c2283c413018a4304d8c40d52d318ec14d4d62fcbc
