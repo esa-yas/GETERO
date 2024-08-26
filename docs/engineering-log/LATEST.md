@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19923
-- when: 2024-08-26T09:58:20Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 19924
+- when: 2024-08-26T10:14:16Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix Grafana dashboard JSON invalid panel (#2923)
-- checksum: 11eb3db818f14e8fcd04bbc0b2a967d8065e1e6be38a3e9563dad63bcbd5b674
+- kind: perf
+- message: Tune Postgres work_mem for report queries
+- checksum: 2a89fb08307384b7ed42a5fe499da8ef0e853d20c984c60d9e31efd306f68400
