@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19947
-- when: 2024-08-26T20:40:49Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 19948
+- when: 2024-08-26T20:46:11Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
 - kind: refactor
-- message: Extract AI client gateway from API modules after incident review
-- checksum: 85398701c06b106b86922aacc85ce1c4c4d1e0910066ec1a7ee60111badf5511
+- message: Split analytics compute from presentation APIs
+- checksum: 4a562012b7a1e2d63b855a3c1c2a8d9636fe0e1fbc2dda94e519804734eedaf9
