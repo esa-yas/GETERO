@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19925
-- when: 2024-08-26T10:17:00Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 19926
+- when: 2024-08-26T10:21:37Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Tune Postgres work_mem for report queries
-- checksum: 3e7391d0932b789192626081639ad7d4a72d25ebe625efa6e81433251ce9d5f0
+- kind: refactor
+- message: refactor: Split analytics compute from presentation APIs after incident review
+- checksum: 991b6ae4b17ebb9b803b0134295bf6a748a4436e2b95fdb54db181a1ed8f85f4
