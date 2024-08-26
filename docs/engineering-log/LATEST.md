@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19945
-- when: 2024-08-26T18:56:46Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 19946
+- when: 2024-08-26T19:49:20Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix embedding batch size overflow in API gateway
-- checksum: f9cd78a856940660b0fe5d4369a7bfed33f005d0010c791f2ff25d5bbc7aba75
+- kind: perf
+- message: perf: Optimize vector similarity search filters by org with better error codes
+- checksum: 815a8d8b0a433b6b65d784ba0482ee9b55e4b02b917c8f9267df0e426560fb9f
