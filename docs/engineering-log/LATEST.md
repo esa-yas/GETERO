@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19916
-- when: 2024-08-26T08:11:14Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 19917
+- when: 2024-08-26T08:14:17Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: chore
-- message: Bump Next.js to patched security release
-- checksum: 2de56fb130bc73a8e92e76f1fa197fd8f401d2559726b1e2fc4dda2baeaa6d6b
+- kind: docs
+- message: docs: Update ADR for vector database choice
+- checksum: 0c7fdabca4bd4f608425f80098dd95ecccc66fa18abc9712955659da5c787bd8

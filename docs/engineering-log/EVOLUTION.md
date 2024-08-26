@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 19916 / 37897
+Progress: 19917 / 37897
 
-- `2024-08-23T16:21:20Z` — **Kai Nakamura**: Add runbook for RAG reindex operations
 - `2024-08-23T16:53:30Z` — **Noah Okonkwo**: Split analytics compute from presentation APIs
 - `2024-08-23T17:20:02Z` — **Kai Nakamura**: fix: Fix embedding batch size overflow across packages
 - `2024-08-23T18:57:12Z` — **Kai Nakamura**: Add revenue analytics aggregation jobs (#2880)
@@ -44,3 +43,4 @@ Progress: 19916 / 37897
 - `2024-08-26T07:37:07Z` — **Ava Chen**: security: Harden service-to-service mTLS documentation (#2914)
 - `2024-08-26T07:47:51Z` — **Amira Hassan**: Bump Next.js to patched security release behind feature flag
 - `2024-08-26T08:11:14Z` — **Noah Okonkwo**: Bump Next.js to patched security release
+- `2024-08-26T08:14:17Z` — **Sofia Park**: docs: Update ADR for vector database choice
