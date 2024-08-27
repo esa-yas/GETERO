@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19974
-- when: 2024-08-27T17:40:56Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 19975
+- when: 2024-08-27T19:37:49Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add revenue analytics aggregation jobs
-- checksum: f61b2a52e69701a56fb80d273b157d091932776884e8926a14291f9daddea939
+- kind: refactor
+- message: refactor: Simplify vector metadata schema mapping in API gateway
+- checksum: 6426e730a1eac9713e38f9dfb260d5957f5dd3490173b4d234f14fc4410bbf69
