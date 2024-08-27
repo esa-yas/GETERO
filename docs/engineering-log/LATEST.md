@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19951
-- when: 2024-08-27T00:50:37Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 19952
+- when: 2024-08-27T01:22:44Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: feat
-- message: Add natural language analytics query agent
-- checksum: de378695a2ba18586dd2a350b29de2088bcc92b2e20ae2d8c2e9b35b31035d1e
+- kind: refactor
+- message: refactor: Refactor authentication service architecture for multi-tenant path
+- checksum: f5b40d5c9c9e900d436a43635b0880bffd30cfe3426470508a27aa65d8c840ab
