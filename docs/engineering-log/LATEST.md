@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19965
-- when: 2024-08-27T12:00:06Z
+- commit_index: 19966
+- when: 2024-08-27T12:19:07Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: feat
-- message: Add Kubernetes deployment manifests
-- checksum: 12f59af02d4e174359cf6d51061c6d8753704ee5b8ae67d8367845ad1ec09127
+- kind: fix
+- message: fix: Fix analytics timezone bucket edges (#2966)
+- checksum: b4bc5f39f58608d34640d52ce25497d7f8f721671a467dd7681dcd99a92baedf
