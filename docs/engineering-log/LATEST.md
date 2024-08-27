@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19960
-- when: 2024-08-27T09:03:48Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 19961
+- when: 2024-08-27T09:08:26Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
 - kind: feat
-- message: Add learning analytics completion funnels behind feature flag
-- checksum: 2b8321de01a1087ca907ffd9c1d8755baa24739dd51581c1acdad29b1a697e05
+- message: Add automated workflow definition model (#2961)
+- checksum: e74a79781cfcfc4a1d94f8ae52e90a25ec074a572f1e4ca6a8af29e469f8f9fe
