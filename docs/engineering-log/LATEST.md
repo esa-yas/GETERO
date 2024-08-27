@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19959
-- when: 2024-08-27T08:27:30Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 19960
+- when: 2024-08-27T09:03:48Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Parallelize analytics snapshot workers for multi-tenant path
-- checksum: 2d66d6c3d20326cc71fb8ac6ae8d7e16a84cdd154f84ad2f2f0840efdf5d38fe
+- kind: feat
+- message: Add learning analytics completion funnels behind feature flag
+- checksum: 2b8321de01a1087ca907ffd9c1d8755baa24739dd51581c1acdad29b1a697e05
