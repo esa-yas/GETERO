@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 19972 / 37897
+Progress: 19973 / 37897
 
-- `2024-08-26T13:21:13Z` — **Riley Brooks**: security: Add allowlist for outbound AI tool calls after incident review
 - `2024-08-26T13:44:37Z` — **Jonah Blake**: Refactor authentication service architecture behind feature flag
 - `2024-08-26T13:50:20Z` — **Riley Brooks**: Add employee analytics retention metrics
 - `2024-08-26T13:51:58Z` — **Ava Chen**: feat: Add LangGraph assistant state machine
@@ -44,3 +43,4 @@ Progress: 19972 / 37897
 - `2024-08-27T14:06:39Z` — **Riley Brooks**: Expand e2e coverage for AI assistant UI (#2970)
 - `2024-08-27T14:31:16Z` — **Riley Brooks**: docs: Document Kubernetes capacity planning behind feature flag
 - `2024-08-27T14:44:16Z` — **Grace Osei**: refactor: Refactor authentication service architecture (#2972)
+- `2024-08-27T15:10:22Z` — **Ava Chen**: Document AI microservice threat model behind feature flag
