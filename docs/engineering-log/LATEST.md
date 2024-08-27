@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19954
-- when: 2024-08-27T03:49:49Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 19955
+- when: 2024-08-27T05:02:51Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: test
-- message: Expand e2e coverage for AI assistant UI after incident review
-- checksum: 2ae6b9b72e647bb628ae8930df5911ebbd1a3d82fdbd4cbe44f47cb55733f46f
+- kind: fix
+- message: fix: Fix Grafana dashboard JSON invalid panel for multi-tenant path
+- checksum: f87257bddbb862d9ee56e8091a1749537103eb4852efb2e3a9fbd610605fb965
