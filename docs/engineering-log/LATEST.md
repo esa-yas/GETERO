@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19968
-- when: 2024-08-27T13:15:59Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 19969
+- when: 2024-08-27T13:40:26Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
 - kind: feat
-- message: Add LangGraph assistant state machine after incident review
-- checksum: 6d21912f5950132cca887f26199fad46ab4c30af1abe32ce4d86ed2f492230b3
+- message: feat: Add Prometheus metrics exposition (#2969)
+- checksum: 5da8c6cc5c40c36f10804cf11c268f2f7c4fc2e7d0d49ca076fac20b98dcc072
