@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19966
-- when: 2024-08-27T12:19:07Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 19967
+- when: 2024-08-27T12:22:24Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
 - kind: fix
-- message: fix: Fix analytics timezone bucket edges (#2966)
-- checksum: b4bc5f39f58608d34640d52ce25497d7f8f721671a467dd7681dcd99a92baedf
+- message: Fix workflow run stuck in running state
+- checksum: 2d5a84cb63df87c708fea83ba52015178d5716776ccecec52ba721eddf91c1bc
