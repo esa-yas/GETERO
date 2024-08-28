@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19976
-- when: 2024-08-28T00:42:54Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 19977
+- when: 2024-08-28T03:03:57Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: refactor
-- message: Split analytics compute from presentation APIs
-- checksum: f2b102137ac7b4ef41fa94875078814b4d8e4a2ce8830d1ddd1150b21703fc4e
+- kind: docs
+- message: docs: Document Kubernetes capacity planning after incident review
+- checksum: dec39b74092eea97fde8a3ed304c27d0549d4d3a2211dcfc9b12313d146ed829
