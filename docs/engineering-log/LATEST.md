@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19996
-- when: 2024-08-28T17:21:42Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 19997
+- when: 2024-08-28T17:41:35Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: chore
-- message: Align compose healthchecks across services for multi-tenant path
-- checksum: 4aa7a00cd43ce766fd119b6a1b6ae9f95c300e32a8a5c730192b501cd0c377f9
+- kind: docs
+- message: docs: Document Kubernetes capacity planning (#2997)
+- checksum: 2477c30c88030789bd6eceb91a700c0079066592b7ce6d4c48884ff11cb87e40
