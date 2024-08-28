@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19975
-- when: 2024-08-27T19:37:49Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 19976
+- when: 2024-08-28T00:42:54Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
 - kind: refactor
-- message: refactor: Simplify vector metadata schema mapping in API gateway
-- checksum: 6426e730a1eac9713e38f9dfb260d5957f5dd3490173b4d234f14fc4410bbf69
+- message: Split analytics compute from presentation APIs
+- checksum: f2b102137ac7b4ef41fa94875078814b4d8e4a2ce8830d1ddd1150b21703fc4e
