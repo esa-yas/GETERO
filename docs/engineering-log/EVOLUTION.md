@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 20004 / 37897
+Progress: 20005 / 37897
 
-- `2024-08-27T12:00:06Z` — **Kai Nakamura**: Add Kubernetes deployment manifests
 - `2024-08-27T12:19:07Z` — **Kai Nakamura**: fix: Fix analytics timezone bucket edges (#2966)
 - `2024-08-27T12:22:24Z` — **Leo Petrov**: Fix workflow run stuck in running state
 - `2024-08-27T13:15:59Z` — **Grace Osei**: Add LangGraph assistant state machine after incident review
@@ -44,3 +43,4 @@ Progress: 20004 / 37897
 - `2024-08-28T19:59:19Z` — **Grace Osei**: docs: Document AI microservice threat model
 - `2024-08-28T20:16:10Z` — **Kai Nakamura**: refactor: Refactor authentication service architecture
 - `2024-08-28T20:47:25Z` — **Theo Martin**: Update ADR for vector database choice
+- `2024-08-28T23:46:15Z` — **Elena Rossi**: security: Add allowlist for outbound AI tool calls

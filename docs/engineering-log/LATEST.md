@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20004
-- when: 2024-08-28T20:47:25Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 20005
+- when: 2024-08-28T23:46:15Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: docs
-- message: Update ADR for vector database choice
-- checksum: f7217972f6106bc906ca528a394812eb38b55ef8402f5b927b151992416346f3
+- kind: security
+- message: security: Add allowlist for outbound AI tool calls
+- checksum: 5c73c515b40194f1077fb6ac5df67e2929db9d7aae48d68d4d6641a49035dbf3
