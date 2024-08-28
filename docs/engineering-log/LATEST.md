@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19993
-- when: 2024-08-28T15:06:27Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 19994
+- when: 2024-08-28T15:49:13Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add Kubernetes deployment manifests
-- checksum: 1ffa96751fccc7e12b1b6ba82455fed54e69e93293863b906683ac74950854ef
+- message: Add Prometheus metrics exposition
+- checksum: fc95510bc2b56e8140eb373e5050eeeb91b9f28e3237ae4a5112daf582ae336e
