@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19992
-- when: 2024-08-28T14:29:58Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 19993
+- when: 2024-08-28T15:06:27Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Modularize LangChain tool registrations for multi-tenant path
-- checksum: f0867bedaa1f5bdfc98ba6910e7ac4985d29a8e288750582194ea7bf062e6d4b
+- kind: feat
+- message: feat: Add Kubernetes deployment manifests
+- checksum: 1ffa96751fccc7e12b1b6ba82455fed54e69e93293863b906683ac74950854ef
