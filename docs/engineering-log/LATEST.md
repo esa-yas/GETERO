@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19994
-- when: 2024-08-28T15:49:13Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 19995
+- when: 2024-08-28T16:57:44Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: feat
-- message: Add Prometheus metrics exposition
-- checksum: fc95510bc2b56e8140eb373e5050eeeb91b9f28e3237ae4a5112daf582ae336e
+- kind: perf
+- message: perf: Parallelize analytics snapshot workers
+- checksum: 526fd64c4c4e9b2aadaa51af03b06b361dd17dbfe909e518e778e255513fcfae
