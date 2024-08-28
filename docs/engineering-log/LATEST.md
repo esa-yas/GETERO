@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19986
-- when: 2024-08-28T11:28:57Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 19987
+- when: 2024-08-28T11:30:06Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: feat
-- message: Add distributed tracing hooks after incident review
-- checksum: d3e507a2eb8bf3e371885b5a8b089afcd58ca5d93940c20067f1a4dda9d44744
+- kind: perf
+- message: Reduce AI cold-start with model warm pool notes after incident review
+- checksum: 7d85effb0243e6fdc7a88bef0fd539d0d52a8e906becf1820306b7a44dce204e
