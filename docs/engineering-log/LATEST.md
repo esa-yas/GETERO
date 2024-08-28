@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19980
-- when: 2024-08-28T08:32:55Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 19981
+- when: 2024-08-28T09:01:31Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix RAG retriever empty corpus fallback (#2980)
-- checksum: 410db0856f6b2d99b8e7f75eaa5c0f683de823b9c13ff111826729e2d9db5b90
+- kind: chore
+- message: chore: Bump Next.js to patched security release with better error codes
+- checksum: a711acf52c62a0527ff457fafac8440bd068f1fc93fab88b6f47cbb58e4f7b0b
