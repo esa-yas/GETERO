@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 19979
-- when: 2024-08-28T07:20:00Z
+- commit_index: 19980
+- when: 2024-08-28T08:32:55Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
 - kind: fix
-- message: Fix workflow run stuck in running state in API gateway
-- checksum: 87f499da9c7789b46568c42dc980bb42e032f51fb52a00ce320903b721d22afe
+- message: Fix RAG retriever empty corpus fallback (#2980)
+- checksum: 410db0856f6b2d99b8e7f75eaa5c0f683de823b9c13ff111826729e2d9db5b90
