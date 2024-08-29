@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20019
-- when: 2024-08-29T09:57:50Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 20020
+- when: 2024-08-29T10:35:53Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: refactor
-- message: Modularize LangChain tool registrations for multi-tenant path
-- checksum: cc33d0d30a8b6440a3070d31c1fa2fa463819f7110efc5aa13162da3df8ccbb7
+- kind: fix
+- message: Fix workflow run stuck in running state
+- checksum: 422e8b325d6435fef3e42d77d22156c5cbd0344ce4b55de0785756808daef04d
