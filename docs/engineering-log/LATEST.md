@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20014
-- when: 2024-08-29T08:34:16Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 20015
+- when: 2024-08-29T08:50:17Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add meeting summary generation workflow in API gateway
-- checksum: 1c9f4f6d3b5bf8bd3510eb97bacac4245c0e31a2bb658605312c94e2b6ee2a62
+- kind: perf
+- message: perf: Optimize vector similarity search filters by org with better error codes
+- checksum: 75feacaa4ab8ebe76a2e4c40ff6d9fc723569c05cf65a36c93345a221e18d0b9
