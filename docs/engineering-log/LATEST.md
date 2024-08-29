@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20023
-- when: 2024-08-29T12:46:21Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 20024
+- when: 2024-08-29T13:06:41Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix RAG retriever empty corpus fallback (#3023)
-- checksum: b43bd1fc48d31b2a40b2e848b82d30ea9c3e75cc7f9c0a187ed980113f82ec42
+- kind: docs
+- message: docs: Update ADR for vector database choice after incident review
+- checksum: b1204ec1d98c777e5f43c78372a425fc28a810e6951693b8478833d59da0ef58
