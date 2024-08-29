@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20020
-- when: 2024-08-29T10:35:53Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 20021
+- when: 2024-08-29T11:33:52Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix workflow run stuck in running state
-- checksum: 422e8b325d6435fef3e42d77d22156c5cbd0344ce4b55de0785756808daef04d
+- kind: chore
+- message: Pin Python dependency hashes in lockfile notes in API gateway
+- checksum: 2362d947eeffdbae2ddf5aa4a4781b20748a4eeb360b2b779afc4f9b85302d48
