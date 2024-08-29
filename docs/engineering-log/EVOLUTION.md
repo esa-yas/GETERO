@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 20006 / 37897
+Progress: 20007 / 37897
 
-- `2024-08-27T12:22:24Z` — **Leo Petrov**: Fix workflow run stuck in running state
 - `2024-08-27T13:15:59Z` — **Grace Osei**: Add LangGraph assistant state machine after incident review
 - `2024-08-27T13:40:26Z` — **Theo Martin**: feat: Add Prometheus metrics exposition (#2969)
 - `2024-08-27T14:06:39Z` — **Riley Brooks**: Expand e2e coverage for AI assistant UI (#2970)
@@ -44,3 +43,4 @@ Progress: 20006 / 37897
 - `2024-08-28T20:47:25Z` — **Theo Martin**: Update ADR for vector database choice
 - `2024-08-28T23:46:15Z` — **Elena Rossi**: security: Add allowlist for outbound AI tool calls
 - `2024-08-29T00:08:25Z` — **Elena Rossi**: Fix embedding batch size overflow
+- `2024-08-29T01:48:47Z` — **Priya Nair**: Update ADR for vector database choice (#3007)
