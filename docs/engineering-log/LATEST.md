@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20018
-- when: 2024-08-29T09:54:45Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 20019
+- when: 2024-08-29T09:57:50Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add RAG document ingest pipeline behind feature flag
-- checksum: 0cbf921efc62e41423e3200df264609350d9f5763405818dee2ac5f1ef981ee0
+- kind: refactor
+- message: Modularize LangChain tool registrations for multi-tenant path
+- checksum: cc33d0d30a8b6440a3070d31c1fa2fa463819f7110efc5aa13162da3df8ccbb7
