@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20009
-- when: 2024-08-29T04:35:01Z
+- commit_index: 20010
+- when: 2024-08-29T05:00:56Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: docs
-- message: Document AI microservice threat model
-- checksum: 7cb78c6074f71dbcc2c2ea6758d54714370eb3dde6561541d8b407903faf74b8
+- kind: test
+- message: Add load test fixtures for KPI endpoints for multi-tenant path
+- checksum: 0ce343bcca473b083a678318a159526a6c21f3afbdf25b1b0548407b447b6dfc
