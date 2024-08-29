@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20024
-- when: 2024-08-29T13:06:41Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 20025
+- when: 2024-08-29T13:15:07Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Update ADR for vector database choice after incident review
-- checksum: b1204ec1d98c777e5f43c78372a425fc28a810e6951693b8478833d59da0ef58
+- kind: feat
+- message: feat: Add custom saved report builder across packages
+- checksum: de041f0442d47f47beca5945530a26e93ec9db809b8b6cd5be99dd5980f3ef4b
