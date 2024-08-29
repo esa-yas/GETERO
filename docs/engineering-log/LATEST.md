@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20029
-- when: 2024-08-29T14:37:58Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 20030
+- when: 2024-08-29T14:41:07Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
 - kind: docs
-- message: docs: Document Kubernetes capacity planning with better error codes
-- checksum: 85a4538a61b06564a66ec351585d9c20107c55a2b2ed9e7d895a3b9be7d846e1
+- message: Publish analytics metric catalog after incident review
+- checksum: 3a0d7075acebd82682d3c7240ec4a12739db395148fef0a198096ec1128c3d37
