@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 20028 / 37897
+Progress: 20029 / 37897
 
-- `2024-08-28T11:37:57Z` — **Amira Hassan**: Add employee analytics retention metrics (#2989)
 - `2024-08-28T12:05:12Z` — **Noah Okonkwo**: Parallelize analytics snapshot workers
 - `2024-08-28T13:25:20Z` — **Noah Okonkwo**: Split analytics compute from presentation APIs in API gateway
 - `2024-08-28T14:29:58Z` — **Elena Rossi**: refactor: Modularize LangChain tool registrations for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 20028 / 37897
 - `2024-08-29T13:29:01Z` — **Noah Okonkwo**: fix: Fix analytics timezone bucket edges across packages
 - `2024-08-29T14:14:55Z` — **Leo Petrov**: security: Harden service-to-service mTLS documentation for multi-tenant path
 - `2024-08-29T14:17:55Z` — **Amira Hassan**: Fix k8s probe path mismatch for AI service
+- `2024-08-29T14:37:58Z` — **Sofia Park**: docs: Document Kubernetes capacity planning with better error codes
