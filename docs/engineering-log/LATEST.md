@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20034
-- when: 2024-08-29T16:48:40Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 20035
+- when: 2024-08-29T17:01:46Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add custom saved report builder
-- checksum: 5248bfa1bb25ef60f18d2f40ad4a2707244833f9df849ce0146058ddde33a8f8
+- message: feat: Add read-replica routing guidance in docs in API gateway
+- checksum: 5278a8ed888f05e7b44ba18a43e8478db52a294f87ce2ad378c946a9231325bd
