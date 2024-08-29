@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20010
-- when: 2024-08-29T05:00:56Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 20011
+- when: 2024-08-29T07:41:56Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: test
-- message: Add load test fixtures for KPI endpoints for multi-tenant path
-- checksum: 0ce343bcca473b083a678318a159526a6c21f3afbdf25b1b0548407b447b6dfc
+- kind: chore
+- message: chore: Bump Next.js to patched security release in API gateway
+- checksum: 84c96aed084cf3b229d777a0528d6bb2123a93fa14cd49fc95f0185e9b820636
