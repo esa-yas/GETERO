@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20031
-- when: 2024-08-29T15:47:26Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 20032
+- when: 2024-08-29T15:48:26Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add vector store abstraction for knowledge docs after incident review
-- checksum: aec0fb9c34cc33dcff3a53a83fa7e541bd94cc9bff3f94d151216a47f5fd6f55
+- kind: fix
+- message: Fix Redis cache stampede on KPI endpoints
+- checksum: bc018cad2ead3689f311e52f30ce880c3f2b256846980d68a7957f9003a6f606
