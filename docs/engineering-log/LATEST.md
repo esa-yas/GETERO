@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20037
-- when: 2024-08-29T20:47:57Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 20038
+- when: 2024-08-29T23:31:26Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: test
-- message: Add analytics aggregation integration tests after incident review
-- checksum: 0bb9e4525fbee7d286f18e0b89a7e09377459fb2c9ce6ca629d038387b44e96a
+- kind: security
+- message: Add allowlist for outbound AI tool calls behind feature flag
+- checksum: 57b64c18bbc2d74e8f63e3707b2b1e8b978d4c9f7ab2490e1c0bd932e9c987c4
