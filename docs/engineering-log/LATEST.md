@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20013
-- when: 2024-08-29T08:34:05Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 20014
+- when: 2024-08-29T08:34:16Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add load test fixtures for KPI endpoints for multi-tenant path
-- checksum: 9a041aaf5b58a31ef23ca330fcb2d494af168db2c80a49a6e800d6f30fd4ca8e
+- kind: feat
+- message: feat: Add meeting summary generation workflow in API gateway
+- checksum: 1c9f4f6d3b5bf8bd3510eb97bacac4245c0e31a2bb658605312c94e2b6ee2a62
