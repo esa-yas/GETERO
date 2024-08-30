@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20046
-- when: 2024-08-30T06:12:45Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 20047
+- when: 2024-08-30T06:52:43Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
 - kind: test
-- message: test: Add analytics aggregation integration tests with better error codes
-- checksum: dc0c8eed381cb4a8e83711411bf2701c11813924c97dddb8978dc8a231185e73
+- message: test: Add load test fixtures for KPI endpoints behind feature flag
+- checksum: 9c662584018b5d3fbdd5264f452df32fa631dc209659bff4fa47a6e62c200442
