@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20055
-- when: 2024-08-30T09:39:01Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 20056
+- when: 2024-08-30T10:30:26Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add project analytics burndown endpoints
-- checksum: 13fcf8b3dc18535548e7aeb4824dffe9e7bed00b952dd8126ead12e2c026400e
+- kind: chore
+- message: chore: Bump Next.js to patched security release in API gateway
+- checksum: fed447c74e2a32b7f038a651d61671eb437cb85c160769b9aa83253fa9841b72
