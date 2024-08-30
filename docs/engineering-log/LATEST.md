@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20067
-- when: 2024-08-30T16:47:29Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 20068
+- when: 2024-08-30T17:23:59Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix AI JWT forwarding tenant claim for multi-tenant path
-- checksum: 71ae8c949690d835f2ada4816b27da3a927044eb76e75b412597ae346d108efb
+- kind: test
+- message: test: Expand e2e coverage for AI assistant UI
+- checksum: 065541b4791ebbfc73c48a4d09b6e9d7d9caf388ee6ce044937c398410a3e2fa
