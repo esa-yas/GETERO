@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20066
-- when: 2024-08-30T16:31:12Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 20067
+- when: 2024-08-30T16:47:29Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add AI health and rag unit tests behind feature flag
-- checksum: 6e346cd7c1fc67b0ccb54ea0ddb736d9944f7a90185bc03bd238e61132b89cdb
+- kind: fix
+- message: fix: Fix AI JWT forwarding tenant claim for multi-tenant path
+- checksum: 71ae8c949690d835f2ada4816b27da3a927044eb76e75b412597ae346d108efb
