@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20064
-- when: 2024-08-30T16:01:07Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 20065
+- when: 2024-08-30T16:22:30Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add natural language analytics query agent
-- checksum: 59238144e1555cb0cf8c5ce394f0b3f7182b8c0537ffa981ea386134aaa21752
+- kind: fix
+- message: Fix Grafana dashboard JSON invalid panel with better error codes
+- checksum: d103226482dfd28f7eb5cb9e528b0a5e443833071f12d0951dba3d1665799dd5
