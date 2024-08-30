@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20041
-- when: 2024-08-30T00:20:17Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 20042
+- when: 2024-08-30T01:38:23Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: test
-- message: Add analytics aggregation integration tests with better error codes
-- checksum: 84e17cbac7a959b29ad9105927b04b820f645906d29074fe7911d71559c8ebb1
+- kind: docs
+- message: docs: Publish analytics metric catalog after incident review
+- checksum: 650df09c1bc400a2f30ba297ecd2e926e5b3381217e889b95501aa87a033c9be
