@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20054
-- when: 2024-08-30T09:18:25Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 20055
+- when: 2024-08-30T09:39:01Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: test
-- message: test: Expand e2e coverage for AI assistant UI after incident review
-- checksum: 9823c2fcba0c623d19624ee5bb0edad465b33f01ee1267b46eabd43cfcd70fe2
+- kind: feat
+- message: feat: Add project analytics burndown endpoints
+- checksum: 13fcf8b3dc18535548e7aeb4824dffe9e7bed00b952dd8126ead12e2c026400e
