@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20074
-- when: 2024-08-30T19:29:07Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 20075
+- when: 2024-08-30T20:32:14Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: feat
-- message: Introduce AI microservice FastAPI scaffold behind feature flag
-- checksum: fd78efb55311c39e3c76ffe069a897f4b4d216e95f2b10576bc3604074e7fcf6
+- kind: fix
+- message: fix: Fix Grafana dashboard JSON invalid panel with better error codes
+- checksum: 04a434392798fb9bec769279de506bc26d542e094bda300cef201a1761c024af
