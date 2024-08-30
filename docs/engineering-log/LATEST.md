@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20069
-- when: 2024-08-30T17:33:08Z
+- commit_index: 20070
+- when: 2024-08-30T17:39:05Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Document Kubernetes capacity planning
-- checksum: b183762cec845feb90425fabf6d2b6570c730504ab01fe3230094c64f000175a
+- kind: feat
+- message: Add analytics dashboards and widgets schema behind feature flag
+- checksum: b81c9804325694296d550686fdce76943aa1aa7d3f2bcfb7a0314a604b604abf
