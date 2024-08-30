@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20049
-- when: 2024-08-30T07:03:55Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 20050
+- when: 2024-08-30T07:39:47Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Update CI to build AI docker image
-- checksum: e9a237bb21999bf06344b2cd87b574222078bcf2d8c52bcb1586cd950d02ac63
+- kind: test
+- message: Add analytics aggregation integration tests with better error codes
+- checksum: 9ccc8d9c3d140a260dd9a6bab954641540a2ab22e786d3c2c88a5d1dee0dc03f
