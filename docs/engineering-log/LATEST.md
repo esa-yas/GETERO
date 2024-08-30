@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20071
-- when: 2024-08-30T18:10:50Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 20072
+- when: 2024-08-30T18:56:53Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add analytics dashboards and widgets schema
-- checksum: aff67bd2ee5d7d464e48171c0ddcea8386937233edbb25b90eb9717d3bf20dae
+- kind: chore
+- message: chore: Align compose healthchecks across services
+- checksum: 581549c1a4bfa84b2ed07f7229540cb09d2a5eb77753183048077c68db22abc6
