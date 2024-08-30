@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20070
-- when: 2024-08-30T17:39:05Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 20071
+- when: 2024-08-30T18:10:50Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
 - kind: feat
-- message: Add analytics dashboards and widgets schema behind feature flag
-- checksum: b81c9804325694296d550686fdce76943aa1aa7d3f2bcfb7a0314a604b604abf
+- message: feat: Add analytics dashboards and widgets schema
+- checksum: aff67bd2ee5d7d464e48171c0ddcea8386937233edbb25b90eb9717d3bf20dae
