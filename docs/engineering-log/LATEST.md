@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20090
-- when: 2024-08-31T16:57:50Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 20091
+- when: 2024-08-31T20:12:45Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: test
-- message: Add analytics aggregation integration tests
-- checksum: 5ae5fe714a116a3b7da46dedcb9763e6aa926bd3efe12e7c73ca8b44c03e0a4f
+- kind: perf
+- message: perf: Tune Postgres work_mem for report queries behind feature flag
+- checksum: f7b46d222ca40c094f51e7454892482a590ac7f35675b05329ca26d17dcff58d
