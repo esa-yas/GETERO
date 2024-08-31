@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20078
-- when: 2024-08-30T23:37:29Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 20079
+- when: 2024-08-31T05:18:22Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: perf
-- message: Parallelize analytics snapshot workers behind feature flag
-- checksum: ae21fb9cf398559a0a1603b67a1413a5ff642d4b551e565723904bc5e9bfac49
+- kind: docs
+- message: docs: Document Kubernetes capacity planning across packages
+- checksum: 45aaf7b95a3d6c2c6971ad8e537da95a5e47bd5e2ecd0ead62047118d30501aa
