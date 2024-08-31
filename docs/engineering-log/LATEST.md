@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20087
-- when: 2024-08-31T12:50:16Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 20088
+- when: 2024-08-31T15:40:39Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: feat
-- message: Add meeting summary generation workflow after incident review
-- checksum: e2eb18a1d7aa7a057e63b954e93ce1a63653a2b22febffcd0976b5a446c36ce9
+- kind: fix
+- message: Fix RAG retriever empty corpus fallback
+- checksum: 2d070a430e123f5ee5fcf2accc980b01f729818c7a61bf1efdd04dac4ff074b9
