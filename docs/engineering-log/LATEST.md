@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20083
-- when: 2024-08-31T09:15:24Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 20084
+- when: 2024-08-31T11:45:23Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Simplify vector metadata schema mapping for multi-tenant path
-- checksum: ca4c9539314df534eab5c677de137a64bde93c584852236c4a83ead4c300161a
+- kind: feat
+- message: Add meeting summary generation workflow in API gateway
+- checksum: 6e7f57aff7ecf20683e1266fe8f4fd5269a792e0c19f2fa4b204ace4c1150027
