@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20081
-- when: 2024-08-31T08:27:00Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 20082
+- when: 2024-08-31T08:29:44Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add workflow runner failure-path tests with better error codes
-- checksum: 4b8bc86417c42564c9ce85af2d1879b1b824914db568eae4635cb72f53154be8
+- kind: docs
+- message: Update ADR for vector database choice in API gateway
+- checksum: 7b8ceacc28d31f55bb18db1f434b7f67161e6716c20099ab2b9f4ae63c3663ea

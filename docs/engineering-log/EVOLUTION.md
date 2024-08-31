@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 20081 / 37897
+Progress: 20082 / 37897
 
-- `2024-08-30T01:38:23Z` — **Marcus Webb**: docs: Publish analytics metric catalog after incident review
 - `2024-08-30T02:33:01Z` — **Marcus Webb**: Introduce AI microservice FastAPI scaffold across packages
 - `2024-08-30T04:40:21Z` — **Grace Osei**: Document AI microservice threat model with better error codes
 - `2024-08-30T05:18:11Z` — **Jonah Blake**: Introduce AI microservice FastAPI scaffold for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 20081 / 37897
 - `2024-08-31T05:18:22Z` — **Elena Rossi**: docs: Document Kubernetes capacity planning across packages
 - `2024-08-31T06:33:43Z` — **Jonah Blake**: fix: Fix workflow run stuck in running state for multi-tenant path
 - `2024-08-31T08:27:00Z` — **Diego Alvarez**: test: Add workflow runner failure-path tests with better error codes
+- `2024-08-31T08:29:44Z` — **Jonah Blake**: Update ADR for vector database choice in API gateway
