@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20099
-- when: 2024-09-01T14:39:16Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 20100
+- when: 2024-09-01T15:00:26Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Parallelize analytics snapshot workers in API gateway
-- checksum: 85a3dd5606204e1b4d17bc2c49d4715bfff63efd88f0056584f54713b563d748
+- kind: chore
+- message: chore: Bump Next.js to patched security release for multi-tenant path
+- checksum: d6dcfa33570f4d6acae417692b5820eeb6324359993036177c92230ff0087730
