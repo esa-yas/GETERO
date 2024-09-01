@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20093
-- when: 2024-09-01T06:09:04Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 20094
+- when: 2024-09-01T09:27:34Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: feat
-- message: Add employee analytics retention metrics
-- checksum: 6b390e3bb3df97883ccefaac4fcbddf3d691aeb0f18b185bdd6c184a68be83e9
+- kind: chore
+- message: chore: Upgrade LangChain and FastAPI dependencies (#3094)
+- checksum: a72cbfc602cf8ef17bcb5aa6a00f4b739f42f7dd4fceb9b527986ef6144cc9d5
