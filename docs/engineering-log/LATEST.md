@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20095
-- when: 2024-09-01T10:04:18Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 20096
+- when: 2024-09-01T11:06:20Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
 - kind: chore
-- message: Update CI to build AI docker image
-- checksum: c8f793aeee4a6fa1e0531e945c8b5c1f1571148a9ff9272754fd2fa04b47b1e4
+- message: Pin Python dependency hashes in lockfile notes
+- checksum: 494c718e558e347ebb03c1627cf3669750b0ea3ddd5bb40c1226d12cce968282
