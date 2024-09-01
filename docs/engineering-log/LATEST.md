@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20101
-- when: 2024-09-01T16:09:42Z
+- commit_index: 20102
+- when: 2024-09-01T17:17:22Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: perf
-- message: Parallelize analytics snapshot workers for multi-tenant path
-- checksum: 9a839d5b56ddb7b1bffcd2863a8af5972a1cd9e302f2a30ec457abf9980b21a8
+- kind: feat
+- message: Add RAG document ingest pipeline with better error codes
+- checksum: 2ca8d44376c4ad3abddad9aa35e0c9c889230f31b1c377d2f703a6d4378f8a37
