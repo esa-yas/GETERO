@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 20096 / 37897
+Progress: 20097 / 37897
 
-- `2024-08-30T10:39:49Z` — **Sofia Park**: Fix RAG retriever empty corpus fallback
 - `2024-08-30T10:46:38Z` — **Marcus Webb**: test: Add AI health and rag unit tests behind feature flag
 - `2024-08-30T11:44:19Z` — **Noah Okonkwo**: Add automated workflow definition model
 - `2024-08-30T11:57:47Z` — **Theo Martin**: Extract AI client gateway from API modules for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 20096 / 37897
 - `2024-09-01T09:27:34Z` — **Sofia Park**: chore: Upgrade LangChain and FastAPI dependencies (#3094)
 - `2024-09-01T10:04:18Z` — **Grace Osei**: Update CI to build AI docker image
 - `2024-09-01T11:06:20Z` — **Theo Martin**: Pin Python dependency hashes in lockfile notes
+- `2024-09-01T11:52:19Z` — **Grace Osei**: Upgrade LangChain and FastAPI dependencies with better error codes

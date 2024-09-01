@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20096
-- when: 2024-09-01T11:06:20Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 20097
+- when: 2024-09-01T11:52:19Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
 - kind: chore
-- message: Pin Python dependency hashes in lockfile notes
-- checksum: 494c718e558e347ebb03c1627cf3669750b0ea3ddd5bb40c1226d12cce968282
+- message: Upgrade LangChain and FastAPI dependencies with better error codes
+- checksum: 4d299e547125439d8ba81b68c4adaafc1b23303d75206526e600d700fcff897f
