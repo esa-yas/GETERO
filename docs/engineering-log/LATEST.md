@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20102
-- when: 2024-09-01T17:17:22Z
+- commit_index: 20103
+- when: 2024-09-01T17:26:45Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: feat
-- message: Add RAG document ingest pipeline with better error codes
-- checksum: 2ca8d44376c4ad3abddad9aa35e0c9c889230f31b1c377d2f703a6d4378f8a37
+- kind: test
+- message: Add load test fixtures for KPI endpoints
+- checksum: ed6365792339daf0c4a782883d5f0ad5f06137f4bd9bf46d9abcf2c3220e6453
