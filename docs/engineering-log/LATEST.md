@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20131
-- when: 2024-09-02T17:38:03Z
+- commit_index: 20132
+- when: 2024-09-02T17:44:50Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix RAG retriever empty corpus fallback for multi-tenant path
-- checksum: 1ffc728a703a32a3a223cff7b43abe87563663512c46558c2e236974b3b827bd
+- kind: refactor
+- message: Simplify vector metadata schema mapping for multi-tenant path
+- checksum: 3041ea2d876ff431dbb68d2a6fd42b7c4a738e9416b3fc51cdf6dd78bdf15164
