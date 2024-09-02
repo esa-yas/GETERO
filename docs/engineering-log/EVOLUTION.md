@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 20119 / 37897
+Progress: 20120 / 37897
 
-- `2024-08-31T06:33:43Z` — **Jonah Blake**: fix: Fix workflow run stuck in running state for multi-tenant path
 - `2024-08-31T08:27:00Z` — **Diego Alvarez**: test: Add workflow runner failure-path tests with better error codes
 - `2024-08-31T08:29:44Z` — **Jonah Blake**: Update ADR for vector database choice in API gateway
 - `2024-08-31T09:15:24Z` — **Priya Nair**: refactor: Simplify vector metadata schema mapping for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 20119 / 37897
 - `2024-09-02T09:13:50Z` — **Marcus Webb**: Fix AI JWT forwarding tenant claim
 - `2024-09-02T09:17:09Z` — **Ava Chen**: test: Add workflow runner failure-path tests
 - `2024-09-02T09:42:51Z` — **Hannah Lind**: Optimize vector similarity search filters by org
+- `2024-09-02T10:06:40Z` — **Elena Rossi**: refactor: Simplify vector metadata schema mapping in API gateway
