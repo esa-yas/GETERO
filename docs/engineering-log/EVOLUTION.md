@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 20125 / 37897
+Progress: 20126 / 37897
 
-- `2024-08-31T12:35:02Z` — **Riley Brooks**: Enforce SSO session policy scaffolding across packages
 - `2024-08-31T12:50:16Z` — **Jonah Blake**: Add meeting summary generation workflow after incident review
 - `2024-08-31T15:40:39Z` — **Priya Nair**: Fix RAG retriever empty corpus fallback
 - `2024-08-31T15:48:27Z` — **Hannah Lind**: Refactor authentication service architecture
@@ -44,3 +43,4 @@ Progress: 20125 / 37897
 - `2024-09-02T12:01:15Z` — **Sofia Park**: feat: Add employee analytics retention metrics
 - `2024-09-02T12:50:01Z` — **Leo Petrov**: test: Add workflow runner failure-path tests
 - `2024-09-02T13:05:28Z` — **Leo Petrov**: Fix Grafana dashboard JSON invalid panel (#3125)
+- `2024-09-02T13:56:52Z` — **Hannah Lind**: Add allowlist for outbound AI tool calls in API gateway
