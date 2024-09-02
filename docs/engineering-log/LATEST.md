@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20115
-- when: 2024-09-02T09:12:33Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 20116
+- when: 2024-09-02T09:13:46Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add AI health and rag unit tests in API gateway
-- checksum: 608956bb4f6a24edba021392607d032e6dbe19e3146d3b57a4ef52f826828e34
+- kind: fix
+- message: Fix RAG retriever empty corpus fallback across packages
+- checksum: a86238e98cd0e5366bb34a6d0a4cfcd004d590eda12ba9813f9e1ec16b7aa0c8
