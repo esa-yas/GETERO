@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20127
-- when: 2024-09-02T14:29:21Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 20128
+- when: 2024-09-02T14:41:59Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Upgrade LangChain and FastAPI dependencies in API gateway
-- checksum: 8cfc08e64ea5cb9c1a6f7cc1b9c8249ce8b7c3d9da73e4b21b07627a7cde1a30
+- kind: feat
+- message: feat: Add company knowledge assistant chat API
+- checksum: 6b506f38ae912ef6543660ecce0598a423527f026513d7a645179396f581ca49

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 20127 / 37897
+Progress: 20128 / 37897
 
-- `2024-08-31T15:40:39Z` — **Priya Nair**: Fix RAG retriever empty corpus fallback
 - `2024-08-31T15:48:27Z` — **Hannah Lind**: Refactor authentication service architecture
 - `2024-08-31T16:57:50Z` — **Ava Chen**: Add analytics aggregation integration tests
 - `2024-08-31T20:12:45Z` — **Elena Rossi**: perf: Tune Postgres work_mem for report queries behind feature flag
@@ -44,3 +43,4 @@ Progress: 20127 / 37897
 - `2024-09-02T13:05:28Z` — **Leo Petrov**: Fix Grafana dashboard JSON invalid panel (#3125)
 - `2024-09-02T13:56:52Z` — **Hannah Lind**: Add allowlist for outbound AI tool calls in API gateway
 - `2024-09-02T14:29:21Z` — **Elena Rossi**: chore: Upgrade LangChain and FastAPI dependencies in API gateway
+- `2024-09-02T14:41:59Z` — **Leo Petrov**: feat: Add company knowledge assistant chat API
