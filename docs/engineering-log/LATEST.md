@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20118
-- when: 2024-09-02T09:17:09Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 20119
+- when: 2024-09-02T09:42:51Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add workflow runner failure-path tests
-- checksum: 259da92d41877182da7eb92a9962d3755972827895b9d6438a5759925906e8b8
+- kind: perf
+- message: Optimize vector similarity search filters by org
+- checksum: bcbefd0c6e4f7e00ebe2e596bac35e06cb5a2b3b2a9330adf87318cfa6661282
