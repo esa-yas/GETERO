@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20136
-- when: 2024-09-02T19:13:25Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 20137
+- when: 2024-09-02T19:17:04Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: security
-- message: security: Isolate vector namespaces per organization
-- checksum: dba83b7ef7814709e799118b12f6e9b7ece67653bfff506e80b89e6891bc30b5
+- kind: chore
+- message: chore: Bump Next.js to patched security release
+- checksum: b8900a9e045ecd724be82b2e56af975ee5d9a8f70c4ee67c6d7f86caf85a98b7
