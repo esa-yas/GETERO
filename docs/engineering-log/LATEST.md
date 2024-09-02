@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20132
-- when: 2024-09-02T17:44:50Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 20133
+- when: 2024-09-02T17:53:54Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: refactor
-- message: Simplify vector metadata schema mapping for multi-tenant path
-- checksum: 3041ea2d876ff431dbb68d2a6fd42b7c4a738e9416b3fc51cdf6dd78bdf15164
+- kind: fix
+- message: fix: Fix analytics timezone bucket edges for multi-tenant path
+- checksum: 2c55ae88c5f9a950f3a9df2a7862aeb1a08bc0273fb62413cc5c44accda4012c
