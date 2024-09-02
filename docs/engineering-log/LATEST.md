@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20135
-- when: 2024-09-02T19:08:13Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 20136
+- when: 2024-09-02T19:13:25Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add project analytics burndown endpoints (#3135)
-- checksum: 8285e977104ff47a734684930571c203be04ef275e17598301809a95f01be1ae
+- kind: security
+- message: security: Isolate vector namespaces per organization
+- checksum: dba83b7ef7814709e799118b12f6e9b7ece67653bfff506e80b89e6891bc30b5
