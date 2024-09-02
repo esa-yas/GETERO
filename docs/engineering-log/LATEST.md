@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20117
-- when: 2024-09-02T09:13:50Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 20118
+- when: 2024-09-02T09:17:09Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix AI JWT forwarding tenant claim
-- checksum: 5fb4b1ff67bace11a5d3b6bc0ebac91d96b4b21bd687f0f7a5f53b90aa0a2f2e
+- kind: test
+- message: test: Add workflow runner failure-path tests
+- checksum: 259da92d41877182da7eb92a9962d3755972827895b9d6438a5759925906e8b8
