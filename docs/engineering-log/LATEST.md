@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20113
-- when: 2024-09-02T07:49:21Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 20114
+- when: 2024-09-02T08:11:26Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Split analytics compute from presentation APIs with better error codes
-- checksum: c62a871f6050e0fd433de101e8e9f2711303650356999cb543c0974b156af3e8
+- kind: chore
+- message: chore: Align compose healthchecks across services across packages
+- checksum: 9f9ea357be0115584361a68f2dd4e6944ead5db557f5b691b45118d928323174
