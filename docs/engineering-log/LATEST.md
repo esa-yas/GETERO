@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20107
-- when: 2024-09-02T01:58:42Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 20108
+- when: 2024-09-02T04:39:05Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: feat
-- message: Add revenue analytics aggregation jobs across packages
-- checksum: 970a3d97ce16fde5995b9a7ebed35e55b6f9ac0e5d35f1fa410648529623b55d
+- kind: test
+- message: test: Add load test fixtures for KPI endpoints for multi-tenant path
+- checksum: 8c2756c09ca284851a0cec1681d70ae73dc59851ef5cefb9ecadc2491d8fbd06
