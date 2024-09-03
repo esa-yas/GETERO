@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20139
-- when: 2024-09-02T21:06:14Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 20140
+- when: 2024-09-03T00:28:38Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: docs
-- message: Document Kubernetes capacity planning in API gateway
-- checksum: 9687db2caea27ca8812808d64fbf73587021b3fd035bd766d1c5e5a41d4a39be
+- kind: refactor
+- message: refactor: Simplify vector metadata schema mapping across packages
+- checksum: 041fbdd6ccbc61e6d07a3eeb1e7daac88baae3c121acab0ef3c9f9acede295c2
