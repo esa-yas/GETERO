@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20143
-- when: 2024-09-03T01:40:42Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 20144
+- when: 2024-09-03T02:52:19Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
 - kind: fix
-- message: Fix analytics timezone bucket edges behind feature flag
-- checksum: 1a5bd0305eef400bfa2dadc46b596470620bd59fb8bb67ac8801875fc7eaeea7
+- message: fix: Fix AI JWT forwarding tenant claim
+- checksum: 639a2ed22ad85e0c4e485773171f04f4697f1db48fedc9c7e1111c8c22deb21b
