@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20159
-- when: 2024-09-03T12:07:41Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 20160
+- when: 2024-09-03T12:28:57Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix analytics timezone bucket edges across packages
-- checksum: 4c829533f1bac8cc82626b76166fed08eb20e762a11bb308ea12caab52e5fcfb
+- kind: security
+- message: security: Enforce SSO session policy scaffolding (#3160)
+- checksum: ce28655dd050cd7d0241e87eac61aceca2a60be06cbf93c015d0437f6b7d28e1
