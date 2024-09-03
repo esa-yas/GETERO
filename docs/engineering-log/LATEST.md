@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20158
-- when: 2024-09-03T12:02:16Z
+- commit_index: 20159
+- when: 2024-09-03T12:07:41Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add load test fixtures for KPI endpoints
-- checksum: db71086c23cede9c21eb43ba2bf2cf934d7b967c264171385a900baaa6e2da31
+- kind: fix
+- message: fix: Fix analytics timezone bucket edges across packages
+- checksum: 4c829533f1bac8cc82626b76166fed08eb20e762a11bb308ea12caab52e5fcfb
