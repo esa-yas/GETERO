@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20146
-- when: 2024-09-03T07:14:48Z
+- commit_index: 20147
+- when: 2024-09-03T07:44:22Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix Redis cache stampede on KPI endpoints behind feature flag
-- checksum: 880e24a8008f45f99adfd3d2b0f1c7c88537c523cd93848fa3b823abf4f2acdf
+- kind: docs
+- message: Publish analytics metric catalog in API gateway
+- checksum: 7c4b552d5511b1bf24c45d69daa0a85b977033a7e5f56fc87ea3aaedc23e6028
