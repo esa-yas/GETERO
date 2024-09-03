@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20157
-- when: 2024-09-03T10:52:59Z
+- commit_index: 20158
+- when: 2024-09-03T12:02:16Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: feat
-- message: Add distributed tracing hooks behind feature flag
-- checksum: b4b145053b15dfb44a2c1c60e614689e624abd592f9381dc3a9915db1df7812b
+- kind: test
+- message: test: Add load test fixtures for KPI endpoints
+- checksum: db71086c23cede9c21eb43ba2bf2cf934d7b967c264171385a900baaa6e2da31
