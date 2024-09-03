@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20145
-- when: 2024-09-03T06:56:23Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 20146
+- when: 2024-09-03T07:14:48Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: feat
-- message: Add company knowledge assistant chat API in API gateway
-- checksum: ed60cd00dc710cc1e944353b8fc40dcc1ac023375b8c0324013c9f759601c5c9
+- kind: fix
+- message: fix: Fix Redis cache stampede on KPI endpoints behind feature flag
+- checksum: 880e24a8008f45f99adfd3d2b0f1c7c88537c523cd93848fa3b823abf4f2acdf
