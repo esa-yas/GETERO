@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20140
-- when: 2024-09-03T00:28:38Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 20141
+- when: 2024-09-03T01:05:25Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Simplify vector metadata schema mapping across packages
-- checksum: 041fbdd6ccbc61e6d07a3eeb1e7daac88baae3c121acab0ef3c9f9acede295c2
+- kind: feat
+- message: feat: Add analytics dashboards and widgets schema in API gateway
+- checksum: 19ad234dcc4aafadafc0e5ad050d29c6ac3d178ef56f2879037a7b316641f5c0
