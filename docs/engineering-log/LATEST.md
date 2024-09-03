@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20144
-- when: 2024-09-03T02:52:19Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 20145
+- when: 2024-09-03T06:56:23Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix AI JWT forwarding tenant claim
-- checksum: 639a2ed22ad85e0c4e485773171f04f4697f1db48fedc9c7e1111c8c22deb21b
+- kind: feat
+- message: Add company knowledge assistant chat API in API gateway
+- checksum: ed60cd00dc710cc1e944353b8fc40dcc1ac023375b8c0324013c9f759601c5c9
