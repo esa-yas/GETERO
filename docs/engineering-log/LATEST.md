@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20160
-- when: 2024-09-03T12:28:57Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 20161
+- when: 2024-09-03T13:11:11Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: security
-- message: security: Enforce SSO session policy scaffolding (#3160)
-- checksum: ce28655dd050cd7d0241e87eac61aceca2a60be06cbf93c015d0437f6b7d28e1
+- kind: feat
+- message: feat: Add Prometheus metrics exposition
+- checksum: 00bf4ae624c426ac62f3ae25d445ed10cf94be2d37efedca311a2374230b3218
