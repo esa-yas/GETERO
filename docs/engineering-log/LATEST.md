@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20162
-- when: 2024-09-03T13:51:32Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 20163
+- when: 2024-09-03T14:04:32Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Pin Python dependency hashes in lockfile notes for multi-tenant path
-- checksum: 9b0f1f980a7a5ca930866abad62f31c13624a97e70ded23c7b0393af47e7074d
+- kind: test
+- message: Add load test fixtures for KPI endpoints (#3163)
+- checksum: cdffc93cb8fec16977f1ebedad4dcbf4ef61ac319f0e8ed1ba0a4fe33fa35638
