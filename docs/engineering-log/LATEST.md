@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20147
-- when: 2024-09-03T07:44:22Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 20148
+- when: 2024-09-03T08:08:27Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: docs
-- message: Publish analytics metric catalog in API gateway
-- checksum: 7c4b552d5511b1bf24c45d69daa0a85b977033a7e5f56fc87ea3aaedc23e6028
+- kind: refactor
+- message: refactor: Refactor authentication service architecture for multi-tenant path
+- checksum: 108dd2a1472b3b06503ebc2eea53712358c86d8727d881e476c5a01455d1a760
