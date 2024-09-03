@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20170
-- when: 2024-09-03T19:00:03Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 20171
+- when: 2024-09-03T19:46:58Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add distributed tracing hooks for multi-tenant path
-- checksum: fc3673d2d4d2c8fffaf0f2781edb61d4619248d5979737bd4c348af9f619ca6d
+- kind: fix
+- message: fix: Fix RAG retriever empty corpus fallback
+- checksum: f8920f3c1783548c28c35cb5fff405900ba0e01104c2be7afcc2c4cd3dc98b81
