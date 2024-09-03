@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20171
-- when: 2024-09-03T19:46:58Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 20172
+- when: 2024-09-03T23:26:51Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix RAG retriever empty corpus fallback
-- checksum: f8920f3c1783548c28c35cb5fff405900ba0e01104c2be7afcc2c4cd3dc98b81
+- kind: perf
+- message: perf: Optimize vector similarity search filters by org with better error codes
+- checksum: 78d34f749a57a7dd361908b0203697df4bfecf268aeaeb1ecff9464f738deb00
