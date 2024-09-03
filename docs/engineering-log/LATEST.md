@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20150
-- when: 2024-09-03T08:46:47Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 20151
+- when: 2024-09-03T08:52:15Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: chore
-- message: Upgrade LangChain and FastAPI dependencies across packages
-- checksum: f89391a38011324abb6f52a630c998b07b5f47881d4481fa6e32dc581946c30d
+- kind: test
+- message: test: Add load test fixtures for KPI endpoints in API gateway
+- checksum: 3d7a3a03eadbac24bd372ffe55cf21d62b01ec5a9a7e53d8a297df83d9fa50de
