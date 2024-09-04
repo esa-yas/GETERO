@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20199
-- when: 2024-09-04T18:34:48Z
+- commit_index: 20200
+- when: 2024-09-04T20:48:07Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Update CI to build AI docker image (#3199)
-- checksum: bbcc268c7300cca6a059b1ddf3923da0fbcb66febffeb52e3450567e873a7e3f
+- kind: test
+- message: Expand e2e coverage for AI assistant UI behind feature flag
+- checksum: ea4b8676a949ecc5dd5f9edcdc8fa2110e7ed71d5f76781041bfa7c28a25a7d1
