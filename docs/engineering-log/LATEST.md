@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20195
-- when: 2024-09-04T15:07:22Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 20196
+- when: 2024-09-04T16:44:47Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add company knowledge assistant chat API behind feature flag
-- checksum: f38c7b30769a99bd1513c5705c259b3853e8b2cd10efba3659fe66e619f47621
+- kind: perf
+- message: perf: Parallelize analytics snapshot workers
+- checksum: 012d2bb447ad8168ddc1c0c1b52165d4f963e293632b212864973b07c35eef55
