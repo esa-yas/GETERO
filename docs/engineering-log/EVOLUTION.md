@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 20186 / 37897
+Progress: 20187 / 37897
 
-- `2024-09-03T07:44:22Z` — **Riley Brooks**: Publish analytics metric catalog in API gateway
 - `2024-09-03T08:08:27Z` — **Kai Nakamura**: refactor: Refactor authentication service architecture for multi-tenant path
 - `2024-09-03T08:28:42Z` — **Grace Osei**: Reduce AI cold-start with model warm pool notes in API gateway
 - `2024-09-03T08:46:47Z` — **Grace Osei**: Upgrade LangChain and FastAPI dependencies across packages
@@ -44,3 +43,4 @@ Progress: 20186 / 37897
 - `2024-09-04T09:05:12Z` — **Kai Nakamura**: Add workflow runner failure-path tests behind feature flag
 - `2024-09-04T10:34:19Z` — **Kai Nakamura**: Add load test fixtures for KPI endpoints (#3185)
 - `2024-09-04T11:09:44Z` — **Priya Nair**: perf: Tune Postgres work_mem for report queries
+- `2024-09-04T13:05:06Z` — **Sofia Park**: Fix AI JWT forwarding tenant claim (#3187)
