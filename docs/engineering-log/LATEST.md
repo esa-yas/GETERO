@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20184
-- when: 2024-09-04T09:05:12Z
+- commit_index: 20185
+- when: 2024-09-04T10:34:19Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
 - kind: test
-- message: Add workflow runner failure-path tests behind feature flag
-- checksum: 81f2334369a55e3acc7e3107f19b23eb253a5d514e5c433912b13c90ffe295cb
+- message: Add load test fixtures for KPI endpoints (#3185)
+- checksum: a3ea9552142181c40e044342278578120133c4a15b997b47c56f333eefe6b945
