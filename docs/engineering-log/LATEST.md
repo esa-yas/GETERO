@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20180
-- when: 2024-09-04T07:18:01Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 20181
+- when: 2024-09-04T07:18:10Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix workflow run stuck in running state
-- checksum: dfa4785a80ae532399d3f285ff4f31b61db262357c4cc4be0b6416bac2594292
+- kind: refactor
+- message: refactor: Simplify vector metadata schema mapping behind feature flag
+- checksum: eb19acdd3747d17bb8efd9f8cc315fed0bd1b445f4e82ff1547e6fd812f4fe1c
