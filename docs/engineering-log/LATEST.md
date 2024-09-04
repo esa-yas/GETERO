@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20174
-- when: 2024-09-04T00:58:24Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 20175
+- when: 2024-09-04T02:18:37Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add revenue analytics aggregation jobs
-- checksum: 74e37e0b7cbdb287ee55cd96801b60bb56d1a9c5fa56038379e9106449f7871a
+- kind: fix
+- message: fix: Fix Grafana dashboard JSON invalid panel in API gateway
+- checksum: 4d178ece3721c91ec8defcb289ecccb5c37965ebd1ce784c1105d026124e17bf
