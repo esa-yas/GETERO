@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20191
-- when: 2024-09-04T14:29:18Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 20192
+- when: 2024-09-04T14:32:30Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: feat
-- message: Add Redis cache layer for analytics snapshots after incident review
-- checksum: 647686ea37a2b9d05f2470a0db2565ea3dce46711071a1dfbdbd58d0cd7bb15c
+- kind: test
+- message: test: Add analytics aggregation integration tests
+- checksum: 32128492d41862cb29180ce36112b2cbe23a25c035662dfc3d39edbbbe176fa1
