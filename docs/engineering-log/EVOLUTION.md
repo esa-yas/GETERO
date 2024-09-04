@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 20183 / 37897
+Progress: 20184 / 37897
 
-- `2024-09-03T02:52:19Z` — **Hannah Lind**: fix: Fix AI JWT forwarding tenant claim
 - `2024-09-03T06:56:23Z` — **Grace Osei**: Add company knowledge assistant chat API in API gateway
 - `2024-09-03T07:14:48Z` — **Riley Brooks**: fix: Fix Redis cache stampede on KPI endpoints behind feature flag
 - `2024-09-03T07:44:22Z` — **Riley Brooks**: Publish analytics metric catalog in API gateway
@@ -44,3 +43,4 @@ Progress: 20183 / 37897
 - `2024-09-04T07:18:10Z` — **Grace Osei**: refactor: Simplify vector metadata schema mapping behind feature flag
 - `2024-09-04T07:52:42Z` — **Kai Nakamura**: security: Add allowlist for outbound AI tool calls
 - `2024-09-04T07:55:23Z` — **Kai Nakamura**: Extract AI client gateway from API modules (#3183)
+- `2024-09-04T09:05:12Z` — **Kai Nakamura**: Add workflow runner failure-path tests behind feature flag
