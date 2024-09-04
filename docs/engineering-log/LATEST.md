@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20176
-- when: 2024-09-04T03:36:31Z
+- commit_index: 20177
+- when: 2024-09-04T04:52:45Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add AI health and rag unit tests with better error codes
-- checksum: c5ccd8a47ed8d9a3b44aeb0415655ffb4da3e8da4e2ef49634bf4dc29fafbc01
+- kind: feat
+- message: Add Kubernetes deployment manifests
+- checksum: 147ccfe80350caceb77815e524d0bee05c991512c8325a015ca4e8fc7f893721
