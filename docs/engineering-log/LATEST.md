@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20178
-- when: 2024-09-04T05:02:00Z
+- commit_index: 20179
+- when: 2024-09-04T06:58:38Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add Prometheus metrics exposition
-- checksum: 82fc00930ed95e7f73f010324c7ce70828f27e985b8c40ca37a5e5660536e054
+- kind: refactor
+- message: refactor: Modularize LangChain tool registrations
+- checksum: c00fd64bb000a53d52553c4b2b5f4ac3c04434b69acf2a6698920bfa5c05402f
