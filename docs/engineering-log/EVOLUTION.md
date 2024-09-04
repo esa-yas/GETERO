@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 20181 / 37897
+Progress: 20182 / 37897
 
-- `2024-09-03T01:33:45Z` — **Hannah Lind**: fix: Fix AI JWT forwarding tenant claim after incident review
 - `2024-09-03T01:40:42Z` — **Grace Osei**: Fix analytics timezone bucket edges behind feature flag
 - `2024-09-03T02:52:19Z` — **Hannah Lind**: fix: Fix AI JWT forwarding tenant claim
 - `2024-09-03T06:56:23Z` — **Grace Osei**: Add company knowledge assistant chat API in API gateway
@@ -44,3 +43,4 @@ Progress: 20181 / 37897
 - `2024-09-04T06:58:38Z` — **Sofia Park**: refactor: Modularize LangChain tool registrations
 - `2024-09-04T07:18:01Z` — **Kai Nakamura**: Fix workflow run stuck in running state
 - `2024-09-04T07:18:10Z` — **Grace Osei**: refactor: Simplify vector metadata schema mapping behind feature flag
+- `2024-09-04T07:52:42Z` — **Kai Nakamura**: security: Add allowlist for outbound AI tool calls
