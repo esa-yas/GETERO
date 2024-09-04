@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20194
-- when: 2024-09-04T15:06:17Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 20195
+- when: 2024-09-04T15:07:22Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add RAG document ingest pipeline
-- checksum: 502d9b375bcd99aad54234a18fadde7407e080b1fa33214eaf60d35ddfc1f6d7
+- message: feat: Add company knowledge assistant chat API behind feature flag
+- checksum: f38c7b30769a99bd1513c5705c259b3853e8b2cd10efba3659fe66e619f47621
