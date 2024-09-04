@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20182
-- when: 2024-09-04T07:52:42Z
+- commit_index: 20183
+- when: 2024-09-04T07:55:23Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: security
-- message: security: Add allowlist for outbound AI tool calls
-- checksum: 0b72a4e847c9a12a699c392fb6fee75509cc5487cbfe042ce3f8574efd4d0ae3
+- kind: refactor
+- message: Extract AI client gateway from API modules (#3183)
+- checksum: ecb893364104c79399cb27534d2ae31bb85f91a029c156b06370d28249155df2
