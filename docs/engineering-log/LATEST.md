@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20185
-- when: 2024-09-04T10:34:19Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 20186
+- when: 2024-09-04T11:09:44Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: test
-- message: Add load test fixtures for KPI endpoints (#3185)
-- checksum: a3ea9552142181c40e044342278578120133c4a15b997b47c56f333eefe6b945
+- kind: perf
+- message: perf: Tune Postgres work_mem for report queries
+- checksum: a16698b16885dfb2fbc8dd67d69b40d73a28ee1c52fbd8ea74287bdf73d17a4e
