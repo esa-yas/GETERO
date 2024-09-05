@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20225
-- when: 2024-09-05T21:29:41Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 20226
+- when: 2024-09-05T23:38:28Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add custom saved report builder with better error codes
-- checksum: 1e4c3030a2a4e8ca0fbea40e427c81368d2ef1845941970e955430f07c56d884
+- kind: test
+- message: Add load test fixtures for KPI endpoints after incident review
+- checksum: ed414b4dc7c9c1d7bd06c26de5fe5740be64ace813b8514e081d9d12ceed7563
