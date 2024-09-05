@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 20223 / 37897
+Progress: 20224 / 37897
 
-- `2024-09-04T09:05:12Z` — **Kai Nakamura**: Add workflow runner failure-path tests behind feature flag
 - `2024-09-04T10:34:19Z` — **Kai Nakamura**: Add load test fixtures for KPI endpoints (#3185)
 - `2024-09-04T11:09:44Z` — **Priya Nair**: perf: Tune Postgres work_mem for report queries
 - `2024-09-04T13:05:06Z` — **Sofia Park**: Fix AI JWT forwarding tenant claim (#3187)
@@ -44,3 +43,4 @@ Progress: 20223 / 37897
 - `2024-09-05T18:30:38Z` — **Sofia Park**: feat: Add revenue analytics aggregation jobs across packages
 - `2024-09-05T19:39:06Z` — **Amira Hassan**: feat: Add Redis cache layer for analytics snapshots
 - `2024-09-05T19:57:03Z` — **Noah Okonkwo**: feat: Add learning analytics completion funnels behind feature flag
+- `2024-09-05T20:39:57Z` — **Sofia Park**: Add Prometheus metrics exposition
