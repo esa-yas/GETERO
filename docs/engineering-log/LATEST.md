@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20220
-- when: 2024-09-05T18:27:21Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 20221
+- when: 2024-09-05T18:30:38Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix AI JWT forwarding tenant claim
-- checksum: aec3b7eef166cc4fc3c196f0c5750be537f6f9b9d8d7eb28204e38434b45bb5f
+- kind: feat
+- message: feat: Add revenue analytics aggregation jobs across packages
+- checksum: 058b94a90c4184eac631458eee6c5a0278481e9ac85285308ab1c31749ccb0b9
