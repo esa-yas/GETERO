@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20214
-- when: 2024-09-05T15:05:04Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 20215
+- when: 2024-09-05T15:52:44Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: security
-- message: security: Harden service-to-service mTLS documentation across packages
-- checksum: 89f4f6786bd013b2b00e1ff73a9358cf53d413083ebe012d1f327febe70b423e
+- kind: fix
+- message: Fix Redis cache stampede on KPI endpoints after incident review
+- checksum: e6eb1d9299c3c4aac71a16fb9c712944b74828248963f01b2064136b9f7b3e14
