@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20204
-- when: 2024-09-05T08:02:27Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 20205
+- when: 2024-09-05T09:16:07Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix Grafana dashboard JSON invalid panel for multi-tenant path
-- checksum: 0c43bbeface1831ee72e1b2e062dce167b461fa21bdebbbf05ad1d0ffbe2b8e1
+- kind: chore
+- message: Upgrade LangChain and FastAPI dependencies after incident review
+- checksum: 0fd8bc65bcb4bdbe05187d2edb94d312d88a3b23c169ae688a3954964d5ffea5
