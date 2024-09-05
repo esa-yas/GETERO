@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20206
-- when: 2024-09-05T09:54:34Z
+- commit_index: 20207
+- when: 2024-09-05T10:22:52Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: test
-- message: Add workflow runner failure-path tests for multi-tenant path
-- checksum: ffd4832f9b30b23a4fcd96ae84f4442ebfb8998943d8076ae7ada933a07d95d5
+- kind: fix
+- message: fix: Fix RAG retriever empty corpus fallback in API gateway
+- checksum: 87b01f8dc6e5dd8ef9ee7961fcd0c5ff121e37ba6b0f3f332230546391f7c7e4
