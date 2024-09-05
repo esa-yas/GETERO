@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20203
-- when: 2024-09-05T07:32:24Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 20204
+- when: 2024-09-05T08:02:27Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: security
-- message: security: Enforce SSO session policy scaffolding across packages
-- checksum: 9c0d657d316e423939d44d257aea41084d104072c14b237a04fd6895d9a36ed1
+- kind: fix
+- message: Fix Grafana dashboard JSON invalid panel for multi-tenant path
+- checksum: 0c43bbeface1831ee72e1b2e062dce167b461fa21bdebbbf05ad1d0ffbe2b8e1
