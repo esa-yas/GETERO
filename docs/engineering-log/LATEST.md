@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20210
-- when: 2024-09-05T12:19:21Z
+- commit_index: 20211
+- when: 2024-09-05T12:38:50Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 2
 - kind: chore
-- message: Pin Python dependency hashes in lockfile notes
-- checksum: 01aa91d490f7eb54199bc98dcc6f413d3fa8975b6fde2b2c29943422c37a9cac
+- message: chore: Update CI to build AI docker image (#3211)
+- checksum: 23c1afb3489d99dc29dd0d8b1924843a778cb6929e4c6d5a93c621db4154b62d
