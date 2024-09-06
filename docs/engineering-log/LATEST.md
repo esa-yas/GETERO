@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20248
-- when: 2024-09-06T18:44:27Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 20249
+- when: 2024-09-06T18:58:24Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: feat
-- message: Add custom saved report builder (#3248)
-- checksum: 7d02744818578dd426d12f9311b210809621997feef1a83c4aa9edde0d57ff47
+- kind: security
+- message: Add allowlist for outbound AI tool calls after incident review
+- checksum: 902ba6e368db0cab28e9ffb369b9b441f0a55fa91d0bb8f6c49e3a05cd87f11a
