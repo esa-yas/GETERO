@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20249
-- when: 2024-09-06T18:58:24Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 20250
+- when: 2024-09-06T20:22:28Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: security
-- message: Add allowlist for outbound AI tool calls after incident review
-- checksum: 902ba6e368db0cab28e9ffb369b9b441f0a55fa91d0bb8f6c49e3a05cd87f11a
+- kind: feat
+- message: feat: Add project analytics burndown endpoints
+- checksum: a4640fba813566bc1a8939cd905db0931579a1356ab6b9b546169c70be32752d
