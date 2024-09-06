@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20239
-- when: 2024-09-06T12:43:43Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 20240
+- when: 2024-09-06T12:54:14Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix embedding batch size overflow across packages
-- checksum: 749af3e772f07b44dcbe5121282065024515e960baec188d5bc76a499290c399
+- kind: refactor
+- message: refactor: Simplify vector metadata schema mapping for multi-tenant path
+- checksum: 0d58c0940bf3daca045c30c5fb2e094bd90765acaead7ead1176aa708271fd0f
