@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20234
-- when: 2024-09-06T09:39:08Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 20235
+- when: 2024-09-06T09:55:48Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Reduce AI cold-start with model warm pool notes
-- checksum: a4f10470b3db9666ea5b3d3c5d20c1122c0e46d3c6d364f2b15db2b6b78a0b8f
+- kind: chore
+- message: Bump Next.js to patched security release
+- checksum: 8616f872fd6ff6589b605a77af358f7ac8937dc43cf9c756d0364fda5f90595a
