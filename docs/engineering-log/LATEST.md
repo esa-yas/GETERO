@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20252
-- when: 2024-09-06T23:20:04Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 20253
+- when: 2024-09-06T23:41:03Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix Redis cache stampede on KPI endpoints
-- checksum: 431042e7dced54b75953b949eb587cac9bb0a7f6a4b5120d8d8c2f1f7e699919
+- kind: refactor
+- message: Split analytics compute from presentation APIs for multi-tenant path
+- checksum: bcf95063b3d6670a683e79b78cec7906334875c9e1240722440197d29f2c6679
