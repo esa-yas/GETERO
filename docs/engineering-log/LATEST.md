@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20257
-- when: 2024-09-07T09:28:10Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 20258
+- when: 2024-09-07T13:32:03Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add distributed tracing hooks across packages
-- checksum: 2e352afcfa20e56e1362ee3010daf6f5eba14c45adaa05c91024c4d6958c6161
+- kind: chore
+- message: chore: Pin Python dependency hashes in lockfile notes (#3258)
+- checksum: 28983b8fe3b62edf89a6a282f1b4356d72df44cbe23ca2dc62c8f3a3db8123ab
