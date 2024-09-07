@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20256
-- when: 2024-09-07T07:54:15Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 20257
+- when: 2024-09-07T09:28:10Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: docs
-- message: Add runbook for RAG reindex operations for multi-tenant path
-- checksum: 59252aae86b9173c14bd8097401571d276c6997e6ad250d5df2b9b917accee8c
+- kind: feat
+- message: feat: Add distributed tracing hooks across packages
+- checksum: 2e352afcfa20e56e1362ee3010daf6f5eba14c45adaa05c91024c4d6958c6161
