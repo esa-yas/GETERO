@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20264
-- when: 2024-09-07T18:37:14Z
+- commit_index: 20265
+- when: 2024-09-07T19:16:56Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 2
 - kind: fix
-- message: fix: Fix workflow run stuck in running state (#3264)
-- checksum: a89d4cb83e88322fcc6a24a26c3fbfce59c0f08bf50551c77a350b81e80de5a5
+- message: Fix RAG retriever empty corpus fallback in API gateway
+- checksum: 3dff2d90c70a65cd3272893e65483696a7afcae6e51de19a667c27c0c55672a6
