@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20258
-- when: 2024-09-07T13:32:03Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 20259
+- when: 2024-09-07T13:38:51Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Pin Python dependency hashes in lockfile notes (#3258)
-- checksum: 28983b8fe3b62edf89a6a282f1b4356d72df44cbe23ca2dc62c8f3a3db8123ab
+- kind: fix
+- message: fix: Fix embedding batch size overflow for multi-tenant path
+- checksum: ff47e26e45c00ba81da248a225166a74077ad3121ad27a877b28e9b7f2ce2933
