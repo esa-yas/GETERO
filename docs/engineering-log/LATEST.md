@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20263
-- when: 2024-09-07T17:38:14Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 20264
+- when: 2024-09-07T18:37:14Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: feat
-- message: Add Kubernetes deployment manifests in API gateway
-- checksum: 9ade38851b8bbaeb86bbcb57637580d182b49c4ad308ca1352288fd0e9413ee8
+- kind: fix
+- message: fix: Fix workflow run stuck in running state (#3264)
+- checksum: a89d4cb83e88322fcc6a24a26c3fbfce59c0f08bf50551c77a350b81e80de5a5
