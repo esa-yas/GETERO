@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 20269 / 37897
+Progress: 20270 / 37897
 
-- `2024-09-06T06:33:12Z` — **Kai Nakamura**: Redact PII from AI prompt logging
 - `2024-09-06T08:29:44Z` — **Noah Okonkwo**: Fix k8s probe path mismatch for AI service (#3231)
 - `2024-09-06T08:42:17Z` — **Priya Nair**: Bump Next.js to patched security release in API gateway
 - `2024-09-06T09:18:36Z` — **Priya Nair**: Add employee analytics retention metrics in API gateway
@@ -44,3 +43,4 @@ Progress: 20269 / 37897
 - `2024-09-08T11:13:32Z` — **Kai Nakamura**: Fix Grafana dashboard JSON invalid panel behind feature flag
 - `2024-09-08T13:46:29Z` — **Riley Brooks**: test: Expand e2e coverage for AI assistant UI
 - `2024-09-08T15:06:05Z` — **Grace Osei**: fix: Fix analytics timezone bucket edges for multi-tenant path
+- `2024-09-08T16:04:47Z` — **Diego Alvarez**: refactor: Extract AI client gateway from API modules in API gateway
