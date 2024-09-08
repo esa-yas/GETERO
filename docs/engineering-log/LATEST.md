@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20272
-- when: 2024-09-08T17:25:39Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 20273
+- when: 2024-09-08T23:30:51Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: feat
-- message: Add meeting summary generation workflow
-- checksum: 29ee0b44c62c0ae3e72f059c3410660e6b570438b0ed5bbf9f3e106c37c4c111
+- kind: perf
+- message: Optimize vector similarity search filters by org across packages
+- checksum: bed6fd72c0d7a46fd055977dc633859ed29704bea34d4e456fbc07256b097f25
