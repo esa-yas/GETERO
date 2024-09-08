@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20266
-- when: 2024-09-08T06:58:05Z
+- commit_index: 20267
+- when: 2024-09-08T11:13:32Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: docs
-- message: Publish analytics metric catalog after incident review
-- checksum: 276d66cad457c4561c87b18a4ba48957d022bb55c7e033f0c8bbc94832b06012
+- kind: fix
+- message: Fix Grafana dashboard JSON invalid panel behind feature flag
+- checksum: 9155413089f9cba30daa16b2b220832067b72ca991bd5a40d64b55c718aef7ba
