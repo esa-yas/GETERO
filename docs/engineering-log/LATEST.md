@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20265
-- when: 2024-09-07T19:16:56Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 20266
+- when: 2024-09-08T06:58:05Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix RAG retriever empty corpus fallback in API gateway
-- checksum: 3dff2d90c70a65cd3272893e65483696a7afcae6e51de19a667c27c0c55672a6
+- kind: docs
+- message: Publish analytics metric catalog after incident review
+- checksum: 276d66cad457c4561c87b18a4ba48957d022bb55c7e033f0c8bbc94832b06012
