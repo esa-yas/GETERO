@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20289
-- when: 2024-09-09T14:56:49Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 20290
+- when: 2024-09-09T15:05:43Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
 - kind: test
-- message: Add analytics aggregation integration tests in API gateway
-- checksum: 8ad2f01d1e942e49dfeb87325ab9a73a877eb084cb958bb78629f4157e427e28
+- message: test: Add analytics aggregation integration tests (#3290)
+- checksum: df2ebfa5df17c815f4798d0bbbcb957079c230783396f67fd64aaf4eb501770b
