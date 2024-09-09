@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20283
-- when: 2024-09-09T09:30:08Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 20284
+- when: 2024-09-09T10:01:29Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix analytics timezone bucket edges across packages
-- checksum: 2f959f4ac28288f9aa07724868f5aea621aacef271842a3fcef33c600da2b88b
+- kind: refactor
+- message: refactor: Split analytics compute from presentation APIs for multi-tenant path
+- checksum: f7d22871007406125e9dc39ca64e15113a60fd967c14cf8a01dfdbcf09607f6c
