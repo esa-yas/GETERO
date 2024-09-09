@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20287
-- when: 2024-09-09T14:11:03Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 20288
+- when: 2024-09-09T14:42:14Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Reduce AI cold-start with model warm pool notes
-- checksum: b5a23670d3781bd1a64a9f147b0af61b60a04b01a540cef91015d56a73f5555e
+- kind: chore
+- message: chore: Update CI to build AI docker image
+- checksum: 77149cbd7accbd94b7b431981e2267edbd68056cd71df02a5d59e25f9a37b9eb
