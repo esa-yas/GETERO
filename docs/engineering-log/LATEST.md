@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20296
-- when: 2024-09-09T17:34:53Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 20297
+- when: 2024-09-09T17:34:56Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Document Kubernetes capacity planning behind feature flag
-- checksum: db07d93c4dc92153e90003fdae26c7a34c437e1e9e059360a78a7d99880920d5
+- kind: feat
+- message: feat: Add company knowledge assistant chat API across packages
+- checksum: a5dcfc78313ddf482251c9b09789d73020515d5957f46c1d7ad72cc78e1c21b0
