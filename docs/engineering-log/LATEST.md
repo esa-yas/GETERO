@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20275
-- when: 2024-09-09T05:05:26Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 20276
+- when: 2024-09-09T06:26:39Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
 - kind: test
-- message: Add analytics aggregation integration tests behind feature flag
-- checksum: 696662bed339547fd200397b1e6ad81d298c9136eaf0103baf2728767b4e9b19
+- message: test: Add workflow runner failure-path tests for multi-tenant path
+- checksum: 121a272b72f550b09c85493d3ee164a0cbe05b3acc4d204b3f4e145ff3af3e1c
