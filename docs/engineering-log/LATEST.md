@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20280
-- when: 2024-09-09T08:59:54Z
+- commit_index: 20281
+- when: 2024-09-09T09:09:57Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Parallelize analytics snapshot workers
-- checksum: c1e2c46f6f756dd92310877a62092944e90bfe50abee89f911c59ab4ca6e3b6c
+- kind: docs
+- message: docs: Document Kubernetes capacity planning after incident review
+- checksum: bb383d15276dc0b89c273d505ac83b70878ba6fa777cb1740444cde7b64dc512
