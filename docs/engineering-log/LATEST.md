@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20290
-- when: 2024-09-09T15:05:43Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 20291
+- when: 2024-09-09T15:16:38Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add analytics aggregation integration tests (#3290)
-- checksum: df2ebfa5df17c815f4798d0bbbcb957079c230783396f67fd64aaf4eb501770b
+- kind: feat
+- message: Add distributed tracing hooks
+- checksum: b14392607602f083084477223bc9f751f09acd9cd811044e0a270fa140a6ceb1
