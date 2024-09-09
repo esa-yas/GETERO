@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20299
-- when: 2024-09-09T18:22:54Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 20300
+- when: 2024-09-09T19:22:47Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: test
-- message: Add workflow runner failure-path tests
-- checksum: 083ee51fe7ca6f97e0de5229c5de5dc247b42aea35a8f6cc56cfd02e85ba3fa9
+- kind: perf
+- message: Optimize vector similarity search filters by org
+- checksum: fd9900a2ad14ab3d9c3def90d9a72ea8c63ce3d59343b7a950360a2e6d6b5f2d
