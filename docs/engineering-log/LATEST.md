@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20297
-- when: 2024-09-09T17:34:56Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 20298
+- when: 2024-09-09T17:55:01Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add company knowledge assistant chat API across packages
-- checksum: a5dcfc78313ddf482251c9b09789d73020515d5957f46c1d7ad72cc78e1c21b0
+- kind: fix
+- message: Fix workflow run stuck in running state behind feature flag
+- checksum: e9767390b7ccf460e40ee9547ced2e9f1a299bac4183098670b2689c52a8ee1f
