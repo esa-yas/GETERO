@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 20303 / 37897
+Progress: 20304 / 37897
 
-- `2024-09-07T18:37:14Z` — **Sofia Park**: fix: Fix workflow run stuck in running state (#3264)
 - `2024-09-07T19:16:56Z` — **Sofia Park**: Fix RAG retriever empty corpus fallback in API gateway
 - `2024-09-08T06:58:05Z` — **Kai Nakamura**: Publish analytics metric catalog after incident review
 - `2024-09-08T11:13:32Z` — **Kai Nakamura**: Fix Grafana dashboard JSON invalid panel behind feature flag
@@ -44,3 +43,4 @@ Progress: 20303 / 37897
 - `2024-09-09T19:57:18Z` — **Theo Martin**: Redact PII from AI prompt logging across packages
 - `2024-09-09T20:00:56Z` — **Theo Martin**: Fix AI JWT forwarding tenant claim in API gateway
 - `2024-09-09T20:48:19Z` — **Hannah Lind**: feat: Add read-replica routing guidance in docs
+- `2024-09-09T20:59:58Z` — **Sofia Park**: docs: Document AI microservice threat model (#3304)
