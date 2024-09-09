@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20301
-- when: 2024-09-09T19:57:18Z
+- commit_index: 20302
+- when: 2024-09-09T20:00:56Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: security
-- message: Redact PII from AI prompt logging across packages
-- checksum: bf9b4e3d79058ec6ff3a3e5883d16d7ca95fb0dcb85a6ad5b4091c59ee5be764
+- kind: fix
+- message: Fix AI JWT forwarding tenant claim in API gateway
+- checksum: 3bf10eb851a0a08ffc36639cd70cfb4e90a5d79d82e0d85667992dfd1d84d368

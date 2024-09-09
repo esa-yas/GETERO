@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 20301 / 37897
+Progress: 20302 / 37897
 
-- `2024-09-07T16:08:54Z` — **Sofia Park**: fix: Fix Grafana dashboard JSON invalid panel across packages
 - `2024-09-07T17:38:14Z` — **Marcus Webb**: Add Kubernetes deployment manifests in API gateway
 - `2024-09-07T18:37:14Z` — **Sofia Park**: fix: Fix workflow run stuck in running state (#3264)
 - `2024-09-07T19:16:56Z` — **Sofia Park**: Fix RAG retriever empty corpus fallback in API gateway
@@ -44,3 +43,4 @@ Progress: 20301 / 37897
 - `2024-09-09T18:22:54Z` — **Kai Nakamura**: Add workflow runner failure-path tests
 - `2024-09-09T19:22:47Z` — **Priya Nair**: Optimize vector similarity search filters by org
 - `2024-09-09T19:57:18Z` — **Theo Martin**: Redact PII from AI prompt logging across packages
+- `2024-09-09T20:00:56Z` — **Theo Martin**: Fix AI JWT forwarding tenant claim in API gateway
