@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20302
-- when: 2024-09-09T20:00:56Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 20303
+- when: 2024-09-09T20:48:19Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix AI JWT forwarding tenant claim in API gateway
-- checksum: 3bf10eb851a0a08ffc36639cd70cfb4e90a5d79d82e0d85667992dfd1d84d368
+- kind: feat
+- message: feat: Add read-replica routing guidance in docs
+- checksum: c5c9cf94a982a685423b35037b28cdea77471884ac1b53014a31d38f980f9243
