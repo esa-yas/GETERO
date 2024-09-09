@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20285
-- when: 2024-09-09T10:38:58Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 20286
+- when: 2024-09-09T12:09:36Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add AI-generated executive report endpoint
-- checksum: 0a6c3fafe8058d91f329b1ed464e30ba7711c826da5b4fae612e5e606d741661
+- kind: fix
+- message: fix: Fix AI JWT forwarding tenant claim
+- checksum: e7d636e6a5a1e0a62277a218878f24425979b94dc39cfee29fade566332cc035
