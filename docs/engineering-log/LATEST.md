@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20305
-- when: 2024-09-10T00:13:20Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 20306
+- when: 2024-09-10T01:19:49Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
 - kind: refactor
-- message: Simplify vector metadata schema mapping after incident review
-- checksum: 58c51b05779a1aa084d4d9c9020a92c493fd77ff5e7ff58ba7292fe06f27ad45
+- message: Split analytics compute from presentation APIs (#3306)
+- checksum: 950810ff017a32baae858392236379bc6d00657543cce42c5e5d179a5dce3195
