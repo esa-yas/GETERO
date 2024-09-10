@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20317
-- when: 2024-09-10T10:42:28Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 20318
+- when: 2024-09-10T11:01:57Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: docs
-- message: Document Kubernetes capacity planning in API gateway
-- checksum: 2f20af1fad4635c9060e0256fcf509687ad5e43892a64ce3f4c53d353facace5
+- kind: feat
+- message: feat: Add analytics dashboards and widgets schema
+- checksum: 064d40d1a67269d0797a8d5a5680b0ab29e9fad46eeff7963d6d4a5a02d0f190
