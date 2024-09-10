@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20333
-- when: 2024-09-10T21:26:48Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 20334
+- when: 2024-09-10T21:39:24Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
 - kind: test
-- message: Expand e2e coverage for AI assistant UI
-- checksum: a1b46fdfe8382d04b574aaaf115c110e4bb4cd922081f02f9dc4312c68bc8cc2
+- message: Add workflow runner failure-path tests behind feature flag
+- checksum: 8eb4641aaf5ee0fd61871aec81ec98ba2dd206fab2d0ea20defcb763681e1e0a
