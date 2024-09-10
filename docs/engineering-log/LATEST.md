@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20310
-- when: 2024-09-10T04:19:26Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 20311
+- when: 2024-09-10T08:00:11Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix workflow run stuck in running state across packages
-- checksum: 452791d976ed62bff14e071f0fbfd1331c05d8fa9e93cb1e135c0671a44dd9bf
+- kind: feat
+- message: Add read-replica routing guidance in docs after incident review
+- checksum: b160cbf55ffb9526355811393737b182a57cd2287c5d0d027a1fb10e4e1d1cca
