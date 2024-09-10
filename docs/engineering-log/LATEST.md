@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20315
-- when: 2024-09-10T10:02:43Z
+- commit_index: 20316
+- when: 2024-09-10T10:29:22Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add natural language analytics query agent across packages
-- checksum: 7aa33f9289c22bc3deb8769fcd12ecd71176be2836f739a2d2d2c16b4def2663
+- kind: fix
+- message: Fix workflow run stuck in running state
+- checksum: cdcde4d035528b6cf37c3f5d28c24f1cd2118e7f75be2916a0e27d544206c24b
