@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20326
-- when: 2024-09-10T16:33:10Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 20327
+- when: 2024-09-10T16:35:35Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: test
-- message: Add AI health and rag unit tests
-- checksum: 5df8d7783b7f4a4a66554dd51700ee50bbcc0cf59de611411263cc3b826e8869
+- kind: security
+- message: security: Add allowlist for outbound AI tool calls
+- checksum: f2e6b6c9b32cfc7078df22fe053b14267b66f1a236543845286013a5eb2ed1f9
