@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 20335 / 37897
+Progress: 20336 / 37897
 
-- `2024-09-09T17:34:53Z` — **Noah Okonkwo**: docs: Document Kubernetes capacity planning behind feature flag
 - `2024-09-09T17:34:56Z` — **Kai Nakamura**: feat: Add company knowledge assistant chat API across packages
 - `2024-09-09T17:55:01Z` — **Sofia Park**: Fix workflow run stuck in running state behind feature flag
 - `2024-09-09T18:22:54Z` — **Kai Nakamura**: Add workflow runner failure-path tests
@@ -44,3 +43,4 @@ Progress: 20335 / 37897
 - `2024-09-10T21:26:48Z` — **Priya Nair**: Expand e2e coverage for AI assistant UI
 - `2024-09-10T21:39:24Z` — **Kai Nakamura**: Add workflow runner failure-path tests behind feature flag
 - `2024-09-10T21:40:57Z` — **Ava Chen**: Add analytics aggregation integration tests behind feature flag
+- `2024-09-10T22:05:28Z` — **Noah Okonkwo**: docs: Add runbook for RAG reindex operations with better error codes
