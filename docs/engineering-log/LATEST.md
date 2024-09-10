@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20306
-- when: 2024-09-10T01:19:49Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 20307
+- when: 2024-09-10T02:52:27Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: refactor
-- message: Split analytics compute from presentation APIs (#3306)
-- checksum: 950810ff017a32baae858392236379bc6d00657543cce42c5e5d179a5dce3195
+- kind: fix
+- message: fix: Fix AI JWT forwarding tenant claim
+- checksum: 52ca3236393010ca9bddb76d154e888b0677c1b61064193a1977711f3b3b42d7
