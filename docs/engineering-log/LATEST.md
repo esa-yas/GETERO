@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20321
-- when: 2024-09-10T11:29:20Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 20322
+- when: 2024-09-10T12:06:25Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix AI JWT forwarding tenant claim in API gateway
-- checksum: b2520291b1e1e18b270ab7a62280518ef5b59734f59dea103f63f6e938e4fff9
+- kind: security
+- message: security: Add allowlist for outbound AI tool calls in API gateway
+- checksum: e1116ba36297d32bde17f5d90812c771e3f9acacc971dde92f706076d86f8707
