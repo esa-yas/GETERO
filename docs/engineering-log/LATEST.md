@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20311
-- when: 2024-09-10T08:00:11Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 20312
+- when: 2024-09-10T08:14:11Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: feat
-- message: Add read-replica routing guidance in docs after incident review
-- checksum: b160cbf55ffb9526355811393737b182a57cd2287c5d0d027a1fb10e4e1d1cca
+- kind: fix
+- message: fix: Fix RAG retriever empty corpus fallback
+- checksum: 91c2650aaeaff6bee8ec1efa0f281f9185dfa0964e06fe25de7690b20a26b275
