@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20316
-- when: 2024-09-10T10:29:22Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 20317
+- when: 2024-09-10T10:42:28Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix workflow run stuck in running state
-- checksum: cdcde4d035528b6cf37c3f5d28c24f1cd2118e7f75be2916a0e27d544206c24b
+- kind: docs
+- message: Document Kubernetes capacity planning in API gateway
+- checksum: 2f20af1fad4635c9060e0256fcf509687ad5e43892a64ce3f4c53d353facace5
