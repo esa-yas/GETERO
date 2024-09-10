@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20304
-- when: 2024-09-09T20:59:58Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 20305
+- when: 2024-09-10T00:13:20Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Document AI microservice threat model (#3304)
-- checksum: b8237fb7cf44ecd05e8aa838d816a3a45de33b95044db51bbf1f87d1aa5efae5
+- kind: refactor
+- message: Simplify vector metadata schema mapping after incident review
+- checksum: 58c51b05779a1aa084d4d9c9020a92c493fd77ff5e7ff58ba7292fe06f27ad45
