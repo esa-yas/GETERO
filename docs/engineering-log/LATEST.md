@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20322
-- when: 2024-09-10T12:06:25Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 20323
+- when: 2024-09-10T13:50:59Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: security
-- message: security: Add allowlist for outbound AI tool calls in API gateway
-- checksum: e1116ba36297d32bde17f5d90812c771e3f9acacc971dde92f706076d86f8707
+- kind: chore
+- message: chore: Update CI to build AI docker image
+- checksum: 7410081771dda2d3c16a0a15939e289ef24a283bf960767cb8dea8f11579395e
