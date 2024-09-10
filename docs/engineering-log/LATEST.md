@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20336
-- when: 2024-09-10T22:05:28Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 20337
+- when: 2024-09-10T22:09:28Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Add runbook for RAG reindex operations with better error codes
-- checksum: fa60314ac4d40cc627058f409b04d6f18f5ff4510fb20c9d4c4f2fc0f2b0e4fe
+- kind: test
+- message: test: Add analytics aggregation integration tests across packages
+- checksum: 246f6304a873a3719df9b72bb39462a926bc8307063b0e21390bad7e33a0bbf1
