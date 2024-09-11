@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20346
-- when: 2024-09-11T08:34:56Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 20347
+- when: 2024-09-11T09:18:23Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Document AI microservice threat model behind feature flag
-- checksum: 83bb531f78e7082d8a0f092f2be72e361ebc48e516f640ab228a67f8086ac251
+- kind: feat
+- message: feat: Add natural language analytics query agent (#3347)
+- checksum: cb967fecf6184b3b280a73635613ee16432e435873c8a69643c62d79dc325e19
