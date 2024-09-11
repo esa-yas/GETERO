@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20351
-- when: 2024-09-11T13:05:03Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 20352
+- when: 2024-09-11T13:59:17Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: docs
-- message: Update ADR for vector database choice
-- checksum: c5533a816cd1bf1a5a010538fb8f55ee9b245887730cd320e002552539dad1a4
+- kind: feat
+- message: feat: Add employee analytics retention metrics across packages
+- checksum: 3886032a2879f86b28891f6d89dca0a714be1ef97d24de338d3d6923d8797c93
