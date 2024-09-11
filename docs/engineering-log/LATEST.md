@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20353
-- when: 2024-09-11T14:21:27Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 20354
+- when: 2024-09-11T15:38:20Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: feat
-- message: Add LangGraph assistant state machine
-- checksum: 94564ff8480b6295412a0df9acbc289fa134c1743467b3f276e5ba822ed9e567
+- kind: chore
+- message: Upgrade LangChain and FastAPI dependencies
+- checksum: 9c48b68ff572d847b9d0668a26be70cab16449e482d214b1017ce8e37f496c67
