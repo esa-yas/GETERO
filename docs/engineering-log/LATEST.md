@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20337
-- when: 2024-09-10T22:09:28Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 20338
+- when: 2024-09-11T00:58:37Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add analytics aggregation integration tests across packages
-- checksum: 246f6304a873a3719df9b72bb39462a926bc8307063b0e21390bad7e33a0bbf1
+- kind: fix
+- message: fix: Fix embedding batch size overflow across packages
+- checksum: f753c0030ceb62761ee31623a94a12f45f67209d088de57b84c64b2b925bba66
