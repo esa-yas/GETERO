@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 20340 / 37897
+Progress: 20341 / 37897
 
-- `2024-09-09T19:57:18Z` — **Theo Martin**: Redact PII from AI prompt logging across packages
 - `2024-09-09T20:00:56Z` — **Theo Martin**: Fix AI JWT forwarding tenant claim in API gateway
 - `2024-09-09T20:48:19Z` — **Hannah Lind**: feat: Add read-replica routing guidance in docs
 - `2024-09-09T20:59:58Z` — **Sofia Park**: docs: Document AI microservice threat model (#3304)
@@ -44,3 +43,4 @@ Progress: 20340 / 37897
 - `2024-09-11T00:58:37Z` — **Grace Osei**: fix: Fix embedding batch size overflow across packages
 - `2024-09-11T02:52:24Z` — **Jonah Blake**: chore: Align compose healthchecks across services
 - `2024-09-11T03:49:30Z` — **Elena Rossi**: security: Redact PII from AI prompt logging in API gateway
+- `2024-09-11T04:22:12Z` — **Elena Rossi**: perf: Optimize vector similarity search filters by org
