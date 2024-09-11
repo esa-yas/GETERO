@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20350
-- when: 2024-09-11T12:57:15Z
+- commit_index: 20351
+- when: 2024-09-11T13:05:03Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix analytics timezone bucket edges behind feature flag
-- checksum: d7c05d253c93d3e6d0d55092dfc4bfdb990248b60283b00e440d1ad8d90da157
+- kind: docs
+- message: Update ADR for vector database choice
+- checksum: c5533a816cd1bf1a5a010538fb8f55ee9b245887730cd320e002552539dad1a4

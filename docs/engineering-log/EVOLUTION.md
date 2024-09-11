@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 20350 / 37897
+Progress: 20351 / 37897
 
-- `2024-09-10T08:00:11Z` — **Hannah Lind**: Add read-replica routing guidance in docs after incident review
 - `2024-09-10T08:14:11Z` — **Amira Hassan**: fix: Fix RAG retriever empty corpus fallback
 - `2024-09-10T08:28:39Z` — **Hannah Lind**: feat: Add custom saved report builder
 - `2024-09-10T09:17:21Z` — **Hannah Lind**: feat: Add read-replica routing guidance in docs
@@ -44,3 +43,4 @@ Progress: 20350 / 37897
 - `2024-09-11T09:55:47Z` — **Leo Petrov**: fix: Fix RAG retriever empty corpus fallback (#3348)
 - `2024-09-11T11:04:29Z` — **Noah Okonkwo**: Pin Python dependency hashes in lockfile notes with better error codes
 - `2024-09-11T12:57:15Z` — **Sofia Park**: Fix analytics timezone bucket edges behind feature flag
+- `2024-09-11T13:05:03Z` — **Sofia Park**: Update ADR for vector database choice
