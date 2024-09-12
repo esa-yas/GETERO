@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20376
-- when: 2024-09-12T10:40:45Z
+- commit_index: 20377
+- when: 2024-09-12T12:07:09Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: feat
-- message: Add vector store abstraction for knowledge docs across packages
-- checksum: cb4f791e3f24385a5e5e2a951804bc4f06e0cc8ed43309166e6edf7412728e2b
+- kind: docs
+- message: docs: Publish analytics metric catalog (#3377)
+- checksum: 94c1516b04c6c58af9bbcad84f5a05a66d46d1aa47926a6c0e8981486230e2ed
