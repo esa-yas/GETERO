@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20388
-- when: 2024-09-12T19:25:52Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 20389
+- when: 2024-09-12T20:21:43Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add automated workflow definition model for multi-tenant path
-- checksum: bd7dc74b660750db0c72628e0df8c7cae805fb5fe1b3e8475fed829c685627f3
+- kind: fix
+- message: Fix Redis cache stampede on KPI endpoints behind feature flag
+- checksum: 2c97fb47e52425774068a08074fac685678f53643a481d4a4ae80ce7cb9b18d8
