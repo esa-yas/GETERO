@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20377
-- when: 2024-09-12T12:07:09Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 20378
+- when: 2024-09-12T12:55:44Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Publish analytics metric catalog (#3377)
-- checksum: 94c1516b04c6c58af9bbcad84f5a05a66d46d1aa47926a6c0e8981486230e2ed
+- kind: refactor
+- message: Extract AI client gateway from API modules for multi-tenant path
+- checksum: 4427d266d35b3709917653a5719cc207e0affdeb3539f9fe94f6a88649881914
