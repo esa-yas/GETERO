@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 20361 / 37897
+Progress: 20362 / 37897
 
-- `2024-09-10T12:06:25Z` — **Elena Rossi**: security: Add allowlist for outbound AI tool calls in API gateway
 - `2024-09-10T13:50:59Z` — **Leo Petrov**: chore: Update CI to build AI docker image
 - `2024-09-10T15:27:43Z` — **Sofia Park**: Reduce AI cold-start with model warm pool notes
 - `2024-09-10T15:55:43Z` — **Diego Alvarez**: Fix RAG retriever empty corpus fallback with better error codes
@@ -44,3 +43,4 @@ Progress: 20361 / 37897
 - `2024-09-11T20:18:07Z` — **Diego Alvarez**: feat: Add employee analytics retention metrics after incident review
 - `2024-09-11T20:36:20Z` — **Diego Alvarez**: Isolate vector namespaces per organization
 - `2024-09-11T22:53:50Z` — **Marcus Webb**: Add Prometheus metrics exposition with better error codes
+- `2024-09-12T01:50:56Z` — **Hannah Lind**: docs: Document AI microservice threat model behind feature flag
