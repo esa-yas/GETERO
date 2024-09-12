@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20374
-- when: 2024-09-12T10:19:05Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 20375
+- when: 2024-09-12T10:38:15Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Modularize LangChain tool registrations with better error codes
-- checksum: ab35453b9c1e01144004d0ed5a01d62ed5777f802dd9d2e1e08d7d427e0aab1a
+- kind: perf
+- message: perf: Optimize vector similarity search filters by org after incident review
+- checksum: e9458ac3e4433da79368aecfcc2ed66fce2dfef60418fec8a67ab2ad436d3e65
