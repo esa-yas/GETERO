@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20367
-- when: 2024-09-12T08:42:16Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 20368
+- when: 2024-09-12T08:51:29Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
 - kind: perf
-- message: Reduce AI cold-start with model warm pool notes in API gateway
-- checksum: 463cda242e6f5317713eae1d8a692dc5b8bb4f0fe21730766395832bc6089654
+- message: perf: Optimize vector similarity search filters by org across packages
+- checksum: d9d08f9ef1ca5c51f893e7dd962228b3924103514ecc94f7bcddb4680957a55c
