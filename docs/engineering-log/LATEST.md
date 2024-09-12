@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20385
-- when: 2024-09-12T16:49:29Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 20386
+- when: 2024-09-12T17:30:37Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: security
-- message: Redact PII from AI prompt logging
-- checksum: e3a5e89acb222b21d9931de3e51a6a024eaeaf019fc9b595d86b0d8f0a4c61c6
+- kind: perf
+- message: Cache embedding results for duplicate chunks
+- checksum: 3aae4776dabec623adea82ad19adde901124f2a74d4d11bc8b74c1cfaddb0ed8
