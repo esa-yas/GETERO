@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20373
-- when: 2024-09-12T10:12:22Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 20374
+- when: 2024-09-12T10:19:05Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: chore
-- message: Bump Next.js to patched security release (#3373)
-- checksum: a8419cfebc3a11e529ef9f5c419e59942bc74f6cfd1f2047cf9e814947b570ef
+- kind: refactor
+- message: refactor: Modularize LangChain tool registrations with better error codes
+- checksum: ab35453b9c1e01144004d0ed5a01d62ed5777f802dd9d2e1e08d7d427e0aab1a
