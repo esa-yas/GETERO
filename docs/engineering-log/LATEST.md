@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20366
-- when: 2024-09-12T07:54:56Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 20367
+- when: 2024-09-12T08:42:16Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: feat
-- message: Add RAG document ingest pipeline with better error codes
-- checksum: d7bbc7c7b2c1431b167ecf038538752b116861e6aa72aa1c1610aee58c7b6a9b
+- kind: perf
+- message: Reduce AI cold-start with model warm pool notes in API gateway
+- checksum: 463cda242e6f5317713eae1d8a692dc5b8bb4f0fe21730766395832bc6089654
