@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 20390 / 37897
+Progress: 20391 / 37897
 
-- `2024-09-11T13:05:03Z` — **Sofia Park**: Update ADR for vector database choice
 - `2024-09-11T13:59:17Z` — **Leo Petrov**: feat: Add employee analytics retention metrics across packages
 - `2024-09-11T14:21:27Z` — **Jonah Blake**: Add LangGraph assistant state machine
 - `2024-09-11T15:38:20Z` — **Amira Hassan**: Upgrade LangChain and FastAPI dependencies
@@ -44,3 +43,4 @@ Progress: 20390 / 37897
 - `2024-09-12T19:25:52Z` — **Jonah Blake**: feat: Add automated workflow definition model for multi-tenant path
 - `2024-09-12T20:21:43Z` — **Leo Petrov**: Fix Redis cache stampede on KPI endpoints behind feature flag
 - `2024-09-12T20:26:53Z` — **Noah Okonkwo**: docs: Publish analytics metric catalog across packages
+- `2024-09-12T20:45:57Z` — **Elena Rossi**: refactor: Split analytics compute from presentation APIs in API gateway
