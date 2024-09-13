@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20409
-- when: 2024-09-13T13:41:13Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 20410
+- when: 2024-09-13T15:10:56Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Refactor authentication service architecture with better error codes
-- checksum: f7885850a7ddd2b1e01d879c285a352e6dbb8f82b2768831c2772f1a3717895d
+- kind: perf
+- message: perf: Optimize vector similarity search filters by org after incident review
+- checksum: d63ddee6f938e1fe235c52d288275ae168aae89f27ccf15e9b920b35a01a6652
