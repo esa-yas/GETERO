@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20418
-- when: 2024-09-13T20:26:00Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 20419
+- when: 2024-09-13T20:49:53Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: refactor
-- message: Split analytics compute from presentation APIs with better error codes
-- checksum: 598410a2b648f0b36b52b83f4311097e1998e106a6e0174b2ea1c97b4d02fed0
+- kind: security
+- message: security: Redact PII from AI prompt logging across packages
+- checksum: d8d57b68be66c419cdc950a5371f94c846ae235940128a4e5071410776eb5912
