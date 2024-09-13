@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20395
-- when: 2024-09-13T03:40:49Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 20396
+- when: 2024-09-13T03:44:49Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Extract AI client gateway from API modules behind feature flag
-- checksum: 8efcd914638db3f928c1e13c744c6918b212cdf16f010b75d914319219efc30e
+- kind: chore
+- message: chore: Update CI to build AI docker image
+- checksum: c208ecd7acabcf198f5fdc9cb2c697fc7ee6e443e05c46aeb5310bd1d86bb24a
