@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20421
-- when: 2024-09-13T23:27:35Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 20422
+- when: 2024-09-13T23:51:51Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: security
-- message: security: Add allowlist for outbound AI tool calls for multi-tenant path
-- checksum: b62ce621d573d5a85f251728dd3a93b3a39c635181e4a990b90c3fbe23bcc5cd
+- kind: test
+- message: test: Add load test fixtures for KPI endpoints in API gateway
+- checksum: bd388d57d2aab62f7a507a519caacc4c472ef5aaccf64b63d27352f217a27eb4
