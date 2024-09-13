@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20411
-- when: 2024-09-13T15:39:46Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 20412
+- when: 2024-09-13T16:34:11Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: feat
-- message: Add Prometheus metrics exposition after incident review
-- checksum: 47bc5df178d19a41f43ffd98408ed1dd24663c40edaff78c913cea6e4fd381e9
+- kind: security
+- message: Enforce SSO session policy scaffolding across packages
+- checksum: c6e95df9a5342e83bdaa7efbbffcf3c2dd9abf06e7a65ceb243a95ea220f62b4
