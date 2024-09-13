@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20417
-- when: 2024-09-13T18:49:49Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 20418
+- when: 2024-09-13T20:26:00Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Align compose healthchecks across services
-- checksum: 6a6c642c3ccdee74f75babfe277ed2567a7e4f58f4c734adbf56221a4d9dbc4b
+- kind: refactor
+- message: Split analytics compute from presentation APIs with better error codes
+- checksum: 598410a2b648f0b36b52b83f4311097e1998e106a6e0174b2ea1c97b4d02fed0
