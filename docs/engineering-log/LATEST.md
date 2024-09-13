@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20405
-- when: 2024-09-13T11:50:58Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 20406
+- when: 2024-09-13T12:34:49Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Extract AI client gateway from API modules after incident review
-- checksum: 7f44e38c3f19d1c60171062a2f7fb8730dc7e0e5dc1e7b7a62562ed9ec12df4c
+- kind: fix
+- message: fix: Fix workflow run stuck in running state with better error codes
+- checksum: 8b9ee59aee317ce5a4b38ce29c06236fdae428c0203996a751e089bea36913af
