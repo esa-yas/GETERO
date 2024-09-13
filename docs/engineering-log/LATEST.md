@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20406
-- when: 2024-09-13T12:34:49Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 20407
+- when: 2024-09-13T13:02:02Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix workflow run stuck in running state with better error codes
-- checksum: 8b9ee59aee317ce5a4b38ce29c06236fdae428c0203996a751e089bea36913af
+- kind: feat
+- message: feat: Add vector store abstraction for knowledge docs with better error codes
+- checksum: 950a992eea7779bc6dd8c77b934498e6b140c6df511fbfdab191279b69f8d3f9
