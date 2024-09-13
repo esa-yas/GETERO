@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20401
-- when: 2024-09-13T09:25:58Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 20402
+- when: 2024-09-13T10:35:16Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix Redis cache stampede on KPI endpoints behind feature flag
-- checksum: 4de1cf4e57b0466d975d8fa9ce7555e7bdcd9ff534bccdfadeedabc1cc9dbff2
+- kind: feat
+- message: Add vector store abstraction for knowledge docs
+- checksum: 87a481ff573624a620ddf9b8a9558c19303a791fcc1c61532258c4e2f6175581
