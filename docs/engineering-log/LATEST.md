@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20397
-- when: 2024-09-13T07:04:35Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 20398
+- when: 2024-09-13T07:08:30Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: chore
-- message: Update CI to build AI docker image for multi-tenant path
-- checksum: 98bef5b08b00da870200bc970f3f0b0ce7945373b7123e1ea5d6ffff24fdef8c
+- kind: perf
+- message: Cache embedding results for duplicate chunks in API gateway
+- checksum: 2b69e22d9a17ccc33bca01333076a6e86d5499c3516ce0a1d2d57b81ed06a9f1
