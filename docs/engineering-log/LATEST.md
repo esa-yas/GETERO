@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20400
-- when: 2024-09-13T08:50:19Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 20401
+- when: 2024-09-13T09:25:58Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Parallelize analytics snapshot workers
-- checksum: bc35975930f7bbedc621bc044103e9b94e1439b02ef318ed63ddc68040353bbd
+- kind: fix
+- message: Fix Redis cache stampede on KPI endpoints behind feature flag
+- checksum: 4de1cf4e57b0466d975d8fa9ce7555e7bdcd9ff534bccdfadeedabc1cc9dbff2
