@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20398
-- when: 2024-09-13T07:08:30Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 20399
+- when: 2024-09-13T07:57:30Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: perf
-- message: Cache embedding results for duplicate chunks in API gateway
-- checksum: 2b69e22d9a17ccc33bca01333076a6e86d5499c3516ce0a1d2d57b81ed06a9f1
+- kind: docs
+- message: Add runbook for RAG reindex operations
+- checksum: 9e7dcbbd590e2ec861190fd471d5a7d6be24e1d259e28643f3012587838b1afa
