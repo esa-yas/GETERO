@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20423
-- when: 2024-09-14T04:50:27Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 20424
+- when: 2024-09-14T08:42:26Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
 - kind: feat
-- message: Add RAG document ingest pipeline (#3423)
-- checksum: e295d2ad9fe75704822bb642b96de8c6c768a7fe44764fae72769f1828a4bf40
+- message: feat: Add AI-generated executive report endpoint behind feature flag
+- checksum: ba43fdf6564c137bf5c0a30b039fc2650f63e6b45b457b6d43767f16c5bb36ee
