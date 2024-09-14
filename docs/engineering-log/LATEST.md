@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20424
-- when: 2024-09-14T08:42:26Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 20425
+- when: 2024-09-14T12:12:53Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add AI-generated executive report endpoint behind feature flag
-- checksum: ba43fdf6564c137bf5c0a30b039fc2650f63e6b45b457b6d43767f16c5bb36ee
+- message: Add LangGraph assistant state machine
+- checksum: 33c08812afb27f94bd26d1d2d0f27dbeedaf67a7fbf8ad9b471019577aff1095
