@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20443
-- when: 2024-09-15T17:08:44Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 20444
+- when: 2024-09-15T20:53:15Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Optimize vector similarity search filters by org
-- checksum: 99f5dfa415c30e1154148bcc98c0786e2d158cb87aa380024bf6f3e12538ee60
+- kind: fix
+- message: Fix analytics timezone bucket edges behind feature flag
+- checksum: 69f328c17672a423292274060c8ed27ec2a73468701892dffb35148b4e9b0575
