@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20435
-- when: 2024-09-15T09:57:24Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 20436
+- when: 2024-09-15T10:06:12Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix analytics timezone bucket edges behind feature flag
-- checksum: 8c7a59066534ed3e31fb0677fedef2b108bded2a1a662ff422172c791ef08333
+- kind: feat
+- message: Add natural language analytics query agent in API gateway
+- checksum: f9f6994c7ea4c5b5951dcc16830fede9b890e1fef8abed49f92d355d9007102b
