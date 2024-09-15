@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 20442 / 37897
+Progress: 20443 / 37897
 
-- `2024-09-13T11:30:42Z` — **Noah Okonkwo**: fix: Fix Grafana dashboard JSON invalid panel after incident review
 - `2024-09-13T11:50:56Z` — **Noah Okonkwo**: perf: Reduce AI cold-start with model warm pool notes
 - `2024-09-13T11:50:58Z` — **Noah Okonkwo**: refactor: Extract AI client gateway from API modules after incident review
 - `2024-09-13T12:34:49Z` — **Theo Martin**: fix: Fix workflow run stuck in running state with better error codes
@@ -44,3 +43,4 @@ Progress: 20442 / 37897
 - `2024-09-15T14:16:47Z` — **Hannah Lind**: Expand e2e coverage for AI assistant UI behind feature flag
 - `2024-09-15T14:17:59Z` — **Jonah Blake**: refactor: Modularize LangChain tool registrations for multi-tenant path
 - `2024-09-15T14:33:23Z` — **Theo Martin**: Add analytics dashboards and widgets schema (#3442)
+- `2024-09-15T17:08:44Z` — **Theo Martin**: perf: Optimize vector similarity search filters by org
