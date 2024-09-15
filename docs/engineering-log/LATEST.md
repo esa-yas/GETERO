@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20441
-- when: 2024-09-15T14:17:59Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 20442
+- when: 2024-09-15T14:33:23Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Modularize LangChain tool registrations for multi-tenant path
-- checksum: ae01be6c258ecbe7303747ae4e8409c4c608b5d0d66377eaa113fcd504d9036f
+- kind: feat
+- message: Add analytics dashboards and widgets schema (#3442)
+- checksum: 2d75c7f0d87b72e3e480c29dba06fb30763533018a7b9d1faae5a683acb42c92
