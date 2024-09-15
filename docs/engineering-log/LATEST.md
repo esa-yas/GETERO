@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20436
-- when: 2024-09-15T10:06:12Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 20437
+- when: 2024-09-15T12:41:44Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: feat
-- message: Add natural language analytics query agent in API gateway
-- checksum: f9f6994c7ea4c5b5951dcc16830fede9b890e1fef8abed49f92d355d9007102b
+- kind: security
+- message: security: Isolate vector namespaces per organization (#3437)
+- checksum: 2a92dd69a1cd14e6e3681d88e73d3ba46fcf9efec78b5413c5f3c8f6f9217293
