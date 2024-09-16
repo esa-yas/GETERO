@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20452
-- when: 2024-09-16T09:30:02Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 20453
+- when: 2024-09-16T10:03:12Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
 - kind: fix
-- message: Fix k8s probe path mismatch for AI service with better error codes
-- checksum: ea0466633ed694001692f947ccf8322dd53d44f9dd0294121f274889f4a5c72b
+- message: Fix workflow run stuck in running state after incident review
+- checksum: 0743771bee4cbd47972facf2a1e3a2ea23e05bbe99e0948a631061e74203a4c5
