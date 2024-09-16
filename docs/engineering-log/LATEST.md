@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20462
-- when: 2024-09-16T15:44:33Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 20463
+- when: 2024-09-16T16:03:24Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: docs
-- message: Add runbook for RAG reindex operations after incident review
-- checksum: 497a0a143fbf8ab6ed11091af955985a6756d16a5506da3e4891cf40d3943518
+- kind: refactor
+- message: Refactor authentication service architecture (#3463)
+- checksum: f79128c485c0a4c2cbc73b923aed8462666caef5f27baed1be6c8ff2f493b257
