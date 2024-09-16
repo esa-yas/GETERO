@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20446
-- when: 2024-09-16T07:02:20Z
+- commit_index: 20447
+- when: 2024-09-16T07:25:19Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: test
-- message: Add load test fixtures for KPI endpoints behind feature flag
-- checksum: 6b8c686ef0f5b8d8f2249fc33534566879e895aefe955eeef19ec3db9dcab285
+- kind: feat
+- message: Add RAG document ingest pipeline
+- checksum: 1676d6cac517e781f8e750674dc5dd420efd033785044be5df04fb143ce38bc7
