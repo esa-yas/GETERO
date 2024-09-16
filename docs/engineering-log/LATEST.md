@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20461
-- when: 2024-09-16T15:44:07Z
+- commit_index: 20462
+- when: 2024-09-16T15:44:33Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: feat
-- message: Introduce AI microservice FastAPI scaffold for multi-tenant path
-- checksum: 3ec77153c27b1466bdcf5947cdc6feebbe6849e4fc197fb06e738848ff82a957
+- kind: docs
+- message: Add runbook for RAG reindex operations after incident review
+- checksum: 497a0a143fbf8ab6ed11091af955985a6756d16a5506da3e4891cf40d3943518
