@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20444
-- when: 2024-09-15T20:53:15Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 20445
+- when: 2024-09-16T02:44:11Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
 - kind: fix
-- message: Fix analytics timezone bucket edges behind feature flag
-- checksum: 69f328c17672a423292274060c8ed27ec2a73468701892dffb35148b4e9b0575
+- message: fix: Fix k8s probe path mismatch for AI service in API gateway
+- checksum: 1522f0bf8953b5ad948c296fa3c6eebd5f25f4e21a5782199bd6b04e2d5a7eaa
