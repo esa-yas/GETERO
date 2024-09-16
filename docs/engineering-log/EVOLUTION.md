@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 20454 / 37897
+Progress: 20455 / 37897
 
-- `2024-09-13T18:06:03Z` — **Hannah Lind**: Add workflow runner failure-path tests behind feature flag
 - `2024-09-13T18:28:03Z` — **Ava Chen**: Add chroma vector service to compose stack
 - `2024-09-13T18:49:49Z` — **Ava Chen**: chore: Align compose healthchecks across services
 - `2024-09-13T20:26:00Z` — **Theo Martin**: Split analytics compute from presentation APIs with better error codes
@@ -44,3 +43,4 @@ Progress: 20454 / 37897
 - `2024-09-16T09:30:02Z` — **Amira Hassan**: Fix k8s probe path mismatch for AI service with better error codes
 - `2024-09-16T10:03:12Z` — **Hannah Lind**: Fix workflow run stuck in running state after incident review
 - `2024-09-16T10:30:04Z` — **Elena Rossi**: Introduce AI microservice FastAPI scaffold
+- `2024-09-16T12:27:33Z` — **Riley Brooks**: Document AI microservice threat model
