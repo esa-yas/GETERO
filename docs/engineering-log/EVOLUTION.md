@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 20457 / 37897
+Progress: 20458 / 37897
 
-- `2024-09-13T20:26:00Z` — **Theo Martin**: Split analytics compute from presentation APIs with better error codes
 - `2024-09-13T20:49:53Z` — **Diego Alvarez**: security: Redact PII from AI prompt logging across packages
 - `2024-09-13T22:57:57Z` — **Leo Petrov**: test: Add load test fixtures for KPI endpoints in API gateway
 - `2024-09-13T23:27:35Z` — **Diego Alvarez**: security: Add allowlist for outbound AI tool calls for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 20457 / 37897
 - `2024-09-16T12:27:33Z` — **Riley Brooks**: Document AI microservice threat model
 - `2024-09-16T12:36:24Z` — **Grace Osei**: fix: Fix Grafana dashboard JSON invalid panel behind feature flag
 - `2024-09-16T13:06:21Z` — **Sofia Park**: chore: Pin Python dependency hashes in lockfile notes across packages
+- `2024-09-16T13:33:06Z` — **Hannah Lind**: Upgrade LangChain and FastAPI dependencies (#3458)
