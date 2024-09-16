@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20448
-- when: 2024-09-16T08:14:03Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 20449
+- when: 2024-09-16T08:26:28Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: security
-- message: security: Redact PII from AI prompt logging for multi-tenant path
-- checksum: 48866ff888361543c21d15b145d988564b99dde3d8a47d3480710e4b070fa2ba
+- kind: fix
+- message: Fix Grafana dashboard JSON invalid panel behind feature flag
+- checksum: 950ca7d1bc2462aea8c88d050530f919bed67c6e9d6db7010ce0fa451fb8cac7
