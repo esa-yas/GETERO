@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20447
-- when: 2024-09-16T07:25:19Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 20448
+- when: 2024-09-16T08:14:03Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: feat
-- message: Add RAG document ingest pipeline
-- checksum: 1676d6cac517e781f8e750674dc5dd420efd033785044be5df04fb143ce38bc7
+- kind: security
+- message: security: Redact PII from AI prompt logging for multi-tenant path
+- checksum: 48866ff888361543c21d15b145d988564b99dde3d8a47d3480710e4b070fa2ba
