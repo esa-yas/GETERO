@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 20459 / 37897
+Progress: 20460 / 37897
 
-- `2024-09-13T22:57:57Z` — **Leo Petrov**: test: Add load test fixtures for KPI endpoints in API gateway
 - `2024-09-13T23:27:35Z` — **Diego Alvarez**: security: Add allowlist for outbound AI tool calls for multi-tenant path
 - `2024-09-13T23:51:51Z` — **Marcus Webb**: test: Add load test fixtures for KPI endpoints in API gateway
 - `2024-09-14T04:50:27Z` — **Sofia Park**: Add RAG document ingest pipeline (#3423)
@@ -44,3 +43,4 @@ Progress: 20459 / 37897
 - `2024-09-16T13:06:21Z` — **Sofia Park**: chore: Pin Python dependency hashes in lockfile notes across packages
 - `2024-09-16T13:33:06Z` — **Hannah Lind**: Upgrade LangChain and FastAPI dependencies (#3458)
 - `2024-09-16T13:37:07Z` — **Elena Rossi**: Fix workflow run stuck in running state after incident review
+- `2024-09-16T14:30:45Z` — **Elena Rossi**: docs: Document Kubernetes capacity planning in API gateway
