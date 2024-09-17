@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20478
-- when: 2024-09-17T08:31:33Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 20479
+- when: 2024-09-17T09:02:01Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Introduce AI microservice FastAPI scaffold after incident review
-- checksum: 1860b80339cdc43515a42c64b39c645db80b3b19f6af6a24d26e960635a99e4c
+- kind: perf
+- message: perf: Optimize vector similarity search filters by org (#3479)
+- checksum: 72f2b56e66a393cc298fcc5d427c23b60266e58887cdd27e4672fc970ae85515
