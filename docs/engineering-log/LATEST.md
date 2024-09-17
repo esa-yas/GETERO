@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20482
-- when: 2024-09-17T10:28:36Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 20483
+- when: 2024-09-17T10:36:51Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Tune Postgres work_mem for report queries in API gateway
-- checksum: 25af2f97c76b7fa4c5bfa29637f683e9425cc6276e915b1b416e0598182e64a3
+- kind: chore
+- message: Update CI to build AI docker image across packages
+- checksum: acda81a5104dd9a8ca9ce0be82019725542417fe79bca71de2931c337e6e0e8d
