@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 20472 / 37897
+Progress: 20473 / 37897
 
-- `2024-09-14T20:19:57Z` — **Kai Nakamura**: test: Add workflow runner failure-path tests across packages
 - `2024-09-15T06:59:34Z` — **Leo Petrov**: Fix k8s probe path mismatch for AI service
 - `2024-09-15T09:57:24Z` — **Riley Brooks**: fix: Fix analytics timezone bucket edges behind feature flag
 - `2024-09-15T10:06:12Z` — **Marcus Webb**: Add natural language analytics query agent in API gateway
@@ -44,3 +43,4 @@ Progress: 20472 / 37897
 - `2024-09-17T02:40:50Z` — **Grace Osei**: Fix RAG retriever empty corpus fallback
 - `2024-09-17T04:45:34Z` — **Riley Brooks**: fix: Fix analytics timezone bucket edges with better error codes
 - `2024-09-17T07:04:50Z` — **Theo Martin**: feat: Introduce AI microservice FastAPI scaffold with better error codes
+- `2024-09-17T07:14:35Z` — **Leo Petrov**: Document AI microservice threat model
