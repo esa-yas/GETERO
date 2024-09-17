@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20487
-- when: 2024-09-17T12:37:16Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 20488
+- when: 2024-09-17T13:39:14Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix AI JWT forwarding tenant claim after incident review
-- checksum: 006299aee280495f07f96e353306ab77d4f3c1ef1aa4df68e626ea42d3590a81
+- kind: perf
+- message: perf: Cache embedding results for duplicate chunks
+- checksum: 15673bcf9d1899abb2a752729a76345d743eb49586df945b58a4fc303fbfc7f6
