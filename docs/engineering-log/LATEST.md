@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20481
-- when: 2024-09-17T10:12:37Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 20482
+- when: 2024-09-17T10:28:36Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add chroma vector service to compose stack
-- checksum: 20da292f8db4b3863cf2f4e939f654a28e7c972c095504ff5a55d968d6211f2e
+- kind: perf
+- message: perf: Tune Postgres work_mem for report queries in API gateway
+- checksum: 25af2f97c76b7fa4c5bfa29637f683e9425cc6276e915b1b416e0598182e64a3

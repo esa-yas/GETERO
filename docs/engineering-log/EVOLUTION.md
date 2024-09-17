@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 20481 / 37897
+Progress: 20482 / 37897
 
-- `2024-09-15T14:33:23Z` — **Theo Martin**: Add analytics dashboards and widgets schema (#3442)
 - `2024-09-15T17:08:44Z` — **Theo Martin**: perf: Optimize vector similarity search filters by org
 - `2024-09-15T20:53:15Z` — **Riley Brooks**: Fix analytics timezone bucket edges behind feature flag
 - `2024-09-16T02:44:11Z` — **Kai Nakamura**: fix: Fix k8s probe path mismatch for AI service in API gateway
@@ -44,3 +43,4 @@ Progress: 20481 / 37897
 - `2024-09-17T09:02:01Z` — **Priya Nair**: perf: Optimize vector similarity search filters by org (#3479)
 - `2024-09-17T09:46:52Z` — **Sofia Park**: refactor: Modularize LangChain tool registrations
 - `2024-09-17T10:12:37Z` — **Elena Rossi**: feat: Add chroma vector service to compose stack
+- `2024-09-17T10:28:36Z` — **Jonah Blake**: perf: Tune Postgres work_mem for report queries in API gateway
