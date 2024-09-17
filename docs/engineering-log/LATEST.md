@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20491
-- when: 2024-09-17T15:16:48Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 20492
+- when: 2024-09-17T15:19:49Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
 - kind: feat
-- message: Add meeting summary generation workflow across packages
-- checksum: 606b1b4346631c6c988c83ece0774070591ae264321a8d9992e0f6c39919e590
+- message: feat: Add RAG document ingest pipeline after incident review
+- checksum: 91a01afff3e247bd2b4b3e741f529355ee05effa73654a72a4b1d0d549fec531
