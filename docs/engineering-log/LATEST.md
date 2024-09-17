@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20479
-- when: 2024-09-17T09:02:01Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 20480
+- when: 2024-09-17T09:46:52Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Optimize vector similarity search filters by org (#3479)
-- checksum: 72f2b56e66a393cc298fcc5d427c23b60266e58887cdd27e4672fc970ae85515
+- kind: refactor
+- message: refactor: Modularize LangChain tool registrations
+- checksum: d5aa49ba1bb7f17a14b3a629f5dc267a9d307181533bc82d2eb27ac3740c4ec3
