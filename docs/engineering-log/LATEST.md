@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20484
-- when: 2024-09-17T10:40:02Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 20485
+- when: 2024-09-17T12:07:00Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix k8s probe path mismatch for AI service for multi-tenant path
-- checksum: 130c6e8855ed9e049d018d151cb1db9c1a97ab9d873856b4302abc57d6ef0d02
+- kind: test
+- message: Add AI health and rag unit tests
+- checksum: 801467e75b790d5cfe35fba0168fdbfd21b39418d3dd2a1621f91149afbc2043
