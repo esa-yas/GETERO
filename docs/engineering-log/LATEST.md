@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20475
-- when: 2024-09-17T08:01:37Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 20476
+- when: 2024-09-17T08:07:48Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Pin Python dependency hashes in lockfile notes
-- checksum: 7738c8ee6468ca22139de71d1ae14e22d0155223949c0ab3d6ae12736a58d5a0
+- kind: fix
+- message: Fix RAG retriever empty corpus fallback (#3476)
+- checksum: 33d6259545726b143e2b10d0fdf3d271ea966e31a7504b700369ddd085d06a64
