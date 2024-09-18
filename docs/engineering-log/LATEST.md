@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20529
-- when: 2024-09-18T17:49:48Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 20530
+- when: 2024-09-18T19:48:05Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
 - kind: feat
-- message: Add RAG document ingest pipeline for multi-tenant path
-- checksum: 9e15a4eccd46e0a1988522bc0d55654173baa238d9572a90cf65679576868cd2
+- message: Add meeting summary generation workflow in API gateway
+- checksum: e92bfb7314d9208e6c7305f299a98e393b74a20cd8b49370d1720bab1ab2b0ea
