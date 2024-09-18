@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 20526 / 37897
+Progress: 20527 / 37897
 
-- `2024-09-17T12:37:16Z` — **Jonah Blake**: Fix AI JWT forwarding tenant claim after incident review
 - `2024-09-17T13:39:14Z` — **Marcus Webb**: perf: Cache embedding results for duplicate chunks
 - `2024-09-17T13:42:16Z` — **Hannah Lind**: Redact PII from AI prompt logging after incident review
 - `2024-09-17T14:04:50Z` — **Elena Rossi**: feat: Add meeting summary generation workflow behind feature flag
@@ -44,3 +43,4 @@ Progress: 20526 / 37897
 - `2024-09-18T14:56:44Z` — **Sofia Park**: refactor: Split analytics compute from presentation APIs
 - `2024-09-18T15:23:25Z` — **Marcus Webb**: feat: Add vector store abstraction for knowledge docs
 - `2024-09-18T15:47:06Z` — **Riley Brooks**: Modularize LangChain tool registrations with better error codes
+- `2024-09-18T15:49:23Z` — **Priya Nair**: Fix RAG retriever empty corpus fallback for multi-tenant path
