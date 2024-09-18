@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20513
-- when: 2024-09-18T07:10:00Z
+- commit_index: 20514
+- when: 2024-09-18T07:33:24Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 2
 - kind: chore
-- message: chore: Align compose healthchecks across services (#3513)
-- checksum: 024b9b0d829cbd7531b3269096aba931b6dcdd1d60516eb477bf59bb33491bbf
+- message: chore: Upgrade LangChain and FastAPI dependencies with better error codes
+- checksum: 4c154021446e4143ee7d87b36c51fc91c600f1e116e7ae7b1981a9087d649fb5
