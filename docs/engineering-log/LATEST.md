@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20515
-- when: 2024-09-18T08:37:59Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 20516
+- when: 2024-09-18T09:11:06Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
 - kind: fix
-- message: fix: Fix embedding batch size overflow
-- checksum: b80677434e8a8a3afca44533bd87c509a6fee67d1e130063755a6a3d32f47077
+- message: fix: Fix RAG retriever empty corpus fallback across packages
+- checksum: fa99c1c8517aa61157f626dd84bcb8f98eabb079d14599d2bf03919ab353ac5e
