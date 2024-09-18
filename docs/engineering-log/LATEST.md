@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20510
-- when: 2024-09-18T05:19:12Z
+- commit_index: 20511
+- when: 2024-09-18T06:18:48Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add vector store abstraction for knowledge docs behind feature flag
-- checksum: 8ec5fd57311a15887b99e99c73ddf8181290d5c10125d9690504be4ed6577aa6
+- kind: perf
+- message: perf: Cache embedding results for duplicate chunks
+- checksum: 06dd98a7187188f6ad7ac9a172398bd9921fff6f3d80700e29c755e34da8486d
