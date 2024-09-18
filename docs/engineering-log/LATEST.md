@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20530
-- when: 2024-09-18T19:48:05Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 20531
+- when: 2024-09-18T20:18:45Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: feat
-- message: Add meeting summary generation workflow in API gateway
-- checksum: e92bfb7314d9208e6c7305f299a98e393b74a20cd8b49370d1720bab1ab2b0ea
+- kind: docs
+- message: Update ADR for vector database choice for multi-tenant path
+- checksum: 8325369bf192b24e6b9b663b4f3bd12e60acf5f89af9befbcea20069e16025e3
