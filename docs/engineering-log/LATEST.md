@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20511
-- when: 2024-09-18T06:18:48Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 20512
+- when: 2024-09-18T07:07:50Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Cache embedding results for duplicate chunks
-- checksum: 06dd98a7187188f6ad7ac9a172398bd9921fff6f3d80700e29c755e34da8486d
+- kind: chore
+- message: Update CI to build AI docker image
+- checksum: fc61c251462b09119a693c6e3ee7c2b1de5d6ad1bf841d233ce09c390fba3aa4
