@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20524
-- when: 2024-09-18T14:56:44Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 20525
+- when: 2024-09-18T15:23:25Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Split analytics compute from presentation APIs
-- checksum: edf65b2ab543e81fc07b24475a7727dd827e3d8a0eee4927a5aad561dd15f227
+- kind: feat
+- message: feat: Add vector store abstraction for knowledge docs
+- checksum: 43312250c662343110b451a8bfd476a6c867ea3e367db72d9610aba20cbc8597
