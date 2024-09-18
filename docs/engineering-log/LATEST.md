@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20514
-- when: 2024-09-18T07:33:24Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 20515
+- when: 2024-09-18T08:37:59Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Upgrade LangChain and FastAPI dependencies with better error codes
-- checksum: 4c154021446e4143ee7d87b36c51fc91c600f1e116e7ae7b1981a9087d649fb5
+- kind: fix
+- message: fix: Fix embedding batch size overflow
+- checksum: b80677434e8a8a3afca44533bd87c509a6fee67d1e130063755a6a3d32f47077
