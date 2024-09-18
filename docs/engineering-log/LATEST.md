@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20517
-- when: 2024-09-18T10:18:11Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 20518
+- when: 2024-09-18T10:36:04Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add Kubernetes deployment manifests in API gateway
-- checksum: 165fde0ccce0746ee1db6bd789e82c5a4d2d815ca7e509c1866aca9f8dfbc57a
+- kind: test
+- message: test: Add workflow runner failure-path tests after incident review
+- checksum: 9afe2b86634a531946b3f167006cffb8b55f90ff652477bba841d53fb005cfbe
