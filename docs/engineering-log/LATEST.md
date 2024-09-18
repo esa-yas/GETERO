@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20534
-- when: 2024-09-18T20:47:41Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 20535
+- when: 2024-09-18T20:51:04Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Add runbook for RAG reindex operations for multi-tenant path
-- checksum: 43ce16d2a5cff79a5a916542c9dd0a4e2b67a529e99aaabf8a551c5815c4e62a
+- kind: fix
+- message: fix: Fix embedding batch size overflow (#3535)
+- checksum: fe891141caf13704f1f9560da38fbf20b5c4642036c4ca6e69d0c55d8f45bd39
