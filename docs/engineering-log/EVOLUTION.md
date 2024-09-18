@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 20520 / 37897
+Progress: 20521 / 37897
 
-- `2024-09-17T10:12:37Z` — **Elena Rossi**: feat: Add chroma vector service to compose stack
 - `2024-09-17T10:28:36Z` — **Jonah Blake**: perf: Tune Postgres work_mem for report queries in API gateway
 - `2024-09-17T10:36:51Z` — **Sofia Park**: Update CI to build AI docker image across packages
 - `2024-09-17T10:40:02Z` — **Hannah Lind**: Fix k8s probe path mismatch for AI service for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 20520 / 37897
 - `2024-09-18T10:36:04Z` — **Noah Okonkwo**: test: Add workflow runner failure-path tests after incident review
 - `2024-09-18T11:58:19Z` — **Leo Petrov**: Enforce SSO session policy scaffolding
 - `2024-09-18T13:09:16Z` — **Leo Petrov**: Parallelize analytics snapshot workers behind feature flag
+- `2024-09-18T13:56:56Z` — **Hannah Lind**: Expand e2e coverage for AI assistant UI across packages
