@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20556
-- when: 2024-09-19T15:02:46Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 20557
+- when: 2024-09-19T15:11:28Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix analytics timezone bucket edges in API gateway
-- checksum: f7a232ae01e3760798ed050b9c29ca3eb3de69977be2532827f241bd4383aa19
+- kind: refactor
+- message: refactor: Simplify vector metadata schema mapping after incident review
+- checksum: baec9ab96dea641f2ba1255320b3c6f063732a0e9133c582d16273b2f4813300
