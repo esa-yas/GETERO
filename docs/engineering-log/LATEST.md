@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20538
-- when: 2024-09-19T02:22:34Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 20539
+- when: 2024-09-19T03:41:35Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add distributed tracing hooks across packages
-- checksum: bc76a4281ff42f47fe244180f08f8bc953fba06686fe632dcb175c45d7a030bb
+- kind: fix
+- message: fix: Fix RAG retriever empty corpus fallback with better error codes
+- checksum: 5fd1b8890fa02d6c2edc5084adad1a34e70e5f3424691630f5a4a01417ac1418
