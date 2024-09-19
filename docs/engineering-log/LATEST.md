@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20545
-- when: 2024-09-19T09:17:00Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 20546
+- when: 2024-09-19T10:02:51Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
 - kind: fix
-- message: Fix Redis cache stampede on KPI endpoints in API gateway
-- checksum: 9105103823c40cc573035c66c1b2ba88f76859b3c59bbabb3d317535487a5981
+- message: fix: Fix k8s probe path mismatch for AI service for multi-tenant path
+- checksum: 71b3badb293be7205018169211feb5f115b0fcc0f5adbfcb44bec282a51f9aa7
