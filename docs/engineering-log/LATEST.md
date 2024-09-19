@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20559
-- when: 2024-09-19T16:22:44Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 20560
+- when: 2024-09-19T16:49:44Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add AI health and rag unit tests after incident review
-- checksum: 21a7ffa2ff4ad9ff25fc91db9d9772e2211a056785ba13a8308b3bf1b9ef149f
+- kind: security
+- message: Add allowlist for outbound AI tool calls behind feature flag
+- checksum: a58ec311c04b087463a564c56b14b5ee76d8626d773166df429c1e3bbb512caf
