@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20542
-- when: 2024-09-19T07:44:21Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 20543
+- when: 2024-09-19T07:46:13Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: chore
-- message: Bump Next.js to patched security release across packages
-- checksum: 92c34dba6838a3ee9d6f5574522d0ee3044ce6ad3697b58ec5f45d6d03d30f2c
+- kind: refactor
+- message: refactor: Extract AI client gateway from API modules in API gateway
+- checksum: 6d2daf637a998afba96cb0a11101385dcce0c7ca67385e6f150bc493d9d1f427
