@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20537
-- when: 2024-09-19T00:44:56Z
+- commit_index: 20538
+- when: 2024-09-19T02:22:34Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Pin Python dependency hashes in lockfile notes for multi-tenant path
-- checksum: 8d53a8da6cdb20b4a4d52971272110361065f2979a03a7c3b4b6d89f898c8ef1
+- kind: feat
+- message: feat: Add distributed tracing hooks across packages
+- checksum: bc76a4281ff42f47fe244180f08f8bc953fba06686fe632dcb175c45d7a030bb
