@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20563
-- when: 2024-09-19T17:14:23Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 20564
+- when: 2024-09-19T17:32:32Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: test
-- message: Add analytics aggregation integration tests
-- checksum: 6da4821e161249ec4e42bb17288c27de70c168ff994dd5f5a2441c7ed190eb06
+- kind: feat
+- message: Add LangGraph assistant state machine for multi-tenant path
+- checksum: 5ed95c16a20d3397647e653c0c637375359505b4ae0c0806f760090fdde142fb
