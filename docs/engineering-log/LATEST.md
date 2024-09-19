@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20550
-- when: 2024-09-19T11:35:37Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 20551
+- when: 2024-09-19T12:19:00Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Cache embedding results for duplicate chunks after incident review
-- checksum: ec5f91dd3b5a6693d6bf1d555ff547016a28810200a116685bddfb0aa4fc717b
+- kind: fix
+- message: Fix Grafana dashboard JSON invalid panel after incident review
+- checksum: 8e99000d8f9f83c1ec60d5c17a4425cd39ae6fe5fff9d5f529f987b387606f19
