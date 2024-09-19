@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20552
-- when: 2024-09-19T12:20:17Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 20553
+- when: 2024-09-19T13:07:31Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: feat
-- message: Add AI tutoring agent for LMS lessons in API gateway
-- checksum: 2cb3c83082f63441dedd0ad86606bf344efbf9f989922107d0cdbddb38790d7f
+- kind: test
+- message: Add load test fixtures for KPI endpoints (#3553)
+- checksum: 3e63b329f10c38b974f7fc7a7b7e919e300c825a6ebc23d78e3ad7335f55c48e
