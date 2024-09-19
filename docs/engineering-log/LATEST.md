@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20539
-- when: 2024-09-19T03:41:35Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 20540
+- when: 2024-09-19T05:54:17Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix RAG retriever empty corpus fallback with better error codes
-- checksum: 5fd1b8890fa02d6c2edc5084adad1a34e70e5f3424691630f5a4a01417ac1418
+- kind: feat
+- message: feat: Add AI tutoring agent for LMS lessons for multi-tenant path
+- checksum: 3136ed0b956079e19d1d695d01efc0621f56b0aaab44a37373b53be97d81f91e
