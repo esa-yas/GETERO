@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20567
-- when: 2024-09-19T19:12:38Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 20568
+- when: 2024-09-19T19:23:40Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: docs
-- message: Add runbook for RAG reindex operations with better error codes
-- checksum: 919f589531cba1c9b50692937f4bd1038681b53d1c94f2f7f7d9403e252e5f41
+- kind: feat
+- message: Add vector store abstraction for knowledge docs behind feature flag
+- checksum: 632c865dd5ff257aeeb1a4a7b0468e3dfac6cf16430e8375b6e6a0466de24e30
