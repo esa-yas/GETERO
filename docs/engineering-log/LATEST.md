@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20548
-- when: 2024-09-19T10:30:45Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 20549
+- when: 2024-09-19T11:09:43Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: refactor
-- message: Modularize LangChain tool registrations (#3548)
-- checksum: 1de22d3af706d9a59b84276cfe4b4223235ff8d23e78ce53e2f7127cef3dcb72
+- kind: docs
+- message: Add runbook for RAG reindex operations
+- checksum: 3ba9a9d6d3a7cb187649e289286c5a3827793128439bfcb362c03e000e14d155
