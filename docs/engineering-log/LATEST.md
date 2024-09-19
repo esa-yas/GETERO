@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20564
-- when: 2024-09-19T17:32:32Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 20565
+- when: 2024-09-19T17:56:59Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: feat
-- message: Add LangGraph assistant state machine for multi-tenant path
-- checksum: 5ed95c16a20d3397647e653c0c637375359505b4ae0c0806f760090fdde142fb
+- kind: fix
+- message: fix: Fix Grafana dashboard JSON invalid panel
+- checksum: 6a29cfa74e8fc5a37ba5c4fca8af5f6158d53f1cf95d352e7de763135a49124d
