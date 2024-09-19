@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20569
-- when: 2024-09-19T19:57:40Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 20570
+- when: 2024-09-19T20:16:59Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: feat
-- message: Add automated workflow definition model after incident review
-- checksum: fbb8e913da2a861d7ab6b02e521edf895d8bb79d9b3d79e11099a772e32d44ff
+- kind: security
+- message: Redact PII from AI prompt logging after incident review
+- checksum: 7172009f5b03ef2e07dfe3a57ff6dbdfb272169a9ca42b945e9742cbfd16eacc
