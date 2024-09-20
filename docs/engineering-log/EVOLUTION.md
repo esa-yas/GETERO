@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 20592 / 37897
+Progress: 20593 / 37897
 
-- `2024-09-19T13:07:31Z` — **Ava Chen**: Add load test fixtures for KPI endpoints (#3553)
 - `2024-09-19T13:19:31Z` — **Ava Chen**: refactor: Split analytics compute from presentation APIs (#3554)
 - `2024-09-19T14:53:56Z` — **Marcus Webb**: Add AI-generated executive report endpoint (#3555)
 - `2024-09-19T15:02:46Z` — **Grace Osei**: Fix analytics timezone bucket edges in API gateway
@@ -44,3 +43,4 @@ Progress: 20592 / 37897
 - `2024-09-20T12:35:37Z` — **Diego Alvarez**: Pin Python dependency hashes in lockfile notes (#3590)
 - `2024-09-20T13:09:37Z` — **Noah Okonkwo**: Simplify vector metadata schema mapping for multi-tenant path
 - `2024-09-20T13:16:14Z` — **Riley Brooks**: docs: Document Kubernetes capacity planning in API gateway
+- `2024-09-20T13:18:29Z` — **Theo Martin**: docs: Update ADR for vector database choice across packages
