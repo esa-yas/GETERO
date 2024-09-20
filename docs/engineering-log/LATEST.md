@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20602
-- when: 2024-09-20T19:59:16Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 20603
+- when: 2024-09-20T20:02:24Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: feat
-- message: Add natural language analytics query agent after incident review
-- checksum: 1ede2e451d7bfb74059232e32246dc97ff06b717a862d4505f2153af06cc7b7b
+- kind: fix
+- message: Fix analytics timezone bucket edges behind feature flag
+- checksum: cb0dcbe57f3659e3fb571c513236a28500d0a488d0c3b27137f40dd9f3227c84
