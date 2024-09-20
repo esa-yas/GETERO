@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20574
-- when: 2024-09-20T00:19:08Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 20575
+- when: 2024-09-20T02:33:29Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: feat
-- message: Add AI tutoring agent for LMS lessons after incident review
-- checksum: ca7a2cd96768c4b269004b4ee75d4e905212e0593a64825b982e52da927c0517
+- kind: refactor
+- message: refactor: Extract AI client gateway from API modules behind feature flag
+- checksum: 5beffd46b424335c9348bff4d3e5b2a7afb0a4889efec4ee9c3c8e81435084e6
