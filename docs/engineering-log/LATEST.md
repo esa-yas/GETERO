@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20581
-- when: 2024-09-20T10:57:42Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 20582
+- when: 2024-09-20T11:20:14Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Upgrade LangChain and FastAPI dependencies (#3581)
-- checksum: a3048315355b6f59fb99cb0360cb728a47bf9f38ce08407e19e8419f52fd3b7b
+- kind: fix
+- message: fix: Fix Grafana dashboard JSON invalid panel
+- checksum: 09e467397ea21de92f2235d65e20b611b5677b37dd050ad0985252d178c161bd
