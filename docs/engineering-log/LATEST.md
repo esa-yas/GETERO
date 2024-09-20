@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20576
-- when: 2024-09-20T07:20:30Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 20577
+- when: 2024-09-20T07:43:16Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
 - kind: chore
-- message: chore: Update CI to build AI docker image with better error codes
-- checksum: a618af91f6aeabd7c2f56214c9b8186e9bc9cc1f14d0031005cad1d029017643
+- message: chore: Align compose healthchecks across services (#3577)
+- checksum: 446c4524f0a0a55831daa26423496a7cd76825d56cc531f3bf3574e4bbfce7be
