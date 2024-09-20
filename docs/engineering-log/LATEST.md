@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20575
-- when: 2024-09-20T02:33:29Z
+- commit_index: 20576
+- when: 2024-09-20T07:20:30Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Extract AI client gateway from API modules behind feature flag
-- checksum: 5beffd46b424335c9348bff4d3e5b2a7afb0a4889efec4ee9c3c8e81435084e6
+- kind: chore
+- message: chore: Update CI to build AI docker image with better error codes
+- checksum: a618af91f6aeabd7c2f56214c9b8186e9bc9cc1f14d0031005cad1d029017643
