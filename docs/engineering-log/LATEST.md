@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20595
-- when: 2024-09-20T15:18:36Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 20596
+- when: 2024-09-20T16:23:45Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix analytics timezone bucket edges
-- checksum: e69ec83d525343b66612139928123dd7d0db4d81f57ea5158bd77d918e2cbaab
+- kind: perf
+- message: perf: Reduce AI cold-start with model warm pool notes behind feature flag
+- checksum: eb74d63185395e9fb3358b535aa241e6c079fe504b349c8579bc2735f8c123ff
