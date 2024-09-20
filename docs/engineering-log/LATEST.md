@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20594
-- when: 2024-09-20T15:00:30Z
+- commit_index: 20595
+- when: 2024-09-20T15:18:36Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: refactor
-- message: Split analytics compute from presentation APIs (#3594)
-- checksum: 196b22fb9c216e52a446f4584d46b8d69cef1db95e12457069104c994b86e34e
+- kind: fix
+- message: Fix analytics timezone bucket edges
+- checksum: e69ec83d525343b66612139928123dd7d0db4d81f57ea5158bd77d918e2cbaab
