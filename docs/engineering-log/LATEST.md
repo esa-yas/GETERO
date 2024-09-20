@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20578
-- when: 2024-09-20T09:34:12Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 20579
+- when: 2024-09-20T09:48:04Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add analytics aggregation integration tests with better error codes
-- checksum: 5ba41eabfc0fc3d5a78a281b0bb1fb44a6c5e33edd619bcb98ffdfd6f2c8ea47
+- kind: feat
+- message: Add meeting summary generation workflow in API gateway
+- checksum: 439123764ccbc76dbe38bf9fb73ace7ad5845df5050161dbbf8f7346bceebfce
