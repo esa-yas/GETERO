@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20572
-- when: 2024-09-19T22:50:56Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 20573
+- when: 2024-09-20T00:02:39Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Document Kubernetes capacity planning behind feature flag
-- checksum: 36dbb62e73a553b91da98e20dc6229fddf1e25bfd4b791709f247108e084b4c1
+- kind: perf
+- message: Optimize vector similarity search filters by org
+- checksum: d0e352c6f61d10b900dca016f721152c398a72aa1f56a8505233ee24b35103c1
