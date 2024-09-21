@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20610
-- when: 2024-09-21T10:09:27Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 20611
+- when: 2024-09-21T10:25:56Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: test
-- message: Add workflow runner failure-path tests with better error codes
-- checksum: d2d39240455a1c5704af746fa75bb8fa6024cc7f15bf3424887931f31d580b8a
+- kind: perf
+- message: perf: Optimize vector similarity search filters by org behind feature flag
+- checksum: 51a58c30bc3b7b9a026f87ee6bca7de76a7dd5d8afe992a65d1b610f1751d2a9
