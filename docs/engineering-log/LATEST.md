@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20617
-- when: 2024-09-21T17:49:17Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 20618
+- when: 2024-09-21T17:50:37Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: chore
-- message: Bump Next.js to patched security release behind feature flag
-- checksum: a8090a284f873c6d4a6b93389026ebe1ab46a692094b2d7b5b292d703c226ea7
+- kind: feat
+- message: feat: Add project analytics burndown endpoints in API gateway
+- checksum: 2261e78761b89aa41fd23ddd1fda4281d80ce9a7527f18f77191bd3a54e0d897

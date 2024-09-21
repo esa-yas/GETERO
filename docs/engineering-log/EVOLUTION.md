@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 20617 / 37897
+Progress: 20618 / 37897
 
-- `2024-09-20T09:34:12Z` — **Riley Brooks**: test: Add analytics aggregation integration tests with better error codes
 - `2024-09-20T09:48:04Z` — **Diego Alvarez**: Add meeting summary generation workflow in API gateway
 - `2024-09-20T10:44:28Z` — **Theo Martin**: Add project analytics burndown endpoints across packages
 - `2024-09-20T10:57:42Z` — **Grace Osei**: chore: Upgrade LangChain and FastAPI dependencies (#3581)
@@ -44,3 +43,4 @@ Progress: 20617 / 37897
 - `2024-09-21T17:03:59Z` — **Grace Osei**: Add distributed tracing hooks (#3615)
 - `2024-09-21T17:44:38Z` — **Theo Martin**: Fix k8s probe path mismatch for AI service in API gateway
 - `2024-09-21T17:49:17Z` — **Hannah Lind**: Bump Next.js to patched security release behind feature flag
+- `2024-09-21T17:50:37Z` — **Elena Rossi**: feat: Add project analytics burndown endpoints in API gateway
