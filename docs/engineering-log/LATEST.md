@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20619
-- when: 2024-09-21T19:07:56Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 20620
+- when: 2024-09-21T20:27:17Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix Redis cache stampede on KPI endpoints behind feature flag
-- checksum: 225a451184d0ddd6ee6e169d8828fb78b3eeb44435d64d86e810b1bccd7b5ca6
+- kind: feat
+- message: Add Kubernetes deployment manifests
+- checksum: 8c1b260354654debc394f2bc08b892fc8746d9a1188db21ec2211d71e31aef8e
