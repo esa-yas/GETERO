@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20614
-- when: 2024-09-21T15:01:40Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 20615
+- when: 2024-09-21T17:03:59Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Extract AI client gateway from API modules
-- checksum: a4b34c3dd045218199a7c97211d121897a57d4cb34f8fe7e36ba5b2b9aefb119
+- kind: feat
+- message: Add distributed tracing hooks (#3615)
+- checksum: 387498947c75c5ce2400da47b91fd6639017e7f24e72b55d2677d99a591e9bd4
