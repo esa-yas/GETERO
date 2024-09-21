@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20608
-- when: 2024-09-21T07:24:35Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 20609
+- when: 2024-09-21T09:00:09Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: test
-- message: Add workflow runner failure-path tests (#3608)
-- checksum: 30533ff944cdf305b2e4e02d87029c4f2a6b7c53399636a0f0423e9bc74a9c9b
+- kind: perf
+- message: perf: Parallelize analytics snapshot workers
+- checksum: 65aaafb895791a7c113197483160fb39ca105887d460c208f57f9cafa0f62173
