@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20621
-- when: 2024-09-21T20:52:35Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 20622
+- when: 2024-09-21T21:13:27Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Split analytics compute from presentation APIs with better error codes
-- checksum: 5e93fd4e617ae896a338f5a3be24530534e12a3699d0e2d2f59ff784eb344cb9
+- kind: security
+- message: security: Add allowlist for outbound AI tool calls
+- checksum: 913e79847f983a70d3eb1c67be1056ef1600abab7a30368fee98834fecfff6d8
