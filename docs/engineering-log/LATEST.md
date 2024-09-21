@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20618
-- when: 2024-09-21T17:50:37Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 20619
+- when: 2024-09-21T19:07:56Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add project analytics burndown endpoints in API gateway
-- checksum: 2261e78761b89aa41fd23ddd1fda4281d80ce9a7527f18f77191bd3a54e0d897
+- kind: fix
+- message: fix: Fix Redis cache stampede on KPI endpoints behind feature flag
+- checksum: 225a451184d0ddd6ee6e169d8828fb78b3eeb44435d64d86e810b1bccd7b5ca6
