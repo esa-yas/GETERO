@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20625
-- when: 2024-09-22T12:26:30Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 20626
+- when: 2024-09-22T12:30:58Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix workflow run stuck in running state
-- checksum: 515b6c87974f2bf1436447623169058c490ca1020000841887d8a9f9c5202c07
+- kind: security
+- message: security: Isolate vector namespaces per organization in API gateway
+- checksum: cba6b1b8adb561c59a686dfe8e1f9e3e4131a4a13c32d256ae85998cf2530e9a
