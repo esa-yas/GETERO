@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20624
-- when: 2024-09-22T12:19:38Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 20625
+- when: 2024-09-22T12:26:30Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add automated workflow definition model
-- checksum: 2653294fe7c55a187f76291b726094c1bc78f9082ea2aaed2b0cc6a0ad1239c9
+- kind: fix
+- message: fix: Fix workflow run stuck in running state
+- checksum: 515b6c87974f2bf1436447623169058c490ca1020000841887d8a9f9c5202c07
