@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20628
-- when: 2024-09-22T23:40:18Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 20629
+- when: 2024-09-22T23:47:43Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix RAG retriever empty corpus fallback with better error codes
-- checksum: 0f27d60b5a3db4aa83224297db4603f004afbdb42cdd782b058780ddd834735c
+- kind: refactor
+- message: refactor: Simplify vector metadata schema mapping after incident review
+- checksum: c174d0b020ee3ffba4f8f83caaed2256df47561c3d51ca6247dfe74b95affd10
