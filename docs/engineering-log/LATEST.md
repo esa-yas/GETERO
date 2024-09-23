@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20641
-- when: 2024-09-23T14:22:31Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 20642
+- when: 2024-09-23T15:43:44Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add AI tutoring agent for LMS lessons in API gateway
-- checksum: ba64a36330fa6752b5ba5a9a5991ffa7487c95486fe652e549ed9b4ffcaa0878
+- kind: refactor
+- message: refactor: Simplify vector metadata schema mapping
+- checksum: 526b7876078baa6ceb0d86979e25e3ae29cc29280f9c6cc9f830aba67983dc87
