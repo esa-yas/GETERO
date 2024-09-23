@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20652
-- when: 2024-09-23T20:37:15Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 20653
+- when: 2024-09-23T20:38:58Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: perf
-- message: Cache embedding results for duplicate chunks with better error codes
-- checksum: ef25045a645a6bdba8cd0f3841cf168b2cd85e8f2760c395157bdb4d288646f1
+- kind: feat
+- message: feat: Add learning analytics completion funnels
+- checksum: 0c4510ea590f46e39b08f29ee23dd7dc830a91a97e90c205bc7fdcff30adf0cb
