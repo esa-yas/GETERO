@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20642
-- when: 2024-09-23T15:43:44Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 20643
+- when: 2024-09-23T16:26:19Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Simplify vector metadata schema mapping
-- checksum: 526b7876078baa6ceb0d86979e25e3ae29cc29280f9c6cc9f830aba67983dc87
+- kind: feat
+- message: feat: Add Prometheus metrics exposition
+- checksum: 1c9488298074237f510b5ad52560a10521a3035a448a959d82b86785847396c5
