@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20645
-- when: 2024-09-23T16:51:03Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 20646
+- when: 2024-09-23T17:13:11Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: feat
-- message: Add Prometheus metrics exposition (#3645)
-- checksum: 736aa33f5c0fd34cd51653f32c72a3f6f05bbfcee2c15a0e8b008ebcece78025
+- kind: chore
+- message: Pin Python dependency hashes in lockfile notes
+- checksum: fdb7fa5aac7627b201401aa42f2f0663126de34e47bbe587a64863d62b47bd03
