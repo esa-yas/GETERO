@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20639
-- when: 2024-09-23T12:29:25Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 20640
+- when: 2024-09-23T13:09:58Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: security
-- message: security: Add allowlist for outbound AI tool calls behind feature flag
-- checksum: 02d6f0928b0d5b14a80311c463519f53af1926331069220e6d9e8aac3145dd3e
+- kind: feat
+- message: feat: Add Kubernetes deployment manifests (#3640)
+- checksum: c87adf7f31f04272a4e383d597b54b2739a27be992f7284b7975d686786b1fed
