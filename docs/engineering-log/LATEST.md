@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20654
-- when: 2024-09-23T20:40:26Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 20655
+- when: 2024-09-23T20:46:59Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add employee analytics retention metrics
-- checksum: 7c477177f658e97d0ae01541c8c0559d1ecd25a08cab4ca4c6a2c41a3e70fb65
+- kind: security
+- message: security: Isolate vector namespaces per organization
+- checksum: 31bbb6f88738a28490f331a45c0fc6fd57764974afbc6ef07cb960e2d9650215
