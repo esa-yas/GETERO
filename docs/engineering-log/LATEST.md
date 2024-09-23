@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20633
-- when: 2024-09-23T06:45:01Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 20634
+- when: 2024-09-23T07:49:48Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add analytics aggregation integration tests for multi-tenant path
-- checksum: 31f6d79a44b3c247181f527a6caa4576f4777993c56291bbb081ca514605241a
+- kind: security
+- message: security: Harden service-to-service mTLS documentation behind feature flag
+- checksum: f3ac1b91e02f55b4c5c2e36b1adb2babf0e1496d93b17fa7a4e9a3037a589a48
