@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20647
-- when: 2024-09-23T18:14:00Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 20648
+- when: 2024-09-23T18:30:23Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
 - kind: feat
-- message: Add LangGraph assistant state machine behind feature flag
-- checksum: 72e0463abe7795b3f30285c4b3c6101b2d0bbe70ded6ae984d24ef6d4bda0dcc
+- message: Add company knowledge assistant chat API (#3648)
+- checksum: e172ebf37066b9f43708c4854334a25b0d856518faadc957fd1765c9939ae405
