@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20646
-- when: 2024-09-23T17:13:11Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 20647
+- when: 2024-09-23T18:14:00Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: chore
-- message: Pin Python dependency hashes in lockfile notes
-- checksum: fdb7fa5aac7627b201401aa42f2f0663126de34e47bbe587a64863d62b47bd03
+- kind: feat
+- message: Add LangGraph assistant state machine behind feature flag
+- checksum: 72e0463abe7795b3f30285c4b3c6101b2d0bbe70ded6ae984d24ef6d4bda0dcc
