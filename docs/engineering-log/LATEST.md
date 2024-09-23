@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20643
-- when: 2024-09-23T16:26:19Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 20644
+- when: 2024-09-23T16:37:13Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add Prometheus metrics exposition
-- checksum: 1c9488298074237f510b5ad52560a10521a3035a448a959d82b86785847396c5
+- message: feat: Add company knowledge assistant chat API with better error codes
+- checksum: e46650f9b2b98fddfbda48654d80138097ea8e73b9e7437dcbbb5b734102c34f
