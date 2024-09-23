@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20656
-- when: 2024-09-23T22:23:44Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 20657
+- when: 2024-09-23T23:09:55Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add LangGraph assistant state machine
-- checksum: 560278f53d640dd3100e9abb6fcb7246848fdbdad8aceae34bfc7f4043520de5
+- message: feat: Add RAG document ingest pipeline across packages
+- checksum: f6f8e20d9618fb64f66e06148742f299112182bb75deac381ded7c5e4bf3400a
