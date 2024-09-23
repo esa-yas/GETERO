@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 20638 / 37897
+Progress: 20639 / 37897
 
-- `2024-09-20T17:38:53Z` — **Sofia Park**: security: Harden service-to-service mTLS documentation behind feature flag
 - `2024-09-20T19:15:27Z` — **Theo Martin**: Fix Redis cache stampede on KPI endpoints
 - `2024-09-20T19:41:20Z` — **Priya Nair**: Add workflow runner failure-path tests behind feature flag
 - `2024-09-20T19:59:16Z` — **Jonah Blake**: Add natural language analytics query agent after incident review
@@ -44,3 +43,4 @@ Progress: 20638 / 37897
 - `2024-09-23T08:45:38Z` — **Hannah Lind**: Document Kubernetes capacity planning for multi-tenant path
 - `2024-09-23T10:01:04Z` — **Noah Okonkwo**: Fix k8s probe path mismatch for AI service (#3637)
 - `2024-09-23T10:08:44Z` — **Grace Osei**: test: Expand e2e coverage for AI assistant UI with better error codes
+- `2024-09-23T12:29:25Z` — **Jonah Blake**: security: Add allowlist for outbound AI tool calls behind feature flag
