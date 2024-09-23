@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20635
-- when: 2024-09-23T08:37:17Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 20636
+- when: 2024-09-23T08:45:38Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add Kubernetes deployment manifests in API gateway
-- checksum: bb8bf78f49af315032cee88e869bddbc1c3012ed0dd56df4155bf0f031220608
+- kind: docs
+- message: Document Kubernetes capacity planning for multi-tenant path
+- checksum: d29537a8fa542c0133fb7d58a1558cae9197d43daff1d6dbc9b9e2cc02b3d628
