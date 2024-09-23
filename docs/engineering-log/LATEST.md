@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20634
-- when: 2024-09-23T07:49:48Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 20635
+- when: 2024-09-23T08:37:17Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: security
-- message: security: Harden service-to-service mTLS documentation behind feature flag
-- checksum: f3ac1b91e02f55b4c5c2e36b1adb2babf0e1496d93b17fa7a4e9a3037a589a48
+- kind: feat
+- message: feat: Add Kubernetes deployment manifests in API gateway
+- checksum: bb8bf78f49af315032cee88e869bddbc1c3012ed0dd56df4155bf0f031220608
