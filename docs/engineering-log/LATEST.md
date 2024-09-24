@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20667
-- when: 2024-09-24T12:29:36Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 20668
+- when: 2024-09-24T13:02:03Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix k8s probe path mismatch for AI service behind feature flag
-- checksum: de2791171aa709e869417bc407897b9550a00061982d75064757a83a5b8e461a
+- kind: security
+- message: security: Harden service-to-service mTLS documentation across packages
+- checksum: f3ea9bedcd6b5a55d724ff619b1625902e7e1a45f94beebb017465ca1aa01eea
