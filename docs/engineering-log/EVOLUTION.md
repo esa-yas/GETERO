@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 20680 / 37897
+Progress: 20681 / 37897
 
-- `2024-09-23T14:22:31Z` — **Amira Hassan**: feat: Add AI tutoring agent for LMS lessons in API gateway
 - `2024-09-23T15:43:44Z` — **Jonah Blake**: refactor: Simplify vector metadata schema mapping
 - `2024-09-23T16:26:19Z` — **Grace Osei**: feat: Add Prometheus metrics exposition
 - `2024-09-23T16:37:13Z` — **Priya Nair**: feat: Add company knowledge assistant chat API with better error codes
@@ -44,3 +43,4 @@ Progress: 20680 / 37897
 - `2024-09-24T15:52:16Z` — **Amira Hassan**: Add load test fixtures for KPI endpoints across packages
 - `2024-09-24T18:03:10Z` — **Sofia Park**: Refactor authentication service architecture
 - `2024-09-24T18:18:04Z` — **Priya Nair**: test: Add AI health and rag unit tests
+- `2024-09-24T18:33:43Z` — **Theo Martin**: fix: Fix RAG retriever empty corpus fallback behind feature flag

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20680
-- when: 2024-09-24T18:18:04Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 20681
+- when: 2024-09-24T18:33:43Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add AI health and rag unit tests
-- checksum: d6e36086db8a07dcc1ce28273e30b987b4416f0ebd361645083944ffa1e03d7a
+- kind: fix
+- message: fix: Fix RAG retriever empty corpus fallback behind feature flag
+- checksum: 6a52f94d327af073017875a0b386a91872697769c21bac9d41a4373809fdb31f
