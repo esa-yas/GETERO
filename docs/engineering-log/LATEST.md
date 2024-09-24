@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20676
-- when: 2024-09-24T15:37:08Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 20677
+- when: 2024-09-24T15:48:11Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Tune Postgres work_mem for report queries
-- checksum: 1b600df3315a3783d8b8dc751996036fe534625a6ab466db9cc56d4dc99d00d5
+- kind: test
+- message: test: Add load test fixtures for KPI endpoints
+- checksum: c603a4d8918caa15837b3f0284532b52a81dd55a3d070218609b711714961462
