@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20661
-- when: 2024-09-24T04:24:24Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 20662
+- when: 2024-09-24T05:36:21Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Pin Python dependency hashes in lockfile notes (#3661)
-- checksum: 6c67ad4424543258040edad95053e2bebe15dd4524af872958e7f22a4e206f2a
+- kind: feat
+- message: feat: Add distributed tracing hooks in API gateway
+- checksum: 77a90782e2d54c344fd9cd17248bef873484d982868ff73b5f8aef0c43decd95
