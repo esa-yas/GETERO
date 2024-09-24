@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20669
-- when: 2024-09-24T13:40:29Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 20670
+- when: 2024-09-24T14:00:22Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: test
-- message: Add load test fixtures for KPI endpoints with better error codes
-- checksum: 435b63ff5edfcb72fae0596e06debd2fbb53dea7220fd9c7ceeac5d579522f5a
+- kind: docs
+- message: docs: Publish analytics metric catalog for multi-tenant path
+- checksum: 0f33fd2966b53c1d80c327786c0e99ef5a5fbbdde72994aa5e14dd21cb6dfedf
