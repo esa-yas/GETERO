@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20662
-- when: 2024-09-24T05:36:21Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 20663
+- when: 2024-09-24T06:34:08Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add distributed tracing hooks in API gateway
-- checksum: 77a90782e2d54c344fd9cd17248bef873484d982868ff73b5f8aef0c43decd95
+- kind: chore
+- message: chore: Bump Next.js to patched security release with better error codes
+- checksum: ec889760c7f9e5b7277b1fccb528f40b416a9140cbb76197fdab7a3529eac633
